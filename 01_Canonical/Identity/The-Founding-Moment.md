@@ -1,7 +1,8 @@
 ---
 title: The Founding Moment
 type: canonical-identity-document
-status: locked-append-only
+status: locked
+mutability: append-only
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/identity/The-Founding-Moment.md (v1.0, April 2026)
