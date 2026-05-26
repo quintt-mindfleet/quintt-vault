@@ -1,6 +1,6 @@
 ---
 title: Domain Intelligence Council — Master Architecture
-type: architecture-decision
+type: architectural-decision-record
 status: locked
 canon_version: v1.0.1
 last_updated: 2026-05-26
