@@ -550,7 +550,7 @@ The child documents below close the externalisation gap identified in §2.1 and 
 |---|---|---|---|---|
 | **P0 — within 30 days** | | | | |
 | P0 | [[researchpod-Scope-v1.0]] | Before researchpod operative starts | Founder + researchpod | `04_Personas/02_researchpod/` |
-| P0 | [[Research-Cadence-and-Outputs-v1.0]] | Before first intelligence cycle begins | Founder + researchpod | `02_Functions/02_Research-and-Intelligence/` |
+| P0 | [[Research-Cadence-and-Outputs-v1.0]] | Before first intelligence cycle begins | Founder + researchpod | `02_Functions/02_Research-and-Intelligence/` | ✅ AUTHORED 2026-05-26 |
 | P0 | [[Standing-Index-Registry-v1.0]] | Before first Standing Index is authored | Founder + researchpod | `02_Functions/02_Research-and-Intelligence/` | ✅ AUTHORED 2026-05-26 |
 | P0 | [[Research-Briefing-Template-v1.0]] | Before first Cadence Briefing produced | Founder + researchpod | `08_Templates/` |
 | P0 | [[College-Customer-Intelligence-Index-v1.0]] | Before Academy sales outreach begins (imminent) | Founder + researchpod | `06_Research/04_Customer-Intelligence/` | ✅ AUTHORED 2026-05-26 |
