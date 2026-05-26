@@ -591,7 +591,7 @@ ctopod is **not deployed** until:
 
 **Classification:** RECOMMENDED — Score 5/9 (Consequence: 2 | Validation Opacity: 2 | Regulatory: 1)
 **Internal HITL Authority:** Mano, Engineering Architect — primary; Founder for architectural decisions
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 Engineering outputs carry consequence in production infrastructure. ctopod operates
 under Mano's review for all engineering decisions. No auto-merge, auto-deploy, or
@@ -599,7 +599,7 @@ infrastructure modification without Mano explicit sign-off. For architectural
 decisions (new system design, infrastructure selection, security architecture),
 Founder co-review applies. Standard audit trail required.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

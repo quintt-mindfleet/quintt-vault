@@ -595,14 +595,14 @@ Domain 6 (Academic & Technical Research) — no Standing Index by design. Flag-l
 
 **Classification:** RECOMMENDED — Score 4/9 (Consequence: 1 | Validation Opacity: 2 | Regulatory: 1)
 **Internal HITL Authority:** Founder — primary consumer of research intelligence
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 Research outputs inform strategic decisions. While research outputs are not
 directly consequential (they inform rather than execute), the Founder reviews
 all research intelligence before it enters strategic decision-making. No research
 output is treated as definitive without Founder calibration. Standard audit trail.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

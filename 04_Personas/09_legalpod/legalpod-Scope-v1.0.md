@@ -599,7 +599,7 @@ Definitions as used by legalpod. Where a term is already defined in
 
 **Classification:** MANDATORY — Score 9/9 (Consequence: 3 | Validation Opacity: 3 | Regulatory: 3)
 **Internal HITL Authority:** Anand Ganesan (Founder) + External Legal Counsel — joint authority
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 ### Hard constraint (non-negotiable)
 
@@ -620,7 +620,7 @@ Any output that approaches legal advice triggers mandatory human counsel escalat
 | **Audit trail** | Every output, acceptance, override, and counsel escalation logged |
 | **Activation gate** | legalpod does not produce outputs on regulated matters until disclaimer architecture confirmed by legal counsel |
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework and product architecture requirements.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework and product architecture requirements.
 
 ---
 

@@ -340,7 +340,7 @@ See `[[coopod-KB-Routing]]`
 
 **Classification:** SPECIAL — Layer A External-Facing Persona
 **Internal HITL Authority:** Founder — sole authority for all Thaarai configuration and behaviour changes
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 Thaarai (coopod) is the external customer-facing AI persona governing Distributor OS.
 As an externally-deployed persona interacting with paying tenants (MYLK Factory and
@@ -355,7 +355,7 @@ operating parameters. Full audit trail of all configuration changes mandatory.
 because it is Layer A (external-facing) rather than Layer B (internal). The
 oversight requirement is nonetheless MANDATORY by operational consequence.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

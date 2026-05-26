@@ -2,8 +2,8 @@
 title: Domain Intelligence Council — Master Architecture
 type: architecture-decision
 status: locked
-canon_version: v1.0
-last_updated: 2026-05-22
+canon_version: v1.0.1
+last_updated: 2026-05-26
 owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 source_ddr: DDR-001
@@ -19,8 +19,8 @@ related:
   - "[[ethicspod-Scope-v1.0]]"
   - "[[Finance-and-Capital-Operations-Blueprint-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-  - "[[HR-Foundation-Blueprint-v1.2]]"
-vault_path: Quintuple-KB/04_Personas/00_Domain-Intelligence-Council.md
+  - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
+vault_path: Quintuple-KB/04_Personas/Domain-Intelligence-Council-v1.0.md
 tags: [architecture, persona-governance, domain-council, hitl, ddr-001, locked]
 ---
 
@@ -174,3 +174,4 @@ operation is enabled at scale.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial DIC Master Architecture authored for Layer B (internal Quintuple KB). Adapted from DDR-001 (locked 2026-05-20). External advisory board elements not applicable to internal context. Full scoring framework, HITL specifications for 4 mandatory personas, and product architecture requirements documented. | Cowork per Founder direction |
+| v1.0.1 | 2026-05-26 | File renamed `00_Domain-Intelligence-Council.md` → `Domain-Intelligence-Council-v1.0.md` for VMA §7/§8 compliance (dropped the `00_` ordering prefix, added the version suffix). Updated `vault_path`. Fixed broken `related:` link from `[[HR-Foundation-Blueprint-v1.2]]` to `[[Quintuple-HR-Foundation-Blueprint-v1.2]]`. No canon content change; classification, scoring, and HITL specifications unchanged. | Cowork per Founder direction |

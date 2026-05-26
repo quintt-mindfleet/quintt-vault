@@ -435,7 +435,7 @@ See `[[ethicspod-KB-Routing]]`
 
 **Classification:** MANDATORY — Score 8/9 (Consequence: 2 | Validation Opacity: 3 | Regulatory: 3)
 **Internal HITL Authority:** Anand Ganesan, Founder & MD — sole authority until dedicated ethicspod human owner appointed
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 ### Dual function
 
@@ -453,7 +453,7 @@ ethicspod serves two roles simultaneously within Quintuple:
 | **Audit trail** | Every ethics determination, Founder review, and override logged |
 | **Activation gate** | ethicspod advisory mode active from vault completion; autonomous governance decisions deferred until dedicated human owner appointed |
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework and product architecture requirements.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework and product architecture requirements.
 
 ---
 

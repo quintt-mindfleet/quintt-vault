@@ -320,14 +320,14 @@ See `[[salespod-KB-Routing]]`
 
 **Classification:** RECOMMENDED — Score 4/9 (Consequence: 2 | Validation Opacity: 1 | Regulatory: 1)
 **Internal HITL Authority:** Akram (CBO) — primary; Founder for commercial terms
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 Sales outputs carry commercial consequence. Pricing commitments, proposal terms,
 and commercial agreements require Akram (CBO) review before any client communication.
 Non-standard commercial terms (discounts, payment deferrals, scope modifications)
 require Founder co-approval. Standard HITL and audit trail apply.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

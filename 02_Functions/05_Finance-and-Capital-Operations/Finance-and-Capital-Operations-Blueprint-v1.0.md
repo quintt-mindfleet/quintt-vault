@@ -761,7 +761,7 @@ cfopod operates in the Finance and Capital Operations domain under mandatory
 HITL oversight. All financial outputs that inform or recommend transactions >₹10,000
 require Founder explicit approval. No financial action executes autonomously.
 
-> See [[00_Domain-Intelligence-Council]] and [[cfopod-Scope-v1.0]] for full requirements.
+> See [[Domain-Intelligence-Council-v1.0]] and [[cfopod-Scope-v1.0]] for full requirements.
 
 ---
 

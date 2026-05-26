@@ -17,7 +17,7 @@ persona_routing:
 related:
   - "[[Strategy-Blueprint-v1.0]]"
   - "[[masterpod-Scope-v1.0]]"
-  - "[[00_Domain-Intelligence-Council]]"
+  - "[[Domain-Intelligence-Council-v1.0]]"
   - "[[Strategic-Initiative-Protocol-v1.0]]"
   - "[[Finance-and-Capital-Operations-Blueprint-v1.0]]"
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
@@ -569,7 +569,7 @@ and a positive proof point in the Series A investor narrative.
 ### 10.1 masterpod HITL Classification
 
 masterpod operates under a RECOMMENDED Human-in-the-Loop classification
-per [[00_Domain-Intelligence-Council]] (score 5). Founder is the inherent
+per [[Domain-Intelligence-Council-v1.0]] (score 5). Founder is the inherent
 HITL authority.
 
 | masterpod action | Gate |
@@ -616,7 +616,7 @@ No other document supersedes it.
 |---|---|
 | [[Strategy-Blueprint-v1.0]] | Parent blueprint — this document is a P0 child of §6 |
 | [[masterpod-Scope-v1.0]] | Governing persona — Synthesis and Orchestration Mode throughout |
-| [[00_Domain-Intelligence-Council]] | HITL classification — masterpod RECOMMENDED, score 5 |
+| [[Domain-Intelligence-Council-v1.0]] | HITL classification — masterpod RECOMMENDED, score 5 |
 | [[Strategic-Initiative-Protocol-v1.0]] | P0 sibling — governs Build execution after activation decision |
 | [[Research-and-Intelligence-Blueprint-v1.0]] | Reconnaissance intelligence governed by researchpod Domain 3 |
 | [[Engineering-and-Technology-Blueprint-v1.0]] | Platform Fit Assessment (Criterion 1) and Phase Gate management |

@@ -280,12 +280,12 @@ See `[[supportpod-KB-Routing]]`
 ## §13 — Domain Intelligence Council
 
 **Classification:** OPTIONAL — Score 3/9 (Consequence: 1 | Validation Opacity: 1 | Regulatory: 1)
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 supportpod outputs are self-validatable and low-regulatory-exposure. Standard HITL
 protocols apply. No additional oversight gate required.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

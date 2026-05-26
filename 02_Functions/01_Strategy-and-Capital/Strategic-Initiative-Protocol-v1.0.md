@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[Strategy-Blueprint-v1.0]]"
   - "[[masterpod-Scope-v1.0]]"
-  - "[[00_Domain-Intelligence-Council]]"
+  - "[[Domain-Intelligence-Council-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[Vertical-Activation-Framework-v1.0]]"
   - "[[Fundraising-Strategy-Framework-v1.0]]"
@@ -308,7 +308,7 @@ Initiative name: [name] Date completed: [date] Outcome: [Achieved / Partially Ac
 ### 6.1 masterpod HITL Classification
 
 masterpod operates under a **RECOMMENDED** Human-in-the-Loop classification
-per [[00_Domain-Intelligence-Council]] (score 5: Consequence A=2,
+per [[Domain-Intelligence-Council-v1.0]] (score 5: Consequence A=2,
 Validation Opacity B=2, Regulatory Exposure C=1). Internal HITL authority:
 Founder (inherent).
 
@@ -374,7 +374,7 @@ not the day-to-day execution mechanics.
 |---|---|
 | [[Strategy-Blueprint-v1.0]] | Parent blueprint — this document is a P0 child of §6 |
 | [[masterpod-Scope-v1.0]] | Governing persona — masterpod Synthesis and Orchestration Mode |
-| [[00_Domain-Intelligence-Council]] | HITL classification — masterpod RECOMMENDED, score 5 |
+| [[Domain-Intelligence-Council-v1.0]] | HITL classification — masterpod RECOMMENDED, score 5 |
 | [[Operations-and-PMO-Blueprint-v1.0]] | Operational layer — RAID log, gate reviews, project tracking |
 | [[Vertical-Activation-Framework-v1.0]] | Highest-stakes application of this protocol |
 | [[Fundraising-Strategy-Framework-v1.0]] | Capital-related initiatives use this protocol as execution layer |
@@ -401,5 +401,5 @@ over this Protocol. Consistent with [[Strategy-Blueprint-v1.0]] §7.1.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0.1 | 2026-05-25 | Two patches: (1) `access: full-read-all-team` added to YAML frontmatter (omitted in v1.0 authoring); (2) wikilink `[[Domain-Intelligence-Council-v1.0]]` corrected to `[[00_Domain-Intelligence-Council]]` to match current vault filename (three instances: frontmatter `related:`, §6.1, §7). | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
+| v1.0.1 | 2026-05-25 | Two patches: (1) `access: full-read-all-team` added to YAML frontmatter (omitted in v1.0 authoring); (2) `Domain-Intelligence-Council-v1.0` link was temporarily repointed to `00_Domain-Intelligence-Council` to match the then-current filename; restored to `Domain-Intelligence-Council-v1.0` on 2026-05-26 after the file was renamed for VMA §7/§8 compliance. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0 | 2026-05-25 | Initial protocol authored. Establishes five-stage initiative flow (Capture → Brief → Handoff → Execution → Close/Kill); Standard Initiative Brief format (11 mandatory fields); Weekly status update format with 🟢/🟡/🔴 protocol; Kill decision protocol with Decision-Log entry format; Completion protocol with Completion Memo format; Compliance and governance section with masterpod RECOMMENDED HITL operational rules and Decision-Log discipline; boundary with Operations function explicitly defined. Formalises the existing Founder email-with-document handoff baseline with standard format, acknowledgment requirement, and vault archival discipline. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |

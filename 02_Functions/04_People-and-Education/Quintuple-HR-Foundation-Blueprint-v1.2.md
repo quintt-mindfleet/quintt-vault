@@ -1973,7 +1973,7 @@ Harassment, discrimination, and mental health scenarios trigger immediate human 
 chropod does not communicate with employees on sensitive HR matters without Sharmila's
 explicit direction.
 
-> See [[00_Domain-Intelligence-Council]] and [[chropod-Scope-v1.0]] for full requirements.
+> See [[Domain-Intelligence-Council-v1.0]] and [[chropod-Scope-v1.0]] for full requirements.
 
 ---
 

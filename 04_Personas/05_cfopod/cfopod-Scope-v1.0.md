@@ -578,7 +578,7 @@ cfopod is **not deployed** until:
 
 **Classification:** MANDATORY — Score 9/9 (Consequence: 3 | Validation Opacity: 3 | Regulatory: 3)
 **Internal HITL Authority:** Anand Ganesan, Founder & MD — sole authority
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 ### Internal oversight requirements
 
@@ -597,7 +597,7 @@ Financial outputs are high-consequence and low-validatability for non-finance pr
 cfopod never presents a financial recommendation as the final word. Every output is
 framed as intelligence for Founder decision — not a directive.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework and product architecture requirements.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework and product architecture requirements.
 
 ---
 

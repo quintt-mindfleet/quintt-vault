@@ -17,7 +17,7 @@ persona_routing:
 related:
   - "[[Strategy-Blueprint-v1.0]]"
   - "[[masterpod-Scope-v1.0]]"
-  - "[[00_Domain-Intelligence-Council]]"
+  - "[[Domain-Intelligence-Council-v1.0]]"
   - "[[Finance-and-Capital-Operations-Blueprint-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
   - "[[Vertical-Activation-Framework-v1.0]]"
@@ -403,7 +403,7 @@ for masterpod Synthesis Mode review in the next weekly briefing.
 
 ### 8.1 masterpod HITL Classification
 
-Per [[masterpod-Scope-v1.0]] §4 and [[00_Domain-Intelligence-Council]]:
+Per [[masterpod-Scope-v1.0]] §4 and [[Domain-Intelligence-Council-v1.0]]:
 masterpod is RECOMMENDED (score 5/9). Founder is the inherent HITL authority.
 
 | Fundraising action | masterpod role | Gate |
@@ -435,7 +435,7 @@ masterpod is RECOMMENDED (score 5/9). Founder is the inherent HITL authority.
 |---|---|
 | [[Strategy-Blueprint-v1.0]] | Parent blueprint — this is a P1 (elevated P0) child of §6 |
 | [[masterpod-Scope-v1.0]] | Governing persona — Domain 3 (Capital and Fundraising Strategy); Tier 2/3 decision authority |
-| [[00_Domain-Intelligence-Council]] | HITL classification — masterpod RECOMMENDED, score 5 |
+| [[Domain-Intelligence-Council-v1.0]] | HITL classification — masterpod RECOMMENDED, score 5 |
 | [[Finance-and-Capital-Operations-Blueprint-v1.0]] | cfopod responsible for Series A financial model (§6.2) |
 | [[Legal-and-Governance-Blueprint-v1.0]] | legalpod involved in term sheet review and cap table events |
 | [[Vertical-Activation-Framework-v1.0]] | §3.3 Vertical Inventory — source for Series A milestone current states |

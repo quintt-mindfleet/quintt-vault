@@ -343,14 +343,14 @@ See `[[cmopod-KB-Routing]]`
 
 **Classification:** RECOMMENDED — Score 4/9 (Consequence: 2 | Validation Opacity: 1 | Regulatory: 1)
 **Internal HITL Authority:** Akram (CBO) + Founder for spend commitments
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 Marketing outputs carry brand and spend consequence. Campaign launches, public
 communications, and marketing spend commitments require Akram (CBO) review.
 Any commitment above approved marketing budget threshold requires Founder
 co-approval. Standard HITL and audit trail apply.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

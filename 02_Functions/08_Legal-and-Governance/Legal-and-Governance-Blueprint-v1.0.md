@@ -816,7 +816,7 @@ When any employee or contractor produces creative work:
 Both personas operate in advisory mode only. No legal action or ethics determination
 executes without defined HITL authority confirmation.
 
-> See [[00_Domain-Intelligence-Council]], [[legalpod-Scope-v1.0]], and [[ethicspod-Scope-v1.0]] for full requirements.
+> See [[Domain-Intelligence-Council-v1.0]], [[legalpod-Scope-v1.0]], and [[ethicspod-Scope-v1.0]] for full requirements.
 
 ---
 

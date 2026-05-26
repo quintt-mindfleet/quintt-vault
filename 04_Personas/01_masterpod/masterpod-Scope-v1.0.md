@@ -600,7 +600,7 @@ The full behavioural prompt in `masterpod-Prompt-v1.0.md` incorporates [[AG-Pers
 
 **Classification:** RECOMMENDED — Score 5/9 (Consequence: 2 | Validation Opacity: 2 | Regulatory: 1)
 **Internal HITL Authority:** Anand Ganesan, Founder & MD — inherent; already built into masterpod architecture
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 masterpod operates as the Founder's cognitive extension. All masterpod outputs are
 reviewed by the Founder before execution by definition — the HITL structure is
@@ -624,7 +624,7 @@ Standard audit trail applies.
 | Cap table events | **Founder decides and signs** | Tier 3 |
 | Category creation vocabulary change | **Founder only** | Tier 3 |
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework.
 
 ---
 

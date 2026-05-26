@@ -611,7 +611,7 @@ chropod is **not deployed** until:
 
 **Classification:** MANDATORY — Score 8/9 (Consequence: 3 | Validation Opacity: 2 | Regulatory: 3)
 **Internal HITL Authority:** Anand Ganesan (Founder) + Sharmila, Director — Education & People — joint authority
-**Reference:** [[00_Domain-Intelligence-Council]]
+**Reference:** [[Domain-Intelligence-Council-v1.0]]
 
 ### Internal oversight requirements
 
@@ -630,7 +630,7 @@ In advisory mode, chropod produces recommendations for Sharmila's review.
 Sharmila makes all HR determinations. chropod does not communicate directly
 with employees on sensitive matters without Sharmila's explicit direction.
 
-> See [[00_Domain-Intelligence-Council]] for full scoring framework and product architecture requirements.
+> See [[Domain-Intelligence-Council-v1.0]] for full scoring framework and product architecture requirements.
 
 ---
 
