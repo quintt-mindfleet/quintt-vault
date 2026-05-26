@@ -1,7 +1,7 @@
 ---
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
-status: active
+status: living
 canon_version: v1.0
 last_updated: 2026-05-21
 owner: Anand Ganesan (Founder & MD)

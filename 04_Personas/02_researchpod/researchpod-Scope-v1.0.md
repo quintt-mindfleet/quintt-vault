@@ -3,7 +3,7 @@ title: researchpod Scope v1.0
 type: persona-charter
 persona_id: researchpod
 function_alignment: Research & Intelligence
-status: active
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)

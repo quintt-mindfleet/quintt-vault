@@ -1,7 +1,7 @@
 ---
 title: Offer Letter Template — L1 Founders Layer
 type: template
-status: active
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Anand Ganesan, Founder & MD

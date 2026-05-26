@@ -3,7 +3,7 @@ title: masterpod Scope v1.0
 type: persona-charter
 persona_id: masterpod
 function_alignment: Strategy & Capital
-status: active
+status: locked
 canon_version: v1.0.2
 last_updated: 2026-05-25
 owner: Anand Ganesan (Founder & MD)

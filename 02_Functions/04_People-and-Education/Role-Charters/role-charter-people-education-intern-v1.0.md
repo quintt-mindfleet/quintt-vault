@@ -1,7 +1,7 @@
 ---
 title: Role Charter — People & Education Intern
 type: role-charter
-status: active
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-22
 person: Subasri

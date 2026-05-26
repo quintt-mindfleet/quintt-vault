@@ -1,7 +1,7 @@
 ---
 title: Strategic Initiative Protocol v1.0
 type: child-document
-status: active
+status: locked
 canon_version: v1.0.1
 last_updated: 2026-05-25
 owner: Anand Ganesan (Founder & MD)

@@ -1,7 +1,7 @@
 ---
 title: Quintuple Leave Policy
 type: policy
-status: active
+status: locked
 canon_version: v1.1
 last_updated: 2026-05-22
 owner: Sharmila, Director — Education & People

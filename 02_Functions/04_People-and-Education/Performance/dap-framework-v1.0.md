@@ -1,7 +1,7 @@
 ---
 title: DAP Framework — Disciplinary Action Plan
 type: framework
-status: active
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Sharmila, Director — Education & People

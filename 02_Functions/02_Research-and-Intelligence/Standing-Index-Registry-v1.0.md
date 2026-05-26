@@ -1,7 +1,7 @@
 ---
 title: Standing Index Registry v1.0
 type: registry
-status: active
+status: living
 canon_version: v1.0
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
