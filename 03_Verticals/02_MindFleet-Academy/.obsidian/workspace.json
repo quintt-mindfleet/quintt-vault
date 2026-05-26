@@ -1,0 +1,217 @@
+{
+  "main": {
+    "id": "9843248070832706",
+    "type": "split",
+    "children": [
+      {
+        "id": "c8a0ceb4877fc9f7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea8e037d70859bdb",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6468c5a1dbe3f204",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6d84fc8f0b6a124",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8c75e52aef1fc1f5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "87dd4a715b36c582",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b061bb54b4a06330",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 223.5
+  },
+  "right": {
+    "id": "3c81efbed1cfae26",
+    "type": "split",
+    "children": [
+      {
+        "id": "69bc3df378e7a8ee",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0f1b39db8755eb4b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "42b7969d54050d09",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "d3eb39896f271fca",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "63c467cbba6ec655",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "f55ba92a54d8973c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ea8e037d70859bdb",
+  "lastOpenFiles": [
+    "00_Foundation/02_Hybrid-IP-Doctrine.md",
+    "04_Canon-Layer-C/Foundational-Frameworks/V1.1.1_AI-Risk-Periodic-Table.md",
+    "00_Foundation/03_Three-Layer-Canon-Composition.md",
+    "05_Legal-Documents/CSR-Sponsorship-Agreement-Template.md",
+    "01_Academy-Blueprint.md",
+    "00_Foundation/03_Three-Layer-Canon-Composition-v1.1.md",
+    "00_Foundation/04_SMART-Gatekeeping-Methodology.md",
+    "00_Foundation/05_Five-Year-Operating-Arc.md",
+    "06_Delivery-Toolkit/Hackathon-Design-Template.md",
+    "06_Delivery-Toolkit/Annual-Showcase-Playbook.md",
+    "_system/Canon-Decisions-Log.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V1.1.1_AI-Risk-Periodic-Table_Tier-2.md",
+    "_system/Canon-Cross-Reference-Map-v1.4.md",
+    "_system/Canon-Decisions-Log-v2.1.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.G3_Quintuple-Protocol-Stack_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.G2_Quintuple-Governance-Cycle_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.G1_Quintuple-Persona-Mesh_Tier-2.md",
+    "_system/Canon-Cross-Reference-Map-v1.3.md",
+    "_system/Canon-Decisions-Log-v2.0.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V3.2.3_IRDAI-Guidelines_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V3.2.2_RBI-Master-Direction_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V3.2.1_DPDPA-2023_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V3.1.1_Eight-Pillars_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions/T2.V2.4.1_Autonomous-Enterprise_Tier-2.md",
+    "04_Canon-Layer-C/Tier-2-Expansions",
+    "04_Canon-Layer-C/New folder",
+    "_system/Canon-Decisions-Log-v1.9.md",
+    "_system/Canon-Cross-Reference-Map-v1.2.md",
+    "03_Canon-Layer-B",
+    "New folder",
+    "02_Canon-Layer-A",
+    "04_Canon-Layer-C/Foundational-Frameworks",
+    "04_Canon-Layer-C/Priority-1-Frameworks",
+    "04_Canon-Layer-C",
+    "01_Workstreams"
+  ]
+}

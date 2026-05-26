@@ -1,0 +1,21 @@
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# Obsidian workspace cache (churns constantly; not canonical)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/.cache
+
+# Obsidian trash
+.trash/
+
+# Temp files
+*.tmp
+*~
