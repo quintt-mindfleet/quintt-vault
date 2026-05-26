@@ -553,7 +553,7 @@ The child documents below close the externalisation gap identified in §2.1 and 
 | P0 | [[Research-Cadence-and-Outputs-v1.0]] | Before first intelligence cycle begins | Founder + researchpod | `02_Functions/02_Research-and-Intelligence/` |
 | P0 | [[Standing-Index-Registry-v1.0]] | Before first Standing Index is authored | Founder + researchpod | `02_Functions/02_Research-and-Intelligence/` | ✅ AUTHORED 2026-05-26 |
 | P0 | [[Research-Briefing-Template-v1.0]] | Before first Cadence Briefing produced | Founder + researchpod | `08_Templates/` |
-| P0 | [[College-Customer-Intelligence-Index-v1.0]] | Before Academy sales outreach begins (imminent) | Founder + researchpod | `06_Research/04_Customer-Intelligence/` |
+| P0 | [[College-Customer-Intelligence-Index-v1.0]] | Before Academy sales outreach begins (imminent) | Founder + researchpod | `06_Research/04_Customer-Intelligence/` | ✅ AUTHORED 2026-05-26 |
 | **P1 — within 60–90 days** | | | | |
 | P1 | [[Distributor-Customer-Intelligence-Index-v1.0]] | Before Distributor OS sales pipeline formalises | Founder + researchpod | `06_Research/04_Customer-Intelligence/` |
 | P1 | [[Competitive-Intelligence-Protocol-v1.0]] | Once researchpod operative is in seat (cross-referenced as P1 in [[Strategy-Blueprint-v1.0]] §6) | Founder + researchpod + masterpod | `02_Functions/02_Research-and-Intelligence/` |
