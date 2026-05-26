@@ -1,9 +1,9 @@
 ---
 title: Standing Index Registry v1.0
 type: registry
-status: draft
+status: active
 canon_version: v1.0
-last_updated: 2026-05-26
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -51,11 +51,11 @@ This table is a **live tracker.** researchpod updates the Status, Last Maintaine
 | 2 | India-AI-Governance-Index-v1.0 | 2 — Regulatory Monitoring | Monthly | most-urgent regulatory | researchpod / [[legalpod]] (consumer) | 🟡 Not yet authored | — | — |
 | 3 | Vertical-Intelligence-Index — Distribution | 3 — Vertical Intelligence | Quarterly (monthly when active) | — | researchpod / [[masterpod]], [[salespod]] | 🟡 Not yet authored | — | — |
 | 4 | Vertical-Intelligence-Index — Education | 3 — Vertical Intelligence | Quarterly (monthly when active) | partly captured in [[Edu-OS-Reconnaissance-Methodology]] | researchpod | 🟡 Not yet authored | — | — |
-| 5 | College-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Weekly (active Academy sales cycle) | P0 — gated to before Academy sales outreach | researchpod / [[salespod]] | 🟡 Not yet authored | — | — |
+| 5 | College-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Weekly (active Academy sales cycle) | P0 — gated to before Academy sales outreach | researchpod / [[salespod]] | 🔵 Authored — awaiting trigger | — | — |
 | 6 | Distributor-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Biweekly (active Distributor OS sales) | P1 | researchpod / [[salespod]] | 🟡 Not yet authored | — | — |
 | 7 | State-Level-Education-Intelligence-Index-v1.0 | 5 — Edu-OS Reconnaissance | Monthly | P1 | researchpod (Edu OS Researcher operationally) | 🟡 Not yet authored | — | — |
 | 8 | Organisational-Pattern-Library-v1.0 | 7 — Organisational Learning | After each [[pmopod]] retrospective cycle | P2 — gated to first retrospective | researchpod (synthesises pmopod input) | 🟡 Not yet authored | — | — |
-**Status legend:** 🟡 Not yet authored · 🟢 Active (authored, maintained on cadence) · 🟠 Overdue (cadence missed — see §4.3) · ⚪ Dormant (domain/vertical de-activated — §5.4).
+**Status legend:** 🟡 Not yet authored · 🔵 Authored — awaiting activation trigger (cadence not started; see §5.1–§5.2) · 🟢 Active (authored, maintained on cadence) · 🟠 Overdue (cadence missed — see §4.3) · ⚪ Dormant (domain/vertical de-activated — §5.4).
 All indexes live under `06_Research/<domain-folder>/` per Blueprint Appendix B. This Registry, being the governing protocol rather than an intelligence artefact, lives in the Research function folder.
 ---
 ## §3 — THE COMMON STANDING-INDEX SCHEMA
@@ -75,7 +75,7 @@ consumers:
 ### 3.2 Index Body Structure
 Every Standing Index body has four mandatory sections in this order:
 **Header block** — domain, cadence, owner, consumers, last maintained, next due, maintenance status. A consumer reading the top of the file knows immediately how fresh the intelligence is.
-**§A — Current State.** The canonical claims table. This is the heart of the index: what is true in the domain right now.
+**§A — Current State.** The canonical claims table. This is the heart of the index: what is true in the domain right now. Customer and entity indexes may organise §A as a set of entity profiles rather than a flat claims table — the profile-oriented variant defined in §3.5. Both organisations satisfy the per-claim quality rules in §3.3.
 | Claim | Type | Confidence | Source | Date Established | Last Verified |
 |---|---|---|---|---|---|
 | [the claim] | Fact / Hypothesis | High / Medium / Low | [cited, dated source] | YYYY-MM-DD | YYYY-MM-DD |
@@ -93,6 +93,18 @@ Each Current-State claim and each Change Log entry must satisfy all five output 
 5. **Length calibrated** — claims are stated tightly; the index is not padded, and stale material is moved to the Change Log rather than left to inflate Current State.
 ### 3.4 Why a Shared Schema
 The alternative — letting each index define its own structure — was considered and rejected. Divergent structures make the eight indexes un-queryable as a set, fragment the retrieval pattern researchpod's KB routing depends on, and corrupt the Phase 6 fine-tuning corpus, where structural consistency is what lets a model learn the *shape* of Quintuple intelligence rather than memorising eight idiosyncratic formats. The schema is a one-time discipline that pays compounding returns.
+
+### 3.5 Current-State Organisation — Two Valid Variants
+
+The §A Current-State section admits two organisations. Both are canonical and both satisfy §3.3 in full; the choice is determined by what the index accumulates, not by author preference.
+
+**Claim-oriented (default).** §A is a single flat claims table per §3.2. Used by domain-state indexes — Market Intelligence, India-AI-Governance, Vertical Intelligence — where the index accumulates claims about an evolving external domain and no natural entity partitions the state.
+
+**Profile-oriented (variant).** §A is organised as a set of entity profiles — one per tracked entity (a college, a distributor, an institution) — each carrying its own claims block that satisfies §3.3 in full: every claim labelled Fact/Hypothesis, sourced, dated, confidence-declared. Used by Customer and entity indexes — College-Customer-Intelligence, Distributor-Customer-Intelligence — where the index accumulates intelligence about discrete, enumerable entities and the entity is the natural unit of retrieval and consumption by [[salespod]].
+
+The variant changes only the organisation of §A. The per-claim discipline (§3.3), the frontmatter (§3.1), the §B Change Log, §C Open Questions, §D Sources Registry, and the maintenance law (§4) are identical across both. An index using the profile-oriented organisation while preserving §3.3 at the claim level is schema-compliant.
+
+This variant was surfaced by the first concrete index authored under this Registry ([[College-Customer-Intelligence-Index-v1.0]]) and is folded in here so the schema documents both organisations rather than forcing entity intelligence into a flat table that fragments retrieval.
 ---
 ## §4 — MAINTENANCE PROTOCOL
 ### 4.1 Cadence Floors
@@ -139,5 +151,6 @@ The Registry's index set (§2) must stay synchronised with Blueprint Appendix B.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-26 | Initial authoring. Establishes the authoritative eight-index registry as a live-state tracker (§2); locks the common Standing-Index schema — frontmatter, four-section body (Current State / Change Log / Open Questions / Sources), and per-claim quality rules (§3); codifies the maintenance protocol with cadence-floors, the maintained-definition, the miss→notify→review escalation ladder, and staleness disclosure (§4); defines the index lifecycle from authoring gate through dormancy (§5); documents the Domain 6 no-index design and rationale (§6); sets Founder-only amendment authority with the live-state-update-is-not-a-version-bump rule (§7). Index set and cadences sourced from [[Research-and-Intelligence-Blueprint-v1.0]] Appendix B and §5.2. Authored draft pending Founder review for promotion to active. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
+| v1.0 | 2026-05-27 | Activated (draft→active). (1) Folded in §3.5 (Current-State Organisation — Two Valid Variants), acknowledging the profile-oriented §A organisation used by Customer/entity indexes (surfaced authoring [[College-Customer-Intelligence-Index-v1.0]]) alongside the default claim-oriented organisation; §3.3 per-claim rules and §3.2 four-section body unchanged; added a §3.2 §A pointer to §3.5. (2) Added 🔵 status-legend value (Authored — awaiting activation trigger) closing the gap between 🟡 and 🟢; updated §2 College row 🟡→🔵 to reflect that the index is authored as a template with activation gated to Academy outreach per §5.1–§5.2. canon_version held at v1.0 as first activation. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 ---
 *The governing instrument for researchpod's compounding C-layer contribution. When this Registry conflicts with [[Research-and-Intelligence-Blueprint-v1.0]] on the index set, the Blueprint wins; the Registry re-aligns.*

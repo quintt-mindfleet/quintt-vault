@@ -1,9 +1,9 @@
 ---
 title: Research Cadence and Outputs v1.0
 type: protocol
-status: draft
+status: active
 canon_version: v1.0
-last_updated: 2026-05-26
+last_updated: 2026-05-27
 owner: researchpod (Founder-held until Edu OS Researcher in seat)
 classification: Hybrid IP
 access: full-read-all-team

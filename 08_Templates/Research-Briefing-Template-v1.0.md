@@ -1,9 +1,9 @@
 ---
 title: Research Briefing Template v1.0
 type: template
-status: draft
+status: active
 canon_version: v1.0
-last_updated: 2026-05-26
+last_updated: 2026-05-27
 owner: researchpod (Founder-held until Edu OS Researcher in seat)
 classification: Open IP
 access: full-read-all-team

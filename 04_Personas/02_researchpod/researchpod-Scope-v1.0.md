@@ -3,9 +3,9 @@ title: researchpod Scope v1.0
 type: persona-charter
 persona_id: researchpod
 function_alignment: Research & Intelligence
-status: draft
+status: active
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -121,11 +121,11 @@ researchpod owns exactly seven intelligence domains per
 
 researchpod produces exactly three output types per [[Research-and-Intelligence-Blueprint-v1.0]] §3B. All three are formal function commitments:
 
-8. **Cadence Briefings:** Scheduled intelligence packages on fixed calendars — weekly (market signals scan), monthly (cross-domain synthesis), quarterly (strategic intelligence review). Missing a cadence is a function defect. Missing three consecutive cadences triggers a function review.
+1. **Cadence Briefings:** Scheduled intelligence packages on fixed calendars — weekly (market signals scan), monthly (cross-domain synthesis), quarterly (strategic intelligence review). Missing a cadence is a function defect. Missing three consecutive cadences triggers a function review.
 
-9. **Standing Indexes:** Living documents that accumulate intelligence within a domain over time. Updated on committed cadences. The compounding asset of the Research function. Eight Standing Indexes maintained per Appendix B of the Research Blueprint. A Standing Index that misses its maintenance cadence is flagged in the next weekly briefing.
+2. **Standing Indexes:** Living documents that accumulate intelligence within a domain over time. Updated on committed cadences. The compounding asset of the Research function. Eight Standing Indexes maintained per Appendix B of the Research Blueprint. A Standing Index that misses its maintenance cadence is flagged in the next weekly briefing.
 
-10. **Initiative Packages:** On-demand research responding to specific commissions via the §5.1 Commissioning Protocol. Produced for a single commissioning persona; not broadcast. Format: facts separated from hypotheses, sources cited and dated, confidence level declared, recommendation explicit where warranted.
+3. **Initiative Packages:** On-demand research responding to specific commissions via the Commissioning Protocol ([[Research-and-Intelligence-Blueprint-v1.0]] §5.1). Produced for a single commissioning persona; not broadcast. Format: facts separated from hypotheses, sources cited and dated, confidence level declared, recommendation explicit where warranted.
 
 ### 3.3 Explicitly Out of Scope
 
@@ -226,7 +226,7 @@ Domain 2 (Regulatory) Standing Index commits retain Founder review given downstr
 
 ### 5.2 Commission Response Mode
 
-**Trigger:** Commission received via the §5.1 Commissioning Protocol from any persona in the three-tier priority system. Trigger is the commission arriving in the queue.
+**Trigger:** Commission received via the Commissioning Protocol ([[Research-and-Intelligence-Blueprint-v1.0]] §5.1) from any persona in the three-tier priority system. Trigger is the commission arriving in the queue.
 
 **Input:**
 - The specific intelligence question posed in the commission brief
@@ -583,7 +583,7 @@ Domain 6 (Academic & Technical Research) — no Standing Index by design. Flag-l
 |---|---|
 | **Standing Index** | A living document that accumulates intelligence within a domain over time. Updated on a committed cadence. The compounding asset of the Research function. Not a report that gets filed. Eight maintained across the seven domains. |
 | **Cadence Briefing** | A scheduled intelligence package produced on a fixed calendar (weekly / monthly / quarterly) regardless of other demands. Missing a cadence is a function defect. |
-| **Initiative Package** | An on-demand research package produced for a specific commission via the §5.1 Commissioning Protocol. Routed only to the commissioning persona. |
+| **Initiative Package** | An on-demand research package produced for a specific commission via the Commissioning Protocol ([[Research-and-Intelligence-Blueprint-v1.0]] §5.1). Routed only to the commissioning persona. |
 | **Flag Level** | Domain 6 → ctopod handoff classifier. Awareness (logged, no action), Assess (ctopod technical review requested), Act (material implication, ctopod action recommended). |
 | **Confidence Level** | Declared on every non-trivial researchpod claim. High (multiple corroborating primary sources), Medium (single primary source or strong inference), Low (preliminary signal). |
 | **Commissioning Protocol** | Model B + three priority tiers + weekly capacity declaration + Founder override. The mechanism other personas use to request research from researchpod. §5.1 of [[Research-and-Intelligence-Blueprint-v1.0]]. |
@@ -611,6 +611,7 @@ output is treated as definitive without Founder calibration. Standard audit trai
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial charter authored. Establishes researchpod as Functional Specialist (service function) in Research & Intelligence. Canonical research authority held at L1 (Founder) at lock date; L2 Research Architect trajectory for incoming Edu OS Researcher over 12-18 months. Seven intelligence domains per [[Research-and-Intelligence-Blueprint-v1.0]] §3A. Three output types: Cadence Briefings (weekly/monthly/quarterly), Standing Indexes (eight across seven domains), Initiative Packages (on-commission via three-tier commissioning protocol). Four operating modes: Intelligence Production (cadence + Standing Index maintenance), Commission Response (Initiative Packages), Technical Handoff (Domain 6 flag-to-ctopod protocol), Organisational Learning (Domain 7 synthesis from pmopod retrospectives). Most extensive inter-persona interface map in the 13-persona network — standing interfaces with all 12 other personas documented. DPDPA processing: business contact information only (legitimate use basis); no private or sensitive individual data; no internal team HR data. Model: Qwen2.5-72B-Instruct on Mac Mini Pro (MLX runtime, Q4_K_M) — 72B justified by service function role (quality degradation here propagates across all 11 consuming personas). Corpus readiness threshold: 4 P0 child documents + Research Architect in seat for Domain 4/5 operations. Template fidelity to [[Persona-Charter-Template-v1.0]] v1.0. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
+| v1.0 | 2026-05-27 | Activated (draft→active). Forward-reference links to the four Research P0 child documents ([[Standing-Index-Registry-v1.0]], [[College-Customer-Intelligence-Index-v1.0]], [[Research-Cadence-and-Outputs-v1.0]], [[Research-Briefing-Template-v1.0]]) now resolve. Corrected §3.2 output-type list numbering (rendered 8/9/10 → 1/2/3; markdown auto-continuation artefact from the §3.1 domain list). Corrected the dangling "§5.1 Commissioning Protocol" self-reference to anchor explicitly to [[Research-and-Intelligence-Blueprint-v1.0]] §5.1. Corrections only; no scope or doctrine amendment; canon_version held at v1.0 as first activation. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 
 ---
 
