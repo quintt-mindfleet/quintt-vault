@@ -1,7 +1,7 @@
 ---
 title: Authoring Workload Tracker
 type: system-document
-status: live
+status: living
 canon_version: v1.2
 last_updated: 2026-05-11
 owner: Founder

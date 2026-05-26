@@ -1,7 +1,7 @@
 ---
 title: Naming Conventions
 type: system-document
-status: live (deferred naming)
+status: living
 canon_version: v1.0
 last_updated: 2026-05-10
 owner: Founder
