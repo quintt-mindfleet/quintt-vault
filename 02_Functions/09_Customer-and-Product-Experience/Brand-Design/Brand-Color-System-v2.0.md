@@ -1,7 +1,7 @@
 ---
 title: Quintuple Technology & MindFleet — Brand Color System v2.0 (Canonical)
 type: brand-design
-status: migrated-review-pending
+status: locked
 canon_version: v2.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/32876485bdd681b7ad9dec84773247a4

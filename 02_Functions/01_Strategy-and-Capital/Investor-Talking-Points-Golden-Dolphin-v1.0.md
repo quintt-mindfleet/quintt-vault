@@ -1,7 +1,7 @@
 ---
 title: Investor Talking Points — Quintuple Tech × Golden Dolphin Finance
 type: strategic-intel
-status: migrated-review-pending
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/33376485bdd681309141ed93b336ed7a

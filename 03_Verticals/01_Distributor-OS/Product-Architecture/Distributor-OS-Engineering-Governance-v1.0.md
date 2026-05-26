@@ -1,7 +1,7 @@
 ---
 title: Distributor OS — Engineering Governance
 type: vertical-kb
-status: migrated-review-pending
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/31976485bdd681abb24ad90e2e671a35

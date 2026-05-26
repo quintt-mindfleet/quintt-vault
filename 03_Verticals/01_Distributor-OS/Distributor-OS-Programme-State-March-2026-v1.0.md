@@ -1,7 +1,7 @@
 ---
 title: Distributor OS — Programme Architecture & Build State (March 2026 Snapshot)
 type: vertical-kb
-status: migrated-review-pending
+status: archived
 canon_version: v1.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/32476485bdd681409d53e9b16b17a828

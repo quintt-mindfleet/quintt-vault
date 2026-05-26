@@ -1,7 +1,7 @@
 ---
 title: Statutory Compliance Audit — Quintuple Technology Private Limited
 type: audit
-status: active
+status: living
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Anand Ganesan, Founder & MD
