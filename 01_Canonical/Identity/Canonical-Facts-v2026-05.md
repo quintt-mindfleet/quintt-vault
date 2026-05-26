@@ -2,6 +2,7 @@
 title: Canonical Facts — May 2026
 type: canonical-facts
 status: living
+version: v1.1.1
 canon_version: v1.1.1
 last_updated: 2026-05-25
 supersedes: AG-Second-Brain/business/* (4 stale files, April 2026) ; any conflicting capital figures in identity docs

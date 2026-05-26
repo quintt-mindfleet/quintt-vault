@@ -2,6 +2,7 @@
 title: Distributor OS — Runbook Standard
 type: operational-runbook
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/31976485bdd681beada9cf6569e58126

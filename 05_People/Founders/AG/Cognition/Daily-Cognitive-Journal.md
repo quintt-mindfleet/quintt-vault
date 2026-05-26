@@ -2,6 +2,7 @@
 title: AG — Daily Cognitive Journal
 type: personal-record
 status: living
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/cognition/Daily-Cognitive-Journal.md (v1.0, April 2026)

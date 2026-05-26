@@ -2,6 +2,7 @@
 title: Domain Intelligence Council — Master Architecture
 type: architectural-decision-record
 status: locked
+version: v1.0.1
 canon_version: v1.0.1
 last_updated: 2026-05-26
 owner: Anand Ganesan, Founder & MD

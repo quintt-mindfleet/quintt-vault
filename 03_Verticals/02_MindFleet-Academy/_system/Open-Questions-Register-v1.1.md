@@ -2,6 +2,7 @@
 title: Open Questions Register
 type: system-document
 status: living
+version: v1.1
 canon_version: v1.1
 last_updated: 2026-05-10
 owner: Founder

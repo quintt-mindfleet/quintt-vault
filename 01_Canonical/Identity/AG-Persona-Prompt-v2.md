@@ -2,6 +2,7 @@
 title: AG — Persona Prompt
 type: canonical-identity-document
 status: locked
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/_system/AG-Persona-Prompt.md (v1.0)

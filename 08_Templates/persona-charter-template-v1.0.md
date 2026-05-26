@@ -2,6 +2,7 @@
 title: Persona Charter Template v1.0
 type: template
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Anand Ganesan (Founder & MD)

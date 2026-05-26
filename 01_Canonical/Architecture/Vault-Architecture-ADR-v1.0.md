@@ -2,6 +2,7 @@
 title: Vault Architecture ADR v1.0
 type: architectural-decision-record
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)

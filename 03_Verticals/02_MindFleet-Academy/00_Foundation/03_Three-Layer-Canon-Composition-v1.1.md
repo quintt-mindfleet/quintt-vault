@@ -2,6 +2,7 @@
 title: Three-Layer Canon Composition
 type: foundation-document
 status: locked
+version: v1.1
 canon_version: v1.1
 last_updated: 2026-05-11
 owner: Founder

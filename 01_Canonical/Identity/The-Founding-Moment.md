@@ -2,6 +2,7 @@
 title: The Founding Moment
 type: canonical-identity-document
 status: locked
+version: v2.0
 mutability: append-only
 canon_version: v2.0
 last_updated: 2026-05-21

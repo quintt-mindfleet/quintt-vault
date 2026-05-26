@@ -2,6 +2,7 @@
 title: AG — Cognitive Profile
 type: canonical-identity-document
 status: locked
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/identity/AG-Cognitive-Profile.md (v1.0, April 2026)

@@ -2,6 +2,7 @@
 title: SMART Gatekeeping Methodology
 type: foundation-document
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-10
 owner: Founder + Education Lead

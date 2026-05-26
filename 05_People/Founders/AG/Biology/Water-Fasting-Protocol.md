@@ -2,6 +2,7 @@
 title: AG — Water Fasting Protocol
 type: personal-record
 status: locked
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/biology/Water-Fasting-Protocol.md (v1.0, April 2026)

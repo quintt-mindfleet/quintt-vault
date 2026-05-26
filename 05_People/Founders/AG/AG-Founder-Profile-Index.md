@@ -2,6 +2,7 @@
 title: AG — Founder Profile Index
 type: map-of-content
 status: living
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/biology + cognition (folder concept, April 2026)

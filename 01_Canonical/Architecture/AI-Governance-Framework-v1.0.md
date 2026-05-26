@@ -2,6 +2,7 @@
 title: AI Governance Framework v1.0
 type: canonical-architecture-document
 status: living
+version: v1.0.2
 canon_version: v1.0.2
 last_updated: 2026-05-25
 owner: Anand Ganesan (Founder & MD)

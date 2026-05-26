@@ -2,6 +2,7 @@
 title: Engineering and Technology Blueprint v1.0
 type: function-blueprint
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-21
 owner: Anand Ganesan (Founder & MD)

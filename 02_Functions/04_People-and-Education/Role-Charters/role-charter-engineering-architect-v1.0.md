@@ -2,6 +2,7 @@
 title: Role Charter — Engineering Architect
 type: role-charter
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
 person: Manoprathaban S

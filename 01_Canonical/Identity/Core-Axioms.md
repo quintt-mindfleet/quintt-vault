@@ -2,6 +2,7 @@
 title: AG — Core Axioms
 type: canonical-identity-document
 status: locked
+version: v2.1
 canon_version: v2.1
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/identity/Core-Axioms.md (v1.0, April 2026)

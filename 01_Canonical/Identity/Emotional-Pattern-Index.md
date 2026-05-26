@@ -2,6 +2,7 @@
 title: Emotional Pattern Index
 type: canonical-identity-document
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/cognition/Emotional-Pattern-Index.md (v1.0, April 2026)

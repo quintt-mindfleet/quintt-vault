@@ -2,6 +2,7 @@
 title: Quintuple POSH Policy
 type: policy
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Sharmila, Director — Education & People

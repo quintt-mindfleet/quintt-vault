@@ -2,6 +2,7 @@
 title: Version Control Discipline
 type: system-document
 status: living
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-10
 owner: Founder

@@ -2,6 +2,7 @@
 title: Distributor OS — Data Model & Canonical RLS Pattern
 type: vertical-kb
 status: living
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-21
 migrated_from: https://www.notion.so/31976485bdd6813c969dedc58938e7eb

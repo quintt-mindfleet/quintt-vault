@@ -2,6 +2,7 @@
 title: I = MC² — The Cognitive Equation
 type: canonical-architecture-document
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/frameworks/I-equals-MC2.md (v1.0, April 2026)

@@ -3,6 +3,7 @@ title: Quintuple HR Foundation Blueprint
 subtitle: The Quintuple Five — Comprehensive HR Architecture, from Founding Layer to Workforce Capacity
 type: canonical-document
 status: locked
+version: v1.2
 canon_version: v1.2
 last_updated: 2026-05-17
 owner: Founder (Anand Ganesan) + Director — Education & People (Sharmila)

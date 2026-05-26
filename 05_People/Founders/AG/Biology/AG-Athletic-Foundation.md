@@ -2,6 +2,7 @@
 title: AG — Athletic Foundation
 type: personal-record
 status: locked
+version: v2.0
 canon_version: v2.0
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/biology/AG-Athletic-Foundation.md (v1.0, April 2026)

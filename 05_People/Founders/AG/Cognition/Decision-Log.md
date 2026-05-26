@@ -2,6 +2,7 @@
 title: AG — Decision Log
 type: personal-record
 status: living
+version: v2.1
 canon_version: v2.1
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain/cognition/Decision-Log.md (v1.0, April 2026)

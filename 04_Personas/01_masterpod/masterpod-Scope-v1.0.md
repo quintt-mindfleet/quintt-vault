@@ -4,6 +4,7 @@ type: persona-charter
 persona_id: masterpod
 function_alignment: Strategy & Capital
 status: locked
+version: v1.0.2
 canon_version: v1.0.2
 last_updated: 2026-05-25
 owner: Anand Ganesan (Founder & MD)

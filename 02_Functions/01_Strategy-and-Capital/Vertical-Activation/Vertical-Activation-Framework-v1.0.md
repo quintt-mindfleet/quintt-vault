@@ -2,6 +2,7 @@
 title: Vertical Activation Framework v1.0
 type: child-document
 status: locked
+version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-25
 owner: Anand Ganesan (Founder & MD)

@@ -2,6 +2,7 @@
 title: AG — Second Brain Index
 type: map-of-content
 status: living
+version: v2.1
 canon_version: v2.1
 last_updated: 2026-05-21
 supersedes: AG-Second-Brain (monolithic folder concept, April 2026)
