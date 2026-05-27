@@ -3,7 +3,7 @@ title: Cowork Operating Protocol v1.0
 type: sop
 status: draft
 canon_version: v1.0
-version: v1.0
+version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -45,9 +45,8 @@ your commit. This happened on 2026-05-27 — a locked canonical ADR was dropped 
 because it existed in history. **Stage each file explicitly: `git add "<exact/path>"`.** One consequence:
 commit granularity is whatever you explicitly stage — prefer per-logical-change commits.
 
-**A3 — Lock-file recovery is a known, expected friction.** Under the sandbox mount, git's own cleanup can
-leave a stale 0-byte `.git/HEAD.lock` or `.git/index.lock`. When a commit fails on a lock, the recovery is
-deterministic — surface this one-liner to the Founder to run in Terminal, then continue:
+**A3 — Git is Founder-executed; Cowork performs file edits only.** Under the sandbox bindfs mount, git cannot unlink `.git/` lock entries — every git operation creates an unclearable `index.lock`. Therefore Cowork edits files (Edit/Write work correctly across the mount) and supplies exact git commands; the Founder runs all `git add`/`commit` from the Mac Terminal. Cowork never attempts git from the sandbox. (Original lock-file recovery one-liner retained below for the rare manual case.)
+
 ```
 rm "<vault>/.git/HEAD.lock"; rm "<vault>/.git/index.lock" 2>/dev/null; \
 cd "<vault>" && git add "<exact/path>" && git commit -m "<message>"
@@ -146,6 +145,7 @@ Build resumes at: <where>. Blocked-on (if any): <gate>.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | A3 amended: git is Founder-executed (bindfs unlink constraint confirmed as permanent, not occasional). Cowork edits files; Founder runs git. | Founder |
 | v1.0 | 2026-05-27 | Initial protocol. Codifies Part A standing rules (vault-root discipline; targeted-adds-only after the `git add -A` deletion near-miss; lock-file recovery pattern; never hand-edit the index; per-batch reasoned commits; Founder-only actions; flag-don't-guess; gate respect; verify-before-done) and Part B mandatory structured end-of-run report with self-verifying state-delta arithmetic. Derived from the Vault-Architecture-ADR reconciliation run. | Founder (Anand Ganesan) |
 
 ---
