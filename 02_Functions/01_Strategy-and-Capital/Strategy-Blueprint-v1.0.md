@@ -1,9 +1,10 @@
 ---
 title: Strategy Blueprint v1.0
 type: function-blueprint
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-21
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
