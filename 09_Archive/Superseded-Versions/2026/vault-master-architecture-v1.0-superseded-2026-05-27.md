@@ -3,6 +3,7 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: superseded
+version: v1.0
 superseded_by:
   - "[[Vault-Master-Architecture-v1.1]]"
 canon_version: v1.0
