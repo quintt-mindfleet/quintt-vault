@@ -2,9 +2,9 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-21
+version: v1.0.1
+canon_version: v1.0.1
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -13,7 +13,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: Quintuple-KB/07_Operations/Project-Tracking/Master-P0-P1-P2-Action-Register-v1.0.md
 tags: [project-tracking, action-register, pmo, p0, p1, p2, vault-completion]
 ---
@@ -129,6 +129,14 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 | designpod | Customer & Product Experience | P0 |
 | ethicspod | — | 🟡 Missing |
 | coopod / Thaarai | — | 🟡 Missing |
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
+
+---
 
 ## Open items for v1.1
 

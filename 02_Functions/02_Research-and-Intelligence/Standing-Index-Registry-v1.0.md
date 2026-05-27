@@ -2,8 +2,8 @@
 title: Standing Index Registry v1.0
 type: registry
 status: living
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -17,7 +17,7 @@ parent_document:
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
   - "[[researchpod-Scope-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[I-equals-MC2]]"
   - "[[Domain-Intelligence-Council-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/02_Research-and-Intelligence/Standing-Index-Registry-v1.0.md
@@ -62,7 +62,7 @@ All indexes live under `06_Research/<domain-folder>/` per Blueprint Appendix B. 
 ## §3 — THE COMMON STANDING-INDEX SCHEMA
 Every Standing Index inherits the structure below. The schema is not optional house style — it is the precondition for the eight indexes to function as one coherent, queryable, fine-tunable corpus rather than eight divergent documents. An index that does not follow this schema is returned for alignment.
 ### 3.1 Index Frontmatter
-Every Standing Index carries standard [[Vault-Master-Architecture-v1.0]] §8 frontmatter, plus these index-specific fields:
+Every Standing Index carries standard [[Vault-Master-Architecture-v1.1]] §8 frontmatter, plus these index-specific fields:
 ```yaml
 type: standing-index
 domain: [1-7]
@@ -130,7 +130,7 @@ On authoring, the index moves `status: draft → active`, `maintenance_status: a
 ### 5.3 Cadence-Raising
 When an index enters active consumption (e.g., an active sales motion), its cadence rises from floor to active rate. The change is logged in the index's §B Change Log and reflected in the Registry's Cadence column with the active rate noted. It reverts to floor when the active motion ends.
 ### 5.4 Retirement / Dormancy
-When a domain or vertical de-activates, its index moves to ⚪ Dormant — **not deleted.** It is preserved (and, if superseded, archived per [[Vault-Master-Architecture-v1.0]] supersession rules), because the accumulated intelligence retains value and the vertical may reactivate. A dormant index carries no live cadence and triggers no escalation.
+When a domain or vertical de-activates, its index moves to ⚪ Dormant — **not deleted.** It is preserved (and, if superseded, archived per [[Vault-Master-Architecture-v1.1]] supersession rules), because the accumulated intelligence retains value and the vertical may reactivate. A dormant index carries no live cadence and triggers no escalation.
 ---
 ## §6 — DOMAIN 6 EXCLUSION
 Domain 6 (Academic & Technical Research) has **no Standing Index by design.** It produces flag-level handoffs — Awareness / Assess / Act — to [[ctopod]] per Blueprint §5.6. The canonical store of technical-adoption decisions sits in `02_Functions/03_Engineering-and-Technology/`, not in a research index.
@@ -152,6 +152,7 @@ The Registry's index set (§2) must stay synchronised with Blueprint Appendix B.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-26 | Initial authoring. Establishes the authoritative eight-index registry as a live-state tracker (§2); locks the common Standing-Index schema — frontmatter, four-section body (Current State / Change Log / Open Questions / Sources), and per-claim quality rules (§3); codifies the maintenance protocol with cadence-floors, the maintained-definition, the miss→notify→review escalation ladder, and staleness disclosure (§4); defines the index lifecycle from authoring gate through dormancy (§5); documents the Domain 6 no-index design and rationale (§6); sets Founder-only amendment authority with the live-state-update-is-not-a-version-bump rule (§7). Index set and cadences sourced from [[Research-and-Intelligence-Blueprint-v1.0]] Appendix B and §5.2. Authored draft pending Founder review for promotion to active. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 | v1.0 | 2026-05-27 | Activated (draft→active). (1) Folded in §3.5 (Current-State Organisation — Two Valid Variants), acknowledging the profile-oriented §A organisation used by Customer/entity indexes (surfaced authoring [[College-Customer-Intelligence-Index-v1.0]]) alongside the default claim-oriented organisation; §3.3 per-claim rules and §3.2 four-section body unchanged; added a §3.2 §A pointer to §3.5. (2) Added 🔵 status-legend value (Authored — awaiting activation trigger) closing the gap between 🟡 and 🟢; updated §2 College row 🟡→🔵 to reflect that the index is authored as a template with activation gated to Academy outreach per §5.1–§5.2. canon_version held at v1.0 as first activation. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 ---
 *The governing instrument for researchpod's compounding C-layer contribution. When this Registry conflicts with [[Research-and-Intelligence-Blueprint-v1.0]] on the index set, the Blueprint wins; the Registry re-aligns.*

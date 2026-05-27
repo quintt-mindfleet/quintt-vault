@@ -2,9 +2,9 @@
 title: MindFleet Architecture Rules v1.0
 type: canonical-document
 status: living
-version: v1.0.2
-canon_version: v1.0.2
-last_updated: 2026-05-25
+version: v1.0.3
+canon_version: v1.0.3
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -24,7 +24,7 @@ persona_routing:
   - ethicspod
   - coopod
 related:
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[8-Layer-Architecture]]"
   - "[[LCM-Architecture]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -416,7 +416,7 @@ The exception — a fundamental architectural flaw that prevents scaling beyond 
 
 **Rule:** No code is written for a new persona pod, feature, or integration before the build specification, prompt architecture, and execution structure are documented and Founder-reviewed.
 
-**Rationale:** Code without specification produces artifacts that are architecturally coherent to the developer and opaque to everyone else — including future versions of the developer six months later. In a vault-first architecture (per [[Vault-Master-Architecture-v1.0]]), code is downstream of doctrine. The vault document is written first; the code implements the vault document. Improvising code before the vault document creates an orphan artifact that has no canonical parent.
+**Rationale:** Code without specification produces artifacts that are architecturally coherent to the developer and opaque to everyone else — including future versions of the developer six months later. In a vault-first architecture (per [[Vault-Master-Architecture-v1.1]]), code is downstream of doctrine. The vault document is written first; the code implements the vault document. Improvising code before the vault document creates an orphan artifact that has no canonical parent.
 
 This rule is the Build-to-Blueprint Discipline (per Engineering & Technology Blueprint §5.2) stated as a non-negotiable constraint.
 
@@ -504,6 +504,7 @@ Full developer/operator liability framework: [[AI-Governance-Framework-v1.0]] §
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 | v1.0.2 | 2026-05-25 | Three additive amendments: (1) §1.4 Two-Layer Architecture Note added — clarifies engineering/operational layer relationship with [[AI-Governance-Framework-v1.0]] §5 legal/governance layer; (2) Rule 7A Governance Independence added to Part A — codifies ethicspod structural independence into the rules document (was previously encoded only in persona charters); (3) §6 RULES AS LEGAL DEFENCE added — maps rules to legal liability protection and developer/operator distinction. Zero existing rules modified. Zero existing content removed. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0.1 | 2026-05-25 | Status promoted from `draft` to `active` following Batch 6 reconciliation review. Content unchanged from v1.0. Closes upstream references in [[masterpod-Scope-v1.0]] §4.1, [[Engineering-and-Technology-Blueprint-v1.0]] §6.2, [[Legal-and-Governance-Blueprint-v1.0]] §L6, and [[Fundraising-Strategy-Framework-v1.0]] §6.1. Confirmed via full-file read 2026-05-25 that all 18 rules, both enforcement parts, amendment protocol, and exception protocol are intact and authoritative. | Founder (Anand Ganesan) |
 | v1.0 | 2026-05-21 | Initial canonical document. Establishes 18 non-negotiable architecture rules in two parts: Part A (Rules 1–7) — AI OS Governance Rules governing agent behaviour, memory scoping, audit trails, escalation paths, and state recovery; Part B (Rules 8–18) — Platform Engineering Rules governing shared-resource safety, approved-execution integrity, frontend/backend discipline, API gateway governance, cost predictability, multi-tenancy architecture, pricing architecture, PMF-gated architectural change, and build-to-specification discipline. Rules 1–7 locked from MindFleet for Quintuple build session (2026-05-21). Rules 8–18 generalised from Distributor OS engineering constraints (original source: AG Cognitive Performance OS context) to platform-wide applicability. Enforcement ownership assigned to ethicspod (Part A) and ctopod (Part B). Founder-only amendment authority. Exception protocol established. | Founder (Anand Ganesan) — authored with AI Chief Architect function |

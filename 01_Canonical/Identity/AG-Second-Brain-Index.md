@@ -2,9 +2,9 @@
 title: AG — Second Brain Index
 type: map-of-content
 status: living
-version: v2.1
-canon_version: v2.1
-last_updated: 2026-05-21
+version: v2.1.1
+canon_version: v2.1.1
+last_updated: 2026-05-27
 supersedes: AG-Second-Brain (monolithic folder concept, April 2026)
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -119,7 +119,7 @@ Founder + chropod access only. The entry point is [[AG-Founder-Profile-Index]].
 | Original file | Disposition |
 |---|---|
 | `_system/AG-Persona-Prompt.md` (v1.0) | **Dropped** → superseded by [[AG-Persona-Prompt-v2]]. Archived to `09_Archive/Superseded-Versions/2026/`. |
-| `_system/Vault-Architecture.md` | **Dropped** → superseded by [[Vault-Master-Architecture-v1.0]]. Weekly Founder Audit template preserved inside [[Daily-Cognitive-Journal]]. Archived to `09_Archive/`. |
+| `_system/Vault-Architecture.md` | **Dropped** → superseded by [[Vault-Master-Architecture-v1.1]]. Weekly Founder Audit template preserved inside [[Daily-Cognitive-Journal]]. Archived to `09_Archive/`. |
 | `_system/ChatGPT-Memory-Extraction.md` | **Archived** → `09_Archive/Historical-Conversations/`. Method is historical; the principle is captured in [[The-Founding-Moment]]. |
 | `business/*` (4 stale files) | **Not regenerated** → folded into forthcoming `Canonical-Facts` (single source of truth for company facts). Reason: no verified current data; regenerating would fabricate. |
 | `conversations/*` | **Archived** → `09_Archive/Historical-Conversations/`. |
@@ -131,6 +131,7 @@ Founder + chropod access only. The entry point is [[AG-Founder-Profile-Index]].
 | Version | Date | Change |
 |---|---|---|
 | v2.0 | 2026-05-21 | Created. Replaces the monolithic AG Second Brain folder with a navigable map across the Canonical / Closed-People IP boundary. |
+| v2.1.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). |
 | v2.1 | 2026-05-21 | Placement callout for Founder-Risk-Model / Emotional-Pattern-Index updated from "open" to "resolved" — Vault Master §6.2 locks both to `01_Canonical/Identity/`. |
 
 ---

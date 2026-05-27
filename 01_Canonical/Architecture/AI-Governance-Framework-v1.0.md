@@ -2,9 +2,9 @@
 title: AI Governance Framework v1.0
 type: canonical-architecture-document
 status: living
-version: v1.0.2
-canon_version: v1.0.2
-last_updated: 2026-05-25
+version: v1.0.3
+canon_version: v1.0.3
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 co_authors:
   - legalpod (legal/regulatory sections)
@@ -18,7 +18,7 @@ persona_routing:
   - all-personas
 related:
   - "[[MindFleet-Architecture-Rules-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
   - "[[Autonomous-Enterprise]]"
   - "[[I-equals-MC2]]"
@@ -614,8 +614,9 @@ This Framework is the governance mandate that all other canonical architecture d
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 | v1.0.2 | 2026-05-25 | §1.4 Two-Layer Architecture Note added — clarifies legal/governance layer relationship with [[MindFleet-Architecture-Rules-v1.0]] Part A engineering/operational layer. Resolves the structural conflict between two "Seven Rules" canons: each document operates at a distinct layer; neither supersedes the other. Zero existing content modified. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
-| v1.0.1 | 2026-05-25 | Status promoted from `draft` to `active` following Batch 7 reconciliation review. Content unchanged from v1.0. Closes upstream dependencies in [[masterpod-Scope-v1.0]] §10.4 (Corpus Readiness Threshold / deployment gate), [[Legal-and-Governance-Blueprint-v1.0]] §L6, [[Fundraising-Strategy-Framework-v1.0]] §6.1 (Series A milestone gating item), and all 13 persona charters' §9 Governance Interface references. Confirmed via full-file read 2026-05-25 that all 10 sections, three appendices, per-persona DPDPA register, per-persona Tier 1/2/3 matrix, three consent disclosure templates, Two-Gate Charter Review protocol, Cascade Effect protocol, and Incident Response protocol are intact. **Flagged but not resolved:** Structural conflict between this Framework's §5 (Seven Architecture Governance Rules) and [[MindFleet-Architecture-Rules-v1.0]] Part A (Rules 1–7) — both documents claim authoritative seven-rule definitions with partial overlap (Rules 1, 2, 5 align; Rules 3, 4, 6, 7 differ). Resolution requires a dedicated Founder reconciliation batch. Frontmatter `related:` still carries [[Vault-Master-Architecture-v1.0]] which remains missing on disk — to be addressed when that document is authored. | Founder (Anand Ganesan) |
+| v1.0.1 | 2026-05-25 | Status promoted from `draft` to `active` following Batch 7 reconciliation review. Content unchanged from v1.0. Closes upstream dependencies in [[masterpod-Scope-v1.0]] §10.4 (Corpus Readiness Threshold / deployment gate), [[Legal-and-Governance-Blueprint-v1.0]] §L6, [[Fundraising-Strategy-Framework-v1.0]] §6.1 (Series A milestone gating item), and all 13 persona charters' §9 Governance Interface references. Confirmed via full-file read 2026-05-25 that all 10 sections, three appendices, per-persona DPDPA register, per-persona Tier 1/2/3 matrix, three consent disclosure templates, Two-Gate Charter Review protocol, Cascade Effect protocol, and Incident Response protocol are intact. **Flagged but not resolved:** Structural conflict between this Framework's §5 (Seven Architecture Governance Rules) and [[MindFleet-Architecture-Rules-v1.0]] Part A (Rules 1–7) — both documents claim authoritative seven-rule definitions with partial overlap (Rules 1, 2, 5 align; Rules 3, 4, 6, 7 differ). Resolution requires a dedicated Founder reconciliation batch. Frontmatter `related:` still carries [[Vault-Master-Architecture-v1.1]] which remains missing on disk — to be addressed when that document is authored. | Founder (Anand Ganesan) |
 | v1.0 | 2026-05-22 | Initial Framework authored. Establishes nine sections: Scope and Application (Layer A + Layer B governance coverage); India's AI Regulatory Landscape (DPDPA 2023 as primary operative regulation; IT Act intermediary applicability pending law firm assessment; MEITY framework alignment; sectoral regulations for active and planned verticals; anticipated India AI Act — framework designed to accommodate); AI Liability Framework (developer-operator-user three-tier chain; liability allocation table; governance-first architecture as legal defence mechanism); Responsible AI Doctrine (five commitments: transparency at output level, HITL for consequential decisions, chartered scope without drift, data minimisation and consent discipline, compounding without compromise; three explicit non-commitments: zero errors, zero bias, autonomous decision-making); The Seven Architecture Governance Rules (Rule 1: immutable audit log before action; Rule 2: HITL for Tier 2/3; Rule 3: chartered scope no expansion; Rule 4: consent basis before personal data processing; Rule 5: source citation for all non-trivial claims; Rule 6: confidence level declaration; Rule 7: Closed IP excluded from Qdrant, explicit Founder authorisation required); Data Processing by AI Personas DPDPA Framework (consent framework for AI processing; four data subject categories with consent instruments; AI processing disclosure language templates; Qdrant retention and erasure protocol); Persona Governance Specifications (cross-persona HITL summary for all 13 personas; DPDPA consent basis cross-reference); Governance Review and Enforcement (two-gate review for charter locks: legalpod DPDPA review + ethicspod governance architecture review; runtime audit monitoring v1.0/v2.0 protocol; incident response; ethicspod's non-overridable position); Amendment Protocol (section-by-section authority; trigger events; cascade effect). This Framework is the hard dependency for ethicspod persona pod deployment. All 13 persona charters' §9 sections reference this Framework as primary governance mandate. Vault path: `01_Canonical/Architecture/`. Not a function blueprint — canonical architecture document with Founder-only amendment authority (except §2, §3, §6 requiring legalpod authorship and law firm review). | Founder (Anand Ganesan) — legal/regulatory sections authored by legalpod; doctrine sections authored by Founder; ethicspod operational requirements inform §8 review trigger definitions |
 
 ---
