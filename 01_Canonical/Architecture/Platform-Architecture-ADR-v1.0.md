@@ -4,7 +4,9 @@ type: architectural-decision-record
 status: draft
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-27
+last_updated: 2026-05-28
+content_revisions:
+  - "2026-05-28-A: §4.2 rescoped from sub-ADR inventory (Phase-5 P1) to Phase-6 deferral rationale. §3.5 reframed from commissioning to governance mechanism. §6.3 gating rewritten — sub-ADR pre-conditioning removed; Phase-5 Engineering P1 items (P1-018 to P1-021) retained. §6.4 explicit boundary expanded with Phase-6 deferral rationale per phase-ordering discipline."
 owner: Anand Ganesan (Founder & MD)
 co_authors:
   - Mano (Engineering Architect, L3 — functional CTO scope per Engineering Blueprint §4.2)
@@ -202,38 +204,46 @@ This ADR (Platform-Architecture-ADR-v1.0) is canonical. All sub-ADRs in §4 are 
 
 **4.5 — How an ADR is amended.** Per [[Vault-Master-Architecture-v1.1]] §8.1, ADRs are `locked` (frozen content); any change is a patch-bump (v1.0 → v1.0.1) or a minor/major version increment per §7.2 of this ADR. Amendments require a CHANGELOG entry and a git commit per [[Cowork-Operating-Protocol-v1.0]] A1 + A10.
 
-### 3.5 Decision 5 — Sub-ADRs governed by this umbrella
+### 3.5 Decision 5 — Sub-ADR governance mechanism
 
-**Decision.** This ADR explicitly **commissions and governs** a named set of sub-ADRs that implement specific platform-architecture concerns. Sub-ADRs inherit this umbrella's principles; they cannot contradict it. Where a sub-ADR appears to require a contradiction, this umbrella is amended first, then the sub-ADR is authored.
+**Decision.** This ADR establishes the **governance mechanism** by which sub-ADRs inherit, extend, and are bounded by this umbrella's principles. A sub-ADR cannot contradict any principle locked in §3.1–§3.4; where a sub-ADR appears to require a contradiction, this umbrella is amended first, then the sub-ADR is authored.
 
-The inventory of sub-ADRs is §4. New sub-ADRs may be commissioned by amendment to this umbrella; the registration appears in §4.2.
+The mechanism: sub-ADRs reference this ADR as parent governance; they carry their own Status, Context, Decisions, Alternatives, and Consequences sections per the ADR discipline in §3.4; on lock they are cross-referenced into §4.1 of this umbrella. New sub-ADRs are commissioned by amendment to this umbrella at the time they are scoped — registered in §4.2 at Phase-6 initiation per the deferral rationale in §4.2. The locked precedent for this mechanism is [[Vector-Memory-Architecture-ADR-v1.0]] (§4.1).
 
 ---
 
 ## §4 — SUB-ADRS GOVERNED BY THIS UMBRELLA
 
-### 4.1 Locked sub-ADRs
+### 4.1 Locked sub-ADRs (precedent)
 
 | Sub-ADR | Status | Scope |
 |---|---|---|
 | [[Vector-Memory-Architecture-ADR-v1.0]] | **Locked** (v1.0.1) | Qdrant as vector database; schema conventions for persona pod memory; retention and versioning rules. |
 
-This is the locked precedent. Future sub-ADRs follow the same format and lock cadence.
+[[Vector-Memory-Architecture-ADR-v1.0]] is the locked precedent for sub-ADR governance: scoped independently, authored and locked separately, cross-referenced back into this umbrella. Phase-6 sub-ADRs follow the same format, lock cadence, and cross-referencing discipline — they are commissioned at Phase-6 initiation per §4.2 and appear here (§4.1) only once locked.
 
-### 4.2 Queued sub-ADRs
+### 4.2 Sub-ADR commissioning (Phase 6)
 
-Authored in the sequence below. Each is added to the [[Master-P0-P1-P2-Action-Register-v1.0]] as a new row at the time of register update following this ADR's lock (see §3 of the Cowork write packet that lands this ADR).
+Sub-ADR commissioning is **Phase-6 work**, gated on vault completion and the Phase-5/6 bridge Cowork full-vault scan.
 
-| # | Sub-ADR | Priority | Scope | Owner | Dependency |
-|---|---|---|---|---|---|
-| 1 | **Data-Layer + Multi-Tenant Data-Model ADR** | P1 | Multi-tenant data model; tenancy isolation boundary; schema-extension pattern (per §3.3); configuration-registry schema; data sovereignty per DPDPA; relationship to Vector-Memory-Architecture-ADR. | Mano + ctopod (with cfopod + legalpod review for compliance scope) | This ADR locked. |
-| 2 | **Repo-Topology + Contract-Governance ADR** | P1 | Multi-repo topology (mono vs multi decision committed per [[Session-Summary-MFQ-Build-Architecture-v1.0]]); contracts kernel decision; cross-repo change discipline; tenancy boundary in code. | Mano + ctopod (with pmopod + legalpod review for governance scope) | Data-Layer sub-ADR locked. |
-| 3 | **Legacy-MindFleet-1.0-Disposition ADR** | P1 | Classification of every legacy MindFleet 1.0 artefact as doctrine-source / code-substrate / retire; mapping of legacy RAC + protocol + memory specs to P0/P1 children of [[Engineering-and-Technology-Blueprint-v1.0]] §6. | Mano + ctopod (with researchpod + Founder for context synthesis) | Repo-Topology sub-ADR locked. |
-| 4 | **Build-Methodology-Decision ADR** | P1 | Waterfall-canon / iterative-build split as policy; how the 9-phase template is used (taxonomy, not gate); spec-driven build practices; chat-validation-gate / Cowork-volume / Cursor-codegen workflow lockdown. | Mano + ctopod (with pmopod for sequencing scope) | Independent of (1)–(3); can run in parallel after this ADR locks. |
+**Why deferral is architecturally correct.** Sub-ADRs for data layer, repo topology, legacy disposition, and build methodology are *implementation decisions* — they must be derived from what the vault actually contains (the full C in I = MC²), not imported from generic industry defaults before the vault is complete. The Phase-5/6 bridge scan will empirically surface cross-cutting patterns, dependencies, and constraints across all nine function blueprints and thirteen persona charters. Those empirical findings are the correct inputs to sub-ADR authoring. Pre-commissioning sub-ADRs against an incomplete vault substitutes assumption for evidence — the exact failure mode I = MC² is designed to prevent.
 
-Each sub-ADR, on lock, will be cross-referenced back into this umbrella's §4.1 (moved from "Queued" to "Locked") via a v1.x amendment to this ADR.
+**Phase ordering:**
 
-**Sub-ADR sequencing rationale.** Data-Layer first because every repo in multi-repo references the data model; the data model is upstream of repo topology. Repo-Topology second because legacy disposition needs to know the target topology before classifying which legacy code is doctrine-source vs substrate. Legacy Disposition third. Build-Methodology in parallel because it's about how we work, not about what we build, and is therefore independent of the other three.
+```
+Phase 5    →  vault completion
+                  (nine function blueprints + P0 child documents complete)
+               │
+Phase 5/6  →  Cowork full-vault scan
+  bridge       (empirical cross-cutting evidence extraction)
+               │
+Phase 6    →  sub-ADR authoring sequence
+                  Data-Layer → Repo-Topology → Legacy-Disposition → Build-Methodology
+```
+
+**At Phase-6 initiation**, sub-ADRs are commissioned by amendment to this umbrella: §4.2 is replaced with the sub-ADR inventory table at that time (minor version increment per §7.2 — v1.x), and corresponding rows are added to [[Master-P0-P1-P2-Action-Register-v1.0]] at that point. Sub-ADR sequencing at Phase-6 follows the same rationale established in the Stage D authoring session: Data-Layer first (upstream of repo topology), Repo-Topology second (legacy classification depends on target topology), Legacy-Disposition third, Build-Methodology in parallel (independent of the other three).
+
+**The locked sub-ADR precedent** (§4.1 — [[Vector-Memory-Architecture-ADR-v1.0]]) demonstrates the mechanism works. Phase-6 sub-ADRs follow the same format, lock cadence, and cross-referencing discipline.
 
 ---
 
@@ -298,22 +308,28 @@ The umbrella+sub-ADR pattern is also already in motion: [[Vector-Memory-Architec
 
 ### 6.3 What is now gated by this ADR
 
-Once this ADR is locked, the following Phase 5 / Phase 6 work is **gated** on it:
+Once this ADR is locked, the following Phase 5 Engineering P1 work is **gated** on it:
 
-1. **The four sub-ADRs in §4.2** — cannot be authored against an unlocked parent. The Data-Layer sub-ADR drafts can begin in parallel with Founder review of this ADR, but cannot lock until this ADR locks.
-2. **[[MindFleet-for-Quintuple-Build-Sequencing-v1.0]] (P1-020)** — cannot meaningfully sequence the build without knowing the locked platform architecture. This is the next Phase 5 Engineering item after the sub-ADRs.
-3. **[[AI-ML-Infrastructure-Architecture-v1.0]] (P1-018)** — depends on the Data-Layer sub-ADR (vector store integration, tenancy boundary for model artefacts) and on this umbrella (layer governance for inference runtime placement).
-4. **Phase 6 build proper** — the [[Session-Summary-MFQ-Build-Architecture-v1.0]] explicitly gates Phase 6 on the build-enabling document set (§9 of the Session Summary). This ADR + its four sub-ADRs constitute that document set.
+1. **[[AI-ML-Infrastructure-Architecture-v1.0]] (P1-018)** — depends on this umbrella's layer governance for inference runtime placement and shared-core boundary. Does not require sub-ADRs first; can be authored immediately after this ADR locks.
+2. **[[Engineering-Capability-Framework-v1.0]] (P1-019)** — specifies Engineering competency model against the locked platform architecture. Requires the canonical layer model (§3.1) and shared-core principle (§3.2) to be locked before competency requirements can be expressed with precision.
+3. **[[MindFleet-for-Quintuple-Build-Sequencing-v1.0]] (P1-020)** — cannot meaningfully sequence the build without knowing the locked platform architecture. Phase-5 Engineering sequencing item; authored after this ADR locks.
+4. **[[Observability-and-Audit-Infrastructure-v1.0]] (P1-021)** — audit infrastructure requirements derive from the layer model (§3.1) and [[MindFleet-Architecture-Rules-v1.0]] Rule 1 (immutable audit log). Requires this ADR locked to scope the infrastructure correctly against Quintuple's specific layer topology.
+
+Sub-ADR authoring (Phase 6) is **not gated here** — it is gated on vault completion and the Phase-5/6 bridge scan per §4.2. These are sequential gates: this ADR locks → Phase-5 Engineering P1s proceed → vault completion → Phase-5/6 bridge scan → Phase-6 sub-ADR authoring.
 
 ### 6.4 What this ADR does NOT decide (explicit boundary)
 
 To prevent scope ambiguity later:
 
-- **The specific data model and tenancy mechanism.** Decided in the Data-Layer sub-ADR (§4.2 #1).
-- **Monorepo vs multi-repo.** Decided in the Repo-Topology sub-ADR (§4.2 #2). The Session Summary leans multi-repo with contracts kernel; this ADR does not pre-empt that sub-ADR's analysis.
-- **Specific inference runtime, model selection, or hardware-to-model mapping.** Decided in [[AI-ML-Infrastructure-Architecture-v1.0]] (P1-018), not in this ADR. This ADR's layer model accommodates the multi-model-hybrid LCM ([[LCM-Architecture]]); it does not specify the specific models.
-- **Sprint-level engineering practice.** Decided in [[Build-Discipline-Framework-v1.0]] and [[Technical-Standards-and-Practices-v1.0]] (both locked at Stage C). Build practice operates under this ADR but is downstream of it.
+- **The specific data model and tenancy mechanism.** Deferred to Phase 6 — Data-Layer + Multi-Tenant Data-Model sub-ADR (§4.2). The principle is locked (§3.3: configuration-not-fork, schema extension, vertical configuration layer). The mechanism's implementation must be derived from complete vault evidence — specifically how tenancy boundaries manifest across all nine function blueprints and thirteen persona pod contexts.
+- **Monorepo vs multi-repo.** Deferred to Phase 6 — Repo-Topology + Contract-Governance sub-ADR (§4.2). [[Session-Summary-MFQ-Build-Architecture-v1.0]] leans multi-repo with contracts kernel; this ADR does not pre-empt that analysis. The topology decision requires empirical vault input: what cross-repo dependency patterns actually exist, how many distinct build surfaces the platform has, what the contracts kernel needs to govern.
+- **Legacy MindFleet 1.0 disposition.** Deferred to Phase 6 — Legacy-MindFleet-1.0-Disposition sub-ADR (§4.2). Classification of legacy artefacts (doctrine-source / code-substrate / retire) must be done against the complete vault. Pre-classification against an incomplete vault risks canonising the wrong artefacts.
+- **Build methodology lockdown.** Deferred to Phase 6 — Build-Methodology-Decision sub-ADR (§4.2). The chat-validation-gate / Cowork-volume / Cursor-codegen workflow decision and the 9-phase template's operating interpretation require the complete institutional context that only a finished vault provides. This is a vault-scan-input decision.
+- **Specific inference runtime, model selection, or hardware-to-model mapping.** Decided in [[AI-ML-Infrastructure-Architecture-v1.0]] (P1-018), not in this ADR. This ADR's layer model accommodates the multi-model-hybrid LCM ([[LCM-Architecture]]); it does not specify the specific models or hardware bindings.
+- **Sprint-level engineering practice.** Decided in [[Build-Discipline-Framework-v1.0]] and [[Technical-Standards-and-Practices-v1.0]] (both locked, Stage C). Build practice operates under this ADR but is downstream of it.
 - **Per-vertical operational concerns.** Owned by the relevant function (e.g., Distributor OS support model is owned by pmopod). This ADR governs the platform substrate, not the per-vertical operational layer.
+
+**The Phase-6 deferral boundary — structural discipline.** Sub-ADR implementation decisions are not Phase-5 work. Phase 5 = vault completion (the C in I = MC²). Phase 6 = build-enablement, initiated after the Cowork full-vault scan extracts empirical evidence across the completed vault. Premature sub-ADR authoring against an incomplete vault would substitute Founder/architect assumption for institutional evidence — exactly the pattern this architecture exists to prevent. The boundary is locked here so it cannot be eroded under delivery pressure.
 
 ---
 

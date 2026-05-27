@@ -2,9 +2,9 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.3
-canon_version: v1.0.3
-last_updated: 2026-05-27
+version: v1.0.4
+canon_version: v1.0.4
+last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -134,26 +134,27 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.4 | 2026-05-28 | Stage D Corrective: Platform-Architecture-ADR-v1.0 rescoped (§4.2 Phase-6 deferral, §3.5 mechanism reframe, §6.3 gating rewrite, §6.4 boundary expansion). Deleted orphan rows P1-066–P1-069 (sub-ADRs are Phase-6, not Phase-5). Headline: ✅ 35/164 (21.3%). P1 count: 69→65. Total: 168→164. | Founder via Cowork |
 | v1.0.3 | 2026-05-27 | Stage D: Platform-Architecture-ADR-v1.0 authored (draft); P1-022 🟡→✅ (complete content awaiting lock). Added 4 sub-ADR orphan rows (P1-066 Data-Layer, P1-067 Repo-Topology, P1-068 Legacy-Disposition, P1-069 Build-Methodology) per umbrella §4.2. Headline: ✅ 34/164 → 35/168 (20.7% → 20.8%). P1 count: 62→69. | Founder via Cowork |
 | v1.0.2 | 2026-05-27 | Stage C reconciliation: 13 path corrections · 6 🟡/🟠→✅ ambiguity confirmations (P0-027, P0-033, P1-030, P1-031, P1-037, P2-030) · 2 Engineering P0 locks (P0-013 + P0-015) · 3 orphan additions (P1-063 dap-framework, P1-064 pip-framework, P1-065 Brand-Color-System). Headline: ✅ 23/161 → 34/164 (14.3% → 20.7%). | Founder via Cowork |
 | v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 
 ---
 
-### Live state (post Stage D — 2026-05-27)
+### Live state (post Stage D Corrective — 2026-05-28)
 
 | Priority | Count |
 |---|---|
 | P0 | 50 |
-| P1 | 69 |
+| P1 | 65 |
 | P2 | 49 |
-| **Total** | **168** |
+| **Total** | **164** |
 
 | Status | Count |
 |---|---|
 | ✅ Complete | 35 |
 | 🟠 In Progress | 10 |
-| 🟡 Not Started | 123 |
+| 🟡 Not Started | 119 |
 
 ---
 
