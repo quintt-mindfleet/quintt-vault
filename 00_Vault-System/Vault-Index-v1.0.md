@@ -3,7 +3,8 @@ title: Vault Index v1.0
 type: vault-index
 status: generated
 index_format_version: v1.0
-generated: 2026-05-26 23:21
+generator_version: v1.1
+generated: 2026-05-27 04:28
 file_count: 213
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
@@ -14,11 +15,13 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-05-26 23:21  ·  **Files:** 213
+**Generated:** 2026-05-27 04:28  ·  **Files:** 213  ·  **Generator:** v1.1
 
 **By status:** `archived` 1 · `draft` 46 · `generated` 1 · `living` 20 · `locked` 61 · `pending-application` 2 · `superseded` 1 · `—` 81
 
 **By type:** `architectural-decision-record` 3 · `audit` 1 · `brand-design` 1 · `brief` 1 · `canonical-architecture-document` 5 · `canonical-document` 4 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-identity-document` 8 · `child-document` 3 · `framework` 5 · `function-blueprint` 8 · `handbook` 1 · `map-of-content` 2 · `operational-runbook` 1 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 2 · `playbook` 1 · `policy` 3 · `project-tracking` 1 · `protocol` 1 · `registry` 1 · `role-charter` 5 · `sop` 3 · `standing-index` 1 · `strategic-intel` 1 · `system-document` 5 · `template` 8 · `vault-index` 1 · `vault-patch` 2 · `vertical-kb` 7 · `—` 81
+
+**Compliance (v1.1, in-scope):** none
 
 **Frontmatter exceptions:** 81 (flagged inline below and listed in the Exceptions section)
 
@@ -42,7 +45,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | LCM-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | MindFleet-Architecture-Rules-v1.0.md | canonical-document | living | v1.0.2 | 2026-05-25 | Hybrid IP |  |
 | Vault-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Vector-Memory-Architecture-ADR-v1.0.md | architectural-decision-record | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
+| Vector-Memory-Architecture-ADR-v1.0.md | architectural-decision-record | draft | — | 2026-05-22 | Hybrid IP |  |
 | The-Balloon-Principle.md | canonical-framework-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | AG-Cognitive-Profile.md | canonical-identity-document | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
 | AG-Persona-Prompt-v2.md | canonical-identity-document | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
@@ -62,10 +65,10 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Investor-Talking-Points-Golden-Dolphin-v1.0.md | strategic-intel | locked | v1.0 | 2026-05-21 | Closed IP |  |
 | Strategic-Initiative-Protocol-v1.0.md | child-document | locked | v1.0.1 | 2026-05-25 | Hybrid |  |
 | Fundraising-Strategy-Framework-v1.0.md | child-document | locked | v1.0.1 | 2026-05-25 | Hybrid |  |
-| Strategy-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Strategy-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
 | Vertical-Activation-Framework-v1.0.md | child-document | locked | v1.0 | 2026-05-25 | Hybrid |  |
 | Research-Cadence-and-Outputs-v1.0.md | protocol | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Research-and-Intelligence-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Research-and-Intelligence-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
 | Standing-Index-Registry-v1.0.md | registry | living | v1.0 | 2026-05-27 | Hybrid IP |  |
 | Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | board-people-dashboard-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
@@ -97,12 +100,12 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | offer-letter-l3-builder-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | offer-letter-l4-practitioner-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | offer-letter-l5-scholar-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
-| Finance-and-Capital-Operations-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Operations-and-PMO-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Legal-and-Governance-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Finance-and-Capital-Operations-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
+| Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
+| Operations-and-PMO-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
+| Legal-and-Governance-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
 | Brand-Color-System-v2.0.md | brand-design | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
-| Customer-and-Product-Experience-Blueprint-v1.0.md | function-blueprint | draft | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Customer-and-Product-Experience-Blueprint-v1.0.md | function-blueprint | draft | — | 2026-05-21 | Hybrid IP |  |
 
 ## 03_Verticals
 
@@ -206,45 +209,45 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| masterpod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| masterpod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
+| masterpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| masterpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
 | masterpod-Scope-v1.0.md | persona-charter | locked | v1.0.2 | 2026-05-25 | Hybrid IP |  |
-| researchpod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| researchpod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
+| researchpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| researchpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
 | researchpod-Scope-v1.0.md | persona-charter | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| ctopod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| ctopod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| ctopod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| chropod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| chropod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| chropod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cfopod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cfopod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cfopod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| salespod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| salespod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| salespod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cmopod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cmopod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| cmopod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| pmopod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| pmopod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| pmopod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| legalpod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| legalpod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| legalpod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| supportpod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| supportpod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| supportpod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| designpod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| designpod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| designpod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| ethicspod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| ethicspod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| ethicspod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| coopod-KB-Routing.md | persona-kb-routing | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| coopod-Prompt-v1.0.md | persona-prompt | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
-| coopod-Scope-v1.0.md | persona-charter | draft | v1.0 | 2026-05-22 | Hybrid IP |  |
+| ctopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| ctopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| ctopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| chropod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| chropod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| chropod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| cfopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| cfopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| cfopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| salespod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| salespod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| salespod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| cmopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| cmopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| cmopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| pmopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| pmopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| pmopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| legalpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| legalpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| legalpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| supportpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| supportpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| supportpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| designpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| designpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| designpod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| ethicspod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| ethicspod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| ethicspod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
+| coopod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
+| coopod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
+| coopod-Scope-v1.0.md | persona-charter | draft | — | 2026-05-22 | Hybrid IP |  |
 | Domain-Intelligence-Council-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-26 | Hybrid |  |
 
 ## 05_People
@@ -263,7 +266,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| College-Customer-Intelligence-Index-v1.0.md | standing-index | draft | v1.0 | 2026-05-26 | Hybrid IP |  |
+| College-Customer-Intelligence-Index-v1.0.md | standing-index | draft | — | 2026-05-26 | Hybrid IP |  |
 
 ## 07_Operations
 
