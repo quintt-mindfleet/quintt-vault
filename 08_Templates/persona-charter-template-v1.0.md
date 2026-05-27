@@ -2,9 +2,9 @@
 title: Persona Charter Template v1.0
 type: template
 status: locked
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-22
+version: v1.0.1
+canon_version: v1.0.1
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -12,7 +12,7 @@ persona_routing:
   - masterpod
   - ethicspod
 related:
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
@@ -690,6 +690,7 @@ corresponding Prompt and KB-Routing updates is an incomplete commit.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-22 | Template authored. Establishes 12-section structure as the canonical standard for all 13 persona charters: Foundational Premise / Persona Identity / Scope Definition / Decision Authority (3-tier HITL) / Operating Modes / KB Routing Specification / Model Orchestration Recommendation / Inter-Persona Protocol / Governance Interface (ethicspod + DPDPA) / Fine-Tuning Corpus Design / Version Control / Appendices. Analogous role to [[Quintuple-HR-Foundation-Blueprint-v1.2]] for function blueprints. Template is vault-ready; every persona charter is authored against this template without deviation unless Founder explicitly directs. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 
 ---

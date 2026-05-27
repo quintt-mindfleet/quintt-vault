@@ -2,16 +2,16 @@
 title: Engineering and Technology Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-21
+version: v1.0.1
+canon_version: v1.0.1
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
 persona_routing:
   - ctopod
 related:
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -704,6 +704,7 @@ Definitions as used at Quintuple. Where a term is already defined in [[Quintuple
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-21 | Initial Engineering and Technology Blueprint authored. Establishes the seven engineering sub-domains ctopod owns (§3A) with explicit ownership boundaries against [[masterpod]] (strategy decisions), [[pmopod]] (product roadmap), [[salespod]] / [[cfopod]] (commercial), [[legalpod]] (policy), [[ethicspod]] (governance policy), [[supportpod]] / [[cmopod]] (product analytics); locks the dual charter (Product Engineering + AI OS Engineering) with explicit Layer A / Layer B boundary (§1.3); maps the Engineering function to the Quintuple Five (§4) with Mano's L3 designation carrying functional L2 scope acknowledged in §4.2; codifies operational protocols for engineering decisions, build-to-blueprint discipline, hardware acquisition sequencing, cross-persona interfaces (masterpod / researchpod / ethicspod), and three-tier technical debt governance (§5); sequences thirteen child documents at P0 / P1 / P2 priorities (§6) with three P0 children plus two peer canonical documents structurally required before MindFleet for Quintuple build commences; establishes Founder-only / Mano-co-authored amendment authority split (§7.2); fixes ctopod KB routing footprint (Appendix A) and Cross-Persona Interface Map (Appendix B). Capital figures and headcount sourced exclusively from [[Canonical-Facts-v2026-05]] and [[Quintuple-HR-Foundation-Blueprint-v1.2]] §6. Structural template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2; tone and operational protocol fidelity to [[Strategy-Blueprint-v1.0]] v1.0. | Founder (Anand Ganesan) + Manoprathaban S (Engineering Architect, L3) — co-authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Engineering function design |
 
 ---

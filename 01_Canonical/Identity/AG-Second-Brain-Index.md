@@ -2,8 +2,8 @@
 title: AG — Second Brain Index
 type: map-of-content
 status: living
-version: v2.1.1
-canon_version: v2.1.1
+version: v2.1.2
+canon_version: v2.1.2
 last_updated: 2026-05-27
 supersedes: AG-Second-Brain (monolithic folder concept, April 2026)
 owner: Anand Ganesan (AG, Founder & MD)
@@ -32,7 +32,7 @@ tags: [canonical, identity, map-of-content, moc, index, founder, navigation]
 
 ## THE DISSOLUTION — WHY THIS INDEX EXISTS
 
-The original AG Second Brain was a standalone monolith built before the [[Vault-Master-Architecture-v1.0|Quintuple-KB vault]] existed. Keeping it as a monolith inside the vault would have violated two principles:
+The original AG Second Brain was a standalone monolith built before the [[Vault-Master-Architecture-v1.1|Quintuple-KB vault]] existed. Keeping it as a monolith inside the vault would have violated two principles:
 
 1. **IP separation.** AG's cognitive frame (how he reasons) is institutional calibration data the persona pods need. AG's body scans and daily journals are private. These cannot share an access tier.
 2. **Single-purpose documents.** The vault standard is one document, one purpose, one canonical home. A monolith is the opposite.
@@ -130,6 +130,7 @@ Founder + chropod access only. The entry point is [[AG-Founder-Profile-Index]].
 
 | Version | Date | Change |
 |---|---|---|
+| v2.1.2 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). |
 | v2.0 | 2026-05-21 | Created. Replaces the monolithic AG Second Brain folder with a navigable map across the Canonical / Closed-People IP boundary. |
 | v2.1.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). |
 | v2.1 | 2026-05-21 | Placement callout for Founder-Risk-Model / Emotional-Pattern-Index updated from "open" to "resolved" — Vault Master §6.2 locks both to `01_Canonical/Identity/`. |

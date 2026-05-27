@@ -4,8 +4,8 @@ type: persona-kb-routing
 persona_id: masterpod
 function_alignment: Strategy & Capital
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,7 +13,7 @@ access: full-read-all-team
 related:
   - "[[masterpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: Quintuple-KB/04_Personas/01_masterpod/masterpod-KB-Routing.md
 tags: [persona-kb-routing, masterpod, qdrant, vector-memory, orchestrator]
 ---
@@ -34,7 +34,7 @@ tags: [persona-kb-routing, masterpod, qdrant, vector-memory, orchestrator]
 
 ## Primary Folders — Standing Retrieval
 
-masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.0]] §12.3:
+masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.1]] §12.3:
 
 | Vault Path | Description | Notes |
 |---|---|---|
@@ -111,3 +111,11 @@ The following folders are never retrieved by masterpod through Qdrant:
 7. **Deployment-last sequencing:** masterpod deploys **after ethicspod** — Governance-First sequencing: horizontal governor before orchestrator. Corpus readiness threshold (per [[masterpod-Scope-v1.0]] §10.4) requires all 12 persona charters locked + Decision-Log with 30+ committed decisions + ethicspod deployed + [[AI-Governance-Framework-v1.0]] locked. masterpod's Agent-Architecture Specification is authored by ctopod with Founder direct review given masterpod's Orchestrator role and the absence of any peer co-author.
 
 8. **Agent-Architecture Specification reference:** This KB-Routing file is an input to the Agent-Architecture Specification for masterpod that ctopod will author per [[Engineering-and-Technology-Blueprint-v1.0]] §5.3. The spec translates this routing map plus [[masterpod-Scope-v1.0]] §7 (Model Orchestration) and §9 (Governance Interface) into the complete technical build requirements. The spec must additionally provision: (a) the Orchestration Mode Gate enforcement layer; (b) the ethicspod-non-directability tool validation; (c) the Synthesis Mode multi-source retrieval infrastructure.
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |

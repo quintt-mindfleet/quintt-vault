@@ -4,9 +4,9 @@ type: persona-charter
 persona_id: masterpod
 function_alignment: Strategy & Capital
 status: locked
-version: v1.0.2
-canon_version: v1.0.2
-last_updated: 2026-05-25
+version: v1.0.3
+canon_version: v1.0.3
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -14,7 +14,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Strategy-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[AG-Persona-Prompt-v2]]"
@@ -330,7 +330,7 @@ ESCALATIONS: [any 🔴 RED items from any persona]
 
 ### 6.1 Primary Folders
 
-masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.0]] §12.3:
+masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.1]] §12.3:
 
 - `01_Canonical/` — universal context; masterpod loads in full
 - `01_Canonical/Architecture/` — [[MindFleet-Architecture-Rules-v1.0]], [[AI-Governance-Framework-v1.0]], all ADRs
@@ -633,6 +633,7 @@ Standard audit trail applies.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0.2 | 2026-05-25 | §10.4 Corpus Readiness Threshold: AI-Governance-Framework-v1.0 deployment gate marked satisfied (promoted to active v1.0.1 on 2026-05-25). | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0.1 | 2026-05-25 | Nine targeted amendments post-authoring of P0 sibling documents: (1) status: draft → active; (2–3) YAML related: three new wikilinks added (Strategic-Initiative-Protocol-v1.0, Vertical-Activation-Framework-v1.0, Canonical-Facts-v2026-05); (4) §3.1 Domain 1 — SIP operational protocol reference added; (5) §3.1 Domain 2 — informal activation criteria replaced with VAF §5 four locked criteria; (6) §3.1 Domain 3 — Pre-Series A capital discipline ceiling (≤20% / ≤₹4Cr / ₹16Cr floor) added; (7) §4.3 Tier 2 items 2 and 4 — VAF and SIP cross-references appended; (8) §4.4 Tier 3 item 1 — VAF Decision-Log reference appended; (9) §6.2 path typo corrected (Business-Sales-GTM → Business-Sales-and-GTM); (10) §13 HITL Gate Summary table added for format consistency with P0 siblings. Three upstream broken wikilinks (Vault-Master-Architecture-v1.0, MindFleet-Architecture-Rules-v1.0, AI-Governance-Framework-v1.0) NOT patched — upstream vault hygiene required. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0 | 2026-05-22 | Initial charter. masterpod as Orchestrator — the only persona with cross-function Synthesis and Orchestration authority. Authored thirteenth and last, after all 12 functional persona charters, so that §8 Inter-Persona Protocol references locked charters with full specificity. Eight strategic domains per [[Strategy-Blueprint-v1.0]] §3A. Four operating modes: Strategic Advisory (Founder sessions, [[AG-Persona-Prompt-v2]] governs), Synthesis Mode (daily/weekly/monthly/event-triggered, read-only across 12 personas), Orchestration Mode (post-Founder-approval directive authority over 10 of 12 personas — not ethicspod, not Thaarai), Strategic Review Mode (quarterly/annual/event). Orchestration Mode gate (7-step non-negotiable sequence) is the most protected charter element. ethicspod non-directable boundary: canonical, permanent, documented across §3.3, §4, §8, and §9.2. 72B model on M5/M4 MBP (MLX, 128K context window target). masterpod deployed after ethicspod — Governance-First sequencing: horizontal governor before orchestrator. Corpus readiness threshold requires all 12 persona charters locked + Decision-Log with 30+ committed decisions + ethicspod deployed. This project's session history identified as the highest-value fine-tuning signal for masterpod's reasoning style. Founder-only amendment authority — no co-author, no delegation, ever. Template fidelity to [[Persona-Charter-Template-v1.0]] v1.0. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |

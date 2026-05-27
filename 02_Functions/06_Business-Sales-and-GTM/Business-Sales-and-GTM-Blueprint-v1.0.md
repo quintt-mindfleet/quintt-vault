@@ -2,8 +2,8 @@
 title: Business Sales and GTM Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -22,7 +22,7 @@ related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[I-equals-MC2]]"
-vault_path: Quintuple-KB/02_Functions/06_Business-Sales-GTM/Business-Sales-and-GTM-Blueprint-v1.0.md
+vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Business-Sales-and-GTM-Blueprint-v1.0.md
 tags: [function-blueprint, sales, gtm, marketing, salespod, cmopod, academy, distributor-os, digital-marketing, v1.0]
 ---
 
@@ -939,6 +939,7 @@ Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Arch
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Correct stale vault_path (06_Business-Sales-GTM → 06_Business-Sales-and-GTM) + VMA wikilink already fixed at lock (2026-05-27). Patch-bump to record vault_path correction. | Founder |
 | v1.0 | 2026-05-21 | Initial Business, Sales & GTM Blueprint authored. Establishes dual-persona architecture (salespod + cmopod — separated but consolidated under Akram at lock date) with ten sub-domains across two personas: salespod (Pipeline Architecture & Revenue Operations, Distributor OS Sales Motion, Academy B2B Sales Motion, Academy B2C Sales Motion, Partner & Channel Management) + cmopod (Brand Architecture & Positioning, Category Creation & Thought Leadership, Digital Marketing Infrastructure, Product Marketing, Content Operations). Locks vertical-specific GTM motion principle — three distinct sales motions, each with its own buyer profile, sales cycle, and playbook. Confirms Academy revenue model partially: B2B per-student pricing (₹1,000 Tier 1 / ₹2,500 Tier 2) live on academy.quintt.co.in; B2C intro offer ₹10,000 exclusive of GST (₹11,800 total) active with 40–50 students in pipeline. Locks brand hierarchy: Quintuple Technology (company) / MindFleet (platform) / products. Documents Academy Enrollment Agreement 18-component specification as P0 child document required before further B2C collections. Documents CRM as P0 with pipeline already active and untracked. Documents mDNA as cold with reactivation architecture. Locks Akram's commercial authority parameters. Establishes salespod ↔ cmopod internal interface model. ₹40,000 aspirational student price explicitly not a locked commercial price — validation gated to [[Academy-B2C-Sales-Playbook-v1.0]]. All pricing from canonical sources; no fabrication. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 
 ---

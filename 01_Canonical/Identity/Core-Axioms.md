@@ -2,9 +2,9 @@
 title: AG — Core Axioms
 type: canonical-identity-document
 status: locked
-version: v2.1
-canon_version: v2.1
-last_updated: 2026-05-21
+version: v2.1.1
+canon_version: v2.1.1
+last_updated: 2026-05-27
 supersedes: AG-Second-Brain/identity/Core-Axioms.md (v1.0, April 2026)
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -41,7 +41,7 @@ tags: [canonical, identity, axioms, first-principles, decision-filters, founder]
 > Intelligence = Models × Context²
 > ```
 
-This is not metaphor. It is the operating thesis behind MindFleet, behind the [[Vault-Master-Architecture-v1.0|Quintuple-KB vault]], and behind AG's personal approach to compounding leverage. A model without context is static. Context that compounds multiplies model output exponentially. Every system AG builds is downstream of this equation. See [[I-equals-MC2]] for the full derivation.
+This is not metaphor. It is the operating thesis behind MindFleet, behind the [[Vault-Master-Architecture-v1.1|Quintuple-KB vault]], and behind AG's personal approach to compounding leverage. A model without context is static. Context that compounds multiplies model output exponentially. Every system AG builds is downstream of this equation. See [[I-equals-MC2]] for the full derivation.
 
 ---
 
@@ -201,6 +201,7 @@ On external validation:
 
 | Version | Date | Change |
 |---|---|---|
+| v2.1.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). |
 | v1.0 | 2026-04 | Initial build. Axioms 1–15 derived from Master Reference Document and direct collaboration history. |
 | v2.0 | 2026-05-21 | Regenerated into Quintuple-KB canonical layer. Added frontmatter, wikilink graph, Obsidian callouts. Capital figures flagged for reconciliation against `Canonical-Facts`. Content preserved faithfully. |
 | v2.1 | 2026-05-21 | Axiom 8 capital language corrected: removed "institutional interest secured" claim. Aligned to verified position (₹35L+ invested, rounds open, none closed) per [[Canonical-Facts-v2026-05]]. |

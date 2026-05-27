@@ -4,7 +4,7 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.1
-generated: 2026-05-27 10:12
+generated: 2026-05-27 15:27
 file_count: 217
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
@@ -15,7 +15,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-05-27 10:12  ·  **Files:** 217  ·  **Generator:** v1.1
+**Generated:** 2026-05-27 15:27  ·  **Files:** 217  ·  **Generator:** v1.1
 
 **By status:** `archived` 1 · `draft` 36 · `generated` 1 · `living` 20 · `locked` 75 · `pending-application` 2 · `superseded` 1 · `—` 81
 
@@ -39,20 +39,20 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | 8-Layer-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
-| AI-Governance-Framework-v1.0.md | canonical-architecture-document | living | v1.0.2 | 2026-05-25 | Hybrid IP |  |
+| AI-Governance-Framework-v1.0.md | canonical-architecture-document | living | v1.0.3 | 2026-05-27 | Hybrid IP |  |
 | Autonomous-Enterprise.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | Cowork-Operating-Protocol-v1.0.md | sop | draft | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | I-equals-MC2.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | LCM-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
-| MindFleet-Architecture-Rules-v1.0.md | canonical-document | living | v1.0.2 | 2026-05-25 | Hybrid IP |  |
-| Vault-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Vector-Memory-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| MindFleet-Architecture-Rules-v1.0.md | canonical-document | living | v1.0.3 | 2026-05-27 | Hybrid IP |  |
+| Vault-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
+| Vector-Memory-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | The-Balloon-Principle.md | canonical-framework-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
-| AG-Cognitive-Profile.md | canonical-identity-document | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
+| AG-Cognitive-Profile.md | canonical-identity-document | locked | v2.0.1 | 2026-05-27 | Hybrid IP |  |
 | AG-Persona-Prompt-v2.md | canonical-identity-document | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
-| AG-Second-Brain-Index.md | map-of-content | living | v2.1 | 2026-05-21 | Hybrid IP |  |
+| AG-Second-Brain-Index.md | map-of-content | living | v2.1.2 | 2026-05-27 | Hybrid IP |  |
 | Canonical-Facts-v2026-05.md | canonical-facts | living | v1.1.1 | 2026-05-25 | Hybrid IP |  |
-| Core-Axioms.md | canonical-identity-document | locked | v2.1 | 2026-05-21 | Hybrid IP |  |
+| Core-Axioms.md | canonical-identity-document | locked | v2.1.1 | 2026-05-27 | Hybrid IP |  |
 | Decision-Framework.md | canonical-identity-document | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
 | Emotional-Pattern-Index.md | canonical-identity-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | Founder-Risk-Model.md | canonical-identity-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
@@ -66,13 +66,13 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Investor-Talking-Points-Golden-Dolphin-v1.0.md | strategic-intel | locked | v1.0 | 2026-05-21 | Closed IP |  |
 | Strategic-Initiative-Protocol-v1.0.md | child-document | locked | v1.0.1 | 2026-05-25 | Hybrid |  |
 | Fundraising-Strategy-Framework-v1.0.md | child-document | locked | v1.0.1 | 2026-05-25 | Hybrid |  |
-| Strategy-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Strategy-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Vertical-Activation-Framework-v1.0.md | child-document | locked | v1.0 | 2026-05-25 | Hybrid |  |
-| Research-Cadence-and-Outputs-v1.0.md | protocol | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Research-Cadence-and-Outputs-v1.0.md | protocol | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Research-and-Intelligence-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Standing-Index-Registry-v1.0.md | registry | living | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Standing-Index-Registry-v1.0.md | registry | living | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Build-Discipline-Framework-v1.0.md | framework | draft | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Technical-Standards-and-Practices-v1.0.md | sop | draft | v1.0 | 2026-05-27 | Hybrid IP |  |
 | board-people-dashboard-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | hr-analytics-dashboard-v1.0.md | framework | locked | v1.1 | 2026-05-22 | Closed |  |
@@ -104,7 +104,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | offer-letter-l4-practitioner-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | offer-letter-l5-scholar-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | Finance-and-Capital-Operations-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Business-Sales-and-GTM-Blueprint-v1.0.md | function-blueprint | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Operations-and-PMO-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | Legal-and-Governance-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | Brand-Color-System-v2.0.md | brand-design | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
@@ -119,7 +119,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Distributor-OS-ADR-Governance-v1.0.md | vertical-kb | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | Distributor-OS-API-Governance-v1.0.md | vertical-kb | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | Distributor-OS-Data-Model-and-RLS-v1.0.md | vertical-kb | living | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Distributor-OS-Engineering-Governance-v1.0.md | vertical-kb | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Distributor-OS-Engineering-Governance-v1.0.md | vertical-kb | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Distributor-OS-System-Architecture-v1.0.md | vertical-kb | living | v1.0 | 2026-05-21 | Hybrid IP |  |
 | 02_Hybrid-IP-Doctrine.md | — | — | — | — | — | yaml-error: while parsing a block mapping |
 | 03_Three-Layer-Canon-Composition-v1.1.md | — | — | — | — | — | yaml-error: while parsing a block mapping |
@@ -212,13 +212,13 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| masterpod-KB-Routing.md | persona-kb-routing | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| masterpod-KB-Routing.md | persona-kb-routing | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | masterpod-Prompt-v1.0.md | persona-prompt | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| masterpod-Scope-v1.0.md | persona-charter | locked | v1.0.2 | 2026-05-25 | Hybrid IP |  |
+| masterpod-Scope-v1.0.md | persona-charter | locked | v1.0.3 | 2026-05-27 | Hybrid IP |  |
 | researchpod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
 | researchpod-Prompt-v1.0.md | persona-prompt | draft | — | 2026-05-22 | Hybrid IP |  |
-| researchpod-Scope-v1.0.md | persona-charter | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| ctopod-KB-Routing.md | persona-kb-routing | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| researchpod-Scope-v1.0.md | persona-charter | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
+| ctopod-KB-Routing.md | persona-kb-routing | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | ctopod-Prompt-v1.0.md | persona-prompt | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | ctopod-Scope-v1.0.md | persona-charter | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | chropod-KB-Routing.md | persona-kb-routing | draft | — | 2026-05-22 | Hybrid IP |  |
@@ -275,16 +275,16 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| Master-P0-P1-P2-Action-Register-v1.0.md | project-tracking | living | v1.0 | 2026-05-21 | Hybrid IP |  |
+| Master-P0-P1-P2-Action-Register-v1.0.md | project-tracking | living | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Distributor-OS-Runbook-Standard-v1.0.md | operational-runbook | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 
 ## 08_Templates
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| Research-Briefing-Template-v1.0.md | template | locked | v1.0 | 2026-05-27 | Open IP |  |
+| Research-Briefing-Template-v1.0.md | template | locked | v1.0.1 | 2026-05-27 | Open IP |  |
 | SOP-Template-v1.0.md | template | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
-| persona-charter-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid IP |  |
+| persona-charter-template-v1.0.md | template | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 
 ## 09_Archive
 

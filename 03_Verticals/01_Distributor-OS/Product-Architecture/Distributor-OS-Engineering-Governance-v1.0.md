@@ -2,9 +2,9 @@
 title: Distributor OS — Engineering Governance
 type: vertical-kb
 status: locked
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-21
+version: v1.0.1
+canon_version: v1.0.1
+last_updated: 2026-05-27
 migrated_from: https://www.notion.so/31976485bdd681abb24ad90e2e671a35
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -15,13 +15,13 @@ related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[Distributor-OS-Master-KB-v1.0]]"
   - "[[Distributor-OS-ADR-Governance-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: 03_Verticals/01_Distributor-OS/Product-Architecture/Distributor-OS-Engineering-Governance-v1.0.md
 tags: [distributor-os, engineering-governance, spec-lifecycle, adr, migrated-from-notion, review-pending]
 ---
 
 > [!note]
-> This governance standard applies specifically to Distributor OS technical documentation. For the broader Quintuple vault governance standard, see [[Vault-Master-Architecture-v1.0]]. For Engineering build discipline, see [[Build-Discipline-Framework-v1.0]] (pending authoring).
+> This governance standard applies specifically to Distributor OS technical documentation. For the broader Quintuple vault governance standard, see [[Vault-Master-Architecture-v1.1]]. For Engineering build discipline, see [[Build-Discipline-Framework-v1.0]] (pending authoring).
 
 > [!info] Engineering Governance
 > Clear rules for how specs and architecture decisions are written, reviewed, versioned, and owned.
@@ -117,3 +117,11 @@ flowchart TD
 
 > [!success] Why this matters
 > Structured headings = **better semantic chunking for RAG retrieval**
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |

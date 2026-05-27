@@ -2,8 +2,8 @@
 title: Vector Memory Architecture ADR v1.0
 type: architectural-decision-record
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 co_author: Manoprathaban S (Engineering Architect)
@@ -271,7 +271,7 @@ Qdrant Instance (Mac Mini Pro)
 {
   "vertical_scope": ["Distributor-OS", "MindFleet-Academy"],
   "author": "Anand Ganesan",
-  "related_docs": ["[[Vault-Master-Architecture-v1.0]]", "[[DPDPA-Compliance-Framework-v1.0]]"],
+  "related_docs": ["[[Vault-Master-Architecture-v1.1]]", "[[DPDPA-Compliance-Framework-v1.0]]"],
   "access_tier": "full-read-all-team"
 }
 ```
@@ -686,6 +686,7 @@ Re-indexing is a significant operation — plan for 4-8 hours for the full vault
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-22 | Initial ADR authored. Locks Qdrant as vector database for MindFleet for Quintuple. Establishes three-tier memory architecture (LTM — quintuple_kb_vault collection; STM — per-persona stm_{persona_id} collections; Working Memory — in-context inference, not stored in Qdrant). Defines full collection schema: quintuple_kb_vault with mandatory payload fields (source_path, doc_title, doc_type, classification, persona_routing, last_updated, canon_version, chunk_index, chunk_total, section_header, doc_hash, indexed_at, dpdpa_contains_personal_data); STM schema with expires_at retention enforcement; audit_log schema for ethicspod's Rule 1 governance monitoring. Selects nomic-embed-text v1.5 (768 dimensions, local inference) as primary embedding model. Documents alternatives evaluated and rejected: ChromaDB (prototype-grade only), Weaviate (over-engineered for v1.0 scale, revisit at multi-tenant external deployment), Pinecone (cloud-only, categorically rejected), pgvector (performance and separation-of-concerns). Implements [[AI-Governance-Framework-v1.0]] Rule 7 (Closed IP exclusion from Qdrant) at indexing pipeline layer — not retrieval filter. DPDPA compliance: dpdpa_contains_personal_data flag per chunk; erasure protocol via ctopod chunk deletion; audit_log 7-year retention. Per-persona STM retention windows: masterpod/pmopod/ethicspod 90 days; researchpod/legalpod/cfopod/ctopod 60 days; chropod/salespod/cmopod/supportpod/designpod 30 days. Section-aware chunking: 512 tokens, 50 token overlap, header inclusion per chunk. 10-step deployment sequence for ctopod. Persona-scoped retrieval function implementation guide with MatchAny payload filter on persona_routing field. Hardware target: Mac Mini Pro for Qdrant host (persistent, always-on). | Founder (Anand Ganesan) + Mano (Engineering Architect, co-author) |
 
 ---

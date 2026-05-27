@@ -4,8 +4,8 @@ type: persona-kb-routing
 persona_id: ctopod
 function_alignment: Engineering & Technology
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,7 +13,7 @@ access: full-read-all-team
 related:
   - "[[ctopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: Quintuple-KB/04_Personas/03_ctopod/ctopod-KB-Routing.md
 tags: [persona-kb-routing, ctopod, qdrant, vector-memory]
 ---
@@ -102,3 +102,11 @@ The following folders are never retrieved by ctopod through Qdrant:
 5. **Hardware target note:** ctopod is deployed on Mac Mini Pro (dedicated; ctopod is Mano's daily working tool — available on his primary device alongside general inference). Use the Mac Mini Pro Qdrant endpoint. Qwen2.5-Coder-32B-Instruct (Q4_K_M, MLX runtime) is the target model per [[ctopod-Scope-v1.0]] §7.1. This is the code-specialised model selection — distinct from the general-purpose 72B models used by legalpod / cfopod / researchpod.
 
 6. **Agent-Architecture Specification reference:** This KB-Routing file is an input to ctopod's own Agent-Architecture Specification — authored by Mano (rather than ctopod authoring its own spec recursively). The spec translates this routing map plus [[ctopod-Scope-v1.0]] §7 (Model Orchestration) and §9 (Governance Interface) into the complete technical build requirements. ctopod's own spec is reviewed by Founder before build — this is the only spec where the build-to-blueprint sequence is not entirely ctopod-internal.
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |

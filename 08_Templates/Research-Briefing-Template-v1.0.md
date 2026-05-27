@@ -2,8 +2,8 @@
 title: Research Briefing Template v1.0
 type: template
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: researchpod (Founder-held until Edu OS Researcher in seat)
 classification: Open IP
@@ -25,7 +25,7 @@ tags: [template, research-briefing, researchpod, p0]
 > The standard format every researchpod Cadence Briefing and event-triggered briefing follows. Copy the scaffold below into `06_Research/_Briefings/`, fill it, and satisfy the quality gate. One template, four briefing types.
 ## §1 — How to Use
 1. Copy everything in the scaffold block below into a new file in `06_Research/_Briefings/`.
-2. Name it per [[Vault-Master-Architecture-v1.0]] conventions: `research-briefing-[type]-[YYYY-MM-DD].md` (e.g., `research-briefing-weekly-2026-06-01.md`).
+2. Name it per [[Vault-Master-Architecture-v1.1]] conventions: `research-briefing-[type]-[YYYY-MM-DD].md` (e.g., `research-briefing-weekly-2026-06-01.md`).
 3. Fill every placeholder. Set the `briefing_cadence` and emphasis per §2.
 4. Satisfy the quality gate before routing: facts/hypotheses labelled, sources cited and dated, confidence declared, recommendation explicit where warranted (per [[Research-Cadence-and-Outputs-v1.0]] §5).
 5. Route per the cadence calendar; a briefing not committed to the vault does not count as delivered.
@@ -86,6 +86,7 @@ Amendment authority: Founder only, per [[Research-and-Intelligence-Blueprint-v1.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-26 | Initial authoring. Fifth and final P0 child of the Research & Intelligence Blueprint. Establishes the standard briefing scaffold (Executive Summary / Key Findings / Domain Status / Implications / Recommended Actions / Sources) serving all four briefing types via a type field and per-type emphasis (§2); structurally enforces the [[Research-Cadence-and-Outputs-v1.0]] §5 quality gate through mandatory Type, Confidence, and Source columns in Key Findings and a mandatory Sources section; sets naming, routing, and commit discipline (§1). Built on the skeleton in [[Vault-Master-Architecture-v1.0]] Appendix D.3, hardened to the Research function's §5.4 standards. status: draft pending Founder review. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
+| v1.0 | 2026-05-26 | Initial authoring. Fifth and final P0 child of the Research & Intelligence Blueprint. Establishes the standard briefing scaffold (Executive Summary / Key Findings / Domain Status / Implications / Recommended Actions / Sources) serving all four briefing types via a type field and per-type emphasis (§2); structurally enforces the [[Research-Cadence-and-Outputs-v1.0]] §5 quality gate through mandatory Type, Confidence, and Source columns in Key Findings and a mandatory Sources section; sets naming, routing, and commit discipline (§1). Built on the skeleton in [[Vault-Master-Architecture-v1.1]] Appendix D.3, hardened to the Research function's §5.4 standards. status: draft pending Founder review. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 ---
 *The format that makes every researchpod briefing consistent, sourced, and decision-ready. When this conflicts with [[Research-Cadence-and-Outputs-v1.0]] or the Blueprint, they win.*

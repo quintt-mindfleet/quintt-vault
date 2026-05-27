@@ -4,8 +4,8 @@ type: persona-charter
 persona_id: researchpod
 function_alignment: Research & Intelligence
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -16,7 +16,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
@@ -611,6 +611,7 @@ output is treated as definitive without Founder calibration. Standard audit trai
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-22 | Initial charter authored. Establishes researchpod as Functional Specialist (service function) in Research & Intelligence. Canonical research authority held at L1 (Founder) at lock date; L2 Research Architect trajectory for incoming Edu OS Researcher over 12-18 months. Seven intelligence domains per [[Research-and-Intelligence-Blueprint-v1.0]] §3A. Three output types: Cadence Briefings (weekly/monthly/quarterly), Standing Indexes (eight across seven domains), Initiative Packages (on-commission via three-tier commissioning protocol). Four operating modes: Intelligence Production (cadence + Standing Index maintenance), Commission Response (Initiative Packages), Technical Handoff (Domain 6 flag-to-ctopod protocol), Organisational Learning (Domain 7 synthesis from pmopod retrospectives). Most extensive inter-persona interface map in the 13-persona network — standing interfaces with all 12 other personas documented. DPDPA processing: business contact information only (legitimate use basis); no private or sensitive individual data; no internal team HR data. Model: Qwen2.5-72B-Instruct on Mac Mini Pro (MLX runtime, Q4_K_M) — 72B justified by service function role (quality degradation here propagates across all 11 consuming personas). Corpus readiness threshold: 4 P0 child documents + Research Architect in seat for Domain 4/5 operations. Template fidelity to [[Persona-Charter-Template-v1.0]] v1.0. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0 | 2026-05-27 | Activated (draft→active). Forward-reference links to the four Research P0 child documents ([[Standing-Index-Registry-v1.0]], [[College-Customer-Intelligence-Index-v1.0]], [[Research-Cadence-and-Outputs-v1.0]], [[Research-Briefing-Template-v1.0]]) now resolve. Corrected §3.2 output-type list numbering (rendered 8/9/10 → 1/2/3; markdown auto-continuation artefact from the §3.1 domain list). Corrected the dangling "§5.1 Commissioning Protocol" self-reference to anchor explicitly to [[Research-and-Intelligence-Blueprint-v1.0]] §5.1. Corrections only; no scope or doctrine amendment; canon_version held at v1.0 as first activation. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 

@@ -2,8 +2,8 @@
 title: Research Cadence and Outputs v1.0
 type: protocol
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: researchpod (Founder-held until Edu OS Researcher in seat)
 classification: Hybrid IP
@@ -88,7 +88,7 @@ Cadence Briefings are produced on a fixed calendar regardless of other demands. 
 | Monthly | Cross-domain synthesis — what changed across all seven domains; Standing Index update status; flag-level summary of Academic & Technical signals; Founder briefing |
 | Quarterly | Strategic intelligence review — trend lines, pattern shifts, domain-health assessment, capital-context intelligence for Series A |
 ### 3.3 Where Committed + Naming
-All briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.0]] naming conventions (e.g., `research-briefing-weekly-2026-06-01.md`). A briefing that is produced but not committed to the vault does not count as delivered — the vault is the record.
+All briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.1]] naming conventions (e.g., `research-briefing-weekly-2026-06-01.md`). A briefing that is produced but not committed to the vault does not count as delivered — the vault is the record.
 ### 3.4 Format
 Every briefing follows [[Research-Briefing-Template-v1.0]] (P0 child). Facts separated from hypotheses; sources cited and dated; recommendation explicit where warranted; confidence declared per §5.
 ---
@@ -132,6 +132,7 @@ The tier table (§2.1) and the calendar (§3.1) must stay synchronised with Blue
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-26 | Initial authoring. Operationalises the commissioning protocol (Model B — three priority tiers, the Standard Research Commission format, weekly capacity declaration, Founder override with displacement-to-hiring-signal logging, and the commission lifecycle with quality gate); codifies the Cadence Briefing calendar with per-briefing content, commit location, and naming (§3); defines the event-triggered briefing criteria per domain with the material-and-time-sensitive threshold test (§4 — the net-new content the Blueprint defers here); restates the five-part output quality gate (§5); sets Founder-only amendment authority and companion synchronisation with Blueprint §5.1/§5.3 and [[Research-Briefing-Template-v1.0]] (§6). Sourced from [[Research-and-Intelligence-Blueprint-v1.0]] §5.1, §5.3, §3B. status: draft pending Founder review. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect |
 ---
 *The protocol that gives researchpod a queue, a cadence, and a quality gate. When this conflicts with [[Research-and-Intelligence-Blueprint-v1.0]], the Blueprint wins.*

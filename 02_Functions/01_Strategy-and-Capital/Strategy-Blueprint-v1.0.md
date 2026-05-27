@@ -2,8 +2,8 @@
 title: Strategy Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0
-canon_version: v1.0
+version: v1.0.1
+canon_version: v1.0.1
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -11,7 +11,7 @@ access: full-read-all-team
 persona_routing:
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[AG-Persona-Prompt-v2]]"
@@ -732,6 +732,7 @@ Definitions as used at Quintuple. Where a term is already defined in [[Quintuple
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-21 | Initial Strategy Blueprint authored. Establishes the eight strategic domains masterpod owns (§3A); locks masterpod as MindFleet for Quintuple Control System with Synthesis and Orchestration modes under v1.0 Human-in-the-Loop constraint (§3B); maps the Strategy function to the Quintuple Five (§4); codifies operational protocols for decision-making, vertical activation, directive issuance, researchpod feed, strategic review rhythm, and conflict resolution (§5); sequences eight child documents at P0 / P1 / P2 priorities (§6); establishes Founder-only amendment authority (§7); fixes masterpod KB routing and cross-persona authority profile (Appendices A–B). Capital figures sourced exclusively from [[Canonical-Facts-v2026-05]]; gaps marked 🟡 TBC. Structural template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Strategy design |
 
 ---
