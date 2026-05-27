@@ -48,7 +48,7 @@ except ImportError:
 
 INDEX_FORMAT_VERSION = "v1.0"          # the index filename/handle — kept stable to preserve references
 GENERATOR_VERSION = "v1.1"             # this script's version — emitted in the index frontmatter
-SKIP_DIRS = {".git", ".obsidian", "node_modules", ".trash", ".DS_Store"}
+SKIP_DIRS = {".git", ".obsidian", "node_modules", ".trash", ".DS_Store", "--help"}
 
 # --- VMA v1.1 controlled vocabularies (Vault-Architecture-ADR-v1.0 §5.1 / §6.2) -------------------
 CANONICAL_STATUS = {"draft", "living", "locked", "superseded", "archived"}

@@ -1,6 +1,6 @@
 ---
 title: Vault Completion Baseline — 2026-05-27
-type: recon-report
+type: audit
 status: generated
 version: v1.0
 last_updated: 2026-05-27

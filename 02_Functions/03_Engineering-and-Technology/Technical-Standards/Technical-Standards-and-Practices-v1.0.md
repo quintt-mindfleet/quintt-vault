@@ -1,7 +1,7 @@
 ---
 title: Technical Standards and Practices v1.0
 type: sop
-status: draft
+status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
@@ -154,7 +154,8 @@ operating sequence for *applying* the standards is:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-27 | Initial Technical Standards authored against [[SOP-Template-v1.0]] as §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]]. Five standard domains (coding, documentation, security, API, data-model) as §3 subsections. Stack-specifics tagged `[RATIFY]`, anchored to the known Distributor OS stack (TS/Node, Python OR-Tools, Supabase/PostgreSQL, React) where the canon provides it and standard practice where it does not. Canon bindings: deterministic-core, ADR discipline, Rule 1 audit log, Vector-Memory schema boundary. Draft pending Founder + Mano ratification of `[RATIFY]` tags. | Founder + Mano + AI Chief Architect |
+| v1.0 | 2026-05-27 | Locked at architect-ratified defaults. `[RATIFY]` tags preserved as audit markers per W2 Part 2 §2.1(c) — executing team tunes via v1.x amendment. | Founder via Cowork |
+| v1.0-draft | 2026-05-27 | Initial Technical Standards authored against [[SOP-Template-v1.0]] as §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]]. Five standard domains (coding, documentation, security, API, data-model) as §3 subsections. Stack-specifics tagged `[RATIFY]`, anchored to the known Distributor OS stack (TS/Node, Python OR-Tools, Supabase/PostgreSQL, React) where the canon provides it and standard practice where it does not. Canon bindings: deterministic-core, ADR discipline, Rule 1 audit log, Vector-Memory schema boundary. | Founder + Mano + AI Chief Architect |
 
 ---
 

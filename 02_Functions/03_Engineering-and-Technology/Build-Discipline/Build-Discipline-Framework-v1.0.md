@@ -1,7 +1,7 @@
 ---
 title: Build Discipline Framework v1.0
 type: framework
-status: draft
+status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-27
@@ -145,7 +145,8 @@ The commit-to-production sequence:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-27 | Initial Build Discipline Framework authored against [[SOP-Template-v1.0]] as §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]]. Four domains: CI/CD (§3.1), testing (§3.2), release protocol (§3.3), technical-debt governance (§3.4, per Blueprint §5.5 three-tier model). Gates structured HITL-boundary-aware (Rule 2) and forward-compatible with the Option-B supervised-agent end-state without inheriting repo architecture. Stack-specifics `[RATIFY]`-tagged (GitHub/Actions/coverage anchored to known stack + standard practice). Draft pending Founder + Mano ratification. | Founder + Mano + AI Chief Architect |
+| v1.0 | 2026-05-27 | Locked at architect-ratified defaults. `[RATIFY]` tags preserved as audit markers per W2 Part 2 §2.1(c) — executing team tunes via v1.x amendment. | Founder via Cowork |
+| v1.0-draft | 2026-05-27 | Initial Build Discipline Framework authored against [[SOP-Template-v1.0]] as §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]]. Four domains: CI/CD (§3.1), testing (§3.2), release protocol (§3.3), technical-debt governance (§3.4, per Blueprint §5.5 three-tier model). Gates structured HITL-boundary-aware (Rule 2) and forward-compatible with the Option-B supervised-agent end-state without inheriting repo architecture. Stack-specifics `[RATIFY]`-tagged (GitHub/Actions/coverage anchored to known stack + standard practice). | Founder + Mano + AI Chief Architect |
 
 ---
 

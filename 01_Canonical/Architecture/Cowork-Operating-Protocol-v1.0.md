@@ -1,10 +1,11 @@
 ---
 title: Cowork Operating Protocol v1.0
 type: sop
-status: draft
+status: locked
 canon_version: v1.0
-version: v1.0.1
+version: v1.0.2
 last_updated: 2026-05-27
+mutability: append-only
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -76,6 +77,57 @@ stop at the gate and wait for Founder confirmation. Do not run a rule-change and
 **A9 — Verify before declaring done.** Regenerate the index and confirm the post-state matches the
 instruction's success criteria (e.g. zero non-canonical statuses) before emitting the run report.
 
+**A10 — Register-Update-On-Completion (Standing Rule).** Every Cowork run that authors, modifies,
+locks, or otherwise completes a deliverable tracked by [[Master-P0-P1-P2-Action-Register-v1.0]]
+(canonical reference) and its colocated live xlsx MUST update the register in the same run,
+atomically with the deliverable change, in the same git commit. The register is never out of sync
+with the vault for more than one Cowork run.
+
+*Procedure (per affected deliverable):*
+
+1. **Identify register row(s).** Match by Action ID (preferred) or Document Name. Multiple rows may
+   be affected if the deliverable is cross-referenced via the Deduplication Ledger.
+2. **Update Status column** per the canonical status-determination rules:
+   - `locked` / `living` / `active` / `generated` → **✅ Complete**
+   - `draft` → **🟠 In Progress**
+   - file absent → **🟡 Not Started**
+   - `superseded` / `archived` → **🟡 Not Started** (current version needs author)
+3. **Update Notes column.** Format: `<actual-path> · status: <literal> · version: <literal> · updated <YYYY-MM-DD>`
+4. **Columns that MUST NOT be modified by an A10 update:** Action ID, Source Blueprint, Document Name,
+   Priority, Vault Path, Owner, Dependency, Due Date. (Vault Path is modified only when the packet
+   explicitly scopes a path correction — never as a side effect of a deliverable update.)
+5. **Orphan deliverables (no register row exists): HALT.** Report to Founder. Do NOT autonomously add
+   register rows. Orphan additions require Founder approval per-instance and are executed only when
+   explicitly scoped into a packet.
+6. **Save updated xlsx** as part of the same git commit as the authored/locked deliverable. Targeted
+   `git add` (per A1) — never `git add -A`.
+7. **Increment the colocated Master Register markdown's `version:` field** and append a CHANGELOG row.
+   Per VMA v1.1 §8.1, the register is a `living` document — it increments in place. CHANGELOG row format:
+   `| vX.Y.Z | YYYY-MM-DD | <one-line summary of register changes> | Founder via Cowork |`
+8. **Append "Register Updates" section to the Run Report.** Mandatory format:
+
+```
+Register Updates (this run):
+- <Action ID>  <Document Name>  <old status> → <new status>  (<status reason>)
+- …
+Total transitions: N
+Orphan halts encountered: M  (M=0 means clean run)
+```
+
+*Why this rule exists.* The register is the Plan-vs-Actual instrument. If task completion and register
+update are separated in time, the register drifts from reality between updates — exactly the failure
+mode the register exists to prevent. Atomic update closes that gap permanently.
+
+*Exception — read-only recon packets.* Read-only Cowork runs that do not modify deliverables also do
+not update the register. Recon outputs that surface state observations are advisory inputs to a
+subsequent write packet, not register updates themselves. Read-only packets include
+"Register Updates: none — read-only run" in the Run Report for explicit confirmation.
+
+> **Numbering note (audit record).** The packet that introduced this rule (Stage-C, 2026-05-27) designated
+> it "A4." The actual protocol contained A1–A9 at time of authoring, making A10 the correct append
+> position. The rule is numbered A10 to avoid renumbering existing rules. All future references should
+> cite A10. Deviation from packet spec noted in Stage-C Run Report §6.
+
 ---
 
 ## PART B — MANDATORY END-OF-RUN REPORT
@@ -145,6 +197,7 @@ Build resumes at: <where>. Blocked-on (if any): <gate>.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-05-27 | Added A10 — Register-Update-On-Completion standing rule. Status flip draft→locked. (Packet designated A4; renumbered A10 to avoid collision with existing A4–A9; audit note embedded in rule body.) mutability: append-only added. | Founder via Cowork |
 | v1.0.1 | 2026-05-27 | A3 amended: git is Founder-executed (bindfs unlink constraint confirmed as permanent, not occasional). Cowork edits files; Founder runs git. | Founder |
 | v1.0 | 2026-05-27 | Initial protocol. Codifies Part A standing rules (vault-root discipline; targeted-adds-only after the `git add -A` deletion near-miss; lock-file recovery pattern; never hand-edit the index; per-batch reasoned commits; Founder-only actions; flag-don't-guess; gate respect; verify-before-done) and Part B mandatory structured end-of-run report with self-verifying state-delta arithmetic. Derived from the Vault-Architecture-ADR reconciliation run. | Founder (Anand Ganesan) |
 

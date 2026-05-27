@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.1
-canon_version: v1.0.1
+version: v1.0.2
+canon_version: v1.0.2
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-05-27 | Stage C reconciliation: 13 path corrections · 6 🟡/🟠→✅ ambiguity confirmations (P0-027, P0-033, P1-030, P1-031, P1-037, P2-030) · 2 Engineering P0 locks (P0-013 + P0-015) · 3 orphan additions (P1-063 dap-framework, P1-064 pip-framework, P1-065 Brand-Color-System). Headline: ✅ 23/161 → 34/164 (14.3% → 20.7%). | Founder via Cowork |
 | v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 
 ---
