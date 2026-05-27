@@ -1,9 +1,10 @@
 ---
 title: Vector Memory Architecture ADR v1.0
 type: architectural-decision-record
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 co_author: Manoprathaban S (Engineering Architect)
 classification: Hybrid IP
