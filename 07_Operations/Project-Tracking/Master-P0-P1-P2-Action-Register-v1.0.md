@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.5
-canon_version: v1.0.5
+version: v1.0.6
+canon_version: v1.0.6
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.6 | 2026-05-28 | Orphan-add P0 row: Multi-Model-Hybrid-LCM-v1.0 (canonical Architecture, P0 peer of MindFleet-Architecture-Rules / Vector-Memory-ADR). Authored draft per Stage F packet. Status ✅ per Precedent 3.3.1, lock pending Stage F+1. | Cowork per AG direction |
 | v1.0.5 | 2026-05-28 | Stage E: Platform-Architecture-ADR-v1.0 locked (status: draft → locked). P1-022 Notes updated — lock-pending annotation removed; locked-state annotation added. No status transitions; no row count change. | Founder via Cowork |
 | v1.0.4 | 2026-05-28 | Stage D Corrective: Platform-Architecture-ADR-v1.0 rescoped (§4.2 Phase-6 deferral, §3.5 mechanism reframe, §6.3 gating rewrite, §6.4 boundary expansion). Deleted orphan rows P1-066–P1-069 (sub-ADRs are Phase-6, not Phase-5). Headline: ✅ 35/164 (21.3%). P1 count: 69→65. Total: 168→164. | Founder via Cowork |
 | v1.0.3 | 2026-05-27 | Stage D: Platform-Architecture-ADR-v1.0 authored (draft); P1-022 🟡→✅ (complete content awaiting lock). Added 4 sub-ADR orphan rows (P1-066 Data-Layer, P1-067 Repo-Topology, P1-068 Legacy-Disposition, P1-069 Build-Methodology) per umbrella §4.2. Headline: ✅ 34/164 → 35/168 (20.7% → 20.8%). P1 count: 62→69. | Founder via Cowork |
@@ -142,18 +143,18 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 ---
 
-### Live state (post Stage D Corrective — 2026-05-28)
+### Live state (post Stage F — 2026-05-28)
 
 | Priority | Count |
 |---|---|
-| P0 | 50 |
+| P0 | 51 |
 | P1 | 65 |
 | P2 | 49 |
-| **Total** | **164** |
+| **Total** | **165** |
 
 | Status | Count |
 |---|---|
-| ✅ Complete | 35 |
+| ✅ Complete | 36 |
 | 🟠 In Progress | 10 |
 | 🟡 Not Started | 119 |
 
