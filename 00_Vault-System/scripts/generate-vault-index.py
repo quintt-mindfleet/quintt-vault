@@ -12,6 +12,17 @@ frontmatter — the source of truth. Hand-editing reintroduces the drift it
 exists to eliminate. Regenerate at session close; commit as the session's
 final commit. The git history of the index file IS the build-state history.
 
+GENERATOR v1.1 (2026-05-27) — aligned to Vault-Master-Architecture v1.1 / Vault-Architecture-ADR-v1.0:
+  * Version column now reads the MANDATORY `version` field (§8.1), not the optional
+    `canon_version` (§8.2). A locked/living doc with no `version` shows "—" — the gap is now visible.
+  * Self-policing compliance flags added for the v1.1 controlled vocabularies:
+      - missing-version      : status ∈ {living, locked, superseded, archived} but no `version` field
+      - non-canonical-status : status not in the v1.1 five-state set (or the exempt own-lifecycle set)
+      - non-canonical-type   : type not in the v1.1 §8.1 curated enum
+    Counts are summarised near the top; in-scope violators are listed in a Compliance section.
+    Academy (parked, out of scope) violations are tallied separately so the in-scope signal stays clean.
+  Filename and table format are unchanged — all `[[Vault-Index-v1.0]]` references remain intact.
+
 USAGE
 -----
     # from anywhere, pass the vault root explicitly (recommended):
@@ -35,8 +46,38 @@ try:
 except ImportError:
     sys.exit("PyYAML required: pip install pyyaml")
 
-INDEX_FORMAT_VERSION = "v1.0"
+INDEX_FORMAT_VERSION = "v1.0"          # the index filename/handle — kept stable to preserve references
+GENERATOR_VERSION = "v1.1"             # this script's version — emitted in the index frontmatter
 SKIP_DIRS = {".git", ".obsidian", "node_modules", ".trash", ".DS_Store"}
+
+# --- VMA v1.1 controlled vocabularies (Vault-Architecture-ADR-v1.0 §5.1 / §6.2) -------------------
+CANONICAL_STATUS = {"draft", "living", "locked", "superseded", "archived"}
+# own-lifecycle statuses that are legitimate and NOT canonical-document statuses (ADR §5.4):
+EXEMPT_STATUS = {"generated", "pending-application"}
+# statuses for which `version` is mandatory (ADR §5.1; draft is optional):
+VERSION_REQUIRED_STATUS = {"living", "locked", "superseded", "archived"}
+
+CANONICAL_TYPES = {
+    # canonical / architecture
+    "canonical-document", "canonical-identity-document", "canonical-architecture-document",
+    "canonical-framework-document", "canonical-facts", "architectural-decision-record",
+    # function & persona doctrine
+    "function-blueprint", "persona-charter", "persona-prompt", "persona-kb-routing", "role-charter",
+    # operational doctrine (blueprint children)
+    "policy", "sop", "framework", "playbook", "handbook", "protocol", "child-document",
+    "operational-runbook",
+    # research
+    "research-briefing", "standing-index", "registry", "strategic-intel", "brief",
+    # operational / system
+    "meeting-notes", "decision-log", "retrospective", "project-tracking", "plan", "audit",
+    "map-of-content", "system-document", "template", "vault-index", "vault-patch",
+    # vertical
+    "vertical-kb", "brand-design", "personal-record",
+}
+
+# Project-scope convenience: paths under these prefixes are PARKED (out of scope per the
+# Academy-defer decision). Their compliance violations are tallied separately, not hidden.
+PARKED_PREFIXES = ("03_Verticals/02_MindFleet-Academy",)
 
 
 def resolve_vault_root() -> Path:
@@ -70,6 +111,25 @@ def parse_frontmatter(text):
     return fm, None
 
 
+def compliance_flags(fm: dict) -> list:
+    """Return v1.1 compliance violations for a cleanly-parsed file (empty list if compliant)."""
+    flags = []
+    status = str(fm.get("status", "")) if fm.get("status") is not None else ""
+    typ = str(fm.get("type", "")) if fm.get("type") is not None else ""
+
+    if status and status not in CANONICAL_STATUS and status not in EXEMPT_STATUS:
+        flags.append("non-canonical-status")
+    if typ and typ not in CANONICAL_TYPES:
+        flags.append("non-canonical-type")
+    if status in VERSION_REQUIRED_STATUS and not fm.get("version"):
+        flags.append("missing-version")
+    return flags
+
+
+def is_parked(path: str) -> bool:
+    return any(path.replace(os.sep, "/").startswith(p) for p in PARKED_PREFIXES)
+
+
 def main():
     vault_root = resolve_vault_root()
     index_path = vault_root / "00_Vault-System" / "Vault-Index-v1.0.md"
@@ -92,9 +152,11 @@ def main():
             fm, err = parse_frontmatter(text)
             if err:
                 exceptions.append((rel(fp), err))
-                files.append({"path": rel(fp), "name": fn, "fm": {}, "flag": err})
+                files.append({"path": rel(fp), "name": fn, "fm": {}, "flag": err, "compliance": []})
             else:
-                files.append({"path": rel(fp), "name": fn, "fm": fm, "flag": None})
+                cflags = compliance_flags(fm)
+                files.append({"path": rel(fp), "name": fn, "fm": fm,
+                              "flag": "; ".join(cflags), "compliance": cflags})
 
     files.sort(key=lambda f: f["path"])
 
@@ -103,6 +165,18 @@ def main():
         by_status[str(f["fm"].get("status", "—"))] += 1
         by_type[str(f["fm"].get("type", "—"))] += 1
 
+    # compliance tallies — in-scope vs parked
+    comp_inscope, comp_parked = defaultdict(int), defaultdict(int)
+    inscope_violators = []
+    for f in files:
+        if not f["compliance"]:
+            continue
+        target = comp_parked if is_parked(f["path"]) else comp_inscope
+        for c in f["compliance"]:
+            target[c] += 1
+        if not is_parked(f["path"]):
+            inscope_violators.append((f["path"], "; ".join(f["compliance"])))
+
     by_folder = defaultdict(list)
     for f in files:
         top = f["path"].split(os.sep)[0] if os.sep in f["path"] else "(root)"
@@ -110,6 +184,12 @@ def main():
 
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     total = len(files)
+
+    def comp_line(d):
+        return " · ".join(f"`{k}` {d[k]}" for k in sorted(d)) if d else "none"
+
+    parked_total = sum(comp_parked.values())
+
     out = []
     out += [
         "---",
@@ -117,6 +197,7 @@ def main():
         "type: vault-index",
         "status: generated",
         f"index_format_version: {INDEX_FORMAT_VERSION}",
+        f"generator_version: {GENERATOR_VERSION}",
         f"generated: {now}",
         f"file_count: {total}",
         "owner: Anand Ganesan (Founder & MD)",
@@ -131,11 +212,14 @@ def main():
         "`generate-vault-index.py`; the git history of this file is the build-state "
         "history. Hand-editing reintroduces the drift this index exists to eliminate.",
         "",
-        f"**Generated:** {now}  ·  **Files:** {total}",
+        f"**Generated:** {now}  ·  **Files:** {total}  ·  **Generator:** {GENERATOR_VERSION}",
         "",
         "**By status:** " + " · ".join(f"`{k}` {v}" for k, v in sorted(by_status.items())),
         "",
         "**By type:** " + " · ".join(f"`{k}` {v}" for k, v in sorted(by_type.items())),
+        "",
+        "**Compliance (v1.1, in-scope):** " + comp_line(comp_inscope)
+        + (f"  ·  (+{parked_total} parked Academy violations, out of scope)" if parked_total else ""),
         "",
     ]
     if exceptions:
@@ -153,11 +237,20 @@ def main():
                 f["name"],
                 str(fm.get("type", "—")),
                 str(fm.get("status", "—")),
-                str(fm.get("canon_version", "—")),
+                str(fm.get("version", "—")),          # v1.1: mandatory field, not canon_version
                 str(fm.get("last_updated", "—")),
                 str(fm.get("classification", "—")),
                 f["flag"] or "",
             ]) + " |")
+        out.append("")
+
+    if inscope_violators:
+        out += ["---", "", "## Compliance Flags (VMA v1.1)", "",
+                "In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary "
+                "or mandatory `version`). Remediate before the next corpus query. Parked Academy "
+                "violations are excluded here and counted in the summary above.",
+                "", "| File | Flag |", "|---|---|"]
+        out += [f"| {p} | {c} |" for p, c in inscope_violators]
         out.append("")
 
     if exceptions:
@@ -170,7 +263,9 @@ def main():
 
     index_path.parent.mkdir(parents=True, exist_ok=True)
     index_path.write_text("\n".join(out) + "\n", encoding="utf-8")
-    print(f"Wrote {rel(index_path)} — {total} files, {len(exceptions)} exceptions.")
+    print(f"Wrote {rel(index_path)} — {total} files, {len(exceptions)} exceptions, "
+          f"{sum(comp_inscope.values())} in-scope compliance flags "
+          f"({parked_total} parked).")
 
 
 if __name__ == "__main__":
