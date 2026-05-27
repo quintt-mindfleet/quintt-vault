@@ -1,9 +1,10 @@
 ---
 title: Customer and Product Experience Blueprint v1.0
 type: function-blueprint
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-21
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -12,7 +13,7 @@ persona_routing:
   - designpod
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"
