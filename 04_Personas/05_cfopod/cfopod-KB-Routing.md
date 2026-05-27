@@ -12,7 +12,7 @@ access: full-read-all-team
 related:
   - "[[cfopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: Quintuple-KB/04_Personas/05_cfopod/cfopod-KB-Routing.md
 tags: [persona-kb-routing, cfopod, qdrant, vector-memory]
 ---

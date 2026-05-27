@@ -16,7 +16,7 @@ persona_routing:
   - legalpod
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"

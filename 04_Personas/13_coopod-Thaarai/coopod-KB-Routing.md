@@ -12,7 +12,7 @@ access: full-read-all-team
 related:
   - "[[coopod-Thaarai-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
 vault_path: Quintuple-KB/04_Personas/13_coopod-Thaarai/coopod-KB-Routing.md
 tags: [persona-kb-routing, coopod, thaarai, qdrant, vector-memory, layer-a]
 ---

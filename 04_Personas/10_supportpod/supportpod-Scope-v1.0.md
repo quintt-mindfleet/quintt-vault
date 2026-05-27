@@ -15,7 +15,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Customer-and-Product-Experience-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.0]]"
+  - "[[Vault-Master-Architecture-v1.1]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/10_supportpod/supportpod-Scope-v1.0.md
