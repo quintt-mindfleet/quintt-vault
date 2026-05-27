@@ -4,7 +4,7 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.1
-generated: 2026-05-27 21:25
+generated: 2026-05-27 21:39
 file_count: 220
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
@@ -15,9 +15,9 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-05-27 21:25  ·  **Files:** 220  ·  **Generator:** v1.1
+**Generated:** 2026-05-27 21:39  ·  **Files:** 220  ·  **Generator:** v1.1
 
-**By status:** `archived` 1 · `draft` 34 · `generated` 3 · `living` 20 · `locked` 78 · `pending-application` 2 · `superseded` 1 · `—` 81
+**By status:** `archived` 1 · `draft` 33 · `generated` 3 · `living` 20 · `locked` 79 · `pending-application` 2 · `superseded` 1 · `—` 81
 
 **By type:** `architectural-decision-record` 4 · `audit` 3 · `brand-design` 1 · `brief` 1 · `canonical-architecture-document` 5 · `canonical-document` 4 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-identity-document` 8 · `child-document` 3 · `framework` 6 · `function-blueprint` 8 · `handbook` 1 · `map-of-content` 2 · `operational-runbook` 1 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 2 · `playbook` 1 · `policy` 3 · `project-tracking` 1 · `protocol` 1 · `registry` 1 · `role-charter` 5 · `sop` 5 · `standing-index` 1 · `strategic-intel` 1 · `system-document` 5 · `template` 9 · `vault-index` 1 · `vault-patch` 2 · `vertical-kb` 7 · `—` 81
 
@@ -45,7 +45,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | I-equals-MC2.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | LCM-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | MindFleet-Architecture-Rules-v1.0.md | canonical-document | living | v1.0.3 | 2026-05-27 | Hybrid IP |  |
-| Platform-Architecture-ADR-v1.0.md | architectural-decision-record | draft | v1.0 | 2026-05-28 | Hybrid IP |  |
+| Platform-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0 | 2026-05-28 | Hybrid IP |  |
 | Vault-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Vector-Memory-Architecture-ADR-v1.0.md | architectural-decision-record | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | The-Balloon-Principle.md | canonical-framework-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
@@ -276,7 +276,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
-| Master-P0-P1-P2-Action-Register-v1.0.md | project-tracking | living | v1.0.4 | 2026-05-28 | Hybrid IP |  |
+| Master-P0-P1-P2-Action-Register-v1.0.md | project-tracking | living | v1.0.5 | 2026-05-28 | Hybrid IP |  |
 | Persona-Stratum-Recon-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Vault-Completion-Baseline-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Distributor-OS-Runbook-Standard-v1.0.md | operational-runbook | locked | v1.0 | 2026-05-21 | Hybrid IP |  |

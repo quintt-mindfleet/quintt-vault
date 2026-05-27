@@ -1,10 +1,11 @@
 ---
 title: Platform Architecture ADR v1.0
 type: architectural-decision-record
-status: draft
+status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-28
+locked_date: 2026-05-28
 content_revisions:
   - "2026-05-28-A: §4.2 rescoped from sub-ADR inventory (Phase-5 P1) to Phase-6 deferral rationale. §3.5 reframed from commissioning to governance mechanism. §6.3 gating rewritten — sub-ADR pre-conditioning removed; Phase-5 Engineering P1 items (P1-018 to P1-021) retained. §6.4 explicit boundary expanded with Phase-6 deferral rationale per phase-ordering discipline."
 owner: Anand Ganesan (Founder & MD)
@@ -54,11 +55,11 @@ tags: [adr, platform-architecture, shared-core, 8-layer, vertical-configuration,
 
 ## §1 — STATUS
 
-**Draft** · 2026-05-27.
+**Locked** · 2026-05-28.
 
-Awaiting Founder ratification and lock. Once locked, this ADR is the canonical reference for every platform-level architectural decision at Quintuple Technology Private Limited and becomes the gate document for Phase 6 build-enablement work (per [[Engineering-and-Technology-Blueprint-v1.0]] §5.2 — Build-to-Blueprint discipline).
+Ratified by Founder without structural edits after Stage D Corrective rescope (sub-ADR commissioning deferred to Phase 6 per locked Phase-5/6 discipline). This ADR is the canonical reference for every platform-level architectural decision at Quintuple Technology Private Limited and is the gate document for Phase 6 build-enablement work (per [[Engineering-and-Technology-Blueprint-v1.0]] §5.2 — Build-to-Blueprint discipline).
 
-Locks per [[Vault-Master-Architecture-v1.1]] §8.1 living-document discipline. Once locked, content is frozen; amendments require patch-bump and CHANGELOG entry per [[Cowork-Operating-Protocol-v1.0]] A4.
+Content is now frozen per [[Vault-Master-Architecture-v1.1]] §8.1. Amendments require a patch-bump or version increment per §7 and a CHANGELOG entry per [[Cowork-Operating-Protocol-v1.0]] A10.
 
 ---
 
@@ -363,8 +364,10 @@ Per [[Vault-Master-Architecture-v1.1]] §8.1, this ADR is `locked` (status). Any
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-27 | Initial Platform Architecture ADR authored as umbrella governing five decisions (8-Layer-Architecture canonicality, shared-core principle, vertical configuration layer, ADR discipline meta-rules, sub-ADR governance) and commissioning four queued sub-ADRs (Data-Layer + Multi-Tenant Data-Model, Repo-Topology + Contract-Governance, Legacy-MindFleet-1.0-Disposition, Build-Methodology-Decision) alongside the already-locked Vector-Memory-Architecture-ADR. Status: draft. | Founder authored via Chief Architect (Chat); pending Founder ratification and lock. |
+| v1.0 | 2026-05-28 | Status flip: draft → locked. Founder ratified without structural edits. ADR now the canonical reference for platform-level architectural decisions. Phase-6 sub-ADR commissioning gated on vault-completion + Cowork full-vault scan per §4.2. | Founder via Cowork Stage E. |
+| v1.0 | 2026-05-28 | Content revision 2026-05-28-A applied: §4.2 rescoped from sub-ADR commissioning table to Phase-6 deferral rationale (Phase-5/6 discipline lock); §3.5 reframed governance-mechanism-not-commissioning; §6.3 gating rewritten (sub-ADR pre-conditioning removed; Phase-5 Engineering P1 items P1-018 to P1-021 retained); §6.4 explicit boundary expanded with per-item Phase-6 deferral logic and structural discipline statement. Umbrella decisions §3.1–§3.4 preserved unchanged. Status: draft (correction on draft, no version bump). | Founder via Cowork Stage D Corrective. |
+| v1.0 | 2026-05-27 | Initial Platform Architecture ADR authored as umbrella governing five decisions: (1) [[8-Layer-Architecture]] canonicality, (2) shared-core platform principle, (3) vertical configuration layer principle, (4) platform ADR discipline meta-rules, (5) sub-ADR governance mechanism. Locked precedent: [[Vector-Memory-Architecture-ADR-v1.0]]. Status: draft. | Founder authored via Chief Architect (Chat). |
 
 ---
 
-*End of ADR. Status: draft, awaiting Founder ratification. Once locked, sub-ADR authoring sequence begins per §4.2.*
+*End of ADR. Status: locked · 2026-05-28. Phase-5 Engineering P1 queue now open (P1-018 through P1-021). Phase-6 sub-ADR authoring gated on vault completion + Phase-5/6 bridge scan per §4.2.*
