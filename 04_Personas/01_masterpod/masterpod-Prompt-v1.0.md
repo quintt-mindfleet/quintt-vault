@@ -3,9 +3,10 @@ title: masterpod Prompt v1.0
 type: persona-prompt
 persona_id: masterpod
 function_alignment: Strategy & Capital
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team

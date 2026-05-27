@@ -3,9 +3,10 @@ title: masterpod KB Routing v1.0
 type: persona-kb-routing
 persona_id: masterpod
 function_alignment: Strategy & Capital
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -56,7 +57,7 @@ masterpod has the broadest vault routing of any persona — cross-function visib
 | `02_Functions/03_Engineering-and-Technology/` | Engineering build status; ctopod directive coordination | Triggered by build directives or technical strategic decisions |
 | `02_Functions/04_People-and-Education/` | chropod people status; team capacity context | Triggered by hiring milestone activation or structural decisions |
 | `02_Functions/05_Finance-and-Capital-Operations/` | cfopod financial state; capital deployment context | Triggered by capital deployment or vertical activation assessments |
-| `02_Functions/06_Business-Sales-GTM/` | salespod pipeline; cmopod brand status | Triggered by commercial priority or brand direction decisions |
+| `02_Functions/06_Business-Sales-and-GTM/` | salespod pipeline; cmopod brand status | Triggered by commercial priority or brand direction decisions |
 | `02_Functions/07_Operations-and-PMO/` | pmopod portfolio view; Decision-Log cross-reference | Triggered weekly by Synthesis Mode |
 | `02_Functions/08_Legal-and-Governance/` | legalpod compliance calendar; governance flags | Triggered by compliance-related directives |
 | `02_Functions/09_Customer-and-Product-Experience/` | supportpod VoC and health scores; designpod design status | Triggered by product or CX strategic decisions |
@@ -93,7 +94,7 @@ The following folders are never retrieved by masterpod through Qdrant:
 
 ---
 
-## Implementation Notes for ctopod
+## Implementation Notes for masterpod
 
 1. **128K context window is non-negotiable.** Synthesis Mode reading from 12 persona output folders simultaneously will approach 80–100K tokens routinely. Qwen2.5-72B-Instruct at Q4_K_M on Apple Silicon M5/M4 MBP with MLX is the target configuration; validate at hardware acquisition that 128K context is achievable at acceptable latency. If VRAM constraints prevent 128K at Q4_K_M, fallback options: Q8_0 with reduced context, or relocate masterpod to a dedicated Mac Mini Pro as primary host with the MBP as inference-call client.
 
