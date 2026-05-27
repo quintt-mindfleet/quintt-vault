@@ -4,8 +4,8 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.1
-generated: 2026-05-27 07:48
-file_count: 214
+generated: 2026-05-27 07:58
+file_count: 215
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,11 +15,11 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-05-27 07:48  ·  **Files:** 214  ·  **Generator:** v1.1
+**Generated:** 2026-05-27 07:58  ·  **Files:** 215  ·  **Generator:** v1.1
 
-**By status:** `archived` 1 · `draft` 43 · `generated` 1 · `living` 20 · `locked` 65 · `pending-application` 2 · `superseded` 1 · `—` 81
+**By status:** `archived` 1 · `draft` 43 · `generated` 1 · `living` 20 · `locked` 66 · `pending-application` 2 · `superseded` 1 · `—` 81
 
-**By type:** `architectural-decision-record` 3 · `audit` 1 · `brand-design` 1 · `brief` 1 · `canonical-architecture-document` 5 · `canonical-document` 4 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-identity-document` 8 · `child-document` 3 · `framework` 5 · `function-blueprint` 8 · `handbook` 1 · `map-of-content` 2 · `operational-runbook` 1 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 2 · `playbook` 1 · `policy` 3 · `project-tracking` 1 · `protocol` 1 · `registry` 1 · `role-charter` 5 · `sop` 4 · `standing-index` 1 · `strategic-intel` 1 · `system-document` 5 · `template` 8 · `vault-index` 1 · `vault-patch` 2 · `vertical-kb` 7 · `—` 81
+**By type:** `architectural-decision-record` 3 · `audit` 1 · `brand-design` 1 · `brief` 1 · `canonical-architecture-document` 5 · `canonical-document` 4 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-identity-document` 8 · `child-document` 3 · `framework` 5 · `function-blueprint` 8 · `handbook` 1 · `map-of-content` 2 · `operational-runbook` 1 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 2 · `playbook` 1 · `policy` 3 · `project-tracking` 1 · `protocol` 1 · `registry` 1 · `role-charter` 5 · `sop` 4 · `standing-index` 1 · `strategic-intel` 1 · `system-document` 5 · `template` 9 · `vault-index` 1 · `vault-patch` 2 · `vertical-kb` 7 · `—` 81
 
 **Compliance (v1.1, in-scope):** none
 
@@ -41,7 +41,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | 8-Layer-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | AI-Governance-Framework-v1.0.md | canonical-architecture-document | living | v1.0.2 | 2026-05-25 | Hybrid IP |  |
 | Autonomous-Enterprise.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
-| Cowork-Operating-Protocol-v1.0.md | sop | draft | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Cowork-Operating-Protocol-v1.0.md | sop | draft | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | I-equals-MC2.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | LCM-Architecture.md | canonical-architecture-document | locked | v1.0 | 2026-05-21 | Hybrid IP |  |
 | MindFleet-Architecture-Rules-v1.0.md | canonical-document | living | v1.0.2 | 2026-05-25 | Hybrid IP |  |
@@ -281,6 +281,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | Research-Briefing-Template-v1.0.md | template | locked | v1.0 | 2026-05-27 | Open IP |  |
+| SOP-Template-v1.0.md | template | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | persona-charter-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid IP |  |
 
 ## 09_Archive
