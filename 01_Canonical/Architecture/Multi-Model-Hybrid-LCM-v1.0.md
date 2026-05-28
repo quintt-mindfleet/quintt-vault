@@ -2,7 +2,7 @@
 title: Multi-Model-Hybrid-LCM v1.0 — Per-Persona Open-Source Model Architecture
 type: canonical-architecture
 status: locked
-canon_version: v1.0
+canon_version: v1.0.1
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 authors:
@@ -228,7 +228,7 @@ Open-roster, four primary families. Each family is permitted at v1.0; per-person
 
 | Model | License | Function | Personas Served |
 |---|---|---|---|
-| **BGE-M3 (Embedding)** | MIT | Multilingual dense + sparse embeddings, 8K context | All personas (vault retrieval via Qdrant per [[Vector-Memory-Architecture-ADR-v1.0]]) |
+| **nomic-embed-text v1.5 (Embedding)** | Apache 2.0 | 768-dim Cosine embeddings, 8192 context | All personas (vault retrieval via Qdrant per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6) |
 | **Qwen 2.5 VL 7B (Vision)** | Apache 2.0 | Image and document-image understanding | designpod (layout review); document-image OCR for vault ingestion |
 | **Qwen 2.5 Coder 32B** | Apache 2.0 | Code reasoning, code generation, code review | ctopod for code-specific tasks |
 
@@ -266,7 +266,7 @@ The full thirteen-persona assignment at v1.0. Each row awaits Founder lock ratif
 | 12 | **designpod** | Llama 3.1 8B Instruct + Qwen 2.5 VL 7B (vision) | Qwen 2.5 7B | 8B + 7B (VL) | 3 | NO — base + RAG | M4 MBP or M5 MBP |
 | 13 | **coopod-Thaarai** | Qwen 2.5 7B Instruct (multilingual: Tamil, Hindi, English) | Llama 3.1 8B | 7B | 3 | NO at v1.0 — base + heavy RAG against customer tenant context, NOT vault corpus, per [[Vault-Master-Architecture-v1.1]] §12.3 | Customer-tenant deployment (external; not internal hardware) |
 
-**Cross-cutting:** All thirteen personas use **BGE-M3** for embeddings (vault retrieval via Qdrant). No persona substitutes a different embedding model at v1.0 — schema consistency in Qdrant requires embedding consistency.
+**Cross-cutting:** All thirteen personas use **nomic-embed-text v1.5** for embeddings (vault retrieval via Qdrant per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6). No persona substitutes a different embedding model at v1.0 — schema consistency in Qdrant requires embedding consistency.
 
 ---
 
@@ -288,7 +288,7 @@ The sub-routing must be **logged in the audit trail** per [[MindFleet-Architectu
 
 Eyes is the perception layer per [[LCM-Architecture]] §EYES — converts raw signals into structured intelligence inputs.
 
-At v1.0, Eyes uses BGE-M3 embeddings for all retrieval. Where text-to-text intelligence is required (e.g., extracting structure from unstructured data), Eyes routes to a Tier 2 model — typically Qwen 2.5 14B for structured-output discipline.
+At v1.0, Eyes uses nomic-embed-text v1.5 embeddings for all retrieval. Where text-to-text intelligence is required (e.g., extracting structure from unstructured data), Eyes routes to a Tier 2 model — typically Qwen 2.5 14B for structured-output discipline.
 
 Eyes does NOT route to Brain for perception tasks. Brain is for reasoning over perceived data; Eyes is for converting raw signals into perceived data. This boundary is non-negotiable — collapsing it produces a 70B model doing 7B-model work, which is the cost-quality inversion §1.3 Reason 1 rejects.
 
@@ -403,4 +403,5 @@ Quarterly review of §4 roster and §5 assignments by ctopod + Founder. Out-of-c
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-05-28 | Cross-cutting embedding corrected BGE-M3 → nomic-embed-text v1.5 (768-dim, Cosine, 8192 ctx) per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6. Original BGE-M3 assertion was unreasoned authoring artefact superseded by VMA §5.6 binding. Three occurrences corrected (§4 roster table, §5 cross-cutting note, §5 Eyes paragraph). Founder-authorised Stage I 2026-05-28. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-05-28 | Initial Multi-Model-Hybrid-LCM authored as canonical Architecture document, P0 peer of [[MindFleet-Architecture-Rules-v1.0]] and [[Vector-Memory-Architecture-ADR-v1.0]]. Locks: open-source-only principle (§1.2); multi-model hybrid principle (§1.3); three-tier reasoning load classification (§2.1 / §3); per-persona model assignment for the 13 personas at v1.0 (§5); fine-tuning strategy with 6 personas fine-tuned at v1.0 and 7 on base + RAG (§7); failure modes the architecture defends against (§8); amendment protocol (§9). Per-persona assignment rationale draws from [[LCM-Architecture]] Brain/Eyes/Hands model, [[Engineering-and-Technology-Blueprint-v1.0]] §3A.3, [[Vault-Master-Architecture-v1.1]] §8.4 fine-tuning corpus rules, and target hardware spec per [[Engineering-and-Technology-Blueprint-v1.0]] §2.3. **LOCKED by Founder ratification at Stage F+1 (2026-05-28); commit chain extends e95b35c. No content changes from draft.** | Anand Ganesan (Founder & MD) — co-authored with Chief Architect |
