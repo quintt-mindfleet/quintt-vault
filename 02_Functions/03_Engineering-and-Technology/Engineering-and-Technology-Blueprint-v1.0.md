@@ -2,8 +2,8 @@
 title: Engineering and Technology Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0.2
-canon_version: v1.0.2
+version: v1.0.3
+canon_version: v1.0.3
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -534,11 +534,11 @@ These three documents are **canonical**, not function-level — they live in `01
 
 | Document | Vault Path | Owner | Purpose |
 |---|---|---|---|
-| [[MindFleet-Architecture-Rules-v1.0]] ✅ AUTHORED 2026-05-21 (active 2026-05-25) | `01_Canonical/Architecture/` | Founder + Mano | Hard rules governing how MindFleet agents operate. 18 rules locked in two parts: Part A (Rules 1–7) AI OS Governance; Part B (Rules 8–18) Platform Engineering. Engineering enforcement points distributed across sub-domains. |
-| [[Vector-Memory-Architecture-ADR-v1.0]] ✅ AUTHORED 2026-05-22 (draft) | `01_Canonical/Architecture/` | Founder + Mano | The locked decision on Qdrant as vector database, schema conventions for persona pod memory, retention and versioning rules |
+| [[MindFleet-Architecture-Rules-v1.0]] ✅ AUTHORED 2026-05-21 (living 2026-05-25) | `01_Canonical/Architecture/` | Founder + Mano | Hard rules governing how MindFleet agents operate. 18 rules locked in two parts: Part A (Rules 1–7) AI OS Governance; Part B (Rules 8–18) Platform Engineering. Engineering enforcement points distributed across sub-domains. |
+| [[Vector-Memory-Architecture-ADR-v1.0]] ✅ AUTHORED 2026-05-22 (locked) | `01_Canonical/Architecture/` | Founder + Mano | The locked decision on Qdrant as vector database, schema conventions for persona pod memory, retention and versioning rules |
 | [[Multi-Model-Hybrid-LCM-v1.0]] ✅ AUTHORED 2026-05-28 (locked) | `01_Canonical/Architecture/` | Founder + Mano | Per-persona open-source model assignment — multi-model hybrid architecture, three-tier reasoning load classification, fine-tuning strategy. The model-selection strategy rationale referenced in §3A.3. Upstream of [[AI-ML-Infrastructure-Architecture-v1.0]] (P1-018). |
 
-All three documents are authored. [[MindFleet-Architecture-Rules-v1.0]] is `active` as of 2026-05-25 (v1.0.1 status promotion). [[Vector-Memory-Architecture-ADR-v1.0]] remains `draft` pending Mano review. [[Multi-Model-Hybrid-LCM-v1.0]] was added as the third P0 Peer Canonical Document in the v1.0.2 amendment (2026-05-28) — a latent-omission correction (structurally a peer per §3A.3 model-selection-strategy assignment, but not enumerated at v1.0) — and is `locked` as of 2026-05-28.
+All three documents are authored. [[MindFleet-Architecture-Rules-v1.0]] is `living` as of 2026-05-25 (v1.0.1 status promotion). [[Vector-Memory-Architecture-ADR-v1.0]] is `locked` (Mano review complete). [[Multi-Model-Hybrid-LCM-v1.0]] was added as the third P0 Peer Canonical Document in the v1.0.2 amendment (2026-05-28) — a latent-omission correction (structurally a peer per §3A.3 model-selection-strategy assignment, but not enumerated at v1.0) — and is `locked` as of 2026-05-28.
 
 ### 6.3 P1 — Within 60–90 Days
 
@@ -706,6 +706,7 @@ Definitions as used at Quintuple. Where a term is already defined in [[Quintuple
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-05-28 | §6.2 peer-canonical status fix (hygiene; no scope change): MAR `active`→`living` (table + prose); VMA `draft`/`pending Mano review`→`locked` (table + prose; Mano review complete). Frontmatter: canon_version v1.0.2→v1.0.3. Filename unchanged (patch convention). Founder-authorised per §7.2 (documentation-completeness). | Anand Ganesan (Founder & MD) |
 | v1.0.2 | 2026-05-28 | §6.2 amendment: added [[Multi-Model-Hybrid-LCM-v1.0]] as the third P0 Peer Canonical Document, correcting a latent omission (structurally a peer per §3A.3 model-selection-strategy assignment, not enumerated at v1.0/v1.0.1). Heading "two documents" → "three documents"; table +Multi-Model-Hybrid row (locked 2026-05-28); status line updated to three-document mixed-status form (MindFleet-Architecture-Rules active, Vector-Memory-ADR draft, Multi-Model-Hybrid-LCM locked). Frontmatter: canon_version v1.0.1 → v1.0.2; last_updated → 2026-05-28; related +[[Multi-Model-Hybrid-LCM-v1.0]]. No doctrine change; reference-completeness correction. Filename unchanged (patch convention). Founder-authorised per §7.2 (Founder-only — documentation-completeness). | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-21 | Initial Engineering and Technology Blueprint authored. Establishes the seven engineering sub-domains ctopod owns (§3A) with explicit ownership boundaries against [[masterpod]] (strategy decisions), [[pmopod]] (product roadmap), [[salespod]] / [[cfopod]] (commercial), [[legalpod]] (policy), [[ethicspod]] (governance policy), [[supportpod]] / [[cmopod]] (product analytics); locks the dual charter (Product Engineering + AI OS Engineering) with explicit Layer A / Layer B boundary (§1.3); maps the Engineering function to the Quintuple Five (§4) with Mano's L3 designation carrying functional L2 scope acknowledged in §4.2; codifies operational protocols for engineering decisions, build-to-blueprint discipline, hardware acquisition sequencing, cross-persona interfaces (masterpod / researchpod / ethicspod), and three-tier technical debt governance (§5); sequences thirteen child documents at P0 / P1 / P2 priorities (§6) with three P0 children plus two peer canonical documents structurally required before MindFleet for Quintuple build commences; establishes Founder-only / Mano-co-authored amendment authority split (§7.2); fixes ctopod KB routing footprint (Appendix A) and Cross-Persona Interface Map (Appendix B). Capital figures and headcount sourced exclusively from [[Canonical-Facts-v2026-05]] and [[Quintuple-HR-Foundation-Blueprint-v1.2]] §6. Structural template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2; tone and operational protocol fidelity to [[Strategy-Blueprint-v1.0]] v1.0. | Founder (Anand Ganesan) + Manoprathaban S (Engineering Architect, L3) — co-authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Engineering function design |
