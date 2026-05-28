@@ -1,9 +1,10 @@
 ---
 title: AI-ML-Infrastructure-Architecture v1.0
 type: function-architecture
-status: draft
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-28
+locked: 2026-05-28
 owner: Manoprathaban S (Engineering Architect)
 authors:
   - Manoprathaban S (Engineering Architect)
@@ -191,7 +192,7 @@ P1-018 implements two rule sets operating at different layers: [[AI-Governance-F
 | HITL default wiring — every persona pod has `HITL = required` per action class at construction; `HITL = never` requires explicit charter authorisation | MAR Rule 2 / AGF Rule 2 | §3.5 + §5.2 — agent-architecture specification (step 3 of pod construction) declares HITL flag per action class; the build default is `HITL = required`; `HITL = never` must be enumerated in the charter and the spec. The §4.5 Founder gate covers the AGF §7.1 absolute Tier 3 constraint; this row covers the general Tier 2 HITL infrastructure wiring. |
 | State always recoverable to last Founder-approved checkpoint; pre-execution checkpoint required before irreversible actions | MAR Rule 7 | §5.2 — agent-architecture specification (step 3) classifies actions as reversible or irreversible; deployment validation (step 5) tests the checkpoint mechanism; checkpoint storage is append-only, outside the operational state it protects. |
 
-*Completeness of this map is cross-checked against the full AGF Rules 1–7 + MAR Part A Rules 1–7A at PAVD §2.6. Path B additions (AGF Rule 7, MAR Rule 3, MAR Rule 2/AGF Rule 2 HITL wiring, MAR Rule 7 Checkpoint) added at Stage H.2 based on §2.6 HALT findings.*
+*Completeness of this map is cross-checked against the full AGF Rules 1–7 + MAR Part A Rules 1–7 at PAVD §2.6. Path B additions (AGF Rule 7, MAR Rule 3, MAR Rule 2/AGF Rule 2 HITL wiring, MAR Rule 7 Checkpoint) added at Stage H.2 based on §2.6 HALT findings.*
 
 ### 4.2 Confidence-Level Declaration (AGF Rule 6)
 
@@ -293,7 +294,7 @@ Model assignments are canonical in [[Multi-Model-Hybrid-LCM-v1.0]] §5 and are *
 
 ### Appendix B — Rule → Enforcement-Point Map (consolidated)
 
-Per §4.1. Cross-checked for completeness against AGF Rules 1–7 + MAR Part A Rules 1–7A at PAVD §2.6.
+Per §4.1. Cross-checked for completeness against AGF Rules 1–7 + MAR Part A Rules 1–7 at PAVD §2.6.
 
 ### Appendix C — Vocabulary Glossary
 
@@ -306,4 +307,4 @@ Per §4.1. Cross-checked for completeness against AGF Rules 1–7 + MAR Part A R
 
 ---
 
-*P1-018 complete (§1–§7 + Appendices A–C). Status `draft` pending Founder/Mano review and lock.*
+*P1-018 complete (§1–§7 + Appendices A–C). Status `locked` — Founder-ratified 2026-05-28 (Mano review on onboarding).*

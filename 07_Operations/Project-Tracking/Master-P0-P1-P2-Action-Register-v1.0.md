@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.9
-canon_version: v1.0.9
+version: v1.0.10
+canon_version: v1.0.10
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.10 | 2026-05-28 | Stage H.3: P1-018 AI-ML-Infrastructure-Architecture-v1.0 LOCKED (draft→locked). Founder-ratified post §4 governance review (9 rows, 4 §2.6 Path B additions approved). Register Notes-only per Prec 3.3.3 (already ✅; no status transition). Headline: ✅ 37/165 (22.4%) — unchanged. | Cowork per AG direction |
 | v1.0.9 | 2026-05-28 | Stage H.2: P1-018 AI-ML-Infrastructure-Architecture-v1.0 COMPLETE (§4–§7 + Appendices A–C). P1-018 🟠→✅. Governance map PAVD §2.6 completeness-verified vs live AGF+MAR (Path B additions: AGF Rule 7, MAR Rule 3, HITL wiring, Checkpoint). Part-1 fixes applied (Observability P1-020→P1-021, runtime cite §2.3→§2.4). Headline: ✅ 36→37/165 (22.4%); 🟠 11→10; 🟡 118 (unchanged). | Cowork per AG direction |
 | v1.0.8 | 2026-05-28 | Stage H.1: P1-018 AI-ML-Infrastructure-Architecture-v1.0 Part 1 authored (§1–§3, status: draft). P1-018 🟡→🟠. Binding decisions locked: nomic-embed-text v1.5 (embedding), runtime matrix (vLLM/MLX/Ollama/llama.cpp), confidence schema (H/M/L). Two-corpus pipeline first specified. Headline: ✅ 36/165 (unchanged); 🟠 10→11; 🟡 119→118. | Cowork per AG direction |
 | v1.0.7 | 2026-05-28 | Notes-only update on P0-051 per Precedent 3.3.3 (lock event on already-✅ row is Notes-only): annotation "lock pending at Stage F+1" replaced with "locked at Stage F+1 (2026-05-28)". Multi-Model-Hybrid-LCM-v1.0 status: draft → locked. No row status transition; row remains ✅. | Cowork per AG direction |
