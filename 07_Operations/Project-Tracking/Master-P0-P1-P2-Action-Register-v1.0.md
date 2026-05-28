@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.7
-canon_version: v1.0.7
+version: v1.0.8
+canon_version: v1.0.8
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.8 | 2026-05-28 | Stage H.1: P1-018 AI-ML-Infrastructure-Architecture-v1.0 Part 1 authored (§1–§3, status: draft). P1-018 🟡→🟠. Binding decisions locked: nomic-embed-text v1.5 (embedding), runtime matrix (vLLM/MLX/Ollama/llama.cpp), confidence schema (H/M/L). Two-corpus pipeline first specified. Headline: ✅ 36/165 (unchanged); 🟠 10→11; 🟡 119→118. | Cowork per AG direction |
 | v1.0.7 | 2026-05-28 | Notes-only update on P0-051 per Precedent 3.3.3 (lock event on already-✅ row is Notes-only): annotation "lock pending at Stage F+1" replaced with "locked at Stage F+1 (2026-05-28)". Multi-Model-Hybrid-LCM-v1.0 status: draft → locked. No row status transition; row remains ✅. | Cowork per AG direction |
 | v1.0.6 | 2026-05-28 | Orphan-add P0 row: Multi-Model-Hybrid-LCM-v1.0 (canonical Architecture, P0 peer of MindFleet-Architecture-Rules / Vector-Memory-ADR). Authored draft per Stage F packet. Status ✅ per Precedent 3.3.1, lock pending Stage F+1. | Cowork per AG direction |
 | v1.0.5 | 2026-05-28 | Stage E: Platform-Architecture-ADR-v1.0 locked (status: draft → locked). P1-022 Notes updated — lock-pending annotation removed; locked-state annotation added. No status transitions; no row count change. | Founder via Cowork |
@@ -156,8 +157,8 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 | Status | Count |
 |---|---|
 | ✅ Complete | 36 |
-| 🟠 In Progress | 10 |
-| 🟡 Not Started | 119 |
+| 🟠 In Progress | 11 |
+| 🟡 Not Started | 118 |
 
 ---
 
