@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.6
-canon_version: v1.0.6
+version: v1.0.7
+canon_version: v1.0.7
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.7 | 2026-05-28 | Notes-only update on P0-051 per Precedent 3.3.3 (lock event on already-✅ row is Notes-only): annotation "lock pending at Stage F+1" replaced with "locked at Stage F+1 (2026-05-28)". Multi-Model-Hybrid-LCM-v1.0 status: draft → locked. No row status transition; row remains ✅. | Cowork per AG direction |
 | v1.0.6 | 2026-05-28 | Orphan-add P0 row: Multi-Model-Hybrid-LCM-v1.0 (canonical Architecture, P0 peer of MindFleet-Architecture-Rules / Vector-Memory-ADR). Authored draft per Stage F packet. Status ✅ per Precedent 3.3.1, lock pending Stage F+1. | Cowork per AG direction |
 | v1.0.5 | 2026-05-28 | Stage E: Platform-Architecture-ADR-v1.0 locked (status: draft → locked). P1-022 Notes updated — lock-pending annotation removed; locked-state annotation added. No status transitions; no row count change. | Founder via Cowork |
 | v1.0.4 | 2026-05-28 | Stage D Corrective: Platform-Architecture-ADR-v1.0 rescoped (§4.2 Phase-6 deferral, §3.5 mechanism reframe, §6.3 gating rewrite, §6.4 boundary expansion). Deleted orphan rows P1-066–P1-069 (sub-ADRs are Phase-6, not Phase-5). Headline: ✅ 35/164 (21.3%). P1 count: 69→65. Total: 168→164. | Founder via Cowork |

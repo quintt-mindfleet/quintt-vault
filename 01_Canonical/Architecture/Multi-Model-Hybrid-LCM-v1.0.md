@@ -1,7 +1,7 @@
 ---
 title: Multi-Model-Hybrid-LCM v1.0 — Per-Persona Open-Source Model Architecture
 type: canonical-architecture
-status: draft
+status: locked
 canon_version: v1.0
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
@@ -403,4 +403,4 @@ Quarterly review of §4 roster and §5 assignments by ctopod + Founder. Out-of-c
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-28 | Initial Multi-Model-Hybrid-LCM authored as canonical Architecture document, P0 peer of [[MindFleet-Architecture-Rules-v1.0]] and [[Vector-Memory-Architecture-ADR-v1.0]]. Locks: open-source-only principle (§1.2); multi-model hybrid principle (§1.3); three-tier reasoning load classification (§2.1 / §3); per-persona model assignment for the 13 personas at v1.0 (§5); fine-tuning strategy with 6 personas fine-tuned at v1.0 and 7 on base + RAG (§7); failure modes the architecture defends against (§8); amendment protocol (§9). Per-persona assignment rationale draws from [[LCM-Architecture]] Brain/Eyes/Hands model, [[Engineering-and-Technology-Blueprint-v1.0]] §3A.3, [[Vault-Master-Architecture-v1.1]] §8.4 fine-tuning corpus rules, and target hardware spec per [[Engineering-and-Technology-Blueprint-v1.0]] §2.3. Document status: draft pending Founder lock ratification at Stage F+1. | Anand Ganesan (Founder & MD) — co-authored with Chief Architect |
+| v1.0 | 2026-05-28 | Initial Multi-Model-Hybrid-LCM authored as canonical Architecture document, P0 peer of [[MindFleet-Architecture-Rules-v1.0]] and [[Vector-Memory-Architecture-ADR-v1.0]]. Locks: open-source-only principle (§1.2); multi-model hybrid principle (§1.3); three-tier reasoning load classification (§2.1 / §3); per-persona model assignment for the 13 personas at v1.0 (§5); fine-tuning strategy with 6 personas fine-tuned at v1.0 and 7 on base + RAG (§7); failure modes the architecture defends against (§8); amendment protocol (§9). Per-persona assignment rationale draws from [[LCM-Architecture]] Brain/Eyes/Hands model, [[Engineering-and-Technology-Blueprint-v1.0]] §3A.3, [[Vault-Master-Architecture-v1.1]] §8.4 fine-tuning corpus rules, and target hardware spec per [[Engineering-and-Technology-Blueprint-v1.0]] §2.3. **LOCKED by Founder ratification at Stage F+1 (2026-05-28); commit chain extends e95b35c. No content changes from draft.** | Anand Ganesan (Founder & MD) — co-authored with Chief Architect |
