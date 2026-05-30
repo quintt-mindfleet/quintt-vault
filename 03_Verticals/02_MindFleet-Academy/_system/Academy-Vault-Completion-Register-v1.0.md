@@ -2,8 +2,8 @@
 title: Academy Vault Completion Register v1.0
 type: project-tracking
 status: living
-version: v1.0.3
-last_updated: 2026-05-30
+version: v1.0.5
+last_updated: 2026-05-31
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 related:
@@ -71,11 +71,11 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | CC-014 | 2.3.2 RBI FREE-AI Framework | chapter | Layer B / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 | CC-015 | 2.3.3 IndiaAI Mission | chapter | Layer B / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 | CC-016 | 2.3.4 Indian Sector Regulators (Synthesis) | chapter | Layer B / T1 | Three-Layer-Comp | EXISTS (ID+vertical drift): V3.2.6_Indian-Regulatory-Sector-Summary.md = Three-Layer 2.3.4; sector sources V3.2.2–V3.2.5 = SUP-001–004 | PASS (FM normalized Task 4; chapter_id: "2.3.4") | tutor | structural | Founder rename required: V3.2.6 → canonical naming; chapter_id already set to 2.3.4 in frontmatter (Task 4) | P1 | Founder (rename); Cowork (FM ✅) | 🟠 In Progress |
-| CC-017 | 2.4.1 The Quintuple AI Governance Framework | chapter | Layer C / T2 | Three-Layer-Comp | AMBIGUOUS: vault file V2.4.1_Autonomous-Enterprise-Category.md uses chapter ID 2.4.1 but content label is Autonomous Enterprise (which Three-Layer maps to 2.1.1) | AMBIGUOUS | tutor | structural+content | ⚠️ ANAND RULING REQUIRED: Is V2.4.1 vault file the Autonomous Enterprise chapter (Three-Layer 2.1.1) or the Quintuple AI Governance Framework (2.4.1)? If former → 2.4.1 is MISSING entirely. Blocks CC-007 fix. | P1 | AG (ruling) | 🔴 Blocked |
-| CC-018 | 2.4.2 The MindFleet 8-Layer Architecture | chapter | Layer C / T2 | Three-Layer-Comp | MISSING (authored; visualisation + pedagogical translation pending) | N/A | tutor | content | Author vault chapter; Wave 3.3; Founder-authored content exists outside vault | P1 | Founder | ⬜ Not Started |
-| CC-019 | 2.4.3 Quintuple Governance Cycle™ (5 Stages) — G2 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G2 COMPLETE v1.0) | EXISTS: G2_Quintuple-Governance-Cycle.md + T2.G2_Quintuple-Governance-Cycle_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both G2 files | P0 | Cowork | ✅ Done |
-| CC-020 | 2.4.4 Quintuple Protocol Stack™ (5 Classes × 6 Protocols) — G3 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G3 P1 authoring 15–20 hrs) | EXISTS: G3_Quintuple-Protocol-Stack.md + T2.G3_Quintuple-Protocol-Stack_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both G3 files | P0 | Cowork | ✅ Done |
-| CC-021 | 2.4.5 Quintuple Persona Mesh Architecture™ (5 Classes × 13 Personas) — G1 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G1 P1 authoring 20–25 hrs) | EXISTS: G1_Quintuple-Persona-Mesh-Architecture.md + T2.G1_Quintuple-Persona-Mesh_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both G1 files | P0 | Cowork | ✅ Done |
+| CC-017 | 2.4.1 The Quintuple AI Governance Framework | chapter | Layer C / T1 | Three-Layer-Comp | EXISTS: G0_Quintuple-AI-Governance-Framework-Canon.md (T1 canon authored 2026-05-31) | PASS (draft v0.1) | tutor | content | F1 resolved: V2.4.1 vault file = Autonomous Enterprise (2.1.1), not QAGF. QAGF (2.4.1) was MISSING and has been authored as G0. CC-007 F1 gate cleared — see F1 flag below. | P1 | Cowork | ✅ Done |
+| CC-018 | 2.4.2 The MindFleet 8-Layer Architecture | chapter | Layer C / T2 | Three-Layer-Comp | EXISTS: V2.4.2_8-Layer-Architecture-Canon.md (T1 canon authored 2026-05-31) | PASS (draft v0.1) | tutor | content | T1 canon authored 2026-05-31 as V2.4.2_8-Layer-Architecture-Canon.md (380 lines, yaml PASS) | P1 | Cowork | ✅ Done |
+| CC-019 | 2.4.3 Quintuple Governance Cycle™ (5 Stages) — G2 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G2 COMPLETE v1.0) | EXISTS: G2_Quintuple-Governance-Cycle.md + G2_Quintuple-Governance-Cycle-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G2_Quintuple-Governance-Cycle-Canon.md (425 lines, yaml PASS) | P1 | Cowork | ✅ Done |
+| CC-020 | 2.4.4 Quintuple Protocol Stack™ (5 Classes × 6 Protocols) — G3 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G3 P1 authoring 15–20 hrs) | EXISTS: G3_Quintuple-Protocol-Stack.md + G3_Quintuple-Protocol-Stack-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G3_Quintuple-Protocol-Stack-Canon.md (447 lines, yaml PASS) | P1 | Cowork | ✅ Done |
+| CC-021 | 2.4.5 Quintuple Persona Mesh Architecture™ (5 Classes × 13 Personas) — G1 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G1 P1 authoring 20–25 hrs) | EXISTS: G1_Quintuple-Persona-Mesh-Architecture.md + G1_Quintuple-Persona-Mesh-Architecture-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G1_Quintuple-Persona-Mesh-Architecture-Canon.md (542 lines, yaml PASS) | P1 | Cowork | ✅ Done |
 | CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | chapter | Layer A / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 
 ### A.3 Vertical 3 — Data Governance Foundations (5 chapters planned)
@@ -273,7 +273,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 
 | Flag | Register Row(s) | Issue | Decision needed |
 |---|---|---|---|
-| F1 — Autonomous Enterprise / Quintuple AI Gov Framework naming collision | CC-007, CC-017 | Vault file V2.4.1_Autonomous-Enterprise-Category.md uses chapter ID "2.4.1" but Three-Layer-Comp assigns 2.4.1 to "Quintuple AI Governance Framework" and 2.1.1 to "Autonomous Enterprise." File content must be read to determine which chapter it actually represents. | Rule: Does V2.4.1 vault file = Three-Layer 2.1.1 (Autonomous Enterprise)? If yes → 2.4.1 (Quintuple AI Gov Framework) is MISSING and must be authored. |
+| ~~F1 — RESOLVED~~ Autonomous Enterprise / Quintuple AI Gov Framework naming collision | CC-007, CC-017 | V2.4.1_Autonomous-Enterprise-Category.md confirmed = Autonomous Enterprise (Three-Layer 2.1.1) — ruled 2026-05-31 by reading full file content. QAGF (2.4.1) was MISSING and has been authored as G0_Quintuple-AI-Governance-Framework-Canon.md. | ✅ RESOLVED 2026-05-31. CC-017 → Done. CC-007 F1 gate cleared; V2.4.1 filename misalignment (should be V2.1.1) remains — requires Founder rename (Parked Remediation A6 extension). |
 | F2 — Assessment Bank vault representation | ASS-001 | 810-question bank confirmed Closed IP/Trade Secret. Not in vault. RAG eval cannot run without it. Platform Blueprint says "810 Qs"; IP Doctrine says "250 questions." | Rule: (a) 810 vs 250 — which is correct? (b) How should the bank be represented in the vault for RAG purposes? |
 | F3 — Sector source files vs 2.3.4 synthesis chapter | CC-016, SUP-001–SUP-005 | Five sector files (V3.2.2–V3.2.6) exist but are filed under V3 naming. Three-Layer targets a V2.3.4 synthesis chapter. The sector files' T2 expansions (T2.V3.2.2, T2.V3.2.3) treat them as standalone chapters, not source material for a synthesis. | Rule: Confirm 2.3.4 synthesis chapter is the correct target; confirm sector files are source material only, not standalone planned chapters in the 27-chapter canon. |
 | F4 — T2 Expansion file naming for T2.V3.2.2 and T2.V3.2.3 | SUP-001, SUP-002 | T2.V3.2.2 (RBI) and T2.V3.2.3 (IRDAI) are in Tier-2-Expansions/ folder, suggesting they are T2 chapter expansions. But Three-Layer's Layer A chapter 3.2.2 = Datasheets for Datasets and 3.2.3 = AIBOM — completely different content. The vault is using a different V3.2.x numbering than Three-Layer's 3.2.x. | Rule: Confirm that T2.V3.2.2 = RBI sector expansion (supplementary) and T2.V3.2.3 = IRDAI sector expansion — NOT Layer A chapters 3.2.2 and 3.2.3. |
@@ -305,10 +305,10 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | Priority | Register Rows | Breakdown |
 |---|---|---|
 | **P0** | 23 | 12 structural (existing tutor-scoped chapters with bad FM — blocks RAG ingestion); 10 content (Support corpus gap SA-001–010); 1 content (ASS-001 assessment bank ruling). |
-| **P1** | 44 | 15 content (missing curriculum chapters CC-002/004/005/006/008/009/012/014/015/016/018/022/024/025/026); 1 content (DT-013 T2 session guides); 1 structural (FD-002); 1 structural (LG-002); 1 assessment (ASS-002); 5 supplementary (SUP-001–005); 12 toolkit FM (DT-001–017); 4 capstone FM (DT-020–023); plus CC-017 blocked pending ruling. |
+| **P1** | 44 | 13 content (missing curriculum chapters CC-002/004/005/006/008/009/012/014/015/022/024/025/026); 1 content (CC-017 ✅ 2026-05-31); 1 content (CC-018 ✅ 2026-05-31); 1 content (DT-013 T2 session guides); 1 structural (FD-002); 1 structural (LG-002); 1 assessment (ASS-002); 5 supplementary (SUP-001–005); 12 toolkit FM (DT-001–017); 4 capstone FM (DT-020–023). |
 | **P2** | 28 | 3 reserve chapters (RR-001–003); 14 legal FM (LG-001,003–016); 9 system+workstream FM; 2 trainer+showcase FM (DT-018,019,024,025); 1 assessment (ASS-003). |
-| **✅ Done** | 8 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009, and 1 additional unverified. |
-| **🔴 Blocked** | 2 | CC-007, CC-017 (pending F1 ruling); ASS-001 (pending F2 ruling). |
+| **✅ Done** | 10 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017 (authored 2026-05-31); CC-018 (authored 2026-05-31). |
+| **🔴 Blocked** | 2 | CC-007 (F1 gate cleared; filename rename pending Founder); ASS-001 (pending F2 ruling). |
 
 ---
 
@@ -322,8 +322,10 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 
 | State | Count | IDs |
 |---|---|---|
-| **Backed by existing file** | 12 | CC-001, CC-003, CC-010, CC-011, CC-013, CC-016, CC-019, CC-020, CC-021, CC-023, CC-027 + CC-007 (blocked F1) |
-| **To author — Step 2** | 15 | CC-002, CC-004, CC-005, CC-006, CC-008, CC-009, CC-012, CC-014, CC-015, CC-017 (pending F1), CC-018, CC-022, CC-024, CC-025, CC-026 |
+| **Backed by existing file** | 12 | CC-001, CC-003, CC-010, CC-011, CC-013, CC-016, CC-019, CC-020, CC-021, CC-023, CC-027 + CC-007 (F1 gate cleared; filename rename pending Founder) |
+| **Step 2 authored (net-new)** | 2 | CC-017 (G0_Quintuple-AI-Governance-Framework-Canon.md — 2026-05-31); CC-018 (V2.4.2_8-Layer-Architecture-Canon.md — 2026-05-31) |
+| **Step 2 T1 canon splits authored** | 3 | CC-019 (G2_Quintuple-Governance-Cycle-Canon.md); CC-020 (G3_Quintuple-Protocol-Stack-Canon.md); CC-021 (G1_Quintuple-Persona-Mesh-Architecture-Canon.md) — all 2026-05-31 |
+| **To author — Step 2** | 13 | CC-002, CC-004, CC-005, CC-006, CC-008, CC-009, CC-012, CC-014, CC-015, CC-022, CC-024, CC-025, CC-026 |
 
 ### Step 1 delivered
 
@@ -351,7 +353,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 3. **AG creates Support corpus content spec:** Define scope, tone, and content for SA-001 through SA-010 (or some MVP subset). Cowork authors once spec is confirmed.
 4. **AG rules on ASS-001 (assessment bank strategy):** Vault representation approach before any authoring.
 5. **Cowork structural fix — P1 batch A:** Toolkit FM (DT-001 to DT-017, DT-020–023) + Foundation FM (FD-002) + Supplementary canon FM (SUP-001–005). After P0 batch complete.
-6. **Content authoring — Wave 3.3:** 15 missing curriculum chapters. Founder (Chief Architect, sole author).
+6. **Content authoring — Wave 3.3:** 13 remaining missing curriculum chapters (CC-017 authored as G0; CC-018 authored as V2.4.2_8-Layer-Architecture-Canon.md; CC-019/020/021 T1 canon splits authored — all 2026-05-31). Founder (Chief Architect, sole author).
 
 ---
 
@@ -359,6 +361,8 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.5 | 2026-05-31 | Batch: chapters 2.4.2–2.4.5 canon authored. CC-018→Done: V2.4.2_8-Layer-Architecture-Canon.md (380 lines). CC-019 T1 canon split: G2_Quintuple-Governance-Cycle-Canon.md (425 lines). CC-020 T1 canon split: G3_Quintuple-Protocol-Stack-Canon.md (447 lines). CC-021 T1 canon split: G1_Quintuple-Persona-Mesh-Architecture-Canon.md (542 lines). All yaml.safe_load PASS, agent_scope: tutor, routing violations: NONE. Chapter scoreboard updated: Step 2 net-new 2, T1 canon splits 3, To-author 14→13. Table 3 Done 9→10. NEXT ACTIONS item 6 updated. | Founder via Cowork |
+| v1.0.4 | 2026-05-31 | CC-017 updated: chapter 2.4.1 (QAGF) canon authored as G0_Quintuple-AI-Governance-Framework-Canon.md (314 lines, draft v0.1, yaml.safe_load PASS). Flag F1 resolved: V2.4.1 vault file confirmed = Autonomous Enterprise (2.1.1); CC-007 F1 gate cleared. Chapter scoreboard: Step 2 authored 1, To-author 14. Table 3 Done: 8→9; Blocked note updated. NEXT ACTIONS item 6 updated. | Founder via Cowork |
 | v1.0 | 2026-05-30 | Initial register. Produced by Cowork recon synthesis from four source documents: Canon-Cross-Reference-Map-v1.5, Three-Layer-Canon-Composition-v1.1, Canon-Decisions-Log-v2.4-FINAL, Academy-Blueprint. 104 register rows across 9 sections + Support-Agent Corpus Gap section + 4 open flags + 3 summary tables + next actions. | Founder via Cowork |
 | v1.0.3 | 2026-05-30 | Task 10 Stage 2: Step 1 close-out. Owner fields normalised — all Sharmila/AG+Sharmila/AG references on content-track rows replaced with Founder (Chief Architect, sole author). COLUMN DEFINITIONS updated accordingly. STEP 1 CLOSED section added with chapter scoreboard (12 backed / 15 to author), step 1 delivered items, parked remediations A5 + A6 with gates. NEXT ACTIONS item 6 updated. | Founder via Cowork |
 | v1.0.2 | 2026-05-30 | Task 8 complete: canon_role normalization done on all 29 curriculum files (24 added, 5 pre-existing). vault_path verified 29/29 clean. type check: 16 canon-chapter + 13 tier-2-expansion (RF-004 flagged, no change). PENDING REMEDIATION (gated before Tutor ingest): existing-29 canon/delivery split — 29 T1 and T2 files currently combined; splitting into canon+delivery file pairs is a future task requiring explicit Founder instruction per file or batch. | Founder via Cowork |
