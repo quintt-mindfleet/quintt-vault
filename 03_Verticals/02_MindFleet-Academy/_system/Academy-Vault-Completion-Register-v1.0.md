@@ -2,7 +2,7 @@
 title: Academy Vault Completion Register v1.0
 type: project-tracking
 status: living
-version: v1.0.6
+version: v1.0.7
 last_updated: 2026-05-31
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -51,10 +51,10 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | ID | Unit | Type | Layer/Tier | Planned-source | Actual-state | Frontmatter | agent_scope | Track | Delta/Action | Priority | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | CC-001 | 1.1.1 MindFleet AI Risk Periodic Table | chapter | Layer C / T1+T2 | Three-Layer-Comp | EXISTS: V1.1.1_AI-Risk-Periodic-Table.md + T2.V1.1.1_AI-Risk-Periodic-Table_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on T1 and T2 files | P0 | Cowork | ✅ Done |
-| CC-002 | 1.1.2 Trustworthy AI Characteristics | chapter | Layer A (synthesis) / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author Tier-2 chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
+| CC-002 | 1.1.2 Trustworthy AI Characteristics | chapter | Layer A (synthesis) / T2 | Three-Layer-Comp | EXISTS: V1.1.2_Trustworthy-AI-Characteristics-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V1.1.2_Trustworthy-AI-Characteristics-Canon.md (yaml.safe_load PASS, agent_scope: tutor). | P1 | Founder | ✅ Done |
 | CC-003 | 1.2.1 OWASP Top 10 for LLM Applications | chapter | Layer A / T1+T2 | Three-Layer-Comp | EXISTS: V1.2.1_OWASP-Top-10-LLM.md (T1, BAD) + T2.V1.2.1_OWASP-Top-10-LLM_Tier-2.md (T2, MISSING FM) | BAD-STATUS / MISSING | tutor | structural | Fix T1 status→locked; add VMA FM to T2 | P0 | Cowork | ✅ Done |
-| CC-004 | 1.2.2 OWASP Top 10 for Agentic Applications | chapter | Layer A / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
-| CC-005 | 1.2.3 MITRE ATLAS Adversarial Threat Landscape | chapter | Layer A / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
+| CC-004 | 1.2.2 OWASP Top 10 for Agentic Applications | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V1.2.2_OWASP-Top-10-Agentic-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V1.2.2_OWASP-Top-10-Agentic-Canon.md (yaml.safe_load PASS, agent_scope: tutor). | P1 | Founder | ✅ Done |
+| CC-005 | 1.2.3 MITRE ATLAS Adversarial Threat Landscape | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V1.2.3_MITRE-ATLAS-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V1.2.3_MITRE-ATLAS-Canon.md (yaml.safe_load PASS, agent_scope: tutor). | P1 | Founder | ✅ Done |
 | CC-006 | 1.3.1 RBI FREE-AI Risk Taxonomy + Indian AI Risk Patterns | chapter | Layer B / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 
 ### A.2 Vertical 2 — AI Governance Architecture (16 chapters planned)
@@ -66,7 +66,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | CC-009 | 2.1.3 I = MC² + Compounding Intelligence | chapter | Layer C / T2 | Three-Layer-Comp | EXISTS: V2.1.3_I-equals-MC2-Canon.md (T1 canon authored 2026-05-31) | PASS (draft v0.1) | tutor | content | Canon authored 2026-05-31 as V2.1.3_I-equals-MC2-Canon.md (258 lines, yaml PASS). chat-authored, decisions captured in session. | P1 | Founder | ✅ Done |
 | CC-010 | 2.2.1 NIST AI Risk Management Framework | chapter | Layer A / T1+T2 | Three-Layer-Comp | EXISTS: V2.2.1_NIST-AI-Risk-Management-Framework.md (BAD) + T2.V2.2.1_NIST-AI-Risk-Management-Framework_Tier-2.md (MISSING FM) | BAD-STATUS / MISSING | tutor | structural | Fix T1 status→locked; add VMA FM to T2 | P0 | Cowork | ✅ Done |
 | CC-011 | 2.2.2 EU AI Act | chapter | Layer A / T1+T2 | Three-Layer-Comp | EXISTS: V2.2.2_EU-AI-Act.md (BAD) + T2.V2.2.2_EU-AI-Act_Tier-2.md (MISSING FM) | BAD-STATUS / MISSING | tutor | structural | Fix T1 status→locked; add VMA FM to T2 | P0 | Cowork | ✅ Done |
-| CC-012 | 2.2.3 ISO/IEC 42001:2023 AI Management System | chapter | Layer A / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
+| CC-012 | 2.2.3 ISO/IEC 42001:2023 AI Management System | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V2.2.3_ISO-IEC-42001-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V2.2.3_ISO-IEC-42001-Canon.md (yaml.safe_load PASS, agent_scope: tutor). ISO copyright boundary observed — no verbatim text reproduced. | P1 | Founder | ✅ Done |
 | CC-013 | 2.3.1 India AI Governance Guidelines + Seven Sutras + Seven Chakras | chapter | Layer B / T1+T2 | Three-Layer-Comp | EXISTS: V2.3.1_Indian-AI-Governance-Policy-Framework.md (BAD) + T2.V2.3.1_Indian-AI-Governance-Policy_Tier-2.md (MISSING FM) | BAD-STATUS / MISSING | tutor | structural | Fix T1 status→locked; add VMA FM to T2 | P0 | Cowork | ✅ Done |
 | CC-014 | 2.3.2 RBI FREE-AI Framework | chapter | Layer B / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 | CC-015 | 2.3.3 IndiaAI Mission | chapter | Layer B / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
@@ -83,7 +83,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | ID | Unit | Type | Layer/Tier | Planned-source | Actual-state | Frontmatter | agent_scope | Track | Delta/Action | Priority | Owner | Status |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | CC-023 | 3.1.1 MindFleet 8 Pillars of Data Governance | chapter | Layer C / T1+T2 | Three-Layer-Comp | EXISTS: V3.1.1_Eight-Pillars-of-Data-Governance.md + T2.V3.1.1_Eight-Pillars_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both files | P0 | Cowork | ✅ Done |
-| CC-024 | 3.2.1 Model Cards + System Cards | chapter | Layer A / T2 | Three-Layer-Comp | MISSING (no standalone vault file; vault's T2.V3.2.1 is DPDPA T2, not this chapter) | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
+| CC-024 | 3.2.1 Model Cards + System Cards | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V3.2.1_Model-Cards-System-Cards-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V3.2.1_Model-Cards-System-Cards-Canon.md (yaml.safe_load PASS, agent_scope: tutor). Note: vault's T2.V3.2.1 = DPDPA T2 (separate file, naming conflict persists — parked under A5). | P1 | Founder | ✅ Done |
 | CC-025 | 3.2.2 Datasheets for Datasets | chapter | Layer A / T2 | Three-Layer-Comp | MISSING (vault's T2.V3.2.2 is RBI-sector T2 expansion, not this chapter) | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 | CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | chapter | Layer A / T2 | Three-Layer-Comp | MISSING (vault's T2.V3.2.3 is IRDAI-sector T2 expansion, not this chapter) | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
 | CC-027 | 3.3.1 Digital Personal Data Protection Act 2023 (DPDPA) | chapter | Layer B / T1+T2 | Three-Layer-Comp | EXISTS: V3.2.1_DPDPA-2023.md (T1, BAD) + T2.V3.2.1_DPDPA-2023_Tier-2.md (T2, BAD) | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both files | P0 | Cowork | ✅ Done |
@@ -307,7 +307,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | **P0** | 23 | 12 structural (existing tutor-scoped chapters with bad FM — blocks RAG ingestion); 10 content (Support corpus gap SA-001–010); 1 content (ASS-001 assessment bank ruling). |
 | **P1** | 44 | 11 content (missing curriculum chapters CC-002/004/005/006/012/014/015/022/024/025/026); 1 content (CC-017 ✅); 1 content (CC-018 ✅); 1 content (CC-008 ✅); 1 content (CC-009 ✅); 1 content (DT-013 T2 session guides); 1 structural (FD-002); 1 structural (LG-002); 1 assessment (ASS-002); 5 supplementary (SUP-001–005); 12 toolkit FM (DT-001–017); 4 capstone FM (DT-020–023). |
 | **P2** | 28 | 3 reserve chapters (RR-001–003); 14 legal FM (LG-001,003–016); 9 system+workstream FM; 2 trainer+showcase FM (DT-018,019,024,025); 1 assessment (ASS-003). |
-| **✅ Done** | 12 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (all authored 2026-05-31). |
+| **✅ Done** | 17 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (authored 2026-05-31); CC-002, CC-004, CC-005, CC-012, CC-024 (Wave 3.3 external-standard Layer A canon, authored 2026-05-31). |
 | **🔴 Blocked** | 2 | CC-007 (F1 gate cleared; filename rename pending Founder); ASS-001 (pending F2 ruling). |
 
 ---
@@ -323,9 +323,9 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | State | Count | IDs |
 |---|---|---|
 | **Backed by existing file** | 12 | CC-001, CC-003, CC-010, CC-011, CC-013, CC-016, CC-019, CC-020, CC-021, CC-023, CC-027 + CC-007 (F1 gate cleared; filename rename pending Founder) |
-| **Step 2 authored (net-new)** | 4 | CC-017 (G0_Quintuple-AI-Governance-Framework-Canon.md — 2026-05-31); CC-018 (V2.4.2_8-Layer-Architecture-Canon.md — 2026-05-31); CC-008 (V2.1.2_LCM-Architecture-Canon.md — 2026-05-31); CC-009 (V2.1.3_I-equals-MC2-Canon.md — 2026-05-31) |
+| **Step 2 authored (net-new)** | 9 | CC-017 (G0 — 2026-05-31); CC-018 (V2.4.2 — 2026-05-31); CC-008 (V2.1.2 — 2026-05-31); CC-009 (V2.1.3 — 2026-05-31); CC-002 (V1.1.2 — 2026-05-31); CC-012 (V2.2.3 — 2026-05-31); CC-004 (V1.2.2 — 2026-05-31); CC-005 (V1.2.3 — 2026-05-31); CC-024 (V3.2.1 — 2026-05-31) |
 | **Step 2 T1 canon splits authored** | 3 | CC-019 (G2_Quintuple-Governance-Cycle-Canon.md); CC-020 (G3_Quintuple-Protocol-Stack-Canon.md); CC-021 (G1_Quintuple-Persona-Mesh-Architecture-Canon.md) — all 2026-05-31 |
-| **To author — Step 2** | 11 | CC-002, CC-004, CC-005, CC-006, CC-012, CC-014, CC-015, CC-022, CC-024, CC-025, CC-026 |
+| **To author — Step 2** | 6 | CC-006, CC-014, CC-015, CC-022, CC-025, CC-026 |
 
 ### Step 1 delivered
 
@@ -353,7 +353,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 3. **AG creates Support corpus content spec:** Define scope, tone, and content for SA-001 through SA-010 (or some MVP subset). Cowork authors once spec is confirmed.
 4. **AG rules on ASS-001 (assessment bank strategy):** Vault representation approach before any authoring.
 5. **Cowork structural fix — P1 batch A:** Toolkit FM (DT-001 to DT-017, DT-020–023) + Foundation FM (FD-002) + Supplementary canon FM (SUP-001–005). After P0 batch complete.
-6. **Content authoring — Wave 3.3:** 11 remaining missing curriculum chapters (CC-017/018/008/009 authored 2026-05-31; CC-019/020/021 T1 canon splits authored 2026-05-31). Founder (Chief Architect, sole author).
+6. **Content authoring — Wave 3.3:** 6 remaining missing curriculum chapters. Authored to date: CC-017/018/008/009 (Quintuple proprietary, 2026-05-31); CC-019/020/021 T1 canon splits (2026-05-31); CC-002/004/005/012/024 (external-standard Layer A, 2026-05-31). Remaining: CC-006, CC-014, CC-015, CC-022, CC-025, CC-026. Founder (Chief Architect, sole author).
 
 ---
 
@@ -361,6 +361,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.7 | 2026-05-31 | Wave 3.3 external-standard Layer A canon authored: CC-002 (V1.1.2_Trustworthy-AI-Characteristics-Canon.md), CC-004 (V1.2.2_OWASP-Top-10-Agentic-Canon.md), CC-005 (V1.2.3_MITRE-ATLAS-Canon.md), CC-012 (V2.2.3_ISO-IEC-42001-Canon.md), CC-024 (V3.2.1_Model-Cards-System-Cards-Canon.md). All in 02_Canon-Layer-A/; all yaml.safe_load PASS, agent_scope: tutor. To-author 11→6. Done 12→17. | Founder via Claude |
 | v1.0.6 | 2026-05-31 | CC-008→Done: V2.1.2_LCM-Architecture-Canon.md (301 lines, yaml PASS). CC-009→Done: V2.1.3_I-equals-MC2-Canon.md (258 lines, yaml PASS). Both chat-authored, agent_scope: tutor, routing violations: NONE. Chapter scoreboard: Step 2 net-new 2→4, To-author 13→11. Table 3 Done 10→12. NEXT ACTIONS item 6 updated. | Founder via Cowork |
 | v1.0.5 | 2026-05-31 | Batch: chapters 2.4.2–2.4.5 canon authored. CC-018→Done: V2.4.2_8-Layer-Architecture-Canon.md (380 lines). CC-019 T1 canon split: G2_Quintuple-Governance-Cycle-Canon.md (425 lines). CC-020 T1 canon split: G3_Quintuple-Protocol-Stack-Canon.md (447 lines). CC-021 T1 canon split: G1_Quintuple-Persona-Mesh-Architecture-Canon.md (542 lines). All yaml.safe_load PASS, agent_scope: tutor, routing violations: NONE. Chapter scoreboard updated: Step 2 net-new 2, T1 canon splits 3, To-author 14→13. Table 3 Done 9→10. NEXT ACTIONS item 6 updated. | Founder via Cowork |
 | v1.0.4 | 2026-05-31 | CC-017 updated: chapter 2.4.1 (QAGF) canon authored as G0_Quintuple-AI-Governance-Framework-Canon.md (314 lines, draft v0.1, yaml.safe_load PASS). Flag F1 resolved: V2.4.1 vault file confirmed = Autonomous Enterprise (2.1.1); CC-007 F1 gate cleared. Chapter scoreboard: Step 2 authored 1, To-author 14. Table 3 Done: 8→9; Blocked note updated. NEXT ACTIONS item 6 updated. | Founder via Cowork |
