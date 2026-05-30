@@ -4,7 +4,7 @@ doc_kind: "research-register"
 agent_scope: "internal-exclude"
 classification: "internal"
 owner: "Founder"
-version: "v1.1"
+version: "v1.2"
 status: "living"
 last_updated: "2026-05-31"
 vault_path: "06_Research/03_Vertical-Intelligence/Academy/Source-Research/00_Source-Research-Register.md"
@@ -39,7 +39,7 @@ related:
 | CC-014 | 2.3.2 RBI FREE-AI Framework | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
 | CC-015 | 2.3.3 IndiaAI Mission | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
 | CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | V2 / Layer A | — | ⬜ Not Started | N/A | — | Vault source: WS2.5_Competitive-Landscape.md (workstream output). |
-| CC-024 | 3.2.1 Model Cards + System Cards | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-024 | 3.2.1 Model Cards + System Cards | V3 / Layer A | [[CC-024_Model-Cards-and-System-Cards_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Covers model cards (Mitchell et al.) + system cards (lab implementations). Refresh: 3 months (lab practice). |
 | CC-025 | 3.2.2 Datasheets for Datasets | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
 | CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
 
@@ -73,3 +73,4 @@ Download commands in: `_primary-docs/README.md`
 |---|---|---|---|
 | v1.0 | 2026-05-31 | Register created. 11 chapters tracked. CC-002 (NIST AI RMF) and CC-012 (ISO/IEC 42001) marked Done; CC-004 file exists without frontmatter; remaining 8 Not Started. Primary-docs subfolder created; PDF downloads pending (sandbox proxy restriction; manual download commands in _primary-docs/README.md). | Founder via Claude |
 | v1.1 | 2026-05-31 | CC-004 (OWASP LLM + Agentic) and CC-005 (MITRE ATLAS) evidence reports moved in by Founder; frontmatter prepended, yaml PASS, both marked Done. 4 of 11 Done; 7 remaining Not Started. | Founder via Claude |
+| v1.2 | 2026-05-31 | CC-024 (Model Cards + System Cards) evidence report moved in by Founder; filename normalised to CC-024_Model-Cards-and-System-Cards_Evidence-Report.md; frontmatter prepended, yaml PASS, marked Done. 5 of 11 Done; 6 remaining Not Started. | Founder via Claude |
