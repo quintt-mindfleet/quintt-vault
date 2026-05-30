@@ -5,13 +5,19 @@ layer: C
 vertical: V2
 subject: S2.4
 chapter_id: "2.4.3"
+doc_kind: tier1-chapter
+canon_role: standalone
 trademark: "Quintuple Governance Cycle™"
-status: canon-v1.0
-canon_version: v1.0
-last_updated: 2026-05-11
+status: draft
+version: v1.0
+last_updated: 2026-05-30
 owner: Founder
+classification: internal
+vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md"
+agent_scope: tutor
+canon_version: v1.0
 authoring_priority: P1-Priority-1-Framework
-tags: [canon, layer-C, vertical-V2, subject-S2.4, priority-1-framework, governance-cycle, mobius, quintuple-proprietary]
+tags: [canon, layer-C, vertical-2, subject-S2.4, priority-1-framework, governance-cycle, mobius, quintuple-proprietary, academy]
 
 lms_metadata:
   chapter_id: "2.4.3"
@@ -31,7 +37,17 @@ multi_modal_extensibility:
   live_anchor_required: true
   capstone_artefact_compatible: true
 
-related: [[01_Academy-Blueprint]], [[02_Hybrid-IP-Doctrine]], [[03_Three-Layer-Canon-Composition]], [[04_SMART-Gatekeeping-Methodology]], [[Canon-Decisions-Log]], [[8-Layer-Architecture]], [[LCM-Architecture]], [[Autonomous-Enterprise]], [[I-equals-MC2]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[[Canon-Decisions-Log]]"
+  - "[[8-Layer-Architecture]]"
+  - "[[LCM-Architecture]]"
+  - "[[Autonomous-Enterprise]]"
+  - "[[I-equals-MC2]]"
+  - "[[T2.G2_Quintuple-Governance-Cycle_Tier-2]]"
 ---
 
 # Quintuple Governance Cycle™

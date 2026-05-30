@@ -5,13 +5,19 @@ layer: C
 vertical: V2
 subject: S2.4
 chapter_id: "2.4.5"
+doc_kind: tier1-chapter
+canon_role: standalone
 trademark: "Quintuple Persona Mesh Architecture™"
-status: canon-v1.0
-canon_version: v1.0
-last_updated: 2026-05-11
+status: draft
+version: v1.0
+last_updated: 2026-05-30
 owner: Founder
+classification: internal
+vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture.md"
+agent_scope: tutor
+canon_version: v1.0
 authoring_priority: P1-Priority-1-Framework
-tags: [canon, layer-C, vertical-V2, subject-S2.4, priority-1-framework, persona-mesh, brand-alignment, quintuple-proprietary]
+tags: [canon, layer-C, vertical-2, subject-S2.4, priority-1-framework, persona-mesh, brand-alignment, quintuple-proprietary, academy]
 
 lms_metadata:
   chapter_id: "2.4.5"
@@ -31,7 +37,18 @@ multi_modal_extensibility:
   live_anchor_required: true
   capstone_artefact_compatible: true
 
-related: [[01_Academy-Blueprint]], [[02_Hybrid-IP-Doctrine]], [[03_Three-Layer-Canon-Composition]], [[04_SMART-Gatekeeping-Methodology]], [[Canon-Decisions-Log]], [[G2_Quintuple-Governance-Cycle]], [[G3_Quintuple-Protocol-Stack]], [[8-Layer-Architecture]], [[LCM-Architecture]], [[Autonomous-Enterprise]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[[Canon-Decisions-Log]]"
+  - "[[G2_Quintuple-Governance-Cycle]]"
+  - "[[G3_Quintuple-Protocol-Stack]]"
+  - "[[8-Layer-Architecture]]"
+  - "[[LCM-Architecture]]"
+  - "[[Autonomous-Enterprise]]"
+  - "[[T2.G1_Quintuple-Persona-Mesh_Tier-2]]"
 ---
 
 # Quintuple Persona Mesh Architecture™
