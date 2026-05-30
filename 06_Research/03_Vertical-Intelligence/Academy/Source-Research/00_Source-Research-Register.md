@@ -4,7 +4,7 @@ doc_kind: "research-register"
 agent_scope: "internal-exclude"
 classification: "internal"
 owner: "Founder"
-version: "v1.4"
+version: "v1.5"
 status: "living"
 last_updated: "2026-05-31"
 vault_path: "06_Research/03_Vertical-Intelligence/Academy/Source-Research/00_Source-Research-Register.md"
@@ -37,11 +37,11 @@ related:
 | CC-006 | 1.3.1 RBI FREE-AI Risk Taxonomy + Indian AI Risk Patterns | V1 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
 | CC-012 | 2.2.3 ISO/IEC 42001:2023 AI Management System | V2 / Layer A | [[CC-012_ISO-IEC-42001-2023_Evidence-Report]] | ✅ Done | ✅ PASS | N/A — ISO text COPYRIGHTED; citation/URL only | Sample PDF accessed (iTeh reseller). Full standard behind ISO paywall. DO NOT archive ISO text. Canon file authored 2026-05-31: V2.2.3_ISO-IEC-42001-Canon.md — ISO copyright boundary observed throughout. |
 | CC-014 | 2.3.2 RBI FREE-AI Framework | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
-| CC-015 | 2.3.3 IndiaAI Mission | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
+| CC-015 | 2.3.3 IndiaAI Mission | V2 / Layer B | [[CC-015_IndiaAI-Mission_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Live GoI programme — 60–90 day refresh. Seven pillars, PIB-sourced. Refresh on new Budget, GPU count, AIKosh counts, DPDP Rules phase. |
 | CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | V2 / Layer A | — | ⬜ Not Started | N/A | — | Vault source: WS2.5_Competitive-Landscape.md (workstream output). |
 | CC-024 | 3.2.1 Model Cards + System Cards | V3 / Layer A | [[CC-024_Model-Cards-and-System-Cards_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Covers model cards (Mitchell et al.) + system cards (lab implementations). Refresh: 3 months (lab practice). Canon file authored 2026-05-31: V3.2.1_Model-Cards-System-Cards-Canon.md |
 | CC-025 | 3.2.2 Datasheets for Datasets | V3 / Layer A | [[CC-025_Datasheets-for-Datasets_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Core artifact stable since Dec 2021. Refresh: 24–36 months. Note: "57 questions" figure is third-party — not stated in paper. |
-| CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | V3 / Layer A | [[CC-026_AIBOM_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | ESTABLISHED/EMERGING distinction central. G7/CISA SBOM-for-AI guidance confirmed (12 May 2026, voluntary). 60–90 day refresh. |
 
 ---
 
@@ -74,5 +74,6 @@ Download commands in: `_primary-docs/README.md`
 | v1.0 | 2026-05-31 | Register created. 11 chapters tracked. CC-002 (NIST AI RMF) and CC-012 (ISO/IEC 42001) marked Done; CC-004 file exists without frontmatter; remaining 8 Not Started. Primary-docs subfolder created; PDF downloads pending (sandbox proxy restriction; manual download commands in _primary-docs/README.md). | Founder via Claude |
 | v1.1 | 2026-05-31 | CC-004 (OWASP LLM + Agentic) and CC-005 (MITRE ATLAS) evidence reports moved in by Founder; frontmatter prepended, yaml PASS, both marked Done. 4 of 11 Done; 7 remaining Not Started. | Founder via Claude |
 | v1.2 | 2026-05-31 | CC-024 (Model Cards + System Cards) evidence report moved in by Founder; filename normalised to CC-024_Model-Cards-and-System-Cards_Evidence-Report.md; frontmatter prepended, yaml PASS, marked Done. 5 of 11 Done; 6 remaining Not Started. | Founder via Claude |
+| v1.5 | 2026-05-31 | CC-015 (IndiaAI Mission) and CC-026 (AIBOM) evidence reports moved in by Founder; filenames normalised; frontmatter prepended; yaml PASS. 8 of 11 Done; 3 remaining Not Started (CC-006, CC-014, CC-022). | Founder via Claude |
 | v1.4 | 2026-05-31 | Canon files authored for CC-002, CC-004, CC-005, CC-012, CC-024. Notes column updated for each; all 5 evidence reports now have corresponding canon files in 02_Canon-Layer-A/. 6 of 11 Done (evidence); 5 canon-authored of those 6; CC-025 evidence Done but canon not yet authored. | Founder via Claude |
 | v1.3 | 2026-05-31 | CC-025 (Datasheets for Datasets) evidence report moved in by Founder; filename normalised to CC-025_Datasheets-for-Datasets_Evidence-Report.md; frontmatter prepended, yaml PASS, marked Done. 6 of 11 Done; 5 remaining Not Started. | Founder via Claude |
