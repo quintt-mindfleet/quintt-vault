@@ -4,7 +4,7 @@ doc_kind: "research-register"
 agent_scope: "internal-exclude"
 classification: "internal"
 owner: "Founder"
-version: "v1.0"
+version: "v1.1"
 status: "living"
 last_updated: "2026-05-31"
 vault_path: "06_Research/03_Vertical-Intelligence/Academy/Source-Research/00_Source-Research-Register.md"
@@ -32,8 +32,8 @@ related:
 | CC-ID | Chapter Title | Vertical / Layer | Evidence Report File | Report Status | Frontmatter | Primary Docs Archived | Notes |
 |---|---|---|---|---|---|---|---|
 | CC-002 | 1.1.2 Trustworthy AI Characteristics | V1 / Layer A | [[CC-002_NIST-AI-RMF-1.0_Evidence-Report]] | ✅ Done | ✅ PASS | ⚠️ Pending download (see _primary-docs/README.md) | NIST AI 100-1 + AI 600-1. Public domain; archive PDFs when accessible. |
-| CC-004 | 1.2.2 OWASP Top 10 for Agentic Applications | V1 / Layer A | [[CC-004_OWASP-LLM-and-Agentic_Evidence-Report]] | 🔶 Exists — no frontmatter | ❌ MISSING | — | File exists; needs frontmatter prepend in a future organise pass. |
-| CC-005 | 1.2.3 MITRE ATLAS Adversarial Threat Landscape | V1 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-004 | 1.2.2 OWASP Top 10 for Agentic Applications | V1 / Layer A | [[CC-004_OWASP-LLM-and-Agentic_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Covers both LLM Top 10 (2025) and Agentic Top 10 (2026). Refresh: 3–4 months. |
+| CC-005 | 1.2.3 MITRE ATLAS Adversarial Threat Landscape | V1 / Layer A | [[CC-005_MITRE-ATLAS_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Living KB — counts dated to Nov 2025 data release. Refresh: 2–3 months. |
 | CC-006 | 1.3.1 RBI FREE-AI Risk Taxonomy + Indian AI Risk Patterns | V1 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
 | CC-012 | 2.2.3 ISO/IEC 42001:2023 AI Management System | V2 / Layer A | [[CC-012_ISO-IEC-42001-2023_Evidence-Report]] | ✅ Done | ✅ PASS | N/A — ISO text COPYRIGHTED; citation/URL only | Sample PDF accessed (iTeh reseller). Full standard behind ISO paywall. DO NOT archive ISO text. |
 | CC-014 | 2.3.2 RBI FREE-AI Framework | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
@@ -72,3 +72,4 @@ Download commands in: `_primary-docs/README.md`
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-31 | Register created. 11 chapters tracked. CC-002 (NIST AI RMF) and CC-012 (ISO/IEC 42001) marked Done; CC-004 file exists without frontmatter; remaining 8 Not Started. Primary-docs subfolder created; PDF downloads pending (sandbox proxy restriction; manual download commands in _primary-docs/README.md). | Founder via Claude |
+| v1.1 | 2026-05-31 | CC-004 (OWASP LLM + Agentic) and CC-005 (MITRE ATLAS) evidence reports moved in by Founder; frontmatter prepended, yaml PASS, both marked Done. 4 of 11 Done; 7 remaining Not Started. | Founder via Claude |
