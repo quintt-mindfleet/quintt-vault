@@ -1,0 +1,74 @@
+---
+title: "Academy Source-Research Register — Wave 3.3"
+doc_kind: "research-register"
+agent_scope: "internal-exclude"
+classification: "internal"
+owner: "Founder"
+version: "v1.0"
+status: "living"
+last_updated: "2026-05-31"
+vault_path: "06_Research/03_Vertical-Intelligence/Academy/Source-Research/00_Source-Research-Register.md"
+tags:
+  - internal-exclude
+  - research-register
+  - wave-3-3
+  - academy
+related:
+  - "[[Academy-Vault-Completion-Register-v1.0]]"
+  - "[[CC-002_NIST-AI-RMF-1.0_Evidence-Report]]"
+  - "[[CC-012_ISO-IEC-42001-2023_Evidence-Report]]"
+---
+
+# Academy Source-Research Register — Wave 3.3
+
+> **Purpose:** Track primary-source evidence reports for all 11 net-new chapters (Wave 3.3 authoring queue). One row per chapter. The evidence report is the research gate: canon authoring does not begin until the report is marked Done.
+>
+> **agent_scope note:** All files in this folder are `internal-exclude`. They are NEVER ingested by the tutor RAG pipeline. Canon authoring draws on these reports; the reports themselves are operational infrastructure.
+
+---
+
+## Evidence Report Status Table
+
+| CC-ID | Chapter Title | Vertical / Layer | Evidence Report File | Report Status | Frontmatter | Primary Docs Archived | Notes |
+|---|---|---|---|---|---|---|---|
+| CC-002 | 1.1.2 Trustworthy AI Characteristics | V1 / Layer A | [[CC-002_NIST-AI-RMF-1.0_Evidence-Report]] | ✅ Done | ✅ PASS | ⚠️ Pending download (see _primary-docs/README.md) | NIST AI 100-1 + AI 600-1. Public domain; archive PDFs when accessible. |
+| CC-004 | 1.2.2 OWASP Top 10 for Agentic Applications | V1 / Layer A | [[CC-004_OWASP-LLM-and-Agentic_Evidence-Report]] | 🔶 Exists — no frontmatter | ❌ MISSING | — | File exists; needs frontmatter prepend in a future organise pass. |
+| CC-005 | 1.2.3 MITRE ATLAS Adversarial Threat Landscape | V1 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-006 | 1.3.1 RBI FREE-AI Risk Taxonomy + Indian AI Risk Patterns | V1 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
+| CC-012 | 2.2.3 ISO/IEC 42001:2023 AI Management System | V2 / Layer A | [[CC-012_ISO-IEC-42001-2023_Evidence-Report]] | ✅ Done | ✅ PASS | N/A — ISO text COPYRIGHTED; citation/URL only | Sample PDF accessed (iTeh reseller). Full standard behind ISO paywall. DO NOT archive ISO text. |
+| CC-014 | 2.3.2 RBI FREE-AI Framework | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
+| CC-015 | 2.3.3 IndiaAI Mission | V2 / Layer B | — | ⬜ Not Started | N/A | — | Layer B Indian regulatory. |
+| CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | V2 / Layer A | — | ⬜ Not Started | N/A | — | Vault source: WS2.5_Competitive-Landscape.md (workstream output). |
+| CC-024 | 3.2.1 Model Cards + System Cards | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-025 | 3.2.2 Datasheets for Datasets | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+| CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | V3 / Layer A | — | ⬜ Not Started | N/A | — | Net-new research required. |
+
+---
+
+## Primary-Document Archive
+
+Location: `_primary-docs/` (sibling subfolder)
+
+| File | Status | Authority | Copyright |
+|---|---|---|---|
+| `nist.ai.100-1.pdf` | ⚠️ Pending download | US Government / NIST | Public domain |
+| `NIST.AI.600-1.pdf` | ⚠️ Pending download | US Government / NIST | Public domain |
+| `NIST_AI_RMF_to_ISO_IEC_42001_Crosswalk.pdf` | ⚠️ Pending download | US Government / NIST | Public domain |
+
+Download commands in: `_primary-docs/README.md`
+
+---
+
+## Copyright Boundary (standing rule)
+
+**ISO/IEC documents are COPYRIGHTED.** Do not download, store, or reproduce ISO/IEC 42001 or any related standard (22989, 23894, 38507, 42005, 42006) in this folder. Store citation and URL only. This boundary is absolute.
+
+**NIST documents are US Government works.** Subject to standard US government copyright rules; freely downloadable for archival reference from nvlpubs.nist.gov and airc.nist.gov.
+
+---
+
+## Changelog
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-05-31 | Register created. 11 chapters tracked. CC-002 (NIST AI RMF) and CC-012 (ISO/IEC 42001) marked Done; CC-004 file exists without frontmatter; remaining 8 Not Started. Primary-docs subfolder created; PDF downloads pending (sandbox proxy restriction; manual download commands in _primary-docs/README.md). | Founder via Claude |
