@@ -2,7 +2,7 @@
 title: Academy Vault Completion Register v1.0
 type: project-tracking
 status: living
-version: v1.0.8
+version: v1.0.9
 last_updated: 2026-05-31
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -84,8 +84,8 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | CC-023 | 3.1.1 MindFleet 8 Pillars of Data Governance | chapter | Layer C / T1+T2 | Three-Layer-Comp | EXISTS: V3.1.1_Eight-Pillars-of-Data-Governance.md + T2.V3.1.1_Eight-Pillars_Tier-2.md | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both files | P0 | Cowork | ✅ Done |
 | CC-024 | 3.2.1 Model Cards + System Cards | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V3.2.1_Model-Cards-System-Cards-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V3.2.1_Model-Cards-System-Cards-Canon.md (yaml.safe_load PASS, agent_scope: tutor). Note: vault's T2.V3.2.1 = DPDPA T2 (separate file, naming conflict persists — parked under A5). | P1 | Founder | ✅ Done |
-| CC-025 | 3.2.2 Datasheets for Datasets | chapter | Layer A / T2 | Three-Layer-Comp | MISSING (vault's T2.V3.2.2 is RBI-sector T2 expansion, not this chapter) | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
-| CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | chapter | Layer A / T2 | Three-Layer-Comp | MISSING — evidence report ✅ Done (vault's T2.V3.2.3 = IRDAI sector expansion, unrelated) | N/A | tutor | content | Evidence report CC-026_AIBOM_Evidence-Report.md normalized 2026-05-31 (yaml PASS). Canon authoring unblocked. | P1 | Founder | 🟠 In Progress |
+| CC-025 | 3.2.2 Datasheets for Datasets | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V3.2.2_Datasheets-for-Datasets-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V3.2.2_Datasheets-for-Datasets-Canon.md (yaml.safe_load PASS, agent_scope: tutor). Sourced strictly from CC-025 evidence report. Three do-not-assert rules applied. | P1 | Founder | ✅ Done |
+| CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | chapter | Layer A / T2 | Three-Layer-Comp | EXISTS: V3.2.3_AIBOM-Canon.md | PASS | tutor | content | T1 canon authored 2026-05-31 as V3.2.3_AIBOM-Canon.md (yaml.safe_load PASS, agent_scope: tutor). Sourced strictly from CC-026 evidence report. ESTABLISHED-vs-EMERGING spine applied; three do-not-assert rules enforced. | P1 | Founder | ✅ Done |
 | CC-027 | 3.3.1 Digital Personal Data Protection Act 2023 (DPDPA) | chapter | Layer B / T1+T2 | Three-Layer-Comp | EXISTS: V3.2.1_DPDPA-2023.md (T1, BAD) + T2.V3.2.1_DPDPA-2023_Tier-2.md (T2, BAD) | BAD-STATUS (canon-v1.0 on both) | tutor | structural | Normalize status→locked on both files | P0 | Cowork | ✅ Done |
 
 ### A.4 Tier-3 Reserve Chapters (3 — gated until ~Apr–May 2027)
@@ -307,7 +307,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | **P0** | 23 | 12 structural (existing tutor-scoped chapters with bad FM — blocks RAG ingestion); 10 content (Support corpus gap SA-001–010); 1 content (ASS-001 assessment bank ruling). |
 | **P1** | 44 | 11 content (missing curriculum chapters CC-002/004/005/006/012/014/015/022/024/025/026); 1 content (CC-017 ✅); 1 content (CC-018 ✅); 1 content (CC-008 ✅); 1 content (CC-009 ✅); 1 content (DT-013 T2 session guides); 1 structural (FD-002); 1 structural (LG-002); 1 assessment (ASS-002); 5 supplementary (SUP-001–005); 12 toolkit FM (DT-001–017); 4 capstone FM (DT-020–023). |
 | **P2** | 28 | 3 reserve chapters (RR-001–003); 14 legal FM (LG-001,003–016); 9 system+workstream FM; 2 trainer+showcase FM (DT-018,019,024,025); 1 assessment (ASS-003). |
-| **✅ Done** | 17 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (authored 2026-05-31); CC-002, CC-004, CC-005, CC-012, CC-024 (Wave 3.3 external-standard Layer A canon, authored 2026-05-31). |
+| **✅ Done** | 19 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (authored 2026-05-31); CC-002, CC-004, CC-005, CC-012, CC-024 (Wave 3.3 external-standard Layer A canon, authored 2026-05-31); CC-025 (V3.2.2 Datasheets for Datasets — 2026-05-31); CC-026 (V3.2.3 AIBOM — 2026-05-31). |
 | **🔴 Blocked** | 2 | CC-007 (F1 gate cleared; filename rename pending Founder); ASS-001 (pending F2 ruling). |
 
 ---
@@ -323,9 +323,9 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | State | Count | IDs |
 |---|---|---|
 | **Backed by existing file** | 12 | CC-001, CC-003, CC-010, CC-011, CC-013, CC-016, CC-019, CC-020, CC-021, CC-023, CC-027 + CC-007 (F1 gate cleared; filename rename pending Founder) |
-| **Step 2 authored (net-new)** | 9 | CC-017 (G0 — 2026-05-31); CC-018 (V2.4.2 — 2026-05-31); CC-008 (V2.1.2 — 2026-05-31); CC-009 (V2.1.3 — 2026-05-31); CC-002 (V1.1.2 — 2026-05-31); CC-012 (V2.2.3 — 2026-05-31); CC-004 (V1.2.2 — 2026-05-31); CC-005 (V1.2.3 — 2026-05-31); CC-024 (V3.2.1 — 2026-05-31) |
+| **Step 2 authored (net-new)** | 11 | CC-017 (G0 — 2026-05-31); CC-018 (V2.4.2 — 2026-05-31); CC-008 (V2.1.2 — 2026-05-31); CC-009 (V2.1.3 — 2026-05-31); CC-002 (V1.1.2 — 2026-05-31); CC-012 (V2.2.3 — 2026-05-31); CC-004 (V1.2.2 — 2026-05-31); CC-005 (V1.2.3 — 2026-05-31); CC-024 (V3.2.1 — 2026-05-31); CC-025 (V3.2.2 — 2026-05-31); CC-026 (V3.2.3 — 2026-05-31) |
 | **Step 2 T1 canon splits authored** | 3 | CC-019 (G2_Quintuple-Governance-Cycle-Canon.md); CC-020 (G3_Quintuple-Protocol-Stack-Canon.md); CC-021 (G1_Quintuple-Persona-Mesh-Architecture-Canon.md) — all 2026-05-31 |
-| **To author — Step 2** | 6 | CC-006, CC-014, CC-015, CC-022, CC-025, CC-026 |
+| **To author — Step 2** | 4 | CC-006, CC-014, CC-015, CC-022 |
 
 ### Step 1 delivered
 
