@@ -2,7 +2,7 @@
 title: Academy Vault Completion Register v1.0
 type: project-tracking
 status: living
-version: v1.0.10
+version: v1.0.11
 last_updated: 2026-05-31
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -76,7 +76,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | CC-019 | 2.4.3 Quintuple Governance Cycle™ (5 Stages) — G2 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G2 COMPLETE v1.0) | EXISTS: G2_Quintuple-Governance-Cycle.md + G2_Quintuple-Governance-Cycle-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G2_Quintuple-Governance-Cycle-Canon.md (425 lines, yaml PASS) | P1 | Cowork | ✅ Done |
 | CC-020 | 2.4.4 Quintuple Protocol Stack™ (5 Classes × 6 Protocols) — G3 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G3 P1 authoring 15–20 hrs) | EXISTS: G3_Quintuple-Protocol-Stack.md + G3_Quintuple-Protocol-Stack-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G3_Quintuple-Protocol-Stack-Canon.md (447 lines, yaml PASS) | P1 | Cowork | ✅ Done |
 | CC-021 | 2.4.5 Quintuple Persona Mesh Architecture™ (5 Classes × 13 Personas) — G1 | chapter | Layer C / T1+T2 | Three-Layer-Comp (G1 P1 authoring 20–25 hrs) | EXISTS: G1_Quintuple-Persona-Mesh-Architecture.md + G1_Quintuple-Persona-Mesh-Architecture-Canon.md (T1 canon split 2026-05-31) | PASS | tutor | structural + content | Step 1: status→locked done (2026-05-30). Step 2: T1 canon split authored 2026-05-31 as G1_Quintuple-Persona-Mesh-Architecture-Canon.md (542 lines, yaml PASS) | P1 | Cowork | ✅ Done |
-| CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | chapter | Layer A / T2 | Three-Layer-Comp | MISSING | N/A | tutor | content | Author chapter; Wave 3.3 | P1 | Founder | ⬜ Not Started |
+| CC-022 | 2.5.1 Frontier AI Vendor Governance (Comparative) | chapter | Layer A / T2 | Three-Layer-Comp | [[V2.5.1_Frontier-AI-Vendor-Governance-Canon]] | [[CC-022_Frontier-AI-Vendor-Governance_Evidence-Report]] | tutor | content | Authored 2026-05-31; 30-day refresh cadence | P1 | Founder | ✅ Done |
 
 ### A.3 Vertical 3 — Data Governance Foundations (5 chapters planned)
 
@@ -307,7 +307,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | **P0** | 23 | 12 structural (existing tutor-scoped chapters with bad FM — blocks RAG ingestion); 10 content (Support corpus gap SA-001–010); 1 content (ASS-001 assessment bank ruling). |
 | **P1** | 44 | 11 content (missing curriculum chapters CC-002/004/005/006/012/014/015/022/024/025/026); 1 content (CC-017 ✅); 1 content (CC-018 ✅); 1 content (CC-008 ✅); 1 content (CC-009 ✅); 1 content (DT-013 T2 session guides); 1 structural (FD-002); 1 structural (LG-002); 1 assessment (ASS-002); 5 supplementary (SUP-001–005); 12 toolkit FM (DT-001–017); 4 capstone FM (DT-020–023). |
 | **P2** | 28 | 3 reserve chapters (RR-001–003); 14 legal FM (LG-001,003–016); 9 system+workstream FM; 2 trainer+showcase FM (DT-018,019,024,025); 1 assessment (ASS-003). |
-| **✅ Done** | 22 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (authored 2026-05-31); CC-002, CC-004, CC-005, CC-012, CC-024 (Wave 3.3 external-standard Layer A canon, authored 2026-05-31); CC-025 (V3.2.2 Datasheets for Datasets — 2026-05-31); CC-026 (V3.2.3 AIBOM — 2026-05-31); CC-006 (V1.3.1 RBI FREE-AI Risk Themes — 2026-05-31); CC-014 (V2.3.2 FREE-AI Framework — 2026-05-31); CC-015 (V2.3.3 IndiaAI Mission — 2026-05-31). |
+| **✅ Done** | 23 | FD-001, FD-003, FD-004, FD-005, SD-001, SD-006, SD-009 (compliant); CC-017, CC-018, CC-008, CC-009 (authored 2026-05-31); CC-002, CC-004, CC-005, CC-012, CC-024 (Wave 3.3 external-standard Layer A canon, authored 2026-05-31); CC-025 (V3.2.2 Datasheets for Datasets — 2026-05-31); CC-026 (V3.2.3 AIBOM — 2026-05-31); CC-006 (V1.3.1 RBI FREE-AI Risk Themes — 2026-05-31); CC-014 (V2.3.2 FREE-AI Framework — 2026-05-31); CC-015 (V2.3.3 IndiaAI Mission — 2026-05-31); CC-022 (V2.5.1 Frontier AI Vendor Governance — 2026-05-31). |
 | **🔴 Blocked** | 2 | CC-007 (F1 gate cleared; filename rename pending Founder); ASS-001 (pending F2 ruling). |
 
 ---
@@ -323,9 +323,9 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | State | Count | IDs |
 |---|---|---|
 | **Backed by existing file** | 12 | CC-001, CC-003, CC-010, CC-011, CC-013, CC-016, CC-019, CC-020, CC-021, CC-023, CC-027 + CC-007 (F1 gate cleared; filename rename pending Founder) |
-| **Step 2 authored (net-new)** | 14 | CC-017 (G0 — 2026-05-31); CC-018 (V2.4.2 — 2026-05-31); CC-008 (V2.1.2 — 2026-05-31); CC-009 (V2.1.3 — 2026-05-31); CC-002 (V1.1.2 — 2026-05-31); CC-012 (V2.2.3 — 2026-05-31); CC-004 (V1.2.2 — 2026-05-31); CC-005 (V1.2.3 — 2026-05-31); CC-024 (V3.2.1 — 2026-05-31); CC-025 (V3.2.2 — 2026-05-31); CC-026 (V3.2.3 — 2026-05-31); CC-006 (V1.3.1 — 2026-05-31); CC-014 (V2.3.2 — 2026-05-31); CC-015 (V2.3.3 — 2026-05-31) |
+| **Step 2 authored (net-new)** | 15 | CC-017 (G0 — 2026-05-31); CC-018 (V2.4.2 — 2026-05-31); CC-008 (V2.1.2 — 2026-05-31); CC-009 (V2.1.3 — 2026-05-31); CC-002 (V1.1.2 — 2026-05-31); CC-012 (V2.2.3 — 2026-05-31); CC-004 (V1.2.2 — 2026-05-31); CC-005 (V1.2.3 — 2026-05-31); CC-024 (V3.2.1 — 2026-05-31); CC-025 (V3.2.2 — 2026-05-31); CC-026 (V3.2.3 — 2026-05-31); CC-006 (V1.3.1 — 2026-05-31); CC-014 (V2.3.2 — 2026-05-31); CC-015 (V2.3.3 — 2026-05-31); CC-022 (V2.5.1 — 2026-05-31) |
 | **Step 2 T1 canon splits authored** | 3 | CC-019 (G2_Quintuple-Governance-Cycle-Canon.md); CC-020 (G3_Quintuple-Protocol-Stack-Canon.md); CC-021 (G1_Quintuple-Persona-Mesh-Architecture-Canon.md) — all 2026-05-31 |
-| **To author — Step 2** | 1 | CC-022 |
+| **To author — Step 2** | 0 | ✅ All Wave 3.3 chapters authored |
 
 ### Step 1 delivered
 
@@ -353,7 +353,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 3. **AG creates Support corpus content spec:** Define scope, tone, and content for SA-001 through SA-010 (or some MVP subset). Cowork authors once spec is confirmed.
 4. **AG rules on ASS-001 (assessment bank strategy):** Vault representation approach before any authoring.
 5. **Cowork structural fix — P1 batch A:** Toolkit FM (DT-001 to DT-017, DT-020–023) + Foundation FM (FD-002) + Supplementary canon FM (SUP-001–005). After P0 batch complete.
-6. **Content authoring — Wave 3.3:** 1 remaining missing curriculum chapter. Authored to date: CC-017/018/008/009 (Quintuple proprietary, 2026-05-31); CC-019/020/021 T1 canon splits (2026-05-31); CC-002/004/005/012/024/025/026 (external-standard Layer A, 2026-05-31); CC-006/014/015 (Indian-regulatory Layer B, 2026-05-31). Remaining: CC-022 (Frontier AI Vendor Governance — 30-day volatility; author separately). Founder (Chief Architect, sole author).
+6. **Content authoring — Wave 3.3: ✅ COMPLETE.** All 15 net-new curriculum chapters authored 2026-05-31. CC-017/018/008/009 (Quintuple proprietary); CC-019/020/021 T1 canon splits; CC-002/004/005/012/024/025/026 (external-standard Layer A); CC-006/014/015 (Indian-regulatory Layer B); CC-022 (V2.5.1 Frontier AI Vendor Governance — volatile; 30-day refresh cadence). Founder (Chief Architect, sole author).
 
 ---
 
@@ -361,6 +361,7 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.11 | 2026-05-31 | CC-022 (V2.5.1_Frontier-AI-Vendor-Governance-Canon.md) authored. yaml.safe_load PASS, agent_scope: tutor, classification: Hybrid IP. Evidence report CC-022_Frontier-AI-Vendor-Governance_Evidence-Report.md normalized (yaml PASS, agent_scope: internal-exclude). Chapter scoreboard: To-author 1→0 (✅ All Wave 3.3 complete); Step 2 net-new 14→15 (add CC-022). Table 3 Done 22→23. NEXT ACTIONS item 6 updated to COMPLETE. Source-Research-Register v1.8. | Founder via Claude |
 | v1.0.10 | 2026-05-31 | CC-006 (V1.3.1 RBI FREE-AI Risk Themes, 322 lines), CC-014 (V2.3.2 FREE-AI Framework, 352 lines), CC-015 (V2.3.3 IndiaAI Mission, 301 lines) authored. All yaml.safe_load PASS, agent_scope: tutor. Evidence reports CC-006 and CC-014 normalized (renamed + frontmatter). Chapter scoreboard: To-author 4→1; Step 2 net-new 11→14. Table 3 Done 19→22. NEXT ACTIONS item 6 updated. Source-Research-Register v1.7. | Founder via Claude |
 | v1.0.9 | 2026-05-31 | CC-025 (V3.2.2 Datasheets for Datasets — 295 lines) and CC-026 (V3.2.3 AIBOM — 356 lines) canon authored. Both yaml.safe_load PASS, agent_scope: tutor. Table 3 Done 17→19. To-author 6→4. NEXT ACTIONS item 6 updated. | Founder via Claude |
 | v1.0.8 | 2026-05-31 | CC-015 (IndiaAI Mission) and CC-026 (AIBOM) evidence reports normalized and added to Source-Research-Register. Both chapter rows updated: status ⬜ Not Started → 🟠 In Progress (evidence gate cleared; canon not yet authored). | Founder via Claude |

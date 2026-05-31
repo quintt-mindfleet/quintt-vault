@@ -8,9 +8,10 @@ chapter_id: "2.4.3"
 doc_kind: tier1-chapter
 canon_role: standalone
 trademark: "Quintuple Governance Cycle™"
-status: draft
+status: superseded
+superseded_by: "[[G2_Quintuple-Governance-Cycle-Canon]]"
 version: v1.0
-last_updated: 2026-05-30
+last_updated: 2026-05-31
 owner: Founder
 classification: internal
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md"
