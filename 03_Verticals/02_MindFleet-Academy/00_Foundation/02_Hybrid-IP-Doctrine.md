@@ -7,7 +7,11 @@ last_updated: 2026-05-10
 owner: Founder
 priority: P1-anchor
 tags: [foundation, IP, doctrine, trademark, attribution, locked]
-related: [[01_Academy-Blueprint]], [[03_Three-Layer-Canon-Composition]], [[Naming-Conventions]], [[Open-Questions-Register]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[Naming-Conventions]]"
+  - "[[Open-Questions-Register]]"
 ---
 
 # Hybrid IP Doctrine

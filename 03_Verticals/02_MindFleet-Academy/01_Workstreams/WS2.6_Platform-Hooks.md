@@ -7,7 +7,11 @@ last_updated: 2026-05-10
 owner: Founder
 priority: P3-strategic-hook
 tags: [workstream, platform, master-phase-2, hooks, edu-os, soft-consideration, proposed]
-related: [[01_Academy-Blueprint]], [[WS2.4_Delivery-Model]], [[Canon-Decisions-Log]], [[Open-Questions-Register]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[WS2.4_Delivery-Model]]"
+  - "[[Canon-Decisions-Log]]"
+  - "[[Open-Questions-Register]]"
 ---
 
 # Workstream 2.6 — Platform Phase 2 Strategic Hooks

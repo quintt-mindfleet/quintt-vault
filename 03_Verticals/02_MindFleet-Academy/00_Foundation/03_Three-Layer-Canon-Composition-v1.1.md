@@ -8,7 +8,11 @@ last_updated: 2026-05-11
 owner: Founder
 priority: P1-anchor
 tags: [foundation, structure, canon, composition, locked, brand-alignment]
-related: [[01_Academy-Blueprint]], [[02_Hybrid-IP-Doctrine]], [[04_SMART-Gatekeeping-Methodology]], [[Canon-Decisions-Log]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[[Canon-Decisions-Log]]"
 ---
 
 # Three-Layer Canon Composition

@@ -7,7 +7,13 @@ last_updated: 2026-05-10
 owner: Founder + Education Lead
 priority: P1-anchor
 tags: [workstream, delivery, pedagogy, FDP, trainer-certification, LSW, capstone, QA, locked, proposed]
-related: [[01_Academy-Blueprint]], [[03_Three-Layer-Canon-Composition]], [[04_SMART-Gatekeeping-Methodology]], [[05_Five-Year-Operating-Arc]], [[Canon-Decisions-Log]], [[Open-Questions-Register]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[[05_Five-Year-Operating-Arc]]"
+  - "[[Canon-Decisions-Log]]"
+  - "[[Open-Questions-Register]]"
 ---
 
 # Workstream 2.4 — Delivery Model

@@ -8,7 +8,11 @@ last_updated: 2026-05-10
 owner: Founder
 priority: P1-anchor
 tags: [foundation, blueprint, operating-model, strategy, locked]
-related: [[02_Hybrid-IP-Doctrine]], [[03_Three-Layer-Canon-Composition]], [[04_SMART-Gatekeeping-Methodology]], [[05_Five-Year-Operating-Arc]]
+related:
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[04_SMART-Gatekeeping-Methodology]]"
+  - "[[05_Five-Year-Operating-Arc]]"
 ---
 
 # MindFleet Academy — Blueprint

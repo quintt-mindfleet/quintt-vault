@@ -8,7 +8,10 @@ last_updated: 2026-05-10
 owner: Founder + Education Lead
 priority: P1-anchor
 tags: [foundation, methodology, SMART, gatekeeping, learning-outcomes, locked]
-related: [[01_Academy-Blueprint]], [[03_Three-Layer-Canon-Composition]], [[Authoring-Workload-Tracker]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[Authoring-Workload-Tracker]]"
 ---
 
 # SMART Gatekeeping Methodology

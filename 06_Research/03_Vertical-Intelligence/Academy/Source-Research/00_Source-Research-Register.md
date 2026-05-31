@@ -4,9 +4,9 @@ doc_kind: "research-register"
 agent_scope: "internal-exclude"
 classification: "internal"
 owner: "Founder"
-version: "v1.8"
+version: "v1.9"
 status: "living"
-last_updated: "2026-05-31"
+last_updated: "2026-06-01"
 vault_path: "06_Research/03_Vertical-Intelligence/Academy/Source-Research/00_Source-Research-Register.md"
 tags:
   - internal-exclude
@@ -42,6 +42,8 @@ related:
 | CC-024 | 3.2.1 Model Cards + System Cards | V3 / Layer A | [[CC-024_Model-Cards-and-System-Cards_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Covers model cards (Mitchell et al.) + system cards (lab implementations). Refresh: 3 months (lab practice). Canon file authored 2026-05-31: V3.2.1_Model-Cards-System-Cards-Canon.md |
 | CC-025 | 3.2.2 Datasheets for Datasets | V3 / Layer A | [[CC-025_Datasheets-for-Datasets_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Core artifact stable since Dec 2021. Refresh: 24–36 months. Note: "57 questions" figure is third-party — not stated in paper. Canon file authored 2026-05-31: V3.2.2_Datasheets-for-Datasets-Canon.md |
 | CC-026 | 3.2.3 AI Bill of Materials (AIBOM) | V3 / Layer A | [[CC-026_AIBOM_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | ESTABLISHED/EMERGING distinction central. G7/CISA SBOM-for-AI guidance confirmed (12 May 2026, voluntary). 60–90 day refresh. Canon file authored 2026-05-31: V3.2.3_AIBOM-Canon.md |
+| CC-027 | 3.2.4 SEBI AI/ML Governance | V3 / Layer B | [[CC-027_SEBI-AI-ML-Governance_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Post-Wave-3.3 addition. Binding instruments = 2019 AI/ML reporting circulars + Feb-2025 Reg 16C "sole responsibility" + Dec-2024 IA AI-use disclosure; comprehensive responsible-AI governance framework is PROPOSED only (20-Jun-2025 consultation, not finalised as of 2026-05-31). 6-month refresh. Backs canon V3.2.4_SEBI-AI-Governance.md. Normalised 2026-06-01 (renamed + frontmatter prepended, yaml PASS). |
+| CC-028 | 3.2.5 Companies Act 2013 AI Governance | V3 / Layer B | [[CC-028_Companies-Act-2013-AI-Governance_Evidence-Report]] | ✅ Done | ✅ PASS | N/A | Post-Wave-3.3 addition. No AI-specific provision in the Act; all relevance is GENERAL-APPLIED (s.166(3); s.134(5)(e) and (3)(n); s.143(3)(i); s.177(4)(vii)). 12-month refresh. Backs canon V3.2.5_Companies-Act-AI-Governance.md. Normalised 2026-06-01 (renamed + frontmatter repaired, yaml PASS). |
 
 ---
 
@@ -71,6 +73,7 @@ Download commands in: `_primary-docs/README.md`
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.9 | 2026-06-01 | CC-027 (SEBI AI/ML Governance, backs V3.2.4) and CC-028 (Companies Act 2013 AI Governance, backs V3.2.5) evidence reports normalised: filenames set to CC-027_/CC-028_ convention, frontmatter prepended/repaired to research-source schema (block-style tags/related, yaml PASS), H1 normalised to sibling form, §A code-block frontmatter retired. Both added to status table as ✅ Done. These two are post-Wave-3.3 additions backing the V3.2.4–V3.2.5 thin chapters. | Founder via Claude |
 | v1.0 | 2026-05-31 | Register created. 11 chapters tracked. CC-002 (NIST AI RMF) and CC-012 (ISO/IEC 42001) marked Done; CC-004 file exists without frontmatter; remaining 8 Not Started. Primary-docs subfolder created; PDF downloads pending (sandbox proxy restriction; manual download commands in _primary-docs/README.md). | Founder via Claude |
 | v1.1 | 2026-05-31 | CC-004 (OWASP LLM + Agentic) and CC-005 (MITRE ATLAS) evidence reports moved in by Founder; frontmatter prepended, yaml PASS, both marked Done. 4 of 11 Done; 7 remaining Not Started. | Founder via Claude |
 | v1.2 | 2026-05-31 | CC-024 (Model Cards + System Cards) evidence report moved in by Founder; filename normalised to CC-024_Model-Cards-and-System-Cards_Evidence-Report.md; frontmatter prepended, yaml PASS, marked Done. 5 of 11 Done; 6 remaining Not Started. | Founder via Claude |

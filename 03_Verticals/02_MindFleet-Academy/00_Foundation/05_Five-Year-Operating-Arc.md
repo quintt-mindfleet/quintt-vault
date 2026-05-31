@@ -8,7 +8,11 @@ last_updated: 2026-05-10
 owner: Founder
 priority: P1-anchor
 tags: [foundation, strategy, five-year, unlock-gates, locked, version-control]
-related: [[01_Academy-Blueprint]], [[02_Hybrid-IP-Doctrine]], [[03_Three-Layer-Canon-Composition]], [[Open-Questions-Register]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[03_Three-Layer-Canon-Composition]]"
+  - "[[Open-Questions-Register]]"
 ---
 
 # Five-Year Operating Arc

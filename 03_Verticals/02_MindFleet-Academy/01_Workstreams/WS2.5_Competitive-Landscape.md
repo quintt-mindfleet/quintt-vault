@@ -7,7 +7,11 @@ last_updated: 2026-05-10
 owner: Founder
 priority: P1-anchor
 tags: [workstream, competitive, differentiation, market-positioning, defensibility, proposed]
-related: [[01_Academy-Blueprint]], [[02_Hybrid-IP-Doctrine]], [[WS2.4_Delivery-Model]], [[05_Five-Year-Operating-Arc]]
+related:
+  - "[[01_Academy-Blueprint]]"
+  - "[[02_Hybrid-IP-Doctrine]]"
+  - "[[WS2.4_Delivery-Model]]"
+  - "[[05_Five-Year-Operating-Arc]]"
 ---
 
 # Workstream 2.5 — Competitive Landscape
