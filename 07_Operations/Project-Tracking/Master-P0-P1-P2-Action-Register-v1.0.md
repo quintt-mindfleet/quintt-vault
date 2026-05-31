@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.11
-canon_version: v1.0.11
+version: v1.0.12
+canon_version: v1.0.12
 last_updated: 2026-05-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.12 | 2026-05-28 | Stage J.2: P1-021 Observability-and-Audit-Infrastructure-v1.0 COMPLETE (§1–§8, draft, awaiting governance review). P1-021 🟡→✅ (Prec 3.3.1). 2 children pending orphan-add: Audit-Query-Interface-Spec-v1.0 (P2), Monitoring-and-Alerting-Runbook-v1.0 (P2). Headline: ✅ 37→38/167 (22.8%); 🟡 120→119; 🟠 10 unchanged. Total 167 unchanged. | Cowork per AG direction |
 | v1.0.11 | 2026-05-28 | Stage I housekeeping: orphan-add P1-018 children — P1-066 Hardware-Acquisition-Runbook-v1.0 (🟡 Not Started) + P2-050 Persona-Pod-Build-Runbook-v1.0 (🟡 Not Started). P1-018 row 69 Notes updated (children registered). P0-051 Notes-only (v1.0.1 amendment annotation). Multi-Model-Hybrid-LCM v1.0.1: BGE-M3→nomic-embed-text v1.5 (3 occurrences, Founder-authorised). 165→167 rows; 🟡 118→120; ✅ 37 unchanged; 🟠 10 unchanged. P1: 65→66, P2: 49→50. | Cowork per AG direction |
 | v1.0.10 | 2026-05-28 | Stage H.3: P1-018 AI-ML-Infrastructure-Architecture-v1.0 LOCKED (draft→locked). Founder-ratified post §4 governance review (9 rows, 4 §2.6 Path B additions approved). Register Notes-only per Prec 3.3.3 (already ✅; no status transition). Headline: ✅ 37/165 (22.4%) — unchanged. | Cowork per AG direction |
 | v1.0.9 | 2026-05-28 | Stage H.2: P1-018 AI-ML-Infrastructure-Architecture-v1.0 COMPLETE (§4–§7 + Appendices A–C). P1-018 🟠→✅. Governance map PAVD §2.6 completeness-verified vs live AGF+MAR (Path B additions: AGF Rule 7, MAR Rule 3, HITL wiring, Checkpoint). Part-1 fixes applied (Observability P1-020→P1-021, runtime cite §2.3→§2.4). Headline: ✅ 36→37/165 (22.4%); 🟠 11→10; 🟡 118 (unchanged). | Cowork per AG direction |
@@ -159,9 +160,9 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Status | Count |
 |---|---|
-| ✅ Complete | 37 |
+| ✅ Complete | 38 |
 | 🟠 In Progress | 10 |
-| 🟡 Not Started | 120 |
+| 🟡 Not Started | 119 |
 
 ---
 
