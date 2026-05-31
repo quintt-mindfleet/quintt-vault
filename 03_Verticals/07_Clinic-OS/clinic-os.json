@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "slug": "clinic-os",
+    "theme": "light"
+  },
+  "hero": {
+    "kicker": "MindFleet Operating Environment",
+    "title": "Clinic OS",
+    "subtitle": "Governance Intelligence for Clinics, Polyclinics, and Nursing Homes",
+    "description": "The first governance-first AI operating system built for multi-doctor practices and polyclinics. Clinic OS unifies the patient panel, clinical records, revenue cycle, ABDM compliance, and facility operations into one intelligence layer — giving the doctor-owner the operational and clinical intelligence they need to stop losing value they are already creating.",
+    "ctas": [
+      {
+        "label": "Request Early Access",
+        "href": "/contact?type=product&vertical=clinic-os",
+        "variant": "primary"
+      },
+      {
+        "label": "See the Architecture",
+        "href": "/mindfleet",
+        "variant": "secondary"
+      }
+    ]
+  },
+  "problem": {
+    "kicker": "The Problem",
+    "title": "Why Clinic OS exists",
+    "subtitle": "A clinic's day is built around the doctor's time and the patient's record — and both leak value the clinic never sees.",
+    "items": [
+      {
+        "title": "Patients Drop Out and Nobody Notices",
+        "description": "A booked slot empties without warning. A patient who needed a two-week review never comes back. A chronic disease patient misses three months of follow-up with no recall outreach. The clinic neither measures the leakage nor has a system that acts on it. Clinical value and lifetime revenue leak together — silently."
+      },
+      {
+        "title": "Revenue Leaking Through Uncaptured Charges",
+        "description": "A procedure performed but not billed. A consumable not added to the invoice. An insurance claim filed late and denied. Revenue leakage of 2–3% compounds materially — in a ₹5 crore multi-specialty setting, 3% is ₹15 lakh per year, earned and lost. The clinic does not see it because the billing counter is disconnected from the clinical event."
+      },
+      {
+        "title": "The Doctor Is the Only One Who Knows Everything",
+        "description": "In a polyclinic with multiple practitioners, the owner-doctor is simultaneously the primary clinician, the operations manager, and the compliance officer. Scheduling, billing disputes, staff attendance, insurance denials, and ABDM compliance all land on the same desk. Administrative weight crowds out clinical time."
+      },
+      {
+        "title": "Compliance Is a Growing Liability",
+        "description": "ABDM requires ABHA-linked patient records and FHIR-compliant data sharing. DPDP mandates explicit recorded consent for every patient whose data is processed, with penalties up to ₹250 crore. The NMC requires audit trails for telemedicine. The Clinical Establishments Act requires documented records. Most clinics have no infrastructure to satisfy any of these simultaneously."
+      }
+    ]
+  },
+  "failure": {
+    "kicker": "Why Existing Tools Fail",
+    "title": "EMRs record the consultation. They do not govern the practice.",
+    "subtitle": "The clinic software market has responded to every mandate with a new feature. ABDM connectivity. OPD reminders. Basic analytics. The result is a more digitised clinic that is still operationally blind.",
+    "items": [
+      {
+        "title": "Record Systems Cannot Reason",
+        "description": "Halemind, DocEngage, MocDoc, and Cliniify record the appointment, the prescription, and the bill. They do not reason over the patient panel to surface who is at drop-out risk, who needs recall, or whose chronic disease management is falling behind. They digitise the workflow — they do not govern the clinical enterprise."
+      },
+      {
+        "title": "ABDM Connectivity Is Not ABDM Compliance",
+        "description": "Adding ABHA linking to an EMR satisfies ABDM registration. It does not satisfy DPDP consent governance — explicit recorded consent as an auditable by-product of every patient interaction. A clinic can be ABDM-connected and still face ₹250 crore exposure because the consent trail is partial, the audit log is manual, and the retention-vs-deletion balance is unmanaged."
+      },
+      {
+        "title": "Marketplace Platforms Create Dependency, Not Sovereignty",
+        "description": "Practo Ray provides practice management software and patient discovery through the Practo marketplace — but their value grows with the clinic's dependence on Practo's acquisition rail. The clinic is a listing on Practo as much as the owner of their own OS. Clinic OS gives the clinic its own governing intelligence layer — not a marketplace relationship."
+      }
+    ]
+  },
+  "architecture": {
+    "kicker": "The MindFleet Architecture",
+    "title": "Eight layers. One governing intelligence.",
+    "subtitle": "Clinic OS is the most architecturally distinct MindFleet vertical — 40–52% reuse from Distributor OS. The entire clinical and compliance domain is net-new. The build is heavier. The governance thesis is at its most vivid: health data is the highest-stakes personal data in the economy.",
+    "layers": [
+      {
+        "layer": "Layer 2 — Data",
+        "title": "The Longitudinal Patient Record",
+        "description": "Every patient registered with an ABHA-linked, FHIR-compliant clinical record. Every encounter, prescription, diagnostic order, billing event, and consent interaction unified in one governed data layer. The doctor opens the patient record and sees every visit, every prescription, every diagnostic result — instantly, across the lifetime of the relationship."
+      },
+      {
+        "layer": "Layer 4 — Perception",
+        "title": "Clinical and Operational Signal Monitoring",
+        "description": "Chronic patient overdue for follow-up — recall trigger. Appointment slot at high no-show risk — backfill recommendation. Insurance claim approaching pre-authorisation deadline — collections alert. Consent expiry approaching — renewal prompt. ABDM sync state gap — compliance flag. The clinic sees what is happening across its patient panel in real time."
+      },
+      {
+        "layer": "Layer 5 — Reasoning",
+        "title": "Three Intelligence Modes",
+        "description": "Panel-Management Mode: 'Who in my patient panel needs recall, is overdue, or is at drop-out risk?' Revenue-Cycle Mode: 'Where is revenue leaking — uncaptured charges, un-converted follow-ups, denied or aged TPA claims?' Compliance-Assurance Mode: 'Where is my DPDP consent, audit trail, and ABDM exposure right now?' — producing a live compliance posture."
+      },
+      {
+        "layer": "Layer 6 — Execution",
+        "title": "Consent, Recall, and Billing as Automatic Exhaust",
+        "description": "Explicit DPDP consent captured and recorded as a by-product of patient registration — not a separate form. Intelligent recall outreach sent to overdue patients with consent-compliant messaging. Insurance claim documentation assembled and submitted automatically. Billing ledger updated as services are rendered — no manual reconciliation at discharge. Compliance and revenue captured as the system runs."
+      },
+      {
+        "layer": "Layer 8 — Governance",
+        "title": "The Licence-to-Operate Layer",
+        "description": "DPDP-compliant explicit consent records for every patient interaction. Breach-defensible audit trail for all health data access. Retention-vs-deletion balance governed against Clinical Establishments Act requirements. ABDM/FHIR-compliant, consent-based record sharing. NMC telemedicine audit requirements met. For the highest-sensitivity data domain in the economy, Layer 8 is not overhead — it is the condition of legal operation."
+      }
+    ]
+  },
+  "projections": {
+    "kicker": "Projected Impact",
+    "title": "What changes when the clinic can see its patients and its revenue simultaneously",
+    "disclaimer": "Projected operational impact — based on architecture design and Indian outpatient clinic industry benchmarks. Directional projections, not guaranteed outcomes. Validate against your practice's operating baseline. Clinic OS is not a clinical decision support system — it supports administrative and operational intelligence, not clinical diagnosis or treatment decisions.",
+    "items": [
+      {
+        "metric": "Revenue leakage from uncaptured charges",
+        "value": "−60 to −80%",
+        "timeframe": "Within 90 days of deployment",
+        "basis": "Clinical record vs. bill reconciliation at point of care vs. manual end-of-day billing catch-up"
+      },
+      {
+        "metric": "Chronic disease follow-up compliance",
+        "value": "+40%",
+        "timeframe": "Within one quarter",
+        "basis": "Automated panel recall intelligence vs. no systematic recall system"
+      },
+      {
+        "metric": "DPDP consent compliance",
+        "value": "100% from day one",
+        "timeframe": "From deployment",
+        "basis": "Consent captured as registration exhaust vs. manual or absent consent recording"
+      },
+      {
+        "metric": "TPA claim denial rate",
+        "value": "−30 to −40%",
+        "timeframe": "Within one billing cycle",
+        "basis": "Auto-assembled documentation and pre-auth tracking vs. manual claim assembly under time pressure"
+      },
+      {
+        "metric": "Doctor administrative workload",
+        "value": "−30 to −40%",
+        "timeframe": "Within 60 days of deployment",
+        "basis": "Automated documentation, recall, billing, and compliance actions vs. owner as integrator of all domains"
+      }
+    ]
+  },
+  "forcing_function": {
+    "kicker": "Why Now",
+    "title": "Three dated mandates are converting clinic governance from good practice into legal requirement.",
+    "items": [
+      {
+        "title": "ABDM — ABHA Linking and FHIR Interoperability Becoming Mandatory",
+        "description": "73.98 crore ABHA health IDs have been created. 3,63,520 clinics are registered on the Health Facility Registry. ABDM compliance is now strongly required for providers linked to government schemes and insurance networks. Non-compliant software risks exclusion from AB-PMJAY cashless claims, referral networks, and insurance tie-ups. The Digital Health Incentive Scheme provides direct financial incentives for compliant adoption — clinics not participating are leaving government money on the table."
+      },
+      {
+        "title": "DPDP Act 2023 — Patient Health Data as Highest-Sensitivity Fiduciary Data",
+        "description": "The Digital Personal Data Protection Act classifies patient health data at the highest sensitivity level, mandates explicit recorded consent before any processing or sharing, and gives patients deletion rights that must be balanced against the Clinical Establishments Act's record retention obligations. Penalties reach ₹250 crore for breach. The informal clinic treating consent and data management casually is now facing existential legal exposure."
+      },
+      {
+        "title": "NMC Telemedicine Guidelines — Audit Trails and Encryption Required",
+        "description": "The National Medical Commission's Telemedicine Practice Guidelines require identity verification on video, end-to-end encryption, secure storage, DPDP-compliant data handling, and complete audit trails for every teleconsultation. Violations attract disciplinary action and negligence liability. Teleconsultation has become a significant channel post-COVID — and every clinic offering it needs governed, auditable infrastructure."
+      }
+    ]
+  },
+  "data_governance_note": {
+    "kicker": "Health Data Governance",
+    "title": "The highest-stakes data domain requires the highest-grade governance.",
+    "description": "Patient health data is the most sensitive personal data in the economy. Clinic OS is architected from first principles around DPDP compliance, ABDM interoperability, and Clinical Establishments Act record requirements. Consent is captured as an automatic by-product of every patient registration. The audit trail is immutable and always inspection-ready. Data is processed within India-resident infrastructure. Every access event is logged with user identity, timestamp, and purpose. Governance is not a feature in Clinic OS — it is the architecture."
+  },
+  "narrative": {
+    "kicker": "The Clinical Value Gap",
+    "title": "A clinic's day is built around the doctor's time and the patient's record.",
+    "paragraphs": [
+      "And both leak value the clinic never sees. A booked slot empties without warning and the hour is gone. A patient who needed a two-week review never comes back, and no one notices until they turn up months later, sicker. A procedure is performed but never billed; a follow-up is never converted; an insurance claim is filed late and denied. And underneath it all, the patient's most sensitive data sits in a system that records it but cannot prove the clinic asked permission, kept an audit trail, or shared it the way the law now demands. The clinic runs on expertise and a record book, and the value that leaks away is invisible until it is gone.",
+      "The software clinics use today was built to store the record and digitise the workflow — book, write, bill, remind. It does these well enough. But it does not reason over the patient panel to tell the clinic who is overdue or who will not show. It does not detect the revenue quietly leaking through uncaptured charges and denied claims. And it treats the new health-data laws as a checkbox — connect to the national system and call it compliance. Being connected is not being governed. A clinic can transmit data to the right place and still be unable to prove it had consent, kept the audit trail, or balanced a patient's deletion request against the records it is legally required to keep.",
+      "Clinic OS is a Governance-First AI Operating System for clinics and polyclinics. The patient panel becomes something the clinic actively manages: who to recall, who is at risk of dropping out of care, which empty slots to fill. Revenue stops leaking, because the system reconciles what was done against what was billed. And compliance — consent, audit trail, the balance between keeping records and honouring a patient's rights, the interoperability the law now requires — becomes the automatic exhaust of running the clinic, not a separate anxiety."
+    ]
+  },
+  "cta_band": {
+    "title": "Your clinic is generating clinical and compliance data every day. Neither is being governed.",
+    "subtitle": "Request early access to Clinic OS and see how MindFleet converts your clinic's most pressing obligations into automatic properties of how you operate.",
+    "actions": [
+      {
+        "label": "Request Early Access",
+        "href": "/contact?type=product&vertical=clinic-os",
+        "variant": "primary"
+      },
+      {
+        "label": "Calculate ROI",
+        "href": "/mindfleet/roi-economics",
+        "variant": "secondary"
+      }
+    ]
+  }
+}

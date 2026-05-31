@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "slug": "edu-os",
+    "theme": "light"
+  },
+  "hero": {
+    "kicker": "MindFleet Operating Environment",
+    "title": "Edu OS",
+    "subtitle": "Institutional Intelligence for Indian Higher Education",
+    "description": "The first governance-first AI operating system built for colleges, polyclinics, and coaching institutions. Edu OS unifies every operational domain — attendance, academics, compliance, faculty, and administration — into a single intelligence layer that tells management what is actually happening inside their institution, and what to do about it.",
+    "ctas": [
+      {
+        "label": "Request Early Access",
+        "href": "/contact?type=product&vertical=edu-os",
+        "variant": "primary"
+      },
+      {
+        "label": "See the Architecture",
+        "href": "/mindfleet",
+        "variant": "secondary"
+      }
+    ]
+  },
+  "problem": {
+    "kicker": "The Problem",
+    "title": "Why Edu OS exists",
+    "subtitle": "Indian colleges are operationally blind. Every decision about students, faculty, and institutional quality is made on delayed, fragmented, and disconnected information.",
+    "items": [
+      {
+        "title": "Students Disengage Without Detection",
+        "description": "A student who stopped engaging in October is confirmed as a dropout in March. By the time exam results flag the problem, the semester is over and intervention is impossible. No early warning exists."
+      },
+      {
+        "title": "Faculty Buried in Administration",
+        "description": "30–40% of teaching time is consumed by attendance registers, internal assessment records, NAAC input data, and compliance documentation. The time that should go toward teaching goes toward paperwork."
+      },
+      {
+        "title": "Management Operating Without Intelligence",
+        "description": "The Principal cannot ask 'how are our students doing?' and receive a coherent answer. Every operational domain — attendance, academics, fees, faculty — lives in a separate system. No unified picture exists."
+      },
+      {
+        "title": "Compliance Without Intelligence Return",
+        "description": "NAAC accreditation cycles consume months of institutional effort producing documents for external assessors. The same data that goes out for compliance never comes back as intelligence for the institution itself."
+      }
+    ]
+  },
+  "failure": {
+    "kicker": "Why Existing Tools Fail",
+    "title": "Campus ERPs record. They do not reason.",
+    "subtitle": "The Indian education technology market has built features. What Indian higher education needs is an operating system.",
+    "items": [
+      {
+        "title": "ERPs Are Transaction Ledgers",
+        "description": "Fedena, MasterSoft, and Camu record attendance, fees, and exam results. They tell you what happened last semester. None of them tell you which student is about to fail, which faculty member needs support, or which course is producing poor outcomes — while there is still time to act."
+      },
+      {
+        "title": "Compliance Tools Serve External Assessors",
+        "description": "NAAC reporting tools collect data for the regulator. They do not convert that same data into intelligence the institution can use to improve. The institution collects data to prove it meets standards, not to understand how to improve."
+      },
+      {
+        "title": "Point Solutions Create More Silos",
+        "description": "Attendance in one system, academics in another, fees in a third, faculty performance in a fourth. None communicate. The intelligence that would emerge from connecting them never emerges. The institution has more systems and less understanding."
+      }
+    ]
+  },
+  "architecture": {
+    "kicker": "The MindFleet Architecture",
+    "title": "Eight layers. One governing intelligence.",
+    "subtitle": "Edu OS is not a feature added to an ERP. It is the intelligence and governance layer that sits above all operational domains — and reasons across all of them simultaneously.",
+    "layers": [
+      {
+        "layer": "Layer 2 — Data",
+        "title": "Unified Institutional Context",
+        "description": "Every operational domain — attendance, academics, assessments, faculty activity, student services, fees — feeds a single structured data layer. For the first time, a question like 'show me all second-year students with declining attendance AND declining assessment scores' is answerable in seconds."
+      },
+      {
+        "layer": "Layer 4 — Perception",
+        "title": "Continuous Signal Monitoring",
+        "description": "The system watches for signals across all domains in real time. Attendance drop below threshold. Assessment score anomaly. Faculty workload spike. NAAC data gap. Each signal fires to the right stakeholder at the right time — before it becomes a crisis."
+      },
+      {
+        "layer": "Layer 5 — Reasoning",
+        "title": "Three Intelligence Modes",
+        "description": "Student Intelligence: 'Student X has declining engagement across three metrics — recommend faculty outreach this week.' Institutional Intelligence: 'Placement rate correlation traces to Analog Circuits II instability — curriculum review warranted.' Compliance Intelligence: NAAC inputs, NEP OBE attainment, UGC reports — generated from operational data, not assembled separately."
+      },
+      {
+        "layer": "Layer 6 — Execution",
+        "title": "Automated Administrative Actions",
+        "description": "A faculty member marks attendance once. From that single action: student record updated, 75% threshold checked, at-risk student flagged, weekly HOD report generated, NAAC data updated, parent notified per policy. One input. Seven downstream actions. Zero additional faculty time."
+      },
+      {
+        "layer": "Layer 8 — Governance",
+        "title": "Audit-Ready Institutional Accountability",
+        "description": "Every recommendation is traceable. Why was Student X flagged? Full data trail. What data generated the NAAC report? Every point traceable to source. NEP OBE attainment, faculty performance, student outcomes — all audit-ready, always."
+      }
+    ]
+  },
+  "projections": {
+    "kicker": "Projected Impact",
+    "title": "What changes when the institution can see itself",
+    "disclaimer": "Projected operational impact — based on architecture design and industry benchmarks from Indian higher education data. Directional projections, not guaranteed outcomes. Validate against your institutional baseline.",
+    "items": [
+      {
+        "metric": "At-Risk Student Detection",
+        "value": "6–8 weeks earlier",
+        "timeframe": "Within one semester of deployment",
+        "basis": "Continuous multi-signal monitoring vs. end-of-semester exam results"
+      },
+      {
+        "metric": "Faculty Administrative Time",
+        "value": "−30 to −40%",
+        "timeframe": "Within 60 days of deployment",
+        "basis": "Automated generation of attendance registers, NAAC inputs, assessment records from single data entry"
+      },
+      {
+        "metric": "NAAC Accreditation Preparation",
+        "value": "−70% effort",
+        "timeframe": "By next accreditation cycle",
+        "basis": "Compliance documentation generated as operational exhaust, not separately assembled"
+      },
+      {
+        "metric": "OBE/CO-PO Attainment Reporting",
+        "value": "Continuous vs. annual",
+        "timeframe": "From deployment",
+        "basis": "Formative assessment data replaces point-in-time exam data for NEP OBE compliance"
+      },
+      {
+        "metric": "Institutional Decision Lag",
+        "value": "Days → Hours",
+        "timeframe": "From deployment",
+        "basis": "Real-time unified data layer vs. manual aggregation across disconnected systems"
+      }
+    ]
+  },
+  "narrative": {
+    "kicker": "The Institutional Intelligence Gap",
+    "title": "For centuries, classrooms in India looked the same.",
+    "paragraphs": [
+      "A teacher in front. Students in rows. Knowledge flowing one way. The Gurukul system — where Nalanda attracted scholars from across the world and learning emerged from genuine curiosity — was replaced by a colonial model designed not to produce thinkers, but to produce clerks. India gained independence in 1947. The education architecture stayed.",
+      "Today, India has 40,000 colleges and 4.33 crore students. Most college management teams make decisions about student outcomes, faculty development, and institutional quality based on end-of-semester exam results — data that arrives months after the point where intervention could have made a difference. The student who stopped engaging in October is confirmed as a dropout in March. The faculty member who needed support in the third week of term is identified as struggling at the annual review. The pattern that would have predicted a poor placement cohort was visible in the first-semester data — but nobody was reading it.",
+      "MindFleet's Edu OS is the institutional intelligence layer that Indian higher education has never had. Not an attendance software. Not a campus ERP. Not an LMS with AI features bolted on. An AI Operating System that unifies every operational domain of the college into a single intelligence layer — and gives the Principal, the HOD, the faculty member, and the student the specific, actionable intelligence they need, at the moment they need it. For the first time, a college can see what is actually happening inside it — and do something about it before the semester ends."
+    ]
+  },
+  "forcing_function": {
+    "kicker": "Why Now",
+    "title": "NEP 2020 and NAAC 2025 have made institutional intelligence mandatory, not optional.",
+    "items": [
+      {
+        "title": "NEP 2020 — Outcome-Based Education Mandate",
+        "description": "Every institution must define Programme Outcomes and Course Outcomes, align teaching to outcomes, measure attainment continuously, and report results. Executing OBE properly requires a continuous data layer. Most colleges are attempting to comply on paper — producing documents that have no connection to actual classroom measurement."
+      },
+      {
+        "title": "NAAC 2025 — Fully Digital Accreditation",
+        "description": "NAAC launched a fully digital accreditation framework in mid-2025, eliminating physical peer reviews and moving to continuous data-driven quality assessment. Institutions that cannot generate structured data about their own operations will fail accreditation. Only 18% of India's 40,000 colleges currently hold NAAC accreditation — 35,000 colleges need to come online with digital institutional intelligence systems in the next five years."
+      },
+      {
+        "title": "DPDP Act 2023 — Student Data Governance",
+        "description": "The Digital Personal Data Protection Act mandates explicit consent for student data processing, with penalties up to ₹250 crore. Educational institutions must audit data handling, implement consent frameworks, and maintain audit trails. Most institutions have no infrastructure to comply."
+      }
+    ]
+  },
+  "academy_bridge": {
+    "kicker": "The MindFleet Academy Connection",
+    "title": "Edu OS is already in the room.",
+    "description": "MindFleet Academy is the college partnership programme that builds AI governance capability in institutions across Tamil Nadu. Every college that partners with MindFleet Academy — learning how to govern AI from the team that built MindFleet — becomes a natural Edu OS candidate. The institutional trust, the decision-maker access, and the demonstrated value are already there. Edu OS converts that relationship into the intelligence layer the institution needs to run itself.",
+    "cta": {
+      "label": "Learn About MindFleet Academy",
+      "href": "https://academy.quintt.co.in"
+    }
+  },
+  "cta_band": {
+    "title": "Your institution is already generating the data. It is not being read.",
+    "subtitle": "Request early access to Edu OS and see what MindFleet can surface from your institutional data in the first 30 days.",
+    "actions": [
+      {
+        "label": "Request Early Access",
+        "href": "/contact?type=product&vertical=edu-os",
+        "variant": "primary"
+      },
+      {
+        "label": "Calculate ROI",
+        "href": "/mindfleet/roi-economics",
+        "variant": "secondary"
+      }
+    ]
+  }
+}
