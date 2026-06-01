@@ -3,16 +3,17 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: locked
-version: v1.1
-canon_version: v1.1
-last_updated: 2026-05-27
+version: v1.2
+canon_version: v1.2
+last_updated: 2026-06-01
 supersedes:
   - "[[Vault-Master-Architecture-v1.0-superseded-2026-05-27]]"
+  - "[[Vault-Master-Architecture-v1.1-superseded-2026-06-01]]"
 owner: Founder (Anand Ganesan) + Director — Education & People (Sharmila)
 priority: P0-foundational
 classification: Internal — Authoritative
 tags: [vault, architecture, canon, system, infrastructure, obsidian, git, foundational, mindfleet, locked]
-vault_path: Quintuple-KB/00_Vault-System/Vault-Master-Architecture-v1.1.md
+vault_path: Quintuple-KB/00_Vault-System/Vault-Master-Architecture-v1.2.md
 related:
   - "[[Canonical-Facts]]"
   - "[[AG-Persona-Prompt-v2]]"
@@ -852,6 +853,7 @@ persona_routing:                         # Which persona pods consume this doc
   - masterpod
   - chropod
   - cfopod
+agent_scope: [tutor | internal-exclude]   # Tutor RAG corpus gate; absent ⇒ internal-exclude (fail-safe). Enum owned here; enforcement: CAS §9 RF-004 + AI-ML-Infra §3.4.
 authors:                                 # Multi-author documents
   - [Person 1]
   - [Person 2]
@@ -898,7 +900,7 @@ Without frontmatter, the vault is just a pile of markdown files. With it, the va
 
 ### 8.6 Controlled-vocabulary governance
 
-`status` and `type` are closed controlled vocabularies owned by this document. Authors select from the enum; authors do not coin new values. A genuinely new document class or lifecycle state requires a VMA amendment (recorded as a dated ADR) that adds the value with a one-line definition. Inventing a value out-of-band is the drift mechanism this rule exists to close. See `[[Vault-Architecture-ADR-v1.0]]`.
+`status`, `type`, and `agent_scope` are closed controlled vocabularies owned by this document. Authors select from the enum; authors do not coin new values. A genuinely new document class or lifecycle state requires a VMA amendment (recorded as a dated ADR) that adds the value with a one-line definition. Inventing a value out-of-band is the drift mechanism this rule exists to close. See `[[Vault-Architecture-ADR-v1.0]]`.
 
 ---
 
@@ -1604,7 +1606,7 @@ tags: [role-charter, individual, mano, l3, builder, ctopod, closed-ip]
 
 ### 18.1 Current version
 
-**Quintuple Vault Master Architecture v1.0** — LOCKED — May 20, 2026.
+Authoritative version, status, and lock date are declared in the YAML frontmatter (`version:`, `status:`, `last_updated:`) and Appendix A (Changelog). Prose hardcoding of version numbers in this section is prohibited — it creates drift each time the document is amended. Consult frontmatter as the single version source of truth.
 
 ### 18.2 Amendment triggers
 
@@ -1647,6 +1649,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2** | **2026-06-01** | §8.2: added `agent_scope` optional field, closed enum `tutor | internal-exclude`. Semantics: `tutor` = included in Academy Tutor RAG index at index-build time; `internal-exclude` = physically excluded at index-build (not query-time); absent = `internal-exclude` (fail-safe default). §8.6: `agent_scope` added to controlled-vocabulary list. Ownership layering: VMA owns the value enum; CAS §9 RF-004 + AI-ML-Infra §3.4 own pipeline enforcement. §18.1: de-hardcoded version reference (drift fix). Authority: Founder (Anand Ganesan) — SOLO-APPROVED; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred to role formalisation). Closes GAP-02 (Step-3.0 recon). | Founder (Anand Ganesan) |
 | **v1.1** | **2026-05-27** | Per [[Vault-Architecture-ADR-v1.0]]: status enum → 5 states + mutability modifier; type enum → curated controlled vocabulary; controlled-vocabulary governance rule (§8.6); two-corpus rule (§8.4); retrieval tiers (§12.4); Vertical × Function → Persona model (Principle 7). v1.0 superseded to archive. | Founder (Anand Ganesan) |
 | **v1.0** | **2026-05-20** | **Initial canonical version. Establishes top-level folder hierarchy (11 folders, numerically prefixed), folder-by-folder specifications, file naming conventions (kebab-case, version-suffixed), YAML frontmatter standard (mandatory + optional fields), cross-link discipline (wikilinks, MoCs), Git workflow (private repo, conventional commits, feature branches for blueprint authoring), plugin baseline (Obsidian Git, Dataview, Templater, Excalidraw, Tag Wrangler, Smart Connections), persona-to-vault routing topology for all 13 personas, IP classification three-tier (Open/Hybrid/Closed) with role-based access matrix, five-phase migration plan from current scattered state (skeleton creation → canonical migration → Academy migration → Notion migration → scattered documents migration), vault hygiene rituals (daily/weekly/monthly/quarterly/annual), document authoring sequence post-Vault-Master (Strategy → Research → Engineering → Finance → Sales/GTM → Operations → Legal → CX), and four worked examples covering POSH Policy placement, Founder decision logging, researchpod briefing routing, and individual Role Charter access control. Designed as the structural parent of every subsequent document in the Quintuple-KB.** | Founder (Anand Ganesan) + Director — Education & People (Sharmila) — co-authored with the AI architecture function (Claude) operating as the cognitive layer of Quintuple's vault design |
 
