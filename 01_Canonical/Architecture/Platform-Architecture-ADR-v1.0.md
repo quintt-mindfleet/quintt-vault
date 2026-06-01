@@ -23,7 +23,7 @@ related:
   - "[[LCM-Architecture]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Autonomous-Enterprise]]"
   - "[[I-equals-MC2]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -59,7 +59,7 @@ tags: [adr, platform-architecture, shared-core, 8-layer, vertical-configuration,
 
 Ratified by Founder without structural edits after Stage D Corrective rescope (sub-ADR commissioning deferred to Phase 6 per locked Phase-5/6 discipline). This ADR is the canonical reference for every platform-level architectural decision at Quintuple Technology Private Limited and is the gate document for Phase 6 build-enablement work (per [[Engineering-and-Technology-Blueprint-v1.0]] §5.2 — Build-to-Blueprint discipline).
 
-Content is now frozen per [[Vault-Master-Architecture-v1.1]] §8.1. Amendments require a patch-bump or version increment per §7 and a CHANGELOG entry per [[Cowork-Operating-Protocol-v1.0]] A10.
+Content is now frozen per [[Vault-Master-Architecture-v1.2]] §8.1. Amendments require a patch-bump or version increment per §7 and a CHANGELOG entry per [[Cowork-Operating-Protocol-v1.0]] A10.
 
 ---
 
@@ -201,9 +201,9 @@ This ADR (Platform-Architecture-ADR-v1.0) is canonical. All sub-ADRs in §4 are 
 | Function-level ADRs | Function owner (L2 architect) **authors**; Founder **approves** for cross-cutting impact, otherwise locks per function blueprint's amendment authority. |
 | Implementation choices within an ADR's scope | No ADR required (per §4.1 exclusions). |
 
-**4.4 — Format and naming.** Every platform ADR follows the structure of this document: Status, Context, Decisions, (Sub-ADRs if umbrella), Alternatives Considered, Consequences, Version Control & Amendment Protocol, Changelog. Filenames follow [[Vault-Master-Architecture-v1.1]] §7 conventions. Frontmatter follows §8.1.
+**4.4 — Format and naming.** Every platform ADR follows the structure of this document: Status, Context, Decisions, (Sub-ADRs if umbrella), Alternatives Considered, Consequences, Version Control & Amendment Protocol, Changelog. Filenames follow [[Vault-Master-Architecture-v1.2]] §7 conventions. Frontmatter follows §8.1.
 
-**4.5 — How an ADR is amended.** Per [[Vault-Master-Architecture-v1.1]] §8.1, ADRs are `locked` (frozen content); any change is a patch-bump (v1.0 → v1.0.1) or a minor/major version increment per §7.2 of this ADR. Amendments require a CHANGELOG entry and a git commit per [[Cowork-Operating-Protocol-v1.0]] A1 + A10.
+**4.5 — How an ADR is amended.** Per [[Vault-Master-Architecture-v1.2]] §8.1, ADRs are `locked` (frozen content); any change is a patch-bump (v1.0 → v1.0.1) or a minor/major version increment per §7.2 of this ADR. Amendments require a CHANGELOG entry and a git commit per [[Cowork-Operating-Protocol-v1.0]] A1 + A10.
 
 ### 3.5 Decision 5 — Sub-ADR governance mechanism
 
@@ -356,7 +356,7 @@ To prevent scope ambiguity later:
 | **Major (v2.0+)** | Decision 1, 2, or 3 amended substantively. Decision 4 (ADR discipline) restructured. New umbrella scope (e.g., absorbing or restructuring a sub-ADR's scope). |
 | **Foundational (v3.0+)** | Platform architecture model fundamentally restructured (e.g., replacing the 8-Layer-Architecture with a different canonical model). Rare. Triggers cascade amendment of every sub-ADR. |
 
-Per [[Vault-Master-Architecture-v1.1]] §8.1, this ADR is `locked` (status). Any content change is a version increment with CHANGELOG entry.
+Per [[Vault-Master-Architecture-v1.2]] §8.1, this ADR is `locked` (status). Any content change is a version increment with CHANGELOG entry.
 
 ---
 

@@ -17,7 +17,7 @@ parent_document:
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
   - "[[researchpod-Scope-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[I-equals-MC2]]"
   - "[[Domain-Intelligence-Council-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/02_Research-and-Intelligence/Standing-Index-Registry-v1.0.md
@@ -62,7 +62,7 @@ All indexes live under `06_Research/<domain-folder>/` per Blueprint Appendix B. 
 ## §3 — THE COMMON STANDING-INDEX SCHEMA
 Every Standing Index inherits the structure below. The schema is not optional house style — it is the precondition for the eight indexes to function as one coherent, queryable, fine-tunable corpus rather than eight divergent documents. An index that does not follow this schema is returned for alignment.
 ### 3.1 Index Frontmatter
-Every Standing Index carries standard [[Vault-Master-Architecture-v1.1]] §8 frontmatter, plus these index-specific fields:
+Every Standing Index carries standard [[Vault-Master-Architecture-v1.2]] §8 frontmatter, plus these index-specific fields:
 ```yaml
 type: standing-index
 domain: [1-7]
@@ -130,7 +130,7 @@ On authoring, the index moves `status: draft → active`, `maintenance_status: a
 ### 5.3 Cadence-Raising
 When an index enters active consumption (e.g., an active sales motion), its cadence rises from floor to active rate. The change is logged in the index's §B Change Log and reflected in the Registry's Cadence column with the active rate noted. It reverts to floor when the active motion ends.
 ### 5.4 Retirement / Dormancy
-When a domain or vertical de-activates, its index moves to ⚪ Dormant — **not deleted.** It is preserved (and, if superseded, archived per [[Vault-Master-Architecture-v1.1]] supersession rules), because the accumulated intelligence retains value and the vertical may reactivate. A dormant index carries no live cadence and triggers no escalation.
+When a domain or vertical de-activates, its index moves to ⚪ Dormant — **not deleted.** It is preserved (and, if superseded, archived per [[Vault-Master-Architecture-v1.2]] supersession rules), because the accumulated intelligence retains value and the vertical may reactivate. A dormant index carries no live cadence and triggers no escalation.
 ---
 ## §6 — DOMAIN 6 EXCLUSION
 Domain 6 (Academic & Technical Research) has **no Standing Index by design.** It produces flag-level handoffs — Awareness / Assess / Act — to [[ctopod]] per Blueprint §5.6. The canonical store of technical-adoption decisions sits in `02_Functions/03_Engineering-and-Technology/`, not in a research index.

@@ -22,7 +22,7 @@ related:
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[LCM-Architecture]]"
   - "[[8-Layer-Architecture]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/03_ctopod/ctopod-Scope-v1.0.md
 tags: [persona-charter, ctopod, engineering, model-orchestration, fine-tune-corpus, kb-routing, hitl, dpdpa, v1.0]
 ---
@@ -227,7 +227,7 @@ Appendix-B pod-builder role as a named mode and is surfaced for Founder ratifica
 
 ## §6 — KB ROUTING SPECIFICATION
 
-Implements [[Vault-Master-Architecture-v1.1]] §12 for ctopod. The companion `ctopod-KB-Routing.md` translates
+Implements [[Vault-Master-Architecture-v1.2]] §12 for ctopod. The companion `ctopod-KB-Routing.md` translates
 this into the technical retrieval specification; this section is the authoritative routing definition.
 
 ### 6.1 Primary Folders (Standing Read Access — Default Context)

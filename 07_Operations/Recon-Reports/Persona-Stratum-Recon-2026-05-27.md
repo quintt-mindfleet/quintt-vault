@@ -92,7 +92,7 @@ HEAD: e4d3e34
 | `classification:` | Hybrid IP |
 | `access:` | full-read-all-team |
 | `persona_routing:` | masterpod, ethicspod |
-| `related:` | [[Vault-Master-Architecture-v1.1]], [[Quintuple-HR-Foundation-Blueprint-v1.2]], [[MindFleet-Architecture-Rules-v1.0]], [[AI-Governance-Framework-v1.0]], [[LCM-Architecture]] |
+| `related:` | [[Vault-Master-Architecture-v1.2]], [[Quintuple-HR-Foundation-Blueprint-v1.2]], [[MindFleet-Architecture-Rules-v1.0]], [[AI-Governance-Framework-v1.0]], [[LCM-Architecture]] |
 | `vault_path:` | Quintuple-KB/08_Templates/Persona-Charter-Template-v1.0.md |
 | `tags:` | [template, persona-charter, persona, mindfleet-for-quintuple, structural-standard] |
 
@@ -172,7 +172,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Strategy-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[AG-Persona-Prompt-v2]]"
@@ -226,7 +226,7 @@ access: full-read-all-team
 related:
   - "[[masterpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/01_masterpod/masterpod-KB-Routing.md
 tags: [persona-kb-routing, masterpod, qdrant, vector-memory, orchestrator]
 ```
@@ -308,7 +308,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
@@ -354,7 +354,7 @@ access: full-read-all-team
 related:
   - "[[researchpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/02_researchpod/researchpod-KB-Routing.md
 tags: [persona-kb-routing, researchpod, qdrant, vector-memory]
 ```
@@ -435,7 +435,7 @@ related:
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[LCM-Architecture]]"
   - "[[8-Layer-Architecture]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/03_ctopod/ctopod-Scope-v1.0.md
 tags: [persona-charter, ctopod, engineering, model-orchestration, fine-tune-corpus, kb-routing, hitl, dpdpa, v1.0]
 ```
@@ -478,7 +478,7 @@ access: full-read-all-team
 related:
   - "[[ctopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/03_ctopod/ctopod-KB-Routing.md
 tags: [persona-kb-routing, ctopod, qdrant, vector-memory]
 ```
@@ -551,7 +551,7 @@ persona_routing:
   - legalpod
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
@@ -597,7 +597,7 @@ access: full-read-all-team
 related:
   - "[[chropod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/04_chropod/chropod-KB-Routing.md
 tags: [persona-kb-routing, chropod, qdrant, vector-memory]
 ```
@@ -670,7 +670,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Finance-and-Capital-Operations-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
@@ -718,7 +718,7 @@ access: full-read-all-team
 related:
   - "[[cfopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/05_cfopod/cfopod-KB-Routing.md
 tags: [persona-kb-routing, cfopod, qdrant, vector-memory]
 ```
@@ -791,7 +791,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/06_salespod/salespod-Scope-v1.0.md
@@ -835,7 +835,7 @@ access: full-read-all-team
 related:
   - "[[salespod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/06_salespod/salespod-KB-Routing.md
 tags: [persona-kb-routing, salespod, qdrant, vector-memory]
 ```
@@ -910,7 +910,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[salespod-Scope-v1.0]]"
@@ -955,7 +955,7 @@ access: full-read-all-team
 related:
   - "[[cmopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/07_cmopod/cmopod-KB-Routing.md
 tags: [persona-kb-routing, cmopod, qdrant, vector-memory]
 ```
@@ -1030,7 +1030,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/08_pmopod/pmopod-Scope-v1.0.md
@@ -1074,7 +1074,7 @@ access: full-read-all-team
 related:
   - "[[pmopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/08_pmopod/pmopod-KB-Routing.md
 tags: [persona-kb-routing, pmopod, qdrant, vector-memory]
 ```
@@ -1148,7 +1148,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
@@ -1193,7 +1193,7 @@ access: full-read-all-team
 related:
   - "[[legalpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/09_legalpod/legalpod-KB-Routing.md
 tags: [persona-kb-routing, legalpod, qdrant, vector-memory]
 ```
@@ -1266,7 +1266,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Customer-and-Product-Experience-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/10_supportpod/supportpod-Scope-v1.0.md
@@ -1310,7 +1310,7 @@ access: full-read-all-team
 related:
   - "[[supportpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/10_supportpod/supportpod-KB-Routing.md
 tags: [persona-kb-routing, supportpod, qdrant, vector-memory]
 ```
@@ -1387,7 +1387,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Customer-and-Product-Experience-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[supportpod-Scope-v1.0]]"
@@ -1432,7 +1432,7 @@ access: full-read-all-team
 related:
   - "[[designpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/11_designpod/designpod-KB-Routing.md
 tags: [persona-kb-routing, designpod, qdrant, vector-memory]
 ```
@@ -1510,7 +1510,7 @@ related:
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[legalpod-Scope-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/12_ethicspod/ethicspod-Scope-v1.0.md
@@ -1554,7 +1554,7 @@ access: full-read-all-team
 related:
   - "[[ethicspod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/12_ethicspod/ethicspod-KB-Routing.md
 tags: [persona-kb-routing, ethicspod, qdrant, vector-memory, audit-log]
 ```
@@ -1676,7 +1676,7 @@ access: full-read-all-team
 related:
   - "[[coopod-Thaarai-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/13_coopod-Thaarai/coopod-KB-Routing.md
 tags: [persona-kb-routing, coopod, thaarai, qdrant, vector-memory, layer-a]
 ```

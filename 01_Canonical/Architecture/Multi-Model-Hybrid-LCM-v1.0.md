@@ -20,7 +20,7 @@ related:
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[8-Layer-Architecture]]"
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[I-equals-MC2]]"
   - "[[Autonomous-Enterprise]]"
   - "[[Canonical-Facts-v2026-05]]"
@@ -76,7 +76,7 @@ Four non-negotiable reasons for open-source-only at MFQ v1.0:
 | # | Reason | Implication |
 |---|---|---|
 | 1 | **Audit trail integrity** | [[MindFleet-Architecture-Rules-v1.0]] Rule 1 requires immutable audit logs. A closed model whose reasoning cannot be inspected at the weights level breaks audit continuity at the deepest layer. |
-| 2 | **Fine-tuning sovereignty** | Per [[Vault-Master-Architecture-v1.1]] §8.4, the vault produces a fine-tuning corpus. Closed models prohibit or restrict fine-tuning on commercial weights. The corpus is meaningless without the right to fine-tune. |
+| 2 | **Fine-tuning sovereignty** | Per [[Vault-Master-Architecture-v1.2]] §8.4, the vault produces a fine-tuning corpus. Closed models prohibit or restrict fine-tuning on commercial weights. The corpus is meaningless without the right to fine-tune. |
 | 3 | **Data sovereignty** | MFQ is Quintuple's internal deployment only. Closed-API models egress reasoning context to vendor infrastructure. This is a Closed-IP violation by definition. |
 | 4 | **Cost compounding inversion** | Closed-model API costs compound with usage; open-model inference costs compound with hardware utilisation, which is capital-asset depreciation. The economics invert: open-source becomes cheaper as MFQ scales. |
 
@@ -96,7 +96,7 @@ The single-model architecture — one open-source LLM that serves all thirteen p
 
 Per [[I-equals-MC2]], Intelligence = Models × Context². The multi-model hybrid is the **M layer's** architectural commitment. Per the locked principle in [[Platform-Architecture-ADR-v1.0]] §4.2, the C layer (vault) is upstream of all data infrastructure. The M layer (models) is downstream of vault completion but upstream of persona pod construction.
 
-The compounding mechanism: each persona's model is fine-tuned on the vault subset its persona consumes (per [[Vault-Master-Architecture-v1.1]] §12.3 routing). As the vault grows, each persona's fine-tuning corpus grows, each persona's model improves on its specific cognitive scope, and the C² term compounds **per-persona**, not in aggregate.
+The compounding mechanism: each persona's model is fine-tuned on the vault subset its persona consumes (per [[Vault-Master-Architecture-v1.2]] §12.3 routing). As the vault grows, each persona's fine-tuning corpus grows, each persona's model improves on its specific cognitive scope, and the C² term compounds **per-persona**, not in aggregate.
 
 A single-model architecture forfeits this compounding. It compounds once, globally. Multi-model compounds thirteen times, locally — and the union of thirteen specialised compounders dominates a single generalist compounder. This is the diversification mechanism that makes Quintuple's intelligence defensible.
 
@@ -122,7 +122,7 @@ The cognitive task profile per persona. Quintuple uses a three-tier classificati
 
 ### 2.3 Context Window Requirements
 
-Per [[Vault-Master-Architecture-v1.1]] §12.3 persona-to-vault routing, each persona has a defined vault footprint. The retrieval-augmented context must fit within the model's context window. Minimum: 32K tokens. Preferred for Tier 1 personas: 128K tokens.
+Per [[Vault-Master-Architecture-v1.2]] §12.3 persona-to-vault routing, each persona has a defined vault footprint. The retrieval-augmented context must fit within the model's context window. Minimum: 32K tokens. Preferred for Tier 1 personas: 128K tokens.
 
 ### 2.4 Fine-Tuning Feasibility
 
@@ -185,7 +185,7 @@ The thirteen personas are assigned to one of three tiers per §2.1 reasoning loa
 
 **Default model class:** 7B–8B instruction-tuned, 32K context.
 
-**Operative pattern:** base model + heavy RAG against vault routing (supportpod, designpod) or customer tenant context (coopod-Thaarai per [[Vault-Master-Architecture-v1.1]] §12.3).
+**Operative pattern:** base model + heavy RAG against vault routing (supportpod, designpod) or customer tenant context (coopod-Thaarai per [[Vault-Master-Architecture-v1.2]] §12.3).
 
 **Fine-tune at v1.0:** NO. Corpus density insufficient at v1.0; base + RAG is the operational mode. Fine-tune scheduled per persona at v1.1+ as corpus matures.
 
@@ -264,7 +264,7 @@ The full thirteen-persona assignment at v1.0. Each row awaits Founder lock ratif
 | 10 | **legalpod** | Qwen 2.5 14B Instruct | Llama 3.1 13B | 14B | 2 | PARTIAL — scheduled v1.1 after Legal Blueprint locks | Mac Mini Pro |
 | 11 | **supportpod** | Llama 3.1 8B Instruct | Mistral 7B v0.3 | 8B | 3 | NO — base + heavy RAG; fine-tune scheduled v1.1+ | M4 MBP or M5 MBP |
 | 12 | **designpod** | Llama 3.1 8B Instruct + Qwen 2.5 VL 7B (vision) | Qwen 2.5 7B | 8B + 7B (VL) | 3 | NO — base + RAG | M4 MBP or M5 MBP |
-| 13 | **coopod-Thaarai** | Qwen 2.5 7B Instruct (multilingual: Tamil, Hindi, English) | Llama 3.1 8B | 7B | 3 | NO at v1.0 — base + heavy RAG against customer tenant context, NOT vault corpus, per [[Vault-Master-Architecture-v1.1]] §12.3 | Customer-tenant deployment (external; not internal hardware) |
+| 13 | **coopod-Thaarai** | Qwen 2.5 7B Instruct (multilingual: Tamil, Hindi, English) | Llama 3.1 8B | 7B | 3 | NO at v1.0 — base + heavy RAG against customer tenant context, NOT vault corpus, per [[Vault-Master-Architecture-v1.2]] §12.3 | Customer-tenant deployment (external; not internal hardware) |
 
 **Cross-cutting:** All thirteen personas use **nomic-embed-text v1.5** for embeddings (vault retrieval via Qdrant per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6). No persona substitutes a different embedding model at v1.0 — schema consistency in Qdrant requires embedding consistency.
 
@@ -325,11 +325,11 @@ Per §5, these operate on base model + heavy RAG at v1.0:
 - salespod, cmopod, legalpod (Tier 2; function blueprints pending)
 - ethicspod (Tier 1; corpus density evaluated case-by-case at fine-tune packet)
 
-These personas are operational at v1.0; they are not less capable — they are differently architected. Base + RAG against the vault subset their persona routing specifies (per [[Vault-Master-Architecture-v1.1]] §12.3) produces reliable v1.0 quality. Fine-tuning is scheduled per persona as the corpus matures.
+These personas are operational at v1.0; they are not less capable — they are differently architected. Base + RAG against the vault subset their persona routing specifies (per [[Vault-Master-Architecture-v1.2]] §12.3) produces reliable v1.0 quality. Fine-tuning is scheduled per persona as the corpus matures.
 
 ### 7.3 Fine-Tuning Corpus Boundaries
 
-Per [[Vault-Master-Architecture-v1.1]] §8.4:
+Per [[Vault-Master-Architecture-v1.2]] §8.4:
 
 > Fine-tuning corpus (model weights): `status ∈ {locked, living}` AND `type ∈ doctrine classes` (canonical/architecture, function & persona doctrine, operational doctrine, standing research) AND `classification ≠ Closed IP`; excludes operational/system types and transients.
 
@@ -389,7 +389,7 @@ Per [[Platform-Architecture-ADR-v1.0]] §4.2, infrastructure decisions are vault
 
 ### 9.2 Locked-vs-Living Disposition
 
-This document is **locked** at v1.0. Per-persona model assignments (§5) and the open-source model roster (§4) are versioned per [[Vault-Master-Architecture-v1.1]] §8.6 controlled-vocabulary governance — v1.x patches allowed via Founder-authorised amendment.
+This document is **locked** at v1.0. Per-persona model assignments (§5) and the open-source model roster (§4) are versioned per [[Vault-Master-Architecture-v1.2]] §8.6 controlled-vocabulary governance — v1.x patches allowed via Founder-authorised amendment.
 
 Principles (§1.2, §1.3, §1.4) are locked at v1.0 and require v2.0 supersession to amend.
 
@@ -404,4 +404,4 @@ Quarterly review of §4 roster and §5 assignments by ctopod + Founder. Out-of-c
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0.1 | 2026-05-28 | Cross-cutting embedding corrected BGE-M3 → nomic-embed-text v1.5 (768-dim, Cosine, 8192 ctx) per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6. Original BGE-M3 assertion was unreasoned authoring artefact superseded by VMA §5.6 binding. Three occurrences corrected (§4 roster table, §5 cross-cutting note, §5 Eyes paragraph). Founder-authorised Stage I 2026-05-28. | Anand Ganesan (Founder & MD) |
-| v1.0 | 2026-05-28 | Initial Multi-Model-Hybrid-LCM authored as canonical Architecture document, P0 peer of [[MindFleet-Architecture-Rules-v1.0]] and [[Vector-Memory-Architecture-ADR-v1.0]]. Locks: open-source-only principle (§1.2); multi-model hybrid principle (§1.3); three-tier reasoning load classification (§2.1 / §3); per-persona model assignment for the 13 personas at v1.0 (§5); fine-tuning strategy with 6 personas fine-tuned at v1.0 and 7 on base + RAG (§7); failure modes the architecture defends against (§8); amendment protocol (§9). Per-persona assignment rationale draws from [[LCM-Architecture]] Brain/Eyes/Hands model, [[Engineering-and-Technology-Blueprint-v1.0]] §3A.3, [[Vault-Master-Architecture-v1.1]] §8.4 fine-tuning corpus rules, and target hardware spec per [[Engineering-and-Technology-Blueprint-v1.0]] §2.3. **LOCKED by Founder ratification at Stage F+1 (2026-05-28); commit chain extends e95b35c. No content changes from draft.** | Anand Ganesan (Founder & MD) — co-authored with Chief Architect |
+| v1.0 | 2026-05-28 | Initial Multi-Model-Hybrid-LCM authored as canonical Architecture document, P0 peer of [[MindFleet-Architecture-Rules-v1.0]] and [[Vector-Memory-Architecture-ADR-v1.0]]. Locks: open-source-only principle (§1.2); multi-model hybrid principle (§1.3); three-tier reasoning load classification (§2.1 / §3); per-persona model assignment for the 13 personas at v1.0 (§5); fine-tuning strategy with 6 personas fine-tuned at v1.0 and 7 on base + RAG (§7); failure modes the architecture defends against (§8); amendment protocol (§9). Per-persona assignment rationale draws from [[LCM-Architecture]] Brain/Eyes/Hands model, [[Engineering-and-Technology-Blueprint-v1.0]] §3A.3, [[Vault-Master-Architecture-v1.2]] §8.4 fine-tuning corpus rules, and target hardware spec per [[Engineering-and-Technology-Blueprint-v1.0]] §2.3. **LOCKED by Founder ratification at Stage F+1 (2026-05-28); commit chain extends e95b35c. No content changes from draft.** | Anand Ganesan (Founder & MD) — co-authored with Chief Architect |

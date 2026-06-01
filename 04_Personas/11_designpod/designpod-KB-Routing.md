@@ -12,7 +12,7 @@ access: full-read-all-team
 related:
   - "[[designpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/11_designpod/designpod-KB-Routing.md
 tags: [persona-kb-routing, designpod, qdrant, vector-memory]
 ---

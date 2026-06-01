@@ -16,7 +16,7 @@ related:
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[legalpod-Scope-v1.0]]"
 vault_path: Quintuple-KB/04_Personas/12_ethicspod/ethicspod-Scope-v1.0.md

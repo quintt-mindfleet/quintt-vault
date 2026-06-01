@@ -13,7 +13,7 @@ persona_routing:
   - cmopod
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -856,7 +856,7 @@ The Blueprint is **NOT amended** by: individual deal outcomes, weekly pipeline c
 
 ### 7.4 Archive Discipline
 
-Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.1]] §15. Commercial pricing states (current and historical) are preserved in each archived version — they constitute the commercial history of the company.
+Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.2]] §15. Commercial pricing states (current and historical) are preserved in each archived version — they constitute the commercial history of the company.
 
 ---
 

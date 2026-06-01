@@ -13,7 +13,7 @@ persona_routing:
   - masterpod
   - ethicspod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -167,7 +167,7 @@ Five legal items with live deadlines or active compliance violations. These are 
 | MindFleet Academy | Programme name / trademark | 🔴 Unregistered |
 | Platform source code | Copyright (software) | 🟡 Company ownership asserted but not formally documented in IP assignment agreements |
 | Academy curriculum content | Copyright (educational content) | 🟡 Company ownership asserted but IP assignment in trainer agreements needs verification |
-| Vault (Quintuple-KB) | Trade secret + copyright | 🟡 Three-tier classification exists (per [[Vault-Master-Architecture-v1.1]] §3) but legal enforcement framework not documented |
+| Vault (Quintuple-KB) | Trade secret + copyright | 🟡 Three-tier classification exists (per [[Vault-Master-Architecture-v1.2]] §3) but legal enforcement framework not documented |
 
 ### 2.5 Compliance State
 
@@ -319,12 +319,12 @@ Under Indian Copyright Act 1957, copyright in original software and educational 
 
 **Vault IP framework enforcement:**
 
-The [[Vault-Master-Architecture-v1.1]] §3 establishes a three-tier IP classification:
+The [[Vault-Master-Architecture-v1.2]] §3 establishes a three-tier IP classification:
 - **Open IP** — publicly shareable (general frameworks, non-proprietary methodology)
 - **Hybrid IP** — internal use; cannot be shared externally without Founder approval
 - **Closed IP** — Founder-only access; the most sensitive institutional knowledge
 
-legalpod's role: the three-tier classification is not just an access control mechanism — it is the legal framework for trade secret protection. A "trade secret" under Indian law requires the owner to have taken reasonable steps to keep it confidential. The Closed IP designation, combined with vault access controls per [[Vault-Master-Architecture-v1.1]] §9 and employment agreement confidentiality clauses, constitutes those "reasonable steps." legalpod ensures the legal framework around the IP classification system is sound.
+legalpod's role: the three-tier classification is not just an access control mechanism — it is the legal framework for trade secret protection. A "trade secret" under Indian law requires the owner to have taken reasonable steps to keep it confidential. The Closed IP designation, combined with vault access controls per [[Vault-Master-Architecture-v1.2]] §9 and employment agreement confidentiality clauses, constitutes those "reasonable steps." legalpod ensures the legal framework around the IP classification system is sound.
 
 **[[IP-Portfolio-Register-v1.0]] (P2 child):** Maintains the full inventory of Quintuple's IP assets: trademarks (filed, pending, registered), software copyright registrations (voluntary but advisable for enforcement), content copyright inventory, trade secrets register (identified but not publicly disclosed).
 
@@ -798,7 +798,7 @@ When any employee or contractor produces creative work:
 | **ICC** | Internal Complaints Committee — the mandatory body under POSH Act §4 that handles workplace sexual harassment complaints. Requires an external member to be legally constituted. §3A.L5. |
 | **AI Governance Framework** | The canonical document co-authored by legalpod and Founder governing Quintuple's legal and ethical obligations in operating an AI OS. Lives in `01_Canonical/Architecture/`. §3A.L6. |
 | **Pre-Legal Emergency Track** | Five overdue or live-deadline legal items that must be initiated immediately, before the formal Legal function is operational. §2.2. |
-| **Three-tier IP classification** | Open IP / Hybrid IP / Closed IP — per [[Vault-Master-Architecture-v1.1]] §3. legalpod enforces the legal framework around this system (confidentiality + trade secret protection). §3A.L3. |
+| **Three-tier IP classification** | Open IP / Hybrid IP / Closed IP — per [[Vault-Master-Architecture-v1.2]] §3. legalpod enforces the legal framework around this system (confidentiality + trade secret protection). §3A.L3. |
 
 ---
 

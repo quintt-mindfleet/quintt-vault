@@ -10,7 +10,7 @@ related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[01_Academy-Blueprint]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/00_Recon/Vault-Recon-Summary-v1.0.md
 tags: [recon, platform-build, mindfleet-academy-platform, rag-corpus, curriculum-canon, seed-records]
 ---

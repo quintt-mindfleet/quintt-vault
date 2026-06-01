@@ -32,7 +32,7 @@ tags: [canonical, identity, map-of-content, moc, index, founder, navigation]
 
 ## THE DISSOLUTION — WHY THIS INDEX EXISTS
 
-The original AG Second Brain was a standalone monolith built before the [[Vault-Master-Architecture-v1.1|Quintuple-KB vault]] existed. Keeping it as a monolith inside the vault would have violated two principles:
+The original AG Second Brain was a standalone monolith built before the [[Vault-Master-Architecture-v1.2|Quintuple-KB vault]] existed. Keeping it as a monolith inside the vault would have violated two principles:
 
 1. **IP separation.** AG's cognitive frame (how he reasons) is institutional calibration data the persona pods need. AG's body scans and daily journals are private. These cannot share an access tier.
 2. **Single-purpose documents.** The vault standard is one document, one purpose, one canonical home. A monolith is the opposite.
@@ -119,7 +119,7 @@ Founder + chropod access only. The entry point is [[AG-Founder-Profile-Index]].
 | Original file | Disposition |
 |---|---|
 | `_system/AG-Persona-Prompt.md` (v1.0) | **Dropped** → superseded by [[AG-Persona-Prompt-v2]]. Archived to `09_Archive/Superseded-Versions/2026/`. |
-| `_system/Vault-Architecture.md` | **Dropped** → superseded by [[Vault-Master-Architecture-v1.1]]. Weekly Founder Audit template preserved inside [[Daily-Cognitive-Journal]]. Archived to `09_Archive/`. |
+| `_system/Vault-Architecture.md` | **Dropped** → superseded by [[Vault-Master-Architecture-v1.2]]. Weekly Founder Audit template preserved inside [[Daily-Cognitive-Journal]]. Archived to `09_Archive/`. |
 | `_system/ChatGPT-Memory-Extraction.md` | **Archived** → `09_Archive/Historical-Conversations/`. Method is historical; the principle is captured in [[The-Founding-Moment]]. |
 | `business/*` (4 stale files) | **Not regenerated** → folded into forthcoming `Canonical-Facts` (single source of truth for company facts). Reason: no verified current data; regenerating would fabricate. |
 | `conversations/*` | **Archived** → `09_Archive/Historical-Conversations/`. |

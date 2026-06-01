@@ -15,7 +15,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[salespod-Scope-v1.0]]"

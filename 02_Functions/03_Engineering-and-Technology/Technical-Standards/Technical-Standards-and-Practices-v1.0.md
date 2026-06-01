@@ -79,7 +79,7 @@ When this document conflicts with the parent blueprint, the parent wins.
 **Code-level:** every exported function/module carries a docstring stating purpose, inputs, outputs, and side-effects. Tier-3 documentation debt per Blueprint §5.5 governs staleness.
 **Repo-level:** every repo carries a `README` (setup, run, test) and an `AGENTS.md`-equivalent build-instruction file for agent-assisted work. `[RATIFY: README + CONTRIBUTING + AGENTS.md per repo]`.
 **ADR discipline (canon):** every architectural decision is committed as an ADR — context, options considered, decision, consequences — to `01_Canonical/Architecture/` (canonical) or `02_Functions/03_Engineering-and-Technology/` (function-level), per Blueprint §5.1 step 5. An undocumented architectural decision is a defect at both producer and reviewer (Blueprint §5.5).
-**Vault linkage:** engineering documentation that constitutes doctrine is committed to the vault and carries compliant frontmatter per [[Vault-Master-Architecture-v1.1]] §8 — it is not left in code comments alone.
+**Vault linkage:** engineering documentation that constitutes doctrine is committed to the vault and carries compliant frontmatter per [[Vault-Master-Architecture-v1.2]] §8 — it is not left in code comments alone.
 
 ### 3.3 Security Practices (code layer)
 
@@ -146,7 +146,7 @@ operating sequence for *applying* the standards is:
 | **Minor (v1.x)** | A standard added/refined; a `[RATIFY]` tag ratified into a fixed value; a new tool adopted within an existing domain. |
 | **Major (v2.0+)** | A standard domain added/removed; the language stack materially changed; the deterministic-core principle restructured. |
 
-**Amendment authority:** Mano co-authors §3 standard changes; Founder approves. `[RATIFY]` ratifications are minor amendments (Mano sets the value; Founder confirms). **Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.1]]; never deleted.
+**Amendment authority:** Mano co-authors §3 standard changes; Founder approves. `[RATIFY]` ratifications are minor amendments (Mano sets the value; Founder confirms). **Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.2]]; never deleted.
 
 ---
 

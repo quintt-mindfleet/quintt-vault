@@ -14,7 +14,7 @@ persona_routing:
   - ethicspod
   - pmopod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vault-Index-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
@@ -30,7 +30,7 @@ tags: [adr, vault-architecture, status-lifecycle, controlled-vocabulary, vertica
 >
 > v1.0 DRAFT · 2026-05-27
 >
-> This ADR locks three things the [[Vault-Master-Architecture-v1.1]] left under-specified and that the
+> This ADR locks three things the [[Vault-Master-Architecture-v1.2]] left under-specified and that the
 > first run of the [[Vault-Index-v1.0]] proved are now actively drifting:
 > (1) a governed **status lifecycle** that replaces the VMA's thin four-state model with a five-state
 > vocabulary plus a mutability modifier; (2) a governed **type vocabulary** that closes the gap between
@@ -74,7 +74,7 @@ This document follows the canonical ADR format established by [[Vector-Memory-Ar
 
 ### 1.1 The Problem Being Solved
 
-The [[Vault-Master-Architecture-v1.1]] (locked 2026-05-20) is the structural law of the Quintuple-KB. It
+The [[Vault-Master-Architecture-v1.2]] (locked 2026-05-20) is the structural law of the Quintuple-KB. It
 defines folders, naming, wikilinks, frontmatter, persona routing, and IP classification. It is sound on
 all of those. But two of its standards have proven, at scale, to be **too thin to govern actual practice**,
 and one structural relationship was never written down at all:
@@ -427,7 +427,7 @@ This requires **no new ranking mechanism** — `living` simply joins `locked` in
 
 ## §9 — VMA v1.1 AMENDMENT SPECIFICATION
 
-This ADR triggers the following edits to [[Vault-Master-Architecture-v1.1]], producing **v1.1**. VMA v1.0
+This ADR triggers the following edits to [[Vault-Master-Architecture-v1.2]], producing **v1.1**. VMA v1.0
 is superseded to `09_Archive/Superseded-Versions/2026/` per VMA §15.
 
 | VMA section | Current | Amended (v1.1) |

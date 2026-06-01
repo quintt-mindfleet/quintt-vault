@@ -88,7 +88,7 @@ Cadence Briefings are produced on a fixed calendar regardless of other demands. 
 | Monthly | Cross-domain synthesis — what changed across all seven domains; Standing Index update status; flag-level summary of Academic & Technical signals; Founder briefing |
 | Quarterly | Strategic intelligence review — trend lines, pattern shifts, domain-health assessment, capital-context intelligence for Series A |
 ### 3.3 Where Committed + Naming
-All briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.1]] naming conventions (e.g., `research-briefing-weekly-2026-06-01.md`). A briefing that is produced but not committed to the vault does not count as delivered — the vault is the record.
+All briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.2]] naming conventions (e.g., `research-briefing-weekly-2026-06-01.md`). A briefing that is produced but not committed to the vault does not count as delivered — the vault is the record.
 ### 3.4 Format
 Every briefing follows [[Research-Briefing-Template-v1.0]] (P0 child). Facts separated from hypotheses; sources cited and dated; recommendation explicit where warranted; confidence declared per §5.
 ---

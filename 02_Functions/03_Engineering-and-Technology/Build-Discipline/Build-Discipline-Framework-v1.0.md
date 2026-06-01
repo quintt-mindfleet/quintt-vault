@@ -137,7 +137,7 @@ The commit-to-production sequence:
 | **Minor (v1.x)** | A gate added/refined; a `[RATIFY]` tag ratified; a new CI tool adopted; coverage threshold adjusted. |
 | **Major (v2.0+)** | The HITL human-approval gate relaxed (Option-A → Option-B activation — Major, Founder-only); a release-environment model change; debt-tier model restructured. |
 
-**Amendment authority:** Mano co-authors gate changes; Founder approves. Relaxing the human-approval gate is a **Major, Founder-only** amendment (it is the Rule 2 boundary). **Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.1]].
+**Amendment authority:** Mano co-authors gate changes; Founder approves. Relaxing the human-approval gate is a **Major, Founder-only** amendment (it is the Rule 2 boundary). **Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.2]].
 
 ---
 

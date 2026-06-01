@@ -126,7 +126,7 @@ Implements the [[Multi-Model-Hybrid-LCM-v1.0]] §5 thirteen-persona roster onto 
 
 - **Tier 1 (70B+, strategic):** masterpod, researchpod, cfopod, ethicspod, ctopod — enterprise server, vLLM. ctopod additionally hosts Qwen 2.5 Coder 32B on Mac Mini Pro for code-specific tasks.
 - **Tier 2 (13–32B, operational):** chropod, salespod, cmopod, pmopod, legalpod — Mac Mini Pro, MLX.
-- **Tier 3 (7–8B, interactive):** supportpod, designpod — M4/M5 MBP, MLX/Ollama. coopod-Thaarai deploys to customer-tenant context (external), not internal hardware, per [[Vault-Master-Architecture-v1.1]] §12.3.
+- **Tier 3 (7–8B, interactive):** supportpod, designpod — M4/M5 MBP, MLX/Ollama. coopod-Thaarai deploys to customer-tenant context (external), not internal hardware, per [[Vault-Master-Architecture-v1.2]] §12.3.
 
 Fallback models and the full allocation matrix: Appendix A (Part 2).
 

@@ -12,7 +12,7 @@ persona_routing:
   - masterpod
   - ethicspod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"

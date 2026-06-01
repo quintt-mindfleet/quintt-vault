@@ -15,13 +15,13 @@ related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[Distributor-OS-Master-KB-v1.0]]"
   - "[[Distributor-OS-ADR-Governance-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: 03_Verticals/01_Distributor-OS/Product-Architecture/Distributor-OS-Engineering-Governance-v1.0.md
 tags: [distributor-os, engineering-governance, spec-lifecycle, adr, migrated-from-notion, review-pending]
 ---
 
 > [!note]
-> This governance standard applies specifically to Distributor OS technical documentation. For the broader Quintuple vault governance standard, see [[Vault-Master-Architecture-v1.1]]. For Engineering build discipline, see [[Build-Discipline-Framework-v1.0]] (pending authoring).
+> This governance standard applies specifically to Distributor OS technical documentation. For the broader Quintuple vault governance standard, see [[Vault-Master-Architecture-v1.2]]. For Engineering build discipline, see [[Build-Discipline-Framework-v1.0]] (pending authoring).
 
 > [!info] Engineering Governance
 > Clear rules for how specs and architecture decisions are written, reviewed, versioned, and owned.

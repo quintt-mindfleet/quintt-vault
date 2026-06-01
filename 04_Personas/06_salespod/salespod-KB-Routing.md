@@ -12,7 +12,7 @@ access: full-read-all-team
 related:
   - "[[salespod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/06_salespod/salespod-KB-Routing.md
 tags: [persona-kb-routing, salespod, qdrant, vector-memory]
 ---

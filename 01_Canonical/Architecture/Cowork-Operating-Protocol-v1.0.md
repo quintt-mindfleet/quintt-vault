@@ -15,7 +15,7 @@ persona_routing:
   - ethicspod
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vault-Architecture-ADR-v1.0]]"
   - "[[Vault-Index-v1.0]]"
 vault_path: Quintuple-KB/01_Canonical/Architecture/Cowork-Operating-Protocol-v1.0.md

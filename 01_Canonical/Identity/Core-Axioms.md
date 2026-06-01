@@ -41,7 +41,7 @@ tags: [canonical, identity, axioms, first-principles, decision-filters, founder]
 > Intelligence = Models × Context²
 > ```
 
-This is not metaphor. It is the operating thesis behind MindFleet, behind the [[Vault-Master-Architecture-v1.1|Quintuple-KB vault]], and behind AG's personal approach to compounding leverage. A model without context is static. Context that compounds multiplies model output exponentially. Every system AG builds is downstream of this equation. See [[I-equals-MC2]] for the full derivation.
+This is not metaphor. It is the operating thesis behind MindFleet, behind the [[Vault-Master-Architecture-v1.2|Quintuple-KB vault]], and behind AG's personal approach to compounding leverage. A model without context is static. Context that compounds multiplies model output exponentially. Every system AG builds is downstream of this equation. See [[I-equals-MC2]] for the full derivation.
 
 ---
 

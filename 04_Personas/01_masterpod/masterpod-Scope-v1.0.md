@@ -14,7 +14,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Strategy-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[AG-Persona-Prompt-v2]]"
@@ -330,7 +330,7 @@ ESCALATIONS: [any 🔴 RED items from any persona]
 
 ### 6.1 Primary Folders
 
-masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.1]] §12.3:
+masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.2]] §12.3:
 
 - `01_Canonical/` — universal context; masterpod loads in full
 - `01_Canonical/Architecture/` — [[MindFleet-Architecture-Rules-v1.0]], [[AI-Governance-Framework-v1.0]], all ADRs

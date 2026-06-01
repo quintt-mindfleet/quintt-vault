@@ -15,7 +15,7 @@ tags:
   - templates
   - internal-exclude
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[02_Hybrid-IP-Doctrine]]"
   - "[[03_Three-Layer-Canon-Composition]]"
   - "[[Canon-ID-Crosswalk-v1.0]]"

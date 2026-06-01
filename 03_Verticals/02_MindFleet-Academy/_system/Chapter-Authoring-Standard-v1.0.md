@@ -10,7 +10,7 @@ vault_path: "03_Verticals/02_MindFleet-Academy/_system/Chapter-Authoring-Standar
 superseded_by: "[[Chapter-Authoring-Standard-v1.1]]"
 tags: [system-document, authoring-standard, curriculum, frontmatter, templates, internal-exclude]
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[02_Hybrid-IP-Doctrine]]"
   - "[[03_Three-Layer-Canon-Composition]]"
   - "[[Canon-ID-Crosswalk-v1.0]]"

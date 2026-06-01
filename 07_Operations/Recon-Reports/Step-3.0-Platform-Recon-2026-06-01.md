@@ -12,7 +12,7 @@ access: full-read-all-team
 scope: Read-only reconnaissance for MindFleet Academy Platform Build Steps 3.1 and 3.2 — Platform folder current state, Distributor-OS mirror pattern, 07_Operations PMO state, PMO methodology canon, canonical architecture embodiment surface, and naming/frontmatter/agent_scope conventions.
 related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[Platform-Architecture-ADR-v1.0]]"
   - "[[AI-ML-Infrastructure-Architecture-v1.0]]"
@@ -365,7 +365,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/07_Operations/Project-Tracking/Master-P0-P1-P2-Action-Register-v1.0.md
 tags: [project-tracking, action-register, pmo, p0, p1, p2, vault-completion]
 ```

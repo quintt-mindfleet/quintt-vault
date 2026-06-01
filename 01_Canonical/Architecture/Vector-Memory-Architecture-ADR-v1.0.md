@@ -271,7 +271,7 @@ Qdrant Instance (Mac Mini Pro)
 {
   "vertical_scope": ["Distributor-OS", "MindFleet-Academy"],
   "author": "Anand Ganesan",
-  "related_docs": ["[[Vault-Master-Architecture-v1.1]]", "[[DPDPA-Compliance-Framework-v1.0]]"],
+  "related_docs": ["[[Vault-Master-Architecture-v1.2]]", "[[DPDPA-Compliance-Framework-v1.0]]"],
   "access_tier": "full-read-all-team"
 }
 ```

@@ -13,7 +13,7 @@ persona_routing:
   - designpod
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"

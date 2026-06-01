@@ -13,7 +13,7 @@ persona_routing:
   - masterpod
 related:
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/07_Operations/Project-Tracking/Master-P0-P1-P2-Action-Register-v1.0.md
 tags: [project-tracking, action-register, pmo, p0, p1, p2, vault-completion]
 ---

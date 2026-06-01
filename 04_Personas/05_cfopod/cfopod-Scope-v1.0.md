@@ -15,7 +15,7 @@ persona_routing:
   - ethicspod
 related:
   - "[[Finance-and-Capital-Operations-Blueprint-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Persona-Charter-Template-v1.0]]"

@@ -12,7 +12,7 @@ persona_routing:
   - researchpod
   - masterpod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -82,7 +82,7 @@ The compounding mechanism in [[I-equals-MC2]] applies directly: at Day 1, resear
 
 researchpod is organised domain-led, not consumer-led. Intelligence lives **once** in its domain folder under `06_Research/`. Consumers retrieve directly from the domain or receive formatted outputs (Cadence Briefings, Initiative Packages). No duplication.
 
-This is consistent with [[Vault-Master-Architecture-v1.1]] Principle 3 — *Linked, not duplicated*. The alternative considered and rejected:
+This is consistent with [[Vault-Master-Architecture-v1.2]] Principle 3 — *Linked, not duplicated*. The alternative considered and rejected:
 
 | Organisation | Pattern | Why rejected |
 |---|---|---|
@@ -499,7 +499,7 @@ The cadences above are floors. Active operational urgency raises them — for ex
 | Quarterly | End of Q2 (June 2026 — first instance), Q3, Q4, Q1 2027 |
 | Event-triggered | Ad hoc — triggers defined in Research-Cadence-and-Outputs-v1.0 |
 
-Briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.1]] naming conventions.
+Briefings are committed to `06_Research/_Briefings/` with date-stamped filenames per [[Vault-Master-Architecture-v1.2]] naming conventions.
 
 ### 5.4 Output Quality Standards
 
@@ -535,7 +535,7 @@ Protocol detailed in Academic-Technical-Research-Protocol-v1.0.md (P2 child).
 
 ### 5.7 Domain 7 Input Protocol (Organisational Learning ← [[pmopod]])
 
-pmopod commits retrospective artefacts (post-mortems, sprint retros, milestone retros) to `07_Operations/Retrospectives/` per [[Vault-Master-Architecture-v1.1]] structure.
+pmopod commits retrospective artefacts (post-mortems, sprint retros, milestone retros) to `07_Operations/Retrospectives/` per [[Vault-Master-Architecture-v1.2]] structure.
 
 researchpod reads on a monthly synthesis cycle. The Organisational Pattern Library is updated monthly (or after each major retrospective, whichever is first). Patterns with strategic implications are surfaced to masterpod in the monthly briefing per §5.5 and §3B.
 

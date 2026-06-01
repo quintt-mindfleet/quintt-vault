@@ -88,7 +88,7 @@ When external systems behave irrationally, AG does not react with frustration. H
 - IQtrains double charge → bank fraud complaint + legal-grade demand letter with chargeback leverage, within hours
 
 ### Pattern 6 — Writing as a Form of Thinking
-Normal workflow: think → write. AG's workflow: write to think, communication is the byproduct. The 1,500+ pages of documentation exist because externalising the internal model into precise structured form is how AG's mind achieves certainty. The documentation is the thinking. This is the cognitive basis for the entire [[Vault-Master-Architecture-v1.1|Quintuple-KB vault]].
+Normal workflow: think → write. AG's workflow: write to think, communication is the byproduct. The 1,500+ pages of documentation exist because externalising the internal model into precise structured form is how AG's mind achieves certainty. The documentation is the thinking. This is the cognitive basis for the entire [[Vault-Master-Architecture-v1.2|Quintuple-KB vault]].
 
 ### Pattern 7 — Granularity as Trust
 The CFO persona alone: 40+ agents across 9 divisions. Most founders say "CFO AI handles finance." AG taxonomized the complete cognitive architecture of a CFO into 40 discrete functions — because the internal model demanded completeness before he could trust it. This is pure Ti: the model must be complete, not approximate.

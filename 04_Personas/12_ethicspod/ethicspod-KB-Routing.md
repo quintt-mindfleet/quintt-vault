@@ -12,7 +12,7 @@ access: full-read-all-team
 related:
   - "[[ethicspod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/12_ethicspod/ethicspod-KB-Routing.md
 tags: [persona-kb-routing, ethicspod, qdrant, vector-memory, audit-log]
 ---

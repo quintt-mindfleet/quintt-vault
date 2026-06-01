@@ -12,7 +12,7 @@ persona_routing:
   - pmopod
   - ctopod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Persona-Charter-Template-v1.0]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 vault_path: Quintuple-KB/08_Templates/SOP-Template-v1.0.md
@@ -34,7 +34,7 @@ tags: [template, sop, framework, standard-operating-procedure, structural-standa
 1. Copy to the target folder (per the parent blueprint's §6 child-gate path), named `[doc-name]-v1.0.md`.
 2. Replace every `[PLACEHOLDER]`. Where a value is an assumed default not yet ratified by the function owner, tag it `[RATIFY: <value>]` so the assumption is visible for later one-line correction.
 3. Delete all authoring-guidance notes (lines beginning with `>`).
-4. Set `type` to the precise value (`sop` / `framework` / `playbook` / `protocol` / `handbook` / `operational-runbook`) per [[Vault-Master-Architecture-v1.1]] §8.1.
+4. Set `type` to the precise value (`sop` / `framework` / `playbook` / `protocol` / `handbook` / `operational-runbook`) per [[Vault-Master-Architecture-v1.2]] §8.1.
 5. Verify all wikilinks resolve before locking.
 6. Name the parent blueprint in §1; an SOP without a parent is an orphan and is rejected at review.
 
@@ -108,7 +108,7 @@ tags: [template, sop, framework, standard-operating-procedure, structural-standa
 | **Major (v2.0+)** | [PLACEHOLDER — structural change to the governed process] |
 
 **Amendment authority:** [PLACEHOLDER — owner per section; Founder for structural].
-**Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.1]]; never deleted.
+**Archive discipline:** superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Architecture-v1.2]]; never deleted.
 
 ---
 

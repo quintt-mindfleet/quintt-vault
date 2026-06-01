@@ -24,7 +24,7 @@ persona_routing:
   - ethicspod
   - coopod
 related:
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
   - "[[8-Layer-Architecture]]"
   - "[[LCM-Architecture]]"
   - "[[Strategy-Blueprint-v1.0]]"
@@ -416,7 +416,7 @@ The exception — a fundamental architectural flaw that prevents scaling beyond 
 
 **Rule:** No code is written for a new persona pod, feature, or integration before the build specification, prompt architecture, and execution structure are documented and Founder-reviewed.
 
-**Rationale:** Code without specification produces artifacts that are architecturally coherent to the developer and opaque to everyone else — including future versions of the developer six months later. In a vault-first architecture (per [[Vault-Master-Architecture-v1.1]]), code is downstream of doctrine. The vault document is written first; the code implements the vault document. Improvising code before the vault document creates an orphan artifact that has no canonical parent.
+**Rationale:** Code without specification produces artifacts that are architecturally coherent to the developer and opaque to everyone else — including future versions of the developer six months later. In a vault-first architecture (per [[Vault-Master-Architecture-v1.2]]), code is downstream of doctrine. The vault document is written first; the code implements the vault document. Improvising code before the vault document creates an orphan artifact that has no canonical parent.
 
 This rule is the Build-to-Blueprint Discipline (per Engineering & Technology Blueprint §5.2) stated as a non-negotiable constraint.
 

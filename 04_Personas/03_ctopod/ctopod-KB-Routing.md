@@ -13,7 +13,7 @@ access: full-read-all-team
 related:
   - "[[ctopod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/03_ctopod/ctopod-KB-Routing.md
 tags: [persona-kb-routing, ctopod, qdrant, vector-memory]
 ---

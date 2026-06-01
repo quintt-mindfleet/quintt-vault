@@ -13,7 +13,7 @@ access: full-read-all-team
 related:
   - "[[masterpod-Scope-v1.0]]"
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
-  - "[[Vault-Master-Architecture-v1.1]]"
+  - "[[Vault-Master-Architecture-v1.2]]"
 vault_path: Quintuple-KB/04_Personas/01_masterpod/masterpod-KB-Routing.md
 tags: [persona-kb-routing, masterpod, qdrant, vector-memory, orchestrator]
 ---
@@ -34,7 +34,7 @@ tags: [persona-kb-routing, masterpod, qdrant, vector-memory, orchestrator]
 
 ## Primary Folders — Standing Retrieval
 
-masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.1]] §12.3:
+masterpod has the broadest vault routing of any persona — cross-function visibility is required for Synthesis Mode. Per [[Vault-Master-Architecture-v1.2]] §12.3:
 
 | Vault Path | Description | Notes |
 |---|---|---|
