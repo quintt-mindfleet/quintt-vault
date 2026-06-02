@@ -1,9 +1,11 @@
 ---
 title: "Academy Platform — Corpus Boundary and Ingest Contract"
 type: vertical-kb
-status: draft
-version: v1.0
+status: locked
+version: v1.0.1
+canon_version: v1.0
 last_updated: 2026-06-01
+locked_date: 2026-06-01
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -20,7 +22,7 @@ related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[Step-3.0-Platform-Recon-2026-06-01]]"
 vault_path: "Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md"
-tags: [vertical-kb, academy-platform, corpus-boundary, ingest-contract, rag-pipeline, agent-scope, index-build, draft]
+tags: [vertical-kb, academy-platform, corpus-boundary, ingest-contract, rag-pipeline, agent-scope, index-build, locked]
 ---
 
 # Academy Platform — Corpus Boundary and Ingest Contract
@@ -244,4 +246,5 @@ For every T1 canon file indexed, verify that its paired T2 file (if it exists) i
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-06-01 | **Locked.** Claude gate-review pass — allowlist (fail-closed), RF-004 filter-on-agent_scope-not-type, physical-not-query exclusion, two-consumer split all verified; author-added fail-closed YAML-parse rejection (pipeline step 2), path-guard-as-warning (pipeline step 4), and pairing-integrity check approved and retained. Founder solo-approved 2026-06-01; Mano engineering co-review deferred — solo-approval operating reality; logged here per COP. Forward refs: P-003 (RAG Pipeline ADR) now a committed deliverable; Blueprint D2 wording remediation tracked under GAP-04. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-01 | Initial draft. Closes Q-4 / FLAG-4 (Step-3.1.B packets). Documents: §Intent and §Scope; three-corpus architecture (C1/C2/C3); Allowlist Ingest Contract (RF-004, fail-safe absent-rule, physical-not-query exclusion); Allowlist / Exclusion tables; Two-Consumer Split pattern; Index-build pipeline spec (7 steps); Canon Inheritance (9 claims traced); Verification & Audit (leakage-grep, MANIFEST schema, pairing integrity). parent_document placeholder flagged (Master KB not yet authored). status: draft — awaiting Founder ratification. | Founder via Cowork (build-governance engine) |
