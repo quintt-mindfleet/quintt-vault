@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.1
+version: v1.0.2
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -170,14 +170,15 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 6. Pending-Input Ledger
 | ID | Gap | Resolver | Target |
 |---|---|---|---|
-| G1 | Eyes→pgvector RLS propagation mechanism | Mano | 3.3.C |
-| G2 | Audit write/respond transactionality + fail-recovery | Mano | 3.3.C |
+| G1 | Eyes→pgvector RLS propagation mechanism | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
+| G2 | Audit write/respond transactionality + fail-recovery | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
 | G3 | Escalation queue schema/states/SLA/resolution | api spec | 3.3.D |
 | G4 | Assessment-item schema | Founder | RESOLVED 2026-06-03 (this doc) |
-| G5 | Command cross-tenant lane interface + isolation | Mano | 3.3.C |
+| G5 | Command cross-tenant lane interface + isolation | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
 | G6 | Tutor style_mode set + history window | Founder | RESOLVED 2026-06-03 (C2) |
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-06-03 | Ledger sync: G1/G2/G5 resolved (SPEC-DM-001 v1.0, Option A). 5 of 6 pending-inputs now resolved; G3 (3.3.D), open. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-03 | G6 resolved: C2 style_mode = standard|simple|exam-prep (rendering only; retrieval identical), history = last 3 turns summaries-only. Ledger updated. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-03 | Initial registry. 10 contracts catalogued (C1–C10) across the 3-layer format model. Canon/audit/auth/ingest LOCKED; C1/C2/C7-emit DRAFT; C3/C5-apparatus/C6 PENDING-INPUT. G4 (assessment-item schema) ruled and defined. G1/G2/G5→3.3.C, G3→3.3.D, G6 open. | Anand Ganesan (Founder & MD) |
