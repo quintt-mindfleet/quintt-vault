@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Programme Charter"
 type: programme-charter
 status: active
-version: v1.0.1
+version: v1.0.2
 last_updated: 2026-06-02
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -17,6 +17,7 @@ related:
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
   - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
+  - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
@@ -327,11 +328,18 @@ This programme builds what the six locked and living architecture documents spec
 | [[Academy-Platform-Tutor-Architecture-v1.0]] | **Living** | Tutor LCM (Brain / Eyes / Hands); Governance Cycle per-turn (5 stages); AGF Rules 1/5/6; per-turn audit log schema (10 required fields); abstention contract; TAP v1 read-only profile |
 | [[Academy-Platform-System-Architecture-v1.0]] | **Living** | Platform topology; 8-Layer Architecture mapping; 19-component inventory (9 specified, 10 forward-ref); request lifecycle; multi-tenancy seams; all FLAG-* forward references that Workstream C must close |
 
+### Repository Topology
+
+Locked at 5 repos (academy-frontend, -api, -tutor, -platform, -infra) per ADR-P-004 (2026-06-02). academy-admin is a Phase-2 seam. See ADR-P-004 for folded concerns (corpus, command, contracts, qa) and the infra/qa split path.
+
+**Governing document:** [[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]
+
 ---
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-06-02 | Repo topology locked at 5 per ADR-P-004. Repository Topology subsection added to §8. ADR-P-004 added to `related` frontmatter. AP-035 topology-lock task added to Programme Tracker. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-02 | Activated. Founder gate-review pass — Type A methodology fidelity ([[Operations-and-PMO-Blueprint-v1.0]] §3A S1), workstream-level drift guard, role-based ownership with Education-lead + parent_document FLAGs retained. `type: programme-charter` accepted as new doc class. Cadence confirmed weekly (Founder-set). FIX-A applied (Workstream F reranker vendor de-named: "Cohere Rerank / cross-encoder" → "managed reranker / cross-encoder candidate, vendor TBD, ADR-gated per P-003 D-c" — P-003 did not name a vendor). FIX-B applied (M2 milestone glyph: 🟡 → ⏳ for gate-semantic consistency with M3/M4/M5). Founder approved 2026-06-02; Education-lead person-mapping deferred pending formalisation. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-02 | Initial draft. Type A Strategic Programme Charter authored per [[Operations-and-PMO-Blueprint-v1.0]] §3A S1. Documents: §1 Programme Identity (mandate, strategic rationale, Phase 1/2 scope boundary); §2 Governance (authority model, role-based ownership table, Education-lead FLAG); §3 Workstreams A–F (workstream-level only — no task-level AP-NNN detail; live tracker referenced for status); §4 Milestones M1–M5 (gate criteria; M1 confirmed complete; M2–M5 not started); §5 Launch Gates P0 (4 hard gates: LG-1 Assessment Engine spec, LG-2 RAGAS golden set + calibration, LG-3 Bedrock DPA, LG-4 Phase-1 RAGAS release gate); §6 RAID (4 risks including R-01 RAGAS from-scratch as highest-risk item; 4 assumptions; 1 open issue GOV-CYC-5v6; 4 dependencies); §7 Live Tracking & Cadence (two-layer pattern; weekly programme review format per PMO Blueprint §3A S1; 48-hour escalation protocol per PMO Blueprint §5.3); §8 Tech KB relationships (6 docs linked with build scope). Status: draft — Founder gate-review required before programme activation. | Anand Ganesan (Founder & MD) via Cowork |
