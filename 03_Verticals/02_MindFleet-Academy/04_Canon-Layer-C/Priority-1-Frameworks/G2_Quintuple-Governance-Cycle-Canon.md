@@ -4,8 +4,9 @@ title: "Quintuple Governance Cycle"
 tier: "T1"
 doc_kind: "canon"
 agent_scope: "tutor"
-version: "v0.2"
-status: "draft"
+version: "v1.0"
+status: "locked"
+locked_date: 2026-06-02
 curriculum_layer: "Layer-C"
 pillar: "AI Governance Architecture"
 trademark: "Quintuple Governance Cycle™"
@@ -44,6 +45,7 @@ tags:
   - mobius
   - quintuple-proprietary
   - academy
+  - locked
 
 related:
   - "[[2.4.1-Quintuple-AI-Governance-Framework]]"
@@ -63,7 +65,7 @@ related:
 > **Chapter 2.4.3** · Vertical 2 (AI Governance Architecture) · Subject 2.4 (Governance Operations) · Layer C (Quintuple Proprietary)
 >
 > **Authored by:** Quintuple Technology Private Limited
-> **Canonical Status:** v0.1 draft · 2026-05-31 (canon split from G2_Quintuple-Governance-Cycle.md v1.0)
+> **Canonical Status:** v1.0 locked · 2026-06-02 (canon split from G2_Quintuple-Governance-Cycle.md v1.0; GOV-CYC-5v6 reconciliation 2026-06-02)
 
 ---
 
@@ -388,7 +390,7 @@ The Quintuple Governance Cycle™ is the **central canonical framework** of Vert
 
 Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with structural openness and trademark protection.
 
-**Internal wikilink:** `[[G2_Quintuple-Governance-Cycle]]` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md`
+**Internal wikilink:** `[[G2_Quintuple-Governance-Cycle-Canon]]` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md`
 
 **Academic citation:**
 > Ganesan, A. (2026). *Quintuple Governance Cycle™: A Five-Stage Architecture for Governance-First AI Execution*. MindFleet Academy Canonical Frameworks, v1.0. Quintuple Technology Private Limited, Chennai.
@@ -423,5 +425,6 @@ Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with str
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-06-02 | Locked v1.0. Claude full-body gate-review pass (2026-06-02): 5-stage definition sound; GOV-CYC-5v6 reconciliation note consistent with §4 + §9; FIX-1 (§8 self-citation corrected to G2_Quintuple-Governance-Cycle-Canon) + FIX-2 (status blockquote → v1.0 locked) applied. First stable locked release of the canonical Governance Cycle doctrine. Founder solo-approved; Mano co-review deferred. | Founder via Cowork (build-governance engine) |
 | v0.2 | 2026-06-02 | §2 reconciliation note added (after Möbius signature blockquote): canonical 5 stages; operational renderings may show Execute/Monitor split and Rollback surfaced as explicit step — same loop at finer granularity; Rollback always contingent within Audit (§4 + §9 already correct); Learn = cycle closure. Frontmatter: version v0.1 → v0.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v0.1 | 2026-05-31 | Canon split from G2_Quintuple-Governance-Cycle.md v1.0. Extracted: §1 strategic framing, §2 five-stage conceptual core (all stage definitions, artefact tables, design properties), §3 LCM mapping, §4 8-Layer Architecture integration table, §5 fractal property, §6 T1 SMART outcomes (LO-T1-1 through LO-T1-3), §7 integration map and Mermaid diagram, §8 canonical citation, §9 glossary. Excluded: delivery apparatus (§6 lecture outline + Q&A, §7 case analyses, §8 capstone artefact YAML schema, T2/T3 learning outcomes, §10 MCQ/SA assessment bank, §11 in-session delivery notes). | Founder via Cowork |
