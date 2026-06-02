@@ -2,7 +2,7 @@
 title: "Academy Platform — System Architecture"
 type: vertical-kb
 status: living
-version: v1.0.1
+version: v1.0.2
 canon_version: v1.0
 last_updated: 2026-06-02
 owner: Anand Ganesan (Founder & MD)
@@ -25,10 +25,6 @@ related:
 vault_path: "Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-System-Architecture-v1.0.md"
 tags: [vertical-kb, academy-platform, system-architecture, topology, 8-layer, mermaid, living]
 ---
-
-> **FLAG — parent_document placeholder:** [[Academy-Platform-Master-KB-v1.0]] does not yet exist.
-> This wikilink is a forward reference. When the Master KB front door is authored, it must
-> include an outbound wikilink to this document.
 
 ---
 
@@ -366,7 +362,7 @@ This section maps the Academy Platform to the [[8-Layer-Architecture]] canonical
 | **FLAG-OBS** | Observability spec: Langfuse self-hosting topology, Metabase dashboard design, RAGAS golden Q&A set authoring (hard dependency for P-003 D-d calibration + Phase 1 release gate) | Pending — RAGAS golden Q&A set is a Phase 1 launch-gate dependency (see P-003 §Forward References) |
 | **FLAG-COORD** | Layer 7 Coordination spec: multi-agent orchestration for Phase 2 (voice cascade, multi-model routing); ADR required before Phase 2 build | Pending — Phase 2 trigger |
 | **FLAG-ADMIN** | Trainer / Admin portal: role definition, permissions model, dashboard scope for Phase 2 multi-college | Pending — Phase 2 |
-| **Master-KB placeholder** | [[Academy-Platform-Master-KB-v1.0]] does not yet exist; this doc's parent_document is a forward reference | Pending — separate packet |
+| **Master-KB** | [[Academy-Platform-Master-KB-v1.0]] — front door / map-of-content for this Tech KB | Living v1.0.1 — authored 2026-06-02 |
 
 ---
 
@@ -412,5 +408,6 @@ Every component-governance citation and 8-Layer mapping line must trace to a loc
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-06-02 | FLAG cleanup (Step 3.2.E): removed stale parent_document placeholder FLAG blockquote (header); updated Forward References Master-KB row from "Pending" to "Living v1.0.1 — authored 2026-06-02". Master-KB now exists. Frontmatter: version v1.0.1 → v1.0.2; last_updated 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.0.1 | 2026-06-02 | Advanced to living. Claude gate-review pass — topology composes P-001/P-002/P-003/Corpus-Boundary/Tutor-Architecture without contradiction; Governance Cycle (Stage-2 grounding gate) inherited correctly; 8-Layer mapping verbatim with honest Layer-7 FLAG-COORD; 19-component inventory (9 specified / 10 forward-ref) honestly flagged. Vendor specifics verified against Blueprint — Trophy.so (D4), Langfuse + Metabase (§7), Cloudflare Workers (§3.1), certificate PDF + verify URL + Open Badges 3.0 (§11) — all explicitly Blueprint-sourced; reclassified: none. FLAG-BACKEND noted as multi-spec cluster (assessment engine first per Corpus-Boundary Two-Consumer mandate). Founder solo-approved 2026-06-02; Mano co-review deferred. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-02 | Initial draft. Integrates P-001, P-002, P-003, Corpus-Boundary, and Tutor-Architecture into a single platform topology. Documents: §Intent (integrator mandate; no inline decisions); §Scope; §System Architecture Diagram (mermaid, all major components, cross-cutting concerns); §Layer Definitions (8 layers + 2 cross-cutting, governing docs cited, 5 FLAG items); §Component Inventory & Governance Map (19 components: 9 specified/locked-or-living, 10 forward-ref pending-spec); §Request Lifecycle (8-step student-query flow with Governance Cycle alignment table; GAP-04 "full vault" note); §Multi-Tenancy (Phase 1 seams vs. Phase 2 features); §8-Layer Architecture mapping (all 8 layers verbatim definitions mapped; FLAG-COORD Layer 7 noted; Layer 6 Hands constraint noted); §Forward References (8 FLAGS); §Canon Inheritance (28 claims traced, all VERIFIED). No new architectural decisions made inline; all FLAGS recorded. Status: draft — Mano co-review + Founder gate-review required before advance to living. | Anand Ganesan (Founder & MD) |

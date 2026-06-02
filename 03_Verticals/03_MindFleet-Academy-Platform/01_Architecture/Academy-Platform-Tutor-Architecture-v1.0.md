@@ -2,7 +2,7 @@
 title: "Academy Platform Tutor-Architecture v1.0"
 type: vertical-kb
 status: living
-version: v1.0.3
+version: v1.0.4
 canon_version: v1.0
 last_updated: 2026-06-02
 owner: Anand Ganesan (Founder & MD)
@@ -28,10 +28,6 @@ vault_path: Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/01_Architect
 tags: [vertical-kb, academy-platform, tutor-architecture, lcm, governance-cycle, 8-pillars, living]
 ---
 
-> **parent_document placeholder:** [[Academy-Platform-Master-KB-v1.0]] does not yet exist.
-> This wikilink is a forward reference. When the Master KB front door is authored, it must
-> include an outbound wikilink to this document.
->
 > **FLAG — Persona Charter:** The Tutor is a Layer A product persona, distinct from the
 > 13 MFQ executive personas (all Layer B). Whether the Tutor requires a standalone persona
 > charter file under `04_Personas/` is a Founder decision. This document is the authoritative
@@ -268,6 +264,7 @@ All claims in this document are grounded in the following sources. Every row mus
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.4 | 2026-06-02 | FLAG cleanup (Step 3.2.E): removed stale parent_document placeholder FLAG blockquote (header). Master-KB now exists (living v1.0.1). Persona Charter FLAG retained (Founder ruling still pending). Frontmatter: version v1.0.3 → v1.0.4; last_updated 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.0.3 | 2026-06-02 | GOV-CYC-5v6 FLAG resolve: §3.3 "Note on stage count" closed — RESOLVED (Founder ruling 2026-06-02); Forward Refs GOV-CYC-5v6 row status updated to Resolved. No mapping change; stage table and 8-Pillars table untouched. Frontmatter: version v1.0.2 → v1.0.3. | Founder via Cowork (build-governance engine) |
 | v1.0.2 | 2026-06-02 | Advanced to living. Claude gate-review pass: FIX-1 (Stage 2 Approve reassigned to per-turn grounding/abstention gate; corpus boundary demoted to architectural precondition); FIX-2 (abstention-as-rollback removed, PATH b); FIX-3 (8-Pillars per-turn claim calibrated); final Stage-4 tightening (rollback N/A in v1 read-only — surfaced response cannot be un-surfaced; rollback activates only with agentic v2, separate ADR; detection of grounding-pattern failures lives in Stage 5 Learn/RAGAS). FLAG-B ruled: inline §3.1 charter sufficient; no standalone 04_Personas charter required. Founder solo-approved 2026-06-02; Mano engineering co-review deferred — solo-approval operating reality; logged here per COP. GOV-CYC-5v6 tracked as priority canon defect; Founder ruling required. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-02 | Gate-review revision (Step-3.1.D-REVISE). FIX-1: Stage 2 Approve reassigned from corpus boundary gate (index-build precondition, not a per-turn act) to per-turn grounding quality assessment + abstention decision; corpus boundary restated as architectural precondition bounding Draft. FIX-2: Stage 4 Audit rollback language corrected — "abstention IS the rollback" removed (G2 §4 rollback = reversal of an already-executed action; Tutor abstention is a pre-generation quality gate at Stage 2; PATH b taken); G2 §4 rollback reference retained as post-hoc audit-driven remediation. FIX-3: 8 Pillars intro calibrated — per-turn pillars (P2/P3/P4/P5/P8 + P1/P6 via indexing architecture) distinguished from corpus lifecycle pillar (P7); overclaim of per-turn universality removed. Frontmatter: version v1.0 → v1.0.1; last_updated 2026-06-01 → 2026-06-02. | Founder via Cowork (build-governance engine) |
