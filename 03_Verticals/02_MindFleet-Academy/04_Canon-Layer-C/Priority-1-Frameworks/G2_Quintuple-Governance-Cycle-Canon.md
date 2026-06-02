@@ -4,14 +4,14 @@ title: "Quintuple Governance Cycle"
 tier: "T1"
 doc_kind: "canon"
 agent_scope: "tutor"
-version: "v0.1"
+version: "v0.2"
 status: "draft"
 curriculum_layer: "Layer-C"
 pillar: "AI Governance Architecture"
 trademark: "Quintuple Governance Cycle™"
 owner: "Founder"
 classification: "internal"
-last_updated: 2026-05-31
+last_updated: 2026-06-02
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md"
 
 lms_metadata:
@@ -123,6 +123,8 @@ graph BT
 ```
 
 > **The Möbius signature:** The Quintuple Möbius strip logo IS the framework diagram. The cycle has no beginning and no end — it is a continuous single-surface loop where every stage flows into the next. Learn is the visible bend that brings Audit's output back to Draft's input on the same continuous surface.
+
+> **Reconciliation note — canonical 5 stages and operational renderings:** The Quintuple Governance Cycle™ is canonically **five stages** (Draft / Approve / Execute & Monitor / Audit / Learn). Operational renderings of the cycle — for example, product Governance Layer sequences or worked pedagogical examples — may show Execute and Monitor as two separate steps (for implementation clarity) and may surface Rollback as an explicit named step. These are the same loop expressed at a finer level of granularity, not a competing definition. Rollback is always a contingent operation within Stage 4 Audit (see §4 below and §9 Glossary), never a forward stage in its own right. Learn = cross-action cycle closure feeding the next Draft; the Möbius closure is the architectural signature. The 5-stage count is canonical and governs all attribution, trademark filings, and canonical citation. (Founder ruling 2026-06-02, resolving GOV-CYC-5v6.)
 
 ---
 
@@ -421,4 +423,5 @@ Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with str
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-06-02 | §2 reconciliation note added (after Möbius signature blockquote): canonical 5 stages; operational renderings may show Execute/Monitor split and Rollback surfaced as explicit step — same loop at finer granularity; Rollback always contingent within Audit (§4 + §9 already correct); Learn = cycle closure. Frontmatter: version v0.1 → v0.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v0.1 | 2026-05-31 | Canon split from G2_Quintuple-Governance-Cycle.md v1.0. Extracted: §1 strategic framing, §2 five-stage conceptual core (all stage definitions, artefact tables, design properties), §3 LCM mapping, §4 8-Layer Architecture integration table, §5 fractal property, §6 T1 SMART outcomes (LO-T1-1 through LO-T1-3), §7 integration map and Mermaid diagram, §8 canonical citation, §9 glossary. Excluded: delivery apparatus (§6 lecture outline + Q&A, §7 case analyses, §8 capstone artefact YAML schema, T2/T3 learning outcomes, §10 MCQ/SA assessment bank, §11 in-session delivery notes). | Founder via Cowork |

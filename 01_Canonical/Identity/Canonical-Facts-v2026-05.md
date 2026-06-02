@@ -2,9 +2,9 @@
 title: Canonical Facts — May 2026
 type: canonical-facts
 status: living
-version: v1.1.1
-canon_version: v1.1.1
-last_updated: 2026-05-25
+version: v1.1.2
+canon_version: v1.1.2
+last_updated: 2026-06-02
 supersedes: AG-Second-Brain/business/* (4 stale files, April 2026) ; any conflicting capital figures in identity docs
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -59,6 +59,7 @@ tags: [canonical, facts, company-state, source-of-truth, versioned-monthly, cap-
 | Market category (AG-authored) | [[Autonomous-Enterprise\|Autonomous Enterprise]] | ✅ VERIFIED |
 | Master thesis | [[I-equals-MC2\|I = MC²]] — Intelligence = Models × Context² | ✅ VERIFIED |
 | Core architecture | [[8-Layer-Architecture\|8-Layer Architecture]] + [[LCM-Architecture\|LCM (Brain/Eyes/Hands)]] | ✅ VERIFIED |
+| Governance Cycle | [[G2_Quintuple-Governance-Cycle-Canon\|Quintuple Governance Cycle™]] — **5 stages canonical**: Draft / Approve / Execute & Monitor / Audit / Learn (Möbius closure). Operational product renderings may show Execute/Monitor as two separate steps and Rollback surfaced explicitly — same loop, finer granularity, not a competing count. (G2, chapter 2.4.3.) | ✅ VERIFIED |
 | Positioning | AI infrastructure company — not AI applications, not training | ✅ VERIFIED |
 
 ---
@@ -290,6 +291,7 @@ The 🟡 TBC fields above, consolidated:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1.2 | 2026-06-02 | §2 Platform & Category: added Governance Cycle row — canonical 5-stage fact (Draft / Approve / Execute & Monitor / Audit / Learn), operational rendering note (Execute/Monitor split and Rollback surfaced = finer granularity, not competing count), wikilink to G2 canon. Frontmatter: version v1.1.1 → v1.1.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.1.1 | 2026-05-25 | Three internal consistency patches: (1) §3 capital table TBC row updated with ₹16Cr floor reference; (2) §12 Open Items pre-money item updated; (3) §11 Milestones 2026-05-25 entry added with five canonical locks. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.1 | 2026-05-25 | Five material amendments: (1) MYLK Factory origin story and disengagement canonical framing added; (2) Distributor OS status updated — Phase 1 complete, Phase 2 July 2026, 18+ pipeline, subscription pricing locked; (3) Academy confirmed as primary revenue vehicle with Cohort 1 details; (4) Pre-Series A capital discipline locked (≤20% dilution, ≤₹4Cr, ₹16Cr pre-money floor); (5) Pipeline revenue potential calculated at Command tier (₹54L–₹1.08Cr ARR range). All changes authorised by Founder 2026-05-25. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v2026-05 | 2026-05-21 | Created. Replaces 4 stale AG-SB `business/*` files. Capital position confirmed by Founder (₹35L+, rounds open, none closed). Verified vs TBC clearly separated; no figures fabricated. | — |

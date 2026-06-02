@@ -2,8 +2,9 @@
 title: Hybrid IP Doctrine
 type: foundation-document
 status: locked (operational doctrine v1.0)
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-10
+last_updated: 2026-06-02
 owner: Founder
 priority: P1-anchor
 tags: [foundation, IP, doctrine, trademark, attribution, locked]
@@ -37,7 +38,7 @@ MindFleet Academy faces an asymmetry that pure Stanford/Oxford open-canon and pu
 ## 2. THE THREE PRINCIPLES OF HYBRID IP
 
 ### Principle 1 — Publish the frameworks (structural openness)
-The Quintuple proprietary frameworks (8-Layer Architecture, LCM, Persona Mesh Architecture, 6-Stage Governance Cycle, Protocol Stack, AI Risk Periodic Table, AI Governance Framework, 8 Pillars of Data Governance, etc.) are published as referenceable canonical material. Students, faculty, regulators, and external authors can cite them.
+The Quintuple proprietary frameworks (8-Layer Architecture, LCM, Persona Mesh Architecture, Quintuple Governance Cycle™ (5 stages), Protocol Stack, AI Risk Periodic Table, AI Governance Framework, 8 Pillars of Data Governance, etc.) are published as referenceable canonical material. Students, faculty, regulators, and external authors can cite them.
 
 This openness is what makes them canonical. A framework no one can read cannot become reference material.
 
@@ -61,7 +62,7 @@ The Hybrid IP Doctrine is operationally expressed through the three-layer canon 
 |---|---|---|
 | **Layer A — Global Reference** | Open-source frameworks (NIST AI RMF, EU AI Act, ISO 42001, OWASP Top 10s, MITRE ATLAS, Model Cards, AIBOM, etc.) | Taught with explicit attribution. No claim to ownership. Quintuple commentary added is licensed under Creative Commons Attribution (terms TBD per OQ-12). |
 | **Layer B — Indian-Anchored** | Indian regulatory frameworks (DPDPA, India AI Governance Guidelines / Seven Sutras, RBI FREE-AI, IndiaAI Mission, Sector Regulators) | Taught with explicit attribution to government sources. Quintuple synthesis licensed under Creative Commons Attribution. |
-| **Layer C — Quintuple Proprietary** | Quintuple-authored frameworks (8-Layer Architecture, LCM, Persona Mesh, 6-Stage Governance Cycle, Protocol Stack, AI Risk Periodic Table Quintuple-branded version, etc.) | Published as canonical reference under Quintuple imprint. Trademarked names + branded visualisations. Use permitted with attribution; commercial reproduction requires license. |
+| **Layer C — Quintuple Proprietary** | Quintuple-authored frameworks (8-Layer Architecture, LCM, Persona Mesh, Quintuple Governance Cycle™ (5 stages), Protocol Stack, AI Risk Periodic Table Quintuple-branded version, etc.) | Published as canonical reference under Quintuple imprint. Trademarked names + branded visualisations. Use permitted with attribution; commercial reproduction requires license. |
 
 ```mermaid
 graph BT
@@ -108,8 +109,8 @@ This 44% proprietary composition is the structural answer to canonical authorshi
 > [Framework name]™. Quintuple Technology Private Limited. MindFleet Academy Canon v[X.X]. [Year].
 
 **Examples:**
-- "MindFleet 8-Layer Architecture™. Quintuple Technology Private Limited. MindFleet Academy Canon v1.0. 2026."
-- "MindFleet Persona Mesh Architecture™. Quintuple Technology Private Limited. MindFleet Academy Canon v1.0. 2026."
+- "Quintuple 8-Layer Architecture™. Quintuple Technology Private Limited. MindFleet Academy Canon v1.0. 2026."
+- "Quintuple Persona Mesh Architecture™. Quintuple Technology Private Limited. MindFleet Academy Canon v1.0. 2026."
 
 ### When Quintuple-branded visualisations are reproduced
 
@@ -136,7 +137,7 @@ Per [[Open-Questions-Register]] OQ-11, trademark searches and filings required f
 6. "MindFleet 8 Pillars of Data Governance"
 
 **Priority 2 — Functional names:**
-7. "6-Stage Governance Cycle" (G2 framework name)
+7. "Quintuple Governance Cycle™" (G2 framework name; 5 stages: Draft / Approve / Execute & Monitor / Audit / Learn; canonical name per QB-1–QB-5 brand alignment 2026-05-11)
 8. "Quintuple AI Governance Framework"
 9. "Quintuple Certified AI Governance Trainer" (trainer credential)
 10. "Practitioner-Led Canonical Authorship Model" (operating model name — pending Tamil naming decision)
@@ -203,7 +204,7 @@ Canva-master files, Gamma decks, Mermaid sources for proprietary frameworks are 
 | Competitor builds training product copying MindFleet AI Risk Periodic Table | ❌ No | License required; trademark enforcement available |
 | Government scheme proposes MindFleet 8 Pillars of Data Governance as standard reference | ✅ Yes | Public-good use; license fee waivable on negotiation |
 | YouTube creator makes explainer video on MindFleet 8-Layer Architecture | ✅ Yes | Attribution + visual logo retention required |
-| Consulting firm uses MindFleet 6-Stage Governance Cycle in client engagements | ⚠️ Conditional | Attribution required; if substantial commercial use, license required |
+| Consulting firm uses the Quintuple Governance Cycle™ in client engagements | ⚠️ Conditional | Attribution required; if substantial commercial use, license required |
 | External book chapter on AI Governance education references MindFleet Academy Canon as primary text | ✅ Encouraged | This is canonical authorship working as designed; no fees, attribution required |
 
 ---
@@ -246,6 +247,7 @@ Each canon version increment (v1.0 → v1.1 → v2.0) refreshes Quintuple commen
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-06-02 | Locked-doc amendment — GOV-CYC-5v6 reconciliation + trademark-prefix correction (Founder-ratified 2026-06-02). (1) §2 Principle 1: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™ (5 stages)". (2) §3 Layer C table row: same replacement. (3) §5 Priority 2 item 7: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™" with stage enumeration and QB-1–QB-5 brand-alignment note. (4) §7 Scenario row: "MindFleet 6-Stage Governance Cycle" → "Quintuple Governance Cycle™". (5) §4 Attribution examples: "MindFleet 8-Layer Architecture™" → "Quintuple 8-Layer Architecture™"; "MindFleet Persona Mesh Architecture™" → "Quintuple Persona Mesh Architecture™" — per 2026-05-31 Founder trademark-prefix ruling. Frontmatter: version v1.0.1 added, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.0 | 2026-05-10 | Initial Hybrid IP Doctrine locked during Wave 1 Foundation Documentation; partial specification with full IP doctrine document deferred to OQ-12 | Foundation team |
 
 ---

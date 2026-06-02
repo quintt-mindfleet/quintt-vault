@@ -3,9 +3,9 @@ title: "I=MC² Doctrine Extension — Thesis Defensibility & Pressure-Test Bound
 type: doctrine-extension
 doc_kind: doctrine-extension
 status: draft
-version: v0.1
+version: v0.2
 canon_version: n/a
-last_updated: 2026-05-31
+last_updated: 2026-06-02
 owner: Founder
 classification: "Hybrid IP — conviction layer"
 agent_scope: internal-exclude
@@ -155,7 +155,7 @@ Authoring this extension surfaced two vault-wide inconsistencies that are Founde
 
 1. **Trademark prefix — RESOLVED.** Founder ruling (2026-05-31): the trademark prefix is **Quintuple Technology**, not MindFleet, because MindFleet is Quintuple's product/platform and Quintuple is the IP-owning entity. This aligns with the canon chapters already authored (Quintuple Governance Cycle™, Quintuple Protocol Stack™, Quintuple AI Governance Framework™). **Action required:** the parent [[02_Hybrid-IP-Doctrine]] §5 still lists "MindFleet [Framework]™" naming — it must be reconciled to the Quintuple prefix to remove the drift.
 
-2. **Governance Cycle stage count — OPEN.** The parent doctrine §5 names a "6-Stage Governance Cycle"; the locked G2 canon chapter (2.4.3) defines a **5-stage** Quintuple Governance Cycle™ (Draft / Approve / Execute & Monitor / Audit / Learn). This is a substantive mismatch between two locked documents. **Founder ruling required** on the canonical stage count, with whichever loses updated to match.
+2. **Governance Cycle stage count — RESOLVED (Founder ruling 2026-06-02).** The canonical Quintuple Governance Cycle™ is **five stages** (Draft / Approve / Execute & Monitor / Audit / Learn — the G2 Möbius definition, chapter 2.4.3). Two characterisation corrections to this entry as originally written: (a) the G2 canon file has `status: draft`, not `locked` — it was never formally advanced to locked; (b) the [[02_Hybrid-IP-Doctrine]] "6-Stage Governance Cycle" label is a pre-rename artefact from before the Canonical Brand Alignment (QB-1–QB-5, [[03_Three-Layer-Canon-Composition]] v1.1, 2026-05-11), not an assertion of a different stage count — there was no substantive mismatch in stage definitions, only a stale name label. The 6-step product "Governance Layer" sequence visible in operational renderings (Draft → Approve → Execute → Monitor → Audit [→ Rollback]) is the per-action operational rendering of the same 5-stage loop: Execute/Monitor shown split for implementation clarity, Rollback surfaced from its position as a contingent operation within Audit — not a competing definition. Reconciliation actions taken (Step-3.2.B, 2026-06-02): (a) [[02_Hybrid-IP-Doctrine]] amended (v1.0.1) — "6-Stage Governance Cycle" replaced with "Quintuple Governance Cycle™ (5 stages)" in four instances + §4 trademark-prefix examples corrected; (b) [[G2_Quintuple-Governance-Cycle-Canon]] §2 reconciliation note added (v0.2); (c) [[Canonical-Facts-v2026-05]] §2 Governance Cycle fact row added (v1.1.2); (d) [[04_SMART-Gatekeeping-Methodology]] example line corrected (locked-doc amendment); (e) [[Quintuple-HR-Foundation-Blueprint-v1.2]] vocabulary line corrected (locked-doc amendment).
 
 ---
 
@@ -163,6 +163,7 @@ Authoring this extension surfaced two vault-wide inconsistencies that are Founde
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-06-02 | §8 item 2 resolved: "Governance Cycle stage count — OPEN" → "RESOLVED (Founder ruling 2026-06-02)". Canonical 5-stage framing confirmed. Characterisation corrections: G2 canon is `draft` not `locked`; Hybrid-IP "6-Stage" is pre-rename name artefact (pre-2026-05-11 QB brand alignment), not a competing definition. Operational rendering (Execute/Monitor split, Rollback surfaced) explained. Five reconciliation actions listed (G2 Canon §2 note, Hybrid-IP-Doctrine v1.0.1, Canonical-Facts v1.1.2, SMART-Gatekeeping amendment, HR-Blueprint amendment). Frontmatter: version v0.1 → v0.2, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v0.1 | 2026-05-31 | Initial doctrine-extension authored as conviction-layer IP for the I=MC² thesis. Establishes claims-status ledger (C-1 compounding & C-2 intensity SURVIVE reasoned; C-3 sovereignty SURVIVES qualified; C-4 absolute-energy & C-5 great-equalizer ABANDONED); abandoned-claims rationale; falsification/upgrade experiment (tokens-per-joule, energy-per-correct-answer); evidence fact/forecast discipline; canon wall; cross-document drift flags (trademark prefix resolved to Quintuple; 5-vs-6-stage Governance Cycle open for Founder ruling). Defers entirely to parent [[02_Hybrid-IP-Doctrine]]; does not modify canon chapter 2.1.3. | Founder via Claude (chat-authored, decisions captured in session) |
 
 ---

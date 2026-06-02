@@ -2,9 +2,9 @@
 title: SMART Gatekeeping Methodology
 type: foundation-document
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-10
+last_updated: 2026-06-02
 owner: Founder + Education Lead
 priority: P1-anchor
 tags: [foundation, methodology, SMART, gatekeeping, learning-outcomes, locked]
@@ -158,8 +158,8 @@ Every learning outcome must include:
 **Example — Tier 1 outcome for Chapter 1.1.1 (MindFleet AI Risk Periodic Table):**
 > By the end of Tier 1 Session 2, students will [identify] [the 8 categories of AI risk in the MindFleet AI Risk Periodic Table] [given a set of 10 real-world AI deployment scenarios] [with at least 80% classification accuracy].
 
-**Example — Tier 2 outcome for Chapter 2.4.3 (6-Stage Governance Cycle):**
-> By the end of Tier 2 Session 8, students will [apply] [the 6-Stage Governance Cycle to a real business AI deployment scenario] [using the chapter's worked-example template] [producing a documented governance flow with Draft, Approve, Execute, Monitor, Audit, and Rollback stages, evaluated against the chapter rubric].
+**Example — Tier 2 outcome for Chapter 2.4.3 (Quintuple Governance Cycle™):**
+> By the end of Tier 2 Session 8, students will [apply] [the Quintuple Governance Cycle™ to a real business AI deployment scenario] [using the chapter's worked-example template] [producing a documented governance flow covering the five canonical stages (Draft, Approve, Execute & Monitor, Audit, Learn), with the Audit stage treatment including rollback decision analysis where the action is reversible, evaluated against the chapter rubric].
 
 **Example — Tier 3 outcome for Chapter 2.4.5 (Persona Mesh Architecture):**
 > By the end of Tier 3 Week 6, students will [architect] [a persona mesh for a sample organisation with 5+ business processes] [using the MindFleet Persona Mesh Architecture framework + A2A protocol] [with documented persona registry, lead/specialist hierarchy, and inter-persona coordination flows, defended in a 30-minute oral review].
@@ -270,6 +270,7 @@ Layer C frameworks (8-Layer Architecture, LCM, Persona Mesh, etc.) face a specif
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-06-02 | Locked-doc amendment — GOV-CYC-5v6 + Founder-ratified 2026-06-02. Example Tier 2 learning outcome for Chapter 2.4.3: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™"; stage list updated from "Draft, Approve, Execute, Monitor, Audit, and Rollback stages" (Rollback incorrectly listed as a stage) → five canonical stages (Draft, Approve, Execute & Monitor, Audit, Learn) with Rollback framed as contingent Audit operation per G2 §4 + §9. Frontmatter: version v1.0 → v1.0.1, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.0 | 2026-05-10 | Initial SMART Gatekeeping Methodology locked during Wave 1 Foundation Documentation | Foundation team |
 
 ---
