@@ -1,0 +1,177 @@
+---
+title: "Academy Platform — API Contract Registry"
+doc_type: Specification
+id: SPEC-CR-001
+status: Living
+version: v1.0
+date: 2026-06-03
+owner: "Quintuple Technology Private Limited"
+decision_maker: "Founder (AG)"
+agent_scope: internal-exclude
+governs: "All inter-repo contracts across the 5-repo Phase-1 surface (ADR-P-004)"
+related:
+  - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
+  - "[[Academy-Platform-System-Architecture-v1.0]]"
+  - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
+  - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
+---
+# Academy Platform — API Contract Registry
+## 1. Purpose & Scope
+The single source of truth for every contract that crosses a repo boundary in
+the 5-repo Phase-1 surface (ADR-P-004). For a multi-repo build with a ~5-engineer
+team, this registry is the load-bearing element that makes the topology viable:
+no surface implements an interface that is not defined here first. It also
+reserves Phase-2 seams so scale is additive, not a retrofit.
+## 2. Format Model (three layers)
+- **L1 — HTTP service contracts → OpenAPI 3.1** (source of truth). Generates
+  client/server stubs and drives the contract tests in academy-infra.
+- **L2 — Shared data types → `@academy/contracts`**, JSON Schema (canonical) with
+  generated TypeScript types. Published from academy-platform; imported by all.
+- **L3 — Direct-DB-access contracts → SQL DDL + RLS-policy specs.** Authored in
+  3.3.C (Data Model & RLS); referenced here. Not all boundaries are APIs.
+## 3. Contract Status Model
+- **LOCKED** — fully specified; ready to implement.
+- **DRAFT** — specified; pending CTO (Mano) engineering review.
+- **PENDING-INPUT** — blocked on a ruling; tagged G1–G6 (see §6).
+## 4. Versioning & Change Control
+- Each contract carries an independent SemVer. APIs: breaking change = MAJOR +
+  consumer-migration note; additive = MINOR; fixes = PATCH.
+- A provider MUST NOT ship a breaking change without a MAJOR bump recorded here
+  and a green contract-test run in academy-infra.
+- Any contract change = a registry edit + this doc's version increment + CHANGELOG.
+- The registry is Living; individual contracts carry their own status above.
+## 5. Contract Catalog
+### C1 — Student API  [L1 OpenAPI · provider: academy-api · consumer: academy-frontend · DRAFT]
+Tenant/identity on every request per the Auth/Tenant contract (C9). Types from
+`@academy/contracts` (C8).
+| Resource | Operation | Notes |
+|---|---|---|
+| enrollment | POST /v1/enrollments · GET /v1/enrollments/{id} | enrol; status |
+| modules | GET /v1/modules · GET /v1/modules/{id} | nav tree; content refs |
+| progress | GET /v1/progress · PATCH /v1/progress/{moduleId} | per-module state |
+| mastery | GET /v1/mastery/{moduleId} | 95% gate state (Blueprint D7) |
+| assessment | GET /v1/assessments/{moduleId}/items · POST /v1/assessments/{moduleId}/submit · GET /v1/assessments/{attemptId}/result | MCQ deterministic gate; SA formative (revealed canonical answer, not gated) |
+| certificate | GET /v1/certificates/{enrollmentId} · GET /v1/certificates/verify/{code} | PDF + public verify |
+| gamification | POST /v1/events | pseudonymous events only, no PII (Blueprint D4) |
+| escalation | GET /v1/escalations/{sessionId} | student-visible status (queue per C7) |
+Open: full schema bodies finalised at 3.3.D (api spec); this is the resource map.
+### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · DRAFT]
+`POST /v1/tutor/turn`
+Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
+style_mode (enum, default "standard" — see G6), history (bounded; see G6) }`
+Response: `{ decision: "respond"|"abstain"|"error", answer?: string,
+citations?: Citation[], abstention_reason?: "no_chunks"|"low_score"|"scope_out"|"audit_fail",
+audit_ref: turn_id (UUID), escalation_triggered: boolean }`
+Grounding: Tutor-Arch §4.2/§6; System-Arch lifecycle [1]–[7]. The per-turn
+Governance Cycle mapping is INTERNAL to academy-tutor and is not a contract surface.
+Open: G6 (style_mode set, history window).
+### C3 — Tutor Retrieval (Eyes → pgvector)  [L3 SQL/RLS · academy-tutor reads academy-platform DB · PENDING-INPUT G1]
+Direct pgvector read — NOT a service (confirmed: System-Arch mermaid; Tutor-Arch §3.2).
+Mechanism: hybrid HNSW cosine (dense) + Postgres BM25 FTS (sparse) → RRF fusion;
+top-k per path = 8; similarity_floor = 0.70; min_chunk_count = 2 (all RAGAS-tunable,
+ADR-P-003). Reranking deferred to v2.
+Hard filter: `agent_scope = 'tutor'` (physical exclusion at index-build, fail-closed,
+Corpus-Boundary) AND tenant isolation via RLS.
+Returns chunk rows: `{ chapter_id, section_heading, source_path, tenant_id, content, score }`.
+**Open (G1):** the tenant_id → query RLS-propagation mechanism is unspecified
+(service-role vs JWT claim vs SET LOCAL). Resolve in 3.3.C with Mano.
+### C4 — Audit-Write  [L3 SQL + L2 type · academy-tutor/api → academy-platform · schema LOCKED, semantics PENDING-INPUT G2]
+Per-turn immutable record (Tutor-Arch §6, verbatim):
+| Field | Type | Description |
+|---|---|---|
+| session_id | UUID | pseudonymised per DPDPA |
+| turn_id | UUID | monotonic within session; immutable |
+| query_hash | SHA-256 | raw query NOT stored (DPDPA) |
+| retrieved_chunk_ids | string[] | from C3 retrieval |
+| similarity_scores | float[] | same order as chunk_ids |
+| model | string | Bedrock ARN |
+| latency_ms | integer | end-to-end |
+| decision | enum | respond \| abstain \| error |
+| abstention_reason | string\|null | no_chunks \| low_score \| scope_out \| audit_fail |
+| timestamp | ISO-8601 UTC | write time; immutable |
+Semantics (LOCKED): write BEFORE response is surfaced. Audit-write failure =
+Rule-1 hard stop — Tutor does not respond; escalate to system error handling
+(Tutor-Arch §6, §4.2; System-Arch [6]).
+**Open (G2):** write/respond transactionality + the audit_fail recovery path
+(the failure itself produces no per-turn log by definition). Resolve in 3.3.C.
+### C5 — Ingest / Corpus  [L3 SQL + L2 type · academy-platform /ingest · canon path LOCKED, apparatus path resolved via G4]
+Two-Consumer Split (Corpus-Boundary): Tutor reads canon via the C3 pgvector path;
+Assessment Engine reads apparatus via a separate non-RAG path (direct read by an
+authorised backend service; never via pgvector).
+Canon → pgvector chunk shape (ADR-P-003, LOCKED):
+`{ chapter_id, section_heading (verbatim H2/H3), source_path (vault-relative),
+tenant_id, agent_scope: "tutor" }`
+Allowlist (LOCKED, fail-closed): INDEX iff agent_scope=="tutor"; EXCLUDE if
+"internal-exclude" / absent / any other value. Physical exclusion at index-build;
+no query-time guard compensates.
+MANIFEST (LOCKED, Corpus-Boundary): build_timestamp, vault_commit, files_indexed[],
+files_excluded[], files_rejected[], path_anomalies[].
+Apparatus → assessment-table shape: defined by the assessment-item schema (C8, G4 ruling).
+### C6 — Cross-Tenant Read (Command Centre)  [L3 SQL/RLS · academy-platform → academy-command · PENDING-INPUT G5]
+The proof surface. Interface = governance-and-business metric aggregation, read-only:
+- adoption: enrollments, active students
+- engagement: sessions, Tutor interactions
+- outcomes: mastery + completion rates, certificates
+- governance proof: abstention rate, citation rate, audit completeness, RAGAS faithfulness
+- unit economics: cost-per-student
+Access (binding, ADR-P-004): a controlled, audited, Quintuple-ONLY service-role
+lane operating ABOVE the RLS boundary, designed into migration 1, never reachable
+from any customer surface. **Open (G5):** the lane's interface, credential
+management, and audit mechanism. Resolve in 3.3.C — highest-precision item.
+### C7 — Escalation  [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope DRAFT, queue PENDING-INPUT G3]
+Tutor emit on abstain (groundable now): `{ session_id, turn_id, abstention_reason,
+query_hash, timestamp }` → escalation queue owned by academy-api (Backend Services).
+Trigger: Blueprint D5 (never leave a student without an answer).
+**Open (G3):** queue schema, states, SLA, mentor-routing, resolution path.
+Resolve in 3.3.D (api spec).
+### C8 — `@academy/contracts` Shared Types  [L2 JSON Schema · published by academy-platform · imported by all · mixed status]
+LOCKED types:
+- **AuditEvent** — per C4 (10 fields).
+- **Citation** — `{ chapter_id, section_heading, source_path }` (the only attribution
+  path in v1; AGF Rule 5).
+- **Chunk** — per C5 canon shape.
+- **TenantContext** — `{ tenant_id, session_id }` (per C9).
+- **ErrorEnvelope** — `{ code, message, retryable: boolean }` (standard across L1 APIs).
+- **Manifest** — per C5.
+- **AssessmentItem (v1)** — defined now per G4 ruling (YAML/JSON standard;
+  section_ref required Phase-1; difficulty/bloom deferred):
+```yaml
+item_id: string            # e.g. T1-C03-MCQ-07
+chapter_id: string         # REQUIRED — mastery mapping
+section_ref: string        # REQUIRED Phase-1 — golden-set grounding
+type: enum                 # mcq | sa
+question_text: string
+options:                   # mcq only
+  - { key: A|B|C|D, text: string }
+correct_option: A|B|C|D    # mcq only — deterministic auto-grade (mastery gate)
+canonical_answer: string   # sa only — revealed model answer (formative, NOT gated)
+difficulty: enum|null      # easy|medium|hard — OPTIONAL, Phase-2
+bloom_level: string|null   # OPTIONAL, Phase-2
+tenant_id: string
+agent_scope: internal-exclude   # apparatus — MUST NEVER enter the Tutor index
+```
+Migration: one-time extract-and-convert of the existing 210 markdown questions
+(7 chapters) into this schema (tracked content task).
+### C9 — Auth / Tenant Propagation  [L3 + L1 cross-cutting · academy-platform → all · LOCKED]
+Supabase Auth session → `tenant_id` bound to every request → Postgres RLS enforces
+isolation at the DB layer before any read/write executes (System-Arch; ADR-P-002).
+Every application table, the C3 pgvector index, and the C4 audit log each carry
+tenant_id per row; RLS applies to vector queries and compliance records alike.
+### C10 — api ↔ admin  [L1 OpenAPI · PHASE-2 SEAM]
+Customer trainer/college portal, tenant-scoped, RLS-bounded. Contract slots
+reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
+## 6. Pending-Input Ledger
+| ID | Gap | Resolver | Target |
+|---|---|---|---|
+| G1 | Eyes→pgvector RLS propagation mechanism | Mano | 3.3.C |
+| G2 | Audit write/respond transactionality + fail-recovery | Mano | 3.3.C |
+| G3 | Escalation queue schema/states/SLA/resolution | api spec | 3.3.D |
+| G4 | Assessment-item schema | Founder | RESOLVED 2026-06-03 (this doc) |
+| G5 | Command cross-tenant lane interface + isolation | Mano | 3.3.C |
+| G6 | Tutor style_mode set + history window | Founder/Claude | 3.3.B follow / 3.3.D |
+## 7. CHANGELOG
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-06-03 | Initial registry. 10 contracts catalogued (C1–C10) across the 3-layer format model. Canon/audit/auth/ingest LOCKED; C1/C2/C7-emit DRAFT; C3/C5-apparatus/C6 PENDING-INPUT. G4 (assessment-item schema) ruled and defined. G1/G2/G5→3.3.C, G3→3.3.D, G6 open. | Anand Ganesan (Founder & MD) |
