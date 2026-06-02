@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0
+version: v1.0.1
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -60,13 +60,18 @@ Open: full schema bodies finalised at 3.3.D (api spec); this is the resource map
 ### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · DRAFT]
 `POST /v1/tutor/turn`
 Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
-style_mode (enum, default "standard" — see G6), history (bounded; see G6) }`
+style_mode (enum: "standard"|"simple"|"exam-prep", default "standard"),
+history (last 3 turns, summaries only — raw text never stored) }`
 Response: `{ decision: "respond"|"abstain"|"error", answer?: string,
 citations?: Citation[], abstention_reason?: "no_chunks"|"low_score"|"scope_out"|"audit_fail",
 audit_ref: turn_id (UUID), escalation_triggered: boolean }`
 Grounding: Tutor-Arch §4.2/§6; System-Arch lifecycle [1]–[7]. The per-turn
 Governance Cycle mapping is INTERNAL to academy-tutor and is not a contract surface.
-Open: G6 (style_mode set, history window).
+Style note: style_mode affects RENDERING ONLY; retrieval is identical across all
+three modes (style is prompt-layer, decoupled from retrieval — faithfulness and
+citation checks run regardless of mode). history carries summaries, never raw
+queries (raw query persists only as query_hash per C4/DPDPA).
+Resolved: G6 (2026-06-03).
 ### C3 — Tutor Retrieval (Eyes → pgvector)  [L3 SQL/RLS · academy-tutor reads academy-platform DB · PENDING-INPUT G1]
 Direct pgvector read — NOT a service (confirmed: System-Arch mermaid; Tutor-Arch §3.2).
 Mechanism: hybrid HNSW cosine (dense) + Postgres BM25 FTS (sparse) → RRF fusion;
@@ -170,8 +175,9 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 | G3 | Escalation queue schema/states/SLA/resolution | api spec | 3.3.D |
 | G4 | Assessment-item schema | Founder | RESOLVED 2026-06-03 (this doc) |
 | G5 | Command cross-tenant lane interface + isolation | Mano | 3.3.C |
-| G6 | Tutor style_mode set + history window | Founder/Claude | 3.3.B follow / 3.3.D |
+| G6 | Tutor style_mode set + history window | Founder | RESOLVED 2026-06-03 (C2) |
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-06-03 | G6 resolved: C2 style_mode = standard|simple|exam-prep (rendering only; retrieval identical), history = last 3 turns summaries-only. Ledger updated. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-03 | Initial registry. 10 contracts catalogued (C1–C10) across the 3-layer format model. Canon/audit/auth/ingest LOCKED; C1/C2/C7-emit DRAFT; C3/C5-apparatus/C6 PENDING-INPUT. G4 (assessment-item schema) ruled and defined. G1/G2/G5→3.3.C, G3→3.3.D, G6 open. | Anand Ganesan (Founder & MD) |
