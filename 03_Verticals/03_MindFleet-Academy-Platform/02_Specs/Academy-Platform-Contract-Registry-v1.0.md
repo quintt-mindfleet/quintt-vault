@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.8
+version: v1.0.9
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -63,6 +63,7 @@ Tenant/identity on every request per the Auth/Tenant contract (C9). Types from
 | gamification | POST /v1/events | pseudonymous events only, no PII (Blueprint D4) |
 | escalation | GET /v1/escalations/{sessionId} · GET /v1/escalations · POST /v1/escalations/{id}/claim · POST /v1/escalations/{id}/resolve | student status; mentor queue + claim + resolve (C7/G3) |
 All C1 endpoint bodies finalised in SPEC-AP-001 §3 (assessment endpoints via SPEC-AE-001 §7).
+Consumer behaviour specified in SPEC-FE-001.
 ### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · Specified]
 `POST /v1/tutor/turn`
 Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
@@ -192,6 +193,7 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.9 | 2026-06-03 | C1: consumer behaviour note added (SPEC-FE-001). | Anand Ganesan (Founder & MD) |
 | v1.0.8 | 2026-06-03 | C5: apparatus delivery interface note added (SPEC-PL-001 §3). C6: header PENDING-INPUT G5 → Specified (isolation lane); metric-views Phase-2; G5 resolved note added (SPEC-DM-001 §10 + SPEC-PL-001 §5); stale Open(G5) body line deleted (resolution stated in G5-resolved note). C9: enforcement layer note added (SPEC-PL-001 §7). Open-line sweep: C4 header + Open(G2) body still stale (G2 resolved in §6; separate packet); C4 header PENDING-INPUT G2 → Specified, Open(G2) line replaced with G2-resolved note (SPEC-DM-001 Opt A / SPEC-AP-001 G2 / SPEC-TU-001 §7,§9); final Open-line sweep = zero across all C-rows. | Anand Ganesan (Founder & MD) |
 | v1.0.7 | 2026-06-03 | C2: style_mode expanded to 6 modes (eli5/conversational/quiz-me added); abstention_reason audit_fail removed (→ decision: error hard-stop, SPEC-TU-001 §9); status DRAFT → Specified. C3: status PENDING-INPUT G1 → Specified; G1 resolved note added (JWT per SPEC-TU-001 §4). C7: emit-envelope DRAFT → Specified; emit behaviour note added (SPEC-TU-001 §8); C7 queue-side G3 stale-status cleared (resolved in SPEC-AP-001 §4); C3 stale Open(G1) line confirmed struck; §6 Pending-Input Ledger swept — resolved gates marked with references. | Anand Ganesan (Founder & MD) |
 | v1.0.6 | 2026-06-03 | C3 Mechanism line rewritten: params (top_k=8/floor=0.70/min=2) promoted to LOCKED launch values per ADR P-003 D-B1; RRF k=60 equal-weight added (D-B2); reranking conflict resolved — Phase-1 RRF only (D-B3); Phase-2 candidate Cohere Rerank; rerank_scores null Phase-1. | Anand Ganesan (Founder & MD) |

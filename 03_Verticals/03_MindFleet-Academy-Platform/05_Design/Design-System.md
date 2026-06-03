@@ -3,7 +3,7 @@ title: "MindFleet Academy — Platform Design System"
 doc_type: Design-System
 id: DS-001
 status: Living
-version: v0.1
+version: v0.2
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -163,7 +163,7 @@ Recurring, reusable components. Each carries a governance rule, not just a look.
 | **Citation chip** | `▣ chapter_id · section_heading`, teal-tint, click-to-expand `source_path`. |
 | **Governance microline** | Faint mono row under tutor answers; teal dot markers. |
 | **Abstention block** | `--surface-2`, 2px `--clay` left border, plain reason + escalation CTA. |
-| **Segmented control** | Style-mode (Standard/Simple/Exam-prep) and assessor score scale. Rendering-only. |
+| **Style-mode selector** | Six modes per SPEC-TU-001 §5; dropdown, five voice/level grouped (standard/simple/exam-prep/eli5/conversational) + quiz-me set apart (SPEC-FE-001 §7). Rendering-only. Assessor score scale retains segmented control. |
 | **Card** | `--surface`, 1px `--line`, `--r-lg`, whisper shadow. The default container. |
 | **KPI card** | Mono label, large `--t-num` number, up/down delta in teal/err. |
 | **Funnel bar** | Horizontal track + teal fill; label + count + %. Drop-off made visible. |
@@ -229,4 +229,5 @@ Eleven surfaces + a thin auth redirect. All share this system.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-06-03 | §6 style-mode selector updated: Segmented control (Standard/Simple/Exam-prep) → dropdown for six modes per SPEC-TU-001 §5 (five voice/level grouped + quiz-me set apart; SPEC-FE-001 §7). Assessor score scale retains segmented control. | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-06-03 | Initial design system extracted from the 11-surface prototype suite. Direction, colour, type, space/motion, governance-UI principles, component patterns, responsive rules, surface inventory. | Anand Ganesan (Founder) |
