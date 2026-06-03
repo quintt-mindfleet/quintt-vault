@@ -3,7 +3,7 @@ title: "Academy Platform — Data Model & RLS (3.3.C)"
 doc_type: Specification
 id: SPEC-DM-001
 status: Accepted
-version: v1.1
+version: v1.2
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -56,7 +56,7 @@ against §10 before the academy-platform build treats it as done.
 ### 3.4 Tutor Runtime
 - sessions(id, tenant_id, user_id, started_at)
 - audit_log(seq_id, session_id, turn_id, query_hash, retrieved_chunk_ids, similarity_scores, model, latency_ms, decision, abstention_reason, timestamp, tenant_id) — C4; APPEND-ONLY; immutable; write-before-respond
-- escalation_queue(id, tenant_id, session_id, turn_id, abstention_reason, query_hash, state, assigned_mentor, created_at, resolved_at) — C7; states/SLA = G3 (3.3.D)
+- escalation_queue(id, tenant_id, session_id, turn_id, abstention_reason, query_hash, state, assigned_mentor, resolution, resolved_by, created_at, resolved_at) — C7/G3; state ∈ open|assigned|resolved|reopened; resolution/resolved_by added migration 0010; states/SLA → SPEC-AP-001 §4.
 - system_errors(id, tenant_id_nullable, context, error_kind, payload, created_at) — APPEND-ONLY; captures audit-write failures + system faults out-of-band (G2)
 - command_read_log(id, command_user, view_or_query, tenant_scope_accessed, read_at) — APPEND-ONLY; audits every command-centre cross-tenant read (G5)
 ### 3.5 Engagement
@@ -79,7 +79,7 @@ mastery-as-derived vs table. Proposed defaults above; adjust if preferred.
 current_user_id() · my_tenants() · my_role(tenant_id) · is_admin(tenant_id) ·
 is_trainer(tenant_id) · is_student(tenant_id) · current_student_id(tenant_id) ·
 is_assessor(tenant_id) — true iff current_user_id() holds an active row in assessor_certifications for tenant_id (D1-A: certification capability, decoupled from base role — a trainer may also be a certified assessor).
-### 4.2 Policy classes (7 classes; each table assigned one)
+### 4.2 Policy classes (8 classes; each table assigned one)
 - **TENANT-READ** (modules, lessons, rubrics): SELECT where tenant_id ∈ my_tenants(); writes = admin/service.
 - **STUDENT-SELF** (progress, attempts, completions, certificates, sessions, student_profile, placement_outcomes; capstone_submissions and viva_records owner-scope): user_id = current_user_id() AND tenant_id ∈ my_tenants(); admin tenant-wide. capstone_submissions and viva_records carry dual scope — owner reads under STUDENT-SELF; assigned-assessor reads/writes governed by ASSESSOR class.
 - **APPEND-ONLY LEDGER** (audit_log, gamification_events, consents, system_errors, command_read_log, student_signals, payments): INSERT = service-role/RPC only; NO UPDATE/DELETE policy ⇒ immutable; SELECT scoped. student_signals and payments additionally permit STUDENT-SELF SELECT on own rows (read-own scope).
@@ -87,6 +87,7 @@ is_assessor(tenant_id) — true iff current_user_id() holds an active row in ass
 - **VECTOR** (chunks): SELECT scoped by tenant_id (RLS on vector queries, P-002) AND agent_scope='tutor' (physical at index-build). Tutor read path = G1.
 - **COMMAND** (cross-tenant read): G5 — §10.
 - **ASSESSOR** (capstone_submissions, viva_records, assessor_assignments): tenant_id ∈ my_tenants() AND is_assessor(tenant_id) AND row is reachable from an assessor_assignments row where assessor_user_id = current_user_id() (ported USING pattern; Distributor-OS-Data-Model-and-RLS-v1.0). Assignment-scoped (D2): an assessor reads only submissions/vivas assigned to them, writes viva_records only for assigned submissions, and reads/updates only their own assignments. assessor_certifications is admin/service managed (SELECT/INSERT/UPDATE by admin; is_assessor() reads via helper) — Tenant & Identity identity-table pattern, outside the named classes.
+- **ESCALATION** (escalation_queue): dual-path, mutable (state transitions permitted; not append-only). Student read path: `tenant_id ∈ my_tenants() AND session_id ∈ (SELECT id FROM sessions WHERE user_id = current_user_id())` — a student reads only escalations whose referenced session belongs to them. Trainer read/write path: `is_trainer(tenant_id) AND tenant_id ∈ my_tenants()` — trainers read all open/assigned tenant-scoped escalations and may write state transitions (claim: `assigned_mentor = current_user_id()`; resolve: `resolved_by = current_user_id()`, assignment-scoped). State machine: open → assigned → resolved; reopened valid (Phase-1: manual). Ported pattern: student/trainer dual-path from STUDENT-SELF precedent; assignment-scoped write discipline from ASSESSOR class (Distributor-OS-Data-Model-and-RLS-v1.0).
 ### 4.3 Policy naming convention (Academy defines; Distributor lacked one)
 `{table}_{role|service}_{operation}[_qualifier]` — e.g. progress_student_select,
 audit_log_service_insert, audit_log_immutable, chunks_tenant_select.
@@ -111,6 +112,7 @@ compensates, Corpus-Boundary). Tutor tenant propagation = G1.
 0007 COMMAND aggregation views + quintuple_command_ro grants + command_read_log (G5)
 0008 assessor_certifications + rubrics (TENANT-READ) + capstone_submissions (APPEND-ONLY versioned) + viva_records (APPEND-ONLY) + assessor_assignments + placement_outcomes (APPEND-ONLY) + is_assessor() helper + ASSESSOR RLS class
 0009 student_profile (STUDENT-SELF) + student_signals (APPEND-ONLY KV, consent-linked) + payments (APPEND-ONLY, provider-agnostic) + ALTER enrollments (add program; status lifecycle + gate invariant) + consent_type values (personalization|comms|governed_record)
+0010 ALTER escalation_queue (ADD resolution text, ADD resolved_by uuid; DEFINE state enum open|assigned|resolved|reopened) + ESCALATION RLS class (dual-path: student read + trainer read/write; mutable)
 ## 8. DECISION-BLOCK G1 — Eyes → pgvector tenant propagation  [DECIDED]
 Problem: academy-tutor is a backend service with NO user JWT; the house auth.uid()
 pattern can't apply directly, and the Distributor "service-role bypasses RLS" lane
@@ -146,6 +148,7 @@ Decision: Option A (Founder, 2026-06-03). Dedicated read-only role quintuple_com
 ## 11. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-06-03 | Additive amendment. G3 schema resolution: ALTER escalation_queue (+resolution text, +resolved_by uuid; state ∈ open|assigned|resolved|reopened; migration 0010). ESCALATION RLS class added (dual-path: student read scoped to own sessions; trainer read/write + assignment-scoped resolve). 27 tables (unchanged); 7→8 classes; 8 helpers (unchanged). | Anand Ganesan (Founder & MD) |
 | v1.1 | 2026-06-03 | Additive amendment (Founder-ruled D1–D6). 0008 assessment: assessor_certifications, rubrics, capstone_submissions (append-only versioned, +ai_use_disclosure), viva_records, assessor_assignments, placement_outcomes; is_assessor() (cert-capability); ASSESSOR class (assignment-scoped). 0009 enrollment/onboarding: student_profile, student_signals (append-only KV, consent-linked), payments (append-only, provider-agnostic); ALTER enrollments (program + status lifecycle + gate invariant); consent_type values defined. 18→27 tables, 6→7 classes, 7→8 helpers, migrations →0009. v1.0 core unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-03 | Locked. G1/G2/G5 ruled Option A (Founder, sole approver): G1 scoped-JWT; G2 own-txn + system_errors; G5 quintuple_command_ro read-only on aggregation views + command_read_log. Status Proposed → Accepted. +2 tables confirmed (system_errors, command_read_log) → 18 tables. | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-06-03 | Proposed. 16 tables / 6 classes (incl. DPDPA consents event log); canonical RLS pattern ported from Distributor + Academy naming convention; migrations 0001–0007; audit + vector tables. G1/G2/G5 framed as CTO decision-blocks; locks to v1.0 on Mano sign-off. | Anand Ganesan (Founder & MD) |

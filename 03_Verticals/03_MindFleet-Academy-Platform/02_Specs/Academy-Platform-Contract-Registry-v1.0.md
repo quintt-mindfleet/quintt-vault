@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.3
+version: v1.0.4
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -48,15 +48,19 @@ Tenant/identity on every request per the Auth/Tenant contract (C9). Types from
 `@academy/contracts` (C8).
 | Resource | Operation | Notes |
 |---|---|---|
-| enrollment | POST /v1/enrollments · GET /v1/enrollments/{id} | enrol; status |
-| modules | GET /v1/modules · GET /v1/modules/{id} | nav tree; content refs |
+| profile | GET /v1/profile · PUT /v1/profile | student_profile own (STUDENT-SELF); onboarding core |
+| signals | POST /v1/signals | append student_signals; consent-gated (personalization) |
+| consents | POST /v1/consents · GET /v1/consents | grant/withdraw events; current-derived (DPDPA) |
+| enrollment | POST /v1/enrollments · GET /v1/enrollments/{id} | enrol (gate: profile + governed_record consent); status |
+| payments | POST /v1/enrollments/{id}/payments · POST /v1/admin/payments/{id}/verify (admin) | student submits claim (submitted); admin verifies (verified) → enrollment active |
+| modules | GET /v1/modules · GET /v1/modules/{id} | nav tree + lessons; content refs |
 | progress | GET /v1/progress · PATCH /v1/progress/{moduleId} | per-module state |
 | mastery | GET /v1/mastery/{moduleId} | 95% gate state (Blueprint D7) |
 | assessment | GET /v1/assessments/{moduleId}/items · POST /v1/assessments/{moduleId}/submit · GET /v1/assessments/{attemptId}/result | MCQ deterministic gate; SA formative (revealed canonical answer, not gated) |
-| certificate | GET /v1/certificates/{enrollmentId} · GET /v1/certificates/verify/{code} | PDF + public verify |
+| certificate | GET /v1/certificates/{enrollmentId} · GET /v1/certificates/verify/{code} | PDF + public verify (no PII) |
 | gamification | POST /v1/events | pseudonymous events only, no PII (Blueprint D4) |
-| escalation | GET /v1/escalations/{sessionId} | student-visible status (queue per C7) |
-Assessment endpoint bodies finalised in SPEC-AE-001 §7 (Assessment Engine, academy-api).
+| escalation | GET /v1/escalations/{sessionId} · GET /v1/escalations · POST /v1/escalations/{id}/claim · POST /v1/escalations/{id}/resolve | student status; mentor queue + claim + resolve (C7/G3) |
+All C1 endpoint bodies finalised in SPEC-AP-001 §3 (assessment endpoints via SPEC-AE-001 §7).
 ### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · DRAFT]
 `POST /v1/tutor/turn`
 Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
@@ -179,6 +183,7 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.4 | 2026-06-03 | C1 expanded: profile, signals, consents, payments rows added; escalation row expanded (mentor endpoints G3); all C1 bodies now finalised in SPEC-AP-001 §3. | Anand Ganesan (Founder & MD) |
 | v1.0.3 | 2026-06-03 | C1 assessment endpoint bodies finalised in SPEC-AE-001 §7; "Open" note resolved. | Anand Ganesan (Founder & MD) |
 | v1.0.2 | 2026-06-03 | Ledger sync: G1/G2/G5 resolved (SPEC-DM-001 v1.0, Option A). 5 of 6 pending-inputs now resolved; G3 (3.3.D), open. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-03 | G6 resolved: C2 style_mode = standard|simple|exam-prep (rendering only; retrieval identical), history = last 3 turns summaries-only. Ledger updated. | Anand Ganesan (Founder & MD) |
