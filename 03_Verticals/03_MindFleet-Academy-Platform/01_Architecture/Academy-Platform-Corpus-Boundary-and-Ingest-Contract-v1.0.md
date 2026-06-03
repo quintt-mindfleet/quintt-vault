@@ -2,7 +2,7 @@
 title: "Academy Platform — Corpus Boundary and Ingest Contract"
 type: vertical-kb
 status: locked
-version: v1.0.1
+version: v1.0.2
 canon_version: v1.0
 last_updated: 2026-06-01
 locked_date: 2026-06-01
@@ -157,7 +157,7 @@ The ingest pipeline MUST implement the following sequence exactly:
 2. **Parse frontmatter** — call `yaml.safe_load()` on each file's frontmatter block. Files that fail YAML parse are **rejected** — logged as `REJECTED: frontmatter-parse-error`; not indexed.
 3. **Apply `agent_scope` gate** — include ONLY files where `agent_scope == "tutor"`. Files where `agent_scope` is absent, `internal-exclude`, or any other value are **excluded**. Do NOT filter on `type` (RF-004). Log each excluded file: `EXCLUDED: <path> agent_scope=<value>`.
 4. **Path guard (secondary)** — as a belt-and-suspenders check, log a warning (not an error) if a file passes the `agent_scope: tutor` gate but its path is outside `03_Verticals/02_MindFleet-Academy/`. This indicates a possible authoring error. The file is still indexed (the frontmatter gate is authoritative), but the path anomaly is flagged in the MANIFEST for Founder review.
-5. **Chunk admitted files** — heading-aware chunker; parameters governed by P-003. The chunker MUST skip the following scaffolding content within an otherwise-permitted document:
+5. **Chunk admitted files** — heading-aware chunker; parameters per [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]: section-anchored, target 512 tokens / 15% overlap / max 768. The chunker MUST skip the following scaffolding content within an otherwise-permitted document:
    - Maintenance notes (e.g., `> **Maintenance note:**`, `> **Note:**` blockquotes flagged as non-teaching content)
    - CHANGELOG sections (final section in every CAS-compliant doc)
    - Canonical-Status blockquotes (the preamble blockquote in CAS-compliant docs carrying `status`, `version`, authoring notes)
@@ -246,5 +246,6 @@ For every T1 canon file indexed, verify that its paired T2 file (if it exists) i
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-06-03 | §Observability step 5 forward-ref resolved: "parameters governed by P-003" → "parameters per [[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]: section-anchored, target 512 tokens / 15% overlap / max 768." | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-01 | **Locked.** Claude gate-review pass — allowlist (fail-closed), RF-004 filter-on-agent_scope-not-type, physical-not-query exclusion, two-consumer split all verified; author-added fail-closed YAML-parse rejection (pipeline step 2), path-guard-as-warning (pipeline step 4), and pairing-integrity check approved and retained. Founder solo-approved 2026-06-01; Mano engineering co-review deferred — solo-approval operating reality; logged here per COP. Forward refs: P-003 (RAG Pipeline ADR) now a committed deliverable; Blueprint D2 wording remediation tracked under GAP-04. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-01 | Initial draft. Closes Q-4 / FLAG-4 (Step-3.1.B packets). Documents: §Intent and §Scope; three-corpus architecture (C1/C2/C3); Allowlist Ingest Contract (RF-004, fail-safe absent-rule, physical-not-query exclusion); Allowlist / Exclusion tables; Two-Consumer Split pattern; Index-build pipeline spec (7 steps); Canon Inheritance (9 claims traced); Verification & Audit (leakage-grep, MANIFEST schema, pairing integrity). parent_document placeholder flagged (Master KB not yet authored). status: draft — awaiting Founder ratification. | Founder via Cowork (build-governance engine) |

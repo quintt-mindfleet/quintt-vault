@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.4
+version: v1.0.7
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -27,6 +27,8 @@ reserves Phase-2 seams so scale is additive, not a retrofit.
 ## 2. Format Model (three layers)
 - **L1 — HTTP service contracts → OpenAPI 3.1** (source of truth). Generates
   client/server stubs and drives the contract tests in academy-infra.
+  L1 OpenAPI is realised as a single `openapi.yaml` SSOT in `@academy/contracts`,
+  with codegen + Swagger UI + CI conformance per ADR P-006.
 - **L2 — Shared data types → `@academy/contracts`**, JSON Schema (canonical) with
   generated TypeScript types. Published from academy-platform; imported by all.
 - **L3 — Direct-DB-access contracts → SQL DDL + RLS-policy specs.** Authored in
@@ -61,31 +63,35 @@ Tenant/identity on every request per the Auth/Tenant contract (C9). Types from
 | gamification | POST /v1/events | pseudonymous events only, no PII (Blueprint D4) |
 | escalation | GET /v1/escalations/{sessionId} · GET /v1/escalations · POST /v1/escalations/{id}/claim · POST /v1/escalations/{id}/resolve | student status; mentor queue + claim + resolve (C7/G3) |
 All C1 endpoint bodies finalised in SPEC-AP-001 §3 (assessment endpoints via SPEC-AE-001 §7).
-### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · DRAFT]
+### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · Specified]
 `POST /v1/tutor/turn`
 Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
-style_mode (enum: "standard"|"simple"|"exam-prep", default "standard"),
-history (last 3 turns, summaries only — raw text never stored) }`
+style_mode (enum: "standard"|"simple"|"exam-prep"|"eli5"|"conversational"|"quiz-me",
+default "standard"), history (last 3 turns, summaries only — raw text never stored) }`
 Response: `{ decision: "respond"|"abstain"|"error", answer?: string,
-citations?: Citation[], abstention_reason?: "no_chunks"|"low_score"|"scope_out"|"audit_fail",
+citations?: Citation[], abstention_reason?: "no_chunks"|"low_score"|"scope_out" (optional),
 audit_ref: turn_id (UUID), escalation_triggered: boolean }`
+Note: audit-write failure → `decision: error` (hard-stop, AGF Rule 1), not an
+abstention — SPEC-TU-001 §9.
 Grounding: Tutor-Arch §4.2/§6; System-Arch lifecycle [1]–[7]. The per-turn
 Governance Cycle mapping is INTERNAL to academy-tutor and is not a contract surface.
 Style note: style_mode affects RENDERING ONLY; retrieval is identical across all
-three modes (style is prompt-layer, decoupled from retrieval — faithfulness and
+six modes (style is prompt-layer, decoupled from retrieval — faithfulness and
 citation checks run regardless of mode). history carries summaries, never raw
 queries (raw query persists only as query_hash per C4/DPDPA).
-Resolved: G6 (2026-06-03).
-### C3 — Tutor Retrieval (Eyes → pgvector)  [L3 SQL/RLS · academy-tutor reads academy-platform DB · PENDING-INPUT G1]
+Provider behaviour specified in SPEC-TU-001. Resolved: G6 (2026-06-03).
+### C3 — Tutor Retrieval (Eyes → pgvector)  [L3 SQL/RLS · academy-tutor reads academy-platform DB · Specified]
 Direct pgvector read — NOT a service (confirmed: System-Arch mermaid; Tutor-Arch §3.2).
-Mechanism: hybrid HNSW cosine (dense) + Postgres BM25 FTS (sparse) → RRF fusion;
-top-k per path = 8; similarity_floor = 0.70; min_chunk_count = 2 (all RAGAS-tunable,
-ADR-P-003). Reranking deferred to v2.
+Mechanism: hybrid HNSW cosine (dense) + Postgres BM25 FTS (sparse) → RRF fusion
+(k = 60, equal dense/sparse weight, ADR P-003 D-B2); top_k per path = 8;
+similarity_floor = 0.70; min_chunk_count = 2 — LOCKED launch values, RAGAS-tunable
+post-launch (ADR P-003 D-B1). No reranking in Phase-1 (RRF only) per ADR P-003 D-B3;
+Phase-2 candidate: Cohere Rerank / cross-encoder; `rerank_scores` null in Phase-1.
 Hard filter: `agent_scope = 'tutor'` (physical exclusion at index-build, fail-closed,
 Corpus-Boundary) AND tenant isolation via RLS.
 Returns chunk rows: `{ chapter_id, section_heading, source_path, tenant_id, content, score }`.
-**Open (G1):** the tenant_id → query RLS-propagation mechanism is unspecified
-(service-role vs JWT claim vs SET LOCAL). Resolve in 3.3.C with Mano.
+G1 resolved — academy-tutor consumes the scoped JWT (TTL 5 min, retrieval-read-only)
+per SPEC-TU-001 §4 / SPEC-DM-001; RLS via auth.uid(), no service-role bypass.
 ### C4 — Audit-Write  [L3 SQL + L2 type · academy-tutor/api → academy-platform · schema LOCKED, semantics PENDING-INPUT G2]
 Per-turn immutable record (Tutor-Arch §6, verbatim):
 | Field | Type | Description |
@@ -129,12 +135,14 @@ Access (binding, ADR-P-004): a controlled, audited, Quintuple-ONLY service-role
 lane operating ABOVE the RLS boundary, designed into migration 1, never reachable
 from any customer surface. **Open (G5):** the lane's interface, credential
 management, and audit mechanism. Resolve in 3.3.C — highest-precision item.
-### C7 — Escalation  [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope DRAFT, queue PENDING-INPUT G3]
+### C7 — Escalation  [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope Specified, queue Specified]
 Tutor emit on abstain (groundable now): `{ session_id, turn_id, abstention_reason,
 query_hash, timestamp }` → escalation queue owned by academy-api (Backend Services).
 Trigger: Blueprint D5 (never leave a student without an answer).
-**Open (G3):** queue schema, states, SLA, mentor-routing, resolution path.
-Resolve in 3.3.D (api spec).
+Emit behaviour per SPEC-TU-001 §8 (fire-and-forget + bounded retry); queue / SLA /
+resolution per SPEC-AP-001 §4.
+G3 resolved — queue schema, states, SLA, mentor-routing, and resolution per
+SPEC-AP-001 §4 (G3.1–G3.6).
 ### C8 — `@academy/contracts` Shared Types  [L2 JSON Schema · published by academy-platform · imported by all · mixed status]
 LOCKED types:
 - **AuditEvent** — per C4 (10 fields).
@@ -174,15 +182,18 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 6. Pending-Input Ledger
 | ID | Gap | Resolver | Target |
 |---|---|---|---|
-| G1 | Eyes→pgvector RLS propagation mechanism | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
+| G1 | Eyes→pgvector RLS propagation mechanism | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 / SPEC-TU-001 §4) |
 | G2 | Audit write/respond transactionality + fail-recovery | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
-| G3 | Escalation queue schema/states/SLA/resolution | api spec | 3.3.D |
+| G3 | Escalation queue schema/states/SLA/resolution | api spec | RESOLVED 2026-06-03 (SPEC-AP-001 §4) |
 | G4 | Assessment-item schema | Founder | RESOLVED 2026-06-03 (this doc) |
 | G5 | Command cross-tenant lane interface + isolation | Founder | RESOLVED 2026-06-03 (SPEC-DM-001 v1.0, Opt A) |
 | G6 | Tutor style_mode set + history window | Founder | RESOLVED 2026-06-03 (C2) |
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.7 | 2026-06-03 | C2: style_mode expanded to 6 modes (eli5/conversational/quiz-me added); abstention_reason audit_fail removed (→ decision: error hard-stop, SPEC-TU-001 §9); status DRAFT → Specified. C3: status PENDING-INPUT G1 → Specified; G1 resolved note added (JWT per SPEC-TU-001 §4). C7: emit-envelope DRAFT → Specified; emit behaviour note added (SPEC-TU-001 §8); C7 queue-side G3 stale-status cleared (resolved in SPEC-AP-001 §4); C3 stale Open(G1) line confirmed struck; §6 Pending-Input Ledger swept — resolved gates marked with references. | Anand Ganesan (Founder & MD) |
+| v1.0.6 | 2026-06-03 | C3 Mechanism line rewritten: params (top_k=8/floor=0.70/min=2) promoted to LOCKED launch values per ADR P-003 D-B1; RRF k=60 equal-weight added (D-B2); reranking conflict resolved — Phase-1 RRF only (D-B3); Phase-2 candidate Cohere Rerank; rerank_scores null Phase-1. | Anand Ganesan (Founder & MD) |
+| v1.0.5 | 2026-06-03 | §2 L1 note added: L1 OpenAPI realised as openapi.yaml SSOT in @academy/contracts, codegen + Swagger UI + CI conformance per ADR P-006. | Anand Ganesan (Founder & MD) |
 | v1.0.4 | 2026-06-03 | C1 expanded: profile, signals, consents, payments rows added; escalation row expanded (mentor endpoints G3); all C1 bodies now finalised in SPEC-AP-001 §3. | Anand Ganesan (Founder & MD) |
 | v1.0.3 | 2026-06-03 | C1 assessment endpoint bodies finalised in SPEC-AE-001 §7; "Open" note resolved. | Anand Ganesan (Founder & MD) |
 | v1.0.2 | 2026-06-03 | Ledger sync: G1/G2/G5 resolved (SPEC-DM-001 v1.0, Option A). 5 of 6 pending-inputs now resolved; G3 (3.3.D), open. | Anand Ganesan (Founder & MD) |
