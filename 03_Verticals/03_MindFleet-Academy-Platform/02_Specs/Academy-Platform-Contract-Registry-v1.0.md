@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.2
+version: v1.0.3
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -56,7 +56,7 @@ Tenant/identity on every request per the Auth/Tenant contract (C9). Types from
 | certificate | GET /v1/certificates/{enrollmentId} · GET /v1/certificates/verify/{code} | PDF + public verify |
 | gamification | POST /v1/events | pseudonymous events only, no PII (Blueprint D4) |
 | escalation | GET /v1/escalations/{sessionId} | student-visible status (queue per C7) |
-Open: full schema bodies finalised at 3.3.D (api spec); this is the resource map.
+Assessment endpoint bodies finalised in SPEC-AE-001 §7 (Assessment Engine, academy-api).
 ### C2 — Tutor Invocation  [L1 OpenAPI · provider: academy-tutor · consumer: academy-api · DRAFT]
 `POST /v1/tutor/turn`
 Request: `{ session_id (UUID), tenant_id (gateway-bound), query (string),
@@ -179,6 +179,7 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-06-03 | C1 assessment endpoint bodies finalised in SPEC-AE-001 §7; "Open" note resolved. | Anand Ganesan (Founder & MD) |
 | v1.0.2 | 2026-06-03 | Ledger sync: G1/G2/G5 resolved (SPEC-DM-001 v1.0, Option A). 5 of 6 pending-inputs now resolved; G3 (3.3.D), open. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-03 | G6 resolved: C2 style_mode = standard|simple|exam-prep (rendering only; retrieval identical), history = last 3 turns summaries-only. Ledger updated. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-03 | Initial registry. 10 contracts catalogued (C1–C10) across the 3-layer format model. Canon/audit/auth/ingest LOCKED; C1/C2/C7-emit DRAFT; C3/C5-apparatus/C6 PENDING-INPUT. G4 (assessment-item schema) ruled and defined. G1/G2/G5→3.3.C, G3→3.3.D, G6 open. | Anand Ganesan (Founder & MD) |
