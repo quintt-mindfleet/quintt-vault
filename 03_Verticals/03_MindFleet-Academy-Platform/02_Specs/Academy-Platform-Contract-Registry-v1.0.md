@@ -3,7 +3,7 @@ title: "Academy Platform — API Contract Registry"
 doc_type: Specification
 id: SPEC-CR-001
 status: Living
-version: v1.0.7
+version: v1.0.8
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -92,7 +92,7 @@ Corpus-Boundary) AND tenant isolation via RLS.
 Returns chunk rows: `{ chapter_id, section_heading, source_path, tenant_id, content, score }`.
 G1 resolved — academy-tutor consumes the scoped JWT (TTL 5 min, retrieval-read-only)
 per SPEC-TU-001 §4 / SPEC-DM-001; RLS via auth.uid(), no service-role bypass.
-### C4 — Audit-Write  [L3 SQL + L2 type · academy-tutor/api → academy-platform · schema LOCKED, semantics PENDING-INPUT G2]
+### C4 — Audit-Write  [L3 SQL + L2 type · academy-tutor/api → academy-platform · schema LOCKED, semantics Specified]
 Per-turn immutable record (Tutor-Arch §6, verbatim):
 | Field | Type | Description |
 |---|---|---|
@@ -109,8 +109,7 @@ Per-turn immutable record (Tutor-Arch §6, verbatim):
 Semantics (LOCKED): write BEFORE response is surfaced. Audit-write failure =
 Rule-1 hard stop — Tutor does not respond; escalate to system error handling
 (Tutor-Arch §6, §4.2; System-Arch [6]).
-**Open (G2):** write/respond transactionality + the audit_fail recovery path
-(the failure itself produces no per-turn log by definition). Resolve in 3.3.C.
+G2 resolved 2026-06-03 — audit written in its own committed transaction (SPEC-DM-001 v1.0 Opt A; SPEC-AP-001 G2; SPEC-TU-001 §7); audit_fail recovery → `decision: error` hard-stop (system_errors + Founder alert) per SPEC-TU-001 §9.
 ### C5 — Ingest / Corpus  [L3 SQL + L2 type · academy-platform /ingest · canon path LOCKED, apparatus path resolved via G4]
 Two-Consumer Split (Corpus-Boundary): Tutor reads canon via the C3 pgvector path;
 Assessment Engine reads apparatus via a separate non-RAG path (direct read by an
@@ -124,7 +123,8 @@ no query-time guard compensates.
 MANIFEST (LOCKED, Corpus-Boundary): build_timestamp, vault_commit, files_indexed[],
 files_excluded[], files_rejected[], path_anomalies[].
 Apparatus → assessment-table shape: defined by the assessment-item schema (C8, G4 ruling).
-### C6 — Cross-Tenant Read (Command Centre)  [L3 SQL/RLS · academy-platform → academy-command · PENDING-INPUT G5]
+Provider behaviour + apparatus delivery interface specified in SPEC-PL-001 §3 (apparatus = direct DB read under APPARATUS RLS by authorised backend service; no separate transport).
+### C6 — Cross-Tenant Read (Command Centre)  [L3 SQL/RLS · academy-platform → academy-command · Specified (isolation lane); metric-views Phase-2]
 The proof surface. Interface = governance-and-business metric aggregation, read-only:
 - adoption: enrollments, active students
 - engagement: sessions, Tutor interactions
@@ -133,8 +133,8 @@ The proof surface. Interface = governance-and-business metric aggregation, read-
 - unit economics: cost-per-student
 Access (binding, ADR-P-004): a controlled, audited, Quintuple-ONLY service-role
 lane operating ABOVE the RLS boundary, designed into migration 1, never reachable
-from any customer surface. **Open (G5):** the lane's interface, credential
-management, and audit mechanism. Resolve in 3.3.C — highest-precision item.
+from any customer surface.
+G5 resolved — `quintuple_command_ro` read-lane + `command_read_log` per SPEC-DM-001 §10; provider behaviour per SPEC-PL-001 §5; C6 metric-views deferred to Phase-2 (command-centre product).
 ### C7 — Escalation  [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope Specified, queue Specified]
 Tutor emit on abstain (groundable now): `{ session_id, turn_id, abstention_reason,
 query_hash, timestamp }` → escalation queue owned by academy-api (Backend Services).
@@ -176,6 +176,7 @@ Supabase Auth session → `tenant_id` bound to every request → Postgres RLS en
 isolation at the DB layer before any read/write executes (System-Arch; ADR-P-002).
 Every application table, the C3 pgvector index, and the C4 audit log each carry
 tenant_id per row; RLS applies to vector queries and compliance records alike.
+Enforcement layer specified in SPEC-PL-001 §7.
 ### C10 — api ↔ admin  [L1 OpenAPI · PHASE-2 SEAM]
 Customer trainer/college portal, tenant-scoped, RLS-bounded. Contract slots
 reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
@@ -191,6 +192,7 @@ reserved Day-0 (stub types in `@academy/contracts`); bodies authored in Phase 2.
 ## 7. CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.8 | 2026-06-03 | C5: apparatus delivery interface note added (SPEC-PL-001 §3). C6: header PENDING-INPUT G5 → Specified (isolation lane); metric-views Phase-2; G5 resolved note added (SPEC-DM-001 §10 + SPEC-PL-001 §5); stale Open(G5) body line deleted (resolution stated in G5-resolved note). C9: enforcement layer note added (SPEC-PL-001 §7). Open-line sweep: C4 header + Open(G2) body still stale (G2 resolved in §6; separate packet); C4 header PENDING-INPUT G2 → Specified, Open(G2) line replaced with G2-resolved note (SPEC-DM-001 Opt A / SPEC-AP-001 G2 / SPEC-TU-001 §7,§9); final Open-line sweep = zero across all C-rows. | Anand Ganesan (Founder & MD) |
 | v1.0.7 | 2026-06-03 | C2: style_mode expanded to 6 modes (eli5/conversational/quiz-me added); abstention_reason audit_fail removed (→ decision: error hard-stop, SPEC-TU-001 §9); status DRAFT → Specified. C3: status PENDING-INPUT G1 → Specified; G1 resolved note added (JWT per SPEC-TU-001 §4). C7: emit-envelope DRAFT → Specified; emit behaviour note added (SPEC-TU-001 §8); C7 queue-side G3 stale-status cleared (resolved in SPEC-AP-001 §4); C3 stale Open(G1) line confirmed struck; §6 Pending-Input Ledger swept — resolved gates marked with references. | Anand Ganesan (Founder & MD) |
 | v1.0.6 | 2026-06-03 | C3 Mechanism line rewritten: params (top_k=8/floor=0.70/min=2) promoted to LOCKED launch values per ADR P-003 D-B1; RRF k=60 equal-weight added (D-B2); reranking conflict resolved — Phase-1 RRF only (D-B3); Phase-2 candidate Cohere Rerank; rerank_scores null Phase-1. | Anand Ganesan (Founder & MD) |
 | v1.0.5 | 2026-06-03 | §2 L1 note added: L1 OpenAPI realised as openapi.yaml SSOT in @academy/contracts, codegen + Swagger UI + CI conformance per ADR P-006. | Anand Ganesan (Founder & MD) |
