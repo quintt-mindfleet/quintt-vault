@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindFleet Academy · Onboarding — Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;450;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F6F2;--surface:#FFFFFF;--surface-2:#FCFBF8;--ink:#1B1B19;--ink-soft:#55534D;--ink-faint:#908D85;
+  --line:#E7E4DC;--line-soft:#EFEDE6;--accent:#11635B;--accent-deep:#0B4A44;--accent-tint:#E7F0EE;--accent-line:#CFE2DE;
+  --clay:#9A6A43;--gold:#B08A3E;
+  --sans:'Hanken Grotesk',-apple-system,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+  --t-xs:clamp(.69rem,.66rem + .15vw,.74rem);--t-sm:clamp(.8rem,.77rem + .18vw,.86rem);
+  --t-base:clamp(.94rem,.9rem + .22vw,1.0rem);--t-lg:clamp(1.05rem,1rem + .3vw,1.2rem);
+  --t-xl:clamp(1.35rem,1.15rem + .8vw,1.7rem);--r-sm:8px;--r-md:12px;--r-lg:18px;--r-pill:100px;
+  --ease:cubic-bezier(.22,.61,.36,1);--shadow:0 1px 2px rgba(27,27,25,.04),0 14px 40px -20px rgba(27,27,25,.22);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:var(--t-base);line-height:1.55;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100dvh;display:flex;flex-direction:column;
+  background-image:radial-gradient(rgba(27,27,25,.018) .5px,transparent .5px);background-size:7px 7px}
+.head{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,5vw,40px);border-bottom:1px solid var(--line)}
+.brand{display:flex;flex-direction:column;line-height:1.1;margin-right:auto}
+.brand b{font-weight:600;font-size:var(--t-sm);letter-spacing:-.02em}.brand span{font-size:var(--t-xs);color:var(--ink-faint)}
+.savedot{font-family:var(--mono);font-size:10px;color:var(--ink-faint)}
+
+.stage{flex:1;display:grid;place-items:center;padding:clamp(20px,5vw,48px) clamp(16px,5vw,40px)}
+.card{width:100%;max-width:560px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:hidden}
+.prog{display:flex;gap:6px;padding:16px 20px 0}
+.prog i{flex:1;height:4px;border-radius:99px;background:var(--line-soft)}.prog i.on{background:var(--accent)}
+.body{padding:clamp(20px,4vw,30px)}
+.step{display:none;animation:rise .4s var(--ease)}.step.on{display:block}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sn{font-family:var(--mono);font-size:var(--t-xs);color:var(--accent);letter-spacing:.05em;text-transform:uppercase}
+h1{font-size:var(--t-xl);font-weight:600;letter-spacing:-.03em;margin:8px 0 6px;line-height:1.15}
+.sub{color:var(--ink-soft);margin-bottom:20px}
+.why{font-size:var(--t-xs);color:var(--ink-faint);font-family:var(--mono);background:var(--surface-2);border:1px solid var(--line-soft);border-radius:var(--r-sm);padding:8px 11px;margin-bottom:18px;line-height:1.5;display:flex;gap:8px}
+.why::before{content:"ⓘ";color:var(--accent)}
+
+.field{margin-bottom:16px}.field label{display:block;font-weight:600;font-size:var(--t-sm);margin-bottom:7px}
+.opt{font-weight:400;color:var(--ink-faint);font-family:var(--mono);font-size:10px}
+input.txt,select{width:100%;border:1px solid var(--line);border-radius:var(--r-md);padding:12px 14px;font-family:var(--sans);font-size:var(--t-base);color:var(--ink);outline:0;background:var(--surface-2)}
+input.txt:focus,select:focus{border-color:var(--accent-line);box-shadow:0 0 0 3px rgba(17,99,91,.07);background:var(--surface)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:var(--t-sm);border:1px solid var(--line);background:var(--surface);border-radius:var(--r-pill);padding:9px 15px;cursor:pointer;transition:.15s var(--ease)}
+.chip.on{border-color:var(--accent);background:var(--accent-tint);color:var(--accent-deep);font-weight:500}
+.scale{display:flex;gap:7px;margin-top:4px}
+.scale button{flex:1;border:1px solid var(--line);background:var(--surface);border-radius:var(--r-sm);padding:10px 4px;font-size:var(--t-xs);color:var(--ink-soft);cursor:pointer;transition:.15s var(--ease)}
+.scale button.on{border-color:var(--accent);background:var(--accent-tint);color:var(--accent-deep);font-weight:600}
+.scale .lab{display:flex;justify-content:space-between;font-family:var(--mono);font-size:9.5px;color:var(--ink-faint);margin-top:5px}
+
+/* age + consent */
+.confirm{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:var(--r-md);padding:14px;cursor:pointer;background:var(--surface-2)}
+.confirm.on{border-color:var(--accent);background:var(--accent-tint)}
+.confirm .bx{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line);flex:none;display:grid;place-items:center;color:#fff;font-size:12px}
+.confirm.on .bx{background:var(--accent);border-color:var(--accent)}
+.confirm p{font-size:var(--t-sm)}.confirm p b{font-weight:600}
+.consent{display:flex;gap:13px;padding:14px 0;border-bottom:1px solid var(--line-soft)}
+.consent:last-of-type{border:0}
+.tg{width:42px;height:24px;border-radius:99px;background:var(--line);flex:none;position:relative;cursor:pointer;transition:.2s var(--ease)}
+.tg::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s var(--ease);box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tg.on{background:var(--accent)}.tg.on::after{left:21px}
+.consent .ct b{font-weight:600;font-size:var(--t-sm);display:block}.consent .ct span{font-size:var(--t-xs);color:var(--ink-soft)}
+.consent .req{font-family:var(--mono);font-size:9px;color:var(--clay)}
+.revoke{font-family:var(--mono);font-size:var(--t-xs);color:var(--ink-faint);margin-top:14px;line-height:1.6}
+
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px clamp(20px,4vw,30px);border-top:1px solid var(--line);background:var(--surface-2)}
+.btn{background:var(--accent);color:#fff;border:0;font-family:var(--sans);font-weight:600;font-size:var(--t-sm);padding:11px 20px;border-radius:var(--r-pill);cursor:pointer;transition:.2s var(--ease)}
+.btn:hover{background:var(--accent-deep)}.btn:disabled{opacity:.4;cursor:not-allowed}
+.back{background:transparent;border:0;color:var(--ink-soft);font-family:var(--sans);font-size:var(--t-sm);font-weight:500;cursor:pointer}
+.gate{text-align:center}.gate .ic{width:54px;height:54px;border-radius:14px;background:var(--accent-tint);border:1px solid var(--accent-line);color:var(--accent-deep);display:grid;place-items:center;font-size:24px;margin:0 auto 16px}
+@media(max-width:480px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="head"><div class="brand"><b>MindFleet Academy</b><span>Set up your account</span></div><span class="savedot">⬡ saved · resume anytime</span></header>
+
+<main class="stage">
+  <div class="card">
+    <div class="prog" id="prog"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+    <div class="body">
+
+      <!-- 1 · welcome + 18+ -->
+      <section class="step on" data-step="0">
+        <div class="sn">Step 1 of 5</div><h1>Welcome to the Academy</h1>
+        <p class="sub">A few quick questions so your experience — and one day your Tutor — fits you. You can skip the optional ones.</p>
+        <label class="confirm on" id="age"><span class="bx">✓</span><p><b>I confirm I am 18 or older.</b> The Academy is open to adults only in this phase.</p></label>
+      </section>
+
+      <!-- 2 · about you -->
+      <section class="step" data-step="1">
+        <div class="sn">Step 2 of 5 · About you</div><h1>Where are you coming from?</h1>
+        <div class="why">We use this to tailor examples and orient your programme. Required fields only.</div>
+        <div class="field"><label>Institution / Organisation</label><input class="txt" placeholder="e.g. Shanmuga Industries Arts &amp; Science College"></div>
+        <div class="row">
+          <div class="field"><label>Stream / Degree</label><input class="txt" placeholder="e.g. B.Sc Computer Science"></div>
+          <div class="field"><label>Year</label><select><option>First</option><option>Second</option><option selected>Third</option><option>Final</option><option>Graduated</option></select></div>
+        </div>
+        <div class="field"><label>You are a… </label>
+          <div class="chips"><span class="chip on">Student</span><span class="chip">Working professional</span><span class="chip">Faculty</span><span class="chip">Other</span></div>
+        </div>
+      </section>
+
+      <!-- 3 · starting point (signal) -->
+      <section class="step" data-step="2">
+        <div class="sn">Step 3 of 5 · Your starting point <span class="opt">· optional</span></div><h1>How familiar are you, today?</h1>
+        <div class="why">This powers your future personal Tutor — it'll start at the right level instead of guessing. Used only with your consent (next step).</div>
+        <div class="field"><label>Using AI tools</label><div class="scale"><button>New</button><button class="on">Some</button><button>Confident</button><button>Expert</button></div></div>
+        <div class="field"><label>Programming</label><div class="scale"><button class="on">New</button><button>Some</button><button>Confident</button><button>Expert</button></div></div>
+        <div class="field"><label>Governance / compliance</label><div class="scale"><button>New</button><button class="on">Some</button><button>Confident</button><button>Expert</button></div></div>
+      </section>
+
+      <!-- 4 · goals + prefs (signals) -->
+      <section class="step" data-step="3">
+        <div class="sn">Step 4 of 5 · Goals &amp; preferences <span class="opt">· optional</span></div><h1>What are you here for?</h1>
+        <div class="why">Future signal — lets your Tutor draw examples from domains you care about and frame concepts toward your goal.</div>
+        <div class="field"><label>Primary goal</label><div class="chips"><span class="chip on">Placement</span><span class="chip">Upskilling</span><span class="chip">Academic credit</span><span class="chip">Career switch</span><span class="chip">Curiosity</span></div></div>
+        <div class="field"><label>Domains you care about</label><div class="chips"><span class="chip on">Finance</span><span class="chip">Healthcare</span><span class="chip on">Retail / commerce</span><span class="chip">Govtech</span><span class="chip">Manufacturing</span></div></div>
+        <div class="row">
+          <div class="field"><label>Target role <span class="opt">optional</span></label><input class="txt" placeholder="e.g. AI Governance Analyst"></div>
+          <div class="field"><label>Preferred language</label><select><option selected>English</option><option>தமிழ் Tamil</option><option>English + Tamil</option></select></div>
+        </div>
+      </section>
+
+      <!-- 5 · consent -->
+      <section class="step" data-step="4">
+        <div class="sn">Step 5 of 5 · Your data</div><h1>You decide what we use</h1>
+        <div class="why">We practice the governance we teach: stated purpose, your consent, and you can change any of this anytime.</div>
+        <div class="consent"><span class="tg on" data-c></span><div class="ct"><b>Personalise my learning &amp; Tutor</b><span>Use my starting point, goals and preferences to adapt content and my future personal Tutor.</span></div></div>
+        <div class="consent"><span class="tg" data-c></span><div class="ct"><b>Send me programme updates</b><span>Cohort reminders, deadlines, results. <span class="req">optional</span></span></div></div>
+        <div class="consent"><span class="tg on" data-c></span><div class="ct"><b>Keep a governed record of my learning</b><span>Audited progress, capstone and viva — required to issue a verifiable certificate. <span class="req">required for certification</span></span></div></div>
+        <p class="revoke">⬡ You can withdraw any consent from your settings at any time. We never collect sensitive personal data, and we don't sell or share your data. Stored under your tenant with row-level isolation.</p>
+      </section>
+
+    </div>
+    <div class="nav">
+      <button class="back" id="back" style="visibility:hidden">← Back</button>
+      <button class="btn" id="next">Continue</button>
+    </div>
+  </div>
+</main>
+
+<script>
+let i=0;const steps=document.querySelectorAll('.step'),dots=document.querySelectorAll('#prog i'),
+  back=document.getElementById('back'),next=document.getElementById('next');
+function render(){steps.forEach((s,n)=>s.classList.toggle('on',n===i));dots.forEach((d,n)=>d.classList.toggle('on',n<=i));
+  back.style.visibility=i===0?'hidden':'visible';next.textContent=i===steps.length-1?'Finish & continue to plan →':'Continue';}
+next.addEventListener('click',()=>{if(i<steps.length-1){i++;render();}else{document.querySelector('.body').innerHTML=
+  '<section class="step on gate"><div class="ic">✓</div><div class="sn">Onboarding complete</div><h1>You\'re set, Arjun.</h1><p class="sub">Your profile is saved and governed. Enrollment unlocks now — choose your plan to continue.</p><button class="btn" style="margin-top:6px">Choose your plan →</button></section>';
+  document.querySelector('.nav').style.display='none';dots.forEach(d=>d.classList.add('on'));}});
+back.addEventListener('click',()=>{if(i>0){i--;render();}});
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
+  const multi=c.closest('.field').querySelector('label').textContent.includes('Domains');
+  if(!multi)c.parentElement.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.toggle('on');}));
+document.querySelectorAll('.scale button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');}));
+document.querySelectorAll('.tg').forEach(t=>t.addEventListener('click',()=>t.classList.toggle('on')));
+document.getElementById('age').addEventListener('click',function(){this.classList.toggle('on');});
+</script>
+</body>
+</html>

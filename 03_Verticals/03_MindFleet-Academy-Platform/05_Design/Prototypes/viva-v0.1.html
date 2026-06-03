@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindFleet Academy · Viva — Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;450;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F6F2;--surface:#FFFFFF;--surface-2:#FCFBF8;--ink:#1B1B19;--ink-soft:#55534D;--ink-faint:#908D85;
+  --line:#E7E4DC;--line-soft:#EFEDE6;--accent:#11635B;--accent-deep:#0B4A44;--accent-tint:#E7F0EE;--accent-line:#CFE2DE;
+  --clay:#9A6A43;--gold:#B08A3E;--rec:#A23B32;
+  --sans:'Hanken Grotesk',-apple-system,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+  --t-xs:clamp(.69rem,.66rem + .15vw,.74rem);--t-sm:clamp(.8rem,.77rem + .18vw,.86rem);
+  --t-base:clamp(.94rem,.9rem + .22vw,1.0rem);--t-lg:clamp(1.05rem,1rem + .3vw,1.2rem);
+  --t-xl:clamp(1.35rem,1.15rem + .8vw,1.7rem);--r-sm:8px;--r-md:12px;--r-lg:18px;--r-pill:100px;
+  --ease:cubic-bezier(.22,.61,.36,1);--shadow:0 1px 2px rgba(27,27,25,.04),0 10px 30px -16px rgba(27,27,25,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:var(--t-base);line-height:1.6;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100dvh;
+  background-image:radial-gradient(rgba(27,27,25,.018) .5px,transparent .5px);background-size:7px 7px}
+.head{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;padding:13px clamp(16px,5vw,40px);
+  background:rgba(247,246,242,.82);backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.brand{display:flex;flex-direction:column;line-height:1.1;margin-right:auto}
+.brand b{font-weight:600;font-size:var(--t-sm);letter-spacing:-.02em}.brand span{font-size:var(--t-xs);color:var(--ink-faint)}
+.gate{font-family:var(--mono);font-size:11px;font-weight:500;color:var(--gold);background:#F6EFDF;border:1px solid #E8D9B4;padding:5px 11px;border-radius:var(--r-pill)}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(22px,4vw,40px) clamp(16px,5vw,40px) 80px}
+.turn{opacity:0;transform:translateY(10px);animation:rise .6s var(--ease) forwards}
+.d1{animation-delay:.04s}.d2{animation-delay:.16s}.d3{animation-delay:.28s}
+@keyframes rise{to{opacity:1;transform:none}}
+h1{font-size:var(--t-xl);font-weight:600;letter-spacing:-.03em}.lede{color:var(--ink-soft);margin-top:6px;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(16px,2.5vw,24px);align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(18px,2.6vw,24px);box-shadow:0 1px 2px rgba(27,27,25,.03)}
+.card h3{font-size:var(--t-lg);font-weight:600;letter-spacing:-.02em;margin-bottom:14px}
+
+/* session panel */
+.stage{background:var(--ink);color:#EDEBE5;border-color:var(--ink);position:relative;overflow:hidden}
+.stage .scr{aspect-ratio:16/10;border-radius:var(--r-md);background:radial-gradient(circle at 50% 40%,#23231f,#141412);
+  display:grid;place-items:center;border:1px solid #2c2c27;position:relative;margin-bottom:16px}
+.stage .scr .av{width:64px;height:64px;border-radius:50%;background:linear-gradient(150deg,var(--accent),var(--accent-deep));display:grid;place-items:center;color:#fff;font-family:var(--mono);font-size:18px}
+.recdot{position:absolute;top:12px;left:12px;display:inline-flex;gap:7px;align-items:center;font-family:var(--mono);font-size:10px;color:#E7B6B0}
+.recdot b{width:8px;height:8px;border-radius:50%;background:var(--rec);animation:blink 1.4s steps(2) infinite}
+@keyframes blink{50%{opacity:.25}}
+.timer{position:absolute;top:12px;right:12px;font-family:var(--mono);font-size:11px;color:#C9C6BD}
+.who{display:flex;align-items:center;gap:11px;margin-bottom:14px}
+.who .a{width:34px;height:34px;border-radius:9px;background:#2a2a25;display:grid;place-items:center;color:#EDEBE5;font-family:var(--mono);font-size:12px}
+.who b{font-size:var(--t-sm)}.who span{font-family:var(--mono);font-size:10px;color:#9d9a91;display:block}
+.ctrls{display:flex;gap:10px}
+.ctrls button{flex:1;border:0;border-radius:var(--r-pill);padding:12px;font-family:var(--sans);font-weight:600;font-size:var(--t-sm);cursor:pointer}
+.ctrls .end{background:var(--rec);color:#fff}.ctrls .mute{background:#2a2a25;color:#EDEBE5}
+
+/* meta */
+.meta li{display:flex;justify-content:space-between;gap:12px;font-size:var(--t-sm);padding:11px 0;border-bottom:1px solid var(--line-soft)}
+.meta li:last-child{border:0}.meta li span{color:var(--ink-faint);font-family:var(--mono);font-size:var(--t-xs)}
+.meta li b{font-weight:600;text-align:right}
+.badge{display:inline-flex;gap:6px;align-items:center;font-family:var(--mono);font-size:10px;color:var(--accent-deep);background:var(--accent-tint);border:1px solid var(--accent-line);padding:4px 9px;border-radius:var(--r-pill)}
+
+/* rubric */
+.rubric li{display:flex;flex-direction:column;gap:3px;padding:12px 0;border-bottom:1px solid var(--line-soft)}
+.rubric li:last-child{border:0}
+.rubric .top{display:flex;justify-content:space-between;gap:10px}
+.rubric b{font-weight:600;font-size:var(--t-sm)}.rubric em{font-style:normal;font-family:var(--mono);font-size:var(--t-xs);color:var(--accent-deep)}
+.rubric span{font-size:var(--t-xs);color:var(--ink-soft)}
+.govrow{font-family:var(--mono);font-size:11px;color:var(--ink-faint);margin-top:16px;padding-top:14px;border-top:1px solid var(--line-soft);display:flex;gap:14px;flex-wrap:wrap}
+.govrow i{font-style:normal;display:inline-flex;gap:6px;align-items:center}.govrow i::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}
+@media(max-width:780px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="head">
+  <div class="brand"><b>MindFleet Academy</b><span>Viva · Defend your governance design</span></div>
+  <div class="gate">★ Credential gate</div>
+</header>
+
+<main class="wrap">
+  <div class="turn d1"><h1>Your viva is ready</h1><p class="lede">A recorded oral defense of your capstone, scored against the rubric below by a certified assessor. You can see exactly what you'll be assessed on — nothing is hidden.</p></div>
+
+  <div class="grid">
+    <section class="card stage turn d1">
+      <div class="scr"><span class="recdot"><b></b>REC</span><span class="timer">00:00 / ~15 min</span><div class="av">AR</div></div>
+      <div class="who"><div class="a">SR</div><div><b>Sharmila R.</b><span>Certified master-assessor · Assessor ID MA-014</span></div></div>
+      <div class="ctrls"><button class="mute">Test mic &amp; camera</button><button class="end" style="background:var(--accent)">Start viva</button></div>
+    </section>
+
+    <aside style="display:flex;flex-direction:column;gap:clamp(16px,2.5vw,24px)">
+      <section class="card turn d2">
+        <h3>Session</h3>
+        <ul class="meta">
+          <li><span>capstone</span><b>The autonomous refund agent</b></li>
+          <li><span>format</span><b>Recorded · ~15 min</b></li>
+          <li><span>assessor</span><b>Certified master-assessor</b></li>
+          <li><span>record</span><b><span class="badge">⬡ governed &amp; auditable</span></b></li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <section class="card turn d3" style="margin-top:clamp(16px,2.5vw,24px)">
+    <h3>The published rubric — what you'll be scored on</h3>
+    <ul class="rubric">
+      <li><div class="top"><b>Five-stage mapping</b><em>30%</em></div><span>Design is correctly mapped across Draft, Approve, Execute &amp; Monitor, Audit, Learn.</span></li>
+      <li><div class="top"><b>Monitoring catches the deviation</b><em>25%</em></div><span>The proposed monitoring would have surfaced the ₹4L before Audit.</span></li>
+      <li><div class="top"><b>Audit + Learn loop</b><em>20%</em></div><span>Produces a concrete, defensible week-two change.</span></li>
+      <li><div class="top"><b>Governed AI-use</b><em>15%</em></div><span>Disclosed AI use was verified, corrected, and governed — not blindly accepted.</span></li>
+      <li><div class="top"><b>Defense under questioning</b><em>10%</em></div><span>Reasoning holds up when probed live.</span></li>
+    </ul>
+    <div class="govrow"><i>recorded</i><i>scored against a published rubric</i><i>certified assessor</i><i>auditable record</i></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindFleet Academy · Payment — Prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;450;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F6F2;--surface:#FFFFFF;--surface-2:#FCFBF8;--ink:#1B1B19;--ink-soft:#55534D;--ink-faint:#908D85;
+  --line:#E7E4DC;--line-soft:#EFEDE6;--accent:#11635B;--accent-deep:#0B4A44;--accent-tint:#E7F0EE;--accent-line:#CFE2DE;--gold:#B08A3E;
+  --sans:'Hanken Grotesk',-apple-system,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;
+  --t-xs:clamp(.69rem,.66rem + .15vw,.74rem);--t-sm:clamp(.8rem,.77rem + .18vw,.86rem);
+  --t-base:clamp(.94rem,.9rem + .22vw,1.0rem);--t-lg:clamp(1.05rem,1rem + .3vw,1.2rem);
+  --t-xl:clamp(1.3rem,1.1rem + .8vw,1.6rem);--r-sm:8px;--r-md:12px;--r-lg:18px;--r-pill:100px;
+  --ease:cubic-bezier(.22,.61,.36,1);--shadow:0 1px 2px rgba(27,27,25,.04),0 14px 40px -20px rgba(27,27,25,.20);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:var(--t-base);line-height:1.55;
+  -webkit-font-smoothing:antialiased;letter-spacing:-.01em;min-height:100dvh;
+  background-image:radial-gradient(rgba(27,27,25,.018) .5px,transparent .5px);background-size:7px 7px}
+.head{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,5vw,40px);border-bottom:1px solid var(--line)}
+.brand{display:flex;flex-direction:column;line-height:1.1;margin-right:auto}
+.brand b{font-weight:600;font-size:var(--t-sm);letter-spacing:-.02em}.brand span{font-size:var(--t-xs);color:var(--ink-faint)}
+.wrap{max-width:880px;margin:0 auto;padding:clamp(22px,4vw,40px) clamp(16px,5vw,40px) 80px}
+.turn{opacity:0;transform:translateY(10px);animation:rise .6s var(--ease) forwards}@keyframes rise{to{opacity:1;transform:none}}
+
+/* state machine strip */
+.flow{display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-bottom:24px;flex-wrap:wrap}
+.flow b{padding:5px 10px;border:1px solid var(--line);border-radius:var(--r-pill);font-weight:400;background:var(--surface)}
+.flow b.done{background:var(--accent-tint);border-color:var(--accent-line);color:var(--accent-deep)}
+.flow b.cur{background:var(--ink);border-color:var(--ink);color:#F4F3EF}
+.flow .ar{color:var(--line)}
+
+h1{font-size:var(--t-xl);font-weight:600;letter-spacing:-.03em;margin-bottom:4px}
+.precond{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:var(--t-xs);color:var(--accent-deep);background:var(--accent-tint);border:1px solid var(--accent-line);padding:6px 12px;border-radius:var(--r-pill);margin-bottom:22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.5vw,22px);align-items:start}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(18px,2.6vw,24px);box-shadow:0 1px 2px rgba(27,27,25,.03)}
+.card h3{font-size:var(--t-sm);font-weight:600;font-family:var(--mono);letter-spacing:.03em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:14px}
+
+/* order summary */
+.line{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:var(--t-sm)}
+.line span{color:var(--ink-soft)}.line.tot{border:0;padding-top:14px;font-size:var(--t-lg);font-weight:600}
+.line.tot .a{font-family:var(--mono)}
+
+/* QR */
+.qr{display:grid;place-items:center;text-align:center}
+.qrbox{width:170px;height:170px;border-radius:var(--r-md);border:1px solid var(--line);background:#fff;display:grid;place-items:center;margin-bottom:12px;position:relative;overflow:hidden}
+.qrbox svg{width:140px;height:140px}
+.upi{font-family:var(--mono);font-size:var(--t-sm);color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-pill);padding:8px 14px}
+.qr .h{font-size:var(--t-xs);color:var(--ink-faint);margin-top:10px}
+
+/* confirm */
+.field{margin-top:6px}.field label{display:block;font-weight:600;font-size:var(--t-sm);margin-bottom:7px}
+.field input{width:100%;border:1px solid var(--line);border-radius:var(--r-md);padding:12px 14px;font-family:var(--mono);font-size:var(--t-sm);outline:0;background:var(--surface-2)}
+.field input:focus{border-color:var(--accent-line);box-shadow:0 0 0 3px rgba(17,99,91,.07);background:var(--surface)}
+.upload{margin-top:12px;display:flex;gap:9px;align-items:center;font-family:var(--mono);font-size:var(--t-xs);color:var(--accent-deep);border:1px dashed var(--accent-line);border-radius:var(--r-md);padding:11px 13px;cursor:pointer;background:var(--accent-tint)}
+.btn{width:100%;margin-top:16px;background:var(--accent);color:#fff;border:0;font-family:var(--sans);font-weight:600;font-size:var(--t-sm);padding:13px;border-radius:var(--r-pill);cursor:pointer;transition:.2s var(--ease)}
+.btn:hover{background:var(--accent-deep)}
+.manual{font-family:var(--mono);font-size:10px;color:var(--ink-faint);margin-top:14px;line-height:1.6;border-top:1px solid var(--line-soft);padding-top:12px}
+.manual b{color:var(--ink-soft)}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="head"><div class="brand"><b>MindFleet Academy</b><span>Complete enrollment</span></div></header>
+<main class="wrap">
+
+  <div class="flow turn">
+    <b class="done">account ✓</b><span class="ar">→</span><b class="done">onboarding ✓</b><span class="ar">→</span><b class="done">plan ✓</b><span class="ar">→</span><b class="cur">payment</b><span class="ar">→</span><b>verified</b><span class="ar">→</span><b>active</b>
+  </div>
+
+  <div class="turn"><h1>Pay to activate your enrollment</h1>
+  <div class="precond">✓ onboarding complete — enrollment is unlocked</div></div>
+
+  <div class="grid">
+    <section class="card turn">
+      <h3>Order summary</h3>
+      <div class="line"><span>Programme</span><b>Applied Governance · Tier 2</b></div>
+      <div class="line"><span>Cohort</span><b>Foundations 2026 · Jul</b></div>
+      <div class="line"><span>Certificate</span><b>Co-branded · verifiable</b></div>
+      <div class="line tot"><span>Total</span><span class="a">₹2,500</span></div>
+      <p class="manual"><b>Phase-1 · manual UPI.</b> This is one payment provider behind a provider-agnostic enrollment flow — a UPI gateway will slot in here later with no change to your journey.</p>
+    </section>
+
+    <section class="card turn">
+      <h3>Pay via UPI</h3>
+      <div class="qr">
+        <div class="qrbox">
+          <svg viewBox="0 0 100 100" shape-rendering="crispEdges"><rect width="100" height="100" fill="#fff"/>
+            <g fill="#1B1B19"><rect x="6" y="6" width="22" height="22"/><rect x="12" y="12" width="10" height="10" fill="#fff"/><rect x="14" y="14" width="6" height="6" fill="#1B1B19"/>
+            <rect x="72" y="6" width="22" height="22"/><rect x="78" y="12" width="10" height="10" fill="#fff"/><rect x="80" y="14" width="6" height="6"/>
+            <rect x="6" y="72" width="22" height="22"/><rect x="12" y="78" width="10" height="10" fill="#fff"/><rect x="14" y="80" width="6" height="6"/>
+            <rect x="36" y="8" width="4" height="4"/><rect x="44" y="8" width="4" height="4"/><rect x="52" y="12" width="4" height="4"/><rect x="60" y="8" width="4" height="4"/>
+            <rect x="8" y="36" width="4" height="4"/><rect x="16" y="40" width="4" height="4"/><rect x="8" y="48" width="4" height="4"/><rect x="8" y="60" width="4" height="4"/>
+            <rect x="36" y="36" width="4" height="4"/><rect x="44" y="40" width="4" height="4"/><rect x="52" y="36" width="4" height="4"/><rect x="60" y="44" width="4" height="4"/><rect x="40" y="48" width="4" height="4"/><rect x="48" y="52" width="4" height="4"/><rect x="56" y="56" width="4" height="4"/><rect x="36" y="60" width="4" height="4"/>
+            <rect x="72" y="40" width="4" height="4"/><rect x="80" y="48" width="4" height="4"/><rect x="88" y="44" width="4" height="4"/><rect x="72" y="56" width="4" height="4"/><rect x="84" y="60" width="4" height="4"/>
+            <rect x="40" y="72" width="4" height="4"/><rect x="52" y="76" width="4" height="4"/><rect x="60" y="72" width="4" height="4"/><rect x="72" y="76" width="4" height="4"/><rect x="84" y="80" width="4" height="4"/><rect x="80" y="88" width="4" height="4"/><rect x="48" y="84" width="4" height="4"/></g>
+          </svg>
+        </div>
+        <div class="upi">quintuple@upi</div>
+        <p class="h">Scan with any UPI app · pay ₹2,500</p>
+      </div>
+      <div class="field"><label>After paying, enter your UPI reference</label><input placeholder="e.g. 4291 0382 7741"></div>
+      <div class="upload">⎙ or upload payment screenshot</div>
+      <button class="btn">I've paid — submit for verification</button>
+      <p class="manual">Status moves to <b>submitted</b>. Our team verifies the payment (Phase-1, manual) and your enrollment goes <b>active</b> — you'll get access the same day.</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
