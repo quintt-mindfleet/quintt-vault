@@ -18,3 +18,4 @@ governs: "Index of all SPEC-series specification documents for the Academy Platf
 | SPEC-TU-001 | Academy Platform — Tutor Spec | Specified | v1.0 | academy-tutor governed Tutor service: C2 provider, C3 reader, C4 co-emitter, C7 emitter | [[Academy-Platform-Tutor-Spec-v1.0]] |
 | SPEC-PL-001 | Academy Platform — Platform Spec | Specified | v1.0 | academy-platform foundation: DB/migrations, vector+ingest, @academy/contracts+codegen, command read-lane, audit substrate | [[Academy-Platform-Platform-Spec-v1.0]] |
 | SPEC-FE-001 | Academy Platform — Frontend Spec | Specified | v1.0 | academy-frontend: surfaces, C1 consumption, auth, enrollment flow, governance-UI, stack | [[Academy-Platform-Frontend-Spec-v1.0]] |
+| SPEC-IN-001 | Academy Platform — Infra Spec | Specified | v1.0 | academy-infra: CI/CD, deploy, secrets, observability, RAGAS-CI, ingest CI + gated swap, E2E, Swagger serving | [[Academy-Platform-Infra-Spec-v1.0]] |
