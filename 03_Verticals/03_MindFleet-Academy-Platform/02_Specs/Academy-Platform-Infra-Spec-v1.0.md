@@ -3,7 +3,7 @@ title: "Academy Platform — Infra Spec (SPEC-IN-001)"
 doc_type: Specification
 id: SPEC-IN-001
 status: Specified
-version: v1.0
+version: v1.0.1
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -131,7 +131,7 @@ Three surfaces. Hosting driven by DPDPA in-region discipline (ADR P-001 / AIGF �
 
 **Langfuse — tutor per-turn traces (IN-D8: self-hosted, India region)**
 
-Holds `tenant_id · student_id (pseudonymous) · query · retrieved_chunk_ids · retrieved_text · answer · citations · style_mode · model_version · latency_ms · token_cost · timestamp`. Contains student interaction data — **self-hosted, India region** (DPDPA reasonable-security-measures obligation per P-001).
+Holds `tenant_id · student_id (pseudonymous) · query_hash (SHA-256) · retrieved_chunk_ids · retrieved_text · answer · citations · style_mode · model_version · latency_ms · token_cost · timestamp`. Contains student interaction data — **self-hosted, India region** (DPDPA reasonable-security-measures obligation per P-001). Trace-debug uses `query_hash + retrieved_chunk_ids + answer`; raw query text is never persisted in the observability store. DPDPA data-minimization governs the observability store and supersedes ADR P-001's 'question' field.
 
 Scope: model cost per turn, p50/p95 latency, abstention rate, per-model routing decisions, session grouping by cohort (P-001 §Observability); retrieval latency, chunk retrieval hit-rate (P-002 §Observability).
 
@@ -226,3 +226,4 @@ This is a legal/commercial action (counsel / legalpod) — not an infra engineer
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-06-03 | Specified. academy-infra implement-map + 8 decisions. IN-D1 GitHub Actions; IN-D2 local/staging/prod, prod=gated manual promotion; IN-D3 secrets (GH Actions + CF Workers secrets, service-role CI-only, Bedrock creds on-prem, rotation policy); IN-D4 ingest CI builds+halts at MANIFEST gate, manual gated swap; IN-D5 alert categories (thresholds launch-set); IN-D6 Swagger prod-OFF Phase-1 + internal C2 separate; IN-D7 Playwright critical-path E2E, pre-prod gate; IN-D8 Langfuse+Metabase self-hosted in-region, Grafana flexible. Bedrock DPA pre-launch dependency (AP-053). Founder-ruled. | Anand Ganesan (Founder & MD) |
+| v1.0.1 | 2026-06-04 | §6 Langfuse field list: raw `query` → `query_hash (SHA-256)`; DPDPA data-minimization governs observability store and supersedes ADR P-001's 'question' field; trace-debug uses query_hash + retrieved_chunk_ids + answer. AG ruling (option a) applied — closes contradiction with BUILD-IN-001 and PMO-IN v1.0.1-amendment banners. | Build-governance engine |
