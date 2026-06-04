@@ -1,0 +1,488 @@
+---
+title: "PMO — Academy Tutor (academy-tutor) Story Register"
+type: pmo-story-register
+status: living
+version: v1.0
+last_updated: 2026-06-04
+owner: "Anand Ganesan"
+classification: internal
+agent_scope: internal-exclude
+related:
+  - "[[BUILD-TU-001-academy-tutor-v1.0]]"
+  - "[[SPEC-TU-001-Academy-Platform-Tutor-Spec-v1.0]]"
+  - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
+  - "[[ADR-P-001-Embedding-Model-v1.0]]"
+  - "[[ADR-P-002-Vector-Search-v1.0]]"
+  - "[[ADR-P-003-RAGAS-v1.0]]"
+  - "[[Operations-and-PMO-Blueprint-v1.0]]"
+  - "[[PMO-academy-api-v1.0]]"
+vault_path: "07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PMO-academy-tutor-v1.0.md"
+tags:
+  - pmo
+  - story-register
+  - academy-tutor
+  - ai-tutor
+  - rag
+  - governance
+---
+
+# PMO — Academy Tutor (academy-tutor) Story Register
+
+> Story IDs follow the scheme `TU-E{n}-S{m}`.
+>
+> **Est** column: `TEAM-TO-SIZE` — the engineering team sizes each story before
+> sprint assignment.
+>
+> **FLAG-B** — TU-E1-S1 Persona CHARTER is blocked on a Founder ruling per
+> SPEC-TU-001 §12 Forward Refs / Open. Implement fallback persona until resolved.
+>
+> **AP-045** — Golden Q&A set (PL-E8-S4) must be delivered before TU-E8-S2 can
+> activate real-corpus RAGAS gate. Use synthetic stub for CI baseline until then.
+>
+> Governance PMO: [[Operations-and-PMO-Blueprint-v1.0]]
+
+---
+
+## TU-E1 — Persona Identity & RAG Corpus Boundary
+
+Source: SPEC-TU-001 §1 Purpose & Scope; §2 Service Composition (LCM); Tutor-Architecture Architecture §3.1 Persona Identity (D1); Tutor-Architecture Canon Inheritance
+
+### TU-E1-S1 — Persona CHARTER implementation
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §2 Service Composition (LCM); Tutor-Architecture Architecture §3.1 Persona Identity (D1); SPEC-TU-001 §12 Forward Refs / Open |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | **FLAG-B: Founder ruling required before CHARTER is finalised (SPEC-TU-001 §12 Forward Refs / Open).** Fallback persona deployed until ruling; CHARTER implementation wired upon ruling; persona identity enforced at prompt layer; unit test: persona present in every non-abstain response |
+| Owner | Anand (ruling); Mano (implementation) |
+| Dep | TU-OPEN-001 (Founder ruling) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E1-S2 — Corpus boundary enforcement (D11)
+
+| Field | Value |
+|---|---|
+| KB-cite | Tutor-Architecture Canon Inheritance; KB §7 D11 (RAG Corpus Boundary); Tutor-Architecture Architecture §3.2 LCM Decomposition (D3) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `corpus-boundary.ts` enforces curriculum-only retrieval: curriculum chapters + named frameworks (AI Risk Periodic Table, 8 Pillars, LCM, NIST/EU/DPDPA layers) pass; any operational vault doc chunk (HR, Finance, Legal, PMO, personas, platform-governance) → apparatus-leakage hard-stop; unit test: operational chunk → hard-stop; curriculum chunk → passes |
+| Owner | Mano |
+| Dep | PL-E4-S1 (pgvector provisioned); PL-E4-S2 (corpus indexed) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E1-S3 — Leakage-grep pre-commit hook wiring
+
+| Field | Value |
+|---|---|
+| KB-cite | Tutor-Architecture Canon Inheritance; SPEC-TU-001 §1 Purpose & Scope |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `academy-tutor` wired to consume PL-E4-S5 leakage-grep pre-commit hook; any attempt to add operational doc to canon corpus triggers hook; integration test: operational doc in ingest path → hook fires, ingest blocked |
+| Owner | Mano |
+| Dep | TU-E1-S2; PL-E4-S5 complete |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E2 — C2 Turn Pipeline — 5-Stage Governance Cycle
+
+Source: SPEC-TU-001 §3 C2 Provider Behaviour — POST /v1/tutor/turn; Tutor-Architecture Architecture §3.3 Governance Cycle Runtime (D2) + 8 Pillars Embodiment
+
+### TU-E2-S1 — Stage 1 Draft: context assembly
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §3 C2 Provider Behaviour — POST /v1/tutor/turn; Tutor-Architecture Architecture §3.3 Governance Cycle Runtime (D2) + 8 Pillars Embodiment — Governance Cycle — Per-Turn Mapping |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Stage 1 assembles: (a) last-3 history summaries from TU-E5 (TU-D2); (b) C3 retrieval chunks from TU-E3; context passed to Stage 2; timing ≤ 100 ms p95 for Stages 1–2 combined |
+| Owner | Mano |
+| Dep | TU-E3-S2; TU-E5-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E2-S2 — Stage 2 Approve: abstention gate
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §3 C2 Provider Behaviour — POST /v1/tutor/turn; SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation; Tutor-Architecture Interfaces §4.2 Abstention Contract (D4 — STRICT) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | If retrieved chunk count < min_chunk_count (2): abstain immediately; no Brain call; AGF Rule 6 (disclose uncertainty) surfaced to student; style mode NOT applied on abstain; if chunk count ≥ 2: proceed to Stage 3; unit test: both branches |
+| Owner | Mano |
+| Dep | TU-E2-S1; TU-E3-S3 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E2-S3 — Stage 3 Execute & Monitor: LLM call
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §3 C2 Provider Behaviour — POST /v1/tutor/turn; Tutor-Architecture Architecture §3.2 LCM Decomposition (D3) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | LLM called with: persona (TU-E1-S1), style mode (TU-E4), context (Stage 1 output); AGF Rule 5 (cite every claim) — citations from retrieved chunks in response; LLM provider [PROPOSED — TU-OPEN-002]; hallucination monitor wired (Tutor-Architecture Failure Modes); **LAUNCH-NOTE:** live student traffic to Bedrock is LAUNCH-BLOCKED until AP-053 clears (TU-E8-S5); synthetic/test data permitted pre-DPA (ADR P-001 FIX-3) |
+| Owner | Mano |
+| Dep | TU-E2-S2; TU-E4-S1; TU-OPEN-002 resolved |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E2-S4 — Stage 4 Audit: G2 hard-stop write
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2); Tutor-Architecture Architecture §3.3 Governance Cycle Runtime (D2) + 8 Pillars Embodiment |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Stage 4 writes audit_log in committed transaction (PL-E7-S1 substrate) before any response is returned; DB failure → 500, Founder alert (PL-E7-S2), no response; TU-D4: this is an error, not an abstention; unit test: mock DB failure → 500 confirmed |
+| Owner | Mano |
+| Dep | TU-E6-S1; PL-E7-S1 complete |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E2-S5 — Stage 5 Learn: RAGAS offline pipeline
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; Tutor-Architecture Architecture §3.3 Governance Cycle Runtime (D2) + 8 Pillars Embodiment |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Stage 5 (async, offline): RAGAS eval runs against completed turns; metrics feed TU-E8-S1 CI gate; Stage 5 never blocks student response; initial run uses synthetic stub until AP-045 golden set delivered (TU-E8-S2) |
+| Owner | Mano |
+| Dep | TU-E8-S1; TU-E2-S4 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | AP-045 |
+
+---
+
+## TU-E3 — G1 JWT Consumption + C3 Vector Retrieval
+
+Source: SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation
+
+### TU-E3-S1 — G1 JWT validation
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | On every C2 request: validate G1 JWT; scope must be `retrieval-read-only`; TTL ≤ 5 min; claims tenant_id + auth.uid() must match request context; expired → 401; wrong scope → 401; missing → 401; valid → proceed to retrieval |
+| Owner | Mano |
+| Dep | AP-E2-S1 deployed |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E3-S2 — C3 vector retrieval (locked params)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation; ADR P-002 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | C3 retrieval executes with locked params: top_k=8, similarity_floor=0.70, min_chunk_count=2; queries pgvector HNSW (PL-E4-S1); tenant_id from G1 JWT claims passed to query; retrieval p95 ≤ 50 ms; corpus boundary checked (TU-E1-S2) before returning chunks; **LAUNCH-NOTE:** live student traffic to Bedrock (Stage 3, TU-E2-S3) is LAUNCH-BLOCKED until AP-053 clears (TU-E8-S5); synthetic/test data permitted pre-DPA (ADR P-001 FIX-3) |
+| Owner | Mano |
+| Dep | TU-E3-S1; TU-E1-S2; PL-E4-S1 complete; PL-E4-S2 run at least once |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E3-S3 — min_chunk_count abstention trigger test
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation; Tutor-Architecture Interfaces §4.2 Abstention Contract (D4 — STRICT) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Unit test: retrieval returns 0 chunks → Stage 2 abstains; retrieval returns 1 chunk (below floor) → Stage 2 abstains; retrieval returns 2 chunks → Stage 3 proceeds; abstention response includes AGF Rule 6 uncertainty disclosure |
+| Owner | Mano |
+| Dep | TU-E3-S2; TU-E2-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E4 — Style Modes (TU-D1 — Prompt-Layer Only)
+
+Source: SPEC-TU-001 §5 Style Modes — TU-D1 (Prompt-Layer Only)
+
+### TU-E4-S1 — 6 style mode prompt templates
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §5 Style Modes — TU-D1 (Prompt-Layer Only) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `style-modes.ts` implements all 6 modes: `standard`, `simple`, `exam-prep`, `eli5`, `conversational`, `quiz-me`; prompt-layer only — retrieval, citation, abstention paths identical across all modes; mode injected at Stage 3 Execute; invalid mode → fallback to `standard` |
+| Owner | Mano |
+| Dep | TU-E2-S3 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E4-S2 — Per-mode faithfulness ≥ 0.90 baseline
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §5 Style Modes — TU-D1 (Prompt-Layer Only) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | RAGAS eval: faithfulness score ≥ 0.90 for each of 6 style modes against synthetic baseline; baseline established with synthetic Q&A; upgraded to real corpus when AP-045 delivered (TU-E8-S2); CI gate fails if any mode drops below 0.90 |
+| Owner | Mano |
+| Dep | TU-E4-S1; TU-E8-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | AP-045 |
+
+### TU-E4-S3 — Mode-agnostic retrieval/citation/abstention identity test
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §5 Style Modes — TU-D1 (Prompt-Layer Only) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Automated test: same query run across all 6 modes; retrieval results identical; citation sources identical; abstention decision identical; only prompt template differs; test green |
+| Owner | Mano |
+| Dep | TU-E4-S1; TU-E3-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E5 — History Construction (TU-D2)
+
+Source: SPEC-TU-001 §6 History Construction — TU-D2
+
+### TU-E5-S1 — Output-derived summary builder
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §6 History Construction — TU-D2 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `history-builder.ts` builds output-derived summary per turn: (a) canon-topic label; (b) cited section_headings; (c) decision (respond / abstain / escalate); extractive Phase-1 (no generative summary); summary written to DB as part of Stage 4 audit record |
+| Owner | Mano |
+| Dep | TU-E2-S4 (audit record is write destination) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E5-S2 — Last-3 history window
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §6 History Construction — TU-D2 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | On each turn: fetch last 3 output-derived summaries for session (tenant_id + auth.uid() scoped); inject into Stage 1 Draft context; turns > 3 in past are not loaded; unit test: 5-turn session → only last 3 summaries injected |
+| Owner | Mano |
+| Dep | TU-E5-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E5-S3 — query_hash DPDPA-clean storage test
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §6 History Construction — TU-D2 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Test: raw query text is never written to DB; only SHA-256 query_hash stored; DPDPA compliance confirmed by DB schema inspection; audit record contains query_hash, not query_text; test green |
+| Owner | Mano |
+| Dep | TU-E5-S1; TU-E2-S4 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E6 — C4 Audit Write — G2 Hard-Stop
+
+Source: SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2); SPEC-TU-001 §9 Decision: error vs abstain — TU-D4; AGF Rule 1 (immutable audit log hard stop)
+
+### TU-E6-S1 — G2 audit_log write (hard-stop)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2); AGF Rule 1 (immutable audit log hard stop) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `g2-write.ts` writes to audit_log (PL-E7-S1 substrate) in committed transaction; record written BEFORE any response returned; DB failure → 500, Founder alert (PL-E7-S2), no response surfaced; audit record is append-only (immutable); unit test: mock DB failure → 500 + no response confirmed |
+| Owner | Mano |
+| Dep | PL-E7-S1 complete |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E6-S2 — TU-D4 error vs abstain distinction
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §9 Decision: error vs abstain — TU-D4 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Code and tests enforce: `audit_fail` → error path (500, system_error written); `abstain` → governance outcome (correct low-evidence response, NOT a 500); the two paths are strictly distinct; unit test covers both branches; no code path conflates them |
+| Owner | Mano |
+| Dep | TU-E6-S1; TU-E2-S2 (abstention path) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E6-S3 — C4 Langfuse co-emit
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2); Tutor-Architecture Observability |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `c4-emit.ts` emits C4 trace to Langfuse after G2 write commits; trace spans: G1 validation, C3 retrieval, Stage 1–5 timing, G2 write; 8 Pillars mapping spans: P2 Lineage, P3 Quality, P4 Security, P5 Access, P8 Compliance |
+| Owner | Mano |
+| Dep | TU-E6-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E6-S4 — C4 co-emit integration test (PL-E7-S3)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | PL-E7-S3 integration test (AP-side) + TU-side: full turn completes → C4 trace confirmed in Langfuse; trace contains all required spans; integration test green |
+| Owner | Mano |
+| Dep | TU-E6-S3; PL-E7-S3 complete; AP-E5-S3 complete |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E7 — C7 Escalation Emit (TU-D3)
+
+Source: SPEC-TU-001 §8 C7 Escalation Emit — TU-D3
+
+### TU-E7-S1 — C7 fire-and-forget escalation emit
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §8 C7 Escalation Emit — TU-D3 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `c7-emit.ts` emits C7 payload to `academy-api` escalation endpoint (AP-E6-S2) asynchronously; emit is fire-and-forget (student response never blocked); C7 payload contains: session context, turn_id, escalation reason, tenant_id |
+| Owner | Mano |
+| Dep | AP-E6-S2 deployed |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E7-S2 — Bounded retry (TU-D3)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §8 C7 Escalation Emit — TU-D3 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | On C7 emit failure: bounded retry implemented (max retries [PROPOSED — team confirm]); after max retries: emit failure written to system_errors (PL-E7-S2); student response already returned at this point (fire-and-forget) |
+| Owner | Mano |
+| Dep | TU-E7-S1; PL-E7-S2 complete |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E7-S3 — Student response non-blocking test
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §8 C7 Escalation Emit — TU-D3 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Test: simulate C7 emit failure (mock AP-E6-S2 unavailable); confirm student response is returned before/independently of emit result; response timing not degraded by emit failure; test green |
+| Owner | Mano |
+| Dep | TU-E7-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E7-S4 — C7 ↔ AP-E6-S2 integration test
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §8 C7 Escalation Emit — TU-D3; SPEC-AP-001 §3 Endpoint Surface — Escalation (C7 / G3) |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Integration: tutor triggers C7 emit → AP-E6-S2 receives payload → escalation record created with state=`open`; AP-E6-S1 G3 state machine confirms valid state; integration test green |
+| Owner | Mano |
+| Dep | TU-E7-S1; AP-E6-S2 deployed |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## TU-E8 — RAGAS CI Gate + Observability
+
+Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tutor-Architecture Observability
+
+### TU-E8-S1 — RAGAS eval harness setup
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | `evals/ragas/` harness configured (framework [PROPOSED — TU-OPEN-005 resolved]); CI lane runs RAGAS eval on every PR to `academy-tutor`; synthetic Q&A stub used as baseline until AP-045 delivered; metrics tracked: faithfulness, answer relevance, context utilisation; CI gate fails below threshold |
+| Owner | Mano |
+| Dep | TU-OPEN-005 resolved; TU-E2-S5 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E8-S2 — Golden Q&A set wiring (AP-045 — BLOCKED)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; PL-E8-S4 |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | **BLOCKED until AP-045 golden Q&A set delivered (PL-E8-S4).** On delivery: `evals/golden-qa/` populated; RAGAS harness switches from synthetic stub to golden set; per-mode faithfulness ≥ 0.90 gate activated on real corpus; TU-E4-S2 upgraded |
+| Owner | Anand (AP-045 delivery) |
+| Dep | PL-E8-S4 complete (AP-045 delivered) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | AP-045 |
+
+### TU-E8-S3 — ADR P-001 embedding drift detection
+
+| Field | Value |
+|---|---|
+| KB-cite | ADR P-001; Tutor-Architecture Observability |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Embedding model observability per ADR P-001 wired: drift detection monitor active; alert on retrieval quality degradation (RAGAS context-utilisation drop); model version logged in C4 trace; any model update requires full index rebuild (ADR P-002) |
+| Owner | Mano |
+| Dep | TU-E6-S3 (C4 traces emit); TU-E8-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E8-S4 — 8 Pillars per-turn metrics
+
+| Field | Value |
+|---|---|
+| KB-cite | Tutor-Architecture Architecture §3.3 Governance Cycle Runtime (D2) + 8 Pillars Embodiment — 8 Pillars of Data Governance™ Embodiment; Tutor-Architecture Observability |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | Per-turn Langfuse spans tagged with 8 Pillars mapping: P2 Lineage (retrieved chunk provenance), P3 Quality (faithfulness score from RAGAS), P4 Security (G1 JWT validation event), P5 Access (RLS context), P8 Compliance (query_hash-only storage confirmation); dashboard visible in Langfuse |
+| Owner | Mano |
+| Dep | TU-E6-S3; TU-E8-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### TU-E8-S5 — AP-053 Bedrock DPA clearance — live student traffic gate (LAUNCH-BLOCKING)
+
+| Field | Value |
+|---|---|
+| KB-cite | ADR P-001 FIX-3; SPEC-TU-001 §3 C2 Provider Behaviour — POST /v1/tutor/turn; SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation |
+| File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+| AC | **LAUNCH-BLOCKING.** AP-053 Bedrock DPA must clear before `academy-tutor` processes live student traffic through Stage 3 LLM calls (TU-E2-S3) and live retrieval pipeline (TU-E3-S2); synthetic and test data are permitted at any time pre-DPA (ADR P-001 FIX-3); sign-off by Anand; cross-ref AP-E8-S4, PL-E8-S5 |
+| Owner | Anand |
+| Dep | TU-E2-S3 complete; TU-E3-S2 complete; AP-E8-S4 |
+| Est | — |
+| Status | Not Started |
+| Prog-ref | AP-053 |
+
+---
+
+## CHANGELOG
+
+| Version | Date | Author | Change |
+|---|---|---|---|
+| v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 34 stories, TU-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |
