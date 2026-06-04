@@ -2,7 +2,7 @@
 title: "PMO — Academy Tutor (academy-tutor) Story Register"
 type: pmo-story-register
 status: living
-version: v1.0
+version: v1.0.1
 last_updated: 2026-06-04
 owner: "Anand Ganesan"
 classification: internal
@@ -33,8 +33,7 @@ tags:
 > **Est** column: `TEAM-TO-SIZE` — the engineering team sizes each story before
 > sprint assignment.
 >
-> **FLAG-B** — TU-E1-S1 Persona CHARTER is blocked on a Founder ruling per
-> SPEC-TU-001 §12 Forward Refs / Open. Implement fallback persona until resolved.
+> **FLAG-B RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required. (SPEC-TU-001 §12; Tutor-Architecture v1.0.5)
 >
 > **AP-045** — Golden Q&A set (PL-E8-S4) must be delivered before TU-E8-S2 can
 > activate real-corpus RAGAS gate. Use synthetic stub for CI baseline until then.
@@ -53,9 +52,9 @@ Source: SPEC-TU-001 §1 Purpose & Scope; §2 Service Composition (LCM); Tutor-Ar
 |---|---|
 | KB-cite | SPEC-TU-001 §2 Service Composition (LCM); Tutor-Architecture Architecture §3.1 Persona Identity (D1); SPEC-TU-001 §12 Forward Refs / Open |
 | File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
-| AC | **FLAG-B: Founder ruling required before CHARTER is finalised (SPEC-TU-001 §12 Forward Refs / Open).** Fallback persona deployed until ruling; CHARTER implementation wired upon ruling; persona identity enforced at prompt layer; unit test: persona present in every non-abstain response |
+| AC | **FLAG-B RESOLVED (AG): inline §3.1 charter sufficient; no standalone 04_Personas/ charter required.** Persona identity enforced at prompt layer per Tutor-Architecture §3.1 (v1.0.5); unit test: persona present in every non-abstain response |
 | Owner | Anand (ruling); Mano (implementation) |
-| Dep | TU-OPEN-001 (Founder ruling) |
+| Dep | — |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
 | Prog-ref | — |
@@ -485,4 +484,5 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 
 | Version | Date | Author | Change |
 |---|---|---|---|
+| v1.0.1 | 2026-06-05 | Build-governance engine | FLAG-B resolved (AG ruling): §0 banner updated; TU-E1-S1 AC updated (inline charter per §3.1 sufficient); TU-E1-S1 Dep cleared (TU-OPEN-001 closed). |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 34 stories, TU-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |

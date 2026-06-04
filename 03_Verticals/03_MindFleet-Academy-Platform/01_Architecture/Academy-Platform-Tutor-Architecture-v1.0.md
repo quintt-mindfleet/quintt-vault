@@ -2,9 +2,9 @@
 title: "Academy Platform Tutor-Architecture v1.0"
 type: vertical-kb
 status: living
-version: v1.0.4
+version: v1.0.5
 canon_version: v1.0
-last_updated: 2026-06-02
+last_updated: 2026-06-05
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -87,7 +87,7 @@ The Tutor is **not** one of the thirteen MFQ executive AI personas defined in th
 
 **Persona Mesh alignment:** The Tutor's governance rhythm is the same as the MFQ persona pods — the Quintuple Governance Cycle™ governs every action — but its operational context is distinct. The Tutor does not participate in the executive mesh: no access to shared operational memory, no inter-persona communication, no Layer B resources. The Cycle is the shared grammar; the Tutor speaks it in a different register.
 
-**FLAG — Persona Charter File:** Whether the Tutor requires a standalone charter file under `04_Personas/` (in addition to this inline definition) is a Founder decision. This inline charter is the authoritative v1 definition. A dedicated charter would add COP-compliant governance framing if mandated. Queued in §Forward Refs; no action until Founder ruling.
+**FLAG — Persona Charter File: RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required.
 
 **TAP constraint:** Per the Quintuple Protocol Stack™ ([[G3_Quintuple-Protocol-Stack-Canon]]), TAP (Tool Abstraction Protocol) governs all tool invocations with runtime safety wrappers. The Tutor's v1 TAP profile is: **read-only.** Retrieval from C3 and audit log writes are the only permitted operations. No other tool actions are instantiated in v1. Agentic capability is a future version decision requiring its own ADR before implementation.
 
@@ -256,7 +256,7 @@ All claims in this document are grounded in the following sources. Every row mus
 |---|---|---|
 | **P-003 (RAG Pipeline ADR)** | Committed deliverable: governs chunking parameters, overlap ratios, hybrid retrieval mechanics, reranking strategy, abstention threshold (similarity score floor, minimum chunk count) | Queued; separate Cowork packet |
 | **GAP-04 (Blueprint D2 wording)** | D2 reads "Grounded RAG over the full vault" — "full vault" is imprecise; means full curriculum vault, not the operational vault; wording remediation tracked | Tracked; separate amendment |
-| **CHARTER (Persona Charter File)** | Whether the Tutor requires a standalone charter file under `04_Personas/` in addition to this document's §3.1 inline definition | Founder ruling required before lock |
+| **CHARTER (Persona Charter File)** | Whether the Tutor requires a standalone charter file under `04_Personas/` in addition to this document's §3.1 inline definition | **RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required. |
 | **GOV-CYC-5v6 (Governance Cycle stage count)** | RESOLVED 2026-06-02 (Founder ruling): 5-stage cycle is canonical; "6-Stage" in parent doctrine was a pre-rename artefact (pre-2026-05-11). Parent doctrine (Hybrid-IP-Doctrine, SMART-Gatekeeping, HR-Blueprint) amended; G2 reconciliation note added. No mapping change to this document required. | Resolved |
 | **ASSESS (Assessment Engine Spec)** | Delivery path for apparatus content (answer keys, rubrics, assessments) via separate non-RAG path; the Two-Consumer Split counterpart to the Tutor per [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] §Two-Consumer Split | Future spec; separate Cowork packet |
 
@@ -264,6 +264,7 @@ All claims in this document are grounded in the following sources. Every row mus
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.5 | 2026-06-05 | FLAG-B resolved (AG ruling): inline §3.1 charter sufficient for v1; no standalone 04_Personas/ charter required. §3.1 FLAG note updated; Forward Refs CHARTER row marked RESOLVED. | Build-governance engine |
 | v1.0.4 | 2026-06-02 | FLAG cleanup (Step 3.2.E): removed stale parent_document placeholder FLAG blockquote (header). Master-KB now exists (living v1.0.1). Persona Charter FLAG retained (Founder ruling still pending). Frontmatter: version v1.0.3 → v1.0.4; last_updated 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.0.3 | 2026-06-02 | GOV-CYC-5v6 FLAG resolve: §3.3 "Note on stage count" closed — RESOLVED (Founder ruling 2026-06-02); Forward Refs GOV-CYC-5v6 row status updated to Resolved. No mapping change; stage table and 8-Pillars table untouched. Frontmatter: version v1.0.2 → v1.0.3. | Founder via Cowork (build-governance engine) |
 | v1.0.2 | 2026-06-02 | Advanced to living. Claude gate-review pass: FIX-1 (Stage 2 Approve reassigned to per-turn grounding/abstention gate; corpus boundary demoted to architectural precondition); FIX-2 (abstention-as-rollback removed, PATH b); FIX-3 (8-Pillars per-turn claim calibrated); final Stage-4 tightening (rollback N/A in v1 read-only — surfaced response cannot be un-surfaced; rollback activates only with agentic v2, separate ADR; detection of grounding-pattern failures lives in Stage 5 Learn/RAGAS). FLAG-B ruled: inline §3.1 charter sufficient; no standalone 04_Personas charter required. Founder solo-approved 2026-06-02; Mano engineering co-review deferred — solo-approval operating reality; logged here per COP. GOV-CYC-5v6 tracked as priority canon defect; Founder ruling required. | Anand Ganesan (Founder & MD) |

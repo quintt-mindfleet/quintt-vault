@@ -2,7 +2,7 @@
 title: "BUILD-TU-001 — Academy Tutor (academy-tutor) Build Guide"
 type: build-guide
 status: living
-version: v1.0
+version: v1.0.1
 last_updated: 2026-06-04
 owner: "Anand Ganesan"
 classification: internal
@@ -35,8 +35,7 @@ tags:
 > choices not yet locked by the platform spec. All locked items cite their source.
 > Resolve PROPOSED items before the relevant epic starts.
 >
-> **FLAG-B** — Persona CHARTER (TU-E1-S1) requires a Founder ruling per
-> SPEC-TU-001 §12 Forward Refs / Open. Implement fallback persona until ruled.
+> **FLAG-B RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required. (SPEC-TU-001 §12; Tutor-Architecture v1.0.5)
 
 ### Directory Tree
 
@@ -44,7 +43,7 @@ tags:
 academy-tutor/
 ├── src/
 │   ├── persona/
-│   │   ├── charter.ts         # TU-D1 persona identity — FLAG-B pending Founder ruling
+│   │   ├── charter.ts         # TU-D1 persona identity — FLAG-B RESOLVED (AG): inline charter per §3.1
 │   │   └── style-modes.ts     # 6 style mode prompt templates (TU-D1)
 │   ├── pipeline/
 │   │   ├── stage1-draft.ts    # Stage 1: context assembly (history + retrieval)
@@ -96,7 +95,7 @@ academy-tutor/
 2. Confirm PL-E4-S2 (/ingest/canon 7-step pipeline) has run at least once — corpus must be indexed before Stage 2 Approve can return non-abstain results.
 3. AP-E2-S1 (G1 JWT mint) must be deployed before TU-E3 integration tests.
 4. PL-E7-S1 (audit_log substrate) must be complete before TU-E6 (G2 hard-stop write).
-5. Implement fallback persona for TU-E1-S1 (FLAG-B) until Founder CHARTER ruling issues.
+5. FLAG-B RESOLVED (AG): implement persona per §3.1 inline charter (Tutor-Architecture v1.0.5); no standalone `04_Personas/` document required.
 6. golden-qa/ directory (AP-045 / PL-E8-S4) must be delivered before RAGAS CI gate can run on real content — stub with synthetic set for CI baseline.
 
 ---
@@ -324,7 +323,7 @@ Per SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation and Tutor-Architecture In
 
 | Epic | Done when |
 |---|---|
-| TU-E1 | Persona CHARTER FLAG-B resolved by Founder OR fallback persona deployed; corpus boundary enforced; leakage-grep hook wired (PL-E4-S5 dep); unit tests green |
+| TU-E1 | Persona charter implemented per §3.1 inline definition (FLAG-B RESOLVED — AG); corpus boundary enforced; leakage-grep hook wired (PL-E4-S5 dep); unit tests green |
 | TU-E2 | 5-stage pipeline deployed; Stage 2 abstention path tested; Stage 4 G2 hard-stop tested; integration test green |
 | TU-E3 | G1 JWT validation live; C3 retrieval params locked (top_k=8, 0.70, min_chunk_count=2); AP-E2-S3 integration test green |
 | TU-E4 | All 6 style modes implemented; per-mode faithfulness ≥ 0.90 baseline established; retrieval/citation/abstention identity test green |
@@ -339,7 +338,7 @@ Per SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation and Tutor-Architecture In
 
 | ID | Description | Blocker | Owner |
 |---|---|---|---|
-| TU-OPEN-001 | FLAG-B: Persona CHARTER requires Founder ruling (SPEC-TU-001 §12 Forward Refs / Open) | TU-E1-S1 | Anand |
+
 | TU-OPEN-002 | LLM provider selection (provider, model, version) | TU-E2-S3 | [PROPOSED — team confirm] |
 | TU-OPEN-003 | AP-045 golden Q&A set delivery (PL-E8-S4) — RAGAS CI gate blocked until delivered | TU-E8-S2 | Anand (PL-E8-S4 owner) |
 | TU-OPEN-004 | LLM provider SLA (p95 latency for Stage 3) | TU-E2 perf budget | [PROPOSED — team set after provider selection] |
@@ -352,4 +351,5 @@ Per SPEC-TU-001 §4 G1 JWT Consumption + C3 Invocation and Tutor-Architecture In
 
 | Version | Date | Author | Change |
 |---|---|---|---|
+| v1.0.1 | 2026-06-05 | Build-governance engine | FLAG-B resolved (AG ruling): inline §3.1 charter sufficient for v1; no standalone 04_Personas/ charter required. §0 banner, directory comment, Bootstrap item 5, §11 TU-E1 DoD updated; TU-OPEN-001 closed and removed from Open Items. |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — all 8 epics, §0–§11, full citation set; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |
