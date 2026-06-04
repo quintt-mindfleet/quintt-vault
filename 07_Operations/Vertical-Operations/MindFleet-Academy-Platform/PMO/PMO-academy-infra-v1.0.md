@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-infra (PMO-ACADEMY-INFRA)"
 doc_type: PMO
 id: PMO-ACADEMY-INFRA
 status: living
-version: v1.0
+version: v1.0.1
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -284,7 +284,7 @@ related:
 |---|---|
 | KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
 | File-ref | BUILD-IN-001 §4.3, §9, Open Items |
-| AC | Langfuse deployed self-hosted, India region; stores query_hash (SHA-256) NOT raw query text (AG-ruled option (a); SPEC-IN-001 §6 v1.0.1 amendment pending via Packet B); per-turn trace fields verified; daily spend ceiling alert at 80% wired |
+| AC | Langfuse deployed self-hosted, India region; stores query_hash (SHA-256) NOT raw query text (SPEC-IN-001 §6 (v1.0.1): observability store holds query_hash, not raw query (DPDPA)); per-turn trace fields verified; daily spend ceiling alert at 80% wired |
 | Owner | TEAM-TO-SIZE |
 | Dep | IN-E1-S2 |
 | Est | TEAM-TO-SIZE |
@@ -517,4 +517,5 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-06-04 | Initial living draft. 8 epics, 34 stories. All KB-cites ground-verified. Cross-repo PL-E* deps cited. AP-053 LAUNCH-BLOCKING and AP-045 gate dependency surfaced. SPEC-IN-001 §6 v1.0.1 amendment pending flagged in IN-E5-S1. | Anand Ganesan (Founder & MD) |
+| v1.0 | 2026-06-04 | Initial living draft. 8 epics, 34 stories. All KB-cites ground-verified. Cross-repo PL-E* deps cited. AP-053 LAUNCH-BLOCKING and AP-045 gate dependency surfaced. | Anand Ganesan (Founder & MD) |
+| v1.0.1 | 2026-06-05 | Cleared §6 query_hash 'pending' banners — SPEC-IN-001 §6 landed at v1.0.1; observability discipline now authoritative. | Build-governance engine |

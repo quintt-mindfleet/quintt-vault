@@ -3,7 +3,7 @@ title: "Academy Platform — Build Guide: academy-infra (BUILD-IN-001)"
 doc_type: Build Guide
 id: BUILD-IN-001
 status: living
-version: v1.0
+version: v1.0.1
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -26,7 +26,7 @@ related:
 
 > **[PROPOSED — Mano confirm]** Directory layout reflects spec-grounded paths for `.github/workflows/`, `deploy/`, `ingest/`, `observability/`, and `tests/`. Module structure is PROPOSED; confirm before scaffolding. **IN-D1 gate: GitHub Actions must be confirmed by Mano before CI scaffold.** Source: SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2).
 
-> **NOTE: SPEC-IN-001 §6 v1.0.1 amendment pending via Packet B.** The operative ruling (AG-decided, option (a)): Langfuse stores `query_hash` (SHA-256), NOT raw query text. This guide applies that ruling from birth. See §4.3 and Open Items.
+> **NOTE: SPEC-IN-001 §6 (v1.0.1):** observability store holds `query_hash`, not raw query (DPDPA). This guide applies that ruling from birth. See §4.3.
 
 ### Directory Tree
 
@@ -169,11 +169,11 @@ Source: SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)). Five locke
 
 ### §4.3 Observability Architecture
 
-Source: SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8). **SPEC-IN-001 §6 v1.0.1 amendment pending via Packet B — query_hash discipline applied here from birth.**
+Source: SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8). **SPEC-IN-001 §6 (v1.0.1): observability store holds `query_hash`, not raw query (DPDPA).**
 
 Three-tool stack (IN-D8):
 
-**Langfuse** (self-hosted, India region): Per-turn tutor traces. Stores: `tenant_id · student_id (pseudonymous) · query_hash (SHA-256) · retrieved_chunk_ids · answer_hash · citations · style_mode · model_version · latency_ms · token_cost · timestamp`. **Stores `query_hash`, NOT raw query text** (AG-ruled option (a); SPEC-IN-001 §6 v1.0.1 amendment pending).
+**Langfuse** (self-hosted, India region): Per-turn tutor traces. Stores: `tenant_id · student_id (pseudonymous) · query_hash (SHA-256) · retrieved_chunk_ids · answer_hash · citations · style_mode · model_version · latency_ms · token_cost · timestamp`. **Stores `query_hash`, NOT raw query text** (SPEC-IN-001 §6 (v1.0.1): observability store holds query_hash, not raw query (DPDPA)).
 
 **Metabase** (self-hosted, India region): pgvector index size + p95 query-latency trend; corpus boundary audit; aggregate cost/performance dashboard.
 
@@ -238,7 +238,7 @@ Three test lanes in `tests/`:
 
 ## §9 Observability
 
-- Langfuse: per-turn tutor traces; `query_hash` not raw query (SPEC-IN-001 §6 v1.0.1 amendment pending; AG ruling applied); daily spend ceiling alert
+- Langfuse: per-turn tutor traces; `query_hash` not raw query (SPEC-IN-001 §6 (v1.0.1): observability store holds query_hash, not raw query (DPDPA)); daily spend ceiling alert
 - Metabase: pgvector index health, p95 latency trend, corpus boundary audit (SPEC-IN-001 §6)
 - Grafana: system error-rate, uptime, resource utilisation [PROPOSED — hosting]
 - RAGAS CI gate report: 4-dim scores per build × 6 style_modes (ADR P-003 D-C1)
@@ -261,7 +261,7 @@ Three test lanes in `tests/`:
 - [ ] All 5 deploy targets wired and tested in staging (SPEC-IN-001 §3)
 - [ ] All 8 secrets provisioned; rotation policy documented (IN-D3)
 - [ ] Ingest CI wiring operational: trigger → leakage-grep → MANIFEST → manual swap gate (IN-D4)
-- [ ] Langfuse + Metabase self-hosted India region; query_hash discipline applied (IN-D8; spec amendment pending via Packet B)
+- [ ] Langfuse + Metabase self-hosted India region; query_hash discipline applied (IN-D8; SPEC-IN-001 §6 (v1.0.1))
 - [ ] Swagger UI: dev + staging always-on; production OFF Phase-1 (IN-D6; ADR P-006 AP6.3)
 - [ ] RAGAS CI gate live with AP-045 golden set (ADR P-003 D-C1; dep: AP-045 not-started, PL-E8-S4)
 - [ ] Playwright E2E 3 critical paths passing on pre-prod gate (IN-D7; [PROPOSED — Mano confirm])
@@ -275,11 +275,12 @@ Three test lanes in `tests/`:
 | AP-045 | Golden Q&A set (PL-E8-S4): Phase-1 RAGAS gate dependency — not-started; all curriculum modules + abstention cases | Mano / content team | Yes — blocks RAGAS gate |
 | IN-D1-gate | GitHub Actions confirmation: Mano confirm IN-D1 before CI scaffold | Mano | Yes — blocks IN-E1 |
 | IN-D7-gate | Playwright confirmation: Mano confirm E2E toolchain before harness build | Mano | Blocks IN-E6-S3 |
-| SPEC-IN-001-§6-v1.0.1 | Observability spec amendment: query_hash discipline formalization pending via Packet B (AG-ruled option (a) already applied here) | AG (spec update) | No — ruling already operative |
+
 | IN-D5-thresholds | Alert threshold values: specific values for spend/latency/error-rate/uptime set at launch per IN-D5 | Mano + AG | No — set at launch |
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. query_hash discipline applied from birth per AG ruling (SPEC-IN-001 §6 v1.0.1 amendment pending via Packet B). All citations ground-verified against SPEC-IN-001 v1.0, ADR P-001 v1.0.1, ADR P-003 v1.0, ADR P-006 v1.0, Corpus-Boundary v1.0.2, Contract Registry v1.0.9. | Anand Ganesan (Founder & MD) |
+| v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. query_hash discipline applied from birth per AG ruling. All citations ground-verified against SPEC-IN-001 v1.0, ADR P-001 v1.0.1, ADR P-003 v1.0, ADR P-006 v1.0, Corpus-Boundary v1.0.2, Contract Registry v1.0.9. | Anand Ganesan (Founder & MD) |
+| v1.0.1 | 2026-06-05 | Cleared §6 query_hash 'pending' banners — SPEC-IN-001 §6 landed at v1.0.1; observability discipline now authoritative. | Build-governance engine |
