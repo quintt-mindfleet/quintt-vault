@@ -1,0 +1,520 @@
+---
+title: "MindFleet Academy Platform — PMO: academy-infra (PMO-ACADEMY-INFRA)"
+doc_type: PMO
+id: PMO-ACADEMY-INFRA
+status: living
+version: v1.0
+date: 2026-06-04
+owner: "Quintuple Technology Private Limited"
+decision_maker: "Founder (AG) — sole approver"
+agent_scope: internal-exclude
+governs: "academy-infra repo Phase-1 execution: 8-epic story/task breakdown with KB citations, acceptance criteria, cross-repo deps, and gate tracking"
+related:
+  - "[[BUILD-IN-001-academy-infra-v1.0]]"
+  - "[[Academy-Platform-Infra-Spec-v1.0]]"
+  - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
+  - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
+  - "[[Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+  - "[[Academy-Platform-Platform-Spec-v1.0]]"
+  - "[[Academy-Platform-Contract-Registry-v1.0]]"
+  - "[[Operations-and-PMO-Blueprint-v1.0]]"
+---
+# MindFleet Academy Platform — PMO: academy-infra
+
+> PMO governs academy-infra Phase-1 execution. See BUILD-IN-001 for architecture and grounding. Execution cadence governed by [[Operations-and-PMO-Blueprint-v1.0]]. Cross-repo deps on academy-platform cite committed PL-E* IDs. All Est = TEAM-TO-SIZE; Prog-ref populated in Excel rollup (deferred).
+
+---
+
+## IN-E1 — CI/CD Platform & Environments
+
+### IN-E1-S1 — GitHub Actions scaffold (post IN-D1 confirm)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2) |
+| File-ref | BUILD-IN-001 §0, §4.1 |
+| AC | GitHub Actions configured; ci.yml, deploy-staging.yml, deploy-prod.yml committed; Mano confirms IN-D1 before any scaffold step |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-D1 gate (Mano confirm GitHub Actions — blocks this story) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E1-S2 — 3-tier environment configuration (IN-D2)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2) |
+| File-ref | BUILD-IN-001 §4.1 |
+| AC | Local dev, staging, production environments configured; environment variables scoped correctly per tier; staging branch auto-deploys on CI green; production branch requires manual Founder approval |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E1-S3 — CI gate pipeline (yaml-lint + contract + unit + RAGAS)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2); ADR P-006 AP6.4; ADR P-003 D-C1 (## Decision → ### Group C — Evaluation) |
+| File-ref | BUILD-IN-001 §4.1, §10 |
+| AC | ci.yml contains all 4 gate lanes in sequence; all 4 gates pass before staging auto-deploys; intentional-fail test for each gate confirms gates are active |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S2; PL-E5-S3 (CI contract-conformance lane in academy-platform) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E1-S4 — Pre-prod promotion gate (manual + E2E)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2); SPEC-IN-001 §8 (## §8 Contract Tests + E2E — IN-D7) |
+| File-ref | BUILD-IN-001 §4.1 |
+| AC | deploy-prod.yml requires: green staging + Playwright E2E gate passing + manual Founder approval; production deploy executes only after all three conditions met |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S2; IN-E6-S3 (Playwright harness built) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E2 — Deploy Targets
+
+### IN-E2-S1 — academy-frontend CF Workers deploy (target 1)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)) |
+| File-ref | BUILD-IN-001 §4.2 |
+| AC | `wrangler deploy` wired in CI for academy-frontend; staging auto-deploys on CI green; production gated manual; Wrangler version confirmed with Mano |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S2; FE-E1-S1 (FE scaffold with wrangler.toml) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E2-S2 — academy-platform Supabase deploy (target 2)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)) |
+| File-ref | BUILD-IN-001 §4.2 |
+| AC | `supabase db push` wired in CI; prior migration retained for 1 cycle as rollback; production migration apply gated (Founder approval); Supabase CLI version confirmed with Mano |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S2; PL-E2-S1 (first migration authored in academy-platform) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E2-S3 — LiteLLM gateway on-prem config (target 3)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)); ADR P-001 |
+| File-ref | BUILD-IN-001 §4.2, §8 |
+| AC | LiteLLM config committed to deploy/onprem/ (Mac Mini Pro, AI-ML-Infra §2.1); Bedrock credentials in on-prem box config ONLY (not in CI or any repo); AP-053 DPA gate flagged — do NOT connect Bedrock to live student data until AP-053 resolved |
+| Owner | TEAM-TO-SIZE |
+| Dep | AP-053 LAUNCH-BLOCKING gate (for live traffic; engineering setup can proceed in staging without live student data) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E2-S4 — nomic-embed-text v1.5 on-prem deploy (target 4)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)); ADR P-002 |
+| File-ref | BUILD-IN-001 §4.2 |
+| AC | nomic-embed-text v1.5 serving on Mac Mini Pro, 768-dim cosine; health check wired; embedding model confirmed operational before PL-E4-S2 (academy-platform ingest pipeline runs) |
+| Owner | TEAM-TO-SIZE |
+| Dep | PL-E4-S1 (pgvector HNSW provisioning in academy-platform) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E2-S5 — Command-centre thin layer deploy (target 5)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)); Contract Registry ### C6 — Cross-Tenant Read (Command Centre)  [L3 SQL/RLS · academy-platform → academy-command · Specified (isolation lane); metric-views Phase-2] |
+| File-ref | BUILD-IN-001 §4.2, §9 |
+| AC | Metabase + Langfuse dashboards wired to C6 read-lane; self-hosted India region; quintuple_command_ro credential provisioned in infra secrets store |
+| Owner | TEAM-TO-SIZE |
+| Dep | PL-E6-S1 (command views in academy-platform); IN-E3-S4 (quintuple_command_ro in infra secrets store); IN-E5-S1 (Langfuse deployed) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E3 — Secrets Management
+
+### IN-E3-S1 — Secrets toolchain confirm + provisioning plan
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §4 (## §4 Secrets — IN-D3) |
+| File-ref | BUILD-IN-001 §0, §8 |
+| AC | Mano confirms secrets toolchain; all 8 secrets from IN-D3 table assigned to correct store; provisioning runbook drafted in runbooks/ |
+| Owner | TEAM-TO-SIZE (Mano confirm) |
+| Dep | IN-D3 toolchain confirm |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E3-S2 — CI secrets provisioning (GitHub Actions encrypted)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §4 (## §4 Secrets — IN-D3) |
+| File-ref | BUILD-IN-001 §8 |
+| AC | Three CI secrets provisioned in GH Actions encrypted secrets: Supabase service-role key, Cloudflare API token, RAGAS eval key; verified never plaintext in any CI log |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E3-S3 — On-prem secrets provisioning (Mac Mini Pro)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §4 (## §4 Secrets — IN-D3) |
+| File-ref | BUILD-IN-001 §4.2, §8 |
+| AC | Bedrock credentials + LiteLLM config in on-prem Mac Mini Pro config ONLY; not in any repo, CI log, or cloud secrets store; verified by infra owner |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E2-S3 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E3-S4 — Infra secrets store + rotation policy
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §4 (## §4 Secrets — IN-D3) |
+| File-ref | BUILD-IN-001 §8 |
+| AC | Langfuse API key + quintuple_command_ro + ingest swap credential in infra secrets store; rotation policy documented (quarterly + on-incident; Founder + infra owner); rotation runbook committed to runbooks/ |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E3-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E4 — Ingest CI Wiring & Gated Swap
+
+### IN-E4-S1 — CI-on-canon-commit trigger
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §5 (## §5 Ingest CI Wiring + Gated Swap — IN-D4); SPEC-PL-001 §3 (## §3 Surface 2 — Vector Store + Ingest) |
+| File-ref | BUILD-IN-001 §4.1 |
+| AC | CI triggers on commit to academy-platform /ingest path; ingest/trigger.sh wired; builds new HNSW index in parallel (does not overwrite live index); dep: academy-platform /ingest code present |
+| Owner | TEAM-TO-SIZE |
+| Dep | PL-E4-S2 (academy-platform /ingest/canon 7-step pipeline authored) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E4-S2 — Leakage-grep STOP gate
+
+| Field | Value |
+|---|---|
+| KB-cite | Corpus-Boundary ## Verification & Audit → ### Leakage-Grep Discipline; SPEC-IN-001 §5 (## §5 Ingest CI Wiring + Gated Swap — IN-D4) |
+| File-ref | BUILD-IN-001 §6 FM-2, §10 |
+| AC | ingest/leakage-grep.sh implemented; 4-pattern zero-match required: "Answer Key/answer key/ANSWER KEY", "Marking Standard/marking standard/rubric", "Trainer Note/trainer note/facilitator note", "agent_scope: internal-exclude"; any hit = STOP (CI fails, index build aborted) |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E4-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E4-S3 — MANIFEST generation + emission
+
+| Field | Value |
+|---|---|
+| KB-cite | Corpus-Boundary ## Observability → ### Index-Build MANIFEST; SPEC-PL-001 §3 (## §3 Surface 2 — Vector Store + Ingest) |
+| File-ref | BUILD-IN-001 §9 |
+| AC | MANIFEST emitted on each build with fields: build_timestamp, vault_commit (git SHA), files_indexed, files_excluded, files_rejected, path_anomalies; stored as CI artifact for Founder MANIFEST review before swap |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E4-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E4-S4 — Manual gated atomic swap (Founder-approved)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §5 (## §5 Ingest CI Wiring + Gated Swap — IN-D4); SPEC-PL-001 §3 (## §3 Surface 2 — Vector Store + Ingest) |
+| File-ref | BUILD-IN-001 §4.1 |
+| AC | ingest/swap.sh implements atomic pointer swap; requires manual trigger (NOT automated CI); Founder/infra owner holds swap credential; prior index retained 1 cycle as rollback; MANIFEST review must precede swap execution |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E4-S3; IN-E3-S4 (swap credential provisioned); PL-E4-S4 (blue-green procedure in academy-platform) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E4-S5 — Rollback capability
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-PL-001 §3 (## §3 Surface 2 — Vector Store + Ingest) |
+| File-ref | BUILD-IN-001 §6 FM-2 |
+| AC | Prior HNSW index retained for minimum 1 swap cycle; rollback procedure documented in runbooks/; rollback tested in staging before production use |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E4-S4 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E5 — Observability Stack
+
+### IN-E5-S1 — Langfuse self-hosted India region + query_hash discipline
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
+| File-ref | BUILD-IN-001 §4.3, §9, Open Items |
+| AC | Langfuse deployed self-hosted, India region; stores query_hash (SHA-256) NOT raw query text (AG-ruled option (a); SPEC-IN-001 §6 v1.0.1 amendment pending via Packet B); per-turn trace fields verified; daily spend ceiling alert at 80% wired |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E1-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E5-S2 — Metabase self-hosted India region
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
+| File-ref | BUILD-IN-001 §4.3, §9 |
+| AC | Metabase deployed self-hosted, India region; dashboards: pgvector index size, p95 query-latency trend, corpus boundary audit, aggregate cost/performance; p95 latency alert wired |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E2-S4 (nomic-embed serving); PL-E4-S1 (pgvector HNSW provisioned) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E5-S3 — Grafana config [PROPOSED]
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
+| File-ref | BUILD-IN-001 §4.3, §9 |
+| AC | Grafana configured [PROPOSED — confirm hosting with Mano]; dashboards: infra error-rate, uptime, resource utilisation; error-rate + uptime SLA alerts wired; Admin console Grafana handoff link configured (Design-System.md 5. Governance-first UI principles rule 6) |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E2-S1 (CF Workers running) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E5-S4 — Alert thresholds set at launch (IN-D5)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
+| File-ref | BUILD-IN-001 §7, Open Items |
+| AC | Specific threshold values set and documented for: daily inference-spend ceiling, pgvector p95 latency, infra error-rate, uptime SLA; all values documented in observability/ runbook; values confirmed with Mano + AG at launch (IN-D5 open-item closed) |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E5-S1; IN-E5-S2; IN-E5-S3 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E6 — Swagger + Contract Tests + E2E
+
+### IN-E6-S1 — Swagger UI serving (dev/staging on; prod OFF)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §7 (## §7 Swagger Serving — IN-D6); ADR P-006 AP6.3 |
+| File-ref | BUILD-IN-001 §4.4 |
+| AC | Swagger UI served from openapi.yaml SSOT on dev + staging (C1 + C2); production OFF Phase-1; internal C2 Swagger UI separate instance, never public; env-gate check in deploy config confirms prod-OFF |
+| Owner | TEAM-TO-SIZE |
+| Dep | PL-E5-S4 (internal Swagger UI in academy-platform); PL-E5-S1 (openapi.yaml present) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E6-S2 — Contract-conformance test lane
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §7 (## §7 Swagger Serving — IN-D6); ADR P-006 AP6.4 |
+| File-ref | BUILD-IN-001 §4.4, §10 |
+| AC | tests/contract/ contains yaml-lint + openapi conformance tests; drift = build fail; intentional-drift test confirms gate active; runs on every CI commit |
+| Owner | TEAM-TO-SIZE |
+| Dep | PL-E5-S1 (openapi.yaml present); PL-E5-S3 (CI contract-conformance lane in academy-platform) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E6-S3 — Playwright E2E harness setup [PROPOSED]
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §8 (## §8 Contract Tests + E2E — IN-D7) |
+| File-ref | BUILD-IN-001 §4.4, §10 |
+| AC | Playwright installed [PROPOSED — Mano confirm]; tests/e2e/ scaffold committed; 3-path test structure ready; gate wired to deploy-prod.yml pre-prod-promotion job |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-D7 gate (Mano confirm Playwright); IN-E1-S4 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E6-S4 — E2E path 1 — enrollment funnel
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §8 (## §8 Contract Tests + E2E — IN-D7) |
+| File-ref | BUILD-IN-001 §4.4, §10 |
+| AC | Playwright path 1: account → onboarding → plan → POST /v1/enrollments → payment → admin verify → active module access; all state transitions verified; passing on pre-prod gate |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E6-S3; FE-E4-S1 (onboarding surface built); FE-E3-S2 (C1 enrollment endpoint wired) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E6-S5 — E2E paths 2+3 — Tutor turn + assessment→credential
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §8 (## §8 Contract Tests + E2E — IN-D7) |
+| File-ref | BUILD-IN-001 §4.4, §10 |
+| AC | Path 2: Tutor turn — respond path (CitationChip render verified) + abstain path (AbstentionBlock verified) + citation chip click-to-expand. Path 3: capstone/viva → certificate + public verify link. Both paths passing on pre-prod gate |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E6-S3; FE-E5-S1 (CitationChip); FE-E5-S2 (AbstentionBlock); FE-E6-S1 (tutor chat surface); FE-E7-S1 (capstone) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E7 — RAGAS CI Gate
+
+### IN-E7-S1 — RAGAS CI integration (4-dim, every build)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §9 (## §9 RAGAS-CI Gate (locked obligation)); ADR P-003 D-C1 (## Decision → ### Group C — Evaluation) |
+| File-ref | BUILD-IN-001 §4.4, §10, §11 |
+| AC | RAGAS 4-dim gate wired to ci.yml (every build before staging deploy): faithfulness ≥ 0.90, answer relevancy ≥ 0.85, context precision ≥ 0.80, context recall ≥ 0.80; failure = build failure; thresholds use ≥ (non-strict, per ADR P-003 D-C1) |
+| Owner | TEAM-TO-SIZE |
+| Dep | AP-045 golden Q&A set (to-author; PL-E8-S4 — blocks this gate being live); IN-E1-S3 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E7-S2 — Per-style-mode RAGAS runs (all 6 modes)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §9 (## §9 RAGAS-CI Gate (locked obligation)); ADR P-003 D-C1 (## Decision → ### Group C — Evaluation) |
+| File-ref | BUILD-IN-001 §4.4, §10 |
+| AC | RAGAS gate runs independently for all 6 style_modes; each must clear faithfulness ≥ 0.90; per-mode scores reported; any single mode failure = gate failure |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E7-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E7-S3 — Golden Q&A set integration (AP-045)
+
+| Field | Value |
+|---|---|
+| KB-cite | ADR P-003 D-C2 (## Decision → ### Group C — Evaluation); SPEC-IN-001 §9 (## §9 RAGAS-CI Gate (locked obligation)); PL-E8-S4 |
+| File-ref | BUILD-IN-001 §10, §11 |
+| AC | AP-045 golden Q&A set (authored in academy-tutor test suite; all curriculum modules + abstention cases; PL-E8-S4) integrated into RAGAS gate; gate runs against golden set on every CI build. Gate is BLOCKED until AP-045 authored |
+| Owner | TEAM-TO-SIZE |
+| Dep | AP-045 (to-author; PL-E8-S4 not-started) |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E7-S4 — RAGAS build report
+
+| Field | Value |
+|---|---|
+| KB-cite | ADR P-003 D-C1 (## Decision → ### Group C — Evaluation) |
+| File-ref | BUILD-IN-001 §9 |
+| AC | CI generates RAGAS report per build: 4-dim scores × 6 style_modes stored as CI artifact; trend visible across builds; Founder can review RAGAS regression |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E7-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## IN-E8 — Pre-Launch Dependencies & Open Gates
+
+### IN-E8-S1 — AP-053 Bedrock DPA resolution (LAUNCH-BLOCKING)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §10 (## §10 Pre-Launch Dependencies); ADR P-001 ## Consequences (Launch Gate — Phase 1 BLOCKED until resolved (FIX-3)) |
+| File-ref | BUILD-IN-001 §6 FM-3, §8, §11 |
+| AC | DPDPA-compliant AWS Data Processing Agreement covering Bedrock inference (ap-south-1) executed before any student query data flows through it; AP-053 closed; infra confirms LiteLLM → Bedrock connected ONLY after DPA confirmation |
+| Owner | TEAM-TO-SIZE — Founder + counsel/legalpod (legal action, not engineering) |
+| Dep | Legal/counsel action; engineering setup for LiteLLM/Bedrock may proceed in staging without live student data |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E8-S2 — Alert threshold values finalisation (IN-D5)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
+| File-ref | BUILD-IN-001 §7, Open Items |
+| AC | Specific values set and documented for all alert thresholds (spend/latency/error-rate/uptime); IN-D5 open-item closed; thresholds tuned from staging data before production launch |
+| Owner | TEAM-TO-SIZE |
+| Dep | IN-E5-S1; IN-E5-S2; IN-E5-S3; staging data available |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E8-S3 — Academy-qa split (Phase-2 deferred)
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §11 (## §11 Forward Refs / Open) |
+| File-ref | BUILD-IN-001 §3, Open Items |
+| AC | Phase-2 deferred — no action Phase-1; academy-qa documented as Phase-2 split point; E2E + contract tests remain in academy-infra for Phase-1 |
+| Owner | TEAM-TO-SIZE |
+| Dep | Phase-2 planning |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### IN-E8-S4 — Open gates tracking + launch readiness
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-IN-001 §10 (## §10 Pre-Launch Dependencies); SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2) |
+| File-ref | BUILD-IN-001 §11, Open Items |
+| AC | All infra open gates tracked with named owners and target dates: IN-D1 (GH Actions), IN-D7 (Playwright), Grafana hosting, RAGAS toolchain, AP-053 DPA, IN-D5 thresholds; per Operations-and-PMO-Blueprint-v1.0 cadence |
+| Owner | TEAM-TO-SIZE |
+| Dep | — |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-06-04 | Initial living draft. 8 epics, 34 stories. All KB-cites ground-verified. Cross-repo PL-E* deps cited. AP-053 LAUNCH-BLOCKING and AP-045 gate dependency surfaced. SPEC-IN-001 §6 v1.0.1 amendment pending flagged in IN-E5-S1. | Anand Ganesan (Founder & MD) |
