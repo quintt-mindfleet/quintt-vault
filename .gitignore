@@ -20,3 +20,6 @@ desktop.ini
 *.tmp
 *~
 .obsidian/graph.json
+
+# Smart Connections plugin — auto-generated chat artifacts
+Chats/
