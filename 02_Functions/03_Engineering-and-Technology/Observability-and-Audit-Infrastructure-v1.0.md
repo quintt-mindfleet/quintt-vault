@@ -1,9 +1,9 @@
 ---
 title: Observability-and-Audit-Infrastructure v1.0
 type: function-architecture
-status: draft
+status: locked
 canon_version: v1.0
-last_updated: 2026-05-28
+last_updated: 2026-06-08
 owner: Manoprathaban S (Engineering Architect)
 authors:
   - Manoprathaban S (Engineering Architect)
@@ -241,4 +241,6 @@ Per §4.1 (PAVD §2.3-verified; Corrections A–H applied per Founder directive 
 
 ---
 
-*P1-021 complete (§1–§8 + Appendices A–C). Status `draft` pending governance review + Founder/Mano lock.*
+**v1.0 — 2026-06-08 — Locked.** Governance review complete. Amendment triggers carried per §7: ethicspod charter lock, legalpod retention ruling, VMA §6.4 citation correction. No structural changes from draft. Engineering P0 confirmed complete during post-Academy recon (K.0).
+
+*P1-021 complete (§1–§8 + Appendices A–C). Status `locked` · locked 2026-06-08 · Founder/Mano authority.*
