@@ -1,7 +1,7 @@
 ---
 title: MindFleet for Quintuple — Build Sequencing v1.0
 type: build-sequencing-plan
-status: draft
+status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-06-08
@@ -532,6 +532,7 @@ This document is amended when:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-06-08 | Locked — Founder governance review complete. Option A: Mano co-owner review carried as amendment trigger per §9 criterion 3 (persona order change requires Founder ratification). Phase 5 gate current state (§3.2) reflects 2026-06-08 position. No structural changes from draft. Engineering P1 function complete. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-08 | Initial MindFleet for Quintuple Build Sequencing authored. Establishes Phase 5 completion gate (7 criteria), Phase 6 infrastructure sequence (5 steps), 13-persona activation order across 5 tiers (researchpod first, coopod/Thaarai last), fine-tuning sequence (Phase 7), hardware dependency map, and build governance checkpoints. Gating document for Phase 6 coherence. | Anand Ganesan (Founder & MD) via Cowork |
 
 ---

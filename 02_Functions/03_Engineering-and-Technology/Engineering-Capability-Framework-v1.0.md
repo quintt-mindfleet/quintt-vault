@@ -1,7 +1,7 @@
 ---
 title: Engineering Capability Framework v1.0
 type: capability-framework
-status: draft
+status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-06-08
@@ -428,6 +428,7 @@ This document is amended when:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-06-08 | Locked — Founder governance review complete. Option A: Mano co-owner review carried as amendment trigger per §7 criterion 5 (chropod charter lock cross-reference review also pending). No structural changes from draft. Engineering P1 function complete. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-08 | Initial Engineering Capability Framework authored. Establishes capability ladder (L5.1→L5.2→L4→L3→L2), promotion gate criteria, Mano→Hema and Mano→Hari mentorship protocols, Academy catch-up programme, technical hire criteria per layer, engineering onboarding model (30/60/90 days). Co-owned ctopod + chropod. | Anand Ganesan (Founder & MD) via Cowork |
 
 ---
