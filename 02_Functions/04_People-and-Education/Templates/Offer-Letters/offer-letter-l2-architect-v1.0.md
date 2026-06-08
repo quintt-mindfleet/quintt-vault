@@ -181,11 +181,11 @@ I, [CANDIDATE FULL NAME], accept the terms and conditions of this offer as state
 
 **For Quintuple Technology Private Limited**
 
-| | |
-|---|---|
+|               |                                            |
+| ------------- | ------------------------------------------ |
 | Authorised by | Anand Ganesan, Founder & Managing Director |
-| Signature | ___________________________ |
-| Date | ___________________________ |
+| Signature     | ___________________________                |
+| Date          | ___________________________                |
 
 ---
 
