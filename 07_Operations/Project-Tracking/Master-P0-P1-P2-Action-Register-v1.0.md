@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.17
-canon_version: v1.0.17
+version: v1.0.18
+canon_version: v1.0.18
 last_updated: 2026-06-08
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.18 | 2026-06-08 | Stage O.2: CA-Appointment-Brief-v1.0 authored (draft, complete content). P0-019 🟡→✅ (Prec 3.3.1). ✅ 44→45 · 🟡 115→114 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
 | v1.0.17 | 2026-06-08 | Stage O.1: cfopod triad locked (Scope + Prompt + KB-Routing). P0-022 cfopod-Scope-v1.0 🟡→✅ (Prec 3.3.1). version: v1.0 field added to all three files. ✅ 43→44 · 🟡 116→115 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
 | v1.0.16 | 2026-06-08 | Stage N: P1-019 locked (draft→locked, Prec 3.3.3 Notes-only). P1-020 locked (draft→locked, Prec 3.3.3 Notes-only). Option A: Mano review as amendment trigger on both. Engineering P1 function COMPLETE — all 5 P1 items locked. No status count change. Total 167. | Cowork per AG direction |
 | v1.0.15 | 2026-06-08 | Stage M.1: P1-020 MindFleet-for-Quintuple-Build-Sequencing-v1.0 authored (draft, complete content). P1-020 🟡→✅ (Prec 3.3.1). Engineering P1 function complete (all 5 items ✅). ✅ 42→43 · 🟡 117→116 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
@@ -154,7 +155,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 ---
 
-### Live state (post Stage O.1 — 2026-06-08)
+### Live state (post Stage O.2 — 2026-06-08)
 
 | Priority | Count |
 |---|---|
@@ -165,9 +166,9 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Status | Count |
 |---|---|
-| ✅ Complete | 44 |
+| ✅ Complete | 45 |
 | 🟠 In Progress | 8 |
-| 🟡 Not Started | 115 |
+| 🟡 Not Started | 114 |
 
 ---
 
