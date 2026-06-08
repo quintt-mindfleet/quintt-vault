@@ -3,9 +3,10 @@ title: cfopod Scope v1.0
 type: persona-charter
 persona_id: cfopod
 function_alignment: Finance & Capital Operations
-status: draft
+status: locked
+version: v1.0
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-06-08
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
