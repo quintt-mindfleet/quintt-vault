@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.14
-canon_version: v1.0.14
+version: v1.0.15
+canon_version: v1.0.15
 last_updated: 2026-06-08
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.15 | 2026-06-08 | Stage M.1: P1-020 MindFleet-for-Quintuple-Build-Sequencing-v1.0 authored (draft, complete content). P1-020 🟡→✅ (Prec 3.3.1). Engineering P1 function complete (all 5 items ✅). ✅ 42→43 · 🟡 117→116 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
 | v1.0.14 | 2026-06-08 | Stage L.1: P1-019 Engineering-Capability-Framework-v1.0 authored (draft, complete content awaiting lock). P1-019 🟡→✅ (Prec 3.3.1). ✅ 41→42 · 🟡 118→117 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
 | v1.0.13 | 2026-06-08 | Stage J.3: P1-021 locked (status draft→locked). P0-013 + P0-015 confirmed locked (K.0 recon — both advanced during Academy pause). P1-022 confirmed locked (authored + locked during Academy pause). Register reflects actual vault state. ✅ 38→41 · 🟠 10→8 · 🟡 119→118. | Cowork per AG direction |
 | v1.0.12 | 2026-05-28 | Stage J.2: P1-021 Observability-and-Audit-Infrastructure-v1.0 COMPLETE (§1–§8, draft, awaiting governance review). P1-021 🟡→✅ (Prec 3.3.1). 2 children pending orphan-add: Audit-Query-Interface-Spec-v1.0 (P2), Monitoring-and-Alerting-Runbook-v1.0 (P2). Headline: ✅ 37→38/167 (22.8%); 🟡 120→119; 🟠 10 unchanged. Total 167 unchanged. | Cowork per AG direction |
@@ -151,7 +152,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 ---
 
-### Live state (post Stage L.1 — 2026-06-08)
+### Live state (post Stage M.1 — 2026-06-08)
 
 | Priority | Count |
 |---|---|
@@ -162,9 +163,9 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Status | Count |
 |---|---|
-| ✅ Complete | 42 |
+| ✅ Complete | 43 |
 | 🟠 In Progress | 8 |
-| 🟡 Not Started | 117 |
+| 🟡 Not Started | 116 |
 
 ---
 
