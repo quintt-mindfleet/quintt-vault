@@ -23,3 +23,9 @@ desktop.ini
 
 # Smart Connections plugin — auto-generated chat artifacts
 Chats/
+
+# Obsidian config (editor state — not vault content)
+.obsidian/
+
+# LibreOffice lock files
+.~lock.*#
