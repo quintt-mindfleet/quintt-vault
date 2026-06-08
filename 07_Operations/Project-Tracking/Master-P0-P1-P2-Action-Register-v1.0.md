@@ -2,8 +2,8 @@
 title: Master P0/P1/P2 Action Register v1.0
 type: project-tracking
 status: living
-version: v1.0.13
-canon_version: v1.0.13
+version: v1.0.14
+canon_version: v1.0.14
 last_updated: 2026-06-08
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,6 +134,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.14 | 2026-06-08 | Stage L.1: P1-019 Engineering-Capability-Framework-v1.0 authored (draft, complete content awaiting lock). P1-019 🟡→✅ (Prec 3.3.1). ✅ 41→42 · 🟡 118→117 · 🟠 8 unchanged. Total 167. | Cowork per AG direction |
 | v1.0.13 | 2026-06-08 | Stage J.3: P1-021 locked (status draft→locked). P0-013 + P0-015 confirmed locked (K.0 recon — both advanced during Academy pause). P1-022 confirmed locked (authored + locked during Academy pause). Register reflects actual vault state. ✅ 38→41 · 🟠 10→8 · 🟡 119→118. | Cowork per AG direction |
 | v1.0.12 | 2026-05-28 | Stage J.2: P1-021 Observability-and-Audit-Infrastructure-v1.0 COMPLETE (§1–§8, draft, awaiting governance review). P1-021 🟡→✅ (Prec 3.3.1). 2 children pending orphan-add: Audit-Query-Interface-Spec-v1.0 (P2), Monitoring-and-Alerting-Runbook-v1.0 (P2). Headline: ✅ 37→38/167 (22.8%); 🟡 120→119; 🟠 10 unchanged. Total 167 unchanged. | Cowork per AG direction |
 | v1.0.11 | 2026-05-28 | Stage I housekeeping: orphan-add P1-018 children — P1-066 Hardware-Acquisition-Runbook-v1.0 (🟡 Not Started) + P2-050 Persona-Pod-Build-Runbook-v1.0 (🟡 Not Started). P1-018 row 69 Notes updated (children registered). P0-051 Notes-only (v1.0.1 amendment annotation). Multi-Model-Hybrid-LCM v1.0.1: BGE-M3→nomic-embed-text v1.5 (3 occurrences, Founder-authorised). 165→167 rows; 🟡 118→120; ✅ 37 unchanged; 🟠 10 unchanged. P1: 65→66, P2: 49→50. | Cowork per AG direction |
@@ -150,7 +151,7 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 ---
 
-### Live state (post Stage J.3 — 2026-06-08)
+### Live state (post Stage L.1 — 2026-06-08)
 
 | Priority | Count |
 |---|---|
@@ -161,9 +162,9 @@ Of the 13 personas in the canonical inventory, 12 persona-scope documents are pr
 
 | Status | Count |
 |---|---|
-| ✅ Complete | 41 |
+| ✅ Complete | 42 |
 | 🟠 In Progress | 8 |
-| 🟡 Not Started | 118 |
+| 🟡 Not Started | 117 |
 
 ---
 
