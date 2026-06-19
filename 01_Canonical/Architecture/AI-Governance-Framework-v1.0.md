@@ -2,9 +2,9 @@
 title: AI Governance Framework v1.0
 type: canonical-architecture-document
 status: living
-version: v1.0.3
-canon_version: v1.0.3
-last_updated: 2026-05-27
+version: v1.0.4
+canon_version: v1.0.4
+last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 co_authors:
   - legalpod (legal/regulatory sections)
@@ -22,6 +22,7 @@ related:
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
   - "[[Autonomous-Enterprise]]"
   - "[[I-equals-MC2]]"
+  - "[[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]]"
 vault_path: Quintuple-KB/01_Canonical/Architecture/AI-Governance-Framework-v1.0.md
 tags: [canonical, architecture, ai-governance, ethics, dpdpa, hitl, responsible-ai, ethicspod-dependency]
 ---
@@ -120,6 +121,8 @@ Quintuple's approach: design the governance architecture to the highest defensib
 ### 2.2 Digital Personal Data Protection Act 2023 (DPDPA)
 
 **Status:** Operative. Quintuple is a Data Fiduciary.
+
+> **Per-product-line scoping (added 2026-06-20, v1.0.4).** The Data Fiduciary role follows *who determines the purpose and means* of processing, which can differ by product line. The categories in this section retain Quintuple as Fiduciary. For **Edu OS B2B institutional deployments**, the **institution is the Data Fiduciary and Quintuple is the Data Processor** — consent flows through the institution under a DPA. See [[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]] (Edu OS vertical canon).
 
 **What it requires from Quintuple:** The DPDPA applies to any entity that determines the purpose and means of processing personal data of individuals in India. Quintuple processes personal data across four categories (employees, Academy B2C students, Academy B2B students, Distributor OS tenant users). As a Data Fiduciary, Quintuple must:
 
@@ -614,6 +617,7 @@ This Framework is the governance mandate that all other canonical architecture d
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.4 | 2026-06-20 | §2.2 — added per-product-line fiduciary-scoping note cross-referencing [[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]] (institution-as-Data-Fiduciary / Quintuple-as-Processor for Edu OS B2B institutional deployments). Existing four-category classification unchanged. Releases the amendment queued at ADR-P001 lock. Status `active` left as-is (pre-existing drift, out of scope). | Founder (Anand Ganesan) |
 | v1.0.3 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; no content change). | Founder |
 | v1.0.2 | 2026-05-25 | §1.4 Two-Layer Architecture Note added — clarifies legal/governance layer relationship with [[MindFleet-Architecture-Rules-v1.0]] Part A engineering/operational layer. Resolves the structural conflict between two "Seven Rules" canons: each document operates at a distinct layer; neither supersedes the other. Zero existing content modified. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0.1 | 2026-05-25 | Status promoted from `draft` to `active` following Batch 7 reconciliation review. Content unchanged from v1.0. Closes upstream dependencies in [[masterpod-Scope-v1.0]] §10.4 (Corpus Readiness Threshold / deployment gate), [[Legal-and-Governance-Blueprint-v1.0]] §L6, [[Fundraising-Strategy-Framework-v1.0]] §6.1 (Series A milestone gating item), and all 13 persona charters' §9 Governance Interface references. Confirmed via full-file read 2026-05-25 that all 10 sections, three appendices, per-persona DPDPA register, per-persona Tier 1/2/3 matrix, three consent disclosure templates, Two-Gate Charter Review protocol, Cascade Effect protocol, and Incident Response protocol are intact. **Flagged but not resolved:** Structural conflict between this Framework's §5 (Seven Architecture Governance Rules) and [[MindFleet-Architecture-Rules-v1.0]] Part A (Rules 1–7) — both documents claim authoritative seven-rule definitions with partial overlap (Rules 1, 2, 5 align; Rules 3, 4, 6, 7 differ). Resolution requires a dedicated Founder reconciliation batch. Frontmatter `related:` still carries [[Vault-Master-Architecture-v1.2]] which remains missing on disk — to be addressed when that document is authored. | Founder (Anand Ganesan) |
