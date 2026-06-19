@@ -12,3 +12,6 @@
 
 # Per-vertical config markers (scoped — NOT blanket *.json, so root opencode.json stays tracked)
 03_Verticals/**/*-os.json
+
+# LibreOffice lock files
+.~lock.*#
