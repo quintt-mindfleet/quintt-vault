@@ -11,7 +11,7 @@ persona_routing: [masterpod]
 related:
   - "[[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]]"
   - "[[Edu-OS-Vault-Authoring-Protocol-v0.1]]"
-vault_path: Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/00_Recon/Session-Recap-2026-06-20-edu-os-a1-lock.md
+vault_path: Quintuple-KB/00_Vault-System/Session-Recaps/Session-Recap-2026-06-20-edu-os-a1-lock.md
 tags: [session-recap, continuity, edu-os, a1-lock, data-governance]
 ---
 

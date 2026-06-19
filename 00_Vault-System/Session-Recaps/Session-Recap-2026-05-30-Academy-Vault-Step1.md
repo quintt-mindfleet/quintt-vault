@@ -6,7 +6,7 @@ version: v1.0
 last_updated: "2026-05-30"
 owner: Founder
 classification: internal
-vault_path: "03_Verticals/03_MindFleet-Academy-Platform/00_Recon/Session-Recap-2026-05-30-Academy-Vault-Step1.md"
+vault_path: Quintuple-KB/00_Vault-System/Session-Recaps/Session-Recap-2026-05-30-Academy-Vault-Step1.md
 tags:
   - session-recap
   - academy
