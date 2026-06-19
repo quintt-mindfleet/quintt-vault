@@ -1,0 +1,218 @@
+---
+title: Data Governance & Fiduciary ADR — Edu OS
+type: architectural-decision-record
+status: draft
+version: v0.1
+last_updated: 2026-06-20
+owner: Anand Ganesan (Founder & MD)
+classification: Internal — Authoritative
+access: full-read-all-team
+persona_routing: [masterpod, legalpod, ctopod]
+related:
+  - "[[AI-Governance-Framework-v1.0]]"
+  - "[[Legal-and-Governance-Blueprint-v1.0]]"
+  - "[[Vault-Architecture-ADR-v1.0]]"
+  - "[[Edu-OS-Vault-Authoring-Protocol-v0.1]]"
+  - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
+  - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
+vault_path: Quintuple-KB/01_Canonical/Architecture/Data-Governance-and-Fiduciary-ADR-v0.1.md
+tags: [adr, dpdp, data-governance, fiduciary, edu-os, moat, consent, minors]
+supersedes_scope: "AI-Governance-Framework-v1.0 §2.2 and Legal-and-Governance-Blueprint-v1.0 L4 — for Edu OS B2B institutional scope ONLY"
+---
+
+# Data Governance & Fiduciary ADR — Edu OS
+
+> **Status: DRAFT.** Three rulings (R1, R2, R3) require Founder confirmation before this ADR moves to `locked`. They are flagged inline and listed in §9.
+> Legal positions herein are architectural decisions, not legal advice. Counsel review required before any regulatory engagement, investor diligence, or commercial contract.
+
+---
+
+## 1 — Context
+
+Edu OS places Quintuple inside the personal data of **minors** (school and 12th-standard students; the live demo syllabus is 12th-standard state-board Computer Science). This is a categorically different data-governance posture from the MindFleet Academy Platform, which was deliberately scoped to **18+** specifically to avoid children's-data obligations under DPDP.
+
+Two forces collide and must be resolved in a single decision:
+
+1. **Moat Layer 1 — Government Data Intelligence Channel.** The thesis requires Quintuple to provide the Tamil Nadu government with real-time, cross-institutional, governed learning-outcome data. Every institution that adopts deepens this asset.
+2. **Moat Layer 2 — DPDP-compliant, institution-as-Fiduciary architecture.** DPDP prohibits tracking, monitoring, profiling, and behavioural targeting of children, and requires verifiable parental consent before processing a minor's data.
+
+A naive reading of Layer 1 ("Quintuple reads student learning data across all institutions and feeds it to government") **directly violates** Layer 2. This ADR exists to resolve that tension at the architectural level, define the fiduciary boundary, specify the minor/guardian consent pipeline, and state precisely what data crosses each boundary.
+
+### 1.1 — Regulatory anchor (verified 2026-06-20)
+
+- DPDP Rules 2025 notified **14 Nov 2025**; staggered enforcement.
+- Substantive obligations (notice/consent, security safeguards, children's-data rules, breach notification, retention/erasure, data-principal rights) carry a **hard compliance deadline of 13 May 2027** (18-month transition).
+- Children's-data violations and breach-notification failures: penalties up to **₹200 crore**.
+- Children's-data rules (Rule 10 / §9 of the Act): **verifiable parental consent** required before processing a minor's data; approved verification methods include **DigiLocker**-based identity/relationship verification; **prohibition** on tracking, monitoring, profiling, behavioural targeting of children; **age-gate** obligation.
+- **Educational-institution carve-out (UPSIDE — confirm with counsel):** the Rules exempt educational institutions from *some* parental-consent requirements given the nature of their services. Partial and conditional, not a blanket pass. Critically, the carve-out attaches to the **educational institution**, not to a SaaS vendor — a third independent reason the institution must be the Fiduciary. **Do not rely on this until counsel confirms scope against the final Rules' schedules.**
+
+### 1.2 — The canon conflict this ADR resolves
+
+`AI-Governance-Framework-v1.0` §2.2 and `Legal-and-Governance-Blueprint-v1.0` L4 state that **Quintuple is the Data Fiduciary** for student, tenant, and employee data. The Edu OS architecture requires the **institution** to be the Fiduciary. These are not in conflict once scoped by product line (see §2). This ADR **does not** overturn the existing canon globally; it scopes it.
+
+---
+
+## 2 — Decision: The Fiduciary Boundary (R1)
+
+> **R1 — FOUNDER CONFIRMATION REQUIRED.** Scope the supersession to Edu OS. Do not apply it globally.
+
+Under DPDP, the Data Fiduciary is the entity that **determines the purpose and means** of processing. That test resolves cleanly by product line:
+
+| Product line | Determines purpose & means | DPDP role of Quintuple | Canon status |
+|---|---|---|---|
+| **Edu OS (B2B institutional)** | The institution | **Data Processor** | THIS ADR governs |
+| Academy B2C (direct enrollment) | Quintuple | **Data Fiduciary** | AIGF §2.2 / Blueprint L4 remain correct — unchanged |
+| Distributor OS | Tenant / Quintuple per existing terms | per existing terms | unchanged |
+
+**Decision.** For Edu OS, the **institution is the Data Fiduciary** and **Quintuple is the Data Processor**. Consent flows through the institution to the data principal (student / guardian). Quintuple processes only on the institution's documented instructions, under a Data Processing Agreement (DPA).
+
+**Why a blanket supersession is wrong.** Asserting "institution-as-Fiduciary supersedes Quintuple-as-Fiduciary" without scope would misclassify Academy B2C — where Quintuple genuinely determines purpose and means — and would itself be a DPDP misstatement. The recap's phrasing must be read as **Edu-OS-scoped**.
+
+**Canon action (queued).** Amend `AI-Governance-Framework-v1.0` §2.2 to add a cross-reference: "For Edu OS B2B institutional deployments, the institution is the Data Fiduciary and Quintuple is the Data Processor — see Data-Governance-and-Fiduciary-ADR." This keeps the vault internally consistent. Do **not** edit AIGF before R1 is confirmed.
+
+### 2.1 — The processing chain (Edu OS)
+
+```
+Data Principal (student / guardian)
+        │  consent (via institution)
+        ▼
+Institution  ──────────────  DATA FIDUCIARY
+        │  documented instructions + DPA
+        ▼
+Quintuple    ──────────────  DATA PROCESSOR
+        │  sub-processor DPA
+        ▼
+AWS Bedrock (Mumbai ap-south-1, no logging/training)  ──  SUB-PROCESSOR
+```
+
+Each link requires a written DPA. The institution's notice to the data principal must disclose Quintuple (processor) and AWS Bedrock (sub-processor), and the AI processing scope, per AIGF §6.1 / §6.3. In-region inference (ap-south-1, no logging) is the reasonable-security-measure baseline already locked in `Academy-Platform-ADR-P001`.
+
+---
+
+## 3 — Decision: The Minor / Guardian Consent Pipeline
+
+Edu OS processes minors' data. The Academy 18+ escape hatch does not apply. The pipeline:
+
+1. **Age-gate at the institution boundary.** The institution classifies each student record as minor / adult at onboarding. Technical measure to prevent processing a minor's data without verified guardian consent (Rule 10 obligation).
+2. **Verifiable guardian consent, institution-mediated.** Consent is obtained by the institution (Fiduciary). Design to the approved Rule 10 verification methods (DigiLocker-based identity + parent-child relationship verification as the primary path). Quintuple provides the consent-capture and audit substrate; the institution owns the consent relationship.
+3. **Itemised, purpose-specific notice.** Plain-language notice listing: what is collected, each purpose (including AI tutoring, comprehension assessment, and **aggregate outcome reporting to government/accreditation bodies** — see §4/R2), retention timeline, sub-processors, and withdrawal mechanism. Notice must be compatible with the Consent Manager APIs expected to operationalise mid-2026.
+4. **Separated minor-data handling, zero profiling.** Minor records are processed under the comprehension-only constraint (§5). No behavioural/psychological inference, no behavioural targeting, no tracking beyond what the institution's educational purpose requires.
+5. **Consent withdrawal + erasure path.** Withdrawal propagates from institution → Quintuple → sub-processor. Erasure honoured within DPDP timelines, with 48-hour pre-erasure notice where required.
+6. **Audit trail.** Every consent event (grant, scope, timestamp, verification method, withdrawal) is immutably logged — the same audit substrate that doubles as governance-proof for the moat and as NAAC-grade evidence.
+
+**Phasing.** The pipeline must be *designed and demonstrable* before the minister meeting (it is part of the legal-defensibility spine of the infrastructure proposal) and *fully operational* before 13 May 2027. The educational-institution carve-out (§1.1) may narrow the consent burden — confirm with counsel; architect for the full obligation regardless, so the design is robust if the carve-out is narrower than hoped.
+
+---
+
+## 4 — Decision: What Crosses the Boundary (R2) — Moat-Tension Resolution
+
+> **R2 — FOUNDER CONFIRMATION REQUIRED.** The Layer-1 government channel carries aggregate statistics only. This constrains the data asset to aggregate intelligence, not individual longitudinal profiles.
+
+Three boundaries, three rules:
+
+### 4.1 — Student ↔ Institution (inside the tenant)
+All student PII and comprehension data **stays inside the institution tenant**. This is the institution's own data about its own students; Quintuple processes it as Processor under DPA. Nothing crosses *out of the institution in identified form*. RLS + tenant isolation enforce this (extends the Academy platform tenant model).
+
+### 4.2 — Institution ↔ Quintuple (platform-operation plane)
+Quintuple may operate a controlled, audited, **Quintuple-only service-role read lane** for **aggregate** platform-operation and governance metrics (adoption, engagement, mastery/completion rates, abstention rate, citation rate, audit completeness, cost-per-student) — extending the Academy C6 pattern. **Constraint for Edu OS:** this lane must read **aggregate, comprehension/outcome data only**, never individual behavioural data, and its purpose must be disclosed in the DPA + the institution's consent notice. The Academy C6 lane was built under Quintuple-as-Fiduciary / 18+; it is **not automatically valid for Edu OS minors** and must be re-scoped (see R3, §6).
+
+### 4.3 — Quintuple ↔ Government (Layer 1 moat channel)
+**Only** aggregated, de-identified, cross-institutional comprehension/outcome statistics cross to government. Hard constraints:
+
+- **Aggregate only.** No individual student record. No individual behavioural profile. Ever.
+- **Minimum-cell-size / k-anonymity threshold** on every released aggregate to prevent re-identification (small cohorts suppressed or rolled up).
+- **Comprehension/outcome only** (per §5), never behavioural or psychological inference.
+- **Purpose disclosed at collection** — the institution's consent notice names aggregate government/accreditation reporting as a processing purpose. Without that disclosure, the channel is unlawful regardless of aggregation.
+- **Institution-authorised.** The institution (Fiduciary) authorises the aggregate disclosure; Quintuple (Processor) performs the aggregation on instruction.
+
+**This is the resolution.** Layer 1 and Layer 2 coexist *only* under these constraints. The compounding moat asset is therefore a **cross-institutional aggregate-intelligence asset**, not an individual-surveillance asset. This is the only version that survives DPDP §9 and the minister's legal advisor — and it is the stronger category position, because it makes the government a beneficiary of governed statistics rather than a recipient of children's personal data.
+
+---
+
+## 5 — Invariant: The Comprehension vs. Behavioural Line (inherited, locked)
+
+Already locked elsewhere; restated here because it is the load-bearing technical guarantee for §3 and §4.
+
+- **PERMITTED:** comprehension signals — academic performance, mastery state, assessment outcomes, learning progress against curriculum.
+- **PROHIBITED:** psychological/behavioural/emotional inference about students; behavioural monitoring; profiling; behavioural targeting.
+
+For minors under DPDP, this line is not a preference — it is the boundary between lawful educational processing and a ₹200-crore children's-data violation. Every feature, every retrieval query, every aggregate must be classifiable as comprehension-only. Anything that infers *state of mind* rather than *state of knowledge* is out of scope by architecture, not by policy.
+
+---
+
+## 6 — Decision: Re-scope the Cross-Tenant Read Lane for Edu OS (R3)
+
+> **R3 — FOUNDER CONFIRMATION REQUIRED.** The Academy C6 service-role read lane does not transfer unmodified to Edu OS.
+
+The Academy command-centre lane (`quintuple_command_ro`, ADR-P-004 / SPEC-DM-001 §10) was designed under Quintuple-as-Fiduciary, for 18+ students. For Edu OS it must be re-derived under institution-as-Fiduciary, for minors:
+
+- The lane is permitted for **aggregate** platform-operation/governance metrics only (§4.2).
+- It must be **disclosed as a processing purpose** in the institution DPA and consent notice — not merely designed into migration 1 as an internal capability.
+- It must be **incapable of reading individual minor behavioural data** by construction (comprehension-only views; minimum-cell-size on any cross-tenant aggregate).
+- `command_read_log` audit applies, extended with the disclosed-purpose tag.
+
+**Open design question (Q-EduOS-1):** whether the government aggregate channel reads from the same service-role lane (with a stricter de-identification view on top) or a separate, physically distinct aggregation path. Recommendation: **separate path** — the government channel and the internal product-ops channel have different lawful bases, different recipients, and different blast radius; collapsing them invites a single misconfiguration to leak across both. Decide at spec time.
+
+---
+
+## 7 — Consequences
+
+**Positive.**
+- The moat is made DPDP-survivable and therefore *defensible in diligence and in the minister's room* — the only state in which it is actually a moat.
+- Institution-as-Fiduciary positions Quintuple inside the educational-institution carve-out (if confirmed) and removes Quintuple from the highest-penalty exposure surface (the Fiduciary carries the ₹200-crore children's-data liability; the Processor's exposure is contractually bounded by the DPA).
+- Aggregate-only government channel reframes the government relationship from "vendor handing over student data" (politically and legally toxic) to "governed statistical intelligence" (an infrastructure good).
+
+**Negative / costs.**
+- The Layer-1 asset is constrained to aggregate statistics, not individual longitudinal profiles. Any future product thesis that assumed individual cross-institutional tracking is **dead on arrival** — confront this now, not after a pivot.
+- A real consent-and-DPA operational burden lands on the institution. Onboarding friction rises. The first 2–3 coaching-centre reference customers will feel this; budget sales/onboarding effort for it.
+- The Academy platform's C6 lane and consent posture do **not** port to Edu OS unmodified. Re-derivation cost (§6) is real engineering, not a copy.
+- Verifiable-parental-consent via DigiLocker is an integration dependency with its own failure modes (parents without DigiLocker, relationship-verification gaps). Needs a fallback consent path.
+
+**Second-order.**
+- If a competitor signs institutions as Processor-only without the Fiduciary discipline, they inherit the children's-data liability and cannot stand in the carve-out — this ADR is itself a competitive weapon, not just a compliance artifact. Say so in the moat narrative.
+- The minister's officials will test the legal basis. This ADR is upstream of the infrastructure-proposal deck's legal-defensibility section; that section should be written *from* this ADR, not independently.
+
+---
+
+## 8 — Compliance Posture Summary (for the minister deck / investor diligence)
+
+One paragraph, defensible with the Founder absent from the room:
+
+> Edu OS is architected with the **institution as Data Fiduciary** and Quintuple as Data Processor under a written DPA, with verifiable guardian consent flowing through the institution and an absolute architectural prohibition on tracking, monitoring, profiling, or behavioural inference of minors. Government receives **only aggregated, de-identified, minimum-cell-size learning-outcome statistics**, a purpose disclosed to data principals at collection. The design targets full operational compliance ahead of the **13 May 2027** DPDP hard deadline. Competitors who built on a vendor-as-Fiduciary, individual-tracking model carry the ₹200-crore children's-data liability and cannot retroactively re-architect into the educational-institution consent posture.
+
+---
+
+## 9 — Founder Confirmations Required Before Lock
+
+- **R1 (§2):** Confirm the fiduciary supersession is **scoped to Edu OS**, not global; Academy B2C / Distributor OS canon stands unchanged.
+- **R2 (§4):** Confirm the Layer-1 government channel is **aggregate-statistics-only**, accepting that the moat asset is aggregate intelligence, not individual longitudinal profiles.
+- **R3 (§6):** Confirm the Academy C6 read lane is **re-scoped** for Edu OS (aggregate, comprehension-only, disclosed-purpose) rather than reused as-is.
+
+## 10 — Open Questions (non-blocking)
+
+- **Q-EduOS-1:** Government aggregate channel — shared service-role lane with a de-identification view, or physically separate path? (Recommendation: separate.)
+- **Q-EduOS-2:** Educational-institution carve-out — exact scope under the final Rules' schedules. Counsel to confirm. Architect for the full obligation regardless.
+- **Q-EduOS-3:** DigiLocker-consent fallback path for guardians without DigiLocker.
+- **Q-EduOS-4:** Coaching centres — do they qualify as "educational institutions" for the carve-out, or only formally recognised schools/colleges? Material for the 0–90-day GTM cohort.
+- **Q-EduOS-5:** Consent Manager API integration timing (framework operationalising mid-2026) vs. Edu OS launch sequence.
+
+## 11 — Canon Inheritance & Conflict Register
+
+| Claim | Source | Status |
+|---|---|---|
+| Quintuple is Data Fiduciary (student/tenant/employee) | AIGF §2.2; Legal Blueprint L4 | ⚠️ SCOPED by this ADR — true for Academy B2C / Distributor OS; for Edu OS, institution is Fiduciary. Amendment queued. |
+| Institution-as-Fiduciary supersedes Quintuple-as-Fiduciary | Session recap 2026-06-19 | ⚠️ READ AS EDU-OS-SCOPED — a global reading would misclassify Academy B2C. |
+| Comprehension permitted; behavioural inference prohibited | Locked (do-not-relitigate) | ✅ INHERITED — restated §5 as load-bearing invariant. |
+| In-region inference, no logging, DPA with Bedrock | ADR-P-001; AIGF §2.2 | ✅ INHERITED — sub-processor link §2.1. |
+| C6 Quintuple-only service-role read lane | ADR-P-004; SPEC-DM-001 §10 | ⚠️ RE-SCOPED for Edu OS — §6 / R3. |
+| Institution-as-tenant model | Locked (do-not-relitigate) | ✅ INHERITED — boundary §4.1. |
+| DPDP children's-data rules, 13 May 2027 deadline, ₹200cr | Web-verified 2026-06-20 (MeitY notification + practitioner analyses) | ✅ FACT — counsel to confirm application detail. |
+| Educational-institution consent carve-out | Web (EY analysis of DPDP Rules 2025) | 🟡 UPSIDE — counsel to confirm scope; do not rely on yet. |
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v0.1 | 2026-06-20 | Initial draft. Establishes the Edu-OS fiduciary boundary (institution-as-Fiduciary, scoped — R1), the minor/guardian consent pipeline, the boundary-crossing data rules and the Layer-1/Layer-2 moat-tension resolution (aggregate-only government channel — R2), and the re-scope of the Academy C6 read lane for Edu OS minors (R3). Scopes — does not overturn — AIGF §2.0 and Legal-and-Governance-Blueprint L4. Status held at `draft`: R1/R2/R3 require Founder confirmation before promotion to `locked`. Verified against DPDP Rules 2025 (notified 14 Nov 2025; hard deadline 13 May 2027). | Founder (Anand Ganesan) |
