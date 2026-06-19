@@ -2,8 +2,8 @@
 title: Vault Architecture ADR v1.0
 type: architectural-decision-record
 status: locked
-version: v1.0.1
-canon_version: v1.0.1
+version: v1.0.2
+canon_version: v1.0.2
 last_updated: 2026-05-27
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -327,7 +327,7 @@ normalise to the canonical value.
 
 **Operational doctrine (children of blueprints):**
 `policy` · `sop` · `framework` · `playbook` · `handbook` · `protocol` · `child-document` ·
-`operational-runbook`
+`operational-runbook` · `session-recap`
 
 **Research:**
 `research-briefing` · `standing-index` · `registry` · `strategic-intel` · `brief`
@@ -553,6 +553,7 @@ is *now* — which is why the ratification points (§10.3) are surfaced before, 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-06-19 | Added `session-recap` to §6.2 type enum — recurring session-continuity class for the chat-window handoff workflow. | Founder (Anand Ganesan) |
 | v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-27 | Initial ADR authored. Locks (A) the five-state status lifecycle `draft \| living \| locked \| superseded \| archived` + `mutability: append-only` modifier, retiring `active`/`live`/`live (deferred naming)`/`locked-append-only`; (B) the controlled type vocabulary (§6.2) absorbing the ~37 in-use strings into a curated enum, with the governance rule that status and type are closed vocabularies extended only by VMA amendment; (C) the Vertical × Function → Persona model with per-vertical-substructure-within-`03_Verticals` correct-by-rule and the 11-folder-invariance guard. Specifies the two-corpus inclusion rule (fine-tune vs retrieval) and the §12.4 retrieval-tier amendment. Triggers the VMA v1.0 → v1.1 amendment (§9) and specifies the class-aware reconciliation sweep (§10) with four Founder ratification points. Authored from the Vault-Index-v1.0 ground-truth baseline (210 files). | Founder (Anand Ganesan) |
 
