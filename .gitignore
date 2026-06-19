@@ -15,3 +15,6 @@
 
 # LibreOffice lock files
 .~lock.*#
+
+# Local vault-census toolkit + generated outputs (not vault content)
+_CENSUS/
