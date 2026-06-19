@@ -32,5 +32,14 @@ Chats/
 *.docx
 *.html
 
+# Exclude all nested .obsidian directories (sub-vault editor state)
+**/.obsidian/
+
+# Binary spreadsheet files
+*.xlsx
+
+# Vertical config markers (not vault Markdown)
+**/*-os.json
+
 # LibreOffice lock files
 .~lock.*#
