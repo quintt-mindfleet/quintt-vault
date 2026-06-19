@@ -1,27 +1,29 @@
 ---
-title: Data Governance & Fiduciary ADR — Edu OS
-type: architectural-decision-record
+title: "Edu OS ADR P-001 — Data Governance & Fiduciary"
+type: vertical-adr
 status: draft
 version: v0.1
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
-classification: Internal — Authoritative
-access: full-read-all-team
+classification: Hybrid IP
+agent_scope: internal-exclude
 persona_routing: [masterpod, legalpod, ctopod]
 related:
   - "[[AI-Governance-Framework-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-  - "[[Vault-Architecture-ADR-v1.0]]"
   - "[[Edu-OS-Vault-Authoring-Protocol-v0.1]]"
+  - "[[Vault-Architecture-ADR-v1.0]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
-vault_path: Quintuple-KB/01_Canonical/Architecture/Data-Governance-and-Fiduciary-ADR-v0.1.md
-tags: [adr, dpdp, data-governance, fiduciary, edu-os, moat, consent, minors]
-supersedes_scope: "AI-Governance-Framework-v1.0 §2.2 and Legal-and-Governance-Blueprint-v1.0 L4 — for Edu OS B2B institutional scope ONLY"
+vault_path: Quintuple-KB/03_Verticals/08_Edu-OS/03_ADR/Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v0.1.md
+tags: [vertical-adr, edu-os, dpdp, data-governance, fiduciary, moat, consent, minors, draft]
+supersedes_scope: "Scopes (does not overturn) AI-Governance-Framework-v1.0 §2.x and Legal-and-Governance-Blueprint-v1.0 L4 — for Edu OS B2B institutional scope only. The company-wide fiduciary canon remains in 01_Canonical; this document is its Edu-OS vertical application."
 ---
 
-# Data Governance & Fiduciary ADR — Edu OS
+# Edu OS ADR P-001 — Data Governance & Fiduciary
 
+> **Placement & canon relationship.** This is a **vertical ADR** (`03_Verticals/08_Edu-OS/`), not company canon. It is the Edu-OS-specific *application* of Quintuple's data-governance posture — the structural analog of the Academy Platform's vertical governance ADRs (P-001/Corpus-Boundary). The company-wide governance canon (`AI-Governance-Framework`) stays in `01_Canonical/` and receives only a one-line cross-reference pointing here. Edu-OS-specific decisions never live in company canon.
+>
 > **Status: DRAFT.** Three rulings (R1, R2, R3) require Founder confirmation before this ADR moves to `locked`. They are flagged inline and listed in §9.
 > Legal positions herein are architectural decisions, not legal advice. Counsel review required before any regulatory engagement, investor diligence, or commercial contract.
 
@@ -68,7 +70,7 @@ Under DPDP, the Data Fiduciary is the entity that **determines the purpose and m
 
 **Why a blanket supersession is wrong.** Asserting "institution-as-Fiduciary supersedes Quintuple-as-Fiduciary" without scope would misclassify Academy B2C — where Quintuple genuinely determines purpose and means — and would itself be a DPDP misstatement. The recap's phrasing must be read as **Edu-OS-scoped**.
 
-**Canon action (queued).** Amend `AI-Governance-Framework-v1.0` §2.2 to add a cross-reference: "For Edu OS B2B institutional deployments, the institution is the Data Fiduciary and Quintuple is the Data Processor — see Data-Governance-and-Fiduciary-ADR." This keeps the vault internally consistent. Do **not** edit AIGF before R1 is confirmed.
+**Canon action (queued).** Amend `AI-Governance-Framework-v1.0` §2.2 to add a one-line cross-reference: "Fiduciary role is determined per product line. For Edu OS B2B institutional deployments, the institution is the Data Fiduciary and Quintuple is the Data Processor — see `Edu-OS-ADR-P001-Data-Governance-and-Fiduciary`." This keeps company canon consistent while the Edu-OS-specific decision stays in the vertical. Do **not** edit AIGF before R1 is confirmed.
 
 ### 2.1 — The processing chain (Edu OS)
 
@@ -215,4 +217,5 @@ One paragraph, defensible with the Founder absent from the room:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v0.1 | 2026-06-20 | Initial draft. Establishes the Edu-OS fiduciary boundary (institution-as-Fiduciary, scoped — R1), the minor/guardian consent pipeline, the boundary-crossing data rules and the Layer-1/Layer-2 moat-tension resolution (aggregate-only government channel — R2), and the re-scope of the Academy C6 read lane for Edu OS minors (R3). Scopes — does not overturn — AIGF §2.0 and Legal-and-Governance-Blueprint L4. Status held at `draft`: R1/R2/R3 require Founder confirmation before promotion to `locked`. Verified against DPDP Rules 2025 (notified 14 Nov 2025; hard deadline 13 May 2027). | Founder (Anand Ganesan) |
+| v0.1 | 2026-06-20 | Initial draft. Establishes the Edu-OS fiduciary boundary (institution-as-Fiduciary, scoped — R1), the minor/guardian consent pipeline, the boundary-crossing data rules and the Layer-1/Layer-2 moat-tension resolution (aggregate-only government channel — R2), and the re-scope of the Academy C6 read lane for Edu OS minors (R3). Scopes — does not overturn — AIGF §2.x and Legal-and-Governance-Blueprint L4. Status held at `draft`: R1/R2/R3 require Founder confirmation before promotion to `locked`. Verified against DPDP Rules 2025 (notified 14 Nov 2025; hard deadline 13 May 2027). | Founder (Anand Ganesan) |
+| v0.1 (corrected) | 2026-06-20 | Placement correction prior to lock: relocated from `01_Canonical/Architecture/` to `03_Verticals/08_Edu-OS/03_ADR/`; retyped `architectural-decision-record` → `vertical-adr`; added `agent_scope: internal-exclude`; renamed to Edu-OS vertical ADR P-series. Edu-OS-specific governance is a vertical application, not company canon (analog to Academy Platform vertical ADRs). Supersedes the misplaced copy committed in 73e5557. | Founder (Anand Ganesan) |
