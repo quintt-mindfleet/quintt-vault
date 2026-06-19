@@ -47,9 +47,14 @@ Every vault knowledge document you create or modify is born VMA-compliant:
 
 ## Git hygiene
 Track only `.md` (+ referenced assets) and root tooling files (`AGENTS.md`,
-`opencode.json`). Never track: `**/.obsidian/`, `*.pdf`, `*.docx`, `*.html`, `*.xlsx`,
-vertical `*-os.json`. Conventional commits with scope: `feat(edu-os):`, `fix(edu-os):`,
-`chore(vault):`. One logical unit per commit; update the doc's CHANGELOG in the same commit.
+`opencode.json`). The authoritative deny-list lives in `.gitignore` — do not duplicate
+or re-derive it here; if something untracked should be ignored, add it there.
+Stage **explicit paths only** — `git add <path>`; never `git add -A` or `git add .`.
+The deny-list is the safety net; explicit staging is the discipline.
+Git commands use **working-tree-relative paths** (no `Quintuple-KB/` prefix); the
+`vault_path` frontmatter field uses the logical `Quintuple-KB/` prefix.
+Conventional commits with scope: `feat(edu-os):`, `fix(edu-os):`, `chore(vault):`.
+One logical unit per commit; update the doc's CHANGELOG in the same commit.
 
 ## Pre-commit self-check (run before every commit, for vault knowledge documents)
 [ ] frontmatter complete  [ ] status canonical  [ ] type sanctioned  [ ] version if required
@@ -62,3 +67,4 @@ Any fail → STOP, report, fix. Do not commit a non-compliant document.
 - Delete a document (supersede instead).
 - Batch multiple unverified changes.
 - Touch the legacy-drift backlog unless explicitly instructed (separate scheduled sweep).
+- Modify anything under `03_Verticals/03_MindFleet-Academy-Platform/` — it is reference-only; Edu OS refactors are authored fresh into `03_Verticals/08_Edu-OS/`.
