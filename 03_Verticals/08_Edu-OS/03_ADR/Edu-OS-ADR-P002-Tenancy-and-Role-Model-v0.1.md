@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Tenancy & Role Model (Four-Layer Authorization)"
 type: vertical-adr
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -22,7 +22,7 @@ tags: [edu-os, adr, tenancy, authorization, rbac, rls, role-model]
 
 ## 1. Status & Scope
 
-**DRAFT** (v0.1). This ADR rules the Edu OS authorization architecture: the tenancy boundary, the four-layer access model, the enforcement-point separation, the target membership schema, and the strict subset built for the Tamil Nadu Education Minister demo. It inherits the fiduciary boundary locked in **A1 ([[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]])** and reshapes the Academy substrate (SPEC-DM-001) toward institution-readiness. It does **not** author migration DDL — that is A4 (schema refactor build). This ADR decides; A4 builds.
+**LIVING** (v0.2). This ADR rules the Edu OS authorization architecture: the tenancy boundary, the four-layer access model, the enforcement-point separation, the target membership schema, and the strict subset built for the Tamil Nadu Education Minister demo. It inherits the fiduciary boundary locked in **A1 ([[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]])** and reshapes the Academy substrate (SPEC-DM-001) toward institution-readiness. It does **not** author migration DDL — that is A4 (schema refactor build). This ADR decides; A4 builds.
 
 ## 2. Context (established, not re-derived)
 
@@ -32,9 +32,9 @@ The built Academy substrate is a single `users.role` enum (`student|trainer|admi
 
 Evaluated against a seven-axis access-control spectrum and deliberately narrowed to four enforced layers plus relationship-scoped RLS. Each layer answers a distinct question and is enforced at a distinct point. **The layers are not collapsed into RLS.**
 
-**D1 — Role (RBAC): *who you are.*** Tenant-scoped positional identity. No global roles — a role grants rights only within `institution = tenant`. Confirmed roles: `student`, `faculty`, `institution-admin` (principal), `registrar`, `HOD`, `guardian`. (Completing the Role-vs-Skill split for the remaining taxonomy titles — mentor/counsellor, admissions-officer, IQAC/compliance-officer, class-rep — is a bounded follow-on noted in §9; the four-layer model itself is settled.)
+**D1 — Role (RBAC): *who you are.*** Tenant-scoped positional identity. No global roles — a role grants rights only within `institution = tenant`. Roles: `student`, `faculty`, `institution-admin` (principal), `registrar`, `HOD`, `counsellor/mentor`, `guardian`. Counsellor/mentor added per Q-A2-1: a dedicated counsellor is a standalone non-teaching identity, while a faculty member acting as mentor is `faculty` + a `mentor↔student` relationship, not a new role. All other administrative titles resolve to Skills on an existing role (D2).
 
-**D2 — Skill (SKBAC): *what you can trigger.*** Which features/actions a role-holder may invoke, gated by `role + tenant subscription plan + compliance`. **This is the layer the built code and SPEC-DM-001 mislabel "capability"** (`is_assessor`, `assess`, `approve`, `publish-AQAR`). They are relabelled **Skills**. Skills are not positional and not row-level; they gate functional surfaces.
+**D2 — Skill (SKBAC): *what you can trigger.*** Which features/actions a role-holder may invoke, gated by `role + tenant subscription plan + compliance`. **This is the layer the built code and SPEC-DM-001 mislabel "capability"** (`is_assessor`, `assess`, `approve`, `publish-AQAR`). They are relabelled **Skills**. Skills are not positional and not row-level; they gate functional surfaces. Per Q-A2-1, these administrative titles are Skills on an existing role, not base roles: `manage-admissions` (admissions-officer → registrar/institution-admin); the compliance bundle `publish-AQAR | generate-SSR | run-OBE-attainment` (IQAC/compliance-officer → faculty/HOD/admin); and `class-coordination` (class-rep = `student` + this Skill, section-scoped).
 
 **D3 — Capability (CapBAC): *what an agent/service is authorised to do.*** The AGENT/SERVICE token layer — the AI tutor and the government aggregator carrying scoped, verifiable authority. **Net-new; not in current code.** Cryptographic infrastructure (OAuth2 / DIDs / macaroons) is **deferred to Phase-2**. For the demo, the tutor's Capability *is* the already-locked corpus boundary (tutor scoped to the uploaded chapter only). This is the layer at which A1's machine-level guarantees are enforced (§7).
 
@@ -81,24 +81,21 @@ A strict subset of §3–§5, forward-compatible so nothing is thrown away:
 - `tenant = institution = Data-Fiduciary boundary = the RBAC scope`. Role and Scope never cross the tenant line, which *is* the fiduciary line A1 locked.
 - **CapBAC enforces A1 at the machine layer:** the government-aggregator Capability carries A1's aggregate-only constraint as scoped authority; the tutor Capability carries A1's comprehension-only / curriculum-scoped constraint. A1 rules *what is permitted*; D3 is *where that permission is verified when a service acts*.
 
-## 8. Minor / Guardian — CONDITIONAL (pending founder input)
+## 8. Minor / Guardian (designed; build-sequencing → A4)
 
-The model is designed here regardless (A1 makes guardian consent mandatory for Edu OS minors): the `guardianships` relationship table, a `dob`/age attribute on the student profile, verifiable-guardian-consent gating routed through the institution (A1), and a guardian **comprehension-only** read scope (guardian sees the child's progress/mastery/certificates — never signals or inference, per the locked line).
+The model is designed unconditionally — A1 makes it mandatory for Edu OS minors: the `guardianships` relationship table, a `dob`/age attribute on the student profile, verifiable-guardian-consent gating routed through the institution (A1), and a guardian **comprehension-only** read scope (progress/mastery/certificates — never signals or inference, per the locked line).
 
-**Build timing depends on one fact — is the minister demo on REAL or SYNTHETIC student data?**
-- **REAL:** TN 12th-graders are ~17 = DPDP minors. The age-gate + guardian↔child link + guardian consent are **on the critical path** for the demo — and the demo must be guardian-consent-clean, since compliance is the pitch.
-- **SYNTHETIC:** the design stays as above, but the build moves to the first real institution; the demo runs on synthetic 18+/consented data.
-
-*This section is held open until the founder answers; everything else in this ADR is complete.*
+**Build sequencing is resolved at A4-planning** (data-model & RLS), alongside the one-pass demo-data seed, when both the final schema and the onboarding state are known. **Default: the minister demo runs on synthetic data**, keeping the guardian-consent pipeline off the demo critical path and building it with the first real institution. If real consented-minor data is in scope by demo day, the age-gate + `guardian↔child` link + consent gating move onto the build path — a firm checkpoint at A4-planning, not open-ended drift.
 
 ## 9. Open Questions
 
-- **Q-A2-1:** Role-vs-Skill placement of the remaining taxonomy titles (mentor/counsellor, admissions-officer, IQAC/compliance-officer, class-rep). The four-layer model is settled; only the per-title bucketing is open.
-- **Q-A2-2:** Minister demo real vs synthetic (gates §8).
+- **Q-A2-1 (RESOLVED v0.2):** Remaining titles bucketed — counsellor/mentor → Role; admissions/IQAC-compliance/class-rep → Skills (D1/D2).
+- **Q-A2-2 (deferred → A4-planning):** Real vs synthetic demo data. Default synthetic; firm checkpoint at A4, not a blocker on this ADR.
 - **Q-A2-3:** Next free ADR P-number — proposed P002; confirmed at authoring by listing `03_ADR`.
 
 ## 10. CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-06-20 | Status draft→living. Q-A2-1 resolved (counsellor/mentor → Role; admissions/IQAC/class-rep → Skills). §8 reframed: minor/guardian designed unconditionally, build-sequencing deferred to A4 with synthetic-demo default (Q-A2-2). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Four-layer authorization model (Role/Skill/Capability/Scope) + relationship-RLS; enforcement-point separation; target membership schema; minister slice; A1 cross-reference. §8 (minor/guardian) held conditional on real-vs-synthetic demo-data input. | Founder (AG) — drafted with Chief Product Architect |
