@@ -27,5 +27,10 @@ Chats/
 # Obsidian config (editor state — not vault content)
 .obsidian/
 
+# Binary / generated documents (not vault Markdown)
+*.pdf
+*.docx
+*.html
+
 # LibreOffice lock files
 .~lock.*#
