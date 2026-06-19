@@ -1,45 +1,14 @@
 # OS junk
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-Thumbs.db
-desktop.ini
 
-# Obsidian workspace cache (churns constantly; not canonical)
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/cache
-.obsidian/.cache
+# Obsidian config (all, including nested sub-vaults)
+**/.obsidian/
 
-# Obsidian trash
-.trash/
-
-# Temp files
-*.tmp
-*~
-.obsidian/graph.json
-
-# Smart Connections plugin — auto-generated chat artifacts
-Chats/
-
-# Obsidian config (editor state — not vault content)
-.obsidian/
-
-# Binary / generated documents (not vault Markdown)
+# Binary / non-markdown artifacts
 *.pdf
 *.docx
 *.html
-
-# Exclude all nested .obsidian directories (sub-vault editor state)
-**/.obsidian/
-
-# Binary spreadsheet files
 *.xlsx
 
-# Vertical config markers (not vault Markdown)
-**/*-os.json
-
-# LibreOffice lock files
-.~lock.*#
+# Per-vertical config markers (scoped — NOT blanket *.json, so root opencode.json stays tracked)
+03_Verticals/**/*-os.json
