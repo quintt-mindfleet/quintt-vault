@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.20
+version: v0.21
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -106,7 +106,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | draft | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
 | R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | draft | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
 | R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
-| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | planned | — |
+| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
 | R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | planned | — |
 | R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | planned | — |
 | R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.21 | 2026-06-20 | R17 P3 Institutional Compliance Intelligence authored (draft); first D-5 evaluator-seam instantiation; eight-field template holds with no ninth field (post-R16 lock granularity confirmed). Atomic register transition R17 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.20 | 2026-06-20 | ADR-P003 locked v1.0; D-4 reconciled to 8 fields (R16 §9 flags adopted). R32 atomic register transition draft→locked. R25/R07 Refs flagged for VMA v1.3 normalization (version-less drift). | Founder (AG) — with Chief Product Architect |
 | v0.19 | 2026-06-20 | R16 P2 Faculty Operations Intelligence authored (draft); first tier-7 persona; atomic register transition R16 planned→draft. Surfaces proposed ADR-P003 D-4 extension (3 fields) pending reconciliation before ADR lock. | Founder (AG) — with Chief Product Architect |
 | v0.18 | 2026-06-20 | R15 P1 Parent–Teacher Alerts authored (draft); atomic register transition R15 planned→draft. Persona 1 spec set complete (R11–R15). | Founder (AG) — with Chief Product Architect |
