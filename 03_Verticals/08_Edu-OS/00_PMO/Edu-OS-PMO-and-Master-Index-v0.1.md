@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.2
+version: v0.3
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -80,10 +80,15 @@ register's Track column names the folder a document lives in.
 
 ## §4 — Master Register
 
-`Status` ∈ `planned | drafting | draft | living | locked`. `Coverage` = whether the doc
+`Stage` ∈ `planned | drafting | draft | living | locked` — the PMO authoring-pipeline axis,
+distinct from the closed frontmatter status enum. For documents that exist on disk,
+`draft | living | locked` MIRROR the document's own frontmatter `status:` (the canonical enum
+`{draft, living, locked, superseded, archived}` is authoritative). `planned | drafting` are
+pre-document pipeline states with no on-disk frontmatter. Superseded/archived documents are
+tracked via the §7 supersession convention, not this column. `Coverage` = whether the doc
 addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exists.
 
-| ID | Title | Track | Coverage | Status | Ref / Location |
+| ID | Title | Track | Coverage | Stage | Ref / Location |
 |---|---|---|---|---|---|
 | R01 | PMO & Master Index | 00_PMO | — | living | this doc |
 | R02 | Product Definition & Vision | 01_Vision-and-Scope | — | planned | absorb intelligence-brief |
@@ -96,7 +101,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R09 | Data Architecture | 04_Architecture | BOTH | planned | — |
 | R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | planned | absorb Academy |
 | R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | draft | Edu-OS-SPEC-P001 |
-| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | drafting | A4 (paused) |
+| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | planned | A4 — baseline + decision spine done; paused; resumes tier 6 |
 | R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | planned | — |
 | R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | planned | — |
 | R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | planned | — |
@@ -117,6 +122,18 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
 
+## §4.1 — Source & Legacy Assets (not register deliverables)
+
+Pre-schema files in the Edu OS tree root that are **not** development-ready deliverables and
+are **not** tracked in §4. Listed for census completeness — every file in the tree has a
+disposition. No relocation (additive-only); the brief is archived once R02 absorbs it.
+
+| File | Nature | Disposition | Register deliverable? |
+|---|---|---|---|
+| edu-os-vertical-intelligence-brief-v1.0.md | Vision/market source brief (non-canonical type) | Absorb-source for **R02** (Product Definition & Vision); reference-only; archive after R02 absorbs | No |
+| edu-os-website-content-spec-v1.0.md | Marketing page content spec | **Out of scope** — website/commercial project; not absorbed into the technical vault | No |
+| edu-os-developer-integration-spec.md | Frontend wiring for the /mindfleet/edu-os marketing page (no frontmatter, pre-schema) | **Out of scope** — pairs with the website content spec; not absorbed | No |
+
 ## §5 — Authoring Sequence (dependency-ordered)
 
 1. **R01** PMO (this) — done.
@@ -134,8 +151,9 @@ spec needs the BUILT inventory to tag accurately.
 
 ## §6 — Status & Monitoring Protocol
 
-- Each document moves `planned → drafting → draft → living → locked`. This register is
-  updated to match on every transition.
+- Each document moves through the `Stage` axis `planned → drafting → draft → living → locked`;
+  the `draft → living → locked` tail mirrors the document's frontmatter `status:`. This
+  register is updated to match on every transition.
 - Authoring obeys the gated Brain/Hands loop and [[Edu-OS-Vault-Authoring-Protocol-v0.1]]:
   one logical unit per cycle; verify the committed diff; never batch unverified changes.
 - The register, not memory or session context, is the authority on "what is planned and
@@ -150,10 +168,12 @@ spec needs the BUILT inventory to tag accurately.
 | D3 | Academy specs vs Edu OS consolidation (absorb-not-link) | Resolved per-doc as Edu OS docs absorb design | open |
 | D4 | Frontmatter `type` enum lacks `pmo`/`spec`/`architecture` tokens | Settle in Authoring-Protocol v0.2 hygiene bundle | open |
 | D5 | PMO track names collided on number with existing folders (`02_Specs`, `03_ADR`) | Resolved 2026-06-20: adopted non-colliding physical scheme (Option D) — new folders 04–08 added; `02_Specs`/`03_ADR` retained; no migration; §3 + register aligned | resolved |
+| D6 | Register Status column used planned/drafting, outside the closed frontmatter status enum {draft, living, locked, superseded, archived}| Resolved 2026-06-20 (PMO v0.3): renamed columnStatus → Stage, defined as the pipeline axis distinct from frontmatter status; §4 + §6 aligned | resolved |
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-06-20 | Maintenance (post EOS-VERIFY census reconciliation). Renamed register Status → Stage, defined as pipeline axis distinct from frontmatter status enum (D6 resolved). R12 drafting→planned (no doc on disk; baseline+spine done, paused). Added §4.1 Source & Legacy Assets (3 root files dispositioned). Register certified accurate vs disk. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Maintenance. Aligned §3 + register to the non-colliding physical folder scheme (D5 resolved — Option D). R03 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial PMO & Master Index. Charter locks this project's scope (complete Edu OS vault to dev-ready; runway/GTM out of scope) and the single-source-of-truth rule. Defines development-ready bar, target documentation architecture (9 tracks), the 31-item Master Register, dependency-ordered authoring sequence, monitoring protocol, and Drift Register. | Founder (AG) — drafted with Chief Product Architect |
