@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.25
+version: v0.26
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -116,7 +116,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | draft | Edu-OS-Contract-Registry-v0.1 |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | draft | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
-| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | planned | — |
+| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | draft | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | planned | from cross-repo audit |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | planned | — |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.26 | 2026-06-20 | R27 Audit, Observability & Risk Governance authored (draft); hash-chained audit + RFC-3161/WORM anchoring, audit/observability separation, DPDP+NAAC crosswalk (counsel-flagged), per-persona EU-AI-Act risk register (invariants = high-risk controls). Closes tier 8. Atomic register transition R27 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.25 | 2026-06-20 | R26 Consent & Guardian Authorization authored (draft); DPDP institution-as-Fiduciary consent, lawful-basis matrix (counsel sign-off flagged), guardian-consent gating for R15/R19, consent event-ledger replacing BUILT boolean, withdrawal semantics. Opens tier 8. Atomic register transition R26 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.24 | 2026-06-20 | R20 Master Orchestrator spec authored (draft). Four-component model (Router, Token Manager, Dispatch, Conflict-Resolution). C12 coordination contract. Per-persona routing table. Evaluator-seam dispatch for P3/P4. Fail-closed + circuit breaker + human escalation. Scope-isolation invariant (D-7) with CI-gate proof. Spec-grain request/response shapes. **Tier-7 persona spec set complete (P1–P5 + Orchestrator).** Atomic register transition R20 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.23 | 2026-06-20 | R19 P5 Admissions & Student Lifecycle authored (draft); individual-grain consent-gated persona; evaluator seam deliberately omitted (EU-AI-Act high-risk avoidance); HITL-hard admissions; grain spectrum complete. Personas P2–P5 done; only R20 Orchestrator remains. Atomic register transition R19 planned→draft. | Founder (AG) — with Chief Product Architect |
