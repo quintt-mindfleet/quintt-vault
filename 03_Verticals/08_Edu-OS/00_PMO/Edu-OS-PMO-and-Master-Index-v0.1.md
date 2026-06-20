@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.3
+version: v0.4
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -121,6 +121,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | planned | — |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
+| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | planned | Edu-OS-ADR-P003 (planned) — satisfies FLAG-COORD; refs ADR-P002 CapBAC |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -138,11 +139,11 @@ disposition. No relocation (additive-only); the brief is archived once R02 absor
 
 1. **R01** PMO (this) — done.
 2. **Foundation:** R03 Scope & Build-Status Map, R04 Glossary. Everything hangs off scope.
-3. **Architecture spine:** R05, R09, R08, R10, R06 (R07 already living).
+3. **Architecture spine:** R05, R32 (Coordination / Layer-7 ADR — gates multi-agent), R09, R08, R10, R06 (R07 already living).
 4. **Data layer:** R21, R22, R23.
 5. **Contracts:** R24.
 6. **Persona 1 complete:** R11 → living, R12 (A4 resumes here), R13, R14, R15.
-7. **Personas 2–5 + Orchestrator:** R16–R20.
+7. **Personas 2–5 + Orchestrator:** R16–R20 (depend on R32 — Layer-7 coordination architecture must be decided first).
 8. **Governance/compliance detail:** R26, R27 (R25 locked).
 9. **Build guides:** R28, R29, R30, R31.
 
@@ -174,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.4 | 2026-06-20 | Added R32 — Coordination & Master Orchestrator Architecture (Layer 7; Edu-OS-ADR-P003; FRESH). Closes the dependency gap: the inherited Academy FLAG-COORD gate requires a Layer-7 ADR before any multi-agent build. Sequenced in the architecture spine after R05; R16–R20 recorded as dependent. | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-20 | Maintenance (post EOS-VERIFY census reconciliation). Renamed register Status → Stage, defined as pipeline axis distinct from frontmatter status enum (D6 resolved). R12 drafting→planned (no doc on disk; baseline+spine done, paused). Added §4.1 Source & Legacy Assets (3 root files dispositioned). Register certified accurate vs disk. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Maintenance. Aligned §3 + register to the non-colliding physical folder scheme (D5 resolved — Option D). R03 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial PMO & Master Index. Charter locks this project's scope (complete Edu OS vault to dev-ready; runway/GTM out of scope) and the single-source-of-truth rule. Defines development-ready bar, target documentation architecture (9 tracks), the 31-item Master Register, dependency-ordered authoring sequence, monitoring protocol, and Drift Register. | Founder (AG) — drafted with Chief Product Architect |
