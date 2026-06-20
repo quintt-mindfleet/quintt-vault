@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.7
+version: v0.8
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -99,7 +99,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | draft | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
 | R09 | Data Architecture | 04_Architecture | BOTH | draft | Edu-OS-Data-Architecture-v0.1 |
-| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | planned | absorb Academy |
+| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | draft | Edu-OS-Governance-Architecture-v0.1 |
 | R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | draft | Edu-OS-SPEC-P001 |
 | R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | planned | A4 — baseline + decision spine done; paused; resumes tier 6 |
 | R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | planned | — |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.8 | 2026-06-20 | R10 Governance Architecture authored (draft); atomic register transition R10 planned→draft, Ref → Edu-OS-Governance-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.7 | 2026-06-20 | R08 AI/RAG/Tutor Architecture authored (draft); atomic register transition R08 planned→draft, Ref → Edu-OS-AI-RAG-Tutor-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.6 | 2026-06-20 | R09 Data Architecture authored (draft). Register transition atomic with authoring commit: R09 planned→draft, Ref → Edu-OS-Data-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.5 | 2026-06-20 | Register sync to disk (atomic-update correction). R05 planned→draft (System Architecture authored; Ref → Edu-OS-System-Architecture-v0.1). R32 planned→draft (ADR-P003 authored; Ref → Edu-OS-ADR-P003). Going forward, Stage transitions ride with the authoring commit per §6. | Founder (AG) — with Chief Product Architect |
