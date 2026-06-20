@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.4
+version: v0.5
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -94,7 +94,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R02 | Product Definition & Vision | 01_Vision-and-Scope | — | planned | absorb intelligence-brief |
 | R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
-| R05 | System Architecture | 04_Architecture | BOTH | planned | absorb Academy System-Arch |
+| R05 | System Architecture | 04_Architecture | BOTH | draft | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | planned | consolidate from brief §8 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | planned | absorb Academy Tutor-Arch + ADR-P003 |
@@ -121,7 +121,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | planned | — |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
-| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | planned | Edu-OS-ADR-P003 (planned) — satisfies FLAG-COORD; refs ADR-P002 CapBAC |
+| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | draft | Edu-OS-ADR-P003 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.5 | 2026-06-20 | Register sync to disk (atomic-update correction). R05 planned→draft (System Architecture authored; Ref → Edu-OS-System-Architecture-v0.1). R32 planned→draft (ADR-P003 authored; Ref → Edu-OS-ADR-P003). Going forward, Stage transitions ride with the authoring commit per §6. | Founder (AG) — with Chief Product Architect |
 | v0.4 | 2026-06-20 | Added R32 — Coordination & Master Orchestrator Architecture (Layer 7; Edu-OS-ADR-P003; FRESH). Closes the dependency gap: the inherited Academy FLAG-COORD gate requires a Layer-7 ADR before any multi-agent build. Sequenced in the architecture spine after R05; R16–R20 recorded as dependent. | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-20 | Maintenance (post EOS-VERIFY census reconciliation). Renamed register Status → Stage, defined as pipeline axis distinct from frontmatter status enum (D6 resolved). R12 drafting→planned (no doc on disk; baseline+spine done, paused). Added §4.1 Source & Legacy Assets (3 root files dispositioned). Register certified accurate vs disk. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Maintenance. Aligned §3 + register to the non-colliding physical folder scheme (D5 resolved — Option D). R03 planned→draft. | Founder (AG) — with Chief Product Architect |
