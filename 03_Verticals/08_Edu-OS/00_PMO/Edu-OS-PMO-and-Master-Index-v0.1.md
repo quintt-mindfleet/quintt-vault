@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.10
+version: v0.11
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -111,7 +111,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | planned | — |
 | R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
 | R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | draft | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
-| R22 | RLS Policy Design | 05_Data-Model | BOTH | planned | — |
+| R22 | RLS Policy Design | 05_Data-Model | BOTH | draft | Edu-OS-RLS-Policy-Design-v0.1 |
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | planned | — |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | planned | absorb Academy Contract-Registry |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.11 | 2026-06-20 | R22 RLS Policy Design authored (draft); atomic register transition R22 planned→draft, Ref → Edu-OS-RLS-Policy-Design-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.10 | 2026-06-20 | R21 Consolidated Schema & ERD authored (draft); atomic register transition R21 planned→draft, Ref → Edu-OS-Consolidated-Schema-and-ERD-v0.1. Data-model tier opened. | Founder (AG) — with Chief Product Architect |
 | v0.9 | 2026-06-20 | R06 8-Layer Mapping authored (draft); atomic register transition R06 planned→draft, Ref → Edu-OS-8-Layer-Mapping-v0.1. Architecture tier closed. | Founder (AG) — with Chief Product Architect |
 | v0.8 | 2026-06-20 | R10 Governance Architecture authored (draft); atomic register transition R10 planned→draft, Ref → Edu-OS-Governance-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
