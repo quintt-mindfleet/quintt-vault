@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.16
+version: v0.17
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -103,7 +103,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | living | Edu-OS-SPEC-P001 |
 | R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | draft | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
 | R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | draft | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
-| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | planned | — |
+| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | draft | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
 | R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | planned | — |
 | R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | planned | — |
 | R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | planned | — |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.17 | 2026-06-20 | R14 P1 Gamification/Viva/Capstone/Anti-Piracy authored (draft); atomic register transition R14 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.16 | 2026-06-20 | R13 P1 Learning Experience & Progression authored (draft); atomic register transition R13 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.15 | 2026-06-20 | R11 remediated to living v0.2 (single-source: Academy wikilinks removed/absorbed; pre-PMO IDs renumbered; AR-Q2 resolved). Register transition R11 draft→living. | Founder (AG) — with Chief Product Architect |
 | v0.14 | 2026-06-20 | R12 P1 Tutor/Retrieval/Corpus authored (draft); parked decision spine resolved (audit→R10/R21, drift→C5, synthetic→out-of-scope; section-scoped retrieval wired). Atomic register transition R12 planned→draft, Ref → Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1. | Founder (AG) — with Chief Product Architect |
