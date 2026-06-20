@@ -149,10 +149,70 @@ Derived: `org_units`(hierarchy) ⋈ `scope_bindings` ⋈ `teaching_assignments`.
 **`completions`** (RLS S2) — concept/module completion (R11/R13).
 `user_id uuid NOT NULL → users(id)`; `module_id uuid → modules(id)`; `concept_ref text`; `completion_type text NOT NULL` ∈ {concept,module}; `mastery_state text`; `completed_at timestamptz NOT NULL DEFAULT now()`. idx (`tenant_id`,`user_id`,`module_id`).
 
+## §5 — Persona-Domain FRESH DDL (P2–P5)
+> Physical schema for the persona-domain entities defined at spec grain in R16–R19. Standard columns
+> per §3. Locked-decision controls (ruling A, k-floor, no-applicant-scoring, human-decided,
+> comprehension-only) are enforced **structurally** in the schema and noted per table.
+
+### 5.1 Faculty Operations — P2 (R16)
+**`curriculum_maps`** (RLS S1 published / S2 draft) — concept/section → curriculum-standard/outcome.
+`org_unit_id uuid → org_units(id)`; `concept_ref text`; `curriculum_standard text`; `outcome_ref text`; `authored_by uuid → users(id)`; `state text` ∈ {draft,published}. idx (`tenant_id`,`org_unit_id`),(`concept_ref`).
+
+**`content_authoring`** (RLS S2) — faculty content, draft→review→publish + versioning.
+`author_user_id uuid NOT NULL → users(id)`; `content_ref text`; `state text NOT NULL` ∈ {draft,peer_review,published}; `version int NOT NULL DEFAULT 1`; `org_unit_id uuid → org_units(id)`. idx (`tenant_id`,`author_user_id`),(`state`). Published rows feed the P1 corpus.
+
+**`assessment_authoring`** (RLS S2) — faculty items/rubrics + review.
+`author_user_id uuid NOT NULL → users(id)`; `assessment_item_ref uuid → assessment_items(id)`; `rubric_ref uuid → rubrics(id)`; `state text NOT NULL` ∈ {draft,review,published}; `org_unit_id uuid → org_units(id)`. idx (`tenant_id`,`author_user_id`),(`state`).
+
+**`faculty_workload_mv`** (MATERIALIZED VIEW) — operational workload per faculty.
+Over `teaching_assignments` + authoring tables: `tenant_id`,`teacher_user_id`,`org_unit_id`,`section_count`,`content_load`,`assessment_load`. Operational/aggregate; **no faculty performance score (ruling A)**. Refresh → R23/R30.
+
+**`faculty_ops_analytics_mv`** (MATERIALIZED VIEW) — aggregate comprehension analytics per section.
+`tenant_id`,`teacher_user_id`,`org_unit_id`,`concept_mastery_distribution jsonb`,`content_coverage`,`assessment_outcome_aggregate`. **Aggregate-only, comprehension-only — no individual student behavioural data, no faculty performance evaluation (ruling A, Locked #2); k-floored where cohort-derived.**
+
+### 5.2 Compliance — P3 (R17) — all RLS S4 (compliance/DPO)
+**`compliance_obligations`** — obligations per framework.
+`framework text NOT NULL`; `obligation_ref text NOT NULL`; `description text`; `crosswalk_ref text` (→ `framework_crosswalk`); `status text`. idx (`tenant_id`,`framework`).
+
+**`compliance_assessments`** (append-only) — evaluator outputs.
+`obligation_ref uuid → compliance_obligations(id)`; `verdict text` ∈ {met,partial,gap}; `evidence jsonb`; `gaps jsonb`; `evaluator_ref text`; `assessed_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE. idx (`tenant_id`,`obligation_ref`),(`assessed_at`).
+
+**`compliance_exceptions`** — flagged gaps (individual-grain, compliance-role-only).
+`obligation_ref uuid → compliance_obligations(id)`; `subject_ref text`; `severity text`; `status text` ∈ {open,resolved}; `flagged_at timestamptz NOT NULL DEFAULT now()`. idx (`tenant_id`,`status`). Minimal individual disclosure for fiduciary duty (R17 §3.8).
+
+**`regulatory_reports`** — human-filing drafts.
+`framework text`; `report_type text`; `content jsonb`; `status text` ∈ {draft,filed}; `prepared_by uuid → users(id)`; `period text`. idx (`tenant_id`,`framework`,`period`).
+
+### 5.3 Management — P4 (R18) — all RLS S4 (management); **aggregate-only**
+**`kpi_aggregates`** (MATERIALIZED VIEW) — aggregate KPI cells, **k-floored**.
+`tenant_id`,`metric_key`,`dimension text`,`value numeric`,`cohort_n int`,`period text`. **Cells with `cohort_n` below the ADR-P001 k-floor are suppressed/coarsened at materialisation.** Refresh → R23/R30.
+
+**`decision_criteria`** — institutional decision parameters.
+`criterion_key text NOT NULL`; `value jsonb`; `description text`. idx (`tenant_id`,`criterion_key`).
+
+**`decision_evaluations`** (append-only) — evaluator outputs.
+`decision_ref text`; `options jsonb`; `ranking jsonb`; `tradeoffs jsonb`; `evaluated_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE. idx (`tenant_id`,`evaluated_at`).
+
+**`management_views`** — aggregate dashboard definitions.
+`view_key text NOT NULL`; `config jsonb`; `role_scope text`. idx (`tenant_id`,`view_key`). **No definition may resolve to individual student or faculty rows (P4 no-individual-lane).**
+
+### 5.4 Admissions & Lifecycle — P5 (R19)
+**`applicant_profiles`** (RLS S2 + consent-gating overlay) — applicant PII, **minimised, consent-gated**.
+`user_id uuid → users(id)` (nullable for prospects); `display_name text`; `contact jsonb` (minimised); `dob date`; `guardian_user_id uuid → users(id)`. **Minor data behind `guardianships.verified` + active consent (R26); stated-criteria fields only (data-minimisation).** idx (`tenant_id`,`user_id`).
+
+**`applications`** (RLS S2) — application records + workflow.
+`applicant_ref uuid → applicant_profiles(id)`; `program_ref uuid → org_units(id)`; `state text NOT NULL` ∈ {submitted,under_review,decided,enrolled,withdrawn}; `submitted_at timestamptz`. idx (`tenant_id`,`state`),(`applicant_ref`).
+
+**`lifecycle_states`** (RLS S2) — lifecycle state machine; **operational status only**.
+`user_id uuid NOT NULL → users(id)`; `state text NOT NULL` ∈ {prospect,applicant,admitted,enrolled,active,completed,withdrawn,alumni}; `entered_at timestamptz NOT NULL DEFAULT now()`. **No predictive/behavioural column exists (no dropout/attrition inference — Locked #2).** idx (`tenant_id`,`user_id`),(`state`).
+
+**`admission_decisions`** (RLS S4) — **human-authored**, audited.
+`application_ref uuid → applications(id)`; `decision text NOT NULL` ∈ {admit,reject,waitlist}; `decided_by_user_id uuid NOT NULL → users(id)`; `rationale_ref text`; `audit_ref uuid`; `decided_at timestamptz NOT NULL DEFAULT now()`. **`decided_by_user_id` is always a human — no AI-authored decision by construction (R19; EU-AI-Act high-risk avoidance).** idx (`tenant_id`,`application_ref`).
+
+**`eligibility_checks`** (RLS S2/S4) — **deterministic** criteria results, **not scores**.
+`application_ref uuid → applications(id)`; `criteria_key text NOT NULL`; `criteria_met boolean NOT NULL`; `checked_at timestamptz NOT NULL DEFAULT now()`. **Boolean criteria-met only — no applicant score/ranking column exists.** idx (`tenant_id`,`application_ref`).
+
 ## §6 — Open Flags (resolve before/with packet 2)
-- **R28 inventory completeness (follow-up packet):** `command_read_log` (WIRE), `placement_outcomes`
-  (KEEP), `signals` (KEEP-restricted) are classified here but absent from R28 §3's delta-focused
-  inventory — amend R28 to list them so the two docs agree.
 - **`signals` write-time gate:** a Locked #2 enforcement control — write-time validation that no
   behavioural payload enters the comprehension-signal store (implemented in R28's `signals` WIRE,
   not by deprecation).
@@ -161,5 +221,6 @@ Derived: `org_units`(hierarchy) ⋈ `scope_bindings` ⋈ `teaching_assignments`.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1 | 2026-06-20 | Packet 3/3: persona-domain FRESH DDL (P2–P5, §5) — locked decisions enforced structurally (ruling A, k-floor, human-decided admissions, boolean-not-score eligibility, no prediction column, consent-gated minimised applicant data). Resolved R28-completeness flag cleared. R29 complete (3/3 packets). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 2/3: core FRESH DDL — authz (M2), consent (M4), audit/governance (M6/M8), learning-state (M5) at design grain per §3; RLS shapes + regenerated helpers cross-referenced. Flags renumbered §4→§6 (§5 reserved for persona DDL, packet 3). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Fresh-Build Guide, packet 1 of 3: scope, joint R28/R29 KEEP/FRESH coverage check (full target classification, no gap/overlap), standard column/RLS convention. Three previously-flagged dispositions resolved to R28 (command_read_log WIRE, placement_outcomes KEEP, signals KEEP-restricted + write-time behavioural-exclusion gate). R28 inventory-completeness amendment flagged. Core + persona DDL in packets 2–3. | Founder (AG) — drafted with Chief Product Architect |
