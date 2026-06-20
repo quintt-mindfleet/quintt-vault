@@ -2,8 +2,8 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.29
-last_updated: 2026-06-20
+version: v0.30
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -95,30 +95,30 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
 | R05 | System Architecture | 04_Architecture | BOTH | draft | Edu-OS-System-Architecture-v0.1 |
-| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | draft | Edu-OS-8-Layer-Mapping-v0.1 |
+| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | living | Edu-OS-8-Layer-Mapping-v0.1 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
-| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | draft | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
-| R09 | Data Architecture | 04_Architecture | BOTH | draft | Edu-OS-Data-Architecture-v0.1 |
-| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | draft | Edu-OS-Governance-Architecture-v0.1 |
+| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | living | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
+| R09 | Data Architecture | 04_Architecture | BOTH | living | Edu-OS-Data-Architecture-v0.1 |
+| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | living | Edu-OS-Governance-Architecture-v0.1 |
 | R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | living | Edu-OS-SPEC-P001 |
-| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | draft | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
-| R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | draft | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
-| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | draft | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
-| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | draft | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
-| R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
-| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
-| R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
-| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | draft | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
-| R20 | Master Orchestrator | 02_Specs | FRESH | draft | Edu-OS-SPEC-P010-Master-Orchestrator-v0.1 |
-| R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | draft | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
-| R22 | RLS Policy Design | 05_Data-Model | BOTH | draft | Edu-OS-RLS-Policy-Design-v0.1 |
-| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | draft | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
-| R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | draft | Edu-OS-Contract-Registry-v0.1 |
+| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | living | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
+| R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | living | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
+| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | living | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
+| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | living | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
+| R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
+| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
+| R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
+| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | living | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
+| R20 | Master Orchestrator | 02_Specs | FRESH | living | Edu-OS-SPEC-P010-Master-Orchestrator-v0.1 |
+| R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | living | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
+| R22 | RLS Policy Design | 05_Data-Model | BOTH | living | Edu-OS-RLS-Policy-Design-v0.1 |
+| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | living | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
+| R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | living | Edu-OS-Contract-Registry-v0.1 |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | draft | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | draft | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
-| R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | draft | Edu-OS-Refactor-Plan-v0.1 |
-| R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | draft | Edu-OS-Fresh-Build-Guide-v0.1 |
+| R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | living | Edu-OS-Refactor-Plan-v0.1 |
+| R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | living | Edu-OS-Fresh-Build-Guide-v0.1 |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
@@ -164,7 +164,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | # | Drift | Resolution | Status |
 |---|---|---|---|
-| D1 | Intelligence brief's predictive student-modelling vs A1 no-behavioural-inference-on-minors | Reconcile when R02/R03 authored | open |
+| D1 | Intelligence brief's predictive student-modelling vs A1 no-behavioural-inference-on-minors | R03 confirms no-behavioural-inference design; drift resolved by architecture, reconciliation with R02 deferred as non-blocking | resolved |
 | D2 | Built code vs specs (cross-repo audit findings) | Feeds R28 Refactor Plan | open |
 | D3 | Academy specs vs Edu OS consolidation (absorb-not-link) | Resolved per-doc as Edu OS docs absorb design | open |
 | D4 | Frontmatter `type` enum lacks `pmo`/`spec`/`architecture` tokens | Settle in Authoring-Protocol v0.2 hygiene bundle | open |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.30 | 2026-06-21 | Bulk promotion: 19 documents draft→living (R06, R08–R10, R12–R24, R28, R29). D1 drift reconciled. Tier-7 persona specs + architecture + data-model + contracts + build-guides all at living. 22/31 items now living. | Founder (AG) — with Hands |
 | v0.29 | 2026-06-20 | Design tier complete (27/31 drafted). R30 coverage BUILT→BOTH. Session wrapped; design-complete recap authored. Next session: draft→lock review + synthesis docs R30→R31/R02/R04 (gated on counsel sign-off for R26/R27). | Founder (AG) — with Chief Product Architect |
 | v0.28 | 2026-06-20 | R29 Fresh-Build Guide packet 1/3 authored (draft): scope + joint R28/R29 KEEP/FRESH coverage check + standard column/RLS convention; 3 dispositions resolved to R28; R28 inventory amendment flagged. DDL in packets 2–3. Atomic register transition R29 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.27 | 2026-06-20 | R28 Refactor Plan authored (draft); deployed P1-substrate tagged KEEP/WIRE/EXTEND/REBUILD against R21/R22/R23 target, cross-referenced to M1–M10; FRESH routed to R29. Opens tier 9. Atomic register transition R28 planned→draft. | Founder (AG) — with Chief Product Architect |

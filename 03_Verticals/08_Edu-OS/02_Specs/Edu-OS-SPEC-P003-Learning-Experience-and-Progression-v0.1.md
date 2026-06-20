@@ -1,9 +1,9 @@
 ---
 title: "Edu OS — P1 Learning Experience & Progression (SPEC-P003)"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
-last_updated: 2026-06-20
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
