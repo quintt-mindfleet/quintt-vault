@@ -175,7 +175,7 @@ OrchestratorResponse {
 - Conflict-resolution priority rules for P3-vs-P4 disagreements — specified at spec grain here
   (§2.4); further detail (e.g. per-regulation escalation matrix) → R27.
 - R29 schema & migration detail for `orchestration_log` and `evaluator_results` tables.
-- Circle-breaker thresholds per persona to be tuned post-MVP; defaults recorded here (§6.2).
+- Circuit-breaker thresholds per persona to be tuned post-MVP; defaults recorded here (§6.2).
 - Co-location isolation proof (D-7) → tested in CI; fallback decision gated on proof failure.
 
 ## CHANGELOG
