@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.23
+version: v0.24
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -109,7 +109,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
 | R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
 | R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | draft | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
-| R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
+| R20 | Master Orchestrator | 02_Specs | FRESH | draft | Edu-OS-SPEC-P010-Master-Orchestrator-v0.1 |
 | R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | draft | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
 | R22 | RLS Policy Design | 05_Data-Model | BOTH | draft | Edu-OS-RLS-Policy-Design-v0.1 |
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | draft | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.24 | 2026-06-20 | R20 Master Orchestrator spec authored (draft). Four-component model (Router, Token Manager, Dispatch, Conflict-Resolution). C12 coordination contract. Per-persona routing table. Evaluator-seam dispatch for P3/P4. Fail-closed + circuit breaker + human escalation. Scope-isolation invariant (D-7) with CI-gate proof. Spec-grain request/response shapes. **Tier-7 persona spec set complete (P1–P5 + Orchestrator).** Atomic register transition R20 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.23 | 2026-06-20 | R19 P5 Admissions & Student Lifecycle authored (draft); individual-grain consent-gated persona; evaluator seam deliberately omitted (EU-AI-Act high-risk avoidance); HITL-hard admissions; grain spectrum complete. Personas P2–P5 done; only R20 Orchestrator remains. Atomic register transition R19 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.22 | 2026-06-20 | R18 P4 Management Decision Intelligence authored (draft); aggregate-only + k-anonymity floor (parameter delegated to ADR-P001) as structural control; second D-5 evaluator-seam instantiation; eight-field template holds. Atomic register transition R18 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.21 | 2026-06-20 | R17 P3 Institutional Compliance Intelligence authored (draft); first D-5 evaluator-seam instantiation; eight-field template holds with no ninth field (post-R16 lock granularity confirmed). Atomic register transition R17 planned→draft. | Founder (AG) — with Chief Product Architect |
