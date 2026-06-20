@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.1
+version: v0.2
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -60,24 +60,23 @@ The **vault** is development-ready when every MVP-scope register item is at `liv
 `locked`, the Drift Register (§7) is closed, and the Refactor Plan + Fresh-Build Guides
 exist.
 
-## §3 — Documentation Architecture (target tracks)
+## §3 — Documentation Architecture (physical folder scheme)
 
-Tracks are the target structure for **new** documents and the logical classification for
-existing ones. Existing documents are **not** relocated by this index; any migration is a
-separate, deliberate, sequenced item (and locked documents are not moved without an
-explicit decision).
+Folders are non-colliding and additive. Existing documents are **not** relocated; ADRs
+(including data-governance and tenancy) live in `03_ADR` regardless of thematic track. The
+register's Track column names the folder a document lives in.
 
-| Track | Holds | "Complete" means |
+| Folder | Holds | "Complete" means |
 |---|---|---|
 | 00_PMO | This index, sequence, drift register | Control surface live |
-| 01_Vision-and-Scope | Product definition, MVP Scope & Build-Status Map (5+1), forcing functions, glossary | The *what* is bounded |
-| 02_Architecture | System architecture, 8-layer mapping, tenancy/role/authz, AI/RAG/tutor, data, governance | The *how* is coherent |
-| 03_Specifications | Per-domain functional + technical specs (Persona 1 first; then 2–5 + Orchestrator) | Every behaviour specified |
-| 04_Data-Model | Consolidated schema/ERD, RLS design, migration & live-DB drift-reconciliation plan | Buildable schema |
-| 05_Contracts | API / service / governance contracts | Interfaces pinned |
-| 06_Governance-and-Compliance | Data governance & fiduciary, DPDP/consent/guardian, audit & observability | Audit/DD-grade |
-| 07_ADR | Architectural decision records | Decisions traceable |
-| 08_Build-Guides | Refactor plan (BUILT→scope), fresh-build guides, env/config/deploy, build sequencing | Dev can start |
+| 01_Vision-and-Scope | Product definition, MVP Scope & Build-Status Map, forcing functions, glossary | The *what* is bounded |
+| 02_Specs | Per-domain functional + technical specs (P1 first; then P2–5 + Orchestrator) | Every behaviour specified |
+| 03_ADR | Architectural decision records (A1, A2, forward) | Decisions traceable |
+| 04_Architecture | System architecture, 8-layer mapping, AI/RAG/tutor, data & governance architecture | The *how* is coherent |
+| 05_Data-Model | Consolidated schema/ERD, RLS design, migration & drift-reconciliation plan | Buildable schema |
+| 06_Contracts | API / service / governance contracts | Interfaces pinned |
+| 07_Governance-and-Compliance | DPDP/consent/guardian, audit & observability | Audit/DD-grade |
+| 08_Build-Guides | Refactor plan, fresh-build guides, env/config/deploy, build sequencing | Dev can start |
 
 ## §4 — Master Register
 
@@ -87,36 +86,36 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | ID | Title | Track | Coverage | Status | Ref / Location |
 |---|---|---|---|---|---|
 | R01 | PMO & Master Index | 00_PMO | — | living | this doc |
-| R02 | Product Definition & Vision | 01 | — | planned | absorb intelligence-brief |
-| R03 | MVP Scope & Build-Status Map (5+1) | 01 | BOTH | planned | — |
-| R04 | Glossary / Canonical Terminology | 01 | — | planned | — |
-| R05 | System Architecture | 02 | BOTH | planned | absorb Academy System-Arch |
-| R06 | 8-Layer Architecture Mapping | 02 | — | planned | consolidate from brief §8 |
-| R07 | Tenancy, Role & Authorization Model | 02 | BOTH | living | Edu-OS-ADR-P002 (in 03_ADR) |
-| R08 | AI / RAG / Tutor Architecture | 02 | BOTH | planned | absorb Academy Tutor-Arch + ADR-P003 |
-| R09 | Data Architecture | 02 | BOTH | planned | — |
-| R10 | Governance Architecture (5-stage cycle) | 02 | BOTH | planned | absorb Academy |
-| R11 | P1 — Assessment & Remediation | 03 | BOTH | draft | Edu-OS-SPEC-P001 (in 02_Specs) |
-| R12 | P1 — Tutor / Retrieval / Corpus | 03 | BOTH | drafting | A4 (paused) |
-| R13 | P1 — Learning Experience / Progression | 03 | BOTH | planned | — |
-| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 03 | BOTH | planned | — |
-| R15 | P1 — Parent–Teacher Alerts | 03 | BOTH | planned | — |
-| R16 | P2 — Faculty Operations Intelligence | 03 | FRESH | planned | — |
-| R17 | P3 — Institutional Compliance Intelligence | 03 | FRESH | planned | — |
-| R18 | P4 — Management Decision Intelligence | 03 | FRESH | planned | — |
-| R19 | P5 — Admissions & Student Lifecycle | 03 | FRESH | planned | — |
-| R20 | Master Orchestrator | 03 | FRESH | planned | — |
-| R21 | Consolidated Schema & ERD | 04 | BOTH | planned | — |
-| R22 | RLS Policy Design | 04 | BOTH | planned | — |
-| R23 | Migration & Live-DB Drift-Reconciliation Plan | 04 | BUILT | planned | — |
-| R24 | Contract Registry (Edu OS) | 05 | BOTH | planned | absorb Academy Contract-Registry |
-| R25 | Data Governance & Fiduciary | 06 | BOTH | locked | Edu-OS-ADR-P001 (in 03_ADR) |
-| R26 | DPDP / Consent / Minor-Guardian Design | 06 | FRESH | planned | — |
-| R27 | Audit & Observability Design | 06 | BOTH | planned | — |
-| R28 | Refactor Plan (BUILT inventory → scope) | 08 | BUILT | planned | from cross-repo audit |
-| R29 | Fresh-Build Guides | 08 | FRESH | planned | — |
-| R30 | Environment / Config / Deployment | 08 | BUILT | planned | absorb Academy infra |
-| R31 | Build Sequencing | 08 | — | planned | — |
+| R02 | Product Definition & Vision | 01_Vision-and-Scope | — | planned | absorb intelligence-brief |
+| R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
+| R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
+| R05 | System Architecture | 04_Architecture | BOTH | planned | absorb Academy System-Arch |
+| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | planned | consolidate from brief §8 |
+| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
+| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | planned | absorb Academy Tutor-Arch + ADR-P003 |
+| R09 | Data Architecture | 04_Architecture | BOTH | planned | — |
+| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | planned | absorb Academy |
+| R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | draft | Edu-OS-SPEC-P001 |
+| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | drafting | A4 (paused) |
+| R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | planned | — |
+| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | planned | — |
+| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | planned | — |
+| R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | planned | — |
+| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | planned | — |
+| R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | planned | — |
+| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | planned | — |
+| R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
+| R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | planned | — |
+| R22 | RLS Policy Design | 05_Data-Model | BOTH | planned | — |
+| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | planned | — |
+| R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | planned | absorb Academy Contract-Registry |
+| R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
+| R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | planned | — |
+| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | planned | — |
+| R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | planned | from cross-repo audit |
+| R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | planned | — |
+| R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
+| R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
 
 ## §5 — Authoring Sequence (dependency-ordered)
 
@@ -150,9 +149,11 @@ spec needs the BUILT inventory to tag accurately.
 | D2 | Built code vs specs (cross-repo audit findings) | Feeds R28 Refactor Plan | open |
 | D3 | Academy specs vs Edu OS consolidation (absorb-not-link) | Resolved per-doc as Edu OS docs absorb design | open |
 | D4 | Frontmatter `type` enum lacks `pmo`/`spec`/`architecture` tokens | Settle in Authoring-Protocol v0.2 hygiene bundle | open |
+| D5 | PMO track names collided on number with existing folders (`02_Specs`, `03_ADR`) | Resolved 2026-06-20: adopted non-colliding physical scheme (Option D) — new folders 04–08 added; `02_Specs`/`03_ADR` retained; no migration; §3 + register aligned | resolved |
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-06-20 | Maintenance. Aligned §3 + register to the non-colliding physical folder scheme (D5 resolved — Option D). R03 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial PMO & Master Index. Charter locks this project's scope (complete Edu OS vault to dev-ready; runway/GTM out of scope) and the single-source-of-truth rule. Defines development-ready bar, target documentation architecture (9 tracks), the 31-item Master Register, dependency-ordered authoring sequence, monitoring protocol, and Drift Register. | Founder (AG) — drafted with Chief Product Architect |
