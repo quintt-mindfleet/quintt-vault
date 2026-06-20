@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.28
+version: v0.29
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -119,7 +119,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | draft | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | draft | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | draft | Edu-OS-Fresh-Build-Guide-v0.1 |
-| R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
+| R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.29 | 2026-06-20 | Design tier complete (27/31 drafted). R30 coverage BUILT→BOTH. Session wrapped; design-complete recap authored. Next session: draft→lock review + synthesis docs R30→R31/R02/R04 (gated on counsel sign-off for R26/R27). | Founder (AG) — with Chief Product Architect |
 | v0.28 | 2026-06-20 | R29 Fresh-Build Guide packet 1/3 authored (draft): scope + joint R28/R29 KEEP/FRESH coverage check + standard column/RLS convention; 3 dispositions resolved to R28; R28 inventory amendment flagged. DDL in packets 2–3. Atomic register transition R29 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.27 | 2026-06-20 | R28 Refactor Plan authored (draft); deployed P1-substrate tagged KEEP/WIRE/EXTEND/REBUILD against R21/R22/R23 target, cross-referenced to M1–M10; FRESH routed to R29. Opens tier 9. Atomic register transition R28 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.26 | 2026-06-20 | R27 Audit, Observability & Risk Governance authored (draft); hash-chained audit + RFC-3161/WORM anchoring, audit/observability separation, DPDP+NAAC crosswalk (counsel-flagged), per-persona EU-AI-Act risk register (invariants = high-risk controls). Closes tier 8. Atomic register transition R27 planned→draft. | Founder (AG) — with Chief Product Architect |
