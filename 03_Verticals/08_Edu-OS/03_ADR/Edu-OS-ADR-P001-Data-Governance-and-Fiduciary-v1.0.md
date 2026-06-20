@@ -2,7 +2,7 @@
 title: "Edu OS ADR P-001 — Data Governance & Fiduciary"
 type: vertical-adr
 status: locked
-version: v1.0
+version: v1.0.1
 last_updated: 2026-06-20
 locked_date: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
@@ -123,7 +123,7 @@ Quintuple may operate a controlled, audited, **Quintuple-only service-role read 
 **Only** aggregated, de-identified, cross-institutional comprehension/outcome statistics cross to government. Hard constraints:
 
 - **Aggregate only.** No individual student record. No individual behavioural profile. Ever.
-- **Minimum-cell-size / k-anonymity threshold** on every released aggregate to prevent re-identification (small cohorts suppressed or rolled up).
+- **Minimum-cell-size / k-anonymity threshold** on every released aggregate to prevent re-identification (small cohorts suppressed or rolled up). Because k-anonymity alone is weak on high-dimensional educational data and degrades as releases accumulate (composition/linkage attacks; learning-analytics privacy research, 2025), the channel design also carries a **differential-privacy seam** — a calibrated ε-budget, min-cell suppression, and a cumulative release-budget tracker. The DP seam is **designed-in now; implementation is Phase-2.** This **strengthens R2 (aggregate-only); it does not amend it.**
 - **Comprehension/outcome only** (per §5), never behavioural or psychological inference.
 - **Purpose disclosed at collection** — the institution's consent notice names aggregate government/accreditation reporting as a processing purpose. Without that disclosure, the channel is unlawful regardless of aggregation.
 - **Institution-authorised.** The institution (Fiduciary) authorises the aggregate disclosure; Quintuple (Processor) performs the aggregation on instruction.
@@ -195,7 +195,7 @@ All three confirmed by Founder on 2026-06-20; this ADR is locked on that basis.
 
 ## 10 — Open Questions (non-blocking)
 
-- **Q-EduOS-1:** Government aggregate channel — shared service-role lane with a de-identification view, or physically separate path? (Recommendation: separate.)
+- **Q-EduOS-1 — RESOLVED (v1.0.1).** The channel is a logically-isolated cross-tenant read-lane: a read-only role + de-identifying aggregation views above per-tenant RLS, under its own govt-aggregator CapBAC (ADR-P002), every read logged (R09 §8). Physical separation into a standalone read-service is deferred to Phase-2 (reversible, per the System-Architecture D1 ruling). De-identification = k-anonymity + the differential-privacy seam (§4.3).
 - **Q-EduOS-2:** Educational-institution carve-out — exact scope under the final Rules' schedules. Counsel to confirm. Architect for the full obligation regardless.
 - **Q-EduOS-3:** DigiLocker-consent fallback path for guardians without DigiLocker.
 - **Q-EduOS-4:** Coaching centres — do they qualify as "educational institutions" for the carve-out, or only formally recognised schools/colleges? Material for the 0–90-day GTM cohort.
@@ -222,4 +222,5 @@ All three confirmed by Founder on 2026-06-20; this ADR is locked on that basis.
 |---|---|---|---|
 | v0.1 | 2026-06-20 | Initial draft. Establishes the Edu-OS fiduciary boundary (institution-as-Fiduciary, scoped — R1), the minor/guardian consent pipeline, the boundary-crossing data rules and the Layer-1/Layer-2 moat-tension resolution (aggregate-only government channel — R2), and the re-scope of the Academy C6 read lane for Edu OS minors (R3). Scopes — does not overturn — AIGF §2.x and Legal-and-Governance-Blueprint L4. Status held at `draft`: R1/R2/R3 require Founder confirmation before promotion to `locked`. Verified against DPDP Rules 2025 (notified 14 Nov 2025; hard deadline 13 May 2027). | Founder (Anand Ganesan) |
 | v0.1 (corrected) | 2026-06-20 | Placement correction prior to lock: relocated from `01_Canonical/Architecture/` to `03_Verticals/08_Edu-OS/03_ADR/`; retyped `architectural-decision-record` → `vertical-adr`; added `agent_scope: internal-exclude`; renamed to Edu-OS vertical ADR P-series. Edu-OS-specific governance is a vertical application, not company canon (analog to Academy Platform vertical ADRs). Supersedes the misplaced copy committed in 73e5557. | Founder (Anand Ganesan) |
+| v1.0.1 | 2026-06-20 | Patch (frozen-doc — additive). §4.3 adds a differential-privacy seam (ε-budget, min-cell suppression, release-budget tracker) on top of k-anonymity — designed-in now, implemented Phase-2 — to defend high-dimensional educational aggregates against composition attacks (LAK 2025). Q-EduOS-1 resolved (logically-isolated read-lane + own CapBAC; physical separation Phase-2). Strengthens R2 (aggregate-only); does NOT amend R1/R2/R3. | Founder (AG) — with Chief Product Architect |
 | v1.0 | 2026-06-20 | Locked. R1/R2/R3 confirmed by Founder. status draft→locked; version v0.1→v1.0; file renamed -v0.1→-v1.0; §9 records confirmed rulings. ADR now frozen (patch-bump or supersession only). AIGF §2.x cross-reference amendment released to author next (separate packet, 01_Canonical). | Founder (Anand Ganesan) |
