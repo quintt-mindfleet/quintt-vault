@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.6
+version: v0.7
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -97,7 +97,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R05 | System Architecture | 04_Architecture | BOTH | draft | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | planned | consolidate from brief §8 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
-| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | planned | absorb Academy Tutor-Arch + ADR-P003 |
+| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | draft | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
 | R09 | Data Architecture | 04_Architecture | BOTH | draft | Edu-OS-Data-Architecture-v0.1 |
 | R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | planned | absorb Academy |
 | R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | draft | Edu-OS-SPEC-P001 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.7 | 2026-06-20 | R08 AI/RAG/Tutor Architecture authored (draft); atomic register transition R08 planned→draft, Ref → Edu-OS-AI-RAG-Tutor-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.6 | 2026-06-20 | R09 Data Architecture authored (draft). Register transition atomic with authoring commit: R09 planned→draft, Ref → Edu-OS-Data-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.5 | 2026-06-20 | Register sync to disk (atomic-update correction). R05 planned→draft (System Architecture authored; Ref → Edu-OS-System-Architecture-v0.1). R32 planned→draft (ADR-P003 authored; Ref → Edu-OS-ADR-P003). Going forward, Stage transitions ride with the authoring commit per §6. | Founder (AG) — with Chief Product Architect |
 | v0.4 | 2026-06-20 | Added R32 — Coordination & Master Orchestrator Architecture (Layer 7; Edu-OS-ADR-P003; FRESH). Closes the dependency gap: the inherited Academy FLAG-COORD gate requires a Layer-7 ADR before any multi-agent build. Sequenced in the architecture spine after R05; R16–R20 recorded as dependent. | Founder (AG) — with Chief Product Architect |
