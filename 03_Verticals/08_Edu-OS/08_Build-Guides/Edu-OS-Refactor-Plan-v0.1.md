@@ -56,6 +56,9 @@ sequencing (R31). It inherits R23's destructive-change discipline rather than re
 | flat `is_*()` helpers | regenerated `has_role`/`in_scope`/`is_guardian_of`/`teaches` (R22 §3) | **REBUILD** | M1 |
 | content tables (chapters/sections/concepts) | unchanged | **KEEP** | — |
 | assessment-engine substrate (server-side scoring, key-stripping) | unchanged (R11 BUILT) | **KEEP** | — |
+| `command_read_log` (command-plane read log, C6; distinct from `audit_log` C4) | WIRE | M6 |
+| `placement_outcomes` (assessor post-enrollment placement, C7) | KEEP | — |
+| `signals` (comprehension-signal store, C8; R11 remediation depends on it) — consent-scope wired + write-time behavioural-exclusion gate | KEEP/WIRE | M4/M6 |
 
 **API**
 | Deployed component | Target | Disposition | Step |
@@ -105,4 +108,5 @@ gap and no overlap (the coverage check in §7).
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1 | 2026-06-20 | Inventory completeness: added command_read_log (WIRE), placement_outcomes (KEEP), signals (KEEP/WIRE + write-time behavioural-exclusion gate) to §3 — resolves the three dispositions flagged in R29 §2; R28/R29 coverage now agree. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Refactor Plan. Tags every deployed Academy P1-substrate component KEEP/WIRE/EXTEND/REBUILD (R23 §9 vocabulary) against the R21/R22/R23 target, cross-referenced to M1–M10. Priority refactors: M3 tenant-isolation hardening (security), M1 helper regeneration, M2 membership authz. FRESH net-new named but routed to R29. Inherits R23 destructive-change discipline. Opens tier 9. | Founder (AG) — drafted with Chief Product Architect |
