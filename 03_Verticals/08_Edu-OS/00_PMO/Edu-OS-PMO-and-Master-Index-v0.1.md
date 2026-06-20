@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.19
+version: v0.20
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -121,7 +121,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | planned | — |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BUILT | planned | absorb Academy infra |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
-| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | draft | Edu-OS-ADR-P003 |
+| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.20 | 2026-06-20 | ADR-P003 locked v1.0; D-4 reconciled to 8 fields (R16 §9 flags adopted). R32 atomic register transition draft→locked. R25/R07 Refs flagged for VMA v1.3 normalization (version-less drift). | Founder (AG) — with Chief Product Architect |
 | v0.19 | 2026-06-20 | R16 P2 Faculty Operations Intelligence authored (draft); first tier-7 persona; atomic register transition R16 planned→draft. Surfaces proposed ADR-P003 D-4 extension (3 fields) pending reconciliation before ADR lock. | Founder (AG) — with Chief Product Architect |
 | v0.18 | 2026-06-20 | R15 P1 Parent–Teacher Alerts authored (draft); atomic register transition R15 planned→draft. Persona 1 spec set complete (R11–R15). | Founder (AG) — with Chief Product Architect |
 | v0.17 | 2026-06-20 | R14 P1 Gamification/Viva/Capstone/Anti-Piracy authored (draft); atomic register transition R14 planned→draft. | Founder (AG) — with Chief Product Architect |

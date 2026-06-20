@@ -2,15 +2,16 @@
 title: "Edu OS — ADR-P003 — Coordination & Master Orchestrator (Layer 7)"
 type: vertical-adr
 id: ADR-P003
-status: draft
-version: v0.1
+status: locked
+version: v1.0
 last_updated: 2026-06-20
+locked_date: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG)"
 classification: Internal — Authoritative
 agent_scope: internal-exclude
 related:
-  - "[[8-Layer-Architecture]]"
+  - "[[Edu-OS-8-Layer-Mapping-v0.1]]"
   - "[[Edu-OS-System-Architecture-v0.1]]"
   - "[[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]]"
   - "[[Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1]]"
@@ -22,7 +23,7 @@ tags: [edu-os, adr, coordination, orchestrator, layer-7, multi-agent, governance
 # Edu OS — ADR-P003 — Coordination & Master Orchestrator (Layer 7)
 
 ## Status
-Draft (v0.1), proposed 2026-06-20. This ADR is the Layer-7 coordination decision record (PMO **R32**). On lock it **unblocks R16–R20**.
+Locked (v1.0), 2026-06-20. This ADR is the Layer-7 coordination decision record (PMO **R32**). D-4 reconciled to 8 fields (R16 §9 flags adopted). On lock it **unblocks R16–R20**.
 
 ## Context
 Edu OS introduces five personas (P1–P5) plus a Master Orchestrator operating simultaneously. The Persona-1 substrate is single-agent (the Tutor only); **Layer 7 (Coordination) is net-new** — it was never built. A standing architectural rule applies and is re-affirmed here: **multi-agent coordination must be decided in an ADR before any multi-agent build.** R05 placed the Orchestrator at Layer 7 and recorded the decision at architecture level; this ADR is that record.
@@ -36,7 +37,7 @@ Coordination is the risk surface. *Supporting evidence (2025–26, corroborating
 - **D-1 Pattern — orchestrator-worker.** The Master Orchestrator is the Edu OS Layer-7 instantiation: persona registry, inter-persona protocol, conflict resolution, and cross-domain reasoning over the unified store. P1–P5 are workers.
 - **D-2 Deterministic-routing invariant (hard).** Coordination is deterministic business-logic routing, **not** free-form agent-to-agent conversation. Every inter-persona handoff is **explicit, bounded, and logged to the append-only audit before the result is surfaced.** Open-ended agent-to-agent loops are prohibited. *(Primary reliability lever.)*
 - **D-3 Authorization.** The Orchestrator carries its **own CapBAC capability token**, distinct from and broader than the Tutor's `retrieval-read-only` scope (ADR-P002). Each worker executes under its own capability/skill/scope envelope. Least-privilege per principal.
-- **D-4 Per-persona specification contract (template defined here).** Every persona is governed by a contract: `{inputs · allowed actions · scope (SBAC) · escalation path · comprehension-only assertion}`. This ADR defines the template and invariants; **R16–R20 instantiate it** per persona. Closes the specification-ambiguity failure class.
+- **D-4 Per-persona specification contract (template defined here).** Every persona is governed by a contract: `{inputs · allowed actions · scope (SBAC) · escalation path · comprehension-only assertion · capability-token binding (CapBAC) · governed-data & consent surface · output grain}`. The 5-field draft template (inputs·actions·scope·escalation·comprehension-only) is extended here to 8 fields per R16 §9 reconciliation; R17–R19 inherit the 8-field template. This ADR defines the template and invariants; **R16–R20 instantiate it** per persona. Closes the specification-ambiguity failure class.
 - **D-5 Verification seam for compliance-critical output.** An evaluator (evaluator-optimizer) step is a **mandatory seam** for P3 (Compliance) and P4 (Management) outputs. MVP may **stub** it (pass-through with logging); the seam is required so verification is additive, never a retrofit.
 - **D-6 Deployment (MVP).** Co-located in the `tutor` layer-repo, reusing the existing 5-stage governed-inference runtime, behind a **hard internal module boundary** and its own capability scope; **splits to a dedicated Layer-7 repo in Phase 2** (non-breaking).
 - **D-7 Scope-isolation invariant.** Co-location must neither widen the Tutor's scope nor narrow the Orchestrator's. **If in-process isolation cannot be guaranteed, the Orchestrator is a separate service from day one.**
@@ -66,4 +67,5 @@ This ADR decides the **coordination architecture, invariants, and templates.** T
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-06-20 | Locked from draft. D-4 reconciled: 5-field template extended to 8 fields (added CapBAC binding, governed-data & consent surface, output grain per R16 §9). Fixed dangling wikilink `[[8-Layer-Architecture]]` → `[[Edu-OS-8-Layer-Mapping-v0.1]]`. Lock unblocks R16–R20. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft — D-1 orchestrator-worker; D-2 deterministic-routing invariant; D-3 own CapBAC; D-4 per-persona spec-contract template; D-5 evaluator seam (MVP-stub) for P3/P4; D-6 MVP co-located + Phase-2 split; D-7 scope-isolation invariant; D-8 token/invocation discipline; D-9 governance + HITL + comprehension-only. Satisfies R32; gates R16–R20. | Founder (AG) — drafted with Chief Product Architect |
