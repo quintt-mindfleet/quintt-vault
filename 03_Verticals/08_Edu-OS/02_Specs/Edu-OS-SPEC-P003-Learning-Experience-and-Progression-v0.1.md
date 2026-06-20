@@ -1,0 +1,117 @@
+---
+title: "Edu OS — P1 Learning Experience & Progression (SPEC-P003)"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-06-20
+owner: Anand Ganesan (Founder & MD)
+classification: Internal — Authoritative
+agent_scope: internal-exclude
+persona_routing: [masterpod]
+related:
+  - "[[Edu-OS-SPEC-P001-Assessment-and-Remediation-v0.1]]"
+  - "[[Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1]]"
+  - "[[Edu-OS-Consolidated-Schema-and-ERD-v0.1]]"
+  - "[[Edu-OS-Contract-Registry-v0.1]]"
+  - "[[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]]"
+  - "[[Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1]]"
+  - "[[Edu-OS-PMO-and-Master-Index-v0.1]]"
+vault_path: Quintuple-KB/03_Verticals/08_Edu-OS/02_Specs/Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1.md
+tags: [edu-os, spec, p1, learning-experience, progression, sequencing]
+---
+
+# Edu OS — P1 Learning Experience & Progression (SPEC-P003)
+
+> The student learning journey: enrollment/onboarding, module/lesson rendering, the soft-gate
+> progression model, time-tracking, and concept-mastery-gated unlocking. The built Academy
+> learning core and lesson/module architecture are restated here tagged `BUILT`; never
+> cross-referenced. The mastery model is R11; the tutor is R12; gamification/viva/capstone and
+> anti-piracy are R14; schema is R21.
+
+## §1 — Scope & Placement
+R13 governs the P1 learning experience: the enrollment→active journey, lesson rendering (the
+component model), soft-gate progression with time-tracking, module sequencing, and
+concept-mastery-gated unlocking through to module completion. It **inherits** comprehension-only
+(ADR-P001), the `student` role (ADR-P002), the formative mastery model (R11), the tutor (R12), the
+`modules/lessons/progress/completions/enrollments` schema (R21), and C1 contracts. It does **not**
+own: the mastery/remediation model → R11; the tutor → R12; gamification/viva/capstone/anti-piracy
+→ R14; certificate issuance → R14; DDL → R21.
+
+## §2 — Learning Journey (`BUILT` + `FRESH`)
+State machine: `account → onboarding → plan → enrollment → payment → active → completed`
+(`BUILT`). Onboarding = profile upsert + `governed_record` consent grant (both required before
+enrollment). **`FRESH`:** under-18 onboarding adds the age-gate (`profiles.dob`) and verifiable
+**guardian consent** routed through the institution (R09/R26) before a minor reaches `active`;
+roles are tenant-scoped (ADR-P002).
+
+## §3 — Lesson Rendering: Component Model (`BUILT`)
+Curriculum is **content-as-data** — markdown rendered as modules → lessons → segments. Lessons
+compose four locked block types: **HookBlock** (engage), **ContentBlock** (teach), **ActivityBlock**
+(apply), **SessionCloser** (synthesise). The renderer is preset-aware but **pedagogy-agnostic** —
+the same enforcement logic applies regardless of course depth.
+
+## §4 — Soft-Gate Progression (`BUILT` + `FRESH` Locked-#2 reframe)
+Progression is **Option A — soft gate** (`BUILT`): content streams at reading pace, an action is
+required before advancing, the continue control appears only when conditions are met, and **no
+countdown timer is ever shown** — the student is engaged, not policed. Per-component minimum-time
+enforcement (HookBlock 3 min, ContentBlock derived at ~200 WPM, ActivityBlock per segment,
+SessionCloser 2 min). Time-tracking (`time_entered/exited/spent_seconds`) posts to
+`PATCH /v1/progress/{moduleId}`.
+
+**`FRESH` (Locked #2):** time-on-task is an **operational** progress/pacing signal **only** — it
+never feeds behavioural or predictive inference about a minor. The single intervention trigger is
+**low concept-mastery** (→ R11 remediation), never "disengagement." The built "flag a fast-skimmer
+for intervention" idea is retired as behavioural; it has no place in this model.
+
+## §5 — Sequencing & Mastery-Gated Unlocking (`BUILT` + `FRESH`)
+Modules are ordered (`order_index`); a module unlocks when the prior module is **complete**
+(`BUILT` mastery-gated unlocking). **`FRESH`:** "complete" = **every concept mastered** (R11 AR-D2,
+concept = section), retiring the 95% module-average gate (Locked #6). Within a module, a failed
+concept runs the **re-teach-that-concept → retake-that-concept** loop (R11 + R12 §6) before the
+module can complete; the whole chapter is never re-gated.
+
+## §6 — Module Completion & Progression State
+All concepts mastered → module complete → append `completions` → next module unlocks →
+`progress.state` advances. All modules complete → certificate eligibility (issuance is R14/the
+summative path). `progress.mastery_state_cached` is derived from `assessment_attempts` (R11), a
+cache rebuildable at any time — never a source of truth.
+
+## §7 — Crash-Course Adaptation (`BUILT`)
+Crash courses use the same component model and soft-gate mechanics with shorter modules
+(fewer segments, lower total minutes) and a flat module listing; minimum times scale with segment
+length. The renderer is unchanged.
+
+## §8 — Surfaces (C1 consumption)
+The frontend consumes the C1 typed client (modules nav, lesson view, progress/mastery indicators,
+student dashboard, enrollment/payment); it never calls the tutor directly (relays through `api`
+per C2). `tenant_id`/role are resolved server-side (C9), never sent by the client.
+
+## §9 — Comprehension-Only Alignment
+Every progression signal — mastery, completion, time-on-task — is **comprehension/operational**;
+no behavioural or predictive inference (Locked #2). De-identified **aggregate concept-mastery** is
+the natural outcomes feed to ADR-P001's aggregate-only government channel — never individual
+cross-institutional records.
+
+## §10 — BUILT vs FRESH map
+| Element | BUILT | FRESH |
+|---|---|---|
+| Enrollment state machine | Yes | under-18 age-gate + guardian consent |
+| Component model (Hook/Content/Activity/Closer) | Yes | — |
+| Soft-gate progression + time-tracking | Yes | time-on-task = operational-only (Locked #2 reframe) |
+| Mastery-gated unlocking | Yes | concept-level gate (R11); 95% average retired |
+| Crash-course adaptation | Yes | — |
+| Progression outcomes | per-module | concept-mastery; aggregate-only government feed |
+
+## §11 — Cross-References
+Depends on: R11 (mastery), R12 (tutor remediation), R21 (schema), ADR-P001/P002, C1/C9. Feeds:
+R14 (gamification/viva/capstone/certificate, anti-piracy), R15 (parent–teacher alerts), R26
+(guardian consent in onboarding).
+
+## §12 — Open Flags
+- Spaced-repetition scheduling (retention) is a BUILT-research candidate; if adopted it is operational, not behavioural → confirm scope in R14/Phase-2.
+- Certificate issuance lives in the summative path (R14); R13 owns only eligibility signalling.
+
+## CHANGELOG
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v0.1 | 2026-06-20 | Initial P1 Learning Experience & Progression spec. BUILT: enrollment state machine, content-as-data component model (Hook/Content/Activity/Closer), soft-gate progression + per-component time-tracking, mastery-gated unlocking, crash-course adaptation, C1 surfaces. FRESH: under-18 onboarding age-gate + guardian consent; concept-level unlocking (R11) retiring the 95% average; **time-on-task reframed as operational-only (Locked #2)** with low-mastery as the sole intervention trigger; aggregate-only outcomes feed. | Founder (AG) — drafted with Chief Product Architect |
