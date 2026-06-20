@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.8
+version: v0.9
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -95,7 +95,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
 | R05 | System Architecture | 04_Architecture | BOTH | draft | Edu-OS-System-Architecture-v0.1 |
-| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | planned | consolidate from brief §8 |
+| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | draft | Edu-OS-8-Layer-Mapping-v0.1 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | draft | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
 | R09 | Data Architecture | 04_Architecture | BOTH | draft | Edu-OS-Data-Architecture-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.9 | 2026-06-20 | R06 8-Layer Mapping authored (draft); atomic register transition R06 planned→draft, Ref → Edu-OS-8-Layer-Mapping-v0.1. Architecture tier closed. | Founder (AG) — with Chief Product Architect |
 | v0.8 | 2026-06-20 | R10 Governance Architecture authored (draft); atomic register transition R10 planned→draft, Ref → Edu-OS-Governance-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.7 | 2026-06-20 | R08 AI/RAG/Tutor Architecture authored (draft); atomic register transition R08 planned→draft, Ref → Edu-OS-AI-RAG-Tutor-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.6 | 2026-06-20 | R09 Data Architecture authored (draft). Register transition atomic with authoring commit: R09 planned→draft, Ref → Edu-OS-Data-Architecture-v0.1. | Founder (AG) — with Chief Product Architect |
