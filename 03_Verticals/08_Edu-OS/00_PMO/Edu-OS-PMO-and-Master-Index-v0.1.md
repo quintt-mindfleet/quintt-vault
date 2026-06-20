@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.17
+version: v0.18
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -104,7 +104,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | draft | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
 | R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | draft | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
 | R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | draft | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
-| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | planned | — |
+| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | draft | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
 | R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | planned | — |
 | R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | planned | — |
 | R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | planned | — |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.18 | 2026-06-20 | R15 P1 Parent–Teacher Alerts authored (draft); atomic register transition R15 planned→draft. Persona 1 spec set complete (R11–R15). | Founder (AG) — with Chief Product Architect |
 | v0.17 | 2026-06-20 | R14 P1 Gamification/Viva/Capstone/Anti-Piracy authored (draft); atomic register transition R14 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.16 | 2026-06-20 | R13 P1 Learning Experience & Progression authored (draft); atomic register transition R13 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.15 | 2026-06-20 | R11 remediated to living v0.2 (single-source: Academy wikilinks removed/absorbed; pre-PMO IDs renumbered; AR-Q2 resolved). Register transition R11 draft→living. | Founder (AG) — with Chief Product Architect |
