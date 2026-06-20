@@ -89,7 +89,67 @@ exactly one of R28 or R29 above — no gap, no overlap. (`command_read_log`/`pla
 - **Indexing:** every RLS-predicate column and every FK column indexed (R22).
 - **Naming:** snake_case; FKs `<entity>_id`.
 
-## §4 — Open Flags (resolve before/with packet 2)
+## §4 — Core FRESH DDL
+> Design-grain DDL per §3 (standard `id`/`tenant_id`/timestamps omitted; only significant schema
+> shown). Executable migrations are generated into the code repo per R23 ordering. RLS shapes
+> (S1–S4) per R22; the regenerated helpers (`has_role`/`in_scope`/`is_guardian_of`/`teaches`) are
+> built in M1 and read the authz tables below; RLS is applied in M9.
+
+### 4.1 Authorization (M2)
+**`memberships`** (RLS S2) — a user's role within a tenant; replaces `users.role`.
+`user_id uuid NOT NULL → users(id)`; `role text NOT NULL` CHECK ∈ {student,teacher,guardian,faculty,compliance,management,admin,assessor}; `org_unit_id uuid → org_units(id)` (nullable); `status text NOT NULL DEFAULT 'active'` ∈ {active,suspended}; `valid_from/valid_to timestamptz`. UNIQUE(`tenant_id`,`user_id`,`role`,`org_unit_id`); idx (`tenant_id`,`user_id`),(`org_unit_id`),(`role`). Backs `has_role()`.
+
+**`org_units`** (RLS S1) — org hierarchy.
+`name text NOT NULL`; `unit_type text NOT NULL` ∈ {dept,cohort,section,program}; `parent_id uuid → org_units(id)` (self-ref); `path ltree`. idx (`tenant_id`),(`parent_id`),GIST(`path`).
+
+**`scope_bindings`** (RLS S4) — binds a membership to a scope (SBAC).
+`membership_id uuid NOT NULL → memberships(id)`; `scope_type text NOT NULL` ∈ {tenant,org_unit,subject_domain}; `scope_ref uuid`. idx (`tenant_id`,`membership_id`),(`scope_type`,`scope_ref`). Backs `in_scope()`.
+
+**`skill_grants`** (RLS S4) — triggerable feature/skill grants (SKBAC).
+`membership_id uuid NOT NULL → memberships(id)`; `skill text NOT NULL`; `granted_by uuid → users(id)`; `status text DEFAULT 'active'`. idx (`tenant_id`,`membership_id`),(`skill`). Backs `has_skill()` (app/API-side, not RLS).
+
+**`guardianships`** (RLS S2) — guardian↔child (ReBAC).
+`guardian_user_id uuid NOT NULL → users(id)`; `child_user_id uuid NOT NULL → users(id)`; `relationship text NOT NULL` ∈ {parent,legal_guardian}; `verified boolean NOT NULL DEFAULT false`; `verified_at timestamptz`. UNIQUE(`tenant_id`,`guardian_user_id`,`child_user_id`); idx (`tenant_id`,`guardian_user_id`),(`tenant_id`,`child_user_id`),(`verified`). Backs `is_guardian_of()`.
+
+**`teaching_assignments`** (RLS S2) — teacher↔section (ReBAC).
+`teacher_user_id uuid NOT NULL → users(id)`; `org_unit_id uuid NOT NULL → org_units(id)`; `subject_domain text`; `valid_from/valid_to timestamptz`. idx (`tenant_id`,`teacher_user_id`),(`org_unit_id`). Backs `teaches()`/`in_scope()`.
+
+**`reachable_scope_mv`** (MATERIALIZED VIEW) — flattened reachable scope per user for fast RLS.
+Derived: `org_units`(hierarchy) ⋈ `scope_bindings` ⋈ `teaching_assignments`. Cols: `tenant_id`,`user_id`,`reachable_org_unit_id`,`scope_type`. UNIQUE idx (`tenant_id`,`user_id`,`reachable_org_unit_id`) for CONCURRENT refresh; refresh on authz change (cadence → R23/R30). Queried by `in_scope()`; access via the calling function (MV carries no RLS).
+
+### 4.2 Consent (M4)
+**`consent_purposes`** (RLS S1) — purpose catalogue + lawful basis (R26 §3, machine-readable).
+`purpose_key text NOT NULL`; `description text`; `lawful_basis text NOT NULL` ∈ {consent,legal_obligation,contractual,legitimate_use}; `consent_gated boolean NOT NULL`. UNIQUE(`tenant_id`,`purpose_key`); seeded from R26 §3 per tenant.
+
+**`consent_events`** (RLS S3 append-only) — the consent ledger (R26 §5).
+`principal_user_id uuid NOT NULL → users(id)`; `guardian_user_id uuid → users(id)` (minors); `purpose_key text NOT NULL → consent_purposes`; `event_type text NOT NULL` ∈ {granted,scope_modified,withdrawn,expired,re_granted}; `scope jsonb`; `lawful_basis text`; `attestation_ref text`; `audit_ref uuid`; `occurred_at timestamptz NOT NULL DEFAULT now()`. No `updated_at`; no UPDATE/DELETE. idx (`tenant_id`,`principal_user_id`,`purpose_key`),(`event_type`),(`occurred_at`). Read: principal/guardian own + compliance. Current state via derived `consent_state_mv` (latest per principal,purpose).
+
+**`guardianship_verifications`** (RLS S4) — attestation refs (R26 §4).
+`guardianship_id uuid NOT NULL → guardianships(id)`; `verified_by_user_id uuid → users(id)`; `method text NOT NULL` ∈ {institution_attested,digilocker,aadhaar}; `attestation_ref text`; `verified_at timestamptz NOT NULL DEFAULT now()`. idx (`tenant_id`,`guardianship_id`). Sets `guardianships.verified`.
+
+### 4.3 Audit & Governance (M6/M8)
+**`framework_crosswalk`** (RLS S4) — framework→clause→control→evidence→status (R27 §4).
+`framework text NOT NULL`; `clause_ref text NOT NULL`; `required_control text`; `edu_os_control_ref text`; `evidence_ref text`; `status text NOT NULL` ∈ {met,partial,gap,na}. idx (`tenant_id`,`framework`),(`status`).
+
+**`ai_risk_register`** (RLS S4) — persona→Annex-III→tier→controls (R27 §5).
+`persona text NOT NULL` ∈ {P1,P2,P3,P4,P5,orchestrator}; `annex_iii_category text`; `risk_tier text NOT NULL` ∈ {high,limited,minimal}; `controls_ref text`; `review_status text`. idx (`tenant_id`,`persona`),(`risk_tier`). Seeded from R27 §5.
+
+**`govt_release_log`** (RLS S4, append-only) — government aggregate releases (R21 §6 / ADR-P001 L1).
+`aggregate_query_ref text`; `k_anon_floor int NOT NULL`; `dp_epsilon_spent numeric`; `released_by uuid → users(id)`; `released_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE. idx (`tenant_id`,`released_at`).
+
+**`dp_budget`** (RLS S4) — differential-privacy budget (ADR-P001 DP-seam).
+`scope_ref text NOT NULL`; `epsilon_total numeric NOT NULL`; `epsilon_spent numeric NOT NULL DEFAULT 0`; `period text`. UNIQUE(`tenant_id`,`scope_ref`,`period`).
+
+**Above-RLS aggregate views** (R21 §6) — the de-identified, aggregate-only views feeding the government channel (moat Layer-1). SECURITY-restricted views that compute aggregates only (no individual rows), enforce the k-anonymity floor (suppress sub-k cells), and draw from `dp_budget`; every release writes `govt_release_log`. The sole cross-tenant aggregate-release path. Not base tables — definitions per ADR-P001.
+
+### 4.4 Learning-State (M5)
+**`assessment_attempts`** (RLS S3 append-only) — per-attempt ledger (R11; absent in deployed).
+`user_id uuid NOT NULL → users(id)`; `assessment_item_id uuid → assessment_items(id)`; `concept_ref text NOT NULL`; `attempt_number int NOT NULL`; `score numeric`; `passed boolean`; `responses jsonb` (server-scored); `occurred_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE. idx (`tenant_id`,`user_id`,`concept_ref`),(`occurred_at`). Read: student own + teacher in-scope + compliance.
+
+**`completions`** (RLS S2) — concept/module completion (R11/R13).
+`user_id uuid NOT NULL → users(id)`; `module_id uuid → modules(id)`; `concept_ref text`; `completion_type text NOT NULL` ∈ {concept,module}; `mastery_state text`; `completed_at timestamptz NOT NULL DEFAULT now()`. idx (`tenant_id`,`user_id`,`module_id`).
+
+## §6 — Open Flags (resolve before/with packet 2)
 - **R28 inventory completeness (follow-up packet):** `command_read_log` (WIRE), `placement_outcomes`
   (KEEP), `signals` (KEEP-restricted) are classified here but absent from R28 §3's delta-focused
   inventory — amend R28 to list them so the two docs agree.
@@ -101,4 +161,5 @@ exactly one of R28 or R29 above — no gap, no overlap. (`command_read_log`/`pla
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1 | 2026-06-20 | Packet 2/3: core FRESH DDL — authz (M2), consent (M4), audit/governance (M6/M8), learning-state (M5) at design grain per §3; RLS shapes + regenerated helpers cross-referenced. Flags renumbered §4→§6 (§5 reserved for persona DDL, packet 3). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Fresh-Build Guide, packet 1 of 3: scope, joint R28/R29 KEEP/FRESH coverage check (full target classification, no gap/overlap), standard column/RLS convention. Three previously-flagged dispositions resolved to R28 (command_read_log WIRE, placement_outcomes KEEP, signals KEEP-restricted + write-time behavioural-exclusion gate). R28 inventory-completeness amendment flagged. Core + persona DDL in packets 2–3. | Founder (AG) — drafted with Chief Product Architect |
