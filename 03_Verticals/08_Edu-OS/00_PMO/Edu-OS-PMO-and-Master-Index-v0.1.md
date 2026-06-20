@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.22
+version: v0.23
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -108,7 +108,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
 | R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
 | R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | draft | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
-| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | planned | — |
+| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | draft | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
 | R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
 | R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | draft | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
 | R22 | RLS Policy Design | 05_Data-Model | BOTH | draft | Edu-OS-RLS-Policy-Design-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.23 | 2026-06-20 | R19 P5 Admissions & Student Lifecycle authored (draft); individual-grain consent-gated persona; evaluator seam deliberately omitted (EU-AI-Act high-risk avoidance); HITL-hard admissions; grain spectrum complete. Personas P2–P5 done; only R20 Orchestrator remains. Atomic register transition R19 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.22 | 2026-06-20 | R18 P4 Management Decision Intelligence authored (draft); aggregate-only + k-anonymity floor (parameter delegated to ADR-P001) as structural control; second D-5 evaluator-seam instantiation; eight-field template holds. Atomic register transition R18 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.21 | 2026-06-20 | R17 P3 Institutional Compliance Intelligence authored (draft); first D-5 evaluator-seam instantiation; eight-field template holds with no ninth field (post-R16 lock granularity confirmed). Atomic register transition R17 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.20 | 2026-06-20 | ADR-P003 locked v1.0; D-4 reconciled to 8 fields (R16 §9 flags adopted). R32 atomic register transition draft→locked. R25/R07 Refs flagged for VMA v1.3 normalization (version-less drift). | Founder (AG) — with Chief Product Architect |
