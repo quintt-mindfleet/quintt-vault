@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.11
+version: v0.12
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -112,7 +112,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R20 | Master Orchestrator | 02_Specs | FRESH | planned | — |
 | R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | draft | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
 | R22 | RLS Policy Design | 05_Data-Model | BOTH | draft | Edu-OS-RLS-Policy-Design-v0.1 |
-| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | planned | — |
+| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | draft | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | planned | absorb Academy Contract-Registry |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | planned | — |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.12 | 2026-06-20 | R23 Migration & Drift-Reconciliation Plan authored (draft); atomic register transition R23 planned→draft. Data-model tier closed. | Founder (AG) — with Chief Product Architect |
 | v0.11 | 2026-06-20 | R22 RLS Policy Design authored (draft); atomic register transition R22 planned→draft, Ref → Edu-OS-RLS-Policy-Design-v0.1. | Founder (AG) — with Chief Product Architect |
 | v0.10 | 2026-06-20 | R21 Consolidated Schema & ERD authored (draft); atomic register transition R21 planned→draft, Ref → Edu-OS-Consolidated-Schema-and-ERD-v0.1. Data-model tier opened. | Founder (AG) — with Chief Product Architect |
 | v0.9 | 2026-06-20 | R06 8-Layer Mapping authored (draft); atomic register transition R06 planned→draft, Ref → Edu-OS-8-Layer-Mapping-v0.1. Architecture tier closed. | Founder (AG) — with Chief Product Architect |
