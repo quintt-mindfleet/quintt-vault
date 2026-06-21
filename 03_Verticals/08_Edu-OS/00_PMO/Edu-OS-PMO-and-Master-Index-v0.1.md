@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.33
+version: v0.34
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -120,7 +120,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | living | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | living | Edu-OS-Fresh-Build-Guide-v0.1 |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | draft | Edu-OS-Environment-Config-Deployment-v0.1 |
-| R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
+| R31 | Build Sequencing | 08_Build-Guides | BOTH | draft | Edu-OS-Build-Sequencing-v0.1 |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.34 | 2026-06-21 | R31 Build Sequencing authored (draft, design grain). End-to-end dependency walk → Phase 0–6 roadmap (baseline/freeze → security spine M1–M3 → core domain M4–M8-lane → personas → RLS regen M9-last → govt surfacing → frontend-flagged); per-phase contract-freeze + QA gates (compliance-invariant + RAGAS + contract-tests); Redis at Phase 3. Walk findings surfaced: M9 after personas; govt channel in two phases (R23 M8 wording fix → VMA pass). Atomic register transition R31 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.33 | 2026-06-21 | R30 Environment, Config & Deployment authored (draft, design grain). Three parity environments; Postgres-of-record + Redis-ephemeral with boundary rules (Mongo excluded); LiteLLM→Bedrock config-driven swap seam; per-repo deploy + mandatory test-gates; observability minimised + audit-distinct (R27 §3); scale-by-infra-upgrade invariant; India-region residency; instantiation deferred to Stage-2 technical PMO. Opens env/deploy lane. Atomic register transition R30 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.32 | 2026-06-21 | R26 + R27 promoted draft→living with BUILD-HOLD annotations on the counsel-gated sections (R26 §3 lawful-basis matrix; R27 §4 crosswalk + §5 AI-risk register) — dev-ready-but-build-fenced, lock-gated on compliance-counsel sign-off. Review pass complete: 23/23 drafts now living. Remaining for dev-ready: author synthesis docs R30→R31→R02→R04. | Founder (AG) — with Chief Product Architect |
 | v0.31 | 2026-06-21 | R05 + R03 stale-ref sweep (resolved-but-stale forward-refs corrected: R05 R32-status + scope-isolation; R03 Drift-D5) and promoted draft→living. 21/23 drafts now living; R26/R27 (counsel BUILD-HOLD) remain. | Founder (AG) — with Chief Product Architect |
