@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.30
+version: v0.31
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -92,9 +92,9 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 |---|---|---|---|---|---|
 | R01 | PMO & Master Index | 00_PMO | — | living | this doc |
 | R02 | Product Definition & Vision | 01_Vision-and-Scope | — | planned | absorb intelligence-brief |
-| R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
+| R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | living | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
-| R05 | System Architecture | 04_Architecture | BOTH | draft | Edu-OS-System-Architecture-v0.1 |
+| R05 | System Architecture | 04_Architecture | BOTH | living | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | living | Edu-OS-8-Layer-Mapping-v0.1 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | living | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.31 | 2026-06-21 | R05 + R03 stale-ref sweep (resolved-but-stale forward-refs corrected: R05 R32-status + scope-isolation; R03 Drift-D5) and promoted draft→living. 21/23 drafts now living; R26/R27 (counsel BUILD-HOLD) remain. | Founder (AG) — with Chief Product Architect |
 | v0.30 | 2026-06-21 | Bulk promotion: 19 documents draft→living (R06, R08–R10, R12–R24, R28, R29). D1 drift reconciled. Tier-7 persona specs + architecture + data-model + contracts + build-guides all at living. 22/31 items now living. | Founder (AG) — with Hands |
 | v0.29 | 2026-06-20 | Design tier complete (27/31 drafted). R30 coverage BUILT→BOTH. Session wrapped; design-complete recap authored. Next session: draft→lock review + synthesis docs R30→R31/R02/R04 (gated on counsel sign-off for R26/R27). | Founder (AG) — with Chief Product Architect |
 | v0.28 | 2026-06-20 | R29 Fresh-Build Guide packet 1/3 authored (draft): scope + joint R28/R29 KEEP/FRESH coverage check + standard column/RLS convention; 3 dispositions resolved to R28; R28 inventory amendment flagged. DDL in packets 2–3. Atomic register transition R29 planned→draft. | Founder (AG) — with Chief Product Architect |

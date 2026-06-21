@@ -1,9 +1,9 @@
 ---
 title: "Edu OS — System Architecture"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
-last_updated: 2026-06-20
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -214,14 +214,12 @@ File-level refactor inventory → **R28**; fresh-build guides → **R29**.
 **Feeds:** R06 (layer mapping), R08 (tutor/RAG), R09 + R21–R23 (data/RLS), R10 (governance
 cycle), R20 (Orchestrator spec), R24 (contracts), R26 (DPDP/consent), R27 (audit).
 **Decision records:** [[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]] (moat),
-[[Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1]] (authz), Edu-OS-ADR-P003 (R32, planned —
+[[Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1]] (authz), Edu-OS-ADR-P003 (R32, locked —
 Coordination/Orchestrator).
 
 ## §10 — Open Flags
 
-- **Gating:** Edu-OS-ADR-P003 (R32) must be decided before R16–R20.
-- **Orchestrator co-location** scope-isolation to be proven in ADR-P003 / R20; fallback is a
-  separate service from day one.
+- **Orchestrator co-location** scope-isolation: invariant specified in R20 (D-7); CI-gate proof at build; fallback is a separate service from day one.
 - **Aggregate channel:** module-in-`platform` vs thin read-service to be revisited at Phase 2.
 - **Frontmatter `type`:** the canonical enum lacks an `architecture` token (Drift D4); this
   doc uses `vertical-kb` pending Authoring-Protocol v0.2.

@@ -1,9 +1,9 @@
 ---
 title: "Edu OS — MVP Scope & Build-Status Map"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
-last_updated: 2026-06-20
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -138,8 +138,7 @@ Build-status ∈ `BUILT | FRESH | BUILT+FRESH`.
 
 - **Segment:** the comprehension-only line holds for both HEI (18+) and school (minor)
   segments — no segment-differentiated behavioural tier in the MVP.
-- **Structure:** physical folder-number scheme (track names vs existing `02_Specs`/`03_ADR`)
-  to be reconciled before the architecture/spec tracks → PMO Drift D5.
+
 - **Phase-2 (named, deferred):** faculty teaching-quality intelligence (aggregate-only if
   ever), finer learning-objective granularity (A3 AR-Q4), ABAC context, CapBAC crypto.
 
