@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Product Definition & Vision"
 type: vertical-kb
-status: living
+status: locked
 version: v0.1
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)

@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Assessment & Remediation (Concept-Level Mastery)"
 type: vertical-kb
-status: living
+status: locked
 version: v0.2
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)

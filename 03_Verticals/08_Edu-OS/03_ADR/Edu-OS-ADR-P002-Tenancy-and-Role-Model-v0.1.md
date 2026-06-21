@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Tenancy & Role Model (Four-Layer Authorization)"
 type: vertical-adr
-status: living
+status: locked
 version: v0.2
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)

@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Master Orchestrator (SPEC-P010)"
 type: vertical-kb
-status: living
+status: locked
 version: v0.1
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)

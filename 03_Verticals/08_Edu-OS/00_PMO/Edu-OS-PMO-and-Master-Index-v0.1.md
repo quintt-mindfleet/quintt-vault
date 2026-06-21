@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.39
+version: v0.40
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -91,36 +91,36 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | ID | Title | Track | Coverage | Stage | Ref / Location |
 |---|---|---|---|---|---|
 | R01 | PMO & Master Index | 00_PMO | — | living | this doc |
-| R02 | Product Definition & Vision | 01_Vision-and-Scope | BOTH | living | Edu-OS-Product-Definition-and-Vision-v0.1 |
-| R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | living | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
-| R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | BOTH | living | Edu-OS-Glossary-and-Canonical-Terminology-v0.1 |
-| R05 | System Architecture | 04_Architecture | BOTH | living | Edu-OS-System-Architecture-v0.1 |
-| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | living | Edu-OS-8-Layer-Mapping-v0.1 |
-| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
-| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | living | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
-| R09 | Data Architecture | 04_Architecture | BOTH | living | Edu-OS-Data-Architecture-v0.1 |
-| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | living | Edu-OS-Governance-Architecture-v0.1 |
-| R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | living | Edu-OS-SPEC-P001 |
-| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | living | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
-| R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | living | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
-| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | living | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
-| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | living | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
-| R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
-| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
-| R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | living | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
-| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | living | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
-| R20 | Master Orchestrator | 02_Specs | FRESH | living | Edu-OS-SPEC-P010-Master-Orchestrator-v0.1 |
-| R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | living | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
-| R22 | RLS Policy Design | 05_Data-Model | BOTH | living | Edu-OS-RLS-Policy-Design-v0.1 |
-| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | living | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
-| R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | living | Edu-OS-Contract-Registry-v0.1 |
+| R02 | Product Definition & Vision | 01_Vision-and-Scope | BOTH | locked | Edu-OS-Product-Definition-and-Vision-v0.1 |
+| R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | locked | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
+| R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | BOTH | locked | Edu-OS-Glossary-and-Canonical-Terminology-v0.1 |
+| R05 | System Architecture | 04_Architecture | BOTH | locked | Edu-OS-System-Architecture-v0.1 |
+| R06 | 8-Layer Architecture Mapping | 04_Architecture | — | locked | Edu-OS-8-Layer-Mapping-v0.1 |
+| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P002 |
+| R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | locked | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
+| R09 | Data Architecture | 04_Architecture | BOTH | locked | Edu-OS-Data-Architecture-v0.1 |
+| R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | locked | Edu-OS-Governance-Architecture-v0.1 |
+| R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | locked | Edu-OS-SPEC-P001 |
+| R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | locked | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
+| R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | locked | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
+| R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | locked | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
+| R15 | P1 — Parent–Teacher Alerts | 02_Specs | BOTH | locked | Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1 |
+| R16 | P2 — Faculty Operations Intelligence | 02_Specs | FRESH | locked | Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1 |
+| R17 | P3 — Institutional Compliance Intelligence | 02_Specs | FRESH | locked | Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1 |
+| R18 | P4 — Management Decision Intelligence | 02_Specs | FRESH | locked | Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1 |
+| R19 | P5 — Admissions & Student Lifecycle | 02_Specs | FRESH | locked | Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1 |
+| R20 | Master Orchestrator | 02_Specs | FRESH | locked | Edu-OS-SPEC-P010-Master-Orchestrator-v0.1 |
+| R21 | Consolidated Schema & ERD | 05_Data-Model | BOTH | locked | Edu-OS-Consolidated-Schema-and-ERD-v0.1 |
+| R22 | RLS Policy Design | 05_Data-Model | BOTH | locked | Edu-OS-RLS-Policy-Design-v0.1 |
+| R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | locked | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
+| R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | locked | Edu-OS-Contract-Registry-v0.1 |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | living | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
-| R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | living | Edu-OS-Refactor-Plan-v0.1 |
-| R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | living | Edu-OS-Fresh-Build-Guide-v0.1 |
-| R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | living | Edu-OS-Environment-Config-Deployment-v0.1 |
-| R31 | Build Sequencing | 08_Build-Guides | BOTH | living | Edu-OS-Build-Sequencing-v0.1 |
+| R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | locked | Edu-OS-Refactor-Plan-v0.1 |
+| R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | locked | Edu-OS-Fresh-Build-Guide-v0.1 |
+| R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | locked | Edu-OS-Environment-Config-Deployment-v0.1 |
+| R31 | Build Sequencing | 08_Build-Guides | BOTH | locked | Edu-OS-Build-Sequencing-v0.1 |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.40 | 2026-06-21 | LOCK PASS — 27 design documents (R02–R24, R28–R31) living→locked, freeze-in-place (status flip only; no version bump, no rename). R01 (PMO, living master index), R26 (Consent) and R27 (Audit/Observability) deliberately held living — R26/R27 await compliance-counsel sign-off on their BUILD-HOLD sections. Vault now 29 locked / 3 living / 0 draft / 0 planned. | Founder (AG) — with Chief Product Architect |
 | v0.39 | 2026-06-21 | R23 M8 clarified pre-lock — government-aggregate lane (core infra, Phase-2/needs M2) separated from surfacing views (post-persona, Phase-5), aligning R23 with R31's two-phase realisation. Closes the queued M8-wording item; no R23 version bump (freeze-in-place). | Founder (AG) — with Chief Product Architect |
 | v0.38 | 2026-06-21 | Pre-lock staleness sweep — stale forward-ref status labels corrected (R20/R26/R27 planned→living; R32/ADR-P003 planned→locked) across R05, R16–R19, R26 to match current production statuses. Errata only; no design change; document versions unchanged (filename-encoded, no rename). | Founder (AG) — with Chief Product Architect |
 | v0.37 | 2026-06-21 | Promote pass — R02 (Vision), R04 (Glossary), R30 (Env/Config/Deploy), R31 (Build Sequencing) draft→living, validated against the complete authoring set (R31 walk re-checked, unchanged by R02/R04). All non-locked documents now living. | Founder (AG) — with Chief Product Architect |
