@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.42
+version: v0.43
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -96,7 +96,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | BOTH | locked | Edu-OS-Glossary-and-Canonical-Terminology-v0.1 |
 | R05 | System Architecture | 04_Architecture | BOTH | locked | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | locked | Edu-OS-8-Layer-Mapping-v0.1 |
-| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1 |
+| R07 | Tenancy, Role & Authorization Model | 03_ADR | BOTH | locked | Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | locked | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
 | R09 | Data Architecture | 04_Architecture | BOTH | locked | Edu-OS-Data-Architecture-v0.1 |
 | R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | locked | Edu-OS-Governance-Architecture-v0.1 |
@@ -114,14 +114,14 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R22 | RLS Policy Design | 05_Data-Model | BOTH | locked | Edu-OS-RLS-Policy-Design-v0.1 |
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | locked | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | locked | Edu-OS-Contract-Registry-v0.1 |
-| R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0 |
+| R25 | Data Governance & Fiduciary | 03_ADR | BOTH | locked | Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | living | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | locked | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | locked | Edu-OS-Fresh-Build-Guide-v0.1 |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | locked | Edu-OS-Environment-Config-Deployment-v0.1 |
 | R31 | Build Sequencing | 08_Build-Guides | BOTH | locked | Edu-OS-Build-Sequencing-v0.1 |
-| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
+| R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 03_ADR | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -167,7 +167,7 @@ spec needs the BUILT inventory to tag accurately.
 | D1 | Intelligence brief's predictive student-modelling vs A1 no-behavioural-inference-on-minors | R03 confirms no-behavioural-inference design; drift resolved by architecture, reconciliation with R02 deferred as non-blocking | resolved |
 | D2 | Built code vs specs (cross-repo audit findings) | Feeds R28 Refactor Plan | open |
 | D3 | Academy specs vs Edu OS consolidation (absorb-not-link) | Resolved per-doc as Edu OS docs absorb design | open |
-| D4 | Frontmatter `type` enum lacks `pmo`/`spec`/`architecture` tokens | Settle in Authoring-Protocol v0.2 hygiene bundle | open |
+| D4 | Edu OS docs use type tokens `vertical-kb` (×29) + `vertical-adr` (×3) absent from the canonical VMA §6.2 enum; 2 legacy one-offs (`vertical-intelligence-brief`, `website-content-spec`) also unsanctioned | Tokens intentional and consistent, not erroneous. Fix = VMA §6.2 amendment (add `vertical-kb` + `vertical-adr`; grandfather the one-offs) — deferred to a vault-governance pass (canonical/cross-vault scope, outside this project) | open (deferred) |
 | D5 | PMO track names collided on number with existing folders (`02_Specs`, `03_ADR`) | Resolved 2026-06-20: adopted non-colliding physical scheme (Option D) — new folders 04–08 added; `02_Specs`/`03_ADR` retained; no migration; §3 + register aligned | resolved |
 | D6 | Register Status column used planned/drafting, outside the closed frontmatter status enum {draft, living, locked, superseded, archived}| Resolved 2026-06-20 (PMO v0.3): renamed columnStatus → Stage, defined as the pipeline axis distinct from frontmatter status; §4 + §6 aligned | resolved |
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.43 | 2026-06-21 | VMA hygiene — (1) folder-column drift fixed: R07/R25/R32 (all 3 ADRs) folder cells → 03_ADR (physical semantics; column now uniformly true). (2) Drift D4 characterized precisely (vertical-kb ×29, vertical-adr ×3 absent from canonical VMA §6.2) and deferred to a vault-governance pass; 2 legacy one-offs grandfathered. | Founder (AG) — with Chief Product Architect |
 | v0.42 | 2026-06-21 | VMA hygiene (1/2) — PMO Ref-column normalization: R07/R11/R25 abbreviated Refs expanded to full filename stems (Ref == filename == wikilink). Register metadata only; no doc content touched (locked docs unaffected). | Founder (AG) — with Chief Product Architect |
 | v0.41 | 2026-06-21 | Vertical Intelligence Brief v1.0 retired — status locked→superseded (R02 having locked; R02 §8 clause fired). Non-register (§4.1), retained reference-only; behavioural language already superseded by R03 §2, GTM out of scope. §4.1 disposition updated to completion. | Founder (AG) — with Chief Product Architect |
 | v0.40 | 2026-06-21 | LOCK PASS — 27 design documents (R02–R24, R28–R31) living→locked, freeze-in-place (status flip only; no version bump, no rename). R01 (PMO, living master index), R26 (Consent) and R27 (Audit/Observability) deliberately held living — R26/R27 await compliance-counsel sign-off on their BUILD-HOLD sections. Vault now 29 locked / 3 living / 0 draft / 0 planned. | Founder (AG) — with Chief Product Architect |
