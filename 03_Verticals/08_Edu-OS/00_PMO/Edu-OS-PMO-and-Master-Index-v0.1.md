@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.40
+version: v0.41
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -131,7 +131,7 @@ disposition. No relocation (additive-only); the brief is archived once R02 absor
 
 | File | Nature | Disposition | Register deliverable? |
 |---|---|---|---|
-| edu-os-vertical-intelligence-brief-v1.0.md | Vision/market source brief (non-canonical type) | Absorb-source for **R02** (Product Definition & Vision); reference-only; archive after R02 absorbs | No |
+| edu-os-vertical-intelligence-brief-v1.0.md | Vision/market source brief (non-canonical type) | **Superseded by R02** (locked 2026-06-21, R02 §8); status: superseded; retained reference-only — behavioural language superseded by R03 §2, GTM out of vault scope | No |
 | edu-os-website-content-spec-v1.0.md | Marketing page content spec | **Out of scope** — website/commercial project; not absorbed into the technical vault | No |
 | edu-os-developer-integration-spec.md | Frontend wiring for the /mindfleet/edu-os marketing page (no frontmatter, pre-schema) | **Out of scope** — pairs with the website content spec; not absorbed | No |
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.41 | 2026-06-21 | Vertical Intelligence Brief v1.0 retired — status locked→superseded (R02 having locked; R02 §8 clause fired). Non-register (§4.1), retained reference-only; behavioural language already superseded by R03 §2, GTM out of scope. §4.1 disposition updated to completion. | Founder (AG) — with Chief Product Architect |
 | v0.40 | 2026-06-21 | LOCK PASS — 27 design documents (R02–R24, R28–R31) living→locked, freeze-in-place (status flip only; no version bump, no rename). R01 (PMO, living master index), R26 (Consent) and R27 (Audit/Observability) deliberately held living — R26/R27 await compliance-counsel sign-off on their BUILD-HOLD sections. Vault now 29 locked / 3 living / 0 draft / 0 planned. | Founder (AG) — with Chief Product Architect |
 | v0.39 | 2026-06-21 | R23 M8 clarified pre-lock — government-aggregate lane (core infra, Phase-2/needs M2) separated from surfacing views (post-persona, Phase-5), aligning R23 with R31's two-phase realisation. Closes the queued M8-wording item; no R23 version bump (freeze-in-place). | Founder (AG) — with Chief Product Architect |
 | v0.38 | 2026-06-21 | Pre-lock staleness sweep — stale forward-ref status labels corrected (R20/R26/R27 planned→living; R32/ADR-P003 planned→locked) across R05, R16–R19, R26 to match current production statuses. Errata only; no design change; document versions unchanged (filename-encoded, no rename). | Founder (AG) — with Chief Product Architect |

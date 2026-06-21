@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Vertical Intelligence Brief v1.0"
 type: vertical-intelligence-brief
-status: locked
+status: superseded
 canon_version: v1.0
 date: 2026-05-30
 owner: Anand Ganesan (Founder & MD)
