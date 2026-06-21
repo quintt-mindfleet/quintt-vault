@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: draft
-version: v0.2
+version: v0.3
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -78,8 +78,18 @@ Drift→zero delta (R23); dev+staging parity; LiteLLM→Bedrock seam live; contr
 | T-0.6 | 0 | — | infra | KEEP+FRESH | per-repo pipeline build → test-gate → deploy → health-check → rollback-on-failure; mandatory test-gate blocks any deploy without the repo suite plus compliance-invariant assertions (tenant-isolation, aggregate-only, no-behavioural-inference, consent-gates); RAGAS faithfulness gate ≥0.90 FRESH in the tutor repo | T-0.0, T-0.2, T-0.5 | green per-repo gate run (all five stages exercised); four compliance-invariant assertions passing; RAGAS gate present in tutor | planned |
 
 *Phase-0 Gate:* drift baseline = zero · environments parity-verified · contract-tests green (R31 §3 / R23 §7).
-- **Phase 1 — Security & Data Spine.** M1 helpers (REBUILD) → M2 authz + cutover
-  (REBUILD) → M3 tenant hardening (EXTEND). [tasks to populate]
+### Phase 1 — Security & Data Spine
+M1 helpers → M2 authz tables + cutover → M3 tenant-isolation hardening (the security-critical close); API auth/tenant middleware WIRE follows M2/M3. Single-instance dev sufficient; Redis deferrable (R31 §5). Contracts in play: C9, G1, C16.
+
+| Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| T-1.1 | 1 | M1 | platform | REBUILD | helper functions has_role/in_scope/is_guardian_of/teaches/has_skill regenerated (additive) to the R22 authz model; they back the four-layer authz and the RLS shapes M9 later applies | T-0.1 | per-predicate unit tests across role/scope/guardian/teaching/skill fixtures; additive-only migration (no drops) | planned |
+| T-1.2 | 1 | M2 | platform | REBUILD | authz tables created (memberships, skill_grants, org_units, scope_bindings, guardianships, teaching_assignments, reachable_scope_mv); memberships backfilled from users.role; backfill parity verified before any drop | T-1.1 | backfill-parity report (R23 §7 gate 4); additive migration applied | planned |
+| T-1.3 | 1 | M2 | platform | REBUILD | all readers cut over to memberships; users.role dropped only after parity confirmed; destructive-change discipline followed (backfill → parity → cutover → drop) | T-1.2 | no-users.role-references proof (CI grep); destructive migration applied post-parity; no-regression smoke (R23 §7 gate 5) | planned |
+| T-1.4 | 1 | M3 | platform | EXTEND | current_tenant_id() resolves tenant_id from memberships + app_metadata claim only; user_metadata fallback removed (destructive-security); the T-0.4 config constraint now enforced in code | T-1.3 | security test — a user_metadata-only JWT yields no tenant access (proves fallback gone); current_tenant_id() unit test resolves from app_metadata + memberships only; no-regression smoke | planned |
+| T-1.5 | 1 | — | api | WIRE | API auth/tenant middleware wired to the new authz spine — C9 tenant propagation (Supabase Auth → tenant_id bound → RLS before any read/write) and G1 per-turn scoped-JWT (retrieval-read-only, minutes TTL, tenant+uid claims); BUILT RS256 auth retained and extended to propagate memberships-based tenant context | T-1.4, T-0.5 | middleware integration test (request without valid tenant context denied); G1 scoped-JWT verified (TTL + read-only scope + cross-repo public-key verification); cross-tenant request blocked at the DB | planned |
+
+*Phase-1 Gate:* G5 command-isolation verified · destructive-change discipline on the users.role drop (backfill → parity → cutover → drop) (R31 §3 / R23 §7).
 - **Phase 2 — Core Domain.** M4 consent ledger (REBUILD) → M7 child-data (EXTEND)
   → M5 progress regrain (REBUILD) → M6 audit hash-chain (EXTEND) → M8-lane. [tasks]
 - **Phase 3 — Persona Builds.** P2–P5 + Orchestrator FRESH (R16–R20, R32); Redis
@@ -143,3 +153,4 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 |---|---|---|---|
 | v0.1 | 2026-06-22 | Scaffold authored. Stage-2 execution register opened (R33): purpose/placement; R28 disposition method spine; migration-aware definition-of-green + CI compliance-invariant gates; register schema; Phase 0–6 lane skeleton instantiating R31; deferred-seam items S1–S4; architecture-gap closures registered as design prerequisites (Gap-A→R34, Gap-B→R35); deferred synthetic demo-data seed with aggregate-only minister constraint. Per-task population deferred to per-phase passes. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-22 | Phase 0 (Baseline & Freeze) populated: 7 task rows T-0.0–T-0.6 (repo genesis, drift→zero, dev+staging parity, LiteLLM→Bedrock seam, config/secrets model, contract freeze, CI test-gate) with disposition, definition-of-done, dependency edges, named test/evidence, and the Phase-0 gate. Resolved fallback-removal sequencing: config-constraint Phase-0 vs code-removal M3 (R30 §3 / R23 M3). §4 Lane enum extended with 'all' for cross-cutting tasks. | Founder (AG) — with Chief Product Architect |
+| v0.3 | 2026-06-22 | Phase 1 (Security & Data Spine) populated: 5 task rows T-1.1–T-1.5 — M1 helpers (REBUILD); M2 split into additive backfill (T-1.2) and gated destructive users.role drop (T-1.3) (REBUILD); M3 tenant-isolation hardening with user_metadata fallback removal (EXTEND); post-M2/M3 API auth/tenant middleware WIRE (C9 + G1). Phase-1 gate recorded (G5 command-isolation + destructive-change discipline). | Founder (AG) — with Chief Product Architect |
