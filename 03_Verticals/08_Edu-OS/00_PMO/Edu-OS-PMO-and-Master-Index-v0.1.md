@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.41
+version: v0.42
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -96,11 +96,11 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | BOTH | locked | Edu-OS-Glossary-and-Canonical-Terminology-v0.1 |
 | R05 | System Architecture | 04_Architecture | BOTH | locked | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | locked | Edu-OS-8-Layer-Mapping-v0.1 |
-| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P002 |
+| R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1 |
 | R08 | AI / RAG / Tutor Architecture | 04_Architecture | BOTH | locked | Edu-OS-AI-RAG-Tutor-Architecture-v0.1 |
 | R09 | Data Architecture | 04_Architecture | BOTH | locked | Edu-OS-Data-Architecture-v0.1 |
 | R10 | Governance Architecture (5-stage cycle) | 04_Architecture | BOTH | locked | Edu-OS-Governance-Architecture-v0.1 |
-| R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | locked | Edu-OS-SPEC-P001 |
+| R11 | P1 — Assessment & Remediation | 02_Specs | BOTH | locked | Edu-OS-SPEC-P001-Assessment-and-Remediation-v0.1 |
 | R12 | P1 — Tutor / Retrieval / Corpus | 02_Specs | BOTH | locked | Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1 |
 | R13 | P1 — Learning Experience / Progression | 02_Specs | BOTH | locked | Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1 |
 | R14 | P1 — Gamification / Viva / Capstone / Anti-piracy | 02_Specs | BOTH | locked | Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1 |
@@ -114,7 +114,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R22 | RLS Policy Design | 05_Data-Model | BOTH | locked | Edu-OS-RLS-Policy-Design-v0.1 |
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | locked | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | locked | Edu-OS-Contract-Registry-v0.1 |
-| R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
+| R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0 |
 | R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | living | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | locked | Edu-OS-Refactor-Plan-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.42 | 2026-06-21 | VMA hygiene (1/2) — PMO Ref-column normalization: R07/R11/R25 abbreviated Refs expanded to full filename stems (Ref == filename == wikilink). Register metadata only; no doc content touched (locked docs unaffected). | Founder (AG) — with Chief Product Architect |
 | v0.41 | 2026-06-21 | Vertical Intelligence Brief v1.0 retired — status locked→superseded (R02 having locked; R02 §8 clause fired). Non-register (§4.1), retained reference-only; behavioural language already superseded by R03 §2, GTM out of scope. §4.1 disposition updated to completion. | Founder (AG) — with Chief Product Architect |
 | v0.40 | 2026-06-21 | LOCK PASS — 27 design documents (R02–R24, R28–R31) living→locked, freeze-in-place (status flip only; no version bump, no rename). R01 (PMO, living master index), R26 (Consent) and R27 (Audit/Observability) deliberately held living — R26/R27 await compliance-counsel sign-off on their BUILD-HOLD sections. Vault now 29 locked / 3 living / 0 draft / 0 planned. | Founder (AG) — with Chief Product Architect |
 | v0.39 | 2026-06-21 | R23 M8 clarified pre-lock — government-aggregate lane (core infra, Phase-2/needs M2) separated from surfacing views (post-persona, Phase-5), aligning R23 with R31's two-phase realisation. Closes the queued M8-wording item; no R23 version bump (freeze-in-place). | Founder (AG) — with Chief Product Architect |
