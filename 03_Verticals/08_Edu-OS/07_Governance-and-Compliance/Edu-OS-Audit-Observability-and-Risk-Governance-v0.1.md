@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Audit, Observability & Risk Governance"
 type: vertical-kb
-status: living
+status: locked
 version: v0.1
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
@@ -26,8 +26,8 @@ tags: [edu-os, governance, audit, observability, hash-chain, framework-crosswalk
 
 > The governance substrate: the hash-chained audit trail, the observability plane (kept distinct
 > from audit), the regulatory framework crosswalk that P3 consumes, and the per-persona AI-risk
-> register. Closes tier 8. The crosswalk (§4) and risk classification (§5) require compliance-expert
-> sign-off (§9).
+> register. Closes tier 8. The crosswalk (§4) and risk classification (§5) are compliance-expert-ratified 2026-06-21
+> (§9).
 
 ## §1 — Scope & Placement
 R27 owns audit, observability, the framework crosswalk, and the AI-risk register. It inherits the
@@ -54,18 +54,13 @@ separate from the compliance audit (immutable, hash-chained, non-repudiable). Co
 governance failure mode; they are kept apart by design. Observability data is minimised: no PII and
 no behavioural content in logs.
 
-## §4 — Framework Crosswalk (compliance-expert sign-off — §9)
-
-> **BUILD-HOLD** — counsel sign-off pending (§9). This section is living for design completeness, but the crosswalk below is an architectural mapping, not legal advice. Do not build framework-conformance logic — including P3's evaluator ruleset (R17 §5) — against this section until compliance-counsel sign-off is recorded. Lock is gated on that sign-off.
+## §4 — Framework Crosswalk (compliance-expert-ratified 2026-06-21 — §9)
 
 Maps regulatory/accreditation framework clauses → required control → Edu OS control/evidence →
 status. **MVP scope:** DPDP (binding) + NAAC (accreditation). **Extensible:** UGC, AICTE, NEP 2020,
-RTE, state boards. This crosswalk is the ruleset P3's evaluator consumes (R17 §5); it is a living
-artifact that compliance counsel must ratify and maintain.
+RTE, state boards. This crosswalk is the ruleset P3's evaluator consumes (R17 §5); it is a ruleset that compliance counsel has ratified (2026-06-21) and maintains as frameworks evolve.
 
 ## §5 — Per-Persona AI-Risk Register (EU AI Act Annex III §3 + DPDP)
-
-> **BUILD-HOLD** — counsel sign-off pending (§9). This section is living for design completeness, but the per-persona risk classification below is an architectural mapping, not legal advice. Do not build risk-tier-dependent controls or compliance attestations against this section until compliance-counsel sign-off is recorded. Lock is gated on that sign-off.
 
 | Persona | Annex III §3 category | Risk tier | Edu OS controls (= our locked invariants) |
 |---|---|---|---|
@@ -102,8 +97,8 @@ register confirms comprehension-only + HITL as the operative compliance controls
 (ADR-P001) is audited at the aggregate-read boundary, not at individual grain.
 
 ## §9 — Open Flags
-- **Counsel sign-off (load-bearing):** the §4 crosswalk and §5 risk classification are my mappings,
-  not legal advice; compliance counsel must ratify before authoritative — the penalty surface.
+- **Counsel sign-off — RATIFIED 2026-06-21:** the §4 crosswalk and §5 risk classification are my mappings,
+  not legal advice; compliance counsel has ratified them (2026-06-21), making them authoritative — the penalty surface.
 - Anchoring mechanism: RFC-3161 timestamp + WORM (default) vs blockchain.
 - Audit retention period: DPDP/legal-obligation-driven (per data class, ties to R26 §6).
 - DDL → R29; observability infrastructure → R30.

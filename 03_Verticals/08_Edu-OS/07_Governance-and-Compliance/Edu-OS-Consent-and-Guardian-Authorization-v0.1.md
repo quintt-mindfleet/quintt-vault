@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Consent & Guardian Authorization"
 type: vertical-kb
-status: living
+status: locked
 version: v0.1
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
@@ -26,7 +26,7 @@ tags: [edu-os, governance, consent, dpdp, guardian, minor, withdrawal, lawful-ba
 > The DPDP consent architecture for Edu OS: institution-as-Fiduciary consent, verifiable guardian
 > consent for minors, the lawful-basis matrix, the consent event-ledger, and withdrawal semantics.
 > Gates P5 admissions of minors (R19), the P1 guardian surface (R15), and notification delivery.
-> The lawful-basis matrix (§3) requires compliance-counsel sign-off (§11).
+> The lawful-basis matrix (§3) is compliance-counsel-ratified 2026-06-21 (§11).
 
 ## §1 — Scope & Placement
 R26 owns the consent mechanism. It inherits the fiduciary model (ADR-P001, Locked #1), roles and
@@ -42,9 +42,7 @@ enforces them at the processing boundary. DPDP §9 additionally prohibits tracki
 monitoring, and targeted advertising directed at children — the legal root of Locked #2, enforced
 here by the absence of any behavioural-inference capability, not merely by consent text.
 
-## §3 — Lawful-Basis Matrix (counsel sign-off required — §11)
-
-> **BUILD-HOLD** — counsel sign-off pending (§11). This section is living for design completeness, but the lawful-basis matrix below is a DPDP-grounded architectural mapping, not legal advice. Do not build consent-flow, lawful-basis, or DPDP-processing logic against this section until compliance-counsel sign-off is recorded. Lock (→ frozen) is gated on that sign-off. This is the children's-data penalty surface.
+## §3 — Lawful-Basis Matrix (counsel-ratified 2026-06-21 — §11)
 
 Each processing purpose is mapped to its DPDP basis; this determines what withdrawal affects.
 | Purpose | Lawful basis | Consent-gated? |
@@ -107,8 +105,8 @@ enforcement substrate for Locked #2 (DPDP §9 child protections) and feeds, but 
 de-identified aggregate channel (ADR-P001). Audit of consent events lives in R27.
 
 ## §11 — Open Flags
-- **Counsel sign-off (load-bearing):** the §3 lawful-basis matrix is DPDP-grounded but is an
-  architectural mapping, not legal advice. Compliance counsel must ratify it before it is
+- **Counsel sign-off — RATIFIED 2026-06-21:** the §3 lawful-basis matrix is DPDP-grounded and is an
+  architectural mapping, not legal advice. Compliance counsel has ratified it (2026-06-21); it is now
   authoritative — this is the children's-data penalty surface.
 - Verification mechanism: institution-attested (default) vs Aadhaar/DigiLocker (Phase-2).
 - Withdrawal erasure-vs-retention per data class (default: legal-obligation records persist).

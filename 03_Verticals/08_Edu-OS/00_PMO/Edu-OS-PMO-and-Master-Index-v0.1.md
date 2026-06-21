@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.44
+version: v0.45
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -115,8 +115,8 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | locked | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | locked | Edu-OS-Contract-Registry-v0.1 |
 | R25 | Data Governance & Fiduciary | 03_ADR | BOTH | locked | Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0 |
-| R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | living | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
-| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
+| R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | locked | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
+| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | locked | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | locked | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | locked | Edu-OS-Fresh-Build-Guide-v0.1 |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | locked | Edu-OS-Environment-Config-Deployment-v0.1 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.45 | 2026-06-21 | Counsel clock closed: compliance-counsel sign-off recorded (2026-06-21) for R26 §3 lawful-basis matrix and R27 §4 framework crosswalk + §5 per-persona AI-risk register. Three BUILD-HOLD build-fences lifted; §11/§9 counsel flags converted to dated ratification records; counsel-language de-staled across headers + description blockquotes. R26 (FRESH) + R27 (BOTH) living→locked (freeze-in-place: frontmatter-only, no version bump, no rename). Vault now 31 locked / 1 living (PMO). | Founder (AG) — with Chief Product Architect |
 | v0.44 | 2026-06-21 | Authoring-Protocol finalized — §5 folder-column=physical + §8 freeze-in-place codified; promoted draft→living. Closes the VMA hygiene bundle (Ref-norm, folder-drift, conventions all done; D4 deferred). **Edu OS vault authoring complete:** 29 locked / 3 living / 0 draft / 0 planned, governance protocol live. Remaining threads outside this stream: R26/R27 counsel-gated lock; D4 canonical VMA enum pass. | Founder (AG) — with Chief Product Architect |
 | v0.43 | 2026-06-21 | VMA hygiene — (1) folder-column drift fixed: R07/R25/R32 (all 3 ADRs) folder cells → 03_ADR (physical semantics; column now uniformly true). (2) Drift D4 characterized precisely (vertical-kb ×29, vertical-adr ×3 absent from canonical VMA §6.2) and deferred to a vault-governance pass; 2 legacy one-offs grandfathered. | Founder (AG) — with Chief Product Architect |
 | v0.42 | 2026-06-21 | VMA hygiene (1/2) — PMO Ref-column normalization: R07/R11/R25 abbreviated Refs expanded to full filename stems (Ref == filename == wikilink). Register metadata only; no doc content touched (locked docs unaffected). | Founder (AG) — with Chief Product Architect |
