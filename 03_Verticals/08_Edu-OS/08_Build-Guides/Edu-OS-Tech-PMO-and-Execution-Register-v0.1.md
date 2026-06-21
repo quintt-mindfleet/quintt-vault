@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: draft
-version: v0.1
+version: v0.2
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -59,13 +59,25 @@ empty per R30 §9) is itself a build lane.
 
 ## §4 — Execution Register Schema
 Task row: `Task-ID (T-<phase>.<n>) | Phase (0–6) | Milestone (M1–M10 or —) | Lane
-(platform/api/tutor/infra/frontend) | Disposition | Definition-of-done | Depends-on
+(platform/api/tutor/infra/frontend/all) | Disposition | Definition-of-done | Depends-on
 | Test/Evidence | Status (planned→in-progress→green)`. Rows populated per phase
 in subsequent passes (§5).
 
 ## §5 — Phase 0–6 Lane Skeleton (instantiates R31 §3)
-- **Phase 0 — Baseline & Freeze.** Drift→zero delta (R23); dev+staging parity;
-  LiteLLM seam live; contracts frozen (R24). [tasks to populate]
+### Phase 0 — Baseline & Freeze
+Drift→zero delta (R23); dev+staging parity; LiteLLM→Bedrock seam live; contracts frozen (R24). No build proceeds on an unverified baseline.
+
+| Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| T-0.0 | 0 | — | all | KEEP+FRESH | Edu-OS platform/api/tutor/frontend cloned from academy-* with full git history; Edu-OS-infra greenfield; academy-* untouched and serving the /proof deployment | — | repo manifest; git-log history-preservation proof; academy /proof smoke pass | planned |
+| T-0.1 | 0 | — | platform | KEEP | live schema snapshotted; committed migrations replayed to a clean DB; schema-diff resolved to zero unexplained delta (each delta adopted or reverted); orphan 20260616121438_add_onboarding_jsonb ALTER logged to M10; migrations 0001/0007/0010 confirmed | T-0.0 | schema-diff report (zero unexplained delta); drift-resolution log — satisfies R23 §7 gate 1 | planned |
+| T-0.2 | 0 | — | infra | FRESH | dev and staging stood up on one managed stack (same Postgres+pgvector, Redis, inference seam, RLS posture); environments differ only in scale tier, data, secrets; no environment-specific code paths | T-0.0, T-0.1, T-0.3, T-0.4 | parity-check report across all five stack components | planned |
+| T-0.3 | 0 | — | tutor | KEEP+FRESH | LiteLLM gateway deployed; BUILT LLMProvider interface retained as the swap seam; FRESH config-driven multi-provider factory makes provider/model swappable per environment; Bedrock reached via LiteLLM pinned ap-south-1; BUILT retry/backoff posture in place | T-0.0, T-0.4 | provider-swap test (config flip, no code change); ap-south-1 region assertion; healthCheck pass | planned |
+| T-0.4 | 0 | — | all | KEEP+FRESH | 12-factor config externalized; secrets sourced from secrets-manager (DB, JWT-signing, inference-provider, govt-release creds); tenant_id resolves from the app_metadata claim only and config never reintroduces the user_metadata fallback (the code removal itself is M3); MOCK_RETRIEVAL forced off outside unit tests | T-0.0 | config-surface inventory per environment; secrets-manager wiring proof; static assertion that no user_metadata fallback path exists in config resolution; MOCK_RETRIEVAL=off check | planned |
+| T-0.5 | 0 | — | all | KEEP+FRESH | openapi.yaml established as SSOT (types generated, not hand-kept); BUILT C1-C10 and G1-G3 absorbed with status; FRESH C11-C17 declared as shapes (bodies finalised later per §6 spec-map); contract-test discipline armed in CI so code-vs-contract drift fails the build | T-0.0 | frozen openapi.yaml; R24 registry statuses; green contract-test run; generated-types no-drift check | planned |
+| T-0.6 | 0 | — | infra | KEEP+FRESH | per-repo pipeline build → test-gate → deploy → health-check → rollback-on-failure; mandatory test-gate blocks any deploy without the repo suite plus compliance-invariant assertions (tenant-isolation, aggregate-only, no-behavioural-inference, consent-gates); RAGAS faithfulness gate ≥0.90 FRESH in the tutor repo | T-0.0, T-0.2, T-0.5 | green per-repo gate run (all five stages exercised); four compliance-invariant assertions passing; RAGAS gate present in tutor | planned |
+
+*Phase-0 Gate:* drift baseline = zero · environments parity-verified · contract-tests green (R31 §3 / R23 §7).
 - **Phase 1 — Security & Data Spine.** M1 helpers (REBUILD) → M2 authz + cutover
   (REBUILD) → M3 tenant hardening (EXTEND). [tasks to populate]
 - **Phase 2 — Core Domain.** M4 consent ledger (REBUILD) → M7 child-data (EXTEND)
@@ -130,3 +142,4 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-06-22 | Scaffold authored. Stage-2 execution register opened (R33): purpose/placement; R28 disposition method spine; migration-aware definition-of-green + CI compliance-invariant gates; register schema; Phase 0–6 lane skeleton instantiating R31; deferred-seam items S1–S4; architecture-gap closures registered as design prerequisites (Gap-A→R34, Gap-B→R35); deferred synthetic demo-data seed with aggregate-only minister constraint. Per-task population deferred to per-phase passes. | Founder (AG) — with Chief Product Architect |
+| v0.2 | 2026-06-22 | Phase 0 (Baseline & Freeze) populated: 7 task rows T-0.0–T-0.6 (repo genesis, drift→zero, dev+staging parity, LiteLLM→Bedrock seam, config/secrets model, contract freeze, CI test-gate) with disposition, definition-of-done, dependency edges, named test/evidence, and the Phase-0 gate. Resolved fallback-removal sequencing: config-constraint Phase-0 vs code-removal M3 (R30 §3 / R23 M3). §4 Lane enum extended with 'all' for cross-cutting tasks. | Founder (AG) — with Chief Product Architect |
