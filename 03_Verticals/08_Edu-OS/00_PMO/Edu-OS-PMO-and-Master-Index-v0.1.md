@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.46
+version: v0.47
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -122,7 +122,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | locked | Edu-OS-Environment-Config-Deployment-v0.1 |
 | R31 | Build Sequencing | 08_Build-Guides | BOTH | locked | Edu-OS-Build-Sequencing-v0.1 |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 03_ADR | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
-| R33 | Tech PMO & Execution Register | 08_Build-Guides | BOTH | draft | Edu-OS-Tech-PMO-and-Execution-Register-v0.1 |
+| R33 | Tech PMO & Execution Register | 08_Build-Guides | BOTH | active | Edu-OS-Tech-PMO-and-Execution-Register-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 

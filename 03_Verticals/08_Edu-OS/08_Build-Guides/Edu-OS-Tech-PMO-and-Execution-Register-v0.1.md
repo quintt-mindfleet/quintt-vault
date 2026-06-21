@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
-status: draft
-version: v0.9
+status: active
+version: v1.0
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -203,6 +203,26 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 - Frontend-scoping session (S2) — pending.
 - EPUB + one-chapter ingestion spike — validates Gap-A/Gap-B on real content.
 
+## §12 — Execution Risks & Checkpoints (Stage-2 close-out · reverse-brainstorm)
+
+Enumerated failure modes of this execution plan and the checkpoint that catches each. Scoped to implementation/execution.
+
+**Critical-path external dependencies** — longer lead time than the build that consumes them; must run in parallel from the Stage-2/3 boundary:
+- **Counsel sign-off (R26/R27 → T-2.9 content).** Tables are Phase-2; the lawful-basis matrix, framework crosswalk, and AI-risk-register content require external legal sign-off. Started late, P3-Compliance and the government lane are empty shells. → Open the counsel track now; track as critical-path.
+- **Frontend-scoping session.** Gates all of Phase 6 and the one-repo-vs-two decision. → Must conclude by the time Phase 5 lands, so Phase 6 starts without a stall.
+- **R34/R35 (lesson ingestion + multimodal gap designs).** Gate the tutor lesson lane and T-2.7's real-corpus validation. → R34 + a one-chapter real-corpus spike before T-2.7 is credited green.
+
+**High-blast-radius checkpoints:**
+- **M9 (T-4.1) — the largest gate.** 44 bespoke policies → ~4 shapes, full schema, runs last; a non-faithful shape is a silent cross-tenant leak or a persona-breaking over-restriction. → Differential policy-equivalence: snapshot the 44 originals' effective access matrix pre-M9, replay post-M9, assert equivalence-or-tightening per table, on production-shaped data — not deny-by-default on fixtures.
+- **Disposition-inventory staleness.** The KEEP/WIRE/EXTEND map rests on the 2026-06-19 snapshot; one KEEP (retrieval) was already found mocked. → Phase-0 disposition-reconciliation gate: validate each KEEP/WIRE against the actual cloned code before Phases 1+ commit.
+- **Infra/CI is a prerequisite, not a parallel nicety (T-0.6).** Every gate's evidence assumes a test/CI apparatus that is greenfield. → Infra-green is a hard Phase-0 exit; no downstream green is creditable until it exists.
+
+**Silent-failure watches:**
+- Managed-parity drift (T-0.2/T-5.1): no-env-specific-code-paths can break via managed-service version skew → recurring CI parity-check, not one-time.
+- Orchestrator-in-tutor coupling (T-3.10): the D-7 scope-isolation gate must cover that shared-process boundary explicitly.
+
+**Deferred-seam landing map (reconciles §6 at Stage-2 close):** the §6 seams are now instantiated into the phase plan — S1 tech-stack/cloud/CI → T-0.2/T-0.6/T-5.1; Redis → Phase 3 (R31 §5); MV-refresh → T-5.1; frontend-scoping → remains open (Phase-6 gate). §6 retains the seam definitions; this is their landing map.
+
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
@@ -216,3 +236,4 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 | v0.7 | 2026-06-22 | Phase 4 (Holistic RLS Regeneration, M9) populated: T-4.1 (drop 44 bespoke policies → apply ~4 R22 shapes via regenerated helpers across the full schema, REBUILD) + T-4.2 (FORCE RLS + predicate/FK indexing). Gate = RLS parity. Anchor method corrected to exact-string replace after the Phase-2 forward-span regex incident (non-uniform §5 placeholder tokens). | Founder (AG) — with Chief Product Architect |
 | v0.8 | 2026-06-22 | Phase 5 (Government Channel Surfacing & Cleanup) populated: T-5.1 (production standup + ap-south-1 residency pin + MV-refresh worker live — 'production+residency first', FRESH), T-5.2 (M8 above-RLS aggregate surfacing views over persona MVs — k-floored, de-identified, DP-budget, govt_release_log; C13; de-identification-gated not consent-gated per ADR-P001), T-5.3 (M10 orphan cleanup). Gate = k-floor + de-identification + G5 command-isolation re-check. Heading-anchored, next-heading-bounded replace (span-safe). | Founder (AG) — with Chief Product Architect |
 | v0.9 | 2026-06-22 | Phase 6 (Frontend) populated as a FLAGGED phase: 5 rows T-6.1–T-6.5 (reconcile → re-contract → wire → extend → harden) — migrate/wire/extend of the BUILT shell, not greenfield. Per-task disposition DEFERRED to §7 / frontend-scoping session; every row status blocked-scoping. Open repo-topology question (one frontend repo vs two) surfaced; lesson/multimodal surfaces gated on R34/R35. §5 phase population now COMPLETE (Phases 0–6, 42 task rows). | Founder (AG) — with Chief Product Architect |
+| v1.0 | 2026-06-22 | §5 phase population complete (Phases 0–6, 42 task rows T-0.0–T-6.5). Added §12 Execution Risks & Checkpoints (Stage-2 reverse-brainstorm): critical-path external deps (R26/R27 counsel, frontend-scoping, R34/R35); M9 differential-equivalence, disposition-reconciliation, and infra-prerequisite checkpoints; deferred-seam landing map reconciling §6. Register finalized; status draft→active. | Founder (AG) — with Chief Product Architect |
