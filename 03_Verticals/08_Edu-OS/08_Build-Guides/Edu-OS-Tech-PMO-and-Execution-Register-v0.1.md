@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: draft
-version: v0.8
+version: v0.9
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -144,9 +144,18 @@ Production stood up first (parity, ap-south-1 residency across data/cache/infere
 | T-5.3 | 5 | M10 | platform | REBUILD | resolve the student_profile/profiles inconsistency; drop the orphan 20260616121438_add_onboarding_jsonb ALTER (logged in T-0.1, deferred to M10 per R23); schema reconciled to target with no orphan artifacts | T-2.1, T-2.3 | orphan ALTER confirmed dropped; student_profile/profiles consolidated; final schema-diff clean | planned |
 
 *Phase-5 Gate:* k-floor + de-identification verified · G5 command-isolation re-checked on the govt lane (the highest-precision leak surface) (R31 §3).
-- **Phase 6 — Frontend.** Against frozen R24; reconcile→re-contract→wire→extend→
-  harden; P2–P5 + role + lesson/multimodal surfaces (gated on §7). [tasks]
+### Phase 6 — Frontend (FLAGGED — gated on the frontend-scoping session)
+Built against the now-frozen R24 contracts: reconcile (deployed↔local → one source) → re-contract (typed client off frozen OpenAPI) → wire (real data) → extend (P2–P5 + role surfaces + government channel + corrected remediation + minor/guardian + lesson/multimodal) → harden (DS realignment, 37 TS errors, zero→tests). Not greenfield — migrate/wire/extend of the BUILT shell. Per-task disposition is DEFERRED to §7 / the frontend-scoping session, which also resolves the open repo-topology question (one frontend repo vs two) and the emergent design. Lesson/multimodal surfaces additionally gated on R34/R35 (Gap-A/Gap-B). Every row is status blocked — frontend-scoping session.
 
+| Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| T-6.1 | 6 | — | frontend | deferred (§7) | reconcile the deployed↔local divergence into a single source of truth (deployed lags local per the 2026-06-19 audit); resolve the open repo-topology question — one frontend repo or two | frontend-scoping session | single reconciled source; repo-topology decision recorded | blocked — scoping |
+| T-6.2 | 6 | — | frontend | deferred (§7) | regenerate the typed client off the frozen R24 OpenAPI, replacing the BUILT hand-written 4-endpoint untyped contract; frontend consumes the frozen contract surface | T-0.5, T-6.1 | generated typed client against R24 OpenAPI; no hand-kept contract drift | blocked — scoping |
+| T-6.3 | 6 | — | frontend | deferred (§7) | bind real data — replace the ~2–3 real bindings and remaining stubs with real API calls against C1 and the backend contracts | T-6.2, backend green (Phases 1–5) | real-data integration (stubs eliminated; live API calls verified) | blocked — scoping |
+| T-6.4 | 6 | — | frontend | deferred (§7) | FRESH role/persona UIs (P2–P5 faculty/compliance/management/admissions + government/management/parent/teacher) + government channel surface + corrected concept-level remediation flow (Locked #6) + minor/guardian flows; lesson/multimodal surfaces gated on R34/R35 | T-6.3, C11/C15/C16 frozen, R34/R35 | per-persona + role surfaces; remediation + minor/guardian flows; lesson/multimodal surfaces deferred to R34/R35 | blocked — scoping |
+| T-6.5 | 6 | — | frontend | deferred (§7) | design-system realignment (resolve the DS-001 drift teal→gold+purple+green); fix the 37 TS errors; establish frontend test coverage (BUILT zero → suite) | T-6.4 | DS-aligned components; zero TS errors; frontend test suite green | blocked — scoping |
+
+*Phase-6 Gate:* built against frozen R24 contracts; per the frontend-scoping-session output (resolves repo-topology, per-task disposition, emergent design) — Phase 6 cannot start until that session lands (R31 §3 / §7).
 ## §6 — Deferred-Seam Instantiation (R30/R31 flags → tasks)
 - **S1 — Tech-stack.** Cloud accounts/services, hosting (lean: Supabase Pro /
   Bedrock / Render / Vercel), CI, observability (R30 §11.1); scale/prod inference
@@ -206,3 +215,4 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 
 | v0.7 | 2026-06-22 | Phase 4 (Holistic RLS Regeneration, M9) populated: T-4.1 (drop 44 bespoke policies → apply ~4 R22 shapes via regenerated helpers across the full schema, REBUILD) + T-4.2 (FORCE RLS + predicate/FK indexing). Gate = RLS parity. Anchor method corrected to exact-string replace after the Phase-2 forward-span regex incident (non-uniform §5 placeholder tokens). | Founder (AG) — with Chief Product Architect |
 | v0.8 | 2026-06-22 | Phase 5 (Government Channel Surfacing & Cleanup) populated: T-5.1 (production standup + ap-south-1 residency pin + MV-refresh worker live — 'production+residency first', FRESH), T-5.2 (M8 above-RLS aggregate surfacing views over persona MVs — k-floored, de-identified, DP-budget, govt_release_log; C13; de-identification-gated not consent-gated per ADR-P001), T-5.3 (M10 orphan cleanup). Gate = k-floor + de-identification + G5 command-isolation re-check. Heading-anchored, next-heading-bounded replace (span-safe). | Founder (AG) — with Chief Product Architect |
+| v0.9 | 2026-06-22 | Phase 6 (Frontend) populated as a FLAGGED phase: 5 rows T-6.1–T-6.5 (reconcile → re-contract → wire → extend → harden) — migrate/wire/extend of the BUILT shell, not greenfield. Per-task disposition DEFERRED to §7 / frontend-scoping session; every row status blocked-scoping. Open repo-topology question (one frontend repo vs two) surfaced; lesson/multimodal surfaces gated on R34/R35. §5 phase population now COMPLETE (Phases 0–6, 42 task rows). | Founder (AG) — with Chief Product Architect |
