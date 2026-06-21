@@ -1,9 +1,9 @@
 ---
 title: "Edu OS — Consent & Guardian Authorization"
 type: vertical-kb
-status: draft
+status: living
 version: v0.1
-last_updated: 2026-06-20
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -43,6 +43,9 @@ monitoring, and targeted advertising directed at children — the legal root of 
 here by the absence of any behavioural-inference capability, not merely by consent text.
 
 ## §3 — Lawful-Basis Matrix (counsel sign-off required — §11)
+
+> **BUILD-HOLD** — counsel sign-off pending (§11). This section is living for design completeness, but the lawful-basis matrix below is a DPDP-grounded architectural mapping, not legal advice. Do not build consent-flow, lawful-basis, or DPDP-processing logic against this section until compliance-counsel sign-off is recorded. Lock (→ frozen) is gated on that sign-off. This is the children's-data penalty surface.
+
 Each processing purpose is mapped to its DPDP basis; this determines what withdrawal affects.
 | Purpose | Lawful basis | Consent-gated? |
 |---|---|---|

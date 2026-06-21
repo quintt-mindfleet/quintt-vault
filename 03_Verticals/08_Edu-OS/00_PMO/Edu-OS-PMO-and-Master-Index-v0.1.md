@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.31
+version: v0.32
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -115,8 +115,8 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R23 | Migration & Live-DB Drift-Reconciliation Plan | 05_Data-Model | BUILT | living | Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1 |
 | R24 | Contract Registry (Edu OS) | 06_Contracts | BOTH | living | Edu-OS-Contract-Registry-v0.1 |
 | R25 | Data Governance & Fiduciary | 07_Governance-and-Compliance (ADR in 03_ADR) | BOTH | locked | Edu-OS-ADR-P001 |
-| R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | draft | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
-| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | draft | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
+| R26 | DPDP / Consent / Minor-Guardian Design | 07_Governance-and-Compliance | FRESH | living | Edu-OS-Consent-and-Guardian-Authorization-v0.1 |
+| R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | living | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | living | Edu-OS-Fresh-Build-Guide-v0.1 |
 | R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | planned | absorb Academy infra |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.32 | 2026-06-21 | R26 + R27 promoted draft→living with BUILD-HOLD annotations on the counsel-gated sections (R26 §3 lawful-basis matrix; R27 §4 crosswalk + §5 AI-risk register) — dev-ready-but-build-fenced, lock-gated on compliance-counsel sign-off. Review pass complete: 23/23 drafts now living. Remaining for dev-ready: author synthesis docs R30→R31→R02→R04. | Founder (AG) — with Chief Product Architect |
 | v0.31 | 2026-06-21 | R05 + R03 stale-ref sweep (resolved-but-stale forward-refs corrected: R05 R32-status + scope-isolation; R03 Drift-D5) and promoted draft→living. 21/23 drafts now living; R26/R27 (counsel BUILD-HOLD) remain. | Founder (AG) — with Chief Product Architect |
 | v0.30 | 2026-06-21 | Bulk promotion: 19 documents draft→living (R06, R08–R10, R12–R24, R28, R29). D1 drift reconciled. Tier-7 persona specs + architecture + data-model + contracts + build-guides all at living. 22/31 items now living. | Founder (AG) — with Hands |
 | v0.29 | 2026-06-20 | Design tier complete (27/31 drafted). R30 coverage BUILT→BOTH. Session wrapped; design-complete recap authored. Next session: draft→lock review + synthesis docs R30→R31/R02/R04 (gated on counsel sign-off for R26/R27). | Founder (AG) — with Chief Product Architect |
