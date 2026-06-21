@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: draft
-version: v0.7
+version: v0.8
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -134,8 +134,16 @@ Drop the 44 bespoke policies; apply the ~4 R22 shape templates via the regenerat
 | T-4.2 | 4 | M9 | platform | REBUILD | FORCE RLS on every table; index every RLS-predicate column and FK column; deny-by-default holds globally | T-4.1 | FORCE-RLS verification across all tables (no unforced or bypass leakage); predicate-column + FK index-coverage check | planned |
 
 *Phase-4 Gate:* RLS parity — every table denies cross-tenant access · deny-by-default holds · the ~4 shapes reproduce and tighten prior intent (the largest gate; deliberately late) (R31 §3 / R23 §7 gate 3).
-- **Phase 5 — Govt Channel Surfacing.** Above-RLS aggregate views over persona
-  MVs; k-floored + de-identified; DP-budget; M10. Production+residency first. [tasks]
+### Phase 5 — Government Channel Surfacing & Cleanup
+Production stood up first (parity, ap-south-1 residency across data/cache/inference, MV-refresh worker live); then the M8 aggregate surfacing views (above-RLS over persona MVs, k-floored, de-identified, DP-budget, every read logged) completing the channel begun in Phase 2; then M10 cleanup. C13. De-identification-gated, not consent-gated (ADR-P001 — moat independent of consent rates).
+
+| Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| T-5.1 | 5 | — | infra | FRESH | production environment stood up (R30 §2 parity) before the government lane; ap-south-1 residency pin enforced across data + cache + inference; MV-refresh worker live (reachable_scope_mv, faculty_ops_analytics_mv, kpi_aggregates on configured cadence) | T-0.2, T-4.2 | production parity-check; residency assertion (ap-south-1 across data/cache/inference, no cross-region egress); MV-refresh worker run (staleness bounded to cadence) | planned |
+| T-5.2 | 5 | M8 | platform | FRESH | above-RLS aggregate surfacing views over the persona MVs (P4 kpi_aggregates, P2 faculty_ops_analytics_mv); k-anonymity floor enforced; de-identified; DP release-budget (ε/min-cell) enforced; every read logged to govt_release_log; C13; completes the M8 channel; de-identification-gated, not consent-gated (ADR-P001) | T-2.8, T-3.2, T-3.4, T-4.2, T-5.1 | k-floor test (sub-threshold cells suppressed); de-identification test (no PII, no individual resolution); DP-budget test (ε/min-cell enforced + tracked); govt_release_log write-on-every-read test; G5 command-isolation re-check (views only, never base tables) | planned |
+| T-5.3 | 5 | M10 | platform | REBUILD | resolve the student_profile/profiles inconsistency; drop the orphan 20260616121438_add_onboarding_jsonb ALTER (logged in T-0.1, deferred to M10 per R23); schema reconciled to target with no orphan artifacts | T-2.1, T-2.3 | orphan ALTER confirmed dropped; student_profile/profiles consolidated; final schema-diff clean | planned |
+
+*Phase-5 Gate:* k-floor + de-identification verified · G5 command-isolation re-checked on the govt lane (the highest-precision leak surface) (R31 §3).
 - **Phase 6 — Frontend.** Against frozen R24; reconcile→re-contract→wire→extend→
   harden; P2–P5 + role + lesson/multimodal surfaces (gated on §7). [tasks]
 
@@ -197,3 +205,4 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 | v0.6 | 2026-06-22 | Phase 3 (Persona Builds) populated: 11 task rows T-3.1–T-3.11 (all FRESH) — CapBAC mint/verify seam C14 placed at first-consumption as the Phase-3 foundational row (AG ruling); P2–P5 data layers with structural invariant controls as schema-level assertions (no faculty perf-score, append-only ledgers, no-individual-lane, HITL admission decisions, boolean-only eligibility, no predictive columns); P2–P5 reasoners instantiating the ADR-P003 C11 contract; Master Orchestrator (C12, CapBAC, tutor-co-located); D-5 evaluator seam P3/P4 MVP-stub. Reasoner/Orchestrator bodies referenced to R16–R20/ADR-P003 (not restated). Phase-3 gate recorded. | Founder (AG) — with Chief Product Architect |
 
 | v0.7 | 2026-06-22 | Phase 4 (Holistic RLS Regeneration, M9) populated: T-4.1 (drop 44 bespoke policies → apply ~4 R22 shapes via regenerated helpers across the full schema, REBUILD) + T-4.2 (FORCE RLS + predicate/FK indexing). Gate = RLS parity. Anchor method corrected to exact-string replace after the Phase-2 forward-span regex incident (non-uniform §5 placeholder tokens). | Founder (AG) — with Chief Product Architect |
+| v0.8 | 2026-06-22 | Phase 5 (Government Channel Surfacing & Cleanup) populated: T-5.1 (production standup + ap-south-1 residency pin + MV-refresh worker live — 'production+residency first', FRESH), T-5.2 (M8 above-RLS aggregate surfacing views over persona MVs — k-floored, de-identified, DP-budget, govt_release_log; C13; de-identification-gated not consent-gated per ADR-P001), T-5.3 (M10 orphan cleanup). Gate = k-floor + de-identification + G5 command-isolation re-check. Heading-anchored, next-heading-bounded replace (span-safe). | Founder (AG) — with Chief Product Architect |
