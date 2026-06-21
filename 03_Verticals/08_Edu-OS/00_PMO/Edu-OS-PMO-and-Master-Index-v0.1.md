@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.32
+version: v0.33
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -119,7 +119,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R27 | Audit & Observability Design | 07_Governance-and-Compliance | BOTH | living | Edu-OS-Audit-Observability-and-Risk-Governance-v0.1 |
 | R28 | Refactor Plan (BUILT inventory → scope) | 08_Build-Guides | BUILT | living | Edu-OS-Refactor-Plan-v0.1 |
 | R29 | Fresh-Build Guides | 08_Build-Guides | FRESH | living | Edu-OS-Fresh-Build-Guide-v0.1 |
-| R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | planned | absorb Academy infra |
+| R30 | Environment / Config / Deployment | 08_Build-Guides | BOTH | draft | Edu-OS-Environment-Config-Deployment-v0.1 |
 | R31 | Build Sequencing | 08_Build-Guides | — | planned | — |
 | R32 | Coordination & Master Orchestrator Architecture (Layer 7) | 04_Architecture (ADR in 03_ADR) | FRESH | locked | Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1 |
 
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.33 | 2026-06-21 | R30 Environment, Config & Deployment authored (draft, design grain). Three parity environments; Postgres-of-record + Redis-ephemeral with boundary rules (Mongo excluded); LiteLLM→Bedrock config-driven swap seam; per-repo deploy + mandatory test-gates; observability minimised + audit-distinct (R27 §3); scale-by-infra-upgrade invariant; India-region residency; instantiation deferred to Stage-2 technical PMO. Opens env/deploy lane. Atomic register transition R30 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.32 | 2026-06-21 | R26 + R27 promoted draft→living with BUILD-HOLD annotations on the counsel-gated sections (R26 §3 lawful-basis matrix; R27 §4 crosswalk + §5 AI-risk register) — dev-ready-but-build-fenced, lock-gated on compliance-counsel sign-off. Review pass complete: 23/23 drafts now living. Remaining for dev-ready: author synthesis docs R30→R31→R02→R04. | Founder (AG) — with Chief Product Architect |
 | v0.31 | 2026-06-21 | R05 + R03 stale-ref sweep (resolved-but-stale forward-refs corrected: R05 R32-status + scope-isolation; R03 Drift-D5) and promoted draft→living. 21/23 drafts now living; R26/R27 (counsel BUILD-HOLD) remain. | Founder (AG) — with Chief Product Architect |
 | v0.30 | 2026-06-21 | Bulk promotion: 19 documents draft→living (R06, R08–R10, R12–R24, R28, R29). D1 drift reconciled. Tier-7 persona specs + architecture + data-model + contracts + build-guides all at living. 22/31 items now living. | Founder (AG) — with Hands |
