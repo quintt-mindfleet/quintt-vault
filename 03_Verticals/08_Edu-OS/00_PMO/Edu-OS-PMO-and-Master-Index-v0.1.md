@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.35
+version: v0.36
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -93,7 +93,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R01 | PMO & Master Index | 00_PMO | — | living | this doc |
 | R02 | Product Definition & Vision | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Product-Definition-and-Vision-v0.1 |
 | R03 | MVP Scope & Build-Status Map (5+1) | 01_Vision-and-Scope | BOTH | living | Edu-OS-Scope-and-Build-Status-Map-v0.1 |
-| R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | — | planned | — |
+| R04 | Glossary / Canonical Terminology | 01_Vision-and-Scope | BOTH | draft | Edu-OS-Glossary-and-Canonical-Terminology-v0.1 |
 | R05 | System Architecture | 04_Architecture | BOTH | living | Edu-OS-System-Architecture-v0.1 |
 | R06 | 8-Layer Architecture Mapping | 04_Architecture | — | living | Edu-OS-8-Layer-Mapping-v0.1 |
 | R07 | Tenancy, Role & Authorization Model | 04_Architecture (ADR in 03_ADR) | BOTH | living | Edu-OS-ADR-P002 |
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.36 | 2026-06-21 | R04 Glossary & Canonical Terminology authored (draft). Seven-group domain vocabulary index — each term a one-line canonical definition + owning doc; scope = domain + domain-facing classification tags, authoring-mechanics vocab (status/type/Stage) deferred to the Authoring-Protocol; reference-down with supremacy clause; 8-layer entry uses canonical neutral roles. Closes the authoring set — zero planned items remain. Atomic register transition R04 planned→draft (Coverage BOTH, Ref set). | Founder (AG) — with Chief Product Architect |
 | v0.35 | 2026-06-21 | R02 Product Definition & Vision authored (draft, apex vision-tier doc). Absorbs the product-vision half of the Vertical Intelligence Brief v1.0; applies three locked fixes (govt aggregate-only, concept-grain remediation, comprehension-only line); brief's behavioural-language reconciliation made explicit, deferring enumerated exclusions to R03 §2; GTM excluded; reference-down discipline (no scope/architecture/mechanics re-authored); records brief supersession (archives at R02 lock) + closure of Drift D1's R02 leg on lock. Register: R02 planned→draft (Coverage BOTH, Ref set); R30 Ref backfilled (Packet 5 omission corrected). | Founder (AG) — with Chief Product Architect |
 | v0.34 | 2026-06-21 | R31 Build Sequencing authored (draft, design grain). End-to-end dependency walk → Phase 0–6 roadmap (baseline/freeze → security spine M1–M3 → core domain M4–M8-lane → personas → RLS regen M9-last → govt surfacing → frontend-flagged); per-phase contract-freeze + QA gates (compliance-invariant + RAGAS + contract-tests); Redis at Phase 3. Walk findings surfaced: M9 after personas; govt channel in two phases (R23 M8 wording fix → VMA pass). Atomic register transition R31 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.33 | 2026-06-21 | R30 Environment, Config & Deployment authored (draft, design grain). Three parity environments; Postgres-of-record + Redis-ephemeral with boundary rules (Mongo excluded); LiteLLM→Bedrock config-driven swap seam; per-repo deploy + mandatory test-gates; observability minimised + audit-distinct (R27 §3); scale-by-infra-upgrade invariant; India-region residency; instantiation deferred to Stage-2 technical PMO. Opens env/deploy lane. Atomic register transition R30 planned→draft. | Founder (AG) — with Chief Product Architect |
