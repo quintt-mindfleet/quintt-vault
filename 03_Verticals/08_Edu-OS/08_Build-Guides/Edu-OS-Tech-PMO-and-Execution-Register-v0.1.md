@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: draft
-version: v0.6
+version: v0.7
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -125,8 +125,15 @@ CapBAC mint/verify seam (C14) → P2–P5 FRESH domain tables (RLS-at-creation +
 
 *Phase-3 Gate:* per-persona invariant tests — comprehension-only · aggregate-only where applicable · HITL on outputs · scope-isolation D-7 CI-gate (R31 §3).
 
-- **Phase 4 — Holistic RLS Regen.** M9: drop 44 bespoke → ~4 shapes (R22); FORCE
-  RLS; index predicates. After all persona tables exist. [tasks to populate]
+### Phase 4 — Holistic RLS Regeneration (M9, runs last)
+Drop the 44 bespoke policies; apply the ~4 R22 shape templates via the regenerated M1 helpers; FORCE RLS; index every predicate column — across the full schema (BUILT-reconciled + all FRESH persona tables now present). FRESH tables carry RLS-at-creation; M9 is the final consolidation + global FORCE/index pass. Runs last by construction (R23: depends on M1, M2, and every table existing).
+
+| Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
+|---|---|---|---|---|---|---|---|---|
+| T-4.1 | 4 | M9 | platform | REBUILD | drop the 44 bespoke RLS policies across the 23 BUILT tables; apply the ~4 R22 shape templates (S1–S4) via the regenerated M1 helpers across the full schema (BUILT-reconciled + all FRESH persona/core tables); every table receives exactly one shape; the shapes reproduce and tighten prior policy intent | T-1.1, T-1.3, all Phase-2/3 table tasks (every table must exist) | policy-equivalence test — the ~4 shapes reproduce and tighten the intent of the 44 originals; 44 bespoke policies confirmed dropped; no table left without a shape | planned |
+| T-4.2 | 4 | M9 | platform | REBUILD | FORCE RLS on every table; index every RLS-predicate column and FK column; deny-by-default holds globally | T-4.1 | FORCE-RLS verification across all tables (no unforced or bypass leakage); predicate-column + FK index-coverage check | planned |
+
+*Phase-4 Gate:* RLS parity — every table denies cross-tenant access · deny-by-default holds · the ~4 shapes reproduce and tighten prior intent (the largest gate; deliberately late) (R31 §3 / R23 §7 gate 3).
 - **Phase 5 — Govt Channel Surfacing.** Above-RLS aggregate views over persona
   MVs; k-floored + de-identified; DP-budget; M10. Production+residency first. [tasks]
 - **Phase 6 — Frontend.** Against frozen R24; reconcile→re-contract→wire→extend→
@@ -188,3 +195,5 @@ Consumes: R01 · R23 · R28 · R29 · R30 · R31 · R24 · R02–R22/R25–R32. 
 | v0.4 | 2026-06-22 | Phase 2 (Core Domain) populated: 8 task rows T-2.1–T-2.8 across platform + tutor — M4 consent ledger (REBUILD) + signals write-time behavioural-exclusion gate as a dedicated row (WIRE, Locked #2); M7 child-data plane (EXTEND); M5 progress regrain (REBUILD, unlocks concept-level remediation); M6 audit hash-chain (EXTEND) → tutor audit-write WIRE + real-retrieval WIRE (KEEP+WIRE, seeded-corpus scoped, production ingestion flagged depends-R34); M8 govt-aggregator lane core (WIRE+FRESH). Reconciled R28 retrieval-KEEP vs as-built-mocked vs R31 real-retrieval-wired. Phase-2 gate recorded. | Founder (AG) — with Chief Product Architect |
 | v0.5 | 2026-06-22 | Phase-2 correction (caught via R29 §2/§4.3): added T-2.9 — the M6 FRESH compliance tables framework_crosswalk and ai_risk_register (R27) were absent from the original Phase-2 M6 population, which covered only the audit_log hash-chain extension (T-2.5). Table DDL is Phase-2; content population flagged COUNSEL-GATED on R26/R27 sign-off. | Founder (AG) — with Chief Product Architect |
 | v0.6 | 2026-06-22 | Phase 3 (Persona Builds) populated: 11 task rows T-3.1–T-3.11 (all FRESH) — CapBAC mint/verify seam C14 placed at first-consumption as the Phase-3 foundational row (AG ruling); P2–P5 data layers with structural invariant controls as schema-level assertions (no faculty perf-score, append-only ledgers, no-individual-lane, HITL admission decisions, boolean-only eligibility, no predictive columns); P2–P5 reasoners instantiating the ADR-P003 C11 contract; Master Orchestrator (C12, CapBAC, tutor-co-located); D-5 evaluator seam P3/P4 MVP-stub. Reasoner/Orchestrator bodies referenced to R16–R20/ADR-P003 (not restated). Phase-3 gate recorded. | Founder (AG) — with Chief Product Architect |
+
+| v0.7 | 2026-06-22 | Phase 4 (Holistic RLS Regeneration, M9) populated: T-4.1 (drop 44 bespoke policies → apply ~4 R22 shapes via regenerated helpers across the full schema, REBUILD) + T-4.2 (FORCE RLS + predicate/FK indexing). Gate = RLS parity. Anchor method corrected to exact-string replace after the Phase-2 forward-span regex incident (non-uniform §5 placeholder tokens). | Founder (AG) — with Chief Product Architect |
