@@ -33,7 +33,7 @@ tags: [edu-os, spec, p5, admissions, lifecycle, consent, hitl, high-risk-ai]
 P5 owns institutional admissions and the student lifecycle state machine (prospect → applicant →
 admitted → enrolled → active → completed / withdrawn / alumni). Domain module across the five
 layer-repos (R05 D1), MVP-co-located in `tutor` (D-6). Inherits comprehension-only (ADR-P001),
-role/scope (ADR-P002), the C11 envelope, the guardian-consent pipeline (R26, planned), and the
+role/scope (ADR-P002), the C11 envelope, the guardian-consent pipeline (R26, living), and the
 eight-field template (ADR-P003 D-4). It does **not** own learning experience (P1; P5 connects to but
 does not own the learning-enrollment phase), management decisioning (P4), or compliance (P3).
 
@@ -113,10 +113,10 @@ column indexed.
 ## §7 — Comprehension-Only & Governance Alignment
 HITL hard invariant (no autonomous admit/reject); no predictive applicant profiling; consent-gated
 minor data; EU-AI-Act-high-risk automated decisioning avoided **by design** (no scoring seam); scope-
-isolation (D-7) via RLS + token + consent. Per-persona risk classification recorded in R27 (planned).
+isolation (D-7) via RLS + token + consent. Per-persona risk classification recorded in R27 (living).
 
 ## §8 — Routing & Orchestration
-The Master Orchestrator (R20, planned) routes `lifecycle-intel` invocations deterministically and
+The Master Orchestrator (R20, living) routes `lifecycle-intel` invocations deterministically and
 carries its own token (D-3); coordination contract C12 authored in R20. MVP co-located in `tutor`
 (D-6).
 
@@ -126,9 +126,9 @@ R13 (P1) is one *phase* of P5's broader institutional lifecycle; P5 connects to 
 No Academy `BUILT` (B2C Academy had no institutional admissions persona).
 
 ## §10 — Open Flags / Template Note
-- Guardian-consent pipeline for minor applicants is MVP-required → R26 (planned).
+- Guardian-consent pipeline for minor applicants is MVP-required → R26 (living).
 - Admissions stated-criteria configuration (per-program eligibility rules) → R26/R29.
-- EU-AI-Act-high-risk classification + per-persona risk register → R27 (planned); DDL → R29.
+- EU-AI-Act-high-risk classification + per-persona risk register → R27 (living); DDL → R29.
 - **Template note:** P5 fills the eight-field template and **omits** the evaluator seam (§5),
   confirming the seam is P3/P4-class. P5 also completes the grain spectrum (individual-grain
   counterpart to P4's aggregate-only). Tier 7 personas (P2–P5) complete; only the Orchestrator (R20)

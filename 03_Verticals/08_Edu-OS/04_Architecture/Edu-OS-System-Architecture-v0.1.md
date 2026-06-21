@@ -42,7 +42,7 @@ R05 fixes structure, not internals. It **defers**:
 - Governance-cycle mechanics → **R10**.
 - Authorization decision record → **ADR-P002** (R07, living).
 - Data-governance / fiduciary decision record → **ADR-P001** (R25, locked).
-- Coordination / Master-Orchestrator decision record → **Edu-OS-ADR-P003** (R32, planned).
+- Coordination / Master-Orchestrator decision record → **Edu-OS-ADR-P003** (R32, locked).
   R05 records that decision at architecture level and forward-refs ADR-P003.
 - Master-Orchestrator behavioural spec → **R20**.
 - Inter-repo contracts → **R24**.
@@ -137,7 +137,7 @@ coordination; Edu OS activates L7 because P1–P5 operate simultaneously and may
 competing views (e.g. Compliance vs Management on the same decision) that must resolve to
 one coherent institutional output.
 
-**Architecture-level decision (record → Edu-OS-ADR-P003, R32, planned):**
+**Architecture-level decision (record → Edu-OS-ADR-P003, R32, locked):**
 
 - The **Master Orchestrator is the Edu OS Layer-7 instantiation** — persona registry,
   inter-persona protocol, conflict resolution, and cross-domain reasoning over the unified

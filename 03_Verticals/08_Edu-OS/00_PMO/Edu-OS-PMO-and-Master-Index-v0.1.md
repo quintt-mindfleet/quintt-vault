@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.37
+version: v0.38
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.38 | 2026-06-21 | Pre-lock staleness sweep — stale forward-ref status labels corrected (R20/R26/R27 planned→living; R32/ADR-P003 planned→locked) across R05, R16–R19, R26 to match current production statuses. Errata only; no design change; document versions unchanged (filename-encoded, no rename). | Founder (AG) — with Chief Product Architect |
 | v0.37 | 2026-06-21 | Promote pass — R02 (Vision), R04 (Glossary), R30 (Env/Config/Deploy), R31 (Build Sequencing) draft→living, validated against the complete authoring set (R31 walk re-checked, unchanged by R02/R04). All non-locked documents now living. | Founder (AG) — with Chief Product Architect |
 | v0.36 | 2026-06-21 | R04 Glossary & Canonical Terminology authored (draft). Seven-group domain vocabulary index — each term a one-line canonical definition + owning doc; scope = domain + domain-facing classification tags, authoring-mechanics vocab (status/type/Stage) deferred to the Authoring-Protocol; reference-down with supremacy clause; 8-layer entry uses canonical neutral roles. Closes the authoring set — zero planned items remain. Atomic register transition R04 planned→draft (Coverage BOTH, Ref set). | Founder (AG) — with Chief Product Architect |
 | v0.35 | 2026-06-21 | R02 Product Definition & Vision authored (draft, apex vision-tier doc). Absorbs the product-vision half of the Vertical Intelligence Brief v1.0; applies three locked fixes (govt aggregate-only, concept-grain remediation, comprehension-only line); brief's behavioural-language reconciliation made explicit, deferring enumerated exclusions to R03 §2; GTM excluded; reference-down discipline (no scope/architecture/mechanics re-authored); records brief supersession (archives at R02 lock) + closure of Drift D1's R02 leg on lock. Register: R02 planned→draft (Coverage BOTH, Ref set); R30 Ref backfilled (Packet 5 omission corrected). | Founder (AG) — with Chief Product Architect |

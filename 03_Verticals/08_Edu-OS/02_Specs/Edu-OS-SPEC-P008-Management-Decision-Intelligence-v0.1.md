@@ -113,7 +113,7 @@ Aggregate comprehension/operational only; k-floored; HITL on all outputs (D-9); 
 inference; ruling A (no individual faculty scoring) enforced structurally here.
 
 ## §8 — Routing & Orchestration
-The Master Orchestrator (R20, planned) routes `management-intel` invocations deterministically and
+The Master Orchestrator (R20, living) routes `management-intel` invocations deterministically and
 carries its own token (D-3); coordination contract C12 authored in R20. MVP co-located in `tutor`
 (D-6).
 

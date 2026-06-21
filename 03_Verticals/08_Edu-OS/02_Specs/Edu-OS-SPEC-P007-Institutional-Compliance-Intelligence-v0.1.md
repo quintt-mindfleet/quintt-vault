@@ -26,7 +26,7 @@ tags: [edu-os, spec, p3, compliance, governance, evaluator-seam, dpdp]
 > The institution's compliance-intelligence persona. Instantiates the locked ADR-P003 eight-field
 > D-4 template (R16 §10) and is the first persona to exercise the D-5 evaluator seam (MVP-stub).
 > FRESH (B2C Academy had no institutional compliance persona). Operates on the **compliance axis**
-> of the locked intelligence line; the regulatory framework crosswalk is owned by R27 (planned),
+> of the locked intelligence line; the regulatory framework crosswalk is owned by R27 (living),
 > consumed here, not defined.
 
 ## §1 — Scope & Placement
@@ -36,7 +36,7 @@ readiness, and policy-governance status. Domain module across the five layer-rep
 MVP-co-located in `tutor` (ADR-P003 D-6). Inherits comprehension/compliance-only (ADR-P001), the
 role/scope model (ADR-P002), the C11 envelope and the hash-chained audit substrate (R10/R21 §7),
 and the eight-field template (ADR-P003 D-4). It does **not** own the audit/observability machinery
-or the framework crosswalk (R27, planned), management decisioning (P4), or the cross-institutional
+or the framework crosswalk (R27, living), management decisioning (P4), or the cross-institutional
 aggregate channel (ADR-P001 Layer 1).
 
 ## §2 — Persona Definition & Boundary
@@ -98,7 +98,7 @@ auditable, advisory only. **MVP-stub implementation:** rule-based presence/compl
 consent-on-file for every minor, audit chain intact, required policies published, minor-data
 protections present. **Phase-2 (behind the same seam):** fuller framework-conformance scoring
 against NAAC/DPDP/UGC rubrics. The ruleset and its mapping to regulatory clauses (the crosswalk) are
-owned by R27 (planned); P3 consumes them. HITL on every verdict (D-9).
+owned by R27 (living); P3 consumes them. HITL on every verdict (D-9).
 
 ## §6 — Domain Data Model (FRESH; R21 §8 extension pattern)
 Spec-grain entities (DDL deferred to R29):
@@ -115,7 +115,7 @@ Compliance axis of the locked line; HITL on all verdicts and filings (D-9); eval
 advisory (humans act); scope-isolation (D-7) via RLS + capability token; no behavioural inference.
 
 ## §8 — Routing & Orchestration
-The Master Orchestrator (R20, planned) routes `compliance-intel` invocations deterministically and
+The Master Orchestrator (R20, living) routes `compliance-intel` invocations deterministically and
 carries its own token (D-3) distinct from P3's; coordination contract C12 authored in R20.
 MVP co-located in `tutor` (D-6).
 
@@ -127,7 +127,7 @@ FRESH persona end-to-end. Substrate touchpoints (consume, not own): the hash-cha
 - Governed-data instantiation (§3.7/§3.8): individual-grain compliance-metadata read on the
   legal-compliance basis — **adopted default; vetoable.**
 - Evaluator full-conformance scoring is Phase-2; framework crosswalk + per-persona risk
-  classification owned by R27 (planned); DDL → R29.
+  classification owned by R27 (living); DDL → R29.
 - **Template note:** P3 fills the locked eight-field template with no ninth field required —
   confirming the post-R16 lock granularity. The evaluator seam (§5) is P3/P4-class content (D-5),
   reused by P4 (R18), not a template extension.
@@ -135,4 +135,4 @@ FRESH persona end-to-end. Substrate touchpoints (consume, not own): the hash-cha
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v0.1 | 2026-06-20 | Initial P3 Institutional Compliance Intelligence spec. Instantiates locked ADR-P003 eight-field template; first instantiation of the D-5 evaluator seam (MVP-stub: rule-based presence/completeness; Phase-2 conformance scoring behind the same seam). Compliance axis of the locked intelligence line; individual-grain compliance-metadata read on DPDP legal-compliance basis (metadata only, never substantive content). Framework crosswalk consumed from R27 (planned), not defined here. FRESH domain model via R21 §8 pattern. | Founder (AG) — drafted with Chief Product Architect |
+| v0.1 | 2026-06-20 | Initial P3 Institutional Compliance Intelligence spec. Instantiates locked ADR-P003 eight-field template; first instantiation of the D-5 evaluator seam (MVP-stub: rule-based presence/completeness; Phase-2 conformance scoring behind the same seam). Compliance axis of the locked intelligence line; individual-grain compliance-metadata read on DPDP legal-compliance basis (metadata only, never substantive content). Framework crosswalk consumed from R27 (living), not defined here. FRESH domain model via R21 §8 pattern. | Founder (AG) — drafted with Chief Product Architect |

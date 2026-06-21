@@ -32,7 +32,7 @@ tags: [edu-os, governance, consent, dpdp, guardian, minor, withdrawal, lawful-ba
 R26 owns the consent mechanism. It inherits the fiduciary model (ADR-P001, Locked #1), roles and
 guardianships (ADR-P002), the `consents` substrate (R21) and its event-ledger migration (R23 M4),
 and is consumed by R15 (guardian surface), R19 (minor admissions), and any consent-based processing.
-It does **not** own the audit hash-chain (R27, planned) or the persona surfaces themselves.
+It does **not** own the audit hash-chain (R27, living) or the persona surfaces themselves.
 
 ## §2 — The DPDP Consent Architecture
 The **institution is the Data Fiduciary**; **Quintuple is the Data Processor**; consent flows
