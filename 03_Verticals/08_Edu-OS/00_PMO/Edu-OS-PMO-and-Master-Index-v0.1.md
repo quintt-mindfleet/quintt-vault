@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.43
+version: v0.44
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.44 | 2026-06-21 | Authoring-Protocol finalized — §5 folder-column=physical + §8 freeze-in-place codified; promoted draft→living. Closes the VMA hygiene bundle (Ref-norm, folder-drift, conventions all done; D4 deferred). **Edu OS vault authoring complete:** 29 locked / 3 living / 0 draft / 0 planned, governance protocol live. Remaining threads outside this stream: R26/R27 counsel-gated lock; D4 canonical VMA enum pass. | Founder (AG) — with Chief Product Architect |
 | v0.43 | 2026-06-21 | VMA hygiene — (1) folder-column drift fixed: R07/R25/R32 (all 3 ADRs) folder cells → 03_ADR (physical semantics; column now uniformly true). (2) Drift D4 characterized precisely (vertical-kb ×29, vertical-adr ×3 absent from canonical VMA §6.2) and deferred to a vault-governance pass; 2 legacy one-offs grandfathered. | Founder (AG) — with Chief Product Architect |
 | v0.42 | 2026-06-21 | VMA hygiene (1/2) — PMO Ref-column normalization: R07/R11/R25 abbreviated Refs expanded to full filename stems (Ref == filename == wikilink). Register metadata only; no doc content touched (locked docs unaffected). | Founder (AG) — with Chief Product Architect |
 | v0.41 | 2026-06-21 | Vertical Intelligence Brief v1.0 retired — status locked→superseded (R02 having locked; R02 §8 clause fired). Non-register (§4.1), retained reference-only; behavioural language already superseded by R03 §2, GTM out of scope. §4.1 disposition updated to completion. | Founder (AG) — with Chief Product Architect |

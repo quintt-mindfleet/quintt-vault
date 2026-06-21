@@ -1,9 +1,9 @@
 ---
 title: Edu OS Vault Authoring Protocol
 type: protocol
-status: draft
+status: living
 version: v0.1
-last_updated: 2026-06-19
+last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 access: full-read-all-team
@@ -71,6 +71,8 @@ Per the Vertical × Function → Persona model:
 
 The top-level 11-folder hierarchy is invariant. New substructure exists only *within* a vertical.
 
+The PMO register's **folder column records physical placement** — the folder the file actually lives in — not a topical grouping. A cross-cutting ADR therefore shows its physical `03_ADR/` location even when it concerns another domain; the topical relationship lives in the document's own content and `related:` links.
+
 ## §6 — Naming
 
 Per VMA §7: kebab-case, versioned (`-v1.0`), no spaces, no em-dashes or special characters,
@@ -90,6 +92,8 @@ only the curated working set; the Hands see the whole disk.
 move to `09_Archive/Superseded-Versions/{year}/` per VMA §15 — never deleted. ADRs follow the
 canonical ADR structure (Status, Context, Decision, Rationale, Alternatives, Consequences,
 Amendment Protocol, Changelog).
+
+**Freeze-in-place — status transitions never rename.** A status transition (`draft → living`, `living → locked`) is a frontmatter-only change: it does not bump the version or rename the file, and so triggers no §7 link sweep. A version (hence filename) change occurs only on a *substantive content amendment* — a living document incrementing in place, or a locked document's patch-bump/supersession above — which then does trigger the §7 inbound-link sweep. This keeps batch promote/lock passes atomic and link-stable across the vault.
 
 ## §9 — Commit Discipline
 
@@ -129,4 +133,5 @@ missing-version | no-frontmatter | dangling-link | bad-placement`.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1 | 2026-06-21 | Finalized pre-promotion: §5 folder-column = physical-placement semantics; §8 freeze-in-place convention (status transitions frontmatter-only — no version bump/rename; renames only on substantive amendment → §7 sweep). Promoted draft→living. Type-sanction (protocol) tracked under the deferred VMA §6.2 pass (Edu OS PMO Drift D4). | Founder (Anand Ganesan) |
 | v0.1 | 2026-06-19 | Initial draft. Establishes the Brain/Hands division, the gated loop, the frontmatter contract (canonical status + §6.2 type enum), placement, naming, referential integrity, versioning/supersession, commit discipline, git hygiene, the zero-new-drift prime directive, and the pre-commit self-check. Extends VMA v1.2 and Vault-Architecture-ADR v1.0. | Founder (Anand Ganesan) |
