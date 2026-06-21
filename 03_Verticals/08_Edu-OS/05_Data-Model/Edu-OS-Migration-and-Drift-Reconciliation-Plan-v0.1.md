@@ -63,7 +63,7 @@ proceeds on an unverified baseline.**
 | M5 | Regrain `progress` to concept/section + `state`; migrate lesson-grain rows; add `assessment_attempts`, `completions` | additive → destructive | — |
 | M6 | Extend `audit_log` (actor, `hash_prev`, `hash_self`, `anchor_ref`, turn fields); preserve immutability; backfill hash-chain from genesis | additive | — |
 | M7 | Child-data plane: `profiles.dob`, child separation/flag, guardian comprehension-only grants, verifiable-consent fields | additive | M4 |
-| M8 | Government aggregate: views + `govt_release_log` + DP-budget cols; `govt-aggregator` role; above-RLS grants | additive | M2 |
+| M8 | Government aggregate **lane** (core): `govt-aggregator` role + `govt_release_log` + DP-budget cols + above-RLS grant scaffolding. Aggregate **surfacing views** read persona MVs and are built post-persona (R31: lane Phase-2 / needs M2; surfacing Phase-5). | additive | M2 |
 | M9 | **RLS regeneration**: drop the 44 bespoke policies; apply the ~4 R22 shape templates via new helpers; `FORCE RLS`; index all predicate columns | destructive → additive | M1, M2, all tables |
 | M10 | Cleanup: resolve `student_profile`/`profiles`; drop orphan ALTER | corrective | M4–M7 |
 

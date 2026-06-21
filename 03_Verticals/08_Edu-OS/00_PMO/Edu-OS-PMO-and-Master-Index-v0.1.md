@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.38
+version: v0.39
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -175,6 +175,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.39 | 2026-06-21 | R23 M8 clarified pre-lock — government-aggregate lane (core infra, Phase-2/needs M2) separated from surfacing views (post-persona, Phase-5), aligning R23 with R31's two-phase realisation. Closes the queued M8-wording item; no R23 version bump (freeze-in-place). | Founder (AG) — with Chief Product Architect |
 | v0.38 | 2026-06-21 | Pre-lock staleness sweep — stale forward-ref status labels corrected (R20/R26/R27 planned→living; R32/ADR-P003 planned→locked) across R05, R16–R19, R26 to match current production statuses. Errata only; no design change; document versions unchanged (filename-encoded, no rename). | Founder (AG) — with Chief Product Architect |
 | v0.37 | 2026-06-21 | Promote pass — R02 (Vision), R04 (Glossary), R30 (Env/Config/Deploy), R31 (Build Sequencing) draft→living, validated against the complete authoring set (R31 walk re-checked, unchanged by R02/R04). All non-locked documents now living. | Founder (AG) — with Chief Product Architect |
 | v0.36 | 2026-06-21 | R04 Glossary & Canonical Terminology authored (draft). Seven-group domain vocabulary index — each term a one-line canonical definition + owning doc; scope = domain + domain-facing classification tags, authoring-mechanics vocab (status/type/Stage) deferred to the Authoring-Protocol; reference-down with supremacy clause; 8-layer entry uses canonical neutral roles. Closes the authoring set — zero planned items remain. Atomic register transition R04 planned→draft (Coverage BOTH, Ref set). | Founder (AG) — with Chief Product Architect |
