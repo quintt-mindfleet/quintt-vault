@@ -3,7 +3,7 @@ title: "Session Recap — S-02 — Phase-0: Bedrock LLM-seam (T-0.3 de-leak + T-
 type: session-recap
 session_id: S-02
 status: locked
-version: v1.0
+version: v1.1
 last_updated: 2026-06-23
 owner: Anand Ganesan (Founder & MD)
 classification: Internal
@@ -119,3 +119,31 @@ tags: [session-recap, edu-os, stage-3, phase-0, bedrock, llm-seam, residency, t-
 - Speech lane (Transcribe/Polly or Voxtral) — unscoped; Voxtral present in ap-south-1 classic.
 - CloudTrail inferenceRegion confirmatory check on the Mistral invoke — not yet pulled (bare-ID
   ON_DEMAND is in-region by construction, so confirmatory not blocking).
+
+## 7. Addendum (v1.1 — same-session, post-recap completion)
+
+Recap body above was written mid-session (earlier "proceed"). These items occurred after.
+
+**Item 1 — sovereignty breach CLOSED (S-01 item 1 / S-02 §1 queue item 1).**
+`@academy/contracts` dead git-dep removed; academy-origin remotes cut on all 3 repos;
+packages renamed to edu-os-*. Commits: api `a4e68f2` (7 files), tutor `352c79e` (4 files),
+platform `0527f55` (4 files). Root AGENTS.md provenance line → self-sovereign.
+Residuals intentionally left: CSS class names (frontend design system), Postman collections
+(hygiene) — neither a sovereignty concern.
+
+**NEW register gap (not a blocker):** `academy_*` table names persist in live Supabase schema
+(types/database.ts reflects real DB objects). Not sovereignty — B2G-DD optics + future-migration
+cost. Log against the schema/migration lane; do not resolve mid-Phase-0.
+
+**PMO-cadence ruling (durable, cross-stage).** R33 staleness mid-phase is BY DESIGN, not neglect.
+Resolution: (1) R33 row-status flips at PHASE GATES only — per-task vault writes stay banned
+(SSoT churn + lane violation); (2) the SESSION RECAP's completed-action ledger (§2) is the
+BINDING live-status surface between gates — "is task X done?" is answered from the current recap,
+not R33; (3) Phase-0 gate reconciles T-0.0→T-0.4 rows in one VAULT packet at infra/CI-green.
+No Live-Status pointer field added to R33 (would touch the locked doc; cadence makes it moot).
+
+**Resolved this session:** S-02 §6 "academy-origin remote still wired" → cut (Item 1).
+
+**Forward queue unchanged from §1, minus Item 1:** (2) LiteLLM proxy box — founder-infra-blocked,
+Half-2; (3) route/contract drift STEP-0 — unblocked, next-window; (4) api/platform call-site
+de-leak audit; (5) Phase-0 exit gate (node_modules install + infra/CI-green).
