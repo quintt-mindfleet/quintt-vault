@@ -2,7 +2,7 @@
 title: "Edu OS — Technical PMO & Execution Register"
 type: vertical-kb
 status: active
-version: v1.2
+version: v1.3
 last_updated: 2026-06-22
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -15,6 +15,7 @@ related:
   - "[[Edu-OS-Fresh-Build-Guide-v0.1]]"
   - "[[Edu-OS-Environment-Config-Deployment-v0.1]]"
   - "[[Edu-OS-Build-Sequencing-v0.1]]"
+  - "[[Session-Recap-2026-06-22-tech-pmo-stage3-genesis]]"
 vault_path: Quintuple-KB/03_Verticals/08_Edu-OS/08_Build-Guides/Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md
 tags: [edu-os, tech-pmo, execution-register, build, stage-2]
 ---
@@ -131,7 +132,7 @@ Drop the 44 bespoke policies; apply the ~4 R22 shape templates via the regenerat
 
 | Task-ID | Phase | Milestone | Lane | Disposition | Definition-of-done | Depends-on | Test/Evidence | Status |
 |---|---|---|---|---|---|---|---|---|
-| T-4.1 | 4 | M9 | platform | REBUILD | drop the 44 bespoke RLS policies across the 23 BUILT tables; apply the ~4 R22 shape templates (S1–S4) via the regenerated M1 helpers across the full schema (BUILT-reconciled + all FRESH persona/core tables); every table receives exactly one shape; the shapes reproduce and tighten prior policy intent | T-1.1, T-1.3, all Phase-2/3 table tasks (every table must exist) | policy-equivalence test — the ~4 shapes reproduce and tighten the intent of the 44 originals; 44 bespoke policies confirmed dropped; no table left without a shape | planned |
+| T-4.1 | 4 | M9 | platform | REBUILD | drop the 44 bespoke RLS policies across the 22 BUILT base tables; apply the ~4 R22 shape templates (S1–S4) via the regenerated M1 helpers across the full schema (BUILT-reconciled + all FRESH persona/core tables); every table receives exactly one shape; the shapes reproduce and tighten prior policy intent | T-1.1, T-1.3, all Phase-2/3 table tasks (every table must exist) | policy-equivalence test — the ~4 shapes reproduce and tighten the intent of the 44 originals; 44 bespoke policies confirmed dropped; no table left without a shape | planned |
 | T-4.2 | 4 | M9 | platform | REBUILD | FORCE RLS on every table; index every RLS-predicate column and FK column; deny-by-default holds globally | T-4.1 | FORCE-RLS verification across all tables (no unforced or bypass leakage); predicate-column + FK index-coverage check | planned |
 
 *Phase-4 Gate:* RLS parity — every table denies cross-tenant access · deny-by-default holds · the ~4 shapes reproduce and tighten prior intent (the largest gate; deliberately late) (R31 §3 / R23 §7 gate 3).
@@ -248,3 +249,4 @@ Gate result: disposition map validated; genesis (T-0.0) clear on the corrected m
 | v1.0 | 2026-06-22 | §5 phase population complete (Phases 0–6, 42 task rows T-0.0–T-6.5). Added §12 Execution Risks & Checkpoints (Stage-2 reverse-brainstorm): critical-path external deps (R26/R27 counsel, frontend-scoping, R34/R35); M9 differential-equivalence, disposition-reconciliation, and infra-prerequisite checkpoints; deferred-seam landing map reconciling §6. Register finalized; status draft→active. | Founder (AG) — with Chief Product Architect |
 | v1.1 | 2026-06-22 | Disposition-reconciliation amendment (§12 gate, pre-genesis): validated R28's map vs the 2026-06-19 audit. Added T-2.10 (FRESH curriculum grain chapters/sections/concepts — gates concept-level remediation; VAULT GAP flagged on R29). Expanded T-1.4 (api hardcoded-UUID + ephemeral-key fallbacks), T-2.6 (api POST /v1/tutor/audit + real audit_ref), T-2.7 (chunks EXTEND + section_heading/mock stubs). T-2.4 depends-on T-2.10. placement_outcomes KEEP corrected (phantom). §12 reconciliation record added. | Founder (AG) — with Chief Product Architect |
 | v1.2 | 2026-06-22 | Phase-0 build progress: T-0.0 genesis done (5 edu-os repos cloned from local academy-* with full history; infra greenfield); T-0.1 platform drift-freeze done (orphan add_onboarding_jsonb removed — it broke from-zero db:migrate; runtime proof deferred to T-0.2 per the provisioned-DB dependency). FINDING for T-0.2: migrate.ts is destructive (DROP SCHEMA CASCADE) and the clone may carry academy's DATABASE_URL — .env must be repointed/neutralized before any migrate. | Founder (AG) — with Chief Product Architect |
+| v1.3 | 2026-06-22 | Stage-2 closure. Corrected T-4.1 BUILT base-table count 23->22 (drift-freeze reconciliation: the pre-freeze audit's 23 counted the orphan student_profile removed in T-0.1; a clean from-zero migrate yields 22 base tables + 2 views + 44 policies, empirically confirmed). Added session-recap cross-reference. R33 is the locked Stage-2 execution-plan deliverable; Stage-3 consumes it without re-deciding the plan. | Founder (AG) - with Chief Product Architect |
