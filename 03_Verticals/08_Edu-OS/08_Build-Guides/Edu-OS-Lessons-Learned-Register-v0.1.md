@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.1
+version: v0.2
 last_updated: 2026-06-23
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -79,6 +79,52 @@ related:
   separate DD-optics register gap (not sovereignty).
 - **Commit:** api `a4e68f2` · tutor `352c79e` · platform `0527f55`
 
+### T-0.5 — Contract drift sweep (tutor tests → frozen /v1/tutor/turn)
+- **What was built:** `controller.test` + `e2e` harness re-aligned to the frozen OpenAPI contract.
+- **Bug/error hit:** tests targeted a dead path `/api/tutor/query`; controller.test mounted its
+  router at `/api` (server uses `/v1`); request body omitted required `tenant_id`/`session_id`;
+  `style_mode` enum sent invalid `quiz`; e2e was `console.log`-only with a silent `process.exit(0)`.
+- **Root cause:** the test corpus predated both the T-0.5 freeze and the `answer/abstain/error`
+  decision-enum rename; never swept through tests.
+- **Fix:** contract-anchored rewrite; e2e upgraded to assert-and-fail; removed default-JWT-secret
+  fallback in the harness (throws if unset). Zero production code changed.
+- **Pattern/lesson:** the R33 line-122 "BROKEN" flag was a *stale-test artifact* — **the freeze
+  held**. Verbatim read caught the wrong-mount + missing-`tenant_id` that summaries hid.
+- **Decision/disposition:** test-side only; T-0.5 stays `in-progress` (CI-arming needs T-0.6).
+- **Commit:** `65e4f05`, `11c25a6` (edu-os-tutor)
+
+### T-0.5 (cont.) — Audit + escalation tests re-aligned to interfaces
+- **What was built:** `audit.service.test` + `escalation.service.test` driven via env-mocked config
+  seam, payloads re-aligned to real `AuditPayload`/`EscalationPayload` types.
+- **Bug/error hit:** tests passed a constructor URL arg the services don't accept (endpoints are
+  `env.ACADEMY_API_URL`-sourced); used stale `decision` enum (`RESPOND/ABSTAIN`) and non-existent
+  payload fields (`queryHash`, `originalQuery`).
+- **Root cause:** services are single-config-sourced (correct); tests predated the interface defs.
+- **Fix:** `vi.mock` the config seam, drop dead arg, re-align payloads/enums; assert behaviour +
+  governance marker (`/G2 hard-stop/i`) not brittle strings. Zero production change.
+- **Pattern/lesson:** one enum-rename pattern, not N bugs. Adding an injectable URL arg was
+  REJECTED — it would reintroduce a second config surface (the anti-pattern T-0.3 removed).
+- **Decision/disposition:** test-side; `env.ACADEMY_API_URL` sovereignty-naming residue flagged
+  (B2G-DD optics; env-rename is its own cross-repo task).
+- **Commit:** `5dd8688` (edu-os-tutor)
+
+### T-0.2 Half-2 — Hosted ap-south-1 parity + pgvector schema fix
+- **What was built:** managed Supabase (Pro, ap-south-1/Mumbai) provisioned; from-zero migrate
+  run hosted; parity asserted **22 base tables / 2 views / 44 RLS policies** — identical to local.
+- **Bug/error hit:** migration failed at `0005` on hosted with `type "public.vector" does not exist`.
+- **Root cause:** **local Supabase CLI installs extensions into `public`; managed Supabase installs
+  into the `extensions` schema.** `0001` created the extension unqualified and `0005` referenced
+  `public.vector` — worked only on the CLI's non-standard layout; broke on every correct managed PG.
+- **Fix:** `0001` → `CREATE SCHEMA IF NOT EXISTS extensions; CREATE EXTENSION ... WITH SCHEMA
+  extensions; SET search_path = public, extensions;`; `0005` → `extensions.vector(768)`. Verified
+  from-zero on BOTH local (9/9) and hosted (9/9, 22/2/44).
+- **Pattern/lesson:** the early hosted smoke-test caught a **production-breaking SSoT migration bug**
+  that local parity masked — direct vindication of "prove migrations on managed infra before trusting
+  them." `rejectUnauthorized:false` in migrate.ts noted as a dev stopgap → T-5.1 hardening.
+- **Decision/disposition:** SSoT migration corrected in-repo (not a DB workaround). Managed Supabase
+  = dev/staging substrate; prod-substrate deferred to a register item (carries §69A-block evidence).
+- **Commit:** `b571d08` (edu-os-platform)
+
 ---
 
 ## Tier 2 — Method lessons (not task-bound)
@@ -100,6 +146,18 @@ related:
   `planned`/partial beats a false `done` written into the plan-of-record.
 - **Surface discipline.** AWS CLI lives in browser CloudShell only (in-region, zero local load);
   the Mac/Codify terminal has no `aws` CLI and must not get one. Smoke tests run in CloudShell.
+- **Local CLI parity is not managed parity.** Local Supabase installs extensions in `public`;
+  managed uses the `extensions` schema. Migrations must `CREATE EXTENSION ... WITH SCHEMA
+  extensions`, schema-qualify extension types (`extensions.vector`), and set `search_path` for
+  operator-class resolution. **Always smoke-test from-zero on managed before trusting a migration.**
+- **Migration completing ≠ schema correct.** "All N ran" is weaker than the parity invariant;
+  assert table/view/policy counts (22/2/44) on the target, not just absence of error.
+- **`RAW|`-prefix discovery read.** Discovery summarization is a recurring executor failure
+  (≥4× on single files in one window). Standard STEP-0 for any file going to a guarded write:
+  `wc -l` + `sha256` + `sed 's/^/RAW| /'`; reject any paste lacking the line count.
+- **SQL is not a shell command.** SQL lives inside `.sql` files (edited by the agent, run by the
+  migration runner) or the managed SQL Editor (read-only checks only) — never hand-typed into zsh.
+  Fix the migration, never the database.
 
 ---
 
@@ -107,3 +165,4 @@ related:
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
+| v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
