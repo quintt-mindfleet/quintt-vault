@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.2
+version: v0.3
 last_updated: 2026-06-23
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -127,6 +127,33 @@ related:
 
 ---
 
+### T-0.3 (live) — LiteLLM/Mantle proxy stood up; tutor seam proven end-to-end
+- **What was built:** edu-os-infra greenfield proxy apparatus (docker-compose + LiteLLM config + smoke-test), routed to AWS Bedrock **Mantle** (OpenAI-compatible, ap-south-1), tutor `.env` flipped `LLM_ALLOW_MOCK=false`. Live two-ended proof: tutor `/v1/tutor/turn` → LiteLLMProvider → proxy → Mantle → Mistral Large 3, mock off, JWT-authed, role-aliased (`tutor-default`); proxy log shows `POST /v1/chat/completions 200 OK`.
+- **Bug/error hit (chain):** (1) `bedrock/` runtime provider 429'd "too many tokens per day"; (2) container stuck `health: starting` forever; (3) regenerating tutor `.env` reset `LITELLM_API_KEY`→`sk-mock-key` and rotated RSA keys; (4) JWT not in `.env` (written to Postman collection); (5) turn returned `G2 AUDIT_FAIL` after a successful LLM call.
+- **Root cause:** (1) **Mantle and `bedrock-runtime` are distinct entitlement planes** — Service Quotas (0/not-adjustable) governs runtime; the models were entitled on Mantle. (2) LiteLLM slim image has **no `curl`**; healthcheck `curl` always failed though the app served fine. (3) `generate-test-env.ts` rewrites `.env` + rotates keys every run. (4) generator persists token to Postman JSON, not `.env`. (5) audit sink (`EDU_OS_API_URL`/api `:3000`) not running — G2 hard-stop fired **after** the LLM call (governance-by-design, correct).
+- **Fix:** config `bedrock/`→`bedrock_mantle/` + `api_base: https://bedrock-mantle.ap-south-1.api.aws/v1` + bearer via `BEDROCK_MANTLE_API_KEY` (`12d8bc8`); healthcheck `curl`→`python -c urllib.request`; key-sync discipline (`LITELLM_MASTER_KEY`→tutor `LITELLM_API_KEY`, MATCH-verified); JWT extracted from Postman collection.
+- **Pattern/lesson:** **a 429 that names a quota is proof the call reached the provider — read the error, don't assume a wall.** Verify the endpoint *plane* before the model. Healthchecks must match the image's actual tooling. G2 firing on an absent audit sink is the seam working as designed.
+- **Decision/disposition:** T-0.3 LLM-seam **GREEN** (scoped to the seam; multi-provider factory + swap-test remain per the row's full def, gated with T-0.6). Dev model = Mistral Large 3 via Mantle (`tutor-default`), Qwen3-32B (`tutor-reasoning`); recap-tier picks, not certified prod model. Embeddings-through-LiteLLM flagged → R34/R35.
+- **Commit:** infra `356e15a`, `12d8bc8` · tutor env-only (no commit)
+
+### T-0.4 — Embedding endpoint externalized (platform upsert.ts)
+- **What was built:** hardcoded `https://api.nomic.ai/v1/embedding/text` → `${NOMIC_BASE_URL}/v1/embedding/text`; explicit `EMBED_PROVIDER` (`nomic`|`ollama`) selector replacing the implicit key-presence gate; `NOMIC_EMBED_MODEL`/`OLLAMA_EMBED_MODEL` externalized; per-branch loud-throw on Nomic config.
+- **Bug/error hit:** the implicit `if (NOMIC_API_KEY)` gate — `NOMIC_API_KEY || ''` was secretly the provider *selector*; a naive "loud-throw the key" would have dead-coded the Ollama branch.
+- **Root cause:** key-presence used as a control-flow switch; two endpoints carried hardcoded URLs/models.
+- **Fix:** explicit provider selector; loud-throw scoped *inside* the selected branch; Ollama branch preserved as explicit option (Ollama removed from machine — `nomic` is the live path).
+- **Pattern/lesson:** loud-throw ≠ "require every var" — it means "never silently fall back to a wrong default." For a two-branch file, require the *selected* branch's config, not all of it.
+- **Decision/disposition:** corpus-time embedding = Tier-B (permissible); this is config hygiene, not the embedding-seam governance (R34/R35). Platform has **no `.env.example`** — flagged. Scope held: Supabase/tenant/scope defaults untouched.
+- **Commit:** `4f91945` (edu-os-platform)
+
+### Env recovery — OrbStack / local Supabase sovereign re-provisioning
+- **What was built:** local stack renamed `academy-platform`→`edu-os-platform` (`config.toml` `project_id`, `1d2cbf7`); stray `supabase/` state dir removed from edu-os-infra (`f9d2c5d` .gitignore guard); local DB re-provisioned + migrations `0001–0011` replayed clean.
+- **Bug/error hit:** port `54322` allocated (old `academy-platform` stack still up); after rename, Supabase auto-named the stack `edu-os-infra` because it had been started from the infra dir (no `config.toml` there → CLI defaults to folder name).
+- **Root cause:** `project_id` is the local-stack identity; renaming creates a *new* stack and orphans the old one. Supabase was once started from the wrong repo.
+- **Fix:** `supabase stop --project-id academy-platform`; start from edu-os-platform (the config owner); remove stray infra `supabase/`.
+- **Pattern/lesson:** start Supabase only from the repo that owns `config.toml`; renaming `project_id` orphans the running stack — re-provision deliberately, never assume the rename migrates state.
+- **Decision/disposition:** local stack now `edu-os-platform`, sovereign-named, no `academy-*` residue. `db reset` rebuilds synthetic data; no loss.
+- **Commit:** `1d2cbf7`, `f9d2c5d` (edu-os-platform / edu-os-infra)
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -158,6 +185,10 @@ related:
 - **SQL is not a shell command.** SQL lives inside `.sql` files (edited by the agent, run by the
   migration runner) or the managed SQL Editor (read-only checks only) — never hand-typed into zsh.
   Fix the migration, never the database.
+- **Mantle vs bedrock-runtime are distinct entitlement planes.** A 429 naming a token/day quota proves the call *reached* the provider — read the error, don't infer a wall. Service Quotas (runtime) and Mantle project budgets are different doors; verify the plane before the model.
+- **Container healthchecks must match the image's actual tooling.** LiteLLM's slim image ships no `curl`; a `curl` healthcheck reports `unhealthy` while the app serves fine. Use `python -c urllib.request`.
+- **Separate token-mint from env-generation.** `generate-test-env.ts` rewrites `.env` + rotates RSA keys + writes the JWT to a Postman collection every run — a footgun that silently reverted model/mock/key values mid-proof. A dedicated `mint-jwt.ts` (sign against existing keys, no `.env` rewrite) is the fix.
+- **`project_id` is the local-stack identity, not just a label.** Renaming it orphans the running stack and (if started from a config-less dir) the CLI names the project after the folder. Start Supabase only from the repo owning `config.toml`; re-provision deliberately on rename.
 
 ---
 
@@ -166,3 +197,4 @@ related:
 |---|---|---|---|
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
+| v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
