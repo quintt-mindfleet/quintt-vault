@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.3
+version: v0.4
 last_updated: 2026-06-23
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -154,6 +154,16 @@ related:
 - **Decision/disposition:** local stack now `edu-os-platform`, sovereign-named, no `academy-*` residue. `db reset` rebuilds synthetic data; no loss.
 - **Commit:** `1d2cbf7`, `f9d2c5d` (edu-os-platform / edu-os-infra)
 
+
+### T-0.6 — CI test-gate substrate + first compliance grant (W1a–W1d + W2 lead; PARTIAL — orchestrator/RAGAS pending)
+- **What was built:** Per-repo `typecheck`+`ci` scripts (platform/api/tutor); uniform strict-compile (tsc=0 all three); Option-A DB-availability gating on the two DB-dependent governance suites (platform RLS, api integration) — skip-LOUD when no DB / run when present, gate-flip proven both directions; conditional SSL in api `db.ts` aligned to platform; RLS-test JWT secret fixed (`key`→`token`); migration `0012` granting `service_role` SELECT/INSERT/UPDATE on `public.chunks` (corpus ingestion path) — the schema's one documented table-grant exception.
+- **Bug/error hit:** (1) `npm run ci` appeared to exit 0 while tests threw — false-green alarm. (2) api integration skipped the same 20 tests whether DB up or down. (3) RLS test 42501 on `chunks`; after the grant, residual 42501 on `audit_log` + a 23503 chunks FK violation. (4) optional zod env keys set to `''` failed `.min(1)/.url()`.
+- **Root cause:** (1) `echo "$?"` ran *after* a pipe → captured `sed`'s exit, not the command's (instrumentation artifact, not a gate bug). (2) api `db.ts` had *unconditional* SSL → local Postgres (no SSL) → probe always-false → describes always skipped. (3) schema deliberately grants no data-table access (RLS-governed); `chunks` write is a real production path (`upsert.ts`), `audit_log` write in the test is scaffolding, and the FK violation traces to an unasserted `tenants` setup upsert. (4) `.optional()` accepts `undefined`, not `''` — empty is "present but invalid."
+- **Fix:** (1) capture `$?` before piping; no `set -e` in commit-only packets. (2) conditional SSL `isLocal ? false : {rejectUnauthorized:false}` (matches platform). (3) narrow migration `0012` (chunks only, no DELETE, no audit_log); audit_log + tenants deferred as test-path/investigation. (4) optional-blank keys commented (absent), documented in `.env.example`.
+- **Pattern/lesson:** (i) a CI gate's exit code is its entire contract — verify it with clean instrumentation before trusting OR distrusting it. (ii) **Postgres's 42501 grant-hint is "a way to silence the error," not "the correct governance posture"** — granting the suggested privilege on an immutability/audit table would have widened the schema to satisfy a test. Read the production path; grant only what production needs; refuse test-convenience widening (DELETE-on-chunks, INSERT-on-audit_log both rejected). (iii) Option-A loud-skip: a skipped governance test is gate-incomplete, never green; silent-skip on tenant-isolation is the worst false-green — deliberately overrides AGENTS.md's silent-skip default.
+- **Decision/disposition:** T-0.6 CI substrate + first grant = PARTIAL. Remaining for DONE: per-repo orchestrator (build→test-gate→deploy→health→rollback), 3 armed-pending compliance assertions, RAGAS ≥0.90 (tutor), hosted ap-south-1 run. Migration posture: `0012` is the ONE table-grant exception; further grants need their own migration + rationale.
+- **Commit:** platform `5451f5c`·`802840f`·`71815f2` · tutor `0bdb3da`·`35da1de`·`ceb6a58`·`9844c21` · api `d209cda`·`e294e10`·`6d0333f`·`89d6d49`
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -189,6 +199,10 @@ related:
 - **Container healthchecks must match the image's actual tooling.** LiteLLM's slim image ships no `curl`; a `curl` healthcheck reports `unhealthy` while the app serves fine. Use `python -c urllib.request`.
 - **Separate token-mint from env-generation.** `generate-test-env.ts` rewrites `.env` + rotates RSA keys + writes the JWT to a Postman collection every run — a footgun that silently reverted model/mock/key values mid-proof. A dedicated `mint-jwt.ts` (sign against existing keys, no `.env` rewrite) is the fix.
 - **`project_id` is the local-stack identity, not just a label.** Renaming it orphans the running stack and (if started from a config-less dir) the CLI names the project after the folder. Start Supabase only from the repo owning `config.toml`; re-provision deliberately on rename.
+- **A CI gate's exit code is its whole contract — instrument it cleanly before believing it.** `echo "$?"` after a pipe reads the pipe's last command, not the command under test; a "false green" that's really a measurement bug burns a cycle. Capture exit codes by direct assignment; never put a deliberately-failing test under `set -e` in a commit packet.
+- **A skip is honest only if it's loud.** A governance test (tenant-isolation, audit-immutability) that skips silently when its DB is absent reads green while proving nothing — the worst false-green. Skip-with-a-shouted-reason = gate-incomplete; the gate run against the real (hosted) DB is the only thing that counts as green. This deliberately overrides any "skip silently" default in instance operating notes.
+- **The database's error-hint is not the governance decision.** `42501` helpfully says `GRANT … TO service_role`; obeying it on an immutability/audit table quietly hands the admin key write-access to the one table whose value is being un-writable. Diagnose the *production* path first: grant exactly what production does (chunks upsert = SELECT/INSERT/UPDATE, no DELETE), refuse to widen the schema for test convenience, and give any genuine exception its own documented migration.
+- **Repo-to-repo config drift hides until a probe forces it.** api carried *unconditional* SSL while platform had *conditional* SSL; the divergence was invisible until a connection probe failed identically in DB-up and DB-down runs. Cross-repo patterns (SSL, residency, seam config) must be actively aligned, not assumed shared from common ancestry.
 
 ---
 
@@ -198,3 +212,4 @@ related:
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
+| v0.4 | 2026-06-23 | Appended from S-06 (Tier-1: T-0.6 CI substrate W1a–W1d + W2-lead migration 0012 chunks grant, PARTIAL; Tier-2: 4 method lessons — exit-code-contract, loud-skip-honesty, grant-hint-≠-governance, cross-repo-config-drift). | Founder (AG) — with Chief Product Architect |
