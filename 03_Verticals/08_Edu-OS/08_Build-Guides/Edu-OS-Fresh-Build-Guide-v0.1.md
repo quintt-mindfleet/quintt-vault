@@ -2,8 +2,8 @@
 title: "Edu OS — Fresh-Build Guide"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -43,19 +43,19 @@ target with no gap and no overlap.
 **R28-owned (existing deployed code — KEEP/WIRE/EXTEND/REBUILD):**
 | Table | Disposition | Step |
 |---|---|---|
-| tenants, enrollments, assessor_certifications | KEEP | — |
+| tenants, enrollments (institutional rostering — B2C `pending_payment` status void, ADR-P004 D6), assessor_certifications | KEEP | — |
 | users (`.role` removed) | REBUILD/EXTEND | M2 |
 | modules, lessons, assessment_items, rubrics | KEEP | — |
 | progress (regrain) | REBUILD | M5 |
-| certificates | KEEP | — |
+| certificates | KEEP (institution-issued completion record — ADR-P004 D4 fork-B; B2C product void) | — |
 | sessions, escalation_queue, system_errors | KEEP | — |
 | audit_log (hash-chain extension) | EXTEND | M6 |
 | chunks | KEEP | — |
 | gamification_events | KEEP | — |
-| capstone_submissions, viva_records, assessor_assignments | KEEP | — |
+| capstone_submissions (re-grained to the work-submission lane + teacher verify, `ai_use_disclosure` retained — ADR-P004 D7), viva_records, assessor_assignments | KEEP | — |
 | placement_outcomes (assessor post-enrollment placement, C7) | KEEP | — |
 | profiles (`dob` added) | EXTEND | M7 |
-| payments | KEEP | — |
+| ~~payments~~ | **VOID** (B2C surface; deployed code removed in CODIFY-2 — R28 §3, ADR-P004 D6) | M10 |
 | command_read_log (command-plane read log, C6; distinct from audit_log C4) | WIRE | M6 |
 | signals (comprehension-signal store, C8; R11 remediation depends on it) | KEEP, access-restricted; WIRE to R26 consent + **write-time behavioural-exclusion gate** | M4/M6 |
 
@@ -221,6 +221,7 @@ Over `teaching_assignments` + authoring tables: `tenant_id`,`teacher_user_id`,`o
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (§2 coverage check). `payments` flipped **KEEP → VOID** (deployed B2C surface; demolished in CODIFY-2 per R28 §3, D6) — the load-bearing fix: the coverage check no longer instructs retention of a voided table. `certificates` KEEP annotated institution-issued completion record (D4 fork-B). `enrollments` KEEP annotated institutional rostering (B2C `pending_payment` void, D6). `capstone_submissions` KEEP annotated work-submission re-grain + `ai_use_disclosure` retained (D7). FRESH DDL (§3–§5) unaffected — no FRESH table carries B2C surface. R28/R29 coverage now agree post-excision. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 3/3: persona-domain FRESH DDL (P2–P5, §5) — locked decisions enforced structurally (ruling A, k-floor, human-decided admissions, boolean-not-score eligibility, no prediction column, consent-gated minimised applicant data). Resolved R28-completeness flag cleared. R29 complete (3/3 packets). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 2/3: core FRESH DDL — authz (M2), consent (M4), audit/governance (M6/M8), learning-state (M5) at design grain per §3; RLS shapes + regenerated helpers cross-referenced. Flags renumbered §4→§6 (§5 reserved for persona DDL, packet 3). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Fresh-Build Guide, packet 1 of 3: scope, joint R28/R29 KEEP/FRESH coverage check (full target classification, no gap/overlap), standard column/RLS convention. Three previously-flagged dispositions resolved to R28 (command_read_log WIRE, placement_outcomes KEEP, signals KEEP-restricted + write-time behavioural-exclusion gate). R28 inventory-completeness amendment flagged. Core + persona DDL in packets 2–3. | Founder (AG) — drafted with Chief Product Architect |
