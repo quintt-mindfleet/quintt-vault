@@ -2,8 +2,8 @@
 title: "Edu OS — P1 Learning Experience & Progression (SPEC-P003)"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -22,7 +22,7 @@ tags: [edu-os, spec, p1, learning-experience, progression, sequencing]
 
 # Edu OS — P1 Learning Experience & Progression (SPEC-P003)
 
-> The student learning journey: enrollment/onboarding, module/lesson rendering, the soft-gate
+> The student learning journey: institutional rostering/enrollment, module/lesson rendering, the soft-gate
 > progression model, time-tracking, and concept-mastery-gated unlocking. The built Academy
 > learning core and lesson/module architecture are restated here tagged `BUILT`; never
 > cross-referenced. The mastery model is R11; the tutor is R12; gamification/viva/capstone and
@@ -38,11 +38,14 @@ own: the mastery/remediation model → R11; the tutor → R12; gamification/viva
 → R14; certificate issuance → R14; DDL → R21.
 
 ## §2 — Learning Journey (`BUILT` + `FRESH`)
-State machine: `account → onboarding → plan → enrollment → payment → active → completed`
-(`BUILT`). Onboarding = profile upsert + `governed_record` consent grant (both required before
-enrollment). **`FRESH`:** under-18 onboarding adds the age-gate (`profiles.dob`) and verifiable
-**guardian consent** routed through the institution (R09/R26) before a minor reaches `active`;
-roles are tenant-scoped (ADR-P002).
+State machine (institutional, ADR-P004 D2/D6): `rostered → enrolled → active → completed`. The
+institution **rosters** the student (provisioning, not self-signup — the B2C `account`/`plan`/
+`payment` states are **void**) and **enrolls** them in a program. A thin institutional profile
+(name; `profiles.dob` for the age-gate) and an active `governed_record` consent are required
+before `active` — consent still gates activation, but it is collected through the institutional
+roster, not a student self-onboarding flow. **`FRESH`:** for under-18 students the age-gate
+(`profiles.dob`) and verifiable **guardian consent** routed through the institution (R09/R26)
+gate a minor reaching `active`; roles are tenant-scoped (ADR-P002).
 
 ## §3 — Lesson Rendering: Component Model (`BUILT`)
 Curriculum is **content-as-data** — markdown rendered as modules → lessons → segments. Lessons
@@ -83,7 +86,7 @@ length. The renderer is unchanged.
 
 ## §8 — Surfaces (C1 consumption)
 The frontend consumes the C1 typed client (modules nav, lesson view, progress/mastery indicators,
-student dashboard, enrollment/payment); it never calls the tutor directly (relays through `api`
+student dashboard, enrollment — the B2C payment surface is void, ADR-P004 D6); it never calls the tutor directly (relays through `api`
 per C2). `tenant_id`/role are resolved server-side (C9), never sent by the client.
 
 ## §9 — Comprehension-Only Alignment
@@ -114,4 +117,5 @@ R14 (gamification/viva/capstone/certificate, anti-piracy), R15 (parent–teacher
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance. §2 learning-journey state machine reframed institutional: `rostered → enrolled → active → completed` — B2C `account`/`plan`/`payment` states void (D6); the self-onboarding mechanic (profile upsert as a self-service step) reframed to institutional rostering/provisioning (D2). The `governed_record` + guardian-consent activation gate is **retained** (DPDP fiduciary spine), re-attributed to institutional collection. §8 C1 surface: `payment` removed. §1 lead reframed. Progression/mastery spine unchanged. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial P1 Learning Experience & Progression spec. BUILT: enrollment state machine, content-as-data component model (Hook/Content/Activity/Closer), soft-gate progression + per-component time-tracking, mastery-gated unlocking, crash-course adaptation, C1 surfaces. FRESH: under-18 onboarding age-gate + guardian consent; concept-level unlocking (R11) retiring the 95% average; **time-on-task reframed as operational-only (Locked #2)** with low-mastery as the sole intervention trigger; aggregate-only outcomes feed. | Founder (AG) — drafted with Chief Product Architect |
