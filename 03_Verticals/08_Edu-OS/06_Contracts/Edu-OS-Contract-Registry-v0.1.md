@@ -2,8 +2,8 @@
 title: "Edu OS — Contract Registry"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -43,7 +43,7 @@ contract = build fail. The registry is `living`; individual contracts carry thei
 ## §3 — BUILT Contract Catalog (absorbed; tagged `BUILT`)
 | ID | Contract | Layer | Provider → Consumer | Shape (summary) | Status |
 |---|---|---|---|---|---|
-| C1 | Student API | L1 OpenAPI | api → frontend | profile/signals/consents/enrollment/payments/modules/progress/mastery/assessment/certificate/gamification/escalation | bodies in P1 specs |
+| C1 | Student API | L1 OpenAPI | api → frontend | profile (thin institutional)/signals/consents/enrollment/modules/progress/mastery/assessment/certificate (institution-issued)/gamification/escalation — **`payments` VOID, B2C self-onboarding fields VOID** (ADR-P004 D2/D6) | bodies in P1 specs |
 | C2 | Tutor Invocation | L1 OpenAPI | tutor → api | `POST /v1/tutor/turn` → `{decision: respond\|abstain\|error, answer?, citations?, abstention_reason?, audit_ref, escalation_triggered}` | Specified |
 | C3 | Tutor↔Vector Retrieval | L3 | tutor → pgvector (scoped JWT) | HNSW+BM25→RRF (k=60, top_k=8, floor=0.70, min=2); `agent_scope='tutor'` gate | Specified |
 | C4 | Audit Trace | L1+L2 | api/tutor → audit_log + Langfuse | `AuditEvent`; write-before-respond (G2) | Specified |
@@ -56,6 +56,8 @@ contract = build fail. The registry is `living`; individual contracts carry thei
 | G1 | Scoped-JWT (per turn) | rule | api → tutor | `retrieval-read-only`, TTL minutes, tenant+uid claims | LOCKED |
 | G2 | Audit-Before-Respond | rule | api/tutor | audit-write failure ⇒ `decision: error` hard-stop (no response) | LOCKED |
 | G3 | Escalation State Machine | rule | api | open→assigned→resolved→reopened; SLA breach → alert | LOCKED |
+
+> **ADR-P004 C1 conformance:** the `payments` contract surface is **VOID** (B2C/Razorpay; D6 — removed from C1, no replacement). The `profile` contract is the **thin institutional** shape (`first_name`, `last_name`, `tenant_id`, `id→users`; `dob` per ADR-P002 §8) — the B2C self-onboarding fields (`email`, `onboarding_completed`, `onboarding_data`, the profile-quiz set) are **not** in the Edu OS contract (D2). `enrollment` is the institutional rostering surface (status `active`/`completed`; B2C `pending_payment` void). `certificate` is retained as the **institution-issued** completion record (D4 fork-B). Endpoint bodies → R12–R15.
 
 ## §4 — FRESH Contracts (Edu OS expansion)
 | ID | Contract | Provider → Consumer | Shape / intent | Governing | Bodies in |
@@ -97,4 +99,5 @@ R21/R22 (data + RLS). Feeds: R12–R20 (contract bodies), R26 (consent), R27 (au
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (C1 Student API). `payments` contract VOID (D6). `profile` reduced to the thin institutional shape — B2C self-onboarding fields (`email`/`onboarding_completed`/`onboarding_data`/profile-quiz) excluded from the contract (D2). `enrollment` confirmed institutional rostering (B2C `pending_payment` void). `certificate` retained as institution-issued completion record (D4 fork-B). C2–C17 + G1–G3 unaffected. Patch-bump (Authoring-Protocol §8); this rules the contract the edu-os-api profile/payment conformance executes against. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Edu OS contract registry. BUILT Academy surface absorbed (C1–C10 + G1–G3) with OpenAPI-first change discipline; FRESH contracts C11 (persona invocation template), C12 (orchestrator coordination), C13 (government aggregate), C14 (capability token), C15 (guardian & consent), C16 (authz admin), C17 (cross-domain hash-chained audit); shared-type expansion (AuditEvent v2, CapabilityToken, GuardianConsent, authz + persona envelopes); contract→spec map routing bodies to R12–R20/R26/R27. | Founder (AG) — drafted with Chief Product Architect |
