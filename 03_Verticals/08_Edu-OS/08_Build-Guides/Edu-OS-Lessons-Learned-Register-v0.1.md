@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.6
+version: v0.7
 last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -219,6 +219,25 @@ related:
 - **Commit:** `200a8c3` (edu-os-api, LOCAL)
 
 
+### CODIFY-3 — B2C certificate excision (ADR-P004 §5, edu-os-api)
+- **Commit `602ac5f`** (8 files, +1/−190). Deleted certificates route/repository + orphaned NotificationService; demounted from app.ts; removed certificateVerifySchema, CERTIFICATE_BUCKET_URL, cert-verify integration block, 2 cert paths from openapi.yaml.
+- **Disposition:** B2C student-completion cert code VOID. Institutional/governance certification (council/minister go-live gate) is a DISTINCT FRESH clean-sheet concept — NOT this student-shaped table. The cert-verify 500 (`column "program" does not exist`) red was removed by deletion, not repair.
+
+### CODIFY-4 — B2C schema drop (ADR-P004 §5, edu-os-platform) + hosted convergence
+- **Commit `3aff96a`** (forward migration `0017_drop_b2c_surface.sql` — `DROP TABLE payments/certificates CASCADE`). Forward-drop, NOT in-place edit of applied 0004/0009/0011/0015 (immutability).
+- **M9 policy-equivalence PROVEN (scripted):** local from-zero re-migrate 17/17; policies 44→41 (−3: payments_select, certificates_select, certificates_write); tables 22→20; 0 added (tightening-only); RLS-causal isolation 7/0/3 preserved; zero inbound FK.
+- **Hosted Mumbai converged (no commit — hosted state):** non-destructive DDL-apply via `.env.hosted` (NOT migrate.ts), Mumbai-target inverse-guard + apply-time row-count gate (both 0 rows) + statement-scoped DROP CASCADE + M9 assert + fresh-connection re-verify = `HOSTED_CONVERGENCE_CONFIRMED` (44→41/22→20). local↔hosted parity. **ADR-P004 B2C mandate CLOSED on both targets.**
+
+### T-0.3 swap-test — plug-and-play LLM invariant executable proof (edu-os-tutor)
+- **Commit `6f54d96`** (branch `development`), `src/eval/plug-and-play.invariant.test.ts`, +78, source UNCHANGED. 4 hermetic assertions: config-A→model-A on wire; config-B→model-B SAME code (swap is config-only); per-call override flows; unset LITELLM_DEFAULT_MODEL throws. Mocks fetch, reads outbound model field, no live call.
+- **Load-bearing negative:** grep confirmed ZERO model literals upstream of the seam — the invariant was already physically true; the test commits the proof. Homed in `src/eval/` (governance-evidence lane) NOT the provider unit-test file.
+- **Disposition:** T-0.3 swap-test CLOSED (S-10 BUILD remainder). Multi-provider factory stays descoped (seam IS it). Register notes homed: tutor on branch `development` (normalize at terminal deploy-prep); academy-named Postman residue (Phase-1 cosmetic).
+
+### T-0.4 config-assertion — tenant-resolution armed-pending tripwire (edu-os-api)
+- **Commit `1d1a80d`**, `tests/tenant-fallback.invariant.test.ts`, +96, source UNCHANGED. 2 `it.fails` pinning the LIVE auth.ts:101 hole: forged `user_metadata.tenant_id` (USER-WRITABLE → forgeable cross-tenant) + hardcoded default UUID (defeats rls.ts 403 guard). Each asserts a SPECIFIC wrong status, so it.fails cannot go trivially-green on incidental error.
+- **Severity precision (runtime logs):** forged/absent request returns 404 NOT 403 — proving it PASSED the tenant gate into the DB carrying a forged tenant; 404 only because that forged tenant holds no rows. Against a real victim tenant ID = 200 + cross-tenant data. The 404 is a benign-looking symptom of a LIVE escalation — do NOT misread as low-severity at T-1.4.
+- **Disposition:** T-0.4 config-assertion CLOSED (S-10 BUILD remainder). Removal is T-1.4/M3 (it.fails flips RED on fix → convert to normal 403 assertions). secrets-manager descoped to T-5.1. Register note: old integration.test.ts:178 RLS-guard red superseded by this file — reconcile at T-1.4.
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -272,12 +291,20 @@ related:
 - **The gate's own definition can be ahead of what's proven.** Reconcile a status flip against the VERBATIM row definition-of-done, not the recap's narrower framing. Verbatim wins.
 
 
+- **Inverse-guard for hosted destructive-shaped ops.** The local guard proves `127.0.0.1`; the hosted guard must prove the OPPOSITE — resolve to the managed host, ABORT if it sees local — plus an apply-time re-count gate (never trust a prior read; re-verify emptiness inside the op that drops). Generalizes the S-08 hosted-posture discipline to table drops.
+- **`it.fails` is the armed-pending primitive for a PRESENT vulnerability; skip-with-reason is for an ABSENT surface.** A live hole gets an `it.fails` that PASSES by confirming the exploit (stronger DD than a skip — proves detection); a not-yet-built surface (RAGAS real-retrieval) gets a loud skip. Pin a SPECIFIC wrong status, not a bare throw, or it.fails goes trivially-green on incidental error. Read the runtime logs to confirm pass-for-the-right-reason.
+- **An invariant test is only meaningful when the invariant is already true in source.** Verify the negative (no model literals) BEFORE asserting it; co-locate compliance proofs (`eval/`) apart from unit tests so the DD-evidence lane is self-describing.
+- **Baseline before demolition.** Confirm the pre-change ci state before a deletion commit — a red baseline falsifies any "this change turns it green" premise (CODIFY-2 baseline was already red; the red was the academy-vs-certified schema fork, not payments).
+- **Explicit-path staging is a governance control, not hygiene.** `git add <path>` (never `-A`) kept stray `.DS_Store` and an academy-named Postman file out of governance-evidence commits — twice, across repos.
+- **DOD-reconcile at a gate flip records the descope; it does NOT rewrite the DOD.** Rewriting a row's definition-of-done to match what was delivered is *tidiness* and destroys the decision trail. Honesty = DOD stays as ratified, status cell names its own qualifier (`done — [descope recorded]`), changelog carries the full intent-vs-delivery gap. Preserve the gap visibly. (Refines verbatim-dod-wins.)
+
 ---
 
 ## Changelog
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.6 | 2026-06-24 | **CODIFY-2 Tier-1 entry** — B2C payment excision (ADR-P004 §5, `200a8c3`, edu-os-api). Baseline-ci-was-already-red lesson ("→ green" is a hypothesis) + Phase-0 api bar corrected. | Founder (AG) — with Chief Product Architect |
+| v0.7 | 2026-06-24 | **Phase-0 gate promotion (S-12).** Tier-1: CODIFY-3 (cert excision 602ac5f) + CODIFY-4 (schema drop 3aff96a + hosted convergence) + T-0.3 swap-test (6f54d96) + T-0.4 tripwire (1d1a80d). Tier-2: 6 method lessons (inverse-guard-hosted, it.fails-vs-skip, invariant-true-before-asserting, baseline-before-demolition, explicit-path-staging-as-control, dod-reconcile-records-not-rewrites). Promoted at the Phase-0 gate alongside R33 T-0.0…T-0.6 flips. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
