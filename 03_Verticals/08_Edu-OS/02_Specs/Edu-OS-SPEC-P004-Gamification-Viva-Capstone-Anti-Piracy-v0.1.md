@@ -2,8 +2,8 @@
 title: "Edu OS — P1 Gamification / Viva / Capstone / Anti-Piracy (SPEC-P004)"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -52,13 +52,17 @@ active|suspended|revoked; backs `is_assessor()`). Certification gate = capstone 
 `result = pass`. **`FRESH`:** assessor is a tenant-scoped Role/Skill (ADR-P002); assessment is of
 **competence/comprehension only** — no behavioural inference.
 
+**`FRESH` (ADR-P004 D7 — capstone re-grain):** `capstone` is re-grained from a Practitioner-only summative gate to the general **student work-submission lane** — project / assignment / homework / workshop / any artifact + **teacher verification**. The mechanism is unchanged: `capstone_submissions` (student, versioned append; STUDENT-SELF + ASSESSOR) is the substrate for **both** the Practitioner summative artifact (retained BUILT) and the general teacher-verified work submission. `ai_use_disclosure` is **retained**, now an **academic-integrity governance artifact** (institution-facing). This widens the grain (what a capstone *is*), not the storage shape.
+
 ## §4 — Certificate Issuance (`BUILT` + `FRESH`)
 The certification gate (summative pass, program-tiered) triggers issuance: PDF + unique
 `verify_code` + DB credential record (Phase-1); public verify endpoint (C1 `GET /v1/certificates/
 verify/{code}`, **no PII**); Open Badges 3.0 / W3C Verifiable Credentials (Phase-2).
 `governed_record` consent is required to issue (R21 `consents`). **`FRESH`:** the **institution is
 the credential issuer** (Data Fiduciary, ADR-P001); Quintuple is processor. Institutional
-credentialing (course/chapter completion + program credentials) extends the B2C tiers.
+credentialing (course/chapter completion + program credentials) is the credential surface — it
+**replaces** the voided B2C tiers (ADR-P004 D4 fork-B: the B2C product is void; the institution-
+issued completion record stays). The `verify_code` + public verify endpoint carry **no PII**.
 
 ## §5 — Content Protection / Anti-Piracy (`BUILT` + `FRESH`)
 Seven-layer hierarchy (strongest→weakest): **L1** auth + enrollment gate, **L2** session-scoped
@@ -79,9 +83,9 @@ credential rates feed ADR-P001's aggregate-only government channel — never ind
 | Element | BUILT | FRESH |
 |---|---|---|
 | Gamification (Trophy.so, pseudonymous, no PII) | Yes | operational-only guardrail (Locked #2) |
-| Summative capstone/viva, program-tiered, ASSESSOR class | Yes | assessor as ADR-P002 Role/Skill; competence-only |
+| Summative capstone/viva, program-tiered, ASSESSOR class | Yes | assessor as ADR-P002 Role/Skill; competence-only; **capstone re-grained to the work-submission lane + teacher verify, `ai_use_disclosure` retained (D7)** |
 | Two-gate model | Yes | — |
-| Certificate (PDF + verify; VC Phase-2) | Yes | institution-as-issuer; institutional credentialing |
+| Certificate (PDF + verify; VC Phase-2) | Yes | institution-as-issuer; institutional credentialing **replaces voided B2C tiers (D4 fork-B)** |
 | 7-layer anti-piracy | Yes | no-PII / no-behavioural guardrail on L4/L7 |
 
 ## §8 — Cross-References
@@ -96,4 +100,5 @@ C1. Feeds: R15 (parent–teacher alerts on completion/credential), R27 (audit of
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance. §3: `capstone` re-grained (D7) from a Practitioner-only summative gate to the general student **work-submission lane** (project/assignment/artifact + teacher verification) — same `capstone_submissions` mechanism, widened grain; `ai_use_disclosure` retained as an academic-integrity governance artifact. §4: institutional credentialing **replaces** the voided B2C tiers (D4 fork-B; institution-as-issuer already ruled, residue phrasing corrected); verify endpoint no-PII restated. §7 map rows updated. Gamification/anti-piracy/two-gate/assessor unchanged. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial P1 Gamification/Viva/Capstone/Anti-Piracy spec. BUILT: Trophy.so pseudonymous gamification (no PII); program-tiered summative capstone/viva (AE-D3) with ASSESSOR class + assessor registry; two-gate certification + PDF/verify certificate (VC Phase-2); 7-layer content-protection hierarchy. FRESH: gamification/watermark/devtools reframed operational-only & no-PII/no-behavioural (Locked #2); assessor as ADR-P002 Role/Skill; institution-as-credential-issuer (ADR-P001). | Founder (AG) — drafted with Chief Product Architect |
