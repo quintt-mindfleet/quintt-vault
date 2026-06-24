@@ -2,8 +2,8 @@
 title: "Edu OS — Refactor Plan (BUILT Inventory → Scope)"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -51,11 +51,12 @@ sequencing (R31). It inherits R23's destructive-change discipline rather than re
 | `progress` (lesson-grain) | module/concept-grain + state (R11) | **REBUILD** | M5 |
 | `audit_log` (generic action+payload) | hash-chained ledger (R27) | **EXTEND** | M6 |
 | `profiles` (missing `dob`) | `dob` added | **EXTEND** | M7 |
-| orphan `student_profile` ALTER | consolidated into model or dropped | **REBUILD**/cleanup | M10 |
+| orphan `student_profile` ALTER | **dropped as void B2C dead code** (ADR-P004 D2; no data migration — synthetic-only) | **VOID**/drop | M10 |
 | 44 bespoke RLS policies / 23 tables | ~4 shape templates (R22) | **REBUILD** | M9 |
 | flat `is_*()` helpers | regenerated `has_role`/`in_scope`/`is_guardian_of`/`teaches` (R22 §3) | **REBUILD** | M1 |
 | content tables (chapters/sections/concepts) | unchanged | **KEEP** | — |
 | assessment-engine substrate (server-side scoring, key-stripping) | unchanged (R11 BUILT) | **KEEP** | — |
+| `payments` table + `routes/payments.ts` + `PaymentRepository` + Razorpay webhook (deployed B2C surface) | **removed** — no replacement (B2C void) | **VOID** (CODIFY-2 demolition; ADR-P004 D6) | M10 |
 | `command_read_log` (command-plane read log, C6; distinct from `audit_log` C4) | WIRE | M6 |
 | `placement_outcomes` (assessor post-enrollment placement, C7) | KEEP | — |
 | `signals` (comprehension-signal store, C8; R11 remediation depends on it) — consent-scope wired + write-time behavioural-exclusion gate | KEEP/WIRE | M4/M6 |
@@ -64,7 +65,7 @@ sequencing (R31). It inherits R23's destructive-change discipline rather than re
 | Deployed component | Target | Disposition | Step |
 |---|---|---|---|
 | student API + endpoints | membership authz + hardened tenant resolution | **WIRE** | M2/M3 |
-| auth/tenant middleware | scoped-JWT + hardened `current_tenant_id()` | **WIRE/EXTEND** | M3 |
+| auth/tenant middleware (incl. `auth.ts` hardcoded tenant-fallback) | scoped-JWT + hardened tenant resolution; **remove the fabricated-tenant fallback** (api-side instance of the platform `user_metadata` isolation-hole closure above — same M3 security-critical class; ADR-P002 fiduciary boundary) | **WIRE/EXTEND** (harden) — security-critical | M3 |
 
 **Tutor**
 | Deployed component | Target | Disposition | Step |
@@ -100,7 +101,7 @@ deployed counterpart → R29 builds it FRESH. R28 + R29 together must cover the 
 gap and no overlap (the coverage check in §7).
 
 ## §7 — Open Flags
-- Orphan `student_profile` (M10): consolidate-vs-drop needs a live-data check before cutover.
+- ~~Orphan `student_profile` (M10): consolidate-vs-drop needs a live-data check before cutover.~~ **RESOLVED (ADR-P004 D2):** dropped as void B2C dead code; no live-data check (synthetic-only surface, no consolidation).
 - **KEEP/FRESH coverage check:** reconcile R28's KEEP set against R29's FRESH set so no target
   component falls between the two docs — a joint completeness gate at R29 authoring.
 - SQL/DDL for all REBUILD/EXTEND/FRESH → R29; model infra → R30; deployment sequencing → R31.
@@ -108,5 +109,6 @@ gap and no overlap (the coverage check in §7).
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance. §3: `payments` deployed surface (table + routes + PaymentRepository + Razorpay webhook) tagged **VOID** — CODIFY-2 demolition, D6; orphan `student_profile` redirected REBUILD/cleanup → **VOID**/drop (D2, align R23 M10 v0.1.1). API auth/tenant-middleware row extended to name the `auth.ts` **fabricated-tenant fallback** for removal — the api-side instance of the platform `user_metadata` isolation-hole closure (line 49), same M3 security-critical class (a deployed code path that fabricates the tenant boundary the fiduciary model forbids). §7: `student_profile` consolidate-vs-drop flag RESOLVED (dropped, no live-data check). `certificates`/`enrollments`/`capstone_submissions` dispositions are R29 §2-owned (coverage-check); reframed there. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Inventory completeness: added command_read_log (WIRE), placement_outcomes (KEEP), signals (KEEP/WIRE + write-time behavioural-exclusion gate) to §3 — resolves the three dispositions flagged in R29 §2; R28/R29 coverage now agree. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Refactor Plan. Tags every deployed Academy P1-substrate component KEEP/WIRE/EXTEND/REBUILD (R23 §9 vocabulary) against the R21/R22/R23 target, cross-referenced to M1–M10. Priority refactors: M3 tenant-isolation hardening (security), M1 helper regeneration, M2 membership authz. FRESH net-new named but routed to R29. Inherits R23 destructive-change discipline. Opens tier 9. | Founder (AG) — drafted with Chief Product Architect |
