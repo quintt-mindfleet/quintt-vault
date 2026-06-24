@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.7
+version: v0.8
 last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -238,6 +238,33 @@ related:
 - **Severity precision (runtime logs):** forged/absent request returns 404 NOT 403 — proving it PASSED the tenant gate into the DB carrying a forged tenant; 404 only because that forged tenant holds no rows. Against a real victim tenant ID = 200 + cross-tenant data. The 404 is a benign-looking symptom of a LIVE escalation — do NOT misread as low-severity at T-1.4.
 - **Disposition:** T-0.4 config-assertion CLOSED (S-10 BUILD remainder). Removal is T-1.4/M3 (it.fails flips RED on fix → convert to normal 403 assertions). secrets-manager descoped to T-5.1. Register note: old integration.test.ts:178 RLS-guard red superseded by this file — reconcile at T-1.4.
 
+### T-1.1/T-1.2 — DEFINER-mediation over zero-grant authz tables (platform M1+M2)
+- **What was built:** 6 plpgsql SECURITY DEFINER helpers (`has_role`, `in_scope`, `is_guardian_of`, `teaches`, `has_skill` + `my_tenants`); authz tables created (memberships, skill_grants, org_units, scope_bindings, guardianships, teaching_assignments, reachable_scope_mv); memberships backfilled from users.role; `backfill_memberships()` SSoT; helper suite 17/0/3.
+- **Bug/error hit:** `my_tenants` added beyond the 5-helper DOD — structurally required by every R22 shape (REGISTER-GAP-1). Vocabulary defect in 0019/0020 backfill: mapped `trainer→teacher`/`admin→admin`, diverging from ADR-P002 §3 locked vocabulary (`faculty` / `institution-admin`).
+- **Root cause:** DOD scoped to 5 helpers but R22 shapes demand tenant-resolution inside every helper — `my_tenants` is the shared dependency, not scope-creep. Vocabulary: I wrote what "sounded institutional" without re-reading the locked ADR.
+- **Fix:** 6 helpers as built; 0021 corrected vocabulary forward-only (founder retain-admin ruling: institution-admin kept — ~23 policies gate on `is_admin()`).
+- **Pattern/lesson:** DEFINER-mediation over zero-grant authz tables is the R22 model — helpers run as definer, callers get no direct table access. The zero-grant posture only works because the DEFINER seam IS the grant. T-1.5 re-scoped to extend this pattern to the api seam.
+- **Decision/disposition:** R22 model proven correct. M1 helpers = the DEFINER seam. M2 authz tables zero-grant to roles (only DEFINER helpers can write them).
+- **Commits:** `b56e81d` (helpers + my_tenants) · `b618b7d`/`2e0dde9`/`129b697`/`b56e81d` (authz tables + backfill)
+
+### T-1.3 — Vocabulary defect: author-against-the-locked-vault (platform M2 correction)
+- **What was built:** 0019/0020 created memberships with `trainer→teacher`/`admin→admin`; 0021 corrected to ADR-P002 §3 vocabulary (`faculty` / `institution-admin`); flat-helper cutover 0022; gated `users.role` drop + test reconcile 0023.
+- **Bug/error hit:** The backfill mapped to "teacher" and "admin" — plausible-sounding institutional roles with zero design authority. ADR-P002 §3 had already locked "faculty" and "institution-admin."
+- **Root cause:** I authored against what seemed right without re-reading the locked vault document. A vault read of ADR-P002 §3 + R22 §2 would have caught it before commit.
+- **Fix:** 0021 corrected forward-only (no retroactive edit of 0019/0020 — migration immutability). Founder ruling: institution-admin retained (≈23 policies gate on `is_admin()`); faculty accepted as the correct role name; ~18 policies updated.
+- **Pattern/lesson:** Plausible-sounding ≠ ratified. The locked vault is the single source of naming authority — any name that "sounds institutional" must be checked against the vault before writing a migration, not after. A vault read before the task would have caught every instance at once; the grep sweep for `admin`/`teacher` after the correction caught 5 more stale references the author never noticed.
+- **Decision/disposition:** `users.role` retired; memberships the sole role path. Cross-repo lesson: dropping `users.role` (platform 0023) broke the api integration-test fixture (writes `users.role`) — destructive column drops require a cross-repo test-fixture sweep, not just the owning repo (REGISTER-GAP-3).
+- **Commits:** `b42534a` (vocab correction 0021) · `6173e76` (flat-helper cutover 0022) · `2179a26` (gated users.role drop 0023)
+
+### T-1.4 — Three-limb forge closure (platform M3)
+- **What was built:** `current_tenant_id()` user_metadata fallback removed (0024); platform is the **third** repo to close its limb of the user_metadata forge pattern (api `auth.ts` `df23eab`, tutor `jwt.service` `6b75a03`, platform 0024). No code change in api/tutor — platform's limb was the last open.
+- **Bug/error hit:** Hosted ES256 RLS reconfirm PENDING — hosted RLS must be re-tested under an ES256-signed token. Platform-limb done; hosted-reconfirm is the open half.
+- **Root cause:** Three repos each had their own user_metadata forge path. Closing one limb per repo = 3 repos × 1 limb each.
+- **Fix:** 0024 drops platform's user_metadata fallback from `current_tenant_id()`. Public-key signing and hosted re-test sequenced into Phase-1 gate close.
+- **Pattern/lesson:** A "one thing" (forge closure) was actually three independent limbs (api:tripwire, tutor:jwt.service, platform:current_tenant_id). Each repo's forge path is unique; closing all three is only done when every repo's unique pattern is removed, not when the last code change lands.
+- **Decision/disposition:** T-1.4 platform-limb DONE; hosted ES256 reconfirm PENDING. REGISTER-GAP-2: T-1.4 row DOD says "api **rls.ts** hardcoded-UUID" — the hole was in **auth.ts:101**; wording correction due at gate.
+- **Commits:** `b69ebcb` (0024 — platform M3)
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -297,6 +324,10 @@ related:
 - **Baseline before demolition.** Confirm the pre-change ci state before a deletion commit — a red baseline falsifies any "this change turns it green" premise (CODIFY-2 baseline was already red; the red was the academy-vs-certified schema fork, not payments).
 - **Explicit-path staging is a governance control, not hygiene.** `git add <path>` (never `-A`) kept stray `.DS_Store` and an academy-named Postman file out of governance-evidence commits — twice, across repos.
 - **DOD-reconcile at a gate flip records the descope; it does NOT rewrite the DOD.** Rewriting a row's definition-of-done to match what was delivered is *tidiness* and destroys the decision trail. Honesty = DOD stays as ratified, status cell names its own qualifier (`done — [descope recorded]`), changelog carries the full intent-vs-delivery gap. Preserve the gap visibly. (Refines verbatim-dod-wins.)
+  
+- **Author-against-the-locked-vault vocabulary.** I propagated `trainer→teacher`/`admin→admin` in T-1.2's migration because they "sounded institutional." The ADR-P002 §3 had already ruled `faculty`/`institution-admin` — plausible-sounding ≠ ratified. Any name that sounds right but wasn't verified against the locked vault is a defect until proven otherwise. The full grep sweep after correction caught 5 more stale references the original author never noticed — a vault-read before the task would have caught all at once.
+- **The SET-ROLE probe reveals owner-bypass reliance.** Flipping `SET ROLE authenticated` from the direct-owner connection surfaces every place the app *leaned on* the bypass — `INSERT INTO profiles` that never meant to go through RLS, `INSERT INTO enrollments` that expected service_role, `system_errors` that only admins should reach. Enumerate these before you commit the flip; "works on main" and "works through the RLS seam" are different states. The shadow-schema fracture (api tables outside the platform SSoT) is the same class: absorbed KEEP-tagged code carries absorbed assumptions.
+- **Absorbed code duplicates governed tables with weaker types.** Five api tables (`audit_logs`, `consents`, `student_signals`, `gamification_events`, `assessment_attempts`) live outside the platform migration SSoT — four duplicate governed platform tables with degraded governance (audit mutable, gamification re-identified). This is the shadow-schema pattern: KEEP-tagged academy tables are actually DELETE/REBUILD-onto-seam candidates, and the duplicate is *always* the less-governed one. The disposition-reconciliation check (R28 sense) is not one-time at Phase-0 — it must be re-run at every absorbed-code boundary.
 
 ---
 
@@ -305,6 +336,7 @@ related:
 |---|---|---|---|
 | v0.6 | 2026-06-24 | **CODIFY-2 Tier-1 entry** — B2C payment excision (ADR-P004 §5, `200a8c3`, edu-os-api). Baseline-ci-was-already-red lesson ("→ green" is a hypothesis) + Phase-0 api bar corrected. | Founder (AG) — with Chief Product Architect |
 | v0.7 | 2026-06-24 | **Phase-0 gate promotion (S-12).** Tier-1: CODIFY-3 (cert excision 602ac5f) + CODIFY-4 (schema drop 3aff96a + hosted convergence) + T-0.3 swap-test (6f54d96) + T-0.4 tripwire (1d1a80d). Tier-2: 6 method lessons (inverse-guard-hosted, it.fails-vs-skip, invariant-true-before-asserting, baseline-before-demolition, explicit-path-staging-as-control, dod-reconcile-records-not-rewrites). Promoted at the Phase-0 gate alongside R33 T-0.0…T-0.6 flips. | Founder (AG) — with Chief Product Architect |
+| v0.8 | 2026-06-24 | **S-13 Phase-1 build progress.** Tier-1: T-1.1/T-1.2 (DEFINER-mediation over zero-grant authz tables — 6 helpers, R22 model proven) + T-1.3 (vocabulary defect — ADR-P002 locked vocab violated, corrected forward-only) + T-1.4 (three-limb forge closure — platform was the third repo). Tier-2: 3 method lessons (author-against-locked-vault, SET-ROLE-probe-reveals-owner-bypass, absorbed-code-duplicates-governed-tables-weaker). NO gate flip — Phase-1 rows stay `planned`. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
