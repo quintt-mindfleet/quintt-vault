@@ -2,8 +2,8 @@
 title: "Edu OS — MVP Scope & Build-Status Map"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -68,11 +68,13 @@ Build-status ∈ `BUILT | FRESH | BUILT+FRESH`.
 | Governed AI tutor (RAG, 5-stage governance) | BUILT (refactor → R12/A4) | comprehension | in |
 | Concept-level assessment & remediation | BUILT+FRESH (R11/A3) | comprehension | in |
 | Modules / learning experience / progression | BUILT | operational | in |
-| Gamification / viva / capstone / certificate | BUILT | operational | in |
+| Gamification / viva / capstone (work-submission) / certificate (institution-issued) | BUILT | operational | in |
 | Anti-piracy / apparatus protection | BUILT | operational | in |
 | Concept-struggle visibility to faculty | FRESH (A3 teacher view) | comprehension | in |
 | Parent–teacher comprehension alerts | FRESH | comprehension | in |
 | Student engagement / motivation scoring | — | excluded | out (never) |
+
+*P1 reframe (ADR-P004): `capstone` is the student **work-submission** lane (project/assignment/artifact) + teacher verification, `ai_use_disclosure` retained; the `certificate` is an **institution-issued completion record** (operational/factual, institution-as-issuer) — the B2C product (paid, self-service, Quintuple-issued) is void. No B2C enrolment/payment capability exists in P1.*
 
 ### P2 — Faculty Operations Intelligence
 
@@ -146,4 +148,5 @@ Build-status ∈ `BUILT | FRESH | BUILT+FRESH`.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (P1 §4): `capstone` re-grained to the student work-submission lane (D7); `certificate` reframed institution-issued completion record, B2C coupling void (D4 fork-B). P5 admissions/enrolment confirmed institutional (D8, no change). Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial MVP Scope & Build-Status Map. Intelligence Line ruled comprehension/operational/compliance only — behavioural/predictive inference excluded (Drift D1 closed, brief superseded). Full 5+1 capability map tagged BUILT/FRESH + DPDP-status. P1 mostly BUILT; P2–P5 + Orchestrator FRESH. | Founder (AG) — drafted with Chief Product Architect |
