@@ -2,8 +2,8 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.5
-last_updated: 2026-06-23
+version: v0.6
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -193,6 +193,32 @@ related:
 - **Commit:** tutor `d979644` (health+sovereign) · `31ad98b` (provider test) · `efcda76` (RAGAS gate)
 
 
+### CODIFY-2 — B2C payment excision (ADR-P004 §5, edu-os-api)
+- **What was built:** Demolished Razorpay/payment lane — 6 files deleted
+  (`payments.ts`, `webhooks.ts`, `RazorpayService`, `PaymentRepository`,
+  `force-rebuild-schema.ts`, `test-razorpay-webhook.ts`); `app.ts` demount;
+  `contracts.ts` profileSchema thinned + `paymentSchema`/`Payment` removed;
+  `openapi.yaml` re-frozen leaner (3 paths + 3 schemas + webhookHmac +
+  description). Commit `200a8c3`, 9 files, +3/−858.
+- **Bug/error hit:** Baseline ci already RED (3 fails) BEFORE demolition —
+  falsifying S-11's "CODIFY-2 → api-ci-green" premise.
+- **Root cause:** api-ci red is the academy-schema-vs-certified-schema fork
+  (consents/escalations/assessments/enrollments/gamification), NOT the
+  payment surface. `force-rebuild-schema.ts` was the rogue rebuild of that
+  very fork — DROP-and-rebuild contradicting migrations-as-SSoT.
+- **Fix:** Excise payments cleanly; re-freeze contract so drift-gate reconciles;
+  home the schema fork to Phase-1 WIRE, not papered over in code.
+- **Pattern/lesson:** A resume pointer's stated end-condition ("→ green") is a
+  HYPOTHESIS until the baseline is run. Capturing baseline-before-write
+  separated "what I introduced" from "what was already broken" — and
+  re-scoped what "Phase-0 done for api" honestly means (floor: build +
+  governance gates green; residual reds homed, armed-pending).
+- **Decision/disposition:** Phase-0 api bar corrected from "fully green" to
+  "build/lint/typecheck + governance gates green, residual homed."
+  Founder-surfaced as a logic/vision check (decided by Brain, not escalated).
+- **Commit:** `200a8c3` (edu-os-api, LOCAL)
+
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -251,6 +277,7 @@ related:
 ## Changelog
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.6 | 2026-06-24 | **CODIFY-2 Tier-1 entry** — B2C payment excision (ADR-P004 §5, `200a8c3`, edu-os-api). Baseline-ci-was-already-red lesson ("→ green" is a hypothesis) + Phase-0 api bar corrected. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
