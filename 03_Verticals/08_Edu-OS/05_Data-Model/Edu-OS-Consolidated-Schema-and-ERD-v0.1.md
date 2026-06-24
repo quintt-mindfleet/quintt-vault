@@ -2,8 +2,8 @@
 title: "Edu OS — Consolidated Schema & ERD"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -48,7 +48,7 @@ is sourced from `memberships` + server-controlled `app_metadata` only (deployed-
 ## §3 — BUILT Entity Model (8 classes, 27 tables — target = SPEC-DM-001)
 Notation: `table(key columns…)` — note. ⚠ marks a live-deployment divergence detailed in §10.
 
-**C1 · Tenant & Identity** — `tenants(id, name, created_at)` · `users(id, auth_uid, email_pseudonym, created_at)` ⚠ *role enum removed → `memberships` (§4)* · `enrollments(id, tenant_id, user_id, program, status, enrolled_at)` — program ∈ foundations|practitioner|builder; status onboarding_complete→pending_payment→active→completed · `consents(id, tenant_id, user_id, consent_type, action, basis, policy_version, created_at)` — **event-log**, action ∈ grant|withdraw, append-only, current = latest per (user, consent_type); consent_type ∈ personalization|comms|governed_record ⚠ *deployed has `dpdpa_consents` boolean* · `assessor_certifications(id, tenant_id, user_id, assessor_code, status, certified_at)` — status ∈ active|suspended|revoked.
+**C1 · Tenant & Identity** — `tenants(id, name, created_at)` · `users(id, auth_uid, email_pseudonym, created_at)` ⚠ *role enum removed → `memberships` (§4)* · `enrollments(id, tenant_id, user_id, program, status, enrolled_at)` — program ∈ foundations|practitioner|builder; status active→completed (B2C states `onboarding_complete`/`pending_payment` removed per ADR-P004 D6; `enrollments` is the institutional rostering record, not a B2C purchase flow) · `consents(id, tenant_id, user_id, consent_type, action, basis, policy_version, created_at)` — **event-log**, action ∈ grant|withdraw, append-only, current = latest per (user, consent_type); consent_type ∈ personalization|comms|governed_record ⚠ *deployed has `dpdpa_consents` boolean* · `assessor_certifications(id, tenant_id, user_id, assessor_code, status, certified_at)` — status ∈ active|suspended|revoked.
 
 **C2 · Curriculum** — `modules(id, tenant_id, title, order_index, content_ref)` · `lessons(id, tenant_id, module_id→modules, title, order_index, content_ref)` · `assessment_items(item_id, tenant_id, chapter_id, section_ref, type, question_text, options, correct_option, canonical_answer, difficulty, bloom_level, agent_scope:'internal-exclude')` — APPARATUS; never indexed in pgvector · `rubrics(id, tenant_id, program, criteria, weights, version, status)`.
 
@@ -62,7 +62,7 @@ Notation: `table(key columns…)` — note. ⚠ marks a live-deployment divergen
 
 **C7 · Assessor** — `capstone_submissions(id, tenant_id, student_id, rubric_id→rubrics, artifact_url, version)` · `viva_records(id, submission_id→capstone_submissions, audio_url, duration_seconds)` — IMMUTABLE · `assessor_assignments(id, tenant_id, …)` · `placement_outcomes(id, tenant_id, …)` — *(full columns → R23).*
 
-**C8 · Student Data / Onboarding** — `profiles(id→users, tenant_id, first_name?, last_name?, dob)` — **`FRESH`: `dob`/age added** (ADR-P002 §8 age-gate) ⚠ *deployed `profiles` has no dob; orphan `student_profile` ALTER exists* · `signals(id, tenant_id, consent_id→consents, key, value)` — comprehension-only; **no behavioural inference** (Locked #2) ⚠ *deployed `consent_id`→`dpdpa_consents`* · `payments(id, tenant_id, user_id, amount_cents, currency, status, provider_reference)` — status ∈ pending|succeeded|failed|refunded.
+**C8 · Student Data / Onboarding** — `profiles(id→users, tenant_id, first_name?, last_name?, dob)` — **`FRESH`: `dob`/age added** (ADR-P002 §8 age-gate) ⚠ *deployed `profiles` has no dob; orphan `student_profile` ALTER exists* · `signals(id, tenant_id, consent_id→consents, key, value)` — comprehension-only; **no behavioural inference** (Locked #2) ⚠ *deployed `consent_id`→`dpdpa_consents`* · **`payments` table VOID** (ADR-P004 D6 — B2C/Razorpay surface; target-only, never deployed → no migration; if a `payments` table exists in any environment it drops in R23 M10 cleanup)
 
 ## §4 — Authorization Tables (`FRESH` — ADR-P002 §5 instantiated)
 - `memberships(id, user_id, tenant_id, role, status, created_at)` — **replaces `users.role`**; one row per (user, tenant, role); role ∈ student|faculty|institution-admin|registrar|HOD|counsellor-mentor|guardian. Tenant from here + `app_metadata` only.
@@ -121,6 +121,8 @@ bespoke per-table policies). Policy SQL → R22.
 | `profiles.dob`; no orphan | no `dob`; orphan `student_profile` ALTER | R23 add dob; resolve orphan |
 | authz tables (§4) | none built | R23 build (FRESH) |
 
+> **ADR-P004 conformance (not deployed-delta):** the `payments` table is VOID (removed from §3 C8) and `enrollments.status` drops its B2C states (`onboarding_complete`/`pending_payment`) — both per ADR-P004 D6. These are target-model changes, not deployed-vs-target divergences; the orphan `student_profile` row above is resolved as void B2C dead code in R23 M10 (thin `profiles` is canonical).
+
 ## §11 — BUILT vs FRESH map
 | Element | BUILT | FRESH |
 |---|---|---|
@@ -139,10 +141,11 @@ Depends on: R09 (data plane), ADR-P002 (authz), ADR-P001 (fiduciary), R10 (audit
 
 ## §13 — Open Flags
 - `reachable_scope_mv` refresh strategy → R22.
-- Orphan `student_profile` migration and the `profiles`/`student_profile` naming must be resolved in R23.
+- Orphan `student_profile` migration is **void B2C dead code** (ADR-P004 D2/D6): R23 M10 drops the orphan ALTER; thin `profiles` (C8) is canonical. No `student_profile`↔`profiles` data migration — the orphan targets a table that does not exist in target.
 - Full column-level DDL for the assessor set (`assessor_assignments`, `placement_outcomes`) and per-table constraints → R23.
 
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-surface excision (D6). Removed the `payments` table from §3 C8 (B2C/Razorpay; target-only, never deployed). Stripped the B2C states `onboarding_complete`/`pending_payment` from `enrollments.status` — the table is the institutional rostering record. §10/§13: the orphan `student_profile` ALTER reclassified as void B2C dead code (R23 M10 drops it; thin `profiles` canonical) — not a naming reconciliation. `certificates` (C3) and `capstone_submissions` (C7) retained (D4 fork-B / D7). Patch-bump (locked-doc, Authoring-Protocol §8); R21's annotate-don't-resolve invariant preserved — divergence resolution stays in R23. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Edu OS consolidated target schema. BUILT 27-table / 8-class substrate restated from canonical SPEC-DM-001 (baseline ruling); FRESH authorization tables instantiated from ADR-P002 §5 (memberships/skill_grants/org_units/scope_bindings/guardianships/teaching_assignments + reachable_scope_mv + regenerated helpers); FRESH child-data + consent event-ledger, government aggregate channel + DP-budget, cross-domain hash-chained audit; RLS class map (8 BUILT + 3 FRESH → ~4 shapes); deployed-delta register routed to R23/R28; persona-extension pattern defers P2–P5 tables to R16–R19. | Founder (AG) — drafted with Chief Product Architect |
