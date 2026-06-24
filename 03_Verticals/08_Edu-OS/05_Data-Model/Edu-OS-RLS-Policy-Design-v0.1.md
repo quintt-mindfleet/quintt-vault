@@ -2,8 +2,8 @@
 title: "Edu OS — RLS Policy Design"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -98,7 +98,7 @@ USING (
 | R21 class | Tables | Shape(s) |
 |---|---|---|
 | TENANT-READ | tenants, modules, lessons, rubrics | S1 (read); S4 (admin write) |
-| STUDENT-SELF | users, enrollments, consents, progress, assessment_attempts, completions, certificates, sessions, gamification_events, profiles, signals, payments | S2 |
+| STUDENT-SELF | users, enrollments, consents, progress, assessment_attempts, completions, certificates, sessions, gamification_events, profiles, signals | S2 |
 | APPEND-ONLY | audit_log, command_read_log, govt_release_log | S3 |
 | APPARATUS | assessment_items, rubrics (write) | S4 (service-role) |
 | VECTOR | chunks | S1 + `agent_scope` hard filter (build-time gate) |
@@ -144,4 +144,5 @@ inherit a shape).
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (§6). Removed `payments` from the STUDENT-SELF table→shape assignment (table VOID per D6; R21 v0.1.1). `certificates` retained in STUDENT-SELF and the child-data comprehension-only overlay (D4 fork-B). Single-row edit; the ~4 shape templates, helpers, overlays, and the deployed 44→4 collapse are unaffected. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Edu OS RLS policy design. Enforcement posture (FORCE RLS, deny-by-default, user_metadata fallback removed); regenerated helper layer; the four stereotyped shape templates (tenant-read / self-or-elevated / append-only / service-role) with parameterized SQL; FRESH overlays (scope-bound SBAC, relationship ReBAC→RLS, child-data comprehension-only, government aggregate); table→shape assignment matrix; indexing/perf requirements incl. materialised reachable-scope set; deployed 44→~4 collapse routed to R23/R28. Skill (app/API) and Capability (service boundary) explicitly out of RLS. | Founder (AG) — drafted with Chief Product Architect |
