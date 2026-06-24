@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — B2C-Surface Excision (Institutional-Subject Conformance)"
 type: vertical-adr
-status: living
-version: v0.2
+status: locked
+version: v0.3
 last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -58,27 +58,32 @@ The institution is the subject and the tenant (confirmed). The following disposi
 | D4 | Completion certificate | **B2C coupling VOID; institution-issued record RETAINED (reframed)** | The B2C *product* — paid, self-service, Quintuple-as-issuer — is void (the payment-gate and self-onboarding path are removed). An **institution-issued completion record** to a rostered student is **retained**, reframed: operational/factual (same governance class as `completions`), institution-as-issuer (R14 §6), NEP/accreditation-aligned; not a profiling surface and outside the intelligence line. Distinct from D5 (governance certification). |
 | D5 | Governance / institutional certification (go-live gate) | **STAYS** | A **distinct** concept (the council/minister certification). Must not be swept up with D4. |
 | D6 | B2C enrolment + payment (Razorpay / `payments`) | **VOID** (technical surface) | Deleted from the target design now. **How institutions procure** is a commercial-model question, deferred to Stage-4 (out of vault scope). Do not invent institutional commerce in code. |
-| D7 | Capstone | **STAYS, RE-GRAINED** | To the student **work-submission** lane (project / assignment / homework / workshop / any artifact) + teacher verification/validation. `ai_use_disclosure` is **r## 4. Conforming Amendments (the cascade)
+| D7 | Capstone | **STAYS, RE-GRAINED** | To the student **work-submission** lane (project / assignment / homework / workshop / any artifact) + teacher verification/validation. `ai_use_disclosure` is **retained** as an academic-integrity governance artifact. |
+| D8 | P5 admissions enrolment / lifecycle | **CONFIRMED institutional** | The application -> enrolment -> exit lifecycle (R03 P5) is institutional and **stays** — it is **not** the voided B2C payment-enrolment (D6). Decompose-the-void: do not conflate. |
+| D9 | Persona-1 | **= institution-rostered student** | MindFleet Academy was the B2C substrate the code came from; Persona-1 is the rostered student within the institution. |
+
+## 4. Conforming Amendments (the cascade)
 
 This ADR is the root the following edits cite. Each is a separate, assert-gated unit; each is read verbatim (STEP-0) before its write. **No edit re-decides; each conforms a doc to D1-D9.** Sequence leads with the R21+R23 api-ci unblock (the institutional subject is already locked upstream, so data-layer conformance need not wait on scope/spec edits).
 
-| Order | Doc | Conformance |
-|---|---|---|
-| 1 | **R21 Schema** | Void `payments` (C8); strip B2C states (`onboarding_complete`/`pending_payment`) from the `enrollments` status enum (the table stays — it is the rostering record); rule thin **`profiles`** canonical + void the academy onboarding columns (resolves §10 divergence — **the api-ci unblock**). `certificates` and `capstone_submissions` tables **retained** (D4 fork-B / D7). |
-| 2 | **R23 Migration** | Drop-`payments` / strip-enrollment-B2C-states / `profiles`-reconciliation migrations + ordering. No certificate drop (D4 retains). |
-| 3 | R03 Scope Map | Re-grain `capstone` -> work-submission; confirm the P1 `certificate` is institution-issued, not B2C (D4); confirm P5 institutional (D8). |
-| 4 | R13 Learning-Experience | Reframe the B2C learning state-machine (`account -> onboarding -> plan -> enrollment -> payment -> active`) to institutional rostering + course-enrollment; strip the self-service/payment path (D2/D6). |
-| 5 | R22 RLS | `STUDENT-SELF` policy class: drop `payments`; `certificates` retained. |
-| 6 | R24 Contracts | C1: void payment + self-onboarding routes; reframe the certificate route to institution-issued (D4); re-grain capstone routes. |
-| 7 | R11 Assessment, R14 Gamification-Viva-Capstone | Reframe certificate issuer to institution-as-issuer + strip the B2C payment-gate (D4); re-grain capstone (D7). Remediation, viva, anti-piracy unaffected. |
-| 8 | R19 P5 Admissions | Confirm institutional lifecycle (no void) (D8). |
-| 9 | R28 Refactor-Plan + R29 Fresh-Build-Guide | Disposition deltas: `payments` KEEP -> VOID; `certificates` KEEP -> retain-reframe; capstone re-grain; enrollment-status strip. R33 build-disposition deltas reconcile here. |
+**Executed 2026-06-24 (this session); each row its own assert-gated, sha-pinned, STEP-0-verbatim commit.**
+
+| Order | Doc | Conformance | Commit |
+|---|---|---|---|
+| 1 | R21 Schema | Voided `payments` (C8); stripped B2C `enrollments.status` states; ruled thin `profiles` canonical + voided academy onboarding columns (the api-ci unblock); `certificates`/`capstone_submissions` retained (D4 fork-B / D7). | `7686b9b` |
+| 2 | R23 Migration | M10 orphan `student_profile` = void dead code + payments-drop safeguard; M2 enrollment-state reconcile. No certificate drop. | `e4e975e` |
+| 3 | R03 Scope Map | P1 `capstone` -> work-submission; `certificate` -> institution-issued (D4); P5 confirmed institutional (D8). | `888d0e2` |
+| 4 | R24 Contracts | C1: `payments` VOID; `profile` thin-institutional (B2C self-onboarding fields excluded); `certificate` institution-issued. | `4e5cb38` |
+| 5 | R13 Learning-Experience | State machine -> `rostered -> enrolled -> active -> completed`; B2C `account`/`plan`/`payment` void; `governed_record`+guardian-consent activation gate retained (re-attributed institutional). | `246f70b` |
+| 6 | R22 RLS | STUDENT-SELF policy class: dropped `payments`; `certificates` retained. | `804c4f4` |
+| 7 | R14 Gamification-Viva-Capstone | `capstone` re-grained to the work-submission lane + teacher verify, `ai_use_disclosure` retained (D7); certificate B2C-residue fixed, institution-as-issuer (D4 fork-B). **R11 Assessment: verified no-op** (delegates issuance to R14; already conformant). | `1be77b9` |
+| 8 | R19 P5 Admissions | **Verified no-op** — P5 already institutional (D8); state machine `prospect->applicant->admitted->enrolled->active->completed`, zero B2C residue. | (no-op) |
+| 9a | R28 Refactor-Plan | `payments` deployed surface tagged VOID (CODIFY-2 demolition, D6); orphan `student_profile` REBUILD/cleanup -> VOID/drop; api `auth.ts` fabricated-tenant fallback named for M3 removal (see §5). | `1b77abf` |
+| 9b | R29 Fresh-Build-Guide | Coverage check: `payments` KEEP -> VOID (load-bearing); `certificates`/`enrollments`/`capstone_submissions` KEEP annotated (D4/D6/D7). R28/R29 coverage agree post-excision. | `4028e90` |
 
 **Verified no-op (STEP-0, 2026-06-24):** R02 (sha `53173b3c...`) and R04 (sha `b9ad3803...`) carry zero B2C tokens — vision and glossary were authored institution-first; struck from the cascade. **Retained, verify-only:** R15, ADR-P002 §8, R26 reference `certificates` in the guardian comprehension-only read scope — retained under D4 fork-B, no edit. The R21+R23 edits (orders 1-2) release the stuck api lane; the `edu-os-api` reconciliation may proceed in parallel once they land. The residency Tier-A/Tier-B refinement is a **separate** data-governance decision (an ADR-P001 amendment + R09 §9 edit), not part of this excision.
 
-osition deltas: voided surfaces flip KEEP/WIRE -> VOID/DELETE; R33 build-disposition deltas reconcile here. |
 
-The R21 + R23 edits (order 3–4) are the two that release the stuck api lane; the `edu-os-api` reconciliation may proceed in parallel once they land. The residency Tier-A/Tier-B refinement is a **separate** data-governance decision (an ADR-P001 amendment + R09 §9 edit), not part of this excision. Docs not listed are unaffected — the institutional subject already holds in them.
 
 ## 5. Consequences
 
@@ -86,7 +91,9 @@ The R21 + R23 edits (order 3–4) are the two that release the stuck api lane; t
 - **Unblocks Stage-3.** Resolves the `student_profile ↔ profiles` divergence holding the api contract gate red (R21 §10 — ruled, not deferred).
 - **Defers, does not decide, commerce.** Institutional procurement is a Stage-4 commercial question; no institutional-commerce surface is invented in code here.
 - **Substrate untouched.** The `academy-*` reference repos remain the Phase-1 substrate; excision is a target-design ruling.
-- **Cascade obligation.** Until the §4 cascade lands, the scope/data/contract layer is internally inconsistent with this ADR; the conforming edits close that gap, and this ADR promotes to `locked` when they complete.
+- **Cascade complete; ADR locked.** The §4 cascade landed in full (9 orders, 10 documents, 2026-06-24); the scope/data/contract/plan layers are now internally consistent with this ADR. Promoted to `locked`.
+- **Code-execution tail.** The design ruling has a code tail in `edu-os-api`: **CODIFY-1 done** (profile surface conformed to thin institutional `profiles`, B2C onboarding/email/quiz fields dropped, keyed on `id`) — local, ci-green for its scope. **CODIFY-2 mandated** (R28 §3): demolish the deployed `payments`/Razorpay/webhook surface + `force-rebuild-schema.ts`, strip the fat `profileSchema`; unblocked by orders 4/9. api-ci-green (full) depends on CODIFY-2 + the M3 fix below.
+- **Execution-discovered isolation finding (M3, security-critical).** CODIFY-1 surfaced a hardcoded fabricated-tenant fallback in the api `auth.ts` (assigns a default tenant when a JWT carries none) — a code path that fabricates the fiduciary boundary this product is sold on. It is the api-side instance of the platform `user_metadata.tenant_id` isolation-hole already mandated for closure (R28 §3, M3). Both surfaces close at M3 (Phase-1, security-critical); synthetic-data-only until then. Named in R28, carried as an R36 lesson (a deployed path violating an already-ruled design line, normalized as 'default-tenant design').
 
 ## 6. Alternatives Considered
 
@@ -112,5 +119,6 @@ This ADR is `living` while its §4 cascade is in flight; it increments in place 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-06-24 | **Cascade complete; ADR LOCKED.** §4 rewritten to the executed 9-order sequence with real commit hashes (`7686b9b`-`4028e90`); R11/R19 recorded as verified no-ops; R02/R04 the earlier no-ops. §5: CODIFY-1-done / CODIFY-2-mandated tail + the M3 api `auth.ts` fabricated-tenant-fallback isolation finding recorded. **Repaired a v0.2 (`5be8b20`) authoring corruption discovered at lock-time:** the §3 decision table had D7 truncated mid-row and fused to the §4 header, and **D8 (P5-institutional) + D9 (Persona-1 = institution-rostered student) were erased**; both recovered byte-exact from the v0.1 blob (`3052f81`) and restored (live fork-B D4 preserved, not regressed); two stale old-§4 fragments removed. status living -> locked (§9). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-24 | Cascade scope corrected from STEP-0 verbatim reads (founder-ruled, fork-B). D4 refined: the B2C certificate *coupling* (paid, self-service, Quintuple-as-issuer) is VOID, but an institution-issued completion record is RETAINED, reframed (operational/factual, same class as `completions`, institution-as-issuer per R14 §6) — not a blanket void. §4 re-sequenced to lead with the R21+R23 api-ci unblock; added R13 (B2C learning state-machine reframe), R22 (STUDENT-SELF `payments` drop), R29 (Fresh-Build dispositions); R02/R04 struck as verified no-ops (zero B2C tokens); R15/ADR-P002 §8/R26 certificate read-scope retained (verify-only). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-24 | Initial. Rules the B2C-surface excision and conforms scope/data layers to the locked institution-as-subject model (R02, ADR-P002). Dispositions D1–D9 (founder-ratified, S-10): self-onboarding / certificate / B2C-payment VOID; student-as-rostered, governance-certification, P5-enrolment STAY; capstone RE-GRAINED to work-submission. Names the conforming cascade (§4); the R21+R23 edits are the api-ci unblock. Authored as the Stage-3 feasibility-reconciliation decision root. Register transition R37 planned->living (PMO v0.48). | Founder (AG) — with Chief Product Architect |
