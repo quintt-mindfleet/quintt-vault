@@ -2,8 +2,8 @@
 title: "Edu OS — Fresh-Build Guide"
 type: vertical-kb
 status: locked
-version: v0.1.1
-last_updated: 2026-06-24
+version: v0.1.2
+last_updated: 2026-06-26
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -143,11 +143,16 @@ Derived: `org_units`(hierarchy) ⋈ `scope_bindings` ⋈ `teaching_assignments`.
 **Above-RLS aggregate views** (R21 §6) — the de-identified, aggregate-only views feeding the government channel (moat Layer-1). SECURITY-restricted views that compute aggregates only (no individual rows), enforce the k-anonymity floor (suppress sub-k cells), and draw from `dp_budget`; every release writes `govt_release_log`. The sole cross-tenant aggregate-release path. Not base tables — definitions per ADR-P001.
 
 ### 4.4 Learning-State (M5)
-**`assessment_attempts`** (RLS S3 append-only) — per-attempt ledger (R11; absent in deployed).
-`user_id uuid NOT NULL → users(id)`; `assessment_item_id uuid → assessment_items(id)`; `concept_ref text NOT NULL`; `attempt_number int NOT NULL`; `score numeric`; `passed boolean`; `responses jsonb` (server-scored); `occurred_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE. idx (`tenant_id`,`user_id`,`concept_ref`),(`occurred_at`). Read: student own + teacher in-scope + compliance.
+**`assessment_items`** (baseline academy table, 0003 — NOT FRESH; pin only) — the M5 amendment adds one column: `section_ref text` (nullable; concept-tag per AR-D1; added 0039, idx `assessment_items_section_idx`). Built shape: PK `id`; `lesson_id uuid NOT NULL → lessons(id)`; `type text` CHECK ∈ {multiple-choice,code,open-response}; `question text`; `answer_schema jsonb`. No `tenant_id` column — tenant-scoped transitively via `lesson_id → lessons`. Listed here for the concept-linkage only; full DDL is baseline, not this inventory's to own.
 
-**`completions`** (RLS S2) — concept/module completion (R11/R13).
-`user_id uuid NOT NULL → users(id)`; `module_id uuid → modules(id)`; `concept_ref text`; `completion_type text NOT NULL` ∈ {concept,module}; `mastery_state text`; `completed_at timestamptz NOT NULL DEFAULT now()`. idx (`tenant_id`,`user_id`,`module_id`).
+**`assessment_attempts`** (RLS append-only; built 0039) — per-attempt ledger (R11; absent in deployed).
+PK `id uuid`; `tenant_id uuid NOT NULL → tenants(id)`; `student_id uuid NOT NULL → users(id)`; `assessment_item_id uuid → assessment_items(id)` (nullable, FK ON DELETE SET NULL — attempt survives item deletion); `section_ref text NOT NULL`; `attempt_number int NOT NULL`; `score numeric`; `passed boolean`; `responses jsonb` (server-scored); `occurred_at timestamptz NOT NULL DEFAULT now()`. No UPDATE/DELETE grant. idx `(tenant_id,student_id,section_ref)`,`(occurred_at)`. Read: `student_id=current_user_id() OR is_guardian_of(student_id) OR is_trainer() OR is_admin()`, tenant-scoped.
+
+**`concept_progress`** (RLS; built 0039–0042) — per-concept mastery cache (R13 §3).
+PK `(student_id, section_ref)` — natural key, no surrogate; `tenant_id uuid NOT NULL → tenants(id)`; `student_id uuid NOT NULL → users(id)`; `section_ref text NOT NULL`; `mastered boolean NOT NULL DEFAULT false`; `cycles_used int NOT NULL DEFAULT 0`; `status text NOT NULL DEFAULT 'pending'` CHECK ∈ {pending,remediating,mastered,escalated}; `updated_at timestamptz NOT NULL DEFAULT now()`. idx `(tenant_id,status)` (struggle/escalation scan). Mutable cache (no immutability trigger); UPSERT only via the `record_assessment_outcome()` DEFINER seam — not source of truth. Read: `student_id=current_user_id() OR is_guardian_of(student_id) OR is_trainer() OR is_admin()`, tenant-scoped.
+
+**`completions`** (RLS; built 0039) — concept/module completion (R11/R13).
+PK `id uuid`; `tenant_id uuid NOT NULL → tenants(id)`; `student_id uuid NOT NULL → users(id)`; `module_id uuid → modules(id)` (nullable); `section_ref text` (nullable — concept-level sets it, module-level uses `module_id`); `completion_type text NOT NULL` CHECK ∈ {concept,module}; `mastery_state text`; `completed_at timestamptz NOT NULL DEFAULT now()`. idx `(tenant_id,student_id,module_id)`. Read: same M5 read-scope (`student_id` self OR guardian OR trainer OR admin), tenant-scoped.
 
 ## §5 — Persona-Domain FRESH DDL (P2–P5)
 > Physical schema for the persona-domain entities defined at spec grain in R16–R19. Standard columns
@@ -221,6 +226,7 @@ Over `teaching_assignments` + authoring tables: `tenant_id`,`teacher_user_id`,`o
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.2 | 2026-06-26 | **§4.4 Learning-State (M5) — full built-reconcile to ground-truth** (STEP-0 verified vs migrations 0003/0039–0044 + live information_schema). Owed `concept_progress` + `assessment_items.section_ref` pin added (T-2.4/T-2.10 DOD-reconcile); in the same pass corrected design-grain drift the inventory carried since v0.1 — `user_id→student_id`, `concept_ref→section_ref` across all M5 entries (per the 0039 reconcile comment); `concept_progress` PK is natural `(student_id, section_ref)`, not `UNIQUE(tenant_id,user_id,concept_ref)`; `assessment_attempts`/`completions` carry surrogate PK `id`; `assessment_items` reduced to pin-only (baseline 0003, no `tenant_id`, tenant-scoped via `lesson_id`); read-scope corrected to include the `is_guardian_of` limb added by 0044 (M7). SSoT-honesty close: inventory now matches what governs, byte-for-byte. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (§2 coverage check). `payments` flipped **KEEP → VOID** (deployed B2C surface; demolished in CODIFY-2 per R28 §3, D6) — the load-bearing fix: the coverage check no longer instructs retention of a voided table. `certificates` KEEP annotated institution-issued completion record (D4 fork-B). `enrollments` KEEP annotated institutional rostering (B2C `pending_payment` void, D6). `capstone_submissions` KEEP annotated work-submission re-grain + `ai_use_disclosure` retained (D7). FRESH DDL (§3–§5) unaffected — no FRESH table carries B2C surface. R28/R29 coverage now agree post-excision. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 3/3: persona-domain FRESH DDL (P2–P5, §5) — locked decisions enforced structurally (ruling A, k-floor, human-decided admissions, boolean-not-score eligibility, no prediction column, consent-gated minimised applicant data). Resolved R28-completeness flag cleared. R29 complete (3/3 packets). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 2/3: core FRESH DDL — authz (M2), consent (M4), audit/governance (M6/M8), learning-state (M5) at design grain per §3; RLS shapes + regenerated helpers cross-referenced. Flags renumbered §4→§6 (§5 reserved for persona DDL, packet 3). | Founder (AG) — with Chief Product Architect |
