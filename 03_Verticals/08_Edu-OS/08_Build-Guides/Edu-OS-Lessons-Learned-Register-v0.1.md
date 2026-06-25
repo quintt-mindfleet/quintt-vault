@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.9
+version: v0.10
 last_updated: 2026-06-24
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -349,6 +349,35 @@ related:
 - **Commits:** hosted state (non-repo) — applied 0018→0025 atomically; local migrations unchanged (b69ebcb…0947c47).
 
 
+### T-2.10 — Curriculum-grain tables + chunks-EXTEND (platform 0026/0027/0028) [INTERIM — Phase-2]
+- **What was built:** chapters/sections/concepts + provenance/certification fields (0026); chunks EXTEND chapter_id (FK SET NULL)/section_ref/section_heading/search_vector/provenance (0027); search_vector re-issued as GENERATED ALWAYS AS to_tsvector STORED (0028).
+- **Bug/root cause:** 0027's search_vector was a plain tsvector column with NO writer → BM25 keyword retrieval matched zero rows silently.
+- **Fix:** 0028 dropped + re-added it as a STORED GENERATED column (self-maintaining; cannot drift from content).
+- **Pattern/lesson:** a non-generated tsvector is dead weight — it must be GENERATED or backfilled-and-triggered, or keyword search is a silent no-op. Forward-fix one migration later, never edit the prior.
+- **Commit:** platform 0026/0027/0028 (618ce8c, d690489).
+
+### T-2.7 — In-region embedding substrate + real retrieval WIRE (infra + tutor) [INTERIM — Phase-2]
+- **What was built:** a self-contained in-region offline embedding server (embed-server: FastAPI + sentence-transformers, nomic-embed-text-v1.5, 768-dim) fronted by the LiteLLM proxy; a FRESH query-time producer (embedding.service.ts) with the nomic search_query: prefix; controller wiring of vector‖keyword→RRF inside withTenantContext (RLS-scoped).
+- **Bugs/root causes (durable):** (1) **TEI 1.5 cannot serve NomicBert** — its Rust serde fabricates a duplicate max_position_embeddings key even from a strict-clean local config (proven: config dup-free on disk AND on HF; fails on local-path load). Not config-fixable — replaced with sentence-transformers (the model's reference loader, tolerant Python parser). (2) **trust_remote_code offline needs the SEPARATE custom-code repo** (nomic-bert-2048) staged too, with auto_map's repo-- prefix stripped and the .py co-located in the model snapshot — a naive weight-pull misses the modeling code, and offline mode then correctly refuses to fetch it. (3) **column mismatch** — vector/keyword services SELECTed chunk_id/document_id; the real chunks table has id/file_path. Mock chunks hid it; real retrieval surfaced it.
+- **Fixes:** embed-server (infra 615766a); weights+code staged into a gitignored volume with a PROVENANCE-NOTE recording both source commits + the auto_map edit; SQL aliases id as chunk_id / file_path as document_id (tutor a55f44a).
+- **Pattern/lesson:** residency forced self-hosting → self-hosting surfaced a hostile tool (TEI) → the pivot produced a STRONGER artifact (offline, no runtime network, deploy-portable to India) than the happy path would have. Absorbed-academy code carries schema assumptions the governed schema doesn't match — disposition-reconciliation re-runs at every absorbed-code boundary, not once.
+- **Commit:** infra 615766a; tutor a55f44a (+ d874efe wiring).
+
+### T-2.6 — Relay-owns-G2 finding + append_audit_log session-guard (tutor + platform 0029) [INTERIM — Phase-2]
+- **What was built:** tutor made side-effect-free (redundant self-audit + escalation removed); append_audit_log() hardened with a conditional session-binding guard + authenticated EXECUTE grant.
+- **Bug/root cause:** the full-stack relay turn hit "permission denied for function append_audit_log" — the function was EXECUTE-granted only to service_role (0013), but the relay calls it as authenticated (api rls.ts SET LOCAL ROLE). Deeper: the tutor was ALSO trying to audit, to a route (POST /v1/tutor/audit) that never existed — a vestigial academy double-write — while the api RELAY already owns G2 (audits the tutor response unconditionally) + G3.
+- **Fix:** removed the tutor's audit/escalation (relay is sole author); platform 0029 grants authenticated EXECUTE AND re-imposes tenant/user from session — but CONDITIONALLY (current_x() IS NOT NULL), so existing service_role callers (no JWT claims → NULL) are not regressed. Mirrors provision_profile (0025) discipline.
+- **Adversarially proven:** a session-matched call passes the guards to the INSERT; a forged-tenant call RAISE 42501 at the guard line. The audit trail itself is forge-proof.
+- **Pattern/lesson (HEADLINE):** when an api write hits permission-denied under RLS, the fix is route-through-DEFINER + re-impose-predicate, NOT a broad grant. A DEFINER granted to `authenticated` is a backdoor unless it re-imposes its predicate — and you must PROVE it with a deliberate cross-principal call (42501), never the happy path. The guard must be CONDITIONAL when multiple roles call the same DEFINER, or hardening one path regresses the other.
+- **Commit:** tutor a55f44a; platform 0029 (c33870d).
+
+### Tier-2 method lessons (S-16, INTERIM — Phase-2)
+- **set_config(..., is_local:=true) dies across auto-committed statements.** Testing a GUC-reading function (current_tenant_id, current_user_id, RLS predicates) via separate `docker exec psql` heredocs silently reads NULL → the guard never engages → the test proves nothing while looking like it ran. Wrap GUC-set + the call in ONE BEGIN/COMMIT. (False-green class — nearly read "guard broken" when the guard was never invoked.)
+- **After a docker restart, read `docker logs --since <restart>`, not `--tail`.** Stale crash lines print above the fresh boot; twice this window an old error at the top of the buffer read as the current failure while the success sat below it.
+- **`supabase` commands run from edu-os-platform ONLY.** Infra is a different CLI project with no database; running supabase there collides with / stops the platform project (tore down a good DB once).
+- **`psql` is not on the host — use `docker exec supabase_db_edu-os-platform psql`** for direct DB checks (the host binary is absent; this recurred all window).
+- **Brain-owned route discovery, not assumption.** Two turns lost to cur/route 404s from guessing endpoint paths (/tutor/turn vs /v1/tutor/turn; relay /v1/tutor/relay). Read server.ts mount + router paths before any live curl — the same read-don't-guess rule held for Codify, applied to Brain's own fixtures.
+
 ## Changelog
 | Version | Date | Change | Author |
 |---|---|---|---|
@@ -356,6 +385,7 @@ related:
 | v0.7 | 2026-06-24 | **Phase-0 gate promotion (S-12).** Tier-1: CODIFY-3 (cert excision 602ac5f) + CODIFY-4 (schema drop 3aff96a + hosted convergence) + T-0.3 swap-test (6f54d96) + T-0.4 tripwire (1d1a80d). Tier-2: 6 method lessons (inverse-guard-hosted, it.fails-vs-skip, invariant-true-before-asserting, baseline-before-demolition, explicit-path-staging-as-control, dod-reconcile-records-not-rewrites). Promoted at the Phase-0 gate alongside R33 T-0.0…T-0.6 flips. | Founder (AG) — with Chief Product Architect |
 | v0.8 | 2026-06-24 | **S-13 Phase-1 build progress.** Tier-1: T-1.1/T-1.2 (DEFINER-mediation over zero-grant authz tables — 6 helpers, R22 model proven) + T-1.3 (vocabulary defect — ADR-P002 locked vocab violated, corrected forward-only) + T-1.4 (three-limb forge closure — platform was the third repo). Tier-2: 3 method lessons (author-against-locked-vault, SET-ROLE-probe-reveals-owner-bypass, absorbed-code-duplicates-governed-tables-weaker). NO gate flip — Phase-1 rows stay `planned`. | Founder (AG) — with Chief Product Architect |
 | v0.9 | 2026-06-25 | **Phase-1 gate promotion (S-15).** Tier-1: T-1.5 (RLS-enforcement flip + shadow reconciliation + provision_profile DEFINER seam 0025 — HEADLINE lesson: read-the-disposition-first / DEFINER-seam-over-grant, the five-oscillation profiles saga) + T-1.4 hosted (atomic 0018→0025 Mumbai convergence, forge-vector closure, RLS isolation PROOF_OK on real hosted data). Promoted at the Phase-1 gate alongside R33 T-1.1…T-1.5 flips. | Founder (AG) — with Chief Product Architect |
+| v0.10 | 2026-06-25 | **S-16 Phase-2 build progress (INTERIM — no gate flip; Phase-2 rows stay `planned`).** Tier-1: T-2.10 (curriculum grain + search_vector STORED-GENERATED forward-fix), T-2.7 (in-region embed substrate — TEI-incompatible-with-NomicBert + trust_remote_code-offline-needs-code-repo + absorbed-schema-column-mismatch; the embedding marathon), T-2.6 (relay-owns-G2 + append_audit_log conditional session-guard, adversarially forge-proven). Tier-2: 5 method lessons (set_config-local-dies-across-statements, docker-logs-since-not-tail, supabase-from-platform-only, psql-via-docker-exec, brain-reads-routes-not-guesses). Interim segment — consolidated + promoted at the Phase-2 gate alongside R33 T-2.x flips. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-23 | Register created + seeded from S-02 (Tier-1: T-0.3, T-0.4, sovereignty closure; Tier-2: 6 method lessons). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-23 | Appended from S-04 (Tier-1: T-0.5 drift, audit/escalation re-align, T-0.2 Half-2 pgvector parity; Tier-2: 4 method lessons incl. managed-parity + RAW-read). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
