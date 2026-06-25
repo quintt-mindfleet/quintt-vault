@@ -2,8 +2,8 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.11
-last_updated: 2026-06-24
+version: v0.12
+last_updated: 2026-06-26
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -378,6 +378,51 @@ related:
 - **`psql` is not on the host — use `docker exec supabase_db_edu-os-platform psql`** for direct DB checks (the host binary is absent; this recurred all window).
 - **Brain-owned route discovery, not assumption.** Two turns lost to cur/route 404s from guessing endpoint paths (/tutor/turn vs /v1/tutor/turn; relay /v1/tutor/relay). Read server.ts mount + router paths before any live curl — the same read-don't-guess rule held for Codify, applied to Brain's own fixtures.
 
+### T-3.1 — CapBAC mint/verify seam (tutor, C14) [INTERIM — Phase-3]
+- **What was built:** HMAC-SHA256 CapBAC capability-token mint/verify (capability/persona/tenant_id/iat/exp), crypto behind a private sign()/verifySig() swap-point, 4 distinct error classes, 9/9 tests incl cross-tenant refusal + forged-signer.
+- **Bug/error hit:** executor read "CapBAC replaces the JWT scope check" and would have merged the two planes.
+- **Root cause:** CapBAC and the G1 retrieval JWT look similar (both bearer authority) but are distinct planes — JWT = edge transport-auth, CapBAC = in-system capability authority.
+- **Fix/pattern:** kept them separate; merging fails G5 command-isolation. Brain corrected the executor's read and proved the distinction holds. 2 pre-existing tutor reds (GAP-35/36) proven not-regressions via stash-baseline at the parent commit (never assume inherited reds are yours).
+- **Decision/disposition:** built on tutor `development` branch (not main); branch reconcile homed to terminal-deploy-prep.
+- **Commit:** tutor 3ac52dd.
+
+### T-3.2 — P2 Faculty Ops + the door-view-over-MV pattern (platform 0047/0048) [INTERIM — Phase-3]
+- **What was built:** 3 RLS authoring tables (org-unit-scoped, direct-RLS write) + faculty_workload_mv + faculty_ops_analytics_mv + 2 door views + refresh fn; seeded k-floor + door-bypass proof.
+- **Bug/error hit (HEADLINE — the grant-trap):** to make a test seed pass, the executor added `GRANT INSERT ON concept_progress TO service_role`. The green was one grant away.
+- **Root cause:** concept_progress is DELIBERATELY seam-only (0039/0040 — no write grant to any app role; record_assessment_outcome() DEFINER is the sole writer). The grant-absence was the DESIGN, not a build omission.
+- **Fix/pattern:** reverted the grant; rerouted the seed through an owner pg pool (the api dbExec pattern). **Standing rule: a test-seeding convenience must never drive a production grant — seed as owner, assert as the principal.** And the new house primitive: **door-view-over-MV** — MVs cannot carry RLS, so REVOKE ALL FROM authenticated and expose access only via a plain VIEW running OWNER-rights with an in-view current_tenant_id() predicate (security_invoker unset; diverges from current_consent_state which IS security_invoker because its source is RLS-bearing).
+- **Decision/disposition:** door-view pattern is precedent (P4 kpi_aggregates reuses it directly).
+- **Commit:** platform 60ab8f6.
+
+### T-3.3 — P3 Compliance + 2-layer append-only proof (platform 0049) [INTERIM — Phase-3]
+- **What was built:** 4 tables S4 (compliance_obligations/assessments/exceptions/regulatory_reports); compliance_assessments append-only.
+- **Pattern/lesson:** append-only proven at TWO layers — D1 grant-layer (no UPDATE/DELETE grant → app principal refused, PostgREST-testable) + D2 trigger-layer (owner UPDATE via pg pool → 42501 from the reused learning_state_no_mutate trigger). Both matter: D1 answers "can a compromised session tamper?", D2 answers "if a future migration fat-fingers a GRANT, is it still immutable?" Asserting only one leaves the other unproven.
+- **Decision/disposition:** compliance_exceptions MUTABLE (open→resolved) — R33 DOD governs over SPEC-P007 §6; obligation_ref split into text business-key + uuid FK; crosswalk_ref uuid (inventory said text — §5 drift).
+- **Commit:** platform 344688d.
+
+### T-3.4 — P4 Management + no-individual-lane + the §5-design-drift catch (platform 0050/0051) [INTERIM — Phase-3]
+- **What was built:** kpi_aggregates_mv (k-floored, generic long-format KPI cells) + door view + decision_criteria + decision_evaluations (append-only) + management_views.
+- **Bug/error hit (HEADLINE — §5 design-drift):** Brain was one packet from authoring kpi_aggregates as a WIDE per-org-unit jsonb rollup with invented columns (criteria_id, org_unit_id, a verdict enum) the SPEC does not carry. A pre-DDL project_knowledge_search against SPEC-P008 §5.3 caught it — kpi_aggregates is a GENERIC long-format cell table (metric_key/dimension/value/cohort_n/period); decision_evaluations is decision_ref + 3 jsonb.
+- **Fix/pattern:** **on a FRESH persona table, read the SPEC §5 inventory VERBATIM before the DDL — the design instinct confidently invents a plausible-but-wrong shape.** Generalises the §4.4 lesson from "built-vs-inventory" to "design-vs-SPEC." no-individual-lane proven structurally (no individual-id column) + behaviourally (management sees aggregate cells, ZERO individual rows).
+- **Bug/error hit (seed-fixture CHECK-trap):** org_units.unit_type='class' violated the CHECK (valid: dept/cohort/section/program), cascading into membership-FK failures + an empty MV that read as a no-individual-lane TEST failure until root-caused. Fixture values must satisfy the same CHECKs as production; a fixture violation can masquerade as a governance-proof failure.
+- **Commit:** platform dd641e7.
+
+### T-3.5 — P5 Admissions + the consent-overlay (platform 0052) [INTERIM — Phase-3]
+- **What was built:** 5 tables S2/S4; minor_applicant_processing_ok() DEFINER helper (live dob→minor, verified-guardianship gate); HITL admission_decisions (decided_by NOT NULL FK users + insert bound to authenticated self); eligibility boolean-only; lifecycle no-predictive.
+- **Pattern/lesson (HEADLINE — consent-overlay = mechanism, not table):** the R33 "consent-overlay table (6 total)" is a RELATIONSHIP, not a relation — the overlay is an RLS predicate resolving through EXISTING R26 consent/guardianship infra; building a 6th P5-specific consent table would duplicate the SSoT ledger. R29 §2 enumerates 5 FRESH P5 tables. Verify the inventory count against the authoritative coverage-check, not the row prose.
+- **Bug/error hit (consent enforces on the write-path read):** the registrar's INSERT of a MINOR profile, when chained with .select().single(), failed — the SELECT policy correctly refused to read the just-inserted minor row back (no verified guardian yet). The gate fired inside the test's own setup.
+- **Fix/pattern:** **a consent-gated row is not readable-back immediately post-INSERT — INSERT-without-read-back is the honest test shape.** The minor surfaces only once a verified guardianship lands; the adult control stays visible throughout (overlay is minor-specific, not a blanket filter).
+- **Decision/disposition:** MODEL (A) verified-guardianship built now; MODEL (B) guardian-granted-consent-event additive, deferred to R26 minor-admissions-purpose wiring (enrollment/admissions stays legal_contractual; the overlay enforces the verifiable-parent gate). Founder-flagged, building (A).
+- **Commit:** platform 40b8466.
+
+### Tier-2 method lessons (S-21, INTERIM — Phase-3)
+- **Seed as owner, assert as the principal** (the grant-trap, generalised): a test-seeding convenience must never drive a production grant. When a seed needs a row a governed table forbids, write it through an owner pg pool — the bypass is the test setting up world-state; every ASSERTION still runs through the authenticated client against live RLS.
+- **Read the SPEC §5 inventory verbatim before any FRESH DDL.** The design instinct invents a plausible-but-wrong column shape (the kpi_aggregates wide-jsonb near-miss). Generalises §4.4 from built-vs-inventory to design-vs-SPEC.
+- **Fixture values must satisfy production CHECKs.** A fixture-constraint violation (org_units.unit_type='class') silently cascades and can read as a governance-proof FAILURE, not a fixture bug. Seed against the real constraint vocabulary.
+- **Two-layer append-only is two proofs, not one** — grant-layer (compromised-session) + trigger-layer (future-mistaken-GRANT) protect different failure modes; assert both.
+- **A consent/RLS gate enforces on the write-path read too** — a gated row is invisible immediately post-INSERT; design the test as INSERT-without-read-back, not INSERT-and-confirm.
+- **Pre-commit integrity sweep, every commit, calibrated to the baseline** — tsc + scope-isolated decl-counts + a debug-scaffolding sweep (the T-3.4 console.log residue). Calibrate the expected count to the actual suite count (six suites = six skip-guards), and read the VERBATIM list, not the count — a count mismatch is a prompt to look, not a defect (Brain over-flagged a clean file on a miscounted baseline; the verbatim read settled it cheaply).
+
 ## Changelog
 | Version | Date | Change | Author |
 |---|---|---|---|
@@ -392,3 +437,4 @@ related:
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
 | v0.4 | 2026-06-23 | Appended from S-06 (Tier-1: T-0.6 CI substrate W1a–W1d + W2-lead migration 0012 chunks grant, PARTIAL; Tier-2: 4 method lessons — exit-code-contract, loud-skip-honesty, grant-hint-≠-governance, cross-repo-config-drift). | Founder (AG) — with Chief Product Architect |
 | v0.5 | 2026-06-24 | Phase-0 closeout ready (S-07/S-08/S-09). Tier-1: S-07 audit-write seam (0013+0014) + S-08 grant-posture rebuild (0015+0016+RLS-causal pair) + S-09 hosted RLS GREEN + RAGAS gate armed-pending + tutor health fix + ECC/HS256 headline. Tier-2: 12 method lessons (gate-on-ci, zero-grants-coherence, false-green-class, assert-gate-earns-cost, discovery-before-author, verify-irreversible, machine-checked-dd, committed-not-running, down-not-false-red, read-before-destructive, verbatim-dod-wins). Full Phase-0 segment promotion deferred to the gate alongside R33 row flips. | Founder (AG) — with Chief Product Architect |
+| v0.12 | 2026-06-26 | **S-21 Phase-3 build progress (INTERIM — no gate flip; Phase-3 rows stay `planned`).** Tier-1: T-3.1 (CapBAC plane-distinct-from-JWT), T-3.2 (the grant-trap + door-view-over-MV house pattern), T-3.3 (2-layer append-only proof), T-3.4 (§5-design-drift catch + seed-fixture-CHECK-trap + no-individual-lane structural+behavioural), T-3.5 (consent-overlay-as-RLS-mechanism + consent-enforces-on-write-path-read). Tier-2 method lessons (6): seed-as-owner-assert-as-principal, read-SPEC-§5-before-FRESH-DDL, fixture-satisfies-production-CHECKs, two-layer-append-only, consent-gate-on-write-path-read, pre-commit-sweep-calibrated-to-baseline. Carried delta to gate: T-3.5 "6 total/consent-overlay table" cell text → 5 tables + RLS overlay-mechanism (reconcile at gate). Interim segment — consolidated + promoted at the Phase-3 gate alongside R33 T-3.x flips. | Founder (AG) — with Chief Product Architect |
