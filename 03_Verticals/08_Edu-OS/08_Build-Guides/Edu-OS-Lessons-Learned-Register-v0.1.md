@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.13
+version: v0.14
 last_updated: 2026-06-26
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -430,6 +430,36 @@ related:
 - **Executor self-edit inside a WRITE packet is a protocol breach** (benign-outcome this window): a typecheck-fail must ABORT to Brain, not self-heal. Brain-authored bytes only; the assert-gate exists for exactly this.
 - **Contract-as-scope-authority (code-as-SSoT operationalised).** Two gates derive enforcement from c11-contract.ts rather than a hand-maintained manifest — the running artifact IS the checked artifact; a second source of truth only drifts.
 - **Read the file, not the executor's summary line** — the §5 relay truncated 3 rows; flipping against the summary would have certified rows unseen. Same class as 'read the log not the summary'.
+
+### T-4.1 — Equivalence apparatus (platform 6d8bd7f) [INTERIM — Phase-4]
+- **Bug/error hit:** gate red on first run — 2 audit_log qual=false deny policies not in hand-enumerated exception list.
+- **Root cause:** hand-maintained allow-list inside a gate is itself a drift surface.
+- **Fix:** classify deny-all by PROPERTY (qual=’false’ → leak-impossible), name only genuine outliers.
+- **Lesson:** a gate’s own exception list must classify by provable property, not enumeration — else it rots into a maintenance checklist.
+
+### T-4.1 — Brain read-own-conclusion (method)
+- **Bug/error hit:** Brain mis-diagnosed dead-code from edit-echo diffs; STEP-0 read proved the file clean.
+- **Root cause:** over-read ambiguous executor edit-echoes as file state.
+- **Fix:** read the bytes before concluding, including when checking own conclusion.
+- **Lesson:** “read the file not the summary” applies to Brain’s own inferences too.
+
+### T-4.2 — FORCE + index coverage (platform 73e23bc) [INTERIM — Phase-4]
+- **Pattern/issue:** CONCURRENTLY rejected — incompatible with the BEGIN/COMMIT atomic wrapper migrate.ts needs; plain CREATE INDEX correct for build/synthetic substrate.
+- **Lesson:** match index-build strategy to the migration-runner’s transaction model, not to production reflex (CONCURRENTLY is a T-5.1 live-backfill concern).
+
+### Hosted converge — from-zero rebuild
+- **Bug/error hit:** executor read hosted as “1 migration behind”; actually ~13 (pre-0018, 41 policies / 9 helpers).
+- **Root cause:** headline policy-count read without checking helper-count → understated the gap.
+- **Fix:** introspect helper + policy + owner BEFORE assuming convergence shape; converge from-zero not by migration-range (range would fail on dependency ordering).
+- **Lesson:** hosted divergence is silent and can exceed assumption; from-zero rebuild is the safe convergence when the gap is non-trivial.
+- **Substrate:** hosted Mumbai.
+
+### Tier-2 method lessons (S-25, Phase-4 GATE — promoted)
+- **Exception-lists classify by provable property, not enumeration.** A gate’s hand-maintained allow-list rots — classify deny-all by property (qual=’false’ → structurally leak-impossible) so the exception-list doesn’t need manual maintenance.
+- **Match index-build strategy to the migration-runner’s transaction model.** CONCURRENTLY incompatible with BEGIN/COMMIT atomic wrapper; plain CREATE INDEX correct for synthetic substrate, CONCURRENTLY is a T-5.1 live-backfill concern.
+- **Hosted divergence is silent and can exceed assumption.** Introspect helper+policy+owner counts before assuming convergence shape; from-zero rebuild is the safe convergence when the gap is non-trivial (migration-range fails on dependency ordering).
+- **Read the file before concluding, including when checking own conclusion.** Brain mis-diagnosed dead-code from edit-echo diffs; applies to Brain’s own inferences too.
+- **Phase-4 (M9) closed “the database makes it impossible” schema-wide and across both substrates:** owner-bypass eliminated (FORCE-all), tenant-isolation index-backed at scale, permanent 5-subtest self-enforcing equivalence gate. Critical-path differential-equivalence risk resolved below budget — regeneration happened incrementally across Phases 1–3, so the gate proved conformance rather than driving a rewrite.
 
 ### Tier-2 method lessons (S-21, INTERIM — Phase-3)
 - **Seed as owner, assert as the principal** (the grant-trap, generalised): a test-seeding convenience must never drive a production grant. When a seed needs a row a governed table forbids, write it through an owner pg pool — the bypass is the test setting up world-state; every ASSERTION still runs through the authenticated client against live RLS.
