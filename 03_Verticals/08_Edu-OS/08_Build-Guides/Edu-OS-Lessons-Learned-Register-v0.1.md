@@ -2,7 +2,7 @@
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
 status: active
-version: v0.12
+version: v0.13
 last_updated: 2026-06-26
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -265,6 +265,16 @@ related:
 - **Decision/disposition:** T-1.4 platform-limb DONE; hosted ES256 reconfirm PENDING. REGISTER-GAP-2: T-1.4 row DOD says "api **rls.ts** hardcoded-UUID" — the hole was in **auth.ts:101**; wording correction due at gate.
 - **Commits:** `b69ebcb` (0024 — platform M3)
 
+### D-7 scope-isolation gate (tutor 7690347) [Phase-3 gate criterion 1]
+- **Built:** CI gate deriving each persona reasoner's allowed table-scope from its own c11-contract.ts (asBuilt.sourceTables, P2 normalised from sourceView); asserts SQL-referenced tables ⊆ contract; orchestrator reaches zero persona tables.
+- **Hazards handled:** CTE names excluded (compliance WITH latest_assessments); table named in a // comment ignored (admissions); P2 sourceView≠sourceTables normalised. Evaluator OUT of scope (sanctioned producer into P3/P4).
+- **Lesson:** a gate must SEE RED before it is evidence — the discriminator runs a planted concept_progress read through the full extract+subset path and asserts the flag. Green-without-seen-red is decoration.
+
+### D-invariant-matrix gate (tutor d8cb63c) [Phase-3 gate criterion 2]
+- **Built:** one DD-readable matrix — comprehension-only (P2/P3/P4 yes, P5 affirmatively NO), aggregate-only (no individual-grain on envelope type surface), HITL (exactly P5). Contracts as classification authority; behavioural RLS/overlay/HITL proofs CITED to integration suites, not duplicated.
+- **Defect caught + fixed:** the first axis-1 discriminator read the same `as const` literal it asserted → tautology (false-green one meta-level up). Replaced to exercise the equality OPERATOR against a deliberately-wrong expectation.
+- **Lesson:** a discriminator that reads the literal it asserts is itself the false-green class. Discriminate the comparison, not the constant.
+
 ## Tier 2 — Method lessons (not task-bound)
 
 - **Verbatim over summary, both directions.** Verbatim output caught a misread ("hardcoded
@@ -415,6 +425,12 @@ related:
 - **Decision/disposition:** MODEL (A) verified-guardianship built now; MODEL (B) guardian-granted-consent-event additive, deferred to R26 minor-admissions-purpose wiring (enrollment/admissions stays legal_contractual; the overlay enforces the verifiable-parent gate). Founder-flagged, building (A).
 - **Commit:** platform 40b8466.
 
+### Tier-2 method lessons (S-24, Phase-3 GATE — promoted)
+- **Status-flip is the gate's OUTPUT, never its input.** Held the R33 `done` token closed until all 4 criteria certified; flipping early would false-green the governance register itself. `done` must mean gate-certified or it means nothing.
+- **Executor self-edit inside a WRITE packet is a protocol breach** (benign-outcome this window): a typecheck-fail must ABORT to Brain, not self-heal. Brain-authored bytes only; the assert-gate exists for exactly this.
+- **Contract-as-scope-authority (code-as-SSoT operationalised).** Two gates derive enforcement from c11-contract.ts rather than a hand-maintained manifest — the running artifact IS the checked artifact; a second source of truth only drifts.
+- **Read the file, not the executor's summary line** — the §5 relay truncated 3 rows; flipping against the summary would have certified rows unseen. Same class as 'read the log not the summary'.
+
 ### Tier-2 method lessons (S-21, INTERIM — Phase-3)
 - **Seed as owner, assert as the principal** (the grant-trap, generalised): a test-seeding convenience must never drive a production grant. When a seed needs a row a governed table forbids, write it through an owner pg pool — the bypass is the test setting up world-state; every ASSERTION still runs through the authenticated client against live RLS.
 - **Read the SPEC §5 inventory verbatim before any FRESH DDL.** The design instinct invents a plausible-but-wrong column shape (the kpi_aggregates wide-jsonb near-miss). Generalises §4.4 from built-vs-inventory to design-vs-SPEC.
@@ -437,4 +453,5 @@ related:
 | v0.3 | 2026-06-23 | Appended from S-05 (Tier-1: T-0.3-live Mantle proxy + tutor seam proven, T-0.4 embedding externalization, env-recovery re-provisioning; Tier-2: 4 method lessons — entitlement-planes, healthcheck-tooling, mint-vs-envgen, project_id-identity). | Founder (AG) — with Chief Product Architect |
 | v0.4 | 2026-06-23 | Appended from S-06 (Tier-1: T-0.6 CI substrate W1a–W1d + W2-lead migration 0012 chunks grant, PARTIAL; Tier-2: 4 method lessons — exit-code-contract, loud-skip-honesty, grant-hint-≠-governance, cross-repo-config-drift). | Founder (AG) — with Chief Product Architect |
 | v0.5 | 2026-06-24 | Phase-0 closeout ready (S-07/S-08/S-09). Tier-1: S-07 audit-write seam (0013+0014) + S-08 grant-posture rebuild (0015+0016+RLS-causal pair) + S-09 hosted RLS GREEN + RAGAS gate armed-pending + tutor health fix + ECC/HS256 headline. Tier-2: 12 method lessons (gate-on-ci, zero-grants-coherence, false-green-class, assert-gate-earns-cost, discovery-before-author, verify-irreversible, machine-checked-dd, committed-not-running, down-not-false-red, read-before-destructive, verbatim-dod-wins). Full Phase-0 segment promotion deferred to the gate alongside R33 row flips. | Founder (AG) — with Chief Product Architect |
+| v0.13 | 2026-06-26 | **PHASE-3 GATE promotion (S-24).** Tier-1: D-7 scope-isolation gate (7690347) + D-invariant-matrix gate (d8cb63c). Tier-2 (4): status-flip-is-output-not-input, executor-self-edit-is-a-breach, contract-as-scope-authority, read-file-not-summary-line. Promoted at the Phase-3 gate alongside R33 v1.17 11-row flip. | Founder (AG) — with Chief Product Architect |
 | v0.12 | 2026-06-26 | **S-21 Phase-3 build progress (INTERIM — no gate flip; Phase-3 rows stay `planned`).** Tier-1: T-3.1 (CapBAC plane-distinct-from-JWT), T-3.2 (the grant-trap + door-view-over-MV house pattern), T-3.3 (2-layer append-only proof), T-3.4 (§5-design-drift catch + seed-fixture-CHECK-trap + no-individual-lane structural+behavioural), T-3.5 (consent-overlay-as-RLS-mechanism + consent-enforces-on-write-path-read). Tier-2 method lessons (6): seed-as-owner-assert-as-principal, read-SPEC-§5-before-FRESH-DDL, fixture-satisfies-production-CHECKs, two-layer-append-only, consent-gate-on-write-path-read, pre-commit-sweep-calibrated-to-baseline. Carried delta to gate: T-3.5 "6 total/consent-overlay table" cell text → 5 tables + RLS overlay-mechanism (reconcile at gate). Interim segment — consolidated + promoted at the Phase-3 gate alongside R33 T-3.x flips. | Founder (AG) — with Chief Product Architect |
