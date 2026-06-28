@@ -2,11 +2,12 @@
 title: "Edu OS — ADR-P005 — Institution Provisioning & Student Identity"
 type: vertical-adr
 id: ADR-P005
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-06-28
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG)"
+locked_date: 2026-06-28
 classification: Internal — Authoritative
 agent_scope: internal-exclude
 persona_routing: [masterpod, ctopod]
@@ -28,7 +29,7 @@ tags: [edu-os, adr, provisioning, rostering, institution-admin, student-identity
 
 ## 1. Status & Scope
 
-Draft (v0.1). Authored Stage-3, Phase-6 pre-build. Closes the institution-provisioning design gap that **ADR-P004 §8 (R37) deferred by name** ("the institution-provisioning/onboarding flow is deferred — too early; no flow built — flagged for a later window"). This is that window.
+Locked (v0.1, ratified 2026-06-28). Authored Stage-3, Phase-6 pre-build. Closes the institution-provisioning design gap that **ADR-P004 §8 (R37) deferred by name** ("the institution-provisioning/onboarding flow is deferred — too early; no flow built — flagged for a later window"). This is that window.
 
 **In scope:** how an institution (the tenant) provisions identities for its members — students and staff — including the controlled write path, the authentication-identifier scheme for email-less students, and the conforming schema amendments. **Out of scope:** the rostering *UI* (a Phase-6 build task, R33 T-6.6), B2C self-onboarding (remains VOID per ADR-P004 D2/D6), and lesson/multimodal surfaces (R34/R35).
 
@@ -143,4 +144,4 @@ This ADR is amended, not rewritten, on change. Status draft → living (on revie
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v0.1 | 2026-06-28 | Initial draft. Closes the ADR-P004 §8 institution-provisioning deferral. Specifies: institution-as-provisioner of all roles (D1); admin-scoped DEFINER chokepoint with substitute-predicate ruling, working name `provision_membership()` (D2); atomic rostering transaction (D3); explicit Admin-API privilege sanction (D4); roll-number-as-email student identity, name-out, pre-confirmed, with demo/production split (D5); GAP-6 reconciliation (D6). Conforming cascade C1 (closed — precondition verified by platform 0021/0023) through C6. Authored Stage-3 Phase-6 pre-build per amendment discipline. | Founder (AG) — with Chief Product Architect |
+| v0.1 | 2026-06-28 | Initial draft. Closes the ADR-P004 §8 institution-provisioning deferral. Specifies: institution-as-provisioner of all roles (D1); admin-scoped DEFINER chokepoint with substitute-predicate ruling, working name `provision_membership()` (D2); atomic rostering transaction (D3); explicit Admin-API privilege sanction (D4); roll-number-as-email student identity, name-out, pre-confirmed, with demo/production split (D5); GAP-6 reconciliation (D6). Conforming cascade C1 (closed — precondition verified by platform 0021/0023) through C6. Authored Stage-3 Phase-6 pre-build per amendment discipline. **Promoted draft→locked 2026-06-28** (founder ratification, S-35; content frozen, freeze-in-place per Authoring-Protocol §8 — no version bump, no rename; build dependency 'R38 locked' now satisfied). | Founder (AG) — with Chief Product Architect |
