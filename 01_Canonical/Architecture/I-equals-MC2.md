@@ -2,9 +2,9 @@
 title: I = MC² — The Cognitive Equation
 type: canonical-architecture-document
 status: locked
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-21
+version: v1.1
+canon_version: v1.1
+last_updated: 2026-06-28
 supersedes: AG-Second-Brain/frameworks/I-equals-MC2.md (v1.0, April 2026)
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -27,6 +27,14 @@ tags: [canonical, architecture, equation, compounding-intelligence, thesis]
 > Coined during MindFleet architecture development.
 
 ---
+
+## STATUS & SCOPE — READ FIRST
+
+**I = MC² is a branded framework and working heuristic — not a derived mathematical law.** It is directionally true and operationally useful: it names context as the heavily-weighted, compounding, industry-underinvested term in system intelligence. It is *not* an equation in the sense E = mc² is — its terms (Intelligence, Models, Context) are not dimensioned quantities, and the exponent "²" is **emphatic, not measured**. The square denotes "context compounds non-linearly and dominates," not a proven power of exactly two.
+
+In practice: **use it as a lens, never as proof** — it frames *why* to invest in context architecture, not any specific magnitude. **The true exponent is an open empirical question** (working prior: between 1 and 2), to be *measured* — model fixed, context varied, quality plotted — not asserted. **The relationship saturates** — context resolves only so much uncertainty; any honest curve bends.
+
+The stronger, defensible form of this insight is the **capability phase transition** under "The Compounding Mechanism" below — not the bare square.
 
 ## THE EQUATION
 
@@ -79,7 +87,7 @@ Context includes:
 - Relational understanding (who are the stakeholders, what do they need)
 - Current state (what is true right now)
 
-**Why Context is squared:** Context compounds non-linearly. Each additional layer of context doesn't add to intelligence — it multiplies it. A model with 2× the context doesn't produce 2× better outputs. It produces dramatically better outputs because context layers interact with each other.
+**Why Context is "squared":** The square is heuristic emphasis, not a measured exponent (see Status & Scope). The defensible claim underneath: context compounds non-linearly because elements *interact* — A combined with B yields capability neither holds alone, so value grows faster than the count of elements. Two caveats bound this: useful interactions are sparse (real growth sits well below a true square), and the effect **saturates** — past a point, more context resolves no further uncertainty and the curve flattens. The true exponent is to be measured; the working prior is between 1 and 2.
 
 ---
 
@@ -97,7 +105,7 @@ DAY 365: Model M + 1 year of structured context → the model understands
 This is why AG told his team:
 > *"The people who use LLMs most powerfully aren't the ones asking the best questions — they're the ones who have built enough shared history with the model that the model already knows what they mean before they finish asking."*
 
-**The 60–90 day threshold:** This is when the compounding effect becomes perceptible. Before that threshold, the system feels like a better search engine. After it, the system feels like a partner that anticipates.
+**The 60–90 day threshold — a capability phase transition.** This is the framework's strongest and most original claim, and it is *not* the same shape as a smooth square. Structured context accumulates over time; pushed through a saturating relationship, capability follows an **S-curve** — slow, then a rapid middle, then a plateau. The 60–90 day "click" is the **inflection point**: below a critical mass the system behaves like a better search engine; above it, it anticipates. A threshold is a phase transition — a sigmoid, not a power law — and it is the deeper, more defensible description of what compounding context does. (The Day-1 → Day-365 progression above traces this same S-curve.)
 
 ---
 
@@ -141,6 +149,16 @@ Search engines retrieve. I = MC² compounds. One-shot queries produce one-shot a
 
 ---
 
+## WHAT THIS FRAMEWORK DOES NOT CLAIM
+
+**It does not claim to be a derived law.** The exponent is not dimensionally forced and cannot be derived from first principles — only measured. Asserting I = MC² as proven, on par with E = mc², invites one fatal rebuttal and forfeits the true claims around it.
+
+**It does not claim a frontier model is unnecessary.** The substitution claim is unproven until a controlled comparison — same task, frontier-without-context vs named-cheaper-model-with-context, cost and quality measured — is actually run.
+
+**It does not claim intelligence is unmeasurable.** Saturated benchmarks mean models exceed experts on *specific* tasks, not that capability is beyond measurement — the framework depends on the opposite: capability must be reliable and known to be a stable input.
+
+**It does not rest on any single benchmark number.** Benchmark figures are perishable; re-verify at the moment of any external use.
+
 ## RELATIONSHIP TO OTHER FRAMEWORKS
 
 | Framework | Connection |
@@ -165,4 +183,4 @@ The implication: every file in this vault increases the quality of your outputs 
 *Original framework. Coined by AG during MindFleet architecture development.*
 *Not derived from any published model, paper, or framework.*
 
-Last updated: April 2026
+Last updated: 2026-06-28 (v1.1 — framework/heuristic scope clarified; phase-transition claim promoted; non-claims added)
