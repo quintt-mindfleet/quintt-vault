@@ -1,9 +1,9 @@
 ---
 title: "Edu OS — Curriculum Structured-Format & Ingestion Standard (R34)"
 type: vertical-kb
-status: draft
-version: v0.1
-last_updated: 2026-06-25
+status: locked
+version: v1.0
+last_updated: 2026-06-29
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -124,6 +124,33 @@ prefixes are mandatory: corpus `search_document:`, query `search_query:` — mis
 degrades retrieval. Query-time embedding is Tier-A (pinned in-region); corpus-time is Tier-B but
 runs through the same in-region backend by construction.
 
+## §7.1 — Ingestion Contract (execution-hardened invariants, locked S-39)
+The transform (§7) was executed end-to-end on the Class-11-CS pilot; these invariants are the
+contract a re-ingest MUST preserve, recovered from real-data failures during build:
+
+- **Chunker boundary caps (moat-load-bearing).** `chunk.ts` bounds each section body at the next
+  chapter boundary (`nextChapLine`) AND the next furniture marker (`nextFurnitureLine`) via a
+  `Math.min` cap. This is the mechanism that keeps (a) end-matter assessment apparatus
+  (Evaluation / SECTION A–D / question banks) OUT of the retrievable curriculum, and (b) a section
+  from vacuuming across a chapter boundary (the S-30 cross-chapter contamination bug). The moat
+  claim "the assessment apparatus is not in the retrievable corpus" IS this cap, not a policy.
+- **Re-embed-all discipline.** Corpus embedding is NOT byte-deterministic (re-embedding the same
+  text through the same path yields cosine-stable but non-identical vectors — proven S-39: 37 of
+  200 prior vectors shifted on re-run). A partial fill therefore produces a BIMODAL vector space
+  that silently degrades retrieval and corrupts floor calibration. Rule: always re-embed the WHOLE
+  corpus through the single canonical path (`embed.ts`, `search_document:` prefix, 768-dim,
+  in-region). `backfill_embeddings.ts` (UPDATE-only, monotonic-non-zero, resumable) is the authored
+  tool AND the durable restore path — a DB reset is recovered by re-running it (~10 min,
+  semantically-identical corpus), converting the S-38 corpus-loss failure mode from catastrophic to
+  routine.
+- **Canonical chapter-title map.** Source chapter headings are OCR-garbled and the parser otherwise
+  mis-grabs unit-banners / sub-headers (Ch5, Ch8). `structure.ts` `CHAPTER_TITLES` (18
+  founder-verified titles, British spelling, OCR typos corrected) is AUTHORITATIVE for the title
+  string, overriding the parsed heading by `chapter_no` — titles are clean on EVERY re-ingest, not
+  a post-hoc patch.
+- **§2.9.9 verified curriculum.** Confirmed genuine content ("XNOR Gate", logic gates), not
+  furniture; zero cross-chapter contamination after the boundary-cap fix.
+
 ## §8 — Library Scaling (scope discipline)
 The standard applies ~51× LATER as a content operation (content team, post-funding), NOT in
 Stage-3. Stage-3 = standard + normalizer + ONE pilot slice. Even within the pilot textbook:
@@ -149,12 +176,33 @@ T-2.7 (chunks EXTEND + retrieval wire), T-2.10 (curriculum-grain DDL).
 ## §11 — Open Flags
 - R35 not yet authored — figure-slot asset generation/governance lands there; §6 defines the slot
   contract it consumes.
-- `similarity_floor` / nomic-prefix calibration on the pilot golden set (SPEC-P002 §13) — executed
-  at retrieval-wire, values pinned post-calibration.
+- **RESOLVED (S-39):** `COSINE_FLOOR = 0.74` (similarity, PROVISIONAL-v2). Calibrated by the R34
+  §11 / SPEC-P002 §13 golden-set method (19 queries, chapter-grain ground truth, founder-verified)
+  — NOT random-pair distance. Pinned under a ZERO-FALSE-GROUND constraint, not max-total-correct:
+  false-ground (tutor fabricates curriculum grounding) and over-abstain (tutor honestly declines)
+  are ASYMMETRIC costs for a governance product. 0.74 is the lowest floor where all out-of-corpus
+  probes abstain (incl. "neural network" @0.7319, the binding case); purity 82% (highest on curve).
+  One constant drives BOTH the retrieval gate and the generation-filter (LLM sees only above-floor
+  chunks → cannot cite what it is not handed). Caveat: 19-query set is thin for a permanent
+  constant → RE-SWEEP on corpus expansion past one textbook (Stage-4+).
 - Finer-than-section concept grain (AR-Q4) → Phase-2.
 - Physical asset store (object vs vault) → R35.
+
+## §12 — Known Residue (at lock)
+Honest ledger of what is NOT perfect at v1.0 lock — documented, scoped, decided; not papered over.
+- **PROM §3.5.3.1 — single parser-drop.** Source heading `## **3.5.3.1Programmable Read Only Memory
+  (PROM)**` fuses the ref to the heading text (no space), so `SECTION_RE` misses it and the PROM
+  section is absent from the structured corpus. ONE occurrence in 616 KB. One-character source fix
+  deferred — re-parse churn (346→347 sections) is not worth it for one section outside the demo
+  slice (S-33 grounded Ch11/13/14). Tracked; fix at the next ingestion-quality pass.
+- **§3.6.2 "Compact Disc (CD)" — not a defect.** Exists only as inline bold inside a prose
+  paragraph, never a heading; correctly not promoted. Source-formatting gap, not a parser error.
+- **OCR chapter titles — RESOLVED (S-39), not residue.** Closed by the §7.1 canonical-title map.
+- **COSINE_FLOOR 0.74 — PROVISIONAL-v2.** Thin (19-query) calibration set; re-sweep owed on corpus
+  expansion (§11). Sound for one-textbook lock; explicitly revisable.
 
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-06-25 | Initial draft. Structured-format spine; grain ratified (concept=section, Locked #6); R29 amendment (curriculum-grain tables + chunks-grain columns, T-2.10/T-2.7); provenance/certification model; figure-slot + asset-store model (281-token map); ingestion transform incl. normalization cleaner + in-region embedding seam (#16); library-scaling scope discipline. Corrects SPEC-P002 §5 chunks-grain claim. | Founder (AG) — with Chief Product Architect |
+| v1.0 | 2026-06-29 | **LOCK.** Draft→locked. Pilot corpus realized + verified (18 ch / 346 sec / 346 concept / 381 chunk, Class-11-CS). Embed-completion: all 381 re-embedded via canonical `search_document:` path → homogeneous space (platform `6d54d01`). COSINE_FLOOR calibrated → **0.74 PROVISIONAL-v2** by golden-set / zero-false-ground method, closes §11 flag (platform `9dc2b8d`). Canonical chapter-title map (platform `6cd68c8`). Added §7.1 ingestion contract (chunker caps / re-embed-all / title map / §2.9.9) + §12 residue ledger. §4 FRESH DDL recorded as SHIPPED (migrations 0026/0027/0028) — execution status, prose unchanged. R35 flag remains open. | Chief Product Architect (Brain) — founder-ratified |
