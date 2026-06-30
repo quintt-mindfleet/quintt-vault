@@ -2,8 +2,8 @@
 title: "Edu OS — P1 Learning Experience & Progression (SPEC-P003)"
 type: vertical-kb
 status: locked
-version: v0.1.1
-last_updated: 2026-06-24
+version: v0.1.2
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -79,6 +79,18 @@ All concepts mastered → module complete → append `completions` → next modu
 summative path). `progress.mastery_state_cached` is derived from `assessment_attempts` (R11), a
 cache rebuildable at any time — never a source of truth.
 
+> **As-built grain reconcile (S-43, code-as-SSoT).** The *intent* above holds verbatim in
+> the build; two artifact names are reconciled to the as-built schema (R21 / platform 0004,
+> 0039–0042). (a) The built `progress` table is **lesson-grain** (`PK (student_id, lesson_id)`,
+> `status ∈ started|completed`) — there is no module-grain `progress.state` column; "`progress.state`
+> advances" is realised as the **`completions` ledger** (the module-completion row this section
+> already names) plus lesson-grain `progress` rows rolled up to the module on read. (b) The
+> mastery cache is **`concept_progress`** (per-section: `mastered`, `cycles_used`, `status`), not a
+> `progress.mastery_state_cached` column (which does not exist as-built); mastery is **binary per
+> concept** (a module is mastered iff every concept is mastered, SPEC-P001 AR-D2) — the derived
+> cache, rebuildable from `assessment_attempts`, is unchanged in spirit. No design change: the
+> progression *logic* is as specified; only the two artifact names are aligned to what governs.
+
 ## §7 — Crash-Course Adaptation (`BUILT`)
 Crash courses use the same component model and soft-gate mechanics with shorter modules
 (fewer segments, lower total minutes) and a flat module listing; minimum times scale with segment
@@ -117,5 +129,6 @@ R14 (gamification/viva/capstone/certificate, anti-piracy), R15 (parent–teacher
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.2 | 2026-06-30 | **§6 as-built grain reconcile (S-43, code-as-SSoT) — no design change.** The progression *logic* in §6 is unchanged; two artifact names are aligned to the as-built schema (R21 / platform 0004, 0039–0042): (a) `progress` is **lesson-grain** (`PK (student_id, lesson_id)`, `status started\|completed`) with no module-grain `progress.state` column — module completion is the `completions` ledger plus a lesson→module read-rollup; (b) the mastery cache is **`concept_progress`** (per-section binary mastery, SPEC-P001 AR-D2), not a non-existent `progress.mastery_state_cached` column. Discharges the reconcile the 0039 migration comment anticipated. Surfaced by the T-6.10 api read-path rewrite (edu-os-api 3482354) which corrected code that referenced the non-existent columns. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance. §2 learning-journey state machine reframed institutional: `rostered → enrolled → active → completed` — B2C `account`/`plan`/`payment` states void (D6); the self-onboarding mechanic (profile upsert as a self-service step) reframed to institutional rostering/provisioning (D2). The `governed_record` + guardian-consent activation gate is **retained** (DPDP fiduciary spine), re-attributed to institutional collection. §8 C1 surface: `payment` removed. §1 lead reframed. Progression/mastery spine unchanged. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial P1 Learning Experience & Progression spec. BUILT: enrollment state machine, content-as-data component model (Hook/Content/Activity/Closer), soft-gate progression + per-component time-tracking, mastery-gated unlocking, crash-course adaptation, C1 surfaces. FRESH: under-18 onboarding age-gate + guardian consent; concept-level unlocking (R11) retiring the 95% average; **time-on-task reframed as operational-only (Locked #2)** with low-mastery as the sole intervention trigger; aggregate-only outcomes feed. | Founder (AG) — drafted with Chief Product Architect |
