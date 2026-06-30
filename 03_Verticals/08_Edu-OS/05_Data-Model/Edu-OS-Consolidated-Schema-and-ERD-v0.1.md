@@ -2,8 +2,8 @@
 title: "Edu OS — Consolidated Schema & ERD"
 type: vertical-kb
 status: locked
-version: v0.1.1
-last_updated: 2026-06-24
+version: v0.1.2
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -69,6 +69,7 @@ Notation: `table(key columns…)` — note. ⚠ marks a live-deployment divergen
 - `skill_grants(id, membership_id→memberships, skill, granted_by, created_at)` — SKBAC; skill ∈ take-assessment|view-cohort-progress|manage-admissions|publish-AQAR|generate-SSR|run-OBE-attainment|class-coordination|assess|approve|publish (enforced app/API).
 - `org_units(id, tenant_id, type, parent_id→org_units, name)` — Scope tree; type ∈ dept|course|section|cohort|subject_domain; self-referential.
 - `scope_bindings(id, membership_id→memberships, org_unit_id→org_units)` — SBAC reach.
+- `curriculum_allocations(id, tenant_id, org_unit_id→org_units, curriculum_source_id→curriculum_sources, allocated_by→users, status, …)` — **`FRESH` (S-42)**; binds a class (`org_unit`) to the curriculum source(s) it may read — the institution's curriculum allocation. Backs `can_read_source()` (R22 §5 Curriculum-Access SBAC overlay); instantiates the ADR-P002 §3 D4 `subject-domain` Scope terminus. `curriculum_source_id` → R34 §4.1 curriculum-grain. Admin-scoped DEFINER write (ADR-P005 `provision_membership` pattern); the student never self-enrolls.
 - `guardianships(id, tenant_id, guardian_user_id→users, student_user_id→users, verified, …)` — ReBAC → Scope via RLS.
 - `teaching_assignments(id, tenant_id, teacher_user_id→users, org_unit_id→org_units, …)` — ReBAC → Scope via RLS.
 - `reachable_scope_mv` — **materialised reachable-scope set** per membership (R09 SBAC perf; denormalises `org_units` reachability). Refresh strategy → R22.
@@ -147,5 +148,6 @@ Depends on: R09 (data plane), ADR-P002 (authz), ADR-P001 (fiduciary), R10 (audit
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.2 | 2026-06-30 | **§4 — `curriculum_allocations` registered (Arc-2 vault #5, S-42).** Added the FRESH authz-binding table to the Authorization inventory (after `scope_bindings`): class (`org_unit`) → `curriculum_source` it may read, backing R22's Curriculum-Access SBAC overlay (`can_read_source()`, R22 §5) and instantiating the ADR-P002 §3 D4 `subject-domain` Scope terminus; FK → R34 §4.1. Closes the Arc-2 cross-doc set (R29 / R22 / ADR-P002 / R34 / R21). Schema-inventory registration only — no DDL authored here (R23 owns migrations); R21 annotate-don't-resolve invariant preserved. NB: C2 still lacks the R34 curriculum-grain tables (`curriculum_sources`/`chapters`/`sections`) — a pre-existing R21↔R34 gap, out of Arc-2 scope, flagged for separate reconciliation. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-surface excision (D6). Removed the `payments` table from §3 C8 (B2C/Razorpay; target-only, never deployed). Stripped the B2C states `onboarding_complete`/`pending_payment` from `enrollments.status` — the table is the institutional rostering record. §10/§13: the orphan `student_profile` ALTER reclassified as void B2C dead code (R23 M10 drops it; thin `profiles` canonical) — not a naming reconciliation. `certificates` (C3) and `capstone_submissions` (C7) retained (D4 fork-B / D7). Patch-bump (locked-doc, Authoring-Protocol §8); R21's annotate-don't-resolve invariant preserved — divergence resolution stays in R23. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Edu OS consolidated target schema. BUILT 27-table / 8-class substrate restated from canonical SPEC-DM-001 (baseline ruling); FRESH authorization tables instantiated from ADR-P002 §5 (memberships/skill_grants/org_units/scope_bindings/guardianships/teaching_assignments + reachable_scope_mv + regenerated helpers); FRESH child-data + consent event-ledger, government aggregate channel + DP-budget, cross-domain hash-chained audit; RLS class map (8 BUILT + 3 FRESH → ~4 shapes); deployed-delta register routed to R23/R28; persona-extension pattern defers P2–P5 tables to R16–R19. | Founder (AG) — drafted with Chief Product Architect |
