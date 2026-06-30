@@ -2,8 +2,8 @@
 title: "Edu OS — Curriculum Structured-Format & Ingestion Standard (R34)"
 type: vertical-kb
 status: locked
-version: v1.0
-last_updated: 2026-06-29
+version: v1.0.1
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -27,7 +27,11 @@ tags: [edu-os, r34, curriculum, ingestion, structured-format, corpus, governance
 > omitted, T-2.10). Feeds R12/SPEC-P002 (corpus boundary + section-scoped retrieval), R11
 > (concept-level remediation), and M5 (concept regrain). Pairs with R35 (visual-generation
 > governance) via the figure-slot model (§6). Does NOT own assessment/mastery logic (R11), RLS
-> shapes (R22), or model infra (R30).
+> shapes (R22), or model infra (R30). **Curriculum *access*** — which class may read which
+> `curriculum_source` — is likewise owned by R22 (the Curriculum-Access SBAC overlay,
+> `can_read_source()` on `chunks`) backed by `curriculum_allocations` (R29 §4.1); R34 defines
+> the curriculum content + structure, the institution allocates it to classes, and R22 enforces
+> who reads it (S-42).
 
 ## §1 — Scope & Placement
 R34 owns: (a) the per-textbook structured schema (§2); (b) the grain ratification (§3); (c) the
@@ -204,5 +208,6 @@ Honest ledger of what is NOT perfect at v1.0 lock — documented, scoped, decide
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-06-30 | **§1 forward-ref — curriculum *access* control (Arc-2 vault #4, S-42).** Added a pointer in the scope-boundary paragraph: curriculum access (which class reads which `curriculum_source`) is owned by R22's Curriculum-Access SBAC overlay (`can_read_source()` on `chunks`, R22 §5 / v0.1.2) backed by `curriculum_allocations` (R29 §4.1 / v0.1.3). R34 keeps owning content + structure only; access enforcement stays in R22 (no authority moved). Pointer-only; no DDL or grain change. Patch-bump within the v1.0 lock (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-25 | Initial draft. Structured-format spine; grain ratified (concept=section, Locked #6); R29 amendment (curriculum-grain tables + chunks-grain columns, T-2.10/T-2.7); provenance/certification model; figure-slot + asset-store model (281-token map); ingestion transform incl. normalization cleaner + in-region embedding seam (#16); library-scaling scope discipline. Corrects SPEC-P002 §5 chunks-grain claim. | Founder (AG) — with Chief Product Architect |
 | v1.0 | 2026-06-29 | **LOCK.** Draft→locked. Pilot corpus realized + verified (18 ch / 346 sec / 346 concept / 381 chunk, Class-11-CS). Embed-completion: all 381 re-embedded via canonical `search_document:` path → homogeneous space (platform `6d54d01`). COSINE_FLOOR calibrated → **0.74 PROVISIONAL-v2** by golden-set / zero-false-ground method, closes §11 flag (platform `9dc2b8d`). Canonical chapter-title map (platform `6cd68c8`). Added §7.1 ingestion contract (chunker caps / re-embed-all / title map / §2.9.9) + §12 residue ledger. §4 FRESH DDL recorded as SHIPPED (migrations 0026/0027/0028) — execution status, prose unchanged. R35 flag remains open. | Chief Product Architect (Brain) — founder-ratified |
