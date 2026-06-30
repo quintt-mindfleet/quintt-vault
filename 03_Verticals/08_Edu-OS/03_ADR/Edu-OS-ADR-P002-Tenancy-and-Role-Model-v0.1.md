@@ -2,8 +2,8 @@
 title: "Edu OS — Tenancy & Role Model (Four-Layer Authorization)"
 type: vertical-adr
 status: locked
-version: v0.2
-last_updated: 2026-06-20
+version: v0.3
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -22,7 +22,7 @@ tags: [edu-os, adr, tenancy, authorization, rbac, rls, role-model]
 
 ## 1. Status & Scope
 
-**LIVING** (v0.2). This ADR rules the Edu OS authorization architecture: the tenancy boundary, the four-layer access model, the enforcement-point separation, the target membership schema, and the strict subset built for the Tamil Nadu Education Minister demo. It inherits the fiduciary boundary locked in **A1 ([[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]])** and reshapes the Academy substrate (SPEC-DM-001) toward institution-readiness. It does **not** author migration DDL — that is A4 (schema refactor build). This ADR decides; A4 builds.
+**LIVING** (v0.3). This ADR rules the Edu OS authorization architecture: the tenancy boundary, the four-layer access model, the enforcement-point separation, the target membership schema, and the strict subset built for the Tamil Nadu Education Minister demo. It inherits the fiduciary boundary locked in **A1 ([[Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0]])** and reshapes the Academy substrate (SPEC-DM-001) toward institution-readiness. It does **not** author migration DDL — that is A4 (schema refactor build). This ADR decides; A4 builds.
 
 ## 2. Context (established, not re-derived)
 
@@ -38,7 +38,7 @@ Evaluated against a seven-axis access-control spectrum and deliberately narrowed
 
 **D3 — Capability (CapBAC): *what an agent/service is authorised to do.*** The AGENT/SERVICE token layer — the AI tutor and the government aggregator carrying scoped, verifiable authority. **Net-new; not in current code.** Cryptographic infrastructure (OAuth2 / DIDs / macaroons) is **deferred to Phase-2**. For the demo, the tutor's Capability *is* the already-locked corpus boundary (tutor scoped to the uploaded chapter only). This is the layer at which A1's machine-level guarantees are enforced (§7).
 
-**D4 — Scope (SBAC): *where it applies.*** The organisational reach of a grant: `tenant → department → course → section → cohort → subject-domain`. Its own dimension, distinct from Skill.
+**D4 — Scope (SBAC): *where it applies.*** The organisational reach of a grant: `tenant → department → course → section → cohort → subject-domain`. Its own dimension, distinct from Skill. The **`subject-domain`** terminus — designed here, previously un-instantiated — is realized for curriculum access by `curriculum_allocations` (R29 §4.1: class `org_unit` → `curriculum_source`) enforced through the **Curriculum-Access SBAC overlay** (R22 §5: `can_read_source()` on `chunks`). The institution allocates curriculum to a class; the student never self-enrolls (S-10/S-42). This instantiates the dimension without adding an axis — it is Scope resolving to allocated sources.
 
 **D5 — Relationships (ReBAC, folded into RLS).** `guardian↔child` and `teacher↔student` relationship tables feed **Scope** as relationship-scoped row filters in RLS joins. **Not a separate axis** — they are how Scope resolves for guardians and teachers.
 
@@ -97,5 +97,6 @@ The model is designed unconditionally — A1 makes it mandatory for Edu OS minor
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-06-30 | **D4 Scope — `subject-domain` instantiated (Arc-2 vault #3, S-42).** Annotated the designed-but-un-instantiated `subject-domain` Scope terminus as now realized for curriculum access via `curriculum_allocations` (R29 §4.1) + the Curriculum-Access SBAC overlay (R22 §5, `can_read_source()` on `chunks`). Executes the S-42 founder ruling (institution allocates curriculum to classes; student never self-enrolls, S-10). No new axis — Scope resolving to allocated sources. Minor-bump (this ADR's cadence). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Status draft→living. Q-A2-1 resolved (counsellor/mentor → Role; admissions/IQAC/class-rep → Skills). §8 reframed: minor/guardian designed unconditionally, build-sequencing deferred to A4 with synthetic-demo default (Q-A2-2). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Four-layer authorization model (Role/Skill/Capability/Scope) + relationship-RLS; enforcement-point separation; target membership schema; minister slice; A1 cross-reference. §8 (minor/guardian) held conditional on real-vs-synthetic demo-data input. | Founder (AG) — drafted with Chief Product Architect |
