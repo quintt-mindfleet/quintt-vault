@@ -2,7 +2,7 @@
 title: "Edu OS — Assessment & Remediation (Concept-Level Mastery)"
 type: vertical-kb
 status: locked
-version: v0.3
+version: v0.3.1
 last_updated: 2026-07-01
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -98,14 +98,33 @@ prior text left implicit.
   AR-Q3 content-ingest obligation (R34 §8 content operation; library-wide it is Stage-4,
   partially outsourceable). The Stage-3 demo proves the loop on ONE fully-covered chapter.
 
-- **`modules`/`lessons` tables** (as-built academy spine) are superseded by the curriculum
-  spine for concept enumeration; their drop-vs-dormant disposition is a platform-lane reconcile
-  (tracked, not decided here). `remediation_cycle_cap` stays **2** (AR-D4) — unchanged.
+- **`modules`/`lessons` tables** are superseded by the curriculum spine for concept
+  *enumeration* (mastery READ), but are RETAINED as the assessment spine: an MCQ
+  `assessment_item` belongs to a `lesson` belongs to a `module`. The two spines bridge on
+  **`section_ref`** (the R34 §3 anchor) — `assessment_items.section_ref` = `sections.section_ref`
+  = `concept_progress.section_ref`. There is no uuid FK between them BY DESIGN; `section_ref`
+  is the soft key so curriculum and assessment author independently and meet at the section.
+  The mastery WRITE seam (`record_assessment_outcome`) correctly reads `assessment_items` (where
+  MCQs live) and derives mastery per `section_ref` — it is NOT rewritten to the corpus spine
+  (there are no MCQs in `chunks` to derive from).
+
+- **Module ≡ chapter, made explicit (S-43 follow-on).** The §8a ruling that mastery keys on
+  `chapter_no` requires a stable `module → chapter` binding. As-built `modules` carries no
+  `chapter_no`, so a `module`'s chapter identity was implicit. Resolved: `modules` gains a
+  **`chapter_no int`** column (platform 0063) — one module per chapter, the honest schema
+  expression of "module = the unit a chapter's lessons hang under." `chapter_no → module_id`
+  becomes a clean indexed lookup the assessment submit/items routes use to resolve the
+  `:moduleId` path param (which carries `chapter_no`, per the §8a contract ruling) to the
+  module the MCQs hang under. This is a 1-column additive migration; the assessment seam and
+  `lessons`/`assessment_items` shapes are unchanged.
+
+- `remediation_cycle_cap` stays **2** (AR-D4) — unchanged.
 
 ## 9. CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.3 | 2026-07-01 | **§8a as-built enumeration reconcile (S-43 follow-on, code-as-SSoT) — no design change.** Records founder ruling A: a chapter's masterable concepts = ALL its sections (curriculum spine, `section_ref` anchor; `modules`/`lessons` superseded), and EVERY section is masterable (no un-assessed-section exclusion — preserves the Locked #6 anti-averaging posture). AR-Q3 affirmed as a HARD precondition (complete per-section MCQ coverage to complete a chapter; library-wide = R34 §8 Stage-4 content op). `getMastery` enumerates by `chapter_no`. cap stays 2 (AR-D4). Surfaced by Arc-C discovery: as-built `getMastery` enumerated from the empty academy `lessons` spine. | Founder (AG) — with Chief Product Architect |
+| v0.3.1 | 2026-07-01 | **§8a addendum (S-43): assessment-spine retention + module≡chapter binding.** Clarifies that `modules`/`lessons`/`assessment_items` are RETAINED as the assessment spine (superseded only for mastery *enumeration*); the two spines bridge on `section_ref` (no uuid FK by design); the write seam `record_assessment_outcome` correctly reads `assessment_items` and is NOT rewritten to the corpus. Rules `modules.chapter_no` (platform 0063) as the explicit module≡chapter binding so the assessment submit/items routes resolve the `chapter_no` path param to the module. 1-col additive migration; seam unchanged. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Promoted draft→living. Single-source remediation: removed 3 Academy wikilinks (substrate restated BUILT inline); §5 restated without SPEC-AE-001 cross-ref. Renumbered pre-PMO IDs (A1→ADR-P001, A2→ADR-P002, A4→R12 / R21–R23 by context, A5→R12). AR-Q2 resolved (R12 §6). classification → Internal — Authoritative. AR-D1–D5 decision block unchanged. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Concept-level mastery (concept = section), binary per-concept mastery, targeted remediation loop, bounded cycles (cap 2) + teacher escalation, teacher struggle-visibility. Supersedes SPEC-AE-001 AE-D2 for Edu OS; retains its substrate. Demo slice = 12th-CS chapter. | Founder (AG) — drafted with Chief Product Architect |
