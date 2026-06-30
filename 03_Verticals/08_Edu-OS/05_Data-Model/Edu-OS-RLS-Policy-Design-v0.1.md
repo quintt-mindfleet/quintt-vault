@@ -2,8 +2,8 @@
 title: "Edu OS — RLS Policy Design"
 type: vertical-kb
 status: locked
-version: v0.1.1
-last_updated: 2026-06-24
+version: v0.1.2
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -50,7 +50,7 @@ predicate.
 ## §3 — Helper Layer (ADR-P002 §5, regenerated)
 RLS predicates call only these: `current_user_id()`, `my_tenants()`, `has_role(role, org_unit?)`,
 `in_scope(org_unit)`, `is_guardian_of(student)`, `teaches(student)`. They read `memberships`,
-`scope_bindings`, `reachable_scope_mv`, `guardianships`, `teaching_assignments`. `has_skill(skill)`
+`scope_bindings`, `reachable_scope_mv`, `guardianships`, `teaching_assignments`, and `curriculum_allocations` (the latter backs `can_read_source(source_id)` — §5 Curriculum-Access). `has_skill(skill)`
 exists but is **app/API-side**, never in a policy. Regenerating these replaces the deployed flat
 `is_trainer()/is_admin()/is_student()` helpers (→ R23).
 
@@ -90,6 +90,8 @@ USING (
 
 ## §5 — FRESH Overlays
 - **Scope-bound (SBAC).** Faculty/HOD/registrar access is filtered by `in_scope(org_unit)` resolved through `reachable_scope_mv` — never unbounded tenant-wide.
+- **Curriculum-Access (SBAC, FRESH — S-42).** Which *curriculum source* (textbook) a reader may read is filtered by `can_read_source(source_id)`: TRUE iff the source is bound via `curriculum_allocations` to an `org_unit` the reader reaches — student via `scope_bindings`, faculty via `teaching_assignments` (both resolved through `reachable_scope_mv`); `institution-admin` reads tenant-wide (it performs the allocation). The school allocates curriculum; the student never self-enrolls (S-10/S-42). This is the curriculum half of SBAC — it narrows *which sources within the tenant*, never widening tenant boundaries. Enforces "the database makes it impossible" for curriculum access: a class is refused a textbook its school has not allocated it, at the DB layer.
+  - **Tutor-plane boundary (→ SPEC-P002).** The tutor agent retrieves `chunks` under its own CapBAC principal (ADR-P002 D3), *not* the student's RLS session, so chunks-RLS under the tutor principal would read tenant-wide. Curriculum-access on the **tutor retrieval path** is therefore enforced by passing the student's reachable-source scope into the retrieval query (SPEC-P002 §6), not by the tutor's own principal. RLS on `chunks` governs *direct* reads (student/faculty/admin); the retrieval-query scope governs the *agent* read. Both must hold for the moat invariant.
 - **Relationship (ReBAC→RLS).** `is_guardian_of` / `teaches` are row filters folded into S2; no separate ReBAC service.
 - **Child-data.** A guardian's S2 access is **comprehension-only**: `progress`, `mastery`, `certificates` only — never `signals` or any derived inference (Locked #2) — and is gated on `guardianships.verified`. Child rows never expose inference columns to any role.
 - **Government aggregate.** S4-government: `SELECT` on aggregation views only, under the `govt-aggregator` role, sitting **above** per-tenant RLS, with the DP release-budget check (ADR-P001 v1.0.1); base-table access denied; every read logged.
@@ -101,7 +103,7 @@ USING (
 | STUDENT-SELF | users, enrollments, consents, progress, assessment_attempts, completions, certificates, sessions, gamification_events, profiles, signals | S2 |
 | APPEND-ONLY | audit_log, command_read_log, govt_release_log | S3 |
 | APPARATUS | assessment_items, rubrics (write) | S4 (service-role) |
-| VECTOR | chunks | S1 + `agent_scope` hard filter (build-time gate) |
+| VECTOR | chunks | S1-base (tenant membership) + **Curriculum-Access overlay** (`can_read_source` via `chunks.chapter_id → chapters.source_id`; §5) + `agent_scope` hard filter (build-time gate). Tutor retrieval-path scope → SPEC-P002 §6. |
 | COMMAND / GOVT-AGGREGATE | aggregation views, command_read_log | S4-government |
 | ASSESSOR | capstone_submissions, viva_records, assessor_assignments, placement_outcomes | S4 (assessor + scope) |
 | AUTHZ-MEMBERSHIP | memberships, skill_grants, org_units, scope_bindings, guardianships, teaching_assignments | S2-admin (institution-admin/registrar write; self-read) |
@@ -144,5 +146,6 @@ inherit a shape).
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.2 | 2026-06-30 | **Curriculum-Access SBAC overlay added; `chunks` reassigned (Arc-2 vault #2, S-42).** Executes the S-42 founder vision ruling (school allocates which class reads which textbook; student never self-enrolls, S-10). §3: `can_read_source(source_id)` helper added (reads `curriculum_allocations`, #1 / R29 v0.1.3). §5: new Curriculum-Access SBAC limb — the curriculum half of Scope, narrowing sources within the tenant; institution-admin tenant-wide; includes the tutor-plane boundary (retrieval-path scope per SPEC-P002 §6, since the tutor's CapBAC principal would otherwise read tenant-wide). §6: `chunks` VECTOR row S1+agent_scope → S1-base + Curriculum-Access overlay + agent_scope. No new shape (taxonomy preserved); chunks NOT collapsed to S2 (no owner row). Single-tenant demo invisible; adversarially provable with a second un-allocated principal. Load-bearing isolation control — founder-ratified S-42. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (§6). Removed `payments` from the STUDENT-SELF table→shape assignment (table VOID per D6; R21 v0.1.1). `certificates` retained in STUDENT-SELF and the child-data comprehension-only overlay (D4 fork-B). Single-row edit; the ~4 shape templates, helpers, overlays, and the deployed 44→4 collapse are unaffected. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial Edu OS RLS policy design. Enforcement posture (FORCE RLS, deny-by-default, user_metadata fallback removed); regenerated helper layer; the four stereotyped shape templates (tenant-read / self-or-elevated / append-only / service-role) with parameterized SQL; FRESH overlays (scope-bound SBAC, relationship ReBAC→RLS, child-data comprehension-only, government aggregate); table→shape assignment matrix; indexing/perf requirements incl. materialised reachable-scope set; deployed 44→~4 collapse routed to R23/R28. Skill (app/API) and Capability (service boundary) explicitly out of RLS. | Founder (AG) — drafted with Chief Product Architect |
