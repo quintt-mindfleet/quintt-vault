@@ -2,8 +2,8 @@
 title: "Edu OS — Assessment & Remediation (Concept-Level Mastery)"
 type: vertical-kb
 status: locked
-version: v0.2
-last_updated: 2026-06-20
+version: v0.3
+last_updated: 2026-07-01
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -72,9 +72,40 @@ The 12th-CS chapter; concepts = its sections (already tagged); per-concept binar
 - **AR-Q3:** content-ingest check (R12 corpus/ingest) — every concept (section) must carry ≥1 MCQ item or it cannot be assessed; verified at content ingest.
 - **AR-Q4:** Finer-than-section concept granularity → Phase-2.
 
+## 8a. As-Built Enumeration Reconcile (S-43 follow-on, code-as-SSoT — no design change)
+
+The mastery *model* (AR-D1/AR-D2) is unchanged; this note reconciles how `getMastery`
+ENUMERATES a chapter's concepts to the as-built corpus spine, and rules a question the
+prior text left implicit.
+
+- **Concept enumeration = the CURRICULUM spine, not the assessment spine (founder ruling A, S-43).**
+  A chapter's masterable concepts are **ALL of its `sections`** (the R34 §3 anchor: concept =
+  section; `section_ref` is the cross-table key). `getMastery` enumerates sections by
+  `chapter_no` from the certified corpus (`sections`/`chunks`) and LEFT JOINs `concept_progress`
+  on `section_ref`. The as-built `modules`/`lessons`/`assessment_items.lesson_id` join is the
+  superseded Academy spine and is NOT the concept source. `/v1/mastery/:moduleId` keys on
+  `chapter_no`.
+
+- **EVERY section is masterable (founder ruling, S-43) — option A over "MCQ-carrying sections only."**
+  A chapter is complete iff EVERY section is mastered, with no averaging and no exclusion of
+  un-assessed sections. Rationale: excluding un-assessed sections would re-introduce the
+  averaging-gap dishonesty that Locked #6 retired (completeness as a function of authoring
+  coverage, not learning). Mastery is total over the certified chapter.
+
+- **AR-Q3 is therefore a HARD PRECONDITION, not a footnote.** Under ruling A an un-assessed
+  section (no MCQ `assessment_item`) is permanently un-masterable, so a chapter is not
+  completable until EVERY section carries >=1 MCQ. Complete per-section MCQ coverage is the
+  AR-Q3 content-ingest obligation (R34 §8 content operation; library-wide it is Stage-4,
+  partially outsourceable). The Stage-3 demo proves the loop on ONE fully-covered chapter.
+
+- **`modules`/`lessons` tables** (as-built academy spine) are superseded by the curriculum
+  spine for concept enumeration; their drop-vs-dormant disposition is a platform-lane reconcile
+  (tracked, not decided here). `remediation_cycle_cap` stays **2** (AR-D4) — unchanged.
+
 ## 9. CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-07-01 | **§8a as-built enumeration reconcile (S-43 follow-on, code-as-SSoT) — no design change.** Records founder ruling A: a chapter's masterable concepts = ALL its sections (curriculum spine, `section_ref` anchor; `modules`/`lessons` superseded), and EVERY section is masterable (no un-assessed-section exclusion — preserves the Locked #6 anti-averaging posture). AR-Q3 affirmed as a HARD precondition (complete per-section MCQ coverage to complete a chapter; library-wide = R34 §8 Stage-4 content op). `getMastery` enumerates by `chapter_no`. cap stays 2 (AR-D4). Surfaced by Arc-C discovery: as-built `getMastery` enumerated from the empty academy `lessons` spine. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Promoted draft→living. Single-source remediation: removed 3 Academy wikilinks (substrate restated BUILT inline); §5 restated without SPEC-AE-001 cross-ref. Renumbered pre-PMO IDs (A1→ADR-P001, A2→ADR-P002, A4→R12 / R21–R23 by context, A5→R12). AR-Q2 resolved (R12 §6). classification → Internal — Authoritative. AR-D1–D5 decision block unchanged. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Concept-level mastery (concept = section), binary per-concept mastery, targeted remediation loop, bounded cycles (cap 2) + teacher escalation, teacher struggle-visibility. Supersedes SPEC-AE-001 AE-D2 for Edu OS; retains its substrate. Demo slice = 12th-CS chapter. | Founder (AG) — drafted with Chief Product Architect |
