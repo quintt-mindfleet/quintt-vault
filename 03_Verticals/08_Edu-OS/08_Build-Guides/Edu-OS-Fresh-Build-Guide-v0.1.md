@@ -2,8 +2,8 @@
 title: "Edu OS — Fresh-Build Guide"
 type: vertical-kb
 status: locked
-version: v0.1.2
-last_updated: 2026-06-26
+version: v0.1.3
+last_updated: 2026-06-30
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -229,6 +229,7 @@ Over `teaching_assignments` + authoring tables: `tenant_id`,`teacher_user_id`,`o
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.3 | 2026-06-30 | **§4.1 — `curriculum_allocations` added (Arc-2 vault #1, S-42).** FRESH authz-binding table: class (`org_unit`) → curriculum source(s) it may access — the institution's "this class gets this textbook." Executes the S-42 founder vision ruling (school allocates curriculum; the student never self-enrolls, per S-10) and instantiates the previously-un-instantiated ADR-P002 D4 `subject-domain` Scope dimension. FK → R34 `curriculum_sources`; admin-scoped DEFINER write (ADR-P005 `provision_membership` pattern). Backs the R22 `chunks` curriculum-access RLS scoping (amendment #2). Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.2 | 2026-06-26 | **§4.4 Learning-State (M5) — full built-reconcile to ground-truth** (STEP-0 verified vs migrations 0003/0039–0044 + live information_schema). Owed `concept_progress` + `assessment_items.section_ref` pin added (T-2.4/T-2.10 DOD-reconcile); in the same pass corrected design-grain drift the inventory carried since v0.1 — `user_id→student_id`, `concept_ref→section_ref` across all M5 entries (per the 0039 reconcile comment); `concept_progress` PK is natural `(student_id, section_ref)`, not `UNIQUE(tenant_id,user_id,concept_ref)`; `assessment_attempts`/`completions` carry surrogate PK `id`; `assessment_items` reduced to pin-only (baseline 0003, no `tenant_id`, tenant-scoped via `lesson_id`); read-scope corrected to include the `is_guardian_of` limb added by 0044 (M7). SSoT-honesty close: inventory now matches what governs, byte-for-byte. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance (§2 coverage check). `payments` flipped **KEEP → VOID** (deployed B2C surface; demolished in CODIFY-2 per R28 §3, D6) — the load-bearing fix: the coverage check no longer instructs retention of a voided table. `certificates` KEEP annotated institution-issued completion record (D4 fork-B). `enrollments` KEEP annotated institutional rostering (B2C `pending_payment` void, D6). `capstone_submissions` KEEP annotated work-submission re-grain + `ai_use_disclosure` retained (D7). FRESH DDL (§3–§5) unaffected — no FRESH table carries B2C surface. R28/R29 coverage now agree post-excision. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Packet 3/3: persona-domain FRESH DDL (P2–P5, §5) — locked decisions enforced structurally (ruling A, k-floor, human-decided admissions, boolean-not-score eligibility, no prediction column, consent-gated minimised applicant data). Resolved R28-completeness flag cleared. R29 complete (3/3 packets). | Founder (AG) — with Chief Product Architect |
