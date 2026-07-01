@@ -2,8 +2,8 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.51
-last_updated: 2026-06-28
+version: v0.52
+last_updated: 2026-07-01
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -125,6 +125,8 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R33 | Tech PMO & Execution Register | 08_Build-Guides | BOTH | active | Edu-OS-Tech-PMO-and-Execution-Register-v0.1 |
 | R37 | B2C-Surface Excision & Institutional-Subject Conformance | 03_ADR | BOTH | locked | Edu-OS-ADR-P004-B2C-Surface-Excision-v0.1 |
 | R38 | Institution Provisioning & Student Identity | 03_ADR | FRESH | locked | Edu-OS-ADR-P005-Institution-Provisioning-and-Student-Identity-v0.1 |
+| R39 | Frontend Experiential Design Invariants | 08_Build-Guides | BOTH | locked | Edu-OS-Frontend-Experiential-Design-Invariants-v0.1 |
+| R40 | Frontend Design & Spec Inventory | 08_Build-Guides | BOTH | living | Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -178,6 +180,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.52 | 2026-07-01 | Register R39 (Frontend Experiential Design Invariants, 08_Build-Guides, locked) + R40 (Frontend Design & Spec Inventory, 08_Build-Guides, living) — the S-46 frontend design-authoring set. R39 locks the seven experiential design invariants (cinematic-for-comprehension-never-engagement, self-narrating, motion-as-meaning, invisible-pacing/no-timer, component-contract firewall, Emergent 400-credit discipline, governance-rendered) + three founder vision rulings (full-6-built product target, OpenCode-foundation-first Emergent workflow, Quintuple-internal out of DD envelope); each invariant inherits authority from a locked parent (SPEC-P003/P002, ADR-P001/P002/P004). R40 is the living per-surface frontend inventory (7-axis vault sweep) with the demo live-vs-stubbed filter. Registry Stage cells mirror each doc's frontmatter status per the §4 convention. R33 (Tech PMO) NOT edited — its Phase-6 pointer-amendment is owed at the Phase-6 GATE per the phase-gate cadence, not mid-phase. Note: R34/R36 remain absent from this table (pre-existing drift, deferred to the VMA sweep, out of scope here). | Founder (AG) — with Chief Product Architect |
 | v0.51 | 2026-06-28 | R38 status `draft` → `locked` — ADR-P005 (Institution Provisioning & Student Identity) ratified and frozen (S-35; vault `cc9c61b` registered it draft, this promotes). Registry cell mirrors the ADR frontmatter `status:` per the §-convention. Freeze-in-place (Authoring-Protocol §8 — no version bump, no rename; content unchanged from the reviewed draft). The build dependency 'R38 locked' (R33 T-6.6 depends-on) is now satisfied — Gate-0 provisioning code may execute against a locked design. | Founder (AG) — with Chief Product Architect |
 | v0.50 | 2026-06-28 | Register R38 — ADR-P005 (Institution Provisioning & Student Identity, 03_ADR) added; status draft (registry mirrors frontmatter per the §-convention; promotes to living/locked on ratification). Closes the institution-provisioning design gap ADR-P004 §8 (R37) deferred by name — admin-scoped DEFINER rostering chokepoint (`provision_membership`, substitute-not-drop predicate, adversarial-proof-binding), atomic rostering transaction (auth.admin.createUser pre-confirmed → users mirror → membership → profile → enrollment), explicit Admin-API privilege sanction, roll-number-as-email student identity (name-out, pre-confirmed) + demo/production split. Authored Stage-3 Phase-6 pre-build per amendment discipline (vault `4ab9b00`). Consumed by R33 v1.20 T-6.6/6.7/6.8 (Phase-6 provisioning rows); GAP-6 re-pointed to close via T-6.6. ADR-P004 §8 deferral closure recorded in R38 §1/§7 + the R33 GAP-6 re-point (not PMO-D-tracked — D-table covers drift, not section-level ADR deferrals). | Founder (AG) — with Chief Product Architect |
 | v0.49 | 2026-06-24 | R37 status `living` -> `locked` — ADR-P004 v0.3 cascade complete and document locked (vault `7860e30`); the §4 B2C-excision cascade landed across 10 documents (R21/R23/R03/R24/R13/R22/R14/R28/R29 + R11/R19 verified no-ops). Registry now mirrors the ADR's frontmatter `status:` per the §-convention. | Founder (AG) — with Chief Product Architect |
