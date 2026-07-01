@@ -2,7 +2,7 @@
 title: "Edu OS — Assessment & Remediation (Concept-Level Mastery)"
 type: vertical-kb
 status: locked
-version: v0.3.1
+version: v0.3.2
 last_updated: 2026-07-01
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -56,6 +56,30 @@ mastery model. Retained as BUILT: server-side MCQ scoring, short-answer formativ
 gated), answer-key stripping, the two-gate distinction, the append-only `assessment_attempts`
 ledger, and the entire summative/certificate path. The retired piece is the 95% module-average
 gate (Locked #6); this spec is the Edu OS go-forward for formative mastery.
+
+## 5a. Ledger Immutability & Demo Re-Runnability (S-45)
+
+**Enforcement (as-built, DB-layer).** The append-only `assessment_attempts` ledger is not an
+application convention — it is enforced at the database by the `learning_state_no_mutate` trigger,
+which raises `42501` on ANY `UPDATE`/`DELETE` against the ledger. "Append-only" is therefore a
+hard DB guarantee: a student's assessment-attempt history is physically immutable once written.
+This is the mastery-provenance limb of the "the database makes it impossible" posture and is
+DD-grade evidence: the record of what a learner did cannot be rewritten, by anyone, through the app.
+
+**Demo/dev re-runnability = fresh student, never a reset (founder-informed, Brain ruling S-45).**
+A repeatable 0/N→N/N mastery demo is achieved EXCLUSIVELY by provisioning a NEW student principal
+through the ADR-P005 institution-rostering chokepoint. The ledger is NEVER mutated for a re-run;
+prior attempts remain permanently on record (the audit trail working as designed). This is the
+governance-honest re-run mechanism and it strengthens the pitch: *every attempt is permanent; we
+onboard a fresh learner, we do not reset one.*
+
+**No reset seam exists, and none will be built (design ruling).** A `SECURITY DEFINER` "reset the
+ledger" function is explicitly REJECTED: its sole purpose would be to delete immutable learning
+records, making it a backdoor against the very immutability invariant that is the product's
+differentiator — and a standing item a DD reviewer would force us to defend. Any future request to
+"reset" or "clear" learning-state ledgers is a RED FLAG against this invariant, not a feature.
+(Note: a one-time LOCAL dev reset during S-44 temporarily disabled the trigger to reseed Ch-17;
+that was a local convenience only — never the demo mechanism, and not a precedent.)
 
 ## 6. DPDP / ADR-P001 Alignment
 
@@ -125,6 +149,7 @@ prior text left implicit.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.3 | 2026-07-01 | **§8a as-built enumeration reconcile (S-43 follow-on, code-as-SSoT) — no design change.** Records founder ruling A: a chapter's masterable concepts = ALL its sections (curriculum spine, `section_ref` anchor; `modules`/`lessons` superseded), and EVERY section is masterable (no un-assessed-section exclusion — preserves the Locked #6 anti-averaging posture). AR-Q3 affirmed as a HARD precondition (complete per-section MCQ coverage to complete a chapter; library-wide = R34 §8 Stage-4 content op). `getMastery` enumerates by `chapter_no`. cap stays 2 (AR-D4). Surfaced by Arc-C discovery: as-built `getMastery` enumerated from the empty academy `lessons` spine. | Founder (AG) — with Chief Product Architect |
+| v0.3.2 | 2026-07-01 | **§5a — ledger immutability enforcement + fresh-student re-demo ruling (S-45).** Records the as-built DB enforcement of the append-only `assessment_attempts` ledger (the `learning_state_no_mutate` trigger, `42501` on UPDATE/DELETE) — previously only in Academy reference docs, now in the Edu-OS SSoT as DD evidence. Rules that demo/dev re-runnability is achieved SOLELY by fresh-student provisioning via the ADR-P005 rostering chokepoint; the ledger is never mutated for re-runs. Explicitly REJECTS any `SECURITY DEFINER` reset seam as a backdoor against the immutability invariant. No design change to the mastery model. | Founder (AG) — with Chief Product Architect |
 | v0.3.1 | 2026-07-01 | **§8a addendum (S-43): assessment-spine retention + module≡chapter binding.** Clarifies that `modules`/`lessons`/`assessment_items` are RETAINED as the assessment spine (superseded only for mastery *enumeration*); the two spines bridge on `section_ref` (no uuid FK by design); the write seam `record_assessment_outcome` correctly reads `assessment_items` and is NOT rewritten to the corpus. Rules `modules.chapter_no` (platform 0063) as the explicit module≡chapter binding so the assessment submit/items routes resolve the `chapter_no` path param to the module. 1-col additive migration; seam unchanged. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Promoted draft→living. Single-source remediation: removed 3 Academy wikilinks (substrate restated BUILT inline); §5 restated without SPEC-AE-001 cross-ref. Renumbered pre-PMO IDs (A1→ADR-P001, A2→ADR-P002, A4→R12 / R21–R23 by context, A5→R12). AR-Q2 resolved (R12 §6). classification → Internal — Authoritative. AR-D1–D5 decision block unchanged. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Concept-level mastery (concept = section), binary per-concept mastery, targeted remediation loop, bounded cycles (cap 2) + teacher escalation, teacher struggle-visibility. Supersedes SPEC-AE-001 AE-D2 for Edu OS; retains its substrate. Demo slice = 12th-CS chapter. | Founder (AG) — drafted with Chief Product Architect |
