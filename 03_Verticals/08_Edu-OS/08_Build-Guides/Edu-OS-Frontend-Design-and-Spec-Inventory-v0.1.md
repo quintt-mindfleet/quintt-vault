@@ -62,7 +62,7 @@ Emergent is briefed against them. They are not restated here — R39 is authorit
 ### B1 — Learning Methods (the pedagogical spine of P1)
 | Surface | Vault doc | Renders | Build-status | BUILT/FRESH | Hard constraint |
 |---|---|---|---|---|---|
-| Lesson renderer (4-block) | SPEC-P003 §3 | Hook/Content/Activity/SessionCloser; preset-aware, pedagogy-agnostic | shell (LessonRenderer dormant in-tree) | BUILT | A3 storyboard maps 1:1 |
+| Lesson renderer (template) | SPEC-P003 §3 | Hook×1 / [Content+Activity]×N / Closer×1 / Assessment×1; N human-authored; preset-aware, pedagogy-agnostic | shell (LessonRenderer dormant in-tree; fixed-4→variable-N rework owed) | BUILT | A3 storyboard maps to scenes |
 | Soft-gate progression | SPEC-P003 §4 | reading-pace stream; action-to-advance; continue appears on min-time | partial | BUILT | A4 NO visible timer |
 | Mastery-gated unlocking | SPEC-P003 §5, SPEC-P001 | module unlocks = every concept mastered; concept=section | wired (backend proven S-46) | FRESH | — |
 | Binary per-concept mastery loop | SPEC-P001 AR-D1..D5 | per-concept binary; fail→re-teach→retake; cap 2; escalate | backend proven (S-46); frontend absent | FRESH | append-only ledger; re-demo via fresh student, never reset |
@@ -77,7 +77,7 @@ Emergent is briefed against them. They are not restated here — R39 is authorit
 | Surface | Vault doc | Renders | Build-status | BUILT/FRESH | Constraint |
 |---|---|---|---|---|---|
 | Dashboard | SPEC-P003 | curriculum, progress, mastery | partial (real /v1/profile, thin-null-safe S-41) | BUILT | — |
-| Lesson reading | SPEC-P003 §3-4 | the 4-block cinematic experience | shell, R34-gated | BUILT | A1-A4 |
+| Lesson reading | SPEC-P003 §3-4 | the templated cinematic experience (variable-N) | shell, R34-gated | BUILT | A1-A4 |
 | Tutor chat | SPEC-P002 | grounded governed turn; abstain; cite; style | inline MOCK (4 msgs) — live turn (S-46) NOT wired | BUILT→rewire | LLM_ALLOW_MOCK=false |
 | Mastery loop UI | SPEC-P001 | concept pills, remediation state, re-teach trigger, mastered-fraction | absent (backend proven) | FRESH | — |
 | Viva / Capstone | R14, ADR-P004 D7 | capstone=work-submission + teacher verify; ai_use_disclosure retained | apiStub shells | BUILT (re-grained) | B2C cert coupling VOID |

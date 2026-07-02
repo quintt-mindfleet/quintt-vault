@@ -67,8 +67,8 @@ onboarding tour system extended beyond first-run into every surface. The user ne
 ### A3 — Motion-as-meaning (the storyboard)
 Frame transitions, segment reveals, the mastery-flip, and the re-teach loop are narrative beats,
 not decoration. The learning journey is a sequence of scenes. Animation carries pedagogy.
-- **Parent authority:** maps 1:1 onto the locked four-block lesson model (SPEC-P003 §3:
-  HookBlock → ContentBlock → ActivityBlock → SessionCloser). Each block is a scene with
+- **Parent authority:** maps onto the lesson template (SPEC-P003 §3:
+  HookBlock → [ContentBlock + ActivityBlock]×N → SessionCloser → Assessment). Each block is a scene with
   entrance, hold, and transition.
 
 ### A4 — Invisible pacing (NO visible timer, ever)
@@ -152,4 +152,5 @@ lowest rigor, likely a separate observability surface rather than part of the go
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1 | 2026-07-02 | **§A3 reconcile (same-day, S-50 corrective batch) — no invariant change.** A3 parent-authority reference updated from the retired fixed-four-block lesson model to the SPEC-P003 v0.1.3 template (Hook×1 → [Content+Activity]×N → Closer×1 → Assessment×1). The motion-as-meaning invariant is unchanged; only the lesson-structure reference is reconciled. Corrects same-day. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-01 | Initial authoring (S-46, LOCKED). Consolidates the seven frontend experiential design invariants (A1 cinematic-for-comprehension-never-engagement · A2 self-narrating · A3 motion-as-meaning · A4 invisible-pacing/no-timer · A5 component-contract firewall · A6 Emergent 400-credit discipline · A7 governance-rendered), each inheriting authority from a locked parent. Records the three S-46 founder vision rulings (V1 full-6-built product target vs demo subset; V2 OpenCode-foundation-first Emergent workflow; V3 Quintuple-internal out of DD envelope). Companion to the living R40 inventory. Authored per amendment discipline before the Phase-6 frontend build consumes it. | Founder (AG) — with Chief Product Architect |
