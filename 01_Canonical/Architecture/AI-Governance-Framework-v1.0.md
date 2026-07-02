@@ -287,7 +287,9 @@ This commitment is not about hiding data from AI personas. It is about maintaini
 
 The I = MC² equation is the intellectual basis of this platform. Context compounds. Intelligence improves as the vault grows richer, the Decision-Log grows longer, and the institutional memory becomes more precise. This compounding is Quintuple's primary competitive advantage.
 
-The governance architecture protects this compounding by ensuring the vault — the C layer — is trustworthy. A vault that contains biased doctrine, inaccurate records, or poorly structured institutional memory compounds error, not intelligence. Every governance rule in this Framework is also a vault quality commitment: rules that require source citation, confidence disclosure, and human review of consequential outputs are rules that protect the quality of the context that compounds.
+The governance architecture protects this compounding by ensuring the vault — the C layer — is trustworthy.
+
+**Sharpened (see [[Quintuple-Moat-v1.0]] §4.2):** Governance does not merely *protect* the compounding — it sets the *sign* of the exponent. Compounding is unsigned: errors compound at exactly the rate knowledge does. An ungoverned loop is an error amplifier; every invariant gate is a rectifier that admits only validated deltas into the C layer. Governance-First is therefore the load-bearing term of the compounding thesis, not a safeguard beside it. A vault that contains biased doctrine, inaccurate records, or poorly structured institutional memory compounds error, not intelligence. Every governance rule in this Framework is also a vault quality commitment: rules that require source citation, confidence disclosure, and human review of consequential outputs are rules that protect the quality of the context that compounds.
 
 Governance-First is not the enemy of Compounding Intelligence. It is the architecture that makes compounding sustainable.
 

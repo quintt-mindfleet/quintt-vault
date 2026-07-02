@@ -161,6 +161,9 @@ The measure of category success: when a founder in 2034 has to explain why their
 
 **Conclusion:** The moat is architecture depth + category ownership + compounding context. Build the first two fast. The third builds itself over time.
 
+> [!note] Mechanism of the moat
+> The three copy-barriers implicit in this assessment — time-asymmetry of compounded context, substrate rebuild-cost, and methodology-as-culture — are given their full mechanism in [[Quintuple-Moat-v1.0]], the definitive company-moat articulation. Category-ownership Step 4 ("publish the architecture") is safe precisely because the published artifact is not the moat.
+
 ---
 
 *Category named by AG. First implementation: MindFleet.*

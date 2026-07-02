@@ -167,6 +167,7 @@ Search engines retrieve. I = MC² compounds. One-shot queries produce one-shot a
 | MindFleet 8-Layer Architecture | Layers 2–7 are the engineering implementation of the Context accumulation and compounding mechanism. |
 | Autonomous Enterprise | The category is defined by organisations where I = MC² is the operating model — not headcount, not fixed processes. |
 | The Founding Moment | AG's session memory protocol (chat wrapping, 4-page recap, new window) was the first manual implementation of C² — persistent context before the infrastructure existed. |
+| The Quintuple Moat | The mechanism beneath the equation — the "²" is the closed loop that compounds context; the five principles are why I = MC² holds. See [[Quintuple-Moat-v1.0]]. |
 
 ---
 
