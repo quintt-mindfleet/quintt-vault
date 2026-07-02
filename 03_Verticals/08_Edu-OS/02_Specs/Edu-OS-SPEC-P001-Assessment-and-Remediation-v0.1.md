@@ -2,8 +2,8 @@
 title: "Edu OS — Assessment & Remediation (Concept-Level Mastery)"
 type: vertical-kb
 status: locked
-version: v0.3.2
-last_updated: 2026-07-01
+version: v0.3.3
+last_updated: 2026-07-02
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -23,7 +23,7 @@ tags: [edu-os, spec, assessment, mastery, remediation, concept-level]
 
 ## 1. Scope & Placement
 
-This spec rules the Edu OS **formative** assessment model: concept-level mastery and targeted remediation. It **adopts** the built Assessment Engine substrate (SPEC-AE-001) — apparatus delivery, server-side MCQ grading, the append-only `assessment_attempts` ledger, the two-gate separation, the certificate path — and **replaces only its formative mastery model** (AE-D2: the 95% module-average gate with unlimited retries), which the locked Edu OS decision retires as pedagogically unsound. It inherits ADR-P001 (DPDP/comprehension-only) and ADR-P002 (`student`, `faculty` roles; the tutor Capability = corpus boundary). It does **not** author DDL (that is R21/R23) and does **not** touch the summative/certification path.
+This spec rules the Edu OS **formative** assessment model: concept-level mastery and targeted remediation. It **adopts** the built Assessment Engine substrate (SPEC-AE-001) — apparatus delivery, server-side MCQ grading, the append-only `assessment_attempts` ledger, the two-gate separation — and **replaces only its formative mastery model** (AE-D2: the 95% module-average gate with unlimited retries), which the locked Edu OS decision retires as pedagogically unsound. It inherits ADR-P001 (DPDP/comprehension-only) and ADR-P002 (`student`, `faculty` roles; the tutor Capability = corpus boundary). It does **not** author DDL (that is R21/R23). The Edu OS in-app assessment is a **study-verification gate** — not an examination and not a student credential: it verifies a concept was genuinely understood in class and blocks progression to the next chapter if not (fail → redo the learning → clear the gate → advance). It issues **no student-completion certificate** (voided for Edu OS under the institutional reframe; institutional/government go-live certification is a distinct concept and remains). The external board/school examination is the unchanged summative event — Edu OS neither conducts nor replaces it — so this spec authors no summative/certification path.
 
 ## 2. Decisions (locked this spec)
 
@@ -32,6 +32,8 @@ This spec rules the Edu OS **formative** assessment model: concept-level mastery
 - **AR-D3 — Targeted remediation.** A failed concept triggers a *remediation cycle*: the tutor re-teaches **only that concept** (section-scoped, corpus-bounded — the ADR-P002 tutor Capability), and the student retakes **only that concept's items**. The whole chapter is never re-taught or re-taken.
 - **AR-D4 — Bounded remediation.** Remediation cycles per concept are capped (`remediation_cycle_cap`, default **2**; configurable per tenant plan). On exhaustion, the concept is marked `escalated` and surfaced to the teacher. This retires unlimited retries.
 - **AR-D5 — Teacher-in-the-loop.** Faculty get concept-level **struggle visibility** (which concepts a student/cohort is remediating or escalated on, scoped to their cohort/section per ADR-P002 Scope), receive the exhaustion escalation, and may intervene or override (e.g., mark mastered after manual help). Routine remediation runs automatically; the human is surfaced only the cases that need them.
+
+- **AR-D6 — Assessment content bar.** Items must present a **real stem and real options** that validly discriminate *understood-in-class* from *did-not* — placeholder A/B/C/D stubs fail this bar. The bar is a **comprehension-check**, not certification/exam-grade psychometric rigor. The **answer key is the governance gate**: a graded outcome feeds the immutable `assessment_attempts` ledger, so a wrong key falsely masters or fails a student — key correctness is a governance obligation, not a content nicety. Authoring is a **P2 faculty operation** (SPEC-P006 §3.2): AI-drafted **from the certified corpus** with a **human-certified key**, or pure-human — permitted design-time; the runtime tutor stays grounded/cited/abstaining. Complete per-section item coverage remains the AR-Q3 precondition for chapter completion (§8a).
 
 ## 3. Data Model (design-level; DDL is R21/R23)
 
@@ -54,7 +56,7 @@ This spec rules the Edu OS **formative** assessment model: concept-level mastery
 This spec adopts the BUILT formative-assessment substrate (tagged BUILT) and replaces only its
 mastery model. Retained as BUILT: server-side MCQ scoring, short-answer formative-only (never
 gated), answer-key stripping, the two-gate distinction, the append-only `assessment_attempts`
-ledger, and the entire summative/certificate path. The retired piece is the 95% module-average
+ledger. The BUILT substrate's summative/certificate path is **not carried into Edu OS** — student-completion certification is void (§1); Edu OS is formative study-verification only. The retired piece is the 95% module-average
 gate (Locked #6); this spec is the Edu OS go-forward for formative mastery.
 
 ## 5a. Ledger Immutability & Demo Re-Runnability (S-45)
@@ -148,6 +150,7 @@ prior text left implicit.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3.3 | 2026-07-02 | **Study-verification-gate reframe + content bar (patch-bump, S-50 coordinated batch).** §1: stripped the inherited student-certificate residue from the adopted-substrate list and reframed the closing scope sentence — in-app assessment is a study-verification gate (not exam, not student credential), issues no student-completion certificate (void per institutional reframe), external board exam is the unchanged summative event. §5: the BUILT substrate's summative/certificate path is not carried into Edu OS (formative study-verification only). §2: added AR-D6 assessment content bar (real stem+options; answer-key = governance gate feeding the immutable ledger; P2-faculty authoring — AI-drafted-from-certified-corpus + human-certified key or pure-human, design-time). No change to AR-D1–D5 or the ledger-immutability invariant. Conforms to ADR-P001 and the R02 v0.1.1 product model. | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-07-01 | **§8a as-built enumeration reconcile (S-43 follow-on, code-as-SSoT) — no design change.** Records founder ruling A: a chapter's masterable concepts = ALL its sections (curriculum spine, `section_ref` anchor; `modules`/`lessons` superseded), and EVERY section is masterable (no un-assessed-section exclusion — preserves the Locked #6 anti-averaging posture). AR-Q3 affirmed as a HARD precondition (complete per-section MCQ coverage to complete a chapter; library-wide = R34 §8 Stage-4 content op). `getMastery` enumerates by `chapter_no`. cap stays 2 (AR-D4). Surfaced by Arc-C discovery: as-built `getMastery` enumerated from the empty academy `lessons` spine. | Founder (AG) — with Chief Product Architect |
 | v0.3.2 | 2026-07-01 | **§5a — ledger immutability enforcement + fresh-student re-demo ruling (S-45).** Records the as-built DB enforcement of the append-only `assessment_attempts` ledger (the `learning_state_no_mutate` trigger, `42501` on UPDATE/DELETE) — previously only in Academy reference docs, now in the Edu-OS SSoT as DD evidence. Rules that demo/dev re-runnability is achieved SOLELY by fresh-student provisioning via the ADR-P005 rostering chokepoint; the ledger is never mutated for re-runs. Explicitly REJECTS any `SECURITY DEFINER` reset seam as a backdoor against the immutability invariant. No design change to the mastery model. | Founder (AG) — with Chief Product Architect |
 | v0.3.1 | 2026-07-01 | **§8a addendum (S-43): assessment-spine retention + module≡chapter binding.** Clarifies that `modules`/`lessons`/`assessment_items` are RETAINED as the assessment spine (superseded only for mastery *enumeration*); the two spines bridge on `section_ref` (no uuid FK by design); the write seam `record_assessment_outcome` correctly reads `assessment_items` and is NOT rewritten to the corpus. Rules `modules.chapter_no` (platform 0063) as the explicit module≡chapter binding so the assessment submit/items routes resolve the `chapter_no` path param to the module. 1-col additive migration; seam unchanged. | Founder (AG) — with Chief Product Architect |

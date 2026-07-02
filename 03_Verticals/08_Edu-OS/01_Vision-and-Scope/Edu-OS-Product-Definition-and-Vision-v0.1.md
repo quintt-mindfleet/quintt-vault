@@ -2,7 +2,7 @@
 title: "Edu OS — Product Definition & Vision"
 type: vertical-kb
 status: locked
-version: v0.1
+version: v0.1.1
 last_updated: 2026-06-21
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -88,6 +88,22 @@ Intelligence Council* — validating what the AI teaches and acting on the compr
 surfaces. Teacher-in-the-loop is a hard invariant across every persona that produces a recommendation;
 the system proposes, a human decides (Locked #3).
 
+## §3a — The Preparation-Layer Thesis
+
+Edu OS does **not** conduct, replace, or modify examinations. External examinations — board and school exams — happen exactly as they do today: same hall, same question paper, same answer sheet, same authority. Edu OS is the **preparation layer** beneath that unchanged exam.
+
+The problem it solves is not the exam — it is the *current method of preparing for it*. Today a student spends 16–18 hours a day studying by reading, memorising, watching videos, and exploiting the loophole of studying only the repeated questions from the last decade's papers. This is **studying-to-clear, not learning** — recall optimised for one point in time, understanding absent. The thesis: **if a student genuinely understands the concept during class hours, they clear the unchanged exam without the over-study grind.** Study well at school → better outcomes, without studying all the time.
+
+## §3b — Assessment as Study-Verification Gate
+
+Edu OS's in-app assessment is **not an examination and not a student certificate.** It issues no student-completion certification (institutional/government go-live certification is a distinct concept and remains — §5). Its sole function is a **study-verification gate**: confirm the concept was genuinely understood in class, and **block progression to the next chapter if it was not** (fail → redo the learning → clear the gate → advance). This enforces in-class study and closes the loopholes the current system cannot police — cheating, selective past-paper study, passive attendance. The adaptive tutor (SPEC-P002) brings the student to genuine understanding; the assessment merely verifies it succeeded, driven entirely by permitted comprehension signals (ADR-P001 §5).
+
+## §3c — Scope Tiering
+
+**Vision superset — unchanged:** Edu OS's broad vision spans all education institutions — schools, colleges, universities, and other institutions. This document's higher-education content (NAAC/AQAR/UGC, college-scale operations) is **broad-vision-valid and retained.**
+
+**MVP scope and moat locus:** the current MVP is scoped to **schools, 7th/8th standard through 12th.** The current moat is aimed at school education specifically — the in-class-study-enforcement gate, the elimination of over-study, and preparation for the unchanged board exam are school problems. College, university, and other-institution deployment is a **deferred future tier** — same architecture, not excluded, not yet in MVP scope. The higher-education content in this document is therefore *re-layered* (vision-superset vs. MVP-locus), not deleted.
+
 ## §4 — The Intelligence Line
 Edu OS reasons on three signal classes only: **comprehension** (concept mastery, academic
 performance), **operational** (attendance, workload, lifecycle, document generation), and
@@ -128,7 +144,13 @@ framing in which government observes individual students is superseded: it would
 a regression from the already-aggregate-only command channel, and would collapse the very moat it
 appears to strengthen.)
 
+
+**Governance means process-integrity, not replication-fidelity.** The moat is that the learning-verification is *true, auditable, and un-gameable* — the append-only ledger makes the gate impossible to game, which is its pedagogical purpose, not merely due-diligence hygiene. Governance does **not** mean faithfully reproducing the incumbent curriculum authority or the 3000-year-unchanged system. Redefining that broken system is the mission.
+
 ## §6 — What Edu OS Deliberately Does Not Do
+
+- **Does not conduct or replace examinations.** External board/school exams happen unchanged; Edu OS is the preparation layer, not an exam authority (§3a).
+- **Does not issue student-completion certificates.** The in-app assessment is a study-verification gate, not a credential (§3b); institutional/government go-live certification is a distinct concept and remains.
 The system's boundaries are a design asset: a due-diligence reviewer can read exactly what Edu OS will
 never do, and that legibility *is* the DPDP moat made concrete. Edu OS does not:
 - infer behaviour, motivation, or psychological state about any minor — permanently, by hard line;
@@ -169,3 +191,4 @@ is closed.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-06-21 | Initial Product Definition & Vision (apex vision-tier doc). Absorbs the product-vision half of the Vertical Intelligence Brief v1.0 (problem, 5+1 personas, governance-first positioning, pedagogical spine); applies the three locked fixes — government aggregate-only (§5), concept-grain remediation (§3), comprehension-only intelligence line (§4); makes the behavioural-language reconciliation explicit (§6/§8), deferring enumerated exclusions to R03 §2; excludes GTM (commercial project). Reference-down discipline throughout — no scope/architecture/mechanics re-authored. Records supersession of the brief and closure of Drift D1's R02 leg. Atomic register transition R02 planned→draft. | Founder (AG) — with Chief Product Architect |
+| v0.1.1 | 2026-07-02 | Product-model sharpening (patch-bump). Added §3a preparation-layer thesis (external exam unchanged; enemy = current study-to-clear method), §3b assessment-as-study-verification-gate (not exam, not student certificate; blocks progression on fail), §3c scope-tiering (vision-superset=all institutions / MVP+moat=schools 7th/8th–12th / higher-ed re-layered not deleted); appended §5 process-integrity-not-replication-fidelity; added two §6 exclusions (does-not-conduct-exams, does-not-certify-students). Additive; conforms to ADR-P001 comprehension-only and SPEC-P001 mastery gate; no downstream authority contradicted. Part of the S-50 coordinated definitional-layer patch batch. | Founder (AG) — with Chief Product Architect |

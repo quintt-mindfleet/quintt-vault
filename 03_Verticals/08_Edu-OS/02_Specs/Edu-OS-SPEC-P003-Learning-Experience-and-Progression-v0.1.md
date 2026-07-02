@@ -2,8 +2,8 @@
 title: "Edu OS — P1 Learning Experience & Progression (SPEC-P003)"
 type: vertical-kb
 status: locked
-version: v0.1.2
-last_updated: 2026-06-30
+version: v0.1.3
+last_updated: 2026-07-02
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -48,17 +48,13 @@ roster, not a student self-onboarding flow. **`FRESH`:** for under-18 students t
 gate a minor reaching `active`; roles are tenant-scoped (ADR-P002).
 
 ## §3 — Lesson Rendering: Component Model (`BUILT`)
-Curriculum is **content-as-data** — markdown rendered as modules → lessons → segments. Lessons
-compose four locked block types: **HookBlock** (engage), **ContentBlock** (teach), **ActivityBlock**
-(apply), **SessionCloser** (synthesise). The renderer is preset-aware but **pedagogy-agnostic** —
-the same enforcement logic applies regardless of course depth.
+Curriculum is **content-as-data** — markdown rendered as modules → lessons → segments. A lesson follows a **fixed template with a variable body** (Option B, founder-settled): **HookBlock ×1** (mandatory, engage) → **[ContentBlock + ActivityBlock] ×N** (mandatory paired repeat — teach then apply/revise-check) → **SessionCloser ×1** (mandatory, synthesise) → **Assessment ×1** (mandatory, the study-verification gate — SPEC-P001). The system **enforces the template shape** (Hook, Closing, Assessment are mandatory-singular; ContentBlock and ActivityBlock are paired and repeat together); the block **count N is human-authored per chapter by pedagogical weight** at authoring time, **not** algorithm-computed (the textbook is a one-time upload; the lesson is authored once and served forever). The renderer is preset-aware but **pedagogy-agnostic** — the same enforcement logic applies across N and regardless of course depth. **ActivityBlocks are formative revise-checks and the comprehension probes that drive the adaptive tutor loop (SPEC-P002 §6a — the Activity-checkpoint cadence); they are never the gate.** The Assessment is the gate (SPEC-P001). This supersedes the prior fixed-four composition (one HookBlock / ContentBlock / ActivityBlock / SessionCloser); the four block *types* are unchanged built primitives — only their arrangement is now template-variable, with Assessment added as the terminal gate.
 
 ## §4 — Soft-Gate Progression (`BUILT` + `FRESH` Locked-#2 reframe)
 Progression is **Option A — soft gate** (`BUILT`): content streams at reading pace, an action is
 required before advancing, the continue control appears only when conditions are met, and **no
 countdown timer is ever shown** — the student is engaged, not policed. Per-component minimum-time
-enforcement (HookBlock 3 min, ContentBlock derived at ~200 WPM, ActivityBlock per segment,
-SessionCloser 2 min). Time-tracking (`time_entered/exited/spent_seconds`) posts to
+enforcement (HookBlock 3 min; each ContentBlock derived at ~200 WPM; each ActivityBlock per segment; SessionCloser 2 min) — applied **per block instance across the template's N repeats**, not to a fixed count. Time-tracking (`time_entered/exited/spent_seconds`) posts to
 `PATCH /v1/progress/{moduleId}`.
 
 **`FRESH` (Locked #2):** time-on-task is an **operational** progress/pacing signal **only** — it
@@ -111,7 +107,7 @@ cross-institutional records.
 | Element | BUILT | FRESH |
 |---|---|---|
 | Enrollment state machine | Yes | under-18 age-gate + guardian consent |
-| Component model (Hook/Content/Activity/Closer) | Yes | — |
+| Component model (Hook/[Content+Activity]×N/Closer + Assessment gate; template-variable, §3) | Yes | variable-N + Assessment terminal (FRESH) |
 | Soft-gate progression + time-tracking | Yes | time-on-task = operational-only (Locked #2 reframe) |
 | Mastery-gated unlocking | Yes | concept-level gate (R11); 95% average retired |
 | Crash-course adaptation | Yes | — |
@@ -129,6 +125,7 @@ R14 (gamification/viva/capstone/certificate, anti-piracy), R15 (parent–teacher
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.3 | 2026-07-02 | **Fixed-four → fixed-template-variable-N lesson composition (patch-bump, S-50 coordinated batch).** §3: the lesson is a fixed template with a variable body — HookBlock×1 (mandatory) → [ContentBlock+ActivityBlock]×N (mandatory paired repeat) → SessionCloser×1 (mandatory) → Assessment×1 (mandatory, the gate, SPEC-P001). System enforces template shape; N is human-authored per chapter by pedagogical weight, not algorithm-computed. ActivityBlocks clarified as formative revise-checks + the comprehension probes driving the SPEC-P002 §6a adaptive loop (Activity-checkpoint cadence) — never the gate. Block *types* unchanged built primitives; only arrangement is now variable + Assessment added terminal. §4 time-enforcement reconciled to per-instance-across-N. §10 map row reconciled. Supersedes the prior fixed-four composition. Conforms to R02 v0.1.1, SPEC-P001 v0.3.3, SPEC-P002 v0.1.1. | Founder (AG) — with Chief Product Architect |
 | v0.1.2 | 2026-06-30 | **§6 as-built grain reconcile (S-43, code-as-SSoT) — no design change.** The progression *logic* in §6 is unchanged; two artifact names are aligned to the as-built schema (R21 / platform 0004, 0039–0042): (a) `progress` is **lesson-grain** (`PK (student_id, lesson_id)`, `status started\|completed`) with no module-grain `progress.state` column — module completion is the `completions` ledger plus a lesson→module read-rollup; (b) the mastery cache is **`concept_progress`** (per-section binary mastery, SPEC-P001 AR-D2), not a non-existent `progress.mastery_state_cached` column. Discharges the reconcile the 0039 migration comment anticipated. Surfaced by the T-6.10 api read-path rewrite (edu-os-api 3482354) which corrected code that referenced the non-existent columns. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1.1 | 2026-06-24 | ADR-P004 B2C-excision conformance. §2 learning-journey state machine reframed institutional: `rostered → enrolled → active → completed` — B2C `account`/`plan`/`payment` states void (D6); the self-onboarding mechanic (profile upsert as a self-service step) reframed to institutional rostering/provisioning (D2). The `governed_record` + guardian-consent activation gate is **retained** (DPDP fiduciary spine), re-attributed to institutional collection. §8 C1 surface: `payment` removed. §1 lead reframed. Progression/mastery spine unchanged. Patch-bump (Authoring-Protocol §8). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial P1 Learning Experience & Progression spec. BUILT: enrollment state machine, content-as-data component model (Hook/Content/Activity/Closer), soft-gate progression + per-component time-tracking, mastery-gated unlocking, crash-course adaptation, C1 surfaces. FRESH: under-18 onboarding age-gate + guardian consent; concept-level unlocking (R11) retiring the 95% average; **time-on-task reframed as operational-only (Locked #2)** with low-mastery as the sole intervention trigger; aggregate-only outcomes feed. | Founder (AG) — drafted with Chief Product Architect |

@@ -2,8 +2,8 @@
 title: "Edu OS — P1 Tutor / Retrieval / Corpus (SPEC-P002)"
 type: vertical-kb
 status: locked
-version: v0.1
-last_updated: 2026-06-21
+version: v0.1.1
+last_updated: 2026-07-02
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -85,6 +85,12 @@ section-scoped, reasons, cites, and audits as any turn. Cycles are bounded by
 (C7). The fail → re-teach-concept → retake-concept loop is in scope (vault completeness); the
 demo corpus/seed is not (separate project).
 
+## §6a — Adaptive Comprehension Loop (`FRESH` — knowledge-driven)
+
+The product-core teaching loop. Distinct from §6 (which is assessment-gate remediation, triggered by a failed assessment): §6a is the **in-lesson** loop that fires during teaching, at the Activity checkpoints of the lesson template (SPEC-P003). The Tutor teaches a concept grounded (§3/§7) → **probes** via the Activity comprehension-check → the student's response is a **state-of-knowledge signal** (ADR-P001 §5 PERMITTED — an assessment/mastery outcome, never a state-of-mind inference). If the concept is demonstrated, advance. If not (**score not met = the current teaching method was not efficient for this student**), the Tutor **switches teaching method** and re-teaches the **same certified content a different way** — a different `style_mode` (§9), tutor-selected on the gap. The switch changes **pedagogy only, never source**: every re-teach turn stays grounded, cited, and abstains on insufficient grounding exactly as any turn (§3/§7). The in-lesson loop is bounded by an **in-lesson re-teach cap (default 2, tunable per tenant plan)**; on exhaustion the concept is escalated to the teacher (C7), mirroring the AR-D4 assessment-gate escalation.
+
+**Detection is strictly knowledge-driven — the moat-preserving line.** "Non-understanding" is detected ONLY from a demonstrated comprehension result (the probe/Activity outcome), NEVER from any behavioural, emotional, or psychological inference about the student. The Tutor has no signal of student state-of-mind and cannot acquire one: this is architecturally incapable of behavioural inference (ADR-P001 §5 PROHIBITED; the Permitted Comprehension-Signal Catalogue is a closed allow-list that structurally refuses any non-comprehension key). The adaptive loop consumes only the comprehension signals that already exist — it adds no new signal class.
+
 ## §7 — Reasoning, Citations & Pedagogy
 The Brain reasons strictly over retrieved context — **no parametric-knowledge claims** — and
 attributes every claim to `{chapter_id, section_heading, source_path}`; insufficient grounding
@@ -104,8 +110,12 @@ results.
 
 ## §9 — Style Modes & History
 `style_mode ∈ standard|simple|exam-prep|eli5|conversational|quiz-me` (default `standard`); no
-style applied on abstain. `history` = last-3 prior-turn summaries only — raw text never stored.
-`BUILT`.
+style applied on abstain. Modes are **student-selectable at any time** (the student may toggle
+freely — agency preserved) **and tutor-selectable on an unmet probe** (§6a: the Tutor switches the
+mode on a demonstrated comprehension gap, since an unmet probe means the current method was not
+efficient). The tutor-triggered switch is an added layer on top of student selection, not a
+replacement for it. `history` = last-3 prior-turn summaries only — raw text never stored.
+`BUILT` (student-select) + `FRESH` (tutor-select-on-gap, §6a).
 
 ## §10 — Failure Modes
 Audit-write failure → `decision: error` (hard-stop; `system_errors` + alert) — **not** an
@@ -136,4 +146,5 @@ R13 (learning experience), R30 (model infra).
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.1.1 | 2026-07-02 | **Adaptive comprehension loop (patch-bump, S-50 coordinated batch).** Added §6a — the in-lesson, knowledge-driven adaptive teaching loop (product core): teach → probe at Activity checkpoints → state-of-knowledge signal (ADR-P001 §5 permitted) → on unmet probe, tutor switches teaching method (a different §9 style_mode) and re-teaches the same certified content differently → re-probe → in-lesson cap 2 (tunable) → escalate to teacher (mirrors AR-D4). Pedagogy-only switch; grounding/citation/abstention preserved every turn. Detection strictly knowledge-driven, architecturally incapable of behavioural/emotional inference (the moat-preserving line). §9 updated: style modes are student-selectable AND tutor-selectable-on-unmet-probe (student agency retained; tutor-switch is an added layer). Distinct from §6 assessment-gate remediation. Conforms to ADR-P001, the R02 v0.1.1 product model, and SPEC-P001 v0.3.3. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial P1 Tutor/Retrieval/Corpus spec. BUILT governed-tutor restated (LCM read-only Hands; 5-stage C2 turn pipeline; HNSW+BM25→RRF retrieval with locked params, agent_scope gate, G1 scoped JWT; Two-Consumer corpus boundary with dual gate + MANIFEST; style modes; failure modes). FRESH: gateway guardrails; section-scoped retrieval mode + the section-scoped remediation invocation wiring R11 AR-D3/AR-Q2; similarity_floor/embedding-prefix calibration task; per-persona corpus partition; unified hash-chained audit; component-level + SafeRAG eval. Resolves the parked decision spine (audit/drift/synthetic resolved upstream). | Founder (AG) — drafted with Chief Product Architect |
