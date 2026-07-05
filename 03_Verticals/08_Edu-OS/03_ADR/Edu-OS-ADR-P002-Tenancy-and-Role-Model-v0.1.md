@@ -2,8 +2,8 @@
 title: "Edu OS — Tenancy & Role Model (Four-Layer Authorization)"
 type: vertical-adr
 status: locked
-version: v0.3
-last_updated: 2026-06-30
+version: v0.4
+last_updated: 2026-07-05
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -37,6 +37,8 @@ Evaluated against a seven-axis access-control spectrum and deliberately narrowed
 **D2 — Skill (SKBAC): *what you can trigger.*** Which features/actions a role-holder may invoke, gated by `role + tenant subscription plan + compliance`. **This is the layer the built code and SPEC-DM-001 mislabel "capability"** (`is_assessor`, `assess`, `approve`, `publish-AQAR`). They are relabelled **Skills**. Skills are not positional and not row-level; they gate functional surfaces. Per Q-A2-1, these administrative titles are Skills on an existing role, not base roles: `manage-admissions` (admissions-officer → registrar/institution-admin); the compliance bundle `publish-AQAR | generate-SSR | run-OBE-attainment` (IQAC/compliance-officer → faculty/HOD/admin); and `class-coordination` (class-rep = `student` + this Skill, section-scoped).
 
 **D3 — Capability (CapBAC): *what an agent/service is authorised to do.*** The AGENT/SERVICE token layer — the AI tutor and the government aggregator carrying scoped, verifiable authority. **Net-new; not in current code.** Cryptographic infrastructure (OAuth2 / DIDs / macaroons) is **deferred to Phase-2**. For the demo, the tutor's Capability *is* the already-locked corpus boundary (tutor scoped to the uploaded chapter only). This is the layer at which A1's machine-level guarantees are enforced (§7).
+
+**D3-ACQUISITION (S-53 amendment)** — how the government-aggregator Capability is ACQUIRED, distinct from what it authorises (above). Production token infrastructure (OAuth2 / DIDs / macaroons) remains Phase-2-deferred. For the Stage-3 demo, the Capability is acquired as a SERVICE IDENTITY: a non-login Postgres role (`quintuple_govt_aggregator`) EXECUTE-scoped to exactly the two release functions (`govt_release_kpi`, `govt_release_faculty_ops`) and denied all base tables / MVs / persona doors — assumed by a dedicated, tightly-scoped API connection path SEPARATE from the authenticated request pool. The demo binds this to a single representative principal (below). Mechanism (aggregate-only, k-anon≥10, DP ε-budget, audit) is ADR-P001 §4.3, deployed + proven S-34 — NOT re-decided here. This amendment records ACQUISITION only.
 
 **D4 — Scope (SBAC): *where it applies.*** The organisational reach of a grant: `tenant → department → course → section → cohort → subject-domain`. Its own dimension, distinct from Skill. The **`subject-domain`** terminus — designed here, previously un-instantiated — is realized for curriculum access by `curriculum_allocations` (R29 §4.1: class `org_unit` → `curriculum_source`) enforced through the **Curriculum-Access SBAC overlay** (R22 §5: `can_read_source()` on `chunks`). The institution allocates curriculum to a class; the student never self-enrolls (S-10/S-42). This instantiates the dimension without adding an axis — it is Scope resolving to allocated sources.
 
@@ -92,11 +94,23 @@ The model is designed unconditionally — A1 makes it mandatory for Edu OS minor
 - **Q-A2-1 (RESOLVED v0.2):** Remaining titles bucketed — counsellor/mentor → Role; admissions/IQAC-compliance/class-rep → Skills (D1/D2).
 - **Q-A2-2 (deferred → A4-planning):** Real vs synthetic demo data. Default synthetic; firm checkpoint at A4, not a blocker on this ADR.
 - **Q-A2-3:** Next free ADR P-number — proposed P002; confirmed at authoring by listing `03_ADR`.
+- **Q-A2-4 (S-53, OPEN — founder/policy)** — HUMAN-BIND of the government-aggregator Capability: what real-world entity holds it. Three options, trade-offs:
+  · Central-government single national aggregator — simplest; one principal,
+    one trust boundary; but concentrates national data access in one identity.
+  · Per-state education-department principals (federated) — each state sees only
+    its own aggregate; matches Indian education federalism; more principals to
+    govern.
+  · Ministry-scoped identity — a named ministry principal; between the two.
+  DEMO RESOLUTION (S-53): a single representative "Ministry" principal bound to
+  `quintuple_govt_aggregator` — sufficient to demonstrate the channel. PRODUCTION
+  human-bind stays OPEN pending Stage-4 GTM (which state / which ministry informs
+  it). Do NOT resolve; this is a founder/policy decision, not technical.
 
 ## 10. CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.4 | 2026-07-05 | **D3 acquisition path + Q-A2-4 human-bind opened (S-53).** D3-ACQUISITION: how the government-aggregator Capability is acquired — as a SERVICE IDENTITY (`quintuple_govt_aggregator` Postgres role EXECUTE-scoped to release functions, separate API connection path). Production token infra deferred to Phase-2. Q-A2-4: human-bind options opened (central vs per-state vs ministry) with demo-resolution (single Ministry principal); production decision founder/policy. Mechanism (aggregate-only/k-anon/DP/audit) unchanged from ADR-P001 §4.3. | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-30 | **D4 Scope — `subject-domain` instantiated (Arc-2 vault #3, S-42).** Annotated the designed-but-un-instantiated `subject-domain` Scope terminus as now realized for curriculum access via `curriculum_allocations` (R29 §4.1) + the Curriculum-Access SBAC overlay (R22 §5, `can_read_source()` on `chunks`). Executes the S-42 founder ruling (institution allocates curriculum to classes; student never self-enrolls, S-10). No new axis — Scope resolving to allocated sources. Minor-bump (this ADR's cadence). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Status draft→living. Q-A2-1 resolved (counsellor/mentor → Role; admissions/IQAC/class-rep → Skills). §8 reframed: minor/guardian designed unconditionally, build-sequencing deferred to A4 with synthetic-demo default (Q-A2-2). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Four-layer authorization model (Role/Skill/Capability/Scope) + relationship-RLS; enforcement-point separation; target membership schema; minister slice; A1 cross-reference. §8 (minor/guardian) held conditional on real-vs-synthetic demo-data input. | Founder (AG) — drafted with Chief Product Architect |
