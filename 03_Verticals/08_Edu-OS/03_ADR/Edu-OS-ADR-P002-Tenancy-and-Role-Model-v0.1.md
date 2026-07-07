@@ -2,8 +2,8 @@
 title: "Edu OS — Tenancy & Role Model (Four-Layer Authorization)"
 type: vertical-adr
 status: locked
-version: v0.4
-last_updated: 2026-07-05
+version: v0.5
+last_updated: 2026-07-06
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 agent_scope: internal-exclude
@@ -111,6 +111,7 @@ The model is designed unconditionally — A1 makes it mandatory for Edu OS minor
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.4 | 2026-07-05 | **D3-ACQUISITION + Q-A2-4 human-bind opened (S-53).** D3-ACQUISITION: refined to two-role service-identity path — `edu_os_govt_svc` (LOGIN, SET-capable member) → `quintuple_govt_aggregator` (non-login, EXECUTE-scoped). Migration platform 0072. Proven: only `edu_os_govt_svc` can reach the aggregator; owner/authenticated roles cannot. Q-A2-4: demo binds single Ministry principal to `edu_os_govt_svc`; production decision founder/policy. Mechanism unchanged from ADR-P001 §4.3. | Founder (AG) — with Chief Product Architect |
+| v0.5 | 2026-07-06 | **D4-SCOPE REALIZED — the four-layer model is now BUILT + DB-PROVEN LIVE (S-55/S-56).** Status/mechanism refresh only — NO decision re-opened, no D-layer added, body unchanged; the ADR remains `locked`. D4 Scope (subject-domain authorization), designed-only through v0.4, is now realized and proven on the hosted government substrate: `curriculum_allocations` + `can_read_source()` + the `chunks` RLS student-limb (T-6.9; migrations platform 0080/0081), proven live (S-55) — un-allocated principal DB-refused (0 rows), allocated principal reads only its allocated source, cross-scope read refused BY THE DB. With D3-ACQUISITION (v0.4) already proven, all four authorization layers are now deployed + DB-enforced in-India (ap-south-1), not merely designed — the tenancy ADR self-attests the moat is realized, the frontend consumed the existing contract surfaces with no auth-model amendment. Recorded here for DD provenance; the operative build-state lives in R33 (T-6.9 done) + the S-55 recap. Production token infra (OAuth2/DIDs/macaroons) remains Phase-2-deferred (unchanged). | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-06-30 | **D4 Scope — `subject-domain` instantiated (Arc-2 vault #3, S-42).** Annotated the designed-but-un-instantiated `subject-domain` Scope terminus as now realized for curriculum access via `curriculum_allocations` (R29 §4.1) + the Curriculum-Access SBAC overlay (R22 §5, `can_read_source()` on `chunks`). Executes the S-42 founder ruling (institution allocates curriculum to classes; student never self-enrolls, S-10). No new axis — Scope resolving to allocated sources. Minor-bump (this ADR's cadence). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-06-20 | Status draft→living. Q-A2-1 resolved (counsellor/mentor → Role; admissions/IQAC/class-rep → Skills). §8 reframed: minor/guardian designed unconditionally, build-sequencing deferred to A4 with synthetic-demo default (Q-A2-2). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-06-20 | Initial draft. Four-layer authorization model (Role/Skill/Capability/Scope) + relationship-RLS; enforcement-point separation; target membership schema; minister slice; A1 cross-reference. §8 (minor/guardian) held conditional on real-vs-synthetic demo-data input. | Founder (AG) — drafted with Chief Product Architect |
