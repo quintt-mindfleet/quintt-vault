@@ -2,8 +2,8 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.52
-last_updated: 2026-07-01
+version: v0.53
+last_updated: 2026-07-09
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -32,8 +32,30 @@ tags: [edu-os, pmo, index, register, vault-creation, governance]
 development-ready state — every domain fully specified so engineering can build with no
 missing design.
 
-**Out of scope (handled in a separate project):** Runway, the minister demo, GTM,
-pricing, and commercial sequencing. These do not set priority or scope here.
+**Amended scope (2026-07-09, founder ruling — S-58 D11):** The six-stage portfolio map
+collapses to four. Stage 3 (Development) remains isolated — it was the only stage carrying a
+build surface. Stages 4 (Commercial), 5 (Outreach) and 6 (Proposal) **merge into a single
+authoring stage**, because all three emit vault prose from one dependency graph: unit
+economics constrain pricing, pricing constrains what the narrative may claim, and the
+narrative determines how the proposal argues. Isolating them would force three passes over
+one graph and guarantee drift between them.
+
+**Consequently the commercial, narrative, and proposal layers are IN SCOPE for this vault**
+and governed by this index. This supersedes the original v0.1 charter clause that placed
+GTM, pricing, and commercial sequencing in a separate project.
+
+**Out of scope (founder-owned, not this index):** runway, capital structure, fundraise
+sequencing, and signed-contract execution.
+
+**Gates carry verbatim** — the condition attached to the collapse and accepted at ratification.
+Registers, session recaps, assert-gated writes, per-repo isolation, and the two-register
+narrative discipline are unchanged.
+
+**Carried Stage-3 END-bar (OPEN, parallel, Brain-owned):** ≥100 real test users; DD-true
+from-zero hosted rebuild (`db push` clean 0001→head + re-runnable seeds); credential
+rotation Phase-2; the technical/infra tail. This track gates the **emission** of the minister
+proposal, not its **authoring**. Authoring proceeds now; the proposal does not leave the
+building until the bar is met.
 
 **Single-source-of-truth rule:** The Edu OS vault is **self-contained**. A developer,
 auditor, or due-diligence reviewer opens this one vertical and finds the whole technical
@@ -60,6 +82,34 @@ The **vault** is development-ready when every MVP-scope register item is at `liv
 `locked`, the Drift Register (§7) is closed, and the Refactor Plan + Fresh-Build Guides
 exist.
 
+### §2.1 — Definition of Commercial-Ready
+
+A commercial domain is commercial-ready when it carries: (1) a stated model; (2) quantified
+unit economics with every assumption declared and confidence-tagged `High | Medium | Low`;
+(3) a procurement-pathway fit — how a government or institutional buyer actually transacts it;
+(4) a link to at least one falsifiable proof rung (the five-rung PMF ladder, S-58 D9); and
+(5) **no open input masked as a fact.**
+
+The **commercial layer** is commercial-ready when every `09_Commercial` register item is at
+`living` or `locked`, and no artifact cites a number whose precondition is unmet.
+
+### §2.2 — Definition of Proposal-Ready
+
+A `10_Narrative-and-Proposal` artifact is proposal-ready when: (1) every claim resolves to a
+`09_Commercial` or technical vault document via the Evidence Pack Index (R55); (2) it
+**originates no number of its own**; (3) its narrative register (A = internal / B = external)
+is declared in frontmatter; and (4) each unmet proof is named, owned, and dated — never
+omitted.
+
+### §2.3 — Track Firewall (structural, not stylistic)
+
+`09_Commercial` is **authoritative**: the single source of every commercial number.
+`10_Narrative-and-Proposal` is **derived**: it may cite `09_`, and may never originate a claim.
+
+A number invented inside a deck is the single most likely way this company loses credibility
+in front of a procurement officer or an economic advisor. The firewall is topological so that
+it holds when discipline lapses.
+
 ## §3 — Documentation Architecture (physical folder scheme)
 
 Folders are non-colliding and additive. Existing documents are **not** relocated; ADRs
@@ -77,6 +127,8 @@ register's Track column names the folder a document lives in.
 | 06_Contracts | API / service / governance contracts | Interfaces pinned |
 | 07_Governance-and-Compliance | DPDP/consent/guardian, audit & observability | Audit/DD-grade |
 | 08_Build-Guides | Refactor plan, fresh-build guides, env/config/deploy, build sequencing | Dev can start |
+| 09_Commercial | Unit economics, pricing, business model, competitive position, GTM/procurement, sales motion, support/SLA, commercial risk | Every number sourced, assumption-tagged, procurement-fitted |
+| 10_Narrative-and-Proposal | Message architecture, positioning, outreach asset specs, minister proposal, objection handbook, evidence-pack index | Every claim cites `09_` or a technical vault doc; nothing originates here |
 
 ## §4 — Master Register
 
@@ -127,6 +179,21 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R38 | Institution Provisioning & Student Identity | 03_ADR | FRESH | locked | Edu-OS-ADR-P005-Institution-Provisioning-and-Student-Identity-v0.1 |
 | R39 | Frontend Experiential Design Invariants | 08_Build-Guides | BOTH | locked | Edu-OS-Frontend-Experiential-Design-Invariants-v0.1 |
 | R40 | Frontend Design & Spec Inventory | 08_Build-Guides | BOTH | living | Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1 |
+| R41 | Commercial, Narrative & Proposal Execution Register | 00_PMO | n/a | planned | — |
+| R42 | Unit Economics & COGS Model | 09_Commercial | n/a | planned | — |
+| R43 | Pricing Model & Packaging | 09_Commercial | n/a | planned | — |
+| R44 | Business Model & Path to ₹100Cr | 09_Commercial | n/a | planned | — |
+| R45 | Competitive & Category Position | 09_Commercial | n/a | planned | — |
+| R46 | GTM & Procurement Pathway | 09_Commercial | n/a | planned | — |
+| R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | planned | — |
+| R48 | Support, Implementation & SLA | 09_Commercial | n/a | planned | — |
+| R49 | Commercial Risk Register | 09_Commercial | n/a | planned | — |
+| R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | planned | — |
+| R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | planned | — |
+| R52 | Outreach Asset Specification | 10_Narrative-and-Proposal | n/a | planned | — |
+| R53 | Proposal Architecture — Finance Minister | 10_Narrative-and-Proposal | n/a | planned | — |
+| R54 | Objection & Adversarial-Question Handbook | 10_Narrative-and-Proposal | n/a | planned | — |
+| R55 | Evidence Pack Index (claim → vault doc → proof) | 10_Narrative-and-Proposal | n/a | planned | — |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -139,6 +206,37 @@ disposition. No relocation (additive-only); the brief is archived once R02 absor
 | edu-os-vertical-intelligence-brief-v1.0.md | Vision/market source brief (non-canonical type) | **Superseded by R02** (locked 2026-06-21, R02 §8); status: superseded; retained reference-only — behavioural language superseded by R03 §2, GTM out of vault scope | No |
 | edu-os-website-content-spec-v1.0.md | Marketing page content spec | **Out of scope** — website/commercial project; not absorbed into the technical vault | No |
 | edu-os-developer-integration-spec.md | Frontend wiring for the /mindfleet/edu-os marketing page (no frontmatter, pre-schema) | **Out of scope** — pairs with the website content spec; not absorbed | No |
+
+## §4.2 — Stage-4 Authoring Sequence & Register Conventions
+
+**Coverage column.** `BUILT | FRESH | BOTH` is a build-layer axis and does not apply outside
+tracks `01_`–`08_`. Rows R41–R55 carry `n/a` by definition, not by omission.
+
+**Number assignment.** R41 is the next free ID above the highest ID in §4. Known pre-existing
+drift: R34 and R36 exist on disk but are absent from the §4 table (flagged in R40 §9, deferred
+to the vault-wide VMA sweep). That drift is **not** repaired by this amendment — folding an
+unrelated repair into a charter amendment would make the packet unauditable. R41 is safe
+regardless, being above the maximum in either set.
+
+**Authority.** R41 is **the Stage-4 plan** (the analog of R33 in the build layer): living,
+advancing at milestone gates, not re-litigated mid-stage once set. The vault remains **the
+design**. A commercial need beyond R41 is a REGISTER gap; a design need beyond the vault is a
+VAULT gap. Neither is papered over inside a pricing sheet, a narrative doc, or a proposal.
+
+**Dependency-ordered sequence** (unit economics precede pricing — a price band whose cost
+precondition is unbuilt is a hypothesis, and is labelled as one):
+
+1. **R41** — register skeleton (governs the rest).
+2. **Track 09, authoritative:** R42 → R43 → R44; R45 in parallel; then R46 → R47 → R48; R49 last (consumes all).
+3. **Track 10, derived:** R50 first (governs the track) → R51 → R52 → R53 → R54 → R55.
+4. **R55 closes the stage.** Every claim in R53 resolves to a vault document and a proof, or is
+   marked unmet with an owner and a date. This is the artifact that separates a proposal from a pitch.
+
+**Declared open inputs** (written into their artifacts confidence-tagged, never smuggled in):
+exact TN ICP via UDISE+ management×grade cut, classes 7–12 (working 20–25 lakh, **Medium**) —
+blocks R43 *lock*; optimized COGS actuals (₹20–25 is a design target, not a measurement) —
+blocks R42 *lock*; governance-demand signal from a real buyer conversation — feeds R45;
+B2B anchor proof, 2–3 transacted schools — blocks *external use* of R43, not its authoring.
 
 ## §5 — Authoring Sequence (dependency-ordered)
 
@@ -180,6 +278,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.53 | 2026-07-09 | **Charter amendment (S-58 D11, founder ruling): the six-stage map collapses to four.** Stages 4/5/6 merge into one authoring stage; commercial, narrative, and proposal layers move IN SCOPE for this vault and are governed by this index, superseding the v0.1 clause that placed GTM/pricing/commercial sequencing in a separate project. Runway/capital/fundraise/contract-execution remain founder-owned and out of scope. Gates carry verbatim (registers, recaps, assert-gated writes, two-register discipline). Carried Stage-3 END-bar recorded as an OPEN parallel Brain-owned track gating proposal EMISSION, not authoring. §2 gains §2.1 Commercial-Ready bar, §2.2 Proposal-Ready bar, §2.3 Track Firewall (09_ authoritative / 10_ derived; 10_ may cite, never originate). §3 gains tracks `09_Commercial` and `10_Narrative-and-Proposal` (additive; nothing relocated). §4 opens rows R41–R55 at `planned` (R41 register; R42–R49 commercial; R50–R55 narrative/proposal), Coverage `n/a` per the new §4.2 convention. §4.2 added: coverage convention, R41 number-assignment rationale (R34/R36 §4-absence drift explicitly NOT repaired here), R41-as-Stage-4-plan authority, dependency-ordered sequence (unit economics before pricing), and the four declared open inputs with their lock-blocking scope. No folders created in this packet; no register document authored yet. | Founder (AG) — with Chief Product Architect |
 | v0.52 | 2026-07-01 | Register R39 (Frontend Experiential Design Invariants, 08_Build-Guides, locked) + R40 (Frontend Design & Spec Inventory, 08_Build-Guides, living) — the S-46 frontend design-authoring set. R39 locks the seven experiential design invariants (cinematic-for-comprehension-never-engagement, self-narrating, motion-as-meaning, invisible-pacing/no-timer, component-contract firewall, Emergent 400-credit discipline, governance-rendered) + three founder vision rulings (full-6-built product target, OpenCode-foundation-first Emergent workflow, Quintuple-internal out of DD envelope); each invariant inherits authority from a locked parent (SPEC-P003/P002, ADR-P001/P002/P004). R40 is the living per-surface frontend inventory (7-axis vault sweep) with the demo live-vs-stubbed filter. Registry Stage cells mirror each doc's frontmatter status per the §4 convention. R33 (Tech PMO) NOT edited — its Phase-6 pointer-amendment is owed at the Phase-6 GATE per the phase-gate cadence, not mid-phase. Note: R34/R36 remain absent from this table (pre-existing drift, deferred to the VMA sweep, out of scope here). | Founder (AG) — with Chief Product Architect |
 | v0.51 | 2026-06-28 | R38 status `draft` → `locked` — ADR-P005 (Institution Provisioning & Student Identity) ratified and frozen (S-35; vault `cc9c61b` registered it draft, this promotes). Registry cell mirrors the ADR frontmatter `status:` per the §-convention. Freeze-in-place (Authoring-Protocol §8 — no version bump, no rename; content unchanged from the reviewed draft). The build dependency 'R38 locked' (R33 T-6.6 depends-on) is now satisfied — Gate-0 provisioning code may execute against a locked design. | Founder (AG) — with Chief Product Architect |
 | v0.50 | 2026-06-28 | Register R38 — ADR-P005 (Institution Provisioning & Student Identity, 03_ADR) added; status draft (registry mirrors frontmatter per the §-convention; promotes to living/locked on ratification). Closes the institution-provisioning design gap ADR-P004 §8 (R37) deferred by name — admin-scoped DEFINER rostering chokepoint (`provision_membership`, substitute-not-drop predicate, adversarial-proof-binding), atomic rostering transaction (auth.admin.createUser pre-confirmed → users mirror → membership → profile → enrollment), explicit Admin-API privilege sanction, roll-number-as-email student identity (name-out, pre-confirmed) + demo/production split. Authored Stage-3 Phase-6 pre-build per amendment discipline (vault `4ab9b00`). Consumed by R33 v1.20 T-6.6/6.7/6.8 (Phase-6 provisioning rows); GAP-6 re-pointed to close via T-6.6. ADR-P004 §8 deferral closure recorded in R38 §1/§7 + the R33 GAP-6 re-point (not PMO-D-tracked — D-table covers drift, not section-level ADR deferrals). | Founder (AG) — with Chief Product Architect |
