@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.69
+version: v0.70
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -191,7 +191,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1 |
 | R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Positioning-and-Narrative-Spine-v0.1 |
 | R52 | Enterprise Narrative & Investment Thesis | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1 |
-| R53 | Proposal Architecture — Finance Minister | 10_Narrative-and-Proposal | n/a | planned | — |
+| R53 | Minister Proposal | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Minister-Proposal-v0.1 |
 | R54 | Objection & Adversarial-Question Handbook | 10_Narrative-and-Proposal | n/a | planned | — |
 | R55 | Evidence Pack Index (claim → vault doc → proof) | 10_Narrative-and-Proposal | n/a | planned | — |
 | R56 | Deployment Topologies & Custody of the Governance Guarantee | 03_ADR | BOTH | living | Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1 |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.70 | 2026-07-11 | R53 authored (draft) — Minister Proposal. The full-narrative minister-audience document; branded + emission-gated hand-over artifact. Register B, derived from R51 minister-cut + R52 category framing, leading with sovereignty and public value. Every clause traces to Track 09; no Register-A number; detection clause honest-if-asked never headlined. Carries its OWN emission gate (frontmatter emission_gate: G4-blocked + opening statement): ships only when ≥100 users + DD-survivability true (R49 §6). Strictest firewall discipline of the vault — the doc most likely to leave the building. Register B. Atomic transition R53 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.69 | 2026-07-11 | R52 authored (draft) — Enterprise Narrative & Investment Thesis. Register-B investor narrative — the audience mirror-image of R51/R53, where capital efficiency inverts from liability to asset (R50 §1). Category size (one state = ₹100Cr-class; India = ₹1,500Cr-class) stated as size not forecast (R44). Capital efficiency narrated as *shape* — default-alive, capital-buys-speed, software-margin-by-architecture, capital-light-preserves-multiple (R42 §10.1) — with exact margins/COGS held in Register A for an NDA data room, not published. The moat as pricing power (custody + spec-authorship, D1 commoditization validated by a competitor). Why-now convergence externally dated (Annadurai window + DIKSHA EOI + DPDP May-2027 + proven commoditization, one 12-month window). The ask positioned proof-led (Axiom 8); terms/valuation held Register-A/founder-owned. Firewall drop-table (investor-cut: shape kept, numbers→NDA). Register B (derived). Atomic transition R52 planned→draft (row name updated from "Outreach Asset Specification" to the authored title). | Founder (AG) — with Chief Product Architect |
 | v0.68 | 2026-07-11 | R51 authored (draft) — Positioning & Narrative Spine. First Register-B application of the R50 doctrine. Core positioning story from the three-claim spine (real+today / only-governed+verify-yourself / proves-learning), audience-segmented across the five stakeholders. Category line ("Intelligence as a Governed System" for education), the one-sentence positioning, the elevator/paragraph/page ladder. Every claim traceable to a Track-09 source; margins dropped, value kept. Register B (derived). Atomic transition R51 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.67 | 2026-07-11 | R50 authored (draft) — Message Architecture & Two-Register Doctrine. Opens Track 10 (derived; cites Track 09, never originates). Fixes the A/B register firewall (R41 §2.3) as the rule R51–R55 are written under: Register A (internal, complete, honest — margins/demo-substrate/detection-clause/founder-solo) never crosses to audience-facing artifacts; Register B (derived, sanitized, claim→proof-traceable). This is the doctrine that makes the DD-Index-to-minister submission safe. Register A. Atomic transition R50 planned→draft. Track-10 directory opened. | Founder (AG) — with Chief Product Architect |
