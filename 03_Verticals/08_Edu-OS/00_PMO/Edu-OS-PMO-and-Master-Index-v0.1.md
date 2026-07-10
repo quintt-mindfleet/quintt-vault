@@ -2,8 +2,8 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.58
-last_updated: 2026-07-10
+version: v0.59
+last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -194,7 +194,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R53 | Proposal Architecture — Finance Minister | 10_Narrative-and-Proposal | n/a | planned | — |
 | R54 | Objection & Adversarial-Question Handbook | 10_Narrative-and-Proposal | n/a | planned | — |
 | R55 | Evidence Pack Index (claim → vault doc → proof) | 10_Narrative-and-Proposal | n/a | planned | — |
-| R56 | Deployment Topologies & Custody of the Governance Guarantee | 03_ADR | BOTH | draft | Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1 |
+| R56 | Deployment Topologies & Custody of the Governance Guarantee | 03_ADR | BOTH | living | Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
 
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.59 | 2026-07-11 | ADR-P006 (R56) draft→living — CPA decide-and-inform; architectural rulings pressure-tested, no vision change; unblocks R43 (Pricing) + R48 (Support/SLA). | Founder (AG) — with Chief Product Architect |
 | v0.58 | 2026-07-10 | R42 v0.2→v0.3, corrective. No register-status transition (R42 remains `living`). Closes A9: the v0.2 vault packet left three edits described rather than dictated and the Vault Agent authored §13.3, §14, and both CHANGELOG rows. §13.3's executor text reinstated a causal chain that §6.1 Finding 4 refutes in the same commit; §14's executor text asserted external citability for a Register-A artifact. Both corrected forward — no amend, no revert; a vault whose corrections are invisible is a vault due diligence cannot audit, for the same reason the learning ledger has no reset seam. Also: §11 renumbered and a new §11.4 derives OI-9 (throughput ceiling `44 × req/min`; Business tier ≈44,000 students, ≈4× a rented H100 at zero capex); §3 A-4 corrected for Sarvam's 40% cache discount; F-7 added. Lesson A8+A9 consolidated to R36 Tier-1: **a packet that describes an edit instead of dictating it has not been written yet.** | Founder (AG) — with Chief Product Architect |
 | v0.57 | 2026-07-10 | R42 promoted `draft`→`living`. OI-1 closed (Sarvam rate: ₹2.5/₹1.5/₹10 per 1M). §1 updated, §5 Sarvam rows filled, §6.1 Finding 4, OI-3 informational/OI-8 closed/OI-6 dissolved/OI-9 added, §11.1 corrected, §11.2 A4 resolved, §11.4 added, §13 amendments 3–4, §14 status `living`. Register transition R42 `draft`→`living`. `last_updated` drifted stale; corrected in this commit. | Founder (AG) — with Chief Product Architect |
 | v0.56 | 2026-07-10 | R42 authored (draft) — Unit Economics & COGS Model. Atomic register transition R42 `planned`→`draft`, Ref set. First artifact in track `09_Commercial` (directory created). Establishes confidence-tag discipline and models COGS as a function of ADR-P006 topology × D16 price-ladder tier, never as a scalar. Measured: fixed infrastructure ₹4,000/mo (`High`); turn shape p50 2.8K in / 1.0K out from a 31–37-request window (`High` on shape, `Low` on volume). Findings: the deployed Mistral-Large-class architecture costs ≈₹551/student-month and clears no price in the ladder (named a demo substrate); "Haiku-class default" does not clear ₹30–50; the ₹20–25 target is reachable at Mistral-Small/Nova-Lite class. Levers re-ranked (model class 30–100× dominant, output discipline 2–3×, caching third), correcting the S-58 optimization ladder. Isolates the single load-bearing experiment (small-model quality behind the substrate) on which D1/D3/D4/D7/R44 jointly depend, and derives the amended D7 pillar-1: cost floor is a consequence of substrate governance, not an independent moat. Corrects D5 (fixed cost ₹4,000/mo not ₹4L; break-even ~26 students not 3 schools; D5 re-tagged Year-2). Fixes the own-vs-rent crossover as a five-condition trigger, zero currently satisfied. Eight open inputs incl. OI-1 (Sarvam-30B rate — blocks lock) and OI-7 (Sarvam DPA — blocks all real-student traffic, per ADR-P006 C7); six falsifiers; three amendments owed to R41 §2 at the G1 gate, recorded rather than silently applied. R42 is not externally citable at `draft`. | Founder (AG) — with Chief Product Architect |

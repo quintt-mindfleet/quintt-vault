@@ -2,8 +2,8 @@
 title: "Edu OS — ADR-P006 — Deployment Topologies & Custody of the Governance Guarantee"
 type: vertical-adr
 id: ADR-P006
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-10
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG)"
@@ -311,4 +311,5 @@ Apache-2.0 self-host fallback survive intact.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | status draft→living. Ruled to `living` by the Chief Product Architect under the Part-A authority boundary (decide-and-inform): the five load-bearing rulings (D2 custody invariant, D3.4 FORCE-RLS + honest T3 detection restatement, D4.2 processor boundary + two-provider rule, D5 fail-closed, D6 hardware-outside-BOM) are architectural, pressure-tested, and change no vision/mission/goal; DPDP is now a stated national-platform property (DIKSHA), which validates provable custody as the differentiator. Unblocks R43 + R48. Founder escalation reserved to a single clause — the T3 "detection not prevention" restatement (what we tell a customer). Open questions OQ-1/OQ-3 remain open, as a live ADR requires. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-10 | Initial draft (S-59). Authored under amendment discipline when Stage-4 commercial authoring surfaced a design gap: the claim "the database makes it impossible" silently assumed Quintuple operates both the database and the model, and both premises are now false. Establishes the closed topology enum T0–T3 (D1); the Custody Invariant separating prevention from detection (D2); superuser as a first-class governance principal, `FORCE ROW LEVEL SECURITY` mandatory, and the honest T3 restatement — "the database makes it impossible without leaving a proof" (D3); the model-layer processor boundary with the five-term DPA precondition, the hard boundary data-minimisation invariant, and the two-slot provider rule with an Apache-2.0 self-host fallback (D4); fail-closed abstention on provider unavailability, motivated by the vendor's pooled-credit kill switch (D5); customer-hosted hardware outside the Quintuple BOM, preserving the ≈₹0-marginal-per-state platform property (D6); and the Governance Conformance Suite as the third-party-provable attestation seam (D7). Five alternatives recorded, including the explicitly refused "claim prevention in all topologies." Conforming cascade C1–C7; C7 gates all real-student use of any managed inference API. Blocks R43 and R48; feeds R49; elevates the carried Stage-3 from-zero rebuild from due-diligence nicety to T3 prerequisite. | Founder (AG) — with Chief Product Architect |
