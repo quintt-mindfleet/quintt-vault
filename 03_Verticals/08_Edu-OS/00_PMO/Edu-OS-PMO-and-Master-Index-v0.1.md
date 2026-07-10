@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.67
+version: v0.68
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -189,7 +189,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R48 | Support, Implementation & SLA | 09_Commercial | n/a | draft | Edu-OS-Support-Implementation-and-SLA-v0.1 |
 | R49 | Commercial Risk Register | 09_Commercial | n/a | living | Edu-OS-Commercial-Risk-Register-v0.1 |
 | R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1 |
-| R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | planned | — |
+| R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Positioning-and-Narrative-Spine-v0.1 |
 | R52 | Outreach Asset Specification | 10_Narrative-and-Proposal | n/a | planned | — |
 | R53 | Proposal Architecture — Finance Minister | 10_Narrative-and-Proposal | n/a | planned | — |
 | R54 | Objection & Adversarial-Question Handbook | 10_Narrative-and-Proposal | n/a | planned | — |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.68 | 2026-07-11 | R51 authored (draft) — Positioning & Narrative Spine. First Register-B application of the R50 doctrine. Core positioning story from the three-claim spine (real+today / only-governed+verify-yourself / proves-learning), audience-segmented across the five stakeholders. Category line ("Intelligence as a Governed System" for education), the one-sentence positioning, the elevator/paragraph/page ladder. Every claim traceable to a Track-09 source; margins dropped, value kept. Register B (derived). Atomic transition R51 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.67 | 2026-07-11 | R50 authored (draft) — Message Architecture & Two-Register Doctrine. Opens Track 10 (derived; cites Track 09, never originates). Fixes the A/B register firewall (R41 §2.3) as the rule R51–R55 are written under: Register A (internal, complete, honest — margins/demo-substrate/detection-clause/founder-solo) never crosses to audience-facing artifacts; Register B (derived, sanitized, claim→proof-traceable). This is the doctrine that makes the DD-Index-to-minister submission safe. Register A. Atomic transition R50 planned→draft. Track-10 directory opened. | Founder (AG) — with Chief Product Architect |
 | v0.66 | 2026-07-11 | R49 authored (living) — Commercial Risk Register. Last Track-09 artifact; authored directly to `living` per R41 §5 (a closed risk register is a lie). Consolidates every declared falsifier + open input across R42–R48 into one register, scored (likelihood × impact), owned, mitigated. Carries the structural risks surfaced during authoring but outside any single doc: openclaw opsec exposure (S-59 A2), executor-discipline lessons (A8/A9/A10/A11), the carried Stage-3 END-bar dependencies, and the Arm B pending experiment. G2 GATE: R45–R49 authored. Register-row transition R49 planned→living. | Founder (AG) — with Chief Product Architect |
 | v0.65 | 2026-07-11 | R48 authored (draft) — Support, Implementation & SLA. Answers D13's named residual gap (contractual continuity: SLA org + incident response). Bus-factor made contractual: continuity as a system property (vault + gated model) with named incident-response and escalation independent of founder availability. Government-grade SLA (uptime, response, DPDP 72hr breach notification per ADR-P006 D4.2). Implementation model that makes "implement today" keepable at scale: institution onboarding, teacher training (five-stakeholder map), from-zero DD-true rebuild as deployment guarantee. Honest current-state: SLA org is a funded build-out milestone, not a present fact. Register A. Atomic transition R48 planned→draft. | Founder (AG) — with Chief Product Architect |
