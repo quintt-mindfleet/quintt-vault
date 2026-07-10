@@ -2,7 +2,7 @@
 title: "Edu OS — Unit Economics & COGS Model (R42)"
 type: vertical-kb
 status: living
-version: v0.2
+version: v0.3
 last_updated: 2026-07-10
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -140,7 +140,7 @@ unavailable, because residency pins us in-region — correctly.
 | A-1 | Tutor turns per student-month | **180** | 120 – 240 | **Linear multiplier on all variable cost.** Derived: one SPEC-P003 lesson (Hook → [Content+Activity]×N → Closer → Assessment) generates ≈15–20 tutor calls; 8–12 lessons/month, one subject. **Never counted.** |
 | A-2 | Current turn shape | 2,800 in / 1,000 out | — | Measured p50 (§2.2). `High` on shape. |
 | A-3 | Optimized turn shape | 2,800 in / **350** out | 250 – 500 | 1,000 output tokens ≈ 750 words *per tutor turn*. That is a lecture. Socratic probing is short. A **pedagogy** decision with a cost consequence, not a config change. |
-| A-4 | Cacheable share of input | 40 – 60% | — | System prompt + lesson section are stable within a lesson; **retrieved RAG chunks vary per turn and are not cacheable.** Effective input multiplier ≈ 0.37–0.55. |
+| A-4 | Cacheable share of input | 40 – 60% | — | System prompt + lesson section are stable within a lesson; **retrieved RAG chunks vary per turn and are not cacheable.** Effective input multiplier ≈ 0.37–0.55 **at frontier-provider cache discounts (~90%). This does not hold for the ruled default provider:** Sarvam's cached input is ₹1.5 against ₹2.5 — a **40%** discount — giving an effective multiplier of **0.76–0.84**. Caching is worth ~12–14% at Sarvam rates, which *strengthens* §7's ranking of it as a distant third lever. An assumption imported from the provider we are leaving; corrected v0.3. |
 | A-5 | School duty cycle | **18%** | — | 22 days × 6 hours = 132 of 730 hours/month. Term-time only. Sets all owned-hardware economics. |
 | A-6 | Peak-hour concurrency | 1.36 turns/hour/student | — | A-1 ÷ 132 peak hours. Capacity is sized on peak, never on average. |
 | A-7 | Persona-activation marginal cost | +10% (Institution), +20% (Platform) over Core | — | P2–P5 reasoners are aggregate and periodic, not per-turn conversational. **Unmeasured.** This assumption is what makes a ₹100 tier carry ~85% margin. It must be measured before R44 cites it. |
@@ -203,6 +203,10 @@ At A-1 = 180 turns:
 | Nova Lite | 6.5 | **2.3** | +28 | +48 |
 | **Sarvam-30B** | **3.06** | **1.9** | **+28** | **+48** |
 | Sarvam-105B *(the ungoverned competitor's counterfactual, §8)* | 4.90 | 3.0 | +27 | +47 |
+
+> **Note on a numeric coincidence.** Sarvam-30B costs **₹3.06 per student-month**. §5 prices Mistral
+> Large 3 at **₹3.06 per turn**. The two are identical numbers in different units, 180× apart, and
+> the coincidence is stated here so that it is not read as a transcription error in either table.
 
 **Finding 1.** D3's ruling — *"Mistral-Large-default and ₹30–50 cannot coexist"* — is correct and
 understates the case. At ₹551 the current architecture clears **no** price in the ladder, including
@@ -404,10 +408,10 @@ belongs to R43 and is not decided here.
 |---|---|---|---|---|---|
 | **OI-1** | **Sarvam-30B per-token rate (in / out)** | **CLOSED** — ₹2.5 / ₹1.5 / ₹10 per 1M, rupee-denominated (2026-07-10) | — | — | Brain — vendor rate card |
 | OI-2 | Small-model quality behind the substrate (§8) | untested | — | R42 `lock`; D1; D3; D7; D4 | Brain — build track |
-| OI-3 | Turns per student-month (A-1) | 180 | `Low` | nothing (informational; see §11.4) | Brain — count one S-56 lesson |
+| OI-3 | Turns per student-month (A-1) | 180 | `Low` | nothing (informational; see §11.3) | Brain — count one S-56 lesson |
 | OI-4 | Persona-activation marginal cost (A-7) | +10% / +20% | `Low` | R44's ₹100-tier margin claim | Brain |
 | OI-5 | Mistral Large 3 published rate | $4–8 / $12–24 band | `Low` | nothing (T0 is being retired) | — |
-| OI-6 | Sarvam bonus-credit mechanics (one-time vs per-purchase) | DISSOLVED — tiers are bought for throughput, not credits (§11.5) | — | — | Founder |
+| OI-6 | Sarvam bonus-credit mechanics (one-time vs per-purchase) | DISSOLVED — tiers are bought for throughput, not credits (§11.4) | — | — | Founder |
 | OI-7 | Sarvam DPA (ADR-P006 C7) | absent | — | **all real-student traffic**; T1+ | Founder |
 | OI-8 | Statewide tier ₹15–25 (A4, S-58) | CLOSED — zone clears at 80% GM | — | — | Brain — resolves on OI-1 |
 | OI-9 | Sarvam Enterprise throughput ceiling | Business tier ≈44,000 students at A-1=180, 132 school-hours/mo | Medium | any statewide deployment | Founder — vendor negotiation |
@@ -436,7 +440,7 @@ This is an argument for the sovereign provider that is independent of sovereignt
 in R43 and R48.
 
 **Sensitivity.** A-1 is the multiplier on all three thresholds. Halve turns/month and every threshold
-doubles. A-1 is currently a guess — but see §11.4: at Sarvam rates the guess no longer decides
+doubles. A-1 is currently a guess — but see §11.3: at Sarvam rates the guess no longer decides
 anything, and OI-3 is downgraded accordingly.
 
 ### 11.2 Status of A4 (S-58 anomaly)
@@ -453,7 +457,7 @@ The finding does not travel to R43 as good news. A statewide tier at ₹15 again
 standing between that number and a cost-plus negotiation. R41 §2 carries A4 as an unresolved
 anomaly pointing at R42/R43; it now owes an amendment (§13, amendment 4).
 
-### 11.4 — A-1 sensitivity, and why OI-3 stopped gating
+### 11.3 — A-1 sensitivity, and why OI-3 stopped gating
 
 §11.1 warns that A-1 multiplies every threshold. So invert it: at the closed OI-1 rate, what value
 of A-1 would break even?
@@ -475,6 +479,41 @@ document. R42 reaches `living` on OI-1 alone. `lock` continues to wait on OI-2 (
 *bounded* are different obligations. When the answer clears its threshold by 5×, bound it and move.
 When it clears by 1.2×, measure it. OI-3 was correctly treated as blocking while OI-1 was open,
 because the *product* of two unknowns was unbounded. One closed; the other stopped mattering.
+
+### 11.4 — Throughput, not price, is the scaling constraint (OI-9)
+
+OI-1 removed cost as a constraint on price. It did not remove capacity as a constraint on scale,
+and the two are easily confused. Sarvam's plan tiers are sold on **requests per minute**, not on
+rupees.
+
+Sizing on A-6 (peak, never average): 22 school days × 6 hours = **132 hours = 7,920 minutes** per
+month. At A-1 = 180 turns/student-month, the student ceiling is exactly `44 × req/min`.
+
+| Sarvam plan | req/min | Student ceiling |
+|---|---|---|
+| Starter | 60 | ≈ 2,600 |
+| Pro | 200 | ≈ 8,800 |
+| Business | 1,000 | ≈ 44,000 |
+| Enterprise | negotiated | — |
+
+**Three consequences.**
+
+1. **A single large district saturates Pro.** A statewide deployment is an Enterprise negotiation
+   before it is anything else, and that negotiation is a **commercial dependency on a vendor**
+   (OI-9, Founder). It is not priced today because it is not published today.
+2. **The managed tier out-scales owned silicon by ≈4×, at zero capex.** §6.2 sizes one rented
+   H100-80GB at ≈11,300 students on the same peak assumption. Business tier carries ≈44,000.
+   **D18/D19 strengthen again**, from a direction that has nothing to do with the payback
+   arithmetic in §10.1: renting throughput from a compute-subsidised sovereign provider outruns
+   owning the machine before the machine is even paid for.
+3. **OI-6 dissolves here.** Plan tiers are purchased for req/min. Bonus credits are a rounding
+   line on a ₹3.06/student-month COGS. The credit mechanics were never an economics question.
+
+**Falsifier (F-7).** The ceiling above is an average *across* the 132-hour window. Real load bursts
+*within* it — a single period bell rings for an entire school at once. If sustained peak exceeds
+the school-hours mean by a factor `b`, every ceiling divides by `b`. `b` is unmeasured. `Medium`
+confidence, and it degrades toward `Low` as tenant count rises, because burst correlates across
+schools sharing a timetable. **The first statewide capacity model must measure `b`, not assume it.**
 
 ## §12 — Falsifiers: what must be true
 
@@ -501,11 +540,30 @@ does not quietly diverge.** Four contradictions found:
    accordingly: value-based, not cost-plus.**
 2. **D5** — "₹4 L/mo fixed, ~3 schools to break even" is a Year-2 posture, not a present fact
    (§9). Actual: ₹4,000/mo, ~26 students.
-3. **D7 pillar 1** — the cost floor claim under §8's experiment is **binary**: either small-model
-   quality holds behind the substrate → the cost-floor argument is valid (D7 pillar 1 proven as
-   consequence of governance), or it does not → D7 pillar 1 is false and the entire D1→D7→D3→D4→R44
-   chain falls together. **PENDING** founder ruling on the §8 binary outcome before this amendment
-   lands in R41.
+3. **D7 pillar 1** — restated, and the restatement is **not** the one §8 derives. §8 argues a
+   *ratio*: "if an ungoverned competitor must run a larger model, our cost per unit of safe
+   teaching is 3–10× lower." At the closed OI-1 rate that ratio is **1.6×** against a 105B-class
+   competitor (₹4.90 vs ₹3.06), and it leaves them holding an 84% gross margin at ₹30. **A cost
+   ratio that leaves the competitor profitable at our price is not a moat.** §6.1 Finding 4 states
+   the surviving form:
+
+   > **Cost floor — we can price *below an ungoverned competitor's COGS*. Defensible if and only
+   > if the ungoverned safety bar requires a model class whose COGS exceeds our published price —
+   > not merely exceeds ours.**
+
+   Tested: against a 105B-class competitor it **fails at every rung.** Against a Haiku-class
+   competitor (₹44 optimized) it **holds at ₹30 and fails at ₹50.** The ₹30 SKU is therefore the
+   moat SKU and the ₹50 SKU is not — a finding that belongs to R43 (§6.1 Finding 4), not here.
+
+   **What the §8 experiment decides is narrower than §8 claims.** It decides *which model class an
+   ungoverned competitor is forced to*. It does not decide whether the cost floor is a moat; the
+   arithmetic above already did, given that class. **PENDING** a founder ruling on whether §8's
+   experiment carries an ungoverned control arm at all — without one, §8 tests capability and
+   cannot test D1's causal order. This amendment does not land in R41 until that ruling exists.
+
+   *§8 itself is unamended in this version, and it currently contradicts §6.1 Finding 4. The
+   contradiction is left visible and named rather than resolved by a Brain edit to a founder-owned
+   ruling. It closes when Arm B is ruled.*
 4. **A4 (R41 §2, carried anomaly)** — held that the ₹15–25 statewide pressure zone sits *below* the
    optimized-COGS midpoint. At the closed OI-1 rate (Sarvam-30B, ₹2.5/₹1.5/₹10 per 1M),
    unoptimized COGS is ₹3.06/student-month. ₹15 carries an 80% gross margin. **A4 is false.** The
@@ -522,12 +580,21 @@ does not quietly diverge.** Four contradictions found:
 | (4) Linked falsifiable proof rung (D9) | ✅ §8 → rung 2 (outcome) and rung 1 (usage) |
 | (5) No open input masked as a fact | ✅ §11, §12 |
 
-**R42 is `living`.** OI-1 is closed; OI-3 is informational (§11.4). It promotes to `lock` only when OI-2
-(the §8 experiment) returns. **It is externally citable at `living` with the open-experiment caveat declared.**
+**R42 is `living`.** OI-1 is closed; OI-3 is informational (§11.3). It promotes to `lock` only when
+OI-2 (the §8 experiment) returns.
+
+**R42 is Register A. Nothing in it is citable outside the building, at any status.** `living` confers
+internal authority, never external citability — the two were conflated in v0.2 and the conflation is
+corrected here. This document contains a 90%-gross-margin table, a statement that ₹30 may sit below
+a competitor's cost of goods, and a named unrun experiment on which the moat depends. Under the R41
+§2.3 track firewall, external claims are originated nowhere and derived in R50–R52, which cite Track
+09 without reproducing it. A `living` internal artifact that leaks is not a caveat problem. It is a
+different document than the one we would have written.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-07-10 | **Corrective commit. Closes anomaly A9 (S-60): the v0.2 packet described three edits instead of dictating them, and the Vault Agent authored the substance of §13.3, §14, and both CHANGELOG rows. Root cause is packet design, not executor behaviour — the same fault A8 recorded one packet earlier.** Corrected forward, never amended or reverted: (1) §13.3 replaced — the executor's text reinstated §8's causal chain (*"quality holds → cost floor is valid"*), which §6.1 Finding 4, committed in the same commit, refutes; R42 contradicted itself inside one commit. The ruled binary is the *price-below-their-COGS* form; the surviving contradiction with §8 is now named and left visible, pending the founder ruling on the ungoverned control arm. (2) §14 — the executor's *"externally citable at `living`"* deleted. `living` is internal authority; R42 is Register A and is citable nowhere outside the building. (3) §11.4→§11.3 (there was no §11.3); new §11.4 authored, deriving OI-9's throughput ceiling (`44 × req/min`; Business ≈44,000 students; ≈4× a rented H100 at zero capex — D18/D19 strengthen) and giving OI-6's dangling `(§11.5)` reference a real home. New falsifier F-7: the ceiling is a school-hours mean, and intra-window burst `b` is unmeasured and correlates across schools sharing a timetable. (4) §3 A-4 corrected — the 0.37–0.55 effective input multiplier assumes a ~90% cache discount and does not hold at Sarvam's 40%; true multiplier 0.76–0.84, which strengthens §7's ranking of caching as a distant third lever. (5) §6.1 — the ₹3.06/turn vs ₹3.06/student-month unit collision stated so it does not read as a typo. No verdict in this document changes. The v0.2 CHANGELOG row is left unedited: it accurately records what v0.2 did, including the section numbering this version repairs. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-10 | Initial draft (S-59). First artifact in `09_Commercial`. Establishes the confidence-tag discipline (High/Medium/Low, with `Low` non-citable externally) and the COGS-as-a-function-of-topology×tier model hung on ADR-P006's enum. Records measured fixed infrastructure (₹4,000/mo, `High`, from Fly + Supabase bills; zero egress by architecture) and measured turn shape (p50 2.8K in / 1.0K out, from a 31–37-request telemetry window, with the mean-below-median contamination noted and the mean discarded). Seven declared assumptions (A-1..A-7), each a falsifier. Three findings: the current Mistral-Large-class architecture costs ≈₹551/student-month and clears no price in the ladder — it is a demo substrate and is named as one; "Haiku-class default" (the S-58 optimization plan of record) does not clear ₹30–50; the ₹20–25 design target is reachable at Mistral-Small/Nova-Lite class. Levers re-ranked by elasticity (model class 30–100× dominant; output discipline 2–3×; caching a distant third), correcting the S-58 ladder. §8 isolates the single load-bearing experiment — small-model quality behind the substrate — and shows D1→D7→D3→D4→R44 all fall together if it fails; derives the amended D7 pillar-1 (cost floor as consequence, not independent moat, since Apache-2.0 weights and state compute subsidies are available to every competitor). §9 corrects D5: fixed cost is ₹4,000/mo, not ₹4L; break-even is ~26 students, not 3 schools; D5 re-tagged Year-2. §10 fixes the own-vs-rent crossover as a five-condition trigger (zero conditions currently hold) and records the two structural arguments against owning: falling inference prices defeat payback, and capex ≈ 1× revenue reprices the company from a software to an infrastructure multiple. Eight open inputs with an OI-1 threshold table for reading the Sarvam rate card; A4 (statewide ₹15–25) re-opened as conditional rather than confirmed. Six falsifiers (F-1..F-6). §13 records three amendments owed to R41 §2 at the G1 gate (D3 rationale, D5 re-tag, D7 pillar-1 restatement) rather than silently diverging. | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-07-10 | OI-1 closed with Sarvam rate card (₹2.5/₹1.5/₹10 per 1M). §1 updated (cost constraint removed, §8 pointer); §5 Sarvam rows filled; §6.1 Finding 4 (₹30 as moat SKU, §8 constraint); OI-3 informational, OI-8 closed, OI-6 dissolved, OI-9 added (throughput ceiling); §11.1 corrected for 4× output ratio; §11.2 A4 resolved (false); §11.4 added (A-1 bounds, OI-3 downgraded); §13 amendments 3–4; §14 status `living`. Promoted `draft`→`living`. | Founder (AG) — with Chief Product Architect |
