@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — GTM & Procurement Pathway (R46)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -185,7 +185,7 @@ value map, the B2B-secondary motion, the sequencing.
 | (4) Linked falsifiable proof rung (D9) | ✅ §4 (student→proof), §5 (B2B→rungs 2–3) |
 | (5) No open input masked as fact | ✅ §8, §9 |
 
-**R46 is `draft`; targeted at `living` at the G2 gate alongside R45/R47/R48/R49.** Not externally
+**R46 is `living` as of the G2 gate (S-61), alongside R45/R47/R48 (R49 already `living`).** Not externally
 citable (Register A) — R53 derives the minister-facing procurement narrative.
 
 ## §11 — Handoff to R47
@@ -200,4 +200,5 @@ R46 hands R47 the map; R47 authors the motion across it.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G2 gate (S-61). §10 promotion sentence corrected forward. Procurement pathway maps to real mechanisms (GeM/tender/MOU/nomination, §2) with two named live doors (DIKSHA PAL EOI, Annadurai window, §3) — G2 §5 criterion met. No motion changed. Register A. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Authors the B2G go-to-market motion against real procurement mechanisms (GeM / tender / MOU / direct nomination), champion-led and proof-gated, 12–24mo. Names two live doors sourced 2026-07-11: the DIKSHA PAL Expression of Interest (national — the Ministry seeking the adaptive layer we are) and the Annadurai curriculum window (TN — time-boxed specification-authoring that templates tender language, D8). Authors the five-stakeholder value map (student→parent→teacher→school→minister) with each stakeholder's job-to-be-done, rendered value, and contribution to the procurement case — the sale as the alignment of five jobs, not one buyer. B2B-secondary as faster-cash + reference/proof engine (D5). Honest sales-cycle economics (the slow B2G cycle survivable because break-even is ~26 students, R44 §7). Recommended sequencing front-loads the two time-boxed high-leverage moves. Four open inputs, five falsifiers, handoff to R47. Register A. Depends on R43/R45 + D5/D8/A2. | Founder (AG) — with Chief Product Architect |

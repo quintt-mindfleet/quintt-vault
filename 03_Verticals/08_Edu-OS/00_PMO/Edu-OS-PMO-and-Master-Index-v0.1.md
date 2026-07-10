@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.73
+version: v0.74
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -183,10 +183,10 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R42 | Unit Economics & COGS Model | 09_Commercial | n/a | living | Edu-OS-Unit-Economics-and-COGS-Model-v0.1 |
 | R43 | Pricing Model & Packaging | 09_Commercial | n/a | living | Edu-OS-Pricing-Model-and-Packaging-v0.1 |
 | R44 | Business Model & Path to ₹100Cr | 09_Commercial | n/a | living | Edu-OS-Business-Model-and-Path-to-100Cr-v0.1 |
-| R45 | Competitive & Category Position | 09_Commercial | n/a | draft | Edu-OS-Competitive-and-Category-Position-v0.1 |
-| R46 | GTM & Procurement Pathway | 09_Commercial | n/a | draft | Edu-OS-GTM-and-Procurement-Pathway-v0.1 |
-| R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | draft | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
-| R48 | Support, Implementation & SLA | 09_Commercial | n/a | draft | Edu-OS-Support-Implementation-and-SLA-v0.1 |
+| R45 | Competitive & Category Position | 09_Commercial | n/a | living | Edu-OS-Competitive-and-Category-Position-v0.1 |
+| R46 | GTM & Procurement Pathway | 09_Commercial | n/a | living | Edu-OS-GTM-and-Procurement-Pathway-v0.1 |
+| R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | living | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
+| R48 | Support, Implementation & SLA | 09_Commercial | n/a | living | Edu-OS-Support-Implementation-and-SLA-v0.1 |
 | R49 | Commercial Risk Register | 09_Commercial | n/a | living | Edu-OS-Commercial-Risk-Register-v0.1 |
 | R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1 |
 | R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Positioning-and-Narrative-Spine-v0.1 |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.74 | 2026-07-11 | **G2 gate passed (S-61).** R45 (Competitive), R46 (GTM/Procurement), R47 (Sales Motion), R48 (Support/SLA) promoted `draft`→`living`; §4 registry rows mirrored (R49 already living). R41 §2.2 amendment (D7 pillar re-weighting) applied. No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.73 | 2026-07-11 | **G1 gate passed (S-61).** R43 (Pricing) + R44 (Business Model) promoted `draft`→`living`; §4 registry rows mirrored. R41 §2.1 amendments applied (D3/D5/A4); D7 pillar-1 held pending Arm B. No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.72 | 2026-07-11 | R55 authored (draft) — Evidence Pack Index. FINAL Stage-4 artifact; closes Track 10. The branded/printable DD hand-over surface: every external claim + objection-answer mapped to the exact vault artifact + demonstration behind it, each proof marked with its emission-readiness state. Enforces R50 §3.2 (every external claim resolves to source+proof) and makes R53 §9 concrete. Proves depth (15 Stage-4 governed artifacts on the full design vault) without exposing a Register-A number. Vault present/openable, never surrendered as paper. Register B; emission-gated. With R55, Stage-4 authoring is COMPLETE (R42–R55). Atomic transition R55 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.71 | 2026-07-11 | R54 authored (draft) — Objection Handbook. The founder's armour for R53's questions, derived from R49's honest risk register under R50 §3.3 (honest-if-asked). Each objection maps to a real R49 risk; each answer is proof-anchored, truthful, non-defensive, and sanitized of internal risk scores + opsec lines. The Register-B document closest to Register A. Operationalizes the mock-tested move: hard question → exact governing answer + the file behind it. Register B. Atomic transition R54 planned→draft. | Founder (AG) — with Chief Product Architect |

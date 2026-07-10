@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Support, Implementation & SLA (R48)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -175,8 +175,7 @@ honest current-state posture.
 | (4) SLA maps to a real obligation | ✅ §4 (DPDP 72hr, ADR-P006 D4.2) |
 | (5) No open input masked as fact | ✅ §6 (honest current-state), §7, §8 |
 
-**R48 is `draft`; targeted at `living` at the G2 gate — the last G2 commercial artifact before R49
-(risk register).** Not externally citable (Register A) — the buyer-facing SLA and continuity story
+**R48 is `living` as of the G2 gate (S-61), the last G2 commercial artifact; R49 was authored directly to `living` per R41 §5.** Not externally citable (Register A) — the buyer-facing SLA and continuity story
 derive in R53. The current-state honesty (§6) is deliberate: it is the posture that survives DD, and
 the overselling it refuses is the posture that fails it.
 
@@ -208,4 +207,5 @@ falsifiers and four open inputs feed it.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G2 gate (S-61). §9 promotion sentence corrected forward. Honest current-state (§6) intact: SLA org is a funded milestone, DD-true rebuild the load-bearing deployment guarantee. No model changed. Register A. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Answers D13's named residual gap — contractual continuity (SLA org + incident response) — the one objection the architecture cannot answer alone. Makes bus-factor contractual rather than headcount-dependent: continuity as a system property (vault knowledge layer + gated operating layer, D13) wrapped in named incident-response and revenue-triggered org build-out. Authors the implementation-at-scale model (provisioning via ADR-P005 chokepoint, corpus certification, teacher training, go-live) that makes R47's "implement today" keepable at 100 schools — naming implementation labour as a real per-institution scale cost, not hidden in the ≈₹0 platform property. Government-grade SLA tiered by topology, with data-incident notification aligned to the DPDP 72-hour obligation (ADR-P006 D4.2) — the SLA as compliance instrument. Teacher-training/change-management model (tutor escalates, never replaces; faculty-ops relief as incentive; train-the-trainer at scale; internal-Academy pedagogy reuse). Honest current-state (§6): the SLA org is a funded milestone, not a present fact; the from-zero DD-true rebuild is the load-bearing deployment guarantee. The bus-factor answer stated cleanly (§10) for R53 to derive. Four open inputs (three on the carried Stage-3 track), four falsifiers, handoff to R49. Register A. Depends on R47/D13/ADR-P006 D4.2. | Founder (AG) — with Chief Product Architect |

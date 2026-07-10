@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Sales Motion & Proof-Ladder Operationalization (R47)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -173,7 +173,7 @@ sales script, the relationship-heavy proof-gated motion, the objection pre-handl
 | (4) Linked falsifiable proof rung (D9) | ✅ §4 (the ladder IS the script) |
 | (5) No open input masked as fact | ✅ §7, §8 (Arm B + Conformance-Suite build state flagged) |
 
-**R47 is `draft`; targeted at `living` at the G2 gate.** Not externally citable (Register A) — the
+**R47 is `living` as of the G2 gate (S-61).** Not externally citable (Register A) — the
 buyer-facing version of the demo and the objection answers derive in R53/R54. The motion's two
 load-bearing dependencies (Conformance Suite runnable; ≥100 users) are on the carried Stage-3 track
 and are flagged, not assumed.
@@ -190,4 +190,5 @@ keep at 100 schools, not just one.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G2 gate (S-61). §9 promotion sentence corrected forward. The two load-bearing dependencies (Conformance Suite runnable, ≥100 users) remain flagged on the carried Stage-3 track, not assumed. No motion changed. Register A. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Authors the sales motion as proof, not persuasion. Central weapon: the "try to break it" credential-handover — the customer's own engineer runs the ADR-P006 D7 Governance Conformance Suite against the live instance and watches the database refuse a cross-tenant query (0 rows, DB-enforced) and the immutable ledger reject mutation (42501). "Implement today, in-India, ≥100 users" operationalized as the instrument that collapses B2G vaporware doubt — with the Stage-3 ≥100-user END-bar named as a commercial dependency, not just a hardening chore. The D9 five-rung PMF ladder authored as the sales script: the buyer watches each rung clear on their own data, never an asserted rung. Relationship-heavy, proof-gated motion for the 12–24mo cycle, champion-axed, founder-led early. Objection pre-handling (feeds R54) with proof-anchored answers. Four open inputs (two on the carried Stage-3 track: Conformance Suite runnable + ≥100 users; plus Arm B, champion ID), four falsifiers. Register A. Depends on R46/D9/D10/ADR-P006 D7. | Founder (AG) — with Chief Product Architect |

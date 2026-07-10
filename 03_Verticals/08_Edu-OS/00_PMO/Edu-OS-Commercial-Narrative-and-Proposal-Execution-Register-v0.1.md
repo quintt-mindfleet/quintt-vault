@@ -2,7 +2,7 @@
 title: "Edu OS — Commercial, Narrative & Proposal Execution Register (R41)"
 type: vertical-kb
 status: living
-version: v0.2
+version: v0.3
 last_updated: 2026-07-09
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -96,6 +96,16 @@ left intact (corrected-forward-visible, never mutated); the corrections are reco
 | **A4** (carried anomaly) | The claim that the ₹15–25 statewide zone sits *below* the optimized-COGS midpoint is **FALSE**. At the closed OI-1 rate, unoptimized COGS is ₹3.06; ₹15 carries ~80% gross margin; the zone sits **5–9× above** COGS. No cost obstruction. Anomaly **closed**. | R42 §11.2, §13.4 | **Applied** |
 | **D7 pillar-1** | Restatement — cost-floor is a *consequence* of substrate governance, not an independent moat; defensible only where an ungoverned competitor's safety bar forces a model class whose COGS exceeds our **published price**. **NOT landed**: per R42 §13.3's explicit reservation, owed pending (a) the Arm B result and (b) a separate competitor-model-class analysis (Arm B tests our model's quality, not the competitor's forced class). | R42 §8, §13.3, §6.1 F4 | **HELD — owed pending Arm B + competitor-class analysis** |
 
+## §2.2 — Amendments Applied at the G2 Gate (S-61)
+
+R45 §8 surfaced one further amendment to the §2 ratified inputs, beyond the four recorded at G1 (§2.1).
+
+| Ratified input | Amendment | Source | Status |
+|---|---|---|---|
+| **D7 pillar re-weighting** | The moat's centre of gravity moves from pillar 1 (cost floor) to pillar 4 (custody, ADR-P006) + pillar 2 (spec-authorship, the Annadurai window). Custody and spec-authorship are load-bearing; cost-floor is a supporting consequence. The winning frame gains two competitor-specific wedges — DIKSHA (the layer they are procuring) and Project Indus (wrong language, wrong architecture for TN). | R45 §3, §4, §8 | **Applied** |
+
+Note: this is the constructive complement to §2.1's D7 pillar-1 item. The re-weighting — custody and spec-authorship as load-bearing — lands now; the cost-floor's *defensibility* remains **HELD pending Arm B** (§2.1). No contradiction: the positive restatement of the moat does not depend on the experiment; only the cost-floor pillar's defensibility does.
+
 ## §3 — Track 09 · Commercial (authoritative)
 
 | ID | Artifact | Depends on | Gate | Owner | Stage |
@@ -103,11 +113,11 @@ left intact (corrected-forward-visible, never mutated); the corrections are reco
 | R42 | Unit Economics & COGS Model | D1, D3, D6, A3, A4 | G1 | Brain | living |
 | R43 | Pricing Model & Packaging | R42, D2, D3, A4; TN ICP figure | G1 | Brain | living |
 | R44 | Business Model & Path to ₹100Cr | R42, R43, D4, D5, D6 | G1 | Brain | living |
-| R45 | Competitive & Category Position | D7, D8, D10, A2, A3 | G2 | Brain | planned |
-| R46 | GTM & Procurement Pathway | R43, R45, D5, D8, A2 | G2 | Brain | planned |
-| R47 | Sales Motion & Proof-Ladder Operationalization | R46, D9, D10 | G2 | Brain | planned |
-| R48 | Support, Implementation & SLA | R47, D13 | G2 | Brain | planned |
-| R49 | Commercial Risk Register | R42–R48, D9, D13 | G2 | Brain | planned |
+| R45 | Competitive & Category Position | D7, D8, D10, A2, A3 | G2 | Brain | living |
+| R46 | GTM & Procurement Pathway | R43, R45, D5, D8, A2 | G2 | Brain | living |
+| R47 | Sales Motion & Proof-Ladder Operationalization | R46, D9, D10 | G2 | Brain | living |
+| R48 | Support, Implementation & SLA | R47, D13 | G2 | Brain | living |
+| R49 | Commercial Risk Register | R42–R48, D9, D13 | G2 | Brain | living |
 
 **Sequencing rationale.** Unit economics precede pricing. D3 makes the ₹30–50 band conditional
 on a cost architecture that does not yet exist. A price band published ahead of its cost
@@ -187,5 +197,6 @@ create two truths.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-07-11 | **G2 gate passed (S-61).** §2.2 amendment applied: D7 pillar re-weighting (custody + spec-authorship load-bearing; cost-floor supporting) — the constructive complement to §2.1's HELD cost-floor form. §3 Stage cells R45/R46/R47/R48 → `living`, and R49 → `living` (register view reconciled; R49 authored directly to `living` per §5). R45–R49 now living; procurement maps to real mechanisms (R46 §2/§3). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-07-11 | **G1 gate passed (S-61).** §2.1 amendments applied: D3 (band rationale → value/outcome), D5 (₹4L→₹4,000/mo, break-even ~26 students, re-tagged Year-2), A4 (statewide ₹15–25 anomaly FALSE — 5–9× above COGS, closed). D7 pillar-1 restatement **HELD**, not landed — owed pending Arm B + competitor-model-class analysis (R42 §13.3 reservation). §3 Stage cells R42/R43/R44 → `living`. Original D-rows intact (corrected-forward-visible). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-09 | Initial authoring (draft). The Stage-4 plan: charter; thirteen provenance-bound ratified inputs from S-58 (D1–D13) plus carried anomalies A2–A4; Track-09 commercial rows R42–R49 and Track-10 narrative/proposal rows R50–R55 with dependencies, gates, owners; four milestone gates G1–G4 with exit criteria (G4 additionally EMISSION-gated by the carried Stage-3 END-bar); pointer-only reference to that END-bar (no duplication); seven declared open inputs with confidence tags and lock-blocking scope; standing method carried from Stage 3. Authored under PMO v0.53 §2.1/§2.2/§2.3/§4.2. | Founder (AG) — with Chief Product Architect |

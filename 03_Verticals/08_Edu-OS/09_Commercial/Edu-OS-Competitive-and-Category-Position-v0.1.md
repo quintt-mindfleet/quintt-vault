@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Competitive & Category Position (R45)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -172,7 +172,7 @@ R45 surfaces one amendment beyond those R42 already recorded:
 | (4) Linked falsifiable proof rung (D9/D10) | ✅ §6 (instrument = rung 2) |
 | (5) No open input masked as fact | ✅ §7, CF-3 flags Arm B dependency |
 
-**R45 is `draft`; targeted at `living` at the G2 gate.** Not externally citable (Register A) — R51
+**R45 is `living` as of the G2 gate (S-61).** Not externally citable (Register A) — R51
 derives the audience-segmented positioning. CF-3 marks the one claim (D1 causal order) that a
 pending experiment could move.
 
@@ -180,4 +180,5 @@ pending experiment could move.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G2 gate (S-61). §10 promotion sentence corrected forward. The D7 pillar re-weighting owed in §8 applied to R41 §2.2 (custody + spec-authorship load-bearing; cost-floor supporting, pending Arm B). No competitive claim changed; §9 sourcing intact. Register A. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60), first G2 artifact. Maps the competitive field on sourced 2026-07-11 intelligence: DIKSHA is a content repository whose adaptive layer (PAL) is unbuilt/multi-year/out-for-EOI — Edu OS is the layer DIKSHA is procuring, not its tutor-competitor; Project Indus (Tech Mahindra 8B Hindi-first education LLM, NVIDIA) confirms D1 model-commoditization at a competitor's expense and is politically misaligned with the TVK two-language beachhead; DPDP-as-tablestakes promotes provable custody (ADR-P006) to the differentiating pillar. Re-tests D7's four pillars: cost-floor re-pointed (pending Arm B), spec-authorship strengthened (Annadurai window live), compounding context unchanged, custody strengthened + market-validated — moat centre of gravity moves to custody + spec-authorship. Sharpens D7's winning frame into two competitor-specific wedges. Re-confirms D8 (technical thesis survives, market category unborn, born at first governance-requirement tender). States the instrument advantage (D10/A3): symmetric content invalidation leaves the measurement instrument as the durable asset, which only we hold. Five falsifiers (CF-1..5), a sourcing ledger (§9), one amendment owed to R41 §2 (D7 pillar re-weighting). Register A. Depends on D7/D8/D10/A2/A3. | Founder (AG) — with Chief Product Architect |
