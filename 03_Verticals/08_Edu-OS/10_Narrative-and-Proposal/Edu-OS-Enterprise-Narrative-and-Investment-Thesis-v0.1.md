@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Enterprise Narrative & Investment Thesis (R52)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -168,7 +168,7 @@ vault serve an investor and survive a procurement officer.
 | (4) Proof-led ask (Axiom 8) | ✅ §6 |
 | (5) No open input masked (Arm B stated) | ✅ §8 IF-4 |
 
-**R52 is `draft`; targeted at `living` at the G3 gate.** Register B (investor-cut). Its published form
+**R52 is `living` as of the G3 gate (S-61).** Register B (investor-cut). Its published form
 is an investor deck/data-room (Stage-5/post-portfolio); R52 is the source narrative and the discipline
 that governs what the data room exposes.
 
@@ -181,4 +181,5 @@ asks for, mapped to the vault artifact that holds it.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G3 gate (S-61). §9 promotion sentence corrected forward. Firewall verified: shape narrated, numbers held to NDA (§7 drop-table); Arm B dependency stated proactively (IF-4). Register B (investor-cut). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Register-B investor narrative — the audience mirror-image of R51/R53, where capital efficiency inverts from liability to asset (R50 §1). Authors the thesis (why ₹100Cr+, why now), running to Axiom 2 (architecture is the proof) and Axiom 8 (capital follows proof, not pitch). Category size (one state = ₹100Cr-class; India = ₹1,500Cr-class) stated as size not forecast (R44). Capital efficiency narrated as *shape* — default-alive, capital-buys-speed, software-margin-by-architecture, capital-light-preserves-multiple (R42 §10.1) — with exact margins/COGS held in Register A for an NDA data room, not published. The moat as pricing power (custody + spec-authorship, D1 commoditization validated by a competitor). The why-now convergence externally dated (Annadurai window + DIKSHA EOI + DPDP May-2027 + proven commoditization, one 12-month window). The ask positioned proof-led (Axiom 8); terms/valuation held Register-A/founder-owned. Firewall drop-table (investor-cut: shape kept, numbers→NDA). Four falsifiers incl. Arm B stated proactively. Register B (derived). Depends on R44/R42/R50/R45 + Axioms 2/8. | Founder (AG) — with Chief Product Architect |

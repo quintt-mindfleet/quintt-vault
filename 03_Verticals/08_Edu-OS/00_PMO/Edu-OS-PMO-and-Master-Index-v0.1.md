@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.74
+version: v0.75
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -188,9 +188,9 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | living | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
 | R48 | Support, Implementation & SLA | 09_Commercial | n/a | living | Edu-OS-Support-Implementation-and-SLA-v0.1 |
 | R49 | Commercial Risk Register | 09_Commercial | n/a | living | Edu-OS-Commercial-Risk-Register-v0.1 |
-| R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1 |
-| R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Positioning-and-Narrative-Spine-v0.1 |
-| R52 | Enterprise Narrative & Investment Thesis | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1 |
+| R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | living | Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1 |
+| R51 | Positioning & Narrative Spine | 10_Narrative-and-Proposal | n/a | living | Edu-OS-Positioning-and-Narrative-Spine-v0.1 |
+| R52 | Enterprise Narrative & Investment Thesis | 10_Narrative-and-Proposal | n/a | living | Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1 |
 | R53 | Minister Proposal | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Minister-Proposal-v0.1 |
 | R54 | Objection Handbook | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Objection-Handbook-v0.1 |
 | R55 | Evidence Pack Index | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Evidence-Pack-Index-v0.1 |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.75 | 2026-07-11 | **G3 gate passed (S-61).** R50/R51/R52 promoted `draft`→`living`; §4 registry rows mirrored. R53/R54/R55 remain `draft` (emission-gated, G4). Reconciled R51 §4 label to authored title 'Positioning & Narrative Spine' (R52 label was already reconciled in a prior commit). No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.74 | 2026-07-11 | **G2 gate passed (S-61).** R45 (Competitive), R46 (GTM/Procurement), R47 (Sales Motion), R48 (Support/SLA) promoted `draft`→`living`; §4 registry rows mirrored (R49 already living). R41 §2.2 amendment (D7 pillar re-weighting) applied. No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.73 | 2026-07-11 | **G1 gate passed (S-61).** R43 (Pricing) + R44 (Business Model) promoted `draft`→`living`; §4 registry rows mirrored. R41 §2.1 amendments applied (D3/D5/A4); D7 pillar-1 held pending Arm B. No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.72 | 2026-07-11 | R55 authored (draft) — Evidence Pack Index. FINAL Stage-4 artifact; closes Track 10. The branded/printable DD hand-over surface: every external claim + objection-answer mapped to the exact vault artifact + demonstration behind it, each proof marked with its emission-readiness state. Enforces R50 §3.2 (every external claim resolves to source+proof) and makes R53 §9 concrete. Proves depth (15 Stage-4 governed artifacts on the full design vault) without exposing a Register-A number. Vault present/openable, never surrendered as paper. Register B; emission-gated. With R55, Stage-4 authoring is COMPLETE (R42–R55). Atomic transition R55 planned→draft. | Founder (AG) — with Chief Product Architect |

@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Positioning & Narrative Spine (R51)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -182,7 +182,7 @@ it drops the internal bus-factor risk scores (R49 §4) while keeping the true, d
 | (4) Every claim has a proof | ✅ §3 (each beat cites a proof + source) |
 | (5) No open input masked | ✅ §8 |
 
-**R51 is `draft`; targeted at `living` at the G3 gate.** Register B (derived); its published form is
+**R51 is `living` as of the G3 gate (S-61).** Register B (derived); its published form is
 R53/R55, not R51 itself.
 
 **Handoff.** R53 (Proposal) assembles the full-narrative rung (§5) for the minister, leading with the
@@ -194,4 +194,5 @@ cuts (§4) into channel collateral — out of Stage-4 scope, flagged for the bou
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G3 gate (S-61). §9 promotion sentence corrected forward. Firewall verified: no Register-A number present; every claim traces to a living Track-09 source (§6 drop-table). Register B (derived). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). First Register-B application of the R50 doctrine. Authors the category line ("Intelligence as a Governed System, for education"), the one-sentence positioning (every clause sourced), and the three-claim spine narrated with proofs (real+today / only-governed+verify-yourself / proves-learning-on-an-instrument-no-one-has). Audience-segmented narrative across all five stakeholders with the technical evaluator getting the most honesty (detection clause volunteered). The length ladder (one line → elevator → paragraph → page → full narrative). Explicit firewall drop-table (§6) making the A⇒B derivation auditable — margins/fixed-cost/demo-substrate dropped, value/today/custody kept, detection-clause honest-if-asked. The founder story positioned as proof-of-thesis, not liability (§7, R48 §10). Four falsifiers, handoff to R53/R54/Stage-5. Register B (derived); every claim traces to a Track-09 source; no Register-A number present. Depends on R50/R45/R46/D10/D13. | Founder (AG) — with Chief Product Architect |

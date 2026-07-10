@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Message Architecture & Two-Register Doctrine (R50)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -177,7 +177,7 @@ surrendered).
 | (4) Enforceable (not aspirational) | ✅ §3 rules + R55 audit backstop |
 | (5) No open input masked | ✅ §7 |
 
-**R50 is `draft`; targeted at `living` at the G3 gate.** It is the first Track-10 artifact and the
+**R50 is `living` as of the G3 gate (S-61).** It is the first Track-10 artifact and the
 rule the rest of the track obeys.
 
 **Handoff.** R51 (Positioning & Narrative Spine) applies §4's three-claim spine and §5's audience
@@ -190,4 +190,5 @@ artifact and a proof — and is the branded, printable submission surface (§6).
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G3 gate (S-61). §9 promotion sentence corrected forward. The two-register doctrine now governs the living Track-10 set. No rule changed. Register A. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Opens Track 10 (derived; cites Track 09, never originates). Authors the two-register doctrine as the rule R51–R55 are written under, before any audience-facing artifact. Defines Register A (internal, complete, honest — margins/demo-substrate/detection-clause/founder-solo; every Track-09 artifact) and Register B (derived, sanitized, claim→proof-traceable; Track 10's audience artifacts). States the core problem: same fact, opposite consequence by audience (investor vs procurement officer). Five firewall rules (no A-number published; every B-claim resolves to an A-source + proof; honest-if-asked never volunteered-if-damaging; submission surface derived never the vault; amendment discipline crosses the firewall). The three-claim message spine (real+today / only-governed+verify-yourself / proves-learning-on-an-instrument-no-one-has). Audience segmentation (technical evaluator gets the MOST honesty, including the detection clause). The submission doctrine resolving the DD-Index question: R53 proposal + R55 Evidence Pack Index branded/printable/handed-over; vault present and openable on demand but never surrendered as paper; emission-gated by the Stage-3 END-bar. Four falsifiers, handoff to R51/R53/R54/R55. Register A. Depends on R41 §2.3 + all of Track 09. | Founder (AG) — with Chief Product Architect |

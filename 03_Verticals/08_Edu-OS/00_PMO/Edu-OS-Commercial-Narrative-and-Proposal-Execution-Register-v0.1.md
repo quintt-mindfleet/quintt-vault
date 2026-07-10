@@ -2,7 +2,7 @@
 title: "Edu OS — Commercial, Narrative & Proposal Execution Register (R41)"
 type: vertical-kb
 status: living
-version: v0.3
+version: v0.4
 last_updated: 2026-07-09
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -129,9 +129,9 @@ inherits it.
 
 | ID | Artifact | Depends on | Gate | Owner | Stage |
 |---|---|---|---|---|---|
-| R50 | Message Architecture & Two-Register Doctrine | D1, D7, D11 | G3 | Brain | planned |
-| R51 | Positioning & Category Narrative (audience-segmented) | R45, R50, D7, D8, D10, A2 | G3 | Brain | planned |
-| R52 | Outreach Asset Specification | R51 | G3 | Brain | planned |
+| R50 | Message Architecture & Two-Register Doctrine | D1, D7, D11 | G3 | Brain | living |
+| R51 | Positioning & Narrative Spine | R45, R50, D7, D8, D10, A2 | G3 | Brain | living |
+| R52 | Enterprise Narrative & Investment Thesis | R51 | G3 | Brain | living |
 | R53 | Proposal Architecture — Finance Minister | R44, R46, R51 | G4 | Brain | planned |
 | R54 | Objection & Adversarial-Question Handbook | R44, R49, R53, D7 | G4 | Brain | planned |
 | R55 | Evidence Pack Index (claim → vault doc → proof) | all of R42–R54 | G4 | Brain | planned |
@@ -197,6 +197,7 @@ create two truths.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.4 | 2026-07-11 | **G3 gate passed (S-61).** §4 Track-10 Stage cells R50/R51/R52 → `living`; firewall verified per-artifact (R51/R52 carry no Register-A number, every claim traces to a living Track-09 source; registers declared). R51/R52 §4 labels reconciled to authored titles (Positioning & Narrative Spine; Enterprise Narrative & Investment Thesis) — planned names from v0.1 corrected forward in the same row-flip. R53/R54/R55 remain emission-gated (`draft`, G4) behind the carried Stage-3 END-bar — untouched. | Founder (AG) — with Chief Product Architect |
 | v0.3 | 2026-07-11 | **G2 gate passed (S-61).** §2.2 amendment applied: D7 pillar re-weighting (custody + spec-authorship load-bearing; cost-floor supporting) — the constructive complement to §2.1's HELD cost-floor form. §3 Stage cells R45/R46/R47/R48 → `living`, and R49 → `living` (register view reconciled; R49 authored directly to `living` per §5). R45–R49 now living; procurement maps to real mechanisms (R46 §2/§3). | Founder (AG) — with Chief Product Architect |
 | v0.2 | 2026-07-11 | **G1 gate passed (S-61).** §2.1 amendments applied: D3 (band rationale → value/outcome), D5 (₹4L→₹4,000/mo, break-even ~26 students, re-tagged Year-2), A4 (statewide ₹15–25 anomaly FALSE — 5–9× above COGS, closed). D7 pillar-1 restatement **HELD**, not landed — owed pending Arm B + competitor-model-class analysis (R42 §13.3 reservation). §3 Stage cells R42/R43/R44 → `living`. Original D-rows intact (corrected-forward-visible). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-09 | Initial authoring (draft). The Stage-4 plan: charter; thirteen provenance-bound ratified inputs from S-58 (D1–D13) plus carried anomalies A2–A4; Track-09 commercial rows R42–R49 and Track-10 narrative/proposal rows R50–R55 with dependencies, gates, owners; four milestone gates G1–G4 with exit criteria (G4 additionally EMISSION-gated by the carried Stage-3 END-bar); pointer-only reference to that END-bar (no duplication); seven declared open inputs with confidence tags and lock-blocking scope; standing method carried from Stage 3. Authored under PMO v0.53 §2.1/§2.2/§2.3/§4.2. | Founder (AG) — with Chief Product Architect |
