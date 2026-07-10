@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.72
+version: v0.73
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -181,8 +181,8 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R40 | Frontend Design & Spec Inventory | 08_Build-Guides | BOTH | living | Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1 |
 | R41 | Commercial, Narrative & Proposal Execution Register | 00_PMO | n/a | draft | Edu-OS-Commercial-Narrative-and-Proposal-Execution-Register-v0.1 |
 | R42 | Unit Economics & COGS Model | 09_Commercial | n/a | living | Edu-OS-Unit-Economics-and-COGS-Model-v0.1 |
-| R43 | Pricing Model & Packaging | 09_Commercial | n/a | draft | Edu-OS-Pricing-Model-and-Packaging-v0.1 |
-| R44 | Business Model & Path to ₹100Cr | 09_Commercial | n/a | draft | Edu-OS-Business-Model-and-Path-to-100Cr-v0.1 |
+| R43 | Pricing Model & Packaging | 09_Commercial | n/a | living | Edu-OS-Pricing-Model-and-Packaging-v0.1 |
+| R44 | Business Model & Path to ₹100Cr | 09_Commercial | n/a | living | Edu-OS-Business-Model-and-Path-to-100Cr-v0.1 |
 | R45 | Competitive & Category Position | 09_Commercial | n/a | draft | Edu-OS-Competitive-and-Category-Position-v0.1 |
 | R46 | GTM & Procurement Pathway | 09_Commercial | n/a | draft | Edu-OS-GTM-and-Procurement-Pathway-v0.1 |
 | R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | draft | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.73 | 2026-07-11 | **G1 gate passed (S-61).** R43 (Pricing) + R44 (Business Model) promoted `draft`→`living`; §4 registry rows mirrored. R41 §2.1 amendments applied (D3/D5/A4); D7 pillar-1 held pending Arm B. No new artifact authored. | Founder (AG) — with Chief Product Architect |
 | v0.72 | 2026-07-11 | R55 authored (draft) — Evidence Pack Index. FINAL Stage-4 artifact; closes Track 10. The branded/printable DD hand-over surface: every external claim + objection-answer mapped to the exact vault artifact + demonstration behind it, each proof marked with its emission-readiness state. Enforces R50 §3.2 (every external claim resolves to source+proof) and makes R53 §9 concrete. Proves depth (15 Stage-4 governed artifacts on the full design vault) without exposing a Register-A number. Vault present/openable, never surrendered as paper. Register B; emission-gated. With R55, Stage-4 authoring is COMPLETE (R42–R55). Atomic transition R55 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.71 | 2026-07-11 | R54 authored (draft) — Objection Handbook. The founder's armour for R53's questions, derived from R49's honest risk register under R50 §3.3 (honest-if-asked). Each objection maps to a real R49 risk; each answer is proof-anchored, truthful, non-defensive, and sanitized of internal risk scores + opsec lines. The Register-B document closest to Register A. Operationalizes the mock-tested move: hard question → exact governing answer + the file behind it. Register B. Atomic transition R54 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.70 | 2026-07-11 | R53 authored (draft) — Minister Proposal. The full-narrative minister-audience document; branded + emission-gated hand-over artifact. Register B, derived from R51 minister-cut + R52 category framing, leading with sovereignty and public value. Every clause traces to Track 09; no Register-A number; detection clause honest-if-asked never headlined. Carries its OWN emission gate (frontmatter emission_gate: G4-blocked + opening statement): ships only when ≥100 users + DD-survivability true (R49 §6). Strictest firewall discipline of the vault — the doc most likely to leave the building. Register B. Atomic transition R53 planned→draft. | Founder (AG) — with Chief Product Architect |

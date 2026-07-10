@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Commercial, Narrative & Proposal Execution Register (R41)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-09
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -83,13 +83,26 @@ simultaneously; the durable asset is the SPEC-P003 governed-lesson pipeline. →
 A4 — Statewide-volume pricing pressure (₹15–25 zone) sits **below** the current optimized-COGS
 midpoint. → R42, R43 (a gap the cost-optimization track must close before any statewide term sheet).
 
+## §2.1 — Amendments Applied at the G1 Gate (S-61)
+
+Per §0 gap discipline, R42 §13 surfaced four contradictions with the §2 ratified inputs, recorded
+at authoring to be applied — not silently absorbed — at this gate. The original D-rows above are
+left intact (corrected-forward-visible, never mutated); the corrections are recorded here.
+
+| Ratified input | Amendment | Source | Status |
+|---|---|---|---|
+| **D3** | The ₹30–50 band's *rationale* changes: justified on **outcome** (D10 probe-verified comprehension delta on the instrument we own), not on "thin-margin, barely covers cost." At optimized COGS the margin is 40–82%. R43's spine is value-based, not cost-plus. | R42 §13.1, §9 | **Applied** |
+| **D5** | "₹4 L/mo fixed, ~3 schools to break even" is a **Year-2 posture**, not a present fact. Present fact: **₹4,000/mo fixed, break-even ~26 students** at the B2B anchor. D5 re-tagged Year-2. | R42 §9, §13.2 | **Applied** |
+| **A4** (carried anomaly) | The claim that the ₹15–25 statewide zone sits *below* the optimized-COGS midpoint is **FALSE**. At the closed OI-1 rate, unoptimized COGS is ₹3.06; ₹15 carries ~80% gross margin; the zone sits **5–9× above** COGS. No cost obstruction. Anomaly **closed**. | R42 §11.2, §13.4 | **Applied** |
+| **D7 pillar-1** | Restatement — cost-floor is a *consequence* of substrate governance, not an independent moat; defensible only where an ungoverned competitor's safety bar forces a model class whose COGS exceeds our **published price**. **NOT landed**: per R42 §13.3's explicit reservation, owed pending (a) the Arm B result and (b) a separate competitor-model-class analysis (Arm B tests our model's quality, not the competitor's forced class). | R42 §8, §13.3, §6.1 F4 | **HELD — owed pending Arm B + competitor-class analysis** |
+
 ## §3 — Track 09 · Commercial (authoritative)
 
 | ID | Artifact | Depends on | Gate | Owner | Stage |
 |---|---|---|---|---|---|
-| R42 | Unit Economics & COGS Model | D1, D3, D6, A3, A4 | G1 | Brain | planned |
-| R43 | Pricing Model & Packaging | R42, D2, D3, A4; TN ICP figure | G1 | Brain | planned |
-| R44 | Business Model & Path to ₹100Cr | R42, R43, D4, D5, D6 | G1 | Brain | planned |
+| R42 | Unit Economics & COGS Model | D1, D3, D6, A3, A4 | G1 | Brain | living |
+| R43 | Pricing Model & Packaging | R42, D2, D3, A4; TN ICP figure | G1 | Brain | living |
+| R44 | Business Model & Path to ₹100Cr | R42, R43, D4, D5, D6 | G1 | Brain | living |
 | R45 | Competitive & Category Position | D7, D8, D10, A2, A3 | G2 | Brain | planned |
 | R46 | GTM & Procurement Pathway | R43, R45, D5, D8, A2 | G2 | Brain | planned |
 | R47 | Sales Motion & Proof-Ladder Operationalization | R46, D9, D10 | G2 | Brain | planned |
@@ -174,4 +187,5 @@ create two truths.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | **G1 gate passed (S-61).** §2.1 amendments applied: D3 (band rationale → value/outcome), D5 (₹4L→₹4,000/mo, break-even ~26 students, re-tagged Year-2), A4 (statewide ₹15–25 anomaly FALSE — 5–9× above COGS, closed). D7 pillar-1 restatement **HELD**, not landed — owed pending Arm B + competitor-model-class analysis (R42 §13.3 reservation). §3 Stage cells R42/R43/R44 → `living`. Original D-rows intact (corrected-forward-visible). | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-09 | Initial authoring (draft). The Stage-4 plan: charter; thirteen provenance-bound ratified inputs from S-58 (D1–D13) plus carried anomalies A2–A4; Track-09 commercial rows R42–R49 and Track-10 narrative/proposal rows R50–R55 with dependencies, gates, owners; four milestone gates G1–G4 with exit criteria (G4 additionally EMISSION-gated by the carried Stage-3 END-bar); pointer-only reference to that END-bar (no duplication); seven declared open inputs with confidence tags and lock-blocking scope; standing method carried from Stage 3. Authored under PMO v0.53 §2.1/§2.2/§2.3/§4.2. | Founder (AG) — with Chief Product Architect |

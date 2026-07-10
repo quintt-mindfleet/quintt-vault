@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Business Model & Path to ₹100Cr (R44)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -214,12 +214,12 @@ not plan, the three-layer expansion economics, the capital-light thesis, the PMF
 | (4) Linked falsifiable proof rung (D9) | ✅ §8 (full ladder) |
 | (5) No open input masked as fact | ✅ §9, §10 |
 
-**R44 is `draft` on authoring; targeted at `living` at the G1 gate alongside R42 (`living`) and R43
-(`draft`).** The ₹100Cr path is a `Low` model with a stated denominator, never a forecast, and is
+**R44 is `living` as of the G1 gate (S-61), alongside R42 and R43.** The ₹100Cr path is a `Low` model with a stated denominator, never a forecast, and is
 not externally citable (Register A) — R44's numbers reach an external audience only via R53, derived.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G1 gate (S-61), alongside R42 and R43. §11 promotion sentence corrected forward. No model or denominator changed; ₹100Cr path remains a `Low` saturation model. Register A; not externally citable. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). Assembles the three-leg revenue model (D5) on R42 + R43. Re-derives the ₹100Cr path in-document from a stated denominator (TN govt classes 7–12 ≈ 20–25 lakh) and the published ladder: saturation @ ₹30/40/50 blended = ₹79/106/132 Cr/yr band; ₹100Cr clears at ₹40 blended on the TN government ICP alone, before the B2B and state legs — stated as a saturation ceiling, not a forecast. Pan-India ₹1,500 Cr-class TAM as category, not plan. Expansion economics in three separated layers (D6 + A3 correction): product ≈₹0/state, content real-but-small (₹15–40L/language, language the true multiplier), commercial 12–24mo, infrastructure stepped at ~10–20M rows. Capital thesis: ₹4,000/mo fixed, break-even ~26 students (D22) → default-alive; capital buys speed not survival; staying capital-light avoids the R42 §10.1 repricing. PMF as the five-rung D9 ladder, rung 2 (comprehension delta on the owned instrument) primary. Four open inputs, five falsifiers. Register A. Depends on R42 (`living`) + R43 (`draft`) + D4/D5/D6. | Founder (AG) — with Chief Product Architect |

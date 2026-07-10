@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Pricing Model & Packaging (R43)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -225,12 +225,11 @@ B2B anchor logic, the state-channel pricing basis, and the non-ratcheting scale 
 | (4) Linked falsifiable proof rung (D9) | ✅ §7 → rungs 2–4 |
 | (5) No open input masked as fact | ✅ §10, §11 |
 
-**R43 is `draft` on authoring. It promotes to `living` when its own open inputs are dispositioned
-(OI-4 informational for R43's purpose; OP-1/OP-2 declared, not blocking the structure) — targeted
-at the G1 gate alongside R42 and R44.** It is not externally citable at any status (Register A).
+**R43 is `living` as of the G1 gate (S-61).** Its open inputs are dispositioned: OI-4 is informational for R43's purpose; OP-1/OP-2 are declared, not blocking the structure. It promotes to `lock` only when OP-1 (B2B anchor citability) closes. It is not externally citable at any status (Register A).
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G1 gate (S-61). Open inputs dispositioned (OI-4 informational; OP-1/OP-2 declared non-blocking); §12 promotion sentence corrected forward. No pricing verdict changed. Register A; not externally citable. | Founder (AG) — with Chief Product Architect |
 | v0.1 | 2026-07-11 | Initial draft (S-60). First pricing artifact. Publishes the three-SKU ladder (₹30 Core / ₹50 Institution / ₹100 Platform) per D16 as the persona-activation architecture priced, with the do-not-ratchet rule. Sets the value spine (D23/D10) explicitly over cost, and states why the 80–97% margin must never become the pricing argument (R42 §14). Introduces the deployment-priced variants — managed OpEx vs T3 customer-CapEx with the honest detection restatement (ADR-P006 D3.4/D6) — the price ladder invariant across topology. Structures GeM listability (per-student unit, no Core setup fee, tender-writable governance clauses). Authors the B2B anchor (₹150–200 tuition-displacement, citable only after 2–3 transacted schools, D3) as fixed-cost floor + anchor-proof engine, and the state channel (₹5–15 Cr/state/yr aggregate intelligence, D5) as the third leg. Expresses the pilot-to-scale path as scope expansion at a fixed rate — the only price that "rises" is the customer choosing a higher published SKU. Four open inputs (OI-4 carried, OP-1/2/3), five falsifiers. Register A; not externally citable. Depends on R42 + ADR-P006 (both `living`) + D2/D3/D16. | Founder (AG) — with Chief Product Architect |
