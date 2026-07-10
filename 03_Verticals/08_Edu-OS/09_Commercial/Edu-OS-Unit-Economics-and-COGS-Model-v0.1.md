@@ -1,8 +1,8 @@
 ---
 title: "Edu OS — Unit Economics & COGS Model (R42)"
 type: vertical-kb
-status: draft
-version: v0.1
+status: living
+version: v0.2
 last_updated: 2026-07-10
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -58,8 +58,24 @@ exactly that method. One inflated number reaching an advisor discounts everythin
    Prompt caching is a distant third. The optimization ladder recorded in S-58 was misordered.
 5. **"Haiku-class default" does not clear ₹30–50.** At $1/$5 per million tokens it lands ≈₹124,
    or ≈₹44 fully optimized. The plan of record was written against an older price point.
-6. **The single most important number in this document is absent:** the Sarvam-30B per-token
-   rate. Every conclusion below is conditional on it. §11 states the thresholds precisely.
+6. **OI-1 is closed. Sarvam-30B costs ₹2.5 / ₹1.5 / ₹10 per 1M tokens (input / cached / output),
+   denominated in rupees.** At the measured turn shape (A-2) and A-1 = 180, COGS is
+   **₹3.06/student-month**; optimized (A-3), **₹1.9**. Public rate card, retrieved 2026-07-10.
+   `High` on the rate; `Low` on A-1. Source: Sarvam API documentation, pricing page.
+7. **Cost has stopped being a constraint on price.** Every rung of the D16 ladder clears with
+   two orders of magnitude of headroom: ₹15 statewide → 80% gross margin at the *unoptimized*
+   turn shape; ₹30 → 90%; ₹50 → 94%; ₹100 → 97%. The ₹15–25 statewide pressure zone (A4, OI-8)
+   does not sit below optimized COGS. It sits **five to nine times above it.** OI-8 resolves;
+   R41 §2's carried anomaly A4 is factually false and owes an amendment at G1 (§13).
+8. **The consequence is not comfort — it is that the price rationale must move.** D3 justified
+   ₹30–50 as thin-margin-positive. At 90% gross margin that sentence cannot be said to a
+   procurement officer who can read the same public rate card we just did. **A cost-grounded
+   rationale for a 90%-margin price is an invitation to a cost-plus interrogation we lose.**
+   D23 (S-59) already ruled that R43's spine moves from cost to value. This document is the
+   evidence that the ruling was not optional. What replaces cost is D10 — probe-verified
+   comprehension delta, on the instrument we own — and that instrument has, as of this writing,
+   **no data.** The ≥100-student cohort in the carried Stage-3 END-bar is no longer a hardening
+   task. **It is the pricing artifact.**
 
 ## §2 — Measured Inputs (`High` unless noted)
 
@@ -158,7 +174,10 @@ Confidence `Low` throughout (rate `Medium`, turn shape `High`, arithmetic exact)
 | Amazon Nova Pro | 0.48 | 0.17 |
 | Mistral Small | 0.102 | 0.037 |
 | Amazon Nova Lite | 0.036 | 0.013 |
-| **Sarvam-30B** | **§11 OI-1** | **§11 OI-1** |
+| **Sarvam-30B** | **0.017** | **0.0091 – 0.0105** |
+| Sarvam-105B *(the ungoverned competitor's counterfactual, §8)* | 0.027 | 0.017 |
+
+Sarvam rows are rupee-denominated; `× ₹88/USD` not applied.
 
 ## §6 — COGS per Student-Month, by Topology and Tier
 
@@ -182,6 +201,8 @@ At A-1 = 180 turns:
 | Nova Pro | 86 | 31 | −1 | +19 |
 | Mistral Small | 18 | **6.6** | +23 | +43 |
 | Nova Lite | 6.5 | **2.3** | +28 | +48 |
+| **Sarvam-30B** | **3.06** | **1.9** | **+28** | **+48** |
+| Sarvam-105B *(the ungoverned competitor's counterfactual, §8)* | 4.90 | 3.0 | +27 | +47 |
 
 **Finding 1.** D3's ruling — *"Mistral-Large-default and ₹30–50 cannot coexist"* — is correct and
 understates the case. At ₹551 the current architecture clears **no** price in the ladder, including
@@ -195,6 +216,23 @@ The plan was written against a superseded price point.
 
 **Finding 3.** The ₹20–25 optimized-COGS design target is reachable — at **Mistral-Small / Nova-Lite
 class**, not Haiku class — with substantial headroom.
+
+**Finding 4 — the ₹30 SKU and the ₹50 SKU are not the same commercial object.** The Sarvam-105B
+row above is not a model we would deploy. It is the cost line of an ungoverned competitor forced
+to a larger model to reach our safety bar. Read it against the ladder: at ₹30, if that competitor's
+required class is Haiku-class (₹44 optimized) or worse, **we can price below their cost of goods.**
+At ₹50 we cannot — they clear ₹50 comfortably. And against a 105B-class competitor (₹4.90) we
+cannot price below cost at any rung.
+
+Therefore: **the ₹30 floor is the moat SKU. The ₹50 pitch SKU is not.** ₹30 is not a concession
+extracted by a state; it may be the price at which the category admits no ungoverned entrant.
+Whether to price *there* — and what that does to D3's B2B anchor and to the ₹50 the ladder is
+built to sell — is a commercial decision belonging to **R43**, and is not taken here.
+
+**This finding also constrains §8.** The moat claim under test is not "our COGS is lower." It is
+"our price is below their COGS." The distinction is decided by the arithmetic above, not by the
+experiment; the experiment decides only which model class the competitor is forced to. See §13,
+amendment 3.
 
 ### 6.2 Self-hosted (topology T2 / T3)
 
@@ -364,14 +402,15 @@ belongs to R43 and is not decided here.
 
 | ID | Input | Working value | Conf. | Blocks | Owner |
 |---|---|---|---|---|---|
-| **OI-1** | **Sarvam-30B per-token rate (in / out)** | **unknown** | — | **R42 `lock`; every conclusion above** | Brain — vendor rate card |
+| **OI-1** | **Sarvam-30B per-token rate (in / out)** | **CLOSED** — ₹2.5 / ₹1.5 / ₹10 per 1M, rupee-denominated (2026-07-10) | — | — | Brain — vendor rate card |
 | OI-2 | Small-model quality behind the substrate (§8) | untested | — | R42 `lock`; D1; D3; D7; D4 | Brain — build track |
-| OI-3 | Turns per student-month (A-1) | 180 | `Low` | R42 → `Medium` on measurement | Brain — count one S-56 lesson |
+| OI-3 | Turns per student-month (A-1) | 180 | `Low` | nothing (informational; see §11.4) | Brain — count one S-56 lesson |
 | OI-4 | Persona-activation marginal cost (A-7) | +10% / +20% | `Low` | R44's ₹100-tier margin claim | Brain |
 | OI-5 | Mistral Large 3 published rate | $4–8 / $12–24 band | `Low` | nothing (T0 is being retired) | — |
-| OI-6 | Sarvam bonus-credit mechanics (one-time vs per-purchase) | unknown | — | effective ₹/credit; tier selection | Founder |
+| OI-6 | Sarvam bonus-credit mechanics (one-time vs per-purchase) | DISSOLVED — tiers are bought for throughput, not credits (§11.5) | — | — | Founder |
 | OI-7 | Sarvam DPA (ADR-P006 C7) | absent | — | **all real-student traffic**; T1+ | Founder |
-| OI-8 | Statewide tier ₹15–25 (A4, S-58) | contested | — | any statewide term sheet | Brain — resolves on OI-1 |
+| OI-8 | Statewide tier ₹15–25 (A4, S-58) | CLOSED — zone clears at 80% GM | — | — | Brain — resolves on OI-1 |
+| OI-9 | Sarvam Enterprise throughput ceiling | Business tier ≈44,000 students at A-1=180, 132 school-hours/mo | Medium | any statewide deployment | Founder — vendor negotiation |
 
 ### 11.1 The OI-1 threshold table
 
@@ -383,16 +422,59 @@ Read the Sarvam rate card against this. Assumes A-1 = 180, A-3 turn shape, outpu
 | ₹30 with ₹20 contribution (67% margin) | ≈ ₹14.4 / 1M input (~$0.16/M) |
 | ₹15 statewide tier viable (resolves OI-8) | ≈ ₹7 / 1M input |
 
+**Correction to the table above (2026-07-10).** It assumed output priced ≈3× input. Sarvam prices
+output at **4×** (₹10 / ₹2.5). Recomputing directly — `COGS = A-1 × (2,800·i + 350·4i) / 1e6 = 0.756i`
+at the A-3 shape — the true thresholds are **₹39.7 / ₹13.2 / ₹6.6 per 1M input**, not ₹43 / ₹14.4 / ₹7.
+The table was optimistic by ~8%. **Sarvam-30B's ₹2.5 clears all three by 15.9× / 5.3× / 2.6×.**
+The correction is recorded rather than silently absorbed; the verdict is unchanged by two orders
+of magnitude.
+
+**No FX exposure.** Sarvam bills in rupees. Every other row in §5 required `× ₹88/USD`. Under D16 —
+B2G prices do not ratchet; a ₹50 entering an MOU is the price for 3–5 years — a dollar-priced
+provider embeds **unhedged multi-year currency risk into a contract that cannot be repriced.**
+This is an argument for the sovereign provider that is independent of sovereignty, and it belongs
+in R43 and R48.
+
 **Sensitivity.** A-1 is the multiplier on all three thresholds. Halve turns/month and every threshold
-doubles. A-1 is currently a guess. **Counting it is the cheapest confidence upgrade available in this
-document.**
+doubles. A-1 is currently a guess — but see §11.4: at Sarvam rates the guess no longer decides
+anything, and OI-3 is downgraded accordingly.
 
 ### 11.2 Status of A4 (S-58 anomaly)
 
-A4 held that the ₹15–25 statewide pressure zone sits *below* the optimized-COGS midpoint. **Under
-Mistral-Small-class rates and A-1 = 180, COGS ≈ ₹6.6 and the zone clears comfortably.** Under
-Haiku-class rates it does not. A4 is therefore **unresolved and conditional on OI-1**, not confirmed.
-It is not silently dropped.
+A4 held that the ₹15–25 statewide pressure zone sits *below* the optimized-COGS midpoint.
+
+**A4 is RESOLVED, and it was false.** At the closed OI-1 rate, Sarvam-30B COGS is ₹3.06 at the
+*current* turn shape and ₹1.9 optimized. The bottom of the pressure zone — ₹15 — carries an **80%
+gross margin without a single optimization applied.** The zone does not sit below COGS; it sits
+five to nine times above it. The statewide term sheet has no cost obstruction.
+
+The finding does not travel to R43 as good news. A statewide tier at ₹15 against a ₹3.06 COGS is a
+**79% margin on a government contract**, and D16's published ₹100 rate card is the only structure
+standing between that number and a cost-plus negotiation. R41 §2 carries A4 as an unresolved
+anomaly pointing at R42/R43; it now owes an amendment (§13, amendment 4).
+
+### 11.4 — A-1 sensitivity, and why OI-3 stopped gating
+
+§11.1 warns that A-1 multiplies every threshold. So invert it: at the closed OI-1 rate, what value
+of A-1 would break even?
+
+| Price | Breakeven A-1, current shape (A-2) | Breakeven A-1, optimized (A-3) |
+|---|---|---|
+| ₹15 | **882** turns/student-month | 1,429 |
+| ₹30 | 1,765 | 2,857 |
+
+A-1's declared range (§3) is 120–240. **The ₹15 tier survives a 3.7× error in the only unmeasured
+multiplier, at the unoptimized turn shape.** 882 turns/month is ≈40 tutor turns per student per
+school day — not a pedagogy, and not physically reachable inside a 40-minute period.
+
+**Ruling (Brain, decide-and-inform).** OI-3 is downgraded from **blocking** to **informational**.
+It upgrades §11's confidence from `Low` to `Medium` and sharpens §6; it gates no verdict in this
+document. R42 reaches `living` on OI-1 alone. `lock` continues to wait on OI-2 (§8).
+
+**The general lesson, recorded.** A number that must be *measured* and a number that must be
+*bounded* are different obligations. When the answer clears its threshold by 5×, bound it and move.
+When it clears by 1.2×, measure it. OI-3 was correctly treated as blocking while OI-1 was open,
+because the *product* of two unknowns was unbounded. One closed; the other stopped mattering.
 
 ## §12 — Falsifiers: what must be true
 
@@ -411,7 +493,7 @@ reviewer finds our own falsifiers before they find theirs.
 ## §13 — Amendments Owed to R41 §2 (recorded here, applied at the G1 gate)
 
 Per R41 §0 gap discipline, a downstream artifact that contradicts a ratified input **escalates; it
-does not quietly diverge.** Three contradictions found:
+does not quietly diverge.** Four contradictions found:
 
 1. **D3** — the ₹30–50 band's *rationale* changes. It cannot be justified as "thin-margin, barely
    covers cost": at optimized COGS the margin is 40–82%. It must be justified on **outcome** —
@@ -419,8 +501,16 @@ does not quietly diverge.** Three contradictions found:
    accordingly: value-based, not cost-plus.**
 2. **D5** — "₹4 L/mo fixed, ~3 schools to break even" is a Year-2 posture, not a present fact
    (§9). Actual: ₹4,000/mo, ~26 students.
-3. **D7 pillar 1** — the cost floor is a *consequence* of substrate governance, not an independent
-   moat (§8 corollary). Restated form supplied.
+3. **D7 pillar 1** — the cost floor claim under §8's experiment is **binary**: either small-model
+   quality holds behind the substrate → the cost-floor argument is valid (D7 pillar 1 proven as
+   consequence of governance), or it does not → D7 pillar 1 is false and the entire D1→D7→D3→D4→R44
+   chain falls together. **PENDING** founder ruling on the §8 binary outcome before this amendment
+   lands in R41.
+4. **A4 (R41 §2, carried anomaly)** — held that the ₹15–25 statewide pressure zone sits *below* the
+   optimized-COGS midpoint. At the closed OI-1 rate (Sarvam-30B, ₹2.5/₹1.5/₹10 per 1M),
+   unoptimized COGS is ₹3.06/student-month. ₹15 carries an 80% gross margin. **A4 is false.** The
+   zone sits five to nine times above COGS; it has no cost obstruction. The carried anomaly points
+   at R42/R43; the amendment is owed at G1.
 
 ## §14 — Commercial-Ready Status (PMO §2.1)
 
@@ -432,11 +522,12 @@ does not quietly diverge.** Three contradictions found:
 | (4) Linked falsifiable proof rung (D9) | ✅ §8 → rung 2 (outcome) and rung 1 (usage) |
 | (5) No open input masked as a fact | ✅ §11, §12 |
 
-**R42 remains `draft`. It promotes to `living` when OI-1 and OI-3 close, and to `lock` only when OI-2
-(the experiment) returns.** It is not externally citable at `draft`.
+**R42 is `living`.** OI-1 is closed; OI-3 is informational (§11.4). It promotes to `lock` only when OI-2
+(the §8 experiment) returns. **It is externally citable at `living` with the open-experiment caveat declared.**
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-07-10 | Initial draft (S-59). First artifact in `09_Commercial`. Establishes the confidence-tag discipline (High/Medium/Low, with `Low` non-citable externally) and the COGS-as-a-function-of-topology×tier model hung on ADR-P006's enum. Records measured fixed infrastructure (₹4,000/mo, `High`, from Fly + Supabase bills; zero egress by architecture) and measured turn shape (p50 2.8K in / 1.0K out, from a 31–37-request telemetry window, with the mean-below-median contamination noted and the mean discarded). Seven declared assumptions (A-1..A-7), each a falsifier. Three findings: the current Mistral-Large-class architecture costs ≈₹551/student-month and clears no price in the ladder — it is a demo substrate and is named as one; "Haiku-class default" (the S-58 optimization plan of record) does not clear ₹30–50; the ₹20–25 design target is reachable at Mistral-Small/Nova-Lite class. Levers re-ranked by elasticity (model class 30–100× dominant; output discipline 2–3×; caching a distant third), correcting the S-58 ladder. §8 isolates the single load-bearing experiment — small-model quality behind the substrate — and shows D1→D7→D3→D4→R44 all fall together if it fails; derives the amended D7 pillar-1 (cost floor as consequence, not independent moat, since Apache-2.0 weights and state compute subsidies are available to every competitor). §9 corrects D5: fixed cost is ₹4,000/mo, not ₹4L; break-even is ~26 students, not 3 schools; D5 re-tagged Year-2. §10 fixes the own-vs-rent crossover as a five-condition trigger (zero conditions currently hold) and records the two structural arguments against owning: falling inference prices defeat payback, and capex ≈ 1× revenue reprices the company from a software to an infrastructure multiple. Eight open inputs with an OI-1 threshold table for reading the Sarvam rate card; A4 (statewide ₹15–25) re-opened as conditional rather than confirmed. Six falsifiers (F-1..F-6). §13 records three amendments owed to R41 §2 at the G1 gate (D3 rationale, D5 re-tag, D7 pillar-1 restatement) rather than silently diverging. | Founder (AG) — with Chief Product Architect |
+| v0.2 | 2026-07-10 | OI-1 closed with Sarvam rate card (₹2.5/₹1.5/₹10 per 1M). §1 updated (cost constraint removed, §8 pointer); §5 Sarvam rows filled; §6.1 Finding 4 (₹30 as moat SKU, §8 constraint); OI-3 informational, OI-8 closed, OI-6 dissolved, OI-9 added (throughput ceiling); §11.1 corrected for 4× output ratio; §11.2 A4 resolved (false); §11.4 added (A-1 bounds, OI-3 downgraded); §13 amendments 3–4; §14 status `living`. Promoted `draft`→`living`. | Founder (AG) — with Chief Product Architect |
