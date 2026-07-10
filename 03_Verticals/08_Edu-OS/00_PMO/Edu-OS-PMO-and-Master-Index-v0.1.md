@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.71
+version: v0.72
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -193,7 +193,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R52 | Enterprise Narrative & Investment Thesis | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1 |
 | R53 | Minister Proposal | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Minister-Proposal-v0.1 |
 | R54 | Objection Handbook | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Objection-Handbook-v0.1 |
-| R55 | Evidence Pack Index (claim → vault doc → proof) | 10_Narrative-and-Proposal | n/a | planned | — |
+| R55 | Evidence Pack Index | 10_Narrative-and-Proposal | n/a | draft | Edu-OS-Evidence-Pack-Index-v0.1 |
 | R56 | Deployment Topologies & Custody of the Governance Guarantee | 03_ADR | BOTH | living | Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1 |
 
 ## §4.1 — Source & Legacy Assets (not register deliverables)
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.72 | 2026-07-11 | R55 authored (draft) — Evidence Pack Index. FINAL Stage-4 artifact; closes Track 10. The branded/printable DD hand-over surface: every external claim + objection-answer mapped to the exact vault artifact + demonstration behind it, each proof marked with its emission-readiness state. Enforces R50 §3.2 (every external claim resolves to source+proof) and makes R53 §9 concrete. Proves depth (15 Stage-4 governed artifacts on the full design vault) without exposing a Register-A number. Vault present/openable, never surrendered as paper. Register B; emission-gated. With R55, Stage-4 authoring is COMPLETE (R42–R55). Atomic transition R55 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.71 | 2026-07-11 | R54 authored (draft) — Objection Handbook. The founder's armour for R53's questions, derived from R49's honest risk register under R50 §3.3 (honest-if-asked). Each objection maps to a real R49 risk; each answer is proof-anchored, truthful, non-defensive, and sanitized of internal risk scores + opsec lines. The Register-B document closest to Register A. Operationalizes the mock-tested move: hard question → exact governing answer + the file behind it. Register B. Atomic transition R54 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.70 | 2026-07-11 | R53 authored (draft) — Minister Proposal. The full-narrative minister-audience document; branded + emission-gated hand-over artifact. Register B, derived from R51 minister-cut + R52 category framing, leading with sovereignty and public value. Every clause traces to Track 09; no Register-A number; detection clause honest-if-asked never headlined. Carries its OWN emission gate (frontmatter emission_gate: G4-blocked + opening statement): ships only when ≥100 users + DD-survivability true (R49 §6). Strictest firewall discipline of the vault — the doc most likely to leave the building. Register B. Atomic transition R53 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.69 | 2026-07-11 | R52 authored (draft) — Enterprise Narrative & Investment Thesis. Register-B investor narrative — the audience mirror-image of R51/R53, where capital efficiency inverts from liability to asset (R50 §1). Category size (one state = ₹100Cr-class; India = ₹1,500Cr-class) stated as size not forecast (R44). Capital efficiency narrated as *shape* — default-alive, capital-buys-speed, software-margin-by-architecture, capital-light-preserves-multiple (R42 §10.1) — with exact margins/COGS held in Register A for an NDA data room, not published. The moat as pricing power (custody + spec-authorship, D1 commoditization validated by a competitor). Why-now convergence externally dated (Annadurai window + DIKSHA EOI + DPDP May-2027 + proven commoditization, one 12-month window). The ask positioned proof-led (Axiom 8); terms/valuation held Register-A/founder-owned. Firewall drop-table (investor-cut: shape kept, numbers→NDA). Register B (derived). Atomic transition R52 planned→draft (row name updated from "Outreach Asset Specification" to the authored title). | Founder (AG) — with Chief Product Architect |
