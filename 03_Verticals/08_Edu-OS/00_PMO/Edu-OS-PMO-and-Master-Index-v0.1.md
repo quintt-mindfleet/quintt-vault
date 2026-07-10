@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.63
+version: v0.64
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -185,7 +185,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R44 | Business Model & Path to ₹100Cr | 09_Commercial | n/a | draft | Edu-OS-Business-Model-and-Path-to-100Cr-v0.1 |
 | R45 | Competitive & Category Position | 09_Commercial | n/a | draft | Edu-OS-Competitive-and-Category-Position-v0.1 |
 | R46 | GTM & Procurement Pathway | 09_Commercial | n/a | draft | Edu-OS-GTM-and-Procurement-Pathway-v0.1 |
-| R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | planned | — |
+| R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | draft | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
 | R48 | Support, Implementation & SLA | 09_Commercial | n/a | planned | — |
 | R49 | Commercial Risk Register | 09_Commercial | n/a | planned | — |
 | R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | planned | — |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.64 | 2026-07-11 | R47 authored (draft) — Sales Motion & Proof-Ladder Operationalization. The credential-handover "try to break it" demo operationalized (customer engineer runs the ADR-P006 D7 Conformance Suite against the live instance; DB returns 0 rows on cross-tenant query). "Implement today, in-India, ≥100 users" as a commercial instrument. The D9 five-rung proof ladder as the sales script — each rung a gate the buyer watches us clear on their own data. Relationship-heavy, proof-gated motion for the 12–24mo cycle. Register A. Atomic transition R47 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.63 | 2026-07-11 | R46 authored (draft) — GTM & Procurement Pathway. B2G motion: champion (SCERT/Annadurai committee) → pilot MOU → GeM/tender/direct-nomination → district→state, 12–24mo mapped. DIKSHA PAL EOI named as a live procurement surface (R45 sourcing). Five-stakeholder value map (student→parent→teacher→school→minister), each with job-to-be-done + what Edu OS gives + what it contributes to the procurement case. B2B-secondary as faster-cash + reference engine. Register A. Atomic transition R46 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.62 | 2026-07-11 | R45 authored (draft) — Competitive & Category Position. First G2 artifact. Sourced competitive intelligence (2026-07-11): DIKSHA is a content repository whose adaptive layer (PAL) is unbuilt/multi-year/out-for-EOI — we are the layer it is procuring, not its tutor-competitor. Project Indus (Tech Mahindra, 8B, NVIDIA) is a Hindi-first education MODEL — confirms D1 model-commoditization at a competitor's expense, and is politically radioactive in the TVK two-language beachhead. Moat post-OI-1: custody (ADR-P006, market-validated by DPDP-as-tablestakes) + spec-authorship (Annadurai window live) + compounding context; cost-floor in price-below-COGS binary, causal pillar pending Arm B. D8 category verdict carried. Register A. Atomic transition R45 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.61 | 2026-07-11 | R44 authored (draft) — Business Model & Path to ₹100Cr. Three-leg revenue model (D5) on R42 + R43. Re-derives the ₹100Cr path from a stated denominator (TN govt classes 7–12 ≈ 20–25 lakh): saturation @ ₹30/40/50 blended = ₹79/106/132 Cr/yr; ₹100Cr clears at ₹40 blended on the TN government ICP alone. Pan-India ₹1,500 Cr-class TAM as category, not plan. Expansion economics in three separated layers (D6 + A3 correction). Capital thesis: default-alive at ₹4,000/mo; capital buys speed not survival. PMF as the five-rung D9 ladder. Register A; not externally citable. Atomic register transition R44 `planned`→`draft`, Ref set. | Founder (AG) — with Chief Product Architect |
