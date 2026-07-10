@@ -2,7 +2,7 @@
 title: "Edu OS — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v0.65
+version: v0.66
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -187,7 +187,7 @@ addresses `BUILT`, `FRESH`, or `BOTH`. `Ref` = canonical doc stem where it exist
 | R46 | GTM & Procurement Pathway | 09_Commercial | n/a | draft | Edu-OS-GTM-and-Procurement-Pathway-v0.1 |
 | R47 | Sales Motion & Proof-Ladder Operationalization | 09_Commercial | n/a | draft | Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1 |
 | R48 | Support, Implementation & SLA | 09_Commercial | n/a | draft | Edu-OS-Support-Implementation-and-SLA-v0.1 |
-| R49 | Commercial Risk Register | 09_Commercial | n/a | planned | — |
+| R49 | Commercial Risk Register | 09_Commercial | n/a | living | Edu-OS-Commercial-Risk-Register-v0.1 |
 | R50 | Message Architecture & Two-Register Doctrine | 10_Narrative-and-Proposal | n/a | planned | — |
 | R51 | Positioning & Category Narrative (audience-segmented) | 10_Narrative-and-Proposal | n/a | planned | — |
 | R52 | Outreach Asset Specification | 10_Narrative-and-Proposal | n/a | planned | — |
@@ -279,6 +279,7 @@ spec needs the BUILT inventory to tag accurately.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.66 | 2026-07-11 | R49 authored (living) — Commercial Risk Register. Last Track-09 artifact; authored directly to `living` per R41 §5 (a closed risk register is a lie). Consolidates every declared falsifier + open input across R42–R48 into one register, scored (likelihood × impact), owned, mitigated. Carries the structural risks surfaced during authoring but outside any single doc: openclaw opsec exposure (S-59 A2), executor-discipline lessons (A8/A9/A10/A11), the carried Stage-3 END-bar dependencies, and the Arm B pending experiment. G2 GATE: R45–R49 authored. Register-row transition R49 planned→living. | Founder (AG) — with Chief Product Architect |
 | v0.65 | 2026-07-11 | R48 authored (draft) — Support, Implementation & SLA. Answers D13's named residual gap (contractual continuity: SLA org + incident response). Bus-factor made contractual: continuity as a system property (vault + gated model) with named incident-response and escalation independent of founder availability. Government-grade SLA (uptime, response, DPDP 72hr breach notification per ADR-P006 D4.2). Implementation model that makes "implement today" keepable at scale: institution onboarding, teacher training (five-stakeholder map), from-zero DD-true rebuild as deployment guarantee. Honest current-state: SLA org is a funded build-out milestone, not a present fact. Register A. Atomic transition R48 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.64 | 2026-07-11 | R47 authored (draft) — Sales Motion & Proof-Ladder Operationalization. The credential-handover "try to break it" demo operationalized (customer engineer runs the ADR-P006 D7 Conformance Suite against the live instance; DB returns 0 rows on cross-tenant query). "Implement today, in-India, ≥100 users" as a commercial instrument. The D9 five-rung proof ladder as the sales script — each rung a gate the buyer watches us clear on their own data. Relationship-heavy, proof-gated motion for the 12–24mo cycle. Register A. Atomic transition R47 planned→draft. | Founder (AG) — with Chief Product Architect |
 | v0.63 | 2026-07-11 | R46 authored (draft) — GTM & Procurement Pathway. B2G motion: champion (SCERT/Annadurai committee) → pilot MOU → GeM/tender/direct-nomination → district→state, 12–24mo mapped. DIKSHA PAL EOI named as a live procurement surface (R45 sourcing). Five-stakeholder value map (student→parent→teacher→school→minister), each with job-to-be-done + what Edu OS gives + what it contributes to the procurement case. B2B-secondary as faster-cash + reference engine. Register A. Atomic transition R46 planned→draft. | Founder (AG) — with Chief Product Architect |
