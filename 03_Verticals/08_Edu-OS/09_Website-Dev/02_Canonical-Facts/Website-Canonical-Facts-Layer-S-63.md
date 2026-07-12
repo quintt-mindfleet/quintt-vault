@@ -4,7 +4,7 @@ type: website-canonical-facts
 status: locked
 stage: "Website Development / Stage-2 CANONICAL-FACTS"
 session_id: S-63
-version: v1.2 (Distributor OS = production-ready correction)
+version: v1.3 (S-65 chrome voice + AE/LCM residue disposition)
 authority: "THE WEBSITE PLAN (design SSoT for public copy). The build obeys this. Not re-litigated mid-stage; advances at gates only."
 source_narrative:
   - "[[THE-QUINTUPLE-MOAT]] (public moat deck)"
@@ -13,7 +13,7 @@ source_narrative:
   - "[[Edu-OS-Technical-and-Governance-Record]] (NDA-grade DD companion — 'defensible with founder absent')"
 reconciliation_debt: "R51-in-vault MUST be reconciled to carry these four decks as its narrative source at the next vault gate. This layer traces claims to the decks directly in the interim; the debt is logged, not silently assumed closed."
 firewall: "Public site ships the DERIVED fact. Register A (R42 economics/COGS/margins, R44 costs, R49 scores, pricing, ROI, internal build stats, internal ops vocabulary) is structurally excluded. The true story stays in the vault / gated deck, opened under NDA (R50 §6)."
-last_updated: 2026-07-11
+last_updated: 2026-07-13
 owner: Anand Ganesan
 ---
 
@@ -41,7 +41,8 @@ owner: Anand Ganesan
 - "Governance-First AI Learning Infrastructure for Tamil Nadu's Government Schools. The state's own comprehension-intelligence layer. DPDP-native by architecture." [EDU]
 - Problem in the state's terms: TN is operationally blind to who is learning what now; comprehension failure detected at autopsy (the term exam); private coaching at ₹10,000–50,000/mo makes the fix a luxury → an equity failure, not an efficiency one. [EDU] (₹10–50k/mo = public market fact, NOT our number — permitted.)
 - Why a government problem now: DPDP Act 2023 — every under-18 is a child requiring verifiable parental consent; profiling/monitoring of minors prohibited; enforceable 13 May 2027. TN is overhauling the Class-11 syllabus → the state needs infrastructure that outlives any one textbook. [EDU] (State the obligation + deadline. Do NOT attach ₹-crore penalty figures or competitor-liability framing — → MUST-NOT.)
-- What Edu OS is: the institutional intelligence layer above every school system — not an LMS, not an app. The preparation layer beneath the UNCHANGED board exam (same hall, same paper; what changes is the method). One governed system, five stakeholders: student · parent · teacher · school · state. [EDU]
+- What Edu OS is: the institutional intelligence layer above every school system — not an LMS, not an app. The preparation layer beneath the board exam. The exam continues — the state is restructuring it toward competency; Edu OS prepares students for that standard. What changes is the method of preparation, not the existence of the exam. One governed system, five stakeholders: student · parent · teacher · school · state. [EDU]
+- Who it serves: government schools are the flagship pitch (B2G, public-interest tier); the same governed system also serves private schools (B2B) — one product, two serving tiers, not two arguments. The shared problem for both: comprehension failure caught only at the term exam, and effective preparation currently priced as a private-coaching luxury (₹10–50k/mo public market fact) that government-school children cannot reach. [EDU] (FIREWALL: name the PROBLEM — comprehension failure, prep-as-luxury — never attack the coaching industry by name; NEVER carry B2B commercial-advantage framing onto public copy: no "premium credential valuation," no "corporate IP," no "higher-tier pricing," no higher-ed/college audience — those are the retired higher-ed-page violations. → MUST-NOT.)
 - Core shift, clearing → learning: adaptive AI tutor brings genuine understanding, then a study-verification gate blocks progression until the concept is grasped — un-gameable, written to an append-only ledger. Failed concept re-teaches ONLY that concept. Teacher-in-the-loop is a hard invariant. [EDU]
 - The adaptive tutor: grounded, cited, and abstaining over the certified curriculum corpus; probes understanding, switches method on a miss, re-teaches, escalates to the teacher after a bounded cycle. Every signal is state-of-knowledge, never state-of-mind. [EDU/REC]
 - "The database makes it impossible": isolation and the no-profiling line are enforced in the database (Row-Level Security + privileged chokepoints; append-only learning-verification ledger) — not in application code. Live proof: a deliberately-wrong query for another school's children is refused BY THE DATABASE, not filtered by the app. [EDU/REC] (RLS + append-only ledger + live cross-tenant refusal = permitted; the flagship public proof.)
@@ -81,7 +82,9 @@ This layer is the LAW, not the site. Page tree, navigation, per-page claim→sou
 
 ### CTA vocabulary (resolved S-64)
 The public site funnels to a single primary action; institutions request access, they do not self-serve.
-- **Primary CTA (global):** "Enter Edu OS" → https://academy.quintt.co.in/ . [PMO §3; D1]
+- **Primary CTA (home/category surface):** "Meet the governed system" → /edu-os . Conviction framing; funnels the category page into the flagship. [S-64; supersedes "Enter Edu OS" as the global label]
+- **Primary CTA (flagship /edu-os surface):** "Enter Edu OS" → https://academy.quintt.co.in/ . The app CTA lives on the flagship page, where the buyer has arrived at the product. [PMO §3; D1]
+- **Platform nav:** MindFleet + Distributor OS presented under a single "Platform" dropdown; Distributor OS is proof-under-platform, never a peer tile of the Edu OS flagship. [S-64]
 - **Secondary CTA (where a second action is structurally present, e.g. CTA bands):** "Request access" → /contact . Framed as institutional/B2G intake (schools request; there is no self-checkout). [resolves the S-64 Register-B gap]
 - **RETIRED CTAs (MUST-NOT appear anywhere public):** "Calculate ROI", "Book ROI Assessment", "Try Live Demo", "View ROI Economics", any ROI/pricing action. [firewall §2 — economics]
 - Note: "Academy" and "Access" as distinct nav actions are retired; the Edu OS app is reached via the single "Enter Edu OS" primary. The Distributor OS demo (try.) is NOT a public headline CTA (PMO subdomain map).
@@ -94,6 +97,28 @@ Founder ruling S-64: the category is named and its acronym is owned.
   - **MindFleet** — the **platform** that instantiates IaaGS; the governance substrate (governance enforced at the database layer, not app logic).
   - **Edu OS** — the **flagship**: a full governed system built on MindFleet, for TN government schools. The pitch.
   - **Distributor OS** — the **proof it generalises**: production-ready, built first, gave birth to Edu OS, **no customer**. Cited only as proof the loop generalises to a second domain; NEVER a competing product tile. Public MAY say "production-ready" / "proof it generalises"; MUST-NOT say "preview," "live," "in production," "in use," "customers," or any adoption/count claim (canon §2.6, §3-H1 v1.2).
+  - Team-transfer proof (public MAY-SAY): an experienced System Architect led a two-person early-career engineering team through the governed vault-loop to build Distributor OS. This is the human proof that the moat is the METHOD, not the founder — the governed loop transfers beyond its originator. (FIREWALL: frame as "led a team," accurate hierarchy — NEVER "juniors built it unsupervised/by themselves"; Distributor OS remains production-ready / NO customer — never "live," "clients," or any adoption claim; do NOT name any third-party employer, institution, or individual's external history on public surfaces — those live on personal profiles, not the company site.)
 - **Public surface altitudes (prevents home/platform duplication):**
   - **Home page = the CATEGORY.** Names and argues IaaGS: why the category must exist (capability without control is a liability), I=MC², five principles as philosophy, "the database makes it impossible." Sells the idea. Edu OS as flagship teaser one level down.
   - **/mindfleet = the PLATFORM.** Shows IaaGS as a built thing: MindFleet as the substrate that enforces the category, the mechanism (governance structural not layered-on). Same moat vocabulary, lower altitude — how, not why.
+
+
+### Chrome / default site voice & residue dispositions (S-65, IaaGS)
+Founder ruling S-65: company-altitude chrome speaks the IaaGS category, not "enterprise operations." Additive to §1 MAY-SAY; touches no prior line.
+
+**Chrome MAY-SAY [CHROME/IaaGS]** — the site's global default voice (footer, default SEO/meta, org schema, request-access modal). Each traces to the IaaGS block above + §1 moat lines.
+- Footer tagline: "Quintuple builds Intelligence as a Governed System — AI whose limits are enforced by the substrate, not promised by the vendor."
+- Default SEO title: "Quintuple Technology | Intelligence as a Governed System"
+- Default meta description: "Quintuple builds Intelligence as a Governed System (IaaGS): AI whose behaviour is enforced at the database layer. MindFleet is the governance substrate; Edu OS, the flagship, brings it to government schools."
+- Org-schema description: "Quintuple builds Intelligence as a Governed System. MindFleet is the governance substrate; Edu OS, the flagship, brings governed AI to Tamil Nadu's government schools."
+- Org-schema knowsAbout: ["Intelligence as a Governed System", "AI Governance", "Governed AI Substrate", "AI Operating Systems", "Educational Technology", "Data Protection (DPDP)"]
+- Request-access modal: "built on MindFleet — Quintuple's governed AI substrate."
+- Rule: introduce the full phrase before the "IaaGS" acronym on any surface (per the IaaGS block).
+
+**"Governance-First" — context split (NOT globally retired).** RETIRED in company/moat/OS chrome (SEO title/description, org schema, footer, request-access modal) → replaced by the IaaGS category voice above. PRESERVED, unchanged, as the Edu OS public descriptor "Governance-First AI Learning Infrastructure for Tamil Nadu's Government Schools" (§1 MAY-SAY) and in governance-*design* context (e.g. the /security kicker). A find-replace touching both is a firewall error: company chrome is not the Edu OS descriptor.
+
+**Residue dispositions → MUST-NOT (no canon/R51 source; fail the existing firewall on their own).**
+- "Autonomous Enterprise" — RETIRED ENTIRELY (founder ruling S-65). Not canon-sourced; IaaGS is the single owned category; no AE coinage claim on any public surface. Cut from schema knowsAbout, the home FAQ, and all meta.
+- "Large Cognitive Model (LCM)" / "Brain-Eyes-Hands" / "8-Layer Architecture" — pre-rebrand repo residue, never canon-authorized; superseded by the five principles + substrate-enforced governance. MUST NOT appear in chrome, meta, JSON-LD, or public copy.
+
+**Firewall check (this appendix).** Every chrome line traces to the IaaGS block / §1 moat; no number, economics, ROI, penalty-crore, or adoption/count claim present; MF-2 — the chrome builds category credibility and arms no one; AE/LCM/8-Layer entries are cuts, not new claims; the "Governance-First" split preserves the permitted Edu OS descriptor untouched. PASS.
