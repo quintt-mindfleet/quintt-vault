@@ -85,3 +85,15 @@ The public site funnels to a single primary action; institutions request access,
 - **Secondary CTA (where a second action is structurally present, e.g. CTA bands):** "Request access" → /contact . Framed as institutional/B2G intake (schools request; there is no self-checkout). [resolves the S-64 Register-B gap]
 - **RETIRED CTAs (MUST-NOT appear anywhere public):** "Calculate ROI", "Book ROI Assessment", "Try Live Demo", "View ROI Economics", any ROI/pricing action. [firewall §2 — economics]
 - Note: "Academy" and "Access" as distinct nav actions are retired; the Edu OS app is reached via the single "Enter Edu OS" primary. The Distributor OS demo (try.) is NOT a public headline CTA (PMO subdomain map).
+
+### Category name & hierarchy — IaaGS (ratified S-64)
+Founder ruling S-64: the category is named and its acronym is owned.
+- **Category (owned, coined):** **Intelligence as a Governed System — "IaaGS."** Quintuple is the company that created and produces this category. The acronym IaaGS is ratified for public use (parallels SaaS/PaaS). Public copy MAY coin and own it ("the IaaGS category," "Quintuple pioneered Intelligence as a Governed System (IaaGS)"). Full phrase and acronym are interchangeable in public copy; introduce the full phrase before the acronym on any given surface.
+- **Canonical hierarchy (one place, public-safe):**
+  - **Quintuple** — the company; creator/producer of the IaaGS category; holder of the permanent moat ("intelligence as a governed system — not a model capability"; I=MC²; five principles; two uncopyable layers).
+  - **MindFleet** — the **platform** that instantiates IaaGS; the governance substrate (governance enforced at the database layer, not app logic).
+  - **Edu OS** — the **flagship**: a full governed system built on MindFleet, for TN government schools. The pitch.
+  - **Distributor OS** — the **proof it generalises**: production-ready, built first, gave birth to Edu OS, **no customer**. Cited only as proof the loop generalises to a second domain; NEVER a competing product tile. Public MAY say "production-ready" / "proof it generalises"; MUST-NOT say "preview," "live," "in production," "in use," "customers," or any adoption/count claim (canon §2.6, §3-H1 v1.2).
+- **Public surface altitudes (prevents home/platform duplication):**
+  - **Home page = the CATEGORY.** Names and argues IaaGS: why the category must exist (capability without control is a liability), I=MC², five principles as philosophy, "the database makes it impossible." Sells the idea. Edu OS as flagship teaser one level down.
+  - **/mindfleet = the PLATFORM.** Shows IaaGS as a built thing: MindFleet as the substrate that enforces the category, the mechanism (governance structural not layered-on). Same moat vocabulary, lower altitude — how, not why.
