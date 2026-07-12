@@ -78,3 +78,10 @@ All sources tagged agent_scope:internal-exclude (R42/R44/R49, ADRs, PMO register
 
 ## 6. Not decided here
 This layer is the LAW, not the site. Page tree, navigation, per-page claim→source mapping, and length-ladder are Stage-3 (Site IA/PMO). No IA, no copy, no build begins until this layer is locked (founder push = lock).
+
+### CTA vocabulary (resolved S-64)
+The public site funnels to a single primary action; institutions request access, they do not self-serve.
+- **Primary CTA (global):** "Enter Edu OS" → https://academy.quintt.co.in/ . [PMO §3; D1]
+- **Secondary CTA (where a second action is structurally present, e.g. CTA bands):** "Request access" → /contact . Framed as institutional/B2G intake (schools request; there is no self-checkout). [resolves the S-64 Register-B gap]
+- **RETIRED CTAs (MUST-NOT appear anywhere public):** "Calculate ROI", "Book ROI Assessment", "Try Live Demo", "View ROI Economics", any ROI/pricing action. [firewall §2 — economics]
+- Note: "Academy" and "Access" as distinct nav actions are retired; the Edu OS app is reached via the single "Enter Edu OS" primary. The Distributor OS demo (try.) is NOT a public headline CTA (PMO subdomain map).
