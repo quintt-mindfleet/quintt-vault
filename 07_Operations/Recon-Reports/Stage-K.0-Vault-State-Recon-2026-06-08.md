@@ -1,7 +1,8 @@
 ---
 title: Stage K.0 — Vault State Recon Report 2026-06-08
 type: recon-report
-status: complete
+status: archived
+version: v1.0
 stage: K.0
 date: 2026-06-08
 authored_by: Chief Architect (Cowork)

@@ -3,8 +3,8 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: locked
-version: v1.2.1
-canon_version: v1.2.1
+version: v1.2.2
+canon_version: v1.2.2
 last_updated: 2026-08-08
 supersedes:
   - "[[Vault-Master-Architecture-v1.0-superseded-2026-05-27]]"
@@ -822,7 +822,7 @@ type: [
   meeting-notes | decision-log | retrospective | project-tracking | plan | audit |
   map-of-content | system-document | template | vault-index | vault-patch | session-recap |
   # vertical
-  vertical-kb | brand-design | personal-record | narrative
+  vertical-kb | brand-design | personal-record | narrative | vertical-adr
 ]
 status: [draft | living | locked | superseded | archived]
 version: [vMAJOR.MINOR — present for living, locked, superseded, archived; optional for draft. living increments in place; locked is frozen until supersession]
@@ -1653,6 +1653,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2.2** | **2026-08-08** | Added `vertical-adr` to §8.1 type enum — formalizes existing consistent usage across Edu-OS's 6 ADR files (P001–P006). Authority: masterpod. | masterpod |
 | **v1.2.1** | **2026-08-08** | Added `session-recap`, `narrative` to §8.1 type enum; locked status enum as exhaustive with explicit precedent-does-not-create-canon clause. Authority: masterpod. | masterpod |
 | **v1.2** | **2026-06-01** | §8.2: added `agent_scope` optional field, closed enum `tutor | internal-exclude`. Semantics: `tutor` = included in Academy Tutor RAG index at index-build time; `internal-exclude` = physically excluded at index-build (not query-time); absent = `internal-exclude` (fail-safe default). §8.6: `agent_scope` added to controlled-vocabulary list. Ownership layering: VMA owns the value enum; CAS §9 RF-004 + AI-ML-Infra §3.4 own pipeline enforcement. §18.1: de-hardcoded version reference (drift fix). Authority: Founder (Anand Ganesan) — SOLO-APPROVED; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred to role formalisation). Closes GAP-02 (Step-3.0 recon). | Founder (Anand Ganesan) |
 | **v1.1** | **2026-05-27** | Per [[Vault-Architecture-ADR-v1.0]]: status enum → 5 states + mutability modifier; type enum → curated controlled vocabulary; controlled-vocabulary governance rule (§8.6); two-corpus rule (§8.4); retrieval tiers (§12.4); Vertical × Function → Persona model (Principle 7). v1.0 superseded to archive. | Founder (Anand Ganesan) |

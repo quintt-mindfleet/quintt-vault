@@ -1,7 +1,8 @@
 ---
 title: Stage J.0 — P1-021 Observability-and-Audit-Infrastructure Recon Report
 type: recon-report
-status: complete
+status: archived
+version: v1.0
 stage: J.0
 date: 2026-05-28
 authored_by: Chief Architect (Cowork)

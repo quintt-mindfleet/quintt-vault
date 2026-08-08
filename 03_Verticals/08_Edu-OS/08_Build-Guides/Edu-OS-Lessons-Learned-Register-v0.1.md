@@ -1,7 +1,7 @@
 ---
 title: "Edu OS — Lessons-Learned Register"
 type: vertical-kb
-status: active
+status: living
 version: v0.17
 last_updated: 2026-06-29
 owner: Anand Ganesan (Founder & MD)
@@ -521,6 +521,7 @@ related:
 ## Changelog
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.17 | 2026-08-08 | **Status normalization (frontmatter-only, freeze-in-place).** `status: active` → `living` per VMA §8.1 canonical status vocabulary (G5a). No version bump, no rename. | masterpod |
 | v0.17 | 2026-06-29 | **S-40 correction (Brain-verified).** Absence count corrected 8→9 (S-26..S-34 all ls-confirmed absent; v0.16 undercounted by one). Recorded at consolidation: the long-carried "R33 T-5.1 Phase-5 status reconcile" was found ALREADY DISCHARGED at R33 v1.19 (T-5.1/5.2/5.3 flipped done with reconciles in-cell, Fly-Mumbai deviation noted) — a phantom carry retired, no R33 write owed. | Hands (Brain-directed) |
 | v0.16 | 2026-06-29 | **Phase-6 arc Tier-2 consolidation (S-35→S-40).** 20 Tier-2 method lessons across the documentation-first window (S-35), Gate-0 backend (S-36), T-6.6 both-substrates (S-37), T-6.1 decontamination + brand hierarchy (S-38), R34 corpus lock + T-6.3 wire (S-39), and the verify-only student-surface-proven window (S-40). Lessons span: substitute-not-drop on governed write, identity-from-GUC in SQL over param-threading, adversarial cross-tenant proof variable isolation, read-only prose-gate breach pattern (S-38/39), migrate.ts never-a-hosted-path (reconfirmed), hosted-level-by-catalog-read, contract-drift structural hole, executor-self-edit dominant failure mode (reinforced), schema-qualified current_tenant_id(), re-embed-all over fill-partial, seed-via-Admin-API-over-SQL-whack-a-mole, provision_*() seams as adversarial harness, S-26→S-34 recap gap flagged unrecoverable. Version increment + changelog. | Hands (Brain-directed) |
 | v0.15 | 2026-06-28 | **PHASE-5 GATE promotion (S-33/34) — BACKEND COMPLETE.** Tier-1: T-5.2 (govt surfacing 0056 kpi+faculty — PG17 #variable_conflict + the RETURNS-TABLE-empty-result type-latency headline, faculty int->bigint; 5df417f->6ae9a6e), T-5.1 (pg_cron worker live — the 'superuser-required' single-signal misdiagnosis disproven). Tier-2 (6): returns-table-cannot-prove-types-on-empty-result, executor-manufactures-blockers-from-single-signals, credentials-read-from-env-never-inline, dod-reconcile-can-mean-satisfied-upstream, local-green-≠-hosted-green-reverified-every-converge, capture-before-window-close-identity-pinned. Promoted at the Phase-5 gate alongside R33 v1.19 T-5.x flips. Backend Phases 0–5 lessons complete. | Founder (AG) — with Chief Product Architect |

@@ -1,7 +1,7 @@
 ---
 title: "Cowork Packet — Stage O.1: cfopod Triad Lock"
 type: cowork-packet
-status: active
+status: living
 version: v1.0
 last_updated: 2026-06-08
 owner: Anand Ganesan (Founder & MD)

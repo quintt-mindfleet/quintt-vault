@@ -72,12 +72,16 @@ CANONICAL_TYPES = {
     "meeting-notes", "decision-log", "retrospective", "project-tracking", "plan", "audit",
     "map-of-content", "system-document", "template", "vault-index", "vault-patch", "session-recap",
     # vertical
-    "vertical-kb", "brand-design", "personal-record", "narrative",
+    "vertical-kb", "brand-design", "personal-record", "narrative", "vertical-adr",
 }
 
 # Project-scope convenience: paths under these prefixes are PARKED (out of scope per the
 # Academy-defer decision). Their compliance violations are tallied separately, not hidden.
-PARKED_PREFIXES = ("03_Verticals/02_MindFleet-Academy",)
+PARKED_PREFIXES = (
+    "03_Verticals/02_MindFleet-Academy",
+    "03_Verticals/03_MindFleet-Academy-Platform",
+    "07_Operations/Vertical-Operations/MindFleet-Academy-Platform",
+)
 
 
 def resolve_vault_root() -> Path:
