@@ -1,11 +1,13 @@
 ---
+type: session-recap
 session_id: S-25
 date: 2026-06-26
 stage: 3 (Development)
 phase: 4 (Holistic RLS Regeneration / M9) — GATE CLOSED GREEN
 window_type: build + gate-close (T-4.1 + T-4.2 built/proven, both substrates; R33 v1.18 + R36 v0.14 flip; S-24 changelog-defect repair)
 predecessor: S-24
-status: closed
+status: locked
+version: v1.0
 vault_head_at_close: 34a7c3b
 related:
   - "[[Edu-OS-Tech-PMO-and-Execution-Register-v0.1]]"

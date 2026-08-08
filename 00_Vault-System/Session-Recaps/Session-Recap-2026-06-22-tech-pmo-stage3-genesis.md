@@ -1,6 +1,6 @@
 ---
 title: "Session Recap — 2026-06-22 — Tech PMO (R33) authored & active; Stage-3 genesis + Phase-0 begun"
-type: session-recap            # follows existing recap convention; normalize in the VMA type-enum pass
+type: session-recap
 status: locked
 version: v1.0
 last_updated: 2026-06-22

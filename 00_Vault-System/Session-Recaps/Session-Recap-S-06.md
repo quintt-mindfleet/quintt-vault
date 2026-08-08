@@ -1,4 +1,7 @@
 ---
+type: session-recap
+status: locked
+version: v1.0
 session_id: S-06
 stage: 3 (Development)
 phase: Phase-0 — T-0.6 CI Gate

@@ -1,11 +1,13 @@
 ---
 session_id: S-64
 title: "Website Content Rebuild — /security, /mindfleet, /distributor-os + nav/route reconcile"
+type: session-recap
 stage: "Website Development (Stage 5)"
 date: 2026-07-12
 repo_head_website: "4314997 (LOCAL, unpushed)"
 prior: S-63
-status: closed
+status: locked
+version: v1.0
 ---
 
 # S-64 — Website Content Rebuild

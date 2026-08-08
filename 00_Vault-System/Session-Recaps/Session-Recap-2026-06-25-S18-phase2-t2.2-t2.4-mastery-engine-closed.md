@@ -5,7 +5,8 @@ session_id: S-18
 stage: 3
 phase: 2
 date: 2026-06-25
-status: closed
+status: locked
+version: v1.0
 supersedes: none
 heads: { platform: 8e72053, api: cccf7b5, tutor: a55f44a, infra: 615766a, vault: 36aedb6, frontend: 6ca2048 }
 related:

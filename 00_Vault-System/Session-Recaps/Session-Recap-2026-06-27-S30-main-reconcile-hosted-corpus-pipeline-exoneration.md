@@ -1,4 +1,5 @@
 ---
+type: session-recap
 session_id: S-30
 date: 2026-06-27
 stage: 3 (Development)

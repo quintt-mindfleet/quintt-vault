@@ -1,12 +1,14 @@
 ---
 session_id: S-65
 title: "Website Content Rebuild — HOME (IaaGS category) + /edu-os (config migration, B2G re-author) + /about (team finalize); canonicalPath crash fix; two canon reconciliations"
+type: session-recap
 stage: "Website Development (Stage 5)"
 date: 2026-07-13
 repo_head_website: "C12b (LOCAL, unpushed — confirm hash from website terminal)"
 vault_head: "b22d1ee (pushed this session)"
 prior: S-64
-status: closed
+status: locked
+version: v1.0
 ---
 
 # S-65 — Website Content Rebuild

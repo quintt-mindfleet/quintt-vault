@@ -1,4 +1,7 @@
 ---
+type: session-recap
+status: draft
+version: v1.0
 session_id: S-09
 stage: 3 (Development)
 phase: Phase-0 — T-0.6 step-4 (RAGAS gate + tutor health fix) + step-5a (hosted RLS isolation GREEN) + step-5b (live health sweep)

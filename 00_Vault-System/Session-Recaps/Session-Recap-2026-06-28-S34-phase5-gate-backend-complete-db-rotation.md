@@ -5,6 +5,8 @@ stage: 3 (Development)
 phase: 5 (Government Channel) — CLOSED GREEN; Phase 6 (frontend) unstarted
 predecessor: S-33
 type: session-recap
+status: draft
+version: v1.0
 classification: Internal — Authoritative
 headline: "Phase-5 gate green — backend Phases 0–5 complete. Govt channel (kpi+faculty) built, proven on hosted Mumbai, evidenced; T-5.1 worker live; T-5.3 clean; DB password rotated + verified."
 ---

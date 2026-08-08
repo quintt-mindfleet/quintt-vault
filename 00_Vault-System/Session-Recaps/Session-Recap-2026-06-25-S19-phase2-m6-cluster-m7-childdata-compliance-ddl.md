@@ -6,6 +6,7 @@ stage: 3
 phase: 2
 date: 2026-06-25
 status: locked
+version: v1.0
 supersedes: none
 heads: { platform: 588d394, api: fde9d8b, tutor: a55f44a, infra: 615766a, vault: 556cc45, frontend: 6ca2048 }
 related:

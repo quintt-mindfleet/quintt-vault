@@ -2,6 +2,7 @@
 title: "Session Recap — Edu OS Design Tier Complete (2026-06-20)"
 type: session-recap
 status: locked
+version: v1.0
 last_updated: 2026-06-20
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative

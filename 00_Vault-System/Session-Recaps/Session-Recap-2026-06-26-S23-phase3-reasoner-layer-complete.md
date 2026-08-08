@@ -1,11 +1,13 @@
 ---
+type: session-recap
 session_id: S-23
 date: 2026-06-26
 stage: 3 (Development)
 phase: 3 (Persona Builds) — REASONER LAYER COMPLETE; gate NOT YET RUN
 window_type: build (reasoner layer close + R33 interim changelog)
 predecessor: S-22
-status: closed
+status: locked
+version: v1.0
 vault_head_at_close: d71cc80
 ---
 

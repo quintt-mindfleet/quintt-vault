@@ -4,7 +4,8 @@ type: session-recap
 date: 2026-07-01
 stage: 3 (Development)
 phase: 6 (Frontend) — OPEN, gate NOT run
-status: gate-open
+status: draft
+version: v1.0
 focus: DB recovery → rostering-seam completion → R34 source-first curriculum nav (student read-surface live)
 commits_this_window: 4
 owner: Anand Ganesan (Founder & MD)

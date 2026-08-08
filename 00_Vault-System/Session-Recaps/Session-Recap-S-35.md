@@ -5,7 +5,8 @@ session_id: S-35
 date: 2026-06-28
 stage: 3
 phase: 6
-status: gate-open
+status: draft
+version: v1.0
 owner: Anand Ganesan (Founder & MD)
 commits_this_window: 5
 heads: { platform: 6ae9a6e, infra: 57e10a2, tutor: d8cb63c, api: fde9d8b, frontend: 6ca2048 }

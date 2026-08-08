@@ -1,5 +1,8 @@
 ---
 title: "Session Recap — S-15 (Phase-1 close: T-1.5 + hosted convergence + gate)"
+type: session-recap
+status: locked
+version: v1.0
 session_id: S-15
 date: 2026-06-25
 stage: 3 (Development)

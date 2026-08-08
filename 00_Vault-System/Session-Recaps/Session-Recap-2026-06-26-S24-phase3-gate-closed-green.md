@@ -1,11 +1,13 @@
 ---
+type: session-recap
 session_id: S-24
 date: 2026-06-26
 stage: 3 (Development)
 phase: 3 (Persona Builds) — GATE CLOSED GREEN
 window_type: gate-close (Phase-3 4/4 criteria + R33 11-row flip + R36 promotion)
 predecessor: S-23
-status: closed
+status: locked
+version: v1.0
 vault_head_at_close: ec45d42
 ---
 

@@ -5,7 +5,8 @@ session_id: S-45
 stage: 3
 phase: 6
 date: 2026-07-01
-status: gate-open
+status: draft
+version: v1.0
 owner: Anand Ganesan (Founder & MD)
 commits_this_window: 7 (6 code + 1 vault)
 heads_at_close:

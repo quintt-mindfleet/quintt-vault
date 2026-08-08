@@ -5,7 +5,8 @@ session_id: S-11
 date: 2026-06-24
 stage: 3
 phase: 0
-status: gate-open
+status: draft
+version: v1.0
 owner: Anand Ganesan (Founder & MD)
 related:
   - "[[Edu-OS-ADR-P004-B2C-Surface-Excision-v0.1]]"

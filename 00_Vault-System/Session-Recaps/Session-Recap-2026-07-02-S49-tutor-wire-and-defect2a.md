@@ -1,4 +1,7 @@
 ---
+type: session-recap
+status: locked
+version: v1.0
 session_id: S-49
 date: 2026-07-02
 stage: 3 (Development)

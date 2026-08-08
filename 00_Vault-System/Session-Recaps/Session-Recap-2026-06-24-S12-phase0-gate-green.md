@@ -1,6 +1,8 @@
 ---
 title: "Session Recap — S-12 — Phase-0 Gate Green"
 type: session-recap
+status: locked
+version: v1.0
 session_id: S-12
 date: 2026-06-24
 stage: 3-development

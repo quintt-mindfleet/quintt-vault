@@ -1,10 +1,12 @@
 ---
+type: session-recap
 session_id: S-43
 date: 2026-06-30
 stage: 3 (Development)
 phase: 6 (Frontend) — backend sub-phase
 resumed_from: S-42
-status: clean close — build lane zero owed-in-Brain's-lane
+status: locked
+version: v1.0
 ---
 
 # SESSION S-43 RECAP — T-6.10 buildable surface complete

@@ -1,4 +1,7 @@
 ---
+type: session-recap
+status: locked
+version: v1.0
 session_id: S-54
 resumes_from: S-53
 stage: 3

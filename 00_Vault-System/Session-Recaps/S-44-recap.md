@@ -1,10 +1,12 @@
 ---
+type: session-recap
 session_id: S-44
 date: 2026-07-01
 stage: 3 (Development)
 phase: 6 (Frontend) — backend sub-phase (Arc C: binary-mastery wire) + T-6.2 contract fix
 resumed_from: S-43
-status: clean close — moat proven end-to-end; T-6.2 contract gap closed; hybrid-wire scoped + ruled
+status: locked
+version: v1.0
 commits_this_window: 10 (across 4 repos)
 heads: { platform: 4935042, api: 617b67e, frontend: 7d320a7, vault: ca6dc52, tutor: d7839dd, infra: 57e10a2 }
 push_state: vault PUSHED (cd618f5..ca6dc52 on origin/main); code repos LOCAL-only by design
