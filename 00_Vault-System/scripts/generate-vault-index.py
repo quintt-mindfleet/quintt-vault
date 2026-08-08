@@ -70,9 +70,9 @@ CANONICAL_TYPES = {
     "research-briefing", "standing-index", "registry", "strategic-intel", "brief",
     # operational / system
     "meeting-notes", "decision-log", "retrospective", "project-tracking", "plan", "audit",
-    "map-of-content", "system-document", "template", "vault-index", "vault-patch",
+    "map-of-content", "system-document", "template", "vault-index", "vault-patch", "session-recap",
     # vertical
-    "vertical-kb", "brand-design", "personal-record",
+    "vertical-kb", "brand-design", "personal-record", "narrative",
 }
 
 # Project-scope convenience: paths under these prefixes are PARKED (out of scope per the

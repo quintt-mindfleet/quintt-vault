@@ -3,9 +3,9 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: locked
-version: v1.2
-canon_version: v1.2
-last_updated: 2026-06-01
+version: v1.2.1
+canon_version: v1.2.1
+last_updated: 2026-08-08
 supersedes:
   - "[[Vault-Master-Architecture-v1.0-superseded-2026-05-27]]"
   - "[[Vault-Master-Architecture-v1.1-superseded-2026-06-01]]"
@@ -820,9 +820,9 @@ type: [
   research-briefing | standing-index | registry | strategic-intel | brief |
   # operational / system
   meeting-notes | decision-log | retrospective | project-tracking | plan | audit |
-  map-of-content | system-document | template | vault-index | vault-patch |
+  map-of-content | system-document | template | vault-index | vault-patch | session-recap |
   # vertical
-  vertical-kb | brand-design | personal-record
+  vertical-kb | brand-design | personal-record | narrative
 ]
 status: [draft | living | locked | superseded | archived]
 version: [vMAJOR.MINOR — present for living, locked, superseded, archived; optional for draft. living increments in place; locked is frozen until supersession]
@@ -833,6 +833,10 @@ vault_path: [Quintuple-KB/relative/path/to/file.md]
 tags: [list, of, tags]
 ---
 ```
+
+The status vocabulary is exhaustive. Non-canonical statuses — `gate-open`, `closed`, `active`, `generated`, or any prose-sentence status — are compliance defects.
+
+A `type` or `status` value not in this enum is a compliance defect regardless of how many files already use it. Precedent does not create canon.
 
 ### 8.2 Optional frontmatter fields
 
@@ -1649,6 +1653,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2.1** | **2026-08-08** | Added `session-recap`, `narrative` to §8.1 type enum; locked status enum as exhaustive with explicit precedent-does-not-create-canon clause. Authority: masterpod. | masterpod |
 | **v1.2** | **2026-06-01** | §8.2: added `agent_scope` optional field, closed enum `tutor | internal-exclude`. Semantics: `tutor` = included in Academy Tutor RAG index at index-build time; `internal-exclude` = physically excluded at index-build (not query-time); absent = `internal-exclude` (fail-safe default). §8.6: `agent_scope` added to controlled-vocabulary list. Ownership layering: VMA owns the value enum; CAS §9 RF-004 + AI-ML-Infra §3.4 own pipeline enforcement. §18.1: de-hardcoded version reference (drift fix). Authority: Founder (Anand Ganesan) — SOLO-APPROVED; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred to role formalisation). Closes GAP-02 (Step-3.0 recon). | Founder (Anand Ganesan) |
 | **v1.1** | **2026-05-27** | Per [[Vault-Architecture-ADR-v1.0]]: status enum → 5 states + mutability modifier; type enum → curated controlled vocabulary; controlled-vocabulary governance rule (§8.6); two-corpus rule (§8.4); retrieval tiers (§12.4); Vertical × Function → Persona model (Principle 7). v1.0 superseded to archive. | Founder (Anand Ganesan) |
 | **v1.0** | **2026-05-20** | **Initial canonical version. Establishes top-level folder hierarchy (11 folders, numerically prefixed), folder-by-folder specifications, file naming conventions (kebab-case, version-suffixed), YAML frontmatter standard (mandatory + optional fields), cross-link discipline (wikilinks, MoCs), Git workflow (private repo, conventional commits, feature branches for blueprint authoring), plugin baseline (Obsidian Git, Dataview, Templater, Excalidraw, Tag Wrangler, Smart Connections), persona-to-vault routing topology for all 13 personas, IP classification three-tier (Open/Hybrid/Closed) with role-based access matrix, five-phase migration plan from current scattered state (skeleton creation → canonical migration → Academy migration → Notion migration → scattered documents migration), vault hygiene rituals (daily/weekly/monthly/quarterly/annual), document authoring sequence post-Vault-Master (Strategy → Research → Engineering → Finance → Sales/GTM → Operations → Legal → CX), and four worked examples covering POSH Policy placement, Founder decision logging, researchpod briefing routing, and individual Role Charter access control. Designed as the structural parent of every subsequent document in the Quintuple-KB.** | Founder (Anand Ganesan) + Director — Education & People (Sharmila) — co-authored with the AI architecture function (Claude) operating as the cognitive layer of Quintuple's vault design |
