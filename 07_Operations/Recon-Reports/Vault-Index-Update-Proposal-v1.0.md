@@ -1,9 +1,9 @@
 ---
 title: "Vault Index Update Proposal v1.0"
 type: audit
-status: draft
+status: superseded
 version: v1.0
-last_updated: "2026-05-31"
+last_updated: "2026-08-08"
 owner: "Founder"
 classification: "Internal — Authoritative"
 vault_path: "07_Operations/Recon-Reports/Vault-Index-Update-Proposal-v1.0.md"
@@ -349,4 +349,5 @@ Breakdown of definite new entries: 01_Canonical (1) + 02_Functions (3) + 03_Vert
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-08-08 | Status corrected draft → superseded: proposal actioned by commit 52c9d54 (2026-05-31) and index regenerated; frontmatter had silently lagged. | masterpod |
 | v1.0 | 2026-05-31 | Initial proposal. Index recon covering all Wave 3.3 additions, IP-Doctrine region, Platform vertical, VI briefs, ops additions. 8 ambiguous items flagged. | Founder via Claude |
