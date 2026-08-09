@@ -2,8 +2,8 @@
 title: AI-ML-Infrastructure-Architecture v1.0
 type: function-architecture
 status: locked
-canon_version: v1.0
-last_updated: 2026-05-28
+canon_version: v1.0.1
+last_updated: 2026-08-09
 locked: 2026-05-28
 owner: Manoprathaban S (Engineering Architect)
 authors:
@@ -93,7 +93,7 @@ This document scopes the AI/ML infrastructure for Quintuple's internal MFQ opera
 
 Per [[Vector-Memory-Architecture-ADR-v1.0]] §5.6: **nomic-embed-text v1.5** — 768 dimensions, Cosine distance, 8192-token context, local inference on Mac Mini Pro. Selected over ada-002 on domain-specific retrieval performance; multilingual (Tamil) handled acceptably at v1.0 vault scale, with a documented amendment trigger in VMA should multilingual retrieval quality degrade at scale.
 
-This is the binding embedding for all MFQ Qdrant collections. Schema consistency requires embedding consistency — no persona substitutes a different embedding model at v1.0.
+This is the binding embedding for all retrieval corpora. Schema consistency requires embedding consistency — no persona or corpus substitutes a different embedding model at v1.0.
 
 *Note: [[Multi-Model-Hybrid-LCM-v1.0]] §5 currently names BGE-M3 in its cross-cutting embedding row. That was an unreasoned authoring assertion (no rationale, no dimension spec, no reference to VMA §5.6) and is superseded by this binding decision. A Multi-Model-Hybrid v1.0.1 hygiene patch aligns it post-lock.*
 
@@ -140,7 +140,7 @@ Qdrant is deployed per [[Vector-Memory-Architecture-ADR-v1.0]] §8.1 (the 10-ste
 
 ### 3.4 The Two-Corpus Pipeline
 
-Per [[Vault-Architecture-ADR-v1.0]] §8.1, two distinct corpora are derived from the vault. This is the first build document with authority to specify both extraction pipelines (prior canon specified only the Qdrant retrieval side).
+Per [[Vault-Architecture-ADR-v1.0]] §8.1, two distinct corpora are derived from the vault. This is the first build document with authority to specify both extraction pipelines (prior canon specified only the Qdrant retrieval side). A third, orthogonal corpus — the Academy Tutor RAG corpus — is enumerated in §3.4.3 per [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; it serves the Layer A B2C Tutor, separate from both MFQ corpora.
 
 **§3.4.1 — Fine-Tuning Corpus (→ model weights; the durable C).**
 Membership: `status ∈ {locked, living}` AND `type ∈` doctrine classes (canonical/architecture, function & persona doctrine, operational doctrine, standing research) AND `classification ≠ Closed IP`. **Excludes:** decision-logs, meeting-notes, project-tracking, vault-index, vault-patch. This corpus is extracted, formatted, and fed to the LoRA/QLoRA pipeline (§3.6). Per-persona subsets are filtered by `persona_routing`.
@@ -148,7 +148,10 @@ Membership: `status ∈ {locked, living}` AND `type ∈` doctrine classes (canon
 **§3.4.2 — Qdrant LTM Retrieval Corpus.**
 Membership: `status ∈ {locked, living}` (plus `draft` where the consuming persona's charter explicitly permits) AND `classification ≠ Closed IP` AND `type ∉ {generated manifests, patches}`. **Includes:** decision-logs and briefings — high-value retrieval context that is unsuitable for fine-tuning weights but essential for runtime grounding. Embedded via nomic-embed-text v1.5 into Qdrant per §3.3.
 
-**§3.4.3 — Retrieval Tier Ordering.**
+**§3.4.3 — Academy Tutor RAG Corpus (pgvector).**
+The Academy Tutor serves a third corpus: the student-facing Layer A RAG corpus, per [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] ("third corpus" framing). It is orthogonal to both MFQ Qdrant corpora in consumer (the Tutor, not a persona pod), content (curriculum-only, gated on `agent_scope: tutor`, not operational data), store (pgvector in Supabase Postgres, not Qdrant), and access pattern (read-heavy at inference time, not continuous LTM writes). Membership follows the [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] allowlist (fail-closed). Embedded via nomic-embed-text v1.5 (768-dim, Cosine) into pgvector per §2.1; HNSW index per [[Academy-Platform-ADR-P002-Vector-Store-v1.0]].
+
+**§3.4.4 — Retrieval Tier Ordering.**
 Per [[Vault-Architecture-ADR-v1.0]] §8.2 (which supersedes VMA's earlier `locked > draft`): **(locked, living) > draft > excluded (superseded, archived).** Locked and living share the top tier; recency differentiates between them. The retrieval function ranks by tier first, recency second.
 
 ### 3.5 Persona-Pod Construction Pipeline
@@ -304,6 +307,14 @@ Per §4.1. Cross-checked for completeness against AGF Rules 1–7 + MAR Part A R
 - **Runtime** — the inference engine hosting a model (vLLM / MLX / Ollama / llama.cpp).
 - **LiteLLM** — routing/gateway layer above runtimes (§5), not a per-model runtime.
 - **Founder gate** — mandatory Founder approval at first production deployment of any pod (§4.5, AGF §7.1).
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-08-09 | PATCH per Academy-Platform canon-defect closure (AP-010/AP-011): §2.1 embedding binding broadened from "all MFQ Qdrant collections" to "all retrieval corpora" (corpus-agnostic — closes the ADR-P001 NOTE-A follow-up); §3.4 names the Academy Tutor RAG corpus (pgvector) as the third named corpus per [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] "third corpus" framing; §3.4.3 → §3.4.4 renumber. Filename preserved per §7 PATCH rule. | Anand Ganesan (Founder & MD) + ctopod |
 
 ---
 
