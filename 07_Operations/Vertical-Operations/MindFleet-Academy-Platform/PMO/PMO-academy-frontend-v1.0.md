@@ -33,7 +33,7 @@ related:
 | KB-cite | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
 | File-ref | BUILD-FE-001 §0, §4.1 |
 | AC | TanStack Start scaffold deployed to CF Workers (local dev + staging); Vite build configured; wrangler.toml committed; Mano confirms FE-D1 before any scaffold step |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-D1 gate (Mano confirm TanStack Start — blocks this story) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -46,7 +46,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); ADR P-004 ## Decision |
 | File-ref | BUILD-FE-001 §2, §4.1 |
 | AC | All 11 surface routes registered in TanStack Router; /auth redirect functional; auth-guard at root layout (unauthenticated → /auth); role-based surface guards stubbed |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -59,7 +59,7 @@ related:
 | KB-cite | Design-System.md 2. Foundations — Colour; 3. Foundations — Typography; 4. Foundations — Space, Radius, Shadow, Motion |
 | File-ref | BUILD-FE-001 §0, §8 |
 | AC | All --variable CSS tokens from DS-001 §2–§4 committed to src/styles/tokens.css; Hanken Grotesk + IBM Plex Mono loaded; --ink:#1B1B19 on --paper:#F7F6F2 passes WCAG AA contrast |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -72,7 +72,7 @@ related:
 | KB-cite | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)) |
 | File-ref | BUILD-FE-001 §0, §9 |
 | AC | academy-infra CI runs `wrangler deploy` for FE; staging auto-deploys on green gate; production gated manual promotion |
-| Owner | TEAM-TO-SIZE (infra lead) |
+| Owner | Anand Ganesan (Founder & MD) (infra lead) |
 | Dep | FE-E1-S1; IN-E2-S1 (CF Workers deploy wiring in infra) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -89,7 +89,7 @@ related:
 | KB-cite | SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)) |
 | File-ref | BUILD-FE-001 §4.3, §8 |
 | AC | supabase-js configured; session init on app load; automatic JWT refresh wired; token in memory (not persistent client storage) |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -102,7 +102,7 @@ related:
 | KB-cite | SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)); Contract Registry ### C9 — Auth / Tenant Propagation [L3 + L1 cross-cutting · academy-platform → all · LOCKED] |
 | File-ref | BUILD-FE-001 §4.3, §8 |
 | AC | tenant_id and role resolved server-side from Supabase session ONLY; no client-side derivation; no tenant_id in any request body at any call site; validated by code review |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -115,7 +115,7 @@ related:
 | KB-cite | SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)); SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping) |
 | File-ref | BUILD-FE-001 §4.1, §4.3 |
 | AC | All surfaces except /auth require valid session; unauthenticated → /auth redirect; role-based surface gating: student/assessor/admin segregated per SPEC-FE-001 §10 |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -128,7 +128,7 @@ related:
 | KB-cite | Contract Registry ### C9 — Auth / Tenant Propagation [L3 + L1 cross-cutting · academy-platform → all · LOCKED]; SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)) |
 | File-ref | BUILD-FE-001 §4.3, §8, §10 |
 | AC | Integration test confirms: tenant_id never in C1 request bodies; cross-tenant data not visible; two-tenant test fixture passes |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S2; PL-E2-S2 (RLS migration in academy-platform) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -145,7 +145,7 @@ related:
 | KB-cite | SPEC-FE-001 §3 (## §3 Contract Consumption); ADR P-006 AP6.2; Contract Registry ### C8 — `@academy/contracts` Shared Types [L2 JSON Schema · published by academy-platform · imported by all · mixed status] |
 | File-ref | BUILD-FE-001 §4.2, §5 |
 | AC | openapi-fetch client generated from openapi.yaml SSOT; all C1 calls use typed client (no hand-written fetch calls); @academy/contracts imported as workspace dependency |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E5-S1 (openapi.yaml skeleton + C8 types); PL-E5-S2 (codegen toolchain, post PL-D4 confirm) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -158,7 +158,7 @@ related:
 | KB-cite | SPEC-FE-001 §3 (## §3 Contract Consumption); Contract Registry ### C1 — Student API [L1 OpenAPI · provider: academy-api · consumer: academy-frontend · DRAFT] |
 | File-ref | BUILD-FE-001 §4.2, §5 |
 | AC | All C1 endpoint groups called via typed client: profile, signals, consents, enrollment, payments, modules, progress, mastery, assessment, certificates, escalation, gamification |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -171,7 +171,7 @@ related:
 | KB-cite | ADR P-006 AP6.4; SPEC-FE-001 §3 (## §3 Contract Consumption) |
 | File-ref | BUILD-FE-001 §4.2, §6 FM-1, §10 |
 | AC | academy-infra CI contract-conformance check wired; FE build fails if openapi.yaml changed and typed client not regenerated; confirmed by intentional-drift test |
-| Owner | TEAM-TO-SIZE (infra lead) |
+| Owner | Anand Ganesan (Founder & MD) (infra lead) |
 | Dep | FE-E3-S1; IN-E6-S2 (infra contract-conformance lane) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -184,7 +184,7 @@ related:
 | KB-cite | SPEC-FE-001 §3 (## §3 Contract Consumption); Contract Registry ### C7 — Escalation [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope Specified, queue Specified] |
 | File-ref | BUILD-FE-001 §4.2, §5 |
 | AC | POST /v1/tutor/invoke via C1 typed client; relayed response { decision, answer?, citations?, abstention_reason?, audit_ref, escalation_triggered } routed to governance-UI components; escalation_triggered = true → "Ask a mentor" CTA surfaced |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S1; FE-E5-S1 (CitationChip built); FE-E5-S2 (AbstentionBlock built) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -201,7 +201,7 @@ related:
 | KB-cite | SPEC-FE-001 §5 (## §5 Enrollment / Onboarding Flow (Formalised)); Design-System.md 5. Governance-first UI principles (the differentiators) rule 5 |
 | File-ref | BUILD-FE-001 §2, §4.1, §10 |
 | AC | 8-step enrollment state machine implemented; ConsentToggles implement DS-001 rule 5 (purpose stated, granular, revocable, 18+ enforced); matches onboarding-v0.1.html prototype |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3; FE-E3-S2; AP-051 (prototype refresh before extracting production tokens) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -214,7 +214,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators) rule 6; Design-System.md 6. Component patterns |
 | File-ref | BUILD-FE-001 §2, §4.4, §10 |
 | AC | KPI cards (hours, modules, mastery); program progress; governed-status indicator; matches student-dashboard-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3; FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -227,7 +227,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators); Design-System.md 7. Responsive rules |
 | File-ref | BUILD-FE-001 §2, §4.4, §10 |
 | AC | Module content with inline citation chips; sticky header (breadcrumb, progress dots); Tutor rail FAB on desktop → persistent FAB on mobile (DS-001 7. Responsive rules); matches module-lesson-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E4-S2; FE-E5-S1 (CitationChip built) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -240,7 +240,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators) rule 8 |
 | File-ref | BUILD-FE-001 §2, §4.4, §10 |
 | AC | Certificate leads with verification ID (rule 8); public /certificates/verify/{code} link prominent; no non-functional decorative seals; matches certificate-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -253,7 +253,7 @@ related:
 | KB-cite | SPEC-FE-001 §5 (## §5 Enrollment / Onboarding Flow (Formalised)); SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping) |
 | File-ref | BUILD-FE-001 §2, §4.1, §10 |
 | AC | Pricing surface shows program options (foundations/practitioner/builder); payment surface implements state-machine strip + UPI QR + UPI string copy; matches payment-v0.1.html (no separate pricing prototype exists — see Open Items AP-051) |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -270,7 +270,7 @@ related:
 | KB-cite | SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)); Design-System.md 5. Governance-first UI principles (the differentiators) rule 1; Design-System.md 6. Component patterns |
 | File-ref | BUILD-FE-001 §4.4, §10 |
 | AC | Renders ▣ chapter_id · section_heading in --accent-tint bg; click expands source_path; keyboard focusable; never displays bare claim without chip present |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 (DS-001 tokens committed) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -283,7 +283,7 @@ related:
 | KB-cite | SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)); Design-System.md 5. Governance-first UI principles (the differentiators) rule 2 |
 | File-ref | BUILD-FE-001 §4.4, §10 |
 | AC | Renders --surface-2 bg, 2px --clay left border, plain reason text, "Ask a mentor" CTA linking to C7 escalation; never red; matches tutor-chat-v0.1.html abstention block |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -296,7 +296,7 @@ related:
 | KB-cite | SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)); Design-System.md 5. Governance-first UI principles (the differentiators) rule 3 |
 | File-ref | BUILD-FE-001 §4.4, §10 |
 | AC | Renders `grounded · cited · audited ✓` in IBM Plex Mono (--ink-faint) at --t-xs size under every Tutor answer including abstentions |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -309,7 +309,7 @@ related:
 | KB-cite | SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)); Design-System.md 5. Governance-first UI principles (the differentiators) rules 4–8; Design-System.md 6. Component patterns |
 | File-ref | BUILD-FE-001 §4.4 |
 | AC | IBM Plex Mono for credential IDs, timestamps, role names, "why we ask" copy (rule 4); ConsentToggle with purpose-stated capture (rule 5); CredentialGateTag in --gold (rule 7); all components keyboard-accessible |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -322,7 +322,7 @@ related:
 | KB-cite | SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)); Design-System.md 5. Governance-first UI principles (the differentiators) |
 | File-ref | BUILD-FE-001 §10 |
 | AC | Automated test: every Tutor respond-path response contains CitationChip + GovernanceMicroline; every abstention response contains AbstentionBlock + GovernanceMicroline; test runs on CI |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S1; FE-E5-S2; FE-E5-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -339,7 +339,7 @@ related:
 | KB-cite | SPEC-FE-001 §7 (## §7 Style-Mode Selector — FE-D4); SPEC-FE-001 §6 (## §6 Governance-UI Rendering); Contract Registry ### C7 — Escalation [L1 OpenAPI + L2 type · academy-tutor → academy-api → human · emit-envelope Specified, queue Specified] |
 | File-ref | BUILD-FE-001 §2, §4.2, §4.4, §10 |
 | AC | Chat thread renders all governance components on every answer; CitationChip expand functional; AbstentionBlock shown on abstain; GovernanceMicroline present; matches tutor-chat-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S1; FE-E5-S2; FE-E5-S3; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -352,7 +352,7 @@ related:
 | KB-cite | SPEC-FE-001 §7 (## §7 Style-Mode Selector — FE-D4) |
 | File-ref | BUILD-FE-001 §4.4, §10 |
 | AC | Dropdown with 6 modes: standard/simple/exam-prep/eli5/conversational (voice/level group) + quiz-me (set apart); NOT a 6-tab segmented control; Zustand holds selection; default: standard; style_mode passes in C2 request body |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S1; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -365,7 +365,7 @@ related:
 | KB-cite | SPEC-FE-001 §7 (## §7 Style-Mode Selector — FE-D4) |
 | File-ref | BUILD-FE-001 §4.4 |
 | AC | quiz-me set apart from voice/level group in dropdown; quiz-me response format rendered correctly with all governance components mandatory; visual treatment distinguishes quiz-me from other 5 modes |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -378,7 +378,7 @@ related:
 | KB-cite | Design-System.md 7. Responsive rules; SPEC-FE-001 §9 (## §9 Mobile Phasing — FE-D6) |
 | File-ref | BUILD-FE-001 §4.4, §7 |
 | AC | Fixed right rail on desktop (≥ 860px); collapses to persistent FAB on mobile (< 860px); FAB tap opens Tutor chat overlay; governance components fully functional in overlay; matches module-lesson-v0.1.html mobile pattern |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -395,7 +395,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators) rule 7; Design-System.md 6. Component patterns |
 | File-ref | BUILD-FE-001 §2, §10 |
 | AC | AI-use disclosure badge displayed; CredentialGateTag (--gold, ★) visible; submission form (textarea + file attach); matches capstone-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S4 (CredentialGateTag built) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -408,7 +408,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators) rule 7 |
 | File-ref | BUILD-FE-001 §2, §10 |
 | AC | CredentialGateTag present; session player with recording controls (start/pause/end/recording-dot); participant + assessor info panel; matches viva-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -421,7 +421,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping) |
 | File-ref | BUILD-FE-001 §2, §10 |
 | AC | Evidence player (video/recording); submission details; grading interface; assessor-only route guard per SPEC-FE-001 §10; matches assessor-console-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -434,7 +434,7 @@ related:
 | KB-cite | SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping); Design-System.md 5. Governance-first UI principles (the differentiators) rule 6 |
 | File-ref | BUILD-FE-001 §2, §4.4, §10 |
 | AC | Three headline infra KPI cards; Grafana handoff link (rule 6 — not rebuilt in-app); admin-only route guard; matches admin-console-v0.1.html |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -447,7 +447,7 @@ related:
 | KB-cite | SPEC-FE-001 §11 (## §11 Forward Refs / Open) |
 | File-ref | BUILD-FE-001 §11, Open Items |
 | AC | **DESIGN GAP** — no prototype exists. SPEC-FE-001 §11 flags: SPEC-AP-001 §4 specifies backend escalation flow; no mentor-facing UI prototype exists; DS-001 8. Surface inventory (v0.1) omits mentor-facing surface. Gate: AP-054 design complete + Founder ratified before implementation |
-| Owner | TEAM-TO-SIZE (design first — blocked until AP-054) |
+| Owner | Anand Ganesan (Founder & MD) (design first — blocked until AP-054) |
 | Dep | AP-054 design decision |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -464,7 +464,7 @@ related:
 | KB-cite | SPEC-FE-001 §8 (## §8 Accessibility — FE-D5) |
 | File-ref | BUILD-FE-001 §8, §10, §11 |
 | AC | axe-core automated scan passes on all 11 surfaces; full keyboard navigation functional; ARIA attributes on all custom components; WCAG 2.1 AA zero violations |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E4, FE-E5, FE-E6, FE-E7 complete |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -477,7 +477,7 @@ related:
 | KB-cite | SPEC-FE-001 §8 (## §8 Accessibility — FE-D5); Design-System.md 2. Foundations — Colour; Design-System.md 4. Foundations — Space, Radius, Shadow, Motion |
 | File-ref | BUILD-FE-001 §8, §10 |
 | AC | --ink:#1B1B19 on --paper:#F7F6F2 clears WCAG AA (≥ 4.5:1 text, ≥ 3:1 large); tap targets ≥ 24px all interactive elements (≥ 44px aspirational); verified automated + manual |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3; FE-E8-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -490,7 +490,7 @@ related:
 | KB-cite | SPEC-FE-001 §11 (## §11 Forward Refs / Open); Design-System.md 9. Usage & extension |
 | File-ref | BUILD-FE-001 §11, Open Items |
 | AC | All 10 prototype HTML files updated to reflect 6-mode style-mode selector; shared token block extracted per Design-System.md 9. Usage & extension; prototypes aligned with DS-001 v0.2+ token set |
-| Owner | TEAM-TO-SIZE (Mano + design) |
+| Owner | Anand Ganesan (Founder & MD) (Mano + design) |
 | Dep | AP-051 design decision; FE-E6-S2 (6-mode selector confirmed) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -503,7 +503,7 @@ related:
 | KB-cite | SPEC-FE-001 §9 (## §9 Mobile Phasing — FE-D6); Design-System.md 7. Responsive rules |
 | File-ref | BUILD-FE-001 §7 |
 | AC | All 11 surfaces pass mobile breakpoint (responsive from launch per FE-D6 Phase-1 scope); clamp() fluid type scales verified; content-first stack order on < 860px; 100dvh full-height surfaces; Tutor FAB on mobile confirmed |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S4; FE-E8-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -516,7 +516,7 @@ related:
 | KB-cite | SPEC-FE-001 §11 (## §11 Forward Refs / Open); SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
 | File-ref | BUILD-FE-001 §11, Open Items |
 | AC | All open gates tracked with named owners and target dates: FE-D1 (TanStack confirm), AP-054 (mentor UI design), AP-051 (prototype refresh), FE-D6 (mobile Phase-2 scoping); per Operations-and-PMO-Blueprint-v1.0 cadence |
-| Owner | TEAM-TO-SIZE |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -528,4 +528,5 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — infra lead, Mano + design, design first — blocked until AP-054) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial living draft. 8 epics, 37 stories. All KB-cites ground-verified. Cross-repo PL-E5-S1/S2 deps cited. AP-054 design gap flagged. | Anand Ganesan (Founder & MD) |

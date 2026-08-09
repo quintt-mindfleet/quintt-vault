@@ -422,7 +422,7 @@ Source: SPEC-AP-001 §4 Payment Verification; SPEC-AE-001 §6 Certificate Issuan
 | KB-cite | SPEC-AP-001 §4 Payment Verification |
 | File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
 | AC | **[PROPOSED — AP-OPEN-002: payment provider not yet selected]** Webhook endpoint deployed; provider signature verified; replay protection in place; test: valid webhook → enrollment unlocked; invalid signature → 400 |
-| Owner | [PROPOSED — team assign] |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | AP-E7-S1; AP-OPEN-002 resolved |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -480,7 +480,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 | KB-cite | SPEC-AP-001 §6 Failure Modes & Guards |
 | File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
 | AC | **[PROPOSED — AP-OPEN-005: rate-limiting strategy not yet selected]** Rate limiting per tenant per endpoint class; tutor relay rate-limited separately (cost control); security audit completed; no high/critical findings unresolved |
-| Owner | [PROPOSED — team confirm] |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | AP-E1-S4; AP-OPEN-005 resolved |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -505,4 +505,5 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 
 | Version | Date | Author | Change |
 |---|---|---|---|
+| v1.0 | 2026-08-09 | Anand Ganesan (Founder & MD) | Owner binding (G1 packet): 2 placeholder owners bound to Anand Ganesan (Founder & MD) — [PROPOSED — team assign] (AP-E7-S2) and [PROPOSED — team confirm] (AP-E8-S3); Mano/Anand-owned rows preserved (named individuals). |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 32 stories, AP-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |

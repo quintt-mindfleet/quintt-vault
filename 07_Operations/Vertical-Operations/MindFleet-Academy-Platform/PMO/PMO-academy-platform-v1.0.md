@@ -59,7 +59,7 @@ related:
 | KB-cite | SPEC-PL-001 §2, §3, §4; ADR P-006 AP6.1 |
 | File-ref | BUILD-PL-001 §0 |
 | AC | `migrations/` contains 10 correctly named placeholder SQL files; `ingest/canon/` and `ingest/apparatus/` directories exist with `README.md` stubs; `contracts/openapi.yaml` skeleton parses as valid OpenAPI 3.x; PROPOSED modules (`rls/`, `audit/`, `command-lane/`) exist pending Mano confirm |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-D4 Mano confirm (PL-E5-S2) must precede `contracts/generated/` scaffold |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -80,7 +80,7 @@ related:
 | KB-cite | SPEC-PL-001 §2 (PL-D2); SPEC-IN-001 §4 |
 | File-ref | BUILD-PL-001 §0, §8 |
 | AC | `supabase start` succeeds locally; `supabase db push` runs migrations 0001–0010 against a clean local instance with zero errors; secrets are loaded from `.env.local` (not hardcoded); CI secrets are NOT present in `.env.local` |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2 (migrations must exist before `supabase db push` is meaningful) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -100,7 +100,7 @@ related:
 | KB-cite | SPEC-PL-001 §4 (PL-D4); ADR P-006 AP6.4; SPEC-IN-001 |
 | File-ref | BUILD-PL-001 §4.4, §6 FM-5 |
 | AC | CI runs `openapi-spec-validator` on `openapi.yaml` on every push; codegen drift check fails the build if `contracts/generated` is out of sync; migration smoke-test job exists (local DB only); GH Actions secrets correctly reference SPEC-IN-001 §4 secret names |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1 (repo structure); academy-infra owns CI execution (SPEC-PL-001 §1 Non-Goals) — coordinate with infra team |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -120,7 +120,7 @@ related:
 | KB-cite | SPEC-PL-001 §4 (PL-D4); ADR P-006 AP6.2 |
 | File-ref | BUILD-PL-001 §4.4, Open Items |
 | AC | Mano confirms: (a) `openapi-typescript` as type generator, (b) `openapi-fetch` as typed client, (c) server-side validator library; confirmation documented as ADR amendment or CTO note; `contracts/generated/` scaffold proceeds only after confirmation |
-| Owner | CTO |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -146,7 +146,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0001); SPEC-PL-001 §2 |
 | File-ref | BUILD-PL-001 §4.1, §10 |
 | AC | `supabase db push` applies 0001 with zero errors on a clean instance; `pgvector` extension present; all 8 helper functions callable and return expected types; `tenants` and `users` tables exist with correct columns and constraints |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1 (migrations directory), PL-E1-S2 (local dev env) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -166,7 +166,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0002); SPEC-PL-001 §7 |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | `enrollments` and `consents` tables exist; TENANT-READ and STUDENT-SELF RLS policies applied; a student cannot read another student's enrollment row; admin can read all enrollments within their tenant; command-lane skeleton placeholder (empty VIEW stubs) committed |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -186,7 +186,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0003); SPEC-PL-001 §3 (PL-D3) |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | `modules`, `lessons`, `assessment_items` tables exist; APPARATUS RLS on `assessment_items` denies student direct read; backend service-role can read `assessment_items`; Assessment Engine integration test confirms direct DB read under APPARATUS RLS succeeds |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -206,7 +206,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0004) |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | All four tables exist with correct foreign key constraints to `enrollments`, `modules`, `users`; STUDENT-SELF RLS prevents cross-student reads; a test student can read and write their own `progress` row but not another student's |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -226,7 +226,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0005); SPEC-PL-001 §6; ADR P-002 |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §9, §10 |
 | AC | `sessions` table exists; `audit_log` has APPEND-ONLY LEDGER RLS (UPDATE and DELETE denied for all roles); `chunks` table has pgvector column (768-dim HNSW index created); `escalation_queue` exists; VECTOR RLS on `chunks` scopes reads to tenant + `agent_scope = 'tutor'` |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -252,7 +252,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0006) |
 | File-ref | BUILD-PL-001 §4.1, §10 |
 | AC | `gamification_events` table exists; STUDENT-SELF RLS applied; a student can insert their own events but cannot read another student's events |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -272,7 +272,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0007); SPEC-PL-001 §5 (PL-D5); SPEC-DM-001 §10 (G5) |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | `quintuple_command_ro` role exists with SELECT on aggregation VIEWs only (no base table grants); `command_read_log` table exists and INSERT is triggered on every `quintuple_command_ro` read; G5-verification test (SPEC-DM-001 §10) passes; attempting direct SELECT on any base table as `quintuple_command_ro` returns a permission error |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -292,7 +292,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0008) |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | `rubrics`, `capstone_submissions`, `viva_records`, `assessor_assignments`, `assessor_certifications`, `placement_outcomes` tables exist; ASSESSOR RLS applied; `is_assessor(tenant_id)` helper returns `true` for assessor-role users and `false` for students; an assessor can read submissions for their assigned students only |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -312,7 +312,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0009) |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | All 4 new tables exist; ALTER on `enrollments` applies cleanly with no data loss on existing rows; STUDENT-SELF RLS on `student_profile` and `student_signals` denies cross-student read; `payments` accessible to admin + student-self only |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -332,7 +332,7 @@ related:
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0010); Contract Registry C7 |
 | File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
 | AC | ALTER on `escalation_queue` applies cleanly; state enum values match Contract Registry C7; ESCALATION RLS applied: academy-api service-role can INSERT and UPDATE; student can read their own escalation row status only; all 10 migrations apply in sequence with zero errors on a clean local instance |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S4 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -358,7 +358,7 @@ related:
 | KB-cite | ADR P-002; SPEC-PL-001 §3 |
 | File-ref | BUILD-PL-001 §4.2, §7 |
 | AC | HNSW index exists on `chunks.embedding` column; 768 dimensions; cosine metric; a test embedding query returns top-k results within expected latency; index rebuilds cleanly after a DROP+CREATE cycle |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 (migration 0005 creates `chunks` table) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -378,7 +378,7 @@ related:
 | KB-cite | Corpus-Boundary v1.0.2 (locked); SPEC-PL-001 §3 (PL-D1); ADR P-003 D-A1, D-A2 |
 | File-ref | BUILD-PL-001 §4.2 |
 | AC | Pipeline runs as a CLI job only (no HTTP endpoint); scope-gate fails closed (absent `agent_scope` = exclude); chunking produces chunks within 512-token target and never exceeds 768-token hard ceiling; each chunk carries `chapter_id`, `section_heading`, `source_path`, `tenant_id`, `agent_scope: tutor`; MANIFEST is emitted at step 6; pipeline halts at step 7 (no atomic swap in pipeline code) |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S1; PL-E3-S2 (G5, but not a blocker for ingest itself) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -398,7 +398,7 @@ related:
 | KB-cite | SPEC-PL-001 §3 (PL-D3); SPEC-DM-001 v1.2 §3 (entity model) |
 | File-ref | BUILD-PL-001 §4.2 |
 | AC | `/ingest/apparatus` writes to `assessment_items` only (no pgvector); APPARATUS RLS denies student read; a test ingest run confirms zero chunks enter the pgvector index from the apparatus path; Assessment Engine can read `assessment_items` directly via DB connection under APPARATUS RLS |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S3 (migration 0003 creates `assessment_items`) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -418,7 +418,7 @@ related:
 | KB-cite | SPEC-PL-001 §3 (PL-D1, blue-green); Corpus-Boundary v1.0.2 |
 | File-ref | BUILD-PL-001 §4.2 |
 | AC | New HNSW index builds in parallel without touching the live index; leakage-grep runs before swap is permitted; MANIFEST presented to Founder before swap is triggered; prior index retained as rollback target for one cycle; swap script cannot run without explicit Founder invocation (not a CI step) |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2; AP-048 (runbook required before this is operable — see PL-E8-S1) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -438,7 +438,7 @@ related:
 | KB-cite | Corpus-Boundary v1.0.2 (locked; ## Verification & Audit → ### Leakage-Grep Discipline) |
 | File-ref | BUILD-PL-001 §6 FM-3, §10 |
 | AC | Pre-commit hook runs leakage-grep before every commit to the vault scan path; any file with `agent_scope: internal-exclude` or absent `agent_scope` that matches a pattern expected to be indexed produces a build STOP with a clear error message; hook passes on a clean corpus |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -464,7 +464,7 @@ related:
 | KB-cite | ADR P-006 AP6.1, AP6.5; Contract Registry C8 |
 | File-ref | BUILD-PL-001 §4.4, §5 |
 | AC | `openapi.yaml` defines `components/schemas` for all C8 types: `AuditEvent`, `Citation`, `Chunk`, `TenantContext`, `ErrorEnvelope`, `Manifest`, `AssessmentItem`; `openapi-spec-validator` passes with zero errors; SPEC-AP-001 and SPEC-TU-001 contract teams confirm schema shapes match their specs |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1-T3 (yaml skeleton); PL-E1-S4 (toolchain confirmed) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -484,7 +484,7 @@ related:
 | KB-cite | SPEC-PL-001 §4 (PL-D4); ADR P-006 AP6.2 |
 | File-ref | BUILD-PL-001 §4.4 |
 | AC | `openapi-typescript` generates parseable TypeScript types from `openapi.yaml`; `openapi-fetch` client compiles with no type errors; generated artifacts land in `contracts/generated/`; running codegen is idempotent (repeated runs produce identical output) |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S4 (PL-D4 Mano confirm); PL-E5-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -504,7 +504,7 @@ related:
 | KB-cite | ADR P-006 AP6.4; SPEC-PL-001 §4 (PL-D4) |
 | File-ref | BUILD-PL-001 §4.4, §6 FM-5, §10 |
 | AC | CI fails the build if `contracts/generated` is out of sync with `openapi.yaml`; the drift check runs on every push to main; academy-infra confirms CI execution ownership (PL-D2 parallel for infra lane) |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E5-S2; PL-E1-S3 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -524,7 +524,7 @@ related:
 | KB-cite | ADR P-006 AP6.3 |
 | File-ref | BUILD-PL-001 §4.4 |
 | AC | Swagger UI serves on dev and staging environments; Swagger UI is disabled / gated on production Phase-1; internal service-to-service Swagger UI is a separate instance from external; academy-infra owns Swagger UI serving (not academy-platform) |
-| Owner | Eng (coordination); academy-infra owns execution |
+| Owner | Anand Ganesan (Founder & MD) (coordination); academy-infra owns execution |
 | Dep | PL-E5-S1; academy-infra Swagger UI serving config (SPEC-IN-001) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -550,7 +550,7 @@ related:
 | KB-cite | SPEC-PL-001 §5 (PL-D5); SPEC-DM-001 §10 (G5); migration 0007 |
 | File-ref | BUILD-PL-001 §2 Surface 4, §4.1, §10 |
 | AC | `quintuple_command_ro` role exists; grants are SELECT on VIEW objects only — no base table grants; migration 0007 applies cleanly; attempting `SELECT * FROM tenants` as `quintuple_command_ro` returns a permission denied error |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S2 (migration 0007) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -570,7 +570,7 @@ related:
 | KB-cite | SPEC-PL-001 §5 (PL-D5), §6; SPEC-DM-001 §10 |
 | File-ref | BUILD-PL-001 §9, §10 |
 | AC | `command_read_log` table exists (migration 0007); every VIEW read by `quintuple_command_ro` inserts a record in `command_read_log`; log entries include timestamp, VIEW name, calling identity; no command read is possible without a log entry |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E6-S1 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -610,7 +610,7 @@ related:
 | KB-cite | SPEC-PL-001 §5 (PL-D5, Phase-2) |
 | File-ref | BUILD-PL-001 Open Items |
 | AC | C6 metric-views (adoption / engagement / outcomes / governance-proof / unit-economics) are scoped and backlogged for Phase-2 command-centre product build; Phase-1 skeleton in migration 0007 does not attempt to define metric logic |
-| Owner | CTO |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | Phase-1 sign-off; separate command-centre product initiative |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started (Phase-2) |
@@ -635,7 +635,7 @@ related:
 | KB-cite | SPEC-PL-001 §6; SPEC-TU-001 §7 (G2); Contract Registry C4 |
 | File-ref | BUILD-PL-001 §9, §6 FM-1, §10 |
 | AC | `audit_log` UPDATE and DELETE are denied at the DB layer for all roles (AGF Rule 1); INSERT succeeds; a G2 hard-stop test simulates audit-write failure and confirms: (a) no response is surfaced to caller; (b) `system_errors` record is written; (c) Founder alert mechanism is triggered |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 (migration 0005 creates `audit_log`) |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -655,7 +655,7 @@ related:
 | KB-cite | SPEC-PL-001 §6; SPEC-TU-001 §9 |
 | File-ref | BUILD-PL-001 §9, §10 |
 | AC | `system_errors` table exists (under ESCALATION RLS or equivalent); INSERT succeeds for service-role; Founder alert fires on every INSERT; alert contains enough context to diagnose the failure (service name, error type, timestamp) |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -675,7 +675,7 @@ related:
 | KB-cite | SPEC-PL-001 §6; SPEC-TU-001 §7 (G2); Contract Registry C4 |
 | File-ref | BUILD-PL-001 §5, §9, §10 |
 | AC | An end-to-end test simulates a tutor turn: (a) academy-tutor writes its per-turn `audit_log` record in its own committed transaction before returning; (b) academy-api writes its request-side record; (c) both records are present in `audit_log` with correct `tenant_id` and `turn_id`; (d) if academy-tutor's audit write fails, the turn response is NOT surfaced |
-| Owner | Eng |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E7-S1; academy-api and academy-tutor teams must have their co-emit implemented |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -723,7 +723,7 @@ related:
 | KB-cite | ADR P-002 NOTE-A; SPEC-PL-001 §8 (NOTE-A) |
 | File-ref | BUILD-PL-001 Open Items |
 | AC | AI-ML-Infra §3.4 names the Academy Tutor corpus as the third corpus and cross-references ADR P-002; amendment authored as a separate Cowork packet; SPEC-PL-001 §8 NOTE-A closed |
-| Owner | CTO |
+| Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
 | Status | Not Started |
@@ -799,4 +799,5 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-08-09 | Owner binding (G1 packet): all Not-Started task owners bound to Anand Ganesan (Founder & MD) — placeholder roles (Eng ×26, CTO ×3, Eng-coordination variant) replaced; Founder-co-owned rows (Eng…Founder variants, Founder, Founder / legal counsel) preserved unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial authoring. 8 epics (PL-E1 through PL-E8): E1 repo scaffold + PL-D4 gate; E2 core migrations 0001–0005 (27-table schema baseline); E3 extended migrations 0006–0010 (gamification, G5 command-lane, assessor, student signals, ESCALATION); E4 vector store + 7-step corpus ingest + blue-green swap + apparatus path + leakage-grep; E5 @academy/contracts + codegen + CI drift check + Swagger UI; E6 command-lane isolation + G5 verification gate + Phase-2 backlog; E7 audit substrate + G2 hard-stop + C4 co-emit integration; E8 open gates (AP-048 runbook, AP-049 amendment, AP-053 DPA LAUNCH-BLOCKING, AP-045 golden set, Phase-1 launch checklist). All stories carry KB-cite, File-ref, AC, Owner, Dep, Est (TEAM-TO-SIZE), Status (Not Started), Prog-ref fields. | Build Governance Engine (Cowork) |
