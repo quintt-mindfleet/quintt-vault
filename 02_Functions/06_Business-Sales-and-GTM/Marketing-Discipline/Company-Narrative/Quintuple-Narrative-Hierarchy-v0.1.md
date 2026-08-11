@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.4
+version: v0.5
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -54,7 +54,7 @@ QUINTUPLE TECHNOLOGY (the company)
 │ Not sold standalone yet. Produces the ratio, not the revenue.
 │ I=MC², five principles, the governed loop.
 │
-├── DISTRIBUTOR OS (proof vertical 1 — commercial)
+├── MINDFLEET DISTRIBUTOR OS (proof vertical 1 — commercial)
 │ Dairy distribution. Live paying customer.
 │
 ├── MINDFLEET ACADEMY (proof vertical 2 — commercial + evidentiary)
@@ -69,7 +69,7 @@ Each vertical is proof of the method on its own terms. None is proof of another.
 MindFleet is the only entity that connects them.
 
 **One-sentence version:** Quintuple builds MindFleet — a method for running AI as a
-governed system instead of an ungoverned experiment — and Distributor OS, MindFleet
+governed system instead of an ungoverned experiment — and MindFleet Distributor OS, MindFleet
 Academy, and Edu OS are three separate, live proofs that the method works in commerce,
 in education delivery, and at government scale.
 
@@ -91,16 +91,21 @@ means when MindFleet does commercialize, it will already have survived contact w
 government-scale education, live distribution operations, and real students — not launch as
 an unproven idea. *As of August 2026: internal-only; commercialization threshold not yet met.*
 
-**Distributor OS.** Deterministic dispatch, structured override governance, and event-based
-operational memory, replacing the single-key-person/Excel/paper model that Indian FMCG
-distribution runs on — dairy first. Staff and shop-owner logins replace one person's memory
-as the operational source of truth; every override is tracked instead of informal. For a
-distributor, this means the business survives staff turnover instead of restarting each time
-a key person quits — the exact failure mode named in the founder's own account of why this
-vertical was chosen.
-
-*As of August 2026: no live customer. MYLK Factory disengaged. Pilot discussion
-in progress with Aavin — not yet confirmed.*
+**MindFleet Distributor OS.** Deterministic execution core with AI as a governed
+overlay — Thaarai, the named AI persona staff and operations actually interact with
+day to day — replacing the single-key-person/Excel/paper model that Indian FMCG
+distribution runs on, dairy first. One system, three connected access points
+(operations, staff, shop-owner) instead of one person's memory as the operational
+source of truth; Thaarai explains and recommends, it does not act autonomously on
+financial or dispatch decisions without approval, and every override is tracked
+instead of informal. For a distributor, this means the business survives staff
+turnover instead of restarting the costly shadow-and-burnout cycle each time a key
+person quits — the exact failure mode the founder identified as the reason this
+vertical was chosen. For a shop owner, it means consistent stock availability — the
+thing that actually retains a customer, more reliably than brand promotion. *As of
+August 2026: no live customer — MYLK Factory disengaged, pilot discussion in progress
+with Aavin, not yet confirmed. "Distributor OS" is the engineering term; the external
+product name is MindFleet Distributor OS.*
 
 **MindFleet Academy.** AI-native tutoring infrastructure built under IaaGS — live
 governed dialogue with each student, not shared static content, citation-gated to approved
@@ -137,3 +142,4 @@ is no longer blocked for public narrative use on this point.
 | v0.2 | 2026-08-11 | SMART methodology + System/Experience/Benefit triad applied to all five entities. Methodology section added. Second open-accuracy item flagged (Distributor OS live-customer status — Founding Thesis vs. Canonical-Facts-v2026-05 conflict). S-63/H2 block unchanged, still open. | Chief Product Architect (AI) |
 | v0.3 | 2026-08-11 | Naming correction — "MindFleet Academy Platform" → "MindFleet Academy" per locked vocabulary in MindFleet-Academy-Narrative-Doctrine-v1.0 §10. "Academy Platform" clarified as internal/engineering term only. | Chief Product Architect (AI) |
 | v0.4 | 2026-08-11 | Both open flags resolved. (1) Distributor OS: status fixed as of August 2026 — no live customer, MYLK Factory disengaged, pilot discussion with Aavin not yet confirmed (Founder-confirmed). (2) Canon dependency: S-63/H2 corrected via H2-REV (Academy is not VOID; routing unchanged) — document no longer blocked for public narrative on this point. | Chief Product Architect (AI) |
+| v0.5 | 2026-08-11 | Public-facing name locked: MindFleet Distributor OS (engineering term "Distributor OS" unchanged). Entity paragraph rebuilt with Thaarai persona, shop-owner-availability insight, and shadow/burnout mechanism folded in — matches Academy's depth. Diagram and one-sentence summary updated for naming consistency. | Chief Product Architect (AI) |
