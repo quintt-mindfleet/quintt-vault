@@ -3,9 +3,9 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: locked
-version: v1.2.2
-canon_version: v1.2.2
-last_updated: 2026-08-08
+version: v1.2.3
+canon_version: v1.2.3
+last_updated: 2026-08-11
 supersedes:
   - "[[Vault-Master-Architecture-v1.0-superseded-2026-05-27]]"
   - "[[Vault-Master-Architecture-v1.1-superseded-2026-06-01]]"
@@ -1075,6 +1075,24 @@ The vault Git repository tracks `.md` files and their immediate metadata. The fo
 
 A `.gitignore` file at the vault root defines these exclusions.
 
+#### Vault-native file formats
+
+The vault is Markdown-native. Knowledge content is authored and committed as `.md`.
+Structured/technical data (CSV, JSON, XLSX-as-raw-data with a documented processing
+pipeline, code) is vault-native where a defined system consumes it — e.g. the LinkedIn
+Analytics hybrid store (`02_Functions/06_Business-Sales-and-GTM/LinkedIn-Analytics/`:
+raw `.xlsx` + distilled `.md` insights).
+
+Human-consumption document formats — PDF, DOCX, PPTX, EPUB — are never committed to the
+vault tree. If their content is needed as vault knowledge, it is transcribed or extracted
+into Markdown; the source document is kept outside the git tree (see `.gitignore`).
+
+Enforced at `.gitignore` (root): `*.pdf`, `*.docx`, `*.pptx`, `*.epub`.
+
+Precedent: c79024a (2026-08-11) — stray Edu-OS EPUB relocated to a sibling
+`Reference-Sources/` directory outside the git tree; `.gitignore` extended to prevent
+recurrence.
+
 ---
 
 ## 11. PLUGIN BASELINE
@@ -1653,6 +1671,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2.3** | **2026-08-11** | §10.7: codified vault-native file formats — Markdown-native content; PDF/DOCX/PPTX/EPUB never committed (transcribe to `.md`); structured data (CSV/JSON/`.xlsx`-with-pipeline) vault-native where a defined system consumes it; LinkedIn Analytics hybrid store named as precedent. Enforced at `.gitignore`; follows c79024a (EPUB relocation). Authority: Founder (Anand Ganesan) — SOLO-APPROVED as minor/clarification; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred). | Founder (Anand Ganesan) |
 | **v1.2.2** | **2026-08-08** | Added `vertical-adr` to §8.1 type enum — formalizes existing consistent usage across Edu-OS's 6 ADR files (P001–P006). Authority: masterpod. | masterpod |
 | **v1.2.1** | **2026-08-08** | Added `session-recap`, `narrative` to §8.1 type enum; locked status enum as exhaustive with explicit precedent-does-not-create-canon clause. Authority: masterpod. | masterpod |
 | **v1.2** | **2026-06-01** | §8.2: added `agent_scope` optional field, closed enum `tutor | internal-exclude`. Semantics: `tutor` = included in Academy Tutor RAG index at index-build time; `internal-exclude` = physically excluded at index-build (not query-time); absent = `internal-exclude` (fail-safe default). §8.6: `agent_scope` added to controlled-vocabulary list. Ownership layering: VMA owns the value enum; CAS §9 RF-004 + AI-ML-Infra §3.4 own pipeline enforcement. §18.1: de-hardcoded version reference (drift fix). Authority: Founder (Anand Ganesan) — SOLO-APPROVED; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred to role formalisation). Closes GAP-02 (Step-3.0 recon). | Founder (Anand Ganesan) |
