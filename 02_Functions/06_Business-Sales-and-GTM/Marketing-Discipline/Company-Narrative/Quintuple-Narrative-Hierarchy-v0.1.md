@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.1
+version: v0.2
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -27,6 +27,24 @@ itself — it was the absence of one locked reference every asset traces back to
 that reference. Every public narrative artifact — LinkedIn, pitch materials, press,
 proposals — derives from this document's structure and facts. It does not get re-derived
 from memory per-asset.
+
+## Methodology
+
+Every entity description below is built on two disciplines, applied together, not separately:
+
+**System / Experience / Benefit.** What the system is, what using it is actually like, and
+what the customer walks away with. A description that stops at "what it is" is incomplete —
+the benefit layer is not optional decoration, it is the reason the narrative existed to fix
+in the first place.
+
+**SMART, applied to narrative claims:**
+- **Specific** — the actual mechanism, not a category slogan standing in for it.
+- **Measurable** — every claim is checkable: a real number, a named institution, a dated event.
+- **Accurate** — matches current canon exactly. Where canon is unresolved or contested, the
+  paragraph says so rather than picking a side.
+- **Relatable** — written from the reader's vantage point, what changes for them.
+- **Time-bound** — every present-tense claim carries an "as of when," so status ages honestly
+  instead of quietly becoming a stale claim nobody revisits.
 
 ## The hierarchy
 
@@ -57,33 +75,58 @@ in education delivery, and at government scale.
 
 ## The five entities, one paragraph each
 
-**Quintuple Technology.** The company. Founded by Anand Ganesan, September 2025. Builds
-MindFleet as its core method and proves it through live verticals rather than claiming it
-in the abstract.
+**Quintuple Technology.** The company, founded by Anand Ganesan, September 2025 —
+structured around one method (MindFleet) proven through independent live verticals rather
+than claimed in the abstract. Every product decision traces back to whether it strengthens
+the method, not whether it looks good standalone. For anyone evaluating Quintuple — customer,
+partner, or investor — this means the verticals aren't disconnected bets; each one is a
+real-world test of the same underlying system, so proof compounds instead of resetting with
+each new product. *As of August 2026.*
 
-**MindFleet.** The governed operating system Quintuple uses to build and run AI reliably —
-a method, not (yet) a product a customer buys directly. The thesis: models are a commodity,
-context compounds, and governance is what makes compounding safe instead of an error
-amplifier. Currently runs internally; commercializes once it has crossed a stated maturity
-threshold (multiple proven verticals, productized governance layer, credible security
-posture).
+**MindFleet.** The governed method Quintuple uses to build and run AI reliably —
+model-agnostic, context-compounding, governance-gated. Not sold as a standalone product yet.
+Runs internally today; every vertical is a live test of whether the method holds under real
+operational pressure, not a controlled lab condition. For a future platform customer, this
+means when MindFleet does commercialize, it will already have survived contact with
+government-scale education, live distribution operations, and real students — not launch as
+an unproven idea. *As of August 2026: internal-only; commercialization threshold not yet met.*
 
-**Distributor OS.** MindFleet's first commercial proof. Replaces the single-key-person,
-Excel-and-memory operating model that Indian FMCG distribution — starting with dairy —
-runs on today, with deterministic dispatch, structured override governance, and
-event-based operational memory. Live paying customer.
+**Distributor OS.** Deterministic dispatch, structured override governance, and event-based
+operational memory, replacing the single-key-person/Excel/paper model that Indian FMCG
+distribution runs on — dairy first. Staff and shop-owner logins replace one person's memory
+as the operational source of truth; every override is tracked instead of informal. For a
+distributor, this means the business survives staff turnover instead of restarting each time
+a key person quits — the exact failure mode named in the founder's own account of why this
+vertical was chosen.
 
-**MindFleet Academy Platform.** A live-cohort programme that teaches AI governance and
-risk literacy — the category education the market didn't have and needed before it could
-understand what Quintuple builds. Delivered through adaptive, per-student Markdown content
-rather than static video/PDF/PPT, cited only from approved material. The pedagogical
-discovery underneath it (Markdown as the AI-native content format) is the origin of
-Quintuple's own vault architecture.
+> **⚠ OPEN — customer status unconfirmed.** The Founding Thesis describes a live paying
+> customer; `Canonical-Facts-v2026-05.md` states zero active tenants and MYLK Factory
+> disengaged, with first revenue targeted August–September 2026. This paragraph's claim
+> is provisional pending Founder confirmation of current status. Do not treat as Accurate
+> under this document's own SMART rule until resolved.
 
-**Edu OS.** The hardened, institutional-grade outcome of what MindFleet Academy proved
-about learning experience — a governed education backend built for government-scale
-deployment. Demonstrated to Ministers, the Chief Secretariat, DPI Directors, and StartupTN;
-currently moving toward pilots.
+**MindFleet Academy Platform.** AI-native tutoring infrastructure built under IaaGS — live
+governed dialogue with each student, not shared static content, citation-gated to approved
+curriculum material. The tutor teaches, checks understanding, and re-explains differently if
+it didn't land, advancing a student only on demonstrated mastery — pace and depth adapt per
+student rather than a fixed cohort schedule. A student walks away with operational
+capability — able to build a real risk register and defend it under audit — because they
+were tutored to mastery on each piece, not lectured at for 75 hours and quizzed once.
+*As of August 2026: first curriculum — the Governance-First Programme, Tier 1 + Tier 2 — is
+the platform's sole live proof; built to host more, hosting one.*
+
+**Edu OS.** The institutional-grade governed education backend that Academy's
+learning-experience discovery led to — built for government-scale deployment. Demonstrated
+to Ministers, the Chief Secretariat, DPI Directors, and StartupTN — a live system a skeptic
+can interrogate, not a deck. For a government stakeholder, this means real-time truth about
+what's happening in education, in a record even the minister can't quietly alter — not
+another vendor promising outcomes on a slide. *As of August 2026: pilot discussions in
+progress, not yet signed.*
+
+> **⚠ BLOCKED — canon dependency.** Unchanged from v0.1: this paragraph and the Academy
+> paragraph above conflict with locked Website Canonical-Facts Layer S-63/H2 ("Academy is
+> VOID"). Not authoritative for public narrative until superseded. See open item tracked
+> since v0.1.
 
 ## Canon dependency — BLOCKING
 
@@ -98,3 +141,4 @@ item, not resolved by this document's authorship.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-08-11 | Initial draft from Founder's chronological account (2026-08-11 session) + Founding Thesis cross-reference. Founder ratification pending. Blocked on S-63/H2 supersession. Placement interim pending Strategy elevation ruling. | Chief Product Architect (AI) |
+| v0.2 | 2026-08-11 | SMART methodology + System/Experience/Benefit triad applied to all five entities. Methodology section added. Second open-accuracy item flagged (Distributor OS live-customer status — Founding Thesis vs. Canonical-Facts-v2026-05 conflict). S-63/H2 block unchanged, still open. | Chief Product Architect (AI) |
