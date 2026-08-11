@@ -2,7 +2,7 @@
 title: MindFleet Academy — Narrative Doctrine v1.0
 type: playbook
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-06-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -196,6 +196,11 @@ Commit velocity is **never** presented as raw speed ("AI lets you ship 76 commit
 ---
 
 ## §7 — THE PSYCHOLOGICAL LEVERS
+
+> **⚠ STALE — 2026-08-11.** The Founding-Member/500-seat-cap mechanic below is
+> superseded. Current state: pricing and launch mechanics are deferred pending
+> foundation completion (per Founder, 2026-08-11 session). No mechanic is
+> locked. Do not draft copy from this section until replaced.
 
 Seven levers, in order of power for our ICP. Every conversion-stage content piece should activate at least one. All levers operate under one constraint: **they only work if they are true.** Real early access, real numbers, real certificates — the TN student network that spreads our scarcity will spread our fabrication twice as fast.
 
@@ -391,7 +396,7 @@ Approved verbatim. Use as written; adaptations require Founder approval.
 
 ---
 
-> **Document status:** v1.0 LIVING — authoritative current truth; amended in place with Founder approval per §14
+> **Document status:** v1.2 LIVING — authoritative current truth; amended in place with Founder approval per §14
 > **Vault path:** `Quintuple-KB/03_Verticals/02_MindFleet-Academy/07_GTM-and-Marketing/MindFleet-Academy-Narrative-Doctrine-v1.0.md`
 
 ---
@@ -402,3 +407,4 @@ Approved verbatim. Use as written; adaptations require Founder approval.
 |---|---|---|---|
 | v1.0 | 2026-06-12 | Initial doctrine codified from GTM narrative sessions: Core Truth, Central Claim, Honest Promise manifesto, Arithmetic Exposé, Evidence Stack (11 facts), Proof Asset Register (5 exhibits + build log), 7 psychological levers, three audience translations (student/parent/college), competitive position (5 tiers), red lines, voice strategy, message map, canonical lines library. | AG + Claude (GTM session) |
 | v1.1 | 2026-08-11 | Relocated from 03_MindFleet-Academy-Platform/ (misfiled, reference-only zone) to 02_MindFleet-Academy/ matching the document's own vault_path. §0 added, anchoring this doctrine to Quintuple-Narrative-Hierarchy-v0.1 as the company-level spine. No content changes to §1–§14. | AG + Claude (GTM session) |
+| v1.2 | 2026-08-11 | §7 marked STALE (2026-08-11) — Founding-Member/500-seat-cap mechanic superseded; pricing and launch mechanics deferred pending foundation completion (per Founder). No mechanic locked. Old content preserved, not deleted, pending replacement. SIASC clause dropped — not present in this file. | AG + Claude (GTM session) |
