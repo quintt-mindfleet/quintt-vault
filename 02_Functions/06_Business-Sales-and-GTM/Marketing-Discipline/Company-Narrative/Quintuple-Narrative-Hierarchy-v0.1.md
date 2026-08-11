@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.7
+version: v0.8
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -89,7 +89,8 @@ Runs internally today; every vertical is a live test of whether the method holds
 operational pressure, not a controlled lab condition. For a future platform customer, this
 means when MindFleet does commercialize, it will already have survived contact with
 government-scale education, live distribution operations, and real students — not launch as
-an unproven idea. *As of August 2026: internal-only; commercialization threshold not yet met.*
+an unproven idea. See [[MindFleet-Narrative-Doctrine-v0.1]] for the full narrative doctrine.
+*As of August 2026: internal-only; commercialization threshold not yet met.*
 
 **MindFleet Distributor OS.** Deterministic execution core with AI as a governed
 overlay — Thaarai, the named AI persona staff and operations actually interact with
@@ -157,3 +158,4 @@ is no longer blocked for public narrative use on this point.
 | v0.5 | 2026-08-11 | Public-facing name locked: MindFleet Distributor OS (engineering term "Distributor OS" unchanged). Entity paragraph rebuilt with Thaarai persona, shop-owner-availability insight, and shadow/burnout mechanism folded in — matches Academy's depth. Diagram and one-sentence summary updated for naming consistency. | Chief Product Architect (AI) |
 | v0.6 | 2026-08-11 | Edu-OS entity paragraph deepened — core mechanism (clearing→learning, study-verification gate, database-enforced isolation), five-stakeholder value summary, cross-reference to R51 added. Matches Academy/Distributor OS depth. | Chief Product Architect (AI) |
 | v0.7 | 2026-08-11 | Cross-reference added to MindFleet-Distributor-OS-Narrative-Doctrine-v0.1, now that it exists. No other change. | Chief Product Architect (AI) |
+| v0.8 | 2026-08-11 | MindFleet-Narrative-Doctrine-v0.1 and Quintuple-Master-Narrative-v0.1 now exist in Company-Narrative/ alongside the Hierarchy; cross-reference added to MindFleet-Narrative-Doctrine-v0.1. No other change. | Chief Product Architect (AI) |
