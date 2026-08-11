@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.2
+version: v0.3
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -57,7 +57,7 @@ QUINTUPLE TECHNOLOGY (the company)
 ├── DISTRIBUTOR OS (proof vertical 1 — commercial)
 │ Dairy distribution. Live paying customer.
 │
-├── MINDFLEET ACADEMY PLATFORM (proof vertical 2 — commercial + evidentiary)
+├── MINDFLEET ACADEMY (proof vertical 2 — commercial + evidentiary)
 │ Live cohort, governance-literacy curriculum, adaptive per-student .md delivery.
 │
 └── EDU OS (proof vertical 3 — institutional/government)
@@ -105,7 +105,7 @@ vertical was chosen.
 > is provisional pending Founder confirmation of current status. Do not treat as Accurate
 > under this document's own SMART rule until resolved.
 
-**MindFleet Academy Platform.** AI-native tutoring infrastructure built under IaaGS — live
+**MindFleet Academy.** AI-native tutoring infrastructure built under IaaGS — live
 governed dialogue with each student, not shared static content, citation-gated to approved
 curriculum material. The tutor teaches, checks understanding, and re-explains differently if
 it didn't land, advancing a student only on demonstrated mastery — pace and depth adapt per
@@ -113,7 +113,9 @@ student rather than a fixed cohort schedule. A student walks away with operation
 capability — able to build a real risk register and defend it under audit — because they
 were tutored to mastery on each piece, not lectured at for 75 hours and quizzed once.
 *As of August 2026: first curriculum — the Governance-First Programme, Tier 1 + Tier 2 — is
-the platform's sole live proof; built to host more, hosting one.*
+the platform's sole live proof; built to host more, hosting one.* "Academy Platform" is the
+internal engineering term for the underlying LMS/tutor infrastructure (ctopod-owned); the
+external product name is MindFleet Academy.
 
 **Edu OS.** The institutional-grade governed education backend that Academy's
 learning-experience discovery led to — built for government-scale deployment. Demonstrated
@@ -142,3 +144,4 @@ item, not resolved by this document's authorship.
 |---|---|---|---|
 | v0.1 | 2026-08-11 | Initial draft from Founder's chronological account (2026-08-11 session) + Founding Thesis cross-reference. Founder ratification pending. Blocked on S-63/H2 supersession. Placement interim pending Strategy elevation ruling. | Chief Product Architect (AI) |
 | v0.2 | 2026-08-11 | SMART methodology + System/Experience/Benefit triad applied to all five entities. Methodology section added. Second open-accuracy item flagged (Distributor OS live-customer status — Founding Thesis vs. Canonical-Facts-v2026-05 conflict). S-63/H2 block unchanged, still open. | Chief Product Architect (AI) |
+| v0.3 | 2026-08-11 | Naming correction — "MindFleet Academy Platform" → "MindFleet Academy" per locked vocabulary in MindFleet-Academy-Narrative-Doctrine-v1.0 §10. "Academy Platform" clarified as internal/engineering term only. | Chief Product Architect (AI) |
