@@ -15,14 +15,13 @@ persona_routing:
 related:
   - "[[Research-and-Intelligence-Blueprint-v1.0]]"
   - "[[Research-Cadence-and-Outputs-v1.0]]"
-vault_path: Quintuple-KB/06_Research/_Initiative-Packages/Human-Voice-Content-Standard-Research-Briefing-v1.0.md
-tags: [research-briefing, initiative-package, content-standard, ai-detection, founder-voice, cmopod, p0]
+vault_path: Quintuple-KB/02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Content-Standards/Human-Voice-Standard-Research-Briefing-2026-08-11.md
+tags: [research-briefing, content-standard, human-voice, ai-detection, founder-voice, cmopod, p0]
 routing_note: >
-  Filed under a general Initiative-Packages holding location, not a domain-specific
-  06_Research/[domain]/Initiative-Packages/ path — this brief does not map cleanly to
-  Domains 1-8 of the Standing-Index-Registry. Flagged for masterpod/Founder to decide
-  whether a Content/Narrative-Integrity domain should be created, or this folds into
-  an existing domain, at next amendment cycle.
+  Placement resolved by masterpod/Founder (2026-08-11): the brief folds into the
+  Business-Sales-and-GTM Marketing-Discipline Content-Standards folder, co-located
+  with the Human-Voice Content Standard (HV-1) it informs. Supersedes the general
+  06_Research/_Initiative-Packages/ holding location.
 ---
 
 # Human-Voice Standard: Pre-Publication Research Briefing
