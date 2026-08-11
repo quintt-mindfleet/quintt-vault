@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.6
+version: v0.7
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -102,7 +102,9 @@ instead of informal. For a distributor, this means the business survives staff
 turnover instead of restarting the costly shadow-and-burnout cycle each time a key
 person quits — the exact failure mode the founder identified as the reason this
 vertical was chosen. For a shop owner, it means consistent stock availability — the
-thing that actually retains a customer, more reliably than brand promotion. *As of
+thing that actually retains a customer, more reliably than brand promotion. See
+[[MindFleet-Distributor-OS-Narrative-Doctrine-v0.1]] for the full narrative doctrine,
+proof posture, and red lines. *As of
 August 2026: no live customer — MYLK Factory disengaged, pilot discussion in progress
 with Aavin, not yet confirmed. "Distributor OS" is the engineering term; the external
 product name is MindFleet Distributor OS.*
@@ -154,3 +156,4 @@ is no longer blocked for public narrative use on this point.
 | v0.4 | 2026-08-11 | Both open flags resolved. (1) Distributor OS: status fixed as of August 2026 — no live customer, MYLK Factory disengaged, pilot discussion with Aavin not yet confirmed (Founder-confirmed). (2) Canon dependency: S-63/H2 corrected via H2-REV (Academy is not VOID; routing unchanged) — document no longer blocked for public narrative on this point. | Chief Product Architect (AI) |
 | v0.5 | 2026-08-11 | Public-facing name locked: MindFleet Distributor OS (engineering term "Distributor OS" unchanged). Entity paragraph rebuilt with Thaarai persona, shop-owner-availability insight, and shadow/burnout mechanism folded in — matches Academy's depth. Diagram and one-sentence summary updated for naming consistency. | Chief Product Architect (AI) |
 | v0.6 | 2026-08-11 | Edu-OS entity paragraph deepened — core mechanism (clearing→learning, study-verification gate, database-enforced isolation), five-stakeholder value summary, cross-reference to R51 added. Matches Academy/Distributor OS depth. | Chief Product Architect (AI) |
+| v0.7 | 2026-08-11 | Cross-reference added to MindFleet-Distributor-OS-Narrative-Doctrine-v0.1, now that it exists. No other change. | Chief Product Architect (AI) |
