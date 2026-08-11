@@ -5,8 +5,12 @@
 **/.obsidian/
 
 # Binary / non-markdown artifacts
+# Human-consumption document formats — never vault-native.
+# Content needed as vault knowledge is transcribed to Markdown; the source stays outside git.
 *.pdf
 *.docx
+*.pptx
+*.epub
 *.html
 *.xlsx
 
