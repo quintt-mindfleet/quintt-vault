@@ -2,7 +2,7 @@
 title: MindFleet Academy — Narrative Doctrine v1.0
 type: playbook
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-06-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -28,6 +28,17 @@ tags: [gtm, marketing, narrative, doctrine, mindfleet-academy, brand, foundation
 # MindFleet Academy — Narrative Doctrine v1.0
 
 > **Single source of truth for all MindFleet Academy marketing content.** Every reel, post, ad, email, WhatsApp message, landing page, or conversation script must trace back to this document. If a piece of content cannot be justified by a section of this doctrine, it does not ship. If the doctrine is wrong, change the doctrine first, then the content. Amendments require Founder approval.
+
+---
+
+## §0 — Position in the Narrative Hierarchy
+
+This doctrine operationalizes MindFleet Academy's entry in
+[[Quintuple-Narrative-Hierarchy-v0.1]]. That document sets positioning at the
+company level; this doctrine governs execution — the audience translations,
+red lines, and content mechanics beneath it. Where the two conflict, the
+Hierarchy governs positioning and this doctrine's §14 governance clause
+governs how the conflict gets resolved (Founder amendment, not silent pick).
 
 ---
 
@@ -390,3 +401,4 @@ Approved verbatim. Use as written; adaptations require Founder approval.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-06-12 | Initial doctrine codified from GTM narrative sessions: Core Truth, Central Claim, Honest Promise manifesto, Arithmetic Exposé, Evidence Stack (11 facts), Proof Asset Register (5 exhibits + build log), 7 psychological levers, three audience translations (student/parent/college), competitive position (5 tiers), red lines, voice strategy, message map, canonical lines library. | AG + Claude (GTM session) |
+| v1.1 | 2026-08-11 | Relocated from 03_MindFleet-Academy-Platform/ (misfiled, reference-only zone) to 02_MindFleet-Academy/ matching the document's own vault_path. §0 added, anchoring this doctrine to Quintuple-Narrative-Hierarchy-v0.1 as the company-level spine. No content changes to §1–§14. | AG + Claude (GTM session) |
