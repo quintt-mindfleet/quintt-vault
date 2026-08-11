@@ -2,7 +2,7 @@
 title: "Edu OS — Positioning & Narrative Spine (R51)"
 type: vertical-kb
 status: living
-version: v0.2
+version: v0.3
 last_updated: 2026-07-11
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -22,6 +22,13 @@ tags: [edu-os, narrative, positioning, message-spine, category, register-b, deri
 # Edu OS — Positioning & Narrative Spine (R51)
 
 ## §0 — Placement, Register, and Derivation Discipline
+
+**Addendum (2026-08-11):** R51 is the deep-doctrine layer beneath Edu-OS's entry in
+[[Quintuple-Narrative-Hierarchy-v0.1]] (company-level narrative spine, authored
+2026-08-11). The Hierarchy sets company-level positioning; R51 governs execution — the
+three-claim spine and five-stakeholder segmentation below. Both trace to the same
+underlying facts; a conflict between them is a drafting error to correct, not a
+hierarchy to arbitrate.
 
 R51 is the first Register-B artifact (R50). It is **derived**: every claim below traces to a Track-09
 source, and no Register-A number (margin, COGS, fixed cost) appears. It authors the core positioning
@@ -195,4 +202,5 @@ cuts (§4) into channel collateral — out of Stage-4 scope, flagged for the bou
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.2 | 2026-07-11 | Promoted `draft`→`living` at the G3 gate (S-61). §9 promotion sentence corrected forward. Firewall verified: no Register-A number present; every claim traces to a living Track-09 source (§6 drop-table). Register B (derived). | Founder (AG) — with Chief Product Architect |
+| v0.3 | 2026-08-11 | §0 addendum: cross-referenced to Quintuple-Narrative-Hierarchy-v0.1, authored after this document. No change to §1–§9 content, claims, or proofs. | Chief Product Architect (AI) |
 | v0.1 | 2026-07-11 | Initial draft (S-60). First Register-B application of the R50 doctrine. Authors the category line ("Intelligence as a Governed System, for education"), the one-sentence positioning (every clause sourced), and the three-claim spine narrated with proofs (real+today / only-governed+verify-yourself / proves-learning-on-an-instrument-no-one-has). Audience-segmented narrative across all five stakeholders with the technical evaluator getting the most honesty (detection clause volunteered). The length ladder (one line → elevator → paragraph → page → full narrative). Explicit firewall drop-table (§6) making the A⇒B derivation auditable — margins/fixed-cost/demo-substrate dropped, value/today/custody kept, detection-clause honest-if-asked. The founder story positioned as proof-of-thesis, not liability (§7, R48 §10). Four falsifiers, handoff to R53/R54/Stage-5. Register B (derived); every claim traces to a Track-09 source; no Register-A number present. Depends on R50/R45/R46/D10/D13. | Founder (AG) — with Chief Product Architect |

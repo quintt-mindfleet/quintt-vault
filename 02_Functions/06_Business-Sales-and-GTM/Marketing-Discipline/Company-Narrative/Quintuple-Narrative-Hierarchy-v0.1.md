@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.5
+version: v0.6
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -119,13 +119,23 @@ the platform's sole live proof; built to host more, hosting one.* "Academy Platf
 internal engineering term for the underlying LMS/tutor infrastructure (ctopod-owned); the
 external product name is MindFleet Academy.
 
-**Edu OS.** The institutional-grade governed education backend that Academy's
-learning-experience discovery led to — built for government-scale deployment. Demonstrated
-to Ministers, the Chief Secretariat, DPI Directors, and StartupTN — a live system a skeptic
-can interrogate, not a deck. For a government stakeholder, this means real-time truth about
-what's happening in education, in a record even the minister can't quietly alter — not
-another vendor promising outcomes on a slide. *As of August 2026: pilot discussions in
-progress, not yet signed.*
+**Edu OS.** A governed adaptive learning system — the preparation layer beneath an
+unchanged board exam, not a replacement for it. The core shift is clearing → learning:
+an adaptive tutor grounds and cites over a certified curriculum corpus, probes
+understanding, re-teaches only the concept that failed, and escalates to a teacher
+after a bounded cycle — a study-verification gate blocks progression until a concept
+is genuinely grasped, enforced on an append-only ledger no one can edit after the
+fact. Isolation and the no-profiling boundary are enforced at the database layer, not
+application code — a cross-tenant query for another school's data is refused by the
+database itself. Five stakeholders derive distinct value from the same system: the
+student gets adaptive tutoring in their own language at their own pace; the parent
+gets visible progress without behavioural profiling; the teacher gets escalation, not
+replacement; the school gets provable compliance from day one; the state gets
+aggregate, de-identified cohort intelligence, never a single child's record. See
+[[Edu-OS-Positioning-and-Narrative-Spine-v0.1]] (R51) for the full five-stakeholder
+narrative and proof beats. *As of August 2026: demonstrated to Ministers, Chief
+Secretariat, DPI Directors, and StartupTN; pilot discussions in progress, not yet
+signed.*
 
 ## Canon dependency — RESOLVED (2026-08-11)
 
@@ -143,3 +153,4 @@ is no longer blocked for public narrative use on this point.
 | v0.3 | 2026-08-11 | Naming correction — "MindFleet Academy Platform" → "MindFleet Academy" per locked vocabulary in MindFleet-Academy-Narrative-Doctrine-v1.0 §10. "Academy Platform" clarified as internal/engineering term only. | Chief Product Architect (AI) |
 | v0.4 | 2026-08-11 | Both open flags resolved. (1) Distributor OS: status fixed as of August 2026 — no live customer, MYLK Factory disengaged, pilot discussion with Aavin not yet confirmed (Founder-confirmed). (2) Canon dependency: S-63/H2 corrected via H2-REV (Academy is not VOID; routing unchanged) — document no longer blocked for public narrative on this point. | Chief Product Architect (AI) |
 | v0.5 | 2026-08-11 | Public-facing name locked: MindFleet Distributor OS (engineering term "Distributor OS" unchanged). Entity paragraph rebuilt with Thaarai persona, shop-owner-availability insight, and shadow/burnout mechanism folded in — matches Academy's depth. Diagram and one-sentence summary updated for naming consistency. | Chief Product Architect (AI) |
+| v0.6 | 2026-08-11 | Edu-OS entity paragraph deepened — core mechanism (clearing→learning, study-verification gate, database-enforced isolation), five-stakeholder value summary, cross-reference to R51 added. Matches Academy/Distributor OS depth. | Chief Product Architect (AI) |
