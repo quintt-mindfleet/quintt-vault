@@ -2,7 +2,7 @@
 title: "Quintuple Narrative Hierarchy — Single Source of Truth"
 type: framework
 status: draft
-version: v0.3
+version: v0.4
 ratification_gate: FOUNDER-TIER3-PENDING
 last_updated: 2026-08-11
 owner: Founder (Anand Ganesan)
@@ -99,11 +99,8 @@ distributor, this means the business survives staff turnover instead of restarti
 a key person quits — the exact failure mode named in the founder's own account of why this
 vertical was chosen.
 
-> **⚠ OPEN — customer status unconfirmed.** The Founding Thesis describes a live paying
-> customer; `Canonical-Facts-v2026-05.md` states zero active tenants and MYLK Factory
-> disengaged, with first revenue targeted August–September 2026. This paragraph's claim
-> is provisional pending Founder confirmation of current status. Do not treat as Accurate
-> under this document's own SMART rule until resolved.
+*As of August 2026: no live customer. MYLK Factory disengaged. Pilot discussion
+in progress with Aavin — not yet confirmed.*
 
 **MindFleet Academy.** AI-native tutoring infrastructure built under IaaGS — live
 governed dialogue with each student, not shared static content, citation-gated to approved
@@ -125,18 +122,12 @@ what's happening in education, in a record even the minister can't quietly alter
 another vendor promising outcomes on a slide. *As of August 2026: pilot discussions in
 progress, not yet signed.*
 
-> **⚠ BLOCKED — canon dependency.** Unchanged from v0.1: this paragraph and the Academy
-> paragraph above conflict with locked Website Canonical-Facts Layer S-63/H2 ("Academy is
-> VOID"). Not authoritative for public narrative until superseded. See open item tracked
-> since v0.1.
+## Canon dependency — RESOLVED (2026-08-11)
 
-## Canon dependency — BLOCKING
-
-This document's Academy and Edu-OS paragraphs conflict with the locked Website
-Canonical-Facts Layer (S-63, ruling H2: "Academy is VOID; academy.quintt.co.in now
-serves Edu OS"). This document cannot be treated as authoritative for public narrative
-until S-63/H2 is formally superseded. No superseding entry exists yet — this is an open
-item, not resolved by this document's authorship.
+S-63/H2 ("Academy is VOID") corrected via H2-REV — see
+[[Website-Canonical-Facts-Layer-S-63]]. Academy is confirmed live; academy.quintt.co.in
+routing to Edu-OS is unaffected (Academy uses learn.quintt.co.in). This document
+is no longer blocked for public narrative use on this point.
 
 ## CHANGELOG
 
@@ -145,3 +136,4 @@ item, not resolved by this document's authorship.
 | v0.1 | 2026-08-11 | Initial draft from Founder's chronological account (2026-08-11 session) + Founding Thesis cross-reference. Founder ratification pending. Blocked on S-63/H2 supersession. Placement interim pending Strategy elevation ruling. | Chief Product Architect (AI) |
 | v0.2 | 2026-08-11 | SMART methodology + System/Experience/Benefit triad applied to all five entities. Methodology section added. Second open-accuracy item flagged (Distributor OS live-customer status — Founding Thesis vs. Canonical-Facts-v2026-05 conflict). S-63/H2 block unchanged, still open. | Chief Product Architect (AI) |
 | v0.3 | 2026-08-11 | Naming correction — "MindFleet Academy Platform" → "MindFleet Academy" per locked vocabulary in MindFleet-Academy-Narrative-Doctrine-v1.0 §10. "Academy Platform" clarified as internal/engineering term only. | Chief Product Architect (AI) |
+| v0.4 | 2026-08-11 | Both open flags resolved. (1) Distributor OS: status fixed as of August 2026 — no live customer, MYLK Factory disengaged, pilot discussion with Aavin not yet confirmed (Founder-confirmed). (2) Canon dependency: S-63/H2 corrected via H2-REV (Academy is not VOID; routing unchanged) — document no longer blocked for public narrative on this point. | Chief Product Architect (AI) |
