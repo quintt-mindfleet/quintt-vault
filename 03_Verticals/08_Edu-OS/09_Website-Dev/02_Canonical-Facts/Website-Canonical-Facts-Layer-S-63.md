@@ -4,7 +4,7 @@ type: website-canonical-facts
 status: locked
 stage: "Website Development / Stage-2 CANONICAL-FACTS"
 session_id: S-63
-version: v1.3 (S-65 chrome voice + AE/LCM residue disposition)
+version: v1.4 (H2-REV — Academy is not VOID, supersedes H2; routing unchanged)
 authority: "THE WEBSITE PLAN (design SSoT for public copy). The build obeys this. Not re-litigated mid-stage; advances at gates only."
 source_narrative:
   - "[[THE-QUINTUPLE-MOAT]] (public moat deck)"
@@ -13,7 +13,7 @@ source_narrative:
   - "[[Edu-OS-Technical-and-Governance-Record]] (NDA-grade DD companion — 'defensible with founder absent')"
 reconciliation_debt: "R51-in-vault MUST be reconciled to carry these four decks as its narrative source at the next vault gate. This layer traces claims to the decks directly in the interim; the debt is logged, not silently assumed closed."
 firewall: "Public site ships the DERIVED fact. Register A (R42 economics/COGS/margins, R44 costs, R49 scores, pricing, ROI, internal build stats, internal ops vocabulary) is structurally excluded. The true story stays in the vault / gated deck, opened under NDA (R50 §6)."
-last_updated: 2026-07-13
+last_updated: 2026-08-11
 owner: Anand Ganesan
 ---
 
@@ -67,6 +67,7 @@ owner: Anand Ganesan
 ## 3. RESOLVED (founder rulings, S-63)
 - **H1 — Distributor OS status → RESOLVED (refined v1.2): a completed, production-ready product with NO paying customer.** The source deck's "234 live shops, in production" is a FACTUAL ERROR (no customer, no live adoption). Corrected fact: the Distributor OS **product build is complete and production-ready** (runs as a deployable tenant at app.quintt.co.in) but has **no customer**. Public MAY say: "built, production-ready second product; proof the method generalises to a commercial domain." MUST-NOT: "live," "in production," "in use," "234 shops," any customer/adoption count. (Deck-accuracy exposure noted for founder — correcting circulated decks is out of this stage's scope.)
 - **H2 — Academy → RESOLVED: Academy is VOID; Edu OS is deployed at academy.quintt.co.in.** "Academy" is removed from the public narrative entirely (no proof line, no mention). The subdomain is REPURPOSED, not torn down: academy.quintt.co.in now serves the Edu OS surface. INFRA-TAIL CORRECTION (carry to Site PMO): the R33 "academy teardown / B2C teardown / Wix pointing-away" item is SUPERSEDED — academy.quintt.co.in is an Edu OS deployment to be reconciled as such, not decommissioned.
+- **H2-REV (2026-08-11, Founder-ruled) — SUPERSEDES H2.** "Academy is VOID" is incorrect. MindFleet Academy is a live, distinct product with its own narrative doctrine ([[MindFleet-Academy-Narrative-Doctrine-v1.0]]). H2's original routing decision (academy.quintt.co.in → Edu-OS) stands unchanged — Academy uses a separate subdomain (learn.quintt.co.in), so no conflict exists. What's corrected is the conceptual claim, not the domain routing.
 
 ## 4. Register-A exclusion (structural fence)
 All sources tagged agent_scope:internal-exclude (R42/R44/R49, ADRs, PMO registers, recaps, this layer) are NON-DERIVABLE for public copy. A public-copy need beyond §1 → REGISTER-B gap → author into R51 (vault-authoring discipline) FIRST; never improvise into a content file, never pull from Register A.
