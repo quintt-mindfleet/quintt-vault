@@ -5,6 +5,7 @@ id: PMO-ACADEMY-PLATFORM
 status: living
 version: v1.0
 date: 2026-06-04
+last_updated: 2026-08-11
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
 agent_scope: internal-exclude
@@ -290,12 +291,12 @@ related:
 | Field | Value |
 |---|---|
 | KB-cite | SPEC-DM-001 v1.2 §7 (migration 0008) |
-| File-ref | BUILD-PL-001 §4.1, §4.3, §10 |
+| File-ref | BUILD-PL-001 §4.1, §4.3, §10 — superseded: assessor-domain schema shipped via migrations 0026–0029, not 0008 as originally planned (BUILD-PL-001 §4.1 row-0008 correction deferred — reference-only zone) |
 | AC | `rubrics`, `capstone_submissions`, `viva_records`, `assessor_assignments`, `assessor_certifications`, `placement_outcomes` tables exist; ASSESSOR RLS applied; `is_assessor(tenant_id)` helper returns `true` for assessor-role users and `false` for students; an assessor can read submissions for their assigned students only |
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done |
 | Prog-ref | — |
 
 **Tasks:**
@@ -799,5 +800,6 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-08-11 | PMO reconciliation (post AP-S3): PL-E3-S3 marked Done — assessor-domain schema (rubrics, capstone_submissions, viva_records, assessor_assignments, assessor_certifications, placement_outcomes; is_assessor(); ASSESSOR RLS) shipped via migrations 0026–0029, not migration 0008 as originally planned; File-ref superseded note added. BUILD-PL-001 §4.1 row-0008 correction deferred (reference-only zone — separate authorized pass required). | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all Not-Started task owners bound to Anand Ganesan (Founder & MD) — placeholder roles (Eng ×26, CTO ×3, Eng-coordination variant) replaced; Founder-co-owned rows (Eng…Founder variants, Founder, Founder / legal counsel) preserved unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial authoring. 8 epics (PL-E1 through PL-E8): E1 repo scaffold + PL-D4 gate; E2 core migrations 0001–0005 (27-table schema baseline); E3 extended migrations 0006–0010 (gamification, G5 command-lane, assessor, student signals, ESCALATION); E4 vector store + 7-step corpus ingest + blue-green swap + apparatus path + leakage-grep; E5 @academy/contracts + codegen + CI drift check + Swagger UI; E6 command-lane isolation + G5 verification gate + Phase-2 backlog; E7 audit substrate + G2 hard-stop + C4 co-emit integration; E8 open gates (AP-048 runbook, AP-049 amendment, AP-053 DPA LAUNCH-BLOCKING, AP-045 golden set, Phase-1 launch checklist). All stories carry KB-cite, File-ref, AC, Owner, Dep, Est (TEAM-TO-SIZE), Status (Not Started), Prog-ref fields. | Build Governance Engine (Cowork) |

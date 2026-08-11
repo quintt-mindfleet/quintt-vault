@@ -3,7 +3,7 @@ title: "PMO — Academy API (academy-api) Story Register"
 type: pmo-story-register
 status: living
 version: v1.0
-last_updated: 2026-06-04
+last_updated: 2026-08-11
 owner: "Anand Ganesan"
 classification: internal
 agent_scope: internal-exclude
@@ -238,7 +238,7 @@ Source: SPEC-AE-001 §4 Formative Path; §5 Summative Path; §6 Certificate Issu
 | Owner | Mano |
 | Dep | AP-E4-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done |
 | Prog-ref | — |
 
 ### AP-E4-S3 — Certificate endpoint (AE-D3 program-tiered)
@@ -247,11 +247,11 @@ Source: SPEC-AE-001 §4 Formative Path; §5 Summative Path; §6 Certificate Issu
 |---|---|
 | KB-cite | SPEC-AE-001 §6 Certificate Issuance (Program-Tiered, AE-D3) |
 | File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
-| AC | `/v1/certificates/*` endpoint live; Foundations tier: formative completion only; Practitioner tier: formative + capstone + viva gate; Builder tier: OOS Phase-1; certificate record written to DB on issuance; duplicate issuance idempotent |
+| AC | `/v1/certificates/*` endpoint live; Foundations tier: formative completion only; Practitioner tier: formative + capstone + viva gate; Builder tier: unreachable — zero live enrollments (AP-S3); gates identically to Practitioner (422 GRADING_INCOMPLETE) rather than 501; forward-compatible with Builder's eventual two-gate scoping — revisit only if Builder activates as a distinct tier; certificate record written to DB on issuance; duplicate issuance idempotent |
 | Owner | Mano |
 | Dep | AP-E4-S2; AP-E7-S1 (payment gate) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done |
 | Prog-ref | — |
 
 ### AP-E4-S4 — AE-D5 delivery stripping test
@@ -434,11 +434,11 @@ Source: SPEC-AP-001 §4 Payment Verification; SPEC-AE-001 §6 Certificate Issuan
 |---|---|
 | KB-cite | SPEC-AE-001 §6 Certificate Issuance (Program-Tiered, AE-D3) |
 | File-ref | `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
-| AC | `/v1/certificates/issue` live; Foundations: formative completion gate; Practitioner: formative + capstone + viva gate; Builder: returns 501 OOS Phase-1; duplicate issuance idempotent; issued cert record written to DB |
+| AC | `/v1/certificates/issue` live; Foundations: formative completion gate; Practitioner: formative + capstone + viva gate; Builder: unreachable — zero live enrollments (AP-S3); gates identically to Practitioner (422 GRADING_INCOMPLETE) rather than 501; forward-compatible with Builder's eventual two-gate scoping — revisit only if Builder activates as a distinct tier; duplicate issuance idempotent; issued cert record written to DB |
 | Owner | Mano |
 | Dep | AP-E4-S3; AP-E7-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done |
 | Prog-ref | — |
 
 ---
@@ -505,5 +505,6 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 
 | Version | Date | Author | Change |
 |---|---|---|---|
+| v1.0 | 2026-08-11 | ctopod (Engineering) | PMO reconciliation (post AP-S3): AP-E4-S2, AP-E4-S3, AP-E7-S3 marked Done — summative path (capstone submission, assignment, viva, resolution) live and adversarially verified; certificate endpoints program-tiered per AE-D3 with AC amended: Builder tier unreachable (zero live enrollments, AP-S3 discovery) and gates identically to Practitioner (422 GRADING_INCOMPLETE) rather than 501; forward-compatible with Builder's eventual two-gate scoping — revisit only if Builder activates as a distinct tier. |
 | v1.0 | 2026-08-09 | Anand Ganesan (Founder & MD) | Owner binding (G1 packet): 2 placeholder owners bound to Anand Ganesan (Founder & MD) — [PROPOSED — team assign] (AP-E7-S2) and [PROPOSED — team confirm] (AP-E8-S3); Mano/Anand-owned rows preserved (named individuals). |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 32 stories, AP-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |
