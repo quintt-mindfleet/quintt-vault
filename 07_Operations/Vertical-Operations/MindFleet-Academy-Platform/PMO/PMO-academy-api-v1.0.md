@@ -490,7 +490,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 | Prog-ref | — |
 
 **Tasks:**
-- **AP-E8-S3-T-BUG1:** delete/replace legacy `scripts/schema.sql` + `init-db.ts`/`init-test-db.ts` in academy-api — stale mock schema (`student_profile`, `consents`, `audit_logs`, `gamification_events`) contradicts migrations 0001–0029 and repositories (`profiles`, `consent_events`, `audit_log`); ref AUDIT §3.4 (top-10 gap #9)
+- **AP-E8-S3-T-BUG1:** delete/replace legacy `scripts/schema.sql` + `init-db.ts`/`init-test-db.ts` in academy-api — stale mock schema (`student_profile`, `consents`, `audit_logs`, `gamification_events`) contradicts migrations 0001–0029 and repositories (`profiles`, `consent_events`, `audit_log`); ref AUDIT §3.4 (top-10 gap #9). **CLOSED 2026-08-12 — legacy schema.sql deleted, init-db.ts/init-test-db.ts now derive from the real migration chain (0001-0031), fail loudly if migrations dir absent. No deploy needed — local dev tooling only, deployed service doesn't run init scripts. Commit: 15cac3f.**
 
 ### AP-E8-S4 — AP-053 Bedrock DPA clearance (LAUNCH-BLOCKING)
 
@@ -511,6 +511,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 
 | Version | Date | Author | Change |
 |---|---|---|---|---|
+| v1.1 | 2026-08-12 | ctopod (Engineering) | **AP-E8-S3-T-BUG1 CLOSED.** Status stays "Built, not spec-aligned" (rate-limiting proposal AP-OPEN-005 still unratified; OpenAPI CI lane still absent — other open items beyond the bug). Task note appended: legacy schema.sql deleted, init-db.ts/init-test-db.ts derive from real migration chain (0001-0031), fail loudly if migrations dir absent; no deploy needed (local dev tooling only). Commit 15cac3f. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **AP-E5-S1-T-BUG1 CLOSED.** AP-E5-S1 Status → Done; AP-E6-S2 Status → Done (same root cause, cross-ref). Bug note updated with closure evidence: migration 0031 applied, RLS policies rebuilt, live-verified escalation row e0b2e056-9e2f-4809-8cc3-23f157222665 (session 95b6f1f1-e1d1-481d-aa79-e03aca6b5004, state=open). Both halves confirmed live, not just committed. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | Targeted update to AP-E5-S1-T-BUG1: appended second root cause found during live verification — `escalation_queue` live schema diverges from `EscalationRepository` INSERT (`session_id`/`state`/`updated_at` vs live `user_id`/`status`/`reason`); migration 0031 required; bug NOT closed until both halves verified with a real row. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.2: AP-E1 S1–S4 Done; AP-E2 S1–S3 Done; AP-E3 S1–S5 Done (core CRUD live); AP-E4-S1 Done (formative live), S4 Done (AE-D5 strip), S5 Not Started (no conformance lane); AP-E5-S1 Done (bug open) + new bug task AP-E5-S1-T-BUG1 (relay G3 reason-string mismatch, AUDIT §3.2), S2 Done, S3 Built-not-aligned (Langfuse infra ARCH-ONLY), S4 Done; AP-E6-S1/S3 Done, S2 Done (bug open) cross-ref AP-E5 root cause, S4 Not Started (SLA monitor unverified); AP-E7-S1 Done, S2 Done (razorpay webhook built per BUILT-MATCHES; merchant activation is operational), S3 unchanged (Done); AP-E8-S1 Done, S2 Not Started, S3 Built-not-aligned + new task AP-E8-S3-T-BUG1 (schema.sql legacy drift, AUDIT §3.4), S4 unchanged (AP-053 external). |

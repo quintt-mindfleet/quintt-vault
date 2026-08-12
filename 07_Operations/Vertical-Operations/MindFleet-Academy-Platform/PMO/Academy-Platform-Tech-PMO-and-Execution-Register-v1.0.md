@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-08-12
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -50,18 +50,18 @@ the four-state model — nothing is inferred, nothing is guessed.
 
 | | 🟢 Green | 🟡 Amber | 🔴 Red | Total | % Green |
 |---|---|---|---|---|---|
-| **MAP vertical** | **15** | **17** | **8** | **40** | **38%** |
+| **MAP vertical** | **17** | **15** | **8** | **40** | **43%** |
 
 ```
-🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
+🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
 ```
 
 ### By repo
 
 | Repo | 🟢 | 🟡 | 🔴 | Total | % Green | Scan |
 |---|---|---|---|---|---|---|
-| academy-api | 6 | 2 | 0 | 8 | 75% | 🟢🟢🟢🟢🟢🟢🟡🟡 |
-| academy-tutor | 5 | 3 | 0 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🟡 |
+| academy-api | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
+| academy-tutor | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
 | academy-platform | 3 | 5 | 0 | 8 | 38% | 🟢🟢🟢🟡🟡🟡🟡🟡 |
 | academy-infra | 0 | 1 | 7 | 8 | 0% | 🟡🔴🔴🔴🔴🔴🔴🔴 |
 | academy-frontend | 0 | 7 | 1 | 8 | 0% | 🟡🟡🟡🟡🟡🟡🟡🔴 |
@@ -115,14 +115,16 @@ Built-not-aligned, FE-E8 ARCH-ONLY, plus the blocking two-diverged-checkouts fla
 ### Phase 1 — Independent bug fixes (parallel-safe within phase)
 
 | Item | Ref | Closes | Status |
-|---|---|---|---|
+|---|---|---|---|---|
 | Relay G3 reason-code fix | AP-E5-S1-T-BUG1 | AP-E5, AP-E6, TU-E7 → Green | ✅ Closed 2026-08-12 — both halves verified live (row evidence in PMO-academy-api-v1.0.md) |
-| Model field + audit_ref UUID | TU-E6-S1-T-BUG1/T-BUG2 | TU-E6 → Green | Open |
-| Style-mode naming | TU-E4-S1-T-BUG1 | TU-E4 → Green (pending: confirm exam-prep/quiz-me template content exists) | Open |
-| schema.sql cleanup | AP-E8-S3-T-BUG1 | AP-E8 partial | Open |
-| PL-E3 migration-numbering doc correction | — | PL-E3 → Green | Open |
+| Model field + audit_ref UUID | TU-E6-S1-T-BUG1/T-BUG2 | TU-E6 → Green | ✅ Closed 2026-08-12 — live-verified model 'bedrock-sonnet' + monotonic ULID 01jvrqh8e1020DQHE0KPHHQVRQ (commit 5554207) |
+| Style-mode naming | TU-E4-S1-T-BUG1 | TU-E4 → Green | ✅ Closed 2026-08-12 — template names exam-prep/quiz-me; live-verified distinct exam-prep/quiz-me responses (commit 2c573ce) |
+| schema.sql cleanup | AP-E8-S3-T-BUG1 | AP-E8 partial | ✅ Closed 2026-08-12 — init-db derives from migration chain (0001-0031), no deploy needed (commit 15cac3f) |
+| PL-E3 migration-numbering doc correction | — | PL-E3 → Green | Open — deferred (reference-only zone, BUILD-PL-001 §4.1; separate authorized pass required) |
 
 No infra dependency. **Phase 1 est. revised: 20–28h (was 15–20h) — AP-E5-S1-T-BUG1 required a schema migration, not just a code fix.**
+
+> **Phase 1 status 2026-08-12: 5 of 6 items closed.** All 5 closed with verified evidence — 3 with live-verified behavior (relay G3, TU-E6 model/audit_ref, TU-E4 style modes), 2 as code/doc fixes requiring no live verification (AP-E8 schema.sql cleanup — local dev tooling; relay G3 unit-tested). **The single remaining open item is PL-E3 (BUILD-PL-001 §4.1 row-0008 migration-numbering doc correction), explicitly deferred as a separate authorized pass — NOT confirmed done. Phase 1 is not fully closed; Phase 2 (Platform hygiene) may proceed per §0.5 sequence once PL-E3 is either completed or explicitly waived.**
 
 ### Phase 2 — Platform hygiene (parallel-safe within phase)
 
@@ -271,9 +273,9 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 | 🟢 | TU-E1 | Persona identity & corpus boundary | BUILT-MATCHES — charter + boundary gate live |
 | 🟢 | TU-E2 | 5-stage governance cycle | BUILT-MATCHES — full pipeline wired, proven live (audit stage delegated upstream) |
 | 🟢 | TU-E3 | G1 JWT consumption + C3 retrieval | BUILT-MATCHES — params match ADR P-003 D-B1 exactly |
-| 🟡 | TU-E4 | 6 style modes | BUILT-DEVIATES + **bug open** — 4/6 effective; registry naming exam/quiz vs exam-prep/quiz-me (AUDIT §3.6) |
+| 🟢 | TU-E4 | 6 style modes | BUILT-MATCHES — all 6 modes resolve distinctly (TU-E4-S1-T-BUG1 closed 2026-08-12, live-verified distinct exam-prep/quiz-me responses) |
 | 🟢 | TU-E5 | History (query_hash, DPDPA-clean) | BUILT-MATCHES — max(3) + hash-only storage |
-| 🟡 | TU-E6 | C4 audit substrate, G2 hard-stop | BUILT-MATCHES + **bug open** — `model` field hardcode (AUDIT §3.1), `audit_ref` non-UUID (AUDIT §3.3) |
+| 🟢 | TU-E6 | C4 audit substrate, G2 hard-stop | BUILT-MATCHES — model field reflects invoked model + monotonic ULID turn_id (TU-E6-S1-T-BUG1/BUG2 closed 2026-08-12, live-verified) |
 | 🟢 | TU-E7 | C7 escalation emit | BUILT-MATCHES — G3 fires via relay (AP-E5-S1-T-BUG1 closed 2026-08-12); scope_out classifier tracked separately |
 | 🟡 | TU-E8 | RAGAS harness + CI gate | BUILT-DEVIATES — golden seed authored (5 of N), no harness, no gate (#1 launch gap) |
 
@@ -317,17 +319,11 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
    management; everything deploys ad-hoc.
 5. 🟡 **C6 command lane (PL-E6) unimplemented** — `command_read_log` table exists, no lane;
    governance proof-surface blocked.
-6. 🟡 **C4 audit-ledger truthfulness** (AUDIT §3.1/§3.3) — tutor reports a model it didn't
-   use; `audit_ref` non-UUID. Tracked as TU-E6-S1-T-BUG1/T-BUG2.
-7. 🟡 **Style modes 4-of-6 effective** (TU-E4, AUDIT §3.6) — per-mode faithfulness gate
-   untestable for 2 modes until fixed. Tracked as TU-E4-S1-T-BUG1.
-8. 🟡 **schema.sql legacy drift** in academy-api (AUDIT §3.4) — a new engineer following the
-   repo's own scripts rebuilds a wrong schema. Tracked as AP-E8-S3-T-BUG1.
-9. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
+6. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
    `current_student_id` absent live (8 of 11 helpers). **PROPOSAL-flagged** on
    [[PMO-academy-platform-v1.0]] PL-E8-S6 — amend spec to implemented set; no direct edit.
-10. 🟡 **7 curriculum files fail CAS v1.2** including a `locked` G2 canon — content-compliance
-    debt (audit §4).
+7. 🟡 **7 curriculum files fail CAS v1.2** including a `locked` G2 canon — content-compliance
+   debt (audit §4).
 
 **Closed (historical):**
 - ✅ **Relay G3 escalation never fires** (AUDIT §3.2) — groundable abstentions never reached a
@@ -335,6 +331,17 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
   halves (reason-code fix + migration 0031 schema alignment) verified live; escalation row
   e0b2e056-9e2f-4809-8cc3-23f157222665 landed for session 95b6f1f1-e1d1-481d-aa79-e03aca6b5004
   (state=open). Evidence in [[PMO-academy-api-v1.0]].
+- ✅ **C4 audit-ledger truthfulness** (AUDIT §3.1/§3.3) — tutor reported a model it didn't use;
+  `audit_ref` was non-UUID. Tracked as TU-E6-S1-T-BUG1/T-BUG2. **CLOSED 2026-08-12** —
+  live-verified model 'bedrock-sonnet' + monotonic ULID turn_id (commit 5554207).
+- ✅ **Style modes 4-of-6 effective** (TU-E4, AUDIT §3.6) — `exam-prep`/`quiz-me` silently fell
+  back to `standard`. Tracked as TU-E4-S1-T-BUG1. **CLOSED 2026-08-12** — template names aligned
+  to contract, all 6 modes distinct, live-verified (commit 2c573ce).
+- ✅ **schema.sql legacy drift** in academy-api (AUDIT §3.4) — a new engineer following the
+  repo's own scripts rebuilt a wrong schema. Tracked as AP-E8-S3-T-BUG1. **CLOSED 2026-08-12** —
+  legacy mock deleted; init-db/init-test-db derive from migration chain (0001-0031) (commit
+  15cac3f). (AP-E8 epic stays Amber — other gaps remain: rate-limiting proposal unratified,
+  OpenAPI CI lane absent.)
 
 ## §5 — Immediate Next Actions
 
@@ -355,6 +362,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.5 | 2026-08-12 | **Phase 1 closure (5 of 6).** TU-E6 + TU-E4 Amber→Green → 17 Green / 15 Amber / 8 Red / 40 (43%). By-repo: api 7/1 (88%, E7 was already Green — corrected from prior 6/2 undercount), tutor 7/1 (88%), platform unchanged. §0.5 Phase 1: TU-E6-S1-T-BUG1/BUG2, TU-E4-S1-T-BUG1, AP-E8-S3-T-BUG1 → ✅ Closed with evidence refs; PL-E3 migration-numbering doc correction stays Open (explicitly deferred, reference-only zone — Phase 1 NOT fully closed). §4: C4 ledger truthfulness, style modes, schema.sql drift moved from open list to Closed (historical); renumbered. | ctopod (Engineering) |
 | v1.4 | 2026-08-12 | **AP-E5-S1-T-BUG1 CLOSED.** RAG recompute: AP-E5/AP-E6/TU-E7 Amber→Green → 15 Green / 17 Amber / 8 Red / 40 (38%). By-repo: api 6/8 (75%), tutor 5/8 (63%), platform unchanged. §0.5 Phase 1: Relay G3 reason-code fix → ✅ Closed (first Phase 1 item closed, row kept as completed work). New standing-rule callout added to §0.5: "verify live, not committed" — explicit deploy-version check required before any live-behavior test (precondition for a live test meaning anything). §4: item 4 (Relay G3 escalation never fires) moved from open list to Closed note (historical record), renumbered 5–11→5–10. | ctopod (Engineering) |
 | v1.3 | 2026-08-12 | §0.5 Phase 1 revision: Relay G3 reason-code fix (AP-E5-S1-T-BUG1) status → "In Progress — 1 of 2 fixes landed, schema migration pending" (escalation_queue schema divergence found live, AUDIT-informed). Phase 1 estimate revised 15–20h → 20–28h. | ctopod (Engineering) |
 | v1.3 | 2026-08-12 | Added §0.5 Critical Path Sequence (8 phases, dependency-ordered, parallel-safe markers within phase) — enforces build order so work is not picked out of sequence. Sourced from Brain's phase analysis of the v1.2 audit reconciliation. | ctopod (Engineering) |

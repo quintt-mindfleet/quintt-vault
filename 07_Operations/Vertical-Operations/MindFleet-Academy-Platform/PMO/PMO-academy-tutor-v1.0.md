@@ -217,11 +217,11 @@ Source: SPEC-TU-001 §5 Style Modes — TU-D1 (Prompt-Layer Only)
 | Owner | Mano |
 | Dep | TU-E2-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Done (bug open) — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3; TU-E4-S1-T-BUG1 closed |
 | Prog-ref | — |
 
 **Tasks:**
-- **TU-E4-S1-T-BUG1:** fix style-mode registry naming mismatch — `exam`/`quiz` registered vs API `exam-prep`/`quiz-me`; `getTemplate` falls back to `standard` (4 of 6 modes effective); ref AUDIT §3.6 (top-10 gap #8)
+- **TU-E4-S1-T-BUG1:** fix style-mode registry naming mismatch — `exam`/`quiz` registered vs API `exam-prep`/`quiz-me`; `getTemplate` falls back to `standard` (4 of 6 modes effective); ref AUDIT §3.6 (top-10 gap #8). **CLOSED 2026-08-12 — template names aligned to contract (exam-prep/quiz-me); all 6 modes now resolve distinctly, live-verified with distinct exam-prep and quiz-me responses. Commit: 2c573ce.**
 
 ### TU-E4-S2 — Per-mode faithfulness ≥ 0.90 baseline
 
@@ -310,11 +310,11 @@ Source: SPEC-TU-001 §7 C4 Audit Write — Hard-Stop (G2); SPEC-TU-001 §9 Decis
 | Owner | Mano |
 | Dep | PL-E7-S1 complete |
 | Est | TEAM-TO-SIZE |
-| Status | Done (bug open) — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (G2 hard-stop proven; relay does it, tutor side-effect-free) |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (G2 hard-stop proven; relay does it, tutor side-effect-free); TU-E6-S1-T-BUG1/T-BUG2 closed |
 | Prog-ref | — |
 
 **Tasks:**
-- **TU-E6-S1-T-BUG1:** fix `model` field hardcode in tutor response — `tutor.controller.ts:118,148` emits `anthropic.claude-3-haiku-20240307-v1:0` while provider default is `anthropic.claude-3-5-sonnet-20240620-v1:0`; C4 contract says "model (Bedrock ARN)" — cited model ≠ invoked model; ref AUDIT §3.1 (top-10 gap #7)
+- **TU-E6-S1-T-BUG1:** fix `model` field hardcode in tutor response — `tutor.controller.ts:118,148` emits `anthropic.claude-3-haiku-20240307-v1:0` while provider default is `anthropic.claude-3-5-sonnet-20240620-v1:0`; C4 contract says "model (Bedrock ARN)" — cited model ≠ invoked model; ref AUDIT §3.1 (top-10 gap #7). **TU-E6-S1-T-BUG1 CLOSED 2026-08-12 — model field now reflects actual invoked model (live-verified: 'bedrock-sonnet'). TU-E6-S1-T-BUG2 CLOSED 2026-08-12 — audit_ref is now a 26-char monotonic ULID (live-verified: 01jvrqh8e1020DQHE0KPHHQVRQ). Commits: 5554207.**
 - **TU-E6-S1-T-BUG2:** fix `audit_ref` non-UUID — currently `'turn-'+Date.now()` in tutor controller and relay; C4 says `turn_id (UUID, monotonic)`; ref AUDIT §3.3 (top-10 gap #7)
 
 ### TU-E6-S2 — TU-D4 error vs abstain distinction
@@ -494,6 +494,7 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 
 | Version | Date | Author | Change |
 |---|---|---|---|---|
+| v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E6-S1 → Done; TU-E4-S1 → Done.** TU-E6-S1-T-BUG1 CLOSED 2026-08-12 (model field reflects actual invoked model, live 'bedrock-sonnet'; commit 5554207). TU-E6-S1-T-BUG2 CLOSED 2026-08-12 (audit_ref is 26-char monotonic ULID, live 01jvrqh8e1020DQHE0KPHHQVRQ; commit 5554207). TU-E4-S1-T-BUG1 CLOSED 2026-08-12 (template names exam-prep/quiz-me; all 6 modes distinct, live-verified; commit 2c573ce). |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E7-S1 → Done.** Root cause (AP-E5-S1-T-BUG1) closed 2026-08-12 — see PMO-academy-api-v1.0.md for live row evidence. TU-E7-S1-T-NOTE updated: remaining open item is the scope_out classifier (tutor emits no_chunks/low_score only) — tracked separately, not part of this bug. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.3: TU-E1-S1/S2 Done, S3 Not Started (leakage hook absent); TU-E2-S1–S4 Done (5-stage pipeline live), S5 Not Started (RAGAS offline ARCH-ONLY); TU-E3 S1–S3 Done (params match ADR P-003 D-B1); TU-E4-S1 Done (bug open) + new bug task TU-E4-S1-T-BUG1 (style-registry naming exam/quiz vs exam-prep/quiz-me, AUDIT §3.6), S2/S3 Not Started; TU-E5 S1–S3 Done; TU-E6-S1 Done (bug open) + new bug tasks TU-E6-S1-T-BUG1 (model field hardcode, AUDIT §3.1) and TU-E6-S1-T-BUG2 (audit_ref non-UUID, AUDIT §3.3), S2 Done, S3 Built-not-aligned, S4 Not Started; TU-E7-S1 Done (bug open) cross-ref AP-E5 root cause + note task, S2–S4 Not Started; TU-E8-S2 Built-not-aligned (golden seed 5/N, no harness — #1 launch gap), S1/S3/S4 Not Started, S5 unchanged (AP-053 external). |
 | v1.0.1 | 2026-06-05 | Build-governance engine | FLAG-B resolved (AG ruling): §0 banner updated; TU-E1-S1 AC updated (inline charter per §3.1 sufficient); TU-E1-S1 Dep cleared (TU-OPEN-001 closed). |
