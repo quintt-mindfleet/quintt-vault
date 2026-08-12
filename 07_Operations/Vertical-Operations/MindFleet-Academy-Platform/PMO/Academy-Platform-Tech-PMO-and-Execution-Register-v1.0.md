@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-08-12
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -79,6 +79,129 @@ that granularity change. 7 of 8 infra epics are confirmed ARCH-ONLY (Red); only 
 (MANIFEST exists, no CI/swap) is Amber. academy-frontend has zero clean Done — 7 epics
 Built-not-aligned, FE-E8 ARCH-ONLY, plus the blocking two-diverged-checkouts flag (see
 [[PMO-academy-frontend-v1.0]] and §4 item 5). **RAG counts scale of tracking, not effort.**
+
+---
+
+## §0.5 — Critical Path Sequence (authoritative build order)
+
+> **Rule: work items are picked in phase order. Do not start a Phase N+1
+> item while any Phase N item remains open, except where explicitly marked
+> parallel-safe within a phase.** This section is the single source of
+> truth for "what's next" — if it conflicts with a verbal instruction from
+> a prior session, this section wins unless Brain explicitly supersedes it
+> here with a version bump.
+
+> **The one fact that reorders everything:** AP-E5, AP-E6, and TU-E7 are the
+> same bug (relay G3 reason-string mismatch, tracked once at
+> `AP-E5-S1-T-BUG1`). Fixing it once flips all three epics Green
+> simultaneously. This is why it leads Phase 1.
+
+> **The one cross-phase dependency that cannot be skipped:** PL-E5 (contracts
+> codegen) in Phase 2 must complete before Phase 8 (frontend) FE-E3 begins.
+> Building frontend against types that get regenerated later is exactly the
+> rework this sequence exists to prevent. Do not defer PL-E5 to "whenever
+> frontend needs it."
+
+### Phase 1 — Independent bug fixes (parallel-safe within phase)
+
+| Item | Ref | Closes | Status |
+|---|---|---|---|
+| Relay G3 reason-code fix | AP-E5-S1-T-BUG1 | AP-E5, AP-E6, TU-E7 → Green | Open |
+| Model field + audit_ref UUID | TU-E6-S1-T-BUG1/T-BUG2 | TU-E6 → Green | Open |
+| Style-mode naming | TU-E4-S1-T-BUG1 | TU-E4 → Green (pending: confirm exam-prep/quiz-me template content exists) | Open |
+| schema.sql cleanup | AP-E8-S3-T-BUG1 | AP-E8 partial | Open |
+| PL-E3 migration-numbering doc correction | — | PL-E3 → Green | Open |
+
+No infra dependency. Est. 15–20h.
+
+### Phase 2 — Platform hygiene (parallel-safe within phase)
+
+| Item | Note | Status |
+|---|---|---|
+| PL-E5 contracts codegen + conformance test | **Blocks Phase 8 FE-E3 — do not defer** | Open |
+| PL-E6 command lane (C6) | Independent | Open |
+| PL-E4 leakage-grep + swap scripts | Script authoring only — automated CI trigger is Phase 3, not this | Open |
+| AP-045 golden set expansion beyond 5 cases | Curriculum-ops content work — start in parallel, no eng blocker | Open |
+
+Est. 30–40h.
+
+### Phase 3 — Infra foundation (sequential: IN-E1/IN-E3 first)
+
+| Item | Depends on | Status |
+|---|---|---|
+| IN-E1 CI/CD platform | — (foundational) | Open |
+| IN-E3 secrets management | — (foundational, pairs with IN-E1) | Open |
+| IN-E2 deploy targets formalization | IN-E1 + IN-E3 | Open |
+| IN-E4 CI-trigger wiring (automation only) | IN-E1 + Phase 2's leakage-grep script | Open |
+| IN-E6 E2E + contract-conformance (correct repo per ADR P-004) | IN-E1 | Open |
+
+Est. 35–50h. Real prerequisites — cannot be shortcut.
+
+### Phase 4 — RAGAS pipeline (strictly sequential, no parallelism)
+
+1. TU-OPEN-005 framework decision (Brain-owned, not Codify)
+2. TU-E8 harness build (consumes Phase 2's expanded golden set)
+3. IN-E7 CI gate (wires TU-E8 into IN-E1's CI)
+
+Est. 35–50h. Each step requires the prior step's output — do not attempt
+to parallelize.
+
+### Phase 5 — Observability + remaining infra
+
+| Item | Depends on | Status |
+|---|---|---|
+| IN-E5 Langfuse/Metabase | IN-E1 + IN-E3 | Open |
+| IN-E8 pre-launch gates | IN-E5 | Open |
+
+Upgrades AP-E5-S3/TU-E6-S3 from partial to fully aligned. Est. 20–30h.
+
+### Phase 6 — Platform swap closure
+
+Wire Phase 2's swap script into Phase 3's CI trigger → PL-E4 full Green.
+Est. 4–6h.
+
+### Phase 7 — Launch gate
+
+PL-E8 full closure (AP-048 runbook, AP-049 amendment, launch checklist) —
+this phase IS the confirmation that Phases 1–6 actually passed; don't start
+meaningfully before then. Est. 15–20h eng.
+
+**AP-053 (Bedrock DPA) runs in parallel from day one — legal track, not
+sequenced in eng phases, but gates actual launch regardless of eng
+progress.**
+
+### Phase 8 — Frontend (explicit last priority, strictly sequential)
+
+1. Canonical-checkout decision (Brain-owned, blocking prerequisite)
+2. FE-E2 auth isolation
+3. FE-E3 SSOT contract client — **consumes Phase 2's PL-E5 output**
+4. FE-E4 core surfaces reconciliation
+5. FE-E5 governance UI wired to real chat surface
+6. FE-E6 tutor.tsx wired to backend (needs FE-E3 + FE-E5)
+7. FE-E7 mentor UI — blocked on AP-054 design decision (not code)
+8. FE-E8 accessibility/mobile — last, needs stable surfaces
+
+Est. 90–130h. Internal order is not shortcuttable — each step's output
+feeds the next.
+
+### Total
+
+| Phase | Hours | Cumulative |
+|---|---|---|
+| 1 | 15–20 | 15–20 |
+| 2 | 30–40 | 45–60 |
+| 3 | 35–50 | 80–110 |
+| 4 | 35–50 | 115–160 |
+| 5 | 20–30 | 135–190 |
+| 6 | 4–6 | 139–196 |
+| 7 | 15–20 | 154–216 |
+| **Backend launch-ready (Phases 1–7)** | | **154–216h** |
+| 8 (frontend) | 90–130 | 244–346 |
+| **Full stack** | | **244–346h** |
+
+**Status tracking:** as each Phase-N item closes, mark it in the relevant
+per-repo PMO per the existing 4-state model, then update this section's
+table row status to ✅ alongside the item.
 
 ---
 
@@ -216,7 +339,8 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.3 | 2026-08-12 | Added §0.5 Critical Path Sequence (8 phases, dependency-ordered, parallel-safe markers within phase) — enforces build order so work is not picked out of sequence. Sourced from Brain's phase analysis of the v1.2 audit reconciliation. | ctopod (Engineering) |
 | v1.2 | 2026-08-12 | Reconcile against FULL-STACK-AUDIT-2026-08-12.md as sole ground truth. Replaced §0 RAG with four-state model (Green=Done, Amber=Done(bug open)/Built-not-aligned, Red=Not Started); recomputed totals: 12 Green / 20 Amber / 8 Red / 40 (infra granularity 3→8 per audit). §3 tables now carry the audit's per-epic classification instead of PMO-Recorded/Session-Evidence. §1 superseded-rationale kept for history. §4 gaps now map to audit §5 ranking + new bug-task refs. §5 marks the PMO reconciliation DONE. Note: Green count did not rise vs v1.1 (12) because the strict model moves confirmed-deviation epics (AP-E5/E6, TU-E4/E6/E7) out of Green to Amber — the shift is truthfulness, not regression. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | Added §0 RAG Status Dashboard (overall + per-repo, with visual scan strings and % Green) per AG request. RAG coded against Session-Evidence, not the stale PMO-Recorded column — explicit rationale in §1. Added RAG column to every epic table in §3. No change to underlying epic/story scope or source-PMO citations. | ctopod (Engineering) |
 | v1.0 | 2026-08-12 | Initial authoring, built on the Edu-OS R33 pattern. Rolls up all 5 per-repo PMOs against AP-S1–S3 session evidence; introduces the PMO-Recorded / Session-Evidence dual-column model. Identifies PL-E4 (curriculum ingestion) as the top-ranked gap. | ctopod (Engineering) |
