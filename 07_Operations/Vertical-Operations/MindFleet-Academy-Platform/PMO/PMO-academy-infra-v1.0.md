@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-infra (PMO-ACADEMY-INFRA)"
 doc_type: PMO
 id: PMO-ACADEMY-INFRA
 status: living
-version: v1.0.1
+version: v1.1
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -23,6 +23,8 @@ related:
 # MindFleet Academy Platform — PMO: academy-infra
 
 > PMO governs academy-infra Phase-1 execution. See BUILD-IN-001 for architecture and grounding. Execution cadence governed by [[Operations-and-PMO-Blueprint-v1.0]]. Cross-repo deps on academy-platform cite committed PL-E* IDs. All Est = TEAM-TO-SIZE; Prog-ref populated in Excel rollup (deferred).
+>
+> **Reconciled: FULL-STACK-AUDIT-2026-08-12.md §2.4** — audit confirms this PMO is PMO-ACCURATE for IN-E1/E2/E3/E5/E6/E7/E8 (all ARCH-ONLY / Not Started — infra near-empty; only real artifact is the LiteLLM gateway deploy). **Only exception: IN-E4** gets Built, not spec-aligned (MANIFEST + ingest pipeline exist per PL-E4 work, but no CI wiring or swap mechanism).
 
 ---
 
@@ -209,6 +211,8 @@ related:
 
 ## IN-E4 — Ingest CI Wiring & Gated Swap
 
+> **Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4** — BUILT-DEVIATES (manifest only): `ingest-manifests/` dir + MANIFEST exist in code (per PL-E4 work), but there is **no CI wiring, no swap mechanism, no leakage-grep hook**. Only exception in this PMO to the otherwise PMO-ACCURATE / Not-Started picture.
+
 ### IN-E4-S1 — CI-on-canon-commit trigger
 
 | Field | Value |
@@ -219,7 +223,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2 (academy-platform /ingest/canon 7-step pipeline authored) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no CI wiring) |
 | Prog-ref | — |
 
 ### IN-E4-S2 — Leakage-grep STOP gate
@@ -232,7 +236,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no leakage-grep hook) |
 | Prog-ref | — |
 
 ### IN-E4-S3 — MANIFEST generation + emission
@@ -245,7 +249,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (MANIFEST + ingest-manifests dir exist in code; not emitted as CI artifact) |
 | Prog-ref | — |
 
 ### IN-E4-S4 — Manual gated atomic swap (Founder-approved)
@@ -258,7 +262,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S3; IN-E3-S4 (swap credential provisioned); PL-E4-S4 (blue-green procedure in academy-platform) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no swap mechanism) |
 | Prog-ref | — |
 
 ### IN-E4-S5 — Rollback capability
@@ -271,7 +275,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no rollback mechanism) |
 | Prog-ref | — |
 
 ---
@@ -516,7 +520,8 @@ related:
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.4: all epics confirmed PMO-ACCURATE / Not Started (IN-E1/E2/E3/E5/E6/E7/E8 ARCH-ONLY; infra near-empty, only LiteLLM gateway deploy exists). Only exception: IN-E4 reclassified Built, not spec-aligned — IN-E4-S3 (MANIFEST) exists in code, but no CI wiring (S1), no leakage-grep hook (S2), no swap (S4), no rollback (S5). | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — Mano confirm, Founder + counsel/legalpod legal action) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial living draft. 8 epics, 34 stories. All KB-cites ground-verified. Cross-repo PL-E* deps cited. AP-053 LAUNCH-BLOCKING and AP-045 gate dependency surfaced. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-05 | Cleared §6 query_hash 'pending' banners — SPEC-IN-001 §6 landed at v1.0.1; observability discipline now authoritative. | Build-governance engine |
