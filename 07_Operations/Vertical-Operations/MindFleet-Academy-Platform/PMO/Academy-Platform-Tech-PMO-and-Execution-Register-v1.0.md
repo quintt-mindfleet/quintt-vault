@@ -106,13 +106,13 @@ Built-not-aligned, FE-E8 ARCH-ONLY, plus the blocking two-diverged-checkouts fla
 
 | Item | Ref | Closes | Status |
 |---|---|---|---|
-| Relay G3 reason-code fix | AP-E5-S1-T-BUG1 | AP-E5, AP-E6, TU-E7 → Green | Open |
+| Relay G3 reason-code fix | AP-E5-S1-T-BUG1 | AP-E5, AP-E6, TU-E7 → Green | In Progress — 1 of 2 fixes landed, schema migration pending |
 | Model field + audit_ref UUID | TU-E6-S1-T-BUG1/T-BUG2 | TU-E6 → Green | Open |
 | Style-mode naming | TU-E4-S1-T-BUG1 | TU-E4 → Green (pending: confirm exam-prep/quiz-me template content exists) | Open |
 | schema.sql cleanup | AP-E8-S3-T-BUG1 | AP-E8 partial | Open |
 | PL-E3 migration-numbering doc correction | — | PL-E3 → Green | Open |
 
-No infra dependency. Est. 15–20h.
+No infra dependency. **Phase 1 est. revised: 20–28h (was 15–20h) — AP-E5-S1-T-BUG1 required a schema migration, not just a code fix.**
 
 ### Phase 2 — Platform hygiene (parallel-safe within phase)
 
@@ -340,6 +340,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.3 | 2026-08-12 | §0.5 Phase 1 revision: Relay G3 reason-code fix (AP-E5-S1-T-BUG1) status → "In Progress — 1 of 2 fixes landed, schema migration pending" (escalation_queue schema divergence found live, AUDIT-informed). Phase 1 estimate revised 15–20h → 20–28h. | ctopod (Engineering) |
 | v1.3 | 2026-08-12 | Added §0.5 Critical Path Sequence (8 phases, dependency-ordered, parallel-safe markers within phase) — enforces build order so work is not picked out of sequence. Sourced from Brain's phase analysis of the v1.2 audit reconciliation. | ctopod (Engineering) |
 | v1.2 | 2026-08-12 | Reconcile against FULL-STACK-AUDIT-2026-08-12.md as sole ground truth. Replaced §0 RAG with four-state model (Green=Done, Amber=Done(bug open)/Built-not-aligned, Red=Not Started); recomputed totals: 12 Green / 20 Amber / 8 Red / 40 (infra granularity 3→8 per audit). §3 tables now carry the audit's per-epic classification instead of PMO-Recorded/Session-Evidence. §1 superseded-rationale kept for history. §4 gaps now map to audit §5 ranking + new bug-task refs. §5 marks the PMO reconciliation DONE. Note: Green count did not rise vs v1.1 (12) because the strict model moves confirmed-deviation epics (AP-E5/E6, TU-E4/E6/E7) out of Green to Amber — the shift is truthfulness, not regression. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | Added §0 RAG Status Dashboard (overall + per-repo, with visual scan strings and % Green) per AG request. RAG coded against Session-Evidence, not the stale PMO-Recorded column — explicit rationale in §1. Added RAG column to every epic table in §3. No change to underlying epic/story scope or source-PMO citations. | ctopod (Engineering) |
