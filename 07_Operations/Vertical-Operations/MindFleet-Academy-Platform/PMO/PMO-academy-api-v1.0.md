@@ -2,8 +2,8 @@
 title: "PMO — Academy API (academy-api) Story Register"
 type: pmo-story-register
 status: living
-version: v1.0
-last_updated: 2026-08-11
+version: v1.1
+last_updated: 2026-08-12
 owner: "Anand Ganesan"
 classification: internal
 agent_scope: internal-exclude
@@ -51,7 +51,7 @@ Source: SPEC-AP-001 §4 Auth/Tenant Enforcement (C9); SPEC-DM-001 v1.2 §4
 | Owner | Mano |
 | Dep | PL-E5-S1 (openapi.yaml skeleton) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E1-S2 — C9 middleware: JWT RS256 verification
@@ -64,7 +64,7 @@ Source: SPEC-AP-001 §4 Auth/Tenant Enforcement (C9); SPEC-DM-001 v1.2 §4
 | Owner | Mano |
 | Dep | AP-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (auth middleware all routes) |
 | Prog-ref | — |
 
 ### AP-E1-S3 — C9 middleware: RLS context injection
@@ -77,7 +77,7 @@ Source: SPEC-AP-001 §4 Auth/Tenant Enforcement (C9); SPEC-DM-001 v1.2 §4
 | Owner | Mano |
 | Dep | AP-E1-S2; SPEC-DM-001 v1.2 §7 migrations applied |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (RLS injection live) |
 | Prog-ref | — |
 
 ### AP-E1-S4 — C9 integration test suite
@@ -90,7 +90,7 @@ Source: SPEC-AP-001 §4 Auth/Tenant Enforcement (C9); SPEC-DM-001 v1.2 §4
 | Owner | Mano |
 | Dep | AP-E1-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ---
@@ -109,7 +109,7 @@ Source: SPEC-AP-001 §4 Scoped-JWT Mint (G1)
 | Owner | Mano |
 | Dep | AP-E1-S3 (auth context available) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (JwtSigningService retrieval:read, 5m) |
 | Prog-ref | — |
 
 ### AP-E2-S2 — G1 JWT unit tests
@@ -122,7 +122,7 @@ Source: SPEC-AP-001 §4 Scoped-JWT Mint (G1)
 | Owner | Mano |
 | Dep | AP-E2-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E2-S3 — G1 ↔ TU-E3 integration test
@@ -135,7 +135,7 @@ Source: SPEC-AP-001 §4 Scoped-JWT Mint (G1)
 | Owner | Mano |
 | Dep | AP-E2-S1; TU-E3-S1 deployed |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ---
@@ -154,7 +154,7 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; openapi types from PL-E5-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E3-S2 — Enrollment endpoints
@@ -167,7 +167,7 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E3-S3 — Curriculum read endpoints
@@ -180,7 +180,7 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S2 (enrollment gating) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E3-S4 — Progress & Mastery endpoints
@@ -193,7 +193,7 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ### AP-E3-S5 — Gamification endpoints
@@ -206,7 +206,7 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
 
 ---
@@ -225,7 +225,7 @@ Source: SPEC-AE-001 §4 Formative Path; §5 Summative Path; §6 Certificate Issu
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S4 (attempt records) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (formative/summative/certificate live, adversarially verified) |
 | Prog-ref | — |
 
 ### AP-E4-S2 — C1 relay: summative path
@@ -264,7 +264,7 @@ Source: SPEC-AE-001 §4 Formative Path; §5 Summative Path; §6 Certificate Issu
 | Owner | Mano |
 | Dep | AP-E4-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (AE-D5 strip part of verified engine) |
 | Prog-ref | — |
 
 ### AP-E4-S5 — C1 contract conformance test
@@ -277,7 +277,7 @@ Source: SPEC-AE-001 §4 Formative Path; §5 Summative Path; §6 Certificate Issu
 | Owner | Mano |
 | Dep | AP-E4-S1; PL-E5-S3 (CI contract lane) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (no OpenAPI conformance lane; see AP-E8-S2) |
 | Prog-ref | — |
 
 ---
@@ -296,8 +296,11 @@ Source: SPEC-AP-001 §4 Tutor Invocation + Audit (C2 / C4 / G2); AGF Rule 1 (imm
 | Owner | Mano |
 | Dep | AP-E2-S1; AP-E1-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done (bug open) — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
 | Prog-ref | — |
+
+**Tasks:**
+- **AP-E5-S1-T-BUG1:** fix relay G3 reason-string mismatch — `relay.ts` GROUNDABLE_ABSTENTIONS = `{no_chunks, low_score, scope_out}` but tutor emits human strings (`"Insufficient evidence: retrieved N chunks..."`, `"Low confidence: max similarity X < threshold 0.7"`), so no escalation row is ever created; ref AUDIT §3.2 (top-10 gap #4). Root cause is shared with AP-E6 and TU-E7 — fix once here, cross-reference there.
 
 ### AP-E5-S2 — G2 audit-before-respond (hard-stop)
 
@@ -309,7 +312,7 @@ Source: SPEC-AP-001 §4 Tutor Invocation + Audit (C2 / C4 / G2); AGF Rule 1 (imm
 | Owner | Mano |
 | Dep | AP-E5-S1; PL-E7-S1 complete |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (G2 audit hard-stop live) |
 | Prog-ref | — |
 
 ### AP-E5-S3 — C4 co-emit to Langfuse
@@ -322,7 +325,7 @@ Source: SPEC-AP-001 §4 Tutor Invocation + Audit (C2 / C4 / G2); AGF Rule 1 (imm
 | Owner | Mano |
 | Dep | AP-E5-S2; PL-E7-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (telemetry present in relay; Langfuse infra ARCH-ONLY per §2.4 IN-E5) |
 | Prog-ref | — |
 
 ### AP-E5-S4 — Full-turn E2E test
@@ -335,7 +338,7 @@ Source: SPEC-AP-001 §4 Tutor Invocation + Audit (C2 / C4 / G2); AGF Rule 1 (imm
 | Owner | Mano |
 | Dep | AP-E5-S3; TU-E2 deployed |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (full C2→G2→C4 chain proven end-to-end) |
 | Prog-ref | — |
 
 ---
@@ -354,7 +357,7 @@ Source: SPEC-AP-001 §4 Escalation Queue (G3); §3 Escalation (C7 / G3)
 | Owner | Mano |
 | Dep | AP-E1-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (escalations.ts state machine + queue live) |
 | Prog-ref | — |
 
 ### AP-E6-S2 — C7 receive endpoint
@@ -367,7 +370,7 @@ Source: SPEC-AP-001 §4 Escalation Queue (G3); §3 Escalation (C7 / G3)
 | Owner | Mano |
 | Dep | AP-E6-S1; TU-E7-S1 deployed |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done (bug open) — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (queue exists but never receives rows; same root cause as AP-E5-S1-T-BUG1 — G3 never fires; do NOT duplicate the bug, cross-reference) |
 | Prog-ref | — |
 
 ### AP-E6-S3 — Escalation CRUD endpoints
@@ -380,7 +383,7 @@ Source: SPEC-AP-001 §4 Escalation Queue (G3); §3 Escalation (C7 / G3)
 | Owner | Mano |
 | Dep | AP-E6-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (list/claim/resolve endpoints live) |
 | Prog-ref | — |
 
 ### AP-E6-S4 — 24-hour SLA monitor + Founder alert
@@ -393,7 +396,7 @@ Source: SPEC-AP-001 §4 Escalation Queue (G3); §3 Escalation (C7 / G3)
 | Owner | Mano |
 | Dep | AP-E6-S3; PL-E7-S2 complete |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (SLA overdue-alert not verified) |
 | Prog-ref | — |
 
 ---
@@ -412,7 +415,7 @@ Source: SPEC-AP-001 §4 Payment Verification; SPEC-AE-001 §6 Certificate Issuan
 | Owner | Mano |
 | Dep | AP-E3-S2 (enrollment); AP-OPEN-002 resolved |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (payments.ts + razorpay service live) |
 | Prog-ref | — |
 
 ### AP-E7-S2 — Payment webhook integration
@@ -425,7 +428,7 @@ Source: SPEC-AP-001 §4 Payment Verification; SPEC-AE-001 §6 Certificate Issuan
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | AP-E7-S1; AP-OPEN-002 resolved |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (razorpay webhook built per BUILT-MATCHES; merchant account activation is operational, not a code gap) |
 | Prog-ref | — |
 
 ### AP-E7-S3 — Certificate issuance endpoint (AE-D3)
@@ -457,7 +460,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 | Owner | Mano |
 | Dep | PL-E7-S2 complete |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (system_errors wired) |
 | Prog-ref | — |
 
 ### AP-E8-S2 — OpenAPI CI contract-conformance lane
@@ -470,7 +473,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 | Owner | Mano |
 | Dep | PL-E5-S3; AP-E4-S5 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (no OpenAPI CI conformance lane) |
 | Prog-ref | — |
 
 ### AP-E8-S3 — Rate limiting + security hardening
@@ -483,8 +486,11 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | AP-E1-S4; AP-OPEN-005 resolved |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 (rate limiter present; strategy proposal unratified) |
 | Prog-ref | — |
+
+**Tasks:**
+- **AP-E8-S3-T-BUG1:** delete/replace legacy `scripts/schema.sql` + `init-db.ts`/`init-test-db.ts` in academy-api — stale mock schema (`student_profile`, `consents`, `audit_logs`, `gamification_events`) contradicts migrations 0001–0029 and repositories (`profiles`, `consent_events`, `audit_log`); ref AUDIT §3.4 (top-10 gap #9)
 
 ### AP-E8-S4 — AP-053 Bedrock DPA clearance (LAUNCH-BLOCKING)
 
@@ -504,7 +510,8 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 ## CHANGELOG
 
 | Version | Date | Author | Change |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-08-12 | ctopod (Engineering) | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.2: AP-E1 S1–S4 Done; AP-E2 S1–S3 Done; AP-E3 S1–S5 Done (core CRUD live); AP-E4-S1 Done (formative live), S4 Done (AE-D5 strip), S5 Not Started (no conformance lane); AP-E5-S1 Done (bug open) + new bug task AP-E5-S1-T-BUG1 (relay G3 reason-string mismatch, AUDIT §3.2), S2 Done, S3 Built-not-aligned (Langfuse infra ARCH-ONLY), S4 Done; AP-E6-S1/S3 Done, S2 Done (bug open) cross-ref AP-E5 root cause, S4 Not Started (SLA monitor unverified); AP-E7-S1 Done, S2 Done (razorpay webhook built per BUILT-MATCHES; merchant activation is operational), S3 unchanged (Done); AP-E8-S1 Done, S2 Not Started, S3 Built-not-aligned + new task AP-E8-S3-T-BUG1 (schema.sql legacy drift, AUDIT §3.4), S4 unchanged (AP-053 external). |
 | v1.0 | 2026-08-11 | ctopod (Engineering) | PMO reconciliation (post AP-S3): AP-E4-S2, AP-E4-S3, AP-E7-S3 marked Done — summative path (capstone submission, assignment, viva, resolution) live and adversarially verified; certificate endpoints program-tiered per AE-D3 with AC amended: Builder tier unreachable (zero live enrollments, AP-S3 discovery) and gates identically to Practitioner (422 GRADING_INCOMPLETE) rather than 501; forward-compatible with Builder's eventual two-gate scoping — revisit only if Builder activates as a distinct tier. |
 | v1.0 | 2026-08-09 | Anand Ganesan (Founder & MD) | Owner binding (G1 packet): 2 placeholder owners bound to Anand Ganesan (Founder & MD) — [PROPOSED — team assign] (AP-E7-S2) and [PROPOSED — team confirm] (AP-E8-S3); Mano/Anand-owned rows preserved (named individuals). |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 32 stories, AP-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |
