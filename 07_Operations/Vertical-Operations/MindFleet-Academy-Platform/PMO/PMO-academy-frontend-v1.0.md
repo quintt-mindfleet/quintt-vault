@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-frontend (PMO-ACADEMY-FRONTE
 doc_type: PMO
 id: PMO-ACADEMY-FRONTEND
 status: living
-version: v1.0
+version: v1.1
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -21,6 +21,19 @@ related:
 # MindFleet Academy Platform — PMO: academy-frontend
 
 > PMO governs academy-frontend Phase-1 execution. See BUILD-FE-001 for architecture and grounding. Execution cadence governed by [[Operations-and-PMO-Blueprint-v1.0]]. Cross-repo deps on academy-platform cite committed PL-E* IDs. All Est = TEAM-TO-SIZE; Prog-ref populated in Excel rollup (deferred).
+>
+> ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag)
+>
+> **Verified: FULL-STACK-AUDIT-2026-08-12.md §1.2 / §3.7 (top-10 gap #3).** There are
+> **two diverged commits of the same repo**: `academy-frontend` (older main + local
+> lesson/tour system, 31 routes, Playwright tests, **no `tutor.tsx`**) and
+> `academy-frontend-deployed` (newer main + **mock `tutor.tsx`** + payment checkout,
+> 32 routes, no tests). This is a **genuine fork**, not dev-vs-prod. **This is a
+> blocking prerequisite before any further FE-E work is meaningful** — a canonical-
+> checkout decision is required first. **This packet does NOT resolve which checkout is
+> canonical; it flags only.** Until resolved, FE-E hour counts mean nothing. The
+> inspection report is also stale on multiple claims (says "not a git repo", claims
+> vitest, claims implemented tutor chat — all false; palette is amber tricolor, not teal).
 
 ---
 
@@ -36,7 +49,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-D1 gate (Mano confirm TanStack Start — blocks this story) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E1-S2 — Routing + layout shell (11 surfaces stubbed)
@@ -49,7 +62,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E1-S3 — DS-001 design tokens + base CSS
@@ -62,7 +75,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E1-S4 — CI/CD wiring to academy-infra (CF Workers deploy)
@@ -75,7 +88,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (infra lead) |
 | Dep | FE-E1-S1; IN-E2-S1 (CF Workers deploy wiring in infra) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -92,7 +105,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E2-S2 — Tenant_id + role server-side resolution
@@ -105,7 +118,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E2-S3 — Auth-guard middleware on all protected routes
@@ -118,7 +131,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E2-S4 — Tenant isolation integration test
@@ -131,7 +144,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S2; PL-E2-S2 (RLS migration in academy-platform) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -148,7 +161,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E5-S1 (openapi.yaml skeleton + C8 types); PL-E5-S2 (codegen toolchain, post PL-D4 confirm) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E3-S2 — C1 endpoint coverage across 11 surfaces
@@ -161,7 +174,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E3-S3 — CI drift guard (FE build fails on stale contract)
@@ -174,7 +187,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (infra lead) |
 | Dep | FE-E3-S1; IN-E6-S2 (infra contract-conformance lane) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E3-S4 — C2 relay integration (Tutor response rendering)
@@ -187,7 +200,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S1; FE-E5-S1 (CitationChip built); FE-E5-S2 (AbstentionBlock built) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -204,7 +217,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3; FE-E3-S2; AP-051 (prototype refresh before extracting production tokens) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E4-S2 — Student dashboard
@@ -217,7 +230,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3; FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E4-S3 — Module / lesson view
@@ -230,7 +243,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E4-S2; FE-E5-S1 (CitationChip built) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E4-S4 — Certificate surface
@@ -243,7 +256,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E4-S5 — Pricing + payment surfaces
@@ -256,7 +269,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E3-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -273,7 +286,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 (DS-001 tokens committed) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E5-S2 — AbstentionBlock component
@@ -286,7 +299,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E5-S3 — GovernanceMicroline component
@@ -299,7 +312,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E5-S4 — Governance component library (rules 4–8)
@@ -312,7 +325,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E5-S5 — Visual regression test — governance UI completeness
@@ -325,7 +338,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S1; FE-E5-S2; FE-E5-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -342,7 +355,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S1; FE-E5-S2; FE-E5-S3; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E6-S2 — Style-mode selector (6 modes, dropdown, FE-D4)
@@ -355,7 +368,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S1; FE-E3-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E6-S3 — quiz-me mode interaction
@@ -368,7 +381,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E6-S4 — Tutor rail → FAB responsive transition
@@ -381,7 +394,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ---
@@ -398,7 +411,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S4 (CredentialGateTag built) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E7-S2 — Viva surface
@@ -411,7 +424,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E5-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E7-S3 — Assessor console
@@ -424,7 +437,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E7-S4 — Admin console
@@ -437,7 +450,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E2-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
 | Prog-ref | — |
 
 ### FE-E7-S5 — Mentor escalation-queue UI — DESIGN GAP (AP-054)
@@ -450,7 +463,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (design first — blocked until AP-054) |
 | Dep | AP-054 design decision |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (mentor escalation UI ARCH-ONLY, blocked on AP-054) |
 | Prog-ref | — |
 
 ---
@@ -467,7 +480,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E4, FE-E5, FE-E6, FE-E7 complete |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (ARCH-ONLY / PMO-ACCURATE) |
 | Prog-ref | — |
 
 ### FE-E8-S2 — Colour contrast + tap targets
@@ -480,7 +493,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3; FE-E8-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (not verified) |
 | Prog-ref | — |
 
 ### FE-E8-S3 — AP-051 prototype refresh + DS-001 token alignment
@@ -493,7 +506,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (Mano + design) |
 | Dep | AP-051 design decision; FE-E6-S2 (6-mode selector confirmed) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (prototype refresh ARCH-ONLY) |
 | Prog-ref | — |
 
 ### FE-E8-S4 — Mobile responsive pass (all 11 surfaces)
@@ -506,7 +519,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E6-S4; FE-E8-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (mobile Phase-2 deferred — ARCH-ONLY) |
 | Prog-ref | — |
 
 ### FE-E8-S5 — Open gates checklist + launch tracking
@@ -519,7 +532,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 (open gates ARCH-ONLY) |
 | Prog-ref | — |
 
 ---
@@ -527,6 +540,7 @@ related:
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.5: added document-level BLOCKING PREREQUISITE flag — two diverged checkouts (academy-frontend vs academy-frontend-deployed), genuine fork, canonical-checkout decision required before further FE-E work (audit §1.2/§3.7, top-10 gap #3; not resolved in this packet). All FE-E1–E7 stories reclassified Built, not spec-aligned (surfaces/code exist but deviated — mock tutor, no SSOT contract client, governance UI not on chat surface, auth isolation unverified). FE-E8 stories stay Not Started (ARCH-ONLY / PMO-ACCURATE; accessibility/mobile not verified). FE-E7-S5 stays Not Started (AP-054 design gap). Nothing is a clean Done. | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — infra lead, Mano + design, design first — blocked until AP-054) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial living draft. 8 epics, 37 stories. All KB-cites ground-verified. Cross-repo PL-E5-S1/S2 deps cited. AP-054 design gap flagged. | Anand Ganesan (Founder & MD) |
