@@ -372,11 +372,11 @@ Source: SPEC-TU-001 §8 C7 Escalation Emit — TU-D3
 | Owner | Mano |
 | Dep | AP-E6-S2 deployed |
 | Est | TEAM-TO-SIZE |
-| Status | Done (bug open) — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (escalation emit exists but G3 never fires; same root cause as AP-E5-S1-T-BUG1 — cross-reference, do NOT duplicate) |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3; root cause AP-E5-S1-T-BUG1 closed 2026-08-12 (cross-ref) |
 | Prog-ref | — |
 
 **Tasks:**
-- **TU-E7-S1-T-NOTE:** escalation.service is dead code; relay owns G3 but the reason-string mismatch means no escalation row is ever created. Root cause tracked at AP-E5-S1-T-BUG1 (relay G3 reason-string mismatch, ref AUDIT §3.2). Fix there; do not duplicate.
+- **TU-E7-S1-T-NOTE:** escalation.service is dead code; relay owns G3 but the reason-string mismatch means no escalation row is ever created. Root cause tracked at AP-E5-S1-T-BUG1 (relay G3 reason-string mismatch, ref AUDIT §3.2). Fix there; do not duplicate. **Root cause (AP-E5-S1-T-BUG1) CLOSED 2026-08-12 — see PMO-academy-api-v1.0.md for evidence. Remaining open item: no scope_out classifier exists (tutor only emits no_chunks/low_score) — tracked separately, not part of this bug.**
 
 ### TU-E7-S2 — Bounded retry (TU-D3)
 
@@ -494,6 +494,7 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 
 | Version | Date | Author | Change |
 |---|---|---|---|---|
+| v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E7-S1 → Done.** Root cause (AP-E5-S1-T-BUG1) closed 2026-08-12 — see PMO-academy-api-v1.0.md for live row evidence. TU-E7-S1-T-NOTE updated: remaining open item is the scope_out classifier (tutor emits no_chunks/low_score only) — tracked separately, not part of this bug. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.3: TU-E1-S1/S2 Done, S3 Not Started (leakage hook absent); TU-E2-S1–S4 Done (5-stage pipeline live), S5 Not Started (RAGAS offline ARCH-ONLY); TU-E3 S1–S3 Done (params match ADR P-003 D-B1); TU-E4-S1 Done (bug open) + new bug task TU-E4-S1-T-BUG1 (style-registry naming exam/quiz vs exam-prep/quiz-me, AUDIT §3.6), S2/S3 Not Started; TU-E5 S1–S3 Done; TU-E6-S1 Done (bug open) + new bug tasks TU-E6-S1-T-BUG1 (model field hardcode, AUDIT §3.1) and TU-E6-S1-T-BUG2 (audit_ref non-UUID, AUDIT §3.3), S2 Done, S3 Built-not-aligned, S4 Not Started; TU-E7-S1 Done (bug open) cross-ref AP-E5 root cause + note task, S2–S4 Not Started; TU-E8-S2 Built-not-aligned (golden seed 5/N, no harness — #1 launch gap), S1/S3/S4 Not Started, S5 unchanged (AP-053 external). |
 | v1.0.1 | 2026-06-05 | Build-governance engine | FLAG-B resolved (AG ruling): §0 banner updated; TU-E1-S1 AC updated (inline charter per §3.1 sufficient); TU-E1-S1 Dep cleared (TU-OPEN-001 closed). |
 | v1.0 | 2026-06-04 | Build-governance engine | Initial draft — 8 epics, 34 stories, TU-E{n}-S{m} scheme; AP-053 launch gate relocated from summative capstone to tutor live-traffic path + api relay launch (AP-E5 / AP-E8-S4); synthetic-pre-DPA noted |
