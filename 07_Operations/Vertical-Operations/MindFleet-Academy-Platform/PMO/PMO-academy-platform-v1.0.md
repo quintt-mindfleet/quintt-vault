@@ -3,9 +3,9 @@ title: "MindFleet Academy Platform — PMO: academy-platform (PMO-ACADEMY-PLATFO
 doc_type: PMO
 id: PMO-ACADEMY-PLATFORM
 status: living
-version: v1.0
+version: v1.1
 date: 2026-06-04
-last_updated: 2026-08-11
+last_updated: 2026-08-12
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
 agent_scope: internal-exclude
@@ -63,7 +63,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-D4 Mano confirm (PL-E5-S2) must precede `contracts/generated/` scaffold |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (repo scaffold exists) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -84,7 +84,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2 (migrations must exist before `supabase db push` is meaningful) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (dev env functional) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -104,7 +104,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1 (repo structure); academy-infra owns CI execution (SPEC-PL-001 §1 Non-Goals) — coordinate with infra team |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (CI baseline present; spec'd gate lanes not confirmed) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -124,7 +124,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (types-only contracts, no codegen toolchain confirmed) |
 | Prog-ref | PL-D4 (SPEC-PL-001 §4) |
 
 **Tasks:**
@@ -150,7 +150,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1 (migrations directory), PL-E1-S2 (local dev env) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0001 applied, live DB) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -170,7 +170,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0002 applied, live DB) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -190,7 +190,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0003 applied, live DB) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -210,7 +210,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0004 applied, live DB) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -230,7 +230,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0005 applied; audit_log, chunks HNSW live) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -256,7 +256,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0006 shipped) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -276,7 +276,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (command_read_log table exists; no ro view/lane/role — see PL-E6) |
 | Prog-ref | G5-verification (SPEC-DM-001 §10) — OPEN gate; this story is a prerequisite for that gate |
 
 **Tasks:**
@@ -316,7 +316,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0009 shipped) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -336,7 +336,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (0010 shipped) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -362,7 +362,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 (migration 0005 creates `chunks` table) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (HNSW+768 live) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -382,7 +382,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S1; PL-E3-S2 (G5, but not a blocker for ingest itself) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (parser/upsert built in-session; 47 files → 1253 chunks live) |
 | Prog-ref | AP-048 (Index-build Runbook — not yet authored) |
 
 **Tasks:**
@@ -402,7 +402,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S3 (migration 0003 creates `assessment_items`) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (ingest write path built; no pgvector leak) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -422,7 +422,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2; AP-048 (runbook required before this is operable — see PL-E8-S1) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (§2.4 IN-E4: MANIFEST + ingest exist; no CI wiring or swap mechanism) |
 | Prog-ref | AP-048 |
 
 **Tasks:**
@@ -442,7 +442,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (leakage-grep hook confirmed absent) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -468,7 +468,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1-T3 (yaml skeleton); PL-E1-S4 (toolchain confirmed) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (`@academy/contracts` JSON-Schema types exist; no SSOT codegen) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -488,7 +488,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S4 (PL-D4 Mano confirm); PL-E5-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no codegen toolchain exists) |
 | Prog-ref | PL-D4 |
 
 **Tasks:**
@@ -508,7 +508,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E5-S2; PL-E1-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no conformance test; no codegen drift lane) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -528,7 +528,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (coordination); academy-infra owns execution |
 | Dep | PL-E5-S1; academy-infra Swagger UI serving config (SPEC-IN-001) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — not audited at this granularity (FULL-STACK-AUDIT-2026-08-12.md §2.1; infra OWNED, see IN-E6) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -554,7 +554,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S2 (migration 0007) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no `quintuple_command_ro` ro view/lane/role — C6 command-lane gap) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -574,7 +574,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E6-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (`command_read_log` table exists; read-trigger not confirmed) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -594,7 +594,7 @@ related:
 | Owner | Eng (tests); Founder (sign-off) |
 | Dep | PL-E6-S1; PL-E6-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (G5 sign-off gate open; lane not built) |
 | Prog-ref | G5-verification (SPEC-DM-001 §10) — OPEN GATE |
 
 **Tasks:**
@@ -639,7 +639,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 (migration 0005 creates `audit_log`) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (audit_log + immutability trigger live) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -659,7 +659,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E2-S5 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (system_errors + webhook live) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -679,7 +679,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E7-S1; academy-api and academy-tutor teams must have their co-emit implemented |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (§2.2/§2.3: G2 audit hard-stop proven with real DB row) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -707,7 +707,7 @@ related:
 | Owner | Eng (draft); Founder (ratify) |
 | Dep | PL-E4-S2; PL-E4-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — not audited at this granularity (FULL-STACK-AUDIT-2026-08-12.md §2.1) |
 | Prog-ref | AP-048 |
 
 **Tasks:**
@@ -727,7 +727,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (AP-049 external/Strategy-owned; no change) |
 | Prog-ref | AP-049 |
 
 **Tasks:**
@@ -766,7 +766,7 @@ related:
 | Owner | Eng (authoring); Founder (curriculum accuracy review) |
 | Dep | PL-E4-S2 (ingest must be working before golden set can be validated against the live index) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (golden seed authored — 5 of N cases, not complete) |
 | Prog-ref | AP-045 |
 
 **Tasks:**
@@ -786,7 +786,7 @@ related:
 | Owner | Founder |
 | Dep | All prior epics and stories |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (gates remain open; RAGAS gate absent) |
 | Prog-ref | — |
 
 **Tasks:**
@@ -796,10 +796,36 @@ related:
 
 ---
 
+### PL-E8-S6 — RLS helper spec/DB mismatch — PROPOSAL FLAG (Strategy-owned; NO direct edit)
+
+> **PROPOSAL-packet item only.** This touches SPEC-DM-001 §4.2 (a spec document), so it is
+> **flagged here, NOT edited** in this reconciliation. Brain decision (2026-08-12): amend
+> SPEC-DM-001 §4.2 to reflect the **actual implemented helper set** — `belongs_to_tenant`,
+> `get_user_tenant_id`, `current_user_role` + the existing 5 — rather than build the
+> spec'd `my_tenants`, `my_role`, `current_student_id`.
+
+| Field | Value |
+|---|---|
+| KB-cite | SPEC-DM-001 v1.2 §4.2 |
+| File-ref | BUILD-PL-001 §4.1 |
+| AC | PROPOSAL packet to Strategy amending SPEC-DM-001 §4.2 to the implemented helper set; no spec edit in this packet |
+| Owner | Strategy (PROPOSAL packet) |
+| Dep | — |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §6 (my_tenants/my_role/current_student_id absent live; 8 of 11 helpers present) |
+| Prog-ref | — |
+
+**Tasks:**
+- **PL-E8-S6-T1:** Author PROPOSAL packet: amend SPEC-DM-001 §4.2 helper list to implemented set (`belongs_to_tenant`, `get_user_tenant_id`, `current_user_role` + existing 5); do NOT build the missing spec'd helpers
+- **PL-E8-S6-T2:** Route to Strategy/Founder for approval; update this story's status on ratification
+
+---
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.1: PL-E1-S1/S2 Done, S3 Built-not-aligned, S4 Built-not-aligned (types-only); PL-E2 S1–S5 Done (migrations 0001–0005 live); PL-E3-S1 Done, S2 Built-not-aligned (command_read_log exists, no lane), S4/S5 Done (0009/0010 shipped), S3 unchanged (Done); PL-E4-S1–S3 Done (pipeline live, 1253 chunks), S4 Built-not-aligned (no swap), S5 stays Not Started (leakage hook absent); PL-E5-S1 Built-not-aligned, S2/S3 Not Started (no codegen/conformance), S4 not audited; PL-E6-S1/S3 Not Started (G5 open), S2 Built-not-aligned (log table only); PL-E7 S1–S3 Done; PL-E8-S4 Built-not-aligned (golden set 5/N), S5 Not Started, S3/S5 no change (external). Added PL-E8-S6 PROPOSAL flag — SPEC-DM-001 §4.2 RLS-helper set (Brain: amend to implemented helpers; no direct edit). | ctopod (Engineering) |
 | v1.0 | 2026-08-11 | PMO reconciliation (post AP-S3): PL-E3-S3 marked Done — assessor-domain schema (rubrics, capstone_submissions, viva_records, assessor_assignments, assessor_certifications, placement_outcomes; is_assessor(); ASSESSOR RLS) shipped via migrations 0026–0029, not migration 0008 as originally planned; File-ref superseded note added. BUILD-PL-001 §4.1 row-0008 correction deferred (reference-only zone — separate authorized pass required). | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all Not-Started task owners bound to Anand Ganesan (Founder & MD) — placeholder roles (Eng ×26, CTO ×3, Eng-coordination variant) replaced; Founder-co-owned rows (Eng…Founder variants, Founder, Founder / legal counsel) preserved unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial authoring. 8 epics (PL-E1 through PL-E8): E1 repo scaffold + PL-D4 gate; E2 core migrations 0001–0005 (27-table schema baseline); E3 extended migrations 0006–0010 (gamification, G5 command-lane, assessor, student signals, ESCALATION); E4 vector store + 7-step corpus ingest + blue-green swap + apparatus path + leakage-grep; E5 @academy/contracts + codegen + CI drift check + Swagger UI; E6 command-lane isolation + G5 verification gate + Phase-2 backlog; E7 audit substrate + G2 hard-stop + C4 co-emit integration; E8 open gates (AP-048 runbook, AP-049 amendment, AP-053 DPA LAUNCH-BLOCKING, AP-045 golden set, Phase-1 launch checklist). All stories carry KB-cite, File-ref, AC, Owner, Dep, Est (TEAM-TO-SIZE), Status (Not Started), Prog-ref fields. | Build Governance Engine (Cowork) |
