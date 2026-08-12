@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-08-12
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -117,6 +117,7 @@ decisions or specification content (not placeholders), (3) a `locked` or `living
 | M34 | Session Recap AP-S1 (2026-08-09) | Session-Summaries | committed | [[Academy-Platform-Engineering-Session-AP-S1-2026-08-09]] |
 | M35 | Session Recap AP-S2 (2026-08-10/11) | Session-Summaries | committed | [[Academy-Platform-Engineering-Session-AP-S2-2026-08-10]] |
 | M36 | Session Recap AP-S3 (2026-08-1x) | Session-Summaries | **NOT YET COMMITTED** | pending — pasted to Brain 2026-08-12, awaiting Vault Agent commit |
+| M37 | **FULL-STACK AUDIT 2026-08-12** (Architecture vs Codebase vs PMO) — read-only audit of all 5 MAP repos; the reconciliation ground-truth source | **code repo (external to vault)** — `In-house/MindFleet Academy/academy-platform/FULL-STACK-AUDIT-2026-08-12.md` | living (evidence artifact) | Not a vault file — referenced by repo path, NOT a wikilink (avoids dangling link). Reconciles PL-E*/AP-E*/TU-E*/IN-E*/FE-E* epics; drives PMO v1.1 updates + Execution Register v1.2 |
 
 ## §5 — Forward-Ref / Not Yet Authored
 
@@ -136,10 +137,12 @@ readiness gaps are visible from this index without a second lookup:
 1. **Edu-OS/MAP relationship is unresolved in canon** (§1). Recommend a PROPOSAL packet to
    Strategy to either amend Edu-OS's master index language or formally re-confirm MAP's
    independent-vertical status in a Decision-Log entry Edu-OS's own docs can cite.
-2. **All five PMOs (M29–M33) are stale.** `Status` fields are largely at template-default
-   (`Not Started`) regardless of actual shipped/deployed state. Only one row across all
-   five files has ever been reconciled (`PL-E3-S3`, 2026-08-11). See
-   [[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]] §2 for the quantified gap.
+2. **All five PMOs (M29–M33) were stale; reconciled 2026-08-12 against
+   FULL-STACK-AUDIT-2026-08-12.md (M37).** `Status` fields are now audit-aligned per the
+   four-state model (Done / Done (bug open) / Built, not spec-aligned / Not Started), each
+   change citing the audit §2.x. The Execution Register (M02) is bumped to v1.2 with
+   recomputed RAG totals — see [[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]]
+   §0/§1 for the reconciliation event and the supersession of Session-Evidence inference.
 3. **ADR P-001 (locked) is deviated from in live infrastructure.** The ADR specifies
    Claude Sonnet/Haiku via classic AWS Bedrock. Live infra (AP-S3) routes through Bedrock
    Mantle to open-weight models (GLM-5, GPT-OSS-20b) — zero Claude access on that account.
@@ -148,13 +151,20 @@ readiness gaps are visible from this index without a second lookup:
 4. **AP-053 (Bedrock DPA) is LAUNCH-BLOCKING and status `Not Started`** in every PMO that
    references it. Confirmed (AG, 2026-08-12): no real student data has touched Bedrock/
    Mantle to date — all traffic through AP-S3 was mock/seed data. Gate remains open.
-5. **PL-E4 (curriculum ingestion pipeline) is Not Started in full** — the single biggest
-   gap in the vertical. See execution register §4 for detail.
+5. **PL-E4 (curriculum ingestion pipeline) is now BUILT** — audit (M37) confirms the
+   ingest pipeline is live (47 curriculum files → 1253 chunks in pgvector), correcting the
+   prior §6 note that it "does not exist." Remaining sub-gaps: no leakage-grep hook
+   (PL-E4-S5), no blue-green swap (IN-E4). See Execution Register v1.2 §3.
+6. **RLS-helper spec/DB mismatch (SPEC-DM-001 §4.2)** — audit (M37) §6 notes
+   `my_tenants`/`my_role`/`current_student_id` absent live (8 of 11 helpers). Brain decision:
+   amend SPEC-DM-001 §4.2 to the implemented helper set. **PROPOSAL-flagged** on
+   [[PMO-academy-platform-v1.0]] PL-E8-S6 — no direct spec edit.
 
 ---
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-08-12 | Reconciliation event (2026-08-12): registered FULL-STACK-AUDIT-2026-08-12.md as M37 (external-to-vault evidence artifact, referenced by repo path not wikilink). §6 updated: item 2 marks the 5-PMO staleness RESOLVED (all reconciled this date, audit-cited); item 5 corrects PL-E4 to BUILT (ingest pipeline live, 1253 chunks); new item 6 flags SPEC-DM-001 §4.2 RLS-helper mismatch as PROPOSAL (PL-E8-S6). Execution Register bumped to v1.2. | ctopod (Engineering) |
 | v1.0 | 2026-08-12 | Initial authoring, built on the Edu-OS R01 pattern per AG request. Consolidates Master-KB document index + Spec Registry + 5 PMOs + session recaps into one stage-tracked register. Flags PMO staleness, ADR-P001 deviation, AP-053 gate, PL-E4 gap, and Edu-OS relationship tension as open items. | ctopod (Engineering) |

@@ -2,14 +2,14 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-08-12
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
 agent_scope: internal-exclude
 persona_routing: [ctopod, masterpod]
-governs: "Consolidated cross-repo epic-level execution status for all 5 MAP repos (academy-platform, academy-api, academy-tutor, academy-infra, academy-frontend), rolled up from the 5 per-repo PMOs plus session-recap evidence, with RAG status and completion metrics for at-a-glance readiness."
+governs: "Consolidated cross-repo epic-level execution status for all 5 MAP repos (academy-platform, academy-api, academy-tutor, academy-infra, academy-frontend), reconciled against FULL-STACK-AUDIT-2026-08-12.md as ground truth, with RAG status and completion metrics for at-a-glance readiness."
 related:
   - "[[Academy-Platform-PMO-and-Master-Index-v1.0]]"
   - "[[PMO-academy-platform-v1.0]]"
@@ -35,141 +35,181 @@ tags: [academy-platform, tech-pmo, execution-register, build-state, rag-dashboar
 
 ## §0 — RAG Status Dashboard
 
-**RAG is colored against Session-Evidence (§3), not the PMO `Status` field.** The five
-PMOs' own `Status` columns are stale (see §1) — coloring against them would just repaint
-the same false "nothing's built" picture in green/amber/red instead of fixing it. Every
-color below is reconciled: it reflects what AP-S1–S3 actually proved, verified adversarially
-where the recap says so.
+**As of 2026-08-12, this register is reconciled against FULL-STACK-AUDIT-2026-08-12.md,
+not session-recap inference.** Prior Session-Evidence methodology is superseded for all
+rows covered by the audit. Every color below is the audit's own classification mapped to
+the four-state model — nothing is inferred, nothing is guessed.
 
-**Legend**
-- 🟢 **Green** — Done. Deployed and/or adversarially verified this cycle.
-- 🟡 **Amber** — Partial, built-but-unverified, or genuinely unknown (no session evidence
-  either way — needs a discovery pass, not assumed done or not-done).
-- 🔴 **Red** — Confirmed not started. No ambiguity — checked, not just stale.
+**Legend (four-state model)**
+- 🟢 **Green** = **Done** — audit says `BUILT-MATCHES`, story/epic AC fully met, no open bug.
+- 🟡 **Amber** = **Done (bug open)** OR **Built, not spec-aligned** — audit says
+  `BUILT-DEVIATES` with a confirmed bug, or a reasonable implementation deviation.
+- 🔴 **Red** = **Not Started** — audit says `ARCH-ONLY` / `PMO-ACCURATE` (confirmed absent).
 
 ### Overall
 
 | | 🟢 Green | 🟡 Amber | 🔴 Red | Total | % Green |
 |---|---|---|---|---|---|
-| **MAP vertical** | **12** | **10** | **13** | **35** | **34%** |
+| **MAP vertical** | **12** | **20** | **8** | **40** | **30%** |
 
 ```
-🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴
+🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
 ```
 
 ### By repo
 
 | Repo | 🟢 | 🟡 | 🔴 | Total | % Green | Scan |
 |---|---|---|---|---|---|---|
-| academy-tutor | 5 | 2 | 1 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🔴 |
-| academy-api | 4 | 4 | 0 | 8 | 50% | 🟢🟢🟢🟢🟡🟡🟡🟡 |
-| academy-platform | 3 | 3 | 2 | 8 | 38% | 🟢🟢🟢🟡🟡🟡🔴🔴 |
-| academy-infra | 0 | 1 | 2 | 3 | 0% | 🟡🔴🔴 |
-| academy-frontend | 0 | 0 | 8 | 8 | 0% | 🔴🔴🔴🔴🔴🔴🔴🔴 |
+| academy-api | 5 | 3 | 0 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🟡 |
+| academy-tutor | 4 | 4 | 0 | 8 | 50% | 🟢🟢🟢🟢🟡🟡🟡🟡 |
+| academy-platform | 3 | 5 | 0 | 8 | 38% | 🟢🟢🟢🟡🟡🟡🟡🟡 |
+| academy-infra | 0 | 1 | 7 | 8 | 0% | 🟡🔴🔴🔴🔴🔴🔴🔴 |
+| academy-frontend | 0 | 7 | 1 | 8 | 0% | 🟡🟡🟡🟡🟡🟡🟡🔴 |
 
-**Read this, not the individual PMOs, for "how much is done."** academy-tutor and
-academy-api are genuinely furthest along despite both showing `Not Started` on every
-single row in their own PMO files. academy-frontend is genuinely at zero — PMO and
-reality agree there.
+**Read this, not the individual PMOs, for "how much is done."** The audit confirms the
+back three repos (api, tutor, platform) have shipped substantial real, deployed work that
+their own PMO `Status` columns still show as `Not Started`. **The rise in Amber vs v1.1 is
+expected and truthful**: the four-state model strictly moves every confirmed-deviation
+epic out of Green — e.g. the relay G3 bug (AP-E5), the style-mode 4-of-6 bug (TU-E4), the
+audit-substrate bugs (TU-E6) are now Amber where session evidence once guessed Green.
 
-**Note on the count:** academy-infra is tracked as 3 grouped items (deploy targets /
-CI+observability / pre-launch gates), not 8 discrete epics, because that's the level of
-resolution session evidence actually supports — see §3. Don't read 35 as "35 equally-
-sized units of work"; PL-E4 (curriculum ingestion, 🔴) alone is larger than several
-Green rows combined. **RAG counts scale of tracking, not effort.**
+**Note on the count:** academy-infra is now tracked as 8 discrete epics (IN-E1…E8) per the
+audit's per-epic classification — previously grouped as 3. Total went 35 → 40 solely from
+that granularity change. 7 of 8 infra epics are confirmed ARCH-ONLY (Red); only IN-E4
+(MANIFEST exists, no CI/swap) is Amber. academy-frontend has zero clean Done — 7 epics
+Built-not-aligned, FE-E8 ARCH-ONLY, plus the blocking two-diverged-checkouts flag (see
+[[PMO-academy-frontend-v1.0]] and §4 item 5). **RAG counts scale of tracking, not effort.**
 
 ---
 
-## §1 — Why Two Status Columns Feed the RAG
+## §1 — Why Two Status Columns Fed the RAG (superseded rationale — kept for history)
 
-Every one of the 5 PMOs was authored once (2026-06-04) and has had almost no story-level
-`Status` reconciliation since — despite three substantial engineering sessions shipping
-real, deployed, adversarially-verified work. Only one row across all five files has ever
-been touched (`PL-E3-S3`, 2026-08-11). So §3 below keeps both columns — **PMO-Recorded**
-and **Session-Evidence** — and §0's RAG is derived from the latter. Closing this gap with
-a full per-story reconciliation pass across all 5 source PMOs remains the top item in §5;
-until that happens, the underlying PMOs will keep giving a false "not started" read if
-read on their own.
+**As of 2026-08-12, the register is reconciled against FULL-STACK-AUDIT-2026-08-12.md, not
+session-recap inference. Prior Session-Evidence methodology is superseded for all rows
+covered by the audit.** The §3 tables below therefore carry a single **Audit** column per
+epic — the audit's classification — rather than the old PMO-Recorded / Session-Evidence pair.
+
+For history: the prior §1 rationale was — every one of the 5 PMOs was authored once
+(2026-06-04) and had almost no story-level `Status` reconciliation since, despite three
+substantial engineering sessions shipping real, deployed, adversarially-verified work.
+Only one row across all five files had ever been touched (`PL-E3-S3`, 2026-08-11). So the
+v1.0/v1.1 register kept both columns — **PMO-Recorded** and **Session-Evidence** — and
+derived its RAG from the latter. That dual-column model is now retired: the audit provides
+a single per-epic classification that supersedes both. The 5 source PMOs have now also
+been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-aligned too.
 
 ## §2 — [reserved — see Master Index for document-level status]
 
-## §3 — Consolidated Epic Table (RAG-coded)
+## §3 — Consolidated Epic Table (audit-classified)
 
-### academy-platform (PL-E)
+> Classification source: FULL-STACK-AUDIT-2026-08-12.md §2.x per repo. RAG color mapped
+> per §0 legend. Per-story detail and bug tasks live in the 5 reconciled PMO files.
 
-| RAG | Epic | Name | PMO-Recorded | Session-Evidence |
-|---|---|---|---|---|
-| 🟢 | PL-E1 | Repo Scaffold & Dev Environment | Not Started | Done — repo exists, CI baseline present |
-| 🟢 | PL-E2 | Core migrations 0001–0005 | Not Started | Done — live on hosted Supabase |
-| 🟡 | PL-E3 | Extended migrations 0006–0010 (gamification, G5, assessor, signals, escalation) | 1 of 5 stories Done | Assessor domain shipped (0026–0029); gamification/G5/signals sub-parts unconfirmed |
-| 🔴 | PL-E4 | Vector store + 7-step corpus ingest + blue-green swap + leakage-grep | Not Started | **Confirmed not started** — schema exists, no pipeline, no real curriculum indexed |
-| 🟡 | PL-E5 | `@academy/contracts` + codegen + CI drift check | Not Started | Unknown — no session evidence either way |
-| 🟡 | PL-E6 | Command-lane isolation + G5 verification | Not Started | Unknown — no session evidence either way |
-| 🟢 | PL-E7 | Audit substrate + G2 hard-stop + C4 co-emit | Not Started | Done — G2 chain proven with a real DB row |
-| 🔴 | PL-E8 | Open gates (AP-048, AP-049, AP-053, AP-045, launch checklist) | Not Started | Confirmed not started, all sub-items |
+### academy-platform (PL-E) — audit §2.1
 
-### academy-api (AP-E)
+| RAG | Epic | Name | Audit classification |
+|---|---|---|---|
+| 🟢 | PL-E1 | Repo Scaffold & Dev Environment | BUILT-MATCHES — scaffold exists |
+| 🟢 | PL-E2 | Core migrations 0001–0005 | BUILT-MATCHES — live on hosted Supabase |
+| 🟡 | PL-E3 | Extended migrations 0006–0010 | BUILT-DEVIATES — shipped 0006–0029; assessor in 0026–29 not 0008 (reasonable numbering drift) |
+| 🟡 | PL-E4 | Vector store + corpus ingest + swap + leakage-grep | BUILT-MATCHES (pipeline live, 47 files → 1253 chunks) + BUILT-DEVIATES (no leakage-grep hook, no swap) |
+| 🟡 | PL-E5 | `@academy/contracts` + codegen + CI drift | BUILT-DEVIATES — types exist (JSON Schema), no codegen/conformance test |
+| 🟡 | PL-E6 | Command-lane isolation + G5 verification | BUILT-DEVIATES — `command_read_log` table only, no ro lane/role (C6 gap) |
+| 🟢 | PL-E7 | Audit substrate + G2 hard-stop + C4 co-emit | BUILT-MATCHES — audit_log + immutability trigger + system_errors live |
+| 🟡 | PL-E8 | Open gates (AP-048/049/053, AP-045, launch) | Partial — golden seed 5/N authored (AP-045); runbook/amendment/DPA/checklist red; DPA external |
 
-| RAG | Epic | Name | PMO-Recorded | Session-Evidence |
-|---|---|---|---|---|
-| 🟢 | AP-E1 | Foundation & C9 auth middleware | Not Started | Done — deployed, live |
-| 🟢 | AP-E2 | G1 scoped-JWT mint | Not Started | Done — persistent RSA-2048 key fixed this session |
-| 🟡 | AP-E3 | Core CRUD APIs | Not Started | Partial — assessor/viva surface built; broader CRUD unconfirmed |
-| 🟢 | AP-E4 | Assessment engine integration (C1) | Not Started | Done — formative/summative/certificate live, adversarially verified |
-| 🟢 | AP-E5 | Tutor invocation relay (C2/G2/C4) | Not Started | Done — full chain proven end-to-end |
-| 🟡 | AP-E6 | Escalation queue (G3/C7) | Not Started | Unknown — no session evidence either way |
-| 🟡 | AP-E7 | Payments & certificate issuance | Not Started | Partial — code-complete, merchant account available, never activated |
-| 🟡 | AP-E8 | Observability, hardening, launch | Not Started | Partial — one schema-drift bug fixed; CI lint/build only, no tests |
+### academy-api (AP-E) — audit §2.2
 
-### academy-tutor (TU-E)
+| RAG | Epic | Name | Audit classification |
+|---|---|---|---|
+| 🟢 | AP-E1 | Foundation & C9 auth middleware | BUILT-MATCHES — auth/rls/rbac/rate-limiter, all routes authed |
+| 🟢 | AP-E2 | G1 scoped-JWT mint | BUILT-MATCHES — JwtSigningService (retrieval:read, 5m) |
+| 🟢 | AP-E3 | Core CRUD APIs | BUILT-MATCHES — profile/consents/modules/progress/mastery/etc. live |
+| 🟢 | AP-E4 | Assessment engine integration (C1) | BUILT-MATCHES — formative/summative/cert live, adversarially verified |
+| 🟡 | AP-E5 | Tutor invocation relay (C2/G2/C4) | BUILT-MATCHES + **bug open** — G3 escalation never fires (reason-string mismatch, AUDIT §3.2) |
+| 🟡 | AP-E6 | Escalation queue (G3/C7) | BUILT-MATCHES + **bug open** — queue exists, never receives rows (same root cause as AP-E5) |
+| 🟢 | AP-E7 | Payments & certificate issuance | BUILT-MATCHES — payments/razorpay/cert live; merchant activation is operational |
+| 🟡 | AP-E8 | Observability, hardening, launch | BUILT-DEVIATES — rate limiter present (proposal unratified); schema.sql legacy drift (AUDIT §3.4); no OpenAPI CI lane; DPA external |
 
-| RAG | Epic | Name | PMO-Recorded | Session-Evidence |
-|---|---|---|---|---|
-| 🟢 | TU-E1 | Persona identity & corpus boundary | Not Started | Done — charter written, all 6 templates rewired |
-| 🟢 | TU-E2 | 5-stage governance cycle | Not Started | Done — full pipeline wired, proven live |
-| 🟢 | TU-E3 | G1 JWT consumption + C3 retrieval | Not Started | Done — proven against seed data |
-| 🟢 | TU-E4 | 6 style modes | Not Started | Done — all 6 rewritten against the charter |
-| 🟡 | TU-E5 | History (query_hash, DPDPA-clean) | Not Started | Unknown — no session evidence this session |
-| 🟢 | TU-E6 | G2 hard-stop, audit co-emit | Not Started | Done — self-audit bug found and fixed |
-| 🟡 | TU-E7 | C7 escalation emit | Not Started | Unknown — no session evidence either way |
-| 🔴 | TU-E8 | RAGAS harness + CI gate | Not Started | **Confirmed not started** — no golden Q&A set, no baseline |
+### academy-tutor (TU-E) — audit §2.3
 
-### academy-infra (IN-E, grouped)
+| RAG | Epic | Name | Audit classification |
+|---|---|---|---|
+| 🟢 | TU-E1 | Persona identity & corpus boundary | BUILT-MATCHES — charter + boundary gate live |
+| 🟢 | TU-E2 | 5-stage governance cycle | BUILT-MATCHES — full pipeline wired, proven live (audit stage delegated upstream) |
+| 🟢 | TU-E3 | G1 JWT consumption + C3 retrieval | BUILT-MATCHES — params match ADR P-003 D-B1 exactly |
+| 🟡 | TU-E4 | 6 style modes | BUILT-DEVIATES + **bug open** — 4/6 effective; registry naming exam/quiz vs exam-prep/quiz-me (AUDIT §3.6) |
+| 🟢 | TU-E5 | History (query_hash, DPDPA-clean) | BUILT-MATCHES — max(3) + hash-only storage |
+| 🟡 | TU-E6 | C4 audit substrate, G2 hard-stop | BUILT-MATCHES + **bug open** — `model` field hardcode (AUDIT §3.1), `audit_ref` non-UUID (AUDIT §3.3) |
+| 🟡 | TU-E7 | C7 escalation emit | BUILT-DEVIATES + **bug open** — escalation service dead code; G3 never fires (same root cause as AP-E5) |
+| 🟡 | TU-E8 | RAGAS harness + CI gate | BUILT-DEVIATES — golden seed authored (5 of N), no harness, no gate (#1 launch gap) |
 
-| RAG | Group | Name | PMO-Recorded | Session-Evidence |
-|---|---|---|---|---|
-| 🟡 | IN-E1/E2 | Deploy targets (5 planned) | Not Started | Partial — 3 of 5 live (LiteLLM, tutor, api on Fly Mumbai); Supabase managed outside this epic's CI; frontend/CF Workers untouched |
-| 🔴 | IN-E3–E7 | CI/CD, observability, RAGAS CI, ingest CI, E2E | Not Started | Confirmed not started — no CI beyond lint/build, no Langfuse/Metabase, no E2E harness |
-| 🔴 | IN-E8 | Pre-launch gates (AP-053, alert thresholds, academy-qa split) | Not Started | Confirmed not started; AP-053 open, no live student data has touched Bedrock/Mantle to date |
+### academy-infra (IN-E) — audit §2.4
 
-### academy-frontend (FE-E)
+| RAG | Epic | Name | Audit classification |
+|---|---|---|---|
+| 🔴 | IN-E1 | CI/CD platform & environments | ARCH-ONLY / PMO-ACCURATE — `.github/workflows` only `.gitkeep` |
+| 🔴 | IN-E2 | Deploy targets | ARCH-ONLY (mostly) — LiteLLM fly.toml only; api/tutor fly.toml live in their own repos |
+| 🔴 | IN-E3 | Secrets management | ARCH-ONLY — secrets ad hoc in ~/.secrets |
+| 🟡 | IN-E4 | Ingest CI wiring & gated swap | BUILT-DEVIATES — MANIFEST + ingest pipeline exist per PL-E4; no CI wiring, no swap mechanism |
+| 🔴 | IN-E5 | Observability stack | ARCH-ONLY — Langfuse/Metabase/Grafana absent |
+| 🔴 | IN-E6 | Swagger + contract tests + E2E | ARCH-ONLY (in wrong repo) — contract tests exist in academy-api; no infra-hosted E2E |
+| 🔴 | IN-E7 | RAGAS CI gate | ARCH-ONLY — blocked on AP-045 |
+| 🔴 | IN-E8 | Pre-launch gates | ARCH-ONLY — AP-053 open, alert thresholds unset, academy-qa deferred |
 
-| RAG | Epic | Name | PMO-Recorded | Session-Evidence |
-|---|---|---|---|---|
-| 🔴 | FE-E1–E8 | App shell, routing, 11 surfaces, design system, API integration | Not Started | **Not started — agrees with PMO.** Zero session activity across AP-S1–S3. Known drift risk: stubs expect richer shapes than the real API now returns |
+### academy-frontend (FE-E) — audit §2.5
 
-## §4 — Launch-Blocking / Highest-Leverage Gaps (all 🔴 or 🟡-with-teeth)
+| RAG | Epic | Name | Audit classification |
+|---|---|---|---|
+| 🟡 | FE-E1 | App shell & stack | BUILT-DEVIATES — React 19 + TanStack exist; two diverged checkouts (31 vs 32 routes) |
+| 🟡 | FE-E2 | Auth/tenant session | BUILT-DEVIATES — onboarding raw fetch + token; auth isolation unverified |
+| 🟡 | FE-E3 | Contract consumption layer | BUILT-DEVIATES — hand-typed `contracts.ts` (4 GET), no SSOT client |
+| 🟡 | FE-E4 | Core learning surfaces | BUILT-DEVIATES — surfaces exist; lesson system only in one checkout |
+| 🟡 | FE-E5 | Governance-UI rendering | BUILT-DEVIATES — citation/abstention components exist but not on `/tutor` (mock) |
+| 🟡 | FE-E6 | Tutor chat + style selector | BUILT-DEVIATES — `tutor.tsx` is mock; StyleModeSelector broken import |
+| 🟡 | FE-E7 | Assessment/mentor surfaces | BUILT-DEVIATES — assessor/admin routes exist; mentor escalation UI ARCH-ONLY (AP-054) |
+| 🔴 | FE-E8 | Accessibility & mobile | ARCH-ONLY / PMO-ACCURATE — not verified |
 
-1. 🔴 **PL-E4 — curriculum ingestion pipeline does not exist.** No curriculum content is
-   in the pgvector index; only seed/test fixtures. Nothing else matters if there's
-   nothing to teach from. Highest-leverage red on the board.
-2. 🔴 **AP-053 — Bedrock DPA, LAUNCH-BLOCKING per ADR P-001.** Confirmed clean as of
-   2026-08-12 (mock data only to date); still an open legal/counsel action.
-3. 🟡 **ADR P-001 deviation** — live Bedrock Mantle infra serves open-weight models, not
-   the locked Claude Sonnet/Haiku decision. Not a build gap — a canon-vs-reality gap.
-4. 🔴 **TU-E8 / AP-045 — no RAGAS baseline, no golden Q&A set.**
-5. 🔴 **academy-frontend — genuinely at zero,** all 8 epics.
-6. 🟡 **PMO reconciliation itself** — until the 5 source PMOs are updated, every Amber
-   row above stays Amber by default (no evidence ≠ no work — it means no visibility).
+## §4 — Launch-Blocking / Highest-Leverage Gaps (audit §5 ranked)
+
+1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate + golden-set completeness.** No harness, no
+   gate; golden seed is only 5 cases. P-003 D-C1 launch gate cannot run. **Blocking.**
+2. 🔴 **AP-053 — Bedrock DPA, LAUNCH-BLOCKING.** No real student data to the LLM until
+   executed. Confirmed clean to date (mock data only). **Blocking.**
+3. 🔴 **academy-frontend divergence + governance UI not live** (FE-E5/FE-E6) — `/tutor` is
+   mock, citation chips not on the chat surface; two-diverged-checkouts needs a canonical
+   decision before FE-E hours mean anything (flagged on [[PMO-academy-frontend-v1.0]]).
+   **Blocking for product.**
+4. 🟡 **Relay G3 escalation never fires** (AUDIT §3.2) — groundable abstentions never reach
+   a human mentor; violates Blueprint D5. Tracked as AP-E5-S1-T-BUG1.
+5. 🔴 **academy-infra near-empty** (IN-E1/E2/E5) — no CI/CD, no observability, no secrets
+   management; everything deploys ad-hoc.
+6. 🟡 **C6 command lane (PL-E6) unimplemented** — `command_read_log` table exists, no lane;
+   governance proof-surface blocked.
+7. 🟡 **C4 audit-ledger truthfulness** (AUDIT §3.1/§3.3) — tutor reports a model it didn't
+   use; `audit_ref` non-UUID. Tracked as TU-E6-S1-T-BUG1/T-BUG2.
+8. 🟡 **Style modes 4-of-6 effective** (TU-E4, AUDIT §3.6) — per-mode faithfulness gate
+   untestable for 2 modes until fixed. Tracked as TU-E4-S1-T-BUG1.
+9. 🟡 **schema.sql legacy drift** in academy-api (AUDIT §3.4) — a new engineer following the
+   repo's own scripts rebuilds a wrong schema. Tracked as AP-E8-S3-T-BUG1.
+10. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
+    `current_student_id` absent live (8 of 11 helpers). **PROPOSAL-flagged** on
+    [[PMO-academy-platform-v1.0]] PL-E8-S6 — amend spec to implemented set; no direct edit.
+11. 🟡 **7 curriculum files fail CAS v1.2** including a `locked` G2 canon — content-compliance
+    debt (audit §4).
 
 ## §5 — Immediate Next Actions
 
-1. Full reconciliation pass on all 5 PMOs against actual git/deploy state — converts
-   Amber-by-default rows to their true color and removes the dual-column dependency.
-2. Open PL-E4 as its own build epic.
-3. Resolve the ADR P-001 deviation.
-4. Re-run this dashboard after (1) and (2) — expect Amber count to drop sharply either
-   way (reconciliation should split most Ambers into confirmed Green or confirmed Red).
+1. ~~Full reconciliation pass on all 5 PMOs~~ — **DONE 2026-08-12** (this packet); PMO
+   `Status` columns now audit-aligned.
+2. Resolve the ADR P-001 deviation (canon-vs-reality: Bedrock Mantle serves open-weight
+   models, not locked Claude).
+3. Open the bug tasks raised in this reconciliation as build work: AP-E5-S1-T-BUG1 (G3),
+   TU-E4-S1-T-BUG1 (style modes), TU-E6-S1-T-BUG1/T-BUG2 (model/audit_ref),
+   AP-E8-S3-T-BUG1 (schema.sql).
+4. Route the SPEC-DM-001 §4.2 RLS-helper PROPOSAL (PL-E8-S6) to Strategy.
+5. Make the canonical-checkout decision for academy-frontend (blocking prerequisite).
+6. Re-run this dashboard after (2)–(5) — expect Amber to split into confirmed Green/Red.
 
 ---
 
@@ -177,5 +217,6 @@ read on their own.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-08-12 | Reconcile against FULL-STACK-AUDIT-2026-08-12.md as sole ground truth. Replaced §0 RAG with four-state model (Green=Done, Amber=Done(bug open)/Built-not-aligned, Red=Not Started); recomputed totals: 12 Green / 20 Amber / 8 Red / 40 (infra granularity 3→8 per audit). §3 tables now carry the audit's per-epic classification instead of PMO-Recorded/Session-Evidence. §1 superseded-rationale kept for history. §4 gaps now map to audit §5 ranking + new bug-task refs. §5 marks the PMO reconciliation DONE. Note: Green count did not rise vs v1.1 (12) because the strict model moves confirmed-deviation epics (AP-E5/E6, TU-E4/E6/E7) out of Green to Amber — the shift is truthfulness, not regression. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | Added §0 RAG Status Dashboard (overall + per-repo, with visual scan strings and % Green) per AG request. RAG coded against Session-Evidence, not the stale PMO-Recorded column — explicit rationale in §1. Added RAG column to every epic table in §3. No change to underlying epic/story scope or source-PMO citations. | ctopod (Engineering) |
 | v1.0 | 2026-08-12 | Initial authoring, built on the Edu-OS R33 pattern. Rolls up all 5 per-repo PMOs against AP-S1–S3 session evidence; introduces the PMO-Recorded / Session-Evidence dual-column model. Identifies PL-E4 (curriculum ingestion) as the top-ranked gap. | ctopod (Engineering) |
