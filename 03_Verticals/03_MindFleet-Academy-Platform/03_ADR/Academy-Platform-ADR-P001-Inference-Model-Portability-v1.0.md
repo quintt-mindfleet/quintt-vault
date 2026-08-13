@@ -2,9 +2,9 @@
 title: "Academy Platform ADR P-001 — Inference Model Portability"
 type: vertical-adr
 status: locked
-version: v1.0.1
+version: v1.0.2
 canon_version: v1.0
-last_updated: 2026-06-01
+last_updated: 2026-08-10
 locked_date: 2026-06-01
 owner: Anand Ganesan (Founder & MD)
 co_authors:
@@ -90,14 +90,16 @@ Three considerations make Bedrock-Claude (Sonnet-tier, Mumbai ap-south-1) the Ph
 
 The Academy Tutor is outside §1.2's operative scope; no deviation framing is needed or appropriate. The LiteLLM gateway ensures the voluntary sovereignty destination (self-hosted open-source inference) is achievable via a configuration change when Phase 2 GPU infrastructure is available.
 
+**Residency clarification (v1.0.2):** The DPDPA in-region requirement this ADR satisfies was always "in-region inference," not literally on-prem hardware. Fly Mumbai (bom) satisfies this identically to on-prem — governance intent (Bedrock creds never exposed to app code, in-region inference) is unchanged.
+
 ---
 
 ## Decision
 
 | Component | Phase 1 Decision | Phase 2+ Destination |
 |---|---|---|
-| **Inference backend** | AWS Bedrock, Mumbai (ap-south-1) — Claude Sonnet-tier (generation), Claude Haiku-tier (cost-optimised paths) | Self-hosted open-source model (e.g., Llama-class equivalent), timed to Phase 2 GPU infrastructure availability |
-| **AI gateway** | LiteLLM (self-hosted) — all model calls route through LiteLLM; no direct Bedrock calls from application code | LiteLLM (unchanged) — swap is a gateway config change only |
+| **Inference backend** | AWS Bedrock, Mumbai (ap-south-1) — Claude Sonnet-tier (generation), Claude Haiku-tier (cost-optimised paths) | Self-hosted open-source model — destination UNASSIGNED pending a future hardware decision. Mac Mini Pro is no longer the implicit target; this ADR does not name a replacement. Flag for a future amendment when Phase 2 infra is actually scoped. |
+| **AI gateway** | LiteLLM (self-hosted) — deployed on Fly.io Mumbai (bom), org 'personal', alongside academy-api/academy-tutor per standard Fly deploy target set. PERMANENT — not interim. On-prem experimental track (Mac Mini Pro) formally closed, superseded. All model calls route through LiteLLM; no direct Bedrock calls from application code | LiteLLM (unchanged) — swap is a gateway config change only |
 | **Embedding model** | nomic-embed-text v1.5, self-hosted (existing Mac Mini Pro per AI-ML-Infra §2.1) | nomic-embed-text v1.5 (unchanged — vault-wide consistency) |
 | **Model swap gate** | Eval-equivalence on golden Q&A set (faithfulness ≥ 0.9) + Founder approval before any swap | — |
 
@@ -109,7 +111,7 @@ The Academy Tutor is outside §1.2's operative scope; no deviation framing is ne
 Academy Tutor Query
       │
       ▼
-LiteLLM Gateway (self-hosted)
+LiteLLM Gateway (self-hosted · Fly.io Mumbai, bom)
   ├─ Phase 1: → AWS Bedrock Mumbai (ap-south-1)
   │               Claude Sonnet / Haiku
   │               No prompt logging · No training
@@ -249,6 +251,7 @@ Every model call logged per Blueprint §4.3 audit substrate:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-08-10 | LiteLLM hosting formalized as Fly Mumbai (bom), permanent — supersedes on-prem/Mac Mini Pro track (closed, not deferred). Phase 2 self-hosted inference destination now explicitly unassigned pending future hardware decision; Mac Mini Pro no longer implicit target; no replacement named. Founder ruling 2026-08-10. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-01 | **Locked.** Founder solo-approved 2026-06-01. Claude gate-review passed: FIX-1 PATH 1 — §1.2 scoped to MFQ persona pods (verbatim), Academy Tutor out of scope, Bedrock PERMITTED (not an exception); FIX-2 nomic adopted by Founder commission (§2.1 does not literally reach pgvector corpus; adoption framing); FIX-3 Bedrock DPA = Phase-1 Launch Gate (Phase 1 blocked until DPA executed); FIX-4 §3.4 corpus-derivation principle extended to third corpus (P-002). Mano engineering co-review deferred — solo-approval operating reality; logged here per COP. Queued canon follow-ups Q-1..Q-4 recorded in ADR notes; not yet executed. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-02 | Gate-review fixes (Step-3.1.B-REVISE): FIX-1 — verbatim §1.2 operative clause quoted; PATH 1 taken (§1.2 binds MFQ persona pods only; Academy Tutor is outside scope; Bedrock PERMITTED — not an exception); all "waypoint exception" language removed; NOTE-B rewritten. FIX-2 — NOTE-A rewritten: Tutor ADOPTS §2.1 standard by Founder commission (§2.1 does not literally reach pgvector corpus; adoption framing replaces "extends binding"). FIX-3 — Bedrock DPA elevated from Open item to Launch Gate in Consequences (Phase 1 blocked until DPA executed). Queued follow-ups (AI-ML-Infra §2.1 amendment, §3.4 amendment, Corpus Boundary doc) recorded but not executed here. Status: draft. | Founder via Cowork (build-governance engine) |
 | v1.0 | 2026-06-02 | Initial draft. Establishes inference model portability architecture: Bedrock-Claude Mumbai (Phase 1), LiteLLM gateway (all phases), nomic-embed-text v1.5 (all phases), self-hosted open-source destination (Phase 2+). Claim-trace against Blueprint D3, AI-ML-Infra §2.1, Multi-Model-Hybrid-LCM §1.2, AIGF §2.2. Awaiting Mano co-review + Founder approval. | Founder via Cowork (build-governance engine) |
