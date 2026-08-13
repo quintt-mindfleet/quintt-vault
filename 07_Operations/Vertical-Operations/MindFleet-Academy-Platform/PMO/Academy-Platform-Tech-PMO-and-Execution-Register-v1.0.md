@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.5
+version: v1.6
 last_updated: 2026-08-12
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -50,10 +50,10 @@ the four-state model — nothing is inferred, nothing is guessed.
 
 | | 🟢 Green | 🟡 Amber | 🔴 Red | Total | % Green |
 |---|---|---|---|---|---|
-| **MAP vertical** | **17** | **15** | **8** | **40** | **43%** |
+| **MAP vertical** | **19** | **13** | **8** | **40** | **48%** |
 
 ```
-🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
+🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
 ```
 
 ### By repo
@@ -62,7 +62,7 @@ the four-state model — nothing is inferred, nothing is guessed.
 |---|---|---|---|---|---|---|
 | academy-api | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
 | academy-tutor | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
-| academy-platform | 3 | 5 | 0 | 8 | 38% | 🟢🟢🟢🟡🟡🟡🟡🟡 |
+| academy-platform | 5 | 3 | 0 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🟡 |
 | academy-infra | 0 | 1 | 7 | 8 | 0% | 🟡🔴🔴🔴🔴🔴🔴🔴 |
 | academy-frontend | 0 | 7 | 1 | 8 | 0% | 🟡🟡🟡🟡🟡🟡🟡🔴 |
 
@@ -130,12 +130,20 @@ No infra dependency. **Phase 1 est. revised: 20–28h (was 15–20h) — AP-E5-S
 
 | Item | Note | Status |
 |---|---|---|
-| PL-E5 contracts codegen + conformance test | **Blocks Phase 8 FE-E3 — do not defer** | Open |
-| PL-E6 command lane (C6) | Independent | Open |
-| PL-E4 leakage-grep + swap scripts | Script authoring only — automated CI trigger is Phase 3, not this | Open |
-| AP-045 golden set expansion beyond 5 cases | Curriculum-ops content work — start in parallel, no eng blocker | Open |
+| PL-E5 contracts codegen + conformance test | **Blocks Phase 8 FE-E3 — do not defer** | ✅ Closed 2026-08-12 — SSOT consolidated (10 paths), codegen + real consumption, conformance script drift-tested (commits 84af166/72dd443) |
+| PL-E6 command lane (C6) | Independent | ✅ Closed 2026-08-12 — G5 self-audit live-verified (commit dae2ace); Founder sign-off pending (see §4) |
+| PL-E4 leakage-grep + swap scripts | Script authoring only — automated CI trigger is Phase 3, not this | ✅ Closed 2026-08-12 — scripts authored+tested (commit 7eb8aa8); CI wiring = Phase 3/IN-E4 |
+| AP-045 golden set expansion beyond 5 cases | Curriculum-ops content work — start in parallel, no eng blocker | ✅ Closed 2026-08-12 — 32 cases, 100% chapter coverage (30/30), live-verified (commits 2ea0c61/025c1db) |
 
 Est. 30–40h.
+
+> **Phase 2 complete 2026-08-12.** All four items closed with evidence (commit SHAs above). Next: Phase 3 — Infra foundation (IN-E1/IN-E3 first).
+
+> **Standing note — golden-set chunk-ID drift risk:** any re-ingest that changes chunk
+> boundaries can invalidate golden-set citations silently (confirmed empirically 2026-08-12
+> — 3/58 IDs drifted from a single re-ingest). TU-E8's harness build (Phase 4) must validate
+> `verified_citation_chunks` resolve against the live index as a pre-check, not assume they
+> are static.
 
 ### Phase 3 — Infra foundation (sequential: IN-E1/IN-E3 first)
 
@@ -247,11 +255,11 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 | 🟢 | PL-E1 | Repo Scaffold & Dev Environment | BUILT-MATCHES — scaffold exists |
 | 🟢 | PL-E2 | Core migrations 0001–0005 | BUILT-MATCHES — live on hosted Supabase |
 | 🟡 | PL-E3 | Extended migrations 0006–0010 | BUILT-DEVIATES — shipped 0006–0029; assessor in 0026–29 not 0008 (reasonable numbering drift) |
-| 🟡 | PL-E4 | Vector store + corpus ingest + swap + leakage-grep | BUILT-MATCHES (pipeline live, 47 files → 1253 chunks) + BUILT-DEVIATES (no leakage-grep hook, no swap) |
-| 🟡 | PL-E5 | `@academy/contracts` + codegen + CI drift | BUILT-DEVIATES — types exist (JSON Schema), no codegen/conformance test |
-| 🟡 | PL-E6 | Command-lane isolation + G5 verification | BUILT-DEVIATES — `command_read_log` table only, no ro lane/role (C6 gap) |
+| 🟡 | PL-E4 | Vector store + corpus ingest + swap + leakage-grep | BUILT-MATCHES (pipeline live, 47 files → 1150 chunks; scaffold-skip + orphan-prune hardening) + partial (leakage-grep/swap scripts authored+tested; automated CI trigger remains Phase 3/IN-E4 — epic not Green until both halves land) |
+| 🟢 | PL-E5 | `@academy/contracts` + codegen + CI drift | BUILT-MATCHES — SSOT consolidated (10 paths), codegen wired + real consumption, conformance script drift-tested (commits 84af166/72dd443) |
+| 🟢 | PL-E6 | Command-lane isolation + G5 verification | BUILT-MATCHES — G5 self-audit via command_lane_query (SECURITY DEFINER), 0 leaks + every read logged, SPEC §10 column shape (commit dae2ace) |
 | 🟢 | PL-E7 | Audit substrate + G2 hard-stop + C4 co-emit | BUILT-MATCHES — audit_log + immutability trigger + system_errors live |
-| 🟡 | PL-E8 | Open gates (AP-048/049/053, AP-045, launch) | Partial — golden seed 5/N authored (AP-045); runbook/amendment/DPA/checklist red; DPA external |
+| 🟡 | PL-E8 | Open gates (AP-048/049/053, AP-045, launch) | Partial — golden seed 32/N, 100% chapter coverage (AP-045 content done); runbook/amendment/DPA/checklist red; DPA external |
 
 ### academy-api (AP-E) — audit §2.2
 
@@ -307,8 +315,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 ## §4 — Launch-Blocking / Highest-Leverage Gaps (audit §5 ranked)
 
-1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate + golden-set completeness.** No harness, no
-   gate; golden seed is only 5 cases. P-003 D-C1 launch gate cannot run. **Blocking.**
+1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate.** Golden-set content is now COMPLETE (32 cases, 100% chapter coverage, 2026-08-12), but the RAGAS harness + CI gate still do not exist. P-003 D-C1 launch gate cannot run. **Blocking (harness is Phase 4, not case authoring).**
 2. 🔴 **AP-053 — Bedrock DPA, LAUNCH-BLOCKING.** No real student data to the LLM until
    executed. Confirmed clean to date (mock data only). **Blocking.**
 3. 🔴 **academy-frontend divergence + governance UI not live** (FE-E5/FE-E6) — `/tutor` is
@@ -317,13 +324,14 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
    **Blocking for product.**
 4. 🔴 **academy-infra near-empty** (IN-E1/E2/E5) — no CI/CD, no observability, no secrets
    management; everything deploys ad-hoc.
-5. 🟡 **C6 command lane (PL-E6) unimplemented** — `command_read_log` table exists, no lane;
-   governance proof-surface blocked.
-6. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
+5. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
    `current_student_id` absent live (8 of 11 helpers). **PROPOSAL-flagged** on
    [[PMO-academy-platform-v1.0]] PL-E8-S6 — amend spec to implemented set; no direct edit.
-7. 🟡 **7 curriculum files fail CAS v1.2** including a `locked` G2 canon — content-compliance
+6. 🟡 **7 curriculum files fail CAS v1.2** including a `locked` G2 canon — content-compliance
    debt (audit §4).
+7. 🟡 **G5 Founder sign-off not yet recorded** — command lane is built + live-verified (0
+   leaks, every read logged), but SPEC-DM-001 §10 requires explicit Founder acknowledgment
+   of the test results (PL-E6-S3-T3).
 
 **Closed (historical):**
 - ✅ **Relay G3 escalation never fires** (AUDIT §3.2) — groundable abstentions never reached a
@@ -342,6 +350,11 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
   legacy mock deleted; init-db/init-test-db derive from migration chain (0001-0031) (commit
   15cac3f). (AP-E8 epic stays Amber — other gaps remain: rate-limiting proposal unratified,
   OpenAPI CI lane absent.)
+- ✅ **C6 command lane (PL-E6) unimplemented** (AUDIT §2.1) — `command_read_log` table existed
+  with no lane. **CLOSED 2026-08-12** — G5 self-audit via SECURITY DEFINER command_lane_query()
+  (only read path; direct view SELECT revoked); live-verified 0 base-table leaks + every read
+  logged; SPEC §10 column shape aligned (commit dae2ace). Remaining: Founder sign-off (see
+  open item 7).
 
 ## §5 — Immediate Next Actions
 
@@ -362,6 +375,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.6 | 2026-08-12 | **Phase 2 complete (all 4 items).** PL-E5 + PL-E6 Amber→Green → 19 Green / 13 Amber / 8 Red / 40 (48%). By-repo: platform 3→5/3 (63%), api/tutor unchanged. §0.5 Phase 2: PL-E5 (SSOT+codegen+conformance, 84af166/72dd443), PL-E6 (G5 self-audit, dae2ace), PL-E4 scripts (7eb8aa8), AP-045 (32 cases/100% coverage, 2ea0c61/025c1db) → ✅ Closed + closing note ("Next: Phase 3"). New standing note added to §0.5: golden-set chunk-ID drift risk — harness must validate verified_citation_chunks against live index as pre-check. §4: item 5 (C6 command lane) moved to Closed(historical); item 1 updated (golden content done, harness is the blocker); added open item 7 (G5 Founder sign-off pending). | ctopod (Engineering) |
 | v1.5 | 2026-08-12 | **Phase 1 closure (5 of 6).** TU-E6 + TU-E4 Amber→Green → 17 Green / 15 Amber / 8 Red / 40 (43%). By-repo: api 7/1 (88%, E7 was already Green — corrected from prior 6/2 undercount), tutor 7/1 (88%), platform unchanged. §0.5 Phase 1: TU-E6-S1-T-BUG1/BUG2, TU-E4-S1-T-BUG1, AP-E8-S3-T-BUG1 → ✅ Closed with evidence refs; PL-E3 migration-numbering doc correction stays Open (explicitly deferred, reference-only zone — Phase 1 NOT fully closed). §4: C4 ledger truthfulness, style modes, schema.sql drift moved from open list to Closed (historical); renumbered. | ctopod (Engineering) |
 | v1.4 | 2026-08-12 | **AP-E5-S1-T-BUG1 CLOSED.** RAG recompute: AP-E5/AP-E6/TU-E7 Amber→Green → 15 Green / 17 Amber / 8 Red / 40 (38%). By-repo: api 6/8 (75%), tutor 5/8 (63%), platform unchanged. §0.5 Phase 1: Relay G3 reason-code fix → ✅ Closed (first Phase 1 item closed, row kept as completed work). New standing-rule callout added to §0.5: "verify live, not committed" — explicit deploy-version check required before any live-behavior test (precondition for a live test meaning anything). §4: item 4 (Relay G3 escalation never fires) moved from open list to Closed note (historical record), renumbered 5–11→5–10. | ctopod (Engineering) |
 | v1.3 | 2026-08-12 | §0.5 Phase 1 revision: Relay G3 reason-code fix (AP-E5-S1-T-BUG1) status → "In Progress — 1 of 2 fixes landed, schema migration pending" (escalation_queue schema divergence found live, AUDIT-informed). Phase 1 estimate revised 15–20h → 20–28h. | ctopod (Engineering) |
