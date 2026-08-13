@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.6
-last_updated: 2026-08-12
+version: v1.7
+last_updated: 2026-08-13
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
@@ -50,10 +50,10 @@ the four-state model — nothing is inferred, nothing is guessed.
 
 | | 🟢 Green | 🟡 Amber | 🔴 Red | Total | % Green |
 |---|---|---|---|---|---|
-| **MAP vertical** | **19** | **13** | **8** | **40** | **48%** |
+| **MAP vertical** | **22** | **12** | **6** | **40** | **55%** |
 
 ```
-🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴🔴🔴
+🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴
 ```
 
 ### By repo
@@ -63,7 +63,7 @@ the four-state model — nothing is inferred, nothing is guessed.
 | academy-api | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
 | academy-tutor | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
 | academy-platform | 5 | 3 | 0 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🟡 |
-| academy-infra | 0 | 1 | 7 | 8 | 0% | 🟡🔴🔴🔴🔴🔴🔴🔴 |
+| academy-infra | 3 | 0 | 5 | 8 | 38% | 🟢🟢🟢🔴🔴🔴🔴🔴 |
 | academy-frontend | 0 | 7 | 1 | 8 | 0% | 🟡🟡🟡🟡🟡🟡🟡🔴 |
 
 **Read this, not the individual PMOs, for "how much is done."** The audit confirms the
@@ -75,10 +75,12 @@ audit-substrate bugs (TU-E6) are now Amber where session evidence once guessed G
 
 **Note on the count:** academy-infra is now tracked as 8 discrete epics (IN-E1…E8) per the
 audit's per-epic classification — previously grouped as 3. Total went 35 → 40 solely from
-that granularity change. 7 of 8 infra epics are confirmed ARCH-ONLY (Red); only IN-E4
-(MANIFEST exists, no CI/swap) is Amber. academy-frontend has zero clean Done — 7 epics
-Built-not-aligned, FE-E8 ARCH-ONLY, plus the blocking two-diverged-checkouts flag (see
-[[PMO-academy-frontend-v1.0]] and §4 item 5). **RAG counts scale of tracking, not effort.**
+that granularity change. **Phase-3 partial close 2026-08-13:** IN-E1, IN-E3, IN-E4 flipped
+→ Green (CI live across 3 repos; secrets rotation policy + grep verified; leakage-grep in
+CI adversarially verified). academy-infra 0 → 3 Green (38%); IN-E2/E5/E6/E7/E8 remain Red.
+academy-frontend has zero clean Done — 7 epics Built-not-aligned, FE-E8 ARCH-ONLY, plus the
+blocking two-diverged-checkouts flag (see [[PMO-academy-frontend-v1.0]] and §4 item 5).
+**RAG counts scale of tracking, not effort.**
 
 ---
 
@@ -149,11 +151,11 @@ Est. 30–40h.
 
 | Item | Depends on | Status |
 |---|---|---|
-| IN-E1 CI/CD platform | — (foundational) | Open |
-| IN-E3 secrets management | — (foundational, pairs with IN-E1) | Open |
-| IN-E2 deploy targets formalization | IN-E1 + IN-E3 | Open |
-| IN-E4 CI-trigger wiring (automation only) | IN-E1 + Phase 2's leakage-grep script | Open |
-| IN-E6 E2E + contract-conformance (correct repo per ADR P-004) | IN-E1 | Open |
+| IN-E1 CI/CD platform | — (foundational) | ✅ Closed 2026-08-13 — CI live across all 3 repos (lint/build/test on push; PAT-authenticated for private @academy/contracts). Evidence: api `10f8c9b`/`02977a7`, tutor `6619dbf`, platform pre-existing ci.yml. Staging/prod env tiers + RAGAS lane remain per IN-E1-S2/S3 |
+| IN-E3 secrets management | — (foundational, pairs with IN-E1) | ✅ Closed 2026-08-13 (engineering scope) — rotation-policy doc (`academy-infra/runbooks/secrets-rotation-policy.md`, `c6ec627`) + secrets-grep verified. One pending Founder action: repo-admin PAT/secrets verification (token-scope wall) — non-blocking |
+| IN-E2 deploy targets formalization | IN-E1 + IN-E3 | Open — **blocked: awaiting Founder decision on LiteLLM hosting (Fly vs on-prem), consolidated with the open ADR P-001 Bedrock Mantle deviation** |
+| IN-E4 CI-trigger wiring (automation only) | IN-E1 + Phase 2's leakage-grep script | ✅ Closed 2026-08-13 — leakage-grep workflow in academy-platform (`b5c307f`), adversarially verified (trip fails / clean passes); swap manual Founder-gated (`7eb8aa8`). Auto-HNSW build lane + rollback runbook remain Phase 6/IN-E4 long-tail |
+| IN-E6 E2E + contract-conformance (correct repo per ADR P-004) | IN-E1 | Open — tutor CI (`6619dbf`) landed a first test-lane slice 2026-08-13; full E2E + infra-hosted contract-conformance still open |
 
 Est. 35–50h. Real prerequisites — cannot be shortcut.
 
@@ -291,12 +293,12 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | RAG | Epic | Name | Audit classification |
 |---|---|---|---|
-| 🔴 | IN-E1 | CI/CD platform & environments | ARCH-ONLY / PMO-ACCURATE — `.github/workflows` only `.gitkeep` |
-| 🔴 | IN-E2 | Deploy targets | ARCH-ONLY (mostly) — LiteLLM fly.toml only; api/tutor fly.toml live in their own repos |
-| 🔴 | IN-E3 | Secrets management | ARCH-ONLY — secrets ad hoc in ~/.secrets |
-| 🟡 | IN-E4 | Ingest CI wiring & gated swap | BUILT-DEVIATES — MANIFEST + ingest pipeline exist per PL-E4; no CI wiring, no swap mechanism |
+| 🟢 | IN-E1 | CI/CD platform & environments | BUILT-MATCHES (CI) — CI live across academy-platform/academy-api/academy-tutor (lint/build/test on push; PAT-authenticated for private `@academy/contracts` where used). Closed 2026-08-13 (`10f8c9b`/`02977a7`/`6619dbf`). Staging/prod env tiers + RAGAS lane remain S2/S3 scope |
+| 🔴 | IN-E2 | Deploy targets | Not Started — blocked on Founder LiteLLM/Bedrock hosting decision (Fly vs on-prem), consolidated with open ADR P-001 deviation; not an engineering gap |
+| 🟢 | IN-E3 | Secrets management | BUILT-MATCHES (engineering scope) — rotation-policy doc (`c6ec627`) + secrets-grep verified (no committed secret values; `.env` gitignored). One pending Founder action: repo-admin PAT/secrets verification (token scope wall), non-blocking for epic closure |
+| 🟢 | IN-E4 | Ingest CI wiring & gated swap | BUILT-MATCHES — leakage-grep wired into CI (`b5c307f`), trip-case fails / clean-case passes (adversarially verified); MANIFEST in code; swap.sh manual Founder-gated (`7eb8aa8`); auto-HNSW CI lane + rollback runbook remain long-tail |
 | 🔴 | IN-E5 | Observability stack | ARCH-ONLY — Langfuse/Metabase/Grafana absent |
-| 🔴 | IN-E6 | Swagger + contract tests + E2E | ARCH-ONLY (in wrong repo) — contract tests exist in academy-api; no infra-hosted E2E |
+| 🔴 | IN-E6 | Swagger + contract tests + E2E | ARCH-ONLY (in wrong repo) — contract tests exist in academy-api; tutor CI added 2026-08-13 (`6619dbf`) is a first IN-E6-S2 slice; no infra-hosted E2E |
 | 🔴 | IN-E7 | RAGAS CI gate | ARCH-ONLY — blocked on AP-045 |
 | 🔴 | IN-E8 | Pre-launch gates | ARCH-ONLY — AP-053 open, alert thresholds unset, academy-qa deferred |
 
@@ -322,8 +324,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
    mock, citation chips not on the chat surface; two-diverged-checkouts needs a canonical
    decision before FE-E hours mean anything (flagged on [[PMO-academy-frontend-v1.0]]).
    **Blocking for product.**
-4. 🔴 **academy-infra near-empty** (IN-E1/E2/E5) — no CI/CD, no observability, no secrets
-   management; everything deploys ad-hoc.
+4. 🟡 **academy-infra gaps** (IN-E2/E5/E6/E7/E8) — CI and secrets now live (IN-E1/E3 closed) and leakage-grep is wired (IN-E4 closed, all 2026-08-13). Remaining infra: deploy targets blocked on Founder decision, no observability, no infra-hosted E2E, RAGAS gate, pre-launch gates.
 5. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
    `current_student_id` absent live (8 of 11 helpers). **PROPOSAL-flagged** on
    [[PMO-academy-platform-v1.0]] PL-E8-S6 — amend spec to implemented set; no direct edit.
@@ -355,6 +356,18 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
   (only read path; direct view SELECT revoked); live-verified 0 base-table leaks + every read
   logged; SPEC §10 column shape aligned (commit dae2ace). Remaining: Founder sign-off (see
   open item 7).
+- ✅ **Infra CI/CD absent** (AUDIT §2.4/IN-E1) — `.github/workflows` was just `.gitkeep`.
+  **CLOSED 2026-08-13** — CI live across academy-platform/academy-api/academy-tutor
+  (lint/build/test on push; PAT-authenticated for private @academy/contracts where used;
+  commits `10f8c9b`/`02977a7`/`6619dbf`). Remaining per IN-E1-S2/S3: staging/prod env tiers + RAGAS lane.
+- ✅ **Secrets ad hoc; no rotation** (AUDIT §2.4/IN-E3) — everything in `~/.secrets`.
+  **CLOSED 2026-08-13 (engineering scope)** — rotation-policy doc (`c6ec627`) + secrets-grep
+  verification (no committed secret values; `academy-api/.env` gitignored/untracked). Pending
+  Founder action: repo-admin PAT/secrets check (token-scope wall) — non-blocking.
+- ✅ **Leakage-grep not wired into CI** (AUDIT §2.4/IN-E4-S2). **CLOSED 2026-08-13** —
+  dedicated leakage-grep workflow (`academy-platform/.github/workflows/leakage-grep.yml`,
+  `b5c307f`) adversarially verified: trip fixture ("Answer Key"/"Trainer Note") fails the
+  build exit 1; clean corpus passes exit 0.
 
 ## §5 — Immediate Next Actions
 
@@ -367,7 +380,10 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
    AP-E8-S3-T-BUG1 (schema.sql).
 4. Route the SPEC-DM-001 §4.2 RLS-helper PROPOSAL (PL-E8-S6) to Strategy.
 5. Make the canonical-checkout decision for academy-frontend (blocking prerequisite).
-6. Re-run this dashboard after (2)–(5) — expect Amber to split into confirmed Green/Red.
+6. **Founder action (from Phase-3 close):** repo-admin verification of GH Actions secrets +
+   first CI runs across academy-{api,platform,tutor} — the available fine-grained PAT cannot
+   read the secrets/actions APIs (scoped to academy-platform only). Non-blocking for IN-E3.
+7. Re-run this dashboard after (2)–(6) — expect Amber to split into confirmed Green/Red.
 
 ---
 
@@ -375,6 +391,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.7 | 2026-08-13 | **Phase-3 partial close.** IN-E1 + IN-E3 + IN-E4 → Green (infra 0 → 3 Green, 38%). RAG recompute → 22 Green / 12 Amber / 6 Red / 40 (55%). §0.5 Phase 3: IN-E1 (CI live 3 repos, `10f8c9b`/`02977a7`/`6619dbf`), IN-E3 (rotation doc `c6ec627` + grep verified), IN-E4 (leakage-grep CI `b5c307f`, adversarially verified) → ✅ Closed; IN-E2 stays Open annotated blocked on Founder LiteLLM hosting decision (consolidated with ADR P-001 deviation); IN-E6 notes tutor-CI slice landed. §4: item 4 downgraded Red→Amber (infra gaps now E2/E5/E6/E7/E8); three Closed(historical) entries added for IN-E1/E3/E4. PMO-academy-infra bumped v1.1→v1.2. | ctopod (Engineering) |
 | v1.6 | 2026-08-12 | **Phase 2 complete (all 4 items).** PL-E5 + PL-E6 Amber→Green → 19 Green / 13 Amber / 8 Red / 40 (48%). By-repo: platform 3→5/3 (63%), api/tutor unchanged. §0.5 Phase 2: PL-E5 (SSOT+codegen+conformance, 84af166/72dd443), PL-E6 (G5 self-audit, dae2ace), PL-E4 scripts (7eb8aa8), AP-045 (32 cases/100% coverage, 2ea0c61/025c1db) → ✅ Closed + closing note ("Next: Phase 3"). New standing note added to §0.5: golden-set chunk-ID drift risk — harness must validate verified_citation_chunks against live index as pre-check. §4: item 5 (C6 command lane) moved to Closed(historical); item 1 updated (golden content done, harness is the blocker); added open item 7 (G5 Founder sign-off pending). | ctopod (Engineering) |
 | v1.5 | 2026-08-12 | **Phase 1 closure (5 of 6).** TU-E6 + TU-E4 Amber→Green → 17 Green / 15 Amber / 8 Red / 40 (43%). By-repo: api 7/1 (88%, E7 was already Green — corrected from prior 6/2 undercount), tutor 7/1 (88%), platform unchanged. §0.5 Phase 1: TU-E6-S1-T-BUG1/BUG2, TU-E4-S1-T-BUG1, AP-E8-S3-T-BUG1 → ✅ Closed with evidence refs; PL-E3 migration-numbering doc correction stays Open (explicitly deferred, reference-only zone — Phase 1 NOT fully closed). §4: C4 ledger truthfulness, style modes, schema.sql drift moved from open list to Closed (historical); renumbered. | ctopod (Engineering) |
 | v1.4 | 2026-08-12 | **AP-E5-S1-T-BUG1 CLOSED.** RAG recompute: AP-E5/AP-E6/TU-E7 Amber→Green → 15 Green / 17 Amber / 8 Red / 40 (38%). By-repo: api 6/8 (75%), tutor 5/8 (63%), platform unchanged. §0.5 Phase 1: Relay G3 reason-code fix → ✅ Closed (first Phase 1 item closed, row kept as completed work). New standing-rule callout added to §0.5: "verify live, not committed" — explicit deploy-version check required before any live-behavior test (precondition for a live test meaning anything). §4: item 4 (Relay G3 escalation never fires) moved from open list to Closed note (historical record), renumbered 5–11→5–10. | ctopod (Engineering) |

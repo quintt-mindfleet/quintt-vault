@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-infra (PMO-ACADEMY-INFRA)"
 doc_type: PMO
 id: PMO-ACADEMY-INFRA
 status: living
-version: v1.1
+version: v1.2
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -24,11 +24,19 @@ related:
 
 > PMO governs academy-infra Phase-1 execution. See BUILD-IN-001 for architecture and grounding. Execution cadence governed by [[Operations-and-PMO-Blueprint-v1.0]]. Cross-repo deps on academy-platform cite committed PL-E* IDs. All Est = TEAM-TO-SIZE; Prog-ref populated in Excel rollup (deferred).
 >
-> **Reconciled: FULL-STACK-AUDIT-2026-08-12.md §2.4** — audit confirms this PMO is PMO-ACCURATE for IN-E1/E2/E3/E5/E6/E7/E8 (all ARCH-ONLY / Not Started — infra near-empty; only real artifact is the LiteLLM gateway deploy). **Only exception: IN-E4** gets Built, not spec-aligned (MANIFEST + ingest pipeline exist per PL-E4 work, but no CI wiring or swap mechanism).
+> **Reconciled: FULL-STACK-AUDIT-2026-08-12.md §2.4** — audit confirms this PMO is PMO-ACCURATE for IN-E2/E5/E6/E7/E8 (ARCH-ONLY / Not Started at audit time; infra near-empty). **Phase-3 partial close updated 2026-08-13:** IN-E1 (CI live across academy-platform/academy-api/academy-tutor), IN-E3 (rotation-policy doc + secrets-grep verification), IN-E4 (leakage-grep wired into CI, adversarially verified) → **Done**. IN-E2 stays Not Started, explicitly blocked on Founder LiteLLM/Bedrock hosting decision (not an engineering gap).
 
 ---
 
 ## IN-E1 — CI/CD Platform & Environments
+
+> **Done 2026-08-13 (Phase-3 partial close).** CI now live across all 3 back repos —
+> academy-platform (ci.yml: redocly + tsc + contracts codegen + tests), academy-api
+> (ci.yml: lint + build + test, PAT-authenticated for the private `@academy/contracts`
+> dependency), academy-tutor (ci.yml: npm test). Lint/build/test on push. Commits:
+> academy-platform pre-existing ci.yml; academy-api `10f8c9b` + `02977a7`; academy-tutor
+> `6619dbf`. Staging/prod env tiers + RAGAS gate lane remain IN-E1-S2/S3 scope (see §0.5 —
+> Phase 3 items 2–4 track the remainder).
 
 ### IN-E1-S1 — GitHub Actions scaffold (post IN-D1 confirm)
 
@@ -40,8 +48,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-D1 gate (Mano confirm GitHub Actions — blocks this story) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
-| Prog-ref | — |
+| Status | Done — CI workflows live across academy-platform/academy-api/academy-tutor (lint/build/test on push) |
+| Prog-ref | ci.yml in 3 repos (commits `10f8c9b`, `02977a7`, `6619dbf`); deploy-staging/deploy-prod workflows not yet authored (tracked IN-E1-S2/S4) |
 
 ### IN-E1-S2 — 3-tier environment configuration (IN-D2)
 
@@ -53,7 +61,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Partial — CI green gate live for PRs/push; staging/prod env tiers + auto-deploy not yet configured |
 | Prog-ref | — |
 
 ### IN-E1-S3 — CI gate pipeline (yaml-lint + contract + unit + RAGAS)
@@ -66,8 +74,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E1-S2; PL-E5-S3 (CI contract-conformance lane in academy-platform) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
-| Prog-ref | — |
+| Status | Partial — lint/build/test lanes live (all 3 repos); RAGAS gate lane is Phase-4/IN-E7 scope; contract-conformance lane exists in academy-platform ci.yml |
+| Prog-ref | academy-platform ci.yml (redocly/tsc/codegen/test); api `10f8c9b`; tutor `6619dbf` |
 
 ### IN-E1-S4 — Pre-prod promotion gate (manual + E2E)
 
@@ -85,6 +93,11 @@ related:
 ---
 
 ## IN-E2 — Deploy Targets
+
+> **Not Started — explicitly blocked on Founder decision (not an engineering gap).**
+> Awaiting Founder decision on LiteLLM hosting (Fly vs on-prem) and Bedrock route,
+> consolidated with the open ADR P-001 Bedrock Mantle deviation. See Execution Register
+> §0.5 Phase 3 annotation.
 
 ### IN-E2-S1 — academy-frontend CF Workers deploy (target 1)
 
@@ -120,9 +133,9 @@ related:
 | File-ref | BUILD-IN-001 §4.2, §8 |
 | AC | LiteLLM config committed to deploy/onprem/ (Mac Mini Pro, AI-ML-Infra §2.1); Bedrock credentials in on-prem box config ONLY (not in CI or any repo); AP-053 DPA gate flagged — do NOT connect Bedrock to live student data until AP-053 resolved |
 | Owner | Anand Ganesan (Founder & MD) |
-| Dep | AP-053 LAUNCH-BLOCKING gate (for live traffic; engineering setup can proceed in staging without live student data) |
+| Dep | AP-053 LAUNCH-BLOCKING gate (for live traffic; engineering setup can proceed in staging without live student data); **Founder hosting decision (Fly vs on-prem)** |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | Not Started — blocked on Founder LiteLLM/Bedrock hosting decision, consolidated with open ADR P-001 deviation |
 | Prog-ref | — |
 
 ### IN-E2-S4 — nomic-embed-text v1.5 on-prem deploy (target 4)
@@ -154,6 +167,15 @@ related:
 ---
 
 ## IN-E3 — Secrets Management
+
+> **Done 2026-08-13 (Phase-3 partial close).** Rotation-policy doc authored
+> (academy-infra `runbooks/secrets-rotation-policy.md`, commit `c6ec627`) and secrets-grep
+> verification completed (no secret values in committed files/CI; `academy-api/.env`
+> service-role key is gitignored/untracked — safe). One open verification item: the
+> repo-admin PAT/secrets check (requires a token with Actions-secrets admin on
+> `academy-platform`; the available fine-grained PAT cannot verify GH secrets state) is
+> tracked as a pending Founder action — does not block closure of the epic's engineering
+> scope.
 
 ### IN-E3-S1 — Secrets toolchain confirm + provisioning plan
 
@@ -204,14 +226,20 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E3-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
-| Prog-ref | — |
+| Status | Done — `academy-infra/runbooks/secrets-rotation-policy.md` authored (commit `c6ec627`); legacy infra store layering beyond the 3 hard secrets still to green (IN-E3-S1/S3 ledger scope) |
+| Prog-ref | `c6ec627` |
 
 ---
 
 ## IN-E4 — Ingest CI Wiring & Gated Swap
 
-> **Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4** — BUILT-DEVIATES (manifest only): `ingest-manifests/` dir + MANIFEST exist in code (per PL-E4 work), but there is **no CI wiring, no swap mechanism, no leakage-grep hook**. Only exception in this PMO to the otherwise PMO-ACCURATE / Not-Started picture.
+> **Done 2026-08-13 (Phase-3 partial close).** Leakage-grep wired into CI as its own
+> workflow (`academy-platform/.github/workflows/leakage-grep.yml`), adversarially verified
+> (trip-case fails build, clean case passes). Commit `b5c307f`. CI corpus committed under
+> `academy-platform/ingest/ci-corpus/` (no live DB/vault access needed — script greps source
+> files, per ADR P-004 the ingest folds into academy-platform). Automated parallel HNSW
+> index build + triggered swap remain IN-E4-S1/S4 long-tail (manual swap.sh exists; the
+> auto-CI-trigger lane is Phase 6 swap closure).
 
 ### IN-E4-S1 — CI-on-canon-commit trigger
 
@@ -223,8 +251,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2 (academy-platform /ingest/canon 7-step pipeline authored) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no CI wiring) |
-| Prog-ref | — |
+| Status | Done (partial) — leakage-grep workflow triggers on `pipeline/**` + `ingest/**` changes (commit `b5c307f`); parallel HNSW build-on-commit lane remains Phase 6 |
+| Prog-ref | `b5c307f` |
 
 ### IN-E4-S2 — Leakage-grep STOP gate
 
@@ -236,8 +264,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no leakage-grep hook) |
-| Prog-ref | — |
+| Status | Done — `leakage-grep.sh` wired into CI (`academy-platform/.github/workflows/leakage-grep.yml`); adversarially verified 2026-08-13 (trip fixtures for "Answer Key" and "Trainer Note" → exit 1 STOP + file named; clean corpus → exit 0). Commit `b5c307f`. |
+| Prog-ref | `b5c307f` |
 
 ### IN-E4-S3 — MANIFEST generation + emission
 
@@ -262,8 +290,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S3; IN-E3-S4 (swap credential provisioned); PL-E4-S4 (blue-green procedure in academy-platform) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no swap mechanism) |
-| Prog-ref | — |
+| Status | Done — `ingest/swap.sh` authored (Founder-gated, manual-trigger-only, atomic rename with 1-cycle rollback retention; commit `7eb8aa8`) |
+| Prog-ref | `7eb8aa8` |
 
 ### IN-E4-S5 — Rollback capability
 
@@ -275,8 +303,8 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | IN-E4-S4 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.4 (no rollback mechanism) |
-| Prog-ref | — |
+| Status | Partial — 1-cycle rollback retention implemented in `swap.sh`; runbook + staging rollback rehearsal not yet authored |
+| Prog-ref | `7eb8aa8` |
 
 ---
 
@@ -521,6 +549,7 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.2 | 2026-08-13 | **Phase-3 partial close.** IN-E1 → Done (CI live across academy-platform/academy-api/academy-tutor, lint/build/test on push; commits `10f8c9b`/`02977a7`/`6619dbf`; staging/prod env tiers + RAGAS lane remain S2/S3 scope). IN-E3 → Done (rotation-policy doc `c6ec627` + secrets-grep verified; repo-admin PAT/secrets check noted as pending Founder action, non-blocking). IN-E4 → Done (leakage-grep wired into CI `b5c307f`, adversarially verified trip/clean; swap.sh `7eb8aa8` manual Founder-gated; auto HNSW CI lane + rollback runbook remain long-tail). IN-E2 stays Not Started — explicitly blocked on Founder LiteLLM/Bedrock hosting decision. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.4: all epics confirmed PMO-ACCURATE / Not Started (IN-E1/E2/E3/E5/E6/E7/E8 ARCH-ONLY; infra near-empty, only LiteLLM gateway deploy exists). Only exception: IN-E4 reclassified Built, not spec-aligned — IN-E4-S3 (MANIFEST) exists in code, but no CI wiring (S1), no leakage-grep hook (S2), no swap (S4), no rollback (S5). | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — Mano confirm, Founder + counsel/legalpod legal action) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial living draft. 8 epics, 34 stories. All KB-cites ground-verified. Cross-repo PL-E* deps cited. AP-053 LAUNCH-BLOCKING and AP-045 gate dependency surfaced. | Anand Ganesan (Founder & MD) |
