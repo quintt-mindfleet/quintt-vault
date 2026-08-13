@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.7
+version: v1.8
 last_updated: 2026-08-13
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -287,7 +287,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 | 🟢 | TU-E5 | History (query_hash, DPDPA-clean) | BUILT-MATCHES — max(3) + hash-only storage |
 | 🟢 | TU-E6 | C4 audit substrate, G2 hard-stop | BUILT-MATCHES — model field reflects invoked model + monotonic ULID turn_id (TU-E6-S1-T-BUG1/BUG2 closed 2026-08-12, live-verified) |
 | 🟢 | TU-E7 | C7 escalation emit | BUILT-MATCHES — G3 fires via relay (AP-E5-S1-T-BUG1 closed 2026-08-12); scope_out classifier tracked separately |
-| 🟡 | TU-E8 | RAGAS harness + CI gate | BUILT-DEVIATES — golden seed authored (5 of N), no harness, no gate (#1 launch gap) |
+| 🟡 | TU-E8 | RAGAS harness + CI gate | PARTIAL — native-TS metrics module + 32-case live harness built + unit-tested (22 tests) + live-verified against prod 2026-08-13 (`d360bde`): drift pre-check passes, retrieval gate approved (0.758–0.93), GQ-004 abstain PASS. Generation blocked by LiteLLM "No connected db" (same IN-E2/ADR P-001 blocker) → 31/32 pipeline-FAIL, gate correctly FAILs (never false PASS). CI gate (IN-E7) remains |
 
 ### academy-infra (IN-E) — audit §2.4
 
@@ -317,7 +317,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 ## §4 — Launch-Blocking / Highest-Leverage Gaps (audit §5 ranked)
 
-1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate.** Golden-set content is now COMPLETE (32 cases, 100% chapter coverage, 2026-08-12), but the RAGAS harness + CI gate still do not exist. P-003 D-C1 launch gate cannot run. **Blocking (harness is Phase 4, not case authoring).**
+1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate.** Golden set COMPLETE (32 cases, 100% chapter coverage, 2026-08-12) and the harness EXISTS + is live-verified (`d360bde`, 2026-08-13): metrics module (4 D-C1 dims, thresholds), 22 unit tests, chunk-ID-drift pre-check, runs all 32 cases against prod. **Generation gate cannot pass until LiteLLM is un-blocked — "No connected db" on the dev gateway (edu-os-litellm container), the same IN-E2/ADR P-001 Founder blocker.** CI gate (IN-E7) still to wire. **Blocking.**
 2. 🔴 **AP-053 — Bedrock DPA, LAUNCH-BLOCKING.** No real student data to the LLM until
    executed. Confirmed clean to date (mock data only). **Blocking.**
 3. 🔴 **academy-frontend divergence + governance UI not live** (FE-E5/FE-E6) — `/tutor` is
@@ -391,6 +391,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.8 | 2026-08-13 | **Phase 4 (TU-E8) harness built + live-verified.** Native-TS RAGAS metrics module (`src/ragas/metrics.ts`, 4 D-C1 dims + thresholds + aggregate gate; empty-golden abstain → null context metrics, pipeline errors fail loud) + 32-case live harness (`scripts/ragas.harness.ts`, chunk-ID-drift pre-check) + 22 unit tests — commit `d360bde` in academy-tutor (suite 67 → 89 tests). Live-verified against prod (tenant 3333, 1150 chunks): drift pre-check PASS, retrieval gate approved 0.758–0.93, GQ-004 abstain PASS. **Generation blocked by LiteLLM "No connected db" (dev gateway edu-os-litellm) → 31/32 pipeline-FAIL, gate correctly FAILs (exit 1) — never a false PASS.** Same root blocker as IN-E2/ADR P-001 (Founder LiteLLM/Bedrock hosting decision). §3 TU-E8 PARTIAL; §4 item 1 updated (harness exists, generation gate blocked, IN-E7 CI still to wire). | ctopod (Engineering) |
 | v1.7 | 2026-08-13 | **Phase-3 partial close.** IN-E1 + IN-E3 + IN-E4 → Green (infra 0 → 3 Green, 38%). RAG recompute → 22 Green / 12 Amber / 6 Red / 40 (55%). §0.5 Phase 3: IN-E1 (CI live 3 repos, `10f8c9b`/`02977a7`/`6619dbf`), IN-E3 (rotation doc `c6ec627` + grep verified), IN-E4 (leakage-grep CI `b5c307f`, adversarially verified) → ✅ Closed; IN-E2 stays Open annotated blocked on Founder LiteLLM hosting decision (consolidated with ADR P-001 deviation); IN-E6 notes tutor-CI slice landed. §4: item 4 downgraded Red→Amber (infra gaps now E2/E5/E6/E7/E8); three Closed(historical) entries added for IN-E1/E3/E4. PMO-academy-infra bumped v1.1→v1.2. | ctopod (Engineering) |
 | v1.6 | 2026-08-12 | **Phase 2 complete (all 4 items).** PL-E5 + PL-E6 Amber→Green → 19 Green / 13 Amber / 8 Red / 40 (48%). By-repo: platform 3→5/3 (63%), api/tutor unchanged. §0.5 Phase 2: PL-E5 (SSOT+codegen+conformance, 84af166/72dd443), PL-E6 (G5 self-audit, dae2ace), PL-E4 scripts (7eb8aa8), AP-045 (32 cases/100% coverage, 2ea0c61/025c1db) → ✅ Closed + closing note ("Next: Phase 3"). New standing note added to §0.5: golden-set chunk-ID drift risk — harness must validate verified_citation_chunks against live index as pre-check. §4: item 5 (C6 command lane) moved to Closed(historical); item 1 updated (golden content done, harness is the blocker); added open item 7 (G5 Founder sign-off pending). | ctopod (Engineering) |
 | v1.5 | 2026-08-12 | **Phase 1 closure (5 of 6).** TU-E6 + TU-E4 Amber→Green → 17 Green / 15 Amber / 8 Red / 40 (43%). By-repo: api 7/1 (88%, E7 was already Green — corrected from prior 6/2 undercount), tutor 7/1 (88%), platform unchanged. §0.5 Phase 1: TU-E6-S1-T-BUG1/BUG2, TU-E4-S1-T-BUG1, AP-E8-S3-T-BUG1 → ✅ Closed with evidence refs; PL-E3 migration-numbering doc correction stays Open (explicitly deferred, reference-only zone — Phase 1 NOT fully closed). §4: C4 ledger truthfulness, style modes, schema.sql drift moved from open list to Closed (historical); renumbered. | ctopod (Engineering) |
