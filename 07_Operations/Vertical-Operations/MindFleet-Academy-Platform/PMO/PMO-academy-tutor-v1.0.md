@@ -2,18 +2,18 @@
 title: "PMO — Academy Tutor (academy-tutor) Story Register"
 type: pmo-story-register
 status: living
-version: v1.1
-last_updated: 2026-08-12
+version: v1.3
+last_updated: 2026-08-13
 owner: "Anand Ganesan"
 classification: internal
 agent_scope: internal-exclude
 related:
   - "[[BUILD-TU-001-academy-tutor-v1.0]]"
-  - "[[SPEC-TU-001-Academy-Platform-Tutor-Spec-v1.0]]"
+  - "[[Academy-Platform-Tutor-Spec-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[ADR-P-001-Embedding-Model-v1.0]]"
-  - "[[ADR-P-002-Vector-Search-v1.0]]"
-  - "[[ADR-P-003-RAGAS-v1.0]]"
+  - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
+  - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
+  - "[[Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[PMO-academy-api-v1.0]]"
 vault_path: "07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PMO-academy-tutor-v1.0.md"
@@ -294,6 +294,9 @@ Source: SPEC-TU-001 §6 History Construction — TU-D2
 | Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (sanitize regex; hash-only) |
 | Prog-ref | — |
 
+**Epic closure:**
+- **TU-E5 → Done. CLOSED 2026-08-13 — session-scoped history (query_hash SHA-256, 150-char response summaries, 3-turn recent-topics digest, 30-day auto-purge per DPDPA, SPEC-TU-001 §7). First fix landed digest computation but not generation-layer injection — caught by transcript review, not test suite. Second fix injects the digest into the actual LLM prompt. Live-verified: 'why though?' follow-up correctly referenced 'the seven characteristics of trustworthy AI' from turn 1, not a generic answer. This was the highest-priority finding in the build — resolves the gap between 'answers correctly' and 'converses like a tutor.'**
+
 ---
 
 ## TU-E6 — C4 Audit Write — G2 Hard-Stop
@@ -423,6 +426,14 @@ Source: SPEC-TU-001 §8 C7 Escalation Emit — TU-D3
 
 Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tutor-Architecture Observability
 
+**Epic status (corrected 2026-08-13):** **NOT launch-gate-ready.** First real scored run
+completed 2026-08-13 (commit `99006f2`, academy-tutor, `ragas-report-AP-S5.json`). **Gate:
+FAIL.** Faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy 0.835 FAIL,
+contextPrecision 0.242 FAIL (dominant blocker — retrieval returning ~76% non-golden chunks
+despite 100% recall). Root cause under investigation: retrieval top_k / reranker calibration,
+not a model or generation defect (faithfulness passing rules that out). Cross-ref
+[[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]] §3 TU-E8 / §4 item 1.
+
 ### TU-E8-S1 — RAGAS eval harness setup
 
 | Field | Value |
@@ -493,7 +504,9 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 ## CHANGELOG
 
 | Version | Date | Author | Change |
-|---|---|---|---|---|
+|---|---|---|---|
+| v1.3 | 2026-08-13 | Vault Agent (Hands) | **TU-E8 correction packet.** Added epic-level TU-E8 status note: NOT launch-gate-ready; first real scored run completed 2026-08-13 (commit `99006f2`, `ragas-report-AP-S5.json`), gate FAIL — faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy 0.835 FAIL, contextPrecision 0.242 FAIL (dominant blocker; root cause under investigation: retrieval top_k / reranker calibration, not model/generation defect). Removed the false "93.75% pass" framing (that figure was the error-share of the crashed 30/32 run, never a pass rate). Cross-ref register §3/§4. |
+| v1.2 | 2026-08-13 | ctopod (Engineering) | **TU-E5 → Done.** Epic closure note added under TU-E5: session-scoped history (query_hash SHA-256, 150-char response summaries, 3-turn recent-topics digest, 30-day auto-purge per DPDPA). First fix landed digest computation but not generation-layer injection — caught by transcript review; second fix injects the digest into the actual LLM prompt. Live-verified 'why though?' follow-up referenced turn-1 topics. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E8-S2 partial-closure note.** Content substrate COMPLETE: golden Q&A set now 32 cases, 100% chapter coverage (30/30), all live-verified (commits 2ea0c61, 025c1db; 3 stale chunk IDs refreshed after scaffold-skip re-ingest). Status stays Built-not-aligned — harness + CI gate remain Phase 4, not case authoring. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E6-S1 → Done; TU-E4-S1 → Done.** TU-E6-S1-T-BUG1 CLOSED 2026-08-12 (model field reflects actual invoked model, live 'bedrock-sonnet'; commit 5554207). TU-E6-S1-T-BUG2 CLOSED 2026-08-12 (audit_ref is 26-char monotonic ULID, live 01jvrqh8e1020DQHE0KPHHQVRQ; commit 5554207). TU-E4-S1-T-BUG1 CLOSED 2026-08-12 (template names exam-prep/quiz-me; all 6 modes distinct, live-verified; commit 2c573ce). |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E7-S1 → Done.** Root cause (AP-E5-S1-T-BUG1) closed 2026-08-12 — see PMO-academy-api-v1.0.md for live row evidence. TU-E7-S1-T-NOTE updated: remaining open item is the scope_out classifier (tutor emits no_chunks/low_score only) — tracked separately, not part of this bug. |

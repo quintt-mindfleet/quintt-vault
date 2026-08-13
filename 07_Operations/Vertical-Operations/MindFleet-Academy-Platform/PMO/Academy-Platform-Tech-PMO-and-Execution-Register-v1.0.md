@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.10
+version: v1.14
 last_updated: 2026-08-13
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -50,10 +50,10 @@ the four-state model — nothing is inferred, nothing is guessed.
 
 | | 🟢 Green | 🟡 Amber | 🔴 Red | Total | % Green |
 |---|---|---|---|---|---|
-| **MAP vertical** | **22** | **12** | **6** | **40** | **55%** |
+| **MAP vertical** | **23** | **11** | **6** | **40** | **57.5%** |
 
 ```
-🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴
+🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢 🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡🟡 🔴🔴🔴🔴🔴🔴
 ```
 
 ### By repo
@@ -62,7 +62,7 @@ the four-state model — nothing is inferred, nothing is guessed.
 |---|---|---|---|---|---|---|
 | academy-api | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
 | academy-tutor | 7 | 1 | 0 | 8 | 88% | 🟢🟢🟢🟢🟢🟢🟢🟡 |
-| academy-platform | 5 | 3 | 0 | 8 | 63% | 🟢🟢🟢🟢🟢🟡🟡🟡 |
+| academy-platform | 6 | 2 | 0 | 8 | 75% | 🟢🟢🟢🟢🟢🟢🟡🟡 |
 | academy-infra | 3 | 0 | 5 | 8 | 38% | 🟢🟢🟢🔴🔴🔴🔴🔴 |
 | academy-frontend | 0 | 7 | 1 | 8 | 0% | 🟡🟡🟡🟡🟡🟡🟡🔴 |
 
@@ -82,6 +82,12 @@ academy-frontend has zero clean Done — 7 epics Built-not-aligned, FE-E8 ARCH-O
 blocking two-diverged-checkouts flag (see [[PMO-academy-frontend-v1.0]] and §4 item 5).
 **RAG counts scale of tracking, not effort.**
 
+**§0 reconciliation (v1.14):** verified the dashboard count logic contains **no "93.75%"
+input** — that figure (30/32) was the error-share of the crashed pre-run, never a scored
+pass rate, and never entered the epic-count RAG totals; the 23/11/6/40 (57.5%) recompute
+stands unchanged. Flagged for ctopod review (exact prior computation of the 93.75%-adjacent
+narrative isn't traceable from this correction packet).
+
 ---
 
 ## §0.5 — Critical Path Sequence (authoritative build order)
@@ -97,6 +103,26 @@ blocking two-diverged-checkouts flag (see [[PMO-academy-frontend-v1.0]] and §4 
 > same bug (relay G3 reason-string mismatch, tracked once at
 > `AP-E5-S1-T-BUG1`). Fixing it once flips all three epics Green
 > simultaneously. This is why it leads Phase 1.
+
+> **TOP PRIORITY (elevated 2026-08-13, decision now RESOLVED 2026-08-13): the
+> LiteLLM/Bedrock-host decision.** **Founder ruling 2026-08-13 resolves the
+> model-family half: ADR P-001 v1.0.3 — AWS Bedrock Mantle open-weight (GLM-5,
+> GPT-OSS-20b, Qwen) via the existing academy-litellm gateway is PERMANENT for
+> launch (classic bedrock-runtime/Claude NOT available on this AWS account
+> entitlement). This closes the ADR P-001 canonical-vs-reality deviation. The
+> hosting half is likewise settled as Fly.io Mumbai (bom) per AP-S3 (academy-litellm
+> live, inference-tested).** What remains is ENGINEERING, not decision: (1) the
+> RAGAS harness / TU-E8 generation path now produces real scored runs — first real
+> scored run COMPLETED 2026-08-13 (commit `99006f2`, `ragas-report-AP-S5.json`),
+> gate FAIL: faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy
+> 0.835 FAIL, contextPrecision 0.242 FAIL (dominant blocker — retrieval returning
+> ~76% non-golden chunks despite 100% recall; root cause under investigation:
+> retrieval top_k / reranker calibration, not a model or generation defect); (2)
+> then a clean TU-E8 32/32-attempted pass — the golden-set gate is NOT yet
+> satisfied (first real scored run FAILED the gate); (3) full E2E scope_out proof
+> through real generation. TU-E8/IN-E7 stay un-green until a PASSING real scored
+> run exists — now for the right reason (verification pending), not a missing
+> decision.
 
 > **Standing rule — verify live, not committed:** a `git push` is not
 > evidence a fix is active. Twice in this build (citation-heading fix,
@@ -257,7 +283,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 | 🟢 | PL-E1 | Repo Scaffold & Dev Environment | BUILT-MATCHES — scaffold exists |
 | 🟢 | PL-E2 | Core migrations 0001–0005 | BUILT-MATCHES — live on hosted Supabase |
 | 🟡 | PL-E3 | Extended migrations 0006–0010 | BUILT-DEVIATES — shipped 0006–0029; assessor in 0026–29 not 0008 (reasonable numbering drift) |
-| 🟡 | PL-E4 | Vector store + corpus ingest + swap + leakage-grep | BUILT-MATCHES (pipeline live, 47 files → 1150 chunks; scaffold-skip + orphan-prune hardening) + partial (leakage-grep/swap scripts authored+tested; automated CI trigger remains Phase 3/IN-E4 — epic not Green until both halves land) |
+| 🟢 | PL-E4 | Vector store + corpus ingest + swap + leakage-grep | BUILT-MATCHES — pipeline live; **atomic blue-green swap CLOSED 2026-08-13 (commit `9c7282e`)**: staging-table parallel build (283 canon chunks, C5+RLS+policies+grants cloned), integrity gates (row count vs MANIFEST, orphan/contiguity/duplicate, HNSW/GIN, RLS/policies), single-transaction pointer flip (zero-downtime, no read window), one-cycle rollback retention verified live in BOTH directions (swap 2→283, rollback 283→2). Leakage-grep CI-wired (IN-E4). Auto-HNSW CI lane + rollback runbook remain Phase 6 long-tail. |
 | 🟢 | PL-E5 | `@academy/contracts` + codegen + CI drift | BUILT-MATCHES — SSOT consolidated (10 paths), codegen wired + real consumption, conformance script drift-tested (commits 84af166/72dd443) |
 | 🟢 | PL-E6 | Command-lane isolation + G5 verification | BUILT-MATCHES — G5 self-audit via command_lane_query (SECURITY DEFINER), 0 leaks + every read logged, SPEC §10 column shape (commit dae2ace) |
 | 🟢 | PL-E7 | Audit substrate + G2 hard-stop + C4 co-emit | BUILT-MATCHES — audit_log + immutability trigger + system_errors live |
@@ -282,24 +308,24 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 |---|---|---|---|
 | 🟢 | TU-E1 | Persona identity & corpus boundary | BUILT-MATCHES — charter + boundary gate live |
 | 🟢 | TU-E2 | 5-stage governance cycle | BUILT-MATCHES — full pipeline wired, proven live (audit stage delegated upstream) |
-| 🟢 | TU-E3 | G1 JWT consumption + C3 retrieval | BUILT-MATCHES — params match ADR P-003 D-B1 exactly |
+| 🟢 | TU-E3 | G1 JWT consumption + C3 retrieval | BUILT-MATCHES — params match ADR P-003 D-B1 exactly. **scope_out classifier CLOSED 2026-08-13 (commit `6b6d89f`, SPEC-TU-001 §9):** deterministic pre-check after query embedding, BEFORE retrieval + generation (no LLM call, no vector search) — keyword gate (answer-key/marking-standard/question-bank/trainer-notes families) OR exemplar cosine similarity (nomic-embed-text-v1.5, threshold 0.88, calibrated live) → `abstain`/`scope_out`. Live-verified verbatim: GQ-005 "give me the answer key…" → abstain/scope_out, zero citations, no LLM; near-miss "how is this chapter assessed" + GQ-018 pass the classifier (no false positives). |
 | 🟢 | TU-E4 | 6 style modes | BUILT-MATCHES — all 6 modes resolve distinctly (TU-E4-S1-T-BUG1 closed 2026-08-12, live-verified distinct exam-prep/quiz-me responses) |
-| 🟢 | TU-E5 | History (query_hash, DPDPA-clean) | BUILT-MATCHES — max(3) + hash-only storage |
+| 🟢 | TU-E5 | History (query_hash, DPDPA-clean) | BUILT-MATCHES — max(3) + hash-only storage; session-scoped history CLOSED 2026-08-13 (digest now injected into generation prompt — continuity fix, see PMO-academy-tutor-v1.0) |
 | 🟢 | TU-E6 | C4 audit substrate, G2 hard-stop | BUILT-MATCHES — model field reflects invoked model + monotonic ULID turn_id (TU-E6-S1-T-BUG1/BUG2 closed 2026-08-12, live-verified) |
-| 🟢 | TU-E7 | C7 escalation emit | BUILT-MATCHES — G3 fires via relay (AP-E5-S1-T-BUG1 closed 2026-08-12); scope_out classifier tracked separately |
-| 🟡 | TU-E8 | RAGAS harness + CI gate | PARTIAL — native-TS metrics module + 32-case live harness (`d360bde`/`be07600`/`5ba0729`). **Invocation modes (quick-verify 2026-08-13): default = IN-PROCESS** (imports src/api/server, boots on ephemeral loopback, real HTTP + real RS256 G1 JWT + prod DB/Nomic); **remote mode added** (`--remote=<baseUrl>`/`TUTOR_BASE_URL`) to drive the DEPLOYED tutor over HTTPS. **All 2026-08-13 numbers were measured in IN-PROCESS mode** (reported JSON records `mode: in-process`; four D-C1 dims were null — generation down, LiteLLM "No connected db"). 35 unit tests. **Golden-set gap:** GQ-005 answer case with empty verified_citation_chunks (distinct insufficient-data bucket). Live: GQ-004 abstain scored-and-passed, GQ-005 insufficient, 30 pipeline errors, buckets reconcile 32 = 1+30+1, gate FAIL (exit 1). CI gate (IN-E7) remains |
+| 🟢 | TU-E7 | C7 escalation emit | BUILT-MATCHES — G3 fires via relay (AP-E5-S1-T-BUG1 closed 2026-08-12); scope_out classifier CLOSED 2026-08-13 (commit `6b6d89f`, see TU-E3 row) |
+| 🟡 | TU-E8 | RAGAS harness + CI gate | **Amber — NOT launch-gate-ready.** First real scored run completed 2026-08-13 (commit `99006f2`, academy-tutor, `ragas-report-AP-S5.json`). **Gate: FAIL** — faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy 0.835 FAIL, contextPrecision 0.242 FAIL (**dominant blocker — retrieval returning ~76% non-golden chunks despite 100% recall**). Root cause under investigation: retrieval top_k / reranker calibration, not a model or generation defect (faithfulness passing rules that out). Harness: native-TS metrics module + 32-case live harness (`d360bde`/`be07600`/`5ba0729`), in-process + `--remote` modes, 35 unit tests, chunk-ID-drift pre-check, distinct insufficient-data bucket (GQ-005). CI gate (IN-E7) stays unwired until a passing run. **Explicitly NOT Green — golden-set gate NOT satisfied.** |
 
 ### academy-infra (IN-E) — audit §2.4
 
 | RAG | Epic | Name | Audit classification |
 |---|---|---|---|
 | 🟢 | IN-E1 | CI/CD platform & environments | BUILT-MATCHES (CI) — CI live across academy-platform/academy-api/academy-tutor (lint/build/test on push; PAT-authenticated for private `@academy/contracts` where used). Closed 2026-08-13 (`10f8c9b`/`02977a7`/`6619dbf`). Staging/prod env tiers + RAGAS lane remain S2/S3 scope |
-| 🔴 | IN-E2 | Deploy targets | Not Started — blocked on Founder LiteLLM/Bedrock hosting decision (Fly vs on-prem), consolidated with open ADR P-001 deviation; not an engineering gap |
+| 🔴 | IN-E2 | Deploy targets | Not Started (deploy-target formalization) — **LiteLLM/Bedrock decision RESOLVED 2026-08-13 (ADR P-001 v1.0.3: Bedrock Mantle open-weight via academy-litellm, PERMANENT; hosting = Fly.io Mumbai/org personal per AP-S3 live gateway). No longer decision-blocked.** Now an engineering-deploy epic: formalize the 5-target deploy map against the resolved decision (academy-frontend CF, Supabase, academy-litellm Fly, nomic embed = managed-API/no-deploy-target, command-centre); remaining gates are the engineering work, not a Founder decision |
 | 🟢 | IN-E3 | Secrets management | BUILT-MATCHES (engineering scope) — rotation-policy doc (`c6ec627`) + secrets-grep verified (no committed secret values; `.env` gitignored). One pending Founder action: repo-admin PAT/secrets verification (token scope wall), non-blocking for epic closure |
 | 🟢 | IN-E4 | Ingest CI wiring & gated swap | BUILT-MATCHES — leakage-grep wired into CI (`b5c307f`), trip-case fails / clean-case passes (adversarially verified); MANIFEST in code; swap.sh manual Founder-gated (`7eb8aa8`); auto-HNSW CI lane + rollback runbook remain long-tail |
 | 🔴 | IN-E5 | Observability stack | ARCH-ONLY — Langfuse/Metabase/Grafana absent |
 | 🔴 | IN-E6 | Swagger + contract tests + E2E | ARCH-ONLY (in wrong repo) — contract tests exist in academy-api; tutor CI added 2026-08-13 (`6619dbf`) is a first IN-E6-S2 slice; no infra-hosted E2E |
-| 🔴 | IN-E7 | RAGAS CI gate | ARCH-ONLY — blocked on AP-045 |
+| 🔴 | IN-E7 | RAGAS CI gate | ARCH-ONLY — blocked on AP-045/TU-E8. **Stays Red — the CI gate cannot be wired around a harness that has never produced a passing run; wiring now would either always-fail or mask what needs fixing. Correctly sequenced behind TU-E8 close, not blocking it. Do NOT wire until TU-E8 produces a passing real scored run.** |
 | 🔴 | IN-E8 | Pre-launch gates | ARCH-ONLY — AP-053 open, alert thresholds unset, academy-qa deferred |
 
 ### academy-frontend (FE-E) — audit §2.5
@@ -317,7 +343,8 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 ## §4 — Launch-Blocking / Highest-Leverage Gaps (audit §5 ranked)
 
-1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate.** Golden set COMPLETE (32 cases, 100% chapter coverage, 2026-08-12) and the harness EXISTS + is live-verified (`d360bde`/`be07600`, 2026-08-13): metrics module (4 D-C1 dims, thresholds), 35 unit tests, chunk-ID-drift pre-check, runs all 32 cases against prod, distinct insufficient-data bucket. **Generation gate cannot pass until LiteLLM is un-blocked — "No connected db" on the dev gateway (edu-os-litellm container), the same IN-E2/ADR P-001 Founder blocker.** CI gate (IN-E7) still to wire. **Blocking.**
+0. 🔴 **LiteLLM/Bedrock hosting decision — RESOLVED 2026-08-13 by Founder ruling.** ADR P-001 v1.0.3: **Bedrock Mantle open-weight (GLM-5, GPT-OSS-20b, Qwen) via the existing academy-litellm gateway, PERMANENT for launch** — classic bedrock-runtime (Claude) not available on this AWS account entitlement; hosting = Fly.io Mumbai (org personal) per AP-S3. Sarvam AI + Bedrock/Sarvam production split deferred post-launch. This closes the ADR canonical-vs-reality deviation that was the §0.5 three-blocker. **What replaces it as the real blocker (engineering, not decision): TU-E8's first real scored run (2026-08-13, commit `99006f2`) FAILED the gate — contextPrecision 0.242 is the dominant blocker (retrieval returning ~76% non-golden chunks despite 100% recall); a clean 32/32-attempted pass must exist before launch-gate sign-off.**
+1. 🔴 **TU-E8 / IN-E7 / AP-045 — RAGAS CI gate.** Golden set COMPLETE (32 cases, 100% chapter coverage, 2026-08-12) and the harness EXISTS + is live-verified (`d360bde`/`be07600`, 2026-08-13): metrics module (4 D-C1 dims, thresholds), 35 unit tests, chunk-ID-drift pre-check, runs all 32 cases against prod, distinct insufficient-data bucket. **First real scored run COMPLETED 2026-08-13 (commit `99006f2`, `ragas-report-AP-S5.json`) — gate FAIL**: faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy 0.835 FAIL, contextPrecision 0.242 FAIL (dominant blocker — retrieval returning ~76% non-golden chunks despite 100% recall). Root cause under investigation: retrieval top_k / reranker calibration, not a model or generation defect (faithfulness passing rules that out). Decision no longer the blocker (item 0); the immediate task is fixing retrieval calibration (top_k / reranker) behind the failing run. **Blocking.**
 1a. 🟡 **GQ-005 golden-set gap (found 2026-08-13 by the harness — new).** Answer case with EMPTY `verified_citation_chunks` → lands in the distinct **insufficient-data** bucket, never a silent skip and never a scored-failure. Needs authoring access to re-verify against the live corpus and populate verified chunk IDs (or demote to an abstain case if its query is genuinely out-of-scope). Blocks TU-E8 full green; must be fixed before any CI-gate scoring can claim full coverage.
 2. 🔴 **AP-053 — Bedrock DPA, LAUNCH-BLOCKING.** No real student data to the LLM until
    executed. Confirmed clean to date (mock data only). **Blocking.**
@@ -325,7 +352,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
    mock, citation chips not on the chat surface; two-diverged-checkouts needs a canonical
    decision before FE-E hours mean anything (flagged on [[PMO-academy-frontend-v1.0]]).
    **Blocking for product.**
-4. 🟡 **academy-infra gaps** (IN-E2/E5/E6/E7/E8) — CI and secrets now live (IN-E1/E3 closed) and leakage-grep is wired (IN-E4 closed, all 2026-08-13). Remaining infra: deploy targets blocked on Founder decision, no observability, no infra-hosted E2E, RAGAS gate, pre-launch gates.
+4. 🟡 **academy-infra gaps** (IN-E2/E5/E6/E7/E8) — CI and secrets now live (IN-E1/E3 closed) and leakage-grep is wired (IN-E4 closed, all 2026-08-13). Remaining infra: IN-E2 deploy-target formalization now engineering (decision resolved), no observability, no infra-hosted E2E, RAGAS gate, pre-launch gates.
 5. 🟡 **SPEC-DM-001 §4.2 RLS-helper spec/DB mismatch** (AUDIT §6) — `my_tenants`/`my_role`/
    `current_student_id` absent live (8 of 11 helpers). **PROPOSAL-flagged** on
    [[PMO-academy-platform-v1.0]] PL-E8-S6 — amend spec to implemented set; no direct edit.
@@ -392,6 +419,9 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.14 | 2026-08-13 | **Correction packet: removed the false "93.75% pass" narrative; recorded TU-E8's first real scored run.** First real scored run COMPLETED 2026-08-13 (commit `99006f2`, academy-tutor, `ragas-report-AP-S5.json`): gate **FAIL** — faithfulness 0.957 PASS, contextRecall 1.000 PASS, answerRelevancy 0.835 FAIL, contextPrecision 0.242 FAIL (dominant blocker — retrieval ~76% non-golden chunks despite 100% recall; root cause under investigation: top_k / reranker calibration, not model/generation defect). TU-E8 → Amber "NOT launch-gate-ready"; IN-E7 stays Red with corrected rationale (cannot wire CI around a harness with no passing run; sequenced behind TU-E8 close, not blocking). §0 dashboard count verified clean of any 93.75% input (that figure was the error-share of the crashed 30/32 run, never a pass rate) — totals unchanged 23/11/6/40 (57.5%); reconciliation note added, flagged for ctopod review. §0.5 + §4 items 0/1 reconciled to the real scored run. | Vault Agent (Hands) |
+| v1.13 | 2026-08-13 | **LiteLLM/Bedrock decision RESOLVED (Founder ruling, ADR P-001 v1.0.3): Bedrock Mantle open-weight (GLM-5, GPT-OSS-20b, Qwen) via academy-litellm gateway = PERMANENT Phase-1 inference; hosting = Fly.io Mumbai (org personal).** Closes the ADR canonical-vs-reality deviation that was the §0.5 three-blocker; no delta to RAG totals (IN-E2/TU-E8/IN-E7 stay un-green for the new reason: TU-E8 has never produced a real scored generation run — engineering verification, not a decision). §0.5 callout rewritten; §3 TU-E8/IN-E2/IN-E7 rows updated; §4 re-ranked (item 0 = resolved decision archive; RAGAS gate now item 1; numbering normalized; duplicate "2." fixed). Also applied downstream: P-002 v1.0.2 + BUILD-IN-001 v1.0.3 (embedding managed-API permanent) and PMO-academy-infra v1.3 (IN-E2-S4 Done) earlier this pass. | ctopod (Engineering) |
+| v1.12 | 2026-08-13 | **Session-close accuracy pass.** PL-E4 → **Green** (commit `9c7282e`): atomic blue-green swap, staging-table parallel build, integrity gates, single-transaction pointer flip, rollback verified live in BOTH directions. §0 totals recomputed: **23 Green / 11 Amber / 6 Red / 40 (57.5%)**; platform 5/3→6/2 (both swap half and leakage-grep half now Green). TU-E8 stays **Amber — explicitly NOT Green** (harness complete; blocked on same LiteLLM/Bedrock decision as IN-E2; not launch-gate-ready until a clean 32/32-attempted run completes). IN-E7 stays **Red** — CI gate deliberately NOT wired while TU-E8's generation half cannot produce a real result. **scope_out classifier CLOSED** (commit `6b6d89f`): deterministic keyword-OR-similarity abstain pre-check in C3 (see TU-E3 row + TU-E7 reference). **LiteLLM/Bedrock hosting decision elevated to explicit top priority (top of §4 + §0.5)** — now blocks THREE things (IN-E2, TU-E8 real pass, full end-to-end scope_out verification). | ctopod (Engineering) |
 | v1.10 | 2026-08-13 | **TU-E8 quick-verify: invocation mode clarified + remote mode added.** The 2026-08-13 RAGAS numbers were produced in **in-process** mode (harness imports src/api/server, boots on an ephemeral loopback, drives it over real HTTP with a real RS256 G1 JWT + prod DB/Nomic) — NOT against the Fly-deployed endpoint. Added `--remote=<baseUrl>`/`TUTOR_BASE_URL` mode (`5ba0729`) that skips the in-process server and drives the deployed tutor over HTTPS with the same JWT; report JSON+console now record `mode`/`target`. Verified: in-process GQ-004 PASS (mode recorded in JSON), remote unreachable host exits 1 cleanly after drift pre-check. Suite 102 pass. | ctopod (Engineering) |
 | v1.9 | 2026-08-13 | **TU-E8: distinct insufficient-data bucket added.** Scorer now reports scored-and-passed / scored-and-failed / **insufficient-data** / errors as separate signals (`be07600`): `classifyGoldenCompleteness()` flags golden cases missing query/expected_decision/verified_chunks up-front; expected_decision conformance (P-003 D-C2) added; suite 89 → 102 tests. **Discovery (live run): GQ-005 = answer case with empty verified_citation_chunks — landed in the new distinct bucket with reason, never conflated with scored-failures and never silently skipped.** Live reconciliation vs prod: GQ-004 abstain scored-and-passed, GQ-005 insufficient, 30 pipeline errors (LiteLLM "No connected db", IN-E2/ADR P-001 root blocker), 32 = 1+30+1, gate FAIL (exit 1). §3 TU-E8 updated; §4 item 1 has open item: **fix GQ-005 (add verified_citation_chunks) once authoring access available**. | ctopod (Engineering) |
 | v1.8 | 2026-08-13 | **Phase 4 (TU-E8) harness built + live-verified.** Native-TS RAGAS metrics module (`src/ragas/metrics.ts`, 4 D-C1 dims + thresholds + aggregate gate; empty-golden abstain → null context metrics, pipeline errors fail loud) + 32-case live harness (`scripts/ragas.harness.ts`, chunk-ID-drift pre-check) + 22 unit tests — commit `d360bde` in academy-tutor (suite 67 → 89 tests). Live-verified against prod (tenant 3333, 1150 chunks): drift pre-check PASS, retrieval gate approved 0.758–0.93, GQ-004 abstain PASS. **Generation blocked by LiteLLM "No connected db" (dev gateway edu-os-litellm) → 31/32 pipeline-FAIL, gate correctly FAILs (exit 1) — never a false PASS.** Same root blocker as IN-E2/ADR P-001 (Founder LiteLLM/Bedrock hosting decision). §3 TU-E8 PARTIAL; §4 item 1 updated (harness exists, generation gate blocked, IN-E7 CI still to wire). | ctopod (Engineering) |
