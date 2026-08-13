@@ -382,10 +382,11 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S1; PL-E3-S2 (G5, but not a blocker for ingest itself) |
 | Est | TEAM-TO-SIZE |
-| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (parser/upsert built in-session; 47 files → 1253 chunks live) |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (parser/upsert built in-session; 47 files → 1253 chunks live; now 1150 after scaffold-skip rounds) |
 | Prog-ref | AP-048 (Index-build Runbook — not yet authored) |
 
 **Tasks:**
+- **PL-E4-S2 post-launch fix 2026-08-12:** upsert.ts lacked per-file orphan pruning — re-ingesting a file with fewer chunks (e.g. after scaffold-skip sections) left stale rows at the old chunk_index range, silently keeping the count inflated. Fixed alongside the scaffold-skip work: upsert now deletes rows for an ingested (tenant, file) whose chunk_index exceeds the newly produced set (commit 35e5ca9). Re-ingests are now exact.
 - **PL-E4-S2-T1:** Implement steps 1–2: vault parser + fail-closed scope-gate; write unit test asserting `internal-exclude` and absent `agent_scope` files are excluded
 - **PL-E4-S2-T2:** Implement steps 3–5: section-anchored chunker (ADR P-003 D-A1/D-A2), nomic-embed-text v1.5 embedder, pgvector write with VECTOR RLS; write test asserting no chunk exceeds 768 tokens
 - **PL-E4-S2-T3:** Implement steps 6–7: MANIFEST emitter + pipeline HALT; write test asserting (a) MANIFEST contains all required fields and (b) no atomic swap occurs without explicit manual invocation
@@ -422,7 +423,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2; AP-048 (runbook required before this is operable — see PL-E8-S1) |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (§2.4 IN-E4: MANIFEST + ingest exist; no CI wiring or swap mechanism) |
+| Status | Done (manual-trigger artifact) — scripts authored + tested; automated CI wiring remains Phase 3/IN-E4. Commits: 7eb8aa8. |
 | Prog-ref | AP-048 |
 
 **Tasks:**
@@ -442,13 +443,17 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E4-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (leakage-grep hook confirmed absent) |
+| Status | Done (manual-trigger artifact) — leakage-grep.sh authored + tested (4 Corpus-Boundary patterns, clean pass + STOP on apparatus markers); automated pre-commit/CI hook wiring remains Phase 3/IN-E4. Commit: 7eb8aa8. |
 | Prog-ref | — |
 
 **Tasks:**
 - **PL-E4-S5-T1:** Implement leakage-grep script: patterns for `internal-exclude` + absent `agent_scope`; integrate as pre-commit hook
 - **PL-E4-S5-T2:** Write test with a planted `internal-exclude` file in the scan path; confirm hook fires and returns non-zero exit
 - **PL-E4-S5-T3:** Confirm hook is also triggered in CI pipeline (not only local dev) per Corpus-Boundary v1.0.2
+
+**Related work (PL-E4-adjacent ingest-pipeline hardening, 2026-08-12):**
+- Scaffold-skip extension: SCAFFOLD_HEADING now drops TRAINER FACILITATION PLAYBOOK, ASSESSMENT QUESTION BANK (+ Short-Answer Bank), TIER 2 ASSESSMENT BANK, TRAINER GUIDANCE NOTES — apparatus/delivery sections inside tutor-scoped files. Commits: 35e5ca9, 50b1104. Re-ingest: 1253 → 1150 chunks (excluded sections only), 47 files, no leakage-grep failures.
+
 
 ---
 
@@ -468,7 +473,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S1-T3 (yaml skeleton); PL-E1-S4 (toolchain confirmed) |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (`@academy/contracts` JSON-Schema types exist; no SSOT codegen) |
+| Status | Done — SSOT consolidated: contracts/openapi.yaml now covers full C1 surface (10 paths) + inter-service paths; regenerated dist via openapi-typescript. Commits: 84af166, 72dd443. |
 | Prog-ref | — |
 
 **Tasks:**
@@ -488,7 +493,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E1-S4 (PL-D4 Mano confirm); PL-E5-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no codegen toolchain exists) |
+| Status | Done — codegen toolchain wired: contracts/package.json build runs openapi-typescript → dist/index.d.ts (idempotent, committed); real consumption proven in academy-api profile.ts (imports generated types). Commits: 84af166, 72dd443. |
 | Prog-ref | PL-D4 |
 
 **Tasks:**
@@ -508,7 +513,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E5-S2; PL-E1-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no conformance test; no codegen drift lane) |
+| Status | Done (script form) — check-conformance.sh drift-gates openapi.yaml vs dist (tested: fails on change, passes after rebuild); automated CI execution lane remains Phase 3/IN-E6 (no CI yet). Commits: 84af166. |
 | Prog-ref | — |
 
 **Tasks:**
@@ -528,7 +533,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (coordination); academy-infra owns execution |
 | Dep | PL-E5-S1; academy-infra Swagger UI serving config (SPEC-IN-001) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — not audited at this granularity (FULL-STACK-AUDIT-2026-08-12.md §2.1; infra OWNED, see IN-E6) |
+| Status | Not Started — infra-owned (IN-E6 / Phase 3); openapi.yaml handoff path ready (SSOT in contracts/). This story's execution is NOT part of Phase 2 — track under IN-E6. |
 | Prog-ref | — |
 
 **Tasks:**
@@ -554,7 +559,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E3-S2 (migration 0007) |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (no `quintuple_command_ro` ro view/lane/role — C6 command-lane gap) |
+| Status | Done — quintuple_command_ro role + 2 aggregation views (metrics_completions_summary, metrics_tutor_engagement) live (migration 0006); SELECT granted on views only, zero base-table grants (live-verified). Commit: dae2ace. |
 | Prog-ref | — |
 
 **Tasks:**
@@ -574,7 +579,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | PL-E6-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (`command_read_log` table exists; read-trigger not confirmed) |
+| Status | Done — G5 self-audit via SECURITY DEFINER command_lane_query() (the only read path; direct view SELECT revoked); every lane call logs a command_read_log row (command_user/view_or_query/tenant_scope_accessed/read_at). Column shape aligned to SPEC-DM-001 §10. Live-verified: 0 base-table leaks, every read logged. Commit: dae2ace. |
 | Prog-ref | — |
 
 **Tasks:**
@@ -594,8 +599,8 @@ related:
 | Owner | Eng (tests); Founder (sign-off) |
 | Dep | PL-E6-S1; PL-E6-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.1 (G5 sign-off gate open; lane not built) |
-| Prog-ref | G5-verification (SPEC-DM-001 §10) — OPEN GATE |
+| Status | Done (test evidence) — G5 verification live-confirmed 2026-08-12: (a) zero base-table SELECT for quintuple_command_ro, (b) every command_lane_query call logs exactly one row. Founder sign-off (c) + credentials-in-secrets-store still to be recorded — see §4 gap. |
+| Prog-ref | G5-verification (SPEC-DM-001 §10) — Founder sign-off pending |
 
 **Tasks:**
 - **PL-E6-S3-T1:** Compile G5-verification test report from PL-E6-S1-T2, PL-E6-S2-T2; present to Founder
@@ -825,6 +830,7 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.1 | 2026-08-12 | **Phase 2 closure.** PL-E5-S1/S2/S3 → Done (SSOT consolidated, 10 paths; codegen wired + real consumption in academy-api profile.ts; conformance script drift-tested) — commits 84af166, 72dd443. PL-E5-S4 stays Not Started (infra-owned IN-E6, Phase 3). PL-E6-S1/S2/S3 → Done (G5 self-audit via SECURITY DEFINER command_lane_query; live-verified 0 leaks + every read logged; SPEC §10 column shape) — commit dae2ace. PL-E4-S4/S5 → Done (manual-trigger artifacts authored+tested; CI wiring = Phase 3/IN-E4) — commit 7eb8aa8. PL-E4-S2 post-launch fix logged (orphan-prune bug, commit 35e5ca9). PL-E4 related hardening logged (scaffold-skip, commits 35e5ca9/50b1104; 1253→1150 chunks). | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.1: PL-E1-S1/S2 Done, S3 Built-not-aligned, S4 Built-not-aligned (types-only); PL-E2 S1–S5 Done (migrations 0001–0005 live); PL-E3-S1 Done, S2 Built-not-aligned (command_read_log exists, no lane), S4/S5 Done (0009/0010 shipped), S3 unchanged (Done); PL-E4-S1–S3 Done (pipeline live, 1253 chunks), S4 Built-not-aligned (no swap), S5 stays Not Started (leakage hook absent); PL-E5-S1 Built-not-aligned, S2/S3 Not Started (no codegen/conformance), S4 not audited; PL-E6-S1/S3 Not Started (G5 open), S2 Built-not-aligned (log table only); PL-E7 S1–S3 Done; PL-E8-S4 Built-not-aligned (golden set 5/N), S5 Not Started, S3/S5 no change (external). Added PL-E8-S6 PROPOSAL flag — SPEC-DM-001 §4.2 RLS-helper set (Brain: amend to implemented helpers; no direct edit). | ctopod (Engineering) |
 | v1.0 | 2026-08-11 | PMO reconciliation (post AP-S3): PL-E3-S3 marked Done — assessor-domain schema (rubrics, capstone_submissions, viva_records, assessor_assignments, assessor_certifications, placement_outcomes; is_assessor(); ASSESSOR RLS) shipped via migrations 0026–0029, not migration 0008 as originally planned; File-ref superseded note added. BUILD-PL-001 §4.1 row-0008 correction deferred (reference-only zone — separate authorized pass required). | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all Not-Started task owners bound to Anand Ganesan (Founder & MD) — placeholder roles (Eng ×26, CTO ×3, Eng-coordination variant) replaced; Founder-co-owned rows (Eng…Founder variants, Founder, Founder / legal counsel) preserved unchanged. | Anand Ganesan (Founder & MD) |

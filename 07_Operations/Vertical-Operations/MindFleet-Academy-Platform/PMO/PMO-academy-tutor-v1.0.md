@@ -446,7 +446,7 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 | Owner | Anand (AP-045 delivery) |
 | Dep | PL-E8-S4 complete (AP-045 delivered) |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (golden seed authored: 5 of N cases, harness NOT built, no CI gate — #1 ranked launch gap; see §5 item 1) |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.3 (golden seed authored: 5 of N cases, harness NOT built, no CI gate — #1 ranked launch gap; see §5 item 1). **Partial-closure note 2026-08-12: content substrate COMPLETE — 32 cases, 100% chapter coverage (30/30), all live-verified against the real tutor. Remaining gap for this story is the RAGAS harness + CI gate (Phase 4), NOT case authoring.** |
 | Prog-ref | AP-045 |
 
 ### TU-E8-S3 — ADR P-001 embedding drift detection
@@ -494,6 +494,7 @@ Source: SPEC-TU-001 §10 RAGAS CI Gate — P-003 D-C1; ADR P-003; ADR P-001; Tut
 
 | Version | Date | Author | Change |
 |---|---|---|---|---|
+| v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E8-S2 partial-closure note.** Content substrate COMPLETE: golden Q&A set now 32 cases, 100% chapter coverage (30/30), all live-verified (commits 2ea0c61, 025c1db; 3 stale chunk IDs refreshed after scaffold-skip re-ingest). Status stays Built-not-aligned — harness + CI gate remain Phase 4, not case authoring. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E6-S1 → Done; TU-E4-S1 → Done.** TU-E6-S1-T-BUG1 CLOSED 2026-08-12 (model field reflects actual invoked model, live 'bedrock-sonnet'; commit 5554207). TU-E6-S1-T-BUG2 CLOSED 2026-08-12 (audit_ref is 26-char monotonic ULID, live 01jvrqh8e1020DQHE0KPHHQVRQ; commit 5554207). TU-E4-S1-T-BUG1 CLOSED 2026-08-12 (template names exam-prep/quiz-me; all 6 modes distinct, live-verified; commit 2c573ce). |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **TU-E7-S1 → Done.** Root cause (AP-E5-S1-T-BUG1) closed 2026-08-12 — see PMO-academy-api-v1.0.md for live row evidence. TU-E7-S1-T-NOTE updated: remaining open item is the scope_out classifier (tutor emits no_chunks/low_score only) — tracked separately, not part of this bug. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.3: TU-E1-S1/S2 Done, S3 Not Started (leakage hook absent); TU-E2-S1–S4 Done (5-stage pipeline live), S5 Not Started (RAGAS offline ARCH-ONLY); TU-E3 S1–S3 Done (params match ADR P-003 D-B1); TU-E4-S1 Done (bug open) + new bug task TU-E4-S1-T-BUG1 (style-registry naming exam/quiz vs exam-prep/quiz-me, AUDIT §3.6), S2/S3 Not Started; TU-E5 S1–S3 Done; TU-E6-S1 Done (bug open) + new bug tasks TU-E6-S1-T-BUG1 (model field hardcode, AUDIT §3.1) and TU-E6-S1-T-BUG2 (audit_ref non-UUID, AUDIT §3.3), S2 Done, S3 Built-not-aligned, S4 Not Started; TU-E7-S1 Done (bug open) cross-ref AP-E5 root cause + note task, S2–S4 Not Started; TU-E8-S2 Built-not-aligned (golden seed 5/N, no harness — #1 launch gap), S1/S3/S4 Not Started, S5 unchanged (AP-053 external). |
