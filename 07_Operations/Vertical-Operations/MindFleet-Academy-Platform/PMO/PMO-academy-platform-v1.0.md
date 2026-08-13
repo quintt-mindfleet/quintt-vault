@@ -3,9 +3,9 @@ title: "MindFleet Academy Platform — PMO: academy-platform (PMO-ACADEMY-PLATFO
 doc_type: PMO
 id: PMO-ACADEMY-PLATFORM
 status: living
-version: v1.1
+version: v1.2
 date: 2026-06-04
-last_updated: 2026-08-12
+last_updated: 2026-08-13
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
 agent_scope: internal-exclude
@@ -787,7 +787,7 @@ related:
 |---|---|
 | KB-cite | SPEC-PL-001 §9; SPEC-DM-001 §10 |
 | File-ref | BUILD-PL-001 §11, Open Items |
-| AC | All Phase-1 sign-off gates are closed: G5-verification (PL-E6-S3), AP-048 runbook (PL-E8-S1), AP-053 DPA (PL-E8-S3), AP-045 golden set (PL-E8-S4); RAGAS CI gate is passing; migrations 0001–0010 apply cleanly to a staging environment; Founder ratification recorded |
+| AC | All Phase-1 sign-off gates are closed: G5-verification (PL-E6-S3), AP-048 runbook (PL-E8-S1), AP-053 DPA (PL-E8-S3), AP-045 golden set (PL-E8-S4); RAGAS quality gate has a real scored baseline and is either PASSING or explicitly WAIVED by Founder ruling (see [[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]] §4 item 1 for waiver terms and conditions); migrations 0001–0010 apply cleanly to a staging environment; Founder ratification recorded |
 | Owner | Founder |
 | Dep | All prior epics and stories |
 | Est | TEAM-TO-SIZE |
@@ -830,6 +830,7 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.2 | 2026-08-13 | PL-E8-S5 AC corrected: RAGAS gate clause now requires a real scored baseline that is either PASSING or explicitly WAIVED by Founder ruling (register §4 item 1 waiver terms), replacing the unconditional "RAGAS CI gate is passing" — PL-E8-S5 was falsely blockable on an unconditional pass requirement that no longer reflects the Founder-ruled launch condition (register v1.16, TU-E8/IN-E7 launch-gate waiver). | Vault Agent (Hands) |
 | v1.1 | 2026-08-12 | **Phase 2 closure.** PL-E5-S1/S2/S3 → Done (SSOT consolidated, 10 paths; codegen wired + real consumption in academy-api profile.ts; conformance script drift-tested) — commits 84af166, 72dd443. PL-E5-S4 stays Not Started (infra-owned IN-E6, Phase 3). PL-E6-S1/S2/S3 → Done (G5 self-audit via SECURITY DEFINER command_lane_query; live-verified 0 leaks + every read logged; SPEC §10 column shape) — commit dae2ace. PL-E4-S4/S5 → Done (manual-trigger artifacts authored+tested; CI wiring = Phase 3/IN-E4) — commit 7eb8aa8. PL-E4-S2 post-launch fix logged (orphan-prune bug, commit 35e5ca9). PL-E4 related hardening logged (scaffold-skip, commits 35e5ca9/50b1104; 1253→1150 chunks). | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.1: PL-E1-S1/S2 Done, S3 Built-not-aligned, S4 Built-not-aligned (types-only); PL-E2 S1–S5 Done (migrations 0001–0005 live); PL-E3-S1 Done, S2 Built-not-aligned (command_read_log exists, no lane), S4/S5 Done (0009/0010 shipped), S3 unchanged (Done); PL-E4-S1–S3 Done (pipeline live, 1253 chunks), S4 Built-not-aligned (no swap), S5 stays Not Started (leakage hook absent); PL-E5-S1 Built-not-aligned, S2/S3 Not Started (no codegen/conformance), S4 not audited; PL-E6-S1/S3 Not Started (G5 open), S2 Built-not-aligned (log table only); PL-E7 S1–S3 Done; PL-E8-S4 Built-not-aligned (golden set 5/N), S5 Not Started, S3/S5 no change (external). Added PL-E8-S6 PROPOSAL flag — SPEC-DM-001 §4.2 RLS-helper set (Brain: amend to implemented helpers; no direct edit). | ctopod (Engineering) |
 | v1.0 | 2026-08-11 | PMO reconciliation (post AP-S3): PL-E3-S3 marked Done — assessor-domain schema (rubrics, capstone_submissions, viva_records, assessor_assignments, assessor_certifications, placement_outcomes; is_assessor(); ASSESSOR RLS) shipped via migrations 0026–0029, not migration 0008 as originally planned; File-ref superseded note added. BUILD-PL-001 §4.1 row-0008 correction deferred (reference-only zone — separate authorized pass required). | ctopod (Engineering) |
