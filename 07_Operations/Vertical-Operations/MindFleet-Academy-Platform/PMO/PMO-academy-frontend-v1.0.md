@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-frontend (PMO-ACADEMY-FRONTE
 doc_type: PMO
 id: PMO-ACADEMY-FRONTEND
 status: living
-version: v1.1
+version: v1.2
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -17,23 +17,29 @@ related:
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Design-System]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
+  - "[[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]]"
 ---
 # MindFleet Academy Platform — PMO: academy-frontend
 
 > PMO governs academy-frontend Phase-1 execution. See BUILD-FE-001 for architecture and grounding. Execution cadence governed by [[Operations-and-PMO-Blueprint-v1.0]]. Cross-repo deps on academy-platform cite committed PL-E* IDs. All Est = TEAM-TO-SIZE; Prog-ref populated in Excel rollup (deferred).
 >
-> ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag)
+> **PRIMARY SOURCE (AP-S6, 2026-08-14):** [[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] is now the primary source for FE-E epic scope, superseding the original 11-surface SPEC-FE-001 v1.0 assumptions baked into FE-E1 through FE-E8 story ACs.
 >
-> **Verified: FULL-STACK-AUDIT-2026-08-12.md §1.2 / §3.7 (top-10 gap #3).** There are
+> > **NOTE: FE-E1 through FE-E8 story ACs below were written against SPEC-FE-001 v1.0 (11 surfaces, 3 separate roles). SPEC-FE-001 is now v2.0 (23 screens, Student/Faculty/Admin-excluded). Story-by-story reconciliation is future work, not done in this packet — treat surface counts and role references in FE-E1–E8 as historical, defer to SPEC-FE-001 v2.0 §10 for current truth.**
+>
+> ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag) — **RESOLVED 2026-08-14, AP-S6**
+>
+> **RESOLVED 2026-08-14, AP-S6 — moot by design decision.** Full rebuild explicitly does not reference either `academy-frontend` or `academy-frontend-deployed` as design input (AP-S6 §0). No canonical-checkout decision needed; both are superseded, not merged.
+>
+> **Original verification (retained for audit):** **Verified: FULL-STACK-AUDIT-2026-08-12.md §1.2 / §3.7 (top-10 gap #3).** There are
 > **two diverged commits of the same repo**: `academy-frontend` (older main + local
 > lesson/tour system, 31 routes, Playwright tests, **no `tutor.tsx`**) and
 > `academy-frontend-deployed` (newer main + **mock `tutor.tsx`** + payment checkout,
-> 32 routes, no tests). This is a **genuine fork**, not dev-vs-prod. **This is a
-> blocking prerequisite before any further FE-E work is meaningful** — a canonical-
-> checkout decision is required first. **This packet does NOT resolve which checkout is
-> canonical; it flags only.** Until resolved, FE-E hour counts mean nothing. The
-> inspection report is also stale on multiple claims (says "not a git repo", claims
-> vitest, claims implemented tutor chat — all false; palette is amber tricolor, not teal).
+> 32 routes, no tests). This is a **genuine fork**, not dev-vs-prod. **This was a
+> blocking prerequisite before any further FE-E work was meaningful** — a canonical-
+> checkout decision was required first. The inspection report is also stale on multiple
+> claims (says "not a git repo", claims vitest, claims implemented tutor chat — all false;
+> palette is amber tricolor, not teal).
 
 ---
 
@@ -75,7 +81,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
+| Status | **Blocked — pending Founder ruling** (was: Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5). **Note (AP-S6, 2026-08-14):** DS-001's single-accent rule is in direct conflict with a 2026-08-14 Founder request for a 5-color brand system; approved mockups also show inconsistent accent usage (13/17 screens terracotta, 3/17 teal) that predates this ruling. Do not commit token values until resolved. Tracked as new story FE-E9-S1 below. |
 | Prog-ref | — |
 
 ### FE-E1-S4 — CI/CD wiring to academy-infra (CF Workers deploy)
@@ -537,10 +543,56 @@ related:
 
 ---
 
+## FE-E9 — Visual Design Finalization (AP-S6)
+
+> **Primary source:** [[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]]. Adds visual-design scope from the AP-S6 frontend rebuild session (2026-08-14).
+
+### FE-E9-S1 — Color palette ratification
+
+| Field | Value |
+|---|---|
+| KB-cite | AP-S6 §5 (Design tokens pending); Design-System.md 2. Foundations — Colour |
+| File-ref | BUILD-FE-001 §0 (tokens.css color PENDING note); Design-System.md |
+| AC | Founder provides 5-color system (or confirms single-accent DS-001 rule stands); Design-System.md amended accordingly; tokens.css updated |
+| Owner | Anand Ganesan (Founder & MD) |
+| Dep | FE-E1-S3 (token story blocked on this) |
+| Est | TEAM-TO-SIZE |
+| Status | **Blocked — awaiting Founder input** |
+| Prog-ref | — |
+
+### FE-E9-S2 — Remaining screen wireframes + mockups
+
+| Field | Value |
+|---|---|
+| KB-cite | AP-S6 §4 (screen taxonomy: Faculty group; Lesson Player states) |
+| File-ref | AP-S6 §12 (approved visual reference) |
+| AC | Faculty group (dashboard, review, escalation-queue) and Lesson Player (ContentBlock, ActivityBlock, SessionCloser states) wireframed + mocked up |
+| Owner | Anand Ganesan (Founder & MD) |
+| Dep | — |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
+### FE-E9-S3 — Onboarding screen content-collection redesign
+
+| Field | Value |
+|---|---|
+| KB-cite | AP-S6 (multi-persona onboarding); SPEC-FE-001 §5 (consent-led capture) |
+| File-ref | BUILD-FE-001 §2 |
+| AC | Onboarding field set revised for multi-persona audience (working professional / job-seeker / management / AI enthusiast); DPDPA "why we ask" language holds across all four personas; current single-funnel field set flagged as needing revision |
+| Owner | Anand Ganesan (Founder & MD) |
+| Dep | FE-E9-S2 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started — flagged, pending dedicated UX session per AG |
+| Prog-ref | — |
+
+---
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|---|
+|---|---|---|---|---|---|
+| v1.2 | 2026-08-14 | AP-S6 reconciliation (2026-08-14): resolved diverged-checkout blocking prerequisite (moot by design decision); flagged FE-E1-S3 color-token story (DS-001 tokens) as blocked pending Founder ruling; added FE-E9 epic (color ratification, remaining wireframes, onboarding persona redesign); flagged FE-E1–E8 story ACs as written against superseded SPEC-FE-001 v1.0, pending future reconciliation pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.5: added document-level BLOCKING PREREQUISITE flag — two diverged checkouts (academy-frontend vs academy-frontend-deployed), genuine fork, canonical-checkout decision required before further FE-E work (audit §1.2/§3.7, top-10 gap #3; not resolved in this packet). All FE-E1–E7 stories reclassified Built, not spec-aligned (surfaces/code exist but deviated — mock tutor, no SSOT contract client, governance UI not on chat surface, auth isolation unverified). FE-E8 stories stay Not Started (ARCH-ONLY / PMO-ACCURATE; accessibility/mobile not verified). FE-E7-S5 stays Not Started (AP-054 design gap). Nothing is a clean Done. | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — infra lead, Mano + design, design first — blocked until AP-054) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-04 | Initial living draft. 8 epics, 37 stories. All KB-cites ground-verified. Cross-repo PL-E5-S1/S2 deps cited. AP-054 design gap flagged. | Anand Ganesan (Founder & MD) |
