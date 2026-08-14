@@ -3,7 +3,7 @@ title: "Academy Platform — Build Guide: academy-frontend (BUILD-FE-001)"
 doc_type: Build Guide
 id: BUILD-FE-001
 status: living
-version: v1.2
+version: v1.4
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -25,7 +25,7 @@ related:
 
 > **Color tokens RATIFIED (AP-S6, 2026-08-14)** — see Design-System.md v0.3 for the full 5-role token block. `tokens.css` may now be populated. **Note:** the 17 previously-approved mockups (SPEC-FE-001 v2.0 §12) were generated against the old terracotta accent and require a **recolor pass** before being treated as final visual reference — structure/layout/copy from those approvals still holds, color does not.
 
-> **[PROPOSED — Mano confirm]** Directory layout below reflects spec-grounded paths for `routes/`, `lib/api/`, and `lib/auth/`. Component structure is PROPOSED; confirm before scaffolding. No version pins are stated except where spec-locked — confirm all tooling versions with Mano before initialising lockfiles. **FE-D1 gate: TanStack Start must be confirmed by Mano before any scaffold.** Source: SPEC-FE-001 §2 (## §2 Stack — FE-D1).
+> **FE-D1 ratified 2026-08-14. Stack: React 19 + TanStack Start + Tailwind + Radix/shadcn + Framer Motion, deployed to Cloudflare Workers.** Directory layout below reflects spec-grounded paths for `routes/`, `lib/api/`, and `lib/auth/`. Component structure is defined by the §0 tree + Design-System.md v0.3. No version pins are stated except where spec-locked. Source: SPEC-FE-001 §2 (## §2 Stack — FE-D1).
 
 ### Directory Tree
 
@@ -83,7 +83,7 @@ All route paths are grounded in SPEC-FE-001 §10 (## §10 Surface Inventory + Ro
 | Component | Version / Value | Locked? | Source |
 |---|---|---|---|
 | React | 19 | Yes — explicitly named in spec | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
-| TanStack Start (Router/SSR) | [PROPOSED — Mano confirm; FE-D1 gate blocks scaffold] | No | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
+| TanStack Start (Router/SSR) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Founder ruling, already proven in production on quintt.co.in |
 | Vite | [PROPOSED — Mano confirm] | No | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
 | Cloudflare Workers (deploy target) | (infra-locked deploy target) | Yes — SPEC-IN-001 §3 locks CF Workers as FE target | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)); SPEC-FE-001 §2 FE-D1 |
 | openapi-fetch typed client | [PROPOSED — Mano confirm; PL-D4 reversible] | No | ADR P-006 AP6.2; SPEC-FE-001 §3 (## §3 Contract Consumption) |
@@ -91,13 +91,18 @@ All route paths are grounded in SPEC-FE-001 §10 (## §10 Surface Inventory + Ro
 | supabase-js | [PROPOSED — Mano confirm version] | No | SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)) |
 | TanStack Query | [PROPOSED — Mano confirm] | No | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
 | Zustand (global state — UI only) | [PROPOSED — Mano confirm] | No | SPEC-FE-001 §2 (## §2 Stack — FE-D1) |
+| Tailwind CSS (styling) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Maps directly to Design-System.md v0.3 tokens |
+| Radix UI (component primitives) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Satisfies SPEC-FE-001 §8 WCAG requirement |
+| shadcn/ui (component patterns) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Component patterns on Radix primitives + Tailwind |
+| Framer Motion (motion) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Required by Lesson-Module-Architecture Part 6 Stage 2 animation spec (previously undocumented gap) |
+| lucide-react (icons) | Yes — ratified by Founder, AP-S6 2026-08-14 | Yes | Icon set for all surfaces |
 
-> **Note:** React 19 is the only version-locked item here. All other tooling requires Mano confirmation before lockfile initialisation. FE-D1 (TanStack Start) is gated — scaffold nothing until Mano confirms.
+> **Note:** React 19 + TanStack Start + Tailwind + Radix/shadcn + Framer Motion + lucide-react are ratified (AP-S6, 2026-08-14). Remaining `[PROPOSED — Mano confirm]` rows (Vite, openapi-fetch, supabase-js, TanStack Query, Zustand) are genuinely low-stakes and reversible, not blocking.
 
 ### Bootstrap (local dev only)
 
 ```bash
-# GATE: Confirm FE-D1 (TanStack Start) with Mano before running any of the below.
+# GATE: FE-D1 ratified 2026-08-14 (TanStack Start confirmed, not blocking).
 
 # Clone [PROPOSED — confirm package manager]
 git clone <repo-url> academy-frontend && cd academy-frontend
@@ -207,7 +212,13 @@ Eight mandatory rules — every Tutor answer surface implements all eight:
 7. **Credential gates gold** (`<CredentialGateTag>`): `--gold` pill (`★ Credential gate`) from day one.
 8. **Certificate leads with verification ID** + public `/certificates/verify/{code}` link. Not decorative seals.
 
-Component inventory (Design-System.md 6. Component patterns + AP-S6): `<CitationChip>`, `<AbstentionBlock>`, `<GovernanceMicroline>`, `<CredentialGateTag>` (--gold), `<ConsentToggle>`, `<PacingPresetControl>` (three-preset segmented control: take-your-time/comfortable/quick, lives in Preferences per AP-S6 §5), `<ModeSwitchChip>` (Tutor's mode-switch-offered state, distinct visual treatment from citation chip, per AP-S6 §7), `<RetakeDisclaimer>` (mandatory unmissable messaging on assessment retake per AP-S6 §6).
+Component inventory — reconciled to actual implementation state (academy-frontend HEAD `1c312c5`, post Batch-1/2/3):
+
+**BUILT (implemented, live in the repo):** `<AppShell>` (persistent sidebar + top governance bar; role-conditional Student/Faculty nav — Faculty items shown via `isFaculty` prop, default off), `<Card>` / `<CardHeader>` / `<CardTitle>` / `<CardContent>` (shadcn-style on plain divs), `<GovernancePill>` (DS-001 §5 `grounded · cited · audited` microline), `<KPICard>`, `<CourseCard>`, `<ActivityRow>`, `<ProgressBar>` (extracted, shared across Dashboard / Progress / Course overview / Module overview), `<TutorFAB>`, `<FormField>`, `<SegmentedControl>` (generic 3+ option control), `<ToggleRow>` (label + description + switch), `<OptionRow>` (selectable MCQ row). Build-guide component paths follow the §0 tree; all live under `src/components/`.
+
+**STILL PENDING (governance-critical, not yet built):** `<CitationChip>`, `<AbstentionBlock>`, `<GovernanceMicroline>`, `<ModeSwitchChip>`, `<CredentialGateTag>` (--gold), `<ConsentToggle>`, `<RetakeDisclaimer>`. `<PacingPresetControl>` — Preferences route renders the visual three-preset `<SegmentedControl>` (take-your-time/comfortable/quick, Comfortable default) but it is **not yet wired to real pacing logic**; the local `pace` state is UI-only until Preferences wiring lands.
+
+> **Known placeholders requiring follow-on work:** AppShell's `isFaculty` role gate is a hardcoded prop (real auth/role-check is FE-D2/C9 dependent); the pathname-based no-shell route list in `__root.tsx` is a pilot stand-in for a real public/authenticated boundary; My Learning and module-detail links use hardcoded placeholder IDs pending real course-data wiring.
 
 > **`<StyleModeSelector>` (6-mode dropdown, FE-D4) is DEPRECATED (AP-S6 §7).** Replace with the explicit user-triggered mode-switch pattern per AP-S6 §7 — do not scaffold the dropdown.
 
@@ -275,13 +286,13 @@ Component inventory (Design-System.md 6. Component patterns + AP-S6): `<Citation
 - [ ] WCAG 2.1 AA baseline across all 11 surfaces (FE-D5)
 - [ ] AP-051 prototype refresh complete; token extraction aligned with Design-System.md 9. Usage & extension
 - [ ] AP-054 mentor escalation-queue UI designed + implemented (design gap; SPEC-FE-001 §11)
-- [ ] TanStack Start confirmed by Mano before any scaffold (FE-D1 gate)
+- [x] TanStack Start ratified by Founder (FE-D1), AP-S6 2026-08-14 — not blocking scaffold
 
 ## Open Items
 
 | ID | Item | Owner | Blocker? |
 |---|---|---|---|
-| FE-D1-gate | TanStack Start confirmation: must confirm with Mano before scaffold (FE-D1) | Mano | Yes — blocks FE-E1 |
+| FE-D1-gate | TanStack Start confirmation — **RATIFIED 2026-08-14 (Founder, AP-S6)** — no longer blocking | Founder | No — resolved |
 | AP-051 | Prototype refresh + DS-001 token alignment: sync 10 × v0.1 prototypes to 6-mode selector; extract shared token block per Design-System.md 9. Usage & extension | Mano / Design | No — update before production handoff |
 | AP-054 | Mentor escalation-queue UI design gap: SPEC-FE-001 §11 flags no prototype; DS-001 surface inventory omits mentor-facing surface; design required before Phase-1 implementation | Design / AG | Phase-1 blocker if mentor UX required |
 | FE-D6-gate | Mobile Phase-2 scoping: native/dedicated mobile deferred per SPEC-FE-001 §9 (## §9 Mobile Phasing — FE-D6) | AG | Phase-2 only |
@@ -290,6 +301,8 @@ Component inventory (Design-System.md 6. Component patterns + AP-S6): `<Citation
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-08-15 | Component inventory reconciled to actual implementation state post Batch-1/2/3 (10 route commits, academy-frontend HEAD `1c312c5`): §4.4 now groups BUILT (AppShell, Card family, GovernancePill, KPICard, CourseCard, ActivityRow, ProgressBar, TutorFAB, FormField, SegmentedControl, ToggleRow, OptionRow) vs STILL PENDING governance-critical components (CitationChip, AbstentionBlock, GovernanceMicroline, ModeSwitchChip, CredentialGateTag, ConsentToggle, RetakeDisclaimer; PacingPresetControl visual-only). Known-placeholder note added (isFaculty gate, pathname no-shell list, hardcoded nav IDs). | ctopod (Engineering) |
+| v1.3 | 2026-08-14 | **FE-D1 ratified (TanStack Start confirmed, no longer blocking).** Polish-layer stack specified: Tailwind CSS, Radix UI, shadcn/ui, Framer Motion, lucide-react — closes previously undocumented gap between DS-001 tokens and actual component/animation implementation. §0 top note + stack table + gate rows updated. | Anand Ganesan (Founder & MD) |
 | v1.2 | 2026-08-14 | Color tokens ratified per Design-System.md v0.3; PENDING note resolved; flagged 17 approved mockups need recolor pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-14 | Route structure and component inventory updated per AP-S6 (2026-08-14) approved design. StyleModeSelector deprecated in favor of explicit mode-switch pattern. Admin route removed (out-of-repo). Color tokens explicitly flagged pending, not silently assumed. | ctopod (Engineering) |
 | v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. All citations ground-verified against SPEC-FE-001 v1.0, Design-System.md v0.2, Contract Registry v1.0.9, ADR P-006 v1.0, ADR P-004 v1.0. | Anand Ganesan (Founder & MD) |
