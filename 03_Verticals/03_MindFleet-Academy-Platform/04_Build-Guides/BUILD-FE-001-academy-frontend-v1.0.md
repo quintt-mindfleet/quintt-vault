@@ -3,7 +3,7 @@ title: "Academy Platform — Build Guide: academy-frontend (BUILD-FE-001)"
 doc_type: Build Guide
 id: BUILD-FE-001
 status: living
-version: v1.0
+version: v1.1
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -23,6 +23,8 @@ related:
 
 ## §0 Quick-Start
 
+> **Color tokens PENDING (AP-S6, 2026-08-14):** design tokens (colour) in `src/styles/tokens.css` are **PENDING** — do **not** hardcode terracotta/teal values into components yet. Blocked on Design-System.md color-palette ruling, tracked PMO FE-E9-S1. Build structural/layout code against DS-001's non-color tokens (spacing, radius, type scale) now; color values land in a follow-up commit once ratified.
+
 > **[PROPOSED — Mano confirm]** Directory layout below reflects spec-grounded paths for `routes/`, `lib/api/`, and `lib/auth/`. Component structure is PROPOSED; confirm before scaffolding. No version pins are stated except where spec-locked — confirm all tooling versions with Mano before initialising lockfiles. **FE-D1 gate: TanStack Start must be confirmed by Mano before any scaffold.** Source: SPEC-FE-001 §2 (## §2 Stack — FE-D1).
 
 ### Directory Tree
@@ -32,31 +34,47 @@ academy-frontend/
 ├── src/
 │   ├── routes/
 │   │   ├── __root.tsx           # TanStack Router root layout + auth guard
-│   │   ├── auth/                # thin /auth redirect (SPEC-FE-001 §10)
+│   │   ├── auth/                # thin /auth redirect (SPEC-FE-001 v2.0 §10)
 │   │   ├── onboarding/
+│   │   ├── pricing/
+│   │   ├── payment/
 │   │   ├── dashboard/
-│   │   ├── module/
+│   │   ├── course/              # 3-level nested: Course overview → Module overview → Lesson
+│   │   │   └── [courseId]/
+│   │   │       ├── index.tsx            # Course overview
+│   │   │       └── module/
+│   │   │           └── [moduleId]/
+│   │   │               ├── index.tsx            # Module overview
+│   │   │               └── lesson/
+│   │   │                   └── [lessonId].tsx   # Lesson player
 │   │   ├── tutor/
+│   │   ├── assessment/
+│   │   ├── progress/
 │   │   ├── capstone/
 │   │   ├── viva/
 │   │   ├── certificate/
-│   │   ├── assessor/
-│   │   ├── admin/
-│   │   ├── pricing/
-│   │   └── payment/
+│   │   ├── profile/
+│   │   ├── preferences/
+│   │   ├── billing/
+│   │   └── faculty/
+│   │       ├── index.tsx            # Faculty dashboard
+│   │       ├── review/              # Capstone review
+│   │       └── escalation-queue/    # Escalation queue (net-new)
 │   ├── components/
 │   │   ├── governance/          # citation chip, abstention block, audit microline — DS-001 §5
-│   │   ├── tutor/               # style-mode selector, chat thread — FE-D4
+│   │   ├── tutor/               # chat thread, mode-switch chip (AP-S6 §7) — StyleModeSelector DEPRECATED
 │   │   └── ui/                  # DS-001 base tokens + components
 │   ├── lib/
 │   │   ├── api/                 # openapi-fetch typed client (generated from @academy/contracts)
 │   │   └── auth/                # supabase-js session + tenant resolution — FE-D2 / C9
 │   └── styles/
-│       └── tokens.css           # DS-001 CSS variables (colour, type, space)
+│       └── tokens.css           # DS-001 CSS variables (colour PENDING per FE-E9-S1; type, space)
 ├── wrangler.toml                # Cloudflare Workers config [PROPOSED — Mano confirm]
 ├── vite.config.ts               # [PROPOSED — Mano confirm]
 └── package.json
 ```
+
+> **NOTE (AP-S6, 2026-08-14):** `/admin` route is **removed** — Admin is out-of-repo (`academy-command`), not a route in academy-frontend. The former flat `/module` is now the 3-level nested `course/` → `module/` → `lesson/` structure. Route set now matches SPEC-FE-001 v2.0 §10 (23 screens, Student + Faculty only).
 
 All route paths are grounded in SPEC-FE-001 §10 (## §10 Surface Inventory + Role Mapping). The `lib/auth/` module is grounded in SPEC-FE-001 §4 (## §4 Auth / Session — FE-D2 (C9)). The `lib/api/` module is grounded in SPEC-FE-001 §3 (## §3 Contract Consumption) and ADR P-006 AP6.2. All governance components are grounded in SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 §5, Mandatory)).
 
@@ -189,7 +207,9 @@ Eight mandatory rules — every Tutor answer surface implements all eight:
 7. **Credential gates gold** (`<CredentialGateTag>`): `--gold` pill (`★ Credential gate`) from day one.
 8. **Certificate leads with verification ID** + public `/certificates/verify/{code}` link. Not decorative seals.
 
-Component inventory (Design-System.md 6. Component patterns): `<CitationChip>`, `<AbstentionBlock>`, `<GovernanceMicroline>`, `<StyleModeSelector>` (6-mode dropdown, FE-D4), `<CredentialGateTag>` (--gold), `<ConsentToggle>`.
+Component inventory (Design-System.md 6. Component patterns + AP-S6): `<CitationChip>`, `<AbstentionBlock>`, `<GovernanceMicroline>`, `<CredentialGateTag>` (--gold), `<ConsentToggle>`, `<PacingPresetControl>` (three-preset segmented control: take-your-time/comfortable/quick, lives in Preferences per AP-S6 §5), `<ModeSwitchChip>` (Tutor's mode-switch-offered state, distinct visual treatment from citation chip, per AP-S6 §7), `<RetakeDisclaimer>` (mandatory unmissable messaging on assessment retake per AP-S6 §6).
+
+> **`<StyleModeSelector>` (6-mode dropdown, FE-D4) is DEPRECATED (AP-S6 §7).** Replace with the explicit user-triggered mode-switch pattern per AP-S6 §7 — do not scaffold the dropdown.
 
 ## §5 Interfaces
 
@@ -270,4 +290,5 @@ Component inventory (Design-System.md 6. Component patterns): `<CitationChip>`, 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-14 | Route structure and component inventory updated per AP-S6 (2026-08-14) approved design. StyleModeSelector deprecated in favor of explicit mode-switch pattern. Admin route removed (out-of-repo). Color tokens explicitly flagged pending, not silently assumed. | ctopod (Engineering) |
 | v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. All citations ground-verified against SPEC-FE-001 v1.0, Design-System.md v0.2, Contract Registry v1.0.9, ADR P-006 v1.0, ADR P-004 v1.0. | Anand Ganesan (Founder & MD) |
