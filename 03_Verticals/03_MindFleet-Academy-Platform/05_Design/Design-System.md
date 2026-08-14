@@ -138,7 +138,7 @@ These are not styling — they are the brand expressed as interface. They are ma
 1. **Citations are always visible and traceable.** Every grounded answer shows a citation
    chip (`chapter_id · section_heading`) that expands to the `source_path`. Never a bare
    claim.
-2. **Abstention is a styled feature, not an error.** Out-of-scope → calm clay-edged block,
+2. **Abstention is a styled feature, not an error.** Out-of-scope → calm block with 2px `--ink-soft` left border,
    plain reason, and an escalation path ("Ask a mentor"). Never red, never a failure state.
 3. **The audit microline appears under generated answers** — `grounded · cited · audited ✓`
    in faint mono. The audit trail surfaced as a trust signal.
@@ -230,6 +230,6 @@ Eleven surfaces + a thin auth redirect. All share this system.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v0.3 | 2026-08-14 | Color system replaced per AP-S6 (2026-08-14): single-teal-accent superseded by 5-role Quintuple brand palette (Platinum Mist neutral base + Topaz/Amethyst/Verdant/Onyx/Crimson sub-palettes, Onyx dark dropped). Founder-ratified. Extends restraint principle to "one job per color" across 5 roles rather than 1. ; §6/§9 component-pattern and usage-rule language reconciled to the new token set (retired teal/gold/clay references removed). | ctopod (Engineering) |
+| v0.3 | 2026-08-14 | Color system replaced per AP-S6 (2026-08-14): single-teal-accent superseded by 5-role Quintuple brand palette (Platinum Mist neutral base + Topaz/Amethyst/Verdant/Onyx/Crimson sub-palettes, Onyx dark dropped). Founder-ratified. Extends restraint principle to "one job per color" across 5 roles rather than 1. ; §6/§9 component-pattern and usage-rule language reconciled to the new token set (retired teal/gold/clay references removed). ; §5 residual clay reference closed. | ctopod (Engineering) |
 | v0.2 | 2026-06-03 | §6 style-mode selector updated: Segmented control (Standard/Simple/Exam-prep) → dropdown for six modes per SPEC-TU-001 §5 (five voice/level grouped + quiz-me set apart; SPEC-FE-001 §7). Assessor score scale retains segmented control. | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-06-03 | Initial design system extracted from the 11-surface prototype suite. Direction, colour, type, space/motion, governance-UI principles, component patterns, responsive rules, surface inventory. | Anand Ganesan (Founder) |
