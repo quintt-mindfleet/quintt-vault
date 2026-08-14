@@ -1,7 +1,21 @@
+---
+title: "MindFleet Academy — Lesson Module Architecture"
+type: vertical-kb
+status: living
+version: v1.1
+last_updated: 2026-08-14
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+related:
+  - "[[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]]"
+vault_path: "Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Lesson-Module-Architecture-v1.0.md"
+tags: [academy-platform, lesson-module, architecture, time-lock, content-protection, pacing, vertical-kb]
+---
+
 # MindFleet Academy — Lesson Module Architecture
-## Version: 1.0 DRAFT
+## Version: 1.1 (Living — amended 2026-08-14)
 ## Document type: Architectural Specification — Founder Review Required
-## Status: Draft — not ratified
+## Status: Living
 ## Vault path: 03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Lesson-Module-Architecture-v1.0.md
 ## Author: AG (Anand Ganesan) via Claude
 ## Date: 2026-06-16
@@ -308,9 +322,11 @@ This is Option A (soft gate) as locked in the design session. Option B (hard gat
 | Component | Minimum time | Enforcement mechanism | Student experience |
 |-----------|-------------|----------------------|-------------------|
 | HookBlock | 3 minutes | Input appears at 30s; explanation unlocks after submission | Reads question, thinks, types response |
-| ContentBlock | Derived from word count at 200 WPM | Paragraphs stream sequentially; end-of-block button appears after last paragraph | Reads content at natural pace |
+| ContentBlock | Derived from word count at 150 WPM baseline (Comfortable preset); 110/150/200 WPM three-preset range, learner-selectable in Preferences; soft minimum = 65–75% of estimate, not 100% | Paragraphs stream sequentially; end-of-block button appears after last paragraph | Reads content at natural pace |
 | ActivityBlock | Per segment.minutes in frontmatter | Submit disabled until time elapsed AND response has content | Completes task |
 | SessionCloser | 2 minutes | XP animation is unskippable (8s); minimum display before Complete appears | Reviews synthesis |
+
+**Accessibility override (mandatory, all components):** an unbounded "need more time" control is always available to the learner, exempting them from every minimum-time enforcement above. This satisfies WCAG 2.2 SC 2.2.1 (timing adjustable — Level A, non-optional); no minimum time is enforced against a learner who invokes it.
 
 ### 4.3 Time Tracking
 
@@ -707,6 +723,7 @@ The following decisions are locked by this document and require explicit founder
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
+| v1.1 | 2026-08-14 | WPM baseline revised 200→150 (three-preset range 110/150/200) + accessibility override added, per AP-S6 research (pacing-equity study) and Founder ruling 2026-08-14. | ctopod (Engineering) |
 | v1.0 | 2026-06-16 | Initial architecture. Based on curriculum vault analysis (WS-T1-S01 through S10, DT-00, CAS v1.2, ADR P-001/002/003), design session decisions, and content pipeline design. | AG via Claude |
 
 ---
