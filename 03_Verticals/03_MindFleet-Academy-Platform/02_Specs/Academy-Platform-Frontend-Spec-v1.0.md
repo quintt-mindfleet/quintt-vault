@@ -3,7 +3,7 @@ title: "Academy Platform — Frontend Spec (SPEC-FE-001)"
 doc_type: Specification
 id: SPEC-FE-001
 status: Specified
-version: v1.0
+version: v2.0
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -148,35 +148,39 @@ DS-001 §6 updated in edit B to sync the component table to six modes.
 
 ## §10 Surface Inventory + Role Mapping
 
-Reference DS-001 §8 for the authoritative surface list. Role assignments:
+> **Superseded 2026-08-14 per AP-S6.** Admin is NOT a product role — see AP-S6 §2. Assessor and Trainer/mentor are merged into a single Faculty persona. Authoritative source: [[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] §2 (role model) and §4 (screen taxonomy).
 
-| Surface | Student | Assessor | Admin |
-|---|---|---|---|
-| Tutor chat | ✓ | | |
-| Student dashboard | ✓ | | |
-| Module / lesson view | ✓ | | |
-| Capstone (AI-use disclosure) | ✓ (submitter) | ✓ (reviewer) | |
-| Viva | ✓ (participant) | ✓ (assessor) | |
-| Certificate | ✓ | | |
-| Assessor console | | ✓ | |
-| Admin console | | | ✓ |
-| Onboarding | ✓ | | |
-| Pricing | ✓ | | |
-| Payment | ✓ | | |
-| Auth / login (`/auth`) | ✓ | ✓ | ✓ |
+| Group | Screens | Notes |
+|---|---|---|
+| Onboarding (4) | Auth, Onboarding, Pricing, Payment | Payment triggered from Dashboard per §3, not sequential funnel step |
+| Learning (6) | Dashboard, Course overview, Module overview, Lesson player, Assessment, Progress | Lesson player is the highest-complexity screen in the product — see §5 |
+| AI Tutor (1 screen / 6 states) | Empty, active thread, citation-expanded, abstention, escalation, **mode-switch-offered/confirmed (new, §7)** | Governance-UI mandatory on every state |
+| Credentials (3) | Capstone submit, Viva (student), Certificate | Certificate is a permanent point-in-time snapshot — see §6 |
+| Faculty (4) | Faculty dashboard, Capstone review, Viva session (assessor), Escalation queue | Escalation queue is net-new — no prior frontend existed |
+| Utility (4, shared) | Profile, Preferences/Settings, Billing, Notifications | Preferences houses the pacing-preset control, §5 |
 
 ## §11 Forward Refs / Open
 
 | Item | Status | Notes |
 |---|---|---|
-| Mentor / trainer escalation-queue surface | **Unspecified — Phase-1 gap** | SPEC-AP-001 §4 fully specifies the mentor claim/resolve flow (G3.3/G3.4); DS-001 11-surface inventory does not include a mentor-facing UI. The loop does not close without one. Flag for design; separate Cowork packet. |
+| Mentor / trainer escalation-queue surface | **Resolved — AP-S6, see §4 Faculty group** | Faculty group in AP-S6 §4 now explicitly includes Escalation queue as a designed surface (wireframed, approved). No longer a Phase-1 gap. |
+| Design-System.md color-token update | **Blocked** | Pending Founder ruling on 5-color brand system vs DS-001 single-accent rule (see companion PMO packet, tracked as FE-E9-S1) |
 | Prototype refresh + production token extraction | AP-051 (Not Started) | Sync prototypes + DS-001 to 6-mode selector; extract shared token block per DS-001 §9; per §7/§11 |
 | Mobile Phase-2 | Deferred | FLAG-FRONTEND (System Architecture) |
 | TanStack Start confirmation | Open | Mano to confirm FE-D1 before scaffolding |
 | Prototypes as design references | Standing note | 10 × v0.1 HTML files in `05_Design/Prototypes/`; not the build; pending refresh (AP-051) |
 
+## §12 Approved Visual Reference (AP-S6, 2026-08-14)
+
+The following **17 screens** have Founder-approved ChatGPT-generated mockups from the AP-S6 session (2026-08-14). These are the **binding visual reference for build**:
+
+Auth, Onboarding, Pricing, Payment, Dashboard, Course overview, Module overview, Lesson player HookBlock, Assessment, Progress, Tutor active-conversation, Capstone, Viva, Certificate, Profile, Preferences, Billing.
+
+Remaining screens still pending wireframe + mockup pass: Faculty group (dashboard, review, escalation-queue); Lesson Player's ContentBlock / ActivityBlock / SessionCloser states.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v2.0 | 2026-08-14 | Superseded §10/§11 per AP-S6 (2026-08-14): 11→23 screens, 3-separate-roles→Student/Faculty/Admin-excluded model, Faculty merges Assessor+Trainer, mentor escalation-queue gap resolved, 17 screens visually approved. Color-token update tracked separately, blocked pending Founder ruling. | ctopod (Engineering) |
 | v1.0 | 2026-06-03 | Specified. academy-frontend: stack lock (React 19 / TanStack Start + Router / Vite / CF Workers, TanStack Query + Zustand) FE-D1; C1 consumption via generated openapi-fetch client, C2-via-api; supabase-js auth + server-resolved tenant_id FE-D2; enrollment state machine formalised; governance-UI obligations (DS-001 §5) formalised; 6-mode dropdown selector FE-D4; WCAG 2.1 AA FE-D5; responsive Phase-1 / mobile Phase-2 FE-D6. Flags mentor escalation-queue surface gap (§11). Founder-ruled. | Anand Ganesan (Founder & MD) |
