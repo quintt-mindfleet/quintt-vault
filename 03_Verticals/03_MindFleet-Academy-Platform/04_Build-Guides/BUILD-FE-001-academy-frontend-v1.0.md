@@ -3,7 +3,7 @@ title: "Academy Platform — Build Guide: academy-frontend (BUILD-FE-001)"
 doc_type: Build Guide
 id: BUILD-FE-001
 status: living
-version: v1.4
+version: v1.5
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -204,7 +204,7 @@ Source: SPEC-FE-001 §6 (## §6 Governance-UI Rendering (Formalised — DS-001 �
 Eight mandatory rules — every Tutor answer surface implements all eight:
 
 1. **Citation chips** (`<CitationChip>`): `▣ chapter_id · section_heading` (--accent-tint bg, --accent border); click expands source_path. Never a bare claim.
-2. **Abstention block** (`<AbstentionBlock>`): `--surface-2` bg, 2px `--clay` left border, plain reason, "Ask a mentor" CTA (→ C7 escalation). Never red.
+2. **Abstention block** (`<AbstentionBlock>`): `--surface-2` bg, 2px `--ink-soft` left border (Design-System.md v0.3 supersedes the older `--clay`), plain reason, "Ask a mentor" CTA (→ C7 escalation). Never red.
 3. **Audit microline** (`<GovernanceMicroline>`): `grounded · cited · audited ✓` in IBM Plex Mono (--ink-faint) under every Tutor answer.
 4. **Mono marks governed facts** (`<IBM Plex Mono>`): citation chips, audit microline, credential IDs, timestamps, role names, "why we ask" microcopy.
 5. **Consent-led data capture** (`<ConsentToggle>`): each field states purpose; granular + revocable; 18+ enforcement.
@@ -212,11 +212,13 @@ Eight mandatory rules — every Tutor answer surface implements all eight:
 7. **Credential gates gold** (`<CredentialGateTag>`): `--gold` pill (`★ Credential gate`) from day one.
 8. **Certificate leads with verification ID** + public `/certificates/verify/{code}` link. Not decorative seals.
 
-Component inventory — reconciled to actual implementation state (academy-frontend HEAD `1c312c5`, post Batch-1/2/3):
+Component inventory — reconciled to actual implementation state (academy-frontend HEAD `2b04543`, post Tutor / Faculty / Lesson-Player / pacing-store / Onboarding work; all 23 screens now implemented):
 
-**BUILT (implemented, live in the repo):** `<AppShell>` (persistent sidebar + top governance bar; role-conditional Student/Faculty nav — Faculty items shown via `isFaculty` prop, default off), `<Card>` / `<CardHeader>` / `<CardTitle>` / `<CardContent>` (shadcn-style on plain divs), `<GovernancePill>` (DS-001 §5 `grounded · cited · audited` microline), `<KPICard>`, `<CourseCard>`, `<ActivityRow>`, `<ProgressBar>` (extracted, shared across Dashboard / Progress / Course overview / Module overview), `<TutorFAB>`, `<FormField>`, `<SegmentedControl>` (generic 3+ option control), `<ToggleRow>` (label + description + switch), `<OptionRow>` (selectable MCQ row). Build-guide component paths follow the §0 tree; all live under `src/components/`.
+**BUILT (implemented, live in the repo):** `<AppShell>` (persistent sidebar + top governance bar; role-conditional Student/Faculty nav — Faculty items shown via `isFaculty` prop, default off), `<Card>` / `<CardHeader>` / `<CardTitle>` / `<CardContent>` (shadcn-style on plain divs), `<GovernancePill>` (DS-001 §5 `grounded · cited · audited` microline), `<KPICard>`, `<CourseCard>`, `<ActivityRow>`, `<ProgressBar>` (extracted, shared across Dashboard / Progress / Course overview / Module overview), `<TutorFAB>` (route-aware — null on `/tutor`), `<FormField>` (uncontrolled by default; optional controlled `value`/`onChange` for multi-step forms), `<SegmentedControl>` (generic 3+ option control), `<ToggleRow>` (label + description + switch; `readOnly` for Faculty viewing), `<OptionRow>` (selectable MCQ row), `<CitationChip>` (outlined accent, click-to-expand `source_path`), `<GovernanceMicroline>` (faint mono, accent dots, distinct from `<GovernancePill>`), `<AbstentionBlock>` (`--surface-2`, 2px `--ink-soft` border, Ask-a-mentor CTA), `<ModeSwitchChip>` (tutor-tint, explicit user-triggered per AP-S6 §7), `<QueueRow>` (Faculty queue rows; type-tag color-coded capstone=accent / escalation=tutor / viva=success), `<RubricScore>` (interactive 5-criteria scoring, Faculty review), `<SegmentChrome>` (Lesson Player persistent header — progress dots, override link, `aria-live` SC 4.1.3). Build-guide component paths follow the §0 tree; all live under `src/components/`.
 
-**STILL PENDING (governance-critical, not yet built):** `<CitationChip>`, `<AbstentionBlock>`, `<GovernanceMicroline>`, `<ModeSwitchChip>`, `<CredentialGateTag>` (--gold), `<ConsentToggle>`, `<RetakeDisclaimer>`. `<PacingPresetControl>` — Preferences route renders the visual three-preset `<SegmentedControl>` (take-your-time/comfortable/quick, Comfortable default) but it is **not yet wired to real pacing logic**; the local `pace` state is UI-only until Preferences wiring lands.
+**Hooks / state:** `useMinimumEngagement` (generic pacing-timer hook, `src/hooks/`; soft-minimum + full-exemption accessibility override per AP-S6 §5, WCAG 2.2 SC 2.2.1), `PacingPreferenceProvider` (`src/lib/store.tsx` — shared React Context; Preferences and the Lesson Player's `ContentSegment` now read/write one source of truth instead of duplicated local state).
+
+**STILL PENDING:** only `<ConsentToggle>`, `<CredentialGateTag>` (--gold), `<RetakeDisclaimer>` remain — no screen currently requires them. Pacing preference is shared via `PacingPreferenceProvider` (React Context). Not yet persisted — resets on reload; persistence is follow-on work once the auth/profile API exists.
 
 > **Known placeholders requiring follow-on work:** AppShell's `isFaculty` role gate is a hardcoded prop (real auth/role-check is FE-D2/C9 dependent); the pathname-based no-shell route list in `__root.tsx` is a pilot stand-in for a real public/authenticated boundary; My Learning and module-detail links use hardcoded placeholder IDs pending real course-data wiring.
 
@@ -301,6 +303,7 @@ Component inventory — reconciled to actual implementation state (academy-front
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-08-15 | Full §4.4 reconciliation post Tutor / Faculty / Lesson-Player / pacing-store / Onboarding work, academy-frontend HEAD `2b04543`: all 23 screens now implemented; governance components moved to BUILT (CitationChip, GovernanceMicroline, AbstentionBlock — border corrected to `--ink-soft` per DS v0.3, ModeSwitchChip, QueueRow, RubricScore, SegmentChrome) plus hooks/state (useMinimumEngagement, PacingPreferenceProvider — one shared source replacing duplicated pacing state; not yet persisted, follow-on once auth/profile API exists). STILL PENDING reduced to ConsentToggle, CredentialGateTag, RetakeDisclaimer. Stale "PacingPresetControl visual-only" language removed. Clean recolor audit (no code changes needed — token-driven from initial implementation, per Design-System.md v0.3). | ctopod (Engineering) |
 | v1.4 | 2026-08-15 | Component inventory reconciled to actual implementation state post Batch-1/2/3 (10 route commits, academy-frontend HEAD `1c312c5`): §4.4 now groups BUILT (AppShell, Card family, GovernancePill, KPICard, CourseCard, ActivityRow, ProgressBar, TutorFAB, FormField, SegmentedControl, ToggleRow, OptionRow) vs STILL PENDING governance-critical components (CitationChip, AbstentionBlock, GovernanceMicroline, ModeSwitchChip, CredentialGateTag, ConsentToggle, RetakeDisclaimer; PacingPresetControl visual-only). Known-placeholder note added (isFaculty gate, pathname no-shell list, hardcoded nav IDs). | ctopod (Engineering) |
 | v1.3 | 2026-08-14 | **FE-D1 ratified (TanStack Start confirmed, no longer blocking).** Polish-layer stack specified: Tailwind CSS, Radix UI, shadcn/ui, Framer Motion, lucide-react — closes previously undocumented gap between DS-001 tokens and actual component/animation implementation. §0 top note + stack table + gate rows updated. | Anand Ganesan (Founder & MD) |
 | v1.2 | 2026-08-14 | Color tokens ratified per Design-System.md v0.3; PENDING note resolved; flagged 17 approved mockups need recolor pass. | ctopod (Engineering) |
