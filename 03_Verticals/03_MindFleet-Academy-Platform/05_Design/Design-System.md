@@ -3,7 +3,7 @@ title: "MindFleet Academy — Platform Design System"
 doc_type: Design-System
 id: DS-001
 status: Living
-version: v0.2
+version: v0.3
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG)"
@@ -35,43 +35,45 @@ calm, exact, spacious, restrained. Elegance comes from what is left out. The sin
 job of every surface is to make governance-first behaviour (grounding, citation, audit,
 abstention, consent) feel premium rather than bureaucratic.
 
-One rule above all: **restraint.** One accent colour, hairline borders, generous space,
-one orchestrated load moment per surface. No gradients-for-decoration, no second accent,
-no heavy shadows.
+One rule above all: **restraint.** Hairline borders, generous space,
+one orchestrated load moment per surface. No gradients-for-decoration, no heavy shadows.
+Restraint now means one job per color across five roles (Topaz/accent, Amethyst/tutor,
+Verdant/success, Crimson/err), not one color total. No color may be used outside its
+assigned role — this is the same discipline, extended.
 
 ---
 
 ## 2. Foundations — Colour
 
-Warm paper, warm near-black ink, and a single verified-teal accent. The teal is
-load-bearing: it is the semantic colour of *trust / grounded / verified / governed*.
-**Do not introduce a second accent.** Blue and purple are deliberately avoided (generic).
+Platinum Mist neutral base with a five-role Quintuple brand palette. The four role hues are
+load-bearing: Topaz = action, Amethyst = tutor, Verdant = success, Crimson = error. **No
+colour may be used outside its assigned role.**
 
 ```css
---paper:#F7F6F2;        /* app background — warm off-white, never stark white */
---surface:#FFFFFF;      /* raised surfaces / cards */
---surface-2:#FCFBF8;    /* recessed surfaces (abstention, inputs, wells) */
---ink:#1B1B19;          /* primary text — warm near-black */
---ink-soft:#55534D;     /* secondary text */
---ink-faint:#908D85;    /* metadata, governance microline, captions */
---line:#E7E4DC;         /* hairline borders */
---line-soft:#EFEDE6;    /* softer internal dividers */
---accent:#11635B;       /* verified-teal — trust, grounding, governance, primary CTA */
---accent-deep:#0B4A44;  /* hover / pressed / accent text */
---accent-tint:#E7F0EE;  /* chip / pill / selected-state background */
---accent-line:#CFE2DE;  /* accent-tinted borders */
---clay:#9A6A43;         /* abstention edge + warning — calm, never alarm-red */
---gold:#B08A3E;         /* credential gates (capstone/viva) — distinct from progression */
---err:#A23B32;          /* incorrect answer / hard error only — used sparingly */
+--paper:#FFFCFC;         /* Onyx-light — page background */
+--surface:#FFFFFF;       /* raised cards */
+--surface-2:#F5F6F7;     /* Platinum-Mist-lightest — recessed surfaces */
+--ink:#2B2E33;           /* Platinum-Mist-dark — primary text */
+--ink-soft:#7B7F85;      /* Platinum-Mist-mid — secondary text */
+--ink-faint:#C1C4C8;     /* Platinum-Mist-light — metadata, captions */
+--line:#C1C4C8;          /* Platinum-Mist-light — hairline borders */
+--line-soft:#E3E4E6;     /* derived, softer internal dividers */
+--accent:#E6A520;        /* Topaz-deep — PRIMARY CTA */
+--accent-tint:#FFD77A;   /* Topaz-light — hover/tint backgrounds, badge fills */
+--accent-hover:#C48A15;  /* derived ~15% darker than accent — no hover stop in source doc, engineering may fine-tune within Topaz family */
+--tutor:#7A3F91;         /* Amethyst-deep — Tutor identity */
+--tutor-tint:#C59DD9;    /* Amethyst-light */
+--success:#2E6B46;       /* Verdant-deep — mastery, verified, completed */
+--success-tint:#5DA87A;  /* Verdant-light */
+--err:#8B1E1E;           /* Crimson-deep — errors, destructive actions only */
+--err-tint:#C74D4D;      /* Crimson-light — error backgrounds */
 ```
 
-Semantic rules:
-- **Accent (teal)** = anything verified, grounded, governed, or primary. Citations,
-  governed pills, audit ticks, primary buttons, selected states.
-- **Gold** = credential gates only (capstone, viva, certificate). Signals "this is the
-  thing you earn the certificate at" — visually separate from ordinary module progression.
-- **Clay** = abstention and soft warnings. Abstention is a *feature*, so it is never red.
-- **Err (red)** = reserved for genuine errors (a wrong MCQ answer). Almost never used.
+Semantic rules — one job per colour:
+- **Topaz (accent)** = primary CTA, interactive emphasis, primary actions. Anything actionable.
+- **Amethyst (tutor)** = Tutor identity — the Tutor's visual voice across surfaces.
+- **Verdant (success)** = mastery, verified, completed, success states.
+- **Crimson (err)** = errors and destructive actions only. Used sparingly.
 
 ---
 
@@ -229,5 +231,6 @@ Eleven surfaces + a thin auth redirect. All share this system.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-08-14 | Color system replaced per AP-S6 (2026-08-14): single-teal-accent superseded by 5-role Quintuple brand palette (Platinum Mist neutral base + Topaz/Amethyst/Verdant/Onyx/Crimson sub-palettes, Onyx dark dropped). Founder-ratified. Extends restraint principle to "one job per color" across 5 roles rather than 1. | ctopod (Engineering) |
 | v0.2 | 2026-06-03 | §6 style-mode selector updated: Segmented control (Standard/Simple/Exam-prep) → dropdown for six modes per SPEC-TU-001 §5 (five voice/level grouped + quiz-me set apart; SPEC-FE-001 §7). Assessor score scale retains segmented control. | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-06-03 | Initial design system extracted from the 11-surface prototype suite. Direction, colour, type, space/motion, governance-UI principles, component patterns, responsive rules, surface inventory. | Anand Ganesan (Founder) |
