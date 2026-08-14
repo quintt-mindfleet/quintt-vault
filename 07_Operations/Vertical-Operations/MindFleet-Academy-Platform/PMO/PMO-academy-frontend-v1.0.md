@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-frontend (PMO-ACADEMY-FRONTE
 doc_type: PMO
 id: PMO-ACADEMY-FRONTEND
 status: living
-version: v1.2
+version: v1.3
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -81,7 +81,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | **Blocked — pending Founder ruling** (was: Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5). **Note (AP-S6, 2026-08-14):** DS-001's single-accent rule is in direct conflict with a 2026-08-14 Founder request for a 5-color brand system; approved mockups also show inconsistent accent usage (13/17 screens terracotta, 3/17 teal) that predates this ruling. Do not commit token values until resolved. Tracked as new story FE-E9-S1 below. |
+| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5. **Unblocked 2026-08-14 — color ruling resolved (FE-E9-S1). Token commit may proceed against Design-System.md v0.3.** |
 | Prog-ref | — |
 
 ### FE-E1-S4 — CI/CD wiring to academy-infra (CF Workers deploy)
@@ -553,11 +553,11 @@ related:
 |---|---|
 | KB-cite | AP-S6 §5 (Design tokens pending); Design-System.md 2. Foundations — Colour |
 | File-ref | BUILD-FE-001 §0 (tokens.css color PENDING note); Design-System.md |
-| AC | Founder provides 5-color system (or confirms single-accent DS-001 rule stands); Design-System.md amended accordingly; tokens.css updated |
+| AC | Founder provides 5-color system (or confirms single-accent DS-001 rule stands); Design-System.md amended accordingly; tokens.css updated. **Resolved: 5-role Quintuple brand palette adopted (Platinum Mist base, Topaz/Amethyst/Verdant/Crimson roles, Onyx dark dropped). See Design-System.md v0.3.** |
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S3 (token story blocked on this) |
 | Est | TEAM-TO-SIZE |
-| Status | **Blocked — awaiting Founder input** |
+| Status | **Done — ratified 2026-08-14** |
 | Prog-ref | — |
 
 ### FE-E9-S2 — Remaining screen wireframes + mockups
@@ -586,12 +586,26 @@ related:
 | Status | Not Started — flagged, pending dedicated UX session per AG |
 | Prog-ref | — |
 
+### FE-E9-S4 — Recolor pass on 17 approved mockups
+
+| Field | Value |
+|---|---|
+| KB-cite | Design-System.md v0.3; SPEC-FE-001 v2.0 §12 |
+| File-ref | BUILD-FE-001 §0 (color RATIFIED note) |
+| AC | All 17 previously-approved screens (Auth, Onboarding, Pricing, Payment, Dashboard, Course overview, Module overview, Lesson player HookBlock, Assessment, Progress, Tutor active-conversation, Capstone, Viva, Certificate, Profile, Preferences, Billing) regenerated or manually recolored to replace terracotta with Topaz per the new 5-role system; structure/layout/copy unchanged from original approval |
+| Owner | Anand Ganesan (Founder & MD) |
+| Dep | FE-E9-S1 |
+| Est | TEAM-TO-SIZE |
+| Status | Not Started |
+| Prog-ref | — |
+
 ---
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|---|
+| v1.3 | 2026-08-14 | Color palette ratified (FE-E9-S1 Done); FE-E1-S3 unblocked; new story FE-E9-S4 (recolor pass on 17 approved mockups) added. | ctopod (Engineering) |
 | v1.2 | 2026-08-14 | AP-S6 reconciliation (2026-08-14): resolved diverged-checkout blocking prerequisite (moot by design decision); flagged FE-E1-S3 color-token story (DS-001 tokens) as blocked pending Founder ruling; added FE-E9 epic (color ratification, remaining wireframes, onboarding persona redesign); flagged FE-E1–E8 story ACs as written against superseded SPEC-FE-001 v1.0, pending future reconciliation pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.5: added document-level BLOCKING PREREQUISITE flag — two diverged checkouts (academy-frontend vs academy-frontend-deployed), genuine fork, canonical-checkout decision required before further FE-E work (audit §1.2/§3.7, top-10 gap #3; not resolved in this packet). All FE-E1–E7 stories reclassified Built, not spec-aligned (surfaces/code exist but deviated — mock tutor, no SSOT contract client, governance UI not on chat surface, auth isolation unverified). FE-E8 stories stay Not Started (ARCH-ONLY / PMO-ACCURATE; accessibility/mobile not verified). FE-E7-S5 stays Not Started (AP-054 design gap). Nothing is a clean Done. | ctopod (Engineering) |
 | v1.0 | 2026-08-09 | Owner binding (G1 packet): all TEAM-TO-SIZE owners (incl. qualified variants — infra lead, Mano + design, design first — blocked until AP-054) bound to Anand Ganesan (Founder & MD); qualifier notes preserved. | Anand Ganesan (Founder & MD) |
