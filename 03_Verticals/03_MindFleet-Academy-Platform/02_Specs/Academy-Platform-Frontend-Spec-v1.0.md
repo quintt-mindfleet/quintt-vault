@@ -178,9 +178,11 @@ Auth, Onboarding, Pricing, Payment, Dashboard, Course overview, Module overview,
 
 Remaining screens still pending wireframe + mockup pass: Faculty group (dashboard, review, escalation-queue); Lesson Player's ContentBlock / ActivityBlock / SessionCloser states.
 
+**Color status (2026-08-14):** these 17 approvals covered structure, layout, and copy only. Color tokens have since changed (Design-System.md v0.3 — Topaz replaces terracotta as primary accent). All 17 require a recolor pass before being treated as final; do not build against the terracotta values visible in the original mockup images.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v2.0 | 2026-08-14 | Superseded §10/§11 per AP-S6 (2026-08-14): 11→23 screens, 3-separate-roles→Student/Faculty/Admin-excluded model, Faculty merges Assessor+Trainer, mentor escalation-queue gap resolved, 17 screens visually approved. Color-token update tracked separately, blocked pending Founder ruling. | ctopod (Engineering) |
+| v2.0 | 2026-08-14 | Superseded §10/§11 per AP-S6 (2026-08-14): 11→23 screens, 3-separate-roles→Student/Faculty/Admin-excluded model, Faculty merges Assessor+Trainer, mentor escalation-queue gap resolved, 17 screens visually approved. Color-token update tracked separately, blocked pending Founder ruling. ; §12 addended 2026-08-14 to flag color-recolor requirement post Design-System.md v0.3. | ctopod (Engineering) |
 | v1.0 | 2026-06-03 | Specified. academy-frontend: stack lock (React 19 / TanStack Start + Router / Vite / CF Workers, TanStack Query + Zustand) FE-D1; C1 consumption via generated openapi-fetch client, C2-via-api; supabase-js auth + server-resolved tenant_id FE-D2; enrollment state machine formalised; governance-UI obligations (DS-001 §5) formalised; 6-mode dropdown selector FE-D4; WCAG 2.1 AA FE-D5; responsive Phase-1 / mobile Phase-2 FE-D6. Flags mentor escalation-queue surface gap (§11). Founder-ruled. | Anand Ganesan (Founder & MD) |
