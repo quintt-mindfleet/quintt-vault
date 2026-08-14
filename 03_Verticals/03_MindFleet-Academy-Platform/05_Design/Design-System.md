@@ -161,21 +161,21 @@ Recurring, reusable components. Each carries a governance rule, not just a look.
 
 | Component | Purpose / rule |
 |---|---|
-| **Governed pill** (header) | Mono, teal-tint, pulsing dot. Standing promise: grounded · cited · audited. |
-| **Citation chip** | `▣ chapter_id · section_heading`, teal-tint, click-to-expand `source_path`. |
-| **Governance microline** | Faint mono row under tutor answers; teal dot markers. |
-| **Abstention block** | `--surface-2`, 2px `--clay` left border, plain reason + escalation CTA. |
+| **Governed pill** (header) | Mono, `--accent-tint` (Topaz-light), pulsing dot. Standing promise: grounded · cited · audited. |
+| **Citation chip** | `▣ chapter_id · section_heading`, `--accent-tint` (Topaz-light), click-to-expand `source_path`. |
+| **Governance microline** | Faint mono row under tutor answers; `--accent` (Topaz) dot markers. |
+| **Abstention block** | `--surface-2`, 2px `--ink-soft` left border, plain reason + escalation CTA. |
 | **Style-mode selector** | Six modes per SPEC-TU-001 §5; dropdown, five voice/level grouped (standard/simple/exam-prep/eli5/conversational) + quiz-me set apart (SPEC-FE-001 §7). Rendering-only. Assessor score scale retains segmented control. |
 | **Card** | `--surface`, 1px `--line`, `--r-lg`, whisper shadow. The default container. |
-| **KPI card** | Mono label, large `--t-num` number, up/down delta in teal/err. |
-| **Funnel bar** | Horizontal track + teal fill; label + count + %. Drop-off made visible. |
-| **Path step** | Timeline with `done` (teal ✓) / `now` (teal ring) / `locked` (faded) states. |
-| **Credential-gate tag** | Gold pill (`★ Credential gate`). Distinct from progression tags. |
+| **KPI card** | Mono label, large `--t-num` number, up/down delta in `--success` (Verdant, positive) / `--err` (Crimson, negative). |
+| **Funnel bar** | Horizontal track + `--accent` (Topaz) fill; label + count + %. Drop-off made visible. |
+| **Path step** | Timeline with `done` (`--success` ✓) / `now` (`--accent` ring) / `locked` (faded) states. |
+| **Credential-gate tag** | `--accent` (Topaz-deep) pill (`★ Credential gate`). Distinct from progression tags. |
 | **Consent toggle** | Pill switch; paired with purpose text + revocability note. |
 | **State-machine strip** | `account → onboarding → plan → payment → verified → active`; provider-agnostic. |
-| **Tutor avatar** | Teal-gradient `MF` tile. The Tutor's consistent identity across surfaces. |
+| **Tutor avatar** | `--tutor` (Amethyst) gradient `MF` tile. The Tutor's consistent identity across surfaces. |
 | **Persistent Tutor FAB** | Always one tap away; carries `grounded · cited` even at rest. |
-| **Primary / ghost button** | Teal pill / transparent hairline pill. One primary action per view. |
+| **Primary / ghost button** | `--accent` (Topaz) pill / transparent hairline pill. One primary action per view. |
 
 ---
 
@@ -217,8 +217,7 @@ Eleven surfaces + a thin auth redirect. All share this system.
 ## 9. Usage & extension
 
 - **Start every new surface** from the `:root` token block + the header pattern + a card.
-- **Never add a second accent.** If something needs emphasis, use weight, space, or the
-  teal — not a new hue. Gold is for credential gates only; clay for abstention/warning.
+- **Each of the five roles (paper/ink neutrals, Topaz, Amethyst, Verdant, Crimson) has exactly one job — see §2.** Do not use a role color outside its assigned meaning, and do not introduce a sixth. Abstention uses `--ink-soft` (neutral), not a dedicated warning color — abstention is a feature, not an alarm state.
 - **Fonts** load from Google Fonts CDN; keep the exact two families and weights.
 - **For production:** extract this token block to a single shared source (CSS custom
   properties file, or Tailwind theme) and import it everywhere. The per-file duplication in
@@ -231,6 +230,6 @@ Eleven surfaces + a thin auth redirect. All share this system.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v0.3 | 2026-08-14 | Color system replaced per AP-S6 (2026-08-14): single-teal-accent superseded by 5-role Quintuple brand palette (Platinum Mist neutral base + Topaz/Amethyst/Verdant/Onyx/Crimson sub-palettes, Onyx dark dropped). Founder-ratified. Extends restraint principle to "one job per color" across 5 roles rather than 1. | ctopod (Engineering) |
+| v0.3 | 2026-08-14 | Color system replaced per AP-S6 (2026-08-14): single-teal-accent superseded by 5-role Quintuple brand palette (Platinum Mist neutral base + Topaz/Amethyst/Verdant/Onyx/Crimson sub-palettes, Onyx dark dropped). Founder-ratified. Extends restraint principle to "one job per color" across 5 roles rather than 1. ; §6/§9 component-pattern and usage-rule language reconciled to the new token set (retired teal/gold/clay references removed). | ctopod (Engineering) |
 | v0.2 | 2026-06-03 | §6 style-mode selector updated: Segmented control (Standard/Simple/Exam-prep) → dropdown for six modes per SPEC-TU-001 §5 (five voice/level grouped + quiz-me set apart; SPEC-FE-001 §7). Assessor score scale retains segmented control. | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-06-03 | Initial design system extracted from the 11-surface prototype suite. Direction, colour, type, space/motion, governance-UI principles, component patterns, responsive rules, surface inventory. | Anand Ganesan (Founder) |
