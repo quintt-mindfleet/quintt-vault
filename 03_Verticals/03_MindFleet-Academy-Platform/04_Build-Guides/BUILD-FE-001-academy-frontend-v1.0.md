@@ -3,7 +3,7 @@ title: "Academy Platform — Build Guide: academy-frontend (BUILD-FE-001)"
 doc_type: Build Guide
 id: BUILD-FE-001
 status: living
-version: v1.1
+version: v1.2
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -23,7 +23,7 @@ related:
 
 ## §0 Quick-Start
 
-> **Color tokens PENDING (AP-S6, 2026-08-14):** design tokens (colour) in `src/styles/tokens.css` are **PENDING** — do **not** hardcode terracotta/teal values into components yet. Blocked on Design-System.md color-palette ruling, tracked PMO FE-E9-S1. Build structural/layout code against DS-001's non-color tokens (spacing, radius, type scale) now; color values land in a follow-up commit once ratified.
+> **Color tokens RATIFIED (AP-S6, 2026-08-14)** — see Design-System.md v0.3 for the full 5-role token block. `tokens.css` may now be populated. **Note:** the 17 previously-approved mockups (SPEC-FE-001 v2.0 §12) were generated against the old terracotta accent and require a **recolor pass** before being treated as final visual reference — structure/layout/copy from those approvals still holds, color does not.
 
 > **[PROPOSED — Mano confirm]** Directory layout below reflects spec-grounded paths for `routes/`, `lib/api/`, and `lib/auth/`. Component structure is PROPOSED; confirm before scaffolding. No version pins are stated except where spec-locked — confirm all tooling versions with Mano before initialising lockfiles. **FE-D1 gate: TanStack Start must be confirmed by Mano before any scaffold.** Source: SPEC-FE-001 §2 (## §2 Stack — FE-D1).
 
@@ -290,5 +290,6 @@ Component inventory (Design-System.md 6. Component patterns + AP-S6): `<Citation
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-08-14 | Color tokens ratified per Design-System.md v0.3; PENDING note resolved; flagged 17 approved mockups need recolor pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-14 | Route structure and component inventory updated per AP-S6 (2026-08-14) approved design. StyleModeSelector deprecated in favor of explicit mode-switch pattern. Admin route removed (out-of-repo). Color tokens explicitly flagged pending, not silently assumed. | ctopod (Engineering) |
 | v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. All citations ground-verified against SPEC-FE-001 v1.0, Design-System.md v0.2, Contract Registry v1.0.9, ADR P-006 v1.0, ADR P-004 v1.0. | Anand Ganesan (Founder & MD) |
