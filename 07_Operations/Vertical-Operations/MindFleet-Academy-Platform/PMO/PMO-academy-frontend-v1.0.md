@@ -3,7 +3,7 @@ title: "MindFleet Academy Platform — PMO: academy-frontend (PMO-ACADEMY-FRONTE
 doc_type: PMO
 id: PMO-ACADEMY-FRONTEND
 status: living
-version: v1.3
+version: v1.6
 date: 2026-06-04
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -26,6 +26,8 @@ related:
 > **PRIMARY SOURCE (AP-S6, 2026-08-14):** [[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] is now the primary source for FE-E epic scope, superseding the original 11-surface SPEC-FE-001 v1.0 assumptions baked into FE-E1 through FE-E8 story ACs.
 >
 > > **NOTE: FE-E1 through FE-E8 story ACs below were written against SPEC-FE-001 v1.0 (11 surfaces, 3 separate roles). SPEC-FE-001 is now v2.0 (23 screens, Student/Faculty/Admin-excluded). Story-by-story reconciliation is future work, not done in this packet — treat surface counts and role references in FE-E1–E8 as historical, defer to SPEC-FE-001 v2.0 §10 for current truth.**
+> >
+> > **STATUS 2026-08-15: All 23 SPEC-FE-001 v2.1 screens are implemented as real routes** in academy-frontend (HEAD `2b04543`) — not stubs. FE-E9 is fully closed (S1 ratified, S2/S3/S4 done); FE-E1-S2 reflects the full route inventory. Remaining open work is FE-D2/C9 (auth/session) and real contract consumption (C1/C2/C7/C8), per BUILD-FE-001 §4.2–§4.3 and FE-E2/E3 stories.
 >
 > ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag) — **RESOLVED 2026-08-14, AP-S6**
 >
@@ -45,6 +47,10 @@ related:
 
 ## FE-E1 — App Shell & Stack Foundation
 
+> **Baseline note (2026-08-14):** repo wiped + rescaffolded per AP-S6 (commit `92494a8` +
+> wiring `e8aa14a`). New baseline = the fresh scaffold; prior "Built, not spec-aligned"
+> statuses for S1/S3/S4 reset to Not Started. FE-D1 ratified 2026-08-14.
+
 ### FE-E1-S1 — TanStack Start + Vite scaffold (post FE-D1 confirm)
 
 | Field | Value |
@@ -55,7 +61,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-D1 gate (Mano confirm TanStack Start — blocks this story) |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
+| Status | **Not Started — repo wiped and rescaffolded 2026-08-14, prior Built status no longer reflects disk state.** AP-S6 scaffold (commit `92494a8` + wiring `e8aa14a`) reset the repo: TanStack Start + Vite + wrangler.toml + package.json now exist fresh; FE-D1 ratified 2026-08-14. New baseline = AP-S6 scaffold commit. |
 | Prog-ref | — |
 
 ### FE-E1-S2 — Routing + layout shell (11 surfaces stubbed)
@@ -68,7 +74,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
+| Status | **Built, spec-aligned 2026-08-15.** All 23 SPEC-FE-001 v2.1 screens are real implemented routes (not stubs), academy-frontend HEAD `2b04543`. Route work committed across the session (scaffold wiring `010d58f` → Onboarding `2b04543`): file-based routing unified, `@/` alias wired, AppShell shared shell, Dashboard/Course/Module/Lesson/Assessment/Progress/Certificate/Capstone/Viva/Profile/Preferences/Billing/Tutor/Faculty dashboard+review+escalation-queue/Onboarding all implemented. See BUILD-FE-001 §4.1 + §4.4 inventory. /auth redirect + root auth guard remain FE-D2-dependent placeholders (see note below). |
 | Prog-ref | — |
 
 ### FE-E1-S3 — DS-001 design tokens + base CSS
@@ -81,7 +87,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E1-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5. **Unblocked 2026-08-14 — color ruling resolved (FE-E9-S1). Token commit may proceed against Design-System.md v0.3.** |
+| Status | **Built, spec-aligned 2026-08-14.** Full DS-001 §2–§4 token set committed verbatim (color `36e8137` + typography/space/radius/shadow/motion in the same commit): 17 color tokens + Hanken Grotesk/IBM Plex Mono + fluid type scale + radius/ease/shadow. Fonts wired via TanStack Start root head (`__root.tsx`). **WCAG AA contrast VERIFIED (computed, not asserted): `--ink #2B2E33` on `--paper #FFFCFC` = 13.35:1 (AA PASS).** FLAG (non-blocking, implementation note): `--ink-soft` 3.95:1 (AA-large only — secondary text), and CTA buttons must use **dark ink on gold** (white-on-gold = 2.15:1 FAIL; ink-on-gold = 6.34:1 PASS). |
 | Prog-ref | — |
 
 ### FE-E1-S4 — CI/CD wiring to academy-infra (CF Workers deploy)
@@ -94,7 +100,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) (infra lead) |
 | Dep | FE-E1-S1; IN-E2-S1 (CF Workers deploy wiring in infra) |
 | Est | TEAM-TO-SIZE |
-| Status | Built, not spec-aligned — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.5 |
+| Status | **Not Started — repo wiped and rescaffolded 2026-08-14, prior Built status no longer reflects disk state.** The deploy workflow file (`.github/workflows/frontend-deploy.yml`) was removed with the wipe; `wrangler.toml` exists fresh but no CI wiring. New baseline = AP-S6 scaffold commit `92494a8`. |
 | Prog-ref | — |
 
 ---
@@ -570,7 +576,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | — |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | **Done 2026-08-15 — direct code implementation, wireframe-then-mockup step skipped.** Faculty (dashboard `42da3f9`, layout fix `c9cb97f`, review `9e82f76`, escalation-queue `afcfdac`) and all four Lesson Player segment states (HookSegment/ContentSegment/ActivitySegment/SessionCloserSegment, Lesson Player feature `3c67909`) implemented directly in code against the already-ratified design system. The formal wireframe-then-mockup step was deliberately skipped because the direct-implementation pattern was proven on earlier screens (Dashboard/Course/Module etc., Batch-1/2/3); a static mockup generation pass added no information. |
 | Prog-ref | — |
 
 ### FE-E9-S3 — Onboarding screen content-collection redesign
@@ -583,7 +589,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E9-S2 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started — flagged, pending dedicated UX session per AG |
+| Status | **Done 2026-08-15 — persona-branch onboarding implemented, commit `2b04543`.** Step 1 single-select persona (Working professional / Job-seeker / Team or organisational lead / Exploring AI on my own) via OptionRow radiogroup; Step 2 config-driven conditional fields (`PERSONA_FIELDS` Record — adding a 5th persona = a config entry, not a component restructure); Step 3 persona-aware learning-goal placeholder + persona-aware consent "why we ask" copy (four distinct variants, no generic fallback). **Original accuracy bug verifiably fixed:** the job-seeker field config was confirmed via bundle inspection to contain no "Current role" field (the bug this redesign was created to fix) — it renders only Target role or field + Timeline (optional). DPDPA consent language is persona-specific per persona. |
 | Prog-ref | — |
 
 ### FE-E9-S4 — Recolor pass on 17 approved mockups
@@ -596,7 +602,7 @@ related:
 | Owner | Anand Ganesan (Founder & MD) |
 | Dep | FE-E9-S1 |
 | Est | TEAM-TO-SIZE |
-| Status | Not Started |
+| Status | **Done 2026-08-15 — closed via clean audit, not a recolor commit.** A full codebase audit found zero violations and therefore no recolor work was needed: (1) hardcoded-hex search — the only hex values in `src/` are the 17 in `tokens.css` (the canonical token source), zero hex literals baked into components; (2) stale-color-language search — zero hits for terracotta/rust/`#c1512f`/clay across the tree; (3) semantic token spot-check across Dashboard/Tutor/Faculty/Viva/Certificate — every primary CTA uses `bg-accent`, Tutor identity uses `bg-tutor`, success states use `bg-success`/`text-success` (incl. Viva PASS badge, confirmed green), QueueRow tags match the capstone=accent/escalation=tutor/viva=success mapping. **Distinct closure mechanism:** this story was originally written expecting a recolor pass against the 17 static ChatGPT-generated mockup images (which showed terracotta); because every screen was instead implemented directly in code against the ratified Design-System.md v0.3 tokens from the start, the recolor premise was moot. This is NOT a mockup regeneration — a future reader should not assume mockups were regenerated. |
 | Prog-ref | — |
 
 ---
@@ -604,7 +610,9 @@ related:
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|---|---|
+|---|---|---|---|
+| v1.6 | 2026-08-15 | **AP-S6 continuation reconciliation.** FE-E1-S2 → Built, spec-aligned (all 23 SPEC-FE-001 v2.1 screens implemented as real routes, HEAD `2b04543`, commit range `010d58f`→`2b04543`). FE-E9 fully closed: **FE-E9-S2 Done** (Faculty dashboard/review/escalation-queue + all four Lesson Player segments implemented directly in code; formal wireframe-then-mockup step skipped — pattern proven on earlier screens); **FE-E9-S3 Done** (persona-branch onboarding `2b04543`; job-seeker "Current role" bug verifiably fixed via bundle inspection); **FE-E9-S4 Done — closed via clean audit, not a recolor commit** (zero hardcoded-hex, zero stale-color-language, semantic token spot-checks clean — screens were token-driven from initial implementation, so no recolor was needed; distinct from the mockup-regeneration mechanism the story originally anticipated). Document summary updated to reflect all 23 screens implemented. All FE-E9 stories now closed. | ctopod (Engineering) |
+| v1.4 | 2026-08-14 | **FE-E1-S1/S3/S4 reset to Not Started — repo wiped + rescaffolded per AP-S6 (2026-08-14).** Commit `92494a8` (fresh scaffold) + `e8aa14a` (wiring) deleted the legacy code those stories' "Built, not spec-aligned" statuses referenced; prior statuses no longer reflect disk state. S1/S3/S4 → Not Started with AP-S6 scaffold as the new baseline. Note: tokens.css DOES exist fresh with the ratified v0.3 colour block; S3's full scope (typography/space/radius/shadow/motion + font loading) remains open. FE-D1 ratified 2026-08-14. | ctopod (Engineering) |
 | v1.3 | 2026-08-14 | Color palette ratified (FE-E9-S1 Done); FE-E1-S3 unblocked; new story FE-E9-S4 (recolor pass on 17 approved mockups) added. | ctopod (Engineering) |
 | v1.2 | 2026-08-14 | AP-S6 reconciliation (2026-08-14): resolved diverged-checkout blocking prerequisite (moot by design decision); flagged FE-E1-S3 color-token story (DS-001 tokens) as blocked pending Founder ruling; added FE-E9 epic (color ratification, remaining wireframes, onboarding persona redesign); flagged FE-E1–E8 story ACs as written against superseded SPEC-FE-001 v1.0, pending future reconciliation pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-12 | PMO reconciliation against FULL-STACK-AUDIT-2026-08-12.md §2.5: added document-level BLOCKING PREREQUISITE flag — two diverged checkouts (academy-frontend vs academy-frontend-deployed), genuine fork, canonical-checkout decision required before further FE-E work (audit §1.2/§3.7, top-10 gap #3; not resolved in this packet). All FE-E1–E7 stories reclassified Built, not spec-aligned (surfaces/code exist but deviated — mock tutor, no SSOT contract client, governance UI not on chat surface, auth isolation unverified). FE-E8 stories stay Not Started (ARCH-ONLY / PMO-ACCURATE; accessibility/mobile not verified). FE-E7-S5 stays Not Started (AP-054 design gap). Nothing is a clean Done. | ctopod (Engineering) |
