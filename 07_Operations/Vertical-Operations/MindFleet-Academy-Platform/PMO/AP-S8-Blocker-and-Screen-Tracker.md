@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — AP-S8 Blocker & Screen Tracker"
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-08-16
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -44,7 +44,7 @@ launch until this one closes.
 
 ---
 
-## §2 — Backend Blocker Register (15 total, 5 closed)
+## §2 — Backend Blocker Register (15 total, 6 closed)
 
 | # | Blocker | Status | Repo | Notes |
 |---|---|---|---|---|
@@ -52,7 +52,7 @@ launch until this one closes.
 | 2 | ~~No admin-verify payment route~~ | ✅ Closed AP-S9 | academy-api | `POST /v1/admin/payments/{id}/verify` shipped, commit `b939881`, live E2E 13/13 (`scripts/e2e-admin-verify.ts`); reuses shared verifyPayment transition (status=`succeeded`, spec's `verified` wording confirmed stale) |
 | 3 | Curriculum seeding absent | 🔴 Open | academy-platform | 0 modules/lessons/assessment_items, all tenants, reverified repeatedly through AP-S7/S8 |
 | 4 | ~~`module_progress` view unexposed~~ | ✅ Closed AP-S8 | academy-api | `GET /v1/module-progress` shipped, RLS-isolation verified live with two real students (commit `844d86f`) |
-| 5 | `academy-api` `npm run build` fails, 2 errors | 🟡 Open, non-blocking | academy-api | Confirmed pre-existing via clean-checkout comparison (not a regression); `npm test` 49/49 green regardless |
+| 5 | ~~`academy-api` `npm run build` fails, 2 errors~~ | ✅ Closed AP-S9 | academy-api | Was deploy-blocking (Aug 12→fix), not non-blocking — proven by P5 `fly deploy` failing at Docker `npm run build`. Root cause: dead `@academy/contracts` import (`ProfileUpdate` never existed in the shared contracts source — broken since 72dd443, not a session regression) + missing `.js` ext on metrics dynamic import. Fixed in `d9f3965` (dependency dropped, `app.ts:81` → `.js`); local + Docker build exit 0, 49/49 tests, 13/13 E2E, production deploy re-run succeeded |
 | 6 | Reading-estimate formula undefined | 🟡 Open | — | `difficulty_multiplier`/`language_factor` spec'd (AP-S6 §5), never defined anywhere; frontend uses a disclosed client-side approximation |
 | 7 | No server-side pacing-assurance enforcement | 🟡 Open | academy-api | `time_spent_seconds` fully client-trusted, no validation |
 | 8 | ~~No legitimate lesson-completion write path~~ | ✅ Closed AP-S8 | academy-frontend/api | Mechanism proven correct (real assessment submission at ≥95% mastery advances `progress.status`); navigation gap also closed (module overview → lesson → assessment now a real click-through chain) |
@@ -119,12 +119,17 @@ Session-log additions for AP-S9 (2026-08-16). Appended — AP-S8 content above i
 - **P1:** Blocker #2 closed — `POST /v1/admin/payments/{id}/verify` shipped, commit `b939881`.
 - **P2:** Blocker #1 discovery — config-only verdict reached; three env vars identified (`RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`); code path confirmed complete and correct at P2 discovery, no engineering gap.
 - **P3:** `.env.example` created; `test-razorpay-webhook.ts` port fix; commit `0fd78cd`.
-- **P4:** In progress — webhook event-type + deployment-URL discovery.
+- **P4:** Complete — webhook handler listens on `payment.captured` only (all other events 200-ack'd, by design); no custom domain; Fly app live at `mindfleet-academy-api.fly.dev` (bom). Deployed-secrets list initially lacked RAZORPAY_* → P5 first run aborted on the abort condition (no deploy attempted).
+- **P5 (re-run):** STEP-0 cleared after RAZORPAY secrets added; `fly deploy` FAILED at Docker `npm run build` — exposed tracker #5 as deploy-blocking (see §2 row 5).
+- **P5B:** Root cause confirmed — `ProfileUpdate` never existed in `academy-platform/contracts` (only 7 inter-service schemas; contracts never published, only git-pinned); broken since 72dd443.
+- **P5C:** Fixed + verified in `d9f3965` (dep dropped, `app.ts:81` `.js` fix); local + Docker build exit 0, 49/49 tests, 13/13 E2E, image smoke `/metrics`+`/health` 200/200.
+- **P5-DEPLOY:** Deploy succeeded — image `deployment-01M03QKYSF9S6XRS4C9Y9F6PK3` (was `deployment-01KZVRERP8G876BP5AQWB1B1QC`), machine v7 `started`, health checks passed, clean boot logs. Live probes: admin-verify no-auth → **401**; webhook missing signature → **401**; invalid signature → **401** (proves RAZORPAY_WEBHOOK_SECRET read by new build); `/metrics` → **200**. P6 (production payment-initiation E2E) explicitly NOT run — next.
 - **Open item (monitored, not resolved):** remote-rewind on `academy-api`/`academy-platform` `origin/main` during AP-S8 — cause unknown; Founder confirmed no knowledge; logged as monitored per §3.5 push-cadence mitigation.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-08-16 | AP-S9 P5/P5C/P5-DEPLOY: tracker #5 closed — build failure reclassified from "non-blocking" to deploy-blocking (Aug 12→fix, proven by `fly deploy` failing at Docker `npm run build`), root-caused (dead `@academy/contracts` import — `ProfileUpdate` never existed in the shared contracts source, broken since 72dd443; metrics dynamic import missing `.js`), fixed in `d9f3965` (dependency dropped). Production deploy re-run succeeded (image `deployment-01M03QKYSF9S6XRS4C9Y9F6PK3`, machine v7 started, health passed, clean boot logs); live probes admin-verify no-auth 401 / webhook missing-sig 401 / invalid-sig 401 / `/metrics` 200; §6 session log extended P4→P5-DEPLOY; P6 production payment-initiation E2E explicitly not run. | ctopod (Engineering) |
 | v1.1 | 2026-08-16 | AP-S9 update: blocker #2 closed (admin-verify route live, commit `b939881`, E2E 13/13; spec's `verified` wording confirmed stale — actual shared transition is `succeeded`); blocker #1 downgraded 🔴→🟡 in-progress (key id/secret set, webhook secret pending event-type confirmation AP-S9-P4; config-only, no engineering gap). §1 reprioritized — curriculum remains the single hard blocker; payment activation path now exists. §6 AP-S9 session log appended (P1–P4 + monitored remote-rewind open item). | ctopod (Engineering) |
 | v1.0 | 2026-08-15 | Initial creation. AP-S8: consolidated 15-item backend blocker register (4 closed this session — module_progress endpoint, lesson-completion mechanism+navigation, retry-422 idempotency fix, production-tenant rubric gap) and 13/24 real frontend screen status (Auth through Certificate, all verified via live E2E with real backend writes), reconciled against the stale main Tech PMO register (v1.24, last updated 2026-08-13, predates AP-S7/AP-S8 and still shows 0% frontend green). Flags three canon corrections still owed: main register reconciliation, stale two-diverged-checkouts flag in PMO-academy-frontend-v1.0, and a proposed standing rule to push to origin at end of every packet (three code repos found this session with stale/unpushed remotes going back to Aug 12–13). | ctopod (Engineering) |
