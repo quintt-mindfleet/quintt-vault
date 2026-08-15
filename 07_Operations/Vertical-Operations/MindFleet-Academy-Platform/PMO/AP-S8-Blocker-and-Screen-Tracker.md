@@ -1,0 +1,116 @@
+---
+title: "MindFleet Academy Platform — AP-S8 Blocker & Screen Tracker"
+type: vertical-kb
+status: living
+version: v1.0
+last_updated: 2026-08-15
+owner: Anand Ganesan (Founder & MD)
+decision_maker: "Founder (AG) — sole approver"
+classification: Internal — Authoritative
+agent_scope: internal-exclude
+persona_routing: [ctopod, masterpod]
+governs: "Consolidated backend blocker list + frontend screen-completion status produced during AP-S8 (2026-08-15). Supplements the stale Academy-Platform-Tech-PMO-and-Execution-Register-v1.0 (last updated 2026-08-13, does not reflect AP-S7/AP-S8 work). This doc is the interim source of truth for 'what's blocking launch' until the main register is reconciled."
+related:
+  - "[[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]]"
+  - "[[Academy-Platform-Engineering-Session-AP-S7-2026-08-15]]"
+vault_path: "Quintuple-KB/07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/AP-S8-Blocker-and-Screen-Tracker.md"
+tags: [academy-platform, ap-s8, blockers, frontend-screens, launch-readiness]
+---
+
+# AP-S8 — Blocker & Screen Tracker
+
+> Produced during AP-S8 (2026-08-15). The main Tech PMO register (v1.24, last updated
+> 2026-08-13) does not reflect AP-S7 or AP-S8 work — its frontend row still shows 0% green,
+> and it has no record of the backend fixes/additions below. This doc is the authoritative
+> "what's actually blocking launch" reference until that register gets a proper reconciliation
+> pass. Read this alongside it, not instead of it, for anything pre-dating 2026-08-14.
+
+---
+
+## §1 — Launch-Critical Path
+
+**Two hard blockers stand between a real student and "logged in, enrolled, paid, learning."**
+Everything else in this doc is real, verified engineering progress — but none of it matters
+for launch until these two close.
+
+1. **Payment has no path to activation.** Razorpay credentials unconfigured (blocker #1) AND
+   no admin-verify fallback route exists (blocker #2). A student can reach `pending_payment`
+   and nothing can ever move them to `active`. See §2.
+2. **Curriculum is empty.** 0 modules, 0 lessons, 0 assessment items in the real production
+   tenant (`33333333-3333-4333-8333-333333333333`) — confirmed live, repeatedly, throughout
+   AP-S7 and AP-S8 (blocker #3). Every frontend screen built this session correctly shows an
+   honest empty state as a *result* of this, not a frontend bug.
+
+---
+
+## §2 — Backend Blocker Register (15 total, 4 closed)
+
+| # | Blocker | Status | Repo | Notes |
+|---|---|---|---|---|
+| 1 | Razorpay credentials unconfigured | 🔴 Open | academy-api | Payment initiation 500s |
+| 2 | No admin-verify payment route | 🔴 Open | academy-api | `POST /v1/admin/payments/{id}/verify` spec'd, not built — no manual activation fallback |
+| 3 | Curriculum seeding absent | 🔴 Open | academy-platform | 0 modules/lessons/assessment_items, all tenants, reverified repeatedly through AP-S7/S8 |
+| 4 | ~~`module_progress` view unexposed~~ | ✅ Closed AP-S8 | academy-api | `GET /v1/module-progress` shipped, RLS-isolation verified live with two real students (commit `844d86f`) |
+| 5 | `academy-api` `npm run build` fails, 2 errors | 🟡 Open, non-blocking | academy-api | Confirmed pre-existing via clean-checkout comparison (not a regression); `npm test` 49/49 green regardless |
+| 6 | Reading-estimate formula undefined | 🟡 Open | — | `difficulty_multiplier`/`language_factor` spec'd (AP-S6 §5), never defined anywhere; frontend uses a disclosed client-side approximation |
+| 7 | No server-side pacing-assurance enforcement | 🟡 Open | academy-api | `time_spent_seconds` fully client-trusted, no validation |
+| 8 | ~~No legitimate lesson-completion write path~~ | ✅ Closed AP-S8 | academy-frontend/api | Mechanism proven correct (real assessment submission at ≥95% mastery advances `progress.status`); navigation gap also closed (module overview → lesson → assessment now a real click-through chain) |
+| 9 | ~~Retry-after-fail 422 on assessment resubmit~~ | ✅ Closed AP-S8 | academy-api | Root cause: `updateProgress` treated same-state PATCH as invalid transition. Fixed to idempotent no-op (commit `c93656c`). Exercised for real in Assessment E2E, not just unit-tested |
+| 10 | No Capstone read/history endpoint | 🟡 Open | academy-api | RLS would permit; no route. Blocks submission history, "already submitted" state |
+| 11 | No rubric-fetch endpoint | 🟡 Open | academy-api | Rubrics are real and seeded; nothing serves them to the client |
+| 12 | Capstone availability spec/code divergence | 🟡 Open | academy-api | Assessment-Engine spec gates capstone on formative mastery; live code only checks active enrollment |
+| 13 | ~~Production tenant had zero seeded rubrics~~ | ✅ Closed AP-S8 | academy-platform | Would have 500'd any real capstone submission once curriculum exists. Seeded live (`e77a958c-...`) + mirrored into `seed.sql` (commit `bb15077`), verified via rolled-back transaction test |
+| 14 | No student-facing Viva endpoint at all | 🟡 Open | academy-api | Every `/v1/assessor/*` route is assessor/admin-only; RLS permits student self-read, no route exists. Mirrors #10 |
+| 15 | No enrollment/certificate-list endpoint | 🟡 Open | academy-api | `GET /v1/certificates/:enrollmentId` works but nothing lets a student discover their own enrollment ID to call it with |
+
+---
+
+## §3 — Frontend Screen Status (13/24 real, as of AP-S8 close)
+
+All 13 below are **verified real** — real backend calls, real DB writes where applicable, proven via live Playwright E2E with actual seed/assert/cleanup, not just "code exists."
+
+| Screen | Status | Session |
+|---|---|---|
+| Auth | ✅ Real | AP-S7 |
+| Onboarding | ✅ Real | AP-S7 |
+| Pricing | ✅ Real | AP-S7 |
+| Payment (initiation UI) | ✅ Real, blocked downstream | AP-S7 — UI correctly shows `pending_payment`; nothing can advance it (see §1) |
+| Dashboard | ✅ Real | AP-S7 |
+| Progress | ✅ Real | AP-S8 |
+| Course overview | ✅ Real | AP-S8 |
+| Module overview | ✅ Real | AP-S8 |
+| Lesson player | ✅ Real (content + progress-tracking); pacing/protection layers deferred | AP-S8 |
+| Assessment | ✅ Real | AP-S8 |
+| Capstone | ✅ Real (submission only; no history/rubric display — blockers #10/#11) | AP-S8 |
+| Viva | ✅ Honest empty state (no backend surface exists at all — blocker #14) | AP-S8 |
+| Certificate | ✅ Honest empty state (no reachable enrollment path — blocker #15) | AP-S8 |
+
+**Not yet built (11 screens, per AP-S6 §4 taxonomy):**
+- Faculty group (4): Faculty dashboard, Capstone review, Viva session (assessor), Escalation queue — net-new, no prior frontend existed for any of it
+- Utility group (4): Profile, Preferences, Billing, Notifications — route files exist, untouched this session
+- Public Certificate-verify page (Kombai §5.13 — separate screen, no nav, minimal header)
+- Assessor-side Capstone/Viva review consoles (distinct from the student-facing screens above)
+- Lesson-player content-protection layers (watermark, right-click block, print-CSS, DevTools blur) + full pacing-assurance server enforcement
+
+---
+
+## §4 — Real Bugs Found and Fixed This Session (not just tracked)
+
+1. **Lesson-player false-completion claim** — UI said "your progress has been recorded" while the backend rejected the write with a 400. Caught before push, root-caused (completion is architecturally assessment-gated, not directly settable), fixed to disclose honestly.
+2. **Retry-after-fail 422** — see blocker #9.
+3. **Production-tenant rubric gap** — see blocker #13.
+4. **Two stale `origin/main` remotes discovered and fixed** — `academy-api` and `academy-platform` were both stuck at Aug 12–13 states, never pushed past that point despite real local work continuing. Fast-forwarded, nothing lost. `academy-frontend` had the same issue found and fixed in AP-S7. All three repos now fully remote-synced.
+
+---
+
+## §5 — Canon Corrections Still Owed (queued, not yet actioned)
+
+- Reconcile `Academy-Platform-Tech-PMO-and-Execution-Register-v1.0` — frontend row is completely stale (0% green vs. actual 13/24), no record of §2/§4 above.
+- Strike the stale "two diverged checkouts, blocking prerequisite" flag from [[PMO-academy-frontend-v1.0]] — confirmed AP-S8 as a dead branch, not a live fork.
+- Add "`git push` to origin at the end of every packet, not just session boundaries" to [[Technical-Standards-and-Practices-v1.0]] — three-for-three repos found with the identical stale-remote gap this session; this is a process fix, not a one-off.
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-08-15 | Initial creation. AP-S8: consolidated 15-item backend blocker register (4 closed this session — module_progress endpoint, lesson-completion mechanism+navigation, retry-422 idempotency fix, production-tenant rubric gap) and 13/24 real frontend screen status (Auth through Certificate, all verified via live E2E with real backend writes), reconciled against the stale main Tech PMO register (v1.24, last updated 2026-08-13, predates AP-S7/AP-S8 and still shows 0% frontend green). Flags three canon corrections still owed: main register reconciliation, stale two-diverged-checkouts flag in PMO-academy-frontend-v1.0, and a proposed standing rule to push to origin at end of every packet (three code repos found this session with stale/unpushed remotes going back to Aug 12–13). | ctopod (Engineering) |
