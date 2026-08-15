@@ -3,7 +3,7 @@ title: "Academy Platform — API & Backend Spec (SPEC-AP-001)"
 doc_type: Specification
 id: SPEC-AP-001
 status: Accepted
-version: v1.0
+version: v1.0.1
 date: 2026-06-03
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
@@ -107,10 +107,13 @@ status, enrolled_at, and current gate state.
 row appended. Phase-1 provider: `manual_upi`.
 
 **POST /v1/admin/payments/{id}/verify** — Admin/service-only path (requires
-`is_admin(tenant_id)`). Appends a `payments` row with `status: verified` for the given
-payment's enrollment. Triggers enrollment activation: sets enrollment `status: active`
-(gate invariant — enrollment advances to active only via this path, enforced at the
-service layer and recorded in `audit_log`).
+`is_admin(tenant_id)`). Invokes the **shared verifyPayment transition** — the same code path
+used by the successful webhook flow, not a distinct admin-only code path. On success the
+payment row is set to `status: succeeded` (the earlier `verified` wording in this spec was
+stale; the implemented transition is the shared one and writes `succeeded`). Triggers
+enrollment activation: sets enrollment `status: active` (gate invariant — enrollment
+advances to active only via this path, enforced at the service layer and recorded in
+`audit_log`).
 ### Curriculum
 **GET /v1/modules** — Tenant-scoped module list (TENANT-READ), ordered by
 `order_index`. Returns module id, title, order_index, content_ref.
@@ -293,4 +296,5 @@ CI/CD configuration, test harness wiring — belongs to academy-infra.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-08-16 | SPEC correction (AP-S9, authorized one-off): `POST /v1/admin/payments/{id}/verify` — corrected `status: verified` → `status: succeeded`; clarified it invokes the shared verifyPayment transition, not a distinct admin-only code path. Live implementation: commit `b939881`. | ctopod (Engineering) |
 | v1.0 | 2026-06-03 | Accepted. Resolves G3 in full: G3.1 state machine (open|assigned|resolved|reopened), G3.2 SLA 24h business-hours + overdue flag (Phase-1 admin console overdue view + audit_log), G3.3 Phase-1 manual claim routing (first-claim-wins), G3.4 free-text resolution path (POST /resolve), G3.5 schema additions (resolution, resolved_by) → SPEC-DM-001 v1.2 migration 0010, G3.6 student visibility via sessions.user_id RLS linkage. API-D endpoint surface: finalises all remaining C1 bodies (profile/signals/consents, enrollment, payments, curriculum, progress/mastery, certificates, gamification, escalation). Specifies G1 scoped-JWT mint per-Tutor-turn (retrieval-read-only scope, 5-minute default TTL). Specifies G2 audit-write own-txn + system_errors + Founder-alert flow. Composes SPEC-AE-001 for assessment, mastery derivation, and certificate issuance. | Anand Ganesan (Founder & MD) |

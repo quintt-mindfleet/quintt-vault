@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.26
-last_updated: 2026-08-15
+version: v1.27
+last_updated: 2026-08-16
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
@@ -105,6 +105,15 @@ input** — that figure (30/32) was the error-share of the crashed pre-run, neve
 pass rate, and never entered the epic-count RAG totals; the 23/11/6/40 (57.5%) recompute
 stands unchanged. Flagged for ctopod review (exact prior computation of the 93.75%-adjacent
 narrative isn't traceable from this correction packet).
+
+**§0 AP-S9 cross-post (2026-08-16):** academy-api **payment activation path closed** —
+blocker #2 done: `POST /v1/admin/payments/{id}/verify` live (commit `b939881`, live E2E
+13/13, `scripts/e2e-admin-verify.ts`; reuses shared verifyPayment transition — status
+`succeeded`, the spec's `verified` wording confirmed stale); blocker #1 downgraded to
+in-progress: RAZORPAY_KEY_ID/RAZORPAY_KEY_SECRET set (2026-08-16), RAZORPAY_WEBHOOK_SECRET
+pending exact event-type confirmation (AP-S9-P4) — config-only, no engineering gap. Evidence:
+[[AP-S8-Blocker-and-Screen-Tracker]] §2 #1/#2 + §6. §4 audit epic table (AP-E7 payments row)
+untouched — frozen historical audit classification, not a live-status line.
 
 ---
 
@@ -438,6 +447,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.27 | 2026-08-16 | AP-S9 cross-post: §0 note added — academy-api payment activation path closed (blocker #2: `POST /v1/admin/payments/{id}/verify` live, commit `b939881`, E2E 13/13; blocker #1: Razorpay creds set, downgraded to in-progress, webhook secret pending AP-S9-P4). No totals change — §0 counts track epics, not blocker closure. Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 + §6. | ctopod (Engineering) |
 | v1.26 | 2026-08-15 | Corrected §4 item 3 stale language — "two-diverged-checkouts needs a canonical decision" struck (resolved v1.25); governance-UI/tutor-mock portion (still accurate) retained. §4 audit epic table (FE-E1 row) deliberately left untouched — frozen historical record of the 2026-08-12 audit, not a live-status line. No other changes. | ctopod (Engineering) |
 | v1.25 | 2026-08-15 | AP-S8 partial reconciliation: §0 academy-frontend row corrected from stale 0% (pre-AP-S7/S8) to reflect 13/24 screens real, E2E-verified (see [[AP-S8-Blocker-and-Screen-Tracker]] §3 for full list and evidence). Struck the "blocking two-diverged-checkouts" flag from §0 prose — confirmed AP-S8 as a dead/superseded branch via git-topology analysis (merge-base ancestor check + route-inventory diff), not a live fork; PMO-academy-frontend-v1.0.md's identical flag corrected separately. §0 overall totals recomputed. academy-api/tutor/platform/infra rows unchanged (last reconciled 2026-08-13; not covered by AP-S8 discovery). Epic-vs-screen tracking-unit mismatch flagged for masterpod/Founder decision, not resolved here. | ctopod (Engineering) |
 | v1.24 | 2026-08-13 | **PHASE 7 CLOSED — Phase-1 ratified complete (Founder, 2026-08-13).** PL-E8 → Green (S1/S2/S4/S5 done; S3 AP-053 correctly scoped-open as a parallel legal track, not a build gap). Launch checklist locked; Master-KB status updated; §0.5 Phase 7 marked fully closed. **§0 totals recomputed: 24→25 Green / 11→10 Amber / 5 Red / 40 (62.5%); platform by-repo 6/2→7/1 (88%).** | Anand Ganesan (Founder & MD) |

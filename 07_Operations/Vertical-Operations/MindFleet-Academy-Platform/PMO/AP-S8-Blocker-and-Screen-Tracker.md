@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform — AP-S8 Blocker & Screen Tracker"
 type: vertical-kb
 status: living
-version: v1.0
-last_updated: 2026-08-15
+version: v1.1
+last_updated: 2026-08-16
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
@@ -29,26 +29,27 @@ tags: [academy-platform, ap-s8, blockers, frontend-screens, launch-readiness]
 
 ## §1 — Launch-Critical Path
 
-**Two hard blockers stand between a real student and "logged in, enrolled, paid, learning."**
-Everything else in this doc is real, verified engineering progress — but none of it matters
-for launch until these two close.
+**One hard blocker remains** between a real student and "logged in, enrolled, paid, learning."
+Everything else in this doc is real, verified engineering progress — but none of it matters for
+launch until this one closes.
 
-1. **Payment has no path to activation.** Razorpay credentials unconfigured (blocker #1) AND
-   no admin-verify fallback route exists (blocker #2). A student can reach `pending_payment`
-   and nothing can ever move them to `active`. See §2.
-2. **Curriculum is empty.** 0 modules, 0 lessons, 0 assessment items in the real production
+1. **Curriculum is empty.** 0 modules, 0 lessons, 0 assessment items in the real production
    tenant (`33333333-3333-4333-8333-333333333333`) — confirmed live, repeatedly, throughout
    AP-S7 and AP-S8 (blocker #3). Every frontend screen built this session correctly shows an
    honest empty state as a *result* of this, not a frontend bug.
+2. **Payment activation path now exists.** Blocker #2 closed AP-S9 — admin-verify route live
+   (`POST /v1/admin/payments/{id}/verify`, commit `b939881`); blocker #1 downgraded to
+   config-only in-progress (webhook secret pending event-type confirmation, AP-S9-P4). A
+   student reaching `pending_payment` can now be moved to `active`. See §2.
 
 ---
 
-## §2 — Backend Blocker Register (15 total, 4 closed)
+## §2 — Backend Blocker Register (15 total, 5 closed)
 
 | # | Blocker | Status | Repo | Notes |
 |---|---|---|---|---|
-| 1 | Razorpay credentials unconfigured | 🔴 Open | academy-api | Payment initiation 500s |
-| 2 | No admin-verify payment route | 🔴 Open | academy-api | `POST /v1/admin/payments/{id}/verify` spec'd, not built — no manual activation fallback |
+| 1 | Razorpay credentials unconfigured | 🟡 In-progress | academy-api | Payment initiation 500s; RAZORPAY_KEY_ID + RAZORPAY_KEY_SECRET now set (2026-08-16); RAZORPAY_WEBHOOK_SECRET pending exact event-type confirmation (AP-S9-P4). Code path confirmed complete and correct at P2 discovery — config-only remaining, no engineering gap |
+| 2 | ~~No admin-verify payment route~~ | ✅ Closed AP-S9 | academy-api | `POST /v1/admin/payments/{id}/verify` shipped, commit `b939881`, live E2E 13/13 (`scripts/e2e-admin-verify.ts`); reuses shared verifyPayment transition (status=`succeeded`, spec's `verified` wording confirmed stale) |
 | 3 | Curriculum seeding absent | 🔴 Open | academy-platform | 0 modules/lessons/assessment_items, all tenants, reverified repeatedly through AP-S7/S8 |
 | 4 | ~~`module_progress` view unexposed~~ | ✅ Closed AP-S8 | academy-api | `GET /v1/module-progress` shipped, RLS-isolation verified live with two real students (commit `844d86f`) |
 | 5 | `academy-api` `npm run build` fails, 2 errors | 🟡 Open, non-blocking | academy-api | Confirmed pre-existing via clean-checkout comparison (not a regression); `npm test` 49/49 green regardless |
@@ -109,8 +110,21 @@ All 13 below are **verified real** — real backend calls, real DB writes where 
 - Strike the stale "two diverged checkouts, blocking prerequisite" flag from [[PMO-academy-frontend-v1.0]] — confirmed AP-S8 as a dead branch, not a live fork.
 - Add "`git push` to origin at the end of every packet, not just session boundaries" to [[Technical-Standards-and-Practices-v1.0.1]] — three-for-three repos found with the identical stale-remote gap this session; this is a process fix, not a one-off.
 
+---
+
+## §6 — AP-S9 Session Log (2026-08-16)
+
+Session-log additions for AP-S9 (2026-08-16). Appended — AP-S8 content above is unchanged.
+
+- **P1:** Blocker #2 closed — `POST /v1/admin/payments/{id}/verify` shipped, commit `b939881`.
+- **P2:** Blocker #1 discovery — config-only verdict reached; three env vars identified (`RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET`); code path confirmed complete and correct at P2 discovery, no engineering gap.
+- **P3:** `.env.example` created; `test-razorpay-webhook.ts` port fix; commit `0fd78cd`.
+- **P4:** In progress — webhook event-type + deployment-URL discovery.
+- **Open item (monitored, not resolved):** remote-rewind on `academy-api`/`academy-platform` `origin/main` during AP-S8 — cause unknown; Founder confirmed no knowledge; logged as monitored per §3.5 push-cadence mitigation.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-16 | AP-S9 update: blocker #2 closed (admin-verify route live, commit `b939881`, E2E 13/13; spec's `verified` wording confirmed stale — actual shared transition is `succeeded`); blocker #1 downgraded 🔴→🟡 in-progress (key id/secret set, webhook secret pending event-type confirmation AP-S9-P4; config-only, no engineering gap). §1 reprioritized — curriculum remains the single hard blocker; payment activation path now exists. §6 AP-S9 session log appended (P1–P4 + monitored remote-rewind open item). | ctopod (Engineering) |
 | v1.0 | 2026-08-15 | Initial creation. AP-S8: consolidated 15-item backend blocker register (4 closed this session — module_progress endpoint, lesson-completion mechanism+navigation, retry-422 idempotency fix, production-tenant rubric gap) and 13/24 real frontend screen status (Auth through Certificate, all verified via live E2E with real backend writes), reconciled against the stale main Tech PMO register (v1.24, last updated 2026-08-13, predates AP-S7/AP-S8 and still shows 0% frontend green). Flags three canon corrections still owed: main register reconciliation, stale two-diverged-checkouts flag in PMO-academy-frontend-v1.0, and a proposed standing rule to push to origin at end of every packet (three code repos found this session with stale/unpushed remotes going back to Aug 12–13). | ctopod (Engineering) |
