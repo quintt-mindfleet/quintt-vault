@@ -2,8 +2,8 @@
 title: "PMO — Academy API (academy-api) Story Register"
 type: pmo-story-register
 status: living
-version: v1.1
-last_updated: 2026-08-12
+version: v1.2
+last_updated: 2026-08-15
 owner: "Anand Ganesan"
 classification: internal
 agent_scope: internal-exclude
@@ -16,6 +16,7 @@ related:
   - "[[ADR-P-006-API-Contract-Discipline-v1.0]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[PMO-academy-tutor-v1.0]]"
+  - "[[AP-S8-Blocker-and-Screen-Tracker]]"
 vault_path: "07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PMO-academy-api-v1.0.md"
 tags:
   - pmo
@@ -193,8 +194,12 @@ Source: SPEC-AP-001 §3 Endpoint Surface (Onboarding & Profile; Enrollment; Curr
 | Owner | Mano |
 | Dep | AP-E1-S4; AP-E3-S3 |
 | Est | TEAM-TO-SIZE |
-| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2 |
+| Status | Done — Verified: FULL-STACK-AUDIT-2026-08-12.md §2.2; AP-S8 addenda shipped (module-progress endpoint, retry-422 idempotency) |
 | Prog-ref | — |
+
+**AP-S8 addenda (2026-08-15):**
+- **AP-E3-S4-T-AP-S8-1:** `GET /v1/module-progress` shipped — the `module_progress` view is no longer unexposed; RLS-isolation verified live with two real students (commit `844d86f`). Cross-post from [[AP-S8-Blocker-and-Screen-Tracker]] #4 (closed AP-S8).
+- **AP-E3-S4-T-AP-S8-2:** `ProgressRepository.updateProgress` retry-after-fail 422 fixed — root cause: same-state PATCH treated as invalid transition; now an idempotent no-op (commit `c93656c`). Exercised for real in Assessment E2E, not just unit-tested. Cross-post from [[AP-S8-Blocker-and-Screen-Tracker]] #9 (closed AP-S8).
 
 ### AP-E3-S5 — Gamification endpoints
 
@@ -511,6 +516,7 @@ Source: SPEC-AP-001 §6 Failure Modes & Guards; ADR P-006 AP6.4
 
 | Version | Date | Author | Change |
 |---|---|---|---|---|
+| v1.2 | 2026-08-15 | ctopod (Engineering) | **AP-S8 cross-post** (AP-E3-S4): `GET /v1/module-progress` shipped, RLS-isolation verified live with two real students (commit `844d86f`); `ProgressRepository.updateProgress` retry-after-fail 422 fixed — same-state PATCH now idempotent no-op (commit `c93656c`), exercised in Assessment E2E. Both from [[AP-S8-Blocker-and-Screen-Tracker]] (#4, #9 closed AP-S8). New task bullets AP-E3-S4-T-AP-S8-1/-2 appended; Status amended. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **AP-E8-S3-T-BUG1 CLOSED.** Status stays "Built, not spec-aligned" (rate-limiting proposal AP-OPEN-005 still unratified; OpenAPI CI lane still absent — other open items beyond the bug). Task note appended: legacy schema.sql deleted, init-db.ts/init-test-db.ts derive from real migration chain (0001-0031), fail loudly if migrations dir absent; no deploy needed (local dev tooling only). Commit 15cac3f. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | **AP-E5-S1-T-BUG1 CLOSED.** AP-E5-S1 Status → Done; AP-E6-S2 Status → Done (same root cause, cross-ref). Bug note updated with closure evidence: migration 0031 applied, RLS policies rebuilt, live-verified escalation row e0b2e056-9e2f-4809-8cc3-23f157222665 (session 95b6f1f1-e1d1-481d-aa79-e03aca6b5004, state=open). Both halves confirmed live, not just committed. |
 | v1.1 | 2026-08-12 | ctopod (Engineering) | Targeted update to AP-E5-S1-T-BUG1: appended second root cause found during live verification — `escalation_queue` live schema diverges from `EscalationRepository` INSERT (`session_id`/`state`/`updated_at` vs live `user_id`/`status`/`reason`); migration 0031 required; bug NOT closed until both halves verified with a real row. |
