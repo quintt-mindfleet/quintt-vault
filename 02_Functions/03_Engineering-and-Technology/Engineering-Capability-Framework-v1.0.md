@@ -14,7 +14,7 @@ persona_routing:
 related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
-  - "[[Technical-Standards-and-Practices-v1.0]]"
+  - "[[Technical-Standards-and-Practices-v1.0.1]]"
   - "[[Build-Discipline-Framework-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Engineering-Capability-Framework-v1.0.md
 tags: [engineering, capability-framework, ctopod, chropod, mentorship,
@@ -99,7 +99,7 @@ in §2.3.
 |---|---|
 | Platform understanding | Can describe the 8-Layer Architecture at a high level. Understands where their work sits in the platform. |
 | Code contribution | Ships small, well-scoped tasks under close supervision. Code reviewed by Mano before merge. |
-| Standards adherence | Follows [[Technical-Standards-and-Practices-v1.0]] without prompting. |
+| Standards adherence | Follows [[Technical-Standards-and-Practices-v1.0.1]] without prompting. |
 | Communication | Weekly written update to Mano. Asks questions before attempting unclear tasks. |
 | Academy | Enrolled and actively progressing on Academy catch-up curriculum. |
 
@@ -110,7 +110,7 @@ criteria in §2.3.
 |---|---|
 | Platform understanding | Demonstrates working knowledge of at least two platform layers. Can navigate the codebase independently. |
 | Code contribution | Ships medium-complexity features with light supervision. Owns a defined sub-domain or component. |
-| Standards adherence | Demonstrates [[Technical-Standards-and-Practices-v1.0]] consistently across all contributions. |
+| Standards adherence | Demonstrates [[Technical-Standards-and-Practices-v1.0.1]] consistently across all contributions. |
 | Build discipline | Internalised [[Build-Discipline-Framework-v1.0]]. No supervision required for process adherence. |
 | Mentorship | Begins informal knowledge-sharing with L5.1 peers. |
 | Academy | Academy catch-up curriculum substantially complete. |
@@ -155,7 +155,7 @@ calendar-based promotions.
 | G1 — Probation period | Minimum 3 months at L5.1 |
 | G2 — Platform comprehension | Written explanation of the 8-Layer Architecture and where their contributions sit within it. Assessed by Mano. |
 | G3 — Code quality | Three merged contributions with no post-merge defects attributed to their code over a 30-day window. |
-| G4 — Standards adherence | Zero standards violations in final 30 days of L5.1 period (per [[Technical-Standards-and-Practices-v1.0]] audit). |
+| G4 — Standards adherence | Zero standards violations in final 30 days of L5.1 period (per [[Technical-Standards-and-Practices-v1.0.1]] audit). |
 | G5 — Academy progress | Minimum 40% of Academy catch-up curriculum complete. |
 | G6 — Founder ratification | Mano recommends; Founder ratifies. No self-promotion. |
 
@@ -361,7 +361,7 @@ content inside it.
 | Day | Engineering Activity |
 |---|---|
 | Day 1 | Vault access provisioned. Read [[Engineering-and-Technology-Blueprint-v1.0]] and [[Platform-Architecture-ADR-v1.0]] in full. No coding. |
-| Day 2 | Read [[Technical-Standards-and-Practices-v1.0]] and [[Build-Discipline-Framework-v1.0]] in full. Confirm understanding in writing to Mano. |
+| Day 2 | Read [[Technical-Standards-and-Practices-v1.0.1]] and [[Build-Discipline-Framework-v1.0]] in full. Confirm understanding in writing to Mano. |
 | Day 3 | Codebase walkthrough with Mano (3 hours). No writing code — only reading and asking questions. |
 | Day 4 | Begin Academy catch-up Module 1 (MindFleet Architecture). No coding. |
 | Day 5 | First weekly 1:1 with Mano. Confirm: platform understanding baseline, first task scoping, questions from the week. |
@@ -392,7 +392,7 @@ Cowork-executable checklist for each new engineering hire:
   folders)
 - [ ] [[Engineering-and-Technology-Blueprint-v1.0]] read confirmed
   (written acknowledgement)
-- [ ] [[Technical-Standards-and-Practices-v1.0]] read confirmed
+- [ ] [[Technical-Standards-and-Practices-v1.0.1]] read confirmed
 - [ ] [[Build-Discipline-Framework-v1.0]] read confirmed
 - [ ] [[Platform-Architecture-ADR-v1.0]] read confirmed
 - [ ] Development environment setup per Technical Standards §3

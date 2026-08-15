@@ -158,7 +158,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0.3 | 2026-05-28 | Hybrid IP |  |
 | MindFleet-for-Quintuple-Build-Sequencing-v1.0.md | build-sequencing-plan | locked | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | Observability-and-Audit-Infrastructure-v1.0.md | function-architecture | locked | — | 2026-06-08 | Hybrid IP | non-canonical-type; missing-version |
-| Technical-Standards-and-Practices-v1.0.md | sop | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Technical-Standards-and-Practices-v1.0.1.md | sop | locked | v1.0.1 | 2026-08-15 | Hybrid IP |  |
 | board-people-dashboard-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | hr-analytics-dashboard-v1.0.md | framework | locked | v1.1 | 2026-05-22 | Closed |  |
 | annual-posh-training-plan-v1.0.md | plan | living | v1.0 | 2026-05-22 | Hybrid |  |

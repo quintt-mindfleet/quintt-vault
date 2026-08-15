@@ -445,7 +445,7 @@ P0 Blueprint children (per §6.1 — also required before build commences):
 | Document | Status |
 |---|---|
 | [[ctopod-Scope-v1.0]] | 🟡 Not Started (P0-014 in register) |
-| [[Technical-Standards-and-Practices-v1.0]] | 🟡 Not Started |
+| [[Technical-Standards-and-Practices-v1.0.1]] | 🟡 Not Started |
 | [[Build-Discipline-Framework-v1.0]] | 🟡 Not Started |
 
 These P0 children are incomplete. However, per the locked authoring sequence, P1-018 (the AI/ML Infrastructure Architecture) is a P1 document that is currently the next highest-leverage item and does not depend on the P0 children for its own authoring. The P0 children are required before persona pods are *built* — not before P1-018 is *authored*.

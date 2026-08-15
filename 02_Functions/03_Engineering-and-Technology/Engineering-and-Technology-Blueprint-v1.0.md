@@ -290,7 +290,7 @@ Technical Standards is the document that prevents the engineering team from havi
 
 **Out of scope.** Security **policy** decisions (sit with [[legalpod]]). Data governance **policy** (sits with [[legalpod]] + [[ethicspod]]). Technical Standards implements the engineering layer of policies that other functions set — it does not set the policies.
 
-**Child document gate:** [[Technical-Standards-and-Practices-v1.0]] (P0).
+**Child document gate:** [[Technical-Standards-and-Practices-v1.0.1]] (P0).
 
 ---
 
@@ -525,7 +525,7 @@ The child documents below close the Engineering externalisation gap (§2.5). The
 | Document | Vault Path | Owner | Purpose |
 |---|---|---|---|
 | [[ctopod-Scope-v1.0]] | `04_Personas/03_ctopod/` | Founder + Mano | ctopod persona charter — scope, decision authority, KB routing, model recommendation, fine-tune corpus boundary |
-| [[Technical-Standards-and-Practices-v1.0]] | `02_Functions/03_Engineering-and-Technology/` | Mano + ctopod | Coding standards, documentation standards, security practices, API conventions, data model standards |
+| [[Technical-Standards-and-Practices-v1.0.1]] | `02_Functions/03_Engineering-and-Technology/` | Mano + ctopod | Coding standards, documentation standards, security practices, API conventions, data model standards |
 | [[Build-Discipline-Framework-v1.0]] | `02_Functions/03_Engineering-and-Technology/` | Mano + ctopod | CI/CD, testing standards, release protocol, technical debt governance |
 
 ### 6.2 P0 Peer Canonical Documents (Not Children — Required Before Build)

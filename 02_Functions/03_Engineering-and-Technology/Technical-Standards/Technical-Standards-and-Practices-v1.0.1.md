@@ -1,10 +1,10 @@
 ---
-title: Technical Standards and Practices v1.0
+title: Technical Standards and Practices v1.0.1
 type: sop
 status: locked
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-27
+version: v1.0.1
+canon_version: v1.0.1
+last_updated: 2026-08-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -18,11 +18,11 @@ related:
   - "[[Vector-Memory-Architecture-ADR-v1.0]]"
   - "[[8-Layer-Architecture]]"
   - "[[Build-Discipline-Framework-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Technical-Standards/Technical-Standards-and-Practices-v1.0.md
-tags: [sop, engineering, technical-standards, coding, documentation, security, api, data-model, ratify-pending, v1.0]
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Technical-Standards/Technical-Standards-and-Practices-v1.0.1.md
+tags: [sop, engineering, technical-standards, coding, documentation, security, api, data-model, ratify-pending, v1.0.1]
 ---
 
-# Technical Standards and Practices v1.0
+# Technical Standards and Practices v1.0.1
 
 > The codified engineering standards for Quintuple Technology — coding, documentation, security, API, and
 > data-model. Authored against [[SOP-Template-v1.0]] as a §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]].
@@ -102,6 +102,7 @@ When this document conflicts with the parent blueprint, the parent wins.
 **Database:** PostgreSQL via Supabase (Distributor OS substrate). `[RATIFY: Supabase/PostgreSQL as the relational substrate]`.
 **Schema conventions:** `[RATIFY: snake_case tables/columns, plural table names, UUID primary keys, created_at/updated_at on every table, soft-delete via deleted_at where audit requires]`.
 **Migration discipline:** all schema changes via committed, reversible migrations — never manual production edits. `[RATIFY: Supabase migrations / a migration tool with up+down]`. A manual production schema edit is a Tier-1 defect.
+**Push cadence (standing rule):** `git push` to the repo's remote at the end of every completed packet — not deferred to session boundaries, not batched. Rationale: AP-S8 (2026-08-15) found three of three touched code repos (academy-frontend, academy-api, academy-platform) with remotes stale or unpushed as far back as 2026-08-12/13, each discovered only when a cross-repo operation forced a fetch-and-compare. All were resolved as clean fast-forwards with nothing lost — but the pattern being three-for-three indicates it was never happening as routine practice, not an isolated incident. A `git push` after every packet closes this gap structurally rather than relying on it being caught incidentally.
 **Vector-memory schema boundary (canon):** the persona-memory vector schema is governed by [[Vector-Memory-Architecture-ADR-v1.0]] (locked) — the relational data model does not duplicate or contradict the Qdrant schema; the boundary between relational state and vector memory is explicit. A data model that does not support the multi-model persona-memory pattern is a Tier-1 architectural defect (Blueprint §5.5 example).
 **Tenant data (DPDPA):** personal data columns are classified and handled per the [[AI-Governance-Framework-v1.0]] §6 DPDPA framework; retention and erasure are schema-supported.
 
@@ -154,6 +155,7 @@ operating sequence for *applying* the standards is:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-08-15 | Locked-doc patch-bump v1.0 → v1.0.1: added §3.5 **Push cadence** standing rule — `git push` to remote at the end of every completed packet (not session-batched), closing the three-for-three stale-remote pattern found in AP-S8 (2026-08-15). Authority: masterpod clearance (D-2026-08-15-vault-git-hygiene-AP-S8). v1.0 archived (Technical-Standards-and-Practices-v1.0-superseded-2026-08-15); inbound wikilinks swept to v1.0.1. | ctopod (Engineering) |
 | v1.0 | 2026-05-27 | Locked at architect-ratified defaults. `[RATIFY]` tags preserved as audit markers per W2 Part 2 §2.1(c) — executing team tunes via v1.x amendment. | Founder via Cowork |
 | v1.0-draft | 2026-05-27 | Initial Technical Standards authored against [[SOP-Template-v1.0]] as §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]]. Five standard domains (coding, documentation, security, API, data-model) as §3 subsections. Stack-specifics tagged `[RATIFY]`, anchored to the known Distributor OS stack (TS/Node, Python OR-Tools, Supabase/PostgreSQL, React) where the canon provides it and standard practice where it does not. Canon bindings: deterministic-core, ADR discipline, Rule 1 audit log, Vector-Memory schema boundary. | Founder + Mano + AI Chief Architect |
 

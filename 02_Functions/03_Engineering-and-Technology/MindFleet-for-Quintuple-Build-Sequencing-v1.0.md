@@ -495,7 +495,7 @@ hardware confirmed.
 
 All Phase 6 engineering work follows:
 - [[Build-Discipline-Framework-v1.0]] — build process discipline
-- [[Technical-Standards-and-Practices-v1.0]] — code standards
+- [[Technical-Standards-and-Practices-v1.0.1]] — code standards
 - [[MindFleet-Architecture-Rules-v1.0]] — hard operational rules
 - ADR protocol per [[Platform-Architecture-ADR-v1.0]] §3.4 —
   every Phase 6 architectural decision is an ADR

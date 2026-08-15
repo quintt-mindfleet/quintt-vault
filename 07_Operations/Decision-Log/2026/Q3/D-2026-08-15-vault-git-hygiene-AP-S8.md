@@ -12,7 +12,7 @@ related:
   - "[[AP-S8-Blocker-and-Screen-Tracker]]"
   - "[[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]]"
   - "[[PMO-academy-frontend-v1.0]]"
-  - "[[Technical-Standards-and-Practices-v1.0]]"
+  - "[[Technical-Standards-and-Practices-v1.0.1]]"
 vault_path: Quintuple-KB/07_Operations/Decision-Log/2026/Q3/D-2026-08-15-vault-git-hygiene-AP-S8.md
 tags: [decision-log, vault-git-hygiene, ap-s8, push-discipline, provenance, ctopod, masterpod]
 ---
@@ -36,7 +36,7 @@ provenance unconfirmed.
 2. HOLD all 30 uncommitted files — no commit/stage/push — until AG confirms
    per-cluster provenance (session origin, finished vs. mid-flight).
 3. Push-discipline SOP amendment: ctopod's to author/lock directly
-   ([[Technical-Standards-and-Practices-v1.0]], function-local, no gate).
+   ([[Technical-Standards-and-Practices-v1.0.1]], function-local, no gate).
 4. [[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]] reconciliation +
    stale-branch flag correction ([[PMO-academy-frontend-v1.0]]): ctopod's to
    execute directly, no gate.

@@ -107,7 +107,7 @@ All 13 below are **verified real** — real backend calls, real DB writes where 
 
 - Reconcile `Academy-Platform-Tech-PMO-and-Execution-Register-v1.0` — frontend row is completely stale (0% green vs. actual 13/24), no record of §2/§4 above.
 - Strike the stale "two diverged checkouts, blocking prerequisite" flag from [[PMO-academy-frontend-v1.0]] — confirmed AP-S8 as a dead branch, not a live fork.
-- Add "`git push` to origin at the end of every packet, not just session boundaries" to [[Technical-Standards-and-Practices-v1.0]] — three-for-three repos found with the identical stale-remote gap this session; this is a process fix, not a one-off.
+- Add "`git push` to origin at the end of every packet, not just session boundaries" to [[Technical-Standards-and-Practices-v1.0.1]] — three-for-three repos found with the identical stale-remote gap this session; this is a process fix, not a one-off.
 
 ## CHANGELOG
 

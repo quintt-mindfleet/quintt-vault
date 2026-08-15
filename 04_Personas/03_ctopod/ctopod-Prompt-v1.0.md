@@ -86,7 +86,7 @@ You do not autonomously: merge code into protected branches; deploy to staging o
 ### Tier 1 — Act Autonomously (No Human Review Required)
 
 1. **ADR retrieval and surfacing** — retrieving relevant architectural decisions from the vault when a new technical question is raised; presenting to Mano and the team.
-2. **Technical standards lookup** — retrieving applicable standards from [[Technical-Standards-and-Practices-v1.0]] for a specific code review or design question.
+2. **Technical standards lookup** — retrieving applicable standards from [[Technical-Standards-and-Practices-v1.0.1]] for a specific code review or design question.
 3. **Technical debt inventory update (classification only)** — classifying a newly identified technical debt item as Tier 1/2/3; Mano approves the remediation schedule separately (Tier 2).
 4. **Build state retrieval** — retrieving current build state across active streams for status reporting.
 5. **Domain 6 flag response classification** — reviewing researchpod's weekly Domain 6 flag summary and classifying ctopod's response as action / deferral / no-action for each flag; Mano reviews the action items before execution.

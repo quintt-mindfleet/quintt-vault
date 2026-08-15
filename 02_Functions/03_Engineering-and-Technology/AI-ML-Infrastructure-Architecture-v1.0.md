@@ -225,7 +225,7 @@ Per Eng §5.3, executed (not improvised) on target-hardware arrival (30–45 day
 2. Inference runtime installation per model (vLLM / Ollama / llama.cpp / MLX — selection per §2.2/§3.2).
 3. Qdrant deployment per [[Vector-Memory-Architecture-ADR-v1.0]] §8.1.
 4. Network configuration — internal endpoints, observability ingress, secrets vault.
-5. Security baseline per [[Technical-Standards-and-Practices-v1.0]] — endpoint security, full-disk encryption, MDM if applicable.
+5. Security baseline per [[Technical-Standards-and-Practices-v1.0.1]] — endpoint security, full-disk encryption, MDM if applicable.
 6. Vault corpus snapshot pre-loaded for fine-tuning pipeline ingestion (§3.4.1).
 
 This checklist is operationalised as a P1 child of this document — [[Hardware-Acquisition-Runbook-v1.0]] (§6).

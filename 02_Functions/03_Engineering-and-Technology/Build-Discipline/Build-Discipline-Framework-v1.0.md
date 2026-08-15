@@ -14,7 +14,7 @@ persona_routing:
 related:
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
   - "[[SOP-Template-v1.0]]"
-  - "[[Technical-Standards-and-Practices-v1.0]]"
+  - "[[Technical-Standards-and-Practices-v1.0.1]]"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[ctopod-Scope-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Discipline/Build-Discipline-Framework-v1.0.md
@@ -25,7 +25,7 @@ tags: [framework, engineering, build-discipline, cicd, testing, release, technic
 
 > How code moves from written to shipped at Quintuple — CI/CD, testing, release protocol, and technical-debt
 > governance. Authored against [[SOP-Template-v1.0]] as a §6.1 P0 child of [[Engineering-and-Technology-Blueprint-v1.0]].
-> The companion to [[Technical-Standards-and-Practices-v1.0]]: standards define quality; this framework
+> The companion to [[Technical-Standards-and-Practices-v1.0.1]]: standards define quality; this framework
 > enforces it at the gates. Stack-specifics tagged `[RATIFY: <value>]` pending Founder/Mano ratification.
 
 ---
@@ -49,7 +49,7 @@ operable by a supervised agent at the Option-B end-state without re-architecting
 4. **Technical-debt governance** — the Tier 1/2/3 classification, tracking, and remediation cadence (Blueprint §5.5).
 
 ### 2.2 Out of Scope
-1. Code style, security practices, API/data-model standards — governed by [[Technical-Standards-and-Practices-v1.0]].
+1. Code style, security practices, API/data-model standards — governed by [[Technical-Standards-and-Practices-v1.0.1]].
 2. Infrastructure provisioning, inference-runtime deployment — AI-ML-Infrastructure-Architecture (P1).
 3. Product release *decisions* (what ships when) — [[pmopod]] / [[masterpod]]; this framework governs the *mechanism*, not the priority.
 

@@ -310,7 +310,7 @@ and the 32K context needed to hold retrieved ADRs and code in-window (criterion 
 **v1.0 approach:** RAG-only. The Engineering vault corpus is still maturing (Technical-Standards and
 Build-Discipline not yet locked); ctopod operates on retrieval over the locked canon until the corpus is
 stable enough to fine-tune without baking provisional doctrine into weights.
-**Fine-tuning trigger:** when the Engineering P0 children (this charter, [[Technical-Standards-and-Practices-v1.0]],
+**Fine-tuning trigger:** when the Engineering P0 children (this charter, [[Technical-Standards-and-Practices-v1.0.1]],
 [[Build-Discipline-Framework-v1.0]]) and the P1 architecture docs are authored and locked.
 **Fine-tuning corpus:** see §10.
 
@@ -398,7 +398,7 @@ locked in [[Vault-Architecture-ADR-v1.0]] §8 to ctopod: stable engineering doct
 |---|---|---|
 | `01_Canonical/` | Foundational identity + architecture ([[8-Layer-Architecture]], [[LCM-Architecture]]) | Universal grounding |
 | `01_Canonical/Architecture/` | All locked ADRs + [[MindFleet-Architecture-Rules-v1.0]] | Architectural doctrine |
-| `02_Functions/03_Engineering-and-Technology/` | Full function folder — incl. [[Technical-Standards-and-Practices-v1.0]], [[Build-Discipline-Framework-v1.0]] | Engineering domain doctrine |
+| `02_Functions/03_Engineering-and-Technology/` | Full function folder — incl. [[Technical-Standards-and-Practices-v1.0.1]], [[Build-Discipline-Framework-v1.0]] | Engineering domain doctrine |
 | `04_Personas/03_ctopod/` | Own charter, prompt, routing | Self-model |
 
 ### 10.2 Secondary Corpus (retrieved via Qdrant, not baked — high-value as context, poor as doctrine)
@@ -414,7 +414,7 @@ locked in [[Vault-Architecture-ADR-v1.0]] §8 to ctopod: stable engineering doct
 
 ctopod is **not deployed** until: (1) this charter is locked; (2) `ctopod-Prompt-v1.0.md` is authored;
 (3) `ctopod-KB-Routing.md` is authored; (4) the Primary Corpus §10.1 is authored and locked — specifically
-[[Technical-Standards-and-Practices-v1.0]] and [[Build-Discipline-Framework-v1.0]]; and (5) ctopod has
+[[Technical-Standards-and-Practices-v1.0.1]] and [[Build-Discipline-Framework-v1.0]]; and (5) ctopod has
 authored its own Agent-Architecture Specification per [[Engineering-and-Technology-Blueprint-v1.0]] §5.2.
 
 ### 10.4 Corpus Update Protocol
