@@ -3,8 +3,9 @@ title: "MindFleet Academy Platform — PMO: academy-frontend (PMO-ACADEMY-FRONTE
 doc_type: PMO
 id: PMO-ACADEMY-FRONTEND
 status: living
-version: v1.6
+version: v1.7
 date: 2026-06-04
+last_updated: 2026-08-15
 owner: "Quintuple Technology Private Limited"
 decision_maker: "Founder (AG) — sole approver"
 agent_scope: internal-exclude
@@ -18,6 +19,7 @@ related:
   - "[[Design-System]]"
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]]"
+  - "[[AP-S8-Blocker-and-Screen-Tracker]]"
 ---
 # MindFleet Academy Platform — PMO: academy-frontend
 
@@ -29,19 +31,9 @@ related:
 > >
 > > **STATUS 2026-08-15: All 23 SPEC-FE-001 v2.1 screens are implemented as real routes** in academy-frontend (HEAD `2b04543`) — not stubs. FE-E9 is fully closed (S1 ratified, S2/S3/S4 done); FE-E1-S2 reflects the full route inventory. Remaining open work is FE-D2/C9 (auth/session) and real contract consumption (C1/C2/C7/C8), per BUILD-FE-001 §4.2–§4.3 and FE-E2/E3 stories.
 >
-> ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag) — **RESOLVED 2026-08-14, AP-S6**
+> ## ⚠ BLOCKING PREREQUISITE — TWO DIVERGED CHECKOUTS (document-level flag) — **RESOLVED 2026-08-15, AP-S8**
 >
-> **RESOLVED 2026-08-14, AP-S6 — moot by design decision.** Full rebuild explicitly does not reference either `academy-frontend` or `academy-frontend-deployed` as design input (AP-S6 §0). No canonical-checkout decision needed; both are superseded, not merged.
->
-> **Original verification (retained for audit):** **Verified: FULL-STACK-AUDIT-2026-08-12.md §1.2 / §3.7 (top-10 gap #3).** There are
-> **two diverged commits of the same repo**: `academy-frontend` (older main + local
-> lesson/tour system, 31 routes, Playwright tests, **no `tutor.tsx`**) and
-> `academy-frontend-deployed` (newer main + **mock `tutor.tsx`** + payment checkout,
-> 32 routes, no tests). This is a **genuine fork**, not dev-vs-prod. **This was a
-> blocking prerequisite before any further FE-E work was meaningful** — a canonical-
-> checkout decision was required first. The inspection report is also stale on multiple
-> claims (says "not a git repo", claims vitest, claims implemented tutor chat — all false;
-> palette is amber tricolor, not teal).
+> **RESOLVED 2026-08-15 (AP-S8).** The flagged "two diverged checkouts" were investigated via full git-topology analysis: `academy-frontend-deployed`'s HEAD was confirmed an ancestor of canonical `academy-frontend`'s history (merge-base equals the deployed HEAD), and canonical's route inventory is a superset covering every surface in the deployed snapshot except deliberate scope-exclusions (Admin console, marketing/info pages) already ratified in SPEC-FE-001 v2.0. Not a fork — a stale, superseded local checkout, safe to delete. This was never a blocking prerequisite in practice; FE-E work proceeded correctly throughout AP-S7/AP-S8 without it being resolved formally until now.
 
 ---
 
@@ -611,6 +603,8 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-08-15 | Resolved the v1.1 "two diverged checkouts" blocking-prerequisite flag (AP-S8): git-topology analysis confirmed `academy-frontend-deployed` is a stale ancestor snapshot, not a fork — route inventory is a strict subset covering only already-ratified scope-exclusions. Flag replaced with resolution note; no FE-E story reclassification performed here (that's Target 1's job in the Tech Register, not this per-repo PMO). | ctopod (Engineering) |
+| v1.6 | 2026-08-15 | **AP-S6 continuation reconciliation.** FE-E1-S2 → Built, spec-aligned (all 23 SPEC-FE-001 v2.1 screens implemented as real routes, HEAD `2b04543`, commit range `010d58f`→`2b04543`). FE-E9 fully closed: **FE-E9-S2 Done** (Faculty dashboard/review/escalation-queue + all four Lesson Player segments implemented directly in code; formal wireframe-then-mockup step skipped — pattern proven on earlier screens); **FE-E9-S3 Done** (persona-branch onboarding `2b04543`; job-seeker "Current role" bug verifiably fixed via bundle inspection); **FE-E9-S4 Done — closed via clean audit, not a recolor commit** (zero hardcoded-hex, zero stale-color-language, semantic token spot-checks clean — screens were token-driven from initial implementation, so no recolor was needed; distinct from the mockup-regeneration mechanism the story originally anticipated). Document summary updated to reflect all 23 screens implemented. All FE-E9 stories now closed. | ctopod (Engineering) |
 | v1.6 | 2026-08-15 | **AP-S6 continuation reconciliation.** FE-E1-S2 → Built, spec-aligned (all 23 SPEC-FE-001 v2.1 screens implemented as real routes, HEAD `2b04543`, commit range `010d58f`→`2b04543`). FE-E9 fully closed: **FE-E9-S2 Done** (Faculty dashboard/review/escalation-queue + all four Lesson Player segments implemented directly in code; formal wireframe-then-mockup step skipped — pattern proven on earlier screens); **FE-E9-S3 Done** (persona-branch onboarding `2b04543`; job-seeker "Current role" bug verifiably fixed via bundle inspection); **FE-E9-S4 Done — closed via clean audit, not a recolor commit** (zero hardcoded-hex, zero stale-color-language, semantic token spot-checks clean — screens were token-driven from initial implementation, so no recolor was needed; distinct from the mockup-regeneration mechanism the story originally anticipated). Document summary updated to reflect all 23 screens implemented. All FE-E9 stories now closed. | ctopod (Engineering) |
 | v1.4 | 2026-08-14 | **FE-E1-S1/S3/S4 reset to Not Started — repo wiped + rescaffolded per AP-S6 (2026-08-14).** Commit `92494a8` (fresh scaffold) + `e8aa14a` (wiring) deleted the legacy code those stories' "Built, not spec-aligned" statuses referenced; prior statuses no longer reflect disk state. S1/S3/S4 → Not Started with AP-S6 scaffold as the new baseline. Note: tokens.css DOES exist fresh with the ratified v0.3 colour block; S3's full scope (typography/space/radius/shadow/motion + font loading) remains open. FE-D1 ratified 2026-08-14. | ctopod (Engineering) |
 | v1.3 | 2026-08-14 | Color palette ratified (FE-E9-S1 Done); FE-E1-S3 unblocked; new story FE-E9-S4 (recolor pass on 17 approved mockups) added. | ctopod (Engineering) |
