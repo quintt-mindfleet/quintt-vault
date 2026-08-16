@@ -20,7 +20,7 @@
 | Student profile | First-year students, all streams, no prior AI knowledge required |
 | Materials needed | Slide deck S01, attendance sheet, student workbook (or exercise sheet S01-A), whiteboard, timer |
 | Trainer prep required | Read this guide fully 24 hours before. Read V2.4.1 Autonomous Enterprise Tier 1 chapter. Prepare your personal answer to the opening question in Block 1. Know the Quintuple/MindFleet story well enough to tell it naturally. |
-| Quintuple connection | Quintuple Technology — India's first Governance-First AI infrastructure company. MindFleet is deployed and running today at MYLK Factory in Chennai, governing 220 delivery shops. This is not theory. |
+| Quintuple connection | Quintuple Technology — an AI infrastructure company based in Chennai. MindFleet's first deployment governed Indian dairy distribution through the Thaarai persona; this programme teaches from that live governance-first system. This is not theory. |
 | Key concept students leave with | AI in enterprise is not about models. It is about governance, risk, data, and accountability. The industry needs people who understand this — and almost no college teaches it. |
 
 ---
@@ -141,15 +141,11 @@ This block introduces Quintuple Technology and MindFleet. It is the most importa
 
 ### The MindFleet story (10 min)
 
-> *"I want to tell you about a company called Quintuple Technology, based here in Chennai. Their founder, Anand Ganesan, spent years studying how enterprises actually fail with AI — not from lack of models or APIs, but from lack of governance, accountability, and data architecture. He decided to build an AI infrastructure platform — not to replace enterprise software, but to provide the governed intelligence layer that sits underneath everything else.*
+> *"I want to tell you about a company called Quintuple Technology, based here in Chennai. Their founder, Anand Ganesan, spent years developing a thesis about how enterprises actually fail with AI — not from bad models, but from ungoverned ones. Testing that thesis meant finding a business with no existing software layer at all: Indian dairy distribution, where the entire operation ran on one person's memory and a phone full of WhatsApp messages. If that person left, the business restarted from zero. That became MindFleet's first deployment — an AI COO persona called Thaarai that governs dispatch, inventory, and approvals, with every decision logged and auditable.*
 >
-> *Their platform, MindFleet, is not an AI chatbot. It is not an AI app. It is a Governance-First AI Operating System — a platform that runs real business operations with built-in governance at every layer.*
+> *Taking that method to market surfaced something else: almost nobody could explain what 'AI governance' actually meant in practice. That gap became MindFleet Academy — the programme you're sitting in right now. And what Academy taught them about how people actually learn became the seed of a third build: a governed education system now being demonstrated to state government education officials.*
 >
-> *Their first deployment is with MYLK Factory — a B2B dairy distributor in Chennai. MYLK Factory delivers dairy products to over 220 active shops in Chennai every day. Before MindFleet, this was managed by the founder's memory and a collection of WhatsApp messages. Today, MindFleet's AI COO persona — called Thaarai — governs every dispatch operation: routes, inventory, schedules, approvals, audit logs.*
->
-> *Every decision Thaarai makes is governed. Every action is logged. Every exception is flagged for human review. No action escapes the governance architecture.*
->
-> *That is what governance-first AI looks like in production."*
+> *Three different businesses. Three different kinds of pressure. One underlying method, tested three separate ways. That's what you're about to spend the next ten sessions learning to do yourself."*
 
 ### What makes it governance-first (10 min)
 
@@ -369,15 +365,15 @@ A: Quintuple Technology is an AI infrastructure company based in Chennai — not
 **Problem:** Students ask highly technical questions early (about specific ML algorithms, specific regulatory clauses).
 **Response:** "That is exactly the kind of question Tier 2 answers in depth. In Tier 1, we're building the foundation that makes those questions answerable. Hold that — I'll come back to it."
 
-**Problem:** Students from non-technical streams (B.Com, BA) look disengaged when the MYLK Factory example is described.
-**Response:** Immediately after the MindFleet story, add: "Let me tell you why this matters if you're studying Commerce or Business Administration. The MYLK Factory story is about a distribution business — exactly the kind of business that Commerce graduates join. The governance skills we're teaching apply to every enterprise, not just tech companies."
+**Problem:** Students from non-technical streams (B.Com, BA) look disengaged when the dairy distribution example is described.
+**Response:** Immediately after the MindFleet story, add: "Let me tell you why this matters if you're studying Commerce or Business Administration. The dairy distribution story is about a distribution business — exactly the kind of business that Commerce graduates join. The governance skills we're teaching apply to every enterprise, not just tech companies."
 
 **Problem:** Session runs long on Block 2 or Block 3.
 **Response:** Activity 2 can be shortened to 10 minutes (skip the sharing aloud; just collect the papers). Do not cut the comprehension check or the session close — these are non-negotiable.
 
 ---
 
-> **Document status:** v1.0 LOCKED
+> **Document status:** v1.1 LOCKED (v1.0 amended by AP-S9-P11: MindFleet story replaced per canonical Founding-Thesis framing)
 > **Session:** 1 of 10
 > **Vault path:** `MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-World.md`
 > **Next:** WS-T1-S02 — The AI Risk Periodic Table Part 1
