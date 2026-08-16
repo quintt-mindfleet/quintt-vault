@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.27
+version: v1.28
 last_updated: 2026-08-16
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -114,6 +114,15 @@ in-progress: RAZORPAY_KEY_ID/RAZORPAY_KEY_SECRET set (2026-08-16), RAZORPAY_WEBH
 pending exact event-type confirmation (AP-S9-P4) — config-only, no engineering gap. Evidence:
 [[AP-S8-Blocker-and-Screen-Tracker]] §2 #1/#2 + §6. §4 audit epic table (AP-E7 payments row)
 untouched — frozen historical audit classification, not a live-status line.
+
+**§0 AP-S9 cross-post #2 (2026-08-16):** academy-platform **curriculum seeding now in
+progress** — blocker #3 downgraded 🔴→🟡. Full 25-session curriculum (10 Tier 1 + 15 Tier 2)
+built, seeded, and verified in **DEV database only** (AP-S9 P8-P22); every session verified
+via SQL + API GET. Remaining to close: (1) production seeding — deliberate decision not yet
+made; (2) frontend lesson-player rendering verification — API confirmed correct, UI
+unconfirmed. Content defects caught/fixed during build (P15, P22 template placeholders; P16
+DPDPA factual correction). No §0 totals change — counts track epics, not blocker status.
+Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 #3 + §7.
 
 ---
 
@@ -447,6 +456,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.28 | 2026-08-16 | AP-S9 cross-post #2: §0 note added — academy-platform curriculum seeding 🔴→🟡 in-progress (25-session curriculum built/seeded/verified in DEV only; production seeding decision + frontend lesson-player rendering verification remain). No totals change — §0 counts track epics, not blocker status. Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 #3 + §7. | ctopod (Engineering) |
 | v1.27 | 2026-08-16 | AP-S9 cross-post: §0 note added — academy-api payment activation path closed (blocker #2: `POST /v1/admin/payments/{id}/verify` live, commit `b939881`, E2E 13/13; blocker #1: Razorpay creds set, downgraded to in-progress, webhook secret pending AP-S9-P4). No totals change — §0 counts track epics, not blocker closure. Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 + §6. | ctopod (Engineering) |
 | v1.26 | 2026-08-15 | Corrected §4 item 3 stale language — "two-diverged-checkouts needs a canonical decision" struck (resolved v1.25); governance-UI/tutor-mock portion (still accurate) retained. §4 audit epic table (FE-E1 row) deliberately left untouched — frozen historical record of the 2026-08-12 audit, not a live-status line. No other changes. | ctopod (Engineering) |
 | v1.25 | 2026-08-15 | AP-S8 partial reconciliation: §0 academy-frontend row corrected from stale 0% (pre-AP-S7/S8) to reflect 13/24 screens real, E2E-verified (see [[AP-S8-Blocker-and-Screen-Tracker]] §3 for full list and evidence). Struck the "blocking two-diverged-checkouts" flag from §0 prose — confirmed AP-S8 as a dead/superseded branch via git-topology analysis (merge-base ancestor check + route-inventory diff), not a live fork; PMO-academy-frontend-v1.0.md's identical flag corrected separately. §0 overall totals recomputed. academy-api/tutor/platform/infra rows unchanged (last reconciled 2026-08-13; not covered by AP-S8 discovery). Epic-vs-screen tracking-unit mismatch flagged for masterpod/Founder decision, not resolved here. | ctopod (Engineering) |

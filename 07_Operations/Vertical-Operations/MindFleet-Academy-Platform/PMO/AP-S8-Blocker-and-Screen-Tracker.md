@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — AP-S8 Blocker & Screen Tracker"
 type: vertical-kb
 status: living
-version: v1.5
+version: v1.6
 last_updated: 2026-08-16
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -52,7 +52,7 @@ launch until this one closes.
 |---|---|---|---|---|
 | 1 | ~~Razorpay credentials unconfigured~~ | ✅ Closed AP-S9 | academy-api | Full loop proven end-to-end in production (Fly Mumbai, commit `d9f3965` build, image `deployment-01M03QKYSF9S6XRS4C9Y9F6PK3`): real test-mode order created (`order_TQDs9fOg9zHVy5`, ₹2360), test-card payment captured (`pay_TQE0PKV72VHgPB`), `payment.captured` webhook arrived → 200 signature-verified (23:21:39Z), enrollment → `active`, `succeeded` ledger row keyed by payment_id (original claim unchanged, append-only). Seeded data cleaned up, baseline exact match. ⚠️ PRE-LAUNCH ACTION ITEM (standing, not done): production currently runs TEST-mode `rzp_test_…` keys — restore LIVE keys + a mode-scoped live webhook + one live-mode smoke check before real launch. Do not treat "blocker #1 closed" as launch-ready-as-is. |
 | 2 | ~~No admin-verify payment route~~ | ✅ Closed AP-S9 | academy-api | `POST /v1/admin/payments/{id}/verify` shipped, commit `b939881`, live E2E 13/13 (`scripts/e2e-admin-verify.ts`); reuses shared verifyPayment transition (status=`succeeded`, spec's `verified` wording confirmed stale) |
-| 3 | Curriculum seeding absent | 🔴 Open | academy-platform | 0 modules/lessons/assessment_items, all tenants, reverified repeatedly through AP-S7/S8 |
+| 3 | Curriculum seeding absent | 🟡 In Progress | academy-platform | AP-S9 P8-P22 — full 25-session curriculum (10 Tier 1 + 15 Tier 2) built, seeded, and verified in DEV database only. Every session: fresh canon read, verbatim-first assembly with disclosed provenance, automated classification, placeholder scan, SQL + API GET verification. Remaining to fully close: (1) production seeding — deliberate decision, not yet made; (2) frontend lesson-player rendering verification — API confirmed correct, UI unconfirmed; (3) two content defects found and fixed during build (P15, P22 — [INSTITUTION_SHORT_NAME]/[Institution Name] template placeholders); one factual correction made (P16 — DPDPA 'right to object' does not exist in the actual statute, corrected to real mechanism) |
 | 4 | ~~`module_progress` view unexposed~~ | ✅ Closed AP-S8 | academy-api | `GET /v1/module-progress` shipped, RLS-isolation verified live with two real students (commit `844d86f`) |
 | 5 | ~~`academy-api` `npm run build` fails, 2 errors~~ | ✅ Closed AP-S9 | academy-api | Was deploy-blocking (Aug 12→fix), not non-blocking — proven by P5 `fly deploy` failing at Docker `npm run build`. Root cause: dead `@academy/contracts` import (`ProfileUpdate` never existed in the shared contracts source — broken since 72dd443, not a session regression) + missing `.js` ext on metrics dynamic import. Fixed in `d9f3965` (dependency dropped, `app.ts:81` → `.js`); local + Docker build exit 0, 49/49 tests, 13/13 E2E, production deploy re-run succeeded |
 | 6 | Reading-estimate formula undefined | 🟡 Open | — | `difficulty_multiplier`/`language_factor` spec'd (AP-S6 §5), never defined anywhere; frontend uses a disclosed client-side approximation |
@@ -131,10 +131,58 @@ Session-log additions for AP-S9 (2026-08-16). Appended — AP-S8 content above i
 - **Note (AG-accepted, not an oversight):** `RAZORPAY_WEBHOOK_SECRET` is shared between test-mode and live-mode Razorpay webhooks (same `8661a2cd…` value, same endpoint URL). AG reviewed and explicitly accepted this — no shared data path exists between test and live traffic, so a cross-mode signed request would only fail downstream on a non-existent `order_id`, not corrupt state. Founder-accepted risk, not an oversight. Revisit if a second team member gains test-dashboard access, or before any security review.
 - **P11 (VAULT-NOTE — curriculum canon, no backend impact):** P11 complete (4 commits: `d1ee551`, `2c3556a`, `01db2a6`, `1101342`) — 18 canon/delivery files corrected from stale MYLK-LIVE framing to founding-deployment/historical framing; Edu-OS added as case study material in G3 Case 2, T2.G2 Stage 5, and V2.4.1 Step 3. Register-A red line (no efficiency/token/ratio content) held throughout, verified via diff grep. Two items flagged, not yet actioned: (1) `V3.2.1-Delivery:178` "2 onboarding clients" needs reconciliation against Canonical-Facts §7.1 (0 active tenants); (2) `AG-Persona-Prompt-v2:150` stale MYLK-live line remains in `01_Canonical/` — requires a Strategy & Capital PROPOSAL packet (canon-write gate), not yet drafted.
 
+---
+
+## §7 — AP-S9 Session Log (2026-08-16, close)
+
+### PRODUCTION (all verified against live Fly Mumbai deployment, not just dev)
+
+- **P1:** Admin-verify payment route built, deployed, E2E proven (commit `b939881`).
+- **P2–P3:** Razorpay blocker #1 discovery + env hygiene (config-only verdict).
+- **P5C:** Build failure root-caused (dead `@academy/contracts` import — never existed in source) and fixed (commit `d9f3965`).
+- **P5/P6:** Full production deploy + live Razorpay test-mode payment loop proven end-to-end (initiate → capture → webhook → activate → cleanup), zero residual data.
+- **Live keys rotated in for verification, then deliberately rotated back to test-mode** — production currently runs TEST credentials; standing pre-launch action item to restore live keys + live webhook before real launch.
+
+### CURRICULUM CONTENT INTEGRITY (P11, 5 commits: `d1ee551`, `2c3556a`, `01db2a6`, `1101342`, `a4f0626`)
+
+- 18 canon/delivery files corrected: stale "MYLK Factory LIVE" present-tense claims → accurate historical/founding-deployment framing, across G0–G3, V2.4.1, T2.G2 case studies, and a full Layer B/C sweep.
+- Edu-OS added as case study material (G3 Case 2 replacement, T2.G2 Stage 5 worked example, V2.4.1 Step 3 production-proof addition) — grounded strictly in verified Founding Thesis claims (abstention, DB-layer tenant refusal, append-only ledger), zero token/efficiency content per Register-A red line (Narrative-Doctrine-v0.1 §3), held throughout and verified by diff at every commit.
+- Known remaining gap: `01_Canonical/Identity/AG-Persona-Prompt-v2.md:150` still has a stale MYLK-live line — outside engineering's canon-write authority, needs a PROPOSAL packet to Strategy & Capital (not yet drafted).
+
+### CURRICULUM SEEDING (P8–P22, DEV DATABASE ONLY)
+
+- P8–P9: discovery established curriculum was at 0% platform-readiness — no design mapping, 0/47 canon files renderer-ready, no seeding pipeline.
+- Module=Tier, Lesson=session-guide design ruling made and validated.
+- Tier 1 (P12–P17): all 10 sessions (S01–S10) built from real delivery guides + canon, seeded, verified. Assessment content (S10) deliberately EXCLUDED from the open lesson-content endpoint — Closed IP/Trade Secret, correctly not served to students on-demand.
+- Tier 2 (P18–P22): all 15 sessions built. No delivery guides exist for Tier 2 (confirmed vault gap, DT-013 "Not Started") — sessions built directly from canon + Tier-2-expansion pairs, with disclosed compression (each session's internal 3-session architecture compressed to one external 180-min slot; excluded material logged per session, deferred to direct canon reference). S14/S15 (no canon chapter, process/logistics content) built from WS3.6.D1/D2/D4; WS3.6.D3 (Examiner Training/scoring rubric) deliberately EXCLUDED, same principle as Tier 1's S10.
+- Provenance discipline: every session canon-only classified (no guide exists for Tier 2), verbatim-canon percentage 58.3%–73.9% across all 25 sessions. Framework-chapter sessions cluster 68–74% canon; S14/S15 (process/synthesis documents, not framework chapters) legitimately lower at 51.5%/58.3% — documented as an honest difference in source material shape, not a quality gap.
+- Two real content defects caught and fixed: P15 (S01 `[INSTITUTION_SHORT_NAME]`), P22 (S14 `[Institution Name]`) — both template placeholders that leaked from shared source documents into seeded lesson content; full 25-session re-sweep confirmed no further instances.
+- One factual correction made mid-build: P16 caught DPDPA's Tier 2 material teaching a "right to object" that does not exist in the actual 2023 statute; corrected to the real mechanism (consent withdrawal + grievance redressal) before seeding.
+
+### KEY DECISIONS/RULINGS MADE THIS SESSION (for decision-log)
+
+1. Module=Tier, Lesson=session-guide mapping (P9/AG) — chosen over pillar-based grouping; matches how students actually progress.
+2. `lessons.frontmatter` jsonb column added (migration, P12) — Phase-1 architecture decision, computed at seed-time rather than re-parsed per request.
+3. Assembly discipline: verbatim-first extraction, model answers as launch-stub text ("Your response has been recorded") per Lesson-Module-Architecture §9 Q1's own recommendation, never full model answers or marking schemes in student-facing content.
+4. Hour1/Hour2/Hour3 compression pattern for Tier 2 (full framework in Hour 1, ONE case study chosen by the chapter's own internal cross-reference signal in Hour 2, capstone progression in Hour 3) — established P18, held through all 13 Tier 2 sessions.
+5. `pillar` field = canon vertical ID (V1/V2/V3), verified per-chapter from actual frontmatter, never assumed from a prior session's value (caught and corrected an assumption-based error at P19).
+6. S12/S13 pillar-vs-capstone-anchor distinction: canon frontmatter (V2) is the rendering source of truth; DT-00's V3 capstone-artefact classification is a separate programme-design axis, not a pillar override — both are correct, documented in-lesson.
+7. `pillar: null` accepted for S14/S15 — genuinely cross-cutting process content, refusing to fabricate a false single-vertical precision.
+
+### STANDING OPEN ITEMS (not resolved this session, carried forward)
+
+- Production curriculum seeding — deliberate decision not yet made.
+- Frontend lesson-player rendering verification (incl. null-pillar handling) — unconfirmed.
+- Live Razorpay key restoration + live-mode webhook — pre-launch, not yet done.
+- AG-Persona-Prompt-v2:150 PROPOSAL packet to Strategy — not yet drafted.
+- V3.2.1-Delivery:178 "2 onboarding clients" vs Canonical-Facts reconciliation — not yet resolved.
+- Remote-rewind flag (academy-api/academy-platform, AP-S8) — monitored, cause never identified, no recurrence since.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.6 | 2026-08-16 | AP-S9-VAULT-CLOSE: blocker #3 curriculum seeding 🔴 Open → 🟡 In Progress (full 25-session curriculum built/seeded/verified in DEV; production seeding + frontend lesson-player rendering + closed content gaps remain). §7 AP-S9 session-log close added (PRODUCTION, CURRICULUM CONTENT INTEGRITY, CURRICULUM SEEDING, KEY DECISIONS/RULINGS, STANDING OPEN ITEMS). §1 unchanged — production tenant still unseeded. | ctopod (Engineering) |
 | v1.5 | 2026-08-16 | §6 addendum (append-only, AP-S9-P11-VAULT-NOTE): P11 complete — 4 commits (d1ee551, 2c3556a, 01db2a6, 1101342); 18 canon/delivery files corrected from stale MYLK-LIVE framing to founding-deployment/historical; Edu-OS added as case study material (G3 Case 2, T2.G2 Stage 5, V2.4.1 Step 3); Register-A red line held (verified via diff grep). Two items flagged, not yet actioned: V3.2.1-Delivery:178 "2 onboarding clients" reconciliation vs Canonical-Facts §7.1; AG-Persona-Prompt-v2:150 stale MYLK-live line (canon-write gate) — Strategy & Capital PROPOSAL packet not yet drafted. No backend/launch-path impact. | Chief Product Architect via AP-S9-P11 |
 | v1.4 | 2026-08-16 | §6 addendum (append-only, AP-S9-VAULT-NOTE): RAZORPAY_WEBHOOK_SECRET shared between test- and live-mode Razorpay webhooks (same 8661a2cd… value, same endpoint URL). AG reviewed and explicitly accepted — no shared data path between test and live traffic; cross-mode signed request would only fail downstream on a non-existent order_id, not corrupt state. Founder-accepted risk, not an oversight. Revisit if a second team member gains test-dashboard access, or before any security review. | ctopod (Engineering) |
 | v1.3 | 2026-08-16 | AP-S9 P6 (blocker #1 closed): full payment loop proven end-to-end in production — real test order (order_TQDs9fOg9zHVy5, ₹2360) → test-card capture (pay_TQE0PKV72VHgPB) → payment.captured webhook 200 signature-verified (23:21:39Z) → enrollment active → succeeded ledger row (append-only claim preserved); seeded data cleaned, baseline exact match, credential temp files removed. §1: payment activation path fully closed, curriculum remains sole hard blocker. §2 count 6→7 closed. ⚠️ Standing PRE-LAUNCH action item added: production deliberately on TEST-mode keys — restore LIVE keys + live-mode webhook + one live smoke check before real launch (blocker #1 closed ≠ launch-ready-as-is). | ctopod (Engineering) |
