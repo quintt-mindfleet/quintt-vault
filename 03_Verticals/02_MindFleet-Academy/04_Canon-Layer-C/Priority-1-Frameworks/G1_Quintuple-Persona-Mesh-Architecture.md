@@ -10,8 +10,8 @@ canon_role: standalone
 trademark: "Quintuple Persona Mesh Architecture™"
 status: superseded
 superseded_by: "[[G1_Quintuple-Persona-Mesh-Architecture-Canon]]"
-version: v1.0
-last_updated: 2026-05-31
+version: v1.1
+last_updated: 2026-08-16
 owner: Founder
 classification: internal
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture.md"
@@ -233,7 +233,7 @@ The five classes correspond to the four primary axes of executive judgement in a
 
 **Specialist agent inventory:** ~60 specialist agents covering operations functions (dispatch planning, inventory tracking, route optimisation, fulfillment quality, exception handling, business intelligence, vendor coordination).
 
-**Operational status:** **LIVE in production** — Tenant 1 (MYLK Factory) governing 220 active delivery shops.
+**Operational status:** **Founding deployment (historical)** — Tenant 1 (MYLK Factory), where it governed 220 active delivery shops during its operational run. Status per [[Canonical-Facts]] (former tenant, disengaged).
 
 **Canonical naming:** Thaarai (தாரை) — meaning flow, stream, watercourse, streak of light, star. Per Quintuple's Persona Naming Rule: Personas carry Tamil names only when customer-facing. Thaarai is the only named persona currently. All others use functional identifiers until external launch.
 
@@ -414,7 +414,7 @@ graph BT
 
 **Capability inheritance via ACP** (per [[G3_Quintuple-Protocol-Stack]] Class 3 Agent Identity): Specialist agents inherit capabilities from their lead agent; lead agents inherit from their persona; personas inherit from their class. When a persona's capability profile is modified, the change propagates down the inheritance tree.
 
-**Why this hierarchy matters strategically:** It enables MindFleet to scale from 735 agents today to thousands of agents at Series A scale and tens of thousands at Series B scale without losing governance integrity. Each new agent slots into the inheritance tree under an existing lead or persona; governance is structural, not configured per-agent.
+**Why this hierarchy matters strategically:** It enables MindFleet to scale from the 735-agent inventory to thousands of agents at Series A scale and tens of thousands at Series B scale without losing governance integrity. Each new agent slots into the inheritance tree under an existing lead or persona; governance is structural, not configured per-agent.
 
 ---
 
@@ -783,7 +783,7 @@ Per [[WS2.6_Platform-Hooks]] D-WS2.6-5: 15 MCQ + 15 short-answer questions per c
 
 **SA-3** | Why is only one persona currently named in Tamil (Thaarai) while others use functional identifiers?
 
-**Canonical answer:** Per Quintuple's Persona Naming Rule, personas carry Tamil names only when customer-facing. Thaarai (தாரை — meaning flow, stream, watercourse, streak of light, star) is the AI COO persona currently live in external production (MYLK Factory tenant). Customer-facing personas earn distinctive names because customers interact with them directly; internal personas use functional identifiers (cfopod, chropod, etc.) until they become customer-facing. Naming is treated as a launch event, not a planning exercise — premature naming would dilute the launch impact when personas eventually become customer-facing.
+**Canonical answer:** Per Quintuple's Persona Naming Rule, personas carry Tamil names only when customer-facing. Thaarai (தாரை — meaning flow, stream, watercourse, streak of light, star) was the AI COO persona of the founding external deployment (MYLK Factory tenant). Customer-facing personas earn distinctive names because customers interact with them directly; internal personas use functional identifiers (cfopod, chropod, etc.) until they become customer-facing. Naming is treated as a launch event, not a planning exercise — premature naming would dilute the launch impact when personas eventually become customer-facing.
 
 **SA-4** | Explain why researchpod is described as "the explicit Context² compounding engine."
 
@@ -827,7 +827,7 @@ Per [[WS2.6_Platform-Hooks]] D-WS2.6-5: 15 MCQ + 15 short-answer questions per c
 
 **SA-14** | If you were a Quintuple investor evaluating the Persona Mesh, what would be the strongest evidence that the architecture is operationally proven rather than theoretical?
 
-**Canonical answer:** Two strongest evidence points: (1) Thaarai (coopod) is LIVE in production at MYLK Factory tenant, governing 220 active delivery shops with 7+ months of operational track record. This is operational proof of one persona under the mesh architecture. (2) chropod is LIVE in internal Quintuple operations, having governed the recruitment pipeline that processed 600+ applications without human intervention in evaluation loop. This is operational proof that the persona architecture works outside the operational distribution context — same infrastructure, different operating environment. Together they constitute proof-of-concept across both external customer-facing and internal infrastructure-facing personas. Additional evidence: full agent inventory (735 agents documented), capability inheritance via ACP (operational protocol per [[G3_Quintuple-Protocol-Stack]]), and 4-layer technical architecture (per [[8-Layer-Architecture]]) all in production.
+**Canonical answer:** Two strongest evidence points: (1) Thaarai (coopod) was the founding external deployment — Tenant 1 (MYLK Factory), where it governed 220 active delivery shops with a 7+ month operational track record. This is operational proof of one persona under the mesh architecture. (2) chropod is LIVE in internal Quintuple operations, having governed the recruitment pipeline that processed 600+ applications without human intervention in evaluation loop. This is operational proof that the persona architecture works outside the operational distribution context — same infrastructure, different operating environment. Together they constitute proof-of-concept across both external customer-facing and internal infrastructure-facing personas. Additional evidence: full agent inventory (735 agents documented), capability inheritance via ACP (operational protocol per [[G3_Quintuple-Protocol-Stack]]), and 4-layer technical architecture (per [[8-Layer-Architecture]]) all in production.
 
 **SA-15** | If you were proposing a 14th persona for Class 5 (Technology & Intelligence) or for a new class, what persona would you propose and why?
 
@@ -853,7 +853,7 @@ Per [[WS2.6_Platform-Hooks]] D-WS2.6-5: 15 MCQ + 15 short-answer questions per c
 | Students confuse persona with traditional AI agent | Emphasise: persona is the executive function abstraction; specialists are the task-level agents. Persona/Lead/Specialist hierarchy is the discriminator. |
 | Students question why 13 personas instead of 10 (brand alignment) | Use SA-9 reasoning: QB-4 trumps QB-1 when honest architecture requires it; QB-2 categorisation delivers brand alignment via 5 classes |
 | Students treat Tamil naming as decorative | Use SA-3 reasoning: naming is a launch event; customer-facing distinguishes named from functional-identifier personas |
-| Students see Persona Mesh as theoretical | Anchor to Thaarai LIVE at MYLK Factory + chropod LIVE in internal operations — this is production architecture |
+| Students see Persona Mesh as theoretical | Anchor to Thaarai's founding deployment at MYLK Factory + chropod LIVE in internal operations — this is production architecture |
 | Students confuse masterpod with human CEO | Use Class 1 framing: masterpod does not replace human CEO; it operationalises executive cognitive functions that benefit from AI augmentation |
 
 ### Capstone mentorship notes
@@ -948,6 +948,7 @@ Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with str
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-16 | AP-S9-P11 founding-story tense correction: MYLK Factory references corrected from present-tense LIVE framing to founding-deployment (historical) framing (Thaarai §2 operational status, §6 SA-3 canonical answer, §11 SA-14 investor-evidence answer, trainer guidance row). 735-agent inventory figure retained per P11 ruling (structural count 13+107+615); "scale from 735 agents today" → "scale from the 735-agent inventory". Status unchanged (superseded). | Chief Product Architect via AP-S9-P11 |
 | v1.0 | 2026-05-11 | Initial canonical chapter authored as third and final Priority 1 Framework per [[Canon-Decisions-Log]] Approval-2 sequence. 5 Persona Classes × 13 Personas (categorisation per QB-2). Operationalises Canonical Brand Alignment Rules QB-1 through QB-5. Full chapter architecture: strategic framing, conceptual core for all 5 classes and 13 personas, mesh interaction patterns, persona/lead/specialist hierarchy, persona lifecycle, two case analyses (Persona Authority Gap Resolution + Cross-Class Conflict at Series A Scale), capstone artefact specification, SMART learning outcomes T1/T2/T3, 15 MCQ + 15 short-answer question bank, trainer guidance, integration map. Closes out Wave 3.1 Priority 1 Framework Authoring. | Founder |
 
 ---

@@ -4,14 +4,14 @@ title: "Quintuple Persona Mesh Architecture"
 tier: "T1"
 doc_kind: "canon"
 agent_scope: "tutor"
-version: "v0.1"
+version: "v0.2"
 status: "draft"
 curriculum_layer: "Layer-C"
 pillar: "AI Governance Architecture"
 trademark: "Quintuple Persona Mesh Architecture™"
 owner: "Founder"
 classification: "internal"
-last_updated: 2026-05-31
+last_updated: 2026-08-16
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md"
 
 lms_metadata:
@@ -241,7 +241,7 @@ graph BT
 
 **Specialist agent inventory:** ~60 specialist agents (dispatch planning, inventory tracking, route optimisation, fulfillment quality, exception handling, business intelligence, vendor coordination).
 
-**Operational status:** **LIVE in production** — Tenant 1 (MYLK Factory) governing 220 active delivery shops.
+**Operational status:** **Founding deployment (historical)** — Tenant 1 (MYLK Factory), where it governed 220 active delivery shops during its operational run. Status per [[Canonical-Facts]] (former tenant, disengaged).
 
 **Canonical naming:** Thaarai (தாரை) — meaning flow, stream, watercourse, streak of light, star. Per Quintuple's Persona Naming Rule: personas carry Tamil names only when customer-facing. Thaarai is the only named persona currently. All others use functional identifiers until external launch.
 
@@ -418,7 +418,7 @@ graph BT
 
 **Capability inheritance via ACP** (per Quintuple Protocol Stack™ Class 3 Agent Identity): Specialist agents inherit capabilities from their lead agent; lead agents inherit from their persona; personas inherit from their class. When a persona's capability profile is modified, the change propagates down the inheritance tree.
 
-**Strategic scaling property:** This hierarchy enables MindFleet to scale from 735 agents today to thousands at Series A and tens of thousands at Series B without losing governance integrity. Each new agent slots into the inheritance tree under an existing lead or persona; governance is structural, not configured per-agent.
+**Strategic scaling property:** This hierarchy enables MindFleet to scale from the 735-agent inventory to thousands at Series A and tens of thousands at Series B without losing governance integrity. Each new agent slots into the inheritance tree under an existing lead or persona; governance is structural, not configured per-agent.
 
 ---
 

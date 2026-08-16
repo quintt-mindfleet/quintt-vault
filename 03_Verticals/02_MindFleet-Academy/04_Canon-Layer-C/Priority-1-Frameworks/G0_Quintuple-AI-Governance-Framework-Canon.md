@@ -4,14 +4,14 @@ title: "Quintuple AI Governance Framework"
 tier: "T1"
 doc_kind: "canon"
 agent_scope: "tutor"
-version: "v0.1"
+version: "v0.2"
 status: "draft"
 curriculum_layer: "Layer-C"
 pillar: "AI Governance Architecture"
 trademark: "Quintuple AI Governance Framework™"
 owner: "Founder"
 classification: "internal"
-last_updated: 2026-05-31
+last_updated: 2026-08-16
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G0_Quintuple-AI-Governance-Framework-Canon.md"
 
 lms_metadata:
@@ -106,7 +106,7 @@ This chapter establishes the vocabulary and structure that links the three downs
 
 ### What makes this Layer C canonical
 
-The Quintuple AI Governance Framework™ was not adapted from NIST, ISO, the EU AI Act, or any other published standard. It was constructed during MindFleet architecture development — drawn from the operational reality of deploying 735 agents across a live enterprise system. It is a Layer C framework under [[02_Hybrid-IP-Doctrine]]: Quintuple-authored, trademark-protected, structurally open for adoption with attribution.
+The Quintuple AI Governance Framework™ was not adapted from NIST, ISO, the EU AI Act, or any other published standard. It was constructed during MindFleet architecture development — drawn from the operational reality of deploying 735 agents across the founding deployment and internal operations. It is a Layer C framework under [[02_Hybrid-IP-Doctrine]]: Quintuple-authored, trademark-protected, structurally open for adoption with attribution.
 
 Students will encounter NIST AI RMF, ISO/IEC 42001, and the EU AI Act in subsequent chapters. This chapter provides the practitioner lens through which those standards become meaningful. Students who understand the Quintuple AI Governance Framework™ first will recognise precisely what each published standard addresses — and what each one leaves unaddressed at the operational level.
 
@@ -154,7 +154,7 @@ The enterprise AI field in 2026 has five major governance frameworks available. 
 
 **The gap common to all five:** None of the frameworks above addresses the per-action governance rhythm that a deployed AI system requires every time it acts. The question — "What happens when this specific action is proposed, approved, executed, audited, and learned from?" — is not answered by any of them.
 
-The Quintuple AI Governance Framework™ is built to fill this gap, drawn from the operational reality of governing 735 agents performing thousands of actions per day at MYLK Factory and Quintuple's internal operations, each action flowing through a five-stage governance cycle.
+The Quintuple AI Governance Framework™ is built to fill this gap, drawn from the operational reality of governing 735 agents performing thousands of actions per day across MindFleet's founding deployment (Distributor OS at MYLK Factory) and Quintuple's internal operations, each action flowing through a five-stage governance cycle.
 
 ### 2C — The Three-Component Framework Family
 
@@ -311,4 +311,5 @@ Upon completion of this chapter, a Tier 1 student will be able to:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-08-16 | AP-S9-P11 founding-story tense correction: MYLK Factory references corrected from present-tense LIVE framing to founding-deployment (historical) framing (§1 canonical-authority claim and §2B gap claim). 735-agent inventory figure retained per P11 ruling — structural count (13+107+615), not a live-tenant claim; decoupled from "live enterprise system" phrasing. Status unchanged (draft). | Chief Product Architect via AP-S9-P11 |
 | v0.1 | 2026-05-31 | Initial canon file authored as parent framework for G2/G3/G1 Priority-1 Framework family. Establishes Quintuple AI Governance Framework™ as three-component architecture: Governance Cycle + Protocol Stack + Persona Mesh. Five-stage AI governance lifecycle × six governance domains matrix (30-cell primary teachable artefact). Gap analysis table across five published frameworks (NIST AI RMF, ISO/IEC 42001, EU AI Act, MLOps/ModelOps, Three Lines of Defence). Governance-First principle with three structural consequences (native auditability, structural control, incrementally earned trust). SMART learning outcomes × 5 covering Knowledge through Synthesis. | Founder via Cowork |

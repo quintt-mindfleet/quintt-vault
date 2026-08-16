@@ -10,8 +10,8 @@ canon_role: standalone
 trademark: "Quintuple Protocol Stack™"
 status: superseded
 superseded_by: "[[G3_Quintuple-Protocol-Stack-Canon]]"
-version: v1.0
-last_updated: 2026-05-31
+version: v1.1
+last_updated: 2026-08-16
 owner: Founder
 classification: internal
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack.md"
@@ -452,36 +452,17 @@ On the 23rd of the month, salespod's monthly consumption hits 78% — within nor
 
 ---
 
-### Case 2 — The Cross-Tenant Context Leak Question
+### Case 2 — The Database Refuses, Not the Code
 
-**Setting:** Hypothetical scenario. MindFleet operating multi-tenant — one platform instance, multiple distributor customers. Thaarai (COO persona) is deployed for both MYLK Factory (Tenant 1) and a hypothetical Tenant 2 (a competitor distributor in the same region).
+**Setting:** MindFleet's Edu-OS deployment is multi-tenant — one platform instance serving multiple schools, each with its own students, teachers, and records. A specialist agent handling School A's tutoring session attempts to query data. The query is structurally identical to one that ran successfully yesterday for School A — same shape, same intent, different tenant.
 
-**The Scenario:**
-A specialist agent under Thaarai for Tenant 2 attempts to query market price data. The query is structurally similar to a query Thaarai for Tenant 1 ran successfully yesterday. The MCP context-passing protocol is asked: should agent for Tenant 2 receive any context that was developed for Tenant 1?
+**The scenario:** Now imagine the same query pattern, but scoped to School B. Under most architectures, this is a code-review problem — did the developer remember to add the tenant filter on this specific query? Get it wrong once, in one code path, and School B's student records leak to School A.
 
 **The student question:**
 
-> *"Architect the response. Specifically: How should MCP, ACP, and FCP interact to prevent cross-tenant context leak while preserving system-wide learnings that are not tenant-specific? Walk through what context can flow, what cannot, and what protocol enforces each boundary."*
+> *"How does MindFleet prevent this — and why does it matter that the answer isn't 'we reviewed the code carefully'?"*
 
-**Discussion guide for trainer:**
-
-| Protocol | Role in this scenario |
-|---|---|
-| ACP (Class 3) | Declares that Thaarai-for-Tenant-1 and Thaarai-for-Tenant-2 are distinct agent instances with distinct capability profiles; capability boundary is tenant-scoped |
-| MCP (Class 4) | Privacy partitioning — context that is private to one tenant is filtered out when communicating with agents serving other tenants; only system-level patterns (not customer-specific data) flow across tenant boundary |
-| FCP (Class 2) | Audit trail records every function call with tenant context; post-hoc forensic analysis can verify no cross-tenant data leaked |
-
-**What can flow across tenants (system-level):**
-- Market price patterns aggregated and anonymised at system level
-- Tool capability improvements (a new optimisation algorithm available to all)
-- Persona-level governance threshold calibration (cross-tenant learning about which thresholds work)
-
-**What cannot flow across tenants (tenant-specific):**
-- Specific customer-level decisions
-- Specific business performance data
-- Specific dispatch patterns identifying customer operations
-
-**Learning takeaway:** Multi-tenant Governance-First AI requires **protocol-level partitioning**, not application-level filtering. The Protocol Stack enforces tenant boundaries structurally — not through application logic that could have bugs. This is what makes MindFleet defensible as a multi-tenant platform; the competitive moat is not tenant-isolation as a feature but tenant-isolation as architecture.
+**Canonical answer:** Edu-OS enforces tenant isolation at the database layer, not the application layer. A cross-tenant query is refused by the database itself — it fails structurally, before any application code runs, regardless of whether that code path was reviewed, tested, or even written correctly. This is the Protocol Stack's core discipline: don't rely on every engineer remembering the rule every time — make the violation structurally impossible. The difference matters because code review scales with headcount and attention; a database constraint doesn't need either.
 
 ---
 
@@ -886,6 +867,7 @@ Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with str
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-16 | AP-S9-P11 Case 2 replacement (verbatim per packet): "The Cross-Tenant Context Leak Question" replaced with "The Database Refuses, Not the Code" — reframes multi-tenant isolation proof from hypothetical MYLK/competitor-distributor scenario to Edu-OS multi-tenant deployment (School A/School B); canonical answer now grounds tenant isolation at the database layer (structural impossibility) rather than protocol-table partitioning, with citation grounding to [[Academy-Platform-Contract-Registry-v1.0]], [[Quintuple-Narrative-Hierarchy-v0.1]], [[Quintuple-Moat-v1.0]]:186. Case 1 unchanged. Status unchanged (superseded). | Chief Product Architect via AP-S9-P11 |
 | v1.0 | 2026-05-11 | Initial canonical chapter authored as second Priority 1 Framework per [[Canon-Decisions-Log]] Approval-2 sequence. 5 Protocol Classes × 6 Protocols (Class 5 Reserved per QB-5). Operationalises Canonical Brand Alignment Rules QB-1 through QB-5. Full chapter architecture: strategic framing, conceptual core, two case analyses, capstone artefact specification (data structure per D-WS2.6-3), SMART learning outcomes (T1/T2/T3), 15 MCQ + 15 short-answer question bank, trainer guidance, integration map. | Founder |
 
 ---

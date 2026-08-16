@@ -10,8 +10,8 @@ canon_role: standalone
 trademark: "Quintuple Governance Cycle™"
 status: superseded
 superseded_by: "[[G2_Quintuple-Governance-Cycle-Canon]]"
-version: v1.0
-last_updated: 2026-05-31
+version: v1.1
+last_updated: 2026-08-16
 owner: Founder
 classification: internal
 vault_path: "03_Verticals/02_MindFleet-Academy/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md"
@@ -720,7 +720,7 @@ Per [[WS2.4_Delivery-Model]] D-WS2.4-2: Tier 2 chapters anchored by practitioner
 | Students confuse rollback as a separate stage | Repeat the architectural reasoning: rollback is contingent, not forward; lives in Audit |
 | Students confuse Execute & Monitor as two stages | Use the simultaneity phrasing: "the system cannot act without watching itself act" |
 | Students treat Learn as documentation | Emphasise Learn's structural artefacts — threshold calibration, policy updates, persona memory |
-| Students see the framework as theoretical | Anchor every stage to the MYLK Factory deployment — this runs in production today, every dispatch action flows through these 5 stages |
+| Students see the framework as theoretical | Anchor every stage to the MYLK Factory founding deployment — every dispatch action flowed through these 5 stages |
 
 ### Capstone mentorship notes
 
@@ -812,6 +812,7 @@ Per [[02_Hybrid-IP-Doctrine]], the framework is published under Layer C with str
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-16 | AP-S9-P11 founding-story tense correction: trainer guidance row corrected from "this runs in production today" (LIVE framing) to founding-deployment (historical) framing. Case 1 (The Thaarai Dispatch Misroute Incident) retained verbatim as a dated historical incident (March 2026, 220 active delivery shops) per P11 treatment. Status unchanged (superseded). | Chief Product Architect via AP-S9-P11 |
 | v1.0 | 2026-05-11 | Initial canonical chapter authored as first Priority 1 Framework per [[Canon-Decisions-Log]] Approval-2. 5-stage Quintuple Governance Cycle™ with Möbius signature, LCM mapping, 8-Layer Architecture integration, fractal property, 2 Hour 2 cases, capstone artefact specification, 15 MCQ + 15 short-answer question bank, trainer guidance, integration map. Operationalises Canonical Brand Alignment Rules QB-1 through QB-5 (5-stage decomposition with Execute & Monitor combined per founder direction). | Founder |
 
 ---
