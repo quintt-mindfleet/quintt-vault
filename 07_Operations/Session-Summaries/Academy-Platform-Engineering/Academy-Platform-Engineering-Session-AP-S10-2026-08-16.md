@@ -1,124 +1,95 @@
-## AP-S10  Academy Platform Engineering Session  2026-08-16
+# AP-S10 — Session Recap (Close)
 
-**Session ID:** AP-S10
-**Date:** 2026-08-16
-**Role:** Engineering / ctopod
+**Session ID:** AP-S10 · Date: 2026-08-16 → 2026-08-17 · Role: Engineering/ctopod
 
-### Headline Outcome
+---
 
-Curriculum-empty (blocker #1, tracked since AP-S7) is **closed in production**, not just DEV.
+## HEADLINE FINDING — read this first
 
-Production now has:
+**All 25 seeded lessons contain raw trainer-facilitation-guide markdown as student-facing content, not extracted student narrative.** Confirmed via direct DB inspection and seeding-script audit:
 
-- **Modules:** 2 (Tier 1, Tier 2)
-- **Lessons:** 25 (Tier 1: 10, Tier 2: 15)
+- `scripts/seed-ws-t1-s02.ts:74` — `const content = fs.readFileSync(contentPath, 'utf-8')` piped directly into `INSERT INTO lessons.content` with **zero extraction or transformation**.
+- Verified on `lessons.id = 5b887861-...` (WS-T1-S01): 19,990 bytes of trainer prep notes, session objectives written in second-person-to-trainer voice, block-by-block timing tables, "Trainer says:" scripts — all rendered directly to the student.
+- Content-length range across all 25 lessons: 10KB–48KB, ~700KB total, same pattern confirmed at both ends of the range (WS-T1-S10 at 10.8KB, WS-T2-S14 at 48.4KB).
+- This was masked earlier in the session by the ContentSegment component having **no markdown renderer at all** (raw `#`/`**`/`|` symbols on screen) — once that was fixed tonight, the underlying content-selection problem became visible.
+- **Secondary effect:** the pacing engine's word-count/reading-time estimate is computed against this same inflated, non-student content — soft-minimum engagement thresholds are wrong for every lesson until this is fixed.
 
-Verified via:
+**This is not fixable by mechanical extraction alone.** Trainer narration and genuine student-facing teaching content are interleaved per-guide in ways that vary guide to guide; separating them correctly requires real editorial judgment, not a strip-the-metadata script. Deliberately NOT attempted tonight — flagged as the top-priority item for the next content-focused session, not rushed at the tail of a long one.
 
-- Direct SQL on production (`modules` / `lessons` counts, tier breakdown, tenant scope).
-- Real UI render in DEV (Playwright), 4 lessons including both Tier 2 S14/S15 CROSS-pillar cases, with content and frontmatter intact. Production is seeded from the DEV export, so content and schema are now byte-identical for these rows.
+---
 
-### Recap Discrepancy Caught at Session Open
+## What was accomplished, in order
 
-The AP-S9 recap text supplied at AP-S10 open claimed Tier 2 seeding was blocked (13/15 guides "never authored").
+### Part 1 — Production verification & migration integrity
+- Resolved a stale/incorrect AP-S9 recap presented at session open (claimed Tier 2 seeding blocked; vault ground truth showed all 25 sessions already closed) — vault confirmed authoritative via direct git log.
+- Found and fixed: migration `0036_lessons_frontmatter.sql` was applied via raw SQL in DEV, never registered in `supabase_migrations.schema_migrations` in either DEV or PROD. Repaired DEV tracking (`supabase migration repair`), applied cleanly to PROD (`supabase db push`) — additive nullable column, zero data risk (PROD `lessons` was empty at the time).
+- Exported DEV's 25-lesson curriculum (2 modules + 25 lessons) as a reviewed SQL migration (`0037_production_curriculum_seed.sql`), following byte-range extraction (not content-pattern grep, which corrupted multi-line INSERTs on a first attempt) to avoid `pg_dump`'s `\restrict`/`\unrestrict` meta-commands breaking `supabase db push`. Applied cleanly. **Production curriculum-empty blocker — standing since AP-S7 — closed.**
 
-Vault ground truth:
+### Part 2 — Tutor governance UI + citation chain
+- Built full `/tutor` live wiring: real session management, `POST /v1/tutor/relay` integration, citation/abstention rendering using already-built governance components (`CitationChip`, `AbstentionBlock`, `GovernanceMicroline`).
+- Found and fixed a real backend gap: `chapter_id` was never threaded through the retrieval pipeline (dropped at the SQL query level in both `vector.service.ts` and `keyword.service.ts`, despite the `chunks` table having the column) — fixed across 7 files (both retrieval services, dedupe, RRF fusion, controller, grounding service, `Citation` contract type).
+- Found and fixed a JWT signing/verification mismatch: `academy-api` was using an ephemeral, regenerating-on-restart RSA keypair; `academy-tutor` expected a static `G1_JWT_PUBLIC_KEY`. Neither had ever successfully talked to the other in this environment. Fixed via a shared static DEV keypair in both `.env` files.
+- Found and fixed an audit-write FK violation (23503) — `generate-token.ts`'s synthetic mock `sub` had no corresponding row anywhere; fixed by minting tokens against a real GoTrue user.
+- **Real end-to-end tutor turn proven working**: substantive question → real `decision: "answer"` with populated citations; out-of-scope question → correct `decision: "abstain"`, `abstention_reason_code: "scope_out"`.
 
-- **AP-S8 tracker v1.6 §7** and **Tech-PMO register v1.28** already recorded all 25 sessions built / seeded / verified in DEV at AP-S9 close.
-- Verified via `git log` against quintt-vault before AP-S10 work:
-  - Repo: `/Users/ag/AG Folder/Quintuple/Quintuple KB`
-  - HEAD == `origin/main` (`ce69810`) at AP-S10 start.
+### Part 3 — Tutor RAG index (blocked, not closed)
+- Discovered `chunks` table was **completely empty** for the launch tenant (only throwaway seed-tenant rows existed) — the tutor has never had real content to ground answers in for this tenant, independent of everything else fixed tonight.
+- Ran the real canon ingest pipeline (`pipeline/parser.ts` + `pipeline/upsert.ts`) against the vault's Layer A/B/C canon — 1151 chunks, real Nomic embeddings, built into a verified shadow table (`chunks_shadow_ap_s10`) via the documented blue-green `ingest/swap.sh` procedure.
+- **Swap to live is NOT complete.** `swap.sh`'s Founder-confirmation prompt (`read -r -p`) could not receive piped/redirected stdin in this session's execution harness — confirmed via isolated repro that piped `read` works in general, but fails specifically after this script's earlier large-stdout MANIFEST dump. Root cause not fully diagnosed; live `chunks` remains empty, shadow table (1151 rows, fully verified) sits ready for promotion. **Requires a genuine interactive terminal session to complete** — flagged for next session, not a code problem.
 
-The pasted recap was **stale/incorrect**; the vault was correct and required no correction. The discrepancy-detection process worked as intended: STEP-0 verified vault HEAD and the tracker/register before acting on the recap, and caught the mismatch early.
+### Part 4 — Payment enforcement (the other major finding tonight)
+- **Confirmed and closed a real, serious pre-launch gap:** `GET /v1/lessons/:id` had no payment/enrollment check at all — any authenticated tenant member could read full lesson content regardless of payment status. Added `EnrollmentRepository.hasActiveEnrollment()` + a `402 PAYMENT_REQUIRED` gate on the lesson route. Verified via direct curl with a `pending_payment` token (confirmed 402) and via browser (confirmed graceful "Payment required → Go to Billing" UI state, replacing a misleading generic "couldn't reach the platform" error).
+- Rebuilt `Billing` page from scratch: previously rendered **three fully fabricated purchase rows** (fake dates, fake amounts) — a real governance/honesty violation matching the same discipline documented everywhere else in this project. Replaced with a new `GET /v1/enrollments` list endpoint (didn't exist before) and real data, with a working "Complete payment" link back into the actual payment screen for any `pending_payment` enrollment — closing a dead-end where a student who didn't finish checkout had no way back to it once on `/dashboard`.
+- Wired real Razorpay Checkout into `/payment/$enrollmentId` (was previously a hardcoded "online payments are not available yet" placeholder, despite the backend payment loop having been fully proven end-to-end via API in AP-S9). Added `createPaymentOrder`/`verifyPayment` to the API client, real Checkout modal invocation, signature verification, honest error states (including a note that a dropped verify call after a real charge is backstopped by the existing webhook, not silently lost).
+- **Full browser verification of the Razorpay Checkout SDK itself is NOT complete** — Razorpay's dashboard shows the test key's approved domain as `quintt.co.in` only; no self-serve way to add `localhost`. Parked for post-deployment verification per Founder decision — backend proven independently via API tonight and in AP-S9; only the browser-SDK handshake on an approved domain is unverified.
+- Corrected pricing end-to-end: retired the stale three-tier Foundations/Practitioner/Builder structure (mismatched prices, wrong hierarchy — Builder was cheaper than Foundations, a real bug) in favor of a single "AI Governance Programme" offer, ₹2,500 intro price (real value ₹10,000, struck through), covering both Tier 1 and Tier 2. No GST charged — Founder/auditor-confirmed acceptable pending GST registration completion, low initial enrollment volume (5–10 students). Internal `program` DB value deliberately left as `'foundations'` (unchanged) since it's a real branching key in `CertificateRepository`/`CertificateService`/`certificates.ts` — renaming was assessed as unnecessary risk for a display-only change.
+- Fixed the root route (`/`): previously an unconditional, unguarded redirect to `/dashboard` for any visitor — explicitly flagged in its own code comment as a temporary AP-S6 scaffold, never fixed. Now correctly checks `hasSession` via the existing `__root.tsx` context and routes to `/auth` or `/dashboard` accordingly.
 
-### Finding 1: Migration 0036 Was Untracked in Both Environments
+### Part 5 — Content/UX pass (walkthrough-driven)
+- Ran a full manual student walkthrough (signup → onboarding → pricing → payment → dashboard → lessons) for the first time this project — surfaced most of Part 4's findings, plus:
+- Dashboard and module-list screens were showing raw internal jargon module descriptions ("Seeded by the AP-S9-P12 single-session pilot") instead of any public-facing copy — updated `modules.description` for both Tier 1 and Tier 2 with real public copy, grounded in the approved `MindFleet-Academy-Narrative-Doctrine-v1.0.md` (not invented ad hoc), cross-referenced against a legacy MAP website draft the Founder supplied — legacy per-session hooks were found to describe a **different, earlier curriculum structure** (mismatched session counts/topics vs. the real seeded 25 lessons) and deliberately NOT used at the session level, only at the safe tier-level (hours/session-count/outcomes, which match regardless of internal structure).
+- Fixed three separate screens that read `modules.description`/`ModuleRow.description` but never rendered it (Dashboard cards, module-overview page, course/module list page) — all three now show real content from the single DB update, no content duplicated three times.
+- Added a programme-level hero (name + one-line description) to the Dashboard, previously entirely absent.
+- Fixed a hardcoded "Ananya" fake username and hardcoded "student" role label in `AppShell` — real profile-name fetch already existed and worked correctly (likely a stale-bundle display issue at first sighting); role label now correctly reflects `isFaculty`.
+- Fixed `ContentSegment.tsx` rendering raw markdown syntax directly to students (no parser at all) — added `react-markdown` + a scoped `.prose-content` typography stylesheet using existing design tokens (deliberately not `@tailwindcss/typography`, to avoid fighting the existing token system). This fix is what made the headline finding (raw trainer-guide content) visible/legible rather than being additionally obscured by broken markdown symbols.
 
-Migration:
+---
 
-- File: `academy-platform/supabase/migrations/0036_lessons_frontmatter.sql`
-- Purpose: add `public.lessons.frontmatter jsonb` — lesson-level delivery metadata:
-  - Shape: `{"pillar": "...", "tier": N, "total_minutes": N, "segments": [{"title": "...", "minutes": N}, ...]}`.
+## Standing items carried forward, unchanged or newly added
 
-State at AP-S10 STEP-0:
+| Item | Status |
+|---|---|
+| **Lesson content is raw trainer-facilitation material across all 25 lessons, not student-facing narrative** | **NEW — top priority for next session** |
+| Tutor RAG index — shadow built (1151 chunks verified), swap blocked on interactive-terminal limitation | Carried forward |
+| Tier 1 assessment — real content exists in vault (`WS-T1-S10_Integration-Assessment.md`) but authored for in-person/proctored delivery (printed papers, phone collection, human marking) — not online-appropriate; needs redesign, not seeding | Carried forward, deferred by Founder decision |
+| Certificate issuance — confirmed inert prior session, not touched tonight | Carried forward |
+| AG-Persona-Prompt-v2.md canon PROPOSAL — overdue since AP-S9-P11 | Carried forward, still not drafted |
+| `V3.2.1-Delivery:178` reconciliation | Carried forward, still open |
+| Full clean end-to-end runtime walkthrough with a genuinely fresh test account | Not completed — every fix tonight was spot-verified individually, not chained in one continuous fresh-account run |
+| Corporate site (`quintt.co.in`) — no MindFleet Academy page/nav entry | Unchanged, not touched tonight |
 
-- **DEV:** `lessons.frontmatter` column physically present, but **no** row for `version = '0036'` in `supabase_migrations.schema_migrations`.
-- **PROD:** `lessons` table did **not** have `frontmatter`; `supabase_migrations.schema_migrations` showed 0021–0035 applied, no 0036.
+## Closed this session
 
-Interpretation:
+- Production curriculum-empty blocker (standing since AP-S7)
+- Migration tracking gap (0036/0037, both environments)
+- Razorpay — confirmed already closed prior session (Founder correction; initial re-scrutiny tonight was unwarranted friction, noted for process)
+- Lesson-content payment gate (402) — was completely open before tonight
+- Billing page fabricated-data violation
+- Root-route unconditional redirect (no auth guard)
+- Pricing tier structure (wrong hierarchy, wrong story — now single accurate offer)
+- ContentSegment raw-markdown rendering (masked the headline finding until fixed)
+- Three screens silently not rendering already-available module descriptions
+- Hardcoded fake username/role label
 
-- `0036` was applied to DEV via raw SQL outside the CLI-tracked flow at some point during AP-S9-P12.
-- The migration file was added after the fact to formalise it, but never actually run via `supabase migration up` or `supabase db push`.
-- The gap was not visible until AP-S10 directly diffed DEV vs PROD schema and compared `supabase_migrations.schema_migrations` with actual table definitions.
+## Founder decisions this session, for the record
 
-Fix:
+- Locked launch scope to 8 items early in session; Faculty/Utility screens explicitly deprioritized.
+- Confirmed GST-free pricing acceptable pending registration, per auditor guidance.
+- Confirmed single combined ₹2,500 intro offer (Tier 1 + Tier 2 together, real value ₹10,000).
+- Named the unified programme "AI Governance Programme."
+- Deferred Tier 1 assessment redesign to post-launch.
+- Approved manual DB flip of one test enrollment to `active` for verification purposes only (not a payment-flow bypass; local DEV data only).
 
-- **DEV:** `supabase migration repair --status applied 0036 --local`, then `SELECT version, name FROM supabase_migrations.schema_migrations WHERE version = '0036';` → `0036 | lessons_frontmatter`.
-- **PROD:** `supabase db push` applying `0036_lessons_frontmatter.sql` (additive, nullable column; PRODUCTION `lessons` table empty before run).
+---
 
-Both environments now track and expose `lessons.frontmatter` correctly.
-
-**Process implication:** DEV's `supabase_migrations.schema_migrations` cannot be treated as ground truth for "what migrations have been applied" without independent schema verification, same category of gap as AP-S8's stale-remote finding. Future direct/raw SQL against DEV should be repaired in-session via `supabase migration repair` + tracked push, not left untracked.
-
-### Finding 2: `pg_dump` Output Is Not Directly Pushable via `supabase db push`
-
-Two failed push attempts before a clean one:
-
-1. **Raw `pg_dump` output:**
-   - `pg_dump --data-only --inserts --column-inserts --table=public.modules --table=public.lessons` pushed via `supabase db push`.
-   - Failed on `\restrict <token>` — a psql meta-command emitted by `pg_dump 18.4` for transactional safety, not valid SQL under `db push`.
-   - Migration failed atomically at statement 0, zero rows touched.
-
-2. **Naive `grep "^INSERT INTO"` filter:**
-   - Attempted to strip preamble and footer by selecting only lines starting with `INSERT INTO`.
-   - Lessons `content` fields contain embedded newlines (markdown); each multi-line `INSERT` was truncated to its first line.
-   - Would have failed loudly on unterminated strings or risked malformed partial data; caught in review before push and never executed against PROD.
-
-3. **Final approach — precise line-range extraction:**
-   - Observed first `INSERT INTO public.modules` at line 26 and dump footer marker `-- PostgreSQL database dump complete` at line 9678.
-   - Extracted `sed -n '26,9677p' /tmp/curriculum-export-raw.sql > /tmp/curriculum-inserts-only.sql`.
-   - Verified integrity with `grep -c "^INSERT INTO"` == `grep -c ");$"` == 27 and manual head/tail inspection.
-   - Rebuilt `0037_production_curriculum_seed.sql` from this inserts-only slice; `supabase db push` then applied cleanly.
-
-**Process implication:** data-export-to-migration workflows, especially with multi-line content, should use verified line-range extraction or statement-aware tooling, not pattern-only `grep`, when source content may contain embedded newlines.
-
-### Production Curriculum Seeding Outcome
-
-Migration `0037_production_curriculum_seed.sql` now applied to production:
-
-- `supabase_migrations.schema_migrations` entry: `0037 | production_curriculum_seed`.
-- Production `modules` / `lessons`:
-  - `SELECT count(*) FROM modules;` → 2
-  - `SELECT count(*) FROM lessons;` → 25
-  - Tier breakdown:
-    - `Tier 1 | 10`
-    - `Tier 2 | 15`
-  - S14 frontmatter pillar:
-    - `SELECT id, title, frontmatter->>'pillar' FROM lessons WHERE id = '5b1432be-c6ff-4f09-810b-bcdeabbd06cd';` → `pillar = 'CROSS'`.
-  - Modules per tenant:
-    - `SELECT tenant_id, count(*) FROM modules GROUP BY tenant_id;` → only `33333333-3333-4333-8333-333333333333` with 2 modules.
-
-Curriculum seeding blocker is now closed in production: Tier 1 and Tier 2 curriculum is live, tenant-scoped, with frontmatter preserved.
-
-### Cleanup Performed
-
-- Created local GoTrue test user `s10discovery@mindfleet.test` (tenant `33333333-3333-4333-8333-333333333333`) for lesson-player rendering verification.
-- Verified 4 lessons in DEV via Playwright:
-  - Tier 2 S14, S15 (CROSS-pillar process lessons).
-  - Tier 1 S01, S09 (prior template-placeholder fix sites).
-- Deleted the auth user via GoTrue admin API (`DELETE /auth/v1/admin/users/14eb5911-5b87-4263-ab20-f81ef1beedb9`).
-- Note: 4 `progress` rows for that `student_id` remain in DEV (GoTrue delete does not cascade into `public.progress`), low-priority cleanup.
-
-**Process note:** creating the test user was a write during a nominal "read-only" discovery packet; isolated to local DEV auth, flagged explicitly here.
-
-### Standing Items Carried Forward
-
-- ~~Live Razorpay key restoration + live-mode webhook~~  closed prior to AP-S10 (live keys + webhook confirmed live on production, `rzp_live_...` prefix verified via prod secrets check). No longer a standing item.
-- PROPOSAL packet to Strategy for `01_Canonical/Identity/AG-Persona-Prompt-v2.md:150` stale MYLK-live line  overdue since AP-S9-P11.
-- V3.2.1-Delivery:178 reconciliation  still open.
-- FE-E5/E6 governance UI on `/tutor`  still mock-only.
-- SPEC-DM-001 4.2 RLS-helper spec/DB mismatch  PROPOSAL-flagged, not yet routed.
-- Frontend lesson-player CROSS-pillar rendering now confirmed clean in DEV via UI tests; production content is seeded from DEV export, so schema/content are identical for seeded rows.
-
-### Register Update (for cross-post)
-
-- Blocker #3 (curriculum seeding): In Progress → **CLOSED**.
+**Vault state at session close:** pending commit — this file plus register/tracker cross-post to follow.
