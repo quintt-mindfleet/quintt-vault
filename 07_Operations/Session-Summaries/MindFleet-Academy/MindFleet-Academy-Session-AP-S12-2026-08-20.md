@@ -54,7 +54,7 @@ The release model is isolated branches, exact SHA verification, build/typecheck 
 
 ## Open incident
 
-The only observed failure after learner-path validation is the admin student-provisioning list. The browser receives HTTP 500 from `/v1/admin/students` and the UI displays `Failed to list students`. The leading hypothesis is that production is missing migration 0024, which replaces `public.is_admin()` and `public.is_trainer()` with `SECURITY DEFINER` helpers to prevent RLS recursion. Verification and controlled migration deployment are required before closure.
+The only observed failure after learner-path validation is the admin student-provisioning list. The browser receives HTTP 500 from `/v1/admin/students` and the UI displays `Failed to list students`. Read-only production verification on 2026-08-20 rejected the migration-0024 hypothesis: migrations `0001` through `0037` are applied and in sync with the repository, no migrations are pending, and both `public.is_admin()` and `public.is_trainer()` are already `SECURITY DEFINER` with `SET search_path = public`. The incident remains open for API role, auth identity, other RLS, and route-specific query tracing; no migration deployment is required.
 
 ## Decisions recorded
 
@@ -68,8 +68,8 @@ The only observed failure after learner-path validation is the admin student-pro
 
 | Action | Owner | Status |
 |---|---|---|
-| Verify/deploy migration 0024 through the controlled platform workflow | Founder/engineering | In progress |
-| Re-test `/v1/admin/students` after migration | Founder/engineering | Blocked on migration |
+| Trace the exact production API/SQL failure for `/v1/admin/students` | Founder/engineering | In progress |
+| Re-test `/v1/admin/students` after the admin-only API/database fix | Founder/engineering | Blocked on root-cause investigation |
 | Complete Phase 3 failure-matrix evidence for retry/401/non-retryable/cancellation paths | Engineering | Required before Phase 4 |
 | Reconcile stale Cloudflare/Fly assumptions in canonical specs and build guides | Engineering/Founder | This Vault update |
 | Keep release baseline and rollback evidence current for every production deployment | Engineering | Standing |
@@ -78,4 +78,5 @@ The only observed failure after learner-path validation is the admin student-pro
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-20 | Added read-only production verification: migration 0024 is already applied; migrations 0001–0037 are in sync; identity helpers are correct; no database deployment is required. Reclassified the admin incident for API/RLS/query tracing. | Manus AI / Founder-approved work record |
 | v1.0 | 2026-08-20 | Initial AP-S12 session close: commercial launch evidence, auth/email completion, dynamic lessons, production hardening phases 1–3, learner validation, and admin-students incident. | Manus AI / Founder-approved work record |

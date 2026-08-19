@@ -43,9 +43,19 @@ The API route is protected by authentication, RLS transaction setup, and DB-auth
 
 The optional service-role email lookup is not the leading cause because the route intentionally continues with an empty email map if the service-role key is unavailable. The failure is more likely in the admin role helper, RLS transaction, or tenant-wide `public.users` query.
 
-## Leading root-cause hypothesis
+## Root-cause hypothesis — migration 0024 ruled out
 
-**High confidence, pending production verification:** production is missing migration 0024 or is running an older definition of `public.is_admin()` / `public.is_trainer()` without `SECURITY DEFINER`.
+The initial migration-0024 hypothesis is **rejected by read-only production verification**. Production contains migration `0024_identity_functions_security_definer`; production and repository both contain migrations `0001` through `0037`; no migrations are pending; and both `public.is_admin()` and `public.is_trainer()` are `SECURITY DEFINER` SQL functions owned by `postgres` with `STABLE` volatility and `SET search_path = public`.
+
+Migration 0024 remains relevant evidence because it confirms that the known RLS-recursion mitigation is already active, but it is not the cause of the current HTTP 500.
+
+The remaining investigation paths are:
+
+1. API database-role behavior and grants used by the admin route.
+2. Other RLS policies or policy recursion on the tenant-wide `public.users` query.
+3. Auth middleware/current-user resolution and whether `current_user_id()` returns the expected identity.
+4. A route-specific query, join, column, or schema mismatch after the role gate.
+5. Production API logs and SQLSTATE details for the exact failing statement.
 
 Migration 0024 exists in the platform repository to prevent this recursion pattern:
 
@@ -59,9 +69,22 @@ public.users RLS policy
 
 On a multi-user tenant, this can produce a PostgreSQL stack-depth error while ordinary learner routes continue to work.
 
-## Verification required
+## Verification completed
 
-Run read-only metadata checks in the production Supabase project:
+The following read-only checks were completed against production project `dqveqtiypwbgvwromfhd` on 2026-08-20:
+
+| Check | Result |
+|---|---|
+| Migration 0024 in production history | Confirmed |
+| Production migration range | `0001` through `0037` applied |
+| Repository migration range | `0001` through `0037` present |
+| Pending migrations | Zero |
+| `public.is_admin()` | Exists, `SECURITY DEFINER`, owner `postgres`, `STABLE`, `SET search_path = public` |
+| `public.is_trainer()` | Exists, `SECURITY DEFINER`, owner `postgres`, `STABLE`, `SET search_path = public` |
+| Database modified during verification | No; read-only queries only |
+| Secrets or learner rows exported | No |
+
+The original metadata queries were:
 
 ```sql
 SELECT
@@ -83,11 +106,13 @@ WHERE version = '0024';
 
 No learner rows, credentials, service-role keys, or raw email addresses should be exported as incident evidence.
 
-## Remediation plan
+## Revised remediation plan
 
-If migration 0024 is absent or either helper is not security definer, deploy the existing migration through the controlled `academy-platform` migration workflow. Do not hand-edit production functions, weaken RLS, or patch the frontend to hide the failure. Before `supabase db push`, verify that no unrelated migration is pending.
+No database migration deployment is required. Do not run `supabase db push`, hand-edit production functions, weaken RLS, or patch the frontend to hide the failure.
 
-After deployment, validate the admin list, safe search, and grant-access idempotency. Then re-run student sign-in, Dashboard, Module, Lesson S03, progress, payment-entitlement, and API health smoke checks.
+The next engineering step is read-only API-side tracing of the production `GET /v1/admin/students` failure. Capture the exact SQLSTATE/error signature and verify the API database role, current-user resolution, RLS policies, tenant context, and route-specific query. Implement only the smallest admin-only fix after the failure is reproduced against a safe environment.
+
+After the API fix, validate the admin list, safe search, and grant-access idempotency. Then re-run student sign-in, Dashboard, Module, Lesson S03, progress, payment-entitlement, and API health smoke checks.
 
 ## Closure criteria
 
@@ -105,4 +130,5 @@ This incident can move to resolved only when:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-20 | **Migration-0024 hypothesis rejected.** Read-only production verification confirmed migration 0024 applied, migrations 0001–0037 in sync with repository, zero pending migrations, and both identity helpers already `SECURITY DEFINER` with `SET search_path = public`. Incident remains open; investigation moves to API role, auth identity, other RLS policies, and route-specific query behavior. | Manus AI / Founder-approved work record |
 | v1.0 | 2026-08-20 | Opened incident for isolated `/v1/admin/students` HTTP 500; recorded migration-0024 hypothesis and approval-gated remediation. | Manus AI / Founder-approved work record |
