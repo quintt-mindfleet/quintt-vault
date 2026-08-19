@@ -177,6 +177,14 @@ Per vault convention, the Master-KB maintains outbound wikilinks to adjacent dom
 
 ---
 
+## Live Production Reconciliation — AP-S12 (2026-08-20)
+
+The Academy Platform has transitioned from architecture/build programme into commercial operation. The canonical architecture folder remains the technical source of truth; current operational reality is recorded in [[MindFleet-Academy-Session-AP-S12-2026-08-20]], [[Production-Release-and-Observability-Baseline-v1.0]], and [[INC-001-admin-students-500]].
+
+The active frontend/API deployment profile is Fly.io, serving `https://learn.quintt.co.in`; the earlier Cloudflare Workers assumption remains historical design context until a formal specification amendment is ratified. Production Auth includes Google OAuth, Forgot Password/Reset Password, and Zoho ZeptoMail through Supabase Custom SMTP. The lesson player is metadata-driven and renders curriculum-defined Hook, Block, Activity, and Session Closer sequences. Phase 2 request correlation and Phase 3 frontend transport resilience are deployed under exact-SHA release governance.
+
+The learner path has been validated through Dashboard → Module → Lesson, including S03 completion. The administrator student-provisioning route remains an open incident because `GET /v1/admin/students` returns HTTP 500; the incident is isolated from learner-path acceptance and is being remediated through controlled migration 0024 verification/deployment. The Master KB does not silently convert this operational state into an architectural decision.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |

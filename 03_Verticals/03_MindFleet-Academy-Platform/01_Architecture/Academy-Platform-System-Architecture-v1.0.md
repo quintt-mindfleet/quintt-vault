@@ -404,6 +404,14 @@ Every component-governance citation and 8-Layer mapping line must trace to a loc
 
 ---
 
+## Live Production Reconciliation — AP-S12 (2026-08-20)
+
+The topology remains the canonical design map, while the deployed Phase-1/early-commercial runtime profile is now recorded explicitly. The frontend and API are deployed on Fly.io; the frontend serves `https://learn.quintt.co.in`. The earlier Cloudflare Workers placement is a historical target assumption and requires a formal amendment before it is treated as current.
+
+The deterministic learning path is live: frontend → API/Auth Gateway → backend learning services → Supabase Postgres. The lesson player consumes curriculum lesson metadata and renders the configured Hook, Block, Activity, and Session Closer sequence. Production request correlation and bounded frontend transport resilience are now cross-cutting operational controls governed by [[Production-Release-and-Observability-Baseline-v1.0]].
+
+The Admin student-provisioning route exists in the deployed surface but currently has an open HTTP 500 incident at [[INC-001-admin-students-500]]. This operational exception does not change the learner topology or justify weakening RLS, auth, or frontend failure semantics.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |

@@ -452,6 +452,21 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 
 ---
 
+## §5 — AP-S12 Commercial Production Reconciliation (2026-08-20)
+
+The execution register now distinguishes the validated learner path from the open operator-path incident. The first commercial production day produced more than ten enrolments, including four paid enrolments. Admin authentication, Dashboard, Module, Lesson, and S03 completion were verified. `GET /v1/admin/students` remains open as [[INC-001-admin-students-500]].
+
+| Workstream | Current state | Evidence / control |
+|---|---|---|
+| Frontend production | Live on Fly.io, release v22, commit `ea377ad5d81ee473ad56c8610eabdc4d1a472a5e` | Exact-SHA deployment and rollback policy |
+| API observability | Live at commit `6afcbb2` | Stable request IDs, response correlation, duration logs |
+| Frontend resilience | Live in Phase 3 release | Bounded read timeout/retry, one-time 401 refresh, cancellation, typed failures |
+| Authentication/email | Live | Forgot Password, Reset Password, Google OAuth, ZeptoMail via Supabase Custom SMTP |
+| Lesson delivery | Validated | Metadata-driven Hook/Block/Activity/Session Closer sequencing; S03 completed |
+| Admin students | Open incident | HTTP 500 on `/v1/admin/students`; migration 0024 verification/deployment pending |
+
+These records are not folded into historical RAG totals until the affected epics are formally re-scoped. A new operational incident is tracked separately so an admin-only defect cannot obscure paid learner-path evidence.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |

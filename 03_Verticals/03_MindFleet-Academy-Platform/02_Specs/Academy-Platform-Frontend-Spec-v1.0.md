@@ -186,3 +186,38 @@ Remaining screens still pending wireframe + mockup pass: Faculty group (dashboar
 |---|---|---|---|
 | v2.0 | 2026-08-14 | Superseded §10/§11 per AP-S6 (2026-08-14): 11→23 screens, 3-separate-roles→Student/Faculty/Admin-excluded model, Faculty merges Assessor+Trainer, mentor escalation-queue gap resolved, 17 screens visually approved. Color-token update tracked separately, blocked pending Founder ruling. ; §12 addended 2026-08-14 to flag color-recolor requirement post Design-System.md v0.3. | ctopod (Engineering) |
 | v1.0 | 2026-06-03 | Specified. academy-frontend: stack lock (React 19 / TanStack Start + Router / Vite / CF Workers, TanStack Query + Zustand) FE-D1; C1 consumption via generated openapi-fetch client, C2-via-api; supabase-js auth + server-resolved tenant_id FE-D2; enrollment state machine formalised; governance-UI obligations (DS-001 §5) formalised; 6-mode dropdown selector FE-D4; WCAG 2.1 AA FE-D5; responsive Phase-1 / mobile Phase-2 FE-D6. Flags mentor escalation-queue surface gap (§11). Founder-ruled. | Anand Ganesan (Founder & MD) |
+
+
+## §13 — Live Production Reconciliation (AP-S12, 2026-08-20)
+
+This section records the approved live implementation profile. Earlier sections and historical changelog entries remain valid as design history; where they conflict with this section for current production operation, this reconciliation governs until a formal versioned specification amendment is ratified.
+
+### Runtime and deployment
+
+The production frontend is deployed on Fly.io as `mindfleet-academy-frontend` and serves `https://learn.quintt.co.in`. The previously specified Cloudflare Workers target is not the active production target. Cloudflare nameserver migration was deliberately not performed. Future changes to the deployment target require a versioned amendment and an updated infra release record.
+
+### Current product surfaces
+
+The live frontend includes Auth, Onboarding, Dashboard, Course overview, Module overview, Lesson player, Assessment, Progress, Capstone, Viva, Profile, Preferences, Billing, Tutor, and administrator student provisioning surfaces. The practical screen taxonomy and role model are reconciled through AP-S6/AP-S8/AP-S12 operational records; the older 11-surface inventory remains historical context.
+
+### Authentication
+
+Production auth includes Supabase session management, Forgot Password, Reset Password, and Google OAuth. Transactional Auth email is delivered through Supabase Custom SMTP using verified Zoho ZeptoMail. Secrets and OAuth client credentials are held outside the Vault.
+
+### Lesson player
+
+The lesson renderer is metadata-driven. Lesson frontmatter controls the ordered sequence of Hook, Block, Activity, and Session Closer segments; the renderer does not assume one fixed four-phase sequence. Markdown GFM tables and other learner-facing Markdown are rendered through themed components. Right-click/copy interception, tab-blur, print blocking, and traceable watermarking are deterrents only and are not a complete anti-piracy security boundary.
+
+### Production resilience
+
+The shared request client uses bounded timeouts, bounded retries for idempotent reads, one-time 401 session refresh, cancellation, and typed failure categories. Mutations are not automatically retried. Request IDs remain stable across retry attempts and correlate frontend diagnostics with API response headers and API duration logs. The acceptance and rollback rules are governed by [[Production-Release-and-Observability-Baseline-v1.0]].
+
+### Open operational exception
+
+`GET /v1/admin/students` currently returns HTTP 500 while learner authentication, Dashboard, module, lesson navigation, and S03 completion work. The issue is tracked in [[INC-001-admin-students-500]] and must not be hidden by frontend error suppression.
+
+## CHANGELOG — AP-S12 RECONCILIATION
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v2.1-live-reconciliation | 2026-08-20 | Added current Fly.io deployment, live surface/auth profile, metadata-driven lesson renderer, content-protection scope, request-client resilience, observability link, and admin incident cross-reference. Historical v2.0 content retained. | Manus AI / Founder-approved work record |

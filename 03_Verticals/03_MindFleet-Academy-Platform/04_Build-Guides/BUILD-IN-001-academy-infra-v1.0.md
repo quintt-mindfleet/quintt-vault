@@ -285,3 +285,15 @@ Three test lanes in `tests/`:
 |---|---|---|---|
 | v1.0.2 | 2026-08-10 | LiteLLM gateway hosting aligned with ADR P-001 v1.0.2: tech-stack row + §4.2 target map row 3 moved to Fly.io Mumbai (bom), residency flag updated, §8 secrets reference updated, deploy tree comment decoupled (onprem = nomic only). nomic-embed-text v1.5 remains on Mac Mini Pro — unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-05 | Cleared §6 query_hash 'pending' banners — SPEC-IN-001 §6 landed at v1.0.1; observability discipline now authoritative. | Build-governance engine |
+
+## §10 — AP-S12 Live Production Reconciliation (2026-08-20)
+
+Current production deploys the frontend and API on Fly.io. The frontend application is `mindfleet-academy-frontend` at `https://learn.quintt.co.in`; the earlier Wrangler/Cloudflare Workers path is retained as historical build context and must not be used for current production without a ratified amendment.
+
+The operating controls are now codified in [[Production-Release-and-Observability-Baseline-v1.0]]: isolated non-main branches, exact commit SHA verification, build/typecheck/test gates, coordinated deploys, verified rollback targets, canary acceptance, request correlation, and failure-matrix validation. Supabase migrations are applied only after inspecting the complete pending set. ZeptoMail via Supabase Custom SMTP is the active transactional email path.
+
+Phase 2 observability captures stable request IDs, response IDs, API duration logs, and safe browser events. Phase 3 frontend resilience adds bounded timeouts, bounded idempotent-read retries, one-time 401 refresh, cancellation, and typed failures. The admin-students 500 is separately tracked in [[INC-001-admin-students-500]] and must not be masked by deployment automation.
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.1-live-reconciliation | 2026-08-20 | Added current Fly.io deployment profile, exact-SHA release policy, observability contract, frontend resilience gates, ZeptoMail path, and controlled migration/incident references. | Manus AI / Founder-approved work record |

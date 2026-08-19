@@ -309,3 +309,15 @@ Component inventory — reconciled to actual implementation state (academy-front
 | v1.2 | 2026-08-14 | Color tokens ratified per Design-System.md v0.3; PENDING note resolved; flagged 17 approved mockups need recolor pass. | ctopod (Engineering) |
 | v1.1 | 2026-08-14 | Route structure and component inventory updated per AP-S6 (2026-08-14) approved design. StyleModeSelector deprecated in favor of explicit mode-switch pattern. Admin route removed (out-of-repo). Color tokens explicitly flagged pending, not silently assumed. | ctopod (Engineering) |
 | v1.0 | 2026-06-04 | Initial living draft. §0–§11 + Open Items. All citations ground-verified against SPEC-FE-001 v1.0, Design-System.md v0.2, Contract Registry v1.0.9, ADR P-006 v1.0, ADR P-004 v1.0. | Anand Ganesan (Founder & MD) |
+
+## §12 — AP-S12 Live Production Reconciliation (2026-08-20)
+
+The active production frontend is deployed on Fly.io as `mindfleet-academy-frontend` and serves `https://learn.quintt.co.in`; the earlier Cloudflare Workers assumption is retained as historical design context, not as the active runtime target. The live application includes the institutional IBM Plex/glow design system, responsive AppShell, Supabase Auth, Forgot Password/Reset Password, Google OAuth, and ZeptoMail-backed transactional email through Supabase Custom SMTP.
+
+The lesson player is metadata-driven. It reads each lesson’s configured sequence and renders the ordered Hook, Block, Activity, and Session Closer segments rather than assuming one fixed four-phase flow. GFM Markdown tables are themed into learner-facing components. Right-click/copy interception, tab-blur, print blocking, and traceable watermarking are deterrents only.
+
+The shared request client has bounded timeouts, safe idempotent-read retries, one-time 401 refresh, cancellation, typed failure categories, stable request IDs, and no automatic mutation retries. Release acceptance and rollback are governed by [[Production-Release-and-Observability-Baseline-v1.0]]. The learner path is live and S03 was completed; the admin student list remains open under [[INC-001-admin-students-500]].
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.6-live-reconciliation | 2026-08-20 | Added live Fly.io runtime, auth/email profile, metadata-driven lesson renderer, content-protection scope, request resilience, observability, and admin incident cross-reference. | Manus AI / Founder-approved work record |

@@ -227,3 +227,34 @@ This is a legal/commercial action (counsel / legalpod) — not an infra engineer
 |---|---|---|---|
 | v1.0 | 2026-06-03 | Specified. academy-infra implement-map + 8 decisions. IN-D1 GitHub Actions; IN-D2 local/staging/prod, prod=gated manual promotion; IN-D3 secrets (GH Actions + CF Workers secrets, service-role CI-only, Bedrock creds on-prem, rotation policy); IN-D4 ingest CI builds+halts at MANIFEST gate, manual gated swap; IN-D5 alert categories (thresholds launch-set); IN-D6 Swagger prod-OFF Phase-1 + internal C2 separate; IN-D7 Playwright critical-path E2E, pre-prod gate; IN-D8 Langfuse+Metabase self-hosted in-region, Grafana flexible. Bedrock DPA pre-launch dependency (AP-053). Founder-ruled. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-04 | §6 Langfuse field list: raw `query` → `query_hash (SHA-256)`; DPDPA data-minimization governs observability store and supersedes ADR P-001's 'question' field; trace-debug uses query_hash + retrieved_chunk_ids + answer. AG ruling (option a) applied — closes contradiction with BUILD-IN-001 and PMO-IN v1.0.1-amendment banners. | Build-governance engine |
+
+
+## §12 — Live Production Reconciliation (AP-S12, 2026-08-20)
+
+The original infrastructure specification remains the design baseline, but the live commercial deployment profile is now reconciled as follows.
+
+### Current deployment profile
+
+The production frontend and API run on Fly.io. The frontend application is `mindfleet-academy-frontend` serving `https://learn.quintt.co.in`; the API is `mindfleet-academy-api`. Cloudflare Workers is not the active frontend runtime, and no Cloudflare nameserver migration was performed. Supabase remains the application database and migration authority.
+
+### Current secrets and email profile
+
+Supabase Custom SMTP uses verified Zoho ZeptoMail for transactional Auth email. Google OAuth credentials, Supabase keys, SMTP credentials, payment credentials, and service-role keys remain external secrets and must never be copied into Vault documentation.
+
+### Release governance
+
+The live operating baseline is documented in [[Production-Release-and-Observability-Baseline-v1.0]]. Production releases use isolated non-main branches, exact SHA verification, build/typecheck/test gates, coordinated frontend/API deployment where contracts change, verified rollback references, canary smoke tests, and explicit acceptance or rollback decisions. A push to GitHub is not evidence of production deployment.
+
+### Observability
+
+Frontend requests carry stable request IDs across retry attempts. The API accepts or generates `X-Request-ID`, returns it in response headers, and logs safe request duration/status metadata. Browser diagnostics record route, status, duration, outcome, and retry count without credentials or learner content. This is the current baseline; a full Academy observability product specification remains a separate future work item.
+
+### Database migration control
+
+Production Supabase migrations are applied through the controlled `academy-platform` workflow after the complete pending migration set is inspected. The migration process must stop if unrelated migrations are pending. Migration 0024 is currently being verified as the remediation for the admin-students incident [[INC-001-admin-students-500]].
+
+## CHANGELOG — AP-S12 RECONCILIATION
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.1-live-reconciliation | 2026-08-20 | Reconciled Fly.io deployment, ZeptoMail SMTP, release/rollback policy, request observability, and controlled migration rules with live commercial operation. Historical Cloudflare/On-Prem design remains preserved as prior baseline pending formal amendment. | Manus AI / Founder-approved work record |

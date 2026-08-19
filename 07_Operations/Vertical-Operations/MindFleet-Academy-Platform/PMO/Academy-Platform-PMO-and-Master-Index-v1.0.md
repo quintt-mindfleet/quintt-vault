@@ -118,6 +118,9 @@ decisions or specification content (not placeholders), (3) a `locked` or `living
 | M35 | Session Recap AP-S2 (2026-08-10/11) | Session-Summaries | committed | [[Academy-Platform-Engineering-Session-AP-S2-2026-08-10]] |
 | M36 | Session Recap AP-S3 (2026-08-1x) | Session-Summaries | **NOT YET COMMITTED** | pending — pasted to Brain 2026-08-12, awaiting Vault Agent commit |
 | M37 | **FULL-STACK AUDIT 2026-08-12** (Architecture vs Codebase vs PMO) — read-only audit of all 5 MAP repos; the reconciliation ground-truth source | **code repo (external to vault)** — `In-house/MindFleet Academy/academy-platform/FULL-STACK-AUDIT-2026-08-12.md` | living (evidence artifact) | Not a vault file — referenced by repo path, NOT a wikilink (avoids dangling link). Reconciles PL-E*/AP-E*/TU-E*/IN-E*/FE-E* epics; drives PMO v1.1 updates + Execution Register v1.2 |
+| M38 | AP-S12 Production Commercialisation & Reliability Hardening | Session-Summaries | living | [[MindFleet-Academy-Session-AP-S12-2026-08-20]] |
+| M39 | INC-001 Admin Student Provisioning HTTP 500 | PMO | open | [[INC-001-admin-students-500]] |
+| M40 | Production Release & Observability Baseline | PMO | living | [[Production-Release-and-Observability-Baseline-v1.0]] |
 
 ## §5 — Forward-Ref / Not Yet Authored
 
@@ -161,6 +164,18 @@ readiness gaps are visible from this index without a second lookup:
    [[PMO-academy-platform-v1.0]] PL-E8-S6 — no direct spec edit.
 
 ---
+
+## §7 — AP-S12 Production Reconciliation (2026-08-20)
+
+The platform has entered commercial production. The canonical operational records added in AP-S12 are:
+
+| Record | Location | Purpose |
+|---|---|---|
+| [[MindFleet-Academy-Session-AP-S12-2026-08-20]] | `07_Operations/Session-Summaries/MindFleet-Academy/` | Commercial launch, authentication/email, lessons, hardening, and current status |
+| [[INC-001-admin-students-500]] | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | Open admin student-provisioning incident and migration-0024 remediation |
+| [[Production-Release-and-Observability-Baseline-v1.0]] | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | Exact-SHA release, correlation, resilience, acceptance, and rollback policy |
+
+The previous Cloudflare Workers deployment assumptions in the architecture/specification set are now historical and require formal reconciliation. Current production uses Fly.io for frontend/API deployment. The learner path is validated; the admin-students incident remains open and is not to be hidden in aggregate RAG counts.
 
 ## CHANGELOG
 
