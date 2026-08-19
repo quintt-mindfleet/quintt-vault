@@ -41,7 +41,9 @@ The incident is isolated to the administrator student-provisioning workflow. Das
 
 The API route is protected by authentication, RLS transaction setup, and DB-authoritative admin role checking. It then performs a tenant-wide query against `public.users`, joins enrollment state, and separately fetches optional emails from Supabase Auth.
 
-The optional service-role email lookup is not the leading cause because the route intentionally continues with an empty email map if the service-role key is unavailable. The failure is more likely in the admin role helper, RLS transaction, or tenant-wide `public.users` query.
+The strongest route-specific candidate is the Auth Admin email lookup. The implementation assumed that the Supabase Auth Admin list-users response was a bare array, while the production endpoint can return a wrapped object containing `users`. Iterating the wrapped object as an array throws before the route assembles the response, and the route converts that exception into HTTP 500. This path is isolated to `/v1/admin/students` and does not affect learner routes.
+
+The approved fix is implemented on the non-main API branch `fix/admin-students-auth-response-shape` at commit `0de37b731bbd4abf9503b6075302e5f53c929de`. It normalizes wrapped and bare-array responses, filters malformed entries, and treats email lookup failure as non-fatal so the student list can return `(unknown)` email values. The fix has passed the targeted unit test, TypeScript build, lint with pre-existing warnings only, and diff validation. It is not deployed; production validation remains pending.
 
 ## Root-cause hypothesis — migration 0024 ruled out
 
@@ -49,13 +51,7 @@ The initial migration-0024 hypothesis is **rejected by read-only production veri
 
 Migration 0024 remains relevant evidence because it confirms that the known RLS-recursion mitigation is already active, but it is not the cause of the current HTTP 500.
 
-The remaining investigation paths are:
-
-1. API database-role behavior and grants used by the admin route.
-2. Other RLS policies or policy recursion on the tenant-wide `public.users` query.
-3. Auth middleware/current-user resolution and whether `current_user_id()` returns the expected identity.
-4. A route-specific query, join, column, or schema mismatch after the role gate.
-5. Production API logs and SQLSTATE details for the exact failing statement.
+The remaining verification path is to deploy the approved API-only fix through the controlled release process and test `/v1/admin/students`. If the 500 persists, resume investigation of API database-role behavior, auth identity/current-user resolution, other RLS policies, and route-specific SQLSTATE/query behavior.
 
 Migration 0024 exists in the platform repository to prevent this recursion pattern:
 
@@ -110,7 +106,7 @@ No learner rows, credentials, service-role keys, or raw email addresses should b
 
 No database migration deployment is required. Do not run `supabase db push`, hand-edit production functions, weaken RLS, or patch the frontend to hide the failure.
 
-The next engineering step is read-only API-side tracing of the production `GET /v1/admin/students` failure. Capture the exact SQLSTATE/error signature and verify the API database role, current-user resolution, RLS policies, tenant context, and route-specific query. Implement only the smallest admin-only fix after the failure is reproduced against a safe environment.
+The next engineering step is controlled deployment and canary validation of the API-only response-shape fix from branch `fix/admin-students-auth-response-shape`, commit `0de37b731bbd4abf9503b6075302e5f53c929de`. Do not change the database, RLS policies, frontend, or learner routes. If the 500 persists after deployment, capture the exact SQLSTATE/error signature and resume API role, auth identity, RLS, tenant-context, and route-specific query investigation.
 
 After the API fix, validate the admin list, safe search, and grant-access idempotency. Then re-run student sign-in, Dashboard, Module, Lesson S03, progress, payment-entitlement, and API health smoke checks.
 
@@ -130,5 +126,6 @@ This incident can move to resolved only when:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-08-20 | **API candidate fix prepared.** Route-specific Auth Admin response-shape failure identified; branch `fix/admin-students-auth-response-shape` commit `0de37b731bbd4abf9503b6075302e5f53c929de` normalizes wrapped/bare responses and makes email lookup non-fatal. Targeted tests, build, lint, and diff validation passed; production deployment and admin-path acceptance remain pending. | Manus AI / Founder-approved work record |
 | v1.1 | 2026-08-20 | **Migration-0024 hypothesis rejected.** Read-only production verification confirmed migration 0024 applied, migrations 0001–0037 in sync with repository, zero pending migrations, and both identity helpers already `SECURITY DEFINER` with `SET search_path = public`. Incident remains open; investigation moves to API role, auth identity, other RLS policies, and route-specific query behavior. | Manus AI / Founder-approved work record |
 | v1.0 | 2026-08-20 | Opened incident for isolated `/v1/admin/students` HTTP 500; recorded migration-0024 hypothesis and approval-gated remediation. | Manus AI / Founder-approved work record |
