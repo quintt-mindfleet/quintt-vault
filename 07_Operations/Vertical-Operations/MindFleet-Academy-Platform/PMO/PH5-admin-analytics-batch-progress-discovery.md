@@ -116,3 +116,16 @@ The API follow-up commit `59100ef` normalized the Supabase Auth Admin response s
 Reported smoke tests passed for health, lesson catalog, forbidden-field exclusion, unauthenticated guard, analytics, empty batch validation, and admin student listing. The catalog returned 2 modules and 25 ordered lessons. The governed E2E operation passed: preview affected one lesson, commit succeeded, repeat commit was rejected as already committed, re-preview returned zero affected records, two in-progress progress records were verified, and `ADMIN_BATCH_PROGRESS_COMMITTED` was present in the audit trail.
 
 The deployment is accepted subject to normal post-release monitoring. The Vault record must be reconciled with the final OpenCode deployment report if the release identifiers or machine records differ from the values above.
+
+
+## Capacity and curriculum-readiness assessment — 2026-08-20
+
+A potential 5,000+ enrolment cohort over 30 days was assessed. This equates to approximately 167 enrolments per day and a theoretical rolling active cohort of approximately 500–833 learners for a three-to-five-day completion window. These are not concurrent request counts and do not constitute a capacity guarantee.
+
+Current topology evidence: API `mindfleet-academy-api` is configured as `shared-cpu-1x` with 2 GB RAM in `bom`; frontend is configured as one shared vCPU and 1 GB RAM per machine in `sin`, with two frontend machines reported in release v24. The API `pg` pool is configured with `max: 20`, and the RLS middleware holds a database client and transaction through each request. The rate limiter uses an in-memory fallback when `REDIS_URL` is absent, which is not a reliable shared limiter after horizontal API scaling.
+
+The sandbox Fly CLI was not authenticated, so live CPU, memory, concurrency, throttling, and machine-count telemetry could not be measured directly. The assessment report is therefore a topology and risk assessment, not a measured maximum-user claim. A controlled load test at 100, 250, and 500 concurrent learner sessions is required before accepting a college launch profile.
+
+Curriculum evidence: the accepted production catalog reported 2 modules and 25 ordered lessons; the platform repository contains 10 Tier 1 and 15 Tier 2 seed lesson files. The canonical Vault Delivery Toolkit contains the 10 Tier 1 session files but does not contain standalone Tier 2 session files S01–S15 in the expected Tier2 folder. Tier 2 content exists in platform seed history and is runtime-loaded according to deployment evidence, but its canonical source reconciliation and enterprise content-QA sign-off remain pending.
+
+The existing admin batch operation `mark_in_progress` must not be used to publish unfinished curriculum. Content readiness requires a separate reviewed release manifest with states such as draft, reviewed, published, and blocked.
