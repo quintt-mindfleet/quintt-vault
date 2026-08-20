@@ -49,6 +49,7 @@ Basic content-protection deterrents are present: right-click/copy interception, 
 | Phase 1 | `academy-infra` hardening baseline | Release policy, production baseline register, rollback and approval gates | Authored on isolated branch; adopted as operating baseline pending merge |
 | Phase 2 | Frontend commit `af959678c9d0899d13e6992ce1553c876a7bfb39`; API commit `6afcbb2ba0828d29e13f31382673fe4ba76418b6` | Request IDs, response correlation, duration logging, safe browser diagnostics | Deployed and correlated |
 | Phase 3 | Frontend Fly release v22, commit `ea377ad5d81ee473ad56c8610eabdc4d1a472a5e` | Bounded timeouts, safe idempotent-read retries, one-time 401 refresh, cancellation, typed failures | Deployed; learner-path validation passed; admin exception remains open |
+| Phase 4 | Frontend branch `feat/production-hardening-frontend`, commit `ed6b584362fd2f9efbacd7bf6f09e9c284fc124b` | Independent dashboard profile/progress/module boundaries, per-module detail tolerance, lesson-content retry, non-fatal progress sync, completion-sync warning | Implemented and validated locally; controlled deployment pending |
 
 The release model is isolated branches, exact SHA verification, build/typecheck gates, coordinated deployment, canary validation, recorded rollback target, and no direct production changes without approval.
 
@@ -70,7 +71,8 @@ The admin student-provisioning HTTP 500 is resolved for list and search. API v18
 |---|---|---|
 | Verify grant-access idempotency/audit behavior safely | Founder/engineering | Required follow-up |
 | Monitor API v18 and retain v17 rollback evidence | Founder/engineering | Standing |
-| Complete Phase 3 failure-matrix evidence for retry/401/non-retryable/cancellation paths | Engineering | Required before Phase 4 |
+| Complete Phase 3 failure-matrix evidence for retry/401/non-retryable/cancellation paths | Engineering | Required before Phase 4 release gate |
+| Deploy and canary-test Phase 4 frontend route resilience | Founder/engineering | Pending controlled release |
 | Reconcile stale Cloudflare/Fly assumptions in canonical specs and build guides | Engineering/Founder | This Vault update |
 | Keep release baseline and rollback evidence current for every production deployment | Engineering | Standing |
 
@@ -78,6 +80,7 @@ The admin student-provisioning HTTP 500 is resolved for list and search. API v18
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-08-20 | **Phase 4 route resilience implemented.** Frontend commit `ed6b584` adds independent dashboard profile/progress/module boundaries, `Promise.allSettled` tolerance for module detail reads, lesson content retry without page reload, non-fatal in-progress progress sync, and explicit completion-sync pending state. Typecheck, production build, and diff validation passed; deployment and failure-matrix validation remain pending. | Manus AI / Founder-approved work record |
 | v1.3 | 2026-08-20 | API v18 accepted: commit `0de37b7` deployed; admin students returned 200 with 17 students; email search, 401 guard, health, and learner regression checks passed. Incident resolved for list/search; grant-access idempotency remains a follow-up. | Manus AI / Founder-approved work record |
 | v1.2 | 2026-08-20 | Added route-specific Auth Admin response-shape candidate and API-only fix branch `fix/admin-students-auth-response-shape` at commit `0de37b7`; targeted tests/build/lint passed; deployment and admin acceptance remain pending. | Manus AI / Founder-approved work record |
 | v1.1 | 2026-08-20 | Added read-only production verification: migration 0024 is already applied; migrations 0001–0037 are in sync; identity helpers are correct; no database deployment is required. Reclassified the admin incident for API/RLS/query tracing. | Manus AI / Founder-approved work record |
