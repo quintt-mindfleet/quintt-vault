@@ -129,3 +129,21 @@ The sandbox Fly CLI was not authenticated, so live CPU, memory, concurrency, thr
 Curriculum evidence: the accepted production catalog reported 2 modules and 25 ordered lessons; the platform repository contains 10 Tier 1 and 15 Tier 2 seed lesson files. The canonical Vault Delivery Toolkit contains the 10 Tier 1 session files but does not contain standalone Tier 2 session files S01–S15 in the expected Tier2 folder. Tier 2 content exists in platform seed history and is runtime-loaded according to deployment evidence, but its canonical source reconciliation and enterprise content-QA sign-off remain pending.
 
 The existing admin batch operation `mark_in_progress` must not be used to publish unfinished curriculum. Content readiness requires a separate reviewed release manifest with states such as draft, reviewed, published, and blocked.
+
+
+## Admin capacity observability implementation — 2026-08-20
+
+Approved scope implemented on isolated branches: a read-only `/admin/capacity` frontend surface, sanitized admin capacity API, and append-only benchmark evidence ledger. Benchmark execution remains external through k6/OpenCode/CI; no Fly credentials or deploy controls are exposed to the browser.
+
+API routes added under `/v1/admin/capacity`: `GET /summary`, `GET /benchmarks`, and admin-only `POST /benchmarks` for controlled external evidence ingestion. The summary exposes sanitized runtime posture, readiness gates for 25/100/250/500 VUs, metric freshness state, and the latest benchmark. The frontend uses only the two read endpoints.
+
+Platform migration `0039_admin_capacity_benchmark_runs.sql` creates a tenant-scoped, append-only benchmark ledger with immutable evidence fields, tenant/admin RLS, insert actor binding, uniqueness on `(tenant_id, run_id)`, and no update/delete policy. It does not alter learner progress or the existing batch-progress ledger.
+
+Validation: API `npm run build` passed; frontend `pnpm typecheck` and `pnpm build` passed; route tree registered `/admin/capacity`; `git diff --check` passed. Live Fly metrics remain `unavailable` until a server-side metrics adapter or sanitized snapshot is configured.
+
+Implementation SHAs:
+- API `feat/admin-capacity-observability`: `e6f0ba206535f33735a2b118e1cfcb54236a7abf`
+- Frontend `feat/admin-capacity-observability`: `d331ac0ba78483c64ff43fa0ab4975eb4df881a7`
+- Platform `feat/admin-capacity-observability`: `210ab834b36c4c194b4ca94b9c22725282f1a89c`
+
+Deployment remains gated: apply migration 0039 first, deploy API, verify admin summary/history and benchmark ingestion, then deploy frontend. Production deployment is not performed by this implementation step.
