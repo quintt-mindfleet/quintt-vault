@@ -54,3 +54,30 @@ The frontend should provide dry-run preview, explicit confirmation, progress sta
 ## Phase 5 gate
 
 Proceed to implementation only after confirming that the above contract is the intended first release. If approved, implement the API and database operation ledger first, then the frontend analytics and batch-management surfaces. Update the Vault with the approved contract and every implementation/release decision in parallel.
+
+
+## Implementation status — 2026-08-20
+
+The Phase 5 contract was approved and implemented across the three required repositories on the isolated branch `feat/phase5-admin-analytics-batch-progress`. No changes were pushed to or made directly on `main`.
+
+| Repository | Commit | Implemented scope | Release status |
+|---|---|---|---|
+| `academy-api` | `1300135` | Tenant-scoped `GET /v1/admin/analytics/learning`; preview-first `POST /v1/admin/progress/batch/preview`; idempotent/audited `POST /v1/admin/progress/batch/commit`; bounded validation and admin authorization | Prepared; deployment not executed |
+| `academy-frontend` | `0923054` | Admin Analytics & Ops route; server-derived KPI and module distribution views; selectable learners and lessons; Preview → Confirm & audit workflow; admin navigation entry; typed API client methods | Prepared; deployment not executed |
+| `academy-platform` | `b1731db` | Migration `0038_admin_batch_progress_operations.sql` for the operation ledger and audit support | Prepared; migration application not executed |
+
+### Frontend implementation decisions
+
+The new route is `/admin/analytics` and is admin-gated through the existing route context. It loads analytics, student records, and lesson selections independently from the API. The batch operation is intentionally constrained to `mark_in_progress`; the browser never loops individual mutations. The operator must select explicit learner and lesson IDs, request a server preview, inspect affected/skipped/invalid counts and preview expiry, then confirm a single commit with a generated idempotency key. Success reports the affected count and audit action. Completion, mastery, reset, and delete operations are not exposed.
+
+### Validation evidence
+
+`academy-api`: `npm run build` passed. `academy-frontend`: `pnpm typecheck` passed, `pnpm build` passed, and `git diff --check` passed. The generated TanStack route tree includes `/admin/analytics`. No deployment was performed from the sandbox; controlled deployment remains an OpenCode/release-operator action after review of the exact SHAs and migration ordering.
+
+### Required deployment ordering and post-deploy verification
+
+Apply the platform migration before enabling the API routes. Deploy the API commit and verify health, authenticated admin analytics, preview, commit, duplicate commit behavior, stale-preview rejection, and tenant isolation. Deploy the frontend commit only after the API and migration are available. Verify the admin route, empty selections, bounded selection limits, preview expiry messaging, audit reference, and learner regression paths. Record deployed image/release identifiers and rollback targets in the operations register before closing Phase 5.
+
+### Open risks
+
+The current frontend lesson selector loads module details in parallel and omits any detail request that fails; this keeps the admin surface resilient but means an incomplete lesson inventory can be presented unless the API exposes a stronger aggregate contract later. The deployment gate must therefore include a count reconciliation between the module catalog and the selectors before any production batch operation is authorized. Analytics are aggregate-only in the first release and should not be treated as a learner-level reporting system.
