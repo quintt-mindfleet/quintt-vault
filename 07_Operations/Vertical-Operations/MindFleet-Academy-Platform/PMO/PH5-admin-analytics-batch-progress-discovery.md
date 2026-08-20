@@ -1,0 +1,56 @@
+# MindFleet Academy Phase 5 Discovery
+
+## Decision status
+
+Phase 5 is not yet implementation-ready as a frontend-only change. The current platform has an admin student-provisioning route, but it has no analytics API and no admin batch-progress API. Introducing either feature requires a reviewed backend contract and authorization/audit design before frontend wiring.
+
+## Verified current capabilities
+
+| Capability | Current evidence | Consequence |
+|---|---|---|
+| Admin student list/search | `GET /v1/admin/students` | Existing admin surface can be extended with derived student rows only after backend contract review |
+| Admin access grant | `POST /v1/admin/students/:studentId/grant-access` | Existing mutation is single-student and audited; it is not a batch operation |
+| Student progress read | `GET /v1/progress` through `ProgressRepository.getProgress` | Current read is scoped to the authenticated learner’s own progress |
+| Student progress write | Student-facing progress route and repository transition guard | Arbitrary admin writes are not currently supported |
+| Completion authority | Assessment engine writes `completed` and mastery | Admin tooling must not set completion or mastery directly |
+| Audit log | Immutable `public.audit_log` with append-only trigger | Any operator batch action must append an auditable event |
+| Analytics endpoints | None; canonical Phase 2 scope marks analytics backend endpoints as stubbed | Frontend analytics cannot use real data yet |
+| Batch progress endpoints | None | Frontend cannot safely implement batch mutation without backend support |
+
+## Product and governance implications
+
+The requested Phase 5 cannot be implemented safely by adding client-side calculations or direct database access. Analytics must be computed server-side from tenant-scoped data and must expose only approved aggregate or learner-level fields. Batch progress management must preserve the existing state machine: `not_started → in_progress → completed`, with `completed` remaining assessment-engine authoritative. The default safe operation is therefore a bounded, explicit batch transition to `in_progress`; setting completion, mastery, resetting progress, or deleting progress must be separate reviewed capabilities and must not be silently included.
+
+## Proposed implementation contract
+
+### Read-only admin analytics
+
+Introduce a tenant-scoped admin endpoint such as `GET /v1/admin/analytics/learning` with explicit period and programme/module filters. The initial response should contain only server-derived aggregates: enrolled learners, active learners, completed learners, lesson completions, completion rate, and module-level progress distribution. It should return a stable `generated_at` timestamp and query metadata, but no fabricated or frontend-only numbers.
+
+### Batch learner progress management
+
+Introduce a preview-first workflow rather than a direct bulk write:
+
+1. `POST /v1/admin/progress/batch/preview` accepts explicit student IDs, explicit lesson IDs or a bounded filter, and an allowed action.
+2. The preview returns affected count, skipped count, invalid-transition count, and a deterministic operation summary.
+3. `POST /v1/admin/progress/batch/commit` requires the preview operation ID, an idempotency key, an explicit confirmation, and the expected affected count.
+4. The initial allowed action is `mark_in_progress`; it must never mark lessons completed or set mastery.
+5. Every committed operation appends one immutable audit event containing actor, tenant, operation ID, selection scope, action, counts, and timestamp.
+6. The server enforces a hard batch-size limit and rejects stale previews or changed affected counts.
+
+The frontend should provide dry-run preview, explicit confirmation, progress status, partial-failure reporting, and an audit reference. It must never issue per-learner mutation loops from the browser.
+
+## Risks requiring approval
+
+| Risk | Why it matters | Required control |
+|---|---|---|
+| Incorrect completion or mastery | Could invalidate certificates and commercial learner records | Keep completion assessment-authoritative; prohibit mastery writes |
+| Tenant leakage | Admin analytics may expose another tenant’s learner data | Tenant scope in every query and route-level admin gate |
+| Duplicate bulk writes | Retries can repeat an operation | Idempotency key and operation ledger |
+| Silent partial failure | Operators may assume all learners changed | Preview counts, commit result, skipped/failed lists, audit reference |
+| Performance amplification | N×M per-learner writes can overload the API | Set-based SQL or bounded server-side batches; no browser loops |
+| Misleading analytics | Client-derived aggregates may diverge from authoritative data | Server-side aggregation and generated-at metadata |
+
+## Phase 5 gate
+
+Proceed to implementation only after confirming that the above contract is the intended first release. If approved, implement the API and database operation ledger first, then the frontend analytics and batch-management surfaces. Update the Vault with the approved contract and every implementation/release decision in parallel.
