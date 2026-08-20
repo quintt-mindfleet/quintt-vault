@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Production Release & Observability Baseline"
 type: vertical-kb
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-08-20
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -71,4 +71,5 @@ Every deployment records the prior release version and exact image/reference. If
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-08-20 | **API v18 accepted.** Exact commit `0de37b731bbd4abf9503b6075302e5f53c929de` deployed as `mindfleet-academy-api:0de37b7`, digest `sha256:82a6f613b81f00b056519e385035bdca93c8500e75809ec767f371e3932607da`, with v17 image `deployment-01M0DPRAE5WH2WZ4F2XK828RWH` retained as rollback. Admin students returned 200 with 17 students, search and 401 guard passed, and learner regression checks passed. INC-001 resolved for list/search; grant-access idempotency remains a separately tracked follow-up. | Manus AI / Founder-approved work record |
 | v1.0 | 2026-08-20 | Initial production release, observability, resilience, acceptance-gate, and rollback baseline for commercial Academy operation. | Manus AI / Founder-approved work record |

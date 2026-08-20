@@ -54,7 +54,7 @@ The release model is isolated branches, exact SHA verification, build/typecheck 
 
 ## Open incident
 
-The only observed failure after learner-path validation is the admin student-provisioning list. The browser receives HTTP 500 from `/v1/admin/students` and the UI displays `Failed to list students`. Read-only production verification on 2026-08-20 rejected the migration-0024 hypothesis: migrations `0001` through `0037` are applied and in sync with the repository, no migrations are pending, and both `public.is_admin()` and `public.is_trainer()` are already `SECURITY DEFINER` with `SET search_path = public`. Route-specific analysis identified an Auth Admin response-shape candidate: the route assumed a bare array where the endpoint can return a wrapped `users` object. An API-only fix is prepared on `academy-api` branch `fix/admin-students-auth-response-shape`, commit `0de37b7`; it is not deployed and requires controlled canary validation. No migration deployment is required.
+The admin student-provisioning HTTP 500 is resolved for list and search. API v18 deployed commit `0de37b731bbd4abf9503b6075302e5f53c929de` at approximately 04:52 UTC; `/v1/admin/students` returned 200 with 17 students, both safe searches passed, unauthenticated access returned 401, and learner regression endpoints remained healthy. The root cause was the Auth Admin response-shape assumption; the API now accepts wrapped and bare responses and treats email lookup failure as non-fatal. Grant-access idempotency remains a separately unverified mutation check. No migration deployment was required.
 
 ## Decisions recorded
 
@@ -68,8 +68,8 @@ The only observed failure after learner-path validation is the admin student-pro
 
 | Action | Owner | Status |
 |---|---|---|
-| Deploy and canary-test the approved API-only Auth Admin response-shape fix | Founder/engineering | Pending controlled release |
-| Re-test `/v1/admin/students` after the API fix | Founder/engineering | Blocked on deployment |
+| Verify grant-access idempotency/audit behavior safely | Founder/engineering | Required follow-up |
+| Monitor API v18 and retain v17 rollback evidence | Founder/engineering | Standing |
 | Complete Phase 3 failure-matrix evidence for retry/401/non-retryable/cancellation paths | Engineering | Required before Phase 4 |
 | Reconcile stale Cloudflare/Fly assumptions in canonical specs and build guides | Engineering/Founder | This Vault update |
 | Keep release baseline and rollback evidence current for every production deployment | Engineering | Standing |
@@ -78,6 +78,7 @@ The only observed failure after learner-path validation is the admin student-pro
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-08-20 | API v18 accepted: commit `0de37b7` deployed; admin students returned 200 with 17 students; email search, 401 guard, health, and learner regression checks passed. Incident resolved for list/search; grant-access idempotency remains a follow-up. | Manus AI / Founder-approved work record |
 | v1.2 | 2026-08-20 | Added route-specific Auth Admin response-shape candidate and API-only fix branch `fix/admin-students-auth-response-shape` at commit `0de37b7`; targeted tests/build/lint passed; deployment and admin acceptance remain pending. | Manus AI / Founder-approved work record |
 | v1.1 | 2026-08-20 | Added read-only production verification: migration 0024 is already applied; migrations 0001–0037 are in sync; identity helpers are correct; no database deployment is required. Reclassified the admin incident for API/RLS/query tracing. | Manus AI / Founder-approved work record |
 | v1.0 | 2026-08-20 | Initial AP-S12 session close: commercial launch evidence, auth/email completion, dynamic lessons, production hardening phases 1–3, learner validation, and admin-students incident. | Manus AI / Founder-approved work record |
