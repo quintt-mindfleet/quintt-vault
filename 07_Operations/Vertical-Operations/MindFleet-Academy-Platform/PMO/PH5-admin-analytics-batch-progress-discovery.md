@@ -81,3 +81,21 @@ Apply the platform migration before enabling the API routes. Deploy the API comm
 ### Open risks
 
 The current frontend lesson selector loads module details in parallel and omits any detail request that fails; this keeps the admin surface resilient but means an incomplete lesson inventory can be presented unless the API exposes a stronger aggregate contract later. The deployment gate must therefore include a count reconciliation between the module catalog and the selectors before any production batch operation is authorized. Analytics are aggregate-only in the first release and should not be treated as a learner-level reporting system.
+
+
+## Complete lesson catalog follow-up — 2026-08-20
+
+The incomplete frontend module-detail fan-out was replaced with an atomic tenant-scoped admin catalog endpoint. The API endpoint is `GET /v1/admin/lesson-catalog`. It returns module and lesson identifiers, titles, sequences, generated timestamp, module count, and lesson count only. It does not expose lesson content, assessments, learner progress, mastery, or tenant identifiers.
+
+The endpoint uses the existing authentication, RLS, rate-limit, and admin-role middleware. Tenant scope is derived from the authenticated user claims. The database query is set-based and ordered by module sequence, lesson sequence, and lesson ID. API failure is fail-closed: the route returns an error envelope rather than a partial catalogue.
+
+The admin analytics frontend now calls one catalog endpoint instead of independently loading module details with `Promise.allSettled`. A missing or failed catalog request therefore prevents the operator from seeing a potentially incomplete lesson selector. The batch preview and commit endpoints remain the final authority for tenant ownership, transition validity, idempotency, and audit behavior.
+
+| Repository | Branch | Commit | Validation |
+|---|---|---|---|
+| `academy-api` | `feat/phase5-complete-lesson-catalog` | `18614822f7a4bc7a0eaa8043828b93271243b5d8` | `npm run build` passed; diff check passed |
+| `academy-frontend` | `feat/phase5-complete-lesson-catalog` | `d4c00b033faeb604b4437a44a6847306bb5877d4` | `pnpm typecheck` passed; `pnpm build` passed; diff check passed |
+
+These are follow-up commits derived from the committed Phase 5 branches. They have not been pushed or deployed. No platform migration was added because the endpoint uses existing module and lesson tables; an index migration should be considered separately only if query-plan evidence requires it.
+
+Before production activation, test authenticated admin access, student/faculty rejection, tenant isolation, complete counts, ordering, empty-tenant behavior, non-content response shape, database failure handling, and the complete Preview → Confirm → Commit → Audit workflow. The frontend must not enable batch selection if the catalog request fails.
