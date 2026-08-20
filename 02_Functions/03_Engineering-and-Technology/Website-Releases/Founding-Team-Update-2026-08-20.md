@@ -26,7 +26,7 @@
 
 ## Public profile copy
 
-> Reports to Anand Ganesan, Founder & Chief Architect, and leads Quintuple’s Business, Sales, and Operations. Brings strategic leadership across enterprise planning, business growth, operational excellence, and technology-enabled transformation. His remit connects commercial execution, organizational performance, and disciplined scale as Quintuple expands its governed systems.
+> Vimal leads business growth, sales, and operational execution at Quintuple. He brings broad experience in strategic planning, enterprise operations, organizational leadership, and performance management. His background spans financial services, business transformation, technology-enabled solutions, and process excellence. At Quintuple, he focuses on translating the company’s governed technology into durable customer, commercial, and operating outcomes.
 
 ## Implementation
 
