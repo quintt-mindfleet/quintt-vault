@@ -99,3 +99,20 @@ The admin analytics frontend now calls one catalog endpoint instead of independe
 These are follow-up commits derived from the committed Phase 5 branches. They have not been pushed or deployed. No platform migration was added because the endpoint uses existing module and lesson tables; an index migration should be considered separately only if query-plan evidence requires it.
 
 Before production activation, test authenticated admin access, student/faculty rejection, tenant isolation, complete counts, ordering, empty-tenant behavior, non-content response shape, database failure handling, and the complete Preview → Confirm → Commit → Audit workflow. The frontend must not enable batch selection if the catalog request fails.
+
+
+## Production deployment acceptance — 2026-08-20
+
+OpenCode reported Phase 5 production deployment as **ACCEPTED** after resolving an API regression in the admin student list. Migration `0038_admin_batch_progress_operations` was applied through the production API machine connection and verified in `schema_migrations` as version `0038`; the operation ledger table was confirmed with RLS and three admin policies.
+
+| Component | Deployed release | Exact reported commit | Rollback |
+|---|---|---|---|
+| Platform | Migration `0038_admin_batch_progress_operations` | `b1731db275b271e27198d02b5cf341a5d1500385` | Database rollback procedure required; do not delete applied migration history |
+| API | Fly.io release `v20`, image `mindfleet-academy-api:59100ef` | `59100ef3c67d4447a6cfd001450a91980ca49f34` | API `v18`, `0de37b7` |
+| Frontend | Fly.io release `v24`, image `mindfleet-academy-frontend:d4c00b0` | `d4c00b033faeb604b4437a44a6847306bb5877d4` | Frontend `v23`, `ed6b584` |
+
+The API follow-up commit `59100ef` normalized the Supabase Auth Admin response shape in `students.ts` and restored resilience handling after smoke testing found `GET /v1/admin/students` returning HTTP 500. The remote API branch `feat/phase5-complete-lesson-catalog` now points to `59100ef3c67d4447a6cfd001450a91980ca49f34`, one commit ahead of the sandbox checkout used during implementation.
+
+Reported smoke tests passed for health, lesson catalog, forbidden-field exclusion, unauthenticated guard, analytics, empty batch validation, and admin student listing. The catalog returned 2 modules and 25 ordered lessons. The governed E2E operation passed: preview affected one lesson, commit succeeded, repeat commit was rejected as already committed, re-preview returned zero affected records, two in-progress progress records were verified, and `ADMIN_BATCH_PROGRESS_COMMITTED` was present in the audit trail.
+
+The deployment is accepted subject to normal post-release monitoring. The Vault record must be reconciled with the final OpenCode deployment report if the release identifiers or machine records differ from the values above.
