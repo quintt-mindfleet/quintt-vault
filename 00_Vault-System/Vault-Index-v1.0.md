@@ -177,11 +177,8 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | quintuple-code-of-conduct-v1.0.md | policy | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | quintuple-posh-policy-v1.0.md | policy | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | Quintuple-HR-Foundation-Blueprint-v1.2.md | canonical-document | locked | v1.2.1 | 2026-06-02 | Internal — Authoritative |  |
-| role-charter-director-education-people-v1.0.md | role-charter | locked | v1.0 | 2026-05-22 | Hybrid |  |
-| role-charter-education-operations-specialist-v1.0.md | role-charter | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | role-charter-engineering-architect-v1.0.md | role-charter | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | role-charter-junior-engineer-v1.0.md | role-charter | locked | v1.0 | 2026-05-22 | Hybrid |  |
-| role-charter-people-education-intern-v1.0.md | role-charter | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | bgv-vendor-selection-sop-v1.0.md | sop | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | offer-letter-l1-founder-v1.0.md | template | locked | v1.0 | 2026-05-22 | Closed |  |
 | offer-letter-l2-architect-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
