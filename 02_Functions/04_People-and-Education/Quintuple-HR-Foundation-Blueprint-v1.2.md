@@ -3,10 +3,10 @@ title: Quintuple HR Foundation Blueprint
 subtitle: The Quintuple Five — Comprehensive HR Architecture, from Founding Layer to Workforce Capacity
 type: canonical-document
 status: locked
-version: v1.2.1
+version: v1.2.2
 canon_version: v1.2
-last_updated: 2026-06-02
-owner: Founder (Anand Ganesan) + Director — Education & People (Sharmila)
+last_updated: 2026-08-21
+owner: Founder (Anand Ganesan)
 supersedes:
   - "Comprehensive Role & Responsibility Framework v1.0 (January 2026)"
   - "Quintuple HR Foundation Blueprint v1.0 (May 2026)"
@@ -23,8 +23,6 @@ related:
   - "[[LCM-Architecture]]"
   - "[[I-equals-MC2]]"
   - "[[QT_CoFounder_Agreement_Draft_v2.1]]"
-  - "[[Sharmila_Employment-Agreement-v1.1]]"
-  - "[[Sharmila_Role-Charter]]"
   - "[[Trainer-Employment-Agreement-Template]]"
   - "[[Trainer-Contractor-Agreement-Template]]"
   - "[[Faculty-Co-facilitator-Agreement-Template]]"
@@ -328,13 +326,15 @@ State at lock date (May 17, 2026). Every named person, current role, layer, pers
 | Name | Designation | Persona Track | Reports To | Notes |
 |---|---|---|---|---|
 | Anand Ganesan | Founder & Chief Architect | masterpod | Board | Holds Chief Architect identity — designs from idea to detailed blueprint; team executes from the vault. Operating role description: "I design the architecture, the team builds from it." Time discipline: 60-day intensive curriculum design phase upfront for Academy; 8-hour/week cap on Academy post curriculum-build; primary time on Distributor OS scale-to-50-clients and MindFleet-for-Quintuple internal build. **Academy catch-up:** As canonical author of the curriculum, Founder is exempt from completion as a learner. |
-| Akram Khan | Co-Founder & Chief Business Officer → Co-Founder & Chief Executive Officer (Month 18–24) | salespod + cmopod (consolidated); transitions to masterpod operationally at CEO elevation | Founder (during CBO phase); Board (post-CEO elevation) | Scope per QT Co-Founder Agreement v2.1 (draft, open for revision): commercial pipeline, mDNA coordination, trial-to-paid conversion, GTM, investor relations support, business team building. Equity: 3% base + milestone escalation to 5% maximum. Salary deferred until ₹1.6L/month breakeven + attribution gate. **Notice period: 6 months (per v2.1 §8.3, draft).** CEO transition gate: 25-client milestone, sustained breakeven, Founder/Co-Founder operational handoff confirmed. **Academy induction:** L1 senior-grade compressed pacing (40–60 hours, blended via internal platform) — to complete within 90-day commercial deliverables window. |
+
+> **Correction note (2026-08-21):** Akram Khan (Co-Founder & CBO) row removed. The Co-Founder engagement was pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; no shares were ever issued or resolved (no SH-1/MGT-14/PAS-3), so removal requires no ROC/cap-table reversal. This is a factual correction of erroneous canon, not a personnel exit — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 6.2 Architects Layer (L2)
 
 | Name | Designation | Persona Track | Reports To | Notes |
 |---|---|---|---|---|
-| Sharmila | Director — Education & People | chropod *(dual scope: Academy vertical + People function oversight)* | Founder | Per Sharmila Employment Agreement v1.1 (draft, open for revision) and Role Charter. Primary scope: Education vertical (MindFleet Academy) — college pipeline, MoUs, trainer pipeline, programme delivery, revenue ops, Naan Mudhalvan file. Secondary scope (dual-hat): People function oversight — Subasri reports to her; HR processes mentored by her 21+ years of HR experience; this is the foundational People function of Quintuple, currently housed under the Education vertical's leadership. Compensation: ₹60,000 fixed monthly + 5% Academy revenue share, no equity (Year 1; comp philosophy review at first non-Academy People hire OR Series A close). **Notice period: 6 months (per Sharmila Employment Agreement v1.1 §12.1 and §12.2, draft).** **Academy induction:** L2 senior-grade compressed pacing (40–60 hours, blended via internal platform) — to complete within the 3-month probation period. **Open item:** Future split decision — does the People function eventually carve out as a separate L2 role (Chief People Architect), or does Sharmila grow into Chief People + Education Officer with dual scope formalised? Decision deferred to first non-Academy hire event. |
+
+> **Correction note (2026-08-21):** Sharmila (Director — Education & People) row removed. The engagement was pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. L2 Architect layer now vacant below Founder pending re-hire. POSH ICC references naming her as Presiding Officer were erroneous canon — the ICC was never validly constituted (no external member was ever onboarded); this is a live statutory exposure tracked in §6 Open Items and the Compliance flags. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 6.3 Builders Layer (L3)
 
@@ -354,8 +354,8 @@ State at lock date (May 17, 2026). Every named person, current role, layer, pers
 |---|---|---|---|---|---|
 | Hemalatha T | Junior Engineer | L5.2 *(post-promotion)* | ctopod | Engineering Architect (Mano) | Joined October 2025 as Engineering Intern; promoted to Junior Engineer post-probation. Part of Distributor OS build team. **Academy catch-up:** L5 full pacing (75–100 hours, blended over 8 weeks via internal platform). Mandatory completion by Q3 2026. **Notice period: 30 days (post-probation).** |
 | Hariharan Rajesh | Engineering Intern → Junior Engineer | L5.1 → L5.2 *(in transition, matches Hema's pattern)* | ctopod | Engineering Architect (Mano) | Joined February 2026 as Engineering Intern. Probation passage in progress. Promotion to Junior Engineer (L5.2) imminent. **Academy induction:** L5 full pacing (75–100 hours, intensive front-loaded). Completion required for L5.1 → L5.2 promotion confirmation. **Notice period: 15 days (probation) / 30 days (post-promotion).** |
-| William A | Education Operations Intern → Junior Education Operations Specialist | L5.1 → L5.2 *(graduating 2026)* | chropod (Academy slice) / pmopod | Director — Education & People (Sharmila) | SIASC alumnus. Joining as Education vertical operations and management — **not engineering**. Reports to Sharmila. Handles Academy delivery operations, peer mentorship, college-side coordination. Trajectory: L5.1 (3–6 months probation) → L5.2 (Junior Education Operations Specialist) → L4 (Education Operations Specialist) over 24–36 months. **Academy induction:** L5 full pacing (75–100 hours, intensive front-loaded — naturally aligned with his Academy-ops role since he is also a peer mentor for Academy delivery). Completion required for L5.1 → L5.2 promotion. **Notice period: 15 days (probation) / 30 days (post-confirmation).** **Vault canon update required:** Trainer Certification Programme WS-TC-00 §12 currently positions William as the engineering pipeline prototype; this needs rewriting to reflect his actual Academy operations trajectory. Series A IR Narrative talent pipeline argument also needs reframing — William proves the Academy produces full-time Quintuple Academy hires; the engineering pipeline narrative is forward-looking (pending first Builder Cohort engineering conversion). |
-| Subasri | People & Education Intern | L5.1 | chropod (People function slice) | Director — Education & People (Sharmila) | Junior HR intern. Cross-supports Education vertical operations and emerging People function processes. Operationally mentored by Sharmila's 21+ years of HR experience. Trajectory: L5.1 (3 months probation) → L5.2 (Junior People & Education Specialist) post-probation. **Academy induction:** L5 full pacing (75–100 hours, intensive front-loaded via internal platform). Completion required for L5.1 → L5.2 promotion. **Notice period: 15 days (probation) / 30 days (post-confirmation).** |
+
+> **Correction note (2026-08-21):** William A and Subasri rows removed. Their engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 6.6 Incoming hires (next 90 days)
 
@@ -373,6 +373,8 @@ The following downstream documents reference earlier role-state assumptions and 
 2. **Series A IR Narrative — Academy Vertical, Section 2 Output 2 (Talent Pipeline)** — The argument currently leverages William as the engineering pipeline proof. Reframe to: William proves the Academy → Quintuple full-time conversion model (in Education function). Engineering conversions are the next gate, expected from Builder Cohort outcomes.
 
 3. **SIASC Pitch Deck, Slide 9 — The SIASC Connection** — The emotional anchor still works. The framing needs adjustment from "William A → Quintuple engineer" to "William A → Quintuple Academy team — the first alumnus to convert from SIASC to a full-time Quintuple role." The investor-narrative-grade fact remains: *the Academy produces full-time Quintuple hires*. The vertical of the first proof point shifts from engineering to Academy operations.
+
+4. **William A references (WS-TC-00 §12, Series A IR Narrative §2, SIASC Pitch Deck Slide 9) — MOOT as narrative-reframe (2026-08-21).** The William proof point itself is invalid — the engagement was pre-governance verbal only and is being removed from canon entirely. These references are routed to masterpod as **narrative-removal**, not data-correction or reframing. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ---
 
@@ -458,22 +460,13 @@ Board
   ▼
 Anand Ganesan — Founder & Chief Architect (L1)
   │
-  ├─▶ Akram Khan — Co-Founder & CBO → CEO at M18–24 (L1)
-  │     │
-  │     └─▶ (future Sales Lead, Customer Experience Lead at 15 clients)
-  │
-  ├─▶ Sharmila — Director — Education & People (L2)
-  │     │
-  │     ├─▶ William A — Junior Education Operations Specialist (L5)
-  │     ├─▶ Subasri — People & Education Intern (L5)
-  │     └─▶ (Future: trainers, college partnership lead, trainer pipeline lead)
-  │
   └─▶ Manoprathaban S — Engineering Architect (L3)
         │
         ├─▶ Hemalatha T — Junior Engineer (L5.2)
-        ├─▶ Hariharan Rajesh — Junior Engineer (L5.1→L5.2)
-        └─▶ (Future: senior engineers, engineering interns, PMs)
+        └─▶ Hariharan Rajesh — Junior Engineer (L5.1→L5.2)
 ```
+
+> **Correction note (2026-08-21):** L1 (Co-Founder/CBO) and L2 Architect layers are currently vacant below Founder; prior CBO and Director tracks removed 2026-08-21 pending re-hire. Pre-governance verbal engagements only — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 8.2 Decision authority by layer
 
@@ -2042,6 +2035,7 @@ Amendment log appears as an appendix to each new version.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2.2 | 2026-08-21 | Roster correction — removed four pre-governance verbal engagements from Team Manifest §6 (Akram Khan, Sharmila, William A, Subasri), redrew §8.1 reporting tree, appended §6.7 item 4, marked Appendix B items 24/26/27/30/32 MOOT, removed departed-person frontmatter owner + related links. Factual correction of erroneous canon — no written offer/agreement/signature ever existed for any of the four; not personnel exits. Pre-deletion snapshot retained outside vault (_Legal-Hold/). See Decision-Log D-2026-08-21-personnel-roster-correction. | Founder (Anand Ganesan) via Vault Agent (Hands) — authorized 2026-08-21 |
 | v1.0 | 2026-05-17 | Initial blueprint authored. Supersedes the Comprehensive Role & Responsibility Framework v1.0 (January 2026). Establishes the Quintuple Five layer architecture, 13-persona mapping canon, current team manifest, milestone-anchored hiring plan, decision authority, performance cadence, hiring discipline, document hierarchy, and version control protocol. | Founder (Anand Ganesan) + Director — Education & People (Sharmila) — co-authored with the AI Chief Human Resource architecture function (Claude) operating as the cognitive layer of Quintuple's HR design |
 | v1.2.1 | 2026-06-02 | Locked-doc amendment — GOV-CYC-5v6 + Founder-ratified 2026-06-02. §1.5 vocabulary coherence list: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™" (canonical name per QB-1–QB-5 brand alignment 2026-05-11; 5 stages: Draft / Approve / Execute & Monitor / Audit / Learn). Frontmatter: version v1.2 → v1.2.1, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.1 | 2026-05-17 | Major revision in same authoring session. Added: §1.5 MindFleet Academy as cultural scaffold (universal induction rule); §2.4 MindFleet Academy Platform as vertical; §6 notice period + Academy induction notes for every team member; §9 Compensation Philosophy rewritten with two-track model (Option 1: case-by-case L2); §11 Hiring & Onboarding rewritten with four-phase model and Academy completion as mandatory probation gate; §12 new Exit Formalities section with notice period schedule, PIP framework (3 escalating levels), DAP framework (3 levels), Bad/Good Leaver classification. | Founder + Director — Education & People — co-authored with AI CHRO architecture function. |
@@ -2087,18 +2081,18 @@ The following items are explicitly deferred at lock date and require future reso
 21. **HR Function Charter v1.0** (§19.7) — At first non-Academy People hire or pre-Series A.
 22. **Workforce Capacity Model v1.0** (§20.4) — Pre-Series A or Pharma OS Tenant 1.
 23. **CHRO-Pod operational readiness** (§16.6) — Aligned with internal MindFleet build (6-month cycle, 1-year internal use before commercialisation).
-24. **Persona Charter: salespod + cmopod** (§21.4) — Akram's CBO trajectory.
+24. **Persona Charter: salespod + cmopod** (§21.4) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected — not a personnel exit). Charter remains valid as future role definition when a commercial lead is hired.
 25. **IP Doctrine v1.0** (§12.8) — Closes Academy vault Open Question OQ-12.
 
 ### Strategic / structural (gate-triggered)
 
-26. **Sharmila dual-hat split decision** (§6.2) — When first non-Academy People hire happens, decide Chief People + Education Officer (dual-scope) OR split into two L2 roles.
-27. **Vault canon updates for William's vertical reassignment** (§6.7) — Update WS-TC-00 Trainer Certification Programme §12; Series A IR Narrative §2 Output 2; SIASC Pitch Deck Slide 9.
+26. **Sharmila dual-hat split decision** (§6.2) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected). The People-function carve-out decision resets to Founder's plate at first People hire.
+27. **Vault canon updates for William's vertical reassignment** (§6.7) — **STATUS: MOOT — superseded 2026-08-21**: the William proof point is invalid; references are routed to masterpod as narrative-removal, not reframing (see §6.7 item 4).
 28. **Ethics & AI Governance persona scope** (§5.1, ethicspod) — Decide whether ethicspod folds into legalpod or stands alone as a separate L2 role post-Series A.
 29. **Co-founder eligibility for future L1 elevation** — Define structural pathway for L1 elevation if a future L2 grows into co-founder-grade contribution.
-30. **Akram → CEO transition document** (§19.2) — At Month 18–24, when Akram transitions from CBO to CEO; codifies operational handoff.
+30. **Akram → CEO transition document** (§19.2) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected).
 31. **MindFleet Academy Platform build completion** (§12.4) — Lightweight LMS for internal induction; operational readiness required before Q3 2026.
-32. **Agreement re-execution after revisions** — Sharmila Employment Agreement v1.1 and Akram Co-Founder Agreement v2.1 are held open for further revision per Founder direction. Final execution timing TBD.
+32. **Agreement re-execution after revisions** — **STATUS: MOOT — 2026-08-21**: no written agreement ever existed; engagements were pre-governance verbal discussions only. Instruments marked VOID/non-existent per Legal & Governance correction (see Decision-Log `D-2026-08-21-personnel-roster-correction`).
 33. **MindFleet Academy induction module content authoring** (§12.4) — Tier 1 + Tier 2 curriculum being authored for SIASC; same content serves internal induction; platform delivery layer and instructor framing for internal audience need to be locked before internal cohort 1 begins.
 
 ---
