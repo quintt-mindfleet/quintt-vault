@@ -12,7 +12,7 @@ persona_track: ctopod
 reporting_to: Anand Ganesan, Founder & MD
 owner: Sharmila, Director — Education & People
 classification: Hybrid
-access: Sharmila + Founder + Manoprathaban S only
+access: Founder + Manoprathaban S only (Sharmila removed 2026-08-21 — pre-governance verbal engagement corrected)
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§6.3 — Builders Layer | §4 — The Quintuple Five"
 persona_routing:

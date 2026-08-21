@@ -5,7 +5,7 @@ status: locked
 version: v1.1
 canon_version: v1.1
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Closed
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -33,13 +33,16 @@ tags: [hr, analytics, dashboard, metrics, people-data, reporting, compliance]
 > **Classification:** CLOSED — Sharmila + Founder access only (aggregate, anonymised
 >   summaries shared with team; individual data never shared outside this access boundary)
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 >
 > **Current tool:** Google Sheets (interim). Google Sheet: `HR Analytics Dashboard`
 > in `Google Drive / HR Records / Analytics /`. chropod will replace manual tracking
 > once the internal MindFleet build reaches Phase 5 operational readiness.
 
 ---
+
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+
 
 ## §1 — PURPOSE (WHY)
 
@@ -197,7 +200,7 @@ Subasri compiles data; Sharmila writes commentary. Delivered in first week of ea
 
 ```
 QUINTUPLE PEOPLE UPDATE — [MONTH YEAR]
-Prepared by: Sharmila | Reviewed by: Founder | Date: [Date]
+Prepared by: Founder (interim — pending People-function backfill) | Reviewed by: Founder | Date: [Date]
 
 SECTION 1 — HEADCOUNT SNAPSHOT
 Total headcount: [N]
@@ -242,7 +245,7 @@ Sharmila authors. Reviewed by Founder. Delivered in first week after quarter end
 
 ```
 QUINTUPLE QUARTERLY PEOPLE REVIEW — Q[N] [YEAR]
-Prepared by: Sharmila | Approved by: Founder | Date: [Date]
+Prepared by: Founder (interim — pending People-function backfill) | Approved by: Founder | Date: [Date]
 
 1. HEADCOUNT TRENDS (QoQ comparison)
    [Table: current quarter vs prior quarter for all headcount metrics]
@@ -286,7 +289,7 @@ Sharmila authors. Reviewed by Founder. Delivered in January for the prior year. 
 
 ```
 QUINTUPLE ANNUAL PEOPLE REPORT — [YEAR]
-Prepared by: Sharmila | Approved by: Founder | Date: [Date]
+Prepared by: Founder (interim — pending People-function backfill) | Approved by: Founder | Date: [Date]
 
 1. EXECUTIVE SUMMARY (half page)
    [3–5 sentences: What was the people story of the year?
@@ -405,3 +408,9 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 |---|---|---|---|
 | v1.1 | 2026-05-22 | §6 amended: Annual People Report template (§6.3) added. Flagged in Batch 7 (2026-05-22) as missing from original. Applied in Batch 9. | Cowork per Founder direction |
 | v1.0 | 2026-05-22 | Initial HR Analytics Dashboard authored per HR Foundation Blueprint v1.2 §17. Six metric categories (31 metrics), reporting cadence, three report templates, threshold alert register, data governance rules. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |

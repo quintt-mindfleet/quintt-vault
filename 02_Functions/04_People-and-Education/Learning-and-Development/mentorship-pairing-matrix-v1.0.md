@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -16,10 +16,7 @@ related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[kra-framework-v1.0]]"
   - "[[role-charter-engineering-architect-v1.0]]"
-  - "[[role-charter-director-education-people-v1.0]]"
   - "[[role-charter-junior-engineer-v1.0]]"
-  - "[[role-charter-education-operations-specialist-v1.0]]"
-  - "[[role-charter-people-education-intern-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Learning-and-Development/mentorship-pairing-matrix-v1.0.md
 tags: [hr, learning-development, mentorship, pairing, l&d, framework]
 ---
@@ -30,10 +27,13 @@ tags: [hr, learning-development, mentorship, pairing, l&d, framework]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §13.4
 > **Type:** Framework — Learning & Development
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 > **Review cadence:** Quarterly — Sharmila reviews all pairings and surfaces gaps to Founder
 
 ---
+
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+
 
 ## §1 — PURPOSE (WHY)
 
@@ -110,10 +110,10 @@ Per Blueprint §13.4:
 |---|---|---|---|---|---|---|---|
 | Hemalatha T | L5.2 | Manoprathaban S | L3 | ✅ ctopod | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
 | Hariharan Rajesh | L5.1 | Manoprathaban S | L3 | ✅ ctopod | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
-| William A | L5.1 | Sharmila | L2 | ✅ chropod/Academy | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
-| Subasri | L5.1 | Sharmila | L2 | ✅ chropod/People | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
+| William A | L5.1 | *(removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — |
+| Subasri | L5.1 | *(removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — |
 | Manoprathaban S | L3 | Anand Ganesan (Founder) | L1 | ✅ ctopod → masterpod | Monthly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
-| Sharmila | L2 | Anand Ganesan (Founder) | L1 | ✅ chropod → masterpod | Monthly | 🟠 Informal — built into reporting line | ❌ Plan to be authored |
+| *(row removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — | — | — |
 
 **Status:** All current pairings are functional but informal. This document formalises them.
 
@@ -209,7 +209,7 @@ Per Blueprint §13.7. Every L2 and L3 names a designated successor. Reviewed ann
 
 | Role | Current holder | Layer | Designated successor | Readiness | Review date |
 |---|---|---|---|---|---|
-| Director — Education & People | Sharmila | L2 | [To be identified — next People Lead hire] | Not yet identified | May 2027 |
+| Director — Education & People | *(vacant — pre-governance verbal engagement corrected 2026-08-21)* | L2 | [To be identified — next People Lead hire] | Not yet identified | — |
 | Engineering Architect | Manoprathaban S | L3 | [Hemalatha T — early-stage preparation; 24-36 months to readiness] | Early preparation | May 2027 |
 
 **Succession planning gap:** No confirmed successor for either current L2 or L3 role. This is expected at current headcount — Quintuple does not yet have the depth for succession certainty. The matrix is active; gaps are acknowledged and will close as the team grows. The risk register for this gap: single-person dependency at L3 (Mano) is the higher-consequence gap. Mitigated by: documentation discipline (vault) and the hiring milestone trigger at 10 clients for the first Senior Engineer (L4).
@@ -231,7 +231,6 @@ Per Blueprint §13.7. Every L2 and L3 names a designated successor. Reviewed ann
 
 **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §13
 
-**Role Charters:** [[role-charter-engineering-architect-v1.0]] | [[role-charter-director-education-people-v1.0]] | [[role-charter-junior-engineer-v1.0]] | [[role-charter-education-operations-specialist-v1.0]] | [[role-charter-people-education-intern-v1.0]]
 
 **Performance:** [[kra-framework-v1.0]]
 
@@ -244,3 +243,9 @@ Per Blueprint §13.7. Every L2 and L3 names a designated successor. Reviewed ann
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Mentorship Pairing Matrix authored per HR Foundation Blueprint v1.2 §13. Current pairings formalised (all previously informal). All plans pending authoring by mentors within 14 days. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |

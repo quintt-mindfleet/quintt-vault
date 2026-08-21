@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -26,9 +26,12 @@ tags: [hr, framework, kra, performance, review, milestones]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §11
 > **Type:** Framework — Performance Management
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 
 ---
+
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+
 
 ## §1 — PURPOSE (WHY)
 
@@ -232,3 +235,9 @@ Specific compensation implications of each rating are in the Compensation Archit
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial KRA Framework authored per HR Foundation Blueprint v1.2 §11. Performance rating scale (1–5), review triggers, KRA design principles, setting protocol. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |

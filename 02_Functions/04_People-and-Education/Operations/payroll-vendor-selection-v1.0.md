@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -28,7 +28,7 @@ tags: [hr, payroll, vendor, sop, compliance, p0, operations]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16.4
 > **Type:** SOP — Vendor Selection and Onboarding
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 > **Priority:** P0 — Selection deadline 60 days from Blueprint lock = 16 July 2026
 >
 > **Decision locked (HR Blueprint v1.2):** Payroll is outsourced to a payroll-as-a-service
@@ -36,6 +36,9 @@ tags: [hr, payroll, vendor, sop, compliance, p0, operations]
 > onboarding of that vendor.
 
 ---
+
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+
 
 ## §1 — PURPOSE (WHY)
 
@@ -273,3 +276,9 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Payroll Vendor Selection SOP authored per HR Foundation Blueprint v1.2 §16.4. Three vendors shortlisted (Razorpay, Keka, Greythr). Selection deadline: 16 July 2026. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |

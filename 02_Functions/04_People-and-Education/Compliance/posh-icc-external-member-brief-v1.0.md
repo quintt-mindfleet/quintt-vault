@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -27,11 +27,14 @@ tags: [hr, posh, icc, compliance, legal, external-member, shww-act-2013, p0]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §15.5.2
 > **Type:** Appointment Brief — Statutory Compliance
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 > **Co-owner:** Anand Ganesan, Founder & MD
 > **Priority:** P0 — ICC is not legally constituted without this appointment
 
 ---
+
+> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21). Prior vault records named Sharmila as ICC Presiding Officer and Subasri as ICC member; those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+
 
 ## §1 — PURPOSE (WHY)
 
@@ -95,8 +98,8 @@ As of 2026-05-22, the Quintuple ICC is comprised of:
 
 | Role | Name | Capacity | Status |
 |---|---|---|---|
-| Presiding Officer | Sharmila | Director — Education & People; senior woman employee | ✅ Confirmed |
-| Member | Subasri | People & Education Intern | ✅ Confirmed |
+| Presiding Officer | ~~Sharmila~~ *(VOID 2026-08-21 — pre-governance verbal engagement; never validly appointed)* | — | ❌ VOID — see banner |
+| Member | ~~Subasri~~ *(VOID 2026-08-21 — pre-governance verbal engagement)* | — | ❌ VOID — see banner |
 | Member | Anu Anand | 5% Shareholder | ✅ Confirmed |
 | External Member | To be appointed | NGO / legal-social work background | 🔴 PENDING — ICC incomplete |
 
@@ -241,3 +244,9 @@ If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial ICC External Member Brief authored per HR Foundation Blueprint v1.2 §15.5.2. P0 priority. 30-day appointment deadline set. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
