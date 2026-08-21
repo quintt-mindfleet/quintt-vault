@@ -2,9 +2,9 @@
 title: Board-Facing People Dashboard Template
 type: template
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[hr-analytics-dashboard-v1.0]]"
-  - "[[hr-annual-operating-plan-v1.0]]"
+  - "[[hr-annual-operating-plan-v1.1]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Analytics/board-people-dashboard-template-v1.0.md
 tags: [hr, analytics, board, dashboard, template, series-a, investor]
 ---
@@ -157,8 +157,8 @@ Sharmila completes the dashboard within 5 working days of quarter end. Founder r
 | Hiring velocity | §5.2 Hiring Funnel Metrics |
 | Retention and stability | §5.3 Performance and Retention Metrics |
 | People cost | §5.4 Compensation and Cost Metrics |
-| Compliance status | [[statutory-compliance-audit-v1.0]] current status |
-| 90-day priorities | [[hr-annual-operating-plan-v1.0]] milestone plan |
+| Compliance status | [[statutory-compliance-audit-v1.1]] current status |
+| 90-day priorities | [[hr-annual-operating-plan-v1.1]] milestone plan |
 
 ---
 
@@ -196,3 +196,4 @@ Until activation, Sharmila completes the dashboard quarterly for Founder review 
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

@@ -2,9 +2,9 @@
 title: Payroll Vendor Selection and Onboarding
 type: sop
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[hr-operations-handbook-v1.0]]"
-  - "[[statutory-compliance-audit-v1.0]]"
+  - "[[statutory-compliance-audit-v1.1]]"
   - "[[leave-policy-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Operations/payroll-vendor-selection-v1.0.md
 tags: [hr, payroll, vendor, sop, compliance, p0, operations]
@@ -265,7 +265,7 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 
 **Companion:** [[hr-operations-handbook-v1.0]] §5.1 (payroll cycle SOP)
 
-**Compliance:** [[statutory-compliance-audit-v1.0]] §5.2 (tax compliance gaps)
+**Compliance:** [[statutory-compliance-audit-v1.1]] §5.2 (tax compliance gaps)
 
 **Governing persona:** [[chropod-Scope-v1.0]] | [[cfopod-Scope-v1.0]]
 
@@ -282,3 +282,4 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

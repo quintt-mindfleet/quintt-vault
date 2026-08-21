@@ -2,9 +2,9 @@
 title: Annual POSH Training Plan
 type: plan
 status: living
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-22
+version: v1.1
+canon_version: v1.1
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,7 +16,7 @@ related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[quintuple-posh-policy-v1.0]]"
   - "[[posh-icc-external-member-brief-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/annual-posh-training-plan-v1.0.md
+vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/annual-posh-training-plan-v1.1.md
 tags: [hr, posh, training, compliance, shww-act-2013, plan, annual]
 ---
 
@@ -25,7 +25,7 @@ tags: [hr, posh, training, compliance, shww-act-2013, plan, annual]
 
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §15.5.6
 > **Type:** Operational Plan — Annual Cadence
-> **Version:** v1.0 ACTIVE | 2026-05-22
+> **Version:** v1.1 ACTIVE | 2026-08-21
 > **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 > **First instance deadline:** Within 60 days of POSH Policy lock = by 21 July 2026
 
@@ -243,3 +243,4 @@ This alternation ensures fresh delivery while maintaining internal ownership. Sh
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |

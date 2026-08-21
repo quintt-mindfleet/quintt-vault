@@ -161,11 +161,11 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Technical-Standards-and-Practices-v1.0.1.md | sop | locked | v1.0.1 | 2026-08-15 | Hybrid IP |  |
 | board-people-dashboard-template-v1.0.md | template | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | hr-analytics-dashboard-v1.0.md | framework | locked | v1.1 | 2026-05-22 | Closed |  |
-| annual-posh-training-plan-v1.0.md | plan | living | v1.0 | 2026-05-22 | Hybrid |  |
+| annual-posh-training-plan-v1.1.md | plan | living | v1.0 | 2026-05-22 | Hybrid |  |
 | posh-icc-external-member-brief-v1.0.md | brief | locked | v1.0 | 2026-05-22 | Hybrid |  |
-| statutory-compliance-audit-v1.0.md | audit | living | v1.0 | 2026-05-22 | Closed |  |
+| statutory-compliance-audit-v1.1.md | audit | living | v1.0 | 2026-05-22 | Closed |  |
 | all-hands-cadence-playbook-v1.0.md | playbook | locked | v1.0 | 2026-05-22 | Hybrid |  |
-| hr-annual-operating-plan-v1.0.md | plan | living | v1.0 | 2026-05-22 | Hybrid |  |
+| hr-annual-operating-plan-v1.1.md | plan | living | v1.0 | 2026-05-22 | Hybrid |  |
 | mentorship-pairing-matrix-v1.0.md | framework | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | hr-operations-handbook-v1.0.md | handbook | locked | v1.0 | 2026-05-22 | Hybrid |  |
 | payroll-vendor-selection-v1.0.md | sop | locked | v1.0 | 2026-05-22 | Hybrid |  |

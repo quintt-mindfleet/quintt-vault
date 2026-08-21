@@ -2,9 +2,9 @@
 title: Statutory Compliance Audit — Quintuple Technology Private Limited
 type: audit
 status: living
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-22
+version: v1.1
+canon_version: v1.1
+last_updated: 2026-08-21
 owner: Anand Ganesan, Founder & MD
 co_owner: *(vacant — see correction banner)*
 classification: Closed
@@ -20,7 +20,7 @@ related:
   - "[[posh-icc-external-member-brief-v1.0]]"
   - "[[leave-policy-v1.0]]"
   - "[[payroll-vendor-selection-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/statutory-compliance-audit-v1.0.md
+vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/statutory-compliance-audit-v1.1.md
 tags: [hr, compliance, statutory, audit, legal, tamil-nadu, p0, ca-required]
 ---
 
@@ -29,7 +29,7 @@ tags: [hr, compliance, statutory, audit, legal, tamil-nadu, p0, ca-required]
 
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16
 > **Type:** Compliance Audit — Live Tracking Register
-> **Version:** v1.0 ACTIVE | 2026-05-22
+> **Version:** v1.1 ACTIVE | 2026-08-21
 > **Owner:** Anand Ganesan, Founder & MD
 > **Co-owner:** *(vacant — see correction banner below)*
 >
@@ -155,7 +155,7 @@ A company that sells AI governance as its core product cannot operate with unres
 | SHWW Act 2013 | POSH Policy | ✅ All establishments with ≥10 employees OR any establishment with female employees | ✅ Locked 2026-05-22 — [[quintuple-posh-policy-v1.0]] | ICC incomplete — external member pending | P0 | Sharmila | Appoint external member | By 21 June 2026 |
 | SHWW Act 2013 | ICC constitution | ✅ Mandatory | 🟠 PARTIALLY DONE — 3 internal members confirmed; external member pending | Active gap — ICC not legally constituted | P0 | Sharmila | See [[posh-icc-external-member-brief-v1.0]] | By 21 June 2026 |
 | SHWW Act 2013 | Annual ICC report to District Officer | ✅ Mandatory once ICC constituted | ⏳ Not yet due — ICC not yet constituted | Will activate on ICC constitution | P1 | Sharmila | File first report after first full calendar year | By January 2027 (first instance) |
-| SHWW Act 2013 | Annual POSH training | ✅ Mandatory | ⏳ First instance due by 21 July 2026 — [[annual-posh-training-plan-v1.0]] | Planned; not yet executed | P0 | Sharmila | Execute first training session | By 21 July 2026 |
+| SHWW Act 2013 | Annual POSH training | ✅ Mandatory | ⏳ First instance due by 21 July 2026 — [[annual-posh-training-plan-v1.1]] | Planned; not yet executed | P0 | Sharmila | Execute first training session | By 21 July 2026 |
 
 ### 5.4 Provident Fund and ESIC
 
@@ -282,7 +282,7 @@ The following recurring compliance events apply once all registrations are in pl
 
 - [[quintuple-posh-policy-v1.0]]
 - [[posh-icc-external-member-brief-v1.0]]
-- [[annual-posh-training-plan-v1.0]]
+- [[annual-posh-training-plan-v1.1]]
 - [[leave-policy-v1.0]]
 - [[payroll-vendor-selection-v1.0]] *(pending — Batch 5)*
 
@@ -306,3 +306,4 @@ The following recurring compliance events apply once all registrations are in pl
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |

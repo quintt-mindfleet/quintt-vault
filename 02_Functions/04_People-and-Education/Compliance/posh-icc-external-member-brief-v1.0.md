@@ -2,9 +2,9 @@
 title: POSH ICC External Member Appointment Brief
 type: brief
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[quintuple-posh-policy-v1.0]]"
-  - "[[annual-posh-training-plan-v1.0]]"
+  - "[[annual-posh-training-plan-v1.1]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Compliance/posh-icc-external-member-brief-v1.0.md
 tags: [hr, posh, icc, compliance, legal, external-member, shww-act-2013, p0]
 ---
@@ -61,7 +61,7 @@ This document is the operational brief for identifying, vetting, approaching, ap
 **This document does NOT cover:**
 
 - The full POSH complaint inquiry procedure (see [[quintuple-posh-policy-v1.0]] §5)
-- POSH training delivery (see [[annual-posh-training-plan-v1.0]])
+- POSH training delivery (see [[annual-posh-training-plan-v1.1]])
 - Internal ICC member roles (those are confirmed and documented in [[quintuple-posh-policy-v1.0]] §3)
 
 ---
@@ -232,7 +232,7 @@ If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 
 **Companion documents:**
 
-- [[annual-posh-training-plan-v1.0]]
+- [[annual-posh-training-plan-v1.1]]
 - [[grievance-redressal-sop-v1.0]]
 
 **Governing personas:** [[chropod-Scope-v1.0]] | [[legalpod-Scope-v1.0]]
@@ -250,3 +250,4 @@ If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

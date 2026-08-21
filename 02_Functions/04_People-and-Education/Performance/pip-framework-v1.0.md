@@ -2,9 +2,9 @@
 title: PIP Framework — Performance Improvement Plan
 type: framework
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Closed
@@ -215,3 +215,4 @@ Goals documented in the PIP must be:
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

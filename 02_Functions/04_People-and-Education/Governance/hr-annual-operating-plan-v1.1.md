@@ -2,9 +2,9 @@
 title: HR Annual Operating Plan
 type: plan
 status: living
-version: v1.0
-canon_version: v1.0
-last_updated: 2026-05-22
+version: v1.1
+canon_version: v1.1
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,9 +16,9 @@ persona_routing:
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[hr-analytics-dashboard-v1.0]]"
-  - "[[statutory-compliance-audit-v1.0]]"
+  - "[[statutory-compliance-audit-v1.1]]"
   - "[[mentorship-pairing-matrix-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Governance/hr-annual-operating-plan-v1.0.md
+vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Governance/hr-annual-operating-plan-v1.1.md
 tags: [hr, governance, annual-plan, operating-plan, function-governance]
 ---
 
@@ -27,7 +27,7 @@ tags: [hr, governance, annual-plan, operating-plan, function-governance]
 
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §19
 > **Type:** Annual Operating Plan — HR Function
-> **Version:** v1.0 ACTIVE | 2026-05-22
+> **Version:** v1.1 ACTIVE | 2026-08-21
 > **Period:** May 2026 – April 2027 (Blueprint year 1)
 > **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
 > **Approved by:** Anand Ganesan, Founder & MD
@@ -165,7 +165,7 @@ Unresolved design decisions logged for Founder decision:
 
 **Analytics:** [[hr-analytics-dashboard-v1.0]]
 
-**Compliance:** [[statutory-compliance-audit-v1.0]]
+**Compliance:** [[statutory-compliance-audit-v1.1]]
 
 **L&D:** [[mentorship-pairing-matrix-v1.0]]
 
@@ -184,3 +184,4 @@ Unresolved design decisions logged for Founder decision:
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |

@@ -2,9 +2,9 @@
 title: Role Charter — Engineering Architect
 type: role-charter
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 person: Manoprathaban S
 designation: Engineering Architect
 layer: L3 — Builder
@@ -127,3 +127,10 @@ IP: All work product created within the scope of this role belongs to Quintuple 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Role Charter authored per HR Foundation Blueprint v1.2 §6.3. KRAs to be signed by Mano + Founder within 7 days of charter lock. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | ACL correction — `access:` field drops departed name (pre-governance verbal engagement corrected). |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the above edit (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

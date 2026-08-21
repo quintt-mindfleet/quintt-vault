@@ -2,9 +2,9 @@
 title: HR Operations Handbook
 type: handbook
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -16,7 +16,7 @@ persona_routing:
 related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[leave-policy-v1.0]]"
-  - "[[statutory-compliance-audit-v1.0]]"
+  - "[[statutory-compliance-audit-v1.1]]"
   - "[[quintuple-posh-policy-v1.0]]"
   - "[[quintuple-code-of-conduct-v1.0]]"
   - "[[payroll-vendor-selection-v1.0]]"
@@ -76,7 +76,7 @@ This handbook also serves as the primary institutional memory input for chropod 
 - POSH complaint inquiry (see [[quintuple-posh-policy-v1.0]])
 - Disciplinary procedures (see [[dap-framework-v1.0]])
 - Performance review process (see kra-framework-v1.0 — Batch 6)
-- HR strategy and workforce planning (see hr-annual-operating-plan-v1.0 — Batch 9)
+- HR strategy and workforce planning (see hr-annual-operating-plan-v1.1 — Batch 9)
 
 ---
 
@@ -420,7 +420,7 @@ Quintuple maintains Series A-grade audit readiness from the current phase forwar
 | Field | Detail |
 |---|---|
 | **Governing authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16 |
-| **Companion documents** | [[leave-policy-v1.0]] | [[statutory-compliance-audit-v1.0]] | [[payroll-vendor-selection-v1.0]] |
+| **Companion documents** | [[leave-policy-v1.0]] | [[statutory-compliance-audit-v1.1]] | [[payroll-vendor-selection-v1.0]] |
 | **Escalation path** | Subasri → Sharmila → Founder → CA/Legal |
 | **Amendment authority** | Sharmila (operational SOPs); Founder (policy changes) |
 | **Review cadence** | Annual — May each year; immediately on any statutory change |
@@ -433,7 +433,7 @@ Quintuple maintains Series A-grade audit readiness from the current phase forwar
 
 **Policies:** [[leave-policy-v1.0]] | [[quintuple-posh-policy-v1.0]] | [[quintuple-code-of-conduct-v1.0]]
 
-**Companion:** [[payroll-vendor-selection-v1.0]] | [[statutory-compliance-audit-v1.0]]
+**Companion:** [[payroll-vendor-selection-v1.0]] | [[statutory-compliance-audit-v1.1]]
 
 **Enforcement:** [[dap-framework-v1.0]]
 
@@ -452,3 +452,4 @@ Quintuple maintains Series A-grade audit readiness from the current phase forwar
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

@@ -2,9 +2,9 @@
 title: HR Analytics Dashboard
 type: framework
 status: locked
-version: v1.1
+version: v1.1.1
 canon_version: v1.1
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Closed
@@ -20,7 +20,7 @@ related:
   - "[[dap-framework-v1.0]]"
   - "[[quintuple-posh-policy-v1.0]]"
   - "[[hr-operations-handbook-v1.0]]"
-  - "[[statutory-compliance-audit-v1.0]]"
+  - "[[statutory-compliance-audit-v1.1]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Analytics/hr-analytics-dashboard-v1.0.md
 tags: [hr, analytics, dashboard, metrics, people-data, reporting, compliance]
 ---
@@ -264,7 +264,7 @@ Prepared by: Founder (interim — pending People-function backfill) | Approved b
    [Probation pass rate for the quarter]
 
 5. COMPLIANCE DASHBOARD
-   [Status of each item from statutory-compliance-audit-v1.0 for this quarter]
+   [Status of each item from statutory-compliance-audit-v1.1 for this quarter]
 
 6. L&D
    [Academy induction completion rate trend]
@@ -326,12 +326,12 @@ Prepared by: Founder (interim — pending People-function backfill) | Approved b
    [ESOP activation status]
 
 7. COMPLIANCE STATUS
-   [All statutory items from statutory-compliance-audit-v1.0: full-year status]
+   [All statutory items from statutory-compliance-audit-v1.1: full-year status]
    [POSH: complaints received (count), disposed, training conducted]
    [Audit readiness self-assessment score]
 
 8. HR FUNCTION PERFORMANCE
-   [HR KRA scores for the year (per hr-annual-operating-plan-v1.0 §2)]
+   [HR KRA scores for the year (per hr-annual-operating-plan-v1.1 §2)]
    [What was committed vs what was delivered]
    [Open items carrying forward to next year]
 
@@ -394,7 +394,7 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 
 **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §17
 
-**Feeds from:** [[kra-framework-v1.0]] | [[pip-framework-v1.0]] | [[dap-framework-v1.0]] | [[quintuple-posh-policy-v1.0]] | [[leave-policy-v1.0]] | [[statutory-compliance-audit-v1.0]]
+**Feeds from:** [[kra-framework-v1.0]] | [[pip-framework-v1.0]] | [[dap-framework-v1.0]] | [[quintuple-posh-policy-v1.0]] | [[leave-policy-v1.0]] | [[statutory-compliance-audit-v1.1]]
 
 **Reports to:** Founder (Monthly + Quarterly) | Board (Quarterly + Annual)
 
@@ -414,3 +414,4 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.1 → v1.1.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

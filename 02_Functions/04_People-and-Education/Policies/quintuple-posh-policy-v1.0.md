@@ -2,9 +2,9 @@
 title: Quintuple POSH Policy
 type: policy
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-22
+last_updated: 2026-08-21
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
@@ -17,7 +17,7 @@ related:
   - "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
   - "[[quintuple-code-of-conduct-v1.0]]"
   - "[[posh-icc-external-member-brief-v1.0]]"
-  - "[[annual-posh-training-plan-v1.0]]"
+  - "[[annual-posh-training-plan-v1.1]]"
   - "[[grievance-redressal-sop-v1.0]]"
 vault_path: Quintuple-KB/02_Functions/04_People-and-Education/Policies/quintuple-posh-policy-v1.0.md
 tags: [hr, policy, posh, compliance, icc, legal, sexual-harassment, shww-act-2013]
@@ -213,7 +213,7 @@ Retaliation is treated as a separate DAP Level 2 offence, independent of the out
 
 ### 5.6 Annual POSH training (mandatory)
 
-Every employee at every layer (L1 through L5), every employment type (full-time, contract, probation, intern), and every vertical completes annual POSH awareness training. The training is delivered per [[annual-posh-training-plan-v1.0]] and:
+Every employee at every layer (L1 through L5), every employment type (full-time, contract, probation, intern), and every vertical completes annual POSH awareness training. The training is delivered per [[annual-posh-training-plan-v1.1]] and:
 
 - Is mandatory and tracked in the employee's HR file.
 - Completion rate is reported in the ICC's annual report.
@@ -259,7 +259,7 @@ The report is filed within the timeline prescribed by the District Officer or by
 
 - [[quintuple-code-of-conduct-v1.0]] — conduct violations and DAP routing
 - [[posh-icc-external-member-brief-v1.0]] — ICC completion track
-- [[annual-posh-training-plan-v1.0]] — training delivery
+- [[annual-posh-training-plan-v1.1]] — training delivery
 - [[grievance-redressal-sop-v1.0]] — non-POSH grievances
 - [[dap-framework-v1.0]] — Disciplinary Action Plan triggered by upheld complaints
 
@@ -278,3 +278,4 @@ The report is filed within the timeline prescribed by the District Officer or by
 | Date | Change |
 |---|---|
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
+| 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |
