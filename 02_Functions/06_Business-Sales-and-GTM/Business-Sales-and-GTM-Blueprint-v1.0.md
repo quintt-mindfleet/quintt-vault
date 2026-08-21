@@ -142,6 +142,8 @@ No dedicated sales hires. No dedicated marketing hires. Sales Lead hire trigger:
 
 **Daily posting goal** is noted as Founder/Akram intent. The formal cadence (which channels, what content categories, how many posts per channel per day/week) is designed in cmopod Sub-domain C5 (Content Operations) and is not locked in this blueprint — it is a child document output.
 
+> Superseded by [[Quintuple-GTM-Spine-v0.1]] — cadence and cross-product sequencing now governed there, Content-Operations-Playbook-v1.0 retired before authoring, mandate absorbed.
+
 ### 2.3 Revenue Pipeline State
 
 | Stream | Status | Volume in Pipeline | First Revenue Estimate |
@@ -527,6 +529,8 @@ The Academy pricing page is live (Tier 1, 2, 3 visible). Audit items:
 **Social channels — posting cadence framework.**
 
 All major channels exist. Daily posting is the aspiration. The [[Content-Operations-Playbook-v1.0]] (P1 child) locks the formal cadence. This sub-domain establishes the infrastructure and standards; Content Operations (C5) governs the ongoing execution.
+
+> Superseded by [[Quintuple-GTM-Spine-v0.1]] — cadence and cross-product sequencing now governed there, Content-Operations-Playbook-v1.0 retired before authoring, mandate absorbed.
 
 Channel roles and infrastructure requirements:
 
