@@ -12,9 +12,9 @@ designation: Junior Engineer
 layer: L5 — Scholar
 persona_track: ctopod
 reporting_to: Manoprathaban S, Engineering Architect (L3)
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 classification: Hybrid
-access: Sharmila + Founder + Manoprathaban S + named individuals only
+access: Founder + Manoprathaban S + named individuals only (Sharmila removed 2026-08-21 — pre-governance verbal engagement corrected)
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§6.5 — Scholars Layer | §4 — The Quintuple Five"
 persona_routing:
@@ -152,3 +152,9 @@ IP: All engineering work product created within the scope of this role belongs t
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Junior Engineer Role Charter authored per HR Foundation Blueprint v1.2 §6.5. Covers both Hemalatha T (L5.2 confirmed) and Hariharan Rajesh (L5.1 in transition). Individual KRAs set by Mano per kra-framework-v1.0. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

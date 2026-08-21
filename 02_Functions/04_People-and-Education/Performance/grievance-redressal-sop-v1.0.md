@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -194,3 +194,9 @@ All grievance records are retained for 7 years. Access is restricted to Sharmila
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Grievance Redressal SOP authored per HR Foundation Blueprint v1.2 §15.6 and §15.7. Four-stage graduated process, conflict resolution protocol, anti-retaliation protection, documentation requirements. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

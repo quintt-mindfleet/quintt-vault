@@ -5,7 +5,7 @@ status: locked
 version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§4 — The Quintuple Five | §9 — Talent Acquisition | §10 — Compensation"
@@ -91,3 +91,9 @@ Per [[leave-policy-v1.0]], [[quintuple-code-of-conduct-v1.0]], and [[quintuple-p
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial L4 Practitioner Offer Letter Template authored per HR Foundation Blueprint v1.2. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

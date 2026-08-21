@@ -10,7 +10,7 @@ designation: Engineering Architect
 layer: L3 — Builder
 persona_track: ctopod
 reporting_to: Anand Ganesan, Founder & MD
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 classification: Hybrid
 access: Founder + Manoprathaban S only (Sharmila removed 2026-08-21 — pre-governance verbal engagement corrected)
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -134,3 +134,4 @@ IP: All work product created within the scope of this role belongs to Quintuple 
 |---|---|
 | 2026-08-21 | ACL correction — `access:` field drops departed name (pre-governance verbal engagement corrected). |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the above edit (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

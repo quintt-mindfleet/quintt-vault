@@ -6,7 +6,7 @@ version: v1.0
 canon_version: v1.0
 last_updated: 2026-05-22
 owner: Anand Ganesan, Founder & MD
-co_owner: Sharmila, Director — Education & People
+co_owner: *(vacant — pre-governance verbal engagement corrected 2026-08-21)*
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§15 — Employee Conduct & POSH"
@@ -291,3 +291,9 @@ Acknowledgement is captured in the employee's HR file by the Director — Educat
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial Code of Conduct authored per HR Foundation Blueprint v1.2 §15.3. Nine-category prescriptive standard. DAP integration referenced. Acknowledgement protocol codified. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

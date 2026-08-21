@@ -5,7 +5,7 @@ status: locked
 version: v1.1
 canon_version: v1.1
 last_updated: 2026-05-22
-owner: Sharmila, Director — Education & People
+owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 co_owner: Anand Ganesan, Founder & MD
 classification: Hybrid
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
@@ -214,3 +214,9 @@ Final settlement of all leave encashment is processed within 30 days of last wor
 |---|---|---|---|
 | v1.1 | 2026-05-22 | §5.1 table amended: Compensatory Off row added. §5.6 new sub-section added: Comp-Off administration protocol. Amendment flagged in Batch 3 (2026-05-22) and applied in Batch 9. | Cowork per Founder direction |
 | v1.0 | 2026-05-22 | Initial Leave Policy authored per HR Foundation Blueprint v1.2 §16.5.2. Full leave structure, approval authority, LWP, and encashment provisions. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |
