@@ -162,7 +162,7 @@ Per [[Canonical-Facts-v2026-05]] §3:
 
 **Cap table discipline note:** The Cap-Table-Registry-v1.0.md (P1 child of this Blueprint) is a **Closed IP** document. Access: Founder only + any appointed legal/financial advisor under NDA. The table above is the summary that may appear in this Hybrid IP blueprint. The detailed registry (share certificate numbers, SH-1 entries, transfer records) lives in the Closed IP document only.
 
-**Critical action:** Akram's equity execution must be completed before any investor conversation is initiated. An incomplete cap table is not a minor administrative gap — it is a diligence red flag that suggests Quintuple's own co-founder equity is not settled. Resolution is a P0 item owned by the Founder + [[legalpod]] (instrument execution).
+**STATUS: MOOT — 2026-08-21.** No equity instrument ever existed for Akram Khan: the engagement was pre-governance, verbal, and experimental — nothing was executed, no shares issued or resolved, no SHA/board resolution/SH-1/MGT-14/PAS-3 ever filed. There is no cap-table entry to reverse and no dilution to unwind. Former critical action (equity execution before investor conversations) is void — factual correction of erroneous canon, not a termination event. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 2.4 Revenue Architecture at Lock Date
 
@@ -390,7 +390,7 @@ When masterpod requires financial intelligence for a strategic decision (e.g., v
 
 Current state: AG 95%, Anu 5% (family member). This is the founding cap table. Two pending changes are not yet reflected in any vault document or statutory record:
 
-1. **Akram's equity execution** — Akram Khan (Co-Founder & CBO) holds no recorded equity at lock date. The execution of his co-founder equity is a pending event. Until this is executed — through a proper SHA (Shareholders' Agreement), board resolution, Form SH-1 issuance, and MGT-14/PAS-3 ROC filing — Akram's involvement as a named co-founder without recorded equity creates an ambiguity that investors will flag immediately. This is a **P0 action item** owned by the Founder + [[legalpod]]. Finance tracks the cap table state; legalpod executes the instruments.
+1. **Akram's equity execution** — **STATUS: MOOT — 2026-08-21.** No instrument ever existed: pre-governance verbal engagement only, nothing executed, no shares issued or resolved, no SHA/board resolution/Form SH-1/MGT-14/PAS-3 ever filed. No cap-table entry ever existed; no dilution reversal needed. Former P0 driver void. CS appointment brief re-scoped accordingly: the original driver (Akram SHA timeline) never applied, but ESOP structuring and general statutory catch-up remain valid reasons to proceed with CS appointment. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 2. **ESOP structure** — No ESOP plan exists at lock date. The structure (pool size, vesting schedule, option price basis) is a strategic decision for the Founder. Once decided, legalpod executes the ESOP scheme under Companies Act 2013 §62(1)(b). Finance models the dilution impact on the cap table.
 
@@ -778,3 +778,9 @@ require Founder explicit approval. No financial action executes autonomously.
 *When any child conflicts with this Blueprint, this Blueprint wins. Children re-align.*
 *Cap table detail lives in the Closed IP [[Cap-Table-Registry-v1.0]] only — not in this document.*
 *Four P0 child documents are immediate statutory actions, independent of the persona build sequence.*
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-08-21 | Akram equity-execution P0 action item marked MOOT (§2.2 critical action + §5 capital-events item 1): no instrument ever existed — pre-governance verbal engagement only; erroneous canon factually corrected, not a termination. CS-appointment brief re-scoped (ESOP + statutory catch-up remain valid drivers). See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
