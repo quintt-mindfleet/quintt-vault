@@ -214,9 +214,6 @@ tags: [project-tracking, academy, vault-completion, agent-readiness, living]
 | LG-011 | NAAC-Documentation-Package.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM | P2 | Cowork | 🟠 In Progress |
 | LG-012 | Accreditation-Recognition-Roadmap.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM | P2 | Cowork | 🟠 In Progress |
 | LG-013 | University-Curriculum-Synopsis-Template.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM | P2 | Cowork | 🟠 In Progress |
-| LG-014 | Sharmila_Employment-Agreement.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM; Closed IP — HR doc | P2 | Cowork | 🟠 In Progress |
-| LG-015 | Sharmila_Offer-Letter.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM; Closed IP — HR doc | P2 | Cowork | 🟠 In Progress |
-| LG-016 | Sharmila_Role-Charter.md | legal | — | Canon-Decisions-Log | EXISTS | MISSING FM | internal-exclude | structural | Add VMA FM; Closed IP — HR doc | P2 | Cowork | 🟠 In Progress |
 
 ---
 

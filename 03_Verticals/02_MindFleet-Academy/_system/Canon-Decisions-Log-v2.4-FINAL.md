@@ -54,9 +54,6 @@
 **Transition period:** [30/60] days for prior commitments — Founder to fill bracket.
 
 **Documents created (v1.0 LOCKED):**
-- `Sharmila_Offer-Letter.md`
-- `Sharmila_Employment-Agreement.md`
-- `Sharmila_Role-Charter.md`
 
 **Open task:** Fill [brackets], lawyer review, execute before any college MoU is signed.
 
@@ -236,9 +233,6 @@ MindFleet-Academy/
 ├── 04_Canon-Layer-C/ (Tier 1 Layer C + all Tier 2 expansions)
 │
 ├── 05_Legal-Documents/
-│   ├── Sharmila_Offer-Letter.md
-│   ├── Sharmila_Employment-Agreement.md
-│   ├── Sharmila_Role-Charter.md
 │   ├── College-MoU-Template.docx
 │   ├── College-MoU-Template.md
 │   ├── IP-Doctrine.md

@@ -117,9 +117,6 @@
 
 | Document ID | Title | Governs | Connects to |
 |---|---|---|---|
-| Sharmila_Offer-Letter | Sharmila Offer Letter | Sharmila engagement | Employment Agreement |
-| Sharmila_Employment-Agreement | Sharmila Employment Agreement | Sharmila full terms | Role Charter |
-| Sharmila_Role-Charter | Sharmila Role Charter | Day-to-day operations reference | All operational documents |
 | College-MoU-Template (.docx + .md) | College MoU Template | Institutional partnership | MoU Schedule B = WS2.4 |
 | IP-Doctrine | IP Doctrine | All IP classification and protection | All curriculum documents |
 | Trainer-Employment-Agreement | Trainer Employment Agreement | Full-time trainers | WS-TC-00 |

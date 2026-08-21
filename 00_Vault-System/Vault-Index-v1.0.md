@@ -302,9 +302,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | IP-Doctrine.md | — | — | — | — | — | no-frontmatter |
 | NAAC-Documentation-Package.md | — | — | — | — | — | no-frontmatter |
 | Referral-Partner-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| Sharmila_Employment-Agreement.md | — | — | — | — | — | no-frontmatter |
-| Sharmila_Offer-Letter.md | — | — | — | — | — | no-frontmatter |
-| Sharmila_Role-Charter.md | — | — | — | — | — | no-frontmatter |
 | Student-Enrolment-Terms-Privacy-Notice.md | — | — | — | — | — | no-frontmatter |
 | Tier3-Internship-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
 | Trainer-Contractor-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
@@ -775,9 +772,6 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/IP-Doctrine.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/NAAC-Documentation-Package.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Referral-Partner-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Sharmila_Employment-Agreement.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Sharmila_Offer-Letter.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Sharmila_Role-Charter.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Student-Enrolment-Terms-Privacy-Notice.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Tier3-Internship-Agreement-Template.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Contractor-Agreement-Template.md | no-frontmatter |
