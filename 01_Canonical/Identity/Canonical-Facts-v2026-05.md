@@ -2,9 +2,9 @@
 title: Canonical Facts — May 2026
 type: canonical-facts
 status: living
-version: v1.1.2
-canon_version: v1.1.2
-last_updated: 2026-06-02
+version: v1.1.3
+canon_version: v1.1.3
+last_updated: 2026-08-21
 supersedes: AG-Second-Brain/business/* (4 stale files, April 2026) ; any conflicting capital figures in identity docs
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -143,7 +143,7 @@ The Quintuple Five Values: **Governance-First · Architect Mindset · Practition
 |---|---|---|---|
 | Distributor OS | **Live · Phase 1 complete · Phase 2 in dev** | Governed by Thaarai (coopod). Flagship deployed vertical. See §7.1 for current state. | ✅ VERIFIED |
 | — Tenant 1: MYLK Factory | **Disengaged (former tenant)** | Founding deployment case. Relationship ended by Quintuple's choice. See subsection below. | ✅ VERIFIED |
-| MindFleet Academy | Active — **Primary Revenue Vehicle** | Education vertical; Sharmila lead. Cohort 1 commencing July 2026. See §7.2. | ✅ VERIFIED |
+| MindFleet Academy | Active — **Primary Revenue Vehicle** | Education vertical; Sharmila lead. Self-paced, no fixed cohort (see §7.2). See §7.2. | ✅ VERIFIED |
 | Pharma-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
 | Logistics-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
 | Collections-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
@@ -208,15 +208,9 @@ MindFleet Academy is the primary revenue vehicle at this stage. Distributor OS r
 
 | Field | State |
 |---|---|
-| Programme | AI Governance Foundations — 75 hours, 25 sessions, 60 days |
-| Format | Live online, 3 sessions/week × 3 hours |
-| Cohort 1 pricing | ₹10,000 early bird (ex-GST) |
-| Full pricing (Cohort 2 onward) | ₹40,000 |
-| Batch size | 45–50 students maximum |
-| Commencement | First week of July 2026 |
-| Pipeline | 20+ students about to enroll |
-| Certification | MindFleet Academy Certificate in AI Governance Foundations (Quintuple-issued) |
-| Builder Cohort | Top 10–15% (~5–7 students) invited to Tier 3 per cohort |
+| Programme | AI Governance Foundations — 75 hours, 25 sessions, self-paced |
+| Platform access | Free |
+| Full commercial detail | See [[Academy-B2C-Commercial-State-v0.1]] (02_Functions/06_Business-Sales-and-GTM/) — periodically-synced snapshot, not the live register. That document is the source of truth for pricing, traction, and offer structure. |
 
 ---
 
@@ -291,6 +285,7 @@ The 🟡 TBC fields above, consolidated:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1.3 | 2026-08-21 | Corrected §7.2 (stale 60-day/₹10k-EB/₹40k-full cohort model → self-paced/free-platform/live-register-pointer); fixed line-146 contradiction in same pass. Executed under explicit, logged Founder override of standing masterpod-exclusive canon-write gate (exception, not policy change). Source: Founder-confirmed 2026-08-21 session. | Chief Product Architect (AI) via Growth & Narrative, Founder override |
 | v1.1.2 | 2026-06-02 | §2 Platform & Category: added Governance Cycle row — canonical 5-stage fact (Draft / Approve / Execute & Monitor / Audit / Learn), operational rendering note (Execute/Monitor split and Rollback surfaced = finer granularity, not competing count), wikilink to G2 canon. Frontmatter: version v1.1.1 → v1.1.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.1.1 | 2026-05-25 | Three internal consistency patches: (1) §3 capital table TBC row updated with ₹16Cr floor reference; (2) §12 Open Items pre-money item updated; (3) §11 Milestones 2026-05-25 entry added with five canonical locks. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.1 | 2026-05-25 | Five material amendments: (1) MYLK Factory origin story and disengagement canonical framing added; (2) Distributor OS status updated — Phase 1 complete, Phase 2 July 2026, 18+ pipeline, subscription pricing locked; (3) Academy confirmed as primary revenue vehicle with Cohort 1 details; (4) Pre-Series A capital discipline locked (≤20% dilution, ≤₹4Cr, ₹16Cr pre-money floor); (5) Pipeline revenue potential calculated at Command tier (₹54L–₹1.08Cr ARR range). All changes authorised by Founder 2026-05-25. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
