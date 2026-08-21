@@ -22,3 +22,6 @@
 
 # Local vault-census toolkit + generated outputs (not vault content)
 _CENSUS/
+
+# Local legal-hold folder — law-firm reference only, never vault content
+_Legal-Hold/
