@@ -9,7 +9,7 @@ date: 2026-05-30
 phase1_window: 2–3 weeks
 related:
   - MindFleet Academy LMS research report (reference architecture + tech landscape)
-  - MindFleet-Academy-B2C-Sprint-15Day.md
+  - MindFleet-Academy-B2C-Sprint-15Day-v1.0-superseded-2026-08-21.md
   - MindFleet-Academy-Website-Build-Scope-v1_0.md
   - Academy vault (curriculum canon, 810-question assessment bank, frameworks)
 ---

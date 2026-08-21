@@ -382,8 +382,8 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Design-System.md | — | Living | v0.2 | — | — | non-canonical-status |
 | MindFleet-Academy-Narrative-Doctrine-v1.0.md | playbook | living | v1.0 | 2026-06-12 | Hybrid IP |  |
 | Academy-Platform-Master-KB-v1.0.md | vertical-kb | living | v1.0.1 | 2026-06-02 | Hybrid IP |  |
-| MindFleet-Academy-B2C-Blueprint-6Month.md | — | Ready for execution | v1.0 | — | — | non-canonical-status |
-| MindFleet-Academy-B2C-Sprint-15Day.md | — | Ready for execution | v1.0 | — | — | non-canonical-status |
+| MindFleet-Academy-B2C-Blueprint-6Month.md | — | superseded | v1.0 | — | — |  |
+| MindFleet-Academy-B2C-Sprint-15Day.md | — | superseded | v1.0 | — | — |  |
 | MindFleet-Academy-Platform-Blueprint.md | — | Foundation document — seed for the dedicated platform project | v1.0 | — | — | non-canonical-status |
 | academy-platform-research-report-v1.0.md | — | — | — | — | — | no-frontmatter |
 | pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |

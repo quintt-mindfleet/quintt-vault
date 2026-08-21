@@ -1,7 +1,8 @@
 ---
 title: MindFleet Academy — B2C Scaling Blueprint (6 Months → 5,000)
 version: v1.0
-status: Ready for execution
+status: superseded
+superseded_by: "[[Academy-B2C-Commercial-State-v0.1]]"
 owner: Anand Ganesan (Founder & MD, Quintuple Technology Private Limited)
 education_lead: Sharmila
 audience: Education Lead, Content team, Paid-ads operators, Founder
@@ -9,7 +10,7 @@ date: 2026-05-30
 horizon: Month 1–6 — builds on the 15-day sprint
 goal: 5,000 paid Foundations enrolments cumulative in 6 months
 related:
-  - MindFleet-Academy-B2C-Sprint-15Day.md
+  - MindFleet-Academy-B2C-Sprint-15Day-v1.0-superseded-2026-08-21.md
   - MindFleet-Academy-Website-Build-Scope-v1_0.md
 ---
 
@@ -179,3 +180,11 @@ The B2C number exists to open the B2B door. From day 20–25 (separate workstrea
 ---
 
 *End v1.0. This blueprint is contingent on the sprint validating its assumptions in Month 1 — update the model with real CAC/CVR after Day 15 before committing the ₹5L wave.*
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.1 | 2026-08-21 | Superseded — priced/structured against a ₹2,000 self-paced offer and 60-day live-cohort format that were never the live offer; programme is self-paced under current commercial state. Retained as reusable GTM raw material (funnel math, channel architecture, hook system), not as active plan. | Chief Product Architect (AI) |
