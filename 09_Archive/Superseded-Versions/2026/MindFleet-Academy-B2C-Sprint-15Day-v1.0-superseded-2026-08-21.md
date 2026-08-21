@@ -1,6 +1,6 @@
 ---
 title: MindFleet Academy — B2C Acquisition Sprint (15 Days)
-version: v1.0
+version: v1.1
 status: superseded
 superseded_by: "[[Academy-B2C-Commercial-State-v0.1]]"
 owner: Anand Ganesan (Founder & MD, Quintuple Technology Private Limited)

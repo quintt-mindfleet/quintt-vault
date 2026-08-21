@@ -143,7 +143,7 @@ The Quintuple Five Values: **Governance-First · Architect Mindset · Practition
 |---|---|---|---|
 | Distributor OS | **Live · Phase 1 complete · Phase 2 in dev** | Governed by Thaarai (coopod). Flagship deployed vertical. See §7.1 for current state. | ✅ VERIFIED |
 | — Tenant 1: MYLK Factory | **Disengaged (former tenant)** | Founding deployment case. Relationship ended by Quintuple's choice. See subsection below. | ✅ VERIFIED |
-| MindFleet Academy | Active — **Primary Revenue Vehicle** | Education vertical; Sharmila lead. Self-paced, no fixed cohort (see §7.2). See §7.2. | ✅ VERIFIED |
+| MindFleet Academy | Active — **Primary Revenue Vehicle** | Education vertical; Sharmila lead. Self-paced, no fixed cohort (see §7.2). | ✅ VERIFIED |
 | Pharma-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
 | Logistics-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
 | Collections-OS | Planned | Folder reserved. | ✅ VERIFIED (planned) |
@@ -202,7 +202,7 @@ MYLK Factory is the founding deployment case for Distributor OS. The engagement 
 
 **Multi-tenant isolation note:** All 18+ pipeline clients operate in the same product category and geography. Each client's data, workflows, and intelligence are fully isolated within the multi-tenant architecture. No client's operational intelligence is accessible to or shared with any other client.
 
-### 7.2 MindFleet Academy — Primary Revenue Vehicle (as of 2026-05-25)
+### 7.2 MindFleet Academy — Primary Revenue Vehicle (as of 2026-08-21)
 
 MindFleet Academy is the primary revenue vehicle at this stage. Distributor OS revenue is gated on Phase 2 completion (July 2026). Academy generates near-term cash flow that sustains operations through the Phase 2 build.
 
@@ -285,6 +285,7 @@ The 🟡 TBC fields above, consolidated:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1.4 | 2026-08-21 | Cleanup pass: dropped redundant trailing §7.2 pointer on line 146; refreshed §7.2 heading date to 2026-08-21. No substantive content change. | Chief Product Architect (AI) via Growth & Narrative, Founder instruction |
 | v1.1.3 | 2026-08-21 | Corrected §7.2 (stale 60-day/₹10k-EB/₹40k-full cohort model → self-paced/free-platform/live-register-pointer); fixed line-146 contradiction in same pass. Executed under explicit, logged Founder override of standing masterpod-exclusive canon-write gate (exception, not policy change). Source: Founder-confirmed 2026-08-21 session. | Chief Product Architect (AI) via Growth & Narrative, Founder override |
 | v1.1.2 | 2026-06-02 | §2 Platform & Category: added Governance Cycle row — canonical 5-stage fact (Draft / Approve / Execute & Monitor / Audit / Learn), operational rendering note (Execute/Monitor split and Rollback surfaced = finer granularity, not competing count), wikilink to G2 canon. Frontmatter: version v1.1.1 → v1.1.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.1.1 | 2026-05-25 | Three internal consistency patches: (1) §3 capital table TBC row updated with ₹16Cr floor reference; (2) §12 Open Items pre-money item updated; (3) §11 Milestones 2026-05-25 entry added with five canonical locks. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
