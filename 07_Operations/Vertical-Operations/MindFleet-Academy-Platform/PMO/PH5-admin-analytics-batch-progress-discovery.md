@@ -182,3 +182,16 @@ All three branches were pushed to GitHub. Deployment requires controlled applica
 ### Remaining release gates
 
 Before production enablement, verify the exact migration results, authenticated preview access for Lessons 1–2, `402` content exclusion for Lesson 3+, active-enrollment access for later lessons, cross-tenant policy isolation, progress sync for preview learners, structured activity rendering, mobile accessibility, and curriculum QA sign-off for the learner editions.
+
+
+## Release correction: Migration 0041 SQL defect — 2026-08-24
+
+The first controlled deployment attempt for the free-preview/self-paced release was correctly halted. Migration `0040_lesson_preview_access_policy.sql` applied and was verified in production. Migration `0041_self_paced_tier1_sessions_01_02.sql` failed before completion because each `UPDATE public.lessons` statement omitted two closing parentheses for the nested `jsonb_build_array(...)` and outer `jsonb_build_object(...)` expressions. PostgreSQL returned `syntax error at or near WHERE` and Supabase transaction handling rolled the migration back; `0041` is not recorded and `lessons.learner_content` remains absent in production.
+
+The defect was reproduced locally with PostgreSQL parser behavior and confirmed by static parenthesis analysis. The approved API and frontend SHAs were not deployed because the mandatory migration gate failed. Production remains on API v21 and frontend v27; migration `0040` is inert until the new API ships.
+
+The platform migration was corrected by adding the missing closers to both statements and adding `scripts/check_migration_0041.py` for static balance validation. The corrected platform branch remains isolated and was pushed with the new SHA:
+
+- Platform: `feat/free-preview-self-paced-sessions` — `77c67c8ccdfcad65176f78afd9481f817f5fcbd4`
+
+The API and frontend branch SHAs remain unchanged and are valid only after the corrected migration passes the release pipeline. OpenCode must restart from exact-SHA verification, run the complete API test suite, apply `0041` through `supabase db push`, verify the column and seeded learner content, then deploy API and frontend in order. The release remains **REJECTED / NOT DEPLOYED** until that rerun is accepted.
