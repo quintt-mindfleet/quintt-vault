@@ -195,3 +195,16 @@ The platform migration was corrected by adding the missing closers to both state
 - Platform: `feat/free-preview-self-paced-sessions` — `77c67c8ccdfcad65176f78afd9481f817f5fcbd4`
 
 The API and frontend branch SHAs remain unchanged and are valid only after the corrected migration passes the release pipeline. OpenCode must restart from exact-SHA verification, run the complete API test suite, apply `0041` through `supabase db push`, verify the column and seeded learner content, then deploy API and frontend in order. The release remains **REJECTED / NOT DEPLOYED** until that rerun is accepted.
+
+
+## Release correction 2: JSONB argument parity — 2026-08-24
+
+The first migration correction balanced parentheses but exposed a second defect during real PostgreSQL execution: the added closing parentheses were placed at the end of each UPDATE rather than at the nested activity boundaries. PostgreSQL then reported `jsonb_build_object(): argument list must have even number of elements`.
+
+The migration was corrected again by closing the nested `fields`/activity JSONB expressions at the activity boundaries and retaining only the proper closing of the outer `segments` array and frontmatter object at statement end. Static checks now confirm balanced statements and even key/value argument counts for every `jsonb_build_object` call.
+
+Updated platform branch:
+
+- `feat/free-preview-self-paced-sessions` — `81c2e1f2f470378037197cdc05df7155c623f954`
+
+This is the new required platform SHA for the next deployment rerun. API `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a` and frontend `936cade42f64210e60a5f84bf745e3c8d62a9d71` remain unchanged and were not deployed. Production state remains: migration `0040` applied, migration `0041` absent and rolled back, API/frontend on existing releases.
