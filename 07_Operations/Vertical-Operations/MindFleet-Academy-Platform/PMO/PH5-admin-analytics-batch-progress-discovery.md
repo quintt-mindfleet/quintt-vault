@@ -147,3 +147,38 @@ Implementation SHAs:
 - Platform `feat/admin-capacity-observability`: `210ab834b36c4c194b4ca94b9c22725282f1a89c`
 
 Deployment remains gated: apply migration 0039 first, deploy API, verify admin summary/history and benchmark ingestion, then deploy frontend. Production deployment is not performed by this implementation step.
+
+
+## Follow-up: Free Preview and Self-Paced Learner Edition — 2026-08-24
+
+### Approved product policy
+
+The first two Tier 1 lessons of the AI Governance Programme are authenticated free previews. Lesson 3 onward requires an active enrollment. The API remains authoritative; anonymous access is not introduced. This policy is implemented through explicit module access policy rows rather than a permanent lesson-sequence hardcode.
+
+### Platform implementation
+
+Migration `0040_lesson_preview_access_policy.sql` adds `public.module_access_policies` with tenant-safe RLS, an explicit `preview_lesson_count`, and active-enrollment enforcement after the preview boundary. The current seeded tenant's Tier 1 module is configured with `preview_lesson_count = 2`; Tier 2 is configured with zero preview lessons. Migration `0041_self_paced_tier1_sessions_01_02.sql` adds nullable `lessons.learner_content` and replaces the learner payload for Sessions 1–2 with self-paced editions while preserving the original facilitator content in `lessons.content` for provenance and future live cohorts.
+
+### API implementation
+
+The lesson endpoint now evaluates preview policy and active enrollment server-side. Preview lessons return sanitized lesson content with access metadata; locked lessons return structured `402 PAYMENT_REQUIRED` without content. Module detail responses include learner-specific preview and lock metadata for each lesson. The API prefers `learner_content` when available and falls back to canonical `content`.
+
+### Frontend implementation
+
+The module screen displays `Free preview` and `Enrol to unlock` states. Locked lessons are non-navigable from the module list. The lesson player presents a clear enrolment CTA at the preview boundary. The lesson parser now supports typed activity schemas, and the activity renderer supports guided select, short-text, textarea, checklist, classification, reflection, and multi-part response fields. Sessions 1–2 activity prompts now state what the learner must enter and distinguish individual practice from classroom facilitation.
+
+### Validation
+
+API build, frontend typecheck, frontend build, route generation, and diff checks passed. The API test suite was attempted; four environment-dependent suites were blocked because the sandbox does not contain the required production/test environment variables, while seven tests passed. No production deployment occurred.
+
+### Isolated branches and exact SHAs
+
+- API: `feat/free-preview-self-paced-sessions` — `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a`
+- Frontend: `feat/free-preview-self-paced-sessions` — `936cade42f64210e60a5f84bf745e3c8d62a9d71`
+- Platform: `feat/free-preview-self-paced-sessions` — `2b6d30b76ac3372a0d986118b68741aad4f75e6c`
+
+All three branches were pushed to GitHub. Deployment requires controlled application of migrations `0040` and `0041`, followed by API deployment, frontend deployment, and preview/paywall regression verification.
+
+### Remaining release gates
+
+Before production enablement, verify the exact migration results, authenticated preview access for Lessons 1–2, `402` content exclusion for Lesson 3+, active-enrollment access for later lessons, cross-tenant policy isolation, progress sync for preview learners, structured activity rendering, mobile accessibility, and curriculum QA sign-off for the learner editions.
