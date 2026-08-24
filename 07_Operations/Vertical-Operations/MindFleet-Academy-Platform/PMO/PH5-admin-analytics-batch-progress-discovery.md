@@ -208,3 +208,14 @@ Updated platform branch:
 - `feat/free-preview-self-paced-sessions` — `81c2e1f2f470378037197cdc05df7155c623f954`
 
 This is the new required platform SHA for the next deployment rerun. API `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a` and frontend `936cade42f64210e60a5f84bf745e3c8d62a9d71` remain unchanged and were not deployed. Production state remains: migration `0040` applied, migration `0041` absent and rolled back, API/frontend on existing releases.
+
+
+## Free-preview/self-paced deployment status — migration applied, API release billing-blocked — 2026-08-24
+
+OpenCode rerun passed all pre-production gates. Platform branches and exact SHAs were verified; both static migration checkers passed; the full API suite passed with 7 test files and 49 tests, with integration tests executed and no skips. The migration dry-run listed only `0041_self_paced_tier1_sessions_01_02.sql`.
+
+Migration `0041` was then applied successfully to production and verified. Production now records migrations `0040` and `0041`; `module_access_policies` and `lessons` exist; RLS is enabled on `module_access_policies`; `lessons.learner_content` exists; WS-T1-S01 learner content is 3,942 characters; WS-T1-S02 learner content is 4,819 characters; and preview policy rows are Tier 1 = 2 and Tier 2 = 0.
+
+The API image was built and pushed successfully at API SHA `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a`, image `registry.fly.io/mindfleet-academy-api:2a060839`, digest `sha256:59acad5e5fa82d9e116630cb842cadde814a8c7fa72d8d168da73171abfe001c`. Fly.io refused release creation with HTTP 403 because the account has overdue invoices. No API release was created, no machine changed, and production remains API v21 on the existing image. The frontend was not deployed because API acceptance was correctly gated behind the failed release creation.
+
+Current status: **migration applied; application release BLOCKED by external Fly.io billing; production learner behavior unchanged; no frontend deployment.** Resume by creating the API release from the already staged image after billing is cleared, then execute API acceptance, frontend deployment, frontend acceptance, and preview progress-sync verification. Do not bypass Fly release creation without explicit separate authorization.
