@@ -263,3 +263,19 @@ Release branches:
 | `academy-frontend` | `feat/learner-support` | `f46922fe5694f5e8728937586030cff08d605a3b` |
 
 Validation passed for API direct TypeScript compilation, frontend TypeScript compilation, frontend production build, and migration/diff checks. Production migration application, deployment, authenticated learner submission, admin queue, and synthetic-record neutralization remain deployment gates.
+
+
+## 17. Integrated learner support, SLA analytics, and timed-learning acknowledgement — 2026-08-26
+
+The learner support release now propagates lesson context into support requests. The context includes course, module, lesson, current segment index, and a client-generated learning-attempt correlation identifier. The support page makes the attached context visible before submission. The identifier is operational correlation only, not an authoritative server session.
+
+Admin Analytics now exposes tenant-scoped support operations metrics: open cases, overdue cases, resolved cases, average resolution hours, median resolution hours, and SLA attainment. The response target is 24 hours and the resolution clock is defined as `created_at` to `resolved_at`.
+
+The pre-lesson briefing now requires an explicit timed-learning acknowledgement before the lesson player records `in_progress`. Learners must confirm that they understand the sequence, required responses, and configured timing. The primary action remains disabled until acknowledgement and then reads `I understand — start lesson`.
+
+Release references:
+- API branch `feat/learner-support-api`, commit `43f541b80f2c8a57ce7ff25abada3ece15512ce1`.
+- Frontend branch `feat/learner-support`, commit `f062cdf7858d8fad699934aa3c8ccd20a6c60265`.
+- API and frontend typechecks passed; frontend production build passed.
+- Production deployment requires migration/release sequencing and authenticated smoke tests.
+- Existing access, payment, role, and curriculum records are unchanged.
