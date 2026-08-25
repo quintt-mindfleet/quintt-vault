@@ -424,13 +424,14 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Edu-OS-Build-Sequencing-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
 | Edu-OS-Environment-Config-Deployment-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
 | Edu-OS-Fresh-Build-Guide-v0.1.md | vertical-kb | locked | v0.1.3 | 2026-06-30 | Internal — Authoritative |  |
-| Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1.md | vertical-kb | living | v0.2 | 2026-08-25 | Internal — Authoritative |  |
-| Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.1 | 2026-08-25 | Internal — Authoritative |  |
+| Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1.md | vertical-kb | living | v0.3 | 2026-08-25 | Internal — Authoritative |  |
+| Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.1 | 2026-08-25 | Internal — Authoritative |  |
+| Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.2 | 2026-08-25 | Internal — Authoritative |  |
 | Edu-OS-Frontend-Experiential-Design-Invariants-v0.1.md | vertical-kb | locked | v0.1 | 2026-07-01 | Internal — Authoritative |  |
 | Edu-OS-Lessons-Learned-Register-v0.1.md | vertical-kb | living | v0.17 | 2026-06-29 | Internal — Authoritative |  |
 | Edu-OS-R34-Curriculum-Structured-Format-and-Ingestion-v0.1.md | vertical-kb | locked | v1.0.1 | 2026-06-30 | Internal — Authoritative |  |
 | Edu-OS-Refactor-Plan-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
-| Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md | vertical-kb | living | v1.26 | 2026-08-25 | Internal — Authoritative |  |
+| Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md | vertical-kb | living | v1.27 | 2026-08-25 | Internal — Authoritative |  |
 | Edu-OS-Business-Model-and-Path-to-100Cr-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
 | Edu-OS-Commercial-Risk-Register-v0.1.md | vertical-kb | living | v0.1 | 2026-07-11 | Internal — Authoritative |  |
 | Edu-OS-Competitive-and-Category-Position-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |

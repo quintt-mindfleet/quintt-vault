@@ -2,7 +2,7 @@
 title: "Edu OS — Frontend Rebuild Decision & Implementation Plan"
 type: vertical-kb
 status: living
-version: v0.1
+version: v0.2
 last_updated: 2026-08-25
 owner: Anand Ganesan (Founder & MD)
 engineering_owner: ctopod / Codify Agent
@@ -15,6 +15,7 @@ related:
   - "[[Edu-OS-Build-Sequencing-v0.1]]"
   - "[[Edu-OS-Tech-PMO-and-Execution-Register-v0.1]]"
   - "[[Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1]]"
+  - "[[Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1]]"
   - "[[Edu-OS-Frontend-Experiential-Design-Invariants-v0.1]]"
   - "[[Edu-OS-Refactor-Plan-v0.1]]"
   - "[[Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1]]"
@@ -26,7 +27,7 @@ tags: [edu-os, frontend, rebuild, academy-reference, phase-6, implementation-pla
 
 # Edu OS — Frontend Rebuild Decision & Implementation Plan
 
-> This record makes the current frontend direction durable. It is the execution plan for the EDU OS frontend rebuild and is intentionally separate from curriculum redesign. No implementation decision in this record permits a canonical change, a backend contract rewrite, or a deployment.
+> This record makes the current frontend direction durable. It is the execution plan for the EDU OS frontend rebuild and is intentionally separate from curriculum authoring. Curriculum redesign is now a parallel governed EDU OS workstream recorded in [[Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1]]. No implementation decision in this record permits a canonical change, a backend contract rewrite, or a deployment.
 
 ## 1. Decision
 
@@ -34,7 +35,7 @@ EDU OS will undergo a **controlled frontend presentation and route-composition r
 
 The rebuild preserves the EDU OS system boundary: the frontend consumes governed API contracts; tenant, identity, role, consent, aggregate-only, and audit guarantees remain enforced by the API, platform, and inference layers. The frontend may render governance state, but it must not recreate governance policy in client code.
 
-This decision changes the interpretation of the older Phase-6 wording “migrate/wire/extend of the BUILT shell” into **presentation-layer rebuild plus contract-preserving integration**. It does not change the locked 8-layer architecture, five-repository topology, R39 experiential invariants, EDU OS intelligence line, ADR-P002 authorization model, ADR-P004 institutional-only boundary, or the separate curriculum workstream. R33 and R40 require maintenance reconciliation as execution evidence accumulates; neither is silently treated as updated by this record.
+This decision changes the interpretation of the older Phase-6 wording “migrate/wire/extend of the BUILT shell” into **presentation-layer rebuild plus contract-preserving integration**. It does not change the locked 8-layer architecture, five-repository topology, R39 experiential invariants, EDU OS intelligence line, ADR-P002 authorization model, or ADR-P004 institutional-only boundary. The curriculum rebuild is now a parallel workstream with its own source, authoring, asset, assessment, and ingestion gates; the frontend consumes its stable structured contract rather than authoring content inside the frontend lane. R33 and R40 require maintenance reconciliation as execution evidence accumulates; neither is silently treated as updated by this record.
 
 ## 2. Why this decision is necessary
 
@@ -54,11 +55,11 @@ The current local verification baseline is part of this decision record. The EDU
 | Governance | Render abstention, citations, audit references, consent state, refusal states, escalation, k-floor/aggregate semantics, and credential gates where applicable. |
 | Data grain | Management and government remain aggregate-only. Guardian remains comprehension-only. No behavioural or predictive surfaces may be introduced. |
 | Institutional boundary | No pricing, payment, self-enrollment, self-issued B2C certificate, or Academy self-service assumptions. Institution-provisioned login remains the EDU OS model. |
-| Curriculum | Curriculum content, sequence, pedagogy, source corpus, and ingestion design are out of scope. UI work consumes existing/frozen seams only. |
+| Curriculum | Curriculum authoring and source transformation are governed by the separate curriculum rebuild plan. Frontend work consumes the stable structured contract and may not invent curriculum content or silently change source/assessment semantics. |
 | Deployment | No Fly.io, Cloudflare, hosted API, hosted database, or production deployment in this workstream. Local build and rendered verification only. |
 | Design workflow | OpenCode/Codify creates structure, route composition, contracts, wiring, and tests first. Visual polish is applied only to structured surfaces. |
 | Change discipline | Locked canon is not edited here. Any required canonical change becomes a proposal to Strategy. Function-local and active vertical execution records may be updated directly under assert-gated discipline. |
-| Verification | Build, typecheck, browser rendering, API contract, and database/security proof are separate gates. A green build does not substitute for rendered or hosted proof. |
+| Verification | Build, typecheck, browser rendering, API contract, and database/security proof are separate gates. A green build does not substitute for rendered or hosted proof. Curriculum contract and content QA are separate gates. |
 
 ## 4. Target frontend architecture
 
@@ -210,6 +211,7 @@ The next durable record after this plan is the Packet-0 baseline manifest. It mu
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.2 | 2026-08-25 | **Scope reconciliation.** Curriculum redesign is now an active parallel governed workstream, linked to the durable curriculum rebuild plan. The frontend lane remains responsible for rendering the stable structured curriculum contract, not authoring or silently changing curriculum content. | Brain / ctopod with Founder direction |
 | v0.1 | 2026-08-25 | Initial durable decision and implementation plan. Records single-repo controlled frontend rebuild; Academy as experience reference only; preservation of EDU OS institutional capabilities and governance boundaries; curriculum and deployment exclusions; packetized implementation sequence; surface disposition matrix; assertions, gates, ownership, and Packet-0 next action. | Brain / ctopod with Founder direction |
 
 *This record is an execution plan. It does not authorize code or deployment by itself; each packet requires its own discovery, assertions, commit, verification, and push.*
