@@ -224,7 +224,7 @@ Release branches:
 
 | Repository | Branch | Commit |
 |---|---|---|
-| `academy-platform` | `feat/entitlement-ledger` | `de6fc bde3de88f0e1c325a2b40b3d493485f1478` |
+| `academy-platform` | `feat/entitlement-ledger` | `de6fcbde3de88f0e1c325a2b40b3d493485f1478` |
 | `academy-api` | `feat/entitlement-classification-api` | `dec164247b25c0a0dba07605be78028282e6ec87` |
 | `academy-frontend` | `feat/entitlement-operations-console` | `aab4f45614827ecc5f5ef1e648224768d910e90a` |
 
