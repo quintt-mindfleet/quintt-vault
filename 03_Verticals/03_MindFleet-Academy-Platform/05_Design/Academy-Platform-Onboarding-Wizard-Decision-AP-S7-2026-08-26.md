@@ -1,0 +1,109 @@
+---
+title: "Academy Platform — First-Run Role-Based Onboarding Wizard Decision (AP-S7)"
+status: "approved / implementation in progress"
+date: 2026-08-26
+owner: "Quintuple Technology / MindFleet Academy"
+tags: [academy-platform, onboarding, frontend, profile, authentication, role-based, railway, production-hardening]
+---
+
+# Academy Platform — First-Run Role-Based Onboarding Wizard Decision
+
+## 1. Decision summary
+
+MindFleet Academy will treat onboarding as a **first-run identity and learning-context wizard**, not as an account-registration form. Any authenticated user without a persisted profile must be routed to `/onboarding` before entering Dashboard or another protected application surface.
+
+The experience is approved as a two-stage model:
+
+1. **Minimum activation:** primary persona, role context, and learning intent.
+2. **Role enrichment:** institution/company context, industry or management context, and optional LinkedIn profile.
+
+The first release remains consent-gated for the governed learning record. Existing authentication, consent, enrollment, and profile API semantics are preserved except for additive role-specific profile fields.
+
+## 2. Production issue addressed
+
+The previous authentication flow routed password sign-ins and OAuth callbacks directly to Dashboard. This allowed an authenticated user with no `profiles` row to enter the application. Dashboard then requested `GET /v1/profile`, received `404 Profile not found`, and displayed a profile failure state.
+
+The approved remediation is:
+
+| Condition | Required behavior |
+|---|---|
+| Profile exists | Route to Dashboard or the requested protected destination |
+| Profile endpoint returns 404 | Route to `/onboarding` |
+| Session is invalid | Route to `/auth` |
+| Network or 5xx failure | Show retryable verification error; do not misclassify as onboarding |
+
+The guard must apply consistently to password sign-in, OAuth callback return, and an already-authenticated visit to `/auth`.
+
+## 3. Approved persona taxonomy
+
+The primary persona is a current operating context and can be changed later from Profile/Preferences. It is not intended to be a permanent identity label.
+
+| Persona | Role-specific capture |
+|---|---|
+| Student or learner | Institution type, institution, course/programme, current year |
+| Working professional | Company, current role, industry, management level, optional LinkedIn |
+| Job-seeker or career switcher | Target role/field, target industry, experience band, optional LinkedIn |
+| Educator or organisational lead | Organisation type, organisation name, role, learner/team scope |
+| Investor or ecosystem partner | Firm/organisation, role, primary interest, optional LinkedIn |
+
+The wizard minimizes free typing. Controlled selections are preferred for industries, role families, management level, experience band, institution type, organisation type, year, team scope, and interest area. Organisation and institution names remain text fields because no reliable bounded taxonomy exists for them.
+
+## 4. Additive profile contract
+
+The profile record stores onboarding context in the existing JSONB `onboarding_data` structure. The following fields were added additively to the API schema and whitelist; no database migration is required for the JSONB storage model:
+
+`institution_type`, `company`, `management_level`, `experience_band`, and `linkedin_url`.
+
+`linkedin_url` is optional and validated as a URL when supplied. It must not be mandatory because forcing external-profile disclosure can reduce completion and create unnecessary privacy friction.
+
+Existing fields retained and reused include `institution`, `stream`, `degree`, `year`, `role`, `role_type`, `industry`, `target_role`, `timeline`, `team_size`, `draw`, `primary_goal`, and `domains`.
+
+## 5. Experience and design rules
+
+The wizard extends the Academy’s approved institutional design language: IBM Plex or the approved institutional type family, graphite/ink foundation, warm yellow accent, restrained governance green, tutor violet, low-contrast Möbius-inspired orbital forms, and controlled glow effects.
+
+The interaction model is one decision per screen, with visible `Step X of Y`, a persistent progress rail on desktop, a compact progress header on mobile, large keyboard-reachable option cards, explicit focus states, reduced-motion support, and no reliance on color alone. The visual motif must remain subordinate to text legibility and contrast.
+
+The completion screen must show a reviewable profile summary and explain that the information is used to personalize learning context. Users must be told that role enrichment can be updated later.
+
+## 6. Repository changes approved
+
+### academy-frontend
+
+- Route authenticated users with a missing profile to `/onboarding` from password sign-in, OAuth return, and existing authenticated `/auth` visits.
+- Extend the existing wizard persona configuration to support the approved persona taxonomy.
+- Add selection-first role-specific fields and optional LinkedIn capture.
+- Add persona descriptions to the accessible option rows.
+- Mirror the additive profile request fields in the typed API client.
+
+### academy-api
+
+- Extend the strict profile schema with the additive role-specific fields.
+- Extend the profile onboarding-data whitelist so those fields persist through `PUT /v1/profile`.
+- No unrelated endpoint, authentication, payment, curriculum, or lesson logic is changed.
+
+## 7. Deployment boundary
+
+These changes are implementation work only until validation is complete. They must not be deployed to the Fly.io production route while billing remediation remains unresolved. The approved temporary deployment target is the existing Railway continuity environment after API and frontend validation passes.
+
+The release sequence is:
+
+1. Typecheck and build `academy-api` and `academy-frontend`.
+2. Run accessibility and responsive checks for the wizard.
+3. Validate missing-profile routing and successful `PUT /v1/profile` persistence with a controlled test account.
+4. Commit the API and frontend changes on isolated feature branches.
+5. Push branches to GitHub.
+6. Provide the Railway deployment handoff for OpenCode execution.
+7. Run post-deployment smoke tests before any custom-domain switch.
+
+## 8. Open risks
+
+The API’s profile completeness check currently treats any non-empty `onboarding_data` object as complete. If partial-save or resumable onboarding is introduced later, completeness should become an explicit versioned field rather than inferred from object cardinality.
+
+The current onboarding consent flow remains a separate product constraint. The governed-record consent is required before completion. This is retained for the present release and should not be silently weakened while optimizing conversion.
+
+Commercial qualification of investors, institutional buyers, or partners should not be mixed into learner onboarding. Such fields require a separately labelled, optional stakeholder-intelligence flow with explicit consent.
+
+## 9. Acceptance criteria
+
+The implementation is accepted only when a new authenticated user cannot reach Dashboard without either completing onboarding or receiving a clear, retryable platform error. A completed wizard must persist all submitted role-specific fields through `PUT /v1/profile`, persist consent through the existing consent endpoint, and return the user to Dashboard. Existing completed users must continue to reach Dashboard without seeing onboarding.
