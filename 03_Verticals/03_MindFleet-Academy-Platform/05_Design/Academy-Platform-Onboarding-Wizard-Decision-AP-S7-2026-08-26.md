@@ -229,3 +229,16 @@ Release branches:
 | `academy-frontend` | `feat/entitlement-operations-console` | `aab4f45614827ecc5f5ef1e648224768d910e90a` |
 
 The API and frontend type checks pass. The frontend production build passes. The API package-level typecheck command is blocked only by the sandbox pnpm ignored-build-script policy; direct `node_modules/.bin/tsc --noEmit` passes. Production migration application and authenticated endpoint smoke tests remain deployment gates.
+
+
+## 19. Admin Students operating boundary
+
+The Admin Students console preserves two separate operations. `Record classification` appends an entitlement ledger record and audit event but returns `access_changed: false`; it does not change current access. `Grant full access` remains a separate explicit action for preview-only learners and continues to use the existing audited enrollment activation path. This separation prevents classification work from accidentally granting or revoking access.
+
+The console now exposes aggregate learner counts, source filters, search, current enrollment state, latest entitlement evidence, and a responsive admin drawer. Revocation controls are intentionally not introduced in this release; they require the entitlement ledger and explicit founder-operated confirmation in a subsequent release.
+
+Final frontend branch commit after preserving grant access:
+
+| Repository | Branch | Commit |
+|---|---|---|
+| `academy-frontend` | `feat/entitlement-operations-console` | `3414cf0a583da1262ff6b603ef374e6dbce7e0db` |
