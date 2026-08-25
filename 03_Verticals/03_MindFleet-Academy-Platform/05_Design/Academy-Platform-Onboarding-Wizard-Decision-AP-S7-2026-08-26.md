@@ -107,3 +107,16 @@ Commercial qualification of investors, institutional buyers, or partners should 
 ## 9. Acceptance criteria
 
 The implementation is accepted only when a new authenticated user cannot reach Dashboard without either completing onboarding or receiving a clear, retryable platform error. A completed wizard must persist all submitted role-specific fields through `PUT /v1/profile`, persist consent through the existing consent endpoint, and return the user to Dashboard. Existing completed users must continue to reach Dashboard without seeing onboarding.
+
+
+## 10. Post-smoke-test UX correction — final action visibility
+
+A smoke test confirmed that onboarding submission worked functionally, but the final action was not discoverable in the viewport. The consent toggles were rendered inside the wizard card while the primary `Complete setup` action was rendered in a normal-flow footer below the card. On common viewport heights, the footer fell below the fold and appeared absent.
+
+The frontend correction keeps the action in a **sticky, high-contrast footer** at the bottom of the viewport. On mobile, the footer stacks the controls and makes the primary action full width. The action has a minimum touch target height, visible keyboard focus, and contextual disabled text: `Enable learning record to continue` until the required governed-record consent is granted. After consent is enabled, it becomes `Complete setup`.
+
+This preserves the existing consent gate and does not change the API or consent semantics. Validation completed with frontend TypeScript compilation, production build, and whitespace checks passing.
+
+## 11. Release status after correction
+
+The correction is committed on the existing isolated frontend branch and must be deployed to Railway before repeating the onboarding smoke test. Fly.io production and the custom domain remain unchanged.
