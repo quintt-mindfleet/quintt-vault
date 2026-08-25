@@ -312,3 +312,17 @@ Release references:
 - API TypeScript compilation passed.
 - Frontend TypeScript compilation and production build passed.
 - Deployment requires the API before the frontend; no database migration is required for this read-only endpoint.
+
+
+## 20. Support Queue integration in learner detail
+
+Migration `0046_learner_detail_support_index.sql` adds a tenant/requester/update index for the read-only Admin learner detail support-history query. The migration does not alter access, support state, messages, entitlements, or payments.
+
+The learner detail drawer now surfaces Support Queue v2 state for each learner case, including category, priority, state, SLA status, and a direct link to the governed Support Queue. The drawer remains explicitly read-only; queue actions continue to be performed through the existing Support Queue workflow.
+
+Release references:
+- Platform branch `feat/learner-support`, commit `2039cfec3a8cb41cc7bd074823fbc8f79cd2e27d`.
+- API remains at `e4642afde2d9caeae67e287e28fb1c24b140beda` because the learner detail endpoint was already present and no API code change was required for this integration.
+- Frontend branch `feat/learner-support`, commit `2946c032200d4052d1ca84578698811671e1f0c4`.
+- API TypeScript compilation passed; frontend TypeScript compilation and production build passed.
+- Deployment order is migration 0046, then API verification, then frontend deployment.
