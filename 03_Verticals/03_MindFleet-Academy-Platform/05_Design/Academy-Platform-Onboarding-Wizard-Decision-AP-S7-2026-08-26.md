@@ -279,3 +279,22 @@ Release references:
 - API and frontend typechecks passed; frontend production build passed.
 - Production deployment requires migration/release sequencing and authenticated smoke tests.
 - Existing access, payment, role, and curriculum records are unchanged.
+
+
+## 18. Support Queue v2 — governed operational console
+
+Support Queue v2 replaces the basic open-case list with a governed operational console. The queue supports state, priority, and SLA filters; overdue and approaching-SLA ordering; explicit exclusion of synthetic/test cases by default; and a case detail view with learner-safe context, lesson metadata, support history, and response actions.
+
+The additive platform migration `0045_support_queue_v2.sql` adds `first_response_at`, `reopened_at`, and `is_test_case` to `escalation_queue`, plus the append-only `escalation_messages` table. Message visibility is either `learner` or `internal`; internal notes are not learner-visible. The migration preserves existing cases and denies message deletion.
+
+API capabilities include filtered queue listing, case message history, staff learner-visible responses, internal notes, and an admin/trainer reopen action requiring a reason. Learner access, payments, roles, and existing support history are unchanged.
+
+Release references:
+- Platform branch `feat/learner-support`, commit `e967d1136a924dd4fb9a9262900b6817ddec1612`.
+- API branch `feat/learner-support-api`, commit `bf27fb84e98aa955c54c185059a743e898397e8c`.
+- Frontend branch `feat/learner-support`, commit `4565407e4561705e13abbfc9326821feb299d6fa`.
+- API TypeScript compilation passed.
+- Frontend TypeScript compilation and production build passed.
+- Production deployment requires migration 0045, API, then frontend in that order.
+
+Operational policy: Support Queue metrics exclude `is_test_case = true` by default. Synthetic records are never inferred automatically. Reopen actions append an internal audit message and do not alter learner entitlement or programme access.
