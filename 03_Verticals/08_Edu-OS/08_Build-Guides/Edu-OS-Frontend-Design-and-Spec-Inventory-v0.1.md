@@ -2,8 +2,8 @@
 title: "Edu OS — Frontend Design & Spec Inventory"
 type: vertical-kb
 status: living
-version: v0.1
-last_updated: 2026-07-01
+version: v0.3
+last_updated: 2026-08-25
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 agent_scope: internal-exclude
@@ -11,6 +11,8 @@ persona_routing: [ctopod, masterpod]
 related:
   - "[[Edu-OS-PMO-and-Master-Index-v0.1]]"
   - "[[Edu-OS-Tech-PMO-and-Execution-Register-v0.1]]"
+  - "[[Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1]]"
+  - "[[Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1]]"
   - "[[Edu-OS-Frontend-Experiential-Design-Invariants-v0.1]]"
   - "[[Edu-OS-SPEC-P001-Assessment-and-Remediation-v0.1]]"
   - "[[Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1]]"
@@ -49,6 +51,7 @@ tags: [edu-os, frontend, inventory, surface-map, build-status, demo-filter, stag
   gate status.
 - **Grain legend:** build-status ∈ `absent | shell | partial | wired | built`. `BUILT/FRESH`
   per disposition model. `demo` filled in Part C.
+- **Current execution directive (2026-08-25):** the surface ledger is now executed through [[Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1]] and [[Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1]]. The direction is a controlled presentation and route-composition rebuild inside the single `edu-os-frontend` repository, using Academy as an experience reference only, while curriculum content is rebuilt in a separate governed workstream. Existing surface rows remain the capability inventory; their statuses are not re-flipped by these pointers. Packet-0 frontend baseline and CR-0/C0 curriculum source baseline are required before their respective surfaces are reinterpreted.
 
 ## PART A — EXPERIENTIAL DESIGN INVARIANTS (reference)
 The seven invariants (A1 cinematic-for-comprehension-never-engagement · A2 self-narrating ·
@@ -160,4 +163,6 @@ lesson-surface (FRESH) → T-6.3 wire. This dependency sits before the Student v
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-08-25 | **Scope reconciliation.** Linked the durable curriculum rebuild plan as a parallel workstream. Surface rows remain the capability inventory; frontend status changes require frontend Packet-0 evidence and curriculum-dependent surfaces additionally require CR-0/C0 source baseline and structured-content evidence. | Brain / ctopod |
+| v0.2 | 2026-08-25 | Added the current frontend rebuild directive and linked the durable implementation plan. Academy is the experience reference only; EDU OS capability rows remain the inventory and are reinterpreted only through Packet-0 evidence. Curriculum redesign and deployment remain outside this ledger update. | Brain / ctopod |
 | v0.1 | 2026-07-01 | Initial authoring (S-46, LIVING). The full-6-product frontend surface inventory, assembled from the seven-axis vault sweep, every entry grounded in a locked vault doc. Part A references the R39 locked invariants; Part B inventories B1 learning-methods, B2 P1 student, B3 P2 faculty, B4 P3/P4/P5 school, B5 minister/government, B6 parent/guardian, B7 quintuple-internal, B8 cross-cutting (auth/brand/DS/B2C) — each with vault-doc, renders, build-status, BUILT/FRESH, and the hard surface-grain governance constraint; Part C applies the demo live-vs-stubbed filter over the complete set (Minister-Slice subset: Student loop + moat-visible + Minister proof+dashboard + School-rostering live; Teacher TBD; P3/P5/Parent/Quintuple post-subset). Records the R34-gate dependency on T-6.3 and the R34/R36 PMO-register cross-ref debt. Companion ledger to R39. | Founder (AG) — with Chief Product Architect |

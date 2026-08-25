@@ -147,3 +147,75 @@ Implementation SHAs:
 - Platform `feat/admin-capacity-observability`: `210ab834b36c4c194b4ca94b9c22725282f1a89c`
 
 Deployment remains gated: apply migration 0039 first, deploy API, verify admin summary/history and benchmark ingestion, then deploy frontend. Production deployment is not performed by this implementation step.
+
+
+## Follow-up: Free Preview and Self-Paced Learner Edition — 2026-08-24
+
+### Approved product policy
+
+The first two Tier 1 lessons of the AI Governance Programme are authenticated free previews. Lesson 3 onward requires an active enrollment. The API remains authoritative; anonymous access is not introduced. This policy is implemented through explicit module access policy rows rather than a permanent lesson-sequence hardcode.
+
+### Platform implementation
+
+Migration `0040_lesson_preview_access_policy.sql` adds `public.module_access_policies` with tenant-safe RLS, an explicit `preview_lesson_count`, and active-enrollment enforcement after the preview boundary. The current seeded tenant's Tier 1 module is configured with `preview_lesson_count = 2`; Tier 2 is configured with zero preview lessons. Migration `0041_self_paced_tier1_sessions_01_02.sql` adds nullable `lessons.learner_content` and replaces the learner payload for Sessions 1–2 with self-paced editions while preserving the original facilitator content in `lessons.content` for provenance and future live cohorts.
+
+### API implementation
+
+The lesson endpoint now evaluates preview policy and active enrollment server-side. Preview lessons return sanitized lesson content with access metadata; locked lessons return structured `402 PAYMENT_REQUIRED` without content. Module detail responses include learner-specific preview and lock metadata for each lesson. The API prefers `learner_content` when available and falls back to canonical `content`.
+
+### Frontend implementation
+
+The module screen displays `Free preview` and `Enrol to unlock` states. Locked lessons are non-navigable from the module list. The lesson player presents a clear enrolment CTA at the preview boundary. The lesson parser now supports typed activity schemas, and the activity renderer supports guided select, short-text, textarea, checklist, classification, reflection, and multi-part response fields. Sessions 1–2 activity prompts now state what the learner must enter and distinguish individual practice from classroom facilitation.
+
+### Validation
+
+API build, frontend typecheck, frontend build, route generation, and diff checks passed. The API test suite was attempted; four environment-dependent suites were blocked because the sandbox does not contain the required production/test environment variables, while seven tests passed. No production deployment occurred.
+
+### Isolated branches and exact SHAs
+
+- API: `feat/free-preview-self-paced-sessions` — `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a`
+- Frontend: `feat/free-preview-self-paced-sessions` — `936cade42f64210e60a5f84bf745e3c8d62a9d71`
+- Platform: `feat/free-preview-self-paced-sessions` — `2b6d30b76ac3372a0d986118b68741aad4f75e6c`
+
+All three branches were pushed to GitHub. Deployment requires controlled application of migrations `0040` and `0041`, followed by API deployment, frontend deployment, and preview/paywall regression verification.
+
+### Remaining release gates
+
+Before production enablement, verify the exact migration results, authenticated preview access for Lessons 1–2, `402` content exclusion for Lesson 3+, active-enrollment access for later lessons, cross-tenant policy isolation, progress sync for preview learners, structured activity rendering, mobile accessibility, and curriculum QA sign-off for the learner editions.
+
+
+## Release correction: Migration 0041 SQL defect — 2026-08-24
+
+The first controlled deployment attempt for the free-preview/self-paced release was correctly halted. Migration `0040_lesson_preview_access_policy.sql` applied and was verified in production. Migration `0041_self_paced_tier1_sessions_01_02.sql` failed before completion because each `UPDATE public.lessons` statement omitted two closing parentheses for the nested `jsonb_build_array(...)` and outer `jsonb_build_object(...)` expressions. PostgreSQL returned `syntax error at or near WHERE` and Supabase transaction handling rolled the migration back; `0041` is not recorded and `lessons.learner_content` remains absent in production.
+
+The defect was reproduced locally with PostgreSQL parser behavior and confirmed by static parenthesis analysis. The approved API and frontend SHAs were not deployed because the mandatory migration gate failed. Production remains on API v21 and frontend v27; migration `0040` is inert until the new API ships.
+
+The platform migration was corrected by adding the missing closers to both statements and adding `scripts/check_migration_0041.py` for static balance validation. The corrected platform branch remains isolated and was pushed with the new SHA:
+
+- Platform: `feat/free-preview-self-paced-sessions` — `77c67c8ccdfcad65176f78afd9481f817f5fcbd4`
+
+The API and frontend branch SHAs remain unchanged and are valid only after the corrected migration passes the release pipeline. OpenCode must restart from exact-SHA verification, run the complete API test suite, apply `0041` through `supabase db push`, verify the column and seeded learner content, then deploy API and frontend in order. The release remains **REJECTED / NOT DEPLOYED** until that rerun is accepted.
+
+
+## Release correction 2: JSONB argument parity — 2026-08-24
+
+The first migration correction balanced parentheses but exposed a second defect during real PostgreSQL execution: the added closing parentheses were placed at the end of each UPDATE rather than at the nested activity boundaries. PostgreSQL then reported `jsonb_build_object(): argument list must have even number of elements`.
+
+The migration was corrected again by closing the nested `fields`/activity JSONB expressions at the activity boundaries and retaining only the proper closing of the outer `segments` array and frontmatter object at statement end. Static checks now confirm balanced statements and even key/value argument counts for every `jsonb_build_object` call.
+
+Updated platform branch:
+
+- `feat/free-preview-self-paced-sessions` — `81c2e1f2f470378037197cdc05df7155c623f954`
+
+This is the new required platform SHA for the next deployment rerun. API `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a` and frontend `936cade42f64210e60a5f84bf745e3c8d62a9d71` remain unchanged and were not deployed. Production state remains: migration `0040` applied, migration `0041` absent and rolled back, API/frontend on existing releases.
+
+
+## Free-preview/self-paced deployment status — migration applied, API release billing-blocked — 2026-08-24
+
+OpenCode rerun passed all pre-production gates. Platform branches and exact SHAs were verified; both static migration checkers passed; the full API suite passed with 7 test files and 49 tests, with integration tests executed and no skips. The migration dry-run listed only `0041_self_paced_tier1_sessions_01_02.sql`.
+
+Migration `0041` was then applied successfully to production and verified. Production now records migrations `0040` and `0041`; `module_access_policies` and `lessons` exist; RLS is enabled on `module_access_policies`; `lessons.learner_content` exists; WS-T1-S01 learner content is 3,942 characters; WS-T1-S02 learner content is 4,819 characters; and preview policy rows are Tier 1 = 2 and Tier 2 = 0.
+
+The API image was built and pushed successfully at API SHA `2a0608396bd8b1e2fb57e6155d2e33a366bcfe3a`, image `registry.fly.io/mindfleet-academy-api:2a060839`, digest `sha256:59acad5e5fa82d9e116630cb842cadde814a8c7fa72d8d168da73171abfe001c`. Fly.io refused release creation with HTTP 403 because the account has overdue invoices. No API release was created, no machine changed, and production remains API v21 on the existing image. The frontend was not deployed because API acceptance was correctly gated behind the failed release creation.
+
+Current status: **migration applied; application release BLOCKED by external Fly.io billing; production learner behavior unchanged; no frontend deployment.** Resume by creating the API release from the already staged image after billing is cleared, then execute API acceptance, frontend deployment, frontend acceptance, and preview progress-sync verification. Do not bypass Fly release creation without explicit separate authorization.
