@@ -206,3 +206,26 @@ Implementation:
 Before revoking legacy complimentary access, a read-only census must classify current MindFleet Academy learners into Razorpay paid, manual payment requiring verification, legacy complimentary, preview-only/registered, and unknown requiring founder review. The sandbox cannot access Railway’s CLI credentials, so the production census remains pending execution from the operator’s authenticated OpenCode/Railway environment.
 
 No enrollment, payment, entitlement, or access record has been changed. The universal two-lesson preview policy remains separate from any full-programme complimentary grant and must be preserved during future revocation operations.
+
+
+## 18. Entitlement ledger and Admin Students classification console
+
+The approved entitlement operations work was implemented as an additive release. No existing enrollment, payment, preview, or access row was changed.
+
+Migration `0043_entitlement_ledger.sql` creates `public.entitlements` with tenant/user scope, programme/module/lesson scope, explicit source (`preview`, `razorpay`, `manual_paid`, `complimentary`, `admin_override`), lifecycle status, reason/evidence, payment linkage, non-sensitive transaction reference, verification actor/timestamp, grant actor/timestamp, revocation actor/timestamp/reason, effective window, and audit-compatible timestamps.
+
+RLS is enabled. Entitlement reads, inserts, and updates are admin-only and tenant-scoped. Deletes are denied. The migration does not backfill or infer historical entitlements. Existing preview policy remains in `module_access_policies` and is not represented as an automatic grant.
+
+The API now returns the latest entitlement classification in `GET /v1/admin/students` and adds `POST /v1/admin/students/:studentId/entitlement`. This endpoint appends a classification record and immutable audit event; it explicitly returns `access_changed: false` and does not activate, revoke, suspend, or alter enrollment access.
+
+The Admin Students frontend is now an Entitlement Operations Console with aggregate counters, access-source filters, learner search, enrollment status, latest classification source, evidence reason, and a responsive classification drawer. The UI makes the non-mutating boundary explicit and captures only non-sensitive transaction references.
+
+Release branches:
+
+| Repository | Branch | Commit |
+|---|---|---|
+| `academy-platform` | `feat/entitlement-ledger` | `de6fc bde3de88f0e1c325a2b40b3d493485f1478` |
+| `academy-api` | `feat/entitlement-classification-api` | `dec164247b25c0a0dba07605be78028282e6ec87` |
+| `academy-frontend` | `feat/entitlement-operations-console` | `aab4f45614827ecc5f5ef1e648224768d910e90a` |
+
+The API and frontend type checks pass. The frontend production build passes. The API package-level typecheck command is blocked only by the sandbox pnpm ignored-build-script policy; direct `node_modules/.bin/tsc --noEmit` passes. Production migration application and authenticated endpoint smoke tests remain deployment gates.
