@@ -149,3 +149,35 @@ The following validated branches were merged into and pushed to their respective
 Before merging, rollback tags were created using the `backup/pre-onboarding-main-*` naming convention. The frontend main worktree had a generated route-tree watcher conflict; the watcher was stopped, the generated artifact was preserved, and the merged main branch passed typecheck and production build after installing the already-declared lockfile dependency.
 
 This policy does not imply automatic deployment from `main`. Fly deployment remains an explicit release operation after billing, environment, migration, health, and smoke-test gates pass. Railway may continue serving the interim production path until Fly is cleared for cutover.
+
+
+## 14. Admin Students `(unknown)` email incident
+
+The admin role was confirmed intact in production. The affected account remained `admin` in `public.users`, and the correct Supabase project and tenant were verified. The `(unknown)` values in Admin Students were caused by the API email-enrichment implementation, not by RLS denying the administrator.
+
+The previous implementation called `/auth/v1/admin/users` with PostgREST-style `id.eq.*` query parameters. The Supabase auth-admin list endpoint is paginated and returns a user collection; the malformed filter produced an empty email map, after which the response intentionally fell back to `(unknown)`.
+
+The API was corrected to fetch paginated auth-admin users with the service-role key, retain only the tenant-scoped IDs already selected by the database query, and emit a structured warning when requested emails remain unresolved. Authorization semantics and RLS policy were not changed.
+
+The fix was committed and pushed:
+
+| Item | Value |
+|---|---|
+| Fix branch | `fix/admin-students-email-resolution` |
+| Fix commit | `b450f0a389c8156d81f38c62452767cbbffa1e2a` |
+| API main commit | `e086686ab5ae331da87ffa3d2561699696552c9f` |
+| Rollback tag | `backup/pre-admin-students-email-fix-main` |
+
+The Railway API service must have `SUPABASE_SERVICE_ROLE_KEY` configured at service/environment scope. Its value must never be printed or committed. The deployment verification must include an authenticated Admin Students request and confirm the response contains real emails rather than `(unknown)`.
+
+## 15. Enterprise operating-surface discussion backlog
+
+The Academy is now moving from a learner-facing product with admin utilities toward a governed operating surface. The next product discussion should separate three layers:
+
+1. **Operational control:** student provisioning, enrollment changes, cohort/batch management, access grants, audit logs, support triage, and escalation ownership.
+2. **Decision intelligence:** learner funnel, completion, engagement, conversion, revenue, capacity, incident, and programme-quality reporting.
+3. **Stakeholder narrative:** investor and institutional reports generated from governed metrics, with explicit period, source, and confidence metadata.
+
+The AI Tutor is not yet an experience that should be marketed as active until its runtime dependency, authorization boundary, corpus grounding, cost controls, and failure state are verified in production. A disabled or placeholder Tutor entry should be honest and visually distinct from an available capability.
+
+Profile should become the canonical identity surface for the user’s role context, institution/company context, learning intent, consent, and visibility controls. The current hardcoded `student · governed learner` label should be replaced with the authoritative application role or a neutral fallback.
