@@ -1,12 +1,14 @@
 ---
 title: "EDU OS Frontend — Packet 3 Local-Run and Governance Hardening"
-type: engineering-execution-record
-status: complete-with-carried-gates
+type: sop
+status: living
+version: v0.1
 owner: ctopod / Brain
 repository: quintt-mindfleet/edu-os-frontend
 commit: 6ccdfce
 last_updated: 2026-08-25
 classification: Internal — Engineering
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/EDU-OS/Edu-OS-Frontend-Packet-3-Local-Run-Hardening-2026-08-25.md
 ---
 
 # EDU OS Frontend — Packet 3 Local-Run and Governance Hardening
@@ -14,6 +16,12 @@ classification: Internal — Engineering
 ## Decision
 
 The next engineering packet was selected as a narrow Packet-3 hardening slice because the frontend build had a known strict-null failure and the learner hook violated the locked no-visible-timer invariant. The packet improves local/OpenCode readiness without reopening architecture, API contracts, curriculum canon, or deployment scope.
+
+## Two-instance operating model
+
+The Vault checkout and the EDU OS code checkouts are separate local OpenCode instances. The Vault instance owns governed reading, function-local records, proposals, and synchronization of canonical state. The EDU OS instance owns code implementation, local tests, rendered verification, and repository commits. The Vault is available directly as a repository and does not require OrbStack. OrbStack is used only for local runtime services such as Supabase/Postgres, the EDU OS API, and supporting containers.
+
+The handoff boundary is GitHub plus explicit commit references. No OpenCode instance assumes uncommitted state from the other. A Vault change is read and synchronized before code decisions; a code packet is pushed before its status is recorded back into the function-local Vault lane. Canonical Strategy-owned files remain outside this record’s write authority.
 
 ## Shipped facts
 
