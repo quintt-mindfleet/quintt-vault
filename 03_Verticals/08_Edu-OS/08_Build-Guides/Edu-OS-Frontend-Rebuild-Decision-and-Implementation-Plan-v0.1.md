@@ -2,7 +2,7 @@
 title: "Edu OS — Frontend Rebuild Decision & Implementation Plan"
 type: vertical-kb
 status: living
-version: v0.2
+version: v0.3
 last_updated: 2026-08-25
 owner: Anand Ganesan (Founder & MD)
 engineering_owner: ctopod / Codify Agent
@@ -107,7 +107,7 @@ Execution proceeds in packets. Each packet must follow: read-only discovery → 
 
 **Disposition:** REBUILD/WIRE.
 
-**Actions:** rebuild dashboard, progress, course/module navigation, lesson player, assessment, mastery state, and tutor presentation using EDU OS query/client functions. Port Academy’s three-level learner information architecture and scene-based lesson presentation only where the EDU OS contracts support it. Render the binary mastery loop, concept remediation, section-scoped re-teach, escalation, citations, abstention, audit reference, and no-visible-timer pacing. Do not redesign or rewrite curriculum content.
+**Actions:** rebuild dashboard, progress, course/module navigation, lesson player, assessment, mastery state, and tutor presentation using EDU OS query/client functions. Port Academy’s three-level learner information architecture and scene-based lesson presentation only where the EDU OS contracts support it. Render the binary mastery loop, concept remediation, section-scoped re-teach, escalation, citations, abstention, audit reference, and no-visible-timer pacing. Consume the stable structured curriculum contract produced by the separate curriculum rebuild workstream; do not author or silently rewrite curriculum content inside the frontend.
 
 **Exit gate:** the local learner slice runs against controlled API fixtures or a local backend; dashboard→module→lesson→assessment→mastery/re-teach is navigable; grounded, abstained, error, and refusal states are rendered; no mock fallback remains in the exercised product path.
 
@@ -151,7 +151,7 @@ Execution proceeds in packets. Each packet must follow: read-only discovery → 
 | Guardian | EXTEND/REBUILD | 4 | Comprehension-only, verified relationship and consent gates. |
 | Policy/legal/accessibility pages | KEEP/REBUILD presentation | 1/2 | Keep institutional truth; align shell and visual system. |
 | Payments/pricing/self-onboarding/B2C certificate | VOID | 5 | Do not reintroduce ADR-P004-forbidden surfaces. |
-| Curriculum content and ingestion | OUT OF SCOPE | — | Separate curriculum review; consume existing contracts only. |
+| Curriculum content and ingestion | SEPARATE PARALLEL WORKSTREAM | CR-0/CR-1; learner-surface convergence after contract freeze | Curriculum source, authoring, assets, assessments, and ingestion live in the separate curriculum rebuild plan; frontend consumes the stable structured contract. |
 | Internal observability UI | DEFER | — | Separate from governed EDU OS product-DD surface unless explicitly routed. |
 
 ## 7. Quick-build order after Packet 0
@@ -164,11 +164,11 @@ The first usable vertical slice is deliberately narrow:
 4. Tutor governance rendering: grounded answer, citation, abstention, audit, escalation.
 5. Typecheck/browser gate repair.
 
-Only after this slice is locally rendered and verified should institutional pages be moved into the new shell. This sequencing maximizes leverage while limiting the risk of spending design effort on surfaces whose contracts or role boundaries are still unclear.
+The curriculum source baseline and mechanical extraction may run in parallel with this learner slice, but the frontend must not consume an unapproved content contract. Only after the learner slice is locally rendered and verified should institutional pages be moved into the new shell. This sequencing maximizes leverage while limiting the risk of spending design effort on surfaces whose contracts or role boundaries are still unclear.
 
 ## 8. Explicit non-goals and abort conditions
 
-The following are outside this implementation plan: curriculum redesign; curriculum ingestion redesign; backend schema redesign; new inference providers; Fly.io/Cloudflare/hosted deployment; production configuration changes; payment or pricing; B2C enrolment; autonomous role/tenant decisions; client-side grading; behavioural or predictive inference; and a second EDU OS frontend repository.
+The following are outside this frontend implementation plan: curriculum authoring and curriculum ingestion implementation inside the frontend repository (they are governed by the separate curriculum rebuild plan); backend schema redesign; new inference providers; Fly.io/Cloudflare/hosted deployment; production configuration changes; payment or pricing; B2C enrolment; autonomous role/tenant decisions; client-side grading; behavioural or predictive inference; and a second EDU OS frontend repository.
 
 Execution must abort before write if the target repository is not `quintt-mindfleet/edu-os-frontend`, the branch is not the intended feature branch, the working tree is not clean, expected source-file counts differ without a refreshed discovery record, the route/capability manifest has fewer entries than the current baseline, a proposed deletion lacks a disposition, an API call lacks a frozen/approved contract path, or a generated component changes a typed container contract.
 
@@ -211,6 +211,7 @@ The next durable record after this plan is the Packet-0 baseline manifest. It mu
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v0.3 | 2026-08-25 | **Contradiction closure.** Reconciles the remaining Packet-3, surface-matrix, quick-build, and non-goal text so curriculum rebuild is an active parallel governed workstream. Frontend consumes the stable structured contract; curriculum authoring and ingestion do not occur inside frontend packets. | Brain / ctopod with Founder direction |
 | v0.2 | 2026-08-25 | **Scope reconciliation.** Curriculum redesign is now an active parallel governed workstream, linked to the durable curriculum rebuild plan. The frontend lane remains responsible for rendering the stable structured curriculum contract, not authoring or silently changing curriculum content. | Brain / ctopod with Founder direction |
 | v0.1 | 2026-08-25 | Initial durable decision and implementation plan. Records single-repo controlled frontend rebuild; Academy as experience reference only; preservation of EDU OS institutional capabilities and governance boundaries; curriculum and deployment exclusions; packetized implementation sequence; surface disposition matrix; assertions, gates, ownership, and Packet-0 next action. | Brain / ctopod with Founder direction |
 
