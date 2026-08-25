@@ -298,3 +298,17 @@ Release references:
 - Production deployment requires migration 0045, API, then frontend in that order.
 
 Operational policy: Support Queue metrics exclude `is_test_case = true` by default. Synthetic records are never inferred automatically. Reopen actions append an internal audit message and do not alter learner entitlement or programme access.
+
+
+## 19. Admin learner detail drawer
+
+The Admin Students console now includes a read-only learner detail drawer combining the canonical learner profile, auth email, role, enrollment state, programme, entitlement history, lesson progress, and support history. The drawer is tenant-scoped and uses a new `GET /v1/admin/students/:studentId/detail` endpoint. It does not change learner access, entitlements, payments, progress, roles, or support records.
+
+The API aggregates existing records from `users`, `profiles`, `enrollments`, `entitlements`, `progress`, and `escalation_queue`; auth email is resolved server-side through the configured Supabase Auth Admin key and never exposed as a service credential. The frontend provides keyboard-accessible responsive presentation with explicit read-only labeling.
+
+Release references:
+- API branch `feat/learner-support-api`, commit `e4642afde2d9caeae67e287e28fb1c24b140beda`.
+- Frontend branch `feat/learner-support`, commit `fd99c47784e37fde2fa60407508d58cbaa9a5e77`.
+- API TypeScript compilation passed.
+- Frontend TypeScript compilation and production build passed.
+- Deployment requires the API before the frontend; no database migration is required for this read-only endpoint.
