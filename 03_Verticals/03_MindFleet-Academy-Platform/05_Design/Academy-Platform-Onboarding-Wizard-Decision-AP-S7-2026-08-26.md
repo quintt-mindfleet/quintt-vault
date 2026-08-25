@@ -131,3 +131,21 @@ The shared `ToggleRow` component was corrected rather than patching onboarding-o
 The change applies consistently to onboarding and any other product surface using `ToggleRow`. Consent behavior, state handling, and the governed-record requirement are unchanged.
 
 Validation completed with frontend TypeScript compilation, production build, and whitespace checks passing.
+
+
+## 13. Release-line policy — main is the Fly-ready production line
+
+The Academy repositories now use `main` as the authoritative, latest validated release line for future Fly.io deployment. Railway continuity branches remain available as deployment history and rollback references, but new production-ready changes must be merged into `main` after validation.
+
+The following validated branches were merged into and pushed to their respective `main` branches:
+
+| Repository | Main release SHA |
+|---|---|
+| `academy-api` | `a82cd2b99d3b841cb9a36d189aa6bfca872dbd8f` |
+| `academy-frontend` | `6c726329309131673bf426b172a51782a5b60f75` |
+| `academy-platform` | `7dd2d13e51fe19119510b284e5aeb332148b2bd3` |
+| `academy-infra` | `f4830136ab1513a8861531db5d9681133a1cb794` |
+
+Before merging, rollback tags were created using the `backup/pre-onboarding-main-*` naming convention. The frontend main worktree had a generated route-tree watcher conflict; the watcher was stopped, the generated artifact was preserved, and the merged main branch passed typecheck and production build after installing the already-declared lockfile dependency.
+
+This policy does not imply automatic deployment from `main`. Fly deployment remains an explicit release operation after billing, environment, migration, health, and smoke-test gates pass. Railway may continue serving the interim production path until Fly is cleared for cutover.
