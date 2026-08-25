@@ -181,3 +181,28 @@ The Academy is now moving from a learner-facing product with admin utilities tow
 The AI Tutor is not yet an experience that should be marketed as active until its runtime dependency, authorization boundary, corpus grounding, cost controls, and failure state are verified in production. A disabled or placeholder Tutor entry should be honest and visually distinct from an available capability.
 
 Profile should become the canonical identity surface for the user’s role context, institution/company context, learning intent, consent, and visibility controls. The current hardcoded `student · governed learner` label should be replaced with the authoritative application role or a neutral fallback.
+
+
+## 16. Production enhancement programme — Lesson Start Briefing
+
+The first approved enhancement is a metadata-driven Lesson Start Briefing shown before every lesson begins. It addresses learner feedback that users did not know what to read, where to respond, how timed learning works, or what marks completion.
+
+The briefing uses the lesson payload and parsed learner-facing segment configuration. It presents the actual lesson title, estimated duration, activity count, sequential segment names, learner actions, timed-learning rule, early-exit behavior, and a support route expectation. The primary acknowledgement is intentionally explicit: `I understand — start lesson`.
+
+The briefing is responsive, keyboard-focusable, dismissible with Escape or an explicit Not now action, uses high-contrast controls, and does not expose internal authoring metadata such as trainer notes or lesson time plans. Progress is marked `in_progress` only after the learner acknowledges the briefing; loading a lesson no longer silently starts the learning session.
+
+Implementation:
+
+| Item | Value |
+|---|---|
+| Repository | `quintt-mindfleet/academy-frontend` |
+| Branch | `feat/lesson-start-briefing` |
+| Commit | `009c562304c5e9915e46310c2a6a2a2b10d4bf6a` |
+| Validation | TypeScript and production build passed |
+| Production deployment | Not performed in this change |
+
+## 17. Entitlement census gate
+
+Before revoking legacy complimentary access, a read-only census must classify current MindFleet Academy learners into Razorpay paid, manual payment requiring verification, legacy complimentary, preview-only/registered, and unknown requiring founder review. The sandbox cannot access Railway’s CLI credentials, so the production census remains pending execution from the operator’s authenticated OpenCode/Railway environment.
+
+No enrollment, payment, entitlement, or access record has been changed. The universal two-lesson preview policy remains separate from any full-programme complimentary grant and must be preserved during future revocation operations.
