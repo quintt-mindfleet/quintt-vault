@@ -242,3 +242,24 @@ Final frontend branch commit after preserving grant access:
 | Repository | Branch | Commit |
 |---|---|---|
 | `academy-frontend` | `feat/entitlement-operations-console` | `3414cf0a583da1262ff6b603ef374e6dbce7e0db` |
+
+
+## 20. Learner support and escalation workflow
+
+The learner support release adds a structured, tenant-scoped workflow. Migration `0044_learner_support_escalation.sql` extends `escalation_queue` with requester ownership, category, subject, description, priority, non-sensitive operational context, SLA due time, and last-response metadata. Existing Tutor-created escalation records remain valid.
+
+Learners can submit cases through `POST /v1/escalations/support` and view their own history through `GET /v1/escalations/mine`. Categories are content clarity, technical issue, access/payment, assessment, and other. The default response target is 24 hours. The admin/faculty queue can claim and resolve cases through the existing state machine, now available to admins as well as trainers.
+
+The frontend adds a learner Support route with selection-first category capture, priority, subject, description, response-target guidance, sensitive-data warning, and visible case history. The application shell links Support for learners and the real escalation queue for administrators. The previously static faculty queue is now API-backed.
+
+The API also adds an append-only neutralization endpoint for synthetic or invalid entitlement classifications. It retains the original ledger evidence and appends a revoked corrective record with an audit event; it does not change enrolment access.
+
+Release branches:
+
+| Repository | Branch | Commit |
+|---|---|---|
+| `academy-platform` | `feat/learner-support` | `f928d3fe55388b17951373943e05e52b7952cebd` |
+| `academy-api` | `feat/learner-support-api` | `401db7fc24351be92316904899b04ddee74d760b` |
+| `academy-frontend` | `feat/learner-support` | `f46922fe5694f5e8728937586030cff08d605a3b` |
+
+Validation passed for API direct TypeScript compilation, frontend TypeScript compilation, frontend production build, and migration/diff checks. Production migration application, deployment, authenticated learner submission, admin queue, and synthetic-record neutralization remain deployment gates.
