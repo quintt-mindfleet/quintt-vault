@@ -120,3 +120,14 @@ This preserves the existing consent gate and does not change the API or consent 
 ## 11. Release status after correction
 
 The correction is committed on the existing isolated frontend branch and must be deployed to Railway before repeating the onboarding smoke test. Fly.io production and the custom domain remain unchanged.
+
+
+## 12. Post-deployment correction — consent toggle contrast
+
+A visual smoke test identified a separate issue from final-action visibility: all three consent switches were technically present, but their off-state track (`bg-surface-2`) and thumb (`bg-paper`) were too close to the pale page and card surfaces. This reduced discoverability and created an accessibility failure in practical use.
+
+The shared `ToggleRow` component was corrected rather than patching onboarding-only markup. Off-state switches now use a visibly bounded medium-contrast track and border. On-state switches use the Academy accent with a restrained focus glow. The thumb remains visually distinct in both states. All switches now expose an explicit accessible label and have a visible keyboard focus ring with offset.
+
+The change applies consistently to onboarding and any other product surface using `ToggleRow`. Consent behavior, state handling, and the governed-record requirement are unchanged.
+
+Validation completed with frontend TypeScript compilation, production build, and whitespace checks passing.
