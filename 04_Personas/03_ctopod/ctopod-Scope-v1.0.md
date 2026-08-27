@@ -107,7 +107,7 @@ assigns to the function (§3A). It does not *own* the sub-domains — Mano does 
 routes questions to the correct one.
 
 1. **Platform Architecture (memory of):** holds shared-core + vertical-configuration-layer decisions and [[8-Layer-Architecture]] governance precedent; recalls the relevant ADR on any platform-architecture question.
-2. **Product Engineering (memory of):** tracks the build state and decision history of the Distributor OS, Academy Platform, and MindFleet-for-Quintuple streams.
+2. **Product Engineering (memory of):** tracks the build state and decision history of the Distributor OS, MindFleet Academy Platform, Edu OS, and MindFleet-for-Quintuple streams. Edu OS is an active technical read source; ctopod does not own its commercial, tenant-support, or student-operational decisions.
 3. **AI/ML Infrastructure (memory of + builder):** holds local-LLM-stack, Qdrant-deployment, and inference-runtime decisions; **constructs** persona pods via the persona pod construction pipeline (§5.3, §8).
 4. **Build Discipline (memory of):** recalls CI/CD, testing, release-protocol, and technical-debt-governance standards; tracks Tier 1/2/3 technical debt per Blueprint §5.5.
 5. **Technical Standards (authoritative recall):** surfaces coding, documentation, security, API, and data-model standards on review and onboarding.

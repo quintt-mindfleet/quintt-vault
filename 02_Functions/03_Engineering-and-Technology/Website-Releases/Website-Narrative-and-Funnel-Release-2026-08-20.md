@@ -1,3 +1,18 @@
+---
+title: "Website Narrative and Funnel Release — 2026-08-20"
+type: engineering-release-record
+status: living
+version: v1.0
+last_updated: 2026-08-20
+owner: ctopod
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing:
+  - ctopod
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Website-Releases/Website-Narrative-and-Funnel-Release-2026-08-20.md
+tags: [engineering, website-release, freshness-indexed]
+---
+
 # Website Narrative and Funnel Release — 2026-08-20
 
 **Record ID:** `ENG-CTOPOD-20260820-02-WEBSITE-FUNNEL`

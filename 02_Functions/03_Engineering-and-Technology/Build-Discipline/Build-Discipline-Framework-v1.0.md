@@ -152,3 +152,22 @@ The commit-to-production sequence:
 
 *Standards define quality; gates enforce it. The human-approval gate is the governance boundary — manual*
 *today, the supervision point tomorrow, never removed.*
+
+## ADDENDUM — Edu-OS Build-to-Deploy Evidence (2026-08-27)
+
+This is a cited implementation example of the existing Build Discipline doctrine, not a new global rule and not a rewrite of the locked body.
+
+| Existing gate pattern | Edu-OS implementation evidence |
+|---|---|
+| Build → test-gate → deploy → health-check → rollback | `03_Verticals/08_Edu-OS/08_Build-Guides/Edu-OS-Environment-Config-Deployment-v0.1.md` §6 defines the per-repo pipeline and mandatory test gate; `Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md` records the orchestrator dry-run proof and the terminal-deploy deferral. |
+| Contract drift blocks incompatible release | Edu-OS Tech PMO T-0.5 records frozen `openapi.yaml`, generated types, and a contract-drift CI gate. |
+| Compliance invariants are part of the test gate | Edu-OS Tech PMO T-0.6 records RLS/tenant-isolation, aggregate-only, no-behavioural-inference, consent-gate, and RAGAS gate evidence. |
+| Deployment is not completion without hosted verification | Edu-OS Tech PMO records local and hosted Mumbai proof, with terminal deployment deliberately gated by the current programme sequence. |
+
+The example confirms the existing human-approval and rollback discipline. It does not make Edu-OS’s hosting provider, route names, RAG thresholds, or vertical compliance fields universal.
+
+### CHANGELOG ADDENDUM
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-08-27 | Added a cited Edu-OS build-to-test-gate-to-deploy worked example; no new rule introduced. | Engineering / ctopod |

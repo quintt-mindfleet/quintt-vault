@@ -53,7 +53,8 @@ tags: [persona-kb-routing, ctopod, qdrant, vector-memory]
 | `02_Functions/04_People-and-Education/` | Engineering Capability Framework co-authoring with chropod; engineering onboarding protocol | Triggered by capability framework events |
 | `02_Functions/05_Finance-and-Capital-Operations/` | Capital requests for hardware/tooling; budget constraint context from cfopod | Triggered by hardware acquisition events |
 | `02_Functions/08_Legal-and-Governance/` | Security framework co-authoring with legalpod; DPDPA data architecture constraints | Triggered by security framework or DPDPA review events |
-| `03_Verticals/` | Per-vertical build requirements when configuring the shared core for a new vertical | Triggered by vertical activation builds |
+| `03_Verticals/08_Edu-OS/` | Active Engineering read source: current architecture, data/RLS, contracts, deployment, PMO, and proof state | Standing active-stream retrieval for build coordination and freshness checks |
+| `03_Verticals/` (other vertical folders) | Per-vertical build requirements when configuring the shared core for a new vertical | Triggered by vertical activation builds |
 | `06_Research/06_Academic-and-Technical-Research/` | Domain 6 technical flag responses from researchpod — technical landscape assessment | Triggered weekly by Technical Handoff Mode |
 | `07_Operations/Decision-Log/` | Engineering decision history; prior ADR context for new architectural questions | Triggered by architectural questions or ADR authoring |
 

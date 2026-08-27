@@ -1,3 +1,18 @@
+---
+title: "Quintuple Website — Visual System Foundation Release"
+type: engineering-release-record
+status: living
+version: v1.0
+last_updated: 2026-08-20
+owner: ctopod
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing:
+  - ctopod
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/Website-Releases/Visual-System-Foundation-Release-2026-08-20.md
+tags: [engineering, website-release, freshness-indexed]
+---
+
 # Quintuple Website — Visual System Foundation Release
 
 **Date:** 2026-08-20  
