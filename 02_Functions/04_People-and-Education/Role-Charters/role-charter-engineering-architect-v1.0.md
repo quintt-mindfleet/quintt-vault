@@ -2,9 +2,9 @@
 title: Role Charter — Engineering Architect
 type: role-charter
 status: locked
-version: v1.0.1
+version: v1.0.2
 canon_version: v1.0
-last_updated: 2026-08-21
+last_updated: 2026-08-28
 person: Manoprathaban S
 designation: Engineering Architect
 layer: L3 — Builder
@@ -34,7 +34,7 @@ tags: [hr, role-charter, l3, builder, engineering, mano, ctopod]
 > **Persona track:** [[ctopod-Scope-v1.0]]
 > **Reporting to:** Anand Ganesan, Founder & MD
 > **Notice period:** 60 days (post-confirmation)
-> **Access:** Sharmila + Founder + Manoprathaban S only
+> **Access:** Founder + Manoprathaban S only
 
 ---
 
@@ -107,7 +107,7 @@ Mano built Distributor OS to production alongside the current scholar team. The 
 | Field | Detail |
 |---|---|
 | **Pacing** | L3 mid-career (60–80 hours, blended — approximately 5–8 hours per week) |
-| **Format** | Internal platform (once operational); interim: Academy content delivered by Sharmila |
+| **Format** | Internal platform (once operational); interim: Academy content delivery — owner TBC |
 | **Target completion** | Q3 2026 |
 | **Completion gate** | Induction completion required for any L3 → L2 promotion consideration |
 | **Current status** | [Subasri to verify and update at charter activation] |
@@ -116,7 +116,7 @@ Mano built Distributor OS to production alongside the current scholar team. The 
 
 ## §6 — POLICIES AND OBLIGATIONS
 
-Mano is bound by all Quintuple policies per [[quintuple-code-of-conduct-v1.0]]. As L3 reporting directly to Founder, Mano's Code acknowledgement is reviewed annually by Sharmila and countersigned by Founder.
+Mano is bound by all Quintuple policies per [[quintuple-code-of-conduct-v1.0]]. As L3 reporting directly to Founder, Mano's Code acknowledgement is reviewed and countersigned annually by Founder.
 
 IP: All work product created within the scope of this role belongs to Quintuple Technology Private Limited per employment agreement. This includes MindFleet architecture, Distributor OS, and all code, documentation, and design artefacts.
 
@@ -132,6 +132,7 @@ IP: All work product created within the scope of this role belongs to Quintuple 
 
 | Date | Change |
 |---|---|
+| 2026-08-28 | Team & cap-table correction (D-2026-08-28): Sharmila removed from all ownership/author/access/attribution — body access block (line 37) corrected to match frontmatter; Academy content delivery attribution set to "owner TBC"; Code acknowledgement review set to Founder (interim-ownership pattern). Version v1.0.1 → v1.0.2 (locked-doc patch-bump). Per Founder direct confirmation that Sharmila holds no ongoing role of any kind. |
 | 2026-08-21 | ACL correction — `access:` field drops departed name (pre-governance verbal engagement corrected). |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the above edit (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

@@ -2,9 +2,9 @@
 title: Fundraising Strategy Framework v1.0
 type: child-document
 status: locked
-version: v1.0.1
-canon_version: v1.0.1
-last_updated: 2026-05-25
+version: v1.0.2
+canon_version: v1.0.2
+last_updated: 2026-08-28
 owner: Anand Ganesan (Founder & MD)
 co_owner: masterpod
 classification: Hybrid
@@ -332,7 +332,7 @@ monthly synthesis briefing.
 | MindFleet-Architecture-Rules-v1.0 | ✅ AUTHORED 2026-05-21 · active v1.0.1 (2026-05-25) | v1.0 locked and operational |
 | AI-Governance-Framework-v1.0 | ✅ AUTHORED 2026-05-22 · active v1.0.1 (2026-05-25) | v1.0 locked and operational |
 | Persona pods — local LLM | Not yet built | masterpod + researchpod operational on local inference hardware |
-| Team structure | Founder + Mano + Sharmila + Akram | L2 Architect(s) hired in at least one critical function |
+| Team structure | Founder + Mano + Vimal Christopher (CBO) + Hemalatha + Hariharan | L2 Architect(s) hired in at least one critical function |
 
 ### 6.2 Series A Round Size — Directional Logic
 
@@ -471,5 +471,6 @@ The §3.2 Cumulative Tracking Register is updated:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.2 | 2026-08-28 | §6.1 milestone map "Team structure" row corrected from fictional "Sharmila + Akram" to real roster (Founder + Mano + Vimal Christopher CBO + Hemalatha + Hariharan), per D-2026-08-28 team-cap-table-correction. Patch-bump; no other content change. | Founder (Anand Ganesan) — co-authored with AI Chief Architect; corrected per Founder direct statement 2026-08-28 |
 | v1.0.1 | 2026-05-25 | §6.1 milestone map status update: MindFleet-Architecture-Rules-v1.0 and AI-Governance-Framework-v1.0 both confirmed authored and active v1.0.1 (promoted from draft 2026-05-25). Series A readiness milestone now satisfied for both documents. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
 | v1.0 | 2026-05-25 | Initial framework authored. Elevated from P1 to P0 priority — trigger "before next investor channel activation or term-sheet review" confirmed fired. Establishes: five-layer canonical investor narrative (Origin, Conviction, Platform Traction, Revenue, Vision); MYLK Factory canonical framing (significant equity stake, NDA-only for specific figure); Pre-Series A ceiling (≤20% dilution, ≤₹4Cr cumulative, ₹16Cr pre-money floor); cumulative tracking register format; five-question round evaluation logic; investor positive and negative screens; Series A milestone map (Distributor OS ≥₹1Cr ARR, Academy ≥3 cohorts, vault P0+P1 complete, masterpod + researchpod operational); pre-conversation checklist format; post-conversation log protocol; §7.2 disclosure boundaries (public vs. NDA-only); masterpod HITL gate table for fundraising actions; Decision-Log requirements for all fundraising events. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
