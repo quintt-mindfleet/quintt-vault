@@ -31,7 +31,7 @@ This programme certifies three types of candidates:
 
 **Type 3 — College faculty (co-trainer development):** Faculty who have completed the FDP and demonstrated strong co-facilitation performance. The most capable FDP completers may be invited to pursue Profile A Trainer Certification — qualifying them to lead sessions (not just co-facilitate) under specific conditions. This creates a local talent pool at each partner institution.
 
-**William A is the prototype for Type 1.** His journey — SIASC BCA student → Quintuple intern → full-time engineer — is the talent pipeline in miniature. Trainer Certification is the structured version of that pathway for candidates whose role is delivery rather than engineering.
+**A partner-institution graduate who moved from student → Quintuple intern → full-time engineer is the prototype for Type 1.** That journey is the talent pipeline in miniature. Trainer Certification is the structured version of that pathway for candidates whose role is delivery rather than engineering.
 
 ---
 
@@ -417,17 +417,17 @@ Sharmila updates Naan Mudhalvan eligibility field as trainer tenure accrues. Tar
 
 ---
 
-## SECTION 12 — WILLIAM A AS PROTOTYPE
+## SECTION 12 — THE PARTNER-INSTITUTION PATHWAY AS PROTOTYPE
 
-William A's journey from SIASC BCA student to Quintuple engineer is the founding case study for the trainer pipeline. He is not a trainer — he is an engineer. But the principles of his development are the template:
+The journey from partner-institution student → Quintuple intern → engineer is the founding case study for the trainer pipeline. That path is not a trainer path — it is an engineering path. But the principles of that development are the template:
 
-1. **Institutional connection is the entry point:** William entered through an existing relationship (SIASC placement/Sharmila). The trainer pipeline enters the same way — through partner college alumni networks, not cold recruitment.
+1. **Institutional connection is the entry point:** the pipeline enters through an existing relationship (partner-college placement). The trainer pipeline enters the same way — through partner college alumni networks, not cold recruitment.
 
-2. **Capability is visible before commitment:** William demonstrated engineering capability during his internship before moving to full-time employment. Trainers demonstrate delivery capability during the 10-day certification before they are given assignments.
+2. **Capability is visible before commitment:** participants demonstrate engineering capability during an internship before moving to full-time employment. Trainers demonstrate delivery capability during the 10-day certification before they are given assignments.
 
 3. **The certification is the moat:** Any trainer who has completed the Quintuple AI Governance Trainer Certification and delivered for 6+ months has a qualification that does not exist elsewhere in India. That combination — certification + deployment experience — is the competitive differentiation that makes them valuable and retention-worthy.
 
-4. **The alumni loop compounds:** William is a peer mentor for SIASC Tier 2 students. Future trainers who began as SIASC students will become mentors for subsequent cohorts. The pipeline feeds itself.
+4. **The alumni loop compounds:** a partner-institution alumnus who reached a Quintuple role becomes a peer mentor for Tier 2 students. Future trainers who began as partner-institution students will become mentors for subsequent cohorts. The pipeline feeds itself.
 
 ---
 

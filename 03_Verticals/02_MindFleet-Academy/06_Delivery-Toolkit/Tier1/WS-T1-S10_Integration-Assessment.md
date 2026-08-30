@@ -156,7 +156,7 @@ Draw the three pillars on the whiteboard and show how they connect:
 >
 > *The capstone is your first professional governance artefact — something you can take into a job interview and say: 'This is a governance architecture I designed for this business problem, using these frameworks, and defended before an expert panel.'*
 >
-> *Tier 3 — the Builder Cohort — is invitation-only. The top 10–15% of Tier 2 completers are invited to work directly with Quintuple's engineering team on live projects. That is how William A got his start. It is how others will.*
+> *Tier 3 — the Builder Cohort — is invitation-only. The top 10–15% of Tier 2 completers are invited to work directly with Quintuple's engineering team on live projects. That is how the pathway works — a select few go from this classroom to that team. It is how the ones who pursue it will.*
 >
 > *If Tier 2 is for you — speak to [INSTITUTION_SPOC] about enrolment. The next cohort begins [DATE]."*
 
