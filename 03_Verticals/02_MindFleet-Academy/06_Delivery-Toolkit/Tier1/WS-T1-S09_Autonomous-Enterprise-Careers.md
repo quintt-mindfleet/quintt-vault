@@ -18,7 +18,7 @@
 |---|---|
 | Session title | The Autonomous Enterprise — Where AI is Taking Business |
 | Materials | Slide deck S09, Career Mapping Worksheet S09-A, attendance sheet |
-| Quintuple connection | Quintuple Technology is building the Autonomous Enterprise category from the ground up. MindFleet is the first implementation. William A — SIASC alumnus, Quintuple engineer — is the living proof that the path from this programme to this category exists. Present William's story here if he is available. |
+| Quintuple connection | Quintuple Technology is building the Autonomous Enterprise category from the ground up. MindFleet is the first implementation. Graduates of partner institutions who have moved from this classroom into full-time Quintuple engineering roles are the living proof that the path from this programme to this category exists. Present such a guest's story here if one is available. |
 | Key concept students leave with | The Autonomous Enterprise is not a distant prediction. It is an emerging operational reality. The professionals who govern it need to be trained now — not in five years. This programme is that training. The careers it opens are real, growing, and under-supplied. |
 
 ---
@@ -41,7 +41,7 @@ By end of session, students can:
 | Block 1 | The Autonomous Enterprise — the category argument | 35 min |
 | Activity 1 | Autonomous Enterprise vs AI-tool-user exercise | 20 min |
 | Block 2 | Where AI governance careers are growing | 30 min |
-| Block 3 | The William A proof point (or equivalent) | 15 min |
+| Block 3 | The pathway proof point (a partner-institution alumnus, if available) | 15 min |
 | Activity 2 | Personal career mapping | 25 min |
 | Comprehension check + bridge | | 10 min |
 | Buffer | | 35 min |
@@ -200,22 +200,22 @@ Research or operational role focused on fairness, bias, explainability, and soci
 
 ---
 
-## BLOCK 3 — The William A Proof Point (15 minutes)
+## BLOCK 3 — The Pathway Proof Point (15 minutes)
 
-### If William A is present at the session
+### If a partner-institution alumnus is present at the session
 
-William presents his own story. 5 minutes: background, what he studied at SIASC, why Quintuple, what his role is now, what he does day to day. Then take questions from students — 10 minutes.
+The alumnus presents their own story. 5 minutes: background, what they studied at their institution, why Quintuple, what their role is now, what they do day to day. Then take questions from students — 10 minutes.
 
-**Trainer introduces William with:**
-> *"You've spent nine sessions learning AI governance from frameworks and case studies. I want to introduce someone who is living it. William A studied BCA here at this institution. He is now a full-time engineer at Quintuple Technology — contributing to the live MindFleet platform, working on the same governance architecture you've been learning about, shipping production code every week.*
+**Trainer introduces the alumnus with:**
+> *"You've spent nine sessions learning AI governance from frameworks and case studies. I want to introduce someone who is living it. This person studied here at a partner institution. They are now a full-time member of the Quintuple Technology team — contributing to the live MindFleet platform, working on the same governance architecture you've been learning about, shipping production work every week.*
 >
-> *His path from this classroom to that role is the path this programme is designed to open. William — take it from here."*
+> *Their path from this classroom to that role is the path this programme is designed to open. Take it from here."*
 
-### If William A is not present
+### If no alumnus is present
 
-Trainer delivers the William story as a narrative (3 min) and then makes the broader point:
+Trainer delivers the pathway story as a narrative (3 min) and then makes the broader point:
 
-> *"William's story is not unusual — it is the repeatable pattern this programme is designed to create. A student at a Tier-2 college in Tamil Nadu, who completed foundational AI work at his institution, demonstrated genuine governance literacy, and was selected for the Quintuple Builder Cohort. He impressed the team enough that a full-time role followed. He is now a practitioner in India's first Governance-First AI infrastructure company.*
+> *"The pathway story is not unusual — it is the repeatable pattern this programme is designed to create. A student at a Tier-2 college in Tamil Nadu, who completed foundational AI work at their institution, demonstrated genuine governance literacy, and was selected for the Quintuple Builder Cohort. They impressed the team enough that a full-time role followed. They are now a practitioner in India's first Governance-First AI infrastructure company.*
 >
 > *The path exists. It requires the literacy this programme builds, the performance the Tier 2 capstone demonstrates, and the initiative to pursue the Builder Cohort when the opportunity comes. All three are within your reach."*
 
@@ -281,7 +281,7 @@ Distribute Career Mapping Worksheet S09-A. Students complete individually — 15
 
 **Students from non-technical streams sometimes feel the career map does not apply to them.** Address this directly during the activity: "If you are studying Commerce and you feel the AI governance career paths don't fit your stream — look at AI Compliance Officer and AI Auditor again. Both are built on exactly the regulatory literacy you are already developing. The intersection of commerce training and AI governance literacy is a rare combination that is increasingly valued in BFSI."
 
-**William A's presence at this session is the single most powerful thing in the Tier 1 programme** — if at all possible, schedule it. A student from the same institution, of similar background, who has made the journey from classroom to production AI company is more motivating than any framework or career statistic.
+**A partner-institution alumnus's presence at this session is the single most powerful thing in the Tier 1 programme** — if at all possible, schedule it. A student from the same institution, of similar background, who has made the journey from classroom to production AI company is more motivating than any framework or career statistic.
 
 > **Document status:** v1.0 LOCKED | **Session:** 9 of 10
 > **Vault path:** `MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md`
