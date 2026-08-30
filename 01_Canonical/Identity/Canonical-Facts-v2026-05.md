@@ -2,9 +2,9 @@
 title: Canonical Facts — May 2026
 type: canonical-facts
 status: living
-version: v1.1.3
-canon_version: v1.1.3
-last_updated: 2026-08-21
+version: v1.1.5
+canon_version: v1.1.5
+last_updated: 2026-08-28
 supersedes: AG-Second-Brain/business/* (4 stale files, April 2026) ; any conflicting capital figures in identity docs
 owner: Anand Ganesan (AG, Founder & MD)
 classification: Hybrid IP
@@ -97,14 +97,16 @@ tags: [canonical, facts, company-state, source-of-truth, versioned-monthly, cap-
 
 ## 4. CAP TABLE
 
-> [!note] 🟡 TBC — Founder to populate. Do not fabricate ownership splits.
-
 | Holder | Role | Equity % | Status |
 |---|---|---|---|
-| Anand Ganesan | Founder & MD | — | 🟡 TBC |
-| Akram | Co-founder (cap-table participant) | — | 🟡 TBC |
-| ESOP pool | — | — | 🟡 TBC |
+| Anand Ganesan | Founder & MD, Chief Architect | 95% | ✅ VERIFIED |
+| Senthilkumar Anu | Family holder (spouse); non-operational | 5% | ✅ VERIFIED — current state |
+| ESOP pool | — | — | 🟡 TBC (unchanged) |
 | External investors | — | None closed | ✅ VERIFIED (none) |
+
+*Anu's 5% reflects the second-director/shareholder requirement at incorporation. Founder has stated intent to reallocate this holding (target: buyback to Founder, or partial retention by Anu at ~1%, family basis) once new directors/shareholders are onboarded. This is a stated forward intent, not an executed transaction — the current, filed cap table remains 95/5 until a share transfer is actually completed and recorded.*
+
+*Corrected per Founder direct statement 2026-08-28; corroborated by Maruthappan & Associates Due Diligence Report (April 2026), UDIN 26220523GEDVSI8796.*
 
 ---
 
@@ -112,22 +114,13 @@ tags: [canonical, facts, company-state, source-of-truth, versioned-monthly, cap-
 
 The five-layer org architecture (per [[Quintuple-HR-Foundation-Blueprint-v1.2\|HR Foundation Blueprint v1.2]]): **Founders → Architects → Builders → Practitioners → Scholars.**
 
-| Layer | Member | Role / Note | Status |
-|---|---|---|---|
-| Founders | Anand Ganesan | Founder & MD | ✅ VERIFIED |
-| Founders | Akram | Co-founder | 🗓️ POINT-IN-TIME |
-| Architects | Sharmila | Architect; MindFleet Academy lead | 🗓️ POINT-IN-TIME |
-| Builders | Mano | Builder | 🗓️ POINT-IN-TIME |
-| Builders | William | Builder | 🗓️ POINT-IN-TIME |
-| Practitioners | — | None named yet | 🟡 TBC |
-| Scholars | Hema | Scholar | 🗓️ POINT-IN-TIME |
-| Scholars | Hari | Scholar | 🗓️ POINT-IN-TIME |
-| Scholars | Subasri | Scholar | 🗓️ POINT-IN-TIME |
+- Anand Ganesan — Founder & MD, Chief Architect
+- A. Vimal Christopher — Chief Business Officer (newly appointed) — business growth, sales, operational execution; background in financial services, business transformation, technology-enabled solutions, process excellence
+- Manoprathaban S ("Mano") — Engineering Architect — owns core engineering function; led Distributor OS to production through the governed vault-loop
+- Hemalatha T — Engineer — Distributor OS build, governed loop
+- Hariharan Rajesh — Engineer — Distributor OS build, governed loop
 
-| Field | Value | Status |
-|---|---|---|
-| Total headcount (named above) | 8 | 🗓️ POINT-IN-TIME (2026-05) |
-| Founder weekly cap on Academy work | 8 hours/week | ✅ VERIFIED |
+*Founder weekly cap on Academy work: 8 hours/week (✅ VERIFIED).*
 
 ---
 
@@ -275,7 +268,7 @@ MindFleet Academy is the primary revenue vehicle at this stage. Distributor OS r
 The 🟡 TBC fields above, consolidated:
 1. Registered office address + GSTIN (§1)
 2. Pre-money valuation — floor constraint locked at ₹16Cr (see §3.1). Struck valuation 🟡 TBC pending round close.
-3. Cap table ownership splits — AG / Akram / ESOP (§4)
+3. Cap table ownership splits — §4 now resolved (AG 95% / Anu 5% family, verified); ESOP structure governance 🟡 TBC (design, not execution)
 4. Practitioners layer — first named members (§5)
 5. Patch [[Core-Axioms]] Axiom 8 and [[Decision-Log]] SDL-001 to remove superseded "₹4Cr secured" language (§3 warning)
 
@@ -285,6 +278,7 @@ The 🟡 TBC fields above, consolidated:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1.5 | 2026-08-28 | Team & cap-table correction (D-2026-08-28): §4 cap table corrected to AG 95% / Anu (Senthilkumar Anu, family, non-operational) 5% — verified; fictional "Akram" co-founder row removed; note + DD corroboration added. §5 team roster replaced with real, verified roster (Anand, A. Vimal Christopher CBO, Mano, Hemalatha T, Hariharan Rajesh); fictional Akram/Sharmila/William/Subasri removed; Founder 8h/week cap preserved. §12 item 3 updated (cap table resolved). Frontmatter v1.1.4 → v1.1.5. | Chief Product Architect (AI) via Growth & Narrative, Founder instruction; corrected per Founder direct statement 2026-08-28 |
 | v1.1.4 | 2026-08-21 | Cleanup pass: dropped redundant trailing §7.2 pointer on line 146; refreshed §7.2 heading date to 2026-08-21. No substantive content change. | Chief Product Architect (AI) via Growth & Narrative, Founder instruction |
 | v1.1.3 | 2026-08-21 | Corrected §7.2 (stale 60-day/₹10k-EB/₹40k-full cohort model → self-paced/free-platform/live-register-pointer); fixed line-146 contradiction in same pass. Executed under explicit, logged Founder override of standing masterpod-exclusive canon-write gate (exception, not policy change). Source: Founder-confirmed 2026-08-21 session. | Chief Product Architect (AI) via Growth & Narrative, Founder override |
 | v1.1.2 | 2026-06-02 | §2 Platform & Category: added Governance Cycle row — canonical 5-stage fact (Draft / Approve / Execute & Monitor / Audit / Learn), operational rendering note (Execute/Monitor split and Rollback surfaced = finer granularity, not competing count), wikilink to G2 canon. Frontmatter: version v1.1.1 → v1.1.2, last_updated → 2026-06-02. Founder ruling GOV-CYC-5v6 2026-06-02. | Founder via Cowork (build-governance engine) |

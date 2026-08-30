@@ -2,9 +2,9 @@
 title: Legal and Governance Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-27
+last_updated: 2026-08-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -57,7 +57,7 @@ Legal does not generate revenue. It determines whether revenue can be kept, whet
 
 **Failure Mode 1 — Unprotected brand.** Quintuple Technology, MindFleet, Distributor OS, Thaarai, MindFleet Academy — all are unregistered trademarks at lock date. Any party in India can begin using these names commercially, and Quintuple has no registered right to prevent it. At the point of commercial traction, unregistered brand names attract imitators. Trademark registration begins today, not after traction.
 
-**Failure Mode 2 — Unclean cap table.** Akram Khan is a named Co-Founder operationally active at Quintuple without executed equity. An investor who discovers — in diligence — that a co-founder has no recorded equity will interpret it as either an undisclosed dispute or a governance failure. Either interpretation kills the round. The SHA must be executed before any investor conversation is initiated.
+**Failure Mode 2 — Unclean cap table.** The Founder/family cap structure (AG 95% / Anu 5%) is verified, but the governing instruments are not yet executed — the Shareholders' Agreement, statutory registers, and ESOP structure remain outstanding. An investor who discovers — in diligence — that the company's statutory records do not match its claimed ownership structure, or that an ESOP/register instrument is unexecuted, will interpret it as either an undisclosed dispute or a governance failure. Either interpretation kills the round. The cap-table instruments must be executed before any investor conversation is initiated.
 
 **Failure Mode 3 — Unprotected personal data.** Academy B2C students are being enrolled and their personal data (name, contact, payment) is being collected. DPDPA 2023 requires notice and consent mechanisms before collection. No compliant consent mechanism exists at lock date. Quintuple is a live Data Fiduciary with active compliance obligations it is not meeting.
 
@@ -101,7 +101,7 @@ Quintuple requires three distinct professional engagements. These are not interc
 | Professional | Mandate | Current State | P0 Action |
 |---|---|---|---|
 | **Chartered Accountant (CA)** | Statutory financial compliance: TDS, GST, advance tax, ROC financial statements, ITR, books of accounts. | Informal on-demand engagement. Formalisation in progress per [[Finance-and-Capital-Operations-Blueprint-v1.0]] §3A.S3. | Formalise engagement immediately — see Finance Blueprint |
-| **Company Secretary (CS)** | Corporate secretarial: cap table instruments (SHA, Form SH-1, PAS-3, MGT-14), board resolutions, statutory registers, AGM management, ESOP scheme registration. | **Not appointed.** No CS at lock date. | **Appoint CS within 30 days — required for Akram equity execution** |
+| **Company Secretary (CS)** | Corporate secretarial: cap table instruments (SHA, Form SH-1, PAS-3, MGT-14), board resolutions, statutory registers, AGM management, ESOP scheme registration. | **Not appointed.** No CS at lock date. | **Appoint CS within 30 days — required for cap-structure instrument execution (SHA, ESOP) and board/register hygiene before investors** |
 | **Startup Law Firm** | Commercial contracts, IP registration, employment law, data privacy (DPDPA), investor documentation, AI governance framework. | Informal on-demand relationship. Not formalised. | **Formalise engagement within 30 days** |
 
 A critical note on scope demarcation: a CA cannot perform CS work. A CS cannot provide legal advice on commercial contracts. A lawyer cannot prepare tax returns. Requests outside each professional's statutory mandate must be routed to the correct professional — not answered by whoever is most available.
@@ -130,8 +130,8 @@ The first Distributor OS SaaS agreement takes the law firm 10 hours to draft. Wi
 | Trademark registration | **None filed** | 🔴 HIGH — brand exposure daily |
 | DPDPA compliance | **Not established** — student data being collected | 🔴 HIGH — live compliance gap |
 | POSH ICC | Not constituted — external member not appointed | 🔴 HIGH — legally overdue |
-| Employment agreements | Akram and Sharmila agreements drafted, not executed | 🟡 MEDIUM — operationally active informally |
-| Cap table instruments | Akram equity not executed | 🔴 HIGH — before investor conversations |
+| Employment agreements | Current team (Mano, Hemalatha T, Hariharan Rajesh) agreements — execution status TBC | 🟡 MEDIUM — team operationally active; executed-agreement status not confirmed |
+| Cap table instruments | Founder/family cap verified (95/5) but SHA + ESOP instruments not executed | 🔴 HIGH — before investor conversations |
 | Website privacy policy | **Not published** — website live | 🔴 HIGH — DPDPA violation |
 
 ### 2.2 Pre-Legal Emergency Track
@@ -144,13 +144,13 @@ Five legal items with live deadlines or active compliance violations. These are 
 | **Website Privacy Policy (DPDPA-compliant)** | Website live at www.quintt.co.in. Student and visitor data being collected without a published, DPDPA-compliant privacy policy. Violates DPDPA 2023 Data Fiduciary obligations. | **This week** | Founder + law firm |
 | **DPDPA Consent Mechanism for B2C Students** | 40–50 students providing personal data for Academy enrollment. No formal data processing consent obtained. DPDPA requires notice and explicit consent before data collection. | **Before any further enrollment** | Founder + law firm |
 | **Trademark Filing (priority: Quintuple Technology, MindFleet)** | No trademark applications filed. Filing date = priority date. Every day without filing is a day of unprotected brand exposure for live commercial brands. | **Within 2 weeks** | Founder + law firm |
-| **CS Appointment** | Required specifically for Akram SHA execution (2–3 month timeline). CS process takes 2–4 weeks to engage and onboard. Must start now to meet the 2–3 month equity execution window. | **Within 2 weeks** | Founder |
+| **CS Appointment** | Required for cap-structure instrument execution (founder SHA, ESOP scheme) and board/register hygiene ahead of investor conversations. CS process takes 2–4 weeks to engage and onboard. Offset risk: an unexecuted SHA/ESOP at diligence is a round-killing event. | **Within 2 weeks** | Founder |
 
 ### 2.3 Pending Legal Instruments
 
 | Instrument | Status | Urgency |
 |---|---|---|
-| Akram Khan Co-Founder Agreement v2.1 + SHA | Drafted, open for revision, **not executed** | Execute within 2–3 months (agreed timeline). Before any investor conversation. |
+| Founder/family Shareholders' Agreement (AG 95% / Anu 5%) | Not executed | Execute before any investor conversation. |
 | Sharmila Employment Agreement v1.1 | Drafted, open for revision, **not executed** | Execute within 30 days. Both parties operationally active. |
 | Academy Enrollment Agreement | Not yet authored — specification in [[Business-Sales-and-GTM-Blueprint-v1.0]] §3A.S4 | **P0 — before any further B2C collections** |
 | Distributor OS Commercial Agreement Template | Not authored | P0 — before first new commercial customer |
@@ -210,20 +210,19 @@ Five legal items with live deadlines or active compliance violations. These are 
 
 **Pre-Series A: Founder as sole director** acts as the decision authority for all board-level matters. All material decisions — capital deployment above 🟡 TBC threshold, new equity issuance, change of registered office, change to MOA/AOA — require a formal board resolution even with one director. These resolutions are drafted by the CS, approved by the Founder, and committed to `08_Legal-and-Governance/Corporate-Legal/Board-Resolutions/`.
 
-**Cap table instruments — Akram equity execution (most urgent item):**
+**Cap table instruments — founder/family cap structure (most urgent item):**
 
-Akram Khan is operationally active as Co-Founder & CBO. His equity (3% base + milestone escalation to 5% per Co-Founder Agreement v2.1 draft) is not recorded in the company's statutory records. Execution sequence:
+The Founder/family cap structure (AG 95% / Anu 5%) is verified, but the governing instruments are not yet executed in the company's statutory records. Execution sequence:
 
 1. CS appointed (within 2 weeks — pre-condition for all steps below)
-2. Co-Founder Agreement v2.1 finalised and executed (Founder + Akram + law firm review)
-3. Shareholders' Agreement (SHA) drafted and executed — governs rights, restrictions, ROFR, tag-along, drag-along, founder vesting
-4. Board resolution authorising share issuance to Akram
-5. Form SH-1 (share certificate) issued
-6. Form MGT-14 / PAS-3 filed with ROC within 30 days of share issuance
-7. Statutory register of members (Form MGT-1) updated
-8. Cap-Table-Registry-v1.0 (Closed IP — per [[Finance-and-Capital-Operations-Blueprint-v1.0]] §3A.S5) updated
+2. Shareholders' Agreement (SHA) drafted and executed — governs rights, restrictions, ROFR, tag-along, drag-along, founder vesting
+3. Board resolution authorising the recorded shareholding (95/5 founder/family structure) and any future issuance
+4. Form SH-1 (share certificate) issued
+5. Form MGT-14 / PAS-3 filed with ROC within 30 days of share issuance
+6. Statutory register of members (Form MGT-1) updated
+7. Cap-Table-Registry-v1.0 (Closed IP — per [[Finance-and-Capital-Operations-Blueprint-v1.0]] §3A.S5) updated
 
-**Target timeline:** July–August 2026 (2–3 months per Founder-Akram agreement). Hard constraint: before any investor conversation is initiated. Investor discovery of an unexecuted co-founder equity arrangement during diligence is a round-killing event.
+**Target timeline:** before any investor conversation is initiated; timeline set by Founder and CS on appointment. Hard constraint: investor discovery that statutory records do not match the claimed ownership structure — or an unexecuted SHA/ESOP at diligence — is a round-killing event.
 
 **ESOP scheme:** Not yet structured. Structure decision is Founder-owned (pool size, vesting schedule, option price basis). Once decided, CS executes the ESOP scheme under Companies Act 2013 §62(1)(b). The [[ESOP-Scheme-Structure-v1.0]] (P1 child) documents the structure once the Founder makes the strategic decision.
 
@@ -825,6 +824,7 @@ executes without defined HITL authority confirmation.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-08-28 | Team & cap-table correction (D-2026-08-28): removed Akram-equity-blocker / co-founder-equity language from B7-scoped sections — §1.1 Failure Mode 2 (cap table now AG 95% / Anu 5% verified; re-pointed to instrument hygiene), §1.4 CS mandate (cap-structure instruments), §2.1 Employment/Cap-table instruments rows (removed Akram/Sharmila; current-roster status flagged TBC), §2.2 CS Appointment, §2.3 Pending Instruments (Akram Co-Founder Agreement row → founder/family SHA), and §2.3 "Cap table instruments" execution sequence (re-pointed from Akram equity to founder/family cap-structure instruments; timeline set by Founder+CS). Version v1.0 → v1.0.1 (locked-doc patch-bump). Residual: scattered Akram/Sharmila references outside B7 line scope (incl. §2.2 POSH row, §Professional-Services, §Child Documents, §Metrics, §Glossary) flagged for a follow-up sweep. | Founder (Anand Ganesan) — corrected per Founder direct statement 2026-08-28 |
 | v1.0 | 2026-05-21 | Initial Legal & Governance Blueprint authored. Establishes seven Legal sub-domains: Corporate Legal & Governance (Companies Act compliance, Akram equity execution, ESOP structure, board governance), Commercial Contracts (full template library — SaaS agreement, Academy MoU, Enrollment Agreement, NDAs, employment templates), Intellectual Property (trademark strategy for five marks across two priority tiers — filing this week; IP assignment framework; vault IP classification legal enforcement), Data Privacy & Digital Compliance (DPDPA 2023 — Quintuple as Data Fiduciary; website privacy policy P0; consent mechanism for B2C student data; AI persona DPDPA framework), Employment Law (POSH ICC — legally overdue, external member appointment this week; employment agreement mandatory clauses; contractor classification), AI Governance Framework (legalpod-ethicspod boundary canonical; India regulatory landscape; AI liability framework; DPDPA AI processing), Vertical Regulatory Compliance (per-vertical regulatory mapping; Collections OS, Pharma OS, Clinic OS, Edu OS pre-activation assessments). Documents Pre-Legal Emergency Track: five items with live deadlines — POSH ICC, website privacy policy, DPDPA consent, trademark filing, CS appointment. Confirms three-professional-relationship architecture: CA (formalising per Finance Blueprint), CS (appointment within 2 weeks — required for Akram equity), startup law firm (formalising within 30 days). Locks legalpod-as-institutional-memory constraint — legalpod does not provide legal advice; professional layer provides judgment. Akram equity execution timeline: 2–3 months (July–August 2026), before any investor conversation. No trademark applications filed at lock date — filing this week for Quintuple Technology and MindFleet. DPDPA violations: website live without privacy policy; student data collected without consent mechanism — both addressed as P0 this week. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. All figures from [[Canonical-Facts-v2026-05]]; no fabrication. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 
 ---

@@ -1,8 +1,15 @@
 ---
 title: Canonical-Facts-v2026-05 — Consolidated Patch v2
 type: vault-patch
-status: pending-application
-last_updated: 2026-05-21
+status: superseded
+last_updated: 2026-08-28
+superseded_by: "[[D-2026-08-28-team-cap-table-correction]]"
+superseded_reason: >
+  VOID — this patch referenced a fictional equity holder ("Akram", co-founder
+  equity) and a pre-verified cap table state. The cap table is now corrected
+  per Founder direct statement 2026-08-28 (AG 95% / Anu 5%, verified) and the
+  fictional roster is removed across canon. This patch is void and must not be
+  applied. See decision-2026-08-28-team-cap-table-correction.md.
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 supersedes: Canonical-Facts-Layer-B-Patch-2026-05-21.md

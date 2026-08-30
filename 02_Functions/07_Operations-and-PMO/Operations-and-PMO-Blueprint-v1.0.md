@@ -2,9 +2,9 @@
 title: Operations and PMO Blueprint v1.0
 type: function-blueprint
 status: locked
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
-last_updated: 2026-05-27
+last_updated: 2026-08-28
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -120,7 +120,7 @@ Without Operations capturing and committing this context to the vault, the execu
 | Dimension | Current State | Risk Level |
 |---|---|---|
 | pmopod human operator | **Founder** — held informally | Acceptable at current scale; not scalable past 15 projects |
-| William A (Academy ops) | pmopod partial scope — Academy delivery operations | Active, supervised by Sharmila |
+| Academy ops (pmopod partial scope) | pmopod partial scope — Academy delivery operations | 🟡 Active — Owner TBC |
 | Internal Operations Lead (L3) | Not yet hired — trigger: MindFleet for Quintuple internal launch (Month 6–7) | Planned and sequenced correctly |
 | PMO tooling | Asana (active), Notion (deprecating within 60 days), Google Sheets (transitioning) | 🟡 MEDIUM — Notion deprecation must be managed |
 | Project tracking | No formal tracking — all in Founder's working memory | 🔴 HIGH — cognitive overload risk |
@@ -463,7 +463,7 @@ pmopod owns the operational discipline of these forums — not the content decis
 | L2 Architects Meeting | Weekly | Circulates agenda 24 hours prior; captures action items; logs decisions |
 | All-Hands | Bi-weekly | Coordinates content with Founder; produces summary note |
 | Engineering Standup | Daily | Summary note only — not verbatim; logs any cross-function blockers raised |
-| Academy Operations Sync | Weekly | Sharmila + William own; pmopod receives summary for portfolio tracking |
+| Academy Operations Sync | Weekly | 🟡 Owner TBC; pmopod receives summary for portfolio tracking |
 | Founder 1:1s | Monthly with each L2 | Notes private; pmopod tracks only action items agreed (not content) |
 | Town Hall (quarterly) | Quarterly | Coordinates logistics; produces public summary |
 
@@ -646,7 +646,7 @@ pmopod produces the information that enables Founder decisions. The Founder deci
 | **L2 Architects** | Programme ownership and function-level ops | Each L2 owns the Type B projects within their function. Contributes to L2 Architects Meeting. Executes SOPs for their function. | Approves Type B project timelines within their function. Escalates to Founder for cross-function dependencies and 🔴 RED items. |
 | **L3 Builders** — Internal Operations Lead | pmopod operator (trigger: MindFleet for Quintuple internal launch, Month 6–7) | Day-to-day portfolio tracking. Weekly portfolio view production. Meeting facilitation. Decision-Log maintenance. Notion deprecation. Tool access management. | Manages PMO system. No programme authority. Reports to Founder. |
 | **L4 Practitioners** | Vertical Program Managers (one per vertical at scale) | Vertical-specific operations management — tenant onboarding, delivery operations, SLA monitoring per vertical. | Manages vertical operations. Escalates technical issues to ctopod; commercial issues to salespod; financial issues to cfopod. |
-| **L5 Scholars** (William A — Academy ops) | Academy operations support | Session scheduling support, attendance tracking, student coordination, certificate logistics. | Supervised execution under Sharmila. |
+| **L5 Scholars** (Academy ops — Owner TBC) | Academy operations support | Session scheduling support, attendance tracking, student coordination, certificate logistics. | Supervised execution — Owner TBC. |
 
 ### 4.2 The Founder-Held Operations Gap
 
@@ -679,10 +679,10 @@ Nothing is initiated by verbal agreement alone. Every initiated initiative has a
 | Day | Activity | Owner | Output |
 |---|---|---|---|
 | **Monday** | Portfolio view produced | pmopod | One-page view for Founder/masterpod Synthesis briefing |
-| **Monday** | Founder Weekly Sync | Founder + Akram | Decisions and actions committed to Decision-Log |
+| **Monday** | Founder Weekly Sync | Founder + Vimal Christopher (CBO) | Decisions and actions committed to Decision-Log |
 | **Daily** | Engineering Standup | Mano | Summary note; cross-function blockers flagged |
 | **Weekly (flexible)** | L2 Architects Meeting | Founder + all L2s | Action items captured; decisions committed |
-| **Weekly** | Academy Operations Sync | Sharmila + William | Academy status; blockers escalated |
+| **Weekly** | Academy Operations Sync | 🟡 Owner TBC | Academy status; blockers escalated |
 | **Bi-weekly** | All-Hands | Full team | Company update; milestone announcements |
 | **Monthly** | Founder 1:1s | Founder + each L2 | Coaching; escalations; strategic alignment |
 | **Monday (each)** | Status updates from all programme owners | Each owner | Portfolio tracker updated |
@@ -710,7 +710,7 @@ Replacing the WhatsApp-only model with a structured protocol:
 1. Tenant raises issue via support@quintt.co.in (email) or the dedicated support channel
 2. pmopod / William (intake role) acknowledges within the response SLA per severity (P1: 30 min, P2: 2hr, P3: 4hr, P4: 1 day)
 3. Ticket number assigned; tenant notified via email and WhatsApp with ticket number
-4. Issue classified per severity matrix; assigned to Mano (Engineering) if technical, Akram if commercial, Sharmila if Academy-related
+4. Issue classified per severity matrix; assigned to Mano (Engineering) if technical, Vimal Christopher (CBO) if commercial, 🟡 Owner TBC if Academy-related
 5. Resolution updates sent to tenant at each status change
 6. Issue resolved → tenant confirmed → ticket closed → issue summary committed to `07_Operations/Vertical-Operations/Distributor-OS/` for knowledge base
 7. P1 and P2 issues reviewed in weekly Engineering Standup summary for pattern identification
@@ -893,6 +893,7 @@ Manual protocol until Observability infrastructure is deployed:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-08-28 | Team & cap-table correction (D-2026-08-28): removed fictional names from in-scope meeting cadences and reporting lines. §5.2 Founder Weekly Sync owner move to Vimal Christopher (CBO); Academy Operations Sync (both §5.2 and cadence-reporting line) marked &#39;🟡 Owner TBC&#39; — Academy ownership undecided, not forced onto an Engineer; §2.1 Academy-ops row and § L5 Scholars supervisory lines marked Owner TBC (William/Sharmila removed); escalation routing updated (commercial → Vimal Christopher CBO; Academy-related → 🟡 Owner TBC). Broader project-ownership/SOP/persona-interop rows referencing departed names remain held as residuals for a follow-up pass (out of B6 scope). Version v1.0 → v1.0.1 (locked-doc patch-bump). | Founder (Anand Ganesan) — corrected per Founder direct statement 2026-08-28 |
 | v1.0 | 2026-05-21 | Initial Operations & PMO Blueprint authored. Establishes full PMO methodology with three-tier project classification (Type A Strategic Programmes / Type B Operational Projects / Type C Recurring Operations) as the core architectural decision. Locks the Cowork Action Register as pmopod's first major programme output and the primary vault completion mechanism — generated once all 8 function blueprints are complete. Defines the Pre-PMO Emergency Track for five P0 actions with live deadlines (GST, CA appointment, enrollment agreement, CRM, Academy cohort delivery) that cannot wait for the normal PMO sequence. Documents AI Persona Operations Monitoring as a novel PMO function — tracking inter-persona commission cycles, output quality, and feedback loops. Establishes Decision-Log as the most urgent operational artefact to activate (no hire required; requires discipline only). Defines the six sub-domains: Programme Portfolio Management (full PMO methodology), Vertical Operations Management (Distributor OS support model replacing WhatsApp + Academy cohort delivery), Cross-Function Coordination (seven forums per HR Blueprint), MindFleet for Quintuple Build Programme (meta-programme tracking), Tool and Vendor Management (Notion deprecation + tooling transition), Operational Intelligence and Retrospectives (learning loop). Locks Internal Operations Lead hire trigger at MindFleet for Quintuple internal launch (Month 6–7 per HR Blueprint §7.3). Records current portfolio as entirely informally tracked — Monday portfolio view format designed for Founder self-operation until L3 hire. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. All figures from [[Canonical-Facts-v2026-05]]; no fabrication. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 
 ---
