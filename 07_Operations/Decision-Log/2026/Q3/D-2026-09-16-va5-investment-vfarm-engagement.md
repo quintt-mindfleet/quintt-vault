@@ -36,7 +36,7 @@ V-FARM approached Quintuple as both a prior service-seeker (previously quoted �
 ## Root Cause / Rationale
 
 - Decision Filters applied (per `[[Decision-Framework]]`): V-FARM passes Filter 1 (Intelligence Scalability) and Filter 4 (Category Position) **only** because of the IP-license structure — architecture stays Quintuple's, positioning V-FARM as a candidate third vertical instantiation (after Distributor-OS, Edu-OS) rather than pure bespoke services.
-- MVP scope (66%) deliberately excludes items gated on physical infrastructure Quintuple doesn't control: live CCTV hardware (software layer built, demoed on simulated feed) and live GPS/mobile-app-dependent delivery tracking (deferred to Phase 2 alongside the native app).
+- MVP scope (69% touched — 62 full, 15 partial) deliberately excludes items gated on physical infrastructure Quintuple doesn't control: live CCTV hardware (software layer built, demoed on simulated feed) and live GPS/mobile-app-dependent delivery tracking (deferred to Phase 2 alongside the native app).
 - ₹150 Cr expansion figure is VA5-CEO-stated (G. Manikandan), contingent on demonstrated execution — logged as attributed investor statement, not committed capital.
 
 ## Recurrence Risk
