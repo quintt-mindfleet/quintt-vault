@@ -15,7 +15,7 @@ related:
   - "[[Strategic-Initiative-Protocol-v1.0]]"
   - "[[Decision-Framework]]"
   - "[[Founder-Risk-Model]]"
-vault_path: Quintuple-KB/07_Operations/Decision-Log/D-2026-09-16-va5-investment-vfarm-engagement.md
+vault_path: Quintuple-KB/07_Operations/Decision-Log/2026/Q3/D-2026-09-16-va5-investment-vfarm-engagement.md
 tags: [decision-log, va5, v-farm, investment, fundraising, initiative]
 ---
 
@@ -28,7 +28,7 @@ V-FARM approached Quintuple as both a prior service-seeker (previously quoted �
 ## Decision
 
 1. **VA5 investment:** ₹1 Cr for 8% equity, ₹12.5 Cr post-money valuation, Friends & Family round. Tranche 1 (₹50L) released on V-FARM MVP completion. Post-round cap table: AG 87% / Anu 5% / VA5 8%.
-2. **V-FARM engagement:** ₹15L total fee, ₹5L advance on signing, ₹10L milestone-linked (M1 ₹5L functional demo, M2 ₹5L MVP acceptance). 45–60 day timeline. Scope: 74 of 112 SRS requirements (66%), web-browser only, no native app. Full scope/exclusion breakdown in `03_Verticals/09_V-Farm/`.
+2. **V-FARM engagement:** ₹15L total fee, ₹5L advance on signing, ₹10L milestone-linked (M1 ₹5L functional demo, M2 ₹5L MVP acceptance). 45–60 day timeline. Scope: 77 of 112 SRS requirements touched — 62 full, 15 partial (69%), web-browser only, no native app. See [[V-Farm-Engagement-Terms-v1.0]] for full module-level breakdown.
 3. **IP structure:** V-FARM's supplied specs/documents remain V-FARM IP. Quintuple's architecture (reusable engine components) remains Quintuple IP, licensed to V-FARM for operational use — not transferred.
 4. **CTO proposal:** Founder proposed as V-FARM's CTO on a 6-month production-milestone basis, ≥10% equity in V-FARM (separate entity, not yet registered). Requires arm's-length disclosure: Quintuple's vendor fees to V-FARM set independent of Founder's personal equity stake in V-FARM, disclosed to V-FARM's cap table.
 5. **AgriFly:** Not reactivated. Flagged for researchpod revalidation (source material ~1.8 years stale) before any Vertical Activation assessment. Company-wide hiring (10–15 roles) confirmed as independent of AgriFly's status.
@@ -48,3 +48,10 @@ V-FARM approached Quintuple as both a prior service-seeker (previously quoted �
 ## Status
 
 **Living.** Commercial terms and MVP scope locked for signing 2026-09-17. Cap table, IP-license clause, and CTO-disclosure clause to be reflected in executed legal instruments by legalpod. Open items above remain outstanding and are not blocking for tomorrow's signing.
+
+## Amendment (2026-09-16, same day)
+
+Scope figure corrected from an earlier conversational approximation (74/112, 66%)
+to the verified figure (77/112, 69% — 62 full + 15 partial) after full item-level
+recomputation against the 112-row source register. See V-Farm-Engagement-Terms-v1.0
+changelog.
