@@ -21,7 +21,7 @@ tags: [brand-design, color-system, canonical, migrated-from-notion, review-pendi
 ---
 
 > [!note]
-> Migrated from Notion (Canonical) to Quintuple-KB vault on 2026-05-21. This is the canonical Quintuple Technology & MindFleet brand color system. Status: **migrated-review-pending** — Anand Ganesan and Akram Khan to verify completeness against current website implementation at www.quintt.co.in. This is the source for the Brand Visual Design System referenced in [[Customer-and-Product-Experience-Blueprint-v1.0]] §3B.D1.
+> Migrated from Notion (Canonical) to Quintuple-KB vault on 2026-05-21. This is the canonical Quintuple Technology & MindFleet brand color system. Status: **migrated-review-pending** — Anand Ganesan to verify completeness against current website implementation at www.quintt.co.in. This is the source for the Brand Visual Design System referenced in [[Customer-and-Product-Experience-Blueprint-v1.0]] §3B.D1.
 
 ## Document Metadata
 
@@ -535,5 +535,6 @@ Direct from MindFleet Narrative Stack v2.1, these non-negotiables govern every c
 
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
+| 2.0 | 2026-09-16 | AG | BATCH 1.5 — review-pending note updated: "Anand Ganesan and Akram Khan to verify" → "Anand Ganesan to verify" (Akram is a fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump. |
 | 1.0 | March 2026 | AG | Initial brand color system. Six palettes. Full token reference. |
 | 2.0 | March 2026 | AG | Full narrative alignment per MindFleet Narrative Stack v2.1. Palette-to-architecture mapping added. Narrative non-negotiables applied. Plug-and-play theme architecture documented. Complete CSS token reference verified against live codebase audit. |

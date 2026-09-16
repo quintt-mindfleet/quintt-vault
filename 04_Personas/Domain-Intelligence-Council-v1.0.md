@@ -86,8 +86,8 @@ Three variables determine each persona's oversight classification.
 | [[ethicspod-Scope-v1.0\|ethicspod]] | 2 | 3 | 3 | **8** | **MANDATORY** | Founder (sole until dedicated owner) |
 | [[masterpod-Scope-v1.0\|masterpod]] | 2 | 2 | 1 | **5** | RECOMMENDED | Founder (inherent; already built in) |
 | [[ctopod-Scope-v1.0\|ctopod]] | 2 | 2 | 1 | **5** | RECOMMENDED | Mano, Engineering Architect |
-| [[cmopod-Scope-v1.0\|cmopod]] | 2 | 1 | 1 | **4** | RECOMMENDED | Akram (CBO) + Founder |
-| [[salespod-Scope-v1.0\|salespod]] | 2 | 1 | 1 | **4** | RECOMMENDED | Akram (CBO) |
+| [[cmopod-Scope-v1.0\|cmopod]] | 2 | 1 | 1 | **4** | RECOMMENDED | Founder (interim) + Founder |
+| [[salespod-Scope-v1.0\|salespod]] | 2 | 1 | 1 | **4** | RECOMMENDED | Founder (interim) |
 | [[researchpod-Scope-v1.0\|researchpod]] | 1 | 2 | 1 | **4** | RECOMMENDED | Founder |
 | [[pmopod-Scope-v1.0\|pmopod]] | 1 | 1 | 1 | **3** | OPTIONAL | Standard HITL |
 | [[supportpod-Scope-v1.0\|supportpod]] | 1 | 1 | 1 | **3** | OPTIONAL | Standard HITL |
@@ -174,5 +174,6 @@ operation is enabled at scale.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-09-16 | BATCH 1.5 — mechanical Akram-reference removal (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump. §3 cmopod and salespod owner cells: "Akram (CBO)" → "Founder (interim)". | Cowork per Founder direction |
 | v1.0 | 2026-05-22 | Initial DIC Master Architecture authored for Layer B (internal Quintuple KB). Adapted from DDR-001 (locked 2026-05-20). External advisory board elements not applicable to internal context. Full scoring framework, HITL specifications for 4 mandatory personas, and product architecture requirements documented. | Cowork per Founder direction |
 | v1.0.1 | 2026-05-26 | File renamed `00_Domain-Intelligence-Council.md` → `Domain-Intelligence-Council-v1.0.md` for VMA §7/§8 compliance (dropped the `00_` ordering prefix, added the version suffix). Updated `vault_path`. Fixed broken `related:` link from `[[HR-Foundation-Blueprint-v1.2]]` to `[[Quintuple-HR-Foundation-Blueprint-v1.2]]`. No canon content change; classification, scoring, and HITL specifications unchanged. | Cowork per Founder direction |

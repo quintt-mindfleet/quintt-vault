@@ -230,7 +230,7 @@ The Core Truth is **translated — never changed** — for three audiences. Each
 | **Our role** | Arithmetic exposé + discipline identity | The evaluator's toolkit — make them the auditor | Employability evidence they can defend publicly |
 | **Core line** | "We don't sell you a salary. We teach you a discipline." | "Three questions before paying for any course." | "Employability you can defend — every claim auditable." |
 | **Language** | Tanglish (GenZ code-switching) | Formal, respectful Tamil | Professional English |
-| **Channels** | Instagram, WhatsApp, YouTube | WhatsApp forwards, Facebook, print one-pager | LinkedIn, direct outreach (Akram), TPO meetings |
+| **Channels** | Instagram, WhatsApp, YouTube | WhatsApp forwards, Facebook, print one-pager | LinkedIn, direct outreach (Founder), TPO meetings |
 | **Sequence** | Launch week | Week 1–2 | Week 3+ (armed with real enrollment clusters) |
 
 ### 8.1 Student narrative — key elements
@@ -405,6 +405,7 @@ Approved verbatim. Use as written; adaptations require Founder approval.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-09-16 | BATCH 1.5 — §8 college-channel row: "direct outreach (Akram)" → "direct outreach (Founder)" (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump. | AG + Claude (GTM session) |
 | v1.0 | 2026-06-12 | Initial doctrine codified from GTM narrative sessions: Core Truth, Central Claim, Honest Promise manifesto, Arithmetic Exposé, Evidence Stack (11 facts), Proof Asset Register (5 exhibits + build log), 7 psychological levers, three audience translations (student/parent/college), competitive position (5 tiers), red lines, voice strategy, message map, canonical lines library. | AG + Claude (GTM session) |
 | v1.1 | 2026-08-11 | Relocated from 03_MindFleet-Academy-Platform/ (misfiled, reference-only zone) to 02_MindFleet-Academy/ matching the document's own vault_path. §0 added, anchoring this doctrine to Quintuple-Narrative-Hierarchy-v0.1 as the company-level spine. No content changes to §1–§14. | AG + Claude (GTM session) |
 | v1.2 | 2026-08-11 | §7 marked STALE (2026-08-11) — Founding-Member/500-seat-cap mechanic superseded; pricing and launch mechanics deferred pending foundation completion (per Founder). No mechanic locked. Old content preserved, not deleted, pending replacement. SIASC clause dropped — not present in this file. | AG + Claude (GTM session) |
