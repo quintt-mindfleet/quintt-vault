@@ -124,13 +124,13 @@ designpod's contribution to C is different: it accumulates the user research, us
 | Dimension | Current State | Risk Level |
 |---|---|---|
 | supportpod human operator | Founder — held informally | Acceptable at current scale |
-| designpod human operator | Founder — held informally | Acceptable; design needs partially covered by cmopod (Akram) |
+| designpod human operator | Founder — held informally | Acceptable; design needs partially covered by cmopod |
 | Customer Experience Lead (L3) | Not yet hired — trigger: 15 paying clients | Planned and sequenced |
 | Experience Architect (L2) | Not yet hired — trigger: 25 paying clients | Planned and sequenced |
 | Design Architect (L2) | Not yet hired — trigger: post-25 client product UX maturation | Planned and sequenced |
 | Customer feedback infrastructure | **Zero** — no CSAT, NPS, or feedback mechanisms for any product | 🔴 HIGH — Academy B2C cohort imminent |
 | Thaarai interaction quality monitoring | **Zero** — no logs, no ratings, no quality framework | 🔴 HIGH — production AI persona with no quality visibility |
-| MYLK Factory formal account management | **None** — entirely informal (WhatsApp/Akram relationship) | 🟡 MEDIUM — live production tenant |
+| MYLK Factory formal account management | **None** — entirely informal (WhatsApp/commercial lead relationship) | 🟡 MEDIUM — live production tenant |
 | Academy student feedback | **None** — observation-only (Sharmila) | 🔴 HIGH — cohort 1 imminent |
 | Design system | **None** — ad hoc design per need | 🟡 MEDIUM — workable until 10+ marketing assets in production |
 
@@ -206,13 +206,13 @@ The following do not exist at lock date:
 Health score thresholds:
 - 🟢 GREEN (70–100): Healthy. Standard retention motion.
 - 🟡 AMBER (40–69): At risk. Proactive outreach — what is the friction point?
-- 🔴 RED (0–39): Churn risk. Immediate Founder and Akram escalation. Root cause analysis required.
+- 🔴 RED (0–39): Churn risk. Immediate Founder and commercial lead escalation. Root cause analysis required.
 
 **MYLK Factory formal account management (immediate P0):**
 
-MYLK Factory is Tenant 1 — the live production proof point for Distributor OS. The current relationship is entirely informal (Akram/Mano via WhatsApp). This is commercially and architecturally insufficient. The [[MYLK-Factory-Customer-Success-Protocol-v1.0]] (P0 child) establishes:
+MYLK Factory is Tenant 1 — the live production proof point for Distributor OS. The current relationship is entirely informal (commercial lead/Mano via WhatsApp). This is commercially and architecturally insufficient. The [[MYLK-Factory-Customer-Success-Protocol-v1.0]] (P0 child) establishes:
 
-- Monthly check-in cadence (30-minute structured call — Akram + MYLK Factory decision-maker)
+- Monthly check-in cadence (30-minute structured call — commercial lead + MYLK Factory decision-maker)
 - Quarterly Business Review (QBR) — deeper review of operational outcomes, Thaarai interaction quality, and commercial relationship
 - Formal escalation path (separate from WhatsApp support)
 - NPS or CSAT measurement at each QBR
@@ -220,11 +220,11 @@ MYLK Factory is Tenant 1 — the live production proof point for Distributor OS.
 
 MYLK Factory is also the first candidate for the Distributor OS case study (per [[Business-Sales-and-GTM-Blueprint-v1.0]] §6.3). A formal account management relationship is the prerequisite for asking MYLK Factory to participate in a case study.
 
-**Academy B2B college relationship experience:** Once the first MoU is signed, Sharmila leads delivery and Akram manages the commercial relationship. supportpod ensures there is a structured mid-programme check-in (after 50% of sessions are complete) and an end-of-cohort review (outcomes delivered vs MoU commitments). The review produces the data for the case study and the MoU renewal conversation.
+**Academy B2B college relationship experience:** Once the first MoU is signed, Sharmila leads delivery and the commercial lead manages the commercial relationship. supportpod ensures there is a structured mid-programme check-in (after 50% of sessions are complete) and an end-of-cohort review (outcomes delivered vs MoU commitments). The review produces the data for the case study and the MoU renewal conversation.
 
 **Churn and expansion signals.** The health scoring system surfaces two types of signals monthly:
-- Churn risk signals → immediate Akram and Founder notification → retention intervention
-- Expansion signals (heavy usage of a module approaching tier limit; enquiries about additional warehouses or add-ons) → Akram notified for upgrade conversation
+- Churn risk signals → immediate commercial lead and Founder notification → retention intervention
+- Expansion signals (heavy usage of a module approaching tier limit; enquiries about additional warehouses or add-ons) → commercial lead notified for upgrade conversation
 
 **P0 child document:** [[MYLK-Factory-Customer-Success-Protocol-v1.0]]
 **P1 child documents:** [[Customer-Success-Playbook-Distributor-OS-v1.0]], [[Customer-Health-Scoring-Framework-v1.0]]
@@ -265,7 +265,7 @@ Thaarai must know when to escalate. The escalation criteria are not just technic
 - The recommended action exceeds a financial or operational threshold requiring human approval
 - An interaction involves a complaint about a previous Thaarai output
 
-Escalation destinations: Mano (technical issues), Akram (commercial issues), Founder (anything above Akram's authority). All escalations committed to the audit log.
+Escalation destinations: Mano (technical issues), commercial lead (commercial issues), Founder (anything above the commercial lead's authority). All escalations committed to the audit log.
 
 **Improvement feedback loop:**
 
@@ -318,10 +318,10 @@ Different quality touchpoints from the B2C student journey:
 
 | Touchpoint | Owner | Quality standard |
 |---|---|---|
-| MoU signing experience | Akram + legalpod | Process is smooth; college decision-maker receives a clear programme plan within 72 hours of MoU signing |
+| MoU signing experience | Commercial lead + legalpod | Process is smooth; college decision-maker receives a clear programme plan within 72 hours of MoU signing |
 | Pre-programme preparation | Sharmila | College receives trainer profiles, session schedule, and student preparation guidance 2 weeks before commencement |
-| Mid-programme check-in | Sharmila + Akram | Formal 30-minute check-in with college's T&P Officer or VP-Academic at programme midpoint — are outcomes tracking to MoU commitments? |
-| End-of-programme review | Sharmila + Akram | Aggregate student outcomes presented to college. MoU renewal conversation initiated if outcomes are positive. |
+| Mid-programme check-in | Sharmila + commercial lead | Formal 30-minute check-in with college's T&P Officer or VP-Academic at programme midpoint — are outcomes tracking to MoU commitments? |
+| End-of-programme review | Sharmila + commercial lead | Aggregate student outcomes presented to college. MoU renewal conversation initiated if outcomes are positive. |
 | NPS from college decision-maker | supportpod | Single-question: "How likely are you to continue MindFleet Academy at your institution next year?" (0–10) |
 
 **Academy experience improvement loop:**
@@ -375,7 +375,7 @@ supportpod's aggregated feedback data — CSAT trends, NPS scores, top customer 
 
 **Scope.** The locked visual standards that govern how Quintuple Technology looks across all touchpoints — website, marketing materials, social media, product interfaces, presentations, and certificates. The design system that makes visual consistency achievable without a full-time designer at current scale.
 
-**At current scale:** cmopod (Akram) operates the brand visually day-to-day using Canva and Gamma. designpod owns the standards those tools must meet — not the execution, but the doctrine that execution must follow. When the Design Architect is hired at 25+ clients, they take over execution against the doctrine designpod has established.
+**At current scale:** cmopod operates the brand visually day-to-day using Canva and Gamma. designpod owns the standards those tools must meet — not the execution, but the doctrine that execution must follow. When the Design Architect is hired at 25+ clients, they take over execution against the doctrine designpod has established.
 
 **Design system components (documented in [[Brand-Visual-Design-System-v1.0]]):**
 
@@ -544,12 +544,12 @@ At lock date, both supportpod and designpod are Founder-held. Neither L2 hire ha
 
 | Phase | Clients | supportpod | designpod |
 |---|---|---|---|
-| **Phase 0 (now)** | 0 | Founder + Sharmila (Academy delivery quality) | Founder + Akram (cmopod design execution via Canva/Gamma) |
-| **Phase 1** | 15 clients | Customer Experience Lead (L3) hired — takes supportpod day-to-day operation | Founder + Akram (unchanged) |
+| **Phase 0 (now)** | 0 | Founder + Sharmila (Academy delivery quality) | Founder + cmopod (design execution via Canva/Gamma) |
+| **Phase 1** | 15 clients | Customer Experience Lead (L3) hired — takes supportpod day-to-day operation | Founder + cmopod (unchanged) |
 | **Phase 2** | 25 clients | Experience Architect (L2) hired — full supportpod ownership | Design Architect (L2) hire triggered — designpod becomes independent |
 | **Phase 3** | 25+ clients, UX maturation | Experience Architect owns full customer success programme | Design Architect builds full design system and product UX |
 
-**Design execution during Phase 0:** cmopod (Akram) executes marketing and brand design within the standards established by the Brand Visual Design System. External design freelancers may be engaged for specific deliverables (product UI design, Academy certificate) when internal capacity is insufficient. All freelancer work must follow the design system and must transfer IP to Quintuple per the standard vendor agreement (per [[Legal-and-Governance-Blueprint-v1.0]] §3A.L2).
+**Design execution during Phase 0:** cmopod executes marketing and brand design within the standards established by the Brand Visual Design System. External design freelancers may be engaged for specific deliverables (product UI design, Academy certificate) when internal capacity is insufficient. All freelancer work must follow the design system and must transfer IP to Quintuple per the standard vendor agreement (per [[Legal-and-Governance-Blueprint-v1.0]] §3A.L2).
 
 ---
 
@@ -580,7 +580,7 @@ The mechanism that makes this workable: the P0 child documents in this blueprint
 | Activity | Frequency | Owner | Output |
 |---|---|---|---|
 | Thaarai interaction quality review | Weekly | Founder (Phase 0) / CX Lead (Phase 1+) | Quality score update; any low-quality patterns flagged to ctopod |
-| MYLK Factory health score update | Monthly | Founder + Akram | Health score; any amber/red triggers immediate escalation |
+| MYLK Factory health score update | Monthly | Founder + commercial lead | Health score; any amber/red triggers immediate escalation |
 | Academy post-session feedback review | After each session | William A → Sharmila | Session quality score; any sub-threshold sessions actioned within 24 hours |
 | VoC product intelligence summary | Monthly | Founder (Phase 0) | Top 5 customer signals; routing to masterpod and ctopod |
 | Portfolio input (to masterpod) | Weekly | Founder (Phase 0) | CX health signals included in Monday portfolio view |
@@ -593,7 +593,7 @@ Every design deliverable — product UI, marketing asset, or certificate — goe
 
 2. **Founder review:** Founder reviews all design outputs that will be externally visible (website, marketing materials, product interfaces, certificates) before publication or handoff to Engineering. Internal design artefacts (Figma wireframes, journey maps) do not require Founder review.
 
-Design review does not mean design approval by committee. It means: one designer (or Akram for marketing design) proposes; Founder reviews against the design system standards; approved or revised. The goal is consistency, not perfection on first attempt.
+Design review does not mean design approval by committee. It means: one designer (or cmopod for marketing design) proposes; Founder reviews against the design system standards; approved or revised. The goal is consistency, not perfection on first attempt.
 
 ### 5.3 Thaarai Quality Escalation Protocol
 
@@ -640,23 +640,23 @@ This is the Build-to-Blueprint discipline (per [[Engineering-and-Technology-Blue
 | [[supportpod-Scope-v1.0]] | `04_Personas/10_supportpod/` | Founder | Persona charter — required before supportpod is built |
 | [[designpod-Scope-v1.0]] | `04_Personas/11_designpod/` | Founder | Persona charter — required before designpod is built |
 | [[Thaarai-Interaction-Quality-Framework-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Thaarai-CX-Quality/` | Founder + ctopod | **Immediately** — production AI persona with zero quality visibility; audit log required per Architecture Rule 1 |
-| [[MYLK-Factory-Customer-Success-Protocol-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Customer-Success/` | Founder + Akram | **This week** — live production tenant with no formal account management |
+| [[MYLK-Factory-Customer-Success-Protocol-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Customer-Success/` | Founder + commercial lead | **This week** — live production tenant with no formal account management |
 | [[Academy-Student-Feedback-Framework-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Academy-Experience/` | Sharmila + Founder | **Before Cohort 1 first session** — Google Forms feedback deployed before first session |
-| [[Brand-Visual-Design-System-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Brand-Design/` | Founder + Akram | **Within 2 weeks** — baseline design standards before more marketing assets are produced |
-| [[Academy-Certificate-Design-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Brand-Design/` | Founder + Akram | **Before Cohort 1 completion** — certificate must be ready when first students complete |
+| [[Brand-Visual-Design-System-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Brand-Design/` | Founder + cmopod | **Within 2 weeks** — baseline design standards before more marketing assets are produced |
+| [[Academy-Certificate-Design-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Brand-Design/` | Founder + cmopod | **Before Cohort 1 completion** — certificate must be ready when first students complete |
 
 ### 6.2 P1 — Within 60–90 Days
 
 | Document | Vault Path | Owner | Purpose |
 |---|---|---|---|
-| [[Customer-Success-Playbook-Distributor-OS-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Customer-Success/` | Founder + Akram | End-to-end customer success playbook for Distributor OS tenants — onboarding QA, health scoring, renewal motion |
+| [[Customer-Success-Playbook-Distributor-OS-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Customer-Success/` | Founder + commercial lead | End-to-end customer success playbook for Distributor OS tenants — onboarding QA, health scoring, renewal motion |
 | [[Customer-Health-Scoring-Framework-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Customer-Success/` | Founder | Scoring methodology, thresholds, and escalation triggers per product |
 | [[Thaarai-Interaction-Quality-Standards-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Thaarai-CX-Quality/` | Founder + ctopod | Locked numerical quality thresholds per dimension — authored after 30 days of measurement data |
 | [[Academy-Student-Journey-Map-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Academy-Experience/` | Sharmila + Founder | Full student journey design from enrollment through 3-month outcome check-in |
-| [[Academy-B2B-College-Experience-Playbook-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Academy-Experience/` | Sharmila + Akram | College institutional relationship experience — MoU signing through renewal |
+| [[Academy-B2B-College-Experience-Playbook-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Academy-Experience/` | Sharmila + commercial lead | College institutional relationship experience — MoU signing through renewal |
 | [[Voice-of-Customer-Programme-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Voice-of-Customer/` | Founder | CSAT programme design, NPS cadence, product intelligence routing protocol |
 | [[AI-Output-Formatting-Standards-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/AI-Interaction-Design/` | Founder + designpod | Output format templates for all 13 persona types — co-authored with persona charter authoring |
-| [[Design-Tooling-Stack-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Product-Design/` | Founder + Akram | Confirms Figma, Canva, Gamma, Microsoft Clarity stack; adds Typeform for feedback; defines usage rules per tool |
+| [[Design-Tooling-Stack-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Product-Design/` | Founder + cmopod | Confirms Figma, Canva, Gamma, Microsoft Clarity stack; adds Typeform for feedback; defines usage rules per tool |
 | [[Distributor-OS-UX-Design-Standards-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Product-Design/` | Founder + ctopod | Mobile-first, low cognitive load, offline-resilient design principles for Distributor OS field-staff interfaces |
 | [[Design-Engineering-Handoff-Protocol-v1.0]] | `02_Functions/09_Customer-and-Product-Experience/Product-Design/` | Founder + ctopod | Specification format, acceptance criteria, review gate before Engineering build begins |
 
@@ -769,7 +769,7 @@ This is the Build-to-Blueprint discipline (per [[Engineering-and-Technology-Blue
 | **AI Interaction Design** | The design discipline for how humans interact with AI persona outputs — output formatting, trust through transparency, escalation design. Novel discipline; no external playbook. §3B.D3. |
 | **Design system** | The locked visual standards (colours, typography, spacing, components) that govern how Quintuple looks across all touchpoints. Foundation from which all design execution flows. §3B.D1. |
 | **Figma** | Primary design tool for product UI/UX design, prototyping, component library, and Engineering handoff. §2.3. |
-| **Canva** | Marketing and social media design tool. Operated by cmopod (Akram) within designpod's standards. §2.3. |
+| **Canva** | Marketing and social media design tool. Operated by cmopod within designpod's standards. §2.3. |
 | **Gamma** | Canonical presentation tool. Used for strategic presentations, investor materials, and Academy institutional pitches. §2.3. |
 | **Microsoft Clarity** | Free website behavior analytics tool. Recommended for immediate deployment on www.quintt.co.in and academy.quintt.co.in. §2.3. |
 | **Phased ownership model** | The three-phase transition from Founder-held (Phase 0) to CX Lead (Phase 1 at 15 clients) to full L2 architecture (Phase 2 at 25 clients, Phase 3 post-25 clients). §3C. |
@@ -782,6 +782,7 @@ This is the Build-to-Blueprint discipline (per [[Engineering-and-Technology-Blue
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-09-16 | BATCH 1 — mechanical Akram-reference removal (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump (supersession/link-sweep deferred). Owner and escalation references genericized to the commercial lead, cmopod, or Founder as context required: §2.3 MYLK Factory account-management row and §2.3/Academy escalation routes; §4.1 Academy B2B relationship owner; §4.2 churn/expansion signal routing; MoU signing, mid-programme, and end-of-programme owners; Phased ownership model design-execution column; §5.3 brand design operation; MYLK Factory health-score cadence; P0/P1 plan ownership rows (MYLK-Factory-Customer-Success-Protocol, Brand-Visual-Design-System, Academy-Certificate-Design, Customer-Success-Playbook, Academy-B2B-College, Design-Tooling-Stack); Glossary Canva row. | Founder (Anand Ganesan) |
 | v1.0 | 2026-05-21 | Initial Customer & Product Experience Blueprint authored. The eighth and final function blueprint, completing the full blueprint sequence. Establishes dual-persona architecture (supportpod + designpod — separated, both Founder-held at lock date) with seven sub-domains: supportpod (Customer Success & Retention, Thaarai Interaction Quality Framework, Academy Experience Management, Voice of Customer & Product Intelligence) + designpod (Brand Visual Design System, Product UI/UX Design, AI Interaction Design). Locks Thaarai Interaction Quality Framework as the primary CX innovation — designing customer experience quality for an AI persona, not a human agent; zero quality visibility at lock date; audit log requirement per Architecture Rule 1. Documents complete greenfield state: zero feedback infrastructure across Distributor OS and Academy at lock date. Establishes phased ownership model: Phase 0 (Founder-held now), Phase 1 (CX Lead at 15 clients), Phase 2/3 (Experience Architect + Design Architect at 25+ clients). Locks design tooling stack: Figma (product/UI), Canva (marketing), Gamma (presentations), with Microsoft Clarity (immediate deployment) and Typeform (feedback) recommended. Establishes Academy certificate as P0 design deliverable before Cohort 1 completion. Introduces AI Interaction Design as a novel design sub-domain with no external conventions — Quintuple's own framework. Documents brand visual design system requirements and mobile-first design principles for Distributor OS field-staff interfaces. Designates §6 structure for clean Cowork Action Register extraction — this is the final blueprint whose §6 contributes to the Master P0/P1/P2 Action Register. Capital figures from [[Canonical-Facts-v2026-05]]; no fabrication. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 
 ---

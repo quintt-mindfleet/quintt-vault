@@ -386,7 +386,7 @@ Per the HR Blueprint, Logistics OS is a Series A funded build — meaning the ac
 
 **Criterion 3 — Driver mobile application built.** The POD capture and driver management workflow requires a driver-facing mobile app. This is a deliverable that can be scoped and built within the 2-3 month engineering estimate above, but must be completed before the first pilot.
 
-**Criterion 4 — First logistics pilot identified.** The ideal first Logistics OS tenant is a FMCG or manufacturing company's owned logistics arm, or a regional 3PL with whom Akram has a direct relationship. Tamil Nadu's manufacturing and FMCG base (Ambattur Industrial Estate, Sriperumbudur, Hosur) provides a natural pilot geography.
+**Criterion 4 — First logistics pilot identified.** The ideal first Logistics OS tenant is a FMCG or manufacturing company's owned logistics arm, or a regional 3PL within the Quintuple commercial network. Tamil Nadu's manufacturing and FMCG base (Ambattur Industrial Estate, Sriperumbudur, Hosur) provides a natural pilot geography.
 
 ### The Adjacency with Distributor OS
 

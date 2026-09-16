@@ -101,7 +101,7 @@ The process is deliberately graduated — informal resolution first, formal esca
 
 ### 5.2 When the concern involves the reporting manager
 
-If the grievance is about the employee's direct reporting manager, Stage 1 is bypassed. The employee goes directly to Stage 2 (Sharmila). If the grievance is about Sharmila, the employee goes directly to Stage 3 (Founder). If the grievance is about the Founder, the employee goes directly to the Co-Founder (once Akram is fully operational) or an independent board observer if one exists.
+If the grievance is about the employee's direct reporting manager, Stage 1 is bypassed. The employee goes directly to Stage 2 (Sharmila). If the grievance is about Sharmila, the employee goes directly to Stage 3 (Founder). If the grievance is about the Founder, the employee goes directly to the Co-Founder (once operational) or an independent board observer if one exists.
 
 ### 5.3 Written grievance requirements
 

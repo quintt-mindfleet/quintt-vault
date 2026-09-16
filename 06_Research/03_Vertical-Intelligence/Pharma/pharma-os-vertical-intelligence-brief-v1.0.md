@@ -410,13 +410,13 @@ The 85% reuse figure translates into a precise engineering scope. This table is 
 
 **Criterion 2 — Engineering capacity confirmed.** The 6 net-new components require approximately 3-4 months of focused engineering capacity. This work cannot be done in parallel with significant Distributor OS feature development without degrading both.
 
-**Criterion 3 — First pharma distributor identified.** The ideal first Pharma OS tenant is a pharma distributor who is already in the Quintuple commercial network — either through Akram's direct relationships or through a Distributor OS tenant who also has a pharma distribution arm (this profile exists: some FMCG distributors in Tamil Nadu also handle OTC pharma products).
+**Criterion 3 — First pharma distributor identified.** The ideal first Pharma OS tenant is a pharma distributor who is already in the Quintuple commercial network — either through the Quintuple commercial network or through a Distributor OS tenant who also has a pharma distribution arm (this profile exists: some FMCG distributors in Tamil Nadu also handle OTC pharma products).
 
 **Criterion 4 — Drug licence compliance confirmed.** Quintuple as a software provider to pharma distributors has no direct CDSCO licensing requirement — but the product must support (not create) CDSCO compliance for its tenants. legalpod must confirm the regulatory scope of Quintuple's obligations in this vertical before tenant onboarding begins.
 
 ### The Tamil Nadu Advantage
 
-Tamil Nadu has a significant pharma distribution cluster — Chennai is one of the major hubs for pharmaceutical manufacturing and distribution in India, with established networks of stockists serving hospitals, nursing homes, clinics, and retail pharmacies across the state. Quintuple's existing Chennai base and Akram's operational network create a natural go-to-market entry point. The first Pharma OS pilot does not require a national rollout — a Tamil Nadu-first approach with 3-5 stockist tenants is the proof needed for vertical validation.
+Tamil Nadu has a significant pharma distribution cluster — Chennai is one of the major hubs for pharmaceutical manufacturing and distribution in India, with established networks of stockists serving hospitals, nursing homes, clinics, and retail pharmacies across the state. Quintuple's existing Chennai base and commercial network create a natural go-to-market entry point. The first Pharma OS pilot does not require a national rollout — a Tamil Nadu-first approach with 3-5 stockist tenants is the proof needed for vertical validation.
 
 ### Infrastructure Reuse Assessment
 

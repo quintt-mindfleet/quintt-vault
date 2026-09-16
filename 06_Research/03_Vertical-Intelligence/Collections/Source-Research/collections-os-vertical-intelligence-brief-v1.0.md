@@ -445,7 +445,7 @@ Per the HR Blueprint: Collections OS activation is post 50-client gate (Distribu
 
 **Criterion 2 — RBI LSP status confirmed.** The RRA must answer: does Collections OS constitute an LSP under the Digital Lending Directions 2025? If yes, what is the registration pathway and compliance obligation? If no, why not, and what design constraints preserve that status? This answer determines the compliance architecture for every feature built.
 
-**Criterion 3 — First NBFC/MFI partner identified.** The ideal first tenant is a mid-market NBFC with ₹200-1,000 crore AUM, a collections team of 50-200 people, and an existing relationship with the Quintuple team (Akram's financial services network or existing Distributor OS tenant relationships). Tamil Nadu's strong NBFC and MFI sector (Aroha, Grameen Bank of Aries, various Chennai-based NBFCs) provides a natural geography.
+**Criterion 3 — First NBFC/MFI partner identified.** The ideal first tenant is a mid-market NBFC with ₹200-1,000 crore AUM, a collections team of 50-200 people, and an existing relationship with the Quintuple team (the Quintuple commercial network or existing Distributor OS tenant relationships). Tamil Nadu's strong NBFC and MFI sector (Aroha, Grameen Bank of Aries, various Chennai-based NBFCs) provides a natural geography.
 
 **Criterion 4 — LMS integration confirmed.** Collections OS requires API access to the NBFC's LMS for loan and borrower data. The first tenant's LMS must have accessible APIs or an export mechanism. This is a technical due diligence requirement before onboarding.
 

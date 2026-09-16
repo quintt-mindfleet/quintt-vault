@@ -43,7 +43,7 @@ tags: [strategy, initiative-protocol, masterpod, p0, child-document, v1.0]
 
 Every strategic initiative at Quintuple begins as intent inside the Founder's head.
 The company's execution capacity — currently Mano (Engineering), Sharmila (People
-and Education), Akram (Sales and GTM) — can only act on what is made explicit.
+and Education), the Commercial Lead (Sales and GTM) — can only act on what is made explicit.
 
 Without a protocol, the handoff from Founder to team happens informally:
 verbal instruction, WhatsApp message, or email without a standard format.

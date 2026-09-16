@@ -546,7 +546,6 @@ Deliberately absent:
 │   │   ├── AG-Role-Charter-v1.0.md
 │   │   ├── KRA/
 │   │   └── Reviews/
-│   └── Akram/                                     # (Created upon Co-Founder Agreement execution)
 ├── Architects/
 │   └── Sharmila/
 │       ├── Sharmila-Role-Charter-v1.0.md          # (Existing — migrate)
@@ -1224,7 +1223,6 @@ This is **non-optional** for canonical documents.
 |---|---|---|---|
 | Founder | Full | Full | Full |
 | Director — Education & People (Sharmila) | Full | Full | Full |
-| Co-Founder (Akram, once executed) | Full | Full | Full |
 | Engineering Architect (Mano) | Full | Full read; write to ctopod folders | Read-only to relevant sections (his own HR records, technical architecture canonical facts); no access to other employees' HR records |
 | L3 Builders (e.g., future People Lead) | Full | Full read across most folders; write to own function | Per-folder; chropod folders accessible to People Lead; no access to financial cap table or other employees' HR records |
 | L4 Practitioners | Full | Read access to most folders; no write to canonical documents | None |
@@ -1429,7 +1427,7 @@ With Vault Master Architecture v1.0 locked, the next authoring priorities are th
 | 2 | Research & Intelligence Blueprint v1.0 | Research & Intelligence | researchpod | Intelligence layer that feeds every downstream blueprint with current-trend evidence |
 | 3 | Engineering & Technology Blueprint v1.0 | Engineering & Technology | ctopod | Build velocity; Mano-led; constructs every other persona pod |
 | 4 | Finance & Capital Operations Blueprint v1.0 | Finance | cfopod | Investor-readiness; Series A preparation |
-| 5 | Business / Sales / GTM Blueprint v1.0 | Business / Sales / GTM | salespod + cmopod | Akram's operating framework once CBO active |
+| 5 | Business / Sales / GTM Blueprint v1.0 | Business / Sales / GTM | salespod + cmopod | CBO operating framework once active |
 | 6 | Operations & PMO Blueprint v1.0 | Operations & PMO | pmopod | Multi-vertical coordination at scale |
 | 7 | Legal & Governance Blueprint v1.0 | Legal & Governance | legalpod | Series A trigger |
 | 8 | Customer & Product Experience Blueprint v1.0 | Customer & Product Experience | supportpod + designpod | 15–25 client trigger |
@@ -1671,6 +1669,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2.3** | **2026-09-16** | BATCH 1 — mechanical Akram-reference removal (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump. §11 folder diagram: removed `Akram/` subfolder placeholder line. §9.2 access matrix: removed "Co-Founder (Akram, once executed)" row. §13 GTM Blueprint description: "Akram's operating framework once CBO active" → "CBO operating framework once active". | Founder (Anand Ganesan) |
 | **v1.2.3** | **2026-08-11** | §10.7: codified vault-native file formats — Markdown-native content; PDF/DOCX/PPTX/EPUB never committed (transcribe to `.md`); structured data (CSV/JSON/`.xlsx`-with-pipeline) vault-native where a defined system consumes it; LinkedIn Analytics hybrid store named as precedent. Enforced at `.gitignore`; follows c79024a (EPUB relocation). Authority: Founder (Anand Ganesan) — SOLO-APPROVED as minor/clarification; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred). | Founder (Anand Ganesan) |
 | **v1.2.2** | **2026-08-08** | Added `vertical-adr` to §8.1 type enum — formalizes existing consistent usage across Edu-OS's 6 ADR files (P001–P006). Authority: masterpod. | masterpod |
 | **v1.2.1** | **2026-08-08** | Added `session-recap`, `narrative` to §8.1 type enum; locked status enum as exhaustive with explicit precedent-does-not-create-canon clause. Authority: masterpod. | masterpod |

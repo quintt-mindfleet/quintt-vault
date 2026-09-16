@@ -55,7 +55,7 @@ Strategy **sets** direction. It is the originating function — the input from w
 
 For Quintuple specifically, this asymmetry matters more than for a single-product company. Quintuple operates nine functions, thirteen personas, one live vertical, four planned verticals, and one reconnaissance vertical (per [[Canonical-Facts-v2026-05]] §7 and §9). Strategic coherence across this surface cannot be emergent. It must be authored, externalised, and version-controlled — the same way HR was authored in [[Quintuple-HR-Foundation-Blueprint-v1.2]].
 
-HR can be delegated to an L2 Architect (Sharmila). Engineering can be delegated to an L3 Builder rising to L2 (Manoprathaban). Sales/GTM can be delegated to a co-founder (Akram). **Strategy cannot be delegated. It can only be augmented.** The augmentation layer is masterpod.
+HR can be delegated to an L2 Architect (Sharmila). Engineering can be delegated to an L3 Builder rising to L2 (Manoprathaban). Sales/GTM can be delegated to the commercial lead. **Strategy cannot be delegated. It can only be augmented.** The augmentation layer is masterpod.
 
 ### 1.2 masterpod as the Cognitive Substrate of Strategic Intelligence
 
@@ -165,7 +165,7 @@ Per [[Canonical-Facts-v2026-05]] §3, §4, §7:
 | Fundraising status | Open across multiple channels | ✅ VERIFIED |
 | Round structure / size / terms | Not disclosed / not finalised | ✅ VERIFIED (no terms set) |
 | Pre-money valuation | — | 🟡 TBC |
-| Cap table splits | AG / Akram / ESOP — splits not yet locked | 🟡 TBC |
+| Cap table splits | AG / ESOP — splits not yet locked | 🟡 TBC |
 
 Quintuple's strategic posture at lock date is therefore: **one proof-stage vertical generating live operating evidence, fundraising open without a closed external round, four planned verticals awaiting activation criteria, and a category-creation play (Autonomous Enterprise) being defended inside the 12–24 month naming window described in [[Autonomous-Enterprise]] §Category Ownership Strategy.**
 
@@ -732,6 +732,7 @@ Definitions as used at Quintuple. Where a term is already defined in [[Quintuple
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-09-16 | BATCH 1 — mechanical Akram-reference removal (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump (supersession/link-sweep deferred). Commercial-owner reference replaced with "the commercial lead"; capital-split parenthetical amended to "AG / ESOP". | Founder (Anand Ganesan) |
 | v1.0.1 | 2026-05-27 | Repoint VMA wikilink v1.0→v1.1 (hygiene; locked-file patch). | Founder |
 | v1.0 | 2026-05-21 | Initial Strategy Blueprint authored. Establishes the eight strategic domains masterpod owns (§3A); locks masterpod as MindFleet for Quintuple Control System with Synthesis and Orchestration modes under v1.0 Human-in-the-Loop constraint (§3B); maps the Strategy function to the Quintuple Five (§4); codifies operational protocols for decision-making, vertical activation, directive issuance, researchpod feed, strategic review rhythm, and conflict resolution (§5); sequences eight child documents at P0 / P1 / P2 priorities (§6); establishes Founder-only amendment authority (§7); fixes masterpod KB routing and cross-persona authority profile (Appendices A–B). Capital figures sourced exclusively from [[Canonical-Facts-v2026-05]]; gaps marked 🟡 TBC. Structural template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2. | Founder (Anand Ganesan) — co-authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Strategy design |
 

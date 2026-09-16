@@ -350,7 +350,7 @@ TIER 3 — Commercial Personas
 
 7. salespod
    Rationale: Pipeline intelligence and outreach support.
-   Akram-reviewed before any external communication.
+   Founder-reviewed before any external communication.
    Model: Tier 2 (13B)
    Charter dependency: salespod-Scope-v1.0 locked
 

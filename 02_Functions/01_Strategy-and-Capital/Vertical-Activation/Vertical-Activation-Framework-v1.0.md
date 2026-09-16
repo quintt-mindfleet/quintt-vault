@@ -372,7 +372,7 @@ activations from degrading each other.
 |---|---|---|
 | Founder strategic time | Hours per week available for new vertical activation (signal validation, initiative oversight, decision-making) | Academy 8-hour cap applies. Distributor OS Phase 2 oversight active. Edu OS held. |
 | Engineering time | Mano's sprint capacity available beyond Distributor OS Phase 2 | Phase 2 July 2026 = engineering capacity releases August 2026 |
-| Commercial time | Akram's capacity for new vertical sales motion | Academy GTM is primary sales focus through Cohort 1 |
+| Commercial time | Commercial lead's capacity for new vertical sales motion | Academy GTM is primary sales focus through Cohort 1 |
 
 ### 6.2 Capacity Gate Trigger
 

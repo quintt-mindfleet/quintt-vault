@@ -35,7 +35,7 @@ L1 appointments at Quintuple are not standard employment offers. Every L1 appoin
 
 This document is a process framework — specifying the decision gates, required instruments, and Founder obligations at each L1 appointment event. It does not replace the Co-Founder Agreement.
 
-**Reference instrument:** QT Co-Founder Agreement v2.1 (draft) — governing document for existing L1 (Akram Khan). Future L1 appointments use this as the structural precedent, amended per the specific commercial terms negotiated.
+**Reference instrument:** QT Co-Founder Agreement v2.1 (draft) — governing document for future L1 appointments. Future L1 appointments use this as the structural precedent, amended per the specific commercial terms negotiated.
 
 ---
 

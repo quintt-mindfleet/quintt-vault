@@ -134,8 +134,8 @@ Without Operations capturing and committing this context to the vault, the execu
 |---|---|---|---|---|---|
 | MindFleet for Quintuple Build | Type A (Strategic Programme) | Layer 1 | Founder | Active — blueprints in progress | Session recaps in Claude project only |
 | Academy B2C Cohort 1 | Type B (Operational Project) | Layer 2 | Sharmila | Imminent — students in pipeline, delivery TBD | WhatsApp / informal |
-| Distributor OS First Commercial Tenant | Type B | Layer 2 | Akram | Active — pipeline forming | No formal tracking |
-| Academy B2B First MoU | Type B | Layer 2 | Akram + Sharmila | Active — outreach in progress | No formal tracking |
+| Distributor OS First Commercial Tenant | Type B | Layer 2 | Commercial lead | Active — pipeline forming | No formal tracking |
+| Academy B2B First MoU | Type B | Layer 2 | Commercial lead + Sharmila | Active — outreach in progress | No formal tracking |
 | Hardware Acquisition (M5/M4 stack) | Type B | Layer 1 | Founder | 30–45 days from lock date | No tracking |
 | Statutory Compliance Sprint | Type B | Layer 3 | Founder | **Overdue — see Pre-PMO Emergency Track** | No tracking |
 | Series A Preparation Track | Type A | Layer 1 | Founder | Early stage | No formal tracking |
@@ -151,7 +151,7 @@ Without Operations capturing and committing this context to the vault, the execu
 | GST Registration | Before first commercial invoice (June 2026 first week) | Founder + CA | [[Finance-and-Capital-Operations-Blueprint-v1.0]] §3A.S3 | **In progress** |
 | CA Appointment | Before next payroll cycle | Founder | [[Finance-and-Capital-Operations-Blueprint-v1.0]] §3A.S3 | **Not started** |
 | Academy Enrollment Agreement | Before any further B2C collections | Founder + [[legalpod]] | [[Business-Sales-and-GTM-Blueprint-v1.0]] §3A.S4 | **Not started** |
-| CRM Selection and Setup | Immediately — leads already in pipeline | Akram | [[Business-Sales-and-GTM-Blueprint-v1.0]] §3A.S1 | **Not started** |
+| CRM Selection and Setup | Immediately — leads already in pipeline | Commercial lead | [[Business-Sales-and-GTM-Blueprint-v1.0]] §3A.S1 | **Not started** |
 | Academy Cohort Delivery Infrastructure | Before first session | Sharmila | This blueprint §3A.S2 | **Not confirmed** |
 
 These five actions are initiated manually by the respective owners immediately, independent of whether the Operations Blueprint is locked. The blueprint capturing them in the Pre-PMO Emergency Track creates the audit trail — but the actions precede the formal PMO system.
@@ -585,7 +585,7 @@ Priority SOPs to author (P1 child documents via Cowork):
 |---|---|---|
 | Academy session delivery SOP | Weekly (each cohort) | Sharmila |
 | Monthly statutory filing SOP | Monthly | cfopod + CA |
-| Weekly pipeline review SOP | Weekly | Akram |
+| Weekly pipeline review SOP | Weekly | Commercial lead |
 | New team member onboarding SOP | At each hire | Sharmila |
 | Tool access provisioning SOP | At each hire/departure | pmopod |
 | Distributor OS weekly health check SOP | Weekly | Mano |
@@ -765,7 +765,7 @@ Manual protocol until Observability infrastructure is deployed:
 | GST Registration | Finance Blueprint §3A.S3 | Founder + CA | ✅ In progress |
 | CA Appointment | Finance Blueprint §3A.S3 | Founder | 🔴 Not started — before next payroll |
 | Academy Enrollment Agreement | GTM Blueprint §3A.S4 | Founder + legalpod | 🔴 Not started — before more B2C collections |
-| CRM Selection and Setup | GTM Blueprint §3A.S1 | Akram | 🔴 Not started — leads being lost now |
+| CRM Selection and Setup | GTM Blueprint §3A.S1 | Commercial lead | 🔴 Not started — leads being lost now |
 
 ### 6.2 P0 (Phase-triggered) — After All Blueprints Complete
 
@@ -863,7 +863,7 @@ Manual protocol until Observability infrastructure is deployed:
 | [[cfopod]] | Finance operations monitoring | pmopod tracks statutory compliance P0 items; cfopod provides status. Revenue recognition triggers from Academy cohort delivery flow through pmopod. |
 | [[salespod]] | Pipeline-to-operations handoff receiver | salespod's Closed Won triggers pmopod's onboarding project creation. |
 | [[researchpod]] | Organisational Learning data provider | pmopod retrospective outputs and operational metrics feed researchpod Domain 7. |
-| [[legalpod]] | Contract execution tracking | pmopod tracks Akram equity execution, enrollment agreement status as Type B projects. legalpod provides completion confirmation. |
+| [[legalpod]] | Contract execution tracking | pmopod tracks equity execution, enrollment agreement status as Type B projects. legalpod provides completion confirmation. |
 | [[ethicspod]] | Audit trail maintainer | pmopod's Decision-Log and project tracking feeds ethicspod's governance audit capability. |
 | All personas | AI Persona Operations monitoring | pmopod tracks all inter-persona commissions, cycle times, output quality, and feedback loops per §5.6 |
 
@@ -893,6 +893,7 @@ Manual protocol until Observability infrastructure is deployed:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-09-16 | BATCH 1 — mechanical Akram-reference removal (fictional pre-governance name, follow-up to D-2026-08-28 correction). Changelog-only; no version bump. Escalation/owner rows genericized to the commercial lead or Founder; equity-execution references in capital-work streams genericized to "equity execution" without named counterparty. | Founder (Anand Ganesan) |
 | v1.0.1 | 2026-08-28 | Team & cap-table correction (D-2026-08-28): removed fictional names from in-scope meeting cadences and reporting lines. §5.2 Founder Weekly Sync owner move to Vimal Christopher (CBO); Academy Operations Sync (both §5.2 and cadence-reporting line) marked &#39;🟡 Owner TBC&#39; — Academy ownership undecided, not forced onto an Engineer; §2.1 Academy-ops row and § L5 Scholars supervisory lines marked Owner TBC (William/Sharmila removed); escalation routing updated (commercial → Vimal Christopher CBO; Academy-related → 🟡 Owner TBC). Broader project-ownership/SOP/persona-interop rows referencing departed names remain held as residuals for a follow-up pass (out of B6 scope). Version v1.0 → v1.0.1 (locked-doc patch-bump). | Founder (Anand Ganesan) — corrected per Founder direct statement 2026-08-28 |
 | v1.0 | 2026-05-21 | Initial Operations & PMO Blueprint authored. Establishes full PMO methodology with three-tier project classification (Type A Strategic Programmes / Type B Operational Projects / Type C Recurring Operations) as the core architectural decision. Locks the Cowork Action Register as pmopod's first major programme output and the primary vault completion mechanism — generated once all 8 function blueprints are complete. Defines the Pre-PMO Emergency Track for five P0 actions with live deadlines (GST, CA appointment, enrollment agreement, CRM, Academy cohort delivery) that cannot wait for the normal PMO sequence. Documents AI Persona Operations Monitoring as a novel PMO function — tracking inter-persona commission cycles, output quality, and feedback loops. Establishes Decision-Log as the most urgent operational artefact to activate (no hire required; requires discipline only). Defines the six sub-domains: Programme Portfolio Management (full PMO methodology), Vertical Operations Management (Distributor OS support model replacing WhatsApp + Academy cohort delivery), Cross-Function Coordination (seven forums per HR Blueprint), MindFleet for Quintuple Build Programme (meta-programme tracking), Tool and Vendor Management (Notion deprecation + tooling transition), Operational Intelligence and Retrospectives (learning loop). Locks Internal Operations Lead hire trigger at MindFleet for Quintuple internal launch (Month 6–7 per HR Blueprint §7.3). Records current portfolio as entirely informally tracked — Monday portfolio view format designed for Founder self-operation until L3 hire. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. All figures from [[Canonical-Facts-v2026-05]]; no fabrication. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 

@@ -158,7 +158,7 @@ Note: Comp-Off does not apply to L1 and L2 layer employees whose work is outcome
 | L5 Scholars (Subasri, William, Hema, Hari) | Reporting L3 Builder or L2 Architect (Mano or Sharmila as relevant) |
 | L3 Builders (Mano) | Founder (Anand Ganesan) |
 | L2 Architects (Sharmila) | Founder (Anand Ganesan) |
-| L1 Founders (Akram) | Mutual coordination with Anand Ganesan; informed notice required |
+| L1 Founders (Anand Ganesan) | Mutual coordination with Anand Ganesan; informed notice required |
 
 ---
 

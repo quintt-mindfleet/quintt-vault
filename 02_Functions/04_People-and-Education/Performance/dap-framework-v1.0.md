@@ -53,7 +53,7 @@ The DAP exists for three reasons. First, it provides a fair, structured, and doc
 | Layer | Application |
 |---|---|
 | L1 Founders | Board-initiated DAP only. Individual Founders cannot initiate DAP against each other. |
-| L2 Architects | Founder + Co-Founder joint initiation (once Akram is operational); Founder sole during current phase |
+| L2 Architects | Founder + Co-Founder joint initiation (once a Co-Founder is operational); Founder sole during current phase |
 | L3, L4, L5 | Sharmila + Founder joint initiation |
 
 **Trigger — what activates the DAP:**
@@ -77,7 +77,7 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 | Employee receiving DAP | Initiation authority |
 |---|---|
 | L3, L4, L5 | Sharmila + Founder — joint written approval required |
-| L2 Architects | Founder (sole; Co-Founder joint from Month 18 when Akram transitions) |
+| L2 Architects | Founder (sole; Co-Founder joint from Month 18 once a Co-Founder is operational) |
 | L1 Founders | Board only |
 
 **Joint initiation means:** Both parties document the conduct concern in writing, agree it meets the threshold for DAP, and jointly issue the written warning. Neither party initiates unilaterally.
