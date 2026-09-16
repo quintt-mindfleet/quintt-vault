@@ -132,11 +132,10 @@ State of Quintuple at the moment this blueprint locks (May 17, 2026).
 
 ### 2.2 Cap table
 
-| Holder | Pre-Akram | Post Akram (3%) | Post Akram (5%, milestone-escalated) |
-|---|---|---|---|
-| Anand Ganesan | 95.00% | 92.15% | 90.25% |
-| Anu Anand | 5.00% | 4.85% | 4.75% |
-| Akram Khan | — | 3.00% | 5.00% |
+| Holder | Current |
+|---|---|
+| Anand Ganesan | 95.00% |
+| Anu Anand | 5.00% |
 
 ### 2.3 Round and capital
 
@@ -165,11 +164,11 @@ State of Quintuple at the moment this blueprint locks (May 17, 2026).
 
 ### 2.5 Headcount (May 17, 2026)
 
-Total: 7 active + Akram joining + Subasri joining (interns incoming).
+Total: 7 active + Subasri joining (interns incoming).
 
 | Layer | Count | Names |
 |---|---|---|
-| L1 Founders | 2 | Anand Ganesan, Akram Khan |
+| L1 Founders | 1 | Anand Ganesan |
 | L2 Architects | 1 | Sharmila |
 | L3 Builders | 1 | Manoprathaban S |
 | L4 Practitioners | 0 | — |
@@ -279,14 +278,14 @@ Promotion gates are gate-determined, not calendar-determined. The minimum durati
 
 ## 5. PERSONA-TO-ROLE MAPPING CANON
 
-Quintuple's 13 personas form the functional taxonomy. Every role maps to exactly one primary persona track. Some roles span two adjacent personas (e.g., Akram covers salespod + cmopod consolidated; Sharmila covers chropod Education + chropod People).
+Quintuple's 13 personas form the functional taxonomy. Every role maps to exactly one primary persona track. Some roles span two adjacent personas (e.g., the Founder (interim) covers salespod + cmopod consolidated; Sharmila covers chropod Education + chropod People).
 
 ### 5.1 The 13 personas — full mapping
 
 | Persona ID | Domain | L1 Holder | L2 Holder | L3 Holder | L4 Holder | L5 Holders | Trigger for Next Hire |
 |---|---|---|---|---|---|---|---|
-| **masterpod** | Strategy & Orchestration | Anand Ganesan (now); Akram (CEO at Month 18–24) | — | — | — | — | n/a |
-| **salespod + cmopod** | Business / Revenue / Growth | Akram Khan (current CBO scope) | — | (future Sales Lead at 15 clients) | — | — | 15 paying clients milestone |
+| **masterpod** | Strategy & Orchestration | Anand Ganesan | — | — | — | — | n/a |
+| **salespod + cmopod** | Business / Revenue / Growth | Founder (interim) (current CBO scope) | — | (future Sales Lead at 15 clients) | — | — | 15 paying clients milestone |
 | **ctopod** | Engineering & Technology | — | (future Chief Engineering Architect post-Series A, OR Mano elevation) | Manoprathaban S | (future Senior Engineers at 10+ clients) | Hemalatha T, Hariharan Rajesh, +incoming interns | 10 paying clients |
 | **chropod** | People & Education | — | Sharmila *(dual scope: Education vertical primary + People function oversight)* | (future People Lead post first non-Academy hire) | (future) | William A, Subasri, +incoming education interns | First non-Academy hire triggers HR Lead need |
 | **pmopod** | Program Management | — | — | (future Program Architect at multi-vertical scale) | William A (Academy slice, post-promotion) | — | Pharma OS Tenant 1 onboarding |
@@ -386,7 +385,7 @@ Hires unlock at milestones, not at calendar dates. Each row defines: trigger mil
 
 | Trigger | Layer | Role | Persona Track | Reports To | Rationale |
 |---|---|---|---|---|---|
-| Current | L1 | Co-Founder & CBO (Akram, executed) | salespod + cmopod | Founder | Co-Founder Agreement executed; commercial scaling capacity |
+| Current | L1 | Founder (interim) — CBO scope | salespod + cmopod | Founder | Commercial function held interim by Founder at lock date (roster correction 2026-08-21) |
 | Current | L2 | Director — Education & People (Sharmila) | chropod | Founder | Academy vertical execution; SIASC MoU signing gate |
 | SIASC MoU signed | L5.1 | 2–3 Education Operations Interns | chropod (Academy slice) | Director — Education & People | Academy delivery support during SIASC Year 1 build-out |
 | Current | L5.1 | 2–3 Engineering Interns | ctopod | Engineering Architect | Engineering team scaling for parallel Distributor OS + MindFleet-for-Quintuple internal build |
@@ -395,10 +394,10 @@ Hires unlock at milestones, not at calendar dates. Each row defines: trigger mil
 
 | Trigger | Layer | Role | Persona Track | Reports To | Rationale |
 |---|---|---|---|---|---|
-| 5 paying clients + sustained breakeven (₹1.6L/month MRR) | L1 | Akram salary commencement (no new hire) | salespod + cmopod | — | Triggers Akram salary per Co-Founder Agreement §3.1. No org change. |
+| 5 paying clients + sustained breakeven (₹1.6L/month MRR) | L1 | Founder (interim) salary commencement (no new hire) | salespod + cmopod | — | Triggers Founder (interim) salary per §6.1. No org change. |
 | 10 paying clients | L4 | Senior Engineer (1) | ctopod | Engineering Architect | Engineering depth required for second-client multi-tenant load; Mano can no longer carry full IC + Builder load |
-| 15 paying clients | L3 | Sales Lead | salespod | Co-Founder & CBO (Akram) | Sales pipeline exceeds Founder/Co-Founder direct bandwidth; first dedicated sales hire |
-| 15 paying clients | L3 | Customer Experience Lead | supportpod | Co-Founder & CBO (Akram) | Multi-tenant onboarding + support load; previously absorbed by Founder time |
+| 15 paying clients | L3 | Sales Lead | salespod | Founder (interim) | Sales pipeline exceeds direct bandwidth; first dedicated sales hire |
+| 15 paying clients | L3 | Customer Experience Lead | supportpod | Founder (interim) | Multi-tenant onboarding + support load; previously absorbed by Founder time |
 | 25 paying clients | L2 | Finance Architect | cfopod | Founder | Compliance, audit, financial controls, Series A preparation |
 | 25 paying clients | L2 | Experience Architect | supportpod | Founder | Customer success at scale; retention infrastructure |
 | 50 paying clients | L4 | Senior Engineers (2–3 additional) | ctopod | Engineering Architect | Scale engineering function for Series A growth; preparation for vertical-PM cluster |
@@ -424,17 +423,15 @@ Hires unlock at milestones, not at calendar dates. Each row defines: trigger mil
 | Pharma OS Tenant 1 contract signed | L2 | Pharma Vertical Architect | (custom — bridges salespod / pmopod / ctopod for Pharma) | Founder | End-to-end vertical owner for Pharma OS; vertical P&L responsibility |
 | Pharma OS Tenant 1 onboarded | L3 | Pharma Program Manager | pmopod (Pharma slice) | Pharma Vertical Architect | Bridges core engineering to pharma operational requirements |
 | Collections OS re-entry (post 50-client gate) | L2 | Collections Vertical Architect | (custom) | Founder | NBFC/MFI regulatory environment requires dedicated vertical ownership |
-| Logistics OS funded build (Series A funded) | L2 | Logistics Vertical Architect | (custom) | Founder (or Akram-as-CEO if elevated) | 3PL operations vertical end-to-end |
+| Logistics OS funded build (Series A funded) | L2 | Logistics Vertical Architect | (custom) | Founder | 3PL operations vertical end-to-end |
 | Logistics OS Tenant 1 onboarded | L3 | Logistics Program Manager | pmopod (Logistics slice) | Logistics Vertical Architect | Domain-specialised PM bridging engineering to logistics |
 | Edu OS Phase 1 prototype build | L2 | Edu OS Vertical Architect *(could be researcher elevation OR external hire)* | researchpod → masterpod transition | Founder | Phase 2 vertical activation post-thesis confirmation |
 | TN Government OS scope locked | L2 | Government OS Vertical Architect | (custom) | Founder | Public sector vertical requires specialised government-relations capability |
-| Clinic OS scope (Series B) | L2 | Clinic OS Vertical Architect | (custom) | CEO (Akram, post-elevation) | Healthcare regulatory environment; Series B-scope vertical |
+| Clinic OS scope (Series B) | L2 | Clinic OS Vertical Architect | (custom) | Founder | Healthcare regulatory environment; Series B-scope vertical |
 
 ### 7.5 Leadership transition
 
-| Trigger | Layer | Action | Rationale |
-|---|---|---|---|
-| Month 18–24 + sustained breakeven + 25+ clients + operational handoff confirmed | L1 | Akram elevation to Co-Founder & Chief Executive Officer | Per §6.1. Founder remains Founder & Chief Architect — strategic + architectural ownership. Akram assumes operational CEO scope. |
+The former planned L1 CEO-elevation trigger (Month 18–24 + sustained breakeven + 25+ clients + operational handoff) is **MOOT — 2026-08-21**: it referenced the Co-Founder engagement that never existed. Founder remains Founder & Chief Architect with strategic + architectural ownership through the current phase.
 
 ### 7.6 Hiring gate discipline
 
@@ -514,9 +511,9 @@ Quintuple's primary sourcing channels for the next 18–24 months, in priority o
 | Channel | Use Case | Owner |
 |---|---|---|
 | **MindFleet Academy talent pipeline** | L5 hires from Builder Cohort, Tier 2 graduates, trainer pool — strongest signal because candidates are pre-qualified through the Academy curriculum and have demonstrated capability under Quintuple's own evaluation | Director — Education & People (Sharmila) |
-| **Founder + Co-Founder LinkedIn outreach** | L2, L3 strategic hires; founder-grade individuals; specialised expertise hires | Founder + Co-Founder (Akram, once operational) |
+| **Founder LinkedIn outreach** | L2, L3 strategic hires; founder-grade individuals; specialised expertise hires | Founder |
 | **Organic referrals from existing team** | All layers; cultural-fit-strong because existing team vouches; referral bonus structure to be defined | Hiring manager + Sharmila |
-| **MYLK Factory and partner network referrals** | L3, L4 hires with domain expertise (distribution, FMCG operations, regulated workflows) | Co-Founder (Akram) |
+| **MYLK Factory and partner network referrals** | L3, L4 hires with domain expertise (distribution, FMCG operations, regulated workflows) | Founder |
 | **Mid-tier recruitment partners** | L2 senior hires when internal pipeline is insufficient; activated post-Series A | Director — Education & People |
 | **Naukri / Internshala / specialised job boards** | L5 intern hires when Academy pipeline is insufficient; mass-applicant channels with structured filtering | Subasri (operational) + Sharmila (oversight) |
 | **Campus placements (selective)** | L5 hires from anchor partner institutions (SIASC first; subsequent Academy partner colleges) | Director — Education & People |
@@ -631,7 +628,6 @@ The decision for an L2 Architect hire to enter Track A (equity/revenue share) or
 - Recruitment leverage required to attract the candidate
 - Capital efficiency at the hiring milestone
 - Precedent risk relative to existing L2 holders
-- Co-Founder concurrence (once Akram is operational)
 
 Current Track A L2 participants (as of May 17, 2026):
 - **Sharmila** — Director — Education & People — Track A via Revenue Share (5% Academy collections, no equity); locked per Sharmila Employment Agreement v1.1 §3.2
@@ -654,8 +650,7 @@ Until ESOP activation, Track B employees are salary-only.
 
 | Layer | Person | Track | Compensation Structure | Status |
 |---|---|---|---|---|
-| L1 | Anand Ganesan | A | Salary deferred (founder); equity 90.25–92.15% post Akram | Locked |
-| L1 | Akram Khan | A | Salary deferred until breakeven + attribution gate; equity 3% base + milestone escalation to 5% maximum; **6-month notice (per v2.1 draft)** | Locked per Co-Founder Agreement v2.1 (draft, open for revision) |
+| L1 | Anand Ganesan | A | Salary deferred (founder); equity 95.00% | Locked |
 | L2 | Sharmila | A | ₹60,000/month fixed + 5% Academy revenue share; no equity (Year 1); **6-month notice (per v1.1 draft)** | Locked per Sharmila Employment Agreement v1.1 (draft, open for revision) |
 | L3 | Manoprathaban S | B | Current contract terms to be referenced in Compensation Architecture document; future ESOP eligible | Pending review |
 | L4 | (vacant) | B | TBD; future ESOP eligible | Pending |
@@ -1065,7 +1060,7 @@ For gross misconduct, fraud, IP breach, criminal conduct, or other conduct-based
 | Layer Receiving DAP | Initiation Authority |
 |---|---|
 | L3, L4, L5 | Director — Education & People (Sharmila) + Founder joint approval |
-| L2 | Founder + Co-Founder joint approval (once Akram is operational) |
+| L2 | Founder |
 | L1 | Board only |
 
 **Three-level escalating structure (longer tenuring than PIP, more severe consequences):**
@@ -1374,7 +1369,7 @@ This is the largest operational gap at Blueprint v1.1; v1.2 closes it structural
 | **Gratuity Act compliance** | Applicable to employers with 10+ employees | At 10 employees | Provisioning required from 10-employee threshold |
 | **Professional Tax (Tamil Nadu)** | Monthly remittance required for all employees | Immediate | Verify registration; remediate within 30 days |
 | **Labour Welfare Fund (Tamil Nadu)** | Applicable to establishments with 5+ employees | Currently applicable | **Verify and remediate within 30 days** |
-| **Tax Deducted at Source (TDS) on salaries** | Applicable to all salaried payments above threshold | Immediate (Akram salary trigger, Sharmila salary) | Currently active for active payroll |
+| **Tax Deducted at Source (TDS) on salaries** | Applicable to all salaried payments above threshold | Immediate (Sharmila salary) | Currently active for active payroll |
 | **POSH Act ICC constitution** | Mandatory at 10+ employees; recommended below | At 10 employees, but ICC constitution accelerated to within 30 days of v1.2 lock per §15.5.2 | In progress per §15 |
 | **Maternity Benefit Act compliance** | Applicable to all establishments with 10+ employees | At 10 employees | Provisioning required from 10-employee threshold |
 | **Equal Remuneration Act compliance** | Universal | Always | Currently compliant; codify in Compensation Architecture |
@@ -1847,9 +1842,8 @@ LEVEL 1 — PARENT (this blueprint)
    │      │     - ... (one per active role)
    │      │      │
    │      │      ├──▶ LEVEL 4 — EMPLOYMENT AGREEMENTS / OFFER LETTERS (per individual)
-   │      │      │     - Sharmila Employment Agreement v1.1 (✅ drafted; open for revision)
-   │      │      │     - Akram Co-Founder Agreement v2.1 (✅ drafted; open for revision)
-   │      │      │     - Trainer Employment Agreement Template (✅ exists)
+│      │      │     - Sharmila Employment Agreement v1.1 (✅ drafted; open for revision)
+    │      │      │     - Trainer Employment Agreement Template (✅ exists)
    │      │      │     - Trainer Contractor Agreement Template (✅ exists)
    │      │      │     - Faculty Co-Facilitator Agreement Template (✅ exists)
    │      │      │     - Offer Letter Templates (5 layer-specific variants — to be authored per §9.10)
@@ -1880,7 +1874,6 @@ When the parent itself requires change to accommodate a child reality, the paren
 | Document | Layer in Hierarchy | Status |
 |---|---|---|
 | Quintuple HR Foundation Blueprint v1.2 | Level 1 (parent) | This document — LOCKED |
-| Akram Co-Founder Agreement Draft v2.1 | Level 4 | Drafted with 6-month notice amendment; **open for revision** |
 | Sharmila Offer Letter | Level 4 | Drafted |
 | Sharmila Employment Agreement v1.1 | Level 4 | Drafted with 6-month notice amendment; **open for revision** |
 | Sharmila Role Charter | Level 3 | Drafted |
@@ -1926,7 +1919,7 @@ Sequenced by gate priority per the new domain sections (§9, §13, §15–§20):
 
 18. **Persona Charter: ctopod (Engineering)** — first Level 2 child for engineering function
 19. **Persona Charter: chropod (People & Education)** — for Sharmila's dual-scope function
-20. **Persona Charter: salespod + cmopod (Business / Growth)** — for Akram's CBO trajectory
+20. **Persona Charter: salespod + cmopod (Business / Growth)** — for the Founder (interim) CBO scope
 
 **P1 — operational alongside above:**
 
@@ -1984,7 +1977,7 @@ The Blueprint is amended when:
 | Trigger | Type | Impact |
 |---|---|---|
 | New vertical activation (e.g., Pharma OS Tenant 1 onboarded) | Structural | Update §2 Operating Reality; §3 Vertical Architecture; §7 Hiring Plan |
-| New persona elevation (e.g., Akram → CEO at M18-24) | Structural | Update §6 Team Manifest; §5 Persona Mapping; §8 Reporting Lines |
+| New persona elevation | Structural | Update §6 Team Manifest; §5 Persona Mapping; §8 Reporting Lines |
 | Major capital event (e.g., Series A close) | Structural | Update §2 Round/Capital; §7 Hiring Plan; §6 Team Manifest; §10 Compensation |
 | Compensation Architecture document authored | Structural | Update §10; reference new doc |
 | Persona inventory change (currently 13) | Structural | Update §5 Persona Mapping; cascade through all role mappings |
@@ -2005,7 +1998,7 @@ The Blueprint is amended when:
 |---|---|
 | Minor (typos, role-holder updates, milestone adjustments, child document tracking updates) | Director — Education & People (Sharmila) — can amend directly |
 | Structural (layer architecture changes, persona-mapping changes, layer promotion gate changes, PIP/DAP framework changes, ICC composition changes, compliance threshold updates, HR function phase changes) | Founder (Anand Ganesan) — sole authority |
-| Major (compensation framework lock, new layer addition, new persona track addition, value statement changes) | Founder + Co-Founder (Akram, once joined) — joint approval |
+| Major (compensation framework lock, new layer addition, new persona track addition, value statement changes) | Founder |
 | Foundational (rewrite triggering v2.0) | Founders + Board approval (post-Series A) |
 
 ### 22.4 Version increment protocol
@@ -2035,6 +2028,7 @@ Amendment log appears as an appendix to each new version.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2.2 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name, follow-up to BATCH 1 and the 2026-08-21 roster correction). Changelog-only; no version bump. §2.2 cap table recounted to locked AG 95% / Anu 5% (projected "post-Akram" columns removed); §2.5 headcount (L1 founders = 1) and §5.1 persona mapping updated to "Founder (interim)" for salespod + cmopod; §7.1 interim CBO scope row; §7.2 salary-trigger, Sales/CX reporting lines; §7.4 reports-to genericized; §7.5 leadership-transition table MOOT row removed; §9.3 sourcing owners; §10.2 Track-A weight; §10.4 compensation rows (Akram row removed; founder equity 95.00%); §14.5 DAP authority; §16.2 TDS trigger; §21.1/§21.3 Akram Co-Founder Agreement rows removed; §22.2/§22.3 amendment triggers and authority genericized. Correction-narration text (2026-08-21 correction note, changelog rows, MOOT items) preserved. | Founder (Anand Ganesan) |
 | v1.2.2 | 2026-08-21 | Roster correction — removed four pre-governance verbal engagements from Team Manifest §6 (Akram Khan, Sharmila, William A, Subasri), redrew §8.1 reporting tree, appended §6.7 item 4, marked Appendix B items 24/26/27/30/32 MOOT, removed departed-person frontmatter owner + related links. Factual correction of erroneous canon — no written offer/agreement/signature ever existed for any of the four; not personnel exits. Pre-deletion snapshot retained outside vault (_Legal-Hold/). See Decision-Log D-2026-08-21-personnel-roster-correction. | Founder (Anand Ganesan) via Vault Agent (Hands) — authorized 2026-08-21 |
 | v1.0 | 2026-05-17 | Initial blueprint authored. Supersedes the Comprehensive Role & Responsibility Framework v1.0 (January 2026). Establishes the Quintuple Five layer architecture, 13-persona mapping canon, current team manifest, milestone-anchored hiring plan, decision authority, performance cadence, hiring discipline, document hierarchy, and version control protocol. | Founder (Anand Ganesan) + Director — Education & People (Sharmila) — co-authored with the AI Chief Human Resource architecture function (Claude) operating as the cognitive layer of Quintuple's HR design |
 | v1.2.1 | 2026-06-02 | Locked-doc amendment — GOV-CYC-5v6 + Founder-ratified 2026-06-02. §1.5 vocabulary coherence list: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™" (canonical name per QB-1–QB-5 brand alignment 2026-05-11; 5 stages: Draft / Approve / Execute & Monitor / Audit / Learn). Frontmatter: version v1.2 → v1.2.1, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |

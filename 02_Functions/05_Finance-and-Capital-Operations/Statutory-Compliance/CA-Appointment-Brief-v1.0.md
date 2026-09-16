@@ -65,7 +65,7 @@ Every other finance function at Quintuple depends on this appointment:
 - Burn model cannot be formalised without proper books
 - Revenue recognition policy cannot be executed without GST registration
 - Series A data room cannot be assembled without CA-certified financials
-- Cap table events (Akram equity execution, ESOP) require CA coordination
+- Cap table events (founder/family SHA, ESOP) require CA coordination
 - cfopod (the Finance AI persona) interfaces with the CA as its compliance execution arm
 The CA is not a periodic auditor. At this stage of Quintuple's build, the CA is the
 financial infrastructure.
@@ -125,7 +125,7 @@ monthly remittance rhythm going forward.
 The following scope items are not recurring but activate on specific events:
 | Event | CA Action |
 |---|---|
-| Akram equity execution | Coordinate with CS on SHA, Form SH-1, PAS-3, MGT-14; update books for share issuance |
+| Founder/family SHA execution | Coordinate with CS on SHA, Form SH-1, PAS-3, MGT-14; update books for share issuance |
 | ESOP scheme creation | Model dilution impact; coordinate with CS on scheme registration |
 | New commercial customer onboarded | Confirm GST treatment; issue first compliant invoice template |
 | Hardware capex acquisition (M5/M4 MBP + Mac Mini) | Register as capex; establish depreciation schedule per Companies Act |
@@ -198,7 +198,7 @@ roles. The following handoff points are pre-agreed:
 |---|---|---|
 | Annual Return (MGT-7) | Provide financial inputs | File with MCA |
 | Financial Statements (AOC-4) | Prepare and certify | Coordinate board approval; file |
-| Share issuance (Akram equity) | Update books; provide cap table | Draft SHA; file Form SH-1, PAS-3, MGT-14 |
+| Share issuance (founder/family SHA / ESOP) | Update books; provide cap table | Draft SHA; file Form SH-1, PAS-3, MGT-14 |
 | Board meetings | Provide financial reports | Notice, agenda, minutes, resolutions |
 | Shops & Establishments registration | Not involved | Own and execute |
 | ESOP scheme | Model dilution; update books | Register scheme with MCA |
@@ -277,8 +277,7 @@ full mandatory scope is approximately:
 - Statutory compliance audit (one-time): ₹10,000 — ₹25,000 depending on arrear complexity
 - Series A data room preparation (when triggered): ₹25,000 — ₹50,000 one-time
 These are reference benchmarks. Actual terms are negotiated based on Anish's assessment of
-workload and Quintuple's specific complexity. Given the 10-year relationship via Akram,
-pricing should reflect a trusted-partner rate, not a new-client rate.
+workload and Quintuple's specific complexity. Given the established professional relationship, pricing should reflect a trusted-partner rate, not a new-client rate.
 ### 8.3 What to Negotiate
 - Monthly retainer inclusive of GST filing, TDS filing, bookkeeping, and monthly P&L
 - Event-triggered items (equity execution, ESOP, Series A) billed separately at agreed rates
@@ -316,8 +315,8 @@ and startup finance, (c) capacity to review cfopod's financial intelligence outp
 accuracy and regulatory alignment, and (d) institutional trust.
 Anish satisfies (a), (b), and (d) by profile:
 - CA qualification: confirmed
-- Active practice: confirmed (Akram's firm auditor for 10+ years)
-- Institutional trust: established through Akram's decade-long relationship
+- Active practice: confirmed (firm relationship, 10+ years of relevant experience)
+- Institutional trust: established through the firm's long-standing professional relationship
 Criterion (c) — capacity to review AI-generated financial intelligence — requires a
 separate conversation once the CA engagement is established and Anish has visibility
 into how Quintuple operates. This conversation is not initiated on June 10. The
@@ -330,7 +329,7 @@ The DIC candidacy conversation with Anish is initiated when:
    governance model
 3. The DIC External Formation Roadmap is authored (currently a pre-condition for the
    Karthikeyan strategic conversation, June/July 2026 window)
-4. Founder confirms Akram's alignment on the candidacy (given the relationship origin)
+4. Founder confirms alignment on the candidacy
 ### A.3 Indicative DIC Role
 If Anish joins the DIC Finance seat:
 - Reviews cfopod's monthly financial intelligence outputs for statutory accuracy
@@ -342,4 +341,5 @@ This note is updated after the August 2026 conversation trigger point.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name). Changelog-only; no version bump. §2.2 event-triggered scope (founder/family SHA execution), §6 handoff (share issuance — founder/family SHA / ESOP), §8.2 firm-relationship pricing (personal channel removed), §10.1 DIC candidacy (alignment confirmation retained without the personal relationship origin). | Founder (Anand Ganesan) |
 | v1.0 | 2026-06-08 | Initial CA Appointment Brief authored as P0 child of [[Finance-and-Capital-Operations-Blueprint-v1.0]] §6.1. Establishes engagement scope for Quintuple's appointed CA (Anish, Chennai), mandatory statutory obligations from incorporation, Wednesday June 10 meeting agenda and preparation checklist, engagement terms benchmark, operating rhythm and cfopod interface protocol, and handoff boundary with CS/legalpod. Appendix A (Closed IP) records DIC Finance seat candidacy assessment — not initiated until August 2026 at earliest. | Anand Ganesan (Founder & MD) — authored with AI Chief Architect function |

@@ -99,7 +99,7 @@ legalpod has no standing operational role in Layer A (external MindFleet for Dis
 legalpod owns exactly the seven legal sub-domains below, as defined in
 [[Legal-and-Governance-Blueprint-v1.0]] §3A:
 
-1. **Corporate Legal & Governance:** Companies Act 2013 compliance — statutory registers, director KYC, ROC filings. Cap table instruments: SHA authoring, Form SH-1, Form PAS-3, Form MGT-14, board resolutions for equity events. ESOP scheme design and documentation. Board governance framework (activated at Series A). Akram Khan equity execution (current live obligation — 2–3 month timeline).
+1. **Corporate Legal & Governance:** Companies Act 2013 compliance — statutory registers, director KYC, ROC filings. Cap table instruments: SHA authoring, Form SH-1, Form PAS-3, Form MGT-14, board resolutions for equity events. ESOP scheme design and documentation. Board governance framework (activated at Series A). Equity execution (current live obligation — 2–3 month timeline).
 
 2. **Commercial Contracts:** Full template library for all commercial relationships — Distributor OS SaaS Agreement, Academy B2B MoU, Academy Enrollment Agreement, NDAs (mutual, one-way incoming, one-way outgoing), employment agreement templates (five Quintuple Five layer variants), contractor engagement agreements, partner and referral agreements. legalpod retrieves, customises, and presents drafts for professional review and Founder signature.
 
@@ -629,6 +629,7 @@ Any output that approaches legal advice triggers mandatory human counsel escalat
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial charter authored. Establishes legalpod as Functional Specialist in Legal & Governance (L2 Architects / Governance Architect role, Founder-held at lock date). Seven in-scope sub-domains per [[Legal-and-Governance-Blueprint-v1.0]] §3A. Four operating modes: Compliance Monitoring (weekly cadence + event-triggered), Contract and Instrument (on-commission), AI Governance (triggered at every persona charter authoring cycle), Regulatory Intelligence (on-trigger for new verticals / regulatory developments). Five absolute HITL constraints (permanent — not relaxed by autonomy progression). KB routing: primary access to own function folder + all persona charters + all verticals; secondary access to people, finance, operations, research. Model: Qwen2.5-72B-Instruct on Mac Mini Pro (MLX runtime, Q4_K_M). Governance Interface: DPDPA processing basis specified for four data categories; five absolute HITL constraints; binary DPDPA CLEAR/BLOCKED verdict in AI Governance Mode; immediate escalation on five triggers. Fine-tuning approach: RAG-only in v1.0; fine-tuning trigger defined by corpus density threshold. Authored first in the 13-persona sequence because AI Governance Mode (§5.3) requires legalpod to be chartered before it can review DPDPA compliance of subsequent charters. Template fidelity to [[Persona-Charter-Template-v1.0]] v1.0. | Founder (Anand Ganesan) — co-authored with AI Chief Architect |
+| v1.0 | 2026-09-16 | Akram-reference cleanup: genericized "Akram Khan equity execution" to "equity execution" in §3A sub-domain 1 (cfopod-style, per Akram-reference sweep). Changelog-only — no version bump or rename. | Founder (Anand Ganesan) |
 
 ---
 

@@ -77,7 +77,7 @@ The following folders are never retrieved by salespod through Qdrant:
 | Vault Path | Write Scope | Notes |
 |---|---|---|
 | `02_Functions/06_Business-Sales-GTM/` | All sub-domain documents — pipeline records, demo framework, objection library, proposal templates | Standing write authority across function |
-| `04_Personas/06_salespod/` | Own charter amendments (Tier 2 — Akram + Founder approval) | Self-amendments only |
+| `04_Personas/06_salespod/` | Own charter amendments (Tier 2 — Founder (interim) + Founder approval) | Self-amendments only |
 | `06_Research/04_Customer-Intelligence/` | Pipeline-feedback annotations on prospect profiles (e.g., decision-maker confirmed, deal lost reason) | Co-write scope with researchpod; salespod writes feedback, researchpod owns the canonical profile |
 
 > **Qdrant indexing on write:** When salespod commits a document to a folder within its write access, ctopod's indexing pipeline indexes the new document into `quintuple_kb_vault` within 48 hours of commit. The document's `persona_routing` frontmatter field determines which personas can retrieve it.
@@ -88,12 +88,12 @@ The following folders are never retrieved by salespod through Qdrant:
 
 1. **CRM integration:** salespod's primary commercial truth lives in an external CRM (selection per [[CRM-Selection-and-Setup-v1.0]] — P0). The Agent-Architecture Specification must provision a CRM read/write tool alongside Qdrant retrieval. salespod's pipeline-state retrievals should be CRM-live, not vault-cached.
 
-2. **Co-located deployment with cmopod:** salespod and cmopod both run on Akram's M5/M4 MBP. Implement model loading/unloading to avoid simultaneous 14B model VRAM contention. Sequenced inference (one persona active at a time) is acceptable for v1.0 cadence; concurrent inference may require the lower-VRAM alternative (Llama-3.1-8B) for one of the two.
+2. **Co-located deployment with cmopod:** salespod and cmopod both run on the Founder (interim)'s M5/M4 MBP. Implement model loading/unloading to avoid simultaneous 14B model VRAM contention. Sequenced inference (one persona active at a time) is acceptable for v1.0 cadence; concurrent inference may require the lower-VRAM alternative (Llama-3.1-8B) for one of the two.
 
 3. **B2B vs. B2C consent enforcement:** Academy B2C enrollment pipeline must enforce the consent instrument gate. Implementation: salespod's `confirm_enrollment` tool checks for either (a) signed [[Academy-Enrollment-Agreement-v1.0]] OR (b) interim written confirmation in the consent log, before allowing CRM stage advancement to Payment Received. Refusal triggers escalation per the prompt's escalation protocol.
 
 4. **Researchpod feedback writeback:** salespod's annotations on prospect profiles (`06_Research/04_Customer-Intelligence/`) feed back into researchpod's Standing Index maintenance cycle. Implement as commit-with-author-tag so researchpod can identify salespod-sourced feedback during weekly Index updates.
 
-5. **Hardware target note:** salespod is deployed on M5/M4 MacBook Pro (Akram's device; salespod and cmopod co-located on same hardware). Use the MBP-local Qdrant endpoint. Qwen2.5-14B-Instruct (Q4_K_M, MLX runtime) is the target model per [[salespod-Scope-v1.0]] §7.
+5. **Hardware target note:** salespod is deployed on M5/M4 MacBook Pro (the Founder (interim)'s device; salespod and cmopod co-located on same hardware). Use the MBP-local Qdrant endpoint. Qwen2.5-14B-Instruct (Q4_K_M, MLX runtime) is the target model per [[salespod-Scope-v1.0]] §7.
 
 6. **Agent-Architecture Specification reference:** This KB-Routing file is an input to the Agent-Architecture Specification for salespod that ctopod will author per [[Engineering-and-Technology-Blueprint-v1.0]] §5.3. The spec translates this routing map plus [[salespod-Scope-v1.0]] §7 (Model Orchestration) and §9 (Governance Interface) into the complete technical build requirements.

@@ -90,7 +90,7 @@ Finance at Quintuple operates across three simultaneous dimensions that no other
 **Dimension 3 — Time:** Finance operates on three concurrent horizons:
 - **Operational** (weekly / monthly): cash position, burn rate, payroll, statutory remittances, invoicing, collections
 - **Strategic** (quarterly / annual): runway under scenarios, Series A preparation, vertical activation cost-benefit, per-plan unit economics
-- **Structural** (event-triggered): cap table events, equity execution (Akram, ESOP), fundraising rounds, board financial reporting
+- **Structural** (event-triggered): cap table events, equity execution (ESOP), fundraising rounds, board financial reporting
 
 Most Finance functions fail by collapsing these three into one — operating as a monthly bookkeeper who occasionally produces a financial model. The three must run simultaneously with separate rhythms and separate ownership within cfopod.
 
@@ -156,7 +156,6 @@ Per [[Canonical-Facts-v2026-05]] §3:
 |---|---|---|---|
 | Anand Ganesan (Founder & MD) | 95% | Founder | ✅ Current |
 | Anu | 5% | Family member | ✅ Current |
-| Akram Khan (Co-Founder & CBO) | 🟡 TBC | Co-Founder | Equity execution **pending** — not yet reflected in records |
 | ESOP Pool | 🟡 TBC | Employee | Not yet structured or activated |
 | External investors | 0% | — | Pre-seed / Seed round not yet closed |
 
@@ -384,7 +383,7 @@ When masterpod requires financial intelligence for a strategic decision (e.g., v
 
 *Vault folder:* `02_Functions/05_Finance-and-Capital-Operations/Investor-Relations/`
 
-**Scope.** Cap table management. Equity execution events (Akram's equity, ESOP structure, external investor rounds). Series A data room financial section. Post-funding investor reporting. Board financial reporting.
+**Scope.** Cap table management. Equity execution events (cap-structure instruments, ESOP structure, external investor rounds). Series A data room financial section. Post-funding investor reporting. Board financial reporting.
 
 **Cap table management:**
 
@@ -425,7 +424,7 @@ Sub-domain 6 is therefore designed now and activated at external round close. Th
 | Engineering & Technology | Mano + cfopod | Hardware (capex), cloud/infra, tooling subscriptions, salaries |
 | People & Education | Sharmila + cfopod | Salaries, payroll vendor, insurance, training, recruitment |
 | Research & Intelligence | Founder + cfopod | Data subscriptions, research tools |
-| Business / Sales / GTM | Akram + cfopod | CRM, outreach tools, travel, events |
+| Business / Sales / GTM | Founder (interim) + cfopod | CRM, outreach tools, travel, events |
 | Operations & PMO | pmopod owner + cfopod | Office, utilities, communications |
 | Legal & Governance | legalpod owner + cfopod | Legal retainers, compliance costs, filing fees |
 | Finance itself | Founder + cfopod | CA/CS fees, accounting software, banking costs |
@@ -647,7 +646,7 @@ Finance Architect (L2, when hired) **co-authors** amendments to §3A (sub-domain
 | CA appointed | Update §2.1 (Finance function state); trigger P0 child document execution |
 | GST registration confirmed | Update §2.4 (Revenue Architecture); update §3A Sub-domain 3 |
 | First commercial customer signed | Update §2.4; trigger Sub-domain 2 operational activation; update MRR tracking |
-| Akram's equity executed | Update §2.3 (Cap table); [[Cap-Table-Registry-v1.0]] updated (Closed IP) |
+| Founder/family SHA executed | Update §2.3 (Cap table); [[Cap-Table-Registry-v1.0]] updated (Closed IP) |
 | ESOP plan structured | Update §2.3; new cap table event |
 | External round closes | Major amendment — update §2.2, §2.3; trigger Sub-domain 6 activation; trigger investor reporting protocol |
 | Finance Architect hired (25 clients) | Update §4.1 (Quintuple Five); transition Founder-held operations to L2 |
@@ -770,7 +769,8 @@ require Founder explicit approval. No financial action executes autonomously.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-05-21 | Initial Finance and Capital Operations Blueprint authored. Establishes six Finance sub-domains (Burn Discipline & Cash Management, Revenue Operations Finance, Statutory & Regulatory Compliance, Financial Modelling & Strategic Finance, Capital Events & Investor Relations, Cross-Function Budget Governance) with explicit cross-persona interfaces and the three-dimensional cross-cutting architecture (vertical / function / time). Locks Distributor OS MRR SaaS revenue model (₹19,999–₹1,99,999/month + token overage + add-on modules; 18% GST) as the first revenue architecture. Establishes complete India statutory compliance spine from first principles — no existing CA/CS at lock date; GST registration, TDS audit, and CA appointment are P0 immediate actions preceding the first commercial invoice. Cap table locked at AG 95%, Anu 5% (family member) with Akram equity execution and ESOP as pending events. Academy revenue model 🟡 TBC — blueprint architecture reserves accommodation. Codifies payroll split (chropod inputs, cfopod execution). Sequences twelve child documents at P0/P1/P2 with four P0 documents as immediate statutory actions. Establishes Founder-only capital authority and HITL constraint for all cfopod financial outputs. Cap-Table-Registry-v1.0 designated Closed IP. Capital figures exclusively from [[Canonical-Facts-v2026-05]]. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2. | Founder (Anand Ganesan) — authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Finance function design |
+| v1.0 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name; correction narration already preserved in MOOT blocks and Correction Log). Changelog-only; no version bump. §1.3 structural dimension (equity execution — ESOP), §2.3 cap-table summary (Akram row removed; AG/Anu/ESOP-only statement), §5 Sub-domain 5 scope (cap-structure instruments), §5.4 budget owner (GTM — Founder (interim)), §7.2 amendment trigger (founder/family SHA). v1.0 changelog authoring row editorially genericized. | Founder (Anand Ganesan) |
+| v1.0 | 2026-05-21 | Initial Finance and Capital Operations Blueprint authored. Establishes six Finance sub-domains (Burn Discipline & Cash Management, Revenue Operations Finance, Statutory & Regulatory Compliance, Financial Modelling & Strategic Finance, Capital Events & Investor Relations, Cross-Function Budget Governance) with explicit cross-persona interfaces and the three-dimensional cross-cutting architecture (vertical / function / time). Locks Distributor OS MRR SaaS revenue model (₹19,999–₹1,99,999/month + token overage + add-on modules; 18% GST) as the first revenue architecture. Establishes complete India statutory compliance spine from first principles — no existing CA/CS at lock date; GST registration, TDS audit, and CA appointment are P0 immediate actions preceding the first commercial invoice. Cap table locked at AG 95%, Anu 5% (family member) with founder/family cap-structure instruments and ESOP as pending events. Academy revenue model 🟡 TBC — blueprint architecture reserves accommodation. Codifies payroll split (chropod inputs, cfopod execution). Sequences twelve child documents at P0/P1/P2 with four P0 documents as immediate statutory actions. Establishes Founder-only capital authority and HITL constraint for all cfopod financial outputs. Cap-Table-Registry-v1.0 designated Closed IP. Capital figures exclusively from [[Canonical-Facts-v2026-05]]. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]] v1.2. | Founder (Anand Ganesan) — authored with the AI Chief Architect function operating as the cognitive layer of Quintuple's Finance function design |
 
 ---
 

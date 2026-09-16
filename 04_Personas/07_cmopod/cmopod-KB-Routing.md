@@ -78,7 +78,7 @@ The following folders are never retrieved by cmopod through Qdrant:
 | Vault Path | Write Scope | Notes |
 |---|---|---|
 | `02_Functions/06_Business-Sales-GTM/Marketing-Discipline/` | All marketing sub-folders — Content-Drafts, Content-Calendar, Brand-Intelligence, Proof-Asset-Library, Messaging-Frameworks | Standing write authority across marketing function |
-| `04_Personas/07_cmopod/` | Own charter amendments (Tier 2 — Akram + Founder approval) | Self-amendments only |
+| `04_Personas/07_cmopod/` | Own charter amendments (Tier 2 — Founder (interim) + Founder approval) | Self-amendments only |
 
 > **Qdrant indexing on write:** When cmopod commits a document to a folder within its write access, ctopod's indexing pipeline indexes the new document into `quintuple_kb_vault` within 48 hours of commit. The document's `persona_routing` frontmatter field determines which personas can retrieve it.
 
@@ -86,14 +86,14 @@ The following folders are never retrieved by cmopod through Qdrant:
 
 ## Implementation Notes for ctopod
 
-1. **Co-located deployment with salespod:** cmopod and salespod both run on Akram's M5/M4 MBP. The standard operating pattern is sequential (Akram uses one persona at a time, switching modes through his day) — concurrent inference is not required for v1.0. Implement model load/unload to handle the persona switch cleanly. If concurrent inference is ever required, evaluate Llama-3.1-8B-Instruct for one of the two personas to reduce VRAM contention.
+1. **Co-located deployment with salespod:** cmopod and salespod both run on the Founder (interim)'s M5/M4 MBP. The standard operating pattern is sequential (the Founder (interim) uses one persona at a time, switching modes through his day) — concurrent inference is not required for v1.0. Implement model load/unload to handle the persona switch cleanly. If concurrent inference is ever required, evaluate Llama-3.1-8B-Instruct for one of the two personas to reduce VRAM contention.
 
 2. **Customer-consent gate at write layer:** Customer-referencing content drafts must pass a consent check before being committed to the Proof-Asset-Library. Implementation: cmopod's `commit_customer_content` tool checks for a legalpod-issued consent confirmation entry in `02_Functions/08_Legal-and-Governance/Customer-Consent-Register/` before allowing commit. Refusal triggers escalation.
 
 3. **Pricing reference validation:** Marketing materials that include pricing must validate against cfopod's locked pricing reference. Implementation: any draft containing a numeric pricing reference triggers a cfopod-pricing-validation tool call before commit; mismatches block the commit and escalate.
 
-4. **External publication is human-only:** cmopod has no publication tool. Drafts are produced and committed to the vault; humans (Akram or AG depending on content category) copy and publish externally. The architectural absence of a publication tool is the technical implementation of the "cmopod never publishes content" constraint.
+4. **External publication is human-only:** cmopod has no publication tool. Drafts are produced and committed to the vault; humans (Founder (interim) or AG depending on content category) copy and publish externally. The architectural absence of a publication tool is the technical implementation of the "cmopod never publishes content" constraint.
 
-5. **Hardware target note:** cmopod is deployed on M5/M4 MacBook Pro (Akram's device). Use the MBP-local Qdrant endpoint, not the Mac Mini Pro server endpoint. Qwen2.5-14B-Instruct (Q4_K_M, MLX runtime) is the target model per [[cmopod-Scope-v1.0]] §7.
+5. **Hardware target note:** cmopod is deployed on M5/M4 MacBook Pro (the Founder (interim)'s device). Use the MBP-local Qdrant endpoint, not the Mac Mini Pro server endpoint. Qwen2.5-14B-Instruct (Q4_K_M, MLX runtime) is the target model per [[cmopod-Scope-v1.0]] §7.
 
 6. **Agent-Architecture Specification reference:** This KB-Routing file is an input to the Agent-Architecture Specification for cmopod that ctopod will author per [[Engineering-and-Technology-Blueprint-v1.0]] §5.3. The spec translates this routing map plus [[cmopod-Scope-v1.0]] §7 (Model Orchestration) and §9 (Governance Interface) into the complete technical build requirements.

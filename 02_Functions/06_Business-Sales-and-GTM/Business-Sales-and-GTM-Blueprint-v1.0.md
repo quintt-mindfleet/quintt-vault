@@ -30,7 +30,7 @@ tags: [function-blueprint, sales, gtm, marketing, salespod, cmopod, academy, dis
 
 > **The Business, Sales & GTM Function — salespod and cmopod as the Revenue Engine and Market Intelligence Substrate; the Vertical-Specific Commercial Architecture That Converts Every Other Function's Output Into Capital**
 >
-> v1.0 DRAFT · 2026-05-21 · The canonical reference for every commercial, marketing, and GTM decision at Quintuple Technology Private Limited. Locks the dual-persona architecture (salespod + cmopod, separated but co-operated by Akram at lock date), the vertical-specific GTM motion principle (each product has a distinct sales motion — not a unified GTM), the three active sales motions (Distributor OS, Academy B2B, Academy B2C), the complete digital marketing infrastructure spine, the Category Creation doctrine (Autonomous Enterprise as a vocabulary Quintuple must own), the Academy enrollment agreement specification (P0 — required before further B2C collections), the CRM architecture (P0 — pipeline already exists without tracking), and the ten sub-domains that govern how Quintuple builds revenue in the 18–24 month horizon.
+> v1.0 DRAFT · 2026-05-21 · The canonical reference for every commercial, marketing, and GTM decision at Quintuple Technology Private Limited. Locks the dual-persona architecture (salespod + cmopod, separated but co-operated by the Founder (interim) at lock date), the vertical-specific GTM motion principle (each product has a distinct sales motion — not a unified GTM), the three active sales motions (Distributor OS, Academy B2B, Academy B2C), the complete digital marketing infrastructure spine, the Category Creation doctrine (Autonomous Enterprise as a vocabulary Quintuple must own), the Academy enrollment agreement specification (P0 — required before further B2C collections), the CRM architecture (P0 — pipeline already exists without tracking), and the ten sub-domains that govern how Quintuple builds revenue in the 18–24 month horizon.
 
 ---
 
@@ -59,7 +59,7 @@ The function also differs from all others in its external orientation. Every oth
 
 ### 1.2 Two Personas, One Blueprint
 
-This Blueprint governs two distinct AI personas — salespod and cmopod — which are architecturally separated but held by one human operator (Akram Khan, Co-Founder & CBO) at lock date.
+This Blueprint governs two distinct AI personas — salespod and cmopod — which are architecturally separated but held by one human operator (Founder (interim)) at lock date.
 
 **salespod** is the pipeline, qualification, closing, and revenue operations persona. It holds the institutional memory of every prospect engaged, every deal won, every deal lost, and every conversion pattern across the three sales motions.
 
@@ -81,7 +81,7 @@ Distributor OS and MindFleet Academy have nothing in common as sales motions:
 | Proof requirement | ROI calculator, live deployment evidence | Pedagogy credibility, government-scheme alignment, peer institution reference | Course outcome clarity, price validation |
 | Channel | Outreach + digital | Relationship-led, campus visit | Website + referral + WhatsApp |
 | Revenue model | MRR SaaS (₹19,999–₹1,99,999/month + overage + add-ons) | Per-student B2B (₹1,000 Tier 1 / ₹2,500 Tier 2) | Per-student B2C (₹10,000 intro, excl. GST) |
-| Commercial owner | Akram (Founder-directed) | AG (commercials) + Akram (business) + Sharmila (academic credibility + delivery) | Sharmila (coordination) + Akram (commercial escalation) |
+| Commercial owner | Founder (interim) (Founder-directed) | AG (commercials) + Founder (interim) (business) + Sharmila (academic credibility + delivery) | Sharmila (coordination) + Founder (interim) (commercial escalation) |
 | Legal instrument | Commercial SaaS contract | MoU between Quintuple and College | Enrollment Agreement (Quintuple to Student) |
 
 Designing one unified GTM motion for these two products produces a motion optimised for neither. This Blueprint codifies three distinct motions (Distributor OS, Academy B2B, Academy B2C) as sub-domains within salespod. When future verticals activate — Pharma OS, Logistics OS, Collections OS — each receives its own sales motion sub-domain. The principle scales.
@@ -100,13 +100,13 @@ The risk the Blueprint is designed to mitigate: if Quintuple does not name, defi
 
 Per [[I-equals-MC2]], `Intelligence = Models × Context²`. Every commercial interaction generates context that, if captured, compounds. Deal 1 teaches: which buyer profile responded, which objection arose, what proof closed it. Deal 10 should close faster than Deal 1 because salespod holds the institutional memory of Deals 1–9.
 
-Without salespod holding this memory, every deal is Deal 1 — the Founder or Akram re-learns the buyer from scratch. With salespod holding it, the qualification criteria sharpen, the objection-handling library deepens, and the conversion rate improves systematically over time. This is not a CRM pitch — it is the mechanism by which commercial intelligence compounds into a structural sales advantage.
+Without salespod holding this memory, every deal is Deal 1 — the Founder (interim) re-learns the buyer from scratch. With salespod holding it, the qualification criteria sharpen, the objection-handling library deepens, and the conversion rate improves systematically over time. This is not a CRM pitch — it is the mechanism by which commercial intelligence compounds into a structural sales advantage.
 
 The compounding mechanism depends on the CRM being the single source of truth for all commercial activity. A CRM that is partially used produces partial intelligence. The P0 architecture decision is therefore not just operational hygiene — it is the foundation of the C layer for this function.
 
 ### 1.6 The I = MC² Connection for GTM
 
-cmopod's brand, content, and digital marketing output is the Context that makes every prospective buyer's evaluation of Quintuple faster, more accurate, and more favourable. A prospect who has read three of AG's articles on Autonomous Enterprise before Akram calls them arrives at the conversation with pre-built context. The meeting starts at Step 4, not Step 1. That compression of sales cycle is the direct financial value of cmopod's category creation work — measurable in sales cycle length per deal, not in content views or LinkedIn impressions.
+cmopod's brand, content, and digital marketing output is the Context that makes every prospective buyer's evaluation of Quintuple faster, more accurate, and more favourable. A prospect who has read three of AG's articles on Autonomous Enterprise before the Founder (interim) calls them arrives at the conversation with pre-built context. The meeting starts at Step 4, not Step 1. That compression of sales cycle is the direct financial value of cmopod's category creation work — measurable in sales cycle length per deal, not in content views or LinkedIn impressions.
 
 ---
 
@@ -117,10 +117,10 @@ cmopod's brand, content, and digital marketing output is the Context that makes 
 | Name | Role | Persona Track | Operating Scope | Agreement Status |
 |---|---|---|---|---|
 | Anand Ganesan | Founder & MD | masterpod | All final commercial authority. Academy revenue model decisions. Vertical activation. Brand architecture final approval. | Executed |
-| Akram Khan | Co-Founder & CBO | salespod + cmopod (consolidated) | Distributor OS commercial pipeline. Academy B2B commercial conversations. Marketing execution. GTM strategy execution. Investor relations support. | **Pending execution** — operationally active per Founder direction |
+| Founder (interim) | CBO (interim) | salespod + cmopod (consolidated) | Distributor OS commercial pipeline. Academy B2B commercial conversations. Marketing execution. GTM strategy execution. Investor relations support. | **Pending execution** — operationally active per Founder direction |
 | Sharmila | Director — Education & People | chropod (Academy delivery arm for sales purposes) | Academy B2C student coordination (current). Academic credibility in B2B college sales. Academy delivery post-MoU. | **Pending execution** — operationally active per Founder direction |
 
-**Key note on agreements:** Both Akram and Sharmila are operationally active per Founder direction. Agreement execution is pending at lock date and will proceed at the Founder's determined timing. The blueprint reflects their active operational scope, not their pending agreement status. This is consistent with [[Quintuple-HR-Foundation-Blueprint-v1.2]] §6.1's treatment of other pending agreements.
+**Key note on agreements:** Both the Founder (interim) and Sharmila are operationally active per Founder direction. Agreement execution is pending at lock date and will proceed at the Founder's determined timing. The blueprint reflects their active operational scope, not their pending agreement status. This is consistent with [[Quintuple-HR-Foundation-Blueprint-v1.2]] §6.1's treatment of other pending agreements.
 
 No dedicated sales hires. No dedicated marketing hires. Sales Lead hire trigger: 15 paying clients (per [[Quintuple-HR-Foundation-Blueprint-v1.2]] §7.2).
 
@@ -140,7 +140,7 @@ No dedicated sales hires. No dedicated marketing hires. Sales Lead hire trigger:
 | Email infrastructure | — | ❌ Not established | Outbound email for Distributor OS pipeline not set up |
 | Analytics | — | 🟡 TBC | Website analytics, social analytics — status to confirm |
 
-**Daily posting goal** is noted as Founder/Akram intent. The formal cadence (which channels, what content categories, how many posts per channel per day/week) is designed in cmopod Sub-domain C5 (Content Operations) and is not locked in this blueprint — it is a child document output.
+**Daily posting goal** is noted as Founder intent. The formal cadence (which channels, what content categories, how many posts per channel per day/week) is designed in cmopod Sub-domain C5 (Content Operations) and is not locked in this blueprint — it is a child document output.
 
 > Superseded by [[Quintuple-GTM-Spine-v0.1]] — cadence and cross-product sequencing now governed there, Content-Operations-Playbook-v1.0 retired before authoring, mandate absorbed.
 
@@ -148,7 +148,7 @@ No dedicated sales hires. No dedicated marketing hires. Sales Lead hire trigger:
 
 | Stream | Status | Volume in Pipeline | First Revenue Estimate |
 |---|---|---|---|
-| Distributor OS | Active — Akram-led outreach | 🟡 TBC (CRM not yet in use) | June 2026 first week (best case) |
+| Distributor OS | Active — Founder (interim)-led outreach | 🟡 TBC (CRM not yet in use) | June 2026 first week (best case) |
 | Academy B2B (colleges) | Active — Sharmila outreach | 🟡 TBC (no CRM) | June 2026 first week (best case) |
 | Academy B2C (students) | Active — Sharmila coordinating | **40–50 students** at ₹10,000 intro (excl. GST) | Imminent — collections already in progress |
 
@@ -219,7 +219,7 @@ The following commercial artefacts do not exist at lock date:
 - No email outreach infrastructure for Distributor OS pipeline
 - No marketing analytics baseline
 
-This Blueprint begins the conversion of Founder-and-Akram-held commercial operations into a governed, compounding function.
+This Blueprint begins the conversion of Founder-held commercial operations into a governed, compounding function.
 
 ---
 
@@ -241,7 +241,7 @@ The function architecture has four components: §3A (salespod sub-domains), §3B
 
 **CRM architecture requirement.** With 40–50 Academy B2C students already in pipeline and Distributor OS outreach active, the CRM is not a planning item — it is a P0 operational gap that is losing information every day it is not in place. The [[CRM-Selection-and-Setup-v1.0]] P0 child document defines:
 
-- CRM tool selection (evaluated against: Indian startup context, cost, pipeline customisation, email outreach integration, reporting, mobile access for Akram)
+- CRM tool selection (evaluated against: Indian startup context, cost, pipeline customisation, email outreach integration, reporting, mobile access for the Founder (interim))
 - Three separate pipeline views: Distributor OS (SaaS deals), Academy B2B (institutional MoUs), Academy B2C (individual enrollments) — different stages, different qualification criteria, different close definitions
 - Lead source tracking (how did each prospect find Quintuple?)
 - Activity logging (every call, WhatsApp, meeting, email — not just stage changes)
@@ -270,7 +270,7 @@ The function architecture has four components: §3A (salespod sub-domains), §3B
 **Target profile.** Distribution companies: FMCG, pharma, general trade, FMCD. 50–1,000 shops under management. Owner/MD as primary decision-maker. Currently using manual processes, basic ERPs, or WhatsApp-based route management. Technical readiness: low to moderate (the platform must do the heavy lifting; buyer does not need to be technical).
 
 **Entry motion.** Three channels in priority order:
-1. Akram relationship-led outreach — highest conversion, lowest volume
+1. Founder (interim) relationship-led outreach — highest conversion, lowest volume
 2. Referral from existing contacts and MYLK Factory (when MYLK Factory permits reference use)
 3. Digital inbound — ROI calculator on www.quintt.co.in as the primary lead capture mechanism (prospect calculates their own savings; self-qualifies before calling)
 
@@ -283,7 +283,7 @@ Tier selection guidance:
 
 **Qualification criteria.** Qualified prospect = shop count ≥ 50, operational pain identified (route management, payment collection, stock visibility, or dispatch accuracy), decision-maker engaged (not gatekeeper), no contract with competing solution in last 12 months.
 
-**Commercial authority.** Akram negotiates within the locked pricing structure (no discounting below Foundation Base without Founder approval). Contract terms reviewed by [[legalpod]] before signature. Founder signs all commercial contracts.
+**Commercial authority.** The Founder (interim) negotiates within the locked pricing structure (no discounting below Foundation Base without Founder approval). Contract terms reviewed by [[legalpod]] before signature. Founder signs all commercial contracts.
 
 **Proof asset.** MYLK Factory (Tenant 1, live in production at 234 shops as of April 2026) is the primary reference case. The [[Case-Study-MYLK-Factory-v1.0]] (P2 child) documents the MYLK Factory deployment outcome for sales use — authored pending MYLK Factory's permission and co-operation.
 
@@ -300,18 +300,18 @@ Tier selection guidance:
 **Target profile.** Engineering colleges and arts & science colleges. Decision-making unit: Principal (final authority), VP-Academic (programme sponsor), Director-CSR or Industry Relations (budget holder in some institutions), Training & Placement Officer (pipeline of student outcomes is their KPI). Government scheme alignment (Naan Mudhalvan) creates institutional pull — colleges with active Naan Mudhalvan participation are pre-warmed prospects.
 
 **Commercial ownership split.** This is the only sales motion with a three-way ownership structure:
-- **AG (Founder):** All Academy commercial decisions — pricing, discount authority, MoU terms approval. AG does not typically attend sales meetings; Akram executes within AG's locked parameters.
-- **Akram (CBO):** Business conversation — commercial terms, programme scope, pricing, timeline. Primary external face for the institutional relationship.
-- **Sharmila (Director — Education & People):** Academic credibility conversation — curriculum quality, trainer credentials, SIASC reference (first reference institution), student outcome data, Naan Mudhalvan alignment. Co-present with Akram at advanced-stage meetings and MoU signing.
+- **AG (Founder):** All Academy commercial decisions — pricing, discount authority, MoU terms approval. AG does not typically attend sales meetings; the Founder (interim) executes within AG's locked parameters.
+- **Founder (interim):** Business conversation — commercial terms, programme scope, pricing, timeline. Primary external face for the institutional relationship.
+- **Sharmila (Director — Education & People):** Academic credibility conversation — curriculum quality, trainer credentials, SIASC reference (first reference institution), student outcome data, Naan Mudhalvan alignment. Co-present with the Founder (interim) at advanced-stage meetings and MoU signing.
 
 **Sales process.**
 1. Institution identified (researchpod Domain 4 College-Customer-Intelligence-Index feeds target list)
 2. Decision-maker mapped (Principal or VP-Academic as entry point)
 3. Initial outreach — email or relationship introduction
-4. Campus visit — Akram + Sharmila; academic credibility conversation + commercial framing
+4. Campus visit — Founder (interim) + Sharmila; academic credibility conversation + commercial framing
 5. Programme proposal submitted — covers: programme scope per tier selected, pricing per student, batch size commitment, delivery format (online/hybrid/in-person), trainer profile, certificate details, Naan Mudhalvan documentation if applicable
 6. Institutional approval process — internal committee review (this is the slow phase; the academic calendar gating is here)
-7. MoU negotiation — [[legalpod]] drafts; Akram negotiates; AG approves; Founder signs
+7. MoU negotiation — [[legalpod]] drafts; Founder (interim) negotiates; AG approves; Founder signs
 8. Signed MoU → Sharmila takes delivery ownership; cfopod initiates invoicing per MoU schedule
 
 **Academic calendar discipline.** Tamil Nadu college academic year begins in June. MoU signed in May–June for Year 1 delivery starting July. Missing the June MoU window means a 12-month wait for the next cohort. Every institutional sales effort must be tracked against the academic calendar, not a generic deal timeline.
@@ -494,7 +494,7 @@ Each of these audiences requires different content formats and different channel
 
 **Founder personal brand vs. company brand.** At this stage, AG's personal brand carries more credibility and reach than the Quintuple Technology company brand. The strategy: AG's personal channels seed the vocabulary; the company channels amplify and extend. Over time, the company brand develops its own following. The two are complementary — not competing.
 
-**Content approval protocol for thought leadership.** AG approves all thought leadership content before publication. Akram does not publish on AG's behalf without explicit AG review. Company brand posts covering strategy, category, or investor-relevant claims require AG approval. Operational posts (event announcements, team updates, product news) can be Akram-approved.
+**Content approval protocol for thought leadership.** AG approves all thought leadership content before publication. The Founder (interim) does not publish on AG's behalf without explicit AG review. Company brand posts covering strategy, category, or investor-relevant claims require AG approval. Operational posts (event announcements, team updates, product news) can be Founder (interim)-approved.
 
 **[[Thought-Leadership-Strategy-v1.0]] (P1 child) defines:** quarterly topic plan, publishing calendar template, channel allocation, content repurposing workflow, conference and speaking framework (when relevant), media engagement protocol.
 
@@ -617,7 +617,7 @@ MYLK Factory is the first case study candidate for Distributor OS. SIASC is the 
 
 **Content calendar architecture.** Quarterly plan → monthly breakdown → weekly queue. Structure:
 
-- **Quarterly:** Topic themes per product per audience (set at start of each quarter by Akram + AG)
+- **Quarterly:** Topic themes per product per audience (set at start of each quarter by the Founder (interim) + AG)
 - **Monthly:** Specific pieces per theme, channel assignments, asset requirements
 - **Weekly:** Queue of ready-to-publish posts + articles, scheduled per platform, approved
 
@@ -626,9 +626,9 @@ MYLK Factory is the first case study candidate for Distributor OS. SIASC is the 
 | Content type | Primary author | Approval required |
 |---|---|---|
 | AG thought leadership (Autonomous Enterprise, I=MC², category frameworks) | AG | AG (self-approves) |
-| Distributor OS commercial content (product features, ROI, case reference) | Akram | Akram |
-| Academy content (programme, student outcomes, education themes) | Sharmila | Sharmila + Akram (for commercial claims) |
-| Company brand and culture content | Akram | Akram |
+| Distributor OS commercial content (product features, ROI, case reference) | Founder (interim) | Founder (interim) |
+| Academy content (programme, student outcomes, education themes) | Sharmila | Sharmila + Founder (interim) (for commercial claims) |
+| Company brand and culture content | Founder (interim) | Founder (interim) |
 | Any content mentioning: strategy, competition, investor-relevant claims, financial metrics | Any | **Founder approval required** |
 | Any content referencing a customer by name | Any | **Founder + [[legalpod]] approval required** |
 
@@ -654,17 +654,15 @@ Secondary creation (derived from primary):
 
 ---
 
-## §3C — Akram as Dual-Persona Operator
+## §3C — Founder (interim) as Dual-Persona Operator
 
-At lock date, Akram Khan (Co-Founder & CBO) holds both salespod and cmopod. This is architecturally intentional — not a resource constraint to work around.
+At lock date, the Founder (interim) holds both salespod and cmopod. This is architecturally intentional — not a resource constraint to work around.
 
 The dual-persona model works because salespod and cmopod operate on different rhythms: salespod operates in deal-time (daily, deal-specific, prospect-by-prospect), while cmopod operates in market-time (weekly, quarterly, audience-by-audience). A single person can operate both without conflict if the mode switching is disciplined.
 
-**Mode discipline.** When Akram is in a prospect conversation, he is operating salespod — deal-mode, qualification, objection handling, commercial terms. When Akram is planning the content calendar or reviewing the brand messaging document, he is operating cmopod — market-mode, audience perspective, brand coherence. The failure mode is blending the two — making content decisions from deal-specific experience without cmopod's market-level perspective, or making commercial decisions influenced by brand narrative rather than buyer reality.
+**Mode discipline.** When the Founder (interim) is in a prospect conversation, he is operating salespod — deal-mode, qualification, objection handling, commercial terms. When the Founder (interim) is planning the content calendar or reviewing the brand messaging document, he is operating cmopod — market-mode, audience perspective, brand coherence. The failure mode is blending the two — making content decisions from deal-specific experience without cmopod's market-level perspective, or making commercial decisions influenced by brand narrative rather than buyer reality.
 
-**Transition protocol.** At 15 paying clients, a Sales Lead joins under salespod. Akram's transition: Sales Lead takes pipeline ownership and deal execution (salespod primary); Akram elevates to cmopod primary + strategic commercial oversight. This is not a demotion — it is the correct architecture for scale. Akram operating cmopod at 15+ clients is more strategically valuable than Akram closing deals at 15+ clients.
-
-**CEO transition.** At Month 18–24 (25-client milestone + sustained breakeven), Akram transitions to CEO per [[Quintuple-HR-Foundation-Blueprint-v1.2]] §6.1. At that point, Akram takes masterpod operationally; both salespod and cmopod transition to their respective L3 operators.
+**Transition protocol.** At 15 paying clients, a Sales Lead joins under salespod. The Founder (interim)'s transition: Sales Lead takes pipeline ownership and deal execution (salespod primary); the Founder (interim) elevates to cmopod primary + strategic commercial oversight. This is not a demotion — it is the correct architecture for scale. The Founder (interim) operating cmopod at 15+ clients is more strategically valuable than closing deals at 15+ clients.
 
 ---
 
@@ -672,13 +670,13 @@ The dual-persona model works because salespod and cmopod operate on different rh
 
 The two personas do not operate independently. cmopod creates the conditions that make salespod's work possible.
 
-**Interface 1 — Proof Assets to Sales Conversations.** cmopod's Product Marketing (C4) produces the one-pagers, case studies, and demo scripts that Akram uses in salespod conversations. The quality of cmopod's proof assets directly affects salespod's conversion rate.
+**Interface 1 — Proof Assets to Sales Conversations.** cmopod's Product Marketing (C4) produces the one-pagers, case studies, and demo scripts that the Founder (interim) uses in salespod conversations. The quality of cmopod's proof assets directly affects salespod's conversion rate.
 
-**Interface 2 — Category Education to Pipeline Quality.** cmopod's thought leadership (C2) pre-educates prospects before Akram calls them. A prospect who has read two AG articles on Governance-First AI arrives at the first Distributor OS call having already processed the conceptual framework. The qualification conversation skips introductory education and begins with specific operational pain. This compresses the Distributor OS sales cycle.
+**Interface 2 — Category Education to Pipeline Quality.** cmopod's thought leadership (C2) pre-educates prospects before the Founder (interim) calls them. A prospect who has read two AG articles on Governance-First AI arrives at the first Distributor OS call having already processed the conceptual framework. The qualification conversation skips introductory education and begins with specific operational pain. This compresses the Distributor OS sales cycle.
 
 **Interface 3 — Pipeline Data to Content Strategy.** salespod's CRM data (S1) feeds cmopod's content decisions — which objections arise most often? Which proof points close deals? What questions do college buyers ask that indicate uncertainty? These signals tell cmopod which content to create next. Without this feedback loop, cmopod creates content based on theory rather than buyer reality.
 
-**Interface 4 — Campaign Timing.** When cmopod runs a specific campaign (e.g., a LinkedIn series on Distributor OS ROI during a specific week), salespod's outreach timing is coordinated — Akram's outbound activity peaks during the campaign window when prospects are more likely to have already seen Quintuple's content.
+**Interface 4 — Campaign Timing.** When cmopod runs a specific campaign (e.g., a LinkedIn series on Distributor OS ROI during a specific week), salespod's outreach timing is coordinated — the Founder (interim)'s outbound activity peaks during the campaign window when prospects are more likely to have already seen Quintuple's content.
 
 ---
 
@@ -689,15 +687,15 @@ The two personas do not operate independently. cmopod creates the conditions tha
 | Layer | Role | Commercial Scope | Authority |
 |---|---|---|---|
 | **L1 Founders** (Anand Ganesan) | All final commercial authority | Academy revenue model decisions. Pricing architecture (all products). Vertical activation commercial decision. All contract signatures. Brand architecture final approval. Thought leadership doctrine. | Sole authority on pricing, contract signature, brand direction. |
-| **L2 Architects — CBO** (Akram Khan) | Commercial execution operator (salespod + cmopod) | Distributor OS pipeline and commercial conversations (within locked pricing). Academy B2B commercial conversations (within AG-set parameters). Marketing strategy and execution. Partner management (on Founder direction). | Negotiates within locked pricing. Cannot discount below floor without Founder approval. Cannot sign commercial contracts. |
+| **L2 Architects — CBO (interim)** (Founder (interim)) | Commercial execution operator (salespod + cmopod) | Distributor OS pipeline and commercial conversations (within locked pricing). Academy B2B commercial conversations (within AG-set parameters). Marketing strategy and execution. Partner management (on Founder direction). | Negotiates within locked pricing. Cannot discount below floor without Founder approval. Cannot sign commercial contracts. |
 | **L2 Architects — Education** (Sharmila) | Academy delivery arm; B2C coordination | Academy B2C student coordination. Academic credibility in B2B college sales. MoU delivery ownership post-signing. | Not a commercial authority. Delivery authority post-MoU. B2C coordination authority within AG-set pricing. |
-| **L3 Builders** (Future Sales Lead — trigger: 15 paying clients) | salespod pipeline execution | Distributor OS and Academy pipeline ownership. Account management for existing customers. | Commercial execution within Akram-set playbook. Escalates non-standard terms to Akram. |
-| **L4 Practitioners** (Future) | Digital marketing specialists, BDRs | Content creation, outbound sequences, performance marketing | Supervised execution under Akram/cmopod operator |
+| **L3 Builders** (Future Sales Lead — trigger: 15 paying clients) | salespod pipeline execution | Distributor OS and Academy pipeline ownership. Account management for existing customers. | Commercial execution within Founder (interim)-set playbook. Escalates non-standard terms to the Founder (interim). |
+| **L4 Practitioners** (Future) | Digital marketing specialists, BDRs | Content creation, outbound sequences, performance marketing | Supervised execution under Founder (interim)/cmopod operator |
 | **L5 Scholars** (Future interns) | Sales and marketing support | Research, CRM hygiene, content production support | Supervised execution |
 
-### 4.2 The Akram Authority Profile — Precision Required
+### 4.2 The Founder (interim) Authority Profile — Precision Required
 
-Akram's authority scope is precise. Three things he can do independently:
+The Founder (interim)'s authority scope is precise. Three things he can do independently:
 
 1. Conduct commercial conversations for Distributor OS within the locked 9-plan pricing structure
 2. Execute outbound marketing activity per the content calendar
@@ -709,11 +707,11 @@ Three things he cannot do without Founder approval:
 2. Sign any commercial contract, MoU, or partnership agreement
 3. Communicate publicly on behalf of Quintuple on strategy, competition, or investor-relevant topics
 
-This precision matters because Akram is the external face of Quintuple's commercial operation. Clarity on where his authority ends and the Founder's begins protects both Akram (no overreach) and Quintuple (no unauthorised commercial commitments).
+This precision matters because the Founder (interim) is the external face of Quintuple's commercial operation. Clarity on where his authority ends and the Founder's begins protects both the Founder (interim) (no overreach) and Quintuple (no unauthorised commercial commitments).
 
 ### 4.3 salespod and cmopod Layer Independence
 
-Both personas follow the same layer independence principle as all other personas in this vault: no headcount footprint, no contract authority, no signature authority. salespod holds the pipeline intelligence; Akram acts. cmopod holds the content and brand intelligence; Akram executes. The Founder retains all binding commitments.
+Both personas follow the same layer independence principle as all other personas in this vault: no headcount footprint, no contract authority, no signature authority. salespod holds the pipeline intelligence; the Founder (interim) acts. cmopod holds the content and brand intelligence; the Founder (interim) executes. The Founder retains all binding commitments.
 
 ---
 
@@ -723,12 +721,12 @@ Both personas follow the same layer independence principle as all other personas
 
 | Decision type | Authority | Process |
 |---|---|---|
-| Academy pricing (B2B per-student rates) | Founder only | AG sets; Akram communicates to institutions. No deviation without AG. |
+| Academy pricing (B2B per-student rates) | Founder only | AG sets; Founder (interim) communicates to institutions. No deviation without AG. |
 | Academy B2C introductory offer (₹10,000 excl. GST) | Founder only | Set. No deviation without AG. |
 | Academy full price (₹40,000 aspirational) | Founder only — not yet active | Validation process in [[Academy-B2C-Sales-Playbook-v1.0]] before activation. |
-| Distributor OS base subscription pricing | Locked (9 plans). No deviation | Akram presents locked tiers. |
-| Distributor OS discount below Foundation Base | Founder approval required | Akram submits case to Founder; Founder approves or declines; logged in Decision-Log. |
-| Commercial contract signature | Founder only | All contracts: Akram negotiates, [[legalpod]] reviews, Founder signs. |
+| Distributor OS base subscription pricing | Locked (9 plans). No deviation | Founder (interim) presents locked tiers. |
+| Distributor OS discount below Foundation Base | Founder approval required | Founder (interim) submits case to Founder; Founder approves or declines; logged in Decision-Log. |
+| Commercial contract signature | Founder only | All contracts: Founder (interim) negotiates, [[legalpod]] reviews, Founder signs. |
 | MoU signature (Academy B2B) | Founder only | Same process as commercial contract. |
 | New partnership agreement | Founder only | Includes mDNA reactivation terms. |
 
@@ -736,9 +734,9 @@ Both personas follow the same layer independence principle as all other personas
 
 Three handoff sequences by product:
 
-**Distributor OS:** Closed Won in CRM → cfopod notified (invoicing initiation) → ctopod notified (technical onboarding brief) → pmopod notified (onboarding project created) → Akram transitions to account management mode in CRM
+**Distributor OS:** Closed Won in CRM → cfopod notified (invoicing initiation) → ctopod notified (technical onboarding brief) → pmopod notified (onboarding project created) → Founder (interim) transitions to account management mode in CRM
 
-**Academy B2B:** MoU signed → Sharmila takes delivery ownership → cfopod notified (invoicing per MoU schedule) → pmopod notified (programme delivery project created) → Akram transitions to relationship management mode
+**Academy B2B:** MoU signed → Sharmila takes delivery ownership → cfopod notified (invoicing per MoU schedule) → pmopod notified (programme delivery project created) → Founder (interim) transitions to relationship management mode
 
 **Academy B2C:** Payment confirmed → GST invoice issued (cfopod + CA, within 24 hours) → Enrollment agreement sent to student → Sharmila onboards to batch → CRM updated to Enrolled stage
 
@@ -747,26 +745,26 @@ Three handoff sequences by product:
 - Every prospect in any pipeline enters the CRM before any outreach activity. No pipeline outside the CRM.
 - Every interaction logged (call, WhatsApp, meeting, email) — not just stage changes.
 - Stage progression requires evidence: "Demo Scheduled" requires a confirmed calendar invite, not just a verbal agreement.
-- Weekly pipeline review: Akram submits pipeline state to masterpod/Founder every Friday. Format: deals per stage per product, movements since last week, blockers, next actions.
+- Weekly pipeline review: Founder (interim) submits pipeline state to masterpod/Founder every Friday. Format: deals per stage per product, movements since last week, blockers, next actions.
 - CRM is the single source of truth for salespod's weekly Synthesis Mode contribution to masterpod.
 
 ### 5.4 Content Approval and Publishing Protocol
 
-**Standard content (product updates, culture, Academy programme announcements):** Akram approves → publishes.
+**Standard content (product updates, culture, Academy programme announcements):** Founder (interim) approves → publishes.
 
-**Thought leadership content (Autonomous Enterprise, I=MC², Governance-First frameworks):** AG authors → AG approves → publishes on AG's channel; Akram amplifies on company channel.
+**Thought leadership content (Autonomous Enterprise, I=MC², Governance-First frameworks):** AG authors → AG approves → publishes on AG's channel; Founder (interim) amplifies on company channel.
 
 **Customer-referencing content:** Requires Founder approval + [[legalpod]] confirmation of customer permission. No customer name published without explicit written permission.
 
 **Strategy/competitor/investor-relevant content:** Founder approval required regardless of who drafts.
 
-**Emergency content** (responding to market events, urgent brand matters): Akram notifies Founder; Founder approves before publication. No reactive posting without a 30-minute Founder review window.
+**Emergency content** (responding to market events, urgent brand matters): Founder (interim) notifies Founder; Founder approves before publication. No reactive posting without a 30-minute Founder review window.
 
 ### 5.5 masterpod → salespod/cmopod Interface
 
-**Weekly Synthesis input (from salespod):** Akram submits pipeline state in structured format every Friday. masterpod incorporates into weekly Synthesis briefing to Founder: MRR pipeline, stage distribution per product, week-over-week movement, blockers requiring Founder decision.
+**Weekly Synthesis input (from salespod):** Founder (interim) submits pipeline state in structured format every Friday. masterpod incorporates into weekly Synthesis briefing to Founder: MRR pipeline, stage distribution per product, week-over-week movement, blockers requiring Founder decision.
 
-**Orchestration direction (from masterpod to Akram):** When Founder directs a commercial priority shift (e.g., "focus all Distributor OS outreach on Command-tier prospects this month"), masterpod communicates the directive via Orchestration Mode. Akram executes; CRM reflects the focus change.
+**Orchestration direction (from masterpod to Founder (interim)):** When Founder directs a commercial priority shift (e.g., "focus all Distributor OS outreach on Command-tier prospects this month"), masterpod communicates the directive via Orchestration Mode. Founder (interim) executes; CRM reflects the focus change.
 
 **researchpod intelligence feed:**
 - Domain 4 (Customer Intelligence — College-Customer-Intelligence-Index) → salespod S3 Academy B2B (college profiles, decision-maker mapping, Naan Mudhalvan alignment status)
@@ -792,8 +790,8 @@ Post-agreement deployment protocol is per §3A S4 Enrollment Process above.
 | Document | Vault Path | Owner | Urgency |
 |---|---|---|---|
 | [[Academy-Enrollment-Agreement-v1.0]] | `02_Functions/06_Business-Sales-GTM/Academy-B2C-Sales/` | Founder + [[legalpod]] | **This week** — B2C collections active without formal instrument. 18-component specification in §3A S4. |
-| [[CRM-Selection-and-Setup-v1.0]] | `02_Functions/06_Business-Sales-GTM/Pipeline-and-Revenue-Ops/` | Akram + Founder | **This week** — 40–50 Academy B2C students + Distributor OS + Academy B2B all in informal tracking. Lead intelligence being lost daily. |
-| [[Digital-Marketing-Infrastructure-Audit-v1.0]] | `02_Functions/06_Business-Sales-GTM/Digital-Marketing/` | Akram + Founder | **Within 2 weeks** — establishes baseline before any optimisation spend or effort |
+| [[CRM-Selection-and-Setup-v1.0]] | `02_Functions/06_Business-Sales-GTM/Pipeline-and-Revenue-Ops/` | Founder (interim) + Founder | **This week** — 40–50 Academy B2C students + Distributor OS + Academy B2B all in informal tracking. Lead intelligence being lost daily. |
+| [[Digital-Marketing-Infrastructure-Audit-v1.0]] | `02_Functions/06_Business-Sales-GTM/Digital-Marketing/` | Founder (interim) + Founder | **Within 2 weeks** — establishes baseline before any optimisation spend or effort |
 | [[salespod-Scope-v1.0]] | `04_Personas/06_salespod/` | Founder | Persona charter — required before salespod is built |
 | [[cmopod-Scope-v1.0]] | `04_Personas/07_cmopod/` | Founder | Persona charter — required before cmopod is built |
 
@@ -803,22 +801,22 @@ Post-agreement deployment protocol is per §3A S4 Enrollment Process above.
 
 | Document | Vault Path | Owner | Purpose |
 |---|---|---|---|
-| [[Brand-Architecture-and-Messaging-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Brand-and-Positioning/` | AG + Akram | Brand hierarchy, messaging per product, vocabulary do/don't, competitive differentiation |
-| [[Distributor-OS-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Distributor-OS-Sales/` | Akram + Founder | End-to-end Distributor OS sales playbook; qualification, demo, ROI, close |
-| [[Academy-B2B-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Academy-B2B-Sales/` | Akram + Sharmila + Founder | Institutional college sales playbook; MoU process; academic calendar alignment |
-| [[Academy-B2C-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Academy-B2C-Sales/` | Akram + Sharmila | B2C enrollment playbook; pricing validation process; conversion funnel optimisation |
-| [[Thought-Leadership-Strategy-v1.0]] | `02_Functions/06_Business-Sales-GTM/Thought-Leadership/` | AG + Akram | Quarterly topic plan, channel allocation, publishing calendar template, AG personal brand framework |
-| [[Product-Marketing-Assets-Register-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Akram | Live register of all sales and marketing assets, status, owner, distribution channel |
-| [[Content-Operations-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Content-Operations/` | Akram | Publishing calendar framework, content ownership, approval workflow, performance review cadence |
+| [[Brand-Architecture-and-Messaging-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Brand-and-Positioning/` | AG + Founder (interim) | Brand hierarchy, messaging per product, vocabulary do/don't, competitive differentiation |
+| [[Distributor-OS-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Distributor-OS-Sales/` | Founder (interim) + Founder | End-to-end Distributor OS sales playbook; qualification, demo, ROI, close |
+| [[Academy-B2B-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Academy-B2B-Sales/` | Founder (interim) + Sharmila + Founder | Institutional college sales playbook; MoU process; academic calendar alignment |
+| [[Academy-B2C-Sales-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Academy-B2C-Sales/` | Founder (interim) + Sharmila | B2C enrollment playbook; pricing validation process; conversion funnel optimisation |
+| [[Thought-Leadership-Strategy-v1.0]] | `02_Functions/06_Business-Sales-GTM/Thought-Leadership/` | AG + Founder (interim) | Quarterly topic plan, channel allocation, publishing calendar template, AG personal brand framework |
+| [[Product-Marketing-Assets-Register-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Founder (interim) | Live register of all sales and marketing assets, status, owner, distribution channel |
+| [[Content-Operations-Playbook-v1.0]] | `02_Functions/06_Business-Sales-GTM/Content-Operations/` | Founder (interim) | Publishing calendar framework, content ownership, approval workflow, performance review cadence |
 
 ### 6.3 P2 — Within 6 Months
 
 | Document | Vault Path | Owner | Purpose |
 |---|---|---|---|
-| [[Case-Study-MYLK-Factory-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Akram + Founder | **Gated to MYLK Factory permission** — highest-value Distributor OS proof asset |
-| [[Case-Study-SIASC-Academy-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Sharmila + Akram | **Gated to SIASC permission + first cohort completion** — first Academy B2B proof asset |
-| [[Partner-GTM-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Partner-and-Channel/` | Akram + Founder | mDNA reactivation architecture + future channel partner framework |
-| [[Referral-Programme-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Partner-and-Channel/` | Akram | Structured referral programme; activates post first 5 customers per product |
+| [[Case-Study-MYLK-Factory-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Founder (interim) + Founder | **Gated to MYLK Factory permission** — highest-value Distributor OS proof asset |
+| [[Case-Study-SIASC-Academy-v1.0]] | `02_Functions/06_Business-Sales-GTM/Product-Marketing/` | Sharmila + Founder (interim) | **Gated to SIASC permission + first cohort completion** — first Academy B2B proof asset |
+| [[Partner-GTM-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Partner-and-Channel/` | Founder (interim) + Founder | mDNA reactivation architecture + future channel partner framework |
+| [[Referral-Programme-Framework-v1.0]] | `02_Functions/06_Business-Sales-GTM/Partner-and-Channel/` | Founder (interim) | Structured referral programme; activates post first 5 customers per product |
 | [[Academy-Revenue-Model-Finance-v1.0]] | *See [[Finance-and-Capital-Operations-Blueprint-v1.0]] §6.3* | Founder + cfopod | **Gated to Academy full revenue model decision** — covers B2B per-student + B2C pricing validated + potential individual subscription model |
 
 ---
@@ -829,7 +827,7 @@ Post-agreement deployment protocol is per §3A S4 Enrollment Process above.
 
 **Founder only** for §1 (Foundational Premise), §3C (dual-persona operator model), §4 (Quintuple Five Mapping), all pricing references, and the Academy Enrollment Agreement specification (§3A S4).
 
-**Akram co-authors** amendments to §3A sub-domain scopes (sales motions), §3B sub-domain scopes (marketing architecture), and §5 (operational protocols).
+**Founder (interim) co-authors** amendments to §3A sub-domain scopes (sales motions), §3B sub-domain scopes (marketing architecture), and §5 (operational protocols).
 
 **Sharmila co-authors** amendments to §3A S3 (Academy B2B sales motion) and §3A S4 (Academy B2C sales motion).
 
@@ -843,10 +841,10 @@ Post-agreement deployment protocol is per §3A S4 Enrollment Process above.
 | First Distributor OS commercial customer signed | §2.3; update pipeline status |
 | First Academy B2B MoU signed | §2.3; update pipeline status |
 | Academy B2C cohort 1 completes delivery | §3A S4 (conversion data); proof asset trigger |
-| 15 paying clients — Sales Lead hired | §4.1; §3C transition; Akram shifts to cmopod primary |
+| 15 paying clients — Sales Lead hired | §4.1; §3C transition; Founder (interim) shifts to cmopod primary |
 | mDNA reactivated | §3A S5; [[Partner-GTM-Framework-v1.0]] authored |
 | New vertical activates → new sales motion required | §3A: new sub-domain S6 added |
-| Akram CEO transition (Month 18–24) | §3C; §4.1; both salespod and cmopod transition to new operators |
+| CEO transition (Month 18–24) | §3C; §4.1; both salespod and cmopod transition to new operators |
 
 The Blueprint is **NOT amended** by: individual deal outcomes, weekly pipeline changes, individual content performance data, or minor social media updates. Child documents capture operational detail; the Blueprint captures function architecture.
 
@@ -856,7 +854,7 @@ The Blueprint is **NOT amended** by: individual deal outcomes, weekly pipeline c
 |---|---|
 | **Minor (v1.x)** | Pipeline status updates. New child document referenced. Brand guidelines completed. Academy scope decisions. CRM selection confirmed. |
 | **Major (v2.0+)** | New sales motion sub-domain added (vertical activation). Dual-persona split (Sales Lead hired at 15 clients). Academy full revenue model locked. |
-| **Foundational (v3.0+)** | Akram CEO transition. Salespod and cmopod separate into distinct personas with distinct L2 operators. |
+| **Foundational (v3.0+)** | CEO transition. Salespod and cmopod separate into distinct personas with distinct L2 operators. |
 
 ### 7.4 Archive Discipline
 
@@ -906,11 +904,11 @@ Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Arch
 
 | Persona | Interface type | Notes |
 |---|---|---|
-| [[masterpod]] | Weekly pipeline briefing provider + commercial directive receiver | salespod submits pipeline state; masterpod surfaces to Founder. Founder's commercial priorities flow to Akram via masterpod Orchestration Mode. |
+| [[masterpod]] | Weekly pipeline briefing provider + commercial directive receiver | salespod submits pipeline state; masterpod surfaces to Founder. Founder's commercial priorities flow to the Founder (interim) via masterpod Orchestration Mode. |
 | [[researchpod]] | Customer intelligence consumer | Domain 4 (college + distributor profiles) feeds both sales motions. Domain 5 (Edu-OS Reconnaissance) feeds cmopod C4 product positioning. |
 | [[cfopod]] | Revenue handoff | Signed contract/enrollment = cfopod activates invoicing. salespod pipeline feeds cfopod revenue forecast. |
 | [[legalpod]] | Contract reviewer + enrollment agreement co-author | All commercial contracts reviewed by legalpod before signature. [[Academy-Enrollment-Agreement-v1.0]] co-authored. Case study permissions reviewed. |
-| [[chropod]] (Sharmila dual-scope) | Academy delivery arm | Sharmila's Academy operations scope intersects here at B2C coordination and B2B academic credibility. Handoff is clear: Akram holds commercial; Sharmila holds delivery. |
+| [[chropod]] (Sharmila dual-scope) | Academy delivery arm | Sharmila's Academy operations scope intersects here at B2C coordination and B2B academic credibility. Handoff is clear: Founder (interim) holds commercial; Sharmila holds delivery. |
 | [[ctopod]] | Technical onboarding trigger receiver | Post-Distributor OS close, ctopod receives technical onboarding brief. Distributor OS technical specs feed salespod's demo accuracy. |
 | [[pmopod]] | Delivery project creation trigger | Post-close (all products), pmopod creates the onboarding project. salespod provides deal context; pmopod executes delivery initiation. |
 | [[ethicspod]] | Customer content governance reviewer | Any content referencing customer outcomes, testimonials, or case studies requires ethicspod review for accuracy and consent compliance. |
@@ -935,7 +933,7 @@ Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Arch
 | **Repurposing protocol** | One long-form article → 5–7 short posts. Extends content reach without proportional creation effort. §3B C5. |
 | **quintt.co.in** | Official Quintuple Technology website domain. Academy subdomain: academy.quintt.co.in. §2.2. |
 | **Sales Lead** | L3 Builder hire under salespod. Trigger: 15 paying clients. §4.1. |
-| **Akram's authority floor** | Cannot discount below Foundation Base tier or modify Academy intro pricing without Founder approval. Cannot sign any commercial instrument. §5.1. |
+| **Founder (interim)'s authority floor** | Cannot discount below Foundation Base tier or modify Academy intro pricing without Founder approval. Cannot sign any commercial instrument. §5.1. |
 
 ---
 
@@ -943,8 +941,9 @@ Superseded versions to `09_Archive/Superseded-Versions/` per [[Vault-Master-Arch
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name, follow-up to BATCH 1). Changelog-only; no version bump. Commercial-owner, escalation, authority-profile, and child-document-owner references genericized to "Founder (interim)"; alleged future Akram-CEO elevation planning removed per Founder prophylaxis. | Founder (Anand Ganesan) |
 | v1.0.1 | 2026-05-27 | Correct stale vault_path (06_Business-Sales-GTM → 06_Business-Sales-and-GTM) + VMA wikilink already fixed at lock (2026-05-27). Patch-bump to record vault_path correction. | Founder |
-| v1.0 | 2026-05-21 | Initial Business, Sales & GTM Blueprint authored. Establishes dual-persona architecture (salespod + cmopod — separated but consolidated under Akram at lock date) with ten sub-domains across two personas: salespod (Pipeline Architecture & Revenue Operations, Distributor OS Sales Motion, Academy B2B Sales Motion, Academy B2C Sales Motion, Partner & Channel Management) + cmopod (Brand Architecture & Positioning, Category Creation & Thought Leadership, Digital Marketing Infrastructure, Product Marketing, Content Operations). Locks vertical-specific GTM motion principle — three distinct sales motions, each with its own buyer profile, sales cycle, and playbook. Confirms Academy revenue model partially: B2B per-student pricing (₹1,000 Tier 1 / ₹2,500 Tier 2) live on academy.quintt.co.in; B2C intro offer ₹10,000 exclusive of GST (₹11,800 total) active with 40–50 students in pipeline. Locks brand hierarchy: Quintuple Technology (company) / MindFleet (platform) / products. Documents Academy Enrollment Agreement 18-component specification as P0 child document required before further B2C collections. Documents CRM as P0 with pipeline already active and untracked. Documents mDNA as cold with reactivation architecture. Locks Akram's commercial authority parameters. Establishes salespod ↔ cmopod internal interface model. ₹40,000 aspirational student price explicitly not a locked commercial price — validation gated to [[Academy-B2C-Sales-Playbook-v1.0]]. All pricing from canonical sources; no fabrication. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
+| v1.0 | 2026-05-21 | Initial Business, Sales & GTM Blueprint authored. Establishes dual-persona architecture (salespod + cmopod — separated but consolidated under the Founder (interim) at lock date) with ten sub-domains across two personas: salespod (Pipeline Architecture & Revenue Operations, Distributor OS Sales Motion, Academy B2B Sales Motion, Academy B2C Sales Motion, Partner & Channel Management) + cmopod (Brand Architecture & Positioning, Category Creation & Thought Leadership, Digital Marketing Infrastructure, Product Marketing, Content Operations). Locks vertical-specific GTM motion principle — three distinct sales motions, each with its own buyer profile, sales cycle, and playbook. Confirms Academy revenue model partially: B2B per-student pricing (₹1,000 Tier 1 / ₹2,500 Tier 2) live on academy.quintt.co.in; B2C intro offer ₹10,000 exclusive of GST (₹11,800 total) active with 40–50 students in pipeline. Locks brand hierarchy: Quintuple Technology (company) / MindFleet (platform) / products. Documents Academy Enrollment Agreement 18-component specification as P0 child document required before further B2C collections. Documents CRM as P0 with pipeline already active and untracked. Documents mDNA as cold with reactivation architecture. Locks the Founder (interim)'s commercial authority parameters. Establishes salespod ↔ cmopod internal interface model. ₹40,000 aspirational student price explicitly not a locked commercial price — validation gated to [[Academy-B2C-Sales-Playbook-v1.0]]. All pricing from canonical sources; no fabrication. Template fidelity to [[Quintuple-HR-Foundation-Blueprint-v1.2]]. | Founder (Anand Ganesan) — authored with the AI Chief Architect function |
 
 ---
 
