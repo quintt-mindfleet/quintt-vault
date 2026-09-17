@@ -2,7 +2,7 @@
 title: "V-Farm — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -42,7 +42,7 @@ for the software deliverable only. Commercial terms are governed by
 `V-Farm-Engagement-Terms-v1.0`; strategic rationale by `V-Farm-Initiative-Blueprint-v1.1`;
 neither is duplicated here.
 
-**Document count discipline:** This engagement is scoped to 7 documents total — right-sized
+**Document count discipline:** This engagement is scoped to 8 documents total — right-sized
 for a solo, 45–60 day, single-client build, deliberately smaller than the Distributor-OS/
 Edu-OS/Academy corpora, which are platform-vertical-scale. No per-component specs,
 observability docs, or runbooks are authored at this stage. If `iaags-core` (see §3, ADR-001)
@@ -70,14 +70,17 @@ status, (4) no open decision blocking downstream build.
 | VF-02 | ADR-001: Core Reuse Strategy | Architecture | living | [[V-Farm-ADR-001-Core-Reuse-Strategy-v1.0]] |
 | VF-03 | IP Boundary Spec | Architecture | living | [[V-Farm-IP-Boundary-Spec-v1.0]] |
 | VF-04 | Data Model | Architecture | living | [[V-Farm-Data-Model-v1.0]] |
-| VF-05 | System Architecture | Architecture | planned | [[V-Farm-System-Architecture-v1.0]] |
-| VF-06 | Module Specs (consolidated) | Module-Specs | planned | [[V-Farm-Module-Specs-v1.0]] |
+| VF-05 | System Architecture | Architecture | living | [[V-Farm-System-Architecture-v1.0]] |
+| VF-06a | Module Specs — Core Domain | Module-Specs | living | [[V-Farm-Module-Specs-Core-Domain-v1.0]] |
+| VF-06b | Module Specs — Persona Surface & Integration | Module-Specs | planned | — (pending authoring) |
 | VF-07 | Execution Register | PMO | planned | [[V-Farm-Execution-Register-v1.0]] |
 
 **Dependency chain:** VF-03 and VF-04 depend on VF-02. VF-05 depends on VF-02–VF-04.
-VF-06 depends on VF-05 and the existing `V-Farm-Engagement-Terms-v1.0` Schedule A
-(62 Full / 15 Partial / 35 Deferred across 12 modules — not re-litigated, only extended
-where Schedule A doesn't already specify build-level detail). VF-07 depends on VF-06
+VF-06a (Core Domain) and VF-06b (Persona Surface & Integration) depend on VF-05 and the
+existing `V-Farm-Engagement-Terms-v1.0` Schedule A (62 Full / 15 Partial / 35 Deferred
+across 12 modules — not re-litigated, only extended where Schedule A doesn't already
+specify build-level detail). VF-06b also reads the derived Item-Level Register in
+`V-Farm-SRS-Ingest-Record-v1.0` for its per-item dispositions. VF-07 depends on VF-06a/VF-06b
 and is the only document updated continuously once build starts.
 
 This sequence implements Phase 0 (Baseline & Freeze) and part of Phase 1 (Security Spine)
@@ -97,3 +100,4 @@ None as of this index's authoring. VF-02 (ADR-001) is authored in this same pack
 |---|---|---|---|
 | v1.0 | 2026-09-18 | Initial index. 7-document register established, right-sized against platform-vertical precedent. Scope boundary vs. platform-vertical status stated explicitly. | masterpod, Founder-approved |
 | v1.1 | 2026-09-18 | VF-03, VF-04 stage bumped planned→living. Related: V-Farm-Initiative-Blueprint-v1.0 → v1.1 (renamed, Filter-4 corrected). | masterpod |
+| v1.2 | 2026-09-18 | VF-06 split into VF-06a (Core Domain, authored) + VF-06b (Persona Surface & Integration, pending). VF-05 stage corrected planned→living (register self-correction per §1 — doc frontmatter authoritative). Document count 7→8 reflects split. Frontmatter-only bump, filename unchanged. | masterpod |
