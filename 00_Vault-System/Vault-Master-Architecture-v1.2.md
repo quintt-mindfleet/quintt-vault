@@ -3,9 +3,9 @@ title: Quintuple Vault Master Architecture
 subtitle: The Structural Spine — Folder Hierarchy, Naming Discipline, and Operating Conventions for the Quintuple-KB Institutional Memory
 type: canonical-document
 status: locked
-version: v1.2.3
-canon_version: v1.2.3
-last_updated: 2026-08-11
+version: v1.2.4
+canon_version: v1.2.4
+last_updated: 2026-09-17
 supersedes:
   - "[[Vault-Master-Architecture-v1.0-superseded-2026-05-27]]"
   - "[[Vault-Master-Architecture-v1.1-superseded-2026-06-01]]"
@@ -819,7 +819,7 @@ type: [
   research-briefing | standing-index | registry | strategic-intel | brief |
   # operational / system
   meeting-notes | decision-log | retrospective | project-tracking | plan | audit |
-  map-of-content | system-document | template | vault-index | vault-patch | session-recap |
+  legal-instrument | map-of-content | system-document | template | vault-index | vault-patch | session-recap |
   # vertical
   vertical-kb | brand-design | personal-record | narrative | vertical-adr
 ]
@@ -1669,6 +1669,7 @@ Every amendment is logged in Appendix A (Changelog) of the new version and commi
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| **v1.2.4** | **2026-09-17** | §8.1: added `legal-instrument` to type enum — formalizes usage introduced by legalpod's P0-1 ingest (Incorporation Certificate, PAN, TAN, MOA, AOA, INC-20A, Founder DSC, Rental Agreement; commit d9a6f6c). Authority: Founder (Anand Ganesan) — SOLO-APPROVED as minor/clarification, consistent with v1.2.2/v1.2.1 precedent. **Follow-up retag:** the 8 ingested records currently declare `type: registry` — retag to `legal-instrument` scheduled as a follow-up (CORRECTION-003), not applied in this amendment. | Founder (Anand Ganesan) |
 | **v1.2.3** | **2026-09-16** | BATCH 1 — mechanical Akram-reference removal (fictional pre-governance name per D-2026-08-21/D-2026-08-28). Changelog-only; no version bump. §11 folder diagram: removed `Akram/` subfolder placeholder line. §9.2 access matrix: removed "Co-Founder (Akram, once executed)" row. §13 GTM Blueprint description: "Akram's operating framework once CBO active" → "CBO operating framework once active". | Founder (Anand Ganesan) |
 | **v1.2.3** | **2026-08-11** | §10.7: codified vault-native file formats — Markdown-native content; PDF/DOCX/PPTX/EPUB never committed (transcribe to `.md`); structured data (CSV/JSON/`.xlsx`-with-pipeline) vault-native where a defined system consumes it; LinkedIn Analytics hybrid store named as precedent. Enforced at `.gitignore`; follows c79024a (EPUB relocation). Authority: Founder (Anand Ganesan) — SOLO-APPROVED as minor/clarification; §18.3 joint-authority deviation logged (Director Education & People co-sign deferred). | Founder (Anand Ganesan) |
 | **v1.2.2** | **2026-08-08** | Added `vertical-adr` to §8.1 type enum — formalizes existing consistent usage across Edu-OS's 6 ADR files (P001–P006). Authority: masterpod. | masterpod |
