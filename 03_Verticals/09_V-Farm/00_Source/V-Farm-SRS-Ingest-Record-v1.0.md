@@ -2,7 +2,7 @@
 title: V-Farm SRS Ingest Record
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -100,12 +100,13 @@ Signal precedence, applied per item, highest first:
 2. **S2 — Keyword match.** The item matches a per-module description in the signed notes (e.g. "Family/livestock-detail/camera schemas reduced or deferred") → assign the nearest credible disposition.
 3. **S3 — Category-level exclusion.** The item belongs to a class gated on infrastructure outside Quintuple's control, per [[D-2026-09-16-va5-investment-vfarm-engagement]]: live CCTV hardware; live GPS / native-app-dependent delivery tracking; full multi-party settlement engine; load/performance/mobile-device-matrix testing → Deferred.
 4. **S4 — Default Full.** No signal applies → deliver in scope.
+5. **S5 — Founder decision.** Where S1–S4 leave a module unreconciled against the signed count, the Founder makes the disposition call directly, logged here with explicit S5 tag — distinct from algorithmic derivation.
 
 ### Derived Counts vs Signed Counts (checksum)
 
 | Module | Signed F | Signed P | Signed D | Derived F | Derived P | Derived D | Check |
 |---|---|---|---|---|---|---|---|
-| Customer App | 5 | 2 | 7 | 7 | 0 | 7 | UNRECONCILED (2 Partial unnamed) |
+| Customer App | 5 | 2 | 7 | 5 | 2 | 7 | Match |
 | Farmer App | 10 | 0 | 0 | 10 | 0 | 0 | Match |
 | Cutting Center | 8 | 0 | 1 | 8 | 0 | 1 | Match |
 | Delivery | 6 | 0 | 2 | 6 | 0 | 2 | Match |
@@ -113,13 +114,13 @@ Signal precedence, applied per item, highest first:
 | CCTV | 6 | 0 | 1 | 6 | 0 | 1 | Match |
 | Wallet | 4 | 1 | 1 | 4 | 1 | 1 | Match |
 | Orders | 3 | 3 | 2 | 3 | 3 | 2 | Match |
-| Database | 4 | 3 | 3 | 7 | 3 | 0 | UNRECONCILED (3 Deferred unnamed) |
+| Database | 4 | 3 | 3 | 6 | 3 | 1 | Accepted variance (Founder decision, not force-fit) — 6F/3P/1D delivered vs 4F/3P/3D signed, 2 extra Full |
 | APIs | 7 | 1 | 4 | 7 | 1 | 4 | Match |
 | Integrations | 2 | 1 | 5 | 2 | 1 | 5 | Match |
 | Testing | 1 | 3 | 6 | 1 | 3 | 6 | Match |
-| **Total** | **62** | **15** | **35** | **67** | **13** | **32** | 2 modules unreconciled |
+| **Total** | **62** | **15** | **35** | **64** | **15** | **33** | 1 accepted variance (Database) |
 
-Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F / 13 P / 32 D. Derivation never force-fits: where the signed notes do not name an item, that module is flagged `[UNRECONCILED]` at the foot of this section rather than guessed.
+Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 64 F / 15 P / 33 D. Derivation never force-fits: where the signed notes do not name an item, the Founder resolves it directly (S5) or the residual variance is recorded as Founder-accepted at the foot of this section rather than guessed.
 
 ### Customer App (14 items)
 
@@ -129,7 +130,7 @@ Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F 
 | VF-CUS-002 | Create/edit customer profile | P0 | Full | S4 default — registration core in M1 |
 | VF-CUS-003 | Create family and manage members | P0 | Deferred | S1 — "Family accounts" named deferred |
 | VF-CUS-004 | Show farm, wallet, orders and alerts | P0 | Full | S4 default — M1 dashboard |
-| VF-CUS-005 | View assigned farm and ownership status | P0 | Full | S4 default |
+| VF-CUS-005 | View assigned farm and ownership status | P0 | Partial | S5 — Founder decision (2026-09-18): farm-detail view off M1 critical path |
 | VF-CUS-006 | Browse available products and availability | P0 | Full | S4 default |
 | VF-CUS-007 | Book product subject to availability/cutoff | P0 | Full | S4 default — M1 order path |
 | VF-CUS-008 | Open authorized live farm/processing cameras | P0 | Deferred | S3 — live CCTV hardware-gated (Decision-Log); software layer demoed on simulated feed |
@@ -137,7 +138,7 @@ Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F 
 | VF-CUS-010 | Track order delivery | P0 | Deferred | S1 — "live-map delivery tracking" named deferred |
 | VF-CUS-011 | View and book farm visits/stays | P1 | Deferred | S1 — "farm-visit booking" named deferred |
 | VF-CUS-012 | Receive operational notifications | P0 | Deferred | S1 — "notifications" named deferred |
-| VF-CUS-013 | View history, invoice and status | P0 | Full | S4 default |
+| VF-CUS-013 | View history, invoice and status | P0 | Partial | S5 — Founder decision (2026-09-18): invoice-amount dependency on deferred pricing |
 | VF-CUS-014 | Create and track support tickets | P1 | Deferred | S1 — "support tickets" named deferred |
 
 ### Farmer App (10 items)
@@ -241,12 +242,16 @@ Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F 
 | VF-DB-002 | Family/member/ownership relationships | P0 | Partial | S2 — "Family ... schemas reduced or deferred" |
 | VF-DB-003 | Farm master and partner data | P0 | Full | S4 default |
 | VF-DB-004 | Animal/batch inventory records | P0 | Partial | S2 — "livestock-detail ... reduced or deferred" |
-| VF-DB-005 | Catalogue and price versions | P0 | Full | S4 default |
+| VF-DB-005 | Catalogue and price versions | P0 | Deferred | S5 — Founder decision (2026-09-18): catalogue/price-versioning tied to deferred multi-party settlement engine (VF-ORD-004) |
 | VF-DB-006 | Order header/line/event data | P0 | Full | S4 default |
 | VF-DB-007 | Ledger-based wallet transactions | P0 | Full | S4 default |
 | VF-DB-008 | Camera registry and entitlements | P0 | Partial | S2 — "camera schemas reduced or deferred" |
 | VF-DB-009 | Farm-processing-package-delivery links | P0 | Full | S4 default — trace identity chain core to M1 |
 | VF-DB-010 | Security and business audit logs | P0 | Full | S4 default — audit records core |
+
+> **Note (S5, 2026-09-18):** the remaining 2 signed-Deferred items are **not assigned** —
+> Founder decision to accept the resulting favorable-to-client scope variance rather than
+> force a conflicting pick against the already-committed VF-06a/VF-06b Full specs.
 
 ### APIs (12 items)
 
@@ -293,18 +298,19 @@ Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F 
 | VF-TST-009 | Test Android/iOS/device matrix | P0 | Deferred | S1 — "mobile-device-matrix testing deferred (moot until native app exists)" |
 | VF-TST-010 | Business owner acceptance testing | P0 | Full | S1 — UAT sign-off is the M2 acceptance gate |
 
-### [UNRECONCILED] — modules where derivation cannot be forced to the signed count
+### Accepted Variances (Founder decision, not force-fit)
 
-Two modules cannot be reconciled to their signed counts by transparent derivation from the available sources; they are flagged here rather than force-fit. Signed module-level counts remain authoritative for scope gating.
-
-- **Customer App (derived 7 F / 0 P / 7 D vs signed 5 F / 2 P / 7 D).** All 7 signed Deferred items are nameable (VF-CUS-003, VF-CUS-008, VF-CUS-009, VF-CUS-010, VF-CUS-011, VF-CUS-012, VF-CUS-014) per the Engagement-Terms note. The **2 signed Partial items are unnamed in every source**: the requirement register (xlsx) carries Status = Pending with no disposition column; the SRS (docx) has no item IDs; Engagement-Terms records module counts only. S4 default-Full has been applied to the remaining items (VF-CUS-001, 002, 004, 005, 006, 007, 013); the two Partial items await explicit naming by the Founder / V-FARM.
-- **Database (derived 7 F / 3 P / 0 D vs signed 4 F / 3 P / 3 D).** The 3 signed Partial items map cleanly to the note "Family/livestock-detail/camera schemas reduced or deferred" (VF-DB-002, VF-DB-004, VF-DB-008). The **3 signed Deferred items are unnamed** in every source. S4 default-Full has been applied to VF-DB-001, VF-DB-003, VF-DB-005, VF-DB-006, VF-DB-007, VF-DB-009, VF-DB-010; the three Deferred items await explicit naming by the Founder / V-FARM.
+- **Database (derived 6 F / 3 P / 1 D vs signed 4 F / 3 P / 3 D).** VF-DB-005 assigned Deferred
+  via S5 (Founder decision, 2026-09-18). The remaining **2 signed-Deferred items are not
+  assigned** — the Founder accepted the favorable-to-client scope variance (2 extra Full items)
+  rather than force a pick against the already-committed VF-06a/VF-06b Full specs. Residual
+  variance is recorded here, not hidden.
 
 ### Derivation Integrity
 
 - Every requirement string above is verbatim from the `Requirement` column (C) of the source register xlsx (Master Index + 12 module sheets); priorities are verbatim from column E.
-- All 112 items are assigned exactly one disposition. Module checksums against signed Scope-by-Module counts are shown in the table above; the deviations are confined to the two `[UNRECONCILED]` modules.
-- This section is an amendment to a living record (frontmatter v1.0 → v1.1). It does not alter any signed count in [[V-Farm-Engagement-Terms-v1.0]].
+- All 112 items are assigned exactly one disposition. Module checksums against signed Scope-by-Module counts are shown in the table above; the one residual deviation (Database) is recorded as an Accepted Variance by Founder decision, not force-fit.
+- This section is an amendment to a living record (frontmatter now v1.2). It does not alter any signed count in [[V-Farm-Engagement-Terms-v1.0]].
 
 ## Changelog
 
@@ -312,3 +318,4 @@ Two modules cannot be reconciled to their signed counts by transparent derivatio
 |---|---|---|---|
 | v1.0 | 2026-09-16 | Initial ingest record. Transcription of SRS §3 19-step workflow, §6 business rules, and Master-Index module count table (12 modules / 112 requirements: P0 105, P1 7, P2 0) from the V-FARM source binaries. | Anand Ganesan (Founder & MD) |
 | v1.1 | 2026-09-18 | Appended § Item-Level Register (Derived): transparent per-item Full/Partial/Deferred disposition for all 112 register items, derived from signed module-level scope ([[V-Farm-Engagement-Terms-v1.0]]) + Decision-Log [[D-2026-09-16-va5-investment-vfarm-engagement]] exclusion criteria — not itself signed scope. Checksummed per module vs signed F/P/D counts → 2 modules flagged [UNRECONCILED] (Customer App: 2 Partial unnamed; Database: 3 Deferred unnamed), not force-fit. Frontmatter-only version bump v1.0→v1.1, filename unchanged. | Anand Ganesan (Founder & MD) |
+| v1.2 | 2026-09-18 | [UNRECONCILED] flags resolved by Founder decision (S5, new fifth derivation signal). Customer App: VF-CUS-005/VF-CUS-013 → Partial → Match (5F/2P/7D). Database: VF-DB-005 → Deferred; remaining 2 signed-Deferred unassigned → Accepted variance 6F/3P/1D vs 4F/3P/3D signed (favorable-to-client, 2 extra Full), not force-fit. [UNRECONCILED] section replaced by Accepted Variances. Frontmatter-only version bump v1.1→v1.2, filename unchanged. | Anand Ganesan (Founder & MD) |

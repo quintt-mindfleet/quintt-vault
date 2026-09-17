@@ -2,7 +2,7 @@
 title: "V-Farm — Persona Surface & Integration Module Specs (VF-06b)"
 type: vertical-kb
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -31,44 +31,43 @@ tags: [v-farm, module-specs, persona-surface, m2, vfarm-app]
 
 ---
 
-## §0 — Carried-Forward Open Items from VF-06a
+## §0 — Carried-Forward Items from VF-06a (resolved / in force)
 
-Both remain unresolved; both affect modules in this document too. Listed here
-for visibility, not re-litigated:
-
-1. **Database's 3 unnamed Deferred items** (VF-06a §0) — Farmer App, Cutting
-   Center, and Admin all write against `iaags-core`/`vfarm-app` tables whose
-   final Full/Deferred split isn't confirmed. Build proceeds on the current
-   S4-default assumption; flag if any table proves to be one of the 3 unnamed
-   Deferred items once resolved.
-2. **VF-ORD-004/006 pricing and task-generation gap** (VF-06a §3) — directly
-   affects §3 (Cutting Center) and §4 (Delivery) below, where "processing
-   request" and "delivery assignment" are described in the SRS workflow as
-   auto-generated from orders. Per VF-ORD-006 (Deferred), this document
-   specs **manual task creation** at the cutting-center/delivery surface
-   level — a farmer or admin manually marks a batch "ready for cutting" and
-   creates the cutting-center/delivery record by hand, rather than the order
-   layer auto-generating it. This is the concrete resolution of VF-06a §5
-   item 2's "confirm with VF-06b" note.
+1. **Database disposition — resolved 2026-09-18 (S5).** The 3 unnamed Deferred
+   items were resolved by Founder decision (logged in
+   `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-DB-005 → Deferred
+   (tied to VF-ORD-004), the remaining 2 accepted as a favorable-to-client
+   scope variance. No table remains under an unconfirmed Full/Deferred split;
+   see VF-06a §0/§4.
+2. **VF-ORD-004/006 pricing and task-generation gap** (VF-06a §3) — still in
+   force. Directly affects §3 (Cutting Center) and §4 (Delivery) below, where
+   "processing request" and "delivery assignment" are described in the SRS
+   workflow as auto-generated from orders. Per VF-ORD-006 (Deferred), this
+   document specs **manual task creation** at the cutting-center/delivery
+   surface level — a farmer or admin manually marks a batch "ready for
+   cutting" and creates the cutting-center/delivery record by hand, rather
+   than the order layer auto-generating it. This is the concrete resolution
+   of VF-06a §5 item 2's "confirm with VF-06b" note. The related Orders
+   pricing-sequencing question (VF-06a §3) remains VF-06a's only open item.
 
 ---
 
-## §1 — Customer App (14 items — 5 Full / 2 Partial-unnamed / 7 Deferred)
+## §1 — Customer App (14 items — 5 Full / 2 Partial / 7 Deferred)
 
-Per VF-06a §0-equivalent gap: 2 Partial items are unnamed (see
-`V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register, Customer App
-`[UNRECONCILED]` note). Only the 7 confirmed-Full items are specced below;
-do not build against an assumed Partial/Full split for the remaining 2.
+Resolved 2026-09-18: the 2 Partial items are now named by Founder decision — logged
+as **S5 signals** in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register (Customer
+App rows: VF-CUS-005, VF-CUS-013). All 5 Full and 2 Partial items are specced below;
+the 7 Deferred items are named, not specced.
 
 | Item | Requirement | Disposition | Build spec |
 |---|---|---|---|
 | VF-CUS-001 | Login with mobile OTP | Full | Consumes `iaags-core` OTP flow (VF-INT-001). |
 | VF-CUS-002 | Create/edit customer profile | Full | Writes `vfarm-app.customers`; triggers entitlement lookup per VF-06a §1. |
 | VF-CUS-004 | Show farm, wallet, orders, alerts | Full | Dashboard aggregate read — no new writes. |
-| VF-CUS-005 | View assigned farm and ownership status | Full | Read `farms` + `livestock_batches` (customer-visible subset only, per SRS business rule "PII exposed only when operationally necessary" — applies in reverse here: farm ops data shown to customer is also access-scoped). |
+| VF-CUS-005 | View assigned farm and ownership status | Partial | Reduced — ownership-status display off M1 critical path (S5, 2026-09-18); the assigned-farm read still feeds the M1 dashboard (VF-CUS-004), but no dedicated ownership-status view. |
 | VF-CUS-006 | Browse available products and availability | Full | Read `livestock_batches` availability, respecting the "cannot allocate to two confirmed orders" business rule (SRS §6) — reservation check lives in Orders (VF-06a §3), this is read-only browse. |
 | VF-CUS-007 | Book product subject to availability/cutoff | Full | Triggers VF-ORD-001/002/003 (VF-06a §3). |
-| VF-CUS-013 | View history, invoice and status | Full | Read `orders` + `order_status_history`, customer-scoped. |
+| VF-CUS-013 | View history, invoice and status | Partial | Reduced — history/status read built (orders + `order_status_history`, customer-scoped), but invoice display without computed total pending VF-ORD-004 (deferred pricing) — no amount shown until that resolves (S5, 2026-09-18). |
 
 ## §2 — Farmer App (10 items — all Full)
 
@@ -197,9 +196,8 @@ discipline) unless build reveals a real need for one.
 
 ## §10 — Open Items
 
-1. Customer App's 2 unnamed Partial items (carried from VF-06a §0-equivalent) — not built until named.
-2. §0.2's manual-task-creation resolution for Cutting Center/Delivery — implemented as specced above; revisit if VF-ORD-004/006 ever get unblocked and a real auto-generation path becomes in-scope.
-3. VF-INT-002's sandbox-vs-live distinction (§8) — recommend stating this explicitly to VA5 before M1 demo to avoid a scope-perception gap at the client review.
+1. §0.2's manual-task-creation resolution for Cutting Center/Delivery — implemented as specced above; revisit if VF-ORD-004/006 ever get unblocked and a real auto-generation path becomes in-scope.
+2. VF-INT-002's sandbox-vs-live distinction (§8) — recommend stating this explicitly to VA5 before M1 demo to avoid a scope-perception gap at the client review.
 
 ---
 
@@ -208,3 +206,4 @@ discipline) unless build reveals a real need for one.
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-09-18 | Initial Persona Surface & Integration specs (Customer/Farmer/Cutting-Center/Delivery/Admin/CCTV/APIs/Integrations/Testing) against the derived Item-Level Register. Resolves VF-06a §5 item 2 (manual task creation for cutting-center/delivery). Carries forward Database and Customer-App unnamed-item gaps as unresolved. | masterpod, Founder-approved |
+| v1.1 | 2026-09-18 | Customer App gap resolved by Founder decision (S5, logged in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-CUS-005 → Partial (ownership-status view off M1 critical path), VF-CUS-013 → Partial (invoice display without computed total pending VF-ORD-004). §1 now specs all 5 Full + 2 Partial items (14 total — 7 Deferred named, not specced); §0 item 1 (Database) marked resolved (see VF-06a §0); §10 Open Items reduced (Customer App gap removed). Frontmatter-only version bump v1.0→v1.1, filename unchanged. | masterpod, Founder-approved |
