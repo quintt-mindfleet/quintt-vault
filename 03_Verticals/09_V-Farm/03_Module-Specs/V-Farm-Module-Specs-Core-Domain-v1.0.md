@@ -2,7 +2,7 @@
 title: "V-Farm — Core Domain Module Specs (VF-06a)"
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -84,20 +84,17 @@ as the spec of record since no item ID exists to cite.
 | VF-ORD-001 | Check inventory before booking | Full | Reservation check against `livestock_batches` availability (vfarm-app) before order creation — cross-schema read, no write until confirmed. |
 | VF-ORD-002 | Create and modify cart | Full | Pre-order state, in-memory or session-scoped — does not touch `orders` table until checkout. |
 | VF-ORD-003 | Enforce booking cutoff rules | Partial | Manual cutoff check only (fixed time window), no configurable rules engine. |
-| VF-ORD-004 | Calculate product/processing/delivery/discount pricing | — | Deferred (full multi-party settlement pricing). Not built — MVP order total is flat/manual pricing, spec this as the Partial-equivalent replacement if the client expects *some* total shown; flag if this creates a UX gap against VF-ORD-005/007 needing a number to act on. |
-| VF-ORD-005 | Authorize payment/wallet deduction | Partial | Sandbox gateway (per VF-INT-002) + wallet debit (VF-WAL-003) — live gateway onboarding Phase 2. |
+| VF-ORD-004 | Calculate product/processing/delivery/discount pricing | — | Deferred (full multi-party settlement pricing engine). Resolved 2026-09-18 (Founder decision): no rules-engine calculation built. Order total for MVP is the catalogue list price set via VF-ADM-004 (Full, already in scope) — a flat, admin-set price, not a computed multi-party split. |
+| VF-ORD-005 | Authorize payment/wallet deduction | Partial | Partial — sandbox gateway (VF-INT-002) + wallet debit (VF-WAL-003), against the admin-set catalogue price (VF-ADM-004), not a calculated total (VF-ORD-004 remains Deferred). "Authorization" means debiting the wallet for that fixed price. |
 | VF-ORD-006 | Create processing/delivery tasks | — | Deferred (fulfilment-task auto-generation). Manual task creation only, if at all — confirm with cutting-center/delivery module specs (VF-06b) whether MVP needs *any* task record or just order-status field changes. |
-| VF-ORD-007 | Apply cancellation/refund rules | Partial | Manual, paired with VF-WAL-004's manual refund. |
+| VF-ORD-007 | Apply cancellation/refund rules | Partial | Partial — manual refund (VF-WAL-004) against the same admin-set price basis as VF-ORD-005. No automated multi-party reversal calculation. |
 | VF-ORD-008 | Maintain immutable order event history | Full | Every status transition writes `order_status_history` — this is also the `iaags-core.governance` audit-log trigger point (VF-05 §3). |
 
-**Cross-item risk flagged, not fabricated:** VF-ORD-004 being Deferred while VF-ORD-005/007
-(Partial, payment/refund) are in scope creates a real sequencing question — you can't
-authorize payment or refund against an amount if pricing calculation is deferred.
-This needs a resolution before Orders build starts: either a minimal flat-pricing
-stopgap gets specced (not currently in Schedule A as a named item), or VF-ORD-005/007's
-Partial scope is redefined as "wallet deduction against admin-set price" rather than
-"payment authorization against calculated price." Flagging here rather than picking
-silently, since it changes what gets built.
+Resolved 2026-09-18 (Founder decision, S5): VF-ORD-005/007's Partial scope is defined as
+wallet deduction/refund against VF-ADM-004's admin-set catalogue price — not against a
+calculated multi-party settlement total. This requires no new build beyond what's already
+specced in §3 and VF-06b §5 (Admin). Logged as an S5-equivalent scope clarification, not
+a new item.
 
 ## §4 — Database (10 items — 6 Full / 3 Partial / 1 Deferred)
 
@@ -120,7 +117,7 @@ Schema split per VF-04 §2/§3. Only Full/Partial items specced; the 1 Deferred 
 
 ## §5 — Open Items
 
-1. **§3 — VF-ORD-004/005/007 pricing sequencing.** Blocking for Orders build start, not for Wallet/Entitlement. The only remaining open item.
+None. All Core Domain modules fully specced and build-ready as of 2026-09-18.
 
 ---
 
@@ -130,3 +127,4 @@ Schema split per VF-04 §2/§3. Only Full/Partial items specced; the 1 Deferred 
 |---|---|---|---|
 | v1.0 | 2026-09-18 | Initial Core Domain specs (Entitlement synthesized, Wallet, Orders, Database) against the derived Item-Level Register. Two build-blocking gaps flagged (§0 Database disposition, §3 Orders pricing sequencing) rather than resolved by assumption. | masterpod, Founder-approved |
 | v1.1 | 2026-09-18 | Database disposition resolved by Founder decision (S5, logged in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-DB-005 → Deferred (tied to VF-ORD-004 settlement pricing); remaining 2 signed-Deferred accepted as favorable-to-client variance (6F/3P/1D vs 4F/3P/3D signed). §0 blocking flag removed; §4 completed with six confirmed Full rows (VF-DB-001/003/006/007/009/010); §5 Open Items reduced to the single remaining item — Orders pricing sequencing (VF-ORD-004/005/007, blocking for Orders only). Frontmatter-only version bump v1.0→v1.1, filename unchanged. | masterpod, Founder-approved |
+| v1.2 | 2026-09-18 | Orders pricing-sequencing resolved by Founder decision: VF-ORD-005/007 Partial scope defined as wallet deduction against VF-ADM-004's admin-set catalogue price, not a calculated multi-party total. No new build required. §5 Open Items now empty — VF-06a fully build-ready. Frontmatter-only version bump v1.1→v1.2, filename unchanged. | masterpod, Founder-approved |

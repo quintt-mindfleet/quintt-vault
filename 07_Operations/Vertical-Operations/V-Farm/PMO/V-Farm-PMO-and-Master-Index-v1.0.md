@@ -2,7 +2,7 @@
 title: "V-Farm — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -103,3 +103,4 @@ None as of this index's authoring. VF-02 (ADR-001) is authored in this same pack
 | v1.2 | 2026-09-18 | VF-06 split into VF-06a (Core Domain, authored) + VF-06b (Persona Surface & Integration, pending). VF-05 stage corrected planned→living (register self-correction per §1 — doc frontmatter authoritative). Document count 7→8 reflects split. Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.3 | 2026-09-18 | VF-06b stage bumped planned→living — all 8 design docs now living except VF-07 (Execution Register). Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.4 | 2026-09-18 | VF-06a §0 (Database disposition) and VF-06b §1 (Customer App Partial naming) build-blockers resolved by Founder decision, logged as S5 signals in `V-Farm-SRS-Ingest-Record v1.2` §Item-Level Register. Both spec docs bumped to v1.1 in the same authoring packet. Only remaining open item: Orders pricing-sequencing (VF-06a §3/§5 item 2). Frontmatter-only bump, filename unchanged. | masterpod |
+| v1.5 | 2026-09-18 | Orders pricing-sequencing (last remaining open item) resolved by Founder decision — VF-06a/VF-06b bumped to v1.2. All 8 design documents (VF-01–VF-06b) now fully build-ready with zero open blockers. VF-07 (Execution Register) remains the only planned document, to be seeded on build start. Frontmatter-only bump, filename unchanged. | masterpod |

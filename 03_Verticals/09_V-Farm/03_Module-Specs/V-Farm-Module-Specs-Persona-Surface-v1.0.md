@@ -2,7 +2,7 @@
 title: "V-Farm — Persona Surface & Integration Module Specs (VF-06b)"
 type: vertical-kb
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -48,7 +48,8 @@ tags: [v-farm, module-specs, persona-surface, m2, vfarm-app]
    cutting" and creates the cutting-center/delivery record by hand, rather
    than the order layer auto-generating it. This is the concrete resolution
    of VF-06a §5 item 2's "confirm with VF-06b" note. The related Orders
-   pricing-sequencing question (VF-06a §3) remains VF-06a's only open item.
+   pricing-sequencing question (VF-06a §3) was resolved 2026-09-18 — see
+   VF-06a §3/§5; it is no longer an open item.
 
 ---
 
@@ -81,7 +82,7 @@ the 7 Deferred items are named, not specced.
 | VF-FRM-006 | Update production and availability | Writes `livestock_batches` availability, feeds VF-CUS-006's read. |
 | VF-FRM-007 | Record mortality and reason | Writes to `livestock_batches` status + reason field. |
 | VF-FRM-008 | View farm-linked demand/orders | Read `orders` filtered by farm allocation. |
-| VF-FRM-009 | View settlement and earnings | **Depends on VF-ORD-004 (Deferred, pricing).** Without calculated pricing, "earnings" shows raw order count/status only, not a computed amount — flag if farmer-facing UI without a number is acceptable, or if this needs the same flat-pricing stopgap noted in VF-06a §3. |
+| VF-FRM-009 | View settlement and earnings | Depends on VF-ADM-004's admin-set catalogue price (resolved 2026-09-18 — see VF-06a §3), not VF-ORD-004's deferred calculation. "Earnings" shows order count/status at the flat admin-set price, not a computed multi-party split. |
 | VF-FRM-010 | Receive farm/order alerts | Notification trigger points defined, actual delivery channel per §7 Integrations below (push/SMS/WhatsApp all Deferred — in-app alert list only for MVP). |
 
 ## §3 — Cutting Center (9 items — 8 Full / 1 Deferred)
@@ -207,3 +208,4 @@ discipline) unless build reveals a real need for one.
 |---|---|---|---|
 | v1.0 | 2026-09-18 | Initial Persona Surface & Integration specs (Customer/Farmer/Cutting-Center/Delivery/Admin/CCTV/APIs/Integrations/Testing) against the derived Item-Level Register. Resolves VF-06a §5 item 2 (manual task creation for cutting-center/delivery). Carries forward Database and Customer-App unnamed-item gaps as unresolved. | masterpod, Founder-approved |
 | v1.1 | 2026-09-18 | Customer App gap resolved by Founder decision (S5, logged in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-CUS-005 → Partial (ownership-status view off M1 critical path), VF-CUS-013 → Partial (invoice display without computed total pending VF-ORD-004). §1 now specs all 5 Full + 2 Partial items (14 total — 7 Deferred named, not specced); §0 item 1 (Database) marked resolved (see VF-06a §0); §10 Open Items reduced (Customer App gap removed). Frontmatter-only version bump v1.0→v1.1, filename unchanged. | masterpod, Founder-approved |
+| v1.2 | 2026-09-18 | VF-FRM-009 build note updated to reference the resolved Orders pricing basis (VF-06a §3) — admin-set catalogue price, not deferred multi-party calculation. Frontmatter-only version bump v1.1→v1.2, filename unchanged. | masterpod, Founder-approved |
