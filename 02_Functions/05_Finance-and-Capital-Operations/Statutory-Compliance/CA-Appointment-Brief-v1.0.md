@@ -4,7 +4,7 @@ type: engagement-brief
 status: draft
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-06-08
+last_updated: 2026-09-17
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: founder-only
@@ -29,8 +29,10 @@ tags: [engagement-brief, ca-appointment, statutory-compliance, finance, p0, cfop
 > [[Finance-and-Capital-Operations-Blueprint-v1.0]] §6.1 (Sub-domain 3 — Statutory &
 > Regulatory Compliance). This brief defines what the CA owns, what Quintuple provides,
 > how the CA interfaces with cfopod, and what the engagement must deliver before the
-> first commercial invoice is issued. It is also the preparation document for the
-> onboarding meeting (2026-06-10).
+> first commercial invoice is issued. **CA appointment has not yet been initiated;
+> initiation is targeted for 22-Sep-2026 (Founder-stated, 2026-09-17). Not in progress;
+> not complete.** This brief is also the preparation document for the CA onboarding
+> meeting at initiation.
 ---
 ## §1 — CONTEXT AND URGENCY
 ### 1.1 Statutory Position at Appointment Date
@@ -206,7 +208,7 @@ Where the CA and CS work is concurrent (e.g., Annual Return), the CA is the lead
 financial section. The CS is the lead for the legal section. The Founder coordinates where
 they must act simultaneously.
 ---
-## §7 — WEDNESDAY MEETING AGENDA (2026-06-10)
+## §7 — CA ONBOARDING MEETING AGENDA (initiation targeted 22-Sep-2026)
 This section is the operational preparation document for the onboarding meeting with
 Anish (CA firm). The meeting objective is not evaluation — it is scope confirmation and
 engagement activation.
@@ -243,13 +245,13 @@ engagement activation.
 - How does his firm interface with a CS in practice on annual return and share issuance
   work?
 ### 7.3 Commitments to Secure by End of Meeting
-By the end of the Wednesday meeting, the following must be confirmed:
+By the end of the onboarding meeting, the following must be confirmed:
 | Commitment | Confirmed by |
 |---|---|
 | Engagement accepted — full mandatory scope §2 | Anish verbal confirmation |
 | GST registration documents list | Anish provides list |
-| GST registration filing target date | Agreed — target: week of June 10 |
-| Statutory compliance audit scope and timeline | Agreed — target: draft by June 22 |
+| GST registration filing target date | Not yet initiated — initiation targeted 22-Sep-2026 |
+| Statutory compliance audit scope and timeline | Not yet initiated — initiation targeted 22-Sep-2026 |
 | Accounting software selection | Agreed |
 | Monthly retainer fee | Agreed |
 | Shared folder set up | Done in meeting or same day |
@@ -319,8 +321,8 @@ Anish satisfies (a), (b), and (d) by profile:
 - Institutional trust: established through the firm's long-standing professional relationship
 Criterion (c) — capacity to review AI-generated financial intelligence — requires a
 separate conversation once the CA engagement is established and Anish has visibility
-into how Quintuple operates. This conversation is not initiated on June 10. The
-engagement must be running for at least 60–90 days before the DIC conversation is
+into how Quintuple operates. This conversation is not initiated at CA appointment.
+The engagement must be running for at least 60–90 days before the DIC conversation is
 appropriate.
 ### A.2 Conditions for Initiating the DIC Conversation
 The DIC candidacy conversation with Anish is initiated when:
@@ -341,5 +343,6 @@ This note is updated after the August 2026 conversation trigger point.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-09-17 | Status narrative update — CA appointment not yet initiated; initiation targeted 22-Sep-2026 (Founder-stated, 2026-09-17). Not in progress, not complete. Stale June 2026 target rows in §7.3 replaced with the 22-Sep-2026 initiation target; §7 heading, blockquote, and Appendix A onboarding-meeting date references corrected accordingly. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name). Changelog-only; no version bump. §2.2 event-triggered scope (founder/family SHA execution), §6 handoff (share issuance — founder/family SHA / ESOP), §8.2 firm-relationship pricing (personal channel removed), §10.1 DIC candidacy (alignment confirmation retained without the personal relationship origin). | Founder (Anand Ganesan) |
 | v1.0 | 2026-06-08 | Initial CA Appointment Brief authored as P0 child of [[Finance-and-Capital-Operations-Blueprint-v1.0]] §6.1. Establishes engagement scope for Quintuple's appointed CA (Anish, Chennai), mandatory statutory obligations from incorporation, Wednesday June 10 meeting agenda and preparation checklist, engagement terms benchmark, operating rhythm and cfopod interface protocol, and handoff boundary with CS/legalpod. Appendix A (Closed IP) records DIC Finance seat candidacy assessment — not initiated until August 2026 at earliest. | Anand Ganesan (Founder & MD) — authored with AI Chief Architect function |

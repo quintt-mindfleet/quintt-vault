@@ -4,7 +4,7 @@ type: statutory-checklist
 status: draft
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-06-08
+last_updated: 2026-09-17
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -28,6 +28,10 @@ tags: [statutory-checklist, gst, registration, finance, p0, cfopod, compliance]
 > correct SAC code classification for Quintuple's services, the application process, and
 > the recurring compliance obligations that activate immediately upon GSTIN confirmation.
 ---
+
+> **STATUS — 2026-09-17:** GST registration has **not yet been initiated**. Initiation is
+> targeted for **22-Sep-2026** (Founder-stated, 2026-09-17). Not in progress; not complete.
+
 ## §1 — FOUNDATIONAL PREMISE
 ### 1.1 Why GST Registration Is P0
 Distributor OS is a software service. 18% GST applies under the CGST + SGST split (9% + 9%
@@ -58,8 +62,7 @@ Quintuple's primary service falls under:
 | **998314** | Information technology (IT) design and development services | 18% |
 | **998313** | Software licence fees (SaaS subscription model) | 18% |
 **Recommended SAC for Distributor OS:** 998313 (SaaS subscription — recurring monthly
-licence fee model). The CA confirms this in the Wednesday engagement meeting before
-REG-01 is filed.
+licence fee model). The CA confirms this before REG-01 is filed.
 **Recommended SAC for MindFleet Academy (B2C):** Educational services provided by
 private entities not approved by a regulatory body are taxable at 18%. However, if the
 Academy is structured under an approved educational body, exemption may apply. The CA
@@ -168,4 +171,5 @@ obligations) once operationally active.
 ## CHANGELOG
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0 | 2026-09-17 | Status narrative update — GST registration not yet initiated; initiation targeted 22-Sep-2026 (Founder-stated, 2026-09-17). Not in progress, not complete. Stale reference to the Wednesday CA onboarding meeting removed from §2.1. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-06-08 | Initial GST Registration Checklist authored as P0 child of [[Finance-and-Capital-Operations-Blueprint-v1.0]] §6.1. Establishes Quintuple's GST registration requirements, SAC code classification (998313 for Distributor OS SaaS), Form REG-01 document requirements, application process, post-registration filing obligations (GSTR-1, GSTR-3B, GSTR-9), invoice compliance requirements, and ITC mechanics. Academy GST treatment flagged as pending CA confirmation. | Anand Ganesan (Founder & MD) — authored with AI Chief Architect function |

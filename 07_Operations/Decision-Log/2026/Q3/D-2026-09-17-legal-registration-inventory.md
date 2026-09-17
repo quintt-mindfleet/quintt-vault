@@ -149,3 +149,28 @@ at ingestion (as Correction 1's hash verification confirms).
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Addendum — Maruthappan & Associates DD report ingested as metadata-only legal/audit-scope record; financial/fundraising content flagged for masterpod, not resolved in this pass. |
+
+---
+
+## Addendum — 2026-09-17 (GST/CA status; statutory-audit §3 ownership)
+
+**STATUTORY-GST-CA-001** — Founder-stated on 2026-09-17 that **GST registration and CA
+appointment have not yet been initiated**; initiation for both is targeted for
+**22-Sep-2026**. Not initiated, not in progress, not complete.
+
+- `GST-Registration-Checklist-v1.0.md`: status narrative updated — not yet initiated,
+  target 22-Sep-2026; stale Wednesday-CA-onboarding reference in §2.1 removed.
+- `CA-Appointment-Brief-v1.0.md`: status narrative updated — not yet initiated, target
+  22-Sep-2026; stale June-2026 target rows in §7.3 replaced; §7 heading, blockquote,
+  and Appendix A onboarding-meeting date references corrected.
+- `statutory-compliance-audit-v1.1.md` §3: **Sharmila ownership row removed entirely**
+  (non-org per [[D-2026-08-28-team-cap-table-correction]]); responsibilities retained
+  under "Owner TBC" — no replacement person named. §6.1 CA-appointment deadline
+  corrected to not-yet-initiated, initiation targeted 22-Sep-2026. [TO BE VERIFIED]
+  rows unchanged. Single commit; changelog-only rows, no version bumps.
+
+## Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v1.0 | 2026-09-17 | Addendum — GST registration and CA appointment not yet initiated; initiation targeted 22-Sep-2026 (Founder-stated 2026-09-17). Sharmila ownership row removed from statutory-compliance-audit-v1.1 §3 (→ Owner TBC). Recorded with commit. |

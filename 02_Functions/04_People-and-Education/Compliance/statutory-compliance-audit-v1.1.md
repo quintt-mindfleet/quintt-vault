@@ -4,7 +4,7 @@ type: audit
 status: living
 version: v1.1
 canon_version: v1.1
-last_updated: 2026-08-21
+last_updated: 2026-09-17
 owner: Anand Ganesan, Founder & MD
 co_owner: *(vacant — see correction banner)*
 classification: Closed
@@ -29,7 +29,7 @@ tags: [hr, compliance, statutory, audit, legal, tamil-nadu, p0, ca-required]
 
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16
 > **Type:** Compliance Audit — Live Tracking Register
-> **Version:** v1.1 ACTIVE | 2026-08-21
+> **Version:** v1.1 ACTIVE | 2026-09-17
 > **Owner:** Anand Ganesan, Founder & MD
 > **Co-owner:** *(vacant — see correction banner below)*
 >
@@ -93,7 +93,7 @@ A company that sells AI governance as its core product cannot operate with unres
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
 | Founder (AG) | ✅ Final decisions on all compliance matters | ✅ | | ✅ |
-| Sharmila | ✅ Day-to-day compliance tracking, HR statutes | | | ✅ |
+| Owner TBC | ✅ Day-to-day compliance tracking, HR statutes | | | ✅ |
 | CA (to be appointed) | ✅ Tax, PF, ESIC, ROC filings | | ✅ | |
 | CS (to be appointed) | ✅ ROC filings, board resolutions | | ✅ | |
 | Legal counsel | | | ✅ | |
@@ -200,7 +200,8 @@ A company that sells AI governance as its core product cannot operate with unres
 
 The CA is the single professional who can verify and remediate: TAN registration, TDS filings, Income Tax returns, Companies Act ROC filings, Professional Tax, PF/ESIC registration, Shops Act registration, Minimum Wages verification, and Gratuity Act applicability. Without a CA, Quintuple cannot fully assess its compliance gaps, let alone remediate them.
 
-**Action required:** Founder to appoint a CA within 30 days (by 21 June 2026).
+**Action required:** CA appointment has **not yet been initiated**; initiation is
+targeted for **22-Sep-2026** (Founder-stated, 2026-09-17). Not in progress; not complete.
 See `CA-Appointment-Brief-v1.0.md` (Finance function — P0 item).
 
 ### 6.2 ESIC — Immediate Headcount Watch
@@ -305,5 +306,6 @@ The following recurring compliance events apply once all registrations are in pl
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | §3 ownership row for Sharmila removed entirely (non-org confirmed, D-2026-08-28); responsibilities retained under "Owner TBC" — per board/governance precedent — no replacement person named. §6.1 CA appointment status corrected to not-yet-initiated, initiation targeted 22-Sep-2026 (Founder-stated, 2026-09-17). [TO BE VERIFIED] rows unchanged. Changelog-only; no version bump. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |
