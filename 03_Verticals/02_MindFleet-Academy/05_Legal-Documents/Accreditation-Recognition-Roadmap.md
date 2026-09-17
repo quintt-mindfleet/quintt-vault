@@ -160,7 +160,7 @@ To be built from Day 1 of SIASC engagement. Sharmila owns this file. Updated mon
 
 | Document | Naan Mudhalvan requirement it satisfies | Build source |
 |---|---|---|
-| Quintuple incorporation certificate + CIN | Company registration verification | Already exists |
+| Quintuple incorporation certificate + CIN | Company registration verification | Already exists — [[certificate-of-incorporation-v1.0]] |
 | Audited financials (3 FYs) | ₹50L cumulative turnover requirement (Training Partner track) | Finance team — build from FY26 |
 | Trainer roster with qualifications | 20+ qualified trainers requirement | Sharmila — trainer pipeline |
 | Training delivery records (signed attendance sheets, geo-tagged photos) | 2,000+ candidates trained offline | Every SIASC session from Day 1 |

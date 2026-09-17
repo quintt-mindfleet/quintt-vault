@@ -82,7 +82,7 @@ CA before REG-01 is filed.
 | Document | Specification | Status |
 |---|---|---|
 | PAN of the company | Quintuple Technology Private Limited PAN | Required |
-| Certificate of Incorporation | CIN: U62011TN2025PTC184587 | Required |
+| Certificate of Incorporation | CIN: U62011TN2025PTC184587 — [[certificate-of-incorporation-v1.0]] | Required |
 | Proof of principal place of business | Rent agreement or ownership document for registered office | Required |
 | Bank account statement | Latest statement showing company account, IFSC, branch | Required |
 | Authorised signatory details | PAN + Aadhaar of the Director (Founder) | Required |

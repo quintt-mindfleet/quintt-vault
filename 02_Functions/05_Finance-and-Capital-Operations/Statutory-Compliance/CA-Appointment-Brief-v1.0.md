@@ -255,7 +255,7 @@ By the end of the Wednesday meeting, the following must be confirmed:
 | Shared folder set up | Done in meeting or same day |
 | Next touchpoint date | Agreed |
 ### 7.4 What to Bring to the Meeting
-- Certificate of Incorporation (CIN: U62011TN2025PTC184587)
+- Certificate of Incorporation (CIN: U62011TN2025PTC184587) — [[certificate-of-incorporation-v1.0]]
 - PAN card of the company
 - Directors' PAN cards
 - Registered office address proof
