@@ -2,8 +2,8 @@
 title: V-Farm SRS Ingest Record
 type: vertical-kb
 status: living
-version: v1.0
-last_updated: 2026-09-16
+version: v1.1
+last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -88,8 +88,227 @@ tags: [v-farm, ingest-record, srs, requirement-register, vertical-kb]
 
 Required identity chain: Farm ID → Production/Livestock Batch ID → Processing Event ID → Actual Weight → QC Record → Package ID → QR → Cold Storage Record → Dispatch → Delivery → Customer Order.
 
+## Item-Level Register (Derived)
+
+> **Derived, not signed.** This register assigns a per-item disposition (Full / Partial / Deferred) to every row of the 112-item requirement register. It is derived transparently by the Hands from (a) the signed module-level scope in [[V-Farm-Engagement-Terms-v1.0]] and (b) the exclusion criteria logged in [[D-2026-09-16-va5-investment-vfarm-engagement]]. It does not itself constitute signed scope. Where an item-level assignment conflicts with a module-level count, the signed module-level counts in [[V-Farm-Engagement-Terms-v1.0]] remain authoritative for gating build scope.
+
+### Derivation Method
+
+Signal precedence, applied per item, highest first:
+
+1. **S1 — Named exact match.** The item or its named semantic is explicitly named in the `Scope by Module` notes of [[V-Farm-Engagement-Terms-v1.0]] (e.g. "Camera-event linkage (VF-CC-009) deferred with live CCTV") → assign the stated disposition.
+2. **S2 — Keyword match.** The item matches a per-module description in the signed notes (e.g. "Family/livestock-detail/camera schemas reduced or deferred") → assign the nearest credible disposition.
+3. **S3 — Category-level exclusion.** The item belongs to a class gated on infrastructure outside Quintuple's control, per [[D-2026-09-16-va5-investment-vfarm-engagement]]: live CCTV hardware; live GPS / native-app-dependent delivery tracking; full multi-party settlement engine; load/performance/mobile-device-matrix testing → Deferred.
+4. **S4 — Default Full.** No signal applies → deliver in scope.
+
+### Derived Counts vs Signed Counts (checksum)
+
+| Module | Signed F | Signed P | Signed D | Derived F | Derived P | Derived D | Check |
+|---|---|---|---|---|---|---|---|
+| Customer App | 5 | 2 | 7 | 7 | 0 | 7 | UNRECONCILED (2 Partial unnamed) |
+| Farmer App | 10 | 0 | 0 | 10 | 0 | 0 | Match |
+| Cutting Center | 8 | 0 | 1 | 8 | 0 | 1 | Match |
+| Delivery | 6 | 0 | 2 | 6 | 0 | 2 | Match |
+| Admin | 6 | 1 | 3 | 6 | 1 | 3 | Match |
+| CCTV | 6 | 0 | 1 | 6 | 0 | 1 | Match |
+| Wallet | 4 | 1 | 1 | 4 | 1 | 1 | Match |
+| Orders | 3 | 3 | 2 | 3 | 3 | 2 | Match |
+| Database | 4 | 3 | 3 | 7 | 3 | 0 | UNRECONCILED (3 Deferred unnamed) |
+| APIs | 7 | 1 | 4 | 7 | 1 | 4 | Match |
+| Integrations | 2 | 1 | 5 | 2 | 1 | 5 | Match |
+| Testing | 1 | 3 | 6 | 1 | 3 | 6 | Match |
+| **Total** | **62** | **15** | **35** | **67** | **13** | **32** | 2 modules unreconciled |
+
+Signed totals (112 items): 62 F / 15 P / 35 D. Derived totals (112 items): 67 F / 13 P / 32 D. Derivation never force-fits: where the signed notes do not name an item, that module is flagged `[UNRECONCILED]` at the foot of this section rather than guessed.
+
+### Customer App (14 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-CUS-001 | Login with mobile OTP | P0 | Full | S4 default — core M1 authentication |
+| VF-CUS-002 | Create/edit customer profile | P0 | Full | S4 default — registration core in M1 |
+| VF-CUS-003 | Create family and manage members | P0 | Deferred | S1 — "Family accounts" named deferred |
+| VF-CUS-004 | Show farm, wallet, orders and alerts | P0 | Full | S4 default — M1 dashboard |
+| VF-CUS-005 | View assigned farm and ownership status | P0 | Full | S4 default |
+| VF-CUS-006 | Browse available products and availability | P0 | Full | S4 default |
+| VF-CUS-007 | Book product subject to availability/cutoff | P0 | Full | S4 default — M1 order path |
+| VF-CUS-008 | Open authorized live farm/processing cameras | P0 | Deferred | S3 — live CCTV hardware-gated (Decision-Log); software layer demoed on simulated feed |
+| VF-CUS-009 | View farm-to-fork traceability | P0 | Deferred | S1 — "customer-facing traceability view" named deferred |
+| VF-CUS-010 | Track order delivery | P0 | Deferred | S1 — "live-map delivery tracking" named deferred |
+| VF-CUS-011 | View and book farm visits/stays | P1 | Deferred | S1 — "farm-visit booking" named deferred |
+| VF-CUS-012 | Receive operational notifications | P0 | Deferred | S1 — "notifications" named deferred |
+| VF-CUS-013 | View history, invoice and status | P0 | Full | S4 default |
+| VF-CUS-014 | Create and track support tickets | P1 | Deferred | S1 — "support tickets" named deferred |
+
+### Farmer App (10 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-FRM-001 | View assigned farm dashboard | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-002 | Add/update livestock or batch records | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-003 | Record animal health events | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-004 | Record vaccination schedule/status | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-005 | Record feed consumption | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-006 | Update production and availability | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-007 | Record mortality and reason | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-008 | View farm-linked demand/orders | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-009 | View settlement and earnings | P0 | Full | S4 default — note: "Full — all items in scope" |
+| VF-FRM-010 | Receive farm/order alerts | P0 | Full | S4 default — note: "Full — all items in scope" |
+
+### Cutting Center (9 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-CC-001 | Receive processing queue | P0 | Full | S4 default |
+| VF-CC-002 | Create processing batch | P0 | Full | S4 default |
+| VF-CC-003 | Record actual processing weight | P0 | Full | S4 default |
+| VF-CC-004 | Update processing status | P0 | Full | S4 default |
+| VF-CC-005 | Record package details | P0 | Full | S4 default |
+| VF-CC-006 | Generate and link QR to package | P0 | Full | S4 default |
+| VF-CC-007 | Record storage location/status | P0 | Full | S4 default |
+| VF-CC-008 | Mark package dispatched | P0 | Full | S4 default |
+| VF-CC-009 | Link camera/time to processing batch | P0 | Deferred | S1 — "Camera-event linkage (VF-CC-009) deferred with live CCTV" |
+
+### Delivery (8 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-DLV-001 | Delivery partner login | P0 | Full | S4 default |
+| VF-DLV-002 | View assigned deliveries | P0 | Full | S4 default |
+| VF-DLV-003 | Display route and stops | P0 | Deferred | S1 — "Live GPS routing/tracking (VF-DLV-003, VF-DLV-005) deferred — MVP uses manual driver status updates" |
+| VF-DLV-004 | Confirm pickup from center | P0 | Full | S1 — manual driver status update in scope |
+| VF-DLV-005 | Share active delivery location | P0 | Deferred | S1 — "Live GPS routing/tracking (VF-DLV-003, VF-DLV-005) deferred — MVP uses manual driver status updates" |
+| VF-DLV-006 | Verify customer delivery OTP | P0 | Full | S4 default — manual delivery flow |
+| VF-DLV-007 | Capture proof of delivery | P0 | Full | S4 default — manual delivery flow |
+| VF-DLV-008 | Record failed delivery reason | P0 | Full | S4 default — manual delivery flow |
+
+### Admin (10 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-ADM-001 | View operational KPI dashboard | P0 | Full | S4 default |
+| VF-ADM-002 | Manage users and roles | P0 | Full | S4 default |
+| VF-ADM-003 | Onboard and manage partner farms | P0 | Full | S4 default |
+| VF-ADM-004 | Manage catalogue, pricing, availability | P0 | Full | S4 default |
+| VF-ADM-005 | Configure plans and entitlements | P0 | Full | S4 default |
+| VF-ADM-006 | Monitor and manage order exceptions | P0 | Full | S4 default |
+| VF-ADM-007 | Manage cameras and access permissions | P0 | Partial | S2/S3 — camera-management software layer built; live camera hardware pending → reduced delivery |
+| VF-ADM-008 | View revenue, commission and settlements | P0 | Deferred | S1 — "Finance/settlement engine ... deferred" |
+| VF-ADM-009 | Export operational reports | P1 | Deferred | S1 — "reports export (P1) deferred" |
+| VF-ADM-010 | View admin activity/audit logs | P0 | Deferred | S1 — "audit-log view deferred" |
+
+### CCTV (7 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-CCTV-001 | Register IP camera with unique ID | P0 | Full | S2 — software layer ("registry") built |
+| VF-CCTV-002 | Provide authorized live video | P0 | Full | S1 — "demoed on a simulated/test video feed" per CCTV note; software layer in scope |
+| VF-CCTV-003 | Restrict camera by role/farm/plan | P0 | Full | S2 — software layer ("access control") built |
+| VF-CCTV-004 | Show camera online/offline status | P0 | Full | S2 — software layer ("health") built |
+| VF-CCTV-005 | Link camera/time window to batch | P0 | Full | S2 — software layer ("event-linkage") built |
+| VF-CCTV-006 | Configure retention and recording policy | P1 | Deferred | S1 — "Recording/retention policy (P1) deferred" |
+| VF-CCTV-007 | Prevent direct unauthorized camera access | P0 | Full | S2 — software layer ("security tokens") built |
+
+### Wallet (6 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-WAL-001 | Display current balance | P0 | Full | S4 default |
+| VF-WAL-002 | Add funds through payment gateway | P0 | Full | S4 default — M1 wallet top-up; built against sandbox gateway |
+| VF-WAL-003 | Deduct booking amount | P0 | Full | S4 default — core ledger debit |
+| VF-WAL-004 | Process eligible refunds | P0 | Partial | S2 — refund rules + gateway TBD → reduced implementation in MVP |
+| VF-WAL-005 | Show transaction history | P0 | Full | S4 default |
+| VF-WAL-006 | Admin adjustment with reason/audit | P0 | Deferred | S1 — "Admin manual adjustment deferred" |
+
+### Orders (8 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-ORD-001 | Check inventory before booking | P0 | Full | S4 default |
+| VF-ORD-002 | Create and modify cart | P0 | Full | S4 default |
+| VF-ORD-003 | Enforce booking cutoff rules | P0 | Partial | S2 — cutoff enforced manually in MVP; full rules engine reduced |
+| VF-ORD-004 | Calculate product, processing, delivery, discount | P0 | Deferred | S1 — "Full multi-party settlement pricing ... deferred" |
+| VF-ORD-005 | Authorize payment/wallet deduction | P0 | Partial | S2 — payment gateway TBD → reduced |
+| VF-ORD-006 | Create processing and delivery tasks | P0 | Deferred | S1 — "fulfilment-task auto-generation deferred" |
+| VF-ORD-007 | Apply cancellation/refund rules | P0 | Partial | S2 — refund gateway TBD → reduced |
+| VF-ORD-008 | Maintain immutable order event history | P0 | Full | S4 default — core audit/ledger |
+
+### Database (10 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-DB-001 | User master and role relationships | P0 | Full | S4 default |
+| VF-DB-002 | Family/member/ownership relationships | P0 | Partial | S2 — "Family ... schemas reduced or deferred" |
+| VF-DB-003 | Farm master and partner data | P0 | Full | S4 default |
+| VF-DB-004 | Animal/batch inventory records | P0 | Partial | S2 — "livestock-detail ... reduced or deferred" |
+| VF-DB-005 | Catalogue and price versions | P0 | Full | S4 default |
+| VF-DB-006 | Order header/line/event data | P0 | Full | S4 default |
+| VF-DB-007 | Ledger-based wallet transactions | P0 | Full | S4 default |
+| VF-DB-008 | Camera registry and entitlements | P0 | Partial | S2 — "camera schemas reduced or deferred" |
+| VF-DB-009 | Farm-processing-package-delivery links | P0 | Full | S4 default — trace identity chain core to M1 |
+| VF-DB-010 | Security and business audit logs | P0 | Full | S4 default — audit records core |
+
+### APIs (12 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-API-001 | POST /auth/otp/request | P0 | Full | S4 default |
+| VF-API-002 | POST /auth/otp/verify | P0 | Full | S4 default |
+| VF-API-003 | GET /farms/{id} | P0 | Full | S4 default |
+| VF-API-004 | GET /products | P0 | Full | S4 default |
+| VF-API-005 | POST /orders | P0 | Full | S4 default |
+| VF-API-006 | GET /orders/{id} | P0 | Full | S4 default |
+| VF-API-007 | GET /wallet/balance | P0 | Full | S4 default |
+| VF-API-008 | POST /wallet/topup | P0 | Partial | S2 — payment gateway TBD → reduced |
+| VF-API-009 | GET /cameras/{id}/stream-token | P0 | Deferred | S1 — "CCTV stream-token ... endpoints deferred" |
+| VF-API-010 | GET /trace/{qr} | P0 | Deferred | S1 — "trace-QR ... endpoints deferred" |
+| VF-API-011 | POST /deliveries/{id}/status | P0 | Deferred | S1 — "delivery-status ... endpoints deferred" |
+| VF-API-012 | POST /notifications/send | P1 | Deferred | S1 — "notification (P1) endpoints deferred" |
+
+### Integrations (8 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-INT-001 | OTP authentication provider | P0 | Full | S4 default — core auth |
+| VF-INT-002 | Indian payment gateway | P0 | Full | S4 default — gateway adapter built against sandbox; live onboarding Phase 2 |
+| VF-INT-003 | Geocoding/routing/maps | P0 | Deferred | S1 — "Maps ... deferred" |
+| VF-INT-004 | Push notifications | P0 | Deferred | S1 — "push ... deferred" |
+| VF-INT-005 | Transactional SMS | P1 | Deferred | S1 — "SMS (P1) ... deferred" |
+| VF-INT-006 | Transactional WhatsApp | P1 | Deferred | S1 — "WhatsApp (P1) ... deferred" |
+| VF-INT-007 | IP camera RTSP/WebRTC streaming | P0 | Deferred | S1 — "live CCTV streaming deferred" |
+| VF-INT-008 | Cloud object storage | P0 | Partial | S2 — cloud storage reduced to local-first media/file storage for MVP; live cloud provisioning Phase 2 |
+
+### Testing (10 items)
+
+| Item | Requirement | Pri | Disposition | Basis |
+|---|---|---|---|---|
+| VF-TST-001 | Test authentication flows | P0 | Partial | S2 — auth flows tested as part of core build; dedicated QA cycle reduced |
+| VF-TST-002 | Test customer booking through delivery | P0 | Deferred | S1 — "E2E full-lifecycle ... testing deferred" |
+| VF-TST-003 | Test credit/debit/refund/ledger integrity | P0 | Partial | S2 — wallet ledger core; refund-path tests reduced with gateway TBD |
+| VF-TST-004 | Test authorization and live stream | P0 | Deferred | S3 — live stream gated on CCTV hardware |
+| VF-TST-005 | Test QR farm-to-delivery chain | P0 | Deferred | S1/S3 — trace-QR API deferred |
+| VF-TST-006 | Test GPS/OTP/POD/failure | P0 | Deferred | S3 — live GPS delivery deferred |
+| VF-TST-007 | Test role and API authorization | P0 | Partial | S2 — authorization tested for built scope; reduced matrix |
+| VF-TST-008 | Load test critical APIs | P0 | Deferred | S1 — "load/performance ... testing deferred" |
+| VF-TST-009 | Test Android/iOS/device matrix | P0 | Deferred | S1 — "mobile-device-matrix testing deferred (moot until native app exists)" |
+| VF-TST-010 | Business owner acceptance testing | P0 | Full | S1 — UAT sign-off is the M2 acceptance gate |
+
+### [UNRECONCILED] — modules where derivation cannot be forced to the signed count
+
+Two modules cannot be reconciled to their signed counts by transparent derivation from the available sources; they are flagged here rather than force-fit. Signed module-level counts remain authoritative for scope gating.
+
+- **Customer App (derived 7 F / 0 P / 7 D vs signed 5 F / 2 P / 7 D).** All 7 signed Deferred items are nameable (VF-CUS-003, VF-CUS-008, VF-CUS-009, VF-CUS-010, VF-CUS-011, VF-CUS-012, VF-CUS-014) per the Engagement-Terms note. The **2 signed Partial items are unnamed in every source**: the requirement register (xlsx) carries Status = Pending with no disposition column; the SRS (docx) has no item IDs; Engagement-Terms records module counts only. S4 default-Full has been applied to the remaining items (VF-CUS-001, 002, 004, 005, 006, 007, 013); the two Partial items await explicit naming by the Founder / V-FARM.
+- **Database (derived 7 F / 3 P / 0 D vs signed 4 F / 3 P / 3 D).** The 3 signed Partial items map cleanly to the note "Family/livestock-detail/camera schemas reduced or deferred" (VF-DB-002, VF-DB-004, VF-DB-008). The **3 signed Deferred items are unnamed** in every source. S4 default-Full has been applied to VF-DB-001, VF-DB-003, VF-DB-005, VF-DB-006, VF-DB-007, VF-DB-009, VF-DB-010; the three Deferred items await explicit naming by the Founder / V-FARM.
+
+### Derivation Integrity
+
+- Every requirement string above is verbatim from the `Requirement` column (C) of the source register xlsx (Master Index + 12 module sheets); priorities are verbatim from column E.
+- All 112 items are assigned exactly one disposition. Module checksums against signed Scope-by-Module counts are shown in the table above; the deviations are confined to the two `[UNRECONCILED]` modules.
+- This section is an amendment to a living record (frontmatter v1.0 → v1.1). It does not alter any signed count in [[V-Farm-Engagement-Terms-v1.0]].
+
 ## Changelog
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-09-16 | Initial ingest record. Transcription of SRS §3 19-step workflow, §6 business rules, and Master-Index module count table (12 modules / 112 requirements: P0 105, P1 7, P2 0) from the V-FARM source binaries. | Anand Ganesan (Founder & MD) |
+| v1.1 | 2026-09-18 | Appended § Item-Level Register (Derived): transparent per-item Full/Partial/Deferred disposition for all 112 register items, derived from signed module-level scope ([[V-Farm-Engagement-Terms-v1.0]]) + Decision-Log [[D-2026-09-16-va5-investment-vfarm-engagement]] exclusion criteria — not itself signed scope. Checksummed per module vs signed F/P/D counts → 2 modules flagged [UNRECONCILED] (Customer App: 2 Partial unnamed; Database: 3 Deferred unnamed), not force-fit. Frontmatter-only version bump v1.0→v1.1, filename unchanged. | Anand Ganesan (Founder & MD) |
