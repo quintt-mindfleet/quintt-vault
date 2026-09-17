@@ -201,3 +201,19 @@ reflect the purge. Persona and cap-table canon per
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Addendum — BATCH-1-ROSTER-PURGE: residual pre-governance name references removed across 23 People & Education documents (→ Owner TBC; rows removed). Recorded with commit. |
+
+---
+
+## Addendum — 2026-09-17 (Roster compensation estimate)
+
+**Roster compensation estimate record created** — [[roster-compensation-estimate-v1.0]]
+(type: registry, status: draft) under `02_Functions/05_Finance-and-Capital-Operations/Compensation/`.
+Founder-stated ballpark take-home figures; **explicitly unverified** — pending bank-statement
+reconciliation; will be superseded (not edited in place) once actual disbursements are matched
+per VMA §15.
+
+## Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v1.0 | 2026-09-17 | Addendum — Roster compensation estimate created (draft, unverified); pending bank-statement reconciliation. |
