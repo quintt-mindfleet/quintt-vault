@@ -33,7 +33,7 @@ tags: [hr, framework, dap, disciplinary, conduct, misconduct, termination, legal
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -54,7 +54,7 @@ The DAP exists for three reasons. First, it provides a fair, structured, and doc
 |---|---|
 | L1 Founders | Board-initiated DAP only. Individual Founders cannot initiate DAP against each other. |
 | L2 Architects | Founder + Co-Founder joint initiation (once a Co-Founder is operational); Founder sole during current phase |
-| L3, L4, L5 | Sharmila + Founder joint initiation |
+| L3, L4, L5 | Owner TBC + Founder joint initiation |
 
 **Trigger — what activates the DAP:**
 
@@ -76,7 +76,7 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 
 | Employee receiving DAP | Initiation authority |
 |---|---|
-| L3, L4, L5 | Sharmila + Founder — joint written approval required |
+| L3, L4, L5 | Owner TBC + Founder — joint written approval required |
 | L2 Architects | Founder (sole; Co-Founder joint from Month 18 once a Co-Founder is operational) |
 | L1 Founders | Board only |
 
@@ -93,10 +93,10 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 | **Duration** | 6-month monitoring period post-warning |
 | **Trigger** | Single conduct violation of moderate severity; first instance |
 | **Consequence** | Written documented warning. No salary impact. No benefit suspension. Conduct monitoring in place. |
-| **Conduct monitoring** | Reporting manager + Sharmila observe and document any further conduct concerns during 6-month period |
+| **Conduct monitoring** | Reporting manager + Owner TBC observe and document any further conduct concerns during 6-month period |
 | **If clean conduct for 6 months** | DAP Level 1 closed; marked "historical" in HR file; does not active disappear but does not compound unless further violation |
 | **If conduct repeats** | Escalate to DAP Level 2 |
-| **Communication** | Employee informed in person by Sharmila; written warning issued and signed by employee |
+| **Communication** | Employee informed in person by Owner TBC; written warning issued and signed by employee |
 | **Documentation** | Warning letter (Founder-signed); employee acknowledgement; monitoring notes |
 
 ### DAP Level 2 — Consequence Warning
@@ -106,10 +106,10 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 | **Duration** | 12-month consequence and monitoring period |
 | **Trigger** | Second instance after DAP Level 1; OR first-instance severe conduct violation |
 | **Consequence** | **1 year benefits suspension:** No increment, no bonus, no equity vesting (if applicable), no learning budget, no special perks. Salary continues. |
-| **Conduct monitoring** | Intensive monitoring by Sharmila; monthly documentation |
+| **Conduct monitoring** | Intensive monitoring by Owner TBC; monthly documentation |
 | **If clean conduct for 12 months** | DAP Level 2 closed; marked "historical"; benefits reinstate from that date |
 | **If conduct repeats during 12 months** | Immediate escalation to DAP Level 3 |
-| **Communication** | Employee informed by Sharmila + Founder in person; written notice issued |
+| **Communication** | Employee informed by Owner TBC + Founder in person; written notice issued |
 | **Documentation** | DAP Level 2 notice (Founder-signed); employee acknowledgement; monthly monitoring notes |
 
 ### DAP Level 3 — Termination with Cause
@@ -119,7 +119,7 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 | **Duration** | Immediate — no monitoring period; employment terminates |
 | **Trigger** | Repeat conduct after DAP Level 2; OR skip-to-Level-3 qualifying conduct (see §5) |
 | **Consequence** | **Immediate termination with cause.** No notice period (or minimum statutory notice at Company discretion). No reference letter. Bad Leaver equity provisions triggered for L1/L2 Track A. Full IP return obligations. |
-| **Communication** | Founder + Sharmila in person; written termination notice issued same day |
+| **Communication** | Founder + Owner TBC in person; written termination notice issued same day |
 | **Vault/systems access** | Revoked immediately on notice |
 | **Documentation** | Termination notice (Founder-signed); cause documented; exit checklist; Bad Leaver declaration (if applicable) |
 
@@ -127,7 +127,7 @@ Any conduct violation under [[quintuple-code-of-conduct-v1.0]], including but no
 
 ## §5 — SKIP-TO-LEVEL-3 (IMMEDIATE TERMINATION)
 
-The following conduct categories may bypass DAP Level 1 and Level 2 and proceed directly to DAP Level 3 (immediate termination). Joint sign-off of Founder + Sharmila is required in every skip-to-Level-3 case.
+The following conduct categories may bypass DAP Level 1 and Level 2 and proceed directly to DAP Level 3 (immediate termination). Joint sign-off of Founder + Owner TBC is required in every skip-to-Level-3 case.
 
 | Conduct | Skip-to-Level-3 rationale |
 |---|---|
@@ -141,7 +141,7 @@ The following conduct categories may bypass DAP Level 1 and Level 2 and proceed 
 **Skip-to-Level-3 documentation requirements:**
 
 1. Evidence of conduct (documented facts; not allegations alone)
-2. Sharmila's written assessment that the conduct meets skip-to-Level-3 threshold
+2. Owner TBC's written assessment that the conduct meets skip-to-Level-3 threshold
 3. Founder written approval for termination
 4. Legal counsel consulted before notice is issued
 5. Full termination documentation per HR Blueprint §14.6
@@ -168,9 +168,9 @@ Every DAP level must be fully documented before it is valid:
 |---|---|---|
 | DAP Level [X] notice | Founder | `HR Records / Personnel-Files / [Employee] / DAP /` |
 | Employee acknowledgement | Employee | Same folder |
-| Evidence documentation | Sharmila | Same folder |
+| Evidence documentation | Owner TBC | Same folder |
 | Manager / witness input (if applicable) | Manager or witness | Same folder |
-| Monitoring notes (Level 1 and 2) | Sharmila | Same folder |
+| Monitoring notes (Level 1 and 2) | Owner TBC | Same folder |
 | Legal counsel record (Level 3 only) | Legal counsel | Same folder |
 | Termination notice (Level 3 only) | Founder | Same folder |
 
@@ -186,7 +186,7 @@ Every DAP level must be fully documented before it is valid:
 | **Legal review** | Mandatory at Level 3 and all skip-to-Level-3 decisions |
 | **Record retention** | Permanent for all DAP records |
 | **Employee appeal** | Employee may appeal Level 1 or Level 2 to Founder within 7 working days of receiving the notice |
-| **Amendment authority** | Founder (policy); Sharmila (operational process) |
+| **Amendment authority** | Founder (policy); Owner TBC (operational process) |
 
 ---
 
@@ -214,5 +214,6 @@ Every DAP level must be fully documented before it is valid:
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

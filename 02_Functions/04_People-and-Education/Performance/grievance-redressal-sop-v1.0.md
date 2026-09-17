@@ -29,7 +29,7 @@ tags: [hr, sop, grievance, conflict, resolution, redressal]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §15.6 and §15.7
 > **Type:** SOP — Employee Relations
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Owner TBC (interim: Founder, pending People-function backfill)
 
 ---
 
@@ -37,7 +37,7 @@ tags: [hr, sop, grievance, conflict, resolution, redressal]
 
 Every organisation of any size has workplace grievances — disagreements about role scope, compensation, manager behaviour, team dynamics, recognition, or the working environment. Grievances that are not addressed through a structured process fester, erode trust, and eventually surface as resignation, conflict, or — in the worst case — legal claims.
 
-This SOP provides Quintuple's employees with a clear, safe, and structured mechanism for raising concerns that are not related to sexual harassment (which is governed by [[quintuple-posh-policy-v1.0]]). It gives Sharmila and the Founder a defined process for responding — so that no grievance is ignored, and no response is ad-hoc.
+This SOP provides Quintuple's employees with a clear, safe, and structured mechanism for raising concerns that are not related to sexual harassment (which is governed by [[quintuple-posh-policy-v1.0]]). It gives Owner TBC and the Founder a defined process for responding — so that no grievance is ignored, and no response is ad-hoc.
 
 The process is deliberately graduated — informal resolution first, formal escalation only when informal channels fail. This protects working relationships while ensuring no legitimate concern goes unaddressed.
 
@@ -68,7 +68,7 @@ The process is deliberately graduated — informal resolution first, formal esca
 |---|---|---|---|---|
 | Employee raising grievance | ✅ Raises concern in writing | | | |
 | Reporting manager | ✅ Stage 1 resolution | | | |
-| Sharmila | ✅ Stage 2 resolution; framework governance | ✅ | | |
+| Owner TBC | ✅ Stage 2 resolution; framework governance | ✅ | | |
 | Founder | ✅ Stage 3 resolution | ✅ | | ✅ |
 | External mediator | ✅ Stage 4 resolution | | | |
 | Legal counsel | | | ✅ Stage 4 | |
@@ -81,7 +81,7 @@ The process is deliberately graduated — informal resolution first, formal esca
 |---|---|
 | **Trigger** | Employee raises a concern formally or informally |
 | **Stage 1 response deadline** | 7 working days from concern raised |
-| **Stage 2 response deadline** | 14 working days from escalation to Sharmila |
+| **Stage 2 response deadline** | 14 working days from escalation to Owner TBC |
 | **Stage 3 response deadline** | 14 working days from escalation to Founder |
 | **Stage 4** | Per external mediator timeline |
 | **Documentation** | Every stage documented in HR record within 2 working days of resolution or escalation |
@@ -95,13 +95,13 @@ The process is deliberately graduated — informal resolution first, formal esca
 | Stage | Process | Owner | Timeline | Escalation trigger |
 |---|---|---|---|---|
 | Stage 1 — Informal resolution | Employee raises concern directly with reporting manager. Discussion is informal, off the record, and aimed at mutual resolution without formal documentation. | Reporting manager | Resolved within 7 working days | Not resolved to employee's satisfaction within 7 days; OR concern involves the reporting manager directly |
-| Stage 2 — HR mediation | Employee submits written grievance to Sharmila (email; specifying nature of concern and Stage 1 outcome). Sharmila meets with both employee and manager separately, then jointly. Proposed resolution documented. | Sharmila | 14 working days from written submission | Not resolved within 14 days; OR Sharmila determines the concern requires Founder involvement |
+| Stage 2 — HR mediation | Employee submits written grievance to Owner TBC (email; specifying nature of concern and Stage 1 outcome). Owner TBC meets with both employee and manager separately, then jointly. Proposed resolution documented. | Owner TBC | 14 working days from written submission | Not resolved within 14 days; OR Owner TBC determines the concern requires Founder involvement |
 | Stage 3 — Founder review | Employee submits written escalation to Founder (email; specifying nature of concern and outcomes of Stages 1 and 2). Founder meets with all parties and issues a binding resolution decision. Founder decision is final for internal process. | Founder | 14 working days from escalation | Concern remains unresolved after Founder review; OR Founder determines external mediation is appropriate |
 | Stage 4 — External mediation | For exceptional cases only. Both parties agree on an external mediator (Quintuple and employee nominate one each; they agree on a neutral third). Mediator's recommendation is non-binding unless both parties agree to binding arbitration. | External mediator | Per mediator timeline | — |
 
 ### 5.2 When the concern involves the reporting manager
 
-If the grievance is about the employee's direct reporting manager, Stage 1 is bypassed. The employee goes directly to Stage 2 (Sharmila). If the grievance is about Sharmila, the employee goes directly to Stage 3 (Founder). If the grievance is about the Founder, the employee goes directly to the Co-Founder (once operational) or an independent board observer if one exists.
+If the grievance is about the employee's direct reporting manager, Stage 1 is bypassed. The employee goes directly to Stage 2 (Owner TBC). If the grievance is about Owner TBC, the employee goes directly to Stage 3 (Founder). If the grievance is about the Founder, the employee goes directly to the Co-Founder (once operational) or an independent board observer if one exists.
 
 ### 5.3 Written grievance requirements
 
@@ -113,13 +113,13 @@ A written grievance submitted at Stage 2 or above should include:
 - What resolution was attempted at Stage 1 (if applicable)
 - What resolution the employee is seeking
 
-Sharmila acknowledges receipt within 2 working days of receiving the written grievance.
+Owner TBC acknowledges receipt within 2 working days of receiving the written grievance.
 
 ### 5.4 Interim measures during grievance process
 
 Where the nature of the grievance makes it difficult for the employee to continue working in proximity to the subject of the complaint (e.g., manager concerned):
 
-- Temporary reporting line adjustment may be made (Sharmila + Founder decision)
+- Temporary reporting line adjustment may be made (Owner TBC + Founder decision)
 - Remote work may be permitted for the duration of the resolution process
 - Neither party should be placed at a disadvantage during the process
 
@@ -139,7 +139,7 @@ For interpersonal conflict between colleagues that does not involve conduct viol
 |---|---|---|
 | 1 | Direct conversation between the parties. Not mediated. Both parties attempt resolution. | Both parties |
 | 2 | If unresolved: reporting manager(s) facilitate a structured conversation. Manager is a mediator, not a judge. | Reporting manager(s) |
-| 3 | If unresolved: Sharmila facilitates using a structured conflict-resolution framework. Sharmila proposes a resolution; parties agree or escalate. | Sharmila |
+| 3 | If unresolved: Owner TBC facilitates using a structured conflict-resolution framework. Owner TBC proposes a resolution; parties agree or escalate. | Owner TBC |
 | 4 | If unresolved: Founder mediates. Rare. For conflicts that affect organisational function or team performance. Founder's facilitated resolution is final for internal purposes. | Founder |
 
 **Conflict vs conduct distinction:** If at any step, conduct issues surface (harassment, discrimination, insubordination), the conflict resolution process is paused and routing shifts to [[dap-framework-v1.0]]. Conflict resolution and disciplinary process do not run simultaneously for the same underlying incident.
@@ -151,12 +151,12 @@ For interpersonal conflict between colleagues that does not involve conduct viol
 | Stage | Documentation | Filed in |
 |---|---|---|
 | Stage 1 | Optional: brief note by manager if resolution reached | `HR Records / Personnel-Files / [Employee] / Grievances /` |
-| Stage 2 | Written grievance; Sharmila meeting notes; proposed resolution; employee acknowledgement | Same |
+| Stage 2 | Written grievance; Owner TBC meeting notes; proposed resolution; employee acknowledgement | Same |
 | Stage 3 | Written escalation; Founder decision document | Same |
 | Stage 4 | External mediator engagement letter; mediation outcome | Same |
-| Conflict resolution | Brief summary by Sharmila if Step 3 or 4 involved | `HR Records / Personnel-Files / [Employee] / Grievances /` |
+| Conflict resolution | Brief summary by Owner TBC if Step 3 or 4 involved | `HR Records / Personnel-Files / [Employee] / Grievances /` |
 
-All grievance records are retained for 7 years. Access is restricted to Sharmila and Founder.
+All grievance records are retained for 7 years. Access is restricted to Owner TBC and Founder.
 
 ---
 
@@ -168,8 +168,8 @@ All grievance records are retained for 7 years. Access is restricted to Sharmila
 | **Anti-retaliation** | No employee is penalised for raising a grievance in good faith. Retaliation is a DAP Level 1 offence. |
 | **False grievance** | A grievance filed in bad faith, with intent to harm another employee, may result in DAP action against the filing employee |
 | **Record retention** | 7 years minimum |
-| **Review authority** | Sharmila (operational); Founder (policy changes) |
-| **Amendment authority** | Sharmila proposes; Founder approves |
+| **Review authority** | Owner TBC (operational); Founder (policy changes) |
+| **Amendment authority** | Owner TBC proposes; Founder approves |
 
 ---
 
@@ -199,4 +199,5 @@ All grievance records are retained for 7 years. Access is restricted to Sharmila
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

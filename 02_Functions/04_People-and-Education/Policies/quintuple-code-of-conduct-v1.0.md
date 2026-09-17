@@ -30,7 +30,7 @@ tags: [hr, policy, code-of-conduct, conduct, dap, compliance, ethics]
 > **Type:** Policy — Prescriptive, Scenario-Based
 > **Version:** v1.0 ACTIVE | 2026-05-22
 > **Owner:** Anand Ganesan, Founder & MD
-> **Co-owner:** Sharmila, Director — Education & People
+> **Co-owner:** Owner TBC
 
 ---
 
@@ -65,7 +65,7 @@ This Code is the operational translation of the Quintuple Five values — Govern
 | Role | Responsible (does the work) | Accountable (owns the outcome) | Consulted (provides input) | Informed (notified) |
 |---|---|---|---|---|
 | All employees (compliance) | ✅ | | | |
-| Director — Education & People (Sharmila) — enforcement and tracking | ✅ | ✅ | | |
+| Owner TBC — enforcement and tracking | ✅ | ✅ | | |
 | Founder (AG) — policy authority and final amendment | | ✅ | ✅ | ✅ |
 | Legal counsel — review at annual cycle and material amendment | | | ✅ | |
 | chropod — analytics, training routing, acknowledgement tracking | ✅ | | | |
@@ -89,7 +89,7 @@ This Code is the operational translation of the Quintuple Five values — Govern
 
 ## §5 — CONDUCT STANDARDS (HOW)
 
-The nine conduct categories below define Quintuple's behavioural standards. Each category includes the specific standards, illustrative examples of compliant and non-compliant conduct, and the DAP level routinely triggered by violations in that category. Severity is determined by the reporting manager, escalated to Sharmila where ambiguous, and finalised by the Founder where DAP Level 2 or higher is recommended. Skip-to-Level-3 triggers (criminal conduct, harassment, severe financial fraud) apply across every category and are escalated to the Founder directly.
+The nine conduct categories below define Quintuple's behavioural standards. Each category includes the specific standards, illustrative examples of compliant and non-compliant conduct, and the DAP level routinely triggered by violations in that category. Severity is determined by the reporting manager, escalated to Owner TBC where ambiguous, and finalised by the Founder where DAP Level 2 or higher is recommended. Skip-to-Level-3 triggers (criminal conduct, harassment, severe financial fraud) apply across every category and are escalated to the Founder directly.
 
 ### 5.1 Category 1 — Workplace Behaviour
 
@@ -114,11 +114,11 @@ The nine conduct categories below define Quintuple's behavioural standards. Each
 - Honest representation of Quintuple's capabilities. No overcommitment, no misrepresentation of product readiness, no inflating of client roster, no claiming capability the company does not have.
 - Strict adherence to client and partner confidentiality obligations as set out in respective MoUs, MSAs, NDAs, and statements of work.
 - No personal financial relationships with client or partner personnel without prior written disclosure to the Founder. This includes loans, investments, personal services, family business arrangements, and any benefit that creates a conflict of interest.
-- No acceptance of gifts above ₹2,500 in value from clients, vendors, partners, candidates, or anyone with a transactional relationship to Quintuple. Below-threshold gifts (e.g., a token from a client visit, a partner-branded notebook, a college-event memento) are permissible. Above-threshold gifts must be declined politely or, where declining would cause offence, accepted and immediately disclosed to Sharmila and the Founder for company-level treatment.
+- No acceptance of gifts above ₹2,500 in value from clients, vendors, partners, candidates, or anyone with a transactional relationship to Quintuple. Below-threshold gifts (e.g., a token from a client visit, a partner-branded notebook, a college-event memento) are permissible. Above-threshold gifts must be declined politely or, where declining would cause offence, accepted and immediately disclosed to Owner TBC and the Founder for company-level treatment.
 - Professional conduct at all client sites, including MYLK Factory premises, college campuses (SIASC and future Academy partners), government institutions (TNSDC offices, Naan Mudhalvan administration), and any future tenant facility. Dress code appropriate to context — business formal at government and institutional engagements; smart casual at client sites unless otherwise specified.
 - Communication with client and partner personnel only through Quintuple-authorised channels — Quintuple email, designated client Slack channels, formal video conferencing platforms. No conduct of client business through personal WhatsApp, personal email, or personal phone numbers, except where explicitly authorised in writing.
 
-**Compliant conduct examples:** A salespod conversation with a prospective client describes Distributor OS readiness accurately, including current scale and limitations; an L4 Practitioner declines a ₹5,000 box of sweets from a client by saying "Quintuple's policy is to decline gifts above ₹2,500, but the gesture is appreciated"; an MoU-related conversation between Sharmila and a college Principal is conducted in formal attire at the college campus.
+**Compliant conduct examples:** A salespod conversation with a prospective client describes Distributor OS readiness accurately, including current scale and limitations; an L4 Practitioner declines a ₹5,000 box of sweets from a client by saying "Quintuple's policy is to decline gifts above ₹2,500, but the gesture is appreciated"; an MoU-related conversation between Owner TBC and a college Principal is conducted in formal attire at the college campus.
 
 **Non-compliant conduct examples:** Representing MindFleet Academy as "operating in 20 colleges" when the current count is one anchor partner; accepting a personal payment from a client vendor for "facilitating" the engagement; conducting MYLK Factory commercial discussion over personal WhatsApp; arriving at a SIASC engagement in casual clothing.
 
@@ -132,8 +132,8 @@ The nine conduct categories below define Quintuple's behavioural standards. Each
 - No sharing of Quintuple's canonical IP — including curriculum content, framework documents, architecture diagrams, agent designs, persona prompts, vault contents, MindFleet platform code, or any locked canonical artefact — with any external party without prior written approval from the Founder.
 - Use of personal devices for company work only in compliance with the device usage policy. Company-issued devices, where provided, are used exclusively for company work. Personal-device-for-work arrangements are documented and acknowledged.
 - No retention of company data on personal devices post-exit. Exit checklist (per HR Blueprint §14.2) includes verified deletion of all company data from personal devices and revocation of access from all systems.
-- Reporting of any suspected data breach, unauthorised access, lost or stolen device, or accidental disclosure immediately to Sharmila and the Founder. "Immediately" means within 4 hours of awareness; reporting cannot be deferred to a working-hours window.
-- Access scope discipline — every employee accesses only the data, vault sections, and system components their role requires. Access creep is monitored by Sharmila and reviewed quarterly.
+- Reporting of any suspected data breach, unauthorised access, lost or stolen device, or accidental disclosure immediately to Owner TBC and the Founder. "Immediately" means within 4 hours of awareness; reporting cannot be deferred to a working-hours window.
+- Access scope discipline — every employee accesses only the data, vault sections, and system components their role requires. Access creep is monitored by Owner TBC and reviewed quarterly.
 
 **Compliant conduct examples:** An L5 scholar working on Distributor OS does not browse Pharma OS canonical documents in the vault; a departing employee surrenders the company laptop at exit and provides written confirmation that no Quintuple files remain on personal devices; a lost mobile phone with email access is reported to the Founder within an hour of awareness, with immediate revocation of session tokens.
 
@@ -201,7 +201,7 @@ The nine conduct categories below define Quintuple's behavioural standards. Each
 - Punctuality for meetings — internal and external. Late arrival without prior communication is a discourtesy; consistent lateness is a performance issue routed through PIP if it affects team function.
 - Working hours for remote and on-site employees — declared during onboarding, reviewed at annual cycle, and amended only with documented manager approval. "Always-on" availability outside declared hours is not expected and is not a performance metric.
 
-**Compliant conduct examples:** An engineer applies for 10 days of leave 3 weeks in advance and coordinates handover with peers; an L5 intern messages Sharmila at 9:15 AM informing of food poisoning and inability to work that day; a Founder-level meeting begins at the committed time with the Founder present at 1:00:00 PM, not 1:08:00 PM.
+**Compliant conduct examples:** An engineer applies for 10 days of leave 3 weeks in advance and coordinates handover with peers; an L5 intern messages Owner TBC at 9:15 AM informing of food poisoning and inability to work that day; a Founder-level meeting begins at the committed time with the Founder present at 1:00:00 PM, not 1:08:00 PM.
 
 **Non-compliant conduct examples:** Taking 4 days off without informing the reporting manager; consistent 30-minute lateness to team standups; failing to set out-of-office for a week-long absence; expecting peers to work weekends without prior agreement.
 
@@ -212,13 +212,13 @@ The nine conduct categories below define Quintuple's behavioural standards. Each
 **Standards:**
 
 - Compliance with workplace safety norms — fire exits, evacuation procedures (where applicable), emergency contacts visible, first-aid availability.
-- Reporting of any safety concern — equipment risk, hazardous condition, security concern, harassment risk, mental health concern affecting capacity to work — to Sharmila immediately.
+- Reporting of any safety concern — equipment risk, hazardous condition, security concern, harassment risk, mental health concern affecting capacity to work — to Owner TBC immediately.
 - No working under the influence of alcohol, controlled substances, or any substance that materially impairs judgement or capacity. This includes prescribed medication that carries impairment warnings — the employee informs the reporting manager and adjusts work scope accordingly.
-- Mental health support — Quintuple recognises mental health as integral to workplace function and encourages employees to seek support without stigma. Sharmila is the confidential point of contact for mental health concerns. Where formal accommodation is needed (reduced hours, scope adjustment, leave), it is discussed with Sharmila and the Founder confidentially.
+- Mental health support — Quintuple recognises mental health as integral to workplace function and encourages employees to seek support without stigma. Owner TBC is the confidential point of contact for mental health concerns. Where formal accommodation is needed (reduced hours, scope adjustment, leave), it is discussed with Owner TBC and the Founder confidentially.
 - Physical safety at off-site engagements — college campuses, government offices, MYLK Factory site, travel to client sites. Female employees travelling to evening engagements coordinate accompaniment per the field-safety protocol (to be codified in HR Operations Handbook).
 - Quintuple does not require employees to operate beyond declared working hours or in conditions that compromise health or safety. Any expectation to do so is itself a violation of this Code.
 
-**Compliant conduct examples:** An employee discloses to Sharmila that a personal mental-health issue is affecting concentration and requests a temporary scope reduction; an L5 intern reports an unsafe electrical fixture in the office to Sharmila by end-of-day; an employee on prescribed medication informs the manager that they cannot drive that day.
+**Compliant conduct examples:** An employee discloses to Owner TBC that a personal mental-health issue is affecting concentration and requests a temporary scope reduction; an L5 intern reports an unsafe electrical fixture in the office to Owner TBC by end-of-day; an employee on prescribed medication informs the manager that they cannot drive that day.
 
 **Non-compliant conduct examples:** Working on critical canonical IP while visibly intoxicated; ignoring a known safety hazard to "ship faster"; concealing a serious health concern that affects scope delivery and then missing commitments without disclosure.
 
@@ -249,7 +249,7 @@ Every employee, at every layer, every employment type, and every vertical signs 
 2. **At annual review** — re-acknowledgement is part of the annual performance review cycle.
 3. **At material amendment** — re-acknowledgement is required within 14 days of any material amendment to the Code.
 
-Acknowledgement is captured in the employee's HR file by the Director — Education & People (Sharmila) and tracked operationally by Subasri.
+Acknowledgement is captured in the employee's HR file and tracked operationally by Owner TBC.
 
 **Non-acknowledgement consequence:** Failure to sign within 14 days of any of the above triggers a DAP Level 1 warning per [[dap-framework-v1.0]] §2.1. Continued non-acknowledgement beyond an additional 14 days escalates to DAP Level 2.
 
@@ -263,7 +263,7 @@ Acknowledgement is captured in the employee's HR file by the Director — Educat
 | **Enforcement framework** | [[dap-framework-v1.0]] — Disciplinary Action Plan |
 | **Skip-to-Level-3 triggers** | Criminal conduct, sexual harassment, severe financial fraud, intentional IP exfiltration, sale of canonical IP to external parties, undisclosed material conflict of interest |
 | **Non-compliance consequence** | DAP Level 1 (formal warning) through DAP Level 3 (immediate termination, with recovery and legal action where applicable) |
-| **Escalation path** | Reporting manager → Director — Education & People (Sharmila) → Founder → Legal counsel |
+| **Escalation path** | Reporting manager → Owner TBC → Founder → Legal counsel |
 | **Annual review requirement** | Joint review by Founder + Director — Education & People + Legal counsel at least once per calendar year |
 | **Amendment authority** | Founder (Sole) per HR Blueprint §22.3 |
 | **Audit trail** | Acknowledgement records, DAP actions, and amendment history retained in HR records for a minimum of 7 years |
@@ -296,4 +296,5 @@ Acknowledgement is captured in the employee's HR file by the Director — Educat
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

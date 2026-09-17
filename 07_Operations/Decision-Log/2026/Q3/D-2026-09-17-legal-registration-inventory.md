@@ -174,3 +174,30 @@ appointment have not yet been initiated**; initiation for both is targeted for
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Addendum — GST registration and CA appointment not yet initiated; initiation targeted 22-Sep-2026 (Founder-stated 2026-09-17). Sharmila ownership row removed from statutory-compliance-audit-v1.1 §3 (→ Owner TBC). Recorded with commit. |
+
+---
+
+## Addendum — 2026-09-17 (BATCH-1-ROSTER-PURGE)
+
+**BATCH-1-ROSTER-PURGE** — residual live references to the non-org pre-governance
+individuals removed across `02_Functions/04_People-and-Education/` (23 files). Pattern
+applied: single-person owner/responsible slots → "Owner TBC"; roster/Team-Manifest rows
+and folder-access/permission-matrix lines removed entirely; person-specific document rows
+removed; prose owner/executor assignments neutralised; correction banners updated to
+reflect the purge. Persona and cap-table canon per
+[[D-2026-08-28-team-cap-table-correction]].
+
+- `Quintuple-HR-Foundation-Blueprint-v1.2.md`: all hits resolved — owner/authority
+  fields → "Owner TBC"; §15.5.2 POSH ICC composition rows voided with correction note;
+  §21.1/§21.3 person-specific document entries removed; Appendix A/B narration purged.
+- 22 child documents across Governance/, Operations/, Talent-Acquisition/, Performance/,
+  Policies/, Compliance/, Learning-and-Development/, Analytics/, Culture-and-Engagement/,
+  Role-Charters/, and Templates/Offer-Letters/ updated on the same pattern.
+- Untouched: `_Legal-Hold/`, `09_Archive/`, `_Inbox/`; pre-existing changelog rows in
+  other files; any folder outside People & Education.
+
+## Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v1.0 | 2026-09-17 | Addendum — BATCH-1-ROSTER-PURGE: residual pre-governance name references removed across 23 People & Education documents (→ Owner TBC; rows removed). Recorded with commit. |

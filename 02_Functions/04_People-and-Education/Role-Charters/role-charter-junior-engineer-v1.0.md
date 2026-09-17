@@ -14,7 +14,7 @@ persona_track: ctopod
 reporting_to: Manoprathaban S, Engineering Architect (L3)
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 classification: Hybrid
-access: Founder + Manoprathaban S + named individuals only (Sharmila removed 2026-08-21 — pre-governance verbal engagement corrected)
+access: Founder + Manoprathaban S + named individuals only
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§6.5 — Scholars Layer | §4 — The Quintuple Five"
 persona_routing:
@@ -36,7 +36,7 @@ tags: [hr, role-charter, l5, scholar, engineering, junior-engineer, ctopod]
 > **Persona track:** [[ctopod-Scope-v1.0]]
 > **Reporting to:** Manoprathaban S, Engineering Architect
 > **Notice period:** 30 days (post-confirmation, L5.2) | 15 days (probation, L5.1)
-> **Access:** Sharmila + Founder + Mano + named individuals only
+> **Access:** Founder + Mano + named individuals only
 
 ---
 
@@ -157,4 +157,5 @@ IP: All engineering work product created within the scope of this role belongs t
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila reference removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

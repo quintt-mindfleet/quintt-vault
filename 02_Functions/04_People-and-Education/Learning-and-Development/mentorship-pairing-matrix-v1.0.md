@@ -28,11 +28,11 @@ tags: [hr, learning-development, mentorship, pairing, l&d, framework]
 > **Type:** Framework — Learning & Development
 > **Version:** v1.0 ACTIVE | 2026-05-22
 > **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
-> **Review cadence:** Quarterly — Sharmila reviews all pairings and surfaces gaps to Founder
+> **Review cadence:** Quarterly — Owner TBC reviews all pairings and surfaces gaps to Founder
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -67,10 +67,10 @@ Without documented mentorship pairings, knowledge transfer happens by accident t
 
 | Role | Responsible | Accountable | Consulted |
 |---|---|---|---|
-| Sharmila | ✅ Matrix maintenance, pairing review, gap identification | ✅ | |
+| Owner TBC | ✅ Matrix maintenance, pairing review, gap identification | ✅ | |
 | Founder | | ✅ Final pairings at L2/L3; strategic mentorship direction | ✅ |
 | Each mentor | ✅ Delivering mentorship per cadence, maintaining plan | | |
-| Subasri | ✅ Schedule logistics, record filing | | |
+| Owner TBC | ✅ Schedule logistics, record filing | | |
 | chropod | ✅ Track mentorship completion (once operational) | | |
 
 ---
@@ -79,12 +79,12 @@ Without documented mentorship pairings, knowledge transfer happens by accident t
 
 | Activity | Trigger | Cadence | Owner |
 |---|---|---|---|
-| Mentorship pairing assignment | New joiner Day 5 OR when existing pairing becomes vacant | Event-driven | Sharmila |
+| Mentorship pairing assignment | New joiner Day 5 OR when existing pairing becomes vacant | Event-driven | Owner TBC |
 | Mentorship plan authored | Within 7 days of pairing assignment | One-time per pairing period | Mentor + Mentee |
 | Mentorship meeting | Per tier cadence (see §5) | Bi-weekly (L5) / Monthly (L4/L3) | Mentor |
-| Pairing matrix review | First week of each quarter | Quarterly | Sharmila |
-| Annual pairing refresh | May each year (Blueprint anniversary) | Annual | Sharmila + Founder |
-| Pairing change | Mentor exits; mentee promotes; pairing dysfunction | Event-driven | Sharmila |
+| Pairing matrix review | First week of each quarter | Quarterly | Owner TBC |
+| Annual pairing refresh | May each year (Blueprint anniversary) | Annual | Owner TBC + Founder |
+| Pairing change | Mentor exits; mentee promotes; pairing dysfunction | Event-driven | Owner TBC |
 
 ---
 
@@ -94,7 +94,7 @@ Per Blueprint §13.4:
 
 | Mentee Layer | Mentor Layer | Meeting cadence | Meeting duration | Documentation |
 |---|---|---|---|---|
-| L5 Scholar (all grades) | L3 Builder or L4 Practitioner | Bi-weekly | 30–45 minutes | Mentorship plan in HR record; Sharmila quarterly review |
+| L5 Scholar (all grades) | L3 Builder or L4 Practitioner | Bi-weekly | 30–45 minutes | Mentorship plan in HR record; Owner TBC quarterly review |
 | L4 Practitioner | L2 Architect or L3 Builder | Monthly | 60 minutes | Mentorship plan in HR record |
 | L3 Builder | L2 Architect or Founder | Monthly | 60 minutes | Documented in quarterly check-in |
 | L2 Architect | Founder OR external advisor | Monthly strategic conversation + Quarterly board-style review | 60 min monthly; 90 min quarterly | Documented in quarterly Founder review |
@@ -110,10 +110,7 @@ Per Blueprint §13.4:
 |---|---|---|---|---|---|---|---|
 | Hemalatha T | L5.2 | Manoprathaban S | L3 | ✅ ctopod | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
 | Hariharan Rajesh | L5.1 | Manoprathaban S | L3 | ✅ ctopod | Bi-weekly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
-| William A | L5.1 | *(removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — |
-| Subasri | L5.1 | *(removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — |
 | Manoprathaban S | L3 | Anand Ganesan (Founder) | L1 | ✅ ctopod → masterpod | Monthly | 🟠 Informal — not yet documented | ❌ Plan to be authored |
-| *(row removed 2026-08-21 — pre-governance verbal engagement)* | — | — | — | — | — | — | — |
 
 **Status:** All current pairings are functional but informal. This document formalises them.
 
@@ -160,7 +157,7 @@ Current readiness assessment: [Early preparation / Developing / Ready in 12 mont
 
 Mentor signature: _______________  Date: _______________
 Mentee signature: _______________  Date: _______________
-Sharmila acknowledgement: _______________  Date: _______________
+Owner TBC acknowledgement: _______________  Date: _______________
 ```
 
 ---
@@ -173,16 +170,16 @@ Per Blueprint §13.5. Learning budgets per layer per calendar year:
 |---|---|---|---|
 | L1 Founders | Unlimited (founder-discretionary) | Self / mutual | Always |
 | L2 Architects | ₹1,00,000 | Founder | From confirmation |
-| L3 Builders | ₹60,000 | L2 Architect + Sharmila | From confirmation |
-| L4 Practitioners | ₹40,000 | L3 Builder + Sharmila | From confirmation |
-| L5.2 Scholars (confirmed) | ₹25,000 | Reporting manager + Sharmila | From L5.2 confirmation |
+| L3 Builders | ₹60,000 | L2 Architect + Owner TBC | From confirmation |
+| L4 Practitioners | ₹40,000 | L3 Builder + Owner TBC | From confirmation |
+| L5.2 Scholars (confirmed) | ₹25,000 | Reporting manager + Owner TBC | From L5.2 confirmation |
 | L5.1 Scholars (probation) | Not eligible | — | Activates at L5.2 confirmation |
 
 **Eligible categories:** Cloud certifications (AWS/Azure/GCP), AI/ML certifications, Governance certifications (ISO 27001, ISACA, CIPP/CIPP-I), Project Management (PMP, Agile), Books and learning subscriptions, Journals and platforms, Conference attendance (Founder approval for international travel).
 
 **Ineligible:** Degree programmes (MBA, Masters) — personal investment, not role development.
 
-**Process:** Pre-approval required for any single spend >₹5,000 (email to reporting manager + Sharmila). Receipt submitted to Subasri within 30 days. Certification copy filed in HR record.
+**Process:** Pre-approval required for any single spend >₹5,000 (email to reporting manager + Owner TBC). Receipt submitted to Owner TBC within 30 days. Certification copy filed in HR record.
 
 ---
 
@@ -192,12 +189,12 @@ Per Blueprint §13.6. Cross-persona-track transfers at promotion gates or annual
 
 | Step | Action | Owner | Timeline |
 |---|---|---|---|
-| 1 | Employee submits written mobility request to current manager + Sharmila | Employee | Any time |
+| 1 | Employee submits written mobility request to current manager + Owner TBC | Employee | Any time |
 | 2 | Current manager assesses readiness and transition impact | Current manager | Within 7 days |
 | 3 | Target persona track L2 Architect interviews employee for track fit | Target L2 | Within 14 days |
 | 4 | Founder reviews recommendation; cross-vertical capacity check | Founder | Within 7 days of recommendation |
-| 5 | If approved: 30-day transition plan authored; responsibilities transitioned | Both managers + Sharmila | 30 days |
-| 6 | Move effective; HR record updated | Subasri | On transition completion |
+| 5 | If approved: 30-day transition plan authored; responsibilities transitioned | Both managers + Owner TBC | 30 days |
+| 6 | Move effective; HR record updated | Owner TBC | On transition completion |
 
 **Principle:** Internal mobility is encouraged where it serves employee growth AND Quintuple capacity. It is never used as a performance solution — performance issues are resolved through [[kra-framework-v1.0]] and [[pip-framework-v1.0]], not lateral moves.
 
@@ -223,7 +220,7 @@ Per Blueprint §13.7. Every L2 and L3 names a designated successor. Reviewed ann
 | **Governing authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §13 |
 | **Mentorship plan retention** | 3 years from end of mentorship period |
 | **Certification records** | Filed in HR record; retained 7 years |
-| **Review authority** | Sharmila (operational); Founder (pairings at L2/L3) |
+| **Review authority** | Owner TBC (operational); Founder (pairings at L2/L3) |
 
 ---
 
@@ -248,5 +245,6 @@ Per Blueprint §13.7. Every L2 and L3 names a designated successor. Reviewed ann
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

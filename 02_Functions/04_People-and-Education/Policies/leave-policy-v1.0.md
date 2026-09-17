@@ -26,7 +26,7 @@ tags: [hr, policy, leave, compliance, statutory, tamil-nadu, shops-act]
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16.5.2
 > **Type:** Policy — Operational HR
 > **Version:** v1.0 ACTIVE | 2026-05-22
-> **Owner:** Sharmila, Director — Education & People
+> **Owner:** Owner TBC (interim: Founder, pending People-function backfill)
 > **Co-owner:** Anand Ganesan, Founder & MD
 
 ---
@@ -37,7 +37,7 @@ This policy defines Quintuple Technology Private Limited's leave entitlements, a
 
 Leave is not a benefit granted at Quintuple's discretion for statutory types — it is a legal entitlement under the Tamil Nadu Shops and Commercial Establishments Act 1947 and the Maternity Benefit Act 2017. This policy specifies both the statutory minimum and Quintuple's policy positions where they exceed the minimum, ensuring every employee understands exactly what they are entitled to and how to exercise that entitlement without friction.
 
-This policy operates in parallel with the attendance framework (§16.5.1 of the HR Blueprint) and feeds directly into the monthly payroll computation process. Leave records are maintained by Sharmila and Subasri and are the authoritative input to the payroll vendor's monthly computation.
+This policy operates in parallel with the attendance framework (§16.5.1 of the HR Blueprint) and feeds directly into the monthly payroll computation process. Leave records are maintained by Owner TBC and are the authoritative input to the payroll vendor's monthly computation.
 
 ---
 
@@ -60,8 +60,8 @@ This policy operates in parallel with the attendance framework (§16.5.1 of the 
 
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Sharmila (Director — Ed & People) | ✅ Policy administration, approvals | ✅ | | |
-| Subasri (People & Education Intern) | ✅ Leave record maintenance | | | |
+| Owner TBC | ✅ Policy administration, approvals | ✅ | | |
+| Owner TBC | ✅ Leave record maintenance | | | |
 | Anand Ganesan (Founder) | ✅ L2 leave approvals | | ✅ | ✅ |
 | Reporting managers (L3/L2) | ✅ L4/L5 leave approvals | | | |
 | Payroll vendor | ✅ Leave deduction computation | | | |
@@ -77,7 +77,7 @@ This policy operates in parallel with the attendance framework (§16.5.1 of the 
 | **Leave year** | January 1 to December 31 |
 | **Accrual** | Earned Leave accrues at 1.5 days per completed month from date of joining |
 | **Leave year reset** | Casual Leave and Marriage Leave lapse on December 31 if unused (non-carryable) |
-| **Annual review** | Policy reviewed annually in December by Sharmila + Founder |
+| **Annual review** | Policy reviewed annually in December by Owner TBC + Founder |
 | **Payroll cut-off** | Leave records submitted to payroll vendor by 25th of each month |
 
 ---
@@ -104,7 +104,7 @@ All entitlements are per calendar year unless otherwise stated. Applies to confi
 Quintuple observes:
 
 - **3 mandatory national holidays:** Republic Day (January 26), Independence Day (August 15), Gandhi Jayanti (October 2)
-- **Up to 8 restricted holidays** selected from the Tamil Nadu government's annual restricted holiday list, announced by Sharmila in January each year
+- **Up to 8 restricted holidays** selected from the Tamil Nadu government's annual restricted holiday list, announced by Owner TBC in January each year
 - Total annual holiday days: up to 11 (3 mandatory + 8 restricted)
 
 Restricted holiday schedule is published on the company Google Calendar by January 10 of each year.
@@ -124,9 +124,9 @@ Per the Maternity Benefit Act 2017:
 
 ### 5.4 Sick Leave — documentation requirements
 
-- **1–2 consecutive days:** Self-declaration sufficient. Sharmila informed on Day 1.
-- **3 or more consecutive days:** Medical certificate from a registered medical practitioner required. Submitted to Sharmila within 3 working days of return.
-- **Pattern abuse trigger:** 3 or more unconnected sick leave instances in a 90-day period triggers a wellness conversation with Sharmila. Not a DAP event; a support conversation.
+- **1–2 consecutive days:** Self-declaration sufficient. Owner TBC informed on Day 1.
+- **3 or more consecutive days:** Medical certificate from a registered medical practitioner required. Submitted to Owner TBC within 3 working days of return.
+- **Pattern abuse trigger:** 3 or more unconnected sick leave instances in a 90-day period triggers a wellness conversation with Owner TBC. Not a DAP event; a support conversation.
 
 ### 5.5 Earned Leave — accrual and planning
 
@@ -140,8 +140,8 @@ Per the Maternity Benefit Act 2017:
 
 Where an employee works on a designated weekly off or public holiday at the Company's request or with the Company's advance approval:
 
-- Employee requests Comp-Off by email to Sharmila within 7 days of the extra working day
-- Sharmila approves within 48 hours; declined if extra work was not authorised
+- Employee requests Comp-Off by email to Owner TBC within 7 days of the extra working day
+- Owner TBC approves within 48 hours; declined if extra work was not authorised
 - Comp-Off must be consumed within 30 days of approval
 - Unused Comp-Off lapses; not encashable
 - Recorded in leave register under "Comp-Off" type
@@ -155,9 +155,9 @@ Note: Comp-Off does not apply to L1 and L2 layer employees whose work is outcome
 
 | Employee layer | Leave approved by |
 |---|---|
-| L5 Scholars (Subasri, William, Hema, Hari) | Reporting L3 Builder or L2 Architect (Mano or Sharmila as relevant) |
+| L5 Scholars (Hema, Hari) | Reporting L3 Builder or L2 Architect (Mano or Owner TBC as relevant) |
 | L3 Builders (Mano) | Founder (Anand Ganesan) |
-| L2 Architects (Sharmila) | Founder (Anand Ganesan) |
+| L2 Architects (Owner TBC) | Founder (Anand Ganesan) |
 | L1 Founders (Anand Ganesan) | Mutual coordination with Anand Ganesan; informed notice required |
 
 ---
@@ -166,8 +166,8 @@ Note: Comp-Off does not apply to L1 and L2 layer employees whose work is outcome
 
 When an employee has exhausted all applicable leave entitlements and requires additional time off:
 
-- Employee submits written request to Sharmila stating duration and reason
-- Sharmila reviews with Founder; approval is discretionary based on circumstance and performance standing
+- Employee submits written request to Owner TBC stating duration and reason
+- Owner TBC reviews with Founder; approval is discretionary based on circumstance and performance standing
 - Approved LWP: salary deducted on pro-rata daily basis; statutory deductions (PF, ESIC) computed on adjusted salary
 - Unapproved absence (no leave balance, no LWP approval): treated as misconduct per [[quintuple-code-of-conduct-v1.0]] §5, Category 7; DAP Level 1 triggered for first instance
 
@@ -191,8 +191,8 @@ Final settlement of all leave encashment is processed within 30 days of last wor
 | **Quintuple policy authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16.5.2 |
 | **Non-compliance consequence** | Statutory non-compliance on leave denial or maternity leave: penalty under applicable Act |
 | **Leave records retention** | 3 years minimum from date of record |
-| **Audit** | Monthly: Subasri reconciles leave records against payroll inputs by 25th of each month |
-| **Review authority** | Sharmila (operational) + Founder (policy amendments) |
+| **Audit** | Monthly: Owner TBC reconciles leave records against payroll inputs by 25th of each month |
+| **Review authority** | Owner TBC (operational) + Founder (policy amendments) |
 
 ---
 
@@ -219,4 +219,5 @@ Final settlement of all leave encashment is processed within 30 days of last wor
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

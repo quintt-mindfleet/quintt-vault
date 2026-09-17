@@ -37,12 +37,12 @@ tags: [hr, payroll, vendor, sop, compliance, p0, operations]
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
 
-Quintuple currently processes payroll manually (Sharmila in Google Sheets). This interim approach has three critical failure modes: computation errors due to manual work, no automated statutory deduction and remittance, and no audit-ready payroll records. With the statutory compliance audit confirming multiple P0 compliance gaps (TDS deduction, professional tax, wage slips), the payroll vendor is the single external dependency that resolves the largest cluster of operational compliance gaps in one engagement.
+Quintuple currently processes payroll manually (Owner TBC in Google Sheets). This interim approach has three critical failure modes: computation errors due to manual work, no automated statutory deduction and remittance, and no audit-ready payroll records. With the statutory compliance audit confirming multiple P0 compliance gaps (TDS deduction, professional tax, wage slips), the payroll vendor is the single external dependency that resolves the largest cluster of operational compliance gaps in one engagement.
 
 The selection must prioritise: statutory compliance automation (TDS, PT, PF/ESIC), payslip generation, audit-ready records, and future integration with chropod when the internal MindFleet HR persona is operational.
 
@@ -71,10 +71,10 @@ The selection must prioritise: statutory compliance automation (TDS, PT, PF/ESIC
 
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Sharmila | ✅ Shortlist, evaluate, recommend | ✅ | | |
+| Owner TBC | ✅ Shortlist, evaluate, recommend | ✅ | | |
 | Founder | | ✅ Final selection decision | ✅ | ✅ |
 | CA (once appointed) | | | ✅ Statutory compliance validation | |
-| Subasri | ✅ Operational liaison with vendor post-selection | | | |
+| Owner TBC | ✅ Operational liaison with vendor post-selection | | | |
 
 ---
 
@@ -105,7 +105,7 @@ The selection must prioritise: statutory compliance automation (TDS, PT, PF/ESIC
 | TDS return support (Form 24Q preparation) | Statutory filing support |
 | Annual Form 16 generation per employee | Employee tax compliance |
 | PF/ESIC integration (ready for when threshold crossed) | Forward-looking compliance |
-| Cloud-based access (Sharmila + Subasri + CA access) | Multi-user operational requirement |
+| Cloud-based access (Owner TBC + CA access) | Multi-user operational requirement |
 | India-based support with Tamil Nadu-specific compliance knowledge | Jurisdiction accuracy |
 
 ### 5.2 Nice-to-have capabilities
@@ -124,7 +124,7 @@ The selection must prioritise: statutory compliance automation (TDS, PT, PF/ESIC
 
 ## §6 — SHORTLISTED VENDORS
 
-Three vendors pre-selected from Blueprint §16.4 guidance plus market assessment. Sharmila evaluates all three against the criteria in §5 during the selection process.
+Three vendors pre-selected from Blueprint §16.4 guidance plus market assessment. Owner TBC evaluates all three against the criteria in §5 during the selection process.
 
 ### Vendor 1 — Razorpay Payroll (RazorpayX Payroll)
 
@@ -174,15 +174,15 @@ Three vendors pre-selected from Blueprint §16.4 guidance plus market assessment
 
 ### 7.1 Evaluation scorecard
 
-Sharmila evaluates each shortlisted vendor against the following weighted criteria:
+Owner TBC evaluates each shortlisted vendor against the following weighted criteria:
 
 | Criterion | Weight | Vendor 1 (Razorpay) | Vendor 2 (Keka) | Vendor 3 (Greythr) |
 |---|---|---|---|---|
-| Must-have capabilities (all 11 met?) | 40% | [Sharmila to score 0–10] | [Sharmila to score 0–10] | [Sharmila to score 0–10] |
+| Must-have capabilities (all 11 met?) | 40% | [Owner TBC to score 0–10] | [Owner TBC to score 0–10] | [Owner TBC to score 0–10] |
 | Tamil Nadu compliance accuracy | 20% | [Score] | [Score] | [Score] |
 | Pricing fit (budget ≤₹3,000/month total) | 15% | [Score] | [Score] | [Score] |
 | API availability for future chropod integration | 10% | [Score] | [Score] | [Score] |
-| Ease of use for Subasri (operational admin) | 10% | [Score] | [Score] | [Score] |
+| Ease of use for Owner TBC (operational admin) | 10% | [Score] | [Score] | [Score] |
 | Support quality (India-based, responsive) | 5% | [Score] | [Score] | [Score] |
 | **Weighted total** | 100% | | | |
 
@@ -192,15 +192,15 @@ Sharmila evaluates each shortlisted vendor against the following weighted criter
 
 | Step | Action | Owner | Deadline |
 |---|---|---|---|
-| 1 | Demo request sent to all 3 vendors | Sharmila | By 25 June 2026 |
-| 2 | Product demo attended (45 min per vendor) | Sharmila + Subasri | By 5 July 2026 |
-| 3 | Evaluation scorecard completed | Sharmila | By 7 July 2026 |
-| 4 | CA consulted on compliance capability of top 2 | Sharmila + CA | By 10 July 2026 |
-| 5 | Recommendation presented to Founder | Sharmila | By 12 July 2026 |
+| 1 | Demo request sent to all 3 vendors | Owner TBC | By 25 June 2026 |
+| 2 | Product demo attended (45 min per vendor) | Owner TBC | By 5 July 2026 |
+| 3 | Evaluation scorecard completed | Owner TBC | By 7 July 2026 |
+| 4 | CA consulted on compliance capability of top 2 | Owner TBC + CA | By 10 July 2026 |
+| 5 | Recommendation presented to Founder | Owner TBC | By 12 July 2026 |
 | 6 | Founder makes final selection | Founder | By 14 July 2026 |
-| 7 | Vendor agreement signed | Sharmila + Founder | By 16 July 2026 |
+| 7 | Vendor agreement signed | Owner TBC + Founder | By 16 July 2026 |
 
-**Decision authority:** Founder (final selection). Sharmila (recommendation). CA (compliance validation of recommended vendor). No vendor goes live without Founder sign-off.
+**Decision authority:** Founder (final selection). Owner TBC (recommendation). CA (compliance validation of recommended vendor). No vendor goes live without Founder sign-off.
 
 ---
 
@@ -210,23 +210,23 @@ Once the vendor is selected (by 16 July 2026):
 
 | Step | Action | Owner | Deadline |
 |---|---|---|---|
-| 1 | Set up company account on vendor platform | Subasri | Day 1 after selection |
-| 2 | Upload all active employee master data: name, designation, layer, bank details, PAN, Aadhaar, joining date, salary structure | Subasri | Within 3 days |
-| 3 | Configure statutory deduction settings: PT registration number (once available), TAN, future PF/ESIC details | CA + Subasri | Within 5 days |
-| 4 | Test payroll run with dummy data | Sharmila + Vendor | Within 7 days |
-| 5 | Validate test output against expected salaries and deductions | Sharmila + CA | Within 10 days |
+| 1 | Set up company account on vendor platform | Owner TBC | Day 1 after selection |
+| 2 | Upload all active employee master data: name, designation, layer, bank details, PAN, Aadhaar, joining date, salary structure | Owner TBC | Within 3 days |
+| 3 | Configure statutory deduction settings: PT registration number (once available), TAN, future PF/ESIC details | CA + Owner TBC | Within 5 days |
+| 4 | Test payroll run with dummy data | Owner TBC + Vendor | Within 7 days |
+| 5 | Validate test output against expected salaries and deductions | Owner TBC + CA | Within 10 days |
 | 6 | Process first live payroll (August 2026 cycle) | Vendor | By 28 August 2026 |
 | 7 | First payslips distributed | Vendor | By 7 September 2026 |
 
 **Employee bank details collection:**
 
-Subasri collects bank account name, account number, IFSC, and bank name from all employees via Google Form. Collected by 20 July 2026.
+Owner TBC collects bank account name, account number, IFSC, and bank name from all employees via Google Form. Collected by 20 July 2026.
 
 ---
 
 ## §9 — ONGOING VENDOR MANAGEMENT
 
-**Monthly review (by Sharmila):**
+**Monthly review (by Owner TBC):**
 
 - Verify payroll register accuracy before Founder approval
 - Confirm all statutory remittances were made with challan proof
@@ -234,7 +234,7 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 
 **Annual vendor review:**
 
-- Sharmila reviews vendor performance against must-have criteria
+- Owner TBC reviews vendor performance against must-have criteria
 - Reassesses pricing against market
 - Presents recommendation to Founder: continue / renegotiate / switch
 
@@ -254,7 +254,7 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 | **Governing authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16.4 |
 | **Selection deadline** | 16 July 2026 (P0) |
 | **Non-compliance consequence** | Continued manual payroll = statutory filing risk, TDS exposure |
-| **Escalation** | Sharmila → Founder if selection delayed beyond 14 July 2026 |
+| **Escalation** | Owner TBC → Founder if selection delayed beyond 14 July 2026 |
 | **Vendor agreement filing** | `Google Drive / HR Records / Vendor-Agreements / Payroll-Vendor-Agreement.pdf` |
 
 ---
@@ -281,5 +281,6 @@ Subasri collects bank account name, account number, IFSC, and bank name from all
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

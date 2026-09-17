@@ -32,7 +32,7 @@ tags: [hr, analytics, board, dashboard, template, series-a, investor]
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -149,7 +149,7 @@ Risk 3: [Risk] — Mitigation: [Action]
 ## §4 — BOARD DASHBOARD DATA SOURCES
 
 All data pulled from [[hr-analytics-dashboard-v1.0]] quarterly report.
-Sharmila completes the dashboard within 5 working days of quarter end. Founder reviews before board circulation.
+Owner TBC completes the dashboard within 5 working days of quarter end. Founder reviews before board circulation.
 
 | Dashboard field | Source in HR Analytics Dashboard |
 |---|---|
@@ -181,7 +181,7 @@ This template is ready to populate now. The data history being built in [[hr-ana
 - 25-client milestone (if earlier), OR
 - When an independent board observer is formally appointed
 
-Until activation, Sharmila completes the dashboard quarterly for Founder review only — building the historical data trail without board distribution.
+Until activation, Owner TBC completes the dashboard quarterly for Founder review only — building the historical data trail without board distribution.
 
 ---
 
@@ -195,5 +195,6 @@ Until activation, Sharmila completes the dashboard quarterly for Founder review 
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

@@ -12,7 +12,7 @@ persona_track: ctopod
 reporting_to: Anand Ganesan, Founder & MD
 owner: Founder (Anand Ganesan) — interim, pending People-function backfill
 classification: Hybrid
-access: Founder + Manoprathaban S only (Sharmila removed 2026-08-21 — pre-governance verbal engagement corrected)
+access: Founder + Manoprathaban S only
 parent_blueprint: "[[Quintuple-HR-Foundation-Blueprint-v1.2]]"
 parent_section: "§6.3 — Builders Layer | §4 — The Quintuple Five"
 persona_routing:
@@ -110,7 +110,7 @@ Mano built Distributor OS to production alongside the current scholar team. The 
 | **Format** | Internal platform (once operational); interim: Academy content delivery — owner TBC |
 | **Target completion** | Q3 2026 |
 | **Completion gate** | Induction completion required for any L3 → L2 promotion consideration |
-| **Current status** | [Subasri to verify and update at charter activation] |
+| **Current status** | [Owner TBC to verify and update at charter activation] |
 
 ---
 
@@ -132,6 +132,7 @@ IP: All work product created within the scope of this role belongs to Quintuple 
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/Subasri reference removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-28 | Team & cap-table correction (D-2026-08-28): Sharmila removed from all ownership/author/access/attribution — body access block (line 37) corrected to match frontmatter; Academy content delivery attribution set to "owner TBC"; Code acknowledgement review set to Founder (interim-ownership pattern). Version v1.0.1 → v1.0.2 (locked-doc patch-bump). Per Founder direct confirmation that Sharmila holds no ongoing role of any kind. |
 | 2026-08-21 | ACL correction — `access:` field drops departed name (pre-governance verbal engagement corrected). |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the above edit (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

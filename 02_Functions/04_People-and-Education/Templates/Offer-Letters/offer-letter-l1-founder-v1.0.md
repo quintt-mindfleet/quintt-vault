@@ -52,7 +52,7 @@ Every L1 appointment must follow this exact sequence. No step may be skipped.
 | 5 | Incoming L1 reviews draft agreement | Incoming L1 | At least 72 hours review time |
 | 6 | Negotiate and finalise | Both parties + Legal | Maximum 2 negotiation rounds |
 | 7 | Execute agreement | Both parties | Founder wet signature; witnessed |
-| 8 | File executed agreement | Sharmila | `Quintuple-KB/05_People/L1-Agreements/` |
+| 8 | File executed agreement | Owner TBC | `Quintuple-KB/05_People/L1-Agreements/` |
 | 9 | Cap table updated | Founder + CA | Within 7 days of execution |
 
 ---
@@ -80,7 +80,7 @@ All L1 appointments are Track A per HR Blueprint §10.1:
 
 - Base salary: deferred until breakeven milestone OR by mutual agreement
 - Equity: primary compensation mechanism
-- Revenue share: at Founder discretion per vertical (e.g., Sharmila 5% Academy revenue share model)
+- Revenue share: at Founder discretion per vertical
 - No standard salary band applies at L1 — each L1 agreement is bespoke
 
 ---
@@ -90,3 +90,9 @@ All L1 appointments are Track A per HR Blueprint §10.1:
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-05-22 | Initial L1 Offer Letter process framework authored per HR Foundation Blueprint v1.2 §4, §10. L1 is bespoke; Co-Founder Agreement is the governing instrument. | Cowork per Founder direction, Session 5 |
+
+## Correction Log
+
+| Date | Change |
+|---|---|
+| 2026-09-17 | Sharmila reference removed (non-org, D-2026-08-28); see this row for detail. |

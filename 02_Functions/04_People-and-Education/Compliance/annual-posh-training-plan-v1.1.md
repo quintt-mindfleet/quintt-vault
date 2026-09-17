@@ -31,7 +31,7 @@ tags: [hr, posh, training, compliance, shww-act-2013, plan, annual]
 
 ---
 
-> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21). Prior vault records named Sharmila as ICC Presiding Officer and Subasri as ICC member; those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21; pre-governance name references purged 2026-09-17). Prior vault records assigned the ICC Presiding Officer and ICC member roles to pre-governance individuals; those engagements were verbal, experimental, and never papered — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -68,7 +68,7 @@ For Quintuple specifically, as an AI governance company whose commercial proposi
 
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Sharmila (Presiding Officer) | ✅ Design, deliver, track | ✅ | | |
+| Owner TBC (Presiding Officer) | ✅ Design, deliver, track | ✅ | | |
 | Anand Ganesan (Founder) | ✅ Annual kickoff address | | ✅ | ✅ |
 | External ICC Member | ✅ Co-deliver or review content | | ✅ | |
 | All employees | ✅ Attend, complete | | | |
@@ -99,7 +99,7 @@ For Quintuple specifically, as an AI governance company whose commercial proposi
 | **Duration** | 2 hours per annual session |
 | **Format** | Live session (in-person or online depending on team location) |
 | **Audience** | All employees — mandatory attendance, no exceptions |
-| **Trainer** | Presiding Officer (Sharmila) — primary delivery |
+| **Trainer** | Presiding Officer (Owner TBC) — primary delivery |
 | **Co-trainer** | External ICC Member — co-deliver §5.2 Blocks 3 and 4 where applicable |
 | **Guest address** | Founder (Anand Ganesan) — 5-minute opening statement each year |
 | **Assessment** | Short 10-question quiz at session end (pass mark: 8/10) |
@@ -112,7 +112,7 @@ For Quintuple specifically, as an AI governance company whose commercial proposi
 Anand Ganesan delivers a personal statement on why POSH compliance matters to Quintuple — connecting it to the Governance-First value and Quintuple's institutional positioning. This signals top-level seriousness.
 
 **Block 2 — Legal framework (25 minutes)**
-Sharmila delivers:
+Owner TBC delivers:
 
 - What the SHWW Act 2013 is and why it exists
 - Who is protected under the Act
@@ -121,7 +121,7 @@ Sharmila delivers:
 - Penalties for non-compliance
 
 **Block 3 — Quintuple POSH Policy walkthrough (30 minutes)**
-Sharmila (co-delivered by External ICC Member where available) covers:
+Owner TBC (co-delivered by External ICC Member where available) covers:
 
 - Quintuple's ICC composition and who the members are
 - How to file a complaint — step by step
@@ -154,17 +154,17 @@ Completion certificates distributed or emailed within 48 hours.
 | **Target date** | By 21 July 2026 (60-day deadline from policy lock) |
 | **Preferred date** | Second week of July 2026 — after Cohort 1 Academy commencement |
 | **Format** | Online (Google Meet) — full team distributed |
-| **Session link** | Sharmila to circulate at least 7 days before session date |
+| **Session link** | Owner TBC to circulate at least 7 days before session date |
 | **Calendar invite** | Sent to all employees immediately upon date confirmation |
-| **Mandatory attendance** | All employees — Founder, Mano, Sharmila, Hema, Hari, William, Subasri, Anu Anand |
+| **Mandatory attendance** | All employees — Founder, Mano, Hema, Hari, Anu Anand |
 | **External ICC Member attendance** | Required if appointed by session date; co-delivers Blocks 3 and 4 |
 
 ### 5.4 Attendance tracking
 
-Sharmila maintains an POSH Training Attendance Register:
+Owner TBC maintains an POSH Training Attendance Register:
 `Quintuple-KB/02_Functions/04_People-and-Education/Compliance/posh-training-attendance-register.md`
 
-(This file is created by Sharmila after the first session — it is not a Cowork output.)
+(This file is created by Owner TBC after the first session — it is not a Cowork output.)
 
 Register records per employee per session:
 
@@ -179,7 +179,7 @@ This register is the source data for the ICC annual report filed per SHWW Act §
 
 ### 5.5 New joiner onboarding integration
 
-Every new employee joining Quintuple undergoes POSH awareness training within 30 days of joining — not waiting for the annual cycle. Sharmila delivers a condensed 45-minute version covering Blocks 2, 3, and the assessment. This is integrated into the onboarding SOP (to be authored in Batch 3).
+Every new employee joining Quintuple undergoes POSH awareness training within 30 days of joining — not waiting for the annual cycle. Owner TBC delivers a condensed 45-minute version covering Blocks 2, 3, and the assessment. This is integrated into the onboarding SOP (to be authored in Batch 3).
 
 ### 5.6 Annual recurrence plan
 
@@ -190,16 +190,16 @@ Every new employee joining Quintuple undergoes POSH awareness training within 30
 | 2028 | May 2028 | Annual recurrence |
 | Beyond | May annually | Standard cadence |
 
-Content is reviewed and updated annually by Sharmila before each session. Updates reflecting new regulatory guidance or organisational changes are incorporated. External ICC Member reviews updated content before delivery.
+Content is reviewed and updated annually by Owner TBC before each session. Updates reflecting new regulatory guidance or organisational changes are incorporated. External ICC Member reviews updated content before delivery.
 
 ### 5.7 External POSH consultant (from Year 2)
 
 From the 2027 annual training onwards, Quintuple alternates delivery:
 
-- Odd years: Sharmila delivers (internal)
+- Odd years: Owner TBC delivers (internal)
 - Even years: External POSH consultant delivers (external perspective)
 
-This alternation ensures fresh delivery while maintaining internal ownership. Sharmila identifies and engages an external consultant by March of each even year.
+This alternation ensures fresh delivery while maintaining internal ownership. Owner TBC identifies and engages an external consultant by March of each even year.
 
 ---
 
@@ -212,7 +212,7 @@ This alternation ensures fresh delivery while maintaining internal ownership. Sh
 | **Non-compliance consequence** | Training gap documented in ICC annual report; penalty exposure under SHWW Act §26 |
 | **Reporting requirement** | Training completion rate included in ICC annual report per §5.7 of [[quintuple-posh-policy-v1.0]] |
 | **Attendance records retention** | 3 years from session date |
-| **Review authority** | Sharmila (content); Founder (approval of material changes) |
+| **Review authority** | Owner TBC (content); Founder (approval of material changes) |
 
 ---
 
@@ -242,5 +242,6 @@ This alternation ensures fresh delivery while maintaining internal ownership. Sh
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |

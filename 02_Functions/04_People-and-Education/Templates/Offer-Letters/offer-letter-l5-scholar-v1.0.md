@@ -88,7 +88,7 @@ We are pleased to offer you the position of **[DESIGNATION]** at Quintuple Techn
 
 **Confirmation to L5.2:** Subject to:
 
-- Satisfactory performance review by reporting manager + Sharmila
+- Satisfactory performance review by reporting manager + Owner TBC
 - Mandatory MindFleet Academy induction completed (75–100 hours, L5 full pacing — **completion is a hard gate for L5.1 → L5.2 promotion**)
 - Written confirmation offer issued; new designation assigned (e.g., Junior Engineer)
 
@@ -138,7 +138,7 @@ Valid for [X] calendar days from date of this letter.
 | Candidate | Quintuple Technology |
 |---|---|
 | Signature: _______________ | Authorised signatory |
-| Name: _______________ | Sharmila / Anand Ganesan |
+| Name: _______________ | Anand Ganesan |
 | Date: _______________ | Signature: _______________ |
 | | Date: _______________ |
 
@@ -154,4 +154,5 @@ Valid for [X] calendar days from date of this letter.
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila reference removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Frontmatter sweep (PACKET-CHRO-LEGAL-2026-08-21-03 Task B) — departed names removed from owner/access fields; interim Founder ownership pending People-function backfill. Body prose untouched. |

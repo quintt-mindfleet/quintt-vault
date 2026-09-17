@@ -30,7 +30,7 @@ tags: [hr, framework, kra, performance, review, milestones]
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -69,7 +69,7 @@ Performance reviews are **milestone-anchored** for promotions and **annually anc
 |---|---|---|---|---|
 | Reporting manager | ✅ Sets KRAs, conducts review | ✅ | | |
 | Employee | ✅ Self-assessment, KRA agreement | | | ✅ |
-| Sharmila | ✅ Framework governance, review quality | | ✅ | ✅ |
+| Owner TBC | ✅ Framework governance, review quality | | ✅ | ✅ |
 | Founder | | ✅ Final authority on ratings above L3 | ✅ | ✅ |
 | chropod | ✅ KRA tracking once operational | | | |
 
@@ -157,8 +157,8 @@ Each KRA is documented using this structure:
 
 1. **Self-assessment:** Employee writes first — free-form and KRA-mapped. Submitted to reporting manager at least 3 working days before review meeting.
 2. **Manager assessment:** Reporting manager assesses against each KRA using the template. Written before review meeting; shared with employee at start of meeting.
-3. **360° input (L3 and above; optional for L4/L5):** 3–5 structured responses from peers and stakeholders. Template issued by Sharmila; responses anonymous.
-4. **KRA performance scoring:** Manager and employee discuss each KRA score. Disagreements escalate to Sharmila; Founder is final arbiter for L3 and above.
+3. **360° input (L3 and above; optional for L4/L5):** 3–5 structured responses from peers and stakeholders. Template issued by Owner TBC; responses anonymous.
+4. **KRA performance scoring:** Manager and employee discuss each KRA score. Disagreements escalate to Owner TBC; Founder is final arbiter for L3 and above.
 5. **Development plan:** Agreed goals for next period — learning objectives, mentorship, scope expansion, promotion roadmap.
 
 ---
@@ -179,7 +179,7 @@ Each KRA is documented using this structure:
 1. Reporting manager drafts KRAs based on persona-track scope and Quintuple operating plan
 2. Employee reviews draft and may suggest amendments (within scope of role)
 3. Manager and employee agree final KRAs in a 30-minute KRA setting meeting
-4. Agreed KRAs signed by manager, employee, and Sharmila
+4. Agreed KRAs signed by manager, employee, and Owner TBC
 5. Filed in: `Google Drive / HR Records / Personnel-Files / [Employee-Name] / KRAs /`
 
 ### 6.3 KRA amendment mid-period
@@ -190,7 +190,7 @@ KRAs may be amended mid-period only if:
 - Milestone trigger that materially changes priorities
 - KRA becomes impossible due to external factors (not employee performance)
 
-Amendment requires manager + Sharmila + Founder sign-off. Both old and new KRAs retained in HR record.
+Amendment requires manager + Owner TBC + Founder sign-off. Both old and new KRAs retained in HR record.
 
 ---
 
@@ -200,7 +200,7 @@ Amendment requires manager + Sharmila + Founder sign-off. Both old and new KRAs 
 |---|---|
 | 4.0 or above (consistently over 2+ annual reviews at current layer) | Primary input for promotion consideration |
 | 3.0–3.9 | Standard performance; no PIP; no immediate promotion unless other gates met |
-| 2.0–2.9 | PIP Level 1 triggered at Sharmila + manager discretion; not eligible for promotion |
+| 2.0–2.9 | PIP Level 1 triggered at Owner TBC + manager discretion; not eligible for promotion |
 | Below 2.0 | PIP Level 1 or 2 triggered (severity-dependent); not eligible for promotion |
 | Below 2.0 in consecutive annual reviews | PIP Level 3 or exit recommendation |
 
@@ -214,8 +214,8 @@ Specific compensation implications of each rating are in the Compensation Archit
 |---|---|
 | **Governing authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §11 |
 | **KRA record retention** | 7 years (statutory minimum for employment records) |
-| **Dispute resolution** | Sharmila mediates; Founder is final authority |
-| **Amendment authority** | Sharmila (framework); Founder (policy changes) |
+| **Dispute resolution** | Owner TBC mediates; Founder is final authority |
+| **Amendment authority** | Owner TBC (framework); Founder (policy changes) |
 | **Review authority** | Annual — May each year |
 
 ---
@@ -240,5 +240,6 @@ Specific compensation implications of each rating are in the Compensation Archit
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

@@ -33,7 +33,7 @@ tags: [hr, framework, pip, performance, improvement, termination, legal]
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -68,7 +68,7 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
 | Reporting manager | ✅ Initiates; conducts check-ins; assesses progress | ✅ | | |
-| Sharmila | ✅ Joint approval for all PIPs; framework governance; documentation | ✅ | | |
+| Owner TBC | ✅ Joint approval for all PIPs; framework governance; documentation | ✅ | | |
 | Founder | | ✅ Final approval for L3 PIPs and all terminations | ✅ | ✅ |
 | Legal counsel | | | ✅ PIP Level 3 and termination | |
 | Employee on PIP | ✅ Goals agreed and pursued | | | ✅ |
@@ -92,10 +92,10 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 
 | Employee layer | Who can initiate PIP |
 |---|---|
-| L5 Scholars | Reporting L3 Builder + Sharmila (joint approval required) |
-| L4 Practitioners | Reporting L3 Builder + Sharmila + reporting L2 Architect (joint) |
+| L5 Scholars | Reporting L3 Builder + Owner TBC (joint approval required) |
+| L4 Practitioners | Reporting L3 Builder + Owner TBC + reporting L2 Architect (joint) |
 | L3 Builders | Reporting L2 Architect + Founder (joint approval required) |
-| L2 Track B | Founder + Sharmila (joint approval required) |
+| L2 Track B | Founder + Owner TBC (joint approval required) |
 
 **Joint approval means:** Both parties must agree in writing before the PIP is communicated to the employee. Neither party can initiate a PIP unilaterally.
 
@@ -113,7 +113,7 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 | **Goals** | Specific, measurable improvement goals agreed and signed at start of Level 1 |
 | **If goals met** | PIP Level 1 closed; normal performance status resumes; PIP history retained in HR file permanently |
 | **If goals not met** | Escalate to PIP Level 2 |
-| **Documentation** | PIP Level 1 Plan (signed by employee, manager, Sharmila); weekly check-in notes; closure confirmation |
+| **Documentation** | PIP Level 1 Plan (signed by employee, manager, Owner TBC); weekly check-in notes; closure confirmation |
 
 ### PIP Level 2
 
@@ -126,7 +126,7 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 | **Consequence** | No increment, no bonus, no new scope expansion during Level 2 period |
 | **If goals met** | PIP Level 2 closed; normal status resumes; cumulative PIP history in HR file |
 | **If goals not met** | Escalate to PIP Level 3 |
-| **Documentation** | PIP Level 2 Plan (signed by employee, manager, Sharmila, Founder); bi-weekly check-in notes |
+| **Documentation** | PIP Level 2 Plan (signed by employee, manager, Owner TBC, Founder); bi-weekly check-in notes |
 
 ### PIP Level 3
 
@@ -135,7 +135,7 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 | **Duration** | 3 months |
 | **Trigger** | PIP Level 2 goals not met at 2-month review |
 | **Check-in cadence** | Monthly — 60-minute review meeting |
-| **Goals** | Final improvement plan; signed by employee, manager, Sharmila, Founder |
+| **Goals** | Final improvement plan; signed by employee, manager, Owner TBC, Founder |
 | **Consequence** | All non-salary benefits suspended; role scope reduced to minimum during Level 3 |
 | **Cumulative maximum** | PIP Levels 1+2+3 = 6 months maximum improvement investment |
 | **If goals met** | PIP Level 3 closed; documented as "PIP history" in HR file; Founder reviews role / comp trajectory |
@@ -148,7 +148,7 @@ The PIP is also Quintuple's legal protection. A termination for performance reas
 
 Termination after PIP Level 3 failure is **not automatic** — it requires:
 
-1. Sharmila prepares written summary of all three PIP levels, documented goals, check-in records, and outcome assessment
+1. Owner TBC prepares written summary of all three PIP levels, documented goals, check-in records, and outcome assessment
 2. Founder reviews and provides written approval for termination
 3. Legal counsel consulted before notice is issued (risk assessment)
 4. Termination notice issued: per applicable notice period (see HR Blueprint §14.2) OR payment in lieu at Founder discretion
@@ -163,10 +163,10 @@ For every PIP level, the following must be on file before the process is valid:
 
 | Document | Signed by | Filed in |
 |---|---|---|
-| PIP Level [X] Plan | Employee, reporting manager, Sharmila, Founder (Level 3 only) | `HR Records / Personnel-Files / [Employee] / PIP /` |
+| PIP Level [X] Plan | Employee, reporting manager, Owner TBC, Founder (Level 3 only) | `HR Records / Personnel-Files / [Employee] / PIP /` |
 | Each check-in note | Reporting manager | Same folder |
 | Employee response (if any) | Employee | Same folder |
-| Outcome confirmation | Sharmila | Same folder |
+| Outcome confirmation | Owner TBC | Same folder |
 | Termination notice (if applicable) | Founder | Same folder |
 
 Goals documented in the PIP must be:
@@ -186,7 +186,7 @@ Goals documented in the PIP must be:
 | **Record retention** | Permanent (terminations); 7 years minimum (non-termination outcomes) |
 | **Conflict with DAP** | PIP and DAP may run in parallel for the same employee; they are structurally independent |
 | **Appeal mechanism** | Employee may escalate to Founder if they believe PIP is initiated without documented KRA basis |
-| **Amendment authority** | Founder (policy); Sharmila (operational process) |
+| **Amendment authority** | Founder (policy); Owner TBC (operational process) |
 
 ---
 
@@ -214,5 +214,6 @@ Goals documented in the PIP must be:
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

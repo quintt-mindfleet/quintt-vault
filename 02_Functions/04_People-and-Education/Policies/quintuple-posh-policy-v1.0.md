@@ -35,7 +35,7 @@ tags: [hr, policy, posh, compliance, icc, legal, sexual-harassment, shww-act-201
 
 ---
 
-> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21). Prior vault records named Sharmila as ICC Presiding Officer and Subasri as ICC member; those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21; pre-governance name references purged 2026-09-17). Prior vault records assigned the ICC Presiding Officer and ICC member roles to pre-governance individuals; those engagements were verbal, experimental, and never papered — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -84,8 +84,8 @@ The following circumstances, among other circumstances, if they occur or are pre
 
 | Role | Name | Capacity | Status |
 |---|---|---|---|
-| Presiding Officer | Sharmila | Director — Education & People (L2); senior woman employee with 21+ years HR experience | Confirmed |
-| Committee Member (internal) | Subasri | People & Education Intern (L5); committed-employee capacity | Confirmed (joining incoming) |
+| Presiding Officer | Owner TBC | — | ❌ VOID — see banner |
+| Committee Member (internal) | Owner TBC | — | ❌ VOID — see banner |
 | Committee Member (internal) | Anu Anand | 5% shareholder; committed-employee capacity | Confirmed |
 | External Member | **To be identified** | NGO representative / legal-social work background | **P0 PENDING** |
 
@@ -95,10 +95,10 @@ The following circumstances, among other circumstances, if they occur or are pre
 
 | Role | Responsible (does the work) | Accountable (owns the outcome) | Consulted (provides input) | Informed (notified) |
 |---|---|---|---|---|
-| Presiding Officer (Sharmila) | ✅ | ✅ | | |
+| Presiding Officer (Owner TBC) | ✅ | ✅ | | |
 | Founder (Anand Ganesan) | | ✅ (as Employer under the Act) | ✅ | ✅ |
 | External ICC Member (upon appointment) | ✅ | | ✅ | |
-| Internal ICC Members (Subasri, Anu Anand) | ✅ | | ✅ | |
+| Internal ICC Members (Anu Anand) | ✅ | | ✅ | |
 | Legal counsel | | | ✅ | ✅ |
 | All employees | | | | ✅ |
 
@@ -135,11 +135,11 @@ A complaint must be filed within 3 months of the incident, or in the case of a s
 
 **5.1.3 How to file**
 
-1. Submit a written complaint addressed to the ICC Presiding Officer (Sharmila).
-2. Modes of delivery: (a) in person to the Presiding Officer; (b) by email to Sharmila's official Quintuple email address; (c) by physical letter to the Quintuple registered office at 4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai — 600041; (d) where Subasri is the first point of contact for the complainant, Subasri receives the complaint in sealed form and routes it unopened to the Presiding Officer within 1 working day.
-3. **If the complaint involves the Presiding Officer (Sharmila):** the complainant files directly with the External ICC Member (once appointed) or, during the interim period before external-member appointment, directly with the Founder. The Founder convenes an ad-hoc inquiry panel comprising the remaining internal ICC members plus one external advisor (legal counsel or POSH consultant) to handle the complaint per the standard procedure below.
+1. Submit a written complaint addressed to the ICC Presiding Officer (Owner TBC).
+2. Modes of delivery: (a) in person to the Presiding Officer; (b) by email to Owner TBC's official Quintuple email address; (c) by physical letter to the Quintuple registered office at 4/608, V.O.C. Street, Ground Floor, Neelankarai, Chennai — 600041; (d) where Owner TBC is the first point of contact for the complainant, Owner TBC receives the complaint in sealed form and routes it unopened to the Presiding Officer within 1 working day.
+3. **If the complaint involves the Presiding Officer (Owner TBC):** the complainant files directly with the External ICC Member (once appointed) or, during the interim period before external-member appointment, directly with the Founder. The Founder convenes an ad-hoc inquiry panel comprising the remaining internal ICC members plus one external advisor (legal counsel or POSH consultant) to handle the complaint per the standard procedure below.
 4. **If the complaint involves the Founder:** the complainant files directly with the External ICC Member, and the External Member chairs the inquiry. Where no External Member is yet appointed, the complainant is directed to file with the District Officer per SHWW Act §6.
-5. The complainant may request assistance in drafting the complaint. Sharmila, or where conflicted, Subasri or the External Member, will provide drafting support in strict confidence at no charge.
+5. The complainant may request assistance in drafting the complaint. Owner TBC, or where conflicted, the External Member, will provide drafting support in strict confidence at no charge.
 
 **5.1.4 Complaint content**
 
@@ -277,5 +277,6 @@ The report is filed within the timeline prescribed by the District Officer or by
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

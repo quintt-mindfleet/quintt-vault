@@ -112,7 +112,7 @@ This is structurally significant. The Academy is no longer just a customer-facin
 2. **The Academy curriculum is pressure-tested internally before external delivery.** Each internal cohort surfaces curriculum gaps before they reach SIASC students. Free QA loop.
 3. **The curriculum is built once and deployed twice.** Same content, two audiences, different instructor framing. Engineering-grade reuse applied to HR.
 
-Operational ownership of the internal induction sits with Sharmila (Director — Education & People) and is coordinated by Subasri (People & Education Intern → future People Lead). The delivery platform is owned by the Engineering Architect (Mano) for build and Sharmila for content + learner experience.
+Operational ownership of the internal induction sits with the Director — Education & People (Owner TBC) and is coordinated by Owner TBC (future People Lead). The delivery platform is owned by the Engineering Architect (Mano) for build and Owner TBC for content + learner experience.
 
 ---
 
@@ -164,15 +164,15 @@ State of Quintuple at the moment this blueprint locks (May 17, 2026).
 
 ### 2.5 Headcount (May 17, 2026)
 
-Total: 7 active + Subasri joining (interns incoming).
+Total: 4 active + incoming interns.
 
 | Layer | Count | Names |
 |---|---|---|
 | L1 Founders | 1 | Anand Ganesan |
-| L2 Architects | 1 | Sharmila |
+| L2 Architects | 0 | — |
 | L3 Builders | 1 | Manoprathaban S |
 | L4 Practitioners | 0 | — |
-| L5 Scholars | 3 (+ incoming) | Hemalatha T, Hariharan Rajesh, William A, Subasri (joining), 4-6 interns incoming |
+| L5 Scholars | 2 (+ incoming) | Hemalatha T, Hariharan Rajesh, 4-6 interns incoming |
 
 ---
 
@@ -268,7 +268,7 @@ Promotion gates are gate-determined, not calendar-determined. The minimum durati
 
 | Promotion | Minimum Duration at Current Layer | Required Gate Conditions |
 |---|---|---|
-| L5.1 → L5.2 | 3–6 months | Probation review passed by reporting manager + Director — Education & People (Sharmila); full-time conversion offer issued |
+| L5.1 → L5.2 | 3–6 months | Probation review passed by reporting manager + Director — Education & People (Owner TBC); full-time conversion offer issued |
 | L5.2 → L4 | 18–24 months at L5.2 | Demonstrated domain mastery; one capstone-grade contribution shipped to production; recommended by L3 Builder or L2 Architect manager |
 | L4 → L3 | 24–36 months at L4 | Team leadership capability demonstrated (mentorship, cross-team contribution); persona-track strategic contribution; recommended by L2 Architect; budget approval from Founder for L3 role |
 | L3 → L2 | 36–48 months at L3 | Vertical/function P&L readiness; demonstrated strategic ownership; Board-confirmed nomination by Founders; persona-track ownership case made |
@@ -278,7 +278,7 @@ Promotion gates are gate-determined, not calendar-determined. The minimum durati
 
 ## 5. PERSONA-TO-ROLE MAPPING CANON
 
-Quintuple's 13 personas form the functional taxonomy. Every role maps to exactly one primary persona track. Some roles span two adjacent personas (e.g., the Founder (interim) covers salespod + cmopod consolidated; Sharmila covers chropod Education + chropod People).
+Quintuple's 13 personas form the functional taxonomy. Every role maps to exactly one primary persona track. Some roles span two adjacent personas (e.g., the Founder (interim) covers salespod + cmopod consolidated; the Director — Education & People (Owner TBC) covers chropod Education + chropod People).
 
 ### 5.1 The 13 personas — full mapping
 
@@ -287,8 +287,8 @@ Quintuple's 13 personas form the functional taxonomy. Every role maps to exactly
 | **masterpod** | Strategy & Orchestration | Anand Ganesan | — | — | — | — | n/a |
 | **salespod + cmopod** | Business / Revenue / Growth | Founder (interim) (current CBO scope) | — | (future Sales Lead at 15 clients) | — | — | 15 paying clients milestone |
 | **ctopod** | Engineering & Technology | — | (future Chief Engineering Architect post-Series A, OR Mano elevation) | Manoprathaban S | (future Senior Engineers at 10+ clients) | Hemalatha T, Hariharan Rajesh, +incoming interns | 10 paying clients |
-| **chropod** | People & Education | — | Sharmila *(dual scope: Education vertical primary + People function oversight)* | (future People Lead post first non-Academy hire) | (future) | William A, Subasri, +incoming education interns | First non-Academy hire triggers HR Lead need |
-| **pmopod** | Program Management | — | — | (future Program Architect at multi-vertical scale) | William A (Academy slice, post-promotion) | — | Pharma OS Tenant 1 onboarding |
+| **chropod** | People & Education | — | Owner TBC *(dual scope: Education vertical primary + People function oversight)* | (future People Lead post first non-Academy hire) | (future) | +incoming education interns | First non-Academy hire triggers HR Lead need |
+| **pmopod** | Program Management | — | — | (future Program Architect at multi-vertical scale) | — | — | Pharma OS Tenant 1 onboarding |
 | **cfopod** | Finance & Capital | — | (future Finance Architect at 25 clients) | — | — | — | 25 paying clients milestone |
 | **legalpod** | Legal & Compliance | — | (future Governance Architect post-Series A) | — | — | — | Series A close |
 | **researchpod** | Research & Intelligence | — | (future Intelligence Architect — first hire: Edu OS Researcher) | — | — | — | SIASC MoU activated |
@@ -333,7 +333,7 @@ State at lock date (May 17, 2026). Every named person, current role, layer, pers
 | Name | Designation | Persona Track | Reports To | Notes |
 |---|---|---|---|---|
 
-> **Correction note (2026-08-21):** Sharmila (Director — Education & People) row removed. The engagement was pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. L2 Architect layer now vacant below Founder pending re-hire. POSH ICC references naming her as Presiding Officer were erroneous canon — the ICC was never validly constituted (no external member was ever onboarded); this is a live statutory exposure tracked in §6 Open Items and the Compliance flags. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> **Correction note (2026-08-21):** Director — Education & People (L2) row removed. The engagement was pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. L2 Architect layer now vacant below Founder pending re-hire. POSH ICC references naming the role as Presiding Officer were erroneous canon — the ICC was never validly constituted (no external member was ever onboarded); this is a live statutory exposure tracked in §6 Open Items and the Compliance flags. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 6.3 Builders Layer (L3)
 
@@ -345,7 +345,7 @@ State at lock date (May 17, 2026). Every named person, current role, layer, pers
 
 | Name | Designation | Persona Track | Reports To | Notes |
 |---|---|---|---|---|
-| *(empty)* | — | — | — | L4 is currently vacant. First fill expected post 10-client milestone when first senior engineering hire is brought in. William A may convert from L5.2 to L4 (Education Operations Specialist) at 18–24 months post-confirmation. |
+| *(empty)* | — | — | — | L4 is currently vacant. First fill expected post 10-client milestone when first senior engineering hire is brought in. |
 
 ### 6.5 Scholars Layer (L5)
 
@@ -354,26 +354,26 @@ State at lock date (May 17, 2026). Every named person, current role, layer, pers
 | Hemalatha T | Junior Engineer | L5.2 *(post-promotion)* | ctopod | Engineering Architect (Mano) | Joined October 2025 as Engineering Intern; promoted to Junior Engineer post-probation. Part of Distributor OS build team. **Academy catch-up:** L5 full pacing (75–100 hours, blended over 8 weeks via internal platform). Mandatory completion by Q3 2026. **Notice period: 30 days (post-probation).** |
 | Hariharan Rajesh | Engineering Intern → Junior Engineer | L5.1 → L5.2 *(in transition, matches Hema's pattern)* | ctopod | Engineering Architect (Mano) | Joined February 2026 as Engineering Intern. Probation passage in progress. Promotion to Junior Engineer (L5.2) imminent. **Academy induction:** L5 full pacing (75–100 hours, intensive front-loaded). Completion required for L5.1 → L5.2 promotion confirmation. **Notice period: 15 days (probation) / 30 days (post-promotion).** |
 
-> **Correction note (2026-08-21):** William A and Subasri rows removed. Their engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> **Correction note (2026-08-21):** Two L5 Scholar rows removed. Those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed; this is a factual correction of erroneous canon, not a personnel exit. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ### 6.6 Incoming hires (next 90 days)
 
 | Layer | Count | Designation | Persona Track | Reports To |
 |---|---|---|---|---|
 | L5.1 | 2–3 | Engineering Interns | ctopod | Engineering Architect (Mano) |
-| L5.1 | 2–3 | Education Interns | chropod (Academy slice) | Director — Education & People (Sharmila) |
+| L5.1 | 2–3 | Education Interns | chropod (Academy slice) | Director — Education & People (Owner TBC) |
 
 ### 6.7 Three vault canon updates triggered by this manifest
 
 The following downstream documents reference earlier role-state assumptions and must be reconciled with this blueprint:
 
-1. **WS-TC-00 Trainer Certification Programme, Section 12** — William referenced as "the founding case study for the trainer pipeline" with engineering trajectory. This is incorrect at lock date. William is Academy operations, not engineering pipeline. Section 12 must be rewritten to reflect: (a) William as Academy alumnus → Academy operations prototype; (b) the engineering pipeline narrative is forward-looking — first proof point comes from a Builder Cohort engineering conversion that has not yet occurred.
+1. **WS-TC-00 Trainer Certification Programme, Section 12** — a pre-governance individual was referenced as "the founding case study for the trainer pipeline" with engineering trajectory. This is incorrect at lock date. That individual was Academy operations, not engineering pipeline. Section 12 must be rewritten to reflect: (a) an Academy alumnus → Academy operations prototype; (b) the engineering pipeline narrative is forward-looking — first proof point comes from a Builder Cohort engineering conversion that has not yet occurred.
 
-2. **Series A IR Narrative — Academy Vertical, Section 2 Output 2 (Talent Pipeline)** — The argument currently leverages William as the engineering pipeline proof. Reframe to: William proves the Academy → Quintuple full-time conversion model (in Education function). Engineering conversions are the next gate, expected from Builder Cohort outcomes.
+2. **Series A IR Narrative — Academy Vertical, Section 2 Output 2 (Talent Pipeline)** — The argument currently leverages a pre-governance individual as the engineering pipeline proof. Reframe to: that individual proves the Academy → Quintuple full-time conversion model (in Education function). Engineering conversions are the next gate, expected from Builder Cohort outcomes.
 
-3. **SIASC Pitch Deck, Slide 9 — The SIASC Connection** — The emotional anchor still works. The framing needs adjustment from "William A → Quintuple engineer" to "William A → Quintuple Academy team — the first alumnus to convert from SIASC to a full-time Quintuple role." The investor-narrative-grade fact remains: *the Academy produces full-time Quintuple hires*. The vertical of the first proof point shifts from engineering to Academy operations.
+3. **SIASC Pitch Deck, Slide 9 — The SIASC Connection** — The emotional anchor still works. The framing needs adjustment from "individual → Quintuple engineer" to "individual → Quintuple Academy team — the first alumnus to convert from SIASC to a full-time Quintuple role." The investor-narrative-grade fact remains: *the Academy produces full-time Quintuple hires*. The vertical of the first proof point shifts from engineering to Academy operations.
 
-4. **William A references (WS-TC-00 §12, Series A IR Narrative §2, SIASC Pitch Deck Slide 9) — MOOT as narrative-reframe (2026-08-21).** The William proof point itself is invalid — the engagement was pre-governance verbal only and is being removed from canon entirely. These references are routed to masterpod as **narrative-removal**, not data-correction or reframing. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+4. **Pre-governance individual references (WS-TC-00 §12, Series A IR Narrative §2, SIASC Pitch Deck Slide 9) — MOOT as narrative-reframe (2026-08-21).** That proof point itself is invalid — the engagement was pre-governance verbal only and is being removed from canon entirely. These references are routed to masterpod as **narrative-removal**, not data-correction or reframing. See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 ---
 
@@ -386,7 +386,7 @@ Hires unlock at milestones, not at calendar dates. Each row defines: trigger mil
 | Trigger | Layer | Role | Persona Track | Reports To | Rationale |
 |---|---|---|---|---|---|
 | Current | L1 | Founder (interim) — CBO scope | salespod + cmopod | Founder | Commercial function held interim by Founder at lock date (roster correction 2026-08-21) |
-| Current | L2 | Director — Education & People (Sharmila) | chropod | Founder | Academy vertical execution; SIASC MoU signing gate |
+| Current | L2 | Director — Education & People (Owner TBC) | chropod | Founder | Academy vertical execution; SIASC MoU signing gate |
 | SIASC MoU signed | L5.1 | 2–3 Education Operations Interns | chropod (Academy slice) | Director — Education & People | Academy delivery support during SIASC Year 1 build-out |
 | Current | L5.1 | 2–3 Engineering Interns | ctopod | Engineering Architect | Engineering team scaling for parallel Distributor OS + MindFleet-for-Quintuple internal build |
 
@@ -411,9 +411,9 @@ Hires unlock at milestones, not at calendar dates. Each row defines: trigger mil
 | SIASC MoU activated | L4 | Edu OS Researcher *(distinct from Academy delivery — operationally separated)* | researchpod | Founder (oversight) | Per Academy vault — Edu OS reconnaissance methodology; embedded in SIASC operations for 12-month thesis |
 | Pre-launch (June 2026) | L4 | First Profile A Certified Trainer (1) | chropod (Academy slice) | Director — Education & People | Tier 1 delivery support for SIASC Year 1 launch |
 | Per Trainer Certification ramp | L4 | Profile A/B/C Certified Trainers (target 10–15 by Year 1 end) | chropod (Academy slice) | Director — Education & People | Direct payroll only (TNSDC sub-vendor prohibition); per WS-TC-00 specification |
-| Academy expands to 3+ colleges | L3 | Trainer Pipeline Lead | chropod (Academy slice) | Director — Education & People | Sharmila delegates trainer recruitment as Academy operational complexity scales |
+| Academy expands to 3+ colleges | L3 | Trainer Pipeline Lead | chropod (Academy slice) | Director — Education & People | Trainer recruitment delegated as Academy operational complexity scales |
 | Academy expands to 5+ colleges | L3 | College Partnership Lead | chropod (Academy slice) | Director — Education & People | Multi-college relationship management exceeds single-person bandwidth |
-| First non-Academy People hire | L3 | People Lead *(triggers Sharmila dual-hat split decision)* | chropod (People function) | Director — Education & People (transitional) → Founder (post-split) | Per §6.2 open item — split decision activation |
+| First non-Academy People hire | L3 | People Lead *(triggers People-function dual-hat split decision)* | chropod (People function) | Director — Education & People (transitional) → Founder (post-split) | Per §6.2 open item — split decision activation |
 
 ### 7.4 New vertical activation hires
 
@@ -501,7 +501,7 @@ The principle holds across all twelve future verticals: *we hire slowly and with
 | Offer process | Founder-issued offer letters; template inconsistent. |
 | Candidate experience standards | Undefined. |
 | Recruitment partner relationships | None at lock date. mDNA is a GTM partner, not a recruitment partner. |
-| BGV vendor | None — performed ad-hoc by Founder + Sharmila. |
+| BGV vendor | None — performed ad-hoc by Founder. |
 | Employer branding | Implicit through Founder LinkedIn presence; no formal employer-brand strategy. |
 
 ### 9.3 Sourcing strategy
@@ -510,24 +510,24 @@ Quintuple's primary sourcing channels for the next 18–24 months, in priority o
 
 | Channel | Use Case | Owner |
 |---|---|---|
-| **MindFleet Academy talent pipeline** | L5 hires from Builder Cohort, Tier 2 graduates, trainer pool — strongest signal because candidates are pre-qualified through the Academy curriculum and have demonstrated capability under Quintuple's own evaluation | Director — Education & People (Sharmila) |
+| **MindFleet Academy talent pipeline** | L5 hires from Builder Cohort, Tier 2 graduates, trainer pool — strongest signal because candidates are pre-qualified through the Academy curriculum and have demonstrated capability under Quintuple's own evaluation | Director — Education & People (Owner TBC) |
 | **Founder LinkedIn outreach** | L2, L3 strategic hires; founder-grade individuals; specialised expertise hires | Founder |
-| **Organic referrals from existing team** | All layers; cultural-fit-strong because existing team vouches; referral bonus structure to be defined | Hiring manager + Sharmila |
+| **Organic referrals from existing team** | All layers; cultural-fit-strong because existing team vouches; referral bonus structure to be defined | Hiring manager + Owner TBC |
 | **MYLK Factory and partner network referrals** | L3, L4 hires with domain expertise (distribution, FMCG operations, regulated workflows) | Founder |
 | **Mid-tier recruitment partners** | L2 senior hires when internal pipeline is insufficient; activated post-Series A | Director — Education & People |
-| **Naukri / Internshala / specialised job boards** | L5 intern hires when Academy pipeline is insufficient; mass-applicant channels with structured filtering | Subasri (operational) + Sharmila (oversight) |
+| **Naukri / Internshala / specialised job boards** | L5 intern hires when Academy pipeline is insufficient; mass-applicant channels with structured filtering | Owner TBC |
 | **Campus placements (selective)** | L5 hires from anchor partner institutions (SIASC first; subsequent Academy partner colleges) | Director — Education & People |
 
 **Channel discipline:** No mass-cold-sourcing through expensive recruitment partners until Series A close. The MindFleet Academy pipeline is the primary structural moat against generic hiring market dependency.
 
 ### 9.4 Screening process — three-stage filter
 
-Every external applicant passes through three sequential screening stages before any interview is conducted. The filter is owned by HR (Subasri operationally, Sharmila oversight); the gate-decisions are made by the hiring manager.
+Every external applicant passes through three sequential screening stages before any interview is conducted. The filter is owned by HR (Owner TBC); the gate-decisions are made by the hiring manager.
 
 | Stage | Filter | Pass Criteria | Time Budget |
 |---|---|---|---|
 | **Stage 1 — Resume Screen** | Application/resume reviewed against role JD persona-track requirements | Minimum qualifications met; experience aligned with target layer per §4; no red flags (job-hopping, unexplained gaps, misrepresentation indicators) | 5 minutes per applicant |
-| **Stage 2 — Initial Conversation (15 min)** | Phone or video call with Subasri or Sharmila | Communication competence; basic understanding of Quintuple's domain; genuine interest (not application-spam pattern); availability and salary expectation alignment | 15 minutes per candidate |
+| **Stage 2 — Initial Conversation (15 min)** | Phone or video call with Owner TBC | Communication competence; basic understanding of Quintuple's domain; genuine interest (not application-spam pattern); availability and salary expectation alignment | 15 minutes per candidate |
 | **Stage 3 — Capability Pre-Assessment** | Role-specific take-home task OR live exercise (varies by layer and persona track) | Demonstrates capability appropriate to target layer; quality of submission; communication around the work | Async (24–72 hours candidate time); 30 min review time |
 
 Only candidates who pass all three stages are routed to formal interview.
@@ -538,8 +538,8 @@ Interview structure varies by layer. The principle: *more interviews for more se
 
 | Layer | Number of Interview Rounds | Panel Composition | Duration | Decision Authority |
 |---|---|---|---|---|
-| **L5 Intern** | 2 rounds | Round 1: Hiring manager (L3 or L4) — technical/operational fit. Round 2: Founder OR Sharmila (Director — Education & People) — culture and identity fit | 45 min × 2 | Founder OR Director — Education & People |
-| **L5 Junior (direct entry)** | 2 rounds | Round 1: Hiring manager + one peer. Round 2: Founder OR Sharmila — culture and identity fit | 60 min × 2 | Founder OR Director — Education & People |
+| **L5 Intern** | 2 rounds | Round 1: Hiring manager (L3 or L4) — technical/operational fit. Round 2: Founder OR Director — Education & People (Owner TBC) — culture and identity fit | 45 min × 2 | Founder OR Director — Education & People |
+| **L5 Junior (direct entry)** | 2 rounds | Round 1: Hiring manager + one peer. Round 2: Founder OR Director — Education & People (Owner TBC) — culture and identity fit | 60 min × 2 | Founder OR Director — Education & People |
 | **L4 Practitioner** | 3 rounds | Round 1: Hiring manager. Round 2: Two-peer technical panel. Round 3: Founder + Director — Education & People | 60 min × 3 | Founder + Director — Education & People (joint) |
 | **L3 Builder** | 4 rounds | Round 1: Hiring manager (L2 Architect). Round 2: Three-peer technical panel. Round 3: Cross-vertical L3 peer (for breadth assessment). Round 4: Founder + Co-Founder + Director — Education & People | 60–75 min each | Founder (final); Co-Founder + Director — Education & People (joint recommendation) |
 | **L2 Architect** | 5 rounds | Round 1: Founder strategic alignment. Round 2: Co-Founder commercial alignment. Round 3: Existing L2 peer panel (where exists). Round 4: Cross-functional stakeholder panel. Round 5: Board observer or external advisor (where appointed) | 75–90 min each | Founder + Co-Founder joint authority; Board consultation for cap-table-affecting hires |
@@ -567,8 +567,8 @@ After interview panel recommendation:
 | Internal offer recommendation (hiring panel → Founder for L4+) | Hiring panel | Within 48 hours of final interview |
 | Founder/Co-Founder approval (sign-off on compensation band, layer placement, persona track) | Founder | Within 24 hours of recommendation |
 | Verbal offer extended to candidate | Hiring manager OR Founder (for L2+) | Within 24 hours of approval |
-| Written offer letter drafted (using approved template per layer) | Subasri (operational) + Sharmila (review) | Within 48 hours of verbal acceptance |
-| Offer letter shared with candidate | Sharmila | Same day as drafting |
+| Written offer letter drafted (using approved template per layer) | Owner TBC | Within 48 hours of verbal acceptance |
+| Offer letter shared with candidate | Owner TBC | Same day as drafting |
 | Candidate decision window | Candidate | Standard 5 working days; longer for L2+ negotiations |
 | Offer acceptance and joining date confirmation | Candidate → HR | At end of decision window |
 
@@ -595,7 +595,7 @@ Quintuple's hiring process represents the company to every candidate. The standa
 | L4 Practitioner | Standard BGV | 2+ references |
 | L5 (any grade) | Basic BGV (education verification, identity verification, criminal record check) | 1+ reference; for L5 freshers, faculty or internship-supervisor reference acceptable |
 
-**BGV vendor:** External vendor to be onboarded as part of HR Operations Handbook authoring (see §16). Until then, BGV is conducted ad-hoc by Sharmila with Founder oversight.
+**BGV vendor:** External vendor to be onboarded as part of HR Operations Handbook authoring (see §16). Until then, BGV is conducted ad-hoc by Owner TBC with Founder oversight.
 
 ### 9.10 Gates for deep-dive child documents
 
@@ -628,9 +628,7 @@ The decision for an L2 Architect hire to enter Track A (equity/revenue share) or
 - Recruitment leverage required to attract the candidate
 - Capital efficiency at the hiring milestone
 - Precedent risk relative to existing L2 holders
-
-Current Track A L2 participants (as of May 17, 2026):
-- **Sharmila** — Director — Education & People — Track A via Revenue Share (5% Academy collections, no equity); locked per Sharmila Employment Agreement v1.1 §3.2
+Current Track A L2 participants (as of May 17, 2026): none.
 
 Future L2 hires will be Track A or Track B by Founder decision at hiring. No L2 hire enters Track A by default. This is intentional: it preserves maximum Founder discretion at every L2 hiring event without committing to a rule-based precedent.
 
@@ -651,7 +649,6 @@ Until ESOP activation, Track B employees are salary-only.
 | Layer | Person | Track | Compensation Structure | Status |
 |---|---|---|---|---|
 | L1 | Anand Ganesan | A | Salary deferred (founder); equity 95.00% | Locked |
-| L2 | Sharmila | A | ₹60,000/month fixed + 5% Academy revenue share; no equity (Year 1); **6-month notice (per v1.1 draft)** | Locked per Sharmila Employment Agreement v1.1 (draft, open for revision) |
 | L3 | Manoprathaban S | B | Current contract terms to be referenced in Compensation Architecture document; future ESOP eligible | Pending review |
 | L4 | (vacant) | B | TBD; future ESOP eligible | Pending |
 | L5 | Interns | B | Stipend bands TBD; legacy framework referenced ₹12–15K/month; revise per current market; not ESOP eligible during L5.1 probation; ESOP eligibility on L5.1 → L5.2 confirmation | Pending |
@@ -663,7 +660,7 @@ Until ESOP activation, Track B employees are salary-only.
 2. **ESOP plan documentation.** Pool size, vesting schedule details, exercise window, treatment on exit (Good Leaver / Bad Leaver), Board-approval process.
 3. **Equity vesting standardisation.** Co-Founder Agreement v2.1 specifies 36-month vesting with 12-month cliff. Future ESOP recommended at 48-month vesting with 12-month cliff. Founder + Co-Founder to confirm split.
 4. **Benefits architecture.** Health insurance, life insurance, learning budget, equipment allowance, leave policy. Defined in Compensation Architecture document.
-5. **Sharmila's Track A precedent and future split decision.** When the first non-Academy L2 hire happens, decide whether Sharmila's Track A revenue share is preserved or restructured. Per §6.2 open item.
+5. **Track A precedent and future split decision.** When the first non-Academy L2 hire happens, decide the Track A revenue-share precedent (preserved or restructured). Per §6.2 open item.
 
 ### 10.6 Compensation Architecture document — to be authored
 
@@ -745,12 +742,12 @@ No hire enters Quintuple without these gates closed:
 
 | Activity | Owner | Output |
 |---|---|---|
-| Offer acceptance | HR (Subasri under Sharmila) | Signed offer letter |
+| Offer acceptance | HR (Owner TBC) | Signed offer letter |
 | Document collection (PAN, Aadhaar, address proof, education certificates, prior employment records) | HR | Complete personnel file |
 | Background verification (BGV) | HR + external vendor | BGV clearance report |
 | Reference checks (minimum 2 for L3+; minimum 1 for L4/L5) | Hiring manager + HR | Reference summary |
 | Equipment provisioning | IT (under Mano for now) | Equipment ready by Day 0 |
-| Account creation (email, vault access per layer, internal tools) | IT + Sharmila for vault access | Accounts live on Day 1 |
+| Account creation (email, vault access per layer, internal tools) | IT + Owner TBC for vault access | Accounts live on Day 1 |
 | Welcome pack distribution | HR | Welcome pack delivered |
 
 ### 12.4 Phase 2 — MindFleet Academy Universal Induction *(locked v1.1)*
@@ -779,7 +776,7 @@ Delivered via the **MindFleet Academy Platform** — a lightweight web-based lea
 - Progress tracking
 - Completion certification
 
-Operational ownership: Sharmila (content + learner support); Subasri (operational coordination); Engineering function (platform build + maintenance).
+Operational ownership: Owner TBC (content + learner support; operational coordination); Engineering function (platform build + maintenance).
 
 #### 12.4.3 Layer-specific pacing
 
@@ -811,12 +808,9 @@ The Academy induction rule applies retrospectively to **existing team members** 
 
 | Person | Pacing | Target completion |
 |---|---|---|
-| Sharmila | L2 senior-grade compressed (40–60 hrs blended) | By end of her 3-month probation |
 | Mano | L3 mid-career (60–80 hrs blended at 5–8 hrs/week over 12–16 weeks) | Q3 2026 |
 | Hemalatha T | L5 full pacing (75–100 hrs blended over 8 weeks) | Q3 2026 |
 | Hariharan Rajesh | L5 full pacing (75–100 hrs intensive front-loaded as part of his current probation transition) | Before L5.1 → L5.2 promotion |
-| William A | L5 full pacing (75–100 hrs intensive — naturally aligned with his Academy-ops role) | Before L5.1 → L5.2 promotion |
-| Subasri | L5 full pacing (75–100 hrs intensive) | Before L5.1 → L5.2 promotion |
 
 The Founder, as canonical author of the curriculum, is exempt from completion as a learner.
 
@@ -843,13 +837,13 @@ Three variants of the structured 3-month L5 curriculum:
 - Weeks 9–12: First mid-complexity feature shipped solo; probation review at end of Week 12
 
 **Education Scholar (chropod / Academy track):**
-- Week 1: Quintuple identity, vault orientation, MindFleet platform walkthrough (high-level), Academy vault deep-dive (with Sharmila)
+- Week 1: Quintuple identity, vault orientation, MindFleet platform walkthrough (high-level), Academy vault deep-dive (with Owner TBC)
 - Weeks 2–4: First Academy operational task ownership (logistics, scheduling, or college SPOC support)
 - Weeks 5–8: First session observed delivery support (trainer-track) OR first capstone defence coordination (operations-track)
 - Weeks 9–12: First independent operational artefact owned end-to-end; probation review at end of Week 12
 
-**People Scholar (chropod / People function — Subasri's track):**
-- Week 1: Quintuple identity, vault orientation, HR architecture walkthrough (this Blueprint), legal template orientation (with Sharmila)
+**People Scholar (chropod / People function):**
+- Week 1: Quintuple identity, vault orientation, HR architecture walkthrough (this Blueprint), legal template orientation (with Owner TBC)
 - Weeks 2–4: First HR process ownership (onboarding documentation, attendance tracking, vendor management)
 - Weeks 5–8: First cross-vertical HR support task
 - Weeks 9–12: First HR operational artefact owned end-to-end; probation review at end of Week 12
@@ -860,7 +854,7 @@ At end of 3 months (every layer, every hire):
 
 | Outcome | Conditions | Action |
 |---|---|---|
-| **Pass** | Probation goals met; capability demonstrated; **Academy module completed**; manager + Director — Education & People (Sharmila) both approve | Full-time confirmation; designation change if L5.1 → L5.2; offer letter / employment agreement confirms permanent status |
+| **Pass** | Probation goals met; capability demonstrated; **Academy module completed**; manager + Director — Education & People (Owner TBC) both approve | Full-time confirmation; designation change if L5.1 → L5.2; offer letter / employment agreement confirms permanent status |
 | **Extension** | Capability emerging but probation goals or Academy completion not fully achieved; high-conviction continuation | Probation extended by 2 months maximum; new goals + Academy completion plan documented; final review at end of extension |
 | **Exit** | Probation goals materially unmet OR Academy module materially incomplete OR capability gap not closeable in extension OR conduct concerns | 15-day notice for L5 / per relevant agreement for L2-L4 — see §12 |
 
@@ -897,7 +891,7 @@ Quintuple's L&D philosophy:
 | Element | Status |
 |---|---|
 | Capability frameworks per persona track | Not authored; placeholder. To be drafted as Persona Charter Level 2 children |
-| Mentorship pairings | Ad-hoc. Mano mentors Hema and Hari. Sharmila mentors Subasri and (incoming) William. No formal documentation. |
+| Mentorship pairings | Ad-hoc. Mano mentors Hema and Hari. No formal documentation. |
 | External certification policy | None. |
 | Learning budget per layer | Undefined. Legacy framework referenced ad-hoc; not codified. |
 | Internal mobility | Not formally enabled; no precedent set. |
@@ -923,13 +917,13 @@ Equivalent ladders for **chropod** (People & Education), **salespod + cmopod** (
 
 | Mentee Layer | Mentor Layer | Cadence | Documentation |
 |---|---|---|---|
-| L5 Scholar | L3 Builder or L4 Practitioner | Bi-weekly 1:1 (30–45 min) | Mentorship plan in HR record; quarterly review by Sharmila |
+| L5 Scholar | L3 Builder or L4 Practitioner | Bi-weekly 1:1 (30–45 min) | Mentorship plan in HR record; quarterly review by Owner TBC |
 | L4 Practitioner | L2 Architect or L3 Builder | Monthly 1:1 (60 min) | Mentorship plan in HR record |
 | L3 Builder | L2 Architect or Founder | Monthly 1:1 (60 min) | Documented in quarterly check-in |
 | L2 Architect | Founder OR external advisor | Monthly strategic conversation; Quarterly board-style review | Documented in quarterly review |
 | L1 Co-Founder | Founder OR external advisor / board | Weekly or bi-weekly strategic alignment | Documented in board materials |
 
-**Mentorship pairings are revisited quarterly.** Sharmila owns the mentorship pairing matrix and surfaces gaps to the Founder.
+**Mentorship pairings are revisited quarterly.** Owner TBC owns the mentorship pairing matrix and surfaces gaps to the Founder.
 
 ### 13.5 External certification policy
 
@@ -939,9 +933,9 @@ External certifications relevant to the employee's persona track are funded by Q
 |---|---|---|
 | L1 Founders | Unlimited (founder-discretionary) | Self / mutual |
 | L2 Architects | ₹1,00,000 | Founder |
-| L3 Builders | ₹60,000 | L2 Architect + Sharmila |
-| L4 Practitioners | ₹40,000 | L3 Builder + Sharmila |
-| L5 Scholars (L5.2) | ₹25,000 | Reporting manager + Sharmila |
+| L3 Builders | ₹60,000 | L2 Architect + Owner TBC |
+| L4 Practitioners | ₹40,000 | L3 Builder + Owner TBC |
+| L5 Scholars (L5.2) | ₹25,000 | Reporting manager + Owner TBC |
 | L5 Scholars (L5.1, probation) | Not eligible until L5.2 confirmation | n/a |
 
 **Eligible expense categories:** Cloud certifications (AWS, Azure, GCP), AI/ML certifications, Governance certifications (ISO 27001, ISACA, CIPP), Project Management certifications (PMP, Agile certifications), Books and learning resources, Subscription to relevant journals/platforms, Conference attendance (with Founder approval for international travel).
@@ -956,11 +950,11 @@ Employees can request a cross-persona-track transfer at promotion gates (L5.2 �
 
 | Step | Owner | Outcome |
 |---|---|---|
-| Employee submits internal mobility request to current manager + Sharmila | Employee | Initiates conversation |
+| Employee submits internal mobility request to current manager + Owner TBC | Employee | Initiates conversation |
 | Current manager assesses readiness and transition impact | Current manager | Recommendation document |
 | Target persona track L2 Architect interviews employee for fit | Target L2 | Fit assessment |
 | Founder reviews recommendation; cross-vertical capacity check | Founder | Decision |
-| If approved: 30-day transition plan authored; current responsibilities transitioned | Both managers + Sharmila | Transition plan |
+| If approved: 30-day transition plan authored; current responsibilities transitioned | Both managers + Owner TBC | Transition plan |
 | Move effective at transition plan completion | HR record updated | Persona track updated in HR record |
 
 Internal mobility is encouraged where it serves both the employee's growth and Quintuple's capacity. It is not encouraged for retention-only purposes — performance issues should not be solved by lateral moves.
@@ -1004,7 +998,7 @@ Every employee exit falls into exactly one category. Each category triggers a di
 | Layer | Notice Period (post-confirmation) | Notice Period (probation) | Reference |
 |---|---|---|---|
 | **L1 Founders** | **6 months** | 90 days (per Co-Founder Agreement v2.1 §4.2 commercial deliverables review) | Co-Founder Agreement v2.1 §8.3 (draft) |
-| **L2 Architects — Track A (revenue/equity)** | **6 months** | 15 days | Per agreement (e.g., Sharmila v1.1 §12.1, 12.2 — draft) |
+| **L2 Architects — Track A (revenue/equity)** | **6 months** | 15 days | Per agreement (draft) |
 | **L2 Architects — Track B (salary + future ESOP)** | 90 days | 15 days | Per offer letter at hire |
 | **L3 Builders** | 60 days | 15 days | Per offer letter at hire |
 | **L4 Practitioners** | 30 days | 15 days | Per offer letter at hire |
@@ -1025,7 +1019,7 @@ Every employee exit falls into exactly one category. Each category triggers a di
 
 | Layer Receiving PIP | Initiation Authority |
 |---|---|
-| L5 | Reporting manager + Director — Education & People (Sharmila) joint approval |
+| L5 | Reporting manager + Director — Education & People (Owner TBC) joint approval |
 | L4 | Reporting L3 Builder + L2 Architect joint approval |
 | L3 | Reporting L2 Architect + Founder joint approval |
 | L2 (Track B) | Founder + Director — Education & People joint approval |
@@ -1040,7 +1034,7 @@ Every employee exit falls into exactly one category. Each category triggers a di
 
 **Documentation requirements:**
 
-1. Every PIP requires a written Performance Improvement Plan signed by employee + manager + Sharmila at the start of each level
+1. Every PIP requires a written Performance Improvement Plan signed by employee + manager + Owner TBC at the start of each level
 2. Goals must be quantifiable, time-bound, and tied to specific KRAs from the employee's role charter
 3. Every check-in is documented in HR record with attendance, agreed actions, and progress assessment
 4. Termination after PIP Level 3 failure requires Founder written approval and detailed exit documentation
@@ -1059,7 +1053,7 @@ For gross misconduct, fraud, IP breach, criminal conduct, or other conduct-based
 
 | Layer Receiving DAP | Initiation Authority |
 |---|---|
-| L3, L4, L5 | Director — Education & People (Sharmila) + Founder joint approval |
+| L3, L4, L5 | Director — Education & People (Owner TBC) + Founder joint approval |
 | L2 | Founder |
 | L1 | Board only |
 
@@ -1079,16 +1073,16 @@ For gross misconduct, fraud, IP breach, criminal conduct, or other conduct-based
 
 Every exiting employee, regardless of category, completes the following exit protocol:
 
-1. **Knowledge transfer.** Structured handover to nominated successor or reporting manager. Documented handover plan signed off by exiting employee + manager + Sharmila before last working day.
-2. **Vault access revocation.** Immediate at notice acceptance for Category 2 (Termination for cause); end-of-notice-period for Category 1 (Resignation) and Category 3 (Mutual separation). Verified by Sharmila + IT.
+1. **Knowledge transfer.** Structured handover to nominated successor or reporting manager. Documented handover plan signed off by exiting employee + manager + Owner TBC before last working day.
+2. **Vault access revocation.** Immediate at notice acceptance for Category 2 (Termination for cause); end-of-notice-period for Category 1 (Resignation) and Category 3 (Mutual separation). Verified by Owner TBC + IT.
 3. **IP return.** All Company property, documents, devices, and Confidential Information returned within 5 working days of last working day. Written confirmation signed by exiting employee.
 4. **Equipment return.** Laptop, monitor, peripherals, ID cards, any other equipment.
 5. **Confidentiality continuation.** General Confidential Information: 3 years post-exit. Trade secrets and canonical IP (MindFleet architecture, Academy curriculum, AI governance frameworks): perpetual.
 6. **Non-compete continuation.** Per layer-specific provisions in relevant employment agreement. Default: 12 months for L2+; 9 months for trainers; layer-specific for L3 and below.
 7. **Non-solicitation continuation.** 12 months post-exit minimum. Per employment agreement.
-8. **Final settlement.** Salary up to last working day, leave encashment as per applicable law, revenue share where applicable (e.g., Sharmila Track A 90-day trailing window per v1.1 §3.2.6), reimbursable expenses. Paid within 30 days of last working day.
+8. **Final settlement.** Salary up to last working day, leave encashment as per applicable law, revenue share where applicable (e.g., Track A 90-day trailing window per the relevant agreement), reimbursable expenses. Paid within 30 days of last working day.
 9. **Equity treatment.** Per Good Leaver / Bad Leaver provisions in relevant agreement (applies to L1 and L2 Track A only; Track B has no equity at exit until ESOP activation).
-10. **Mandatory exit interview.** Captured in HR record. Conducted by Sharmila (or, for Sharmila's own exit if ever, by Founder). For Academy vertical exits, exit interview also captures Edu OS reconnaissance insights and Academy operational learnings.
+10. **Mandatory exit interview.** Captured in HR record. Conducted by Owner TBC (or, in the interim, by the Founder). For Academy vertical exits, exit interview also captures Edu OS reconnaissance insights and Academy operational learnings.
 11. **References & post-exit obligations.** Company provides standard reference letter for Good Leavers. No reference for Bad Leavers (terminated for cause).
 
 ### 14.6 Termination for cause — Company-initiated
@@ -1103,10 +1097,10 @@ The Company may terminate employment immediately and without notice for the foll
 (f) Any act bringing the Company into disrepute
 
 **Process for cause termination:**
-1. Documented evidence of cause assembled by Sharmila + Founder
+1. Documented evidence of cause assembled by Owner TBC + Founder
 2. Written notice issued to employee citing specific cause
 3. Vault access revoked immediately upon notice
-4. Compressed handover (24–72 hours) supervised by Sharmila
+4. Compressed handover (24–72 hours) supervised by Owner TBC
 5. Final settlement processed within 30 days; equity treatment per Bad Leaver provisions
 6. No reference letter
 
@@ -1147,14 +1141,14 @@ For a standard L3 resignation (60-day notice, Good Leaver):
 
 | Day | Activity | Owner |
 |---|---|---|
-| Day 0 | Resignation notice received | Employee → Reporting manager + Sharmila |
-| Day 0–3 | Acceptance acknowledgement; handover plan drafted | Reporting manager + Sharmila |
-| Day 3–7 | Handover plan signed; successor nominated (or external interim) | Manager + Sharmila + Founder |
+| Day 0 | Resignation notice received | Employee → Reporting manager + Owner TBC |
+| Day 0–3 | Acceptance acknowledgement; handover plan drafted | Reporting manager + Owner TBC |
+| Day 3–7 | Handover plan signed; successor nominated (or external interim) | Manager + Owner TBC + Founder |
 | Day 7–55 | Active handover execution; reduced new commitments | Employee |
-| Day 30 | Mid-notice check-in; garden leave decision if applicable | Manager + Sharmila |
-| Day 55–60 | Final handover completion; equipment return; vault access revocation scheduled | Sharmila + IT |
-| Day 60 | Last working day; exit interview; vault access revoked | Sharmila |
-| Day 60–90 | Final settlement processing | Finance (under Founder until cfopod hire) + Sharmila |
+| Day 30 | Mid-notice check-in; garden leave decision if applicable | Manager + Owner TBC |
+| Day 55–60 | Final handover completion; equipment return; vault access revocation scheduled | Owner TBC + IT |
+| Day 60 | Last working day; exit interview; vault access revoked | Owner TBC |
+| Day 60–90 | Final settlement processing | Finance (under Founder until cfopod hire) + Owner TBC |
 
 ---
 
@@ -1173,7 +1167,7 @@ The conduct framework exists not just for compliance — though compliance is no
 | Code of Conduct document | Not yet authored. Implied through Founder direction. Codified in v1.2 §15.4 and full child document. |
 | POSH Policy document | Not yet authored. Required by Sexual Harassment Act 2013. Codified in v1.2 §15.5 and full child document. |
 | Internal Complaints Committee (ICC) | Not constituted. Composition locked in v1.2 §15.5.2; constitution required within 30 days of Blueprint lock. |
-| Grievance redressal mechanism | Ad-hoc; Founder + Sharmila. Codified in v1.2 §15.6. |
+| Grievance redressal mechanism | Ad-hoc; Founder + Owner TBC. Codified in v1.2 §15.6. |
 | Conflict resolution protocol | Not formalised. Codified in v1.2 §15.7. |
 
 ### 15.3 Code of Conduct — prescriptive approach
@@ -1201,7 +1195,7 @@ The Code organises into nine conduct categories:
 - No sharing of Quintuple's canonical IP (curriculum, frameworks, architecture diagrams, agent designs) with any external party without Founder written approval
 - Use of personal devices for company work only in compliance with the device usage policy
 - No retention of company data on personal devices post-exit
-- Reporting of any suspected data breach or unauthorised access immediately to Sharmila + Founder
+- Reporting of any suspected data breach or unauthorised access immediately to Owner TBC + Founder
 
 **4. AI Ethics & Governance**
 - Adherence to ethical AI principles in any work involving Quintuple's MindFleet platform
@@ -1230,9 +1224,9 @@ The Code organises into nine conduct categories:
 
 **8. Workplace Health & Safety**
 - Compliance with workplace safety norms
-- Reporting of any safety concern to Sharmila immediately
+- Reporting of any safety concern to Owner TBC immediately
 - No working under the influence of alcohol or controlled substances
-- Mental health support — Quintuple recognises mental health and encourages employees to seek support; Sharmila is the confidential point of contact
+- Mental health support — Quintuple recognises mental health and encourages employees to seek support; Owner TBC is the confidential point of contact
 
 **9. External Representation**
 - Authorisation required from Founder for any external speaking engagement on Quintuple's behalf
@@ -1268,10 +1262,12 @@ Quintuple's ICC composition at v1.2 lock:
 
 | Role | Name | Capacity | Status |
 |---|---|---|---|
-| **Presiding Officer** | Sharmila | Director — Education & People (L2); senior woman employee with 21+ years HR experience | Confirmed |
-| **Committee Member (internal)** | Subasri | People & Education Intern (L5); committed-employee capacity | Confirmed (joining incoming) |
+| **Presiding Officer** | Owner TBC | Director — Education & People (L2); senior woman employee required | ❌ VOID — see correction note |
+| **Committee Member (internal)** | Owner TBC | Employee capacity required | ❌ VOID — see correction note |
 | **Committee Member (internal)** | Anu Anand | 5% shareholder; committed-employee capacity | Confirmed |
 | **External Member** | **To be identified** | NGO representative / legal-social work background | **P0 — required for legal ICC constitution within 30 days of Blueprint v1.2 lock** |
+
+> **Correction note (2026-08-21; pre-governance name references purged 2026-09-17):** Prior vault records assigned the ICC Presiding Officer and an internal Committee Member seat to pre-governance individuals. Those engagements were verbal, experimental, and never papered — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 **The ICC cannot be legally constituted until the external member is identified and onboarded.** This is a P0 action item exiting v1.2 lock. Candidate external members must have demonstrable background in women's rights, social work, or employment law.
 
@@ -1287,7 +1283,7 @@ The ICC has authority to:
 Complaints can be filed by:
 - Any woman employee (regardless of layer; including trainers, contractors, faculty, and visiting fellows)
 - Within 3 months of the incident (extendable to 6 months in exceptional circumstances per Act)
-- In writing to the Presiding Officer (Sharmila); for situations where the complaint involves the Presiding Officer, direct routing to External Member or Founder is permitted
+- In writing to the Presiding Officer (Owner TBC); for situations where the complaint involves the Presiding Officer, direct routing to External Member or Founder is permitted
 
 #### 15.5.4 Confidentiality
 
@@ -1322,7 +1318,7 @@ For grievances that fall outside POSH (workplace conflict, manager concerns, com
 | Stage | Process | Owner | Timeline |
 |---|---|---|---|
 | Stage 1 — Informal | Employee raises concern with reporting manager directly | Reporting manager | Resolved within 7 working days |
-| Stage 2 — Escalation | If unresolved at Stage 1, escalation to Director — Education & People (Sharmila) | Sharmila | Resolved within 14 working days |
+| Stage 2 — Escalation | If unresolved at Stage 1, escalation to Director — Education & People (Owner TBC) | Owner TBC | Resolved within 14 working days |
 | Stage 3 — Founder Review | If unresolved at Stage 2, escalation to Founder | Founder | Resolved within 14 working days |
 | Stage 4 — External Mediation | For exceptional cases unresolved at Stage 3 | External mediator (mutually agreed) | Per mediator timeline |
 
@@ -1334,7 +1330,7 @@ For inter-team or inter-personal conflict (not involving misconduct):
 
 1. **Direct conversation first.** Parties attempt resolution through direct dialogue.
 2. **Manager mediation.** If unresolved, reporting manager(s) facilitate.
-3. **Sharmila mediation.** If managers cannot resolve, Sharmila facilitates with structured conflict-resolution framework.
+3. **Owner TBC mediation.** If managers cannot resolve, Owner TBC facilitates with structured conflict-resolution framework.
 4. **Founder mediation.** Rare; for conflicts that affect organisational function.
 
 Conflict resolution is treated as a development opportunity, not a disciplinary process — unless conduct issues surface, in which case routing shifts to DAP (§14.4).
@@ -1369,7 +1365,7 @@ This is the largest operational gap at Blueprint v1.1; v1.2 closes it structural
 | **Gratuity Act compliance** | Applicable to employers with 10+ employees | At 10 employees | Provisioning required from 10-employee threshold |
 | **Professional Tax (Tamil Nadu)** | Monthly remittance required for all employees | Immediate | Verify registration; remediate within 30 days |
 | **Labour Welfare Fund (Tamil Nadu)** | Applicable to establishments with 5+ employees | Currently applicable | **Verify and remediate within 30 days** |
-| **Tax Deducted at Source (TDS) on salaries** | Applicable to all salaried payments above threshold | Immediate (Sharmila salary) | Currently active for active payroll |
+| **Tax Deducted at Source (TDS) on salaries** | Applicable to all salaried payments above threshold | Immediate (active payroll) | Currently active for active payroll |
 | **POSH Act ICC constitution** | Mandatory at 10+ employees; recommended below | At 10 employees, but ICC constitution accelerated to within 30 days of v1.2 lock per §15.5.2 | In progress per §15 |
 | **Maternity Benefit Act compliance** | Applicable to all establishments with 10+ employees | At 10 employees | Provisioning required from 10-employee threshold |
 | **Equal Remuneration Act compliance** | Universal | Always | Currently compliant; codify in Compensation Architecture |
@@ -1378,12 +1374,12 @@ This is the largest operational gap at Blueprint v1.1; v1.2 closes it structural
 
 | Function | Current Owner | Target Owner (Future) |
 |---|---|---|
-| Payroll processing | Sharmila + external payroll vendor (post-vendor selection) | Future Finance Architect (cfopod) post 25-client gate; CHRO-Pod once operational |
+| Payroll processing | Owner TBC + external payroll vendor (post-vendor selection) | Future Finance Architect (cfopod) post 25-client gate; CHRO-Pod once operational |
 | Statutory remittances (PF, ESI, PT, TDS) | External payroll vendor | Same |
-| ICC operations | Director — Education & People (Sharmila — Presiding Officer) | Same |
+| ICC operations | Director — Education & People (Owner TBC — Presiding Officer; constitution void pending reconstitution per §15.5.2) | Same |
 | Statutory filings (annual returns, etc.) | External CA/CS | Same; supplemented by future legalpod hire |
 | Vendor management (BGV, payroll, insurance) | Director — Education & People | Future People Lead at L3 |
-| Audit readiness for Series A | Founder + Sharmila + external CA/CS | Same |
+| Audit readiness for Series A | Founder + Owner TBC + external CA/CS | Same |
 
 ### 16.4 Payroll process
 
@@ -1391,11 +1387,11 @@ This is the largest operational gap at Blueprint v1.1; v1.2 closes it structural
 
 | Step | Process | Owner | Cadence |
 |---|---|---|---|
-| Attendance reconciliation | Subasri compiles attendance and leave records monthly | Subasri | Monthly, by 25th of each month |
+| Attendance reconciliation | HR operations compiles attendance and leave records monthly | Owner TBC | Monthly, by 25th of each month |
 | Salary computation | Payroll vendor computes based on inputs (base salary, leaves, reimbursements, statutory deductions) | Payroll vendor | Monthly |
-| Salary review by Sharmila | Sharmila reviews vendor output | Sharmila | Monthly, by 28th |
+| Salary review by Owner TBC | Owner TBC reviews vendor output | Owner TBC | Monthly, by 28th |
 | Founder approval | Founder signs off on payroll register | Founder | Monthly, by 30th |
-| Disbursement | Direct credit to employee bank accounts | Payroll vendor | By 7th of following month per Sharmila Employment Agreement clause; standardised for all employees |
+| Disbursement | Direct credit to employee bank accounts | Payroll vendor | By 7th of following month per the applicable employment agreement clause; standardised for all employees |
 | Statutory remittances | Vendor remits PF, ESI, PT, TDS to relevant authorities | Payroll vendor | Per statutory due dates |
 | Payslip distribution | Vendor distributes digital payslips to employees | Payroll vendor | By 7th of following month |
 
@@ -1454,12 +1450,12 @@ CHRO-Pod capabilities (planned, per the MindFleet for Quintuple internal build):
 - Trainer certification tracking
 - Internal mobility tracking
 
-**Timeline:** CHRO-Pod is part of the 13-persona internal MindFleet build, with 6-month build cycle and 1-year internal use before any external commercialisation (per §2.4 vertical roster). Sharmila operationally trials CHRO-Pod alongside spreadsheet-based interim systems until full readiness.
+**Timeline:** CHRO-Pod is part of the 13-persona internal MindFleet build, with 6-month build cycle and 1-year internal use before any external commercialisation (per §2.4 vertical roster). Owner TBC operationally trials CHRO-Pod alongside spreadsheet-based interim systems until full readiness.
 
 **Interim:** Until CHRO-Pod is production-ready, HR operations run on:
 - Google Workspace (Sheets for HR records and attendance tracking, Drive for personnel files, Calendar for leave tracking)
 - External payroll vendor system
-- Manual workflow ownership by Subasri (operational) + Sharmila (oversight)
+- Manual workflow ownership by Owner TBC (operational and oversight)
 
 ### 16.7 Vendor management roster
 
@@ -1485,7 +1481,7 @@ Quintuple maintains **Series A-grade audit readiness** from the current burn-fun
 - Equity grant documentation (Co-Founder Agreement, ESOP plan when active, all sweat equity records)
 - Compliance with the Companies Act 2013 for board resolutions, minutes, statutory registers
 
-Audit readiness review is conducted **quarterly** by Founder + Sharmila + external CA/CS.
+Audit readiness review is conducted **quarterly** by Founder + Owner TBC + external CA/CS.
 
 ### 16.9 Gates for deep-dive child documents
 
@@ -1508,7 +1504,7 @@ People decisions become anecdotal without data. At 7 people, anecdote works. At 
 
 ### 17.2 Mandatory metrics inventory
 
-The following metrics are tracked from Blueprint v1.2 lock onward. Metric collection is operational (Subasri + Sharmila) and surfaces in CHRO-Pod once that is operational.
+The following metrics are tracked from Blueprint v1.2 lock onward. Metric collection is operational (Owner TBC) and surfaces in CHRO-Pod once that is operational.
 
 #### 17.2.1 Headcount metrics
 
@@ -1586,23 +1582,23 @@ The following metrics are tracked from Blueprint v1.2 lock onward. Metric collec
 | **Monthly People Update** | Founder | Monthly (first week) | Director — Education & People |
 | **Quarterly People Review** | Founder + Co-Founder + (future) Board | Quarterly | Director — Education & People |
 | **Annual People Report** | Board + Series A investors + statutory filing | Annually | Director — Education & People + Founder |
-| **POSH ICC Annual Report** | District Officer per POSH Act §21 | Annually | ICC Presiding Officer (Sharmila) |
+| **POSH ICC Annual Report** | District Officer per POSH Act §21 | Annually | ICC Presiding Officer (Owner TBC — constitution void pending reconstitution per §15.5.2) |
 | **Compliance Dashboard** | Founder + external CA/CS | Quarterly | Director — Education & People + external CA/CS |
-| **Hiring Funnel Snapshot** | Hiring managers + Founder | Monthly | Subasri + Sharmila |
+| **Hiring Funnel Snapshot** | Hiring managers + Founder | Monthly | Owner TBC |
 
 ### 17.4 Data discipline
 
-- HR data is governed by Closed IP access (per §12.8); only Sharmila + Subasri + Founder have access to individual employee records
+- HR data is governed by Closed IP access (per §12.8); only Owner TBC + Founder have access to individual employee records
 - Anonymised aggregate metrics can be shared with broader team (e.g., "we hired 5 people last quarter" — yes; "Mano's compensation is X" — no)
 - POSH-related data is governed by separate confidentiality (only ICC has access)
-- Salary information for individuals is never shared outside Sharmila + Founder + payroll vendor + the employee themselves
+- Salary information for individuals is never shared outside Owner TBC + Founder + payroll vendor + the employee themselves
 - All HR data backed up; CHRO-Pod-grade access logging when operational
 
 ### 17.5 Gates for deep-dive child documents
 
 | Child Document | Authoring Gate | Owner | Priority |
 |---|---|---|---|
-| **HR Analytics Dashboard v1.0** — operationalised metrics tracker with monthly/quarterly/annual report templates | Within 60 days of Blueprint v1.2 lock | Director — Education & People + Subasri | P1 |
+| **HR Analytics Dashboard v1.0** — operationalised metrics tracker with monthly/quarterly/annual report templates | Within 60 days of Blueprint v1.2 lock | Director — Education & People (Owner TBC) | P1 |
 | **CHRO-Pod Analytics Module Spec** | Aligned with CHRO-Pod overall readiness | Engineering Architect + Director — Education & People | P2 |
 | **Board-Facing People Dashboard Template** | Before Series A close OR by 25-client gate | Director — Education & People + Founder | P1 |
 
@@ -1635,10 +1631,10 @@ These values are codified in onboarding (via the Academy induction module), rein
 | Forum | Cadence | Participants | Purpose |
 |---|---|---|---|
 | **Founder Weekly Sync** | Weekly | Founder + Co-Founder (when joined) | Strategic alignment, capital, deal flow |
-| **L2 Architects Meeting** | Weekly | Founder + all L2 Architects (currently Sharmila; growing) | Vertical updates, cross-vertical coordination, blocker resolution |
+| **L2 Architects Meeting** | Weekly | Founder + all L2 Architects (currently one Architect; growing) | Vertical updates, cross-vertical coordination, blocker resolution |
 | **All-Hands (full team)** | Bi-weekly | Everyone | Company updates, milestone communication, recognition, Q&A |
 | **Engineering Standup** | Daily | Engineering Architect + engineering team | Sprint coordination, blocker resolution |
-| **Academy Operations Sync** | Weekly | Sharmila + William + education team | Academy pipeline, college relationships, delivery cadence |
+| **Academy Operations Sync** | Weekly | Education team | Academy pipeline, college relationships, delivery cadence |
 | **Founder 1:1s** | Monthly with each L2 and direct-report L3 | Founder | Coaching, escalation, strategic alignment |
 | **Town Hall (extended team incl. trainers, faculty)** | Quarterly | Everyone + extended Academy network | Vision reinforcement, strategic updates, recognition |
 | **Annual Offsite** | Annually | All full-time team | Strategic planning, team bonding, culture reinforcement |
@@ -1647,7 +1643,7 @@ These values are codified in onboarding (via the Academy induction module), rein
 
 | System | Cadence | Mechanism |
 |---|---|---|
-| **Spot Recognition** | Continuous | Public acknowledgement in All-Hands; small recognition bonuses (₹2,500–₹10,000) at Founder/Sharmila discretion |
+| **Spot Recognition** | Continuous | Public acknowledgement in All-Hands; small recognition bonuses (₹2,500–₹10,000) at Founder/Owner TBC discretion |
 | **Milestone Recognition** | At each company milestone (5/10/25/50 clients, Series A, new vertical launch) | Public team announcement, milestone-specific bonus to all employees, optional team event |
 | **Quarterly Recognition** | Quarterly | One employee per quarter recognised for outstanding contribution across the company; equity grant or significant bonus consideration |
 | **Annual Recognition** | Annually | "Quintuple Builder of the Year" — a single employee whose contribution materially advanced the company's mission; significant equity bonus or comp adjustment |
@@ -1661,7 +1657,7 @@ These values are codified in onboarding (via the Academy induction module), rein
 | **Skip-Level 1:1s** | Bi-annually | Each employee meets with their manager's manager (eventually); for current team, all employees can request Founder time |
 | **Exit Interviews** | At every exit | Per §14.5.10 — captured in HR record; insights surfaced to Founder and used in retention strategy |
 | **Stay Interviews** | Annually | Proactive conversation with each employee about what's working and what isn't — separate from performance review |
-| **Open-Door Sharmila** | Always available | Sharmila is the People function point-person; any employee can raise any topic without going through their reporting line |
+| **Open-Door HR** | Always available | Owner TBC is the People function point-person; any employee can raise any topic without going through their reporting line |
 
 ### 18.6 Gates for deep-dive child documents
 
@@ -1684,10 +1680,10 @@ HR is not a vertical (per §1.2). But it is a function — and like every functi
 
 | Phase | HR Function Owner | Reporting Line | Trigger to Next Phase |
 |---|---|---|---|
-| **Phase 0 — Founder-led (until April 2026)** | Founder (informally) | Founder | Sharmila joining |
-| **Phase 1 — Director-led dual-hat (current, May 2026 forward)** | Director — Education & People (Sharmila, dual-hat with Academy vertical) | Founder | First non-Academy People hire OR Series A close |
-| **Phase 2 — People Lead structure (Q3 2026 – Series A)** | People Lead (new L3 hire) reporting to Sharmila; Sharmila retains L2 ownership of both Education vertical and People function with split-decision deferred | Sharmila → Founder | Founder decision on split (per §6.2 open item) |
-| **Phase 3 — Chief People Architect L2 (post-split decision)** | Either Sharmila grows into Chief People + Education Officer (dual scope), OR a dedicated Chief People Architect L2 is hired and Sharmila reverts to Chief Education Architect | Founder | Decision triggered per §6.2 |
+| **Phase 0 — Founder-led (until April 2026)** | Founder (informally) | Founder | People-function backfill (TBC) |
+| **Phase 1 — Director-led dual-hat (current, May 2026 forward)** | Director — Education & People (Owner TBC, dual-hat with Academy vertical) | Founder | First non-Academy People hire OR Series A close |
+| **Phase 2 — People Lead structure (Q3 2026 – Series A)** | People Lead (new L3 hire) reporting to Director — Education & People (Owner TBC), who retains L2 ownership of both Education vertical and People function with split-decision deferred | Director — Education & People (Owner TBC) → Founder | Founder decision on split (per §6.2 open item) |
+| **Phase 3 — Chief People Architect L2 (post-split decision)** | Either the Director — Education & People (Owner TBC) grows into Chief People + Education Officer (dual scope), OR a dedicated Chief People Architect L2 is hired and the current holder reverts to Chief Education Architect | Founder | Decision triggered per §6.2 |
 | **Phase 4 — CHRO-Pod operational complement** | CHRO-Pod (AI persona) operationalises HR processes; human HR function focuses on strategic decisions | Same | CHRO-Pod operational readiness (per §16.6) |
 
 ### 19.3 HR function KRAs
@@ -1708,7 +1704,7 @@ The HR function itself has structured KRAs reviewed annually:
 
 The HR function operates within a budget allocated annually by Founder, with quarterly review. Budget categories:
 
-- HR team compensation (salaries of Sharmila + future People Lead + Subasri + future hires)
+- HR team compensation (salaries of Director — Education & People (Owner TBC) + future People Lead + future hires)
 - Vendor management (payroll, BGV, insurance, learning platform — refer §16.7)
 - Recruitment costs (for the small subset of hires not from Academy pipeline)
 - Learning & Development (aggregated certification spend across all employees per §13.5)
@@ -1740,16 +1736,16 @@ Inside the HR function, decisions are routed:
 
 | Decision Type | Authority | Escalation |
 |---|---|---|
-| Routine operations (payroll runs, leave approvals at HR-tier, attendance reconciliation) | Subasri | Sharmila |
-| Hiring at L4 and L5 within approved budget | Sharmila + hiring manager | Founder for any role outside approved hiring plan |
-| Hiring at L3 | Sharmila + Hiring L2 Architect + Founder | n/a — Founder is required |
-| Hiring at L2 and above | Founder + Co-Founder (when active) + Sharmila | Board for L1 |
-| Compensation adjustments within band | Sharmila + reporting manager | Founder for above-band adjustments |
+| Routine operations (payroll runs, leave approvals at HR-tier, attendance reconciliation) | Owner TBC | Director — Education & People (Owner TBC) |
+| Hiring at L4 and L5 within approved budget | Director — Education & People (Owner TBC) + hiring manager | Founder for any role outside approved hiring plan |
+| Hiring at L3 | Director — Education & People (Owner TBC) + Hiring L2 Architect + Founder | n/a — Founder is required |
+| Hiring at L2 and above | Founder + Co-Founder (when active) + Director — Education & People (Owner TBC) | Board for L1 |
+| Compensation adjustments within band | Director — Education & People (Owner TBC) + reporting manager | Founder for above-band adjustments |
 | Compensation adjustments above band | Founder | Co-Founder concurrence post-CBO active |
 | PIP initiation at L5/L4 | Per §14.3 authority matrix | Per matrix |
 | DAP initiation at any layer | Per §14.4 authority matrix | Per matrix |
 | Policy amendments to this Blueprint | Per §22 amendment authority | Per §22 |
-| HR vendor selection | Sharmila recommendation + Founder approval | Co-Founder for above-₹50K/month commitments |
+| HR vendor selection | Director — Education & People (Owner TBC) recommendation + Founder approval | Co-Founder for above-₹50K/month commitments |
 
 ### 19.7 Gates for deep-dive child documents
 
@@ -1842,7 +1838,6 @@ LEVEL 1 — PARENT (this blueprint)
    │      │     - ... (one per active role)
    │      │      │
    │      │      ├──▶ LEVEL 4 — EMPLOYMENT AGREEMENTS / OFFER LETTERS (per individual)
-│      │      │     - Sharmila Employment Agreement v1.1 (✅ drafted; open for revision)
     │      │      │     - Trainer Employment Agreement Template (✅ exists)
    │      │      │     - Trainer Contractor Agreement Template (✅ exists)
    │      │      │     - Faculty Co-Facilitator Agreement Template (✅ exists)
@@ -1850,13 +1845,11 @@ LEVEL 1 — PARENT (this blueprint)
    │      │      │     - ... (per individual)
    │      │      │      │
    │      │      │      ├──▶ LEVEL 5 — KRA DOCUMENTS (per individual, per review period)
-   │      │      │      │     - KRA: Sharmila — H1 2026
-   │      │      │      │     - KRA: Mano — H1 2026
+    │      │      │      │     - KRA: Mano — H1 2026
    │      │      │      │     - ... (per individual, per period)
    │      │      │      │      │
-   │      │      │      │      └─▶ LEVEL 6 — PERFORMANCE REVIEWS (per individual, per cadence)
-   │      │      │      │            - Performance Review: Sharmila — Q3 2026
-   │      │      │      │            - ... (per individual, per review)
+    │      │      │      │      └─▶ LEVEL 6 — PERFORMANCE REVIEWS (per individual, per cadence)
+    │      │      │      │            - ... (per individual, per review)
 ```
 
 ### 21.2 Override discipline
@@ -1874,9 +1867,6 @@ When the parent itself requires change to accommodate a child reality, the paren
 | Document | Layer in Hierarchy | Status |
 |---|---|---|
 | Quintuple HR Foundation Blueprint v1.2 | Level 1 (parent) | This document — LOCKED |
-| Sharmila Offer Letter | Level 4 | Drafted |
-| Sharmila Employment Agreement v1.1 | Level 4 | Drafted with 6-month notice amendment; **open for revision** |
-| Sharmila Role Charter | Level 3 | Drafted |
 | Trainer Employment Agreement Template | Level 4 (template) | Locked v1.0 |
 | Trainer Contractor Agreement Template | Level 4 (template) | Locked v1.0 |
 | Faculty Co-Facilitator Agreement Template | Level 4 (template) | Locked v1.0 |
@@ -1918,7 +1908,7 @@ Sequenced by gate priority per the new domain sections (§9, §13, §15–§20):
 **P1 — alongside persona-track activation:**
 
 18. **Persona Charter: ctopod (Engineering)** — first Level 2 child for engineering function
-19. **Persona Charter: chropod (People & Education)** — for Sharmila's dual-scope function
+19. **Persona Charter: chropod (People & Education)** — for the People & Education dual-scope function
 20. **Persona Charter: salespod + cmopod (Business / Growth)** — for the Founder (interim) CBO scope
 
 **P1 — operational alongside above:**
@@ -1941,7 +1931,7 @@ Sequenced by gate priority per the new domain sections (§9, §13, §15–§20):
 33. **Workforce Capacity Model v1.0** (per §20.4) — pre-Series A or Pharma OS Tenant 1
 34. **Succession Plan Tracker** (per §13.8) — at first L2 hire or by Q4 2026
 35. **IP Doctrine v1.0** (per §12.8) — Academy vault OQ-12 closure
-36. **Role Charters for current team** — Engineering Architect (Mano), Junior Engineer (Hema, Hari), Education Operations Specialist (William), People & Education Intern (Subasri)
+36. **Role Charters for current team** — Engineering Architect (Mano), Junior Engineer (Hema, Hari), Education Operations Specialist, People & Education Intern
 37. **Interview Question Bank per Persona Track** — authored alongside each Persona Charter
 38. **Referral Bonus Programme** (per §9.10) — at first non-founder referral conversion
 
@@ -1951,13 +1941,13 @@ Sequenced by gate priority per the new domain sections (§9, §13, §15–§20):
 
 **Mandatory persona operating in this function domain:**
 [[chropod-Scope-v1.0]] — Classification: MANDATORY (Score 8/9)
-**Internal HITL Authority:** Founder + Sharmila, Director — Education & People (joint)
+**Internal HITL Authority:** Founder + Director — Education & People (Owner TBC) (joint)
 **Status:** Advisory mode active; full activation pending Phase 5
 
 chropod operates in the People and Education domain under mandatory joint HITL oversight.
-Termination and disciplinary outputs require joint Founder + Sharmila review before action.
+Termination and disciplinary outputs require joint Founder + Director — Education & People (Owner TBC) review before action.
 Harassment, discrimination, and mental health scenarios trigger immediate human escalation.
-chropod does not communicate with employees on sensitive HR matters without Sharmila's
+chropod does not communicate with employees on sensitive HR matters without the Owner TBC's
 explicit direction.
 
 > See [[Domain-Intelligence-Council-v1.0]] and [[chropod-Scope-v1.0]] for full requirements.
@@ -1996,7 +1986,7 @@ The Blueprint is amended when:
 
 | Amendment Type | Approval Required |
 |---|---|
-| Minor (typos, role-holder updates, milestone adjustments, child document tracking updates) | Director — Education & People (Sharmila) — can amend directly |
+| Minor (typos, role-holder updates, milestone adjustments, child document tracking updates) | Director — Education & People (Owner TBC) — can amend directly |
 | Structural (layer architecture changes, persona-mapping changes, layer promotion gate changes, PIP/DAP framework changes, ICC composition changes, compliance threshold updates, HR function phase changes) | Founder (Anand Ganesan) — sole authority |
 | Major (compensation framework lock, new layer addition, new persona track addition, value statement changes) | Founder |
 | Foundational (rewrite triggering v2.0) | Founders + Board approval (post-Series A) |
@@ -2028,12 +2018,13 @@ Amendment log appears as an appendix to each new version.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2.2 | 2026-09-17 | BATCH 1 — non-org pre-governance name references removed throughout (owner/authority fields genericized to "Owner TBC"; §2.5 headcount and persona tables, §5.1 mapping, §6.7 items, §9–§19 owner/cadence cells, §14 exit/PIP/DAP authorities, §15.5.2 POSH ICC composition marked VOID with correction note, §16 payroll/compliance, §17 analytics, §18–§19 governance, §21.1/§21.3 person-specific document rows removed, Appendix A/B narration purged). Changelog-only; no version bump. See Decision-Log D-2026-08-28-team-cap-table-correction. | Founder (Anand Ganesan) |
 | v1.2.2 | 2026-09-16 | BATCH 2 — mechanical Akram-reference removal (fictional pre-governance name, follow-up to BATCH 1 and the 2026-08-21 roster correction). Changelog-only; no version bump. §2.2 cap table recounted to locked AG 95% / Anu 5% (projected "post-Akram" columns removed); §2.5 headcount (L1 founders = 1) and §5.1 persona mapping updated to "Founder (interim)" for salespod + cmopod; §7.1 interim CBO scope row; §7.2 salary-trigger, Sales/CX reporting lines; §7.4 reports-to genericized; §7.5 leadership-transition table MOOT row removed; §9.3 sourcing owners; §10.2 Track-A weight; §10.4 compensation rows (Akram row removed; founder equity 95.00%); §14.5 DAP authority; §16.2 TDS trigger; §21.1/§21.3 Akram Co-Founder Agreement rows removed; §22.2/§22.3 amendment triggers and authority genericized. Correction-narration text (2026-08-21 correction note, changelog rows, MOOT items) preserved. | Founder (Anand Ganesan) |
-| v1.2.2 | 2026-08-21 | Roster correction — removed four pre-governance verbal engagements from Team Manifest §6 (Akram Khan, Sharmila, William A, Subasri), redrew §8.1 reporting tree, appended §6.7 item 4, marked Appendix B items 24/26/27/30/32 MOOT, removed departed-person frontmatter owner + related links. Factual correction of erroneous canon — no written offer/agreement/signature ever existed for any of the four; not personnel exits. Pre-deletion snapshot retained outside vault (_Legal-Hold/). See Decision-Log D-2026-08-21-personnel-roster-correction. | Founder (Anand Ganesan) via Vault Agent (Hands) — authorized 2026-08-21 |
-| v1.0 | 2026-05-17 | Initial blueprint authored. Supersedes the Comprehensive Role & Responsibility Framework v1.0 (January 2026). Establishes the Quintuple Five layer architecture, 13-persona mapping canon, current team manifest, milestone-anchored hiring plan, decision authority, performance cadence, hiring discipline, document hierarchy, and version control protocol. | Founder (Anand Ganesan) + Director — Education & People (Sharmila) — co-authored with the AI Chief Human Resource architecture function (Claude) operating as the cognitive layer of Quintuple's HR design |
+| v1.2.2 | 2026-08-21 | Roster correction — removed Akram Khan and three other pre-governance verbal engagements from Team Manifest §6, redrew §8.1 reporting tree, appended §6.7 item 4, marked Appendix B items 24/26/27/30/32 MOOT, removed departed-person frontmatter owner + related links. Factual correction of erroneous canon — no written offer/agreement/signature ever existed for any of the four; not personnel exits. Pre-deletion snapshot retained outside vault (_Legal-Hold/). See Decision-Log D-2026-08-21-personnel-roster-correction. | Founder (Anand Ganesan) via Vault Agent (Hands) — authorized 2026-08-21 |
+| v1.0 | 2026-05-17 | Initial blueprint authored. Supersedes the Comprehensive Role & Responsibility Framework v1.0 (January 2026). Establishes the Quintuple Five layer architecture, 13-persona mapping canon, current team manifest, milestone-anchored hiring plan, decision authority, performance cadence, hiring discipline, document hierarchy, and version control protocol. | Founder (Anand Ganesan) + Director — Education & People (Owner TBC) — co-authored with the AI Chief Human Resource architecture function (Claude) operating as the cognitive layer of Quintuple's HR design |
 | v1.2.1 | 2026-06-02 | Locked-doc amendment — GOV-CYC-5v6 + Founder-ratified 2026-06-02. §1.5 vocabulary coherence list: "6-Stage Governance Cycle" → "Quintuple Governance Cycle™" (canonical name per QB-1–QB-5 brand alignment 2026-05-11; 5 stages: Draft / Approve / Execute & Monitor / Audit / Learn). Frontmatter: version v1.2 → v1.2.1, last_updated → 2026-06-02. | Founder via Cowork (build-governance engine) |
 | v1.1 | 2026-05-17 | Major revision in same authoring session. Added: §1.5 MindFleet Academy as cultural scaffold (universal induction rule); §2.4 MindFleet Academy Platform as vertical; §6 notice period + Academy induction notes for every team member; §9 Compensation Philosophy rewritten with two-track model (Option 1: case-by-case L2); §11 Hiring & Onboarding rewritten with four-phase model and Academy completion as mandatory probation gate; §12 new Exit Formalities section with notice period schedule, PIP framework (3 escalating levels), DAP framework (3 levels), Bad/Good Leaver classification. | Founder + Director — Education & People — co-authored with AI CHRO architecture function. |
-| **v1.2** | **2026-05-17** | **Comprehensive scope expansion in same authoring session. Eight new sections added: (1) §9 Talent Acquisition — sourcing strategy, three-stage screening, layer-specific interview architecture, offer process, candidate experience standards, BGV protocol. (2) §13 Learning & Development — capability ladders per persona track, mentorship programme structure, external certification policy with per-layer budgets, internal mobility framework, succession planning. (3) §15 Employee Conduct & POSH — prescriptive 9-category Code of Conduct, mandatory POSH framework with ICC composition (Sharmila as Presiding Officer, Subasri + Anu Anand as members, External Member P0 within 30 days), grievance redressal mechanism, conflict resolution protocol. (4) §16 HR Operations & Compliance — statutory compliance gates (PF, ESI, gratuity, professional tax, labour welfare, POSH), payroll outsource decision, attendance and leave policy structure, CHRO-Pod as future HRMS (internal MindFleet persona build), vendor management roster, audit readiness discipline. (5) §17 People Data & Analytics — comprehensive metrics inventory (headcount, hiring funnel, performance, retention, comp, L&D, POSH), reporting cadence (monthly Founder, quarterly Co-Founder + Board, annual statutory). (6) §18 Culture, Communication & Engagement — five Quintuple values codified (Governance-First, Architect Mindset, Practitioner-Led, Compounding Intelligence, Built in India) mapped to the Quintuple Five, communication rhythm, recognition systems, feedback loops. (7) §19 HR Function Governance — HR function ownership trajectory (Phase 0–4), HR function KRAs, HR budget, vendor management consolidated roster, HR decision authority. (8) §20 Workforce Capacity Model — placeholder for child document, capacity triggers linked to §7 milestones. §21 Document Hierarchy expanded to track 38 child documents with priority sequencing (P0/P1/P2 and gate-triggered). §22 Version Control amendment triggers expanded to cover new sections. Renumbering: old §9 → §10 (Compensation), §10 → §11 (Performance), §11 → §12 (Hiring & Onboarding), §12 → §14 (Exit), §13 → §21 (Document Hierarchy), §14 → §22 (Version Control). | Founder + Director — Education & People — co-authored with AI CHRO architecture function. POSH ICC External Member identification flagged P0 within 30 days as legal requirement. |
+| **v1.2** | **2026-05-17** | **Comprehensive scope expansion in same authoring session. Eight new sections added: (1) §9 Talent Acquisition — sourcing strategy, three-stage screening, layer-specific interview architecture, offer process, candidate experience standards, BGV protocol. (2) §13 Learning & Development — capability ladders per persona track, mentorship programme structure, external certification policy with per-layer budgets, internal mobility framework, succession planning. (3) §15 Employee Conduct & POSH — prescriptive 9-category Code of Conduct, mandatory POSH framework with ICC composition (Presiding Officer TBC, Anu Anand as member, External Member P0 within 30 days), grievance redressal mechanism, conflict resolution protocol. (4) §16 HR Operations & Compliance — statutory compliance gates (PF, ESI, gratuity, professional tax, labour welfare, POSH), payroll outsource decision, attendance and leave policy structure, CHRO-Pod as future HRMS (internal MindFleet persona build), vendor management roster, audit readiness discipline. (5) §17 People Data & Analytics — comprehensive metrics inventory (headcount, hiring funnel, performance, retention, comp, L&D, POSH), reporting cadence (monthly Founder, quarterly Co-Founder + Board, annual statutory). (6) §18 Culture, Communication & Engagement — five Quintuple values codified (Governance-First, Architect Mindset, Practitioner-Led, Compounding Intelligence, Built in India) mapped to the Quintuple Five, communication rhythm, recognition systems, feedback loops. (7) §19 HR Function Governance — HR function ownership trajectory (Phase 0–4), HR function KRAs, HR budget, vendor management consolidated roster, HR decision authority. (8) §20 Workforce Capacity Model — placeholder for child document, capacity triggers linked to §7 milestones. §21 Document Hierarchy expanded to track 38 child documents with priority sequencing (P0/P1/P2 and gate-triggered). §22 Version Control amendment triggers expanded to cover new sections. Renumbering: old §9 → §10 (Compensation), §10 → §11 (Performance), §11 → §12 (Hiring & Onboarding), §12 → §14 (Exit), §13 → §21 (Document Hierarchy), §14 → §22 (Version Control). | Founder + Director — Education & People — co-authored with AI CHRO architecture function. POSH ICC External Member identification flagged P0 within 30 days as legal requirement. |
 
 ---
 
@@ -2063,7 +2054,7 @@ The following items are explicitly deferred at lock date and require future reso
 12. **All-Hands Operating Cadence Playbook** (§18.6) — Internal communication rhythm in operational detail.
 13. **BGV Vendor Selection + SOP** (§9.10) — External vendor onboarding.
 14. **Persona Charter: ctopod (Engineering)** (§21.4) — First persona charter; unlocks Mano's role charter, KRA framework for engineering, capability ladder for ctopod.
-15. **Persona Charter: chropod (People & Education)** (§21.4) — Sharmila's dual-scope function.
+15. **Persona Charter: chropod (People & Education)** (§21.4) — for the People & Education dual-scope function.
 16. **KRA Framework Document** (§11, §21.4) — Cross-role framework; required for PIP goal-setting per §14.3.
 
 ### P2 — Within 6 months OR gate-triggered
@@ -2080,8 +2071,8 @@ The following items are explicitly deferred at lock date and require future reso
 
 ### Strategic / structural (gate-triggered)
 
-26. **Sharmila dual-hat split decision** (§6.2) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected). The People-function carve-out decision resets to Founder's plate at first People hire.
-27. **Vault canon updates for William's vertical reassignment** (§6.7) — **STATUS: MOOT — superseded 2026-08-21**: the William proof point is invalid; references are routed to masterpod as narrative-removal, not reframing (see §6.7 item 4).
+26. **People-function dual-hat split decision** (§6.2) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected). The People-function carve-out decision resets to Founder's plate at first People hire.
+27. **Vault canon updates for a vertical reassignment** (§6.7) — **STATUS: MOOT — superseded 2026-08-21**: the proof point is invalid; references are routed to masterpod as narrative-removal, not reframing (see §6.7 item 4).
 28. **Ethics & AI Governance persona scope** (§5.1, ethicspod) — Decide whether ethicspod folds into legalpod or stands alone as a separate L2 role post-Series A.
 29. **Co-founder eligibility for future L1 elevation** — Define structural pathway for L1 elevation if a future L2 grows into co-founder-grade contribution.
 30. **Akram → CEO transition document** (§19.2) — **STATUS: MOOT — person no longer engaged, 2026-08-21** (pre-governance verbal engagement only; erroneous canon corrected).

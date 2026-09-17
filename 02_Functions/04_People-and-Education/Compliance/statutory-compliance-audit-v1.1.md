@@ -46,7 +46,7 @@ tags: [hr, compliance, statutory, audit, legal, tamil-nadu, p0, ca-required]
 
 ---
 
-> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21). Prior vault records named Sharmila as ICC Presiding Officer and Subasri as ICC member; those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21; pre-governance name references purged 2026-09-17). Prior vault records assigned the ICC Presiding Officer and ICC member roles to pre-governance individuals; those engagements were verbal, experimental, and never papered — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -107,7 +107,7 @@ A company that sells AI governance as its core product cannot operate with unres
 | Field | Detail |
 |---|---|
 | **Initial completion** | Within 7 days of CA appointment — CA completes all [TO BE VERIFIED] fields |
-| **Quarterly review** | Every quarter — Sharmila + CA review and update status |
+| **Quarterly review** | Every quarter — Owner TBC + CA review and update status |
 | **Trigger update** | Any new hire crossing a statutory threshold; any new statute notified |
 | **Annual review** | December each year — full audit refresh before new compliance year |
 | **Board reporting** | Summary version included in Board People Dashboard (quarterly) |
@@ -147,15 +147,15 @@ A company that sells AI governance as its core product cannot operate with unres
 |---|---|---|---|---|---|---|---|---|
 | Tamil Nadu Shops & Commercial Establishments Act 1947 | Registration of establishment | ✅ All commercial establishments in TN | [TO BE VERIFIED] | [TO BE VERIFIED] | P0 | Founder + CA | CA to verify registration certificate | Within 7 days of CA appointment |
 | Tamil Nadu Shops Act 1947 | Annual return filing | ✅ All registered establishments | [TO BE VERIFIED] | Likely gap if registration not done | P0 | CA | File on registration | Within 30 days of registration |
-| Tamil Nadu Shops Act 1947 | Leave register maintenance | ✅ All establishments | ✅ Leave Policy locked 2026-05-22 — [[leave-policy-v1.0]] | Register implementation pending | P1 | Sharmila | Set up physical/digital register | By 1 June 2026 |
-| Payment of Wages Act 1936 | Salary paid by 7th of following month | ✅ Employees earning ≤₹24,000/month | [TO BE VERIFIED] | [TO BE VERIFIED] | P0 | CA + Sharmila | Payroll SOP to be established | On payroll vendor appointment |
-| Payment of Wages Act 1936 | Wage register and slip | ✅ Always | 🔴 NOT ESTABLISHED — no payroll vendor, no slips issued | Active gap | P0 | Sharmila + CA | Implement on payroll vendor appointment | Within 30 days |
+| Tamil Nadu Shops Act 1947 | Leave register maintenance | ✅ All establishments | ✅ Leave Policy locked 2026-05-22 — [[leave-policy-v1.0]] | Register implementation pending | P1 | Owner TBC | Set up physical/digital register | By 1 June 2026 |
+| Payment of Wages Act 1936 | Salary paid by 7th of following month | ✅ Employees earning ≤₹24,000/month | [TO BE VERIFIED] | [TO BE VERIFIED] | P0 | CA + Owner TBC | Payroll SOP to be established | On payroll vendor appointment |
+| Payment of Wages Act 1936 | Wage register and slip | ✅ Always | 🔴 NOT ESTABLISHED — no payroll vendor, no slips issued | Active gap | P0 | Owner TBC + CA | Implement on payroll vendor appointment | Within 30 days |
 | Minimum Wages Act 1948 | Payment of minimum wages | ✅ Always | [TO BE VERIFIED] | [TO BE VERIFIED] | P0 | CA | CA to verify against TN scheduled employment rates | Within 7 days of CA appointment |
-| Maternity Benefit Act 2017 | 26 weeks maternity leave | ✅ All establishments with ≥10 employees OR any establishment with female employees | ✅ Leave Policy locked — [[leave-policy-v1.0]] §5.3 | Policy in place; administration pending payroll vendor | P1 | Sharmila | Confirm payroll provision | On payroll vendor appointment |
-| SHWW Act 2013 | POSH Policy | ✅ All establishments with ≥10 employees OR any establishment with female employees | ✅ Locked 2026-05-22 — [[quintuple-posh-policy-v1.0]] | ICC incomplete — external member pending | P0 | Sharmila | Appoint external member | By 21 June 2026 |
-| SHWW Act 2013 | ICC constitution | ✅ Mandatory | 🟠 PARTIALLY DONE — 3 internal members confirmed; external member pending | Active gap — ICC not legally constituted | P0 | Sharmila | See [[posh-icc-external-member-brief-v1.0]] | By 21 June 2026 |
-| SHWW Act 2013 | Annual ICC report to District Officer | ✅ Mandatory once ICC constituted | ⏳ Not yet due — ICC not yet constituted | Will activate on ICC constitution | P1 | Sharmila | File first report after first full calendar year | By January 2027 (first instance) |
-| SHWW Act 2013 | Annual POSH training | ✅ Mandatory | ⏳ First instance due by 21 July 2026 — [[annual-posh-training-plan-v1.1]] | Planned; not yet executed | P0 | Sharmila | Execute first training session | By 21 July 2026 |
+| Maternity Benefit Act 2017 | 26 weeks maternity leave | ✅ All establishments with ≥10 employees OR any establishment with female employees | ✅ Leave Policy locked — [[leave-policy-v1.0]] §5.3 | Policy in place; administration pending payroll vendor | P1 | Owner TBC | Confirm payroll provision | On payroll vendor appointment |
+| SHWW Act 2013 | POSH Policy | ✅ All establishments with ≥10 employees OR any establishment with female employees | ✅ Locked 2026-05-22 — [[quintuple-posh-policy-v1.0]] | ICC incomplete — external member pending | P0 | Owner TBC | Appoint external member | By 21 June 2026 |
+| SHWW Act 2013 | ICC constitution | ✅ Mandatory | 🟠 PARTIALLY DONE — 3 internal members confirmed; external member pending | Active gap — ICC not legally constituted | P0 | Owner TBC | See [[posh-icc-external-member-brief-v1.0]] | By 21 June 2026 |
+| SHWW Act 2013 | Annual ICC report to District Officer | ✅ Mandatory once ICC constituted | ⏳ Not yet due — ICC not yet constituted | Will activate on ICC constitution | P1 | Owner TBC | File first report after first full calendar year | By January 2027 (first instance) |
+| SHWW Act 2013 | Annual POSH training | ✅ Mandatory | ⏳ First instance due by 21 July 2026 — [[annual-posh-training-plan-v1.1]] | Planned; not yet executed | P0 | Owner TBC | Execute first training session | By 21 July 2026 |
 
 ### 5.4 Provident Fund and ESIC
 
@@ -255,8 +255,8 @@ The following recurring compliance events apply once all registrations are in pl
 | Companies Act — Form MGT-7 | Annually | Within 60 days of AGM | CA + CS |
 | Annual General Meeting | Annually | Within 6 months of financial year end (by 30 Sep) | Founder |
 | Board meeting | Quarterly minimum | Once per quarter | Founder |
-| POSH annual training | Annually | May (from 2027; first instance July 2026) | Sharmila |
-| ICC annual report to District Officer | Annually | By 31 January | Sharmila |
+| POSH annual training | Annually | May (from 2027; first instance July 2026) | Owner TBC |
+| ICC annual report to District Officer | Annually | By 31 January | Owner TBC |
 | Income Tax return (company) | Annually | 31 October (if audit required) | CA |
 | Advance tax instalments | Quarterly | 15 Jun / 15 Sep / 15 Dec / 15 Mar | CA |
 
@@ -267,9 +267,9 @@ The following recurring compliance events apply once all registrations are in pl
 | Field | Detail |
 |---|---|
 | **Primary governing authority** | [[Quintuple-HR-Foundation-Blueprint-v1.2]] §16 |
-| **Document classification** | CLOSED — Founder + CA + Sharmila access only |
+| **Document classification** | CLOSED — Founder + CA + Owner TBC access only |
 | **Update authority** | CA (compliance status updates) + Founder (policy and priority decisions) |
-| **Escalation path** | Sharmila → Founder → CA → Legal counsel |
+| **Escalation path** | Owner TBC → Founder → CA → Legal counsel |
 | **Retention** | 7 years from financial year end (statutory minimum for tax records) |
 | **CA appointment trigger** | This document is the primary evidence of need for CA appointment |
 
@@ -306,6 +306,7 @@ The following recurring compliance events apply once all registrations are in pl
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-09-17 | §3 ownership row for Sharmila removed entirely (non-org confirmed, D-2026-08-28); responsibilities retained under "Owner TBC" — per board/governance precedent — no replacement person named. §6.1 CA appointment status corrected to not-yet-initiated, initiation targeted 22-Sep-2026 (Founder-stated, 2026-09-17). [TO BE VERIFIED] rows unchanged. Changelog-only; no version bump. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.1 (§22.4 Minor-amendment v1.x increment (living doc)); last_updated set. No content change in this pass. |

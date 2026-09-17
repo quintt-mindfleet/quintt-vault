@@ -30,7 +30,7 @@ tags: [hr, analytics, dashboard, metrics, people-data, reporting, compliance]
 
 > **Parent:** [[Quintuple-HR-Foundation-Blueprint-v1.2]] §17
 > **Type:** Framework — People Analytics
-> **Classification:** CLOSED — Sharmila + Founder access only (aggregate, anonymised
+> **Classification:** CLOSED — Owner TBC + Founder access only (aggregate, anonymised
 >   summaries shared with team; individual data never shared outside this access boundary)
 > **Version:** v1.0 ACTIVE | 2026-05-22
 > **Owner:** Founder (Anand Ganesan) — interim, pending People-function backfill (prior named owner corrected 2026-08-21 — see banner below)
@@ -41,7 +41,7 @@ tags: [hr, analytics, dashboard, metrics, people-data, reporting, compliance]
 
 ---
 
-> ⚠️ OWNERSHIP CORRECTION — 2026-08-21. All references in this document to Sharmila (Director — Education & People), Subasri (People & Education Intern), or William A as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of the three is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level name references below are retained as process history pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> ⚠️ OWNERSHIP CORRECTION — 2026-08-21; pre-governance name references purged 2026-09-17. All references in this document to pre-governance individuals (previously named as Director — Education & People, People & Education Intern, or L5 scholar) as owners, approvers, or executors are SUPERSEDED: those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed, and none of those individuals is engaged with Quintuple. **Interim owner (as of 2026-08-21): Founder (Anand Ganesan), pending People-function backfill.** Process structures remain valid; step-level assignments are held under "Owner TBC" pending re-papering on backfill. Factual correction of erroneous canon, not personnel exits — see Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -75,10 +75,10 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 
 | Role | Responsible | Accountable | Reviewed by |
 |---|---|---|---|
-| Subasri | ✅ Data collection, metric computation, sheet maintenance | | Sharmila |
-| Sharmila | ✅ Report authoring, data integrity, dashboard oversight | ✅ | Founder |
+| Owner TBC | ✅ Data collection, metric computation, sheet maintenance | | Owner TBC |
+| Owner TBC | ✅ Report authoring, data integrity, dashboard oversight | ✅ | Founder |
 | Founder | | ✅ Metrics strategy, threshold responses | — |
-| CA | ✅ Compensation and statutory cost data inputs | | Sharmila |
+| CA | ✅ Compensation and statutory cost data inputs | | Owner TBC |
 | chropod | ✅ Automated tracking once operational | | — |
 
 ---
@@ -87,13 +87,13 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 
 | Activity | Trigger | Owner | Cadence |
 |---|---|---|---|
-| Metric data entry | End of each month | Subasri | Monthly |
-| Monthly People Update report | First week of following month | Sharmila | Monthly |
-| Quarterly People Review | First week after quarter end | Sharmila | Quarterly |
-| Annual People Report | January each year (for prior year) | Sharmila + Founder | Annually |
-| POSH metrics compilation | December each year (for ICC report) | Sharmila | Annually |
-| Threshold alert | When any metric crosses defined threshold | Subasri → Sharmila | Event-driven |
-| Dashboard audit | June and December each year | Sharmila | Bi-annual |
+| Metric data entry | End of each month | Owner TBC | Monthly |
+| Monthly People Update report | First week of following month | Owner TBC | Monthly |
+| Quarterly People Review | First week after quarter end | Owner TBC | Quarterly |
+| Annual People Report | January each year (for prior year) | Owner TBC + Founder | Annually |
+| POSH metrics compilation | December each year (for ICC report) | Owner TBC | Annually |
+| Threshold alert | When any metric crosses defined threshold | Owner TBC | Event-driven |
+| Dashboard audit | June and December each year | Owner TBC | Bi-annual |
 
 ---
 
@@ -113,11 +113,11 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 | **Gender distribution by layer** | Male/Female/Other count per layer | Count from employee master data | HR records |
 | **Female employee count** | Total female employees (POSH threshold trigger) | Simple count | HR records |
 
-**Threshold alert:** Female employee count = 10 → Quintuple crosses POSH Act mandatory threshold. Sharmila notifies Founder immediately.
+**Threshold alert:** Female employee count = 10 → Quintuple crosses POSH Act mandatory threshold. Owner TBC notifies Founder immediately.
 
 ### 5.2 Category 2 — Hiring Funnel Metrics (Quarterly)
 
-**Data source:** Recruitment tracker in Google Sheets (to be set up by Subasri)
+**Data source:** Recruitment tracker in Google Sheets (to be set up by Owner TBC)
 
 | Metric | Definition | Calculation |
 |---|---|---|
@@ -146,7 +146,7 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 | **Cohort retention** | Joining cohort retention at 6, 12, 18, 24 months | Still active / original cohort size |
 | **Average tenure by layer** | Mean tenure per layer | Sum of tenure days / count per layer |
 
-**Threshold alert:** Annualised attrition rate >25% in any quarter → Founder review of people strategy required within 30 days. Sharmila triggers conversation immediately.
+**Threshold alert:** Annualised attrition rate >25% in any quarter → Founder review of people strategy required within 30 days. Owner TBC triggers conversation immediately.
 
 ### 5.4 Category 4 — Compensation and Cost Metrics (Monthly cost, Quarterly rate)
 
@@ -172,7 +172,7 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 | **Mentorship coverage** | % employees with documented mentor | Mentored / total employees |
 | **Internal mobility events** | Cross-track or cross-vertical moves per year | Count of approved internal transfers (annual) |
 
-**Threshold alert:** Academy induction completion rate below 80% in any month → Sharmila investigates and escalates to Founder within 2 weeks.
+**Threshold alert:** Academy induction completion rate below 80% in any month → Owner TBC investigates and escalates to Founder within 2 weeks.
 
 ### 5.6 Category 6 — POSH and Conduct Metrics (Monthly active, Annual report)
 
@@ -186,7 +186,7 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 | **POSH training completion** | % employees who completed annual training | Completed / total employees (annual) |
 | **Code of Conduct acknowledgement** | % employees with current signed CoC acknowledgement on file | Signed / total employees |
 
-**Threshold alert:** Code of Conduct acknowledgement below 100% → Subasri sends reminder to all non-signatories. Sharmila flags any employee non-compliant after 14 days per Code §5.10 (DAP Level 1 trigger).
+**Threshold alert:** Code of Conduct acknowledgement below 100% → Owner TBC sends reminder to all non-signatories. Owner TBC flags any employee non-compliant after 14 days per Code §5.10 (DAP Level 1 trigger).
 
 ---
 
@@ -194,7 +194,7 @@ This dashboard operationalises that principle. It defines what gets measured, ho
 
 ### 6.1 Monthly People Update (Audience: Founder)
 
-Subasri compiles data; Sharmila writes commentary. Delivered in first week of each month.
+Owner TBC compiles data and writes commentary. Delivered in first week of each month.
 
 **Template structure:**
 
@@ -230,7 +230,7 @@ SECTION 5 — L&D ACTIVITY
 Academy induction: [N] in progress | [N] completed this month | Completion rate: [%]
 External certifications in progress: [N]
 
-SECTION 6 — SHARMILA COMMENTARY
+SECTION 6 — PEOPLE COMMENTARY
 [3–5 sentences: what's significant this month, any concerns, any decisions needed]
 
 SECTION 7 — DECISIONS REQUIRED FROM FOUNDER
@@ -239,7 +239,7 @@ SECTION 7 — DECISIONS REQUIRED FROM FOUNDER
 
 ### 6.2 Quarterly People Review (Audience: Founder + Co-Founder + Board)
 
-Sharmila authors. Reviewed by Founder. Delivered in first week after quarter end.
+Owner TBC authors. Reviewed by Founder. Delivered in first week after quarter end.
 
 **Template structure:**
 
@@ -283,7 +283,7 @@ Prepared by: Founder (interim — pending People-function backfill) | Approved b
 
 ### 6.3 Annual People Report (Audience: Board + Series A Investors + Statutory Filing)
 
-Sharmila authors. Reviewed by Founder. Delivered in January for the prior year. Source data: all twelve Monthly People Updates + four Quarterly People Reviews.
+Owner TBC authors. Reviewed by Founder. Delivered in January for the prior year. Source data: all twelve Monthly People Updates + four Quarterly People Reviews.
 
 **Template structure:**
 
@@ -352,11 +352,11 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 
 | Rule | Detail |
 |---|---|
-| **Individual data access** | Only Sharmila + Subasri (operational) + Founder have access to individual employee records |
+| **Individual data access** | Only Owner TBC (operational) + Founder have access to individual employee records |
 | **Aggregate sharing** | Anonymised aggregates may be shared with the broader team (e.g., total headcount, attrition rate) |
-| **Salary data** | Never shared outside Sharmila + Founder + payroll vendor + the individual employee |
+| **Salary data** | Never shared outside Owner TBC + Founder + payroll vendor + the individual employee |
 | **POSH data** | Accessible only to ICC members — never included in any report outside the ICC annual report |
-| **DAP/PIP data** | Accessible only to Sharmila + Founder + the relevant manager |
+| **DAP/PIP data** | Accessible only to Owner TBC + Founder + the relevant manager |
 | **Board reporting** | Anonymised, aggregate only. No individual names in board-facing reports |
 | **CHRO-Pod access** | When operational, chropod inherits the same access controls; POSH data excluded from chropod context |
 
@@ -366,14 +366,14 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 
 | Metric | Alert threshold | Response | Owner |
 |---|---|---|---|
-| Female employee count | = 10 | POSH mandatory threshold — Founder notification | Subasri → Sharmila |
-| Total employees | = 10 | ESIC threshold — CA to initiate registration immediately | Sharmila → CA |
-| Total employees | = 20 | PF mandatory threshold — CA to initiate | Sharmila → CA |
-| Annualised attrition | > 25% | People strategy review — Founder meeting | Sharmila |
-| Academy induction completion | < 80% | Escalation investigation | Sharmila |
-| CoC acknowledgements | < 100% | Reminder cycle → DAP Level 1 after 14 days | Subasri → Sharmila |
-| Active PIP | Any Level 3 | Founder briefed immediately | Sharmila |
-| Active DAP | Any Level 3 | Founder briefed immediately; legal counsel consulted | Sharmila |
+| Female employee count | = 10 | POSH mandatory threshold — Founder notification | Owner TBC |
+| Total employees | = 10 | ESIC threshold — CA to initiate registration immediately | Owner TBC → CA |
+| Total employees | = 20 | PF mandatory threshold — CA to initiate | Owner TBC → CA |
+| Annualised attrition | > 25% | People strategy review — Founder meeting | Owner TBC |
+| Academy induction completion | < 80% | Escalation investigation | Owner TBC |
+| CoC acknowledgements | < 100% | Reminder cycle → DAP Level 1 after 14 days | Owner TBC |
+| Active PIP | Any Level 3 | Founder briefed immediately | Owner TBC |
+| Active DAP | Any Level 3 | Founder briefed immediately; legal counsel consulted | Owner TBC |
 
 ---
 
@@ -385,7 +385,7 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 | **Data classification** | CLOSED (individual data); aggregates may be shared |
 | **Retention** | 7 years minimum for all people data |
 | **Tool** | Google Sheets (interim); chropod (future) |
-| **Amendment authority** | Sharmila (metrics and templates); Founder (metrics strategy) |
+| **Amendment authority** | Owner TBC (metrics and templates); Founder (metrics strategy) |
 | **Review cadence** | Annual — May each year; immediate on any new statutory threshold trigger |
 
 ---
@@ -413,5 +413,6 @@ Per Blueprint §17.4, the following data governance rules are non-negotiable:
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.1 → v1.1.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |

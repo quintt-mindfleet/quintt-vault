@@ -33,7 +33,7 @@ tags: [hr, posh, icc, compliance, legal, external-member, shww-act-2013, p0]
 
 ---
 
-> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21). Prior vault records named Sharmila as ICC Presiding Officer and Subasri as ICC member; those engagements were pre-governance, verbal, and experimental — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
+> 🚨 COMPLIANCE GAP — POSH ICC NEVER VALIDLY CONSTITUTED (correction 2026-08-21; pre-governance name references purged 2026-09-17). Prior vault records assigned the ICC Presiding Officer and ICC member roles to pre-governance individuals; those engagements were verbal, experimental, and never papered — no written offer, agreement, or signature ever existed — and the ICC was therefore NEVER validly constituted under SHWW Act 2013 §4 (no external member was ever onboarded). This is a live statutory exposure, not a documentation task: Founder + law firm must constitute a compliant ICC before any complaint could arise. All in-document ICC role assignments are void. **Interim owner: Founder (Anand Ganesan).** See Decision-Log `D-2026-08-21-personnel-roster-correction`.
 
 
 ## §1 — PURPOSE (WHY)
@@ -70,7 +70,7 @@ This document is the operational brief for identifying, vetting, approaching, ap
 
 | Role | Responsible | Accountable | Consulted | Informed |
 |---|---|---|---|---|
-| Sharmila (Presiding Officer) | ✅ Identify, approach, onboard | ✅ | | |
+| Owner TBC (Presiding Officer) | ✅ Identify, approach, onboard | ✅ | | |
 | Anand Ganesan (Founder) | | ✅ Final approval | ✅ | ✅ |
 | Legal counsel | | | ✅ Review appointment letter | |
 | chropod | ✅ Track status, flag delay | | | |
@@ -98,8 +98,8 @@ As of 2026-05-22, the Quintuple ICC is comprised of:
 
 | Role | Name | Capacity | Status |
 |---|---|---|---|
-| Presiding Officer | ~~Sharmila~~ *(VOID 2026-08-21 — pre-governance verbal engagement; never validly appointed)* | — | ❌ VOID — see banner |
-| Member | ~~Subasri~~ *(VOID 2026-08-21 — pre-governance verbal engagement)* | — | ❌ VOID — see banner |
+| Presiding Officer | Owner TBC | — | ❌ VOID — see banner |
+| Member | Owner TBC | — | ❌ VOID — see banner |
 | Member | Anu Anand | 5% Shareholder | ✅ Confirmed |
 | External Member | To be appointed | NGO / legal-social work background | 🔴 PENDING — ICC incomplete |
 
@@ -149,7 +149,7 @@ Priority profile (in order of preference):
 
 ### 5.4 Sourcing channels
 
-Sharmila to approach in the following sequence:
+Owner TBC to approach in the following sequence:
 
 **Channel 1 — Tamil Nadu State Commission for Women**
 Contact the Tamil Nadu State Commission for Women for referrals to qualified NGO professionals who serve as external ICC members for companies.
@@ -170,7 +170,7 @@ SHRM India, NHRD Chennai chapter — request peer referral to qualified external
 
 **Step 1 — Identify 3–5 candidates** from the sourcing channels above within 7 days.
 
-**Step 2 — Initial conversation (Sharmila)**
+**Step 2 — Initial conversation (Owner TBC)**
 15-minute call to explain the role, Quintuple's size, ICC composition, time commitment, and allowance. Assess interest and availability.
 
 **Step 3 — Conflict of interest check**
@@ -186,7 +186,7 @@ Issued on Quintuple letterhead, reviewed by legal counsel, signed by Founder. Le
 Candidate countersigns appointment letter. Copy filed in: `Quintuple-KB/05_People/ICC-External-Member/`
 
 **Step 7 — ICC formally constituted**
-Sharmila sends written confirmation to all ICC members that the ICC is now legally constituted. Founder informed. Record filed.
+Owner TBC sends written confirmation to all ICC members that the ICC is now legally constituted. Founder informed. Record filed.
 
 ### 5.6 Terms of engagement
 
@@ -203,7 +203,7 @@ Sharmila sends written confirmation to all ICC members that the ICC is now legal
 
 If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 
-- Sharmila escalates to Founder in writing
+- Owner TBC escalates to Founder in writing
 - Founder activates personal network for referrals (SIASC leadership, legal counsel)
 - Founder joins the next outreach call directly
 - If no appointment by June 21 (30 days), Quintuple engages a professional POSH compliance firm to source the external member on an expedited basis
@@ -217,7 +217,7 @@ If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 | **Governing statute** | SHWW Act 2013 §4(2)(c); SHWW Rules 2013 Rule 4 |
 | **Quintuple policy authority** | [[quintuple-posh-policy-v1.0]] §3 |
 | **Non-compliance consequence** | ICC legally inoperative; penalty under SHWW Act §26 (up to ₹50,000 for first offence; cancellation of business licences for repeated offences) |
-| **Escalation path** | Sharmila → Founder → External legal counsel |
+| **Escalation path** | Owner TBC → Founder → External legal counsel |
 | **Appointment record** | Signed letter filed in `Quintuple-KB/05_People/ICC-External-Member/` |
 | **Review authority** | Founder (sole) |
 
@@ -249,5 +249,6 @@ If no candidate is confirmed by June 7, 2026 (14 days from policy lock):
 
 | Date | Change |
 |---|---|
+| 2026-09-17 | Sharmila/William/Subasri references removed (non-org, D-2026-08-28); see this row for detail. |
 | 2026-08-21 | Ownership correction — pre-governance verbal engagements removed from canon; interim owner Founder; POSH ICC marked never-validly-constituted. Banner added; substantive process content unchanged. See Decision-Log `D-2026-08-21-personnel-roster-correction`. |
 | 2026-08-21 | Governance Invariance closure — version/timestamp correction for the 2026-08-21 ownership/banner edits (25569ef): version v1.0 → v1.0.1 (Authoring Protocol §8 locked-doc patch-bump); last_updated set. No content change in this pass. |
