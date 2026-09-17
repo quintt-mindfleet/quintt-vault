@@ -51,6 +51,7 @@ This table is a **live tracker.** researchpod updates the Status, Last Maintaine
 | 1 | Market-Intelligence-Index-v1.0 | 1 — Market Intelligence | Monthly | — | researchpod / [[masterpod]], [[cmopod]], [[salespod]] | 🟡 Not yet authored | — | — |
 | 2 | India-AI-Governance-Index-v1.0 | 2 — Regulatory Monitoring | Monthly | most-urgent regulatory | researchpod / [[legalpod]] (consumer) | 🟡 Not yet authored | — | — |
 | 3 | Vertical-Intelligence-Index — Distribution | 3 — Vertical Intelligence | Quarterly (monthly when active) | — | researchpod / [[masterpod]], [[salespod]] | 🟡 Not yet authored | — | — |
+| 3b | Vertical-Intelligence-Index — Agri-OS | 3 — Vertical Intelligence | Quarterly (monthly when in active sales motion) | New candidate vertical, not yet in Canonical-Facts §7 vertical roster — flagged for masterpod review, see note below | researchpod / [[masterpod]], [[salespod]] | 🔵 Authored — awaiting activation trigger | 2026-09-17 | 2026-12-17 |
 | 4 | Vertical-Intelligence-Index — Education | 3 — Vertical Intelligence | Quarterly (monthly when active) | partly captured in [[Edu-OS-Reconnaissance-Methodology]] | researchpod | 🟡 Not yet authored | — | — |
 | 5 | College-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Weekly (active Academy sales cycle) | P0 — gated to before Academy sales outreach | researchpod / [[salespod]] | 🔵 Authored — awaiting trigger | — | — |
 | 6 | Distributor-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Biweekly (active Distributor OS sales) | P1 | researchpod / [[salespod]] | 🟡 Not yet authored | — | — |
@@ -58,6 +59,25 @@ This table is a **live tracker.** researchpod updates the Status, Last Maintaine
 | 8 | Organisational-Pattern-Library-v1.0 | 7 — Organisational Learning | After each [[pmopod]] retrospective cycle | P2 — gated to first retrospective | researchpod (synthesises pmopod input) | 🟡 Not yet authored | — | — |
 **Status legend:** 🟡 Not yet authored · 🔵 Authored — awaiting activation trigger (cadence not started; see §5.1–§5.2) · 🟢 Active (authored, maintained on cadence) · 🟠 Overdue (cadence missed — see §4.3) · ⚪ Dormant (domain/vertical de-activated — §5.4).
 All indexes live under `06_Research/<domain-folder>/` per Blueprint Appendix B. This Registry, being the governing protocol rather than an intelligence artefact, lives in the Research function folder.
+
+> **Note on Agri-OS (added 2026-09-17):** This entry covers a newly
+> authored, locked Vertical Intelligence Brief for a candidate
+> "Agri-OS" vertical (`06_Research/03_Vertical-Intelligence/Agri/`).
+> Agri-OS does not currently appear in [[Canonical-Facts-v2026-05]]
+> §7's vertical roster (Distributor OS, Academy, Pharma-OS,
+> Logistics-OS, Collections-OS, Clinic-OS, Edu-OS). Per the canon-
+> write gate, researchpod cannot add it to that roster — this
+> registry entry documents that research work exists, not that the
+> vertical is canonically activated. If the research findings warrant
+> promotion, a PROPOSAL packet to masterpod/Strategy is the correct
+> next step, separate from this registry update.
+>
+> **Also flagged for masterpod attention:** this registry's Domain 3
+> section does not currently list Pharma-OS, Logistics-OS, or
+> Collections-OS, despite locked Vertical Intelligence Briefs existing
+> for all three since 2026-05-30. This predates this session and is
+> not corrected here — surfaced for a decision on whether a registry
+> cleanup pass is warranted.
 ---
 ## §3 — THE COMMON STANDING-INDEX SCHEMA
 Every Standing Index inherits the structure below. The schema is not optional house style — it is the precondition for the eight indexes to function as one coherent, queryable, fine-tunable corpus rather than eight divergent documents. An index that does not follow this schema is returned for alignment.
