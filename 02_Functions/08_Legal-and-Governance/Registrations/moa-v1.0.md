@@ -17,7 +17,7 @@ reg_no: null
 srn: 1-20991079159
 issue_date: 2025-09-13
 issuing_authority: MCA / ROC (SPICe filing)
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/MOA.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: ffb15a6acb10c1595c6d2a86270412ab1fd1fbea9425229b193a6fc31a320edf
 related:
   - "[[certificate-of-incorporation-v1.0]]"

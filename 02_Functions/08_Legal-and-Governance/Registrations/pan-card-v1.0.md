@@ -17,7 +17,7 @@ reg_no: AABCQ1684L
 srn: null
 issue_date: 2025-09-17
 issuing_authority: Income Tax Department (NSDL/UTIITSL allotment)
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/PAN.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: 827fbd209c8ec80481f425f400f7cb9524a7ac3f16056cc706c65745ff812963
 related:
   - "[[certificate-of-incorporation-v1.0]]"

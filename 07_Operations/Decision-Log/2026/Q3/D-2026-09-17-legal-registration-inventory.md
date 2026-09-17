@@ -115,9 +115,16 @@ registry entry). Changes:
 - `access`: `Founder only · legalpod (mediated)` → `full-read-all-team`
 - `persona_routing`: added `masterpod`, `cfopod` alongside `legalpod`
 
+### 3. `source` field text correction
+
+Correction 3 — source field text corrected across all 8 records; it previously and
+incorrectly stated the source file was unavailable locally, when in fact it was present
+at ingestion (as Correction 1's hash verification confirms).
+
 ## Changelog
 
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Correction 1 — 8/8 `source_sha256` values verified against local certificate folder (all matched; retained unchanged). |
 | v1.0 | 2026-09-17 | Correction 2 — `dsc-anand-g-v1.0` frontmatter aligned to registry standard (type, classification, access, persona_routing). |
+| v1.0 | 2026-09-17 | Correction 3 — source field text corrected across all 8 records; it previously and incorrectly stated the source file was unavailable locally, when in fact it was present at ingestion (as Correction 1's hash verification confirms). |

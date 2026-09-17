@@ -19,7 +19,7 @@ issue_date: 2025-11-07
 filed_date: 2025-11-07
 issuing_authority: MCA / ROC
 board_resolution_no: "01 (dated 25-Sep-2025)"
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/SD_FORM_INC-20A_QUITUPLE.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: 6c2626f99515a449a815fa0ec444e7dbfc90551009c8ef21fad37b3ce15ae296
 related:
   - "[[certificate-of-incorporation-v1.0]]"

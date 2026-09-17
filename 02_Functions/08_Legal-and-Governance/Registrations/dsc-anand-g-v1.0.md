@@ -19,7 +19,7 @@ class: "Class 3 Individual"
 valid_from: 2024-10-07
 valid_to: 2027-10-07
 instrument_type: digital-signature-certificate
-source: user-upload (no local file path available — ingested from DSC .cer on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/AG - DSC.cer, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: 9efaf99d0ef9f3adc99dc64ea759ea00c5885762a22fedcab8a3f72663eb7d74
 related:
   - "[[certificate-of-incorporation-v1.0]]"

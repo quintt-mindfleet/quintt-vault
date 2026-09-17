@@ -18,7 +18,7 @@ srn: null
 issue_date: 2025-09-17
 issuing_authority: Income Tax Department
 reference_no: 88305928017123/TAN/NEW
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/TAN.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: bf454163d212ef7f1d7b332010abf60f61961c4b4b682be408159e8ccc745586
 related:
   - "[[certificate-of-incorporation-v1.0]]"

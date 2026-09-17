@@ -18,7 +18,7 @@ srn: null
 issue_date: 2025-09-17
 issuing_authority: MCA / ROC Manesar (CRC Manesar)
 registered_office: 4/608 V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram-600041, Tamil Nadu
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/Incorporation Certificate.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: 29609949ad1802b28e73cb79a720c47e669f26c9c49a70c0b6fde326bb60a32b
 related:
   - "[[pan-card-v1.0]]"

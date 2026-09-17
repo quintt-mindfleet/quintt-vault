@@ -21,7 +21,7 @@ landlord: Spacelance Office Solutions Pvt Ltd
 premises: "4/608 G1 V.O.C. Street Desk #495, Kottivakkam, Perungudi OMR, Chennai-600041"
 rent: "₹17,000/year incl. GST"
 renewal_status: active-pending-renewal
-source: user-upload (no local file path available — ingested from PDF text extraction on 2026-09-17)
+source: "local file — Admin/Registration/Certificate/Quintuple Rental Agreement.pdf, present at ingestion; source_sha256 verified against it on 2026-09-17"
 source_sha256: a34fa58b0106256ca1b97ec2ce1ac5ae5aafd3c7284f5a24bb74bc5175d3bd6b
 related:
   - "[[certificate-of-incorporation-v1.0]]"
