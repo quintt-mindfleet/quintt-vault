@@ -128,3 +128,24 @@ at ingestion (as Correction 1's hash verification confirms).
 | v1.0 | 2026-09-17 | Correction 1 — 8/8 `source_sha256` values verified against local certificate folder (all matched; retained unchanged). |
 | v1.0 | 2026-09-17 | Correction 2 — `dsc-anand-g-v1.0` frontmatter aligned to registry standard (type, classification, access, persona_routing). |
 | v1.0 | 2026-09-17 | Correction 3 — source field text corrected across all 8 records; it previously and incorrectly stated the source file was unavailable locally, when in fact it was present at ingestion (as Correction 1's hash verification confirms). |
+
+---
+
+## Addendum — 2026-09-17 (DD Report ingest)
+
+**LEGAL-DD-INGEST-001** — Maruthappan & Associates Due Diligence Report ingested as a
+**legal/audit-scope record only** (metadata-only): [[maruthappan-dd-report-v1.0]].
+
+- **Full file:** `/Users/ag/Downloads/Quintuple_PreSeed_DDreport_final after DSC.pdf`
+- **SHA-256:** `d278209638706baec84b413e16f06b07aa38bbdd9575e33b14fa3c2a41219bf9`
+- **UDIN:** `26220523GEDVSI8796` — corroborates the 95/5 cap table per
+  [[D-2026-08-28-team-cap-table-correction]]; no conflict.
+- **Scope boundary:** the report's **financial/fundraising content** (tranche structure,
+  burn, bank balance, investment recommendation) is **flagged for masterpod**, not
+  transcribed or resolved in this pass. These are not filed in the legal record.
+
+## Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v1.0 | 2026-09-17 | Addendum — Maruthappan & Associates DD report ingested as metadata-only legal/audit-scope record; financial/fundraising content flagged for masterpod, not resolved in this pass. |
