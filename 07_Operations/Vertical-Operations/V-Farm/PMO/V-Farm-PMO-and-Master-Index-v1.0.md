@@ -2,7 +2,7 @@
 title: "V-Farm — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -68,8 +68,8 @@ status, (4) no open decision blocking downstream build.
 |---|---|---|---|---|
 | VF-01 | PMO & Master Index (this doc) | PMO | living | this doc |
 | VF-02 | ADR-001: Core Reuse Strategy | Architecture | living | [[V-Farm-ADR-001-Core-Reuse-Strategy-v1.0]] |
-| VF-03 | IP Boundary Spec | Architecture | planned | [[V-Farm-IP-Boundary-Spec-v1.0]] |
-| VF-04 | Data Model | Architecture | planned | [[V-Farm-Data-Model-v1.0]] |
+| VF-03 | IP Boundary Spec | Architecture | living | [[V-Farm-IP-Boundary-Spec-v1.0]] |
+| VF-04 | Data Model | Architecture | living | [[V-Farm-Data-Model-v1.0]] |
 | VF-05 | System Architecture | Architecture | planned | [[V-Farm-System-Architecture-v1.0]] |
 | VF-06 | Module Specs (consolidated) | Module-Specs | planned | [[V-Farm-Module-Specs-v1.0]] |
 | VF-07 | Execution Register | PMO | planned | [[V-Farm-Execution-Register-v1.0]] |
@@ -96,3 +96,4 @@ None as of this index's authoring. VF-02 (ADR-001) is authored in this same pack
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-09-18 | Initial index. 7-document register established, right-sized against platform-vertical precedent. Scope boundary vs. platform-vertical status stated explicitly. | masterpod, Founder-approved |
+| v1.1 | 2026-09-18 | VF-03, VF-04 stage bumped planned→living. Related: V-Farm-Initiative-Blueprint-v1.0 → v1.1 (renamed, Filter-4 corrected). | masterpod |
