@@ -77,3 +77,47 @@ and non-destructive.
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Created — legal registration inventory ingestion logged. |
+
+---
+
+## Correction — 2026-09-17 (same day)
+
+Frontmatter-only correction to the same-day ingestion pass. No rename, no version bump
+(per VMA §8 freeze-in-place).
+
+### 1. `source_sha256` verification
+
+All 8 source files were located locally at
+`.../Anand/Quintuple Technology/New files/Admin/Registration/Certificate/`. SHA-256 was
+recomputed from the local files for each record; **all 8 recomputed hashes match the
+recorded values bit-for-bit** — the recorded hashes are accurate real hashes of the
+on-disk sources, so no field was replaced and none required a
+`source_verification: not-computed` marker.
+
+| Record | Source file | Result |
+|---|---|---|
+| certificate-of-incorporation-v1.0 | `Incorporation Certificate.pdf` | Hash recomputed — matches, retained |
+| pan-card-v1.0 | `PAN.pdf` | Hash recomputed — matches, retained |
+| tan-allotment-v1.0 | `TAN.pdf` | Hash recomputed — matches, retained |
+| moa-v1.0 | `MOA.pdf` | Hash recomputed — matches, retained |
+| aoa-v1.0 | `AOA.pdf` | Hash recomputed — matches, retained |
+| inc-20a-commencement-of-business-v1.0 | `SD_FORM_INC-20A_QUITUPLE.pdf` | Hash recomputed — matches, retained |
+| dsc-anand-g-v1.0 | `AG - DSC.cer` | Hash recomputed — matches, retained |
+| registered-office-rental-agreement-v1.0 | `Quintuple Rental Agreement.pdf` | Hash recomputed — matches, retained |
+
+### 2. `dsc-anand-g-v1.0.md` frontmatter alignment
+
+Match the other 7 records' access pattern (person-level credential now treated as company
+registry entry). Changes:
+
+- `type`: `personal-record` → `registry`
+- `classification`: `Closed IP` → `Hybrid IP`
+- `access`: `Founder only · legalpod (mediated)` → `full-read-all-team`
+- `persona_routing`: added `masterpod`, `cfopod` alongside `legalpod`
+
+## Changelog
+
+| Version | Date | Note |
+|---|---|---|
+| v1.0 | 2026-09-17 | Correction 1 — 8/8 `source_sha256` values verified against local certificate folder (all matched; retained unchanged). |
+| v1.0 | 2026-09-17 | Correction 2 — `dsc-anand-g-v1.0` frontmatter aligned to registry standard (type, classification, access, persona_routing). |

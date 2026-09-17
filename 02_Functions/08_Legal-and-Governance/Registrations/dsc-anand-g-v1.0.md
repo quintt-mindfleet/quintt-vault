@@ -1,15 +1,16 @@
 ---
 title: "DSC — Anand G (Founder, Quintuple Technology Private Limited)"
-type: personal-record
+type: registry
 status: locked
 version: v1.0
 last_updated: 2026-09-17
 owner: Anand Ganesan (Founder & MD)
-classification: Closed IP
-access: Founder only · legalpod (mediated)
+classification: Hybrid IP
+access: full-read-all-team
 persona_routing:
   - legalpod
   - masterpod
+  - cfopod
 holder: "Anand G"
 issuer: eMudhra Limited
 serial_no: 0188C5E1
