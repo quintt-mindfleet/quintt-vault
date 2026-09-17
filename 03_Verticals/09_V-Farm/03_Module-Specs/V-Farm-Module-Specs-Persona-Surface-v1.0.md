@@ -2,7 +2,7 @@
 title: "V-Farm — Persona Surface & Integration Module Specs (VF-06b)"
 type: vertical-kb
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -169,7 +169,7 @@ discipline) unless build reveals a real need for one.
 
 | Item | Integration | Disposition | Note |
 |---|---|---|---|
-| VF-INT-001 | OTP auth provider | Full | Any Indian OTP/SMS-auth provider with a sandbox tier — pick at build time, not specced here. |
+| VF-INT-001 | OTP auth provider | Full | Any Indian OTP/SMS-auth provider with a sandbox tier — pick at build time, not specced here. Vendor selection deliberately deferred (2026-09-18, Founder decision) — current stub in vfarm-app/src/server.ts accepts any 6-digit OTP for local MVP development. Real provider integration (request/verify contract, session-token handling) is a pre-M1-demo task, not a blocker for backend logic development. |
 | VF-INT-002 | Payment gateway | Full | **Full but sandbox-only** — live merchant onboarding is a V-FARM-side dependency (KYC, settlement account), not a Quintuple build item; flag this distinction to VA5 explicitly so "Full" isn't misread as "live payments work on day one." |
 | VF-INT-003 | Geocoding/routing/maps | — | Deferred |
 | VF-INT-004 | Push notifications | — | Deferred |
@@ -209,3 +209,4 @@ discipline) unless build reveals a real need for one.
 | v1.0 | 2026-09-18 | Initial Persona Surface & Integration specs (Customer/Farmer/Cutting-Center/Delivery/Admin/CCTV/APIs/Integrations/Testing) against the derived Item-Level Register. Resolves VF-06a §5 item 2 (manual task creation for cutting-center/delivery). Carries forward Database and Customer-App unnamed-item gaps as unresolved. | masterpod, Founder-approved |
 | v1.1 | 2026-09-18 | Customer App gap resolved by Founder decision (S5, logged in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-CUS-005 → Partial (ownership-status view off M1 critical path), VF-CUS-013 → Partial (invoice display without computed total pending VF-ORD-004). §1 now specs all 5 Full + 2 Partial items (14 total — 7 Deferred named, not specced); §0 item 1 (Database) marked resolved (see VF-06a §0); §10 Open Items reduced (Customer App gap removed). Frontmatter-only version bump v1.0→v1.1, filename unchanged. | masterpod, Founder-approved |
 | v1.2 | 2026-09-18 | VF-FRM-009 build note updated to reference the resolved Orders pricing basis (VF-06a §3) — admin-set catalogue price, not deferred multi-party calculation. Frontmatter-only version bump v1.1→v1.2, filename unchanged. | masterpod, Founder-approved |
+| v1.3 | 2026-09-18 | VF-INT-001 vendor decision formally flagged — vendor selection deliberately deferred (Founder decision); code stub accepts any 6-digit OTP for local MVP development; real provider integration (request/verify contract, session-token handling) scoped as a pre-M1-demo task, not a backend-logic blocker. Version bump v1.2→v1.3, filename unchanged. | masterpod, Founder-approved |
