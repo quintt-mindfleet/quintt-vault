@@ -106,4 +106,4 @@ it is a navigation improvement, not a correctness gap.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-09-17 | Initial function-level technical status, authored following the full Notion-to-vault migration of Distributor OS's Product-Architecture corpus (8 groups, 254 documents). | ctopod (Engineering) |
+| v1.0 | 2026-09-17 | Initial function-level technical status, authored following the full Notion-to-vault migration of Distributor OS's Product-Architecture corpus (8 groups, 253 documents). | ctopod (Engineering) |
