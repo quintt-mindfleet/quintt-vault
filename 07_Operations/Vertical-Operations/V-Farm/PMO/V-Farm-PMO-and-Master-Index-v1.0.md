@@ -11,7 +11,7 @@ access: full-read-all-team
 persona_routing: [ctopod, masterpod]
 governs: "The complete document register for the V-Farm client engagement — every architecture doc, ADR, spec, and execution log that exists or is owed, tracked by stage. Single entry point for build status."
 related:
-  - "[[V-Farm-Initiative-Blueprint-v1.0]]"
+  - "[[V-Farm-Initiative-Blueprint-v1.1]]"
   - "[[V-Farm-Engagement-Terms-v1.0]]"
   - "[[V-Farm-SRS-Ingest-Record-v1.0]]"
   - "[[D-2026-09-16-va5-investment-vfarm-engagement]]"
@@ -39,7 +39,7 @@ avoid the category-confusion Academy Platform's own PMO index had to flag re: Ed
 
 **What this index tracks:** Architecture, ADRs, data model, and build-execution status
 for the software deliverable only. Commercial terms are governed by
-`V-Farm-Engagement-Terms-v1.0`; strategic rationale by `V-Farm-Initiative-Blueprint-v1.0`;
+`V-Farm-Engagement-Terms-v1.0`; strategic rationale by `V-Farm-Initiative-Blueprint-v1.1`;
 neither is duplicated here.
 
 **Document count discipline:** This engagement is scoped to 7 documents total — right-sized
