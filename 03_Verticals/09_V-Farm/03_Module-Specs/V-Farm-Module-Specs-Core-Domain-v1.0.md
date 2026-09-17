@@ -2,7 +2,7 @@
 title: "V-Farm — Core Domain Module Specs (VF-06a)"
 type: vertical-kb
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -117,7 +117,22 @@ Schema split per VF-04 §2/§3. Only Full/Partial items specced; the 1 Deferred 
 
 ## §5 — Open Items
 
-None. All Core Domain modules fully specced and build-ready as of 2026-09-18.
+1. **Known risk, accepted, non-blocking (2026-09-18): `packAndQC`'s two-phase
+   transaction is not atomic.** Implementation note (build-time discovery, not
+   a design decision made here): `vfarm-app/cutting-center-app/index.ts`'s
+   `packAndQC` cannot wrap QC approval, QR generation, and the `packed` status
+   transition in a single database transaction, because `generateQR` is an
+   external call to `iaags-core/traceability` that must complete between two
+   separate commits. If the process fails between those two commits, a
+   package can be left `qc_status='approved'` while its cutting-center request
+   is stranded at `weighed` — a half-committed state no rollback can recover.
+   `generateQR` is also not idempotent: a retry after partial failure would
+   emit a duplicate `traceability.qr_generated` audit event.
+   **Accepted for MVP** — low-probability under current single-user local
+   development. **Must be resolved before any production/multi-user
+   deployment** — via an idempotency key on QR generation, or restructuring
+   to avoid the external call mid-transaction. Tracked here so it isn't
+   rediscovered cold at M2 or production planning.
 
 ---
 
@@ -128,3 +143,4 @@ None. All Core Domain modules fully specced and build-ready as of 2026-09-18.
 | v1.0 | 2026-09-18 | Initial Core Domain specs (Entitlement synthesized, Wallet, Orders, Database) against the derived Item-Level Register. Two build-blocking gaps flagged (§0 Database disposition, §3 Orders pricing sequencing) rather than resolved by assumption. | masterpod, Founder-approved |
 | v1.1 | 2026-09-18 | Database disposition resolved by Founder decision (S5, logged in `V-Farm-SRS-Ingest-Record-v1.0` §Item-Level Register): VF-DB-005 → Deferred (tied to VF-ORD-004 settlement pricing); remaining 2 signed-Deferred accepted as favorable-to-client variance (6F/3P/1D vs 4F/3P/3D signed). §0 blocking flag removed; §4 completed with six confirmed Full rows (VF-DB-001/003/006/007/009/010); §5 Open Items reduced to the single remaining item — Orders pricing sequencing (VF-ORD-004/005/007, blocking for Orders only). Frontmatter-only version bump v1.0→v1.1, filename unchanged. | masterpod, Founder-approved |
 | v1.2 | 2026-09-18 | Orders pricing-sequencing resolved by Founder decision: VF-ORD-005/007 Partial scope defined as wallet deduction against VF-ADM-004's admin-set catalogue price, not a calculated multi-party total. No new build required. §5 Open Items now empty — VF-06a fully build-ready. Frontmatter-only version bump v1.1→v1.2, filename unchanged. | masterpod, Founder-approved |
+| v1.3 | 2026-09-18 | §5 Open Items: logged packAndQC two-phase transaction risk (non-atomic QC-approve → QR-generate → packed-transition sequence, discovered during build) as accepted-for-MVP, must-resolve-before-production. Frontmatter-only version bump v1.2→v1.3, filename unchanged. | masterpod |
