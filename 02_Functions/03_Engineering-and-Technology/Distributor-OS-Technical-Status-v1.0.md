@@ -65,7 +65,7 @@ document below is strict byte-fidelity verified against its Notion source.
 | Domain | Location | Count |
 |---|---|---|
 | Architecture Decision Records | `Product-Architecture/ADR/` | 18 ADRs + template + registry |
-| System components | `Product-Architecture/Components/` | 24 components + template + registry |
+| System components | `Product-Architecture/Components/` | 24 components (incl. 2 stubs with registry IDs) + 1 unnamed placeholder + template + registry (27) |
 | Data model & RLS | `Product-Architecture/Data-Model/` | 20 tables + registry |
 | Product specifications | `Product-Architecture/Product-Specifications/` | 42 specs + template + registry |
 | Observability (alerts + metrics) | `Product-Architecture/Observability/` | 33 alerts + 65 metrics + 2 registries |
@@ -73,7 +73,7 @@ document below is strict byte-fidelity verified against its Notion source.
 | Release & roadmap | `Product-Architecture/Release-and-Roadmap/` | 10 milestones + registry (dated Q1/Q2 2026 targets — historical record, see note below) |
 | Engineering Control Center | `Product-Architecture/Engineering-Control-Center/` | 4 reports (dated April 2026 — historical audit/readiness snapshots) |
 
-**Total: 254 documents.** Pre-existing governance-framework docs (`Distributor-OS-ADR-Governance-v1.0`,
+**Total: 253 documents.** Pre-existing governance-framework docs (`Distributor-OS-ADR-Governance-v1.0`,
 `Distributor-OS-API-Governance-v1.0`, `Distributor-OS-Data-Model-and-RLS-v1.0`,
 `Distributor-OS-Engineering-Governance-v1.0`, `Distributor-OS-System-Architecture-v1.0`)
 remain the standing rules; the migrated corpus is the instance layer those rules govern.
