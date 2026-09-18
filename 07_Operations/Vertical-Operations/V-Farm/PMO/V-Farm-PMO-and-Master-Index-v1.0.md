@@ -2,7 +2,7 @@
 title: "V-Farm — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.5
+version: v1.6
 last_updated: 2026-09-18
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -42,7 +42,7 @@ for the software deliverable only. Commercial terms are governed by
 `V-Farm-Engagement-Terms-v1.0`; strategic rationale by `V-Farm-Initiative-Blueprint-v1.1`;
 neither is duplicated here.
 
-**Document count discipline:** This engagement is scoped to 8 documents total — right-sized
+**Document count discipline:** This engagement is scoped to 9 documents total — right-sized
 for a solo, 45–60 day, single-client build, deliberately smaller than the Distributor-OS/
 Edu-OS/Academy corpora, which are platform-vertical-scale. No per-component specs,
 observability docs, or runbooks are authored at this stage. If `iaags-core` (see §3, ADR-001)
@@ -74,6 +74,7 @@ status, (4) no open decision blocking downstream build.
 | VF-06a | Module Specs — Core Domain | Module-Specs | living | [[V-Farm-Module-Specs-Core-Domain-v1.0]] |
 | VF-06b | Module Specs — Persona Surface & Integration | Module-Specs | living | [[V-Farm-Module-Specs-Persona-Surface-v1.0]] |
 | VF-07 | Execution Register | PMO | planned | [[V-Farm-Execution-Register-v1.0]] |
+| VF-08 | Vendor & External Service Decisions | Vendors | living | [[V-Farm-Vendor-Decisions-v1.0]] |
 
 **Dependency chain:** VF-03 and VF-04 depend on VF-02. VF-05 depends on VF-02–VF-04.
 VF-06a (Core Domain) and VF-06b (Persona Surface & Integration) depend on VF-05 and the
@@ -81,7 +82,9 @@ existing `V-Farm-Engagement-Terms-v1.0` Schedule A (62 Full / 15 Partial / 35 De
 across 12 modules — not re-litigated, only extended where Schedule A doesn't already
 specify build-level detail). VF-06b also reads the derived Item-Level Register in
 `V-Farm-SRS-Ingest-Record-v1.0` for its per-item dispositions. VF-07 depends on VF-06a/VF-06b
-and is the only document updated continuously once build starts.
+and is the only document updated continuously once build starts. VF-08 (Vendor Decisions)
+records the external-service choices behind VF-06b §7/§8 (VF-INT-001–008) and is referenced
+by VF-06b's integration specs.
 
 This sequence implements Phase 0 (Baseline & Freeze) and part of Phase 1 (Security Spine)
 of `Vertical-Build-Methodology-v1.0` — no code is written until VF-02 through VF-05 lock.
@@ -104,3 +107,4 @@ None as of this index's authoring. VF-02 (ADR-001) is authored in this same pack
 | v1.3 | 2026-09-18 | VF-06b stage bumped planned→living — all 8 design docs now living except VF-07 (Execution Register). Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.4 | 2026-09-18 | VF-06a §0 (Database disposition) and VF-06b §1 (Customer App Partial naming) build-blockers resolved by Founder decision, logged as S5 signals in `V-Farm-SRS-Ingest-Record v1.2` §Item-Level Register. Both spec docs bumped to v1.1 in the same authoring packet. Only remaining open item: Orders pricing-sequencing (VF-06a §3/§5 item 2). Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.5 | 2026-09-18 | Orders pricing-sequencing (last remaining open item) resolved by Founder decision — VF-06a/VF-06b bumped to v1.2. All 8 design documents (VF-01–VF-06b) now fully build-ready with zero open blockers. VF-07 (Execution Register) remains the only planned document, to be seeded on build start. Frontmatter-only bump, filename unchanged. | masterpod |
+| v1.6 | 2026-09-18 | Added VF-08 — Vendor & External Service Decisions ([[V-Farm-Vendor-Decisions-v1.0]]) under 04_Vendors/. Records vendor choices behind VF-INT-001–008: Tier 1 pending consent (Supabase, Fly.io); Tier 2/Tier 3 decided (MSG91, Razorpay, WATI, Firebase, OSRM, Cloudflare R2); VF-INT-007 client-dependent. Added to dependency chain; document count 8→9. Frontmatter-only bump, filename unchanged. | masterpod |
