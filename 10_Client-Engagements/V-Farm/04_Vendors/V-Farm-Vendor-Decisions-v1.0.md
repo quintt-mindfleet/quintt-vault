@@ -12,7 +12,7 @@ related:
   - "[[V-Farm-Module-Specs-Persona-Surface-v1.0]]"
   - "[[V-Farm-System-Architecture-v1.0]]"
   - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/09_V-Farm/04_Vendors/V-Farm-Vendor-Decisions-v1.0.md"
+vault_path: "Quintuple-KB/10_Client-Engagements/V-Farm/04_Vendors/V-Farm-Vendor-Decisions-v1.0.md"
 tags: [v-farm, vendors, integrations, procurement]
 ---
 

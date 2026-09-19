@@ -14,7 +14,7 @@ related:
   - "[[V-Farm-Data-Model-v1.0]]"
   - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
   - "[[8-Layer-Architecture]]"
-vault_path: "Quintuple-KB/03_Verticals/09_V-Farm/02_Architecture/V-Farm-System-Architecture-v1.0.md"
+vault_path: "Quintuple-KB/10_Client-Engagements/V-Farm/02_Architecture/V-Farm-System-Architecture-v1.0.md"
 tags: [v-farm, system-architecture, topology, iaags-core, 8-layer]
 ---
 

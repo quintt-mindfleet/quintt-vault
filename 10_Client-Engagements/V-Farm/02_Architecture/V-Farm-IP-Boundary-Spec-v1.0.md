@@ -12,7 +12,7 @@ related:
   - "[[V-Farm-ADR-001-Core-Reuse-Strategy-v1.0]]"
   - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
   - "[[V-Farm-Engagement-Terms-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/09_V-Farm/02_Architecture/V-Farm-IP-Boundary-Spec-v1.0.md"
+vault_path: "Quintuple-KB/10_Client-Engagements/V-Farm/02_Architecture/V-Farm-IP-Boundary-Spec-v1.0.md"
 tags: [v-farm, ip-boundary, iaags-core, legal, architecture]
 ---
 

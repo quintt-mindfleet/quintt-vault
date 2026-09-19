@@ -34,7 +34,7 @@ tags: [closed-ip, cap-table, finance, va5, fundraising]
 ## VA5 Investment Terms
 
 - **Instrument:** Equity, ₹1 Cr for 8%, ₹12.5 Cr post-money (₹11.5 Cr pre-money)
-- **Tranche structure:** Tranche 1 = ₹50L, released upon V-FARM MVP completion (see V-FARM Engagement Terms, `03_Verticals/09_V-Farm/`)
+- **Tranche structure:** Tranche 1 = ₹50L, released upon V-FARM MVP completion (see V-FARM Engagement Terms, `10_Client-Engagements/V-Farm/`)
 - **Round type:** Friends & family
 - **Investor:** VA5 Construction Pvt Ltd — CEO G. Manikandan (mani@va5.in), GM P. Selvam (selvam@va5.in), Nungambakkam, Chennai
 - **Strategic context:** VA5 CEO has directly stated capacity to unlock up to ₹150 Cr in further capital across VA5's partner/F&F network, contingent on demonstrated execution across Distributor-OS, Edu-OS, and V-FARM/AgriFly. **Attributed statement, not yet independently verified — treat as investor-stated intent, not committed capital.**

@@ -12,7 +12,7 @@ persona_routing:
   - researchpod
 related:
   - "[[D-2026-09-16-va5-investment-vfarm-engagement]]"
-vault_path: Quintuple-KB/03_Verticals/09_V-Farm/00_Source/V-Farm-SRS-Ingest-Record-v1.0.md
+vault_path: Quintuple-KB/10_Client-Engagements/V-Farm/00_Source/V-Farm-SRS-Ingest-Record-v1.0.md
 tags: [v-farm, ingest-record, srs, requirement-register, vertical-kb]
 ---
 

@@ -14,7 +14,7 @@ persona_routing:
 related:
   - "[[D-2026-09-16-va5-investment-vfarm-engagement]]"
   - "[[V-Farm-SRS-Ingest-Record-v1.0]]"
-vault_path: Quintuple-KB/03_Verticals/09_V-Farm/01_Engagement/V-Farm-Engagement-Terms-v1.0.md
+vault_path: Quintuple-KB/10_Client-Engagements/V-Farm/01_Engagement/V-Farm-Engagement-Terms-v1.0.md
 tags: [v-farm, engagement, mvp, msa, scope]
 ---
 

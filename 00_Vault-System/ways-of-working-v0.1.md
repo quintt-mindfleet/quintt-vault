@@ -30,3 +30,4 @@ tags: [ways-of-working, versioning, vault-governance, operating-rules]
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-09-18 | Initial compilation. Codifies stated version-bump discipline: register/status updates bump frontmatter only (filename unchanged); substantive amendments bump version, rename, and sweep inbound links per Protocol §8. Ambiguous cases default to substantive. | Founder (Anand Ganesan) |
+| v0.1.1 | 2026-09-19 | Taxonomy filing rule. Client engagements (bespoke single-client builds, per the Founder-sale test §1 of `[[Client-Engagements-vs-Platform-Verticals-v1.0]]`) are vault-filed under `10_Client-Engagements/<engagement>/`, PMO under `07_Operations/Client-Operations/<engagement>/`. TAXONOMY: NEVER file a client engagement under `03_Verticals/`. Register + CHANGELOG appended in the same commit (VF-07/Part 6 amendment). | Anand Ganesan (Founder & MD) |

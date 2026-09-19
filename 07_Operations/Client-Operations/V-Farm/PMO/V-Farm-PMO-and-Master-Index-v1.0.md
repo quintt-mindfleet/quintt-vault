@@ -3,7 +3,7 @@ title: "V-Farm — PMO & Master Index"
 type: vertical-kb
 status: living
 version: v1.6
-last_updated: 2026-09-18
+last_updated: 2026-09-19
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Hybrid IP
@@ -15,7 +15,7 @@ related:
   - "[[V-Farm-Engagement-Terms-v1.0]]"
   - "[[V-Farm-SRS-Ingest-Record-v1.0]]"
   - "[[D-2026-09-16-va5-investment-vfarm-engagement]]"
-vault_path: "Quintuple-KB/07_Operations/Vertical-Operations/V-Farm/PMO/V-Farm-PMO-and-Master-Index-v1.0.md"
+vault_path: "Quintuple-KB/07_Operations/Client-Operations/V-Farm/PMO/V-Farm-PMO-and-Master-Index-v1.0.md"
 tags: [v-farm, pmo, master-index, register, engineering]
 ---
 
@@ -73,7 +73,7 @@ status, (4) no open decision blocking downstream build.
 | VF-05 | System Architecture | Architecture | living | [[V-Farm-System-Architecture-v1.0]] |
 | VF-06a | Module Specs — Core Domain | Module-Specs | living | [[V-Farm-Module-Specs-Core-Domain-v1.0]] |
 | VF-06b | Module Specs — Persona Surface & Integration | Module-Specs | living | [[V-Farm-Module-Specs-Persona-Surface-v1.0]] |
-| VF-07 | Execution Register | PMO | planned | [[V-Farm-Execution-Register-v1.0]] |
+| VF-07 | Execution Register | PMO | living | [[V-Farm-Execution-Register-v1.0]] |
 | VF-08 | Vendor & External Service Decisions | Vendors | living | [[V-Farm-Vendor-Decisions-v1.0]] |
 
 **Dependency chain:** VF-03 and VF-04 depend on VF-02. VF-05 depends on VF-02–VF-04.
@@ -107,4 +107,4 @@ None as of this index's authoring. VF-02 (ADR-001) is authored in this same pack
 | v1.3 | 2026-09-18 | VF-06b stage bumped planned→living — all 8 design docs now living except VF-07 (Execution Register). Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.4 | 2026-09-18 | VF-06a §0 (Database disposition) and VF-06b §1 (Customer App Partial naming) build-blockers resolved by Founder decision, logged as S5 signals in `V-Farm-SRS-Ingest-Record v1.2` §Item-Level Register. Both spec docs bumped to v1.1 in the same authoring packet. Only remaining open item: Orders pricing-sequencing (VF-06a §3/§5 item 2). Frontmatter-only bump, filename unchanged. | masterpod |
 | v1.5 | 2026-09-18 | Orders pricing-sequencing (last remaining open item) resolved by Founder decision — VF-06a/VF-06b bumped to v1.2. All 8 design documents (VF-01–VF-06b) now fully build-ready with zero open blockers. VF-07 (Execution Register) remains the only planned document, to be seeded on build start. Frontmatter-only bump, filename unchanged. | masterpod |
-| v1.6 | 2026-09-18 | Added VF-08 — Vendor & External Service Decisions ([[V-Farm-Vendor-Decisions-v1.0]]) under 04_Vendors/. Records vendor choices behind VF-INT-001–008: Tier 1 pending consent (Supabase, Fly.io); Tier 2/Tier 3 decided (MSG91, Razorpay, WATI, Firebase, OSRM, Cloudflare R2); VF-INT-007 client-dependent. Added to dependency chain; document count 8→9. Frontmatter-only bump, filename unchanged. | masterpod |
+| v1.6 | 2026-09-18 | Added VF-08 — Vendor & External Service Decisions ([[V-Farm-Vendor-Decisions-v1.0]]) under 04_Vendors/. Records vendor choices behind VF-INT-001–008: Tier 1 pending consent (Supabase, Fly.io); Tier 2/Tier 3 decided (MSG91, Razorpay, WATI, Firebase, OSRM, Cloudflare R2); VF-INT-007 client-dependent. Added to dependency chain; document count 8→9. Frontmatter-only bump, filename unchanged. | masterpod || v1.6 | 2026-09-19 | VF-07 row flipped planned→living — V-Farm Execution Register ([[V-Farm-Execution-Register-v1.0]]) seeded, mirroring the Founders' signed SRS disposition table (112 items: 62 Full + 15 Partial + 35 Deferred; 77 in scope; ~74 Done; 3 not-started hw-gated; 5 open items w/ logged Founder dispositions). Build-phase **substantially complete** pending staging deploy (operational blocker, not an SRS item). Frontmatter-only bump (last_updated), version stays v1.6, filename unchanged. | masterpod |

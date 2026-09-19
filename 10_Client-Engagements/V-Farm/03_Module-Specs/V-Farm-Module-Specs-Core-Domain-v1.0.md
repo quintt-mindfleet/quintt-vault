@@ -14,7 +14,7 @@ related:
   - "[[V-Farm-IP-Boundary-Spec-v1.0]]"
   - "[[V-Farm-Data-Model-v1.0]]"
   - "[[V-Farm-PMO-and-Master-Index-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/09_V-Farm/03_Module-Specs/V-Farm-Module-Specs-Core-Domain-v1.0.md"
+vault_path: "Quintuple-KB/10_Client-Engagements/V-Farm/03_Module-Specs/V-Farm-Module-Specs-Core-Domain-v1.0.md"
 tags: [v-farm, module-specs, core-domain, m1, iaags-core]
 ---
 

@@ -12,7 +12,7 @@ related:
   - "[[V-Farm-IP-Boundary-Spec-v1.0]]"
   - "[[V-Farm-ADR-001-Core-Reuse-Strategy-v1.0]]"
   - "[[V-Farm-SRS-Ingest-Record-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/09_V-Farm/02_Architecture/V-Farm-Data-Model-v1.0.md"
+vault_path: "Quintuple-KB/10_Client-Engagements/V-Farm/02_Architecture/V-Farm-Data-Model-v1.0.md"
 tags: [v-farm, data-model, schema, iaags-core]
 ---
 
