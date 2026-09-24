@@ -76,13 +76,13 @@ local dev  →  staging  →  production
 
 | Target | Deploy mechanism | Source | Notes |
 |---|---|---|---|
-| academy-frontend | Cloudflare Workers — infra runs `wrangler deploy` | Build artifact from academy-frontend | FE-D1 (SPEC-FE-001 §2); ADR P-004 row 5 |
+| academy-frontend | Fly.io — frontend application `mindfleet-academy-frontend` serving `https://learn.quintt.co.in` | Build artifact from academy-frontend | FE-D1 (SPEC-FE-001 §2); ADR P-004 row 5. See §12 Live Production Reconciliation — this row was historically Cloudflare Workers; corrected here to remove self-contradiction. |
 | academy-platform (Supabase) | `supabase db push`, gated, with rollback | Migration files from academy-platform | PL-D2 (SPEC-PL-001 §2); infra CI only; platform engineers never trigger prod migrations |
-| LiteLLM gateway | On-prem (Mac Mini Pro, AI-ML-Infra §2.1) — infra provisions + monitors | academy-tutor consumes | P-001: all model calls route through LiteLLM; no direct Bedrock calls from app code; gateway stays on-prem |
+| LiteLLM gateway | Fly.io — gateway deployed 2026-09-24 | academy-tutor consumes | P-001: all model calls route through LiteLLM; no direct Bedrock calls from app code. **Deployed 2026-09-24 to region `sin` (Singapore) — NOT `bom` (Mumbai) as ADR P-001 v1.0.2 requires. Region availability under this Fly org unresolved as of this date. OPEN COMPLIANCE GAP — Founder decision required: resolve bom access, or ratify ADR amendment.** |
 | nomic-embed-text v1.5 | On-prem (Mac Mini Pro, AI-ML-Infra §2.1) — infra provisions + monitors | academy-platform ingest consumes | P-001 / P-002; 768-dim cosine; existing deployment |
 | Thin command-centre layer | Infra deploys (Metabase / Langfuse dashboards wired to C6 read-lane) | academy-platform `quintuple_command_ro` read-path | ADR P-004 folded concerns: "Phase-1 surface = Metabase/Langfuse + a thin aggregation layer deployed from infra" |
 
-The on-prem LiteLLM gateway and embedding service run on existing Mac Mini Pro infrastructure (AI-ML-Infra §2.1). Infra owns their health monitoring and restart SOPs; cloud-deploy is not applicable to these components.
+The embedding service (nomic-embed-text v1.5) runs on existing Mac Mini Pro infrastructure (AI-ML-Infra §2.1); infra owns its health monitoring and restart SOPs. LiteLLM gateway hosting moved to Fly.io (target row above; region flag open).
 
 ## §4 Secrets — IN-D3
 
@@ -251,10 +251,11 @@ Frontend requests carry stable request IDs across retry attempts. The API accept
 
 ### Database migration control
 
-Production Supabase migrations are applied through the controlled `academy-platform` workflow after the complete pending migration set is inspected. The migration process must stop if unrelated migrations are pending. Migration 0024 is currently being verified as the remediation for the admin-students incident [[INC-001-admin-students-500]].
+Production Supabase migrations are applied through the controlled `academy-platform` workflow after the complete pending migration set is inspected. The migration process must stop if unrelated migrations are pending. The migration-0024 hypothesis for the admin-students incident [[INC-001-admin-students-500]] was rejected in read-only production verification — 0024 was already applied and is not the cause; the actual fix was API release v18 (commit `0de37b7`, deployed 2026-08-20), and the incident is resolved.
 
 ## CHANGELOG — AP-S12 RECONCILIATION
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2-live-reconciliation | 2026-09-24 | Corrected §3 deploy-target rows to the live Fly.io profile: row 1 Cloudflare Workers → Fly.io (note added per Write 1); LiteLLM gateway on-prem → Fly.io with region flag — deployed `sin` (Singapore), NOT ADR-required `bom` (Mumbai), OPEN COMPLIANCE GAP flagged. Corrected §12 migration text: migration-0024 hypothesis rejected; INC-001 resolved via API v18 (commit `0de37b7`, 2026-08-20). | Founder-approved work record |
 | v1.1-live-reconciliation | 2026-08-20 | Reconciled Fly.io deployment, ZeptoMail SMTP, release/rollback policy, request observability, and controlled migration rules with live commercial operation. Historical Cloudflare/On-Prem design remains preserved as prior baseline pending formal amendment. | Manus AI / Founder-approved work record |

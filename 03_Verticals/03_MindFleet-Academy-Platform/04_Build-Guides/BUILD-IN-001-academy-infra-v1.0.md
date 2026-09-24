@@ -41,7 +41,7 @@ academy-infra/
 ├── deploy/
 │   ├── cloudflare/              # Wrangler deploy — academy-frontend [SPEC-IN-001 §3 target 1]
 │   ├── supabase/                # supabase db push + rollback [SPEC-IN-001 §3 target 2]
-│   └── onprem/                  # nomic config only (Mac Mini Pro) [SPEC-IN-001 §3 target 4]; LiteLLM deploys to Fly.io Mumbai (bom) [SPEC-IN-001 §3 target 3]
+│   └── onprem/                  # nomic config only (Mac Mini Pro) [SPEC-IN-001 §3 target 4]; LiteLLM deploys to Fly.io (region flag: deployed `sin`, not ADR-required `bom` — see §4.2 row 3 / §10) [SPEC-IN-001 §3 target 3]
 ├── ingest/
 │   ├── trigger.sh               # CI-on-canon-commit trigger (SPEC-IN-001 §5 IN-D4)
 │   ├── leakage-grep.sh          # STOP gate — Corpus-Boundary ## Verification & Audit → ### Leakage-Grep Discipline
@@ -66,7 +66,7 @@ Ingest paths grounded in SPEC-IN-001 §5 (## §5 Ingest CI Wiring + Gated Swap �
 | GitHub Actions | [PROPOSED — Mano confirm; IN-D1 gate blocks CI scaffold] | No | SPEC-IN-001 §2 (## §2 CI/CD Platform + Environments — IN-D1, IN-D2) |
 | Wrangler (CF Workers deploy) | [PROPOSED — Mano confirm version] | No | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)) |
 | Supabase CLI (migration deploy) | [PROPOSED — Mano confirm version] | No | SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)) |
-| LiteLLM gateway | Fly.io Mumbai (bom) | Yes — Fly Mumbai residency locked (DPDPA in-region) | SPEC-IN-001 §3 (target 3); ADR P-001 v1.0.2 |
+| LiteLLM gateway | Fly.io — deployed 2026-09-24 to region `sin` (Singapore), NOT ADR-required `bom` (Mumbai) | Region flag OPEN — compliance gap, ADR P-001 v1.0.2 `bom` not satisfied | SPEC-IN-001 §3 (target 3); ADR P-001 v1.0.2 |
 | nomic-embed-text v1.5 | On-prem, Mac Mini Pro, 768-dim cosine | Yes — re-embedding = full index rebuild | ADR P-002; SPEC-IN-001 §3 (target 4) |
 | Langfuse | Self-hosted, India region | Yes — residency rule; query_hash not raw query (see Note above) | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
 | Metabase | Self-hosted, India region | Yes — residency rule | SPEC-IN-001 §6 (## §6 Observability — IN-D5, IN-D8) |
@@ -162,9 +162,9 @@ Source: SPEC-IN-001 §3 (## §3 Deploy Targets (locked obligations)). Five locke
 
 | Target # | Service | Tool | Notes |
 |---|---|---|---|
-| 1 | academy-frontend | `wrangler deploy` | Cloudflare Workers; CI-managed |
+| 1 | academy-frontend | Fly.io — `mindfleet-academy-frontend` at `https://learn.quintt.co.in` | See §10 (Live Production Reconciliation) — this row was historically Cloudflare Workers; corrected here to remove self-contradiction. |
 | 2 | academy-platform (Supabase) | `supabase db push` | Gated; migration rollback: retain prior 1 cycle |
-| 3 | LiteLLM gateway | Fly.io Mumbai (bom) | ADR P-001 v1.0.2 residency; AP-053 DPA gate before live student data |
+| 3 | LiteLLM gateway | Fly.io | ADR P-001 v1.0.2 residency; AP-053 DPA gate before live student data. **Deployed 2026-09-24 to region `sin` (Singapore) — NOT `bom` (Mumbai) as ADR P-001 v1.0.2 requires. Region availability under this Fly org unresolved as of this date. OPEN COMPLIANCE GAP — Founder decision required: resolve bom access, or ratify ADR amendment.** |
 | 4 | nomic-embed-text v1.5 | On-prem (Mac Mini Pro, 768-dim) | ADR P-002 locked embedding model |
 | 5 | Command-centre thin layer | Metabase/Langfuse to C6 | Infra deploys; wired to C6 read-lane |
 
@@ -231,7 +231,7 @@ Three test lanes in `tests/`:
 
 ## §8 Security / RLS
 
-- **8-secret table** (SPEC-IN-001 §4 (## §4 Secrets — IN-D3)): GitHub Actions encrypted secrets for CI (Supabase service-role key, CF API token, RAGAS eval key); infra secrets store for Langfuse API key, quintuple_command_ro, ingest swap credential; Fly.io Mumbai (bom) secrets config for Bedrock credentials + LiteLLM config (ADR P-001 v1.0.2)
+- **8-secret table** (SPEC-IN-001 §4 (## §4 Secrets — IN-D3)): GitHub Actions encrypted secrets for CI (Supabase service-role key, CF API token, RAGAS eval key); infra secrets store for Langfuse API key, quintuple_command_ro, ingest swap credential; Fly.io (region flag: deployed `sin`, not ADR-required `bom` — see §4.2 row 3) secrets config for Bedrock credentials + LiteLLM config (ADR P-001 v1.0.2)
 - **Swap credential**: Founder/infra owner only; manual gated step ONLY — never in automated CI (SPEC-IN-001 §5 IN-D4)
 - **quintuple_command_ro**: infra secrets store; C6 read-lane only; never accessible from customer-facing surfaces (SPEC-IN-001 §4)
 - **AP-053 Bedrock DPA (LAUNCH-BLOCKING)**: do not connect Bedrock to live student data until DPA executed (ADR P-001 ## Consequences FIX-3)
@@ -283,6 +283,7 @@ Three test lanes in `tests/`:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.3 | 2026-09-24 | Deploy-target correction: §4.2 row 1 Cloudflare Workers → Fly.io (note added per Write 2); §4.2 row 3 + tech-stack row + §0 tree comment + §8 secrets — LiteLLM region corrected `bom` → deployed `sin` (Singapore) with OPEN COMPLIANCE GAP flag (ADR P-001 v1.0.2 `bom` not satisfied). | Founder-approved work record |
 | v1.0.2 | 2026-08-10 | LiteLLM gateway hosting aligned with ADR P-001 v1.0.2: tech-stack row + §4.2 target map row 3 moved to Fly.io Mumbai (bom), residency flag updated, §8 secrets reference updated, deploy tree comment decoupled (onprem = nomic only). nomic-embed-text v1.5 remains on Mac Mini Pro — unchanged. | Anand Ganesan (Founder & MD) |
 | v1.0.1 | 2026-06-05 | Cleared §6 query_hash 'pending' banners — SPEC-IN-001 §6 landed at v1.0.1; observability discipline now authoritative. | Build-governance engine |
 
