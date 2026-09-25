@@ -22,7 +22,7 @@ tags: [distributor-os, programme-state, build-history, point-in-time, migrated-f
 ---
 
 > [!note]
-> This document is a **point-in-time snapshot** of the Distributor OS build programme as of **15 March 2026**. It was the active PMO tracking system before the Quintuple-KB vault was established. Current build state may differ. For current programme tracking, see [[Operations-and-PMO-Blueprint-v1.0]] and the Master P0/P1/P2 Action Register.
+> This document is a **point-in-time snapshot** of the Distributor OS build programme as of **15 March 2026**. It was the active PMO tracking system before the Quintuple-KB vault was established. Current build state may differ — see [[Distributor-OS-Programme-Charter-v1.0]] (created 2026-09-25) for current programme tracking. That Charter also corrects this snapshot's repo structure, which no longer matches reality.
 
 ## Metadata (At Snapshot Time)
 
