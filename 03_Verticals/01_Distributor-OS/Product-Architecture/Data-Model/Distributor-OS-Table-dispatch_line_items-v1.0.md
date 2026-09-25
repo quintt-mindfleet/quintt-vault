@@ -105,7 +105,9 @@ flowchart TD
 
 ```
 ADMIN/MANAGER:
-- SELECT/INSERT/UPDATE/DELETE: is_admin_or_manager(tenant_id)
+- SELECT: is_admin_or_manager(tenant_id)
+- INSERT/DELETE: RPC-only (creates versioned rows per stop)
+- UPDATE: RPC-only (override workflow; no in-place mutation of old versions)
 
 STAFF:
 - SELECT: is_staff(tenant_id) AND EXISTS (

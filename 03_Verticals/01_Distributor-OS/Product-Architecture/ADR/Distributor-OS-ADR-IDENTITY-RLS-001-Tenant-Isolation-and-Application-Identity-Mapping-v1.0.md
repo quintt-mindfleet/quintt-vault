@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-17
+last_updated: 2026-09-25
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -161,8 +161,16 @@ staff_profiles
 
 Recommended mapping rule:
 
+> **Correction note (2026-09-25):** this section originally referenced a
+> tenant_memberships.staff_profile_id column that was never part of the
+> canonical schema. The decision itself (deterministic auth.uid() -> staff
+> identity resolution via current_staff_id()) is unchanged; only the
+> literal column reference was factually wrong and is corrected here.
+> Implemented and verified in mindfleet-core-api migration
+> 20260925120100_rls_helper_functions.sql.
+
 ```
-tenant_memberships.staff_profile_id → staff_profiles.id
+staff_profiles.user_id = auth.uid()
 ```
 
 ### 5) Tenant context resolution

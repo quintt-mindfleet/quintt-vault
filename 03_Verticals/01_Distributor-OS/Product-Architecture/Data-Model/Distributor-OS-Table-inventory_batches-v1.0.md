@@ -106,7 +106,8 @@ Because this table affects allocations, keep writes **service-role only** (or vi
 
 ```
 ADMIN/MANAGER:
-- SELECT/INSERT/UPDATE/DELETE: is_admin_or_manager(tenant_id)
+- SELECT: is_admin_or_manager(tenant_id)
+- INSERT/UPDATE/DELETE: Denied (prefer service role / allocator RPC)
 
 STAFF:
 - SELECT/INSERT/UPDATE/DELETE: Denied
