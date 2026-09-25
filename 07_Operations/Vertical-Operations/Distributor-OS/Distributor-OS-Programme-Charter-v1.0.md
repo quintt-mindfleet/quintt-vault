@@ -93,12 +93,52 @@ A weighted estimate across 10 subsystems (schema, planning engine, dispatch life
 
 ## 3. Decision register
 
-Decisions D1–D81 predate this Charter and were tracked only in chat-session continuity across prior engineering sessions, not in a persisted vault document — this is itself a Context Compounding gap this Charter is meant to close going forward. D37–D81 are known to exist (referenced in session recaps) but are not reproduced here pending a dedicated backfill pass; **do not treat their absence from this table as "resolved" or "unimportant," only as "not yet migrated."**
+Decisions D1–D36 remain untracked in the vault — no source material for them
+was available in the session that performed this backfill. D37–D81 are
+backfilled below, sourced verbatim from this session's original continuity
+recap (the only place these decisions were persisted before this Charter
+existed). That source list was explicitly labeled "all **active**
+decisions" as of the recap's writing — numbering gaps below (D42, D43, D45,
+D49, D51, D52, D53, D58, D59, D63, D67, D68, D77) reflect decisions retired
+or superseded before that point, not omissions in this backfill.
 
-D82 onward are captured in full below, as they were made in a session with direct vault access.
+D82 onward are captured in full in the table below, as they were made in a
+session with direct vault access.
 
 | ID | Decision | Status |
 |---|---|---|
+| D37 | Isolation follows ADR-IDENTITY-RLS-001; request-scoped client with anon key + JWT; service-role only through audited import | Foundational, superseded in mechanism by D82's full rebuild — the isolation *principle* still holds |
+| D38 | Base schema is critical path #1 | Historical priority call, resolved by D82 |
+| D39 | Pattern A RLS rewrite — one migration drops all existing policies and recreates from `my_tenants()` | Historical; D82's rebuild superseded the specific migration mechanics, the pattern intent carried forward |
+| D40 | Isolated local stack: ports 55320–55329 (Supabase), 3100 (API), 3101 (console), 3102 (staff), 4100 (routing), 5101 (OSRM) | Implemented — confirmed live in 2C1 discovery this session |
+| D41 | pg-boss for async queue (no Redis in Phase 1) | **Not yet implemented** — async queue remains unbuilt per Charter §2.3 |
+| D44 | Underscore canonical for route paths; remove hyphen duplicates after checking callers | Historical, API-layer convention |
+| D46 | Green baseline (install+build+typecheck+test) gates all feature work | Standing build-discipline rule |
+| D47 | Pin Node 22 in `.nvmrc` + engines | Implemented |
+| D48 | Local Supabase stack minimal: Postgres + PostgREST + Kong only where CLI supports disabling GoTrue/Realtime/Storage/Studio/Analytics | Implemented — confirmed in `config.toml` (2B1/2C1) |
+| D50 | core-api baseline = main + reviewed tip port as separate commits | Historical, superseded by D82's full rebuild |
+| D54 | Canonical tables: `skus` and `tenant_usage_counters`; retire `sku_catalog`/`usage_counters` | **Superseded by D82's reconciliation** — `skus` is canonical per the 20-table registry; `tenant_usage_counters` does not appear in that registry at all and was not carried forward (flagged here, not silently dropped — worth a follow-up check on whether it was meant to exist) |
+| D55 | Onboarding state in `tenants.onboarding_state` column | **Not present in the live canonical schema** — no such column exists on `tenants` per the 20-table registry. Flagged as a discrepancy, not resolved here. |
+| D56 | Never delete a lockfile to regenerate; add missing entries only | Standing build-discipline rule |
+| D57 | Routing: build uses src-only tsconfig; typecheck uses full tsconfig | Implemented (`mindfleet-routing`) |
+| D60 | Console: remove `postcss.config.cjs` (done, committed) | Implemented |
+| D61 | Staff-app test typing debt in separate `tsconfig.test.json` | Implemented |
+| D62 | core-api port by area, reviewed commits | Historical process rule |
+| D64 | Auth bypass (`@demo.com`) never ships | Standing security rule |
+| D65 | No fallback secrets; required env vars validated at startup | Implemented in `ede1026` |
+| D66 | `OnboardingService` interim adoption, 4 defects registered | Onboarding state machine remains on an unmerged branch, unported — status unchanged |
+| D69 | Tests are a ratchet: no ported test file may have fewer `expect(` than main | Standing test-discipline rule |
+| D70 | Production code not bent to fit mocks | Standing engineering principle |
+| D71 | Staff-app/routing test typing debt tracked, not blocking | Implemented |
+| D72 | Console: remove `postcss.config.cjs`, keep `tailwind.config.cjs` | Implemented |
+| D73 | Public routes: explicit allowlist by matched pattern, not substring | Implemented in `ede1026` |
+| D74 | Roles are `OWNER, ADMIN, MANAGER, STAFF` — kept as-is, matching main's `TenantContext.role` type and 39 existing `OWNER` refs at the time | **Superseded by D83** — canon has no `OWNER` role; confirmed by Founder 2026-09-25 that `OWNER = ADMIN` with no distinct capability. D74 was made without vault/canon visibility; D83 is the standing decision. |
+| D75 | System tenant seeded in base schema for pre-auth journal events | **Not present in D82's rebuild** — no system-tenant seeding exists in the current canonical migrations. Flagged as a discrepancy, not resolved here. |
+| D76 | `/health` = liveness (no DB); `/ready` = DB check | Implemented (API layer, unaffected by D82) |
+| D78 | Console failing-set ratchet: `test:ratchet` fails on any new failing file or higher per-file failure count; baseline may only shrink | Implemented |
+| D79 | Routing: `typecheck` = src only; `typecheck:tests` = registered debt | Implemented |
+| D80 | Staff-app fixes in two waves: mechanical (11 edits) then context-dependent (13 remain) | Wave 1 implemented; wave 2 (13 remaining) still outstanding per Charter §2.3-adjacent staff-app status |
+| D81 | Baseline exit bar: install + typecheck + build + test (or ratchet) green in every repo; debt only ratchets down | Standing build-discipline rule |
 | D82 | core-api's 34 drifted migrations superseded by a fresh canonical set targeting the vault's 20-table registry. Old set archived (`migrations_archive/`), not deleted. | Implemented, complete |
 | D83 | Role set resolved: DB matches canon exactly (`ADMIN\|MANAGER\|STAFF`, no `OWNER`). Prior session's D74 had kept an app-level `OWNER` role without canon visibility at decision time; confirmed by Founder 2026-09-25 that `OWNER = ADMIN` with no distinct capability — this is no longer an open assumption. | Confirmed, closed |
 | D84 | `current_staff_id()` resolves via `staff_profiles.user_id = auth.uid()`, not the ADR's literal (nonexistent) `tenant_memberships.staff_profile_id` column. Corrected in both code and the ADR itself (vault commit `817d671`). | Implemented, vault-synced |
@@ -145,4 +185,5 @@ This Charter should be updated at the end of any session that changes build stat
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-09-25 | Backfilled decision register D37-D81 from this session's original continuity recap (the only prior persistence of those decisions). Flagged 2 discrepancies surfaced during backfill: D55's `tenants.onboarding_state` column and D75's system-tenant seeding are not present in D82's rebuilt schema — neither resolved here, both noted for follow-up. D74 explicitly marked superseded by D83. D1-D36 remain untracked (no source material available this session). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
