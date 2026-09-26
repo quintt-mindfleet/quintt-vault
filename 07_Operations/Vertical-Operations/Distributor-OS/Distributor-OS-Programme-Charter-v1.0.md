@@ -176,6 +176,8 @@ session with direct vault access.
 
 | D112 | DPE inputs_hash (determinism fingerprint) hashes Stage 1 (shop_id, priority_tier, geo_lat, geo_lng, geo_precision), Stage 2 (shop_id, sku_id, demand_qty), and Stage 5 (shop_id, sku_id, batch_id, qty_allocated). Stages 3/4 excluded as pure functions of Stage 1, WITH ONE EXCEPTION: Stage 3 also reads `shops.geo_precision` directly (absent from Stage 1's own output), so it is serialized alongside Stage 1 — otherwise a geo-readiness correction (UNKNOWN→ROOFTOP) would silently reuse a stale cached plan missing that shop from every route (caught by behavioral test, not assumed). priority_tier included despite not affecting eligibility, since it changes downstream ordering. md5, preview-only -- does not write dispatch_runs.inputs_hash (deferred to future persist RPC). **Hard constraint for that future RPC: any cache lookup MUST key on (tenant_id, dispatch_date, inputs_hash) together, never inputs_hash alone** -- tenant isolation currently holds only because shop/sku UUIDs differ between tenants, which is an emergent property of the serialization, not a structural guarantee. Founder-confirmed 2026-09-26. | Implemented |
 
+| D113 | DPE confidence_score/data_quality_score (P1-DPE-001 names both, defines neither). data_quality_score = 0.5*geo_ready + 0.3*demand_coverage + 0.2*full_allocation, numeric(3,2), weights are a judgment call with no spec basis. confidence_score is a fixed 0.60 placeholder for Phase 1 -- no real formula possible until Phase 3's real algorithms give variance to measure against Phase 1's placeholders. Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -216,4 +218,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.8 | 2026-09-26 | Added D110 (DPE Stage 4 nearest-neighbor route ordering: seed/tie-break rules). | ctopod (Engineering) |
 | v1.0.9 | 2026-09-26 | Added D111 (DPE Stage 5 FEFO inventory allocation, preview-only, no mutation). | ctopod (Engineering) |
 | v1.0.10 | 2026-09-26 | Added D112 (DPE inputs_hash: which stages are hashed and why, md5 choice). | ctopod (Engineering) |
+| v1.0.11 | 2026-09-26 | Added D113 (DPE confidence/data-quality scoring: formula, weights, Phase 1 confidence placeholder). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
