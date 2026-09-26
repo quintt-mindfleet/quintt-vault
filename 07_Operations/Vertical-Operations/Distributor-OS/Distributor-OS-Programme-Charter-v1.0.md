@@ -180,6 +180,8 @@ session with direct vault access.
 
 | D114 | Corrected a real over-allocation defect in Stage 5 (`dpe_allocate_inventory_fifo`), surfaced while building D113's scoring function. The original plpgsql tracked remaining demand per-line and re-queried batch availability inside each line's loop, never decrementing allocatable_qty across lines -- 3 shops x 10 demand against 10 units in stock allocated 30. Rewritten set-based as a cumulative-interval overlap per SKU: demand and batch quantities are each laid on a running axis, and allocation is the positive-length overlap of the two intervals, which makes no-over-allocation structural (interval partitioning) rather than a tracked invariant a future edit could break. Scarcity is resolved first-come-first-served by shop_id -- an explicit determinism choice, NOT a priority_tier-aware business policy, which remains undefined in canon. Commit `e1722b7`. | Implemented |
 
+| D115 | P1-DPE-001 pipeline steps 5 (capacity constraints) and 7 (staff assignment) were silently skipped -- Stage 4 was built directly on Stage 3's clustering with no step actually assigning a cluster to a staff member. Built as `dpe_assign_clusters_to_staff`: deterministic round-robin (clusters by grid_cell asc, staff/vehicles by id asc), D102 vehicle exclusion (capacity_units IS NULL), D103 capacity via LEAST() with NULL-safe coalescing. SCOPE LIMITATION, explicit: only the stop-count constraint (max_shops_per_route) is implemented -- the load-based constraint (capacity_units) requires linking Stage 5 allocations to a cluster, not yet built. Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -222,4 +224,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.10 | 2026-09-26 | Added D112 (DPE inputs_hash: which stages are hashed and why, md5 choice). | ctopod (Engineering) |
 | v1.0.11 | 2026-09-26 | Added D113 (DPE confidence/data-quality scoring: formula, weights, Phase 1 confidence placeholder). | ctopod (Engineering) |
 | v1.0.12 | 2026-09-26 | Added D114 (Stage 5 over-allocation defect and structural fix, surfaced by D113's scoring function). | ctopod (Engineering) |
+| v1.0.13 | 2026-09-26 | Added D115 (staff assignment + capacity constraints -- pipeline steps 5/7, previously silently missing). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
