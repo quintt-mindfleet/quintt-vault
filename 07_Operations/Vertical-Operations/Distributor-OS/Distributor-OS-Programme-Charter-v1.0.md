@@ -76,7 +76,7 @@ Every function follows a consistent pattern: `SECURITY DEFINER`, tenant-safe-404
 
 ### 2.3 What is NOT built yet
 
-- **Dispatch Planning Engine** (plan generation itself — clustering, capacity constraints, demand calculation). This is the single largest remaining gap. Everything built so far operates on dispatch runs that already exist; nothing generates one from scratch.
+- **Dispatch Planning Engine** (plan generation itself). Scoped in full as of 2026-09-25 — see [[Distributor-OS-Dispatch-Planning-Engine-Build-Plan-v1.0]] (D100). Still 0% built; nothing generates a dispatch run from scratch yet. Schema prerequisites (vehicles, warehouses) are resolved.
 - **Inventory allocation (FIFO)** — schema only (`inventory_batches`, `inventory_ledger`), no allocator RPC, no `SELECT...FOR UPDATE` locking logic. Notably, `issue_invoice()` does not touch inventory at all — line items are priced but not reconciled against stock.
 - **Routing worker** (OSRM integration, `dispatch_route_cache` writes) — schema only.
 - **Invoice cancellation** — `status` supports `CANCELLED` in the schema but no RPC transitions there.
@@ -154,6 +154,9 @@ session with direct vault access.
 | D94 | `issue_invoice()` accepts `tax_amount` as a caller-supplied parameter; does not compute tax. Canon has no tax-calculation logic anywhere in the registry. **Flagged as a real gap, not a resolved design** — revisit when/if tax requirements are defined. | Implemented as a stopgap, **gap remains open** |
 | D95 | `issue_invoice()` generates `invoice_no` server-side from `tenant_settings.invoice_prefix`/`invoice_sequence_start` (both already existed in canon since D-era schema work, not invented) via a retry-on-unique-violation loop rather than an explicit lock — the `(tenant_id, invoice_no)` UNIQUE constraint is the actual concurrency safety net. | Implemented |
 | D96 | `issue_invoice()` collapses canon's two-endpoint create/issue model into one call, creating directly at `status=ISSUED`. `DRAFT` remains a valid schema value but no flow exercises it. FIN-SPEC-001's DRAFT-immutability rule is consequently unenforced. | Implemented as a stopgap, **enforcement gap remains open** |
+| D98 | `vehicles` added as the 21st canonical table, resolving the SPEC-DPE-001 capacity-constraint data gap. Vault + schema both live (`7da5cfa`, `69b68e4`). | Implemented |
+| D99 | `warehouses` added as the 22nd canonical table, resolving the SPEC-DPE-001 route-origin data gap. No consumer wired yet by design. Vault + schema both live (`760dce8`, `70cc851`). | Implemented |
+| D100 | Dispatch Planning Engine will be built as its full enhanced scope from v1, not MVP-first with enhancements deferred. Founder-confirmed 2026-09-25: no demo deadline exists; priority is demonstrating engineering capability and product differentiation over fastest-time-to-basic-version. See [[Distributor-OS-Dispatch-Planning-Engine-Build-Plan-v1.0]] for the full 6-phase plan. | Confirmed, closed |
 
 ## 4. Open items requiring Founder input
 
@@ -162,7 +165,7 @@ Distinct from the "not built yet" list in §2.3 — these are specifically decis
 1. **D91's `INCOMPLETE_STOPS` guard** — confirm this is the wanted behavior, or specify unconditional admin closeout instead.
 2. **D94's tax gap** — no tax logic exists anywhere; needs a real design decision whenever invoicing needs to handle tax correctly, not just accept a caller-supplied number.
 3. **D96's DRAFT/immutability gap** — decide whether the collapsed create-at-ISSUED flow is acceptable long-term, or whether a real DRAFT-staging + immutability-enforcement flow is needed before this ships to a real tenant.
-4. **Sequencing: RPC-by-RPC continuation vs. Dispatch Planning Engine scoping.** Raised explicitly and not yet resolved — the Planning Engine is unavoidable eventually and is the largest single gap, but has not been scoped as its own effort.
+4. **Dispatch Planning Engine scoping — resolved 2026-09-25.** See [[Distributor-OS-Dispatch-Planning-Engine-Build-Plan-v1.0]] for the full 6-phase, 11-item plan. Two sub-decisions within that plan remain open (shop priority tier semantics, staff-vs-vehicle capacity precedence) — see that document's Open Decisions section.
 5. **ADR terminology drift** (two instances: `ADR-DISPATCH-001`'s `draft/locked/archived` vocabulary vs. the live `PLANNED/APPROVED/IN_PROGRESS/COMPLETED/CANCELLED` enum; `ADR-EXEC-001`'s `pending/in_progress/delivered/partial/failed` vs. the live `PENDING/ARRIVED/DELIVERED/FAILED/SKIPPED` enum). Low urgency, but both ADRs should eventually be corrected to match what's actually implemented, same treatment as the two RLS-conflict fixes already applied.
 6. **Phase 1 vs. Phase 2 sequencing assumption.** The roadmap's implicit "finish Phase 1 fully, then start Phase 2" ordering has never been explicitly re-confirmed against the commercial reality that 18+ pipeline clients are reportedly gated on Phase 2 completion. This is a product/GTM question, not an engineering one — flagged here so it doesn't get silently inherited from a stale roadmap snapshot.
 
@@ -186,4 +189,5 @@ This Charter should be updated at the end of any session that changes build stat
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0.1 | 2026-09-25 | Backfilled decision register D37-D81 from this session's original continuity recap (the only prior persistence of those decisions). Flagged 2 discrepancies surfaced during backfill: D55's `tenants.onboarding_state` column and D75's system-tenant seeding are not present in D82's rebuilt schema — neither resolved here, both noted for follow-up. D74 explicitly marked superseded by D83. D1-D36 remain untracked (no source material available this session). | ctopod (Engineering) |
+| v1.0.2 | 2026-09-25 | Added D98 (vehicles), D99 (warehouses), D100 (enhanced-not-MVP strategic decision for the Dispatch Planning Engine). Updated §2.3 and open-item §4.4 to point at the new Dispatch Planning Engine Build Plan document. | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
