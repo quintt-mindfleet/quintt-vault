@@ -172,6 +172,8 @@ session with direct vault access.
 
 | D110 | DPE Stage 4 (Route Ordering placeholder) uses nearest-neighbor per Stage 3 grid cell. Seed = lowest priority_tier (ties: shop_id asc); Euclidean distance on raw lat/lng (same v1 approximation as D109); NN-step ties broken by the same priority_tier-then-shop_id rule as the seed. Real 2-opt refinement is Phase 3. Founder-confirmed 2026-09-26. | Implemented |
 
+| D111 | DPE Stage 5 (Inventory Allocation) is preview-only -- no mutation, no inventory_ledger writes. Real behavior is FEFO (expiry_date asc nulls last, then received_at asc), not literal FIFO as spec names it. allocatable_qty = qty_available - qty_reserved. Batches expiring before dispatch_date excluded despite stale ACTIVE status. Partial fulfillment surfaced, not hidden. Actual reservation deferred to a future persist RPC (component step 11, not yet built). Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -210,4 +212,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.6 | 2026-09-26 | Added D108 (shop_sku_profiles table, DPE Phase 1 Stage 2 DR demand). New vault table page created; registry row added after warehouses. | ctopod (Engineering) |
 | v1.0.7 | 2026-09-26 | Added D109 (DPE Stage 3 grid clustering: 0.018deg/~2km cells, UNKNOWN-precision exclusion). | ctopod (Engineering) |
 | v1.0.8 | 2026-09-26 | Added D110 (DPE Stage 4 nearest-neighbor route ordering: seed/tie-break rules). | ctopod (Engineering) |
+| v1.0.9 | 2026-09-26 | Added D111 (DPE Stage 5 FEFO inventory allocation, preview-only, no mutation). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
