@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-17
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -12,10 +12,13 @@ persona_routing: [ctopod]
 related:
   - "[[Distributor-OS-Data-Model-and-RLS-v1.0]]"
   - "[[Distributor-OS-Master-KB-v1.0]]"
+  - "[[Distributor-OS-Table-warehouses-v1.0]]"
 vault_path: 03_Verticals/01_Distributor-OS/Product-Architecture/Data-Model/Distributor-OS-Table-inventory_batches-v1.0.md
-tags: [distributor-os, data-model, rls, migrated-from-notion]
+tags: [distributor-os, data-model, rls, migrated-from-notion, engineering-added]
 ---
 # inventory_batches
+
+> **`warehouse_id` added 2026-09-26** — not part of the original Notion migration. Added for Dispatch Planning Engine Phase 0 (SPEC-DPE-001), linking batches to `warehouses`. Nullable FK, `ON DELETE RESTRICT` — a warehouse with allocated inventory cannot be deleted until its batches are relocated or zeroed. Column existing does not mean multi-warehouse allocation logic exists yet; no allocator/read path consumes this column until the Planning Engine's inventory-allocation step is built. See CHANGELOG.
 
 Columns: id (uuid, PK)
 tenant_id (uuid, not null, FK → http://tenants.id)
@@ -26,6 +29,7 @@ qty_available (numeric, default 0)
 qty_reserved (numeric, default 0) — optional allocation lock
 received_at (timestamptz, null)
 status (enum: ACTIVE | DEPLETED | EXPIRED, default ACTIVE)
+warehouse_id (uuid, null, FK → `warehouses.id`, ON DELETE RESTRICT)
 created_at (timestamptz, default now())
 updated_at (timestamptz, default now())
 Creation Date: March 6, 2026
@@ -75,6 +79,7 @@ Represents **batch-level inventory** available for FIFO allocation with expiry a
 - `qty_reserved` (numeric, not null, default 0) — optional but recommended for allocation locks
 - `received_at` (timestamptz, null)
 - `status` (text/enum: `ACTIVE | DEPLETED | EXPIRED`, not null, default `ACTIVE`)
+- `warehouse_id` (uuid, null, FK → `warehouses.id`, `ON DELETE RESTRICT`) — DPE Phase 0. Nullable: existing/legacy batches carry no warehouse assignment. Not yet consumed by allocator logic — see Risk Notes.
 - `created_at` (timestamptz, not null, default now())
 - `updated_at` (timestamptz, not null, default now())
 
@@ -127,7 +132,15 @@ SERVICE ROLE:
 
 - Allocation must use transactional locking (`SELECT ... FOR UPDATE`) to prevent negative stock.
 - If you implement `qty_reserved`, ensure it’s only mutated inside the same allocator transaction.
+- `warehouse_id` existing as a column does not mean multi-warehouse allocation is implemented. Nothing populates it on insert and nothing reads it in the allocator yet. Treat as schema-ready, not feature-complete.
 
 ## Spec Link
 
 - Link to: `SPEC-INV-001 Inventory Allocation & FIFO Ledger`
+- Link to: `SPEC-DPE-001 Dispatch Planning Engine` (warehouse-linked capacity/routing)
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-09-26 | Added `warehouse_id` (uuid, null, FK → `warehouses.id`, `ON DELETE RESTRICT`) — Dispatch Planning Engine Phase 0, SPEC-DPE-001. Schema link only; no allocator/read logic consumes it yet. | ctopod (Engineering) |

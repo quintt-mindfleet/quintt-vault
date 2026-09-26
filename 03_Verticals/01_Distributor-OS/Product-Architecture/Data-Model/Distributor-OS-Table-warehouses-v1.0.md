@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-25
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -24,12 +24,14 @@ tags: [distributor-os, data-model, rls, engineering-added]
 > as a Planning Engine data dependency, but no table was ever added
 > during the D82 reconciliation.
 >
-> **v1 scope limitation, stated plainly:** this table has no consumer
-> yet. `inventory_batches` has no `warehouse_id` column — no multi-
-> warehouse inventory tracking exists. The Planning Engine has no route-
-> origin logic that reads from this table. It exists now so the schema
-> is ready; wiring it in is future work, same discipline as `vehicles`
-> not yet being linked to `dispatch_assignments`.
+> **v1 scope limitation, stated plainly:** this table still has no real
+> consumer. `inventory_batches.warehouse_id` was added 2026-09-26
+> (DPE Phase 0, nullable FK, `ON DELETE RESTRICT`) — the schema link
+> now exists, but no allocator or read logic populates or consumes it.
+> Multi-warehouse inventory tracking remains unimplemented. The
+> Planning Engine has no route-origin logic that reads from this table
+> either. Column existing ≠ feature working — same discipline as
+> `vehicles` not yet being linked to `dispatch_assignments`.
 
 Columns: id (uuid, PK)
 tenant_id (uuid, not null, FK → `tenants.id`)
@@ -56,7 +58,7 @@ STAFF:
 SERVICE ROLE:
 - INSERT/UPDATE/DELETE: Allowed
 RLS Enabled: Yes
-Risk Notes: No consumer wired yet — see the note above. Do not assume multi-warehouse inventory tracking exists just because this table does; inventory_batches remains warehouse-agnostic until a separate schema/RPC change adds that link.
+Risk Notes: No consumer wired yet — see the note above. inventory_batches.warehouse_id exists as of 2026-09-26 (DPE Phase 0) but nothing populates or reads it; do not assume multi-warehouse inventory tracking exists just because both the column and this table do.
 STAFF read-only chosen deliberately over shops' join-based pattern (staff see only their assigned route's shops) — no staff-to-warehouse relationship exists to join against yet. If route-origin visibility becomes a real need, add a join-based policy then, matching how vehicles' dispatch_assignments link is deferred until actually consumed.
 Spec Link: Dispatch Planning Engine (SPEC-DPE-001), Dispatch Planning Engine component (P1-DPE-001)
 Tenant Scoped: Yes
@@ -112,3 +114,4 @@ Same pattern class as `vehicles` and `skus`: simple tenant-wide admin/manager CR
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-09-25 | Initial creation. Added alongside `vehicles` to close a gap between already-Approved canon (SPEC-DPE-001, P1-DPE-001) and the D82 20-table reconciliation. No consumer wired yet — see the scope-limitation note at the top of this page. | ctopod (Engineering) |
+| v1.0.1 | 2026-09-26 | Corrected stale claim: `inventory_batches.warehouse_id` now exists (DPE Phase 0). Updated scope-limitation note and Risk Notes to reflect schema-link-exists-but-unconsumed, not column-does-not-exist. | ctopod (Engineering) |
