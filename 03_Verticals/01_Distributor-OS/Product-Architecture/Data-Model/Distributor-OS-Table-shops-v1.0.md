@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-17
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -13,9 +13,11 @@ related:
   - "[[Distributor-OS-Data-Model-and-RLS-v1.0]]"
   - "[[Distributor-OS-Master-KB-v1.0]]"
 vault_path: 03_Verticals/01_Distributor-OS/Product-Architecture/Data-Model/Distributor-OS-Table-shops-v1.0.md
-tags: [distributor-os, data-model, rls, migrated-from-notion]
+tags: [distributor-os, data-model, rls, migrated-from-notion, engineering-added]
 ---
 # shops
+
+> **`priority_tier` added 2026-09-26** — not part of the original Notion migration. Added for Dispatch Planning Engine Phase 0 (SPEC-DPE-001, DPE Build Plan Decision A). Mechanism: drives assignment ordering, drop-order under overcapacity, and feeds `sla_risk_score`. See CHANGELOG.
 
 Columns: id (uuid, PK)
 tenant_id (uuid, not null, FK → http://tenants.id)
@@ -27,6 +29,7 @@ geo_lng (numeric/float, not null)
 geo_precision (enum: ROOFTOP | APPROX | UNKNOWN, default UNKNOWN)
 cadence (text/enum or json, null allowed)
 status (enum: ACTIVE | INACTIVE, default ACTIVE)
+priority_tier (smallint, not null, default 1) — 1 = highest priority; drives DPE assignment ordering, drop-order, and sla_risk_score input
 created_at (timestamptz, default now())
 updated_at (timestamptz, default now())
 Creation Date: March 6, 2026
@@ -74,6 +77,7 @@ Tenant-scoped delivery endpoints and commercial entities. Used by dispatch plann
 - `geo_precision` (text/enum: `ROOFTOP | APPROX | UNKNOWN`, default `UNKNOWN`)
 - `cadence` (text/enum or json: delivery schedule rule, null allowed)
 - `status` (text/enum: `ACTIVE | INACTIVE`, not null, default `ACTIVE`)
+- `priority_tier` (smallint, not null, default `1`) — ordinal, `1` = highest. Drives DPE assignment ordering, drop-order under capacity constraints, and `sla_risk_score` input. No DB-enforced upper bound (business-defined tier count). See Risk Notes.
 - `created_at` (timestamptz, not null, default now())
 - `updated_at` (timestamptz, not null, default now())
 
@@ -137,9 +141,16 @@ SERVICE ROLE:
 
 - Staff shop visibility should be minimal; do not leak full shop list to staff.
 - If staff app needs shop list for offline UX, use API-controlled projection rather than broad RLS relaxations.
+- `priority_tier` is `NOT NULL DEFAULT 1` — no null-handling ambiguity by construction.
 
 ## Spec Link
 
 - Link to: `SPEC-DPE-001 Dispatch Planning Engine`
 - Link to: `SPEC-ROUTE-001 Routing Optimization Strategy`
 - Link to: `SPEC-OSRM-001 OSRM Routing Infrastructure`
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-09-26 | Added `priority_tier` (smallint, not null, default 1) — Dispatch Planning Engine Phase 0, SPEC-DPE-001 / DPE Build Plan Decision A. Drives assignment ordering, drop-order under capacity constraints, and feeds `sla_risk_score`. | ctopod (Engineering) |
