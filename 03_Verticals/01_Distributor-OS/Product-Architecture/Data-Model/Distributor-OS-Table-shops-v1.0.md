@@ -27,7 +27,7 @@ phone (text, null)
 geo_lat (numeric/float, not null)
 geo_lng (numeric/float, not null)
 geo_precision (enum: ROOFTOP | APPROX | UNKNOWN, default UNKNOWN)
-cadence (text/enum or json, null allowed)
+cadence (jsonb, null allowed) — shape: {"days": ["MON", "THU", ...]}, ISO 3-letter day codes; Founder-confirmed 2026-09-26 for DPE Phase 1 Stage 1 (Shop Selection)
 status (enum: ACTIVE | INACTIVE, default ACTIVE)
 priority_tier (smallint, not null, default 1) — 1 = highest priority; drives DPE assignment ordering, drop-order, and sla_risk_score input
 created_at (timestamptz, default now())
@@ -75,7 +75,7 @@ Tenant-scoped delivery endpoints and commercial entities. Used by dispatch plann
 - `geo_lat` (numeric/float, not null)
 - `geo_lng` (numeric/float, not null)
 - `geo_precision` (text/enum: `ROOFTOP | APPROX | UNKNOWN`, default `UNKNOWN`)
-- `cadence` (text/enum or json: delivery schedule rule, null allowed)
+- `cadence` (jsonb, null allowed) — day-of-week array: `{"days": ["MON", "THU", ...]}`, three-letter ISO day codes. Founder-confirmed 2026-09-26 for DPE Phase 1 Stage 1 (Shop Selection): a shop is due for a `dispatch_run.dispatch_date` when that date's day-of-week appears in `cadence.days`. `NULL` cadence = shop never selected by the automated engine (manual-only).
 - `status` (text/enum: `ACTIVE | INACTIVE`, not null, default `ACTIVE`)
 - `priority_tier` (smallint, not null, default `1`) — ordinal, `1` = highest. Drives DPE assignment ordering, drop-order under capacity constraints, and `sla_risk_score` input. No DB-enforced upper bound (business-defined tier count). See Risk Notes.
 - `created_at` (timestamptz, not null, default now())
@@ -142,6 +142,7 @@ SERVICE ROLE:
 - Staff shop visibility should be minimal; do not leak full shop list to staff.
 - If staff app needs shop list for offline UX, use API-controlled projection rather than broad RLS relaxations.
 - `priority_tier` is `NOT NULL DEFAULT 1` — no null-handling ambiguity by construction.
+- `cadence IS NULL` means the shop is excluded from DPE Stage 1 automated selection entirely (not "due every day" or "due no days") — a deliberate opt-out state, same exclude-on-null principle as D102's vehicle capacity rule.
 
 ## Spec Link
 
@@ -154,3 +155,4 @@ SERVICE ROLE:
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0.1 | 2026-09-26 | Added `priority_tier` (smallint, not null, default 1) — Dispatch Planning Engine Phase 0, SPEC-DPE-001 / DPE Build Plan Decision A. Drives assignment ordering, drop-order under capacity constraints, and feeds `sla_risk_score`. | ctopod (Engineering) |
+| v1.0.2 | 2026-09-26 | Pinned `cadence` (jsonb) shape: `{"days": [...]}` day-of-week array. Founder-confirmed for DPE Phase 1 Stage 1 (Shop Selection). No schema change — column already existed; this documents its first-ever specified contract. See Charter D106. | ctopod (Engineering) |
