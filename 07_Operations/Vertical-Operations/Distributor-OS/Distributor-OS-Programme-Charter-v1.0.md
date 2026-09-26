@@ -170,6 +170,8 @@ session with direct vault access.
 
 | D109 | DPE Stage 3 (Geographic Clustering placeholder) uses grid partitioning per SPEC-DPE-001's own deterministic guidance, not P1-DPE-001's 'H3 or k-means' (that is the real Phase 3 algorithm). Fixed-degree grid, 0.018deg (~2km) cells — Founder-confirmed typical 1-5km route spacing. Excludes geo_precision=UNKNOWN shops from clustering entirely. Known v1 approximation: fixed-degree, not geodesic, distorts further from equator. Founder-confirmed 2026-09-26. | Implemented |
 
+| D110 | DPE Stage 4 (Route Ordering placeholder) uses nearest-neighbor per Stage 3 grid cell. Seed = lowest priority_tier (ties: shop_id asc); Euclidean distance on raw lat/lng (same v1 approximation as D109); NN-step ties broken by the same priority_tier-then-shop_id rule as the seed. Real 2-opt refinement is Phase 3. Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -207,4 +209,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.5 | 2026-09-26 | Added D107 (dispatch_assignments.vehicle_id, DPE Phase 1 Stage 4). Reconciled vehicles and dispatch_assignments vault pages against the new link. | ctopod (Engineering) |
 | v1.0.6 | 2026-09-26 | Added D108 (shop_sku_profiles table, DPE Phase 1 Stage 2 DR demand). New vault table page created; registry row added after warehouses. | ctopod (Engineering) |
 | v1.0.7 | 2026-09-26 | Added D109 (DPE Stage 3 grid clustering: 0.018deg/~2km cells, UNKNOWN-precision exclusion). | ctopod (Engineering) |
+| v1.0.8 | 2026-09-26 | Added D110 (DPE Stage 4 nearest-neighbor route ordering: seed/tie-break rules). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
