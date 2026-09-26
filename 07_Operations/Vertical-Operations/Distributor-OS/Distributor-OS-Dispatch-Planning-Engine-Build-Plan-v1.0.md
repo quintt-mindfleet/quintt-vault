@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-25
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -40,8 +40,7 @@ tags: [distributor-os, pmo, dispatch-planning-engine, build-plan, engineering, l
 
 ## Status summary (update this line each session that touches this plan)
 
-**Current phase: 0, not yet started.** Both hard schema prerequisites
-(vehicles, warehouses) are resolved — see [[Distributor-OS-Table-vehicles-v1.0]]
+**Current phase: 1, in progress.** Phase 0 fully complete (all 3 items). Phase 1's first item (Eligibility + cadence filter) is live as `dpe_select_eligible_shops()`. Prerequisites — see [[Distributor-OS-Table-vehicles-v1.0]]
 and [[Distributor-OS-Table-warehouses-v1.0]], live in core-api as of
 commits `69b68e4` and `70cc851`.
 
@@ -53,9 +52,9 @@ vehicles/warehouses additions already done.
 
 | Item | What | Status |
 |---|---|---|
-| Warehouse↔inventory link | `inventory_batches.warehouse_id` (nullable FK to `warehouses.id`) — enables warehouse-as-route-origin later | Not started |
-| Shop priority tiers | `shops.priority_tier` (enum, e.g. `STANDARD \| HIGH \| VIP`) | **Blocked on Founder decision — see §Open Decisions below** |
-| Staff capacity ceiling | `staff_profiles.max_shops_per_route` (nullable int), independent of `vehicles.max_shops_per_route` | **Blocked on Founder decision — see §Open Decisions below** |
+| Warehouse↔inventory link | `inventory_batches.warehouse_id` (nullable FK to `warehouses.id`) — enables warehouse-as-route-origin later | Implemented (D104, commits `46d3f93`/`7129cef`) |
+| Shop priority tiers | `shops.priority_tier` (smallint, not null, default 1, 1=highest — built as a numeric ordinal, not the enum originally proposed here) | Implemented (D101, commits `7fd7e71`/`e47c8ba`) — see §Open Decisions for how the final mechanism diverged from this table's original default |
+| Staff capacity ceiling | `staff_profiles.max_shops_per_route` (nullable int), independent of `vehicles.max_shops_per_route` | Implemented (D103, commits `e79d8c6`/`6128f21`) |
 
 ### Phase 1 — Skeleton engine v1
 Proves the full pipeline end-to-end against already-tested schema
@@ -115,15 +114,24 @@ v1 limitation).
 Both have a proposed default below — proceed with the default if not
 overridden, but these are genuine design calls, not silently assumed.
 
-1. **Shop priority tiers — soft preference or hard override?** Proposed
-   default: **soft preference** — high/VIP shops are prioritized for
-   inclusion under capacity pressure, but do not override hard capacity
-   constraints (a VIP shop can still be excluded if genuinely no capacity
-   exists that cycle).
-2. **Staff capacity ceiling vs. vehicle capacity ceiling — which wins?**
-   Proposed default: **the more restrictive of the two** —
-   `MIN(staff_profiles.max_shops_per_route, vehicles.max_shops_per_route)`,
-   treating either as a hard ceiling nulls don't override.
+1. **RESOLVED 2026-09-26, as D101 — diverges from this section's original
+   proposed default.** This section proposed *soft preference only*
+   (priority affects inclusion under capacity pressure but never overrides
+   a hard capacity constraint). What was actually Founder-confirmed and
+   built is broader: `priority_tier` drives **all three** of assignment
+   ordering, drop-order under overcapacity, AND `sla_risk_score` scoring
+   input — not merged into a single "soft preference" mechanism. Drop-order
+   specifically means a higher-tier shop is preferentially *retained* over
+   a lower-tier one when a route is overcapacity, which is a stronger
+   guarantee than this section's original "soft preference" framing
+   implied. Recorded here rather than silently overwritten, since the
+   built behavior is not identical to what was proposed. See D101 in
+   [[Distributor-OS-Programme-Charter-v1.0]].
+2. **RESOLVED 2026-09-26, as D103 — matches this section's proposed
+   default exactly.** `MIN(staff_profiles.max_shops_per_route,
+   vehicles.max_shops_per_route)`, applied at the Stage 4 (Staff
+   Assignment) step, both nullable fields treated as non-overriding when
+   null. See D103 in [[Distributor-OS-Programme-Charter-v1.0]].
 
 ## What this plan deliberately does NOT cover
 
@@ -141,4 +149,5 @@ overridden, but these are genuine design calls, not silently assumed.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.0.1 | 2026-09-26 | Phase 0 fully implemented (D101, D103, D104). Corrected status line and Phase 0 table from stale "not started"/"blocked" to Implemented. Resolved both Open Decisions -- decision 1 (priority tiers) noted as diverging from this doc's own proposed "soft preference" default; decision 2 (capacity MIN()) matches as proposed. Phase 1 started: `dpe_select_eligible_shops()` (Eligibility + cadence filter, D106) live as of commit `271be75`. | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. Consolidates the 6 enhanced-scope items the Founder confirmed (IR demand, real clustering, 2-opt, async queue, real OSRM, warehouse-as-route-origin) plus 5 engineering-proposed strengthening items (sla_risk_score, inputs_hash caching, confidence/data-quality scoring, shop priority tiers, staff capacity ceiling) into 6 phases. Records the strategic decision to build enhanced-not-MVP from the start, and the scoping correction that IR demand forecasting has a real existing data source (invoice_lines history), not a hard blocker as originally assessed. | ctopod (Engineering) |
