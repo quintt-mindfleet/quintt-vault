@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-17
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -12,16 +12,20 @@ persona_routing: [ctopod]
 related:
   - "[[Distributor-OS-Data-Model-and-RLS-v1.0]]"
   - "[[Distributor-OS-Master-KB-v1.0]]"
+  - "[[Distributor-OS-Table-vehicles-v1.0]]"
 vault_path: 03_Verticals/01_Distributor-OS/Product-Architecture/Data-Model/Distributor-OS-Table-dispatch_assignments-v1.0.md
-tags: [distributor-os, data-model, rls, migrated-from-notion]
+tags: [distributor-os, data-model, rls, migrated-from-notion, engineering-added]
 ---
 # dispatch_assignments
+
+> **`vehicle_id` added 2026-09-26** — not part of the original Notion migration. Added for Dispatch Planning Engine Phase 1 (SPEC-DPE-001, Stage 4: Staff Assignment). Links a staff assignment to the vehicle used for that run, closing the gap the `vehicles` table page (D98) explicitly deferred to this moment. Nullable FK, `ON DELETE RESTRICT`. See CHANGELOG.
 
 Columns: id (uuid, PK)
 tenant_id (uuid, not null, FK → http://tenants.id)
 dispatch_run_id (uuid, not null, FK → dispatch_http://runs.id)
 dispatch_version (int, not null)
 staff_id (uuid, not null, FK → staff_http://profiles.id)
+vehicle_id (uuid, null, FK → vehicles.id, ON DELETE RESTRICT)
 stops_count (int, default 0)
 distance_est_km (numeric, null)
 sla_risk_score (numeric, null)
@@ -71,6 +75,7 @@ Per-staff assignment inside a dispatch run. This table is the **RLS boundary** f
 - `dispatch_run_id` (uuid, not null, FK → `dispatch_runs.id`)
 - `dispatch_version` (int, not null) — denormalized for safety
 - `staff_id` (uuid, not null, FK → `staff_profiles.id`)
+- `vehicle_id` (uuid, null, FK → `vehicles.id`, `ON DELETE RESTRICT`) — DPE Phase 1 Stage 4 (Staff Assignment). Nullable: an assignment can exist before a vehicle is chosen, or under a fallback flow with no vehicle recorded. Combined with `vehicles.capacity_units`/`max_shops_per_route` and `staff_profiles.max_shops_per_route` (`MIN()`, per D103) to enforce capacity constraints during assignment.
 - `stops_count` (int, not null, default 0)
 - `distance_est_km` (numeric, null)
 - `sla_risk_score` (numeric, null)
@@ -126,8 +131,15 @@ SERVICE ROLE:
 
 - Versioning rule: do not mutate assignments in-place on override; create new rows for `dispatch_version + 1`.
 - Staff access must remain assignment-bound; never widen staff reads to tenant scope.
+- `vehicle_id IS NULL` does not mean unconstrained — it means no vehicle has been assigned yet at this point in the pipeline. The capacity check itself (D102) treats a vehicle with `capacity_units IS NULL` as excluded from selection; this is a separate null, at a different stage.
 
 ## Spec Link
 
 - Link to: `SPEC-DPE-001 Dispatch Planning Engine`
 - Link to: `SPEC-DV-001 Dispatch Versioning & Artifact Integrity`
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0.1 | 2026-09-26 | Added `vehicle_id` (uuid, null, FK → `vehicles.id`, `ON DELETE RESTRICT`) — Dispatch Planning Engine Phase 1, SPEC-DPE-001 Stage 4 (Staff Assignment). Closes the link `vehicles` (D98) explicitly deferred. | ctopod (Engineering) |

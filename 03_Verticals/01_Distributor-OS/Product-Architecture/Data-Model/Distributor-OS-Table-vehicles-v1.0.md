@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-25
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -48,7 +48,7 @@ SERVICE ROLE:
 - INSERT/UPDATE/DELETE: Allowed
 RLS Enabled: Yes
 Risk Notes: capacity_units is a v1 simplification — a single scalar budget, not SKU-UOM-aware weight/volume modeling. Sufficient for max-shops/max-load style planning constraints, not for precise volumetric packing; revisit if that precision is ever needed.
-Not linked to dispatch_assignments yet — that linkage is the Dispatch Planning Engine's staff-assignment step's responsibility to add when built, to avoid coupling this table to code that doesn't exist.
+Linked to `dispatch_assignments` via `vehicle_id` as of 2026-09-26 (DPE Phase 1, Stage 4: Staff Assignment). The link is nullable — an assignment can exist without a vehicle chosen yet.
 No permanent staff-to-vehicle assignment is modeled; a vehicle may be used by different staff on different dispatch runs. If a fixed mapping is ever needed, add it then, not speculatively now.
 Spec Link: Dispatch Planning Engine (SPEC-DPE-001), Dispatch Planning Engine component (P1-DPE-001)
 Tenant Scoped: Yes
@@ -103,3 +103,4 @@ Same pattern class as `skus`: tenant-wide admin/manager CRUD, staff read-only, d
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-09-25 | Initial creation. Added to close a gap between already-Approved canon (SPEC-DPE-001, P1-DPE-001) and the D82 20-table reconciliation, which never included this table despite the Planning Engine spec requiring it. | ctopod (Engineering) |
+| v1.0.1 | 2026-09-26 | Corrected stale claim: `dispatch_assignments.vehicle_id` now exists (DPE Phase 1, Stage 4). Updated Risk Notes from "not yet linked" to reflect the live link. | ctopod (Engineering) |

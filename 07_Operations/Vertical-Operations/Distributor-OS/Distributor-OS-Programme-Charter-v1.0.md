@@ -164,6 +164,8 @@ session with direct vault access.
 | D105 | Dispatch Planning Engine build sequencing (all 6 phases, per D100) is independent of commercial pipeline status. The 18+ pipeline clients referenced in prior GTM discussion do not reorder Phase 1 vs Phase 2 or accelerate any phase. Founder-confirmed 2026-09-26: build completes first, pipeline approach follows. | Confirmed, closed |
 | D106 | `shops.cadence` (jsonb, pre-existing column, first-ever specified shape) is `{"days": ["MON", "THU", ...]}` — a day-of-week array of ISO 3-letter codes. Drives DPE Phase 1 Stage 1 (Shop Selection): a shop is due when the run's `dispatch_date` day-of-week is in `cadence.days`. `NULL` = permanently excluded from automated selection (manual-only shop), not "due every day". Founder-confirmed 2026-09-26. | Confirmed, closed |
 
+| D107 | `dispatch_assignments.vehicle_id` (uuid, null, FK → `vehicles.id`, `ON DELETE RESTRICT`) added — DPE Phase 1, SPEC-DPE-001 Stage 4 (Staff Assignment). Closes the link `vehicles` (D98) explicitly deferred. Vault pages for `dispatch_assignments` and `vehicles` both reconciled. Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -198,4 +200,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.2 | 2026-09-25 | Added D98 (vehicles), D99 (warehouses), D100 (enhanced-not-MVP strategic decision for the Dispatch Planning Engine). Updated §2.3 and open-item §4.4 to point at the new Dispatch Planning Engine Build Plan document. | ctopod (Engineering) |
 | v1.0.3 | 2026-09-26 | Added D101 (shops.priority_tier, all 3 mechanisms), D102 (capacity_units NULL-handling), D103 (staff_profiles.max_shops_per_route), D104 (inventory_batches.warehouse_id, ON DELETE RESTRICT), D105 (DPE sequencing independent of pipeline status). Reconciled §4 open items 4 and 6 against D101–D104 and D105 respectively — both now marked resolved rather than open. | ctopod (Engineering) |
 | v1.0.4 | 2026-09-26 | Added D106 (shops.cadence jsonb shape: day-of-week array, NULL = manual-only exclusion). First-ever specification of this pre-existing column's contract, needed to unblock DPE Phase 1 Stage 1 (Shop Selection) design. | ctopod (Engineering) |
+| v1.0.5 | 2026-09-26 | Added D107 (dispatch_assignments.vehicle_id, DPE Phase 1 Stage 4). Reconciled vehicles and dispatch_assignments vault pages against the new link. | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
