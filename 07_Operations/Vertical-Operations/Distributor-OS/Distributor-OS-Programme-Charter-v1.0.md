@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v1.0
 canon_version: v1.0
-last_updated: 2026-09-25
+last_updated: 2026-09-26
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -157,6 +157,11 @@ session with direct vault access.
 | D98 | `vehicles` added as the 21st canonical table, resolving the SPEC-DPE-001 capacity-constraint data gap. Vault + schema both live (`7da5cfa`, `69b68e4`). | Implemented |
 | D99 | `warehouses` added as the 22nd canonical table, resolving the SPEC-DPE-001 route-origin data gap. No consumer wired yet by design. Vault + schema both live (`760dce8`, `70cc851`). | Implemented |
 | D100 | Dispatch Planning Engine will be built as its full enhanced scope from v1, not MVP-first with enhancements deferred. Founder-confirmed 2026-09-25: no demo deadline exists; priority is demonstrating engineering capability and product differentiation over fastest-time-to-basic-version. See [[Distributor-OS-Dispatch-Planning-Engine-Build-Plan-v1.0]] for the full 6-phase plan. | Confirmed, closed |
+| D101 | `shops.priority_tier` (smallint, not null, default 1, 1=highest) implements all three prioritization mechanisms simultaneously: assignment ordering, drop-order under overcapacity, and `sla_risk_score` input. No DB-enforced tier ceiling. Founder-confirmed 2026-09-26. Vault + schema both live (`7fd7e71`, `e47c8ba`). | Implemented |
+| D102 | `vehicles.capacity_units IS NULL` is treated as "exclude vehicle from planning" — never as unconstrained/unlimited capacity. Founder-confirmed 2026-09-26. Governs Phase 1 eligibility-filter null-handling. | Confirmed, closed |
+| D103 | `staff_profiles.max_shops_per_route` (int, null, no default) added — DPE Phase 0. Independent of `vehicles.max_shops_per_route`; combined via `MIN()` at Phase 1's eligibility-filter stage, not merged in schema. `NULL` = no staff-specific override, vehicle cap alone binds. Founder-confirmed 2026-09-26. Vault + schema both live (`e79d8c6`, `6128f21`). | Implemented |
+| D104 | `inventory_batches.warehouse_id` (uuid, null, FK → `warehouses.id`) uses `ON DELETE RESTRICT`, not `SET NULL` — a warehouse with allocated inventory cannot be deleted until batches are relocated or zeroed. RESTRICT behavior live-tested (insert + delete-attempt inside rolled-back transaction) before commit. Vault + schema both live (`46d3f93`, `7129cef`). | Implemented |
+| D105 | Dispatch Planning Engine build sequencing (all 6 phases, per D100) is independent of commercial pipeline status. The 18+ pipeline clients referenced in prior GTM discussion do not reorder Phase 1 vs Phase 2 or accelerate any phase. Founder-confirmed 2026-09-26: build completes first, pipeline approach follows. | Confirmed, closed |
 
 ## 4. Open items requiring Founder input
 
