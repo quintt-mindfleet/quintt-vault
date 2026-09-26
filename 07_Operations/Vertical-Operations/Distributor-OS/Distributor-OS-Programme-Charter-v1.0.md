@@ -174,6 +174,8 @@ session with direct vault access.
 
 | D111 | DPE Stage 5 (Inventory Allocation) is preview-only -- no mutation, no inventory_ledger writes. Real behavior is FEFO (expiry_date asc nulls last, then received_at asc), not literal FIFO as spec names it. allocatable_qty = qty_available - qty_reserved. Batches expiring before dispatch_date excluded despite stale ACTIVE status. Partial fulfillment surfaced, not hidden. Actual reservation deferred to a future persist RPC (component step 11, not yet built). Founder-confirmed 2026-09-26. | Implemented |
 
+| D112 | DPE inputs_hash (determinism fingerprint) hashes only Stage 1 (shop_id, priority_tier, geo_lat, geo_lng), Stage 2 (shop_id, sku_id, demand_qty), and Stage 5 (shop_id, sku_id, batch_id, qty_allocated). Stages 3/4 deliberately excluded -- pure functions of Stage 1, hashing them is redundant. priority_tier included despite not affecting eligibility, since it changes downstream ordering. md5, preview-only -- does not write dispatch_runs.inputs_hash (deferred to future persist RPC). Founder-confirmed 2026-09-26. | Implemented |
+
 ## 4. Open items requiring Founder input
 
 Distinct from the "not built yet" list in §2.3 — these are specifically decisions or confirmations needed, not just unstarted work:
@@ -213,4 +215,5 @@ This Charter should be updated at the end of any session that changes build stat
 | v1.0.7 | 2026-09-26 | Added D109 (DPE Stage 3 grid clustering: 0.018deg/~2km cells, UNKNOWN-precision exclusion). | ctopod (Engineering) |
 | v1.0.8 | 2026-09-26 | Added D110 (DPE Stage 4 nearest-neighbor route ordering: seed/tie-break rules). | ctopod (Engineering) |
 | v1.0.9 | 2026-09-26 | Added D111 (DPE Stage 5 FEFO inventory allocation, preview-only, no mutation). | ctopod (Engineering) |
+| v1.0.10 | 2026-09-26 | Added D112 (DPE inputs_hash: which stages are hashed and why, md5 choice). | ctopod (Engineering) |
 | v1.0 | 2026-09-25 | Initial creation. First PMO/execution tracker for Distributor OS. Captures D82 schema completion, 8 tested RPCs across dispatch lifecycle and payments/financial domains, corrected repo structure, decision register D82–D96, open items requiring Founder input, RAID log. | ctopod (Engineering) |
