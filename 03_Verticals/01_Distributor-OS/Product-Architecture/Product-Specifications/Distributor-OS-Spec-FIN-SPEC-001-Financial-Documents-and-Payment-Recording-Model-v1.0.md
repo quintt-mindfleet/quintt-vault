@@ -387,3 +387,10 @@ These tables must link to this spec through the **Spec Link** relation in the Da
 Version: **1.0**
 
 Status: **Draft** (Pending Approval)
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-03-07 | Initial creation (Notion), migrated to vault 2026-09-17. | Quintuple Technology |
+| v1.0.1 | 2026-09-27 | Linked to ADR-FIN-002 (D139): `sku_prices` catalog + payment-terms columns extend this spec's invoice model; `issue_invoice` resolves price server-side per ADR-FIN-002's rule (INVOICE_PRICE_NOT_FOUND / InvoicePriceOverridden). Status inconsistency flagged for Founder clarification — not resolved in this entry. | ctopod (Engineering) |
