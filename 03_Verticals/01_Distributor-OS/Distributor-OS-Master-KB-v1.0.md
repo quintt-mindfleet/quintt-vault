@@ -93,22 +93,11 @@ Each repository carries its own engineering documentation (component specs, runb
 
 ---
 
-## Build Status — Point-in-Time (March 2026)
+## Build Status — Current Tracking
 
-The most recent snapshot of the build programme is [[Distributor-OS-Programme-State-March-2026-v1.0]] (as of 15 March 2026):
+Build status is tracked live in [[Distributor-OS-Programme-Charter-v1.0]] (07_Operations/Vertical-Operations/Distributor-OS/), not in this document. The March 2026 snapshot previously duplicated here ([[Distributor-OS-Programme-State-March-2026-v1.0]]) predates this engineering effort entirely (pre-D37) and was 7 months stale at removal — kept as an archived point-in-time artifact, not as current state.
 
-| Project | Status |
-|---------|--------|
-| Frontend Console | Active (20/20 tasks done) |
-| Backend Core | Complete (19/20) |
-| Routing & Worker Infra | Complete (20/20) |
-| AI Control Plane | Complete (20/20) |
-| Platform / Tenant Foundation | In Progress (12/14) |
-| Staff App | Not Started (0/20) |
-| Platform Reliability | Near Complete (19/21) |
-| QA / Contract / E2E | Placeholder (1/1) |
-
-🟡 TBC — current state as of 2026-05-21 to be reconciled by Mano. Active blockers from March 2026 (Staff App resource assignment, QA framework, missing due dates) should be re-validated.
+As of the Charter's last update: Phase 1 backend ≈63% complete (schema, dispatch lifecycle, and Dispatch Planning Engine skeleton all built and tested; invoicing/payments rebuilt and adversarially verified; console↔API wiring and the async dispatch queue remain unbuilt). See the Charter's §2 (current build state) and §3 (decision register) for the authoritative detail and history.
 
 ---
 
