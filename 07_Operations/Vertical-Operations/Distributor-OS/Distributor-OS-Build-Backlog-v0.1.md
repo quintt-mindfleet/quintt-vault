@@ -1,0 +1,251 @@
+---
+title: Distributor OS Build Backlog
+type: vertical-kb
+status: living
+version: v0.1
+canon_version: v1.0
+last_updated: 2026-10-02
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing: [ctopod, pmopod]
+related:
+  - "[[Distributor-OS-Programme-Charter-v1.0]]"
+  - "[[Distributor-OS-Dispatch-Planning-Engine-Build-Plan-v1.0]]"
+  - "[[Engineering-and-Technology-Blueprint-v1.0]]"
+vault_path: 07_Operations/Vertical-Operations/Distributor-OS/Distributor-OS-Build-Backlog-v0.1.md
+tags: [distributor-os, backlog, engineering, living]
+---
+
+# Distributor OS Build Backlog
+
+Single register of everything planned or discovered for Distributor OS. Packets cite item IDs. Status values: OPEN, DECIDED, CONFIRMED (reproduced live), BLOCKED-BY-SCHEMA, GATE, DONE. Priority: P1 defect or safety, P2 planned scope, P3 later.
+
+## 0. Standing rules
+
+1. **Gate before repair.** A broken route is unreachable by accident. Authorization lands before any repair that makes a route work.
+2. **Default deny.** Every route has an explicit policy (roles, public, auth-only, or disabled). Startup fails otherwise.
+3. **Reachability.** Every governed RPC has an API caller or an explicit internal-only tag. State changes go through governed RPCs with an explicit actor.
+4. **Conformance.** Table, column, RPC-argument and CHECK-literal conformance are CI gates. Allowlists only shrink.
+5. **No push to a new GitHub org** before F6 (full-history secret scan and key rotation).
+6. **Local-green is not hosted-green.** Hosted verification is the true gate.
+7. **Scoring is reachability-based**, not existence-based.
+
+## 1. Evidence index
+
+| Packet | Result |
+|---|---|
+| 03 / 03b | Console wiring partial; onboarding is status flips only; no GST scaffolding; fixtures tracked with BOM, credential and phone fields |
+| 04A | None of 14 governed RPCs has an API caller; TS planner runs on phantom tables; staff-app endpoints have no backend counterpart |
+| 04C | 44 of 116 routes without a role gate; 35 reachable by any member; 58 header fallbacks |
+| 04D | 17 phantom tables; 32 missing-column refs on existing tables (~19 distinct); 9 of 24 CHECK literals rejected; 3 RPCs absent |
+| 04B-v2 | 7 defects CONFIRMED (R1, R2, R3, R11, R13, R14, R10b); 5 BLOCKED-BY-SCHEMA (R4-R8); R12 secure by accident; R9 throttling untested |
+| 05 / data check | Reference dataset: 3 partially overlapping sources; "ROOFTOP" coordinates in shops_data disagree with device GPS by over 1 km in 11 of 14 phone-matched pairs |
+
+## A. Decisions and AG actions
+
+| ID | Item | Status |
+|---|---|---|
+| A1 | Money data (prices, opening balances, tax settings) never auto-commits at onboarding | DECIDED |
+| A2 | GraphQL out of v1 | DECIDED |
+| A3 | Frontend deferred until backend, infra and routing are complete | DECIDED |
+| A4 | Dual GST and non-GST invoicing (Tax Invoice, Bill of Supply). CA must validate | DECIDED; CA review AG |
+| A5 | Delete the Render service; rotate service-role key and JWT secret if it held live ones | AG, P1, unconfirmed |
+| A6 | Rename "MYLK" dataset to "Quintuple reference dataset"; real files stay out of git | OPEN |
+| A7 | Re-decide RLS as a second defence layer before first real tenant data | GATE |
+| A8 | Pricing story vs AI-native positioning: flag to Strategy | OPEN |
+| A9 | Split score: Phase 1 core vs Platform Foundation; reachability-based | OPEN |
+| A11 | Identity: Supabase Auth as single store (public.users.id FK to auth.users confirms canon design) | DECIDED |
+| A12 | OWNER role removed; ADMIN is the top role (D83); last-admin guard | DECIDED |
+| A13 | tenants.status stays ACTIVE, SUSPENDED, CLOSED; onboarding lives in tenant_onboarding | DECIDED |
+| A14 | One planner: the SQL DPE; TypeScript planner retired | DECIDED |
+| A15 | Lifecycle changes only through governed RPCs with explicit actor and version | DECIDED |
+| A16 | AI routes disabled until W4; token ledger is ai_requests | DECIDED |
+| A17 | Suspension and reactivation are platform-operator actions, not tenant self-service | DECIDED |
+
+## B. Vault and documentation
+
+| ID | Item | Route |
+|---|---|---|
+| B1 | Rewrite Distributor-OS-Technical-Status (says production-ready, Phase 1 complete) | Vault Agent |
+| B2 | Charter fixes: grant pattern, stale bullets (base URL, FIFO allocator, onboarding branch), D55, D91, D92, D122-D138 gap, ADR terminology drift | Vault Agent |
+| B3 | Canonical-Facts section 7.1 says "Live. Officially launched" | PROPOSAL to Strategy |
+| B4 | ADR-IDENTITY-002: real architecture and Supabase Auth decision | Vault Agent |
+| B5 | ADR-FIN-003: server-side tax, document type, place of supply | Vault Agent |
+| B6 | Onboarding Spec v0.1 (agent-first, change-sets, autonomy classes, human-action budget) | Vault Agent |
+| B7 | Frontend redesign brief (exceptions inbox, "what the system did" feed, conversation surface) | Vault Agent |
+| B8 | Console findings for the brief: fake-admin /api/me fallback, status vocabulary drift, hard-coded base URLs, no .env, empty OpenAPI stub, dead DevRoleSwitcher, hard-coded RUN-001 | with B7 |
+| B9 | Runbooks: dispatch version drift, journal gaps, payment duplication; mark governance ADRs Accepted | Vault Agent |
+| B10 | Session summary at end; re-sync reminder after every push | Standing |
+| B11 | Mark DPE score unverified until E13 closes | Vault Agent |
+| B12 | Charter: replace 63% with reachability-based score; correct lifecycle and DPE claims | Vault Agent |
+| B13 | Charter: record PATCH lifecycle routes bypass the tested RPCs | Vault Agent |
+| B14 | ADRs: OWNER removal, onboarding state, inventory ledger RPCs | Vault Agent |
+
+## C. W0 defects and cleanup
+
+| ID | Item | Pri | Status |
+|---|---|---|---|
+| C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | P1 | CONFIRMED (R2) |
+| C2 | Membership delete: no tenant predicate; self and last-admin removal; tenant left with 0 admins | P1 | CONFIRMED (R3) |
+| C3 | /inventory/consume and /adjust: read-then-write on nonexistent column; replace with ledger RPCs | P1 | BLOCKED-BY-SCHEMA (R5) |
+| C4 | /tenants/provision: any logged-in user, writes orphan Auth user and ACTIVE tenant, random plan_id, default password | P1 | CONFIRMED (R1) |
+| C5 | Login: no throttle, no lockout, failed logins unaudited (FK on all-zero tenant), DB constraint names in 401 body; signup has no email verification | P1 | PARTIAL (R9; throttling untested) |
+| C6 | JWT 24h, no revocation | P2 | OPEN |
+| C7 | Shop create: 0,0 default; writes nonexistent registry_initialized | P1 | BLOCKED-BY-SCHEMA (R7) |
+| C8 | Bootstrap placeholders in live tables; UTC and USD defaults | P1 | OPEN |
+| C9 | Activation: no readiness gate; client-supplied counters; raw payload in audit | P1 | OPEN |
+| C10 | Other unscoped by-id writes: ai_request.updateLog, conversation and archive deletes, aggregateMonthlyUsage | P2 | OPEN |
+| C11 | 17 whole-row writes trust caller-stamped tenant_id | P2 | OPEN |
+| C12 | 58 header fallbacks (x-tenant-id, x-user-id, x-user-role, body.tenant_id) | P2 | OPEN |
+| C13 | payment_service recomputes balance; string-matched errors | P2 | OPEN |
+| C14 | set_session_context dead call on every request | P3 | OPEN |
+| C15 | Dead code: InvoiceRepository.create, InvoiceLineItemRepository.createMany | P3 | OPEN |
+| C16 | GitHub #55: log_event null actor | P2 | OPEN |
+| C17 | GitHub #56: GHCR mirror auth.uid() discrepancy | P3 | OPEN |
+| C18 | issue_invoice duplicate SKUs raw constraint error | P2 | OPEN |
+| C19 | No IN_PROGRESS to PLANNED path; no cancel_dispatch_run RPC | P2 | OPEN |
+| C20 | D91 INCOMPLETE_STOPS confirmation; DispatchLineItemRepository grants | P2 | OPEN |
+| C21 | Login timing difference for unknown user | P3 | OPEN |
+| C24 | Single activation path with readiness gate; suspended_at not cleared on reactivation | P1 | OPEN |
+| C25 | 17 phantom-table repositories: migrate or delete; allowlist to zero | P1 | OPEN |
+| C26 | GET /invoices/:id/lines reads nonexistent invoice_line_items | P2 | CONFIRMED (R4) |
+| C27 | Shop creation not journaled; phone in audit metadata; no unique shop identity | P2 | OPEN |
+| C28 | Fixtures: strip BOMs; remove tracked credential and phone fields | P2 | OPEN |
+| C29 | Telemetry middleware calls undefined increment_tenant_usage on every request | P2 | OPEN |
+| C30 | Plans and entitlements model (plan_id is a random UUID today) | P2 | OPEN |
+| C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | P1 | CONFIRMED (R14) |
+| C35 | Signup and login impossible on the migrated schema (password_hash; REGISTERED status; OWNER role) | P1 | CONFIRMED |
+| C36 | Signup and provision not atomic: orphan Auth users and tenants | P1 | CONFIRMED (R1) |
+| C37 | Column-mismatch remediation per entity (inventory_batches, staff_profiles, dispatch_* , invoices, payments, tenants, skus, tenant_settings, shops, users) | P1 | OPEN |
+| C39 | Replace OWNER with ADMIN everywhere; last-admin guard | P1 | OPEN |
+| C40 | tenant_onboarding table and state machine | P1 | OPEN |
+| C42 | payments.payment_date filter; column is received_at | P2 | OPEN |
+| C43 | dispatch_runs.confidence_score and confidence_components do not exist; use DPE scoring RPC | P2 | OPEN |
+| C45 | SKU model: pack size, tax code, uom set (G rejected by CHECK) | P2 | OPEN |
+| C46 | Retire dispatch_stops.execution_state and dispatch_assignments.status usage | P2 | OPEN |
+| C47 | staff_code as unique per-tenant column | P2 | OPEN |
+| C48 | Default-deny route policy table with startup and CI enforcement | P1 | IN PROGRESS (W0-A) |
+| C49 | Middleware: ACTIVE membership and ACTIVE user only. INVITED, SUSPENDED, REMOVED and DISABLED users get 200 today | P1 | CONFIRMED (R11) |
+| C50 | Lifecycle routes disabled; operator-only suspend and reactivate. R12 secure only because OWNER cannot exist; fixing C39 would expose self-service reactivation | P1 | OPEN |
+| C51 | One lifecycle route set via governed RPCs; build cancel_dispatch_run. COMPLETED to CANCELLED and PLANNED to COMPLETED accepted today | P1 | CONFIRMED (R13) |
+| C52 | Lifecycle-path regex skips tenant status checks | P2 | OPEN |
+| C54 | Central error handler: 4xx and 5xx return raw DB error text with table and column names | P1 | CONFIRMED (R4, R5, R7, R9) |
+| C55 | addMember: role enum; users can be force-added by UUID (invitation semantics) | P2 | OPEN |
+| C56 | Audit gaps: destructive actions (draft wipe, invoice cancel) wrote no journal row | P1 | CONFIRMED |
+
+## D. W1 platform foundation
+
+| ID | Item | Status |
+|---|---|---|
+| D1 | OpenAPI generated from route schemas; /docs outside production; contract tests | OPEN |
+| D2 | /api/v1 versioning; retire duplicate route spellings | OPEN |
+| D3 | One error envelope | OPEN |
+| D4 | Route-policy ratchet | IN PROGRESS (C48) |
+| D5 | Tenant-bound repositories and CI ratchet on the census "none" count | OPEN |
+| D6 | Route-to-RPC parity check in CI | OPEN |
+| D7 | Correlation ID through logs, journal and RPC calls | OPEN |
+| D8 | API acceptance suite on a real PostgREST instance | OPEN |
+| D9 | Org, registry and host names in environment variables | OPEN |
+| D10 | Column, RPC-argument and CHECK-literal conformance in CI (from the 04D scripts) | OPEN |
+| D11 | Fresh-database smoke suite through HTTP: signup, login, me, one create and read per entity | OPEN |
+
+## E. W2 product core
+
+| ID | Item | Pri |
+|---|---|---|
+| E1 | DPE refinement (confidence fixed 0.60; simple clustering; distance_est_km never computed) | P2 |
+| E2 | Routing worker (OSRM), dispatch_route_cache writes | P2 |
+| E3 | Async dispatch queue (pg-boss, D41) | P2 |
+| E4 | Invoice DRAFT immutability and two-step create/issue | P2 |
+| E5 | Server-side tax inside issue_invoice (ADR-FIN-003) | P2 |
+| E6 | Idempotency-Key on payments, invoices, delivery status, inventory | P2 |
+| E7 | Port docker-compose and Grafana work from the unmerged mindfleet-infra branch | P2 |
+| E8 | Phase 2 intelligence layer audit | P3 |
+| E9 | Staff-app backend contract review | P2 |
+| E10 | Staff-app contract reconciliation (login, route, delivery, proof upload) | P1 |
+| E11 | DPE vs TypeScript planner reachability decision | DECIDED (A14) |
+| E12 | Wire lifecycle, stop status, cancel_invoice, correct_payment to governed RPCs | P1 |
+| E13 | Retire TypeScript planner; wire dpe_persist_plan through the API | P1 |
+| E14 | Staff-app backend contract: login (phone OTP via Supabase), route, delivery, proof upload | P1 |
+| E15 | Ledger-writing RPCs for receive, adjust, consume; delete TypeScript stock arithmetic | P1 |
+
+## F. W3 governance, observability, compliance
+
+| ID | Item |
+|---|---|
+| F1 | OpenTelemetry logs, metrics, traces; ops dashboard |
+| F2 | event_journal append-only at DB level; hash chain; audit export; honest replay |
+| F3 | DPDPA: PII register, retention and erasure per table, consent records, access logging; data residency |
+| F4 | AI ethics controls: audit before AI-assisted action; human-in-the-loop default; confidence on every output |
+| F5 | Adversarial sweep cadence: inventory, DPE persist, onboarding, auth; add route-to-RPC parity and reachability categories |
+| F6 | Full-history secret scan and key rotation before any push to a new account; scrub tracked fixture credential and phone numbers |
+| F7 | Rotate committed credential if real; scrub fixture history before migration |
+
+## G. W4 AI tier
+
+| ID | Item |
+|---|---|
+| G1 | Missing AI tables, tenant-scoped from the first migration |
+| G2 | Token ledger on ai_requests; budgets and limits from ai_usage_limits |
+| G2b | Delete the 8 fictional AI repositories |
+| G3 | Model router with plan gating; prompt registry; idempotent requests |
+| G4 | Safety hooks on input and output; abuse detection rebuilt |
+| G5 | Conversation layer rebuilt with tenant-scoped deletes; retention job scheduled |
+| G6 | Change-set primitive: AI proposes, validators check, policy approves, deterministic APIs commit |
+| G7 | Autonomy classes L0, L1, L2 and approval policy |
+| G8 | AI never mutates dispatch, inventory or financial state directly |
+| G9 | Per-tenant AI cost metering, including onboarding extraction |
+
+## H. W5 onboarding
+
+| ID | Item |
+|---|---|
+| H1 | Onboarding agent and ingestion (Excel, Tally, register photos, WhatsApp text, voice) |
+| H2 | Extraction with per-field confidence and source link |
+| H3 | Staging tables, validators, dry-run, row-level errors, idempotent re-upload |
+| H4 | Fuzzy matching incl. Tamil and English transliteration |
+| H5 | Geocoding behind a provider abstraction; coordinate provenance; low-confidence shops blocked from dispatch |
+| H6 | Driver geo-tagging through the staff app, audited |
+| H7 | Sandbox and live tenant modes |
+| H8 | Tiered readiness gate; partial activation; resumable state machine |
+| H9 | Opening-state loaders: stock, per-shop balances, price list |
+| H10 | Inspectable defaults |
+| H11 | Baseline capture and before/after reporting |
+| H12 | Instrumentation: time to first dispatch, support touches, first-run success |
+| H13 | GST capture: GSTIN, HSN, state |
+| H14 | First dispatch plan from the tenant's own data as the aha moment |
+| H15 | Concierge onboarding trial with one real prospect |
+| H16 | Extraction proof on real files |
+| H17 | CSV templates as fallback |
+| H18 | Onboarding acceptance suite on real messy files |
+| H19 | Dataset: rename, pseudonymise, keep out of git; synthesise coordinates; edge-case fixtures |
+| H20 | AG: collect 5-10 real source samples |
+| H21 | SKU model (pack size, HSN, GST rate); canonical cadence schema |
+| H22 | Staff-app geo capture and provenance |
+| H23 | Canonical cadence schema: {"days":[...]} vs string vs {mon:true} |
+| H24 | Coordinate provenance and confidence per shop; block dispatch on low confidence |
+| H25 | Owner or contact as its own entity (multi-outlet owners) |
+
+## I. Infra and migration (last)
+
+| ID | Item |
+|---|---|
+| I1 | Fly.io deployment; hosted verification as the true gate |
+| I2 | GitHub migration quintt-mindfleet to quintt-ai to official account as a remote swap |
+| I3 | .env management, Dockerfile, CI for Fly |
+
+## J. Frontend and process
+
+| ID | Item |
+|---|---|
+| J1 | Console and staff-app redesign on the OpenAPI contract |
+| J2 | Local DB cleanup: repro tenants, orphan Auth users |
+| J3 | Re-run repro suite after each W0 group; keep the scripts as regression tests |
+
+## K. Repair order
+
+1. W0-A: authorization containment (C48, C49, C50, C2, C31, C1, C4, C51 disable-pending).
+2. W0-B: conformance gate (D10), then column and table repairs entity by entity (C37, C25, C7, C3/E15).
+3. W0-C: identity on Supabase Auth with the fresh-database smoke test (C35, C36, C39, A11).
+4. W1 contract, W2 product core, W3 compliance, W4 AI, W5 onboarding, frontend, then Fly.io and migration.
