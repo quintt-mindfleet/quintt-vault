@@ -4,7 +4,7 @@ type: vertical-kb
 status: living
 version: v0.1
 canon_version: v1.0
-last_updated: 2026-10-02
+last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -86,7 +86,7 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 
 | ID | Item | Pri | Status |
 |---|---|---|---|
-| C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | P1 | CONFIRMED (R2) |
+| C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | CLOSED (live 2026-10-03: paid-invoice cancel refused, R2); cancel audit row not asserted live |
 | C2 | Membership delete: no tenant predicate; self and last-admin removal; tenant left with 0 admins | P1 | CLOSED at DB layer (remove_membership, 41cdebb); concurrency proof open (C80) |
 | C3 | /inventory/consume and /adjust: read-then-write on nonexistent column; replace with ledger RPCs | P1 | BLOCKED-BY-SCHEMA (R5) |
 | C4 | /tenants/provision: any logged-in user, writes orphan Auth user and ACTIVE tenant, random plan_id, default password | P1 | CLOSED (route disabled; provisioning is provision_tenant RPC) |
@@ -114,7 +114,7 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C28 | Fixtures: strip BOMs; remove tracked credential and phone fields | P2 | OPEN |
 | C29 | Telemetry middleware calls undefined increment_tenant_usage on every request | P2 | OPEN |
 | C30 | Plans and entitlements model (plan_id is a random UUID today) | P2 | OPEN |
-| C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | P1 | CONFIRMED (R14) |
+| C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | CLOSED (live 2026-10-03: R6, R14); transactional replace not asserted live |
 | C35 | Signup and login impossible on the migrated schema (password_hash; REGISTERED status; OWNER role) | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C36 | Signup and provision not atomic: orphan Auth users and tenants | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C37 | Column-mismatch remediation per entity (inventory_batches, staff_profiles, dispatch_* , invoices, payments, tenants, skus, tenant_settings, shops, users) | P1 | OPEN |
@@ -125,10 +125,10 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C45 | SKU model: pack size, tax code, uom set (G rejected by CHECK) | P2 | OPEN |
 | C46 | Retire dispatch_stops.execution_state and dispatch_assignments.status usage | P2 | OPEN |
 | C47 | staff_code as unique per-tenant column | P2 | OPEN |
-| C48 | Default-deny route policy table with startup and CI enforcement | P1 | IN PROGRESS (W0-A) |
-| C49 | Middleware: ACTIVE membership and ACTIVE user only. INVITED, SUSPENDED, REMOVED and DISABLED users get 200 today | P1 | CONFIRMED (R11) |
-| C50 | Lifecycle routes disabled; operator-only suspend and reactivate. R12 secure only because OWNER cannot exist; fixing C39 would expose self-service reactivation | P1 | OPEN |
-| C51 | One lifecycle route set via governed RPCs; build cancel_dispatch_run. COMPLETED to CANCELLED and PLANNED to COMPLETED accepted today | P1 | CONFIRMED (R13) |
+| C48 | Default-deny route policy table with startup and CI enforcement | IN PROGRESS (table and tests enforce it; inline requireRole duplicates remain, W0-A residual) |
+| C49 | Middleware: ACTIVE membership and ACTIVE user only. INVITED, SUSPENDED, REMOVED and DISABLED users get 200 today | CLOSED (live 2026-10-03: R11) |
+| C50 | Lifecycle routes disabled; operator-only suspend and reactivate. R12 secure only because OWNER cannot exist; fixing C39 would expose self-service reactivation | CLOSED for self-service reactivation (live 2026-10-03: R12); operator-only path is C50b |
+| C51 | One lifecycle route set via governed RPCs; build cancel_dispatch_run. COMPLETED to CANCELLED and PLANNED to COMPLETED accepted today | CLOSED for containment (live 2026-10-03: R13); governed route set is stage E12 |
 | C52 | Lifecycle-path regex skips tenant status checks | P2 | OPEN |
 | C54 | Central error handler: 4xx and 5xx return raw DB error text with table and column names | P1 | CONFIRMED (R4, R5, R7, R9) |
 | C55 | addMember: role enum; users can be force-added by UUID (invitation semantics) | P2 | OPEN |
@@ -145,7 +145,11 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C80 | Concurrency of remove_membership and invoice numbering unproven with two real sessions (d145 TEST2 is structural) | P2 | OPEN |
 | C81 | Email verification, signup rate limiting, password reset, invites deferred | P1 | OPEN, HARD GATE before any hosted environment |
 | C82 | table-existence conformance CI job non-blocking; types gate pulls postgres-meta from public.ecr.aws (rate-limited once); add retry or mirror to GHCR | P2 | OPEN |
-| C83 | Inline requireRole gates duplicate the route-policy table; make the table the single authority | P2 | OPEN |
+| C83b | Inline requireRole gates duplicate the route-policy table; make the table the single authority | P2 | OPEN |
+| C83 | auth_audit_events.email_sha256 is an unsalted sha256; replace with a keyed HMAC (pepper outside the database) and rename the column | P2 | OPEN |
+| C84 | Live suite must assert auth_audit_events: hash-only, NULL-tenant, no raw address anywhere | P2 | OPEN |
+| C50b | Operator-only suspend and reactivate (no operator identity concept yet; can leave disabled) | P3 | OPEN |
+| C85 | scripts/live prints '86 checks' but the assertion-count gate is 160; align the banner with run.mjs | P3 | OPEN |
 
 ## D. W1 platform foundation
 
@@ -261,5 +265,5 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 1. W0-A: authorization containment (C48, C49, C50, C2, C31, C1, C4, C51 disable-pending).
 2. W0-B: conformance gate (D10), then column and table repairs entity by entity (C37, C25, C7, C3/E15).
 3. W0-C: identity on Supabase Auth with the fresh-database smoke test (C35, C36, C39, A11) — CLOSED at 4113b2f.
-   W0-B4 (hygiene: C70, C75, C76, C77) CLOSED 2026-10-03; W0-C (identity) CLOSED at 4113b2f; next W0-B5 (C7/C78, C79, C3/E15).
+   W0-B4 (hygiene: C70, C75, C76, C77) CLOSED 2026-10-03; W0-C (identity) CLOSED at 4113b2f; W0-A containment closed at `4113b2f` except the C48 duplication (W0-A residual); next W0-A residual, then W0-B5 (C7/C78, C79; C3/E15 only if coupled), then E12.
 4. W1 contract, W2 product core, W3 compliance, W4 AI, W5 onboarding, frontend, then Fly.io and migration.
