@@ -2,7 +2,7 @@
 title: Defer I0 Hosted Staging Until a Four-Part Trigger Fires
 type: decision-log
 status: living
-version: v1.0
+version: v1.0.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -42,8 +42,9 @@ If the trigger has not fired by then, this entry is re-reviewed and either re-af
   [[Distributor-OS-Build-Backlog-v0.1]]).
 - F6 treats `signup_payload.json` and `new_shops_verification.json` in git history from `e578518` as
   exposed; provisioning a hosted environment while those remain is not acceptable.
-- C73 (ADR-ENG-001, Option C) refactors away the permanent `service_role` session by 2026-12-15; running
-  a hosted staging fleet against the current runtime posture would entrench the exposure the ADR retires.
+- C73 (ADR-ENG-001, Option C, accepted as a working decision and not yet ratified) targets 2026-12-15 for
+  bounding the permanent `service_role` session; a hosted staging fleet on the current runtime posture would
+  carry that exposure onto hosted infrastructure.
 - The local stack is the current ground truth (see the Build State Register GT section at `4113b2f`),
   and a hosted environment that mirrors a non-green build adds operational cost without verification
   value.
@@ -51,9 +52,9 @@ If the trigger has not fired by then, this entry is re-reviewed and either re-af
 ## Alternatives considered
 
 - **Provision I0 now** on a cloud provider, mirroring the local stack. Rejected: violates the C81 hard
-  gate and the F6 exposure bound, and wastes cost while W0-B5/E12 are unbuilt.
-- **Wait for pilot demand.** Rejected as a decision input: demand is supply-side fungible; the trigger
-  is the objective gate, not a forecast.
+  gate and the F6 exposure bound, and verifies nothing while W0-B5 and E12 are unbuilt.
+- **Wait for pilot demand.** Rejected: hosted-green is the true gate, and untested hosted assumptions
+  (Fly, environment, migrations) accumulate while waiting.
 
 ## Consequences
 
@@ -62,8 +63,9 @@ If the trigger has not fired by then, this entry is re-reviewed and either re-af
 - Upside: no premature cloud spend, no exposure surface expansion, no entrenching of the pre-C73 runtime
   posture, and the gate stays honest (local-first until the local suite is green).
 
-## Changelog
+## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-10-03 | I0 (hosted staging) formally deferred behind a four-part trigger; review deadline 2026-12-15 tied to C73. | ctopod (Engineering) |
+| v1.0.1 | 2026-10-03 | Corrected the cost rationale, the pilot-demand rationale and the C73 status wording. | ctopod (Engineering) |

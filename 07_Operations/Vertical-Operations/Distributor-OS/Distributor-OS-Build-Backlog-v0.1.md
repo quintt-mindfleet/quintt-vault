@@ -86,7 +86,7 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 
 | ID | Item | Pri | Status |
 |---|---|---|---|
-| C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | CLOSED (live 2026-10-03: paid-invoice cancel refused, R2); cancel audit row not asserted live |
+| C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | P1 | CLOSED (live 2026-10-03: paid-invoice cancel refused, R2); cancel audit row not asserted live |
 | C2 | Membership delete: no tenant predicate; self and last-admin removal; tenant left with 0 admins | P1 | CLOSED at DB layer (remove_membership, 41cdebb); concurrency proof open (C80) |
 | C3 | /inventory/consume and /adjust: read-then-write on nonexistent column; replace with ledger RPCs | P1 | BLOCKED-BY-SCHEMA (R5) |
 | C4 | /tenants/provision: any logged-in user, writes orphan Auth user and ACTIVE tenant, random plan_id, default password | P1 | CLOSED (route disabled; provisioning is provision_tenant RPC) |
@@ -114,7 +114,7 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C28 | Fixtures: strip BOMs; remove tracked credential and phone fields | P2 | OPEN |
 | C29 | Telemetry middleware calls undefined increment_tenant_usage on every request | P2 | OPEN |
 | C30 | Plans and entitlements model (plan_id is a random UUID today) | P2 | OPEN |
-| C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | CLOSED (live 2026-10-03: R6, R14); transactional replace not asserted live |
+| C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | P1 | CLOSED (live 2026-10-03: R6, R14); transactional replace not asserted live |
 | C35 | Signup and login impossible on the migrated schema (password_hash; REGISTERED status; OWNER role) | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C36 | Signup and provision not atomic: orphan Auth users and tenants | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C37 | Column-mismatch remediation per entity (inventory_batches, staff_profiles, dispatch_* , invoices, payments, tenants, skus, tenant_settings, shops, users) | P1 | OPEN |
@@ -125,10 +125,10 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C45 | SKU model: pack size, tax code, uom set (G rejected by CHECK) | P2 | OPEN |
 | C46 | Retire dispatch_stops.execution_state and dispatch_assignments.status usage | P2 | OPEN |
 | C47 | staff_code as unique per-tenant column | P2 | OPEN |
-| C48 | Default-deny route policy table with startup and CI enforcement | IN PROGRESS (table and tests enforce it; inline requireRole duplicates remain, W0-A residual) |
-| C49 | Middleware: ACTIVE membership and ACTIVE user only. INVITED, SUSPENDED, REMOVED and DISABLED users get 200 today | CLOSED (live 2026-10-03: R11) |
-| C50 | Lifecycle routes disabled; operator-only suspend and reactivate. R12 secure only because OWNER cannot exist; fixing C39 would expose self-service reactivation | CLOSED for self-service reactivation (live 2026-10-03: R12); operator-only path is C50b |
-| C51 | One lifecycle route set via governed RPCs; build cancel_dispatch_run. COMPLETED to CANCELLED and PLANNED to COMPLETED accepted today | CLOSED for containment (live 2026-10-03: R13); governed route set is stage E12 |
+| C48 | Default-deny route policy table with startup and CI enforcement | P1 | IN PROGRESS (table and tests enforce it; inline requireRole duplicates remain, W0-A residual) |
+| C49 | Middleware: ACTIVE membership and ACTIVE user only. INVITED, SUSPENDED, REMOVED and DISABLED users get 200 today | P1 | CLOSED (live 2026-10-03: R11) |
+| C50 | Lifecycle routes disabled; operator-only suspend and reactivate. R12 secure only because OWNER cannot exist; fixing C39 would expose self-service reactivation | P1 | CLOSED for self-service reactivation (live 2026-10-03: R12); operator-only path is C50b |
+| C51 | One lifecycle route set via governed RPCs; build cancel_dispatch_run. COMPLETED to CANCELLED and PLANNED to COMPLETED accepted today | P1 | CLOSED for containment (live 2026-10-03: R13); governed route set is stage E12 |
 | C52 | Lifecycle-path regex skips tenant status checks | P2 | OPEN |
 | C54 | Central error handler: 4xx and 5xx return raw DB error text with table and column names | P1 | CONFIRMED (R4, R5, R7, R9) |
 | C55 | addMember: role enum; users can be force-added by UUID (invitation semantics) | P2 | OPEN |
@@ -144,12 +144,13 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C79 | No POST /api/skus route and no price-write path | P1 | CONFIRMED (live G6) |
 | C80 | Concurrency of remove_membership and invoice numbering unproven with two real sessions (d145 TEST2 is structural) | P2 | OPEN |
 | C81 | Email verification, signup rate limiting, password reset, invites deferred | P1 | OPEN, HARD GATE before any hosted environment |
-| C82 | table-existence conformance CI job non-blocking; types gate pulls postgres-meta from public.ecr.aws (rate-limited once); add retry or mirror to GHCR | P2 | OPEN |
+| C82 | table-existence conformance CI job non-blocking; types gate pulls postgres-meta from public.ecr.aws (rate-limited once); registry-pull retry landed in 749dc2e, job still non-blocking | P2 | OPEN |
 | C83b | Inline requireRole gates duplicate the route-policy table; make the table the single authority | P2 | OPEN |
 | C83 | auth_audit_events.email_sha256 is an unsalted sha256; replace with a keyed HMAC (pepper outside the database) and rename the column | P2 | OPEN |
 | C84 | Live suite must assert auth_audit_events: hash-only, NULL-tenant, no raw address anywhere | P2 | OPEN |
 | C50b | Operator-only suspend and reactivate (no operator identity concept yet; can leave disabled) | P3 | OPEN |
 | C85 | scripts/live prints '86 checks' but the assertion-count gate is 160; align the banner with run.mjs | P3 | OPEN |
+| C86 | sku_prices foreign keys are not tenant-composite (sku_id and shop_id reference skus(id) and shops(id) only), so a row can point at another tenant's SKU or shop; add composite FKs using the existing (id, tenant_id) unique constraints | P2 | OPEN |
 
 ## D. W1 platform foundation
 

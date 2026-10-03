@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.2
+version: v0.2.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -49,27 +49,20 @@ tags: [framework, distributor-os, build-state, engineering, w0-c]
 
 ### Ground truth at `4113b2f`
 
-> Decided 2026-10-03 (ctopod, ENG-CTOPOD-03) from the live suite: `npm run live:w0a` = 160 checks, 0
-> failed, assertion-count guard 160 (R9b informational: 30 failed logins, all 401, all audited in
-> `event_journal`; no build and no repo access mutations were attempted).
->
-> Vault HEAD at this update was `1df1640` (the four D-2026-10-03 auth decision entries corrected).
-> The Build Backlog W0-A status labels predate `d2db7d4` and `f416ac0`; this table supersedes them.
-> Rows closed at the DB or behaviour level but needing a second, networked look before remove:
+Source: ENG-CTOPOD-03-C, 2026-10-03. `npm run live:w0a` on the local stack: 160 checks, 0 failed, assertion-count guard 160. R9b is informational: 30 failed logins, all 401, all audited in `event_journal`. Also read: `route-policy.ts`, `tenantContextMiddleware.ts` and every `requireRole` call site. The Build Backlog W0-A status labels predate `d2db7d4` and `f416ac0`; this table supersedes them. Vault HEAD when this section was first written: `1df1640`.
 
-- **C1** CLOSED. Requested cancel on a paid invoice refused, 409 `CANCELLATION_REJECTED`, status stays
-  ISSUED; the cancel audit row is asserted only by the unit test, not live.
-- **C31** CLOSED. Two live verifications: unknown role → 403 (R6); STAFF over a run `IN_PROGRESS` → 409
-  `RUN_NOT_PLANNED` (R14); writing process is not asserted live.
-- **C49** CLOSED. R11 live: INVITED, SUSPENDED, REMOVED, DISABLED all 403.
-- **C50** CLOSED for self-service. R12 live: OWNER cannot exist, so self-service reactivation cannot be
-  reached; the governed path is E12 (see C51); operator-only suspend/reactivate is C50b.
-- **C51** CLOSED for containment. R13 live: all lifecycle routes disabled except `activate`; governed
-  lifecycle is stage E12.
-- **C48** IN PROGRESS. Policy table and its tests enforce default-deny; inline `requireRole` hooks
-  remain (`shop.routes.ts:16`, `dispatch_run.routes.ts:17`) — duplication only, no enforcement gap.
-- **F1** (auth header) BLOCKED-BY-SCHEMA until C81 is implemented and the JWKS param is gone.
-- **C82** not re-run; CI report-only flag stands.
+| Item | Live evidence | Status |
+|---|---|---|
+| C1 | R2: cancel of a fully paid invoice answers 409 `CANCELLATION_REJECTED`; status stays ISSUED | CLOSED; audit row on cancel not asserted live |
+| C31 | R6: STAFF plan on an IN_PROGRESS run 403. R14: STAFF draft 403; ADMIN draft over an IN_PROGRESS run 409 `RUN_NOT_PLANNED`; no data changed | CLOSED; transactional replace not asserted live |
+| C49 | R11: INVITED, SUSPENDED and REMOVED memberships 403; DISABLED user 403 | CLOSED |
+| C50 | R12: tenant activate, suspend and archive answer 404; ADMIN onboarding-activate on a SUSPENDED tenant 400; STAFF 403 | CLOSED for self-service reactivation; operator-only path is C50b |
+| C51 | R13: PATCH cancel, complete, approve and start answer 404; run status unchanged | CLOSED for containment; governed route set is E12 |
+| C48 | R10b: of the 35 routes that carried no role gate before Group 1, STAFF reaches 0 (403 x19, 404 x16). Policy table (public, roles, disabled) enforced at registration and per request; `route-policy.test.ts` 16 passed | IN PROGRESS: duplication only (C83b) |
+
+Inline `requireRole` call sites measured 2026-10-03: 35 across 19 route files (7 plugin-wide `addHook`, 28 route-level). They run after the policy table and can only narrow it, so they are not an exposure. Removing one can widen access wherever the table allows a role the inline gate refuses (C83b).
+
+Not asserted by the live suite: `auth_audit_events` rows (R9b counts `event_journal` only), the audit row on invoice cancel, transactional plan replace. Each live run truncates 20 public tables and deletes every auth user on the local stack, so the local database holds no durable fixtures.
 
 ## Debt
 
@@ -84,8 +77,8 @@ tags: [framework, distributor-os, build-state, engineering, w0-c]
   (d145 TEST2 is structural).
 - **C81** Email verification, signup rate limiting, password reset, invites: deferred; **HARD GATE**
   before any hosted environment.
-- **C82** Conformance CI job still non-blocking; types gate depends on pulling `postgres-meta` from
-  `public.ecr.aws` (rate-limited once); add retry or mirror to GHCR.
+- **C82** Conformance CI job still non-blocking; the `postgres-meta` pull from `public.ecr.aws` now
+  retries (landed in `749dc2e`).
 - **F6** Full-history secret scan: `signup_payload.json` and `new_shops_verification.json` remain in
   history from `e578518`. Treat as exposed.
 - **C72** service_role grants; **C73** runtime posture (Tier 1, 2026-12-15); **C74** forward-only
@@ -99,23 +92,33 @@ tags: [framework, distributor-os, build-state, engineering, w0-c]
 - **C50b** Operator-only suspend and reactivate (no operator identity concept yet; can leave disabled). P3.
 - **C85** scripts/live prints "86 checks" but the assertion-count gate is 160; align the banner with
   run.mjs. P3.
+- **C86** `sku_prices` foreign keys are not tenant-composite (sku_id, shop_id reference `skus(id)` and
+  `shops(id)` only): a row can point at another tenant's SKU or shop. Add composite FKs on the existing
+  `(id, tenant_id)` unique constraints. P2.
 
 ## Next
 
-- **Decided 2026-10-03 (ctopod, ENG-CTOPOD-03):** next action is W0-B5 thin slice, then E12.
-- W0-A containment closed at `4113b2f` except the C48 duplication (W0-A residual); remove the inline
-  requireRole hooks so the route-policy table is the single authority. Mechanical, its own packet/commit.
-- W0-B5 thin slice: fix C78 (shop insert), add POST /api/skus, price-write path matching the sku_prices
-  schema (per shop/SKU in the seed; to confirm), extend the live suite and change the 160 count in
-  run.mjs and README deliberately. Policy-table entry before each new route.
-- E12 after W0-B5 with fixtures created through the API, not the seed.
-- I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
-- C83 (keyed HMAC for `email_sha256`) accepted as debt; see C84 for the live checks that pin it.
-- **Next action on resume:** run Packet ENG-CTOPOD-03-D (read-only STEP-0), then dedupe and W0-B5 build
-  packets.
-- **Closed this session:** C1, C31, C49, C50 (self-service reactivation), C51 at behaviour level on live
-  evidence; C48 closed as duplication-only. W0-A containment closed; W0-B5 next (C7/C78, C79; C3/E15
-  only if coupled).
+- **Decided 2026-10-03 (ctopod, ENG-CTOPOD-03); supersedes the earlier ordering.**
+  1. W0-B5 thin slice is next. W0-A is behaviourally closed (ground truth above). Its residual, C83b (inline
+     `requireRole` duplication), is hygiene with no exposure, so it moves after W0-B5 and E12 and is gated on a
+     per-route differential (inline roles against table roles). New routes get a route-policy entry and no
+     inline gate.
+  2. W0-B5 scope: C78/C7, remove `registry_initialized` everywhere (repository, route, TenantBootstrapService,
+     `Shop` type, tests); POST `/api/shops` through ShopService with an event-journal row; coordinates stored
+     with `geo_precision` UNKNOWN because the API never records caller-asserted precision (consequence: such
+     shops are excluded from DPE clustering until verified, per D109). C79: POST `/api/skus`; price write
+     through a governed RPC (explicit actor, service_role only, effective-dated, insert-only, tenant ownership
+     of SKU and shop verified inside), ADMIN-only (low confidence; one-line policy change). Policy entry
+     before each new route; no DB error text in responses. G6 pins become positive checks and the check
+     count changes deliberately in `run.mjs`, the README and the banner (C85).
+  3. E12 after W0-B5, with fixtures created through the API.
+  4. I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
+  5. C83 (keyed HMAC for `email_sha256`) accepted as debt; C84 pins it live.
+- **Next action on resume:** run Packet ENG-CTOPOD-03-H (read-only STEP-0), then the W0-B5 build packet.
+- **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer;
+  C5 audit gap closed (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50
+  (self-service reactivation) and C51 (containment) closed at behaviour level on live evidence; C48 remains
+  IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -123,3 +126,4 @@ tags: [framework, distributor-os, build-state, engineering, w0-c]
 |---|---|---|---|
 | v0.1 | 2026-10-03 | Birth. Tracked counterpart of ENG-CTOPOD-02 session recap; captures build state, verdicts, open debt, and next action at `4113b2f` / `bb38b7a`. | Anand Ganesan (Founder & MD) |
 | v0.2 | 2026-10-03 | Ground truth (`4113b2f`) recorded; C83/C84/C85/C50b added; I0 deferred to a four-part trigger (decision entry in the Decision Log); old C83 renumbered C83b (inline requireRole residue, folded into C48). | ctopod (Engineering) |
+| v0.2.1 | 2026-10-03 | Replaced the v0.2 ground-truth block, which misstated several live results; restated Next and the closed list; C82 retry noted; C86 added. | ctopod (Engineering) |
