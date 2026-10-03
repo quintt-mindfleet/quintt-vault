@@ -2,7 +2,7 @@
 title: C74 forward-only migrations (reversibility deviation)
 type: decision-log
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -25,7 +25,7 @@ tags: [decision-log, tech-debt, tier-2, migrations, reversibility]
 
 - **ID:** C74
 - **Tier:** Tier 2 (Build — rework risk; Build-Discipline §3.4)
-- **Owner:** Engineering (Mano / ctopod)
+- **Owner:** Engineering (AG / ctopod)
 
 ## Deviation
 
@@ -55,5 +55,6 @@ acknowledged historical condition rather than an ongoing practice.
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|
+|---|---|---|---|---|
+| v1.1 | 2026-10-03 | Owner Mano → AG (Mano review vacant; AG ratifies alone as Founder-only project). | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-10-03 | Birth. Logs C74 Tier-2 reversibility debt; forward-only standing convention remains, rollback discipline adopted from next migration. | Anand Ganesan (Founder & MD) |
