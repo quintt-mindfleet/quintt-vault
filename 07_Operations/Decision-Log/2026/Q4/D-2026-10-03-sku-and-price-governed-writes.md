@@ -2,7 +2,7 @@
 title: "D-2026-10-03 — SKUs and prices are written through governed RPCs"
 type: decision-log
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -48,10 +48,11 @@ Two RPCs (migration `20261004060000`, D149), service_role only, actor passed exp
 
 ## Evidence
 
-Commit `f4ceac0`. Billing block d149 holds 20 checks; the suite is 22 blocks and 220 assertions on both image tags. CI run `37127531895` completed success. The routes and live checks follow in K2-APP.
+Commit `f4ceac0`. Billing block d149 holds 20 checks; the suite is 22 blocks and 220 assertions on both image tags. CI run `37127531895` completed success. The routes, policy entries and 35 live checks landed in `cb6f9ee` (live suite 205 checks, 0 failed); CI run `37141121887` on `29d7f8e` completed success.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-10-03 | Birth. Logs the governed SKU and price RPCs, the pricing rules and their known limitation. | ctopod (Engineering) |
+| v1.1 | 2026-10-03 | Evidence updated: routes and live checks landed in cb6f9ee. | ctopod (Engineering) |

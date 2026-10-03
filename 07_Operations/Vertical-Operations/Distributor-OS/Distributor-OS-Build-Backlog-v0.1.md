@@ -141,7 +141,7 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C73 | Application runs a permanent service_role session (Tier 1); Option C refactor, target 2026-12-15 | P1 | OPEN (ADR-ENG-001) |
 | C74 | Migrations forward-only; rollback blocks from the next migration onward | P2 | OPEN |
 | C78 | POST /api/shops always 400: ShopRepository.create writes nonexistent registry_initialized (supersedes the BLOCKED-BY-SCHEMA note on C7) | P1 | CLOSED (51df546, bbee275) |
-| C79 | No POST /api/skus route and no price-write path | P1 | IN PROGRESS (RPCs landed f4ceac0; routes and live checks are K2-APP) |
+| C79 | No POST /api/skus route and no price-write path | P1 | CLOSED (f4ceac0, cb6f9ee, 29d7f8e) |
 | C80 | Concurrency of remove_membership and invoice numbering unproven with two real sessions (d145 TEST2 is structural) | P2 | OPEN |
 | C81 | Email verification, signup rate limiting, password reset, invites deferred | P1 | OPEN, HARD GATE before any hosted environment |
 | C82 | table-existence conformance CI job non-blocking; types gate pulls postgres-meta from public.ecr.aws (rate-limited once); registry-pull retry landed in 749dc2e, job still non-blocking | P2 | OPEN |
@@ -156,10 +156,11 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C89 | `shop_cadence` does not exist, yet `ShopCadenceRepository` and the eligibility, demand and planning services read it, and swallowed errors turn that into empty results. `shops.cadence` is jsonb with no decided shape (H23). | P2 | OPEN |
 | C90 | `provision_tenant` seeds `tenant_settings` with timezone UTC and currency USD (read from the 6-argument version `20261004011000`; the 7-argument replacement says everything else is unchanged, so confirm). Wrong for the Indian SME market, and currency reaches invoices. | P2 | OPEN |
 | C91 | `tests/integration/Isolation.test.ts` line 63 asserts nothing: `expect.fail` sits inside the `try` and the `catch` swallows it. Rewrite it as a direct insert without `tenant_id` that asserts the database's NOT NULL refusal. | P3 | OPEN |
-| C92 | Two baselined `TenantBootstrapService` tests fail on stale mocks (staff and SKU return shapes), so the `createViaRpc` assertion added with K1 never runs. Fix the mocks, then lock in the improvements with `test:ratchet --update` and `error-swallow-ratchet --update` (SignupService test fixed; MembershipRepository 6 to 5). Planned inside K2-APP. | P3 | OPEN |
+| C92 | Two baselined `TenantBootstrapService` tests fail on stale mocks (staff and SKU return shapes), so the `createViaRpc` assertion added with K1 never runs. Fix the mocks, then lock in the improvements with `test:ratchet --update` and `error-swallow-ratchet --update` (SignupService test fixed; MembershipRepository 6 to 5). Planned inside K2-APP. | P3 | CLOSED (cb6f9ee, 29d7f8e) |
 | C93 | SKU model: `sku_code` has no uniqueness although `bulkUpsert` keys on it; `SkuRepository` types `uom` as including G, which the CHECK rejects, and `bulkUpsert` writes a nonexistent `pack_size`; SKU names are unique case-sensitively. Extends C45. | P2 | OPEN |
 | C94 | Shops created through the API are not dispatchable: `geo_precision` is UNKNOWN (excluded from clustering, D109) and `cadence` is NULL (manual-only, D106). The first plan from a tenant's own data (H14) needs the verification path (H5, H6, H24) and the cadence shape (H23). How the eligibility service treats a NULL cadence is unverified. Needed for W2. | P1 | OPEN |
 | C95 | `tests/billing/d140.sql` and `authz.sql` TEST1 messages carry the literal 18 (functions and grants) while their matrix now holds 21 entries; the counts are labels, not assertions. Derive the number from the matrix. | P3 | OPEN |
+| C96 | `ci.yml` cancels an in-progress run when a newer commit is pushed (concurrency with cancel-in-progress), so the first of two quick pushes never completes its CI; the cumulative tree is still verified by the later run. Push once per packet, or wait for CI between pushes. | P3 | OPEN |
 
 ## D. W1 platform foundation
 
@@ -275,5 +276,5 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 1. W0-A: authorization containment (C48, C49, C50, C2, C31, C1, C4, C51 disable-pending).
 2. W0-B: conformance gate (D10), then column and table repairs entity by entity (C37, C25, C7, C3/E15).
 3. W0-C: identity on Supabase Auth with the fresh-database smoke test (C35, C36, C39, A11) — CLOSED at 4113b2f.
-   W0-B4 (hygiene: C70, C75, C76, C77) CLOSED 2026-10-03; W0-C (identity) CLOSED at 4113b2f; W0-A containment closed at `4113b2f` except the C48 duplication (W0-A residual, C83b); W0-B5 shops half closed at `bbee275` (C7, C78, C85); SKU and price RPCs landed at `f4ceac0`, routes and live checks next (K2-APP, C79); then E12, then C83b; C3/E15 only if coupled.
+   W0-B4 (hygiene: C70, C75, C76, C77) CLOSED 2026-10-03; W0-C (identity) CLOSED at 4113b2f; W0-A containment closed at `4113b2f` except the C48 duplication (W0-A residual, C83b); W0-B5 closed at `cb6f9ee` (C7, C78, C79, C85; C92 at `29d7f8e`); next E12 STEP-0 and build (lifecycle routes through the existing governed RPCs, plus cancel), then C83b; C94 gates the first plan from a tenant's own data; C3/E15 only if coupled.
 4. W1 contract, W2 product core, W3 compliance, W4 AI, W5 onboarding, frontend, then Fly.io and migration.
