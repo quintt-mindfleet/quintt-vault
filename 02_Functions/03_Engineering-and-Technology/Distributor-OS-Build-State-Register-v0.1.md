@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.4
+version: v0.5
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -90,6 +90,19 @@ POST /api/shops: strict body (name, address, phone, geo_lat and geo_lng together
 
 W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed paths. Not yet possible through the API: a dispatchable plan from those shops (C94, C89), the dispatch lifecycle routes (E12), and inventory writes by RPC (C3, E15).
 
+### Build state at `3468e54` (ENG-CTOPOD-03: E12-A)
+
+`mindfleet-core-api` `build/local`: origin == HEAD == `3468e54`, clean. This supersedes the `29d7f8e` subsection above. Commit `3468e54` serves the dispatch lifecycle through the governed RPCs: POST /api/dispatch_runs/:dispatch_run_id/{approve,start,complete,override} (ADMIN or MANAGER; `expected_version` or `base_version`; 409 VERSION_MISMATCH, INVALID_TRANSITION or INCOMPLETE_STOPS; tenant-safe 404) and POST /api/deliveries/:dispatch_stop_id/status (STAFF only, on the caller's own assignment, version-pinned, idempotent). The legacy approval and execution route files are deleted and their three disabled policy entries now point at the new handlers. CI run `37155431922` completed success.
+
+| Check | Result |
+|---|---|
+| Live suite | 251 checks, 0 failed (was 205); 46 lifecycle checks, including the staff stop write and a stale write after an override |
+| Route policy table | 120 entries (new: `staffOnly` policy, the override route and the deliveries route; three hyphenated disabled entries removed); 29 disabled |
+| Ratchets | untyped 35 of 35 (7 typed); error-swallow 32 with baseline 32; tests 7 failing with baseline 7 |
+| Billing suite | 22 blocks, 220 assertions (unchanged) |
+
+Not yet possible through the API: cancelling an approved run (E12-B), a plan from a tenant's own data (C98, C94, C89), and inventory writes by RPC (C3, E15). Decision: [[D-2026-10-03-dispatch-lifecycle-routes]].
+
 ## Debt
 
 ### Open items (provisional IDs; renumber from the highest existing)
@@ -141,27 +154,52 @@ W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed
 - **C96** `ci.yml` cancels an in-progress run when a newer commit is pushed (concurrency with cancel-in-
   progress), so the first of two quick pushes never completes its CI; the cumulative tree is still verified
   by the later run. Push once per packet, or wait for CI between pushes. P3.
+- **C97** Legacy lifecycle code writes columns that do not exist (`approved_by_user_id`,
+  `execution_started_at`, `status` on assignments, `execution_state` on stops): `DispatchApprovalService`,
+  `DispatchExecutionService` and their controllers, the lifecycle methods of `DispatchRunController` and
+  `DispatchRunService`, the four PATCH routes, `DispatchRunRepository` `approve`, `startExecution`,
+  `complete`, `cancel` and `updateStatus`, and both `activateByRunId` methods. Orphaned or switched off by
+  policy since E12-A. Delete them in E12-C and lock the ratchet baseline (`dispatch_execution.test.ts` is
+  baselined failing). P2.
+- **C98** `DispatchDraftService.saveDraft` inserts `status` and `execution_state` columns that do not exist,
+  so any non-empty plan fails (R14 only exercises an empty one), and `POST /dispatch_runs/:id/plan` runs
+  through it. `dpe_persist_plan` (tested, service_role only, creates the run itself from a hashed preview)
+  has no route. The planner route is a preview-then-persist wrapper over it (W2). P1.
+- **C99** Mutation responses carry no `event_id` (ADR-PHASE1-001), and the stop write relies on natural
+  idempotency instead of an `Idempotency-Key` header. The lifecycle functions return no event id. P3.
+- **C100** No `cancel_dispatch_run`: `DispatchRunRepository.cancel` is a raw status write from any status
+  and releases no reservation. E12-B builds the function (APPROVED to CANCELLED only, which is the
+  transition canon shows, releasing the run's reservations). P2.
+- **C101** `settle_dispatch_stop_inventory` returns a DEPLETED batch to ACTIVE only when the reserve reaches
+  exactly zero, so a partial return leaves allocatable stock invisible to the allocator, which selects
+  ACTIVE batches only. P2.
+- **C102** Reservations are not reconciled at override or completion: `allocate_inventory_fifo` is a one-
+  time commit per run, and `override_dispatch_run` and `complete_dispatch_run` never touch reservations. A
+  re-planned version keeps the first version's reservation, and leftover reserved stock is never released.
+  P1.
+- **C103** The lifecycle functions resolve the actor through `dpe_actor_role`, which checks the membership
+  but not `users.status`, so a DISABLED user with an ACTIVE membership passes the database checks (the API
+  middleware blocks disabled users first). Make `dpe_actor_role` require an ACTIVE user, with the full
+  billing suite as the guard. P2.
 
 ## Next
 
 - **Decided (ctopod, ENG-CTOPOD-03).**
-  1. E12 STEP-0 is next (read-only). The dispatch lifecycle routes are disabled while the database functions
-     `approve_dispatch_run`, `override_dispatch_run`, `start_dispatch_run`, `complete_dispatch_run` and
-     `update_dispatch_stop_status` are built and tested. Canon read for it: ADR-DISPATCH-001 (expected_version and
-     base_version, 409 VERSION_MISMATCH, tenant-safe 404, idempotent approve), ADR-EXEC-001 (version-pinned, self-access,
-     idempotent stop writes), the dispatch_runs table page and SPEC-DV-001. Open canon gap: `CANCELLED` appears only in the
-     dispatch_runs data-model diagram (APPROVED to CANCELLED) and no RPC exists.
-  2. The W0-A residual (C83b) follows E12, gated on a per-route differential.
-  3. C94 and C89 gate the first plan from a tenant's own data. ctopod decides the cadence shape (H23) and the
-     geo-verification path (H5, H6, H24) after E12 STEP-0 and files a PROPOSAL to Strategy for the data-model canon.
-  4. I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
-  5. C83 (keyed HMAC for `email_sha256`) accepted; C84 pins it live.
-  6. Shops and SKUs are written through governed RPCs: [[D-2026-10-03-shop-create-via-rpc]],
-     [[D-2026-10-03-sku-and-price-governed-writes]].
-- **Next action on resume:** run Packet ENG-CTOPOD-03-N (E12 STEP-0, read-only), then write the E12 build packets from its output.
+  1. E12-B is next: migration `cancel_dispatch_run` (ADMIN or MANAGER, APPROVED to CANCELLED only, refused when any stop has
+     left PENDING, releases every unresolved reservation back to the batch, `InventoryReturned` ledger rows, idempotent), then
+     its route and the cleanup of the legacy lifecycle code (C97) with the ratchet baseline locked.
+  2. After E12, the planner: C98 (route `dpe_persist_plan` behind a preview), C94 and C89 (cadence shape H23 and the
+     geo-verification path H5, H6, H24). ctopod decides those and files a PROPOSAL to Strategy for the data-model canon.
+  3. C102 (reservations are not reconciled at override or completion) is the largest inventory-integrity gap found; it needs
+     its own design before any pilot runs an override.
+  4. The W0-A residual (C83b) follows, gated on a per-route differential.
+  5. I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
+  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]].
+- **Next action on resume:** run the E12-B database packet (ENG-CTOPOD-03-R), then its route and cleanup packet.
 - **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer; C5 audit gap closed
   (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50 (self-service reactivation) and C51 (containment) at
-  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`). C48 remains IN PROGRESS (duplication only).
+  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12-A (approve, start, complete,
+  override and the staff stop write through the governed RPCs) closed at `3468e54`. C48 remains IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -172,3 +210,4 @@ W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed
 | v0.2.1 | 2026-10-03 | Replaced the v0.2 ground-truth block, which misstated several live results; restated Next and the closed list; C82 retry noted; C86 added. | ctopod (Engineering) |
 | v0.3 | 2026-10-03 | Build state at `f4ceac0` recorded (K1 and K2-DB); C7, C78, C85 closed; C79 in progress; C87-C95 added; Next restated; two decision entries linked. | ctopod (Engineering) |
 | v0.4 | 2026-10-03 | Build state at `29d7f8e` recorded (K2-APP); C79 and C92 closed; C96 added; Next restated to E12 STEP-0. | ctopod (Engineering) |
+| v0.5 | 2026-10-03 | Build state at `3468e54` recorded (E12-A); C97-C103 added; Next restated to E12-B; decision entry linked. | ctopod (Engineering) |
