@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.2.1
+version: v0.3
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -64,15 +64,26 @@ Inline `requireRole` call sites measured 2026-10-03: 35 across 19 route files (7
 
 Not asserted by the live suite: `auth_audit_events` rows (R9b counts `event_journal` only), the audit row on invoice cancel, transactional plan replace. Each live run truncates 20 public tables and deletes every auth user on the local stack, so the local database holds no durable fixtures.
 
+### Build state at `f4ceac0` (ENG-CTOPOD-03: K1 and K2-DB)
+
+`mindfleet-core-api` `build/local`: origin == HEAD == `f4ceac0`, clean. This supersedes the head line above. Commits: `51df546` (create_shop RPC, migration `20261004050000`, billing block d148), `bbee275` (POST /api/shops through create_shop; `ShopRepository.create` and every reference to the nonexistent `registry_initialized` column removed; live-suite G6 shop half asserted positively) and `f4ceac0` (create_sku and set_sku_price RPCs, migration `20261004060000`, billing block d149, the `sku` journal vocabulary). CI runs `37124828881`, `37126145004` and `37127531895` all completed success.
+
+| Check | Result |
+|---|---|
+| Billing suite, both image tags (17.6.1.136, 17.6.1.155) | 22 blocks, 220 assertions, leak guard 0 to 0 on all five tables |
+| Live suite | 171 checks, 0 failed; SKU creation still an EXPECTED-FAIL pin (404) until K2-APP |
+| Generated types | 37 API-reachable functions; types:check passes on both images |
+| Ratchets | untyped 35 of 35 (6 typed); error-swallow 1 below baseline; tests 9 failing against a baseline of 10 |
+
+POST /api/shops: strict body (name, address, phone, geo_lat and geo_lng together or not at all; unknown keys refused); ADMIN or MANAGER, bound to the tenant in the database; the row and its ShopCreated journal row in one transaction; geo_precision always UNKNOWN; cadence NULL; stable codes, never database text. SKU and price RPCs (not yet routed): create_sku by ADMIN or MANAGER (uom L, ML, KG or PCS; name unique per tenant, case-sensitive); set_sku_price by ADMIN only (price greater than 0, at most 10000000, at most 4 decimals; effective date today or later in UTC; insert-only; SKU and shop must belong to the tenant; the journal row carries the previous price for the scope). Decisions: [[D-2026-10-03-shop-create-via-rpc]] and [[D-2026-10-03-sku-and-price-governed-writes]].
+
 ## Debt
 
 ### Open items (provisional IDs; renumber from the highest existing)
 
-- **C78** POST `/api/shops` always 400: `ShopRepository.create` writes nonexistent column
-  `registry_initialized` (`shop.routes.ts:105`, `ShopRepository.ts:19`). Supersedes the BLOCKED-BY-SCHEMA
-  note on C7.
-- **C79** No POST `/api/skus` route; no price-write path. Both pinned as EXPECTED-FAIL in the live suite
-  (400 and 404).
+- **C79** No POST `/api/skus` route and no price-write path. The `create_sku` and `set_sku_price` RPCs
+  landed in `f4ceac0` (d149); the routes, policy entries and live checks are K2-APP. The live suite still
+  pins the missing route as EXPECTED-FAIL (404).
 - **C80** Concurrency of `remove_membership` and invoice numbering not proven with two real sessions
   (d145 TEST2 is structural).
 - **C81** Email verification, signup rate limiting, password reset, invites: deferred; **HARD GATE**
@@ -90,35 +101,54 @@ Not asserted by the live suite: `auth_audit_events` rows (R9b counts `event_jour
   (pepper outside the database) and rename the column. P2.
 - **C84** Live suite must assert auth_audit_events: hash-only, NULL-tenant, no raw address anywhere. P2.
 - **C50b** Operator-only suspend and reactivate (no operator identity concept yet; can leave disabled). P3.
-- **C85** scripts/live prints "86 checks" but the assertion-count gate is 160; align the banner with
-  run.mjs. P3.
 - **C86** `sku_prices` foreign keys are not tenant-composite (sku_id, shop_id reference `skus(id)` and
   `shops(id)` only): a row can point at another tenant's SKU or shop. Add composite FKs on the existing
   `(id, tenant_id)` unique constraints. P2.
+- **C87** `TenantBootstrapService` seeds a placeholder shop, SKU and staff profile with fake names; its
+  route is disabled, so this is dead code. P3.
+- **C88** Other master-data writes are not governed RPCs: shop PATCH and DELETE (journal written after the
+  write, outside a transaction; DELETE answers 500 with the database message when a foreign key refuses),
+  shop and SKU bulkUpsert, staff. Move them in W2. P2.
+- **C89** `shop_cadence` does not exist, yet `ShopCadenceRepository` and the eligibility, demand and
+  planning services read it, and swallowed errors turn that into empty results. `shops.cadence` is jsonb
+  with no decided shape (H23). P2.
+- **C90** `provision_tenant` seeds `tenant_settings` with timezone UTC and currency USD (read from the
+  6-argument version `20261004011000`; the 7-argument replacement says everything else is unchanged, so
+  confirm). Wrong for the Indian SME market, and currency reaches invoices. P2.
+- **C91** `tests/integration/Isolation.test.ts` line 63 asserts nothing: `expect.fail` sits inside the `try`
+  and the `catch` swallows it. Rewrite it as a direct insert without `tenant_id` that asserts the database's
+  NOT NULL refusal. P3.
+- **C92** Two baselined `TenantBootstrapService` tests fail on stale mocks (staff and SKU return shapes), so
+  the `createViaRpc` assertion added with K1 never runs. Fix the mocks, then lock in the improvements with
+  `test:ratchet --update` and `error-swallow-ratchet --update` (SignupService test fixed;
+  MembershipRepository 6 to 5). Planned inside K2-APP. P3.
+- **C93** SKU model: `sku_code` has no uniqueness although `bulkUpsert` keys on it; `SkuRepository` types
+  `uom` as including G, which the CHECK rejects, and `bulkUpsert` writes a nonexistent `pack_size`; SKU
+  names are unique case-sensitively. Extends C45. P2.
+- **C94** Shops created through the API are not dispatchable: `geo_precision` is UNKNOWN (excluded from
+  clustering, D109) and `cadence` is NULL (manual-only, D106). The first plan from a tenant's own data (H14)
+  needs the verification path (H5, H6, H24) and the cadence shape (H23). How the eligibility service treats
+  a NULL cadence is unverified. Needed for W2. P1.
+- **C95** `tests/billing/d140.sql` and `authz.sql` TEST1 messages carry the literal 18 (functions and
+  grants) while their matrix now holds 21 entries; the counts are labels, not assertions. Derive the number
+  from the matrix. P3.
 
 ## Next
 
-- **Decided 2026-10-03 (ctopod, ENG-CTOPOD-03); supersedes the earlier ordering.**
-  1. W0-B5 thin slice is next. W0-A is behaviourally closed (ground truth above). Its residual, C83b (inline
-     `requireRole` duplication), is hygiene with no exposure, so it moves after W0-B5 and E12 and is gated on a
-     per-route differential (inline roles against table roles). New routes get a route-policy entry and no
-     inline gate.
-  2. W0-B5 scope: C78/C7, remove `registry_initialized` everywhere (repository, route, TenantBootstrapService,
-     `Shop` type, tests); POST `/api/shops` through ShopService with an event-journal row; coordinates stored
-     with `geo_precision` UNKNOWN because the API never records caller-asserted precision (consequence: such
-     shops are excluded from DPE clustering until verified, per D109). C79: POST `/api/skus`; price write
-     through a governed RPC (explicit actor, service_role only, effective-dated, insert-only, tenant ownership
-     of SKU and shop verified inside), ADMIN-only (low confidence; one-line policy change). Policy entry
-     before each new route; no DB error text in responses. G6 pins become positive checks and the check
-     count changes deliberately in `run.mjs`, the README and the banner (C85).
-  3. E12 after W0-B5, with fixtures created through the API.
+- **Decided (ctopod, ENG-CTOPOD-03).**
+  1. K2-APP is next: three SKU and price routes with policy entries, `SkuService`, strict schemas, deletion of the
+     direct-insert `SkuRepository.create`, 35 live checks (171 to 205), the two stale bootstrap tests repaired, and the
+     ratchet improvements locked in a separate commit.
+  2. E12 follows K2-APP. Its live checks seed dispatch runs by SQL, as the suite does today; the planner flow is W2.
+  3. The W0-A residual (C83b) follows E12, gated on a per-route differential.
   4. I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
-  5. C83 (keyed HMAC for `email_sha256`) accepted as debt; C84 pins it live.
-- **Next action on resume:** run Packet ENG-CTOPOD-03-H (read-only STEP-0), then the W0-B5 build packet.
-- **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer;
-  C5 audit gap closed (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50
-  (self-service reactivation) and C51 (containment) closed at behaviour level on live evidence; C48 remains
-  IN PROGRESS (duplication only).
+  5. C83 (keyed HMAC for `email_sha256`) accepted; C84 pins it live.
+  6. Shops and SKUs are written through governed RPCs: [[D-2026-10-03-shop-create-via-rpc]],
+     [[D-2026-10-03-sku-and-price-governed-writes]]. Open risk C94: API-created shops are not dispatchable yet.
+- **Next action on resume:** run Packet ENG-CTOPOD-03-K2-APP (it is saved under /Users/ag/ctopod-packets).
+- **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer; C5 audit gap closed
+  (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50 (self-service reactivation) and C51 (containment) at
+  behaviour level; C7, C78 and C85 closed at `bbee275`. C48 remains IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -127,3 +157,4 @@ Not asserted by the live suite: `auth_audit_events` rows (R9b counts `event_jour
 | v0.1 | 2026-10-03 | Birth. Tracked counterpart of ENG-CTOPOD-02 session recap; captures build state, verdicts, open debt, and next action at `4113b2f` / `bb38b7a`. | Anand Ganesan (Founder & MD) |
 | v0.2 | 2026-10-03 | Ground truth (`4113b2f`) recorded; C83/C84/C85/C50b added; I0 deferred to a four-part trigger (decision entry in the Decision Log); old C83 renumbered C83b (inline requireRole residue, folded into C48). | ctopod (Engineering) |
 | v0.2.1 | 2026-10-03 | Replaced the v0.2 ground-truth block, which misstated several live results; restated Next and the closed list; C82 retry noted; C86 added. | ctopod (Engineering) |
+| v0.3 | 2026-10-03 | Build state at `f4ceac0` recorded (K1 and K2-DB); C7, C78, C85 closed; C79 in progress; C87-C95 added; Next restated; two decision entries linked. | ctopod (Engineering) |
