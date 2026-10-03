@@ -2,7 +2,7 @@
 title: C73 service-role runtime posture (permanent service-role session in application runtime)
 type: decision-log
 status: living
-version: v1.1
+version: v1.1.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -59,6 +59,7 @@ deviation that must be ratified or remediated.
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|---|
+|---|---|---|---|
+| v1.1.1 | 2026-10-03 | Tier-3 fix: correct changelog table separator (5-centre to 4-centre). No substance change. | Anand Ganesan (Founder & MD) |
 | v1.1 | 2026-10-03 | Ownership/ratification moved AG + Mano → AG alone (Mano review vacant); target date 2026-11-15 → 2026-12-15 with reason (depends on W0-C then Option C refactor; 3–4 week estimate); reflects ADR-ENG-001 Option C working-decision acceptance. | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-10-03 | Birth. Logs C73 Tier-1 architectural debt; remediation decision track via ADR-ENG-001; ratification gate AG+Mano. | Anand Ganesan (Founder & MD) |

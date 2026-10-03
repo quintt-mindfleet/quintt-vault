@@ -87,10 +87,10 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | ID | Item | Pri | Status |
 |---|---|---|---|
 | C1 | PATCH /invoices/:id/cancel bypasses cancel_invoice; paid invoice cancelled, no audit row | P1 | CONFIRMED (R2) |
-| C2 | Membership delete: no tenant predicate; self and last-admin removal; tenant left with 0 admins | P1 | CONFIRMED (R3) |
+| C2 | Membership delete: no tenant predicate; self and last-admin removal; tenant left with 0 admins | P1 | CLOSED at DB layer (remove_membership, 41cdebb); concurrency proof open (C80) |
 | C3 | /inventory/consume and /adjust: read-then-write on nonexistent column; replace with ledger RPCs | P1 | BLOCKED-BY-SCHEMA (R5) |
-| C4 | /tenants/provision: any logged-in user, writes orphan Auth user and ACTIVE tenant, random plan_id, default password | P1 | CONFIRMED (R1) |
-| C5 | Login: no throttle, no lockout, failed logins unaudited (FK on all-zero tenant), DB constraint names in 401 body; signup has no email verification | P1 | PARTIAL (R9; throttling untested) |
+| C4 | /tenants/provision: any logged-in user, writes orphan Auth user and ACTIVE tenant, random plan_id, default password | P1 | CLOSED (route disabled; provisioning is provision_tenant RPC) |
+| C5 | Login: no throttle, no lockout, failed logins unaudited (FK on all-zero tenant), DB constraint names in 401 body; signup has no email verification | P1 | PARTIAL (R9; throttling untested; failed and successful logins now audited via auth_audit_events (email hash); throttling and verification still OPEN (C81)) |
 | C6 | JWT 24h, no revocation | P2 | OPEN |
 | C7 | Shop create: 0,0 default; writes nonexistent registry_initialized | P1 | BLOCKED-BY-SCHEMA (R7) |
 | C8 | Bootstrap placeholders in live tables; UTC and USD defaults | P1 | OPEN |
@@ -115,10 +115,10 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C29 | Telemetry middleware calls undefined increment_tenant_usage on every request | P2 | OPEN |
 | C30 | Plans and entitlements model (plan_id is a random UUID today) | P2 | OPEN |
 | C31 | Plan and draft routes: gate; PLANNED-only guard; transactional replace. STAFF wiped a live IN_PROGRESS run | P1 | CONFIRMED (R14) |
-| C35 | Signup and login impossible on the migrated schema (password_hash; REGISTERED status; OWNER role) | P1 | CONFIRMED |
-| C36 | Signup and provision not atomic: orphan Auth users and tenants | P1 | CONFIRMED (R1) |
+| C35 | Signup and login impossible on the migrated schema (password_hash; REGISTERED status; OWNER role) | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
+| C36 | Signup and provision not atomic: orphan Auth users and tenants | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C37 | Column-mismatch remediation per entity (inventory_batches, staff_profiles, dispatch_* , invoices, payments, tenants, skus, tenant_settings, shops, users) | P1 | OPEN |
-| C39 | Replace OWNER with ADMIN everywhere; last-admin guard | P1 | OPEN |
+| C39 | Replace OWNER with ADMIN everywhere; last-admin guard | P1 | CLOSED (3528853, d2db7d4, f416ac0) |
 | C40 | tenant_onboarding table and state machine | P1 | OPEN |
 | C42 | payments.payment_date filter; column is received_at | P2 | OPEN |
 | C43 | dispatch_runs.confidence_score and confidence_components do not exist; use DPE scoring RPC | P2 | OPEN |
@@ -133,6 +133,19 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 | C54 | Central error handler: 4xx and 5xx return raw DB error text with table and column names | P1 | CONFIRMED (R4, R5, R7, R9) |
 | C55 | addMember: role enum; users can be force-added by UUID (invitation semantics) | P2 | OPEN |
 | C56 | Audit gaps: destructive actions (draft wipe, invoice cancel) wrote no journal row | P1 | CONFIRMED |
+| C70 | Remove Render configuration and references (render.yaml was the only footprint) | P3 | CLOSED (92899f8) |
+| C75 | types:check undercounted API-reachable functions: parser end-anchored regex dropped single-line entries; fixed in scripts/lib/parse-generated.mjs with a unit test | P2 | CLOSED (0f3c2f6) |
+| C76 | Committed clean-replay helper (npm run db:replay): refuses stack ports, asserts image bootstrap ACLs | P2 | CLOSED (c264f96) |
+| C77 | Untrack signup_payload.json and new_shops_verification.json; history NOT rewritten (see F6) | P2 | CLOSED (a470884) |
+| C72 | service_role holds full privileges on all public tables; tighten finance and audit tables to SELECT-only | P2 | OPEN (see Decision-Log C72) |
+| C73 | Application runs a permanent service_role session (Tier 1); Option C refactor, target 2026-12-15 | P1 | OPEN (ADR-ENG-001) |
+| C74 | Migrations forward-only; rollback blocks from the next migration onward | P2 | OPEN |
+| C78 | POST /api/shops always 400: ShopRepository.create writes nonexistent registry_initialized (supersedes the BLOCKED-BY-SCHEMA note on C7) | P1 | CONFIRMED (live G6) |
+| C79 | No POST /api/skus route and no price-write path | P1 | CONFIRMED (live G6) |
+| C80 | Concurrency of remove_membership and invoice numbering unproven with two real sessions (d145 TEST2 is structural) | P2 | OPEN |
+| C81 | Email verification, signup rate limiting, password reset, invites deferred | P1 | OPEN, HARD GATE before any hosted environment |
+| C82 | table-existence conformance CI job non-blocking; types gate pulls postgres-meta from public.ecr.aws (rate-limited once); add retry or mirror to GHCR | P2 | OPEN |
+| C83 | Inline requireRole gates duplicate the route-policy table; make the table the single authority | P2 | OPEN |
 
 ## D. W1 platform foundation
 
@@ -247,5 +260,6 @@ Single register of everything planned or discovered for Distributor OS. Packets 
 
 1. W0-A: authorization containment (C48, C49, C50, C2, C31, C1, C4, C51 disable-pending).
 2. W0-B: conformance gate (D10), then column and table repairs entity by entity (C37, C25, C7, C3/E15).
-3. W0-C: identity on Supabase Auth with the fresh-database smoke test (C35, C36, C39, A11).
+3. W0-C: identity on Supabase Auth with the fresh-database smoke test (C35, C36, C39, A11) — CLOSED at 4113b2f.
+   W0-B4 (hygiene: C70, C75, C76, C77) CLOSED 2026-10-03; W0-C (identity) CLOSED at 4113b2f; next W0-B5 (C7/C78, C79, C3/E15).
 4. W1 contract, W2 product core, W3 compliance, W4 AI, W5 onboarding, frontend, then Fly.io and migration.

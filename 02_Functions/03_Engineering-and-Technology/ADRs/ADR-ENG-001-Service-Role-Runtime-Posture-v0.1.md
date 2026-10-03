@@ -2,7 +2,7 @@
 title: ADR-ENG-001 Service-Role Runtime Posture
 type: architectural-decision-record
 status: draft
-version: v0.2
+version: v0.2.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -26,7 +26,8 @@ tags: [adr, architectural-decision-record, service-role, rls, security, distribu
 >
 > **Status: Proposed — working decision accepted, not ratified.** Ratification authority:
 > **AG (Founder) alone** — Mano review is vacant (Founder-only project). This ADR records
-> options, rationale and consequences, and records the accepted working decision;
+> options, rationale and consequences, and records the accepted working decision,
+> then states the decision's ratification path and its amendment gate.
 
 ---
 
@@ -121,6 +122,7 @@ follow-up, gated on ratification.
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|---|
+|---|---|---|---|
+| v0.2.1 | 2026-10-03 | Tier-3 fix: correct changelog table separator (5-centre to 4-centre) and complete the header sentence that ended mid-clause. No substance change. | Anand Ganesan (Founder & MD) |
 | v0.2 | 2026-10-03 | Founder-accepted working decision: **Option C (hybrid)**; ratification authority AG alone (Mano review vacant); interim exposure bound (local-stack-only, no hosted Supabase, bounded by default-deny routes + typed repos + explicit-actor RPCs); implementation sequence W0-C → Option C refactor → C72 tightening; promotion note (requires ctopod-authored §3.3 amendment, Founder-approved, out of scope here). Filename unchanged (v0.1 → v0.2 frontmatter-only; wikilinks depend on it). | Anand Ganesan (Founder & MD) |
 | v0.1 | 2026-10-03 | Birth. Frames service-role runtime posture options A/B/C; logs §3.3 conflict link to C72/C73; recommendation Option C (confidence: medium), ratification gate AG+Mano. | Anand Ganesan (Founder & MD) |

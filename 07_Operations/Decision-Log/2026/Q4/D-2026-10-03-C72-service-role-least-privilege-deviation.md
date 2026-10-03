@@ -2,7 +2,7 @@
 title: C72 service_role least-privilege deviation (service role grants on all public tables)
 type: decision-log
 status: living
-version: v1.1
+version: v1.1.1
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -59,6 +59,7 @@ over-grant rather than an accidental one.
 ## CHANGELOG
 
 | Version | Date | Change | Author |
-|---|---|---|---|---|
+|---|---|---|---|
+| v1.1.1 | 2026-10-03 | Tier-3 fix: correct changelog table separator (5-centre to 4-centre). No substance change. | Anand Ganesan (Founder & MD) |
 | v1.1 | 2026-10-03 | Owner Mano → AG (Mano review vacant; AG ratifies alone as Founder-only project). | Anand Ganesan (Founder & MD) |
 | v1.0 | 2026-10-03 | Birth. Logs C72 Tier-2 least-privilege debt; remediation target W0-B5/W0-C. | Anand Ganesan (Founder & MD) |
