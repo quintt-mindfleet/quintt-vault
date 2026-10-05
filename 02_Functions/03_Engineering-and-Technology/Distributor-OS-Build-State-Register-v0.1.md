@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.5
+version: v0.6
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -90,6 +90,25 @@ POST /api/shops: strict body (name, address, phone, geo_lat and geo_lng together
 
 W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed paths. Not yet possible through the API: a dispatchable plan from those shops (C94, C89), the dispatch lifecycle routes (E12), and inventory writes by RPC (C3, E15).
 
+### Build state at `db7d902` (ENG-CTOPOD-03: E12 closed)
+
+`mindfleet-core-api` `build/local`: origin == HEAD == `db7d902`, clean. CI run `37277511256` completed success. This supersedes the `3468e54` subsection below. E12 is closed: the lifecycle runs through the governed functions (`3468e54`), a run can be cancelled with its reservations released (`fc3146e`, `ec3c020`), and the legacy lifecycle code is gone (`b3d9a84`, `db7d902`).
+
+| Commit | What it did |
+|---|---|
+| `fc3146e` | `cancel_dispatch_run`: ADMIN or MANAGER, APPROVED to CANCELLED only, refused when a stop has left PENDING, releases every unresolved reservation, `InventoryReturned` ledger rows, idempotent. Billing suite 23 blocks, 234 assertions on both image tags; types 38 functions. |
+| `ec3c020` | POST /api/dispatch_runs/:id/cancel; `findByDate` ignores CANCELLED so a cancelled run frees its date. Live suite 271 checks. |
+| `b3d9a84` | Deleted the legacy approval and execution services, controllers, tests and report; test baseline 7 to 6. |
+| `db7d902` | Removed the eight PATCH lifecycle routes, their handlers and five run-repository methods and both `activateByRunId` methods. |
+
+| Check | Result |
+|---|---|
+| Live suite | 271 checks, 0 failed |
+| Route policy table | 113 entries, 21 disabled |
+| Ratchets | untyped 35 of 35 (7 typed); error-swallow 32 with baseline 32; tests 6 failing with baseline 6 |
+
+Not yet possible: a plan from a tenant's own data. The planner is the database engine (D106 to D112, D124); its allocation counts shops that never get a stop (C105), it has no preview, and its inputs have no write path (C106). Decision: [[D-2026-10-05-planner-is-the-database-engine]].
+
 ### Build state at `3468e54` (ENG-CTOPOD-03: E12-A)
 
 `mindfleet-core-api` `build/local`: origin == HEAD == `3468e54`, clean. This supersedes the `29d7f8e` subsection above. Commit `3468e54` serves the dispatch lifecycle through the governed RPCs: POST /api/dispatch_runs/:dispatch_run_id/{approve,start,complete,override} (ADMIN or MANAGER; `expected_version` or `base_version`; 409 VERSION_MISMATCH, INVALID_TRANSITION or INCOMPLETE_STOPS; tenant-safe 404) and POST /api/deliveries/:dispatch_stop_id/status (STAFF only, on the caller's own assignment, version-pinned, idempotent). The legacy approval and execution route files are deleted and their three disabled policy entries now point at the new handlers. CI run `37155431922` completed success.
@@ -132,9 +151,11 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 - **C88** Other master-data writes are not governed RPCs: shop PATCH and DELETE (journal written after the
   write, outside a transaction; DELETE answers 500 with the database message when a foreign key refuses),
   shop and SKU bulkUpsert, staff. Move them in W2. P2.
-- **C89** `shop_cadence` does not exist, yet `ShopCadenceRepository` and the eligibility, demand and
-  planning services read it, and swallowed errors turn that into empty results. `shops.cadence` is jsonb
-  with no decided shape (H23). P2.
+- **C89** The cadence shape is decided: `shops.cadence` is `{"days": [...]}` (Charter D106, shops table
+  v1.0.2; NULL is a deliberate opt-out), which the legacy string form (`daily`) does not meet.
+  `shop_cadence` does not exist, yet `ShopCadenceRepository` and the legacy eligibility, demand and planning
+  services read it, and swallowed errors turn that into empty results. Retired with the TypeScript planner
+  (C107). P2.
 - **C90** `provision_tenant` seeds `tenant_settings` with timezone UTC and currency USD (read from the
   6-argument version `20261004011000`; the 7-argument replacement says everything else is unchanged, so
   confirm). Wrong for the Indian SME market, and currency reaches invoices. P2.
@@ -145,9 +166,10 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   `uom` as including G, which the CHECK rejects, and `bulkUpsert` writes a nonexistent `pack_size`; SKU
   names are unique case-sensitively. Extends C45. P2.
 - **C94** Shops created through the API are not dispatchable: `geo_precision` is UNKNOWN (excluded from
-  clustering, D109) and `cadence` is NULL (manual-only, D106). The first plan from a tenant's own data (H14)
-  needs the verification path (H5, H6, H24) and the cadence shape (H23). How the eligibility service treats
-  a NULL cadence is unverified. Needed for W2. P1.
+  clustering, D109) and `cadence` is NULL (a deliberate opt-out, D106). The first plan from a tenant's own
+  data (H14) needs a write path for the decided cadence shape and a location verification path with
+  provenance (H5, H6, H24), which has no design yet. The preview (D151) lists such shops with a reason.
+  Needed for W2. P1.
 - **C95** `tests/billing/d140.sql` and `authz.sql` TEST1 messages carry the literal 18 (functions and
   grants) while their matrix now holds 21 entries; the counts are labels, not assertions. Derive the number
   from the matrix. P3.
@@ -160,7 +182,7 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   `DispatchRunService`, the four PATCH routes, `DispatchRunRepository` `approve`, `startExecution`,
   `complete`, `cancel` and `updateStatus`, and both `activateByRunId` methods. Orphaned or switched off by
   policy since E12-A. Delete them in E12-C and lock the ratchet baseline (`dispatch_execution.test.ts` is
-  baselined failing). P2.
+  baselined failing). P2, CLOSED at b3d9a84 and db7d902.
 - **C98** `DispatchDraftService.saveDraft` inserts `status` and `execution_state` columns that do not exist,
   so any non-empty plan fails (R14 only exercises an empty one), and `POST /dispatch_runs/:id/plan` runs
   through it. `dpe_persist_plan` (tested, service_role only, creates the run itself from a hashed preview)
@@ -169,7 +191,7 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   idempotency instead of an `Idempotency-Key` header. The lifecycle functions return no event id. P3.
 - **C100** No `cancel_dispatch_run`: `DispatchRunRepository.cancel` is a raw status write from any status
   and releases no reservation. E12-B builds the function (APPROVED to CANCELLED only, which is the
-  transition canon shows, releasing the run's reservations). P2.
+  transition canon shows, releasing the run's reservations). P2, CLOSED at fc3146e and ec3c020.
 - **C101** `settle_dispatch_stop_inventory` returns a DEPLETED batch to ACTIVE only when the reserve reaches
   exactly zero, so a partial return leaves allocatable stock invisible to the allocator, which selects
   ACTIVE batches only. P2.
@@ -181,25 +203,46 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   but not `users.status`, so a DISABLED user with an ACTIVE membership passes the database checks (the API
   middleware blocks disabled users first). Make `dpe_actor_role` require an ACTIVE user, with the full
   billing suite as the guard. P2.
+- **C104** `dpe_select_eligible_shops` ignores credit holds, which the legacy TypeScript eligibility
+  honoured. Decide whether a shop on credit hold may be planned; if not, exclude it with a reason in the
+  preview. P2.
+- **C105** The planner's stock allocation counted shops that never receive a stop (UNKNOWN geo precision, or
+  a cluster with no staff and vehicle capacity), ordered by shop_id, so they could take stock ahead of
+  routed shops and the stock went to nobody. Reproduced against the real function sources. Fix and the read-
+  only `dpe_preview_plan` are packet V (D151). P1.
+- **C106** No write path for plan inputs: shop cadence, shop location with provenance, standing orders
+  (`shop_sku_profiles`) and vehicles have none; staff and inventory batches have only raw routes (C88,
+  C3/E15). Warehouses are not read by the planner. A first plan needs all of these. P1.
+- **C107** The TypeScript planning pipeline duplicates the database planner and is broken: H3 cells against
+  the database grid, a `shop_cadence` table that does not exist, a demand step that throws by design, mock
+  route distances. It spans the eligibility, demand, geo-cluster, staff-assignment and route-generation
+  services, five route groups (about 20 policy entries) and eleven test files. Retire it once the new plan
+  routes land. P2.
+- **C108** Under stock shortage the allocation order is shop_id and ignores `priority_tier`, although the
+  column comment says priority drives drop-order. Canon does not say priority governs stock; decide. P2.
+- **C109** `tests/unit/DispatchRunService.test.ts` is baselined failing: it expects
+  `metadata.dispatch_run_id` where the service sends `entity_id`. Fix the expectation. P3.
+- **C110** Shops already DELIVERED on the active run still count in a re-plan's allocation, shorting the
+  remaining shops. Needs the same exclusion as the stop and line-item steps of `dpe_persist_plan` (D124).
+  P2.
 
 ## Next
 
 - **Decided (ctopod, ENG-CTOPOD-03).**
-  1. E12-B is next: migration `cancel_dispatch_run` (ADMIN or MANAGER, APPROVED to CANCELLED only, refused when any stop has
-     left PENDING, releases every unresolved reservation back to the batch, `InventoryReturned` ledger rows, idempotent), then
-     its route and the cleanup of the legacy lifecycle code (C97) with the ratchet baseline locked.
-  2. After E12, the planner: C98 (route `dpe_persist_plan` behind a preview), C94 and C89 (cadence shape H23 and the
-     geo-verification path H5, H6, H24). ctopod decides those and files a PROPOSAL to Strategy for the data-model canon.
-  3. C102 (reservations are not reconciled at override or completion) is the largest inventory-integrity gap found; it needs
-     its own design before any pilot runs an override.
-  4. The W0-A residual (C83b) follows, gated on a per-route differential.
-  5. I0 stays unprovisioned; trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
-  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]].
-- **Next action on resume:** run the E12-B database packet (ENG-CTOPOD-03-R), then its route and cleanup packet.
+  1. Packet V: one migration that restricts the planner's stock allocation to shops that will get a stop (C105) and adds the read-only
+     `dpe_preview_plan`, with `d151`. Then the plan routes: POST /api/dispatch_plans/preview and POST /api/dispatch_plans (persist,
+     409 on a stale preview), each with live checks.
+  2. A golden-path live check from SQL-seeded inputs: preview, persist, allocate, approve, start, deliver, complete, invoice.
+  3. Retire the TypeScript planning pipeline (C107) once the new routes land.
+  4. Input write RPCs, in the order that blocks a plan: shop cadence in the decided shape, standing orders, vehicles, shop location with
+     provenance (design for H5, H6, H24). Staff and inventory writes become governed after (C88, C3/E15).
+  5. C102 needs its own design before any pilot runs an override. Then C103, C83b, and the I0 trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
+  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]], [[D-2026-10-05-planner-is-the-database-engine]].
+- **Next action on resume:** run Packet ENG-CTOPOD-03-V (the planner database change), then write the plan-routes packet.
 - **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer; C5 audit gap closed
   (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50 (self-service reactivation) and C51 (containment) at
-  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12-A (approve, start, complete,
-  override and the staff stop write through the governed RPCs) closed at `3468e54`. C48 remains IN PROGRESS (duplication only).
+  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12 closed: A (`3468e54`), B (`fc3146e`,
+  `ec3c020`), C (`b3d9a84`, `db7d902`), which closes C97 and C100. C48 remains IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -211,3 +254,4 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 | v0.3 | 2026-10-03 | Build state at `f4ceac0` recorded (K1 and K2-DB); C7, C78, C85 closed; C79 in progress; C87-C95 added; Next restated; two decision entries linked. | ctopod (Engineering) |
 | v0.4 | 2026-10-03 | Build state at `29d7f8e` recorded (K2-APP); C79 and C92 closed; C96 added; Next restated to E12 STEP-0. | ctopod (Engineering) |
 | v0.5 | 2026-10-03 | Build state at `3468e54` recorded (E12-A); C97-C103 added; Next restated to E12-B; decision entry linked. | ctopod (Engineering) |
+| v0.6 | 2026-10-05 | E12 closed at `db7d902`; C97 and C100 closed; C89 and C94 corrected (the cadence shape is decided by D106); C104-C110 added; Next restated to packet V and the plan routes; planner decision linked. | ctopod (Engineering) |
