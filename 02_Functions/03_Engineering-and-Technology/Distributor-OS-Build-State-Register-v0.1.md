@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.6
+version: v0.7
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -89,6 +89,28 @@ POST /api/shops: strict body (name, address, phone, geo_lat and geo_lng together
 | Route policy table | 121 entries: GET /api/skus/:sku_id/prices (adminManager), POST /api/skus (adminManager), POST /api/skus/:sku_id/prices (admin) |
 
 W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed paths. Not yet possible through the API: a dispatchable plan from those shops (C94, C89), the dispatch lifecycle routes (E12), and inventory writes by RPC (C3, E15).
+
+### Build state at `d3db13a` (ENG-CTOPOD-03: planner routes and the golden path)
+
+`mindfleet-core-api` `build/local`: origin == HEAD == `d3db13a`, clean. CI run `37446710673` completed success. This supersedes the `db7d902` subsection below. A tenant's plan can now be previewed and persisted through the API, and one live scenario drives the whole loop to a paid invoice.
+
+| Commit | What it did |
+|---|---|
+| `7c74aad` | D151: stock allocation serves only shops that will receive a stop (C105); read-only `dpe_preview_plan`; billing block `d151` |
+| `070b08b` | D152: `dpe_persist_plan` works behind PostgREST (C114); billing block `d152` scans every function in `public` for an unqualified DELETE or UPDATE |
+| `84116a0` | POST /api/dispatch_plans/preview and POST /api/dispatch_plans (ADMIN or MANAGER; stale preview 409, wrong version 409, run not PLANNED 409); 30 live checks |
+| `d3db13a` | Line items scoped to the run's current version, bills only DELIVERED stops, demand aggregated per SKU (C112, C113, C116); 29-check golden path |
+
+| Check | Result |
+|---|---|
+| Live suite | 330 checks, 0 failed |
+| Billing suite | 25 blocks, 250 assertions on both image tags |
+| Route policy table | 115 entries, 21 disabled |
+| Ratchets | untyped 35 of 35 (8 typed); error-swallow 32 with baseline 32; tests 6 failing with baseline 6 |
+
+The golden path (plan, re-plan, approve, allocate, start, deliver one stop, skip the other, complete, invoice, pay) asserts stock, reservation, ledger, billing and journal at each stage. Decision: [[D-2026-10-06-current-plan-scoping-and-the-golden-path]].
+
+Not yet possible: a plan from a tenant's own data (no write path for cadence, standing orders, vehicles or verified location, C106); any UI on the new contract; hosted verification; GST; usage metering (C118).
 
 ### Build state at `db7d902` (ENG-CTOPOD-03: E12 closed)
 
@@ -209,7 +231,7 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 - **C105** The planner's stock allocation counted shops that never receive a stop (UNKNOWN geo precision, or
   a cluster with no staff and vehicle capacity), ordered by shop_id, so they could take stock ahead of
   routed shops and the stock went to nobody. Reproduced against the real function sources. Fix and the read-
-  only `dpe_preview_plan` are packet V (D151). P1.
+  only `dpe_preview_plan` are packet V (D151). P1, CLOSED at 7c74aad.
 - **C106** No write path for plan inputs: shop cadence, shop location with provenance, standing orders
   (`shop_sku_profiles`) and vehicles have none; staff and inventory batches have only raw routes (C88,
   C3/E15). Warehouses are not read by the planner. A first plan needs all of these. P1.
@@ -225,24 +247,48 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 - **C110** Shops already DELIVERED on the active run still count in a re-plan's allocation, shorting the
   remaining shops. Needs the same exclusion as the stop and line-item steps of `dpe_persist_plan` (D124).
   P2.
+- **C111** The allocate route answers every failure as 400 with the raw error message (database text reaches
+  the client), uses the untyped client and the legacy inline role check. Give it the error taxonomy and the
+  typed client used by the lifecycle and plan routes; fold into C83b. P2.
+- **C112** Allocation, the confidence score and the stock check read the line items of EVERY plan version of
+  a run, so a re-planned run reserved double. `findByRunId` now takes a required scope: CURRENT reads the
+  run's current version. Golden path: 20 units reserved, not 40. P1, CLOSED at d3db13a.
+- **C113** Invoice generation (single and batch) billed every line item of the run: superseded versions and
+  stops that were SKIPPED or FAILED. Scope DELIVERED bills only delivered stops of the current version.
+  Golden path: one shop billed 1000, the skipped shop none. P1, CLOSED at d3db13a.
+- **C114** `dpe_persist_plan` could never complete behind PostgREST: Supabase loads pg_safeupdate for the
+  PostgREST role and it refuses an unqualified DELETE (21000), even inside a SECURITY DEFINER function.
+  Every direct-connection test missed it. Fixed with `where true`; `d152` now scans every function in public
+  for an unqualified DELETE or UPDATE. P1, CLOSED at 070b08b.
+- **C115** `update_dispatch_stop_status` idempotent branch for FAILED reads `failed_reason is distinct from
+  p_failed_reason`, which is inverted: a repeat FAILED with the same reason gets INVALID_TRANSITION and a
+  different reason silently returns the old row. P3.
+- **C116** `FifoAllocationService` sent one demand entry per STOP while `inventory_allocations` holds one
+  row per (run, batch), so two stops buying the same SKU hit `inventory_allocations_run_batch_key` and the
+  allocate route answered 400. Demand is now aggregated per SKU before the allocator. Found by the first
+  golden-path run. P1, CLOSED at d3db13a.
+- **C117** `allocate_inventory_fifo` does not aggregate duplicate SKU entries itself, so the application is
+  the only guard against C116. Make the function sum per SKU (a migration plus a billing block) so the
+  database is the guard. P2.
+- **C118** Usage metering is not recorded: every API request logs `Could not find the function
+  public.increment_tenant_usage(inc_val, m_key, t_id)`. Canon puts usage counters and plan limits in the
+  gateway (P1-GW-001). P1 before any paying pilot, because usage is the billing basis. P2.
 
 ## Next
 
 - **Decided (ctopod, ENG-CTOPOD-03).**
-  1. Packet V: one migration that restricts the planner's stock allocation to shops that will get a stop (C105) and adds the read-only
-     `dpe_preview_plan`, with `d151`. Then the plan routes: POST /api/dispatch_plans/preview and POST /api/dispatch_plans (persist,
-     409 on a stale preview), each with live checks.
-  2. A golden-path live check from SQL-seeded inputs: preview, persist, allocate, approve, start, deliver, complete, invoice.
-  3. Retire the TypeScript planning pipeline (C107) once the new routes land.
-  4. Input write RPCs, in the order that blocks a plan: shop cadence in the decided shape, standing orders, vehicles, shop location with
-     provenance (design for H5, H6, H24). Staff and inventory writes become governed after (C88, C3/E15).
-  5. C102 needs its own design before any pilot runs an override. Then C103, C83b, and the I0 trigger in [[D-2026-10-03-i0-hosted-staging-deferred]].
-  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]], [[D-2026-10-05-planner-is-the-database-engine]].
-- **Next action on resume:** run Packet ENG-CTOPOD-03-V (the planner database change), then write the plan-routes packet.
+  1. Discovery, then C118 (usage metering) as its own packet: it is the billing basis and canon places it in the gateway.
+  2. Input write RPCs, in the order that blocks a plan: shop cadence in the decided shape, standing orders, vehicles, shop location with
+     provenance (design for H5, H6, H24). Staff and inventory writes become governed after (C88, C3/E15). This enables H14.
+  3. Retire the TypeScript planning pipeline (C107). C111 with C83b. C117 as a migration. C102 needs its own design before any pilot runs an override.
+  4. OpenAPI (D1) before any console or staff-app work, so the UI builds against a stable contract.
+  5. Hosted staging (I1) when a pilot has a date; the I0 trigger is in [[D-2026-10-03-i0-hosted-staging-deferred]].
+  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]], [[D-2026-10-05-planner-is-the-database-engine]], [[D-2026-10-06-current-plan-scoping-and-the-golden-path]].
+- **Next action on resume:** run the C118 and input-paths discovery packet (read-only), then write the usage-metering packet.
 - **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer; C5 audit gap closed
   (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50 (self-service reactivation) and C51 (containment) at
-  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12 closed: A (`3468e54`), B (`fc3146e`,
-  `ec3c020`), C (`b3d9a84`, `db7d902`), which closes C97 and C100. C48 remains IN PROGRESS (duplication only).
+  behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12 closed (`3468e54`, `fc3146e`, `ec3c020`,
+  `b3d9a84`, `db7d902`), which closes C97 and C100; C105 (`7c74aad`), C114 (`070b08b`), C112, C113 and C116 (`d3db13a`). C48 remains IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -255,3 +301,4 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 | v0.4 | 2026-10-03 | Build state at `29d7f8e` recorded (K2-APP); C79 and C92 closed; C96 added; Next restated to E12 STEP-0. | ctopod (Engineering) |
 | v0.5 | 2026-10-03 | Build state at `3468e54` recorded (E12-A); C97-C103 added; Next restated to E12-B; decision entry linked. | ctopod (Engineering) |
 | v0.6 | 2026-10-05 | E12 closed at `db7d902`; C97 and C100 closed; C89 and C94 corrected (the cadence shape is decided by D106); C104-C110 added; Next restated to packet V and the plan routes; planner decision linked. | ctopod (Engineering) |
+| v0.7 | 2026-10-06 | Build state at `d3db13a` recorded (planner routes, safeupdate guard, current-plan scoping, golden path); C105, C112, C113, C114, C116 closed; C111, C115, C117, C118 added; Next restated to C118 discovery and the input write RPCs; decision linked. | ctopod (Engineering) |
