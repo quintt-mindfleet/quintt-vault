@@ -2,7 +2,7 @@
 title: Distributor OS Build State Register
 type: framework
 status: living
-version: v0.7
+version: v0.8
 last_updated: 2026-10-03
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -89,6 +89,24 @@ POST /api/shops: strict body (name, address, phone, geo_lat and geo_lng together
 | Route policy table | 121 entries: GET /api/skus/:sku_id/prices (adminManager), POST /api/skus (adminManager), POST /api/skus/:sku_id/prices (admin) |
 
 W0-B5 is closed: a tenant can create its shops, SKUs and prices through governed paths. Not yet possible through the API: a dispatchable plan from those shops (C94, C89), the dispatch lifecycle routes (E12), and inventory writes by RPC (C3, E15).
+
+### Build state at `89e29c6` (ENG-CTOPOD-03: the cadence setter)
+
+`mindfleet-core-api` `build/local`: origin == HEAD == `89e29c6`, clean. CI run `37486593647` completed success. This supersedes the `5958a13` subsection below. A shop's visit days can now be set only through `PUT /api/shops/:id/cadence`; `PATCH /api/shops/:id` refuses a cadence.
+
+| Commit | What it did |
+|---|---|
+| `89e29c6` | D154: `set_shop_cadence` RPC (validated days stored in week order, ACTIVE ADMIN or MANAGER actor, journal row only when the value changes); `PUT /api/shops/:id/cadence`; PATCH refuses a cadence; billing block `d154`; 13 schema and 8 service unit tests; 21 live checks |
+
+| Check | Result |
+|---|---|
+| Live suite | 355 checks, 0 failed |
+| Billing suite | 27 blocks, 271 assertions on both image tags |
+| Types | 41 API-reachable functions, 27 tables |
+| Route policy table | 116 entries |
+| Ratchets | unchanged: untyped 35 of 35 (8 typed); error-swallow 32 with baseline 32; tests 6 failing with baseline 6 |
+
+Direction change recorded the same day: the build now targets a pilot-ready product. See [[Distributor-OS-Pilot-Ready-Plan-v0.1]] and [[D-2026-10-06-pilot-ready-product-first]]. Governance depth, the intelligence layer and plan-limit enforcement are deferred.
 
 ### Build state at `5958a13` (ENG-CTOPOD-03: planner routes, golden path and usage metering)
 
@@ -278,9 +296,10 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   governed `increment_tenant_usage` (D153): atomic upsert, validated, service_role only, table closed to
   anon and authenticated. The billable unit and plan limits are NOT decided (Strategy). P2, CLOSED at
   5958a13.
-- **C119** `PATCH /api/shops/:id` writes whatever `cadence` JSON the body carries (no `{"days": [...]}`
-  validation) and lets coordinates change while `geo_precision` keeps its old value, so a moved shop can
-  stay ROOFTOP. Replace with a validated cadence setter and a location setter with provenance (C106). P2.
+- **C119** PARTIAL. The cadence half is CLOSED at 89e29c6: `PUT /api/shops/:id/cadence` is the only way to
+  set visit days and `PATCH /api/shops/:id` refuses a cadence. The coordinate half is open: `PATCH` can
+  still change `geo_lat` and `geo_lng` while `geo_precision` keeps its old value, so a moved shop can stay
+  ROOFTOP. Closed by the location setter (WP1). P2, PARTIAL.
 - **C120** `ShopRepository.bulkUpsert` writes the string `'daily'` as cadence and accepts a caller-declared
   `geo_precision`. The planner lists such shops as CADENCE_UNREADABLE; the import path needs the same
   validation. P2.
@@ -290,24 +309,21 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
   matrix. P3.
 - **C122** Every authenticated request makes its own `increment_tenant_usage` call, so each tenant has one
   hot counter row. Fine for a pilot; batch in process and flush every few seconds before volume. P3.
+- **C123** The cadence block in `scripts/live/verify.mjs` was inserted one line early and is nested inside
+  the usage block's braces. Behaviour is identical and all 21 checks pass; unnest it the next time that file
+  is edited. P3.
 
 ## Next
 
-- **Decided (ctopod, ENG-CTOPOD-03).**
-  1. Input write RPCs for H14 (a tenant's first plan from its own data), each as an RPC plus a route on the `create_shop` pattern, in this order:
-     shop cadence in the decided shape (closes the unvalidated PATCH path, C119); standing orders; vehicles; shop location with provenance
-     (device GPS with an accuracy limit may reach ROOFTOP, an operator pin is at best APPROX, a geocoder never verifies; design for H5, H6, H24);
-     a governed inventory receive. Staff writes become governed after (C88, C3/E15).
-  2. A PROPOSAL to Strategy: the billable unit (candidates: delivered stops per month, active shops) and plan limits. Metering exists (D153); enforcement waits for the decision.
-  3. OpenAPI (D1) before any console or staff-app work, so the UI builds against a stable contract.
-  4. Retire the TypeScript planning pipeline (C107). C111 with C83b. C117 as a migration. C102 needs its own design before any pilot runs an override.
-  5. Hosted staging (I1) when a pilot has a date; the I0 trigger is in [[D-2026-10-03-i0-hosted-staging-deferred]].
-  6. Decisions: [[D-2026-10-03-shop-create-via-rpc]], [[D-2026-10-03-sku-and-price-governed-writes]], [[D-2026-10-03-dispatch-lifecycle-routes]], [[D-2026-10-05-planner-is-the-database-engine]], [[D-2026-10-06-current-plan-scoping-and-the-golden-path]].
-- **Next action on resume:** write the cadence-setter packet (input write RPCs, step 1) and the billable-unit PROPOSAL to Strategy.
+- **Decided (AG, 2026-10-06).** The build now targets a *pilot-ready product*: a new distributor can be shown it and can onboard itself with real data, and delivery staff can run a day from their phones. No pilot customer exists (MYLK is no longer a client); clients are approached once the product is ready. Plan: [[Distributor-OS-Pilot-Ready-Plan-v0.1]]. Decision: [[D-2026-10-06-pilot-ready-product-first]].
+- **Work packages in order (ctopod).** WP0 contract and gaps discovery; WP1 planner inputs (location with provenance, standing orders, vehicles); WP2 inventory-off mode; WP3 staff collections and manager-confirmed handover; WP4 Excel import with preview and confirm; WP5 staff phone app; WP6 manager console; WP7 hosting and operations; WP8 pilot kit. Everything else is Later.
+- **Process (ctopod).** Risk-tiered gates: [[D-2026-10-06-right-sized-gates]].
+- **For Strategy.** [[P-2026-10-06-core-reset-and-pricing-unit]]: canon proposal covering the core promise, the ICP, the staff-financial policy, optional inventory and the billable unit.
+- **Next action on resume:** WP0, the read-only contract and gaps discovery packet.
 - **Closed:** ENG-CTOPOD-02: C70, C75, C76, C77, C35, C36, C39, W0-B4, W0-C; C2/C4 status-closed at DB layer; C5 audit gap closed
   (throttling and verification still open). ENG-CTOPOD-03: C1, C31, C49, C50 (self-service reactivation) and C51 (containment) at
   behaviour level; C7, C78, C79 and C85 closed (`bbee275`, `cb6f9ee`); C92 closed (`29d7f8e`); E12 closed (`3468e54`, `fc3146e`, `ec3c020`,
-  `b3d9a84`, `db7d902`), which closes C97 and C100; C105 (`7c74aad`), C114 (`070b08b`), C112, C113 and C116 (`d3db13a`), C118 (`5958a13`). C48 remains IN PROGRESS (duplication only).
+  `b3d9a84`, `db7d902`), which closes C97 and C100; C105 (`7c74aad`), C114 (`070b08b`), C112, C113 and C116 (`d3db13a`), C118 (`5958a13`), the cadence half of C119 (`89e29c6`). C48 remains IN PROGRESS (duplication only).
 
 ## CHANGELOG
 
@@ -321,3 +337,4 @@ Not yet possible through the API: cancelling an approved run (E12-B), a plan fro
 | v0.5 | 2026-10-03 | Build state at `3468e54` recorded (E12-A); C97-C103 added; Next restated to E12-B; decision entry linked. | ctopod (Engineering) |
 | v0.6 | 2026-10-05 | E12 closed at `db7d902`; C97 and C100 closed; C89 and C94 corrected (the cadence shape is decided by D106); C104-C110 added; Next restated to packet V and the plan routes; planner decision linked. | ctopod (Engineering) |
 | v0.7 | 2026-10-06 | Build state at `5958a13` recorded (planner routes, safeupdate guard, current-plan scoping, golden path, usage metering); C105, C112, C113, C114, C116, C118 closed; C111, C115, C117, C119 to C122 added; Next restated to the input write RPCs and the billable-unit proposal; decision linked. | ctopod (Engineering) |
+| v0.8 | 2026-10-06 | Build state at `89e29c6` recorded (the cadence setter); the cadence half of C119 closed, C123 added; direction change to a pilot-ready product recorded with the plan, two decisions and a proposal to Strategy; Next restated to work packages WP0 to WP8. | ctopod (Engineering) |
