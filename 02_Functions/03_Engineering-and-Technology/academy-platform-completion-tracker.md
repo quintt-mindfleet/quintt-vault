@@ -1,0 +1,314 @@
+---
+title: "MindFleet Academy Platform: Completion Tracker (PMO)"
+type: registry
+status: living
+version: v1.2
+last_updated: 2026-10-11
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/academy-platform-completion-tracker.md
+tags: [academy-platform, pmo, tracker]
+related:
+  - "[[academy-platform-engineering-handoff]]"
+supersedes:
+  - "Academy Completion Register v1.0 and v1.1 (chat drafts)"
+  - "Academy Pilot Readiness Blueprint v1.0 and Addendum A (reasoning record only)"
+---
+
+# 1. How this document works
+
+This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
+
+**Status as of: Sun 11 Oct 2026, 05:00 IST.**
+
+- The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
+- No durations; order is by dependency; all lanes run in parallel.
+- Lanes: **AG** (founder), **ENG** (Engineering project, Codify Agent), **VAULT** (Vault Agent), **STRAT** (Brain, masterpod).
+- Status values: `DONE` (verified in production or final) · `LOCAL` (built and tested locally, not deployed) · `REVIEW` (PR open) · `OPEN` (can start) · `NOT STARTED` · `DECIDED` (ruling recorded) · `DEFERRED` (waiting on funds or AG) · `WAITING` (external).
+- **Update protocol (mandatory).** Every task state change is recorded here in the same working session as the change. Every ENG report ends with a line `Tracker update: <task IDs> <old status> -> <new status>`, and the Vault Agent applies it. A task becomes `DONE` only with evidence in section 9.
+- **Who edits what.** ENG reports and updates sections B to F and its own rows elsewhere. STRAT updates sections G, H, J, the rulings index, risks and open decisions. AG's rows (section A) are updated by whoever receives AG's answer. Because this file is a function-local document, no canon gate applies.
+- **Safe edits (the vault is hand-pushed).** Each update is a row-level edit with compare-and-set: the packet states the expected current status and aborts if it differs. One commit per update batch, message form `tracker: <IDs> <old> -> <new>`. Sync before editing; after any push, re-sync both projects.
+- Build rules (part of "done"): (1) completion, mastery and certificates are set only by the server from recorded evidence; (2) no public claim goes live that the product does not do; (3) every release is additive, preceded by a restore point, deployed one at a time and verified on production.
+
+# 2. Milestones
+
+| Milestone | Meaning | Done when | State |
+|---|---|---|---|
+| **M1 Demo** | Institution flow works in production | Org admin creates roster; student and staff claim and learn; admin sees honest activity and mastery columns; TNSDC and a college can both be shown it | Not reached. Safety hotfixes built locally, none deployed. Institutional features not started. |
+| **M2 Pilot** | Safe for real learners at cohort scale | Sections B to G complete; load, backup, consent and email proven; paid plans active | Not reached |
+| **M3 Complete** | Whole portfolio on the platform | Section I complete | Not reached |
+| **Walk-in fallback** | A college can start before M1 | H-10 runbook and report script ready | Not started (needs A7 deployed to be honest) |
+
+Task counts by status: see section 11.
+
+# 3. Day-0 facts (reported by ENG; verified)
+
+| Fact | Result |
+|---|---|
+| Tutor model | gpt-oss-20b via Bedrock Mantle; 15 tutor turns ever logged; mock fallback not evidenced |
+| Database | Mumbai, Supabase Free/Nano, no backups |
+| Auth | Confirm-email ON; emails via Resend (100/day free plan) |
+| Assessment items | 0 rows; 0 attempts |
+| Progress | Lesson-level only; activity responses never saved |
+| Completion integrity | 12 completed rows came from the learner PATCH path (not earned); 0 certificates ever issued |
+| Corpus | 1,152 tutor chunks; no answer-key leak found (V-09e closed) |
+| Payments ledger (H2) | Untrusted but harmless; profiles table safe |
+| Repo hygiene | Consolidated on `quintt-ai`; backup branches and tags pushed; old remotes removed; no hidden branches |
+| Supabase auth rate limits | Raised by AG |
+
+# 4. Rulings index (binding)
+
+| ID | Ruling | Source |
+|---|---|---|
+| D1–D14 | Locked decisions of the fast-track hand-off | hand-off v1.1 |
+| D15 | Completion computed by the server only; lesson complete = activities saved + segments attested + (if items) gate met | Amendment 1 |
+| D16 | No certificate from a lesson click; Tier 1 only from verified completion; Tier 2 only via viva path (0049); auto-issue off | Amendment 1 |
+| D17–D21 | Mastery promise stays; corpus integrity; no B2C claim ahead of build; R1-min; concept-note corrections | Amendment 1 |
+| Attested vs forbidden | Forbidden: any client-set completed/mastery_pct/score/certificate. Allowed: server-recorded attestation events as inputs only | STRAT, session 2 |
+| A4 and A3 | Moved from R1-min to the start of M2 | STRAT, session 2 |
+| Contract-first | O2/O4 contracts first; F1 builds against a mock | STRAT, session 2 |
+| D22 | Free-tier operations: dump before every migration, stored encrypted off-repo; sign-ups capped at 80/day on Resend free; Brevo as config-only fallback | Amendment 2 |
+| D23 | Mastery gate 90% per lesson, configurable, retries; attempt size 10; pool at least 15; random draw; shuffled options; cooldown; daily cap | Amendment 2 |
+| D24 | Item source = Delivery files and bank sections in the vault; coverage matrix; review sheets per lesson; AG is SME | Amendment 2 |
+| D25 | Walk-in fallback runbook and report script | Amendment 2 |
+| D26 | 18+ only; signup confirmation; roster attestation | Amendment 2 |
+| D27 | Not GST-registered: prices final, no "+GST" wording | Amendment 2 |
+| D28 | AWS DPA is part of AWS Service Terms; nothing to accept; keep a copy | Amendment 2 |
+| D29 | CI token replaced later; attach local test output meanwhile | Amendment 2 |
+| D30 | Cost guardrails: tutor caps, token logging, AWS Budgets alert | Amendment 2 |
+| D31 | Document alignment: concept note (model, compute region, 90% gate) | Amendment 2 |
+
+# 5. Monday runbook (from ENG, 11 Oct)
+
+| Step | Owner | Action |
+|---|---|---|
+| 1 | AG | New GitHub token, `gh secret set PAT_TOKEN`, rerun api PR #1 |
+| 2 | AG | Restore point (CSV or `pg_dump`, per D22). Supabase Pro when funds arrive |
+| 3 | STRAT | Attested vs forbidden ruling: DONE (see section 4) |
+| 4 | ENG (OpenCode) | Merge platform PR #1 (A6), then api PR #1; run the three-branch merge check first. `d2-version-stamp`, A1 and A7 all edit `env.ts`; on conflict keep both lines |
+| 5 | ENG | Deploy A1 + D2: `fly deploy --local-only --build-arg GIT_SHA=$(git rev-parse HEAD)`, api then frontend. Verify `/health` shows the SHA and a 100% coupon is refused |
+| 6 | ENG | Deploy A2 + H1: api, tutor, frontend. Verify a tutor turn with a citation |
+| 7 | ENG | Deploy A7 last, after steps 5 and 6. Daylight only |
+
+# 6. Task register
+
+## A. Founder actions (AG)
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| A-01 | Supabase Pro plus manual backup | AG | DEFERRED | No funds yet. Interim: D22 dumps before every migration |
+| A-02 | Paid mail plan (Resend, or Brevo free with SMTP activation) | AG | DEFERRED | Sign-ups capped at 80/day meanwhile |
+| A-03 | Replace CI GitHub token (`PAT_TOKEN`) | AG | DEFERRED | 7-day validity; ENG attaches local test output meanwhile |
+| A-04 | Locate the assessment question bank | AG | DECIDED | In the vault (Delivery files and embedded banks); ENG extracts |
+| A-05 | Mastery gate semantics | AG | DECIDED | 90% with retries (D23) |
+| A-06 | SME reviewer for items | AG | DECIDED | AG |
+| A-07 | TNSDC facts: wording given, concept note status, what is expected | AG | WAITING | Concept note sent; TNSDC response expected Monday; AG will call; walk-ins at colleges under way |
+| A-08 | AWS DPA | AG | DONE | Nothing to accept (D28). Optional: download a copy for records |
+| A-09 | GST ruling | AG | DEFERRED | Not registered; AG handles. Prices final (D27) |
+| A-10 | Procurement route from TNSDC / StartupTN | AG | WAITING | No answer yet |
+| A-11 | Remove old prices off-site | AG | DEFERRED | AG believes public pages are clean; ENG repo/site grep under B-07 |
+| A-12 | Age policy | AG | DECIDED | 18+ only (D26) |
+| A-13 | Set an AWS Budgets alert | AG | OPEN | Free; protects against Bedrock overrun |
+| A-14 | Brevo domain verification and SMTP activation request (only if Resend cap blocks) | AG | NOT STARTED | Config-only on ENG side |
+| A-15 | Review item sheets (SME) as ENG delivers them | AG | NOT STARTED | Depends on D-05 |
+
+## B. Production safety (ENG)
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | REVIEW | platform PR #1, CI green, not merged |
+| B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | LOCAL | api a03af11; fe a9707af; 41 tests on a real DB |
+| B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | LOCAL | api 3695e6f; tutor e1f86da; fe eeb65f4; four failure modes covered |
+| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api 8e3a8bf; platform e587d4e (migration 0055); api suite 116 passed |
+| B-05 | D2 `/health` stamps the commit SHA | ENG | LOCAL | api a39b563 (on A1); 105/105 tests; container answers `{"status":"ok","sha":...}` |
+| B-05b | A9 deploy traceability | ENG | NOT STARTED | Scope per ENG |
+| B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
+| B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
+| B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
+| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Needs token (A-03) to go green |
+| B-10 | Three-branch merge check (`env.ts`) | ENG | NOT STARTED | Preliminary step of Monday packet |
+
+## C. Institutional core (ENG)
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | NOT STARTED | |
+| C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | NOT STARTED | Cross-org read tests; concurrent claim test |
+| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | NOT STARTED | |
+| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | NOT STARTED | |
+| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | NOT STARTED | |
+| C-05 | F1 `/org` console | ENG | NOT STARTED | |
+| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | NOT STARTED | |
+| C-07 | Staff track tagged `staff` | ENG | NOT STARTED | |
+| C-08 | C6 coordinator role | ENG | NOT STARTED | |
+| C-09 | Cohorts with `programmes` lookup seeded `ai_governance` | ENG | NOT STARTED | |
+| C-10 | T1 demo seed and end-to-end test | ENG | NOT STARTED | |
+| C-11 | Invite and onboarding emails delivered to non-Gmail inboxes | ENG | NOT STARTED | Depends on A-02 / A-14 |
+
+## D. Completion, mastery, certificates (ENG, AG as SME)
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| D-01 | A8 `lesson_activity_responses`, RLS, server attestation events (migration 0057) | ENG | NOT STARTED | |
+| D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | NOT STARTED | |
+| D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | NOT STARTED | Finding: UI never showed `gate_met` |
+| D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | NOT STARTED | RLS proof test |
+| D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | NOT STARTED | D24 |
+| D-06 | SME review of every item (AG) | AG | NOT STARTED | Review sheet per lesson |
+| D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | NOT STARTED | D23 |
+| D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | NOT STARTED | Default 90 |
+| D-09 | Certificate rules enforced and tested | ENG | NOT STARTED | Auto-issue currently off (A7) |
+| D-10 | Capstone / viva / assessor path verified end to end (C1V) | ENG | NOT STARTED | Tables migrated 0043–0050 |
+| D-11 | Cohort report: attempts per lesson, stall rate | ENG | NOT STARTED | |
+| D-12 | Certificate page and public verification | ENG | NOT STARTED | |
+
+## E. Tutor and content
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| E-01 | V-16 map vs seed reconciliation | ENG | NOT STARTED | Map committed locally as 889c079 |
+| E-02 | Tutor eval on 32-item golden set; expand | ENG | NOT STARTED | Only 15 tutor turns ever logged |
+| E-03 | CI check: no bank or key text in tutor chunks | ENG | NOT STARTED | Corpus clean today (V-09e) |
+| E-04 | Tutor load behaviour at cohort concurrency | ENG | NOT STARTED | |
+| E-05 | A3 boot model-alignment check | ENG | NOT STARTED | Moved to start of M2 |
+| E-06 | Re-author Tier 2 S14 and S15 content (sources in void Tier 3 set) | STRAT + VAULT | NOT STARTED | |
+| E-07 | V-10: escalation and support queues verified live | ENG | NOT STARTED | |
+| E-08 | Lesson change to chunk refresh documented and tested | ENG | NOT STARTED | |
+
+## F. Reliability and scale (ENG)
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| F-01 | A4 per-user rate limits (cohort of target size does not trip) | ENG | NOT STARTED | 100 req/min per tenant still caps a cohort at about 1.7 req/s |
+| F-02 | L1 load test with corrected k6 reading; publish max safe cohort on current plan | ENG | NOT STARTED | |
+| F-03 | B1 backup and restore drill | ENG | NOT STARTED | Needs Pro for managed backups; logical dumps meanwhile |
+| F-04 | B3 health checks and B4 alerting to AG's phone | ENG | NOT STARTED | |
+| F-05 | HARD security checklist | ENG | NOT STARTED | |
+| F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
+| F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
+| F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | |
+| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | Starts with Monday's packet |
+| F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
+
+## G. Legal, privacy, compliance
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| G-01 | P1 consent capture; 18+ confirmation at signup | ENG | NOT STARTED | |
+| G-02 | B7 processor register incl. AWS DPA note; privacy notice lists all processors | STRAT + ENG | NOT STARTED | |
+| G-03 | V-11 embeddings path verified | ENG | NOT STARTED | |
+| G-04 | B2C enrollment agreement and checkout terms (V-12) | ENG + STRAT | NOT STARTED | |
+| G-05 | Institutional agreement template | STRAT | NOT STARTED | AG handles legal review |
+| G-06 | Residency wording: Mumbai database, Singapore compute, Bedrock ap-south-1; ADR P-001 amended | STRAT | NOT STARTED | |
+| G-07 | GST: prices final while unregistered; no "+GST" wording | STRAT + ENG | DECIDED | D27 |
+
+## H. Commercial and operations
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| H-01 | Price register v1.0 into canon (wording: final prices, not GST-registered) | STRAT | NOT STARTED | B2C ₹10,000; pilot ₹5,000; volume ₹3,500; floor ₹3,000; coupons capped at 50% |
+| H-02 | TNSDC pilot terms | AG + STRAT | WAITING | Depends on A-10 |
+| H-03 | College pilot terms | AG + STRAT | OPEN | Walk-ins in progress |
+| H-04 | Sponsored seat purchase and invoicing flow | AG | NOT STARTED | |
+| H-05 | Institution onboarding runbook | STRAT + ENG | NOT STARTED | |
+| H-06 | Learner and staff onboarding guide | STRAT | NOT STARTED | |
+| H-07 | Support process and escalation | AG | NOT STARTED | |
+| H-08 | Sponsor reporting template and learner ID format | STRAT | NOT STARTED | |
+| H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
+| H-10 | Walk-in fallback runbook and report script (D25) | ENG | NOT STARTED | Needs A7 deployed |
+
+## I. Programme portfolio (M3)
+
+| ID | Task | Lane | Status |
+|---|---|---|---|
+| I-01 | Faculty track as no-fee cohort with coordinator view | ENG | NOT STARTED |
+| I-02 | Faculty co-examiner role | ENG | NOT STARTED |
+| I-03 | Tier 2 Distinction at scale; assessor capacity plan | ENG + STRAT | NOT STARTED |
+| I-04 | `programmes` content packs and per-programme entitlements | ENG | NOT STARTED |
+| I-05 | Trainer Certification | ENG | NOT STARTED |
+| I-06 | Showcase and hackathon tooling | ENG | NOT STARTED |
+| I-07 | Attendance and evidence capture (only if a sponsor requires) | ENG | NOT STARTED |
+| I-08 | Remove Tier 3 from every surface | ENG + STRAT | NOT STARTED |
+
+## J. Vault and governance
+
+| ID | Task and done-when | Lane | Status | Evidence / note |
+|---|---|---|---|---|
+| J-01 | Push curriculum source map; Engineering answers Tier 2 S07 and Tier 1 S07 from the map | VAULT + AG | OPEN | Vault commit 889c079 verified; push pending (map lives at `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md`) |
+| J-02 | Drop `02_MindFleet-Academy` from the Engineering sync after J-01 passes | AG | NOT STARTED | Folder stays in vault |
+| J-03 | RULE-01: amend AGENTS.md reference-only rule | VAULT + STRAT | OPEN | STEP-0 extraction pending |
+| J-04 | Decision-Log entries (pilot scope, residency, pricing, Tier 3, completion model, certificate rule, 90% gate) | STRAT + VAULT | NOT STARTED | |
+| J-05 | Supersede the two Blueprint v1.0 copies; this register and the hand-off documents become the source | VAULT | NOT STARTED | |
+| J-06 | Programme status register | STRAT | NOT STARTED | |
+| J-07 | Document corrections (Cloudflare/Langfuse/Trophy as specified-not-deployed; Mac Mini embeddings; ZeptoMail to Resend; ELCOT/TNeGA wording in Deck v4 and DPR v3) | VAULT + STRAT | NOT STARTED | |
+| J-08 | Gate evidence archive | VAULT | NOT STARTED | |
+| J-09 | Session summaries per continuity protocol | STRAT | NOT STARTED | |
+| J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | LOCAL | Committed locally (see vault log); push pending |
+| J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | OPEN | Re-sync after push |
+| J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | NOT STARTED | |
+
+# 7. Open decisions
+
+| # | Decision | Owner | Blocking |
+|---|---|---|---|
+| 1 | TNSDC procurement route and pilot terms | AG with TNSDC | H-02 |
+| 2 | Whether a government body requires a GSTIN from a vendor | AG with TNSDC | H-02, H-04 |
+| 3 | Whether the 90% gate stays after the first 20 learners' stall data | STRAT with AG | D-08 tuning |
+| 4 | Tier 2 S14/S15 content approach | STRAT with AG | E-06 |
+| 5 | Whether Engineering can write to this tracker directly through the Vault Agent (function-local folder) or reports to STRAT | AG | Update speed |
+
+# 8. Risk register
+
+| # | Risk | Likelihood and impact (assessment) | Mitigation | Task |
+|---|---|---|---|---|
+| R1 | Live database on Free/Nano with no backups | Impact high | Dump before every migration, stored off-repo | F-09, A-01 |
+| R2 | Resend 100/day cap blocks a cohort | High if a cohort signs up in a day | 80/day cap; Brevo fallback | A-02, A-14 |
+| R3 | Free-plan DB limits under cohort load unknown | Medium | L1 publishes max safe cohort | F-02 |
+| R4 | `env.ts` merge conflict across A1, D2, A7 | Medium, low impact | Keep both lines; merge check first | B-10 |
+| R5 | CI token expiry breaks the deploy gate | Medium | Track expiry; replace | A-03 |
+| R6 | AG is the single SME for about 250+ items | Medium schedule risk | Review sheets per lesson; Tier 1 first | A-15 |
+| R7 | Mastery on a small pool becomes memorisation | Medium | Pool at least 15, shuffle, cooldown | D-07 |
+| R8 | Sent concept note says 95%, Mumbai/model wording | Medium credibility | Correction note | H-09 |
+| R9 | Government vendor may require GSTIN | Hypothesis | Ask TNSDC early | Open decision 2 |
+| R10 | B2C copy implies mastery-verified certificates | Medium | D19 sweep | B-07 |
+| R11 | Bedrock cost without a cap | Medium | Caps, logging, AWS Budgets | F-10, A-13 |
+| R12 | Tutor quality untested at load (15 turns ever) | Medium | Golden set, load test | E-02, E-04 |
+| R13 | Tier 2 S14/S15 sources are void Tier 3 files | Medium | Re-author | E-06 |
+
+# 9. Evidence index
+
+| Item | Commit / reference |
+|---|---|
+| Curriculum source map | vault 889c079 (local, push pending) |
+| Tracker and hand-off | vault, `02_Functions/03_Engineering-and-Technology/` (local commit, push pending) |
+| A1 coupon | api a03af11; fe a9707af |
+| D2 health stamp | api a39b563 |
+| A2 / A2b | tutor 3a472ff; api 3695e6f; fe eeb65f4 |
+| H1 tutor scope | tutor e1f86da |
+| A7 / A7b / A7c | api 8e3a8bf; platform e587d4e (0055) |
+| A6 | platform PR #1 |
+| CI fix | api PR #1 (`fix/ci-org-ref`) |
+
+# 10. Change log
+
+| Date | Change |
+|---|---|
+| 2026-10-11 | v1.2: moved to `02_Functions/03_Engineering-and-Technology/`; renamed Tracker; hand-off and amendments merged into one document; update protocol made mandatory; J-10 to J-12 updated |
+| 2026-10-11 | v1.1: merged Register v1.0 with Amendment 1 and Amendment 2 rulings; AG's section A answers recorded; ENG status as of 04:40 IST; added B-05b, B-09, B-10, A-13 to A-15, F-09, F-10, H-10, J-10 |
+| 2026-10-11 | v1.0: initial register |
+
+# 11. Counts
+
+(Computed from the task tables, as of the status date.)
+
+| Status | Tasks |
+|---|---|
+| NOT STARTED | 77 |
+| OPEN | 6 |
+| DEFERRED | 5 |
+| DECIDED | 5 |
+| LOCAL | 5 |
+| WAITING | 3 |
+| DONE | 2 |
+| REVIEW | 2 |
+| **Total** | **105** |
