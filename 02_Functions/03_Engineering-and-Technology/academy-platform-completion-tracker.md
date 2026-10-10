@@ -118,8 +118,8 @@ Task counts by status: see section 11.
 |---|---|---|---|---|
 | B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | REVIEW | platform PR #1, CI green, not merged |
 | B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | LOCAL | api a03af11; fe a9707af; 41 tests on a real DB |
-| B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | LOCAL | api 3695e6f; tutor e1f86da; fe eeb65f4; four failure modes covered |
-| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api 8e3a8bf; platform e587d4e (migration 0055); api suite 116 passed |
+| B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | LOCAL | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered |
+| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed |
 | B-05 | D2 `/health` stamps the commit SHA | ENG | LOCAL | api a39b563 (on A1); 105/105 tests; container answers `{"status":"ok","sha":...}` |
 | B-05b | A9 deploy traceability | ENG | NOT STARTED | Scope per ENG |
 | B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
@@ -283,9 +283,9 @@ Task counts by status: see section 11.
 | Tracker and hand-off | vault, `02_Functions/03_Engineering-and-Technology/` (local commit, push pending) |
 | A1 coupon | api a03af11; fe a9707af |
 | D2 health stamp | api a39b563 |
-| A2 / A2b | tutor 3a472ff; api 3695e6f; fe eeb65f4 |
+| A2 / A2b | tutor f3c5334, 3a472ff |
 | H1 tutor scope | tutor e1f86da |
-| A7 / A7b / A7c | api 8e3a8bf; platform e587d4e (0055) |
+| A7 / A7b / A7c | platform 018ab60 (0055), e587d4e |
 | A6 | platform PR #1 |
 | CI fix | api PR #1 (`fix/ci-org-ref`) |
 
