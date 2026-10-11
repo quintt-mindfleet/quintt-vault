@@ -119,14 +119,14 @@ Task counts by status: see section 11.
 | B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | REVIEW | platform PR #1, CI green, not merged |
 | B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | LOCAL | api a03af11; fe a9707af; 41 tests on a real DB |
 | B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | LOCAL | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered |
-| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed |
+| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed) |
 | B-05 | D2 `/health` stamps the commit SHA | ENG | LOCAL | api a39b563 (on A1); 105/105 tests; container answers `{"status":"ok","sha":...}` |
 | B-05b | A9 deploy traceability | ENG | NOT STARTED | Scope per ENG |
 | B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
 | B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
 | B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
 | B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Needs token (A-03) to go green |
-| B-10 | Three-branch merge check (`env.ts`) | ENG | NOT STARTED | Preliminary step of Monday packet |
+| B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
 
 ## C. Institutional core (ENG)
 
@@ -234,7 +234,7 @@ Task counts by status: see section 11.
 
 | ID | Task and done-when | Lane | Status | Evidence / note |
 |---|---|---|---|---|
-| J-01 | Push curriculum source map; Engineering answers Tier 2 S07 and Tier 1 S07 from the map | VAULT + AG | OPEN | Vault commit 889c079 verified; push pending (map lives at `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md`) |
+| J-01 | Push curriculum source map; Engineering answers Tier 2 S07 and Tier 1 S07 from the map | VAULT + AG | OPEN | Vault commit 889c079 verified; pushed; 889c079 is an ancestor of origin/main (map lives at `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md`) |
 | J-02 | Drop `02_MindFleet-Academy` from the Engineering sync after J-01 passes | AG | NOT STARTED | Folder stays in vault |
 | J-03 | RULE-01: amend AGENTS.md reference-only rule | VAULT + STRAT | OPEN | STEP-0 extraction pending |
 | J-04 | Decision-Log entries (pilot scope, residency, pricing, Tier 3, completion model, certificate rule, 90% gate) | STRAT + VAULT | NOT STARTED | |
@@ -304,12 +304,12 @@ Task counts by status: see section 11.
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 76 |
+| NOT STARTED | 75 |
 | OPEN | 6 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 4 |
 | WAITING | 3 |
-| DONE | 4 |
+| DONE | 5 |
 | REVIEW | 2 |
 | **Total** | **105** |
