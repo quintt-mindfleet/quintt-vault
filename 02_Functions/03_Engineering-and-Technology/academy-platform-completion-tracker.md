@@ -119,21 +119,21 @@ Task counts by status: see section 11.
 | B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | DONE | platform PR #1 merged 2026-10-10T22:26Z as ba29c05, build-and-test SUCCESS; gate is dispatch, ref==main, confirm=DEPLOY, successful ci.yml on the SHA, then dry-run; deviation: no environment reviewer |
 | B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | LOCAL | api a03af11; fe a9707af; 41 tests on a real DB |
 | B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | LOCAL | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered |
-| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed); A7e fe 313cd18 |
-| B-05 | D2 `/health` stamps the commit SHA | ENG | LOCAL | api a39b563 (on A1); 105/105 tests; container answers `{"status":"ok","sha":...}` |
-| B-05b | A9 deploy traceability | ENG | NOT STARTED | Scope per ENG |
+| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | LOCAL | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed); A7e fe 313cd18; A7f fe 343fa99 |
+| B-05 | D2 `/health` stamps the commit SHA | ENG | LOCAL | D2 a39b563 on hotfix/d2-version-stamp (stacked on A1), pushed. |
+| B-05b | A9 deploy traceability | ENG | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 |
 | B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
 | B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
 | B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
-| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Needs token (A-03) to go green; api PR #1 merged on red CI 2026-10-10; ci.yml references PAT_TOKEN ×5 |
+| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | API CI red because the cross-repo checkout of academy-platform returns 403 (token, A-03); the API suite has never run in CI |
 | B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
 
 ## C. Institutional core (ENG)
 
 | ID | Task and done-when | Lane | Status | Evidence / note |
 |---|---|---|---|---|
-| C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1. Update "unpushed" to "pushed" after P1. |
-| C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | NOT STARTED | Cross-org read tests; concurrent claim test |
+| C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1; pushed. |
+| C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | LOCAL | platform 6a8d121, cf2481c, e23957d; 12 pass and 1 skipped on PG 15 and 17.6.1.178; viva must be pass for Tier 2; D22 snapshot test pending; pushed. |
 | C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | NOT STARTED | |
 | C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | NOT STARTED | |
 | C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | NOT STARTED | |
@@ -187,7 +187,7 @@ Task counts by status: see section 11.
 | F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
 | F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
 | F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | |
-| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration. |
+| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration; server 17.6 live; prod migration level 0054; counts progress 35, profiles 13, enrollments 13 at 07:02 IST; TOC 927 header; 921 listed lines |
 | F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
 
 ## G. Legal, privacy, compliance
@@ -293,6 +293,7 @@ Task counts by status: see section 11.
 
 | Date | Change |
 |---|---|
+| 2026-10-11 | C-01 NOT STARTED -> LOCAL; B-04, B-05, B-05b, B-09, C-00, F-09 evidence cells (F-08 deferred: rollback table not in vault) |
 | 2026-10-11 | B-01 DONE; C-00 LOCAL; B-04, B-09, F-09 evidence cells |
 | 2026-10-11 | J-10, J-12 DONE; B-03/B-04 evidence cells corrected |
 | 2026-10-11 | v1.2: moved to `02_Functions/03_Engineering-and-Technology/`; renamed Tracker; hand-off and amendments merged into one document; update protocol made mandatory; J-10 to J-12 updated |
@@ -305,11 +306,11 @@ Task counts by status: see section 11.
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 74 |
+| NOT STARTED | 73 |
 | OPEN | 6 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
-| LOCAL | 5 |
+| LOCAL | 6 |
 | WAITING | 3 |
 | DONE | 6 |
 | REVIEW | 1 |
