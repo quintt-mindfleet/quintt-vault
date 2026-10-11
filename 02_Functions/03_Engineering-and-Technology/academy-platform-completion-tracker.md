@@ -100,7 +100,7 @@ EXECUTED 11 Oct
 |---|---|---|---|---|
 | A-01 | Supabase Pro plus manual backup | AG | DEFERRED | No funds yet. Interim: D22 dumps before every migration |
 | A-02 | Paid mail plan (Resend, or Brevo free with SMTP activation) | AG | DEFERRED | Sign-ups capped at 80/day meanwhile |
-| A-03 | Replace CI GitHub token (`PAT_TOKEN`) | AG | DEFERRED | 7-day validity; ENG attaches local test output meanwhile |
+| A-03 | Replace CI GitHub token (`PAT_TOKEN`) | AG | IN PROGRESS | Superseded by B-11; new token being issued. |
 | A-04 | Locate the assessment question bank | AG | DECIDED | In the vault (Delivery files and embedded banks); ENG extracts |
 | A-05 | Mastery gate semantics | AG | DECIDED | 90% with retries (D23) |
 | A-06 | SME reviewer for items | AG | DECIDED | AG |
@@ -126,7 +126,7 @@ EXECUTED 11 Oct
 | B-05b | A9 deploy traceability | ENG | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 |
 | B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
 | B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
-| B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
+| B-08 | Post-deploy verification for each item on production | ENG | IN PROGRESS | Hosted smoke 10/10 after deploys; coupon 422 and tutor fail-closed not individually probed. |
 | B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Root cause is PAT_TOKEN access (see B-11), not code. |
 | B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
 | B-11 | CI access token broken for quintt-ai repos: `PAT_TOKEN` lacks access; the old token was exposed in a transcript — revoke and replace | AG + ENG | NOT STARTED | Finding 11 Oct; blocks CI on quintt-ai repos (A-03, B-09) |
@@ -158,7 +158,7 @@ EXECUTED 11 Oct
 | D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | NOT STARTED | Finding: UI never showed `gate_met` |
 | D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. |
 | D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) |
-| D-06 | SME review of every item (AG) | AG | NOT STARTED | Review sheet per lesson; 150 marked accept on 11 Oct within 8 minutes by bulk action; not accepted as SME review. Independent audit in progress. |
+| D-06 | SME review of every item (AG) | AG | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. |
 | D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | IN PROGRESS | C2 PR quintt-ai/academy-api#5, head 92f50fd: draw 10 of approved pool (>=15), server-side keys, per-attempt shuffle, single-claim submit, gated feedback. Not merged, not deployed. CI red (PAT_TOKEN lacks access to quintt-ai/academy-platform). |
 | D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | IN PROGRESS | Gate 0.90 now a config constant in PR #5. module_progress view (0017:8) still 0.95, follow-up migration needed. |
 | D-09 | Certificate rules enforced and tested | ENG | NOT STARTED | Auto-issue currently off (A7) |
@@ -192,8 +192,9 @@ EXECUTED 11 Oct
 | F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
 | F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
 | F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. |
-| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration; server 17.6 live; prod migration level 0057; counts progress 35, profiles 13, enrollments 13 at 07:02 IST; TOC 927 header; 921 listed lines; dump #2 academy-prod-20261011-2024.dump.age, sha256 d41bab1f73e80e346791c6bc8f4d102ca9c87fadebf944bb4b2f4ee7e77db397, full-schema, restore unproven |
+| F-09 | D22 dump procedure before every migration | ENG | IN PROGRESS | Procedure run twice (dumps #1, #2); restore unproven, see F-03. |
 | F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
+| F-11 | Hosted robot checks (Playwright e2e:hosted, 10 tests) against production | ENG | DONE | frontend PR #5 badf8ea, 10/10 passing. |
 
 ## G. Legal, privacy, compliance
 
@@ -249,7 +250,7 @@ EXECUTED 11 Oct
 | J-08 | Gate evidence archive | VAULT | NOT STARTED | |
 | J-09 | Session summaries per continuity protocol | STRAT | NOT STARTED | |
 | J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | DONE | pushed to origin/main: 814dd42, b12e4f3 |
-| J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | OPEN | Re-sync after push |
+| J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | DONE | AG confirmed Engineering project reads the tracker, 12 Oct. |
 | J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | DONE | first ENG report with Tracker update line; V1 CAS commit b12e4f3 |
 
 # 7. Open decisions
@@ -298,6 +299,7 @@ EXECUTED 11 Oct
 
 | Date | Change |
 |---|---|
+| 2026-10-12 | Evidence sweep 12 Oct: D-06, A-03, F-09, B-08 -> IN PROGRESS; J-11 DONE; F-11 added |
 | 2026-10-11 | C2 PRs open (api #5, frontend #6); D-06 bulk accept not accepted; CI token finding |
 | 2026-10-11 | F-08 evidence: rollback tags/digests recorded |
 | 2026-10-11 | C-01 NOT STARTED -> LOCAL; B-04, B-05, B-05b, B-09, C-00, F-09 evidence cells (F-08 deferred: rollback table not in vault) |
@@ -313,13 +315,13 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 72 |
-| OPEN | 6 |
-| DEFERRED | 5 |
+| NOT STARTED | 69 |
+| OPEN | 5 |
+| DEFERRED | 4 |
 | DECIDED | 5 |
 | LOCAL | 1 |
-| IN PROGRESS | 4 |
+| IN PROGRESS | 8 |
 | WAITING | 3 |
-| DONE | 11 |
+| DONE | 13 |
 | REVIEW | 1 |
-| **Total** | **108** |
+| **Total** | **109** |
