@@ -154,9 +154,9 @@ Task counts by status: see section 11.
 | D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | NOT STARTED | Finding: UI never showed `gate_met` |
 | D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. |
 | D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) |
-| D-06 | SME review of every item (AG) | AG | NOT STARTED | Review sheet per lesson |
-| D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | NOT STARTED | D23 |
-| D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | NOT STARTED | Default 90 |
+| D-06 | SME review of every item (AG) | AG | NOT STARTED | Review sheet per lesson; 150 marked accept on 11 Oct within 8 minutes by bulk action; not accepted as SME review. Independent audit in progress. |
+| D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | IN PROGRESS | C2 PR quintt-ai/academy-api#5, head 92f50fd: draw 10 of approved pool (>=15), server-side keys, per-attempt shuffle, single-claim submit, gated feedback. Not merged, not deployed. CI red (PAT_TOKEN lacks access to quintt-ai/academy-platform). |
+| D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | IN PROGRESS | Gate 0.90 now a config constant in PR #5. module_progress view (0017:8) still 0.95, follow-up migration needed. |
 | D-09 | Certificate rules enforced and tested | ENG | NOT STARTED | Auto-issue currently off (A7) |
 | D-10 | Capstone / viva / assessor path verified end to end (C1V) | ENG | NOT STARTED | Tables migrated 0043–0050 |
 | D-11 | Cohort report: attempts per lesson, stall rate | ENG | NOT STARTED | |
