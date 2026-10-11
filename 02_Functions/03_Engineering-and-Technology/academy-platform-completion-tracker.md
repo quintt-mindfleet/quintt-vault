@@ -153,7 +153,7 @@ Task counts by status: see section 11.
 | D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | NOT STARTED | |
 | D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | NOT STARTED | Finding: UI never showed `gate_met` |
 | D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | NOT STARTED | RLS proof test |
-| D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | NOT STARTED | D24 |
+| D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) |
 | D-06 | SME review of every item (AG) | AG | NOT STARTED | Review sheet per lesson |
 | D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | NOT STARTED | D23 |
 | D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | NOT STARTED | Default 90 |
