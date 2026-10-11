@@ -243,9 +243,9 @@ Task counts by status: see section 11.
 | J-07 | Document corrections (Cloudflare/Langfuse/Trophy as specified-not-deployed; Mac Mini embeddings; ZeptoMail to Resend; ELCOT/TNeGA wording in Deck v4 and DPR v3) | VAULT + STRAT | NOT STARTED | |
 | J-08 | Gate evidence archive | VAULT | NOT STARTED | |
 | J-09 | Session summaries per continuity protocol | STRAT | NOT STARTED | |
-| J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | LOCAL | Committed locally (see vault log); push pending |
+| J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | DONE | pushed to origin/main: 814dd42, b12e4f3 |
 | J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | OPEN | Re-sync after push |
-| J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | NOT STARTED | |
+| J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | DONE | first ENG report with Tracker update line; V1 CAS commit b12e4f3 |
 
 # 7. Open decisions
 
@@ -279,8 +279,8 @@ Task counts by status: see section 11.
 
 | Item | Commit / reference |
 |---|---|
-| Curriculum source map | vault 889c079 (local, push pending) |
-| Tracker and hand-off | vault, `02_Functions/03_Engineering-and-Technology/` (local commit, push pending) |
+| Curriculum source map | vault 889c079 |
+| Tracker and hand-off | vault, `02_Functions/03_Engineering-and-Technology/` |
 | A1 coupon | api a03af11; fe a9707af |
 | D2 health stamp | api a39b563 |
 | A2 / A2b | tutor f3c5334, 3a472ff |
@@ -293,6 +293,7 @@ Task counts by status: see section 11.
 
 | Date | Change |
 |---|---|
+| 2026-10-11 | J-10, J-12 DONE; B-03/B-04 evidence cells corrected |
 | 2026-10-11 | v1.2: moved to `02_Functions/03_Engineering-and-Technology/`; renamed Tracker; hand-off and amendments merged into one document; update protocol made mandatory; J-10 to J-12 updated |
 | 2026-10-11 | v1.1: merged Register v1.0 with Amendment 1 and Amendment 2 rulings; AG's section A answers recorded; ENG status as of 04:40 IST; added B-05b, B-09, B-10, A-13 to A-15, F-09, F-10, H-10, J-10 |
 | 2026-10-11 | v1.0: initial register |
@@ -303,12 +304,12 @@ Task counts by status: see section 11.
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 77 |
+| NOT STARTED | 76 |
 | OPEN | 6 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
-| LOCAL | 5 |
+| LOCAL | 4 |
 | WAITING | 3 |
-| DONE | 2 |
+| DONE | 4 |
 | REVIEW | 2 |
 | **Total** | **105** |
