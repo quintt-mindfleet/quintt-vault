@@ -186,7 +186,7 @@ Task counts by status: see section 11.
 | F-05 | HARD security checklist | ENG | NOT STARTED | |
 | F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
 | F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
-| F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | |
+| F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. |
 | F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration; server 17.6 live; prod migration level 0054; counts progress 35, profiles 13, enrollments 13 at 07:02 IST; TOC 927 header; 921 listed lines |
 | F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
 
@@ -293,6 +293,7 @@ Task counts by status: see section 11.
 
 | Date | Change |
 |---|---|
+| 2026-10-11 | F-08 evidence: rollback tags/digests recorded |
 | 2026-10-11 | C-01 NOT STARTED -> LOCAL; B-04, B-05, B-05b, B-09, C-00, F-09 evidence cells (F-08 deferred: rollback table not in vault) |
 | 2026-10-11 | B-01 DONE; C-00 LOCAL; B-04, B-09, F-09 evidence cells |
 | 2026-10-11 | J-10, J-12 DONE; B-03/B-04 evidence cells corrected |
