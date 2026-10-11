@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Sun 11 Oct 2026, 05:00 IST.**
+**Status as of: Mon 12 Oct 2026, 01:17 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -34,7 +34,7 @@ This tracker and [[academy-platform-engineering-handoff]] are the only two Acade
 
 | Milestone | Meaning | Done when | State |
 |---|---|---|---|
-| **M1 Demo** | Institution flow works in production | Org admin creates roster; student and staff claim and learn; admin sees honest activity and mastery columns; TNSDC and a college can both be shown it | Not reached. Safety hotfixes built locally, none deployed. Institutional features not started. |
+| **M1 Demo** | Institution flow works in production | Org admin creates roster; student and staff claim and learn; admin sees honest activity and mastery columns; TNSDC and a college can both be shown it | Not reached. Safety hotfixes and migrations 0055-0057 live in production. Assessment engine in review (api #5, frontend #6). Institutional features not started except schema (C-01). |
 | **M2 Pilot** | Safe for real learners at cohort scale | Sections B to G complete; load, backup, consent and email proven; paid plans active | Not reached |
 | **M3 Complete** | Whole portfolio on the platform | Section I complete | Not reached |
 | **Walk-in fallback** | A college can start before M1 | H-10 runbook and report script ready | Not started (needs A7 deployed to be honest) |
@@ -79,6 +79,8 @@ Task counts by status: see section 11.
 | D31 | Document alignment: concept note (model, compute region, 90% gate) | Amendment 2 |
 
 # 5. Monday runbook (from ENG, 11 Oct)
+
+EXECUTED 11 Oct
 
 | Step | Owner | Action |
 |---|---|---|
@@ -125,7 +127,7 @@ Task counts by status: see section 11.
 | B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
 | B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
 | B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
-| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | API CI red because the cross-repo checkout of academy-platform returns 403 (token, A-03); the API suite has never run in CI |
+| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Root cause is PAT_TOKEN access (see B-11), not code. |
 | B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
 | B-11 | CI access token broken for quintt-ai repos: `PAT_TOKEN` lacks access; the old token was exposed in a transcript — revoke and replace | AG + ENG | NOT STARTED | Finding 11 Oct; blocks CI on quintt-ai repos (A-03, B-09) |
 | B-12 | Old `/formative` route returns questions | ENG | NOT STARTED | Finding 11 Oct |
@@ -190,7 +192,7 @@ Task counts by status: see section 11.
 | F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
 | F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
 | F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. |
-| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration; server 17.6 live; prod migration level 0054; counts progress 35, profiles 13, enrollments 13 at 07:02 IST; TOC 927 header; 921 listed lines; dump #2 academy-prod-20261011-2024.dump.age, sha256 d41bab1f73e80e346791c6bc8f4d102ca9c87fadebf944bb4b2f4ee7e77db397, full-schema, restore unproven |
+| F-09 | D22 dump procedure before every migration | ENG | NOT STARTED | dump #1 11 Oct 06:29 IST, age-encrypted, sha256 9b165c50…bb6, 927 TOC entries pre-encryption, restore unproven; recurring gate, a fresh dump is needed before each migration; server 17.6 live; prod migration level 0057; counts progress 35, profiles 13, enrollments 13 at 07:02 IST; TOC 927 header; 921 listed lines; dump #2 academy-prod-20261011-2024.dump.age, sha256 d41bab1f73e80e346791c6bc8f4d102ca9c87fadebf944bb4b2f4ee7e77db397, full-schema, restore unproven |
 | F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
 
 ## G. Legal, privacy, compliance
@@ -218,7 +220,7 @@ Task counts by status: see section 11.
 | H-07 | Support process and escalation | AG | NOT STARTED | |
 | H-08 | Sponsor reporting template and learner ID format | STRAT | NOT STARTED | |
 | H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
-| H-10 | Walk-in fallback runbook and report script (D25) | ENG | NOT STARTED | Needs A7 deployed |
+| H-10 | Walk-in fallback runbook and report script (D25) | ENG | NOT STARTED | Unblocked: A7 deployed. |
 
 ## I. Programme portfolio (M3)
 
