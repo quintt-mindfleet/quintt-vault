@@ -127,6 +127,8 @@ Task counts by status: see section 11.
 | B-08 | Post-deploy verification for each item on production | ENG | NOT STARTED | After step 5 to 7 of the runbook |
 | B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | API CI red because the cross-repo checkout of academy-platform returns 403 (token, A-03); the API suite has never run in CI |
 | B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
+| B-11 | CI access token broken for quintt-ai repos: `PAT_TOKEN` lacks access; the old token was exposed in a transcript — revoke and replace | AG + ENG | NOT STARTED | Finding 11 Oct; blocks CI on quintt-ai repos (A-03, B-09) |
+| B-12 | Old `/formative` route returns questions | ENG | NOT STARTED | Finding 11 Oct |
 
 ## C. Institutional core (ENG)
 
@@ -161,6 +163,7 @@ Task counts by status: see section 11.
 | D-10 | Capstone / viva / assessor path verified end to end (C1V) | ENG | NOT STARTED | Tables migrated 0043–0050 |
 | D-11 | Cohort report: attempts per lesson, stall rate | ENG | NOT STARTED | |
 | D-12 | Certificate page and public verification | ENG | NOT STARTED | |
+| D-13 | Attempt cooldown missing (resolved by C2-R2) | ENG | NOT STARTED | Finding 11 Oct; D-07 follow-up |
 
 ## E. Tutor and content
 
@@ -293,6 +296,7 @@ Task counts by status: see section 11.
 
 | Date | Change |
 |---|---|
+| 2026-10-11 | C2 PRs open (api #5, frontend #6); D-06 bulk accept not accepted; CI token finding |
 | 2026-10-11 | F-08 evidence: rollback tags/digests recorded |
 | 2026-10-11 | C-01 NOT STARTED -> LOCAL; B-04, B-05, B-05b, B-09, C-00, F-09 evidence cells (F-08 deferred: rollback table not in vault) |
 | 2026-10-11 | B-01 DONE; C-00 LOCAL; B-04, B-09, F-09 evidence cells |
@@ -307,12 +311,13 @@ Task counts by status: see section 11.
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 73 |
+| NOT STARTED | 72 |
 | OPEN | 6 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
-| LOCAL | 6 |
+| LOCAL | 1 |
+| IN PROGRESS | 4 |
 | WAITING | 3 |
-| DONE | 6 |
+| DONE | 11 |
 | REVIEW | 1 |
-| **Total** | **105** |
+| **Total** | **108** |
