@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -24,6 +24,7 @@ This tracker and [[academy-platform-engineering-handoff]] are the only two Acade
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
 - Lanes: **AG** (founder), **ENG** (Engineering project, Codify Agent), **VAULT** (Vault Agent), **STRAT** (Brain, masterpod).
+- **Domain** (column on every task row): the function accountable for validating the outcome. Values: `Engineering`, `Strategy`, `Legal`, `GTM`, `Finance`, `Founder`, `Vault`. Lane says who executes; Domain says who validates. On a joint row, Domain is the non-Engineering co-owner and the note names the Engineering part. Each pod filters the register by its Domain value. Domain counts in section 11 are recomputed with the status counts in every update batch.
 - Status values: `DONE` (verified in production or final) · `LOCAL` (built and tested locally, not deployed) · `REVIEW` (PR open) · `OPEN` (can start) · `NOT STARTED` · `DECIDED` (ruling recorded) · `DEFERRED` (waiting on funds or AG) · `WAITING` (external).
 - **Update protocol (mandatory).** Every task state change is recorded here in the same working session as the change. Every ENG report ends with a line `Tracker update: <task IDs> <old status> -> <new status>`, and the Vault Agent applies it. A task becomes `DONE` only with evidence in section 9.
 - **Who edits what.** ENG reports and updates sections B to F and its own rows elsewhere. STRAT updates sections G, H, J, the rulings index, risks and open decisions. AG's rows (section A) are updated by whoever receives AG's answer. Because this file is a function-local document, no canon gate applies.
@@ -96,173 +97,173 @@ EXECUTED 11 Oct
 
 ## A. Founder actions (AG)
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| A-01 | Supabase Pro plus manual backup | AG | DEFERRED | No funds yet. Interim: D22 dumps before every migration |
-| A-02 | Paid mail plan (Resend, or Brevo free with SMTP activation) | AG | DEFERRED | Sign-ups capped at 80/day meanwhile |
-| A-03 | Replace CI GitHub token (`PAT_TOKEN`) | AG | IN PROGRESS | Superseded by B-11; new token being issued. |
-| A-04 | Locate the assessment question bank | AG | DECIDED | In the vault (Delivery files and embedded banks); ENG extracts |
-| A-05 | Mastery gate semantics | AG | DECIDED | 90% with retries (D23) |
-| A-06 | SME reviewer for items | AG | DECIDED | AG |
-| A-07 | TNSDC facts: wording given, concept note status, what is expected | AG | WAITING | Concept note sent; TNSDC response expected Monday; AG will call; walk-ins at colleges under way |
-| A-08 | AWS DPA | AG | DONE | Nothing to accept (D28). Optional: download a copy for records |
-| A-09 | GST ruling | AG | DEFERRED | Not registered; AG handles. Prices final (D27) |
-| A-10 | Procurement route from TNSDC / StartupTN | AG | WAITING | No answer yet |
-| A-11 | Remove old prices off-site | AG | DEFERRED | AG believes public pages are clean; ENG repo/site grep under B-07 |
-| A-12 | Age policy | AG | DECIDED | 18+ only (D26) |
-| A-13 | Set an AWS Budgets alert | AG | OPEN | Free; protects against Bedrock overrun |
-| A-14 | Brevo domain verification and SMTP activation request (only if Resend cap blocks) | AG | NOT STARTED | Config-only on ENG side |
-| A-15 | Review item sheets (SME) as ENG delivers them | AG | NOT STARTED | Depends on D-05 |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| A-01 | Supabase Pro plus manual backup | AG | Finance | DEFERRED | No funds yet. Interim: D22 dumps before every migration |
+| A-02 | Paid mail plan (Resend, or Brevo free with SMTP activation) | AG | Finance | DEFERRED | Sign-ups capped at 80/day meanwhile |
+| A-03 | Replace CI GitHub token (`PAT_TOKEN`) | AG | Founder | IN PROGRESS | Superseded by B-11; new token being issued. |
+| A-04 | Locate the assessment question bank | AG | Vault | DECIDED | In the vault (Delivery files and embedded banks); ENG extracts |
+| A-05 | Mastery gate semantics | AG | Strategy | DECIDED | 90% with retries (D23) |
+| A-06 | SME reviewer for items | AG | Founder | DECIDED | AG |
+| A-07 | TNSDC facts: wording given, concept note status, what is expected | AG | GTM | WAITING | Concept note sent; TNSDC response expected Monday; AG will call; walk-ins at colleges under way |
+| A-08 | AWS DPA | AG | Legal | DONE | Nothing to accept (D28). Optional: download a copy for records |
+| A-09 | GST ruling | AG | Finance | DEFERRED | Not registered; AG handles. Prices final (D27) |
+| A-10 | Procurement route from TNSDC / StartupTN | AG | GTM | WAITING | No answer yet |
+| A-11 | Remove old prices off-site | AG | GTM | DEFERRED | AG believes public pages are clean; ENG repo/site grep under B-07 |
+| A-12 | Age policy | AG | Legal | DECIDED | 18+ only (D26) |
+| A-13 | Set an AWS Budgets alert | AG | Finance | OPEN | Free; protects against Bedrock overrun |
+| A-14 | Brevo domain verification and SMTP activation request (only if Resend cap blocks) | AG | Founder | NOT STARTED | Config-only on ENG side |
+| A-15 | Review item sheets (SME) as ENG delivers them | AG | Founder | NOT STARTED | Depends on D-05 |
 
 ## B. Production safety (ENG)
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | DONE | platform PR #1 merged 2026-10-10T22:26Z as ba29c05, build-and-test SUCCESS; gate is dispatch, ref==main, confirm=DEPLOY, successful ci.yml on the SHA, then dry-run; deviation: no environment reviewer |
-| B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | DONE | api a03af11; fe a9707af; 41 tests on a real DB; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
-| B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | DONE | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
-| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | DONE | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed); A7e fe 313cd18; A7f fe 343fa99; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0055 applied via platform-deploy run 38150697375; 12 rows legacy_unverified. |
-| B-05 | D2 `/health` stamps the commit SHA | ENG | DONE | D2 a39b563 on hotfix/d2-version-stamp (stacked on A1), pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
-| B-05b | A9 deploy traceability | ENG | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 12 Oct: production now recorded: api v11 d29eec5 (stamped by hand; /health shows it), frontend v14 built from 1f73ae0 (main d56646b, script-only drift), tutor v12 12cb74f. Frontend and tutor still carry no stamp. See B-15. |
-| B-06 | Certificates ever issued reported | ENG | DONE | 0 ever issued |
-| B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | NOT STARTED | Strings not yet posted |
-| B-08 | Post-deploy verification for each item on production | ENG | IN PROGRESS | Hosted smoke 10/10 after deploys; coupon 422 and tutor fail-closed not individually probed. |
-| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | REVIEW | Root cause is PAT_TOKEN access (see B-11), not code. |
-| B-10 | Three-branch merge check (`env.ts`) | ENG | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
-| B-11 | CI access token broken for quintt-ai repos: `PAT_TOKEN` lacks access; the old token was exposed in a transcript — revoke and replace | AG + ENG | IN PROGRESS | Finding 11 Oct; blocks CI on quintt-ai repos (A-03, B-09) 12 Oct: token replaced; CI green on api #5 and #6 (run 38204090692). Remaining (AG): delete the old `mindfleet-academy-platform` token and any unknown classic tokens; remove PAT_TOKEN from local academy-api/.env; check other repos' secrets for the same token. |
-| B-12 | Old `/formative` route returns questions | ENG | DONE | Finding 11 Oct 12 Oct: removed in api #6 (d29eec5, v11). Hosted: GET /formative 404; non-UUID /items 400 INVALID_LESSON_ID. Evidence in section 9. |
-| B-13 | Frontend repo has no CI workflow and no lint script (typecheck and build run by hand; hosted smoke and the stub-render script are manual) | ENG | NOT STARTED | Finding 12 Oct |
-| B-14 | Frontend Dockerfile uses `pnpm@latest` and an unpinned Node via corepack; `pnpm.onlyBuiltDependencies` in package.json is ignored by current pnpm (warning on every run). Pin versions and move the setting | ENG | NOT STARTED | Finding 12 Oct |
-| B-15 | Deploy stamping: `/health` sha depends on a hand-typed `--build-arg GIT_SHA`; omitted on the 11 Oct api deploy (sha "unknown") and empty on the 12 Oct deploy (release v10); frontend and tutor carry no stamp; the smoke suite's default EXPECT_API_SHA is stale (4826c9c). Replace with one deploy script per app that stamps, deploys, then asserts /health | ENG | NOT STARTED | Finding 12 Oct; extends B-05b |
-| B-16 | `scripts/run-newman.ts` (api) fails on repo paths with spaces (unquoted) and names a reporter that does not exist (`html`); the postman report was regenerated by running newman directly | ENG | NOT STARTED | Finding 12 Oct |
-| B-17 | Commit-label collision: the label `B-11` appears on unrelated commits. List the commits, record the mapping here, and stop reusing tracker IDs as commit labels for other work | ENG | NOT STARTED | Finding 12 Oct |
-| B-18 | Api code hygiene: `CertificateService` comment still says 0.95 (code uses the 0.90 gate); lint `any` warnings; openapi and postman collection drift | ENG | NOT STARTED | Finding 12 Oct |
-| B-19 | Frontend page `<title>` is empty on the assessment route (title "" on hosted capture); check every route | ENG | NOT STARTED | Finding 12 Oct |
-| B-20 | Hosted proof scripts: the stub-render script is committed (scripts/e2e-assessment-limits-stub.cjs, frontend d56646b); the API-contract probe (api-probe.cjs) exists only on AG's Desktop. Commit it under scripts/ or drop it | ENG | NOT STARTED | Finding 12 Oct |
-| B-21 | First page load after sign-in logged two "Failed to fetch" console errors from non-assessment endpoints (one capture only; likely aborted requests during navigation). Confirm or dismiss | ENG | NOT STARTED | Finding 12 Oct; low |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| B-01 | A6 migration deploy gate merged: deploys blocked unless CI green and approved | ENG | Engineering | DONE | platform PR #1 merged 2026-10-10T22:26Z as ba29c05, build-and-test SUCCESS; gate is dispatch, ref==main, confirm=DEPLOY, successful ci.yml on the SHA, then dry-run; deviation: no environment reviewer |
+| B-02 | A1 coupon fix deployed: 422 `COUPON_NOT_APPLICABLE`, cap 50% | ENG | Engineering | DONE | api a03af11; fe a9707af; 41 tests on a real DB; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
+| B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | Engineering | DONE | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
+| B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | Engineering | DONE | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed); A7e fe 313cd18; A7f fe 343fa99; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0055 applied via platform-deploy run 38150697375; 12 rows legacy_unverified. |
+| B-05 | D2 `/health` stamps the commit SHA | ENG | Engineering | DONE | D2 a39b563 on hotfix/d2-version-stamp (stacked on A1), pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
+| B-05b | A9 deploy traceability | ENG | Engineering | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 12 Oct: production now recorded: api v11 d29eec5 (stamped by hand; /health shows it), frontend v14 built from 1f73ae0 (main d56646b, script-only drift), tutor v12 12cb74f. Frontend and tutor still carry no stamp. See B-15. |
+| B-06 | Certificates ever issued reported | ENG | Engineering | DONE | 0 ever issued |
+| B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | Engineering | NOT STARTED | Strings not yet posted |
+| B-08 | Post-deploy verification for each item on production | ENG | Engineering | IN PROGRESS | Hosted smoke 10/10 after deploys; coupon 422 and tutor fail-closed not individually probed. |
+| B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | Engineering | REVIEW | Root cause is PAT_TOKEN access (see B-11), not code. |
+| B-10 | Three-branch merge check (`env.ts`) | ENG | Engineering | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
+| B-11 | CI access token broken for quintt-ai repos: `PAT_TOKEN` lacks access; the old token was exposed in a transcript — revoke and replace | AG + ENG | Founder | IN PROGRESS | Finding 11 Oct; blocks CI on quintt-ai repos (A-03, B-09) 12 Oct: token replaced; CI green on api #5 and #6 (run 38204090692). Remaining (AG): delete the old `mindfleet-academy-platform` token and any unknown classic tokens; remove PAT_TOKEN from local academy-api/.env; check other repos' secrets for the same token. |
+| B-12 | Old `/formative` route returns questions | ENG | Engineering | DONE | Finding 11 Oct 12 Oct: removed in api #6 (d29eec5, v11). Hosted: GET /formative 404; non-UUID /items 400 INVALID_LESSON_ID. Evidence in section 9. |
+| B-13 | Frontend repo has no CI workflow and no lint script (typecheck and build run by hand; hosted smoke and the stub-render script are manual) | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-14 | Frontend Dockerfile uses `pnpm@latest` and an unpinned Node via corepack; `pnpm.onlyBuiltDependencies` in package.json is ignored by current pnpm (warning on every run). Pin versions and move the setting | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-15 | Deploy stamping: `/health` sha depends on a hand-typed `--build-arg GIT_SHA`; omitted on the 11 Oct api deploy (sha "unknown") and empty on the 12 Oct deploy (release v10); frontend and tutor carry no stamp; the smoke suite's default EXPECT_API_SHA is stale (4826c9c). Replace with one deploy script per app that stamps, deploys, then asserts /health | ENG | Engineering | NOT STARTED | Finding 12 Oct; extends B-05b |
+| B-16 | `scripts/run-newman.ts` (api) fails on repo paths with spaces (unquoted) and names a reporter that does not exist (`html`); the postman report was regenerated by running newman directly | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-17 | Commit-label collision: the label `B-11` appears on unrelated commits. List the commits, record the mapping here, and stop reusing tracker IDs as commit labels for other work | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-18 | Api code hygiene: `CertificateService` comment still says 0.95 (code uses the 0.90 gate); lint `any` warnings; openapi and postman collection drift | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-19 | Frontend page `<title>` is empty on the assessment route (title "" on hosted capture); check every route | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-20 | Hosted proof scripts: the stub-render script is committed (scripts/e2e-assessment-limits-stub.cjs, frontend d56646b); the API-contract probe (api-probe.cjs) exists only on AG's Desktop. Commit it under scripts/ or drop it | ENG | Engineering | NOT STARTED | Finding 12 Oct |
+| B-21 | First page load after sign-in logged two "Failed to fetch" console errors from non-assessment endpoints (one capture only; likely aborted requests during navigation). Confirm or dismiss | ENG | Engineering | NOT STARTED | Finding 12 Oct; low |
 
 ## C. Institutional core (ENG)
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1; pushed. |
-| C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | DONE | platform 6a8d121, cf2481c, e23957d; 12 pass and 1 skipped on PG 15 and 17.6.1.178; viva must be pass for Tier 2; D22 snapshot test pending; pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0056 applied in the same run; org tables RLS on. |
-| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | NOT STARTED | |
-| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | NOT STARTED | |
-| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | NOT STARTED | |
-| C-05 | F1 `/org` console | ENG | NOT STARTED | |
-| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | NOT STARTED | |
-| C-07 | Staff track tagged `staff` | ENG | NOT STARTED | |
-| C-08 | C6 coordinator role | ENG | NOT STARTED | |
-| C-09 | Cohorts with `programmes` lookup seeded `ai_governance` | ENG | NOT STARTED | |
-| C-10 | T1 demo seed and end-to-end test | ENG | NOT STARTED | |
-| C-11 | Invite and onboarding emails delivered to non-Gmail inboxes | ENG | NOT STARTED | Depends on A-02 / A-14 |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | Engineering | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1; pushed. |
+| C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | Engineering | DONE | platform 6a8d121, cf2481c, e23957d; 12 pass and 1 skipped on PG 15 and 17.6.1.178; viva must be pass for Tier 2; D22 snapshot test pending; pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0056 applied in the same run; org tables RLS on. |
+| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | Engineering | NOT STARTED | |
+| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | Engineering | NOT STARTED | |
+| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | Engineering | NOT STARTED | |
+| C-05 | F1 `/org` console | ENG | Engineering | NOT STARTED | |
+| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | Engineering | NOT STARTED | |
+| C-07 | Staff track tagged `staff` | ENG | Engineering | NOT STARTED | |
+| C-08 | C6 coordinator role | ENG | Engineering | NOT STARTED | |
+| C-09 | Cohorts with `programmes` lookup seeded `ai_governance` | ENG | Engineering | NOT STARTED | |
+| C-10 | T1 demo seed and end-to-end test | ENG | Engineering | NOT STARTED | |
+| C-11 | Invite and onboarding emails delivered to non-Gmail inboxes | ENG | Engineering | NOT STARTED | Depends on A-02 / A-14 |
 
 ## D. Completion, mastery, certificates (ENG, AG as SME)
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| D-01 | A8 `lesson_activity_responses`, RLS, server attestation events (migration 0057) | ENG | NOT STARTED | Migration number moved: 0057 is now item_bank_integrity; this scope becomes 0058+. |
-| D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | NOT STARTED | |
-| D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | NOT STARTED | Finding: UI never showed `gate_met` |
-| D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. |
-| D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) |
-| D-06 | SME review of every item (AG) | AG | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. |
-| D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | IN PROGRESS | C2 PR quintt-ai/academy-api#5, head 92f50fd: draw 10 of approved pool (>=15), server-side keys, per-attempt shuffle, single-claim submit, gated feedback. Merged and deployed 12 Oct: api #5, then #6 (d29eec5); api v11, frontend v14. CI green. Not yet exercised on production with real items (0 approved items): see D-14. |
-| D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | IN PROGRESS | Gate 0.90 is a config constant, live in api v11; pass_gate is returned to the client (api #6). module_progress view (0017:8) still 0.95, follow-up migration needed. |
-| D-09 | Certificate rules enforced and tested | ENG | NOT STARTED | Auto-issue currently off (A7) |
-| D-10 | Capstone / viva / assessor path verified end to end (C1V) | ENG | NOT STARTED | Tables migrated 0043–0050 |
-| D-11 | Cohort report: attempts per lesson, stall rate | ENG | NOT STARTED | |
-| D-12 | Certificate page and public verification | ENG | NOT STARTED | |
-| D-13 | Attempt cooldown missing (resolved by C2-R2) | ENG | IN PROGRESS | Finding 11 Oct; D-07 follow-up 12 Oct: shipped in api #6 (d29eec5, v11) and frontend #7 (v14): 600 s cooldown after a sub-gate submit, daily cap 5 per 24 h (abandoned draws count), 429 ATTEMPT_COOLDOWN and ATTEMPT_DAILY_CAP, pass_gate returned. Not exercised on production with real items: see D-14. |
-| D-14 | Import gate: when the first approved items are imported, exercise on hosted with a seeded test learner: a sub-90% submit gives the 600 s cooldown (429 ATTEMPT_COOLDOWN), the fifth draw within 24 h gives the cap (ATTEMPT_DAILY_CAP), a pass completes the lesson, and the browser shows both screens from the REAL api (CORS on the 429 is unproven) | ENG | NOT STARTED | Blocked by D-04 loader/import; limits shipped 12 Oct but cannot fire with 0 items |
-| D-15 | Failed-submit result screen should state the 10-minute wait before "Try again"; the cooldown countdown is a 1 s timer and drifts in a background tab (server enforces, so harmless) | ENG | NOT STARTED | Finding 12 Oct; low |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| D-01 | A8 `lesson_activity_responses`, RLS, server attestation events (migration 0057) | ENG | Engineering | NOT STARTED | Migration number moved: 0057 is now item_bank_integrity; this scope becomes 0058+. |
+| D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | Engineering | NOT STARTED | |
+| D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | Engineering | NOT STARTED | Finding: UI never showed `gate_met` |
+| D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | Engineering | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. |
+| D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | Vault | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) |
+| D-06 | SME review of every item (AG) | AG | Founder | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. |
+| D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | Engineering | IN PROGRESS | C2 PR quintt-ai/academy-api#5, head 92f50fd: draw 10 of approved pool (>=15), server-side keys, per-attempt shuffle, single-claim submit, gated feedback. Merged and deployed 12 Oct: api #5, then #6 (d29eec5); api v11, frontend v14. CI green. Not yet exercised on production with real items (0 approved items): see D-14. |
+| D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | Engineering | IN PROGRESS | Gate 0.90 is a config constant, live in api v11; pass_gate is returned to the client (api #6). module_progress view (0017:8) still 0.95, follow-up migration needed. |
+| D-09 | Certificate rules enforced and tested | ENG | Engineering | NOT STARTED | Auto-issue currently off (A7) |
+| D-10 | Capstone / viva / assessor path verified end to end (C1V) | ENG | Engineering | NOT STARTED | Tables migrated 0043–0050 |
+| D-11 | Cohort report: attempts per lesson, stall rate | ENG | Engineering | NOT STARTED | |
+| D-12 | Certificate page and public verification | ENG | Engineering | NOT STARTED | |
+| D-13 | Attempt cooldown missing (resolved by C2-R2) | ENG | Engineering | IN PROGRESS | Finding 11 Oct; D-07 follow-up 12 Oct: shipped in api #6 (d29eec5, v11) and frontend #7 (v14): 600 s cooldown after a sub-gate submit, daily cap 5 per 24 h (abandoned draws count), 429 ATTEMPT_COOLDOWN and ATTEMPT_DAILY_CAP, pass_gate returned. Not exercised on production with real items: see D-14. |
+| D-14 | Import gate: when the first approved items are imported, exercise on hosted with a seeded test learner: a sub-90% submit gives the 600 s cooldown (429 ATTEMPT_COOLDOWN), the fifth draw within 24 h gives the cap (ATTEMPT_DAILY_CAP), a pass completes the lesson, and the browser shows both screens from the REAL api (CORS on the 429 is unproven) | ENG | Engineering | NOT STARTED | Blocked by D-04 loader/import; limits shipped 12 Oct but cannot fire with 0 items |
+| D-15 | Failed-submit result screen should state the 10-minute wait before "Try again"; the cooldown countdown is a 1 s timer and drifts in a background tab (server enforces, so harmless) | ENG | Engineering | NOT STARTED | Finding 12 Oct; low |
 
 ## E. Tutor and content
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| E-01 | V-16 map vs seed reconciliation | ENG | NOT STARTED | Map committed locally as 889c079 |
-| E-02 | Tutor eval on 32-item golden set; expand | ENG | NOT STARTED | Only 15 tutor turns ever logged |
-| E-03 | CI check: no bank or key text in tutor chunks | ENG | NOT STARTED | Corpus clean today (V-09e) |
-| E-04 | Tutor load behaviour at cohort concurrency | ENG | NOT STARTED | |
-| E-05 | A3 boot model-alignment check | ENG | NOT STARTED | Moved to start of M2 |
-| E-06 | Re-author Tier 2 S14 and S15 content (sources in void Tier 3 set) | STRAT + VAULT | NOT STARTED | |
-| E-07 | V-10: escalation and support queues verified live | ENG | NOT STARTED | |
-| E-08 | Lesson change to chunk refresh documented and tested | ENG | NOT STARTED | |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| E-01 | V-16 map vs seed reconciliation | ENG | Engineering | NOT STARTED | Map committed locally as 889c079 |
+| E-02 | Tutor eval on 32-item golden set; expand | ENG | Engineering | NOT STARTED | Only 15 tutor turns ever logged |
+| E-03 | CI check: no bank or key text in tutor chunks | ENG | Engineering | NOT STARTED | Corpus clean today (V-09e) |
+| E-04 | Tutor load behaviour at cohort concurrency | ENG | Engineering | NOT STARTED | |
+| E-05 | A3 boot model-alignment check | ENG | Engineering | NOT STARTED | Moved to start of M2 |
+| E-06 | Re-author Tier 2 S14 and S15 content (sources in void Tier 3 set) | STRAT + VAULT | Strategy | NOT STARTED | |
+| E-07 | V-10: escalation and support queues verified live | ENG | Engineering | NOT STARTED | |
+| E-08 | Lesson change to chunk refresh documented and tested | ENG | Engineering | NOT STARTED | |
 
 ## F. Reliability and scale (ENG)
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| F-01 | A4 per-user rate limits (cohort of target size does not trip) | ENG | NOT STARTED | 100 req/min per tenant still caps a cohort at about 1.7 req/s |
-| F-02 | L1 load test with corrected k6 reading; publish max safe cohort on current plan | ENG | NOT STARTED | |
-| F-03 | B1 backup and restore drill | ENG | NOT STARTED | Needs Pro for managed backups; logical dumps meanwhile |
-| F-04 | B3 health checks and B4 alerting to AG's phone | ENG | NOT STARTED | |
-| F-05 | HARD security checklist | ENG | NOT STARTED | |
-| F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | NOT STARTED | |
-| F-07 | Fly sizing and autoscale | ENG | NOT STARTED | |
-| F-08 | Deploy/rollback/incident runbook | ENG | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. |
-| F-09 | D22 dump procedure before every migration | ENG | IN PROGRESS | Procedure run twice (dumps #1, #2); restore unproven, see F-03. |
-| F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | NOT STARTED | |
-| F-11 | Hosted robot checks (Playwright e2e:hosted, 10 tests) against production | ENG | DONE | frontend PR #5 badf8ea, 10/10 passing. |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| F-01 | A4 per-user rate limits (cohort of target size does not trip) | ENG | Engineering | NOT STARTED | 100 req/min per tenant still caps a cohort at about 1.7 req/s |
+| F-02 | L1 load test with corrected k6 reading; publish max safe cohort on current plan | ENG | Engineering | NOT STARTED | |
+| F-03 | B1 backup and restore drill | ENG | Engineering | NOT STARTED | Needs Pro for managed backups; logical dumps meanwhile |
+| F-04 | B3 health checks and B4 alerting to AG's phone | ENG | Engineering | NOT STARTED | |
+| F-05 | HARD security checklist | ENG | Engineering | NOT STARTED | |
+| F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | Engineering | NOT STARTED | |
+| F-07 | Fly sizing and autoscale | ENG | Engineering | NOT STARTED | |
+| F-08 | Deploy/rollback/incident runbook | ENG | Engineering | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. |
+| F-09 | D22 dump procedure before every migration | ENG | Engineering | IN PROGRESS | Procedure run twice (dumps #1, #2); restore unproven, see F-03. |
+| F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | Engineering | NOT STARTED | |
+| F-11 | Hosted robot checks (Playwright e2e:hosted, 10 tests) against production | ENG | Engineering | DONE | frontend PR #5 badf8ea, 10/10 passing. |
 
 ## G. Legal, privacy, compliance
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| G-01 | P1 consent capture; 18+ confirmation at signup | ENG | NOT STARTED | |
-| G-02 | B7 processor register incl. AWS DPA note; privacy notice lists all processors | STRAT + ENG | NOT STARTED | |
-| G-03 | V-11 embeddings path verified | ENG | NOT STARTED | |
-| G-04 | B2C enrollment agreement and checkout terms (V-12) | ENG + STRAT | NOT STARTED | |
-| G-05 | Institutional agreement template | STRAT | NOT STARTED | AG handles legal review |
-| G-06 | Residency wording: Mumbai database, Singapore compute, Bedrock ap-south-1; ADR P-001 amended | STRAT | NOT STARTED | |
-| G-07 | GST: prices final while unregistered; no "+GST" wording | STRAT + ENG | DECIDED | D27 |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| G-01 | P1 consent capture; 18+ confirmation at signup | ENG | Engineering | NOT STARTED | |
+| G-02 | B7 processor register incl. AWS DPA note; privacy notice lists all processors | STRAT + ENG | Legal | NOT STARTED | |
+| G-03 | V-11 embeddings path verified | ENG | Engineering | NOT STARTED | |
+| G-04 | B2C enrollment agreement and checkout terms (V-12) | ENG + STRAT | Legal | NOT STARTED | |
+| G-05 | Institutional agreement template | STRAT | Legal | NOT STARTED | AG handles legal review |
+| G-06 | Residency wording: Mumbai database, Singapore compute, Bedrock ap-south-1; ADR P-001 amended | STRAT | Strategy | NOT STARTED | |
+| G-07 | GST: prices final while unregistered; no "+GST" wording | STRAT + ENG | Finance | DECIDED | D27 |
 
 ## H. Commercial and operations
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| H-01 | Price register v1.0 into canon (wording: final prices, not GST-registered) | STRAT | NOT STARTED | B2C ₹10,000; pilot ₹5,000; volume ₹3,500; floor ₹3,000; coupons capped at 50% |
-| H-02 | TNSDC pilot terms | AG + STRAT | WAITING | Depends on A-10 |
-| H-03 | College pilot terms | AG + STRAT | OPEN | Walk-ins in progress |
-| H-04 | Sponsored seat purchase and invoicing flow | AG | NOT STARTED | |
-| H-05 | Institution onboarding runbook | STRAT + ENG | NOT STARTED | |
-| H-06 | Learner and staff onboarding guide | STRAT | NOT STARTED | |
-| H-07 | Support process and escalation | AG | NOT STARTED | |
-| H-08 | Sponsor reporting template and learner ID format | STRAT | NOT STARTED | |
-| H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
-| H-10 | Walk-in fallback runbook and report script (D25) | ENG | NOT STARTED | Unblocked: A7 deployed. |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| H-01 | Price register v1.0 into canon (wording: final prices, not GST-registered) | STRAT | Strategy | NOT STARTED | B2C ₹10,000; pilot ₹5,000; volume ₹3,500; floor ₹3,000; coupons capped at 50% |
+| H-02 | TNSDC pilot terms | AG + STRAT | GTM | WAITING | Depends on A-10 |
+| H-03 | College pilot terms | AG + STRAT | GTM | OPEN | Walk-ins in progress |
+| H-04 | Sponsored seat purchase and invoicing flow | AG | Finance | NOT STARTED | |
+| H-05 | Institution onboarding runbook | STRAT + ENG | GTM | NOT STARTED | |
+| H-06 | Learner and staff onboarding guide | STRAT | GTM | NOT STARTED | |
+| H-07 | Support process and escalation | AG | GTM | NOT STARTED | |
+| H-08 | Sponsor reporting template and learner ID format | STRAT | Strategy | NOT STARTED | |
+| H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | GTM | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
+| H-10 | Walk-in fallback runbook and report script (D25) | ENG | Engineering | NOT STARTED | Unblocked: A7 deployed. |
 
 ## I. Programme portfolio (M3)
 
-| ID | Task | Lane | Status |
-|---|---|---|---|
-| I-01 | Faculty track as no-fee cohort with coordinator view | ENG | NOT STARTED |
-| I-02 | Faculty co-examiner role | ENG | NOT STARTED |
-| I-03 | Tier 2 Distinction at scale; assessor capacity plan | ENG + STRAT | NOT STARTED |
-| I-04 | `programmes` content packs and per-programme entitlements | ENG | NOT STARTED |
-| I-05 | Trainer Certification | ENG | NOT STARTED |
-| I-06 | Showcase and hackathon tooling | ENG | NOT STARTED |
-| I-07 | Attendance and evidence capture (only if a sponsor requires) | ENG | NOT STARTED |
-| I-08 | Remove Tier 3 from every surface | ENG + STRAT | NOT STARTED |
+| ID | Task | Lane | Domain | Status |
+|---|---|---|---|---|
+| I-01 | Faculty track as no-fee cohort with coordinator view | ENG | Engineering | NOT STARTED |
+| I-02 | Faculty co-examiner role | ENG | Engineering | NOT STARTED |
+| I-03 | Tier 2 Distinction at scale; assessor capacity plan | ENG + STRAT | Strategy | NOT STARTED |
+| I-04 | `programmes` content packs and per-programme entitlements | ENG | Engineering | NOT STARTED |
+| I-05 | Trainer Certification | ENG | Engineering | NOT STARTED |
+| I-06 | Showcase and hackathon tooling | ENG | Engineering | NOT STARTED |
+| I-07 | Attendance and evidence capture (only if a sponsor requires) | ENG | Engineering | NOT STARTED |
+| I-08 | Remove Tier 3 from every surface | ENG + STRAT | Strategy | NOT STARTED |
 
 ## J. Vault and governance
 
-| ID | Task and done-when | Lane | Status | Evidence / note |
-|---|---|---|---|---|
-| J-01 | Push curriculum source map; Engineering answers Tier 2 S07 and Tier 1 S07 from the map | VAULT + AG | OPEN | Vault commit 889c079 verified; pushed; 889c079 is an ancestor of origin/main (map lives at `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md`) |
-| J-02 | Drop `02_MindFleet-Academy` from the Engineering sync after J-01 passes | AG | NOT STARTED | Folder stays in vault |
-| J-03 | RULE-01: amend AGENTS.md reference-only rule | VAULT + STRAT | OPEN | STEP-0 extraction pending |
-| J-04 | Decision-Log entries (pilot scope, residency, pricing, Tier 3, completion model, certificate rule, 90% gate) | STRAT + VAULT | NOT STARTED | |
-| J-05 | Supersede the two Blueprint v1.0 copies; this register and the hand-off documents become the source | VAULT | NOT STARTED | |
-| J-06 | Programme status register | STRAT | NOT STARTED | |
-| J-07 | Document corrections (Cloudflare/Langfuse/Trophy as specified-not-deployed; Mac Mini embeddings; ZeptoMail to Resend; ELCOT/TNeGA wording in Deck v4 and DPR v3) | VAULT + STRAT | NOT STARTED | |
-| J-08 | Gate evidence archive | VAULT | NOT STARTED | |
-| J-09 | Session summaries per continuity protocol | STRAT | NOT STARTED | |
-| J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | DONE | pushed to origin/main: 814dd42, b12e4f3 |
-| J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | DONE | AG confirmed Engineering project reads the tracker, 12 Oct. |
-| J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | DONE | first ENG report with Tracker update line; V1 CAS commit b12e4f3 |
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| J-01 | Push curriculum source map; Engineering answers Tier 2 S07 and Tier 1 S07 from the map | VAULT + AG | Vault | OPEN | Vault commit 889c079 verified; pushed; 889c079 is an ancestor of origin/main (map lives at `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md`) |
+| J-02 | Drop `02_MindFleet-Academy` from the Engineering sync after J-01 passes | AG | Founder | NOT STARTED | Folder stays in vault |
+| J-03 | RULE-01: amend AGENTS.md reference-only rule | VAULT + STRAT | Vault | OPEN | STEP-0 extraction pending |
+| J-04 | Decision-Log entries (pilot scope, residency, pricing, Tier 3, completion model, certificate rule, 90% gate) | STRAT + VAULT | Strategy | NOT STARTED | |
+| J-05 | Supersede the two Blueprint v1.0 copies; this register and the hand-off documents become the source | VAULT | Vault | NOT STARTED | |
+| J-06 | Programme status register | STRAT | Strategy | NOT STARTED | |
+| J-07 | Document corrections (Cloudflare/Langfuse/Trophy as specified-not-deployed; Mac Mini embeddings; ZeptoMail to Resend; ELCOT/TNeGA wording in Deck v4 and DPR v3) | VAULT + STRAT | Vault | NOT STARTED | |
+| J-08 | Gate evidence archive | VAULT | Vault | NOT STARTED | |
+| J-09 | Session summaries per continuity protocol | STRAT | Strategy | NOT STARTED | |
+| J-10 | Tracker and hand-off committed to `02_Functions/03_Engineering-and-Technology/` and kept current | VAULT + STRAT | Vault | DONE | pushed to origin/main: 814dd42, b12e4f3 |
+| J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | Founder | DONE | AG confirmed Engineering project reads the tracker, 12 Oct. |
+| J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | Vault | DONE | first ENG report with Tracker update line; V1 CAS commit b12e4f3 |
 
 # 7. Open decisions
 
@@ -322,6 +323,7 @@ EXECUTED 11 Oct
 | 2026-10-11 | v1.1: merged Register v1.0 with Amendment 1 and Amendment 2 rulings; AG's section A answers recorded; ENG status as of 04:40 IST; added B-05b, B-09, B-10, A-13 to A-15, F-09, F-10, H-10, J-10 |
 | 2026-10-11 | v1.0: initial register |
 | 2026-10-12 | C2 and C2-R2 merged and deployed (api v11 d29eec5, frontend v14); B-12 DONE; B-11 and D-13 IN PROGRESS; 11 rows added (B-13 to B-21, D-14, D-15); hosted proof: e2e 10/10, stub-render 15/15 |
+| 2026-10-12 | v1.3: Domain column added to every task row (73 Engineering; 47 assigned by Strategy: Strategy 10, Legal 5, GTM 9, Finance 6, Founder 8, Vault 9); legend in section 1; counts by domain in section 11 |
 
 # 11. Counts
 
@@ -339,3 +341,16 @@ EXECUTED 11 Oct
 | DONE | 14 |
 | REVIEW | 1 |
 | **Total** | **120** |
+
+Counts by domain (computed from the task tables, as of the status date):
+
+| Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
+|---|---|---|---|---|---|
+| Engineering | 73 | 10 | 8 | 55 | 0 |
+| Strategy | 10 | 0 | 0 | 9 | 1 |
+| Legal | 5 | 1 | 0 | 3 | 1 |
+| GTM | 9 | 0 | 0 | 3 | 6 |
+| Finance | 6 | 0 | 0 | 1 | 5 |
+| Founder | 8 | 1 | 3 | 3 | 1 |
+| Vault | 9 | 2 | 1 | 3 | 3 |
+| **Total** | **120** | **14** | **12** | **77** | **17** |
