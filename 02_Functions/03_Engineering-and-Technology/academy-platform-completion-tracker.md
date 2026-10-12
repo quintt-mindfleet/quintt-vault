@@ -329,13 +329,13 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 69 |
+| NOT STARTED | 77 |
 | OPEN | 5 |
 | DEFERRED | 4 |
 | DECIDED | 5 |
 | LOCAL | 1 |
-| IN PROGRESS | 8 |
+| IN PROGRESS | 10 |
 | WAITING | 3 |
-| DONE | 13 |
+| DONE | 14 |
 | REVIEW | 1 |
-| **Total** | **109** |
+| **Total** | **120** |
