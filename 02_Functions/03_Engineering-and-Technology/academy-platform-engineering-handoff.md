@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform: Engineering Hand-off (build authority)"
 type: child-document
 status: living
-version: v1.2
-last_updated: 2026-10-11
+version: v1.3
+last_updated: 2026-10-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/academy-platform-engineering-handoff.md
@@ -242,6 +242,8 @@ Evidence goes to the vault (Vault Agent) under `03_Verticals/03_MindFleet-Academ
 7. **Content Reference Protocol:** the vault is the source of truth for curriculum and design text. When you need content (lesson source, rubric, spec wording), ask OpenCode (Vault Agent) to read a named vault path and return a bounded excerpt (at most 80 lines, or headings only). Use `03_Verticals/03_MindFleet-Academy-Platform/curriculum-source-map-v1.0.md` (committed; Founder override of the AGENTS.md reference-only rule, 2026-10-10) to find the path for any lesson ID. The 25 lessons that run in production are `academy-platform/seed-content/ws-t1-s01..s10` and `ws-t2-s01..s15`; those are the build reference, not the legacy folder.
 8. **Escalate to Strategy only for:** a logic break; a scope or price change; anything affecting what was promised to TNSDC; any claim that would be false in the concept note or deck.
 9. Distributor OS and other verticals stay untouched.
+
+10. **DIGEST rule (binding, every packet, every chat window).** The executor (Codify Agent or Vault Agent) ends every run with a block headed `DIGEST:` of at most 15 lines. It holds only: pass or fail per step, commit SHAs, counts, versions, and error lines. No file bodies, no command echo, no thinking. Packets print heads and counts, never whole files. AG pastes the DIGEST only; the full transcript is pasted only after an ABORT or a failed step. Brain reads the tracker by row ID and the vault by bounded excerpt. Reason: pasting whole transcripts burned tokens (13 Oct 2026).
 
 # 10. Cut line (if R1 slips; drop in this order)
 
