@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.4
-last_updated: 2026-10-13
+version: v1.5
+last_updated: 2026-10-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/academy-platform-completion-tracker.md
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Tue 13 Oct 2026, 23:35 IST.**
+**Status as of: Wed 14 Oct 2026, 00:50 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -144,14 +144,16 @@ EXECUTED 11 Oct
 | B-21 | First page load after sign-in logged two "Failed to fetch" console errors from non-assessment endpoints (one capture only; likely aborted requests during navigation). Confirm or dismiss | ENG | Engineering | NOT STARTED | Finding 12 Oct; low |
 | B-22 | Production-only columns and closers exist out of band (not created by committed migrations) | ENG | Engineering | OPEN | Carried from the E-09 close-out, 13 Oct. ENG to restate the exact objects. |
 | B-23 | Out-of-band edit process: how a production change made outside a migration is recorded and reconciled | ENG | Engineering | OPEN | Carried from the E-09 close-out. Rule meanwhile: every production change gets a migration or a tracker row. |
-| B-24 | Intermittent lesson 404 on the learner lesson page | ENG | Engineering | OPEN | Carried from the E-09 close-out; cause not found. Not reproduced: the 13 Oct E2E drove the API, not lesson pages. |
+| B-24 | Intermittent lesson 404 on the learner lesson page | ENG | Engineering | OPEN | Carried from the E-09 close-out; cause not found. Not reproduced: the 13 Oct E2E drove the API, not lesson pages. 12 loads of S01/S04 all 200, not reproduced. |
 | B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | REVIEW | Draft PRs 13 Oct: api #7 (fix/certificate-name-and-title at 3221a12, 5 commits), frontend #10 (at 531a645, 4 commits), platform #12 (feat/items-tier1-reconcile at 3ac1053). Platform main fast-forwarded to 1d10c56 (CI success, run 38435404732). Main of api and frontend lacks the fixes: do not deploy either from main. Merge after the 15 Oct demo. |
 | B-26 | Rubric model: the capstone gate needs exactly one rubric per tenant; migration 0088 (a second rubric) must not be applied | ENG | Engineering | OPEN | Production rubric count verified 1 on 13 Oct. 0088 is on platform main but unapplied. Decide the model (open decision 7) and guard it before any deploy dispatch. |
 | B-27 | Read the production migration ledger, reconcile with 0080-0098 on disk, add a pre-flight to platform-deploy | ENG | Engineering | OPEN | platform-deploy is dispatch-only with confirm=DEPLOY; it ran twice on 12 Oct (one success, one failure). Query: select version from supabase_migrations.schema_migrations where version >= '0070' order by version. Not yet read. RULE: nobody dispatches before the 15 Oct demo. 13 Oct 23:30: ledger read: highest recorded version is 0061; nothing from 0062 to 0098 is recorded (unrecorded does not prove unapplied). The platform-deploy workflow (id 362226081) was disabled manually as a mechanical guard; re-enable only after reconcile. |
-| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. |
+| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. |
 | B-29 | Exercise the admin routes provision-access and assign-assessor (the 13 Oct E2E used SQL instead) | ENG | Engineering | OPEN | Hosted E2E assigned the assessor and provisioned access by SQL. |
 | B-30 | Demo data in production: inventory and clean-up plan after 15 Oct | ENG | Engineering | NOT STARTED | Demo learner and assessor (@quintt-demo.test) in tenant 33333333-3333-4333-8333-333333333333, with enrollment, capstone, viva request and certificate 5042213BF63E. Credentials only in AG's local file. Do not delete before the rehearsal is final. An orphan state from the first E2E run may exist. |
 | B-31 | Items repo validator md5 gate fails on S09 and S10 until the 0098 changes are synced into the items _src, the Tier 1 S10 item jsonl and the manifest | ENG | Engineering | OPEN | Branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12). Fix before that PR merges. |
+| B-32 | Desktop document width 1712 vs 1440 viewport on lesson and certificate pages | ENG | Engineering | OPEN | Mitigation hypothesis: browser zoom 80%. No deploy before the demo. |
+| B-33 | Client PATCH in_progress on completed lessons returns 422 | ENG | Engineering | NOT STARTED | Low. 12 console 422s on PATCH /v1/progress for completed lessons (harmless). |
 
 ## C. Institutional core (ENG)
 
@@ -189,7 +191,7 @@ EXECUTED 11 Oct
 | D-13 | Attempt cooldown missing (resolved by C2-R2) | ENG | Engineering | IN PROGRESS | Finding 11 Oct; D-07 follow-up 12 Oct: shipped in api #6 (d29eec5, v11) and frontend #7 (v14): 600 s cooldown after a sub-gate submit, daily cap 5 per 24 h (abandoned draws count), 429 ATTEMPT_COOLDOWN and ATTEMPT_DAILY_CAP, pass_gate returned. Not exercised on production with real items: see D-14. |
 | D-14 | Import gate: when the first approved items are imported, exercise on hosted with a seeded test learner: a sub-90% submit gives the 600 s cooldown (429 ATTEMPT_COOLDOWN), the fifth draw within 24 h gives the cap (ATTEMPT_DAILY_CAP), a pass completes the lesson, and the browser shows both screens from the REAL api (CORS on the 429 is unproven) | ENG | Engineering | IN PROGRESS | Blocked by D-04 loader/import; limits shipped 12 Oct but cannot fire with 0 items 13 Oct: unblocked, items are imported. Pass path proven. Remaining: a sub-90% submit giving 429 ATTEMPT_COOLDOWN, the fifth draw within 24 h giving ATTEMPT_DAILY_CAP, and the browser showing both screens from the real api (CORS on the 429). |
 | D-15 | Failed-submit result screen should state the 10-minute wait before "Try again"; the cooldown countdown is a 1 s timer and drifts in a background tab (server enforces, so harmless) | ENG | Engineering | NOT STARTED | Finding 12 Oct; low |
-| D-16 | Learner Certificates page shows a real certificate (list, download, verify link) | ENG | Engineering | OPEN | Not visually checked; needs the demo learner login. The public verify page is verified (D-12). |
+| D-16 | Learner Certificates page shows a real certificate (list, download, verify link) | ENG | Engineering | REVIEW | Not visually checked; needs the demo learner login. The public verify page is verified (D-12). Functional PASS both viewports; AG to view screenshots. |
 
 ## E. Tutor and content
 
@@ -205,7 +207,7 @@ EXECUTED 11 Oct
 | E-08 | Lesson change to chunk refresh documented and tested | ENG | Engineering | NOT STARTED | |
 | E-09 | Tier 1 self-paced conversion, S01-S09 (epic E-09) | ENG + VAULT | Vault | DONE | Frontend v15; migrations 0058-0061 applied 12 Oct 13:59Z (platform-deploy run 38259579965, success); platform main then at 6a482ec. The S10 closer was parked as E-09b and then completed under E-10 (migrations 0084-0087, commit 2f25bae). |
 | E-10 | Tier 2 S01-S15 self-paced rebuild, Tier 1 and Tier 2 item pools, certificate and viva flow (epic E-10) | ENG + VAULT | Vault | DONE | Platform main 1d10c56. Migrations 0080-0098 on disk: S10 rebuild 0084-0087, Tier 2 rebuild 0089-0091, 0094, 0095, item loads 0080-0082, 0087, 0092, 0093, 0096, 0097, Tier 1 wording 0098. Hosted E2E 13 Oct drove all 25 lessons to a certificate (section 9). Production application of 0098 is unverified (B-27). |
-| E-11 | Visual check of S01 and S04 code blocks and wide tables on desktop and phone | ENG | Engineering | OPEN | Not yet checked. |
+| E-11 | Visual check of S01 and S04 code blocks and wide tables on desktop and phone | ENG | Engineering | IN PROGRESS | Not yet checked. Tier 1 S01/S04 tables PASS both viewports, Tier 1 has 0 code fences; Tier 2 S01/S04 code blocks unchecked. |
 
 ## F. Reliability and scale (ENG)
 
@@ -249,7 +251,7 @@ EXECUTED 11 Oct
 | H-08 | Sponsor reporting template and learner ID format | STRAT | Strategy | NOT STARTED | |
 | H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | GTM | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
 | H-10 | Walk-in fallback runbook and report script (D25) | ENG | Engineering | NOT STARTED | Unblocked: A7 deployed. |
-| H-11 | TNSDC demo Thu 15 Oct 2026: rehearsal runbook, demo accounts ready, rollback path known | ENG + AG | GTM | OPEN | Production api v15 and frontend v18. Rollback: frontend v17, api v14. Demo accounts in B-30. |
+| H-11 | TNSDC demo Thu 15 Oct 2026: rehearsal runbook, demo accounts ready, rollback path known | ENG + AG | GTM | IN PROGRESS | Production api v15 and frontend v18. Rollback: frontend v17, api v14. Demo accounts in B-30. 13 Oct: runbook written, rehearsal pending AG. |
 
 ## I. Programme portfolio (M3)
 
@@ -312,7 +314,7 @@ EXECUTED 11 Oct
 | R13 | Tier 2 S14/S15 sources are void Tier 3 files | Medium | Re-author. Closed 13 Oct: S14 and S15 rebuilt (E-06 DONE) | E-06 |
 | R14 | Production runs code from unmerged branches; a deploy from main would regress the certificate, capstone and verify fixes | High if anyone deploys from main before the PRs merge | Merge api #7 and frontend #10 after the demo; no api or frontend deploy from main until then | B-25 |
 | R15 | A dispatch of platform-deploy applies every migration missing from the production ledger, including 0088 (a second rubric breaks capstone submit) | High impact; likelihood unknown until the ledger is read | No dispatch before the 15 Oct demo; read the ledger; add a rubric-count pre-flight. Mitigated 13 Oct: workflow disabled manually (id 362226081); ledger ends at 0061 | B-26, B-27 |
-| R16 | The certificate PDF is cached at viva time; a learner with no first and last name on the profile gets a nameless certificate | Medium | Set the name before the viva; verify real signup capture; stop caching a nameless artifact | B-28 |
+| R16 | The certificate PDF is cached at viva time; a learner with no first and last name on the profile gets a nameless certificate | High for any learner who signs up and does not set a name; impact Medium | Set the name before the viva; verify real signup capture; stop caching a nameless artifact | B-28 |
 
 # 9. Evidence index
 
@@ -332,11 +334,13 @@ EXECUTED 11 Oct
 | Hosted E2E 13 Oct 2026 | Production api v15, frontend v18; demo learner in the programme tenant: 25 lessons completed through the assessment API (completion_source=server); no certificate after lessons alone; capstone submitted; viva requested; assessor assigned (SQL); learner blocked from recording a viva (403); assessor viva pass issued the certificate; PDF downloaded with verify ID, programme title and holder name; public verify API valid and an unknown code gives 404; public verify page renders signed-out on desktop and phone (Playwright, 0 fail) and in AG's browser. Verify code 5042213BF63E. Reports are on AG's Mac only. |
 | Releases 13 Oct 2026 | api v15 image deployment-01M4V0DRRYJ6XZP21SM5ER1CV7; frontend v18 image deployment-01M4V2M1EDBTDAN28X3NAQXQT8; rollback frontend v17 image deployment-01M4V1RZJP4SMC98YDVBGVPQF2 and api v14. Deploy method fly deploy --local-only, with stdin redirected (`</dev/null`) on fly calls. |
 | Branch heads 13 Oct 2026 | api fix/certificate-name-and-title 3221a12 (ac8a0e9, e9d8c7d, 5e81956, 1ebdb1f, 3221a12); frontend fix/certificate-name-and-title 531a645 (f838ffd, 806db59, 943ba59, 531a645); platform main 1d10c56 (CI run 38435404732, success); items feat/items-tier1-reconcile 3ac1053. Draft PRs: api #7, frontend #10, platform #12. |
+| P-ENG04-R1 digest | 13 Oct 2026: desktop document width 1712 vs 1440 viewport (B-32); S01/S04 tables render on both viewports, Tier 1 has 0 code fences, Tier 2 code blocks unchecked (E-11); 12 S01/S04 lesson loads all 200 (B-24); 12 console 422s PATCH /v1/progress on completed lessons (B-33). Reports on AG's Mac only. |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-14 | v1.5: demo runbook added (academy-tnsdc-demo-runbook.md); H-11 -> IN PROGRESS, D-16 -> REVIEW, E-11 -> IN PROGRESS; B-28 R1 findings; B-24 not reproduced; R16 likelihood raised; added B-32, B-33; counts recomputed. |
 | 2026-10-13 | B-27 and R15 updated: migration ledger ends at 0061; platform-deploy workflow disabled manually; ENG-CTOPOD-04 recap committed. |
 | 2026-10-13 | v1.4: evidence sweep from the 13 Oct hosted E2E. DONE: D-09, D-10, D-12, E-06, J-02, E-09, E-10. IN PROGRESS: D-14. Added B-22 to B-31, D-16, E-11, H-11, R14 to R16, open decisions 6 and 7, three evidence rows. Defects found and fixed on production this window: capstone gate read lessons.tenant_id (column does not exist); assessor could not read the certificate at viva time (RLS); bucket prefix doubled when re-signing a stored artifact; raw storage URI returned by the enrollment route; public verify route rendered inside the app shell; signed-out API client threw before reaching the public verify endpoint. Counts recomputed. |
 | 2026-10-12 | Evidence sweep 12 Oct: D-06, A-03, F-09, B-08 -> IN PROGRESS; J-11 DONE; F-11 added |
@@ -357,26 +361,26 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 72 |
-| OPEN | 16 |
+| NOT STARTED | 73 |
+| OPEN | 14 |
 | DEFERRED | 4 |
 | DECIDED | 5 |
 | LOCAL | 1 |
-| IN PROGRESS | 11 |
+| IN PROGRESS | 13 |
 | WAITING | 3 |
 | DONE | 21 |
-| REVIEW | 2 |
-| **Total** | **135** |
+| REVIEW | 3 |
+| **Total** | **137** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 85 | 13 | 10 | 52 | 10 |
+| Engineering | 87 | 13 | 12 | 53 | 9 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
-| GTM | 10 | 0 | 0 | 3 | 7 |
+| GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **135** | **21** | **14** | **72** | **28** |
+| **Total** | **137** | **21** | **17** | **73** | **26** |

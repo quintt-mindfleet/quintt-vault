@@ -1,0 +1,77 @@
+---
+title: "Academy TNSDC Demo Runbook"
+type: operational-runbook
+status: living
+version: v1.0
+last_updated: 2026-10-14
+owner: Anand Ganesan (Founder & MD)
+classification: Internal — Authoritative
+access: full-read-all-team
+related:
+  - "[[academy-platform-completion-tracker]]"
+  - "[[academy-platform-engineering-handoff]]"
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/academy-tnsdc-demo-runbook.md
+tags: [runbook, academy-platform, tnsdc, demo]
+---
+
+# Academy TNSDC Demo Runbook
+
+Target: TNSDC demo, Thu 15 Oct 2026. Owner: AG. Scope: production demo of the AI Governance programme (Tier 1 and Tier 2).
+
+## 1. Preconditions
+
+- Production api v15: image `deployment-01M4V0DRRYJ6XZP21SM5ER1CV7`.
+- Production frontend v18: image `deployment-01M4V2M1EDBTDAN28X3NAQXQT8`.
+- Branch heads: api `3221a12` (`fix/certificate-name-and-title`, draft PR #7); frontend `531a645` (`fix/certificate-name-and-title`, draft PR #10).
+
+## 2. Accounts
+
+- Demo learner and demo assessor: `@quintt-demo.test`.
+- Tenant: `33333333-3333-4333-8333-333333333333`.
+- Certificate: verify code `5042213BF63E`.
+- Credentials live ONLY in AG's local file; never in the vault.
+
+## 3. T-60 min checklist
+
+- [ ] Confirm the production versions (api v15, frontend v18).
+- [ ] Sign in as the demo learner.
+- [ ] Certificates page shows 1 card.
+- [ ] Open the verify link signed-out.
+- [ ] Browser zoom 80% and check there is no horizontal scrollbar (B-32).
+
+## 4. Demo path
+
+1. Tier 1 S01 (tables).
+2. Certificates.
+3. Public verify.
+
+- Do not show a fresh signup through to a certificate (R16).
+- If a name is needed, set first and last name on the profile BEFORE the viva (B-28).
+
+## 5. Known quirks
+
+- 12 console 422s on `PATCH /v1/progress` on completed lessons (B-33; harmless).
+- Lesson 404 intermittent, not reproduced (B-24).
+- Desktop 1712 overflow (B-32).
+
+## 6. Do-not list
+
+- No api or frontend deploy from main.
+- platform-deploy (id 362226081) stays disabled.
+- Migration 0088 is never applied.
+- Do not delete demo data (B-30) before the demo.
+
+## 7. Rollback (AG executes; nothing runs automatically)
+
+- frontend v17: image `deployment-01M4V1RZJP4SMC98YDVBGVPQF2`.
+- api v14: image `deployment-01M4TZHSV5E5T3JQV62ZM0NHN7`.
+
+## 8. Evidence
+
+- P-ENG04-R1 digest, 13 Oct 2026; local report dirs on AG's Mac.
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-10-14 | Initial runbook for the 15 Oct 2026 TNSDC demo. | Founder (Anand Ganesan) |
