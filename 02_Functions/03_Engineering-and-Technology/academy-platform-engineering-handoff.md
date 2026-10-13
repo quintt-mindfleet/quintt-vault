@@ -234,7 +234,7 @@ Evidence goes to the vault (Vault Agent) under `03_Verticals/03_MindFleet-Academ
 # 9. Engineering rules
 
 1. **Packet form:** STEP-0 read-only discovery; assert-gated writes (count assertions, abort before write); explicit-path staging; one atomic commit per package; verification. On any assertion failure stop and print the abort line. No self-editing.
-2. **Repositories and accounts:** `academy-platform`, `academy-api`, `academy-frontend` are under `quintt-mindfleet`. `academy-tutor` and `academy-infra` appear to sit under another GitHub account (the audit's `git remote show origin` returned nothing). Verify with `git remote -v` and `gh auth status`, then `gh auth switch --user <account>` before pushing. Never force-push.
+2. **Repositories and accounts:** `academy-platform`, `academy-api`, `academy-frontend` are under `quintt-ai`; the tracker (section 3) records all Academy repos as consolidated there. The vault repo `quintt-vault` is under `quintt-mindfleet`. Packets that touch Academy repos switch to `quintt-ai`, act, then restore the previously active account. Verify with `git remote -v` and `gh auth status`, then `gh auth switch --user <account>` before pushing. Never force-push.
 3. **Order of change for each release:** platform (migration, via the A6 gate) → api → tutor → frontend. Deploy with `fly deploy --local-only`. After any push, tell AG to re-sync the Engineering project.
 4. **Migration safety:** additive only; run on an empty database and on a production-shaped snapshot in CI; manual restore point before applying to production; daylight-only (D14).
 5. **Secrets:** never print values. List names only. Do not commit `.env`.
