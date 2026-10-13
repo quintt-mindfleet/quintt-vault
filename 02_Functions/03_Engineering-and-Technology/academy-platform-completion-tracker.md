@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.6
+version: v1.7
 last_updated: 2026-10-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -154,11 +154,15 @@ EXECUTED 11 Oct
 | B-31 | Items repo validator md5 gate fails on S09 and S10 until the 0098 changes are synced into the items _src, the Tier 1 S10 item jsonl and the manifest | ENG | Engineering | OPEN | Branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12). Fix before that PR merges. |
 | B-32 | Desktop document width 1712 vs 1440 viewport on lesson and certificate pages | ENG | Engineering | OPEN | Mitigation hypothesis: browser zoom 80%. No deploy before the demo. |
 | B-33 | Client PATCH in_progress on completed lessons returns 422 | ENG | Engineering | NOT STARTED | Low. 12 console 422s on PATCH /v1/progress for completed lessons (harmless). |
-| B-34 | Retire metabase_ro: login enabled, no expiry, cross-tenant SELECT on audit_log, chunks, system_errors; no Metabase app on Fly; password holder unknown | ENG | Engineering | OPEN | P-ENG05-M1: 0 connections. Plan: NOLOGIN and revoke the 3 base-table grants in daylight after an F-09 dump (packet S1). Closes before the first institutional roster. |
+| B-34 | Retire metabase_ro: login enabled, no expiry, cross-tenant SELECT on audit_log, chunks, system_errors; no Metabase app on Fly; password holder unknown | ENG | Engineering | OPEN | P-ENG05-M1: 0 connections. Plan: NOLOGIN and revoke the 3 base-table grants in daylight after an F-09 dump (packet S1). Closes before the first institutional roster. Scheduled for a daylight window after 15 Oct. |
 | B-35 | quintuple_command_ro is loginless with 0 grants (spec section 10 wiring 0 of 2) | ENG | Engineering | DEFERRED | Not needed under Model A. Revisit only if Model B is triggered. |
 | B-36 | assessment_draws: nullable tenant_id, RLS on, 0 policies | ENG | Engineering | OPEN | Low. Decide intended access, add NOT NULL or policy. |
 | B-37 | Every new org route or function checks org membership in code and ships a negative cross-org test (22 service-role sites bypass RLS) | ENG | Engineering | OPEN | Standing acceptance criterion for C-02 to C-06. |
 | B-38 | Leftover Metabase tables in public (RLS off, 0 rows); infra deploy/metabase README claims an app that does not exist | ENG | Engineering | OPEN | Low. Drop via migration; fix the README. |
+| B-39 | Tests and docs reference a command lane that does not exist; existing isolation tests accept 200 or 500. Replace with exact-status tests (org tests on feat/org-roster-foundation are the standard); relabel the aspirational contract tests | ENG | Engineering | OPEN | |
+| B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | OPEN | |
+| B-41 | roster-batch statements lacked tenant_id/org_id predicates (setRosterBatchResult by id only). Fix in P-ENG05-B4 | ENG | Engineering | OPEN | |
+| B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
 
 ## C. Institutional core (ENG)
 
@@ -180,6 +184,11 @@ EXECUTED 11 Oct
 | C-13 | Org assessor role: assigned only to own-org learners, never own enrolment; Quintuple certification, revoke and reopen; moderation sample | ENG | Engineering | NOT STARTED | Policy items are a PROPOSAL to Strategy. Assignment is SQL today (B-29). |
 | C-14 | Per-org export and exit purge (data portability, DPDPA erasure) | ENG | Engineering | NOT STARTED | |
 | C-15 | Staged invite sending: queue, daily send cap, resumable | ENG | Engineering | NOT STARTED | Depends on A-02, A-14, C-11. |
+| C-16 | certification gate for assessors | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
+| C-17 | probation hold, per-assessor sampling, trigger rules, discrepancy record | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
+| C-18 | assessor_origin, cohort funding type, per-assignment conflict declaration | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
+| C-19 | certificate wording and verify status (valid, under review, revoked) per D43 | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
+| C-20 | viva recording capture, consent, retention (scope unknown: how vivas run today is not recorded) | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 
 ## D. Completion, mastery, certificates (ENG, AG as SME)
 
@@ -190,7 +199,7 @@ EXECUTED 11 Oct
 | D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | Engineering | NOT STARTED | Finding: UI never showed `gate_met` |
 | D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | Engineering | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. 13 Oct: items live for all 25 lessons (hosted E2E drew and scored 10-item attempts on every lesson). Loader migrations on disk 0080-0098; the production migration ledger is NOT yet read (B-27), so how each load was applied is unevidenced. D-06 gate status unconfirmed (open decision 6). |
 | D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | Vault | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) 13 Oct: pools of 15 per lesson now exist for Tier 1 (150) and Tier 2 (225: S01-S06 90, S07-S09 45, S10-S15 90) on branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12, draft). Tier 2 SME review status unconfirmed. Coverage matrix not recorded. |
-| D-06 | SME review of every item (AG) | AG | Founder | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. 13 Oct: completion of the independent construction audit is not evidenced in the vault, yet items are live in production. AG to state whether it completed (open decision 6). |
+| D-06 | SME review of every item (AG) | AG | Founder | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. 13 Oct: completion of the independent construction audit is not evidenced in the vault, yet items are live in production. AG to state whether it completed (open decision 6). 14 Oct AG: all 25 lessons personally verified; independent audit of the 150 Tier 1 items and review of the 225 Tier 2 items not stated. Status unchanged. |
 | D-07 | Attempts, scoring, retries, random draw, shuffled options, cooldown, daily cap | ENG | Engineering | IN PROGRESS | C2 PR quintt-ai/academy-api#5, head 92f50fd: draw 10 of approved pool (>=15), server-side keys, per-attempt shuffle, single-claim submit, gated feedback. Merged and deployed 12 Oct: api #5, then #6 (d29eec5); api v11, frontend v14. CI green. Not yet exercised on production with real items (0 approved items): see D-14. 13 Oct: pass path exercised on production with real items across all 25 lessons (api v15). The 429 cooldown and daily-cap paths are not evidenced by that run (D-14). |
 | D-08 | Gate configurable (replace hard-coded 95 at `AssessmentService.ts:67`); stall telemetry | ENG | Engineering | IN PROGRESS | Gate 0.90 is a config constant, live in api v11; pass_gate is returned to the client (api #6). module_progress view (0017:8) still 0.95, follow-up migration needed. |
 | D-09 | Certificate rules enforced and tested | ENG | Engineering | DONE | Auto-issue currently off (A7) 13 Oct: Decision B (AG): certificate issued on viva pass, CERT_AUTO_ISSUE stays off. Hosted: no certificate after 25 lessons alone; assessor viva pass issues it; issuance is idempotent (viva_issue_certificate). Code on api branch at 3221a12 (B-25). Evidence in section 9. |
@@ -302,8 +311,9 @@ EXECUTED 11 Oct
 | 4 | Tier 2 S14/S15 content approach. DECIDED 13 Oct 2026 (AG): S14 is a self-paced capstone-scoping lesson; S15 is a defence-protocol lesson through the existing viva request flow | STRAT with AG | E-06 |
 | 5 | Whether Engineering can write to this tracker directly through the Vault Agent (function-local folder) or reports to STRAT | AG | Update speed |
 | 6 | Did the independent construction audit of the 150 Tier 1 items complete before the items went live, and what review do the 225 Tier 2 items carry? | AG | D-06, D-04 |
-| 7 | Rubric model: the capstone gate needs exactly one rubric per tenant while migration 0088 seeds a second; choose per-tenant or per-programme before 0088 can be applied Direction 14 Oct (ENG): UNIQUE (tenant_id, title); see C-12. | ENG with STRAT | B-26 |
+| 7 | Rubric model: the capstone gate needs exactly one rubric per tenant while migration 0088 seeds a second; choose per-tenant or per-programme before 0088 can be applied — Direction 14 Oct (ENG): UNIQUE (tenant_id, title); see C-12. | ENG with STRAT | B-26 |
 | 8 | Institution model: organisations inside one tenant (D1 reconfirmed). Review April 2027 or on a written buyer requirement for separate tenant or hosting. DECIDED 14 Oct 2026 (AG) | AG with ENG | C-02 to C-06 |
+| 9 | Founder ruling 14 Oct 2026 (AG): the organisation model goes live for the 15 Oct date. Masterpod advised after 15 Oct. The ruling stands. Scope: api and frontend only, no production migration, no deploy until the release checklist passes. | AG | C-02 to C-06 |
 
 # 8. Risk register
 
@@ -346,11 +356,13 @@ EXECUTED 11 Oct
 | Branch heads 13 Oct 2026 | api fix/certificate-name-and-title 3221a12 (ac8a0e9, e9d8c7d, 5e81956, 1ebdb1f, 3221a12); frontend fix/certificate-name-and-title 531a645 (f838ffd, 806db59, 943ba59, 531a645); platform main 1d10c56 (CI run 38435404732, success); items feat/items-tier1-reconcile 3ac1053. Draft PRs: api #7, frontend #10, platform #12. |
 | P-ENG04-R1 digest | 13 Oct 2026: desktop document width 1712 vs 1440 viewport (B-32); S01/S04 tables render on both viewports, Tier 1 has 0 code fences, Tier 2 code blocks unchecked (E-11); 12 S01/S04 lesson loads all 200 (B-24); 12 console 422s PATCH /v1/progress on completed lessons (B-33). Reports on AG's Mac only. |
 | P-ENG05-G0 and P-ENG05-M1 digests | 14 Oct 2026: local evidence dirs on AG's Mac (names only, no contents). |
+| P-ENG05-C1 plan; B1, B2, B3 digests | feat/org-roster-foundation heads a8f171d, dfe3f8a, 173b467 |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-14 | v1.7: added B-39 to B-42 (Engineering) and C-16 to C-20 (Engineering, NOT STARTED); open decision 9 (founder ruling, organisation model live for the 15 Oct date); B-34 and D-06 notes; evidence row for the P-ENG05-C1 plan and the B1/B2/B3 digests. Direction separator fixed in open decision 7. Counts recomputed. |
 | 2026-10-14 | v1.6: academy-institutional-model-v1.md added (Model A). Added B-34 to B-38, C-12 to C-15, open decision 8; decision 7 direction recorded. Counts recomputed. |
 | 2026-10-14 | v1.5: demo runbook added (academy-tnsdc-demo-runbook.md); H-11 -> IN PROGRESS, D-16 -> REVIEW, E-11 -> IN PROGRESS; B-28 R1 findings; B-24 not reproduced; R16 likelihood raised; added B-32, B-33; counts recomputed. |
 | 2026-10-13 | B-27 and R15 updated: migration ledger ends at 0061; platform-deploy workflow disabled manually; ENG-CTOPOD-04 recap committed. |
@@ -373,8 +385,8 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 76 |
-| OPEN | 19 |
+| NOT STARTED | 81 |
+| OPEN | 23 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 1 |
@@ -382,17 +394,17 @@ EXECUTED 11 Oct
 | WAITING | 3 |
 | DONE | 21 |
 | REVIEW | 3 |
-| **Total** | **146** |
+| **Total** | **155** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 96 | 13 | 12 | 56 | 15 |
+| Engineering | 105 | 13 | 12 | 61 | 19 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **146** | **21** | **17** | **76** | **32** |
+| **Total** | **155** | **21** | **17** | **81** | **36** |
