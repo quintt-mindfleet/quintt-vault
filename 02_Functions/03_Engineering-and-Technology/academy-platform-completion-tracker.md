@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.7
+version: v1.8
 last_updated: 2026-10-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Wed 14 Oct 2026, 02:15 IST.**
+**Status as of: Wed 14 Oct 2026, 17:16 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -160,9 +160,11 @@ EXECUTED 11 Oct
 | B-37 | Every new org route or function checks org membership in code and ships a negative cross-org test (22 service-role sites bypass RLS) | ENG | Engineering | OPEN | Standing acceptance criterion for C-02 to C-06. |
 | B-38 | Leftover Metabase tables in public (RLS off, 0 rows); infra deploy/metabase README claims an app that does not exist | ENG | Engineering | OPEN | Low. Drop via migration; fix the README. |
 | B-39 | Tests and docs reference a command lane that does not exist; existing isolation tests accept 200 or 500. Replace with exact-status tests (org tests on feat/org-roster-foundation are the standard); relabel the aspirational contract tests | ENG | Engineering | OPEN | |
-| B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | OPEN | |
-| B-41 | roster-batch statements lacked tenant_id/org_id predicates (setRosterBatchResult by id only). Fix in P-ENG05-B4 | ENG | Engineering | OPEN | |
+| B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | OPEN | production HAS the SELECT grant on module_access_policies (P-ENG05-B4 STEP-0); the 500 is local-database drift only; lower to low priority; hosted run must still prove a sponsored learner reaching a lesson through the real route. |
+| B-41 | roster-batch statements lacked tenant_id/org_id predicates (setRosterBatchResult by id only). Fix in P-ENG05-B4 | ENG | Engineering | LOCAL | roster-batch statements scoped by tenant_id and org_id (api 3608bcd). |
 | B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
+| B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | OPEN | packet F3 pending. |
+| B-44 | api test suite is flaky in default parallel mode: per-file DB probes skip suites or fail under connection load; serial runs are stable (285 passed) | ENG | Engineering | OPEN | low. |
 
 ## C. Institutional core (ENG)
 
@@ -170,11 +172,11 @@ EXECUTED 11 Oct
 |---|---|---|---|---|---|
 | C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | Engineering | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1; pushed. |
 | C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | Engineering | DONE | platform 6a8d121, cf2481c, e23957d; 12 pass and 1 skipped on PG 15 and 17.6.1.178; viva must be pass for Tier 2; D22 snapshot test pending; pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0056 applied in the same run; org tables RLS on. |
-| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | Engineering | NOT STARTED | |
-| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | Engineering | NOT STARTED | |
-| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | Engineering | NOT STARTED | |
-| C-05 | F1 `/org` console | ENG | Engineering | NOT STARTED | |
-| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | Engineering | NOT STARTED | |
+| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | Engineering | LOCAL | roster preview/commit built; api d7ed371, a7318f1, dfe3f8a on feat/org-roster-foundation; not deployed. |
+| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | Engineering | LOCAL | claim route, name capture behind REQUIRE_PROFILE_NAMES (default off), nameless-certificate guard, sponsored enrollment suspend on revoke; api 07914c5, abc56f4, c1b32fa, 173b467; not deployed. |
+| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | Engineering | LOCAL | /orgs/me, org report and CSV, admin org list, org detail, FE contract fixes; api 3608bcd, 19f7564, 8033818, 73bd2e4, a725be6, 84ccf02, c4ad373 (285 tests passing, 0 skipped, serial); not deployed. |
+| C-05 | F1 `/org` console | ENG | Engineering | LOCAL | /org console and /admin/orgs; frontend feat/org-frontend 37d07a4 through f7bbf00 plus 38b9676 (CSV formula neutralisation); F2 real-stack run 29/29 passed locally; not deployed. |
+| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | Engineering | LOCAL | /org console and /admin/orgs; frontend feat/org-frontend 37d07a4 through f7bbf00 plus 38b9676 (CSV formula neutralisation); F2 real-stack run 29/29 passed locally; not deployed. |
 | C-07 | Staff track tagged `staff` | ENG | Engineering | NOT STARTED | |
 | C-08 | C6 coordinator role | ENG | Engineering | NOT STARTED | |
 | C-09 | Cohorts with `programmes` lookup seeded `ai_governance` | ENG | Engineering | NOT STARTED | |
@@ -357,11 +359,14 @@ EXECUTED 11 Oct
 | P-ENG04-R1 digest | 13 Oct 2026: desktop document width 1712 vs 1440 viewport (B-32); S01/S04 tables render on both viewports, Tier 1 has 0 code fences, Tier 2 code blocks unchecked (E-11); 12 S01/S04 lesson loads all 200 (B-24); 12 console 422s PATCH /v1/progress on completed lessons (B-33). Reports on AG's Mac only. |
 | P-ENG05-G0 and P-ENG05-M1 digests | 14 Oct 2026: local evidence dirs on AG's Mac (names only, no contents). |
 | P-ENG05-C1 plan; B1, B2, B3 digests | feat/org-roster-foundation heads a8f171d, dfe3f8a, 173b467 |
+| Production restore point 14 Oct 2026 | 17:10 IST: file name prod-20261014-1710.dump, 5,535,978 bytes, sha256 prefix 8b0216f89735; TOC lists the seven public tables plus auth.users; NOT test-restored; the file lives on AG's Mac, not in any repo or the vault. |
+| P-ENG05-B5, B5b, B5c and F2 digests | 14 Oct 2026: local evidence dirs on AG's Mac (names only). |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-14 | v1.8: C-02 to C-06 and B-41 -> LOCAL; B-40 note (production grant present; local-database drift); added B-43 and B-44; evidence rows for the production restore point and the P-ENG05-B5/B5b/B5c/F2 digests. Counts recomputed. |
 | 2026-10-14 | v1.7: added B-39 to B-42 (Engineering) and C-16 to C-20 (Engineering, NOT STARTED); open decision 9 (founder ruling, organisation model live for the 15 Oct date); B-34 and D-06 notes; evidence row for the P-ENG05-C1 plan and the B1/B2/B3 digests. Direction separator fixed in open decision 7. Counts recomputed. |
 | 2026-10-14 | v1.6: academy-institutional-model-v1.md added (Model A). Added B-34 to B-38, C-12 to C-15, open decision 8; decision 7 direction recorded. Counts recomputed. |
 | 2026-10-14 | v1.5: demo runbook added (academy-tnsdc-demo-runbook.md); H-11 -> IN PROGRESS, D-16 -> REVIEW, E-11 -> IN PROGRESS; B-28 R1 findings; B-24 not reproduced; R16 likelihood raised; added B-32, B-33; counts recomputed. |
@@ -385,26 +390,26 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 81 |
-| OPEN | 23 |
+| NOT STARTED | 76 |
+| OPEN | 24 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
-| LOCAL | 1 |
+| LOCAL | 7 |
 | IN PROGRESS | 13 |
 | WAITING | 3 |
 | DONE | 21 |
 | REVIEW | 3 |
-| **Total** | **155** |
+| **Total** | **157** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 105 | 13 | 12 | 61 | 19 |
+| Engineering | 107 | 13 | 18 | 56 | 20 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **155** | **21** | **17** | **81** | **36** |
+| **Total** | **157** | **21** | **23** | **76** | **37** |
