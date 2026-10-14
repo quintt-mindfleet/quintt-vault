@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.10
-last_updated: 2026-10-14
+version: v1.11
+last_updated: 2026-10-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/academy-platform-completion-tracker.md
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Wed 14 Oct 2026, 21:26 IST.**
+**Status as of: Thu 15 Oct 2026, 04:27 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -148,7 +148,7 @@ EXECUTED 11 Oct
 | B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | REVIEW | Draft PRs 13 Oct: api #7 (fix/certificate-name-and-title at 3221a12, 5 commits), frontend #10 (at 531a645, 4 commits), platform #12 (feat/items-tier1-reconcile at 3ac1053). Platform main fast-forwarded to 1d10c56 (CI success, run 38435404732). Main of api and frontend lacks the fixes: do not deploy either from main. Merge after the 15 Oct demo. |
 | B-26 | Rubric model: the capstone gate needs exactly one rubric per tenant; migration 0088 (a second rubric) must not be applied | ENG | Engineering | OPEN | Production rubric count verified 1 on 13 Oct. 0088 is on platform main but unapplied. Decide the model (open decision 7) and guard it before any deploy dispatch. |
 | B-27 | Read the production migration ledger, reconcile with 0080-0098 on disk, add a pre-flight to platform-deploy | ENG | Engineering | OPEN | platform-deploy is dispatch-only with confirm=DEPLOY; it ran twice on 12 Oct (one success, one failure). Query: select version from supabase_migrations.schema_migrations where version >= '0070' order by version. Not yet read. RULE: nobody dispatches before the 15 Oct demo. 13 Oct 23:30: ledger read: highest recorded version is 0061; nothing from 0062 to 0098 is recorded (unrecorded does not prove unapplied). The platform-deploy workflow (id 362226081) was disabled manually as a mechanical guard; re-enable only after reconcile. |
-| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. |
+| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. 15 Oct: profile returns one merged name field and name_present true for the H2 learner; REQUIRE_PROFILE_NAMES still unset on production; stays OPEN. |
 | B-29 | Exercise the admin routes provision-access and assign-assessor (the 13 Oct E2E used SQL instead) | ENG | Engineering | OPEN | Hosted E2E assigned the assessor and provisioned access by SQL. |
 | B-30 | Demo data in production: inventory and clean-up plan after 15 Oct | ENG | Engineering | NOT STARTED | Demo learner and assessor (@quintt-demo.test) in tenant 33333333-3333-4333-8333-333333333333, with enrollment, capstone, viva request and certificate 5042213BF63E. Credentials only in AG's local file. Do not delete before the rehearsal is final. An orphan state from the first E2E run may exist. |
 | B-31 | Items repo validator md5 gate fails on S09 and S10 until the 0098 changes are synced into the items _src, the Tier 1 S10 item jsonl and the manifest | ENG | Engineering | OPEN | Branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12). Fix before that PR merges. |
@@ -160,13 +160,25 @@ EXECUTED 11 Oct
 | B-37 | Every new org route or function checks org membership in code and ships a negative cross-org test (22 service-role sites bypass RLS) | ENG | Engineering | OPEN | Standing acceptance criterion for C-02 to C-06. |
 | B-38 | Leftover Metabase tables in public (RLS off, 0 rows); infra deploy/metabase README claims an app that does not exist | ENG | Engineering | OPEN | Low. Drop via migration; fix the README. |
 | B-39 | Tests and docs reference a command lane that does not exist; existing isolation tests accept 200 or 500. Replace with exact-status tests (org tests on feat/org-roster-foundation are the standard); relabel the aspirational contract tests | ENG | Engineering | OPEN | |
-| B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | OPEN | production HAS the SELECT grant on module_access_policies (P-ENG05-B4 STEP-0); the 500 is local-database drift only; lower to low priority; hosted run must still prove a sponsored learner reaching a lesson through the real route. Production proven 14 Oct (QA robot): GET /v1/modules/<id> 200; local-only drift. |
+| B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | DONE | production HAS the SELECT grant on module_access_policies (P-ENG05-B4 STEP-0); the 500 is local-database drift only; lower to low priority; hosted run must still prove a sponsored learner reaching a lesson through the real route. Production proven 14 Oct (QA robot): GET /v1/modules/<id> 200; local-only drift. 15 Oct H2B1 on production: sponsored learner 200 on non-preview lesson WS-T1-S03 vs QA robot 402; real route proven. |
 | B-41 | roster-batch statements lacked tenant_id/org_id predicates (setRosterBatchResult by id only). Fix in P-ENG05-B4 | ENG | Engineering | DONE | roster-batch statements scoped by tenant_id and org_id (api 3608bcd). |
 | B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
 | B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | DONE | 14 Oct F3: premise not reproduced; all org and admin pages measure 390 at phone, equal to the B2C baseline; desktop overflow is the shared shell (B-32), unchanged. |
 | B-44 | api test suite is flaky in default parallel mode: per-file DB probes skip suites or fail under connection load; serial runs are stable (285 passed) | ENG | Engineering | OPEN | low. |
 | B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | OPEN | |
 | B-46 | academy.quintt.co.in CNAMEs to Fly app edu-os-frontend, not in the Academy Fly account; connections reset; possible dangling CNAME and takeover risk (hypothesis); owner to confirm or delete the record in Wix. | ENG | Engineering | OPEN | |
+| B-47 | Platform admin could not open the /org console (members only). | ENG | Engineering | DONE | F4 (frontend 44f410b, release v21). |
+| B-48 | Roster parser rejects "Student" (case-sensitive). Make it trim and lowercase, accept common variants (Org Admin, org-admin), flag only unreadable rows. | ENG | Engineering | OPEN | post-demo. |
+| B-49 | Org console Overview says dates are not shown; the detail route now exists but is not wired. | ENG | Engineering | OPEN | low. |
+| B-50 | Sponsored banner missing on repeat visits (already_claimed unhandled). | ENG | Engineering | DONE | REL2 (frontend v22). |
+| B-51 | Dashboard fires POST /v1/orgs/claim on every render, including for B2C learners (idempotent). | ENG | Engineering | OPEN | low. |
+| B-52 | /faculty and /faculty/review have no route-level role guard (nav hides only). Honest panels, no data. Verify the API role gates as a student on production. | ENG | Engineering | OPEN | low. |
+| B-53 | Faculty dashboard and review page were prototype stubs (fake learners, hardcoded KPIs, Submit with no handler). Replaced by honest panels in REL2. A real queue needs a NEW api route. | ENG | Engineering | OPEN |  |
+| B-54 | Students admin page: no completion or certificate columns, no pagination. | ENG | Engineering | OPEN |  |
+| B-55 | Analytics and Ops: all metrics global, none per organisation; Capacity block hardcoded unavailable. Four admin routes returned 500 on the LOCAL database (grant drift); production unverified. | ENG | Engineering | OPEN |  |
+| B-56 | Consent: purpose org_reporting absent; no claim-time disclosure; org_progress_report shows progress to the institution with no consent gate. Gates any real roster. | ENG | Engineering | OPEN |  |
+| B-57 | org_progress_report.activity_pct is hardcoded NULL; the on-screen Activity column was removed. | ENG | Engineering | OPEN | low. |
+| B-58 | /v1/admin/overview calls the org report once per organisation (cap 200). Replace with one aggregate query before many orgs exist. | ENG | Engineering | OPEN | low. |
 
 ## C. Institutional core (ENG)
 
@@ -193,6 +205,8 @@ EXECUTED 11 Oct
 | C-18 | assessor_origin, cohort funding type, per-assignment conflict declaration | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 | C-19 | certificate wording and verify status (valid, under review, revoked) per D43 | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 | C-20 | viva recording capture, consent, retention (scope unknown: how vivas run today is not recorded) | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
+| C-21 | Org dashboard: learning_status, status and tier counts, stalled list, status chips, filters | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending. |
+| C-22 | Platform overview /admin/overview | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending. |
 
 ## D. Completion, mastery, certificates (ENG, AG as SME)
 
@@ -320,6 +334,8 @@ EXECUTED 11 Oct
 | 9 | Founder ruling 14 Oct 2026 (AG): the organisation model goes live for the 15 Oct date. Masterpod advised after 15 Oct. The ruling stands. Scope: api and frontend only, no production migration, no deploy until the release checklist passes. | AG | C-02 to C-06 |
 | 10 | Founder ruling 14 Oct 2026 (AG): (a) demo moved to Fri 16 Oct 2026 11:00 IST; (b) D14 daylight-only rule waived for release REL1 (no migration; restore point and rollback trigger still apply); (c) potential pilot: Alpha Arts and Science College, unconfirmed, no org created; (d) QA robot password rotated 14 Oct (AG). (e) Supabase custom SMTP via Resend confirmed on; free tiers accepted for the 25-learner pilot; password recovery verified by AG. | AG | REL1, H2 |
 | 11 | Hosted e2e gate is differential (baseline: passed 8, test 6 failed with "Question 0 of 10" and "Pass mark 90%", test 9 skipped) until B-45 is fixed. DECIDED 14 Oct (ENG). | ENG | B-45 |
+| 12 | Faculty stubs replaced by honest panels; the real faculty queue and assessor-assignment UI are post-demo. DECIDED 15 Oct (ENG, with AG). | ENG with AG |  |
+| 13 | Release freeze Thu 15 Oct 21:00 IST; no further release unless the AG visual check finds a demo-blocking defect. DECIDED 15 Oct (AG). | AG |  |
 
 # 8. Risk register
 
@@ -368,11 +384,15 @@ EXECUTED 11 Oct
 | P-ENG05-REL0 digest | 14 Oct 2026: api image 371 MB, frontend image 1.07 GB; local build and run checks (names only). |
 | P-ENG05-REL1, DIAG1, REL1b, DNS1, DNS2 digests | 14 Oct 2026: names only (REL1 api rolled back, failure pre-existing; REL1b api v18, frontend v19; DNS1 frontend v20, www.learn cert and redirect). |
 | Rollback targets 14 Oct 2026 | api image deployment-01M4V0DRRYJ6XZP21SM5ER1CV7 (also the pre-org image); frontend v19 image deployment-01M4XCM0E8SEJVF9478XW7ZDHR; pre-org frontend image deployment-01M4V2M1EDBTDAN28X3NAQXQT8. |
+| P-ENG05-DIAG1, H2, F4, H2B1, AUD1, B6, F5, F6, REL2 digests | 15 Oct 2026: names only (H2: org flow proven by AG screenshots). |
+| Releases 15 Oct 2026 | api v19 3b4c93b image deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE; frontend v22 bc3f5eb image deployment-01M4Y83HPRZPPV56AKSYB16ZRM. |
+| Rollback targets 15 Oct 2026 | api v18 image deployment-01M4XCBGYY0V2E9JN7H87HVDB6; frontend v21 image deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5. |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-15 | v1.11: added B-47 to B-58 and C-21, C-22 (org console and admin hardening findings); B-40 -> DONE (sponsored learner reaches a lesson through the real route, proven on production); B-28 note; open decisions 12 and 13; evidence rows for the P-ENG05-DIAG1 / H2 / F4 / H2B1 / AUD1 / B6 / F5 / F6 / REL2 digests, the 15 Oct releases and rollback targets. Counts recomputed. |
 | 2026-10-14 | v1.10: C-02 to C-06 -> REVIEW and B-41 -> DONE (deployed to production 14 Oct); B-40 production-proven note; added B-45 and B-46; open decision 11 (differential hosted e2e gate); evidence rows for the P-ENG05-REL1/DIAG1/REL1b/DNS1/DNS2 digests and rollback targets. Counts recomputed. |
 | 2026-10-14 | v1.9: B-43 -> DONE (F3 premise not reproduced); open decision 10 (demo moved to 16 Oct; REL1 daylight-rule waiver; pilot; QA robot password rotated; SMTP via Resend); H-11 note; P-ENG05-REL0 evidence row. Counts recomputed. |
 | 2026-10-14 | v1.8: C-02 to C-06 and B-41 -> LOCAL; B-40 note (production grant present; local-database drift); added B-43 and B-44; evidence rows for the production restore point and the P-ENG05-B5/B5b/B5c/F2 digests. Counts recomputed. |
@@ -400,25 +420,25 @@ EXECUTED 11 Oct
 | Status | Tasks |
 |---|---|
 | NOT STARTED | 76 |
-| OPEN | 25 |
+| OPEN | 34 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 1 |
 | IN PROGRESS | 13 |
 | WAITING | 3 |
-| DONE | 23 |
-| REVIEW | 8 |
-| **Total** | **159** |
+| DONE | 26 |
+| REVIEW | 10 |
+| **Total** | **173** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 109 | 15 | 17 | 56 | 21 |
+| Engineering | 123 | 18 | 19 | 56 | 30 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **159** | **23** | **22** | **76** | **38** |
+| **Total** | **173** | **26** | **24** | **76** | **47** |
