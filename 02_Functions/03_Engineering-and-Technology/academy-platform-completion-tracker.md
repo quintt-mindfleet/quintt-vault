@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.11
+version: v1.12
 last_updated: 2026-10-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Thu 15 Oct 2026, 04:27 IST.**
+**Status as of: Thu 15 Oct 2026, 04:48 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -35,7 +35,7 @@ This tracker and [[academy-platform-engineering-handoff]] are the only two Acade
 
 | Milestone | Meaning | Done when | State |
 |---|---|---|---|
-| **M1 Demo** | Institution flow works in production | Org admin creates roster; student and staff claim and learn; admin sees honest activity and mastery columns; TNSDC and a college can both be shown it | Hosted E2E 13 Oct: one learner completed all 25 lessons through the assessment engine to a certificate issued on viva pass, verified publicly (api v15, frontend v18; fixes sit on unmerged branches, see B-25). Item pools live (375 items). Institutional features are NOT built beyond the schema (C-01): roster, claim, org console and org reports are C-02 to C-06, NOT STARTED. |
+| **M1 Demo** | Institution flow works in production | Org admin creates roster; student and staff claim and learn; admin sees honest activity and mastery columns; TNSDC and a college can both be shown it | Hosted E2E 13 Oct: one learner completed all 25 lessons through the assessment engine to a certificate issued on viva pass, verified publicly (api v15, frontend v18; fixes sit on unmerged branches, see B-25). Item pools live (375 items). Institutional features (roster, claim, org console, org report, platform overview, dashboards) are built and deployed to production (15 Oct: api v19, frontend v22). The org flow is proven on production for one organisation and one claimed learner; revoke, an org_admin claim, a second-organisation cross-check and the admin report view are not yet run (C-23). |
 | **M2 Pilot** | Safe for real learners at cohort scale | Sections B to G complete; load, backup, consent and email proven; paid plans active | Not reached |
 | **M3 Complete** | Whole portfolio on the platform | Section I complete | Not reached |
 | **Walk-in fallback** | A college can start before M1 | H-10 runbook and report script ready | Not started (needs A7 deployed to be honest) |
@@ -125,9 +125,9 @@ EXECUTED 11 Oct
 | B-03 | A2/A2b/H1 deployed: tutor fails closed (503); retrieval scoped to `agent_scope='tutor'` | ENG | Engineering | DONE | api 3695e6f; tutor f3c5334, 3a472ff, e1f86da; fe eeb65f4; four failure modes covered; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
 | B-04 | A7/A7b/A7c deployed: client cannot set completed/score/mastery; DB trigger blocks direct writes; 12 rows marked `legacy_unverified`; auto-issue off | ENG | Engineering | DONE | api a7d2dd0, 8e3a8bf; platform 018ab60 (0055), e587d4e (A7c); api suite 116 passed; A7d b99623a (default forbidden; suite 117 passed); A7e fe 313cd18; A7f fe 343fa99; Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0055 applied via platform-deploy run 38150697375; 12 rows legacy_unverified. |
 | B-05 | D2 `/health` stamps the commit SHA | ENG | Engineering | DONE | D2 a39b563 on hotfix/d2-version-stamp (stacked on A1), pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. Live behaviour not individually probed by the robot. |
-| B-05b | A9 deploy traceability | ENG | Engineering | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 12 Oct: production now recorded: api v11 d29eec5 (stamped by hand; /health shows it), frontend v14 built from 1f73ae0 (main d56646b, script-only drift), tutor v12 12cb74f. Frontend and tutor still carry no stamp. See B-15. |
+| B-05b | A9 deploy traceability | ENG | Engineering | NOT STARTED | frontend and API Fly images carry no SHA label; prod SHAs unrecorded; frontend main restored to 1c26940 on 11 Oct; prod API v5 most plausibly b2ac379 12 Oct: production now recorded: api v11 d29eec5 (stamped by hand; /health shows it), frontend v14 built from 1f73ae0 (main d56646b, script-only drift), tutor v12 12cb74f. Frontend and tutor still carry no stamp. See B-15. 15 Oct: api /health sha is stamped on every deploy via --build-arg GIT_SHA (v19 shows 3b4c93b); still a hand-typed argument; the frontend is unstamped. |
 | B-06 | Certificates ever issued reported | ENG | Engineering | DONE | 0 ever issued |
-| B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | Engineering | NOT STARTED | Strings not yet posted |
+| B-07 | D19 sweep: public Academy page, checkout, emails (strings reported, then approved edits) | ENG | Engineering | NOT STARTED | Strings not yet posted PHASE: PILOT-GATE. |
 | B-08 | Post-deploy verification for each item on production | ENG | Engineering | IN PROGRESS | Hosted smoke 10/10 after deploys; coupon 422 and tutor fail-closed not individually probed. 13 Oct: full-programme hosted E2E (section 9). |
 | B-09 | CI fix for api PR #1 (`fix/ci-org-ref`) | ENG | Engineering | REVIEW | Root cause is PAT_TOKEN access (see B-11), not code. |
 | B-10 | Three-branch merge check (`env.ts`) | ENG | Engineering | DONE | M0b on origin/main 2985916: only env.ts conflicts; GIT_SHA, COUPON_MAX_PERCENT, CLIENT_COMPLETION_MODE, CERT_AUTO_ISSUE each kept once; tsc ok |
@@ -135,7 +135,7 @@ EXECUTED 11 Oct
 | B-12 | Old `/formative` route returns questions | ENG | Engineering | DONE | Finding 11 Oct 12 Oct: removed in api #6 (d29eec5, v11). Hosted: GET /formative 404; non-UUID /items 400 INVALID_LESSON_ID. Evidence in section 9. |
 | B-13 | Frontend repo has no CI workflow and no lint script (typecheck and build run by hand; hosted smoke and the stub-render script are manual) | ENG | Engineering | NOT STARTED | Finding 12 Oct |
 | B-14 | Frontend Dockerfile uses `pnpm@latest` and an unpinned Node via corepack; `pnpm.onlyBuiltDependencies` in package.json is ignored by current pnpm (warning on every run). Pin versions and move the setting | ENG | Engineering | NOT STARTED | Finding 12 Oct |
-| B-15 | Deploy stamping: `/health` sha depends on a hand-typed `--build-arg GIT_SHA`; omitted on the 11 Oct api deploy (sha "unknown") and empty on the 12 Oct deploy (release v10); frontend and tutor carry no stamp; the smoke suite's default EXPECT_API_SHA is stale (4826c9c). Replace with one deploy script per app that stamps, deploys, then asserts /health | ENG | Engineering | NOT STARTED | Finding 12 Oct; extends B-05b 13 Oct: api v15 and frontend v18 deployed with fly deploy --local-only; image IDs in section 9; the frontend still carries no stamp. |
+| B-15 | Deploy stamping: `/health` sha depends on a hand-typed `--build-arg GIT_SHA`; omitted on the 11 Oct api deploy (sha "unknown") and empty on the 12 Oct deploy (release v10); frontend and tutor carry no stamp; the smoke suite's default EXPECT_API_SHA is stale (4826c9c). Replace with one deploy script per app that stamps, deploys, then asserts /health | ENG | Engineering | NOT STARTED | Finding 12 Oct; extends B-05b 13 Oct: api v15 and frontend v18 deployed with fly deploy --local-only; image IDs in section 9; the frontend still carries no stamp. 15 Oct: api /health sha is stamped on every deploy via --build-arg GIT_SHA (v19 shows 3b4c93b); still a hand-typed argument; the frontend is unstamped. |
 | B-16 | `scripts/run-newman.ts` (api) fails on repo paths with spaces (unquoted) and names a reporter that does not exist (`html`); the postman report was regenerated by running newman directly | ENG | Engineering | NOT STARTED | Finding 12 Oct |
 | B-17 | Commit-label collision: the label `B-11` appears on unrelated commits. List the commits, record the mapping here, and stop reusing tracker IDs as commit labels for other work | ENG | Engineering | NOT STARTED | Finding 12 Oct |
 | B-18 | Api code hygiene: `CertificateService` comment still says 0.95 (code uses the 0.90 gate); lint `any` warnings; openapi and postman collection drift | ENG | Engineering | NOT STARTED | Finding 12 Oct |
@@ -145,16 +145,16 @@ EXECUTED 11 Oct
 | B-22 | Production-only columns and closers exist out of band (not created by committed migrations) | ENG | Engineering | OPEN | Carried from the E-09 close-out, 13 Oct. ENG to restate the exact objects. |
 | B-23 | Out-of-band edit process: how a production change made outside a migration is recorded and reconciled | ENG | Engineering | OPEN | Carried from the E-09 close-out. Rule meanwhile: every production change gets a migration or a tracker row. |
 | B-24 | Intermittent lesson 404 on the learner lesson page | ENG | Engineering | OPEN | Carried from the E-09 close-out; cause not found. Not reproduced: the 13 Oct E2E drove the API, not lesson pages. 12 loads of S01/S04 all 200, not reproduced. |
-| B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | REVIEW | Draft PRs 13 Oct: api #7 (fix/certificate-name-and-title at 3221a12, 5 commits), frontend #10 (at 531a645, 4 commits), platform #12 (feat/items-tier1-reconcile at 3ac1053). Platform main fast-forwarded to 1d10c56 (CI success, run 38435404732). Main of api and frontend lacks the fixes: do not deploy either from main. Merge after the 15 Oct demo. |
+| B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | REVIEW | Draft PRs 13 Oct: api #7 (fix/certificate-name-and-title at 3221a12, 5 commits), frontend #10 (at 531a645, 4 commits), platform #12 (feat/items-tier1-reconcile at 3ac1053). Platform main fast-forwarded to 1d10c56 (CI success, run 38435404732). Main of api and frontend lacks the fixes: do not deploy either from main. Merge after the 15 Oct demo. PHASE: PILOT-GATE. |
 | B-26 | Rubric model: the capstone gate needs exactly one rubric per tenant; migration 0088 (a second rubric) must not be applied | ENG | Engineering | OPEN | Production rubric count verified 1 on 13 Oct. 0088 is on platform main but unapplied. Decide the model (open decision 7) and guard it before any deploy dispatch. |
-| B-27 | Read the production migration ledger, reconcile with 0080-0098 on disk, add a pre-flight to platform-deploy | ENG | Engineering | OPEN | platform-deploy is dispatch-only with confirm=DEPLOY; it ran twice on 12 Oct (one success, one failure). Query: select version from supabase_migrations.schema_migrations where version >= '0070' order by version. Not yet read. RULE: nobody dispatches before the 15 Oct demo. 13 Oct 23:30: ledger read: highest recorded version is 0061; nothing from 0062 to 0098 is recorded (unrecorded does not prove unapplied). The platform-deploy workflow (id 362226081) was disabled manually as a mechanical guard; re-enable only after reconcile. |
-| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. 15 Oct: profile returns one merged name field and name_present true for the H2 learner; REQUIRE_PROFILE_NAMES still unset on production; stays OPEN. |
+| B-27 | Read the production migration ledger, reconcile with 0080-0098 on disk, add a pre-flight to platform-deploy | ENG | Engineering | OPEN | platform-deploy is dispatch-only with confirm=DEPLOY; it ran twice on 12 Oct (one success, one failure). Query: select version from supabase_migrations.schema_migrations where version >= '0070' order by version. Not yet read. RULE: nobody dispatches before the 15 Oct demo. 13 Oct 23:30: ledger read: highest recorded version is 0061; nothing from 0062 to 0098 is recorded (unrecorded does not prove unapplied). The platform-deploy workflow (id 362226081) was disabled manually as a mechanical guard; re-enable only after reconcile. PHASE: PILOT-GATE. |
+| B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. 15 Oct: profile returns one merged name field and name_present true for the H2 learner; REQUIRE_PROFILE_NAMES still unset on production; stays OPEN. PHASE: PILOT-GATE. |
 | B-29 | Exercise the admin routes provision-access and assign-assessor (the 13 Oct E2E used SQL instead) | ENG | Engineering | OPEN | Hosted E2E assigned the assessor and provisioned access by SQL. |
 | B-30 | Demo data in production: inventory and clean-up plan after 15 Oct | ENG | Engineering | NOT STARTED | Demo learner and assessor (@quintt-demo.test) in tenant 33333333-3333-4333-8333-333333333333, with enrollment, capstone, viva request and certificate 5042213BF63E. Credentials only in AG's local file. Do not delete before the rehearsal is final. An orphan state from the first E2E run may exist. |
 | B-31 | Items repo validator md5 gate fails on S09 and S10 until the 0098 changes are synced into the items _src, the Tier 1 S10 item jsonl and the manifest | ENG | Engineering | OPEN | Branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12). Fix before that PR merges. |
 | B-32 | Desktop document width 1712 vs 1440 viewport on lesson and certificate pages | ENG | Engineering | OPEN | Mitigation hypothesis: browser zoom 80%. No deploy before the demo. |
 | B-33 | Client PATCH in_progress on completed lessons returns 422 | ENG | Engineering | NOT STARTED | Low. 12 console 422s on PATCH /v1/progress for completed lessons (harmless). |
-| B-34 | Retire metabase_ro: login enabled, no expiry, cross-tenant SELECT on audit_log, chunks, system_errors; no Metabase app on Fly; password holder unknown | ENG | Engineering | OPEN | P-ENG05-M1: 0 connections. Plan: NOLOGIN and revoke the 3 base-table grants in daylight after an F-09 dump (packet S1). Closes before the first institutional roster. Scheduled for a daylight window after 15 Oct. |
+| B-34 | Retire metabase_ro: login enabled, no expiry, cross-tenant SELECT on audit_log, chunks, system_errors; no Metabase app on Fly; password holder unknown | ENG | Engineering | OPEN | P-ENG05-M1: 0 connections. Plan: NOLOGIN and revoke the 3 base-table grants in daylight after an F-09 dump (packet S1). Closes before the first institutional roster. Scheduled for a daylight window after 15 Oct. PHASE: PILOT-GATE. |
 | B-35 | quintuple_command_ro is loginless with 0 grants (spec section 10 wiring 0 of 2) | ENG | Engineering | DEFERRED | Not needed under Model A. Revisit only if Model B is triggered. |
 | B-36 | assessment_draws: nullable tenant_id, RLS on, 0 policies | ENG | Engineering | OPEN | Low. Decide intended access, add NOT NULL or policy. |
 | B-37 | Every new org route or function checks org membership in code and ships a negative cross-org test (22 service-role sites bypass RLS) | ENG | Engineering | OPEN | Standing acceptance criterion for C-02 to C-06. |
@@ -168,7 +168,7 @@ EXECUTED 11 Oct
 | B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | OPEN | |
 | B-46 | academy.quintt.co.in CNAMEs to Fly app edu-os-frontend, not in the Academy Fly account; connections reset; possible dangling CNAME and takeover risk (hypothesis); owner to confirm or delete the record in Wix. | ENG | Engineering | OPEN | |
 | B-47 | Platform admin could not open the /org console (members only). | ENG | Engineering | DONE | F4 (frontend 44f410b, release v21). |
-| B-48 | Roster parser rejects "Student" (case-sensitive). Make it trim and lowercase, accept common variants (Org Admin, org-admin), flag only unreadable rows. | ENG | Engineering | OPEN | post-demo. |
+| B-48 | Roster parser rejects "Student" (case-sensitive). Make it trim and lowercase, accept common variants (Org Admin, org-admin), flag only unreadable rows. | ENG | Engineering | OPEN | post-demo. PHASE: PILOT-GATE. |
 | B-49 | Org console Overview says dates are not shown; the detail route now exists but is not wired. | ENG | Engineering | OPEN | low. |
 | B-50 | Sponsored banner missing on repeat visits (already_claimed unhandled). | ENG | Engineering | DONE | REL2 (frontend v22). |
 | B-51 | Dashboard fires POST /v1/orgs/claim on every render, including for B2C learners (idempotent). | ENG | Engineering | OPEN | low. |
@@ -176,7 +176,7 @@ EXECUTED 11 Oct
 | B-53 | Faculty dashboard and review page were prototype stubs (fake learners, hardcoded KPIs, Submit with no handler). Replaced by honest panels in REL2. A real queue needs a NEW api route. | ENG | Engineering | OPEN |  |
 | B-54 | Students admin page: no completion or certificate columns, no pagination. | ENG | Engineering | OPEN |  |
 | B-55 | Analytics and Ops: all metrics global, none per organisation; Capacity block hardcoded unavailable. Four admin routes returned 500 on the LOCAL database (grant drift); production unverified. | ENG | Engineering | OPEN |  |
-| B-56 | Consent: purpose org_reporting absent; no claim-time disclosure; org_progress_report shows progress to the institution with no consent gate. Gates any real roster. | ENG | Engineering | OPEN |  |
+| B-56 | Consent: purpose org_reporting absent; no claim-time disclosure; org_progress_report shows progress to the institution with no consent gate. Gates any real roster. | ENG | Engineering | OPEN | PHASE: PILOT-GATE. |
 | B-57 | org_progress_report.activity_pct is hardcoded NULL; the on-screen Activity column was removed. | ENG | Engineering | OPEN | low. |
 | B-58 | /v1/admin/overview calls the org report once per organisation (cap 200). Replace with one aggregate query before many orgs exist. | ENG | Engineering | OPEN | low. |
 
@@ -186,11 +186,11 @@ EXECUTED 11 Oct
 |---|---|---|---|---|---|
 | C-00 | O2 and O4 API contracts committed; frontend builds against a mock | ENG | Engineering | LOCAL | api 5808bbd and 29930cd (130 tests, tsc ok); fe 1b62fee and 9dbad30 (tsc ok); loose request rows, strict row validator, fractions 0..1; pushed. |
 | C-01 | O1 schema (migration 0056): organisations, org_members, roles, RLS, SECURITY DEFINER functions, `sponsored` entitlement, seat cap row lock | ENG | Engineering | DONE | platform 6a8d121, cf2481c, e23957d; 12 pass and 1 skipped on PG 15 and 17.6.1.178; viva must be pass for Tier 2; D22 snapshot test pending; pushed. Commits proven ancestors of the deployed mains on 11 Oct 2026 (api 4826c9c v8, tutor 12cb74f v12, frontend ff2f196 v12, platform 7076f8b); hosted smoke 10/10. 0056 applied in the same run; org tables RLS on. |
-| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | Engineering | REVIEW | roster preview/commit built; api d7ed371, a7318f1, dfe3f8a on feat/org-roster-foundation; not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). |
-| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | Engineering | REVIEW | claim route, name capture behind REQUIRE_PROFILE_NAMES (default off), nameless-certificate guard, sponsored enrollment suspend on revoke; api 07914c5, abc56f4, c1b32fa, 173b467; not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). |
-| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | Engineering | REVIEW | /orgs/me, org report and CSV, admin org list, org detail, FE contract fixes; api 3608bcd, 19f7564, 8033818, 73bd2e4, a725be6, 84ccf02, c4ad373 (285 tests passing, 0 skipped, serial); not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). |
-| C-05 | F1 `/org` console | ENG | Engineering | REVIEW | /org console and /admin/orgs; frontend feat/org-frontend 37d07a4 through f7bbf00 plus 38b9676 (CSV formula neutralisation); F2 real-stack run 29/29 passed locally; not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). |
-| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | Engineering | REVIEW | /org console and /admin/orgs; frontend feat/org-frontend 37d07a4 through f7bbf00 plus 38b9676 (CSV formula neutralisation); F2 real-stack run 29/29 passed locally; not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). |
+| C-02 | O2 org admin API; roster preview and commit (CSV); 18+ attestation (D26) | ENG | Engineering | DONE | 15 Oct 2026: roster preview and commit run in production through the /org console as platform admin, 18+ attestation required; audit rows ORG ROSTER COMMITTED visible on Analytics and Ops (AG screenshots). api c4ad373, then 3b4c93b (v19). Parser case sensitivity: B-48. |
+| C-03 | O3 `POST /v1/orgs/claim`, auto-claim on verified email | ENG | Engineering | DONE | 15 Oct 2026: a real sign-up with a verified email claimed its seat (audit ORG SEAT CLAIMED); sponsored access with no checkout (H2B1: lesson 200 vs unsponsored 402). Name enforcement flag REQUIRE_PROFILE_NAMES still unset (B-28). |
+| C-04 | O4 org-scoped endpoints and report (activity % and mastery % separate), CSV | ENG | Engineering | REVIEW | /orgs/me, org report and CSV, admin org list, org detail, FE contract fixes; api 3608bcd, 19f7564, 8033818, 73bd2e4, a725be6, 84ccf02, c4ad373 (285 tests passing, 0 skipped, serial); not deployed. Deployed to production 14 Oct 2026: api release v18 (c4ad373), frontend release v20 (7b5b642 on feat/org-frontend). Hosted org flow not yet proven (packet H2). 15 Oct: /orgs/me proven; the student gets 403 on the report; the admin Report tab and CSV have not been viewed on production (C-23). |
+| C-05 | F1 `/org` console | ENG | Engineering | DONE | 15 Oct 2026: /org console opens for the platform admin with an organisation selector; Overview shows 1 of 2 seats, 1 claimed (AG screenshot). Frontend v22. Report tab and revoke not yet run on production (C-23). |
+| C-06 | F2 `/admin/orgs`; "Sponsored by" banner | ENG | Engineering | DONE | 15 Oct 2026: /admin/orgs create and list proven on production (AG screenshot); the Sponsored by banner is present for the claimed learner on every visit (REL2, B-50). |
 | C-07 | Staff track tagged `staff` | ENG | Engineering | NOT STARTED | |
 | C-08 | C6 coordinator role | ENG | Engineering | NOT STARTED | |
 | C-09 | Cohorts with `programmes` lookup seeded `ai_governance` | ENG | Engineering | NOT STARTED | |
@@ -207,14 +207,15 @@ EXECUTED 11 Oct
 | C-20 | viva recording capture, consent, retention (scope unknown: how vivas run today is not recorded) | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 | C-21 | Org dashboard: learning_status, status and tier counts, stalled list, status chips, filters | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending. |
 | C-22 | Platform overview /admin/overview | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending. |
+| C-23 | Org flow close-out on production: revoke frees the seat and withdraws access; an org_admin claim; a second organisation and a cross-organisation check for an org_admin; the admin report and CSV viewed | ENG | Engineering | OPEN | PHASE: PILOT-GATE. Evidence: none yet. |
 
 ## D. Completion, mastery, certificates (ENG, AG as SME)
 
 | ID | Task and done-when | Lane | Domain | Status | Evidence / note |
 |---|---|---|---|---|---|
-| D-01 | A8 `lesson_activity_responses`, RLS, server attestation events (migration 0057) | ENG | Engineering | NOT STARTED | Migration number moved: 0057 is now item_bank_integrity; this scope becomes 0058+. |
-| D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | Engineering | NOT STARTED | |
-| D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | Engineering | NOT STARTED | Finding: UI never showed `gate_met` |
+| D-01 | A8 `lesson_activity_responses`, RLS, server attestation events (migration 0057) | ENG | Engineering | NOT STARTED | Migration number moved: 0057 is now item_bank_integrity; this scope becomes 0058+. 15 Oct: status uncertain; possibly superseded by the assessment-engine completion path (completion_source=server, E-09 and E-10). ENG to restate scope or close. |
+| D-02 | `lesson_completion(user, lesson)` implements D15 | ENG | Engineering | NOT STARTED | 15 Oct: status uncertain; possibly superseded by the assessment-engine completion path (completion_source=server, E-09 and E-10). ENG to restate scope or close. |
+| D-03 | F3 honest UI states; "Mastery recorded" only when `gate_met` | ENG | Engineering | NOT STARTED | Finding: UI never showed `gate_met` 15 Oct: status uncertain; possibly superseded by the assessment-engine completion path (completion_source=server, E-09 and E-10). ENG to restate scope or close. |
 | D-04 | Item pipeline: schema, loader, `assessment_items`, keys hidden from learners | ENG | Engineering | IN PROGRESS | schema + keys hidden from learners LIVE in prod via 0057 (platform-deploy run 38150697375; approved-only select, no authenticated writes). Loader/import pending. W1 75 drafted (7076f8b), W2 in progress. 13 Oct: items live for all 25 lessons (hosted E2E drew and scored 10-item attempts on every lesson). Loader migrations on disk 0080-0098; the production migration ledger is NOT yet read (B-27), so how each load was applied is unevidenced. D-06 gate status unconfirmed (open decision 6). |
 | D-05 | Item content: coverage matrix; extract from vault; draft missing items to pool of at least 15 per lesson; Tier 1 first | ENG + VAULT | Vault | IN PROGRESS | D24; Tier 1 S01–S10 drafted and validated (150 items, 0 rejects); items validator batch t1-w1 + t1-w2; academy-platform PR #6 merged (a30e907); blind-solve pass S01–S10; remaining: pool load into DB, coverage matrix, AG SME review (D-06) 13 Oct: pools of 15 per lesson now exist for Tier 1 (150) and Tier 2 (225: S01-S06 90, S07-S09 45, S10-S15 90) on branch feat/items-tier1-reconcile at 3ac1053 (platform PR #12, draft). Tier 2 SME review status unconfirmed. Coverage matrix not recorded. |
 | D-06 | SME review of every item (AG) | AG | Founder | IN PROGRESS | AG reviewed and signed off all 150 on 11 Oct; independent construction audit by Brain in progress; import gated on the audit, not on further AG review. 13 Oct: completion of the independent construction audit is not evidenced in the vault, yet items are live in production. AG to state whether it completed (open decision 6). 14 Oct AG: all 25 lessons personally verified; independent audit of the 150 Tier 1 items and review of the 225 Tier 2 items not stated. Status unchanged. |
@@ -249,14 +250,14 @@ EXECUTED 11 Oct
 
 | ID | Task and done-when | Lane | Domain | Status | Evidence / note |
 |---|---|---|---|---|---|
-| F-01 | A4 per-user rate limits (cohort of target size does not trip) | ENG | Engineering | NOT STARTED | 100 req/min per tenant still caps a cohort at about 1.7 req/s |
+| F-01 | A4 per-user rate limits (cohort of target size does not trip) | ENG | Engineering | NOT STARTED | 100 req/min per tenant still caps a cohort at about 1.7 req/s PHASE: PILOT-GATE. |
 | F-02 | L1 load test with corrected k6 reading; publish max safe cohort on current plan | ENG | Engineering | NOT STARTED | |
-| F-03 | B1 backup and restore drill | ENG | Engineering | NOT STARTED | Needs Pro for managed backups; logical dumps meanwhile |
-| F-04 | B3 health checks and B4 alerting to AG's phone | ENG | Engineering | NOT STARTED | |
+| F-03 | B1 backup and restore drill | ENG | Engineering | NOT STARTED | Needs Pro for managed backups; logical dumps meanwhile PHASE: PILOT-GATE. |
+| F-04 | B3 health checks and B4 alerting to AG's phone | ENG | Engineering | NOT STARTED | PHASE: PILOT-GATE. |
 | F-05 | HARD security checklist | ENG | Engineering | NOT STARTED | |
-| F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | Engineering | NOT STARTED | |
+| F-06 | E1 auth email deliverability and DKIM for `quintt.co.in` | ENG | Engineering | NOT STARTED | 14 Oct AG: Supabase custom SMTP via Resend is on (sender noreply@quintt.co.in); verification and recovery emails delivered; SPF and DKIM state not recorded. PHASE: PILOT-GATE. |
 | F-07 | Fly sizing and autoscale | ENG | Engineering | NOT STARTED | |
-| F-08 | Deploy/rollback/incident runbook | ENG | Engineering | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. 13 Oct: current api v15 (image deployment-01M4V0DRRYJ6XZP21SM5ER1CV7), frontend v18 (image deployment-01M4V2M1EDBTDAN28X3NAQXQT8); rollback targets frontend v17 (image deployment-01M4V1RZJP4SMC98YDVBGVPQF2) and api v14. |
+| F-08 | Deploy/rollback/incident runbook | ENG | Engineering | NOT STARTED | Rollback targets captured 2026-10-11 (Fly timestamps UTC), Personal org, region sin: frontend quintt-academy-academy-frontend v9, Sep 28 11:53, tag deployment-01M3KXRF0042AGRG9JWYX4Q2F9, digest sha256:c102700ccd78667c9930d764de39f5215d7a699b9d80e8f3f9b6dd6798647508; api quintt-academy-academy-api v5, Sep 28 11:37, tag deployment-01M3KWTM6C0A2RMQBDZ2PZSADH, digest sha256:3a6cf78c5c3793343a6593edbc00a24c95eab6aaede71ad17cb9f45c426a584b; tutor quintt-academy-academy-tutor v10, Sep 24 15:47, tag deployment-01M357BX8Y8FN8BDSREV3104YA, digest sha256:3a2187087ff877a1d9946682c9898795aeed527f10236f71a4d514d89ad4ae84. Images carry no SHA labels (see B-05b). Rollback not yet drilled. 13 Oct: current api v15 (image deployment-01M4V0DRRYJ6XZP21SM5ER1CV7), frontend v18 (image deployment-01M4V2M1EDBTDAN28X3NAQXQT8); rollback targets frontend v17 (image deployment-01M4V1RZJP4SMC98YDVBGVPQF2) and api v14. Current rollback targets are in section 9 (15 Oct): api v18, frontend v21. |
 | F-09 | D22 dump procedure before every migration | ENG | Engineering | IN PROGRESS | Procedure run twice (dumps #1, #2); restore unproven, see F-03. |
 | F-10 | D30 cost guardrails: tutor caps, token logging, weekly cost report | ENG | Engineering | NOT STARTED | |
 | F-11 | Hosted robot checks (Playwright e2e:hosted, 10 tests) against production | ENG | Engineering | DONE | frontend PR #5 badf8ea, 10/10 passing. |
@@ -265,7 +266,7 @@ EXECUTED 11 Oct
 
 | ID | Task and done-when | Lane | Domain | Status | Evidence / note |
 |---|---|---|---|---|---|
-| G-01 | P1 consent capture; 18+ confirmation at signup | ENG | Engineering | NOT STARTED | |
+| G-01 | P1 consent capture; 18+ confirmation at signup | ENG | Engineering | NOT STARTED | 15 Oct: the roster 18+ attestation exists (C-02); signup-time 18+ confirmation and consent capture are not evidenced. PHASE: PILOT-GATE. |
 | G-02 | B7 processor register incl. AWS DPA note; privacy notice lists all processors | STRAT + ENG | Legal | NOT STARTED | |
 | G-03 | V-11 embeddings path verified | ENG | Engineering | NOT STARTED | |
 | G-04 | B2C enrollment agreement and checkout terms (V-12) | ENG + STRAT | Legal | NOT STARTED | |
@@ -392,6 +393,7 @@ EXECUTED 11 Oct
 
 | Date | Change |
 |---|---|
+| 2026-10-15 | v1.12 re-baseline: Institutional core C-02, C-03, C-05, C-06 -> DONE (org flow proven on production) and C-04 note; M1 milestone state rewritten; PILOT-GATE phase introduced (section 12, 13 rows, 0 DONE); new C-23 close-out row; notes on F-08, B-05b, B-15, F-06, G-01, D-01 to D-03. Counts recomputed. |
 | 2026-10-15 | v1.11: added B-47 to B-58 and C-21, C-22 (org console and admin hardening findings); B-40 -> DONE (sponsored learner reaches a lesson through the real route, proven on production); B-28 note; open decisions 12 and 13; evidence rows for the P-ENG05-DIAG1 / H2 / F4 / H2B1 / AUD1 / B6 / F5 / F6 / REL2 digests, the 15 Oct releases and rollback targets. Counts recomputed. |
 | 2026-10-14 | v1.10: C-02 to C-06 -> REVIEW and B-41 -> DONE (deployed to production 14 Oct); B-40 production-proven note; added B-45 and B-46; open decision 11 (differential hosted e2e gate); evidence rows for the P-ENG05-REL1/DIAG1/REL1b/DNS1/DNS2 digests and rollback targets. Counts recomputed. |
 | 2026-10-14 | v1.9: B-43 -> DONE (F3 premise not reproduced); open decision 10 (demo moved to 16 Oct; REL1 daylight-rule waiver; pilot; QA robot password rotated; SMTP via Resend); H-11 note; P-ENG05-REL0 evidence row. Counts recomputed. |
@@ -420,25 +422,34 @@ EXECUTED 11 Oct
 | Status | Tasks |
 |---|---|
 | NOT STARTED | 76 |
-| OPEN | 34 |
+| OPEN | 35 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 1 |
 | IN PROGRESS | 13 |
 | WAITING | 3 |
-| DONE | 26 |
-| REVIEW | 10 |
-| **Total** | **173** |
+| DONE | 30 |
+| REVIEW | 6 |
+| **Total** | **174** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 123 | 18 | 19 | 56 | 30 |
+| Engineering | 124 | 22 | 15 | 56 | 31 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **173** | **26** | **24** | **76** | **47** |
+| **Total** | **174** | **30** | **20** | **76** | **48** |
+
+# 12. Phases
+
+PILOT-GATE = must be DONE before the first real institutional roster.
+
+- PILOT-GATE rows (13): B-07, B-25, B-27, B-28, B-34, B-48, B-56, C-23, F-01, F-03, F-04, F-06, G-01; DONE 0 as of 15 Oct 2026.
+- Every other row is POST-PILOT (scale, quality, assessor governance, invites) or M3 (section I).
+
+- Update the PILOT-GATE count line with each batch.
