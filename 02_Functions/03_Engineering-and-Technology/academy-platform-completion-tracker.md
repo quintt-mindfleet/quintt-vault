@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.8
+version: v1.9
 last_updated: 2026-10-14
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Wed 14 Oct 2026, 17:16 IST.**
+**Status as of: Wed 14 Oct 2026, 19:13 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -163,7 +163,7 @@ EXECUTED 11 Oct
 | B-40 | authenticated lacks SELECT on module_access_policies on the LOCAL stack (GET /v1/lessons/:id 500s). Verify the production grant; a sponsored learner reaching a lesson through the real route must be proven on hosted | ENG | Engineering | OPEN | production HAS the SELECT grant on module_access_policies (P-ENG05-B4 STEP-0); the 500 is local-database drift only; lower to low priority; hosted run must still prove a sponsored learner reaching a lesson through the real route. |
 | B-41 | roster-batch statements lacked tenant_id/org_id predicates (setRosterBatchResult by id only). Fix in P-ENG05-B4 | ENG | Engineering | LOCAL | roster-batch statements scoped by tenant_id and org_id (api 3608bcd). |
 | B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
-| B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | OPEN | packet F3 pending. |
+| B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | DONE | 14 Oct F3: premise not reproduced; all org and admin pages measure 390 at phone, equal to the B2C baseline; desktop overflow is the shared shell (B-32), unchanged. |
 | B-44 | api test suite is flaky in default parallel mode: per-file DB probes skip suites or fail under connection load; serial runs are stable (285 passed) | ENG | Engineering | OPEN | low. |
 
 ## C. Institutional core (ENG)
@@ -271,7 +271,7 @@ EXECUTED 11 Oct
 | H-08 | Sponsor reporting template and learner ID format | STRAT | Strategy | NOT STARTED | |
 | H-09 | TNSDC correction note (model, compute region, 90% gate) | STRAT + AG | GTM | OPEN | Draft delivered 11 Oct; send with Monday follow-up |
 | H-10 | Walk-in fallback runbook and report script (D25) | ENG | Engineering | NOT STARTED | Unblocked: A7 deployed. |
-| H-11 | TNSDC demo Thu 15 Oct 2026: rehearsal runbook, demo accounts ready, rollback path known | ENG + AG | GTM | IN PROGRESS | Production api v15 and frontend v18. Rollback: frontend v17, api v14. Demo accounts in B-30. 13 Oct: runbook written, rehearsal pending AG. |
+| H-11 | TNSDC demo Thu 15 Oct 2026: rehearsal runbook, demo accounts ready, rollback path known | ENG + AG | GTM | IN PROGRESS | Production api v15 and frontend v18. Rollback: frontend v17, api v14. Demo accounts in B-30. 13 Oct: runbook written, rehearsal pending AG. Demo moved to Fri 16 Oct 2026 11:00 IST (AG, 14 Oct). |
 
 ## I. Programme portfolio (M3)
 
@@ -316,6 +316,7 @@ EXECUTED 11 Oct
 | 7 | Rubric model: the capstone gate needs exactly one rubric per tenant while migration 0088 seeds a second; choose per-tenant or per-programme before 0088 can be applied — Direction 14 Oct (ENG): UNIQUE (tenant_id, title); see C-12. | ENG with STRAT | B-26 |
 | 8 | Institution model: organisations inside one tenant (D1 reconfirmed). Review April 2027 or on a written buyer requirement for separate tenant or hosting. DECIDED 14 Oct 2026 (AG) | AG with ENG | C-02 to C-06 |
 | 9 | Founder ruling 14 Oct 2026 (AG): the organisation model goes live for the 15 Oct date. Masterpod advised after 15 Oct. The ruling stands. Scope: api and frontend only, no production migration, no deploy until the release checklist passes. | AG | C-02 to C-06 |
+| 10 | Founder ruling 14 Oct 2026 (AG): (a) demo moved to Fri 16 Oct 2026 11:00 IST; (b) D14 daylight-only rule waived for release REL1 (no migration; restore point and rollback trigger still apply); (c) potential pilot: Alpha Arts and Science College, unconfirmed, no org created; (d) QA robot password rotated 14 Oct (AG). (e) Supabase custom SMTP via Resend confirmed on; free tiers accepted for the 25-learner pilot; password recovery verified by AG. | AG | REL1, H2 |
 
 # 8. Risk register
 
@@ -361,11 +362,13 @@ EXECUTED 11 Oct
 | P-ENG05-C1 plan; B1, B2, B3 digests | feat/org-roster-foundation heads a8f171d, dfe3f8a, 173b467 |
 | Production restore point 14 Oct 2026 | 17:10 IST: file name prod-20261014-1710.dump, 5,535,978 bytes, sha256 prefix 8b0216f89735; TOC lists the seven public tables plus auth.users; NOT test-restored; the file lives on AG's Mac, not in any repo or the vault. |
 | P-ENG05-B5, B5b, B5c and F2 digests | 14 Oct 2026: local evidence dirs on AG's Mac (names only). |
+| P-ENG05-REL0 digest | 14 Oct 2026: api image 371 MB, frontend image 1.07 GB; local build and run checks (names only). |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-14 | v1.9: B-43 -> DONE (F3 premise not reproduced); open decision 10 (demo moved to 16 Oct; REL1 daylight-rule waiver; pilot; QA robot password rotated; SMTP via Resend); H-11 note; P-ENG05-REL0 evidence row. Counts recomputed. |
 | 2026-10-14 | v1.8: C-02 to C-06 and B-41 -> LOCAL; B-40 note (production grant present; local-database drift); added B-43 and B-44; evidence rows for the production restore point and the P-ENG05-B5/B5b/B5c/F2 digests. Counts recomputed. |
 | 2026-10-14 | v1.7: added B-39 to B-42 (Engineering) and C-16 to C-20 (Engineering, NOT STARTED); open decision 9 (founder ruling, organisation model live for the 15 Oct date); B-34 and D-06 notes; evidence row for the P-ENG05-C1 plan and the B1/B2/B3 digests. Direction separator fixed in open decision 7. Counts recomputed. |
 | 2026-10-14 | v1.6: academy-institutional-model-v1.md added (Model A). Added B-34 to B-38, C-12 to C-15, open decision 8; decision 7 direction recorded. Counts recomputed. |
@@ -391,13 +394,13 @@ EXECUTED 11 Oct
 | Status | Tasks |
 |---|---|
 | NOT STARTED | 76 |
-| OPEN | 24 |
+| OPEN | 23 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 7 |
 | IN PROGRESS | 13 |
 | WAITING | 3 |
-| DONE | 21 |
+| DONE | 22 |
 | REVIEW | 3 |
 | **Total** | **157** |
 
@@ -405,11 +408,11 @@ Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 107 | 13 | 18 | 56 | 20 |
+| Engineering | 107 | 14 | 18 | 56 | 19 |
 | Strategy | 10 | 1 | 0 | 8 | 1 |
 | Legal | 5 | 1 | 0 | 3 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **157** | **21** | **23** | **76** | **37** |
+| **Total** | **157** | **22** | **23** | **76** | **36** |
