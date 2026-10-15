@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.13
+version: v1.14
 last_updated: 2026-10-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Thu 15 Oct 2026, 17:31 IST.**
+**Status as of: Fri 16 Oct 2026, 02:30 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -165,14 +165,14 @@ EXECUTED 11 Oct
 | B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
 | B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | DONE | 14 Oct F3: premise not reproduced; all org and admin pages measure 390 at phone, equal to the B2C baseline; desktop overflow is the shared shell (B-32), unchanged. |
 | B-44 | api test suite is flaky in default parallel mode: per-file DB probes skip suites or fail under connection load; serial runs are stable (285 passed) | ENG | Engineering | OPEN | low. |
-| B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | OPEN | 15 Oct: B-45 root cause of the REL3 trigger is the attempt cap (B-64). |
+| B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | DONE | 15 Oct: B-45 root cause of the REL3 trigger is the attempt cap (B-64). 16 Oct: test 6 repaired (ee9bc10) and deployed with REL5; hosted gate is now 9 passed, 0 failed, 1 skipped. |
 | B-46 | academy.quintt.co.in CNAMEs to Fly app edu-os-frontend, not in the Academy Fly account; connections reset; possible dangling CNAME and takeover risk (hypothesis); owner to confirm or delete the record in Wix. | ENG | Engineering | OPEN | |
 | B-47 | Platform admin could not open the /org console (members only). | ENG | Engineering | DONE | F4 (frontend 44f410b, release v21). |
 | B-48 | Roster parser rejects "Student" (case-sensitive). Make it trim and lowercase, accept common variants (Org Admin, org-admin), flag only unreadable rows. | ENG | Engineering | OPEN | post-demo. PHASE: PILOT-GATE. |
 | B-49 | Org console Overview says dates are not shown; the detail route now exists but is not wired. | ENG | Engineering | OPEN | low. |
 | B-50 | Sponsored banner missing on repeat visits (already_claimed unhandled). | ENG | Engineering | DONE | REL2 (frontend v22). |
 | B-51 | Dashboard fires POST /v1/orgs/claim on every render, including for B2C learners (idempotent). | ENG | Engineering | OPEN | low. |
-| B-52 | /faculty and /faculty/review have no route-level role guard (nav hides only). Honest panels, no data. Verify the API role gates as a student on production. | ENG | Engineering | OPEN | low. |
+| B-52 | /faculty and /faculty/review have no route-level role guard (nav hides only). Honest panels, no data. Verify the API role gates as a student on production. | ENG | Engineering | OPEN | low. 16 Oct: production frontend (v26) has no /faculty role redirect for a learner (the guard is in F7 9ecbcdf, unreleased); the page shows no data and the API role gates are the boundary. |
 | B-53 | Faculty dashboard and review page were prototype stubs (fake learners, hardcoded KPIs, Submit with no handler). Replaced by honest panels in REL2. A real queue needs a NEW api route. | ENG | Engineering | OPEN |  |
 | B-54 | Students admin page: no completion or certificate columns, no pagination. | ENG | Engineering | OPEN |  |
 | B-55 | Analytics and Ops: all metrics global, none per organisation; Capacity block hardcoded unavailable. Four admin routes returned 500 on the LOCAL database (grant drift); production unverified. | ENG | Engineering | OPEN | 15 Oct: Students and Analytics and Ops pages load without errors on production (AG screenshots); the local 500s were grant drift only. |
@@ -184,8 +184,11 @@ EXECUTED 11 Oct
 | B-61 | Students, Analytics and Batch progress pages list real personal emails; do not show them on a shared screen. | ENG | Engineering | OPEN |  |
 | B-62 | Assessors cannot read viva_requests (no policy); queue shows no vivas to assessors until a policy migration lands after B-27. | ENG | Engineering | OPEN |  |
 | B-63 | No due dates stored for capstones or vivas; no overdue tracking. | ENG | Engineering | OPEN |  |
-| B-64 | Hosted e2e gate is fragile: the QA robot's daily assessment-attempt cap (5 per 24 h, D-13) is consumed by our own runs; the REL3 rollback on 15 Oct was a false alarm for that reason; fix by repairing test 6 (packet F7v2 part B) and gate on 9 passed, 0 failed, 1 skipped. | ENG | Engineering | OPEN |  |
+| B-64 | Hosted e2e gate is fragile: the QA robot's daily assessment-attempt cap (5 per 24 h, D-13) is consumed by our own runs; the REL3 rollback on 15 Oct was a false alarm for that reason; fix by repairing test 6 (packet F7v2 part B) and gate on 9 passed, 0 failed, 1 skipped. | ENG | Engineering | OPEN | 16 Oct: fixed by the test 6 repair; gate is 9/0/1. |
 | B-65 | HELD packets must stop at the first command when the GO line is not a time; REL3 deployed without GO on 15 Oct; process rule. | ENG | Engineering | OPEN |  |
+| B-66 | The module page shows an internal seed note "AP-S9-P12 single-session pilot." and a long module reference to learners; hide the reference in the UI now, change the text after B-27. | ENG | Engineering | OPEN |  |
+| B-67 | Empty page title on /pricing, /billing and /progress (no head() in those routes). | ENG | Engineering | OPEN |  |
+| B-68 | GET /v1/profile returns 404 for a user with no profiles row (the signup trigger creates only public.users). | ENG | Engineering | OPEN |  |
 
 ## C. Institutional core (ENG)
 
@@ -331,7 +334,7 @@ EXECUTED 11 Oct
 
 | ID | Task and done-when | Lane | Domain | Status | Evidence / note |
 |---|---|---|---|---|---|
-| K-01 | Design proposal | ENG | Engineering | IN PROGRESS | HS0 partial, HS0b pending. Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-01 | Design proposal | ENG | Engineering | IN PROGRESS | HS0 partial, HS0b pending. Source: masterpod handoff 15 Oct; rulings D47 to D50. 15 Oct: HS0b: consent_events has a database CHECK on purpose (migration needed for new purposes); LiteLLM has a master key only (no virtual keys, budgets or rate limits); no token logging anywhere; no egress control, queue or GitHub integration; the certificates bucket is created out of band; a second Fly app does not fit the existing deploy scripts. Design proposal v0.1 drafted and awaiting masterpod. |
 | K-02 | H0: spec, versioned rubric table design, calibration plan | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
 | K-03 | H1: intake, ownership proof, snapshot, deterministic audit, manual review | ENG | Engineering | NOT STARTED | migrations blocked by B-27. Source: masterpod handoff 15 Oct; rulings D47 to D50. |
 | K-04 | H2: AI audit and practitioner queue | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
@@ -339,6 +342,17 @@ EXECUTED 11 Oct
 | K-06 | Calibration set of 15 to 20 repos, about 12 genuine and 8 adversarial | STRAT | Strategy | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
 | K-07 | Privacy notice and processor register update for GitHub and the LLM | STRAT | Legal | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
 | K-08 | Measured cost quote on 5 sample repos | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+
+## L. Programme catalogue and Start here
+
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| L-01 | Catalogue dashboard: AI Governance tile with progress and Continue, coming-soon tiles unchanged | ENG | Engineering | DONE | REL5, frontend release v25 (4847314), 16 Oct 2026. |
+| L-02 | Programme page /programme/$slug (tiers, learning signals, banner) and the one-time Start here step | ENG | Engineering | DONE | REL5. |
+| L-03 | Start here content: How it works, Tier structure, Who benefits, Career pathways with footnote (AG approved the wording 15 Oct; the Lessons section removed) | ENG | Engineering | DONE | REL6, frontend release v26 (7421c03). |
+| L-04 | Strategy validation of the career streams and pathway wording with employers, plus the recognition statement | ENG | Strategy | OPEN | AG approved the text on 15 Oct; hiring claims are unresearched. |
+| L-05 | Move each pathway line inside its stream card under "Prepares you for" | ENG | Engineering | OPEN | post-demo. |
+| L-06 | Decide whether Start here enters the tutor corpus | ENG | Strategy | OPEN |  |
 
 # 7. Open decisions
 
@@ -358,6 +372,9 @@ EXECUTED 11 Oct
 | 12 | Faculty stubs replaced by honest panels; the real faculty queue and assessor-assignment UI are post-demo. DECIDED 15 Oct (ENG, with AG). | ENG with AG |  |
 | 13 | Release freeze Thu 15 Oct 21:00 IST; no further release unless the AG visual check finds a demo-blocking defect. DECIDED 15 Oct (AG). | AG |  |
 | 14 | The new queue, Students and Lessons-funnel work ships after the demo unless F7v2 passes and AG writes GO before 17:00 IST on 15 Oct. DECIDED 15 Oct (ENG, with AG). | ENG with AG | F7v2 |
+| 15 | Founder ruling 15 Oct 2026 (AG): the catalogue dashboard, programme page and Start here (with the four career streams) ship before the demo; AG approved the wording; Strategy validation is open (L-04). DECIDED (AG). | AG | L-04 |
+| 16 | Founder ruling 15-16 Oct 2026 (AG): the 21:00 freeze and the daylight rule waived for the frontend-only releases REL5 and REL6. DECIDED (AG). | AG |  |
+| 17 | The F7 release (assessor queue, Students columns, Lessons funnel, faculty role guard) and the api candidate 36e248e stay HELD until after the demo (REL3b / REL4). DECIDED 16 Oct (ENG with AG). | ENG with AG |  |
 
 # 8. Risk register
 
@@ -412,11 +429,15 @@ EXECUTED 11 Oct
 | P-ENG05-B7, B7b, F7, F7v, REL3 and P-ENG06-HS0 digests | 15 Oct 2026: names only (REL3 api candidate image deployment-01M4Z96EJXMDWKW57DEYVZ6RXK at 36e248e and frontend candidate image deployment-01M4Z9PKHYHP9F64C5445S8QA7 at 9aa6784, both rolled back). |
 | Current production images 15 Oct 2026 (v1.13) | api v21 image deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE (3b4c93b); frontend v24 image deployment-01M4Y83HPRZPPV56AKSYB16ZRM (bc3f5eb). |
 | Rollback targets 15 Oct 2026 (v1.13) | api image deployment-01M4XCBGYY0V2E9JN7H87HVDB6 (v18); frontend image deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5 (v21). |
+| P-ENG05-F7v, F7v2, REL3, REL3b, P-ENG06-HS0, HS0b, P-ENG07-UI0, UI1, UI1v, REL5, REL6 digests | 16 Oct 2026: names only (REL3 api candidate image deployment-01M4Z96EJXMDWKW57DEYVZ6RXK at 36e248e and frontend candidate image deployment-01M4Z9PKHYHP9F64C5445S8QA7 at 9aa6784, rolled back; REL3b printed HELD: no GO). |
+| Releases 16 Oct 2026 | frontend v26 image deployment-01M50KW3GR5Z6XF5X8TBR1S9YQ (7421c03); frontend v25 image deployment-01M50HD6588MVSTTVDFP7MM3PT (4847314); api unchanged 3b4c93b image deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE. |
+| Rollback chain 16 Oct 2026 | frontend deployment-01M50HD6588MVSTTVDFP7MM3PT, then deployment-01M4Y83HPRZPPV56AKSYB16ZRM, then deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5. |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-16 | v1.14: added section L (programme catalogue and Start here, L-01 to L-06) and B-66 to B-68; B-45 -> DONE (test 6 repaired, gate 9/0/1), B-52, B-64 and K-01 notes; open decisions 15 to 17; evidence rows for the P-ENG05-F7v/F7v2/REL3/REL3b/P-ENG06-HS0/HS0b/P-ENG07-UI0-UI1-UI1v/REL5/REL6 digests, the 16 Oct releases and the rollback chain. Counts recomputed. |
 | 2026-10-15 | v1.13: added B-59 to B-65 (production findings) and new section K, the hackathon module (K-01 to K-08, M2); B-45 and B-55 notes; evidence rows for the P-ENG05-B7/B7b/F7/F7v/REL3 and P-ENG06-HS0 digests, the current production images and rollback targets; open decision 14 (post-demo ship rule). Counts recomputed. |
 | 2026-10-15 | v1.12 re-baseline: Institutional core C-02, C-03, C-05, C-06 -> DONE (org flow proven on production) and C-04 note; M1 milestone state rewritten; PILOT-GATE phase introduced (section 12, 13 rows, 0 DONE); new C-23 close-out row; notes on F-08, B-05b, B-15, F-06, G-01, D-01 to D-03. Counts recomputed. |
 | 2026-10-15 | v1.11: added B-47 to B-58 and C-21, C-22 (org console and admin hardening findings); B-40 -> DONE (sponsored learner reaches a lesson through the real route, proven on production); B-28 note; open decisions 12 and 13; evidence rows for the P-ENG05-DIAG1 / H2 / F4 / H2B1 / AUD1 / B6 / F5 / F6 / REL2 digests, the 15 Oct releases and rollback targets. Counts recomputed. |
@@ -447,28 +468,28 @@ EXECUTED 11 Oct
 | Status | Tasks |
 |---|---|
 | NOT STARTED | 83 |
-| OPEN | 42 |
+| OPEN | 47 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 1 |
 | IN PROGRESS | 14 |
 | WAITING | 3 |
-| DONE | 30 |
+| DONE | 34 |
 | REVIEW | 6 |
-| **Total** | **189** |
+| **Total** | **198** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 137 | 22 | 16 | 61 | 38 |
-| Strategy | 11 | 1 | 0 | 9 | 1 |
+| Engineering | 144 | 26 | 16 | 61 | 41 |
+| Strategy | 13 | 1 | 0 | 9 | 3 |
 | Legal | 6 | 1 | 0 | 4 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **189** | **30** | **21** | **83** | **55** |
+| **Total** | **198** | **34** | **21** | **83** | **60** |
 
 # 12. Phases
 

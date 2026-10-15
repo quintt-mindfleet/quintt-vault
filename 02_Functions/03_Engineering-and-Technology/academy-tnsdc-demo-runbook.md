@@ -2,8 +2,8 @@
 title: "Academy TNSDC Demo Runbook"
 type: operational-runbook
 status: living
-version: v1.2
-last_updated: 2026-10-15
+version: v1.3
+last_updated: 2026-10-16
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
 access: full-read-all-team
@@ -72,9 +72,10 @@ Target: TNSDC demo, Thu 15 Oct 2026. Owner: AG. Scope: production demo of the AI
 
 ## 9. Release state at 15 Oct 2026
 
-- Production api release v21 (image `deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE`, `3b4c93b`).
-- Production frontend release v24 (image `deployment-01M4Y83HPRZPPV56AKSYB16ZRM`, `bc3f5eb`).
-- Roll back by redeploying image tags; release numbers keep increasing. First fallbacks: api `deployment-01M4XCBGYY0V2E9JN7H87HVDB6` and frontend `deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5`.
+- Production api `3b4c93b` (image `deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE`).
+- Production frontend release v26 (image `deployment-01M50KW3GR5Z6XF5X8TBR1S9YQ`, `7421c03`).
+- Rollback chain: frontend `deployment-01M50HD6588MVSTTVDFP7MM3PT`, then `deployment-01M4Y83HPRZPPV56AKSYB16ZRM`, then `deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5`.
+- Demo flow: Dashboard tile -> Start here (once per browser; use a fresh browser profile to show it) -> Continue -> programme page. The four career streams are AG-approved text, not Strategy-validated; read the footnote aloud.
 - The www.learn redirect is live.
 - The H2 Test Org and its one claimed learner must NOT be revoked before the demo.
 - Do not open /faculty during the demo.
@@ -87,6 +88,7 @@ Target: TNSDC demo, Thu 15 Oct 2026. Owner: AG. Scope: production demo of the AI
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-10-16 | Release state to api 3b4c93b / frontend release v26; rollback chain; demo flow (Start here). | Founder (Anand Ganesan) |
 | v1.2 | 2026-10-15 | Release state to api v21 / frontend v24; rollback by image tag; QA robot attempt exhaustion and shared-screen email warning. | Founder (Anand Ganesan) |
 | v1.1 | 2026-10-15 | Added section 9: release state at 15 Oct 2026. | Founder (Anand Ganesan) |
 | v1.0 | 2026-10-14 | Initial runbook for the 15 Oct 2026 TNSDC demo. | Founder (Anand Ganesan) |
