@@ -2,7 +2,7 @@
 title: "Academy TNSDC Demo Runbook"
 type: operational-runbook
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-15
 owner: Anand Ganesan (Founder & MD)
 classification: Internal — Authoritative
@@ -72,18 +72,21 @@ Target: TNSDC demo, Thu 15 Oct 2026. Owner: AG. Scope: production demo of the AI
 
 ## 9. Release state at 15 Oct 2026
 
-- Production api v19 (`3b4c93b`), image `deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE`.
-- Production frontend v22 (`bc3f5eb`), image `deployment-01M4Y83HPRZPPV56AKSYB16ZRM`.
-- Roll back first to api v18 image `deployment-01M4XCBGYY0V2E9JN7H87HVDB6` and frontend v21 image `deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5` (the older pre-org images are a deeper fallback).
+- Production api release v21 (image `deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE`, `3b4c93b`).
+- Production frontend release v24 (image `deployment-01M4Y83HPRZPPV56AKSYB16ZRM`, `bc3f5eb`).
+- Roll back by redeploying image tags; release numbers keep increasing. First fallbacks: api `deployment-01M4XCBGYY0V2E9JN7H87HVDB6` and frontend `deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5`.
 - The www.learn redirect is live.
 - The H2 Test Org and its one claimed learner must NOT be revoked before the demo.
 - Do not open /faculty during the demo.
 - The Students and Analytics and Ops pages are unverified for the audience.
 - The differential e2e gate: 8 passed, test 6 failing on "Question 0 of 10" and "Pass mark 90%", test 9 skipped.
+- The QA robot's assessment attempts are exhausted today; opening the assessment screen appears to draw a question set and spend one of the 5 daily attempts per account (rehearse each account at most once; use a fresh account for any live assessment).
+- Do not open the Students, Analytics and Ops or Batch progress pages on a shared screen (real learner emails).
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-10-15 | Release state to api v21 / frontend v24; rollback by image tag; QA robot attempt exhaustion and shared-screen email warning. | Founder (Anand Ganesan) |
 | v1.1 | 2026-10-15 | Added section 9: release state at 15 Oct 2026. | Founder (Anand Ganesan) |
 | v1.0 | 2026-10-14 | Initial runbook for the 15 Oct 2026 TNSDC demo. | Founder (Anand Ganesan) |

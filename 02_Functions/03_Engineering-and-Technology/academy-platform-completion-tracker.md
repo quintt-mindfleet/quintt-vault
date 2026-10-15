@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.12
+version: v1.13
 last_updated: 2026-10-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -19,7 +19,7 @@ supersedes:
 
 This tracker and [[academy-platform-engineering-handoff]] are the only two Academy platform programme documents. They live here, in `02_Functions/03_Engineering-and-Technology/`, so the Strategy project (masterpod) and the Engineering project both read the same files. No copies anywhere else.
 
-**Status as of: Thu 15 Oct 2026, 04:48 IST.**
+**Status as of: Thu 15 Oct 2026, 17:31 IST.**
 
 - The hand-off says WHAT to build and the rulings in force. This tracker says WHERE every task stands. Task status lives only here.
 - No durations; order is by dependency; all lanes run in parallel.
@@ -165,7 +165,7 @@ EXECUTED 11 Oct
 | B-42 | enrollments.status 'cancelled' type mismatch / latent bug (flagged in P-ENG05-B3, detail pending) | ENG | Engineering | OPEN | |
 | B-43 | /org and /admin/orgs pages overflow horizontally (phone widths up to 614 vs a B2C baseline of 434; desktop at the known 1712 shell width) | ENG | Engineering | DONE | 14 Oct F3: premise not reproduced; all org and admin pages measure 390 at phone, equal to the B2C baseline; desktop overflow is the shared shell (B-32), unchanged. |
 | B-44 | api test suite is flaky in default parallel mode: per-file DB probes skip suites or fail under connection load; serial runs are stable (285 passed) | ENG | Engineering | OPEN | low. |
-| B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | OPEN | |
+| B-45 | hosted e2e test 6 asserts a stale expectation ("assessment isn't available"); lesson 5b887861 has at least 15 approved items so the assessment is reachable by design (DIAG1; spec cb26e52 never updated after da97078); fix is a test edit; hosted gate is DIFFERENTIAL until then. | ENG | Engineering | OPEN | 15 Oct: B-45 root cause of the REL3 trigger is the attempt cap (B-64). |
 | B-46 | academy.quintt.co.in CNAMEs to Fly app edu-os-frontend, not in the Academy Fly account; connections reset; possible dangling CNAME and takeover risk (hypothesis); owner to confirm or delete the record in Wix. | ENG | Engineering | OPEN | |
 | B-47 | Platform admin could not open the /org console (members only). | ENG | Engineering | DONE | F4 (frontend 44f410b, release v21). |
 | B-48 | Roster parser rejects "Student" (case-sensitive). Make it trim and lowercase, accept common variants (Org Admin, org-admin), flag only unreadable rows. | ENG | Engineering | OPEN | post-demo. PHASE: PILOT-GATE. |
@@ -175,10 +175,17 @@ EXECUTED 11 Oct
 | B-52 | /faculty and /faculty/review have no route-level role guard (nav hides only). Honest panels, no data. Verify the API role gates as a student on production. | ENG | Engineering | OPEN | low. |
 | B-53 | Faculty dashboard and review page were prototype stubs (fake learners, hardcoded KPIs, Submit with no handler). Replaced by honest panels in REL2. A real queue needs a NEW api route. | ENG | Engineering | OPEN |  |
 | B-54 | Students admin page: no completion or certificate columns, no pagination. | ENG | Engineering | OPEN |  |
-| B-55 | Analytics and Ops: all metrics global, none per organisation; Capacity block hardcoded unavailable. Four admin routes returned 500 on the LOCAL database (grant drift); production unverified. | ENG | Engineering | OPEN |  |
+| B-55 | Analytics and Ops: all metrics global, none per organisation; Capacity block hardcoded unavailable. Four admin routes returned 500 on the LOCAL database (grant drift); production unverified. | ENG | Engineering | OPEN | 15 Oct: Students and Analytics and Ops pages load without errors on production (AG screenshots); the local 500s were grant drift only. |
 | B-56 | Consent: purpose org_reporting absent; no claim-time disclosure; org_progress_report shows progress to the institution with no consent gate. Gates any real roster. | ENG | Engineering | OPEN | PHASE: PILOT-GATE. |
 | B-57 | org_progress_report.activity_pct is hardcoded NULL; the on-screen Activity column was removed. | ENG | Engineering | OPEN | low. |
 | B-58 | /v1/admin/overview calls the org report once per organisation (cap 200). Replace with one aggregate query before many orgs exist. | ENG | Engineering | OPEN | low. |
+| B-59 | Analytics and Ops completion headline counts 12 legacy_unverified rows as completed (37 learner-lessons vs 25 server-backed); fix in the aggregate query. | ENG | Engineering | OPEN |  |
+| B-60 | 29 learners with access but no recorded source (Students page "Needs classification"); governance cleanup in the UI. | ENG | Engineering | OPEN |  |
+| B-61 | Students, Analytics and Batch progress pages list real personal emails; do not show them on a shared screen. | ENG | Engineering | OPEN |  |
+| B-62 | Assessors cannot read viva_requests (no policy); queue shows no vivas to assessors until a policy migration lands after B-27. | ENG | Engineering | OPEN |  |
+| B-63 | No due dates stored for capstones or vivas; no overdue tracking. | ENG | Engineering | OPEN |  |
+| B-64 | Hosted e2e gate is fragile: the QA robot's daily assessment-attempt cap (5 per 24 h, D-13) is consumed by our own runs; the REL3 rollback on 15 Oct was a false alarm for that reason; fix by repairing test 6 (packet F7v2 part B) and gate on 9 passed, 0 failed, 1 skipped. | ENG | Engineering | OPEN |  |
+| B-65 | HELD packets must stop at the first command when the GO line is not a time; REL3 deployed without GO on 15 Oct; process rule. | ENG | Engineering | OPEN |  |
 
 ## C. Institutional core (ENG)
 
@@ -320,6 +327,19 @@ EXECUTED 11 Oct
 | J-11 | Both projects' syncs include `02_Functions/03_Engineering-and-Technology/`; Engineering can read the tracker and hand-off | AG | Founder | DONE | AG confirmed Engineering project reads the tracker, 12 Oct. |
 | J-12 | Tracker update protocol exercised: first ENG report carries a `Tracker update` line and the tracker is updated | ENG + VAULT | Vault | DONE | first ENG report with Tracker update line; V1 CAS commit b12e4f3 |
 
+## K. Hackathon module (M2; gate W unaffected)
+
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| K-01 | Design proposal | ENG | Engineering | IN PROGRESS | HS0 partial, HS0b pending. Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-02 | H0: spec, versioned rubric table design, calibration plan | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-03 | H1: intake, ownership proof, snapshot, deterministic audit, manual review | ENG | Engineering | NOT STARTED | migrations blocked by B-27. Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-04 | H2: AI audit and practitioner queue | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-05 | H3: teams, leaderboard, institutional events | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-06 | Calibration set of 15 to 20 repos, about 12 genuine and 8 adversarial | STRAT | Strategy | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-07 | Privacy notice and processor register update for GitHub and the LLM | STRAT | Legal | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+| K-08 | Measured cost quote on 5 sample repos | ENG | Engineering | NOT STARTED | Source: masterpod handoff 15 Oct; rulings D47 to D50. |
+
 # 7. Open decisions
 
 | # | Decision | Owner | Blocking |
@@ -337,6 +357,7 @@ EXECUTED 11 Oct
 | 11 | Hosted e2e gate is differential (baseline: passed 8, test 6 failed with "Question 0 of 10" and "Pass mark 90%", test 9 skipped) until B-45 is fixed. DECIDED 14 Oct (ENG). | ENG | B-45 |
 | 12 | Faculty stubs replaced by honest panels; the real faculty queue and assessor-assignment UI are post-demo. DECIDED 15 Oct (ENG, with AG). | ENG with AG |  |
 | 13 | Release freeze Thu 15 Oct 21:00 IST; no further release unless the AG visual check finds a demo-blocking defect. DECIDED 15 Oct (AG). | AG |  |
+| 14 | The new queue, Students and Lessons-funnel work ships after the demo unless F7v2 passes and AG writes GO before 17:00 IST on 15 Oct. DECIDED 15 Oct (ENG, with AG). | ENG with AG | F7v2 |
 
 # 8. Risk register
 
@@ -388,11 +409,15 @@ EXECUTED 11 Oct
 | P-ENG05-DIAG1, H2, F4, H2B1, AUD1, B6, F5, F6, REL2 digests | 15 Oct 2026: names only (H2: org flow proven by AG screenshots). |
 | Releases 15 Oct 2026 | api v19 3b4c93b image deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE; frontend v22 bc3f5eb image deployment-01M4Y83HPRZPPV56AKSYB16ZRM. |
 | Rollback targets 15 Oct 2026 | api v18 image deployment-01M4XCBGYY0V2E9JN7H87HVDB6; frontend v21 image deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5. |
+| P-ENG05-B7, B7b, F7, F7v, REL3 and P-ENG06-HS0 digests | 15 Oct 2026: names only (REL3 api candidate image deployment-01M4Z96EJXMDWKW57DEYVZ6RXK at 36e248e and frontend candidate image deployment-01M4Z9PKHYHP9F64C5445S8QA7 at 9aa6784, both rolled back). |
+| Current production images 15 Oct 2026 (v1.13) | api v21 image deployment-01M4Y7RG3ZYR6AB2WZV24C9RNE (3b4c93b); frontend v24 image deployment-01M4Y83HPRZPPV56AKSYB16ZRM (bc3f5eb). |
+| Rollback targets 15 Oct 2026 (v1.13) | api image deployment-01M4XCBGYY0V2E9JN7H87HVDB6 (v18); frontend image deployment-01M4XJPZFRE2AYVYYZZ3WYFWR5 (v21). |
 
 # 10. Change log
 
 | Date | Change |
 |---|---|
+| 2026-10-15 | v1.13: added B-59 to B-65 (production findings) and new section K, the hackathon module (K-01 to K-08, M2); B-45 and B-55 notes; evidence rows for the P-ENG05-B7/B7b/F7/F7v/REL3 and P-ENG06-HS0 digests, the current production images and rollback targets; open decision 14 (post-demo ship rule). Counts recomputed. |
 | 2026-10-15 | v1.12 re-baseline: Institutional core C-02, C-03, C-05, C-06 -> DONE (org flow proven on production) and C-04 note; M1 milestone state rewritten; PILOT-GATE phase introduced (section 12, 13 rows, 0 DONE); new C-23 close-out row; notes on F-08, B-05b, B-15, F-06, G-01, D-01 to D-03. Counts recomputed. |
 | 2026-10-15 | v1.11: added B-47 to B-58 and C-21, C-22 (org console and admin hardening findings); B-40 -> DONE (sponsored learner reaches a lesson through the real route, proven on production); B-28 note; open decisions 12 and 13; evidence rows for the P-ENG05-DIAG1 / H2 / F4 / H2B1 / AUD1 / B6 / F5 / F6 / REL2 digests, the 15 Oct releases and rollback targets. Counts recomputed. |
 | 2026-10-14 | v1.10: C-02 to C-06 -> REVIEW and B-41 -> DONE (deployed to production 14 Oct); B-40 production-proven note; added B-45 and B-46; open decision 11 (differential hosted e2e gate); evidence rows for the P-ENG05-REL1/DIAG1/REL1b/DNS1/DNS2 digests and rollback targets. Counts recomputed. |
@@ -421,29 +446,29 @@ EXECUTED 11 Oct
 
 | Status | Tasks |
 |---|---|
-| NOT STARTED | 76 |
-| OPEN | 35 |
+| NOT STARTED | 83 |
+| OPEN | 42 |
 | DEFERRED | 5 |
 | DECIDED | 5 |
 | LOCAL | 1 |
-| IN PROGRESS | 13 |
+| IN PROGRESS | 14 |
 | WAITING | 3 |
 | DONE | 30 |
 | REVIEW | 6 |
-| **Total** | **174** |
+| **Total** | **189** |
 
 Counts by domain (computed from the task tables, as of the status date):
 
 | Domain | Tasks | DONE | In motion (IN PROGRESS, LOCAL, REVIEW) | NOT STARTED | Other (OPEN, DECIDED, DEFERRED, WAITING) |
 |---|---|---|---|---|---|
-| Engineering | 124 | 22 | 15 | 56 | 31 |
-| Strategy | 10 | 1 | 0 | 8 | 1 |
-| Legal | 5 | 1 | 0 | 3 | 1 |
+| Engineering | 137 | 22 | 16 | 61 | 38 |
+| Strategy | 11 | 1 | 0 | 9 | 1 |
+| Legal | 6 | 1 | 0 | 4 | 1 |
 | GTM | 10 | 0 | 1 | 3 | 6 |
 | Finance | 6 | 0 | 0 | 1 | 5 |
 | Founder | 8 | 2 | 3 | 2 | 1 |
 | Vault | 11 | 4 | 1 | 3 | 3 |
-| **Total** | **174** | **30** | **20** | **76** | **48** |
+| **Total** | **189** | **30** | **21** | **83** | **55** |
 
 # 12. Phases
 
@@ -453,3 +478,4 @@ PILOT-GATE = must be DONE before the first real institutional roster.
 - Every other row is POST-PILOT (scale, quality, assessor governance, invites) or M3 (section I).
 
 - Update the PILOT-GATE count line with each batch.
+
