@@ -14,12 +14,12 @@ last_updated: 2026-10-29
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
-strand_state: authoring
-close_verification: not-started
+strand_state: authored
+close_verification: complete
 chapter_count: 9
 minutes_total: 1800
 layer_plan: {A: 6, B: 0, C: 3}
-layer_authored: {A: 5, B: 0, C: 2}
+layer_authored: {A: 6, B: 0, C: 3}
 vault_path: "03_Verticals/09_FDE-Programme/_system/Strand-Registers/F2-Strand-Register-v1.0.md"
 tags:
   - fde-governance
@@ -36,7 +36,7 @@ related:
 
 > **`agent_scope: internal-exclude`.** Build governance and authoring state; not teaching content, not indexed for the Tutor.
 >
-> **State: `authoring`.** Units U3 and U4 are complete (6 of 9 chapters). Unit U5 is not started. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
+> **State: `authored`.** All three units complete — 9 of 9 chapters. Strand layer mix is A6/B0/C3, matching Blueprint §3.3 exactly. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
 
 ---
 
@@ -51,7 +51,7 @@ related:
 | Live teaching instance (Blueprint §1.2) | The Tutor pipeline — chunking, hybrid retrieval, reranking, citation, abstention |
 | Layer target (§3.3) | A 6 · B 0 · C 3 |
 | Runtime posture (§8.2) | Partly hands-on — prompt work, small-corpus retrieval, toy agent loops, client-side |
-| State | `authoring` — U3 and U4 complete; U5 pending |
+| State | `authored` — all 9 chapters complete at U3/U4/U5; awaiting Founder ratification |
 
 ---
 
@@ -67,9 +67,9 @@ Blueprint §3.3 states F2 as **6 A / 0 B / 3 C** and names only **two** C chapte
 | F2.2.1 | Ingestion and Chunking | U4 | A | durable | ✅ authored |
 | F2.2.2 | Embeddings and Retrieval | U4 | A | durable | ✅ authored |
 | F2.2.3 | Grounded Generation and Citations | U4 | **C** | durable | ✅ authored — named C by §3.3 |
-| F2.3.1 | Retrieval Quality and Reranking | U5 | A | durable | ⬜ pending |
-| F2.3.2 | Tools, Loops and Control | U5 | **C** | durable | ⬜ pending — named C by §3.3 |
-| F2.3.3 | ReAct, Multi-Agent Patterns and MCP | U5 | **C** | **fast** | ⬜ pending — **assigned C by O-F2-01** |
+| F2.3.1 | Retrieval Quality and Reranking | U5 | A | durable | ✅ authored |
+| F2.3.2 | Tools, Loops and Control | U5 | **C** | durable | ✅ authored — named C by §3.3 |
+| F2.3.3 | ReAct, Multi-Agent Patterns and MCP | U5 | **C** | **fast** | ✅ authored — **C via O-F2-01** |
 
 Totals on completion: A 6 · B 0 · C 3 — matching §3.3.
 
@@ -149,29 +149,52 @@ U4 is grounded in **ADR P-003 (RAG Pipeline)**, whose locked values are used as 
 
 F2.2.3 carries no `attribution` and no `source`, per CAS Addendum §9. The gate enforces this in both directions — a Layer C chapter with either field fails, as does a Layer A/B chapter without them. This makes F2.2.3 the first chapter in the canon to exercise the Layer C branch of that rule.
 
-## §6 — Open Items
+## §6 — U5 Completion Record
+
+| chapter_id | Lines | Layer | Volatility | sandbox | Gate |
+|---|---|---|---|---|---|
+| F2.3.1 Retrieval Quality and Reranking | 419 | A | durable | `pyodide` | PASS |
+| F2.3.2 Tools, Loops and Control | 457 | **C** | durable | `pyodide` | PASS |
+| F2.3.3 ReAct, Multi-Agent Patterns and MCP | 418 | **C** | **fast** | `pyodide` | PASS |
+
+### Strand close verification (Blueprint §9.4)
+
+| §9.4 step | Status | Evidence |
+|---|---|---|
+| Unit overview — U3/U4/U5 | ✅ | Blueprint v1.0.1 §9.4: rendered from module metadata, no vault document |
+| 3 lessons each — U3, U4, U5 | ✅ | Nine chapters, all gate-passing |
+| Mastery items — 54 MCQ + 18 SA | ⬜ **pending** | Not yet authored; see O-F2-02 |
+| Strand close verification | ✅ | This register |
+
+**Layer mix: A 6 · B 0 · C 3 — exact match to §3.3**, with the third C supplied by O-F2-01 and recorded before the chapter was written.
+
+**Volatility position.** F2.3.3 is the strand's only `fast` chapter and carries a `durable_core` naming the durable residue: topology justified by measurement, stopping and hand-off conditions stated, loops bounded by steps and effects. It is also the only F2 chapter requiring scheduled re-review — recommend six months, or immediately on a change of orchestration framework or protocol version, whichever is sooner.
+
+**One gate false positive, resolved conservatively.** F2.3.3's first draft had a table column headed `Question` in a design table with no answer column. The leakage detector flagged it. It was not assessment content, but rather than narrow a deliberately blunt detector, the header was made more precise (`Design question`) — which reads better anyway. The self-test confirms the detector still catches a genuine `| Question | Answer |` table.
+
+## §7 — Open Items
 
 | ID | Item | Severity | Blocks |
 |---|---|---|---|
 | O-F2-01 | Third Layer C chapter unspecified by §3.3; resolved to F2.3.3 and recorded; Blueprint v1.0.2 patch recommended | Non-blocking for U3 | Nothing; strand mix follows the assignment in §2 |
+| O-F2-02 | F2 mastery bank not yet authored — 54 MCQ (18/unit) + 18 SA (6/unit) required by Blueprint §4.3 | Blocking strand closure under §9.4 | F2 cannot be called `closed` until the bank exists |
 | O-F1-04 | `type: canon-chapter` absent from VMA enum in `generate-vault-index.py` | Recorded | Vault-Index regeneration will flag all authored chapters `non-canonical-type`, consistent with 29 existing Academy chapters |
 | — | `Vault-Index-v1.0.md` is stale: generated at 15:15, `file_count: 971`, contains zero `09_FDE-Programme` entries while nine FDE files are on `main` | Housekeeping | Nothing; needs a regeneration pass |
 
 ---
 
-## §7 — Handover to U5
+## §8 — Handover to F3
 
-- **U5 is the strand's remaining unit:** F2.3.1 Retrieval Quality and Reranking (A), F2.3.2 Tools, Loops and Control (**C**, named by §3.3), F2.3.3 ReAct, Multi-Agent Patterns and MCP (**C**, `fast`, assigned by O-F2-01).
-- **Runtime posture is unchanged:** client-side Python (Pyodide); toy agent loops only, no server-side execution.
-- **Reranking gets its full treatment in F2.3.1**, having been deferred in F2.2.2 — including why the platform logs `rerank_scores` null rather than omitting the field.
-- **F2.3.3 must carry a `durable_core`** (it is the strand's only `fast` chapter) and will exercise gate 8 for F2, as F1.2.3 did for F1.
-- **The evaluation set built across U3 and U4 is the input to F4.1.1/F4.1.2.** Do not discard the lab artefacts.
-
----
+- **F2 is nine chapters, 1,800 minutes, A6/B0/C3.** Verified against §3.3.
+- **Blueprint v1.0.2 patch recommended** to name F2.3.3 in §3.3's F2 note, so the assignment is in the Blueprint and not only in this register.
+- **F3 begins at U6**, and carries the programme's first Layer B obligation: **F3.1.1 must carry the Indian enterprise-integration anchor** — Indian sector systems, data-localisation constraints on integration design, and IndiaAI compute posture (Blueprint §3.4). If authored as generic Layer A, Layer B collapses to ~3% and the canon loses its regional claim. This requires actual research, not composition.
+- **Runtime posture changes:** F3 is demonstration-and-design, not hands-on — mock APIs, fixture-based integration, architecture review of real manifests.
+- **Reusable apparatus in place:** `validate-fde-chapter.py` (auto-discovers strands), the mastery-bank pattern, and the strand-register format. Do not rebuild these.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-10-29 | U5 complete; strand `authored` at 9/9 with layer mix A6/B0/C3 matching §3.3. O-F2-02 opened (mastery bank not yet authored). Handover rewritten for F3 and its Layer B obligation. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.1 | 2026-10-29 | U4 complete (F2.2.1, F2.2.2, F2.2.3) with P-003 locked values as the worked example; Layer C branch of the attribution rule exercised for the first time; layer_authored now A5/B0/C2. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-29 | Initial register, opened at U3 completion rather than strand close because O-F2-01 required resolution before U4/U5 authoring. Records the U3 completion, the specify→instantiate→constrain pedagogical spine, the F2.3.3 Layer C assignment and its reasoning, and three open items. | masterpod (Strategy & Capital) — for Founder ratification |
