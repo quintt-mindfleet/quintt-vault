@@ -1,0 +1,64 @@
+---
+title: "Build Packets — index and relay procedure"
+type: standing-index
+status: living
+version: v1.0
+last_updated: 2026-10-30
+owner: Founder
+classification: internal
+agent_scope: internal-exclude
+tags: [build-packet, standing-index, relay]
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packets/Build-Packets-Index-v1.0.md"
+related:
+  - "[[Audit-Packet-Standard-v1.0]]"
+  - "[[academy-platform-completion-tracker]]"
+  - "[[academy-platform-engineering-handoff]]"
+---
+
+# Build Packets — index and relay procedure
+
+A packet is one self-contained instruction set that a repository agent runs and reports back on. The vault authors the packet; the account that holds the repositories executes it; the human carries the output between the two. No shared repository, no shared credentials, no automatic sync — the relay is a person.
+
+## The five audit packets
+
+| Packet | Repository | Steps | The question it settles |
+|---|---|---|---|
+| `AUDIT-AP-001` | academy-api | 10 | What exists at this commit, and is the removed `/formative` route actually gone |
+| `AUDIT-FE-001` | academy-frontend | 11 | **Was the design system ever built** — a count of the 32 named tokens, plus the eight governance-first UI principles |
+| `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
+| `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
+| `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
+
+All five are read-only. None requires a credential. Each ends with an evidence bundle whose parts include at least one check whose correct answer is *nothing found*.
+
+## How to run one
+
+1. Open the packet file. Select the whole file.
+2. Paste it into a chat window that has access to that one repository — the repository agent reads it as its instructions.
+3. The agent's only job is to run the commands in order and print the bundle. It is told not to fix anything.
+4. Copy the bundle back into this chat, unedited.
+5. The vault records the result. Nothing becomes `DONE` on the strength of a summary; the claim is marked `VERIFIED` or `UNCONFIRMED` with the bundle cited.
+
+## Order
+
+Run them in this order, because each one's answer changes what the next packet can assume:
+
+1. **`AUDIT-PL-001`** — the migration head and the programme dimension set the base for everything else.
+2. **`AUDIT-AP-001`** — contract state, and whether the removed route is really gone.
+3. **`AUDIT-TU-001`** — the locked parameters, and whether the golden Q&A set exists.
+4. **`AUDIT-IN-001`** — the proof mechanisms; without these, later work cannot prove it reached production.
+5. **`AUDIT-FE-001`** — last, and deliberately so: its token census decides whether the frontend work is a redesign or a first build.
+
+The order is a dependency order, not a priority order. The frontend is the most consequential of the five and the one the market has already rejected; it runs last because the answer from the other four tells us what the new interface must sit on top of.
+
+## What this directory is not
+
+- It is not a specification store. Specifications live in `03_Verticals/03_MindFleet-Academy-Platform/`. A packet cites them; it does not replace them.
+- It is not a status board. Status lives only in `academy-platform-completion-tracker.md`.
+- It is not a place for credentials, transcripts containing credentials, or environment values.
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-10-30 | Initial index. Names the five audit packets with the question each settles, the five-step relay procedure, the dependency order that puts the frontend last on purpose, and three things the directory is not. | masterpod (Strategy & Capital) |
