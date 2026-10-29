@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -28,8 +28,9 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
+| `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 
-**Results:** all five have been executed. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
+**Results:** the five repository audits have been executed. `AUDIT-BR-001` was written afterwards, on the finding that branch state across five repositories has never been reconciled in one place. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
 
 All five are read-only. None requires a credential. Each ends with an evidence bundle whose parts include at least one check whose correct answer is *nothing found*.
 
@@ -45,11 +46,12 @@ All five are read-only. None requires a credential. Each ends with an evidence b
 
 Run them in this order, because each one's answer changes what the next packet can assume:
 
-1. **`AUDIT-PL-001`** — the migration head and the programme dimension set the base for everything else.
-2. **`AUDIT-AP-001`** — contract state, and whether the removed route is really gone.
-3. **`AUDIT-TU-001`** — the locked parameters, and whether the golden Q&A set exists.
-4. **`AUDIT-IN-001`** — the proof mechanisms; without these, later work cannot prove it reached production.
-5. **`AUDIT-FE-001`** — last, and deliberately so: its token census decides whether the frontend work is a redesign or a first build.
+1. **`AUDIT-BR-001`** — runs once, in a window that can see all five repositories. Nothing else should start on a repository whose `main` is behind or whose branches hold stranded work: a build packet applied to a stale checkout produces a diff that cannot merge.
+2. **`AUDIT-PL-001`** — the migration head and the programme dimension set the base for everything else.
+3. **`AUDIT-AP-001`** — contract state, and whether the removed route is really gone.
+4. **`AUDIT-TU-001`** — the locked parameters, and whether the golden Q&A set exists.
+5. **`AUDIT-IN-001`** — the proof mechanisms; without these, later work cannot prove it reached production.
+6. **`AUDIT-FE-001`** — last, and deliberately so: its token census decides whether the frontend work is a redesign or a first build.
 
 The order is a dependency order, not a priority order. The frontend is the most consequential of the five and the one the market has already rejected; it runs last because the answer from the other four tells us what the new interface must sit on top of.
 
@@ -65,3 +67,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 |---|---|---|---|
 | v1.0 | 2026-10-30 | Initial index. Names the five audit packets with the question each settles, the five-step relay procedure, the dependency order that puts the frontend last on purpose, and three things the directory is not. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-10-30 | Adds the results pointer after all five packets were executed and verified. | masterpod (Strategy & Capital) |
+| v1.2 | 2026-10-30 | Adds `AUDIT-BR-001` (branch reconciliation across all five repositories, one opencode window) as step 0 of the order: a build packet applied to a stale checkout cannot merge. | masterpod (Strategy & Capital) |
