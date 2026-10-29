@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -30,6 +30,7 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
+| `BUILD-BR-003` | **all five at once** | 7 | **The write step.** Merges `main` to production parity by the shortest-containing-branch rule, preserves the five single-copy branches, and cleans up only what ancestry proves |
 
 **Results:** the five repository audits have been executed, and the branch audit too: [[Branch-Reconciliation-Results-2026-10-30-v1.0]]. `AUDIT-BR-001` was written afterwards, on the finding that branch state across five repositories has never been reconciled in one place. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
 
@@ -49,11 +50,12 @@ Run them in this order, because each one's answer changes what the next packet c
 
 1. **`AUDIT-BR-001`** — runs once, in a window that can see all five repositories. Nothing else should start on a repository whose `main` is behind or whose branches hold stranded work: a build packet applied to a stale checkout produces a diff that cannot merge.
 2. **`RECON-BR-002`** — reads the same estate and answers the questions `AUDIT-BR-001` could not: ancestry, merge cost, and production parity. Run it before writing any merge plan; the api stack ends in a release that was rolled back, so depth is not a proxy for safety.
-3. **`AUDIT-PL-001`** — the migration head and the programme dimension set the base for everything else.
-4. **`AUDIT-AP-001`** — contract state, and whether the removed route is really gone.
-5. **`AUDIT-TU-001`** — the locked parameters, and whether the golden Q&A set exists.
-6. **`AUDIT-IN-001`** — the proof mechanisms; without these, later work cannot prove it reached production.
-7. **`AUDIT-FE-001`** — last, and deliberately so: its token census decides whether the frontend work is a redesign or a first build.
+3. **`BUILD-BR-003`** — the only packet here that writes. One step per turn, seven rules, no deploy, and a rehearsed revert for every merge.
+4. **`AUDIT-PL-001`** — the migration head and the programme dimension set the base for everything else.
+5. **`AUDIT-AP-001`** — contract state, and whether the removed route is really gone.
+6. **`AUDIT-TU-001`** — the locked parameters, and whether the golden Q&A set exists.
+7. **`AUDIT-IN-001`** — the proof mechanisms; without these, later work cannot prove it reached production.
+8. **`AUDIT-FE-001`** — last, and deliberately so: its token census decides whether the frontend work is a redesign or a first build.
 
 The order is a dependency order, not a priority order. The frontend is the most consequential of the five and the one the market has already rejected; it runs last because the answer from the other four tells us what the new interface must sit on top of.
 
@@ -71,3 +73,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.1 | 2026-10-30 | Adds the results pointer after all five packets were executed and verified. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-10-30 | Adds `AUDIT-BR-001` (branch reconciliation across all five repositories, one opencode window) as step 0 of the order: a build packet applied to a stale checkout cannot merge. | masterpod (Strategy & Capital) |
 | v1.3 | 2026-10-30 | Adds `RECON-BR-002` at step 2 and points at the branch results record. Depth is not a proxy for merge safety: the longest api branch ends in a release that was rolled back. | masterpod (Strategy & Capital) |
+| v1.4 | 2026-10-30 | Adds `BUILD-BR-003`, the first write packet: merge main to production parity by the shortest-containing-branch rule, then hygiene guarded by ancestry. | masterpod (Strategy & Capital) |
