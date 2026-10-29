@@ -2,8 +2,9 @@
 """
 generate-vault-index.py — Quintuple-KB Vault Index Generator
 
-Walks the Quintuple-KB vault, parses YAML frontmatter from every .md file,
-and emits a single state manifest at 00_Vault-System/Vault-Index-v1.0.md.
+Projects the tracked Quintuple-KB file set, parses YAML frontmatter from every
+tracked .md file, and emits a single state manifest at
+00_Vault-System/Vault-Index-v1.0.md.
 
 GOVERNANCE
 ----------
@@ -11,6 +12,17 @@ This index is GENERATED, never hand-edited. It is a projection of each file's
 frontmatter — the source of truth. Hand-editing reintroduces the drift it
 exists to eliminate. Regenerate at session close; commit as the session's
 final commit. The git history of the index file IS the build-state history.
+
+Scope is the TRACKED FILE SET, not the filesystem: the generator enumerates via
+`git ls-files`, so `.gitignore` is the single source of truth for what belongs in
+the vault. Untracked/ignored directories are never projected. There is no
+in-script deny-list to duplicate or drift from.
+
+GENERATOR v1.2 (2026-10-29) — scope now comes from `git ls-files` (tracked files only):
+  * Replaced filesystem `os.walk` + hardcoded `SKIP_DIRS` with git's tracked-file set.
+    `SKIP_DIRS` was a duplicated deny-list; AGENTS.md makes `.gitignore` the SSOT.
+  * NUL-delimited parsing (filenames contain spaces and em-dashes).
+  * `git ls-files` failure is fatal — no silent os.walk fallback.
 
 GENERATOR v1.1 (2026-05-27) — aligned to Vault-Master-Architecture v1.1 / Vault-Architecture-ADR-v1.0:
   * Version column now reads the MANDATORY `version` field (§8.1), not the optional
@@ -38,6 +50,7 @@ Dependencies: PyYAML  (pip install pyyaml)
 import os
 import sys
 import datetime
+import subprocess
 from pathlib import Path
 from collections import defaultdict
 
@@ -47,8 +60,7 @@ except ImportError:
     sys.exit("PyYAML required: pip install pyyaml")
 
 INDEX_FORMAT_VERSION = "v1.0"          # the index filename/handle — kept stable to preserve references
-GENERATOR_VERSION = "v1.1"             # this script's version — emitted in the index frontmatter
-SKIP_DIRS = {".git", ".obsidian", "node_modules", ".trash", ".DS_Store", "--help"}
+GENERATOR_VERSION = "v1.2"             # this script's version — emitted in the index frontmatter
 
 # --- VMA v1.1 controlled vocabularies (Vault-Architecture-ADR-v1.0 §5.1 / §6.2) -------------------
 CANONICAL_STATUS = {"draft", "living", "locked", "superseded", "archived"}
@@ -89,6 +101,29 @@ def resolve_vault_root() -> Path:
         return Path(sys.argv[1]).resolve()
     # script expected at <vault>/00_Vault-System/scripts/generate-vault-index.py
     return Path(__file__).resolve().parents[2]
+
+
+def tracked_md_files(vault_root: Path) -> list:
+    """Return vault-relative paths of tracked .md files, per `git ls-files`.
+
+    Git is the scope authority: `.gitignore` is the single source of truth for
+    what belongs in the vault. Failure is fatal — never fall back to os.walk.
+    """
+    try:
+        result = subprocess.run(
+            ["git", "ls-files", "-z"],
+            cwd=str(vault_root),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            check=False,
+        )
+    except FileNotFoundError:
+        sys.exit("git not found on PATH — cannot determine the tracked file set")
+    if result.returncode != 0:
+        detail = result.stderr.decode("utf-8", "replace").strip()
+        sys.exit(f"git ls-files failed in {vault_root}: {detail or 'unknown error'}")
+    rels = [p for p in result.stdout.decode("utf-8").split("\x00") if p.endswith(".md")]
+    return sorted(rels)
 
 
 def parse_frontmatter(text):
@@ -142,25 +177,22 @@ def main():
         return str(p.relative_to(vault_root))
 
     files, exceptions = [], []
-    for dirpath, dirnames, filenames in os.walk(vault_root):
-        dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS]
-        for fn in sorted(filenames):
-            if not fn.endswith(".md"):
-                continue
-            fp = Path(dirpath) / fn
-            try:
-                text = fp.read_text(encoding="utf-8")
-            except Exception as e:
-                exceptions.append((rel(fp), f"read-error: {e}"))
-                continue
-            fm, err = parse_frontmatter(text)
-            if err:
-                exceptions.append((rel(fp), err))
-                files.append({"path": rel(fp), "name": fn, "fm": {}, "flag": err, "compliance": []})
-            else:
-                cflags = compliance_flags(fm)
-                files.append({"path": rel(fp), "name": fn, "fm": fm,
-                              "flag": "; ".join(cflags), "compliance": cflags})
+    for relpath in tracked_md_files(vault_root):
+        fp = vault_root / relpath
+        name = Path(relpath).name
+        try:
+            text = fp.read_text(encoding="utf-8")
+        except Exception as e:
+            exceptions.append((relpath, f"read-error: {e}"))
+            continue
+        fm, err = parse_frontmatter(text)
+        if err:
+            exceptions.append((relpath, err))
+            files.append({"path": relpath, "name": name, "fm": {}, "flag": err, "compliance": []})
+        else:
+            cflags = compliance_flags(fm)
+            files.append({"path": relpath, "name": name, "fm": fm,
+                          "flag": "; ".join(cflags), "compliance": cflags})
 
     files.sort(key=lambda f: f["path"])
 

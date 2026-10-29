@@ -3,9 +3,9 @@ title: Vault Index v1.0
 type: vault-index
 status: generated
 index_format_version: v1.0
-generator_version: v1.1
-generated: 2026-10-29 14:36
-file_count: 980
+generator_version: v1.2
+generated: 2026-10-29 15:15
+file_count: 971
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,15 +15,15 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-10-29 14:36  ·  **Files:** 980  ·  **Generator:** v1.1
+**Generated:** 2026-10-29 15:15  ·  **Files:** 971  ·  **Generator:** v1.2
 
-**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 2 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `Specified` 4 · `active` 6 · `approved / implementation in progress` 1 · `archived` 3 · `closed` 2 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 146 · `generated` 6 · `living` 414 · `locked` 231 · `locked (operational doctrine v1.0)` 1 · `pending-application` 1 · `resolved` 1 · `superseded` 15 · `—` 132
+**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 2 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `Specified` 4 · `active` 6 · `approved / implementation in progress` 1 · `archived` 3 · `closed` 2 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 146 · `generated` 6 · `living` 414 · `locked` 231 · `locked (operational doctrine v1.0)` 1 · `pending-application` 1 · `resolved` 1 · `superseded` 15 · `—` 123
 
-**By type:** `analytics-report` 2 · `architectural-decision-record` 7 · `audit` 7 · `brand-design` 1 · `brief` 1 · `build-guide` 2 · `build-sequencing-plan` 1 · `canon-chapter` 29 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `child-document` 4 · `content-asset` 4 · `cowork-packet` 40 · `decision-log` 23 · `decision-log-entry` 1 · `deep-research-report` 1 · `delivery-guide` 19 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `framework` 11 · `function-architecture` 2 · `function-blueprint` 8 · `handbook` 1 · `initiative-blueprint` 1 · `map-of-content` 3 · `operational-guide` 2 · `operational-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 5 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `production-incident` 1 · `programme-charter` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 3 · `recon-report` 3 · `reconnaissance` 2 · `registry` 13 · `research-briefing` 3 · `role-charter` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 7 · `standing-index` 1 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 9 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `vertical-adr` 8 · `vertical-intelligence-brief` 21 · `vertical-kb` 344 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 159
+**By type:** `analytics-report` 2 · `architectural-decision-record` 7 · `audit` 7 · `brand-design` 1 · `brief` 1 · `build-guide` 2 · `build-sequencing-plan` 1 · `canon-chapter` 29 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `child-document` 4 · `content-asset` 4 · `cowork-packet` 40 · `decision-log` 23 · `decision-log-entry` 1 · `deep-research-report` 1 · `delivery-guide` 19 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `framework` 11 · `function-architecture` 2 · `function-blueprint` 8 · `handbook` 1 · `initiative-blueprint` 1 · `map-of-content` 3 · `operational-guide` 2 · `operational-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 5 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `production-incident` 1 · `programme-charter` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 3 · `recon-report` 3 · `reconnaissance` 2 · `registry` 13 · `research-briefing` 3 · `role-charter` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 7 · `standing-index` 1 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 9 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `vertical-adr` 8 · `vertical-intelligence-brief` 21 · `vertical-kb` 344 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 150
 
 **Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 5 · `non-canonical-type` 74  ·  (+136 parked Academy violations, out of scope)
 
-**Frontmatter exceptions:** 102 (flagged inline below and listed in the Exceptions section)
+**Frontmatter exceptions:** 100 (flagged inline below and listed in the Exceptions section)
 
 ---
 
@@ -32,18 +32,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | AGENTS.md | — | — | — | — | — | no-frontmatter |
-
-## .axxa
-
-| File | Type | Status | Version | Updated | Class | Flag |
-|---|---|---|---|---|---|---|
-| 89b229af-ce9e-407b-bbd2-bd8553dc18bf.md | — | — | — | — | — |  |
-| 53808d03-15c6-4e81-a448-a37cdf58653c.md | — | — | — | — | — |  |
-| a427006a-292e-4b9d-aa39-be7d7e7beb34.md | — | — | — | — | — |  |
-| b0fc6178-b5b8-4a9b-abe1-f75db1eedc53.md | — | — | — | — | — |  |
-| b80fa76b-19af-40c0-bd1c-75b7156b4218.md | — | — | — | — | — |  |
-| c0fd2edb-bb8c-4c0a-9296-e67d8bd8901d.md | — | — | — | — | — |  |
-| e4f65f91-59f8-4d87-bc48-304a8edfc945.md | — | — | — | — | — |  |
 
 ## 00_Vault-System
 
@@ -1064,12 +1052,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | V-Farm-Module-Specs-Persona-Surface-v1.0.md | vertical-kb | living | v1.3 | 2026-09-18 | Hybrid IP |  |
 | V-Farm-Vendor-Decisions-v1.0.md | vertical-kb | living | v1.0 | 2026-09-18 | Hybrid IP |  |
 
-## _CENSUS
-
-| File | Type | Status | Version | Updated | Class | Flag |
-|---|---|---|---|---|---|---|
-| vault-index-summary.md | — | — | — | — | — | no-frontmatter |
-
 ## _Inbox
 
 | File | Type | Status | Version | Updated | Class | Flag |
@@ -1080,12 +1062,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Engineering-Shared-Retrieval-Embedding-Default-Proposal-2026-08-27.md | vault-patch | RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28. | — | 2026-08-28 | Hybrid IP | non-canonical-status |
 | Narrative-Hierarchy-Canonical-Elevation-Proposal-2026-08-11.md | vault-patch | draft | — | 2026-08-11 | Internal — Authoritative |  |
 | Website-Narrative-Canon-Change-Proposal-2026-08-20.md | — | — | — | — | — | no-frontmatter |
-
-## _Legal-Hold
-
-| File | Type | Status | Version | Updated | Class | Flag |
-|---|---|---|---|---|---|---|
-| Pre-Governance-Discussion-Notes-2026-08-21.md | — | — | — | — | — | no-frontmatter |
 
 ---
 
@@ -1182,8 +1158,8 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 
 | File | Issue |
 |---|---|
-| AGENTS.md | no-frontmatter |
-| _CENSUS/vault-index-summary.md | no-frontmatter |
+| 00_Vault-System/Session-Recaps/S-44-recap.md | yaml-error: mapping values are not allowed here |
+| 00_Vault-System/Session-Recaps/Session-Recap-S-42.md | yaml-error: mapping values are not allowed here |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Brand-Color-Enrichment-Approval-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Founding-Team-Update-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/P1.1-Production-Verification-Addendum-2026-08-20.md | no-frontmatter |
@@ -1193,14 +1169,35 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Quintt-Website-Release-State-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Visual-System-Foundation-Release-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Website-Narrative-and-Funnel-Release-2026-08-20.md | no-frontmatter |
+| 02_Functions/04_People-and-Education/Compliance/statutory-compliance-audit-v1.1.md | yaml-error: while scanning an alias |
+| 02_Functions/04_People-and-Education/Policies/quintuple-code-of-conduct-v1.0.md | yaml-error: while scanning an alias |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Design-Asset-Map.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Design-Asset-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
-| 02_Functions/04_People-and-Education/Compliance/statutory-compliance-audit-v1.1.md | yaml-error: while scanning an alias |
-| 02_Functions/04_People-and-Education/Policies/quintuple-code-of-conduct-v1.0.md | yaml-error: while scanning an alias |
+| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Accreditation-Recognition-Roadmap.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/CSR-Sponsorship-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Capstone-IP-Consent-Form.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/College-MoU-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Faculty-Co-facilitator-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/IP-Doctrine.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/NAAC-Documentation-Package.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Referral-Partner-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Student-Enrolment-Terms-Privacy-Notice.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Tier3-Internship-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Contractor-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Employment-Agreement-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/University-Curriculum-Synopsis-Template.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
@@ -1213,12 +1210,6 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
@@ -1235,53 +1226,36 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Accreditation-Recognition-Roadmap.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/CSR-Sponsorship-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Capstone-IP-Consent-Form.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/College-MoU-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Faculty-Co-facilitator-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/IP-Doctrine.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/NAAC-Documentation-Package.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Referral-Partner-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Student-Enrolment-Terms-Privacy-Notice.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Tier3-Internship-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Contractor-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Employment-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/University-Curriculum-Synopsis-Template.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
+| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
 | 03_Verticals/02_MindFleet-Academy/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/03_MindFleet-Academy-Platform/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
+| 03_Verticals/03_MindFleet-Academy-Platform/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |
-| _Inbox/Website-Narrative-Canon-Change-Proposal-2026-08-20.md | no-frontmatter |
-| 08_Templates/Research/remaining-verticals-developer-integration-spec.md | no-frontmatter |
-| 07_Operations/Decision-Log/2026/Q3/D-2026-09-19-vfarm-taxonomy-correction-and-completion.md | no-frontmatter |
-| 07_Operations/Recon-Reports/Assessment-Integrity-Research-2026-06.md | no-frontmatter |
-| 07_Operations/Cowork-Packets/Stage-I-Housekeeping-Post-P1-018.md | yaml-error: mapping values are not allowed here |
-| 07_Operations/Cowork-Packets/Stage-J.2-P1-021-Observability-Author.md | yaml-error: mapping values are not allowed here |
-| 07_Operations/Cowork-Packets/Stage-K.1-Structural-Housekeeping.md | yaml-error: mapping values are not allowed here |
-| 07_Operations/Session-Summaries/MindFleet-Academy/MindFleet-Academy-Session-AP-S11-2026-08-17.md | no-frontmatter |
-| 07_Operations/Session-Summaries/quintt-website-rebuild/Session-Recap-2026-08-20-ENG-CTOPOD-01.md | no-frontmatter |
-| 07_Operations/Session-Summaries/Academy-Platform-Engineering/Academy-Platform-Engineering-Session-AP-S10-2026-08-16.md | no-frontmatter |
-| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-admin-analytics-batch-progress-discovery.md | no-frontmatter |
-| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-production-state-audit-2026-08-25.md | no-frontmatter |
-| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-self-paced-curriculum-conversion-and-staging.md | no-frontmatter |
-| _Legal-Hold/Pre-Governance-Discussion-Notes-2026-08-21.md | no-frontmatter |
-| 06_Research/03_Vertical-Intelligence/Education/Source-Research/edu-os-deep-research-report-v1.0.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/Artificial Intelligence Management System-research-report.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-015 — THE INDIAAI MISSION.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-022 — Comparative Governance Approaches of Frontier AI Vendors.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-024 Model Cards and System Cards for AI Transparency.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-025 — DATASHEETS FOR DATASETS.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-026 — AI Bill of Materials (AIBOM).md | no-frontmatter |
-| 00_Vault-System/Session-Recaps/S-44-recap.md | yaml-error: mapping values are not allowed here |
-| 00_Vault-System/Session-Recaps/Session-Recap-S-42.md | yaml-error: mapping values are not allowed here |
+| 06_Research/03_Vertical-Intelligence/Education/Source-Research/edu-os-deep-research-report-v1.0.md | no-frontmatter |
+| 07_Operations/Cowork-Packets/Stage-I-Housekeeping-Post-P1-018.md | yaml-error: mapping values are not allowed here |
+| 07_Operations/Cowork-Packets/Stage-J.2-P1-021-Observability-Author.md | yaml-error: mapping values are not allowed here |
+| 07_Operations/Cowork-Packets/Stage-K.1-Structural-Housekeeping.md | yaml-error: mapping values are not allowed here |
+| 07_Operations/Decision-Log/2026/Q3/D-2026-09-19-vfarm-taxonomy-correction-and-completion.md | no-frontmatter |
+| 07_Operations/Recon-Reports/Assessment-Integrity-Research-2026-06.md | no-frontmatter |
+| 07_Operations/Session-Summaries/Academy-Platform-Engineering/Academy-Platform-Engineering-Session-AP-S10-2026-08-16.md | no-frontmatter |
+| 07_Operations/Session-Summaries/MindFleet-Academy/MindFleet-Academy-Session-AP-S11-2026-08-17.md | no-frontmatter |
+| 07_Operations/Session-Summaries/quintt-website-rebuild/Session-Recap-2026-08-20-ENG-CTOPOD-01.md | no-frontmatter |
+| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-admin-analytics-batch-progress-discovery.md | no-frontmatter |
+| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-production-state-audit-2026-08-25.md | no-frontmatter |
+| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-self-paced-curriculum-conversion-and-staging.md | no-frontmatter |
+| 08_Templates/Research/remaining-verticals-developer-integration-spec.md | no-frontmatter |
+| AGENTS.md | no-frontmatter |
+| _Inbox/Website-Narrative-Canon-Change-Proposal-2026-08-20.md | no-frontmatter |
 
