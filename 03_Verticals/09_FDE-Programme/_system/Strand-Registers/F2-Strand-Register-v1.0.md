@@ -19,7 +19,7 @@ close_verification: not-started
 chapter_count: 9
 minutes_total: 1800
 layer_plan: {A: 6, B: 0, C: 3}
-layer_authored: {A: 6, B: 0, C: 1}
+layer_authored: {A: 5, B: 0, C: 2}
 vault_path: "03_Verticals/09_FDE-Programme/_system/Strand-Registers/F2-Strand-Register-v1.0.md"
 tags:
   - fde-governance
@@ -36,7 +36,7 @@ related:
 
 > **`agent_scope: internal-exclude`.** Build governance and authoring state; not teaching content, not indexed for the Tutor.
 >
-> **State: `authoring`.** Unit U3 is complete. Units U4 and U5 are not started. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
+> **State: `authoring`.** Units U3 and U4 are complete (6 of 9 chapters). Unit U5 is not started. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
 
 ---
 
@@ -51,7 +51,7 @@ related:
 | Live teaching instance (Blueprint §1.2) | The Tutor pipeline — chunking, hybrid retrieval, reranking, citation, abstention |
 | Layer target (§3.3) | A 6 · B 0 · C 3 |
 | Runtime posture (§8.2) | Partly hands-on — prompt work, small-corpus retrieval, toy agent loops, client-side |
-| State | `authoring` — U3 complete; U4, U5 pending |
+| State | `authoring` — U3 and U4 complete; U5 pending |
 
 ---
 
@@ -64,9 +64,9 @@ Blueprint §3.3 states F2 as **6 A / 0 B / 3 C** and names only **two** C chapte
 | F2.1.1 | Specifying the Task | U3 | A | durable | ✅ authored |
 | F2.1.2 | Examples and Context | U3 | A | durable | ✅ authored |
 | F2.1.3 | Structured Outputs and Rationale | U3 | A | durable | ✅ authored |
-| F2.2.1 | Ingestion and Chunking | U4 | A | durable | ⬜ pending |
-| F2.2.2 | Embeddings and Retrieval | U4 | A | durable | ⬜ pending |
-| F2.2.3 | Grounded Generation and Citations | U4 | **C** | durable | ⬜ pending — named C by §3.3 |
+| F2.2.1 | Ingestion and Chunking | U4 | A | durable | ✅ authored |
+| F2.2.2 | Embeddings and Retrieval | U4 | A | durable | ✅ authored |
+| F2.2.3 | Grounded Generation and Citations | U4 | **C** | durable | ✅ authored — named C by §3.3 |
 | F2.3.1 | Retrieval Quality and Reranking | U5 | A | durable | ⬜ pending |
 | F2.3.2 | Tools, Loops and Control | U5 | **C** | durable | ⬜ pending — named C by §3.3 |
 | F2.3.3 | ReAct, Multi-Agent Patterns and MCP | U5 | **C** | **fast** | ⬜ pending — **assigned C by O-F2-01** |
@@ -121,7 +121,35 @@ F2.1.3's first draft described the platform's assessment item schema by naming i
 
 ---
 
-## §5 — Open Items
+## §5 — U4 Completion Record
+
+| chapter_id | Lines | Layer | Volatility | sandbox | Gate |
+|---|---|---|---|---|---|
+| F2.2.1 Ingestion and Chunking | 393 | A | durable | `pyodide` | PASS |
+| F2.2.2 Embeddings and Retrieval | 386 | A | durable | `pyodide` | PASS |
+| F2.2.3 Grounded Generation and Citations | 418 | **C** | durable | `pyodide` | PASS |
+
+### U4 spine — cut, find, cite
+
+U4 is grounded in **ADR P-003 (RAG Pipeline)**, whose locked values are used as the worked example throughout rather than invented numbers:
+
+| Parameter | Locked value (P-003) | Used in |
+|---|---|---|
+| Chunk strategy | Section-anchored, H2/H3 boundaries | F2.2.1 |
+| Chunk size / overlap / ceiling | 512 tokens / 15% / 768 | F2.2.1 |
+| Retrieval depth | `top_k` 8 | F2.2.2 |
+| Abstention thresholds | `similarity_floor` 0.70, `min_chunk_count` 2 | F2.2.2, F2.2.3 |
+| Fusion | RRF, k = 60, equal weights | F2.2.2 |
+| Reranking | None in Phase 1; `rerank_scores` logged null | F2.2.2 |
+| Evaluation gates | faithfulness ≥ 0.90, relevancy ≥ 0.85, precision ≥ 0.80, recall ≥ 0.80 | cited, measured in F4.1.2 |
+
+**One detail of P-003 is used deliberately as teaching material:** the platform's context precision currently measures **0.656 against a 0.80 gate**. The chapter makes the student distinguish three causes — a retrieval problem, a calibration problem, or a coverage problem — because they have different remedies. Blueprint §1.2 states the principle: open defects are teaching material, and a passing test teaches less than a failing one.
+
+### Layer C discipline, verified
+
+F2.2.3 carries no `attribution` and no `source`, per CAS Addendum §9. The gate enforces this in both directions — a Layer C chapter with either field fails, as does a Layer A/B chapter without them. This makes F2.2.3 the first chapter in the canon to exercise the Layer C branch of that rule.
+
+## §6 — Open Items
 
 | ID | Item | Severity | Blocks |
 |---|---|---|---|
@@ -131,12 +159,13 @@ F2.1.3's first draft described the platform's assessment item schema by naming i
 
 ---
 
-## §6 — Handover to U4
+## §7 — Handover to U5
 
-- **Runtime posture is unchanged:** client-side Python (Pyodide). No server-side execution; retrieval exercises run over a small local corpus.
-- **The live instance changes.** U3 taught from prompting patterns; U4 teaches from the Tutor's actual pipeline — chunking metadata, hybrid retrieval, reranking, and the citation contract that requires every claim to name `chapter_id` + section.
-- **F2.2.3 is Layer C** and depends on U4's two A chapters. It should be authored last in the unit, unlike U3 where the ordering was free.
-- **The evaluation set built in U3 is the input to F4.1.1.** Do not discard the lab artefacts.
+- **U5 is the strand's remaining unit:** F2.3.1 Retrieval Quality and Reranking (A), F2.3.2 Tools, Loops and Control (**C**, named by §3.3), F2.3.3 ReAct, Multi-Agent Patterns and MCP (**C**, `fast`, assigned by O-F2-01).
+- **Runtime posture is unchanged:** client-side Python (Pyodide); toy agent loops only, no server-side execution.
+- **Reranking gets its full treatment in F2.3.1**, having been deferred in F2.2.2 — including why the platform logs `rerank_scores` null rather than omitting the field.
+- **F2.3.3 must carry a `durable_core`** (it is the strand's only `fast` chapter) and will exercise gate 8 for F2, as F1.2.3 did for F1.
+- **The evaluation set built across U3 and U4 is the input to F4.1.1/F4.1.2.** Do not discard the lab artefacts.
 
 ---
 
@@ -144,4 +173,5 @@ F2.1.3's first draft described the platform's assessment item schema by naming i
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-29 | U4 complete (F2.2.1, F2.2.2, F2.2.3) with P-003 locked values as the worked example; Layer C branch of the attribution rule exercised for the first time; layer_authored now A5/B0/C2. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-29 | Initial register, opened at U3 completion rather than strand close because O-F2-01 required resolution before U4/U5 authoring. Records the U3 completion, the specify→instantiate→constrain pedagogical spine, the F2.3.3 Layer C assignment and its reasoning, and three open items. | masterpod (Strategy & Capital) — for Founder ratification |
