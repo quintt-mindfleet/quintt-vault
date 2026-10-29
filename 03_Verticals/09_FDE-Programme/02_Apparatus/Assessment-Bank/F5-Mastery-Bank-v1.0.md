@@ -54,7 +54,7 @@ related:
 
 **Authoring note.** The answer-clustering defect occurred in Strand F1 (31 of 36 on option B), F2 (51 of 54), F3 (47 of 54) and F4 (46 of 54). No instance was visible by reading; each was found by counting after the file was written, and two of the three manual repairs introduced a second defect. This bank is written with the key in the first position and balanced by `_system/balance-mcq-key.py`, which captures each item's correct answer text before moving it, restores block spacing as part of the permutation, and verifies by re-parsing the written file. §6 states the measured result.
 
-**Density note.** F5 is three units of three chapters at six MCQ and two SA per chapter, which is 18 and 6 per unit — the density of F1, F2 and F3 and the Blueprint §4.3 target. The strand's content is procedural rather than definitional, so items test whether a student can apply a named method (which phase of a discovery, which part of a refusal, which column of a register) rather than whether they can recall its label. Distractors are therefore drawn from the neighbouring step or the adjacent instrument, because that is where an unpractised student actually goes wrong.
+**Density note.** F5 is three units of three chapters at six MCQ and two SA per chapter, which is 18 and 6 per unit — the density of F1 and F2 and the Blueprint §4.3 target, and the density to which F3 and F4 do not conform. The strand's content is procedural rather than definitional, so items test whether a student can apply a named method (which phase of a discovery, which part of a refusal, which column of a register) rather than whether they can recall its label. Distractors are therefore drawn from the neighbouring step or the adjacent instrument, because that is where an unpractised student actually goes wrong.
 
 ---
 
@@ -678,7 +678,7 @@ related:
 | F5.3.2 Demonstration and Executive Narrative | U12-07 to U12-12 | U12-03 to U12-04 | **C** |
 | F5.3.3 Handover and Retrospective | U12-13 to U12-18 | U12-05 to U12-06 | **C** |
 
-**Blueprint §4.3 arithmetic.** 54 MCQ and 18 SA across three units of three chapters is 18 and 6 per unit and 6 and 2 per chapter, matching F1, F2 and F3 exactly. Strand F4 is the programme's one deviation, at 27 and 9 per unit; that overshoot is recorded in the F4 bank and is not repeated here. The programme total on this density is 216 MCQ and 72 SA, which is the Blueprint's stated target bank.
+**Blueprint §4.3 arithmetic.** 54 MCQ and 18 SA across three units of three chapters is 18 and 6 per unit and 6 and 2 per chapter, matching F1 and F2. **F3 and F4 both deviate at 27 and 9 per unit** — each is six chapters across two units carrying 54 MCQ and 18 SA, so each is one and a half times the target. An earlier version of this paragraph named F4 as the programme's only deviation and claimed to match F3 exactly; that was wrong and is corrected here, having been measured from the banks on disk rather than from the strand register's summary. F5 returns to the Blueprint density. The programme total at that density is 216 MCQ and 72 SA; the banks in fact hold 252 and 84, and the difference is attributable to F3 and F4 in equal parts.
 
 ---
 

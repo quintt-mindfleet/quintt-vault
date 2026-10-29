@@ -194,7 +194,7 @@ One. **F5.3.3** failed gate 10, the assessment-leakage detector, on a table colu
 
 **Gate state at close.** `validate-fde-chapter.py` reports **36 chapters, 0 failures**, and its `--self-test` passes. The mastery banks stand at 36 + 54 + 54 + 54 + 54 = 252 MCQ and 12 + 18 + 18 + 18 + 18 = 84 SA.
 
-**One honest discrepancy, recorded rather than smoothed.** Blueprint §4.3 targets 216 MCQ and 72 SA programme-wide at 18 and 6 per unit. The banks total 252 and 84 because **F4 was authored at 27 and 9 per unit, one and a half times the target.** The F4 bank's coverage paragraph asserted that this preserved the density of F1 and F2, which was false; that sentence has been corrected in place in the F4 bank, the deviation is now stated as a deviation, and F5 returns to the Blueprint density. The items themselves were sound and balanced by tool, so none were deleted.
+**One honest discrepancy, recorded rather than smoothed — and corrected after being got wrong once.** Blueprint §4.3 targets 216 MCQ and 72 SA programme-wide at 18 and 6 per unit. The banks hold **252 and 84**. The first version of this paragraph attributed the whole excess to F4 alone and claimed F5 matched F3 exactly; measurement of the banks and their `units[]` fields showed that **F3 is also at 27 and 9 per unit**, so the excess is eighteen MCQ and six SA from each of two strands. F1, F2 and F5 sit at the Blueprint density of 18 and 6 per unit; F3 and F4 are the two deviations, and the F3 and F5 banks now both say so in their own coverage paragraphs. The items were sound and balanced by tool, so none were deleted. The lesson is the one this register keeps teaching: the aggregate had been *described* in three documents and *measured* in none.
 
 ---
 
@@ -203,7 +203,7 @@ One. **F5.3.3** failed gate 10, the assessment-leakage detector, on a table colu
 | ID | Item | Severity | Blocks |
 |---|---|---|---|
 | O-F5-01 | ~~Answer-clustering recurs~~ — **CLOSED before commit**: tool run on the bank with `before: {'A': 54}`, balanced result written into bank §6 as a measurement | Resolved | — |
-| O-F5-02 | F4 bank density is 27 MCQ and 9 SA per unit against the Blueprint's 18 and 6; corrected in the F4 bank's coverage paragraph and recorded here | Recorded | Nothing. Founder may prefer to delete 18 items, which is not recommended: it would remove F4.1.2 and F4.2.3 coverage |
+| O-F5-02 | **F3 and F4** banks are each at 27 MCQ and 9 SA per unit against the Blueprint's 18 and 6 — 252/84 programme-wide against a 216/72 target. Corrected in both banks' coverage paragraphs and recorded here | Recorded | Nothing. Founder may prefer to delete 18 items from each, which is not recommended: it would remove Layer C coverage from both strands |
 | O-F3-01 | Data-plane material (event time, watermarks, the serving path) has no slot in the ratified 36-lesson spine | Non-blocking | Founder decision on 36-vs-37, carried from the F3 register |
 | O-F2-01 | Blueprint v1.0.2 patch still recommended to name F2.3.3 in §3.3 and to state the per-chapter density | Housekeeping | Nothing |
 | O-F1-04 | `type: canon-chapter` absent from `CANONICAL_TYPES` in `generate-vault-index.py` | Recorded | Vault-Index regeneration flags all 36 authored chapters |
