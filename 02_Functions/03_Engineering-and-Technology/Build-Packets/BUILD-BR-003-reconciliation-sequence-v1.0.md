@@ -2,7 +2,7 @@
 title: "BUILD-BR-003 — the reconciliation sequence: main to production parity"
 type: sop
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -16,6 +16,7 @@ related:
   - "[[Branch-Reconciliation-Results-2026-10-30-v1.0]]"
   - "[[AUDIT-BR-001-branch-reconciliation-v1.0]]"
   - "[[RECON-BR-002-branch-topology-v1.0]]"
+  - "[[Recon-BR-002-Results-2026-10-30-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
 ---
 
@@ -32,6 +33,29 @@ It brings `main` in each repository up to **the code production is recorded as r
 That rule matters. On api, the production commit `3b4c93b` is contained by both `feat/org-dashboard` (25 extra commits) and `feat/org-analytics` (28). The longest branch ends at `36e248e` — the REL3 candidate **rolled back on 15 October**. Picking by length would put rolled-back code on `main`. Picking by *shortest containing branch* reaches parity at `3b4c93b` and leaves the unshipped tail outside, where it belongs until someone decides on it.
 
 **It does not deploy.** Merging `main` forward and deploying are separate acts with separate gates (`Build-Discipline-Framework` §4, §5). After this packet the repositories are consistent; what runs in production is unchanged until a deploy packet says otherwise.
+
+## The topology, now measured (v1.1)
+
+`RECON-BR-002` was run. The estate is a trunk with side branches, and the frontend forks:
+
+- **api** — `fix/certificate-name-and-title` → `org-roster-foundation` → `org-dashboard` → `org-analytics`. Production `3b4c93b` sits at the top of `org-dashboard`.
+- **frontend** — `org-frontend` → `org-dashboard` → **fork**: one line runs `org-analytics` → `programme-catalogue`, the other runs `programme-release` → `start-here-trim`. Production `7421c03` is at the top of `start-here-trim`.
+- **platform** — two independent tips. **tutor, infra** — nothing outside `main`.
+
+**Two consequences that shape this packet.** First, one merge per repository is not enough to close the frontend gap — `programme-catalogue` is a 29-commit sibling that no merged branch contains. Second, that sibling must **not** be merged: its catalogue content already shipped as REL5 (frontend v25 `4847314`) on the other line, under different SHAs, so a merge would apply it twice.
+
+### Branches this packet leaves outside `main`, deliberately
+
+| Branch | Commits | Why it stays out | Handled in |
+|---|---|---|---|
+| api `feat/org-analytics` | 28 (3 above production) | tip is `36e248e`, the REL3 candidate rolled back 15 Oct | Step 4 |
+| api `feat/c00-org-contracts` | 2 | pairs with frontend; merge both or neither | Step 4 |
+| api `fix/admin-students-auth-response-shape` | 1 | single commit, intent not recorded | Step 4 |
+| frontend `feat/programme-catalogue` | 29 | contains 4 unreleased analytics commits; catalogue already shipped as REL5 | Step 4 |
+| frontend `feat/auth-visual-redesign` | 11 | pre-PR-#10 visual work, likely superseded | Step 4 |
+| frontend `feat/c00-org-contracts` | 2 | pairs with api | Step 4 |
+| platform `feat/items-tier1-reconcile` | 7 | PR #12, content decision | Step 4 |
+| platform `fix/e09-learner-segment-headings` | 1 | PR #9, re-check after #12 | Step 4 |
 
 ## RULES — different from the audit packets, because this one writes
 
@@ -115,12 +139,12 @@ echo "files_touched=$(git diff --name-only "$BASE"..."$TARGET" | wc -l | tr -d '
 git diff --name-only "$BASE"..."$TARGET" | head -20 | sed 's/^/    /'
 ```
 
-**The `PROD_SHA` values — the vault's record of what production runs**, from the tracker's evidence index:
+**The `PROD_SHA` values — the vault's record of what production runs**, from the tracker's evidence index. The right-hand column records what a measured run produced on 30 October, so a deviation is visible rather than absorbed:
 
 | Repo | `PROD_SHA` | Source | What to expect |
 |---|---|---|---|
-| `academy-api` | `3b4c93b` | Releases 15 Oct; api unchanged 16 Oct | target `feat/org-dashboard`, 25 extra, `feat/org-analytics` (28) rejected |
-| `academy-frontend` | `7421c03` | Releases 16 Oct, frontend v26 | target `feat/start-here-trim`. **Report `ff_possible` either way** — if `no`, the two lines diverged (main has PR #10) and Step 3 is a true merge; if `yes`, the stack already contains PR #10 and Step 3 is a fast-forward |
+| `academy-api` | `3b4c93b` | Releases 15 Oct; api unchanged 16 Oct | target `feat/org-dashboard`, 25 extra, `feat/org-analytics` (28) rejected — **measured 30 Oct, matches** |
+| `academy-frontend` | `7421c03` | Releases 16 Oct, frontend v26 | target `feat/start-here-trim`, 30 extra. **`ff_possible=no` is expected** — main holds the PR #10 merge, the branch line is based on PR #10's head `531a645`. A true merge, and `cert_fix_retained=yes` must follow |
 | `academy-platform` | `none` | main is production | preflight exits immediately |
 | `academy-tutor` | `none` | main is production | preflight exits immediately |
 | `academy-infra` | `none` | main is production | preflight exits immediately |
@@ -181,8 +205,11 @@ Paste the output. Stop.
 
 Target: `3b4c93b`, reached via `feat/org-dashboard`. **`feat/org-analytics` stays outside** — it adds three commits on top, ending at the rolled-back `36e248e`.
 
+The api working directory is currently checked out on `feat/org-analytics`, not `main` — expect `git status` to show that branch before you switch. A second worktree holds `3b4c93b` detached for production evidence; **leave it alone**, it is not part of this sequence.
+
 ```bash
 cd /path/to/academy-api
+echo "current_branch_before=$(git rev-parse --abbrev-ref HEAD)"   # expect feat/org-analytics
 D=$(git symbolic-ref refs/remotes/origin/HEAD --short | sed 's#^origin/##'); [ -n "$D" ] || D=main
 git fetch --all --prune --quiet
 git switch -c chore/reconcile-main-to-production "origin/$D"
@@ -242,6 +269,8 @@ else
 fi
 ```
 
+> **Do not merge `feat/programme-catalogue` here, and do not merge it after this.** It is a sibling of the branch you are merging: 29 commits, containing 4 unreleased analytics commits, and its catalogue content was already shipped as REL5 (`4847314`, frontend v25) on the line you are merging now — under different SHAs. Merging both lines re-applies that content. It is listed as a decision in Step 4, not as work in Step 3.
+
 **Expect:** `dry_merge_rc=0`, then `prod_on_branch=yes` and **`cert_fix_retained=yes`** — those two are the requirement, and they must hold whether the merge is a fast-forward or a true merge.
 
 `diverged_both_ways_check` reporting **both numbers non-zero** is the signature of a true merge and should be reported, not smoothed over. `0 N` means it was a fast-forward and PR #10 was already inside the stack. Either is acceptable; what is not acceptable is `cert_fix_retained=no`, which would mean the certificate fix was dropped.
@@ -254,14 +283,36 @@ Paste the output. Stop.
 
 ---
 
-## Step 4 — Platform's two open PRs (a content decision, not mechanics)
+## Step 4 — The decisions this packet does not make
 
-Platform's `main` already matches its production. Nothing is stranded. What remains is two open pull requests, and merging them changes **content learners see** — which is a decision, not a reconciliation.
+Eight branches remain outside `main` after Steps 2 and 3, plus two open platform PRs. Each is a decision. **None is a merge this packet may perform**, and the reason is the same in every case: the choice depends on what the content should be, not on what git says is possible.
 
-Do not merge these in this packet's mechanical flow. Read them, decide, then merge on GitHub in this order, re-running the preflight between them:
+**Platform's two open PRs** — `main` already matches production there, so nothing is stranded; these change what learners see:
 
-1. **PR #12** `feat/items-tier1-reconcile` — 7 commits of Tier 1 reconcile and Tier 2 item bank. Note B-31: its validator gate fails until the 0098 changes are synced.
-2. **PR #9** `fix/e09-learner-segment-headings` — 1 commit. Re-check it after #12, since both touch seeded content.
+1. **PR #12** `feat/items-tier1-reconcile` — 7 commits, 56 files. B-31 records that its validator gate fails until the 0098 changes are synced, so it may not be mergeable as it stands.
+2. **PR #9** `fix/e09-learner-segment-headings` — 1 commit. Re-check after #12: both touch seeded content.
+
+**The frontend pair** — `feat/programme-catalogue` (29) and `feat/auth-visual-redesign` (11):
+
+- `programme-catalogue` holds 4 unreleased analytics commits (`ee9bc10`, `9aa6784`, `8335088`, `9ecbcdf`) on top of `org-dashboard`. The catalogue part already shipped as REL5. **What is genuinely unshipped is the analytics work** — so the decision is *"do we still want C-21/C-22?"*, and if yes the right move is a fresh branch off the new `main` carrying just those four, not a merge of the whole line.
+- `auth-visual-redesign` is 11 commits of visual work based before PR #10. It is the only explicit redesign attempt in the estate. **Read it before the frontend redesign is scoped** — if it was rejected, that is knowledge the redesign needs.
+
+**The cross-repository pair** — `feat/c00-org-contracts` on api (2) and frontend (2), both based on older mains. Merge both or neither; one half alone is worse than neither.
+
+**api's two stragglers** — `feat/org-analytics` (28) ends at the rolled-back `36e248e`, so the three commits above production stay out until someone decides on REL3. `fix/admin-students-auth-response-shape` (1 commit, `0de37b7`) has no recorded intent anywhere in the tracker; establish why it exists before deciding.
+
+```bash
+# api
+cd /path/to/academy-api
+for b in feat/org-analytics feat/c00-org-contracts fix/admin-students-auth-response-shape; do
+  printf '%-45s %s\n' "$b" "$(git log --oneline -1 "origin/$b" 2>/dev/null)"
+done
+# frontend
+cd /path/to/academy-frontend
+for b in feat/programme-catalogue feat/auth-visual-redesign feat/c00-org-contracts; do
+  printf '%-45s %s\n' "$b" "$(git log --oneline -1 "origin/$b" 2>/dev/null)"
+done
+```
 
 ```bash
 cd /path/to/academy-platform
@@ -306,6 +357,8 @@ done
 
 **Expect:** a list of `deleted` lines, a `MERGED-ON-ORIGIN` list, and any `KEPT` lines — **a `KEPT` line is a finding, not a failure.** Delete remote branches only from the `MERGED-ON-ORIGIN` list, one at a time, with `git push origin --delete <name>`, and not in the same turn as anything else.
 
+**Never remove `/Users/ag/Desktop/P-ENG05-F7v2-evidence/api-3b4c93b`.** That worktree holds `3b4c93b` detached — the api production SHA — and is the evidence checkout for everything recorded about api v19/v21. `git worktree prune` only drops records for directories that are already gone; it will not delete this. Do not run `git worktree remove` against it.
+
 **Worktrees and stashes are not deleted by this step.** `prune` only removes administrative records for worktrees whose directories are already gone. A live stale worktree (`rel5-fe`, `platform-release`) holds files and must be removed with `git worktree remove <path>` after you have confirmed nothing uncommitted lives there. The api stash is unexamined; look at it with `git stash show -p` before dropping anything.
 
 ### STOP GATE after Step 5
@@ -348,4 +401,5 @@ Paste the output. Stop.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | Revised after `RECON-BR-002` measured the topology. Adds the measured branch lines and the frontend fork; a table naming the eight branches this packet deliberately leaves outside main and where each is handled; the api checkout note (working directory is on `feat/org-analytics`) and the instruction not to touch the `3b4c93b` evidence worktree; a guard against merging `programme-catalogue`, whose catalogue content already shipped as REL5 under different SHAs and would be re-applied; and Step 4 broadened from two platform PRs to the full set of content decisions. Merge targets are unchanged and now carry the values a measured run produced. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-10-30 | First write packet in the sequence. Merges by a mechanical rule — the branch containing the recorded production commit with the fewest extra commits — rather than by branch length, because the longest api branch ends in a release that was rolled back. Seven rules adapted for a packet that writes: one step per turn, never deploy, never rewrite history, never delete without an ancestry proof, stop on conflict. Every step has a rehearsed rollback; the revert path was tested and restores the pre-merge tree exactly. | masterpod (Strategy & Capital) |

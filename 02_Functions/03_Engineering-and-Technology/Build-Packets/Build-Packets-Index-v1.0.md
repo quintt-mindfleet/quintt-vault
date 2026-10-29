@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -11,6 +11,7 @@ tags: [build-packet, standing-index, relay]
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packets/Build-Packets-Index-v1.0.md"
 related:
   - "[[Audit-Packet-Standard-v1.0]]"
+  - "[[Recon-BR-002-Results-2026-10-30-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
 ---
@@ -32,7 +33,7 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
 | `BUILD-BR-003` | **all five at once** | 7 | **The write step.** Merges `main` to production parity by the shortest-containing-branch rule, preserves the five single-copy branches, and cleans up only what ancestry proves |
 
-**Results:** the five repository audits have been executed, and the branch audit too: [[Branch-Reconciliation-Results-2026-10-30-v1.0]]. `AUDIT-BR-001` was written afterwards, on the finding that branch state across five repositories has never been reconciled in one place. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
+**Results:** the five repository audits have been executed, the branch audit too ([[Branch-Reconciliation-Results-2026-10-30-v1.0]]), and the topology run that followed it ([[Recon-BR-002-Results-2026-10-30-v1.0]]). The topology is a trunk with side branches; the frontend forks. `AUDIT-BR-001` was written afterwards, on the finding that branch state across five repositories has never been reconciled in one place. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
 
 All five are read-only. None requires a credential. Each ends with an evidence bundle whose parts include at least one check whose correct answer is *nothing found*.
 
@@ -74,3 +75,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.2 | 2026-10-30 | Adds `AUDIT-BR-001` (branch reconciliation across all five repositories, one opencode window) as step 0 of the order: a build packet applied to a stale checkout cannot merge. | masterpod (Strategy & Capital) |
 | v1.3 | 2026-10-30 | Adds `RECON-BR-002` at step 2 and points at the branch results record. Depth is not a proxy for merge safety: the longest api branch ends in a release that was rolled back. | masterpod (Strategy & Capital) |
 | v1.4 | 2026-10-30 | Adds `BUILD-BR-003`, the first write packet: merge main to production parity by the shortest-containing-branch rule, then hygiene guarded by ancestry. | masterpod (Strategy & Capital) |
+| v1.5 | 2026-10-30 | Points at the RECON-BR-002 results. Records that the frontend forks at `org-dashboard`, so one merge per repository is not a sufficient rule. | masterpod (Strategy & Capital) |

@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.16
+version: v1.17
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -11,6 +11,7 @@ tags: [academy-platform, pmo, tracker]
 related:
   - "[[academy-platform-engineering-handoff]]"
   - "[[Branch-Reconciliation-Results-2026-10-30-v1.0]]"
+  - "[[Recon-BR-002-Results-2026-10-30-v1.0]]"
   - "[[Audit-Results-2026-10-30-Academy-Repos-v1.0]]"
 supersedes:
   - "Academy Completion Register v1.0 and v1.1 (chat drafts)"
@@ -147,7 +148,7 @@ EXECUTED 11 Oct
 | B-22 | Production-only columns and closers exist out of band (not created by committed migrations) | ENG | Engineering | OPEN | Carried from the E-09 close-out, 13 Oct. ENG to restate the exact objects. |
 | B-23 | Out-of-band edit process: how a production change made outside a migration is recorded and reconciled | ENG | Engineering | OPEN | Carried from the E-09 close-out. Rule meanwhile: every production change gets a migration or a tracker row. |
 | B-24 | Intermittent lesson 404 on the learner lesson page | ENG | Engineering | OPEN | Carried from the E-09 close-out; cause not found. Not reproduced: the 13 Oct E2E drove the API, not lesson pages. 12 loads of S01/S04 all 200, not reproduced. |
-| B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | OPEN | PILOT-GATE, raised 30 Oct. `AUDIT-BR-001` made it concrete: api main is `d29eec5` while recorded production is `3b4c93b`, 25 commits away and sitting mid-`feat/org-dashboard`; frontend main is `a9aa8aa8` while the last recorded release v26 is `7421c03` on `feat/start-here-trim`, 30 commits away. The frontend has no SHA stamp, so which commit is deployed cannot be determined at all (N-20). **Do not fix by merging the longest branch**: the api tip `feat/org-analytics` = `36e248e`, the REL3 candidate rolled back on 15 Oct (N-28). Topology and merge cost come from RECON-BR-002. See [[Branch-Reconciliation-Results-2026-10-30-v1.0]]. |
+| B-25 | Production runs unmerged branches: reconcile so main equals production | ENG | Engineering | OPEN | PILOT-GATE, raised 30 Oct. `AUDIT-BR-001` made it concrete: api main is `d29eec5` while recorded production is `3b4c93b`, 25 commits away and sitting mid-`feat/org-dashboard`; frontend main is `a9aa8aa8` while the last recorded release v26 is `7421c03` on `feat/start-here-trim`, 30 commits away. The frontend has no SHA stamp, so which commit is deployed cannot be determined at all (N-20). **Do not fix by merging the longest branch**: the api tip `feat/org-analytics` = `36e248e`, the REL3 candidate rolled back on 15 Oct (N-28). Topology and merge cost come from RECON-BR-002. See [[Branch-Reconciliation-Results-2026-10-30-v1.0]].  30 Oct, `RECON-BR-002` measured the topology: `3b4c93b` sits at the top of `feat/org-dashboard`, which `feat/org-analytics` contains (25 vs 28 commits); frontend `7421c03` is the top of `feat/start-here-trim`, and the frontend **forks** at `org-dashboard` — `programme-catalogue` is a sibling tip no merged branch will contain. Merge targets are now proven, not inferred. See [[Recon-BR-002-Results-2026-10-30-v1.0]]. |
 | B-26 | Rubric model: the capstone gate needs exactly one rubric per tenant; migration 0088 (a second rubric) must not be applied | ENG | Engineering | OPEN | Production rubric count verified 1 on 13 Oct. 0088 is on platform main but unapplied. Decide the model (open decision 7) and guard it before any deploy dispatch. |
 | B-27 | Read the production migration ledger, reconcile with 0080-0098 on disk, add a pre-flight to platform-deploy | ENG | Engineering | OPEN | platform-deploy is dispatch-only with confirm=DEPLOY; it ran twice on 12 Oct (one success, one failure). Query: select version from supabase_migrations.schema_migrations where version >= '0070' order by version. Not yet read. RULE: nobody dispatches before the 15 Oct demo. 13 Oct 23:30: ledger read: highest recorded version is 0061; nothing from 0062 to 0098 is recorded (unrecorded does not prove unapplied). The platform-deploy workflow (id 362226081) was disabled manually as a mechanical guard; re-enable only after reconcile. PHASE: PILOT-GATE.  30 Oct, platform 1d10c56: a second ungated path exists — pipeline/migrate.ts (npm run db:migrate) applies all 96 migrations over DATABASE_URL with no confirm, ref or CI check and no dry run, then grants ALL to anon and authenticated. Disabling the workflow closed one door, not both (N-01, N-02, [[Audit-Results-2026-10-30-Academy-Repos-v1.0]]). |
 | B-28 | Certificate holder name: the artifact is cached at viva time, so first_name and last_name must be on the profile first | ENG | Engineering | OPEN | Real-signup capture of first_name, last_name and tenant_id on profiles is unverified. Follow-up: do not persist an artifact that has no holder name. Demo: set the name before recording the viva. R1 findings: signup route.tsx:62 captures no names; handle_new_user 0035:44; guard absent CertificateService.ts:64-75. Follow-up post-demo on api #7: refuse/error on an empty holder name; capture names at signup. 15 Oct: profile returns one merged name field and name_present true for the H2 learner; REQUIRE_PROFILE_NAMES still unset on production; stays OPEN. PHASE: PILOT-GATE. |
@@ -217,8 +218,8 @@ EXECUTED 11 Oct
 | C-18 | assessor_origin, cohort funding type, per-assignment conflict declaration | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 | C-19 | certificate wording and verify status (valid, under review, revoked) per D43 | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
 | C-20 | viva recording capture, consent, retention (scope unknown: how vivas run today is not recorded) | ENG | Engineering | NOT STARTED | Policy from Strategy D40-D44; needed before the first viva by a college assessor; pilot vivas are Quintuple-assessed. |
-| C-21 | Org dashboard: learning_status, status and tier counts, stalled list, status chips, filters | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending.  30 Oct: `api 3b4c93b` and `frontend bc3f5eb` are both on unmerged branches, not on main (B-25). |
-| C-22 | Platform overview /admin/overview | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending.  30 Oct: `api 3b4c93b` and `frontend bc3f5eb` are both on unmerged branches, not on main (B-25). |
+| C-21 | Org dashboard: learning_status, status and tier counts, stalled list, status chips, filters | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending.  30 Oct: `api 3b4c93b` and `frontend bc3f5eb` are both on unmerged branches, not on main (B-25).  30 Oct: both halves sit on the branch line the parity merge will land — api `3b4c93b` (top of `feat/org-dashboard`) and frontend `bc3f5eb` (an ancestor of `feat/start-here-trim`). The merge closes the "not on main" gap; the AG visual check is still owed. |
+| C-22 | Platform overview /admin/overview | ENG | Engineering | REVIEW | api 3b4c93b, frontend bc3f5eb. Deployed 15 Oct; AG visual check pending.  30 Oct: `api 3b4c93b` and `frontend bc3f5eb` are both on unmerged branches, not on main (B-25).  30 Oct: both halves sit on the branch line the parity merge will land — api `3b4c93b` (top of `feat/org-dashboard`) and frontend `bc3f5eb` (an ancestor of `feat/start-here-trim`). The merge closes the "not on main" gap; the AG visual check is still owed. |
 | C-23 | Org flow close-out on production: revoke frees the seat and withdraws access; an org_admin claim; a second organisation and a cross-organisation check for an org_admin; the admin report and CSV viewed | ENG | Engineering | OPEN | PHASE: PILOT-GATE. Evidence: none yet. |
 
 ## D. Completion, mastery, certificates (ENG, AG as SME)
@@ -349,8 +350,8 @@ EXECUTED 11 Oct
 
 | ID | Task and done-when | Lane | Domain | Status | Evidence / note |
 |---|---|---|---|---|---|
-| L-01 | Catalogue dashboard: AI Governance tile with progress and Continue, coming-soon tiles unchanged | ENG | Engineering | DONE | REL5, frontend release v25 (4847314), 16 Oct 2026. |
-| L-02 | Programme page /programme/$slug (tiers, learning signals, banner) and the one-time Start here step | ENG | Engineering | DONE | REL5. |
+| L-01 | Catalogue dashboard: AI Governance tile with progress and Continue, coming-soon tiles unchanged | ENG | Engineering | DONE | REL5, frontend release v25 (4847314), 16 Oct 2026.  30 Oct: the work was promoted into the release line, not merged — `feat/programme-catalogue` still holds the origin commits under different SHAs (`8221fc4` against `c6f327c`). **Do not merge that branch**: it would re-apply REL5 content (N-30). |
+| L-02 | Programme page /programme/$slug (tiers, learning signals, banner) and the one-time Start here step | ENG | Engineering | DONE | REL5.  30 Oct: the work was promoted into the release line, not merged — `feat/programme-catalogue` still holds the origin commits under different SHAs (`8221fc4` against `c6f327c`). **Do not merge that branch**: it would re-apply REL5 content (N-30). |
 | L-03 | Start here content: How it works, Tier structure, Who benefits, Career pathways with footnote (AG approved the wording 15 Oct; the Lessons section removed) | ENG | Engineering | DONE | REL6, frontend release v26 (7421c03). |
 | L-04 | Strategy validation of the career streams and pathway wording with employers, plus the recognition statement | ENG | Strategy | OPEN | AG approved the text on 15 Oct; hiring claims are unresearched. |
 | L-05 | Move each pathway line inside its stream card under "Prepares you for" | ENG | Engineering | OPEN | post-demo. |
@@ -390,6 +391,12 @@ Produced by the five repository audit packets and verified against the vault in 
 | N-26 | `fix/certificate-name-and-title` merged on frontend (`531a645`) but stranded on api (`3221a12`, PR #7 open since 13 Oct) | ENG | Engineering | OPEN | User-facing certificate fix exists on one half of the pair only. |
 | N-27 | Platform PR #9 `fix/e09-learner-segment-headings` (`9e65968`) open and not in the vault record | ENG | Engineering | OPEN | Second open PR on the same repo, unrecorded. |
 | N-28 | api `feat/org-analytics` tip `36e248e` is the REL3 candidate rolled back 15 Oct (`HELD: no GO`) | ENG + STRAT | Strategy | OPEN | PILOT-GATE. Merging by depth would put rolled-back code on main. Reconcile to production parity instead. |
+| N-29 | Frontend forks at `org-dashboard`: `programme-catalogue` (29) and `start-here-trim` (30) are sibling tips; one merge cannot close the gap | ENG | Engineering | OPEN | `programme-catalogue` still holds 4 unreleased analytics commits (`ee9bc10`, `9aa6784`, `8335088`, `9ecbcdf`) above `org-dashboard`. |
+| N-30 | Merging `programme-catalogue` would re-apply content already shipped as REL5 (frontend v25 `4847314`) | ENG + STRAT | Strategy | OPEN | Same content, different SHAs. The catalogue shipped by promotion, not merge. Decision is whether C-21/C-22 analytics is still wanted, and if so take those four commits onto a fresh branch. |
+| N-31 | `feat/c00-org-contracts` is stranded on both sides: api `29930cd` (2) and frontend `9dbad30` (2) | ENG | Engineering | OPEN | Cross-repository pair. Merge both or neither; one half alone is worse than neither. |
+| N-32 | `feat/auth-visual-redesign` holds 11 commits of stranded visual work based before PR #10 | ENG + STRAT | Strategy | OPEN | 26 files, +546/-262. Read before the frontend redesign is scoped: it may already contain a rejected attempt. |
+| N-33 | api working directory is checked out on `feat/org-analytics`, not `main` | ENG | Engineering | OPEN | Production-plus-three, tip = rolled-back `36e248e`. Any recent command run there operated on non-production code. Preserve the `3b4c93b` evidence worktree; never prune it. |
+| N-34 | The five at-risk branches are stale, not recent | ENG | Engineering | OPEN | Two-way diffs show mass deletions (`hotfix/d2-version-stamp` +1477/-8703) because they predate months of main. Push for preservation; do not merge. |
 
 # 7. Open decisions
 
@@ -474,6 +481,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.17: `RECON-BR-002` verified and recorded in [[Recon-BR-002-Results-2026-10-30-v1.0]]. Six new rows, N-29 to N-34; B-25 now carries the measured topology; C-21/C-22 noted as landable by the parity merge; L-01/L-02 flagged against merging `programme-catalogue`. No row moved to DONE. |
 | 2026-10-30 | v1.16: `AUDIT-BR-001` branch reconciliation across all five repositories verified and recorded in [[Branch-Reconciliation-Results-2026-10-30-v1.0]]. Ten new rows, N-19 to N-28 (three pilot gates); B-25 quantified and raised to OPEN; notes on B-15, C-21 and C-22. Tutor and infra clean on both absence checks. No row moved to DONE. |
 | 2026-10-30 | v1.15: five repository audit bundles verified and recorded in [[Audit-Results-2026-10-30-Academy-Repos-v1.0]]. New section M (N-01 to N-18, nothing folded into the section 11 counts yet). Notes on B-03, B-19, B-27, B-35, B-38, B-51, C-01, F-02 and I-04. No row moved to DONE: the api audit ran at v11 against a v19 production, so its findings are static evidence at a commit, not production proof. |
 | 2026-10-16 | v1.14: added section L (programme catalogue and Start here, L-01 to L-06) and B-66 to B-68; B-45 -> DONE (test 6 repaired, gate 9/0/1), B-52, B-64 and K-01 notes; open decisions 15 to 17; evidence rows for the P-ENG05-F7v/F7v2/REL3/REL3b/P-ENG06-HS0/HS0b/P-ENG07-UI0-UI1-UI1v/REL5/REL6 digests, the 16 Oct releases and the rollback chain. Counts recomputed. |
@@ -502,7 +510,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 # 11. Counts
 
-(Computed from the task tables, as of the status date. Section M's 28 audit findings are excluded until the next full recount.)
+(Computed from the task tables, as of the status date. Section M's 34 audit findings are excluded until the next full recount.)
 
 | Status | Tasks |
 |---|---|
