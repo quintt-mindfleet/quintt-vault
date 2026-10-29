@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -28,6 +28,8 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
+
+**Results:** all five have been executed. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
 
 All five are read-only. None requires a credential. Each ends with an evidence bundle whose parts include at least one check whose correct answer is *nothing found*.
 
@@ -62,3 +64,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-10-30 | Initial index. Names the five audit packets with the question each settles, the five-step relay procedure, the dependency order that puts the frontend last on purpose, and three things the directory is not. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-10-30 | Adds the results pointer after all five packets were executed and verified. | masterpod (Strategy & Capital) |
