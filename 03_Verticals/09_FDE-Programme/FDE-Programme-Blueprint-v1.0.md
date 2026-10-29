@@ -2,7 +2,7 @@
 title: FDE Programme — Blueprint
 type: vertical-kb
 status: draft
-version: v1.0
+version: v1.0.1
 canon_version: v1.0
 last_updated: 2026-10-29
 owner: Anand Ganesan (Founder & MD)
@@ -225,11 +225,18 @@ order. Slugs are the filename stems.
 AI Governance is locked at 33% Layer A / 22% Layer B / 44% Layer C
 ([[03_Three-Layer-Canon-Composition-v1.1]]). **FDE deviates, deliberately.**
 
-| Layer | AI Governance | FDE target | Rationale |
+| Layer | AI Governance | FDE target band | Rationale |
 |---|---|---|---|
-| A — Global Reference | 33% | **~50%** | Python, HTTP, Git, containers, integration patterns, evaluation method, consulting method are public knowledge. Claiming otherwise would fail the SMART "Accurate" criterion. |
-| B — Indian-Anchored | 22% | **~9%** | FDE is engineering, not regulation. Indian content attaches only where engineering decisions depend on it. |
-| C — Quintuple Proprietary | 44% | **~41%** | Relocated, not reduced. See §3.2. |
+| A — Global Reference | 33% | **45–55% (point target ~50%)** | Python, HTTP, Git, containers, integration patterns, evaluation method, consulting method are public knowledge. Claiming otherwise would fail the SMART "Accurate" criterion. |
+| B — Indian-Anchored | 22% | **6–12% (point target ~9%)** | FDE is engineering, not regulation. Indian content attaches only where engineering decisions depend on it. The band floor is 6%, not 9%, because §3.3 assigns 2 lessons and §3.4 states the resulting shortfall openly rather than pretending to a number the inventory does not support. |
+| C — Quintuple Proprietary | 44% | **38–48% (point target ~41%)** | Relocated, not reduced. See §3.2. |
+
+**v1.0.1 correction.** v1.0 stated the FDE target as point percentages (~50/~9/~41) while
+§3.3 assigned lessons in whole numbers that produce 50/6/44. Both rows summed to 100%, so
+the disagreement was invisible to a sum check and visible only when the two tables were
+compared. The bands above are the reconciled form: **§3.3 is the authoritative assignment**
+(lessons are whole objects; you cannot author 9% of a lesson), and this table expresses the
+tolerance around it. No decision changes — the Layer C moat floor of 35% is untouched.
 
 **Moat floor: Layer C must not fall below 35% of authored lessons.** This is a hard gate
 at authoring review. Below this floor, FDE becomes a bootcamp with a governance preface.
@@ -608,6 +615,25 @@ programme, not a lecture programme.
 One strand per packet cycle. Within a strand: unit overview → 3 lessons → mastery items
 → strand close verification.
 
+**v1.0.1 clarification — what a "unit overview" is.** v1.0 named the unit overview as the
+first step of the cycle without defining a `doc_kind`, a folder, or an `agent_scope` for it
+(recorded as O-F1-01 in [[F1-Strand-Register-v1.0]]). It is hereby ruled a **platform
+artefact, not a vault document**:
+
+- The Blueprint already models a unit as a platform `module` — "One week. The mastery-gate
+  container. Holds 3 lessons and one mastery check" (§2). The overview is a rendering of
+  module metadata over its three child lessons.
+- It therefore requires no `doc_kind`, no folder under `01_Canon/`, and no new
+  `agent_scope` rule. Nothing is added to the CAS §4 vocabulary and no precedent is set
+  that F2–F5 would inherit.
+- Authoring obligation: each unit's three chapters must carry sufficient overlapping
+  `lms_metadata` (unit_id, week, prerequisites, SMART outcomes) for the module page to be
+  generated without a separate prose document.
+
+The alternative — a `doc_kind: fde-unit-overview` in `01_Canon/` — was rejected as it
+would require the §10 gate to become doc_kind-aware (an overview has no 200-minute segment
+budget) and would place a non-chapter document in a chapter-gated folder.
+
 No strand is authored before this Blueprint is ratified. No lesson is authored before
 its strand's layer and volatility assignments are confirmed.
 
@@ -650,3 +676,4 @@ Requires Founder approval to change:
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-10-29 | Initial draft. Establishes FDE as Semester 2 of one programme; five strands / twelve units / thirty-six lessons at 200 minutes each; F{strand}.{unit}.{lesson} chapter IDs; layer composition ~50/9/41 with a 35% Layer C moat floor and a named Layer B authoring obligation; tool-volatility classification with mandatory durable_core; adoption of ADR-P-005 with the weighted-average model retired and its five components re-cast as capstone evidence; two-gate assessment with the 70%/≥2/no-critical-failure pass rule; two staff roles at 1:100; client-side-only runtime with server-side execution out of scope; corpus-boundary decomposition of the three v1.0 PDFs; two new Tutor risk classes recorded as open items. | masterpod (Strategy & Capital) — for Founder ratification |
+| v1.0.1 | 2026-10-29 | Patch, no decision change. §3.1 layer targets restated as bands (A 45–55 / B 6–12 / C 38–48) and reconciled with §3.3's whole-lesson assignment (50/6/44); §3.3 confirmed authoritative. §9.4 clarifies that the unit overview is a platform artefact rendered from module metadata, not a vault document — resolving O-F1-01 without extending the CAS `doc_kind` vocabulary. | masterpod (Strategy & Capital) — for Founder ratification |
