@@ -4,7 +4,7 @@ type: audit
 packet_type: audit
 packet_id: AUDIT-FE-001
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -118,7 +118,7 @@ The vault's `Design-System.md` v0.3 names **32 tokens** (`--accent` through `--t
 ```bash
 echo "=== token occurrences (name : count) ==="
 for t in accent accent-hover accent-tint ease err err-tint ink ink-faint ink-soft line line-soft mono paper r-lg r-md r-pill r-sm sans shadow success success-tint surface surface-2 t-2xl t-base t-lg t-num t-sm t-xl t-xs tutor tutor-tint; do
-  n=$(grep -rho -- "--$t" . --include='*.css' --include='*.scss' --include='*.ts' --include='*.tsx' --include='*.js' --include='*.json' 2>/dev/null | grep -v node_modules | wc -l | tr -d ' ')
+  n=$(grep -rhoE --include='*.css' --include='*.scss' --include='*.ts' --include='*.tsx' --include='*.js' --include='*.json' -- "--$t([^a-z0-9-]|$)" . 2>/dev/null | grep -v node_modules | wc -l | tr -d ' ')
   echo "--$t : $n"
 done
 echo "=== tokens found in total (unique) ==="
@@ -264,4 +264,5 @@ Step 5 and Step 6 decide the redesign question. If the token count is low and th
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-30 | Initial packet. Eleven read-only steps. The decisive addition is Step 5: a mechanical count of the 31 design tokens named in the vault's `Design-System.md`, which answers whether the documented design was ever built. Step 6 checks the eight governance-first UI principles for presence. Step 7 tests four tracked frontend defects, with B-66 (`AP-S9-P12`) as the required absence check. | masterpod (Strategy & Capital) |
+| v1.0 | 2026-10-30 | Initial packet. Eleven read-only steps. The decisive addition is Step 5: a mechanical count of the 32 design tokens named in the vault's `Design-System.md`, which answers whether the documented design was ever built. Step 6 checks the eight governance-first UI principles for presence. Step 7 tests four tracked frontend defects, with B-66 (`AP-S9-P12`) as the required absence check. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-10-30 | Corrects two defects found when the packet was first executed against `academy-frontend` at `a9aa8aa`. (1) Step 5 placed `--` before the token pattern, which ended option parsing and made every `--include=` argument a filename operand: the count was therefore not extension-filtered and scanned `.git/hooks/*.sample` as well (accent measured 17 unfiltered against 4 in CSS only). The presence/absence result survived, the density numbers did not. The corrected form puts the options before `--` and anchors the pattern so `--t-sm` cannot match `--t-sm-x`. (2) The changelog said 31 tokens; the document names 32. | masterpod (Strategy & Capital) |
