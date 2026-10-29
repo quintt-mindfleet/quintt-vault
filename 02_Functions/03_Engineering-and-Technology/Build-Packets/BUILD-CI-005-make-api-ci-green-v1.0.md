@@ -2,7 +2,7 @@
 title: "BUILD-CI-005 — make api CI green without rewriting an applied migration"
 type: sop
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -33,6 +33,35 @@ The tempting fix is to edit `0083` so it stops raising. **That is only safe if `
 If that is true, `0083` sits in the 0062–0098 range that production has never run, and editing it is ordinary work on unreleased code. **If it is false**, `0083` is an applied migration, its guard is protecting a real production pre-state, and rewriting it would leave production and the repository describing different things while `platform-deploy` — still disabled — is the only thing that could reconcile them.
 
 **So Step 0 decides the fix site. Do not skip it, and do not guess.**
+
+## Step 0 result — measured 30 Oct, fix site settled
+
+The gate was run. It came back **1A**, on three independent pieces of evidence:
+
+| Check | Result |
+|---|---|
+| Last successful `platform-deploy` dispatch | `38259579965`, **12 Oct 13:59Z** |
+| `0083` landed on platform `main` | `2f25bae`, **13 Oct 09:12Z** — *after* that deploy |
+| References to `0083` in `.github/`, `scripts/`, `docs/` | none |
+| B-27's ledger claim | ledger ends at `0061` — consistent |
+| **`0083` applied to production** | **no** |
+
+**The chain value is `'Activity 1 — Self-paced practice'`,** set by `0058_lesson_segments_alignment.sql:765` on `self_paced_activities[0].match_title`. `0083` line 9 asserts the exact string `'Self-paced practice'`, which **no migration produces** — the only `grep` hit for it is a substring of `0058`'s longer value.
+
+So a fresh database cannot get past `0083`. That is the whole of the 17-day red.
+
+### The repository already knew
+
+`0086_s10_activity_fix2.sql:1` says, verbatim:
+
+> E-10 S10: second attempt at the activity wording fix (0083's pre-state check assumed an old match_title that 0058 had already aligned).
+
+`0086` is the corrected follow-up — and the chain dies at `0083` before reaching it, which means **`0086` has never run anywhere**. The fix existed and was unreachable. Whatever `0083` was meant to do, `0086` already describes the corrected version of it.
+
+### Two constraints this imposes on Step 1A
+
+1. **`0083` has a second guard.** Line 10 asserts `fields[2].id='certificate_next_use'` and `fields[3].id='tier2_interest'`. Patching line 9 alone may simply expose the next wrong assertion. **Mirror `0086`'s pre-state assertions** rather than repairing line 9 in isolation — `0086` was written by someone holding the correct values.
+2. **Do not delete `0083`, and do not renumber.** `0086` is a "second attempt at 0083's fix", which means it presumes `0083` applied. Removing `0083` would make `0086` operate on a state it was not written for. Keep both; make `0083` executable.
 
 ## RULES
 
@@ -106,44 +135,57 @@ CHAIN_VALUE= <what match_title the chain actually gives S10>
 
 ---
 
-## Step 1A — Fix `0083` to match the chain (only if Step 0 said so)
+## Step 1A — Make `0083` executable (fix site is 1A)
 
 ```bash
 cd /path/to/academy-platform
 git fetch --all --prune --quiet
 git switch -c fix/0083-s10-precondition origin/main
-sed -n '1,20p' supabase/migrations/0083_s10_activity_fix.sql
+echo "=== 0083 in full ==="
+cat supabase/migrations/0083_s10_activity_fix.sql
+echo
+echo "=== 0086 — the corrected follow-up. Read every line before editing. ==="
+cat supabase/migrations/0086_s10_activity_fix2.sql
+echo
+echo "=== 0058 — what actually produces S10's pre-state ==="
+sed -n '755,775p' supabase/migrations/0058_lesson_segments_alignment.sql
 ```
 
-Now edit `0083` so the guard matches what the chain actually produces. Two acceptable shapes:
+**Read all three before writing anything.** The edit is to make `0083` assert the state `0058` actually produces, using `0086`'s assertions as the reference for what that state is — including the field-order guard at line 10.
 
-**Preferred — assert the real chain value:**
+```bash
+cd /path/to/academy-platform
+echo "=== every pre-state assertion in 0083 ==="
+grep -n "raise exception\|match_title\|certificate_next_use\|tier2_interest\|fields\[" supabase/migrations/0083_s10_activity_fix.sql
+echo "=== every pre-state assertion in 0086 ==="
+grep -n "raise exception\|match_title\|certificate_next_use\|tier2_interest\|fields\[" supabase/migrations/0086_s10_activity_fix2.sql
+```
+
+**The diff between those two lists is the work.** Every place they disagree is a guard in `0083` that describes a state the chain cannot reach.
+
+Acceptable shapes for the edit:
+
+**Preferred — assert what `0058` produces:**
 
 ```sql
--- The chain (0081/0082) gives S10 the title below. This guard previously
--- asserted 'Self-paced practice', which no committed migration produces, so a
--- fresh database could never get past this file. api CI runs this chain, and
--- was red from 13 Oct to 30 Oct as a result. See tracker N-35.
-do $$
-begin
-  if not exists (
-    select 1 from public.learner_content
-     where content_key = 'S10' and match_title = '<the value Step 0 found>'
-  ) then
-    raise exception 'S10 pre-state mismatch: expected %',
-      '<the value Step 0 found>';
-  end if;
-end $$;
+-- 0058:765 sets this value. 0083 previously asserted 'Self-paced practice',
+-- which no committed migration produces, so a fresh database could never pass
+-- this file. academy-api applies this chain on every CI run and was red from
+-- 13 Oct to 30 Oct as a result. 0086 carries the corrected pre-state and is the
+-- reference for these values. Tracker N-35, N-39.
 ```
 
-**Acceptable — make it idempotent, so a re-run is a no-op rather than an error:**
+…followed by the same assertion with `'Activity 1 — Self-paced practice'`, and **the same treatment for the `fields[2]`/`fields[3]` guard** if `0086` shows different expected values there.
+
+**Acceptable — idempotent, so a re-run is a no-op rather than an error:**
 
 ```sql
 do $$
 begin
   if exists (
     select 1 from public.learner_content
-     where content_key = 'S10' and match_title = 'Self-paced practice'
+     where content_key = 'S10'
+       and match_title = 'Self-paced practice'
   ) then
     raise notice 'S10 already in target state; nothing to do';
     return;
@@ -151,18 +193,19 @@ begin
 end $$;
 ```
 
-Do **not** delete the guard outright. Its job is to stop a mis-ordered chain from silently rewriting the wrong row. Keep the assertion; change what it asserts.
+Do **not** delete a guard outright. Its job is to stop a mis-ordered chain from silently rewriting the wrong row — which is exactly the failure `0058` vs `0083` already demonstrates. Keep the assertion; correct what it asserts.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== syntax + diff ==="
 git --no-pager diff --stat
-git --no-pager diff -- supabase/migrations/0083_s10_activity_fix.sql | head -60
+git --no-pager diff -- supabase/migrations/0083_s10_activity_fix.sql | head -80
 ```
 
----
+**Before committing:** confirm the file contains **no** reference to a value the chain does not produce. Re-read your own diff looking only for string literals.
 
-## Step 1B — Seed the pre-state in api CI (only if `0083` is applied in production)
+## Step 1B — NOT APPLICABLE (kept for the record)
+
+Step 0 established `0083_APPLIED_TO_PROD = no`, so the seed path does not apply. This section is retained because the condition could return: if a deploy history ever shows `0083` applied before this fix lands, stop and use this instead.
 
 This is the honest alternative: leave `0083` frozen, and teach api's harness to create the state production already has.
 
@@ -298,4 +341,5 @@ It does **not** mean api is deployed. Production runs whatever it ran before, an
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | Step 0 run: fix site **1A**, `0083` never deployed. Records the chain value (`0058:765` produces `Activity 1 — Self-paced practice`, not the bare string `0083` asserts), the `0086` comment that already names `0083` as the broken one, and the two constraints that follow — the second guard at line 10, and that `0083` must not be deleted because `0086` presumes it applied. Step 1A rewritten around the measured values. |
 | v1.0 | 2026-10-30 | Initial packet. Written after `RECON-BR-004` established that api CI is red for a platform-side reason that predates the reconciliation: `0083` asserts a pre-state the chain cannot produce, and api CI pins platform `main` on every run. Gates the fix site on whether `0083` has ever reached production, since rewriting an applied migration and rewriting an unreleased one are different acts. | masterpod (Strategy & Capital) |
