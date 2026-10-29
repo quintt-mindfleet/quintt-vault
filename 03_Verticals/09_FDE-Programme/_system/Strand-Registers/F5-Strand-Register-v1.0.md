@@ -8,7 +8,7 @@ units: ["U10", "U11", "U12"]
 weeks: "10-12"
 doc_kind: fde-governance
 status: draft
-version: v1.0
+version: v1.1
 canon_version: v1.0
 last_updated: 2026-10-30
 owner: Founder
@@ -211,15 +211,17 @@ One. **F5.3.3** failed gate 10, the assessment-leakage detector, on a table colu
 
 ---
 
-## §10 — Handover: what Job 1 still owes
+## §10 — Handover: Job 1 close-out
 
-**Canon is complete. Three apparatus items remain, and none of them is a chapter.**
+**Canon is complete and the apparatus is now delivered. Nothing in Job 1 remains open except the housekeeping items in §9.**
 
-| Item | What it must contain | Depends on |
-|---|---|---|
-| `02_Apparatus/Rubrics/` | The capstone rubric at four levels against the dimensions the programme has been teaching, plus the viva rubric. Must express Blueprint §4.4's pass rule: overall ≥ 70%, ≥ 2 on every dimension, and no unresolved critical safety failure, which overrides the score | §4.4, §5.2, ADR-P-005 |
-| `02_Apparatus/Faculty-Protocol/` | The exception protocol only — viva conduct, capstone assessment, escalation and incident response. **Not** classroom delivery, trainer pipeline or institutional pricing: those belong to the decommissioned cohort model and are out of remit | Separate-remits constraint; Faculty Guide survives as exception protocol only |
-| `03_Capstone/` | The capstone brief and its evidence pack, re-cast from the retired five-weighted-component model into required contents: the five components survive as sections of one artefact | §4.1, §5.2 |
+**v1.1 — apparatus delivered.** The three items this section listed as outstanding at v1.0 were authored and pushed in `d8b5dcf`:
+
+| Item | Delivered as | Scope decision recorded |
+|---|---|---|---|
+| `02_Apparatus/Rubrics/` | `FDE-Capstone-Rubric-v1.0` — five dimensions at five levels with written anchors at every level, the three-part pass rule, seven critical findings with the concealment finding marked as the one not remediable in the same cohort. `FDE-Viva-Rubric-v1.0` — five criteria, four question-design rules, three integrity findings, calibration with a drift check | Five levels rather than four: the four named levels (Developing, Competent, Strong and one absent level) could not express the difference between an artefact that is missing and one that is present and misleading, which is the most common distinction an assessor has to make |
+| `02_Apparatus/Faculty-Protocol/` | `FDE-Exception-Protocol-v1.0` — four irreducible functions, two roles, per-exception procedures, the incident route ordered read-only-scoping before change | Exceptions only. Classroom delivery, trainer pipeline, faculty multiplier and per-seat institutional economics are named in §8 of the protocol as deliberately excluded, with the rule that a need to reinstate the classroom is a finding about the delivery model |
+| `03_Capstone/` | `FDE-Capstone-Brief-v1.0` — student-facing, `agent_scope: tutor`, five evidence components mapped 1:1 to the rubric dimensions, four scenarios, the absolute safe-learning boundary | The brief is tutor-scoped because students read it; the rubric and this register are internal-exclude, which is the corpus boundary §7.2 requires and the reason they are in different folders rather than one |
 
 **The through-line to carry into the apparatus.** Each of the five strands ends on the same rule in a different register — a specification before the build, a contract at the seam, an artefact bound to a digest, a bounded claim, a register of reasons. The rubric is where that rule becomes an assessment: a capstone submitted as narrative without artefacts should not score well, and the rubric's job is to make that structural rather than a matter of the assessor's taste.
 
@@ -229,4 +231,5 @@ One. **F5.3.3** failed gate 10, the assessment-leakage detector, on a table colu
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | §10 re-titled and rewritten as a Job 1 close-out. The three apparatus items this register listed as outstanding at v1.0 are delivered in `d8b5dcf`, each with the scope decision that shaped it recorded rather than left implicit: the rubric uses five levels because four could not distinguish a missing artefact from a misleading one; the protocol names its exclusions explicitly; the capstone brief is tutor-scoped while the rubric is not, which is what puts them in different folders. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-30 | Initial register. F5 authoritative at 9/9, all Layer C per §3.3, closing the programme's canon at 36 chapters and 7,200 minutes with a measured layer aggregate of 18/2/16 against a target of 18/2/16. Records how the all-Layer-C risk was held by anchoring every chapter to a dated Quintuple artefact, discharges F4's flag about a constructed hook by stating the strand contains no constructed anecdotes, records the two U11 and one U12 gate catches, records O-F5-01 as the first strand where the answer-clustering defect was prevented before commit, and records O-F5-02 as a corrected deviation in the F4 bank rather than a silent one. Hands over the three remaining apparatus items. Strand `closed`; all four §9.4 steps satisfied. | masterpod (Strategy & Capital) — for Founder ratification |
