@@ -8,14 +8,14 @@ units: ["U6", "U7"]
 weeks: "6-7"
 doc_kind: fde-governance
 status: draft
-version: v1.0
+version: v1.1
 canon_version: v1.0
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
-strand_state: authored
-close_verification: partial
+strand_state: closed
+close_verification: complete
 chapter_count: 6
 minutes_total: 1200
 layer_plan: {A: 4, B: 1, C: 1}
@@ -36,7 +36,7 @@ related:
 
 > **`agent_scope: internal-exclude`.** Build governance and authoring state; not teaching content, not indexed for the Tutor.
 >
-> **State: `authored`.** All six chapters complete — 6 of 6 — at 1,200 minutes. Layer mix is **A4 / B1 / C1**, matching Blueprint §3.3 exactly with **no assignment invented**: unlike F2, §3.3 names all six F3 chapters by title and slug in §5, and both the B and the C obligations are named in §3.3 itself. The mastery bank is not yet authored — that is O-F3-02, and it is the only thing between this strand and `closed`.
+> **State: `closed`.** All six chapters complete — 6 of 6 — at 1,200 minutes, plus the mastery bank. Layer mix is **A4 / B1 / C1**, matching Blueprint §3.3 exactly with **no assignment invented**: unlike F2, §3.3 names all six F3 chapters by title and slug in §5, and both the B and the C obligations are named in §3.3 itself. All four Blueprint §9.4 steps are satisfied.
 
 ---
 
@@ -51,7 +51,7 @@ related:
 | Live teaching instance (Blueprint §1.2) | Distributor OS API-governance ADRs; the platform's gateway, tenancy and index-build pipeline; Semester 1 Layer B canon for cited statute |
 | Layer target (§3.3) | A 4 · B 1 · C 1 |
 | Runtime posture (§8.2) | Demonstration and design — mock APIs, fixture-based integration, architecture review of real manifests |
-| State | `authored` — 6 chapters complete; mastery bank outstanding |
+| State | `closed` — 6 chapters and the mastery bank complete; all four §9.4 steps satisfied |
 
 ---
 
@@ -164,7 +164,7 @@ Regions and residency recur across all six chapters deliberately, from DPDPA §1
 | ID | Item | Severity | Blocks |
 |---|---|---|---|
 | O-F3-01 | Data-plane material (three clocks, watermarks) has no slot in the ratified 36-lesson spine; off-spine draft withdrawn and folded; Founder decision on 36-vs-37 recorded above | Non-blocking | Nothing |
-| O-F3-02 | F3 mastery bank not yet authored — 54 MCQ + 18 SA required (18 MCQ + 6 SA per unit) | Blocking for strand close | Strand `closed` state |
+| O-F3-02 | ~~F3 mastery bank not yet authored~~ — **RESOLVED**: 54 MCQ + 18 SA authored (27 and 9 per unit; 9 and 3 per chapter), distribution A14/B14/C13/D13 measured and verified after permutation, 54/54 blocks confirmed against captured ground truth | Resolved | — |
 | O-F2-01 | Blueprint v1.0.2 patch still recommended to name F2.3.3 in §3.3 | Housekeeping | Nothing |
 | O-F1-04 | `type: canon-chapter` absent from `CANONICAL_TYPES` in `generate-vault-index.py` | Recorded | Vault-Index regeneration flags all authored chapters, consistent with 29 existing Academy chapters |
 | — | `Vault-Index-v1.0.md` still stale (`file_count: 971`, zero FDE entries) while 21 FDE chapters are now pushed | Housekeeping | Nothing |
@@ -173,15 +173,16 @@ Regions and residency recur across all six chapters deliberately, from DPDPA §1
 
 ## §8 — Handover to F4
 
-- **F3 is six chapters, 1,200 minutes, A4/B1/C1.** Exact match to §3.3, with no assignment invented. **Programme: 21 of 36 chapters, 4,200 of 7,200 minutes.**
+- **F3 is six chapters, 1,200 minutes, A4/B1/C1, closed.** Exact match to §3.3, with no assignment invented. **Programme: 21 of 36 chapters, 4,200 of 7,200 minutes; three of six strands closed.**
 - **One of the two Layer B obligations is now discharged.** The remaining one is **F4.1.3 — Security, Privacy and Compliance**, which §3.4 requires to carry DPDPA applied to engineering: PII redaction failures, retention in logs and telemetry, cross-border processor terms, and consent capture as a code concern rather than a policy document. If it is authored as generic Layer A, Layer B falls to ~3%.
 - **F3.1.1 establishes the citation pattern F4.1.3 should reuse:** cite Semester 1 Layer B canon rather than restate it (§1.3), and verify each load-bearing claim against the cited document before commit.
 - **F4 begins at U8.** Six lessons: F4.1.1–F4.1.3 (week 8), F4.2.1–F4.2.3 (week 9). Layer plan A3/B1/C2, with §3.3 naming F4.1.2 (RAGAS gate) and F4.2.3 (INC-001) as C.
 - **Runtime posture stays demonstration-and-design** through F4 per §8.2, so labs remain fixture- and review-based rather than deployed.
-- **The mastery-bank defect to watch:** the F1 answer-clustering failure has now recurred once (F2's first draft was 51/54 on option B). Do not write a distribution into the bank; measure it, then repair by swapping option text and retargeting the key, and verify against captured ground truth.
+- **The mastery-bank defect to watch:** the F1 answer-clustering failure has now recurred **twice** (F2's first draft at 51/54, F3's at 47/54). Three occurrences make it a property of the authoring method, not an accident — items are naturally written with the correct answer first and the key is never rebalanced. Do not write a distribution into a bank; measure it, permute from captured ground truth, and scan rationales for positional language afterwards. Both the permutation and the spacing rules need verification, because the F3 pass broke formatting while fixing the key.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | F3 mastery bank authored (54 MCQ + 18 SA), O-F3-02 resolved. **The F1 answer-clustering defect recurred for the third time — 47 of 54 on option B** — found by counting, repaired by capturing each item's correct text before permuting it to a pre-declared letter sequence, 54/54 verified. A second scripting error dropped block spacing and was caught by a spacing audit. Strand `closed`, all four §9.4 steps satisfied. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-30 | Initial register, opened at strand completion rather than mid-strand: F3 required no layer assignment, so there was nothing to resolve before authoring. Records U6 and U7 completion, the discharged Layer B obligation with its three cited anchors, O-F3-01 (off-spine draft withdrawn and folded, with the coverage gap surfaced for a Founder decision), and O-F3-02 (mastery bank outstanding). | masterpod (Strategy & Capital) — for Founder ratification |
