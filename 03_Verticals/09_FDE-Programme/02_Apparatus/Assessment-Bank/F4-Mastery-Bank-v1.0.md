@@ -659,7 +659,9 @@ related:
 | F4.2.2 Continuous Delivery and Release Gates | U9-10 to U9-18 | U9-04 to U9-06 | A |
 | F4.2.3 Incident Response | U9-19 to U9-27 | U9-07 to U9-09 | **C** |
 
-**Blueprint §4.3 arithmetic.** 54 MCQ and 18 SA for a six-lesson strand is 9 and 3 per chapter, preserving the per-lesson density established in F1 and F2. Per-unit counts are 27 and 9.
+**Blueprint §4.3 arithmetic, and the one deviation in the programme.** 54 MCQ and 18 SA for a six-lesson strand is 9 and 3 per chapter, giving 27 and 9 per unit. That is **one and a half times** the Blueprint's per-unit target of 18 and 6, and it therefore does **not** preserve the per-lesson density of F1, F2 or F3, which are all 6 and 2 per chapter. An earlier version of this paragraph claimed otherwise; the claim was wrong and has been corrected in place rather than deleted, because a bank that misdescribes its own coverage is a bank whose coverage is unknown.
+
+The deviation is retained rather than repaired. The items are sound and were balanced by tool; deleting eighteen of them to reach 36 would remove coverage of F4.1.2 and F4.2.3, which are the stratum's two Layer C chapters. What changes is that the deviation is now recorded as a deviation: F5 returns to 18 and 6 per unit, and a programme total at Blueprint density is 216 MCQ and 72 SA, which F4 currently exceeds by eighteen items.
 
 ---
 
