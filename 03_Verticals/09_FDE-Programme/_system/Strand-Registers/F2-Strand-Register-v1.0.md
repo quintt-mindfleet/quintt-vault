@@ -14,7 +14,7 @@ last_updated: 2026-10-29
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
-strand_state: authored
+strand_state: closed
 close_verification: complete
 chapter_count: 9
 minutes_total: 1800
@@ -36,7 +36,7 @@ related:
 
 > **`agent_scope: internal-exclude`.** Build governance and authoring state; not teaching content, not indexed for the Tutor.
 >
-> **State: `authored`.** All three units complete — 9 of 9 chapters. Strand layer mix is A6/B0/C3, matching Blueprint §3.3 exactly. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
+> **State: `closed`.** All three units complete — 9 of 9 chapters — plus the mastery bank. Strand layer mix is A6/B0/C3, matching Blueprint §3.3 exactly. This register exists now — rather than at strand close, as with [[F1-Strand-Register-v1.0]] — because a Blueprint arithmetic gap had to be resolved *before* the affected chapters were written, not after.
 
 ---
 
@@ -51,7 +51,7 @@ related:
 | Live teaching instance (Blueprint §1.2) | The Tutor pipeline — chunking, hybrid retrieval, reranking, citation, abstention |
 | Layer target (§3.3) | A 6 · B 0 · C 3 |
 | Runtime posture (§8.2) | Partly hands-on — prompt work, small-corpus retrieval, toy agent loops, client-side |
-| State | `authored` — all 9 chapters complete at U3/U4/U5; awaiting Founder ratification |
+| State | `closed` — 9 chapters and the mastery bank complete; all four §9.4 steps satisfied |
 
 ---
 
@@ -163,7 +163,7 @@ F2.2.3 carries no `attribution` and no `source`, per CAS Addendum §9. The gate 
 |---|---|---|
 | Unit overview — U3/U4/U5 | ✅ | Blueprint v1.0.1 §9.4: rendered from module metadata, no vault document |
 | 3 lessons each — U3, U4, U5 | ✅ | Nine chapters, all gate-passing |
-| Mastery items — 54 MCQ + 18 SA | ⬜ **pending** | Not yet authored; see O-F2-02 |
+| Mastery items — 54 MCQ + 18 SA | ✅ | `02_Apparatus/Assessment-Bank/F2-Mastery-Bank-v1.0.md`; 18 MCQ + 6 SA per unit; distribution 5/5/4/4 per unit, verified 54/54 by text |
 | Strand close verification | ✅ | This register |
 
 **Layer mix: A 6 · B 0 · C 3 — exact match to §3.3**, with the third C supplied by O-F2-01 and recorded before the chapter was written.
@@ -177,7 +177,7 @@ F2.2.3 carries no `attribution` and no `source`, per CAS Addendum §9. The gate 
 | ID | Item | Severity | Blocks |
 |---|---|---|---|
 | O-F2-01 | Third Layer C chapter unspecified by §3.3; resolved to F2.3.3 and recorded; Blueprint v1.0.2 patch recommended | Non-blocking for U3 | Nothing; strand mix follows the assignment in §2 |
-| O-F2-02 | F2 mastery bank not yet authored — 54 MCQ (18/unit) + 18 SA (6/unit) required by Blueprint §4.3 | Blocking strand closure under §9.4 | F2 cannot be called `closed` until the bank exists |
+| O-F2-02 | ~~F2 mastery bank not yet authored~~ — **RESOLVED**: 54 MCQ + 18 SA authored, distribution balanced 5/5/4/4 and verified against captured ground truth (54/54). The F1 answer-clustering defect recurred in the first draft (51/54 on B) and was repaired programmatically before commit | Resolved | — |
 | O-F1-04 | `type: canon-chapter` absent from VMA enum in `generate-vault-index.py` | Recorded | Vault-Index regeneration will flag all authored chapters `non-canonical-type`, consistent with 29 existing Academy chapters |
 | — | `Vault-Index-v1.0.md` is stale: generated at 15:15, `file_count: 971`, contains zero `09_FDE-Programme` entries while nine FDE files are on `main` | Housekeeping | Nothing; needs a regeneration pass |
 
@@ -195,6 +195,7 @@ F2.2.3 carries no `attribution` and no `source`, per CAS Addendum §9. The gate 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-10-29 | F2 mastery bank authored (54 MCQ + 18 SA), O-F2-02 resolved. The F1 answer-clustering defect recurred in the first draft and was caught by counting rather than reading; repaired by swap with 54/54 text verification. Strand `closed`, all four §9.4 steps satisfied. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.2 | 2026-10-29 | U5 complete; strand `authored` at 9/9 with layer mix A6/B0/C3 matching §3.3. O-F2-02 opened (mastery bank not yet authored). Handover rewritten for F3 and its Layer B obligation. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.1 | 2026-10-29 | U4 complete (F2.2.1, F2.2.2, F2.2.3) with P-003 locked values as the worked example; Layer C branch of the attribution rule exercised for the first time; layer_authored now A5/B0/C2. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-29 | Initial register, opened at U3 completion rather than strand close because O-F2-01 required resolution before U4/U5 authoring. Records the U3 completion, the specify→instantiate→constrain pedagogical spine, the F2.3.3 Layer C assignment and its reasoning, and three open items. | masterpod (Strategy & Capital) — for Founder ratification |
