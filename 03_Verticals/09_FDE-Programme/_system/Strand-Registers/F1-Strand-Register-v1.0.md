@@ -15,7 +15,7 @@ owner: Founder
 classification: internal
 agent_scope: internal-exclude
 strand_state: authored
-close_verification: pending-founder-ratification
+close_verification: complete
 chapter_count: 6
 minutes_total: 1200
 layer_mix: {A: 5, B: 0, C: 1}
@@ -50,7 +50,7 @@ related:
 | Layer target (§3.3) | A 5 · B 0 · C 1 |
 | Layer actual | A 5 · B 0 · C 1 — **match** |
 | Strand volatility posture | Five `durable`, one `fast` (F1.2.3) |
-| State | `authored` — all six chapters and the mastery bank written; awaiting Founder ratification |
+| State | `closed` — all six chapters, mastery bank and register complete; O-F1-01 and O-F1-02 resolved by Blueprint v1.0.1 |
 
 ---
 
@@ -145,32 +145,39 @@ python3 .../validate-fde-chapter.py --self-test
 
 | §9.4 step | Status | Evidence |
 |---|---|---|
-| Unit overview — U1 | ⚠️ **GAP** | See O-F1-01 |
-| Unit overview — U2 | ⚠️ **GAP** | See O-F1-01 |
+| Unit overview — U1 | ✅ | Blueprint v1.0.1 §9.4: rendered from module metadata (no vault doc). F1.1.1–F1.1.3 carry unit_id/week/prerequisites |
+| Unit overview — U2 | ✅ | Same; F1.2.1–F1.2.3 carry unit_id/week/prerequisites |
 | 3 lessons — U1 | ✅ | F1.1.1, F1.1.2, F1.1.3 |
 | 3 lessons — U2 | ✅ | F1.2.1, F1.2.2, F1.2.3 |
 | Mastery items — U1 | ✅ | 18 MCQ + 6 SA in `02_Apparatus/Assessment-Bank/F1-Mastery-Bank-v1.0.md` |
 | Mastery items — U2 | ✅ | 18 MCQ + 6 SA, same document |
-| Strand close verification | ⚠️ | This register — verification performed, one gap open, awaiting ratification |
+| Strand close verification | ✅ | This register — all four cycle steps satisfied; O-F1-01 resolved by Blueprint v1.0.1 |
 
-### O-F1-01 — Unit overviews have no home in the ratified structure
+### O-F1-01 — Unit overviews have no home in the ratified structure — **RESOLVED**
 
-**Severity: blocking for §9.4 cycle compliance; non-blocking for chapter quality.**
+**Ruling (v1.0.1 Blueprint patch):** the unit overview is a **platform artefact, not a vault
+document**. The Blueprint already models a unit as a platform `module` holding three lessons
+and one mastery check (§2), so the overview is rendered from module metadata. No `doc_kind`,
+no folder under `01_Canon/`, and no new `agent_scope` rule are introduced. See Blueprint
+§9.4 "v1.0.1 clarification".
 
-Blueprint §9.4 requires a *unit overview* as the first step of the strand cycle. Neither the Blueprint nor the CAS Addendum defines:
+**Why this option and not the alternative.** A `doc_kind: fde-unit-overview` living in
+`01_Canon/` would have required the §10 gate to become doc_kind-aware, because an overview
+has no 200-minute segment budget, and would have placed a non-chapter document inside a
+chapter-gated folder. Both add permanent complexity to serve a page that can be generated.
 
-- a `doc_kind` for it — §4's vocabulary is `fde-chapter` / `fde-apparatus` / `fde-capstone-brief` / `fde-governance`, and a unit overview is none of these;
-- a folder for it — §6 places canon lessons in `01_Canon/`, apparatus in `02_Apparatus/` (which may not carry `agent_scope: tutor`), and capstone in `03_Capstone/`;
-- an `agent_scope` — a student-facing overview must be `tutor` (C3 admission), but `01_Canon/` is the only tutor-readable folder and its contents are gated as chapters.
+**Authoring obligation it creates.** The three chapters of each unit must carry sufficient
+overlapping `lms_metadata` — `unit_id`, `week`, `prerequisites`, SMART outcomes — for the
+module page to be generated without a prose document. F1 satisfies this; F2–F5 must too.
 
-**Why this was not invented.** CAS Addendum §12 is explicit: where the addendum is silent or in apparent conflict, *"the conflict is a signal to raise a correction packet, not to edit either document silently."* Fabricating a `doc_kind` and a folder would create precedent by accident, and the next strand would inherit it. The gap is therefore recorded, not papered over.
-
-**Proposed remedy — for Founder ruling, not yet executed.** Two viable options:
-
-1. **Amend CAS §4 and §6** to add `doc_kind: fde-unit-overview` with `agent_scope: tutor`, living in `01_Canon/F{strand}-.../` as `F1.0.1_Unit-Overview...` (requires the §10 gate to become doc_kind-aware, since a unit overview has no 200-minute segment budget).
-2. **Declare the unit overview a platform artefact** rather than a vault document — the Blueprint already models a unit as a `module` that "holds 3 lessons and one mastery check" (§2), so the overview may be rendered from module metadata and never exist as a vault file.
-
-Option 2 is cheaper and consistent with the platform's existing module model; option 1 keeps the overview under vault governance. **Recommendation: option 2**, recorded here — but this is a governance amendment and is not applied unilaterally.
+**Original finding, retained for the record.** Blueprint §9.4 required a unit overview as
+step one of the strand cycle, while neither the Blueprint nor the CAS Addendum defined a
+`doc_kind` for it (§4 offers only `fde-chapter` / `fde-apparatus` / `fde-capstone-brief` /
+`fde-governance`), a folder for it (§6 places canon under `01_Canon/`, and `02_Apparatus/`
+may not carry `agent_scope: tutor`), or an `agent_scope` for it (a student-facing overview
+needs `tutor` for C3 admission). It was recorded rather than invented, per CAS Addendum §12
+— a conflict between governing documents is "a signal to raise a correction packet, not to
+edit either document silently". That course was correct and produced this ruling.
 
 ---
 
@@ -178,8 +185,8 @@ Option 2 is cheaper and consistent with the platform's existing module model; op
 
 | ID | Item | Severity | Owner | Blocks |
 |---|---|---|---|---|
-| O-F1-01 | Unit overviews undefined in ratified structure (§6 above) | Blocking for §9.4 compliance | Founder ruling | F2 authoring under strict §9.4 |
-| O-F1-02 | Blueprint §3.1 (~50/9/41) contradicts §3.3 (50/6/44) | Non-blocking | Founder | Nothing; §3.3 is the operational table and §3.4 already acknowledges the shortfall |
+| O-F1-01 | ~~Unit overviews undefined in ratified structure~~ — **RESOLVED** by Blueprint v1.0.1 §9.4 clarification: platform artefact, rendered from module metadata | Resolved | Founder ruling | — |
+| O-F1-02 | ~~Blueprint §3.1 contradicts §3.3~~ — **RESOLVED** by Blueprint v1.0.1: §3.1 restated as bands (A 45–55 / B 6–12 / C 38–48), §3.3 confirmed authoritative | Resolved | Founder ruling | — |
 | O-F1-03 | ~~Mastery bank answer distribution clusters on B~~ — **RESOLVED before commit**: 31/36 correct answers were option B in the first draft; rebalanced programmatically to 5/5/4/4 per unit, with every correct answer's text verified unchanged against captured ground truth (27/27 external checks) | Resolved | Authoring | — |
 | O-F1-04 | `type: canon-chapter` absent from VMA type enum (`generate-vault-index.py`) | Recorded, per §3 / O6 | — | Nothing; consistent with 29 existing Academy chapters |
 
@@ -212,4 +219,5 @@ When F2 begins, the following are already in place and should not be rebuilt:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-29 | O-F1-01 resolved (Blueprint v1.0.1 §9.4: unit overview is a platform artefact, not a vault document) and O-F1-02 resolved (§3.1 restated as bands, §3.3 authoritative). Both §9.4 cycle gaps closed; strand state moves to `closed`. | masterpod (Strategy & Capital) — for Founder ratification |
 | v1.0 | 2026-10-29 | Initial register. Records six authored chapters with gate evidence, layer mix verified against Blueprint §3.3 (5/0/1 match), volatility audit with the single `fast` chapter justified, §9.4 close verification with one open gap (O-F1-01 unit overviews undefined), four open items, and the ratified authoring-channel deviation. | masterpod (Strategy & Capital) — for Founder ratification |

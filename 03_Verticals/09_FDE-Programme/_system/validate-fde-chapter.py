@@ -49,7 +49,8 @@ def _find_vault_root() -> Path:
 
 
 VAULT_ROOT = _find_vault_root()
-DEFAULT_DIR = VAULT_ROOT / "03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering"
+CANON_ROOT = VAULT_ROOT / "03_Verticals/09_FDE-Programme/01_Canon"
+DEFAULT_DIR = CANON_ROOT / "F1-Foundations-and-Core-Engineering"
 BLUEPRINT = VAULT_ROOT / "03_Verticals/09_FDE-Programme/FDE-Programme-Blueprint-v1.0.md"
 
 APPARATUS_H2 = [
@@ -309,12 +310,22 @@ def main() -> int:
             return 2
         return self_test(targets[0], inventory, tracked)
 
+    def expand(items):
+        out = []
+        for item in items:
+            if item.is_dir():
+                out.extend(sorted(item.glob("F*.md")))
+            else:
+                out.append(item)
+        return sorted(set(out))
+
     if args.dir:
-        targets = sorted(args.dir.glob("F*.md"))
+        targets = expand([args.dir])
     elif args.paths:
-        targets = sorted(args.paths)
+        targets = expand(args.paths)
     else:
-        targets = sorted(DEFAULT_DIR.glob("F*.md"))
+        # every strand directory, so new strands are covered without edits
+        targets = sorted(CANON_ROOT.glob("F*-*/*.md"))
     if not targets:
         print("no chapters matched")
         return 1
