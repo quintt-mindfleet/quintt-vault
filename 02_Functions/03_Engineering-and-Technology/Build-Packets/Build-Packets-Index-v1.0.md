@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.5
+version: v1.6
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -12,6 +12,8 @@ vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packe
 related:
   - "[[Audit-Packet-Standard-v1.0]]"
   - "[[Recon-BR-002-Results-2026-10-30-v1.0]]"
+  - "[[RECON-BR-004-pr-check-diagnosis-v1.0]]"
+  - "[[BUILD-CI-005-make-api-ci-green-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
 ---
@@ -76,3 +78,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.3 | 2026-10-30 | Adds `RECON-BR-002` at step 2 and points at the branch results record. Depth is not a proxy for merge safety: the longest api branch ends in a release that was rolled back. | masterpod (Strategy & Capital) |
 | v1.4 | 2026-10-30 | Adds `BUILD-BR-003`, the first write packet: merge main to production parity by the shortest-containing-branch rule, then hygiene guarded by ancestry. | masterpod (Strategy & Capital) |
 | v1.5 | 2026-10-30 | Points at the RECON-BR-002 results. Records that the frontend forks at `org-dashboard`, so one merge per repository is not a sufficient rule. | masterpod (Strategy & Capital) |
+| v1.6 | 2026-10-30 | Adds `RECON-BR-004` (api PR #8 check diagnosis) and `BUILD-CI-005` (the platform-side fix that unblocks it). Records that the reconciliation stops being a git problem at PR #8 and becomes a migration-chain problem. | masterpod (Strategy & Capital) |
