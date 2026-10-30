@@ -2,7 +2,7 @@
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -176,71 +176,120 @@ The exact test is `position(source_quote in learner_content) = 0` — a literal 
 
 So the count is not unknown. It is **3 of 375**, and the remaining work is only the triage those three have always needed.
 
-### 3a — Read the three, against the passage that supports each answer
+### 3a — RESULT: all three are whitespace, not curriculum
 
-Do not score them. Read them.
+Run 30 Oct. **No curriculum gap.** The concept is taught in both lessons; the quotes were normalised when they were extracted.
 
-```bash
-cd /path/to/academy-platform
-for q in "approval_required_authority" "outside_authority" "MAP 4" "Risks are prioritised"; do
-  echo "########## $q"
-  grep -rn -- "$q" supabase/migrations/*.sql | head -5
-done
-```
-
-Then, for each of the three items, pull the lesson text and look for **the passage that would justify the correct answer** — not for the quote:
-
-```bash
-cd /path/to/academy-platform
-echo "=== WS-T2-S01: what does the lesson actually say about approval authority? ==="
-grep -rn "approv" supabase/migrations/0096*.sql supabase/migrations/0097*.sql | head -20
-echo
-echo "=== WS-T2-S06: what does the lesson say about risk prioritisation? ==="
-grep -rn "prioritis\|prioritiz\|risk" supabase/migrations/0096*.sql | head -20
-```
-
-**The decision, per item:**
-
-| What you find | Verdict | Action |
+| Item | Lesson text (exact) | Quote as stored |
 |---|---|---|
-| a passage that supports the answer, and the quote points elsewhere | **misquoted** | replace `source_quote` with that passage |
-| no passage supports the answer anywhere in the lesson | **not taught** | curriculum gap — Strategy, not this packet |
+| `S01 b1552ab3` | `approval_required_authority:` + **3 spaces** + `#` | 1 space |
+| `S01 d0ca117e` | `outside_authority:` + **13 spaces** + `#` | 1 space |
+| `S06 fb0fbe68` | row `MAP 4` **newline** row `MAP 5` | the two rows **joined with a pipe pair** |
 
-**`misquoted` is the common outcome and it is cheap.** `not taught` is the one that matters, and it is not Engineering's to fix: an item asserting something the lesson never covers is a defect in the teaching, not in the gate.
+The lessons carry an aligned outline — a name column padded to a fixed width, then `#`. The extraction collapsed the padding runs and joined line-wrapped rows. **Every one of the three cleared the length floor and the md5 check and failed only contiguity**, which is exactly the class the exact test exists to catch and the overlap sweep could never see.
 
-### 3b — A quote fix lands in the loader, not only the JSONL
+Locations: the items load from **`0092_t2_items_load_s01_s06.sql`**, not `0096`/`0097` — `0096` loads S10–S12. Lesson text is in `0089_t2_rebuild_b1.sql` (S01) and `0090_t2_rebuild_b2.sql` (S06). So `N-58`'s rule holds — *the loader is the authority, the JSONL is derived* — but the file named there was wrong and is corrected.
 
-`Tier 2` items exist in the chain through loaders `0096`/`0097`. **The loader is the authority; the JSONL is derived.** So:
+### 3b — The defect is in the extractor, not the three strings
 
-- editing the JSONL alone changes nothing any environment will ever run — the chain still inserts the old quote
-- the loader and the JSONL must carry the same value, or the validator and the chain disagree about the same item
+Three hand-fixed strings will be re-broken by the next authoring run. Something turned the padded, line-wrapped outline into single-spaced, joined text.
 
-Both `0096`/`0097` are **unreleased** (B-27: ledger at `0061`), so the edit is in place, on a branch, no deploy.
+That is a **normalisation step** — whitespace collapse plus line-join — and it is lossy in a way that silently breaks grounding. Until it is fixed, every authoring pass reintroduces this class, and the only thing standing between it and production is the exact test in the chain.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== confirm the two loaders are the T2 item source, and that they are unreleased ==="
-grep -n "INSERT INTO public.assessment_items" supabase/migrations/0096*.sql supabase/migrations/0097*.sql | head -5
-grep -rn "0096\|0097" .github/ scripts/ 2>/dev/null | head -5 || echo "no deploy-time reference — unreleased"
+echo "=== who writes the jsonl / the loader quotes? ==="
+ls curriculum/items/tools/
+grep -rln "source_quote" curriculum/items/tools/ scripts/ 2>/dev/null | head -10
+echo
+echo "=== any whitespace normalisation in the authoring path? ==="
+grep -rnE "replace\(/\\s|trim\(\)|join\(' '\)|normalis|normaliz" curriculum/items/tools/ 2>/dev/null | head -20
 ```
 
-### 3c — Record the verdict, not the score
+**Expect a `source_quote` writer with a whitespace collapse or a `join(" ")`.** If you find it, fix it there, and regenerate the three rather than patching them.
+
+**If no generator exists** — if the quotes were written once by hand and the loader is the only authority — then patch the three strings in `0092` and the two JSONL files, and record that the extractor cannot be found. That is itself worth knowing: a snapshot nobody can regenerate will drift again.
+
+### 3c — Verdict
 
 ```
 BINDING COUNT   3 of 375 (exact substring test — discriminative)
-b1552ab3        WS-T2-S01  -> misquoted | not taught   (passage: <quote it>)
-d0ca117e        WS-T2-S01  -> misquoted | not taught
-fb0fbe68        WS-T2-S06  -> misquoted | not taught
-0099 SHAPE      hard assertion (all three fixed) | exception list (any escalated)
+b1552ab3        S01  -> MISQUOTED (whitespace: 3 spaces -> 1)
+d0ca117e        S01  -> MISQUOTED (whitespace: 13 spaces -> 1)
+fb0fbe68        S06  -> MISQUOTED (line-join: newline -> pipe pair)
+0099 SHAPE      HARD ASSERTION — zero exceptions
+EXTRACTOR       found | not found (see 3b)
 ```
 
-**`0099 SHAPE` is the output.** If all three are misquoted, `0099` carries no exceptions — which is the goal. If one is a curriculum gap, it becomes a named, shrinking exception list with the tracker row in the comment.
+**No exceptions are needed.** That is the goal state, and it means `0099` can assert over every lesson with no carve-outs — the first time this content has ever been checked as a whole.
 
 ---
 
-## Step 4 — Add the assertion, with exceptions recorded if any remain
+## Step 4 — Apply the three quotes, then assert with no exceptions
 
-Only after Step 3. If all three are fixed, `0099` is a **hard** assertion with no exceptions — that is the goal.
+### 4a — The exact strings, verified
+
+Each was confirmed to occur literally in `_src`. Use them verbatim — the spacing is the content.
+
+| Target | Length |
+|---|---|
+| `approval_required_authority:` + **3 spaces** + `# for each: threshold, approver, approval_sla` | 76 |
+| `outside_authority:` + **13 spaces** + `# explicit list, naming the function that owns each decision` | 91 |
+| row `MAP 4` + **newline** + row `MAP 5` | 66 |
+
+**Do not substitute the `MAP 5` row alone** — 33 characters, below the validator's 40-char floor. The two-row quote is the shortest literal that clears it, which is why the original spanned both rows.
+
+```bash
+cd /path/to/academy-platform
+git switch -c fix/t2-ungrounded-quotes origin/main
+echo "=== where each quote lives: loader and snapshot ==="
+grep -n "approval_required_authority\|outside_authority" supabase/migrations/0092_t2_items_load_s01_s06.sql | head -5
+grep -n "MAP 4" supabase/migrations/0092_t2_items_load_s01_s06.sql | head -5
+grep -n "approval_required_authority\|outside_authority" curriculum/items/tier2/WS-T2-S01.jsonl | head -5
+grep -n "MAP 4" curriculum/items/tier2/WS-T2-S06.jsonl | head -5
+```
+
+Copy the passage out of the lesson **mechanically**, rather than retyping spaces — a mistyped run of 13 spaces is the same defect again:
+
+```bash
+cd /path/to/academy-platform
+echo "=== extract the exact line from the lesson source, do not retype it ==="
+grep -n "outside_authority:" supabase/migrations/0089_t2_rebuild_b1.sql | head -2
+echo "--- and the MAP rows from the S06 lesson ---"
+grep -n "MAP 4\|MAP 5" supabase/migrations/0090_t2_rebuild_b2.sql | head -4
+```
+
+**If the lesson text sits inside a dollar-quoted block or a JSON payload, print it with `sed -n '<n>p' … | cat -A` first** so the space runs are visible before you copy them.
+
+**Both files must carry the same value.** Editing `0092` alone leaves the JSONL claiming the old quote; editing the JSONL alone changes nothing the chain will ever run.
+
+### 4b — Verify by rebuilding the chain, not by reading the diff
+
+```bash
+cd /path/to/academy-platform
+echo "=== rebuild locally (auth-stub first, per N-55) ==="
+echo "apply supabase/ci/auth-stub.sql, then run init-test-db.ts"
+echo "the run must print: applied 0092_t2_items_load_s01_s06.sql"
+```
+
+Then re-run the exact test — the one that found the three:
+
+```bash
+cd /path/to/academy-platform
+cat > /tmp/binding-exact.sql <<'SQL'
+select count(*) as bad
+from public.assessment_items i
+join public.lessons l on l.id = i.lesson_id
+where i.status = 'approved'
+  and (i.lesson_content_md5 is distinct from md5(l.learner_content)
+       or position(i.source_quote in l.learner_content) = 0);
+SQL
+echo "run /tmp/binding-exact.sql against the rebuilt db; expect bad = 0"
+```
+
+**Expect `bad = 0`.** It was 3 before.
+
+### 4c — `0099`, hard assertion, no exceptions
 
 ```bash
 cd /path/to/academy-platform
@@ -249,17 +298,17 @@ ls supabase/migrations/ | tail -3
 ```
 
 ```sql
--- Global binding assertion: every approved item must be bound to its lesson's
--- current text and must quote it. 0080-0087 assert this at insert; 0098 asserts
--- it for S09/S10; nothing asserts the whole set after all rewrites, so an edit
--- to a lesson body could orphan its items silently.
--- Measured 30 Oct: 375 items over 25 lessons, md5 all matching, 3 items failing
--- the quote test (WS-T2-S01 x2, WS-T2-S06 x1) -- resolved in this change.
--- Tracker N-51, N-53, N-54.
+-- Every approved item must be bound to its lesson's current text and must
+-- quote it. 0080-0087 assert this at insert; 0098 asserts it for S09/S10;
+-- nothing asserts the whole set after all rewrites.
+-- Measured 30 Oct: 375 items over 25 lessons, md5 all matching, 3 items
+-- failing only contiguity (WS-T2-S01 x2, WS-T2-S06 x1) -- all three were
+-- whitespace normalised during quote extraction and are fixed in the same
+-- change. No exceptions remain. Tracker N-51, N-53, N-59, N-60.
 do $$
 declare
-  bad_items   int;
-  bad_lessons int;
+  bad_items     int;
+  empty_lessons int;
   total_lessons int;
 begin
   select count(*) into total_lessons from public.lessons;
@@ -271,35 +320,28 @@ begin
      and (i.lesson_content_md5 is distinct from md5(l.learner_content)
           or position(i.source_quote in l.learner_content) = 0);
 
-  select count(distinct l.id) into bad_lessons
+  select count(distinct l.id) into empty_lessons
     from public.lessons l
     left join public.assessment_items i
       on i.lesson_id = l.id and i.status = 'approved'
    where i.id is null;
 
-  if bad_items > 0 or bad_lessons > 0 then
+  if bad_items > 0 or empty_lessons > 0 then
     raise exception 'item binding failed: % approved items unbound or unquoted, % lessons with no approved items',
-      bad_items, bad_lessons;
+      bad_items, empty_lessons;
   end if;
 
   raise notice 'item binding OK: % lessons, all approved items bound and quoted', total_lessons;
 end $$;
 ```
 
-**If Step 3 escalated a curriculum gap instead of fixing it**, add a `where i.id not in (...)` clause with the ids and a comment naming the tracker row — and **assert the exception count does not grow**:
+**No `not in (...)` carve-out.** If you find yourself adding one, the fix in 4a did not take.
 
-```sql
-  -- Temporary exceptions: items testing content the lesson does not yet teach.
-  -- Tracked as N-54. This list must shrink; it must never grow.
-```
-
-Then prove it on a chain build before pushing:
+Then prove it before pushing — a failing `0099` re-reds api CI:
 
 ```bash
 cd /path/to/academy-platform
-echo "=== the assertion must pass on a fresh chain, or it re-reds api CI ==="
-echo "re-run the local chain with init-test-db.ts, then:"
-echo "grep for 'item binding OK' in the output"
+echo "rebuild with 0099 present; expect the NOTICE and a clean apply"
 ```
 
 ---
@@ -366,6 +408,7 @@ It does **not** mean production content is correct. `B-27`'s ledger is still at 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-10-30 | Step 3 run: **all three are whitespace, not a curriculum gap.** S01 quotes collapse 3 and 13 spaces to 1; S06 joins two wrapped table rows. So `0099` can be a **hard assertion with zero exceptions.** Adds the systemic finding: a normalisation step in the quote extractor is lossy, so hand-fixing three strings will be re-broken at the next authoring pass; Step 3b locates it. Corrects `N-58` file: the items load from `0092`, not `0096`/`0097`. |
 | v1.3 | 2026-10-30 | The v1.2 sweep was run and **failed as an instrument**: bag-of-words overlap scored 1.0 for all 375 items including the three provably ungrounded ones, because any long lesson shares the vocabulary. A measure that returns the same value for known-good and known-bad inputs is not a measure, and three labelled negatives were available to test it against beforehand. The exact substring test had already answered the question in Step 0: **3 of 375.** Step 3 reverts to triage, adds the rule that a Tier 2 quote fix must land in loaders `0096`/`0097` (the JSONL is derived), and requires reading the supporting passage rather than scoring. |
 | v1.2 | 2026-10-30 | Steps 1-2 done (platform #12 merged `5beabcd`; S09/S10 regenerated to chain-final with `_meta` provenance). **Step 3 rewritten**: three known failures are a query result, not a measurement, and two of them sit in Tier 2 which no gate covers. Adds a full binding sweep whose output decides whether `0099` is a hard assertion or a report-then-gate. |
 | v1.1 | 2026-10-30 | Step 0 run: **decision 2, do not add the assertion yet.** Overturns v1.0's own table — it compared artefacts across checkouts, so "10/10 differ" described two trees, not one. Corrected: `manifest == _src == JSONL` on any checkout; `main` is at the production snapshot, platform PR `#12` is at the loader md5, so `#12` **is** the Tier 1 reconciliation B-31 asked for. Second stop: the global assertion fails on three approved T2 items whose `source_quote` is a field name or outline fragment, not lesson prose — a grounding defect, possibly a curriculum gap. Steps rewritten: merge `#12`, regenerate S09/S10 to chain-final, triage the three items, then add `0099`. Harness note: local chain needs `supabase/ci/auth-stub.sql` for `auth.jwt()`. | masterpod (Strategy & Capital) |
