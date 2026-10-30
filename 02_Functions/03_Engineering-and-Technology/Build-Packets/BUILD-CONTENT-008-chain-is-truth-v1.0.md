@@ -1,8 +1,8 @@
 ---
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
-status: living
-version: v1.6
+status: complete
+version: v1.7
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -532,10 +532,38 @@ The items tree stops being a snapshot of production and becomes a **derived arte
 
 It does **not** mean production content is correct. `B-27`'s ledger is still at `0061`; production's rows carry md5s the chain cannot generate (`N-44`). This packet makes the **repository** honest about its own content. What production holds remains a separate question — and the 3 ungrounded items, if they turn out to be curriculum gaps, are a **teaching** defect rather than an engineering one.
 
+## Outcome
+
+**Complete, 30 Oct.** The chain asserts its own content, and the items tree derives from it.
+
+| Step | Result |
+|---|---|
+| 1 | platform PR #12 merged `5beabcd` — 0 migrations, T1 `_src` to loader parity |
+| 2 | S09/S10 regenerated to chain-final, `_meta` provenance (`92b33b0`) |
+| 3 | three ungrounded items diagnosed as **whitespace**, not curriculum |
+| 4a | three quotes restored in the loader **and** the JSONL (`8286853`) |
+| 4b | chain rebuilt from zero — `bad = 0`, was 3 |
+| 4d | quote fix and S09/S10 regen merged (`80c69e5`, `1c96ab5`) |
+| 4c | `0099_global_item_binding.sql` merged `8f16ce8` — PR #16 |
+| — | fresh chain **97 migrations**, `bad_items = 0`, `empty_lessons = 0`, `total_lessons = 25` |
+
+`0099` carries **no exceptions**. It is the first assertion covering Tier 2, and all three failures were in Tier 2.
+
+### What is not done, and should not be read as done
+
+1. **The JSONL validator is still circular** (`N-60`). It compares the snapshot to the manifest and normalises whitespace on both sides, so it cannot detect this class on its own. The chain can. Step 5 of this packet is the repair, and it is still owed.
+2. **The notice gap is wider than recorded** (`N-43`): the platform's local rebuild discards NOTICEs too. `0099`'s success message was invisible until the DO block was re-run through `psql`. Both chains narrate into a void.
+3. **Production is unchanged.** B-27's ledger is still at `0061`; a deploy would apply ~37 migrations including `0099` at once (`N-47`).
+
+### The lesson, in one line
+
+Every defect in this packet came from **a claim nobody had executed**: the gate that agreed with its own snapshot, the assertion that was never written, the invariant stated in a comment. The chain is the only artefact here that fails when it is wrong.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-10-30 | **Complete.** `0099` merged `8f16ce8` (PR #16): chain 97 migrations, item binding asserted over 25 lessons, no exceptions, `bad_items=0`. Adds an Outcome section recording what done means and the three things it does not: the JSONL validator is still circular, the notice gap covers both repositories, production is unchanged. |
 | v1.6 | 2026-10-30 | Adds Step 4d. The landing-order check from Step 1 (`grep -c "^supabase/migrations/"`) was reused for the quote fix and produced the wrong verdict: it counts an **edit** to an unreleased migration the same as **adding** one. The quote fix edits `0092`, which Step 4a prescribed — the loader is the authority, so a JSONL-only change leaves the chain holding the old quotes and `0099` unreachable. The gate is not "touches migrations" but "is the touched file already applied in production" (B-27: ledger at `0061`). Also records that `UNSTABLE` with a pending check is not a failure. |
 | v1.5 | 2026-10-30 | Step 3b run: **the extractor does not exist** — `ba41804` added `_src` and the JSONL with no generator, and both loader compilers copy `source_quote` verbatim. The normalisation is `validate-items.ts:91` `norm()`, a **read-side comparator**, which is exactly why the JSONL gate is green on all three raw mismatches. `N-60` rewritten: a lossy comparator, not a lossy generator. Patching is therefore correct, and Step 5 replaces "make it exact" with a two-tier check — normalised for tolerance, exact for grounding. |
 | v1.4 | 2026-10-30 | Step 3 run: **all three are whitespace, not a curriculum gap.** S01 quotes collapse 3 and 13 spaces to 1; S06 joins two wrapped table rows. So `0099` can be a **hard assertion with zero exceptions.** Adds the systemic finding: a normalisation step in the quote extractor is lossy, so hand-fixing three strings will be re-broken at the next authoring pass; Step 3b locates it. Corrects `N-58` file: the items load from `0092`, not `0096`/`0097`. |
