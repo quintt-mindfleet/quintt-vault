@@ -2,7 +2,7 @@
 title: "ADR-ENG-002 AWS Demo-Tier Hosting — one instance, one load balancer, minutes to deploy"
 type: architectural-decision-record
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -124,6 +124,30 @@ docker compose up -d --no-deps api
 
 Under two minutes end to end. **This is the mechanism that lets product development continue without ever touching the live site** — and it is the reason Track B and Track A do not block each other in `Academy-Delivery-Roadmap-2026-Q4-v1.0`.
 
+
+## DNS — Wix, and why Route53 is not needed
+
+**`quintt.co.in` is registered at and managed by Wix.** That removes one line item and one risk from the diagram above:
+
+| | With Route53 | With Wix DNS |
+|---|---|---|
+| Hosted zone cost | $0.50/mo | $0 |
+| Nameserver migration | required, propagation risk | not required |
+| Records needed | full zone | **one CNAME** |
+
+**The setup:**
+
+1. In Wix DNS, create **`learn` → CNAME → the ALB's DNS name** (`k8s-…elb.amazonaws.com`). A subdomain CNAME is valid; an apex record would not be.
+2. ACM certificate for `learn.quintt.co.in`, **DNS-validated** by adding the single validation CNAME Wix provides. Certificate issuance typically completes in under 30 minutes.
+3. ALB listener on 443 with that certificate; HTTP 80 redirects to 443.
+
+**Two consequences worth stating:**
+
+- **Route53 disappears from the architecture.** The ALB is addressed by CNAME, not by an alias record, so it does not need to live in Route53.
+- **Propagation is the only variable.** Wix DNS is not fast; allow up to an hour. The 48-hour dual-run in the roadmap covers this comfortably.
+
+**One thing to confirm before building:** the platform is currently live at **`learn.quint.co`** — `.co`, not `.co.in`. If both are in use, the CNAME above only covers `.co.in`, and whichever domain is on a business card or in a college's letter of intent is the one that must resolve on demo day. **Decide the canonical domain before A3**, not after.
+
 ## Security posture
 
 - Instance in a **public subnet** but the security group accepts 443/80 **only from the ALB's security group**, and SSH **only from a single operator IP** (or SSM Session Manager, preferred — no inbound SSH at all).
@@ -147,14 +171,15 @@ When the first college signs, two changes: a second instance behind the same ALB
 
 | # | Question | Owner | Blocks |
 |---|---|---|---|
-| 1 | Registrar and DNS access for `quint.co` | Founder | the entire migration |
+| 1 | ~~Registrar and DNS access for `quint.co`~~ | — | **resolved, see DNS below** |
 | 2 | Which services currently have Dockerfiles, and were any built by hand on Fly | Engineering | the instance build |
-| 3 | Region: `ap-south-1` (Mumbai) for data residency, or `ap-southeast-1` to match current Singapore latency | Founder | instance placement, procurement answers |
+| 3 | ~~Region~~ | — | **resolved: `ap-south-1`** |
 
-Question 3 is commercial as much as technical: **Indian colleges and government bodies will ask where learner data lives**, and the answer is materially better as `ap-south-1`.
+**Answered 30 Oct: `ap-south-1` (Mumbai).** Commercial as much as technical — Indian colleges and government bodies will ask where learner data lives, and Mumbai is the answer they expect. Latency to Singapore from India is 40–70 ms; Mumbai is single-digit. Supabase project region should match if it does not already.
 
 ## Changelog
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | Three open questions answered. **Region `ap-south-1` (Mumbai)** — procurement answer and single-digit latency. **DNS is at Wix**, so Route53 is removed from the architecture: one `learn` CNAME to the ALB plus one ACM validation CNAME, and no nameserver migration. Flags that the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, so the canonical domain must be decided before the cutover. **Dockerfiles unconfirmed** — founder believes they exist; A1 verifies rather than assumes. |
 | v1.0 | 2026-10-30 | Initial record. Single EC2 + ALB + Docker Compose at ≈$79/month, chosen over Lightsail for health checks and zero-downtime deploys, over Fargate on the $32.85/month NAT gateway, and over EKS on the control-plane fee. Records the deliberate exclusions that keep the bill bounded, the four properties the ALB actually buys, the lift-and-shift constraint, and three open questions of which DNS access blocks the whole migration. | masterpod (Strategy & Capital) |

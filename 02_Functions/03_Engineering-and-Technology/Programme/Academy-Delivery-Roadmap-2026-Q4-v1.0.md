@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -64,7 +64,7 @@ Track C — DELIVERY                  ●──●──●──●──●─
 
 | # | Step | Est. | Blocked by |
 |---|---|---|---|
-| A0 | **Confirm registrar and DNS access for `quint.co`** | hours | *nothing — do first* |
+| A0 | ~~Confirm DNS access~~ **Done:** `quintt.co.in` at Wix. Decide canonical domain (`quint.co` vs `quintt.co.in`) | 1 h | *nothing — do first* |
 | A1 | Inventory the six services; write any missing Dockerfile | 1 day | repo access |
 | A2 | ECR repositories + CI image build | 2 h | A1 |
 | A3 | EC2 + Docker Compose + ALB + ACM + Route53 | 4 h | A0, A2 |
@@ -135,9 +135,11 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | # | Risk | Likelihood | Consequence | Mitigation |
 |---|---|---|---|---|
 | **R-1** | Production migration ledger at `0061`, chain at `0100` | **certain** | no deploy possible at all | reconcile before A6; it is the gate on everything |
-| **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A0 and A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in` | **medium** | a demo link that does not resolve | decide the canonical domain before A3; CNAME the other |
+| **R-9** | Dockerfiles may not exist for every service | medium | A1 stretches from hours to a day or more | verify in A1 before scheduling the cutover |
 | **R-3** | Supabase Free pauses after 7 days idle | low (daily touches) | demo-blocking if it happens | you touch daily; if you stop, upgrade is $25 |
-| **R-4** | DNS credentials unavailable | unknown | blocks A3 entirely | **check today** |
+| **R-4** | ~~DNS credentials unavailable~~ | — | — | **resolved:** `quintt.co.in` is at Wix. One CNAME to the ALB, ACM DNS-validated. See `ADR-ENG-002` |
 | **R-5** | Scope creep inside the 2-day migration | medium | migration fails ambiguously | lift-and-shift only; no refactors during A |
 | **R-6** | Demo on empty data | high if B7 slips | weak impression with paying prospects | B7 in the first week |
 | **R-7** | 200 concurrent learners at a college lab start time | not yet | not applicable — demos are ~10 concurrent | revisit at C4 before the first real cohort |
@@ -169,4 +171,5 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-30 | Three inputs resolved. **R-4 closed:** `quintt.co.in` is at Wix, so Route53 leaves the architecture entirely — one CNAME to the ALB, ACM DNS-validated, no nameserver migration. **Region:** `ap-south-1` (Mumbai). **Dockerfiles:** unconfirmed, so A1 verifies rather than assumes, and R-9 records the schedule risk. Adds **R-8**, the two domains currently in play — the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, and a demo link that does not resolve is the one failure that cannot be explained away. B0 now includes applying the official palette. |
 | v1.0 | 2026-10-30 | Initial plan. Records the Fly cutoff, the parallel-track structure that resolves development against a 3–5 day deadline, Track A's nine-part definition of done, Track B sequenced around the AI Governance programme as the only live surface, Track C deferred, and seven risks of which the production ledger (R-1) is the one that blocks everything regardless of hosting. | masterpod (Strategy & Capital) |
