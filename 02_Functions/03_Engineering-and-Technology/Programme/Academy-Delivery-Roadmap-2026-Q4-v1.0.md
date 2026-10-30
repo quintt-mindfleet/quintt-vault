@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.10
+version: v1.11
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,6 +13,7 @@ related:
   - "[[AI-Governance-Experience-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
+  - "[[Delivery-Programme-Status-2026-10-30-v1.0]]"
   - "[[MindFleet-Academy-Platform-Technical-Status-v1.0]]"
   - "[[Distributor-OS-Pilot-Ready-Plan-v0.1]]"
 ---
@@ -180,6 +181,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.11 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]], the one-page board. Written because a 198-row tracker stopped being legible as a statement of where the programme is. |
 | v1.10 | 2026-10-30 | Provenance triage complete: **49 PENDING / 7 REFUSED / 5 BLOCKED / 0 SET**, from 39/22/0. Six rows were promoted by reading the code. **R-17 added and it is the sharpest item in the programme:** `BEDROCK_MANTLE_API_KEY` has no recorded source and is the credential every inference call uses — without it the migration succeeds and the tutor has no model. `REDIS_URL` is downgraded to a non-issue (optional client, in-memory fallback) with a note that it becomes wrong the day a second instance exists. Track A can now go no further without the Founder; the programme moves to Track B. |
 | v1.9 | 2026-10-30 | Step 3h proved: a no-arg build bakes `undefined` and `localhost` into the bundle; a build with `[build.args]` bakes real hosts — and the API host it bakes today is the **Fly-era** one. **R-8 escalated:** `VITE_API_URL` is build-time, so the domain decision now blocks the frontend image, which blocks the load balancer, which blocks the cutover. It is one word and it costs nothing to answer. Provenance stands at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry, not engineering. |
 | v1.8 | 2026-10-30 | Step 3g executed. **R-14 escalated to critical:** there are no `[env]` blocks anywhere, so **all 56 parameters are Fly secrets**, and Fly returns names and digests but never values — every one must be re-sourced, and 15 have no known provenance. The instance is a twenty-minute job; sourcing the parameters is the migration. Adds **R-15** (build-time `VITE_*`, fixed in Step 3h) and **R-16** (mock flags — brand damage rather than uptime). |
