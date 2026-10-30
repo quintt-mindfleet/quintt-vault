@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.47
+version: v1.48
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -388,6 +388,10 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-85 | `academy-embeddings` has **no Dockerfile and no fly.toml in any repository** | ENG | Engineering | OPEN | Yet it was inventoried as one machine with a 5 GB volume. The signature is `fly deploy --image <upstream>` — an off-the-shelf embedding server with the volume as a model cache, so there is nothing to build for AWS either. **Unresolved and not guessable:** which image, which port, whether the volume is a rebuildable cache or the only copy of an index, and whether it is on the request path. If it is, its absence produces an empty tutor — a page that renders and answers nothing. `BUILD-AWS-010` Step 2a resolves all four from source. |
 | N-86 | `quintt-official-website` is a **sixth repository** and is out of the migration scope | ENG | Founder | DECIDED | Outside the five-repo relay window, and it is the marketing site — not the demo surface, not behind the login. Adding a sixth repo to a migration with a three-to-five-day deadline is scope creep during a migration. Deferred to its own packet; risk **R-10**. `learn.` moves first. |
 | N-87 | **Fly CLI unauthenticated on the executing machine** — machine census and embeddings image identity unverified | ENG | Founder | BLOCKED | `fly apps list` returns "no access token available" for all six apps, so the 6-app / 13-machine / `sin` inventory of 29 Oct stands unconfirmed. Fix is local and takes a minute (`fly auth login`, or `export FLY_API_TOKEN=...` in the shell — **never in chat**). Blocks only the census, N-85's image identity, and `BUILD-AWS-010` Step 9. **Steps 2–8 proceed without it.** |
+| N-88 | **`BUILD-AWS-010` Step 2 executed** — embeddings resolved, five images from two sources, compose written | ENG | Founder | DONE | Branch `feat/aws-lift-and-shift`, commit `15eb085`. Four Dockerfiles copied byte-for-byte (api 533 B, frontend 1331 B, tutor 174 B, litellm 130 B). **Embeddings is Ollama** serving `nomic-embed-text` on 11434 — not the text-embeddings-inference server the packet assumed — and it is **on the request path**, so it is a cutover blocker. Packet → v1.2. |
+| N-89 | Container ports corrected: **api 3000**, **tutor 3001** | ENG | Engineering | DONE | The packet assumed 8000/8001 from the service names. The Dockerfiles say otherwise (`ENV PORT=3000`; `EXPOSE 3001`), and `fly.toml` agrees. Host ports preserved for the ALB so the mapping is `8000:3000` and `8001:3001`. The health check had to move to the container port too — a health check probing a closed port marks a healthy service as dead and takes the stack out of the ALB. |
+| N-90 | `academy-litellm` is **not its own repository** — it builds from `academy-infra/deploy/litellm/` | ENG | Engineering | DONE | The Dockerfile `COPY`s `config.yaml`, so the build context must be that directory. The v1.1 CI matrix checked out `academy-<svc>` for every service, which would have failed on litellm with a missing-context error. CI split into two jobs. `config.yaml` carries no inline secrets since `1f0ddf8`; Step 3 verifies that remains true, because a registry image bakes whatever is in the context. |
+| N-91 | **`NOMIC_API_KEY` must stay unset in production** | ENG | Engineering | DECIDED | The code supports the Nomic hosted API when the key is present, and the Master KB records `api.nomic.ai` as globally unreachable from this account. A key inherited from a local `.env` would make the tutor prefer a host it cannot reach — failing **only at query time**, after login, after the page renders. Ollama is the production path by deliberate omission, not by accident. |
 
 ## O. Audit findings (continued)
 
@@ -543,6 +547,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.48: Step 2 executed. Embeddings is Ollama on the request path (cutover blocker); ports corrected to 3000/3001; litellm builds from `deploy/litellm/`. R-11 added. N-88 to N-91. |
 | 2026-10-30 | v1.47: `BUILD-AWS-010` Step 1 executed and adjudicated. R-1 corrected (`0099`, not `0100`); R-9 closed by measurement; R-10 added. N-84 to N-87. |
 | 2026-10-30 | v1.46: Vertical↔function join built. 36 vertical documents gain programme-link banners; `Vertical-Core-Docs-Linkage-Registry` v1.0 authored; AGENTS.md reference-only rule given a scoped exception. N-82 (frontmatter debt) and N-83 (linkage) added. |
 | 2026-10-30 | v1.45: Execution packets written: `BUILD-AWS-010` (nine steps, infra) and `BUILD-FE-011` (seven steps, frontend); N-79, N-80 and N-81 added. Index v1.12. |
