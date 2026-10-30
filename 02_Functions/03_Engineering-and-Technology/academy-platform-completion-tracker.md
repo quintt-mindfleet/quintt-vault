@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.48
+version: v1.49
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -392,6 +392,10 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-89 | Container ports corrected: **api 3000**, **tutor 3001** | ENG | Engineering | DONE | The packet assumed 8000/8001 from the service names. The Dockerfiles say otherwise (`ENV PORT=3000`; `EXPOSE 3001`), and `fly.toml` agrees. Host ports preserved for the ALB so the mapping is `8000:3000` and `8001:3001`. The health check had to move to the container port too — a health check probing a closed port marks a healthy service as dead and takes the stack out of the ALB. |
 | N-90 | `academy-litellm` is **not its own repository** — it builds from `academy-infra/deploy/litellm/` | ENG | Engineering | DONE | The Dockerfile `COPY`s `config.yaml`, so the build context must be that directory. The v1.1 CI matrix checked out `academy-<svc>` for every service, which would have failed on litellm with a missing-context error. CI split into two jobs. `config.yaml` carries no inline secrets since `1f0ddf8`; Step 3 verifies that remains true, because a registry image bakes whatever is in the context. |
 | N-91 | **`NOMIC_API_KEY` must stay unset in production** | ENG | Engineering | DECIDED | The code supports the Nomic hosted API when the key is present, and the Master KB records `api.nomic.ai` as globally unreachable from this account. A key inherited from a local `.env` would make the tutor prefer a host it cannot reach — failing **only at query time**, after login, after the page renders. Ollama is the production path by deliberate omission, not by accident. |
+| N-92 | **The service repositories are under `quintt-ai`, not `quintt-mindfleet`** | ENG | Founder | DONE | The vault is `quintt-mindfleet/quintt-vault`; `academy-api`, `academy-frontend` and `academy-tutor` are `quintt-ai/academy-*`, all private. Every command in `BUILD-AWS-010` v1.0–v1.2 that named `quintt-mindfleet/academy-<svc>` pointed at a repository that does not exist. The packet now sets `$ORG` once in a Step 0 preflight and hardcodes no owner. **The two-org split is a standing fact, not a mistake to fix** — recorded so the next packet does not rediscover it. |
+| N-93 | **AWS CLI absent and no credentials on the executing machine** | ENG | Founder | BLOCKED | `aws` is not installed; `~/.aws` holds only an SSO cache with no profile. So Steps 3–9 cannot run, and the $1,000 credit account has never been touched from this machine. Blocks: ECR, OIDC role, EC2, ALB, ACM, CloudWatch, and the Fly decommission. **Nothing in Steps 0–2 is affected** — those were completed without AWS. |
+| N-94 | **Per-repository workflows with GitHub OIDC**, replacing the cross-repo checkout | ENG | Engineering | DECIDED | v1.2 had one workflow in `academy-infra` checking out three private repositories, which needs a `REPO_READ_TOKEN` — a long-lived credential doing cross-repo reads — and would not have worked anyway, because the default `GITHUB_TOKEN` is scoped to its own repository. Now: one workflow per repository, each assuming a single IAM role via OIDC, `sub` restricted to `repo:quintt-ai/academy-*:ref:refs/heads/main`. **No PAT, no cross-repo read, no stored AWS key.** Costs one workflow file in each of three application repos and touches no source. |
+| N-95 | `academy-litellm` builds `FROM ghcr.io/berriai/litellm:main-stable` — a **floating tag** | ENG | Engineering | OPEN | The same commit can build a different image next week, so rollback to `sha-<7>` is faithful only while that image survives the ten-build lifecycle policy. Correct fix is pinning by digest; **not this migration**, because lift-and-shift means not changing base images while changing hosts. Step 3 records the digest at build time so the gap is visible rather than silent. |
 
 ## O. Audit findings (continued)
 
@@ -547,6 +551,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.49: Step 3 blocked on missing AWS credentials. N-92 (services under `quintt-ai`, not `quintt-mindfleet`), N-93 (no CLI, no credentials), N-94 (per-repo workflows + OIDC, no PAT), N-95 (litellm floating base image). Packet v1.3 adds a Step 0 preflight. |
 | 2026-10-30 | v1.48: Step 2 executed. Embeddings is Ollama on the request path (cutover blocker); ports corrected to 3000/3001; litellm builds from `deploy/litellm/`. R-11 added. N-88 to N-91. |
 | 2026-10-30 | v1.47: `BUILD-AWS-010` Step 1 executed and adjudicated. R-1 corrected (`0099`, not `0100`); R-9 closed by measurement; R-10 added. N-84 to N-87. |
 | 2026-10-30 | v1.46: Vertical↔function join built. 36 vertical documents gain programme-link banners; `Vertical-Core-Docs-Linkage-Registry` v1.0 authored; AGENTS.md reference-only rule given a scoped exception. N-82 (frontmatter debt) and N-83 (linkage) added. |

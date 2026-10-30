@@ -2,7 +2,7 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -62,6 +62,49 @@ R-1 blocks **only** the moment it becomes a code deploy. So:
 - Steps 1–8: safe with R-1 open.
 - Step 8 (cutover): **requires that no new application code is deployed in the same operation.** Same images, different host.
 - Any future deploy of new API code: **blocked until R-1 closes.** Confirm state at Step 1 and do not silently proceed.
+
+---
+
+## Step 0 — Preflight. One command. Nothing else runs until it is green.
+
+**Added in v1.3, because Step 3 was blocked by two things that a single command would have found in ten seconds** — and because a missing CLI silently read as success. The ECR loop ended every line with `|| echo "academy-$s exists"`, so with no AWS CLI installed it would have printed `exists` four times and exited zero. A guard that cannot fail is not a guard.
+
+```bash
+echo "=== tooling ==="
+for c in aws gh git docker jq dig openssl; do
+  printf "%-8s " "$c"; command -v "$c" >/dev/null && "$c" --version 2>&1 | head -1 || echo "MISSING"
+done
+
+echo "=== aws identity (empty means no credentials) ==="
+aws sts get-caller-identity 2>&1 | head -5
+aws configure get region 2>/dev/null || echo "no default region"
+
+echo "=== repositories, per repository ==="
+for d in /path/to/academy-*; do
+  [ -d "$d/.git" ] || continue
+  printf "%-28s %s\n" "$(basename "$d")" "$(git -C "$d" remote get-url origin 2>/dev/null || echo 'no remote')"
+done
+```
+
+**Expect, and each expectation is a stop condition if it fails:**
+
+| Check | Expected | If not |
+|---|---|---|
+| `aws` | present, v2 | **STOP.** AWS work cannot start. Install the CLI before Step 3 |
+| `aws sts get-caller-identity` | an account id and an ARN | **STOP.** No credentials. Steps 3–9 all need them |
+| `aws configure get region` | `ap-south-1`, or set it explicitly | set `AWS_REGION=ap-south-1` in the shell |
+| remote URLs | all services under **one** owner | record the owner — the packets assumed `quintt-mindfleet` and the services live elsewhere |
+
+### The owner is not what the packets said
+
+Measured 30 October: **the vault is `quintt-mindfleet/quintt-vault`, and the services are `quintt-ai/academy-api`, `quintt-ai/academy-frontend`, `quintt-ai/academy-tutor`.** Every command in v1.0–v1.2 that named `quintt-mindfleet/academy-<svc>` pointed at a repository that does not exist.
+
+**Set `$ORG` once and use it everywhere below.** Do not hardcode an owner anywhere in this packet again.
+
+```bash
+export ORG=quintt-ai          # services
+export VAULT_ORG=quintt-mindfleet   # this vault
+```
 
 ---
 
@@ -289,32 +332,82 @@ curl -s http://localhost:11434/api/embeddings \
 
 ---
 
-## Step 3 — ECR and CI
+## Step 3 — ECR, OIDC, and one workflow per repository
 
-**Five images from two sources.** That distinction is new in v1.2 and it breaks the v1.1 workflow:
+**Blocked on credentials as of 30 October** — no AWS CLI, no account. The design below is corrected and ready; the commands run the moment credentials exist.
 
-| Image | Source repository | Build context |
+### What v1.2 got wrong, and the better design it forced
+
+v1.2 had a single workflow in `academy-infra` that checked out the *other* repositories. That needs a `REPO_READ_TOKEN` with read access to three private repositories — a long-lived credential, stored as a secret, doing cross-organization reads. It also would not have worked: the default `GITHUB_TOKEN` is scoped to the repository the workflow runs in.
+
+**Run the build where the source is.** One workflow per repository, each authenticating to AWS with GitHub's OIDC token and pushing one image. No PAT. No cross-repo read. No shared secret at all.
+
+| Repository | Workflow | Image |
 |---|---|---|
-| `academy-api` | academy-api | repo root |
-| `academy-frontend` | academy-frontend | repo root |
-| `academy-tutor` | academy-tutor | repo root |
-| **`academy-litellm`** | **academy-infra** | **`deploy/litellm/`** |
-| `embeddings` | **no build** — `ollama/ollama` from Docker Hub | — |
+| `$ORG/academy-api` | `.github/workflows/publish.yml` | `academy-api` |
+| `$ORG/academy-frontend` | same file | `academy-frontend` |
+| `$ORG/academy-tutor` | same file | `academy-tutor` |
+| `$VAULT_ORG/…` — **no** | — | — |
+| `academy-infra` (litellm only) | `.github/workflows/publish-litellm.yml` | `academy-litellm` |
+| — | none | embeddings runs `ollama/ollama:0.5.7` from Docker Hub |
 
-`academy-litellm` does not live in its own repository. It is a directory inside `academy-infra` with a `Dockerfile` and a `config.yaml`, and the Dockerfile expects that `config.yaml` **as its build context** — start the build from the repository root and the `COPY` fails. v1.1 would have failed exactly there.
+### 3a — OIDC trust, so no AWS keys are ever stored
+
+One provider, one role, trusted per repository. This is the only step where a long-lived credential would otherwise exist, and it doesn't have to.
 
 ```bash
-cd /path/to/academy-infra
-for s in api frontend tutor litellm; do
-  aws ecr create-repository --repository-name "academy-$s" \
-    --image-scanning-configuration scanOnPush=true \
-    --region ap-south-1 2>/dev/null || echo "academy-$s exists"
-done
-aws ecr describe-repositories --region ap-south-1 \
-  --query 'repositories[].repositoryName' --output text
+ACCOUNT=$(aws sts get-caller-identity --query Account --output text)
+
+aws iam create-open-id-connect-provider \
+  --url https://token.actions.githubusercontent.com \
+  --client-id-list sts.amazonaws.com \
+  --thumbprint-list 6938fd4d98bab03faadb97b34396831e3780aea1 \
+  --region ap-south-1 2>/dev/null || echo "provider exists"
+
+cat > /tmp/trust.json <<JSON
+{ "Version": "2012-10-17", "Statement": [ {
+  "Effect": "Allow",
+  "Principal": { "Federated": "arn:aws:iam::${ACCOUNT}:oidc-provider/token.actions.githubusercontent.com" },
+  "Action": "sts:AssumeRoleWithWebIdentity",
+  "Condition": {
+    "StringEquals": { "token.actions.githubusercontent.com:aud": "sts.amazonaws.com" },
+    "StringLike": { "token.actions.githubusercontent.com:sub":
+      "repo:${ORG}/academy-*:ref:refs/heads/main" }
+  } } ] }
+JSON
+
+aws iam create-role --role-name academy-image-push \
+  --assume-role-policy-document file:///tmp/trust.json
+
+aws iam put-role-policy --role-name academy-image-push \
+  --policy-name ecr-push --policy-document "{\"Version\":\"2012-10-17\",\"Statement\":[{
+    \"Effect\":\"Allow\",
+    \"Action\":[\"ecr:GetAuthorizationToken\",\"ecr:BatchCheckLayerAvailability\",
+                \"ecr:InitiateLayerUpload\",\"ecr:UploadLayerPart\",
+                \"ecr:CompleteLayerUpload\",\"ecr:PutImage\"],
+    \"Resource\":\"*\"}]}"
 ```
 
-Lifecycle policy, so four repositories do not quietly accumulate thousands of images:
+The `sub` condition allows **only** `main` on `quintt-ai/academy-*`. A pull request from a fork cannot assume it. Say that out loud when you review the policy: a wildcard there is the difference between a build and a supply chain.
+
+### 3b — Repositories and lifecycle
+
+```bash
+command -v aws >/dev/null || { echo "STOP: no aws CLI"; exit 1; }
+aws sts get-caller-identity >/dev/null 2>&1 || { echo "STOP: no credentials"; exit 1; }
+
+for s in api frontend tutor litellm; do
+  if ! aws ecr describe-repositories --repository-names "academy-$s" --region ap-south-1 >/dev/null 2>&1; then
+    aws ecr create-repository --repository-name "academy-$s" \
+      --image-scanning-configuration scanOnPush=true --region ap-south-1 \
+      && echo "academy-$s created" || { echo "FAILED: academy-$s"; exit 1; }
+  else
+    echo "academy-$s exists"
+  fi
+done
+```
+
+Note the shape: `describe` first, then create, and **`exit 1` on failure**. v1.2 wrote `create ... || echo "exists"`, which turns *every* failure — no CLI, no credentials, wrong region, missing permission — into the word `exists`. Four silent successes that never happened.
 
 ```bash
 cat > /tmp/lifecycle.json <<'JSON'
@@ -324,84 +417,92 @@ cat > /tmp/lifecycle.json <<'JSON'
 JSON
 for s in api frontend tutor litellm; do
   aws ecr put-lifecycle-policy --repository-name "academy-$s" \
-    --lifecycle-policy-text file:///tmp/lifecycle.json --region ap-south-1 >/dev/null && echo "$s ok"
+    --lifecycle-policy-text file:///tmp/lifecycle.json --region ap-south-1 >/dev/null \
+    && echo "$s policy ok" || { echo "FAILED: $s"; exit 1; }
 done
 ```
 
-CI builds on push to `main` and **does not deploy**. Two jobs, because there are two sources:
+### 3c — The workflow, identical in each service repository
+
+Committed with **`workflow_dispatch` only**. Push-triggered builds are switched on in 3e, after one manual run proves the role works. A push trigger added before the role exists means every commit to `main` produces a red build, and a permanently red pipeline is a pipeline nobody reads.
 
 ```yaml
-# .github/workflows/aws-image.yml  (in academy-infra)
-name: aws-image
+# .github/workflows/publish.yml
+name: publish
 on:
-  push: { branches: [main] }
-  workflow_dispatch:
+  workflow_dispatch:            # 3e adds:  push: { branches: [main] }
 jobs:
-  services:
+  image:
     runs-on: ubuntu-latest
     permissions: { id-token: write, contents: read }
-    strategy:
-      matrix:
-        # api/frontend/tutor are separate repos. litellm is NOT — it is in this repo.
-        svc: [api, frontend, tutor]
     steps:
       - uses: actions/checkout@v4
-        with:
-          repository: quintt-mindfleet/academy-${{ matrix.svc }}
       - uses: aws-actions/configure-aws-credentials@v4
         with:
-          role-to-assume: ${{ secrets.AWS_IMAGE_ROLE_ARN }}
+          role-to-assume: arn:aws:iam::<ACCOUNT_ID>:role/academy-image-push
           aws-region: ap-south-1
       - id: ecr
         uses: aws-actions/amazon-ecr-login@v2
       - run: |
-          IMG="${{ steps.ecr.outputs.registry }}/academy-${{ matrix.svc }}:sha-${GITHUB_SHA::7}"
+          IMG="${{ steps.ecr.outputs.registry }}/academy-${GITHUB_REPOSITORY##*/}:sha-${GITHUB_SHA::7}"
+          IMG="${IMG/academy-academy-/academy-}"
           docker build -t "$IMG" .
           docker push "$IMG"
-          echo "$IMG"
+          echo "pushed $IMG"
+```
 
-  litellm:
-    runs-on: ubuntu-latest
-    permissions: { id-token: write, contents: read }
-    steps:
-      - uses: actions/checkout@v4          # academy-infra itself
-      - uses: aws-actions/configure-aws-credentials@v4
-        with:
-          role-to-assume: ${{ secrets.AWS_IMAGE_ROLE_ARN }}
-          aws-region: ap-south-1
-      - id: ecr
-        uses: aws-actions/amazon-ecr-login@v2
+That name mangling is ugly, so write it plainly instead — one literal per repository:
+
+```yaml
+      - run: |
+          IMG="${{ steps.ecr.outputs.registry }}/academy-api:sha-${GITHUB_SHA::7}"
+          docker build -t "$IMG" . && docker push "$IMG"
+```
+
+`academy-infra` gets its own, and the only difference is the context:
+
+```yaml
+# academy-infra/.github/workflows/publish-litellm.yml   (same job, these lines differ)
       - run: |
           IMG="${{ steps.ecr.outputs.registry }}/academy-litellm:sha-${GITHUB_SHA::7}"
-          # context is deploy/litellm/ — config.yaml must be beside the Dockerfile
-          docker build -t "$IMG" deploy/litellm/
+          docker build -t "$IMG" deploy/litellm/     # context is the directory
           docker push "$IMG"
-          echo "$IMG"
 ```
 
-**Before pushing that workflow, read both litellm files** and confirm what the `COPY` expects:
+**A note on the base image, recorded rather than fixed.** `deploy/litellm/Dockerfile` starts `FROM ghcr.io/berriai/litellm:main-stable` — a floating tag that moves. So the same commit can build a different image next week, and a rollback to `sha-<7>` is only faithful while that image still exists in ECR (which the lifecycle policy guarantees for ten builds). Pinning by digest is the correct fix and it is **not** this migration: lift-and-shift means not changing base images while moving hosts. Record the digest at build time so the gap is visible:
 
 ```bash
-cd /path/to/academy-infra
-cat deploy/litellm/Dockerfile
-grep -nE "api_key|secret|password" deploy/litellm/config.yaml | head
+docker buildx imagetools inspect ghcr.io/berriai/litellm:main-stable | head -5   # record it
 ```
 
-**Expect:** the `COPY` names `config.yaml` and nothing else, and `config.yaml` holds **no inline secrets** — commit `1f0ddf8` removed them, and the whole point of that commit was that credentials arrive as environment variables at runtime. If a secret has crept back into that file, **stop**: it would be baked into an image that sits in a registry.
+### 3d — First run, by hand
 
-The checkout reads other repositories while the workflow lives in `academy-infra`. If the token cannot, **stop and report** — do not copy source into `academy-infra` to work around it.
-
-**Expect:** four images in ECR, all tagged `sha-<7>`. `~$1/month`. Embeddings needs no image: `ollama/ollama:0.5.7` comes from Docker Hub, pinned by tag.
-
-**Do not add a deploy job.** Deploy is Step 7, deliberately manual, so a cutover is never triggered by a push.
-
-**Commit and push this step:**
+Trigger one workflow from the Actions tab (`workflow_dispatch`), then verify from outside:
 
 ```bash
-git add .github/workflows/aws-image.yml
-git commit -m "feat(aws): image pipeline — three service repos plus litellm from deploy/litellm"
-git push
+aws ecr describe-images --repository-name academy-api --region ap-south-1 \
+  --query 'sort_by(imageDetails,&imagePushedAt)[-1].imageTags' --output text
 ```
+
+**Expect `sha-<7>`.** If the run fails at `configure-aws-credentials`, the `sub` claim does not match — read the error, it prints the claim it received and the pattern it wanted. Do not "fix" it by widening the pattern to `repo:${ORG}/*`; find the mismatch.
+
+### 3e — Enable push triggers, once, after 3d is green
+
+Uncomment `push: { branches: [main] }` in all four workflows and commit. From then on `main` produces an image per merge, and **never deploys anything** — deploy is Step 7, deliberately manual, so a cutover is never triggered by a push.
+
+**Expect:** four repositories, four workflows, four `sha-` images. `~$1/month`.
+
+**Commit and push this step in each repository it touches:**
+
+```bash
+# in each of academy-api, academy-frontend, academy-tutor, academy-infra
+git switch -c feat/aws-image-publish origin/main
+git add .github/workflows/
+git commit -m "feat(ci): publish image to ECR via GitHub OIDC, manual dispatch only"
+git push -u origin feat/aws-image-publish
+```
+
+**This is the one step that writes outside `academy-infra`.** It adds a workflow file to three application repositories and touches no source. If that is not acceptable, the alternative is the `REPO_READ_TOKEN` that v1.2 assumed — a long-lived credential with read access to three private repositories. Say which, and record it.
 
 ---
 
@@ -468,7 +569,7 @@ ssh -i ~/.ssh/academy-aws.pem ec2-user@"$INSTANCE_IP"
 sudo dnf install -y docker amazon-ssm-agent && sudo systemctl enable --now docker
 sudo usermod -aG docker ec2-user && newgrp docker
 
-cd /opt/academy && git clone https://github.com/quintt-mindfleet/academy-infra.git .
+cd /opt/academy && git clone https://github.com/$ORG/academy-infra.git .
 export ECR="$(aws ecr get-login-password --region ap-south-1 | \
   docker login --username AWS --password-stdin "$ECR_HOST" >/dev/null; echo "$ECR_HOST")"
 export TAG="sha-<short>"
