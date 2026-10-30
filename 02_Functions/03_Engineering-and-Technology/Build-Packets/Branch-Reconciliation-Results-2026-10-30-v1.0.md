@@ -2,7 +2,7 @@
 title: "Branch reconciliation results — five academy repositories, 30 October 2026"
 type: audit
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -107,8 +107,41 @@ That is `RECON-BR-002`, and it is deliberately still read-only. Merging on a gue
 | Tracker impact | B-25 quantified and raised; B-15/B-05b raised in consequence; C-21/C-22 noted as sitting on an unmerged branch; PR #9 added |
 | Rows moved to DONE | **none** — no row in this audit is evidence of completed work |
 
+## 7. The sequence ran — outcome (added 30 Oct, v1.1)
+
+`BUILD-BR-003` was executed through Step 4. The three claims it made held, and the one it got wrong was caught before it could do damage.
+
+| # | Claim in `AUDIT-BR-001` | Outcome |
+|---|---|---|
+| 1 | api `main` is 25 commits behind recorded production | **falsified, then fixed** — `3b4c93b` is now an ancestor of api `main` (`2436e93`) |
+| 2 | frontend's deployed commit is unknowable | **partly resolved** — v25 `4847314` and v26 `7421c03` are recorded in the tracker; what production runs *now* is still unknowable (B-15) |
+| 3 | the stranded branches form stacks, not independent lines | **half right** — a stack on api, a **fork** on frontend. One merge per repository was not enough |
+| 6 | merging the longest api branch is wrong | **confirmed, and for the stated reason** — `feat/org-analytics` ends at `36e248e`, the REL3 candidate rolled back 15 Oct |
+
+### What the sequence cost, and what it found
+
+Reaching parity took **four packets, not one**. Only the first was about branches:
+
+- `BUILD-BR-003` — the merges. Steps 0-4 clean; both targets matched the prediction.
+- `RECON-BR-004` — a red check on the api reconcile PR. Cause: api CI builds against platform `main`, and platform had been broken since 13 Oct. **17 days of red, unnoticed.**
+- `BUILD-CI-005` — `0083` asserted a pre-state no migration produces. Its own follow-up `0086` was unreachable, so **the corrected fix had never run anywhere**.
+- `BUILD-CI-006` — `0098` named a production row id the chain cannot generate. Then: **the migration chain has never been reproducible from zero.** Not "broke on 13 Oct" — never worked.
+
+The pattern is the finding. **None of these were branch problems.** Reconciliation exposed them because it was the first time anyone asked whether `main` could be trusted, and the answer required building the thing from scratch.
+
+### The claim this record now stands behind, and the one it does not
+
+It stands behind: **`main` carries production in api and frontend.** Both production commits are ancestors of their respective `main`.
+
+It does **not** stand behind: **that the repository can rebuild production.** Production holds an item id `cd0bf5c5-…` that no migration generates. Production's rows were created by something outside this chain — a seed, script or manual insert. That is B-22 in data rather than in a precondition, and it is why a green api CI means "CI can build *a* database", not "the chain describes production".
+
+### One queued consequence
+
+`0086` has never applied anywhere. The next `platform-deploy` dispatch will apply `0083` (deferred), `0086` (the wording fix) and `0098` (business-key update) to production together. **The wording `0086` sets is the wording production will end up with** — B-27's ledger is still at `0061`, so that dispatch would also apply roughly 37 migrations. Recorded as N-47.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-10-30 | Verification of the `AUDIT-BR-001` bundle. Records that `main` is 25 to 30 commits away from recorded production in api and frontend, that the frontend's deployed commit is unknowable until the SHA stamp exists, that the stranded branches form stacks rather than independent lines, that five local branches hold the only copy of their commits, and that the deepest api branch ends in a release that was rolled back — which makes "merge the longest branch" the wrong instruction. Ten findings, three pilot gates. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-10-30 | Adds §7: the sequence was executed. Three of the audit's claims held, the "stack" claim was half right because the frontend forks, and the work that blocked parity was not branch work at all — it was two migrations that could only ever have worked in production. Records what `main` now equals production at, and the separate claim it does not support. | masterpod (Strategy & Capital) |
