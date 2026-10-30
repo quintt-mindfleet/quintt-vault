@@ -2,7 +2,7 @@
 title: "ADR-ENG-002 AWS Demo-Tier Hosting — one instance, one load balancer, minutes to deploy"
 type: architectural-decision-record
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -181,6 +181,7 @@ When the first college signs, two changes: a second instance behind the same ALB
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-10-30 | Two corrections that change the decision record rather than the design. **Ownership:** the service repositories are under **`quintt-ai`**, this vault under `quintt-mindfleet`; the ADR named one org for both. **Image builds move out of `academy-infra`**: one workflow per repository authenticating with GitHub OIDC, because a single cross-repository workflow needs a long-lived PAT and a `GITHUB_TOKEN` cannot read sibling private repositories. No credential is stored anywhere. Also records that **no AWS credentials existed** on the executing machine as of 30 Oct, which is why R-12 exists. |
 | v1.3 | 2026-10-30 | `academy-embeddings` is resolved: it is **Ollama** serving `nomic-embed-text` (768-dim) on **11434**, on the tutor request path, with a rebuildable model-cache volume and the retrieval index in Supabase pgvector. It runs as a pinned upstream image on the same instance — no build, no ECR repository. `academy-litellm` is corrected to build from `academy-infra/deploy/litellm/` with that directory as context. Container ports corrected to api 3000 / tutor 3001, host ports preserved. Adds risk **R-11**, embedding model identity. |
 | v1.2 | 2026-10-30 | Corrects the chain head from `0100` to **`0099`** — measured by the executor in `BUILD-AWS-010` Step 1. No `0100` exists in any branch. Also records that the scope is **five services**, not six: `academy-embeddings` has no Dockerfile in any repository and is expected to be an upstream image, and `quintt-official-website` is a sixth repository outside the relay window, deferred as risk **R-10**. |
 | v1.1 | 2026-10-30 | Three open questions answered. **Region `ap-south-1` (Mumbai)** — procurement answer and single-digit latency. **DNS is at Wix**, so Route53 is removed from the architecture: one `learn` CNAME to the ALB plus one ACM validation CNAME, and no nameserver migration. Flags that the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, so the canonical domain must be decided before the cutover. **Dockerfiles unconfirmed** — founder believes they exist; A1 verifies rather than assumes. |
