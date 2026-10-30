@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.33
+version: v1.34
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -420,6 +420,8 @@ Produced by the five repository audit packets and verified against the vault in 
 | N-55 | The local migration chain needs `supabase/ci/auth-stub.sql` applied first — the image has `auth.uid()` and `auth.email()` but not `auth.jwt()` | ENG | Engineering | OPEN | With the stub, `init-test-db.ts` applies all 96 migrations including `0098` cleanly. Undocumented, so every person rebuilding locally rediscovers it. api CI evidently supplies it; the local path does not. |
 | N-56 | Platform PR #12 changed its own validator while landing 56 files of content | ENG | Engineering | OPEN | `curriculum/items/tools/validate-items.ts` is part of the diff (`2 +-`). A content PR that edits the gate judging it is worth a one-line read before it becomes habit — the change could be a limit adjustment, a scope restriction, or a fix; the diff is two lines and nobody has read it. Note the run reported `lesson-referencing stems: 3 (limit 3)` — exactly at the limit.  **Read 30 Oct — resolved, additive:** `EXPECTED_BATCH_IDS` gained `t2-w1-20261014`. No numeric limit touched; the default scan is still `tier1/*.jsonl`, so the 225 T2 items remain unvalidated (N-57 stands). Benign in itself — but it widened the gate's allowed-batch set in the same commit that added the inputs, without widening the scan. |
 | N-57 | The items validator covers Tier 1 only: 150 items in 10 files. Tier 2 — 15 files, 225 items — is now merged and never validated | ENG | Engineering | OPEN | Platform PR #12 added all 15 `curriculum/items/tier2/*.jsonl` and their `_src` as **new** files. The validator exit `0` covers none of them, so "green" is narrower than it reads. **Two of the three ungrounded items found by the chain assertion are Tier 2** (`WS-T2-S01` x2, `WS-T2-S06` x1) — the exact surface with no gate. |
+| N-58 | The Tier 2 item text lives in loaders `0096`/`0097`, not in the JSONL | ENG | Engineering | OPEN | So a `source_quote` fix must land in the **loader** as well as the JSONL. **Editing JSONL alone changes nothing any environment will run** — the chain still inserts the old text — and leaving them out of step makes the validator and the chain disagree about the same item. Both loaders are unreleased (B-27), so the edit is in place on a branch. |
+| N-59 | `WS-T2-S01` (`b1552ab3`, `d0ca117e`) and `WS-T2-S06` (`fb0fbe68`) are the only ungrounded items — 3 of 375 by the exact substring test | ENG + VAULT | Strategy | OPEN | Confirmed by the exact `position(source_quote in learner_content) = 0` test across all approved items. Each needs a read of the passage that supports its correct answer: **misquoted** → replace the quote; **not taught** → curriculum gap, Strategy's call. A bag-of-words sweep was attempted and discarded — it scored 1.0 for all 375 including these three. |
 
 # 7. Open decisions
 
@@ -504,6 +506,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.34: `BUILD-CONTENT-008` Step 3 sweep **failed as an instrument** (1.0 for all 375, including three known-bad) — recorded as a harness failure, not a finding. The exact test had already answered: 3 of 375. N-58 (T2 text lives in loaders 0096/0097, JSONL is derived), N-59 (the three). Step 3 reverts to reading. |
 | 2026-10-30 | v1.33: `BUILD-CONTENT-008` Step 2 — S09/S10 regenerated to chain-final, manifest provenance added (platform PR #14 open). N-56 read and resolved: batch-id addition only, scan still Tier 1. |
 | 2026-10-30 | v1.32: `BUILD-CONTENT-008` Step 1 — platform PR #12 merged `5beabcd`, 0 migrations, T1 `_src` at loader parity. N-56 (PR edited its own validator) and N-57 (validator covers T1 only; 225 T2 items merged unvalidated). |
 | 2026-10-30 | v1.31: `BUILD-CONTENT-008` Step 0 run → decision 2. v1.0 table was cross-checkout and is corrected; platform PR #12 is the T1 reconciliation at loader level. N-54 (3 ungrounded T2 items) and N-55 (auth-stub) added; B-31 and N-52 corrected. Packet v1.1. |

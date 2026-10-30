@@ -2,7 +2,7 @@
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -156,118 +156,85 @@ Then update the `_src` entries and the manifest to those two md5s, and **record 
 
 ---
 
-## Step 3 — Size the problem first, then triage (rewritten in v1.2)
+## Step 3 — Triage the three (rewritten again in v1.3, because the sweep failed)
 
-Three items failed the assertion. **But those three are the ones a hand-written query happened to find** — nothing has ever measured the other 372.
+### The sweep was a bad instrument, and it cost a round trip
 
-And the surface matters: **two of the three are Tier 2**, and Tier 2 has no gate at all (`N-57`). This PR added 225 Tier 2 items as new files; the validator's default scan is still `tier1/*.jsonl`. So fixing three items and declaring the content grounded would be reassurance built on a query, not on a check.
+v1.2 replaced "triage the three" with "measure all 375 first". That was right in instinct and wrong in execution.
 
-**So: measure the whole set before deciding what `0099` should assert.** Two possible worlds, and they lead to different migrations:
-
-| If the sweep finds… | `0099` should be… |
-|---|---|
-| 3 failures out of 375 | a **hard assertion** after the three are fixed |
-| dozens across Tier 2 | a **report first**, then a gate once the content is repaired — a hard gate now would simply red the chain again |
-
-### 3a — The sweep (read-only, all lessons, all items)
-
-The md5 half is already known good (375/375). This measures the half nobody has:
-
-```bash
-cd /path/to/academy-platform
-cat > /tmp/binding-sweep.sql <<'SQL'
--- Every approved item, scored on whether it quotes its lesson at all.
--- words_found/words_total is a proxy, not a verdict: a field-name quote
--- scores 0 even when the concept is taught. Read it as a ranking, then
--- look at the top of the list by hand.
-select
-  i.lesson_id,
-  i.id                                as item_id,
-  i.source_quote,
-  (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
-    where length(w) > 4 and position(w in lower(l.learner_content)) > 0) as words_found,
-  (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
-    where length(w) > 4)                                                as words_total
-from public.assessment_items i
-join public.lessons l on l.id = i.lesson_id
-where i.status = 'approved'
-order by words_found::numeric / greatest(words_total, 1), i.lesson_id
-SQL
-echo "run /tmp/binding-sweep.sql against the chain-built db (read-only)"
+```
+approved=375 · min_ratio=1.0 · median=1.0 · under_0.9=0 · perfect=375
 ```
 
-Read the **shape** of that list, not just the top:
+**Every item scored 1.0 — including the three that are provably ungrounded.** Bag-of-words overlap is trivially satisfied by any long lesson text: every word in `approval_required_authority: # for each: threshold, approver, approval_sla` does appear somewhere in `WS-T2-S01`. The measure cannot separate *concept taught* from *words scattered across a page*.
 
-- how many items score `0 / n`?
-- are they spread across tiers, or concentrated in Tier 2?
-- do they cluster in a few lessons? *A cluster is a lesson that was authored without items in view — one lesson fix, not dozens of item fixes.*
+A measure that returns the same value for known-good and known-bad inputs is not a weak measure, it is **not a measure**. And the tell was available before the run: three labelled negatives existed and the instrument should have been tested against them first. `Self-test every verification harness before reporting` — a standing rule, broken here for the third time this session.
 
-### 3b — The three known ones, read by hand
+### The question was already answered, by the right instrument
+
+The exact test is `position(source_quote in learner_content) = 0` — a literal substring test. Step 0 ran it over all 375 and found **exactly three failures**. That *was* the sweep. It is discriminative, because contiguity is what grounding means: a quote either appears in the text or it does not.
+
+So the count is not unknown. It is **3 of 375**, and the remaining work is only the triage those three have always needed.
+
+### 3a — Read the three, against the passage that supports each answer
+
+Do not score them. Read them.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== the three quotes, and whether the concept appears anywhere in the lesson ==="
-grep -rn "approval_sla\|outside_authority\|approval_required_authority" supabase/migrations/*.sql | head -10
+for q in "approval_required_authority" "outside_authority" "MAP 4" "Risks are prioritised"; do
+  echo "########## $q"
+  grep -rn -- "$q" supabase/migrations/*.sql | head -5
+done
+```
+
+Then, for each of the three items, pull the lesson text and look for **the passage that would justify the correct answer** — not for the quote:
+
+```bash
+cd /path/to/academy-platform
+echo "=== WS-T2-S01: what does the lesson actually say about approval authority? ==="
+grep -rn "approv" supabase/migrations/0096*.sql supabase/migrations/0097*.sql | head -20
 echo
-echo "=== WS-T2-S06: is the MAP table in the lesson at all? ==="
-grep -rn "MAP 4\|Risks are prioritised\|risks are prioritised" supabase/migrations/*.sql | head -10
+echo "=== WS-T2-S06: what does the lesson say about risk prioritisation? ==="
+grep -rn "prioritis\|prioritiz\|risk" supabase/migrations/0096*.sql | head -20
 ```
 
-**Read the ratio as the decision:**
+**The decision, per item:**
 
-| Result | Meaning | Action |
+| What you find | Verdict | Action |
 |---|---|---|
-| `words_found ≈ words_total` | the concept **is** taught, quoted wrongly | fix the `source_quote` to a real passage |
-| `words_found ≈ 0` | the item tests something the lesson never shows | **curriculum gap** — escalate to Strategy, do not fix in this packet |
+| a passage that supports the answer, and the quote points elsewhere | **misquoted** | replace `source_quote` with that passage |
+| no passage supports the answer anywhere in the lesson | **not taught** | curriculum gap — Strategy, not this packet |
 
-```
+**`misquoted` is the common outcome and it is cheap.** `not taught` is the one that matters, and it is not Engineering's to fix: an item asserting something the lesson never covers is a defect in the teaching, not in the gate.
+
+### 3b — A quote fix lands in the loader, not only the JSONL
+
+`Tier 2` items exist in the chain through loaders `0096`/`0097`. **The loader is the authority; the JSONL is derived.** So:
+
+- editing the JSONL alone changes nothing any environment will ever run — the chain still inserts the old quote
+- the loader and the JSONL must carry the same value, or the validator and the chain disagree about the same item
+
+Both `0096`/`0097` are **unreleased** (B-27: ledger at `0061`), so the edit is in place, on a branch, no deploy.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== the three quotes, and whether the concept appears anywhere in the lesson ==="
-grep -rn "approval_sla\|outside_authority\|approval_required_authority" supabase/migrations/*.sql | head -10
-echo
-echo "=== WS-T2-S06: is the MAP table in the lesson at all? ==="
-grep -rn "MAP 4\|Risks are prioritised\|risks are prioritised" supabase/migrations/*.sql | head -10
+echo "=== confirm the two loaders are the T2 item source, and that they are unreleased ==="
+grep -n "INSERT INTO public.assessment_items" supabase/migrations/0096*.sql supabase/migrations/0097*.sql | head -5
+grep -rn "0096\|0097" .github/ scripts/ 2>/dev/null | head -5 || echo "no deploy-time reference — unreleased"
 ```
 
-Then run a token-overlap check against the chain-built database — **keywords from the quote, not the whole quote.** The whole quote is a field name, so a substring test is the wrong instrument and always will be:
-
-```bash
-cd /path/to/academy-platform
-cat > /tmp/triage.sql <<'SQL'
--- for each failing item, how much of its vocabulary appears in the lesson?
-select i.id as item_id, i.lesson_id,
-       md5(l.learner_content) as lesson_md5,
-       (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
-         where length(w) > 4 and position(w in lower(l.learner_content)) > 0) as words_found,
-       (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
-         where length(w) > 4) as words_total
-  from public.assessment_items i
-  join public.lessons l on l.id = i.lesson_id
- where i.id in ('b1552ab3', 'd0ca117e', 'fb0fbe68')
- order by words_found;
-SQL
-echo "run /tmp/triage.sql against the chain-built db (read-only)"
-```
-
-**Read the ratio as the decision:**
-
-| Result | Meaning | Action |
-|---|---|---|
-| `words_found ≈ words_total` | the concept **is** taught, quoted wrongly | fix the `source_quote` to a real passage |
-| `words_found ≈ 0` | the item tests something the lesson never shows | **curriculum gap** — escalate to Strategy, do not fix in this packet |
-
-### 3c — Record the shape, not just the three
+### 3c — Record the verdict, not the score
 
 ```
-BINDING SWEEP   total=<n>  zero-score=<n>  <10% =<n>  by tier: T1=<n> T2=<n>
-CLUSTERS        <lessons with >1 zero-score item>
-THREE KNOWN     <item> -> taught-but-misquoted | not-taught (curriculum gap)
-0099 SHAPE      hard assertion | report first, gate later
+BINDING COUNT   3 of 375 (exact substring test — discriminative)
+b1552ab3        WS-T2-S01  -> misquoted | not taught   (passage: <quote it>)
+d0ca117e        WS-T2-S01  -> misquoted | not taught
+fb0fbe68        WS-T2-S06  -> misquoted | not taught
+0099 SHAPE      hard assertion (all three fixed) | exception list (any escalated)
 ```
 
-**`0099 SHAPE` is the real output of this step.** Everything before it is evidence for that one word.
+**`0099 SHAPE` is the output.** If all three are misquoted, `0099` carries no exceptions — which is the goal. If one is a curriculum gap, it becomes a named, shrinking exception list with the tracker row in the comment.
 
 ---
 
@@ -399,6 +366,7 @@ It does **not** mean production content is correct. `B-27`'s ledger is still at 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-10-30 | The v1.2 sweep was run and **failed as an instrument**: bag-of-words overlap scored 1.0 for all 375 items including the three provably ungrounded ones, because any long lesson shares the vocabulary. A measure that returns the same value for known-good and known-bad inputs is not a measure, and three labelled negatives were available to test it against beforehand. The exact substring test had already answered the question in Step 0: **3 of 375.** Step 3 reverts to triage, adds the rule that a Tier 2 quote fix must land in loaders `0096`/`0097` (the JSONL is derived), and requires reading the supporting passage rather than scoring. |
 | v1.2 | 2026-10-30 | Steps 1-2 done (platform #12 merged `5beabcd`; S09/S10 regenerated to chain-final with `_meta` provenance). **Step 3 rewritten**: three known failures are a query result, not a measurement, and two of them sit in Tier 2 which no gate covers. Adds a full binding sweep whose output decides whether `0099` is a hard assertion or a report-then-gate. |
 | v1.1 | 2026-10-30 | Step 0 run: **decision 2, do not add the assertion yet.** Overturns v1.0's own table — it compared artefacts across checkouts, so "10/10 differ" described two trees, not one. Corrected: `manifest == _src == JSONL` on any checkout; `main` is at the production snapshot, platform PR `#12` is at the loader md5, so `#12` **is** the Tier 1 reconciliation B-31 asked for. Second stop: the global assertion fails on three approved T2 items whose `source_quote` is a field name or outline fragment, not lesson prose — a grounding defect, possibly a curriculum gap. Steps rewritten: merge `#12`, regenerate S09/S10 to chain-final, triage the three items, then add `0099`. Harness note: local chain needs `supabase/ci/auth-stub.sql` for `auth.jwt()`. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-10-30 | Initial packet. Written after the md5 measurement showed the manifest is a frozen production snapshot and the validator compares JSONL to it. Promoted the chain's per-loader assertions to a global gate. Superseded by its own Step 0. | masterpod (Strategy & Capital) |
