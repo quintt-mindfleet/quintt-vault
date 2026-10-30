@@ -2,7 +2,7 @@
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -190,25 +190,36 @@ The lessons carry an aligned outline — a name column padded to a fixed width, 
 
 Locations: the items load from **`0092_t2_items_load_s01_s06.sql`**, not `0096`/`0097` — `0096` loads S10–S12. Lesson text is in `0089_t2_rebuild_b1.sql` (S01) and `0090_t2_rebuild_b2.sql` (S06). So `N-58`'s rule holds — *the loader is the authority, the JSONL is derived* — but the file named there was wrong and is corrected.
 
-### 3b — The defect is in the extractor, not the three strings
+### 3b — RESULT: there is no extractor. The normalisation is on the **read** side.
 
-Three hand-fixed strings will be re-broken by the next authoring run. Something turned the padded, line-wrapped outline into single-spaced, joined text.
+Searched. The lesson→JSONL extractor **does not exist in the repository**; `ba41804` added `_src` and the JSONL directly, with no generator.
 
-That is a **normalisation step** — whitespace collapse plus line-join — and it is lossy in a way that silently breaks grounding. Until it is fixed, every authoring pass reintroduces this class, and the only thing standing between it and production is the exact test in the chain.
+What does exist:
 
-```bash
-cd /path/to/academy-platform
-echo "=== who writes the jsonl / the loader quotes? ==="
-ls curriculum/items/tools/
-grep -rln "source_quote" curriculum/items/tools/ scripts/ 2>/dev/null | head -10
-echo
-echo "=== any whitespace normalisation in the authoring path? ==="
-grep -rnE "replace\(/\\s|trim\(\)|join\(' '\)|normalis|normaliz" curriculum/items/tools/ 2>/dev/null | head -20
-```
+| Component | What it does to `source_quote` |
+|---|---|
+| `scripts/e10/gen_t2_items_loader.py` | copies verbatim — no strip, no join, no replace |
+| `scripts/e10/gen_items_loader.py` | copies verbatim |
+| `validate-items.ts:91` | **`s.replace(/\s+/g, ' ').trim()`** — collapses every whitespace run to one space, before comparing |
 
-**Expect a `source_quote` writer with a whitespace collapse or a `join(" ")`.** If you find it, fix it there, and regenerate the three rather than patching them.
+So the finding inverts. **No authoring step damaged the quotes. The gate normalised them away.**
 
-**If no generator exists** — if the quotes were written once by hand and the loader is the only authority — then patch the three strings in `0092` and the two JSONL files, and record that the extractor cannot be found. That is itself worth knowing: a snapshot nobody can regenerate will drift again.
+`norm()` is a *comparator*, applied to both sides before comparison. Feed it `outside_authority:` + 13 spaces and it becomes `outside_authority: ` — identical to the lesson after its own normalisation. **That is precisely why the JSONL gate is green on all three raw mismatches**: the whitespace they fail on is the whitespace `norm()` deletes.
+
+Two consequences, and the second is the one that matters:
+
+1. **Patching is correct.** No writer to fix. Patch the two JSONL files and `0092`.
+2. **The JSONL gate can never catch this class.** Any whitespace-only grounding defect is invisible to it by construction — indefinitely, and silently. The chain's exact `position()` test is the only instrument that sees it. **This is `N-60`, rewritten: the defect is a lossy comparator, not a lossy generator.**
+
+**Do not "fix" this by making the validator exact on its own.** `norm()` is doing something useful — it absorbs legitimately insignificant whitespace. The defect is that it absorbs *significant* whitespace too, and gives no signal when it does. Step 5 addresses that with a two-tier check: normalised for tolerance, **exact for grounding**, and an explicit report when the two disagree.
+
+### 3b-bis — Regeneration path, and why we are not using it
+
+`gen_t2_items_loader.py` reads `ITEMS_DIR = 'academy-platform-items/curriculum/items/tier2'` — the **worktree**, not the main checkout. Regenerating `0092` therefore means patching the worktree JSONL and running from the parent directory.
+
+**Patch `0092` and the main-checkout JSONL directly instead.** Same value, one fewer moving part, and it keeps the change reviewable as a diff of three strings rather than a regenerated file.
+
+---
 
 ### 3c — Verdict
 
@@ -289,6 +300,36 @@ echo "run /tmp/binding-exact.sql against the rebuilt db; expect bad = 0"
 
 **Expect `bad = 0`.** It was 3 before.
 
+### 4b-bis — Confirm the JSONL and the loader agree
+
+Patching two places by hand creates the exact divergence this packet is about. The chain reads `0092`; the gate reads the JSONL. Check they match **by value**, not by eye:
+
+```bash
+cd /path/to/academy-platform
+echo "=== the three quotes as they now stand in the JSONL ==="
+python3 - "$PWD" <<'PYEOF'
+import json, os, sys
+root = sys.argv[1]
+for f in ['curriculum/items/tier2/WS-T2-S01.jsonl',
+          'curriculum/items/tier2/WS-T2-S06.jsonl']:
+    path = os.path.join(root, f)
+    if not os.path.exists(path):
+        print('missing', path); continue
+    for line in open(path):
+        i = json.loads(line)
+        q = i.get('source_quote') or ''
+        for pre in ('approval_required_authority:', 'outside_authority:', 'MAP 4'):
+            if q.startswith(pre):
+                print(os.path.basename(f), pre,
+                      'spaces=', q.count(' '), 'newlines=', q.count('\n'), 'len=', len(q))
+PYEOF
+echo "--- and the same three in the loader, with whitespace made visible ---"
+grep -o 'approval_required_authority:[^#]*#' supabase/migrations/0092_t2_items_load_s01_s06.sql | head -1 | cat -A | cut -c1-70
+grep -o 'outside_authority:[^#]*#' supabase/migrations/0092_t2_items_load_s01_s06.sql | head -1 | cat -A | cut -c1-70
+```
+
+**The space counts must be identical in both places** — 3, 13, and a newline for the MAP pair. If they differ, one side was patched and the other was not, and the chain and the gate now hold different values for the same item.
+
 ### 4c — `0099`, hard assertion, no exceptions
 
 ```bash
@@ -346,20 +387,49 @@ echo "rebuild with 0099 present; expect the NOTICE and a clean apply"
 
 ---
 
-## Step 5 — Repair the validator so it can fail
+## Step 5 — Repair the validator so it can fail (rewritten in v1.5)
+
+`validate-items.ts:91` is `s.replace(/\s+/g, ' ').trim()`, applied to both sides of every comparison. It is why the gate is green on all three raw mismatches. It absorbs legitimately insignificant whitespace, and **significant whitespace too, with no signal**.
+
+The fix is not "make it exact". An exact-only comparator would be brittle in the other direction and would report these three as content errors rather than formatting ones. **Two tiers, and the disagreement between them is the signal:**
+
+| Tier | Comparison | On failure |
+|---|---|---|
+| **Tolerant** | normalised, as today | existing reject behaviour — unchanged |
+| **Strict** | byte-exact `includes()` of `source_quote` in the lesson `_src` | **report, not reject** — a count and a list |
+
+A strict failure with a tolerant pass is **exactly the whitespace class**: format drift, authoring noise, fixable in a minute. A strict failure *and* a tolerant failure is a real content mismatch. Splitting them means the tool says which.
 
 ```bash
 cd /path/to/academy-platform
-sed -n '240,275p' curriculum/items/tools/validate-items.ts
-echo "=== are loader md5s readable outside SQL? ==="
-grep -rhn "md5(learner_content)\|lesson_content_md5=" supabase/migrations/008[0-9]*.sql | head -8
+git switch -c fix/validator-two-tier-contiguity origin/main
+sed -n '85,95p' curriculum/items/tools/validate-items.ts
+sed -n '250,270p' curriculum/items/tools/validate-items.ts
+```
+
+```ts
+// norm() is a comparator, and it is lossy: it collapses whitespace runs on
+// both sides, so a quote that differs from its lesson only in spacing passes
+// silently. Three Tier 2 items shipped that way (WS-T2-S01 x2, WS-T2-S06 x1)
+// and were found only by the chain's exact position() assertion.
+// Keep norm() for tolerance; add an exact test whose failures are REPORTED
+// rather than rejected, because "differs only in whitespace" is a different
+// problem from "differs in content" and the author needs to know which.
 ```
 
 Three changes:
 
-1. **manifest provenance** — Step 2 added it; confirm it is there and dated.
-2. **check `_src` against the chain loader md5** — the relationship that can break. The loader md5s exist only as SQL literals today; **extract them to one data file consumed by both the migrations and the validator.** Do not retype them.
+1. **manifest provenance** — Step 2 added `_meta`; confirm it is there and dated.
+2. **strict contiguity, reported** — exact `lessonText.includes(item.source_quote)` against `_src`, counted and listed **separately from rejects**. A strict count above zero must **not** fail the build on day one: it prints and exits 0, so the number is visible without the build going red while it is worked down. Once it reaches zero, flip it to a hard failure in a later change and say so in the commit.
 3. **keep the manifest comparison** as a secondary consistency check — it still catches JSONL/manifest drift within a checkout.
+
+Also widen the default scan to `tier2/*.jsonl` (`N-57`), or the strict tier never sees the tier that produced all three failures.
+
+```bash
+cd /path/to/academy-platform
+echo "=== after the change: what is the strict count on the merged tree? ==="
+./node_modules/.bin/tsx curriculum/items/tools/validate-items.ts 2>&1 | tail -12
+```
 
 ---
 
@@ -408,6 +478,7 @@ It does **not** mean production content is correct. `B-27`'s ledger is still at 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-10-30 | Step 3b run: **the extractor does not exist** — `ba41804` added `_src` and the JSONL with no generator, and both loader compilers copy `source_quote` verbatim. The normalisation is `validate-items.ts:91` `norm()`, a **read-side comparator**, which is exactly why the JSONL gate is green on all three raw mismatches. `N-60` rewritten: a lossy comparator, not a lossy generator. Patching is therefore correct, and Step 5 replaces "make it exact" with a two-tier check — normalised for tolerance, exact for grounding. |
 | v1.4 | 2026-10-30 | Step 3 run: **all three are whitespace, not a curriculum gap.** S01 quotes collapse 3 and 13 spaces to 1; S06 joins two wrapped table rows. So `0099` can be a **hard assertion with zero exceptions.** Adds the systemic finding: a normalisation step in the quote extractor is lossy, so hand-fixing three strings will be re-broken at the next authoring pass; Step 3b locates it. Corrects `N-58` file: the items load from `0092`, not `0096`/`0097`. |
 | v1.3 | 2026-10-30 | The v1.2 sweep was run and **failed as an instrument**: bag-of-words overlap scored 1.0 for all 375 items including the three provably ungrounded ones, because any long lesson shares the vocabulary. A measure that returns the same value for known-good and known-bad inputs is not a measure, and three labelled negatives were available to test it against beforehand. The exact substring test had already answered the question in Step 0: **3 of 375.** Step 3 reverts to triage, adds the rule that a Tier 2 quote fix must land in loaders `0096`/`0097` (the JSONL is derived), and requires reading the supporting passage rather than scoring. |
 | v1.2 | 2026-10-30 | Steps 1-2 done (platform #12 merged `5beabcd`; S09/S10 regenerated to chain-final with `_meta` provenance). **Step 3 rewritten**: three known failures are a query result, not a measurement, and two of them sit in Tier 2 which no gate covers. Adds a full binding sweep whose output decides whether `0099` is a hard assertion or a report-then-gate. |
