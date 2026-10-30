@@ -13,7 +13,14 @@ related:
   - "[[Academy-Platform-ADR-P004-Repo-Topology-v1.0]]"
   - "[[Academy-Platform-Contract-Registry-v1.0]]"
   - "[[Academy-Platform-Data-Model-and-RLS-v1.0]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
+>
+> **Known divergence — two missing tokens.** The five palette values `#F5F6F7`, `#2B2E33`, `#E6A520`, `#5DA87A`, `#C74D4D` and their darker steps are present. **`#9B6FC4` (Royal Amethyst 500, the brand primary) and `#3B82F6` (signal blue) are absent.** The palette is measured for WCAG in [[AI-Governance-Experience-v1.0]] v1.1 and the two values land as **frontend tokens**, tracked as **N-78** and **N-81** — this document is reference-only and is not edited to close the gap.
 
 # MindFleet Academy — Platform Design System (v0.1)
 

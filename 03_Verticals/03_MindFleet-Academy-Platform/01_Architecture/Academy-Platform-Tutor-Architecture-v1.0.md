@@ -24,9 +24,14 @@ related:
   - "[[Observability-and-Audit-Infrastructure-v1.0]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[Step-3.0-Recon-Academy-Platform]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 vault_path: Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Tutor-Architecture-v1.0.md
 tags: [vertical-kb, academy-platform, tutor-architecture, lcm, governance-cycle, 8-pillars, living]
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
 
 > **FLAG — Persona Charter:** The Tutor is a Layer A product persona, distinct from the
 > 13 MFQ executive personas (all Layer B). Whether the Tutor requires a standalone persona

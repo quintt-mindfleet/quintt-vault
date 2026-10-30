@@ -20,7 +20,15 @@ related:
   - "[[Academy-Platform-API-Backend-Spec-v1.0]]"
   - "[[Academy-Platform-Assessment-Engine-v1.0]]"
   - "[[Academy-Platform-Tutor-Spec-v1.0]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
+>
+> **Known divergence.** This spec governs migrations and the deploy gate but is silent on the gap that currently blocks every deploy: the production ledger stops at **`0061`** while the chain head is **`0100`**. Recorded as **R-1** in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] — the single most consequential open item in the programme.
+
 # Academy Platform — Platform Spec (SPEC-PL-001)
 
 ## §1 Purpose & Scope

@@ -18,7 +18,15 @@ related:
   - "[[Design-System]]"
   - "[[BUILD-PL-001-academy-platform-v1.0]]"
   - "[[PMO-academy-frontend-v1.0]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
+>
+> **Naming adjacency.** This is a build guide, `BUILD-FE-001`. The executable packet [[BUILD-FE-011-shell-and-palette-v1.0]] is a different artefact in a different family one digit away. Guides describe how the repository is built; packets describe work to be executed now, and only live in [[Build-Packets-Index-v1.0]].
+
 # Academy Platform — Build Guide: academy-frontend (BUILD-FE-001)
 
 ## §0 Quick-Start

@@ -1,12 +1,31 @@
 ---
 title: MindFleet Academy — Pilot Readiness Blueprint
+type: plan
 version: v1.0
-status: PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)
+status: draft
+status_note: "Original status string preserved verbatim: PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod). Normalised to the sanctioned vocabulary on 2026-10-30; the proposal has not been superseded and is not canonical."
 date: 2026-10-09
+last_updated: 2026-10-30
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+vault_path: "Quintuple-KB/03_Verticals/03_MindFleet-Academy-Platform/Academy-Pilot-Readiness-Blueprint-v1.0.md"
 basis: OpenCode read-only audit of 6 Academy repos (2026-10-09); DPR v3; Pitch Deck v4; Strategy memory
 supersedes: none
 canon: NOT canonical. Proposal for Decision-Log; no 01_Canonical write.
+tags: [vertical-kb, academy-platform, pmo, pilot-readiness, gates, plan]
+related:
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
+  - "[[Academy-Delivery-Roadmap-2026-Q4-v1.0]]"
+  - "[[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]"
+  - "[[academy-platform-completion-tracker]]"
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
+>
+> **Known divergence — five items answered since writing.** **V-05** is moot (the Mumbai question was whether Mumbai is possible *on Fly*, and Fly is being left). **V-07** is invalidated — six apps were inventoried, and the domain itself is now the open question. **V-08** is answered (secrets inventoried 29 Oct; they become SSM parameters). **C7** is half-answered (Mumbai arrives with AWS; Supabase stays). **B3** is superseded (Fly is not being kept healthy, it is being left). **F1** and **F5a** remain open, and F5a's processor list now names the wrong host. Item-by-item mapping in [[Vertical-Core-Docs-Linkage-Registry-v1.0]] §4.
 
 # MindFleet Academy — Pilot Readiness Blueprint v1.0
 
