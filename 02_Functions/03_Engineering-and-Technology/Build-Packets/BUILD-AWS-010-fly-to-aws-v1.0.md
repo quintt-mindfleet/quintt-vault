@@ -2,7 +2,7 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -424,13 +424,13 @@ done
 
 ### 3c — The workflow, identical in each service repository
 
-Committed with **`workflow_dispatch` only**. Push-triggered builds are switched on in 3e, after one manual run proves the role works. A push trigger added before the role exists means every commit to `main` produces a red build, and a permanently red pipeline is a pipeline nobody reads.
+Committed with **`workflow_dispatch` only**. Push-triggered builds are switched on in 3f, after one manual run proves the role works. A push trigger added before the role exists means every commit to `main` produces a red build, and a permanently red pipeline is a pipeline nobody reads.
 
 ```yaml
 # .github/workflows/publish.yml
 name: publish
 on:
-  workflow_dispatch:            # 3e adds:  push: { branches: [main] }
+  workflow_dispatch:            # 3f adds:  push: { branches: [main] }
 jobs:
   image:
     runs-on: ubuntu-latest
@@ -475,7 +475,34 @@ That name mangling is ugly, so write it plainly instead — one literal per repo
 docker buildx imagetools inspect ghcr.io/berriai/litellm:main-stable | head -5   # record it
 ```
 
-### 3d — First run, by hand
+### 3d — RESULT: four workflows committed, 30 October
+
+| Repository | Branch | Commit |
+|---|---|---|
+| `quintt-ai/academy-api` | `feat/aws-image-publish` | `9297a01` |
+| `quintt-ai/academy-frontend` | `feat/aws-image-publish` | `0bab4df` |
+| `quintt-ai/academy-tutor` | `feat/aws-image-publish` | `0bd2c33` |
+| `quintt-ai/academy-infra` | `feat/aws-image-publish` | `ab43fdf` |
+
+Every diff is `.github/workflows/` only — 19 lines in each service, 20 in infra. No source file, no Dockerfile, no `fly.toml`. `<ACCOUNT_ID>` remains a literal placeholder, which is correct: an account id that nobody has verified is a guess, and a guessed ARN fails in a way that reads like a permissions bug.
+
+### 3d.1 — Merge the four branches to `main` now
+
+They are dispatch-only, so merging cannot trigger anything. `main` is supposed to hold the newest true state in every repository, and a workflow that exists on a branch is a workflow that does not exist.
+
+```bash
+for d in /path/to/academy-api /path/to/academy-frontend /path/to/academy-tutor /path/to/academy-infra; do
+  cd "$d"
+  gh pr create --base main --head feat/aws-image-publish \
+    --title "feat(ci): publish image to ECR via GitHub OIDC, manual dispatch only" \
+    --body "Image build for the AWS migration. Manual dispatch only — no push trigger, no deploy job. The IAM role and ECR repositories do not exist yet; this activates once they do."
+  gh pr merge feat/aws-image-publish --merge
+done
+```
+
+Do **not** merge to `main` in a repository whose CI is currently red for an unrelated reason — that puts this change's provenance behind someone else's failure. Merge, then check.
+
+### 3e — First run, by hand
 
 Trigger one workflow from the Actions tab (`workflow_dispatch`), then verify from outside:
 
@@ -486,7 +513,7 @@ aws ecr describe-images --repository-name academy-api --region ap-south-1 \
 
 **Expect `sha-<7>`.** If the run fails at `configure-aws-credentials`, the `sub` claim does not match — read the error, it prints the claim it received and the pattern it wanted. Do not "fix" it by widening the pattern to `repo:${ORG}/*`; find the mismatch.
 
-### 3e — Enable push triggers, once, after 3d is green
+### 3f — Enable push triggers, once, after 3e is green
 
 Uncomment `push: { branches: [main] }` in all four workflows and commit. From then on `main` produces an image per merge, and **never deploys anything** — deploy is Step 7, deliberately manual, so a cutover is never triggered by a push.
 
@@ -503,6 +530,98 @@ git push -u origin feat/aws-image-publish
 ```
 
 **This is the one step that writes outside `academy-infra`.** It adds a workflow file to three application repositories and touches no source. If that is not acceptable, the alternative is the `REPO_READ_TOKEN` that v1.2 assumed — a long-lived credential with read access to three private repositories. Say which, and record it.
+
+---
+
+## Step 3g — The environment matrix. No AWS required, and it de-risks Step 5.
+
+**Added in v1.4 because the migration is now waiting on credentials, and this is the most likely thing to break Step 5.** The failure that kills a lift-and-shift is not the ALB — it is one missing environment variable, discovered after the containers are up, producing a stack that deploys cleanly and cannot reach its own database.
+
+Today the values live in three places: `fly.toml` `[env]` blocks in four repositories, Fly secrets (names only, and **the CLI is unauthenticated**), and defaults inside the code. Two of those three are readable right now.
+
+**This step writes names and shapes. It writes no secret.** A file in this repository containing a real credential is a credential in git history forever.
+
+### 3g.1 — What each service declares
+
+```bash
+for d in /path/to/academy-api /path/to/academy-frontend /path/to/academy-tutor; do
+  echo "=== $(basename "$d") ==="
+  sed -n '/\[env\]/,/^\[/p' "$d/fly.toml" 2>/dev/null | head -30
+done
+
+echo "=== litellm ==="
+sed -n '/\[env\]/,/^\[/p' /path/to/academy-infra/deploy/litellm/fly.toml 2>/dev/null | head -30
+```
+
+`[env]` holds only the **non-secret** values. The secrets are referenced but never printed, so the second half has to come from the code:
+
+```bash
+for d in /path/to/academy-api /path/to/academy-tutor; do
+  echo "=== $(basename "$d") — environment reads ==="
+  grep -rhoE "(os\.environ(ent)?\.get|os\.getenv|process\.env)\s*\(?\s*[\"'\''][A-Z][A-Z0-9_]+[\"'\'']" \
+    --include="*.py" --include="*.ts" "$d" 2>/dev/null \
+    | grep -oE "[A-Z][A-Z0-9_]{3,}" | sort -u | head -40
+done
+```
+
+**Expect to find, and this list is a checklist rather than a claim** — anything on it that the code does not actually read is itself a finding:
+
+| Service | Almost certainly needs | Note |
+|---|---|---|
+| api | `DATABASE_URL`, `SUPABASE_URL`, one of the Supabase keys, `PORT=3000`, CORS origin | `PORT` is already `ENV PORT=3000` in the Dockerfile |
+| frontend | the public API base URL, `PORT=3000` | if this is baked at build time rather than runtime, **say so** — it changes the build arg, not the env file |
+| tutor | `DATABASE_URL`, **`OLLAMA_HOST=http://embeddings:11434`**, the LiteLLM base URL | **`NOMIC_API_KEY` must be absent** (N-91) |
+| litellm | `BEDROCK_MANTLE_API_KEY`, `LITELLM_MASTER_KEY` | both already `os.environ/` references (N-88) |
+| embeddings | none | Ollama reads nothing we set except the model name |
+
+### 3g.2 — The three files to write
+
+In `academy-infra`, none of which contains a value:
+
+```bash
+mkdir -p deploy/env
+```
+
+`deploy/env/ssm-parameters.txt` — the authoritative list of parameter names, one per line, with the service and whether it is `SecureString`:
+
+```
+# name=<path>  service=<svc>  type=SecureString|String  source=<where it comes from>
+/academy/prod/api/DATABASE_URL            service=api  type=SecureString  source=supabase
+/academy/prod/api/SUPABASE_URL            service=api  type=String        source=supabase
+/academy/prod/api/SUPABASE_KEY            service=api  type=SecureString  source=supabase
+/academy/prod/...                          # extend from 3g.1, do not invent
+```
+
+`deploy/env/README.md` — how the instance turns those into `/opt/academy/env/*.env` at boot, and the rule that matters: **SSM is the source of truth, `/opt/academy/env/` is a cache, and the cache is rebuilt on boot.** A hand-edited `.env` on the instance is a value that vanishes at the next replacement.
+
+`deploy/env/CHECK.md` — the pre-flight comparison, written down so Step 5 has something to compare against:
+
+```
+fly.toml [env] keys        →  ssm-parameters.txt            (must be a superset)
+code env reads             →  ssm-parameters.txt            (must be a superset)
+fly secrets list (names)   →  ssm-parameters.txt            (must be a SUPERSET — R-14)
+```
+
+### 3g.3 — The gap this exposes
+
+The third comparison cannot be closed yet: `fly secrets list` needs a token. So there is a class of variable that exists in production, is read by the code, and appears **neither** in `fly.toml` nor in any file we can read — because it was set directly as a Fly secret and nothing recorded it.
+
+**Recorded as R-14.** The mitigation is ordering, not cleverness: **`fly secrets list -a <app>` (names only) must run before Step 5**, and its output must be a subset of `ssm-parameters.txt`. Without a token, Step 5 is guesswork dressed as a deployment.
+
+```bash
+for a in academy-api academy-frontend academy-tutor academy-litellm; do
+  echo "=== $a ==="
+  fly secrets list -a "$a"
+done
+```
+
+**That is the command the whole migration is now waiting on**, and it is the same token that unblocks the machine census and the embeddings image identity. One `fly auth login` closes R-14, N-87 and the 29 October inventory in a single step.
+
+**Commit and push this step** — it writes files, none of them secret:
+
+```bash
+git add deploy/env/ && git commit -m "feat(env): parameter name matrix from fly.toml and code, no values" && git push
+```
 
 ---
 

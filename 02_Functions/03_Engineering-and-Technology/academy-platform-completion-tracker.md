@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.49
+version: v1.50
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -396,6 +396,9 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-93 | **AWS CLI absent and no credentials on the executing machine** | ENG | Founder | BLOCKED | `aws` is not installed; `~/.aws` holds only an SSO cache with no profile. So Steps 3–9 cannot run, and the $1,000 credit account has never been touched from this machine. Blocks: ECR, OIDC role, EC2, ALB, ACM, CloudWatch, and the Fly decommission. **Nothing in Steps 0–2 is affected** — those were completed without AWS. |
 | N-94 | **Per-repository workflows with GitHub OIDC**, replacing the cross-repo checkout | ENG | Engineering | DECIDED | v1.2 had one workflow in `academy-infra` checking out three private repositories, which needs a `REPO_READ_TOKEN` — a long-lived credential doing cross-repo reads — and would not have worked anyway, because the default `GITHUB_TOKEN` is scoped to its own repository. Now: one workflow per repository, each assuming a single IAM role via OIDC, `sub` restricted to `repo:quintt-ai/academy-*:ref:refs/heads/main`. **No PAT, no cross-repo read, no stored AWS key.** Costs one workflow file in each of three application repos and touches no source. |
 | N-95 | `academy-litellm` builds `FROM ghcr.io/berriai/litellm:main-stable` — a **floating tag** | ENG | Engineering | OPEN | The same commit can build a different image next week, so rollback to `sha-<7>` is faithful only while that image survives the ten-build lifecycle policy. Correct fix is pinning by digest; **not this migration**, because lift-and-shift means not changing base images while changing hosts. Step 3 records the digest at build time so the gap is visible rather than silent. |
+| N-96 | **`BUILD-AWS-010` Step 3-prep done** — four OIDC publish workflows committed | ENG | Founder | DONE | `quintt-ai/academy-api` `9297a01`, `academy-frontend` `0bab4df`, `academy-tutor` `0bd2c33`, `academy-infra` `ab43fdf`, all on `feat/aws-image-publish`. Every diff is `.github/workflows/` only — 19 lines per service, 20 in infra; no source, Dockerfile or `fly.toml` touched. Dispatch-only, no push trigger, no deploy job. `<ACCOUNT_ID>` left as a literal placeholder rather than guessed: a guessed ARN fails as a permissions error, which is the most expensive kind of wrong. |
+| N-97 | New **Step 3g** authors the environment matrix without AWS | ENG | Engineering | READY | The lift-and-shift failure mode is not the ALB, it is one missing environment variable found after the containers are up — a stack that deploys cleanly and cannot reach its own database. Step 3g derives every variable name from `fly.toml` `[env]` and from code, writes `deploy/env/ssm-parameters.txt`, `README.md` and `CHECK.md`, and writes **no value**. It cannot be completed: the third comparison needs `fly secrets list`, which needs the token. |
+| N-98 | **R-14 — variables that exist only as Fly secrets are unrecorded** | ENG | Founder | BLOCKED | A variable can be read by the code, absent from `fly.toml`, and present in production as a Fly secret that nothing wrote down. `fly secrets list -a <app>` (names only) closes it, and it is the same token that closes **N-87** and the 29 Oct machine census. Until then Step 5 compares against two lists out of three and calls it a match. |
 
 ## O. Audit findings (continued)
 
@@ -551,6 +554,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.50: Step 3-prep complete — four OIDC workflows pushed (N-96). New Step 3g builds the environment matrix without AWS (N-97); R-14 records that Fly-only secrets are unrecorded until the CLI is authenticated (N-98). |
 | 2026-10-30 | v1.49: Step 3 blocked on missing AWS credentials. N-92 (services under `quintt-ai`, not `quintt-mindfleet`), N-93 (no CLI, no credentials), N-94 (per-repo workflows + OIDC, no PAT), N-95 (litellm floating base image). Packet v1.3 adds a Step 0 preflight. |
 | 2026-10-30 | v1.48: Step 2 executed. Embeddings is Ollama on the request path (cutover blocker); ports corrected to 3000/3001; litellm builds from `deploy/litellm/`. R-11 added. N-88 to N-91. |
 | 2026-10-30 | v1.47: `BUILD-AWS-010` Step 1 executed and adjudicated. R-1 corrected (`0099`, not `0100`); R-9 closed by measurement; R-10 added. N-84 to N-87. |
