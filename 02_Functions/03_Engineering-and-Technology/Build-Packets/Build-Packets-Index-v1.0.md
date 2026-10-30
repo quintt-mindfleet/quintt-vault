@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.7
+version: v1.8
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -15,6 +15,7 @@ related:
   - "[[RECON-BR-004-pr-check-diagnosis-v1.0]]"
   - "[[BUILD-CI-005-make-api-ci-green-v1.0]]"
   - "[[BUILD-CI-006-migration-chain-reproducible-v1.0]]"
+  - "[[RECON-BR-007-content-authority-pr-12-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
 ---
@@ -81,3 +82,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.5 | 2026-10-30 | Points at the RECON-BR-002 results. Records that the frontend forks at `org-dashboard`, so one merge per repository is not a sufficient rule. | masterpod (Strategy & Capital) |
 | v1.6 | 2026-10-30 | Adds `RECON-BR-004` (api PR #8 check diagnosis) and `BUILD-CI-005` (the platform-side fix that unblocks it). Records that the reconciliation stops being a git problem at PR #8 and becomes a migration-chain problem. | masterpod (Strategy & Capital) |
 | v1.7 | 2026-10-30 | Adds `BUILD-CI-006`. Records that `0083` was one instance of a class: the migration chain has never been reproducible from zero, and production data has a provenance the migrations do not describe. | masterpod (Strategy & Capital) |
+| v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
