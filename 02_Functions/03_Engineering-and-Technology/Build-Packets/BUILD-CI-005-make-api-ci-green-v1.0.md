@@ -2,7 +2,7 @@
 title: "BUILD-CI-005 — make api CI green without rewriting an applied migration"
 type: sop
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -58,10 +58,29 @@ So a fresh database cannot get past `0083`. That is the whole of the 17-day red.
 
 `0086` is the corrected follow-up — and the chain dies at `0083` before reaching it, which means **`0086` has never run anywhere**. The fix existed and was unreachable. Whatever `0083` was meant to do, `0086` already describes the corrected version of it.
 
-### Two constraints this imposes on Step 1A
+### The constraint that decides the shape of the fix (corrected in v1.2)
 
-1. **`0083` has a second guard.** Line 10 asserts `fields[2].id='certificate_next_use'` and `fields[3].id='tier2_interest'`. Patching line 9 alone may simply expose the next wrong assertion. **Mirror `0086`'s pre-state assertions** rather than repairing line 9 in isolation — `0086` was written by someone holding the correct values.
-2. **Do not delete `0083`, and do not renumber.** `0086` is a "second attempt at 0083's fix", which means it presumes `0083` applied. Removing `0083` would make `0086` operate on a state it was not written for. Keep both; make `0083` executable.
+**`0083` and `0086` are mutually exclusive.** This packet's first version claimed `0086` presumes `0083` applied. **That was backwards,** and Step 1A halted on it:
+
+| File | Requires | Leaves |
+|---|---|---|
+| `0083` | `match_title = 'Self-paced practice'` — a value no migration produces | `co-ordinator` and `Tier 1 certificate` **absent** from `self_paced_activities` |
+| `0086` | `co-ordinator` **or** `Tier 1 certificate` **present** (raises `old wording not present (already applied?)` if both are absent) | the corrected wording |
+
+`0086` is calibrated to the **post-`0058`, pre-`0083`** state — the state a fresh chain is actually in. It was written by someone who could see `0083` never applied, because it could not. **They are two alternative fixes to the same wording problem, and only one can run.**
+
+Nothing between them restores the wording: `0084` asserts `self_paced_activities` is unchanged, and `0085` does not touch it. Therefore:
+
+- make `0083` *execute* → it strips the wording → `0086` aborts on its pre-state check
+- make `0083` *defer* → `0086` runs and applies the corrected fix
+
+**`0086` is the second attempt at the same fix.** The second attempt should be the one that runs.
+
+### Consequences for the edit
+
+1. **`0083` defers; it does not raise and does not mutate** on a fresh chain. The deferral goes after the field-order guard, before the update.
+2. **Keep both files. Do not delete `0083` and do not renumber.** It still owns the legacy path for a database that genuinely holds `'Self-paced practice'`, and removing it would rewrite history for anyone replaying an old environment.
+3. **This makes `0086` live for the first time ever** — in every fresh environment and, eventually, in production. Read its post-state before merging; that is the wording production will end up with.
 
 ## RULES
 
@@ -151,57 +170,53 @@ echo "=== 0058 — what actually produces S10's pre-state ==="
 sed -n '755,775p' supabase/migrations/0058_lesson_segments_alignment.sql
 ```
 
-**Read all three before writing anything.** The edit is to make `0083` assert the state `0058` actually produces, using `0086`'s assertions as the reference for what that state is — including the field-order guard at line 10.
+**Read all three before writing anything.** The edit is **a deferral, not a repair** — `0083` must step aside so `0086` can run.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== every pre-state assertion in 0083 ==="
-grep -n "raise exception\|match_title\|certificate_next_use\|tier2_interest\|fields\[" supabase/migrations/0083_s10_activity_fix.sql
-echo "=== every pre-state assertion in 0086 ==="
-grep -n "raise exception\|match_title\|certificate_next_use\|tier2_interest\|fields\[" supabase/migrations/0086_s10_activity_fix2.sql
+echo "=== 0083 pre-state and post-state guards ==="
+grep -n "raise exception\|RAISE\|match_title\|certificate_next_use\|tier2_interest\|co-ordinator\|Tier 1 certificate" supabase/migrations/0083_s10_activity_fix.sql
+echo
+echo "=== 0086 pre-state and what it finally sets ==="
+cat supabase/migrations/0086_s10_activity_fix2.sql
 ```
 
-**The diff between those two lists is the work.** Every place they disagree is a guard in `0083` that describes a state the chain cannot reach.
+**Confirm before editing:** that `0086` requires `co-ordinator` or `Tier 1 certificate` present, and that `0083` removes them. If those two facts hold, the deferral below is correct. If they do not, **stop** — the mutual exclusion is then not what this packet says, and the shape of the fix changes.
 
-Acceptable shapes for the edit:
-
-**Preferred — assert what `0058` produces:**
+**The edit — insert after the field-order guard, before `0083` updates the row:**
 
 ```sql
--- 0058:765 sets this value. 0083 previously asserted 'Self-paced practice',
--- which no committed migration produces, so a fresh database could never pass
--- this file. academy-api applies this chain on every CI run and was red from
--- 13 Oct to 30 Oct as a result. 0086 carries the corrected pre-state and is the
--- reference for these values. Tracker N-35, N-39.
+  -- 0058:765 already aligned match_title to the segment title, so the value
+  -- asserted above never exists in a fresh chain. 0086 is the corrected
+  -- follow-up and is calibrated to exactly this state, so defer to it rather
+  -- than raising -- and rather than applying this file's superseded wording
+  -- fix, which would strip the pre-state 0086 requires.
+  -- Tracker N-35, N-39, N-40.
+  IF v_act->0->>'match_title' = 'Activity 1 — Self-paced practice' THEN
+    RAISE NOTICE 'S10 already aligned by 0058; deferring wording fix to 0086';
+    RETURN;
+  END IF;
 ```
 
-…followed by the same assertion with `'Activity 1 — Self-paced practice'`, and **the same treatment for the `fields[2]`/`fields[3]` guard** if `0086` shows different expected values there.
+Adjust the variable path (`v_act->0->>`) and the early exit to the file's actual structure. If `0083` is a plain `do $$ ... $$` block, `RETURN` exits the block, which is correct; if the guard sits inside a loop, verify the scope before committing.
 
-**Acceptable — idempotent, so a re-run is a no-op rather than an error:**
+Do **not** delete the existing guards. The legacy path stays for any database that genuinely holds `'Self-paced practice'`.
 
-```sql
-do $$
-begin
-  if exists (
-    select 1 from public.learner_content
-     where content_key = 'S10'
-       and match_title = 'Self-paced practice'
-  ) then
-    raise notice 'S10 already in target state; nothing to do';
-    return;
-  end if;
-end $$;
-```
-
-Do **not** delete a guard outright. Its job is to stop a mis-ordered chain from silently rewriting the wrong row — which is exactly the failure `0058` vs `0083` already demonstrates. Keep the assertion; correct what it asserts.
-
-```bash
-cd /path/to/academy-platform
 git --no-pager diff --stat
 git --no-pager diff -- supabase/migrations/0083_s10_activity_fix.sql | head -80
 ```
 
-**Before committing:** confirm the file contains **no** reference to a value the chain does not produce. Re-read your own diff looking only for string literals.
+**Before committing, confirm the chain can now reach `0086`:**
+
+```bash
+cd /path/to/academy-platform
+echo "=== chain order around the fix ==="
+ls supabase/migrations/ | sed -n '/0082/,/0087/p'
+echo "=== both files still mention the wording; only one should apply ==="
+grep -c "co-ordinator" supabase/migrations/0083_s10_activity_fix.sql supabase/migrations/0086_s10_activity_fix2.sql
+```
+
+The real proof is Step 2. api CI applies the whole chain, so a green `build-and-test` means `0083` deferred **and** `0086` ran. **In the Step 2 output, look for `deferring wording fix to 0086` in the migration log** — a green run without that notice means the deferral never fired and the chain got past `0083` some other way.
 
 ## Step 1B — NOT APPLICABLE (kept for the record)
 
@@ -341,5 +356,6 @@ It does **not** mean api is deployed. Production runs whatever it ran before, an
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-10-30 | Step 1A halted on a real conflict: **`0083` and `0086` are mutually exclusive**, and v1.1 had the presumption inverted. `0086` is calibrated to the post-`0058`, pre-`0083` state, so it presumes `0083` did *not* apply. Repairing `0083` would make it apply its superseded fix and abort `0086`. The edit is therefore a **deferral**: `0083` returns early when `0058` has already aligned the title, leaving the fix to `0086`. Step 2 gains a check for the deferral notice in the migration log. |
 | v1.1 | 2026-10-30 | Step 0 run: fix site **1A**, `0083` never deployed. Records the chain value (`0058:765` produces `Activity 1 — Self-paced practice`, not the bare string `0083` asserts), the `0086` comment that already names `0083` as the broken one, and the two constraints that follow — the second guard at line 10, and that `0083` must not be deleted because `0086` presumes it applied. Step 1A rewritten around the measured values. |
 | v1.0 | 2026-10-30 | Initial packet. Written after `RECON-BR-004` established that api CI is red for a platform-side reason that predates the reconciliation: `0083` asserts a pre-state the chain cannot produce, and api CI pins platform `main` on every run. Gates the fix site on whether `0083` has ever reached production, since rewriting an applied migration and rewriting an unreleased one are different acts. | masterpod (Strategy & Capital) |

@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.25
+version: v1.26
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -401,7 +401,8 @@ Produced by the five repository audit packets and verified against the vault in 
 | N-36 | Five pull requests were opened and three merged under the `quintt-ai` account with no originating command in the session — api #9/#10/#11, frontend #12/#13 | Founder | Founder | OPEN | `RECON-BR-004` established the facts: all authored `quintt-ai`, timestamps 23:17–23:21Z, one PR opened and merged within 11 seconds. The session's only writes were `git push -u` (Step 1) and one `gh pr create` each for api #8 and frontend #11. api #9/#10/#11 closed 30 Oct. **Frontend #12/#13 were merged** and verified harmless: net diff from `a9aa8aa8` is 41 files / +5413-193, identical to the Step 3 merge, so the hotfixes were true duplicates. Hypothesis unresolved — see B-11; credential sweep precedes any further automated step. |
 | N-37 | api CI is not hermetic: it checks out `quintt-ai/academy-platform` at `ref: main`, so any platform commit can red api, and a platform **branch** fix cannot be tested before merge | ENG | Engineering | OPEN | This is how 17 days of red went unnoticed — the failure was in another repository. [[BUILD-CI-005-make-api-ci-green-v1.0]] Step 2 works around it with a throwaway api branch that pins the platform fix branch. The durable fix is pinning platform to a commit SHA, or running the two repos' CI together. |
 | N-38 | No alerting on CI: 17 consecutive failing runs on `main` produced no signal | ENG | Engineering | OPEN | api `main`'s last green run was 12 Oct; every run since is red and nothing noticed. Same class as B-13 (frontend has no CI at all). A repo can be silently red indefinitely. |
-| N-39 | `0086_s10_activity_fix2.sql` — the corrected follow-up to `0083` — has never run anywhere, because the chain dies at `0083` first | ENG | Engineering | OPEN | `0086`'s own header says "0083's pre-state check assumed an old match_title that 0058 had already aligned", so the repository diagnosed this itself on 13 Oct. The fix existed and was unreachable. Consequence: whatever E-10 wording correction `0086` carries is absent from every environment, production included. It becomes live the moment `0083` is made executable — read `0086` before merging, because it will apply for the first time. |
+| N-39 | `0086_s10_activity_fix2.sql` — the corrected follow-up to `0083` — has never run, because the chain dies at `0083` first | ENG | Engineering | OPEN | `0086` header: "0083's pre-state check assumed an old match_title that 0058 had already aligned". The repository diagnosed this itself on 13 Oct; the fix existed and was unreachable. Consequence: whatever wording correction `0086` carries is absent from every environment, production included. It becomes live the moment `0083` defers to it. **v1.1 of [[BUILD-CI-005-make-api-ci-green-v1.0]] wrongly stated that `0086` presumes `0083` applied — corrected in v1.2, see N-40.** |
+| N-40 | `0083` and `0086` are mutually exclusive fixes for the same wording problem, and only one can run in a linear chain | ENG | Engineering | OPEN | `0083` requires `match_title = 'Self-paced practice'` (unproducible) and removes `co-ordinator`/`Tier 1 certificate`; `0086` requires one of those present. `0084` asserts `self_paced_activities` unchanged and `0085` never touches it, so nothing restores the wording between them. Making `0083` apply therefore aborts `0086`. Resolution in [[BUILD-CI-005-make-api-ci-green-v1.0]] v1.2: `0083` defers — early return when `0058` has aligned the title — leaving the corrected fix to `0086`. Not yet executed. |
 
 # 7. Open decisions
 
@@ -486,6 +487,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.26: `BUILD-CI-005` Step 1A halted on a genuine conflict. 0083/0086 mutually exclusive (N-40); v1.1 had the presumption inverted; packet v1.2 makes 0083 defer to 0086. N-39 corrected accordingly. Nothing written to any repository. |
 | 2026-10-30 | v1.25: `BUILD-CI-005` Step 0 run — fix site 1A, `0083` never deployed. Root cause `0058:765` vs `0083:9`. New N-39: `0086` is unreachable and has never applied. Packet v1.1 carries the measured values. |
 | 2026-10-30 | v1.24: `RECON-BR-004` bundle verified. api CI red since 13 Oct (N-35), non-hermetic CI (N-37), no alerting (N-38); stray PRs closed, frontend strays merged and verified harmless (N-36). Added [[BUILD-CI-005-make-api-ci-green-v1.0]]. Frontend half of B-25 merged; api half blocked. |
 | 2026-10-30 | v1.23: api PR #8 blocked by a red check; three unrequested api PRs (#9-#11) appeared after Step 1. Added [[RECON-BR-004-pr-check-diagnosis-v1.0]] and N-35, N-36. Frontend #11 merged, ancestors to be confirmed. No api merge executed. |
