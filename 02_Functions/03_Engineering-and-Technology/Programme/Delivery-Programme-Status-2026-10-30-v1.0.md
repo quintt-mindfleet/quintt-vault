@@ -2,7 +2,7 @@
 title: "Delivery Programme — Where We Are, and What Is Actually Pending"
 type: project-tracking
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -27,7 +27,8 @@ Written because the programme has accumulated enough detail that its current sta
 
 ## §1 The answer in one paragraph
 
-**The plan is finished and the first third of the migration is executed.** Every decision needed to move the platform from Fly to AWS has been taken, written down, and costed at about **$79/month** against $1,000 of credits. Six of the nine migration steps are complete — the census, the service inventory, the container packaging, the CI workflows, the environment matrix, and the provenance triage. **Four things now stop it, and three of them are things only the Founder can do:** name the domain, install AWS credentials, authenticate the Fly CLI, and find out where one credential came from. Nothing else in the programme waits on those four, which is why the work has moved to the product experience while they are outstanding.
+**Deployment is paused, and that is now a decision rather than an obstacle.** The Wix account is behind 2FA on a phone number the Founder no longer holds; recovery is raised and will take three to four days. Without Wix there is no DNS, without DNS there is no certificate, and without a certificate there is no cutover — so Track A stops at six of nine steps and stays there, complete and resumable. **What matters is that this costs nothing that was not already spent:** the migration work is written down and re-executes in an afternoon. The programme moves to local development, where the next three weeks of product work can happen with no credentials, no domain and no cloud account. Fly still deactivates in three to five days and the existing platform may go dark; that is accepted.
+
 
 **Fly deactivates in three to five days.** That deadline has been true for the whole programme and it has not moved.
 
@@ -35,8 +36,9 @@ Written because the programme has accumulated enough detail that its current sta
 
 | Track | What it is | State |
 |---|---|---|
-| **A — Hosting** | Fly → AWS, lift-and-shift, no refactoring, production-ready for demos | **6 of 9 steps done. Blocked on 4 items, all Founder-side.** |
-| **B — Experience** | AI Governance programme, visually redesigned for colleges and government | **Not started. Packet written. Needs nothing from anyone.** |
+| **A — Hosting** | Fly → AWS, lift-and-shift, no refactoring, production-ready for demos | **6 of 9 steps done. PAUSED — Wix 2FA blocks domain, no domain blocks everything.** |
+| **B — Experience** | AI Governance programme, visually redesigned for colleges and government | **ACTIVE. Starts with the local environment, then the shell, then the diagrams.** |
+| **D — Local** | The whole product running on a laptop, five services and a database, no cloud | **New. This is the next packet.** |
 | **C — Product depth** | Interactive labs, TTS/STT | **Deliberately deferred.** Post-demo. |
 | **Reconciliation** | The migration ledger and the item-binding chain | **Chain done and proven. Production ledger not reconciled — this is R-1.** |
 
@@ -82,12 +84,14 @@ All **36 documents** in `03_Verticals/03_MindFleet-Academy-Platform/` carry a pr
 
 | # | Item | Type | Cost | Blocks |
 |---|---|---|---|---|
-| **1** | **Name the canonical domain:** `learn.quint.co` or `learn.quintt.co.in` | **decision** | **one word** | the frontend image, then the load balancer, then the cutover — `VITE_API_URL` is baked at build |
+| **1** | **Name the canonical domain:** `learn.quintt.co.in` or `learn.quintt.co.in` | **decision** | **one word** | the frontend image, then the load balancer, then the cutover — `VITE_API_URL` is baked at build |
 | **2** | **Install AWS CLI v2 and authenticate**, region `ap-south-1` | task | ~1 hour | Steps 3a, 3i, 4, 5, 6, 7, 8, 9 |
 | **3** | **`fly auth login`** on the executing machine | task | ~1 minute | the machine census, `fly secrets list`, the embeddings image identity, Step 9 |
 | **4** | **Where did `BEDROCK_MANTLE_API_KEY` come from?** | **decision + credential** | unknown | **the tutor.** Without it the product has no model |
 
-**My recommendation on #1: `quintt.co.in`.** It is the domain you own and that Wix manages, so the certificate can be validated today. `quint.co` is live but there is no evidence anyone controls its DNS zone, and without zone control the certificate cannot be issued and the cutover cannot happen at all.
+**On #1, corrected.** There was no `learn.quint.co`. The Founder confirmed the real setup on 30 October: **`www.quintt.co.in` purchased at Wix, `learn.quintt.co.in` as the subdomain.** The two-domain ambiguity that blocked the frontend build for three days was an error in these documents, not a fact about the business. It is closed.
+
+**The blocker that replaced it is access, not naming.** The Wix account is behind 2FA on a phone number the Founder no longer holds. Recovery is raised and will take three to four days. Until then no DNS record can be created, so no certificate can be validated, so no cutover can happen.
 
 **On #4, plainly:** this is the one that worries me most. `BEDROCK_MANTLE_API_KEY` appears exactly once in the estate — as `os.environ/BEDROCK_MANTLE_API_KEY` in `deploy/litellm/config.yaml` — and it is the credential that authenticates **every inference call the product makes.** There is no dashboard note, no runbook, no second reference. `fly secrets` cannot recover it; that command returns names and digests, never values.
 
