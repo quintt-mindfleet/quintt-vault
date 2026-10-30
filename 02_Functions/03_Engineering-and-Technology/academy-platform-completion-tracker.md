@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.35
+version: v1.36
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -422,7 +422,8 @@ Produced by the five repository audit packets and verified against the vault in 
 | N-57 | The items validator covers Tier 1 only: 150 items in 10 files. Tier 2 — 15 files, 225 items — is now merged and never validated | ENG | Engineering | OPEN | Platform PR #12 added all 15 `curriculum/items/tier2/*.jsonl` and their `_src` as **new** files. The validator exit `0` covers none of them, so "green" is narrower than it reads. **Two of the three ungrounded items found by the chain assertion are Tier 2** (`WS-T2-S01` x2, `WS-T2-S06` x1) — the exact surface with no gate. |
 | N-58 | Tier 2 item text lives in a **loader**, not only in the JSONL — so a `source_quote` fix must land in both | ENG | Engineering | OPEN | Editing the JSONL alone changes nothing any environment will run, and leaving them out of step makes the validator and the chain disagree about the same item. **File corrected 30 Oct:** the three ungrounded items load from `0092_t2_items_load_s01_s06.sql`; `0096` loads S10–S12. Lesson text in `0089` (S01) / `0090` (S06). |
 | N-59 | `WS-T2-S01` (`b1552ab3`, `d0ca117e`) and `WS-T2-S06` (`fb0fbe68`) are the only ungrounded items — 3 of 375 by the exact substring test | ENG + VAULT | Strategy | OPEN | Confirmed by the exact `position(source_quote in learner_content) = 0` test across all approved items. Each needs a read of the passage that supports its correct answer: **misquoted** → replace the quote; **not taught** → curriculum gap, Strategy's call. A bag-of-words sweep was attempted and discarded — it scored 1.0 for all 375 including these three.  **30 Oct, diagnosed: all three are whitespace, not a curriculum gap.** `b1552ab3` and `d0ca117e` (S01) quote the aligned outline with 1 space where the lesson has 3 and 13; `fb0fbe68` (S06) joins two wrapped table rows where the lesson has a newline. The concept is taught in both lessons. Fix the quotes; **no Strategy escalation**. |
-| N-60 | The item quote extractor normalises whitespace, which silently breaks grounding | ENG | Engineering | OPEN | The three `N-59` items were produced by a step that collapses space runs and joins line-wrapped rows — turning a padded outline into single-spaced prose. **Every consequence is invisible to the md5 check and the length floor**; only contiguity catches it. Patching three strings by hand leaves the next authoring pass free to reintroduce the class, with the chain assertion as the only thing in the way. Locate and fix the extractor (packet Step 3b) before regenerating. |
+| N-60 | `validate-items.ts:91` normalises whitespace in its **comparator**, so it cannot detect a `source_quote` that differs from its lesson only in spacing | ENG | Engineering | OPEN | `s.replace(/\s+/g, ' ').trim()` is applied to both sides, which is exactly why the JSONL gate is green on all three raw mismatches — the whitespace they fail on is the whitespace `norm()` deletes. **Not a generator defect:** the lesson→JSONL extractor does not exist (`ba41804` added `_src` and the JSONL by hand) and both loader compilers copy `source_quote` verbatim. Fix is two-tier, not exact-only: keep `norm()` for tolerance, add an exact contiguous check whose failures are **reported** and do not fail the build until the count reaches zero. Packet v1.5 Step 5. |
+| N-61 | `scripts/e10/gen_t2_items_loader.py` reads the `academy-platform-items` worktree, not the main checkout | ENG | Engineering | OPEN | `ITEMS_DIR = "academy-platform-items/curriculum/items/tier2"`. Regenerating a Tier 2 loader therefore depends on a **worktree** whose state is not the repository's state, and which was recorded as sitting on a merged branch. Patching `0092` and the main-checkout JSONL directly avoids it; regenerating from the worktree does not. |
 
 # 7. Open decisions
 
@@ -507,6 +508,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.36: `BUILD-CONTENT-008` Step 3b — no extractor exists; the normalisation is read-side (`validate-items.ts:91`). N-60 rewritten as a lossy comparator, N-61 (loader generator reads a worktree). Packet v1.5: patch the three strings, Step 5 becomes two-tier, 4b-bis checks JSONL/loader agreement. |
 | 2026-10-30 | v1.35: the three ungrounded items diagnosed as **whitespace normalisation, not a curriculum gap** — no Strategy escalation. N-60 new (the extractor is lossy); N-58 file corrected to `0092`; N-59 resolved. Packet v1.4: `0099` is now a hard assertion with zero exceptions. |
 | 2026-10-30 | v1.34: `BUILD-CONTENT-008` Step 3 sweep **failed as an instrument** (1.0 for all 375, including three known-bad) — recorded as a harness failure, not a finding. The exact test had already answered: 3 of 375. N-58 (T2 text lives in loaders 0096/0097, JSONL is derived), N-59 (the three). Step 3 reverts to reading. |
 | 2026-10-30 | v1.33: `BUILD-CONTENT-008` Step 2 — S09/S10 regenerated to chain-final, manifest provenance added (platform PR #14 open). N-56 read and resolved: batch-id addition only, scan still Tier 1. |
