@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.53
+version: v1.54
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -566,6 +566,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.54: [[Delivery-Programme-Status-2026-10-30-v1.0]] written as the readable board for this tracker — the 129 open rows across A–M are construction history; section N is the delivery programme. |
 | 2026-10-30 | v1.53: Provenance triage complete (N-108). **R-17 / N-109: BEDROCK_MANTLE_API_KEY has no recorded source and gates the tutor** — the sharpest blocker in the programme. REDIS_URL downgraded to a non-issue (N-110). Track A exhausted without Founder input; programme moves to Track B. |
 | 2026-10-30 | v1.52: Step 3h proven by double build. Frontend build-args corrected from the file (N-105), bundle path corrected to `/app/dist/client` (N-106). `VITE_API_URL` is build-time, so R-8 now blocks the frontend image (N-104). Provenance 39/22/0 and Step 3j added (N-107). |
 | 2026-10-30 | v1.51: Step 3g executed — 56 parameters, no `[env]` blocks anywhere, 15 of unknown provenance. Step 3h fixes two silent workflow defects (frontend build args, api GIT_SHA). Step 3i decides the api pipeline question. N-99 to N-103. |
