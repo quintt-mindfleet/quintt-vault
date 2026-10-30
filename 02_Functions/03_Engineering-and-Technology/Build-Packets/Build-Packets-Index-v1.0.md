@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.11
+version: v1.12
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -17,6 +17,8 @@ related:
   - "[[BUILD-CI-006-migration-chain-reproducible-v1.0]]"
   - "[[RECON-BR-007-content-authority-pr-12-v1.0]]"
   - "[[BUILD-CONTENT-008-chain-is-truth-v1.0]]"
+  - "[[BUILD-AWS-010-fly-to-aws-v1.0]]"
+  - "[[BUILD-FE-011-shell-and-palette-v1.0]]"
   - "[[Academy-Delivery-Roadmap-2026-Q4-v1.0]]"
   - "[[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]"
   - "[[AI-Governance-Experience-v1.0]]"
@@ -44,6 +46,19 @@ A packet is one self-contained instruction set that a repository agent runs and 
 **Results:** the five repository audits have been executed, the branch audit too ([[Branch-Reconciliation-Results-2026-10-30-v1.0]]), and the topology run that followed it ([[Recon-BR-002-Results-2026-10-30-v1.0]]). The topology is a trunk with side branches; the frontend forks. `AUDIT-BR-001` was written afterwards, on the finding that branch state across five repositories has never been reconciled in one place. The verification record is [[Audit-Results-2026-10-30-Academy-Repos-v1.0]] — per-repository disposition, the version alignment that decides how far each result can be trusted, eighteen findings, and the frontend conclusion.
 
 All five are read-only. None requires a credential. Each ends with an evidence bundle whose parts include at least one check whose correct answer is *nothing found*.
+
+## The delivery packets — Fly out, experience in
+
+Reconciliation is closed. These two carry the work that has a deadline.
+
+| Packet | Repository | Steps | The question it settles |
+|---|---|---|---|
+| `BUILD-AWS-010` | **academy-infra** | 9 | Can the six services that run on Fly run on one EC2 instance behind an ALB, in Mumbai, with a two-minute zero-downtime deploy and a one-command rollback — before Fly deactivates |
+| `BUILD-FE-011` | **academy-frontend** | 7 | Does the product stop looking unfinished: the palette applied, the watermark out of the content layer, the viewport used, the learner navigation reduced to four items |
+
+**Run `BUILD-AWS-010` first.** Fly cuts off in three to five days and nothing else has that clock. It is lift-and-shift and touches no application source, which is why it can run while **R-1** is open — but the *cutover* step must carry no new code. `BUILD-FE-011` is independent of the migration in mechanism and dependent on it in schedule: a redesign on a host that is about to disappear is work done twice.
+
+**Deliberately not packets yet.** `B7` demo seed data lives in `academy-platform`, not the frontend, and writing it inside `BUILD-FE-011` would break the one-repo-at-a-time relay rule. It gets its own packet once `BUILD-FE-011` merges. `B2` (catalogue), `B3` (lesson experience), `B4` (governance diagrams) and `B6` (motion) are FE packets that need the shell settled first — motion on an unsettled layout is polish applied to a defect.
 
 ## How to run one
 
@@ -89,4 +104,5 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.12 | 2026-10-30 | Adds `BUILD-AWS-010` (nine steps, `academy-infra`, Fly to AWS lift-and-shift) and `BUILD-FE-011` (seven steps, `academy-frontend`, palette plus defects D-1 to D-6). Records why `BUILD-AWS-010` runs first — it is the only work with an external clock — and why `B7` seed data is not folded into the FE packet. |
 | v1.11 | 2026-10-30 | Reconciliation is closed; the programme plan supersedes it. Points at the delivery roadmap (AWS migration + AI Governance experience), the hosting ADR, and the experience plan. Packets remain the execution layer for those tracks. | masterpod (Strategy & Capital) |
