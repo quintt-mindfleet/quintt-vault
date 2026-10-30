@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -127,7 +127,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | C2 | **Text-to-speech / speech-to-text** | 2–3 weeks | provider choice, streaming, browser fallback, latency budget |
 | C3 | Supabase Pro + compute upgrade | hours | trigger: first signed agreement |
 | C4 | Second app instance behind ALB | hours | trigger: >50 concurrent, or first paying college |
-| C5 | Production migration ledger reconciled (`0061` → `0100`) | 1–2 days | gate on any real deploy; see **R-1** |
+| C5 | **Reconcile the production migration ledger** — `0061` → `0099` | 1–2 days | **R-1.** Nothing carrying a migration deploys until this closes |
 
 **On labs specifically:** a polished lesson → item → certificate flow with good motion and a real diagram is a *complete story*. A half-built lab is a broken one. The pilot is 1 month; ship the thing that works.
 
@@ -135,10 +135,11 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 
 | # | Risk | Likelihood | Consequence | Mitigation |
 |---|---|---|---|---|
-| **R-1** | Production migration ledger at `0061`, chain at `0100` | **certain** | no deploy possible at all | reconcile before A6; it is the gate on everything |
+| **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-10** | The marketing website is a **sixth repository**, outside the five-repo window and outside this migration | medium | site down if the Fly account stops rather than individual apps | `learn.` moves first (Step 9), website gets its own packet immediately after; a static build to S3 + CloudFront is about $1/mo |
 | **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in` | **medium** | a demo link that does not resolve | decide the canonical domain before A3; CNAME the other |
-| **R-9** | Dockerfiles may not exist for every service | medium | A1 stretches from hours to a day or more | verify in A1 before scheduling the cutover |
+| **R-9** | ~~Dockerfiles may not exist for every service~~ | — | — | **closed 30 Oct by measurement:** four of six exist (api, frontend, tutor, litellm); embeddings is an upstream image, not a build (N-85); website is out of scope (R-10) |
 | **R-3** | Supabase Free pauses after 7 days idle | low (daily touches) | demo-blocking if it happens | you touch daily; if you stop, upgrade is $25 |
 | **R-4** | ~~DNS credentials unavailable~~ | — | — | **resolved:** `quintt.co.in` is at Wix. One CNAME to the ALB, ACM DNS-validated. See `ADR-ENG-002` |
 | **R-5** | Scope creep inside the 2-day migration | medium | migration fails ambiguously | lift-and-shift only; no refactors during A |
@@ -172,6 +173,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-10-30 | Step 1 of `BUILD-AWS-010` executed. **R-9 closed by measurement** — four of six Dockerfiles exist; embeddings is an upstream image; website is a sixth repository and is deferred as **R-10**. **R-1 numbers corrected:** the chain head is `0099`, not `0100`, and the ledger figure `0061` is unverified this session because production is unreachable from the executing machine. |
 | v1.3 | 2026-10-30 | The vertical is joined to the programme: all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/` now carry a programme-link banner, and [[Vertical-Core-Docs-Linkage-Registry-v1.0]] maps each to its governing document here. The vertical contains three hosting stories — Cloudflare Workers, Fly, and now AWS — and the registry records all three rather than editing the two that are stale. |
 | v1.2 | 2026-10-30 | A3 no longer names Route53. Execution packets written: `BUILD-AWS-010` (Track A) and `BUILD-FE-011` (Track B shell, seed data). |
 | v1.1 | 2026-10-30 | Three inputs resolved. **R-4 closed:** `quintt.co.in` is at Wix, so Route53 leaves the architecture entirely — one CNAME to the ALB, ACM DNS-validated, no nameserver migration. **Region:** `ap-south-1` (Mumbai). **Dockerfiles:** unconfirmed, so A1 verifies rather than assumes, and R-9 records the schedule risk. Adds **R-8**, the two domains currently in play — the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, and a demo link that does not resolve is the one failure that cannot be explained away. B0 now includes applying the official palette. |

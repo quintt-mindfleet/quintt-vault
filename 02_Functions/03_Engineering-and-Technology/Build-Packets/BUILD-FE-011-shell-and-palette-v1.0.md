@@ -1,7 +1,7 @@
 ---
 title: "BUILD-FE-011 — the shell: stop the watermark, use the width, apply the palette"
 type: sop
-status: ready
+status: living
 version: v1.0
 last_updated: 2026-10-30
 owner: Founder
