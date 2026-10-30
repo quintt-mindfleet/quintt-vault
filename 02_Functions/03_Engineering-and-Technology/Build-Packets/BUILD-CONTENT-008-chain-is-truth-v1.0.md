@@ -2,7 +2,7 @@
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -156,9 +156,71 @@ Then update the `_src` entries and the manifest to those two md5s, and **record 
 
 ---
 
-## Step 3 — Triage the three ungrounded items
+## Step 3 — Size the problem first, then triage (rewritten in v1.2)
 
-This decides whether `0099` can be a hard assertion or needs a transition list.
+Three items failed the assertion. **But those three are the ones a hand-written query happened to find** — nothing has ever measured the other 372.
+
+And the surface matters: **two of the three are Tier 2**, and Tier 2 has no gate at all (`N-57`). This PR added 225 Tier 2 items as new files; the validator's default scan is still `tier1/*.jsonl`. So fixing three items and declaring the content grounded would be reassurance built on a query, not on a check.
+
+**So: measure the whole set before deciding what `0099` should assert.** Two possible worlds, and they lead to different migrations:
+
+| If the sweep finds… | `0099` should be… |
+|---|---|
+| 3 failures out of 375 | a **hard assertion** after the three are fixed |
+| dozens across Tier 2 | a **report first**, then a gate once the content is repaired — a hard gate now would simply red the chain again |
+
+### 3a — The sweep (read-only, all lessons, all items)
+
+The md5 half is already known good (375/375). This measures the half nobody has:
+
+```bash
+cd /path/to/academy-platform
+cat > /tmp/binding-sweep.sql <<'SQL'
+-- Every approved item, scored on whether it quotes its lesson at all.
+-- words_found/words_total is a proxy, not a verdict: a field-name quote
+-- scores 0 even when the concept is taught. Read it as a ranking, then
+-- look at the top of the list by hand.
+select
+  i.lesson_id,
+  i.id                                as item_id,
+  i.source_quote,
+  (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
+    where length(w) > 4 and position(w in lower(l.learner_content)) > 0) as words_found,
+  (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
+    where length(w) > 4)                                                as words_total
+from public.assessment_items i
+join public.lessons l on l.id = i.lesson_id
+where i.status = 'approved'
+order by words_found::numeric / greatest(words_total, 1), i.lesson_id
+SQL
+echo "run /tmp/binding-sweep.sql against the chain-built db (read-only)"
+```
+
+Read the **shape** of that list, not just the top:
+
+- how many items score `0 / n`?
+- are they spread across tiers, or concentrated in Tier 2?
+- do they cluster in a few lessons? *A cluster is a lesson that was authored without items in view — one lesson fix, not dozens of item fixes.*
+
+### 3b — The three known ones, read by hand
+
+```bash
+cd /path/to/academy-platform
+echo "=== the three quotes, and whether the concept appears anywhere in the lesson ==="
+grep -rn "approval_sla\|outside_authority\|approval_required_authority" supabase/migrations/*.sql | head -10
+echo
+echo "=== WS-T2-S06: is the MAP table in the lesson at all? ==="
+grep -rn "MAP 4\|Risks are prioritised\|risks are prioritised" supabase/migrations/*.sql | head -10
+```
+
+**Read the ratio as the decision:**
+
+| Result | Meaning | Action |
+|---|---|---|
+| `words_found ≈ words_total` | the concept **is** taught, quoted wrongly | fix the `source_quote` to a real passage |
+| `words_found ≈ 0` | the item tests something the lesson never shows | **curriculum gap** — escalate to Strategy, do not fix in this packet |
+
+```
 
 ```bash
 cd /path/to/academy-platform
@@ -196,11 +258,16 @@ echo "run /tmp/triage.sql against the chain-built db (read-only)"
 | `words_found ≈ words_total` | the concept **is** taught, quoted wrongly | fix the `source_quote` to a real passage |
 | `words_found ≈ 0` | the item tests something the lesson never shows | **curriculum gap** — escalate to Strategy, do not fix in this packet |
 
-```bash
-cd /path/to/academy-platform
-echo "=== if you are fixing quotes: find a real passage that supports each answer ==="
-echo "print the lesson text around the concept, then choose a literal substring"
+### 3c — Record the shape, not just the three
+
 ```
+BINDING SWEEP   total=<n>  zero-score=<n>  <10% =<n>  by tier: T1=<n> T2=<n>
+CLUSTERS        <lessons with >1 zero-score item>
+THREE KNOWN     <item> -> taught-but-misquoted | not-taught (curriculum gap)
+0099 SHAPE      hard assertion | report first, gate later
+```
+
+**`0099 SHAPE` is the real output of this step.** Everything before it is evidence for that one word.
 
 ---
 
@@ -332,5 +399,6 @@ It does **not** mean production content is correct. `B-27`'s ledger is still at 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-10-30 | Steps 1-2 done (platform #12 merged `5beabcd`; S09/S10 regenerated to chain-final with `_meta` provenance). **Step 3 rewritten**: three known failures are a query result, not a measurement, and two of them sit in Tier 2 which no gate covers. Adds a full binding sweep whose output decides whether `0099` is a hard assertion or a report-then-gate. |
 | v1.1 | 2026-10-30 | Step 0 run: **decision 2, do not add the assertion yet.** Overturns v1.0's own table — it compared artefacts across checkouts, so "10/10 differ" described two trees, not one. Corrected: `manifest == _src == JSONL` on any checkout; `main` is at the production snapshot, platform PR `#12` is at the loader md5, so `#12` **is** the Tier 1 reconciliation B-31 asked for. Second stop: the global assertion fails on three approved T2 items whose `source_quote` is a field name or outline fragment, not lesson prose — a grounding defect, possibly a curriculum gap. Steps rewritten: merge `#12`, regenerate S09/S10 to chain-final, triage the three items, then add `0099`. Harness note: local chain needs `supabase/ci/auth-stub.sql` for `auth.jwt()`. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-10-30 | Initial packet. Written after the md5 measurement showed the manifest is a frozen production snapshot and the validator compares JSONL to it. Promoted the chain's per-loader assertions to a global gate. Superseded by its own Step 0. | masterpod (Strategy & Capital) |
