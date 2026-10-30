@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.6
+version: v1.7
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -137,6 +137,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 |---|---|---|---|---|
 | **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-14** | Variables that exist **only as Fly secrets** are recorded nowhere: not in `fly.toml`, not in any repository | **high** | a stack that deploys cleanly and cannot reach its own database — the most expensive kind of green | `fly secrets list` (names only) before Step 5; its output must be a subset of the SSM parameter list |
 | **R-12** | **No AWS access on the executing machine.** CLI not installed, no credentials; the $1,000 credit account has never been used from there | **certain, and it is a calendar blocker** | every remaining Track A step (3–9) stops | install the CLI and authenticate once; nothing else in the programme waits on it |
 | **R-11** | **Embedding model identity.** Tutor vectors in pgvector were produced by one model build; if AWS Ollama serves a different tag or quantisation, queries embed into a different space and retrieval returns plausible nonsense — **not an error** | **high, and silent** | the tutor answers badly, with citations, and nobody notices until a college does | pin `ollama/ollama:0.5.7` + `nomic-embed-text`; assert **768** dimensions in Step 5; compare three real queries' cited lesson IDs across both stacks before cutover |
 | **R-13** | Service repositories are under **`quintt-ai`**, the vault under **`quintt-mindfleet`** — every earlier command named the vault org for code | certain | previously issued commands reference repositories that do not exist | `$ORG` set once in Step 0; no owner hardcoded anywhere |
@@ -176,6 +177,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-10-30 | Step 3-prep complete: four OIDC publish workflows on `feat/aws-image-publish`, dispatch-only, no PAT and no stored key. Adds **R-14** — the lift-and-shift failure mode is not the load balancer, it is one environment variable that exists only as a Fly secret and was never written down, producing a stack that deploys cleanly and cannot reach its own database. New Step 3g authors the parameter matrix without AWS; it cannot finish until the CLI is authenticated. |
 | v1.6 | 2026-10-30 | Step 3 stopped correctly: **no AWS CLI and no credentials** on the executing machine, which blocks Steps 3–9 and is the first calendar blocker of the migration — Fly still deactivates in three to five days. Also corrects a standing fact: **the services live under `quintt-ai`**, not `quintt-mindfleet`, so every earlier command referenced repositories that do not exist. Adds **R-12** (credentials) and **R-13** (the two orgs). |
 | v1.5 | 2026-10-30 | `BUILD-AWS-010` Step 2 resolved embeddings from source: it is **Ollama serving `nomic-embed-text` on 11434**, not a text-embeddings-inference server, and it is **on the tutor request path** (`tutor.controller.ts:128`). Two consequences: it is a cutover blocker rather than an optional service, and its model identity becomes **R-11** — a version mismatch returns plausible nonsense rather than an error. Also corrected: the container ports are **3000** (api) and **3001** (tutor), and `academy-litellm` builds from `academy-infra/deploy/litellm/`, not from its own repository. |
 | v1.4 | 2026-10-30 | Step 1 of `BUILD-AWS-010` executed. **R-9 closed by measurement** — four of six Dockerfiles exist; embeddings is an upstream image; website is a sixth repository and is deferred as **R-10**. **R-1 numbers corrected:** the chain head is `0099`, not `0100`, and the ledger figure `0061` is unverified this session because production is unreachable from the executing machine. |
