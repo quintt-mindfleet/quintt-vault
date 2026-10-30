@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.45
+version: v1.46
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -382,6 +382,8 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-79 | Execute **`BUILD-AWS-010`** — Fly to AWS, nine steps, `academy-infra` | ENG | Founder | READY | Written 30 Oct. Steps 1–8 are safe while R-1 is open because lift-and-shift deploys no new code; the cutover step is where that stops being true. Step 1 verifies the Dockerfiles (R-9) rather than assuming them, and the packet closes with the nine properties from the roadmap. |
 | N-80 | Execute **`BUILD-FE-011`** — palette and the six dashboard defects, seven steps, `academy-frontend` | ENG | Founder | READY | Runs after `BUILD-AWS-010` in schedule but not in mechanism. Takes B0 and B1 — tokens, watermark layering (D-1), the viewport (D-2), locked state (D-3), identity card (D-4), progress (D-5), learner navigation (D-6). Leaves D-7 for B4, because removing a watermark does not put a governance diagram on the dashboard. |
 | N-81 | `BUILD-FE-011` will land `#9b6fc4` and `#3b82f6` as frontend tokens, not as an edit to `Design-System.md` | ENG | Engineering | DECIDED | The vertical is read-only per `AGENTS.md`. The design system therefore stays incomplete relative to the official palette by two values, and the vault records that gap here rather than resolving it by editing a document it is not allowed to edit. |
+| N-82 | Vertical frontmatter compliance debt — **21 status defects, 17 missing `type`, 17 missing `last_updated`** | ENG | Engineering | OPEN | Measured 30 Oct across all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/`. Non-sanctioned statuses in use: `Accepted` (6), `Specified` (4), `Living` (2), `PROPOSED` (1), `approved` (1), one prose sentence; six have no status at all. Seventeen use `doc_type` instead of `type`, or omit it. **Not swept**, because `status` encodes granted authority and translating `Accepted` → `locked` is a Founder call, not a mechanical edit. Only `Academy-Pilot-Readiness-Blueprint-v1.0` was normalised on 30 Oct, and only because it says of itself that it is not canonical. |
+| N-83 | **Vertical ↔ function linkage is now explicit** | ENG | Founder | DONE | All 36 vertical documents carry a programme-link banner naming the governing `02_Functions` documents. [[Vertical-Core-Docs-Linkage-Registry-v1.0]] records each document, its authority, and every divergence. The authority rule: **the vertical says what the product is; the function says what we are doing about it now.** Content in the vertical was not rewritten — the superseded facts stay, and the banner names the winner. |
 
 ## O. Audit findings (continued)
 
@@ -537,6 +539,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.46: Vertical↔function join built. 36 vertical documents gain programme-link banners; `Vertical-Core-Docs-Linkage-Registry` v1.0 authored; AGENTS.md reference-only rule given a scoped exception. N-82 (frontmatter debt) and N-83 (linkage) added. |
 | 2026-10-30 | v1.45: Execution packets written: `BUILD-AWS-010` (nine steps, infra) and `BUILD-FE-011` (seven steps, frontend); N-79, N-80 and N-81 added. Index v1.12. |
 | 2026-10-30 | v1.44: Three inputs resolved — DNS at Wix (Route53 out of the architecture), region `ap-south-1` Mumbai, Dockerfiles to be verified in A1. Official palette measured for WCAG: Topaz 500 fails even the 3:1 UI threshold on light ground and is a fill-only colour. N-63 and N-64 updated; N-77 (palette application) and N-78 (design system missing the brand primary) added. |
 | 2026-10-30 | v1.43: Added §N Delivery programme — the AWS migration (N-63…N-68), the AI Governance experience work (N-69…N-73), deferred features (N-74, N-75) and the ledger gate (N-76). Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]; hosting design in [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]; experience plan in [[AI-Governance-Experience-v1.0]]. |

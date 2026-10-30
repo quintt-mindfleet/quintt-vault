@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -12,6 +12,7 @@ related:
   - "[[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]"
   - "[[AI-Governance-Experience-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
   - "[[MindFleet-Academy-Platform-Technical-Status-v1.0]]"
   - "[[Distributor-OS-Pilot-Ready-Plan-v0.1]]"
 ---
@@ -171,6 +172,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-10-30 | The vertical is joined to the programme: all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/` now carry a programme-link banner, and [[Vertical-Core-Docs-Linkage-Registry-v1.0]] maps each to its governing document here. The vertical contains three hosting stories — Cloudflare Workers, Fly, and now AWS — and the registry records all three rather than editing the two that are stale. |
 | v1.2 | 2026-10-30 | A3 no longer names Route53. Execution packets written: `BUILD-AWS-010` (Track A) and `BUILD-FE-011` (Track B shell, seed data). |
 | v1.1 | 2026-10-30 | Three inputs resolved. **R-4 closed:** `quintt.co.in` is at Wix, so Route53 leaves the architecture entirely — one CNAME to the ALB, ACM DNS-validated, no nameserver migration. **Region:** `ap-south-1` (Mumbai). **Dockerfiles:** unconfirmed, so A1 verifies rather than assumes, and R-9 records the schedule risk. Adds **R-8**, the two domains currently in play — the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, and a demo link that does not resolve is the one failure that cannot be explained away. B0 now includes applying the official palette. |
 | v1.0 | 2026-10-30 | Initial plan. Records the Fly cutoff, the parallel-track structure that resolves development against a 3–5 day deadline, Track A's nine-part definition of done, Track B sequenced around the AI Governance programme as the only live surface, Track C deferred, and seven risks of which the production ledger (R-1) is the one that blocks everything regardless of hosting. | masterpod (Strategy & Capital) |

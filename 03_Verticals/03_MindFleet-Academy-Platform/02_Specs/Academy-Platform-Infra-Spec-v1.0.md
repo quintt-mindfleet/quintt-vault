@@ -21,7 +21,15 @@ related:
   - "[[Academy-Platform-Tutor-Spec-v1.0]]"
   - "[[Academy-Platform-API-Backend-Spec-v1.0]]"
   - "[[Academy-Platform-Assessment-Engine-v1.0]]"
+  - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 ---
+
+> **Programme link (2026-10-30).** This is a vertical reference document: it states what the product **is**. Authority for dated delivery decisions taken since 30 October 2026 — hosting, region, DNS, palette, sequence — sits in `02_Functions/03_Engineering-and-Technology/`:
+> [[Academy-Delivery-Roadmap-2026-Q4-v1.0]] · [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] · [[AI-Governance-Experience-v1.0]] · [[academy-platform-completion-tracker]] · [[Build-Packets-Index-v1.0]] · [[Vertical-Core-Docs-Linkage-Registry-v1.0]]
+> Where this document and those disagree, **the function documents win for what we do next, and this document remains authoritative for what the product is.** The join is maintained in [[Vertical-Core-Docs-Linkage-Registry-v1.0]], which records every divergence explicitly rather than editing this document's frozen decisions.
+>
+> **Known divergence — six statements.** §1 names the frontend deploy as **Cloudflare Workers** and carries no AWS anywhere: no ALB, no ECR, no SSM, no EC2. The current hosting decision is [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]] and the executable sequence is [[BUILD-AWS-010-fly-to-aws-v1.0]], which **supersedes this spec for the migration** without amending it. The CI, secrets and observability *duties* this spec assigns to `academy-infra` all survive; only the substrate changes.
+
 # Academy Platform — Infra Spec (SPEC-IN-001)
 
 ## §1 Purpose & Scope

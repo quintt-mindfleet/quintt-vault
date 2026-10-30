@@ -68,3 +68,11 @@ Any fail → STOP, report, fix. Do not commit a non-compliant document.
 - Batch multiple unverified changes.
 - Touch the legacy-drift backlog unless explicitly instructed (separate scheduled sweep).
 - Modify anything under `03_Verticals/03_MindFleet-Academy-Platform/` — it is reference-only; Edu OS refactors are authored fresh into `03_Verticals/08_Edu-OS/`.
+  **Scoped exception (Founder, 2026-10-30).** Three kinds of edit are authorised in that folder and no others:
+  (a) a **programme-link banner** immediately below the frontmatter, pointing at the governing
+  `02_Functions/03_Engineering-and-Technology/` documents; (b) **`related:` linkage** to those documents;
+  (c) **frontmatter normalisation** where the correction is unambiguous — status vocabulary, a missing
+  `type`/`last_updated`/`owner`/`vault_path`, with any replaced string preserved verbatim in a `*_note` field.
+  **Content is still frozen.** A vertical document is never rewritten to reflect a dated decision; the
+  superseded fact stays where it is and the banner names the winner. The join is maintained in
+  `02_Functions/03_Engineering-and-Technology/Programme/Vertical-Core-Docs-Linkage-Registry-v1.0.md`.
