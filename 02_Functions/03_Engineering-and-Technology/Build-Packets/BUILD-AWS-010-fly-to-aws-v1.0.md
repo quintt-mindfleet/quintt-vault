@@ -2,7 +2,7 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -625,6 +625,127 @@ git add deploy/env/ && git commit -m "feat(env): parameter name matrix from fly.
 
 ---
 
+### 3g — RESULT, 30 October: the matrix is 56 parameters, and none of them are free
+
+Commit `60ed420`. Three files, no values, secret scan clean.
+
+**The finding that reframes the rest of the migration: there are no `[env]` blocks in any of the four `fly.toml` files.** Every value this product runs on is a **Fly secret**. The only build-time declaration anywhere is four `VITE_*` names in the frontend's `[build.args]`.
+
+That means the packet's Step 4 premise — "pull the SSM parameters into `/opt/academy/env/`" — skipped a question: **where do the values come from?**
+
+**They do not come from Fly.** Fly will not return a secret's value. `fly secrets list` gives you a name and a digest, not a credential. So `fly secrets list` closes the question *what exists* and does not touch *what it is*.
+
+**Every one of the 56 parameters must be re-sourced from the system that owns it.** That is a different and larger job than this packet assumed, and it is on the critical path — a stack with 56 unset variables is not a stack.
+
+| Source | What it means | Rough count |
+|---|---|---|
+| **Supabase dashboard** | URL, anon key, service key, DB connection string. All regenerable by someone with project access | ~6 |
+| **AWS** | KMS key ARNs, Bedrock region. Regenerable by someone with the account | ~4 |
+| **Newly generated** | `LITELLM_MASTER_KEY`, `KMS_PRIVATE_KEY_ARN`'s key material, `RELEASE_*` identifiers | ~10 |
+| **Literal / policy** | `PORT`, `LOG_PRETTY`, `DB_POOL_MAX`, `API_VM_CLASS`, pool and timeout settings | ~20 |
+| **Unknown provenance** | 15 listed below — nobody knows where the current value came from, which is exactly the problem | 15 |
+
+**The 15 with no recorded source:** `KMS_PRIVATE_KEY_ARN`, `KMS_PUBLIC_KEY_ARN`, `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `REDIS_URL`, `RELEASE_VERSION`, `RELEASE_SHA`, `FRONTEND_RELEASE_VERSION`, `FRONTEND_RELEASE_SHA`, `API_VM_CLASS`, frontend runtime `SUPABASE_URL` and `SUPABASE_ANON_KEY`, frontend build-time `VITE_ORG_MOCK_ENABLED`, and litellm `BEDROCK_MANTLE_API_KEY` and `LITELLM_MASTER_KEY` — the last two named in `config.yaml`, values unverified.
+
+**`REDIS_URL` is the one to look at first.** If a Redis dependency exists and is not provisioned on the instance, something at runtime degrades or fails, and it will do so under load rather than at boot.
+
+**Elevated to R-14, severity critical.** Not "a few variables may be missing" — *fifty-six parameters, fifteen of unknown provenance, and no free way to read any of them back.*
+
+---
+
+## Step 3h — Two workflow defects that would have shipped a broken frontend
+
+Found by the matrix, fixed here, and both are worse than the env gap because they fail **silently and at first paint**.
+
+### 3h.1 — The frontend is built with no `VITE_*` values
+
+`academy-frontend/fly.toml` declares four `VITE_*` names in `[build.args]`. The publish workflow added in 3c runs `docker build -t "$IMG" .` with **no build args at all**.
+
+`VITE_*` variables are inlined at **build time**, not read at runtime. So the image the current workflow produces has its API and Supabase endpoints baked in as `undefined`. It starts. It serves HTML. It passes a health check on `/`. And every request from the browser goes nowhere.
+
+**This is the failure mode that looks like a successful deployment**, which is why it is being fixed before Step 4 rather than diagnosed during Step 6.
+
+```yaml
+# academy-frontend/.github/workflows/publish.yml  — the build step only
+      - run: |
+          IMG="${{ steps.ecr.outputs.registry }}/academy-frontend:sha-${GITHUB_SHA::7}"
+          docker build             --build-arg VITE_SUPABASE_URL="${{ vars.VITE_SUPABASE_URL }}"             --build-arg VITE_SUPABASE_ANON_KEY="${{ secrets.VITE_SUPABASE_ANON_KEY }}"             --build-arg VITE_API_URL="${{ vars.VITE_API_URL }}"             --build-arg VITE_ORG_MOCK_ENABLED=false             -t "$IMG" .
+          docker push "$IMG"
+```
+
+**Mirror `[build.args]` exactly — those four names and no others.** Read the file rather than trusting this list:
+
+```bash
+cd /path/to/academy-frontend
+sed -n '/\[build.args\]/,/^\[/p' fly.toml
+grep -rn "VITE_" Dockerfile .dockerignore 2>/dev/null | head
+ls -la .env.production 2>/dev/null || echo "no .env.production — the Dockerfile comment references one that does not exist"
+```
+
+The executor found that `.env.production` is referenced in a Dockerfile comment but absent. **If the build depends on that file, the build fails loudly and that is fine. If it silently continues, the bundle is wrong and that is not.** Confirm which by building once locally and grepping the output for the API hostname:
+
+```bash
+docker build -t fe-test . &&   docker run --rm --entrypoint sh fe-test -c 'grep -ro "https://[a-z0-9.-]*quint[a-z0-9.-]*" /usr/share/nginx/html 2>/dev/null | head'   || docker run --rm --entrypoint sh fe-test -c 'grep -rl "supabase" . | head'
+```
+
+**Expect a real hostname.** `undefined`, an empty string, or `localhost` is the defect, and a green build does not mean the bundle is right.
+
+### 3h.2 — The API health endpoint will report `unknown` for its own version
+
+`GIT_SHA` is read by the API and is not passed at build. On Fly it was injected by the platform. On AWS nothing injects it, so `/health` reports `unknown` — which means the one field you would use to answer *"is the thing serving traffic the thing I just built"* is blank.
+
+```yaml
+# academy-api/.github/workflows/publish.yml  — the build step only
+      - run: |
+          IMG="${{ steps.ecr.outputs.registry }}/academy-api:sha-${GITHUB_SHA::7}"
+          docker build --build-arg GIT_SHA="${GITHUB_SHA::7}" -t "$IMG" .
+          docker push "$IMG"
+```
+
+**`FLY_REGION` is the other platform variable, and it has no AWS equivalent.** The code falls back to `unknown`, which is acceptable — but decide it rather than inherit it: either stop reading it, or set it to `ap-south-1` in `api.env` so a log line that says where the process is running stays true.
+
+**Commit and push both workflow fixes:**
+
+```bash
+# in academy-frontend, then academy-api
+git switch -c fix/publish-build-args origin/main
+git add .github/workflows/publish.yml
+git commit -m "fix(ci): pass build-time args — VITE_* are inlined at build, GIT_SHA feeds /health"
+git push -u origin fix/publish-build-args
+```
+
+---
+
+## Step 3i — The API workflow is not on `main`, and that is a decision, not an accident
+
+`academy-api` PR #13 was left open: `main` CI is already red from PR #8, and the PR's `build-and-test` failed on database state (`student_signals` missing, duplicate `users_email_key`) — unrelated to the workflow being added.
+
+Three options, and only one of them is free:
+
+| Option | Cost | Consequence |
+|---|---|---|
+| **Admin-merge PR #13** | none | the publish workflow lands on `main` today; the red `build-and-test` stays red |
+| **Fix api CI first** | hours to days | the right fix, and it is already a packet — `BUILD-CI-005` |
+| **Build the API image by hand** | ten minutes | the migration proceeds without a pipeline for one service |
+
+**Take the third now and the second later.** The migration does not need a CI pipeline for the API; it needs an image. A hand-built, hand-pushed image is identical bytes.
+
+```bash
+cd /path/to/academy-api
+git switch main && git pull --ff-only
+aws ecr get-login-password --region ap-south-1 | docker login --username AWS --password-stdin "$ECR"
+IMG="$ECR/academy-api:sha-$(git rev-parse --short HEAD)"
+docker build --build-arg GIT_SHA="$(git rev-parse --short HEAD)" -t "$IMG" .
+docker push "$IMG"
+echo "$IMG"     # record this exact string; Step 7 deploys it
+```
+
+**Do not admin-merge a PR whose checks failed to make a pipeline look complete.** `academy-api` CI being red is a real defect that predates this migration, it is tracked, and papering over it during a deadline is how a red pipeline becomes normal.
+
+**Recorded as N-99, pointing at `BUILD-CI-005`.**
+
+---
+
 ## Step 4 — The instance
 
 `t4g.large`, 8 GB, `ap-south-1`. Graviton because it is materially cheaper at the same memory, and every service here is a multi-arch image or has a multi-arch base.
@@ -649,6 +770,15 @@ The **instance** security group accepts port 8000 **from the ALB security group 
 aws ec2 authorize-security-group-ingress --group-name academy-instance \
   --protocol tcp --port 8000 --source-group <ALB_SG_ID> --region ap-south-1
 ```
+
+**Before this step can finish, the 56 values have to exist.** See 3g. The instance takes twenty minutes; sourcing the parameters takes as long as it takes to find out who holds each one. Build the provisioning table first, in `deploy/env/provenance.md`:
+
+```
+/academy/prod/api/DATABASE_URL   owner=founder  method=supabase-dashboard  status=PENDING
+/academy/prod/api/REDIS_URL      owner=?        method=UNKNOWN             status=BLOCKED
+```
+
+Three statuses only: `PENDING` (we know how to get it), `BLOCKED` (nobody knows where it comes from), `SET`. **A parameter that is `BLOCKED` on the morning of the cutover is a parameter that will be missing at 6pm.**
 
 Launch with a user-data script that installs Docker, mounts 50 GB gp3, pulls the SSM parameters into `/opt/academy/env/`, and does **not** start the stack:
 
@@ -708,10 +838,19 @@ curl -s -X POST http://localhost:8001/ask \
   -H 'content-type: application/json' \
   -d '{"question":"What does the governance cycle require?"}' | head -c 600; echo
 
+echo "=== NO MOCK FLAGS. This is a demo for colleges and government buyers. ==="
+docker compose -f docker/compose.aws.yml exec tutor printenv \
+  | grep -E "MOCK|ALLOW_" || echo "no mock flags set — correct"
+
+echo "=== and the served bundle contains a real API host, not undefined ==="
+curl -s http://localhost:3000/ | grep -oE "https://[a-z0-9.-]+" | sort -u | head || echo "no absolute host in HTML — check a JS chunk"
+
 free -h; docker stats --no-stream --format "table {{.Name}}\t{{.MemUsage}}"
 ```
 
 **Expect:** every container `Up`, `api` healthy, total RAM **under 3 GB**, `curl` answering on all five ports (a 4xx is fine — it means the process is listening; a connection refused is not), the **embedding dimension 768**, and the tutor returning an answer with citations rather than an empty 200.
+
+**`MOCK_RETRIEVAL` and `TUTOR_ALLOW_MOCK` are the most dangerous variables in this stack.** They exist so the tutor can answer without retrieval. Left on, the product produces fluent, plausible, uncited governance answers — and a college evaluating it cannot tell the difference, because that is exactly what a good mock looks like. **A mocked answer presented as governed output is worse than a broken page**, and it is the one mistake here that damages the brand rather than the uptime. Confirm both are **absent**, not merely `false`.
 
 **A 200 from the tutor with no content is R-11 presenting.** It means embeddings are unreachable or serving a different model. Do not read it as "the tutor works".
 
