@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.8
+version: v1.9
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -144,7 +144,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | **R-11** | **Embedding model identity.** Tutor vectors in pgvector were produced by one model build; if AWS Ollama serves a different tag or quantisation, queries embed into a different space and retrieval returns plausible nonsense — **not an error** | **high, and silent** | the tutor answers badly, with citations, and nobody notices until a college does | pin `ollama/ollama:0.5.7` + `nomic-embed-text`; assert **768** dimensions in Step 5; compare three real queries' cited lesson IDs across both stacks before cutover |
 | **R-13** | Service repositories are under **`quintt-ai`**, the vault under **`quintt-mindfleet`** — every earlier command named the vault org for code | certain | previously issued commands reference repositories that do not exist | `$ORG` set once in Step 0; no owner hardcoded anywhere |
 | **R-10** | The marketing website is a **sixth repository**, outside the five-repo window and outside this migration | medium | site down if the Fly account stops rather than individual apps | `learn.` moves first (Step 9), website gets its own packet immediately after; a static build to S3 + CloudFront is about $1/mo |
-| **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in` | **medium** | a demo link that does not resolve | decide the canonical domain before A3; CNAME the other |
+| **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in`. **Now escalated — it blocks the frontend build** | **high** | `VITE_API_URL` is baked at build time, so the frontend image cannot be built until the domain is named | **one word from the Founder unblocks it.** Bake the final domain (`https://learn.quintt.co.in`), never the ALB's generated DNS name |
 | **R-9** | ~~Dockerfiles may not exist for every service~~ | — | — | **closed 30 Oct by measurement:** four of six exist (api, frontend, tutor, litellm); embeddings is an upstream image, not a build (N-85); website is out of scope (R-10) |
 | **R-3** | Supabase Free pauses after 7 days idle | low (daily touches) | demo-blocking if it happens | you touch daily; if you stop, upgrade is $25 |
 | **R-4** | ~~DNS credentials unavailable~~ | — | — | **resolved:** `quintt.co.in` is at Wix. One CNAME to the ALB, ACM DNS-validated. See `ADR-ENG-002` |
@@ -179,6 +179,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.9 | 2026-10-30 | Step 3h proved: a no-arg build bakes `undefined` and `localhost` into the bundle; a build with `[build.args]` bakes real hosts — and the API host it bakes today is the **Fly-era** one. **R-8 escalated:** `VITE_API_URL` is build-time, so the domain decision now blocks the frontend image, which blocks the load balancer, which blocks the cutover. It is one word and it costs nothing to answer. Provenance stands at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry, not engineering. |
 | v1.8 | 2026-10-30 | Step 3g executed. **R-14 escalated to critical:** there are no `[env]` blocks anywhere, so **all 56 parameters are Fly secrets**, and Fly returns names and digests but never values — every one must be re-sourced, and 15 have no known provenance. The instance is a twenty-minute job; sourcing the parameters is the migration. Adds **R-15** (build-time `VITE_*`, fixed in Step 3h) and **R-16** (mock flags — brand damage rather than uptime). |
 | v1.7 | 2026-10-30 | Step 3-prep complete: four OIDC publish workflows on `feat/aws-image-publish`, dispatch-only, no PAT and no stored key. Adds **R-14** — the lift-and-shift failure mode is not the load balancer, it is one environment variable that exists only as a Fly secret and was never written down, producing a stack that deploys cleanly and cannot reach its own database. New Step 3g authors the parameter matrix without AWS; it cannot finish until the CLI is authenticated. |
 | v1.6 | 2026-10-30 | Step 3 stopped correctly: **no AWS CLI and no credentials** on the executing machine, which blocks Steps 3–9 and is the first calendar blocker of the migration — Fly still deactivates in three to five days. Also corrects a standing fact: **the services live under `quintt-ai`**, not `quintt-mindfleet`, so every earlier command referenced repositories that do not exist. Adds **R-12** (credentials) and **R-13** (the two orgs). |
