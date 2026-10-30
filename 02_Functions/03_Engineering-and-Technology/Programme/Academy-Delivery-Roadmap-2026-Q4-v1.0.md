@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.9
+version: v1.10
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -138,6 +138,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
 | **R-14** | **All 56 parameters exist only as Fly secrets, and Fly will not return a secret's value** — 15 have no recorded provenance at all | **critical — now the true critical path** | a stack that deploys cleanly and cannot reach its own database. `REDIS_URL` alone could degrade under load | every parameter re-sourced from its owner; 3g provenance table; **no parameter may be `BLOCKED` on cutover morning** |
+| **R-17** | **`BEDROCK_MANTLE_API_KEY` has no recorded provenance** — and it is the credential every inference call authenticates with | **critical** | the migration succeeds and the product does not work: containers up, health checks green, learner logged in, tutor with no model to call | re-issue from the AWS account if AWS-issued; otherwise regenerate against the Bedrock-compatible endpoint. `fly secrets` cannot help — it never returns values. **Gates Step 5** |
 | **R-15** | **Frontend `VITE_*` are inlined at build.** A build without them produces an image that starts, serves HTML, passes `/` and reaches nothing | **certain if unfixed** — fixed in Step 3h | a deployment that looks successful in every screenshot | `--build-arg` per name in `[build.args]`; grep the served output for a real hostname |
 | **R-16** | **Mock flags in a demo.** `MOCK_RETRIEVAL` / `TUTOR_ALLOW_MOCK` produce fluent uncited governance answers that a buyer cannot distinguish from real ones | medium | **brand, not uptime** — the one failure a college would remember | assert both **absent**, not false, before cutover |
 | **R-12** | **No AWS access on the executing machine.** CLI not installed, no credentials; the $1,000 credit account has never been used from there | **certain, and it is a calendar blocker** | every remaining Track A step (3–9) stops | install the CLI and authenticate once; nothing else in the programme waits on it |
@@ -179,6 +180,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.10 | 2026-10-30 | Provenance triage complete: **49 PENDING / 7 REFUSED / 5 BLOCKED / 0 SET**, from 39/22/0. Six rows were promoted by reading the code. **R-17 added and it is the sharpest item in the programme:** `BEDROCK_MANTLE_API_KEY` has no recorded source and is the credential every inference call uses — without it the migration succeeds and the tutor has no model. `REDIS_URL` is downgraded to a non-issue (optional client, in-memory fallback) with a note that it becomes wrong the day a second instance exists. Track A can now go no further without the Founder; the programme moves to Track B. |
 | v1.9 | 2026-10-30 | Step 3h proved: a no-arg build bakes `undefined` and `localhost` into the bundle; a build with `[build.args]` bakes real hosts — and the API host it bakes today is the **Fly-era** one. **R-8 escalated:** `VITE_API_URL` is build-time, so the domain decision now blocks the frontend image, which blocks the load balancer, which blocks the cutover. It is one word and it costs nothing to answer. Provenance stands at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry, not engineering. |
 | v1.8 | 2026-10-30 | Step 3g executed. **R-14 escalated to critical:** there are no `[env]` blocks anywhere, so **all 56 parameters are Fly secrets**, and Fly returns names and digests but never values — every one must be re-sourced, and 15 have no known provenance. The instance is a twenty-minute job; sourcing the parameters is the migration. Adds **R-15** (build-time `VITE_*`, fixed in Step 3h) and **R-16** (mock flags — brand damage rather than uptime). |
 | v1.7 | 2026-10-30 | Step 3-prep complete: four OIDC publish workflows on `feat/aws-image-publish`, dispatch-only, no PAT and no stored key. Adds **R-14** — the lift-and-shift failure mode is not the load balancer, it is one environment variable that exists only as a Fly secret and was never written down, producing a stack that deploys cleanly and cannot reach its own database. New Step 3g authors the parameter matrix without AWS; it cannot finish until the CLI is authenticated. |
