@@ -91,7 +91,7 @@ The rendered UI is **cream/beige with a single gold accent** — which is neithe
 
 ## What the current dashboard actually does
 
-Reviewed 30 Oct at `learn.quint.co/dashboard`.
+Reviewed 30 Oct at `learn.quintt.co.in/dashboard`.
 
 ### Defects — these are bugs, not taste
 

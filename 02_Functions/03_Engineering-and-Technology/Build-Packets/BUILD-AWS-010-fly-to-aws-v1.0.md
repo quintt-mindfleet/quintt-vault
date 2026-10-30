@@ -752,7 +752,7 @@ https://quintt-academy-academy-api.fly.dev     ← real, and WRONG for AWS
 
 **`VITE_API_URL` is baked into the image at build time and cannot be changed at runtime.** So the frontend build depends on a value that does not exist until the domain decision is made.
 
-**R-8 — `learn.quint.co` versus `learn.quintt.co.in` — is no longer a cutover-day question. It blocks the frontend build.** That is a circular dependency, and it is the first genuine one in this migration:
+**R-8 — `learn.quintt.co.in` versus `learn.quintt.co.in` — is no longer a cutover-day question. It blocks the frontend build.** That is a circular dependency, and it is the first genuine one in this migration:
 
 ```
 domain decision (R-8)
@@ -910,7 +910,7 @@ Read what it is. `deploy/litellm/config.yaml` routes every inference call throug
 
 | Blocker | Type | Cost |
 |---|---|---|
-| canonical domain (`learn.quint.co` vs `learn.quintt.co.in`) | **decision** | one word |
+| canonical domain (`learn.quintt.co.in` vs `learn.quintt.co.in`) | **decision** | one word |
 | AWS CLI + credentials | task | an hour |
 | `fly auth login` | task | a minute |
 | **`BEDROCK_MANTLE_API_KEY` provenance** | **decision + credential** | unknown — and it gates the tutor |
@@ -1156,7 +1156,7 @@ aws elbv2 describe-load-balancers --names academy-alb --region ap-south-1 \
 
 **Expect:** ALB `active`, certificate `ISSUED`, frontend target `healthy`, and — before the CNAME exists — `curl -H 'Host: learn.quintt.co.in' http://<alb-dns>/` returning the frontend's HTML rather than a 502. ~\$21/month (fixed charge plus minimal LCU).
 
-**Still open, and it must be closed before this step runs:** the certificate name. `learn.quint.co` is live today and `quintt.co.in` is registered (**R-8**). An ACM certificate must be requested for the name that will actually serve, and it can only be DNS-validated for a zone we control — which is `quintt.co.in`, at Wix. If the decision is `quint.co`, validation needs access to a zone nobody has yet confirmed we own.
+**Still open, and it must be closed before this step runs:** the certificate name. `learn.quintt.co.in` is live today and `quintt.co.in` is registered (**R-8**). An ACM certificate must be requested for the name that will actually serve, and it can only be DNS-validated for a zone we control — which is `quintt.co.in`, at Wix. If the decision is `quint.co`, validation needs access to a zone nobody has yet confirmed we own.
 
 ---
 
@@ -1337,6 +1337,6 @@ Anything less is a stack that is running, which is not the same thing.
 
 - **The marketing website.** `quintt-official-website` is a sixth repository outside this window and outside the learner surface. Deferred to its own packet; risk **R-10**. If the Fly account stops rather than individual apps, the site goes down with everything else — which is why `learn.` moves first.
 
-- **`learn.quint.co` versus `learn.quintt.co.in`.** The platform is live on the former; the registered domain is the latter. A demo link that does not resolve cannot be explained away, so this is decided before Step 8, not during it — and the certificate must be reissued if the answer is `quint.co`.
+- **`learn.quintt.co.in` versus `learn.quintt.co.in`.** The platform is live on the former; the registered domain is the latter. A demo link that does not resolve cannot be explained away, so this is decided before Step 8, not during it — and the certificate must be reissued if the answer is `quint.co`.
 - **Second college.** November onboarding adds an instance (+$49) and Supabase Small (+$15). No re-architecture.
 - **R-1.** Still the gate on any *new* code. Nothing in Steps 1–8 depends on it; everything after them does.

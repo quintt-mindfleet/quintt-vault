@@ -27,7 +27,7 @@ This is the packet that makes the product stop looking unfinished. It is **not**
 
 ## What the live dashboard actually does wrong
 
-Measured on `https://learn.quint.co/dashboard`, 30 October:
+Measured on `https://learn.quintt.co.in/dashboard`, 30 October:
 
 | # | Defect | Severity |
 |---|---|---|

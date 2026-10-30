@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.11
+version: v1.12
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -24,7 +24,7 @@ related:
 
 ## Where the platform actually is
 
-**Live, on Fly.io, at `learn.quint.co`.** Six apps, thirteen machines, Singapore. Working — a learner can log in, enter the AI Governance Programme, and progress through lessons.
+**Live, on Fly.io, at `learn.quintt.co.in`.** Six apps, thirteen machines, Singapore. Working — a learner can log in, enter the AI Governance Programme, and progress through lessons.
 
 **The account is being deactivated within 3–5 days.** That is the only hard deadline in this document. Everything else is sequenced behind it.
 
@@ -83,7 +83,7 @@ Track C — DELIVERY                  ●──●──●──●──●─
 
 The platform is "live and livable" when all nine hold:
 
-1. `learn.quint.co` resolves over HTTPS with a valid certificate
+1. `learn.quintt.co.in` resolves over HTTPS with a valid certificate
 2. **Any** visitor can log in and reach the dashboard, first attempt, no manual step
 3. The AI Governance Programme loads and a lesson can be completed
 4. A container can die and be replaced without the site going down
@@ -139,6 +139,8 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
 | **R-14** | **All 56 parameters exist only as Fly secrets, and Fly will not return a secret's value** — 15 have no recorded provenance at all | **critical — now the true critical path** | a stack that deploys cleanly and cannot reach its own database. `REDIS_URL` alone could degrade under load | every parameter re-sourced from its owner; 3g provenance table; **no parameter may be `BLOCKED` on cutover morning** |
+| **R-18** | **Wix account inaccessible** — 2FA registered to a phone number the Founder no longer holds; account recovery raised, 3–4 days | **certain, for 3–4 days** | no DNS change, no ACM validation, no cutover | **deployment is paused by decision, not by failure.** Resume at Step 3a when access returns |
+| **R-19** | **The live platform may go dark while deployment is paused.** Fly deactivates in 3–5 days; nothing new will be running when it does | **high, dated** | the existing product stops being reachable | accepted by the Founder on 30 Oct, on the basis that development continues locally. If a November college demo lands inside the pause, the only pre-cutover option is the ALB's own DNS name over HTTP — no domain needed, no certificate |
 | **R-17** | **`BEDROCK_MANTLE_API_KEY` has no recorded provenance** — and it is the credential every inference call authenticates with | **critical** | the migration succeeds and the product does not work: containers up, health checks green, learner logged in, tutor with no model to call | re-issue from the AWS account if AWS-issued; otherwise regenerate against the Bedrock-compatible endpoint. `fly secrets` cannot help — it never returns values. **Gates Step 5** |
 | **R-15** | **Frontend `VITE_*` are inlined at build.** A build without them produces an image that starts, serves HTML, passes `/` and reaches nothing | **certain if unfixed** — fixed in Step 3h | a deployment that looks successful in every screenshot | `--build-arg` per name in `[build.args]`; grep the served output for a real hostname |
 | **R-16** | **Mock flags in a demo.** `MOCK_RETRIEVAL` / `TUTOR_ALLOW_MOCK` produce fluent uncited governance answers that a buyer cannot distinguish from real ones | medium | **brand, not uptime** — the one failure a college would remember | assert both **absent**, not false, before cutover |
@@ -146,7 +148,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | **R-11** | **Embedding model identity.** Tutor vectors in pgvector were produced by one model build; if AWS Ollama serves a different tag or quantisation, queries embed into a different space and retrieval returns plausible nonsense — **not an error** | **high, and silent** | the tutor answers badly, with citations, and nobody notices until a college does | pin `ollama/ollama:0.5.7` + `nomic-embed-text`; assert **768** dimensions in Step 5; compare three real queries' cited lesson IDs across both stacks before cutover |
 | **R-13** | Service repositories are under **`quintt-ai`**, the vault under **`quintt-mindfleet`** — every earlier command named the vault org for code | certain | previously issued commands reference repositories that do not exist | `$ORG` set once in Step 0; no owner hardcoded anywhere |
 | **R-10** | The marketing website is a **sixth repository**, outside the five-repo window and outside this migration | medium | site down if the Fly account stops rather than individual apps | `learn.` moves first (Step 9), website gets its own packet immediately after; a static build to S3 + CloudFront is about $1/mo |
-| **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in`. **Now escalated — it blocks the frontend build** | **high** | `VITE_API_URL` is baked at build time, so the frontend image cannot be built until the domain is named | **one word from the Founder unblocks it.** Bake the final domain (`https://learn.quintt.co.in`), never the ALB's generated DNS name |
+| **R-8** | ~~Two domains in play~~ | — | — | **resolved 30 Oct by the Founder.** There is only one domain: **`quintt.co.in`**, purchased at Wix, with **`learn.quintt.co.in`** as the subdomain. No `learn.quint.co` exists. The confusion came from vault records, not from reality. **The domain decision is closed** — the only thing outstanding is access to Wix (R-18) |
 | **R-9** | ~~Dockerfiles may not exist for every service~~ | — | — | **closed 30 Oct by measurement:** four of six exist (api, frontend, tutor, litellm); embeddings is an upstream image, not a build (N-85); website is out of scope (R-10) |
 | **R-3** | Supabase Free pauses after 7 days idle | low (daily touches) | demo-blocking if it happens | you touch daily; if you stop, upgrade is $25 |
 | **R-4** | ~~DNS credentials unavailable~~ | — | — | **resolved:** `quintt.co.in` is at Wix. One CNAME to the ALB, ACM DNS-validated. See `ADR-ENG-002` |
@@ -173,7 +175,7 @@ Standing decisions made while this plan was formed, recorded so they are not re-
 
 ## What "done" looks like at the end of this roadmap
 
-A visitor reaches `learn.quint.co`, logs in, and enters a programme that looks like it was built by people who take governance seriously. They complete a lesson, see something move, understand one idea better because of a diagram, and leave believing the certificate at the end means something.
+A visitor reaches `learn.quintt.co.in`, logs in, and enters a programme that looks like it was built by people who take governance seriously. They complete a lesson, see something move, understand one idea better because of a diagram, and leave believing the certificate at the end means something.
 
 Underneath: two tracks that no longer block each other, a deploy that takes 90 seconds, and a platform that can be demonstrated on ten minutes' notice.
 
@@ -181,6 +183,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.12 | 2026-10-30 | **Deployment paused by Founder decision; programme moves local-first.** Two facts corrected. There is no `learn.quint.co` — the domain is **`quintt.co.in`** at Wix with **`learn.quintt.co.in`** as its subdomain, so the canonical-domain question that has been blocking the frontend build for three days **never existed**; it was a vault error propagating. **R-8 closed.** New **R-18**: the Wix account is behind 2FA on a phone number the Founder no longer holds — recovery raised, 3–4 days — which is why deployment pauses. New **R-19**: the live platform may go dark when Fly deactivates, and that is accepted. Track A is suspended, not abandoned; Track B becomes the active track and now begins with a local environment. |
 | v1.11 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]], the one-page board. Written because a 198-row tracker stopped being legible as a statement of where the programme is. |
 | v1.10 | 2026-10-30 | Provenance triage complete: **49 PENDING / 7 REFUSED / 5 BLOCKED / 0 SET**, from 39/22/0. Six rows were promoted by reading the code. **R-17 added and it is the sharpest item in the programme:** `BEDROCK_MANTLE_API_KEY` has no recorded source and is the credential every inference call uses — without it the migration succeeds and the tutor has no model. `REDIS_URL` is downgraded to a non-issue (optional client, in-memory fallback) with a note that it becomes wrong the day a second instance exists. Track A can now go no further without the Founder; the programme moves to Track B. |
 | v1.9 | 2026-10-30 | Step 3h proved: a no-arg build bakes `undefined` and `localhost` into the bundle; a build with `[build.args]` bakes real hosts — and the API host it bakes today is the **Fly-era** one. **R-8 escalated:** `VITE_API_URL` is build-time, so the domain decision now blocks the frontend image, which blocks the load balancer, which blocks the cutover. It is one word and it costs nothing to answer. Provenance stands at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry, not engineering. |
@@ -191,5 +194,5 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 | v1.4 | 2026-10-30 | Step 1 of `BUILD-AWS-010` executed. **R-9 closed by measurement** — four of six Dockerfiles exist; embeddings is an upstream image; website is a sixth repository and is deferred as **R-10**. **R-1 numbers corrected:** the chain head is `0099`, not `0100`, and the ledger figure `0061` is unverified this session because production is unreachable from the executing machine. |
 | v1.3 | 2026-10-30 | The vertical is joined to the programme: all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/` now carry a programme-link banner, and [[Vertical-Core-Docs-Linkage-Registry-v1.0]] maps each to its governing document here. The vertical contains three hosting stories — Cloudflare Workers, Fly, and now AWS — and the registry records all three rather than editing the two that are stale. |
 | v1.2 | 2026-10-30 | A3 no longer names Route53. Execution packets written: `BUILD-AWS-010` (Track A) and `BUILD-FE-011` (Track B shell, seed data). |
-| v1.1 | 2026-10-30 | Three inputs resolved. **R-4 closed:** `quintt.co.in` is at Wix, so Route53 leaves the architecture entirely — one CNAME to the ALB, ACM DNS-validated, no nameserver migration. **Region:** `ap-south-1` (Mumbai). **Dockerfiles:** unconfirmed, so A1 verifies rather than assumes, and R-9 records the schedule risk. Adds **R-8**, the two domains currently in play — the platform is live at `learn.quint.co` while the registered domain is `quintt.co.in`, and a demo link that does not resolve is the one failure that cannot be explained away. B0 now includes applying the official palette. |
+| v1.1 | 2026-10-30 | Three inputs resolved. **R-4 closed:** `quintt.co.in` is at Wix, so Route53 leaves the architecture entirely — one CNAME to the ALB, ACM DNS-validated, no nameserver migration. **Region:** `ap-south-1` (Mumbai). **Dockerfiles:** unconfirmed, so A1 verifies rather than assumes, and R-9 records the schedule risk. Adds **R-8**, the two domains currently in play — the platform is live at `learn.quintt.co.in` while the registered domain is `quintt.co.in`, and a demo link that does not resolve is the one failure that cannot be explained away. B0 now includes applying the official palette. |
 | v1.0 | 2026-10-30 | Initial plan. Records the Fly cutoff, the parallel-track structure that resolves development against a 3–5 day deadline, Track A's nine-part definition of done, Track B sequenced around the AI Governance programme as the only live surface, Track C deferred, and seven risks of which the production ledger (R-1) is the one that blocks everything regardless of hosting. | masterpod (Strategy & Capital) |
