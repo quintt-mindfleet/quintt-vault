@@ -1,171 +1,231 @@
 ---
-title: "BUILD-CONTENT-008 — the chain is the truth: make the items gate check something real"
+title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
 repository: academy-platform
 changes_repository: true
-estimated_minutes: 45
+estimated_minutes: 60
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CONTENT-008-chain-is-truth-v1.0.md"
-tags: [build-packet, content, items, md5, migrations, opencode]
+tags: [build-packet, content, items, md5, groundedness, opencode]
 related:
   - "[[RECON-BR-007-content-authority-pr-12-v1.0]]"
   - "[[BUILD-CI-006-migration-chain-reproducible-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
 ---
 
-# BUILD-CONTENT-008 — the chain is the truth
+# BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it
 
-`RECON-BR-007` asked which artefact owns S09/S10 content. It is answered, and the answer is not the one `B-31` assumed.
+Step 0 was run. It produced **two stop conditions**, and **overturned this packet's own table**. Decision is **2: reconcile `_src` before adding any assertion.**
 
-**Measured:**
+## What v1.0 got wrong
 
-| Lesson | manifest / `_src` / JSONL | chain loader (0080–0087) | chain final |
+v1.0 printed a table comparing `manifest`, `_src`, JSONL and chain-final side by side. **Those values came from different checkouts.** On any single checkout `manifest == _src == JSONL`; they only diverge *between* checkouts:
+
+| Checkout | `_src` / JSONL / manifest | versus chain loader |
+|---|---|---|
+| **`main`** | all three agree, all 10 T1 at the **production snapshot** | **all 10 differ** |
+| **`feat/items-tier1-reconcile` (platform PR #12)** | all three agree, all 10 **at the loader md5** | **all 10 equal** |
+
+So the honest reading is: **the snapshot is internally consistent, and it is stale relative to the chain on `main` — but platform PR #12 is exactly the operation that fixes that.** v1.0 said "10/10 differ" as though it were one tree. It was not. That is the same error class as auditing a branch and calling it a release.
+
+## The corrected picture
+
+Measured on platform `main` at `caac804`:
+
+```
+CHAIN_SELF_OK    = yes        25/25 lessons, 375/375 items md5-matching
+HEADER           = 10 T1 + 15 T2
+SRC_VS_CHAIN     = differs on main · same on platform PR #12
+ARTEFACTS
+  S09  main 17d701c3  ·  PR #12 017e6533 (loader)  ·  chain final 2f71c2fd (0098)
+  S10  main fa0e6b1b  ·  PR #12 576e06d4 (loader)  ·  chain final 37091c3b (0098)
+```
+
+**Platform PR #12 is the reconciliation `B-31` asked for** — for Tier 1, at loader level. It moves `_src` from production-snapshot to loader-aligned. It does **not** reach chain-final for S09/S10, because `0098` rewrites those two lessons *after* the loader runs. So `#12` is necessary and not sufficient.
+
+## The second stop condition, which is a content defect not a gate defect
+
+The proposed global assertion **would fail on three approved items.** Their md5 is correct; their `source_quote` is not a literal substring of the lesson text:
+
+| Lesson | Item | Quote | `position()` |
 |---|---|---|---|
-| S01–S08 | manifest differs from `_src`+JSONL on all 10 | differs from manifest | **= loader** |
-| S09 | `17d701c3…` | `017e6533…` | **`2f71c2fd…`** (0098) |
-| S10 | `fa0e6b1b…` | `576e06d4…` | **`37091c3b…`** (0098) |
+| `WS-T2-S01` | `b1552ab3…` | `approval_required_authority: # for each: threshold, approver, approval_sla` | 0 |
+| `WS-T2-S01` | `d0ca117e…` | `outside_authority: # explicit list, naming the function that owns each decision` | 0 |
+| `WS-T2-S06` | `fb0fbe68…` | `MAP 4 \| Risks are prioritised \| \| MAP 5 \| Risks are documented` | 0 |
 
-`10/10 differ.` The manifest is a **frozen production snapshot** — its own header says so: `source: lessons.content (production…)`. The validator compares JSONL md5 to that snapshot (`validate-items.ts:256`), so it is **circular**: it asks whether the derived file agrees with the stale file, and never asks either of them about the chain.
+Read those strings. They are **field names and outline fragments**, not prose from a lesson. Two possibilities, and they are different problems:
 
-## What this changes
+- **the item quotes the wrong text** — a real passage supports the same answer, and the citation should point at it (an authoring fix, minutes)
+- **the lesson does not teach this at all** — then the item tests something the learner was never shown (a **curriculum gap**, and Strategy's call, not Engineering's)
 
-`B-31` said: *"the md5 gate fails on S09/S10 until the 0098 changes are synced into the items `_src`, the jsonl and the manifest."*
-
-**The direction is inverted.** The `_src`/JSONL/manifest are an **authoring snapshot of production's text**. The chain now produces different, audited text. So:
-
-- the snapshot must be **regenerated from the chain**, not the chain conformed to the snapshot
-- the items validator is checking a relationship that cannot detect the drift that actually matters
-- a PASS on it is not evidence about what any environment contains
-
-Meanwhile **the real gate already exists and already passes**: the chain itself. `0080–0087` abort unless `md5(learner_content)` equals the audited loader md5, then insert the items carrying that md5. `0098` rewrites S09/S10, sets the item md5 to the new lesson md5, and then asserts for all 15 items that `lesson_content_md5 = md5(learner_content)` **and** `position(source_quote in learner_content) > 0`. Run `40980375753` is green.
-
-So the items repo's gate is decorative and the migration chain's gate is load-bearing. This packet promotes the second and retires the illusion of the first.
-
-## The one thing still unmeasured
-
-The table shows `_src`+JSONL agreeing with each other and disagreeing with the manifest, and `chain final = chain loader`. It does **not** show whether **`_src` equals the chain loader**.
-
-That gap decides Step 2's shape, so Step 0 measures it and nothing else is assumed.
-
-- if `_src == chain loader` → `_src` is already faithful. The fix is a validator that compares `_src` to the chain, and a manifest regenerated from it.
-- if `_src != chain loader` → **three** versions of the same lesson text exist, and the JSONL is a fourth claim. Stop and report; that is a content-reconciliation job, not a gate fix.
+**Do not relax the assertion to make these pass.** Grounding is the only thing that makes an item an assessment rather than a quiz question from nowhere. Rule 4 did its job: it stopped a migration that would have re-redded the chain — and, separately, it surfaced three items that may be testing untaught content.
 
 ## RULES
 
-1. **One step per turn.** Run Step 0, paste, stop.
+1. **One step per turn.** Run Step 1, paste, stop.
 2. **No deploy**, never dispatch `platform-deploy`. B-27: ledger at `0061`, workflow manual.
-3. **No production writes.** All measurement happens against a chain-built local or CI database.
-4. **A new migration must not be added until Step 0 shows the assertion would pass.** A migration that raises on some lesson re-reds the chain and we are back where we started.
+3. **No production writes.** All measurement against a chain-built local or CI database.
+4. **No new assertion until every exception is either fixed or explicitly recorded.** An exception list that grows silently is worse than no list.
 5. **No secrets.**
 6. **Stop on conflict** rather than improvising.
 
+### Harness note carried forward
+
+The local chain needs `supabase/ci/auth-stub.sql` applied first — the image ships `auth.uid()` and `auth.email()` but not `auth.jwt()`. With the stub, `init-test-db.ts` applied all **96** migrations including `0098` cleanly. Recorded so the next person does not rediscover it (`N-55`).
+
 ---
 
-## Step 0 — Measure the missing relationship (READ-ONLY)
+## Step 1 — Confirm platform PR #12 touches only authoring files, then merge it
 
-### 0a — Build the chain's own database, locally
+`#12` must not carry migrations. If it does, it changes what deploys and the analysis above no longer holds.
 
 ```bash
 cd /path/to/academy-platform
 git fetch --all --prune --quiet
-git switch main 2>/dev/null || git switch -c tmp/measure origin/main
-git pull --ff-only 2>/dev/null || true
-echo "HEAD = $(git rev-parse --short HEAD)"
-grep -n "md5" supabase/migrations/0098_t1_wording_reconcile.sql | head -8
+echo "=== does #12 touch the chain? ==="
+git diff --name-only origin/main...origin/feat/items-tier1-reconcile | grep -c "^supabase/migrations/" || echo "0 migrations"
+echo "--- grouped ---"
+git diff --name-only origin/main...origin/feat/items-tier1-reconcile | sed 's|/[^/]*$||' | sort | uniq -c | sort -rn | head -10
+echo "=== and confirm the loader alignment it claims ==="
+git diff --stat origin/main...origin/feat/items-tier1-reconcile | tail -3
 ```
 
-Then run the chain against a disposable Postgres — **follow whatever `scripts/init-test-db.ts` in academy-api already does**, since that is the known-good path (`40980375753`). If a local Postgres is unavailable, use that script's container and point it at this checkout.
+**Expect `0 migrations`.** If it carries any, **stop** — that is a different review.
 
 ```bash
 cd /path/to/academy-platform
-echo "=== what text does the chain end up asserting? ==="
-sed -n '36,42p' supabase/migrations/0098_t1_wording_reconcile.sql
+gh pr view 12 --json number,state,mergeStateStatus,headRefName \
+  -q '"#\(.number) \(.state) \(.mergeStateStatus) \(.headRefName)"'
 ```
 
-### 0b — the decisive comparison
+Merge it by hand on GitHub. **No deploy is triggered** — this is authoring data, not a migration.
 
-Run this against the chain-built database. **Read-only.** Adjust the lesson-id join to the schema's actual column names — print them first rather than guessing:
+Then re-run the validator on the merged tree and record the number:
 
 ```bash
 cd /path/to/academy-platform
-echo "=== schema first: do not guess column names ==="
-grep -rn "CREATE TABLE.*lessons\|CREATE TABLE.*assessment_items" supabase/migrations/*.sql | head -5
+git switch main 2>/dev/null; git pull --ff-only 2>/dev/null || true
+./node_modules/.bin/tsx curriculum/items/tools/validate-items.ts 2>&1 | tail -5
 ```
 
-```sql
--- chain-built database, read-only
--- loads: what md5 the loader recorded for each lesson's items
--- final: what md5 those items carry after 0098
-select l.id                                as lesson_id,
-       md5(l.learner_content)              as chain_text_md5,
-       min(i.lesson_content_md5)           as item_md5,
-       count(*)                            as items,
-       count(*) filter (where i.lesson_content_md5 = md5(l.learner_content)) as matching
-  from public.lessons l
-  join public.assessment_items i on i.lesson_id = l.id
- group by l.id, md5(l.learner_content)
- order by l.id;
-```
-
-**Expect every row `matching = items`.** For S09/S10 that is exactly `0098`'s own assertion; for S01–S08 the loader asserted it at insert. If any row disagrees, **stop** — the chain is not internally consistent and no gate should be built on top of it.
-
-### 0c — and the direction nobody has checked: `_src` versus the chain
-
-```bash
-cd /path/to/academy-platform
-echo "=== where does _src live, and what md5 does it claim? ==="
-ls curriculum/items/ | head
-grep -rln "lesson_content_md5" curriculum/items/ | head -20
-echo
-echo "=== the S10 claim in each artefact, side by side ==="
-grep -rn "37091c3b9fa24c1e773baf39fcdd72e7" curriculum/ 2>/dev/null | head -5 || echo "chain-final S10 md5 appears NOWHERE in the items tree"
-grep -rn "fa0e6b1b" curriculum/ 2>/dev/null | head -3 || echo "manifest S10 md5 not found by that prefix"
-```
-
-### Step 0 output
-
-```
-PLATFORM_MAIN   = <sha>  (must contain the 0083 defer and the 0098 fix)
-CHAIN_SELF_OK   = yes | no      (every lesson: matching == items)
-LESSONS_CHECKED = <n>
-SRC_VS_CHAIN    = same | differs | unknown
-ARTEFACTS       = <which trees hold which md5 for S09/S10>
-DECISION        = 1 (gate the chain) | 2 (reconcile _src first)
-```
-
-**`SRC_VS_CHAIN = differs` or `unknown` → stop.** Do not proceed to Step 1. Say which artefacts disagree and where.
+**Expect still-green.** It will be — the validator compares JSONL to manifest, and `#12` moved both together. That is the circularity, not progress. Which is why Step 2 exists.
 
 ---
 
-## Step 1 — Promote the chain's gate to cover every lesson
+## Step 2 — Regenerate S09 and S10 to chain-final
 
-Only if `CHAIN_SELF_OK = yes` **and** `SRC_VS_CHAIN = same`.
+After `#12`, nine of ten T1 lessons have `_src == loader == chain final`. The two `0098` rewrites do not: chain-final is `2f71c2fd` (S09) and `37091c3b` (S10).
 
-The chain asserts per-loader at insert, and `0098` asserts S09/S10 at the end. Nothing asserts the whole set **after** all rewrites. A later migration that edits a lesson body without updating its items would pass unnoticed.
+```bash
+cd /path/to/academy-platform
+git switch -c chore/regenerate-s09-s10-from-chain origin/main
+echo "=== what 0098 actually changes, so the regeneration is faithful ==="
+sed -n '20,40p' supabase/migrations/0098_t1_wording_reconcile.sql
+```
+
+Extract the post-`0098` `learner_content` for S09 and S10 **from the chain-built database**, not by hand-editing:
+
+```sql
+-- chain-built database, read-only
+select id, md5(learner_content) as md5, length(learner_content) as len
+  from public.lessons
+ where id in (select id from public.lessons where learner_content is not null)
+   and md5(learner_content) in ('2f71c2fddd4504d4df329c70e253151a',
+                                '37091c3b9fa24c1e773baf39fcdd72e7');
+```
+
+Then update the `_src` entries and the manifest to those two md5s, and **record provenance** while you are in the file:
+
+```json
+{
+  "_meta": {
+    "source": "supabase/migrations chain (0080-0098)",
+    "chain_commit": "<sha of platform main after #12 and this commit>",
+    "generated": "2026-10-30",
+    "note": "Derived from the chain, not from production. Regenerate after any migration that changes lesson text."
+  }
+}
+```
+
+**This is the (b) you asked about — conditional on `(a)` landing first.** Regenerating *after* the global assertion exists means the assertion is what tells you when the snapshot goes stale. Regenerating before gives you a snapshot that is fresh today and undated tomorrow.
+
+---
+
+## Step 3 — Triage the three ungrounded items
+
+This decides whether `0099` can be a hard assertion or needs a transition list.
+
+```bash
+cd /path/to/academy-platform
+echo "=== the three quotes, and whether the concept appears anywhere in the lesson ==="
+grep -rn "approval_sla\|outside_authority\|approval_required_authority" supabase/migrations/*.sql | head -10
+echo
+echo "=== WS-T2-S06: is the MAP table in the lesson at all? ==="
+grep -rn "MAP 4\|Risks are prioritised\|risks are prioritised" supabase/migrations/*.sql | head -10
+```
+
+Then run a token-overlap check against the chain-built database — **keywords from the quote, not the whole quote.** The whole quote is a field name, so a substring test is the wrong instrument and always will be:
+
+```bash
+cd /path/to/academy-platform
+cat > /tmp/triage.sql <<'SQL'
+-- for each failing item, how much of its vocabulary appears in the lesson?
+select i.id as item_id, i.lesson_id,
+       md5(l.learner_content) as lesson_md5,
+       (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
+         where length(w) > 4 and position(w in lower(l.learner_content)) > 0) as words_found,
+       (select count(*) from unnest(string_to_array(lower(i.source_quote), ' ')) w
+         where length(w) > 4) as words_total
+  from public.assessment_items i
+  join public.lessons l on l.id = i.lesson_id
+ where i.id in ('b1552ab3', 'd0ca117e', 'fb0fbe68')
+ order by words_found;
+SQL
+echo "run /tmp/triage.sql against the chain-built db (read-only)"
+```
+
+**Read the ratio as the decision:**
+
+| Result | Meaning | Action |
+|---|---|---|
+| `words_found ≈ words_total` | the concept **is** taught, quoted wrongly | fix the `source_quote` to a real passage |
+| `words_found ≈ 0` | the item tests something the lesson never shows | **curriculum gap** — escalate to Strategy, do not fix in this packet |
+
+```bash
+cd /path/to/academy-platform
+echo "=== if you are fixing quotes: find a real passage that supports each answer ==="
+echo "print the lesson text around the concept, then choose a literal substring"
+```
+
+---
+
+## Step 4 — Add the assertion, with exceptions recorded if any remain
+
+Only after Step 3. If all three are fixed, `0099` is a **hard** assertion with no exceptions — that is the goal.
 
 ```bash
 cd /path/to/academy-platform
 git switch -c chore/0099-global-item-binding origin/main
-ls supabase/migrations/ | tail -5
+ls supabase/migrations/ | tail -3
 ```
-
-Create `0099_global_item_binding.sql`:
 
 ```sql
 -- Global binding assertion: every approved item must be bound to its lesson's
--- current text, and must quote it. 0080-0087 assert this at insert and 0098
--- asserts it for S09/S10, but nothing checks the whole set after all rewrites,
--- so a later edit to a lesson body could silently orphan its items.
--- Derived from a measured run: see BUILD-CONTENT-008. Tracker N-51, N-53.
+-- current text and must quote it. 0080-0087 assert this at insert; 0098 asserts
+-- it for S09/S10; nothing asserts the whole set after all rewrites, so an edit
+-- to a lesson body could orphan its items silently.
+-- Measured 30 Oct: 375 items over 25 lessons, md5 all matching, 3 items failing
+-- the quote test (WS-T2-S01 x2, WS-T2-S06 x1) -- resolved in this change.
+-- Tracker N-51, N-53, N-54.
 do $$
 declare
-  bad_lessons int;
   bad_items   int;
+  bad_lessons int;
   total_lessons int;
 begin
   select count(*) into total_lessons from public.lessons;
@@ -184,8 +244,7 @@ begin
    where i.id is null;
 
   if bad_items > 0 or bad_lessons > 0 then
-    raise exception
-      'item binding failed: % approved items unbound or unquoted, % lessons with no approved items',
+    raise exception 'item binding failed: % approved items unbound or unquoted, % lessons with no approved items',
       bad_items, bad_lessons;
   end if;
 
@@ -193,76 +252,57 @@ begin
 end $$;
 ```
 
-**Read the two counters before committing.** If `total_lessons` is not the number of lessons Step 0 checked, the join is wrong — fix the query, not the threshold.
+**If Step 3 escalated a curriculum gap instead of fixing it**, add a `where i.id not in (...)` clause with the ids and a comment naming the tracker row — and **assert the exception count does not grow**:
+
+```sql
+  -- Temporary exceptions: items testing content the lesson does not yet teach.
+  -- Tracked as N-54. This list must shrink; it must never grow.
+```
+
+Then prove it on a chain build before pushing:
 
 ```bash
 cd /path/to/academy-platform
-git --no-pager diff --stat
-git add supabase/migrations/0099_global_item_binding.sql
-git commit -F - <<'MSG'
-feat(migrations): assert item binding globally, not per-loader
-
-0080-0087 assert md5(learner_content) at insert; 0098 asserts it for
-S09/S10. Nothing asserts the whole set after all rewrites, so a later
-edit to a lesson body could orphan its items silently.
-
-Asserts every approved item is bound to its lesson's current text and
-quotes it, and that no lesson has zero approved items.
-
-Measured before writing: every lesson already satisfies this on main.
-MSG
-git push -u origin chore/0099-global-item-binding
+echo "=== the assertion must pass on a fresh chain, or it re-reds api CI ==="
+echo "re-run the local chain with init-test-db.ts, then:"
+echo "grep for 'item binding OK' in the output"
 ```
 
 ---
 
-## Step 2 — Fix the validator so it can fail
-
-The circularity is the defect, not the manifest's staleness. `validate-items.ts:256` compares JSONL to a frozen snapshot; neither side knows about the chain.
+## Step 5 — Repair the validator so it can fail
 
 ```bash
 cd /path/to/academy-platform
 sed -n '240,275p' curriculum/items/tools/validate-items.ts
-echo "=== where the manifest comes from ==="
-python3 -c "import json;d=json.load(open('curriculum/items/_manifest.json'));print(d.get('_meta') or list(d)[:6])" 2>/dev/null || head -20 curriculum/items/_manifest.json
+echo "=== are loader md5s readable outside SQL? ==="
+grep -rhn "md5(learner_content)\|lesson_content_md5=" supabase/migrations/008[0-9]*.sql | head -8
 ```
 
-**Two changes, in this order:**
+Three changes:
 
-1. **Record provenance in the manifest.** Its header currently says `source: lessons.content (production…)` — a snapshot with no date and no commit. Make it say which commit of the chain it was derived from and when. A snapshot that cannot be dated cannot be known to be stale.
-2. **Add the check it should have had**: every item's `lesson_content_md5` must equal the **chain loader's** md5 for that lesson. That is the relationship that can actually break. Keep the manifest comparison as a secondary consistency check.
-
-```bash
-cd /path/to/academy-platform
-echo "=== are the loader md5s machine-readable, or only inside SQL? ==="
-grep -rhn "md5(learner_content)\|lesson_content_md5=" supabase/migrations/008[0-7]*.sql | head -8
-```
-
-**If the audited md5s exist only as literals inside migrations, extract them to a data file the validator can read** — one source, two consumers. Do not retype them; a transcription error here reintroduces exactly the class of bug this packet is about.
+1. **manifest provenance** — Step 2 added it; confirm it is there and dated.
+2. **check `_src` against the chain loader md5** — the relationship that can break. The loader md5s exist only as SQL literals today; **extract them to one data file consumed by both the migrations and the validator.** Do not retype them.
+3. **keep the manifest comparison** as a secondary consistency check — it still catches JSONL/manifest drift within a checkout.
 
 ---
 
-## Step 3 — Regenerate the snapshot, and only then judge PR #12
+## Step 6 — Then platform PR #9
 
-```bash
-cd /path/to/academy-platform
-echo "=== does PR #12 touch S09/S10 or the manifest? ==="
-git fetch --all --prune --quiet
-git diff --name-only origin/main...origin/feat/items-tier1-reconcile | grep -Ei "s09|s10|manifest|_src" || echo "NOT TOUCHED"
-git diff --stat origin/main...origin/feat/items-tier1-reconcile | tail -3
-```
+Only after `#12` merged, S09/S10 regenerated, and `0099` green. It moves the same seeded rows, so it is last by construction.
 
-Regeneration is a **separate commit from #12's merge**, so that "the snapshot was refreshed" and "56 files of content arrived" remain attributable apart.
+---
 
-**Order:**
+## Sequencing, and why it is this order
 
-1. `0099` merged → the chain's gate covers every lesson
-2. manifest regenerated from the chain, with provenance → validator stops being circular
-3. validator checks `_src` → chain loader
-4. **then** judge `#12`: merge it, or regenerate it from the chain first, depending on whether its S09/S10 rows match chain-final text
-5. **then** `#9`
+1. **`#12`** → T1 `_src` reaches loader parity *(merges: authoring files only)*
+2. **S09/S10 regeneration** → T1 reaches chain-final parity
+3. **three-item triage** → decides hard vs transitioning assertion
+4. **`0099`** → the chain asserts grounding over every lesson
+5. **validator repair** → the items gate stops being circular
+6. **`#9`** → last, moves the same rows
 
-`B-27`'s ledger is still at `0061`, so the next dispatch applies `0083`, `0086`, `0098`, `0099` **and ~34 more** to production at once (`N-47`). Every content change landed before that dispatch arrives together and becomes unattributable.
+`B-27`'s ledger is still at `0061`; the next dispatch applies `0083`, `0086`, `0098`, `0099` and ~34 more to production at once (`N-47`). Every content change merged before that dispatch arrives together and becomes unattributable — which is why these stay separate commits, not one.
 
 ---
 
@@ -270,26 +310,27 @@ Regeneration is a **separate commit from #12's merge**, so that "the snapshot wa
 
 ```
 === BUNDLE BUILD-CONTENT-008 ===
-0  MAIN        <sha> · contains 0083 defer=<y|n> · 0098 fix=<y|n>
-1  CHAIN SELF  lessons=<n> · all matching=<y|n> · exceptions=<list>
-2  SRC V CHAIN same | differs | unknown · evidence=<line>
-3  ARTEFACTS   S09: manifest=< > src=< > jsonl=< > chain=< > · S10: idem
-4  0099        added=<y|n> · notices=<n> · applied clean=<y|n>
-5  VALIDATOR   provenance added=<y|n> · now checks src-vs-chain=<y|n> · still circular=<y|n>
-6  PR12        S09/S10/manifest touched=<y|n> · merged=<y|n>
-7  NOT DONE    no deploy · no production write · snapshot regenerated=<y|n>
+0  MAIN        <sha> · chain self-check=<y|n> · lessons=<n> items=<n>
+1  PR12 SCOPE  migrations=<n must be 0> · merged=<y|n>
+2  REGEN       S09=<md5> S10=<md5> · provenance added=<y|n> · validator still green=<y|n>
+3  TRIAGE      item -> words_found/words_total -> fixed|escalated
+4  0099        added=<y|n> · exceptions=<n> · passes on fresh chain=<y|n> · notice=<verbatim>
+5  VALIDATOR   checks src-vs-chain=<y|n> · loader md5s extracted=<y|n>
+6  PR9         merged=<y|n>
+7  NOT DONE    no deploy · no production write
 8  DEVIATIONS  <anything else>
 === END BUNDLE ===
 ```
 
 ## What completion means
 
-The migration chain remains the single authority for lesson and item text, and now **asserts that authority over every lesson rather than the two that were audited by hand.** The items repo stops claiming to validate content it cannot see, and the manifest carries the provenance that would have told us it was stale.
+The items tree stops being a snapshot of production and becomes a **derived artefact of the chain**, with provenance that shows its age. The chain asserts grounding across all 25 lessons rather than the two that were audited by hand. The items validator checks a relationship that can fail.
 
-It does **not** mean production content is correct. `B-27`'s ledger is still at `0061`, and production's rows carry identifiers and md5s the chain cannot generate (`N-44`). This packet makes the repository's own gate trustworthy; it does not reopen the question of what production contains.
+It does **not** mean production content is correct. `B-27`'s ledger is still at `0061`; production's rows carry md5s the chain cannot generate (`N-44`). This packet makes the **repository** honest about its own content. What production holds remains a separate question — and the 3 ungrounded items, if they turn out to be curriculum gaps, are a **teaching** defect rather than an engineering one.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-30 | Initial packet. Written after the md5 measurement showed the manifest is a frozen production snapshot and the validator compares JSONL to it — circular, so a PASS says nothing about any environment. `B-31`'s premise is inverted: the snapshot derives from the chain, not the reverse. Promotes the chain's existing per-loader assertions to a global post-chain gate, repairs the validator to check a relationship that can break, and sequences snapshot regeneration before PR #12 is judged. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-10-30 | Step 0 run: **decision 2, do not add the assertion yet.** Overturns v1.0's own table — it compared artefacts across checkouts, so "10/10 differ" described two trees, not one. Corrected: `manifest == _src == JSONL` on any checkout; `main` is at the production snapshot, platform PR `#12` is at the loader md5, so `#12` **is** the Tier 1 reconciliation B-31 asked for. Second stop: the global assertion fails on three approved T2 items whose `source_quote` is a field name or outline fragment, not lesson prose — a grounding defect, possibly a curriculum gap. Steps rewritten: merge `#12`, regenerate S09/S10 to chain-final, triage the three items, then add `0099`. Harness note: local chain needs `supabase/ci/auth-stub.sql` for `auth.jwt()`. | masterpod (Strategy & Capital) |
+| v1.0 | 2026-10-30 | Initial packet. Written after the md5 measurement showed the manifest is a frozen production snapshot and the validator compares JSONL to it. Promoted the chain's per-loader assertions to a global gate. Superseded by its own Step 0. | masterpod (Strategy & Capital) |
