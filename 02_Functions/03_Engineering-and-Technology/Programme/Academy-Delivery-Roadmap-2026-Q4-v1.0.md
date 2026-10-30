@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -137,6 +137,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 |---|---|---|---|---|
 | **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-11** | **Embedding model identity.** Tutor vectors in pgvector were produced by one model build; if AWS Ollama serves a different tag or quantisation, queries embed into a different space and retrieval returns plausible nonsense — **not an error** | **high, and silent** | the tutor answers badly, with citations, and nobody notices until a college does | pin `ollama/ollama:0.5.7` + `nomic-embed-text`; assert **768** dimensions in Step 5; compare three real queries' cited lesson IDs across both stacks before cutover |
 | **R-10** | The marketing website is a **sixth repository**, outside the five-repo window and outside this migration | medium | site down if the Fly account stops rather than individual apps | `learn.` moves first (Step 9), website gets its own packet immediately after; a static build to S3 + CloudFront is about $1/mo |
 | **R-8** | Two domains in play: live on `learn.quint.co`, registered `quintt.co.in` | **medium** | a demo link that does not resolve | decide the canonical domain before A3; CNAME the other |
 | **R-9** | ~~Dockerfiles may not exist for every service~~ | — | — | **closed 30 Oct by measurement:** four of six exist (api, frontend, tutor, litellm); embeddings is an upstream image, not a build (N-85); website is out of scope (R-10) |
@@ -173,6 +174,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-10-30 | `BUILD-AWS-010` Step 2 resolved embeddings from source: it is **Ollama serving `nomic-embed-text` on 11434**, not a text-embeddings-inference server, and it is **on the tutor request path** (`tutor.controller.ts:128`). Two consequences: it is a cutover blocker rather than an optional service, and its model identity becomes **R-11** — a version mismatch returns plausible nonsense rather than an error. Also corrected: the container ports are **3000** (api) and **3001** (tutor), and `academy-litellm` builds from `academy-infra/deploy/litellm/`, not from its own repository. |
 | v1.4 | 2026-10-30 | Step 1 of `BUILD-AWS-010` executed. **R-9 closed by measurement** — four of six Dockerfiles exist; embeddings is an upstream image; website is a sixth repository and is deferred as **R-10**. **R-1 numbers corrected:** the chain head is `0099`, not `0100`, and the ledger figure `0061` is unverified this session because production is unreachable from the executing machine. |
 | v1.3 | 2026-10-30 | The vertical is joined to the programme: all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/` now carry a programme-link banner, and [[Vertical-Core-Docs-Linkage-Registry-v1.0]] maps each to its governing document here. The vertical contains three hosting stories — Cloudflare Workers, Fly, and now AWS — and the registry records all three rather than editing the two that are stale. |
 | v1.2 | 2026-10-30 | A3 no longer names Route53. Execution packets written: `BUILD-AWS-010` (Track A) and `BUILD-FE-011` (Track B shell, seed data). |

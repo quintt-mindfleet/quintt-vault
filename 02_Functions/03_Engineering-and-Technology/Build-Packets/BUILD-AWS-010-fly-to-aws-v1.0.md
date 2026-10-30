@@ -2,7 +2,7 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -88,7 +88,7 @@ What the census established, in one table:
 
 ---
 
-## Step 2 — Resolve embeddings from source, then package five services
+## Step 2 — Resolve embeddings from source, then package five services (COMPLETE, 30 October)
 
 **This step needs no Fly access**, deliberately. The ledger said embeddings has a machine and a 5 GB volume and no Dockerfile — which is the signature of `fly deploy --image <upstream>`, an off-the-shelf embedding server with the volume as a model cache. But "almost certainly" is not a container configuration.
 
@@ -217,13 +217,94 @@ git add docker/ && git commit -m "feat(aws): four service Dockerfiles verbatim, 
 
 ---
 
+### 2c — RESULT: embeddings is **Ollama**, and it is on the request path
+
+Resolved from source on 30 October. The guess in v1.1 was half right and half wrong, and the half that was wrong matters.
+
+| Fact | Answer |
+|---|---|
+| Model | **`nomic-embed-text`**, 768-dim |
+| Runtime | **Ollama**, HTTP **`/api/embeddings`** on port **11434** |
+| On the request path | **Yes** — `academy-tutor/src/api/tutor.controller.ts:128` embeds the learner's query *before* vector and keyword retrieval |
+| The 5 GB volume | **Ollama's model cache**, rebuildable with `ollama pull nomic-embed-text`. The retrieval index is in **Supabase pgvector**, so the volume is not the only copy |
+| Host switch | **`OLLAMA_HOST`** only. No `.internal`, no `.fly.dev` anywhere in the tutor source |
+
+**v1.1 assumed a text-embeddings-inference server on 8002. It is Ollama on 11434.** Those are different images, different ports and different health semantics. This is why the step said resolve from source rather than from the inventory.
+
+**This is a cutover blocker, not an optional extra.** The embeddings stanza is therefore *required* before Step 9, and the tutor will not answer without it — it will render a page and return nothing, which is the worst failure mode available during a demo because it looks like a slow answer rather than a broken one.
+
+Final stanza, replacing the placeholder:
+
+```yaml
+  embeddings:
+    image: ollama/ollama:0.5.7        # pin the tag; never :latest in production
+    restart: unless-stopped
+    volumes: [ "embedding-cache:/root/.ollama" ]
+    ports: [ "11434:11434" ]
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list | grep -q nomic-embed-text || exit 1"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+```
+
+And a one-shot model pull, because a cached volume is only warm if the volume survived:
+
+```yaml
+  embeddings-init:
+    image: ollama/ollama:0.5.7
+    depends_on: [ embeddings ]
+    environment: { OLLAMA_HOST: "http://embeddings:11434" }
+    entrypoint: ["/bin/sh", "-c", "ollama pull nomic-embed-text"]
+    restart: "no"
+```
+
+### The two environment values that must not be copied from Fly
+
+**`OLLAMA_HOST` in `tutor.env` must be `http://embeddings:11434`** — the compose service name, resolved on the compose network. A Fly hostname there resolves nowhere on EC2.
+
+**`NOMIC_API_KEY` must be unset in production.** The code supports `nomic-embed-text-v1.5` through Nomic's hosted API when that key is present, and the Master KB records `api.nomic.ai` as globally unreachable from this account. A key inherited from a local `.env` would make the tutor prefer a host it cannot reach — which fails *only at query time*, after login, after the page renders. Leave it out of `tutor.env` deliberately, and say so in a comment.
+
+### The risk this creates, and the check that closes it
+
+**Vectors already stored in pgvector were produced by a specific model build.** If the AWS Ollama serves a different embedding model — a different tag, a re-quantised build, a bumped default — every query embeds into a different space, and retrieval returns *plausible nonsense* rather than an error. Nothing crashes. The tutor answers badly.
+
+**Recorded as risk R-11, and it is the subtlest failure in the whole migration.**
+
+The check runs after Step 5, before the cutover:
+
+```bash
+# the dimension must match what pgvector was built with
+curl -s http://localhost:11434/api/embeddings \
+  -d '{"model":"nomic-embed-text","prompt":"test"}' | jq '.embedding | length'
+# expect 768
+
+# and the retrieval must return what it returns on Fly today:
+# take three real learner queries, run them through the tutor on BOTH stacks,
+# and compare the cited lesson IDs. Same three lessons, or the model is not the same.
+```
+
+**If the dimension differs, stop.** A 768-versus-1024 mismatch is a full re-embedding of the corpus, which is a different project and needs its own decision.
+
+---
+
 ## Step 3 — ECR and CI
 
-Four repositories to start (the fifth, embeddings, is expected to be an upstream image rather than a build — Step 2a decides). One workflow. Images tagged by commit SHA so a rollback is a tag, not a rebuild.
+**Five images from two sources.** That distinction is new in v1.2 and it breaks the v1.1 workflow:
+
+| Image | Source repository | Build context |
+|---|---|---|
+| `academy-api` | academy-api | repo root |
+| `academy-frontend` | academy-frontend | repo root |
+| `academy-tutor` | academy-tutor | repo root |
+| **`academy-litellm`** | **academy-infra** | **`deploy/litellm/`** |
+| `embeddings` | **no build** — `ollama/ollama` from Docker Hub | — |
+
+`academy-litellm` does not live in its own repository. It is a directory inside `academy-infra` with a `Dockerfile` and a `config.yaml`, and the Dockerfile expects that `config.yaml` **as its build context** — start the build from the repository root and the `COPY` fails. v1.1 would have failed exactly there.
 
 ```bash
 cd /path/to/academy-infra
-# five known services; add embeddings once Step 2a names its image
 for s in api frontend tutor litellm; do
   aws ecr create-repository --repository-name "academy-$s" \
     --image-scanning-configuration scanOnPush=true \
@@ -233,7 +314,7 @@ aws ecr describe-repositories --region ap-south-1 \
   --query 'repositories[].repositoryName' --output text
 ```
 
-Lifecycle policy, so six repositories do not quietly accumulate thousands of images:
+Lifecycle policy, so four repositories do not quietly accumulate thousands of images:
 
 ```bash
 cat > /tmp/lifecycle.json <<'JSON'
@@ -247,23 +328,22 @@ for s in api frontend tutor litellm; do
 done
 ```
 
-CI builds on push to `main`, pushes `sha-<short>`, and **does not deploy**:
+CI builds on push to `main` and **does not deploy**. Two jobs, because there are two sources:
 
 ```yaml
-# .github/workflows/aws-image.yml
+# .github/workflows/aws-image.yml  (in academy-infra)
 name: aws-image
 on:
   push: { branches: [main] }
   workflow_dispatch:
 jobs:
-  build:
+  services:
     runs-on: ubuntu-latest
     permissions: { id-token: write, contents: read }
     strategy:
       matrix:
-        # website excluded: out of scope, R-10. embeddings only if Step 2a
-        # proves it is a build target — it is expected to be an upstream image.
-        svc: [api, frontend, tutor, litellm]
+        # api/frontend/tutor are separate repos. litellm is NOT — it is in this repo.
+        svc: [api, frontend, tutor]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -276,16 +356,52 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
       - run: |
           IMG="${{ steps.ecr.outputs.registry }}/academy-${{ matrix.svc }}:sha-${GITHUB_SHA::7}"
-          docker build -f "${{ github.workspace }}/docker/${{ matrix.svc }}/Dockerfile" -t "$IMG" .
+          docker build -t "$IMG" .
+          docker push "$IMG"
+          echo "$IMG"
+
+  litellm:
+    runs-on: ubuntu-latest
+    permissions: { id-token: write, contents: read }
+    steps:
+      - uses: actions/checkout@v4          # academy-infra itself
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_IMAGE_ROLE_ARN }}
+          aws-region: ap-south-1
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - run: |
+          IMG="${{ steps.ecr.outputs.registry }}/academy-litellm:sha-${GITHUB_SHA::7}"
+          # context is deploy/litellm/ — config.yaml must be beside the Dockerfile
+          docker build -t "$IMG" deploy/litellm/
           docker push "$IMG"
           echo "$IMG"
 ```
 
-The checkout points at each service repository while the workflow lives in `academy-infra`. If the token cannot read the other repositories, **stop and report** — do not copy source into `academy-infra` to work around it.
+**Before pushing that workflow, read both litellm files** and confirm what the `COPY` expects:
 
-**Expect:** six images in ECR, all tagged `sha-<7>`. `$1/month`.
+```bash
+cd /path/to/academy-infra
+cat deploy/litellm/Dockerfile
+grep -nE "api_key|secret|password" deploy/litellm/config.yaml | head
+```
+
+**Expect:** the `COPY` names `config.yaml` and nothing else, and `config.yaml` holds **no inline secrets** — commit `1f0ddf8` removed them, and the whole point of that commit was that credentials arrive as environment variables at runtime. If a secret has crept back into that file, **stop**: it would be baked into an image that sits in a registry.
+
+The checkout reads other repositories while the workflow lives in `academy-infra`. If the token cannot, **stop and report** — do not copy source into `academy-infra` to work around it.
+
+**Expect:** four images in ECR, all tagged `sha-<7>`. `~$1/month`. Embeddings needs no image: `ollama/ollama:0.5.7` comes from Docker Hub, pinned by tag.
 
 **Do not add a deploy job.** Deploy is Step 7, deliberately manual, so a cutover is never triggered by a push.
+
+**Commit and push this step:**
+
+```bash
+git add .github/workflows/aws-image.yml
+git commit -m "feat(aws): image pipeline — three service repos plus litellm from deploy/litellm"
+git push
+```
 
 ---
 
@@ -359,13 +475,25 @@ export TAG="sha-<short>"
 docker compose -f docker/compose.aws.yml up -d
 sleep 60
 docker compose -f docker/compose.aws.yml ps
-for p in 8000 3000 8001 4000; do   # add 8002 when embeddings is settled in Step 2a
+for p in 8000 3000 8001 4000 11434; do
   printf "%s: " "$p"; curl -s -o /dev/null -w "%{http_code}\n" "http://localhost:$p/" || echo "no answer"
 done
+
+echo "=== R-11: embedding dimension must be 768 ==="
+curl -s http://localhost:11434/api/embeddings \
+  -d '{"model":"nomic-embed-text","prompt":"test"}' | jq '.embedding | length'
+
+echo "=== and the tutor must answer, not just respond ==="
+curl -s -X POST http://localhost:8001/ask \
+  -H 'content-type: application/json' \
+  -d '{"question":"What does the governance cycle require?"}' | head -c 600; echo
+
 free -h; docker stats --no-stream --format "table {{.Name}}\t{{.MemUsage}}"
 ```
 
-**Expect:** every container `Up`, `api` healthy, total RAM **under 3 GB**, and `curl` answering on all six ports (a 4xx is fine — it means the process is listening; a connection refused is not).
+**Expect:** every container `Up`, `api` healthy, total RAM **under 3 GB**, `curl` answering on all five ports (a 4xx is fine — it means the process is listening; a connection refused is not), the **embedding dimension 768**, and the tutor returning an answer with citations rather than an empty 200.
+
+**A 200 from the tutor with no content is R-11 presenting.** It means embeddings are unreachable or serving a different model. Do not read it as "the tutor works".
 
 **Stop if** total RAM exceeds 5 GB. That means the measurements were wrong and the instance size is wrong, which is a decision, not a workaround.
 
@@ -375,21 +503,65 @@ free -h; docker stats --no-stream --format "table {{.Name}}\t{{.MemUsage}}"
 
 ## Step 6 — ALB, certificate, and the Wix CNAME
 
-The target group health check is what makes a deploy zero-downtime later, so it gets configured once, correctly, here.
+**Corrected in v1.2.** v1.1 created a *single* target group and pointed the default action at the API on 8000. That is wrong: the public surface is the **frontend**, on host port 3000, and the API is a second thing behind it. A single target group would have put the API in front of every learner.
+
+**Two target groups, and the routing is decided from source, not from the inventory.** Step 2b already corrected the container ports — the API listens on **3000** inside its container (`ENV PORT=3000`) and the tutor on **3001** (`EXPOSE 3001`), with host ports preserved for the ALB. So the frontend is also on 3000 on the host, and that is not a collision only because they are different containers on different host ports.
+
+First, what does the frontend actually call, and from where:
+
+```bash
+cd /path/to/academy-frontend
+echo "=== is the API called server-side or from the browser ==="
+grep -rnE "API_URL|API_BASE|api\.|fetch\(" --include="*.ts" --include="*.tsx" src/ app/ 2>/dev/null \
+  | grep -viE "test|spec" | head -20
+echo "=== any same-origin proxy in the build ==="
+grep -rn "rewrites\|proxy\|routeHandler\|/api/" --include="*.ts" --include="*.tsx" . 2>/dev/null \
+  | grep -v node_modules | head -10
+```
+
+**Three outcomes, three different ALB shapes:**
+
+| What you find | ALB shape |
+|---|---|
+| frontend calls the API **server-side only** (SSR) | one public target group, frontend:3000. API stays private on the compose network and needs **no** listener rule at all |
+| frontend calls the API **from the browser** at the same origin | two target groups + a path rule, and CORS becomes same-origin — the cheapest outcome |
+| frontend calls the API at a **different hostname** | two target groups, a second certificate, and a second Wix CNAME. Say so before building it |
 
 ```bash
 aws elbv2 create-load-balancer --name academy-alb --type application \
   --subnets <SUBNET_A> <SUBNET_B> --security-groups <ALB_SG_ID> \
   --region ap-south-1
 
+# the public surface
+aws elbv2 create-target-group --name academy-frontend-tg --protocol HTTP --port 3000 \
+  --vpc-id <VPC_ID> --target-type instance --region ap-south-1 \
+  --health-check-path / --health-check-interval-seconds 15 \
+  --health-check-timeout-seconds 5 --healthy-threshold-count 2 \
+  --unhealthy-threshold-count 3
+
+# the API, if the frontend reaches it through the browser
 aws elbv2 create-target-group --name academy-api-tg --protocol HTTP --port 8000 \
   --vpc-id <VPC_ID> --target-type instance --region ap-south-1 \
   --health-check-path /health --health-check-interval-seconds 15 \
   --health-check-timeout-seconds 5 --healthy-threshold-count 2 \
   --unhealthy-threshold-count 3
 
-aws elbv2 register-targets --target-group-arn <TG_ARN> --targets Id=<INSTANCE_ID> --region ap-south-1
+aws elbv2 register-targets --target-group-arn <FRONTEND_TG_ARN> --targets Id=<INSTANCE_ID> --region ap-south-1
+aws elbv2 register-targets --target-group-arn <API_TG_ARN> --targets Id=<INSTANCE_ID> --region ap-south-1
 ```
+
+The health check on the frontend targets `/`, not `/health` — the frontend bundle is minimal and unlikely to expose one. **Verify it returns 200 from the instance before trusting it**; a target group whose health check 404s will cycle the instance out of service and produce a working stack that the ALB refuses to route to.
+
+The instance security group needs **both** ports open to the ALB security group, and neither to the world:
+
+```bash
+aws ec2 authorize-security-group-ingress --group-name academy-instance \
+  --protocol tcp --port 3000 --source-group <ALB_SG_ID> --region ap-south-1
+aws ec2 authorize-security-group-ingress --group-name academy-instance \
+  --protocol tcp --port 8000 --source-group <ALB_SG_ID> --region ap-south-1
+```
+
+
 
 Certificate. **DNS validation, and the validation record is created in Wix, not Route53:**
 
@@ -418,9 +590,16 @@ aws elbv2 create-listener --load-balancer-arn <ALB_ARN> --protocol HTTP --port 8
   --default-actions Type=redirect,RedirectConfig='{Protocol=HTTPS,Port=443,StatusCode=HTTP_301}' \
   --region ap-south-1
 
+# default action goes to the FRONTEND, not the API
 aws elbv2 create-listener --load-balancer-arn <ALB_ARN> --protocol HTTPS --port 443 \
-  --certificates CertificateArn=<CERT_ARN> --default-actions Type=forward,TargetGroupArn=<TG_ARN> \
+  --certificates CertificateArn=<CERT_ARN> \
+  --default-actions Type=forward,TargetGroupArn=<FRONTEND_TG_ARN> \
   --region ap-south-1
+
+# only if the browser calls the API directly (outcome 2 or 3 above):
+aws elbv2 create-rule --listener-arn <HTTPS_LISTENER_ARN> --priority 10 \
+  --conditions Field=path-pattern,Values='/api/*' \
+  --actions Type=forward,TargetGroupArn=<API_TG_ARN> --region ap-south-1
 
 aws elbv2 describe-load-balancers --names academy-alb --region ap-south-1 \
   --query 'LoadBalancers[0].DNSName' --output text
@@ -428,7 +607,9 @@ aws elbv2 describe-load-balancers --names academy-alb --region ap-south-1 \
 
 **Do not add the `learn` CNAME yet.** That is Step 8. Adding it now points a live subdomain at an unproven stack.
 
-**Expect:** ALB `active`, certificate `ISSUED`, target `healthy`. ~\$21/month (fixed charge plus minimal LCU).
+**Expect:** ALB `active`, certificate `ISSUED`, frontend target `healthy`, and — before the CNAME exists — `curl -H 'Host: learn.quintt.co.in' http://<alb-dns>/` returning the frontend's HTML rather than a 502. ~\$21/month (fixed charge plus minimal LCU).
+
+**Still open, and it must be closed before this step runs:** the certificate name. `learn.quint.co` is live today and `quintt.co.in` is registered (**R-8**). An ACM certificate must be requested for the name that will actually serve, and it can only be DNS-validated for a zone we control — which is `quintt.co.in`, at Wix. If the decision is `quint.co`, validation needs access to a zone nobody has yet confirmed we own.
 
 ---
 
@@ -585,7 +766,7 @@ fly apps list
 # one at a time, lowest risk first
 # website is NOT destroyed here — its own packet owns it (R-10)
 ```
-then `academy-embeddings`, `academy-litellm`, `academy-tutor`, `academy-frontend`, `academy-api` last.
+then `academy-embeddings` (it is Ollama — confirm the AWS stack answers a tutor query **after** it is gone, because it never should have been the only source), `academy-litellm`, `academy-tutor`, `academy-frontend`, and `academy-api` last.
 
 **Expect the Fly bill to stop accruing.** Confirm the next invoice drops. The current one is \$10–15/day and it has never been diagnosed — that unexplained gap is the strongest argument for leaving.
 
