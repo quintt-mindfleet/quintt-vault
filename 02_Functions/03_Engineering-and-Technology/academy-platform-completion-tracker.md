@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.44
+version: v1.45
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -379,6 +379,9 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-76 | C5: reconcile the production migration ledger (0061 to chain head) | ENG | Engineering | OPEN | **Gate on every real deploy.** The chain builds from zero since 30 Oct; the production ledger was never reconciled. Hosting choice does not change this. |
 | N-77 | **Apply the official Quintuple palette** — Platinum 50 ground, Amethyst 500 primary, Topaz 500 action, Verdant/Crimson/blue as state | ENG | Engineering | OPEN | Measured against WCAG: **Topaz 500 `#e6a520` is 2.15:1 on light ground** — fails even the 3:1 UI threshold, so it is a fill colour only and never text or an icon. Gold fills take dark text (6.34:1). Verdant cannot carry white text; Crimson must **only** carry white text (2.98 with dark). Darker steps for Amethyst/Verdant/Crimson already exist in `Design-System.md` v0.3 as `#7A3F91`/`#2E6B46`/`#8B1E1E` and all clear AA; there is no usable darker Topaz, which confirms gold as accent-and-fill. Mapping in [[AI-Governance-Experience-v1.0]]. |
 | N-78 | `Design-System.md` v0.3 is missing the brand primary and the signal colour | ENG | Engineering | OPEN | `#9B6FC4` (Royal Amethyst 500) and `#3B82F6` (signal blue) appear nowhere in the document, though the other five palette values and their darker steps do. **The vertical is read-only per `AGENTS.md`**, so the correction is specified in [[AI-Governance-Experience-v1.0]] and lands as a frontend token change, not a vertical-doc edit. |
+| N-79 | Execute **`BUILD-AWS-010`** — Fly to AWS, nine steps, `academy-infra` | ENG | Founder | READY | Written 30 Oct. Steps 1–8 are safe while R-1 is open because lift-and-shift deploys no new code; the cutover step is where that stops being true. Step 1 verifies the Dockerfiles (R-9) rather than assuming them, and the packet closes with the nine properties from the roadmap. |
+| N-80 | Execute **`BUILD-FE-011`** — palette and the six dashboard defects, seven steps, `academy-frontend` | ENG | Founder | READY | Runs after `BUILD-AWS-010` in schedule but not in mechanism. Takes B0 and B1 — tokens, watermark layering (D-1), the viewport (D-2), locked state (D-3), identity card (D-4), progress (D-5), learner navigation (D-6). Leaves D-7 for B4, because removing a watermark does not put a governance diagram on the dashboard. |
+| N-81 | `BUILD-FE-011` will land `#9b6fc4` and `#3b82f6` as frontend tokens, not as an edit to `Design-System.md` | ENG | Engineering | DECIDED | The vertical is read-only per `AGENTS.md`. The design system therefore stays incomplete relative to the official palette by two values, and the vault records that gap here rather than resolving it by editing a document it is not allowed to edit. |
 
 ## O. Audit findings (continued)
 
@@ -534,6 +537,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.45: Execution packets written: `BUILD-AWS-010` (nine steps, infra) and `BUILD-FE-011` (seven steps, frontend); N-79, N-80 and N-81 added. Index v1.12. |
 | 2026-10-30 | v1.44: Three inputs resolved — DNS at Wix (Route53 out of the architecture), region `ap-south-1` Mumbai, Dockerfiles to be verified in A1. Official palette measured for WCAG: Topaz 500 fails even the 3:1 UI threshold on light ground and is a fill-only colour. N-63 and N-64 updated; N-77 (palette application) and N-78 (design system missing the brand primary) added. |
 | 2026-10-30 | v1.43: Added §N Delivery programme — the AWS migration (N-63…N-68), the AI Governance experience work (N-69…N-73), deferred features (N-74, N-75) and the ledger gate (N-76). Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]; hosting design in [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]; experience plan in [[AI-Governance-Experience-v1.0]]. |
 | 2026-10-30 | v1.42: `0099` merged `8f16ce8` (PR #16). Chain 97 migrations; item binding asserted over all 25 lessons with zero exceptions; `bad_items=0`, `empty_lessons=0`. N-53 closed. N-43 widened to the platform rebuild. **BUILD-CONTENT-008 complete.** |
