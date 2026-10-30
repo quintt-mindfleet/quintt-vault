@@ -1,8 +1,8 @@
 ---
 title: "BUILD-CONTENT-008 — reconcile the snapshot to the chain, then gate it"
 type: sop
-status: living
-version: v1.5
+status: complete
+version: v1.7
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -387,6 +387,64 @@ echo "rebuild with 0099 present; expect the NOTICE and a clean apply"
 
 ---
 
+## Step 4d — Landing order, and the check that was wrong
+
+`0099` refuses to build against a `main` that still holds the collapsed quotes — correctly. Two authoring branches have to reach `main` first: the quote fix (`fix/t2-ungrounded-quotes`, `8286853`) and the S09/S10 regeneration (platform PR #14).
+
+### The check this packet got wrong (v1.6)
+
+Step 1 used:
+
+```bash
+BRANCH="origin/feat/items-tier1-reconcile"   # or any branch under test
+git diff --name-only "origin/main...$BRANCH" | grep -c "^supabase/migrations/"
+```
+
+and treated `0` as "carries no migrations". **That conflates two different things:**
+
+- **adding** a migration — a new file in `supabase/migrations/` — which changes the chain length and what deploys
+- **editing** an existing migration — which changes neither, but does change what the chain produces
+
+The quote fix **edits** `0092`. Counted by that check it prints `1`, and the instruction "both must print 0" then blocks a change the packet itself prescribed. The check was imported from Step 1's context (where PR #12 genuinely added nothing) and reused without asking whether the question was the same.
+
+**The right check asks for the change type, not the directory:**
+
+```bash
+cd /path/to/academy-platform
+git fetch --all --prune --quiet
+for b in fix/t2-ungrounded-quotes chore/regenerate-s09-s10-from-chain; do
+  echo "=== $b"
+  git diff --name-status "origin/main...origin/$b" -- supabase/migrations/ || echo "  no migration changes"
+done
+```
+
+- `A` — **added**. This changes the chain. Requires the fix-site gate: is the file released? If added after `0061` it is unreleased, so it is ordinary work; if it renumbers or reorders released files, stop.
+- `M` — **modified**. Changes what the chain produces without changing its length. Safe **only if the file is unreleased.**
+- nothing — authoring data only.
+
+**The real gate is not "does it touch `supabase/migrations/`". It is "is the file it touches already applied in production."** `B-27` puts the ledger at `0061`; `0092` is far above it, so editing `0092` is the same class of act as editing `0083` was in `BUILD-CI-005` — ordinary work on unreleased code.
+
+That is exactly what Step 4a prescribed: *"Both files must carry the same value"* — the loader **and** the JSONL. A JSONL-only split would have left the chain holding the old quotes and `0099` unreachable.
+
+### 4d-0 — Verify a PR is mergeable for the right reason
+
+```bash
+cd /path/to/academy-platform
+gh pr list --state open --json number,title,headRefName,mergeStateStatus,statusCheckRollup \
+  -q '.[] | "#\(.number) \(.mergeStateStatus) \(.headRefName) — \(.title)"'
+```
+
+`UNSTABLE` with a **pending** check is not a failure; wait for it to finish. `UNSTABLE` with a **failing** check is. Read `statusCheckRollup`, do not infer from the word.
+
+```bash
+cd /path/to/academy-platform
+gh pr checks 15 2>&1 | head -10
+```
+
+Merge only on green or on a recorded, explicit exception. Never on a pending check.
+
+---
+
 ## Step 5 — Repair the validator so it can fail (rewritten in v1.5)
 
 `validate-items.ts:91` is `s.replace(/\s+/g, ' ').trim()`, applied to both sides of every comparison. It is why the gate is green on all three raw mismatches. It absorbs legitimately insignificant whitespace, and **significant whitespace too, with no signal**.
@@ -474,10 +532,39 @@ The items tree stops being a snapshot of production and becomes a **derived arte
 
 It does **not** mean production content is correct. `B-27`'s ledger is still at `0061`; production's rows carry md5s the chain cannot generate (`N-44`). This packet makes the **repository** honest about its own content. What production holds remains a separate question — and the 3 ungrounded items, if they turn out to be curriculum gaps, are a **teaching** defect rather than an engineering one.
 
+## Outcome
+
+**Complete, 30 Oct.** The chain asserts its own content, and the items tree derives from it.
+
+| Step | Result |
+|---|---|
+| 1 | platform PR #12 merged `5beabcd` — 0 migrations, T1 `_src` to loader parity |
+| 2 | S09/S10 regenerated to chain-final, `_meta` provenance (`92b33b0`) |
+| 3 | three ungrounded items diagnosed as **whitespace**, not curriculum |
+| 4a | three quotes restored in the loader **and** the JSONL (`8286853`) |
+| 4b | chain rebuilt from zero — `bad = 0`, was 3 |
+| 4d | quote fix and S09/S10 regen merged (`80c69e5`, `1c96ab5`) |
+| 4c | `0099_global_item_binding.sql` merged `8f16ce8` — PR #16 |
+| — | fresh chain **97 migrations**, `bad_items = 0`, `empty_lessons = 0`, `total_lessons = 25` |
+
+`0099` carries **no exceptions**. It is the first assertion covering Tier 2, and all three failures were in Tier 2.
+
+### What is not done, and should not be read as done
+
+1. **The JSONL validator is still circular** (`N-60`). It compares the snapshot to the manifest and normalises whitespace on both sides, so it cannot detect this class on its own. The chain can. Step 5 of this packet is the repair, and it is still owed.
+2. **The notice gap is wider than recorded** (`N-43`): the platform's local rebuild discards NOTICEs too. `0099`'s success message was invisible until the DO block was re-run through `psql`. Both chains narrate into a void.
+3. **Production is unchanged.** B-27's ledger is still at `0061`; a deploy would apply ~37 migrations including `0099` at once (`N-47`).
+
+### The lesson, in one line
+
+Every defect in this packet came from **a claim nobody had executed**: the gate that agreed with its own snapshot, the assertion that was never written, the invariant stated in a comment. The chain is the only artefact here that fails when it is wrong.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-10-30 | **Complete.** `0099` merged `8f16ce8` (PR #16): chain 97 migrations, item binding asserted over 25 lessons, no exceptions, `bad_items=0`. Adds an Outcome section recording what done means and the three things it does not: the JSONL validator is still circular, the notice gap covers both repositories, production is unchanged. |
+| v1.6 | 2026-10-30 | Adds Step 4d. The landing-order check from Step 1 (`grep -c "^supabase/migrations/"`) was reused for the quote fix and produced the wrong verdict: it counts an **edit** to an unreleased migration the same as **adding** one. The quote fix edits `0092`, which Step 4a prescribed — the loader is the authority, so a JSONL-only change leaves the chain holding the old quotes and `0099` unreachable. The gate is not "touches migrations" but "is the touched file already applied in production" (B-27: ledger at `0061`). Also records that `UNSTABLE` with a pending check is not a failure. |
 | v1.5 | 2026-10-30 | Step 3b run: **the extractor does not exist** — `ba41804` added `_src` and the JSONL with no generator, and both loader compilers copy `source_quote` verbatim. The normalisation is `validate-items.ts:91` `norm()`, a **read-side comparator**, which is exactly why the JSONL gate is green on all three raw mismatches. `N-60` rewritten: a lossy comparator, not a lossy generator. Patching is therefore correct, and Step 5 replaces "make it exact" with a two-tier check — normalised for tolerance, exact for grounding. |
 | v1.4 | 2026-10-30 | Step 3 run: **all three are whitespace, not a curriculum gap.** S01 quotes collapse 3 and 13 spaces to 1; S06 joins two wrapped table rows. So `0099` can be a **hard assertion with zero exceptions.** Adds the systemic finding: a normalisation step in the quote extractor is lossy, so hand-fixing three strings will be re-broken at the next authoring pass; Step 3b locates it. Corrects `N-58` file: the items load from `0092`, not `0096`/`0097`. |
 | v1.3 | 2026-10-30 | The v1.2 sweep was run and **failed as an instrument**: bag-of-words overlap scored 1.0 for all 375 items including the three provably ungrounded ones, because any long lesson shares the vocabulary. A measure that returns the same value for known-good and known-bad inputs is not a measure, and three labelled negatives were available to test it against beforehand. The exact substring test had already answered the question in Step 0: **3 of 375.** Step 3 reverts to triage, adds the rule that a Tier 2 quote fix must land in loaders `0096`/`0097` (the JSONL is derived), and requires reading the supporting passage rather than scoring. |
