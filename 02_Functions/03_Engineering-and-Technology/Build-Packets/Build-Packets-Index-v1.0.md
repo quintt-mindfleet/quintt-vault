@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.10
+version: v1.11
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -17,6 +17,9 @@ related:
   - "[[BUILD-CI-006-migration-chain-reproducible-v1.0]]"
   - "[[RECON-BR-007-content-authority-pr-12-v1.0]]"
   - "[[BUILD-CONTENT-008-chain-is-truth-v1.0]]"
+  - "[[Academy-Delivery-Roadmap-2026-Q4-v1.0]]"
+  - "[[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]"
+  - "[[AI-Governance-Experience-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
 ---
@@ -86,3 +89,4 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.11 | 2026-10-30 | Reconciliation is closed; the programme plan supersedes it. Points at the delivery roadmap (AWS migration + AI Governance experience), the hosting ADR, and the experience plan. Packets remain the execution layer for those tracks. | masterpod (Strategy & Capital) |
