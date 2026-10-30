@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.51
+version: v1.52
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -404,6 +404,10 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-101 | **Frontend `VITE_*` are build-time and the publish workflow passes none** | ENG | Engineering | FIXED | `VITE_*` are inlined at build, not read at runtime. The 3c workflow ran `docker build ... .` with no args, so the image bakes `undefined` for its API and Supabase endpoints — it starts, serves HTML, passes a health check on `/`, and every browser request goes nowhere. **The failure mode that looks like a successful deployment.** Step 3h adds `--build-arg` for each name in `[build.args]` and a local build that greps the served output for a real hostname. |
 | N-102 | **API `/health` reports `unknown` for its own version** | ENG | Engineering | FIXED | `GIT_SHA` was injected by the Fly platform and nothing injects it on AWS, so the one field that answers *"is the thing serving traffic the thing I just built"* was blank. Step 3h passes it as a build arg. `FLY_REGION` has no AWS equivalent and falls back to `unknown` — acceptable, but it is now a decision rather than an inheritance. |
 | N-103 | **`MOCK_RETRIEVAL` and `TUTOR_ALLOW_MOCK` must be absent, not false** | ENG | Engineering | DECIDED | They let the tutor answer without retrieval. Left on, it produces fluent, plausible, uncited governance answers — and a college cannot tell the difference, because that is what a good mock looks like. **A mocked answer presented as governed output is worse than a broken page**, and it is the only mistake in this migration that damages the brand rather than the uptime. Step 5 asserts absence. |
+| N-104 | **`VITE_API_URL` is build-time — the domain decision now blocks the frontend build** | ENG | Founder | BLOCKED | Proven by building it twice: with no args the bundle carries `undefined`, `localhost` and the literal string `VITE_SUPABASE_URL`; with `[build.args]` it carries real hosts — and the API host it carries today is `quintt-academy-academy-api.fly.dev`. The workflow now reads `vars.VITE_API_URL`, which is **baked at build and cannot change at runtime**, so **R-8 (`learn.quint.co` vs `learn.quintt.co.in`) is now a build blocker**, not a cutover-day question. **Bake `https://learn.quintt.co.in`, never the ALB DNS name** — that name is generated, changes if the load balancer is recreated, and must never appear inside an artefact. |
+| N-105 | The `3h` build-arg list was **wrong in the packet** — read from the file, not from a grep | ENG | Engineering | FIXED | `[build.args]` declares `VITE_API_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_TUTOR_ENABLED`. **`VITE_ORG_MOCK_ENABLED` is not in it** — it is code-read and defaults off. The packet listed four invented names. The workflow now mirrors the file. |
+| N-106 | The bundle path in the packet was **wrong**: `node:22-slim`, bundle at `/app/dist/client` | ENG | Engineering | FIXED | The packet grepped `/usr/share/nginx/html`, which does not exist in this image and returned **nothing** — and an empty grep reads as "bundle clean". Same silent-empty-output class as the zsh glob and the bag-of-words sweep. **Fourth instrument defect this session.** |
+| N-107 | Provenance at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry | ENG | Founder | OPEN | Seven of the 22 are **refused rather than sourced**: `RAZORPAY_*` (three), `TROPHY_API_KEY`, `CERTIFICATE_BUCKET_URL`, `FOUNDER_ALERT_WEBHOOK_URL`, `LITELLM_API_KEY`. Razorpay must be **absent** — a payment gateway on a demo tenant with 2-free-lesson gating is a way to charge a college by accident. Each refusal is recorded with a reason, because a blank cell is how a refusal becomes a surprise. New Step 3j groups the remainder into four methods with owners. |
 
 ## O. Audit findings (continued)
 
@@ -559,6 +563,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.52: Step 3h proven by double build. Frontend build-args corrected from the file (N-105), bundle path corrected to `/app/dist/client` (N-106). `VITE_API_URL` is build-time, so R-8 now blocks the frontend image (N-104). Provenance 39/22/0 and Step 3j added (N-107). |
 | 2026-10-30 | v1.51: Step 3g executed — 56 parameters, no `[env]` blocks anywhere, 15 of unknown provenance. Step 3h fixes two silent workflow defects (frontend build args, api GIT_SHA). Step 3i decides the api pipeline question. N-99 to N-103. |
 | 2026-10-30 | v1.50: Step 3-prep complete — four OIDC workflows pushed (N-96). New Step 3g builds the environment matrix without AWS (N-97); R-14 records that Fly-only secrets are unrecorded until the CLI is authenticated (N-98). |
 | 2026-10-30 | v1.49: Step 3 blocked on missing AWS credentials. N-92 (services under `quintt-ai`, not `quintt-mindfleet`), N-93 (no CLI, no credentials), N-94 (per-repo workflows + OIDC, no PAT), N-95 (litellm floating base image). Packet v1.3 adds a Step 0 preflight. |

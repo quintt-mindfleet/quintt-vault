@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.18
+version: v1.19
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -106,6 +106,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.19 | 2026-10-30 | `BUILD-AWS-010` v1.6. Step 3h proven by building the frontend twice: no args bakes `undefined` and `localhost`; correct args bake real hosts — including the **Fly-era** API hostname. Two packet errors corrected from the file rather than the grep (`[build.args]` contents, bundle path). **R-8 escalated to a build blocker** because `VITE_API_URL` is inlined at build. New Step 3j handles the 22 `BLOCKED` parameters — including the seven that should be refused rather than sourced. |
 | v1.18 | 2026-10-30 | `BUILD-AWS-010` v1.5. Step 3g executed: **56 parameters, no `[env]` blocks in any `fly.toml`, 15 of unknown provenance** — R-14 escalated to critical, and `fly secrets list` is confirmed to close *what exists* but never *what it is*. Step 3h fixes two silent defects: frontend `VITE_*` never passed at build (an image that deploys and reaches nothing), and `GIT_SHA` never passed (a `/health` that reports `unknown`). Step 3i decides the api pipeline question in favour of hand-building over admin-merging a failed check. |
 | v1.17 | 2026-10-30 | `BUILD-AWS-010` v1.4 — Step 3-prep complete (four OIDC workflows, no PAT), and a new **Step 3g** that does the highest-risk remaining work while credentials are outstanding: the environment matrix. R-14 records the gap it cannot close without `fly secrets list`. |
 | v1.16 | 2026-10-30 | `BUILD-AWS-010` v1.3. Step 3 stopped on missing AWS credentials (R-12) and on the discovery that **services live under `quintt-ai`** (R-13). Adds a **Step 0 preflight** to every packet from here: a single command that reports missing tooling before a step can mistake absence for success. Also retires the `|| echo "exists"` idiom — a guard that cannot fail is not a guard. |
