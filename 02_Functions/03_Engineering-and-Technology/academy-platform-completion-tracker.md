@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.52
+version: v1.53
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -408,6 +408,9 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-105 | The `3h` build-arg list was **wrong in the packet** — read from the file, not from a grep | ENG | Engineering | FIXED | `[build.args]` declares `VITE_API_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_TUTOR_ENABLED`. **`VITE_ORG_MOCK_ENABLED` is not in it** — it is code-read and defaults off. The packet listed four invented names. The workflow now mirrors the file. |
 | N-106 | The bundle path in the packet was **wrong**: `node:22-slim`, bundle at `/app/dist/client` | ENG | Engineering | FIXED | The packet grepped `/usr/share/nginx/html`, which does not exist in this image and returned **nothing** — and an empty grep reads as "bundle clean". Same silent-empty-output class as the zsh glob and the bag-of-words sweep. **Fourth instrument defect this session.** |
 | N-107 | Provenance at **39 PENDING / 22 BLOCKED / 0 SET** — the critical path is now data entry | ENG | Founder | OPEN | Seven of the 22 are **refused rather than sourced**: `RAZORPAY_*` (three), `TROPHY_API_KEY`, `CERTIFICATE_BUCKET_URL`, `FOUNDER_ALERT_WEBHOOK_URL`, `LITELLM_API_KEY`. Razorpay must be **absent** — a payment gateway on a demo tenant with 2-free-lesson gating is a way to charge a college by accident. Each refusal is recorded with a reason, because a blank cell is how a refusal becomes a surprise. New Step 3j groups the remainder into four methods with owners. |
+| N-108 | **Provenance triage complete — 49 PENDING / 7 REFUSED / 5 BLOCKED / 0 SET** | ENG | Founder | DONE | Commit `573a868`. Six rows promoted out of BLOCKED by reading the code rather than guessing: KMS keys from `KmsService.ts`, release identifiers from `capacity.ts`, frontend runtime Supabase from the same project, `LITELLM_MASTER_KEY` and `VITE_ORG_MOCK_ENABLED` from config and a code default. Seven refused with reasons. **The table is now a plan rather than a list of unknowns.** |
+| N-109 | **`BEDROCK_MANTLE_API_KEY` has no recorded provenance — R-17, and it is the sharpest blocker in the programme** | ENG | Founder | BLOCKED | `deploy/litellm/config.yaml` routes **every inference call** through Bedrock Mantle, and this is the credential that authenticates it. Named as `os.environ/`, no dashboard note, no runbook, no second reference. **Without it the migration succeeds and the product does not work**: every container up, every health check green, learner logs in, tutor has no model. Not a degraded experience — a very convincing empty shell. `fly secrets` cannot recover it; that command returns names and digests, never values. Step 5 now has a named stop and a direct test. |
+| N-110 | `REDIS_URL` is **not** a risk — optional client with in-memory fallback, no Redis service in infra | ENG | Engineering | DECIDED | The Fly deployment was almost certainly already running the fallback, and AWS does the same by leaving the variable unset. Correct on one instance. **Becomes wrong the day a second instance exists**, because the fallback is per-process and the two would stop sharing state. Recorded, not solved. |
 
 ## O. Audit findings (continued)
 
@@ -563,6 +566,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.53: Provenance triage complete (N-108). **R-17 / N-109: BEDROCK_MANTLE_API_KEY has no recorded source and gates the tutor** — the sharpest blocker in the programme. REDIS_URL downgraded to a non-issue (N-110). Track A exhausted without Founder input; programme moves to Track B. |
 | 2026-10-30 | v1.52: Step 3h proven by double build. Frontend build-args corrected from the file (N-105), bundle path corrected to `/app/dist/client` (N-106). `VITE_API_URL` is build-time, so R-8 now blocks the frontend image (N-104). Provenance 39/22/0 and Step 3j added (N-107). |
 | 2026-10-30 | v1.51: Step 3g executed — 56 parameters, no `[env]` blocks anywhere, 15 of unknown provenance. Step 3h fixes two silent workflow defects (frontend build args, api GIT_SHA). Step 3i decides the api pipeline question. N-99 to N-103. |
 | 2026-10-30 | v1.50: Step 3-prep complete — four OIDC workflows pushed (N-96). New Step 3g builds the environment matrix without AWS (N-97); R-14 records that Fly-only secrets are unrecorded until the CLI is authenticated (N-98). |

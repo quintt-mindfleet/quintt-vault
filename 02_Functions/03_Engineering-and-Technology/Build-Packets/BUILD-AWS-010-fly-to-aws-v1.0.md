@@ -2,7 +2,7 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.6
+version: v1.7
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -647,7 +647,7 @@ That means the packet's Step 4 premise — "pull the SSM parameters into `/opt/a
 
 **The 15 with no recorded source:** `KMS_PRIVATE_KEY_ARN`, `KMS_PUBLIC_KEY_ARN`, `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY`, `REDIS_URL`, `RELEASE_VERSION`, `RELEASE_SHA`, `FRONTEND_RELEASE_VERSION`, `FRONTEND_RELEASE_SHA`, `API_VM_CLASS`, frontend runtime `SUPABASE_URL` and `SUPABASE_ANON_KEY`, frontend build-time `VITE_ORG_MOCK_ENABLED`, and litellm `BEDROCK_MANTLE_API_KEY` and `LITELLM_MASTER_KEY` — the last two named in `config.yaml`, values unverified.
 
-**`REDIS_URL` is the one to look at first.** If a Redis dependency exists and is not provisioned on the instance, something at runtime degrades or fails, and it will do so under load rather than at boot.
+**`REDIS_URL` — corrected 30 Oct. It is not a risk.** Resolved from source: the client is an *optional* `ioredis` connection with an **in-memory fallback**, and there is no Redis service declared anywhere in infra. So the Fly deployment was almost certainly running the fallback, and the AWS stack does exactly the same thing by leaving the variable unset. **On one instance that is correct.** It becomes wrong the day a second instance exists, because the fallback is per-process and the two would stop sharing state — noted in the roadmap rather than solved here.
 
 **Elevated to R-14, severity critical.** Not "a few variables may be missing" — *fifty-six parameters, fifteen of unknown provenance, and no free way to read any of them back.*
 
@@ -856,6 +856,69 @@ Then, per row: set `method`, set `owner`, move to `PENDING` or `REFUSED`. **Do n
 
 ---
 
+### 3j — RESULT, 30 October: the table is clear, and one row is now the sharpest blocker in the programme
+
+Commit `573a868`.
+
+| Status | Count |
+|---|---|
+| `PENDING` | **49** |
+| `REFUSED` | **7** |
+| `BLOCKED` | **5** |
+| `SET` | 0 |
+
+By method: 10 `supabase-dashboard`, 2 `aws-console`, 9 `git rev-parse`/`openssl rand`, 28 `decided-not-discovered`.
+
+**Six rows were promoted out of `BLOCKED` by reading the code**, which is the right way to resolve them:
+
+| Parameter | Real source |
+|---|---|
+| `KMS_PRIVATE_KEY_ARN`, `KMS_PUBLIC_KEY_ARN` | `academy-api/src/services/KmsService.ts` → AWS KMS console |
+| `RELEASE_VERSION`, `RELEASE_SHA`, `FRONTEND_RELEASE_*` | `academy-api/src/routes/admin/capacity.ts` → git |
+| frontend runtime `SUPABASE_URL`, `SUPABASE_ANON_KEY` | same Supabase project as the build-time values |
+| `LITELLM_MASTER_KEY` | `deploy/litellm/config.yaml` → generated |
+| `VITE_ORG_MOCK_ENABLED` | `academy-frontend/src/lib/orgs/mock.ts` → code default `false` |
+
+### The five that remain, and what each one actually is
+
+| Parameter | Verdict | Why |
+|---|---|---|
+| `REDIS_URL` | **drop it** | optional client, in-memory fallback, no Redis service in infra. Correct on one instance |
+| `LANGFUSE_PUBLIC_KEY`, `LANGFUSE_SECRET_KEY` | **omit for the demo** | observability, not learner-facing. CloudWatch covers Step 8. Revisit when Langfuse is worth paying for |
+| `API_VM_CLASS` | **decide it: `t4g.large`** | it is a *policy* value that describes the box it is running on. `decided-not-discovered`, not blocked |
+| **`BEDROCK_MANTLE_API_KEY`** | **STOP — this is the one** | see below |
+
+### `BEDROCK_MANTLE_API_KEY` is the sharpest blocker in the programme
+
+Read what it is. `deploy/litellm/config.yaml` routes every inference call through **Bedrock Mantle**, and this is the credential that authenticates it. It appears in `config.yaml` as `os.environ/BEDROCK_MANTLE_API_KEY`, it has no recorded provenance, and there is no dashboard note, no runbook and no second reference anywhere.
+
+**Without it the migration succeeds and the product does not work.** Every container comes up, every health check passes, the frontend loads, a learner logs in, opens a lesson — and the tutor has no model to call. That is not a degraded experience. It is a demo where the product's central feature does not respond.
+
+**It is not in the same class as the other four.** Those are omissions with a safe default. This one is the difference between a working product and a very convincing empty shell.
+
+**Three ways it resolves, in order of preference:**
+
+1. **AWS console, if the key is an AWS-issued credential.** It is named for a Bedrock endpoint, so there is a reasonable chance it can be **re-issued** from the account rather than recovered. Requires credentials — the same wall as everything else.
+2. **`fly secrets` cannot help.** Fly returns names and digests, never values. Even with a token, this one cannot be read back.
+3. **Regenerate against the live service.** GLM/Nova inference is reachable through a Bedrock-compatible endpoint; a new key is a configuration change, not a code change — `config.yaml` reads the environment.
+
+**Escalated to R-17, and it must be settled before Step 5, not before Step 9.** Step 5's proof is "the tutor returns an answer with citations" — which cannot pass without this key. So the check belongs in Step 5 with a named stop, which is where it now is.
+
+### What this changes about the plan
+
+**Track A is now blocked on the Founder for four things, and only one of them is a task:**
+
+| Blocker | Type | Cost |
+|---|---|---|
+| canonical domain (`learn.quint.co` vs `learn.quintt.co.in`) | **decision** | one word |
+| AWS CLI + credentials | task | an hour |
+| `fly auth login` | task | a minute |
+| **`BEDROCK_MANTLE_API_KEY` provenance** | **decision + credential** | unknown — and it gates the tutor |
+
+Everything that can be done without those four is done. Steps 0, 1, 2, 3, 3g, 3h, 3i, 3j are complete. **The next executable step in Track A is Step 4, and it needs credentials.** So the programme moves to Track B, which needs none.
+
+---
+
 ## Step 4 — The instance
 
 `t4g.large`, 8 GB, `ap-south-1`. Graviton because it is materially cheaper at the same memory, and every service here is a multi-arch image or has a multi-arch base.
@@ -965,6 +1028,17 @@ free -h; docker stats --no-stream --format "table {{.Name}}\t{{.MemUsage}}"
 **A 200 from the tutor with no content is R-11 presenting.** It means embeddings are unreachable or serving a different model. Do not read it as "the tutor works".
 
 **Stop if** total RAM exceeds 5 GB. That means the measurements were wrong and the instance size is wrong, which is a decision, not a workaround.
+
+**Stop if the tutor has no model.** The single question Step 5 cannot answer without trying is whether `BEDROCK_MANTLE_API_KEY` is a live credential. Test it directly, before the prose checks:
+
+```bash
+docker compose -f docker/compose.aws.yml exec litellm printenv | grep -c BEDROCK_MANTLE_API_KEY || echo "MISSING — R-17"
+docker compose -f docker/compose.aws.yml exec litellm \
+  python -c "import litellm; print(litellm.completion(model='bedrock/glm', messages=[{'role':'user','content':'ping'}], max_tokens=5))" \
+  2>&1 | tail -3
+```
+
+**A 401 here is R-17, and it is a stop, not a retry.** Everything else in this step can be green while the product has no model behind it.
 
 **Stop if** `api` cannot reach Supabase. That is the single most likely failure and it is a network or secret problem, not a code problem — find out which before touching anything else.
 
