@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.46
+version: v1.47
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -384,6 +384,10 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-81 | `BUILD-FE-011` will land `#9b6fc4` and `#3b82f6` as frontend tokens, not as an edit to `Design-System.md` | ENG | Engineering | DECIDED | The vertical is read-only per `AGENTS.md`. The design system therefore stays incomplete relative to the official palette by two values, and the vault records that gap here rather than resolving it by editing a document it is not allowed to edit. |
 | N-82 | Vertical frontmatter compliance debt — **21 status defects, 17 missing `type`, 17 missing `last_updated`** | ENG | Engineering | OPEN | Measured 30 Oct across all 36 documents in `03_Verticals/03_MindFleet-Academy-Platform/`. Non-sanctioned statuses in use: `Accepted` (6), `Specified` (4), `Living` (2), `PROPOSED` (1), `approved` (1), one prose sentence; six have no status at all. Seventeen use `doc_type` instead of `type`, or omit it. **Not swept**, because `status` encodes granted authority and translating `Accepted` → `locked` is a Founder call, not a mechanical edit. Only `Academy-Pilot-Readiness-Blueprint-v1.0` was normalised on 30 Oct, and only because it says of itself that it is not canonical. |
 | N-83 | **Vertical ↔ function linkage is now explicit** | ENG | Founder | DONE | All 36 vertical documents carry a programme-link banner naming the governing `02_Functions` documents. [[Vertical-Core-Docs-Linkage-Registry-v1.0]] records each document, its authority, and every divergence. The authority rule: **the vertical says what the product is; the function says what we are doing about it now.** Content in the vertical was not rewritten — the superseded facts stay, and the banner names the winner. |
+| N-84 | **`BUILD-AWS-010` Step 1 executed** — census complete, four stop conditions adjudicated | ENG | Founder | DONE | Results: [[BUILD-AWS-010-Step1-Results-2026-10-30-v1.0]]. Four of six services have Dockerfiles (api 533 B, frontend 1331 B, tutor 174 B, litellm); `academy-infra` contains **no AWS artefacts**. Three of the four are minimal images — nothing to preserve beyond the base, which makes lift-and-shift cheaper than feared. Packet → v1.1 with the zsh glob bug fixed, the blanket "commit every step" rule corrected, and Step 2 rewritten to need no Fly access. |
+| N-85 | `academy-embeddings` has **no Dockerfile and no fly.toml in any repository** | ENG | Engineering | OPEN | Yet it was inventoried as one machine with a 5 GB volume. The signature is `fly deploy --image <upstream>` — an off-the-shelf embedding server with the volume as a model cache, so there is nothing to build for AWS either. **Unresolved and not guessable:** which image, which port, whether the volume is a rebuildable cache or the only copy of an index, and whether it is on the request path. If it is, its absence produces an empty tutor — a page that renders and answers nothing. `BUILD-AWS-010` Step 2a resolves all four from source. |
+| N-86 | `quintt-official-website` is a **sixth repository** and is out of the migration scope | ENG | Founder | DECIDED | Outside the five-repo relay window, and it is the marketing site — not the demo surface, not behind the login. Adding a sixth repo to a migration with a three-to-five-day deadline is scope creep during a migration. Deferred to its own packet; risk **R-10**. `learn.` moves first. |
+| N-87 | **Fly CLI unauthenticated on the executing machine** — machine census and embeddings image identity unverified | ENG | Founder | BLOCKED | `fly apps list` returns "no access token available" for all six apps, so the 6-app / 13-machine / `sin` inventory of 29 Oct stands unconfirmed. Fix is local and takes a minute (`fly auth login`, or `export FLY_API_TOKEN=...` in the shell — **never in chat**). Blocks only the census, N-85's image identity, and `BUILD-AWS-010` Step 9. **Steps 2–8 proceed without it.** |
 
 ## O. Audit findings (continued)
 
@@ -539,6 +543,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.47: `BUILD-AWS-010` Step 1 executed and adjudicated. R-1 corrected (`0099`, not `0100`); R-9 closed by measurement; R-10 added. N-84 to N-87. |
 | 2026-10-30 | v1.46: Vertical↔function join built. 36 vertical documents gain programme-link banners; `Vertical-Core-Docs-Linkage-Registry` v1.0 authored; AGENTS.md reference-only rule given a scoped exception. N-82 (frontmatter debt) and N-83 (linkage) added. |
 | 2026-10-30 | v1.45: Execution packets written: `BUILD-AWS-010` (nine steps, infra) and `BUILD-FE-011` (seven steps, frontend); N-79, N-80 and N-81 added. Index v1.12. |
 | 2026-10-30 | v1.44: Three inputs resolved — DNS at Wix (Route53 out of the architecture), region `ap-south-1` Mumbai, Dockerfiles to be verified in A1. Official palette measured for WCAG: Topaz 500 fails even the 3:1 UI threshold on light ground and is a fill-only colour. N-63 and N-64 updated; N-77 (palette application) and N-78 (design system missing the brand primary) added. |

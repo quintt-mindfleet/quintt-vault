@@ -88,7 +88,7 @@ Each of these contradicts at least one vertical document. None of those contradi
 | [[Academy-Platform-Spec-Registry-v1.0]] | registry · living v1.0 | The index of all nine specs | this registry | routes to no function document |
 | [[Academy-Platform-Infra-Spec-v1.0]] | Spec · Specified v1.0.1 | CI/CD, deploy, secrets, observability, RAGAS-CI | **ADR-ENG-002** | **six Fly/Cloudflare statements.** Frontend deploy named as Cloudflare Workers; no AWS anywhere; no ALB, no ECR, no SSM |
 | [[Academy-Platform-Frontend-Spec-v1.0]] | Spec · Specified v2.0 | Component inventory, routing, a11y, renderer | [[AI-Governance-Experience-v1.0]] | §197 correctly records Fly and `learn.quintt.co.in` — **the domain is wrong**, and B0–B6 supersede the visual posture |
-| [[Academy-Platform-Platform-Spec-v1.0]] | Spec · Specified v1.0 | Migrations, deploy gate, org/programme dimensions | tracker (**R-1**) | silent on the `0061` vs `0100` ledger gap |
+| [[Academy-Platform-Platform-Spec-v1.0]] | Spec · Specified v1.0 | Migrations, deploy gate, org/programme dimensions | tracker (**R-1**) | silent on the `0061` vs `0099` ledger gap |
 | [[Academy-Platform-API-Backend-Spec-v1.0]] | Spec · Accepted v1.0 | Routes, contracts, error model | Independent | none |
 | [[Academy-Platform-Tutor-Spec-v1.0]] | Spec · Specified v1.0 | Tutor behaviour against ADR P-001/P-003 | Independent | none |
 | [[Academy-Platform-Assessment-Engine-v1.0]] | Spec · Accepted v1.0 | Assessment integrity, item binding | Independent | none |
