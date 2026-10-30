@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.42
+version: v1.43
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -357,6 +357,29 @@ EXECUTED 11 Oct
 | L-05 | Move each pathway line inside its stream card under "Prepares you for" | ENG | Engineering | OPEN | post-demo. |
 | L-06 | Decide whether Start here enters the tutor corpus | ENG | Strategy | OPEN |  |
 
+## N. Delivery programme (30 Oct 2026)
+
+Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by the Fly cutoff; Track B is the product work; Track C is deliberately deferred.
+
+| ID | Task and done-when | Lane | Domain | Status | Evidence / note |
+|---|---|---|---|---|---|
+| N-63 | **A0: confirm registrar and DNS access for `quint.co`** | AG | Founder | OPEN | The only migration step that cannot be rebuilt. Blocks A3 and the entire move. |
+| N-64 | **A1: inventory six services, write any missing Dockerfile** | ENG | Engineering | OPEN | Unknown whether any image was built by hand on Fly rather than from the repo. |
+| N-65 | A2–A3: ECR + CI build; EC2 + Compose + ALB + ACM + Route53 | ENG | Engineering | OPEN | Design in [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]. ≈$79/month. |
+| N-66 | A4: deploy mechanism — target-group swap under 2 min, zero downtime, one-command rollback | ENG | Engineering | OPEN | The property that keeps Tracks A and B independent. |
+| N-67 | A5: uptime alert to phone, 7-day log retention, billing alarm at $100, daily snapshot + one rehearsed restore | ENG | Engineering | OPEN | Closes N-38 for the Academy. |
+| N-68 | A6–A7: 48 h dual-run, DNS cutover, Fly decommission | ENG | Engineering | OPEN | Dual-run converts a DNS mistake from an outage into an inconvenience. |
+| N-69 | **B1: shell fixes — watermark overlay above content, content column width, role-scope the learner sidebar** | ENG | Engineering | OPEN | Three defects visible in the 30 Oct dashboard screenshot. D-1 is a layering bug that degrades contrast on the primary CTA. |
+| N-70 | **B7: demo seed data — 3 colleges, rosters, enrolments, 5 completed lessons, 1 issued certificate** | ENG | Engineering | OPEN | Without it every redesign is judged against an empty screen. |
+| N-71 | **B2: catalogue redesign — replace three identical locked tiles, active-programme card carries the page, mastery map replaces the 4px progress bar** | ENG | Engineering | OPEN | 3.5 days with B1 and B7 produces the minimum viable WOW. |
+| N-72 | **B4: governance diagrams — decision-rights tree, risk classification flow, escalation ladder, audit chain** | ENG | Engineering | OPEN | Highest value per day. Hand-authored SVG in React, themable, focusable, animated. A governance product currently ships zero governance artefacts. |
+| N-73 | B3, B5, B6: lesson experience, certificate reveal with verification page, motion system | ENG | Engineering | OPEN | Certificate verification also answers a procurement question by demonstration. |
+| N-74 | C1: interactive labs | ENG | Engineering | NOT STARTED | 4–8 weeks. Post-demo; Track C in the roadmap. |
+| N-75 | C2: text-to-speech and speech-to-text | ENG | Engineering | NOT STARTED | 2–3 weeks. Post-demo. |
+| N-76 | C5: reconcile the production migration ledger (0061 to chain head) | ENG | Engineering | OPEN | **Gate on every real deploy.** The chain builds from zero since 30 Oct; the production ledger was never reconciled. Hosting choice does not change this. |
+
+## O. Audit findings (continued)
+
 ## M. Audit findings (30 Oct 2026)
 
 Produced by the five repository audit packets and verified against the vault in [[Audit-Results-2026-10-30-Academy-Repos-v1.0]]. Row status is `OPEN` until a build packet closes it. These rows are **not** folded into the section 11 counts; they fold in at the next full recount.
@@ -509,6 +532,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-30 | v1.43: Added §N Delivery programme — the AWS migration (N-63…N-68), the AI Governance experience work (N-69…N-73), deferred features (N-74, N-75) and the ledger gate (N-76). Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]; hosting design in [[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]; experience plan in [[AI-Governance-Experience-v1.0]]. |
 | 2026-10-30 | v1.42: `0099` merged `8f16ce8` (PR #16). Chain 97 migrations; item binding asserted over all 25 lessons with zero exceptions; `bad_items=0`, `empty_lessons=0`. N-53 closed. N-43 widened to the platform rebuild. **BUILD-CONTENT-008 complete.** |
 | 2026-10-30 | v1.41: Step 4d — PR #15 (`80c69e5`) and PR #14 (`1c96ab5`) merged; both fixes on `main`; fresh chain `bad = 0`. B-31 resolved, N-59 closed. `0099` unblocked; the JSONL validator repair (packet Step 5, N-60) still owed. |
 | 2026-10-30 | v1.40: the landing-order check was wrong — it counted an edit to an unreleased migration as an addition, blocking the change the packet prescribed. N-62. Packet v1.6 adds Step 4d with the precise gate and the `UNSTABLE`-vs-pending distinction. PR #15 and #14 both ready to merge. |
