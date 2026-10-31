@@ -2,7 +2,7 @@
 title: "BUILD-LOCAL-012 — the whole product on one machine, no cloud, no domain"
 type: sop
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -73,7 +73,7 @@ free -h | head -2; df -h . | tail -1
 Then the repository census — this decides whether you can start now:
 
 ```bash
-for d in /path/to/academy-*; do
+for d in /path/to/academy-api /path/to/academy-frontend /path/to/academy-tutor /path/to/academy-infra /path/to/academy-platform; do
   [ -d "$d/.git" ] || continue
   printf "%-24s %-28s %s\n" "$(basename "$d")" "$(git -C "$d" rev-parse --abbrev-ref HEAD)" "$(git -C "$d" status --porcelain | wc -l | tr -d ' ') dirty"
 done
@@ -82,6 +82,59 @@ done
 **Expect four branches that are not `main`:** `feat/aws-lift-and-shift` in infra, `fix/publish-build-args` in frontend, `feat/aws-image-publish` in api and tutor. **Leave all of them alone.** Local development happens on `main`, and those branches are migration artefacts that get merged or dropped when deployment resumes.
 
 **Record and stop.**
+
+---
+
+### Step 1 — RESULT, 31 October: the machine is ready, and the glob was nearly a trap
+
+**Docker is running** (Docker 29.8.2 via **OrbStack**), Node 24, pnpm 11, Python 3.12 with `uv`, and `psql` 18 — every runtime Tier 1 needs. **`ollama` is missing**, so Tier 2 is genuinely unavailable rather than merely optional. That is fine; nothing in `BUILD-FE-011` needs inference.
+
+**RAM: 16 GB total, 5.8 GB available.** The packet's "under 8 GB free → Tier 1 only" rule fired and was applied correctly. **Tier 1 fits comfortably**: the Supabase local stack is roughly 1.5–2.5 GB across its containers, and two dev servers add about a gigabyte. Budget ~4 GB, leaving headroom.
+
+One thing to set before Step 2, because it is the most common cause of a local stack dying halfway:
+
+```bash
+# OrbStack keeps a VM memory ceiling separate from macOS free-RAM reporting
+orb config show 2>/dev/null | grep -i memory || echo "check OrbStack → Settings → System → Memory"
+```
+
+**Set that ceiling to at least 4 GB** if it is lower. A Supabase stack that gets OOM-killed mid-migration looks exactly like a broken migration.
+
+### The repository that is not in this packet's model
+
+The census found **seven** repositories, not five. The sixth and seventh are:
+
+| Repository | Disposition |
+|---|---|
+| **`academy-frontend-deployed`** | **not a service. A diverged legacy checkout, already marked for archiving in the vault** ([[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] records 31 vs 32 routes against `academy-frontend`; the Pilot Readiness Blueprint lists it under "archive"). **Ignore it. Never build from it, never copy from it, never port a screen out of it.** |
+| `quintt-official-website` | the marketing site — sixth repo, out of scope, **R-10** |
+
+**Why this matters more than a note.** Every command in the previous packets used `/path/to/academy-*`. That glob matches `academy-frontend-deployed` too. If a later step ever globs that prefix and takes the first match, it can build the *archived* frontend and spend an afternoon wondering why the design does not match the packet.
+
+**From here, every path in this packet is written out in full.** No `academy-*` globs for anything that gets built, seeded or measured.
+
+### The 27 untracked files
+
+`academy-frontend` sits on `fix/publish-build-args` with 27 untracked files. Before Step 2 runs, identify them — they are almost certainly build output, but "almost certainly" is how a `dist/` directory ends up committed:
+
+```bash
+cd /path/to/academy-frontend
+git status --porcelain --untracked-files=all | head -30
+git status --porcelain --untracked-files=all | wc -l
+```
+
+**Expect** `dist/`, `node_modules/`, `.env.local` or similar. If **anything under `src/` or `app/` is untracked, stop** — that is uncommitted work on a branch that is supposed to contain only a workflow change, and it needs a decision before anything else touches it.
+
+**And do this now, while you are here:** local development happens on `main`. The three migration branches (`feat/aws-lift-and-shift`, `feat/aws-image-publish`, `fix/publish-build-args`) are frozen until deployment resumes.
+
+```bash
+cd /path/to/academy-frontend && git switch main
+cd /path/to/academy-api && git switch main
+cd /path/to/academy-tutor && git switch main
+cd /path/to/academy-infra && git switch main
+```
+
+Untracked files follow you across a switch, which is why the identification above comes first. `academy-platform` is already on `main` and should stay there.
 
 ---
 
