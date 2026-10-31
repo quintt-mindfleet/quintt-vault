@@ -2,7 +2,7 @@
 title: "BUILD-LOCAL-012 — the whole product on one machine, no cloud, no domain"
 type: sop
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -210,32 +210,49 @@ Shifted by 1000, because the defaults were already occupied when the stack was f
 
 **Corrected in v1.3 after a stop.** `academy-frontend/.gitignore` ignores `.env.local` at line 14. **`academy-api` does not.** A `.env.local` written into the api repository containing a Supabase service-role key is one `git add .` away from a credential in history, and history is forever.
 
-Run this **first**, in every repository that will receive an env file:
+Run this **first**, in every repository that will ever hold a secret — not only the one you are about to write into.
 
 ```bash
-cd /path/to/academy-api
-git check-ignore -v .env.local || echo "NOT IGNORED: academy-api"
-cd /path/to/academy-frontend
-git check-ignore -v .env.local || echo "NOT IGNORED: academy-frontend"
-cd /path/to/academy-tutor
-git check-ignore -v .env.local || echo "NOT IGNORED: academy-tutor"
+for R in academy-api academy-frontend academy-tutor academy-platform academy-infra academy-frontend-deployed; do
+  [ -d "/path/to/$R/.git" ] || continue
+  printf '%-30s ' "$R"
+  ( cd "/path/to/$R" && git check-ignore -q .env.local && echo "ignored" || echo "*** NOT IGNORED ***" )
+done
 ```
 
-**If any repository reports NOT IGNORED, add the rule before writing anything** — this is a real fix to a real gap, independent of this packet:
+**If any repository reports NOT IGNORED, add the rule there and commit it** before writing anything:
 
 ```bash
-cd /path/to/academy-api
-printf '
-# local development secrets — never commit
-.env.local
-.env.*.local
-' >> .gitignore
+cd /path/to/<repo>
+printf '\n# local development secrets — never commit\n.env.local\n.env.*.local\n' >> .gitignore
 git check-ignore -v .env.local     # must now print a matching rule
 git add .gitignore
 git commit -m "chore: ignore .env.local and local env variants"
+git push origin main
 ```
 
 **Do not create an env file in a repository until `git check-ignore` returns a match.** The check is the gate, not the intention.
+
+**Why a sweep and not a spot check (v1.4).** Two of the first three repositories checked lacked the rule. That is not two independent mistakes — it is one `.gitignore` template, copied from a common ancestor written before `.env.local` was in use. **A defect that appears in two places is a template defect, and the correct response is to find every copy rather than fix the two you happened to touch.** The same is likely true of every other ignored-secret pattern, which is why the sweep covers all six repos before any of them receives a key.
+
+### 3a-ii — Check the past, not just the future
+
+**`.gitignore` prevents the next commit. It says nothing about the last four hundred.** A repository that has never ignored `.env.local` may already have one in history, and the gate above would pass while the key sits in a public clone. This takes a minute:
+
+```bash
+cd /path/to/<repo>
+git log --all --oneline -- '**/.env*' '**/*.pem' '**/*.key'   # files ever added
+git log --all --oneline -S 'SERVICE_ROLE_KEY' --pickaxe-regex | head
+git log --all --oneline -S 'service_role' | head
+```
+
+**Empty output is the pass. Do not read a blank screen as "nothing happened" — read it as "nothing matched", and only after confirming the command can match.** Test the command against something that exists first:
+
+```bash
+git log --all --oneline -S 'gitignore' | head -3   # must return commits
+```
+
+**If any `.env*`, `.pem` or `.key` file was ever committed, or any service-role string appears in history: the finding is a rotation, not a gitignore line.** Removing a file from the tip does not remove it from history, and a fork or a clone keeps it. Stop, report the commit, and rotate the key before anything else in this packet runs.
 
 ### 3b — Generate the values, never copy them
 
