@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.59
+version: v1.60
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -425,6 +425,10 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-122 | **Merge-and-delete is now the standing workflow** | ENG | Founder | DECIDED | Work happens on a branch, merges to `main`, and the branch is deleted in the same turn. `main` is always the newest true state. Standing exceptions are the two parked `staging` branches and nothing else. Constraint recorded honestly: the agent session is platform-pinned to a branch, so one exists during a turn — but it does not survive the turn. |
 | N-123 | **The migration chain is 97 files, not 99 — `0007` and `0010` never existed** | ENG | Engineering | RESOLVED | The "99" came from reading the highest filename (`0099`) instead of counting. Counted: **97**. Gaps at `0007` and `0010`, and git history shows **no path ever contained either number** — the only deleted migration in history is `20260616121438_add_onboarding_jsonb.sql`, which is unrelated. **The skips are original to the repository, so the chain is complete.** No reference to either number exists in `*.sql`, `*.toml` or `*.ts`. Evidence supports (a): numbering gaps, not data loss. A clean local build applies **97**, and that is now the stated expectation. |
 | N-124 | **A count must be counted, never inferred from a filename** | ENG | Engineering | DECIDED | Sixth instrument defect in this programme. A filename ending `0099` was read as "99 migrations exist", which is true only if the series has no gaps — and it has two. The error was caught only because the executor stopped on the mismatch instead of adjusting the expectation to match the observation. Rule: any assertion of the form "expect N" must come from a command that produced N. |
+| N-125 | **Local database built from the chain — 97 applied, 0 failures, self-check passed** | ENG | Founder | DONE | `supabase db reset` on this machine: 97 migration lines, no failures, ledger `= 97` exactly, and `0099` asserted its own content (`item binding OK: 25 lessons, all approved items bound and quoted`) on a database built from nothing. **First time the self-checking chain has been proven on this machine** rather than asserted in a document. |
+| N-126 | **`academy-api` does not gitignore `.env.local`** — stopped before writing it | ENG | Engineering | OPEN | `academy-frontend` ignores it at `.gitignore:14`; **the api does not.** A `.env.local` there holds the Supabase **service-role key**, which is one `git add .` away from permanent git history. **The executor checked ignore rules before writing the file**, which is the only reason this is a ticket rather than an incident. Fix is a two-line `.gitignore` change in `academy-api`. |
+| N-127 | **Local Supabase runs on ports 54421–54424, not 54321–54323** | ENG | Engineering | FIXED | Shifted by 1000, because the defaults were already occupied when the stack was created. Every literal port in `BUILD-LOCAL-012` Step 3 was wrong for this machine — and the packet warned about port confusion two paragraphs after printing the wrong numbers. The step now **generates** the env files from `supabase status -o env` and writes no port into the document. A port belongs to a machine, not to a project. |
+| N-128 | **`supabase/seed.sql` already exists — 6803 bytes, runs automatically** | ENG | Engineering | OPEN | `[db.seed] enabled = true`, `sql_paths = ["./seed.sql"]`, and the file is present. So `db reset` already seeds. `B7` is therefore an **extension**, not a blank-page authoring job: Step 4 now reads the existing file first and reports what it covers before adding anything. Those six WOW-moment screens were being designed against an empty database while a seed file existed the whole time. |
 
 ## O. Audit findings (continued)
 
@@ -580,6 +584,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-31 | v1.60: Local DB built — 97/0/self-check passed (N-125). `.env.local` not ignored in academy-api (N-126). Ports 54421–54424, packet now generates rather than documents them (N-127). A seed file already exists (N-128). |
 | 2026-10-31 | v1.59: Migration chain counted — **97 files, not 99**; `0007`/`0010` never existed (N-123). Rule recorded: count, never infer from a filename (N-124). |
 | 2026-10-31 | v1.58: Branch remediation — 47 → 3 on origin (N-120). Two `staging` branches parked with contents measured (N-121). Merge-and-delete is the workflow from here (N-122). |
 | 2026-10-31 | v1.57: Local census complete (N-117). `academy-frontend-deployed` identified as a legacy checkout that the old globs would have matched (N-118). Packet-present confusion resolved as a mid-merge pull (N-119). |

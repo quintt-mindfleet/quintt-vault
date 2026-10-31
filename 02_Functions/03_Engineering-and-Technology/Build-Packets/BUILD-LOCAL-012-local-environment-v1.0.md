@@ -2,7 +2,7 @@
 title: "BUILD-LOCAL-012 — the whole product on one machine, no cloud, no domain"
 type: sop
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -178,21 +178,81 @@ psql "$(supabase status -o env | grep DB_URL | cut -d= -f2-)" -Atc \
 
 ---
 
-## Step 3 — Tier 1: the frontend, the api, the database
+### Step 2 — RESULT, 31 October: 97 applied, 0 failures, and the chain checked itself
 
-Enough to build and judge every screen. No tutor, no inference, no Ollama.
-
-```bash
-cd /path/to/academy-platform && supabase status    # capture the local keys
+```
+supabase db reset -> Finished on branch main
+Applying migration lines: 97
+Migration failures: none
+NOTICE: item binding OK: 25 lessons, all approved items bound and quoted
+select count(*) from supabase_migrations.schema_migrations -> 97
 ```
 
-Write **`academy-api/.env.local`** — names from `deploy/env/ssm-parameters.txt`, values from the local stack:
+**Exactly 97. No bootstrap rows, no gap.** And the chain did not merely apply — the final migration asserted its own content and passed on a database built from nothing. That is the first time the self-checking chain has been proven on this machine rather than asserted in a document.
+
+**The ports are not the documented ones.** This machine runs:
+
+| | Documented | Actual |
+|---|---|---|
+| DB | 54322 | **54422** |
+| API | 54321 | **54421** |
+| Studio | 54323 | **54423** |
+
+Shifted by 1000, because the defaults were already occupied when the stack was first created. **Every literal port in this packet was wrong for this machine**, and the packet even warned about port confusion two paragraphs after printing the wrong numbers. Fixed in Step 3 below: the env files are now **generated** from `supabase status -o env`, and no port is written into this document again. A port belongs to the machine, not to the project.
+
+**`[db.seed] enabled = true`, `sql_paths = ["./seed.sql"]`, and `supabase/seed.sql` already exists — 6803 bytes.** So this repository already has a seed mechanism and a seed file. Step 4 is therefore a review and an extension, not a blank-page authoring exercise.
+
+---
+
+## Step 3 — Tier 1: the frontend, the api, the database
+
+### 3a — BEFORE WRITING ANY ENV FILE: prove it is ignored
+
+**Corrected in v1.3 after a stop.** `academy-frontend/.gitignore` ignores `.env.local` at line 14. **`academy-api` does not.** A `.env.local` written into the api repository containing a Supabase service-role key is one `git add .` away from a credential in history, and history is forever.
+
+Run this **first**, in every repository that will receive an env file:
 
 ```bash
-DATABASE_URL=postgresql://postgres:postgres@127.0.0.1:54322/postgres
-SUPABASE_URL=http://127.0.0.1:54321
-SUPABASE_ANON_KEY=<from supabase status>
-SUPABASE_SERVICE_KEY=<from supabase status>
+cd /path/to/academy-api
+git check-ignore -v .env.local || echo "NOT IGNORED: academy-api"
+cd /path/to/academy-frontend
+git check-ignore -v .env.local || echo "NOT IGNORED: academy-frontend"
+cd /path/to/academy-tutor
+git check-ignore -v .env.local || echo "NOT IGNORED: academy-tutor"
+```
+
+**If any repository reports NOT IGNORED, add the rule before writing anything** — this is a real fix to a real gap, independent of this packet:
+
+```bash
+cd /path/to/academy-api
+printf '
+# local development secrets — never commit
+.env.local
+.env.*.local
+' >> .gitignore
+git check-ignore -v .env.local     # must now print a matching rule
+git add .gitignore
+git commit -m "chore: ignore .env.local and local env variants"
+```
+
+**Do not create an env file in a repository until `git check-ignore` returns a match.** The check is the gate, not the intention.
+
+### 3b — Generate the values, never copy them
+
+```bash
+cd /path/to/academy-platform && supabase status -o env
+```
+
+That prints `DB_URL`, `API_URL`, `ANON_KEY`, `SERVICE_ROLE_KEY` and the rest, with **this machine's actual ports**. Write the files from that output — not from this document, and not from any earlier run.
+
+**`academy-api/.env.local`:**
+
+```bash
+# every value below comes from `supabase status -o env` on this machine
+DATABASE_URL=<DB_URL>
+SUPABASE_URL=<API_URL>
+SUPABASE_ANON_KEY=<ANON_KEY>
+SUPABASE_SERVICE_KEY=<SERVICE_ROLE_KEY>
 PORT=3000
 LOG_PRETTY=true
 GIT_SHA=local
@@ -201,18 +261,20 @@ FLY_REGION=local
 # RAZORPAY_*, TROPHY_*, CERTIFICATE_*
 ```
 
-Write **`academy-frontend/.env.local`**:
+**`academy-frontend/.env.local`:**
 
 ```bash
-VITE_SUPABASE_URL=http://127.0.0.1:54321
-VITE_SUPABASE_ANON_KEY=<from supabase status>
+VITE_SUPABASE_URL=<API_URL>
+VITE_SUPABASE_ANON_KEY=<ANON_KEY>
 VITE_API_URL=http://localhost:8000
 VITE_TUTOR_ENABLED=false
 ```
 
-**`VITE_API_URL` is the line that ends three days of blockage.** It is baked at build time, so it could never be set without knowing the domain — in a local environment it is simply `http://localhost:8000` and the question disappears. When deployment resumes, the same variable is set to `https://learn.quintt.co.in` and nothing else changes.
+**`VITE_API_URL` is the line that ends three days of blockage.** It is baked at build time, so it could never be set without a domain — locally it is `http://localhost:8000` and the question disappears. When deployment resumes the same variable becomes `https://learn.quintt.co.in` and nothing else changes.
 
-Then run both, natively, in two terminals:
+**`DATABASE_URL` must be `DB_URL`, not the pooler URL.** If the api starts and dies with a connection error, it is almost always the pooler port being used for a direct connection. Compare against what `supabase status` printed, never against a number in a doc.
+
+### 3c — Run both, natively
 
 ```bash
 # terminal 1
@@ -222,17 +284,50 @@ cd academy-api && pnpm install && pnpm dev        # expect: listening on :3000
 cd academy-frontend && pnpm install && pnpm dev   # expect: ready on :5173 or :3000
 ```
 
-**Expect:** the frontend loads, the login page renders, the browser console shows no failed requests to `undefined`.
+**Expect:** the frontend loads, the login page renders, and the browser console shows **no requests to `undefined`**.
 
-**Stop if the api cannot reach the database.** That is almost always a `DATABASE_URL` pointing at `54322` for the *pooled* port versus `54323` for the direct — check which port `supabase status` actually printed rather than trusting this file.
+**Stop if the api cannot reach the database**, and read the port out of `supabase status` rather than from this packet.
 
 **This is where `BUILD-FE-011` becomes possible.** Every screen in that packet can now be seen, changed and screenshotted.
 
 ---
 
+
+
 ## Step 4 — Seed data. The thing every redesign has been missing.
 
 Judging a catalogue page against an empty database is judging typography against nothing. `B7` in the roadmap has been an open item since the plan was written; it is done here, locally, first.
+
+### 4a — Read what is already there before writing anything
+
+**Corrected in v1.3.** `supabase/seed.sql` already exists — **6803 bytes** — and `[db.seed] enabled = true` means `supabase db reset` **runs it automatically**. So the question is not "what should we seed" but "what does this file already do, and what is missing from it".
+
+```bash
+cd /path/to/academy-platform
+wc -l supabase/seed.sql
+head -60 supabase/seed.sql
+grep -icE "insert into" supabase/seed.sql
+grep -oE "insert into [a-z_.\"]+" supabase/seed.sql | sort | uniq -c | sort -rn
+```
+
+**Report before writing a line:**
+
+- which tables it populates, and roughly how many rows each
+- whether it is **idempotent** — look for `on conflict`, `delete from`, or `truncate`
+- whether it contains **real or plausible personal data**
+- whether it seeds **colleges, cohorts and learners** at all, or only curriculum content
+
+**Three possible outcomes, and they lead to different work:**
+
+| Finding | What Step 4 becomes |
+|---|---|
+| seeds curriculum content only, no institutions | **extend it** — add colleges, cohorts, learners, progress. The existing content stays |
+| already seeds institutions and learner progress | **judge it** — is the spread realistic? Does progress show 0/20/55/100? Is there an issued certificate? Adjust rather than rewrite |
+| contains real or plausible personal data | **stop and report.** A seed file is committed and copied; real emails in it are a data incident waiting for a repository to be public |
+
+**Do not replace the file.** It exists, it runs automatically, and it is 6.8 KB of somebody's considered work. Extension is a five-line diff; replacement is a regression nobody will notice until a demo.
+
+### 4b — What the seed must additionally contain
 
 **Seed the shape the product is actually selling**, not placeholder rows:
 
@@ -316,7 +411,7 @@ Two files, both in `academy-infra`, neither containing a secret:
 
 | Parameter | Local | Production |
 |---|---|---|
-| `DATABASE_URL` | `127.0.0.1:54322` | Supabase, `ap-south-1` |
+| `DATABASE_URL` | `127.0.0.1:54422` — **this machine**; always read from `supabase status` | Supabase, `ap-south-1` |
 | `VITE_API_URL` | `http://localhost:8000` | `https://learn.quintt.co.in` |
 | `GIT_SHA` | `local` | build arg from the commit |
 | `OLLAMA_HOST` | `http://localhost:11434` | `http://embeddings:11434` |
