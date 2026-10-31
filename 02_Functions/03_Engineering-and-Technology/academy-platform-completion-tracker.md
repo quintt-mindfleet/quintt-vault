@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.56
+version: v1.57
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -417,6 +417,9 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-114 | **`BUILD-LOCAL-012` written** — the whole product on one machine, no cloud, no domain | ENG | Founder | READY | Two tiers. **Tier 1** is frontend + api + `supabase start` (99 migrations from zero, which is now a daily fact rather than an audit result) — enough for every screen in `BUILD-FE-011`. **Tier 2** adds Ollama and the tutor, only when needed. Application code runs natively for hot reload; only the database and Ollama are containerised. **`VITE_API_URL=http://localhost:8000` ends the three-day blockage** — the variable that could not be set without a domain is trivial locally. |
 | N-115 | **Seed data (`B7`) moves into the local environment and becomes possible** | ENG | Founder | READY | Every redesign so far has been judged against an empty database, which is why «the catalogue looks thin» has been impossible to distinguish from «there is no content». Step 4 seeds 3 colleges, one cohort each, 24/18/31 learners, progress at 0/20/55/100%, one issued certificate, and governance artefacts for the `B4` diagrams. **Invented names, `@example.test` addresses, idempotent, `ON_ERROR_STOP=1`** — because `psql` without it reports success on a file that failed at line three. |
 | N-116 | `compose.aws.yml` becomes `compose.local.yml` — the same packaging, different values | ENG | Engineering | DECIDED | The clearest possible proof that the lift-and-shift analysis was right: what was written for EC2 runs on a laptop unchanged. The 56-parameter matrix from Step 3g supplies the names; only the values differ, and `deploy/env/local-vs-prod.md` records the delta so the cutover is a checklist rather than an investigation. |
+| N-117 | **Local census complete — the machine is ready for Tier 1** | ENG | Founder | DONE | Docker 29.8.2 (OrbStack), Node 24, pnpm 11, Python 3.12 + uv, psql 18. **`ollama` missing**, so Tier 2 is genuinely unavailable — which blocks nothing in `BUILD-FE-011`. 16 GB RAM with **5.8 GB available**: the packet's Tier 1 rule fired correctly and Tier 1 fits in roughly 4 GB. OrbStack's VM memory ceiling must be ≥4 GB or the Supabase stack gets OOM-killed mid-migration and looks like a broken migration. |
+| N-118 | **`academy-frontend-deployed` is a seventh repository, and it is a legacy diverged checkout** | ENG | Engineering | DECIDED | Already documented in the vault as obsolete — [[Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] records it diverged from `academy-frontend` at 31 vs 32 routes, and the Pilot Readiness Blueprint lists it under "archive". **Never build from it, never port a screen out of it.** It matters operationally because every earlier packet globbed `/path/to/academy-*`, which matches it. All paths are now written in full. |
+| N-119 | The `BUILD-LOCAL-012` path appeared missing to the executor | ENG | — | RESOLVED | PR #37 merged at 14:28 UTC and the executor pulled during the merge window, so `origin/main` had the file but the local checkout did not. **The packet was present at `a6ac5d1` the whole time.** Re-pull before reporting a missing file: `git fetch origin && git switch main && git pull --ff-only`. |
 
 ## O. Audit findings (continued)
 
@@ -572,6 +575,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-31 | v1.57: Local census complete (N-117). `academy-frontend-deployed` identified as a legacy checkout that the old globs would have matched (N-118). Packet-present confusion resolved as a mid-merge pull (N-119). |
 | 2026-10-30 | v1.56: `BUILD-LOCAL-012` written (N-114); seed data becomes possible (N-115); local packaging reuses the AWS compose file (N-116). |
 | 2026-10-30 | v1.55: Deployment paused (N-111). R-8 closed — `learn.quint.co` never existed (N-112). R-19 accepted: Fly cutoff may take the live platform dark (N-113). Programme moves local-first. |
 | 2026-10-30 | v1.54: [[Delivery-Programme-Status-2026-10-30-v1.0]] written as the readable board for this tracker — the 129 open rows across A–M are construction history; section N is the delivery programme. |
