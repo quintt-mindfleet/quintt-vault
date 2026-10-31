@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.12
+version: v1.13
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -136,7 +136,7 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 
 | # | Risk | Likelihood | Consequence | Mitigation |
 |---|---|---|---|---|
-| **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — 38 migrations unapplied in production | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
+| **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — **97 migrations on disk**, so up to 36 unapplied (exact count depends on which numbers the ledger holds) | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
 | **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
 | **R-14** | **All 56 parameters exist only as Fly secrets, and Fly will not return a secret's value** — 15 have no recorded provenance at all | **critical — now the true critical path** | a stack that deploys cleanly and cannot reach its own database. `REDIS_URL` alone could degrade under load | every parameter re-sourced from its owner; 3g provenance table; **no parameter may be `BLOCKED` on cutover morning** |
 | **R-18** | **Wix account inaccessible** — 2FA registered to a phone number the Founder no longer holds; account recovery raised, 3–4 days | **certain, for 3–4 days** | no DNS change, no ACM validation, no cutover | **deployment is paused by decision, not by failure.** Resume at Step 3a when access returns |
@@ -183,6 +183,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.13 | 2026-10-31 | **R-1 figures corrected.** The chain is **97 migrations**, not 99: `0007` and `0010` never existed in this repository, and git history proves no such path was ever tracked. The earlier 99 came from reading the highest filename rather than counting. The gap against production is therefore 36 at most, not 38. |
 | v1.12 | 2026-10-30 | **Deployment paused by Founder decision; programme moves local-first.** Two facts corrected. There is no `learn.quint.co` — the domain is **`quintt.co.in`** at Wix with **`learn.quintt.co.in`** as its subdomain, so the canonical-domain question that has been blocking the frontend build for three days **never existed**; it was a vault error propagating. **R-8 closed.** New **R-18**: the Wix account is behind 2FA on a phone number the Founder no longer holds — recovery raised, 3–4 days — which is why deployment pauses. New **R-19**: the live platform may go dark when Fly deactivates, and that is accepted. Track A is suspended, not abandoned; Track B becomes the active track and now begins with a local environment. |
 | v1.11 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]], the one-page board. Written because a 198-row tracker stopped being legible as a statement of where the programme is. |
 | v1.10 | 2026-10-30 | Provenance triage complete: **49 PENDING / 7 REFUSED / 5 BLOCKED / 0 SET**, from 39/22/0. Six rows were promoted by reading the code. **R-17 added and it is the sharpest item in the programme:** `BEDROCK_MANTLE_API_KEY` has no recorded source and is the credential every inference call uses — without it the migration succeeds and the tutor has no model. `REDIS_URL` is downgraded to a non-issue (optional client, in-memory fallback) with a note that it becomes wrong the day a second instance exists. Track A can now go no further without the Founder; the programme moves to Track B. |

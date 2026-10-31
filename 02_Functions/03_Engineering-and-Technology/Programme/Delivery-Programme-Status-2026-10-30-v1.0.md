@@ -2,7 +2,7 @@
 title: "Delivery Programme — Where We Are, and What Is Actually Pending"
 type: project-tracking
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -119,7 +119,7 @@ It does the first half of Track B: apply the official palette, remove the waterm
 
 ### R-1 — the production database is 38 migrations behind
 
-The code chain has **99 migrations** and builds cleanly from zero. The **production database has applied 61.** Anything that carries a migration cannot be deployed until those two numbers are reconciled.
+The code chain has **97 migrations** — corrected 31 October; the earlier figure of 99 came from reading the highest filename (`0099`) rather than counting, and the series has two gaps by origin at `0007` and `0010`. It builds cleanly from zero. The **production database has applied 61.** Anything that carries a migration cannot be deployed until those two numbers are reconciled.
 
 **What it does not block:** the lift-and-shift. Moving to AWS runs the *same images that run on Fly today*, so it deploys no new code. Steps 0–8 are safe while R-1 is open. The cutover step must carry no new code, and the packet says so inside that step.
 
