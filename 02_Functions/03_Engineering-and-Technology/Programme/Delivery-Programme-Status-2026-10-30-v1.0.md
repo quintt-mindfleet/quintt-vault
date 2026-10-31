@@ -2,7 +2,7 @@
 title: "Delivery Programme — Where We Are, and What Is Actually Pending"
 type: project-tracking
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -19,6 +19,7 @@ related:
   - "[[Build-Packets-Index-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
   - "[[BUILD-AWS-010-Step1-Results-2026-10-30-v1.0]]"
+  - "[[Branch-Remediation-2026-10-31-v1.0]]"
 ---
 
 # Delivery Programme — Where We Are, and What Is Actually Pending
@@ -148,4 +149,6 @@ This is stated because it is the likely source of the feeling that the programme
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-10-31 | Deployment paused by Founder decision; programme moves local-first. `learn.quint.co` correction — the domain is `quintt.co.in` with `learn.quintt.co.in` as its subdomain, so R-8 never existed. | masterpod (Strategy & Capital) |
+| v1.2 | 2026-10-31 | Branch remediation: 47 branches on origin reduced to 3 ([[Branch-Remediation-2026-10-31-v1.0]]). Merge-and-delete is the standing workflow. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-10-30 | Initial status board. Records Track A at six of nine steps, the four Founder-only blockers, the two hard gates (R-1 ledger, R-17 inference credential), and the reason the tracker's 129 open rows are mostly not the delivery programme. | masterpod (Strategy & Capital) |
