@@ -2,7 +2,7 @@
 title: "BUILD-LOCAL-012 — the whole product on one machine, no cloud, no domain"
 type: sop
 status: living
-version: v1.4
+version: v1.5
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -252,7 +252,53 @@ git log --all --oneline -S 'service_role' | head
 git log --all --oneline -S 'gitignore' | head -3   # must return commits
 ```
 
-**If any `.env*`, `.pem` or `.key` file was ever committed, or any service-role string appears in history: the finding is a rotation, not a gitignore line.** Removing a file from the tip does not remove it from history, and a fork or a clone keeps it. Stop, report the commit, and rotate the key before anything else in this packet runs.
+**Record the names of any variables found in a committed file, then go to 3a-iii before concluding anything.** A commit that matched this search is a *fact*; whether it is an *incident* depends entirely on which variable it was.
+
+### 3a-iii — Classify what you found before reacting to it (v1.5)
+
+**Corrected in v1.5.** 3a-ii said that a committed `.env*` file *is* a rotation. That was too blunt, and it fired on `academy-frontend-deployed/.env.production` — a file containing **four variables, every one of them designed to be public**. The instruction would have triggered a key rotation that fixed nothing and taught the team to distrust the gate.
+
+**Not all committed values are secrets. Two classes exist, and only one requires action.**
+
+| Class | Examples | Committed means | Action |
+|---|---|---|---|
+| **Publishable by design** | `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_API_URL`, `VITE_RAZORPAY_KEY_ID`, any `*_PUBLIC_*` | **Nothing happened.** The browser already holds these — Vite inlines every `VITE_*` into the JS bundle at build time (risk `R-15`). Git history adds no exposure the deploy did not already create | none |
+| **Secret** | `SUPABASE_SERVICE_ROLE_KEY` / `service_role`, `RAZORPAY_KEY_SECRET`, `*_PRIVATE_KEY`, `DATABASE_URL` with a password, any `.pem`/`.key` | **Rotation required**, and immediately | rotate, then purge |
+
+**The reasoning that settles it:** an anon key's confidentiality is not a security boundary. It is protected by **row level security**, not by secrecy — which is precisely why Supabase ships it to browsers. Deleting it from history would be theatre. **History is not the exposure surface for a `VITE_*` variable; the production bundle is.**
+
+So the rule is: **read the variable names in the file, place each one in the table above, and act on the highest class present.** A file with four publishable variables is a hygiene ticket. A file with one service-role key is an incident, whatever else it contains.
+
+```bash
+git show <commit>:path/to/.env.production | grep -oE '^[A-Za-z_][A-Za-z0-9_]*' | sort -u
+```
+
+**Names only. Never print the values** — values in a chat log are a second copy in a second system, which is a worse problem than the one being investigated.
+
+**One exception that survives the table.** A **published anon key is safe only if RLS is actually enabled** on every exposed table. That is not a history question, it is a live-database question, and it is answerable right now — see 3a-iv.
+
+### 3a-iv — The publishable key is only safe if RLS is doing its job
+
+If a `.env.production` in history carries a real anon key, the correct response is not to rotate it. It is to **prove the key cannot read what it must not read.** With the local stack running, that takes one query and it is worth doing regardless of the history check, because it tests the schema this project actually ships:
+
+```bash
+cd /path/to/academy-platform
+psql "$(supabase status -o env | grep '^DB_URL=' | cut -d= -f2- | tr -d '\"')" -c "
+  select c.relname, c.relrowsecurity as rls_on, c.relforcerowsecurity as forced
+  from pg_class c join pg_namespace n on n.oid = c.relnamespace
+  where n.nspname = 'public' and c.relkind = 'r'
+  order by rls_on, c.relname;"
+```
+
+**Read the result as three lists, and the first two are the only ones that matter:**
+
+- **`rls_on = false`** on a table holding learner data → **this is the finding.** A publishable anon key plus a table without RLS equals public read access, and no amount of gitignore work changes it.
+- **`rls_on = true` but zero policies** on that table → deny-all, which is safe but usually a bug: the screen will look broken rather than forbidden.
+- `rls_on = true` with policies → expected.
+
+**Expect `service_role` to bypass RLS** (it carries `bypassrls`). That is correct and by design; it is also exactly why the service-role key is the one value in this whole packet that must never reach a client.
+
+**If any learner-data table reports `rls_on = false`: stop and report the table names.** That outranks the rest of this packet.
 
 ### 3b — Generate the values, never copy them
 
