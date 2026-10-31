@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.58
+version: v1.59
 last_updated: 2026-10-30
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -423,6 +423,8 @@ Sequenced in [[Academy-Delivery-Roadmap-2026-Q4-v1.0]]. Track A is time-boxed by
 | N-120 | **Branch remediation executed — 47 branches on origin reduced to 3** | ENG | Founder | DONE | 44 deleted after checking each one individually with the GitHub compare API (`ahead_by: 0` on every branch, verified branch by branch immediately before deletion). **The perception was a few branches from this week; the reality was seven weeks of them**, because Arena's merge flow never deleted head branches. See [[Branch-Remediation-2026-10-31-v1.0]]. |
 | N-121 | **Two `staging` branches parked deliberately, contents measured** | ENG | Founder | OPEN | Both from late August, 265+ commits behind. `staging/canon-eng-proposals-ratified` holds **2 Decision-Log ratification entries absent from main** — a canonical ratification with no log entry is an authority gap. `staging/engineering-freshness-wave1` holds **6 files absent from main**, including an 87-line operating-reality addendum and a 183-line programme charter. Neither is safe to merge wholesale and neither is safe to delete unread. |
 | N-122 | **Merge-and-delete is now the standing workflow** | ENG | Founder | DECIDED | Work happens on a branch, merges to `main`, and the branch is deleted in the same turn. `main` is always the newest true state. Standing exceptions are the two parked `staging` branches and nothing else. Constraint recorded honestly: the agent session is platform-pinned to a branch, so one exists during a turn — but it does not survive the turn. |
+| N-123 | **The migration chain is 97 files, not 99 — `0007` and `0010` never existed** | ENG | Engineering | RESOLVED | The "99" came from reading the highest filename (`0099`) instead of counting. Counted: **97**. Gaps at `0007` and `0010`, and git history shows **no path ever contained either number** — the only deleted migration in history is `20260616121438_add_onboarding_jsonb.sql`, which is unrelated. **The skips are original to the repository, so the chain is complete.** No reference to either number exists in `*.sql`, `*.toml` or `*.ts`. Evidence supports (a): numbering gaps, not data loss. A clean local build applies **97**, and that is now the stated expectation. |
+| N-124 | **A count must be counted, never inferred from a filename** | ENG | Engineering | DECIDED | Sixth instrument defect in this programme. A filename ending `0099` was read as "99 migrations exist", which is true only if the series has no gaps — and it has two. The error was caught only because the executor stopped on the mismatch instead of adjusting the expectation to match the observation. Rule: any assertion of the form "expect N" must come from a command that produced N. |
 
 ## O. Audit findings (continued)
 
@@ -578,6 +580,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-10-31 | v1.59: Migration chain counted — **97 files, not 99**; `0007`/`0010` never existed (N-123). Rule recorded: count, never infer from a filename (N-124). |
 | 2026-10-31 | v1.58: Branch remediation — 47 → 3 on origin (N-120). Two `staging` branches parked with contents measured (N-121). Merge-and-delete is the workflow from here (N-122). |
 | 2026-10-31 | v1.57: Local census complete (N-117). `academy-frontend-deployed` identified as a legacy checkout that the old globs would have matched (N-118). Packet-present confusion resolved as a mid-merge pull (N-119). |
 | 2026-10-30 | v1.56: `BUILD-LOCAL-012` written (N-114); seed data becomes possible (N-115); local packaging reuses the AWS compose file (N-116). |

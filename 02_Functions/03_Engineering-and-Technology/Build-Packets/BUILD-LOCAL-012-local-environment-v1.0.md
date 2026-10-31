@@ -2,7 +2,7 @@
 title: "BUILD-LOCAL-012 — the whole product on one machine, no cloud, no domain"
 type: sop
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-10-30
 owner: Founder
 classification: internal
@@ -154,7 +154,7 @@ echo "=== does anything already point at a local db ==="
 grep -rn "localhost:54322\|127.0.0.1:54322" --include="*.env*" --include="*.toml" --include="*.json" . 2>/dev/null | head
 ```
 
-**The chain head is `0099` and it builds cleanly from zero.** That was proven on 30 October — 99 migrations apply to an empty database and assert their own content. So a local database is a solved problem, and this is the moment to use it.
+**The chain head is `0099` and it builds cleanly from zero.** That was proven on 30 October. **The chain is 97 files, not 99** — corrected 31 October by counting rather than reading the highest filename: `0007` and `0010` are absent, and git history confirms no such file ever existed in this repository. The numbering has two gaps by origin, not by deletion. So a clean local build applies **97** migrations, and that number is now the expectation rather than 99.
 
 | Option | When it is right | Risk |
 |---|---|---|
@@ -167,12 +167,12 @@ grep -rn "localhost:54322\|127.0.0.1:54322" --include="*.env*" --include="*.toml
 ```bash
 cd /path/to/academy-platform
 supabase start                      # first run pulls images, ~5 min
-supabase db reset                   # applies all 99 migrations to a clean database
+supabase db reset                   # applies all 97 migrations to a clean database
 psql "$(supabase status -o env | grep DB_URL | cut -d= -f2-)" -Atc \
   "select count(*) from supabase_migrations.schema_migrations;"
 ```
 
-**Expect `99`.** If the count is lower, the chain has a gap and that is a finding worth more than this packet — record it and stop.
+**Expect `97`.** Not 99 — see the note above. A lower number is a real gap and worth more than this packet; a higher number means the chain grew since 31 October, which is fine but worth noting.
 
 **Do not run `supabase db push`.** `push` targets a linked remote project. `reset` targets the local one. They are one character apart in muscle memory and completely different in consequence.
 
@@ -332,7 +332,7 @@ git push
 
 ## What "done" means for this packet
 
-1. `supabase db reset` applies all 99 migrations to an empty database, locally
+1. `supabase db reset` applies all **97** migrations to an empty database, locally
 2. The api runs natively on `:8000` and reaches that database
 3. The frontend runs natively and reaches the api — **no `undefined` in the console**
 4. A learner can log in, in the browser, against local data
