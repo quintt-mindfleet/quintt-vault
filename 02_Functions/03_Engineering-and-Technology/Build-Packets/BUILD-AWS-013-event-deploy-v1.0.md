@@ -1,6 +1,6 @@
 ---
 title: "BUILD-AWS-013 — Event Deploy: the minimal AWS stack, live by 5 November"
-version: v1.1
+version: v1.2
 status: active
 date: 2026-11-02
 owner: Engineering
@@ -290,6 +290,46 @@ aws ec2 associate-address --instance-id <i-...> --allocation-id <eipalloc-...> -
 
 ---
 
+### Step 3 — RESULT, 2 November: the app is running on the box, and two of my assumptions were wrong
+
+```
+docker-api-1        local/academy-api:r1        Up (unhealthy)   0.0.0.0:8000->3000/tcp
+docker-frontend-1   local/academy-frontend:r1   Up               0.0.0.0:3000->3000/tcp
+
+api /health   -> {"status":"ok","sha":"c5fec3a"}   DB probe succeeded
+frontend /    -> 200, redirects to /auth
+CORS          -> access-control-allow-origin: https://learn.quintt.co.in
+bundle        -> https://api.quintt.co.in and the production Supabase host, baked in
+memory        -> 515Mi used of 1.8Gi, swap 3Mi used
+```
+
+**The application is up and correct.** Both containers healthy in behaviour, serving, talking to Supabase, with the right origins compiled into the bundle.
+
+**1. This box builds its own images, and it does it well.** The assumption that 2 GB "cannot build a Vite frontend and a node image" — repeated in this packet and argued in `BUILD-AWS-010` — **was wrong.** Native arm64 needs no QEMU, and the 2 GB swap added in Step 4 covers the peak. Both images built **on the instance**.
+
+That removes three moving parts from Wednesday: **no ECR, no AWS CLI, no laptop cross-build.** Rebuild-with-tutor becomes `docker build` on the box, which is the same command that already worked. **Keep ECR as a convenience, not a dependency.**
+
+**2. The api will report `unhealthy` forever, and it is a false signal.** The healthcheck runs `curl`, which **does not exist in `node:22-slim`**. The endpoint is fine; the probe cannot run. Docker reports the container unhealthy while it serves every request correctly.
+
+**This matters on demo day.** An operator glancing at `docker compose ps` at 09:50 sees `unhealthy` on the api and starts troubleshooting a working system. Fix it — the image has `node`, so use `node`:
+
+```yaml
+healthcheck:
+  test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+  interval: 30s
+  timeout: 5s
+  retries: 3
+  start_period: 20s
+```
+
+**A healthcheck that cannot execute is worse than no healthcheck**: no healthcheck is silent, a broken one lies.
+
+**3. The images exist only on the box.** No AWS CLI and no configured credentials meant no ECR push, so the fallback ran. **Correct decision** — the event needs a working stack, not a registry. But the consequence is concrete: **if the instance is replaced, the images are gone** and must be rebuilt (about 10 minutes on-box). Acceptable before Thursday; fix before any rebuild.
+
+**4. `academy-infra` `main` is now `ef2a0a7`**, with `feat/aws-lift-and-shift` merged and deleted. **The deploy definition is upstream.** `N-146` closes fully.
+
+---
+
 ## Step 4 — The box: Docker, Caddy, and a stack that survives a reboot
 
 ```bash
@@ -308,6 +348,10 @@ sudo dnf install -y amazon-cloudwatch-agent   # log shipping, Step 7
 
 **Caddy is the edge.** `/opt/academy/Caddyfile`:
 
+**Revision note, v1.2.** The compose project name is **`docker`** (hence `docker-api-1`, `docker-frontend-1`), so its network is `docker_default`. A Caddy started from a *different* compose file lands on a *different* network and cannot resolve `api` or `frontend` — a 502 on every page with both containers healthy.
+
+**Run Caddy with `--network host` and proxy to the published host ports.** No shared network to arrange, no service-name resolution to get wrong:
+
 ```caddy
 {
   email ops@quintt.co.in
@@ -315,7 +359,7 @@ sudo dnf install -y amazon-cloudwatch-agent   # log shipping, Step 7
 
 learn.quintt.co.in, www.learn.quintt.co.in {
   encode gzip
-  reverse_proxy frontend:3000
+  reverse_proxy 127.0.0.1:3000
   log {
     output file /var/log/caddy/frontend.log
   }
@@ -323,23 +367,31 @@ learn.quintt.co.in, www.learn.quintt.co.in {
 
 api.quintt.co.in {
   encode gzip
-  reverse_proxy api:3000
+  reverse_proxy 127.0.0.1:8000
   log {
     output file /var/log/caddy/api.log
   }
 }
 ```
 
-**Corrected in v1.1 from the Step 0 recon: both upstreams are port `3000`, and the targets are the compose service names `frontend` and `api`.** v1.0 guessed `8000` for the api, which would have been a 502 on every request while both containers reported healthy.
+**Corrected in v1.2: upstreams are `127.0.0.1:3000` (frontend) and `127.0.0.1:8000` (api) — the published host ports — with Caddy on `--network host`.** Both containers listen on 3000 *inside* their own namespace; the api is published on host 8000. Proxying to the host port removes the network dependency entirely. v1.0 guessed `8000` for the api, which would have been a 502 on every request while both containers reported healthy.
 
 **Both containers bind 3000 in their own network namespace, so there is no conflict.** Caddy reaches them by service name over the compose network; the host mappings (`8000:3000`, `3000:3000`) are **not used by Caddy** and are blocked from the internet by the security group anyway.
 
 Caddy obtains certificates automatically over **HTTP-01** on ports 80/443, which Step 3 opened. **No certificate upload, no ACM, no DNS record to add.**
 
 ```bash
-cd /opt/academy && docker compose -f docker/compose.edge.yml up -d
-docker compose -f docker/compose.edge.yml ps
+docker run -d --name caddy --restart unless-stopped --network host \
+  -v /opt/academy/Caddyfile:/etc/caddy/Caddyfile:ro \
+  -v caddy_data:/data -v caddy_config:/config \
+  caddy:2-alpine
+
+sleep 20 && docker logs caddy 2>&1 | grep -iE 'certificate|error|serving' | tail -20
 ```
+
+**`--network host` also means Caddy binds 80/443 directly**, which is what the security group already allows — no port mapping to add.
+
+**Do not start Caddy until `dig +short` returns the Elastic IP for all three names.** Caddy retries failed challenges automatically, but five failures per hostname per hour is a Let's Encrypt lockout, and there is no reason to spend them.
 
 **`restart: unless-stopped` on every service, and Docker enabled at boot.** An instance reboot at 09:40 on the 5th must not be a manual recovery.
 
