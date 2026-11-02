@@ -2,8 +2,8 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.22
-last_updated: 2026-10-30
+version: v1.23
+last_updated: 2026-11-02
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
@@ -18,6 +18,7 @@ related:
   - "[[RECON-BR-007-content-authority-pr-12-v1.0]]"
   - "[[BUILD-CONTENT-008-chain-is-truth-v1.0]]"
   - "[[BUILD-AWS-010-fly-to-aws-v1.0]]"
+  - "[[BUILD-AWS-013-event-deploy-v1.0]]"
   - "[[BUILD-FE-011-shell-and-palette-v1.0]]"
   - "[[BUILD-LOCAL-012-local-environment-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
@@ -57,10 +58,11 @@ Reconciliation is closed. These two carry the work that has a deadline.
 
 | Packet | Repository | Steps | The question it settles |
 |---|---|---|---|
+| `BUILD-AWS-013` | **academy-infra** + **academy-platform** | 8 | **The event packet.** `t4g.small`, Caddy instead of ALB, no tutor, local build → ECR, ~$15/month. Answers one question: is the platform on a real URL with real seed data and a working login **before 5 November**. Supersedes `BUILD-AWS-010` steps 4, 6 and the build path of 3 |
 | `BUILD-AWS-010` | **academy-infra** | 9 | Can the six services that run on Fly run on one EC2 instance behind an ALB, in Mumbai, with a two-minute zero-downtime deploy and a one-command rollback — before Fly deactivates |
 | `BUILD-FE-011` | **academy-frontend** | 7 | Does the product stop looking unfinished: the palette applied, the watermark out of the content layer, the viewport used, the learner navigation reduced to four items |
 
-**Deployment is paused (30 Oct).** Wix 2FA blocks domain access for three to four days, so `BUILD-AWS-010` is suspended at Step 3a and **`BUILD-LOCAL-012` runs first**: the whole product on one machine, no cloud, no domain, with seed data. Then `BUILD-FE-011` runs against it. `BUILD-AWS-010` resumes the day Wix is reachable.
+**Deployment is unpaused (2 Nov).** Wix access returned, so the DNS blocker is gone. The 5–6 November founder event needs a live product: **`BUILD-AWS-013` is now the packet that runs, and it is the only one with a clock.** It is `BUILD-AWS-010` cut down to the three services and one box the event actually needs — no ALB, no CI, no tutor, ~$15/month instead of ~$99. `BUILD-LOCAL-012` resumes on 7 November.
 
 **Run `BUILD-AWS-010` first.** Fly cuts off in three to five days and nothing else has that clock. It is lift-and-shift and touches no application source, which is why it can run while **R-1** is open — but the *cutover* step must carry no new code. `BUILD-FE-011` is independent of the migration in mechanism and dependent on it in schedule: a redesign on a host that is about to disappear is work done twice.
 
@@ -110,6 +112,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.23 | 2026-11-02 | Adds **`BUILD-AWS-013`** — the event deploy. `BUILD-AWS-010` → v1.8 with a supersede banner: `t4g.large` was $49 in the packet but is $32.70 in Mumbai, ALB dropped for Caddy, CI deferred. `R-8` fixed (it read `learn.quintt.co.in` versus itself). |
 | v1.22 | 2026-10-30 | Adds **`BUILD-LOCAL-012`** — the whole product on one machine, written for the three-to-four-day pause. Deployment is suspended; this packet is what the wait is spent on. It also produces the seed data (`B7`) that every redesign has been judged without. Order becomes: `BUILD-LOCAL-012` → `BUILD-FE-011` → `BUILD-AWS-010` when Wix returns. |
 | v1.21 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]] for the readable board: Track A six of nine, Track B unstarted, four Founder-only blockers. `BUILD-FE-011` is the only packet executable today. |
 | v1.20 | 2026-10-30 | `BUILD-AWS-010` v1.7. Provenance triage complete (49/7/5/0). **Track A is exhausted without Founder input** — domain decision, AWS credentials, Fly token, and `BEDROCK_MANTLE_API_KEY` provenance. R-17 names the last of those as the sharpest item in the programme: without it the migration succeeds and the tutor has no model. **Execution moves to `BUILD-FE-011`**, which needs no credentials and no domain. |

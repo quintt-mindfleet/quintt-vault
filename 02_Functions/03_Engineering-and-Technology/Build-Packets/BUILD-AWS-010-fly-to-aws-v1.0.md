@@ -2,8 +2,8 @@
 title: "BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo"
 type: sop
 status: living
-version: v1.7
-last_updated: 2026-10-30
+version: v1.8
+last_updated: 2026-11-02
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
@@ -22,6 +22,22 @@ related:
 
 # BUILD-AWS-010 — Fly to AWS, lift and shift, without breaking the demo
 
+> **BANNER — v1.8, 2 November 2026: the 5–6 November event runs on `BUILD-AWS-013`, not on this packet.**
+>
+> This packet remains the **permanent migration plan**. For the founder event on 5 and 6 November, `[[BUILD-AWS-013-event-deploy-v1.0]]` **supersedes steps 4, 6, and the build path of step 3**, for three reasons:
+>
+> | This packet says | The event does | Why |
+> |---|---|---|
+> | `t4g.large` 8 GB, **$49/month** | **`t4g.small` 2 GB, $8.18/month** | $49 was **us-east pricing applied to a Mumbai build**; `t4g.large` in `ap-south-1` is **$32.70**, not $49. Inference is remote, so the 8 GB was headroom for services that will not run before the event |
+> | ALB + ACM + DNS-validated certificate, **~$18/month** | **Caddy on the box, $0** | An ALB spreads load across availability zones. There is one AZ and one box by mandate. It buys nothing at 20 preview users |
+> | GitHub Actions → ECR for every repo | **local `docker build` → ECR → pull** | CI is the highest-variance component of a three-day deploy. It is the right answer by December, not by Thursday |
+> | Six services including `tutor`, `litellm`, `embeddings` | **frontend + api + Caddy only** | `VITE_TUTOR_ENABLED=false` for the event, which also dissolves `R-17` |
+> | Budget alarm at **$120** | **$50** | Against a real burn of ~$15/month, $120 is not an alarm, it is a receipt |
+>
+> **Everything else in this packet stands** — the rejected-options list, the DNS shape, the parameter inventory (`R-14`), the `MOCK_RETRIEVAL` warning, and the observability and rollback steps.
+>
+> **Also corrected in v1.8:** `R-8` was recorded throughout as *"`learn.quintt.co.in` versus `learn.quintt.co.in`"* — **a string compared with itself**, and therefore a question that could never be answered. The real ambiguity was `academy.quintt.co.in` versus `learn.quintt.co.in`, and the live DNS resolves it: `academy` points at `edu-os-frontend.fly.dev`, **a different product**, and `learn` points at the Academy frontend. **`learn.quintt.co.in` is the Academy. `academy.quintt.co.in` is not ours and must not be touched.**
+
 The deadline is Fly, not AWS. Fly deactivates in **three to five days**. Everything below exists to make the platform run somewhere else before that happens, with no refactor and no behavioural change.
 
 Target architecture, decided in `ADR-ENG-002` v1.1 and not open for re-litigation here:
@@ -35,7 +51,7 @@ Wix DNS:  learn.quintt.co.in  →  CNAME  →  ALB DNS name
              → Supabase (unchanged) · ECR · SSM Parameter Store
 ```
 
-Six services, thirteen Fly machines today, all in `sin`. Roughly **$79/month**, which is about twelve months of the $1,000 credits.
+Six services, thirteen Fly machines today, all in `sin`. Roughly **$79/month** on Fly — **but see the banner: the AWS replacement for the event is `~$15/month`, and this figure was never adjusted downward when the architecture shrank.**
 
 **Rejected and not to be re-proposed:** Route53 (the domain is at Wix), NAT Gateway (\$32.85/month per AZ), Fargate (needs NAT), RDS, EKS, Lightsail (no ALB, therefore no zero-downtime deploy), and staying on Fly.
 
