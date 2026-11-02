@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.23
+version: v1.24
 last_updated: 2026-11-02
 owner: Founder
 classification: internal
@@ -19,6 +19,7 @@ related:
   - "[[BUILD-CONTENT-008-chain-is-truth-v1.0]]"
   - "[[BUILD-AWS-010-fly-to-aws-v1.0]]"
   - "[[BUILD-AWS-013-event-deploy-v1.0]]"
+  - "[[AWS-Console-Runbook-2026-11-02-v1.0]]"
   - "[[BUILD-FE-011-shell-and-palette-v1.0]]"
   - "[[BUILD-LOCAL-012-local-environment-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
@@ -112,6 +113,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.24 | 2026-11-02 | Adds **`AWS-Console-Runbook`** — the event deploy clicked by hand, for a founder new to AWS. Includes a "what NOT to create" table and a ten-check verification. |
 | v1.23 | 2026-11-02 | Adds **`BUILD-AWS-013`** — the event deploy. `BUILD-AWS-010` → v1.8 with a supersede banner: `t4g.large` was $49 in the packet but is $32.70 in Mumbai, ALB dropped for Caddy, CI deferred. `R-8` fixed (it read `learn.quintt.co.in` versus itself). |
 | v1.22 | 2026-10-30 | Adds **`BUILD-LOCAL-012`** — the whole product on one machine, written for the three-to-four-day pause. Deployment is suspended; this packet is what the wait is spent on. It also produces the seed data (`B7`) that every redesign has been judged without. Order becomes: `BUILD-LOCAL-012` → `BUILD-FE-011` → `BUILD-AWS-010` when Wix returns. |
 | v1.21 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]] for the readable board: Track A six of nine, Track B unstarted, four Founder-only blockers. `BUILD-FE-011` is the only packet executable today. |
