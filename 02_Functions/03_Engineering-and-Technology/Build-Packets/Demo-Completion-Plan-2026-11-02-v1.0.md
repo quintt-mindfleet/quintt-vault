@@ -2,7 +2,7 @@
 title: "Demo Completion Plan — 5 November triage, AI Governance only"
 type: plan
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-02
 owner: Engineering
 classification: internal
@@ -78,6 +78,26 @@ Judged from the screenshot and the lesson corpus:
 
 ---
 
+## 2a — MEASURED, 3 November: the lesson screen is far more built than this plan assumed
+
+**Read the code before prescribing over it.** The findings, and what they change:
+
+| Found | Consequence |
+|---|---|
+| Lesson = **segments** (`hook / block / activity / session_close / buffer`) parsed from `##` headings by `src/lib/lesson-segments.ts` | **A card deck would fight the existing model.** Drop the "CONCEPT/DETAIL/DECISION/RECAP card deck" from §6 — it is a second, competing structure for the same thing |
+| **`ActivitySegment.tsx` already exists**, driven by JSON schemas with `textarea` / `select` / `text` field types | **A decision simulation is a new activity schema variant, not a new subsystem.** Additive, cheap, reuses auth, persistence, progress and completion |
+| Body `max-w-[78ch]`, `leading-[1.8]` | **78ch is too wide** for sustained reading. 62–72ch is the typographic standard. One class change, real effect |
+| Paragraph reveal at 400 ms, pacing gate, reading protocol rail, session-state card | **The "not boring" problem is largely already solved.** Do not rebuild the page |
+| `LessonMarkdown.tsx` is the single shared renderer | Callouts and citation blocks are **one component in one file**, applied everywhere at once |
+| No `lesson N of 25` in the lesson header | Genuine small gap. Cheap to add |
+| Activity schemas are JSON, in `frontmatter.segments[]` | The decision labs are **data**, not code, once the variant exists |
+
+**This is the same correction as the memory estimate, one layer up: the plan was describing work that was already done.** The Day 3 scope in §6 is rewritten below accordingly.
+
+**Scope removed: the card deck.** It would replace a segment system that already classifies, paces and gates content — with a second system that does a subset of the same job.
+
+---
+
 ## 3 — The cut that saves the project: Pyodide and "labs" are the wrong shape
 
 **Pyodide is a Python interpreter compiled to WebAssembly.** It exists so a learner can write and run code in a browser. That is the correct tool for the **FDE curriculum** — which is explicitly out of scope.
@@ -149,11 +169,17 @@ AWS:   frontend ──────────► api ────────�
 - **Deploy `api` + `frontend` to AWS exactly as they are now.** No redesign. The purpose is to prove the pipeline, the certificate and the DNS while there is slack to fix them.
 - Keep the current Fly deployment running. Do not destroy it — it is the rollback.
 
-### 3 November — the lesson surface
-- **Design system pass, scoped to the lesson screen only.** Type scale, spacing, reading measure, callout blocks, citation style.
-- **Card-format lesson template** — the container that everything else sits inside.
-- **8–10 animated SVG visuals.** One per governance concept, drawn to animate in place. Built as components with CSS keyframes; no animation library, no video assets.
-- **Two decision-simulation labs** wired into two lessons.
+### 3 November — the lesson surface, **corrected against the code (v1.1)**
+
+**Additive only. Nothing is rebuilt.**
+
+1. **Callouts + citation block in `LessonMarkdown.tsx`** — `NOTE` / `WARNING` / `GOVERNANCE` variants and a styled source block. **One file, appears in every lesson.**
+2. **Reading measure `78ch` → `68ch`.** One class.
+3. **Persistent lesson header**: programme name · `lesson N of 25` · estimated minutes.
+4. **Decision simulation as a new activity schema variant** — `{ type: "decision", choices: [...] }` rendered by `ActivitySegment`. Reuses the existing auth, persistence and completion path.
+5. **Two decision labs wired in.** Selection rule, so this is not a guess: **the two lessons that already have `activity_content`.** The product already decided those are the interactive ones — honour that decision rather than inventing a new one.
+6. **3–5 animated SVG visuals** (not 8–10), one per governance concept, CSS keyframes, no library.
+7. **Not doing:** the card deck, the page rebuild, a type-scale overhaul. §2a explains why.
 
 **This is the day that answers the "boring" complaint.** If only one day goes well, this is the one.
 
