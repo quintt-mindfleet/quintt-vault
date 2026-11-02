@@ -2,7 +2,7 @@
 title: "Relay Topology — two agents, two GitHub identities, one machine"
 type: sop
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-02
 owner: Engineering
 classification: internal
@@ -163,6 +163,40 @@ git fetch origin
 git switch main
 git pull --ff-only
 ```
+
+### 6a — The sync gate was too strict, and it blocked a correct pull
+
+**Observed 2 November, on the first live run.** The vault agent stopped as instructed:
+
+```
+ M 02_Functions/08_Legal-and-Governance/Registrations/certificate-of-incorporation-v1.0.md
+ M 02_Functions/08_Legal-and-Governance/Registrations/pan-card-v1.0.md
+?? .axxa/
+```
+
+**The stop was correct behaviour under a badly written gate.** The instruction was *"if `git status` is not empty, STOP"* — and that is wrong, because **a dirty working tree does not prevent a pull.** Only a dirty file **that the incoming commits also modify** does.
+
+Those two files live in `08_Legal-and-Governance/`. Every commit in this session touches `02_Functions/03_Engineering-and-Technology/` and `AGENTS.md`. **The sets do not intersect, so the pull would have fast-forwarded cleanly** — and it was blocked for nothing.
+
+**The gate was over-broad in the same way as every other defect in this programme:** it tested the wrong condition. "Is the tree clean?" is not the question. **"Do the local changes overlap what is arriving?"** is.
+
+**Corrected gate:**
+
+```bash
+cd "/Users/ag/AG Folder/Quintuple/Quintuple KB"
+git fetch origin
+git diff --name-only                         # local modifications
+git log --name-only --pretty=format: main..origin/main | sort -u   # arriving files
+
+# intersection:
+comm -12 <(git diff --name-only | sort -u) \
+         <(git log --name-only --pretty=format: main..origin/main | sort -u)
+```
+
+- **Empty intersection** → pull is safe. Proceed with `git pull --ff-only`.
+- **Non-empty intersection** → genuinely blocked. **STOP** and report the overlapping paths. Do not stash, reset, or resolve.
+
+**Untracked files (`??`) never block anything** unless an arriving commit adds a file at the same path, which the intersection above will show.
 
 **`--ff-only` is the safety.** If it refuses, the local clone has diverged — which is worth knowing and is not worth auto-repairing. **Never `git reset --hard`, never `git clean -fd`, never `git stash` on the user's behalf**, and never force. A vault that appears to need a reset has a local change worth reading first.
 
