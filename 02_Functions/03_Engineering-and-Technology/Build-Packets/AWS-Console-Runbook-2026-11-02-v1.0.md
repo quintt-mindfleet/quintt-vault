@@ -2,7 +2,7 @@
 title: "AWS Console Runbook — the event deploy, clicked by hand"
 type: runbook
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-02
 owner: Founder
 classification: internal
@@ -249,21 +249,144 @@ EC2 → left sidebar → **Network & Security** → **Elastic IPs** → **Alloca
 
 ---
 
-## Step 4 — What DNS will point at (reference only — do not edit DNS yet)
+## Step 4 — Wix DNS. Exact clicks, exact values.
 
-**Do not change anything at Wix until the instance is verified running at Step 2i and the Elastic IP is associated.** DNS records pointing at a dead IP produce a broken URL, and that is worse than not having flipped them.
+**Nothing in this section is optional, and nothing outside it may be changed.** The zone holds Zoho mail, SES, Vercel sites and an Okta tenant; a misplaced edit stops company email.
 
-When `BUILD-AWS-013` says to flip DNS, these are the records:
+### 4a — The one field everybody gets wrong
 
-| Host | Type | Value |
+Wix's DNS table displays `learn.quintt.co.in` in the **Host name** column, but the field you type into is **the subdomain only**. Wix appends `.quintt.co.in` itself.
+
+| What you type | What Wix creates |
+|---|---|
+| `learn` | `learn.quintt.co.in` ✅ |
+| `www.learn` | `www.learn.quintt.co.in` ✅ |
+| `api` | `api.quintt.co.in` ✅ |
+| `learn.quintt.co.in` | `learn.quintt.co.in.quintt.co.in` ❌ **broken** |
+
+**Type the subdomain. Never the whole domain.**
+
+### 4b — THE FOUR CHANGES
+
+**Elastic IP: `15.252.127.16`** (from Step 3).
+
+---
+
+**① REPLACE `learn`**
+
+The existing row is a **CNAME** and it must become an **A**. Wix will not let you change a record's type in place, so this is **delete then add**:
+
+1. In **CNAME (Aliases)**, find the row whose Host name is `learn.quintt.co.in`
+2. Hover it → **delete** (trash icon). *Record the old value first:* `z3z90r3.quintt-academy-academy-frontend.fly.dev`
+3. In the **A (Host)** section → **Add Record** (or `+ Add`):
+
+| Field | Value |
+|---|---|
+| **Host name** | `learn` |
+| **Value / Points to** | `15.252.127.16` |
+| **TTL** | `1 Hour` |
+
+4. **Save**
+
+---
+
+**② REPLACE `www.learn`**
+
+Same procedure, same type change:
+
+1. In **CNAME (Aliases)**, find `www.learn.quintt.co.in` → **delete**. *Old value to record:* `z3z90r3.quintt-academy-academy-frontend.fly.dev`
+2. **A (Host)** → **Add Record**:
+
+| Field | Value |
+|---|---|
+| **Host name** | `www.learn` |
+| **Value / Points to** | `15.252.127.16` |
+| **TTL** | `1 Hour` |
+
+3. **Save**
+
+---
+
+**③ ADD `api` — this one is brand new**
+
+There is no `api` record today. Without it the frontend loads and then calls a hostname that does not exist — the exact `undefined` failure the bundle check exists to prevent.
+
+**A (Host)** → **Add Record**:
+
+| Field | Value |
+|---|---|
+| **Host name** | `api` |
+| **Value / Points to** | `15.252.127.16` |
+| **TTL** | `1 Hour` |
+
+**Save**
+
+---
+
+**④ DELETE the five stale Fly / Railway records**
+
+All five point at services this deployment is leaving. Each is a lie to whoever debugs this next.
+
+| Section | Host name | Current value |
 |---|---|---|
-| `learn` | **A** | Elastic IP |
-| `www.learn` | **A** | Elastic IP |
-| `api` | **A** | Elastic IP (new record) |
+| CNAME | `_acme-challenge.learn.quintt.co.in` | `learn.quintt.co.in.z3z90r3.flydns.net` |
+| CNAME | `_acme-challenge.www.learn.quintt.co.in` | `www.learn.quintt.co.in.z3z90r3.flydns.net` |
+| TXT | `_fly-ownership.learn.quintt.co.in` | `app-z3z90r3` |
+| TXT | `_fly-ownership.www.learn.quintt.co.in` | `app-z3z90r3` |
+| TXT | `_railway-verify.learn.quintt.co.in` | `railway-verify=a0f7ea89...` |
 
-And these five stale records get **deleted**: `_acme-challenge.learn`, `_acme-challenge.www.learn`, `_fly-ownership.learn`, `_fly-ownership.www.learn`, `_railway-verify.learn`.
+**These are safe to delete** because the new setup uses **HTTP-01**, which needs no DNS records at all.
 
-**The full DNS procedure, including everything that must not be touched, is `BUILD-AWS-013` Step 2. Do not improvise it from this table.**
+### 4c — DO NOT TOUCH — read this list twice
+
+| Record | Why |
+|---|---|
+| **`quintt.co.in`** and **`www.quintt.co.in`** (A → `213.188.213.251`) | the **Wix marketing site**. Changing these takes the company website down |
+| **`academy.quintt.co.in`** (CNAME → `edu-os-frontend.fly.dev`) | **a different product.** Not ours, not this deployment |
+| `app`, `portfolio`, `try` (CNAME → vercel) | live sites |
+| `login` (CNAME → okta) | the identity tenant |
+| `send`, `rsend`, `bounce-zem`, `send.auth` | email sending (SES / Zepto) |
+| `_dmarc`, `19152323._domainkey`, `resend._domainkey`, `zmail._domainkey` | **email authentication. Deleting any one of these starts marking company mail as spam** |
+| `quintt.co.in` MX ×3 (Zoho) | **company email stops** |
+| `_acme-challenge.quintt.co.in`, `_acme-challenge.www.quintt.co.in` | belong to the marketing site's own certificate |
+| `_fly-ownership.www.quintt.co.in` | marketing site |
+| all `_vercel` TXT, `google-site-verification`, `openai-domain-verification`, `zoho-verification`, `subdomain-owner-verification` | domain verification. Removing them de-verifies the domain |
+| **Nameservers `ns4/ns5.wixdns.net`** | **leave alone. No Route 53, no nameserver migration** |
+
+### 4d — Verify before you close the tab
+
+The DNS table should now show, and show only these new entries:
+
+```
+A     learn          15.252.127.16    1 Hour
+A     www.learn      15.252.127.16    1 Hour
+A     api            15.252.127.16    1 Hour
+```
+
+Count check: **three A records all reading `15.252.127.16`**, plus the two original `213.188.213.251` apex records = **five A records total**. If there are four, one of the three is missing. If there are six, a duplicate was created with the wrong host name.
+
+Then, from a terminal, **wait up to one hour** and run:
+
+```bash
+for h in learn.quintt.co.in www.learn.quintt.co.in api.quintt.co.in; do
+  printf '%-24s %s\n' "$h" "$(dig +short "$h" | tail -1)"
+done
+```
+
+**Expect `15.252.127.16` on all three.** Cached answers may still show the old `fly.dev` value for up to an hour — that is propagation, not error.
+
+**`https://learn.quintt.co.in` will now fail.** Connection refused, no certificate yet. **Expected. Do not debug it** — Caddy has not been started.
+
+### 4e — Rollback, if the deploy fails on the day
+
+Keep these two lines. Restoring them returns the previous working site **within an hour**, because the Fly app still exists and is only suspended:
+
+```
+CNAME   learn       → z3z90r3.quintt-academy-academy-frontend.fly.dev   1 Hour
+CNAME   www.learn   → z3z90r3.quintt-academy-academy-frontend.fly.dev   1 Hour
+```
+
+**This is why the Fly apps are suspended, never destroyed.**
 
 ---
 
