@@ -1,6 +1,6 @@
 ---
 title: "BUILD-AWS-013 — Event Deploy: the minimal AWS stack, live by 5 November"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-02
 owner: Engineering
@@ -137,6 +137,44 @@ done
 
 ---
 
+### Step 0 — RESULT, 2 November: the topology was not what this packet assumed
+
+| Question | Answer |
+|---|---|
+| Services | `api` · **3000** (host 8000:3000) · `frontend` · **3000** (host 3000:3000) · `tutor` 3001 · `litellm` 4000 · `embeddings` **commented out** |
+| Edge | **none — no proxy at all.** The frontend is a bare container on host port 3000 |
+| Frontend image | `FROM node:22-slim` builder **and** runner; **`EXPOSE 3000`; node `server.mjs`, not nginx** |
+| Frontend ARGs | `VITE_API_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_TUTOR_ENABLED` |
+| Api | `ENV PORT=3000`, `EXPOSE 3000` |
+| Existing Caddyfile | **none** |
+| Hardcoded hosts | `docker/compose.aws.yml:10` → `http://localhost:3000/health` (healthcheck inside the container — **correct and safe**) |
+
+**Three corrections, all found by asking before acting.**
+
+**1. Every Caddyfile in this document would have produced a 502 on every page.** This packet and the console runbook both guessed `academy-api:8000`. **Both containers listen on 3000.** A proxy pointing at a port nothing listens on is the least intuitive failure in the stack: containers report *healthy*, the proxy logs nothing, every request returns an empty 502.
+
+**2. The frontend is a node server, not nginx.** The `R-15` verification grepped `/usr/share/nginx/html/assets/`, which does not exist in this image. It would have returned **nothing**, and the rule says "if you see nothing, do not push" — so it would have **blocked a correct build** the night before the demo. **A check whose failure mode is indistinguishable from its pass condition is not a check.**
+
+**3. `tutor`, `litellm`, `embeddings` share the same compose file.** For the event only `api` and `frontend` start, plus Caddy. Service names on the command line are the trim — no file edit, no second compose file to drift.
+
+### OPEN — the compose file is not on `main`
+
+The recon reports the source as **`feat/aws-lift-and-shift`, not `main`**. Every `feat/*` branch verified during branch remediation was `ahead_by = 0`, **but that check ran against `origin`, and a local-only branch never appears there.**
+
+**Until resolved, the only definition of how this product runs in production exists as an unpushed file on one machine.**
+
+```bash
+cd /path/to/academy-infra
+git branch --show-current
+git cat-file -e origin/main:docker/compose.aws.yml && echo "ON MAIN" || echo "NOT ON MAIN"
+git branch -a --contains $(git log -1 --format=%H -- docker/compose.aws.yml)
+git ls-remote --heads origin | sed 's|.*refs/heads/||' | sort
+```
+
+**Stop before Step 5 if it is not on `main`.** Images built from an unreproducible source are images nobody can rebuild on the 4th.
+
+---
+
 ## Step 1 — Preflight. Five commands. All must be green.
 
 ```bash
@@ -155,9 +193,17 @@ aws ec2 describe-regions --region-names ap-south-1 --query 'Regions[0].RegionNam
 
 ---
 
-## Step 2 — DNS at Wix. **Do this first, on day one.**
+## Step 2 — DNS at Wix. **After the stack answers locally.**
 
-Records propagate for an hour. Flip them **now**, pointing at an IP that does not yet answer, rather than flipping them on demo morning.
+**Revised in v1.1.** v1.0 said flip on day one. The Founder held the change until something was deployed, and **that was the better call** — flipping early traded a broken demo URL for an hour and bought nothing, because Caddy cannot obtain a certificate until the name resolves to this box anyway.
+
+**Correct order:**
+
+```
+images pulled → containers up → curl localhost:3000 answers → FLIP DNS → Caddy starts → cert in ~60s
+```
+
+**HTTP-01 needs the name to resolve here.** Caddy proves control of `learn.quintt.co.in` by serving a token on port 80 at that hostname. A Caddy started before propagation fails and retries automatically every few minutes — nothing needs restarting.
 
 **Create the Elastic IP before the DNS change so the value is known.**
 
@@ -269,7 +315,7 @@ sudo dnf install -y amazon-cloudwatch-agent   # log shipping, Step 7
 
 learn.quintt.co.in, www.learn.quintt.co.in {
   encode gzip
-  reverse_proxy academy-frontend:3000
+  reverse_proxy frontend:3000
   log {
     output file /var/log/caddy/frontend.log
   }
@@ -277,14 +323,16 @@ learn.quintt.co.in, www.learn.quintt.co.in {
 
 api.quintt.co.in {
   encode gzip
-  reverse_proxy academy-api:8000
+  reverse_proxy api:3000
   log {
     output file /var/log/caddy/api.log
   }
 }
 ```
 
-**The two upstream names and ports above are placeholders that Step 0 must confirm.** If the recon returns different ports, **use the recon values, not these.** A Caddyfile with the wrong upstream is a 502 on every page while the container reports healthy — the most confusing possible failure.
+**Corrected in v1.1 from the Step 0 recon: both upstreams are port `3000`, and the targets are the compose service names `frontend` and `api`.** v1.0 guessed `8000` for the api, which would have been a 502 on every request while both containers reported healthy.
+
+**Both containers bind 3000 in their own network namespace, so there is no conflict.** Caddy reaches them by service name over the compose network; the host mappings (`8000:3000`, `3000:3000`) are **not used by Caddy** and are blocked from the internet by the security group anyway.
 
 Caddy obtains certificates automatically over **HTTP-01** on ports 80/443, which Step 3 opened. **No certificate upload, no ACM, no DNS record to add.**
 
@@ -294,6 +342,40 @@ docker compose -f docker/compose.edge.yml ps
 ```
 
 **`restart: unless-stopped` on every service, and Docker enabled at boot.** An instance reboot at 09:40 on the 5th must not be a manual recovery.
+
+### Starting two services out of five, without editing the compose file
+
+**The event runs `api`, `frontend` and Caddy only.** Naming services on the command line is the whole trim:
+
+```bash
+cd /opt/academy
+export ECR=<account>.dkr.ecr.ap-south-1.amazonaws.com
+export TAG=r1
+aws ecr get-login-password --region ap-south-1 | \
+  docker login --username AWS --password-stdin $ECR
+
+docker compose -f docker/compose.aws.yml -f docker/compose.edge.yml \
+  up -d api frontend caddy
+```
+
+**Do not start `tutor` or `litellm`.** On a 2 GB box two extra services are what turns a working demo into a swap-thrashing one, and `VITE_TUTOR_ENABLED=false` means the frontend never calls them.
+
+**Prove both answer before touching DNS:**
+
+```bash
+curl -s -o /dev/null -w "frontend %{http_code}\n" http://localhost:3000/
+curl -s -o /dev/null -w "api      %{http_code}\n" http://localhost:8000/health
+docker stats --no-stream --format "table {{.Name}}\t{{.MemUsage}}"
+```
+
+**If Caddy returns 502 while both containers are healthy**, the upstream is wrong — confirm both are on the same network:
+
+```bash
+docker compose -f docker/compose.aws.yml exec caddy wget -qO- http://frontend:3000/ | head -c 200
+docker compose -f docker/compose.aws.yml exec caddy wget -qO- http://api:3000/health
+```
+
+**If the second fails with "connection refused" while `localhost:8000` works, the api binds `127.0.0.1` inside its container rather than `0.0.0.0`.** One-line fix in the app, and invisible from outside the container.
 
 ---
 
@@ -331,15 +413,31 @@ Vite inlines every `VITE_*` at build. **A wrong `VITE_API_URL` produces a fronte
 
 **Prove it in the bundle before pushing:**
 
+**Corrected in v1.1.** v1.0 grepped `/usr/share/nginx/html/assets/`, but this image is **`node:22-slim` running `server.mjs`** — no nginx, no such directory. That grep returns nothing, and "if you see nothing, do not push" would have **blocked a correct build**. Discover the layout, then grep it:
+
 ```bash
 cd /path/to/academy-frontend
-docker run --rm --platform linux/arm64 --entrypoint sh $ECR/academy/frontend:r1 \
-  -c "grep -ro 'https://[a-z0-9.-]*' /usr/share/nginx/html/assets/ | sort -u | head"
+IMG=$ECR/academy/frontend:r1
+
+docker run --rm --platform linux/arm64 --entrypoint sh $IMG \
+  -c "ls -la /app 2>/dev/null; find / -maxdepth 4 -type d -name assets 2>/dev/null | head"
+
+docker run --rm --platform linux/arm64 --entrypoint sh $IMG \
+  -c "grep -rhoE 'https://[a-z0-9.-]+' /app --include='*.js' --include='*.mjs' --include='*.html' 2>/dev/null | sort -u"
 ```
 
-**Expect `https://api.quintt.co.in` and the Supabase host. If you see `localhost`, `undefined`, or nothing, do not push — rebuild.** That grep is the entire defence for `R-15`.
+**Pass condition, stated as a positive rather than a silence:**
+
+- `https://api.quintt.co.in` **must appear**
+- the Supabase host **must appear**
+- `localhost` and `undefined` **must not appear**
+- **zero results is a FAILURE** — it means the grep looked in the wrong place. Widen to `/` before concluding anything
+
+**That is the entire defence for `R-15`**, and it only works if a wrong answer looks different from a right one.
 
 **`--platform linux/arm64` is mandatory.** The instance is Graviton. An `amd64` image builds cleanly, pushes cleanly, and fails at `exec format error` on the box.
+
+**On an Intel/Windows machine the frontend build runs under QEMU emulation — 5 to 15 minutes is normal, not a hang.** Do not cancel at the 5-minute mark and start debugging; check `docker stats` for CPU activity instead. On Apple Silicon it is native and fast.
 
 **Fallback if ECR auth misbehaves:** `docker save $ECR/academy/api:r1 | ssh ... 'docker load'`. Slower, zero moving parts, and it is the right choice at 23:00 on the 4th.
 
@@ -462,7 +560,8 @@ Not a smoke test. **The actual journey, on the actual URL, on a phone as well as
 
 | Symptom | First check | Do not |
 |---|---|---|
-| 502 on every page | `docker compose ps`; Caddy upstream name and port | rebuild anything |
+| 502 on every page | `docker compose ps`; **both services listen on 3000** — Caddyfile must say `frontend:3000` and `api:3000` | rebuild anything |
+| 502 only on api | `docker compose exec caddy wget -qO- http://api:3000/health`; connection refused means the api binds `127.0.0.1` inside its container | change the Caddyfile |
 | 526 / cert error | ports 80/443 in the security group; `dig` still on fly.dev | add a DNS record |
 | Login fails, page loads | Supabase URL/key baked into the bundle | alter RLS |
 | Empty catalogue | seed count, not the UI | reseed blindly |
