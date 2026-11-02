@@ -2,7 +2,7 @@
 title: "Relay Topology — two agents, two GitHub identities, one machine"
 type: sop
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-02
 owner: Engineering
 classification: internal
@@ -52,11 +52,34 @@ Sequence that produces a silent wrong-account operation:
 
 ---
 
+## 2a — CORRECTION, 2 November: the vault pushes over SSH, so `git` was never at risk
+
+**Measured by the vault agent on the actual machine, and it narrows the hazard substantially.**
+
+```
+remote        git@github.com:quintt-mindfleet/quintt-vault.git
+key           ~/.ssh/id_ed25519_quintt-mindfleet
+gh protocol   https, active account = quintt-ai
+```
+
+**`git push` from the vault uses the SSH key named in the remote — it does not consult `gh` at all.** So the vault's commits and pushes were never affected by what the academy agent did to `gh`. The Git-over-SSH path was already correct, with the correct key, before any of this was written down.
+
+**What is affected is narrower and more specific: every `gh` subcommand, and only those** — `gh pr create`, `gh pr merge`, `gh issue`, `gh api`, `gh repo clone`. Those use the active account, which is global. That is exactly the class of command this programme runs on every branch: create PR, merge it, delete the branch.
+
+**So the corrected rule is narrower than v1.0 stated, and the distinction matters:**
+
+| Operation | Mechanism | Exposed to account switching? |
+|---|---|---|
+| `git fetch / pull / push` | remote URL + SSH key | **no** |
+| `gh pr create / merge / api` | active `gh` account | **yes** |
+
+**Guessing which one a failing command used is the actual error.** A `Repository not found` in this setup means a `gh` command ran as the wrong account — never that the repo is gone, and never that the key is wrong.
+
 ## 3 — The rule, stated once
 
-> **`gh auth switch` is not a setup step. It is the first command of every git operation, and `gh auth status` is the proof that it took.**
+> **`gh auth status` is the first command of any relay that will use `gh`, and its output is the proof. `git` operations over SSH additionally require nothing.**
 
-Every relay to either agent opens with the same three lines:
+Every relay that touches `gh` opens with the same two lines:
 
 ```bash
 gh auth switch --user <the-org-account> 2>&1 | tail -1
@@ -66,6 +89,8 @@ gh auth status 2>&1 | sed -n '1,6p'          # the active account MUST match
 **Paste the `gh auth status` output.** Not "switched" — the output. An agent that says it switched and did not is the whole failure mode.
 
 **If `gh auth status` shows two accounts and the wrong one active, stop and switch.** Do not proceed and interpret the resulting error later.
+
+**And the reverse, which cost real time on 2 November:** the vault agent spent a cycle diagnosing this before anyone noticed the vault's `git` path was already correct. **Read the remote URL first.** `git remote -v` tells you in one line whether a push can depend on `gh` at all.
 
 ---
 

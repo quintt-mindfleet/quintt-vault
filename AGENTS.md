@@ -76,3 +76,34 @@ Any fail → STOP, report, fix. Do not commit a non-compliant document.
   **Content is still frozen.** A vertical document is never rewritten to reflect a dated decision; the
   superseded fact stays where it is and the banner names the winner. The join is maintained in
   `02_Functions/03_Engineering-and-Technology/Programme/Vertical-Core-Docs-Linkage-Registry-v1.0.md`.
+
+## GitHub identity — this vault is `quintt-mindfleet`, and only that
+
+This Mac also hosts the MindFleet Academy repositories under a **different GitHub
+account, `quintt-ai`**. The two identities share one machine and one `gh` config.
+
+**`gh auth switch` is global, not per-window and not per-repo.** Whichever window
+switched last has set the active account for every `gh` command on the machine.
+
+Measured facts, 2 November:
+
+- This repository's remote is **SSH** (`git@github.com:quintt-mindfleet/quintt-vault.git`)
+  with key `~/.ssh/id_ed25519_quintt-mindfleet`. **`git fetch`, `pull` and `push`
+  do not consult `gh` and are unaffected by any switch.**
+- **`gh pr create`, `gh pr merge`, `gh api`, `gh repo` DO consult the active account.**
+
+**Before any `gh` command in this vault:**
+
+```bash
+gh auth status 2>&1 | sed -n '1,6p'
+```
+
+The active account must be **`quintt-mindfleet`**. If it is `quintt-ai`, switch it
+before proceeding. **Never** conclude the repository is missing from a
+`Repository not found` error — in this setup that message means the wrong account
+is active, nothing else.
+
+**Never run `gh auth logout` or remove either account.** Both are required on this
+machine; they belong to different agents working in different windows.
+
+Full reasoning: `02_Functions/03_Engineering-and-Technology/Relay-Topology-2026-11-02-v1.0.md`.
