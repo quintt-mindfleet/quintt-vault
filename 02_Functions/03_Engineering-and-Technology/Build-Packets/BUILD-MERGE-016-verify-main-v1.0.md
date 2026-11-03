@@ -2,7 +2,7 @@
 title: "BUILD-MERGE-016 — Is main actually main? A read-only merge-readiness audit"
 type: build-packet
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-03
 owner: Engineering
 classification: internal
@@ -135,3 +135,41 @@ Then, per repository, **for every branch not contained in `main`:**
 - **Stashes and detached HEADs reported**, including "none" explicitly.
 - **The sixth repository identified.**
 - **Nothing merged, nothing pushed, nothing deleted, nothing built.**
+
+---
+
+## 9 — RESULTS, 3 November (Phase A executed on the Mac)
+
+**Gate passed**: `/Users/ag/AG Folder/…/MindFleet Academy`, every repo `shallow: false`, every repo on `main`. **The audit is a measurement, not an inference.**
+
+| Repo | `main` | `origin/main` | Unpushed | Stale | Dirty | Stash | Unmerged branches |
+|---|---|---|---|---|---|---|---|
+| `academy-platform` | `63e2979` | same | 0 | 0 | 0 | 0 | **12** |
+| `academy-api` | `c5fec3a` | same | 0 | 0 | 0 | **1** | **8** |
+| `academy-tutor` | `bb06453` | same | 0 | 0 | 0 | 0 | **0** |
+| `academy-frontend` | `412b26b` | same | 0 | 0 | **27** | 0 | **5** |
+| `academy-infra` | `c0a98f9` | same | 0 | 0 | 0 | 0 | **0** |
+
+### The answer to the question that was asked
+
+**`main` is main in all five.** No repository has merged-but-unpushed work — the silent defeat of fact #2 did not occur. **The four facts measured, and three were clean.**
+
+**So the merge phase this packet was Phase A of is almost a no-op.** Nineteen unmerged branches exist and **not one of them should be merged**: every one is behind `main` by between 1 and 126 commits, dated 19 August to 30 October. Merging a branch 126 commits behind does not bring work forward — it reinstates superseded code.
+
+### What is actually unpushed
+
+1. **`academy-frontend`: 27 modified files.** The only genuinely dirty tree in the programme. `r4` was built at `2026-11-03T10:26` from this tree, which is the most likely reason it differs from a clean build of `412b26b`. **Invisible to every cloud lane.** Inspect and commit before any lane opens.
+2. **`academy-api`: one stash** — `WIP on main: c8dac72`, i.e. based on a commit that is already in `main`. Inspect before deciding; a stash is the one category that survives a push and stays invisible.
+
+### Two corrections this audit produced
+
+- **`academy-platform-items` is not a repository.** It is a **linked worktree of `academy-platform`** at `feat/items-tier1-reconcile`, and that branch is already contained in `main` — the Tier 2 item bank (S10–S15, 90 items, validated) is on main. **N-61 closes. All curriculum content lives in `academy-platform`.**
+- **`academy-frontend-deployed` still points at `quintt-mindfleet`**, not `quintt-ai`, and is 90 ahead / 134 behind its own remote. It is archived and must not be opened by a lane, because a push from it would land on the wrong account.
+
+### And one find that changes a later packet
+
+**Three recent unmerged branches are `BUILD-CI-014`, already written on 30 October:** `academy-api/feat/aws-image-publish`, `academy-api/ci/verify-0083`, `academy-frontend/fix/publish-build-args` — the OIDC→ECR publish workflow and the build-arg fix. `academy-tutor` and `academy-infra` carry the same branch **merged**. **CI-014 on 6–7 November is therefore merge-and-verify, not build.**
+
+### Phase B, restated
+
+**No branch merges.** Commit the frontend working tree, resolve the api stash, then open the lanes. `BUILD-MERGE-017` (if written) is a commit packet, not a merge packet.
