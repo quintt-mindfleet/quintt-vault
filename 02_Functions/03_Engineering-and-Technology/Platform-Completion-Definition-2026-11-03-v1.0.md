@@ -2,7 +2,7 @@
 title: "Platform Completion — the definition of done for AI Governance"
 type: plan
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-03
 owner: Founder
 classification: internal
@@ -84,6 +84,46 @@ For each, the audit records exactly one of:
 | **ABSENT** | the route does not exist |
 
 **No estimates, no intuition.** The audit answers by using the product.
+
+---
+
+## 4a — AUDIT RESULT, 3 November: measured, not estimated
+
+**The audit ran. These are counts, not impressions.**
+
+| Measure | Result |
+|---|---|
+| Lessons | **25** — Tier 1 = **10**, Tier 2 = **15** |
+| Have body content | **25 / 25** |
+| Have session closer | **25 / 25** |
+| Have hook content | **9 / 25** |
+| **Have activity content** | **9 / 25** |
+| **Empty activity** | **16 lessons — S10 of Tier 1, and *all fifteen* Tier 2 lessons** |
+| Lessons with callout markers | 3 (S01–S03), 9 marker lines |
+
+**My §5 estimate said 5 of 25. The real number is 9 — and it does not help.** The distribution is the problem, not the total: **Tier 1 is nine-tenths complete and Tier 2 is not started.** A learner finishing Tier 1 at lesson 10 hits a wall and reads fifteen lessons with no activity at all.
+
+**So the authoring job is 16 lessons, and it is entirely concentrated in the second half of the programme** — which is also the half that carries the frameworks buyers will ask about (NIST, EU AI Act, DPDPA, RBI, IRDAI).
+
+### The finding that matters more than the count
+
+**No activity-submission table exists.** Activity content is authored in nine lessons, and **activity responses are not persisted anywhere.** The `progress` table records completion, not what the learner wrote.
+
+**That is criterion 4 failing outright** — assessment produces no feedback and stores nothing. It is a schema gap, not a UI gap, and it is invisible from the front end because the activity form submits and the lesson advances regardless.
+
+### Navigation audit — 18 unique routes, 19 menu rows
+
+| Classification | Count | Which |
+|---|---|---|
+| **REAL** | **8** | Dashboard, My Learning, Progress, Certificates, Capstone, Viva, Support, Profile |
+| **PARTIAL** | **8** | Escalation Queue, Review-adjacent admin ×5, Preferences, Billing |
+| **FACADE** | **2** | Faculty (*"review queue is not yet connected"*), Review (*"not yet available"*) |
+
+**`/faculty/escalation-queue` appears twice** — as *"Escalation Queue"* and *"Support queue"*. One route, two menu entries.
+
+**Six of the eight REAL surfaces are learner-facing and working.** That is a materially better product than this document assumed when it was written an hour ago. **Criterion 8 fails on exactly two rows, and both are honestly labelled as not-yet rather than pretending** — which is the better failure.
+
+**Limitation to record:** admin surfaces were classified as *"PARTIAL / role-gated"* because **no admin demo credential exists**, and the assessor account is stuck at `/onboarding`. Those five are unverified, not verified-working.
 
 ---
 
