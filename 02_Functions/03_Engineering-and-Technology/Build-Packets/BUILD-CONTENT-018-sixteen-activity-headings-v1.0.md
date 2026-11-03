@@ -2,7 +2,7 @@
 title: "BUILD-CONTENT-018 — The sixteen lessons need a heading, not a rewrite"
 type: build-packet
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-03
 owner: Engineering
 classification: internal
@@ -270,3 +270,44 @@ select substring(content from '(?n)^##[[:space:]]+Activity[^\n]*') as heading,
 - **T2-S06's heading reads `## Activity 1 — The credit assessment MAP output`.**
 - **No `self_paced_activities` changed. No `activity_content` touched. No frontend change.**
 - **A Tier 2 lesson opened in the browser shows a fillable form — verified by eye.** The heading existing and the form rendering are different claims, and this programme has been burned by the difference.
+
+
+---
+
+## 8 — RESULTS, 3 November — applied and verified
+
+**Pre-flight, run by Lane Platform against production:** `would_change 16 · already_has 7 · no_definition 2 · missing_anchor 0 · total 25`. **Row count 16.** The four anchors per lesson matched §4 exactly: **T1-S10 `has_programme_close = true, has_session_close = false`** — the case v1.0 got wrong — and **S05/S06/S07 `has_appendix = true`**.
+
+**Applied via connector** (rolls back on failure, records in the ledger).
+
+**Verified after, by query:**
+
+| Check | Result |
+|---|---|
+| Lessons with an Activity heading | **25 of 25** |
+| Placements inserted | **16** |
+| Duplicates | **none** — 16 lessons hold exactly one Activity heading, 9 hold two |
+| T2-S06 order | `## Hour 3 …` → **`## Activity 1 — The credit assessment MAP output`** → `## Appendix …` → `## Session close` |
+| T1-S10 | inserted before **`## Programme close`** — the anchor v1.0 would have missed |
+| Paragraph provenance | T2-S06's paragraph is its own `guidance` field, verbatim |
+
+**The anchor order did real work, not just defensive work.** In S05–S07 a `## Session close`-gated insert would have placed the activity **after the appendix** — reference material a learner reads last. The measured order put it where the lesson actually ends its teaching, and it was the right call for a reason the v1.0 packet could not have given.
+
+**`(?n)` compiled on first attempt.** Had it been `(?m)`, the DO block would have errored; had the flag been dropped, `^` would match only at string start and **sixteen lessons would have been skipped as `already-has-activity`, reported as a clean run.**
+
+### What this does NOT mean
+
+**`has_activity_heading = true` for all 25 is now true and misleading (N-250).**
+
+- **23 lessons:** the heading matches a `self_paced_activities` entry → parser attaches the schema → **a fillable form renders.**
+- **`T1-S01` and `T1-S02`:** a `## Activity` heading with prose and **no definition** → **nothing to answer.** The heading is real; the form is not.
+
+**A single boolean across the curriculum now reads as uniform success.** Any future audit must count **headings that match a definition**, not headings — the same defect as the "9 activities" figure, in a new column. **G5 stays open because of this, not despite it.**
+
+### And criterion 4 now fails in a louder way
+
+**Table** live · **endpoint** committed but unmerged · **headings** live · **submit call** absent.
+
+**A learner opening a Tier 2 lesson today sees a fillable form, types an answer, presses Submit, and the lesson advances with the answer going nowhere.** Before this migration the form did not appear; **now it appears and lies.**
+
+**That is a worse demo and a better problem** — the failure is now one the Founder can show in ten seconds rather than one only the database can prove.
