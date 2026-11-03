@@ -2,7 +2,7 @@
 title: "BUILD-SALVAGE-015 — Close out the opencode session and hand the five repos to Arena lanes"
 type: build-packet
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-03
 owner: Engineering
 classification: internal
@@ -30,6 +30,10 @@ related:
 > **A cloud coding agent clones from GitHub. It cannot see your disk.**
 
 Local uncommitted work exists **only on the Mac**. It is invisible to GitHub, to a PR-based cloud agent, to any browser session. If the salvage is attempted by an agent that clones from the remote, **it will report success on a repository that is missing the work** — and the work stays on the disused machine until someone deletes the folder.
+
+> **FIRED IN PRACTICE, 3 November (N-198).** The first lane answered *"Yes — I can read this machine's filesystem directly"* while running at `/home/user/academy-platform` on branch `arena/f5158910-academy-platform` — **a sandbox clone of the GitHub repo, telling the truth about its own machine.** A fresh clone is always clean, so *"nothing to salvage"* and *"I cannot see where the work is"* are the same output.
+>
+> **The three discriminators, which belong in every future census:** `pwd` prints a `/home/user/…` or `/workspace/…` path · the branch starts with `arena/` · `git rev-parse --is-shallow-repository` prints `true`. **Any one of them means the agent is not on the Founder's machine, and the census must be run by the Founder instead.**
 
 **So the salvage must run in a local agent with filesystem access to the working folder** — VS Code Copilot in the editor, on the Mac, with the repository folder open. **If the only Copilot available is the cloud PR agent, stop: it cannot do this job at all, and saying so costs one message instead of a silent loss.**
 
@@ -216,6 +220,8 @@ The salvage produces, for the first time, **a pushed tree per repository**. That
 ---
 
 ## 7 — Report format — this is the deliverable
+
+*(§6 note, 3 Nov: `academy-platform` main is **`63e2979`**, not `1d10c56` — the callouts were pushed as a migration. See N-197.)*
 
 One table, eight rows. Fill it as you go, and paste it whole.
 
