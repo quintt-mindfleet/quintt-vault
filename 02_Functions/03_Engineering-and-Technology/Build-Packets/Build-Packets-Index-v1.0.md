@@ -2,8 +2,8 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.24
-last_updated: 2026-11-02
+version: v1.25
+last_updated: 2026-11-03
 owner: Founder
 classification: internal
 agent_scope: internal-exclude
@@ -19,6 +19,7 @@ related:
   - "[[BUILD-CONTENT-008-chain-is-truth-v1.0]]"
   - "[[BUILD-AWS-010-fly-to-aws-v1.0]]"
   - "[[BUILD-AWS-013-event-deploy-v1.0]]"
+  - "[[BUILD-SALVAGE-015-opencode-closeout-v1.0]]"
   - "[[AWS-Console-Runbook-2026-11-02-v1.0]]"
   - "[[BUILD-FE-011-shell-and-palette-v1.0]]"
   - "[[BUILD-LOCAL-012-local-environment-v1.0]]"
@@ -61,6 +62,7 @@ Reconciliation is closed. These two carry the work that has a deadline.
 |---|---|---|---|
 | `BUILD-AWS-013` | **academy-infra** + **academy-platform** | 8 | **The event packet.** `t4g.small`, Caddy instead of ALB, no tutor, local build → ECR, ~$15/month. Answers one question: is the platform on a real URL with real seed data and a working login **before 5 November**. Supersedes `BUILD-AWS-010` steps 4, 6 and the build path of 3 |
 | `BUILD-AWS-010` | **academy-infra** | 9 | Can the six services that run on Fly run on one EC2 instance behind an ALB, in Mumbai, with a two-minute zero-downtime deploy and a one-command rollback — before Fly deactivates |
+| `BUILD-SALVAGE-015` | **all eight** (five lanes + three non-lanes) | 5 | **The handover packet.** opencode is out of credit for ~19 h, so the codify agent is replaced by **five Arena lanes, one repository each**. Before a lane can start, every repository must be pushed — a lane can only see pushed bytes. Census, pre-salvage hashes, one commit per repo, no force, no fixes. Answers: **is anything on this machine unsaved, and can a blind lane start from `main`?** |
 | `BUILD-FE-011` | **academy-frontend** | 7 | Does the product stop looking unfinished: the palette applied, the watermark out of the content layer, the viewport used, the learner navigation reduced to four items |
 
 **Deployment is unpaused (2 Nov).** Wix access returned, so the DNS blocker is gone. The 5–6 November founder event needs a live product: **`BUILD-AWS-013` is now the packet that runs, and it is the only one with a clock.** It is `BUILD-AWS-010` cut down to the three services and one box the event actually needs — no ALB, no CI, no tutor, ~$15/month instead of ~$99. `BUILD-LOCAL-012` resumes on 7 November.
@@ -113,6 +115,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.25 | 2026-11-03 | Adds **`BUILD-SALVAGE-015`** — the opencode closeout and the five-lane handover. Splits the relay from *one agent, five repos* to *five agents, one repo each*; the packet exists because a blind lane that starts from an un-pushed tree writes over work nobody can see. |
 | v1.24 | 2026-11-02 | Adds **`AWS-Console-Runbook`** — the event deploy clicked by hand, for a founder new to AWS. Includes a "what NOT to create" table and a ten-check verification. |
 | v1.23 | 2026-11-02 | Adds **`BUILD-AWS-013`** — the event deploy. `BUILD-AWS-010` → v1.8 with a supersede banner: `t4g.large` was $49 in the packet but is $32.70 in Mumbai, ALB dropped for Caddy, CI deferred. `R-8` fixed (it read `learn.quintt.co.in` versus itself). |
 | v1.22 | 2026-10-30 | Adds **`BUILD-LOCAL-012`** — the whole product on one machine, written for the three-to-four-day pause. Deployment is suspended; this packet is what the wait is spent on. It also produces the seed data (`B7`) that every redesign has been judged without. Order becomes: `BUILD-LOCAL-012` → `BUILD-FE-011` → `BUILD-AWS-010` when Wix returns. |
