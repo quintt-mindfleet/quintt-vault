@@ -2,7 +2,7 @@
 title: "BUILD-MERGE-016 — Is main actually main? A read-only merge-readiness audit"
 type: build-packet
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-03
 owner: Engineering
 classification: internal
@@ -173,3 +173,34 @@ Then, per repository, **for every branch not contained in `main`:**
 ### Phase B, restated
 
 **No branch merges.** Commit the frontend working tree, resolve the api stash, then open the lanes. `BUILD-MERGE-017` (if written) is a commit packet, not a merge packet.
+
+---
+
+## 10 — CONCLUSION, 3 November: Phase B is a no-op
+
+**Two inspections closed the last three questions, and all three answers say *do nothing*.**
+
+| Question | Answer | Action |
+|---|---|---|
+| Are the 27 frontend files the `r4` source? | **No.** All **untracked**: `.vscode/settings.json` + 26 `scripts/*.cjs` one-off probes. **Zero tracked modifications.** | **Leave untracked.** Committing scratch probes creates a maintenance surface with no owner. |
+| Is the `academy-api` stash real work? | **Real, but it is a widening, not a recovery** — a regex granting `*.manus.computer` origins API access, based on an unmerged abandoned branch. | **Leave stashed.** Named in the handover, applied by nobody. |
+| Is `fix/e09-learner-segment-headings` superseded? | **Yes.** Main carries E-09 via `5ae4281`/`616d98b`/`007db85` (PR #10) and the chain is at `0099`. The branch adds a `0058` main has moved past. | **Leave the branch.** Never merge. |
+
+**Therefore Phase B does not run.** No merge, no commit, no push, no drop.
+
+### The state handed to the lanes
+
+> **`main` is the truth in every repository, and there is nothing private on the machine.**
+
+That is the strongest possible starting position for five blind agents, and it was reached **without writing anything**. The audit cost one read-only pass.
+
+**Two residual constraints, both now documented rather than blocking:**
+
+1. **No lane may open `academy-frontend-deployed`** — it points at `quintt-mindfleet` and a push from it lands on the wrong org (N-209).
+2. **Lane 3 must not commit the 26 scratch scripts**, and `.vscode/` should reach `.gitignore` when there is time, not during the event week.
+
+### And the correction worth keeping
+
+**N-208 was written as CRITICAL on the hypothesis that 27 modified files were uncommitted `r4` source.** They were not: they were **untracked**, which `git status --porcelain` shows with a leading `??` and which was visible in the first audit's own output. **The count was read; the two-character prefix was not.**
+
+**A file count is not a state.** 27 untracked scripts and 27 modified source files are the same number and the opposite meaning — and this is the twelfth estimate in the programme that needed correcting, caught this time within the hour because the follow-up inspection was written before the hypothesis was trusted.
