@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.27
+version: v1.28
 last_updated: 2026-11-03
 owner: Founder
 classification: internal
@@ -22,6 +22,7 @@ related:
   - "[[BUILD-SALVAGE-015-opencode-closeout-v1.0]]"
   - "[[BUILD-MERGE-016-verify-main-v1.0]]"
   - "[[BUILD-SCHEMA-017-activity-submissions-v1.0]]"
+  - "[[BUILD-CONTENT-018-sixteen-activity-headings-v1.0]]"
   - "[[AWS-Console-Runbook-2026-11-02-v1.0]]"
   - "[[BUILD-FE-011-shell-and-palette-v1.0]]"
   - "[[BUILD-LOCAL-012-local-environment-v1.0]]"
@@ -64,6 +65,7 @@ Reconciliation is closed. These two carry the work that has a deadline.
 |---|---|---|---|
 | `BUILD-AWS-013` | **academy-infra** + **academy-platform** | 8 | **The event packet.** `t4g.small`, Caddy instead of ALB, no tutor, local build → ECR, ~$15/month. Answers one question: is the platform on a real URL with real seed data and a working login **before 5 November**. Supersedes `BUILD-AWS-010` steps 4, 6 and the build path of 3 |
 | `BUILD-AWS-010` | **academy-infra** | 9 | Can the six services that run on Fly run on one EC2 instance behind an ALB, in Mumbai, with a two-minute zero-downtime deploy and a one-command rollback — before Fly deactivates |
+| `BUILD-CONTENT-018` | **academy-platform** (lane 1) | 1 | **The heading, not the rewrite.** 16 lessons carry a complete `self_paced_activities` schema and **no `## Activity …` heading in `lesson.content`** — and the heading is what the player parses. Migration `0102`, 16 guarded UPDATEs. Answers: *why does Tier 2 show nothing to do when the activity is fully specified?* |
 | `BUILD-SCHEMA-017` | **academy-platform** (lane 1) | 2 | **The table that does not exist.** Migration `0101_activity_submissions` — one row per (user, lesson, activity), answers as JSONB, `status` + `submitted_at` making a submit atomic, RLS mirroring `assessment_attempts`. **Criterion 4's root cause**: activities have been authored since `0041` and rendered ever since, and nothing has ever stored a response. |
 | `BUILD-MERGE-016` | **all five `quintt-ai` repos** (reads seven) | 1 (read-only) | **The pre-handover audit.** Before a cloud agent works from `main`, `main` must *be* main. Measures four facts — behind a side branch, **ahead of `origin/main`**, behind `origin/main`, work in a stash or detached HEAD. **Merges nothing.** Answers: **is anything on a branch that `main` never received?** |
 | `BUILD-SALVAGE-015` | **all eight** (five lanes + three non-lanes) | 5 | **The handover packet.** opencode is out of credit for ~19 h, so the codify agent is replaced by **five Arena lanes, one repository each**. Before a lane can start, every repository must be pushed — a lane can only see pushed bytes. Census, pre-salvage hashes, one commit per repo, no force, no fixes. Answers: **is anything on this machine unsaved, and can a blind lane start from `main`?** |
@@ -119,6 +121,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.28 | 2026-11-03 | Adds **`BUILD-CONTENT-018`** — the 16-lesson gap is a missing markdown heading. `activity_content` is dead to the player; `lesson.content` is what parses. |
 | v1.27 | 2026-11-03 | Adds **`BUILD-SCHEMA-017`** — `activity_submissions`, migration `0101`. Lane 1 of five; the first packet written against a measured repo rather than an assumption. |
 | v1.26 | 2026-11-03 | Adds **`BUILD-MERGE-016`** — Phase A read-only merge-readiness audit. Corrects the framing of `BUILD-SALVAGE-015`: the work is committed-on-branches, not uncommitted-on-a-dying-machine. |
 | v1.25 | 2026-11-03 | Adds **`BUILD-SALVAGE-015`** — the opencode closeout and the five-lane handover. Splits the relay from *one agent, five repos* to *five agents, one repo each*; the packet exists because a blind lane that starts from an un-pushed tree writes over work nobody can see. |
