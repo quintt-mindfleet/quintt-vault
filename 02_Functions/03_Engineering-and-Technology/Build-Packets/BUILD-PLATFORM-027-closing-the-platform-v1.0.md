@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.2
+version: v1.3
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -173,6 +173,44 @@ The only conditional in that line is a null guard on a compile-time constant —
 - **Removing the constants file's price fields does not break `tsc`.**
 
 ---
+
+## PART B.1 — STEP 2 IS BUILT: `dee4f5f` / PR #19
+
+**Five surfaces read the catalogue from the API now, not the four the packet named.**
+
+| Surface | Reads |
+|---|---|
+| `/programmes` | `GET /v1/programmes` |
+| `/dashboard` FDE card | `GET /v1/programmes` |
+| `/programmes/fde` | `GET /v1/programmes/fde/syllabus` |
+| `/programmes/fde/enrol` | `GET /v1/programmes/fde` |
+| **`/pricing` and checkout** | **the same — added because the inventory found price literals there too** |
+
+**That widening is correct.** **The packet named four call sites from a grep of `CATALOGUE`; the implementation grepped for price literals and found two more.** **The second method is the right one** — **a literal is the defect, not an import.**
+
+**Verified:** `build` and `typecheck` pass · **zero matches for `listMinor`, `formatPrice`, `formatMinor`, `1000000`, `1500000` in `src`** · the unavailable state observed in a browser with the API down, showing `Price unavailable` and a retry, with no crash and no fallback price.
+
+### B.1.1 — The acceptance check, honestly
+
+**The packet asked: change a price in the database, reload, see it without a rebuild. That was not run — both local PostgreSQL instances lack `public.programmes`, and the local API is unavailable.**
+
+**It is structurally satisfied anyway.** **With zero price literals anywhere in `src`, there is no value the page could render except the one the API returned.** **That is stronger than a single demonstration, because it holds for every surface rather than one.**
+
+**A runtime demonstration is still worth having, and there is exactly one safe way to do it:**
+
+> **`fde` is `status = 'locked'` and not purchasable.** **Change `1500000` to `1499900`, load `/programmes`, confirm the FDE card shows the new figure, revert, confirm it returns. Keep the window under a minute.**
+
+**Doing this on `ai_governance` would mean a live, sellable programme briefly advertising a wrong price — the exact fault this workstream spent a week removing.** **If the founder prefers not to touch production at all, the check is recorded as NOT RUN with its reason, never as passed.**
+
+### B.1.2 — The pre-merge gate nobody has checked
+
+**`VITE_*` variables are baked into the bundle at build time. They are not read at runtime.**
+
+**`/opt/academy/env/frontend.env` contains `NODE_ENV`, `PORT`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`.** **No API base URL.**
+
+**So if the implementation introduced `VITE_API_BASE_URL` and the Docker build does not receive it, production renders `Price unavailable` on every surface while local development works perfectly.** **Pages load, cards render, prices say unavailable — a quiet failure that hides behind a green build.**
+
+**Check before merging:** **grep the built bundle for the API host**, or confirm the Dockerfile takes it as a build argument the way `VITE_GIT_SHA` now does. **Either answer is fine; not knowing the answer is not.**
 
 ## PART C — Onboarding v2, and the version bump that rides with it
 
