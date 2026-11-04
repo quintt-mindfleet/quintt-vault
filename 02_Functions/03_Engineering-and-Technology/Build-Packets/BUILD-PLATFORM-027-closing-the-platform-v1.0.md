@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.4
+version: v1.5
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -265,6 +265,65 @@ import.meta.env.VITE_API_BASE_URL || 'http://localhost:3099'
 **Established:** the page reads the API, formats minor units correctly, distinguishes live from locked, and renders nothing the API did not send. **The only unestablished link is a live database edit, deliberately not performed on a sellable programme.**
 
 **Incidental and worth keeping:** **port 5174 was refused by `ALLOWED_ORIGINS` while 5173 succeeded.** **The allowlist is origin-exact — correct behaviour, and it means any future preview port must be added deliberately rather than hoped for.**
+
+## PART B.3 — BOTH GATES CLOSED, AND THE HAZARD WAS REAL
+
+### B.3.1 — The branch did predate the provenance fix
+
+**Confirmed before merging:** **`build-027-step2` did not contain `dd6432a9`.** **Merging `origin/main` (`e3d3706`) produced conflicts in exactly the two files predicted — `Dockerfile` and `publish.yml` — and nowhere else.**
+
+**That is the whole argument for checking ancestry before a merge rather than after.** **Had it auto-merged cleanly, one build argument would have survived and the other would not, and nothing would have reported it.**
+
+**Merge commit `0f31e750`. Ancestry now reads `contains dd6432a9`.**
+
+### B.3.2 — Both arguments, greppable
+
+```
+Dockerfile
+  9   ARG VITE_API_BASE_URL
+ 13   ENV VITE_API_BASE_URL=${VITE_API_BASE_URL}
+ 14   ARG VITE_GIT_SHA=unknown
+ 15   ENV VITE_GIT_SHA=$VITE_GIT_SHA
+ 20   && printf '{"git_sha":"%s"}\n' "$VITE_GIT_SHA" > dist/client/build.json
+
+publish.yml
+ 19   docker build --build-arg VITE_API_BASE_URL=https://api.quintt.co.in \
+                 --build-arg VITE_GIT_SHA="$GITHUB_SHA" -t "$IMG" . && docker push "$IMG"
+```
+
+**Both names in both files.** **Neither replaces the other.**
+
+**`ARG VITE_GIT_SHA=unknown` is the correct default** — **a local build reports `unknown` rather than asserting a commit it cannot know.** **Honest absence beats a confident guess.**
+
+### B.3.3 — Provenance proven by construction
+
+**A build of the `builder` stage reported:**
+
+```json
+{"git_sha":"0f31e7500e69f0f69bb1af66190e38c1ef9aedf4"}
+```
+
+**Its own merge commit.** **The image can now name what it was built from — which is the difference between a rollback and archaeology.**
+
+### B.3.4 — The localhost fallback is now a build failure
+
+**In production, an unset `VITE_API_BASE_URL` exits `1` with `Error: VITE_API_BASE_URL must be set for production builds`.** **Set, the build succeeds.** **`localhost` survives only as a development fallback, which is the only place it is safe.**
+
+**This closes the quiet-failure class from B.2.2 properly.** **A build that cannot reach an API now produces nothing, instead of producing a site whose every price says unavailable.**
+
+### B.3.5 — Where the packet stands
+
+| # | Step | State |
+|---|---|---|
+| **1** | Dashboard fault | **CLOSED — no defect** |
+| **2** | Catalogue reads from the API | **BUILT, gates closed — PR #19 safe to merge** |
+| **3** | Onboarding v2 + version constant, one release | **next** |
+| **4** | Profile · Preferences · Billing, functional and unstyled | open |
+| **5** | `N-421` — global or per-tenant catalogue | **the founder's decision** |
+
+**What this stretch added, in one line: the database is the only source of a price, the build cannot ship a bundle pointing at localhost, and an image can name the commit it came from.**
+
+**None of the three is visible to a learner. All three are the difference between a platform that can be trusted to change and one that cannot be changed safely.**
 
 ## PART C — Onboarding v2, and the version bump that rides with it
 
