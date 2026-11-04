@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.8
+version: v1.9
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -760,6 +760,31 @@ rollback;
 - **No** → **`r12` stays and the 401 becomes the next packet.** **It is older than today's work and it outranks a GST string.**
 
 **Every day the question stays open, the platform advertises ₹1,800 it will never charge, to every visitor, including companies who will later notice the invoice does not match.**
+
+### U.7 — The screenshot is `r12`, and it confirms the count exactly
+
+**Founder screenshot of `/programmes`, signed in as administrator.** **What is on the page:**
+
+| Surface | Text |
+|---|---|
+| AI Governance card | `Rs 10,000 + GST (Rs 1,800)` |
+| FDE card | `Rs 15,000 + GST (Rs 2,700)` |
+| **Bundle card** | `Rs 15,000 + GST (Rs 2,700)` |
+| Intro sentence | `Every price is shown before GST, with the tax stated separately.` |
+
+**One sentence plus three price strings — the four `GST` matches the route grep reported.** **The measurement was a complete inventory, not an approximation.**
+
+**It also shows something the grep could not: the claim is on the bundle card too.** **A visitor is told they are paying tax three times, and told about it in prose a fourth.** **Three SKUs, four assertions, none of them true until a GSTIN exists.**
+
+### U.8 — Why this does not mean the fix failed
+
+**The screenshot proves one thing: `r12` is still serving.** **That is precisely what the rollback left in place, and it is why the page looks unchanged.**
+
+**`r13` exists on the host and was measured at zero `GST` matches on this page and on `/programmes/fde/enrol`, with every route at 200.** **It has never been activated.**
+
+**Nor does the screenshot answer the dashboard question.** **`/programmes` renders without an authenticated API call, so a working session here says nothing about why `/dashboard` returned `401`.** **What it does establish: the browser session is valid — the shell shows the signed-in administrator — and the nav bar is present on this route.**
+
+**The outstanding item is unchanged, and it is one action: activate the parked `r13` image.**
 
 ## PART M — Sequence
 

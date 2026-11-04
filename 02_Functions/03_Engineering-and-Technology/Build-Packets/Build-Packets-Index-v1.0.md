@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.48
+version: v1.49
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -134,6 +134,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.49 | 2026-11-04 | **`BUILD-PLATFORM-026` v1.9 adds U.7–U.8.** Founder screenshot of `/programmes` on `r12` shows **one sentence plus three price strings** — exactly the 4 `GST` matches the route grep reported, so the measurement was a complete inventory. Records that the screenshot proves **`r12` is still serving**, not that the fix failed: `r13` is parked on the host, measured at zero matches, and has never been activated. | masterpod (Strategy & Capital) |
 | v1.48 | 2026-11-04 | **`BUILD-PLATFORM-026` v1.8 adds U.5–U.6.** Frontend build provenance closed: `academy-frontend` PR #18 merged as `dd6432a9`, `VITE_GIT_SHA` is a build argument and the image emits `/build.json`, proven with `deadbeef` and a real main build — **so a rollback no longer begins with archaeology**. Records the state plainly: **`r12` live, `r13` parked, 4 and 3 `GST` matches still serving**, with one human question as the only remaining gate. | masterpod (Strategy & Capital) |
 | v1.47 | 2026-11-04 | **`BUILD-PLATFORM-026` v1.7 adds Part U.** `r13` was built, showed **0 GST matches on all three public routes against 4 and 3 on `r12`**, and was rolled back because the authenticated dashboard returned 401 — a condition that also occurs on the `r12` baseline, so the rollback isolated nothing. Records the 401 as a pre-existing 401 with two unequal hypotheses and the ten-second human test that settles it, and files the provenance gap: **the `r12` image has no stamped commit**, so its rollback attribution is inference from a timestamp. | masterpod (Strategy & Capital) |
 | v1.46 | 2026-11-04 | **`BUILD-PLATFORM-026` v1.6 adds Part T.** `r3` is live at `aa239d9a`, proven on the host and publicly, with the `r2` rollback image recorded before the rebuild and no data change (2/15/20/80/16). Records what the deploy created: **two catalogues exist**, because the API serves one while the frontend still obeys the constants file — so step 6 is now the highest-value remaining item. And **`N-421` went public**: the unauthenticated route and the policy behind it both lack a tenant filter. | masterpod (Strategy & Capital) |
