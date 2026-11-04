@@ -1,6 +1,6 @@
 ---
 title: "BUILD-CATALOGUE-021 — Two programmes, three SKUs, and the legacy enum"
-version: v1.2
+version: v1.3
 status: part-applied
 date: 2026-11-04
 owner: Engineering
@@ -18,6 +18,8 @@ tags: [build, catalogue, pricing, programmes, fde, entitlements, migrations]
 # BUILD-CATALOGUE-021 — Two programmes, three SKUs
 
 **RUNS ON: `academy-platform`** (Part B migration) · **`academy-api`** (Part C) · **`academy-frontend`** (Part D) · **lane, not the Mac terminal** — **except Part B, which is a production migration and must not run until the founder says "go".**
+
+**v1.3 — Part D is SPLIT into D-ADD and D-MONEY. D-ADD runs now, without a deploy; D-MONEY waits until `r11` is verified. See Part D.0.**
 
 **v1.2 — RULED 4 Nov, and `0104` IS APPLIED TO PRODUCTION AND VERIFIED. See Part J.**
 
@@ -417,6 +419,30 @@ code FDE40 · percentage 40 · program 'fde' · max_redemptions 25 · expires_at
 
 ---
 
+## PART D.0 — Part D is two pieces, and only one of them may start (v1.3)
+
+**`BUILD-COMMIT-022` is half-done: the code is pushed, the deploy is not.** Three things now sit **pushed but unverified**:
+
+| Repo | Pushed | Verified in production |
+|---|---|---|
+| `academy-platform` | **`a8a06df`** — both migration files, strip SHA unchanged | n/a — no deploy needed |
+| `academy-frontend` | **`902a904`** — `A.2` label + `B.1` citations | **no** — `r11` not built, SSH down |
+| `academy-api` | **nothing to commit** — `A.3`/`A.4` already at `9a715b9` | **no** — redeploy only |
+
+**So the frontend `main` now carries work nobody has seen run.** **Adding Part D on top of it would put two unverified changes in one image, and a failure would be unattributable** — the exact condition the founder's `20% → 24%` test exists to detect.
+
+**Ruling: split Part D at the line where a change can break a closed criterion.**
+
+| Slice | Contents | Files | Risk to criteria 3 / 5 | When |
+|---|---|---|---|---|
+| **D-ADD** | static syllabus data, `/programmes`, the FDE syllabus page, the enrolment screen | **entirely new files** — no existing route, component or lib touched | **zero** | **now** |
+| **D-MONEY** | pricing rules, coupon handling, GST display logic, the bundle CTA wired to checkout, the `402` gate consumer | touches existing checkout, pricing and lesson-gate code | **material** | **after `r11` is verified** |
+
+**`D-ADD` cannot regress the dashboard because it does not import from it, does not modify `lesson/$lessonId`, and adds no lesson row.** **`D-MONEY` can, because it edits paths that the paywall already uses.**
+
+**One consequence worth stating: `D-ADD` can be written, committed and left un-deployed.** **It only reaches a learner when `r11` + catalogue ship as one image — and by then the founder's six-step test will have run first, on the image that carries only `A.2` and `B.1`.**
+
+---
 ## PART D — `academy-frontend`
 
 ### D.1 — The catalogue: three cards, three behaviours
