@@ -1,7 +1,7 @@
 ---
 title: "BUILD-CATALOGUE-021 — Two programmes, three SKUs, and the legacy enum"
-version: v1.1
-status: active
+version: v1.2
+status: part-applied
 date: 2026-11-04
 owner: Engineering
 agent_scope: internal-exclude
@@ -18,6 +18,8 @@ tags: [build, catalogue, pricing, programmes, fde, entitlements, migrations]
 # BUILD-CATALOGUE-021 — Two programmes, three SKUs
 
 **RUNS ON: `academy-platform`** (Part B migration) · **`academy-api`** (Part C) · **`academy-frontend`** (Part D) · **lane, not the Mac terminal** — **except Part B, which is a production migration and must not run until the founder says "go".**
+
+**v1.2 — RULED 4 Nov, and `0104` IS APPLIED TO PRODUCTION AND VERIFIED. See Part J.**
 
 **v1.1 — founder rulings of 4 Nov are recorded in Part A.0 and are now binding.**
 
@@ -705,3 +707,75 @@ commit;
 **Steps 1–6 restore and prove what already exists, step 8 is done.** **Step 7 is what makes tomorrow's conversation possible.** **Steps 9–11 are the funnel and do not need to exist for the event.** **Steps 12–13 are the past, and they cannot run before step 4 does.**
 
 **The one-sentence version: tomorrow needs a catalogue and a syllabus. It does not need a bundle checkout.**
+
+---
+
+## PART J — APPLIED 2026-11-04: `0104` is in production, verified, and the ledger says something different about the numbering
+
+### J.1 — What ran
+
+**Applied via the Supabase connector as an atomic migration — with rollback on failure — recorded in the ledger as `20261104141849 two_programmes_and_payments_sku`.**
+
+**One correction to Part B.0, and it is the ledger's, not mine:** the applied chain does **not** use `0101`/`0102` numbers.
+
+```
+… 0061              lesson_closer_check_seed
+   20261103190953   activity_submissions
+   20261103201136   activity_sections_tier2
+   20261104141849   two_programmes_and_payments_sku   ← this packet
+```
+
+**So `0101` and `0102` are vault-side filenames; the database records timestamps.** **The collision recorded in `N-365` is a repository naming defect, not an applied-version defect** — but it is still real, because a repo replay from zero would apply two files under one number. **The file in `academy-platform` should be named for its ledger version, `20261104141849_two_programmes_and_payments_sku.sql`, and the strip migration renumbered to a timestamp of its own.**
+
+### J.2 — Pre-flight, as measured immediately before the run
+
+| Check | Expected | Found |
+|---|---|---|
+| `entitlements` with `program='foundations'` | 5 | **5** |
+| `enrollments` with a legacy value | 0 | **0** |
+| `certificates` with a legacy value | 0 | **0** |
+| `modules` rows | 2 | **2** |
+| `coupons` scoped to a programme | 0 | **0** |
+| RLS policies mentioning `program` or `foundations` | none | **0 policies** |
+
+### J.3 — What it changed, and what it did not
+
+| | Before | After |
+|---|---|---|
+| `entitlements.program='foundations'` | 5 | **0** |
+| `entitlements.program='ai_governance'` | 3 | **8** (5 remapped, provenance written into `notes`) |
+| `enrollments_program_check` | 4 values | `('ai_governance','fde')` |
+| `certificates_program_check` | 4 values | `('ai_governance','fde')` |
+| `coupons_program_check` | present | **dropped** |
+| `modules.programme` | absent | **NOT NULL, default `'ai_governance'`, 2 rows** |
+| `payments.sku` | absent | **nullable, 7 rows all NULL** |
+| `enrollments` / `payments` / `progress` row counts | 16 / 7 / 37 completed | **16 / 7 / 37 — unchanged** |
+
+### J.4 — Functional smoke test, inside a rolled-back transaction
+
+```
+enrolment 'fde'            ACCEPTED
+enrolment 'practitioner'   REJECTED: violates enrollments_program_check
+module programme 'fde'     ACCEPTED
+payment sku 'bundle'       ACCEPTED
+payment sku 'unlimited'    REJECTED: violates payments_sku_check
+```
+
+**Every row was rolled back; post-run counts confirm no residue.** **So the enum now admits `fde` and refuses the March values in the same database, and the bundle SKU is storable before any checkout code exists.**
+
+### J.5 — What `go` did not authorise, and has not been done
+
+- **`0105`, the mastery backfill, has not run.** Part I sequences it **after** the redeploy that makes new writes correct, and its conservative variant needs the 7 unrecomputable rows reported for a human decision. **Say "go backfill" and it runs.**
+- **Nothing was deployed.** SSH to `15.252.127.16:22` is still filtered; `BUILD-CONTENT-020` is still unpushed.
+- **The migration file does not exist in `academy-platform`.** This session cannot push there (`gh` returns 403 on the code repositories). **The SQL is in Part B above and the ledger has the effect — but until the file is committed, production is ahead of the repository again, which is `N-253` repeating.** **This is the one loose end the connector could not close.**
+
+### J.6 — Acceptance rolled up
+
+| # | Criterion | State |
+|---|---|---|
+| 5 | Legacy enum retired | ✅ `entitlements` foundations = 0; both programme checks = `('ai_governance','fde')` |
+| 6 | `modules.programme` exists | ✅ 2 rows, both `ai_governance`, `NOT NULL` |
+| 12 | The third SKU has a home | ✅ `payments.sku` accepts `'bundle'`, rejects an unknown value |
+| 13 | No unlimited discount is live | ✅ verified before the run |
+| 2 | FDE syllabus, no `lessons` rows | pending — frontend work |
+| 14 | Mastery recomputed | pending — `0105`, after redeploy |

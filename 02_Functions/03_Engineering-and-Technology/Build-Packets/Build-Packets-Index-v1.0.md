@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.30
+version: v1.31
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -124,6 +124,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.31 | 2026-11-04 | `BUILD-CATALOGUE-021` **v1.2 — Part J: applied and verified.** Ledger `20261104141849 two_programmes_and_payments_sku`. **The March enum is retired, `fde` is admitted, `modules.programme` and `payments.sku` exist**, and a rolled-back smoke test proves `fde` inserts and `practitioner` does not. **The file is uncommitted and this session cannot push to `academy-platform` — production is ahead of the repository again.** | masterpod (Strategy & Capital) |
 | v1.30 | 2026-11-04 | `BUILD-CATALOGUE-021` **v1.1** — four founder rulings recorded in Part A.0: two enrollments plus a third SKU on a new nullable `payments.sku`; legacy remapped to `ai_governance`; `AG50`/`AG20` deactivated (**`AG50` must not be deleted — a payment references it**); mastery recomputed from `assessment_draws`. **New Part I** measures the backfill: 30 of 37 rows recomputable, and **the only account that passes the 0.95 gate is a seed account that finished 25 lessons in 77 seconds**. | masterpod (Strategy & Capital) |
 | v1.29 | 2026-11-04 | Adds **`BUILD-CATALOGUE-021`** — two programmes, three SKUs, and the retirement of the March enum. Records that programme is a free-text label constrained in three places, that the bundle is two enrolments rather than a third value, and that **the chain has two files numbered `0101`**, which is why this packet's migration is `0104`. | masterpod (Strategy & Capital) |
 | v1.28 | 2026-11-03 | Adds **`BUILD-CONTENT-018`** — the 16-lesson gap is a missing markdown heading. `activity_content` is dead to the player; `lesson.content` is what parses. |
