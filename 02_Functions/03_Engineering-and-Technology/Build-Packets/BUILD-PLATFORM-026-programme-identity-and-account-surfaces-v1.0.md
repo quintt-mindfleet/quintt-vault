@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.4
+version: v1.5
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -588,6 +588,45 @@ rollback;
 | 4 | Frontend reads the catalogue and syllabus from `/v1/programmes` | step 6 |
 | 5 | Onboarding v2 wizard | step 7 — **and the version bump rides with it** |
 | 6 | Profile · Preferences · Billing screens | step 8 — **layout is the design workstream's** |
+
+## PART S — MERGED, NOT DEPLOYED: THE STATE THE NEXT LANE INHERITS
+
+### S.1 — Two repos, two different states
+
+| Repo | main | The box |
+|---|---|---|
+| `academy-api` | **`8f26ea2`** — PR #15 merged | **`r2`. Does not know `/v1/programmes`, `/v1/me/*`, or the new profile fields** |
+| `academy-frontend` | **behind PR #17** — the GST removal is `c32d64a`, still open | **`r12`** |
+| `academy-platform` | unchanged since `a8a06df` | migration `20261104225141` **already applied** |
+
+**The database is ahead of both services. The API is ahead of the frontend. Nothing is deployed.** **That ordering is fine — a schema that supports code which has not shipped is inert — and it must not be mistaken for "done".**
+
+### S.2 — The constant is the reason `r3` is safe to deploy
+
+**`CURRENT_ONBOARDING_VERSION = 1`.** **`onboarding_required` reads `false` for a version-1 profile.** **Verified: `GET /v1/profile` → `200`, `onboarding_required: false`, `onboarding_version: 1`.**
+
+**The bump to `2` travels with the v2 wizard, not with this deploy.** **Nothing else in the API's behaviour depends on the number.**
+
+### S.3 — Deploy order, and why it is not symmetric
+
+1. **Merge #17 first, deploy neither, then:**
+2. **Deploy the API (`r3`).** **It adds routes; nothing existing changes shape.** **The current frontend keeps working — it calls none of the new endpoints.**
+3. **Verify the new routes live**, unauthenticated where that is meaningful: **`GET /v1/programmes` → 200 with two rows, one `live` and one `locked`; `/v1/programmes/fde/syllabus` → 200 with 36 lessons.** **These are public, so they prove the deploy without a token.**
+4. **Deploy the frontend.** **It stops advertising `+ GST (₹1,800)`.**
+
+**Reversing 2 and 3 breaks nothing today** — the frontend does not yet read `/v1/programmes`; **it still imports the constants file.** **The order matters from step 6 of this packet onward, when it does.**
+
+### S.4 — Untracked files, classified by what they can be
+
+**`academy-api` clean. `academy-platform` 1 untracked. `academy-frontend` 27 untracked. Zero modified tracked files.**
+
+**Three possibilities, and only one of them is work:**
+
+- **build output** (`dist/`, `dist-ssr/`, `.vite/`) → **`.gitignore`**
+- **OS and editor debris** (`.DS_Store`, `*.local`) → **`.gitignore`**
+- **source the GST change created** → **would mean `c32d64a` is incomplete**, because a removal should create no new files
+
+**The platform repo's single entry is almost certainly `supabase/.temp/`, which holds `linked-project.json`.** **It must never be committed.** **If `.gitignore` does not already cover it, that is the only commit worth making in that repo today.**
 
 ## PART M — Sequence
 
