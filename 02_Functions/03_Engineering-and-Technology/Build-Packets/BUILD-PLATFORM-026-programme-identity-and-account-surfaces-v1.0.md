@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.7
+version: v1.8
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -729,6 +729,37 @@ rollback;
 - **Do not roll `r13` back a second time on the same evidence.**
 - **Do not "fix" the AI Governance price by hard-coding it.** **The price belongs to the API now; a constant in the component would recreate exactly the two-catalogue problem this packet exists to remove.**
 - **Do not deploy `r13` together with step 6.** **One change per deploy is what made today's rollback clean.**
+
+### U.5 — The provenance gap is closed
+
+**`academy-frontend` PR #18 merged as `dd6432a9`.** **`VITE_GIT_SHA` is a Docker build argument, the publish workflow passes `GITHUB_SHA`, and the image emits a static `/build.json`.** **No visible UI, no new dependency.**
+
+| Build | `/build.json` |
+|---|---|
+| test, `VITE_GIT_SHA=deadbeef` | `{"git_sha":"deadbeef"}` |
+| main-based, real commit | `{"git_sha":"dd6432a9e527d7ec5b711683672d902217dcaabc"}` |
+
+**Both directions proven: the variable reaches the build, and the build reports itself truthfully.** **`N-432` is closed.**
+
+**Two caveats worth keeping:**
+
+1. **`r12` predates the fix.** **The live image will answer `/build.json` with 404 until a build carrying this change is deployed.** **Absence of the file is not evidence of a wrong build — it is evidence of an old one.**
+2. **The API's equivalent, `/health`'s `sha`, is now the pattern for both.** **Every future deploy should read its own build identity back and quote it** — **the API deploy did that with `aa239d9a` and it is why that deployment can be discussed without ambiguity.**
+
+**This was the only change in the workstream that improves every future incident rather than the current one.** **A rollback no longer begins with archaeology.**
+
+### U.6 — The state, stated once
+
+**`r12` live. `r13` parked on the host. `/programmes` carries 4 `GST` matches; `/programmes/fde/enrol` carries 3.** **The fix exists, was measured against served HTML, and is inactive.**
+
+**The gate is one question, and no automated check can answer it:**
+
+> **Signed in as a learner, does `/dashboard` render the AI Governance price?**
+
+- **Yes** → **re-deploy `r13` from the parked image.** **No rebuild. The dashboard 401 is the harness.**
+- **No** → **`r12` stays and the 401 becomes the next packet.** **It is older than today's work and it outranks a GST string.**
+
+**Every day the question stays open, the platform advertises ₹1,800 it will never charge, to every visitor, including companies who will later notice the invoice does not match.**
 
 ## PART M — Sequence
 
