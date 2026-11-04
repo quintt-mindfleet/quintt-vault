@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.6
+version: v1.7
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -677,6 +677,58 @@ rollback;
 | 4 | **Profile · Preferences · Billing screens** | layout is the design workstream's; the data is ready |
 | 5 | **Re-baseline the API test suite on a migrated schema** | 24 of 325 fail on `42703`; a red suite cannot tell new breakage from old |
 | 6 | **Decide `N-421`** | one decision, two ways to implement it |
+
+## PART U — `r13` WAS RIGHT AND WENT BACK OUT
+
+### U.1 — What the rollback actually proved
+
+**`r12` is live. The `r13` image exists on the host and is inactive.** **PR #17 was merged as `f25a0c8` and the source checks passed before the build.**
+
+| Page | `r13` | `r12` |
+|---|---|---|
+| `/programmes` | 200, **0** `GST` matches | 200, **4** matches |
+| `/pricing` | 200, 0 matches | 200, 0 matches |
+| `/programmes/fde/enrol` | 200, **0** matches | 200, **3** matches |
+| dashboard | 200; FDE price present, **no GST** | 200; FDE price **with** `+ GST (₹2,700)` |
+
+**The three public routes decide this question on their own: seven GST fragments became zero, and every route stayed up.** **That is the fix, verified against the served HTML rather than the source tree — which is the stronger of the two checks and the one that matters.**
+
+**The rollback was triggered by the dashboard's AI Governance price being unavailable behind a `401`.** **That same `401` occurs on `r12`.** **So the triggering condition does not distinguish the build under test from the baseline**, and a rollback rule that fires on a check the baseline also fails is a rule that can never be satisfied.
+
+**None of this is a criticism of the judgement — restoring a known-good build when a check fails is the right instinct, and it cost nothing.** **The point is narrower and worth stating plainly: the evidence that was discriminating said "ship", and the evidence that was not said "stop".**
+
+### U.2 — The `401` is the real finding, and it is older than `r13`
+
+**It appears on both builds, in an authenticated dashboard, on requests the page needs in order to render a price.** **The response body is `Missing or invalid Authorization header` — which is the sentence for "no token was sent", not "the token was rejected".**
+
+**Two hypotheses, unequal in weight:**
+
+1. **The harness had no valid session.** **Most likely.** **A headless check that navigates to `/dashboard` without completing a real sign-in will send no bearer token, and every authenticated route will answer exactly this way.**
+2. **`r3` broke token validation.** **Weaker: `r3` touched no auth middleware and no JWT code.** **But it is testable and should be closed rather than assumed.**
+
+**The question that settles it, and only a human can answer it in ten seconds:**
+
+> **Open `https://learn.quintt.co.in` in a normal browser, sign in as a learner, and load `/dashboard`. Does the AI Governance price appear?**
+
+- **If yes** — **the harness is the fault. Re-deploy `r13`.** **The dashboard check cannot be satisfied by an automated session that does not exist, and holding the GST removal behind it holds a false price live indefinitely.**
+- **If no** — **the site has a live fault older than today's work, and it outranks the GST string.** **Then `r12` staying up is correct, and the `401` becomes the next packet.**
+
+### U.3 — The provenance gap that made this rollback an act of archaeology
+
+**`r12`'s source commit is not stamped in the image.** **The report attributes it to `4bf13cd2` by inference — the latest `main` commit shortly before the image was built.** **That is reasoning from a timestamp, not provenance from a build.**
+
+**The API already does this correctly: `GIT_SHA` is supplied at build time, `/health` returns it, and the `r3` deploy could therefore state `aa239d9a` exactly.** **The frontend has no equivalent.**
+
+**Consequence: every frontend rollback is now a guess about what you rolled back to.** **One build argument and one injected constant (`VITE_GIT_SHA`) rendered somewhere machine-readable — a footer comment, a `/build.json`, or an HTML meta tag — makes it permanent.**
+
+**This is the highest value-per-minute item in the workstream, because it is the only one that improves every future incident rather than this one.**
+
+### U.4 — What not to do next
+
+- **Do not re-run the dashboard regression check the same way.** **It cannot pass without a session, and it failed identically twice.**
+- **Do not roll `r13` back a second time on the same evidence.**
+- **Do not "fix" the AI Governance price by hard-coding it.** **The price belongs to the API now; a constant in the component would recreate exactly the two-catalogue problem this packet exists to remove.**
+- **Do not deploy `r13` together with step 6.** **One change per deploy is what made today's rollback clean.**
 
 ## PART M — Sequence
 
