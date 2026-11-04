@@ -1,7 +1,7 @@
 ---
 title: "BUILD-FE-019 — Supabase key recovery: sign-in is broken on learn.quintt.co.in"
-version: v1.0
-status: active
+version: v1.1
+status: executed
 date: 2026-11-04
 owner: Engineering
 agent_scope: internal-exclude
@@ -236,3 +236,43 @@ ssh -i ~/.ssh/academy-aws.pem ec2-user@15.252.127.16 'cd /opt/academy/docker && 
 ## 5 — What this packet is not
 
 It does not fix the `429` on `POST /v1/assessments/{id}/start`, the `422` on `PATCH /v1/progress`, or the nav honesty gaps. **Those are the next packets and none of them blocks sign-in.**
+
+---
+
+## 6 — EXECUTED 2026-11-04 by opencode. Corrections to this packet.
+
+**Outcome: resolved. Live frontend is `local/academy-frontend:r10`; `docker-api-1` untouched on `r2`.**
+
+### 6.1 — The root cause was neither H1 nor H2
+
+**`r6` was built with the literal string `<the anon key from step 1>` baked into the client bundle:**
+
+```js
+createBrowserClient("https://dqveqtiypwbgvwromfhd.supabase.co", "<the anon key from step 1>")
+```
+
+**That literal was sent as the `apikey` header, so GoTrue answered `401 Invalid API key` to every browser.** **Server-side was unaffected** — `server.mjs` reads `process.env` at runtime — **which is exactly why an already-issued session kept working while every fresh sign-in failed.** **N-329's chronology was right; its mechanism was wrong.**
+
+### 6.2 — The packet's Step 1 "tell" was a false signal
+
+`grep -c "^SUPABASE_ANON_KEY=eyJ"` → `0` **does not mean the key is missing.** **Every value in `frontend.env` is single-quoted** (`SUPABASE_ANON_KEY='eyJ…'`), **Compose strips the quotes correctly, and the container received a valid 208-character key — Step 3 returned `200`.** **The anchor character `e` was simply preceded by a quote.** **This is the anchor-as-assumption defect (N-245) firing again, this time in a grep pattern.**
+
+### 6.3 — The Step 6 boot test is a harness artifact, not an image defect
+
+**A bare `docker run` of the image returns `500`** because it omits the runtime `SUPABASE_URL` / `SUPABASE_ANON_KEY` that `env_file` supplies in production. **With those passed, `/auth` returns `200`.** **A boot test that does not reproduce the production environment tests the harness.**
+
+### 6.4 — The durable lesson: a non-empty guard cannot detect a placeholder
+
+**`if [ -n "$VITE_SUPABASE_ANON_KEY" ]` passes for `<the anon key from step 1>`.** It is non-empty, it is not a JWT, **and the build succeeds.** **This happened to `r6` and again to `r7`.**
+
+**The guard must test the SHAPE, not the presence:**
+
+```sh
+case "$KEY" in
+  eyJ*.*.*)  echo "JWT ok (${#KEY} chars)" ;;
+  sb_publishable_*) echo "publishable ok (${#KEY} chars)" ;;
+  *) echo "REFUSING: key is not a JWT or publishable key (${#KEY} chars, starts '${KEY:0:8}')"; exit 1 ;;
+esac
+```
+
+**And no packet may ever contain a `<...>` placeholder inside a command that will be pasted.** **Write the assignment, leave the value to a `read -rs`, or make the command fail.**
