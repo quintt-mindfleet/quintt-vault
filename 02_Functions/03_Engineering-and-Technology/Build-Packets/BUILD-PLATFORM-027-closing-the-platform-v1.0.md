@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.5
+version: v1.6
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -324,6 +324,42 @@ publish.yml
 **What this stretch added, in one line: the database is the only source of a price, the build cannot ship a bundle pointing at localhost, and an image can name the commit it came from.**
 
 **None of the three is visible to a learner. All three are the difference between a platform that can be trusted to change and one that cannot be changed safely.**
+
+## PART B.4 — `r14` IS LIVE: THE CATALOGUE HAS ONE HOME
+
+| Fact | Value |
+|---|---|
+| Merge commit | **`540a1165cede68c3823583cf0501061d81c9d2e3`** |
+| `build.json` | **`{"git_sha":"540a1165…"}`** |
+| Client bundle | **`api.quintt.co.in` present** |
+| Live image | `sha256:6f1720f6…` (`linux/arm64`), container `9c1fe986e0e3` |
+| `/build.json` | **200**, expected SHA |
+| `/programmes` · `/pricing` · `/programmes/fde/enrol` | **200 · 200 · 200** |
+| `GST` matches | **0 · 0 · 0** |
+| `Price unavailable` matches | **0 · 0 · 0** |
+| Founder | **three cards, Rs 10,000 / Rs 15,000 / Rs 15,000, no GST wording, a price on every card** |
+
+**Steps 1 and 2 are closed and deployed.** **The catalogue has read from the database on production for the first time.**
+
+### B.4.1 — What actually changed
+
+**The visible change is that GST disappeared.**
+
+**The structural change is that the price has one home.** **Before today the database held two programme rows that nothing read — which made it a third opinion, not a source.** **The chain is now closed end to end:**
+
+```
+programmes table -> GET /v1/programmes -> five surfaces -> rendered price
+```
+
+**No price literal anywhere in `src`. A build that refuses to exist without an API URL. An image that names the commit it came from.** **The catalogue workstream was opened because three surfaces disagreed about a price; they now have one to disagree about.**
+
+### B.4.2 — The false rollback, and why it is worth recording
+
+**A case-insensitive `grep -i GST` matched lowercase `gst` inside `gstatic`** — the Google static-asset host that any page with a web font will reference. **It reported matches, the deploy was reversed, and the case-sensitive check then showed zero on the same page.**
+
+**`grep -i` is not a stricter test than `grep`. It is a different test, and on a page that loads Google assets it is a wrong one.**
+
+**This is the fourth false signal in this workstream** — after the top-level tenant claim, the headless dashboard check, and the two-prices expectation. **All four were checks that looked more thorough than they were.** **The pattern is worth naming because the next check will feel equally responsible at the moment it is written.**
 
 ## PART C — Onboarding v2, and the version bump that rides with it
 
