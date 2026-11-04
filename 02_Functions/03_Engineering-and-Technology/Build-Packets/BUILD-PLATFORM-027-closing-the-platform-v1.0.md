@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.8
+version: v1.9
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -480,6 +480,45 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 **The constant is already `2` in the merged code.** **So this is no longer a hypothetical ordering risk — it is the state of `main`.**
 
+## PART C.3 — THE 400 WAS THE DEPLOY, NOT THE PAYLOAD. AND I RANKED THE CAUSES BACKWARDS.
+
+**Measured, from the response body itself:**
+
+```json
+{"code":"VALIDATION_ERROR","message":"Invalid request body",
+ "details":[{"code":"invalid_value","values":[1],"path":["version"],
+             "message":"Invalid input: expected 1"}]}
+```
+
+**`path: ["version"]`, `expected 1`.** **The deployed API was `r3` — the pre-v2 build — and it rejected `version: 2` exactly as designed.** **The payload was fine. The answers were fine. The shapes were never in question.**
+
+### C.3.1 — What this settles
+
+| Question | Answer |
+|---|---|
+| Do the frontend and API shapes agree? | **Yes.** Nested `answers` + `version` + consent booleans, both sides |
+| Are there answer-value enums? | **No** — the API schema defines none; the option lists are frontend-only |
+| Was `verify-027` rejected? | **No.** `verify-027` would have passed. The only rejected key was `version` |
+| Was any profile written? | **No**, and verified: five original keys, version 1, original completion timestamp, `onboarding_previous` null, no request timestamp, consent rows still 3, no onboarding audit rows |
+
+**So `N-463` closes with a verdict rather than a patch: the pair works, and the only defect was a deployment lag between two merged halves.**
+
+### C.3.2 — The mistake worth recording
+
+**I ranked "the body shape is wrong" as less likely than "my payload is invalid", and I did it while holding the evidence that disproved the second.**
+
+**The tracker already said, in `N-459` and in the status line: API PR #16 merged, NOT deployed.** **I then blamed my own test data for a rejection that the undeployed PR explains exactly.** **The live API was `r3`. I knew that. I still reached for the explanation that made the code look fine.**
+
+**That is the sixth false signal in this workstream, and the first that was self-inflicted rather than environmental** — after the top-level tenant claim, the headless dashboard check, the two-prices expectation, `grep -i` matching `gstatic`, and mocked-response persistence.
+
+**The general lesson is narrower than "verify things": when a check fails against a system whose deploy state is known to be stale, *the stale deploy is the first hypothesis, not the last*.** **A merged PR is not a running system, and `git log` was never evidence about what answered the request.**
+
+### C.3.3 — What was never at risk
+
+**The frontend wizard was never live.** **`r14` predates the v2 wizard, so no learner has ever posted `version: 2` to production.** **The loop `N-423` predicted — complete the wizard, be asked again forever — was averted by the fact that only one half was ever deployed, not by anything in the code.**
+
+**That is luck with a short shelf life.** **The version constant is `2` on `main`; the moment the frontend deploys ahead of an API that clamps to 1, the loop is real.** **The API is now `r4` and accepts `2`, so the ordering constraint is satisfied — and it should stay documented, because it will recur at every future onboarding version.**
+
 ## PART D — Profile, Preferences and Billing: data, not layout
 
 **The endpoints exist and are proven. This part wires them and renders functional-but-unstyled screens. The design workstream restyles them; it does not rebuild them.**
@@ -574,6 +613,31 @@ commit;
 - **`programme_interest` still has its `tenant_id` and its three policies.**
 - **An anonymous `GET /v1/programmes` returns both rows.** **That is now the documented behaviour, not a side effect.**
 
+### E.5 — APPLIED: 5 NOV, AFTER `r4`
+
+**The migration ran only after the API deploy was verified, which was the entire point of `E.3`.**
+
+**Pre-flight, measured rather than assumed:**
+
+| Check | Result |
+|---|---|
+| Dependents on `programmes.tenant_id` (views, matviews, functions) | **none** |
+| Policies referencing `tenant_id` | **none** — `programmes_read_all` is `using (status <> 'draft')` |
+| Incoming FKs to `programmes` | **only `programme_interest_programme_id_fkey`**, on `id` |
+| Rows affected | **2**, both on tenant `3333…3333` |
+
+**Post-flight, measured:**
+
+- **`programmes` columns:** `id, slug, label, tagline, description, outcomes, requirements, level, duration_minutes, list_price_minor, currency, tax_rate, status, sort_order, created_at, updated_at` — **`tenant_id` gone.**
+- **Constraints:** `programmes_pkey`, `programmes_slug_key`, `programmes_level_check`, `programmes_status_check` — **the tenant FK is gone, nothing else moved.**
+- **Both rows intact with their prices:** `ai_governance` live / `1000000` / 3747 min · `fde` locked / `1500000` / 7200 min.
+- **`programmes_read_all` still present.**
+- **`programme_interest` still has its `tenant_id` and its three policies.**
+
+**`programme_interest` currently holds 0 rows.** **So the column kept there has cost nothing and will cost nothing until the first real interest record — and when that arrives it will record something the catalogue no longer can.**
+
+**Reversal, if it is ever needed:** `alter table public.programmes add column tenant_id uuid references public.tenants(id); update public.programmes set tenant_id = '3333…3333';` — **two rows, one value. The ruling is reversible in a single statement, which is why the drop was not a brave decision.**
+
 ## PART F — Sequence and acceptance
 
 | # | Step | Repo | Gate |
@@ -582,7 +646,9 @@ commit;
 | 2 | **Step 6 — the catalogue reads from the API** | frontend | 1 |
 | 3 | **Onboarding v2 + constant → 2, one release** | frontend + api | 2 |
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
-| 5 | **`N-421` implemented** | platform | **the founder's decision** |
+| 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
+
+**Status at v1.9: steps 1, 2 and 5 are closed. Step 3 is merged and its API half is deployed (`r4`); its frontend half is not, and its persistence checks are still unrun. Step 4 is not started.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
