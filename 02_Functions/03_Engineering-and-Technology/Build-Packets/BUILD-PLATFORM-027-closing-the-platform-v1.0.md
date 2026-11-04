@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -69,6 +69,51 @@ tags: [build, platform, dashboard, catalogue, onboarding, account]
 - **Static content must not depend on a network call.** **If the price section is gated behind fetched data, that gate is the bug** — a price compiled into the bundle never needs permission to render.
 
 ---
+
+## PART A.0 — MEASURED: THERE IS NO SESSION FAULT
+
+**Founder ran the page's own resource timings on `/dashboard`, signed in:**
+
+```
+performance.getEntriesByType('resource').filter(r=>r.name.includes('/v1/')).map(r=>r.responseStatus)
+(32) [200, 200, 200, ... 200]
+```
+
+**Thirty-two of thirty-two authenticated calls returned `200`.** **No `401`. No `0`. No failed request.**
+
+**Therefore Part A is not:**
+- a session fault — **the token exists and is attached**
+- a CORS fault — **a refused request never produces a 200 status**
+- a data fault — **the data arrived**
+
+**And the `Missing or invalid Authorization header` text that drove two rollbacks was the headless harness, which had no session.** **It was never a product fault.**
+
+### A.0.1 — The expectation that created the defect
+
+**Part A originally read "confirm both programme prices render on `/dashboard`."** **That was wrong, and it is the root of this entire episode.**
+
+**`/dashboard` carries one price: the FDE card inside the "More programmes are coming" section, alongside two locked placeholders.** **There is no AI Governance price on that page — that belongs to the catalogue and to the learner's own programme panel.**
+
+**So a person asked to confirm two prices on a page that shows one reports "both prices missing," and every downstream action followed from that.**
+
+**This is the third time a prompt in this workstream created the defect it then chased:**
+
+| Prompt | Assumed | Reality |
+|---|---|---|
+| RLS probe | tenant at top level | `current_tenant_id()` reads `app_metadata` |
+| Dashboard check | a headless run has a session | it does not |
+| Price confirmation | two prices on `/dashboard` | one price, two placeholders |
+
+**The pattern is consistent: asking a tool to confirm an outcome that was assumed, rather than to describe what it observed.** **Every one of the three cost between one and three deploys.**
+
+### A.0.2 — What Part A becomes
+
+**Part A is now a source check, not a diagnosis.** **Two questions, both answerable by reading one file:**
+
+1. **Does the FDE card on `/dashboard` render a price from `FDE_ENTRY` today?** **If it does, there is no defect and Part A closes.**
+2. **If it does not, what gates it?** **Static content that fails to render while 32 calls return 200 has exactly one shape: a conditional whose value is not what the JSX expects.**
+
+**Acceptance for Part A is therefore downgraded from "fix the dashboard fault" to "confirm the dashboard price renders, and if it does not, name the gate in one quoted line."** **A part that starts by assuming a fault should be allowed to conclude there isn't one.**
 
 ## PART B — The catalogue leaves the constants file
 
