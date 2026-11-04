@@ -1,0 +1,509 @@
+---
+title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
+version: v1.0
+status: active
+date: 2026-11-04
+owner: Engineering
+agent_scope: internal-exclude
+supersedes: none
+related:
+  - "[[BUILD-CATALOGUE-021-two-programmes-and-pricing-v1.0]]"
+  - "[[BUILD-FE-025-r12-dashboard-v1.0]]"
+  - "[[BUILD-COMMIT-022-commit-and-deploy-v1.0]]"
+  - "[[academy-platform-completion-tracker]]"
+  - "[[Build-Packets-Index-v1.0]]"
+tags: [build, platform, programmes, onboarding, profiles, billing, gst, rls]
+---
+
+# BUILD-PLATFORM-026
+
+**RUNS ON: `academy-platform`** (migration) · **`academy-api`** (endpoints) · **`academy-frontend`** (one copy change only).
+**Nothing in this packet is a design decision.** Every layout question is deferred to the design workstream, which stays last.
+
+**No frontend redesign is authorised by this packet.** The single frontend block (Part A.2) removes a price claim that is currently false.
+
+---
+
+## PART 0 — The five rulings this packet records
+
+| # | Question | Ruling |
+|---|---|---|
+| 1 | GST display | **Remove `+ GST (₹X)` from all learner-facing copy until the GSTIN is live.** Add the tax line back only when Razorpay actually charges it |
+| 2 | The 13 unpaid enrolments | **Grandfather, never revoke.** Add `granted_by`, backfill existing rows as `grandfathered`, gate only new enrolments |
+| 3 | Onboarding | **One wizard with an audience branch, versioned, and a version bump that re-asks everyone once** |
+| 4 | Notifications | **Defer the bell entirely.** Preferences carries email opt-in through the existing `programme_updates` consent purpose |
+| 5 | Avatar bucket | **Public-read, unguessable per-user path** |
+
+---
+
+## PART A — Money: stop claiming a tax we do not collect, start recording one we may
+
+### A.1 — The measured inconsistency
+
+**There is no tax, HSN or invoice column anywhere in the schema** — searched every column in `public`: `%tax%` 0, `%gst%` 0, `%hsn%` 0, `%invoice%` 0.
+
+**And three surfaces disagree today:**
+
+| Surface | Says |
+|---|---|
+| `/programmes` | `₹10,000 + GST (₹1,800)` → implies ₹11,800 |
+| `/pricing` | `₹10,000` |
+| `/payment/…` | **Total due ₹10,000**, "Your programme is active" |
+
+**Razorpay cannot levy GST until a GSTIN is registered on the account**, so the catalogue is advertising a tax that is neither collected nor invoiceable. **The buyer is being shown a number they will never be charged.**
+
+### A.2 — Frontend: remove the claim (one string per surface)
+
+**Remove the `+ GST (₹X)` fragment everywhere it renders** — `/programmes` cards, `/programmes/fde/enrol`, and any other surface that carries it. **Show the list price only.** **Do not add "excluding GST" or "taxes extra"** — that is the same unearned claim in different words.
+
+**Where the price is imported from `programmes.ts`, keep the `gstRate` field** — it is the input for the day the tax becomes real. **Delete the rendered string, not the data.**
+
+### A.3 — Schema: capture, do not compute
+
+**Five nullable columns. Nothing calculates. Nothing displays until the founder says so.**
+
+| Column | Type | Purpose |
+|---|---|---|
+| `tax_cents` | `int` | what the provider actually charged as tax |
+| `tax_rate` | `numeric(5,4)` | the rate in force at the time — **stored, not derived**, because rates change |
+| `hsn_code` | `text` | the SAC/HSN the invoice states |
+| `invoice_id` | `text` | the provider's invoice identifier |
+| `invoice_url` | `text` | a link to the document, once one exists |
+
+**All five nullable on purpose: every existing payment predates them and backfilling a guess would invent a tax record.** **A billing screen may show them when present and must omit the row when not** — never render `₹0 tax`.
+
+---
+
+## PART B — `programmes` becomes a table
+
+### B.1 — Why
+
+**There is no programme entity.** `modules.programme` and `payments.sku` (both added today) are *references* to a programme; **nothing describes one**. The frontend's `programmes.ts` is therefore the only catalogue, which is why two surfaces can disagree about a price.
+
+**Everything on a course page that is not curriculum is a field that does not exist:** outcomes, requirements, description, level, duration.
+
+### B.2 — The shape
+
+```
+programmes
+  id                uuid pk
+  tenant_id         uuid not null
+  slug              text not null unique        -- 'ai_governance', 'fde'
+  label             text not null
+  tagline           text                        -- one sentence, learner-facing
+  description       text                        -- 2-4 paragraphs, learner-facing
+  outcomes          jsonb not null default '[]' -- array of strings, 6-8 items
+  requirements      jsonb not null default '[]' -- array of strings
+  level             text                        -- 'foundation' | 'applied' | 'advanced'
+  duration_minutes  int                         -- computed once, stored, refreshed by a job
+  list_price_minor  int not null                -- 1000000 = Rs 10,000
+  currency          text not null default 'INR'
+  tax_rate          numeric(5,4)                -- 0.1800 when GST applies; null today
+  status            text not null               -- 'live' | 'locked' | 'draft' | 'archived'
+  sort_order        int not null default 0
+  created_at, updated_at
+```
+
+**`duration_minutes` for `ai_governance` is `3747` — measured: `Tier 1` 1,497 + `Tier 2` 2,250, and all 25 lessons carry `frontmatter.total_minutes`.** **For `fde` it is `7200` — the vault's own asserted total.**
+
+**Seed two rows, exactly these values:**
+
+| field | ai_governance | fde |
+|---|---|---|
+| slug | `ai_governance` | `fde` |
+| label | AI Governance | Forward Deployed Engineer |
+| list_price_minor | **1000000** | **1500000** |
+| tax_rate | **null** | **null** |
+| status | **`live`** | **`locked`** |
+| duration_minutes | **3747** | **7200** |
+| level | `foundation` | `advanced` |
+
+**`tagline`, `description`, `outcomes` and `requirements` are left NULL on seeding and filled by the founder or the content lane.** **Do not invent marketing copy in a migration** — the packet supplies the fields and the two numbers that are measurable, and nothing else.
+
+**`modules.programme` (currently `text`) stays as it is. A foreign key to `programmes.slug` is deliberately NOT added in this packet** — the two values already match, and a cross-table constraint on a column added today is a second change for no gain. **Record it as a follow-up.**
+
+---
+
+## PART C — `programme_interest`
+
+**"Register interest" currently opens the Support page because there is nothing to write to.** That is a backend gap wearing a UX complaint's clothes.
+
+```
+programme_interest
+  id             uuid pk
+  tenant_id      uuid not null
+  programme_id   uuid not null references programmes(id)
+  user_id        uuid null references users(id)   -- null if captured without a session
+  full_name      text not null
+  email          text not null
+  phone          text                             -- the field the platform does not collect anywhere
+  note           text
+  source         text not null default 'enrol_screen'
+  contacted_at   timestamptz
+  created_at     timestamptz not null default now()
+```
+
+**Rules:**
+- **A learner may insert only their own row** (`user_id = current_user_id()`), and only for a programme whose status is not `archived`.
+- **A learner may read only their own row. Admin reads all.**
+- **No update/delete for learners.** An interested party withdrawing is a `contacted_at`/`note` change made by staff, not a row deletion.
+- **`email` is normalised to lower case and trimmed on insert** — a constraint, not a convention, because this table is a contact list.
+
+**Endpoint: `POST /v1/programmes/:slug/interest`** → `201` with the created id. **Idempotent on `(user_id, programme_id)` while `created_at` is within 24 h** — a double-tap must not create two rows.
+
+---
+
+## PART D — Enrolment gating, without revoking thirteen people
+
+### D.1 — The measured state
+
+```
+enrollments: 16   →  status active 15 · pending_payment 1
+with a succeeded payment: 1        with any payment row: 3
+```
+
+**Thirteen (fourteen, counting the pending one against the nineteenth…) — precisely: 13 active enrolments have no payment record of any kind.**
+
+**And the RLS already refuses the honest path:**
+
+```
+enrollments_student_insert_policy   WITH CHECK: tenant_id = current_tenant_id()
+                                               AND student_id = current_user_id()
+                                               AND status = 'pending_payment'
+```
+
+**A learner can only ever self-create a `pending_payment` row.** **The fifteen `active` rows were therefore created by a privileged role — meaning the gap is in the API, not the database, and no RLS change will close it.**
+
+### D.2 — The column
+
+```
+enrollments.granted_by     text     -- 'payment' | 'admin' | 'complimentary' | 'grandfathered' | 'org_sponsor'
+enrollments.granted_at     timestamptz
+enrollments.granted_note   text
+```
+
+**Backfill, exactly:**
+
+```sql
+update public.enrollments e
+   set granted_by = 'grandfathered',
+       granted_at = e.created_at,
+       granted_note = 'predates payment gating; access preserved by BUILD-PLATFORM-026'
+ where e.granted_by is null;
+```
+
+**Then the invariant, which is the point of the whole part:**
+
+> **An `active` enrolment must have a `granted_by`.** **Not "a payment" — a stated reason.**
+
+**A learner reaches `active` only through:** a succeeded payment (`'payment'`), an admin grant (`'admin'`), a complimentary grant (`'complimentary'`), an organisation sponsorship (`'org_sponsor'`), or the backfill (`'grandfathered'`).
+
+**Enforce it as a CHECK, `NOT VALID` then validated** — after the backfill every row conforms, and the constraint stops the *next* silent activation:
+
+```sql
+alter table public.enrollments
+  add constraint enrollments_active_requires_grant
+  check (status <> 'active' or granted_by is not null) not valid;
+alter table public.enrollments validate constraint enrollments_active_requires_grant;
+```
+
+**Deliberately not enforced: that `granted_by = 'payment'` implies a succeeded payment row.** **That is a cross-table fact a CHECK cannot express, and the API is the right place for it** — recorded as a follow-up, not smuggled into DDL.
+
+---
+
+## PART E — The syllabus, from the API
+
+**`GET /v1/programmes/:slug`** → the programme row (all Part B fields) + `lessonCount`, `strandCount`, `totalMinutes` computed from curriculum where available.
+
+**`GET /v1/programmes/:slug/syllabus`** → the grouped structure the FDE page already hard-codes:
+
+```json
+{ "programme": "fde", "lessonCount": 36, "strandCount": 5, "totalMinutes": 7200,
+  "strands": [ { "id": "F1", "title": "...", "units": [ { "id": "F1.1",
+                 "lessons": [ { "chapterId": "F1.1.1", "title": "...", "minutes": 200 } ] } ] } ] }
+```
+
+**For `ai_governance`, the same endpoint is served from the live tables** — `modules` and `lessons`, with `frontmatter.total_minutes`. **25 lessons, 3,747 minutes, 100% populated.** **This is the one endpoint that makes the two programmes look like the same kind of thing on screen, and it needs no new content.**
+
+**Caching: `Cache-Control: public, max-age=300`.** **A syllabus changes when content changes, not per request.**
+
+---
+
+## PART F — Profiles carry the onboarding state
+
+### F.1 — The measured gap
+
+```
+profiles: id, tenant_id, first_name, last_name, updated_at, onboarding_data
+```
+
+**No completion timestamp, no version, no phone, no avatar, no preferences.** **Completion is inferred from "the JSON is not empty"** — which is exactly why the wizard cannot be re-shown and an admin cannot re-trigger it: **there is no state to set, only data to overwrite.**
+
+### F.2 — Columns
+
+```
+phone                      text
+avatar_path                text          -- storage object path, never a full URL
+onboarding_completed_at    timestamptz
+onboarding_version         int not null default 1
+onboarding_requested_at    timestamptz
+onboarding_requested_by    uuid
+onboarding_previous        jsonb         -- the answers as they were, written on save
+locale                     text
+timezone                   text
+```
+
+**The wizard is shown when** `onboarding_completed_at is null` **or** `onboarding_requested_at > onboarding_completed_at`. **That single predicate replaces "is the JSON empty", and it is what makes the admin trigger possible.**
+
+**`onboarding_previous` is written on every save**, so re-answering never destroys the prior record. **That is the same instinct as `completion_source`: the system must be able to say what it knew before.**
+
+---
+
+## PART G — The avatar needs a bucket, not base64
+
+```
+storage bucket 'avatars'   public = true   file size limit = 2097152 (2 MB)
+allowed mime = image/jpeg, image/png, image/webp
+```
+
+**Object path convention: `<user_id>/<uuid>.<ext>`.** **Public read; write only inside the caller's own prefix.**
+
+```sql
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('avatars','avatars', true, 2097152, array['image/jpeg','image/png','image/webp'])
+on conflict (id) do nothing;
+```
+
+**Four policies on `storage.objects` for bucket `avatars`:** select for all, insert/update/delete where `(storage.foldername(name))[1] = auth.uid()::text`.
+
+**Measured: `storage.objects` currently has zero policies** — the `certificates` bucket is service-role only. **The avatars bucket must not inherit that pattern, or nothing will load.**
+
+**Do not store base64 in `onboarding_data`.** It would ride on every profile read and every admin list.
+
+---
+
+## PART H — Onboarding v2: one wizard, an audience branch, enums
+
+### H.1 — Why the current data cannot be used
+
+```
+18 of 20 profiles have onboarding data
+  enterprise-flavoured (industry / company)   13
+  education-flavoured (institution_type)       4
+  both                                          1
+  nothing                                       5
+
+industry values in the live data: Technology · It · IT · Software · Education · Other · Fabrication · test
+```
+
+**Thirteen of eighteen are already enterprise** — the wizard built for colleges is the minority case in its own data. **And the answers are free text: you cannot segment a market on `It` vs `IT`, and one row says `test`.**
+
+### H.2 — The change
+
+| # | Change |
+|---|---|
+| 1 | **Question one becomes the branch:** *I am here as an individual / for an organisation / as a student* |
+| 2 | **Every enumerable answer becomes an enum**; free text only where the answer is genuinely free (organisation name, role title) |
+| 3 | **`Other` requires a typed value** — no bare `Other` rows |
+| 4 | **`onboarding_version` increments to 2** |
+| 5 | **Every profile with `onboarding_version < 2` is re-asked once**, on next sign-in, with their prior answers pre-filled and `onboarding_previous` written on save |
+
+**Re-asking is the only way the existing `It` / `IT` / `test` rows get cleaned, and it is the reason the version column exists.**
+
+**The 5 profiles with no data at all are asked for the first time — they are not a special case.**
+
+---
+
+## PART I — The admin trigger
+
+**`POST /v1/admin/users/:id/request-onboarding`** → sets `onboarding_requested_at = now()`, `onboarding_requested_by = <admin>`.
+
+- **Admin only.** Mirrors `is_admin()`.
+- **Writes an `audit_log` row.** Requesting a learner re-supply personal data is exactly the kind of action that must be attributable.
+- **Never clears `onboarding_data`.** **The trigger is a request, not a reset** — the learner still sees their previous answers pre-filled.
+- **A completion clears the request implicitly**: `completed_at > requested_at` is the satisfied state, so no second write is needed.
+
+**This is the feature that was asked for: the wizard becomes visible again, for a named user, on an admin's instruction.**
+
+---
+
+## PART J — Preferences, which already exist as consent
+
+```
+consent_events: 78 rows · 20 users · purposes = governed_record | personalization | programme_updates
+                              actions  = grant | withdraw   (append-only: block_consent_events_mutation)
+```
+
+**A preferences screen is a read of the latest event per purpose plus two buttons.** **The audit trail is already immutable, which is more than most platforms have.**
+
+**`GET /v1/me/preferences`** → latest state per purpose: `{ purpose, granted, since }`.
+**`PUT /v1/me/preferences`** → appends an event with `action` = `grant` | `withdraw`. **Never updates or deletes a prior event.**
+
+**`governed_record` is not optional and must render disabled** — it is the consent that makes the record lawful, not a preference.
+
+**Notifications with no events behind them are a nav entry that lies**, which criterion 8 measures. **Deferred deliberately, and recorded as deferred rather than dropped.**
+
+---
+
+## PART K — Billing, as a read model
+
+**`GET /v1/me/billing`** → `payments` for the caller, newest first:
+
+```
+{ id, date, amount_minor, currency, status, sku, programme_label,
+  discount_minor, tax_minor (null when absent), invoice_url (null when absent) }
+```
+
+**Rules:**
+- **No invoice download until a GSTIN exists.** **A receipt that cannot be legally issued is worse than no receipt** — the field renders only when `invoice_url` is non-null.
+- **Tax renders only when `tax_cents` is non-null.** Never `₹0.00 tax`.
+- **`status = 'pending'` rows render as "Not completed"**, not as a charge. **Seven of seven historical payments are `pending`**; showing them as invoices would misstate the record.
+
+---
+
+## PART L — The migration
+
+**File name: name it for the ledger version the platform assigns** (`20261104HHMMSS_platform_programme_identity_and_onboarding.sql`). **Per `N-375`, the applied chain uses timestamps, not `01xx` numbers.** **If the file is created before it is applied, apply with `create_migration` first and rename to the returned version** — production must never be ahead of a filename again (`N-253`, `N-376`).
+
+**Order inside the file is load-bearing: create → backfill → narrow.**
+
+```sql
+begin;
+
+-- 1. programmes
+create table if not exists public.programmes ( ... as Part B.2 ... );
+alter table public.programmes enable row level security;
+create policy programmes_read_all on public.programmes for select using (status <> 'draft');
+
+insert into public.programmes (tenant_id, slug, label, level, duration_minutes,
+                               list_price_minor, currency, tax_rate, status, sort_order)
+select t.id, v.slug, v.label, v.level, v.duration_minutes,
+       v.list_price_minor, 'INR', null, v.status, v.sort_order
+  from (select id from public.tenants order by created_at limit 1) t,
+       (values ('ai_governance','AI Governance','foundation',3747,1000000,'live',1),
+               ('fde','Forward Deployed Engineer','advanced',7200,1500000,'locked',2)
+       ) as v(slug,label,level,duration_minutes,list_price_minor,status,sort_order)
+on conflict (slug) do nothing;
+
+-- 2. money capture (nullable; nothing computes)
+alter table public.payments
+  add column if not exists tax_cents   int,
+  add column if not exists tax_rate    numeric(5,4),
+  add column if not exists hsn_code    text,
+  add column if not exists invoice_id  text,
+  add column if not exists invoice_url text;
+
+-- 3. programme_interest
+create table if not exists public.programme_interest ( ... as Part C ... );
+alter table public.programme_interest enable row level security;
+-- policies: insert own, select own, select all for admin
+
+-- 4. enrolment provenance: COLUMN -> BACKFILL -> CONSTRAINT
+alter table public.enrollments
+  add column if not exists granted_by   text,
+  add column if not exists granted_at   timestamptz,
+  add column if not exists granted_note text;
+
+update public.enrollments
+   set granted_by = 'grandfathered', granted_at = created_at,
+       granted_note = 'predates payment gating; access preserved by BUILD-PLATFORM-026'
+ where granted_by is null;
+
+alter table public.enrollments
+  add constraint enrollments_granted_by_check
+  check (granted_by is null or granted_by in
+         ('payment','admin','complimentary','grandfathered','org_sponsor')) not valid;
+alter table public.enrollments validate constraint enrollments_granted_by_check;
+
+alter table public.enrollments
+  add constraint enrollments_active_requires_grant
+  check (status <> 'active' or granted_by is not null) not valid;
+alter table public.enrollments validate constraint enrollments_active_requires_grant;
+
+-- 5. profile identity + onboarding state
+alter table public.profiles
+  add column if not exists phone                   text,
+  add column if not exists avatar_path             text,
+  add column if not exists onboarding_completed_at timestamptz,
+  add column if not exists onboarding_version      int not null default 1,
+  add column if not exists onboarding_requested_at timestamptz,
+  add column if not exists onboarding_requested_by uuid,
+  add column if not exists onboarding_previous    jsonb,
+  add column if not exists locale                  text,
+  add column if not exists timezone                text;
+
+-- 6. mark the 18 existing completions, so nobody is re-asked by accident
+update public.profiles
+   set onboarding_completed_at = coalesce(updated_at, now())
+ where onboarding_data is not null and onboarding_data <> '{}'::jsonb
+   and onboarding_completed_at is null;
+
+-- 7. avatars bucket + policies (Part G)
+
+commit;
+```
+
+**Two notes on step 6, both deliberate:** **the timestamp is `updated_at`, not `now()`** — it is the closest true record of when they finished, and using `now()` would claim today. **And `onboarding_version` stays `1` for everyone**, which is what makes the Part H re-ask fire on next sign-in **once** rather than for each profile as it is touched.
+
+---
+
+## PART M — Sequence
+
+| # | Step | Repo | Gate |
+|---|---|---|---|
+| 1 | Migration applied via `create_migration`; **rename the file to the returned version** | platform | founder "go" |
+| 2 | Verify: 2 programmes, 0 rows without `granted_by`, 2 constraints validated, 18 `onboarding_completed_at` | platform | 1 |
+| 3 | API: `GET /programmes/:slug`, `/syllabus`, `POST /interest`, `GET/PUT /me/preferences`, `GET /me/billing`, `POST /admin/.../request-onboarding` | api | 2 |
+| 4 | Frontend: **remove `+ GST (₹X)`** — one string per surface | frontend | independent |
+| 5 | `r13` — the four edits from `BUILD-FE-025` Part II plus the GST removal | frontend | 4 |
+| 6 | Frontend reads programmes and syllabus from the API instead of the constants file | frontend | 3 |
+| 7 | Onboarding v2 wizard (Part H) | frontend | 3 |
+| 8 | Profile, Preferences, Billing screens (**layout deferred to design**) | frontend | 3, 7 |
+
+**Steps 1–3 are backend and can all happen before any design work.** **Steps 4–8 are rendering, and step 8's layout is the design workstream's.**
+
+---
+
+## PART N — Acceptance
+
+| # | Check | Pass |
+|---|---|---|
+| 1 | `select count(*) from programmes` | **2**, `ai_governance` live / `fde` locked |
+| 2 | `select count(*) from enrollments where status='active' and granted_by is null` | **0** |
+| 3 | `select count(*), granted_by from enrollments group by 2` | **15 `grandfathered`**, 1 null (`pending_payment`) |
+| 4 | Insert an `active` enrolment with no `granted_by` | **rejected by `enrollments_active_requires_grant`** |
+| 5 | `select count(*) from profiles where onboarding_completed_at is not null` | **18** |
+| 6 | `POST /v1/programmes/fde/interest` twice in a row | **one row**, `201` then `200` |
+| 7 | `GET /v1/programmes/ai_governance/syllabus` | **25 lessons, 3747 minutes, 2 modules** |
+| 8 | `GET /v1/programmes/fde/syllabus` | **36 lessons, 7200 minutes, 5 strands** |
+| 9 | Upload a 2.5 MB jpeg to `avatars` | **rejected**; a 200 KB png **succeeds and loads publicly** |
+| 10 | `PUT /v1/me/preferences` with `withdraw` on `programme_updates` | **a new `consent_events` row; the prior rows unchanged** |
+| 11 | `GET /v1/me/billing` for the founder | 7 pending rows, **no tax line, no invoice link** |
+| 12 | Admin requests onboarding for a test user | `onboarding_requested_at` set, **`onboarding_data` intact**, one `audit_log` row |
+| 13 | Any learner-facing surface | **the string `+ GST` appears nowhere** |
+
+---
+
+## PART O — Hard constraints
+
+- **Do not compute tax anywhere in this packet.** Capture the fields; charge nothing new.
+- **Do not revoke access.** The backfill is a record of what already happened, not a gate on it.
+- **Do not delete a `consent_events` row.** The table is append-only by trigger; honour it.
+- **Do not store an avatar in `onboarding_data`.**
+- **Do not invent programme copy.** `tagline`, `description`, `outcomes`, `requirements` stay null until authored.
+- **Do not put a `bundle` value in `enrollments.program`.** The bundle is two enrolments (`BUILD-CATALOGUE-021` A.1).
+- **Do not name the migration `0105`.** Timestamp, per `N-375`.
+- **Do not carry a design decision into this packet.** Spacing, cards, breadcrumbs and accordions are the design workstream's, and it runs last.
+
+---
+
+## PART P — Deliberately out of scope, with the reason
+
+| Item | Why |
+|---|---|
+| **Notification bell / notification centre** | **No events exist to show.** A bell with an empty drawer is a facade, and criterion 8 measures exactly that. **Preferences carries the opt-in today.** |
+| **Invoice PDF generation** | **No GSTIN, so no lawful invoice.** The columns are ready; the document waits. |
+| **Razorpay tax configuration** | **Founder action after registration.** Nothing in this packet assumes it. |
+| **`FK modules.programme → programmes.slug`** | A cross-table constraint on a column added today, for no present gain. **Recorded as a follow-up.** |
+| **Enforcing "`granted_by='payment'` implies a succeeded payment"** | Cross-table; belongs in the API and is recorded as a follow-up. |
+| **Course-page layout, breadcrumbs, accordions, hero** | **The design workstream. Last, by instruction.** |
