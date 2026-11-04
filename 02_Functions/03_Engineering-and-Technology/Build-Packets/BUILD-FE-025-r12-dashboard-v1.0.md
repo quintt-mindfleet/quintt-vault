@@ -1,6 +1,6 @@
 ---
 title: "BUILD-FE-025 — r12: the dashboard shows two programmes, and stops calling completion mastery"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -196,3 +196,59 @@ Do not deploy r6, r7, r8, r9 or r10. If the boot test fails, stop and leave r11 
 - **It does not add the bundle SKU to checkout** (`D-MONEY` — after the event, and it touches the paywall).
 - **It does not touch the lesson route, the module route, or the checkout.** **Edit 3 reads a lesson's sources block; it must not change how that block is produced.**
 - **It does not delete the remaining placeholders.** **Two locked cards after a real one reads as "more coming"; zero reads as a finished catalogue, which it is not.**
+
+---
+
+# PART II — APPLIED AND DEPLOYED 2026-11-04 (`r12`)
+
+## II.1 — What landed
+
+**`academy-frontend` `4bf13cd` (`2c2f9c6..4bf13cd`), built and deployed as `local/academy-frontend:r12`, rollback `r11`.**
+
+| Check | Result |
+|---|---|
+| Build args | **`ALL_OK=True`** — URL `https://…supabase.co` (len 40); key len **208**, 3 segments, `eyJ`, **zero placeholders** |
+| Boot test | **`/auth` 200 · `/programmes` 200 · `/programmes/fde` 200 · `/programmes/fde/enrol` 200**; bundle carries supabase ×2 and api ×2 |
+| Deployed | **frontend `r12` Up · api `r2` Up healthy · caddy Up** |
+| Live | `/` 307 → `/auth`; **`/dashboard` 200**; **`/programmes/fde` 200** |
+| Dashboard grid | **1 real FDE card + exactly 2 placeholders** |
+| Diff | **3 files, +20/−7** — `GovernancePill.tsx`, `LessonSources.tsx`, `dashboard/route.tsx` |
+| Build | `npm run build` 0, `npx tsc --noEmit` 0, **in that order** (the correction from `N-389` held) |
+
+**The card renders as specified:** *Forward Deployed Engineer · 36 lessons · 5 strands · 120 hours · 1 capstone · Rs 15,000 + GST (Rs 2,700) · Enrolment opens at launch · View programme → `/programmes/fde`.*
+
+**`/programmes/fde` returning 200 is the acceptance check the packet wrote for itself** — **the inverse of `r11`'s check, where 404 was the proof.** **Both reads passed on the surface they were written for.**
+
+## II.2 — The fix was found by grep, and there was exactly one wrong string
+
+**`mastery` remained in exactly one place: `src/routes/dashboard/route.tsx:199`.** **The module page was already correct** — `A.2` had done its half. **`N-403` said "grep, don't assume"; the grep returned one hit, and the diff is +20/−7 for three files.**
+
+**The badge was fixed at the component, not the caller:** `GovernancePill` gained a prop defaulting to **false**, and `LessonSources` **earns `cited` where a URL actually renders**. **The two existing callers — `AppShell.tsx:170` and `SegmentChrome.tsx:49` — were left untouched**, which is why a change that could have touched five files touched three.
+
+**That is the right shape: default to the honest claim, let the evidence opt in.** **A pill that defaults to `cited` and is switched off where it is false would have needed every future caller to remember.**
+
+## II.3 — The one surface that still overclaims, and it is the first one a stranger sees
+
+**`/auth` still renders `grounded · cited · audited`.** **It is inline copy at `auth/route.tsx:120`, not `GovernancePill`** — so the component fix could not reach it, and changing it would have been a fourth file outside the packet's diff rule. **The lane stopped and asked instead of widening its own scope, which is the correct behaviour and the second time this run that a halt rule paid for itself.**
+
+**Why it is worth the fourth file:** **the auth page is the doorway.** **Every attendee at tomorrow's event lands there first, before any lesson, before any sources block.** **It is the one surface where `cited` is not merely unsupported but unverifiable by the reader — there is no citation anywhere on that page to click.** **A claim a visitor cannot check is the exact failure criterion 5 was written to prevent.**
+
+**Ruling: change it, and do it in the same rebuild as anything else the session verification turns up — not as its own deploy.** **Two rebuilds in one night for two single-string changes is how a working image gets replaced by a broken one.** **The sequence is: verify the two auth-gated items first, collect every fix, then one `r13`.**
+
+## II.4 — The two things still unverified, and they are the two the packet was written for
+
+**Both need a signed-in session, so neither could be checked from the shell:**
+
+1. **The dashboard label reads `…% complete`, not `…% mastery`.**
+2. **A lesson with sources renders the pill as `grounded · cited · audited` from inside the sources block, while the shell pill above it reads `grounded · audited`.**
+
+**These are five minutes of clicking and they are the acceptance of this packet.** **If either fails, the fix belongs in the same `r13` as the auth string.**
+
+## II.5 — Where criterion 2 stands, measured after this deploy
+
+```
+Tier 1   0.60   gate_met false   6 of 10 lessons complete
+Tier 2   0.00   gate_met false   1 of 15 lessons complete
+```
+
+**Unchanged by the deploy, as expected** — **no lesson was completed since 16:04.** **Four Tier-1 lessons at 100% opens the gate; one lesson below 100% in a ten-lesson module caps the average at 0.90 and closes it permanently.** **That arithmetic is the whole of criterion 2 and it is now a choice rather than a mystery.**
