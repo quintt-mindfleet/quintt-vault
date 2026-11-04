@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.9
+version: v1.10
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -785,6 +785,60 @@ rollback;
 **Nor does the screenshot answer the dashboard question.** **`/programmes` renders without an authenticated API call, so a working session here says nothing about why `/dashboard` returned `401`.** **What it does establish: the browser session is valid — the shell shows the signed-in administrator — and the nav bar is present on this route.**
 
 **The outstanding item is unchanged, and it is one action: activate the parked `r13` image.**
+
+## PART V — THE ROLLBACK RULE IS NOW COSTING MORE THAN IT PROTECTS
+
+### V.1 — Second activation, second proof, second rollback
+
+| Fact | Value |
+|---|---|
+| Image | `local/academy-frontend:r13`, `sha256:03bf9506…`, created `2026-11-05 01:41:07 +05:30` |
+| Source | the GST-removal tree, matching `f25a0c8` |
+| Build | **none — the parked image was reused** |
+| Rollback target | `r12` `sha256:6f84b8c1…`, recorded before activation |
+| On `r13` | `/programmes` **0**, `/programmes/fde/enrol` **0**, `/pricing` **0**, all **200**, `/build.json` **404** (expected) |
+| Founder, in a browser | **three cards, three prices, no GST wording, updated intro** |
+
+**The GST removal has now been measured twice against served HTML and confirmed by eye once.** **There is no version of this that is still in doubt.**
+
+### V.2 — What the rollback restored, and what it did not
+
+**It restored `r12`. Therefore it restored `Rs 10,000 + GST (Rs 1,800)` — the exact string it was rolled back to prevent.**
+
+**It did not restore a working dashboard.** **The dashboard's missing prices were already observed on `r12`, before `r13` existed.** **The defect is identical on both builds.**
+
+**So the rollback had exactly one effect: it undid the only change that fixed something.**
+
+### V.3 — The rule, restated so it can be applied
+
+> **A check has discriminating power only if it passes on the baseline.**
+> **If a check fails on both the candidate and the baseline, it has tested something older than the change, and it may not gate the change.**
+
+**Applied here:** the route greps pass on the baseline, so they discriminate — and they say ship. The dashboard check fails on the baseline, so it does not discriminate — and it must not gate.
+
+**This is not a loosening of standards.** **It is the difference between a gate and a trap.** **A gate stops bad changes; a trap stops all changes.**
+
+### V.4 — The decision, and it is the founder's
+
+**Recommended: keep `r13` live and treat the dashboard as a separate fault.**
+
+**The argument, plainly:** **a learner who cannot see a price and a learner who sees a false price are both wrong, but only one of them can be fixed today.** **`r13` fixes the false price and cannot worsen the missing one — it changes a string and nothing else.**
+
+**The counter-argument, fairly stated:** **if `r13` were somehow contributing to the dashboard failure, shipping it would compound the fault.** **That possibility is testable in one look at the browser console, and it should be closed before the decision rather than assumed away.**
+
+### V.5 — What the dashboard fault actually is — and what nobody has measured
+
+**Observed:** signed-in learner, `/dashboard` returns 200, AI Governance price does not render. **API calls report `Missing or invalid Authorization header`.**
+
+**That sentence has three possible causes that look identical on the page and different in the console:**
+
+1. **no `Authorization` header was attached** — the session token was not available to the fetch layer;
+2. **a header was attached and rejected** — token expired, wrong audience, wrong issuer, wrong signing key after the `r3` swap;
+3. **the request never left the browser** — CORS rejection, or a base URL that is not `api.quintt.co.in`.
+
+**Also unmeasured: the blast radius.** **"Both dashboard prices do not render" does not say whether progress, enrolment status or the greeting rendered.** **If everything authenticated is empty, it is a session bug; if only the prices are empty, it is a data bug.**
+
+**Both of those are one screenshot of the Network tab and Console away, and neither has been taken.**
 
 ## PART M — Sequence
 
