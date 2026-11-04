@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.1
+version: v1.2
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -477,6 +477,41 @@ commit;
 **That is acceptance check 4, passed by the database refusing the write. The update did not commit, and the row is unchanged.**
 
 **One consequence worth stating plainly: `granted_by` is now the answer to "why does this person have access", and 15 rows answer `grandfathered`.** **A future report that counts `granted_by = 'payment'` will therefore return far fewer than the enrolment count — and that is the honest number, not a regression.**
+
+## PART Q — HANDOVER: WHAT A SECOND AGENT ACTUALLY BUILT, AND WHAT IT LEFT
+
+**Step 3 was written by an agent that hit a usage limit mid-run.** **Its work is in the working tree of `academy-api`, uncommitted, and `npm run build` (`tsc`) passes.** **What follows is read from its own transcript, not from the tree — treat it as a claim to verify, not a state to assume.**
+
+### Q.1 — Believed done and proven at runtime
+
+| Item | Evidence |
+|---|---|
+| The migration | applied; ledger `20261104225141`; verified object by object in Part L.1 |
+| `src/config/fde-syllabus.ts` | 36 lessons / 5 strands / 7,200 min, with a construction-time assertion |
+| `GET /v1/programmes/:slug` | returned `ai_governance` 25 lessons / 3,747 min and `fde` 36 / 7,200 |
+| `GET /v1/programmes/:slug/syllabus` | F1…F5 with units; `Cache-Control: public, max-age=300` |
+| `POST /v1/programmes/:slug/interest` | **201 then 200 with the same id** — idempotency held; test row deleted afterwards |
+| unauthenticated gates | `/v1/profile`, `/v1/me/*` → 401; admin route → 403 for a student, 404 for a missing profile |
+| `GET /v1/me/preferences`, `PUT /v1/me/preferences`, `GET /v1/me/billing`, `POST /v1/admin/users/:id/request-onboarding` | routes exist and mount |
+
+### Q.2 — The four gaps that make parts of the above dead code
+
+1. **`GET /v1/programmes` (the list) was never written.** The packet's endpoint 1. **Without it the catalogue still cannot be read from the database.**
+2. **Nothing writes `profiles.avatar_path`, `phone`, `locale`, `timezone`.** The bucket, the four policies and the columns all exist; **there is no endpoint that stores a path, so an upload would be orphaned.**
+3. **Nothing writes `onboarding_completed_at`, `onboarding_version` or `onboarding_previous`.** **`PUT /v1/profile` merges `onboarding_data` and stamps `updated_at`, nothing more** — so the wizard can never *complete*, and the v2 re-ask can never fire.
+4. **`onboarding_required` ignores the version.** It compares `completed_at` with `requested_at` only, so **the "re-ask everyone once" ruling has no mechanism behind it.**
+
+### Q.3 — The regression this packet created and has not yet closed
+
+**`enrollments_active_requires_grant` now rejects any row that becomes `active` with a null `granted_by` (23514).** **Every existing code path that sets `enrollments.status = 'active'` — the payment webhook, the admin access actions — predates that constraint.** **The next successful payment will fail to activate.** **This is the single highest-stakes item in the handover, and it is a live risk, not a theoretical one.**
+
+### Q.4 — Unproven
+
+**`GET /v1/profile` returned no `id`, and `GET /v1/me/billing` returned `[]` for a user with two payment rows.** **Either the profile query was left malformed by the edit, or the test harness' minted token does not reproduce a real session.** **Both are cheap to distinguish and neither has been.** **A happy path that has only ever been seen to fail is not a happy path.**
+
+### Q.5 — Not started
+
+**The frontend `+ GST (₹X)` removal. It is the only change in this packet that quotes a number the company cannot charge.**
 
 ## PART M — Sequence
 
