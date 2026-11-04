@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.2
+version: v1.3
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -512,6 +512,32 @@ commit;
 ### Q.5 — Not started
 
 **The frontend `+ GST (₹X)` removal. It is the only change in this packet that quotes a number the company cannot charge.**
+
+### Q.6 — The 0/0 result, resolved: the test was wrong
+
+**The `GET /v1/profile` → no id and `GET /v1/me/billing` → `[]` findings in Q.4 were a harness artefact, and I produced them.**
+
+**Measured on production under `SET LOCAL ROLE authenticated`:**
+
+| Claim shape | `current_tenant_id()` | profiles | payments |
+|---|---|---|---|
+| `{"sub":…, "tenant_id":…}` — **what I supplied** | **null** | **0** | **0** |
+| `{"sub":…, "app_metadata":{"tenant_id":…}}` | `3333…3333` | **1** | **7** |
+
+**`current_tenant_id()` reads `request.jwt.claim.app_metadata.tenant_id`, then `user_metadata.tenant_id`, then `auth.jwt()->'app_metadata'->>'tenant_id'`.** **It never reads a top-level `tenant_id`.** **So my fixture published no tenant, every tenant-scoped policy failed closed, and the emptiness I reported was the emptiness of a session that did not exist.**
+
+**The correct simulation, for every future probe:**
+
+```sql
+begin;
+set local role authenticated;
+select set_config('request.jwt.claims',
+  '{"sub":"<user id>","app_metadata":{"tenant_id":"33333333-3333-4333-8333-333333333333"}}', true);
+-- probe here
+rollback;
+```
+
+**A claims fixture must mirror the function under test, not the convenience of the test.** **The RLS model was correct throughout, and the API branch was never blocked by a product fault.**
 
 ## PART M — Sequence
 
