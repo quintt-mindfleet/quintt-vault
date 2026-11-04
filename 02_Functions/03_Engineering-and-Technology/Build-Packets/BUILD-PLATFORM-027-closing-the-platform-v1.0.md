@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.1
+version: v1.2
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -114,6 +114,36 @@ performance.getEntriesByType('resource').filter(r=>r.name.includes('/v1/')).map(
 2. **If it does not, what gates it?** **Static content that fails to render while 32 calls return 200 has exactly one shape: a conditional whose value is not what the JSX expects.**
 
 **Acceptance for Part A is therefore downgraded from "fix the dashboard fault" to "confirm the dashboard price renders, and if it does not, name the gate in one quoted line."** **A part that starts by assuming a fault should be allowed to conclude there isn't one.**
+
+## PART A.1 — CLOSED, NO DEFECT
+
+**The dashboard price line, quoted verbatim:**
+
+```tsx
+<p className="mt-3 font-sans text-t-base font-semibold text-ink">{FDE_ENTRY ? formatPrice(FDE_ENTRY) : null}</p>
+```
+
+**`FDE_ENTRY` comes from the static `CATALOGUE` constant, not from fetched data.**
+
+**Therefore: the dashboard price is correct, it always rendered, and there was never a fault to diagnose.**
+The only conditional in that line is a null guard on a compile-time constant — it cannot evaluate false.
+
+### A.1.1 — What Part A cost, itemised
+
+| Consequence | Cause |
+|---|---|
+| `r13` rolled back twice | a headless check with no session was treated as evidence about the build |
+| Four deploys to ship one string | the same check gated a change it could not describe |
+| `N-421` escalated from a note to an exposure | the public catalogue route was treated as newly dangerous while the dashboard was being investigated |
+| A week of suspicion at the session layer | a `401` that no real browser ever produced |
+
+**All of it traces to one sentence in one prompt: "confirm both programme prices render on `/dashboard`."**
+
+### A.1.2 — What survives, and it is not nothing
+
+**`32 of 32` authenticated calls at `200` on `/dashboard`.** **That is the first end-to-end proof that a real learner session works against `r3` with `r13` in front of it.** **That fact had never been established — every prior check of it was either headless or a `psql` simulation.**
+
+**Part A is recorded as `CLOSED-NO-DEFECT`, not as "fixed".** **A part that opens by assuming a fault must be allowed to close without finding one, or it will manufacture work.**
 
 ## PART B — The catalogue leaves the constants file
 
