@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.9
+version: v2.0
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -519,6 +519,41 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 **That is luck with a short shelf life.** **The version constant is `2` on `main`; the moment the frontend deploys ahead of an API that clamps to 1, the loop is real.** **The API is now `r4` and accepts `2`, so the ordering constraint is satisfied — and it should stay documented, because it will recur at every future onboarding version.**
 
+## PART C.4 — ALL THREE FACTS HOLD. STEP 3 IS CLOSED.
+
+**Against `r4`, on test profile `a924976d`, with a payload built from the frontend's own option lists:**
+
+| Fact | Result |
+|---|---|
+| **1 — the gate closes** | `POST` **200**; `GET /v1/profile` → `onboarding_required: false`, `onboarding_version: 2`, completion later than snapshot |
+| **2 — the prior answers survive** | `onboarding_previous` held **all five** original keys; `onboarding_data` held those plus the submitted branch — **12 keys** |
+| **3 — the admin re-trigger re-asks** | `POST /v1/admin/users/<id>/request-onboarding` **200**; `GET /v1/profile` → `onboarding_required: true`; **data unchanged**; **exactly one** `ONBOARDING_REQUESTED` audit row |
+
+**Independently re-checked from this side afterwards, not taken from the report:** version **1** · completion **`2026-09-24 13:01:11.937334+00`** (the exact snapshot value) · `onboarding_requested_at` **null** · `onboarding_previous` **null** · **5** data keys · **6** consent rows for the user (3 baseline + 3 appended) · **1** `ONBOARDING_REQUESTED` row in the whole table.
+
+**So the versioned model does what it was built to do: it re-asks rather than loops, and it re-asks without destroying the answer it is replacing.**
+
+### C.4.1 — The restore error, and why it did not become a data loss
+
+**The first restore command failed because `psql -c` did not interpolate its variable — and the empty-output check reported success anyway.** **Cleanup then deleted the local snapshot.**
+
+**Two things saved it, and only one of them was design:**
+
+- **The original answers were still recoverable from `onboarding_previous` — the column the feature itself writes.** **The thing being tested turned out to be the backup of the thing being tested.**
+- **`onboarding_previous` had been captured before it was overwritten, so the recovery read a value the test had produced rather than a value it had destroyed.**
+
+**`updated_at` was the casualty: it now reads the restore's timestamp, and its prior value was in the deleted snapshot.** **It is bookkeeping — nothing in the onboarding gate reads it — but it is the one column that cannot be proven back to its snapshot state, and that should be said rather than rounded away.**
+
+**The lesson is narrower than "be careful", and worse:** **a check that greps for empty output cannot distinguish "command produced nothing because it succeeded silently" from "command produced nothing because it failed".** **The check reported success on a command that never ran.** **Same shape as `grep -i` matching `gstatic`: a verification step that cannot fail is not a verification step.**
+
+### C.4.2 — What deploys next re-asks every learner, once
+
+**Measured: `select count(*) from profiles where onboarding_version = 2` → `0`.** **Every profile in the database is at version 1.**
+
+**So the moment the frontend half of step 3 deploys, every completed learner is asked onboarding again on next sign-in** — **20 profiles, 18 of them completed.**
+
+**That is the correct behaviour of a versioned wizard and it is exactly what the ruling asked for.** **It is also the largest live-audience event in this packet, and the founder should choose the moment rather than discover it.** **The re-ask is one screen, and the answers it collects are the ones the Profile screen in step 4 will display.**
+
 ## PART D — Profile, Preferences and Billing: data, not layout
 
 **The endpoints exist and are proven. This part wires them and renders functional-but-unstyled screens. The design workstream restyles them; it does not rebuild them.**
@@ -648,7 +683,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v1.9: steps 1, 2 and 5 are closed. Step 3 is merged and its API half is deployed (`r4`); its frontend half is not, and its persistence checks are still unrun. Step 4 is not started.**
+**Status at v2.0: steps 1, 2 and 5 are closed, and step 3 is closed on both halves bar its frontend deploy — persistence is proven. Step 4 is not started.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
