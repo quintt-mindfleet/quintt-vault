@@ -1,6 +1,6 @@
 ---
 title: "BUILD-FE-023 — D-ADD: the catalogue and the FDE syllabus, in new files only"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -214,3 +214,78 @@ Rules: no new dependency. No emoji. No "up to 40%" and no discount code anywhere
 | 6 | strip migration in production | **a decision, not a dependency** |
 
 **The single thing this packet cannot do is prove itself.** No deploy means no screenshot — and `D-ADD`'s acceptance is a person reading the FDE card and stating the price correctly. **That check moves to step 3, and it is the reason the split exists: it must happen on an image that cannot be blamed for anything else.**
+
+---
+
+# PART II — MEASURED AGAINST THE LIVE DASHBOARD, 2026-11-04 16:05
+
+**`r11` is live and the founder completed four more lessons on it. Three findings, all from one screenshot and one query. Two of them are defects in work I signed off.**
+
+## II.1 — What the screen shows that is correct
+
+**"7 of 25 lessons · 28% mastery".** **`7 / 25 = 28%` exactly.** The bar, the count and the percentage agree. **And six `assessment_draws` submitted today (15:35:02 → 16:04:09) now carry `mastery_pct = 1.0000` on every matching `progress` row** — **mastery is computed, not left at zero, for the first time in this platform's history.** `A.4(a)` is working in production.
+
+## II.2 — DEFECT: `A.2` fixed a surface the founder does not look at
+
+**The dashboard reads "28% mastery". `A.2` changed `module/$moduleId/index.tsx:141` — the module page.**
+
+**The dashboard's programme card has its own label, in a different file, and it still says mastery.** **So the word the founder reads every day is unchanged while the word on a page they visit rarely is correct.**
+
+**This is the same class as `N-347` itself:** a defect diagnosed on one surface and fixed on another. **The measuring instrument was right; the repair address was wrong.**
+
+**Fix:** find the dashboard catalogue card's figure string and change `mastery` → `complete` in **that** file. **One string, one file — and it must be grepped for, not assumed**, because `A.2`'s existence proves there are at least two.
+
+## II.3 — DEFECT (the real one): the conflict-update path preserves the old provenance label
+
+**Six completions today, all through the same path — each `progress.updated_at` matches its `assessment_draws.submitted_at` to the microsecond, so all six came from the same transaction, in the same deployed image.**
+
+| Time | Lesson | `mastery_pct` | `completion_source` | Row's previous state |
+|---|---|---|---|---|
+| 15:35:02 | `WS-T1-S01` | **1.0000** | `legacy_unverified` | completed, **`legacy_unverified`** |
+| 15:41:08 | `WS-T1-S02` | **1.0000** | `legacy_unverified` | completed, **`legacy_unverified`** |
+| 15:46:35 | `WS-T1-S03` | **1.0000** | `legacy_unverified` | completed, **`legacy_unverified`** |
+| 15:53:20 | `WS-T1-S04` | **1.0000** | `legacy_unverified` | completed, **`legacy_unverified`** |
+| 15:58:33 | `WS-T1-S05` | **1.0000** | **`server`** | in_progress, **NULL** |
+| 16:04:09 | `WS-T1-S06` | **1.0000** | **`server`** | in_progress, **`NULL`** |
+
+**The split is not time, not image, and not insert-versus-update — all six were updates.** **The split is exactly the row's prior value:** `NULL` → `server`; **`legacy_unverified` → `legacy_unverified`.**
+
+**So the write is `COALESCE(existing.completion_source, 'server')` in effect, not a re-stamp.** **`N-348` is now explained: a row that was ever labelled legacy can never become verified, even when it is completed again properly, with a real assessment, on a working image.**
+
+**Why this is the right diagnosis and not the alternative:** if the code re-stamped on completion, all six would read `server`, because all six completed. **If the code never stamped, all six would read `legacy_unverified`.** **Only a preserving assignment produces this exact split.**
+
+**Two consequences:**
+
+1. **`completion_source` cannot currently distinguish "verified today" from "legacy and never re-verified".** **That is the column's entire purpose.**
+2. **The honest repair is a decision, not a patch:** either the conflict-update **re-stamps** `server` when a completion is driven by a real submission (**loses the fact that the row was once legacy**, so the audit trail must move to a separate column or the `notes`), or it **keeps preserving** and a new column records **last verified at**. **Do not "fix" this by overwriting — it would destroy the only record that those four rows were legacy.**
+
+## II.4 — The dashboard already has somewhere for FDE to go, and it currently reads as unfinished
+
+**The screen carries a "FUTURE ACADEMY — More programmes are coming" block with three identical locked cards: "New programme — announcing soon · PREVIEW ONLY · LOCKED", and the sentence "This preview is not available to enter yet."**
+
+**Three copies of the same placeholder is the most unfinished-looking element on the page** — and it is the exact slot the FDE card was designed to fill.
+
+**So `D-ADD` built a new `/programmes` route that the dashboard does not link to, while the dashboard's own catalogue section still shows three blank locks.** **`AppShell`'s nav line points at `/programmes`, but the dashboard card grid is a separate component and was never connected.**
+
+**The cheapest high-value change for tomorrow is not the route — it is replacing one of those three placeholders with the real FDE card** (name, ₹15,000 + GST, "36 lessons · 5 strands · 120 hours", action → `/programmes/fde`). **One card replaced, one number, one link. It removes a placeholder and adds a programme in the same edit.**
+
+## II.5 — The badge is still on screen, and it is now the only claim that can be challenged
+
+**"grounded · cited · audited"** renders at the top of the dashboard. **`B.1` is live in `r11` and the sources block should now appear under each lesson — but the badge is a global claim about the whole corpus, and 2 of 25 lessons carry a citation** (`N-350`).
+
+**`N-352` remains open and it is now the most exposed sentence on a screen a stranger will see tomorrow.** **Scoping it — dropping `cited` from the global badge, or rendering `cited` only on lessons that carry one — is a one-line frontend change and belongs in the same build as II.2 and II.4.**
+
+## II.6 — Revised next build: `r12` is now three small things, not one
+
+**`BUILD-FE-023`'s `D-ADD` is committed and correct but it lands on a route nobody reaches.** **The event value is on the dashboard.** **So `r12` from `2c2f9c6` should carry four edits, three of which touch existing files — and that changes the risk calculus that justified the split:**
+
+| # | Change | File | Risk |
+|---|---|---|---|
+| 1 | `mastery` → `complete` on the dashboard card | dashboard card component | one string |
+| 2 | Replace one "announcing soon" placeholder with the real FDE card, linked to `/programmes/fde` | dashboard catalogue component | one card |
+| 3 | Scope the badge (`cited` only where true) | badge component | one string |
+| 4 | `D-ADD` as committed | new files | none |
+
+**These are no longer "new files only", so the reason for the split has expired** — **`r11` has been tested and passed.** **What replaces that discipline is the same rule that got us here: build from a named commit, boot-test, keep the rollback, and change one string per file.**
+
+**Ruling, and it is a scope decision for the founder: ship `r12` as four edits, or ship item 4 alone (`r12` = catalogue reachable only by URL) and take the dashboard edits after the event.** **My recommendation: ship the four. A dashboard nobody has to leave is worth more tomorrow than a route nobody knows about — and each edit is a single line in a single file, which is the smallest change this platform can make.**

@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.37
+version: v1.38
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -130,6 +130,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.38 | 2026-11-04 | `BUILD-FE-023` **v1.1 — Part II: measured against the live dashboard.** Mastery is now computed (six rows at 1.0000). **`N-348` root-caused: the conflict-update preserves the old provenance label.** `A.2` fixed the module page while the dashboard still says "mastery". **The dashboard already has an FDE slot — three identical "announcing soon" cards — and `/programmes` is not linked from it.** `r12` is now four small edits. | masterpod (Strategy & Capital) |
 | v1.37 | 2026-11-04 | `BUILD-COMMIT-022` **v1.2 — Part III: outcome.** `r11` is live from `902a904`, `docker-api-1` untouched, **`/programmes` 404 is the proof the catalogue was excluded**. **The packet's api premise was falsified** — `r2` already contained the provenance and mastery work and `/health` reports `9a715b9`, so the `legacy_unverified` row is a live defect, not staleness. **The founder's six-step test is also the decisive experiment**, because eight `in_progress` rows mean the next completion exercises the conflict-update arm. | masterpod (Strategy & Capital) |
 | v1.36 | 2026-11-04 | Adds **`BUILD-OPS-024`** — the console runbook for SSH-down/site-up: what the two measurements eliminate, five checks, one field to change, the instance-lifecycle actions to avoid (**the box holds the only copies of the images**), and the deploy decision for when port 22 answers. | masterpod (Strategy & Capital) |
 | v1.35 | 2026-11-04 | `BUILD-COMMIT-022` **v1.1 — Part II: amended deploy prompts.** Prompt 1 is complete (`a8a06df`) and the api needed no commit, so the remaining work is two prompts: **api deploy only**, and **frontend build pinned to commit `902a904`, not `HEAD`** — because `main` now carries `D-ADD` as well and an unqualified build would destroy the attribution the split exists to protect. Records the route-type ordering correction: build before typecheck. | masterpod (Strategy & Capital) |
