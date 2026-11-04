@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.3
+version: v1.4
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -211,6 +211,60 @@ The only conditional in that line is a null guard on a compile-time constant —
 **So if the implementation introduced `VITE_API_BASE_URL` and the Docker build does not receive it, production renders `Price unavailable` on every surface while local development works perfectly.** **Pages load, cards render, prices say unavailable — a quiet failure that hides behind a green build.**
 
 **Check before merging:** **grep the built bundle for the API host**, or confirm the Dockerfile takes it as a build argument the way `VITE_GIT_SHA` now does. **Either answer is fine; not knowing the answer is not.**
+
+## PART B.2 — THE BUILD GATE IS CLOSED, AND THE MERGE HAS A SECOND HAZARD
+
+### B.2.1 — Check 1, proven by grep
+
+| Build | `api.quintt.co.in` in `dist` |
+|---|---|
+| `VITE_API_BASE_URL=https://api.quintt.co.in` | **found** — `dist/client/assets/client-DUcS9jdE.js` and `dist/server/assets/client-B21pFY9Z.js` |
+| unset | **absent** |
+
+**Wiring is now present:** `Dockerfile` declares `ARG VITE_API_BASE_URL` and sets `ENV` before the build; `publish.yml` passes `--build-arg VITE_API_BASE_URL=https://api.quintt.co.in`.
+
+**That is the right proof** — **not "we set it", but "it is in the artefact, and here is the artefact without it".**
+
+### B.2.2 — The fallback is the remaining weakness
+
+```ts
+import.meta.env.VITE_API_BASE_URL || 'http://localhost:3099'
+```
+
+**A localhost URL, not a relative path.** **So a build that loses the argument does not fail loudly and does not fall back to something safe: it ships a bundle that points at a developer's machine, and every price reads `Price unavailable` in production behind a green build.**
+
+**The grep proof covers today's build.** **It does not cover tomorrow's.**
+
+**The honest fix is one line and it belongs in this packet:** **in production mode (`import.meta.env.PROD`), treat an unset `VITE_API_BASE_URL` as a build error rather than a default.** **A build that cannot reach an API should not produce an artefact.**
+
+**Not urgent, because the wiring is correct today.** **Worth doing, because the failure mode is invisible and this workstream has now met three invisible failure modes in a week.**
+
+### B.2.3 — The second hazard, and it is more serious
+
+**Copilot reports that `VITE_GIT_SHA` wiring is absent from `build-027-step2`'s `Dockerfile` and `publish.yml` — and that it searched specifically in order to mirror it.**
+
+**That fix was merged as `dd6432a9` and closed `N-432`.** **Both PRs are in `academy-frontend`.**
+
+**Most likely explanation: `build-027-step2` branched from `main` before `dd6432a9` landed**, so it edits a `Dockerfile` that predates the provenance argument.
+
+**Why that matters at merge time:** **both PRs touch the same two files.** **An auto-merge that keeps the new `VITE_API_BASE_URL` argument and drops the `GITHUB_SHA` one would silently reopen `N-432` — on the day that fix is most needed, because the deploy it protects is the next one.**
+
+**Also unexplained and worth naming rather than assuming additive: PR #19's head is now `0c5e7f6`; the earlier report named `dee4f5f`.** **Two commits on one branch is fine. Not saying why is how a merge acquires a surprise.**
+
+**Before merging #19:**
+
+1. **Confirm the branch contains `dd6432a9`** — or rebase it onto `main`.
+2. **After the merge, grep for BOTH:** `ARG VITE_GIT_SHA` **and** `ARG VITE_API_BASE_URL` in `Dockerfile`; **both** `--build-arg` lines in `publish.yml`.
+3. **Build once and confirm `/build.json` still reports the commit.** **If it 404s or is empty, `N-432` has reopened and the merge should be reverted.**
+
+### B.2.4 — Check 2, closed
+
+**Live API:** `ai_governance` **1,000,000** / `live` · `fde` **1,500,000** / `locked`.
+**Local page rendered exactly:** `Rs 10,000` and `Rs 15,000`, **no tax wording, no additional price.**
+
+**Established:** the page reads the API, formats minor units correctly, distinguishes live from locked, and renders nothing the API did not send. **The only unestablished link is a live database edit, deliberately not performed on a sellable programme.**
+
+**Incidental and worth keeping:** **port 5174 was refused by `ALLOWED_ORIGINS` while 5173 succeeded.** **The allowlist is origin-exact — correct behaviour, and it means any future preview port must be added deliberately rather than hoped for.**
 
 ## PART C — Onboarding v2, and the version bump that rides with it
 
