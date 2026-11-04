@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.34
+version: v1.35
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -128,6 +128,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.35 | 2026-11-04 | `BUILD-COMMIT-022` **v1.1 — Part II: amended deploy prompts.** Prompt 1 is complete (`a8a06df`) and the api needed no commit, so the remaining work is two prompts: **api deploy only**, and **frontend build pinned to commit `902a904`, not `HEAD`** — because `main` now carries `D-ADD` as well and an unqualified build would destroy the attribution the split exists to protect. Records the route-type ordering correction: build before typecheck. | masterpod (Strategy & Capital) |
 | v1.34 | 2026-11-04 | Adds **`BUILD-FE-023`** — the `D-ADD` slice of the catalogue as eleven steps in new files only, with an explicit forbidden-file list and a diff check that fails if one appears. **Ships behind the same deploy gate as everything else; it commits and waits.** | masterpod (Strategy & Capital) |
 | v1.33 | 2026-11-04 | `BUILD-CATALOGUE-021` **v1.3** — **Part D split.** `D-ADD` (new files only: static syllabus, `/programmes`, syllabus page, enrolment screen) may start now because it cannot regress the dashboard; `D-MONEY` (pricing, GST, coupons, bundle CTA, the `402` consumer) waits until `r11` is verified, because it edits the paths the paywall already uses. **Two unverified changes in one image make a failure unattributable.** | masterpod (Strategy & Capital) |
 | v1.32 | 2026-11-04 | Adds **`BUILD-COMMIT-022`** — four paste-ready prompts, one repository at a time, to get the uncommitted work committed, the api deployed from `HEAD`, and the frontend rebuilt with four validated build arguments. **It runs no SQL and deploys no migration.** | masterpod (Strategy & Capital) |
