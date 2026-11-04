@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.10
+version: v1.11
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -839,6 +839,53 @@ rollback;
 **Also unmeasured: the blast radius.** **"Both dashboard prices do not render" does not say whether progress, enrolment status or the greeting rendered.** **If everything authenticated is empty, it is a session bug; if only the prices are empty, it is a data bug.**
 
 **Both of those are one screenshot of the Network tab and Console away, and neither has been taken.**
+
+## PART W — `r13` LIVE: THE GST CLAIM IS CLOSED
+
+### W.1 — The deploy, and why no rollback was right
+
+| Fact | Value |
+|---|---|
+| Image | `local/academy-frontend:r13`, `sha256:03bf9506…` — **matched exactly before activation** |
+| Rollback target | `r12` `sha256:6f84b8c1…`, container `2672f77ef290…` — **recorded first** |
+| Scope | **frontend container only.** API `r3` and Caddy untouched |
+| `/programmes` | **200, 0 `GST`** |
+| `/programmes/fde/enrol` | **200, 0 `GST`** |
+| `/pricing` | **200, 0 `GST`** |
+| `/build.json` | **404 — correct.** This image predates PR #18 |
+
+**Founder screenshot:** **`Every price is shown in full.` · `Rs 10,000` · `Rs 15,000` · `Rs 15,000`.** **Four GST matches gone, three prices intact, no claim anywhere.**
+
+**No rollback was performed, and it was the right call.** **Every rollback condition held: public routes 200, served HTML clean, no programme price missing.** **The dashboard was not a rollback condition, which is exactly the correction PART V argued for — and it took effect.**
+
+**The founder's 4 November ruling is now fully implemented on every learner-facing surface.** **From this moment the platform quotes only prices it will actually charge.**
+
+### W.2 — Why this took four deploys
+
+**Worth naming, because it will recur:**
+
+1. **`r13` built and verified, rolled back** on a dashboard check that also failed on `r12`.
+2. **`r13` re-verified, rolled back again** on the same check.
+3. **Third attempt:** activated, all conditions verified, **kept live.**
+
+**The first two rollbacks were not errors of judgement — they applied a rule faithfully.** **The rule was the error: it treated a pre-existing defect as evidence about the change under test.** **Once the rule was corrected, the deploy took one attempt.**
+
+**The lesson generalises to every future frontend deploy: state the rollback conditions *as a list of what must be true after*, not as "if any check fails, revert."** **Otherwise every unrelated fault becomes a veto.**
+
+### W.3 — The dashboard, and the ask that has now been wrong twice
+
+**Two failures of approach, both mine:**
+
+1. **Asked for a headless check** that could never pass without a session — and it fired twice.
+2. **Asked for the Network tab and a verbatim console trace**, which is a lot to request from a founder and was cancelled. **Reasonable to cancel.**
+
+**What actually discriminates, in one screenshot:** **does `/dashboard` render the learner's own data — progress, enrolment status, the greeting — or is only the price missing?**
+
+**And one inference that narrows it further before any evidence arrives:**
+
+**The FDE price on the dashboard renders from `FDE_ENTRY` in `programmes.ts` — a static constant, not an API value.** **So a missing FDE price cannot be a data problem.** **Its absence means that section never reached render**, which points at an authenticated fetch failing before paint — **a session fault, not a price fault.**
+
+**That does not identify the cause. It eliminates a class of cause, which is what the `401` text alone could not do.**
 
 ## PART M — Sequence
 
