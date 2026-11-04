@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.6
+version: v1.7
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -404,6 +404,39 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 ---
 
+## PART C.1 — ONBOARDING V2 IS MERGED, AND ONE THING ABOUT IT IS UNPROVEN
+
+**Frontend `d69b4f9` / PR #20 · API `4bea973` / PR #16. Both merged, API first.**
+
+| What | Detail |
+|---|---|
+| Shape | **single screen, enum-backed, question one branches** |
+| Prefill | existing answers shown, branch preselected from what the data implies |
+| Submit | the existing `POST /v1/profile/onboarding` — **no client-side copy of that logic** |
+| Gate | missing completion **or** version below current **or** a request later than completion |
+| API change | **the version constant, and nothing else** |
+
+**The merge order is load-bearing and was correct.** **A frontend posting `version: 2` to an API that clamps to 1 would complete the wizard, write the answers, and leave the learner `onboarding_required: true` — the loop `N-423` predicted, reachable by deploying the two halves a day apart.**
+
+### C.1.1 — What was verified, and how
+
+**Browser walkthrough against mocked API responses:** all three branches submitted version-2 payloads with their expected fields.
+**Gate predicate tested for:** missing completion · version 1 · completed version 2 · a request timestamp later than completion.
+
+### C.1.2 — What was not
+
+**No write to a live learner account.** **So three things are unobserved against a database:**
+
+1. **`GET /v1/profile` returning `onboarding_required: false` and `onboarding_version: 2` after a real submit.**
+2. **`onboarding_previous` holding the prior answer keys.**
+3. **The admin re-trigger making exactly one learner see it again.**
+
+**Those three are the entire purpose of the versioned model.** **They are what separates a re-ask from a loop.** **A mocked response cannot demonstrate any of them, because the mock is the thing being tested.**
+
+**They are verifiable without damaging anyone's answers, and the method already exists in this repo's history:** **submit as a test profile, snapshot the five columns, submit, record the result, restore exactly, and verify the restore independently** — **the pattern used for step 3 of `BUILD-PLATFORM-026`, where the restoration was checked afterwards rather than assumed.**
+
+**Also unchanged: the API suite is 301 passed / 24 failed on a local schema that predates the migration (`profiles.phone` missing).** **A suite that fails for reasons older than the branch cannot distinguish new breakage from old, and until it is re-baselined it is not a gate — it is a mood.**
+
 ## PART D — Profile, Preferences and Billing: data, not layout
 
 **The endpoints exist and are proven. This part wires them and renders functional-but-unstyled screens. The design workstream restyles them; it does not rebuild them.**
@@ -430,20 +463,73 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 ---
 
-## PART E — The one decision this packet cannot make
+## PART E — THE CATALOGUE IS GLOBAL (RULED 5 NOV)
 
-**`N-421`: `programmes_read_all` is `using (status <> 'draft')` with no tenant predicate, and `GET /v1/programmes` is public and now reachable at `api.quintt.co.in`.**
+**The founder's ruling: the catalogue is global.** **A programme is something Quintuple sells to anyone. It is not tenant-owned data, and the schema should stop implying that it is.**
 
-**Harmless with one tenant. An anonymous cross-tenant catalogue read at two.**
+### E.1 — What the measurement supports
 
-| Choose | Then |
-|---|---|
-| **Global catalogue** | keep the route public, **drop `tenant_id` from `programmes`**, and let the schema say a programme is platform-wide |
-| **Per-tenant catalogue** | add `tenant_id = current_tenant_id()` to **the policy and the query**, and decide what an anonymous caller sees |
+**Both rows sit on tenant `3333…3333`:** `ai_governance` (live, 1,000,000) and `fde` (locked, 1,500,000). **No second tenant owns a programme, and none has ever existed.** **`N-421` was never an active leak — it was a policy and a schema that disagreed about what a programme is.**
 
-**Do not leave it ambiguous.** **The ambiguity is the exposure.**
+### E.2 — What changes, and exactly what does not
 
----
+| Object | Change | Why |
+|---|---|---|
+| `programmes.tenant_id` | **dropped, with its FK to `tenants`** | a column that implies ownership the business does not have |
+| `programmes_read_all` | **unchanged** — `using (status <> 'draft')` | now correct by intent rather than by accident |
+| `grant select … to anon` | **keep** | a public catalogue needs a public read |
+| `GET /v1/programmes` | **unchanged** — already has no tenant filter | it was right for the wrong reason; it is now right for the right one |
+| **`programme_interest.tenant_id`** | **KEEP** | **it records whose interest it is — a genuine tenant fact, and a different question from who owns the catalogue** |
+| `programme_interest` policies | **unchanged** | they already scope by the caller's tenant |
+
+### E.3 — The ordering trap, and why it is not optional
+
+**The API's programme query currently selects `tenant_id`:**
+
+```sql
+SELECT id, tenant_id, slug, label, …
+```
+
+**Dropping the column first would 500 every catalogue route — `/programmes`, `/pricing`, the enrol screen, the dashboard card — because the API would be selecting a column that no longer exists.**
+
+**So the order is:**
+
+1. **API stops selecting `tenant_id`.** Merge and **deploy.**
+2. **Then** run the migration that drops the column.
+
+**This order is safe in both directions, and that is the whole reason to choose it:** a query that does not ask for a column works whether or not the column exists. **Deploying the API first means there is no window in which the two disagree.**
+
+**The migration itself:**
+
+```sql
+-- BUILD-PLATFORM-027 E — the catalogue is global.
+-- Ruled 2026-11-05: a programme is sold to anyone, not owned by a tenant.
+-- The API must already be deployed without `tenant_id` in its programme query,
+-- or every catalogue route 500s on this migration.
+begin;
+
+alter table public.programmes drop constraint if exists programmes_tenant_id_fkey;
+alter table public.programmes drop column if exists tenant_id;
+
+-- programmes_read_all is unchanged: using (status <> 'draft')
+-- grant select to anon stays: a public catalogue needs a public read.
+
+comment on table public.programmes is
+  'Platform-wide catalogue. Not tenant-scoped by design (BUILD-PLATFORM-027 E, ruled 2026-11-05). '
+  'Interest records carry tenant_id; the catalogue does not.';
+
+commit;
+```
+
+**Ledger naming is by timestamp, per `N-375` — not `0103`.**
+
+### E.4 — Acceptance
+
+- `select column_name from information_schema.columns where table_name='programmes'` **does not include `tenant_id`**.
+- **`GET /v1/programmes` returns both rows with `200`** — before the migration and after it.
+- **`/programmes`, `/pricing`, `/programmes/fde/enrol` all still render prices.**
+- **`programme_interest` still has its `tenant_id` and its three policies.**
+- **An anonymous `GET /v1/programmes` returns both rows.** **That is now the documented behaviour, not a side effect.**
 
 ## PART F — Sequence and acceptance
 
