@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -447,6 +447,37 @@ commit;
 
 ---
 
+## PART L.1 — APPLIED AND VERIFIED
+
+**Ledger version on the production project (`dqveqtiypwbgvwromfhd`): `20261104225141` / `platform_programme_identity_and_onboarding`.**
+
+**The migration was present in `supabase_migrations.schema_migrations` when this pass began.** *This pass therefore verified it object by object rather than re-running it* — **a second application of the same DDL is not a safety measure, it is a chance to create a second `programmes` row or a second constraint name.**
+
+**Measured after: every object the packet specifies exists, in the shape it specifies.**
+
+| Object | Measured state |
+|---|---|
+| `programmes` | **2 rows** — `ai_governance` / live / `3747` min / `1000000` / `tax_rate` null · `fde` / locked / `7200` min / `1500000` / `tax_rate` null · both on tenant `3333…3333` |
+| `programme_interest` | **0 rows**, RLS on, **3 policies** — insert own + programme not archived · select own · select all for admin |
+| `payments` | **5 capture columns present** (`tax_cents`, `tax_rate`, `hsn_code`, `invoice_id`, `invoice_url`); **still 7 rows, none backfilled** |
+| `enrollments.granted_by` | **15 `grandfathered`, 1 null** (`pending_payment`) — the null is correct and the CHECK permits it |
+| `enrollments_active_requires_grant` | **present and `convalidated = true`** |
+| `enrollments_granted_by_check` | **present and validated**, five permitted values |
+| `profiles` | **9 columns present**; **18 of 20 rows have `onboarding_completed_at`**; **`onboarding_version` = 1 on all 20** (so the v2 re-ask is pending for everyone, as designed) |
+| `storage.buckets` | **`avatars` — public, `2097152` byte limit, `image/jpeg|png|webp`**; `certificates` untouched |
+| `storage.objects` | **4 policies for `avatars`** — public read · insert/update/delete inside `(storage.foldername(name))[1] = auth.uid()` |
+| untouched counts | **payments 7 · consent_events 78 · enrollments 16 · profiles 20** — nothing added, nothing removed |
+
+**The constraint was tested against a live row, not merely inspected:** an `update … set granted_by = null` on an `active` enrolment returns
+
+```
+23514: new row for relation "enrollments" violates check constraint "enrollments_active_requires_grant"
+```
+
+**That is acceptance check 4, passed by the database refusing the write. The update did not commit, and the row is unchanged.**
+
+**One consequence worth stating plainly: `granted_by` is now the answer to "why does this person have access", and 15 rows answer `grandfathered`.** **A future report that counts `granted_by = 'payment'` will therefore return far fewer than the enrolment count — and that is the honest number, not a regression.**
+
 ## PART M — Sequence
 
 | # | Step | Repo | Gate |
@@ -460,7 +491,9 @@ commit;
 | 7 | Onboarding v2 wizard (Part H) | frontend | 3 |
 | 8 | Profile, Preferences, Billing screens (**layout deferred to design**) | frontend | 3, 7 |
 
-**Steps 1–3 are backend and can all happen before any design work.** **Steps 4–8 are rendering, and step 8's layout is the design workstream's.**
+**Steps 1 and 2 are complete** (Part L.1). **Steps 3–8 remain.** **Step 4 does not wait on step 3.**
+
+**Steps 3, 7 and 8's data are backend; steps 4–6 and 8's layout are rendering, and step 8's layout is the design workstream's.** **The backend half can finish before any design work starts, which is the order that was asked for.**
 
 ---
 
