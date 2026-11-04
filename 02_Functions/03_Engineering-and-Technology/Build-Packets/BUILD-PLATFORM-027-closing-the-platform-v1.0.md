@@ -1,0 +1,211 @@
+---
+title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
+version: v1.0
+status: active
+date: 2026-11-05
+owner: Engineering
+agent_scope: internal-exclude
+related:
+  - "[[BUILD-PLATFORM-026-programme-identity-and-account-surfaces-v1.0]]"
+  - "[[BUILD-CATALOGUE-021-two-programmes-and-pricing-v1.0]]"
+  - "[[academy-platform-completion-tracker]]"
+  - "[[Build-Packets-Index-v1.0]]"
+tags: [build, platform, dashboard, catalogue, onboarding, account]
+---
+
+# BUILD-PLATFORM-027
+
+**RUNS ON: `academy-frontend`** (A, B, D in part) · **`academy-api`** (A, B, D) · **`academy-platform`** (C, migration only).
+**Every layout decision is deferred to the design workstream, which runs after this packet closes.** **No card, spacing, breadcrumb or accordion decision is in here.**
+
+---
+
+## PART 0 — The state this packet starts from
+
+| Object | State |
+|---|---|
+| Migration `20261104225141` | **applied and verified** |
+| API | **`r3` live at `aa239d9a`** — programmes, syllabus, interest, preferences, billing, admin re-trigger, profile fields |
+| Frontend | **`r13` live** — the GST claim is gone from every surface, `0` matches on all three public routes |
+| Build provenance | **closed** — `/build.json` emits the commit |
+| Database | 2 programmes · 16 enrolments (15 `grandfathered`, 1 pending) · 20 profiles at `onboarding_version` 1 · 80 consent events |
+
+**Five things remain. They are listed in the order they must be done, not the order they are interesting.**
+
+---
+
+## PART A — The dashboard fault, diagnosed before it is fixed
+
+### A.1 — What is known, and what that already excludes
+
+**Observed:** signed in, `/dashboard` returns 200, the programme prices do not render. **The only error text seen is `Missing or invalid Authorization header` from API calls.**
+
+**One inference is available without any further evidence, and it is decisive about the class of fault:**
+
+> **The FDE price on the dashboard renders from `FDE_ENTRY` in `src/lib/curriculum/programmes.ts` — a static constant compiled into the bundle. It has no dependency on any fetch.**
+
+**Therefore a missing FDE price cannot be a data problem.** **It means the section never reached render.** **Two mechanisms produce that, and they are distinguishable by reading code:**
+
+1. **The component returns early or an error boundary swallows the tree** when an authenticated fetch rejects — so everything below the failure point is absent, including static content.
+2. **The section renders, but a conditional gate above it is false** — e.g. it is wrapped in a `data ? … : null` whose `data` is the failed fetch.
+
+**Both are session-related, both are frontend, and neither requires a Network tab to identify.** **`PART A` is a code-reading task first.**
+
+### A.2 — The four things to read, in this order
+
+| # | Where | What the answer rules out |
+|---|---|---|
+| 1 | the dashboard route component | **whether anything above the price section can fail closed** |
+| 2 | the fetch wrapper / API client | **whether a missing token is silently swallowed rather than surfaced** |
+| 3 | the configured API base URL | **whether it points at `api.quintt.co.in` or at a relative path that Caddy does not proxy** |
+| 4 | `ALLOWED_ORIGINS` on the API | **whether the request is being refused at CORS, which presents as a failed fetch, not a 401** |
+
+**A CORS refusal and a missing token produce the same empty page and different console output.** **Reading `ALLOWED_ORIGINS` against the browser origin settles which, without asking anyone to open a developer tool.**
+
+### A.3 — Acceptance
+
+- **A named cause, quoted from the code**, not a hypothesis.
+- **The fix touches one file where possible.**
+- **Static content must not depend on a network call.** **If the price section is gated behind fetched data, that gate is the bug** — a price compiled into the bundle never needs permission to render.
+
+---
+
+## PART B — The catalogue leaves the constants file
+
+### B.1 — Why this is now the highest-value item
+
+**`/v1/programmes` is live and authoritative. `academy-frontend` still imports `CATALOGUE` from `programmes.ts`.** **Nothing reads the table.**
+
+**The original defect was never "the price is wrong."** **It was that a constants file was the only source, so surfaces disagreed.** **The table exists so a price changes in one place — and it is not yet read.** **Every day this stays open, the two can drift, and the database becomes a third opinion rather than the source.**
+
+### B.2 — The change, scoped
+
+| Surface | Today | After |
+|---|---|---|
+| `/programmes` cards | `CATALOGUE` constant | `GET /v1/programmes` |
+| dashboard FDE card | `FDE_ENTRY` constant | `GET /v1/programmes` |
+| `/programmes/fde` syllabus | `FDE_STRANDS` constant | `GET /v1/programmes/fde/syllabus` |
+| `/programmes/fde/enrol` price | `FDE_ENTRY` constant | `GET /v1/programmes/fde` |
+
+**What stays a constant, deliberately:** **the FDE syllabus titles and chapter IDs have no other home** — they live in `fde-syllabus.ts` on the API side and are served from there. **The frontend should stop owning a second copy.**
+
+**The fallback rule:** **if the API is unreachable, the page must render a stated unavailable state, not a stale price.** **A stale price is the defect this part exists to remove.**
+
+### B.3 — Acceptance
+
+- **One source.** **`grep` must show no price literal anywhere in `src/`.** **A hard-coded `1000000` or `1500000` in a component is a regression, not a shortcut.**
+- **A price change made in the database appears on the site after the cache window, with no deploy.**
+- **Removing the constants file's price fields does not break `tsc`.**
+
+---
+
+## PART C — Onboarding v2, and the version bump that rides with it
+
+### C.1 — Why the two cannot be separated
+
+**`CURRENT_ONBOARDING_VERSION` is `1` today, deliberately.** **All 20 profiles are at version 1, so raising the constant to 2 asks every learner to re-answer.** **The constant is the wizard's release note.** **Bumping it without a wizard produces the unbreakable loop that `N-423` records.** **Bumping it with the wizard produces the single re-ask the founder ruled for.**
+
+### C.2 — The wizard's shape
+
+**Question one is the branch. It is not a nicety — the live data has 13 enterprise-flavoured and 4 education-flavoured profiles, and the education questions are the minority case.**
+
+| Branch | Asks | Does not ask |
+|---|---|---|
+| **Individual** | role title, industry (enum), experience band, goal, AI familiarity | company, team size, institution, year |
+| **Organisation** | organisation name, industry (enum), team size, role, management level, goal | institution, year, stream |
+| **Student** | institution name, institution type (enum), year, stream, goal | company, team size, management level |
+
+**Every enumerable answer is an enum.** **`Other` requires a typed value — no bare `Other` rows, because `It` / `IT` / `test` is what free text produced.**
+
+### C.3 — What the save must do
+
+**Through `POST /v1/profile/onboarding`, which already exists and was proven:**
+- **copies the existing answers into `onboarding_previous`**
+- **merges the new answers**
+- **sets `onboarding_completed_at = now()` and `onboarding_version = 2`**
+- **never clears `onboarding_requested_at`** — completion later than the request is what satisfies it
+- **appends consent events, never updates them**
+
+**A pre-filled prior answer is shown, not hidden.** **The learner is being asked to correct, not to start over.**
+
+### C.4 — The deployment pair
+
+**One release contains: the wizard, and `CURRENT_ONBOARDING_VERSION = 2`.** **Not two releases.** **Not a migration.**
+
+### C.5 — Acceptance
+
+- **A learner at version 1 sees the wizard once, answers it, and is never asked again.**
+- **`onboarding_required` returns `false` after completion, and `onboarding_previous` holds the prior answers.**
+- **`GET /v1/profile` returns the collected fields where the profile screen can display them.**
+- **A learner at version 2 is not asked at all.**
+- **The admin re-trigger makes exactly one learner see it again.**
+
+---
+
+## PART D — Profile, Preferences and Billing: data, not layout
+
+**The endpoints exist and are proven. This part wires them and renders functional-but-unstyled screens. The design workstream restyles them; it does not rebuild them.**
+
+### D.1 — Profile
+
+**Displays what onboarding collected** — every non-empty field, labelled, in one place. **Includes an avatar upload** to the `avatars` bucket at `<user_id>/<uuid>.<ext>`, `2 MB` max, `jpeg`/`png`/`webp` only, **storing the object path via `PUT /v1/profile`.**
+
+**The file-size refusal must be a visible message, not a silent failure.** **A 2.5 MB upload that does nothing looks like a broken page.**
+
+### D.2 — Preferences
+
+**Three purposes from `GET /v1/me/preferences`, two toggles and one disabled row.**
+
+- **`governed_record` renders disabled with its reason stated** — it is the consent that makes the record lawful.
+- **Each write appends an event.** **The UI must not imply an edit of history** — "Updated" is honest, "Changed from" is not.
+- **After a write, re-read rather than assume.** **The latest event per purpose is the state.**
+
+### D.3 — Billing
+
+- **`pending` renders as "Not completed", never as a charge.** **Seven of seven historical payments are pending.**
+- **`tax_minor` and `invoice_url` render only when non-null.** **Never `₹0.00 tax`, never a dead download link.**
+- **No invoice download until a GSTIN exists.** **A receipt that cannot be lawfully issued is worse than no receipt.**
+
+---
+
+## PART E — The one decision this packet cannot make
+
+**`N-421`: `programmes_read_all` is `using (status <> 'draft')` with no tenant predicate, and `GET /v1/programmes` is public and now reachable at `api.quintt.co.in`.**
+
+**Harmless with one tenant. An anonymous cross-tenant catalogue read at two.**
+
+| Choose | Then |
+|---|---|
+| **Global catalogue** | keep the route public, **drop `tenant_id` from `programmes`**, and let the schema say a programme is platform-wide |
+| **Per-tenant catalogue** | add `tenant_id = current_tenant_id()` to **the policy and the query**, and decide what an anonymous caller sees |
+
+**Do not leave it ambiguous.** **The ambiguity is the exposure.**
+
+---
+
+## PART F — Sequence and acceptance
+
+| # | Step | Repo | Gate |
+|---|---|---|---|
+| 1 | **Dashboard fault diagnosed and fixed** | frontend (+ api if the cause is CORS) | **nothing. Part A is unblocked — it reads code** |
+| 2 | **Step 6 — the catalogue reads from the API** | frontend | 1 |
+| 3 | **Onboarding v2 + constant → 2, one release** | frontend + api | 2 |
+| 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
+| 5 | **`N-421` implemented** | platform | **the founder's decision** |
+
+**The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
+
+**Then, and only then, the design workstream begins.**
+
+---
+
+## PART G — Hard constraints
+
+- **No design decision in this packet.** **Cards, spacing, breadcrumbs, accordions, hero layout: the design workstream.**
+- **No price literal in any component.** **The database is the only source.**
+- **No stale price as a fallback.** **Unavailable is stated; wrong is not hidden.**
+- **Do not bump `CURRENT_ONBOARDING_VERSION` without the wizard.** **`N-423` exists because that ordering matters.**
+- **Do not compute tax. Do not generate an invoice. Do not build a notification bell.**
+- **Do not widen the avatars bucket, the size cap, or the MIME allowlist.**
+- **One change per deploy.** **`r13` took four attempts because a pre-existing defect was allowed to veto an unrelated change.**
+- **State rollback conditions as what must be true after, not as "if any check fails, revert."**
