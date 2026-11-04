@@ -1,6 +1,6 @@
 ---
 title: "BUILD-COMMIT-022 — Commit, push, and deploy the work that is already done"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -16,6 +16,8 @@ tags: [build, commit, deploy, relay, uncommitted, migrations]
 ---
 
 # BUILD-COMMIT-022 — Commit, push, and deploy
+
+**v1.1 — Part I of this packet is DONE. Prompts 1 and 2's commit halves are complete; the deploy halves remain and are rewritten in Part II, because `main` moved and the build must now be pinned to a SHA.**
 
 **RUNS ON: `academy-platform` → `academy-api` → `academy-frontend`, one repository per prompt, in that order.**
 **The founder does not type a command.** Each prompt below is pasted whole into a chat window that can see **one** repository.
@@ -303,3 +305,148 @@ Rules: do not deploy r7, r8 or r9. Do not deploy an image built without all four
 | `Resource not accessible by integration` | wrong token, wrong repository — stop, tell me |
 | a build arg that is non-empty but contains `<` or `>` | a placeholder survived — **do not deploy** (`N-335`) |
 | `git status --short` not empty before a build | the build is not from `HEAD` — **do not build** |
+
+---
+
+# PART II — AMENDED DEPLOY PROMPTS (v1.1)
+
+## II.0 — What has happened since Part I was written
+
+| Repo | Commit | Contents | Deployed |
+|---|---|---|---|
+| `academy-platform` | **`a8a06df`** | both migration files; `0104` already applied | n/a |
+| `academy-api` | **`9a715b9`** — unchanged | `A.3`/`A.4` were already here | **no — `r2` is stale** |
+| `academy-frontend` | **`902a904`** | `A.2` label + `B.1` citations | **no** |
+| `academy-frontend` | **`2c2f9c6`** | **`D-ADD`** — catalogue, FDE syllabus, enrolment screen | **no** |
+
+**`academy-frontend`'s `main` now carries TWO unverified changes.** That breaks the one assumption Part I made: **a build from `HEAD` is no longer a build of `A.2` + `B.1`.**
+
+**Consequence, and it is the reason this part exists: the build must name a commit, not a branch.** **`r11` is built from `902a904`. `r12` is built from `2c2f9c6`.** A build from `HEAD` would put the catalogue in the same image as the label change, and the founder's test could no longer say which one broke.
+
+## II.1 — Prompt 1 is complete; do not re-run it
+
+`academy-platform` is done: `a8a06df`, both files, strip renumbered off `0101`, SHA-256 unchanged. **The first attempt was rejected because `origin/main` had advanced five commits — including `bd948a5` `0101_activity_submissions` and `dec12e8` `0102_activity_sections_tier2`, which is the collision the packet predicted.** **It was resolved by rebase, not force.** **That is the correct outcome: nothing to redo.**
+
+## II.2 — PROMPT 2-R1 — `academy-api` (deploy only; nothing to commit)
+
+> Paste this whole block into a chat window that can see **`academy-api` only**.
+
+```
+You are working in the academy-api repository. A previous session established that there is NOTHING TO COMMIT: the completed work (progress writes stamping completion_source as 'server' or 'client_attested', and mastery computed as correct/total on submit) is already on main at 9a715b9. Your job is only to deploy it and prove two things in the logs. You will not change any code.
+
+STEP 1. Print the current branch, the last three commits, and git status --short.
+If git status --short is not empty, STOP and report what is there.
+
+STEP 2. Confirm the two claims still hold at this commit by reading the code. Print the lines that show:
+(a) where completion_source is assigned in the progress repository, with five lines of context;
+(b) where mastery or score is computed on assessment submit, with five lines of context.
+If either is missing at 9a715b9, STOP and report which.
+
+STEP 3. Check the box is reachable: ssh -o ConnectTimeout=8 -i ~/.ssh/academy-aws.pem ec2-user@15.252.127.16 'echo ok'
+If it does not print ok, STOP. Print the error verbatim. Do not retry more than twice.
+
+STEP 4. Print the exact build-and-deploy command you are about to run for the api service, and the commit sha you are building (9a715b9). Then run it.
+
+STEP 5. Wait for the api container to be healthy and print: docker ps --format '{{.Names}}	{{.Image}}	{{.Status}}'
+Confirm the api container is running the image you just built, and print the image ID and creation time.
+
+STEP 6. Prove the 422 is gone. Run: docker logs docker-api-1 --since 45m 2>&1 | grep -ci "422"
+Then: docker logs docker-api-1 --since 45m 2>&1 | grep -i "progress" | tail -20
+Report both verbatim.
+
+STEP 7. Print this bundle:
+(a) branch, commit sha, and confirmation nothing needed committing
+(b) the two code proofs from STEP 2
+(c) the deploy command and the resulting image name and ID
+(d) docker ps output
+(e) the 422 count and the last twenty progress log lines
+(f) confirmation that no source file was modified
+
+Rules: do not refactor, do not change any threshold, gate or limiter. Do not deploy the frontend. If a step fails, stop and report; do not fix forward.
+```
+
+## II.3 — PROMPT 3-R2 — `academy-frontend` (build `r11` from `902a904`, not from `HEAD`)
+
+> Paste this whole block into a chat window that can see **`academy-frontend` only**. **Run it only after Prompt 2-R1 reports a healthy api.**
+
+```
+You are working in the academy-frontend repository. Your job is to build and deploy ONE image from ONE named commit, and nothing more.
+
+This is the most dangerous step in the recovery, and it has failed three times before:
+- once with an empty Supabase anon key, which returned 500 on every route;
+- once with the literal text "<the anon key>" baked into the client;
+- and main has since moved, so an unqualified build would ship two unrelated changes in one image.
+
+Context you need:
+- main is at 2c2f9c6, which contains two separate pieces of work: A.2 + B.1 (commit 902a904) and a new catalogue (commit 2c2f9c6, called D-ADD).
+- You will build r11 from 902a904 ONLY. The catalogue must NOT be in this image, because a person is about to verify the first change on its own and must be able to attribute any failure.
+
+STEP 1. Print the current branch, the last three commits, and git status --short.
+Then print: git log --oneline 902a904..HEAD --   and confirm the only thing in that range is the D-ADD commit.
+
+STEP 2. Print the four required build arguments' names by reading academy-infra's deploy runbook and the most recent good build command. Do NOT print any secret value. For each argument, print its length and its shape only.
+Validate each before building:
+- the Supabase URL must start with https:// and contain .supabase.co
+- the anon key must be a three-segment dot-separated JWT whose first segment starts with eyJ, total length over 100 characters
+- reject outright any value that is empty, contains a placeholder word, or contains angle brackets < or >
+If any validation fails, STOP. Do not build.
+
+STEP 3. Check the box is reachable: ssh -o ConnectTimeout=8 -i ~/.ssh/academy-aws.pem ec2-user@15.252.127.16 'echo ok'
+If it does not print ok, STOP and print the error.
+
+STEP 4. Record the current production frontend image BEFORE building:
+docker images --format '{{.Repository}}:{{.Tag}}	{{.ID}}	{{.CreatedAt}}' | grep academy-frontend
+State which tag is serving traffic and which tag you will roll back to.
+
+STEP 5. Build the image from commit 902a904 without moving main:
+git archive 902a904 | tar -x -C /tmp/r11-src   (create the directory first)
+Build inside /tmp/r11-src with all four arguments, tagging local/academy-frontend:r11.
+Print the build command with secrets masked, then run it.
+Do not check out, switch, reset or rebase main. main must still be at 2c2f9c6 afterwards; prove it with git rev-parse HEAD.
+
+STEP 6. Boot-test the new image BEFORE deploying it. Start it on a spare port (for example 8081), curl its root, and confirm:
+- the HTTP status is 200
+- the served HTML contains a Supabase URL beginning with https://
+- the served HTML does NOT contain an angle bracket placeholder or the literal text "your-anon-key"
+Print the curl status and each match result. Stop the test container.
+If any check fails, STOP. Do not deploy a fourth broken image.
+
+STEP 7. Deploy r11 and confirm:
+docker ps --format '{{.Names}}	{{.Image}}	{{.Status}}'
+Then curl the deployed root and print the HTTP status.
+
+STEP 8. Print this bundle:
+(a) branch, HEAD sha (must be 2c2f9c6), and the 902a904..HEAD log proving only D-ADD is excluded
+(b) the four argument names with length and shape, and each validation result
+(c) the rollback tag and image ID recorded before the build
+(d) the boot test's status, the Supabase URL match, and the placeholder-absence result
+(e) docker ps output and the deployed root's HTTP status
+(f) confirmation that main was not moved and no file was modified
+
+Rules: do not deploy r6, r7, r8 or r9. Do not deploy an image built without all four arguments. Do not include the catalogue. Do not modify any file. If a step fails, stop and report.
+```
+
+## II.4 — PROMPT 4 — the founder's test, unchanged in substance, and it now has a narrower job
+
+**`r11` carries `A.2` and `B.1` and nothing else.** **So this test answers exactly two questions: is the label right, and does the sources block render.**
+
+| Step | Expect |
+|---|---|
+| 1 | Dashboard reads **"5 of 25 lessons · 20% complete"** |
+| 2 | Complete one new lesson end to end |
+| 3 | Reload → **"6 of 25 · 24%"** |
+| 4 | Sign out, sign in, reload → still **6 of 25** |
+| 5 | Open any lesson → **a sources block with at least one real link** |
+| 6 | Search the lesson body for `04_Canon-` → **nothing** |
+
+**Step 3 failing means the `422` still blocks the lesson-view write. Step 5 failing means `B.1` did not render. Neither implicates the catalogue, because the catalogue is not in this image.**
+
+## II.5 — PROMPT 3-R3 — only after the test passes: build `r12` from `2c2f9c6`
+
+**A second frontend prompt, identical to 3-R2 with three substitutions: build from `2c2f9c6`, tag `r12`, and roll back to `r11` rather than to `r10`.** **It is not written here on purpose** — **if `r11` fails its test, the right move is a rollback and a diagnosis, not the next build.** **The vault writes 3-R3 when the test passes, so that the prompt describes a state that exists.**
+
+## II.6 — The correction this run produced
+
+**The lane ran `npm run build` before `npx tsc --noEmit`, reversing Part I's step order, and it was right to.** **`src/routeTree.gen.ts` is generated by the TanStack Router plugin at build time**, so a `tsc` run against a stale generated tree fails on routes that exist. **The correct order in any repository with generated route types is: generate, then typecheck.**
+
+**`BUILD-FE-023` and every later frontend packet must say `npm run build` first, then `npx tsc --noEmit`.** **The generated file is tracked in git and must be committed when it changes** — leaving it dirty would make every subsequent build-from-`HEAD` untrustworthy, which is the failure this whole packet exists to prevent.
