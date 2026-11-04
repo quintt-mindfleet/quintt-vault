@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.3
+version: v1.4
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -538,6 +538,56 @@ rollback;
 ```
 
 **A claims fixture must mirror the function under test, not the convenience of the test.** **The RLS model was correct throughout, and the API branch was never blocked by a product fault.**
+
+## PART R — STEPS 3 AND 4 ARE CLOSED; THE DEPLOY GATE THAT REPLACES THEM
+
+### R.1 — What is proven
+
+**`academy-api` `e2ecbb0` on `build-026-step3`, PR #15. `academy-frontend` `c32d64a`, PR #17.** **Both open, neither merged, neither deployed.**
+
+| Check | Result |
+|---|---|
+| `/v1/profile` | **200** for admin and learner, with `onboarding_required` and the version |
+| `/v1/me/billing` | **200**; `tax_minor` null, `invoice_url` null, pending rows labelled **Not completed** |
+| `/v1/programmes` | **200**, two rows, `tax_rate` null on both |
+| `/v1/programmes/fde/syllabus` | **200**, 36 lessons / 5 strands / 7,200 minutes |
+| `POST /:slug/interest` | **201 then 200 with the same id**; test row deleted |
+| constraint probe | **`23514`**, rolled back |
+| preferences | **two appended rows, prior rows untouched** |
+| onboarding POST | completed_at set, version 2, `onboarding_previous` holds the prior answers |
+
+**Restoration verified independently after the run:** both test profiles are back at `onboarding_version` 1, `onboarding_previous` null, and their original `onboarding_completed_at`. **The test left the learner record as it found it.**
+
+### R.2 — The one thing that must change before `r3` deploys
+
+**Step 2c of the implementation makes `onboarding_required` true when `onboarding_version < 2`.** **All 20 profiles are at version 1.** **So on the day `r3` ships, eighteen learners are told they must answer onboarding again — and the frontend does not yet have a v2 wizard.**
+
+**And the loop closes hard:** **the v1 wizard saves through `PUT /v1/profile`, which stamps neither `onboarding_completed_at` nor the version.** **A learner who dutifully re-answers remains `onboarding_required: true` and is asked again at the next session. Forever.**
+
+**The fix is one constant, not a migration:**
+
+> **Ship `r3` with `CURRENT_ONBOARDING_VERSION = 1`.**
+> **Bump it to `2` in the same release that carries the v2 wizard.**
+> **No data change, no schema change, and the re-ask ruling happens exactly once, when there is a wizard to answer it.**
+
+**This is a deploy-ordering fact, not a code defect.** **The code is right; the calendar is wrong.**
+
+### R.3 — What the test run left behind
+
+**`consent_events` moved 78 → 80.** **One `personalization` withdraw and one grant, 285 ms apart, on the test student.** **Net state unchanged — the purpose is still granted — but the ledger is append-only by trigger, so the two rows are permanent and read as a learner who changed their mind twice in a quarter of a second.**
+
+**Deleting them would be the worse fault: it would prove the ledger is not append-only.** **They stay, and they are recorded here so nobody later mistakes them for signal.**
+
+### R.4 — What remains
+
+| # | Step | Note |
+|---|---|---|
+| 1 | **Set `CURRENT_ONBOARDING_VERSION = 1`**, rebuild, amend PR #15 | **blocks the deploy** |
+| 2 | **Re-baseline the API test suite against a migrated schema** | 24 of 325 fail on `42703` because the local DB predates the migration. **A red suite cannot distinguish new breakage from old** |
+| 3 | Merge #15 and #17; deploy `r3` (api) then the frontend | order matters: the API first, or the frontend calls routes that do not exist |
+| 4 | Frontend reads the catalogue and syllabus from `/v1/programmes` | step 6 |
+| 5 | Onboarding v2 wizard | step 7 — **and the version bump rides with it** |
+| 6 | Profile · Preferences · Billing screens | step 8 — **layout is the design workstream's** |
 
 ## PART M — Sequence
 
