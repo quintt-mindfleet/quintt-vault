@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-026 — Programme identity, money records, onboarding that can be re-run, and the three account screens"
-version: v1.5
+version: v1.6
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -627,6 +627,56 @@ rollback;
 - **source the GST change created** → **would mean `c32d64a` is incomplete**, because a removal should create no new files
 
 **The platform repo's single entry is almost certainly `supabase/.temp/`, which holds `linked-project.json`.** **It must never be committed.** **If `.gitignore` does not already cover it, that is the only commit worth making in that repo today.**
+
+## PART T — `r3` IS LIVE, AND IT CREATED THE CONDITION IT WAS BUILT TO REMOVE
+
+### T.1 — Deployment record
+
+| Fact | Value |
+|---|---|
+| Deployed commit | **`aa239d9a`** — the merge commit, and `/health` reports it |
+| Previous `/health` sha | `9a715b95` (that is `r2`) |
+| Rollback target | **`local/academy-api:r2`**, image `sha256:db08c5a3…` — **recorded before the rebuild** |
+| Scope | **the API compose service only.** No migration, no frontend |
+| Rollback needed | **no** |
+
+**Proven live:** `/health` 200 reporting `aa239d9a` · **`GET /v1/programmes` 200, two rows (`ai_governance` live, `fde` locked), both `tax_rate: null`** · `/v1/programmes/fde/syllabus` 200 at **36 lessons / 5 strands / 7,200 minutes** · `/v1/programmes/nope` **404** · unauthenticated `/v1/me/billing` **401** · **`https://api.quintt.co.in/v1/programmes` 200 from the open internet** · authenticated `/v1/enrollments` **200, unchanged shape**.
+
+**Data re-measured after the deploy and identical:** **programmes 2 · grandfathered 15 · profiles at version 1 = 20 · consent_events 80 · enrollments 16.** **A deploy that changes no row is a deploy that did what it said.**
+
+**One weakness worth fixing while it is cheap:** **`local/academy-api:r2` exists only on that host.** **If the instance is ever replaced, the rollback goes with it.** **The durable fallback is the commit `9a715b95` plus the documented build command — which exists, but nobody has written it down as the procedure.** **A rollback plan that depends on a single unbacked local image is a plan with one failure mode already baked in.**
+
+### T.2 — There are now two catalogues
+
+**`/v1/programmes` is live and authoritative. `academy-frontend` still imports `CATALOGUE` from `src/lib/curriculum/programmes.ts`. Nothing reads the table yet.**
+
+**This is not a bug; it is a fork in the road that stays harmless for roughly one edit.** **The original defect was never "the price is wrong" — it was "three surfaces disagree because a constants file is the only source."** **The table now exists so that a price can be changed in one place. Until the frontend reads it, a price change still has two places to go, and the day one of them is updated alone the platform has three opinions instead of two.**
+
+**Therefore step 6 — the frontend reads the catalogue and syllabus from the API — is now the highest-value remaining item, above the account screens.** **It is also the smallest of the remaining items: two imports, one fetch, one fallback for the locked programme.**
+
+### T.3 — The unauthenticated route made `N-421` real
+
+**`programmes_read_all` is `using (status <> 'draft')`. The API route filters by slug and status. Neither has a tenant predicate.**
+
+**With one tenant and no public URL, that was a note. With `https://api.quintt.co.in/v1/programmes` answering 200 to anyone, it is an exposure waiting for a second tenant.**
+
+**The decision — global catalogue, or per-tenant catalogue — cannot be deferred quietly any longer.** **Whichever way it goes, it is one of:**
+
+- **global:** keep the route public, **drop `tenant_id` from `programmes`**, and say in the schema that a programme is platform-wide;
+- **per-tenant:** add `tenant_id = current_tenant_id()` to the policy **and** to the query, **and decide what an anonymous caller is supposed to see** — probably the single public tenant, or nothing.
+
+**The wrong outcome is leaving it ambiguous, because the ambiguity is what makes a future tenant's catalogue readable by a stranger.**
+
+### T.4 — What is left, in the order that now matters
+
+| # | Item | Why this order |
+|---|---|---|
+| 1 | **Merge #17 and deploy the frontend** | **the site still advertises `+ GST (₹1,800)`** — the only customer-visible false statement left |
+| 2 | **Step 6: read the catalogue from the API** | closes the two-catalogue window before it widens |
+| 3 | **Onboarding v2 wizard, and `CURRENT_ONBOARDING_VERSION` → 2 in the same release** | the version bump is the wizard's release note, not a separate change |
+| 4 | **Profile · Preferences · Billing screens** | layout is the design workstream's; the data is ready |
+| 5 | **Re-baseline the API test suite on a migrated schema** | 24 of 325 fail on `42703`; a red suite cannot tell new breakage from old |
+| 6 | **Decide `N-421`** | one decision, two ways to implement it |
 
 ## PART M — Sequence
 
