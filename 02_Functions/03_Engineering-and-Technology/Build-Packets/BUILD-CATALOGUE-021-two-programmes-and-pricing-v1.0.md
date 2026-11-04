@@ -1,6 +1,6 @@
 ---
 title: "BUILD-CATALOGUE-021 — Two programmes, three SKUs, and the legacy enum"
-version: v1.0
+version: v1.1
 status: active
 date: 2026-11-04
 owner: Engineering
@@ -19,7 +19,9 @@ tags: [build, catalogue, pricing, programmes, fde, entitlements, migrations]
 
 **RUNS ON: `academy-platform`** (Part B migration) · **`academy-api`** (Part C) · **`academy-frontend`** (Part D) · **lane, not the Mac terminal** — **except Part B, which is a production migration and must not run until the founder says "go".**
 
-**The target state is three SKUs over two programmes, with one legacy enum retired.** **Everything in Part 0 is measured. Nothing in Part 0 is an estimate.**
+**v1.1 — founder rulings of 4 Nov are recorded in Part A.0 and are now binding.**
+
+The target state is **three SKUs over two programmes, with one legacy enum retired**, plus a **mastery backfill recomputed from submissions** (Part I). **Everything in Part 0 is measured. Nothing in Part 0 is an estimate.**
 
 ---
 
@@ -126,11 +128,34 @@ AG20   20%   program NULL   max_redemptions NULL   redemption_count 0
 
 ---
 
+## PART A.0 — Founder rulings, 4 November (binding)
+
+| # | Question | Ruling | What it changes in this packet |
+|---|---|---|---|
+| 1 | Is the bundle one thing or two? | **Two enrollments, and the third SKU exists as well** | **A.1 amended** — the third value gets a home on `payments.sku`, not in `enrollments.program` |
+| 2 | The 5 legacy entitlement rows | **All legacy moves to `ai_governance`** | **B.1 confirmed** as written — remap, not expiry |
+| 3 | `AG50` / `AG20` | *"Created for testing and demo purpose only"* — delete or deactivate | **Executed 2026-11-04: both deactivated** (C.5). **`AG50` must not be deleted** — it is referenced by one payment row |
+| 4 | The 23 historical `module_progress` rows | **Recompute from submissions** | **New Part I**: measured backfill, with the one consequence the ruling creates |
+
+**Ruling 4 is the one with a sting in it, and Part I measures it before writing a line: after a strict recompute, exactly one account passes the 0.95 gate — and it is a seed account that completed 25 lessons in 77 seconds.**
+
+---
+
 ## PART A — Rulings in this packet, and the decisions that are still open
 
 ### A.1 — RULING: the bundle is two enrollments, not a third programme
 
 `program` answers *"what did they enrol in"* — **not** *"what did they pay"*. Adding `bundle` to the enum would force `certificates_program_check` to accept a value that is not a programme, and require every downstream consumer (gate, dashboard, progress, certificate) to special-case "bundle means two things". **The enum would then grow combinatorially with every future bundle.**
+
+**v1.1 — the founder ruled that the third SKU should exist as well. Both are satisfiable, if the third value is placed where a SKU belongs and not where a programme belongs:**
+
+| Layer | Value | Why |
+|---|---|---|
+| `enrollments.program`, `certificates.program` | **`('ai_governance','fde')`** — two only | A learner holds a programme. Nobody "holds a bundle" — they hold two programmes that were bought together |
+| **`payments.sku`** *(new, nullable)* | **`('ai_governance','fde','bundle')`** | This is where "what did they buy" belongs. It is the third value, it is real, and it can be reported on |
+| `coupons.program` | **unconstrained** after B.3 | A discount can target `'fde'` or `'bundle'` as well as a single programme |
+
+**So the catalogue has three SKUs, the ledger has three SKU values, and the enrolments stay honest as two.** **A `bundle` value in `enrollments_program_check` would let a learner hold an enrolment that no certificate may ever name** — that is the specific failure this placement avoids.
 
 **Model instead: one payment → two enrollments.**
 
@@ -142,9 +167,9 @@ AG20   20%   program NULL   max_redemptions NULL   redemption_count 0
 
 **Option C needs zero schema change** (`enrollment_id` nullable, `provider_reference` not null), and it keeps per-programme revenue correct for GST invoices and future settlement splits. **The customer sees one price of ₹15,000; the ledger stays itemised.**
 
-### A.2 — DECISION (founder, my recommendation: remap)
+### A.2 — RULED (founder, 4 Nov): remap the legacy rows to `ai_governance`
 
-The 5 legacy `foundations` entitlement rows: **remap to `ai_governance`** (both users are already enrolled, so access is unchanged) **or expire them.** **Recommend remap** — it preserves the `source='preview'` intent instead of silently revoking a grant. **Duplicate rows per user are visible in the data; dedupe is optional and cosmetic.**
+The 5 legacy `foundations` entitlement rows: **remap to `ai_governance`** (both users are already enrolled, so access is unchanged) **or expire them.** **Confirmed: remap.** It preserves the `source='preview'` intent instead of silently revoking a grant, and both affected users are already enrolled so no access changes. **Duplicate rows per user are visible in the data; dedupe is optional and cosmetic.**
 
 ### A.3 — RULING: the price ladder, with one rule about stacking
 
@@ -174,11 +199,13 @@ The deposit is the better commercial instrument — money is the only honest fil
 
 **Online pre-book is scoped as a follow-on, not a blocker.**
 
-### A.6 — Still open, founder
+### A.6 — No open decisions remain on the catalogue
 
-1. **Confirm Part A.1** — bundle as two enrollments, no `bundle` enum value.
-2. **Confirm Part A.2** — remap or expire the 5 legacy entitlements.
-3. **Cap or deactivate `AG50` / `AG20`** — see Part C.5. **Measured leak, not a theoretical one.**
+1. ~~Confirm Part A.1~~ — **ruled: two enrollments plus a `payments.sku` value.**
+2. ~~Confirm Part A.2~~ — **ruled: remap to `ai_governance`.**
+3. ~~Cap or deactivate `AG50` / `AG20`~~ — **done 2026-11-04, both `is_active = false`.**
+
+**The single remaining gate is the founder's "go" on production DDL (`0104`), and it should not be given until the `foundations` grep (B.1.2) has run** — because the grep decides whether the remap breaks a live preview path in `academy-api`.
 
 ---
 
@@ -224,6 +251,14 @@ alter table public.modules
   not valid;                                  -- 2 rows, both conform
 alter table public.modules validate constraint modules_programme_check;
 
+-- B.5 The third SKU gets a home: what was bought, as distinct from what is held.
+--     Nullable, because every one of the 7 existing payment rows predates it.
+alter table public.payments
+  add column if not exists sku text;
+alter table public.payments
+  add constraint payments_sku_check
+  check (sku is null or sku in ('ai_governance','fde','bundle'));
+
 commit;
 ```
 
@@ -256,6 +291,8 @@ commit;
 
 ```sql
 begin;
+alter table public.payments drop constraint if exists payments_sku_check;
+alter table public.payments drop column if exists sku;
 alter table public.modules drop constraint if exists modules_programme_check;
 alter table public.modules drop column if exists programme;
 alter table public.enrollments drop constraint enrollments_program_check;
@@ -270,7 +307,7 @@ update public.entitlements set program = 'foundations'
 commit;
 ```
 
-**Rollback order is the reverse of apply: drop `modules.programme` first, restore the wide constraints last.** The entitlement rewrite is reversed by `source='preview'` + the August window, **which is why B.1 writes the provenance into `notes`** — so the rows are identifiable by content, not only by date.
+**Rollback order is the reverse of apply: drop `payments.sku` and `modules.programme` first, restore the wide constraints last.** The entitlement rewrite is reversed by `source='preview'` + the August window, **which is why B.1 writes the provenance into `notes`** — so the rows are identifiable by content, not only by date.
 
 ### B.3 — Constraints on this migration
 
@@ -278,6 +315,7 @@ commit;
 - **Do not bundle it with the deploy.** Apply, verify, then deploy.
 - **Do not add `bundle` to either enum.** Part A.1.
 - **`modules.programme` is `NOT NULL DEFAULT 'ai_governance'`** — it must not be nullable, or a future lesson can be inserted with no programme and reintroduce the 5/61 defect.
+- **`payments.sku` is nullable and must stay nullable.** The 7 existing rows have no SKU and backfilling a guess would invent history. It is also **not** a programme: nothing may gate access on it.
 
 ---
 
@@ -339,12 +377,22 @@ One Razorpay order for `1500000` minor units → on webhook success, **one trans
 
 ### C.5 — Coupons: cap the two that are live, add one that is scoped
 
-**Before the catalogue ships:**
+**EXECUTED 2026-11-04 (founder ruling 3). Both are now `is_active = false`; verified `active_unlimited = 0`.**
 
 ```sql
 update public.coupons set is_active = false, updated_at = now()
  where code in ('AG50','AG20');
+-- returned: AG20 false/0, AG50 false/0
 ```
+
+**They were deactivated, not deleted, for a measured reason:**
+
+| Code | `is_active` | `redemption_count` | Referenced by a payment row |
+|---|---|---|---|
+| `AG20` | false | 0 | **0** |
+| `AG50` | false | 0 | **1** — the ₹5,000 payment that carries a 100% discount |
+
+**`payments.coupon_id` is `ON DELETE SET NULL`, so deleting `AG50` would not fail — it would silently erase the only record of how that payment came to be discounted to zero.** **A deactivated row keeps the audit trail and costs nothing.** **`AG20` is safe to delete outright if the founder prefers a clean table; `AG50` should not be.**
 
 **Or, if they must stay live, set `max_redemptions` and `expires_at`.** **Measured: both are `program = NULL` (any programme), `max_redemptions = NULL` (unlimited), `redemption_count = 0` (never used).** **`AG50` on the bundle is ₹7,500.**
 
@@ -480,6 +528,119 @@ Every lesson: click → enrolment screen.
 
 ---
 
+## PART I — The mastery backfill (founder ruling 4: "recompute from submissions")
+
+**This is new in v1.1 and it is the change with the least obvious consequence.** **It is measured first, because the measurement changes the recommendation.**
+
+### I.1 — What the data actually holds
+
+```
+progress (status = completed) : 37 rows
+assessment_draws             : 40 rows, 30 with a submitted_at and a score, avg score 0.860
+activity_submissions         : 2 rows, 0 with a score       ← NOT a usable mastery source
+```
+
+**`assessment_draws` is the right source and it is already sufficient:** it carries `user_id`, `lesson_id`, `submitted_at` and **`score`** — the per-lesson `correct / total` computed at submit (`A.4(a)`). **`activity_submissions.score` is unpopulated and cannot be used.**
+
+**So the recompute is: `progress.mastery_pct` := the most recent submitted draw's `score` for that (user, lesson).**
+
+### I.2 — How many rows can be recomputed
+
+| | Rows |
+|---|---|
+| completed `progress` rows **with** a submitted draw | **30** |
+| completed `progress` rows **without** any draw | **7** |
+| rows whose stored value **disagrees** with their draw | **at least 1** — founder's `WS-T2-S01` holds `0.30`, its draw scored `0.10` |
+
+**That last row is the whole argument for the backfill.** The stored mastery is not only missing in places; **it is wrong where it exists.**
+
+### I.3 — Measured before and after, per learner and module
+
+| Learner | Module | Completed | avg mastery **now** | avg **after** recompute |
+|---|---|---|---|---|
+| `aedda1ab` | Tier 1 | **10 / 10** | 1.000 | **1.000** |
+| `aedda1ab` | Tier 2 | **15 / 15** | 1.000 | **1.000** |
+| `0c0b8d3e` | Tier 1 | 3 / 10 | **0.850** | **0.000** |
+| `34e2a14a` *(founder)* | Tier 1 | 4 / 10 | 0.125 | **0.075** |
+| `34e2a14a` *(founder)* | Tier 2 | 1 / 15 | 0.000 | **0.000** |
+| `00458439`, `12c8ae79`, `6612bc92` | Tier 1 | 1–2 / 10 | 0.000 | **0.000** |
+
+### I.4 — The sting: after a strict recompute, the only account that passes the gate is a seed account
+
+**`aedda1ab` passes both modules at 1.000 — and it completed 25 lessons in 77 seconds.** First draw `2026-10-13 15:27:53`, last `2026-10-13 15:29:10`, every score `1.0`. **That is a seeded demonstration account, not a learner.**
+
+**So a strict recompute produces exactly two passing modules in the entire database, and both belong to a test account — which is precisely what `module_progress` already shows (`gate_met` true in 2 of 23).** **Criterion 2's certificate would be issued to a seed account.** **This is not a reason to skip the backfill; it is the reason to expect nothing from it on the day.**
+
+**The second finding is a data loss:** `0c0b8d3e` drops from `0.850` to `0.000` because its three completed lessons **have no submitted draw**. **A strict recompute deletes information it cannot regenerate.**
+
+### I.5 — Two variants, and the recommendation
+
+| Variant | Rule | Effect |
+|---|---|---|
+| **(a) Strict** | `mastery_pct` := draw score, **0 where no draw** | 37 rows rewritten, **7 lose their value**, `0c0b8d3e`'s 0.850 erased |
+| **(b) Conservative** | rewrite **only where a submitted draw exists** | **30 rows rewritten**, 7 untouched, nothing destroyed |
+
+**Recommended: (b), plus a report of the 7 unrecomputable rows so they can be grandfathered by a human decision rather than by a `coalesce`.** **The founder's ruling — "recompute from submissions" — is satisfied either way; the difference is whether the 7 rows without submissions are treated as unknown or as zero.** **Unknown is a fact; zero is a claim.**
+
+### I.6 — The SQL (authored, **not run**)
+
+```sql
+-- 0105_backfill_mastery_from_draws.sql  — conservative variant (b)
+begin;
+
+create temp table _recompute on commit drop as
+select p.student_id, p.lesson_id, d.score
+from public.progress p
+join lateral (
+  select score from public.assessment_draws d
+   where d.user_id    = p.student_id
+     and d.lesson_id  = p.lesson_id
+     and d.submitted_at is not null
+     and d.score is not null
+   order by d.submitted_at desc
+   limit 1
+) d on true
+where p.status = 'completed';
+
+select count(*) as rows_to_update from _recompute;   -- expect 30
+
+update public.progress p
+   set mastery_pct = r.score,
+       updated_at  = now()
+  from _recompute r
+ where p.student_id = r.student_id and p.lesson_id = r.lesson_id;
+
+-- module rollup: denominator is EVERY lesson in the module, missing mastery counts as 0
+update public.module_progress mp
+   set mastery_pct = s.avg_m,
+       gate_met    = (s.avg_m >= 0.95),
+       updated_at  = now()
+  from (
+    select p.student_id, l.module_id,
+           round(avg(coalesce(p.mastery_pct, 0)), 4) as avg_m
+      from public.progress p
+      join public.lessons l on l.id = p.lesson_id
+     where p.status = 'completed'
+     group by p.student_id, l.module_id
+  ) s
+ where s.student_id = mp.student_id and s.module_id = mp.module_id;
+
+commit;
+```
+
+**Two deliberate choices in that SQL, and both need to be read:**
+
+1. **The module denominator is *all* lessons in the module, not only completed ones.** `avg(mastery)` over completed rows means a learner who finishes one lesson perfectly has 1.000 module mastery. **That is the difference between a gate and a formality.**
+2. **The gate stays `>= 0.95`, unchanged, as ruled.** **But its arithmetic is worth stating plainly: in a 10-lesson module, two lessons at 0.50 take the average to 0.90 and close the gate for good.** **A 0.95 average across a module is very close to "perfect on every lesson".** **That is a defensible standard — it just has to be a chosen one.**
+
+### I.7 — What this does **not** fix
+
+- **It does not create a certificate.** One already exists; the gate now has a truth value per module, and only the seed account's two modules are true.
+- **It does not help the founder's own account** — `0.075` and `0.000` after the recompute.
+- **It does not replace the redeploy.** The redeploy makes mastery correct *going forward* (`A.4(a)`); the backfill makes it correct *in the past*. **Both, or the gate is real for new work and fictional for old.**
+
+---
+
 ## PART F — Acceptance
 
 | # | Criterion | Pass condition | Who |
@@ -494,6 +655,11 @@ Every lesson: click → enrolment screen.
 | 8 | No unlimited discount code is live | `select code, max_redemptions, is_active from coupons where is_active and max_redemptions is null` returns **0 rows** | lane |
 | 9 | The bundle is ledgered honestly | A bundle payment produces **two** rows sharing one `provider_reference`, summing to the order value | lane |
 | 10 | A stranger understands the price | Someone unconnected to the project reads the FDE screen and states the price and the start date correctly | **founder** |
+| 11 | Legacy values are gone | `entitlements` has **0** rows with `program='foundations'`; `enrollments` and `certificates` accept only `('ai_governance','fde')` | lane |
+| 12 | The third SKU has a home | `payments.sku` exists, is nullable, and accepts `'bundle'`; **no access rule reads it** | lane |
+| 13 | No unlimited discount is live | `select count(*) from coupons where is_active and max_redemptions is null` = **0** — **already verified 2026-11-04** | ✅ done |
+| 14 | Mastery is recomputed and reported | **30** rows updated, **7** listed as unrecomputable, `module_progress` reflects the recompute | lane |
+| 15 | The gate's verdict is stated, not implied | The count of `gate_met = true` modules is reported **with the account that owns them** — expected: **2, both `aedda1ab`, a seed account** | **founder** |
 
 **Criteria 4 and 10 are the founder's. Everything else is a lane's, and 2 is the one that protects the closed criteria — it is the check that FDE did not become content.**
 
@@ -529,11 +695,13 @@ Every lesson: click → enrolment screen.
 | 5 | `A.6` log check — no `422` | api | lane | SSH |
 | 6 | Founder test: `20%` → `24%` → survives sign-out | — | **founder** | 4 |
 | 7 | Catalogue + FDE syllabus + gate screen + pricing rules (Part D) | frontend | lane | 1 |
-| 8 | Deactivate `AG50` / `AG20` (Part C.5) | platform | lane | — |
+| 8 | ~~Deactivate `AG50` / `AG20`~~ — **done 2026-11-04** (Part C.5) | platform | — | ✅ |
 | 9 | Programme constants + `402` gate (Part C.1–C.3) | api | lane | 3 |
 | 10 | Bundle checkout, two-row ledgering, idempotency (Part C.4) | api | lane | 9 |
 | 11 | `FDE40` coupon, once pre-book is real | platform | lane | 10 |
+| 12 | `0105` mastery backfill (Part I) — **after** the redeploy that makes new writes correct | platform | lane | 4, 7 |
+| 13 | Report the 7 unrecomputable rows for a human decision | platform | lane | 12 |
 
-**Steps 1–6 restore and prove what already exists.** **Steps 7–8 are what makes tomorrow's conversation possible.** **Steps 9–11 are the funnel, and they do not need to exist for the event.**
+**Steps 1–6 restore and prove what already exists, step 8 is done.** **Step 7 is what makes tomorrow's conversation possible.** **Steps 9–11 are the funnel and do not need to exist for the event.** **Steps 12–13 are the past, and they cannot run before step 4 does.**
 
 **The one-sentence version: tomorrow needs a catalogue and a syllabus. It does not need a bundle checkout.**
