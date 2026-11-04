@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.31
+version: v1.32
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -34,6 +34,7 @@ related:
   - "[[AI-Governance-Experience-v1.0]]"
   - "[[BUILD-CONTENT-020-criteria-3-and-5-v1.0]]"
   - "[[BUILD-CATALOGUE-021-two-programmes-and-pricing-v1.0]]"
+  - "[[BUILD-COMMIT-022-commit-and-deploy-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
 ---
@@ -68,6 +69,7 @@ Reconciliation is closed. These two carry the work that has a deadline.
 | `BUILD-AWS-013` | **academy-infra** + **academy-platform** | 8 | **The event packet.** `t4g.small`, Caddy instead of ALB, no tutor, local build → ECR, ~$15/month. Answers one question: is the platform on a real URL with real seed data and a working login **before 5 November**. Supersedes `BUILD-AWS-010` steps 4, 6 and the build path of 3 |
 | `BUILD-AWS-010` | **academy-infra** | 9 | Can the six services that run on Fly run on one EC2 instance behind an ALB, in Mumbai, with a two-minute zero-downtime deploy and a one-command rollback — before Fly deactivates |
 | `BUILD-CATALOGUE-021` | **academy-platform** + **academy-api** + **academy-frontend** | 11 | **Two programmes, three SKUs, one retired enum.** The catalogue shows AI Governance (₹10,000 + GST), FDE (₹15,000 + GST) and both (₹15,000 + GST) — **and FDE ships as a locked static syllabus, because 36 lesson rows would turn the dashboard's `5 of 25` into `5 of 61`.** Migration `0104` retires the March classroom values (`foundations` / `practitioner` / `builder`), admits `fde`, drops the coupon programme constraint and adds `modules.programme`. **Ruling: the bundle is two enrollments and two payment rows sharing one `provider_reference`, not a third programme value.** Answers: *can a second programme be sold without a programmes table?* |
+| `BUILD-COMMIT-022` | **academy-platform** → **academy-api** → **academy-frontend** (one prompt each) | 4 prompts | **The five uncommitted items, plus the migration that lives in production and in no file.** Four paste-ready prompts, one repository each, in order: commit the two migrations; commit the api work and deploy from `HEAD` and count `422`s; commit the frontend work, validate four build args **by shape**, boot-test the image, then deploy. **Every prompt has a halt rule, and none of them runs SQL.** Answers: *what does the founder paste, to get from uncommitted to deployed?* |
 | `BUILD-CONTENT-018` | **academy-platform** (lane 1) | 1 | **The heading, not the rewrite.** 16 lessons carry a complete `self_paced_activities` schema and **no `## Activity …` heading in `lesson.content`** — and the heading is what the player parses. Migration `0102`, 16 guarded UPDATEs. Answers: *why does Tier 2 show nothing to do when the activity is fully specified?* |
 | `BUILD-SCHEMA-017` | **academy-platform** (lane 1) | 2 | **The table that does not exist.** Migration `0101_activity_submissions` — one row per (user, lesson, activity), answers as JSONB, `status` + `submitted_at` making a submit atomic, RLS mirroring `assessment_attempts`. **Criterion 4's root cause**: activities have been authored since `0041` and rendered ever since, and nothing has ever stored a response. |
 | `BUILD-MERGE-016` | **all five `quintt-ai` repos** (reads seven) | 1 (read-only) | **The pre-handover audit.** Before a cloud agent works from `main`, `main` must *be* main. Measures four facts — behind a side branch, **ahead of `origin/main`**, behind `origin/main`, work in a stash or detached HEAD. **Merges nothing.** Answers: **is anything on a branch that `main` never received?** |
@@ -124,6 +126,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.32 | 2026-11-04 | Adds **`BUILD-COMMIT-022`** — four paste-ready prompts, one repository at a time, to get the uncommitted work committed, the api deployed from `HEAD`, and the frontend rebuilt with four validated build arguments. **It runs no SQL and deploys no migration.** | masterpod (Strategy & Capital) |
 | v1.31 | 2026-11-04 | `BUILD-CATALOGUE-021` **v1.2 — Part J: applied and verified.** Ledger `20261104141849 two_programmes_and_payments_sku`. **The March enum is retired, `fde` is admitted, `modules.programme` and `payments.sku` exist**, and a rolled-back smoke test proves `fde` inserts and `practitioner` does not. **The file is uncommitted and this session cannot push to `academy-platform` — production is ahead of the repository again.** | masterpod (Strategy & Capital) |
 | v1.30 | 2026-11-04 | `BUILD-CATALOGUE-021` **v1.1** — four founder rulings recorded in Part A.0: two enrollments plus a third SKU on a new nullable `payments.sku`; legacy remapped to `ai_governance`; `AG50`/`AG20` deactivated (**`AG50` must not be deleted — a payment references it**); mastery recomputed from `assessment_draws`. **New Part I** measures the backfill: 30 of 37 rows recomputable, and **the only account that passes the 0.95 gate is a seed account that finished 25 lessons in 77 seconds**. | masterpod (Strategy & Capital) |
 | v1.29 | 2026-11-04 | Adds **`BUILD-CATALOGUE-021`** — two programmes, three SKUs, and the retirement of the March enum. Records that programme is a free-text label constrained in three places, that the bundle is two enrolments rather than a third value, and that **the chain has two files numbered `0101`**, which is why this packet's migration is `0104`. | masterpod (Strategy & Capital) |
