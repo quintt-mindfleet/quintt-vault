@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v1.7
+version: v1.8
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -436,6 +436,49 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 **They are verifiable without damaging anyone's answers, and the method already exists in this repo's history:** **submit as a test profile, snapshot the five columns, submit, record the result, restore exactly, and verify the restore independently** — **the pattern used for step 3 of `BUILD-PLATFORM-026`, where the restoration was checked afterwards rather than assumed.**
 
 **Also unchanged: the API suite is 301 passed / 24 failed on a local schema that predates the migration (`profiles.phone` missing).** **A suite that fails for reasons older than the branch cannot distinguish new breakage from old, and until it is re-baselined it is not a gate — it is a mood.**
+
+## PART C.2 — FACT 1 FAILED AT VALIDATION, AND THE TEST WAS CLEAN
+
+### C.2.1 — What happened
+
+**`POST /v1/profile/onboarding` returned `400 VALIDATION_ERROR`** for:
+
+```json
+{ "answers": { "role": "verify-027", "industry": "technology", "primary_goal": "verify-027" },
+  "version": 2 }
+```
+
+**Facts 2 and 3 were not attempted, correctly.**
+
+**The restore was verified column by column — `onboarding_data`, `onboarding_version`, `onboarding_completed_at`, `onboarding_previous`, `onboarding_requested_at` — all `t`. Zero consent rows added, zero `ONBOARDING_REQUESTED` audit rows.**
+
+**So the probe proved its own safety even though it proved nothing about persistence.** **That is the right order for a probe to fail in: harmless first, informative second.**
+
+### C.2.2 — Two candidate causes, and the likelier one is mine
+
+| # | Cause | Consequence if true |
+|---|---|---|
+| **(a)** | **the body shape is wrong** — the route's schema does not accept `answers` / `version` | **the wizard fails for every real learner**; `N-463` |
+| **(b)** | **my payload is invalid** — the v2 wizard made enumerable answers enums, and `role`, `industry` and `primary_goal` are exactly the fields that would be enums. **`verify-027` is not a member of any of them** | **the probe was invalid, the code is fine** |
+
+**(b) is more likely, because I invented the values.** **A probe whose payload no learner could submit tests the schema's rejection path, not its acceptance path.**
+
+**This is the fifth signal in this workstream that was less informative than it appeared** — after the top-level tenant claim, the headless dashboard check, the two-prices expectation, and `grep -i` matching `gstatic`. **The pattern is consistent and it is always the same shape: a check that measures something adjacent to what was intended.**
+
+### C.2.3 — How to tell them apart in one read
+
+**The wizard's own option list is the authority.** **Read the frontend's onboarding option definitions and the route's zod schema side by side:**
+
+- **If the shape differs** (`answers` vs a flat body, `version` rejected as unknown under `.strict()`), **it is (a) and it is a real defect.**
+- **If the shapes agree and only the enum members reject**, **it is (b), and the fix is the probe, not the code.**
+
+**Then submit ONE payload built from the wizard's actual option values.** **If that returns 200, the pair works and `N-463` closes.**
+
+### C.2.4 — Why this must close before `CURRENT_ONBOARDING_VERSION = 2` deploys
+
+**If the shapes disagree, every learner who completes onboarding receives a `400`, saves nothing, and stays `onboarding_required`.** **That is `N-423`'s loop, arriving by a different route.**
+
+**The constant is already `2` in the merged code.** **So this is no longer a hypothetical ordering risk — it is the state of `main`.**
 
 ## PART D — Profile, Preferences and Billing: data, not layout
 
