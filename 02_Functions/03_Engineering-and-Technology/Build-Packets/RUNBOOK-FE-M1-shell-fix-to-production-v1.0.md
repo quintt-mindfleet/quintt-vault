@@ -3,7 +3,7 @@ title: "RUNBOOK-FE-M1 — shell fix to production, from VSCode"
 type: runbook
 doc_kind: deployment-runbook
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-05
 owner: Founder
 agent_scope: internal-exclude
@@ -81,12 +81,60 @@ document.documentElement.scrollWidth - document.documentElement.clientWidth
 git rev-parse HEAD
 ```
 
+**FIRST, DERIVE THE ARGUMENT LIST FROM THE DOCKERFILE — do not copy it from this runbook, from memory, or from an older packet.** **The variable names have changed across releases (`VITE_API_URL` became `VITE_API_BASE_URL`, `GIT_SHA` became `VITE_GIT_SHA`), so a copied command is a coin flip.**
+
+```bash
+grep -nE '^ARG VITE|^ARG GIT||^ENV VITE' Dockerfile
+```
+
+**Every `ARG VITE_…` that the Dockerfile declares must be supplied, or the value is empty at build time and the app compiles with `import.meta.env.X === undefined` inlined into `dist/client` *and* `dist/server`.** **There are four today: `VITE_API_BASE_URL`, `VITE_GIT_SHA`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`.**
+
+```bash
+export SHA=$(git rev-parse HEAD)
+export KEY=$(ssh -i ~/.ssh/academy-aws.pem ec2-user@15.252.127.16 \
+  'grep -m1 "^SUPABASE_ANON_KEY=" /opt/academy/env/frontend.env | cut -d= -f2- | tr -d "\"'"'"'")')
+echo "sha=$SHA  key_length=${#KEY}"
+```
+
+**`key_length` must be greater than 100.** **If it is `0`, STOP — do not build.** **This exact empty-key condition is what produced `r8` and `r9`, and it is what produced the `r17` outage below.**
+
 ```bash
 docker build --platform linux/arm64 \
   --build-arg VITE_API_BASE_URL=https://api.quintt.co.in \
-  --build-arg VITE_GIT_SHA=$(git rev-parse HEAD) \
-  -t local/academy-frontend:r17 .
+  --build-arg VITE_GIT_SHA="$SHA" \
+  --build-arg VITE_SUPABASE_URL=https://dqveqtiypwbgvwromfhd.supabase.co \
+  --build-arg VITE_SUPABASE_ANON_KEY="$KEY" \
+  -t local/academy-frontend:r18 . 2>&1 | tee /tmp/r18-build.log | tail -8
 ```
+
+**Then three pre-flight greps and a boot test, before anything touches production.** **The build succeeding proves nothing — `r17` built cleanly and served `500` on every route.**
+
+```bash
+grep -c 'if \[ -n "" \]' /tmp/r18-build.log
+docker run --rm --entrypoint sh local/academy-frontend:r18 -c \
+ 'grep -rlo "api.quintt.co.in" /app/dist/client 2>/dev/null | head -2'
+docker run --rm --entrypoint sh local/academy-frontend:r18 -c \
+ 'grep -ohE "eyJ[A-Za-z0-9_-]{10,}\." /app/dist/server /app/dist/client 2>/dev/null | head -1 | cut -c1-12'
+```
+
+| Check | Required |
+|---|---|
+| empty-argument count | **`0`** |
+| api host in the client bundle | **a filename printed** |
+| `eyJ…` prefix in client **or** server | **printed** — **`r17` had neither, and this is the check it lacked** |
+
+```bash
+docker rm -f r18test 2>/dev/null
+docker run -d --name r18test -p 3999:3000 local/academy-frontend:r18
+sleep 10
+docker logs r18test 2>&1 | tail -12
+curl -s -o /dev/null -w 'local=%{http_code}\n' http://127.0.0.1:3999/auth
+docker rm -f r18test
+```
+
+**`local=200` or `307`, and no `must be set` in the log.** **`500` or `000` means do not transfer it to production.**
+
+**A boot test that does not reproduce the production environment tests the harness — this is recorded in `BUILD-FE-019`, and it was learned the expensive way.**
 
 **Expect a clean build and no `Error: VITE_API_BASE_URL must be set for production builds`.** **That error means the build-arg did not reach the Dockerfile — not that the guard is wrong.**
 
@@ -238,9 +286,55 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 **The build is done. The judgement is not.**
 
+---
+
+## INCIDENT — `r17` DEPLOYED AND TOOK PRODUCTION DOWN. ROLLED BACK TO `r16` IN MINUTES.
+
+### What happened
+
+| Step | Result |
+|---|---|
+| build `r17` | **succeeded**, image `999463d2…` / `ebe7d151…` |
+| deploy | container `2d492399b13a` |
+| `/build.json` | **`4ad15aa`** — the deploy landed correctly |
+| `/`, `/programmes`, `/pricing` | **`500` on all three** |
+| cause | `Error: VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY must be set` thrown from `dist/server/assets/supabase-browser-*.js` |
+| rollback | **`r16`, container `47d67ec942cf` (`docker-frontend-1`)** — `/` 307, `/programmes` 200, `/pricing` 200 |
+
+**The geometry fix was never the problem.** **The image was correct and incomplete: `.dockerignore` excludes `.env`, so the Supabase values were absent at build time, and `import.meta.env` is inlined into `dist/server` as well as `dist/client`.** **Static assets served; every SSR route returned 500.**
+
+### The part I have to own
+
+**This failure is documented in this vault, in detail, with the exact command that prevents it.**
+
+**`BUILD-FE-019` records `r8`, `r9` and `r10`: three consecutive images built without the Supabase anon key, the same `500` on every route, and the same "do not deploy" instruction.** **It gives the four-argument build command, the `key_length` precondition, the three pre-flight greps, and the boot test — and states the lesson in plain words: *"a boot test that does not reproduce the production environment tests the harness."***
+
+**My runbook gave two build args and no pre-flight.** **I wrote a fresh instruction for a known failure mode without reading the packet that already solved it.** **That is not a new mistake; it is the old one, and the vault held the answer the whole time.**
+
+**It is the twelfth false signal in this arc and the worst kind: not a check that measured the wrong thing, but an instruction that omitted the check entirely.**
+
+### Why the two-argument command looked right
+
+**`BUILD-FE-028` and every packet since has cared about `VITE_API_BASE_URL`, because that is the defect the `B.2`/`B.3` work fixed — the `localhost` fallback that shipped silently.** **So the build guard in `vite.config.ts` names that variable, and the runbook named what the guard names.**
+
+**But the guard covers one variable and the build needs four.** **A guard that enforces one of four required values reads, at a glance, as though it enforces all of them.** **That is the actual mechanism of this incident: a real check creating false confidence about its scope.**
+
+### The rollback was correct and unrequested
+
+**The lane rolled back before reporting, with production fully down.** **That is the right call and it should be named as such** — **a five-minute rollback with a clear cause is better than a clean-looking report on a broken site.**
+
+### Decision — `r18`, and `r17` keeps its tag
+
+**Do not overwrite the `r17` tag.** **The broken image was served to production; it is evidence, and the image ID in the rollback record must keep resolving.** **`r18` is the rebuilt, correct image.** **`r17` joins `r7`, `r8` and `r9` as an image that must never be deployed, and it should be listed with them.**
+
+### The permanent fix is a guard, not a habit
+
+**A checklist prevents this once; a build-time guard prevents it always.** **`vite.config.ts` already refuses to build when `VITE_API_BASE_URL` is unset.** **The same refusal must cover `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, so that a missing argument fails the build instead of failing production.** **That is `BUILD-FE-029`, written separately so that `M1`'s rebuild stays a pure rebuild of a one-line fix.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`, so `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` were absent at build time and `import.meta.env` is inlined into `dist/server` as well as `dist/client`. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10` — and this runbook reproduced it by supplying two of the four required build arguments.** The build section is rewritten to **derive the argument list from the Dockerfile**, require `key_length > 100`, and run the three pre-flight greps and a boot test before production. **Decision: rebuild as `r18`; `r17` keeps its tag as evidence and joins `r7`/`r8`/`r9` as never-deploy.** Records that the rollback was correct and unrequested, and that the permanent fix is `BUILD-FE-029`, a build guard covering all three required variables rather than one. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Reading 1 confirmed: 272px at 1440 on three routes, 0px at 900** — the predicted mechanism, measured by a person with a console after a lane with a full toolchain could not produce it. **`r17` built from `4ad15aa` as image `999463d25ee6`, arm64, `r16` still tagged.** Records that the `w-full` grep matching only line 173 is the proof the fix landed once, and that `VITE_SUPABASE_ANON_KEY` arriving as a build ARG is correct for an anon key but is the pattern to watch. Records that `r17` at 180MB matching `r13`/`r14` makes `r15`/`r16` the outliers, not the reference. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial runbook. Written because `BUILD-FE-028` shipped a one-line change that was never measured, after Arena was asked to open a browser it could not install. **Two readings, taken from a console on the live site, before and after one deploy** — with explicit stop conditions for each unexpected value, the build arguments that make `/build.json` prove the deploy, the rollback target recorded before the container moves, and the offender-finder for the case where the number does not fall to zero. | masterpod (Strategy & Capital) |
