@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.6
+version: v1.7
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -634,10 +634,75 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **Gold `text-accent` on paper measures `2.11:1` today.** **Violet measures `5.76:1`.** **So every one of those 155 uses, which nobody has ever looked at, becomes legible for the first time in this commit.** **The `M2` diff will look like a massive colour change; part of what it is doing is repairing text that has been unreadable since it shipped.**
 
+---
+
+## B2 RESULT — LANDED AS SPECIFIED, AND IT CAUGHT THE ONE THING THE PALETTE COULD HAVE SILENTLY BROKEN
+
+**Committed `a2f8116`. Counts exact: 59 class-A, 1 class-C, 2 hover, 55 glows with every alpha preserved in order. `text-ink` −59 and `text-white` +62 — which is 59 + 1 + 2 and therefore closes arithmetically. 66 `<h1>` plus the `CardTitle` definition carry `font-display`; the 12 bare account headings got a class they never had. Zero arbitrary hex.**
+
+**And the lane did three things no earlier pass did.**
+
+**It compiled the real `tailwind.config.js` in a scratch directory** — no `node_modules`, no `pnpm`, so it proved the config resolves rather than asserting it. **It then proved the three alias utilities compile to the right variables**, which is the difference between "declared" and "reachable" and is exactly what `M2`'s first return got wrong.
+
+**It reversed every intended edit and compared against `HEAD`.** **A residual appeared in `tutor/route.tsx` and the lane checked it instead of reporting it** — the `text-white` was original, and its own reversal was over-applying. **That is the third time in this arc that a lane has caught its own instrument, and the first that it has done so inside the run that produced the number.**
+
+**And it refused to claim a clean result it did not have.** **Ruling 5 said no D or E line changed; ruling 7 rewrites glows, and 12 D/E lines carry glows.** **The report states 18 identical, 12 glow-only, 2 also carrying a re-familied `<h1>` — rather than writing "untouched" over a conflict.** **The earlier version of me would have accepted "untouched" and been wrong.**
+
+### Ruling 1 — the certificate keeps its gold, via `--credential`, and this is not a partial exception
+
+**`SPEC-FE-001` §12 says credential and seal elements stay gold on the certificate screen. The design direction says gold is credential-only.** **They agree, and they agree for the same reason: the certificate *is* the credential.**
+
+**The mechanism is worth naming, because it is why this was invisible until now: the certificate's gold was never a gold token. It was `--accent`, which happened to be gold.** **So re-valuing `--accent` to violet did not merely change a button — it converted the product's one credential surface into an action surface, silently, with no diff line that says "gold removed".**
+
+**The fix needs no new token.** **`--credential: #e6a520` already holds precisely that gold, and the direction already reserves it for this.** **The certificate screen's `text-accent` / `border-accent` / gold glow become `credential` on that file and nowhere else.**
+
+**One constraint on the fix, from the contrast arithmetic: gold is `2.15:1` on white and cannot be text.** **On the certificate it becomes fill, border and glow, with ink on top.** **Any gold *word* on that screen becomes `ink`.**
+
+**And this is the difference between a palette change and a palette change that breaks a promise.** **A violet certificate would have shipped looking deliberate, and the person who earned it would have received something the spec says it should not be.**
+
+### Ruling 2 — `--on-advance` and `--on-credential` are declared now, as ink
+
+**Both are referenced by `tailwind.config.js` and neither exists in `tokens.css`, so `bg-advance` and `bg-credential` currently resolve a `var()` with no value.**
+
+**Measured:** ink on `#7fee64` is **12.09:1**; ink on `#e6a520` is **8.25:1**. **White on the same two is 1.47:1 and 2.15:1.**
+
+**So they are `#111827`, declared now, unused, and impossible to get wrong later.** **Declaring a fill without its ink is how a lime button with white text ships in six weeks.**
+
+### Ruling 3 — `--tutor-tint` moves with `--tutor`
+
+**`--tutor` went to `#5f259e`; `--tutor-tint` stayed `#C59DD9`, a light amethyst of the retired identity.**
+
+**That is the same two-palettes defect the accent tint had, and the argument does not weaken because the flag is off — it just makes the cost of fixing it zero.** **`#E2D8EE`: ink 12.92:1, tutor 6.81:1, weight 1.37 against the old 1.43.**
+
+### Ruling 4 — the `tokens.css` header is rewritten, and it is the most important line in the file
+
+**The header says the file is *"populated VERBATIM from the ratified token block … do not drift."*** **Every value in it now diverges from that block, deliberately.**
+
+**A stale instruction that forbids the change that has already been made is worse than no instruction: the next person either reverts it or loses an hour.** **The header states the divergence, names `Design-Direction-Academy-Daylight-and-Phosphor`, and lists which values moved.**
+
+### Ruling 5 — the three report files are deleted
+
+**`B1-CLASSIFICATION.md`, `STAGE-A-AUDIT-REPORT.md`, `STAGE-A-AUDIT-REPORT-PART2.md`.** **The third is the one that was retracted.** **A superseded report left in a repository root is a trap for whoever greps it next.**
+
+**The reasoning lives in the vault and the PR bodies, which is where it belongs; the app repo holds only what ships.**
+
+### Ruling 6 — the 62 `<h2>` stay on Hanken, and the reason is not caution
+
+**Page headings and card titles are the display face.** **Section headings inside a page are a judgement about how much display weight a page carries, and that judgement is made by looking at a composed screen — which is `M3`/`M4`, not here.**
+
+**`M2` has 66 changed headings; adding 62 more would double the diff to settle a question nobody can answer yet.** **If `r19` shows section headings reading flat under Bricolage page titles, it becomes a one-token rule change in `M3`.** **Decide it by looking, not by counting.**
+
+### And the one thing this run could not verify
+
+**The font loads.** **The sandbox cannot reach `fonts.googleapis.com`, there is no CSP in the repo, and production headers are set outside it.** **So `a2f8116` contains a `font-display` class on 67 elements pointing at a family that may not be arriving — and if it is not arriving, the headings render in Hanken and look *almost* right.**
+
+**That is not a defect in the change; it is a verification gap, and it is closed with `curl`, not with a browser:** the built HTML must contain the Google Fonts link with `Bricolage` in the family parameter, **and fetching that URL must return an `@font-face` block naming Bricolage.** **Both are checkable on the host.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-11-05 | **B2 committed `a2f8116` with exact counts** — 59 class-A, 1 class-C, 2 hover, 55 glows with alphas preserved, `text-ink` −59 / `text-white` +62 closing arithmetically, 66 headings plus `CardTitle`. **The lane compiled the real Tailwind config in a scratch directory without `node_modules`, proved the three alias utilities resolve to the right variables, reversed every edit against `HEAD` and checked the one residual rather than reporting it** — and **refused to write "untouched" over D/E lines that the glow rule had in fact touched.** **Six rulings: the certificate keeps its gold through `--credential`, because its gold was never a gold token — it was `--accent`, which happened to be gold, so re-valuing silently converted the product's one credential surface into an action surface; `--on-advance`/`--on-credential` declared as ink `#111827` before anything uses them; `--tutor-tint` moves with `--tutor` because a retired amethyst tint is the same two-palettes defect; the `tokens.css` header rewritten because a stale instruction forbidding a change already made is a trap; the three report files deleted; the 62 `<h2>` left on Hanken because that is a composition judgement for `M3`, not a counting one.** Records the one unverified thing: **the font may not be arriving, and if it is not, Bricolage headings render in Hanken and look almost right** — closed with `curl` against the built HTML and the Google Fonts URL, not a browser. | masterpod (Strategy & Capital) |
 | v1.6 | 2026-11-05 | **B1 classified all 142 occurrences and the lane corrected its own previous report unprompted — the first time in this arc a lane has retracted its own numbers, and the reason the totals below can be trusted.** **Six rulings: 62 edits (59 class-A, 1 class-C, 2 hover-only); the 31 no-text and 1 wash occurrences untouched; `text-paper` kept because it measures `5.76:1`.** **Overrules my own earlier instruction on `--accent-tint`, which is the literal `#FFD77A` — a gold tint of the accent being replaced — because leaving it ships violet buttons on gold chips and drops the accent to `4.27:1` on its own tint; it moves to `#EDE0FB`, the lightest violet that keeps the accent above `4.5:1`.** Notes that the tint is the larger surface — **102 occurrences against 93 fills, so `M2`'s most visible change is the chips, not the buttons** — that the two hover-only cases are the ones a filled-element search would miss, that **55 gold `rgba(230,165,32)` glows are re-valued with the accent or every violet button ships with a gold halo**, that **`text-accent-text` is deferred because defining it would change three elements with no evidence of what they sit on**, and that **155 `text-accent` uses go from `2.11:1` to `5.76:1` — the diff will look enormous partly because it repairs text nobody could read.** | masterpod (Strategy & Capital) |
 | v1.5 | 2026-11-05 | **Stage A2 found 39 files on `bg-accent`, 28 `text-ink` candidates and 4 inheritances — and identified the trap that would break the sweep: `grep 'bg-accent'` also matches `bg-accent-tint`, a light wash where ink is `15.20:1` and white is `1.17:1`.** **The two surfaces want opposite fixes, so a blanket `text-ink` → `text-white` would turn correct tint chips into white-on-near-white** — the substring-as-assumption defect applied to a sweep. **Reduces the work to the subset that is a solid `bg-accent`/`bg-accent-hover` on the same element, notes the `-A3` count is a candidate count truncated by `head`, and decides the four inheritances by inspection rather than grep — two of them need nothing.** Records why this step, not the re-value, is `M2`'s real risk: **it is the only edit to 24 existing call sites and its failure mode is correct CSS with an illegible screen, so it ships in the same commit as the re-value and is checked on the sidebar pill.** | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **Stage A returned `0`: nothing uses `advance` or `credential` as a utility, confirmed by a second search on the literal strings — so the four decisions are moot and the predicted trap does not exist.** **The actual trap is `accent`, which has 1707 consumers and inverts its ink: dark ink on gold is `8.25:1` today and `3.02:1` on violet, `1.90:1` on `accent-hover`.** Gold is light and violet is dark, so every dark-on-gold surface — **the active sidebar pill, the avatar circle, the most-used pattern in the product — flips from safe to unsafe in one CSS line**, and the rule is a single sentence rather than a decision list: **anything on `bg-accent` takes `text-white`.** Records the consequence worth naming: **the two tokens with no consumers are the two the design direction is most opinionated about, so `M2` will change no pixel of green or gold — those roles are not implemented at all, and arrive with the screens that earn them.** | masterpod (Strategy & Capital) |
