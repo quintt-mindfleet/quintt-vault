@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -46,13 +46,15 @@ related:
 
 | # | Image | What ships | What the founder checks, live | Rollback |
 |---|---|---|---|---|
-| **M1** | `r17` | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
-| **M2** | `r18` | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | `r17` |
-| **M3** | `r19` | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | `r18` |
-| **M4** | `r20` | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | `r19` |
-| **M5** | `r21` | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | `r20` |
-| **M6** | `r22` | **remaining authenticated screens** — My Learning, lesson, account ×3 | **each screen once, at the milestone, not drip-fed** | `r21` |
-| **M7** | `r23` | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | `r22` |
+| **M1** ✅ | **`r18`** | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
+| **M2** | **`r19`** | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | **`r18`** |
+| **M3** | **`r20`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r19`** |
+| **M4** | **`r21`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r20`** |
+| **M5** | **`r22`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r21`** |
+| **M6** | **`r23`** | **remaining authenticated screens** — My Learning, lesson, account ×3 | **each screen once, at the milestone, not drip-fed** | **`r22`** |
+| **M7** | **`r24`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r23`** |
+
+**`r18` is `M1`, not `M2`.** **The ladder was written before the shell fix was deployed, and the `r17` outage consumed a tag: `r17` is the broken image kept as evidence, and the accepted `M1` is `r18`.** **Every milestone below therefore sits one tag later than the first draft.** **Tags are allocated by the deploy, not by the plan — a plan that fixes tags in advance will be wrong the first time something has to be rebuilt, and a tag that was served to production can never be reused.**
 
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
@@ -98,9 +100,13 @@ related:
 
 ---
 
-## 6. Open question this document does not answer
+## 6. Settled — `M2` ships the palette across every screen at once
 
-**Whether `M2` ships the palette across all screens at once or only on one screen first.** **All at once is honest — one commit, one rollback — and it makes the milestone worth looking at.** **One screen at a time is safer and produces a half-violet product for a week.** **Recommendation: all at once, because the palette is a single file and the rollback is a single tag.** **This is the first thing to settle when M1 lands.**
+**All at once.** **One commit, one image, one rollback tag, and a product that is either Daylight or not.** **One screen at a time produces a half-violet product for a week, and — worse — makes every intervening screenshot ambiguous: a screen's colour would no longer tell you which image produced it.**
+
+**The risk that argued for one-at-a-time is real but is answered by a number instead of a sequence.** **`M2` is forbidden from touching geometry, so the arbitrary-value count is the same `173` before and after.** **A palette packet that changes it has done something it was not asked to do, and the founder never has to notice — the count does.**
+
+**If `M2` goes wrong, the answer is still `r18`, and `r18` is accepted and known-good.** **That is what makes all-at-once safe here and not safe at `M4`, where a single screen is genuinely where the risk lives.**
 
 ---
 
@@ -108,4 +114,5 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **`M1` accepted on `r18`.** The ladder is renumbered one tag later — `r18` is `M1`, not `M2` — because the `r17` outage consumed a tag and a tag that served production can never be reused. **Records the general rule: tags are allocated by the deploy, not by the plan; a plan that fixes tags in advance is wrong the first time something must be rebuilt.** **Settles §6: `M2` ships the palette across every screen at once**, because a per-screen sequence makes every intervening screenshot ambiguous, and the risk it was meant to reduce is answered instead by the geometry count staying at `173`. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial cadence. Seven milestones, each one deploy with its own rollback tag, ordered so that frame precedes colour, colour precedes geometry, and dark comes last. Records the tooling split forced by `BUILD-FE-028` — **Arena authors, VSCode measures, and no packet may assume a browser exists in the lane** — and the four things every milestone deploy must carry. States that a milestone is accepted by the founder looking at one screen, not by a suite, on the evidence that every real defect in this arc was found by a person looking. | masterpod (Strategy & Capital) |
