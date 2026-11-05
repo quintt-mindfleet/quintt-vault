@@ -3,7 +3,7 @@ title: "RUNBOOK-FE-M1 — shell fix to production, from VSCode"
 type: runbook
 doc_kind: deployment-runbook
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Founder
 agent_scope: internal-exclude
@@ -197,8 +197,50 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 ---
 
+---
+
+## RESULT — READING 1 CONFIRMED, BUILD `r17` CLEAN, DEPLOY NOT YET AUTHORISED
+
+### The number came back at exactly the prediction
+
+| Route | 1440 | 900 |
+|---|---|---|
+| `/dashboard` | **272px** | **0px** |
+| `/programmes` | **272px** | **0px** |
+| `/account/billing` | **272px** | **0px** |
+
+**`17rem` at a 16px root is 272px.** **Three routes, two widths, six readings, no deviation.** **The mechanism `BUILD-FE-028` stated as arithmetic is the mechanism.** **That is the first time in this arc a predicted defect number has been confirmed rather than asserted — and it was confirmed by a person with a console, in under a minute, after a lane with a full toolchain failed to produce it.**
+
+### The build
+
+**`r17` built from `4ad15aa` — the PR #24 merge, so the `SKIPPED PENDING CI` header is in the image.** **Image `999463d25ee6`.** **BuildKit, manifest list `999463d2…`, `linux/arm64`.** **`r16` still tagged; `r13`–`r15` also present.** **Rollback exists.**
+
+**Two things in the build output worth recording:**
+
+**1. The `w-full` grep matched one line, at 173 — the `<main>`.** **This is the check that proves the fix landed once and only once.** **Had it matched the container div as well, the image would have been wrong in a way no page would obviously reveal.**
+
+**2. `SecretsUsedInArgOrEnv: ARG "VITE_SUPABASE_ANON_KEY"`.** **The Supabase anon key is passed as a build argument, so it is baked into the image and visible in image history.** **This is not a credential leak — an anon key is designed to be shipped to the browser, and it already is.** **But it is worth a line in the record, because the pattern "build arg holding a key" is exactly the pattern that becomes a leak the day someone passes a service-role key the same way.** **No action now.**
+
+### An image-size discrepancy that is not one
+
+**`r17` reports 180MB; `r15` and `r16` report 843–844MB.** **That difference looks alarming and is not.**
+
+**`r13` and `r14` also report 180MB.** **Those are the two known-good deploys that served production before `r15`.** **So `r17`'s shape matches the known-good shape, and `r15`/`r16` are the outliers — most plausibly a builder difference rather than a missing layer.** **`r17` was built with BuildKit, as its manifest-list output shows.**
+
+**Noted rather than investigated: the deploy itself will prove it.** **A missing layer would fail visibly at `/build.json` or at first paint, not silently.**
+
+### Why the deploy is still not authorised
+
+**Two gates remain, and both are one line of output:**
+
+1. **The deploy must reuse the exact mechanism that took `r16` live**, and the rollback target must be written down **before** the container moves — not reconstructed after.
+2. **The after-reading is the founder's**, not an agent's: **`0px` at three routes, plus one sideways drag where nothing moves.**
+
+**The build is done. The judgement is not.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **Reading 1 confirmed: 272px at 1440 on three routes, 0px at 900** — the predicted mechanism, measured by a person with a console after a lane with a full toolchain could not produce it. **`r17` built from `4ad15aa` as image `999463d25ee6`, arm64, `r16` still tagged.** Records that the `w-full` grep matching only line 173 is the proof the fix landed once, and that `VITE_SUPABASE_ANON_KEY` arriving as a build ARG is correct for an anon key but is the pattern to watch. Records that `r17` at 180MB matching `r13`/`r14` makes `r15`/`r16` the outliers, not the reference. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial runbook. Written because `BUILD-FE-028` shipped a one-line change that was never measured, after Arena was asked to open a browser it could not install. **Two readings, taken from a console on the live site, before and after one deploy** — with explicit stop conditions for each unexpected value, the build arguments that make `/build.json` prove the deploy, the rollback target recorded before the container moves, and the offender-finder for the case where the number does not fall to zero. | masterpod (Strategy & Capital) |
