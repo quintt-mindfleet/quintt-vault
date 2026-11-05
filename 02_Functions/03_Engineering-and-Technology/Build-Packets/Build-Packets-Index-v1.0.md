@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.74
+version: v1.75
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -43,6 +43,7 @@ related:
   - "[[BUILD-FE-028-app-shell-geometry-v1.0]]"
   - "[[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]"
   - "[[Design-Milestone-Cadence-v1.0]]"
+  - "[[RUNBOOK-FE-M1-shell-fix-to-production-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -61,7 +62,8 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
-| `BUILD-FE-028` | academy-frontend | 5 | **One property removed; the measurement never ran** — every result `PREDICTED`, nothing pushed. **Baseline needs one console line against live `r16`, not a browser download.** |
+| `BUILD-FE-028` | academy-frontend | 5 | **Merged as `0022804`; never measured, never deployed.** The one-line `w-full` removal is exact. |
+| `RUNBOOK-FE-M1` | academy-frontend | — | **The two console readings and one deploy that finish it.** Run from VSCode, not Arena. **Four numbers in, four numbers out.** |
 | `AUDIT-FE-002` | academy-frontend | 13 | **RAN 5 NOV at `1e5c1d1`.** Verdict: **colour is disciplined, geometry is absent** — 16 hex literals against 173 arbitrary widths. Not a rebuild. Shell overlap is arithmetic: `w-full` + `lg:ml-[17rem]`. |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
@@ -142,6 +144,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.75 | 2026-11-05 | **`BUILD-FE-028` merged as `0022804` and still unmeasured**; `r16` is live, so nothing has changed on production. **Records why `w-full` correctly remains on `<main>` one level inside** — it is only a defect on the element that also carries the margin, so removing it would be a regression, and a future grep must not re-break it. **Adds `RUNBOOK-FE-M1`**: the baseline console reading on live `r16`, the build arguments that make `/build.json` prove the deploy, the rollback tag recorded before the container moves, the after reading, and an offender-finder for the case where the number does not fall to zero. **Written because Arena cannot open a browser and the authoring lane should stop pretending otherwise.** | masterpod (Strategy & Capital) |
 | v1.74 | 2026-11-05 | **`Design-Milestone-Cadence` recorded: the frontend design ships as seven deploys, not one restyle.** Each milestone carries its own rollback tag, a `/build.json` SHA check, a baseline diff, and **one screen for the founder to look at**. **Records the tooling split `BUILD-FE-028` forced**: Arena authors and reads code, **VSCode builds, deploys and measures**, CI runs Playwright from a cache — **and no packet may assume a browser exists in the authoring lane.** Order is frame → colour → geometry → reference screen → remaining screens → dark, **because a restyle judged in a broken frame judges the frame.** | masterpod (Strategy & Capital) |
 | v1.73 | 2026-11-05 | **`BUILD-FE-028` result: the change was made, the measurement was not.** Playwright browsers could not download in that sandbox, so every result is `PREDICTED` and a plausible one-line fix sits unverified — **the packet named exactly this failure mode and then accepted it**. **Records that an unrun test is not a guard**, that **`VITE_API_BASE_URL` failing the build is the B.3 guard working** and must never be "fixed", and that **`'process' not found` means the sandbox installed from `npm` rather than the lockfile**, so its typecheck describes the sandbox. **And records the baseline that needed no browser at all: one console line against the live `r16` deploy.** | masterpod (Strategy & Capital) |
 | v1.72 | 2026-11-05 | **Design direction recorded and the shell fix written.** Four rulings: two themes over one geometry with Daylight first; **authenticated app only, marketing excluded**; **gold demoted to credentials while violet and green carry action**, with the contrast arithmetic that forces green into an "advancing" role instead of a secondary button; Bricolage Grotesque over paid Goga. **`BUILD-FE-028` opens with a prediction that can fail**: if the overflow is not ≈272px at desktop widths, the diagnosis is wrong and no code is changed. **It refuses to restructure the sidebar into flex in this packet and says why** — that moves the scroll container and would silently affect sticky headers, the FAB and scroll restoration. | masterpod (Strategy & Capital) |
