@@ -3,7 +3,7 @@ title: "BUILD-FE-031 — The favicon, and the brand asset it is derived from"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.2
+version: v1.4
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -260,10 +260,21 @@ docker run --rm --entrypoint sh local/academy-frontend:<tag> -c \
 
 **`https://learn.quintt.co.in` in a fresh profile, in both tab-bar colours.** **The lane described an image; a description of an image is not an image.** **This remains the only instrument, and it is still outstanding.**
 
+### Favicon regeneration on `#111827` — results and decisions
+
+**Regenerated on the new `--ink` `#111827`.** **Every output is opaque RGB with the ground exactly `#111827`, the mark centred with zero offset. The maskable mark stays inside the 80% safe circle.** **Deleted: `favicon-16x16.png`, `favicon-32x32.png`, `brand/logo-source.jpg`. Kept: `brand/logo-source.png`, unchanged. Hex grep: 0.**
+
+**The old icon was not centred.** **Its mark sat about 68px above the middle of the 512 canvas. BUILD-FE-031 said "centred" — that was wrong. The new set is centred.**
+
+**The favicon mark is violet, not gold.** **BUILD-FE-031 v1.0 said "gold on the logo and wordmark is the one place gold is permitted" and "do not recolour the mark violet to match the palette." But the official logo (`logo-source.png`) has a purple mark. The favicon should match the official logo — a gold favicon in the browser tab signals "credential," which is wrong for an identity mark. The favicon is violet (`#862fe7`), matching the official logo's purple mark. This overrules BUILD-FE-031 v1.0's "gold keeps permitted" ruling.**
+
+**`__root.tsx` does not reference `favicon-16x16.png`.** **The only references were in `BUILD-FE-031-results.md`, which is documentation. `__root.tsx` is unchanged.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-11-05 | **Favicon regenerated on `#111827` and the mark is violet, not gold.** **BUILD-FE-031 v1.0 said "gold on the logo and wordmark is the one place gold is permitted" — but the official logo (`logo-source.png`) has a purple mark. The favicon should match the official logo. A gold favicon in the browser tab signals "credential," which is wrong for an identity mark.** **Also corrects: the old icon was not centred (mark sat 68px above centre on the 512 canvas); `__root.tsx` does not reference `favicon-16x16.png` (only documentation did); `brand/logo-source.jpg` is deleted.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **Corrects the build-output check: the path is `/app/dist/client/`, not `/app/build/client/`** — the build output is `dist/`, and this app is SSR-rendered, so there is no static `index.html` to grep. **The favicon files are confirmed by `ls` inside the image and by `curl` against the served document, the same way the font proof works.** The wrong path would have printed nothing and read as \"the files did not reach the image\" when they did. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **Corrects the previous review's central claim: `#2B2E33` is the current `--ink`, not an invented colour** — the lane derived the ground from the palette as it actually exists and was right to. **The reviewer had not grepped the token file and reasoned from the design target as though it were the present — absence inferred from not having looked, the same error as reading `(no output)` as `key absent`.** The correction survives on a better ground: **`#2B2E33` is the outgoing ink, so the icon must be regenerated in the same wave as `r19`, or the product spends a week with an icon a shade darker than its own interface.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Delivered as PR #26 / `bdd3c7a` and reviewed.** The step-1 judgement was made correctly: the mark alone, wordmark excluded because six letters cannot survive sixteen pixels, gold preserved. **Three corrections: the ground `#2B2E33` is an invented fifth ink and `--ink #111827` is both governed and 8.25:1 instead of 6.34:1; `favicon-16x16-preview.png` is a working file committed into a published directory; and dereferencing the old `favicon-16x16.png`/`favicon-32x32.png` is not deleting them.** Records that two source files were committed with equal standing and no statement of which is authoritative, and that **the PR merged before the `16px` look was recorded — for asset changes the merge is the deploy, so that look is the last chance and not the confirmation.** | masterpod (Strategy & Capital) |
