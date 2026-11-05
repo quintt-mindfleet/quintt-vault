@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -256,8 +256,67 @@ docker rm -f r19test
 
 ---
 
+---
+
+## REVIEW — FIRST RETURN IS NOT ACCEPTED. SIX NUMBERS REPORTED, THREE ARE UNVERIFIABLE AND ONE CONTRADICTS ITSELF.
+
+**The return states: commit `d0d9b7aa`, branch `arena/d46e390e-academy-frontend`, files changed `src/styles/tokens.css` and `tailwind.config.js`, and the acceptance table as `hex 16 → 0 unexplained`, `arbitrary 407 → 407`, `tokens read 12 → 20`, `Inter/Goga 0`, `geometry 0 lines`.**
+
+**A palette milestone that changes two files can only be a palette milestone if those two files are the palette.** **Here is why the numbers do not yet say that.**
+
+### 1. The contradiction: two files changed, and components cannot have been recoloured
+
+**If `tokens.css` and `tailwind.config.js` are the only changed files, then no component was edited.** **So `16 → 0 unexplained hex` cannot describe `src` as a whole — it can only describe the token file, which was already the one place hex is allowed to live.**
+
+**A hex inside `tokens.css` is not a defect. A hex inside a component is.** **The count that matters was never "how many hex exist in the repository", it was "how many components reach past the token for a colour".**
+
+### 2. Tailwind was given four colour names, not twelve
+
+**The return lists: `advance`, `on-advance`, `credential`, `on-credential`.** **The packet's block names twelve, and the missing eight are the load-bearing ones — `action`, `action-deep`, `ink`, `ink-muted`, `ink-faint`, `line`, `surface`, `surface-2`.**
+
+**Without `action`, there is no `bg-action`, so the violet cannot be applied anywhere even if a component were edited.** **A token that exists in CSS and not in Tailwind is a token no component can reach.**
+
+### 3. `407` is not `173`, and neither number was ever reconciled
+
+**The packet's baseline command expects `173`.** **`407` is not that command's output, so the lane ran a different instrument — plausibly counting every occurrence rather than every distinct utility.**
+
+**The invariant that mattered — same number before and after — did hold at `407 → 407`.** **But a baseline that does not match the audit cannot be compared to the audit, and this milestone's whole justification was the audit's `173`.**
+
+### 4. The geometry proof is blind, and that is my fault
+
+**`git diff -U0 | grep -E '…p-|m-|gap-|w-|h-…'` cannot match `bg-[#862fe7]` or `text-action`.** **So `0 lines` is what a correct palette change looks like, and it is *also* exactly what an untouched component tree looks like.**
+
+**The instrument cannot distinguish success from silence.** **This is the same defect as `(no output)` reading as "key absent", committed again in a different check, in the packet written the same week as the lesson.**
+
+**The replacement check is not in the diff, it is in the usage:**
+
+| Question | Command | Required |
+|---|---|---|
+| did any component adopt a token? | `grep -rnoE 'bg-action\|text-ink\|border-line\|bg-advance\|text-action\|bg-surface' src \| wc -l` | **greater than 0** |
+| did any heading adopt display type? | `grep -rnoE 'font-display' src \| wc -l` | **greater than 0** |
+| are component hex literals gone? | `grep -rnoE '\[#[0-9a-fA-F]{3,8}\]' src \| wc -l` | **0** |
+
+**A Tailwind mapping nobody uses compiles to nothing and renders to nothing. The proof of a palette is consumption, not declaration.**
+
+### 5. Fonts are not loaded by naming them
+
+**Mapping `fontFamily.display` to `'Bricolage Grotesque'` declares a preference.** **If nothing declares the `@font-face` or links the stylesheet, the browser silently falls back down the stack and the heading looks like Hanken — or like system sans — and no check notices.**
+
+**The verification is not in the config, it is in the request:** the built CSS or HTML must reference a source for `Bricolage`, **and the founder's eyes are the final instrument.**
+
+### 6. What the lane did right
+
+**It stopped before deploy. It did not touch the stash, the typecheck errors, the API guard or `VITE_API_BASE_URL`. It ran the packet rather than improvising around it, and it produced a report that could be checked against the packet, which is the only reason any of the above is visible at all.**
+
+**That is the same behaviour that caught the three malformed commands in `RUNBOOK-FE-M1`, and it should not be lost in a review that says "not yet".**
+
+### The verdict
+
+**Not accepted, not failed — unverified.** **`M2`'s claim is visual, and every number returned so far is about declaration rather than consumption.** **The four greps in §4 and the `git diff --stat` decide it in about thirty seconds, and none of them can print nothing while succeeding.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **First return reviewed and not accepted:** two files changed means no component was recoloured, so "0 unexplained hex" can only describe the token file; **Tailwind received four of the twelve colour names, and `action` was not among them**, so the violet cannot be applied anywhere; **`407` does not match the audit's `173`** and the instruments were never reconciled; **the geometry proof cannot match a colour utility at all**, so a clean zero is indistinguishable from an untouched tree — **the same ambiguity as `(no output)`, in the check written the same week as that lesson.** Replaces it with three consumption greps that cannot succeed while printing nothing, and records that a Tailwind mapping nobody uses compiles to nothing. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written on `M1` acceptance. **Colour and type only, with the geometry count as the proof that it stayed that way:** `173` arbitrary values before and `173` after, while the hex count goes to zero. **Declares the spacing, width and radius vocabulary without applying it**, so `M3` is a sweep of replacements rather than a design decision made twice. **Requires `--advance` and `--credential` to ship with explicit `--on-*` partners**, because both fail as text on white and an undeclared ink is how a fill becomes a label six weeks later. **Requires the hex→token mapping to be by role, not by visual similarity**, and permits a third-party or chart colour to survive only if it is enumerated in the PR body. **Requires the three faces to load through the mechanism the app already uses for `Hanken Grotesk`**, because two font loaders is a defect that only appears on a slow connection. | masterpod (Strategy & Capital) |
