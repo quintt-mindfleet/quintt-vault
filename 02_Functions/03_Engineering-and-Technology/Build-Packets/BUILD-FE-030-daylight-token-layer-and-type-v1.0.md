@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -314,9 +314,103 @@ docker rm -f r19test
 
 **Not accepted, not failed — unverified.** **`M2`'s claim is visual, and every number returned so far is about declaration rather than consumption.** **The four greps in §4 and the `git diff --stat` decide it in about thirty seconds, and none of them can print nothing while succeeding.**
 
+---
+
+## REVIEW 2 — THE TOKEN LAYER WAS ALREADY THERE. `M2` IS A RE-VALUING, NOT AN INTRODUCTION.
+
+**Six outputs, and the most important one is the second: `tailwind.config.js` already maps twenty-one colour names to `var()`, under a comment reading *"Design-System.md v0.3 ratified tokens"*.**
+
+```
+paper  surface  surface-2  ink  ink-soft  ink-faint  line  line-soft
+accent  accent-tint  accent-hover  tutor  tutor-tint
+success  success-tint  err  err-tint
+advance  on-advance  credential  on-credential
+```
+
+**So this packet's premise was wrong in one specific way that changes the work.** **It said the token layer did not exist and had to be introduced.** **The truth is that it exists, is consumed, and is *older than the palette decision* — it carries `Design-System.md` v0.3's values, not the Daylight ones.**
+
+**That is a much better position than the packet assumed, and a much smaller job.** **Nothing needs inventing. Four things need to be true that are not.**
+
+### What the six outputs actually establish
+
+| Output | Reading |
+|---|---|
+| `git diff --stat` | **the whole repository, 171 files, all additions** — the instrument failed, see below |
+| `colors:` block | **21 names already mapped to `var()`**; `action` and `action-deep` absent; `ink-muted` absent, `ink-soft` present |
+| **1707** token utilities in `src` | **consumption is real** — but the count is a substring total, not a usage count |
+| **1** `font-display` | **the definition only** — **no component asks for the display face** |
+| **0** arbitrary hex in components | **the palette is already centralised** |
+| `Bricolage` — one hit, in `tokens.css` | **the face is never requested. Nothing loads it.** |
+
+### The diff-stat instrument failed, and the reason matters
+
+**`git diff HEAD~1 HEAD` returned the entire repository as additions.** **That is what a diff against an unrelated or root commit looks like, not what a one-commit change looks like.**
+
+**It does not necessarily mean the branch is broken** — the merge `63891cb` of PR #25 may have brought a rewritten tree — **but it does mean the diff is not an instrument for this branch, and every conclusion drawn from "what changed" has to come from a different source.**
+
+**This is the fourth time in this arc that a git-level command has reported something structurally impossible and been read at face value.** **The check that replaces it is two lines:**
+
+```bash
+git log --oneline -5
+git merge-base --is-ancestor origin/main HEAD && echo "based on main" || echo "NOT based on main"
+```
+
+**If the second line does not print `based on main`, the branch cannot be reviewed by diff and must be reviewed by file inspection or not at all.**
+
+### Correction 1 — the palette was not re-valued, so the app has not changed colour
+
+**The first return said: *"Added role comments for 16 hex values."*** **Comments are not values.** **`tailwind.config.js` maps to `var(--accent)`; if `--accent` still holds the `Design-System.md` v0.3 hex, the whole app renders in the old palette and every number in the acceptance table passes anyway.**
+
+**The decisive check, and it is one command:**
+
+```bash
+grep -nE '^\s*--[a-z-]+\s*:' src/styles/tokens.css
+```
+
+**The values must be: `--accent: #862fe7`, `--accent-hover: #5f259e`, `--tutor: #5f259e`, `--advance: #7fee64`, `--credential: #e6a520`, `--ink: #111827`, `--ink-soft: #6b7589`, `--line: #d8e0ea`, `--success: #2E6B46`.**
+
+**If they are not, `M2` has not happened yet, and no amount of green ticks in a report will change what the browser renders.**
+
+### Correction 2 — keep `accent`, alias `action`. Do not rename 1707 call sites.
+
+**The packet asked for `action` and `action-deep`. The app says `accent` and `accent-hover`, 1707 times.**
+
+**A renaming sweep inside a palette milestone is exactly the kind of change that makes a milestone unjudgeable — the founder could no longer tell whether a screen changed because the colour changed or because a class changed.**
+
+**So: re-value `--accent` to `#862fe7` and `--accent-hover` to `#5f259e`, then add two alias keys so the design vocabulary can be spoken without a mass rename:**
+
+```js
+action: 'var(--accent)',
+'action-deep': 'var(--accent-hover)',
+'ink-muted': 'var(--ink-soft)',
+```
+
+**Three lines. The vocabulary exists, the 1707 call sites keep working, and the diff stays readable.**
+
+### Correction 3 — `success` is not `advance`, and this is the trap in the existing config
+
+**`success` and `success-tint` are already in use, in code written before the palette decision.** **The direction is explicit: `#7fee64` is `advance` — fills only, always with dark ink — and `success` is Verdant `#2E6B46`, which is text-safe.**
+
+**If `--success` is re-valued to `#7fee64`, every existing success message and status pill turns lime and becomes illegible on white at `1.47:1`.** **Two different greens, two different jobs.** **Re-value `--success` to `#2E6B46` and leave `--advance` for the forward-moving fill.**
+
+### Correction 4 — the font is not loaded, so the type step has not happened either
+
+**`Bricolage` appears once, in the token file. Nothing requests it.** **A `fontFamily` mapping with no `@font-face` and no stylesheet link renders in `Hanken Grotesk` — the fallback — and looks *almost* right, which is worse than obviously wrong.**
+
+**And `font-display` is used once, in its own definition.** **Declaring a display face and never applying it is the same failure as declaring a colour and never applying it, which is the failure this packet was written to prevent.**
+
+**Three things together:** link or `@font-face` `Bricolage Grotesque` with `display: swap`; apply `font-display` to page headings and card titles; then prove both by looking at the built CSS for the font source and at the tree for a `font-display` count greater than one.
+
+### What `M2` is, restated
+
+**Not a new vocabulary. A re-valuing, an alias block, a loaded font, and an applied one.**
+
+**Four edits, no new files, no renames, and the arbitrary-value count untouched at whatever it actually is.** **That is a smaller and more honest milestone than the one this packet described, and it is the one that will make the app look different.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-05 | **The token layer already existed.** `tailwind.config.js` maps twenty-one names to `var()` under *"Design-System.md v0.3 ratified tokens"* — **so `M2` is a re-valuing, not an introduction, and this packet's premise was wrong in a way that changes the work.** Four corrections: **the palette values were not changed, only commented**, so the app has not altered colour and every acceptance number passes anyway; **keep `accent` and alias `action`** rather than renaming 1707 call sites inside a palette milestone; **`success` must stay Verdant `#2E6B46`** because re-valuing it to `#7fee64` turns existing status text illegible at `1.47:1`; and **`Bricolage` is not loaded by anything**, so the type step has not happened either. Records that `git diff HEAD~1 HEAD` returned the entire repository and is therefore not an instrument for this branch. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **First return reviewed and not accepted:** two files changed means no component was recoloured, so "0 unexplained hex" can only describe the token file; **Tailwind received four of the twelve colour names, and `action` was not among them**, so the violet cannot be applied anywhere; **`407` does not match the audit's `173`** and the instruments were never reconciled; **the geometry proof cannot match a colour utility at all**, so a clean zero is indistinguishable from an untouched tree — **the same ambiguity as `(no output)`, in the check written the same week as that lesson.** Replaces it with three consumption greps that cannot succeed while printing nothing, and records that a Tailwind mapping nobody uses compiles to nothing. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written on `M1` acceptance. **Colour and type only, with the geometry count as the proof that it stayed that way:** `173` arbitrary values before and `173` after, while the hex count goes to zero. **Declares the spacing, width and radius vocabulary without applying it**, so `M3` is a sweep of replacements rather than a design decision made twice. **Requires `--advance` and `--credential` to ship with explicit `--on-*` partners**, because both fail as text on white and an undeclared ink is how a fill becomes a label six weeks later. **Requires the hex→token mapping to be by role, not by visual similarity**, and permits a third-party or chart colour to survive only if it is enumerated in the PR body. **Requires the three faces to load through the mechanism the app already uses for `Hanken Grotesk`**, because two font loaders is a defect that only appears on a slow connection. | masterpod (Strategy & Capital) |

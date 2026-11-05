@@ -3,7 +3,7 @@ title: "BUILD-FE-031 — The favicon, and the brand asset it is derived from"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -169,8 +169,60 @@ docker run --rm --entrypoint sh local/academy-frontend:<tag> -c \
 
 ---
 
+---
+
+## REVIEW — THE SHAPE IS RIGHT. THREE THINGS TO FIX, AND ONE OF THEM SHIPPED.
+
+**Delivered and merged as PR #26 / `bdd3c7a`: mark alone, wordmark excluded, gold preserved, six derived sizes, `logo-source.png` and `.jpg` committed beside them, `__root.tsx` updated globally, old references removed.**
+
+**That is the packet followed. The judgement in step 1 was made correctly and the reasoning was the packet's: a horizontal lockup cannot survive `16px`, and the wordmark was excluded for that reason rather than left out by accident.**
+
+### Correction 1 — the ground is an invented colour, and a governed one is better
+
+**`#2B2E33`, described as "Platinum-Mist-dark" and justified as *"matches the identity's primary text ink".***
+
+**It does not. `--ink` is `#111827`.** **`#2B2E33` appears in no token file, no `Design-System.md`, and no design direction.** **It is a fifth ink, introduced by an icon.**
+
+**And the governed colour is measurably better for the job:**
+
+| Ground | Gold `#e6a520` contrast |
+|---|---|
+| **`#2B2E33` (invented)** | **6.34:1** |
+| **`#111827` (`--ink`)** | **8.25:1** |
+
+**Use `--ink`.** **The favicon then matches the app's darkest surface and the mark gets a third more contrast, and no new colour enters the system through a 16-pixel door.**
+
+**This is not a rejection of the look.** **Gold on near-black was the right instinct; the wrong part was picking the near-black by hand when the system already has one.**
+
+### Correction 2 — a preview artefact is shipping to production
+
+**`public/favicon-16x16-preview.png` is in `public/`, so it is served at `https://learn.quintt.co.in/favicon-16x16-preview.png` and copied into every image.**
+
+**It is a working file.** **Delete it and regenerate previews outside `public/` — the check is *"look at the 16px render"*, not *"commit the 16px render".*** **`public/` is a published directory, not a scratch directory.**
+
+### Correction 3 — dereferencing is not deleting
+
+**The report says the old `favicon-16x16.png` and `favicon-32x32.png` references were removed.** **It does not say the files were.** **If they are still in `public/`, they are live routes that a grep for `favicon` will keep finding, and the next person will not know which generation is current.**
+
+**Delete both files. Confirm with `ls -la public/`.**
+
+### And one about the source pair
+
+**`logo-source.png` (1,251,087 bytes) and `logo-source.jpg` (73,141 bytes) are both committed with no statement of which is authoritative.** **A JPEG of a logo is a screenshot of one; a PNG at 1.2MB is the thing to derive from.**
+
+**Keep the PNG, delete the JPG, and say in the commit that the PNG is the source of record.** **Two sources with equal standing is how the third favicon gets made from the wrong one.**
+
+### Process — it merged before the 16px look was recorded
+
+**The packet's own acceptance is *"the founder sees the mark in a fresh tab and it is legible at 16px in both tab-bar colours. It is the only defect a favicon has."*** **PR #26 was merged, so that look now happens against production rather than against a branch.**
+
+**The risk here is genuinely low — this is the one change in the arc that cannot break a page — so this is a rule worth stating and not a complaint.** **For asset changes the merge *is* the deploy, which means the 16px render is the last chance, and it should be looked at before the merge rather than after.**
+
+**And it has not been looked at by a person yet.** **The lane generated a preview and described it; a description of an image is not an image.** **A fresh profile is still the only instrument.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **Delivered as PR #26 / `bdd3c7a` and reviewed.** The step-1 judgement was made correctly: the mark alone, wordmark excluded because six letters cannot survive sixteen pixels, gold preserved. **Three corrections: the ground `#2B2E33` is an invented fifth ink and `--ink #111827` is both governed and 8.25:1 instead of 6.34:1; `favicon-16x16-preview.png` is a working file committed into a published directory; and dereferencing the old `favicon-16x16.png`/`favicon-32x32.png` is not deleting them.** Records that two source files were committed with equal standing and no statement of which is authoritative, and that **the PR merged before the `16px` look was recorded — for asset changes the merge is the deploy, so that look is the last chance and not the confirmation.** | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written on the founder's request to add the official logo as a favicon. **Establishes that a favicon is a repository file that ships in the image, not an upload — a file placed on the host is deleted by the next recreate and the browser cache hides it for weeks.** The one design judgement is isolated: **a horizontal lockup cannot survive `16px`, so the favicon is the mark alone, and if no mark exists the packet stops rather than cropping a wordmark.** Requires the source asset to be committed beside the derived sizes, `apple-touch-icon` to be opaque, a maskable variant with an 80% safe zone, a `16px` render that a person looks at, and a check that the files reached the built output — **because files in `public/` that did not reach the image produce the most confusing state available: the new SHA in `/build.json` and the old icon in the tab.** Restates that the logo keeps gold, because the palette's gold restriction governs actions and credentials, not the identity. | masterpod (Strategy & Capital) |
