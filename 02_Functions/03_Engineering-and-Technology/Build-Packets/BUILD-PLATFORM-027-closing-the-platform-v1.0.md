@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.0
+version: v2.1
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -361,6 +361,55 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 **This is the fourth false signal in this workstream** — after the top-level tenant claim, the headless dashboard check, and the two-prices expectation. **All four were checks that looked more thorough than they were.** **The pattern is worth naming because the next check will feel equally responsible at the moment it is written.**
 
+## PART B.5 — THE `r15` ROLLBACK WAS TRIGGERED BY CHECKS THAT WERE NEVER BASELINED
+
+**`r15` built, stamped its own SHA, contained `api.quintt.co.in`, and then failed four smoke checks and was rolled back.**
+
+| Check | Result | Actually a failure? |
+|---|---|---|
+| `/build.json` | **200**, `d69b4f9` | **pass — the artifact is the code** |
+| `/` | **307** | **unknown — an app's own redirect, and curl without `-L` reports it as a status** |
+| `/programmes` | **200**, no price text in raw body | **unknown — never measured on `r14`** |
+| `/pricing` | **200**, no price text in raw body | **unknown — never measured on `r14`** |
+| `/login` | **404** | **unknown — I invented that path** |
+
+**Zero of the four failures is proven.** **Every one of them is a check whose expected value I wrote from memory, against a baseline I never captured.**
+
+### B.5.1 — This violated a rule already written down
+
+**The standing constraint in this workstream is explicit: *do not roll back on a check the baseline also fails.***
+
+**I wrote the gate in `PART B.4`'s pattern and then checked it against nothing.** **`r14` was verified by the founder *in a browser* — three routes, three prices, zero `GST`.** **It was never verified by `curl`.** **So `/` returning 307 on `r14` is entirely likely and I have no idea either way.**
+
+**A 307 from `/` is what a signed-out visitor is *supposed* to get from a dashboard-first app.** **`/login` returning 404 is what a wrong path returns.** **Both were predictable, and both were predicted wrong by the checklist rather than by the code.**
+
+### B.5.2 — The three signals that the artifact was sound
+
+**These are stronger than the four that failed, and they were available before the rollback:**
+
+1. **`/build.json` returned the exact commit that was built** — the `VITE_GIT_SHA` stamp worked, which is the defect `PART B.3` closed.
+2. **The client bundle contained `api.quintt.co.in`** — the build-arg reached the artifact, which is the defect `PART B.2` closed.
+3. **`/programmes` and `/pricing` both returned 200** — the routes exist and resolve.
+
+**The rollback discarded a build that had done the two things the previous two parts of this packet were written to fix.**
+
+### B.5.3 — Why prices missing from raw HTML proves nothing
+
+**`r14`'s prices were confirmed by a human looking at a rendered page.** **Whether they appear in the server-rendered shell depends on whether the catalogue is fetched at render time or after hydration — and nobody has ever measured that.**
+
+**So "no price text in the raw body" is a statement about the rendering strategy, not about the price.** **It is the `gstatic` mistake again in a new costume: a check whose result depends on something other than what it claims to test.**
+
+### B.5.4 — The method that should have been used, and now must be
+
+**Baseline first, deploy second, diff third.**
+
+1. **Capture the live `r14` responses** to the exact URLs the gate will use — status codes, with and without `-L`, and the redirect `Location` header.
+2. **Record `/login`'s actual path** by finding it in the router, not by guessing it.
+3. **Deploy `r15`.**
+4. **Diff against the baseline.** **Only a *difference* is a failure.** **A check that fails on both is not a regression — it is a wrong expectation, and it was always wrong.**
+
+**Seventh false signal in this workstream, and the second consecutive one that was self-inflicted rather than environmental.** **The pattern is now unmistakable: I keep writing checks that measure my memory of the system instead of the system.**
+
 ## PART C — Onboarding v2, and the version bump that rides with it
 
 ### C.1 — Why the two cannot be separated
@@ -683,7 +732,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v2.0: steps 1, 2 and 5 are closed, and step 3 is closed on both halves bar its frontend deploy — persistence is proven. Step 4 is not started.**
+**Status at v2.1: steps 1, 2 and 5 are closed. Step 3 is closed in code and proven in data, but its frontend deploy was rolled back on unbaselined checks — `r14` is live. Step 4 is not started.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
