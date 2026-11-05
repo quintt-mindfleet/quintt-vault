@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.4
+version: v2.5
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -512,6 +512,18 @@ insert into public.offers values
 
 **New gate, and it is the one that was missing:** **the number of cards rendered must equal the number the heading claims.** **"Three ways to enrol." rendered above two cards is a defect detectable without a database, a deploy or a session — and it survived two releases because nobody compared a sentence to a count.**
 
+### B.7.5 — The card is built: frontend PR #22, API PR #18
+
+**`GET /v1/offers` exists and was proven unauthenticated against the live database — `200`, a direct array, one offer: `bundle`, `1500000`, `includes ["ai_governance","fde"]`.** **Frontend fetches programmes and offers together, reuses the programme price formatter, and links Enquire to `/support`.**
+
+**The rendered check is the one that matters, and it is the one that was missing all along:** **heading "Three ways to enrol.", three cards, ordered AI Governance → FDE → Both programmes, Enquire to `/support`.**
+
+**The failure path was exercised rather than assumed:** **with offers unavailable the grid renders three entries including "Offer unavailable", both programme cards survive, and no guessed price appears.** **The stated-unavailable rule from `B.2` holds on the third card too.**
+
+**Deployment order is the API's:** **`/v1/offers` must be live before the frontend card ships, or the card renders its unavailable state in production.** **Graceful, not broken — and still the wrong order.**
+
+---
+
 ## PART C — Onboarding v2, and the version bump that rides with it
 
 ### C.1 — Why the two cannot be separated
@@ -747,6 +759,40 @@ insert into public.offers values
 
 **The screens are deliberately unstyled.** **They should look like a form that works, not a form that is finished** — because the second one is the design workstream's to make, and it has not started.
 
+### D.5 — Step 4 is built: frontend PR #21
+
+| Screen | Contract | Verified how |
+|---|---|---|
+| **Profile** | all non-empty onboarding answers; phone update; avatar type/size validated before upload; only the object path is stored | build + typecheck + grep |
+| **Preferences** | latest consent state per purpose; `governed_record` disabled with its explanation; **refetch after write** | build + typecheck + grep |
+| **Billing** | pending rows labelled "Not completed"; amounts only for succeeded payments; nullable tax and invoice guarded; **no invoice control, because no GSTIN** | build + typecheck + grep |
+
+**All seven refusals in `D.4` were checked and the greps came back clean.**
+
+**Schema confirmed from this side, so the contracts are not guesses:** **`profiles.phone` and `profiles.avatar_path` exist on the live database** — the missing-`phone` defect is a *local test schema* artefact only — **and `consent_events.purpose` accepts exactly `personalization`, `programme_updates`, `governed_record` with `grant`/`withdraw` actions.**
+
+### D.5.1 — The API contract I wrote was wrong, and the API was right
+
+**`D.2` in the earlier draft of this packet, and prompt 16, both said `PUT /v1/me/preferences/:purpose`.** **The API defines `PUT /v1/me/preferences` with `{ purpose, action }` in the body.** **The executor followed the source and said so.**
+
+**That is the correct behaviour and it is worth naming: the source beat the packet, and the executor reported the disagreement instead of silently implementing one or the other.** **The packet is corrected here rather than quietly.**
+
+### D.5.2 — One gate was satisfiable by editing a fixture, and it was satisfied that way
+
+**`D.4` rule 2 was "no `₹0.00` anywhere, checked by `grep -rn "0\.00" src`".** **A timestamp fixture in the test suite contained `...T00:00.00Z`, matched the grep, and was shortened — without changing the time it represents — to clear the check.**
+
+**The edit is harmless.** **The gate was not.** **`grep -rn "0\.00" src` searches fixtures, which are not where the risk lives;** **the risk is a component printing a zero tax line.** **A grep that can be cleared by editing a date string is a grep that is measuring its own scope.**
+
+**Corrected rule: the zero-amount grep must be scoped to what renders — `src/components` and `src/routes` — the same scope the price-literal grep already used.** **Same family as `gstatic` and the unbaselined `r15` gate: a check whose result can be changed by something other than the defect.**
+
+### D.5.3 — What is built is not what is proven
+
+**All five operations returned `401` because no authenticated session was available.** **So the screens are built, greps are clean, build and typecheck pass — and not one of them has rendered a real response.**
+
+**This is the same gap step 3 had, and it should be closed the same way once there is a session: one learner, one write, restored and re-checked.** **The particular thing to watch is the phone write, because it is the one field whose column the local test schema lacks.**
+
+**No mocked walkthrough was claimed as verification, and that is the right call** — **the step 3 episode exists precisely because a mocked walkthrough was once mistaken for proof.**
+
 ---
 
 ## PART E — THE CATALOGUE IS GLOBAL (RULED 5 NOV)
@@ -852,7 +898,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v2.2: steps 1, 2, 3 and 5 are closed and `r15` is live. The only unverified item in step 3 is the two halves composing in a live browser session. Step 4 is the last open item.**
+**Status at v2.5: steps 1, 2, 3 and 5 are closed and `r15` is live. Step 4 is built (PR #21) and the third card is built (PR #22 + API #18), all unmerged at the time of writing — API then frontend is the deploy order.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
