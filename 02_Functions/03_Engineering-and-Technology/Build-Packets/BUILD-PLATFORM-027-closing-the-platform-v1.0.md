@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.1
+version: v2.2
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -410,6 +410,40 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 
 **Seventh false signal in this workstream, and the second consecutive one that was self-inflicted rather than environmental.** **The pattern is now unmistakable: I keep writing checks that measure my memory of the system instead of the system.**
 
+## PART B.6 — `r15` IS LIVE, AND THE BASELINE GATE WAS THE WHOLE FIX
+
+**The gate that worked is the one that compares, not the one that asserts.**
+
+| Path | `r14` baseline | `r15` post-deploy | Result |
+|---|---|---|---|
+| `/` | **307** → `/auth` | **307** → `/auth` | **SAME — pass** |
+| `/programmes` | 200 | 200 | **SAME — pass** |
+| `/pricing` | 200 | 200 | **SAME — pass** |
+| **`/auth`** | **200** | **200** | **SAME — pass** |
+| `/build.json` | 200, `540a1165…` | 200, **`d69b4f9…`** | **changed, as required** |
+
+**`/` was 307 all along.** **`/auth`, not `/login`, was the sign-in route all along** — defined in `src/routes/auth/route.tsx`, and found by reading the router rather than by guessing. **The previous rollback was triggered by two checks that a five-minute baseline would have refuted.**
+
+**With `-L`, `/` resolves to 200 through `/auth`:** **the redirect is the app working, not failing.**
+
+**Prices, verified the way they were verified the first time:** **the live API returned two rows at `1,000,000` and `1,500,000` minor units, and the `r15` browser rendered Rs 10,000 and Rs 15,000 on `/programmes` and ₹10,000 on `/pricing`.** **Rendered, in a browser. Not inferred from HTML.**
+
+**Rollback intact: `r14` `sha256:6f1720f6…`, `r13` `sha256:03bf9506…`.** **API still `r4`, Caddy untouched.**
+
+### B.6.1 — The onboarding gate: what is now live and what is still unproven
+
+**`r15` is live, so the version-2 gate is live.** **Every profile in the database is at version 1; the re-ask therefore begins the moment any completed learner signs in.**
+
+**What is proven:** the API accepts `version: 2` and returns `onboarding_required: false`, version 2, a later completion, preserved `onboarding_previous`, and a working admin re-trigger — **all measured against `r4` on a real profile.** **The frontend's gate predicate was tested four ways and submits through the same endpoint.**
+
+**What is not proven:** **the two halves composing in a browser, live.** **No authenticated session was available as the test learner, and the available QA logins do not match that profile.**
+
+**This is the right way to be stuck.** **The alternative — borrowing a real learner's session to complete a wizard on their behalf — would have proved the loop doesn't occur by changing someone's answers to find out.** **Declining it was correct, and it is the one place in this packet where "not verified" is genuinely better than the verification.**
+
+**The residual risk is narrow and named:** **if the frontend gate mis-evaluates, a learner can be sent to onboarding repeatedly.** **Both halves are individually proven, the failure mode is visible within one sign-in, and recovery is a single `UPDATE` on `onboarding_version` — but it is a loop, and loops are what `N-423` was written about.**
+
+**So: the first real learner to sign in after `r15` is the test.** **Someone should be watching, and it should be today.**
+
 ## PART C — Onboarding v2, and the version bump that rides with it
 
 ### C.1 — Why the two cannot be separated
@@ -732,7 +766,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v2.1: steps 1, 2 and 5 are closed. Step 3 is closed in code and proven in data, but its frontend deploy was rolled back on unbaselined checks — `r14` is live. Step 4 is not started.**
+**Status at v2.2: steps 1, 2, 3 and 5 are closed and `r15` is live. The only unverified item in step 3 is the two halves composing in a live browser session. Step 4 is the last open item.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
