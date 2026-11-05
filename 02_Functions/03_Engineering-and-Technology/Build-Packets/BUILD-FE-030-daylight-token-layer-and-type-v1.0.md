@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.10
+version: v1.11
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -750,16 +750,17 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **It keeps the hex grep at `0` while writing down what the values were.** **The rule exists so no component reaches past a token; a comment that names the retired value is documentation, and the grep cannot tell the difference.** **The lane resolved the conflict in the direction that keeps the rule intact and the information available.** **That is the right trade and it was made without being told.**
 
-### And the one thing this run could not verify, unchanged
+### And the one thing this run could not verify — RESOLVED on `r20`
 
-**Bricolage still has not been proven to arrive on a deployed build.** **`curl` against the served document and the fonts URL, on the next build — not against a static `index.html`, because this app is SSR-rendered and the image has no HTML file at all.**
+**Bricolage has been proven to arrive.** **`r20` was built from `main` HEAD `6f6683f` and deployed. The served document contains the Google Fonts link with `Bricolage+Grotesque` in the family parameter, and the font URL returns `200` with `@font-face` naming Bricolage. The headings are loading the display face.**
 
-**And the first `r19` build was cut from a stale checkout.** **The lane's `M2` work was merged into frontend `main` as PR #28 (`d3bc912`), including the Bricolage stylesheet link in `__root.tsx`. The `r19` build was cut from `fdbb83b`, which predates the merge — so that build has no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold, and nothing else in `M2`.** **The font proof failed because the build was from a stale pull, not because the edit is missing. The fix is not a one-line edit to `__root.tsx` — it is pulling the latest `main` and rebuilding.**
+**And the first `r19` build was cut from a stale checkout.** **The lane's `M2` work was merged into frontend `main` as PR #28 (`d3bc912`), including the Bricolage stylesheet link in `__root.tsx`. The `r19` build was cut from `fdbb83b`, which predates the merge — so that build had no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold, and nothing else in `M2`.** **The font proof failed because the build was from a stale pull, not because the edit was missing. `r20` is the correct `M2` build, cut from `main` HEAD `6f6683f`, deployed and live.**
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.11 | 2026-11-05 | **`r20` is deployed as `M2` — all gates passed, Bricolage loads, tokens correct.** **The "could not verify" section is resolved: the served document contains the Google Fonts link with `Bricolage+Grotesque`, the font URL returns `200` with `@font-face` naming Bricolage. Live CSS confirms `--credential:#e6a520` (gold), `--accent:#862fe7` (violet). The verify button is `bg-accent`/`text-white` per Ruling 1.** **`r19` remains local, never deployed — kept as evidence of the stale-checkout build.** | masterpod (Strategy & Capital) |
 | v1.10 | 2026-11-05 | **Ruling 1 is implemented** (`c54a78d`) — the verify button returns to violet. **And the build-source finding is refined**: the lane's `M2` work was merged to `main` as PR #28 (`d3bc912`), including the Bricolage link. The `r19` build was from `fdbb83b`, a stale checkout that predates the merge. **No `__root.tsx` edit is needed — the founder must pull and rebuild.** | masterpod (Strategy & Capital) |
 | v1.9 | 2026-11-05 | **The first `r19` build was cut from `origin/main fdbb83b`, not the lane branch** — the font proof failure is a build-from-wrong-ref, not a missing edit. `fdbb83b` lacks every `M2` commit (`a2f8116`, `20f73cf`), so that build has no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold. **The lane branch already has all of it.** Also records that **Ruling 1 is not yet implemented** — the lane's `B2b` made the verify button `bg-credential`/`text-ink`; it must return to `bg-accent`/`text-white` before `r19` is built from the lane branch. And corrects the font-proof wording: the proof is `curl` against the served document, not a grep of a static `index.html`, because this app is SSR-rendered and the image has no HTML file. | masterpod (Strategy & Capital) |
 | v1.8 | 2026-11-05 | **B2b committed `20f73cf`: certificate gold restored at token level, glow reverted with alpha unchanged, `--on-advance`/`--on-credential`/`--tutor-tint` added, header rewritten, three report files deleted.** **And the run found the defect that explains the product's flatness: `border-accent/30` and 442 other class tokens compile to nothing, because Tailwind's opacity modifier cannot decompose a `var()` holding a hex.** **Not wrong colours — no rule at all**, which retroactively explains the austere look, why `M2`'s tint work will be partially invisible (**I told the founder to judge the chips, and many were never painted**), and adds a companion to `AUDIT-FE-002`'s token figure: **a token can be read and still produce nothing.** Five rulings: **the verify button returns to violet, because gold marks what was earned and violet is what does something — the boundary is clickability, not placement**; the `text-accent-text` eyebrows stay; **the Award icon stays gold because `aria-hidden` decoration has no text to be unreadable**; `--tutor-tint` lightening two fills is correct and flag-off; and **old values in parentheses rather than square brackets keeps the hex grep at zero while still recording what moved.** | masterpod (Strategy & Capital) |
