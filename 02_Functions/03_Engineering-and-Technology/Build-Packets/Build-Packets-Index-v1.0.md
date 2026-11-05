@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.76
+version: v1.77
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -44,6 +44,7 @@ related:
   - "[[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]"
   - "[[Design-Milestone-Cadence-v1.0]]"
   - "[[RUNBOOK-FE-M1-shell-fix-to-production-v1.0]]"
+  - "[[BUILD-FE-029-build-guard-covers-every-variable-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -63,7 +64,8 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
 | `BUILD-FE-028` | academy-frontend | 5 | **Merged as `0022804`; never measured, never deployed.** The one-line `w-full` removal is exact. |
-| `RUNBOOK-FE-M1` | academy-frontend | — | **READING 1 CONFIRMED: 272px at 1440 on three routes, 0px at 900.** `r17` built (`999463d2`, `4ad15aa`), awaiting deploy authority. |
+| `RUNBOOK-FE-M1` | academy-frontend | — | **READING 1 CONFIRMED: 272px at 1440, 0px at 900.** **`r17` then 500'd on every route — two of four build args missing — and was rolled back to `r16`.** Rebuild is `r18`. |
+| `BUILD-FE-029` | academy-frontend | 4 | **The build guard must cover every `VITE_` variable the Dockerfile declares**, naming all missing ones, and shown failing twice before passing. **Written the hour `r17` took production down.** |
 | `AUDIT-FE-002` | academy-frontend | 13 | **RAN 5 NOV at `1e5c1d1`.** Verdict: **colour is disciplined, geometry is absent** — 16 hex literals against 173 arbitrary widths. Not a rebuild. Shell overlap is arithmetic: `w-full` + `lg:ml-[17rem]`. |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
@@ -144,6 +146,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.77 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`; **Vite inlines `import.meta.env` into `dist/server` as well as `dist/client`**, so two of four missing build arguments compiled into the artefact and every SSR route threw. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10`, the four-argument command, the boot test — and this runbook reproduced it by supplying two arguments.** Records the mechanism worth keeping: **a guard covering one of four variables reads as though it covers all of them**, which is how a real check produced false confidence. **Decision: rebuild as `r18`, keep the `r17` tag as evidence, and add `BUILD-FE-029`** so the next person gets a failed build instead of a downed site. | masterpod (Strategy & Capital) |
 | v1.76 | 2026-11-05 | **`RUNBOOK-FE-M1` reading 1 confirmed at exactly the prediction — 272px at 1440 on `/dashboard`, `/programmes` and `/account/billing`; 0px at 900.** Six readings, no deviation. **The first predicted defect number in this arc confirmed rather than asserted, and confirmed by a person with a console after a lane with a full toolchain failed to produce it.** **`r17` built from `4ad15aa` as `999463d2`, arm64, `r16` still tagged**; one `w-full` match at line 173 proves the fix landed once. **180MB vs 844MB is not a regression** — `r13`/`r14` are also 180MB. | masterpod (Strategy & Capital) |
 | v1.75 | 2026-11-05 | **`BUILD-FE-028` merged as `0022804` and still unmeasured**; `r16` is live, so nothing has changed on production. **Records why `w-full` correctly remains on `<main>` one level inside** — it is only a defect on the element that also carries the margin, so removing it would be a regression, and a future grep must not re-break it. **Adds `RUNBOOK-FE-M1`**: the baseline console reading on live `r16`, the build arguments that make `/build.json` prove the deploy, the rollback tag recorded before the container moves, the after reading, and an offender-finder for the case where the number does not fall to zero. **Written because Arena cannot open a browser and the authoring lane should stop pretending otherwise.** | masterpod (Strategy & Capital) |
 | v1.74 | 2026-11-05 | **`Design-Milestone-Cadence` recorded: the frontend design ships as seven deploys, not one restyle.** Each milestone carries its own rollback tag, a `/build.json` SHA check, a baseline diff, and **one screen for the founder to look at**. **Records the tooling split `BUILD-FE-028` forced**: Arena authors and reads code, **VSCode builds, deploys and measures**, CI runs Playwright from a cache — **and no packet may assume a browser exists in the authoring lane.** Order is frame → colour → geometry → reference screen → remaining screens → dark, **because a restyle judged in a broken frame judges the frame.** | masterpod (Strategy & Capital) |
