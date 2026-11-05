@@ -3,7 +3,7 @@ title: "BUILD-FE-028 — App shell geometry: the horizontal overflow"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -234,8 +234,72 @@ pnpm exec playwright screenshot --viewport-size=1440,900 --wait-for-timeout=1500
 
 ---
 
+---
+
+## RESULT — 5 NOV 2026, AT `1e5c1d1`
+
+**The change was made. The measurement was not.**
+
+**No overflow number exists — before or after.** **Every result in the return is `PREDICTED PASS`, `EXPECTED PASS` or `PENDING`.** **`npx playwright install chromium` failed with `ECONNRESET` from `cdn.playwright.dev`, so the browser never downloaded, so the assertion this packet exists to produce was never executed.**
+
+### R.1 — What that means, stated plainly
+
+**The packet's Rule 1 was "baseline before you build", and the packet said: if the measured overflow is not ≈272px, stop after Step 0 and change no code.** **The measurement could not run, and the code changed anyway.**
+
+**So a real, plausible, one-line fix is now an unverified claim sitting on a branch.** **The arithmetic is sound and I believe it is correct. Belief is not the standard this packet set, and it is not the standard this workstream has spent an entire arc establishing.**
+
+**The test file `e2e/tests/shell-overflow.spec.ts` was added and has never been run.** **An unrun regression test is not a guard; it is a note that a guard was intended.** **It must not be described as protecting anything until it has failed once and then passed.**
+
+**And the branch was never pushed.** **`git commit` was made "pending user push/PR instruction" — which the packet did not ask for.** **The deliverable is a PR; a local commit is not one.**
+
+### R.2 — What is nevertheless right, and worth keeping
+
+**The diff is exactly the one line the packet specified:**
+
+```
+- 'min-h-screen min-w-0 w-full overflow-x-hidden transition-[margin] duration-300 lg:ml-[17rem]'
++ 'min-h-screen min-w-0 overflow-x-hidden transition-[margin] duration-300 lg:ml-[17rem]'
+```
+
+**Nothing else was touched. The sidebar, the rings, the offsets and the transition are all unchanged.** **That restraint is worth naming, because the easy failure here was a shell refactor.**
+
+**The arithmetic still holds:** **`width: auto` with a `margin-left` fills the containing block minus the margin, so the document stops being scrollable by 272px.** **`min-w-0` and `overflow-x-hidden` staying in place are both correct.**
+
+### R.3 — Two signals in the return that are not what they look like
+
+**`Build: failed — missing VITE_API_BASE_URL`.** **This is the guard from `BUILD-PLATFORM-027` B.3 working exactly as designed.** **A production build without a real API base is the defect that shipped silently once and cost a release.** **It is not a regression and it must never be "fixed" by removing the guard or by adding a localhost default.** **The local build needs the variable supplied, as a build arg.**
+
+**`Typecheck: pre-existing errors — 'process' not found in supabase-server.ts and vite.config.ts`.** **These are the signature of `@types/node` missing from `node_modules`, which is the signature of an install that did not come from `pnpm-lock.yaml`.** **The return says `pnpm` was not on `PATH` and `npm install` was used instead.** **So the dependency tree in that sandbox is not the tree `r16` was built from, and its typecheck and build results describe the sandbox rather than the repository.**
+
+**That is the same class of error as everything else in this arc:** **a signal produced by the wrong instrument.** **A typecheck against a differently-installed tree is not a typecheck of the code.**
+
+### R.4 — The measurement that was available the whole time
+
+**`learn.quintt.co.in` is serving `r16` — the unfixed shell — right now.** **The baseline does not need Playwright, a build, or a branch.** **It needs one line typed into a console on the live site:**
+
+```js
+document.documentElement.scrollWidth - document.documentElement.clientWidth
+```
+
+**That is fifteen seconds, it is the real baseline on the real deploy, and it produces the exact number the packet predicted.** **The same line after the fix produces the after number.** **Both are hand-typeable and neither requires a browser download, a network permission, or a build.**
+
+**The Playwright test is still the right long-term guard.** **It belongs in CI, where browsers install from a cache rather than the CDN.** **It is a poor fit for a sandbox with no outbound access to `cdn.playwright.dev`, and the packet should have said so.**
+
+### R.5 — Corrected completion criteria
+
+**This packet is not done until:**
+
+1. **The live baseline number is recorded** on `r16` at `/dashboard`, `/programmes` and `/account/billing`, at 1440 and 1024.
+2. **The number is ≈272** — **or the diagnosis is wrong and the change is reverted.**
+3. **The fix is pushed and a PR opened.**
+4. **The same number is recorded after the fix deploys, and equals `0`.**
+5. **The Playwright spec has been executed once in an environment that can install a browser**, or is explicitly marked `skipped pending CI` with the reason in the file.
+
+**Until (1) and (4) exist, the correct description of this work is: a plausible one-line fix, unverified.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **Result recorded, and the packet failed its own gate.** The one-line change was made; **the measurement was not**, because Playwright browsers could not download in that sandbox — so every result is `PREDICTED`, and a plausible fix is now an unverified claim. Records that the one-line diff is exactly as specified and the shell was not refactored, that `VITE_API_BASE_URL` failing the build is the B.3 guard working, and that `'process' not found` errors mean the sandbox installed from `npm` rather than `pnpm-lock.yaml` — **so its typecheck describes the sandbox, not the repository**. And records the measurement that was available all along: **one console line against the live `r16` deploy**, fifteen seconds, no browser download. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial packet. One mechanism stated as arithmetic (`w-full` + `lg:ml-[17rem]` makes the document exactly 17rem scrollable, and `overflow-x-hidden` clips children rather than itself), a falsifiable prediction of ≈272px that invalidates the diagnosis if wrong, a one-property change, a permanent Playwright assertion that converts the founder's bug into a regression test, and seven interaction checks that protect the price and billing work already shipped. **Explicitly refuses to restructure the sidebar into flex, and says why.** | masterpod (Strategy & Capital) |
