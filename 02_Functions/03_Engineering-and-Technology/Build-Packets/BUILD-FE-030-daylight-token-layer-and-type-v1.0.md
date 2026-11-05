@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.2
+version: v1.3
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -407,10 +407,78 @@ action: 'var(--accent)',
 
 **Four edits, no new files, no renames, and the arbitrary-value count untouched at whatever it actually is.** **That is a smaller and more honest milestone than the one this packet described, and it is the one that will make the app look different.**
 
+---
+
+## PART 1 RESULT — CONFIRMED: THE APP HAS NOT CHANGED COLOUR. AND TWO TOKENS ARE ABOUT TO BECOME ILLEGIBLE.
+
+**Every value is the old one. `--success` is the only match, and only because it never needed to move.**
+
+| Token | Now | Target | Now, on white | Target, on white |
+|---|---|---|---|---|
+| `--accent` | **`#E6A520`** | `#862fe7` | **2.15:1** ✗ | **5.88:1** ✓ |
+| `--accent-hover` | `#C48A15` | `#5f259e` | 3.00:1 ✗ | 9.35:1 ✓ |
+| `--tutor` | `#7A3F91` | `#5f259e` | — | — |
+| `--advance` | **`#2E6B46`** | `#7fee64` | **6.35:1** ✓ | **1.47:1** ✗ |
+| `--credential` | **`#8B1E1E`** | `#e6a520` | **9.12:1** ✓ | **2.15:1** ✗ |
+| `--ink` | `#2B2E33` | `#111827` | 13.62:1 | 17.74:1 |
+| `--ink-soft` | `#7B7F85` | `#6b7589` | **4.03:1** ✗ | 4.63:1 ✓ |
+| `--line` | `#C1C4C8` | `#d8e0ea` | — | — |
+| `--success` | `#2E6B46` | *(unchanged)* | 6.35:1 ✓ | 6.35:1 ✓ |
+
+*(Recomputed with sRGB relative luminance. The design direction's contrast column differs in the third digit on several rows and by 1.6 on `--ink`; these are the measured values and the direction's table should be corrected to match rather than the other way round.)*
+
+### What this confirms, and one thing it improves
+
+**The palette is entirely the old one: gold accent, gold-bright hover, dark-red credential, verdant advance.** **`M2` is a real milestone and it has not happened yet.**
+
+**And it corrects a claim of mine.** **The live app's primary action colour is `#E6A520` at `2.15:1` on white — the gold the design ruling removes — which means the current production UI has a below-AA primary.** **That is not a reason to hurry the palette; it is the reason the palette was ruled.**
+
+### The trap: two tokens flip from text-safe to text-unsafe
+
+**`--advance` goes from `6.35:1` to `1.47:1`. `--credential` goes from `9.12:1` to `2.15:1`.**
+
+**Both are used somewhere today, and today both are legible as text.** **After the re-value, every existing `text-advance` and `text-credential` becomes invisible-in-daylight — and the page renders without error, because a low-contrast colour is not a runtime failure.**
+
+**This is the same class of defect as the ones the arc keeps finding: a change that is correct in the token file and wrong on the screen, with nothing to report it.**
+
+**So PART 2 does not start with the token file. It starts with the audit.**
+
+```bash
+grep -rnoE '(text|bg|border|ring|from|to|fill|stroke)-(advance|credential)' src | \
+  sed -E 's/.*(text|bg|border|ring|from|to|fill|stroke)-(advance|credential).*/\1 \2/' | sort | uniq -c
+```
+
+**Every `text advance` and `text credential` line it prints is a defect the moment the tokens move, and each needs a decision, not a replacement:**
+
+| Existing use | Becomes |
+|---|---|
+| **`text-advance` on a completion tick or a "done" label** | **`text-success`** — Verdant `#2E6B46`, 6.35:1, the same colour it is today |
+| **`text-advance` on a forward-moving label** | **`text-action`** — violet, 5.88:1 |
+| **`text-credential` on a certificate ID or a tier gate** | **`text-ink`** with a `credential` **fill** and `--on-credential` ink, or `text-action-deep` |
+| **`bg-advance` / `bg-credential`** | **keeps the fill, and must carry `text-on-advance` / `text-on-credential`** — a fill with white text on lime is `1.47:1` and unreadable |
+
+**`--advance` and `--success` are the same value today (`#2E6B46`), which is why this is invisible until now.** **They diverge in this packet, and that divergence is the whole point of having two greens.**
+
+### Two corrections to the previous review, one of them mine
+
+**First: `#2B2E33` is not an invented colour.** **It is the current `--ink`.** **I said it appeared in no token file; I had not grepped the token file — I had only the target palette, whose `--ink` is `#111827`.** **That is absence inferred from not having looked, which is the same error as `(no output)` reading as `key absent`, and it was mine.** **The favicon's ground was derived from the palette as it actually exists, which was correct behaviour.**
+
+**Second: the correction still stands, but for a different reason.** **`#2B2E33` is the *outgoing* ink.** **Once `--ink` moves to `#111827`, an icon built on `#2B2E33` is the only surface in the product using a retired value.** **So the favicon is regenerated on `#111827` — and regenerated in the same wave as `r19`, so the icon and the app change light together rather than four days apart.**
+
+### The go-ahead, in order
+
+1. **The advance/credential audit above, pasted in full, before any edit.** **It is read-only and it is the list that decides.**
+2. **The re-value of `tokens.css`, with `--success` left at `#2E6B46`.**
+3. **The three alias lines in `tailwind.config.js`.** **No renaming.**
+4. **Bricolage loaded, then `font-display` applied.**
+5. **The audit's decisions applied, with the commit stating which of the four rows each one fell under.**
+6. **Then the numbers: hex `0`, arbitrary unchanged, `font-display` greater than one, and the token values matching the table exactly.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-11-05 | **PART 1 confirms the app has not changed colour** — every token is the old value, and the live primary action is gold at `2.15:1`, below AA. **Identifies the trap that governs PART 2: `--advance` flips from `6.35:1` to `1.47:1` and `--credential` from `9.12:1` to `2.15:1`, so every existing `text-advance` and `text-credential` becomes illegible with nothing reporting it** — the audit is written as the first step, with four decisions rather than a find-and-replace. **Records two corrections: `#2B2E33` is the current `--ink`, not an invented colour — I inferred its absence from not having grepped, which is the same error as reading `(no output)` as `key absent` — and the favicon correction stands anyway because `#2B2E33` is the outgoing ink, so it is regenerated in the same wave as `r19`.** Contrast values recomputed; the direction's table differs and should follow the measurements. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **The token layer already existed.** `tailwind.config.js` maps twenty-one names to `var()` under *"Design-System.md v0.3 ratified tokens"* — **so `M2` is a re-valuing, not an introduction, and this packet's premise was wrong in a way that changes the work.** Four corrections: **the palette values were not changed, only commented**, so the app has not altered colour and every acceptance number passes anyway; **keep `accent` and alias `action`** rather than renaming 1707 call sites inside a palette milestone; **`success` must stay Verdant `#2E6B46`** because re-valuing it to `#7fee64` turns existing status text illegible at `1.47:1`; and **`Bricolage` is not loaded by anything**, so the type step has not happened either. Records that `git diff HEAD~1 HEAD` returned the entire repository and is therefore not an instrument for this branch. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **First return reviewed and not accepted:** two files changed means no component was recoloured, so "0 unexplained hex" can only describe the token file; **Tailwind received four of the twelve colour names, and `action` was not among them**, so the violet cannot be applied anywhere; **`407` does not match the audit's `173`** and the instruments were never reconciled; **the geometry proof cannot match a colour utility at all**, so a clean zero is indistinguishable from an untouched tree — **the same ambiguity as `(no output)`, in the check written the same week as that lesson.** Replaces it with three consumption greps that cannot succeed while printing nothing, and records that a Tailwind mapping nobody uses compiles to nothing. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written on `M1` acceptance. **Colour and type only, with the geometry count as the proof that it stayed that way:** `173` arbitrary values before and `173` after, while the hex count goes to zero. **Declares the spacing, width and radius vocabulary without applying it**, so `M3` is a sweep of replacements rather than a design decision made twice. **Requires `--advance` and `--credential` to ship with explicit `--on-*` partners**, because both fail as text on white and an undeclared ink is how a fill becomes a label six weeks later. **Requires the hex→token mapping to be by role, not by visual similarity**, and permits a third-party or chart colour to survive only if it is enumerated in the PR body. **Requires the three faces to load through the mechanism the app already uses for `Hanken Grotesk`**, because two font loaders is a defect that only appears on a slow connection. | masterpod (Strategy & Capital) |
