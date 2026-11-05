@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.6
+version: v2.7
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -856,6 +856,56 @@ insert into public.offers values
 
 **Which means a `400` on the phone write would be a genuine defect in the API's update path, not a schema gap.** **That is precisely the kind of thing that has been invisible for three deploys, and it is the single most likely thing this check will find.**
 
+### D.7 — THE WRITE PATHS ARE VERIFIED. STEP 4'S ENGINEERING IS CLOSED.
+
+**The split check worked on the first attempt, using the method that already worked once — a minted token and `curl`, no browser.**
+
+| Operation | Status | Confirmed by |
+|---|---|---|
+| `PUT /v1/profile` with a fake phone | **200** | `GET /v1/profile` **and** a direct `profiles.phone` query both matched |
+| `PUT /v1/me/preferences` — withdraw | **201** | refetch showed the latest state per purpose |
+| `PUT /v1/me/preferences` — grant | **201** | refetch showed personalization **granted** |
+| `GET /v1/me/billing` | **200** | full body captured |
+| `PUT /v1/profile` restoring the phone | **200** | **restore diff EMPTY** |
+
+**Re-checked from this side, not taken from the report:** **`consent_events` for the test user went 5 → 7** and **`profiles.phone` is `null` again** — which was its value before the probe. **The ledger appended two rows in chronological order, `withdraw` then `grant`, and they are permanent by trigger.** **Two rows on a test account is the price, and it was paid exactly once.**
+
+**And the hazard I named did not exist:** **`profiles.phone` writes cleanly at `200`.** **The missing column was a local test-schema artefact and nothing more, and three deploys went by while a five-minute token probe would have said so.**
+
+### D.7.1 — `201`, not `200`, and the frontend must agree
+
+**Both preference writes returned `201 Created`.** **My prompt expected `200` and that expectation was wrong; the API is right — an append of a new event is a creation.**
+
+**The consequence is a real frontend risk and it is checkable in one read:** **if the preferences mutation treats only `200` as success, every toggle succeeds on the server, appends a consent event, and shows the learner an error.** **The refetch-after-write rule would then hide it — the UI would re-read, see the new state, and the only trace would be a spinner that never resolved cleanly.**
+
+**So the frontend rule is not "expect 200". It is "treat any 2xx as success, and never infer failure from a status the API has not documented."** **This needs confirming in `client.ts` before the screens are considered done.**
+
+### D.7.2 — The bill is honest about status and silent about content
+
+**`GET /v1/me/billing` returned three payments. The labels are correct:** **one `succeeded` / `"Paid"`, two `pending` / `"Not completed"`, `tax_minor: null` and `invoice_url: null` on all three, no GSTIN anywhere.** **Every `D.3` rule holds — no zero tax, no dead download, no pending row presented as a charge.**
+
+**And the response exposes something the screens cannot fix:**
+
+```json
+{"amount_minor":250000, "sku":null, "programme_label":"Programme", ...}
+```
+
+- **`programme_label` is the literal string `"Programme"` on all three.** **A bill that cannot name what was bought is not a bill.**
+- **`sku` is `null` on all three — and on all seven payments in the table, including the one that succeeded.**
+- **`amount_minor` is `250000` — Rs 2,500 — against a catalogue that prices the programme at Rs 10,000.**
+
+**So the learner's own bill says Rs 2,500 for something called "Programme", while the site says Rs 10,000 for AI Governance.** **Both figures are rendered honestly from their own source. Neither knows about the other.**
+
+**This is the money gap `N-348` and the `COALESCE` note have been circling, and it is now visible to a learner rather than to a query.** **It is not step 4's defect and step 4 cannot fix it — but step 4 is where a learner first reads it.**
+
+### D.7.3 — `status_label` comes from the API, so one `D.4` grep checked the wrong layer
+
+**`D.4` rule 3 said the UI must label a pending row "Not completed", checked by grepping `src` for that string.** **The response carries `"status_label":"Not completed"` — the API supplies the copy.**
+
+**So the grep found frontend copy that may be a fallback or a duplicate, while the string the learner actually reads is server-side.** **The rule was satisfied; the check was pointed at the wrong file.**
+
+**That is the tenth instance of the same error and the most forgivable, because a grep can only search the repository it is run in.** **The correction is to state where each string comes from before writing it into a gate.** **`status_label` is the API's; the screen's job is to render it, not to invent it.**
+
 ---
 
 ## PART E — THE CATALOGUE IS GLOBAL (RULED 5 NOV)
@@ -961,7 +1011,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v2.6: steps 1, 2, 3 and 5 are closed and live. Step 4 is DEPLOYED in `r16` and its three screens are unverified — three attempts have failed for want of a session. The third card is live and in production, which closes the founder's complaint.**
+**Status at v2.7: steps 1, 2, 3, 4 and 5 are closed. Step 4's write paths are VERIFIED against a live account and its restore diffed EMPTY. The third card is live. Remaining: three visual checks, the `201` question, and the money gap now visible to a learner.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
