@@ -3,7 +3,7 @@ title: "RUNBOOK-FE-M1 — shell fix to production, from VSCode"
 type: runbook
 doc_kind: deployment-runbook
 status: active
-version: v1.2
+version: v1.3
 date: 2026-11-05
 owner: Founder
 agent_scope: internal-exclude
@@ -109,13 +109,17 @@ docker build --platform linux/arm64 \
 
 **Then three pre-flight greps and a boot test, before anything touches production.** **The build succeeding proves nothing — `r17` built cleanly and served `500` on every route.**
 
+**These three commands were themselves wrong in v1.2 and the lane caught both defects — see `## INCIDENT 2` below. These are the corrected forms.**
+
 ```bash
-grep -c 'if \[ -n "" \]' /tmp/r18-build.log
+grep -c -- '-n ""' /tmp/r18-build.log
 docker run --rm --entrypoint sh local/academy-frontend:r18 -c \
  'grep -rlo "api.quintt.co.in" /app/dist/client 2>/dev/null | head -2'
 docker run --rm --entrypoint sh local/academy-frontend:r18 -c \
- 'grep -ohE "eyJ[A-Za-z0-9_-]{10,}\." /app/dist/server /app/dist/client 2>/dev/null | head -1 | cut -c1-12'
+ 'grep -rohE "eyJ[A-Za-z0-9_-]{10,}" /app/dist/server /app/dist/client 2>/dev/null | head -1 | cut -c1-12'
 ```
+
+**Note `-r` on the third. Without it, `grep` against two directories prints nothing, and an empty result is indistinguishable from a missing key.**
 
 | Check | Required |
 |---|---|
@@ -123,16 +127,21 @@ docker run --rm --entrypoint sh local/academy-frontend:r18 -c \
 | api host in the client bundle | **a filename printed** |
 | `eyJ…` prefix in client **or** server | **printed** — **`r17` had neither, and this is the check it lacked** |
 
+**The boot test must carry the runtime environment, or it tests the harness.** **A bare `docker run` omits the `env_file` that production supplies, so it returns `500` on a correct image — that is the `BUILD-FE-019` note firing again, and a `500` here is not evidence of a bad build.**
+
 ```bash
 docker rm -f r18test 2>/dev/null
-docker run -d --name r18test -p 3999:3000 local/academy-frontend:r18
+docker run -d --name r18test -p 3999:3000 --env-file /opt/academy/env/frontend.env local/academy-frontend:r18
 sleep 10
 docker logs r18test 2>&1 | tail -12
-curl -s -o /dev/null -w 'local=%{http_code}\n' http://127.0.0.1:3999/auth
+curl -s -o /dev/null -w 'auth=%{http_code}\n' http://127.0.0.1:3999/auth
+curl -s -o /dev/null -w 'root=%{http_code}\n' http://127.0.0.1:3999/
 docker rm -f r18test
 ```
 
-**`local=200` or `307`, and no `must be set` in the log.** **`500` or `000` means do not transfer it to production.**
+**Required: `auth=200`, `root=307`, and no `must be set` in the log.** **If `--env-file` is unavailable on the host, the equivalent is `--env SUPABASE_URL=… --env SUPABASE_ANON_KEY=…` sourced from that file without printing it.**
+
+**`auth=500` from a bare `docker run` on an image that passes with the env file is a harness result, not a build result.**
 
 **A boot test that does not reproduce the production environment tests the harness — this is recorded in `BUILD-FE-019`, and it was learned the expensive way.**
 
@@ -288,7 +297,7 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 ---
 
-## INCIDENT — `r17` DEPLOYED AND TOOK PRODUCTION DOWN. ROLLED BACK TO `r16` IN MINUTES.
+## INCIDENT 1 — `r17` DEPLOYED AND TOOK PRODUCTION DOWN. ROLLED BACK TO `r16` IN MINUTES.
 
 ### What happened
 
@@ -331,10 +340,50 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 **A checklist prevents this once; a build-time guard prevents it always.** **`vite.config.ts` already refuses to build when `VITE_API_BASE_URL` is unset.** **The same refusal must cover `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, so that a missing argument fails the build instead of failing production.** **That is `BUILD-FE-029`, written separately so that `M1`'s rebuild stays a pure rebuild of a one-line fix.**
 
+---
+
+## INCIDENT 2 — THE FIVE ARGS, THE BROKEN GREP, AND THE BOOT TEST THAT TESTED THE HARNESS
+
+**`r18` built, not transferred, not deployed. The lane stopped at step 5 and asked two questions instead of guessing on either. Both were worth asking.**
+
+### The Dockerfile declares five `VITE_` arguments, not four
+
+```
+9:ARG VITE_API_BASE_URL      10:ARG VITE_SUPABASE_URL       11:ARG VITE_SUPABASE_ANON_KEY
+12:ARG VITE_TUTOR_ENABLED    14:ARG VITE_GIT_SHA=unknown
+```
+
+**This packet said four, twice.** **`VITE_TUTOR_ENABLED` was not in `BUILD-FE-019`, because it did not exist when that packet was written** — **which is exactly the argument for deriving the list from the Dockerfile rather than from a document.** **The corrected step 1 command states: the Dockerfile is the list, not this packet.** **It was, and the packet was wrong.**
+
+**`VITE_TUTOR_ENABLED=false`, matching live `r16`.** **`r16` serves the "AI Tutor coming soon" branch on `/tutor`, and the production env file carries no tutor flag, so `false` reproduces observed behaviour.** **Because the value is baked into the image and `r16`'s build arguments were never recorded, `/tutor` must be checked after deploy — the flag is a feature gate, and a wrong value there is silent.**
+
+### Two of the three pre-flight greps were malformed in the packet
+
+| Command | Defect | Outcome |
+|---|---|---|
+| `grep -c 'if \[ -n "" \]'` | shell escaping collapsed it to `if  -n "" ` — a pattern that matches nothing regardless of the log | returned `0`, **the required value, for partly the wrong reason** |
+| `grep -ohE "eyJ…"` (no `-r`) | **cannot match; both operands are directories** | **`(no output)` — which reads as "no key present", i.e. an image that must not ship** |
+| `grep -rlo "api.quintt.co.in"` | correct | matched `/app/dist/client/assets/client-C4kdwYuz.js` |
+
+**With `-r` the third check prints `eyJhbGciOiJI`, and an independent count in the image gives `eyJ` ×4, `sb_publishable_` ×0, the Supabase host ×2.**
+
+**So the image was correct, and the packet's own instruments said otherwise.** **The lane did not conclude "key absent" from an empty result — it suspected the command, tested the suspicion, and reported both.** **That is the restore-by-comparison rule holding under pressure: absence of output is not evidence of absence.**
+
+### The boot test returned `500` on a correct image, and the reason is already in the vault
+
+**A bare `docker run` supplies no `env_file`, so the two non-`VITE_` server variables `SUPABASE_URL` and `SUPABASE_ANON_KEY` were absent — and the image threw exactly what `r17` threw in production, on an image that is fine.**
+
+**With the production env supplied, the same image returns `auth=200`, `root=307`, and no `must be set`.**
+
+**`BUILD-FE-019` states this in one line — *a boot test that does not reproduce the production environment tests the harness* — and this runbook reproduced the exact condition the packet warns about, one day later, in the same document.**
+
+**Three defects in one runbook section, each of them a known failure with a known cure, all three caught by the lane rather than by the author.** **The pattern is not carelessness in any single line; it is that an author who cannot execute a command cannot tell a working command from a plausible one.** **The correction that follows from that is structural, not personal: every command in a packet should print something whose *shape* reveals whether it worked.** **`(no output)` cannot distinguish "absent" from "malformed", so a command that can legitimately return nothing is a bad instrument.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-11-05 | **`r18` built from five arguments, not four — the Dockerfile declares `VITE_TUTOR_ENABLED` and this packet did not know it existed**, which is the standing argument for deriving the list from the Dockerfile. **Two of the three pre-flight commands in v1.2 were malformed** — a collapsed escape and a missing `-r` — **and the second printed nothing, which reads as "key absent" on a correct image**; corrected forms are in place, and the boot test now carries `--env-file` because **a bare `docker run` 500s on a correct image, the exact condition `BUILD-FE-019` warns about.** **Success rule stated: a command that can legitimately print nothing is a bad instrument.** | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`, so `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` were absent at build time and `import.meta.env` is inlined into `dist/server` as well as `dist/client`. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10` — and this runbook reproduced it by supplying two of the four required build arguments.** The build section is rewritten to **derive the argument list from the Dockerfile**, require `key_length > 100`, and run the three pre-flight greps and a boot test before production. **Decision: rebuild as `r18`; `r17` keeps its tag as evidence and joins `r7`/`r8`/`r9` as never-deploy.** Records that the rollback was correct and unrequested, and that the permanent fix is `BUILD-FE-029`, a build guard covering all three required variables rather than one. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Reading 1 confirmed: 272px at 1440 on three routes, 0px at 900** — the predicted mechanism, measured by a person with a console after a lane with a full toolchain could not produce it. **`r17` built from `4ad15aa` as image `999463d25ee6`, arm64, `r16` still tagged.** Records that the `w-full` grep matching only line 173 is the proof the fix landed once, and that `VITE_SUPABASE_ANON_KEY` arriving as a build ARG is correct for an anon key but is the pattern to watch. Records that `r17` at 180MB matching `r13`/`r14` makes `r15`/`r16` the outliers, not the reference. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial runbook. Written because `BUILD-FE-028` shipped a one-line change that was never measured, after Arena was asked to open a browser it could not install. **Two readings, taken from a console on the live site, before and after one deploy** — with explicit stop conditions for each unexpected value, the build arguments that make `/build.json` prove the deploy, the rollback target recorded before the container moves, and the offender-finder for the case where the number does not fall to zero. | masterpod (Strategy & Capital) |

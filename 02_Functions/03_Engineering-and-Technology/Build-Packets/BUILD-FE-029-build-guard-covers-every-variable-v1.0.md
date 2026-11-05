@@ -3,7 +3,7 @@ title: "BUILD-FE-029 — The build guard must cover every required variable"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -62,7 +62,11 @@ grep -n "VITE_API_BASE_URL" -A 6 -B 6 vite.config.ts
 grep -nE '^ARG |^ENV ' Dockerfile
 ```
 
-**Expect four `VITE_` arguments: `VITE_API_BASE_URL`, `VITE_GIT_SHA`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`.** **If the Dockerfile declares a fifth, it goes in the guard too — the Dockerfile is the list, not this packet.**
+**Expect five `VITE_` arguments: `VITE_API_BASE_URL`, `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`, `VITE_TUTOR_ENABLED`, `VITE_GIT_SHA`.**
+
+**`VITE_GIT_SHA` already defaults to `unknown`, which `/build.json` makes visible on every deploy — it is not a guard candidate, because its failure is loud.** **Everything else is.**
+
+**If the Dockerfile declares a sixth, it goes in the guard too — the Dockerfile is the list, not this packet.** **This packet said four and the Dockerfile said five, which is the whole reason the rule exists.**
 
 ---
 
@@ -70,23 +74,33 @@ grep -nE '^ARG |^ENV ' Dockerfile
 
 **Replace the single-variable check with a list check.** **Shape, not exact syntax — match the existing file's style:**
 
+**Two classes, because they fail differently.** **A value variable that is empty breaks the app; a flag variable that is empty silently disables a feature nobody was watching.**
+
 ```ts
 // A production build must carry every VITE_ variable the runtime needs.
-// A missing one is not a runtime misconfiguration: Vite inlines it into
+// A missing value is not a runtime misconfiguration: Vite inlines it into
 // dist/client AND dist/server as undefined, so the build succeeds and the
 // deployed app fails on every route. r8, r9 and r17 all shipped this way.
-const REQUIRED_VITE = [
+const REQUIRED_VALUE_VITE = [
   'VITE_API_BASE_URL',
   'VITE_SUPABASE_URL',
   'VITE_SUPABASE_ANON_KEY',
 ] as const;
 
-const missing = REQUIRED_VITE.filter((k) => !process.env[k] || !String(process.env[k]).trim());
+// Flags must be explicitly true or false. Absent is not "off" - it is a silent
+// behaviour change that no page reveals, which is how a feature gate regression
+// survives a deploy and a visual check.
+const REQUIRED_FLAG_VITE = ['VITE_TUTOR_ENABLED'] as const;
 
-if (production && missing.length > 0) {
+const missing = REQUIRED_VALUE_VITE.filter((k) => !process.env[k] || !String(process.env[k]).trim());
+const badFlag = REQUIRED_FLAG_VITE.filter((k) => !['true', 'false'].includes(String(process.env[k])));
+
+if (production && (missing.length > 0 || badFlag.length > 0)) {
   throw new Error(
-    `Production build refused. Missing build argument(s): ${missing.join(', ')}. ` +
-      `Pass each with --build-arg, or the app will compile with them undefined and 500 on every route.`,
+    `Production build refused. ` +
+      `Missing build argument(s): ${missing.join(', ') || 'none'}. ` +
+      `Flag(s) that must be explicitly true or false: ${badFlag.join(', ') || 'none'}. ` +
+      `Pass each with --build-arg, or the app will compile with them undefined.`,
   );
 }
 ```
@@ -119,10 +133,18 @@ VITE_API_BASE_URL=x VITE_SUPABASE_URL=y npx vite build --mode production
 **Expect exit non-zero and the message naming `VITE_SUPABASE_ANON_KEY` only.**
 
 ```bash
-# 3. Must PASS:
+# 3. Must FAIL on the flag, with the value variables present:
+VITE_API_BASE_URL=x VITE_SUPABASE_URL=y VITE_SUPABASE_ANON_KEY=z npx vite build --mode production
+```
+
+**Expect exit non-zero naming `VITE_TUTOR_ENABLED`.** **Then:**
+
+```bash
+# 4. Must PASS:
 VITE_API_BASE_URL=https://api.quintt.co.in \
 VITE_SUPABASE_URL=https://example.supabase.co \
 VITE_SUPABASE_ANON_KEY=placeholder-for-build-only \
+VITE_TUTOR_ENABLED=false \
 npx vite build --mode production
 ```
 
@@ -154,3 +176,4 @@ npx vite build --mode production
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-11-05 | Initial packet, written the same hour as the `r17` outage. Extends the single-variable production guard to every required `VITE_` variable, derived from the Dockerfile rather than from this document, **naming all missing values rather than the first**, and requires the guard to be shown failing twice before passing. Explicitly forbids a fallback, a default, or a warning-level severity, citing the `localhost` default that `BUILD-PLATFORM-027` B.2 exists to prevent. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-11-05 | **The Dockerfile declares five `VITE_` arguments; this packet said four.** `VITE_TUTOR_ENABLED` did not exist when `BUILD-FE-019` was written, which is the argument for deriving the list from the Dockerfile rather than from any document. **Splits the guard into value variables — which must be non-empty — and flag variables — which must be explicitly `true` or `false`, because an absent flag is not "off" but a silent behaviour change no page reveals.** Excludes `VITE_GIT_SHA` because it defaults to `unknown` and `/build.json` makes that loud. Adds a fourth required run: fails on the flag with the values present. | masterpod (Strategy & Capital) |
