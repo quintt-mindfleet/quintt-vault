@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.3
+version: v1.4
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -48,11 +48,12 @@ related:
 |---|---|---|---|---|
 | **M1** ✅ | **`r18`** | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
 | **M2** | **`r19`** | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | **`r18`** |
-| **M3** | **`r20`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r19`** |
-| **M4** | **`r21`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r20`** |
-| **M5** | **`r22`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r21`** |
-| **M6** | **`r23`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r22`** |
-| **M7** | **`r24`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r23`** |
+| **M2.5** | **`r20`** | **opacity modifiers repaired** — 443 class tokens that compile to nothing (`BUILD-FE-032`) | **a card now shows the tinted surface or hairline that was always designed; nothing has become garish** | **`r19`** |
+| **M3** | **`r21`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r20`** |
+| **M4** | **`r22`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r21`** |
+| **M5** | **`r23`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r22`** |
+| **M6** | **`r24`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r23`** |
+| **M7** | **`r25`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r24`** |
 
 **`r18` is `M1`, not `M2`.** **The ladder was written before the shell fix was deployed, and the `r17` outage consumed a tag: `r17` is the broken image kept as evidence, and the accepted `M1` is `r18`.** **Every milestone below therefore sits one tag later than the first draft.** **Tags are allocated by the deploy, not by the plan — a plan that fixes tags in advance will be wrong the first time something has to be rebuilt, and a tag that was served to production can never be reused.**
 
@@ -165,10 +166,27 @@ related:
 
 **The lesson is the one this arc keeps relearning: a metric that can be satisfied by a different mechanism than the one it names is not a measurement of that mechanism.**
 
+---
+
+## 9. `M2.5` — the repair that had to sit between two milestones
+
+**`BUILD-FE-032`: 443 class tokens in the tree compile to nothing, because Tailwind cannot apply an opacity modifier to a `var()` holding a hex.**
+
+**It is not a milestone — it ships no design decision, changes no value, and touches no component.** **It is a repair, and it gets its own tag for a reason the ladder already contains: one image, one rollback, one thing to look at.**
+
+**It sits between `M2` and `M3` because of what `M3` judges.**
+
+**`M3`'s acceptance is "the same screens, breathing evenly".** **Breathing is partly spacing and partly depth, and a third of the designed depth has never been painted.** **Tuning geometry against a product missing its surfaces means tuning it twice, and the second tuning happens after the founder has already approved the first.**
+
+**So the order is: colour arrives (`M2`), the depth that was always designed arrives (`M2.5`), and only then is the geometry judged (`M3`).**
+
+**The ladder is now eight deploys rather than seven.** **That was not the plan, and it is not a failure of the plan: a defect that produces no error, no warning and no rule is exactly the kind of thing a plan cannot anticipate.** **What the plan can do is forbid judging geometry against a half-painted product, and it does.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-11-05 | **Inserts `M2.5` — `BUILD-FE-032`, the repair for 443 class tokens that compile to nothing because Tailwind cannot apply an opacity modifier to a `var()` holding a hex.** It ships no design decision and no component change, and it gets its own tag because every milestone does. **It sits between `M2` and `M3` because `M3` judges whether screens "breathe evenly" and a third of the designed depth has never been painted — tuning geometry against a half-painted product means tuning it twice, the second time after the founder has approved the first.** The ladder is eight deploys rather than seven; **that is not a failure of the plan, it is what a plan cannot anticipate, and the plan's job is to forbid judging geometry against a half-painted product.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **Adds §8, from three screenshots of the account screens on live `r18`.** Closes a question that had outranked every colour decision for three deploys: **`/account/profile` renders fully for a signed-in administrator, so the 428px "profile details could not be loaded" was an unauthenticated session and not a defect.** Opens work no milestone owns: **the three account screens have no composition at all** — no container, no type hierarchy, native form controls, a duplicated `Phone` label — **which is a page with no layout wrapper rather than the `173`-value vocabulary problem, so neither `M2` nor `M3` fixes it, and `M6` is amended from "restyled" to "composed".** Records two clipping defects the metric cannot see — **nav scrolling under the wordmark, and the content header cut at the viewport edge** — and the reason: **`overflow-x-hidden` converts a wide element from a scrollbar into a silent clip, so `scrollWidth - clientWidth === 0` reads the same whether the layout fits or is being cut off.** `M1` stands; `M3` inherits the remainder. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **Adds §7, out-of-band deploys.** A change may take its own tag between milestones if it cannot alter any screen the milestone's judgement is about — **the favicon, icons and metadata qualify, because they appear in the tab and not on the page; a palette does not, even though it is "only colour".** Out-of-band changes keep their own commit and tag and never enter a milestone image, because a rollback tag that contains an unjudged change is a rollback tag that cannot be reasoned about. **States the consequence plainly: an out-of-band deploy takes the next free tag and the milestone above it moves, and the §2 tags are indicative from here on.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **`M1` accepted on `r18`.** The ladder is renumbered one tag later — `r18` is `M1`, not `M2` — because the `r17` outage consumed a tag and a tag that served production can never be reused. **Records the general rule: tags are allocated by the deploy, not by the plan; a plan that fixes tags in advance is wrong the first time something must be rebuilt.** **Settles §6: `M2` ships the palette across every screen at once**, because a per-screen sequence makes every intervening screenshot ambiguous, and the risk it was meant to reduce is answered instead by the geometry count staying at `173`. | masterpod (Strategy & Capital) |

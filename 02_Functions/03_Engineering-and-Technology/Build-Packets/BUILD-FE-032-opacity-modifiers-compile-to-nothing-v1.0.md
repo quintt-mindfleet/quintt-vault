@@ -1,0 +1,210 @@
+---
+title: "BUILD-FE-032 — 443 class tokens that compile to nothing"
+type: build-packet
+doc_kind: build
+status: active
+version: v1.0
+date: 2026-11-05
+owner: Engineering
+agent_scope: internal-exclude
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-032-opacity-modifiers-compile-to-nothing-v1.0.md"
+tags: [build-packet, frontend, design, tailwind, defect]
+related:
+  - "[[BUILD-FE-030-daylight-token-layer-and-type-v1.0]]"
+  - "[[Design-Milestone-Cadence-v1.0]]"
+  - "[[AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0]]"
+  - "[[Build-Packets-Index-v1.0]]"
+---
+
+# BUILD-FE-032 — 443 class tokens that compile to nothing
+
+> **`border-accent/30` has never rendered.** **Neither has `bg-surface/90`, `bg-tutor-tint/10`, or the other 440.** **They are not the wrong colour. They are not CSS at all.**
+
+**Found by accident during `BUILD-FE-030` B2b, while renaming one border on one screen.** **It is larger than anything in `M2` and it cannot wait for `M3`, because `M3` is the milestone that judges whether the screens "breathe evenly" — and a third of the depth that was designed to make them breathe has never existed.**
+
+---
+
+## THE DEFECT
+
+**`tailwind.config.js`:**
+
+```js
+accent: 'var(--accent)',
+```
+
+**`tokens.css`:**
+
+```css
+--accent: #862fe7;
+```
+
+**A Tailwind opacity modifier works by injecting the alpha into a colour it can decompose.** **`bg-accent/30` is compiled as *"this colour at 30% alpha"*, and Tailwind emits it by rewriting the colour into `rgb(134 47 231 / 0.3)`.**
+
+**It cannot rewrite `var(--accent)`.** **A `var()` is opaque to the compiler — it is a string it cannot take apart, and the value is only known at render time.**
+
+**So the utility is dropped.** **No error, no warning, no invalid CSS: the class simply produces nothing.**
+
+**This is the cleanest example in the arc of a failure with no instrument.** **The build succeeds, the page renders, the class is in the source, the designer's intent is written down, and the pixel does not change.**
+
+---
+
+## RULES
+
+1. **Two representations, one machine check.** **No design decision in this packet.** **The values must not change; only how they are expressed.**
+2. **Every existing solid utility keeps working.** **`bg-accent`, `text-ink`, `border-line` must render identically after.**
+3. **Any place that reads `var(--accent)` directly — inline styles, hand-written CSS — must still resolve.** **This is the constraint that decides the shape of the fix.**
+4. **No component edits.** **If a `.tsx` file must change, stop and say why.**
+5. **No deploy from this document.**
+
+---
+
+## THE FIX — channel tokens beside the hex, with a guard
+
+**Tailwind's documented form for a `var()` colour with working opacity modifiers:**
+
+```js
+accent: 'rgb(var(--accent-rgb) / <alpha-value>)',
+```
+
+**Which requires the token to be channels, not a hex:**
+
+```css
+--accent-rgb: 134 47 231;
+```
+
+**The alternative — replacing the hex entirely with channels — breaks every direct `var(--accent)` read, which is why it is not the recommendation here.** **`--accent` stays a hex so anything reading it keeps working.**
+
+**So each moved colour gains a partner, in the same block, in this order:**
+
+```css
+--accent:        #862fe7;   /* solid use: var(--accent) */
+--accent-rgb:    134 47 231;  /* tailwind: rgb(var(--accent-rgb) / <alpha-value>) */
+```
+
+**This is two representations of one fact — exactly the defect I have spent this arc warning about — and it is acceptable here for one reason only: the pair is verified by a script, not by discipline.**
+
+### The guard, and it is the point of the packet
+
+```js
+// scripts/check-token-pairs.cjs
+// Every --x that has a --x-rgb partner must agree. A mismatch means somebody
+// edited one and not the other, and the failure is a colour that renders two ways
+// depending on whether an opacity modifier was used.
+```
+
+**It parses `tokens.css`, and for each `--x: #rrggbb` with a `--x-rgb` sibling, recomputes the channels and exits non-zero on any mismatch.** **It also reports every `--x-rgb` with no hex partner, and vice versa.**
+
+**Wire it into `pnpm run check` or the equivalent, and state where.**
+
+**A guard that only runs when someone remembers is a comment.** **State the command, so it can be run on its own.**
+
+---
+
+## STEP 0 — Measure before touching anything
+
+**The before-numbers decide whether the after-numbers mean anything.**
+
+```bash
+grep -rnoE '[-:](bg|text|border|ring|from|to|fill|stroke)-[a-z0-9-]+/[0-9]{1,3}\b' src | wc -l
+```
+
+**Expect approximately `443`. Record it exactly.**
+
+```bash
+grep -rnoE '[-:](bg|text|border|ring|from|to)-[a-z0-9-]+/[0-9]{1,3}\b' src | \
+  sed -E 's/.*-[a-z0-9-]+\/[0-9]{1,3}.*//' >/dev/null; \
+  grep -rhoE '(bg|text|border|ring|from|to|fill|stroke)-[a-z0-9-]+/[0-9]{1,3}' src | \
+  cut -d/ -f1 | sort | uniq -c | sort -rn
+```
+
+**This lists which colours are affected and how often.** **It tells you whether the defect is spread evenly or concentrated in a few families — and that determines whether the visual change is a texture across the product or a lurch on six screens.**
+
+```bash
+npx tailwindcss -i src/styles/globals.css -o /tmp/before.css 2>/dev/null; wc -c /tmp/before.css
+```
+
+**Record the byte size.** **It is about to grow, and by how much is the measure of what has been missing.**
+
+---
+
+## STEP 1 — Add the channel partners
+
+**Every colour in `tailwind.config.js` that is used with an opacity modifier, and no others.** **Find them from step 0's list.**
+
+**Do not add channels for colours that are never used with an alpha.** **A partner nobody reads is a second fact to keep true for no reason — and the guard cannot tell an unused pair from a needed one.**
+
+**Report the exact list added.**
+
+---
+
+## STEP 2 — Point Tailwind at the channels
+
+```js
+colors: {
+  accent: 'rgb(var(--accent-rgb) / <alpha-value>)',
+  'accent-tint': 'rgb(var(--accent-tint-rgb) / <alpha-value>)',
+  // ... only the ones from step 1
+  // everything else keeps its plain var() form
+  ink: 'var(--ink)',
+}
+```
+
+**Mixed forms in one `colors` block is correct here and should be commented as deliberate:** **a colour gains a channel partner when it is used with an alpha, and keeps its hex form when it is not.** **The comment matters — the next person will otherwise "tidy" the inconsistency and reintroduce the bug.**
+
+---
+
+## STEP 3 — Prove it, four ways
+
+```bash
+npx tailwindcss -i src/styles/globals.css -o /tmp/after.css 2>/dev/null
+wc -c /tmp/before.css /tmp/after.css
+grep -c 'rgb(var(--accent-rgb)' /tmp/after.css
+grep -oE '\.border-accent\\/30[^}]*}' /tmp/after.css
+```
+
+| Check | Required |
+|---|---|
+| `after.css` is larger | **yes — the delta is the measure of what was missing** |
+| `.border-accent\/30` produces a rule | **printed, containing `rgb(134 47 231 / 0.3)`** |
+| a solid `.bg-accent` rule | **printed, and unchanged in colour** |
+| `scripts/check-token-pairs.cjs` | **exit `0`** |
+
+**And the negative control:** **deliberately change one `--x-rgb` by one digit and confirm the guard exits non-zero.** **A guard nobody has seen fail is a guard nobody has tested** — **`BUILD-FE-029` made this a rule; it applies to every guard.**
+
+---
+
+## STEP 4 — Report
+
+- **the exact `443`-ish count from step 0, and the per-colour breakdown**
+- **the before/after CSS byte sizes**
+- **the channel list added**
+- **the four checks above, pasted**
+- **`git diff --stat`** — **it should touch `tokens.css`, `tailwind.config.js`, the guard script, and nothing else**
+- **confirmation that no `.tsx` changed**
+
+---
+
+## WHAT THE FOUNDER CHECKS, LIVE
+
+**One screen, two things:**
+
+1. **A card that previously looked flat now has a tinted surface or a visible hairline where one was designed.** **`/programmes` is the right screen — it has the most cards.**
+2. **Nothing has become garish.** **A third of the product's depth arriving at once is the largest visual change in this arc; if it reads as "too much", the alphas were tuned for surfaces that were never painted, and the tuning is now a decision rather than an inheritance.**
+
+---
+
+## WHY THIS CANNOT WAIT FOR `M3`
+
+**`M3`'s acceptance is "the same screens, breathing evenly; no card narrower than its neighbour; nothing clips".**
+
+**"Breathing" is partly spacing and partly depth.** **Judging geometry on a product missing a third of its surfaces means the geometry gets tuned against a look that will change the moment the depth arrives.**
+
+**So this ships between `M2` and `M3`, on its own tag, with its own rollback.** **It is not a milestone; it is a repair that has to happen before one.**
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-11-05 | Written within the hour of `BUILD-FE-030` B2b finding 443 class tokens that compile to nothing. **Tailwind cannot apply an opacity modifier to a `var()` holding a hex, so every `border-accent/30`, `bg-surface/90` and `bg-tutor-tint/10` is discarded silently — no error, no invalid CSS, no rule.** **The fix is channel tokens beside the hex, because replacing the hex outright would break every direct `var()` read**, and the two representations are made acceptable by **a guard script that exits non-zero when a hex and its channel partner disagree** — with the guard itself shown failing before passing. **Explains what this retroactively explains:** the product's austere flatness, why `M2`'s tint work will be partly invisible, and that **`AUDIT-FE-002`'s "12 of 31 tokens read" now has a companion — a token can be read and still produce nothing.** Placed between `M2` and `M3` because **geometry tuned against missing depth is geometry tuned twice.** | masterpod (Strategy & Capital) |
