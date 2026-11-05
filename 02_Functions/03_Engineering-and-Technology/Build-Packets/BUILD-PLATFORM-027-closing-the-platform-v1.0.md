@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.3
+version: v2.4
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -443,6 +443,74 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 **The residual risk is narrow and named:** **if the frontend gate mis-evaluates, a learner can be sent to onboarding repeatedly.** **Both halves are individually proven, the failure mode is visible within one sign-in, and recovery is a single `UPDATE` on `onboarding_version` — but it is a loop, and loops are what `N-423` was written about.**
 
 **So: the first real learner to sign in after `r15` is the test.** **Someone should be watching, and it should be today.**
+
+## PART B.7 — THE THIRD CARD DID NOT BREAK. `PART B.2` DELETED IT, AND I WROTE `PART B.2`.
+
+**The founder looked at `/programmes` and saw two cards.** **The heading above them reads "Three ways to enrol."** **The page is asserting a card it no longer has.**
+
+### B.7.1 — The mechanism, exactly
+
+**Two decisions in this vault collided, and both were mine:**
+
+| Decision | Source | Consequence |
+|---|---|---|
+| **`/programmes` cards render from `GET /v1/programmes`** | **`PART B.2` scope table** | **the table has two rows, so the page has two cards** |
+| **the bundle is two enrolments, not a third programme** | **`BUILD-CATALOGUE-021` A.1, ruled** | **the bundle is not, and must not become, a row in `programmes`** |
+
+**Together: the third card had no source.** **It was a constant in `programmes.ts`, the constants file was removed, and nothing replaced it because the ruling says it does not belong in the table the replacement reads.**
+
+**And the acceptance criterion made it illegal to restore the obvious way:** ***"`grep` must show no price literal anywhere in `src/`."*** **The bundle's price could not be a literal, and could not be a programme row.** **The card had nowhere left to live.**
+
+### B.7.2 — Why no check caught it
+
+**Every gate in `PART B.2` measured a thing that got better:**
+
+- **no price literal** → **it passed, precisely because the third card was gone**
+- **one source** → **it passed, precisely because the third card was gone**
+- **a price change appears without a deploy** → **passed, for the two cards that remained**
+
+**The card was deleted by a change that satisfied every criterion written for it.** **This is the eighth false signal in this packet and the first that removed a feature while turning a test from red to green.** **A gate that can only be satisfied by deletion will eventually be satisfied by deletion.**
+
+**And the tell was on the page the whole time, in the heading I did not re-read: "Three ways to enrol."** **Copy that states a count is a cheap invariant. Nobody checked that the count matched the cards.**
+
+### B.7.3 — The fix: an offer is not a programme, and needs its own row
+
+**The bundle needs a home that is neither a constant nor a programme.** **It is an offer: something sold, composed of programmes, priced on its own.**
+
+**Created 5 Nov, applied and verified:**
+
+```sql
+create table public.offers (
+  sku text primary key, label text not null, tagline text,
+  price_minor integer not null check (price_minor >= 0),
+  currency text not null default 'INR', includes text[] not null default '{}',
+  status text not null default 'draft' check (status in ('draft','live','locked')),
+  sort_order integer not null default 0,
+  created_at timestamptz not null default now(), updated_at timestamptz not null default now()
+);
+alter table public.offers enable row level security;
+create policy offers_read_all on public.offers for select using (status <> 'draft');
+grant select on public.offers to anon, authenticated;
+insert into public.offers values
+  ('bundle','Both programmes','AI Governance included free',1500000,'INR',
+   array['ai_governance','fde'],'live',3, now(), now());
+```
+
+**Verified after applying:** **one row** — `bundle` / `Both programmes` / `AI Governance included free` / **`1500000`** / `INR` / `includes {ai_governance, fde}` / `live` / `sort_order 3` — **and one policy, `offers_read_all`, `using (status <> 'draft')`, `select` granted to `anon` and `authenticated`.**
+
+**Global, for the same reason the catalogue is: nobody owns it.** **No `tenant_id`, and none should be added.**
+
+**Price `1500000` is not invented — it is `BUILD-CATALOGUE-021` D.1's ruled bundle price, the same figure the card showed before the constants file was removed.** **GST stays off the card, per the 5 Nov ruling.**
+
+### B.7.4 — The three cards, restored, and the invariant that would have caught it
+
+| Card | Source | Price | Action |
+|---|---|---|---|
+| **AI Governance** | `programmes` row, `live` | **Rs 10,000** | **Start now** |
+| **Forward Deployed Engineer** | `programmes` row, `locked` | **Rs 15,000** | **View syllabus** |
+| **Both programmes** | **`offers` row, `live`** | **Rs 15,000** | **Enquire → Support** |
+
+**New gate, and it is the one that was missing:** **the number of cards rendered must equal the number the heading claims.** **"Three ways to enrol." rendered above two cards is a defect detectable without a database, a deploy or a session — and it survived two releases because nobody compared a sentence to a count.**
 
 ## PART C — Onboarding v2, and the version bump that rides with it
 
