@@ -3,7 +3,7 @@ title: "RUNBOOK-FE-M1 — shell fix to production, from VSCode"
 type: runbook
 doc_kind: deployment-runbook
 status: active
-version: v1.3
+version: v1.4
 date: 2026-11-05
 owner: Founder
 agent_scope: internal-exclude
@@ -256,7 +256,7 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 ---
 
-## RESULT — READING 1 CONFIRMED, BUILD `r17` CLEAN, DEPLOY NOT YET AUTHORISED
+## RESULT 1 — READING 1 CONFIRMED, BUILD `r17` CLEAN, DEPLOY NOT YET AUTHORISED
 
 ### The number came back at exactly the prediction
 
@@ -379,10 +379,53 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 **Three defects in one runbook section, each of them a known failure with a known cure, all three caught by the lane rather than by the author.** **The pattern is not carelessness in any single line; it is that an author who cannot execute a command cannot tell a working command from a plausible one.** **The correction that follows from that is structural, not personal: every command in a packet should print something whose *shape* reveals whether it worked.** **`(no output)` cannot distinguish "absent" from "malformed", so a command that can legitimately return nothing is a bad instrument.**
 
+---
+
+## RESULT 2 — `r18` IS LIVE ON `4ad15aa`. ONE READING LEFT, AND IT IS THE FOUNDER'S.
+
+### Deployed
+
+| Check | Result |
+|---|---|
+| `/build.json` | **`4ad15aa72d58b6309bac6d2637cfee7cecbe3b0d`** |
+| `/` | **`307` → `/auth`** |
+| `/programmes` | **`200`** |
+| `/pricing` | **`200`** |
+| `/auth` | **`200`** |
+| `/tutor` | **`200`**, body serves the *"AI Tutor coming soon"* branch — **`VITE_TUTOR_ENABLED=false` is correctly baked and matches `r16`** |
+| running image | **`d82d249e…`** (remote config digest; local manifest-list `f2dd6757…`) |
+| `grep -c 'must be set'` in logs | **`0`** |
+| API / Caddy | **untouched** |
+
+**Rollback chain intact: remote `r16` = `85d463f4…` still present; `r17` tag left at `ebe7d151…`, never-deploy evidence.**
+
+**The `/tutor` check is the one that mattered and it was not on any earlier list.** **A baked feature flag is invisible on every route the deploy checks, because it does not fail — it just quietly serves the other branch.** **Had `VITE_TUTOR_ENABLED` been supplied as `true`, every check above would still have passed and the tutor would have appeared in production by accident.** **The check was added because the flag's value came from a packet rather than from `r16`'s recorded arguments, and a value with no record is a value nobody verified.**
+
+### Two things worth keeping from this deploy
+
+**SSH to the host was intermittently unavailable — three timeouts, then fine, transfer and recreate completing on retry.** **No action, but it is the second infrastructure flake inside a milestone that has already absorbed ten; retries are the correct response to a flaky transport, and re-running the whole sequence from step 1 is not.**
+
+**`r18` is `f2dd6757…` locally and `d82d249e…` on the host — one image with two digests, not two images.** **A manifest list and its config digest name the same artefact under BuildKit.** **It is worth stating because "the image IDs don't match" is the kind of mismatch that gets escalated as an incident.**
+
+### The last reading is deliberately not mine
+
+**Reading 1 was taken by the founder and confirmed 272px on three routes. Reading 2 must also be taken by the founder, for the same reason: the milestone's claim is about what a person sees and how a page feels under a sideways gesture, and no collectable metric answers the second half of that.**
+
+| Route | Expect at 1440 |
+|---|---|
+| `/dashboard` | **`0px`** |
+| `/programmes` | **`0px`** |
+| `/account/billing` | **`0px`** |
+
+**Plus one sideways drag where nothing moves, and confirmation that nothing visually changed: sidebar still 272 wide, `/programmes` still shows three cards at Rs 10,000 and Rs 15,000, `/account/billing` still reads "Not completed".**
+
+**`M1` is accepted on that reading, and not before. `M2` — the token layer and the Daylight palette — does not start until it is.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-11-05 | **`r18` deployed and verified on `4ad15aa`** — `/` 307, `/programmes`/`/pricing`/`/auth`/`/tutor` 200, running image `d82d249e…`, zero `must be set` in the logs, API and Caddy untouched, rollback chain intact. **`/tutor` confirmed serving the coming-soon branch, so `VITE_TUTOR_ENABLED=false` is correctly baked** — **a check added because that value came from a packet rather than from `r16`'s recorded arguments, and a wrong value would have passed every other check silently.** Records the intermittent SSH (retry, not restart-from-step-1), and that the local manifest-list digest and remote config digest naming one image is normal BuildKit behaviour rather than two images. **Reading 2 is left to the founder, deliberately.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **`r18` built from five arguments, not four — the Dockerfile declares `VITE_TUTOR_ENABLED` and this packet did not know it existed**, which is the standing argument for deriving the list from the Dockerfile. **Two of the three pre-flight commands in v1.2 were malformed** — a collapsed escape and a missing `-r` — **and the second printed nothing, which reads as "key absent" on a correct image**; corrected forms are in place, and the boot test now carries `--env-file` because **a bare `docker run` 500s on a correct image, the exact condition `BUILD-FE-019` warns about.** **Success rule stated: a command that can legitimately print nothing is a bad instrument.** | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`, so `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` were absent at build time and `import.meta.env` is inlined into `dist/server` as well as `dist/client`. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10` — and this runbook reproduced it by supplying two of the four required build arguments.** The build section is rewritten to **derive the argument list from the Dockerfile**, require `key_length > 100`, and run the three pre-flight greps and a boot test before production. **Decision: rebuild as `r18`; `r17` keeps its tag as evidence and joins `r7`/`r8`/`r9` as never-deploy.** Records that the rollback was correct and unrequested, and that the permanent fix is `BUILD-FE-029`, a build guard covering all three required variables rather than one. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Reading 1 confirmed: 272px at 1440 on three routes, 0px at 900** — the predicted mechanism, measured by a person with a console after a lane with a full toolchain could not produce it. **`r17` built from `4ad15aa` as image `999463d25ee6`, arm64, `r16` still tagged.** Records that the `w-full` grep matching only line 173 is the proof the fix landed once, and that `VITE_SUPABASE_ANON_KEY` arriving as a build ARG is correct for an anon key but is the pattern to watch. Records that `r17` at 180MB matching `r13`/`r14` makes `r15`/`r16` the outliers, not the reference. | masterpod (Strategy & Capital) |
