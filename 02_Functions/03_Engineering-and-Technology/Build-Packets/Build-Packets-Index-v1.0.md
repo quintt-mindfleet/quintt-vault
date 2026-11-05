@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.73
+version: v1.74
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -42,6 +42,7 @@ related:
   - "[[AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0]]"
   - "[[BUILD-FE-028-app-shell-geometry-v1.0]]"
   - "[[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]"
+  - "[[Design-Milestone-Cadence-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -141,6 +142,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.74 | 2026-11-05 | **`Design-Milestone-Cadence` recorded: the frontend design ships as seven deploys, not one restyle.** Each milestone carries its own rollback tag, a `/build.json` SHA check, a baseline diff, and **one screen for the founder to look at**. **Records the tooling split `BUILD-FE-028` forced**: Arena authors and reads code, **VSCode builds, deploys and measures**, CI runs Playwright from a cache — **and no packet may assume a browser exists in the authoring lane.** Order is frame → colour → geometry → reference screen → remaining screens → dark, **because a restyle judged in a broken frame judges the frame.** | masterpod (Strategy & Capital) |
 | v1.73 | 2026-11-05 | **`BUILD-FE-028` result: the change was made, the measurement was not.** Playwright browsers could not download in that sandbox, so every result is `PREDICTED` and a plausible one-line fix sits unverified — **the packet named exactly this failure mode and then accepted it**. **Records that an unrun test is not a guard**, that **`VITE_API_BASE_URL` failing the build is the B.3 guard working** and must never be "fixed", and that **`'process' not found` means the sandbox installed from `npm` rather than the lockfile**, so its typecheck describes the sandbox. **And records the baseline that needed no browser at all: one console line against the live `r16` deploy.** | masterpod (Strategy & Capital) |
 | v1.72 | 2026-11-05 | **Design direction recorded and the shell fix written.** Four rulings: two themes over one geometry with Daylight first; **authenticated app only, marketing excluded**; **gold demoted to credentials while violet and green carry action**, with the contrast arithmetic that forces green into an "advancing" role instead of a secondary button; Bricolage Grotesque over paid Goga. **`BUILD-FE-028` opens with a prediction that can fail**: if the overflow is not ≈272px at desktop widths, the diagnosis is wrong and no code is changed. **It refuses to restructure the sidebar into flex in this packet and says why** — that moves the scroll container and would silently affect sticky headers, the FAB and scroll restoration. | masterpod (Strategy & Capital) |
 | v1.71 | 2026-11-05 | **`AUDIT-FE-002` result recorded at `1e5c1d1`.** The returned verdict is corrected: **the palette is disciplined — 16 distinct hex literals across 39 components — and the geometry is absent, with 173 arbitrary widths and 12 of 31 tokens ever read.** So the job is a scale, not a palette, and **not a rebuild**: `src/components/ui` holds 15 files used 20/14/12/11 times and 35 of 45 routes import from it. **Two returned numbers are artefacts of their own commands** — `skeleton: 0` is case-sensitivity against 14 real imports, `GST NOT EMPTY` is `GSTIN` — and the second false positive hid a real copy finding on billing. **The shell cause is stated as arithmetic**: `w-full` plus `lg:ml-[17rem]` makes the document exactly 17rem scrollable, and `overflow-x-hidden` on the same element clips its children, not itself. | masterpod (Strategy & Capital) |
