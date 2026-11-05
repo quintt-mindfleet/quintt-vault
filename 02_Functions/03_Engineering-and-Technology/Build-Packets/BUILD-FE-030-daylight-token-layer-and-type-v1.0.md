@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.5
+version: v1.6
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -566,10 +566,79 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **And the founder's check is one screen: the active sidebar pill.** **Violet ground, white label, readable.** **It is 200 pixels from the top-left corner of every authenticated page, which is the most-observed element in the product and therefore the right canary.**
 
+---
+
+## B1 RESULT — SIX RULINGS, AND ONE OF THEM OVERRULES MY OWN EARLIER INSTRUCTION
+
+**The classification is sound, comprehensive, and — for the first time in this arc — the lane corrected its own previous report.** **That has not happened before and it is the behaviour this whole process was built to produce.**
+
+**`STAGE-A-AUDIT-REPORT-PART2.md` counted tints as solid fills, used a truncated `head -60` for its totals, and named two files that do not contain `bg-accent`.** **The lane said so itself, unprompted, before being asked.** **Everything below rests on the corrected numbers.**
+
+### The corrected shape of the change
+
+| Class | Count | Ruling |
+|---|---|---|
+| **A** — solid fill, `text-ink` on the same element | **59** | **`text-ink` → `text-white`** |
+| **B\*** — solid fill, `text-paper` (students:218) | **1** | **keep** — `5.76:1`, passes |
+| **B** — already literal `text-white` | **0** | — |
+| **C** — solid fill, inherits `text-ink` from `Card` (programmes:85) | **1** | **add explicit `text-white`** |
+| **D** — `bg-accent/10` wash (SessionCloserSegment:98) | **1** | **leave** |
+| **E** — no text inside (dots, bars, rules, tracks) | **31** | **leave** |
+| **hover-only** — QueueRow:61, students:214 | **2** | **add `hover:text-white`** |
+| **hover-only** — students:210, `text-paper` | **1** | **keep** |
+
+**Total edits: 62.** **59 class-A, 1 class-C, 2 hover-only.** **No other line changes.**
+
+### Ruling 1 — the tint moves, and I was wrong to say leave it
+
+**`--accent-tint` is the literal `#FFD77A`.** **That is a *gold* tint — the tint of the accent being replaced.**
+
+**My earlier instruction was *"leave `--accent-tint` as it is unless it is derived from `--accent`."* It is not derived, so by the letter it stays.** **The letter is wrong.**
+
+**Leaving it ships two palettes at once: violet buttons on gold-tinted chips.** **And it degrades text, because `--accent` on that tint measures `4.27:1` — where the tint of a violet accent should give the accent somewhere comfortable to sit.**
+
+**`--accent-tint: #EDE0FB`.**
+
+| Tint | vs white (visual weight) | ink on it | accent on it |
+|---|---|---|---|
+| **`#FFD77A` (gold, today)** | 1.38 | 12.89 | **4.27** |
+| **`#EDE0FB` (violet)** | **1.26** | **14.07** | **4.66** ✓ |
+
+**`#EDE0FB` is the lightest violet that keeps `--accent` above `4.5:1` on it.** **Deeper candidates look closer to today's weight and drop the accent below AA; lighter ones pass but wash the chips out.** **This is the point where visual weight yields to legibility, which is the rule this arc has applied everywhere else.**
+
+**And it means the tint is the larger surface of the two:** **102 tint occurrences against 93 solid fills.** **The most visible part of `M2` is not the buttons. It is the chips.**
+
+### Ruling 2 — 62 edits, and the hover-only two are the ones that would have been missed
+
+**`QueueRow:61` and `students:214` carry `hover:bg-accent` with no base fill, so they never appear in a search for a filled element.** **Both go dark-on-violet at `3.02:1` on hover and are correct at rest.** **A defect that only exists while the pointer is over it is the easiest kind to ship.**
+
+**`students:210` uses `hover:text-paper`, which measures `5.76:1` on violet.** **Keep — and keep it *because it is measured*, not because it looks close enough to white.**
+
+### Ruling 3 — the 55 gold glows are re-valued in this commit
+
+**`rgba(230,165,32,…)` — the gold accent — appears 55 times as a shadow or glow.** **Left alone, every violet button in the product carries a gold halo.**
+
+**Re-value to `rgba(134,47,231,…)` at the same alpha.** **`#862fe7` is `rgb(134,47,231)`.** **Mechanical, 55 substitutions, no design judgement: the glow belongs to the accent, and the accent moved.**
+
+### Ruling 4 — `text-accent-text` is deferred, deliberately
+
+**Three occurrences reference a colour that `tailwind.config.js` never defines, so they generate no rule and inherit.** **Defining it now would not fix them — it would *change* them, from inherited to whatever I chose, with no evidence about what they sit on.**
+
+**A pre-existing no-op class is not this packet's business, and guessing its intent is how a palette milestone acquires an unexplained visual change.** **It is recorded as `N-556` and fixed on its own, after those three elements are seen in context.**
+
+### Ruling 5 — `--tutor-tint` is reported, not changed
+
+**`--tutor` moves to `#5f259e` per the direction.** **`--tutor-tint` is a literal whose value has not been inspected.** **Report it in B2; if it is a tint of the old amethyst it moves in the same way, and if it is already violet-family it stays.** **The tutor is flag-off, so this cannot block a deploy.**
+
+### Ruling 6 — the 155 `text-accent` tokens are an improvement, and that is worth knowing
+
+**Gold `text-accent` on paper measures `2.11:1` today.** **Violet measures `5.76:1`.** **So every one of those 155 uses, which nobody has ever looked at, becomes legible for the first time in this commit.** **The `M2` diff will look like a massive colour change; part of what it is doing is repairing text that has been unreadable since it shipped.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.6 | 2026-11-05 | **B1 classified all 142 occurrences and the lane corrected its own previous report unprompted — the first time in this arc a lane has retracted its own numbers, and the reason the totals below can be trusted.** **Six rulings: 62 edits (59 class-A, 1 class-C, 2 hover-only); the 31 no-text and 1 wash occurrences untouched; `text-paper` kept because it measures `5.76:1`.** **Overrules my own earlier instruction on `--accent-tint`, which is the literal `#FFD77A` — a gold tint of the accent being replaced — because leaving it ships violet buttons on gold chips and drops the accent to `4.27:1` on its own tint; it moves to `#EDE0FB`, the lightest violet that keeps the accent above `4.5:1`.** Notes that the tint is the larger surface — **102 occurrences against 93 fills, so `M2`'s most visible change is the chips, not the buttons** — that the two hover-only cases are the ones a filled-element search would miss, that **55 gold `rgba(230,165,32)` glows are re-valued with the accent or every violet button ships with a gold halo**, that **`text-accent-text` is deferred because defining it would change three elements with no evidence of what they sit on**, and that **155 `text-accent` uses go from `2.11:1` to `5.76:1` — the diff will look enormous partly because it repairs text nobody could read.** | masterpod (Strategy & Capital) |
 | v1.5 | 2026-11-05 | **Stage A2 found 39 files on `bg-accent`, 28 `text-ink` candidates and 4 inheritances — and identified the trap that would break the sweep: `grep 'bg-accent'` also matches `bg-accent-tint`, a light wash where ink is `15.20:1` and white is `1.17:1`.** **The two surfaces want opposite fixes, so a blanket `text-ink` → `text-white` would turn correct tint chips into white-on-near-white** — the substring-as-assumption defect applied to a sweep. **Reduces the work to the subset that is a solid `bg-accent`/`bg-accent-hover` on the same element, notes the `-A3` count is a candidate count truncated by `head`, and decides the four inheritances by inspection rather than grep — two of them need nothing.** Records why this step, not the re-value, is `M2`'s real risk: **it is the only edit to 24 existing call sites and its failure mode is correct CSS with an illegible screen, so it ships in the same commit as the re-value and is checked on the sidebar pill.** | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **Stage A returned `0`: nothing uses `advance` or `credential` as a utility, confirmed by a second search on the literal strings — so the four decisions are moot and the predicted trap does not exist.** **The actual trap is `accent`, which has 1707 consumers and inverts its ink: dark ink on gold is `8.25:1` today and `3.02:1` on violet, `1.90:1` on `accent-hover`.** Gold is light and violet is dark, so every dark-on-gold surface — **the active sidebar pill, the avatar circle, the most-used pattern in the product — flips from safe to unsafe in one CSS line**, and the rule is a single sentence rather than a decision list: **anything on `bg-accent` takes `text-white`.** Records the consequence worth naming: **the two tokens with no consumers are the two the design direction is most opinionated about, so `M2` will change no pixel of green or gold — those roles are not implemented at all, and arrive with the screens that earn them.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **PART 1 confirms the app has not changed colour** — every token is the old value, and the live primary action is gold at `2.15:1`, below AA. **Identifies the trap that governs PART 2: `--advance` flips from `6.35:1` to `1.47:1` and `--credential` from `9.12:1` to `2.15:1`, so every existing `text-advance` and `text-credential` becomes illegible with nothing reporting it** — the audit is written as the first step, with four decisions rather than a find-and-replace. **Records two corrections: `#2B2E33` is the current `--ink`, not an invented colour — I inferred its absence from not having grepped, which is the same error as reading `(no output)` as `key absent` — and the favicon correction stands anyway because `#2B2E33` is the outgoing ink, so it is regenerated in the same wave as `r19`.** Contrast values recomputed; the direction's table differs and should follow the measurements. | masterpod (Strategy & Capital) |
