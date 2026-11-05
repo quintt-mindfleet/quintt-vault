@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.6
+version: v1.7
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -48,7 +48,7 @@ related:
 |---|---|---|---|---|
 | **M1** ✅ | **`r18`** | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
 | **M2** ✅ | **`r20`** | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | **`r18`** |
-| **M2.5** | **`r22`** | **opacity modifiers repaired** — 443 class tokens that compile to nothing (`BUILD-FE-032`) | **a card now shows the tinted surface or hairline that was always designed; nothing has become garish** | **`r21`** |
+| **M2.5** ✅ | **`r22`** | **opacity modifiers repaired** — 443 class tokens that compile to nothing (`BUILD-FE-032`) | **a card now shows the tinted surface or hairline that was always designed; nothing has become garish** | **`r21`** |
 | **M3** | **`r23`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r22`** |
 | **M4** | **`r24`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r23`** |
 | **M5** | **`r25`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r24`** |
@@ -190,6 +190,7 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.7 | 2026-11-05 | **`r22` is deployed as `M2.5` — opacity modifiers repaired.** **495 occurrences across 98 distinct tokens (not 443 — the earlier figure came from a narrower name list). 14 channel partners added, guard script wired as `npm run check:tokens`. 97 of 98 tokens now have a rule. `after.css` is +15.6% vs before.** **One residual: `bg-surface/92` in `AppShell.tsx:128` — Tailwind's opacity scale has no 92. Pre-existing, not introduced by M2.5.** **No `.tsx` changed. Hex grep: 0.** | masterpod (Strategy & Capital) |
 | v1.6 | 2026-11-05 | **`r21` is the favicon deploy — an out-of-band asset change, not a milestone.** **The favicon was regenerated on `#111827` with a violet mark (matching the official logo's purple). Deployed separately from `M2` because asset changes may ship out-of-band.** **The ladder shifts one tag again: `M2.5` = `r22`, `M3` = `r23`, `M4` = `r24`, `M5` = `r25`, `M6` = `r26`, `M7` = `r27`.** | masterpod (Strategy & Capital) |
 | v1.5 | 2026-11-05 | **`r20` is deployed as `M2`.** **`r19` was the wrong build — cut from a stale checkout (`fdbb83b`) that predates the PR #28 merge (`d3bc912`). It had no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold. Never deployed.** **`r20` is the correct `M2` build, cut from `main` HEAD `6f6683f`. All gates passed. Bricolage loads. Tokens correct. Verify button violet.** **The ladder shifts one tag again: `M2` = `r20`, `M2.5` = `r21`, `M3` = `r22`, `M4` = `r23`, `M5` = `r24`, `M6` = `r25`, `M7` = `r26`.** | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **Inserts `M2.5` — `BUILD-FE-032`, the repair for 443 class tokens that compile to nothing because Tailwind cannot apply an opacity modifier to a `var()` holding a hex.** It ships no design decision and no component change, and it gets its own tag because every milestone does. **It sits between `M2` and `M3` because `M3` judges whether screens "breathe evenly" and a third of the designed depth has never been painted — tuning geometry against a half-painted product means tuning it twice, the second time after the founder has approved the first.** The ladder is eight deploys rather than seven; **that is not a failure of the plan, it is what a plan cannot anticipate, and the plan's job is to forbid judging geometry against a half-painted product.** | masterpod (Strategy & Capital) |
