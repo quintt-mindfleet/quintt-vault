@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.3
+version: v1.4
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -474,10 +474,52 @@ grep -rnoE '(text|bg|border|ring|from|to|fill|stroke)-(advance|credential)' src 
 5. **The audit's decisions applied, with the commit stating which of the four rows each one fell under.**
 6. **Then the numbers: hex `0`, arbitrary unchanged, `font-display` greater than one, and the token values matching the table exactly.**
 
+---
+
+## STAGE A RESULT — ZERO. THE TRAP I PREDICTED DOES NOT EXIST, AND A BIGGER ONE DOES.
+
+**`text/bg/border/ring/from/to/fill/stroke-advance` and `-credential`: `0` occurrences. Nothing uses them.** **A second, independent search — the literal strings `advance` and `credential` across `src` — returned only comments, API paths and the token definitions themselves.** **Two patterns, same answer: these two tokens have no consumers.**
+
+**So the four decisions are moot and the earlier warning was wrong in the right direction.** **I predicted the danger was `advance` and `credential`; it is neither.**
+
+### The real trap is the token used 1707 times
+
+**`--accent` goes from gold `#E6A520` to violet `#862fe7`.** **Contrast, recomputed:**
+
+| Pairing | Now | After |
+|---|---|---|
+| **dark ink on accent** | **8.25:1** ✓ | **3.02:1** ✗ |
+| white on accent | 2.15:1 ✗ | **5.88:1** ✓ |
+| dark ink on accent-hover | 5.91:1 ✓ | **1.90:1** ✗ |
+| white on accent-hover | 3.00:1 ✗ | 9.35:1 ✓ |
+
+**Gold is a light colour and violet is a dark one, so the re-value inverts which ink belongs on top.** **Every element that puts dark text on `bg-accent` today becomes unreadable — and the active sidebar pill in the founder's screenshots is exactly that: a gold pill with dark ink, `8.25:1`, about to become `3.02:1`.**
+
+**The avatar circle is the same.** **The whole "gold surface with dark lettering" family — and it is the most-used pattern in the product — flips from safe to unsafe in one line of CSS.**
+
+**So the audit that was needed was not the one I wrote.** **It is this one:**
+
+```bash
+grep -rn 'bg-accent' src | wc -l
+grep -rln 'bg-accent' src
+grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
+```
+
+**And the rule for the fix is not a decision list, it is one rule: after the re-value, anything sitting on `bg-accent` or `bg-accent-hover` takes `text-white`.** **`text-ink` on violet is `3.02:1` and `text-ink` on `accent-hover` is `1.90:1`; neither is arguable.**
+
+**Where white was already correct — white on gold at `2.15:1` — the re-value silently repairs it.** **That is the one place this change improves the product without anyone asking.**
+
+### Why this is better news than it sounds
+
+**The two tokens with no consumers were the two the design direction is most opinionated about — advance and credential.** **That means the green and the gold *roles* are not implemented at all yet.** **There is nothing to re-value, because there is nothing there.**
+
+**Re-valuing them in `M2` therefore changes no pixel.** **That is fine and worth stating plainly so nobody expects a green button to appear: `M2`'s visible change is violet, ink, line, and the fonts.** **Green and gold arrive with the screens that earn them, in `M3`–`M6`.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-11-05 | **Stage A returned `0`: nothing uses `advance` or `credential` as a utility, confirmed by a second search on the literal strings — so the four decisions are moot and the predicted trap does not exist.** **The actual trap is `accent`, which has 1707 consumers and inverts its ink: dark ink on gold is `8.25:1` today and `3.02:1` on violet, `1.90:1` on `accent-hover`.** Gold is light and violet is dark, so every dark-on-gold surface — **the active sidebar pill, the avatar circle, the most-used pattern in the product — flips from safe to unsafe in one CSS line**, and the rule is a single sentence rather than a decision list: **anything on `bg-accent` takes `text-white`.** Records the consequence worth naming: **the two tokens with no consumers are the two the design direction is most opinionated about, so `M2` will change no pixel of green or gold — those roles are not implemented at all, and arrive with the screens that earn them.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **PART 1 confirms the app has not changed colour** — every token is the old value, and the live primary action is gold at `2.15:1`, below AA. **Identifies the trap that governs PART 2: `--advance` flips from `6.35:1` to `1.47:1` and `--credential` from `9.12:1` to `2.15:1`, so every existing `text-advance` and `text-credential` becomes illegible with nothing reporting it** — the audit is written as the first step, with four decisions rather than a find-and-replace. **Records two corrections: `#2B2E33` is the current `--ink`, not an invented colour — I inferred its absence from not having grepped, which is the same error as reading `(no output)` as `key absent` — and the favicon correction stands anyway because `#2B2E33` is the outgoing ink, so it is regenerated in the same wave as `r19`.** Contrast values recomputed; the direction's table differs and should follow the measurements. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **The token layer already existed.** `tailwind.config.js` maps twenty-one names to `var()` under *"Design-System.md v0.3 ratified tokens"* — **so `M2` is a re-valuing, not an introduction, and this packet's premise was wrong in a way that changes the work.** Four corrections: **the palette values were not changed, only commented**, so the app has not altered colour and every acceptance number passes anyway; **keep `accent` and alias `action`** rather than renaming 1707 call sites inside a palette milestone; **`success` must stay Verdant `#2E6B46`** because re-valuing it to `#7fee64` turns existing status text illegible at `1.47:1`; and **`Bricolage` is not loaded by anything**, so the type step has not happened either. Records that `git diff HEAD~1 HEAD` returned the entire repository and is therefore not an instrument for this branch. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **First return reviewed and not accepted:** two files changed means no component was recoloured, so "0 unexplained hex" can only describe the token file; **Tailwind received four of the twelve colour names, and `action` was not among them**, so the violet cannot be applied anywhere; **`407` does not match the audit's `173`** and the instruments were never reconciled; **the geometry proof cannot match a colour utility at all**, so a clean zero is indistinguishable from an untouched tree — **the same ambiguity as `(no output)`, in the check written the same week as that lesson.** Replaces it with three consumption greps that cannot succeed while printing nothing, and records that a Tailwind mapping nobody uses compiles to nothing. | masterpod (Strategy & Capital) |

@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.2
+version: v1.3
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -51,7 +51,7 @@ related:
 | **M3** | **`r20`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r19`** |
 | **M4** | **`r21`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r20`** |
 | **M5** | **`r22`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r21`** |
-| **M6** | **`r23`** | **remaining authenticated screens** — My Learning, lesson, account ×3 | **each screen once, at the milestone, not drip-fed** | **`r22`** |
+| **M6** | **`r23`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r22`** |
 | **M7** | **`r24`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r23`** |
 
 **`r18` is `M1`, not `M2`.** **The ladder was written before the shell fix was deployed, and the `r17` outage consumed a tag: `r17` is the broken image kept as evidence, and the accepted `M1` is `r18`.** **Every milestone below therefore sits one tag later than the first draft.** **Tags are allocated by the deploy, not by the plan — a plan that fixes tags in advance will be wrong the first time something has to be rebuilt, and a tag that was served to production can never be reused.**
@@ -129,10 +129,47 @@ related:
 
 **And one consequence worth stating: because tags are allocated at the deploy, an out-of-band deploy takes the next free tag and the milestone below it moves up.** **That is the ladder working, not breaking.** **The tags in §2 are indicative from here on; the rule is "next free tag", which is the only rule that survives a rebuild.**
 
+---
+
+## 8. What the account screens revealed, and the milestone that has to absorb it
+
+**Three screenshots of `/account/profile`, `/account/preferences` and `/account/billing` on live `r18`, taken by a signed-in administrator.**
+
+**Two of them close questions; three of them open work that no current milestone owns.**
+
+### Closed: the profile defect does not exist
+
+**The 428px preview that showed *"Your programme is available; profile details could not be loaded"* was an unauthenticated Playwright session.** **A signed-in administrator's `/account/profile` renders in full — name, email, locale, timezone, phone, avatar, onboarding answers.**
+
+**That question has been open for three deploys and outranked every colour decision in this document, because a broken profile endpoint outranks a palette.** **It is not broken.** **The lane's original interpretation was correct and the doubt should never have been recorded as a risk without first asking whether the session was signed in.**
+
+### Open: the three account screens have no composition at all
+
+**They render inside the styled shell and then stop being styled.** **No page container, no horizontal padding, no type hierarchy — `Profile` sits at the same size and weight as `Anand Ganesan`, which sits at the same size as `Not completed`.** **Native form controls: a browser `Choose file` button, default checkboxes, a default file input.** **The `Phone` label appears twice on `/account/profile`, once as a label and once above the empty value and its `Save phone` button.**
+
+**This is not "geometry absent" in the sense `AUDIT-FE-002` measured.** **That audit found `173` arbitrary values — which is a vocabulary problem. This is a page with no layout wrapper at all, and the two need different work.**
+
+**Neither `M2` nor `M3` fixes it.** **`M2` changes colour and type. `M3` replaces existing arbitrary values with scale values — and there are no values here to replace.** **A screen composed of bare `<h1>` and `<label>` elements is not improved by a larger spacing scale.**
+
+**So `M6` is amended, and it is the honest place for it: these three screens are not "restyled", they are *composed* — container, type scale, form controls, and the duplicated label removed.** **That is a bigger job than the milestone row implied, and it should be said now rather than discovered at `M6`.**
+
+### Open: the shell has two visible clipping defects that the metric cannot see
+
+**First: sidebar navigation scrolls under the wordmark, and a nav group label is clipped mid-line.** **It sits at a different height on each of the three screenshots, which means it is scroll position, not a fixed overlap.**
+
+**Second: the content header's right-hand label is cut mid-word — `ACADEMY · M` — with no ellipsis, flush to the viewport edge.**
+
+**Both matter for one reason that is worth recording as a lesson.** **`<main>` carries `overflow-x-hidden`, and `M1`'s acceptance was `scrollWidth - clientWidth === 0`.** **That metric measures scrollbars.** **`overflow-x-hidden` converts a wide element from a scrollbar into a silent clip — so the reading is `0` whether the layout fits or whether something is being cut off at the edge.**
+
+**`M1` stands: the founder's complaint was a page that slid sideways under the sidebar, and it no longer does, and the drag confirms what the number said.** **But the number cannot distinguish "fits" from "clipped", and the screenshots show clipping.** **So the remaining defect is real, it is smaller than the original, and it belongs to `M3` — which is about the geometry that produces it.**
+
+**The lesson is the one this arc keeps relearning: a metric that can be satisfied by a different mechanism than the one it names is not a measurement of that mechanism.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-11-05 | **Adds §8, from three screenshots of the account screens on live `r18`.** Closes a question that had outranked every colour decision for three deploys: **`/account/profile` renders fully for a signed-in administrator, so the 428px "profile details could not be loaded" was an unauthenticated session and not a defect.** Opens work no milestone owns: **the three account screens have no composition at all** — no container, no type hierarchy, native form controls, a duplicated `Phone` label — **which is a page with no layout wrapper rather than the `173`-value vocabulary problem, so neither `M2` nor `M3` fixes it, and `M6` is amended from "restyled" to "composed".** Records two clipping defects the metric cannot see — **nav scrolling under the wordmark, and the content header cut at the viewport edge** — and the reason: **`overflow-x-hidden` converts a wide element from a scrollbar into a silent clip, so `scrollWidth - clientWidth === 0` reads the same whether the layout fits or is being cut off.** `M1` stands; `M3` inherits the remainder. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **Adds §7, out-of-band deploys.** A change may take its own tag between milestones if it cannot alter any screen the milestone's judgement is about — **the favicon, icons and metadata qualify, because they appear in the tab and not on the page; a palette does not, even though it is "only colour".** Out-of-band changes keep their own commit and tag and never enter a milestone image, because a rollback tag that contains an unjudged change is a rollback tag that cannot be reasoned about. **States the consequence plainly: an out-of-band deploy takes the next free tag and the milestone above it moves, and the §2 tags are indicative from here on.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **`M1` accepted on `r18`.** The ladder is renumbered one tag later — `r18` is `M1`, not `M2` — because the `r17` outage consumed a tag and a tag that served production can never be reused. **Records the general rule: tags are allocated by the deploy, not by the plan; a plan that fixes tags in advance is wrong the first time something must be rebuilt.** **Settles §6: `M2` ships the palette across every screen at once**, because a per-screen sequence makes every intervening screenshot ambiguous, and the risk it was meant to reduce is answered instead by the geometry count staying at `173`. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial cadence. Seven milestones, each one deploy with its own rollback tag, ordered so that frame precedes colour, colour precedes geometry, and dark comes last. Records the tooling split forced by `BUILD-FE-028` — **Arena authors, VSCode measures, and no packet may assume a browser exists in the lane** — and the four things every milestone deploy must carry. States that a milestone is accepted by the founder looking at one screen, not by a suite, on the evidence that every real defect in this arc was found by a person looking. | masterpod (Strategy & Capital) |
