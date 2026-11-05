@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.95
+version: v1.96
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -152,6 +152,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.96 | 2026-11-05 | **`r23` is deployed — shadow fix works, engaging content live.** **`.shadow-ds-shadow` present in live CSS. Old arbitrary shadow rules: 0. `/programmes` SSR returns "Programmes" heading and "Every price is shown in full."** **Test note: 3 tests time out at the default 5s under arm64 emulation. Pass with `--testTimeout=20000`.** **Cadence v1.8: ladder shifts again — `M3` = `r24`, `M4` = `r25`, `M5` = `r26`, `M6` = `r27`, `M7` = `r28`.** **`BUILD-FE-032` v1.3.** | masterpod (Strategy & Capital) |
 | v1.95 | 2026-11-05 | **Shadow was also silently broken — `shadow-[var(--shadow)]` never rendered, same class of `var()` opacity failure, different code path.** **Fixed in `card.tsx` and `TutorFAB.tsx` (`shadow-ds-shadow`).** **Engaging content added to `/programmes`: card facts, badges, icons, heading change, "Start now" button. Commit a398db8, 3 files, +97 −13.** **Still open: `text-accent-text` 99 uses across 36 files (not 3 sites). `bg-surface/92` no rule.** **`BUILD-FE-032` v1.2.** | masterpod (Strategy & Capital) |
 | v1.94 | 2026-11-05 | **`r22` is deployed as `M2.5`** — opacity modifiers repaired. 495 occurrences across 98 distinct tokens (not 443). 14 channel partners added, guard script wired. 97 of 98 tokens now emit. One residual: `bg-surface/92` (Tailwind opacity scale has no 92). No `.tsx` changed. Hex grep: 0. **Cadence v1.7: `M2.5` ✅. `BUILD-FE-032` v1.1.** | masterpod (Strategy & Capital) |
 | v1.93 | 2026-11-05 | **`r21` is the favicon deploy — out-of-band asset change, not a milestone.** **Favicon is live: violet mark on `#111827`. All six assets serve `200`. No broken links.** **16px trade-off: violet is murkier than gold at 16px but matches the official logo at 512px.** **Cadence v1.6: ladder shifts again — `M2.5` = `r22`, `M3` = `r23`, etc.** | masterpod (Strategy & Capital) |

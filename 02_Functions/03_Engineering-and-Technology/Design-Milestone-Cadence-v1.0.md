@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.7
+version: v1.8
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -49,17 +49,19 @@ related:
 | **M1** ✅ | **`r18`** | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
 | **M2** ✅ | **`r20`** | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | **`r18`** |
 | **M2.5** ✅ | **`r22`** | **opacity modifiers repaired** — 443 class tokens that compile to nothing (`BUILD-FE-032`) | **a card now shows the tinted surface or hairline that was always designed; nothing has become garish** | **`r21`** |
-| **M3** | **`r23`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r22`** |
-| **M4** | **`r24`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r23`** |
-| **M5** | **`r25`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r24`** |
-| **M6** | **`r26`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r25`** |
-| **M7** | **`r27`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r26`** |
+| **M3** | **`r24`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r23`** |
+| **M4** | **`r25`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r24`** |
+| **M5** | **`r26`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r25`** |
+| **M6** | **`r27`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r26`** |
+| **M7** | **`r28`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r27`** |
 
 **`r18` is `M1`, not `M2`.** **The ladder was written before the shell fix was deployed, and the `r17` outage consumed a tag: `r17` is the broken image kept as evidence, and the accepted `M1` is `r18`.** **Every milestone below therefore sits one tag later than the first draft.** **Tags are allocated by the deploy, not by the plan — a plan that fixes tags in advance will be wrong the first time something has to be rebuilt, and a tag that was served to production can never be reused.**
 
 **`r19` was the wrong `M2` build.** **It was cut from a stale checkout (`fdbb83b`) that predates the merge of the lane's `M2` work into `main` (PR #28, `d3bc912`). The build had no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold. It was never deployed.** **`r20` is the correct `M2` build, cut from `main` HEAD `6f6683f`. It is deployed and live.** **The ladder therefore shifts one tag again: `M2` is `r20`, `M2.5` is `r21`, and every milestone after is one tag later than the v1.4 draft.**
 
 **`r21` is the favicon deploy — an out-of-band asset change, not a milestone.** **The favicon was regenerated on `#111827` with a violet mark (matching the official logo's purple). It was deployed separately from `M2` because it is an asset change, and asset changes may ship out-of-band.** **The ladder shifts one tag again: `M2.5` is `r22`, `M3` is `r23`, and every milestone after is one tag later than the v1.5 draft.**
+
+**`r23` is the shadow fix and engaging content — not a milestone.** **The M2.5 opacity repair (r22) was necessary but not sufficient: the cards still looked flat because `shadow-[var(--shadow)]` never rendered. Tailwind cannot decompose `var()` inside arbitrary values for shadow utilities — same class of silent failure, different code path.** **The fix is `shadow-ds-shadow` in `card.tsx` and `TutorFAB.tsx`.** **The founder also asked for engaging content on `/programmes`: card facts, badges, icons, heading change, "Start now" button.** **The ladder shifts one tag again: `M3` is `r24`, and every milestone after is one tag later than the v1.6 draft.**
 
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
@@ -190,6 +192,7 @@ related:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.8 | 2026-11-05 | **`r23` is the shadow fix and engaging content — not a milestone.** **The M2.5 opacity repair was necessary but not sufficient: `shadow-[var(--shadow)]` never rendered. Same class of silent failure, different code path. Fix: `shadow-ds-shadow` in `card.tsx` and `TutorFAB.tsx`.** **Engaging content added to `/programmes`: card facts, badges, icons, heading change, "Start now" button.** **The ladder shifts one tag again: `M3` = `r24`, `M4` = `r25`, `M5` = `r26`, `M6` = `r27`, `M7` = `r28`.** | masterpod (Strategy & Capital) |
 | v1.7 | 2026-11-05 | **`r22` is deployed as `M2.5` — opacity modifiers repaired.** **495 occurrences across 98 distinct tokens (not 443 — the earlier figure came from a narrower name list). 14 channel partners added, guard script wired as `npm run check:tokens`. 97 of 98 tokens now have a rule. `after.css` is +15.6% vs before.** **One residual: `bg-surface/92` in `AppShell.tsx:128` — Tailwind's opacity scale has no 92. Pre-existing, not introduced by M2.5.** **No `.tsx` changed. Hex grep: 0.** | masterpod (Strategy & Capital) |
 | v1.6 | 2026-11-05 | **`r21` is the favicon deploy — an out-of-band asset change, not a milestone.** **The favicon was regenerated on `#111827` with a violet mark (matching the official logo's purple). Deployed separately from `M2` because asset changes may ship out-of-band.** **The ladder shifts one tag again: `M2.5` = `r22`, `M3` = `r23`, `M4` = `r24`, `M5` = `r25`, `M6` = `r26`, `M7` = `r27`.** | masterpod (Strategy & Capital) |
 | v1.5 | 2026-11-05 | **`r20` is deployed as `M2`.** **`r19` was the wrong build — cut from a stale checkout (`fdbb83b`) that predates the PR #28 merge (`d3bc912`). It had no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold. Never deployed.** **`r20` is the correct `M2` build, cut from `main` HEAD `6f6683f`. All gates passed. Bricolage loads. Tokens correct. Verify button violet.** **The ladder shifts one tag again: `M2` = `r20`, `M2.5` = `r21`, `M3` = `r22`, `M4` = `r23`, `M5` = `r24`, `M6` = `r25`, `M7` = `r26`.** | masterpod (Strategy & Capital) |
