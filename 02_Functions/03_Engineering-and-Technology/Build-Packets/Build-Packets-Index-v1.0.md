@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.71
+version: v1.72
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -40,6 +40,8 @@ related:
   - "[[BUILD-PLATFORM-026-programme-identity-and-account-surfaces-v1.0]]"
   - "[[BUILD-PLATFORM-027-closing-the-platform-v1.0]]"
   - "[[AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0]]"
+  - "[[BUILD-FE-028-app-shell-geometry-v1.0]]"
+  - "[[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -58,6 +60,7 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
+| `BUILD-FE-028` | academy-frontend | 5 | **The horizontal overflow, one property, with a falsifiable prediction of ≈272px and a permanent Playwright assertion.** **First design-workstream build packet.** |
 | `AUDIT-FE-002` | academy-frontend | 13 | **RAN 5 NOV at `1e5c1d1`.** Verdict: **colour is disciplined, geometry is absent** — 16 hex literals against 173 arbitrary widths. Not a rebuild. Shell overlap is arithmetic: `w-full` + `lg:ml-[17rem]`. |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
@@ -138,6 +141,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.72 | 2026-11-05 | **Design direction recorded and the shell fix written.** Four rulings: two themes over one geometry with Daylight first; **authenticated app only, marketing excluded**; **gold demoted to credentials while violet and green carry action**, with the contrast arithmetic that forces green into an "advancing" role instead of a secondary button; Bricolage Grotesque over paid Goga. **`BUILD-FE-028` opens with a prediction that can fail**: if the overflow is not ≈272px at desktop widths, the diagnosis is wrong and no code is changed. **It refuses to restructure the sidebar into flex in this packet and says why** — that moves the scroll container and would silently affect sticky headers, the FAB and scroll restoration. | masterpod (Strategy & Capital) |
 | v1.71 | 2026-11-05 | **`AUDIT-FE-002` result recorded at `1e5c1d1`.** The returned verdict is corrected: **the palette is disciplined — 16 distinct hex literals across 39 components — and the geometry is absent, with 173 arbitrary widths and 12 of 31 tokens ever read.** So the job is a scale, not a palette, and **not a rebuild**: `src/components/ui` holds 15 files used 20/14/12/11 times and 35 of 45 routes import from it. **Two returned numbers are artefacts of their own commands** — `skeleton: 0` is case-sensitivity against 14 real imports, `GST NOT EMPTY` is `GSTIN` — and the second false positive hid a real copy finding on billing. **The shell cause is stated as arithmetic**: `w-full` plus `lg:ml-[17rem]` makes the document exactly 17rem scrollable, and `overflow-x-hidden` on the same element clips its children, not itself. | masterpod (Strategy & Capital) |
 | v1.70 | 2026-11-05 | **`AUDIT-FE-002` added and the design workstream opened.** Thirteen read-only steps: the app-shell overlap diagnosed from quoted class strings rather than a screenshot, a route and component inventory with a **page-level duplication census**, a token and arbitrary-value count, a colour and type census, state coverage, responsive and accessibility floors, three absence checks, and a thirteen-part bundle. **It decides which of three questions the design work can honestly be called** — a restyle, a systemisation, or a rebuild — **before any colour is chosen.** | masterpod (Strategy & Capital) |
 | v1.69 | 2026-11-05 | **`BUILD-PLATFORM-027` v2.7 adds D.7: step 4's write paths are VERIFIED.** Phone write `200` confirmed by API and column; both preference writes `201`; billing `200`; **restore diff EMPTY**; consent rows 5 → 7, permanent. **And `profiles.phone` writes cleanly — three deploys passed a hazard that never existed**, when a five-minute token probe would have said so. **Records that preferences return `201`, not `200`**, so a mutation accepting only 200 would append, refetch and still show an error; **that the bill cannot say what was bought** (`programme_label` "Programme", `sku` null on all seven payments, Rs 2,500 against Rs 10,000); and that **`status_label` is the API's copy, so the `D.4` grep checked the wrong file.** | masterpod (Strategy & Capital) |
