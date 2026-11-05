@@ -3,7 +3,7 @@ title: "BUILD-FE-031 — The favicon, and the brand asset it is derived from"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -220,9 +220,48 @@ docker run --rm --entrypoint sh local/academy-frontend:<tag> -c \
 
 **And it has not been looked at by a person yet.** **The lane generated a preview and described it; a description of an image is not an image.** **A fresh profile is still the only instrument.**
 
+---
+
+## REVIEW 2 — I WAS WRONG ABOUT THE GROUND. IT IS THE CURRENT `--ink`, WHICH MAKES THE FIX DIFFERENT, NOT UNNECESSARY.
+
+**`grep` on `tokens.css` returned `--ink: #2B2E33`.**
+
+**So `#2B2E33` is not an invented fifth ink.** **It is the value the app's `--ink` holds today**, and the lane's justification — *"matches the identity's primary text ink"* — was **literally true**. **The favicon was derived from the palette as it actually exists, which is exactly what it should have been derived from.**
+
+**My review said it *"appears in no token file"*.** **I never grepped the token file.** **I had the design target's `--ink` (`#111827`) and reasoned from the target as though it were the present.**
+
+**That is absence inferred from not having looked** — **the same error as reading `(no output)` as `key absent`, which this arc has now catalogued three times, and this time the author was me.** **The lane's work was more careful than its reviewer's.**
+
+### The correction stands, for a completely different reason
+
+**`#2B2E33` is the *outgoing* ink.**
+
+**Once `M2` re-values `--ink` to `#111827`, an icon built on `#2B2E33` becomes the only surface in the product carrying a retired palette value.** **Nothing breaks — it is fifteen pixels in a tab — and that is precisely why it would survive for a year.**
+
+**So the favicon is regenerated, and the reason is now stated correctly: not "the colour is invented" but "the colour is being retired, and the icon must change light when the app does."**
+
+### Sequencing, which is the only real change to this packet
+
+**Regenerate in the same wave as `r19`, not before it.**
+
+**If the favicon ships on its own tag today, the product spends a week with a `#2B2E33` icon over a `#111827` interface** — **two near-blacks a shade apart, which reads as a mistake rather than as a design, and is invisible to everyone except the person who chose both.**
+
+**That does not contradict §7 of the cadence — out-of-band deploys are still permitted — it just means this one is not out of band, because it is part of the same colour change.**
+
+### The other three corrections, unchanged
+
+**`public/favicon-16x16-preview.png` is a working file in a published directory and ships in every image.**
+**Dereferencing `favicon-16x16.png` and `favicon-32x32.png` is not deleting them.**
+**`logo-source.png` and `logo-source.jpg` are committed with equal standing and nothing says which is authoritative.**
+
+### And still nobody has looked at it
+
+**`https://learn.quintt.co.in` in a fresh profile, in both tab-bar colours.** **The lane described an image; a description of an image is not an image.** **This remains the only instrument, and it is still outstanding.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-05 | **Corrects the previous review's central claim: `#2B2E33` is the current `--ink`, not an invented colour** — the lane derived the ground from the palette as it actually exists and was right to. **The reviewer had not grepped the token file and reasoned from the design target as though it were the present — absence inferred from not having looked, the same error as reading `(no output)` as `key absent`.** The correction survives on a better ground: **`#2B2E33` is the outgoing ink, so the icon must be regenerated in the same wave as `r19`, or the product spends a week with an icon a shade darker than its own interface.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Delivered as PR #26 / `bdd3c7a` and reviewed.** The step-1 judgement was made correctly: the mark alone, wordmark excluded because six letters cannot survive sixteen pixels, gold preserved. **Three corrections: the ground `#2B2E33` is an invented fifth ink and `--ink #111827` is both governed and 8.25:1 instead of 6.34:1; `favicon-16x16-preview.png` is a working file committed into a published directory; and dereferencing the old `favicon-16x16.png`/`favicon-32x32.png` is not deleting them.** Records that two source files were committed with equal standing and no statement of which is authoritative, and that **the PR merged before the `16px` look was recorded — for asset changes the merge is the deploy, so that look is the last chance and not the confirmation.** | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written on the founder's request to add the official logo as a favicon. **Establishes that a favicon is a repository file that ships in the image, not an upload — a file placed on the host is deleted by the next recreate and the browser cache hides it for weeks.** The one design judgement is isolated: **a horizontal lockup cannot survive `16px`, so the favicon is the mark alone, and if no mark exists the packet stops rather than cropping a wordmark.** Requires the source asset to be committed beside the derived sizes, `apple-touch-icon` to be opaque, a maskable variant with an 80% safe zone, a `16px` render that a person looks at, and a check that the files reached the built output — **because files in `public/` that did not reach the image produce the most confusing state available: the new SHA in `/build.json` and the old icon in the tab.** Restates that the logo keeps gold, because the palette's gold restriction governs actions and credentials, not the identity. | masterpod (Strategy & Capital) |
