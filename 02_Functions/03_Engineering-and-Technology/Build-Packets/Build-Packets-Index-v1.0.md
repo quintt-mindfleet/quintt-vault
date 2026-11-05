@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.69
+version: v1.70
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -39,6 +39,7 @@ related:
   - "[[BUILD-FE-025-r12-dashboard-v1.0]]"
   - "[[BUILD-PLATFORM-026-programme-identity-and-account-surfaces-v1.0]]"
   - "[[BUILD-PLATFORM-027-closing-the-platform-v1.0]]"
+  - "[[AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -57,6 +58,7 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-PL-001` | academy-platform | 12 | Migration head, the deploy gate, and whether the organisation and programme dimensions exist |
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
+| `AUDIT-FE-002` | academy-frontend | 13 | **Is the visual language a system or a set of page-level decisions** — the shell overlap diagnosed from its class strings, a component duplication census, and a token count. **Opens the design workstream.** |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
 | `BUILD-BR-003` | **all five at once** | 7 | **The write step.** Merges `main` to production parity by the shortest-containing-branch rule, preserves the five single-copy branches, and cleans up only what ancestry proves |
@@ -136,6 +138,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.70 | 2026-11-05 | **`AUDIT-FE-002` added and the design workstream opened.** Thirteen read-only steps: the app-shell overlap diagnosed from quoted class strings rather than a screenshot, a route and component inventory with a **page-level duplication census**, a token and arbitrary-value count, a colour and type census, state coverage, responsive and accessibility floors, three absence checks, and a thirteen-part bundle. **It decides which of three questions the design work can honestly be called** — a restyle, a systemisation, or a rebuild — **before any colour is chosen.** | masterpod (Strategy & Capital) |
 | v1.69 | 2026-11-05 | **`BUILD-PLATFORM-027` v2.7 adds D.7: step 4's write paths are VERIFIED.** Phone write `200` confirmed by API and column; both preference writes `201`; billing `200`; **restore diff EMPTY**; consent rows 5 → 7, permanent. **And `profiles.phone` writes cleanly — three deploys passed a hazard that never existed**, when a five-minute token probe would have said so. **Records that preferences return `201`, not `200`**, so a mutation accepting only 200 would append, refetch and still show an error; **that the bill cannot say what was bought** (`programme_label` "Programme", `sku` null on all seven payments, Rs 2,500 against Rs 10,000); and that **`status_label` is the API's copy, so the `D.4` grep checked the wrong file.** | masterpod (Strategy & Capital) |
 | v1.68 | 2026-11-05 | **`BUILD-PLATFORM-027` v2.6 adds B.8 and D.6.** `r5` `c421a60` and `r16` `1e5c1d1` are live: **`/programmes` renders three cards under a heading that says three**, `/v1/offers` went 404 → 200, and only the two services were recreated. **Records that `sort_order` was reported as a difference rather than waved through**, with a collision note. **And that step 4 is unverified for the third consecutive attempt** — the browser is missing but was never the instrument needed: a minted token already produced a 200 on this packet, so the write checks split from the rendering check, and **`phone` is named as the highest-value unknown three deploys have now passed.** | masterpod (Strategy & Capital) |
 | v1.67 | 2026-11-05 | **`BUILD-PLATFORM-027` v2.5 adds B.7.5 and D.5.** The third card is built — `GET /v1/offers` proven unauthenticated at 200 against the live database, **three cards rendered, and the offer-unavailable path exercised rather than assumed**. **Step 4 is built** with all seven refusals checked and `profiles.phone`/`avatar_path` confirmed live. **Records three corrections: my preference route spec was wrong and the source was right; the zero-amount grep was cleared by editing a timestamp fixture, so it is now scoped to components and routes; and nothing in either half is proven, because all five account operations returned 401 with no session. | masterpod (Strategy & Capital) |
