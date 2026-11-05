@@ -1,0 +1,176 @@
+---
+title: "BUILD-FE-031 — The favicon, and the brand asset it is derived from"
+type: build-packet
+doc_kind: build
+status: active
+version: v1.0
+date: 2026-11-05
+owner: Engineering
+agent_scope: internal-exclude
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-031-favicon-and-brand-asset-v1.0.md"
+tags: [build-packet, frontend, design, brand, favicon, asset]
+related:
+  - "[[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]"
+  - "[[Design-Milestone-Cadence-v1.0]]"
+  - "[[BUILD-FE-030-daylight-token-layer-and-type-v1.0]]"
+  - "[[Build-Packets-Index-v1.0]]"
+---
+
+# BUILD-FE-031 — The favicon, and the brand asset it is derived from
+
+> **A favicon is not an image uploaded to a server. It is a file in the repository that ships inside the image.** **The derivation is mechanical; the one judgement in this packet is what survives at `16px`.**
+
+**This is an out-of-band change: it touches no screen, so it cannot contaminate a milestone's judgement.** **It is still its own commit and its own tag.**
+
+---
+
+## RULES
+
+1. **Not an upload.** **The files go into the repository — from there into the image, from there into the container.** **Nothing is `scp`'d, and nothing is written into a running container.** **A file placed on the host is deleted by the next recreate, and that failure is silent for weeks because the browser cache keeps serving the old icon.**
+2. **The source asset is committed, not just the derived sizes.** **A favicon regenerated in a year must not require finding the original again.**
+3. **The mark keeps the brand colours.** **Gold on the logo and wordmark is the one place gold is permitted and it stays permitted here.** **Do not recolour the mark violet to "match the palette" — the favicon is an identity, not an action.**
+4. **No change to any `.tsx` except the root document's `<head>`-equivalent.** **If a component needs editing, stop and say which and why.**
+5. **One commit. No deploy from this document.**
+
+---
+
+## Step 0 — What is already there
+
+```bash
+ls -la public/ 2>/dev/null; grep -rn "icon" app/root.tsx index.html 2>/dev/null | head -20
+```
+
+**Paste both.** **Three possible states, and they lead to different work:**
+
+| Found | Meaning |
+|---|---|
+| **nothing** | the browser is requesting `/favicon.ico` and getting a 404 or the framework default |
+| **a framework default** (`vite.svg`, `react.svg`, a `favicon.ico` nobody recognises) | **the placeholder ships** — this is the common case and the one worth fixing |
+| **a `link rel="icon"` already pointing somewhere** | **that is the file to replace, and the tags to extend** |
+
+---
+
+## Step 1 — The one design decision: what survives at `16px`
+
+**A favicon is rendered at `16×16` in a tab, `32×32` on a retina tab, `180×180` on an iOS home screen, and `512×512` by an install prompt.** **The `16px` case is the only one that constrains the artwork.**
+
+**If the official logo is a horizontal lockup — a mark beside a wordmark — the wordmark cannot be in the favicon.** **Six or seven letters across sixteen pixels is a grey smudge, and it will read as a rendering fault rather than as a brand.**
+
+**So:**
+
+- **If the logo has a mark (a symbol, monogram, or device), the favicon is the mark alone, centred, on the brand surface.**
+- **If it does not, and the wordmark is the only asset, STOP and say so.** **A cropped wordmark is a worse outcome than the framework default, because it looks deliberate.**
+
+**Also decide, and state it: the ground.** **A mark on transparency disappears or vibrates depending on whether the tab bar is light or dark.** **A square or rounded-square ground in the brand surface colour is more reliable in a tab than a transparent glyph, and it also makes the icon look intentional on a bookmarks bar.**
+
+---
+
+## Step 2 — Derive the sizes
+
+**Use whatever is available in the lane — `magick`/`convert`, or `python3 -c` with Pillow.** **The derivation is deterministic; do not hand-draw.**
+
+| File | Size | Purpose |
+|---|---|---|
+| `public/favicon.ico` | **16 + 32 multi-resolution** | the default request every browser makes first |
+| `public/favicon-32.png` | **32** | retina tab |
+| `public/apple-touch-icon.png` | **180** | iOS home screen — **must be opaque, iOS composites on black otherwise** |
+| `public/icon-192.png` | **192** | manifest |
+| `public/icon-512.png` | **512** | install prompt |
+| `public/icon-maskable-512.png` | **512**, artwork inside a **80% safe zone** | Android adaptive icons crop to a circle; **a mark touching the edge is beheaded on every Android launcher** |
+
+**Crop square, centred on the mark, never stretched.** **If the source is not square, pad rather than scale to fit — a squashed logo is the one error that is unrecoverable at `512px`.**
+
+**Commit the source alongside:**
+
+```
+public/brand/logo-source.<svg|png>      the official file exactly as supplied
+```
+
+**Name it what it is. If it is an SVG, that is worth stating in the commit — the next person will derive from the vector, not the PNG.**
+
+---
+
+## Step 3 — The reference, in the root document only
+
+**Wherever the app declares its `<head>` — `app/root.tsx`, `index.html`, or the framework equivalent — replace what is there. Not per page.**
+
+```html
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+```
+
+**If the app already has a `site.webmanifest`, add the two `icon-*.png` entries there and leave the rest alone.** **If it does not, do not create one in this packet — a manifest changes install behaviour, which is a different decision.**
+
+**Delete the placeholder file(s) from `public/` and every reference to them.** **A `vite.svg` left in `public/` is a live route that will confuse the next person grepping for icons.**
+
+---
+
+## Step 4 — Verify, three ways, before any deploy
+
+**Favicons are cached harder than anything else in the app, so verification that only checks the deployed site will lie to you.**
+
+```bash
+ls -la public/favicon.ico public/*.png
+```
+
+```bash
+python3 -c "
+from PIL import Image
+for f in ['public/favicon-32.png','public/apple-touch-icon.png','public/icon-512.png','public/icon-maskable-512.png']:
+    im=Image.open(f); print(f, im.size, im.mode)
+"
+```
+
+**Every size must match the table.** **`apple-touch-icon` must be `RGB` or `RGBA` over an opaque layer — an `RGBA` icon with transparent corners renders on black on iOS.**
+
+```bash
+docker run --rm -v "$PWD/public:/p" python:3-slim python -c "
+from PIL import Image
+Image.open('/p/favicon-32.png').resize((16,16), Image.LANCZOS).save('/tmp/t16.png')
+print('wrote 16px preview - open it before you ship')
+"
+```
+
+**Then open the `16px` render and look at it.** **This is the one step in the packet a person must do, because "legible at 16px" is a judgement and every automated check of it is a proxy.**
+
+**And the build must still contain the files:**
+
+```bash
+docker run --rm --entrypoint sh local/academy-frontend:<tag> -c \
+ 'ls -la /app/build/client/favicon.ico /app/build/client/*.png 2>/dev/null; grep -o "favicon[^\"]*" /app/build/client/index.html 2>/dev/null | head'
+```
+
+**If the files are in `public/` and not in the built output, the build copied nothing and the deploy will serve the old icon from cache while `/build.json` reports the new SHA — the most confusing possible state.**
+
+---
+
+## Step 5 — After deploy, the fresh-profile check
+
+**Not the founder's normal browser. A private window will still use the cached icon.**
+
+**The founder's check, in this order:**
+
+1. **A fresh profile, or a browser they have never opened the app in.** **The tab shows the new mark.**
+2. **`https://learn.quintt.co.in/favicon.ico` returns `200` and an image content type** — this one is `curl`, and it is not proof of the tab, only of the file.
+3. **The tab mark is legible against a light tab bar and a dark one.** **If they use a dark theme, look in both.**
+
+**The founder's eyes are the final instrument here for the same reason as everywhere else: the only defect a favicon has is "it does not look like us at 16 pixels", and nothing detects that but a person.**
+
+---
+
+## What done means
+
+- **`public/` holds the source asset and five derived sizes, all square, none stretched.**
+- **`public/` holds no placeholder.**
+- **The root document references them; no other file changed.**
+- **The built image contains them.**
+- **The founder sees the mark in a fresh tab and it is legible at 16px in both tab-bar colours.**
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-11-05 | Written on the founder's request to add the official logo as a favicon. **Establishes that a favicon is a repository file that ships in the image, not an upload — a file placed on the host is deleted by the next recreate and the browser cache hides it for weeks.** The one design judgement is isolated: **a horizontal lockup cannot survive `16px`, so the favicon is the mark alone, and if no mark exists the packet stops rather than cropping a wordmark.** Requires the source asset to be committed beside the derived sizes, `apple-touch-icon` to be opaque, a maskable variant with an 80% safe zone, a `16px` render that a person looks at, and a check that the files reached the built output — **because files in `public/` that did not reach the image produce the most confusing state available: the new SHA in `/build.json` and the old icon in the tab.** Restates that the logo keeps gold, because the palette's gold restriction governs actions and credentials, not the identity. | masterpod (Strategy & Capital) |

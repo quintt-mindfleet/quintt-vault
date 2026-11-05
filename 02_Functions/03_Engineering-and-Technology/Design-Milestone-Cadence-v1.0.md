@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -110,9 +110,29 @@ related:
 
 ---
 
+---
+
+## 7. Out-of-band deploys — when a change skips the ladder
+
+**A change may ship on its own tag, between milestones, if it cannot alter any screen the current milestone's judgement is about.**
+
+**The test is one question: if the founder looks at the milestone's named screen, could this change make it look different?** **If no, it is out of band. If maybe, it waits.**
+
+**The favicon is the clear case.** **It appears in the tab, not on the page; it is verified by a fresh-profile load rather than a screenshot; and no amount of it can make `/programmes` look wrong.** **Asset and metadata changes generally — icons, `theme-color`, `robots.txt`, Open Graph tags — are out of band for the same reason.**
+
+**A palette is not out of band, even though it is "only colour".** **It is the thing the milestone is about.**
+
+**Two conditions still apply to every out-of-band deploy:**
+
+1. **Its own commit, and its own image tag.** **Never bundled into a milestone image, because then the milestone's rollback tag contains a change nobody was judging.**
+2. **The same deploy mechanics as everything else** — recorded rollback, `/build.json` proof, previous images retained.
+
+**And one consequence worth stating: because tags are allocated at the deploy, an out-of-band deploy takes the next free tag and the milestone below it moves up.** **That is the ladder working, not breaking.** **The tags in §2 are indicative from here on; the rule is "next free tag", which is the only rule that survives a rebuild.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-05 | **Adds §7, out-of-band deploys.** A change may take its own tag between milestones if it cannot alter any screen the milestone's judgement is about — **the favicon, icons and metadata qualify, because they appear in the tab and not on the page; a palette does not, even though it is "only colour".** Out-of-band changes keep their own commit and tag and never enter a milestone image, because a rollback tag that contains an unjudged change is a rollback tag that cannot be reasoned about. **States the consequence plainly: an out-of-band deploy takes the next free tag and the milestone above it moves, and the §2 tags are indicative from here on.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **`M1` accepted on `r18`.** The ladder is renumbered one tag later — `r18` is `M1`, not `M2` — because the `r17` outage consumed a tag and a tag that served production can never be reused. **Records the general rule: tags are allocated by the deploy, not by the plan; a plan that fixes tags in advance is wrong the first time something must be rebuilt.** **Settles §6: `M2` ships the palette across every screen at once**, because a per-screen sequence makes every intervening screenshot ambiguous, and the risk it was meant to reduce is answered instead by the geometry count staying at `173`. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial cadence. Seven milestones, each one deploy with its own rollback tag, ordered so that frame precedes colour, colour precedes geometry, and dark comes last. Records the tooling split forced by `BUILD-FE-028` — **Arena authors, VSCode measures, and no packet may assume a browser exists in the lane** — and the four things every milestone deploy must carry. States that a milestone is accepted by the founder looking at one screen, not by a suite, on the evidence that every real defect in this arc was found by a person looking. | masterpod (Strategy & Capital) |
