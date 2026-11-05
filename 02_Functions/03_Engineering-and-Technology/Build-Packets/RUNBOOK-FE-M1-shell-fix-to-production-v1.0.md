@@ -3,7 +3,7 @@ title: "RUNBOOK-FE-M1 — shell fix to production, from VSCode"
 type: runbook
 doc_kind: deployment-runbook
 status: active
-version: v1.4
+version: v1.5
 date: 2026-11-05
 owner: Founder
 agent_scope: internal-exclude
@@ -381,7 +381,7 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 ---
 
-## RESULT 2 — `r18` IS LIVE ON `4ad15aa`. ONE READING LEFT, AND IT IS THE FOUNDER'S.
+## RESULT 3 — `M1` ACCEPTED. CLOSED.
 
 ### Deployed
 
@@ -407,7 +407,15 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 **`r18` is `f2dd6757…` locally and `d82d249e…` on the host — one image with two digests, not two images.** **A manifest list and its config digest name the same artefact under BuildKit.** **It is worth stating because "the image IDs don't match" is the kind of mismatch that gets escalated as an incident.**
 
-### The last reading is deliberately not mine
+### Accepted
+
+**The founder opened the live app and reported the shell fixed.** **That is the gate `Design-Milestone-Cadence` §4 defines — *"a milestone is not accepted by a test suite; it is accepted by the founder looking at it"* — and it is satisfied by a sentence, not a number.**
+
+**The numeric second reading was not pasted, and that is fine: the number was never the point of it.** **Reading 1 proved the mechanism arithmetically; reading 2 exists because a metric cannot see a sideways drag, and only a person can.** **A person looked, and the thing they originally complained about was gone.**
+
+**`M1` is closed at `r18` on `4ad15aa`. `r17` stays tagged and never deploys. `r16` remains the rollback of record for one more milestone, then it can go.**
+
+### The original reading, recorded for what it taught
 
 **Reading 1 was taken by the founder and confirmed 272px on three routes. Reading 2 must also be taken by the founder, for the same reason: the milestone's claim is about what a person sees and how a page feels under a sideways gesture, and no collectable metric answers the second half of that.**
 
@@ -419,12 +427,13 @@ Array.from(document.querySelectorAll('*')).map(e=>({e,r:e.getBoundingClientRect(
 
 **Plus one sideways drag where nothing moves, and confirmation that nothing visually changed: sidebar still 272 wide, `/programmes` still shows three cards at Rs 10,000 and Rs 15,000, `/account/billing` still reads "Not completed".**
 
-**`M1` is accepted on that reading, and not before. `M2` — the token layer and the Daylight palette — does not start until it is.**
+**That is what was reported, and `M1` is closed on it. `M2` is `BUILD-FE-030`, image `r19`.**
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-11-05 | **`M1` accepted and closed at `r18` on `4ad15aa`.** The founder opened the live app and reported the shell fixed — **the gate is a person looking, and a sentence satisfies it; the numeric second reading was not pasted and is not required, because reading 1 proved the mechanism and reading 2 exists only for the sideways drag a metric cannot see.** Records that this milestone cost four false signals, one rollback and three malformed commands in its own packet, and that none of those were caught by the author. | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **`r18` deployed and verified on `4ad15aa`** — `/` 307, `/programmes`/`/pricing`/`/auth`/`/tutor` 200, running image `d82d249e…`, zero `must be set` in the logs, API and Caddy untouched, rollback chain intact. **`/tutor` confirmed serving the coming-soon branch, so `VITE_TUTOR_ENABLED=false` is correctly baked** — **a check added because that value came from a packet rather than from `r16`'s recorded arguments, and a wrong value would have passed every other check silently.** Records the intermittent SSH (retry, not restart-from-step-1), and that the local manifest-list digest and remote config digest naming one image is normal BuildKit behaviour rather than two images. **Reading 2 is left to the founder, deliberately.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **`r18` built from five arguments, not four — the Dockerfile declares `VITE_TUTOR_ENABLED` and this packet did not know it existed**, which is the standing argument for deriving the list from the Dockerfile. **Two of the three pre-flight commands in v1.2 were malformed** — a collapsed escape and a missing `-r` — **and the second printed nothing, which reads as "key absent" on a correct image**; corrected forms are in place, and the boot test now carries `--env-file` because **a bare `docker run` 500s on a correct image, the exact condition `BUILD-FE-019` warns about.** **Success rule stated: a command that can legitimately print nothing is a bad instrument.** | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`, so `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` were absent at build time and `import.meta.env` is inlined into `dist/server` as well as `dist/client`. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10` — and this runbook reproduced it by supplying two of the four required build arguments.** The build section is rewritten to **derive the argument list from the Dockerfile**, require `key_length > 100`, and run the three pre-flight greps and a boot test before production. **Decision: rebuild as `r18`; `r17` keeps its tag as evidence and joins `r7`/`r8`/`r9` as never-deploy.** Records that the rollback was correct and unrequested, and that the permanent fix is `BUILD-FE-029`, a build guard covering all three required variables rather than one. | masterpod (Strategy & Capital) |

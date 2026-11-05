@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.79
+version: v1.80
 last_updated: 2026-11-04
 owner: Founder
 classification: internal
@@ -45,6 +45,7 @@ related:
   - "[[Design-Milestone-Cadence-v1.0]]"
   - "[[RUNBOOK-FE-M1-shell-fix-to-production-v1.0]]"
   - "[[BUILD-FE-029-build-guard-covers-every-variable-v1.0]]"
+  - "[[BUILD-FE-030-daylight-token-layer-and-type-v1.0]]"
   - "[[BUILD-OPS-024-ssh-is-down-site-is-up-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
   - "[[academy-platform-engineering-handoff]]"
@@ -64,8 +65,9 @@ A packet is one self-contained instruction set that a repository agent runs and 
 | `AUDIT-TU-001` | academy-tutor | 14 | Whether the Tutor matches its own locked ADR values — retrieval, abstention, audit hard-stop, RAGAS gate |
 | `AUDIT-IN-001` | academy-infra | 15 | What the deploy configuration actually declares, and which proof mechanisms are absent |
 | `BUILD-FE-028` | academy-frontend | 5 | **Merged as `0022804`; never measured, never deployed.** The one-line `w-full` removal is exact. |
-| `RUNBOOK-FE-M1` | academy-frontend | — | **READING 1 CONFIRMED: 272px at 1440, 0px at 900.** **`r17` then 500'd on every route — two of four build args missing — and was rolled back to `r16`.** **`r18` is live on `4ad15aa`: 307 on `/`, 200 on `/programmes`, `/pricing`, `/auth`, `/tutor`.** **Awaiting the founder's second reading.** |
+| `RUNBOOK-FE-M1` | academy-frontend | — | **READING 1 CONFIRMED: 272px at 1440, 0px at 900.** **`r17` then 500'd on every route — two of four build args missing — and was rolled back to `r16`.** **`r18` is live on `4ad15aa`: 307 on `/`, 200 on `/programmes`, `/pricing`, `/auth`, `/tutor`.** **`M1` ACCEPTED AND CLOSED.** |
 | `BUILD-FE-029` | academy-frontend | 5 | **The build guard must cover every `VITE_` variable the Dockerfile declares** — **five, not four** — naming all missing ones, and shown failing before passing. **Values must be non-empty; flags must be explicitly `true` or `false`.** **Written the hour `r17` took production down.** |
+| `BUILD-FE-030` | academy-frontend | **9** | **`M2` — token layer, Daylight palette, three type faces. Colour and type only.** **`173` arbitrary values before and after is the proof; the spacing vocabulary is declared and unread.** |
 | `AUDIT-FE-002` | academy-frontend | 13 | **RAN 5 NOV at `1e5c1d1`.** Verdict: **colour is disciplined, geometry is absent** — 16 hex literals against 173 arbitrary widths. Not a rebuild. Shell overlap is arithmetic: `w-full` + `lg:ml-[17rem]`. |
 | `AUDIT-BR-001` | **all five at once** | 6 | Is `main` the newest true state in every repository, and what sits outside it — merged branches, stranded branches, unpushed work |
 | `RECON-BR-002` | **all five at once** | 5 | How the stranded branches relate (stack or independent), what each merge candidate would land, what is unpushed, and whether production code is on `main` at all |
@@ -146,6 +148,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.80 | 2026-11-05 | **`M1` accepted and closed at `r18`** — the founder opened the live app and reported the shell fixed; **a sentence is the gate, and the numeric second reading was not required.** **Ladder renumbered one tag later**: `M2` is `r19` through `M7` at `r24`, because a tag that served production can never be reused. **`M2` ships the palette everywhere at once**, with the geometry count staying at `173` as the answer to the risk. **`BUILD-FE-030` added** — colour and type only, `--advance`/`--credential` shipping with explicit `--on-*` inks, hex mapped by role rather than similarity, and the three faces loading through the mechanism already in the tree. | masterpod (Strategy & Capital) |
 | v1.79 | 2026-11-05 | **`r18` deployed and verified on `4ad15aa`** — `/` 307 → `/auth`, `/programmes`/`/pricing`/`/auth`/`/tutor` 200, running image `d82d249e…`, **zero `must be set` in the logs**, API and Caddy untouched, `r16` and the never-deploy `r17` both still tagged. **`/tutor` confirmed serving the coming-soon branch**, so `VITE_TUTOR_ENABLED=false` is correctly baked — **the only check that could catch a baked flag, because a flag does not fail, it quietly serves the other branch.** Records that intermittent SSH is retried rather than restarted from step 1, and that a manifest-list digest and its config digest are one image. **`M1` is one founder reading from acceptance.** | masterpod (Strategy & Capital) |
 | v1.78 | 2026-11-05 | **`r18` built but not deployed — the Dockerfile declares five `VITE_` arguments and the runbook knew four.** `VITE_TUTOR_ENABLED` postdates `BUILD-FE-019`; supplied `false` to match `r16`, and `/tutor` must be re-checked after deploy because a gate fails silently. **Two of the three pre-flight commands in v1.2 were malformed** — a collapsed escape, and a missing `-r` that printed `(no output)`, which reads as "key absent" on a correct image. **The boot test 500'd because a bare `docker run` omits the production env**, the condition `BUILD-FE-019` warns about. **Three defects in one section, all caught by the lane.** Success rule recorded: **a command that can legitimately print nothing is a bad instrument.** `BUILD-FE-029` v1.1 now separates values from flags. | masterpod (Strategy & Capital) |
 | v1.77 | 2026-11-05 | **`r17` deployed, returned `500` on every route, and was rolled back to `r16` within minutes.** `.dockerignore` excludes `.env`; **Vite inlines `import.meta.env` into `dist/server` as well as `dist/client`**, so two of four missing build arguments compiled into the artefact and every SSR route threw. **The failure is documented in `BUILD-FE-019` — `r8`, `r9`, `r10`, the four-argument command, the boot test — and this runbook reproduced it by supplying two arguments.** Records the mechanism worth keeping: **a guard covering one of four variables reads as though it covers all of them**, which is how a real check produced false confidence. **Decision: rebuild as `r18`, keep the `r17` tag as evidence, and add `BUILD-FE-029`** so the next person gets a failed build instead of a downed site. | masterpod (Strategy & Capital) |
