@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.4
+version: v1.5
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -515,10 +515,62 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **Re-valuing them in `M2` therefore changes no pixel.** **That is fine and worth stating plainly so nobody expects a green button to appear: `M2`'s visible change is violet, ink, line, and the fonts.** **Green and gold arrive with the screens that earn them, in `M3`–`M6`.**
 
+---
+
+## STAGE A2 RESULT — 39 FILES, 28 CANDIDATES, AND THE SUBSTRING TRAP THAT WOULD BREAK THE SWEEP
+
+**The audit found what it was asked to find, and the number it found is larger than the change it implies.** **39 files contain `bg-accent`.** **Inside those, 28 lines carry `text-ink` and 4 carry no explicit colour.**
+
+**Two things before Stage B can be written as a replacement.**
+
+### The grep matched a different utility
+
+**`grep -rn 'bg-accent'` matches `bg-accent-tint` as well as `bg-accent`.** **And `bg-accent-tint` is a light wash, not a violet fill.**
+
+| Surface | Ink on it | White on it |
+|---|---|---|
+| **`bg-accent` (solid `#862fe7`)** | **3.02:1** ✗ | **5.88:1** ✓ |
+| **`bg-accent-tint` (≈`#f3eafd`)** | **15.20:1** ✓ | **1.17:1** ✗ |
+
+**The two surfaces want opposite fixes.** **A find-and-replace of `text-ink` → `text-white` across the 28 candidates would make the tint chips — which are correct today and correct after — into white-on-near-white at `1.17:1`.**
+
+**That is the substring-as-assumption defect (`N-245`) applied to a sweep: the search term matched more than the thing it named, and the count inherits the ambiguity.**
+
+**So Stage B does not operate on the 28.** **It operates on the subset that is a solid `bg-accent` or `bg-accent-hover`, and the first job is to produce that subset exactly.**
+
+### The count is a candidate count, not a defect count
+
+**`grep -A3` reports `text-ink` within three lines *after* `bg-accent`, which is not the same as *inside the element that carries it*.** **A sibling's class can sit inside that window.** **And the run was truncated at `head -60`, so 28 is a floor, not a total.**
+
+**Neither problem is large; both are the difference between 24 edits and the right number of edits.**
+
+### What the numbers do establish
+
+- **`advance` and `credential` remain at zero** — confirmed twice. **The four decisions stay withdrawn.**
+- **`bg-accent` reaches 39 files.** **This is the most-used surface in the product**, and it is about to invert its ink. **The sweep is therefore the largest single edit in `M2`, and it is the one that carries the risk.**
+- **Only 4 occurrences have no explicit text colour.** **That is good news:** the blast radius is 24-ish explicit classes plus 4 inheritances, not 39 files of unknown behaviour. **An explicit class is a findable, reviewable edit; an inherited colour is a guess.**
+
+### The rule, stated so it cannot be misapplied
+
+**Change `text-ink` to `text-white` if and only if the element also carries `bg-accent` or `bg-accent-hover`, on the same element.**
+
+**Leave alone: `bg-accent-tint`, `text-accent` on white, `border-accent`, and anything where the accent is a border or a dot rather than a filled surface behind text.**
+
+**And the four inheritances are decided by looking, not by grepping.** **`SupportTrendCharts` puts `bg-accent` on an `<i>` icon — an icon has no text, so it inherits nothing that matters and needs no change.** **`AppShell` uses `bg-accent-tint` on a `<span>` and a `<div>` — tint, so it stays ink.** **That leaves, on inspection, two of the four needing nothing at all.**
+
+### Why this is the milestone's real risk, and how it is contained
+
+**Every earlier step in `M2` is additive: new tokens, new aliases, a newly loaded font.** **This step is the only one that edits 24 existing call sites, and it is the only one whose failure mode is "correct CSS, illegible screen".**
+
+**So it ships in the same commit as the re-value, never separately.** **A deploy containing violet accents but gold-era white text would ship 24 unreadable pills and pass every check in this vault.**
+
+**And the founder's check is one screen: the active sidebar pill.** **Violet ground, white label, readable.** **It is 200 pixels from the top-left corner of every authenticated page, which is the most-observed element in the product and therefore the right canary.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-11-05 | **Stage A2 found 39 files on `bg-accent`, 28 `text-ink` candidates and 4 inheritances — and identified the trap that would break the sweep: `grep 'bg-accent'` also matches `bg-accent-tint`, a light wash where ink is `15.20:1` and white is `1.17:1`.** **The two surfaces want opposite fixes, so a blanket `text-ink` → `text-white` would turn correct tint chips into white-on-near-white** — the substring-as-assumption defect applied to a sweep. **Reduces the work to the subset that is a solid `bg-accent`/`bg-accent-hover` on the same element, notes the `-A3` count is a candidate count truncated by `head`, and decides the four inheritances by inspection rather than grep — two of them need nothing.** Records why this step, not the re-value, is `M2`'s real risk: **it is the only edit to 24 existing call sites and its failure mode is correct CSS with an illegible screen, so it ships in the same commit as the re-value and is checked on the sidebar pill.** | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **Stage A returned `0`: nothing uses `advance` or `credential` as a utility, confirmed by a second search on the literal strings — so the four decisions are moot and the predicted trap does not exist.** **The actual trap is `accent`, which has 1707 consumers and inverts its ink: dark ink on gold is `8.25:1` today and `3.02:1` on violet, `1.90:1` on `accent-hover`.** Gold is light and violet is dark, so every dark-on-gold surface — **the active sidebar pill, the avatar circle, the most-used pattern in the product — flips from safe to unsafe in one CSS line**, and the rule is a single sentence rather than a decision list: **anything on `bg-accent` takes `text-white`.** Records the consequence worth naming: **the two tokens with no consumers are the two the design direction is most opinionated about, so `M2` will change no pixel of green or gold — those roles are not implemented at all, and arrive with the screens that earn them.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **PART 1 confirms the app has not changed colour** — every token is the old value, and the live primary action is gold at `2.15:1`, below AA. **Identifies the trap that governs PART 2: `--advance` flips from `6.35:1` to `1.47:1` and `--credential` from `9.12:1` to `2.15:1`, so every existing `text-advance` and `text-credential` becomes illegible with nothing reporting it** — the audit is written as the first step, with four decisions rather than a find-and-replace. **Records two corrections: `#2B2E33` is the current `--ink`, not an invented colour — I inferred its absence from not having grepped, which is the same error as reading `(no output)` as `key absent` — and the favicon correction stands anyway because `#2B2E33` is the outgoing ink, so it is regenerated in the same wave as `r19`.** Contrast values recomputed; the direction's table differs and should follow the measurements. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **The token layer already existed.** `tailwind.config.js` maps twenty-one names to `var()` under *"Design-System.md v0.3 ratified tokens"* — **so `M2` is a re-valuing, not an introduction, and this packet's premise was wrong in a way that changes the work.** Four corrections: **the palette values were not changed, only commented**, so the app has not altered colour and every acceptance number passes anyway; **keep `accent` and alias `action`** rather than renaming 1707 call sites inside a palette milestone; **`success` must stay Verdant `#2E6B46`** because re-valuing it to `#7fee64` turns existing status text illegible at `1.47:1`; and **`Bricolage` is not loaded by anything**, so the type step has not happened either. Records that `git diff HEAD~1 HEAD` returned the entire repository and is therefore not an instrument for this branch. | masterpod (Strategy & Capital) |
