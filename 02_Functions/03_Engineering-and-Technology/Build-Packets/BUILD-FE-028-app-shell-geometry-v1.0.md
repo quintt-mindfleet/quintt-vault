@@ -3,7 +3,7 @@ title: "BUILD-FE-028 — App shell geometry: the horizontal overflow"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.1
+version: v1.2
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -297,9 +297,32 @@ document.documentElement.scrollWidth - document.documentElement.clientWidth
 
 **Until (1) and (4) exist, the correct description of this work is: a plausible one-line fix, unverified.**
 
+### R.6 — The change is merged. The number still does not exist.
+
+**PR #23 merged as `0022804`.** **The diff is exactly one line, the shell was not refactored, and the build guard and the sandbox typecheck noise were correctly left alone.** **PR #24 carries the honest `SKIPPED PENDING CI` header on the spec.**
+
+**And `r16` is still live.** **No deploy happened, so nothing has changed on `learn.quintt.co.in`, and the overflow number has still never been observed — before or after.**
+
+**That is now the whole remainder of this packet:** **one deploy, two readings.**
+
+### R.6.1 — `w-full` still appears at line 173, and that is correct
+
+**The return flagged that `grep -n "w-full" src/components/ui/AppShell.tsx` still matches, on the `<main>` element one level inside the fixed container.** **It is right to flag it and right to leave it alone.**
+
+**The fixed container is now `width: auto` with a `margin-left`. The `<main>` inside it is `w-full`, which means 100% *of that container* — not of the viewport.** **So the inner width tracks the outer width, and neither exceeds it.**
+
+**The distinction that matters: `w-full` is only a defect when it sits on the element that also carries the margin.** **Removing it there would be a regression, not a completion.** **A future reader grepping for `w-full` will find it and may think the fix was undone; this paragraph is here so they do not re-break it.**
+
+### R.6.2 — Two housekeeping notes, neither blocking
+
+**PR #24 commits the three report files (`BUILD-FE-028-bundle.md`, `-results.md`, `-FINAL-REPORT.md`) into the application repository.** **They are audit artefacts, not product.** **Harmless, and mildly wrong: the repository's `main` should describe the app and CI, and a growing folder of packet reports is how a repo starts to be a filing cabinet.** **They belong in the vault, which is where they now are.** **Not worth a revert; worth not repeating.**
+
+**PR #24 is open, so the `SKIPPED PENDING CI` header is not yet on `main`.** **If the deploy is built from `main` before it merges, the spec on the built image lacks the header while still never having run.** **Cosmetic, and exactly the kind of gap that later reads as "it must have been tested".** **Merge #24 before building `r17`, or accept that the header lands one image later.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-05 | **Merged as `0022804`; still not deployed; the number still does not exist.** The one-line diff is exact and the shell was not refactored; the spec carries an honest `SKIPPED PENDING CI` header. **Records why `w-full` correctly remains on `<main>` at line 173** — it is only a defect on the element that also carries the margin, so removing it there would be a regression — so a future grep does not re-break it. **Also notes that PR #24 commits three packet reports into the application repository**, which are audit artefacts belonging in the vault, and that the spec header reaches `main` only when #24 merges. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **Result recorded, and the packet failed its own gate.** The one-line change was made; **the measurement was not**, because Playwright browsers could not download in that sandbox — so every result is `PREDICTED`, and a plausible fix is now an unverified claim. Records that the one-line diff is exactly as specified and the shell was not refactored, that `VITE_API_BASE_URL` failing the build is the B.3 guard working, and that `'process' not found` errors mean the sandbox installed from `npm` rather than `pnpm-lock.yaml` — **so its typecheck describes the sandbox, not the repository**. And records the measurement that was available all along: **one console line against the live `r16` deploy**, fifteen seconds, no browser download. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial packet. One mechanism stated as arithmetic (`w-full` + `lg:ml-[17rem]` makes the document exactly 17rem scrollable, and `overflow-x-hidden` clips children rather than itself), a falsifiable prediction of ≈272px that invalidates the diagnosis if wrong, a one-property change, a permanent Playwright assertion that converts the founder's bug into a regression test, and seven interaction checks that protect the price and billing work already shipped. **Explicitly refuses to restructure the sidebar into flex, and says why.** | masterpod (Strategy & Capital) |
