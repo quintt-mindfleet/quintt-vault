@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.5
+version: v2.6
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -522,6 +522,40 @@ insert into public.offers values
 
 **Deployment order is the API's:** **`/v1/offers` must be live before the frontend card ships, or the card renders its unavailable state in production.** **Graceful, not broken — and still the wrong order.**
 
+### B.8 — `r5` AND `r16` ARE LIVE: THE PAGE THE FOUNDER COMPLAINED ABOUT NOW HAS THREE CARDS
+
+**The defect that started `PART B.7` is closed in production.**
+
+| | Before | After |
+|---|---|---|
+| `/programmes` cards | **2** | **3** — AI Governance, Forward Deployed Engineer, **Both programmes** |
+| heading | "Three ways to enrol." | **"Three ways to enrol."** |
+| cards vs heading | **3 claimed, 2 rendered** | **3 and 3** |
+
+**API `r5` = `c421a60`; frontend `r16` = `1e5c1d1`.** **Rollbacks kept: API `r4` `sha256:530c4a4d…`, `r3`; frontend `r15` `sha256:a666f73c…`, `r14`, `r13`.** **Only the two services were recreated — no migration, no database write, no Caddy change.**
+
+**`GET /v1/offers` went from `404` at baseline to `200` after:**
+
+```json
+[{"sku":"bundle","label":"Both programmes","tagline":"AI Governance included free",
+  "price_minor":1500000,"currency":"INR","includes":["ai_governance","fde"],
+  "status":"live","sort_order":3}]
+```
+
+### B.8.1 — The one change that was reported instead of waved through
+
+**`/v1/programmes` gained `sort_order` on each row — additive, from PR #18, needed to order programme and offer cards together.** **The executor reported it as a difference rather than marking the route "Same".**
+
+**That is the gate working exactly as `PART B.5` and `B.6` designed it:** **baseline, deploy, diff — and then *state* the difference instead of rounding it.** **An additive field is the benign kind of change, but "benign" is a judgement that should be made by the person reading the diff, not by the person summarising it.**
+
+**One thing to watch and not to fix:** **`sort_order` is now served to the browser on programme rows and it is also what orders the grid.** **A programme whose `sort_order` collides with `bundle`'s `3` will order unpredictably.** **Today the two programmes carry their own values and the grid rendered in the intended order, so this is a note rather than a defect.**
+
+### B.8.2 — What is closed, and what is not, in the catalogue
+
+**Closed:** the third card exists, reads from a table, has no price literal, reuses the shared formatter, links Enquire to `/support`, and degrades to a stated "Offer unavailable" line rather than a guessed price.
+
+**Not closed, and deliberately:** **Enquire goes to Support rather than a checkout.** **A bundle that cannot yet be bought must not present a Buy button** — the same reasoning that makes FDE's card say "View syllabus".
+
 ---
 
 ## PART C — Onboarding v2, and the version bump that rides with it
@@ -793,6 +827,35 @@ insert into public.offers values
 
 **No mocked walkthrough was claimed as verification, and that is the right call** — **the step 3 episode exists precisely because a mocked walkthrough was once mistaken for proof.**
 
+### D.6 — Step 4 is deployed and still unverified, for the third time, for the same reason
+
+**`r16` carries Profile, Preferences and Billing.** **They render, the build is stamped, and the deploy diffed clean against baseline.**
+
+**And no authenticated session as the test learner existed — again.** **So the phone write, the preference toggles, the consent rows and the billing rendering have still never been exercised against a live account.**
+
+**Three attempts, three installs of the same wall.** **That is no longer bad luck; it is a missing capability.** **The distinction matters because the fix is different: retrying will fail a fourth time.**
+
+### D.6.1 — The capability that is missing, and the one that already exists
+
+**The browser is what is missing.** **It is not what is needed.**
+
+**An earlier probe in this same packet — the onboarding persistence check — failed in a browser and then succeeded with a short-lived minted token and `curl`.** **`POST /v1/profile/onboarding` returned `200`, wrote the row, and the three facts were proven.** **The write path was never blocked by the browser; the browser was simply the wrong instrument.**
+
+**So step 4's verification should be split, along the line that has already been shown to work:**
+
+| What | Instrument | Why |
+|---|---|---|
+| **the four writes and the refetch behaviour** | **minted token + `curl`** | **this exact method already produced a `200` and a verified row on this packet** |
+| **the rendering — labels, hidden download, "Not completed"** | **a human looking at one screen** | **no curl can see a label; this is the founder's thirty seconds, not an agent's** |
+
+**And the ledger cost stays the same and should be stated before anyone starts:** **toggling a preference twice appends two `consent_events` rows that a trigger makes permanent.** **Two rows on a test account is the right price for the only real test this packet has ever had.**
+
+### D.6.2 — `phone` is the field to watch
+
+**`profiles.phone` exists on the live database — confirmed from this side, not assumed.** **So the "missing column" was always a local test-schema artefact.**
+
+**Which means a `400` on the phone write would be a genuine defect in the API's update path, not a schema gap.** **That is precisely the kind of thing that has been invisible for three deploys, and it is the single most likely thing this check will find.**
+
 ---
 
 ## PART E — THE CATALOGUE IS GLOBAL (RULED 5 NOV)
@@ -898,7 +961,7 @@ commit;
 | 4 | **Profile · Preferences · Billing screens** | frontend | 3 |
 | 5 | **`N-421` implemented** | platform | **closed — ruled global 5 Nov, API `r4` then the drop** |
 
-**Status at v2.5: steps 1, 2, 3 and 5 are closed and `r15` is live. Step 4 is built (PR #21) and the third card is built (PR #22 + API #18), all unmerged at the time of writing — API then frontend is the deploy order.**
+**Status at v2.6: steps 1, 2, 3 and 5 are closed and live. Step 4 is DEPLOYED in `r16` and its three screens are unverified — three attempts have failed for want of a session. The third card is live and in production, which closes the founder's complaint.**
 
 **The packet closes when:** **a learner signs in, sees a dashboard with prices that came from the database, is asked onboarding exactly once, can see what they told us, can change two preferences and read a bill that does not claim tax — and no surface anywhere quotes a price the company will not charge.**
 
