@@ -3,7 +3,7 @@ title: "AUDIT-FE-002 — UI inventory and design-system readiness"
 type: build-packet
 doc_kind: audit
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -386,8 +386,63 @@ grep -rnE 'function .*(formatPrice|formatCurrency|toLocaleString)' src --include
 
 ---
 
+---
+
+## RESULT — 5 NOV 2026, AT `1e5c1d1`
+
+**Run on `arena/8b6481ca-academy-frontend` at `1e5c1d1901c1dddd747853c832ca8883c3154d81`, clean tree, zero files modified.** **Bundle returned in full and is the record.**
+
+### R.1 — The arithmetic checks
+
+**`components_per_folder` sums to 39 — 15 + 13 + 5 + 2 + 2 + 1 + 1 — and matches `component_files: 39`.** **`route_files: 45`, of which `35` import from `components/`.** **Both hold.** **The two counts that do not reconcile are matters of interpretation, not arithmetic, and are dealt with in `R.3`.**
+
+### R.2 — The verdict, corrected
+
+**The returned verdict was "a palette with page-level decisions (173 arbitrary values vs 12 used tokens)".** **The first half of that is wrong and the second half is right, and the difference changes the plan.**
+
+**Colour is disciplined. `16` distinct hex literals across `39` components and `45` routes is a small number, and the top two are duplicates of existing tokens (`#e6a520` = accent, `#c1c4c8` = line).** **A repository that bypassed its palette would show dozens.**
+
+**Geometry is not. `173` arbitrary-value utilities, mostly pixel widths — `[1440px]`, `[920px]`, `[560px]`, `[500px]`.** **And only `12` of the `31` declared custom properties are ever read.**
+
+**So the defect is not a missing palette. It is an under-populated scale: there is no spacing, width or layout vocabulary, so each page invents its own numbers.** **That is a different job, and a cheaper one.**
+
+**The primitive layer also exists and is used — `src/components/ui` holds `15` files, and the top four primitives appear `20`, `14`, `12` and `11` times.** **This is not a rebuild. It is a systemisation of an existing layer plus a geometry scale.**
+
+### R.3 — Two returned numbers that are artefacts of their own commands
+
+**`skeleton: 0` and `spinner: 0` contradict `14` imports of `@/components/ui/Skeleton`.** **The grep was case-sensitive and the component is capitalised.** **The repository has skeletons; the check was looking for the wrong string.** **Eleventh instance in this arc of a check measuring something adjacent to what it names.**
+
+**`GST_on_cards: NOT EMPTY` is a false positive on `GSTIN`** — **and it is the `gstatic` error exactly.** **The string is `"Invoice download is unavailable because GSTIN is not part of the billing response."`** **Case-sensitive `GST` matches the inside of `GSTIN`; there is no card wording anywhere.** **`D.3`'s rule holds.**
+
+**But the false positive surfaced a real design finding and it should not be lost with the false positive:** **the sentence tells a learner that something "is not part of the billing response."** **That is an engineer explaining an API to a customer.** **The correct copy states the rule, not the implementation.** **First copy finding of the design workstream, and it is on the billing screen.**
+
+**The corrected absence check for future packets:** **`grep -rnE '\+ ?GST|GST ?\(|GST ?$' src` — the card wording pattern, not the substring.**
+
+### R.4 — The shell cause, and the mechanism the bundle stopped one step short of
+
+**Returned:** **sidebar `fixed inset-y-0 left-0 z-50 w-[17rem]`; main column `min-h-screen min-w-0 w-full overflow-x-hidden` with `lg:ml-[17rem]`; decorative rings `absolute` at `-left-32`, `right-[-8rem]`, `right-[-5rem]` with `h-96 w-96` and `h-[32rem] w-72`.**
+
+**The rings are a symptom. The mechanism is arithmetic:**
+
+> **`w-full` sets the main column to 100% of the viewport. `lg:ml-[17rem]` then shifts it right by 17rem without reducing its width. Its right edge therefore lands 17rem past the viewport, and the document is exactly 17rem scrollable.**
+
+**`overflow-x-hidden` on that same element clips its children, not itself.** **So it cannot hide an overflow it is the author of.** **That is why the content appears to slide under the sidebar: the whole page is shifted right and the fixed sidebar sits on top of the shifted content.**
+
+**One fix, and it is a layout container rather than a margin:** **a flex row at the shell root — a `shrink-0` sidebar, a `flex-1 min-w-0` main column — removes the offset entirely, because flex distributes the remaining width instead of adding to it.** **The rings then need `pointer-events-none` and a clipping ancestor, or removing.**
+
+**Not yet applied: this is a mechanism read from the quoted class strings, and a build packet must confirm it by measurement before and after.**
+
+### R.5 — What this changes about adoption
+
+**The repository is Tailwind v3 with a `tokens.css` of 31 custom properties already consumed through the config.** **Both references ship `@theme` blocks, which are v4 syntax.**
+
+**So the token files cannot be pasted in.** **But the useful half is that the receiving pattern already exists:** **`tokens.css` + `tailwind.config.js` mapping is the same shape as `@theme`, one indirection older.** **Adopting either reference is a translation of ~40 values into an existing file, not an architectural change.**
+
+**That is the single most encouraging number in the bundle.** **The design work does not need permission from the build system; the build system is already shaped for it.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-05 | **Result recorded at `1e5c1d1`.** Verdict corrected from "a palette with page-level decisions" to **a disciplined palette over an absent geometry scale** — 16 hex literals is discipline, 173 arbitrary widths is not. Two returned numbers are artefacts of their own commands: `skeleton: 0` is case-sensitivity against 14 real `Skeleton` imports, and `GST NOT EMPTY` is `GSTIN` matching inside a legitimate sentence. **The shell mechanism is stated as arithmetic: `w-full` plus `lg:ml-[17rem]` makes the document exactly 17rem scrollable, and `overflow-x-hidden` on the same element clips its children rather than itself.** Also records that Tailwind v3 plus an existing `tokens.css` makes either reference a ~40-value translation rather than an architectural change. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Initial packet. Thirteen steps: identity, styling toolchain, app-shell diagnosis of the horizontal-overlap symptom, route inventory, component and duplication census, token census, colour and type census, state coverage, responsive floor, accessibility floor, three absence checks, boundaries, and a thirteen-part bundle. Written to open the design workstream against evidence rather than impression. | masterpod (Strategy & Capital) |
