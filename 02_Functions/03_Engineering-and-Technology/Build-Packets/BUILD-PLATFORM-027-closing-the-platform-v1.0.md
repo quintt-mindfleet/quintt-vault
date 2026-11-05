@@ -1,6 +1,6 @@
 ---
 title: "BUILD-PLATFORM-027 — Closing the platform: the dashboard fault, the API-driven catalogue, onboarding v2, and the account screens"
-version: v2.2
+version: v2.3
 status: active
 date: 2026-11-05
 owner: Engineering
@@ -660,6 +660,24 @@ programmes table -> GET /v1/programmes -> five surfaces -> rendered price
 - **`pending` renders as "Not completed", never as a charge.** **Seven of seven historical payments are pending.**
 - **`tax_minor` and `invoice_url` render only when non-null.** **Never `₹0.00 tax`, never a dead download link.**
 - **No invoice download until a GSTIN exists.** **A receipt that cannot be lawfully issued is worse than no receipt.**
+
+### D.4 — The acceptance gate for step 4, written before the build
+
+**Three screens, one branch, and seven rules that are refusals rather than features.** **Each is checkable without a browser, which is the only kind of gate this packet has been able to trust.**
+
+| # | Rule | How it is checked |
+|---|---|---|
+| 1 | **No price literal in any component** | `grep -rE "[0-9]{4,}" src/components src/routes` returns no ₹ or Rs literal |
+| 2 | **No `₹0.00` anywhere** | `grep -rn "0\.00" src` returns nothing in a tax or total position |
+| 3 | **`pending` never renders as a charge** | the string "Not completed" exists; the billing component has no `else` that prints an amount for a non-paid row |
+| 4 | **Preferences re-read after write** | the mutation invalidates or refetches the preferences query — a `setState` of the new value alone is a fail |
+| 5 | **`governed_record` is disabled with a reason** | the input carries `disabled` **and** adjacent copy explaining it |
+| 6 | **Avatar refuses >2 MB visibly** | a client-side check that sets an error message; not a swallowed promise |
+| 7 | **Billing renders `tax_minor`/`invoice_url` only when non-null** | both are behind a truthiness guard, not behind `?? 0` |
+
+**None of these is a design decision.** **Layout, spacing, card structure, empty states: the design workstream.** **These seven are the difference between a screen that tells the truth and one that merely renders.**
+
+**The screens are deliberately unstyled.** **They should look like a form that works, not a form that is finished** — because the second one is the design workstream's to make, and it has not started.
 
 ---
 
