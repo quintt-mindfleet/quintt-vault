@@ -3,7 +3,7 @@ title: "BUILD-FE-030 — M2: the token layer, the Daylight palette, and the thre
 type: build-packet
 doc_kind: build
 status: active
-version: v1.8
+version: v1.9
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -696,7 +696,7 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **The font loads.** **The sandbox cannot reach `fonts.googleapis.com`, there is no CSP in the repo, and production headers are set outside it.** **So `a2f8116` contains a `font-display` class on 67 elements pointing at a family that may not be arriving — and if it is not arriving, the headings render in Hanken and look *almost* right.**
 
-**That is not a defect in the change; it is a verification gap, and it is closed with `curl`, not with a browser:** the built HTML must contain the Google Fonts link with `Bricolage` in the family parameter, **and fetching that URL must return an `@font-face` block naming Bricolage.** **Both are checkable on the host.**
+**That is not a defect in the change; it is a verification gap, and it is closed with `curl`, not with a browser:** the served document — `curl` the running app and grep for `fonts.googleapis`, because the HTML is SSR-rendered per request and there is no static `index.html` in the image — must contain the Google Fonts link with `Bricolage` in the family parameter, **and fetching that URL must return an `@font-face` block naming Bricolage.** **Both are checkable on the host.**
 
 ---
 
@@ -728,6 +728,8 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 **A link is an action.** **The gold on that screen belongs to the certificate and the seal, not to anything a person clicks.** **So: that button is `bg-accent` with `text-white`. The rest of the file stays credential.**
 
+**This ruling is not yet implemented.** **The lane's `B2b` commit (`20f73cf`) made the button `bg-credential` with `text-ink`; the lane must change it back to `bg-accent` with `text-white` before `r19` is built from the lane branch.**
+
 **This is the line the design ruling draws, and it is worth restating because it will come up again:** **gold marks the thing that was earned. Violet is the thing that does something.** **A screen can hold both, and the boundary is *clickability*, not *placement*.**
 
 ### Ruling 2 — the `text-accent-text` eyebrows stay as they are
@@ -750,12 +752,15 @@ grep -rn -B2 -A2 'bg-accent' src | grep -E 'text-(ink|white|paper)' | head -40
 
 ### And the one thing this run could not verify, unchanged
 
-**Bricolage still has not been proven to arrive.** **`curl` against the built HTML and the fonts URL, on `r19`.**
+**Bricolage still has not been proven to arrive.** **`curl` against the served document and the fonts URL, on `r19` — not against a static `index.html`, because this app is SSR-rendered and the image has no HTML file at all.**
+
+**And the first `r19` build was cut from the wrong ref.** **The founder built from `origin/main fdbb83b`, which does not contain the lane's `B2`/`B2b` commits (`a2f8116`, `20f73cf`) — so that build has no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold, and nothing else in `M2`.** **The font proof failed because the build was from `origin/main`, not because the edit is missing.** **The lane branch `arena/2e9105a4-academy-frontend` @ `20f73cf` already has the Bricolage link and every other `M2` change. Build from the lane branch, not from `origin/main`.**
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.9 | 2026-11-05 | **The first `r19` build was cut from `origin/main fdbb83b`, not the lane branch** — the font proof failure is a build-from-wrong-ref, not a missing edit. `fdbb83b` lacks every `M2` commit (`a2f8116`, `20f73cf`), so that build has no Bricolage link, no re-valued tokens, no ink inversion, no restored certificate gold. **The lane branch already has all of it.** Also records that **Ruling 1 is not yet implemented** — the lane's `B2b` made the verify button `bg-credential`/`text-ink`; it must return to `bg-accent`/`text-white` before `r19` is built from the lane branch. And corrects the font-proof wording: the proof is `curl` against the served document, not a grep of a static `index.html`, because this app is SSR-rendered and the image has no HTML file. | masterpod (Strategy & Capital) |
 | v1.8 | 2026-11-05 | **B2b committed `20f73cf`: certificate gold restored at token level, glow reverted with alpha unchanged, `--on-advance`/`--on-credential`/`--tutor-tint` added, header rewritten, three report files deleted.** **And the run found the defect that explains the product's flatness: `border-accent/30` and 442 other class tokens compile to nothing, because Tailwind's opacity modifier cannot decompose a `var()` holding a hex.** **Not wrong colours — no rule at all**, which retroactively explains the austere look, why `M2`'s tint work will be partially invisible (**I told the founder to judge the chips, and many were never painted**), and adds a companion to `AUDIT-FE-002`'s token figure: **a token can be read and still produce nothing.** Five rulings: **the verify button returns to violet, because gold marks what was earned and violet is what does something — the boundary is clickability, not placement**; the `text-accent-text` eyebrows stay; **the Award icon stays gold because `aria-hidden` decoration has no text to be unreadable**; `--tutor-tint` lightening two fills is correct and flag-off; and **old values in parentheses rather than square brackets keeps the hex grep at zero while still recording what moved.** | masterpod (Strategy & Capital) |
 | v1.7 | 2026-11-05 | **B2 committed `a2f8116` with exact counts** — 59 class-A, 1 class-C, 2 hover, 55 glows with alphas preserved, `text-ink` −59 / `text-white` +62 closing arithmetically, 66 headings plus `CardTitle`. **The lane compiled the real Tailwind config in a scratch directory without `node_modules`, proved the three alias utilities resolve to the right variables, reversed every edit against `HEAD` and checked the one residual rather than reporting it** — and **refused to write "untouched" over D/E lines that the glow rule had in fact touched.** **Six rulings: the certificate keeps its gold through `--credential`, because its gold was never a gold token — it was `--accent`, which happened to be gold, so re-valuing silently converted the product's one credential surface into an action surface; `--on-advance`/`--on-credential` declared as ink `#111827` before anything uses them; `--tutor-tint` moves with `--tutor` because a retired amethyst tint is the same two-palettes defect; the `tokens.css` header rewritten because a stale instruction forbidding a change already made is a trap; the three report files deleted; the 62 `<h2>` left on Hanken because that is a composition judgement for `M3`, not a counting one.** Records the one unverified thing: **the font may not be arriving, and if it is not, Bricolage headings render in Hanken and look almost right** — closed with `curl` against the built HTML and the Google Fonts URL, not a browser. | masterpod (Strategy & Capital) |
 | v1.6 | 2026-11-05 | **B1 classified all 142 occurrences and the lane corrected its own previous report unprompted — the first time in this arc a lane has retracted its own numbers, and the reason the totals below can be trusted.** **Six rulings: 62 edits (59 class-A, 1 class-C, 2 hover-only); the 31 no-text and 1 wash occurrences untouched; `text-paper` kept because it measures `5.76:1`.** **Overrules my own earlier instruction on `--accent-tint`, which is the literal `#FFD77A` — a gold tint of the accent being replaced — because leaving it ships violet buttons on gold chips and drops the accent to `4.27:1` on its own tint; it moves to `#EDE0FB`, the lightest violet that keeps the accent above `4.5:1`.** Notes that the tint is the larger surface — **102 occurrences against 93 fills, so `M2`'s most visible change is the chips, not the buttons** — that the two hover-only cases are the ones a filled-element search would miss, that **55 gold `rgba(230,165,32)` glows are re-valued with the accent or every violet button ships with a gold halo**, that **`text-accent-text` is deferred because defining it would change three elements with no evidence of what they sit on**, and that **155 `text-accent` uses go from `2.11:1` to `5.76:1` — the diff will look enormous partly because it repairs text nobody could read.** | masterpod (Strategy & Capital) |
