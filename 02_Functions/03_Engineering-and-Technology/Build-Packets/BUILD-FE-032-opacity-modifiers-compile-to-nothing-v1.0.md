@@ -203,6 +203,22 @@ grep -oE '\.border-accent\\/30[^}]*}' /tmp/after.css
 
 ---
 
+## M2.5 RESULT — 495 OCCURRENCES, 97 OF 98 TOKENS REPAIRED, ONE RESIDUAL
+
+**The lane counted 495 opacity-modified class occurrences across 98 distinct tokens — not 443.** **The earlier figure came from a narrower name list. The 495 is the number to use.**
+
+**14 channel partners added** — paper, surface, surface-2, ink, line-soft, accent, accent-tint, tutor, tutor-tint, success, success-tint, err, err-tint, credential. The other 7 hex tokens have no partner because they never take an alpha: ink-soft, ink-faint, line, accent-hover, advance, on-advance, on-credential.
+
+**Guard: `scripts/check-token-pairs.cjs`, wired as `npm run check:tokens`.** **It fails on a channel triplet that doesn't match its hex, a channel token with no hex partner, and a `rgb(var(--x-rgb))` reference in the config with no matching token. Hex tokens without a partner are reported but don't fail.** **The guard caught one false positive during development — the config comment quoted the syntax, so the check was updated to ignore comments.** **Negative control (changing `--accent-rgb` from 231 to 232) exited 1 with `MISMATCH --accent: hex #862fe7 is rgb(134 47 231) but --accent-rgb is 134 47 232`. Orphan control (removing the `--accent` hex) exited 1 with `orphan channel token --accent-rgb has no hex partner`.**
+
+**Four checks passed.** **`after.css` is 100,837 bytes against `before.css` at 87,243 — a delta of +13,594 bytes (+15.6%), the CSS that was missing.** **`.border-accent/30` now emits `border-color:rgb(var(--accent-rgb) / 0.3)`. Solid `.bg-accent` is unchanged in colour. The guard exits 0.**
+
+**97 of 98 tokens now have a rule.** **The one still missing is `bg-surface/92` in `src/components/ui/AppShell.tsx:128`. Tailwind's default opacity scale has no 92, so it generates nothing, and channel tokens don't fix it. Fixing it means changing the component or the opacity scale — outside this scope. This is a pre-existing defect, not introduced by M2.5.**
+
+**No `.tsx` file changed. Hex grep: 0. The stash, `VITE_API_BASE_URL`, typecheck errors, and the build guard were not touched.**
+
+**Stale comment in `src/styles/globals.css`:** it says `tokens.css` is "the verbatim ratified token source." That is no longer true. Not changed in this commit.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |

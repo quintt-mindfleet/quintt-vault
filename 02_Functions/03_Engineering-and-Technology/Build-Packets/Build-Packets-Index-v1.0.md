@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.93
+version: v1.94
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -152,6 +152,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.94 | 2026-11-05 | **`r22` is deployed as `M2.5`** — opacity modifiers repaired. 495 occurrences across 98 distinct tokens (not 443). 14 channel partners added, guard script wired. 97 of 98 tokens now emit. One residual: `bg-surface/92` (Tailwind opacity scale has no 92). No `.tsx` changed. Hex grep: 0. **Cadence v1.7: `M2.5` ✅. `BUILD-FE-032` v1.1.** | masterpod (Strategy & Capital) |
 | v1.93 | 2026-11-05 | **`r21` is the favicon deploy — out-of-band asset change, not a milestone.** **Favicon is live: violet mark on `#111827`. All six assets serve `200`. No broken links.** **16px trade-off: violet is murkier than gold at 16px but matches the official logo at 512px.** **Cadence v1.6: ladder shifts again — `M2.5` = `r22`, `M3` = `r23`, etc.** | masterpod (Strategy & Capital) |
 | v1.92 | 2026-11-05 | **`r20` is deployed as `M2`** — all gates passed, Bricolage loads, tokens correct, verify button violet. **Cadence v1.5: ladder shifts** — `M2` = `r20`, `M2.5` = `r21`, `M3` = `r22`, etc. **Favicon regenerated on `#111827`, mark is violet not gold** (overrules BUILD-FE-031 v1.0's "gold keeps permitted" — official logo is purple). Old icon was not centred. `BUILD-FE-030` v1.11, `BUILD-FE-031` v1.4. | masterpod (Strategy & Capital) |
 | v1.91 | 2026-11-05 | **Ruling 1 is implemented** (`c54a78d`) — the verify button returns to violet. **And the build-source finding is refined**: the lane's `M2` work was merged to `main` as PR #28 (`d3bc912`), including the Bricolage link. The `r19` build was from `fdbb83b`, a stale checkout that predates the merge. **No `__root.tsx` edit is needed — pull and rebuild.** | masterpod (Strategy & Capital) |
