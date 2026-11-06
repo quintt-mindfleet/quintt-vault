@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.106
+version: v1.107
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -152,6 +152,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.107 | 2026-11-06 | **All three M6 screens BUILT AND MERGED.** My Learning, Settings Account, Lesson screen. Lesson screen: phase stepper, 6 activity types, CodeMirror 6, embedded assessment. 80 tests pass. opencode backend: per-item feedback, endpoint verification, onboarding key confirmed. **NOT DEPLOYED.** Deploy path discrepancy: AGENTS.md says Cloudflare Workers, repo has fly.toml, workflow uses ECR. Needs founder decision. | masterpod (Strategy & Capital) |
 | v1.106 | 2026-11-06 | **M6 frontend design in progress.** My Learning (`ddc7b26`) and Settings Account (`9750891`) BUILT, MERGED (PR #33), NOT DEPLOYED. Lesson screen (Task C) decisions ruled, build starting. Phase stepper, 6 activity types, CodeMirror 6, embedded assessment. Tokens `--warn:#F59E0B`, `--danger:#c74d4d` added. Onboarding key `draw` found. Backend changes relayed to opencode (per-item feedback, endpoint verification). | masterpod (Strategy & Capital) |
 | v1.104 | 2026-11-06 | **M6 analytics APIs DEPLOYED AND LIVE.** All 7 endpoints return 200 with valid JWT. Live sha `aa368ae` (m6). Migration `20261106120000_me_analytics_foundations.sql` applied. 70 progress rows timed, 25 lessons tagged. **Known issue:** completed learners risk-flagged "high" — fix pending. | masterpod (Strategy & Capital) |
 | v1.102 | 2026-11-06 | **My Learning analytics APIs approved — all 7 endpoints, all 19 analytics.** `GET /v1/me/analytics`, `streak`, `time-spent`, `certificates`, `skills`, `insights`, `recommendations`. **Insights/predictions are v1.** Assigned to opencode. | masterpod (Strategy & Capital) |
