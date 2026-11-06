@@ -69,6 +69,8 @@ related:
 
 **All 4 FDE syllabus decisions approved and relayed to the Frontend Lane for implementation.** **(1) API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag, same pattern as `programme-ai-governance.ts`. (2) Sidebar button says "Enrolment opens at launch" linking to `/programmes/fde/enrol`. (3) 32 lesson descriptions approved, 4 revised from canon segment details. (4) Sidebar price yes, ₹15,000.** **Key finding: `fde-syllabus.ts` is one line — the syllabus structure comes from the API, not from static data.** **The lane is implementing now. Deadline 10th Nov.**
 
+**The FDE syllabus page is implemented as commit `712f239` on the lane's branch. All checks pass.** **Strands, units, lessons with expand/collapse, capstone card, sticky sidebar with price/level/duration/structure/prerequisites/method. All 36 lesson descriptions approved and in `src/content/fde-syllabus-content.ts`.** **Open items: chapter ID format unverified (if wrong, no descriptions show), PR #32 title/description stale, "What you will learn" copy not separately confirmed, lede changed.** **r24 to be built from the lane's branch.**
+
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
 ---
