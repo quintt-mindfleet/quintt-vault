@@ -464,5 +464,6 @@ Legend: ✅ end-to-end · ⚠️ partial / caveat · ❌ missing · ❓ depends 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-06 | **M6 analytics APIs BUILT AND TESTED.** All 7 endpoints implemented in academy-api. 11/11 tests pass. `npm run build` clean. `npm run lint` 0 errors. Fixed pg@9 deprecation in getCertificates (sequential queries on pooled client). **DEPLOYMENT BLOCKED:** SSH to 15.252.127.16:22 timing out. Live API still at old sha `c421a605`. Fly app `quintt-academy-academy-api` not DNS-pointed. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-06 | Added Planned Analytics APIs section. 7 endpoints approved for My Learning. All 19 analytics items in scope. Insights/predictions are v1. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-06 | Initial full audit. 95 endpoints, 42 tables, 44 frontend routes. Feature support matrix. Gap analysis with 10 findings. Recommendations in priority order. | opencode (audit) / masterpod (Strategy & Capital) (vault record) |
