@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.101
+version: v1.102
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -152,6 +152,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.102 | 2026-11-06 | **My Learning analytics APIs approved — all 7 endpoints, all 19 analytics.** `GET /v1/me/analytics`, `streak`, `time-spent`, `certificates`, `skills`, `insights`, `recommendations`. **Insights/predictions are v1.** Assigned to opencode. | masterpod (Strategy & Capital) |
 | v1.101 | 2026-11-06 | **Full API/Platform audit saved** — `API-Platform-Audit-v1.0.md`. 95 endpoints, 42 tables, 44 frontend routes. 10 findings, 7 recommendations. Key for Settings page: Account tab API complete (profile, onboarding, avatar), Preferences tab API complete (preferences, consents), Billing tab API complete (billing summary, enrollments), Token tab no API (planned). Locale/Timezone need API changes for selector support. My Learning has progress endpoints but limited learner-facing analytics. Lesson screen fully supported. **`public.offers` table missing — HIGH, verify live.** | masterpod (Strategy & Capital) |
 | v1.100 | 2026-11-06 | **`r24` is deployed — FDE syllabus page is live.** **Chapter ID check PASSES: API returns 36 lessons with IDs matching `/^F\d\.\d\.\d$/`. All 36 descriptions render. PR #32 merged; origin/main is `5578d8d`.** **Live UI verified: 5 strands, 36 lesson chevrons, sidebar with price/level/duration/structure/prerequisites/method, "Enrolment opens at launch" button, capstone card, expand all works.** **Cadence v1.10: ladder shifts again — `M3` = `r25`, `M4` = `r26`, `M5` = `r27`, `M6` = `r28`, `M7` = `r29`.** **Tracker N-576.** | masterpod (Strategy & Capital) |
 | v1.98 | 2026-11-06 | **All 4 FDE syllabus decisions approved and relayed to Frontend Lane for implementation.** **API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag. Sidebar button says "Enrolment opens at launch" linking to enrolment page. 32 lesson descriptions approved, 4 revised from canon segment details. Sidebar price yes.** **Key finding: `fde-syllabus.ts` is one line — syllabus structure comes from API, not static data.** **Lane implementing now. Deadline 10th Nov.** **Cadence v1.9. Tracker N-574.** | masterpod (Strategy & Capital) |
