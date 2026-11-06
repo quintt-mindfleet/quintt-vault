@@ -38,6 +38,15 @@ tags: [persona-kb-routing, ctopod, qdrant, vector-memory]
 | `01_Canonical/` | Universal context — all personas load in full | Always indexed; highest priority retrieval |
 | `01_Canonical/Architecture/` | **ctopod's highest-priority primary folder**: all ADRs, [[MindFleet-Architecture-Rules-v1.0]], [[AI-Governance-Framework-v1.0]], [[Vector-Memory-Architecture-ADR-v1.0]] | ctopod reads this folder before any architectural decision |
 | `02_Functions/03_Engineering-and-Technology/` | Own function; authoritative read-write | Primary function corpus |
+| `02_Functions/03_Engineering-and-Technology/00_Function-Overview/` | Blueprint, capability framework, folder taxonomy | Function-level governance documents |
+| `02_Functions/03_Engineering-and-Technology/01_Standards/` | Technical standards, build discipline | Mandatory engineering practices |
+| `02_Functions/03_Engineering-and-Technology/02_Architecture-Decisions/` | All ADRs | Architectural decision records |
+| `02_Functions/03_Engineering-and-Technology/03_Design-Documents/` | System design docs | Living architecture documents |
+| `02_Functions/03_Engineering-and-Technology/04_Infrastructure/` | Company-wide infrastructure | AWS, cloud, hosting decisions |
+| `02_Functions/03_Engineering-and-Technology/05_Audits-and-Assessments/` | Audit results, findings | Evidence artifacts |
+| `02_Functions/03_Engineering-and-Technology/07_Programme/` | Delivery programme docs | Roadmaps, status, linkage |
+| `02_Functions/03_Engineering-and-Technology/08_Products/` | Product-specific technical docs | MindFleet Academy, AgriFly, Distributor OS, Edu-OS |
+| `02_Functions/03_Engineering-and-Technology/10_Runbooks/` | Operational runbooks | Step-by-step procedures |
 | `04_Personas/03_ctopod/` | Own charter, prompt, routing map | Self-model |
 | `04_Personas/` | All persona charters | ctopod reads every charter for Agent Architecture Specification Mode |
 
