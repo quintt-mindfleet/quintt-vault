@@ -1,0 +1,139 @@
+---
+title: "MindFleet Academy — Engineering Index"
+type: product-index
+status: living
+version: v1.0
+last_updated: 2026-11-07
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing:
+  - ctopod
+  - masterpod
+  - pmopod
+related:
+  - "[[Engineering-and-Technology-Blueprint-v1.0]]"
+  - "[[Folder-Structure-and-Taxonomy-v1.0]]"
+  - "[[MindFleet-Academy-Platform-Technical-Status-v1.0]]"
+  - "[[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]]"
+  - "[[Academy-Platform-PMO-and-Master-Index-v1.0]]"
+tags: [mindfleet-academy, product-index, engineering, index]
+---
+
+# MindFleet Academy — Engineering Index
+
+> **Function-level outline. Detailed files live in the vertical.**
+>
+> Each entry below links to the authoritative file in `03_Verticals/03_MindFleet-Academy-Platform/`. This index is a navigation hub — read it to see what exists, click through to the vertical for details.
+
+---
+
+## Overview & Status
+
+| Document | Purpose |
+|----------|---------|
+| [[MindFleet-Academy-Platform-Technical-Status-v1.0]] | Current technical status of the platform |
+| [[academy-platform-completion-tracker]] | Completion tracker (N-XXX numbered items) |
+| [[academy-platform-engineering-handoff]] | Engineering handoff document |
+| [[academy-institutional-model-v1]] | Institutional model (college partnership) |
+| [[Platform-Completion-Definition-2026-11-03-v1.0]] | Definition of done for the platform |
+| [[MindFleet-for-Quintuple-Build-Sequencing-v1.0]] | Build sequencing for MindFleet for Quintuple |
+| [[academy-tnsdc-demo-runbook]] | TNSDC demo runbook |
+
+## Design
+
+| Document | Purpose |
+|----------|---------|
+| [[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]] | Design direction (Daylight + Phosphor) |
+| [[Design-Milestone-Cadence-v1.0]] | Design milestone cadence |
+
+---
+
+## Detailed Documents (in Vertical)
+
+### 01_Architecture
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| System Architecture | Overall platform architecture | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-System-Architecture-v1.0.md` |
+| Tutor Architecture | AI tutor architecture | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Tutor-Architecture-v1.0.md` |
+| Lesson-Module Architecture | Lesson/module structure | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Lesson-Module-Architecture-v1.0.md` |
+| Corpus Boundary & Ingest | Corpus boundary and ingest contract | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md` |
+
+### 02_Specs
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| Spec Registry | Master spec index | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Spec-Registry-v1.0.md` |
+| API Backend Spec | API backend specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-API-Backend-Spec-v1.0.md` |
+| Frontend Spec | Frontend specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Frontend-Spec-v1.0.md` |
+| Platform Spec | Postgres/platform specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Platform-Spec-v1.0.md` |
+| Tutor Spec | Tutor specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Tutor-Spec-v1.0.md` |
+| Assessment Engine | Assessment engine specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Assessment-Engine-v1.0.md` |
+| Data Model & RLS | Data model and RLS policies | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Data-Model-and-RLS-v1.0.md` |
+| Infra Spec | Infrastructure specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Infra-Spec-v1.0.md` |
+| Contract Registry | Contract registry | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Contract-Registry-v1.0.md` |
+
+### 03_ADR
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| ADR-P001 | Inference model portability | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0.md` |
+| ADR-P002 | Vector store selection | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P002-Vector-Store-v1.0.md` |
+| ADR-P003 | RAG pipeline design | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P003-RAG-Pipeline-v1.0.md` |
+| ADR-P004 | Repository topology | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P004-Repo-Topology-v1.0.md` |
+| ADR-P005 | Assessment integrity model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md` |
+| ADR-P006 | OpenAPI-first contracts | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md` |
+
+### 04_Build-Guides
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| BUILD-AP-001 | Academy API build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
+| BUILD-FE-001 | Academy Frontend build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-FE-001-academy-frontend-v1.0.md` |
+| BUILD-IN-001 | Academy Infra build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-IN-001-academy-infra-v1.0.md` |
+| BUILD-PL-001 | Academy Platform build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-PL-001-academy-platform-v1.0.md` |
+| BUILD-TU-001 | Academy Tutor build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
+
+### 05_Design
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| Design System | Academy design system | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Design-System.md` |
+| Design Thinking | Frontend design thinking (AP-S6) | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14.md` |
+| Phase 2 Instructions | Kombai design instructions | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0.md` |
+| Phase 2 Scope | Phase 2 scope of work | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0.md` |
+| Onboarding Wizard | Onboarding wizard decision (AP-S7) | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26.md` |
+
+### 06_Release-Records
+
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| PH5 Validation | PH5 curriculum validation | → `03_Verticals/03_MindFleet-Academy-Platform/05_Release-Records/PH5-self-paced-curriculum-validation.md` |
+
+---
+
+## Proposals
+
+| Document | Purpose |
+|----------|---------|
+| [[Proposals/P-2026-10-06-core-reset-and-pricing-unit]] | Core reset and pricing unit proposal |
+
+---
+
+## Navigation
+
+| Level | Path | Contents |
+|-------|------|----------|
+| Function | `02_Functions/03_Engineering-and-Technology/` | Engineering standards, ADRs, infrastructure, audits, build packets |
+| Product | `08_Products/MindFleet-Academy/` | This index + status/tracker/handoff docs |
+| Vertical | `03_Verticals/03_MindFleet-Academy-Platform/` | All detailed architecture, specs, ADRs, build guides, design docs |
+| Operations | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | PMO trackers, audits, incident reports |
+
+---
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---------|------|--------|--------|
+| v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/03_MindFleet-Academy-Platform/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |
