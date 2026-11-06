@@ -22,13 +22,13 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 # MindFleet Academy — Engineering Index
 
-> **All Engineering & Technology documents for the MindFleet Academy Platform, organized by document type.**
+> **Function-level outline. Detailed files live in the vertical.**
 >
-> This is the Engineering function's view of the MindFleet Academy product. It mirrors the vertical's document structure (`03_Verticals/03_MindFleet-Academy-Platform/`) and provides wiki-links to every engineering document an engineer needs.
+> Each entry below links to the authoritative file in `03_Verticals/03_MindFleet-Academy-Platform/`. This index is a navigation hub — read it to see what exists, click through to the vertical for details.
 
 ---
 
-## Overview
+## Overview & Status
 
 | Document | Purpose |
 |----------|---------|
@@ -46,85 +46,70 @@ tags: [mindfleet-academy, product-index, engineering, index]
 |----------|---------|
 | [[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]] | Design direction (Daylight + Phosphor) |
 | [[Design-Milestone-Cadence-v1.0]] | Design milestone cadence |
-| [[05_Design/Design-System.md]] | Academy design system |
-| [[05_Design/Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] | Frontend design thinking |
-| [[05_Design/Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0]] | Phase 2 design instructions (Kombai) |
-| [[05_Design/Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0]] | Phase 2 scope of work |
-| [[05_Design/Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26]] | Onboarding wizard decision |
 
 ---
 
-## 01_Architecture
+## Detailed Documents (in Vertical)
 
-System architecture documents for the MindFleet Academy Platform.
+### 01_Architecture
 
-| Document | Purpose |
-|----------|---------|
-| [[01_Architecture/Academy-Platform-System-Architecture-v1.0]] | Overall system architecture |
-| [[01_Architecture/Academy-Platform-Tutor-Architecture-v1.0]] | Tutor (AI) architecture |
-| [[01_Architecture/Lesson-Module-Architecture-v1.0]] | Lesson/module architecture |
-| [[01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] | Corpus boundary and ingest contract |
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| System Architecture | Overall platform architecture | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-System-Architecture-v1.0.md` |
+| Tutor Architecture | AI tutor architecture | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Tutor-Architecture-v1.0.md` |
+| Lesson-Module Architecture | Lesson/module structure | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Lesson-Module-Architecture-v1.0.md` |
+| Corpus Boundary & Ingest | Corpus boundary and ingest contract | → `03_Verticals/03_MindFleet-Academy-Platform/01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md` |
 
-## 02_Specs
+### 02_Specs
 
-Technical specifications for each component of the platform.
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| Spec Registry | Master spec index | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Spec-Registry-v1.0.md` |
+| API Backend Spec | API backend specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-API-Backend-Spec-v1.0.md` |
+| Frontend Spec | Frontend specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Frontend-Spec-v1.0.md` |
+| Platform Spec | Postgres/platform specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Platform-Spec-v1.0.md` |
+| Tutor Spec | Tutor specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Tutor-Spec-v1.0.md` |
+| Assessment Engine | Assessment engine specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Assessment-Engine-v1.0.md` |
+| Data Model & RLS | Data model and RLS policies | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Data-Model-and-RLS-v1.0.md` |
+| Infra Spec | Infrastructure specification | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Infra-Spec-v1.0.md` |
+| Contract Registry | Contract registry | → `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Contract-Registry-v1.0.md` |
 
-| Document | Purpose |
-|----------|---------|
-| [[02_Specs/Academy-Platform-Spec-Registry-v1.0]] | Master spec registry |
-| [[02_Specs/Academy-Platform-API-Backend-Spec-v1.0]] | API backend specification |
-| [[02_Specs/Academy-Platform-Frontend-Spec-v1.0]] | Frontend specification |
-| [[02_Specs/Academy-Platform-Platform-Spec-v1.0]] | Platform (Postgres) specification |
-| [[02_Specs/Academy-Platform-Tutor-Spec-v1.0]] | Tutor specification |
-| [[02_Specs/Academy-Platform-Assessment-Engine-v1.0]] | Assessment engine specification |
-| [[02_Specs/Academy-Platform-Data-Model-and-RLS-v1.0]] | Data model and RLS policies |
-| [[02_Specs/Academy-Platform-Infra-Spec-v1.0]] | Infrastructure specification |
-| [[02_Specs/Academy-Platform-Contract-Registry-v1.0]] | Contract registry |
+### 03_ADR
 
-## 03_ADR
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| ADR-P001 | Inference model portability | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0.md` |
+| ADR-P002 | Vector store selection | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P002-Vector-Store-v1.0.md` |
+| ADR-P003 | RAG pipeline design | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P003-RAG-Pipeline-v1.0.md` |
+| ADR-P004 | Repository topology | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P004-Repo-Topology-v1.0.md` |
+| ADR-P005 | Assessment integrity model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md` |
+| ADR-P006 | OpenAPI-first contracts | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md` |
 
-Architecture Decision Records for the MindFleet Academy Platform.
+### 04_Build-Guides
 
-| Document | Purpose |
-|----------|---------|
-| [[03_ADR/Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] | Inference model portability |
-| [[03_ADR/Academy-Platform-ADR-P002-Vector-Store-v1.0]] | Vector store selection |
-| [[03_ADR/Academy-Platform-ADR-P003-RAG-Pipeline-v1.0]] | RAG pipeline design |
-| [[03_ADR/Academy-Platform-ADR-P004-Repo-Topology-v1.0]] | Repository topology |
-| [[03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] | Assessment integrity model |
-| [[03_ADR/Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0]] | OpenAPI-first contracts |
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| BUILD-AP-001 | Academy API build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md` |
+| BUILD-FE-001 | Academy Frontend build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-FE-001-academy-frontend-v1.0.md` |
+| BUILD-IN-001 | Academy Infra build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-IN-001-academy-infra-v1.0.md` |
+| BUILD-PL-001 | Academy Platform build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-PL-001-academy-platform-v1.0.md` |
+| BUILD-TU-001 | Academy Tutor build guide | → `03_Verticals/03_MindFleet-Academy-Platform/04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0.md` |
 
-## 04_Build-Guides
+### 05_Design
 
-Initial build guides for each repository.
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| Design System | Academy design system | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Design-System.md` |
+| Design Thinking | Frontend design thinking (AP-S6) | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14.md` |
+| Phase 2 Instructions | Kombai design instructions | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0.md` |
+| Phase 2 Scope | Phase 2 scope of work | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0.md` |
+| Onboarding Wizard | Onboarding wizard decision (AP-S7) | → `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26.md` |
 
-| Document | Purpose |
-|----------|---------|
-| [[04_Build-Guides/BUILD-AP-001-academy-api-v1.0]] | Academy API build guide |
-| [[04_Build-Guides/BUILD-FE-001-academy-frontend-v1.0]] | Academy Frontend build guide |
-| [[04_Build-Guides/BUILD-IN-001-academy-infra-v1.0]] | Academy Infra build guide |
-| [[04_Build-Guides/BUILD-PL-001-academy-platform-v1.0]] | Academy Platform build guide |
-| [[04_Build-Guides/BUILD-TU-001-academy-tutor-v1.0]] | Academy Tutor build guide |
+### 06_Release-Records
 
-## 05_Design
-
-Frontend design documents and the design system.
-
-| Document | Purpose |
-|----------|---------|
-| [[05_Design/Design-System.md]] | Academy design system |
-| [[05_Design/Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14]] | Design thinking session |
-| [[05_Design/Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0]] | Kombai design instructions |
-| [[05_Design/Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0]] | Phase 2 scope of work |
-| [[05_Design/Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26]] | Onboarding wizard decision |
-
-## 06_Release-Records
-
-Release validation records.
-
-| Document | Purpose |
-|----------|---------|
-| [[06_Release-Records/PH5-self-paced-curriculum-validation]] | PH5 curriculum validation record |
+| Document | Purpose | Vertical Link |
+|----------|---------|--------------|
+| PH5 Validation | PH5 curriculum validation | → `03_Verticals/03_MindFleet-Academy-Platform/05_Release-Records/PH5-self-paced-curriculum-validation.md` |
 
 ---
 
@@ -136,41 +121,14 @@ Release validation records.
 
 ---
 
-## Cross-References
+## Navigation
 
-### Vertical Folder (Authoritative Source)
-- `03_Verticals/03_MindFleet-Academy-Platform/` — The vertical's own space for all documents
-- `03_Verticals/02_MindFleet-Academy/` — MindFleet Academy (content/curriculum vertical)
-- `03_Verticals/09_FDE-Programme/` — FDE Programme (curriculum content)
-
-### Operations Folder (PMO)
-- `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` — PMO trackers and audits
-- `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/Build-Packets/` — PMO build packets
-
-### Function-Level Documents
-- `02_Functions/03_Engineering-and-Technology/02_Architecture-Decisions/` — Company-wide ADRs (ADR-ENG-*)
-- `02_Functions/03_Engineering-and-Technology/04_Infrastructure/` — Company-wide infrastructure (AWS, etc.)
-- `02_Functions/03_Engineering-and-Technology/05_Audits-and-Assessments/` — Audit results
-- `02_Functions/03_Engineering-and-Technology/06_Build-Packets/` — Function-level build packets
-
----
-
-## Structure
-
-```
-08_Products/MindFleet-Academy/
-├── 01_Architecture/          (4 files)
-├── 02_Specs/                 (9 files)
-├── 03_ADR/                   (6 files)
-├── 04_Build-Guides/          (5 files)
-├── 05_Design/                (5 files)
-├── 06_Release-Records/       (1 file)
-├── Proposals/                (1 file)
-├── INDEX-MindFleet-Academy-Engineering.md  (this file)
-└── (root-level overview docs)  (7 files)
-```
-
-**Total: 40 files**
+| Level | Path | Contents |
+|-------|------|----------|
+| Function | `02_Functions/03_Engineering-and-Technology/` | Engineering standards, ADRs, infrastructure, audits, build packets |
+| Product | `08_Products/MindFleet-Academy/` | This index + status/tracker/handoff docs |
+| Vertical | `03_Verticals/03_MindFleet-Academy-Platform/` | All detailed architecture, specs, ADRs, build guides, design docs |
+| Operations | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | PMO trackers, audits, incident reports |
 
 ---
 
@@ -178,4 +136,4 @@ Release validation records.
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
-| v1.0 | 2026-11-07 | Initial index. Mirrors the vertical's document structure. 30 engineering documents copied from `03_Verticals/03_MindFleet-Academy-Platform/` into 6 type-based sub-folders. 7 overview/tracker documents retained at root. All files connected via wiki-links. | masterpod (Strategy & Capital) |
+| v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/03_MindFleet-Academy-Platform/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |
