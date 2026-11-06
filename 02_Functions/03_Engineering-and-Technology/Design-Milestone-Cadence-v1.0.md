@@ -76,6 +76,15 @@ related:
 - **Token tab:** No API. Planned feature for tutors.
 - **My Learning:** API has enrollments, modules, module-progress, progress, mastery. **Gap:** learner-facing analytics limited — admin analytics exist but are admin-only. The founder wants more analytics.
 **ALL 7 ANALYTICS API ENDPOINTS APPROVED BY FOUNDER — BUILD ALL. Insights/predictions are v1, not v2.** **Endpoints:** `GET /v1/me/analytics`, `GET /v1/me/streak`, `GET /v1/me/time-spent`, `GET /v1/me/certificates`, `GET /v1/me/skills`, `GET /v1/me/insights`, `GET /v1/me/recommendations`. **All 19 analytics items in scope (High + Medium + Low).**
+
+**M6 DESIGN IN PROGRESS (6 Nov):**
+- **My Learning dashboard (`ddc7b26`) — BUILT, MERGED (PR #33), NOT DEPLOYED.** Four metric cards, programme progress, assessment/skills columns, insights, recommendations. Enterprise dashboard quality.
+- **Settings Account tab (`9750891`) — BUILT, MERGED (PR #33), NOT DEPLOYED.** Profile card with avatar/name/email, locale/timezone selectors with auto-detect, phone field, onboarding cards. Preferences/Billing link to existing pages. Token tab placeholder.
+- **Lesson screen (Task C) — DECISIONS RULED, BUILD STARTING.** Phase stepper with completion gating. 6 activity types (textarea, text, select, checklist, decision, code). CodeMirror 6 editor. Assessment embedded as one-question-at-a-time panel. Backend changes relayed to opencode (per-item feedback on failure, endpoint verification).
+- **Tokens added:** `--warn:#F59E0B`, `--danger:#c74d4d` — applied to My Learning risk indicator, assessment states, warning callouts.
+- **Onboarding key found:** `draw` — "Building something" is `onboarding_data.draw`. Account tab fix relayed.
+- **Deploy:** Tasks A+B not deployed. Will deploy together with Task C.
+- **Preferences/Billing redesign:** existing pages have basic UI. Enterprise redesign deferred until after lesson screen.
 - **Lesson screen:** Fully supported — lessons, activities, assessments, mastery.
 
 **Account screens — new architecture decision.** **The founder wants ONE Settings page with tabs instead of three separate routes. Route: `/account` with hash deep links (`/account#billing`). Tabs: Account, Preferences, Billing, Token (planned for tutors). Pills for tab navigation. Two columns desktop, single column mobile. Mobile-friendly. All M6 screens in scope — Settings page + My Learning + lesson. Stay in M6. API constraint lifted for locale/timezone selectors with auto-detect. One full API pass planned before frontend design. Token tab is a planned feature — designed now, functional when tutor launches.** **Before design, the founder wants a full API/Platform audit — every endpoint, every model, every gap. Output to be documented in the vault.**
