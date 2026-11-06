@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.1
-last_updated: 2026-08-12
+version: v1.2
+last_updated: 2026-11-06
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
@@ -121,6 +121,7 @@ decisions or specification content (not placeholders), (3) a `locked` or `living
 | M38 | AP-S12 Production Commercialisation & Reliability Hardening | Session-Summaries | living | [[MindFleet-Academy-Session-AP-S12-2026-08-20]] |
 | M39 | INC-001 Admin Student Provisioning HTTP 500 | PMO | open | [[INC-001-admin-students-500]] |
 | M40 | Production Release & Observability Baseline | PMO | living | [[Production-Release-and-Observability-Baseline-v1.0]] |
+| M41 | **FULL-STACK AUDIT 2026-11-06** (all 5 repos, live deployment verification) | **code repo (external to vault)** — `In-house/MindFleet Academy/academy-platform/FULL-STACK-AUDIT-2026-11-06.md` | living (evidence artifact) | Not a vault file — referenced by repo path. Reconciles all 5 repos against the Aug 12 register baseline. Key findings: frontend materially beyond "13/24 screens," migration chain through 0102+, Fly.io decommissioned/EC2 active, public.offers still missing, enrollment status mismatch still open, AP-053/TU-E8 not proven complete, OpenAPI CI lane still not wired. Drives Execution Register v1.29 updates. |
 
 ## §5 — Forward-Ref / Not Yet Authored
 
@@ -140,32 +141,41 @@ readiness gaps are visible from this index without a second lookup:
 1. **Edu-OS/MAP relationship is unresolved in canon** (§1). Recommend a PROPOSAL packet to
    Strategy to either amend Edu-OS's master index language or formally re-confirm MAP's
    independent-vertical status in a Decision-Log entry Edu-OS's own docs can cite.
-2. **All five PMOs (M29–M33) were stale; reconciled 2026-08-12 against
-   FULL-STACK-AUDIT-2026-08-12.md (M37).** `Status` fields are now audit-aligned per the
-   four-state model (Done / Done (bug open) / Built, not spec-aligned / Not Started), each
-   change citing the audit §2.x. The Execution Register (M02) is bumped to v1.2 with
-   recomputed RAG totals — see [[Academy-Platform-Tech-PMO-and-Execution-Register-v1.0]]
-   §0/§1 for the reconciliation event and the supersession of Session-Evidence inference.
-3. **ADR P-001 (locked) is deviated from in live infrastructure.** The ADR specifies
-   Claude Sonnet/Haiku via classic AWS Bedrock. Live infra (AP-S3) routes through Bedrock
-   Mantle to open-weight models (GLM-5, GPT-OSS-20b) — zero Claude access on that account.
-   Unresolved as of this index's authoring; either a classic-Bedrock+IAM fix or a
-   PROPOSAL packet to Strategy amending the ADR is owed.
-4. **AP-053 (Bedrock DPA) is LAUNCH-BLOCKING and status `Not Started`** in every PMO that
-   references it. Confirmed (AG, 2026-08-12): no real student data has touched Bedrock/
-   Mantle to date — all traffic through AP-S3 was mock/seed data. Gate remains open.
+2. ~~All five PMOs (M29–M33) were stale; reconciled 2026-08-12~~ — **RECONCILED 2026-08-12**
+   against FULL-STACK-AUDIT-2026-08-12.md (M37). **BUT: 2026-11-06 audit (M41) finds the
+   registers materially stale again.** The per-repo PMOs (M29-M33) have NOT been updated
+   since August. The Execution Register (M02) has been updated to v1.29 with audit findings,
+   but the per-repo PMOs still carry August-era status. **A full per-repo PMO reconciliation
+   is needed** — the 2026-11-06 audit is high-level and cannot serve as per-story ground truth.
+3. ~~ADR P-001 deviation~~ — **RESOLVED 2026-08-13** (ADR P-001 v1.0.3: Bedrock Mantle
+   open-weight via academy-litellm, permanent). No longer a deviation.
+4. **AP-053 (Bedrock DPA) — NOT PROVEN COMPLETE.** 2026-11-06 audit: no evidence of hard DPA
+   gating in code. Legal track was running in parallel since August. Status unknown. Gate
+   remains open until legal sign-off and gating logic are verified.
 5. **PL-E4 (curriculum ingestion pipeline) is now BUILT** — audit (M37) confirms the
-   ingest pipeline is live (47 curriculum files → 1253 chunks in pgvector), correcting the
-   prior §6 note that it "does not exist." Remaining sub-gaps: no leakage-grep hook
-   (PL-E4-S5), no blue-green swap (IN-E4). See Execution Register v1.2 §3.
-6. **RLS-helper spec/DB mismatch (SPEC-DM-001 §4.2)** — audit (M37) §6 notes
-   `my_tenants`/`my_role`/`current_student_id` absent live (8 of 11 helpers). Brain decision:
-   amend SPEC-DM-001 §4.2 to the implemented helper set. **PROPOSAL-flagged** on
-   [[PMO-academy-platform-v1.0]] PL-E8-S6 — no direct spec edit.
+   ingest pipeline is live (47 curriculum files → 1253 chunks in pgvector). Remaining
+   sub-gaps: leakage-grep hook (PL-E4-S5) now CI-wired (IN-E4), blue-green swap (PL-E4)
+   closed 2026-08-13. See Execution Register v1.29 §3.
+6. **RLS-helper spec/DB mismatch (SPEC-DM-001 §4.2)** — 2026-11-06 audit could not verify
+   (no DB access). **PROPOSAL-flagged** on [[PMO-academy-platform-v1.0]] PL-E8-S6 — no direct
+   spec edit. Still open.
+7. **`public.offers` table missing from migrations** — 2026-11-06 audit confirms still open.
+   Highest-priority platform gap. Not found in any migration file. Likely production blocker
+   for catalogue if the code depends on it.
+8. **Enrollment status mismatch (TS union vs DB check constraint)** — 2026-11-06 audit confirms
+   still open. Code drift persists between `EnrollmentRepository` TS union and DB check 0022.
+9. **INC-001 (`POST /v1/admin/students` 500)** — 2026-11-06 audit: unverified. Needs admin
+   context to test. Still open.
+10. **TU-E8 (RAGAS quality gate)** — 2026-11-06 audit: needs latest report verification. Was
+    waivered for launch in August. Still Amber.
+11. **OpenAPI CI lane** — 2026-11-06 audit: still not wired. Schema generation behind code.
+12. **Frontend screen-level tracking unit** — 2026-11-06 audit confirms the "13/24 screens"
+    count is stale. The app is materially more complete. A full route enumeration is needed
+    to establish the true screen count. See Execution Register v1.29 §0.
 
 ---
 
-## §7 — AP-S12 Production Reconciliation (2026-08-20)
+## §7 — AP-S12 Production Reconciliation (Updated 2026-11-06)
 
 The platform has entered commercial production. The canonical operational records added in AP-S12 are:
 
@@ -175,11 +185,12 @@ The platform has entered commercial production. The canonical operational record
 | [[INC-001-admin-students-500]] | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | Open admin student-provisioning incident and migration-0024 remediation |
 | [[Production-Release-and-Observability-Baseline-v1.0]] | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/` | Exact-SHA release, correlation, resilience, acceptance, and rollback policy |
 
-The previous Cloudflare Workers deployment assumptions in the architecture/specification set are now historical and require formal reconciliation. Current production uses Fly.io for frontend/API deployment. The learner path is validated; the admin-students incident remains open and is not to be hidden in aggregate RAG counts.
+**Updated 2026-11-06 per audit (M41):** The previous Cloudflare Workers and Fly.io deployment assumptions in the architecture/specification set are now historical. **Current production uses AWS EC2 (15.252.127.16)** for frontend/API deployment. Caddy reverse proxy on port 80/443. Docker compose for frontend (`docker-frontend-1`, port 3000) and API (`docker-api-1`, port 8000→3000). Frontend deployed at `4d774590` (r26), API at `4ad482c` (m6-backend). Fly.io confirmed decommissioned. The learner path is validated; the admin-students incident (INC-001) remains open and unverified (2026-11-06 audit could not test without admin context).
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.2 | 2026-11-06 | **2026-11-06 AUDIT RECONCILIATION.** Register updated against FULL-STACK-AUDIT-2026-11-06.md (M41, new audit across all 5 repos). §4: registered M41 (FULL-STACK-AUDIT-2026-11-06) as external evidence artifact. §6: updated all open items with 2026-11-06 audit findings — ADR P-001 marked resolved (was open), per-repo PMO staleness flagged again (was "reconciled" in Aug — now materially stale again), public.offers confirmed still missing (new item 7), enrollment status mismatch confirmed still open (new item 8), INC-001 unverified (new item 9), TU-E8 needs latest report (new item 10), OpenAPI CI lane still not wired (new item 11), frontend screen count stale (new item 12). §7: updated production reconciliation — Fly.io → EC2 confirmed, deployed SHAs recorded. Execution Register bumped to v1.29. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-08-12 | Reconciliation event (2026-08-12): registered FULL-STACK-AUDIT-2026-08-12.md as M37 (external-to-vault evidence artifact, referenced by repo path not wikilink). §6 updated: item 2 marks the 5-PMO staleness RESOLVED (all reconciled this date, audit-cited); item 5 corrects PL-E4 to BUILT (ingest pipeline live, 1253 chunks); new item 6 flags SPEC-DM-001 §4.2 RLS-helper mismatch as PROPOSAL (PL-E8-S6). Execution Register bumped to v1.2. | ctopod (Engineering) |
 | v1.0 | 2026-08-12 | Initial authoring, built on the Edu-OS R01 pattern per AG request. Consolidates Master-KB document index + Spec Registry + 5 PMOs + session recaps into one stage-tracked register. Flags PMO staleness, ADR-P001 deviation, AP-053 gate, PL-E4 gap, and Edu-OS relationship tension as open items. | ctopod (Engineering) |
