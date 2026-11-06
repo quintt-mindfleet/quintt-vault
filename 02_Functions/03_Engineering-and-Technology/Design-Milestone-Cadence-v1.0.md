@@ -67,6 +67,8 @@ related:
 
 **The FDE syllabus UX is un-deferred.** **The founder wants the FDE syllabus page redesigned: a proper layout that explains the program outline, each lesson with a short description and expand/collapse, strands with expand/collapse, engaging UI/UX. Reference: Udemy course page layout. FDE goes live by 10th Nov (confirmed — this month, 4 days away). Tight deadline.** **The founder will describe the Udemy layout; the lane will also look at Udemy online.** **This is out-of-band work, like r21 (favicon) and r23 (engaging content).**
 
+**All 4 FDE syllabus decisions approved and relayed to the Frontend Lane for implementation.** **(1) API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag, same pattern as `programme-ai-governance.ts`. (2) Sidebar button says "Enrolment opens at launch" linking to `/programmes/fde/enrol`. (3) 32 lesson descriptions approved, 4 revised from canon segment details. (4) Sidebar price yes, ₹15,000.** **Key finding: `fde-syllabus.ts` is one line — the syllabus structure comes from the API, not from static data.** **The lane is implementing now. Deadline 10th Nov.**
+
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
 ---

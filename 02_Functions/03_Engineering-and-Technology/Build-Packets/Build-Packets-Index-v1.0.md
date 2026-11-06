@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.96
+version: v1.98
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -152,6 +152,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.98 | 2026-11-06 | **All 4 FDE syllabus decisions approved and relayed to Frontend Lane for implementation.** **API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag. Sidebar button says "Enrolment opens at launch" linking to enrolment page. 32 lesson descriptions approved, 4 revised from canon segment details. Sidebar price yes.** **Key finding: `fde-syllabus.ts` is one line — syllabus structure comes from API, not static data.** **Lane implementing now. Deadline 10th Nov.** **Cadence v1.9. Tracker N-574.** | masterpod (Strategy & Capital) |
 | v1.97 | 2026-11-06 | **`/programmes` is approved** — M2.5 + r23 accepted. **FDE syllabus UX un-deferred.** Founder wants FDE syllabus page redesigned: proper layout, lesson descriptions with expand/collapse, strands with expand/collapse, engaging UI/UX. Reference: Udemy course pages. FDE goes live by 10th Nov. **Cadence v1.9.** | masterpod (Strategy & Capital) |
 | v1.96 | 2026-11-05 | **`r23` is deployed — shadow fix works, engaging content live.** **`.shadow-ds-shadow` present in live CSS. Old arbitrary shadow rules: 0. `/programmes` SSR returns "Programmes" heading and "Every price is shown in full."** **Test note: 3 tests time out at the default 5s under arm64 emulation. Pass with `--testTimeout=20000`.** **Cadence v1.8: ladder shifts again — `M3` = `r24`, `M4` = `r25`, `M5` = `r26`, `M6` = `r27`, `M7` = `r28`.** **`BUILD-FE-032` v1.3.** | masterpod (Strategy & Capital) |
 | v1.95 | 2026-11-05 | **Shadow was also silently broken — `shadow-[var(--shadow)]` never rendered, same class of `var()` opacity failure, different code path.** **Fixed in `card.tsx` and `TutorFAB.tsx` (`shadow-ds-shadow`).** **Engaging content added to `/programmes`: card facts, badges, icons, heading change, "Start now" button. Commit a398db8, 3 files, +97 −13.** **Still open: `text-accent-text` 99 uses across 36 files (not 3 sites). `bg-surface/92` no rule.** **`BUILD-FE-032` v1.2.** | masterpod (Strategy & Capital) |
