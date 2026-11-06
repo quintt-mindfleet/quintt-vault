@@ -69,6 +69,14 @@ related:
 
 **All 4 FDE syllabus decisions approved and relayed to the Frontend Lane for implementation.** **(1) API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag, same pattern as `programme-ai-governance.ts`. (2) Sidebar button says "Enrolment opens at launch" linking to `/programmes/fde/enrol`. (3) 32 lesson descriptions approved, 4 revised from canon segment details. (4) Sidebar price yes, ₹15,000.** **Key finding: `fde-syllabus.ts` is one line — the syllabus structure comes from the API, not from static data.** **The lane is implementing now. Deadline 10th Nov.**
 
+**Full API/Platform audit complete.** **Saved as `API-Platform-Audit-v1.0.md` in the vault. 95 endpoints, 42 tables, 44 frontend routes.** **For the Settings page:**
+- **Account tab:** API complete — `GET/PUT /v1/profile`, `POST /v1/profile/onboarding`, avatar bucket exists. **Gap:** Locale/Timezone need API changes for selector support + auto-detect.
+- **Preferences tab:** API complete — `GET/PUT /v1/me/preferences`, `GET/POST /v1/consents`. Need to confirm which preference fields exist.
+- **Billing tab:** API complete — `GET /v1/me/billing`, `GET /v1/enrollments`. Need to confirm billing summary shape.
+- **Token tab:** No API. Planned feature for tutors.
+- **My Learning:** API has enrollments, modules, module-progress, progress, mastery. **Gap:** learner-facing analytics limited — admin analytics exist but are admin-only. The founder wants more analytics.
+- **Lesson screen:** Fully supported — lessons, activities, assessments, mastery.
+
 **Account screens — new architecture decision.** **The founder wants ONE Settings page with tabs instead of three separate routes. Route: `/account` with hash deep links (`/account#billing`). Tabs: Account, Preferences, Billing, Token (planned for tutors). Pills for tab navigation. Two columns desktop, single column mobile. Mobile-friendly. All M6 screens in scope — Settings page + My Learning + lesson. Stay in M6. API constraint lifted for locale/timezone selectors with auto-detect. One full API pass planned before frontend design. Token tab is a planned feature — designed now, functional when tutor launches.** **Before design, the founder wants a full API/Platform audit — every endpoint, every model, every gap. Output to be documented in the vault.**
 
 **The FDE syllabus page is implemented as commit `712f239` on the lane's branch. All checks pass.** **Strands, units, lessons with expand/collapse, capstone card, sticky sidebar with price/level/duration/structure/prerequisites/method. All 36 lesson descriptions approved and in `src/content/fde-syllabus-content.ts`.** **Open items: chapter ID format unverified (if wrong, no descriptions show), PR #32 title/description stale, "What you will learn" copy not separately confirmed, lede changed.** **r24 to be built from the lane's branch.**
