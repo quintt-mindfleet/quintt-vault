@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform — Tech PMO & Execution Register"
 type: vertical-kb
 status: living
-version: v1.29
+version: v1.30
 last_updated: 2026-11-06
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
@@ -101,6 +101,35 @@ from the other four repos — see tracking-unit note below.
 - **TU-E8 (RAGAS):** Needs latest report verification — not re-run in audit.
 - **OpenAPI CI lane:** Still not wired — schema generation behind code.
 - **A full epic-level re-classification is needed to recompute exact RAG counts.** The 2026-11-06 audit is high-level (no SSH access, no auth-required API checks, no test suite re-run). Updates below reflect what the audit confirms; remaining rows need the deep audit for re-classification.
+
+**§0 2026-11-06 DEEP AUDIT — DEEP-AUDIT-2026-11-06.md:** A deep, repo-by-repo audit was executed. Exact counts from the live code:
+
+| Metric | Count | Breakdown |
+|--------|-------|-----------|
+| Commits since Aug 16 | **465** | platform 131, api 102, tutor 13, infra 22, frontend 197 |
+| Files (repo root) | **1,659** | platform 557, api 556, tutor 88, infra 38, frontend 420 |
+| Frontend route files | **47** | (was "13/24 screens" in August) |
+| API route registrations | **101** | (was "95+" in August) |
+| Migration files | **105** | head: `20261106120000_me_analytics_foundations.sql` |
+| Tables implied | **42** | (from migration chain + schema) |
+| Frontend tests | **91/91 passing** | 7 test files |
+| API tests | **Blocked** | pnpm gate (`ERR_PNPM_IGNORED_BUILDS`) |
+| Tutor tests | **Blocked** | same pnpm gate |
+| Platform tests | **1/1 passing** | rls.test.ts |
+
+Frontend route groups confirmed: auth (login/signup/forgot/reset/onboarding), learning (dashboard/my-learning/programmes/courses/modules/lessons/assessments/progress), settings (account+preferences+billing+token), credentials (certificate/capstone/viva/verify), faculty (escalation/review), admin (overview/analytics/students/capacity/coupons/orgs), public (landing/pricing/programmes). `faculty/review` is placeholder. Duplicate `/preferences` and `/account/preferences` still need canonicalization.
+
+API route modules confirmed: health, profile, consents, modules, lessons, progress, moduleProgress, mastery, events, assessments, capstone, viva, assessor, relay, escalations, payments, coupons, enrollments, programmes, offers, me, orgs, certificates, signals, admin/*, webhooks. All M6 endpoints verified present: analytics (7), mastery, activities (GET/POST), assessments/submit, preferences (GET/PUT), billing, consents, enrollments.
+
+**`public.offers` confirmed still missing:** `academy-api/src/routes/offers.ts` queries `FROM public.offers`. Frontend calls `apiClient.getOffers()`. No migration creates it. Highest-priority platform gap.
+
+**TU-E8 RAGAS confirmed still failing:** v3 report: 32 total, 30 answered, 1 abstained, 1 insufficient, 3 passed / 28 failed. faithfulness 0.971 ✅, contextRecall 0.872 ✅, contextPrecision 0.656 ❌ (0.80), answerRelevancy 0.831 ❌ (0.85). Still waivered, NOT passing.
+
+**Tutor source structure confirmed:** `src/generation/` (prompt builder, style router, LLM providers), `src/pipeline/` (abstention, audit, escalation, grounding, hashing, sanitization, scope-out classifier), `src/retrieval/` (auth, DB, keyword search, RRF engine, vector service), `src/golden/`, `src/ragas/`, `src/api/`. 6 style modes: standard, simple, conversational, eli5, exam, quiz. Scope-out classifier in `src/pipeline/scope.out.classifier.ts` with dedicated tests.
+
+**DPA gate:** No evidence of hard DPA gating in code. Still "not proven closed."
+
+**Untracked work:** The deep audit confirms the active code contains work materially beyond the stale PMO register. The frontend route inventory (47 files) and the migration chain (105 files) are the strongest examples. No work was found that is completely absent from both the build packets AND the code — the build packets accurately capture what exists, but the PMO registers were never updated to reflect it.
 
 **§0 2026-11-06 FE-E ROW UPDATES (from audit §5):**
 - **FE-E1 (App shell & stack):** → **BUILT-MATCHES.** App shell deployed and live. M1 geometry fix (r18) verified. Diverged checkouts resolved (confirmed dead branch in August). Design system tokens all present (`--ink`, `--accent`, `--warn`, `--danger`, etc.).
@@ -399,7 +428,7 @@ been reconciled (§5, done 2026-08-12), so their `Status` columns are audit-alig
 | 🟢 | FE-E1 | App shell & stack | **BUILT-MATCHES — updated 2026-11-06 audit.** App shell deployed and live (r18-r26). M1 geometry fix verified. Design system tokens all present (`--ink`, `--accent`, `--warn`, `--danger`, etc.). Diverged checkouts resolved. React 19 + TanStack confirmed. |
 | 🟡 | FE-E2 | Auth/tenant session | BUILT-DEVIATES — auth flows exist (login/signup/forgot/reset/onboarding). Tenant isolation not fully verified. |
 | 🟡 | FE-E3 | Contract consumption layer | BUILT-DEVIATES — frontend consumes API via hand-typed client. Functional but not SSOT. |
-| 🟢 | FE-E4 | Core learning surfaces | **BUILT-MATCHES — updated 2026-11-06 audit.** Dashboard, my-learning, programmes, courses, modules, lessons, assessments all present and live. M6 lesson screen (phase stepper, 6 activity types, CodeMirror 6, embedded assessment, per-item feedback) deployed and verified at 1280px + 390px. |
+| 🟢 | FE-E4 | Core learning surfaces | **BUILT-MATCHES — updated 2026-11-06 deep audit.** 47 route files total. Dashboard, my-learning, programmes, programmes/fde, courses, modules, lessons, assessments all present and live. M6 lesson screen (phase stepper, 6 activity types, CodeMirror 6, embedded assessment, per-item feedback) deployed and verified. All public pages return HTTP 200. |
 | 🟡 | FE-E5 | Governance-UI rendering | BUILT-DEVIATES — tutor UI still mock. Citation/abstention components exist but not on live chat surface. |
 | 🟡 | FE-E6 | Tutor chat + style selector | BUILT-DEVIATES — tutor.tsx still mock. |
 | 🟡 | FE-E7 | Assessment/mentor surfaces | BUILT-DEVIATES — faculty surfaces partial/placeholder. Mentor escalation UI ARCH-ONLY (AP-054). |
@@ -507,6 +536,7 @@ These records are not folded into historical RAG totals until the affected epics
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
+| v1.30 | 2026-11-06 | **2026-11-06 DEEP AUDIT RECONCILIATION.** Register updated against DEEP-AUDIT-2026-11-06.md (deep repo-by-repo audit). §0: added deep audit note with exact counts — 465 commits since Aug 16, 1,659 files, 47 frontend routes, 101 API endpoints, 105 migrations, 42 tables, 91/91 frontend tests passing, API/tutor tests blocked by pnpm gate. §0: confirmed `public.offers` still missing (offers.ts queries FROM public.offers), TU-E8 RAGAS still failing (v3: 3 passed/28 failed/1 insufficient), DPA gate not proven in code. §0: confirmed untracked work finding — build packets accurately capture what exists, but PMO registers were never updated. §3: FE-E4 row updated with 47-route detail. §5: next actions carried forward. CHANGELOG v1.30 added. | masterpod (Strategy & Capital) |
 | v1.29 | 2026-11-06 | **2026-11-06 AUDIT RECONCILIATION.** Register updated against FULL-STACK-AUDIT-2026-11-06.md (new audit across all 5 repos). §0: added audit reconciliation note — live deployment confirmed (frontend `4d774590`/r26, API `4ad482c`/m6-backend), migration chain now through `0102`+timestamped (was `0001-0033`), frontend materially beyond "13/24 screens," Fly.io confirmed decommissioned/EC2 active. §0 FE-E row updates: FE-E1 → Green (app shell deployed, M1 verified), FE-E4 → Green (core learning surfaces all live with M6). §3: FE-E1 and FE-E4 rows updated to BUILT-MATCHES with audit evidence. §5 Next Actions: items 2-4 marked closed, new items 5-12 added (public.offers fix, enrollment status reconciliation, INC-001 verification, AP-053 confirmation, RAGAS run verification, OpenAPI CI lane, full epic-level re-classification, SPEC-DM-001 RLS proposal). §5 AP-S12 section: updated frontend production reference from Fly.io to EC2. CHANGELOG v1.29 added. | masterpod (Strategy & Capital) |
 | v1.28 | 2026-08-16 | AP-S9 cross-post #2: §0 note added — academy-platform curriculum seeding 🔴→🟡 in-progress (25-session curriculum built/seeded/verified in DEV only; production seeding decision + frontend lesson-player rendering verification remain). No totals change — §0 counts track epics, not blocker status. Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 #3 + §7. | ctopod (Engineering) |
 | v1.27 | 2026-08-16 | AP-S9 cross-post: §0 note added — academy-api payment activation path closed (blocker #2: `POST /v1/admin/payments/{id}/verify` live, commit `b939881`, E2E 13/13; blocker #1: Razorpay creds set, downgraded to in-progress, webhook secret pending AP-S9-P4). No totals change — §0 counts track epics, not blocker closure. Evidence: [[AP-S8-Blocker-and-Screen-Tracker]] §2 + §6. | ctopod (Engineering) |
