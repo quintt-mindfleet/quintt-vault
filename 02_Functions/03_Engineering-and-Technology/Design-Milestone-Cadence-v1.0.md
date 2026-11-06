@@ -86,9 +86,12 @@ related:
 - **Onboarding key found:** `draw` — "Building something" is `onboarding_data.draw`. Account tab updated.
 - **Lesson body width:** already 68ch (within 62-72ch target). No change needed.
 - **Deploy path: AWS EC2 ONLY.** Fly.io is decommissioned. AGENTS.md's Cloudflare Workers reference is stale.
-- **Deploy ownership: opencode ONLY.** The Frontend Lane builds and pushes code. opencode commits and deploys both API and frontend to EC2 (15.252.127.16).
-- **Deploy order:** API first (opencode backend changes), then frontend (canonical five-arg build to EC2).
-- **Deploy status:** All three M6 screens built and merged. Nothing deployed. opencode API changes not committed.
+- **Deploy ownership: opencode deployed API + frontend to EC2.** opencode credit exhausted (10h reset). Copilot (Frontend Lane) finishes remaining fixes and redeploys.
+- **API deployed:** `4ad482c` — per-item feedback verified live (returns item_id, question_id, correct, submitted_answer, correct_answer, explanation). Mastery endpoint verified.
+- **Frontend deployed:** r25 (sha `9f15a71`) — all three M6 screens live. Live verification passed (no horizontal overflow, phase stepper works, mobile works).
+- **Remaining for Copilot:** (1) Recover `--warn`/`--danger` tokens from stash, (2) Update risk colors (medium=amber, high=crimson), (3) Update assessment result types to match API, (4) Update assessment panel to display full per-item feedback, (5) Commit segment aside fix (`lg:grid-cols`→`2xl:grid-cols` in 4 files, already edited), (6) Build and redeploy.
+- **Segment aside issue:** At 1280px, prose card was 222px wide (three nested columns). Fix: `lg:grid-cols` → `2xl:grid-cols` in HookSegment, ContentSegment, ActivitySegment, SessionCloserSegment. Edited by opencode, not committed.
+- **Onboarding cards:** Show "Not recorded" for QA user (no data). Code is correct — reads `profile.onboarding_data[card.answerKey]`. Not a bug.
 - **Preferences/Billing redesign:** existing pages have basic UI. Enterprise redesign deferred until after lesson screen.
 - **Browser verification:** Frontend Lane was walking through the lesson screen in browser when tool limit hit. Code is complete and tested. Visual verification incomplete.
 - **Lesson screen:** Fully supported — lessons, activities, assessments, mastery.
