@@ -184,20 +184,6 @@ grep -oE '\.border-accent\\/30[^}]*}' /tmp/after.css
 
 ---
 
-## R23 DEPLOYED — SHADOW FIX + ENJOYING CONTENT
-
-**`r23` is deployed and live.** **Build sha `a398db8`. Image `09f9be32…`. Rollback is `r22`.**
-
-**The shadow fix worked.** **`.shadow-ds-shadow` is present in the live CSS. The old arbitrary shadow rules are gone (0). `.bg-surface/80` and `.border-accent/30` still emit.**
-
-**The engaging content is live.** **The `/programmes` SSR returns "Programmes" heading and "Every price is shown in full." Card facts, badges, icons, and the "Start now" button are in the markup.**
-
-**Test note:** **3 tests time out at the repo default 5s under arm64 emulation (observed times 1.2–7.2s). They pass with `--testTimeout=20000`. Not a code failure — the default-timeout claim did not reproduce in the emulated builder.**
-
-**Still open:** **`text-accent-text` 99 uses across 36 files, no rule. `bg-surface/92` in `AppShell.tsx` no rule. The eyebrow "Programme catalogue" still repeats "Programmes" and uses the undefined `text-accent-text`.**
-
----
-
 ## FOLLOW-UP — THE SHADOW WAS ALSO SILENTLY BROKEN
 
 **The opacity repair (r22) was necessary but not sufficient.** **The cards on `/programmes` still looked flat because they were using `shadow-[var(--shadow)]` — an arbitrary-value Tailwind class pointing to a CSS variable.** **Tailwind cannot decompose `var()` inside arbitrary values for the shadow utilities, so the designed shadow never rendered. No error, no warning, no CSS, no visual change.**
@@ -249,7 +235,6 @@ grep -oE '\.border-accent\\/30[^}]*}' /tmp/after.css
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.3 | 2026-11-05 | **`r23` is deployed — shadow fix + engaging content live.** **`.shadow-ds-shadow` present in live CSS. Old arbitrary shadow rules: 0. `/programmes` SSR returns "Programmes" heading and "Every price is shown in full."** **Test note: 3 tests time out at the default 5s under arm64 emulation (1.2–7.2s observed). They pass with `--testTimeout=20000`. Not a code failure.** **Still open: `text-accent-text` 99 uses across 36 files. `bg-surface/92` no rule. Eyebrow repeats "Programmes" and uses undefined `text-accent-text`.** | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **Shadow was also silently broken.** **The M2.5 opacity repair was necessary but not sufficient — the cards on `/programmes` still looked flat because `shadow-[var(--shadow)]` never rendered. Tailwind cannot decompose `var()` inside arbitrary values for shadow utilities. Same class of silent failure, different code path.** **Fix: `shadow-[var(--shadow)]` → `shadow-ds-shadow` in `card.tsx` and `TutorFAB.tsx`. The designed shadow now renders on every Card (used in 20 files).** **The lane also implemented engaging content for `/programmes`: card facts, badges, icons, heading change, "Start now" button. Commit a398db8, 3 files, +97 −13.** **Still open: `text-accent-text` used 99 times across 36 files (not 3 sites as previously noted). `bg-surface/92` in `AppShell.tsx` still generates no rule.** | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-05 | **M2.5 deployed as `r22`.** **495 occurrences across 98 distinct tokens. 14 channel partners added. Guard script wired. 97 of 98 tokens now emit. One residual: `bg-surface/92`.** | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-05 | Written within the hour of `BUILD-FE-030` B2b finding 443 class tokens that compile to nothing. **Tailwind cannot apply an opacity modifier to a `var()` holding a hex, so every `border-accent/30`, `bg-surface/90` and `bg-tutor-tint/10` is discarded silently — no error, no invalid CSS, no rule.** **The fix is channel tokens beside the hex, because replacing the hex outright would break every direct `var()` read**, and the two representations are made acceptable by **a guard script that exits non-zero when a hex and its channel partner disagree** — with the guard itself shown failing before passing. **Explains what this retroactively explains:** the product's austere flatness, why `M2`'s tint work will be partly invisible, and that **`AUDIT-FE-002`'s "12 of 31 tokens read" now has a companion — a token can be read and still produce nothing.** Placed between `M2` and `M3` because **geometry tuned against missing depth is geometry tuned twice.** | masterpod (Strategy & Capital) |
