@@ -41,7 +41,7 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C7 | First Quintuple product to generate revenue: ₹1.5 lakh, Jan–Mar 2026, one customer | About, Distribution, Proof | Founder ruling 2026-11-07 | 2026-11-07 | AG | **LIVE** |
 | C8 | The customer demanded sole rights and on-premises-only deployment; Quintuple declined and disengaged | About, Distribution, Proof | `Canonical-Facts` §7; Founder 2026-11-07 | 2026-11-07 | AG | **LIVE** *(public phrasing: "significant equity stake" — never the % figure)* |
 | C9 | Quintuple Distribution is production-ready and has no live tenant today | Distribution, About | `Canonical-Facts` §7; `Website-Canonical-Facts` H1 | 2026-11-07 | AG | **LIVE** |
-| C10 | AI Governance Programme: 15 weeks, 25 sessions, 75 hours, 3 blocks, 3 capstones | Academy | Annexure A | 2026-11-07 | AG | **LIVE** |
+| C10 | AI Governance Programme (Stage 1): 15 weeks, 25 sessions, 75 hours, 3 blocks, 3 capstones | Academy | Annexure A | 2026-11-07 | AG | **LIVE** — *Stage 1 only. Whole programme is 180+ hours (D-PRC-01). Never present 75 hours as the total* |
 | C11 | FDE Programme is live from 9 November 2026 | Academy, Home | Founder ruling 2026-11-07; D-PROD-01 | 2026-11-07 | AG | **LIVE from 9 Nov** |
 | C12 | FDE requires completion of Stage 1 (AI Governance) | Academy | `FDE-Programme-Blueprint` §1.2; D-PROD-02 | 2026-11-07 | AG | **LIVE** |
 | C13 | Curriculum covers DPDP 2023, RBI Master Direction, IRDAI guidelines, EU AI Act, NIST AI RMF and OWASP LLM Top 10 | Academy | Annexure A, sessions T2-S01…T2-S13 | 2026-11-07 | AG | **LIVE** |
