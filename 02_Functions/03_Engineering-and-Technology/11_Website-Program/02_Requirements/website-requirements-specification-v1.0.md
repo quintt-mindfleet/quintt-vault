@@ -1,7 +1,7 @@
 ---
 title: "Website Requirements Specification"
 type: plan
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
@@ -75,8 +75,8 @@ A1 and A2 carry the commercial load. A3 is strategic. A4 is proof. A5 is utility
 |---|---|---|
 | R-P0-01 | Home page states the category in one sentence within the first viewport | D-BR-02 |
 | R-P0-02 | Primary CTA site-wide = institutional Academy demo | D-BR-04 |
-| R-P0-03 | Academy page presents **one programme, two semesters** at ₹10,000 / ₹17,500 | D-PROD-03 |
-| R-P0-04 | FDE is presented as live, and only as semester two | D-PROD-01/02 |
+| R-P0-03 | Academy page presents **one programme, two stages** at ₹10,000 / ₹17,500 | D-PROD-03 |
+| R-P0-04 | FDE is presented as live, and only as stage two | D-PROD-01/02 |
 | R-P0-05 | All four product names per D-NAME-01…05; zero legacy names on any surface | D-NAME |
 | R-P0-06 | MindFleet appears only as architecture, never as an offering | D-NAME-06 |
 | R-P0-07 | Every form writes to `enquiries`, records consent, and stamps SLA + source | D-FUNNEL-03 |

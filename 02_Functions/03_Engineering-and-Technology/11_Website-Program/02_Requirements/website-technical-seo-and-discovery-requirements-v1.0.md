@@ -1,7 +1,7 @@
 ---
 title: "Website Technical, SEO and Discovery Requirements"
 type: system-document
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
@@ -10,7 +10,7 @@ access: full-read-all-team
 persona_routing: [ctopod, cmopod, pmopod]
 related:
   - "[[website-requirements-specification-v1.0]]"
-  - "[[website-site-architecture-and-page-specs-v1.0]]"
+  - "[[website-site-architecture-and-page-specs-v1.1]]"
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-technical-seo-and-discovery-requirements-v1.0.md
 tags: [seo, aeo, geo, structured-data, performance]
 ---

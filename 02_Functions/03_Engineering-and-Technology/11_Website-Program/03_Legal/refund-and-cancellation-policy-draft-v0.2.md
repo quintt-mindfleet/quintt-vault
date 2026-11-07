@@ -49,7 +49,7 @@ Once the 15-day cooling-off period has passed, a refund is calculated **pro-rata
 
 `[RATIFIED: pro-rata]`
 
-**The unit of pro-rata is the scheduled session.** For Semester 1 that is 25 sessions; for Semester 2 it is the sessions scheduled in the module outline.
+**The unit of pro-rata is the scheduled session.** For Stage 1 that is 25 sessions; for Stage 2 it is the sessions scheduled in the module outline.
 
 ```
 Refund = Fees paid − (Fees paid × Sessions already delivered ÷ Total sessions)
@@ -57,7 +57,7 @@ Refund = Fees paid − (Fees paid × Sessions already delivered ÷ Total session
 
 Sessions are "delivered" from the date they are first made available to you, not from the date you login. Where a cohort schedule is revised, the originally published schedule applies for the purposes of this calculation.
 
-**Worked example.** Semester 1 at ₹10,000, withdrawn after 10 of 25 sessions have been delivered:
+**Worked example.** Stage 1 at ₹10,000, withdrawn after 10 of 25 sessions have been delivered:
 `10,000 − (10,000 × 10 ÷ 25) = ₹6,000`
 
 `⚠️ DRAFTING NOTE FOR FOUNDER: "pro-rata" requires a defined unit or it cannot be administered or defended. I have chosen the scheduled session because it is objective, visible to the learner before purchase, and auditable. The alternative is pro-rata by elapsed calendar time, which is simpler but penalises learners whose cohort is paused. Confirm which unit you want before counsel finalises this.`
@@ -118,9 +118,9 @@ Nothing in this section overrides your statutory rights, including where a servi
 | # | Question | Proposed default |
 |---|---|---|
 | 5 | Pro-rata unit: scheduled session, or elapsed time? | **Scheduled session** (§4) |
-| 6 | Is the 15-day cooling-off available on Semester 2 as well as Semester 1? | Yes — same terms |
+| 6 | Is the 15-day cooling-off available on Stage 2 as well as Stage 1? | Yes — same terms |
 | 7 | Does a cooling-off refund survive if the learner has completed the capstone? | No — capstone submission marks substantial performance |
-| 8 | Is there any reset of the cooling-off window on an upgrade from Semester 1 to the full programme? | No |
+| 8 | Is there any reset of the cooling-off window on an upgrade from Stage 1 to the full programme? | No |
 
 ## 10. Changes
 

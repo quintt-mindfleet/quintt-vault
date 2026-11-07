@@ -1,7 +1,7 @@
 ---
 title: "Website Build Backlog and Acceptance Criteria"
 type: plan
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
@@ -57,7 +57,7 @@ Governed by docs 10–16. Priority: **P0** = launch blocking · **P1** = 30 days
 | ID | Ticket | AC |
 |---|---|---|
 | E2-01 | Home copy | Category sentence ≤ 20 words; answer-first intro ≤ 60 words |
-| E2-02 | Academy copy incl. two-semester spine | Two prices only (₹10,000 / ₹17,500); FDE presented as semester two; no third SKU |
+| E2-02 | Academy copy incl. two-stage spine | Two prices only (₹10,000 / ₹17,500); FDE presented as stage two; no third SKU |
 | E2-03 | Campus copy | Six functions named; no agent counts; no "live"; no "ERP replacement" headline |
 | E2-04 | Distribution copy incl. the ₹1.5L story | Status stated plainly; no tenant/shop counts; no customer name |
 | E2-05 | Studio copy | One page; not in primary nav |

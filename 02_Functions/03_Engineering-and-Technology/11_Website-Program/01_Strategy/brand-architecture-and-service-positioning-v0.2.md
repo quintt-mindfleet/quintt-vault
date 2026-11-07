@@ -1,8 +1,8 @@
 ---
 title: "Brand Architecture and Service Positioning"
 type: framework
-status: draft
-version: v0.1
+status: locked
+version: v0.2
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,13 +13,13 @@ related:
   - "[[website-content-and-claim-register-v1.0]]"
   - "[[website-decision-register-v1.0]]"
   - "[[Legal-and-Governance-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/brand-architecture-and-service-positioning-v0.1.md
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/brand-architecture-and-service-positioning-v0.2.md
 tags: [brand-architecture, naming, portfolio, positioning]
 ---
 
 # Brand Architecture and Service Positioning
 
-Version v0.1 · 7 November 2026 · **Companion to** [[corporate-brand-strategy-v0.1]]
+Version v0.2 · 7 November 2026 · *terminology amended per D-TERM-01 — "Stage" replaces "semester"* · **Companion to** [[corporate-brand-strategy-v0.1]]
 Scope: architecture model, naming system, portfolio roles, per-product positioning, services, migration
 
 ---
@@ -128,8 +128,8 @@ Corollary: an internal research vertical may hold an internal codename. It may n
 | **Role** | Revenue engine. Only product with a live system, live programme and live pipeline |
 | **Category** | Governed learning infrastructure |
 | **Buyer** | College leadership (dean, principal, HOD, IQAC); individual learners second |
-| **Positioning** | One programme in two semesters, taught on a governed system — so what students learn about control, they can see operating |
-| **May say** | Live. Two semesters. 25 sessions, 75 hours, three capstones. ₹10,000 / ₹17,500 |
+| **Positioning** | One programme in two stages, taught on a governed system — so what students learn about control, they can see operating |
+| **May say** | Live. Two stages. 25 sessions, 75 hours, three capstones. ₹10,000 / ₹17,500 |
 | **May not say** | Any learner count · any price beyond the two · any placement outcome · any third SKU |
 | **Proof** | 100+ professors and 50+ education experts consulted; platform live today |
 | **CTA** | Book an institutional demo |
