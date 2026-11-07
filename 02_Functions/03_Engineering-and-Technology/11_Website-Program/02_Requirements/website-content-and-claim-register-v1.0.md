@@ -11,7 +11,7 @@ persona_routing: [cmopod, ethicspod, masterpod]
 related:
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Quintuple-Moat-v1.0]]"
-  - "[[corporate-narrative-and-messaging-framework-v0.1]]"
+  - "[[corporate-narrative-and-messaging-framework-v0.2]]"
 vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-content-and-claim-register-v1.0.md
 tags: [claim-register, governance, copy, evidence]
 ---
@@ -43,10 +43,10 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C9 | Quintuple Distribution is production-ready and has no live tenant today | Distribution, About | `Canonical-Facts` §7; `Website-Canonical-Facts` H1 | 2026-11-07 | AG | **LIVE** |
 | C10 | AI Governance Programme: 15 weeks, 25 sessions, 75 hours, 3 blocks, 3 capstones | Academy | Annexure A | 2026-11-07 | AG | **LIVE** |
 | C11 | FDE Programme is live from 9 November 2026 | Academy, Home | Founder ruling 2026-11-07; D-PROD-01 | 2026-11-07 | AG | **LIVE from 9 Nov** |
-| C12 | FDE requires completion of Semester 1 (AI Governance) | Academy | `FDE-Programme-Blueprint` §1.2; D-PROD-02 | 2026-11-07 | AG | **LIVE** |
+| C12 | FDE requires completion of Stage 1 (AI Governance) | Academy | `FDE-Programme-Blueprint` §1.2; D-PROD-02 | 2026-11-07 | AG | **LIVE** |
 | C13 | Curriculum covers DPDP 2023, RBI Master Direction, IRDAI guidelines, EU AI Act, NIST AI RMF and OWASP LLM Top 10 | Academy | Annexure A, sessions T2-S01…T2-S13 | 2026-11-07 | AG | **LIVE** |
 | C14 | Certificate in AI Governance issued by Quintuple; co-branding available with partner college | Academy | Annexure A p7 | 2026-11-07 | AG | **LIVE** |
-| C15 | Semester 1 ₹10,000; full programme ₹17,500 (B2C only) | Academy | D-PROD-03; `programmes` table | 2026-11-07 | AG | **LIVE** |
+| C15 | Stage 1 ₹10,000; full programme ₹17,500 (B2C only) | Academy | D-PROD-03; `programmes` table | 2026-11-07 | AG | **LIVE** |
 | C16 | Quintuple Campus unifies six institutional functions | Campus | Founder 2026-11-07 | 2026-11-07 | AG | **LIVE** |
 | C17 | Campus has been demonstrated to a state government | Campus, Proof | `Quintuple-Rapid-Engineering.pdf`; canon | 2026-11-07 | AG | **LIVE** |
 | C18 | Under DPDP the institution is Data Fiduciary and Quintuple is Data Processor | Campus, Security, Privacy | `Edu-OS-Technical-and-Governance-Record` | 2026-11-07 | AG | **LIVE** |
@@ -90,7 +90,7 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | Page | Copy status | Owner | Notes |
 |---|---|---|---|
 | `/` | **To write** | Programme | Needs the category sentence; the single most important paragraph on the site |
-| `/academy` | **To write** | Programme | Longest page. Two-semester spine. Pricing block. Assessment section |
+| `/academy` | **To write** | Programme | Longest page. Two-stage spine. Pricing block. Assessment section |
 | `/campus` | **To write** | Programme | Six personas as architecture. Compliance wedge |
 | `/distribution` | **To write** | Programme | Includes the ₹1.5L story — the highest-value paragraph in the site |
 | `/studio` | **To write** | Programme | Short |

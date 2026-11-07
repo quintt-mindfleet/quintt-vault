@@ -36,8 +36,9 @@ Status key: **LOCKED** = Founder-ratified · **RECOMMENDED** = proposed, needs r
 | D-BR-03 | **EKOS retired from all external surfaces.** Internal name for the vault only | RECOMMENDED | Derived from D-BR-02 |
 | D-BR-04 | **CTA hierarchy.** Consumer pages (`/`, `/academy`, `/academy/programme`): primary = **Enrol** → `learn.quintt.co.in`; secondary = institutional demo. Institutional pages (`/campus`, `/security`, `/contact`): primary = institutional demo. Sign-in is a ghost header link, never a primary CTA | **AMENDED 2026-11-07** | Founder ruling; supersedes "site-wide primary = demo". Campus still does not consume the consumer primary slot |
 | D-PAGE-01 | `/academy` is a **platform page** — capabilities and features. The programme, pricing and FDE move to `/academy/programme` | **RATIFIED 2026-11-07** | Founder ruling |
-| D-PAGE-02 | Home hero is **company-only**. FDE appears once on home, inside the "one programme, two semesters" band, as semester two — never in the hero, never standalone | **RATIFIED 2026-11-07** | Founder ruling |
+| D-PAGE-02 | Home hero is **company-only**. FDE appears once on home, inside the "one programme, two stages" band, as stage two — never in the hero, never standalone | **RATIFIED 2026-11-07** | Founder ruling |
 | D-PAGE-03 | Every archetype has exactly one primary CTA; **sign-in never occupies a primary slot** | **RATIFIED 2026-11-07** | Founder ruling |
+| D-TERM-01 | **"Stage" replaces "semester"** across all website programme material and legal drafts. Stage 1 = AI Governance, Stage 2 = Forward Deployed Engineer. Banned from public copy: "semester" — it positions the buyer as an enrolled student rather than a working professional or an institution | **RATIFIED 2026-11-07** | Founder ruling. Scope: website programme + legal drafts. Annexure A carries the change at its v2 |
 | D-BR-06 | **No public pricing** except B2C Academy. Institutional pricing on request only | LOCKED | Founder, 7 Nov |
 | D-BR-07 | Distributor OS revenue (₹1.5L, Jan–Mar 2026, one customer) **is cleared for public use**, with NDA-safe phrasing | LOCKED | Founder, 7 Nov |
 
@@ -61,7 +62,7 @@ Status key: **LOCKED** = Founder-ratified · **RECOMMENDED** = proposed, needs r
 |---|---|---|
 | D-PROD-01 | **FDE goes live Monday 9 November 2026**, before the site launches 10–11 Nov | LOCKED |
 | D-PROD-02 | **FDE is purchasable only with AI Governance.** No standalone FDE SKU | LOCKED |
-| D-PROD-03 | **One programme, two semesters.** Public prices: Semester 1 **₹10,000**; full programme **₹17,500**. FDE's ₹15,000 is a component value, never a saleable price | LOCKED |
+| D-PROD-03 | **One programme, two stages.** Public prices: Stage 1 **₹10,000**; full programme **₹17,500**. FDE's ₹15,000 is a component value, never a saleable price | LOCKED |
 | D-PROD-04 | Programme duration = **75 hours** (25 sessions × 3h) = `duration_minutes` **4,500**. Database currently says 3,747 and must be corrected | LOCKED |
 | D-PROD-05 | **Autonomous Enterprise renamed** in the curriculum (T1-S09, T2-S09) to IaaGS vocabulary | LOCKED |
 | D-PROD-06 | Annexure A issued in **two editions**: public download + confidential proposal | LOCKED |

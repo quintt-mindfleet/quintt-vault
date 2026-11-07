@@ -36,19 +36,19 @@ You must be **18 years of age or older** and legally competent to contract. Enro
 
 ## 3. What Quintuple Academy is
 
-Quintuple Academy delivers a **single programme in two semesters**:
+Quintuple Academy delivers a **single programme in two stages**:
 
-- **Semester 1 — AI Governance Programme.** 25 sessions across three blocks, approximately 75 hours, three capstone projects, and a Tier 1 assessment.
-- **Semester 2 — Forward Deployed Engineer (FDE) Programme.** Five modules building on Semester 1.
+- **Stage 1 — AI Governance Programme.** 25 sessions across three blocks, approximately 75 hours, three capstone projects, and a Tier 1 assessment.
+- **Stage 2 — Forward Deployed Engineer (FDE) Programme.** Five modules building on Stage 1.
 
-**Semester 2 is available only to learners who have completed Semester 1.** This is a structural prerequisite, not an administrative formality: the FDE curriculum assumes the frameworks, regulatory literacy and governance posture taught in Semester 1, and does not re-teach them.
+**Stage 2 is available only to learners who have completed Stage 1.** This is a structural prerequisite, not an administrative formality: the FDE curriculum assumes the frameworks, regulatory literacy and governance posture taught in Stage 1, and does not re-teach them.
 
 Delivery is online and self-paced within scheduled windows. Specific cohort dates, session schedules and any live components are stated at the point of enrolment and may be adjusted as described in §9.
 
 ## 4. Fees, taxes and payment
 
-- **Semester 1:** ₹10,000
-- **Full programme (Semester 1 and Semester 2):** ₹17,500
+- **Stage 1:** ₹10,000
+- **Full programme (Stage 1 and Stage 2):** ₹17,500
 
 Prices are in Indian Rupees and `[include / exclude — counsel to confirm]` applicable GST, which is shown separately at checkout. Prices displayed on the website apply to direct individual enrolment only; institutional pricing is provided on request and is not published.
 
@@ -81,9 +81,9 @@ Assessment integrity is material to the value of the credential. Misconduct may 
 
 ## 8. Certificate and completion
 
-A **Certificate in AI Governance** is issued by Quintuple Technology Private Limited on completion of Semester 1, which requires progress across the sessions, the mastery assessment, submission of the three capstone projects and the capstone defence.
+A **Certificate in AI Governance** is issued by Quintuple Technology Private Limited on completion of Stage 1, which requires progress across the sessions, the mastery assessment, submission of the three capstone projects and the capstone defence.
 
-Completion of Semester 2 is recognised by a separate FDE credential. `[Credential name and conditions — to be finalised with the curriculum annexure]`
+Completion of Stage 2 is recognised by a separate FDE credential. `[Credential name and conditions — to be finalised with the curriculum annexure]`
 
 Certificates may be co-branded with a partner institution where such an arrangement exists. Certificates are verifiable with us.
 

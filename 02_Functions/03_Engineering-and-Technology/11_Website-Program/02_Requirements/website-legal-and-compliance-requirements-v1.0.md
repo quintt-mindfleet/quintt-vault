@@ -87,7 +87,7 @@ The curriculum document is a **procurement artefact** and is currently marked co
 | 1 | Two editions: **public download** (no commercial terms, no "Confidential") + **confidential proposal annexure** |
 | 2 | Eligibility: currently "students of the partner college" — must accommodate **direct B2C enrolment** |
 | 3 | Rename `T1-S09` and `T2-S09` (Autonomous Enterprise) to IaaGS vocabulary (D-PROD-05) |
-| 4 | Build out **Semester 2** — currently module headings and "hours confirmed at launch." It launches 9 Nov and is sold at ₹15,000 component value |
+| 4 | Build out **Stage 2** — currently module headings and "hours confirmed at launch." It launches 9 Nov and is sold at ₹15,000 component value |
 | 5 | Rename all "MindFleet Academy" → **Quintuple Academy** |
 | 6 | Framework-coverage callout (DPDP, RBI, IRDAI, EU AI Act, NIST, OWASP) — the most citable claim in the document |
 | 7 | Assessment-integrity section: verification gate, human-in-the-loop, what the learner record contains |

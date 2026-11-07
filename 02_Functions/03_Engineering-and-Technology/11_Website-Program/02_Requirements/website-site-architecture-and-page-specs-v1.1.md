@@ -31,7 +31,7 @@ Governed by `10-Decision-Register` and `11-Requirements-Specification`.
 ```
 /                          Home — the category
 /academy                   Quintuple Academy — the platform: capabilities and features
-/academy/programme         The programme — two semesters, pricing, FDE            ★revenue page
+/academy/programme         The programme — two stages, pricing, FDE            ★revenue page
 /campus                    Quintuple Campus — institutional
 /distribution              Quintuple Distribution — proof + pilot
 /studio                    Quintuple Studio — services
@@ -86,7 +86,7 @@ All 301s live before DNS cutover. Verify with a crawl of the old sitemap's 13 UR
 | **Purpose** | Name the category, prove it, route to the right audience |
 | **Audience** | All; primary A1 |
 | **Primary CTA** | **Enrol** → `learn.quintt.co.in` · Secondary: Book institutional demo → `/contact?intent=demo` |
-| **Sections** | 1. Hero — **company only**: category sentence, one-line proof, CTA pair. No product name, no FDE, no syllabus · 2. **One programme, two semesters** — AI Governance and FDE as the two halves of the job. The only home band carrying FDE, and it carries the relationship, not just the role (D-PAGE-02) · 3. The problem — an institution adopting AI under a statute · 4. The mechanism — governance at the substrate; the refusal · 5. Proof strip — live platform · distribution revenue · framework coverage · 6. Who it's for — two lanes: college / learner · 7. Products, three cards, unequal weight · 8. CTA band |
+| **Sections** | 1. Hero — **company only**: category sentence, one-line proof, CTA pair. No product name, no FDE, no syllabus · 2. **One programme, two stages** — AI Governance and FDE as the two halves of the job. The only home band carrying FDE, and it carries the relationship, not just the role (D-PAGE-02) · 3. The problem — an institution adopting AI under a statute · 4. The mechanism — governance at the substrate; the refusal · 5. Proof strip — live platform · distribution revenue · framework coverage · 6. Who it's for — two lanes: college / learner · 7. Products, three cards, unequal weight · 8. CTA band |
 | **Claims used** | C1, C3, C5, C7, C9 + the FDE band claims from `13` |
 | **Schema** | `Organization`, `WebSite` |
 | **Must not** | FDE in the hero. FDE presented as standalone or purchasable alone. ₹15,000 anywhere. Stacked philosophy. A paragraph without a checkable referent |
@@ -112,7 +112,7 @@ All 301s live before DNS cutover. Verify with a crawl of the old sitemap's 13 UR
 | **Purpose** | Sell the programme. This is where money is made |
 | **Audience** | A1 (institutional seats), A2 (individual learners) |
 | **Primary CTA** | **Enrol** → `learn.quintt.co.in`. Secondary: Institutional demo → `/contact?intent=demo` |
-| **Sections** | 1. Hero: the outcome — the deployment role nobody can hire for · 2. **One programme, two semesters** — the spine of the page · 3. Semester 1 — AI Governance: what you can do at the end (3 blocks, 25 sessions, 75 h) · 4. **Semester 2 — FDE, live from 9 Nov, 5 modules** (anchor `#fde`; the target of the home band) · 5. Why semester two requires semester one · 6. Pricing — ₹10,000 / ₹17,500, two numbers only · 7. Assessment and integrity — verification gate, human-in-loop, what the record holds · 8. Credential · 9. Framework coverage callout · 10. Live platform evidence · 11. Annexure A download · 12. Institutional CTA band — seats, invoicing, administration |
+| **Sections** | 1. Hero: the outcome — the deployment role nobody can hire for · 2. **One programme, two stages** — the spine of the page · 3. Stage 1 — AI Governance: what you can do at the end (3 blocks, 25 sessions, 75 h) · 4. **Stage 2 — FDE, live from 9 Nov, 5 modules** (anchor `#fde`; the target of the home band) · 5. Why stage two requires stage one · 6. Pricing — ₹10,000 / ₹17,500, two numbers only · 7. Assessment and integrity — verification gate, human-in-loop, what the record holds · 8. Credential · 9. Framework coverage callout · 10. Live platform evidence · 11. Annexure A download · 12. Institutional CTA band — seats, invoicing, administration |
 | **Claims used** | C10, C11, C12, C13, C14, C15 |
 | **Schema** | `Course` ×2 + `Offer` ×2, `FAQPage` |
 | **Must not** | Three prices. ₹15,000 as a public price (it is component value only). Any learner count. Any placement claim. FDE offered standalone |
@@ -209,4 +209,4 @@ Full copy inventory and claim mapping: `13-Content-and-Claim-Register`.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 7 Nov 2026 | Initial issue |
-| v1.1 | 7 Nov 2026 | Founder rulings: home hero is company-only; FDE enters as the second section inside "one programme, two semesters"; `/academy` becomes a platform page and the programme moves to `/academy/programme`; primary CTA on consumer pages becomes Enrol, amending D-BR-04 |
+| v1.1 | 7 Nov 2026 | Founder rulings: home hero is company-only; FDE enters as the second section inside "one programme, two stages"; `/academy` becomes a platform page and the programme moves to `/academy/programme`; primary CTA on consumer pages becomes Enrol, amending D-BR-04 |

@@ -56,6 +56,7 @@ Still to come (P1): **L3** institutional MSA · **L6** DPA + sub-processor regis
 
 Consequence for this pack: L3 (institutional MSA), L6, L7 and L8 may now be drafted for review. The four existing instruments (L1, L2, L4, L5) are ready to hand over, with two items still moving:
 
+0. **Terminology (D-TERM-01, 7 Nov 2026).** "Stage" replaces "semester" throughout. Both L2 and L4 have been re-issued in the new term — counsel must execute the **Stage** wording, not the version they received on 7 Nov. L2's Stage 2 prerequisite and L4's pro-rata unit are substantively unchanged; only the label moved.
 1. **The pro-rata unit in L4 §4** — referred to counsel for a manual ruling, ~22 November 2026. Do not publish §4 as final before that ruling.
 2. **The children's-data position in L1** — flagged for counsel's written opinion; it is the highest-risk clause in the pack.
 

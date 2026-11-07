@@ -2,7 +2,7 @@
 title: "Corporate Narrative and Messaging Framework"
 type: framework
 status: locked
-version: v0.1
+version: v0.2
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,13 +13,13 @@ related:
   - "[[Canonical-Facts-v2026-05]]"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
   - "[[website-content-and-claim-register-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/corporate-narrative-and-messaging-framework-v0.1.md
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/01_Strategy/corporate-narrative-and-messaging-framework-v0.2.md
 tags: [narrative, messaging, vocabulary, manifesto]
 ---
 
 # Corporate Narrative and Messaging Framework
 
-Version v0.1 · 7 November 2026 · **Companion to** [[corporate-brand-strategy-v0.1]]
+Version v0.2 · 7 November 2026 · *terminology amended per D-TERM-01 — "Stage" replaces "semester"* · **Companion to** [[corporate-brand-strategy-v0.1]]
 Scope: manifesto, corporate story, executive narrative, audience messaging, service narratives, vocabulary
 
 All claims bounded by the public firewall in [[Website-Canonical-Facts-Layer-S-63]] §2 and governed by [[website-content-and-claim-register-v1.0]].
@@ -157,7 +157,7 @@ A live learning platform with paying learners and three to four colleges pilotin
 | | |
 |---|---|
 | **Their problem** | *"Everyone says learn AI. Nobody will tell me what I'll actually be able to do at the end."* |
-| **Claim** | A programme with defined outcomes and a governed record you own. Semester 2 is the deployment role every AI company now needs, and almost nobody can hire for |
+| **Claim** | A programme with defined outcomes and a governed record you own. Stage 2 is the deployment role every AI company now needs, and almost nobody can hire for |
 | **Proof** | 25 lessons, three capstones; FDE live from 9 November |
 | **Action** | Enrol |
 | **Never** | Guaranteed placement. Salary outcomes. Any learner count |
@@ -207,7 +207,7 @@ A live learning platform with paying learners and three to four colleges pilotin
 
 Each follows: problem → what it is → what it does → what it will not do.
 
-**Quintuple Academy.** Institutions must prepare people for AI-enabled work while carrying a statutory obligation over the data those systems touch; nobody teaches the second half. It is a governed learning platform delivering one programme in two semesters on the same substrate shipped to institutions. It will not claim placement outcomes, will not sell to children, and will not present engagement analytics as learning.
+**Quintuple Academy.** Institutions must prepare people for AI-enabled work while carrying a statutory obligation over the data those systems touch; nobody teaches the second half. It is a governed learning platform delivering one programme in two stages on the same substrate shipped to institutions. It will not claim placement outcomes, will not sell to children, and will not present engagement analytics as learning.
 
 **Quintuple Campus.** Comprehension failure is detected at the term exam; effective preparation is priced as a private luxury; every under-18 is now a child under DPDP. It is the institutional intelligence layer above school systems — not an LMS, not an ERP — with aggregate-only, minimum-cohort-floored intelligence for the state. It will not infer behaviour, will not hand an individual child's record to government, and will not replace the examination.
 
