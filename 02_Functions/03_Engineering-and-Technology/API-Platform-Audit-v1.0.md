@@ -435,8 +435,40 @@ Legend: ✅ end-to-end · ⚠️ partial / caveat · ❌ missing · ❓ depends 
 
 ---
 
+## Analytics APIs for My Learning (M6 v1 — DEPLOYED)
+
+**Deployed and verified live on 6 Nov 2026. Live sha: `aa368ae` (stamped m6). All 7 endpoints return 200 with valid session JWT, 401 without (expected for /v1/me/*).**
+
+**Migration applied:** `20261106120000_me_analytics_foundations.sql` — created activity_log, certificates, skill_tags, and supporting indexes. Post-check: 70 progress rows timed/backfilled (7,148 min), 25 lessons tagged, all new columns/indexes present.
+
+**Known issue:** Learner at 100% completion shows `risk_level:"high"` because last activity was 23 days ago. Completed learners should not be risk-flagged. Fix pending.
+
+| # | Endpoint | Returns | Supports |
+|---|---|---|---|
+| 1 | `GET /v1/me/analytics` | `completion_percent`, `total_time_spent_minutes`, `streak_days`, `last_activity_at`, `average_assessment_score`, `active_learning_days` | Overall completion %, time spent, streak summary, last activity, avg score, active days |
+| 2 | `GET /v1/me/streak` | `current_streak_days`, `longest_streak_days`, `is_active_today`, `last_active_date` | Streak, active days |
+| 3 | `GET /v1/me/time-spent` | `total_minutes`, `by_module: [{module_id, title, minutes}]`, `by_lesson: [{lesson_id, title, minutes}]` | Time per lesson, time per module, ETA basis |
+| 4 | `GET /v1/me/certificates` | `earned: [{id, title, issued_at}]`, `available: [{id, title, requirement}]`, `pending: [...]` | Certificates earned, available |
+| 5 | `GET /v1/me/skills` | `skills: [{skill_name, mastery_level, lessons_completed, lessons_total}]` | Skill mastery summary, skill gap analysis |
+| 6 | `GET /v1/me/insights` | `estimated_time_to_completion_days`, `risk_level: "low"|"medium"|"high"`, `risk_reason`, `recommendation` | ETA, risk indicator, predictive |
+| 7 | `GET /v1/me/recommendations` | `recommended_next: [{lesson_id, title, reason}]` | Learning path recommendations |
+
+**Design principle:** API returns computed answers, not raw data. Frontend should not need to aggregate multiple calls to draw a progress chart.
+
+**Data sources:** Existing `module_progress` view, `GET /v1/progress`, `GET /v1/mastery/:lessonId`, assessment submissions, activity events. New tables/columns may be needed for time tracking and certificate tracking.
+
+**19 analytics items covered:**
+- **High (6):** completion %, module progress, assessment history, streak, last activity, certificates
+- **Medium (9):** per-strand, ETA, avg score, mastery roll-up, re-attempt, time-per-lesson, time-per-module, active days, final score, skill summary, risk indicator
+- **Low (4):** re-attempt rate, ETA, recommendations, skill gaps
+
+---
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-11-06 | **M6 analytics APIs DEPLOYED AND VERIFIED LIVE.** All 7 endpoints return 200 with valid JWT. Live sha `aa368ae` (m6). Migration `20261106120000_me_analytics_foundations.sql` applied. 70 progress rows timed, 25 lessons tagged. **Known issue:** completed learners risk-flagged as "high" — fix pending. | masterpod (Strategy & Capital) |
+| v1.2 | 2026-11-06 | **M6 analytics APIs BUILT AND TESTED.** All 7 endpoints implemented in academy-api. 11/11 tests pass. `npm run build` clean. `npm run lint` 0 errors. Fixed pg@9 deprecation in getCertificates (sequential queries on pooled client). **DEPLOYMENT BLOCKED:** SSH to 15.252.127.16:22 timing out. Live API still at old sha `c421a605`. Fly app `quintt-academy-academy-api` not DNS-pointed. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-11-06 | Added Planned Analytics APIs section. 7 endpoints approved for My Learning. All 19 analytics items in scope. Insights/predictions are v1. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-06 | Initial full audit. 95 endpoints, 42 tables, 44 frontend routes. Feature support matrix. Gap analysis with 10 findings. Recommendations in priority order. | opencode (audit) / masterpod (Strategy & Capital) (vault record) |
