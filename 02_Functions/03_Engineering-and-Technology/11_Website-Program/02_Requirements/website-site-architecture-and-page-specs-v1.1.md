@@ -2,7 +2,7 @@
 title: "Website Site Architecture and Page Specifications"
 type: system-document
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -11,14 +11,16 @@ persona_routing: [ctopod, designpod, cmopod]
 related:
   - "[[website-requirements-specification-v1.0]]"
   - "[[Customer-and-Product-Experience-Blueprint-v1.0]]"
-vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-site-architecture-and-page-specs-v1.0.md
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/website-site-architecture-and-page-specs-v1.1.md
 tags: [site-architecture, ia, page-specs, navigation]
 ---
 
 # 12 — Site Architecture and Page Specifications
 
 **Quintuple Technology Private Limited**
-Version v1.0 · 7 November 2026 · **Authority: what each page contains**
+Version v1.1 · 7 November 2026 · **Authority: what each page contains**
+
+*Amendment v1.1 (7 Nov 2026): `/academy` split into a platform page and `/academy/programme`; home hero restricted to the company; FDE band added; CTA hierarchy revised. See §7.*
 
 Governed by `10-Decision-Register` and `11-Requirements-Specification`.
 
@@ -28,7 +30,8 @@ Governed by `10-Decision-Register` and `11-Requirements-Specification`.
 
 ```
 /                          Home — the category
-/academy                   Quintuple Academy — programme, two semesters, pricing, FDE   ★primary CTA target
+/academy                   Quintuple Academy — the platform: capabilities and features
+/academy/programme         The programme — two semesters, pricing, FDE            ★revenue page
 /campus                    Quintuple Campus — institutional
 /distribution              Quintuple Distribution — proof + pilot
 /studio                    Quintuple Studio — services
@@ -82,23 +85,37 @@ All 301s live before DNS cutover. Verify with a crawl of the old sitemap's 13 UR
 |---|---|
 | **Purpose** | Name the category, prove it, route to the right audience |
 | **Audience** | All; primary A1 |
-| **Primary CTA** | Book institutional demo → `/contact?intent=demo` |
-| **Sections** | 1. Hero: category sentence + one-line proof + CTA · 2. The problem (institution adopting AI under a statute) · 3. The mechanism (governance at the substrate; one sentence, no diagram at this depth) · 4. Proof strip (live Academy · distribution revenue · framework coverage) · 5. Who it's for (two lanes: college / learner) · 6. The refusal (single strongest claim, links `/proof`) · 7. Products, three cards, unequal weight · 8. CTA band |
-| **Claims used** | C1, C3, C5, C7, C9 |
+| **Primary CTA** | **Enrol** → `learn.quintt.co.in` · Secondary: Book institutional demo → `/contact?intent=demo` |
+| **Sections** | 1. Hero — **company only**: category sentence, one-line proof, CTA pair. No product name, no FDE, no syllabus · 2. **One programme, two semesters** — AI Governance and FDE as the two halves of the job. The only home band carrying FDE, and it carries the relationship, not just the role (D-PAGE-02) · 3. The problem — an institution adopting AI under a statute · 4. The mechanism — governance at the substrate; the refusal · 5. Proof strip — live platform · distribution revenue · framework coverage · 6. Who it's for — two lanes: college / learner · 7. Products, three cards, unequal weight · 8. CTA band |
+| **Claims used** | C1, C3, C5, C7, C9 + the FDE band claims from `13` |
 | **Schema** | `Organization`, `WebSite` |
-| **Must not** | Stacked philosophy. No paragraph without a checkable referent |
+| **Must not** | FDE in the hero. FDE presented as standalone or purchasable alone. ₹15,000 anywhere. Stacked philosophy. A paragraph without a checkable referent |
 
-### 4.2 `/academy` — Quintuple Academy ★
+**Why the hero is company-only:** FDE is a product fact, not a company claim. A hero that leads with one product's differentiator tells every visitor that the company's best asset sits inside a single programme. The category claim — governed AI infrastructure — is what has to land in the first viewport; FDE earns the second section by being the strongest reason the category is real.
+
+### 4.2 `/academy` — Quintuple Academy (the platform)
 
 | | |
 |---|---|
-| **Purpose** | Sell the programme. This is the revenue page |
-| **Audience** | A1 (institutional), A2 (individual) |
-| **Primary CTA** | Institutional demo. Secondary: enrol → `learn.quintt.co.in` |
-| **Sections** | 1. Hero: the outcome — the deployment role nobody can hire for · 2. **One programme, two semesters** — the spine of the page · 3. Semester 1: what you can do at the end (3 blocks, 25 sessions, 75h) · 4. Semester 2: FDE, live, 5 modules · 5. Why semester 2 requires semester 1 (the canon sentence) · 6. Pricing: ₹10,000 / ₹17,500 — two numbers only · 7. Assessment & integrity (verification gate, human-in-loop, what the record holds) · 8. Credential · 9. Framework coverage callout (DPDP, RBI, IRDAI, EU AI Act, NIST, OWASP) · 10. Live platform evidence (screenshots/video/walkthrough) · 11. Annexure A download · 12. Institutional CTA band (seats, invoicing, admin) |
+| **Purpose** | Present Academy as a governed learning platform — its capabilities and features — not as a syllabus |
+| **Audience** | A1 institutional (dean, IQAC, CTO), A3 |
+| **Primary CTA** | Book institutional demo. Secondary: **See the programme** → `/academy/programme` |
+| **Sections** | 1. Hero: governed learning infrastructure — what the platform does, in one sentence · 2. Capabilities: governed learner record · citation-audited answers · DPDP-native data handling · assessment integrity and the verification gate · institutional administration and role access · framework coverage (DPDP, RBI, IRDAI, EU AI Act, NIST, OWASP) · 3. What the institution gets vs what the learner gets · 4. Evidence from the live platform — screenshots, not mockups · 5. Deployment model — the two-of-six-function edition, and the ladder to Campus · 6. CTA band |
+| **Claims used** | C10, C11, C12, C15 |
+| **Schema** | `SoftwareApplication` |
+| **Must not** | Allowed to be technical, but not a syllabus. No pricing on this page — pricing belongs to the programme page. No learner count. No placement claim. **"AI will replace your faculty" is forbidden** |
+
+### 4.2b `/academy/programme` — the programme ★revenue page
+
+| | |
+|---|---|
+| **Purpose** | Sell the programme. This is where money is made |
+| **Audience** | A1 (institutional seats), A2 (individual learners) |
+| **Primary CTA** | **Enrol** → `learn.quintt.co.in`. Secondary: Institutional demo → `/contact?intent=demo` |
+| **Sections** | 1. Hero: the outcome — the deployment role nobody can hire for · 2. **One programme, two semesters** — the spine of the page · 3. Semester 1 — AI Governance: what you can do at the end (3 blocks, 25 sessions, 75 h) · 4. **Semester 2 — FDE, live from 9 Nov, 5 modules** (anchor `#fde`; the target of the home band) · 5. Why semester two requires semester one · 6. Pricing — ₹10,000 / ₹17,500, two numbers only · 7. Assessment and integrity — verification gate, human-in-loop, what the record holds · 8. Credential · 9. Framework coverage callout · 10. Live platform evidence · 11. Annexure A download · 12. Institutional CTA band — seats, invoicing, administration |
 | **Claims used** | C10, C11, C12, C13, C14, C15 |
 | **Schema** | `Course` ×2 + `Offer` ×2, `FAQPage` |
-| **Must not** | Three prices. Any learner count. Any placement claim. "FDE standalone" |
+| **Must not** | Three prices. ₹15,000 as a public price (it is component value only). Any learner count. Any placement claim. FDE offered standalone |
 
 ### 4.3 `/campus` — Quintuple Campus
 
@@ -161,9 +178,10 @@ Per `15-Legal-and-Compliance-Requirements`. Each carries version and effective d
 
 | Element | Requirement |
 |---|---|
-| Header | Logo → `/`; 5 nav items; "Book a demo" button; sticky but non-obstructive |
+| Header | Logo → `/`; 5 nav items; one filled CTA; a ghost **Sign in** link; sticky but non-obstructive |
 | Footer | Category one-liner; 4 products; Studio; legal set; `legal@quintt.co.in`; registered office (O-01); copyright |
 | CTA band | Every page ends with exactly one CTA, audience-appropriate |
+| CTA hierarchy | Consumer pages (`/`, `/academy`, `/academy/programme`): Enrol primary, institutional demo secondary. Institutional pages (`/campus`, `/security`, `/contact`): institutional demo primary. **Sign in is chrome, never a primary CTA** (D-PAGE-03) |
 | Consent banner | Consent-first: nothing non-essential fires before choice (D-SEO-02) |
 | Kaniyan launcher | Present on all pages (P1); never covers the primary CTA on mobile |
 | Language | en-IN |
@@ -183,3 +201,12 @@ Per `15-Legal-and-Compliance-Requirements`. Each carries version and effective d
 | Reading level | Plain English; assume a dean, not a CTO — except `/security` and `/proof`, which may be technical |
 
 Full copy inventory and claim mapping: `13-Content-and-Claim-Register`.
+
+---
+
+## 7. Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 7 Nov 2026 | Initial issue |
+| v1.1 | 7 Nov 2026 | Founder rulings: home hero is company-only; FDE enters as the second section inside "one programme, two semesters"; `/academy` becomes a platform page and the programme moves to `/academy/programme`; primary CTA on consumer pages becomes Enrol, amending D-BR-04 |

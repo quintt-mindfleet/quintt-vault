@@ -41,7 +41,7 @@ The following documents are approved as programme doctrine and may be used as th
 | `01_Strategy/` | `corporate-narrative-and-messaging-framework-v0.1` | Yes |
 | `01_Strategy/` | `brand-architecture-and-service-positioning-v0.1` | Yes |
 | `02_Requirements/` | `website-requirements-specification-v1.0` | Yes |
-| `02_Requirements/` | `website-site-architecture-and-page-specs-v1.0` | Yes |
+| `02_Requirements/` | `website-site-architecture-and-page-specs-v1.1` | Yes |
 | `02_Requirements/` | `website-content-and-claim-register-v1.0` | Yes |
 | `02_Requirements/` | `website-funnel-and-data-requirements-v1.0` | Yes |
 | `02_Requirements/` | `website-legal-and-compliance-requirements-v1.0` | Yes |

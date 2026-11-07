@@ -34,7 +34,10 @@ Status key: **LOCKED** = Founder-ratified · **RECOMMENDED** = proposed, needs r
 | D-BR-01 | Commerce ranking: **Academy → Distribution → Campus → Studio**. MindFleet is a layer, never a product until FY27 | LOCKED | Founder, 7 Nov |
 | D-BR-02 | Public category frame = **"governed AI infrastructure"** (plain language). IaaGS retained beneath it as the named method | LOCKED | Founder, 7 Nov |
 | D-BR-03 | **EKOS retired from all external surfaces.** Internal name for the vault only | RECOMMENDED | Derived from D-BR-02 |
-| D-BR-04 | **Primary website CTA = institutional Academy demo.** Edu OS/Campus does not consume the primary CTA | RECOMMENDED | Artifact 01 §8 |
+| D-BR-04 | **CTA hierarchy.** Consumer pages (`/`, `/academy`, `/academy/programme`): primary = **Enrol** → `learn.quintt.co.in`; secondary = institutional demo. Institutional pages (`/campus`, `/security`, `/contact`): primary = institutional demo. Sign-in is a ghost header link, never a primary CTA | **AMENDED 2026-11-07** | Founder ruling; supersedes "site-wide primary = demo". Campus still does not consume the consumer primary slot |
+| D-PAGE-01 | `/academy` is a **platform page** — capabilities and features. The programme, pricing and FDE move to `/academy/programme` | **RATIFIED 2026-11-07** | Founder ruling |
+| D-PAGE-02 | Home hero is **company-only**. FDE appears once on home, inside the "one programme, two semesters" band, as semester two — never in the hero, never standalone | **RATIFIED 2026-11-07** | Founder ruling |
+| D-PAGE-03 | Every archetype has exactly one primary CTA; **sign-in never occupies a primary slot** | **RATIFIED 2026-11-07** | Founder ruling |
 | D-BR-06 | **No public pricing** except B2C Academy. Institutional pricing on request only | LOCKED | Founder, 7 Nov |
 | D-BR-07 | Distributor OS revenue (₹1.5L, Jan–Mar 2026, one customer) **is cleared for public use**, with NDA-safe phrasing | LOCKED | Founder, 7 Nov |
 
