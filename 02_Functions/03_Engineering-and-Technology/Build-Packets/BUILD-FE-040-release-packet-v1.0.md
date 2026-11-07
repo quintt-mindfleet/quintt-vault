@@ -219,8 +219,9 @@ for p in /edu-os /distributor-os /mindfleet /mindfleet/edu-os /mindfleet/distrib
 done                                          # all 301, correct targets
 
 # 4. Discovery
-curl -s $BASE/sitemap.xml | grep -c "<loc>"   # 21
+curl -s $BASE/sitemap.xml | grep -c "<loc>"   # 17 — launch scope only
 curl -s $BASE/sitemap.xml | grep -cE "mindfleet|edu-os|distributor-os"  # 0
+curl -s $BASE/sitemap.xml | grep -cE "/status|/kaniyan"                 # 0 — P1, post-launch
 curl -s $BASE/llms.txt | grep -c "Edu OS"     # 0
 
 # 5. The funnel — the one that matters
@@ -260,3 +261,14 @@ Gate 8 is the one to be disciplined about. India residency is a real differentia
 21 routes. One funnel. No legacy paths. No fake success states. Every claim traceable to a record, including the ones that say nothing has been proven yet.
 
 Five build packets, four review records, one audit, and a site that can be defended in a room where somebody does not trust it.
+
+---
+
+## 11. Correction — the sitemap count
+
+§8 states 21 sitemap entries. **That was wrong; the correct launch figure is 17.**
+
+The 21 was a count of *route files*: 17 public pages, plus `404` and `500` (never in a sitemap), plus `/status` and `/kaniyan`. Those last two are **P1 and explicitly out of scope until launch** — `website-archetype-and-component-specs` §2 states it directly.
+
+So a 17-entry sitemap is complete, not short. The build account was right to refuse to invent four pages to satisfy a number I had miscounted.
+
