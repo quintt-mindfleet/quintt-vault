@@ -1,0 +1,133 @@
+---
+title: "Website Program — Decision Register"
+type: decision-log
+status: living
+version: v1.0
+last_updated: 2026-11-07
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing: [masterpod, ctopod, pmopod]
+related:
+  - "[[website-program-lead-and-conflict-register-v0.1]]"
+  - "[[Strategy-Blueprint-v1.0]]"
+vault_path: Quintuple-KB/02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/website-decision-register-v1.0.md
+tags: [website-program, decision-register, single-source-of-truth]
+---
+
+# 10 — Decision Register
+
+**Quintuple Technology Private Limited — Corporate Website Programme**
+Version v1.0 · 7 November 2026 · Authority: single source of truth for *why*
+
+> Any requirement, copy line or build ticket that contradicts this register is wrong.
+> Anything not in this register is not decided. **Do not infer.**
+
+Status key: **LOCKED** = Founder-ratified · **RECOMMENDED** = proposed, needs ratification · **OPEN** = blocking input required
+
+---
+
+## A. Commerce and portfolio
+
+| ID | Decision | Status | Source |
+|---|---|---|---|
+| D-BR-01 | Commerce ranking: **Academy → Distribution → Campus → Studio**. MindFleet is a layer, never a product until FY27 | LOCKED | Founder, 7 Nov |
+| D-BR-02 | Public category frame = **"governed AI infrastructure"** (plain language). IaaGS retained beneath it as the named method | LOCKED | Founder, 7 Nov |
+| D-BR-03 | **EKOS retired from all external surfaces.** Internal name for the vault only | RECOMMENDED | Derived from D-BR-02 |
+| D-BR-04 | **Primary website CTA = institutional Academy demo.** Edu OS/Campus does not consume the primary CTA | RECOMMENDED | Artifact 01 §8 |
+| D-BR-06 | **No public pricing** except B2C Academy. Institutional pricing on request only | LOCKED | Founder, 7 Nov |
+| D-BR-07 | Distributor OS revenue (₹1.5L, Jan–Mar 2026, one customer) **is cleared for public use**, with NDA-safe phrasing | LOCKED | Founder, 7 Nov |
+
+## B. Naming
+
+| ID | Decision | Status |
+|---|---|---|
+| D-NAME-01 | Vertical: **Quintuple Education** | LOCKED |
+| D-NAME-02 | Programme product: **Quintuple Academy** (was MindFleet Academy / MAP) | LOCKED |
+| D-NAME-03 | Institution product: **Quintuple Campus** (was Edu OS) | LOCKED |
+| D-NAME-04 | Distribution product: **Quintuple Distribution** (was Distributor OS) | LOCKED |
+| D-NAME-05 | Service arm: **Quintuple Studio** (was IaaGS Studio / IaaGS Core) | LOCKED |
+| D-NAME-06 | **MindFleet held to FY27.** No product page, no pricing, no purchase path. Nameable as the architecture only | LOCKED |
+| D-NAME-07 | **"OS" is reserved for MindFleet.** No product may use it. No named roadmap of future products | RECOMMENDED |
+| D-NAME-08 | Academy and Campus are **editions of one system** (2 of 6 personas vs 6 of 6), not parent and child | LOCKED |
+| D-NAME-09 | Academy rename adopted on the website **before launch**; government-facing Edu OS naming decays quietly in existing decks | LOCKED |
+
+## C. Product and curriculum
+
+| ID | Decision | Status |
+|---|---|---|
+| D-PROD-01 | **FDE goes live Monday 9 November 2026**, before the site launches 10–11 Nov | LOCKED |
+| D-PROD-02 | **FDE is purchasable only with AI Governance.** No standalone FDE SKU | LOCKED |
+| D-PROD-03 | **One programme, two semesters.** Public prices: Semester 1 **₹10,000**; full programme **₹17,500**. FDE's ₹15,000 is a component value, never a saleable price | LOCKED |
+| D-PROD-04 | Programme duration = **75 hours** (25 sessions × 3h) = `duration_minutes` **4,500**. Database currently says 3,747 and must be corrected | LOCKED |
+| D-PROD-05 | **Autonomous Enterprise renamed** in the curriculum (T1-S09, T2-S09) to IaaGS vocabulary | LOCKED |
+| D-PROD-06 | Annexure A issued in **two editions**: public download + confidential proposal | LOCKED |
+| D-PROD-07 | The 13-persona / 107-lead / 615-specialist estate is shown **as architecture only — never as counts** | LOCKED |
+
+## D. Data and infrastructure
+
+| ID | Decision | Status |
+|---|---|---|
+| D-DATA-01 | Website DB = **new, dedicated Supabase project**. No learner data, ever | LOCKED |
+| D-DATA-02 | All **product** databases on AWS. Migration owned by the engineering team — out of scope here | LOCKED |
+| D-DATA-03 | Website is hosted on **AWS**; database on **Supabase** | LOCKED |
+| D-DATA-04 | **No end-user authentication** on the website. B2C signup happens in the product | LOCKED |
+| D-DATA-05 | Funnel modelled as an **append-only event log**, not mutable lead rows | RECOMMENDED |
+| D-DATA-06 | Cross-project linkage by **`person_key = HMAC-SHA256(email)`**, never raw email movement | RECOMMENDED |
+| D-DATA-07 | Academy → website data flows by **pull only** (scheduled job reads Academy). Academy is never modified | LOCKED |
+| D-DATA-08 | Website project = **`Quintt-website`**, ref `zhjwxamqeypgtvbvwcpd`, region `ap-south-1` | LOCKED |
+| D-DATA-09 | Analytics = **Umami, self-hosted on AWS `ap-south-1`**. No new third-party processor; cookieless by default | LOCKED |
+
+## E. Funnel and operations
+
+| ID | Decision | Status |
+|---|---|---|
+| D-FUNNEL-01 | **Two lanes with different time constants.** B2C = fast/self-serve (minutes–days). B2B/B2G = long/cadenced (weeks–months) | LOCKED |
+| D-FUNNEL-02 | Lead ownership is **Vimal Christopher (CBO)** today, moving to a multi-user console | LOCKED |
+| D-FUNNEL-03 | Every enquiry is **timestamped, owned, SLA-stamped and source-attributed** at capture | RECOMMENDED |
+| D-FUNNEL-04 | Console is built **after** launch; the schema is built **before** it | RECOMMENDED |
+| D-OPS-01 | Monitoring, WAF, alerting via **AWS** (CloudWatch, GuardDuty, Route 53) | LOCKED |
+| D-OPS-02 | Accessibility target **WCAG 2.2 AA** | LOCKED |
+| D-OPS-03 | WhatsApp Business + Meta agent configured as a contact channel | LOCKED |
+| D-SEO-01 | A **Claim Register** governs every public claim. No claim ships without a source and an approver | LOCKED |
+| D-SEO-02 | **Privacy-first analytics** (Plausible or Umami) | LOCKED |
+| D-BOT-01 | Website assistant named **Kaniyan** — advisory in tone, computational in discipline | LOCKED |
+| D-BOT-02 | Kaniyan's corpus = **published pages + a Founder-signed answer register only**. The vault is explicitly excluded | LOCKED |
+| D-BOT-03 | Kaniyan ships with a **public scope-and-limits page** | LOCKED |
+
+## F. Legal
+
+| ID | Decision | Status |
+|---|---|---|
+| D-LEGAL-01 | Legal pack L1–L6 required; **drafts by programme, review and execution by Indian counsel** | LOCKED |
+| D-LEGAL-02 | Grievance channel = **legal@quintt.co.in**, held by the Legal Council team | LOCKED |
+| D-LEGAL-03 | **Seller identity must be published** on a site that sells courses — legal name, address, contact, grievance route | LOCKED |
+| D-LEGAL-04 | GSTIN may remain unpublished | RECOMMENDED |
+
+---
+
+## G. Open items — blocking
+
+| ID | Item | Blocks | Status 7 Nov |
+|---|---|---|---|
+| **O-01** | **Registered office address** to publish as seller identity | L1, L2, L5, footer, Razorpay | **SUPPLIED — requires MCA verification.** Address given as "4/608, V.O.C. Street, Ground Floor, Chennai City Corporation, Kanchipuram, Tamil Nadu, 600041". ⚠️ Pin 600041 is Chennai district; the string pairs Chennai City Corporation with Kanchipuram district. This is the GST-form, not necessarily the MCA-form. Publish the Certificate of Incorporation wording |
+| **O-02** | **Named grievance officer** (person + designation) | L5, L1 | **PARTLY SUPPLIED — "Karthick, Legal Officer, legal@quintt.co.in".** Full legal name and public-naming consent still required |
+| **O-03** | **Visual register ratification** — S-67 white `--gov-` (governed teal `#0F5F54`, Hanken Grotesk) vs `Brand-Color-System-v2.0` dark. Live site uses a third variant | All design/build | **OPEN — highest-priority remaining item** |
+| **O-04** | `/mindfleet` page retirement confirmed (redirect to `/about#architecture`) | IA, redirects | OPEN |
+| **O-05** | Analytics tool | Consent, L7 | **RESOLVED — Umami, self-hosted on AWS `ap-south-1`.** No new sub-processor; data stays in India; cookieless by default |
+| **O-06** | GST / invoicing details for B2B | L3, B2B sales | OPEN |
+| **O-07** | WhatsApp Business number and configured flow | Tier C contact | OPEN |
+| **O-08** | Website Supabase project | Funnel build | **RESOLVED — `Quintt-website`, ref `zhjwxamqeypgtvbvwcpd`, `ap-south-1`, ACTIVE_HEALTHY, `public` schema empty (clean slate)** |
+| **O-09** | **Refund policy decisions** (cooling-off, post-start, gateway fees, institutional) | L4 | OPEN — see `22-L4` §9 for proposed defaults |
+
+---
+
+## H. Superseded by this register
+
+| Document | Superseded on |
+|---|---|
+| `Website-Narrative-and-Funnel-Release` (2026-08-20) | "Academy = Edu OS student-learning persona" — contradicted by D-NAME-08 |
+| `Website-Canonical-Facts-Layer-S-63` §"Category name & hierarchy" | IaaGS-only chrome — superseded by D-BR-02 |
+| `Brand-Color-System-v2.0` | Superseded by O-03, whichever way it is ruled |
+| `Quintuple-Moat-v1.0` §8 ("234 live shops") | Factual error — corrected by D-BR-07 phrasing |
+| `Canonical-Facts-v1.1.5` §2 (AE / 8-Layer / LCM) and §7 (Sharmila; DOS "Live") | Pending vault correction |
