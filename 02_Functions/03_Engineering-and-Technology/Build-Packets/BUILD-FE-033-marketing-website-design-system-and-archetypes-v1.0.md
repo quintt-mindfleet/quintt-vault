@@ -3,7 +3,7 @@ title: "BUILD-FE-033 — Marketing website design system and archetypes"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.0
+version: v1.1
 date: 2026-11-07
 owner: Engineering
 agent_scope: internal-exclude
@@ -41,6 +41,8 @@ tags: [build-packet, frontend, website, design-system, tokens, archetypes]
 **In scope:** the static marketing site — 21 routes, six archetypes, 13 components, one token layer.
 
 **Out of scope and must not be touched:** `learn.quintt.co.in` and the Academy application (governed by [[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]); the Supabase schema beyond the enquiry edge function; the vault.
+
+**Amendment v1.1 (7 Nov 2026).** The repository has now been audited. §14 replaces every assumption in this packet with measured fact. Read §14 before §2 — the paths there are the real ones.
 
 **On the two-surface relationship.** The product uses violet `--action`, lime `--advance` and gold `--credential`. This site uses a single governed teal. That divergence is deliberate: the application is where work happens, the site is where an institution decides whether to trust us. The **shared** elements are Hanken Grotesk, IBM Plex Mono for governed facts, and the geometry. Do not harmonise the palettes in either direction without a decision record.
 
@@ -267,3 +269,76 @@ Animation is `IntersectionObserver` reveal only, plays once, ~6KB total, and col
 Stop and ask when: a page needs a fourteenth component · a claim has no register row · a design decision is not covered here · a screenshot is missing and the layout depends on it · two rules conflict.
 
 **Do not invent a colour, a component, a claim, or a source. Every one of those has already gone wrong once in this programme.**
+
+---
+
+## 14. Repository reality — amendment v1.1
+
+Source: [[audit-fe-003-results-and-conflicts-v1.0]]. Audit of `quintt-ai/quintt` @ `d447463`.
+
+### 14.1 What we are actually amending
+
+Vite 7 · React 18 · **TanStack Start + Router** (file-based) · Nitro preset `node_server` · Tailwind 3.4 · TypeScript with `strict: false` · npm · Node 22 in Docker, 20 in `.nvmrc`.
+
+**It is an SSR Node app, not a static export.** There is no CloudFront/S3 static path to reuse. Nitro's preset is where the hosting decision lives.
+
+| Real path | Replaces the assumed |
+|---|---|
+| `src/routes/*.tsx` (TanStack file routes) + generated `src/routeTree.gen.ts` | `pages/` or `app/` |
+| `src/index.css` — the entire token layer | `src/tokens/` |
+| `tailwind.config.ts` | the assumed extension |
+| `src/components/` — 62 components | the assumed 13 |
+| `src/content/*.json` | copy storage |
+| `src/layouts/MainLayout.tsx` | `layouts/` |
+| `public/` — **30 MB**, including 20 design-handoff PNGs | asset root |
+| `api/events.ts`, `src/server.ts` | API |
+| `supabase/functions/contact-submit/` | form handler |
+
+### 14.2 The visual layer is replaced, not modified
+
+`src/index.css` and `tailwind.config.ts` are rewritten in full against §3. Every one of the existing tokens goes: `--amethyst`, `--topaz`, `--verdant`, `--crimson`, `--deep-1…4`, `--aurora-*`, `--shadow-glow-*`, `--glass-*`, and `darkMode: class`.
+
+Five font families are loaded two different ways (Inter + JetBrains Mono via CSS `@import`; IBM Plex Mono + Manrope + Space Grotesk via `__root.tsx`). Reduce to **Hanken Grotesk + IBM Plex Mono**, self-hosted, latin subset.
+
+Any hard-coded hex outside the token file is a defect and must be moved or deleted: `Contact.tsx` (4), `RequestAccessModal.tsx` (1), `error-page.ts` (5), `index.css` utilities (11).
+
+### 14.3 Route operations
+
+| Op | Routes |
+|---|---|
+| **Rework** (12) | `/`, `/academy`, `/about`, `/proof`, `/security`, `/contact`, `/careers`, `/privacy`, `/terms`, `/accessibility`, `404`, `500` |
+| **Create** (9) | `/academy/programme`, `/campus`, `/distribution`, `/studio`, `/status`, `/kaniyan`, `/refunds`, `/grievance`, `/cookies` |
+| **Retire with 301** (5) | `/edu-os` → `/campus` · `/distributor-os` → `/distribution` · `/mindfleet` → `/about#architecture` · `/mindfleet/edu-os` · `/mindfleet/distributor-os` |
+
+**Retiring a route is three edits, not one:** delete the route file, add the 301 in `src/server.ts`, and remove the path from `scripts/public-routes.mjs` (the sitemap is generated from that file, not from the router).
+
+### 14.4 Component disposition
+
+| Op | Components |
+|---|---|
+| **Keep, restyle** | `canonical/Navbar`, `canonical/Footer`, `CTABand`, `FeatureGrid`, `SectionShell`, `LegalPageTemplate`, `primitives/EvidenceBlock` |
+| **Rewrite** | `sections/HeroSection` → six-slot hero |
+| **Build new (8)** | `Button`, `Eyebrow`, `Display`, `Dek`, `SpecTable`, `SurfaceFrame`, `Marginalia`, `DenseTable` |
+| **Delete** | `RequestAccessModal` (fakes its submit with a 2.2 s timer) · `components/Navbar.tsx` (duplicate) · unused `AuthPageRoute` |
+| **Retire with the aesthetic (~20)** | `AboutConstitution`, `MarkMeaningDiagram`, `LayerStack`, `StrategicBridgeDiagram`, `GovernedSubstrateDiagram`, `PersonaBridge`, `DoctrineGridSection`, `FlagshipReveal`, `DossierStack`, `ProofGallery`, `MechanismDetailPanel`, and the remaining bespoke diagram sections |
+
+### 14.5 Build order, revised
+
+1. **Verify the build.** `npm ci && npm run build` on `main`. If it fails, fix that first — nothing else is worth doing.
+2. Determine what is deployed (Fly.io release history or the `VITE_BUILD_ID` in production).
+3. Resolve C-1 and C-2 (hosting region, Supabase project) — **founder decisions, see §14.6**.
+4. Token layer replacement + type specimen + the 13 components.
+5. Route operations: retire 5, create 9, rework 12.
+6. Delete the diagram components and the fake form.
+7. SEO: one canonical mechanism, regenerate sitemap from the new route list, rewrite `llms.txt`.
+8. Media manifest, redirects, acceptance.
+
+### 14.6 Blockers that are not engineering
+
+| # | Blocker | Why it stops work |
+|---|---|---|
+| **C-1** | App runs on **Fly.io `sin` (Singapore)**; the plan and claim register assert AWS `ap-south-1`. | Any published India-residency statement is currently false. Either move the app or change the claim |
+| **C-2** | Live enquiries land in Supabase **`adbmjmkguhzcaxjeldxq`**, a project outside this programme | Writing a new form without knowing what holds live leads risks losing them |
+| **C-4** | GA4 / Meta Pixel adapters exist behind env flags | If set in production, the privacy-first analytics decision is being violated right now |
+
+**Do not begin §14.5 step 4 until C-1 and C-2 are answered.** Steps 1–2 are safe immediately and are the only things that should happen first.
