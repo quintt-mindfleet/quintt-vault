@@ -51,7 +51,7 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C17 | Campus has been demonstrated to a state government | Campus, Proof | `Quintuple-Rapid-Engineering.pdf`; canon | 2026-11-07 | AG | **LIVE** |
 | C18 | Under DPDP the institution is Data Fiduciary and Quintuple is Data Processor | Campus, Security, Privacy | `Edu-OS-Technical-and-Governance-Record` | 2026-11-07 | AG | **LIVE** |
 | C19 | Government receives aggregate-only, minimum-cohort-floored intelligence; never an individual record | Campus | Canon | 2026-11-07 | AG | **LIVE** |
-| C20 | Quintuple runs on AWS in `ap-south-1` (Mumbai) | Security | `AWS-Activate` doc; hosting decision | 2026-11-07 | AG | **LIVE** *(true once site is deployed to AWS — P0-19)* |
+| C20 | Quintuple runs on AWS in `ap-south-1` (Mumbai) | Security | `AWS-Activate` doc; **D-INFRA-01 resolved 2026-11-07** | 2026-11-07 | AG | **CONDITIONAL** — becomes publishable the moment the new site serves from AWS `ap-south-1`. Until then the live site is on Fly.io `sin` and the claim is false |
 | C21 | Marketing data and product data are deliberately separated; the site database never touches learner records | Security, Privacy | D-DATA-01 | 2026-11-07 | AG | **LIVE** *(true once the new project is live)* |
 | C22 | The 13-function governed model | About | `personas.csv` | 2026-11-07 | AG | **LIVE as architecture only — never as counts (D-PROD-07)** |
 | C23 | Withdrawal within 15 days of payment, running through cohort start; pro-rata against undelivered sessions after | Academy/Programme, Refunds | L4 v0.2 §3–§4 (ratified 2026-11-07) | 2026-11-07 | AG | **LIVE** |
