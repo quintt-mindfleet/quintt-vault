@@ -28,7 +28,7 @@ Governed by D-DATA-03, D-OPS-01/02, D-SEO-01/02.
 
 | Layer | Requirement | Note |
 |---|---|---|
-| Hosting | **AWS** — CloudFront + S3 (static/SSR output) or EC2 behind ALB | D-DATA-03. Makes C20 true |
+| Hosting | **AWS `ap-south-1`** — the app is **SSR** (Nitro `node-server`), so it runs as a container, not a static S3 upload. CloudFront in front for edge caching and WAF | D-INFRA-01. Makes C20 true |
 | Database | **New dedicated Supabase project** | D-DATA-01 |
 | Compute for writes | Supabase Edge Functions | Browser never holds a service key |
 | DNS + TLS | Route 53 + ACM | Verify Wix DNS control before cutover |

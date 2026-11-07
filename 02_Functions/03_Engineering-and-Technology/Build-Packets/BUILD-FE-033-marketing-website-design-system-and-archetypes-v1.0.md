@@ -342,3 +342,20 @@ Any hard-coded hex outside the token file is a defect and must be moved or delet
 | **C-4** | GA4 / Meta Pixel adapters exist behind env flags | If set in production, the privacy-first analytics decision is being violated right now |
 
 **Do not begin §14.5 step 4 until C-1 and C-2 are answered.** Steps 1–2 are safe immediately and are the only things that should happen first.
+
+### 14.7 AWS target — recommendation (D-INFRA-01 resolved 7 Nov)
+
+**Ruling: the new site deploys to AWS `ap-south-1` (Mumbai).** Fly.io `sin` is retired at cutover.
+
+Keep the Nitro preset at `node-server` and run it as a **container**. This is not a preference — `src/server.ts` implements the bare-domain 308, HSTS, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy`, and it is where the **301 table for the five retired routes will live**. Moving to `aws-lambda` would force that whole middleware layer to be rewritten against a different request model for no benefit on a marketing site.
+
+| Option | Shape | Monthly | Verdict |
+|---|---|---|---|
+| **ECS Fargate + ALB + ACM**, CloudFront in front | 2 tasks × 0.5 vCPU / 1 GB, multi-AZ, rolling deploys, no patching | **≈$40–55** | **Recommended.** The managed default: health checks, zero-downtime deploys, nothing to patch |
+| **EC2 `t4g.small` + Docker + Caddy** | single instance, Docker Compose, automatic TLS | **≈$13–18** | Lean alternative. Acceptable for a marketing site; you own patching and the single-AZ risk |
+| Lambda (`aws-lambda` preset) | serverless SSR | ≈$5–10 | Not recommended — middleware rewrite, cold starts |
+
+Both work with health checks at `/` and the existing `Dockerfile`. Whichever is chosen, the deployment contract does not change: a container that listens on `$PORT` and serves SSR.
+
+**This raises hosting cost from roughly $7/mo on Fly to $40/mo.** That is the price of the India-residency claim — worth stating plainly, because C20 is a sales asset to institutional buyers, not an engineering preference.
+
