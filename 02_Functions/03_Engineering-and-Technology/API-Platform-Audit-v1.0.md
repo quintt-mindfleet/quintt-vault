@@ -437,11 +437,15 @@ Legend: ✅ end-to-end · ⚠️ partial / caveat · ❌ missing · ❓ depends 
 
 ## Analytics APIs for My Learning (M6 v1 — DEPLOYED)
 
-**Deployed and verified live on 6 Nov 2026. Live sha: `aa368ae` (stamped m6). All 7 endpoints return 200 with valid session JWT, 401 without (expected for /v1/me/*).**
+**Deployed and verified live on 6 Nov 2026. Live sha: `c2b2f06` (academy-api commit). All 7 endpoints return 200 with valid session JWT, 401 without (expected for /v1/me/*).**
+
+**Commits:** academy-api `c2b2f06` (feat: My Learning analytics APIs + time tracking) · academy-platform `df80110` (feat: M6 migrations).
+
+**Risk_level fix deployed:** Completed learners (completion ≥ 100%) now show `risk_level:"none"`, `risk_reason:"Programme complete. No action needed."` — no longer risk-flagged. Risk union extended to `'none' | 'low' | 'medium' | 'high'`.
 
 **Migration applied:** `20261106120000_me_analytics_foundations.sql` — created activity_log, certificates, skill_tags, and supporting indexes. Post-check: 70 progress rows timed/backfilled (7,148 min), 25 lessons tagged, all new columns/indexes present.
 
-**Known issue:** Learner at 100% completion shows `risk_level:"high"` because last activity was 23 days ago. Completed learners should not be risk-flagged. Fix pending.
+**Risk_level bug FIXED:** Completed learners now show `risk_level:"none"`. Verified live.
 
 | # | Endpoint | Returns | Supports |
 |---|---|---|---|
