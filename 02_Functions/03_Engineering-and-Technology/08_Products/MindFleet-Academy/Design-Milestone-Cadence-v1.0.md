@@ -74,6 +74,30 @@ persona_routing:
 
 **All 4 FDE syllabus decisions approved and relayed to the Frontend Lane for implementation.** **(1) API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag, same pattern as `programme-ai-governance.ts`. (2) Sidebar button says "Enrolment opens at launch" linking to `/programmes/fde/enrol`. (3) 32 lesson descriptions approved, 4 revised from canon segment details. (4) Sidebar price yes, ₹15,000.** **Key finding: `fde-syllabus.ts` is one line — the syllabus structure comes from the API, not from static data.** **The lane is implementing now. Deadline 10th Nov.**
 
+**Full API/Platform audit complete.** **Saved as `API-Platform-Audit-v1.0.md` in the vault. 95 endpoints, 42 tables, 44 frontend routes.** **For the Settings page:**
+- **Account tab:** API complete — `GET/PUT /v1/profile`, `POST /v1/profile/onboarding`, avatar bucket exists. **Gap:** Locale/Timezone need API changes for selector support + auto-detect.
+- **Preferences tab:** API complete — `GET/PUT /v1/me/preferences`, `GET/POST /v1/consents`. Need to confirm which preference fields exist.
+- **Billing tab:** API complete — `GET /v1/me/billing`, `GET /v1/enrollments`. Need to confirm billing summary shape.
+- **Token tab:** No API. Planned feature for tutors.
+- **My Learning:** API has enrollments, modules, module-progress, progress, mastery. **Gap:** learner-facing analytics limited — admin analytics exist but are admin-only. The founder wants more analytics.
+**ALL 7 ANALYTICS API ENDPOINTS APPROVED BY FOUNDER — BUILD ALL. Insights/predictions are v1, not v2.** **Endpoints:** `GET /v1/me/analytics`, `GET /v1/me/streak`, `GET /v1/me/time-spent`, `GET /v1/me/certificates`, `GET /v1/me/skills`, `GET /v1/me/insights`, `GET /v1/me/recommendations`. **All 19 analytics items in scope (High + Medium + Low).**
+
+**M6 DESIGN IN PROGRESS (6 Nov):**
+- **My Learning dashboard (`ddc7b26`) — BUILT, MERGED (PR #33), NOT DEPLOYED.** Four metric cards, programme progress, assessment/skills columns, insights, recommendations. Enterprise dashboard quality.
+- **Settings Account tab (`9750891`) — BUILT, MERGED (PR #33), NOT DEPLOYED.** Profile card with avatar/name/email, locale/timezone selectors with auto-detect, phone field, onboarding cards. Preferences/Billing link to existing pages. Token tab placeholder.
+- **Lesson screen (Task C) — DECISIONS RULED, BUILD STARTING.** Phase stepper with completion gating. 6 activity types (textarea, text, select, checklist, decision, code). CodeMirror 6 editor. Assessment embedded as one-question-at-a-time panel. Backend changes relayed to opencode (per-item feedback on failure, endpoint verification).
+- **Tokens added:** `--warn:#F59E0B`, `--danger:#c74d4d` — applied to My Learning risk indicator, assessment states, warning callouts.
+- **Onboarding key found:** `draw` — "Building something" is `onboarding_data.draw`. Account tab fix relayed.
+- **Deploy:** Tasks A+B not deployed. Will deploy together with Task C.
+- **Preferences/Billing redesign:** existing pages have basic UI. Enterprise redesign deferred until after lesson screen.
+- **Lesson screen:** Fully supported — lessons, activities, assessments, mastery.
+
+**Account screens — new architecture decision.** **The founder wants ONE Settings page with tabs instead of three separate routes. Route: `/account` with hash deep links (`/account#billing`). Tabs: Account, Preferences, Billing, Token (planned for tutors). Pills for tab navigation. Two columns desktop, single column mobile. Mobile-friendly. All M6 screens in scope — Settings page + My Learning + lesson. Stay in M6. API constraint lifted for locale/timezone selectors with auto-detect. One full API pass planned before frontend design. Token tab is a planned feature — designed now, functional when tutor launches.** **Before design, the founder wants a full API/Platform audit — every endpoint, every model, every gap. Output to be documented in the vault.**
+
+**The FDE syllabus page is implemented as commit `712f239` on the lane's branch. All checks pass.** **Strands, units, lessons with expand/collapse, capstone card, sticky sidebar with price/level/duration/structure/prerequisites/method. All 36 lesson descriptions approved and in `src/content/fde-syllabus-content.ts`.** **Open items: chapter ID format unverified (if wrong, no descriptions show), PR #32 title/description stale, "What you will learn" copy not separately confirmed, lede changed.** **r24 to be built from the lane's branch.**
+
+**`r24` is deployed — the FDE syllabus page is live.** **The chapter ID check PASSES: `GET /v1/programmes/fde/syllabus` returns 36 lessons with IDs matching `/^F\d\.\d\.\d$/`. All 36 lessons have descriptions. PR #32 is merged; origin/main is `5578d8d`.** **Live UI verified: 5 strands collapsed, 36 lesson chevrons, sidebar with price/level/duration/structure/prerequisites/method, "Enrolment opens at launch" button, capstone card, expand all works.** **Two 401s on `/v1/profile` and `/v1/orgs/me` — anonymous session probes, expected.** **`bg-surface/92` residual unchanged.** **The ladder shifts one tag again: `M3` = `r25`, `M4` = `r26`, `M5` = `r27`, `M6` = `r28`, `M7` = `r29`.**
+
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
 ---
