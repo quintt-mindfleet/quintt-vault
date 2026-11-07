@@ -310,7 +310,7 @@ Any hard-coded hex outside the token file is a defect and must be moved or delet
 | **Create** (9) | `/academy/programme`, `/campus`, `/distribution`, `/studio`, `/status`, `/kaniyan`, `/refunds`, `/grievance`, `/cookies` |
 | **Retire with 301** (5) | `/edu-os` → `/campus` · `/distributor-os` → `/distribution` · `/mindfleet` → `/about#architecture` · `/mindfleet/edu-os` · `/mindfleet/distributor-os` |
 
-**Retiring a route is three edits, not one:** delete the route file, add the 301 in `src/server.ts`, and remove the path from `scripts/public-routes.mjs` (the sitemap is generated from that file, not from the router).
+**Retiring a route is four edits, not one:** delete the route file, add the 301 in `src/server.ts`, remove the path from `scripts/public-routes.mjs`, then run `npm run sitemap:generate` and commit the regenerated `public/sitemap.xml`. *Corrected by RELAY-FE-001: `public-routes.mjs` only exports data, `generate-sitemap.mjs` writes the file, and the build does not invoke it — so the sitemap drifts silently unless it is wired into the build.*
 
 ### 14.4 Component disposition
 
