@@ -199,6 +199,9 @@ Per `15-Legal-and-Compliance-Requirements`. Each carries version and effective d
 | State the limit early | Honesty about status converts better than confidence |
 | No claim without register row | D-SEO-01 |
 | Reading level | Plain English; assume a dean, not a CTO — except `/security` and `/proof`, which may be technical |
+| **Voice** | **HV-1 is binding.** All copy conforms to [[website-copy-standard-hv1-conformance-v1.0]]: burstiness, named specificity, one genuine concession per page, structural asymmetry, no contrast-reframe syntax |
+| **Asymmetry** | No page may render every section at equal weight. One section runs long, one is cut to a sentence |
+| **Density** | Every page carries at least one dense element — table, terms list, schedule, or a real system output |
 
 Full copy inventory and claim mapping: `13-Content-and-Claim-Register`.
 

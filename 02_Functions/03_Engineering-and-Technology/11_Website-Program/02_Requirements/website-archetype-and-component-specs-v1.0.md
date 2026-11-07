@@ -107,6 +107,12 @@ Every rail value must exist in [[website-content-and-claim-register-v1.0]]. An u
 
 **(b) Full-width text + spec table** — text at 6 columns, table spanning 10. Hairline rows, mono keys, sans values, no zebra striping.
 
+**(c) Marginalia** — long-form text at 7 columns, 1px-ruled margin notes at 4 columns carrying sources, dates and caveats. Required wherever a claim needs its evidence visible beside it.
+
+**(d) Dense table** — full-width terms, coverage or schedule table. The structural cure for symmetry.
+
+**Block weight is a variable, not a constant.** Each block carries `tall` (3–5 paragraphs), `standard` (1–2), or `line` (one sentence). Padding follows weight — `tall` 104px, `standard` 88px, `line` 56px. **Two consecutive blocks of equal weight is a defect** (R6, [[website-copy-standard-hv1-conformance-v1.0]] §5).
+
 ### 3.4 Pricing — a spec table, not cards
 
 Two rows, mono numerals at 32px, hairline borders. **No badges, no "most popular", no strikethrough, no countdowns.** A price is a fact, so it renders in the evidence register. The CTA sits immediately adjacent; the enrolment line follows in sans.
@@ -197,7 +203,7 @@ No security claim may appear here that is not verifiable in the AWS account toda
 
 ---
 
-## 7. Component inventory — 11, no more
+## 7. Component inventory — 13, no more
 
 | # | Component | Notes |
 |---|---|---|
@@ -212,8 +218,12 @@ No security claim may appear here that is not verifiable in the AWS account toda
 | 9 | Feature block | Text + panel, and full-width + table variants |
 | 10 | Surface frame | Screenshot container, caption slot, fixed aspect ratio |
 | 11 | Inverse CTA band | Full-bleed, one action |
+| 12 | Marginalia | Text + mono margin notes, for evidence-bearing long form |
+| 13 | Dense table | Terms, coverage, schedule — the anti-symmetry element |
 
-**If a page needs a twelfth component, the page is doing something the system was not designed for — escalate before building it.**
+**If a page needs a fourteenth component, the page is doing something the system was not designed for — escalate before building it.**
+
+Components 12 and 13 were added on 7 Nov 2026 under R6 (structural asymmetry). They are not decoration: without them the template can only render equal-weight sections, which the copy standard forbids.
 
 ---
 
@@ -235,3 +245,6 @@ Governed by [[visual-identity-and-art-direction-v0.1]] §7. No component may def
 | 6 | No photography, no gradient orbs, no particles, no 3D |
 | 7 | Radii are 2px / 3px / 0 only |
 | 8 | Provenance: no palette value from any reference document |
+| 9 | No two consecutive blocks of equal weight |
+| 10 | At least one dense element (component 12 or 13) per page of 300+ words |
+| 11 | Accountability line present in the footer and dated |
