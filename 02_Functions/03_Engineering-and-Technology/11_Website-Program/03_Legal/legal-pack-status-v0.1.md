@@ -50,14 +50,25 @@ Still to come (P1): **L3** institutional MSA · **L6** DPA + sub-processor regis
 5. Confirm the children's-data position is expressed correctly
 6. Advise on GST treatment of the prices as displayed
 
+## Counsel engagement
+
+**Status: appointed (Founder, 7 Nov 2026.)** Indian counsel is engaged to execute the legal pack.
+
+Consequence for this pack: L3 (institutional MSA), L6, L7 and L8 may now be drafted for review. The four existing instruments (L1, L2, L4, L5) are ready to hand over, with two items still moving:
+
+1. **The pro-rata unit in L4 §4** — referred to counsel for a manual ruling, ~22 November 2026. Do not publish §4 as final before that ruling.
+2. **The children's-data position in L1** — flagged for counsel's written opinion; it is the highest-risk clause in the pack.
+
+Counsel's executed versions supersede the drafts in this folder. When they return, file each under `03_Legal/` with an incremented version and mark the corresponding draft `status: superseded` — do not delete the drafts.
+
 ## Inputs still required from the Founder
 
 | ID | Input | Blocks | Status |
 |---|---|---|---|
-| O-01 | **Registered address from MCA records** — the GST-formatted address supplied is internally inconsistent (pin 600041 is Chennai district; the string names Kanchipuram) | L1, L2, L5, footer | **Supplied but needs verification** |
-| O-02 | **Full legal name of the grievance officer** (currently "Karthick" — first name only); designation confirmed as Legal Officer; consent to be publicly named | L1, L5 | **Partly supplied** |
+| O-01 | **Registered office address** | L1, L2, L5, footer | **RESOLVED 7 Nov** — published as `4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai, Tamil Nadu 600041, India`. Applied in L1, L2, L5 |
+| O-02 | **Grievance officer** — name, designation, consent to be publicly named | L1, L5 | **RESOLVED 7 Nov** — Karthick Saravanan, Legal Officer, `legal@quintt.co.in`. Applied in L1 and L5. Confirm naming consent with the individual before publication |
 | O-06 | GST treatment and invoicing details | L3, B2B sales | Not supplied |
-| — | **Refund policy decisions** — see `22` §"Decisions required" | L4 | **Blocks L4** |
+| O-09 | **Refund policy decisions** | L4 | **RESOLVED 7 Nov** — ratified: 15-day cooling-off through cohort start, pro-rata after start, Quintuple absorbs gateway fees. **The pro-rata *unit* is under human counsel review, ruling due ~22 Nov 2026** |
 
 ## The one business decision inside the legal pack
 

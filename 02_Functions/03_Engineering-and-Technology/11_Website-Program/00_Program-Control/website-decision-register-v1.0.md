@@ -108,17 +108,19 @@ Status key: **LOCKED** = Founder-ratified · **RECOMMENDED** = proposed, needs r
 
 ## G. Open items — blocking
 
+> **Status as of 7 November 2026.** The Founder has formally approved this set — see [[website-program-ratification-record-v1.0]]. O-01, O-02 and O-09 are resolved; O-03 is the only remaining hard blocker on design and build.
+
 | ID | Item | Blocks | Status 7 Nov |
 |---|---|---|---|
-| **O-01** | **Registered office address** to publish as seller identity | L1, L2, L5, footer, Razorpay | **SUPPLIED — requires MCA verification.** Address given as "4/608, V.O.C. Street, Ground Floor, Chennai City Corporation, Kanchipuram, Tamil Nadu, 600041". ⚠️ Pin 600041 is Chennai district; the string pairs Chennai City Corporation with Kanchipuram district. This is the GST-form, not necessarily the MCA-form. Publish the Certificate of Incorporation wording |
-| **O-02** | **Named grievance officer** (person + designation) | L5, L1 | **PARTLY SUPPLIED — "Karthick, Legal Officer, legal@quintt.co.in".** Full legal name and public-naming consent still required |
-| **O-03** | **Visual register ratification** — S-67 white `--gov-` (governed teal `#0F5F54`, Hanken Grotesk) vs `Brand-Color-System-v2.0` dark. Live site uses a third variant | All design/build | **OPEN — highest-priority remaining item** |
+| **O-01** | **Registered office address** to publish as seller identity | L1, L2, L5, footer, Razorpay | **RESOLVED 7 Nov — published as `4/608, V.O.C. Street, Ground Floor, Perungudi, Chennai, Tamil Nadu 600041, India`.** Founder ruled Chennai correct; the contradictory "Chennai City Corporation / Kanchipuram" GST-form string is not used. Applied in L1, L2, L5. See [[website-program-ratification-record-v1.0]] |
+| **O-02** | **Named grievance officer** (person + designation) | L5, L1 | **RESOLVED 7 Nov — Karthick Saravanan, Legal Officer, `legal@quintt.co.in`.** Applied in L1 and L5. Consent to be publicly named confirmed by the Founder sign-off; confirm with the individual before publication |
+| **O-03** | **Visual register ratification** — S-67 white `--gov-` (governed teal `#0F5F54`, Hanken Grotesk) vs `Brand-Color-System-v2.0` dark. Live site uses a third variant | All design/build | **OPEN — the only remaining hard blocker.** Founder sign-off of 7 Nov did not address it. E1-01 cannot close until ruled. See [[website-program-ratification-record-v1.0]] §5 |
 | **O-04** | `/mindfleet` page retirement confirmed (redirect to `/about#architecture`) | IA, redirects | OPEN |
 | **O-05** | Analytics tool | Consent, L7 | **RESOLVED — Umami, self-hosted on AWS `ap-south-1`.** No new sub-processor; data stays in India; cookieless by default |
 | **O-06** | GST / invoicing details for B2B | L3, B2B sales | OPEN |
 | **O-07** | WhatsApp Business number and configured flow | Tier C contact | OPEN |
 | **O-08** | Website Supabase project | Funnel build | **RESOLVED — `Quintt-website`, ref `zhjwxamqeypgtvbvwcpd`, `ap-south-1`, ACTIVE_HEALTHY, `public` schema empty (clean slate)** |
-| **O-09** | **Refund policy decisions** (cooling-off, post-start, gateway fees, institutional) | L4 | OPEN — see `22-L4` §9 for proposed defaults |
+| **O-09** | **Refund policy decisions** (cooling-off, post-start, gateway fees, institutional) | L4 | **RESOLVED 7 Nov — ratified**: 15-day cooling-off through cohort start · pro-rata after start · Quintuple absorbs gateway fees · institutional deferred to L3. **The pro-rata *unit* is under human counsel review, ruling due ~22 Nov 2026**; L4 §4 holds the proposed default (scheduled session) meanwhile |
 
 ---
 
