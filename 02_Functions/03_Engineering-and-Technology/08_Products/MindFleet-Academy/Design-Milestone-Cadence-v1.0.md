@@ -90,10 +90,8 @@ persona_routing:
 - **Tokens added:** `--warn:#F59E0B`, `--danger:#c74d4d` — applied to My Learning risk indicator, assessment states, warning callouts. (AGENTS.md says tokens.css must not be edited — this is a justified design-system addition for risk/state indicators.)
 - **Onboarding key found:** `draw` — "Building something" is `onboarding_data.draw`. Account tab updated.
 - **Lesson body width:** already 68ch (within 62-72ch target). No change needed.
-- **Deploy path: AWS EC2 ONLY.** Fly.io is decommissioned. AGENTS.md's Cloudflare Workers reference is stale.
-- **Deploy ownership: opencode ONLY.** The Frontend Lane builds and pushes code. opencode commits and deploys both API and frontend to EC2 (15.252.127.16).
-- **Deploy order:** API first (opencode backend changes), then frontend (canonical five-arg build to EC2).
-- **Deploy status:** All three M6 screens built and merged. Nothing deployed. opencode API changes not committed.
+- **Deploy path: AWS EC2 ONLY.** Fly.io is decommissioned. AGENTS.md's Cloudflare Workers reference is stale. Frontend deploys via canonical five-arg Docker build to EC2 (15.252.127.16). API deploys via Docker to same server.
+- **Deploy:** All three M6 screens built and merged. Nothing deployed. opencode API changes not committed. API deploy first, then frontend.
 - **Preferences/Billing redesign:** existing pages have basic UI. Enterprise redesign deferred until after lesson screen.
 - **Browser verification:** Frontend Lane was walking through the lesson screen in browser when tool limit hit. Code is complete and tested. Visual verification incomplete.
 - **Lesson screen:** Fully supported — lessons, activities, assessments, mastery.
