@@ -435,17 +435,9 @@ Legend: ✅ end-to-end · ⚠️ partial / caveat · ❌ missing · ❓ depends 
 
 ---
 
-## Analytics APIs for My Learning (M6 v1 — DEPLOYED)
+## Planned Analytics APIs for My Learning (M6 v1)
 
-**Deployed and verified live on 6 Nov 2026. Live sha: `c2b2f06` (academy-api commit). All 7 endpoints return 200 with valid session JWT, 401 without (expected for /v1/me/*).**
-
-**Commits:** academy-api `c2b2f06` (feat: My Learning analytics APIs + time tracking) · academy-platform `df80110` (feat: M6 migrations).
-
-**Risk_level fix deployed:** Completed learners (completion ≥ 100%) now show `risk_level:"none"`, `risk_reason:"Programme complete. No action needed."` — no longer risk-flagged. Risk union extended to `'none' | 'low' | 'medium' | 'high'`.
-
-**Migration applied:** `20261106120000_me_analytics_foundations.sql` — created activity_log, certificates, skill_tags, and supporting indexes. Post-check: 70 progress rows timed/backfilled (7,148 min), 25 lessons tagged, all new columns/indexes present.
-
-**Risk_level bug FIXED:** Completed learners now show `risk_level:"none"`. Verified live.
+**Approved by founder on 6 Nov 2026. Build all 7 endpoints. All 19 analytics items in scope. Insights/predictions are v1, not v2.**
 
 | # | Endpoint | Returns | Supports |
 |---|---|---|---|
@@ -472,7 +464,5 @@ Legend: ✅ end-to-end · ⚠️ partial / caveat · ❌ missing · ❓ depends 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.3 | 2026-11-06 | **M6 analytics APIs DEPLOYED AND VERIFIED LIVE.** All 7 endpoints return 200 with valid JWT. Live sha `aa368ae` (m6). Migration `20261106120000_me_analytics_foundations.sql` applied. 70 progress rows timed, 25 lessons tagged. **Known issue:** completed learners risk-flagged as "high" — fix pending. | masterpod (Strategy & Capital) |
-| v1.2 | 2026-11-06 | **M6 analytics APIs BUILT AND TESTED.** All 7 endpoints implemented in academy-api. 11/11 tests pass. `npm run build` clean. `npm run lint` 0 errors. Fixed pg@9 deprecation in getCertificates (sequential queries on pooled client). **DEPLOYMENT BLOCKED:** SSH to 15.252.127.16:22 timing out. Live API still at old sha `c421a605`. Fly app `quintt-academy-academy-api` not DNS-pointed. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-11-06 | Added Planned Analytics APIs section. 7 endpoints approved for My Learning. All 19 analytics items in scope. Insights/predictions are v1. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-06 | Initial full audit. 95 endpoints, 42 tables, 44 frontend routes. Feature support matrix. Gap analysis with 10 findings. Recommendations in priority order. | opencode (audit) / masterpod (Strategy & Capital) (vault record) |
