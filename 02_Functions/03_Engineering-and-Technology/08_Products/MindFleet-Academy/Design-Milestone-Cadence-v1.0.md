@@ -3,7 +3,7 @@ title: "Design Milestone Cadence — frontend deployment ladder"
 type: decision-record
 doc_kind: deployment-cadence
 status: active
-version: v1.10
+version: v1.8
 date: 2026-11-05
 owner: Founder
 decision_maker: "Founder (AG)"
@@ -54,11 +54,11 @@ persona_routing:
 | **M1** ✅ | **`r18`** | **the shell fix only** — `w-full` removed | **no horizontal scrollbar on `/dashboard`; nothing slides under the sidebar; the page looks otherwise identical to `r16`** | `r16` |
 | **M2** ✅ | **`r20`** | **token layer + Daylight palette + type faces** — colour and type only, **no geometry, no layout, no component restructure** | **violet actions, green "Continue", gold nowhere except the logo; Bricolage headings; nothing has moved position** | **`r18`** |
 | **M2.5** ✅ | **`r22`** | **opacity modifiers repaired** — 443 class tokens that compile to nothing (`BUILD-FE-032`) | **a card now shows the tinted surface or hairline that was always designed; nothing has become garish** | **`r21`** |
-| **M3** | **`r24`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r24`** |
-| **M4** | **`r25`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r25`** |
-| **M5** | **`r26`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r26`** |
-| **M6** | **`r27`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r27`** |
-| **M7** | **`r29`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r28`** |
+| **M3** | **`r24`** | **geometry sweep** — the 173 arbitrary values replaced by the scale | **the same screens, breathing evenly; no card narrower than its neighbour; nothing clips** | **`r23`** |
+| **M4** | **`r25`** | **`/programmes` restyled** — the reference screen | **three cards, three prices, one violet, one green, one gold-free card; the offer card says "Offer unavailable" only when offers fail** | **`r24`** |
+| **M5** | **`r26`** | **dashboard restyled** | **the screen from the screenshot, restyled; active course card, progress, coming-soon band** | **`r25`** |
+| **M6** | **`r27`** | **remaining authenticated screens** — My Learning, lesson, account ×3 — **the account three are *composed*, not restyled: they currently have no container, no type scale and native form controls** | **each screen once, at the milestone, not drip-fed; the account three must look like they belong to the same product as `/programmes`** | **`r26`** |
+| **M7** | **`r28`** | **Phosphor (dark)** — palette translation only, geometry untouched | **the toggle works; every screen is the Daylight screen in a different light, not a different product** | **`r27`** |
 
 **`r18` is `M1`, not `M2`.** **The ladder was written before the shell fix was deployed, and the `r17` outage consumed a tag: `r17` is the broken image kept as evidence, and the accepted `M1` is `r18`.** **Every milestone below therefore sits one tag later than the first draft.** **Tags are allocated by the deploy, not by the plan — a plan that fixes tags in advance will be wrong the first time something has to be rebuilt, and a tag that was served to production can never be reused.**
 
@@ -67,14 +67,6 @@ persona_routing:
 **`r21` is the favicon deploy — an out-of-band asset change, not a milestone.** **The favicon was regenerated on `#111827` with a violet mark (matching the official logo's purple). It was deployed separately from `M2` because it is an asset change, and asset changes may ship out-of-band.** **The ladder shifts one tag again: `M2.5` is `r22`, `M3` is `r23`, and every milestone after is one tag later than the v1.5 draft.**
 
 **`r23` is the shadow fix and engaging content — not a milestone.** **The M2.5 opacity repair (r22) was necessary but not sufficient: the cards still looked flat because `shadow-[var(--shadow)]` never rendered. Tailwind cannot decompose `var()` inside arbitrary values for shadow utilities — same class of silent failure, different code path.** **The fix is `shadow-ds-shadow` in `card.tsx` and `TutorFAB.tsx`.** **The founder also asked for engaging content on `/programmes`: card facts, badges, icons, heading change, "Start now" button.** **The ladder shifts one tag again: `M3` is `r24`, and every milestone after is one tag later than the v1.6 draft.**
-
-**`/programmes` is approved.** **The founder said "this is all good" — the M2.5 opacity repair (r22) and the r23 shadow fix + engaging content are accepted.**
-
-**The FDE syllabus UX is un-deferred.** **The founder wants the FDE syllabus page redesigned: a proper layout that explains the program outline, each lesson with a short description and expand/collapse, strands with expand/collapse, engaging UI/UX. Reference: Udemy course page layout. FDE goes live by 10th Nov (confirmed — this month, 4 days away). Tight deadline.** **The founder will describe the Udemy layout; the lane will also look at Udemy online.** **This is out-of-band work, like r21 (favicon) and r23 (engaging content).**
-
-**All 4 FDE syllabus decisions approved and relayed to the Frontend Lane for implementation.** **(1) API is source of truth — no API changes. Descriptions in frontend content file keyed by chapter ID, gated by approval flag, same pattern as `programme-ai-governance.ts`. (2) Sidebar button says "Enrolment opens at launch" linking to `/programmes/fde/enrol`. (3) 32 lesson descriptions approved, 4 revised from canon segment details. (4) Sidebar price yes, ₹15,000.** **Key finding: `fde-syllabus.ts` is one line — the syllabus structure comes from the API, not from static data.** **The lane is implementing now. Deadline 10th Nov.**
-
-**The FDE syllabus page is implemented as commit `712f239` on the lane's branch. All checks pass.** **Strands, units, lessons with expand/collapse, capstone card, sticky sidebar with price/level/duration/structure/prerequisites/method. All 36 lesson descriptions approved and in `src/content/fde-syllabus-content.ts`.** **Open items: chapter ID format unverified (if wrong, no descriptions show), PR #32 title/description stale, "What you will learn" copy not separately confirmed, lede changed.** **r24 to be built from the lane's branch.**
 
 **The order is not arbitrary.** **M1 before M2 because a restyle judged in a broken frame judges the frame.** **M2 before M3 because colour is reversible in one file and geometry is not.** **M3 before M4 because the reference screen should be built on the scale, not then re-scaled.** **M7 last because dark is the easiest thing to get wrong and the cheapest to defer.**
 
@@ -205,7 +197,6 @@ persona_routing:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.9 | 2026-11-06 | **`/programmes` is approved.** **The founder said "this is all good" — M2.5 (r22) and r23 (shadow fix + engaging content) are accepted.** **The FDE syllabus UX is un-deferred. The founder wants the FDE syllabus page redesigned: proper layout explaining the program outline, lessons with descriptions and expand/collapse, strands with expand/collapse, engaging UI/UX. Reference: Udemy course pages. FDE goes live by 10th Nov (date needs clarification).** | masterpod (Strategy & Capital) |
 | v1.8 | 2026-11-05 | **`r23` is the shadow fix and engaging content — not a milestone.** **The M2.5 opacity repair was necessary but not sufficient: `shadow-[var(--shadow)]` never rendered. Same class of silent failure, different code path. Fix: `shadow-ds-shadow` in `card.tsx` and `TutorFAB.tsx`.** **Engaging content added to `/programmes`: card facts, badges, icons, heading change, "Start now" button.** **The ladder shifts one tag again: `M3` = `r24`, `M4` = `r25`, `M5` = `r26`, `M6` = `r27`, `M7` = `r28`.** | masterpod (Strategy & Capital) |
 | v1.7 | 2026-11-05 | **`r22` is deployed as `M2.5` — opacity modifiers repaired.** **495 occurrences across 98 distinct tokens (not 443 — the earlier figure came from a narrower name list). 14 channel partners added, guard script wired as `npm run check:tokens`. 97 of 98 tokens now have a rule. `after.css` is +15.6% vs before.** **One residual: `bg-surface/92` in `AppShell.tsx:128` — Tailwind's opacity scale has no 92. Pre-existing, not introduced by M2.5.** **No `.tsx` changed. Hex grep: 0.** | masterpod (Strategy & Capital) |
 | v1.6 | 2026-11-05 | **`r21` is the favicon deploy — an out-of-band asset change, not a milestone.** **The favicon was regenerated on `#111827` with a violet mark (matching the official logo's purple). Deployed separately from `M2` because asset changes may ship out-of-band.** **The ladder shifts one tag again: `M2.5` = `r22`, `M3` = `r23`, `M4` = `r24`, `M5` = `r25`, `M6` = `r26`, `M7` = `r27`.** | masterpod (Strategy & Capital) |
