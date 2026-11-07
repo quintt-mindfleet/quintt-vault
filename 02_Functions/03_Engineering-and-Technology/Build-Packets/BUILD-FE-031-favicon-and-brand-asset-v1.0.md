@@ -3,7 +3,7 @@ title: "BUILD-FE-031 — The favicon, and the brand asset it is derived from"
 type: build-packet
 doc_kind: build
 status: active
-version: v1.4
+version: v1.5
 date: 2026-11-05
 owner: Engineering
 agent_scope: internal-exclude
@@ -270,10 +270,15 @@ docker run --rm --entrypoint sh local/academy-frontend:<tag> -c \
 
 **`__root.tsx` does not reference `favicon-16x16.png`.** **The only references were in `BUILD-FE-031-results.md`, which is documentation. `__root.tsx` is unchanged.**
 
+**Deployed as `r21`.** **The favicon is live on `learn.quintt.co.in` — violet mark on `#111827`. All six assets serve `200`. No broken links.**
+
+**16px trade-off.** **Violet is darker than gold, so the shadowed ribbons sit closer to the navy ground and look murkier at 16px. Gold was crisper. At 512px violet matches the official logo's purple — which is the point of the change. The founder should look at the favicon in a browser tab to judge whether the murkiness is acceptable.**
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.5 | 2026-11-05 | **Deployed as `r21`.** **The favicon is live — violet mark on `#111827`. All six assets serve `200`. No broken links.** **16px trade-off: violet is darker than gold, so the shadowed ribbons look murkier at 16px. Gold was crisper. At 512px violet matches the official logo's purple — which is the point.** | masterpod (Strategy & Capital) |
 | v1.4 | 2026-11-05 | **Favicon regenerated on `#111827` and the mark is violet, not gold.** **BUILD-FE-031 v1.0 said "gold on the logo and wordmark is the one place gold is permitted" — but the official logo (`logo-source.png`) has a purple mark. The favicon should match the official logo. A gold favicon in the browser tab signals "credential," which is wrong for an identity mark.** **Also corrects: the old icon was not centred (mark sat 68px above centre on the 512 canvas); `__root.tsx` does not reference `favicon-16x16.png` (only documentation did); `brand/logo-source.jpg` is deleted.** | masterpod (Strategy & Capital) |
 | v1.3 | 2026-11-05 | **Corrects the build-output check: the path is `/app/dist/client/`, not `/app/build/client/`** — the build output is `dist/`, and this app is SSR-rendered, so there is no static `index.html` to grep. **The favicon files are confirmed by `ls` inside the image and by `curl` against the served document, the same way the font proof works.** The wrong path would have printed nothing and read as \"the files did not reach the image\" when they did. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-05 | **Corrects the previous review's central claim: `#2B2E33` is the current `--ink`, not an invented colour** — the lane derived the ground from the palette as it actually exists and was right to. **The reviewer had not grepped the token file and reasoned from the design target as though it were the present — absence inferred from not having looked, the same error as reading `(no output)` as `key absent`.** The correction survives on a better ground: **`#2B2E33` is the outgoing ink, so the icon must be regenerated in the same wave as `r19`, or the product spends a week with an icon a shade darker than its own interface.** | masterpod (Strategy & Capital) |
