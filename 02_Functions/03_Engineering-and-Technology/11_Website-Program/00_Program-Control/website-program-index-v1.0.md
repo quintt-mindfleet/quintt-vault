@@ -31,28 +31,39 @@ Read in this order. Each document is authoritative within its own scope and defe
 | 15 | Legal and Compliance Requirements | Document set, DPDP mapping, publication process | Legal, Founder |
 | 16 | Technical, SEO and Discovery | Stack, performance, structured data, crawl files, measurement | Frontend, DevOps |
 | 17 | Build Backlog and Acceptance Criteria | Epics, tickets, launch gate, sequence | Delivery |
+| 18 | **Archetype and Component Specifications** | Six archetypes, weight scale, six slots, component inventory, per-page stacks | Design, frontend |
+| 19 | **Media and Screenshot Asset Specification** | Asset folders, naming, manifest, PII rules, shot list | Founder, frontend |
 
 ## Strategy layer (issued earlier)
 
 | # | Document | Status |
 |---|---|---|
 | 00 | Program Lead and Conflict Register | v0.1 — partly superseded by doc 10 |
-| 01 | Corporate Brand Strategy | v0.1 — v0.2 needed (names, ranking, FDE, revenue story) |
-| 02 | Corporate Narrative and Messaging | v0.1 — vocabulary still current |
-| 03 | Brand Architecture and Service Positioning | v0.1 — partly superseded by doc 10 §B |
+| 01 | Corporate Brand Strategy | v0.1 · **locked** |
+| 02 | Corporate Narrative and Messaging | v0.2 · **locked** — terminology amended (D-TERM-01) |
+| 03 | Brand Architecture and Service Positioning | v0.2 · **locked** — terminology amended |
+| 04 | **Visual Identity and Art Direction** | v0.1 · draft — settles O-03; radii and mono pending a rendered comparison |
 
 ## Blockers — status as of 7 Nov
 
 | ID | Item | Status |
 |---|---|---|
-| **O-01** | Registered office address | **Supplied — needs MCA verification** (pin 600041 = Chennai district; string says Kanchipuram) |
-| **O-02** | Named grievance officer | **Partly** — "Karthick, Legal Officer" · full name + consent outstanding |
-| **O-03** | **Visual register ratification** | **OPEN — the one item now blocking design** |
+| **O-01** | Registered office address | **Resolved** — Perungudi, Chennai 600041 |
+| **O-02** | Grievance officer | **Resolved** — Karthick Saravanan, Legal Officer |
+| **O-03** | **Visual register ratification** | **Resolved** — S-67 white base + `--inverse` punctuation. Radii and mono await a rendered comparison |
 | **O-05** | Analytics tool | **Resolved** — Umami, self-hosted on AWS |
 | **O-08** | Website Supabase project | **Resolved** — `Quintt-website` / `zhjwxamqeypgtvbvwcpd` / `ap-south-1` / clean |
-| **O-09** | Refund policy decisions | **Open** — needs ratification, see L4 §9 |
+| **O-09** | Refund policy decisions | **Resolved** — ratified; pro-rata unit with counsel until ~22 Nov |
 
-Only **O-03** now blocks every screen, and **O-09** blocks one legal page.
+No design blocker remains. Two sub-items are open inside O-03 and both need a rendered comparison rather than more discussion.
+
+## Design layer
+
+| Document | Scope |
+|---|---|
+| `01_Strategy/visual-identity-and-art-direction-v0.1` | Register, tokens, type, grid, motif, motion, banned devices |
+| `02_Requirements/website-archetype-and-component-specs-v1.0` | 21 routes → 6 archetypes, weight scale, stacks, 11 components |
+| `02_Requirements/website-media-asset-spec-v1.0` | Screenshot folders, manifest, PII rules — **read §2 and §6 before capturing** |
 
 ## Legal pack issued
 
