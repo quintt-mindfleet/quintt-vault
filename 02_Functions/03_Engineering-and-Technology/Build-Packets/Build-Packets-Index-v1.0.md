@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.106
+version: v1.99
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
