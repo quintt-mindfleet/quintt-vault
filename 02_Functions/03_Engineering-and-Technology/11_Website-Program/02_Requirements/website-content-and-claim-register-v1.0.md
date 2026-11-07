@@ -54,6 +54,7 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | C20 | Quintuple runs on AWS in `ap-south-1` (Mumbai) | Security | `AWS-Activate` doc; hosting decision | 2026-11-07 | AG | **LIVE** *(true once site is deployed to AWS — P0-19)* |
 | C21 | Marketing data and product data are deliberately separated; the site database never touches learner records | Security, Privacy | D-DATA-01 | 2026-11-07 | AG | **LIVE** *(true once the new project is live)* |
 | C22 | The 13-function governed model | About | `personas.csv` | 2026-11-07 | AG | **LIVE as architecture only — never as counts (D-PROD-07)** |
+| C23 | Withdrawal within 15 days of payment, running through cohort start; pro-rata against undelivered sessions after | Academy/Programme, Refunds | L4 v0.2 §3–§4 (ratified 2026-11-07) | 2026-11-07 | AG | **LIVE** |
 
 ## 2. Blocked claims
 
@@ -69,6 +70,8 @@ Status: **LIVE** = publishable · **BLOCKED** = cannot publish until satisfied �
 | B8 | ₹ amounts, margins, COGS, ROI | Firewall §2 (Register A) | — (permanently blocked publicly) |
 | B9 | DPDP penalty figures (₹ crore) | Firewall §2 | — (permanently blocked) |
 | B10 | Distributor OS customer name | NDA | Written consent |
+| B11 | "The rubric is published before the cohort starts" | Asserted in the v2 reference; no record of publication | Founder confirmation that it is published, and where |
+| B12 | "Most engineers carrying the forward-deployed title have done two of those five modules' worth of work" | A market assertion about candidates; no survey behind it | Either a first-hand hiring record, or rewrite as an explicitly attributed opinion |
 
 ## 3. Retired claims — must never appear
 

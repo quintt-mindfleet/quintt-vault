@@ -33,6 +33,7 @@ Read in this order. Each document is authoritative within its own scope and defe
 | 17 | Build Backlog and Acceptance Criteria | Epics, tickets, launch gate, sequence | Delivery |
 | 18 | **Archetype and Component Specifications** | Six archetypes, weight scale, six slots, component inventory, per-page stacks | Design, frontend |
 | 19 | **Media and Screenshot Asset Specification** | Asset folders, naming, manifest, PII rules, shot list | Founder, frontend |
+| 20 | **Copy Standard — HV-1 Conformance** | How copy is written: R1–R7, asymmetry, banned syntax, CI grep list | Copy, design |
 
 ## Strategy layer (issued earlier)
 
@@ -64,6 +65,12 @@ No design blocker remains. Two sub-items are open inside O-03 and both need a re
 | `01_Strategy/visual-identity-and-art-direction-v0.1` | Register, tokens, type, grid, motif, motion, banned devices |
 | `02_Requirements/website-archetype-and-component-specs-v1.0` | 21 routes → 6 archetypes, weight scale, stacks, 11 components |
 | `02_Requirements/website-media-asset-spec-v1.0` | Screenshot folders, manifest, PII rules — **read §2 and §6 before capturing** |
+| `02_Requirements/website-copy-standard-hv1-conformance-v1.0` | HV-1 applied to the site; asymmetry as a design rule |
+
+## Build handoff
+
+**`BUILD-FE-033`** (`Build-Packets/`) is the single document the development account consumes. It carries the tokens, all 13 components, the archetype weight system, the build order, the media contract, the copy gates and the acceptance list. Nothing outside it is required to start.
+
 
 ## Legal pack issued
 

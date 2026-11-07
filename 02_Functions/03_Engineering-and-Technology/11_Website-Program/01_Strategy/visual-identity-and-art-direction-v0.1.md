@@ -175,9 +175,13 @@ Rule: if a proof block has no real capture, the block is removed and the spec pa
 
 | Surface | Register |
 |---|---|
-| Marketing site (`www.quintt.co.in`) | This document |
-| Academy product (`learn.quintt.co.in`) | Shares tokens and type; denser rhythm; may carry a persistent dark mode. Governed by `05_Design/Design-System.md` when next revised |
+| Marketing site (`www.quintt.co.in`) | **This document** |
+| Academy product (`learn.quintt.co.in`) | **Governed by [[Design-Direction-Academy-Daylight-and-Phosphor-v1.0]]** (Founder, 5 Nov 2026). Two themes, Daylight first; violet action `#862fe7`, lime advance `#7fee64`, gold credential; Bricolage Grotesque display, Hanken Grotesk UI, IBM Plex Mono for governed facts |
 | Legal pages | This document, minimum expression |
+
+**The palette divergence is deliberate and recorded.** The product runs violet/lime/gold because it is an application where work happens; the site runs a single governed teal because it is where an institution decides whether to trust us. What the two surfaces **must** share is Hanken Grotesk, IBM Plex Mono as the evidence register, and the hairline geometry.
+
+**The risk, stated plainly:** a visitor crossing from the site to the platform sees a different palette. That is acceptable while the site sells and the product is trialled behind a login. It stops being acceptable when a marketing CTA lands a visitor directly inside the application. Revisit at that point — decision D-VIS-04.
 
 ---
 
@@ -185,9 +189,11 @@ Rule: if a proof block has no real capture, the block is removed and the spec pa
 
 | Item | State |
 |---|---|
-| Base register (O-03) | **Settled** — S-67 white |
-| Palette, type, grid | Settled |
-| **Radii (2/3/0)** | **Proposed — requires a rendered comparison** |
-| Mono as evidence register | Proposed |
-| No photography | Proposed |
-| Motion budget | Settled (within E1-06) |
+| Base register (O-03) | **Settled** — S-67 white; `Brand-Color-System-v2.0` superseded |
+| Palette, type, grid | **Settled** |
+| Radii (2 / 3 / 0) | **Settled 7 Nov 2026** — near-square is the engineered register; 8px+ rejected as reversion to consumer SaaS |
+| Mono as evidence register | **Settled 7 Nov 2026** — corroborated: the Academy product direction already retains IBM Plex Mono "for governed facts" |
+| No photography | **Settled 7 Nov 2026** |
+| Motion budget | **Settled** (within E1-06) — reveal only, ~6KB |
+
+Nothing in this document is open. Amendments go to a new version.
