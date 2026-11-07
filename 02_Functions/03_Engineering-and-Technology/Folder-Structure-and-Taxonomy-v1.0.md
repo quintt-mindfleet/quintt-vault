@@ -2,7 +2,7 @@
 title: "Engineering & Technology — Folder Structure and Taxonomy"
 type: function-guide
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -79,10 +79,18 @@ Every file lives in exactly one folder. No files at the root level except this g
 │   └── Quintuple official website releases — visual system, narrative,
 │       release state. Historical record of the company website.
 │
-└── 10_Runbooks/
-    └── Operational runbooks — step-by-step procedures for operations,
-        incident response, and recovery.
+├── 10_Runbooks/
+│   └── Operational runbooks — step-by-step procedures for operations,
+│       incident response, and recovery.
+│
+└── 11_Website-Program/
+    ├── 00_Program-Control/  Decision register, programme index, ratification
+    ├── 01_Strategy/         Brand, narrative, architecture, art direction
+    ├── 02_Requirements/     Page specs, claims, funnel, SEO, archetypes, copy
+    └── 03_Legal/            Legal instruments (drafts until counsel executes)
 ```
+
+**`11_Website-Program/` is distinct from `09_Website-Releases/`.** Releases record what shipped and when; the Website Program holds the forward-looking programme material — strategy, requirements, design system and legal instruments — for the rebuild of `www.quintt.co.in`. Declared 7 Nov 2026 on Founder approval.
 
 ---
 
@@ -211,3 +219,12 @@ Example: `ADR-ENG-002-AWS-Demo-Hosting-v1.0.md`
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
 | v1.0 | 2026-11-07 | Initial folder structure and taxonomy. 11 folders mapped to 7 sub-domains. Document type rules, naming convention, and organizational rules defined. Based on enterprise research (SOC 2, OWASP, 12-Factor, Microsoft/AWS/Google engineering practices) and aligned with the Engineering & Technology Blueprint §3A. | masterpod (Strategy & Capital) |
+
+---
+
+## Change log
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | — | Initial issue |
+| v1.1 | 2026-11-07 | Declares `11_Website-Program/` under `03_Engineering-and-Technology/`, with its four sub-folders and the distinction from `09_Website-Releases/`. Founder approved 7 Nov 2026. |

@@ -1,7 +1,7 @@
 ---
 title: Human-Voice Content Standard (HV-1)
 type: framework
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-08-11
 owner: cmopod
@@ -10,7 +10,7 @@ access: full-read-all-team
 priority: P0
 persona_routing: [masterpod, cmopod]
 agent_scope: internal-exclude
-ratification_gate: FOUNDER-TIER3-PENDING
+ratification_gate: RATIFIED-2026-11-07
 related:
   - "[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]] (R50 — cross-linked, not superseded)"
   - "[[Business-Sales-and-GTM-Blueprint-v1.0]]"
@@ -26,7 +26,8 @@ tags: [content-standard, human-voice, cmopod, masterpod, p0]
 ---
 
 # Human-Voice Content Standard (HV-1)
-**Version v0.1 (draft) — for Founder ratification**
+**Version v0.1 — RATIFIED by Founder, 7 November 2026**
+**Binding on all website copy via D-COPY-01.**
 **Owner: cmopod | Primary author: Chief Product Architect (AI) | ratifier: Founder**
 **Scope:** Official external corporate communications and founder/executive voice content.
 **Related:** `[[Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1]]`, `[[Business-Sales-and-GTM-Blueprint-v1.0]]`, `[[Human-Voice-Standard-Research-Briefing-2026-08-11]]`
@@ -176,3 +177,4 @@ So HV-1 is built on **verifiability, not disclosure**: named authors, sourced cl
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v0.1 | 2026-08-11 | Initial draft. Established seven requirements (R1–R7), required-signal list, editing-pass protocol, disclosure posture, and non-negotiables, sourced from the research briefing. | Chief Product Architect (AI) |
+| — | 2026-11-07 | **Status corrected to `locked`.** The Founder confirmed this standard is approved, not a draft; the vault record was stale. Binding on the website programme under D-COPY-01. | Founder |

@@ -87,4 +87,4 @@ These are not branding defects. They are exposure. A brand cannot cite a source 
 
 This programme introduces **`11_Website-Program/`**, which is not yet declared in that guide. The new folder is required because the existing `09_Website-Releases/` is defined as the *historical record of releases*, whereas these documents are forward-looking programme material (strategy, requirements, legal drafts).
 
-**Action required:** Founder ratifies an addition to `Folder-Structure-and-Taxonomy-v1.0.md` declaring `11_Website-Program/`, and the guide's version increments. Not performed here, because the guide is Founder-owned doctrine and this agent does not author doctrine.
+**Resolved 7 November 2026.** The Founder approved the addition; `Folder-Structure-and-Taxonomy-v1.0.md` is now v1.1 and declares `11_Website-Program/` with its four sub-folders, plus the distinction from `09_Website-Releases/`.

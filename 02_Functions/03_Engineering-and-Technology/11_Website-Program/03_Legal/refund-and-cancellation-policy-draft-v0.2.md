@@ -138,3 +138,19 @@ Nothing in this section overrides your statutory rights, including where a servi
 3. §5 responds to the argument that a policy with no supplier-cancellation remedy is unfair.
 4. The refund mailbox (`legal@quintt.co.in`) must be actively monitored — an unmonitored refund address is itself a compliance failure.
 5. If the pro-rata unit changes to elapsed time, §4, the worked example and §9(5) all change together.
+
+---
+
+## 11. Publication rule — pro-rata (Founder instruction, 7 Nov 2026)
+
+**The published policy must not state a pro-rata formula, a unit, or a turnaround time.**
+
+Refunds after cohort start are reviewed manually by the Legal team, which determines the pro-rata amount on review and provides it to the learner. The Founder's instruction is that this is a manual legal process and its timing is therefore **not to be promised on the website**.
+
+| | |
+|---|---|
+| **May be published** | "After the cohort starts, refunds are pro-rata against sessions not yet delivered. Your request is reviewed by the Legal team." |
+| **Must not be published** | Any per-session formula · any fixed review period ("within 15 days") · any worked example · any statement that a refund is automatic |
+| **Internal only** | §4's worked example and the scheduled-session unit are retained as the Legal team's working basis, not as a public commitment |
+
+§4, §9 items 5–8 and the worked example are therefore **internal drafting aids**. When counsel executes this instrument, the published version carries §11's permitted wording and nothing more specific.
