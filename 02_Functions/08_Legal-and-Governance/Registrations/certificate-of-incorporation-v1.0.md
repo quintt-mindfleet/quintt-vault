@@ -37,17 +37,17 @@ tags: [registry, legal-registration, incorporation, mca, cin, statutory]
 
 ## Registration Summary
 
-| Field | Value |
-|---|---|
-| Legal entity (as printed) | Quintuple Technology Private Limited |
-| CIN | U62011TN2025PTC184587 |
-| Date of incorporation | 17-Sep-2025 |
-| Issuing authority | MCA / ROC Manesar (CRC Manesar) |
-| PAN (per certificate) | AABCQ1684L |
-| TAN (per certificate) | CHEQ03833E |
-| Registered office | 4/608 V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram-600041, Tamil Nadu |
-| Instrument type | Certificate of Incorporation |
-| Status | In force (statutory record) |
+| Field                     | Value                                                                                                    |
+| ------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Legal entity (as printed) | Quintuple Technology Private Limited                                                                     |
+| CIN                       | U62011TN2025PTC184587                                                                                    |
+| Date of incorporation     | 17-Sep-2025                                                                                              |
+| Issuing authority         | MCA / ROC Manesar (CRC Manesar)                                                                          |
+| PAN (per certificate)     | AABCQ1684L                                                                                               |
+| TAN (per certificate)     | CHEQ03833E                                                                                               |
+| Registered office         | 4/608 V.O.C. Street, Ground Floor, Neelankarai, Chennai City Corporation, Kanchipuram-600041, Tamil Nadu |
+| Instrument type           | Certificate of Incorporation                                                                             |
+| Status                    | In force (statutory record)                                                                              |
 
 ## Attributes
 
@@ -68,3 +68,4 @@ SHA-256 of source: `29609949ad1802b28e73cb79a720c47e669f26c9c49a70c0b6fde326bb60
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Created — ingested from user-uploaded Certificate of Incorporation (statutory identity master record). |
+| v1.0 | 2026-11-07 | Formatting only — markdown table column alignment; no content change. |

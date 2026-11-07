@@ -32,14 +32,14 @@ tags: [registry, legal-registration, pan, income-tax, statutory]
 
 ## Registration Summary
 
-| Field | Value |
-|---|---|
+| Field                     | Value                                |
+| ------------------------- | ------------------------------------ |
 | Legal entity (as printed) | Quintuple Technology Private Limited |
-| PAN | AABCQ1684L |
-| Date of issuance | 17-Sep-2025 |
-| Issuing authority | Income Tax Department |
-| Instrument type | PAN Card |
-| Status | In force |
+| PAN                       | AABCQ1684L                           |
+| Date of issuance          | 17-Sep-2025                          |
+| Issuing authority         | Income Tax Department                |
+| Instrument type           | PAN Card                             |
+| Status                    | In force                             |
 
 ## Attributes
 
@@ -52,3 +52,4 @@ tags: [registry, legal-registration, pan, income-tax, statutory]
 | Version | Date | Note |
 |---|---|---|
 | v1.0 | 2026-09-17 | Created — ingested from user-uploaded PAN card. |
+| v1.0 | 2026-11-07 | Formatting only — markdown table column alignment; no content change. |
