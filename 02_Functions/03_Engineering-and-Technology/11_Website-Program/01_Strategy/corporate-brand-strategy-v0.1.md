@@ -1,7 +1,7 @@
 ---
 title: "Corporate Brand Strategy"
 type: framework
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)

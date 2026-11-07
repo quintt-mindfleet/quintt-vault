@@ -1,7 +1,7 @@
 ---
 title: "Website Technical, SEO and Discovery Requirements"
 type: system-document
-status: draft
+status: living
 version: v1.0
 last_updated: 2026-11-07
 owner: Anand Ganesan (Founder & MD)
