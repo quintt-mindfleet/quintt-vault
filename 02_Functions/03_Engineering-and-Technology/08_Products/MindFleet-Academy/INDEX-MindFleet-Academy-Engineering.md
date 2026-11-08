@@ -84,6 +84,10 @@ tags: [mindfleet-academy, product-index, engineering, index]
 | ADR-P004 | Repository topology | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P004-Repo-Topology-v1.0.md` |
 | ADR-P005 | Assessment integrity model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md` |
 | ADR-P006 | OpenAPI-first contracts | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md` |
+| ADR-P007 | Indic-Speak as Voice Tutor TTS Model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md` |
+| ADR-P008 | Scheduled Premium Mentor Model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P008-Scheduled-Premium-Mentor-v1.1.md` |
+| ADR-P009 | GPU Sizing and Scaling Strategy | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P009-GPU-Sizing-and-Scaling-v1.1.md` |
+| ADR-P010 | Lesson Voiceover Model | → `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md` |
 
 ### 04_Build-Guides
 
@@ -137,3 +141,4 @@ tags: [mindfleet-academy, product-index, engineering, index]
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
 | v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/03_MindFleet-Academy-Platform/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |
+| v1.1 | 2026-11-07 | Added ADR-P007 (TTS model), P008 (Scheduled Premium Mentor v1.1), P009 (GPU Sizing v1.1), P010 (Lesson Voiceover). Added marketing content link. | masterpod (Strategy & Capital) |
