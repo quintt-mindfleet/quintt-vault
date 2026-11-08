@@ -2,8 +2,8 @@
 title: "MindFleet Academy Platform — PMO & Master Index"
 type: vertical-kb
 status: living
-version: v1.5
-last_updated: 2026-11-07
+version: v1.2
+last_updated: 2026-11-06
 owner: Anand Ganesan (Founder & MD)
 decision_maker: "Founder (AG) — sole approver"
 classification: Internal — Authoritative
@@ -122,9 +122,6 @@ decisions or specification content (not placeholders), (3) a `locked` or `living
 | M39 | INC-001 Admin Student Provisioning HTTP 500 | PMO | open | [[INC-001-admin-students-500]] |
 | M40 | Production Release & Observability Baseline | PMO | living | [[Production-Release-and-Observability-Baseline-v1.0]] |
 | M41 | **FULL-STACK AUDIT 2026-11-06** (all 5 repos, live deployment verification) | **code repo (external to vault)** — `In-house/MindFleet Academy/academy-platform/FULL-STACK-AUDIT-2026-11-06.md` | living (evidence artifact) | Not a vault file — referenced by repo path. Reconciles all 5 repos against the Aug 12 register baseline. Key findings: frontend materially beyond "13/24 screens," migration chain through 0102+, Fly.io decommissioned/EC2 active, public.offers still missing, enrollment status mismatch still open, AP-053/TU-E8 not proven complete, OpenAPI CI lane still not wired. Drives Execution Register v1.29 updates. |
-| M42 | **DEEP AUDIT 2026-11-06** (repo-by-repo, exhaustive enumeration) | **code repo (external to vault)** — `In-house/MindFleet Academy/academy-platform/DEEP-AUDIT-2026-11-06.md` | living (evidence artifact) | Not a vault file — referenced by repo path. Exhaustive audit with exact counts: 465 commits, 1,659 files, 47 frontend routes, 101 API endpoints, 105 migrations, 42 tables, 91/91 frontend tests passing. Confirms public.offers still missing, TU-E8 still failing, DPA gate not proven. Confirms build packets accurately capture work but PMO registers were never updated. Drives Execution Register v1.30 updates. Also copied into vault PMO folder for preservation. |
-| M43 | **ENTERPRISE PRODUCTION READINESS PLAN v1.0** | `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/Enterprise-Production-Readiness-Plan-v1.0.md` | living (plan) | 87 tasks across 13 enterprise areas. Covers SOC 2, OWASP ASVS, 12-Factor App, GDPR/DPDP, ISO 42001, NIST AI RMF. Four-phase roadmap (32 weeks). Current state assessment maps every enterprise area to exact code state. Priority 1 = Foundation (secrets, SAST, MFA, backup, structured logs, SLOs). Priority 2 = Reliability (circuit breakers, load testing, OpenTelemetry, CI/CD automation, e2e tests). Priority 3 = Compliance (GDPR, DPDP, DPA, PCI scope, RAGAS fix, prompt-injection defense). Priority 4 = AI Governance + Handover (model versioning, cost quotas, bias testing, PRR, runbooks, trust center). |
-| M44 | **AWS ACTIVATE CREDIT + SUPABASE MIGRATION v1.0** | `02_Functions/03_Engineering-and-Technology/AWS-Activate-Credit-and-Supabase-Migration-v1.0.md` | living (ADR) | Company-wide AWS infrastructure, not vertical-specific. AWS Activate credit: $1,000, ID 10070096768, valid 2026-11-01 through 2028-12-01. Account 486208158119. Already consuming ~$0.89/mo. 200+ applicable services mapped to platform needs. Supabase migration approved — 5-phase plan: DB (Wk 1-2), storage (Wk 3), auth (Wk 4-5), observability (Wk 6), cache (Wk 7). Accelerates 18 of 87 enterprise readiness tasks. ADR-ENG-002 updated to v1.5. Benefits: single-cloud commitment, enterprise procurement readiness, full infrastructure control, AI cost optimization (Bedrock), DR capabilities, compliance alignment. |
 
 ## §5 — Forward-Ref / Not Yet Authored
 
@@ -162,36 +159,19 @@ readiness gaps are visible from this index without a second lookup:
 6. **RLS-helper spec/DB mismatch (SPEC-DM-001 §4.2)** — 2026-11-06 audit could not verify
    (no DB access). **PROPOSAL-flagged** on [[PMO-academy-platform-v1.0]] PL-E8-S6 — no direct
    spec edit. Still open.
-7. **`public.offers` table missing from migrations** — 2026-11-06 deep audit confirms still open.
-   `academy-api/src/routes/offers.ts` queries `FROM public.offers`. Frontend calls `apiClient.getOffers()`.
-   No migration creates it. Highest-priority platform gap. 105 migration files checked, zero create offers.
-8. **Enrollment status mismatch (TS union vs DB check constraint)** — 2026-11-06 deep audit confirms
+7. **`public.offers` table missing from migrations** — 2026-11-06 audit confirms still open.
+   Highest-priority platform gap. Not found in any migration file. Likely production blocker
+   for catalogue if the code depends on it.
+8. **Enrollment status mismatch (TS union vs DB check constraint)** — 2026-11-06 audit confirms
    still open. Code drift persists between `EnrollmentRepository` TS union and DB check 0022.
-9. **INC-001 (`POST /v1/admin/students` 500)** — 2026-11-06 deep audit: unverified. Needs admin
+9. **INC-001 (`POST /v1/admin/students` 500)** — 2026-11-06 audit: unverified. Needs admin
    context to test. Still open.
-10. **TU-E8 (RAGAS quality gate)** — 2026-11-06 deep audit: still failing. v3 report: 32 total,
-    30 answered, 1 abstained, 1 insufficient, 3 passed / 28 failed. faithfulness 0.971 ✅,
-    contextRecall 0.872 ✅, contextPrecision 0.656 ❌ (0.80), answerRelevancy 0.831 ❌ (0.85).
-    Still waivered, NOT passing.
-11. **OpenAPI CI lane** — 2026-11-06 deep audit: still not wired. Schema generation behind code.
-12. **Frontend screen-level tracking unit** — 2026-11-06 deep audit: exact count is **47 route files**.
-    Route groups: auth, learning, settings, credentials, faculty (escalation/review — review is placeholder),
-    admin (overview/analytics/students/capacity/coupons/orgs), public. The "13/24 screens" count is
-    definitively stale. See Execution Register v1.30 §0.
-13. **API/Tutor test execution blocked** — pnpm gate (`ERR_PNPM_IGNORED_BUILDS`). Needs `pnpm approve-builds`
-    before Vitest can run. No valid pass/fail count for API (101 endpoints) or tutor. Frontend: 91/91 passing.
-14. **FDE programme integration partially built but not registered** — Migration `20261104141849` applied to
-    production (N-373): `enrollments_program_check` and `certificates_program_check` now `('ai_governance','fde')`,
-    `payments.sku` nullable with `('ai_governance','fde','bundle')`, `modules.programme` column added. Frontend:
-    `/programmes`, `/programmes/fde`, `/programmes/fde/enrol` routes committed (`2c2f9c6`, N-386) but undeployed
-    — r11 excluded them (N-397). API: programme constants, scoped access, 402 gate, bundle ledgering.
-    BUILD-CATALOGUE-021 exists as a build packet but is NOT registered in this Master Index. Completion tracker
-    I-04 still marked "NOT STARTED" despite schema + API + frontend being partially done. Needs: update I-04 status,
-    register BUILD-CATALOGUE-021, add FDE epic row to Execution Register.
-15. **Supabase → AWS RDS migration approved but not started** — 2026-11-07. Founder approved migrating the database from
-    Supabase to AWS RDS PostgreSQL. $1,000 AWS Activate credit (ID 10070096768, valid through 2028-12-01) covers infrastructure.
-    5-phase plan: DB (Wk 1-2), storage (Wk 3), auth (Wk 4-5), observability (Wk 6), cache (Wk 7).
-    Accelerates 18 of 87 enterprise readiness tasks. ADR-ENG-002 updated to v1.5. See M44.
+10. **TU-E8 (RAGAS quality gate)** — 2026-11-06 audit: needs latest report verification. Was
+    waivered for launch in August. Still Amber.
+11. **OpenAPI CI lane** — 2026-11-06 audit: still not wired. Schema generation behind code.
+12. **Frontend screen-level tracking unit** — 2026-11-06 audit confirms the "13/24 screens"
+    count is stale. The app is materially more complete. A full route enumeration is needed
+    to establish the true screen count. See Execution Register v1.29 §0.
 
 ---
 
@@ -211,9 +191,6 @@ The platform has entered commercial production. The canonical operational record
 
 | Version | Date | Change | Author |
 |---|---|---|---|---|
-| v1.5 | 2026-11-07 | **AWS ACTIVATE CREDIT + SUPABASE MIGRATION.** §4: registered M44 (AWS Activate Credit + Supabase Migration v1.0) — $1,000 credit, ID 10070096768, valid through 2028-12-01. Supabase migration approved, overturning ADR-ENG-002 v1.0 RDS rejection. 5-phase plan: DB (Wk 1-2), storage (Wk 3), auth (Wk 4-5), observability (Wk 6), cache (Wk 7). Accelerates 18 of 87 enterprise readiness tasks. | Anand Ganesan (Founder & MD) |
-| v1.4 | 2026-11-07 | **ENTERPRISE READINESS PLAN + FDE REGISTRATION.** §4: registered M43 (Enterprise Production Readiness Plan v1.0) — 87 tasks across 13 enterprise areas covering SOC 2, OWASP ASVS, 12-Factor, GDPR/DPDP, ISO 42001, NIST AI RMF. §6: added new open item 14 (FDE programme integration partially built but not registered — migration applied, frontend routes exist, BUILD-CATALOGUE-021 not in Master Index, I-04 completion tracker still NOT STARTED). Execution Register updated. | masterpod (Strategy & Capital) |
-| v1.3 | 2026-11-06 | **2026-11-06 DEEP AUDIT RECONCILIATION.** Register updated against DEEP-AUDIT-2026-11-06.md (M42, deep repo-by-repo audit with exact counts). §4: registered M42 (DEEP-AUDIT-2026-11-06) as external evidence artifact. §6: updated open items with exact deep audit findings — public.offers confirmed (offers.ts queries FROM public.offers, 105 migrations checked, zero create it), TU-E8 confirmed still failing (v3: 3 passed/28 failed/1 insufficient), frontend screen count set to 47 route files, API/tutor test execution blocked by pnpm gate (new item 13). Execution Register bumped to v1.30. | masterpod (Strategy & Capital) |
 | v1.2 | 2026-11-06 | **2026-11-06 AUDIT RECONCILIATION.** Register updated against FULL-STACK-AUDIT-2026-11-06.md (M41, new audit across all 5 repos). §4: registered M41 (FULL-STACK-AUDIT-2026-11-06) as external evidence artifact. §6: updated all open items with 2026-11-06 audit findings — ADR P-001 marked resolved (was open), per-repo PMO staleness flagged again (was "reconciled" in Aug — now materially stale again), public.offers confirmed still missing (new item 7), enrollment status mismatch confirmed still open (new item 8), INC-001 unverified (new item 9), TU-E8 needs latest report (new item 10), OpenAPI CI lane still not wired (new item 11), frontend screen count stale (new item 12). §7: updated production reconciliation — Fly.io → EC2 confirmed, deployed SHAs recorded. Execution Register bumped to v1.29. | masterpod (Strategy & Capital) |
 | v1.1 | 2026-08-12 | Reconciliation event (2026-08-12): registered FULL-STACK-AUDIT-2026-08-12.md as M37 (external-to-vault evidence artifact, referenced by repo path not wikilink). §6 updated: item 2 marks the 5-PMO staleness RESOLVED (all reconciled this date, audit-cited); item 5 corrects PL-E4 to BUILT (ingest pipeline live, 1253 chunks); new item 6 flags SPEC-DM-001 §4.2 RLS-helper mismatch as PROPOSAL (PL-E8-S6). Execution Register bumped to v1.2. | ctopod (Engineering) |
 | v1.0 | 2026-08-12 | Initial authoring, built on the Edu-OS R01 pattern per AG request. Consolidates Master-KB document index + Spec Registry + 5 PMOs + session recaps into one stage-tracked register. Flags PMO staleness, ADR-P001 deviation, AP-053 gate, PL-E4 gap, and Edu-OS relationship tension as open items. | ctopod (Engineering) |
