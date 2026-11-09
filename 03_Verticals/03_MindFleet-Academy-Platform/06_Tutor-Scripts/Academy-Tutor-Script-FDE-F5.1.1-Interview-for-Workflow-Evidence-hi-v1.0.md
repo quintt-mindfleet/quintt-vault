@@ -26,37 +26,37 @@ created: 2026-10-29
 
 ### शुरुआत — नौ दस्तावेज़, एक विवरण
 
-एक उत्पाद दो सप्ताह से निर्माण के दौरान है, नौ दस्तावेज़ों की strength पर जो कई महीनों में लिखे गए थे। Build पीछे है। कोई business owner को product के core را describe करने के लिए कहता है — specificate न होना, document approve न करना, बस यह कहना कि यह क्या है।
+एक उत्पाद दो सप्ताह से निर्माण के दौरान है, नौ दस्तावेज़ों की strength पर जो कई महीनों में लिखे गए थे। Build पीछे है। कोई business owner को product के core describe करने के लिए कहता है — specificate न होना, document approve न करना, बस यह कहना कि यह क्या है।
 
-विवरण कुछ मिनट लेता है। यह customer, pain, inputs, actions,สิ่งที่ staff देख सकते हैं, और job को नामित करता है जो system exist करता है। यह concrete है, कोई adjective नहीं है, और documents से चौथे बिंदु पर conflict करता है: customer कितना बड़ा है, price क्या है, front-line staff को money देखने की अनुमति है या नहीं, और headline value वास्तव में क्या है।
+विवरण कुछ मिनट लेता है। यह customer, pain, inputs, actions, staff देख सकते हैं, और job को नामित करता है जो system exist करता है। यह concrete है, कोई adjective नहीं है, और documents से चौथे बिंदु पर conflict करता है: customer कितना बड़ा है, price क्या है, front-line staff को money देखने की अनुमति है या नहीं, और headline value वास्तव में क्या है।
 
-यह conflict finding है। नौ दस्तावेज़, capable लोगों ने लिखे, एक दूसरे से disagreement था **अपने आप से** भी और owner से — customer के size, price, staff के financial data access, और value proposition पर। किसी ने noticed नहीं किया, क्योंकिแต่ละ document उस बातचीत के लिए true था जिसने इसे बनाया, और किसी ने work के खिलाफ़ उन्हें compare न किया।
+यह conflict finding है। नौ दस्तावेज़, capable लोगों ने लिखे, एक दूसरे से disagreement था **अपने आप से** भी और owner से — customer के size, price, staff के financial data access, और value proposition पर। किसी ने noticed नहीं किया, क्योंकि document उस बातचीत के लिए true था जिसने इसे बनाया, और किसी ने work के खिलाफ़ उन्हें compare न किया।
 
 दो बातें following हैं, और वे इस chapter को organize करती हैं।
 
-**पहला, disagreement normal है, scandalous नहीं।** Document intent को एक момент पर freeze करते हैं। Business move करता है। January में लिखा spec January business beschreibt, और October में पढ़ा जाता है और यह जानते बिना कि यह January है, यह fiction का instrument बन जाता है जो हर कोई consult करता है और कोई belief नहीं करता।
+**पहला, disagreement normal है, scandalous नहीं।** Document intent को एक पर freeze करते हैं। Business move करता है। January में लिखा spec January business beschreibt, और October में पढ़ा जाता है और यह जानते बिना कि यह January है, यह fiction का instrument बन जाता है जो हर कोई consult करता है और कोई belief नहीं करता।
 
-**दूसरा, owner के spoken description नौ written documents से अधिक accurate था।** यह不是因为 spoken accounts reliable हैं — वे अक्सर अपने ways में wrong होते हैं — लेकिन क्योंकि यह एक **work के बारे में था**, work की भाषा में, work के accountable व्यक्ति से। Documents भी work के बारे में थे, एक remove पर, requirements की भाषा में।
+**दूसरा, owner के spoken description नौ written documents से अधिक accurate था।** यह spoken accounts reliable हैं — वे अक्सर अपने ways में wrong होते हैं — लेकिन क्योंकि यह एक **work के बारे में था**, work की भाषा में, work के accountable व्यक्ति से। Documents भी work के बारे में थे, एक remove पर, requirements की भाषा में।
 
 > **Discovery का उद्देश्य requirements collect करना नहीं है। यह यह पाना है कि वास्तव में क्या होता है, और requirements वह है जो आप बाद में लिखते हैं।**
 
-[BRANCH: "इसमें evidence क्या считается? हम लोग से बात कर रहे हैं — यह कैसे जानेंगे कि जो वे कहते हैं वह real है?"]
+[BRANCH: "इसमें evidence क्या ? हम लोग से बात कर रहे हैं — यह कैसे जानेंगे कि जो वे कहते हैं वह real है?"]
 → Alternative 1: Analogy
 
 ### Evidence क्या माना जाता है
 
-Discovery four kinds of evidence جمع करता है, और वे interchangeable नहीं हैं। work से proximity के अनुसार उन्हें ranking करना इस chapter का सबसे useful discipline है:
+Discovery four kinds of evidence करता है, और वे interchangeable नहीं हैं। work से proximity के अनुसार उन्हें ranking करना इस chapter का सबसे useful discipline है:
 
 | Source | memberitahu | fails क्योंकि |
 |---|---|---|
 | **Observed work** | वास्तव में क्या होता है, workarounds सहित | Slow; people differently behave करते हैं जब watched होते हैं |
 | **Documents and systems** | What intended था, और tool क्या enforce करता है | A date पर frozen; norm beschreibt, exception नहीं |
-| **Spoken accounts** | work कैसे समझा जाता है ئۇنى करने वाले व्यक्ति द्वारा | Memory से reconstructed; boring steps smooth करता है |
+| **Spoken accounts** | work कैसे समझा जाता है करने वाले व्यक्ति द्वारा | Memory से reconstructed; boring steps smooth करता है |
 | **Stated requirements** | What someone build करना चाहता है | Often solution problem के search में |
 
 Order महत्वपूर्ण है क्योंकि चौथा है वह जो teams सबसे पहले reach करते हैं। "आपको क्या चाहिए?" feature list produce करता है, और feature list work के बारे में hypothesis है जिसे celui ने लिखा है जो work न करता हो।
 
-तीसरा row है जिस पर यह chapter का method address करता है, क्योंकि interviews spoken accounts हैं और spoken accounts को known distortions हैं। They compress: four-hour process का twenty-minute version four hours omit करता है, जो अक्सर cost  है। They rationalise: लोग उनकी करनी चाहिए वह describe करते हैं, बाद में self-correct करते हैं। They retrospective हैं: memory memorable select करती है।
+तीसरा row है जिस पर यह chapter का method address करता है, क्योंकि interviews spoken accounts हैं और spoken accounts को known distortions हैं। They compress: four-hour process का twenty-minute version four hours omit करता है, जो अक्सर cost है। They rationalise: लोग उनकी करनी चाहिए वह describe करते हैं, बाद में self-correct करते हैं। They retrospective हैं: memory memorable select करती है।
 
 **Correction account को distrust करना नहीं है बल्कि anchor करना है।** General case के लिए specific instance पूछें, compression बंद हो जाता है।
 
@@ -85,7 +85,7 @@ Discovery में collect की गई हर claim evidentiary status carryi
 | "What did you do before you had the tool?" | Dependency | कौनसे parts tool own करता है और कौनसे observ करता है |
 | "What do you do when it doesn't work?" | Workaround | वास्तविक process, जो specification से बाहर रहता है |
 
-तीसरा सबसे valuable और least asked है। Workaround एक design document है जिसे system के साथ live करने वाले व्यक्ति ने लिखा है — यह आप को exactly बताता है कि कौनsa constraint wrong है, expressed作为 workaround을위한 बनाया गया व्यवहार। Platform के साथ spreadsheet, WhatsApp group वास्तविक approvals carrying, notebook numbers with nobody trusts — प्रत्येक requirement है, work की एकमात्र भाषा में stated।
+तीसरा सबसे valuable और least asked है। Workaround एक design document है जिसे system के साथ live करने वाले व्यक्ति ने लिखा है — यह आप को exactly बताता है कि कौनsa constraint wrong है, expressed workaround बनाया गया व्यवहार। Platform के साथ spreadsheet, WhatsApp group वास्तविक approvals carrying, notebook numbers with nobody trusts — प्रत्येक requirement है, work की एकमात्र भाषा में stated।
 
 ### Customer का stated requirement हमेशा constraint नहीं होता
 
@@ -109,7 +109,7 @@ Discovery interview एक shape है, और shape requirements-gathering ses
 | Phase | Question form | उद्देश्य |
 |---|---|---|
 | **Frame** | "मुझे यह समझना है कि आज यह कैसे काम करता है, यह नहीं कि आप क्या बनाना चाहते हैं।" | specificate करने का pressure हटाता है |
-| **Walk one instance** | "लेक me到最后 एक walk, शुरुआत से।" | norm को case में replace करता है |
+| **Walk one instance** | "लेक me एक walk, शुरुआत से।" | norm को case में replace करता है |
 | **Follow the exception** | "उस एक में क्या अलग था?" | branch logic खोजता है जो कोई document नहीं किया |
 | **Find the workaround** | "वह version कहां रखते हैं जो आप वास्तव में उपयोग करते हैं?" | वास्तविक process surface करता है |
 | **Test the boundary** | "जब आप sure नहीं होते तो आप क्या करते हैं?" | escalation path और cost खोजता है |
@@ -124,38 +124,38 @@ Last question diagnostic है। यदि answer outcome describe करत�
 | **Future के बारे में पूछना** — "would you use a tool that…" | People hypotheticals के बारे में generously answer करते हैं और practice में differently behave करते हैं |
 | **Requirements पूछना** — "what do you need?" | Problem established होने से पहले solutions produce करता है, और discussion first plausible पर anchor करता है |
 | **Manager से worker workflow पूछना** | Intended process produce करता है, document version, work नहीं |
-| **Summary accept करना** — "so basically it's a three-step process" | Summary cost  है; twenty-minute story four hours omit करता है |
+| **Summary accept करना** — "so basically it's a three-step process" | Summary cost है; twenty-minute story four hours omit करता है |
 
 तीसरा enterprise settings में सबसे common है, क्योंकि manager वास्तव में है जिसने meeting arrange किया है। Remedy tactical नहीं structural है: **work करने वाले व्यक्ति से interview करें, अलग से, और manager account को document मानें** — useful, dated, intent describe करने वाला।
 
-### Pain哪里 रहता है
+### Pain रहता है
 
 Pain worth building for एक shape है, और यह almost never adjective है। तीन forms recognize worthy हैं:
 
 | Form | उदाहरण | why usable |
 |---|---|---|
-| **Duration और consequence** | "Territory learning takes 15–20 days, और इस दौरानไม่มีใคร जानता कि कौन क्या बेचता है" | Both halves measurable; दूसरा वह है जो matter करता है |
+| **Duration और consequence** | "Territory learning takes 15–20 days, और इस दौरान जानता कि कौन क्या बेचता है" | Both halves measurable; दूसरा वह है जो matter करता है |
 | **Recurring reconciliation** | "Every month कोई दो days खर्च करता है दो exports match करने में" | Cost person-days में countable है |
-| **Blind decision** | "We approve credit بدون दुकान के actual dues जानने" | Risk money में statable है |
+| **Blind decision** | "We approve credit दुकान के actual dues जानने" | Risk money में statable है |
 
 Against these, unusable forms recognizable हैं: "it's inefficient", "we need visibility", "the process is manual". प्रत्येक plausible system attached एक feeling है, और none delivery के बाद verified हो सकता है क्योंकि none states what changed होगा।
 
-> **If you cannot write the sentence "today this takes X and costs Y, and afterwards it will take X′ and cost Y′", you have not yet found the pain — you have found a topic.**
+> **If you cannot write the sentence "today this takes X and costs Y, and afterwards it will take X and cost Y", you have not yet found the pain — you have found a topic.**
 
 ### Recording: quote artefact है
 
 दो recording habits discovery को survive scrutiny बनाते हैं और contested बनने से बचाते हैं।
 
-**Verbatim quote keep करें।** Paraphrase एक interpretation है fact की clothes पहने हुए। जब requirement disputed होगा तीन महीने में — और यह होगा — operator ने वास्तव में་ཅི कहा वह sentence एकमात्र evidence है जो settle करता है। Attribution और date सहित store करें।
+**Verbatim quote keep करें।** Paraphrase एक interpretation है fact की clothes पहने हुए। जब requirement disputed होगा तीन महीने में — और यह होगा — operator ने वास्तव में कहा वह sentence एकमात्र evidence है जो settle करता है। Attribution और date सहित store करें।
 
-**Observation inference से physical طور पर separate करें।** दो columns, या दो sections: what said और seen गया, फिर what it means। दोनों mixed होते ही, प्रत्येक لاحق reader interviewer interpretation को fact की तरह inherit करता है, और interview价值 interviewer opinion तक collapse होता है।
+**Observation inference से physical पर separate करें।** दो columns, या दो sections: what said और seen गया, फिर what it means। दोनों mixed होते ही, प्रत्येक reader interviewer interpretation को fact की तरह inherit करता है, और interview interviewer opinion तक collapse होता है।
 
 | Mixed | Separated |
 |---|---|
 | "Staff dues देख नहीं सकते, इसलिए cash में over-collect करते हैं" | Said: "मुझे dues नहीं दिखते, इसलिए मैं collect करता हूँ और बाद में settle करता हूँ।" Inferred (READING): cash handling missing information की compensating है। |
-| "Approval step unnecessary है" | Observed: ₹4,000 credit note के लिए तीन approvals। Inferred (HYPOTHESIS): threshold wrong है; policy के खिलाफ check करें। |
+| "Approval step unnecessary है" | Observed: 4,000 credit note के लिए तीन approvals। Inferred (HYPOTHESIS): threshold wrong है; policy के खिलाफ check करें। |
 
-दूसरा column consulting价值 created है — और यह credible है क्योंकि visible रूप से first से अलग है।
+दूसरा column consulting created है — और यह credible है क्योंकि visible रूप से first से अलग है।
 
 ### Utterance से Opportunity तक
 
@@ -165,9 +165,9 @@ Opportunity statement interview को claim में बदलता है �
 
 प्रत्येक part work doing है। "Because" mechanism को नामित करता है, feeling नहीं — और mechanism wrong हो सकता है, जो statement testable बनाता है। "If" bounded है, इसलिए scoping ho सकता है। "Which we would know from" वह part है जो teams skip करते हैं और बाद में regret करते हैं, क्योंकि यह sentence है जो यह decide करता है कि delivery सफल हुआ या नहीं।
 
-Opportunity solution नहीं है। इस boundary पर सबसे common failure opportunity को banیزिंग के लिए लिखना है। "We should add a dashboard" solution है; opportunity वह decision है जो वर्तमान में blind है।
+Opportunity solution नहीं है। इस boundary पर सबसे common failure opportunity को banिंग के लिए लिखना है। "We should add a dashboard" solution है; opportunity वह decision है जो वर्तमान में blind है।
 
-> **Discovery ends when further interviews plan बदल देंगे, calendar так कहता है के बजाय।**
+> **Discovery ends when further interviews plan बदल देंगे, calendar कहता है के बजाय।**
 
 ### The one that matters
 
@@ -175,9 +175,9 @@ Opportunity solution नहीं है। इस boundary पर सबसे 
 
 नौ दस्तावेज़ wrong नहीं थे जब लिखे गए थे। They insufficient थे, और उनकी insufficiency invisible थी क्योंकि किसी ने work के साथ उनकी compare न की थी। Interview better documents produce नहीं किया; यह एक reference point produce किया jota documents judged हो सकते हैं — यही कारण है कि operator के कुछ मिनट them outweighed।
 
-यह transferable move है, और यही move इस programme ने setiap strand में किया है: **claim checkable बनाएं, फिर check करें।** Technical chapter में check test है; यहाँ यह work करने वाले व्यक्ति से पूछा गया question है, उनकी words में recorded, labelled với what it is.
+यह transferable move है, और यही move इस programme ने setiap strand में किया है: **claim checkable बनाएं, फिर check करें।** Technical chapter में check test है; यहाँ यह work करने वाले व्यक्ति से पूछा गया question है, उनकी words में recorded, labelled vi what it is.
 
-### Closing — F5.1.2 के पहले ойлаएं
+### Closing — F5.1.2 के पहले एं
 
 तीन प्रश्न:
 
@@ -201,7 +201,7 @@ F5.1.2 — Process Mapping and Opportunity Framing — के पहले, य�
 
 **Documents and systems** CCTV recordings और burglar-alarm logs हैं। They show what intended था कि क्या होए — camera door cover करना था, alarm 2am sound करना था। लेकिन वे एक समय पर frozen हैं। Camera norm recorded की; यह exception नहीं दिखाता जब किसी ने chair से door propped किया क्योंकि alarm faulty था।
 
-**Spoken accounts** witness statements हैं। "मैं night shift पर काम कर रहा था, और 2:30 के आसपास आवाज़ आई, मैंने check किया, और back door open थी।" यह valuable है क्योंकि यहเหตุการณ์ को व्यक्ति की समझ है, लेकिन known distortions हैं: memory compress करती है — "2:30 के आसपास" वास्तव में 2:15 या 2:45 हो सकता है; लोग describe करते हैं कि वे *सक्रित* थे क्या, वास्तव में क्या किया; और memory memorable select करती है, boring steps smooth करती है जो अक्सर cost  है।
+**Spoken accounts** witness statements हैं। "मैं night shift पर काम कर रहा था, और 2:30 के आसपास आवाज़ आई, मैंने check किया, और back door open थी।" यह valuable है क्योंकि यह को व्यक्ति की समझ है, लेकिन known distortions हैं: memory compress करती है — "2:30 के आसपास" वास्तव में 2:15 या 2:45 हो सकता है; लोग describe करते हैं कि वे *सक्रित* थे क्या, वास्तव में क्या किया; और memory memorable select करती है, boring steps smooth करती है जो अक्सर cost है।
 
 **Stated requirements** witness का यह कहना है "मुझे एक security system चाहिए जो तुरंत alert करे।" यह है कि कोई *banना चाहता है*। यह है "आपको क्या चाहिए?" का answer — और यह अक्सर solution है problem established होने से पहले।
 
@@ -225,7 +225,7 @@ Discovery interviews के तीन उदाहरण, और प्रत्
 
 **Example 2: requirement customer own policy था।** A fintech team बताया गया data-residency requirement pipeline re-architecting की आवश्यकता है। Discovery interviewer single question पूछा: "Which instrument imposes this — a statute, a regulator's direction, or your own internal policy?" Customer paused, फिर कहा, "Actually, our compliance team internally set that rule two years ago, new regulation आने से पहले। मैं नहीं जानता कि यह अब भी आवश्यक है।" Requirement customer own policy था, statute नहीं। It documented exception द्वारा satisfiable था — re-architecture cost का एक fraction में। Lesson: constraint के लिए design करने से पहले instrument name करें; customer internal policy negotiation है, statute नहीं।
 
-**Example 3: interview measurable pain produce किया।** A logistics team territory manager से new distributors onboarding के बारे में interview किया। Manager initial answer unusable form था: "it's inefficient, we need visibility." Interviewer six-phase shape उपयोग किया, और close-the-loop question — "If यह कल solve हो जाए, तो Thursday को क्या अलग होगा?" — diagnostic produce किया: "I'd know who sold what." Pain reframed measurable form में: "Territory learning takes 15–20 days, और इस दौरान nobody knows who sold what." Both halves measurable; दूसरा matter करता है। Lesson: यदि आप यह sentence नहीं लिख सकते "today this takes X and costs Y, and afterwards it will take X′ and cost Y′", आप pain नहीं पाए हैं — topic पाए हैं।
+**Example 3: interview measurable pain produce किया।** A logistics team territory manager से new distributors onboarding के बारे में interview किया। Manager initial answer unusable form था: "it's inefficient, we need visibility." Interviewer six-phase shape उपयोग किया, और close-the-loop question — "If यह कल solve हो जाए, तो Thursday को क्या अलग होगा?" — diagnostic produce किया: "I'd know who sold what." Pain reframed measurable form में: "Territory learning takes 15–20 days, और इस दौरान nobody knows who sold what." Both halves measurable; दूसरा matter करता है। Lesson: यदि आप यह sentence नहीं लिख सकते "today this takes X and costs Y, and afterwards it will take X and cost Y", आप pain नहीं पाए हैं — topic पाए हैं।
 
 तीनों में pattern: discovery better documents produce नहीं किया। यह reference point produce किया jota documents judged हो सकते हैं — और operator के कुछ मिनट, सही सवाल पूछे गए, nine months of written requirements outweighed।
 
