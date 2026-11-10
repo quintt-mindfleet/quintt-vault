@@ -2,7 +2,7 @@
 title: "AWS Activate Credit — Documentation and Supabase Migration Benefits Analysis"
 type: adr
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-07
 tags: [aws, activate, credit, supabase, migration, infrastructure, cost]
 owner: Anand Ganesan (Founder & MD)
@@ -307,8 +307,33 @@ The credit directly accelerates 18 of the 87 tasks in the Enterprise Production 
 
 ---
 
+## 8. Local clone first — execution plan (v1.1)
+
+> **Refined sequencing, decided 7 Nov 2026.** The five-phase RDS plan above (§4.4) remains the target. Before it, one validation step: clone production locally, develop and verify there, then execute the RDS cutover in a single event.
+
+### 8.1 Sequencing (locked)
+
+1. **Local clone** — full `pg_dump` from cloud Supabase → local stack (Docker Supabase, port 54422). The local stack **is** the local PostgreSQL; no separate standalone PG is needed.
+2. **Develop and verify locally** — including the FDE content pipeline (12 FDE modules × 3 lessons, seeded into the local PG, **not** into Supabase).
+3. **RDS cutover, one event** — schema + production data + FDE content migrate to RDS together. FDE content never enters Supabase; it seeds into the new database.
+
+### 8.2 Local clone rules
+
+- **Cloud stays live.** The dump/restore copies cloud → local. The cloud Supabase is untouched and keeps serving academy until the AWS migration completes.
+- **Full clone.** The dump includes the cloud's `auth`/`storage` schemas. If the local stack's auth/storage services misbehave after the restore (version mismatch between cloud and local CLI), **ignore it** — the clone is for development; local sign-in can fall back to CLI/Studio. Recovery, if ever needed, is `supabase db reset` (cloud unaffected).
+- **Apply the newer local migration on top.** `20261104225141_platform_programme_identity_and_onboarding.sql` postdates production's ledger head (`20261104141849`) and applied cleanly during the local reset — apply it after the restore via `psql -f`.
+- **CLI pinned.** Supabase CLI stays at v2.107.0 through the local migration; the whole local setup was validated against it. Do not upgrade mid-migration.
+- **Verification baseline** (production counts, measured 3 Nov): progress 70 · certificates 1 · enrollments 16 · assessment_attempts 280 · lessons 25.
+
+### 8.3 RDS sizing and costing (locked)
+
+- **One RDS instance hosts multiple databases.** The instance is compute + memory + storage; databases are logical containers inside it, each with its own catalog and RLS. Instance cost is per-instance, not per-database — one instance with the academy DB and the website DB costs the same compute as one with the academy DB alone.
+- **Target spend: ~$14–20/month** — `db.t3.micro` (or slightly larger) + gp3 storage, within the Activate credit window.
+- **Website DB (funneling-only):** stays on the Supabase free tier for now (zero AWS cost). If it moves to AWS, it rides the same RDS instance as a second database for storage-only cost (~$1–2/month). A separate RDS instance for the website is rejected unless its traffic grows to academy-scale.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
 | v1.0 | 2026-11-07 | Initial document. Credit details (ID 10070096768, $1,000, exp 2028-12-01). 200+ applicable services mapped to platform needs. Supabase migration benefits analysis with 5-phase approach. 18 of 87 enterprise readiness tasks have infrastructure covered by credit. Benefits analysis: single-cloud commitment, enterprise procurement readiness, full infrastructure control, enterprise readiness acceleration, AI cost optimization, DR capabilities, compliance alignment. | Anand Ganesan (Founder & MD) |
+| v1.1 | 2026-11-07 | Local clone first (§8): full pg_dump from cloud Supabase → local stack (Docker, 54422); cloud stays live until the AWS migration; auth/storage schemas included, ignore if the local stack misbehaves; apply `20261104225141_platform_programme_identity_and_onboarding.sql` on top; FDE content seeds into local PG (not Supabase) and migrates to RDS in one cutover. RDS sizing/costing locked (§8.3): one instance hosts multiple databases; ~$14–20/month; website DB stays on Supabase free tier while funneling-only (or second database on the same instance for storage-only cost). CLI pinned at v2.107.0 through the local migration. | AG via session decision |
