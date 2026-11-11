@@ -2,7 +2,7 @@
 title: "AWS Activate Credit — Documentation and Supabase Migration Benefits Analysis"
 type: adr
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-07
 tags: [aws, activate, credit, supabase, migration, infrastructure, cost]
 owner: Anand Ganesan (Founder & MD)
@@ -307,8 +307,45 @@ The credit directly accelerates 18 of the 87 tasks in the Enterprise Production 
 
 ---
 
+## 8. Local clone first — execution plan (v1.1)
+
+> **Refined sequencing, decided 7 Nov 2026.** The five-phase RDS plan above (§4.4) remains the target. Before it, one validation step: clone production locally, develop and verify there, then execute the RDS cutover in a single event.
+
+### 8.1 Sequencing (locked)
+
+1. **Local clone** — full `pg_dump` from cloud Supabase → local stack (Docker Supabase, port 54422). The local stack **is** the local PostgreSQL; no separate standalone PG is needed.
+2. **Develop and verify locally** — including the FDE content pipeline (12 FDE modules × 3 lessons, seeded into the local PG, **not** into Supabase).
+3. **RDS cutover, one event** — schema + production data + FDE content migrate to RDS together. FDE content never enters Supabase; it seeds into the new database.
+
+### 8.2 Local clone rules (corrected v1.1, 2026-11-11)
+
+> **Corrected per technical review (findings B1–B6).** The original approach
+> (full `pg_dump` + `pg_restore --clean`) was unsafe: it would drop/replace
+> local auth/storage objects, overwrite migration history, strip API grants,
+> and hit a pgvector schema mismatch. The corrected approach restores **data
+> only** — the migration chain stays authoritative for schema.
+
+- **Cloud stays live.** The dump/restore copies cloud → local. The cloud Supabase is untouched and keeps serving academy until the AWS migration completes.
+- **Data-only restore.** `pg_dump` runs with `--data-only --schema=public` for the public schema, plus a separate `--table=auth.users --table=auth.identities` data-only dump. No DDL, no schema objects, no `--clean`, no `--no-privileges` on the restore (the migration chain's GRANTs remain intact). This avoids: (a) `DROP SCHEMA public` from `--clean`; (b) pgvector schema mismatch (prod has it in `extensions`, local in `public` — data-only bypasses the type entirely); (c) API permission loss from `--no-privileges`; (d) auth FK violations (auth users restored first).
+- **Gate on prod head.** Before anything else, check `SELECT version FROM supabase_migrations.schema_migrations ORDER BY version DESC LIMIT 5` on production. Two branches:
+  - **Prod at exactly `20261104150000`** (pre-onboarding) → the ordering trap applies. Reset local to that version, restore data, then `supabase migration up` applies `225141` (backfill fills `granted_by` before the constraint validates).
+  - **Prod at head (`225141+`)** → the trap doesn't apply. Reset local to head, restore data directly. The backfill is a no-op (data already has `granted_by`).
+- **`supabase db reset --version` for schema pinning.** Use `--version 20261104150000 --no-seed` to atomically pin the local schema to the pre-onboarding state. The `--no-seed` flag avoids seed auth-user collisions with the prod dump's UUIDs.
+- **`supabase migration up --local` for the delta.** Never `psql -f` — the CLI records applied migrations in `schema_migrations`, keeping the chain honest for later resets. `psql -f` bypasses the ledger and causes re-application failures on the next reset.
+- **Apply the idempotency fix to `225141` first.** Lines 141–150 use bare `ADD CONSTRAINT` with no `DROP IF EXISTS` guard. Apply BUILD-PLATFORM-028 (prepend `DROP CONSTRAINT IF EXISTS <name>` before each `ADD CONSTRAINT`) and commit before the migration runs. The local run executes the file once, but the RDS cutover replay and any partial-failure recovery need idempotency.
+- **CLI pinned.** Supabase CLI stays at v2.107.0 through the local migration. Do not upgrade mid-migration.
+- **Verification baseline** (production counts, measured 3 Nov): progress 70 · certificates 1 · enrollments 16 · assessment_attempts 280 · lessons 25. Additional post-migration check: `SELECT count(*) FROM public.enrollments WHERE status = 'active' AND granted_by IS NULL` must return 0.
+- **Runbook script:** `02_Functions/03_Engineering-and-Technology/Build-Packets/run-local-clone-migration.sh` — executable, gates on prod head, branches on the result, data-only restores, `migration up` for the delta, pre/post verification.
+
+### 8.3 RDS sizing and costing (locked)
+
+- **One RDS instance hosts multiple databases.** The instance is compute + memory + storage; databases are logical containers inside it, each with its own catalog and RLS. Instance cost is per-instance, not per-database — one instance with the academy DB and the website DB costs the same compute as one with the academy DB alone.
+- **Target spend: ~$14–20/month** — `db.t3.micro` (or slightly larger) + gp3 storage, within the Activate credit window.
+- **Website DB (funneling-only):** stays on the Supabase free tier for now (zero AWS cost). If it moves to AWS, it rides the same RDS instance as a second database for storage-only cost (~$1–2/month). A separate RDS instance for the website is rejected unless its traffic grows to academy-scale.
+
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
 | v1.0 | 2026-11-07 | Initial document. Credit details (ID 10070096768, $1,000, exp 2028-12-01). 200+ applicable services mapped to platform needs. Supabase migration benefits analysis with 5-phase approach. 18 of 87 enterprise readiness tasks have infrastructure covered by credit. Benefits analysis: single-cloud commitment, enterprise procurement readiness, full infrastructure control, enterprise readiness acceleration, AI cost optimization, DR capabilities, compliance alignment. | Anand Ganesan (Founder & MD) |
+| v1.1 | 2026-11-07 | Local clone first (§8): **corrected 2026-11-11 per technical review (B1–B6).** Data-only `pg_dump` from cloud Supabase (public + auth.users/identities) → local stack (Docker, 54422); no DDL, no `--clean`, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result (pre-onboarding trap vs head-restore). `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). Idempotency fix applied to `225141` (BUILD-PLATFORM-028). Cloud stays live until the AWS migration; FDE content seeds into local PG (not Supabase) and migrates to RDS in one cutover. RDS sizing/costing locked (§8.3): one instance hosts multiple databases; ~$14–20/month; website DB stays on Supabase free tier while funneling-only. CLI pinned at v2.107.0 through the local migration. Runbook script: `Build-Packets/run-local-clone-migration.sh`. | AG via session decision |
