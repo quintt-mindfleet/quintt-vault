@@ -2,7 +2,7 @@
 title: "MindFleet Academy Platform: Completion Tracker (PMO)"
 type: registry
 status: living
-version: v1.182
+version: v1.183
 last_updated: 2026-11-11
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -87,7 +87,7 @@ Task counts by status: see section 11.
 | D30 | Cost guardrails: tutor caps, token logging, AWS Budgets alert | Amendment 2 |
 | D31 | Document alignment: concept note (model, compute region, 90% gate) | Amendment 2 |
 | D32 | Local clone first: **corrected 2026-11-11 per review B1–B6.** Data-only `pg_dump` from cloud Supabase (public + auth.users/identities) → local stack (Docker, 54422); no DDL, no `--clean`, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result. `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). Idempotency fix applied to `225141` (BUILD-PLATFORM-028). Cloud stays live until the AWS migration; FDE content seeds into local PG (not Supabase); schema + data + FDE migrate to RDS in one cutover | Migration ADR v1.1 §8.2 |
-| D35 | Migration `225141` made idempotent: `DROP CONSTRAINT IF EXISTS` before each `ADD CONSTRAINT` at lines 141–150. Local run executes once, but RDS cutover replay and partial-failure recovery need idempotency. Patch in BUILD-PLATFORM-028. Must be committed before the migration runs | BUILD-PLATFORM-028 |
+| D35 | Migration `225141` made idempotent: `DROP CONSTRAINT IF EXISTS` before each `ADD CONSTRAINT` at lines 141–153, CHECK bodies left byte-identical, `NOT VALID` + `VALIDATE` split for clean replay with rows. **Applied and verified on local stack** — both runs exit 0, both constraints convalidated, no side effects. Committed alone on platform repo. Original patch had wrong CHECK expressions — applied manually against real definitions. RDS cutover replay and partial-failure recovery need idempotency | BUILD-PLATFORM-028 |
 | D33 | RDS = one instance hosting multiple databases; cost is per-instance, not per-database; website DB stays on Supabase free tier while funneling-only (or second database on the same instance for storage-only cost) | Migration ADR v1.1 §8.3 |
 | D34 | LiteLLM decommissioned; Bedrock called directly via AWS SDK with IAM instance role; rate limiting, token logging/cost tracking, virtual keys/budgets, model routing built in-app; Ollama retained for embeddings | ADR-ENG-003 |
 
@@ -1126,6 +1126,7 @@ Produced by the five repository audit packets and verified against the vault in 
 
 | Date | Change |
 |---|---|
+| 2026-11-11 | v1.183: **D35 idempotency fix applied and verified.** `DROP CONSTRAINT IF EXISTS` guard added before each `ADD CONSTRAINT` at lines 141–153; CHECK bodies left byte-identical; `NOT VALID` + `VALIDATE` split for clean replay with rows. Both runs exit 0, both constraints convalidated, no side effects. Committed alone on platform repo. BUILD-PLATFORM-028 updated to reflect actual applied fix (original patch had wrong CHECK expressions). `225141` untracked — commit shows as new file addition. |
 | 2026-11-11 | v1.182: **Local clone runbook corrected (B1–B6 review).** Data-only restore replaces full pg_dump — no `--clean`, no DDL, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result (pre-onboarding trap vs head-restore). `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). D32 updated; D35 added (idempotency fix for `225141` — BUILD-PLATFORM-028). Runbook script: `Build-Packets/run-local-clone-migration.sh`. Migration ADR §8.2 rewritten. |
 | 2026-11-07 | v1.181: **Three rulings locked, N-212 resolved** - D32 local clone first (full `pg_dump` cloud → local stack; cloud stays live until AWS migration; FDE seeds into local PG, not Supabase; RDS cutover in one event); D33 RDS = one instance hosting multiple databases, cost per-instance not per-database, website DB on Supabase free tier while funneling-only; D34 LiteLLM decommissioned — direct Bedrock via AWS SDK with IAM instance role, rate limiting/token logging/budgets/routing built in-app, Ollama retained for embeddings. **N-212 resolved** — 0058 collision repaired at file level (headings migration merged into the alignment migration; S03–S10 pre-state md5 guards strip headings; `0100` `pg_temp.rep1` via `CREATE OR REPLACE`; seed.sql rubric assert scoped to the Foundations Capstone); `supabase db reset` rebuilds from zero — **104 migrations, 0 failures**. ADR-ENG-003 created; Migration ADR v1.1 (§8 local clone + RDS costing). |
 | 2026-11-05 | v1.180: **443 class tokens compile to nothing** - Tailwind cannot apply an opacity modifier to a `var()` holding a hex (N-562). **The product's flatness was a missing stylesheet**, which also makes part of `M2`'s tint work invisible (N-563). **Gold marks what was earned, violet is what does something** - the certificate verify link returns to violet (N-564). **`M2.5` inserted at `r20`** (N-565). |
