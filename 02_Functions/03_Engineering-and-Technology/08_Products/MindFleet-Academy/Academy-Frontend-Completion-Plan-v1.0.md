@@ -32,11 +32,12 @@ and the platform behaviour. Building it before the backend lands means reworking
 
 Order of the remaining programme, frontend excluded until the items in §7 are done:
 
-1. **N-576** — RDS cutover (Supabase → AWS RDS; one event per D32).
-2. **N-582** — in-app gateway features (rate limiting, then virtual keys/budgets, model routing last).
-3. **N-577–N-579** — TTS: live voice tutor on the GPU box, batch voiceover of WS-T1 S01–S10 (EN+TA), new S3 bucket + `lesson_voiceovers` schema.
-4. **Backend hardening** — the 13 PILOT-GATE rows, INC-001, the FDE content pack as a real DB-backed pack, FDE reindex into the tutor corpus.
-5. **Frontend** — everything in §2–§5 of this plan.
+1. **N-587** — SES + SNS setup (email + OTP on AWS; [[BUILD-AWS-014-ses-sns-setup-v1.0]]). Lands **before** the cutover so the decommission has no gap.
+2. **N-576** — RDS cutover (Supabase → AWS RDS; one event per D32), carrying the Supabase Auth + Resend decommission.
+3. **N-582** — in-app gateway features (rate limiting, then virtual keys/budgets, model routing last).
+4. **N-577–N-579** — TTS: live voice tutor on the GPU box, batch voiceover of WS-T1 S01–S10 (EN+TA), new S3 bucket + `lesson_voiceovers` schema.
+5. **Backend hardening** — the 13 PILOT-GATE rows, INC-001, the FDE content pack as a real DB-backed pack, FDE reindex into the tutor corpus.
+6. **Frontend** — everything in §2–§6 of this plan.
 
 ## 2. FDE code-writing and compilation — integrate the run functions first
 
@@ -113,9 +114,9 @@ mobile verification to **Amazon SNS OTP** — both are frontend surfaces:
 | Onboarding phone verification | Mobile-number field with an SNS OTP before account creation | Replaces the current Supabase OTP path (N-586). The learner enters a mobile number on the onboarding screen and must verify it before the account is created. |
 | Email receipts | Transactional email (verify, reset, certificate) | Amazon SES (N-585). Frontend templates and links point at the new SES sender. |
 
-**Sequencing:** the Cognito flow and the SNS OTP onboarding are part of the frontend pass; the
-backend (Cognito pool, SNS sender/DLT, SES production access) lands in the cutover, so the
-frontend builds against it after N-576.
+**Sequencing:** the Cognito flow and the SNS OTP onboarding are part of the frontend pass. SES +
+SNS OTP land **ahead** of the cutover (N-587); the Cognito pool lands in the cutover (N-584), so
+the frontend builds against them after N-576.
 
 ## 6. Immediate small frontend items (do not lose)
 
