@@ -2,7 +2,7 @@
 title: "ADR-ENG-003 Inference Gateway Without LiteLLM — direct Bedrock, in-app gateway features"
 type: architectural-decision-record
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-11-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -86,5 +86,6 @@ The eval-gated migration discipline is preserved: model changes remain gated by 
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
+| v1.2 | 2026-11-12 | **Go-live verified.** The three open caveats from v1.1 are closed: (1) `openai.gpt-oss-20b` answers on the `/v1` prefix in ap-south-1 (availability confirmed); (2) tool-calling caveat moot — the tutor uses no tools; (3) the instance role is least-privilege: `bedrock-mantle:CreateInference` + `ListModels`, both scoped to `arn:aws:bedrock-mantle:ap-south-1:486208158119:project/default` (the foundation-model ARN shape is rejected; `project/default` is the live resource). Tutor live on `academy-prod` behind Caddy at `/tutor/*`; N-574 gate passed 3/3 (citations in every run, identical retrieved chunk IDs). Citation guard (PR #7) closes the model's marker-compliance gap. Remaining ADR scope: in-app gateway features (rate limiting, virtual keys/budgets, model routing) per decision 3 — tracked as N-582. | AG via session decision |
 | v1.1 | 2026-11-12 | **Decommission forced; direct surface locked as Mantle.** Fly is deactivated and unreachable — `academy-litellm` and the tutor's Fly deployment are gone; there is no gateway to migrate past. The tutor calls Bedrock Mantle directly (`bedrock-mantle.ap-south-1.api.aws/v1`, `openai.gpt-oss-20b`) via AWS credentials from the IAM instance role. R-17 (`BEDROCK_MANTLE_API_KEY` provenance) is moot: the old key died with Fly, and IAM instance-role auth replaces static keys per this ADR's own decision 1. Founder ruling: Mantle locked as the direct surface; the tutor goes live with the migration. Verify gpt-oss-20b availability and tool-calling support in ap-south-1 before go-live. | AG via session decision |
 | v1.0 | 2026-11-07 | Initial document. LiteLLM decommissioned; direct Bedrock via AWS SDK with IAM instance role; gateway features (rate limiting, token logging/cost tracking, virtual keys/budgets, model routing) built in-app; Ollama retained for embeddings. Amends P-001's LiteLLM-gateway portability seam. | AG via session decision |
