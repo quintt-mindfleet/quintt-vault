@@ -2,8 +2,8 @@
 title: "ADR-ENG-003 Inference Gateway Without LiteLLM — direct Bedrock, in-app gateway features"
 type: architectural-decision-record
 status: living
-version: v1.0
-last_updated: 2026-11-07
+version: v1.1
+last_updated: 2026-11-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -86,4 +86,5 @@ The eval-gated migration discipline is preserved: model changes remain gated by 
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
+| v1.1 | 2026-11-12 | **Decommission forced; direct surface locked as Mantle.** Fly is deactivated and unreachable — `academy-litellm` and the tutor's Fly deployment are gone; there is no gateway to migrate past. The tutor calls Bedrock Mantle directly (`bedrock-mantle.ap-south-1.api.aws/v1`, `openai.gpt-oss-20b`) via AWS credentials from the IAM instance role. R-17 (`BEDROCK_MANTLE_API_KEY` provenance) is moot: the old key died with Fly, and IAM instance-role auth replaces static keys per this ADR's own decision 1. Founder ruling: Mantle locked as the direct surface; the tutor goes live with the migration. Verify gpt-oss-20b availability and tool-calling support in ap-south-1 before go-live. | AG via session decision |
 | v1.0 | 2026-11-07 | Initial document. LiteLLM decommissioned; direct Bedrock via AWS SDK with IAM instance role; gateway features (rate limiting, token logging/cost tracking, virtual keys/budgets, model routing) built in-app; Ollama retained for embeddings. Amends P-001's LiteLLM-gateway portability seam. | AG via session decision |

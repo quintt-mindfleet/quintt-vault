@@ -2,8 +2,8 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.13
-last_updated: 2026-10-30
+version: v1.14
+last_updated: 2026-11-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Programme/Academy-Delivery-Roadmap-2026-Q4-v1.0.md"
@@ -142,11 +142,11 @@ Deliberately **not** in the pre-demo window. Both are real features with real ri
 | # | Risk | Likelihood | Consequence | Mitigation |
 |---|---|---|---|---|
 | **R-1** | Production migration ledger stops at `0061` while the chain head is `0099` — **97 migrations on disk**, so up to 36 unapplied (exact count depends on which numbers the ledger holds) | **certain** | nothing that carries a migration is deployable | reconcile before any deploy of new code; lift-and-shift of existing images is unaffected |
-| **R-2** | Fly deactivates before AWS is verified | medium | platform offline during demos | A3 first; 48 h dual-run; keep Fly billing live until A7 |
+| **R-2** | Fly deactivates before AWS is verified | **CLOSED 2026-11-12** | platform offline during demos | **Materialized: Fly is deactivated and unreachable.** The platform (frontend + API) was already on AWS since 2 Nov; the tutor and embeddings migrate to AWS (tracker N-574, N-575). |
 | **R-14** | **All 56 parameters exist only as Fly secrets, and Fly will not return a secret's value** — 15 have no recorded provenance at all | **critical — now the true critical path** | a stack that deploys cleanly and cannot reach its own database. `REDIS_URL` alone could degrade under load | every parameter re-sourced from its owner; 3g provenance table; **no parameter may be `BLOCKED` on cutover morning** |
 | **R-18** | **Wix account inaccessible** — 2FA registered to a phone number the Founder no longer holds; account recovery raised, 3–4 days | **certain, for 3–4 days** | no DNS change, no ACM validation, no cutover | **deployment is paused by decision, not by failure.** Resume at Step 3a when access returns |
 | **R-19** | **The live platform may go dark while deployment is paused.** Fly deactivates in 3–5 days; nothing new will be running when it does | **high, dated** | the existing product stops being reachable | accepted by the Founder on 30 Oct, on the basis that development continues locally. If a November college demo lands inside the pause, the only pre-cutover option is the ALB's own DNS name over HTTP — no domain needed, no certificate |
-| **R-17** | **`BEDROCK_MANTLE_API_KEY` has no recorded provenance** — and it is the credential every inference call authenticates with | **critical** | the migration succeeds and the product does not work: containers up, health checks green, learner logged in, tutor with no model to call | re-issue from the AWS account if AWS-issued; otherwise regenerate against the Bedrock-compatible endpoint. `fly secrets` cannot help — it never returns values. **Gates Step 5** |
+| **R-17** | **`BEDROCK_MANTLE_API_KEY` has no recorded provenance** — and it is the credential every inference call authenticates with | **critical** | the migration succeeds and the product does not work: containers up, health checks green, learner logged in, tutor with no model to call | **RESOLVED 2026-11-12: Fly deactivated; the old key died with it.** ADR-ENG-003's IAM instance-role auth replaces static keys; Mantle locked as the direct surface (N-581). The tutor calls Bedrock Mantle directly — no gateway, no static key. |
 | **R-15** | **Frontend `VITE_*` are inlined at build.** A build without them produces an image that starts, serves HTML, passes `/` and reaches nothing | **certain if unfixed** — fixed in Step 3h | a deployment that looks successful in every screenshot | `--build-arg` per name in `[build.args]`; grep the served output for a real hostname |
 | **R-16** | **Mock flags in a demo.** `MOCK_RETRIEVAL` / `TUTOR_ALLOW_MOCK` produce fluent uncited governance answers that a buyer cannot distinguish from real ones | medium | **brand, not uptime** — the one failure a college would remember | assert both **absent**, not false, before cutover |
 | **R-12** | **No AWS access on the executing machine.** CLI not installed, no credentials; the $1,000 credit account has never been used from there | **certain, and it is a calendar blocker** | every remaining Track A step (3–9) stops | install the CLI and authenticate once; nothing else in the programme waits on it |
@@ -177,6 +177,10 @@ Standing decisions made while this plan was formed, recorded so they are not re-
 | **Inference is not a constraint** | GLM/Kimi at current pricing; Nova available as a Bedrock fallback if credits need to absorb it |
 | **Labs and TTS/STT after the demos** | 6–10 weeks of work against a 3–5 day deadline |
 | **AI Governance is the only product surface** | it is the only live programme, and the first one colleges buy |
+| **Mantle locked as the direct Bedrock surface (2026-11-12)** | zero model change (gpt-oss-20b is a Mantle model), smallest diff from the LiteLLM setup, IAM instance-role auth; Converse remains the fallback in the in-app routing layer |
+| **Tutor first, RDS in parallel; RDS immediate (2026-11-12)** | Fly's death forces the tutor; AWS credits and Wix access remove the RDS constraints |
+| **One GPU box for both TTS deployments (2026-11-12)** | the batch is one-time; it runs in a window on the same instance that then serves live TTS |
+| **Launch batch: WS-T1 S01–S10, English + Tamil (2026-11-12)** | 10 lessons covers a learner's first stretch; the pipeline cost is fixed regardless of lesson count |
 
 ## What "done" looks like at the end of this roadmap
 
@@ -188,6 +192,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.14 | 2026-11-12 | **Programme pivot: Fly is dead, tutor forced to AWS, Mantle locked, RDS immediate.** Fly deactivated and unreachable — R-2 materialized; the tutor, embeddings, and official website are down with it. R-17 resolved: the old Mantle key died with Fly, and ADR-ENG-003's IAM instance-role auth replaces static keys. Mantle locked as the direct Bedrock surface (N-581). Tutor migration is Phase 0, forced (N-574); RDS cutover is immediate and parallel (N-576). TTS: two deployments on one GPU box — live tutor TTS (Indic-Speak `g5.4xlarge`, 2-hour window, N-577) and one-time batch voiceover with launch scope WS-T1 S01–S10 in English + Tamil (N-578). New S3 bucket + `lesson_voiceovers` schema (N-579). New `Academy-Programme-Catalogue-v1.0` created as the catalogue layer; PMO tracker → v1.184. |
 | v1.13 | 2026-10-31 | **R-1 figures corrected.** The chain is **97 migrations**, not 99: `0007` and `0010` never existed in this repository, and git history proves no such path was ever tracked. The earlier 99 came from reading the highest filename rather than counting. The gap against production is therefore 36 at most, not 38. |
 | v1.12 | 2026-10-30 | **Deployment paused by Founder decision; programme moves local-first.** Two facts corrected. There is no `learn.quint.co` — the domain is **`quintt.co.in`** at Wix with **`learn.quintt.co.in`** as its subdomain, so the canonical-domain question that has been blocking the frontend build for three days **never existed**; it was a vault error propagating. **R-8 closed.** New **R-18**: the Wix account is behind 2FA on a phone number the Founder no longer holds — recovery raised, 3–4 days — which is why deployment pauses. New **R-19**: the live platform may go dark when Fly deactivates, and that is accepted. Track A is suspended, not abandoned; Track B becomes the active track and now begins with a local environment. |
 | v1.11 | 2026-10-30 | Points at [[Delivery-Programme-Status-2026-10-30-v1.0]], the one-page board. Written because a 198-row tracker stopped being legible as a statement of where the programme is. |
