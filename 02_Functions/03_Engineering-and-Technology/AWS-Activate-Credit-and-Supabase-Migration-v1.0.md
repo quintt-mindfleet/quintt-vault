@@ -2,8 +2,8 @@
 title: "AWS Activate Credit — Documentation and Supabase Migration Benefits Analysis"
 type: adr
 status: living
-version: v1.1
-last_updated: 2026-11-07
+version: v1.2
+last_updated: 2026-11-12
 tags: [aws, activate, credit, supabase, migration, infrastructure, cost]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -207,11 +207,12 @@ The credit applies to 200+ AWS services. Below are the services most relevant to
 - Replace Supabase Storage URLs with S3 pre-signed URLs
 - Migrate existing files (certificates, uploads)
 
-**Phase 3: Auth (Weeks 4-5)** *(deferred if needed)*
+**Phase 3: Auth (Weeks 4-5)** — **COMMITTED to Amazon Cognito.** Supabase Auth is decommissioned in the same cutover.
 - Set up Cognito user pool
 - Implement Cognito auth flow in frontend
 - Migrate existing users
 - Enable MFA for admin accounts
+- **Verify the learner's mobile number with an Amazon SNS OTP on the onboarding screen before the account is created**
 
 **Phase 4: Observability (Week 6)**
 - Set up CloudWatch logs for API and frontend
@@ -305,6 +306,8 @@ The credit directly accelerates 18 of the 87 tasks in the Enterprise Production 
 
 **Approved:** Phase the migration: database first (Weeks 1-2), storage second (Week 3), auth third (Weeks 4-5), observability fourth (Week 6), cache fifth (Week 7).
 
+**Approved (Founder, 2026-11-12):** Auth on **Amazon Cognito**, transactional email on **Amazon SES**, and OTP phone verification on **Amazon SNS**. Supabase Auth and Resend are **fully decommissioned** in the same cutover — identity, email and verification all stay in AWS. The onboarding screen verifies the learner's mobile number with an SNS OTP before the account is created.
+
 ---
 
 ## 8. Local clone first — execution plan (v1.1)
@@ -349,3 +352,4 @@ The credit directly accelerates 18 of the 87 tasks in the Enterprise Production 
 |---------|------|--------|--------|
 | v1.0 | 2026-11-07 | Initial document. Credit details (ID 10070096768, $1,000, exp 2028-12-01). 200+ applicable services mapped to platform needs. Supabase migration benefits analysis with 5-phase approach. 18 of 87 enterprise readiness tasks have infrastructure covered by credit. Benefits analysis: single-cloud commitment, enterprise procurement readiness, full infrastructure control, enterprise readiness acceleration, AI cost optimization, DR capabilities, compliance alignment. | Anand Ganesan (Founder & MD) |
 | v1.1 | 2026-11-07 | Local clone first (§8): **corrected 2026-11-11 per technical review (B1–B6).** Data-only `pg_dump` from cloud Supabase (public + auth.users/identities) → local stack (Docker, 54422); no DDL, no `--clean`, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result (pre-onboarding trap vs head-restore). `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). Idempotency fix applied to `225141` (BUILD-PLATFORM-028). Cloud stays live until the AWS migration; FDE content seeds into local PG (not Supabase) and migrates to RDS in one cutover. RDS sizing/costing locked (§8.3): one instance hosts multiple databases; ~$14–20/month; website DB stays on Supabase free tier while funneling-only. CLI pinned at v2.107.0 through the local migration. Runbook script: `Build-Packets/run-local-clone-migration.sh`. | AG via session decision |
+| v1.2 | 2026-11-12 | **Auth, email and verification committed to AWS.** Auth → **Amazon Cognito** (Supabase Auth decommissioned); transactional email → **Amazon SES** (Resend decommissioned); OTP phone verification → **Amazon SNS** on the onboarding screen (mobile number verified before account creation). All identity, email and verification stay in AWS; Supabase and Resend fully decommissioned in the RDS cutover. Phase 3 (auth) is no longer deferred. | Anand Ganesan (Founder & MD) |
