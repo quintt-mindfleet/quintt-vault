@@ -2,7 +2,7 @@
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
 status: living
-version: v1.17
+version: v1.18
 last_updated: 2026-11-12
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -192,6 +192,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.18 | 2026-11-12 | **Auth plan clarified; SMS deprioritized.** Founder ruling: SES (email verification) is the priority; SNS SMS/OTP is not. New [[Academy-Auth-Migration-Plan-Cognito-v1.0]] explains Cognito and lays out Path A (interim Supabase Auth SMTP → SES, decommission Resend) vs Path B (straight to Cognito). New tracker rows N-588 (Supabase Auth SMTP → SES) and N-589 (Cognito auth migration); N-586 → NOT PRIORITY; N-587 notes SES priority. PMO tracker → v1.188. |
 | v1.17 | 2026-11-12 | **SES + SNS setup moved ahead of the RDS cutover.** Founder ruling: SES + SNS land **before** N-576 so email and OTP are available when Supabase Auth and Resend are decommissioned in the same event. Packet [[BUILD-AWS-014-ses-sns-setup-v1.0]] (founder-executed): SES production access + domain/Easy-DKIM verification at Wix DNS + scoped IAM; SNS OTP topic + India sender ID/TRAI DLT (longest pole) + OTP Lambda/DynamoDB + `/v1/otp/*`. PMO tracker → v1.187. |
 | v1.16 | 2026-11-12 | **Auth, email and verification committed to AWS — Supabase and Resend fully decommissioned.** Founder ruling: auth → Amazon Cognito (N-584), transactional email → Amazon SES (N-585), OTP phone verification → Amazon SNS on the onboarding screen (N-586). All identity, email and verification stay in AWS. New `Academy-Frontend-Completion-Plan-v1.0` created as the frontend scope note (FDE code-run first, branding from the renaming plan, deferred redesign, start gate). PMO tracker → v1.186; Migration ADR → v1.2. New `Website-Team-Relay-and-Handover-Note-v1.0` records all website-related requirements; final handover deferred until the frontend designs complete. |
 | v1.15 | 2026-11-12 | **Phase 0 complete — tutor live on AWS.** N-574 DONE: tutor deployed on `academy-prod` (t4g.medium) as a container behind Caddy at `https://learn.quintt.co.in/tutor/*`, calling Bedrock Mantle directly (`openai.gpt-oss-20b`, `/v1`) via SigV4 on instance role `academy-tutor` — scoped `bedrock-mantle:CreateInference` + `ListModels` on `project/default`. N-574 gate passed 3/3 (citations in every run, identical chunk IDs; citation guard PR #7). N-575 DONE: Ollama `nomic-embed-text` on the app box, 768 dims asserted. R-17's verification closed. Open: N-582 (gateway features), N-583 (frontend tutor URL), N-576 (RDS cutover), N-577–N-579 (TTS deployments + S3). |

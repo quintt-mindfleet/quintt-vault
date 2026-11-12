@@ -2,7 +2,7 @@
 title: "BUILD-AWS-014 — SES + SNS Setup: email and OTP live before the RDS cutover"
 type: sop
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-12
 owner: Founder
 classification: internal
@@ -124,7 +124,10 @@ Scope the resource to the verified identity — never `ses:*` on `*`.
 
 ---
 
-## 4 — SNS (replaces Supabase OTP)
+## 4 — SNS (replaces Supabase OTP) — **NOT A PRIORITY**
+
+**Founder ruling (2026-11-12): SMS/OTP is NOT a priority; email verification is.** Set this up in
+parallel but let it wait until email and auth are done.
 
 ### 4.1 Create the OTP topic
 Console → **Amazon SNS** → **Topics** → **Create topic** → name **`academy-otp-sms`**, type
@@ -178,9 +181,10 @@ then hit `/v1/otp/verify` with the code (accepts) and with a wrong code (rejects
 
 | When | Action |
 |---|---|
-| Now | Request **SES production access**; start **SNS sender ID / DLT**; add the SES TXT + DKIM records at Wix |
-| Then | Verify domain + DKIM; create the SNS topic, Lambda, DynamoDB table; wire the API |
-| Before RDS cutover (N-576) | SES green (test email to a real address) and SNS green (OTP delivered to a real number) |
+| Now | Request **SES production access**; add the SES TXT + DKIM records at Wix; create **SES SMTP credentials** |
+| Then (priority) | Verify domain + DKIM; flip **Supabase Auth SMTP → SES** and decommission Resend (N-588) |
+| Later | SNS OTP topic + Lambda + table (N-586 — **not a priority**) |
+| Before RDS cutover (N-576) | SES green (test email delivered to a real address) |
 
 ---
 
@@ -207,4 +211,5 @@ then hit `/v1/otp/verify` with the code (accepts) and with a wrong code (rejects
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-12 | **SMS deprioritized; SMTP credentials added.** Founder ruling: SES (email verification) is the priority; SNS SMS/OTP is NOT a priority. §4 marked not-a-priority; §6 sequencing reordered (SES now → Supabase Auth SMTP → SES → SNS later); added **SES SMTP credentials** as a deliverable (needed for the Supabase Auth SMTP flip, N-588). | AG via session |
 | v1.0 | 2026-11-12 | Initial packet. SES + SNS land before the RDS cutover (Founder ruling). SES: production access, domain + Easy DKIM verification at Wix DNS, From address, configuration set, scoped IAM, test. SNS: OTP topic, India sender ID + TRAI DLT (longest pole), OTP Lambda + DynamoDB with TTL, `/v1/otp/request` + `/v1/otp/verify`, rate limit, IAM, test. academy-api integration checklist and acceptance criteria. | AG via session |
