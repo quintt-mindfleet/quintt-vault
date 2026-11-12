@@ -2,7 +2,7 @@
 title: "BUILD-AWS-014 — SES + SNS Setup: email and OTP live before the RDS cutover"
 type: sop
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-11-12
 owner: Founder
 classification: internal
