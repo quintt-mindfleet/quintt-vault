@@ -1,9 +1,9 @@
 ---
 title: "Academy Auth Migration Plan — Amazon Cognito"
 type: plan
-status: draft
-version: v1.0
-last_updated: 2026-11-12
+status: console-setup-complete
+version: v1.1
+last_updated: 2026-11-13
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 access: full-read-all-team
@@ -20,8 +20,13 @@ tags: [academy, auth, cognito, supabase, migration, ses, plan]
 
 # Academy Auth Migration Plan — Amazon Cognito
 
-> **Status: draft.** The Founder is evaluating Cognito; this document explains how it works and
-> what migrating auth from Supabase entails. **It is not approval to execute.**
+> **Status: console setup COMPLETE — code migration pending.** The Cognito user pool, app client, email
+> verification (via SES), and message templates are configured in the AWS console. **The code migration
+> (frontend SDK swap, API JWT validation, user password migration) has NOT started.** Supabase Auth and
+> Resend **cannot be decommissioned** until that code work is done and verified.
+>
+> **Decision (Founder, 2026-11-13):** Path B — straight to Cognito. The frontend/backend migration is
+> **parked** pending the RDS database migration (N-576). Once RDS is live, auth migration resumes.
 
 ## 1. Purpose
 
@@ -106,15 +111,58 @@ priority, SMS is not" ruling.
 | 3 | **Cognito auth migration** | the real auth move; needs the frontend + API work |
 | 4 | **SNS OTP** (SMS) | **not a priority** — defer until email + auth are done |
 
-## 8. Open questions (Founder)
+## 8. Cognito setup — what's configured (console)
 
-- **Path A or Path B?**
-- If Path B: forced password reset for all users, or dual-run Supabase auth during transition?
-- Own-domain email sender (custom Lambda) or Cognito's default sender?
-- Phone verification: email (avoid SMS cost/DLT) or SMS via SNS?
+| Field | Value |
+|---|---|
+| **User Pool ID** | `ap-south-1_EnA8V10rK` |
+| **User Pool ARN** | `arn:aws:cognito-idp:ap-south-1:486208158119:userpool/ap-south-1_EnA8V10rK` |
+| **App Client ID** | `2ij10slqa3pmmbuaqds375ste6` |
+| **App Client name** | `academy-web` |
+| **Region** | `ap-south-1` (Mumbai) |
+| **Email provider** | Amazon SES (region: ap-south-1) |
+| **FROM email** | `quintt.co.in` (verified domain) |
+| **FROM sender name** | Quintuple Academy |
+| **Callback URL** | `https://learn.quintt.co.in` |
+| **Sign-out URL** | `https://learn.quintt.co.in` |
+| **Auth flows** | Choice-based sign-in, SRP, refresh tokens |
+| **Token expirations** | Access/ID: 60 min, Refresh: 5 days |
+| **Password policy** | 8+ chars, number + special + uppercase + lowercase |
+| **Verification email** | Custom HTML template (branded, Quintuple Academy) |
+| **Invitation email** | Custom HTML template (branded, B2B institutional onboarding) |
+| **MFA** | Off (can enable later) |
+| **Threat protection** | Not activated (optional) |
+| **Hosted UI branding** | Skipped — custom login page in app |
+| **SES SMTP credentials** | Host: `email-smtp.ap-south-1.amazonaws.com`, Port: 587, TLS Required |
+
+## 9. Pending code migration (PARKED — not started)
+
+> **Status: PARKED.** Do not start until RDS migration (N-576) is complete.
+> The founder's directive: "lets not work on Frontend or backend now, lets make a note of all these. and park aside."
+
+The following work is required to actually migrate auth from Supabase to Cognito. **None of this has been done.**
+
+| # | Task | What it involves |
+|---|---|---|
+| 1 | **Frontend SDK swap** | Replace Supabase Auth SDK with `react-oidc-context` + `oidc-client-ts`. Update login/signup/logout flows. |
+| 2 | **API JWT validation change** | Backend currently validates Supabase JWTs (Supabase JWKS + issuer). Switch to Cognito JWKS (`/.well-known/jwks.json`) + Cognito issuer (`https://cognito-idp.ap-south-1.amazonaws.com/ap-south-1_EnA8V10rK`). |
+| 3 | **User password migration** | Supabase password hashes (PBKDF2/argon2) **cannot be ported** to Cognito. Options: (a) forced password reset for all users, (b) dual-run Supabase auth during transition. Decision: **forced reset** (Path B). |
+| 4 | **User attribute mapping** | Map Supabase user attributes (email, phone, `user_metadata`) to Cognito attributes. |
+| 5 | **Verification state migration** | Re-verify users in Cognito after migration. |
+| 6 | **Test sign-up + verification email** | Verify the Cognito verification email arrives via SES with the branded HTML template. |
+| 7 | **Test sign-in + JWT validation** | Verify the frontend gets Cognito JWTs and the backend validates them. |
+| 8 | **Decommission Supabase Auth + Resend** | Only after steps 1–7 are verified. Turn off Supabase Auth, delete Resend account/API keys. |
+
+## 10. Open questions (Founder)
+
+- **Path B confirmed** (straight to Cognito, forced password reset).
+- Own-domain email sender: **SES verified domain** (`quintt.co.in`) — using Cognito's SES integration, no custom Lambda.
+- Phone verification: **email only** (SMS/SNS not a priority).
+- Refresh token expiration: 5 days (may extend to 30 days later).
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
 | v1.0 | 2026-11-12 | Initial explainer. Cognito mental model (user pool / app client / identity pool); auth flow; email verification via SES (priority), phone via SNS or email; the migration reality (passwords cannot be ported, JWT validation changes); Path A (interim SES SMTP, then Cognito) vs Path B (straight to Cognito); sequencing SES → Supabase-SMTP-to-SES → Cognito → SNS OTP; open questions. | AG via session |
+| v1.1 | 2026-11-13 | Status: console setup complete. Added Cognito setup details (pool ID, app client, SES integration, email templates). Added pending code migration checklist (8 tasks, PARKED). Path B confirmed. Refresh token 5 days. Email-only verification. | AG via session |
