@@ -2,7 +2,7 @@
 title: "BUILD-RDS-APPLY — Aurora top-up and ledger repair (the lane's only write packet)"
 type: build
 status: living
-version: v1.2
+version: v1.3
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -31,8 +31,12 @@ tags: [build-packet, apply, aurora, phase-2, write-packet]
 >
 > **This is a write packet.** The authorized write set is **closed**: W0 cluster snapshot, then
 > COPY-restores into exactly `supabase_migrations.schema_migrations` (**✓ landed in run 1**),
-> `public.programmes`, `public.chunks`, **`public.profiles` (W2b, 0→20) and `public.payments`
-> (W2c, 0→7)** — the latter two added when run 1's drift probe measured them empty on Aurora
+> `public.programmes`, `public.chunks`, **`public.profiles` (W2b, 0→20), `public.payments`
+> (W2c, 0→7) and `public.coupons` (W2a, 0→2)** — coupons is the **FK parent of payments** and
+> was measured empty on Aurora when W2c's COPY tripped `payments_coupon_id_fkey` (halt rule 4,
+> correct stop). **Ordering discipline within the bounded set: parents before children —
+> coupons → payments; users → profiles. Children with unmet parents halt, never get
+> `coupon_id`-stripped.** — the latter two added when run 1's drift probe measured them empty on Aurora
 > (rule-3 halt worked; evidence-backed extension) — plus (drift-authorization) any of the nine
 > baseline tables the drift probe shows moved, plus one `ALTER TABLE … ENABLE ROW LEVEL
 > SECURITY` on `public.bookmark_ordering`, plus the **bounded DDL repair** from Step 2b (drop
@@ -138,6 +142,17 @@ psql "$PGURL" -X -A -t -c "SELECT slug || ' | ' || status || ' | ' || list_price
 Pass: 2 rows, the FDE ₹-price cell reads `1500000` minor units (per N-481; D27 wording), AG row
 present. Paste the row listing (it is catalogue data, not secrets).
 
+### Step 4a — W2a: coupons (FK parent of payments — must land first)
+
+```bash
+ssh -i ~/.ssh/academy-aws.pem -o BatchMode=yes -o ConnectTimeout=10 ec2-user@15.252.127.16 'U="$(docker exec docker-api-1 printenv DATABASE_URL 2>/dev/null)"; [ -n "$U" ] || U="$(docker exec docker-api-1 printenv SUPABASE_DB_URL 2>/dev/null)"; docker run --rm postgres:16-alpine pg_dump "$U" --table=public.coupons --data-only --no-owner --no-privileges' | psql "$PGURL" -X -v ON_ERROR_STOP=1 2>&1 | tail -3
+psql "$PGURL" -X -A -t -c "SELECT code || ' | ' || discount_pct || ' | ' || is_active FROM public.coupons ORDER BY code;"
+```
+
+Pass: **2 rows**, codes and activity flags matching the source. (The same probe that settled
+the other copy-targets runs here first: `coupons` DDL is identical on both sides — it's empty
+on Aurora only because 12-Nov never loaded it.) THEN run W2c (payments) — its FK now resolves.
+
 ### Step 4b — W2b/W2c: profiles and payments (same streaming pattern, data-only)
 
 ```bash
@@ -187,6 +202,7 @@ Ten parts + the pass table per step + the final parity table + drift-probe sets 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.3 | 2026-11-13 | W2c FK halt resolved: Aurora `coupons` is empty (0) while Supabase has 2, and payments' FK into coupons is unresolvable without the parent rows — the missed-load list is **six**, not five (coupons is the sixth). Authorized **W2a = coupon COPY (0→2), parent-first**, coupon DDL verified identical before the load. The drift-monitor row N-583's earlier posture confirmed one ACTIVE coupon (VTQFUCLR / ₹5-off coupon from 2026-11-11) — the 2-row target now includes that known row. | AG via session |
 | v1.2 | 2026-11-13 | Step-2b probe result measured and doctrine upgraded: `profiles`, `payments`, `chunks` are byte-identical on both sides; the lone structural divergence is **Aurora's extra `programmes.tenant_id`, which the live source does not have at all** (dropped-column attnum gap; Supabase dropped it after the 12-Nov tail apply `20261113000001`). Bounded authorization extended from nullability-only to **extra-column drop on Aurora** (empty table, 0 rows lost). Option chosen for the Step-2b halt: mirror the source structurally (`DROP COLUMN tenant_id`), probe first. That run's credential file stays in place and the W2 tables' diff is now on record. | AG via session |
 | v1.1 | 2026-11-13 | Amended on run 1's three correct halts: (1) standing port-22 egress-rotation clause (the trap fired mid-run, fifth time — egress moved `223.236.152.110` → `106.192.166.226`); (2) write set extended W2b/W2c (`profiles` 0→20, `payments` 0→7) on the drift probe's measurement — the missing-load list is actually five, not four; (3) new Step 2b DDL-parity probe + bounded align-to-source authorization (`DROP NOT NULL` on Aurora copy-targets only, diff pasted first) — the guard clause the `programmes.tenant_id` rule-4 halt demanded; parity close extended to profiles/payments/users/tenants. Run 1 state on record: W0 snapshot `academy-prod-pre-apply-2026-11-13` available; W1 ledger landed (66/`20261106120000`); W2 halted pre-load; W3/W4 not run. | AG via session |
 | v1.0 | 2026-11-13 | Initial write packet, scoped entirely from [[AUDIT-RDS-004-Results-2026-11-13-v1.0]]: closed write set (W0 snapshot; three COPY-restores; drift-authorized re-copy within the nine baseline tables only; one RLS flag). Streams-only transfers (no persisted dumps). `auth.users` copy dropped by decision (no referents — R4-F4). Drift-halt on identity plane. Ledger = wholesale copy of the source-of-truth table. Parity close gates N-590. | AG via session |
