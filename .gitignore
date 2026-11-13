@@ -25,3 +25,4 @@ _CENSUS/
 
 # Local legal-hold folder — law-firm reference only, never vault content
 _Legal-Hold/
+__pycache__/
