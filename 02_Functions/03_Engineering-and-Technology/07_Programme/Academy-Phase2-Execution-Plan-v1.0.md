@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.13
+version: v1.14
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.14 | 2026-11-13 | BUILD-A1 in flight. Probe phase measured the live box layout (packet's path assumptions corrected by the executor); IPv6-vs-private-IPv4 pinned as the flip discriminator; founder-password problem resolved by doctrine (no live personal credential in any relay) → one-time smoke account authorized as the auth proof. Flip write still pending. | AG via session |
 | v1.13 | 2026-11-13 | **BUILD-A1 (N-590) authored** — the flip packet: two writes (env line + restart), rollback drill built *into* the run (measured both directions), smoke barrage from the proven audit suite standing as the run's PASS gate. This is the packet whose completion ends "provisioned ≠ flipped." | AG via session |
 | v1.12 | 2026-11-13 | The one outstanding U-lane question from N-622 resolved (Founder: coupons were test rows, not campaigns — deletion was intentional hygiene). The remediation lane has **no outstanding anomalies**; only a provenance tick (bookmark_ordering) remains, non-blocking. Next packet: **BUILD-A1 (N-590)** — the flip itself. | AG via session |
 | v1.11 | 2026-11-13 | **N-622 DONE (verdict PASS) — Aurora is a faithful mirror.** Eight write units landed (snapshot → ledger → DDL mirror → programmes → coupons → profiles → payments → chunks → RLS), five halts absorbed, parity close all-PASS. N-590's gate is met on evidence; the flip lane (A → smoke → tutor-swap) is now authorizable. | AG via session |
