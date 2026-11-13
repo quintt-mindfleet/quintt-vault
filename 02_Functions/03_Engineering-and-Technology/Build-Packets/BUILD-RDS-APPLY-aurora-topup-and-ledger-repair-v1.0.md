@@ -2,7 +2,7 @@
 title: "BUILD-RDS-APPLY — Aurora top-up and ledger repair (the lane's only write packet)"
 type: build
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -30,11 +30,16 @@ tags: [build-packet, apply, aurora, phase-2, write-packet]
 > (the flip is N-590+, which this packet gates).
 >
 > **This is a write packet.** The authorized write set is **closed**: W0 cluster snapshot, then
-> COPY-restores into exactly `supabase_migrations.schema_migrations`, `public.programmes`,
-> `public.chunks`, plus (drift-authorization) any of the nine baseline tables the drift probe shows
-> moved since 11:00 UTC, plus one `ALTER TABLE … ENABLE ROW LEVEL SECURITY` on
-> `public.bookmark_ordering`. **Nothing else may be created, altered, or deleted.** Any other need
-> is a stop-and-report.
+> COPY-restores into exactly `supabase_migrations.schema_migrations` (**✓ landed in run 1**),
+> `public.programmes`, `public.chunks`, **`public.profiles` (W2b, 0→20) and `public.payments`
+> (W2c, 0→7)** — the latter two added when run 1's drift probe measured them empty on Aurora
+> (rule-3 halt worked; evidence-backed extension) — plus (drift-authorization) any of the nine
+> baseline tables the drift probe shows moved, plus one `ALTER TABLE … ENABLE ROW LEVEL
+> SECURITY` on `public.bookmark_ordering`, plus the **bounded DDL repair** from Step 2b (drop
+> NOT NULL on Aurora's copy-target tables only where the source column allows NULL, after the
+> diff is on record). **Nothing else may be created, altered, or deleted.** Any other need is a
+> stop-and-report. The standing OPS-ACCESS-001 port-22 egress rotation (authorize current `/32`,
+> revoke stale `/32`s, BEFORE/AFTER snapshots) is authorized whenever the trap fires mid-run.
 >
 > Credential discipline unchanged: operator file → memory → removed; SSH tunnel; never printed.
 
@@ -81,7 +86,25 @@ Aurora side: the identical UNION query through the tunnel. Paste both sets side 
 per table); Aurora equals them on the eight (`programmes`/`chunks`/`auth.users`/ledger excepted by
 design), and identity-plane tables equal on both. Halt rule 3 decides.
 
+### Step 2b — DDL parity probe on the copy targets (read-only; gates the copies)
+
+```bash
+psql "$PGURL" -X -A -t -c "SELECT table_name || '.' || column_name || ' ' || data_type || ' ' || is_nullable FROM information_schema.columns WHERE table_schema='public' AND table_name IN ('programmes','profiles','payments','chunks') ORDER BY 1,2;"
+```
+
+and the **same projection against Supabase** via the box pattern (ephemeral client, URL in
+place). Paste both lists plus their `diff`. **Authorized repair (bounded):** where the source
+allows NULL and Aurora says NOT NULL → `ALTER TABLE <table> ALTER COLUMN <col> DROP NOT NULL`
+on Aurora only (run 1's rule-4 halt was exactly this class at `programmes.tenant_id` —
+`ERROR: null value in column "tenant_id" … violates not-null constraint` on the live source
+row `ai_governance`, which carries NULL). Align Aurora to the live source; never fabricate
+values. **Any other divergence class (type, default, missing column) → paste the diff and
+stop** — that becomes its own row.
+
 ### Step 3 — W1: the ledger (schema + data, from source of truth)
+
+**(✓ landed in run 1: 66 rows, head `20261106120000`.)** Verify with the pass query below; do
+not redo the copy.
 
 ```bash
 ssh -i ~/.ssh/academy-aws.pem -o BatchMode=yes -o ConnectTimeout=10 ec2-user@15.252.127.16 'U="$(docker exec docker-api-1 printenv DATABASE_URL 2>/dev/null)"; [ -n "$U" ] || U="$(docker exec docker-api-1 printenv SUPABASE_DB_URL 2>/dev/null)"; docker run --rm postgres:16-alpine pg_dump "$U" --table=supabase_migrations.schema_migrations --no-owner --no-privileges' | psql "$PGURL" -X -v ON_ERROR_STOP=1 2>&1 | tail -5
@@ -100,6 +123,15 @@ psql "$PGURL" -X -A -t -c "SELECT slug || ' | ' || status || ' | ' || list_price
 
 Pass: 2 rows, the FDE ₹-price cell reads `1500000` minor units (per N-481; D27 wording), AG row
 present. Paste the row listing (it is catalogue data, not secrets).
+
+### Step 4b — W2b/W2c: profiles and payments (same streaming pattern, data-only)
+
+```bash
+ssh -i ~/.ssh/academy-aws.pem -o BatchMode=yes -o ConnectTimeout=10 ec2-user@15.252.127.16 'U="$(docker exec docker-api-1 printenv DATABASE_URL 2>/dev/null)"; [ -n "$U" ] || U="$(docker exec docker-api-1 printenv SUPABASE_DB_URL 2>/dev/null)"; docker run --rm postgres:16-alpine pg_dump "$U" --table=public.profiles --table=public.payments --data-only --no-owner --no-privileges' | psql "$PGURL" -X -v ON_ERROR_STOP=1 2>&1 | tail -3
+psql "$PGURL" -X -A -t -c "SELECT (SELECT count(*) FROM public.profiles) || ' profiles, ' || (SELECT count(*) FROM public.payments) || ' payments';"
+```
+
+Pass: `20 profiles, 7 payments`.
 
 ### Step 5 — W3: the corpus (18 MB, IDs and embeddings preserved)
 
@@ -141,4 +173,5 @@ Ten parts + the pass table per step + the final parity table + drift-probe sets 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | Amended on run 1's three correct halts: (1) standing port-22 egress-rotation clause (the trap fired mid-run, fifth time — egress moved `223.236.152.110` → `106.192.166.226`); (2) write set extended W2b/W2c (`profiles` 0→20, `payments` 0→7) on the drift probe's measurement — the missing-load list is actually five, not four; (3) new Step 2b DDL-parity probe + bounded align-to-source authorization (`DROP NOT NULL` on Aurora copy-targets only, diff pasted first) — the guard clause the `programmes.tenant_id` rule-4 halt demanded; parity close extended to profiles/payments/users/tenants. Run 1 state on record: W0 snapshot `academy-prod-pre-apply-2026-11-13` available; W1 ledger landed (66/`20261106120000`); W2 halted pre-load; W3/W4 not run. | AG via session |
 | v1.0 | 2026-11-13 | Initial write packet, scoped entirely from [[AUDIT-RDS-004-Results-2026-11-13-v1.0]]: closed write set (W0 snapshot; three COPY-restores; drift-authorized re-copy within the nine baseline tables only; one RLS flag). Streams-only transfers (no persisted dumps). `auth.users` copy dropped by decision (no referents — R4-F4). Drift-halt on identity plane. Ledger = wholesale copy of the source-of-truth table. Parity close gates N-590. | AG via session |
