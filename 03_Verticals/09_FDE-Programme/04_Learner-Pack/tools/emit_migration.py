@@ -101,10 +101,11 @@ def emit(version, tmode, tref):
             lessons_meta[cid] = dict(uuid=str(uuid.uuid5(NS, f"https://quintt.co.in/fde/lesson/{cid}")),
                                      module=m["uuid"], seq=i,
                                      fm_json=fm_to_json(cid, d["fm_text"]))
-    # tenant clause
-    if tmode == "slug":
-        tcte = (f"t AS (SELECT id FROM tenants WHERE slug = '{esc(tref)}'), "
+    # tenant clause (P1.5d: tenants keyed by name — no slug column; 3 tenants on the box)
+    if tmode in ("slug", "name"):
+        tcte = (f"t AS (SELECT id FROM tenants WHERE {tmode} = '{esc(tref)}'), "
                 f"chk AS MATERIALIZED (SELECT 1/(SELECT count(*) FROM t) AS one)")
+        assert tcte.count("(") == tcte.count(")"), "tenant CTE paren balance"
         tselect = "t, chk"
         tcol    = "t.id"
     else:
@@ -204,7 +205,7 @@ def emit_d4(version, mods, lessons_meta):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--tenant-mode", choices=["slug", "uuid"], required=not "--dry-run" in sys.argv)
+    ap.add_argument("--tenant-mode", choices=["slug", "name", "uuid"], required=not "--dry-run" in sys.argv)
     ap.add_argument("--tenant-ref", default=None)
     ap.add_argument("--version", default=None, help="YYYYMMDDhhmmss; must sort after ledger head")
     ap.add_argument("--dry-run", action="store_true")
