@@ -1,0 +1,177 @@
+---
+title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
+type: plan
+status: living
+version: v1.0
+last_updated: 2026-11-13
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+access: full-read-all-team
+persona_routing:
+  - ctopod
+  - masterpod
+  - pmopod
+  - engineer
+related:
+  - "[[academy-platform-completion-tracker]]"
+  - "[[Academy-Programme-Catalogue-v1.0]]"
+  - "[[Academy-Delivery-Roadmap-2026-Q4-v1.0]]"
+  - "[[AWS-Activate-Credit-and-Supabase-Migration-v1.0]]"
+  - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
+  - "[[Academy-Frontend-Completion-Plan-v1.0]]"
+  - "[[ADR-ENG-003-Inference-Gateway-Without-LiteLLM-v1.0]]"
+  - "[[AUDIT-RDS-001-ledger-reconciliation-v1.0]]"
+  - "[[FDE-Programme-Blueprint-v1.0]]"
+vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/07_Programme/Academy-Phase2-Execution-Plan-v1.0.md"
+tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
+---
+
+# Academy Phase 2 Execution Plan
+
+> **Written 13 Nov 2026 at Phase 2 entry.** Phase 0 (tutor + embeddings on AWS) is DONE and
+> evidenced; Phase 1 (RDS cutover) is recorded DONE on the Founder's statement today, with the
+> ledger post-check running after the fact. This document fixes what Phase 2 builds and in what
+> order. **Task state lives only in [[academy-platform-completion-tracker]] (rows N-590–N-616);
+> this plan says why and in what order, not where each row stands.**
+
+## 1. Phase entry — what is true today
+
+| Fact | Evidence |
+|---|---|
+| **Phase 0 complete** | N-574 / N-575 DONE 2026-11-12: text tutor on `academy-prod` (t4g.medium) behind Caddy `/tutor/*`, calling Bedrock Mantle directly (`openai.gpt-oss-20b`) via the IAM instance role (`bedrock-mantle:CreateInference` + `ListModels` on `project/default`); gate passed 3/3 — citations in every run, identical chunk IDs across three queries. Ollama `nomic-embed-text` on the box, 768 dims asserted. |
+| **Phase 1 complete (RDS cutover)** | N-576 DONE 2026-11-13, Founder-stated: RDS reachable at `academy-prod.cluster-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com:5432`; one event per D32 — schema + production data + FDE content carried together. |
+| **Phase 1 evidence is partial** | [[AUDIT-RDS-001-ledger-reconciliation-v1.0]] runs as the **post-check**: production-ledger reconciliation plus content counts against migration ADR §8.2's baseline (progress 70 · certificates 1 · enrollments 16 · assessment_attempts 280 · lessons 25, and zero active enrollments with `granted_by IS NULL`). The `cluster-` endpoint naming suggests Aurora-class provisioning against the ADR's vanilla-RDS sizing (~$14–20/mo); engine, instance class and cost are settled in the same check. **If the post-check finds gaps, N-576 reopens.** |
+| **SES is live** | N-587: production access granted, `quintt.co.in` verified at Wix, Easy DKIM on, MAIL FROM `mail.quintt.co.in`, quota 50,000/24 h at 14/s. |
+| **Cognito console is configured** | [[Academy-Auth-Migration-Plan-Cognito-v1.0]] §8 — pool `ap-south-1_EnA8V10rK`, app client `academy-web`, SES email integration, branded templates. The 8-task code migration un-parks today as workstream D. |
+| **FDE canon is authored** | 36 chapters in `03_Verticals/09_FDE-Programme/01_Canon/` (5 strands × units × 3; `F{strand}.{unit}.{lesson}`); 108 tutor voiceover scripts committed 9 Nov 2026. |
+| **The tutor corpus has no FDE** | 0 of ~1,153 chunks are FDE — reindex is workstream H (N-616). |
+
+## 2. The scope — six workstreams
+
+Each workstream below is a set of tracker rows; the row carries the state and the evidence.
+Cross-programme context lives in [[Academy-Programme-Catalogue-v1.0]] §5 (phase definitions).
+
+### A — API → RDS cutover (immediate)
+
+The Phase 1 event moved the database; workstream A proves the services actually ride it.
+
+| # | Row | Task | Done when |
+|---|---|---|---|
+| A1 | N-590 | `DATABASE_URL` swap in the API: Supabase → RDS endpoint | API boots on the RDS connection; credentials in env/Secrets Manager, never committed |
+| A2 | N-591 | Smoke test: representative endpoints against RDS (lessons, progress, assessments, programmes) + re-pointed hosted smoke suite | Responses recorded in tracker §9 |
+| A3 | N-592 | Tutor DB connection swap + N-574 determinism gate re-run against RDS | Three real queries return the same cited chunk IDs on RDS |
+
+### B — FDE programme build
+
+Everything the Foundations (AI Governance) programme has, for FDE — the pack must be
+**DB-backed**, replacing the static `fde-syllabus.ts` JSON (I-04). Source canon:
+[[FDE-Programme-Blueprint-v1.0]]; content lives in `academy-platform` migrations (N-200).
+
+| # | Row | Task | Done when |
+|---|---|---|---|
+| B1 | N-593 | Curriculum content: 36 lessons / 5 strands / 120 hours — lesson content, frontmatter, `learner_content` as chain migrations | The 36 FDE chapters exist in the DB with the N-216 activity shape; static syllabus retired |
+| B2 | N-594 | Assessment item bank: items, answers, `source_quote`s; pool ≥ 15 per lesson (D23); D24 rules — AG is SME, coverage matrix; quotes exact-and-contiguous (N-60); global binding assertion extended to FDE (N-53) | 36/36 lessons bind items; validator green; SME sign-off recorded |
+| B3 | N-595 | Capstone flow: submission → rubric → viva request → viva record → certificate (blueprint §5: 70% / ≥2 / no critical failure) | FDE capstone runs end to end on the existing machinery; one-rubric model holds (C-12) |
+| B4 | N-596 | Certificate issuance: PDF artifacts, `verify_code` | FDE certificate issues on viva pass (idempotent, D16) and verifies publicly; holder name precondition (B-28) |
+| B5 | N-597 | Enrollment & payments: enrollment flow, payment SKU, ₹15,000 **final** | An FDE enrollment activates on payment; coupons capped 50% (B-02); no GST wording anywhere (D27) |
+| B6 | N-598 | Onboarding: data, profiles, tenant metadata; AI Governance completion gates FDE entry (catalogue) | An FDE learner's onboarding persists; direct FDE entry refused |
+
+### C — TTS (complete before the frontend)
+
+| # | Row | Task | Done when |
+|---|---|---|---|
+| C1 | N-599 | S3 bucket for voiceover audio (ADR-P010; extends N-579) — private, presigned-only | Bucket created, policy + lifecycle in `academy-infra` |
+| C2 | N-600 | `lesson_voiceovers` table on RDS: `(lesson_id, language, segment, audio_url)`, RLS on (extends N-579) | Migration applied; ordinary migration, post-cutover chain |
+| C3 | N-601 | TTS Deployment 1: Indic-Speak on `g5.4xlarge` (ADR-P007 / P009 v1.1; window per ADR-P008 v1.1); generates the launch scope (extends N-577) | Model serving in the 4:30–6:30 PM window; text tutor stays 24/7 first line |
+| C4 | N-602 | Deployment 2 (batch): launch scope WS-T1 S01–S10, English + Tamil (20 files; hard floor 5), written to S3 (ADR-P010; extends N-578) | 20 voiceover files in S3, catalogued in `lesson_voiceovers` |
+| C5 | N-603 | API serves presigned S3 URLs for playback, scoped per lesson/language/segment | Frontend can fetch audio securely; no public bucket reads |
+
+### D — Cognito auth migration (the parked 8 tasks, un-parked today)
+
+Executes [[Academy-Auth-Migration-Plan-Cognito-v1.0]] §9 one-to-one. **Path B is the ruling:**
+straight to Cognito, forced password reset for the ~45 existing users.
+
+| # | Row | Task |
+|---|---|---|
+| D1 | N-604 | Frontend SDK swap — `react-oidc-context` + `oidc-client-ts` replace Supabase Auth SDK |
+| D2 | N-605 | API JWT validation — Cognito JWKS + issuer replace Supabase JWKS/issuer (hard item) |
+| D3 | N-606 | Password migration — forced reset, with user comms before the flip (hard item) |
+| D4 | N-607 | Attribute mapping — email/phone/`user_metadata` → Cognito, incl. the `tenant_id` claim the RLS layer reads (N-420) |
+| D5 | N-608 | Verification state migration — no verified learner regresses |
+| D6 | N-609 | Test sign-up — SES delivers the branded verification email |
+| D7 | N-610 | Test sign-in — Cognito JWTs validate through the API end to end |
+| D8 | N-611 | Decommission Supabase Auth + Resend — only after D1–D7 verified |
+
+### E — Infrastructure & routing
+
+| # | Row | Task |
+|---|---|---|
+| E1 | N-612 | Finalize the tutor URL the frontend connects to (`VITE_TUTOR_URL=https://learn.quintt.co.in/tutor`; carries N-583) |
+| E2 | N-613 | Gateway scope defined (carries N-582): which routes/services the in-app gateway exposes — rate limiting first, virtual keys/budgets, model routing last per ADR-ENG-003 |
+| E3 | N-614 | Security-group tightening: replace `0.0.0.0/0` with specific IPs **after the migration settles** — deliberately last |
+
+### H — Hardening backlog (the catalogue's core Phase 2 definition)
+
+- **The 13 PILOT-GATE rows** (B-07, B-25, B-27, B-28, B-34, B-48, B-56, C-23, F-01, F-03, F-04,
+  F-06, G-01). On RDS these become ordinary migration work against a real database with backups
+  and PITR; B-27 and the B-22/B-23 out-of-band class are expected to close with the
+  AUDIT-RDS-001 post-check — do not move the PILOT-GATE count until it lands.
+- **N-615 — INC-001**: admin-students route 500 on RDS (objects verified in the chain 30 Oct).
+- **N-616 — FDE reindex into the tutor corpus** after B1: re-chunk + re-embed with the unchanged
+  model (N-575); the N-574 gate re-run so FDE lessons are citable; corpus stays free of
+  item-bank/answer-key text (V-09e, E-03).
+
+## 3. Order and dependency rules
+
+- **A first, immediately.** Everything else in Phase 2 measures against a database that is
+  actually RDS.
+- **Then B, C, D, E, H in parallel** across lanes, subject to these rules:
+  - D needs A stable — the cutover changes auth-adjacent environment.
+  - C4 needs C3's GPU window; C5 needs C1 + C2.
+  - B5/B6 coordinate with D on enrolment entry; B done-criteria do not wait on D.
+  - H runs continuously; N-616 runs only after B1 lands content.
+  - E3 runs last — no open network moves while services are being flipped. Known trap: the
+    port-22 `/32` has fired five times on operator-IP churn (N-394/N-396); the fix must not
+    trade reachability for lock-in.
+- **Phase 3 frontend redesign stays deferred.** Its start gate
+  ([[Academy-Frontend-Completion-Plan-v1.0]] §7) is unchanged and now reads off this phase —
+  N-576 done (recorded), N-582, N-577–N-579, hardening, N-583.
+
+## 4. Rulings applied at phase entry
+
+1. **D27 governs FDE pricing** (Founder, 2026-11-13): ₹15,000 **final**, no "+GST" wording — we
+   are not GST-registered. The brainstorm line "Rs 15,000 + GST" is corrected in tracker N-597.
+2. **N-576 is DONE on Founder-stated evidence**, with AUDIT-RDS-001 re-scoped as a post-check.
+   The tracker's evidence rule is satisfied by the statement plus the endpoint; measurement lands
+   after the fact. Gaps reopen the row.
+3. **Database cost reconciles against ADR §8.3** (~$14–20/mo). The `cluster-` endpoint is named
+   in the post-check so the vault stops pricing a vanilla RDS the account may not be running.
+4. **No public claim ahead of product** (build rule 2): Phase 2 changes no site copy until the
+   corresponding row is DONE.
+5. **Mock stays off** (N-103): the tutor never answers without retrieval, during Phase 2 work or
+   after it.
+6. **Naming:** the platform is **Quintuple Academy** (formerly MindFleet Academy Platform); the
+   programmes are **AI Governance** and **FDE**. Historical documents keep historical wording.
+
+## 5. What Phase 2 is not
+
+- Not the frontend lesson-module redesign (Phase 3; separate arena account, one repo at a time).
+- Not SNS SMS/OTP (N-586 — explicitly NOT PRIORITY; email verification carries the phase).
+- Not the website packet (N-580 — its own small packet, S3 + CloudFront).
+- Not Phase 1 rework: if A2/A3 surface cutover defects they land in the tracker as findings, not
+  as a re-opened phase.
+
+## 6. Phase 2 done definition
+
+Phase 2 closes when, **on production over RDS**: the API and tutor are verified against RDS
+(A2/A3); a learner can enrol, pay (SKU recorded), learn, submit the capstone, pass the viva and
+hold a publicly verifiable FDE certificate; the WS-T1 S01–S10 voiceovers (en+ta) play through
+presigned URLs; auth runs on Cognito with Supabase Auth and Resend decommissioned; the tutor
+cites FDE lessons when asked FDE questions; the 13 PILOT-GATE rows are DONE; and every row
+N-590–N-616 is DONE with evidence in tracker §9.
+
+## CHANGELOG
+
+| Version | Date | Change | Author |
+|---|---|---|---|
+| v1.0 | 2026-11-13 | Initial plan at Phase 2 entry. Records the phase state (Phase 0 evidenced DONE; Phase 1 DONE Founder-stated with the AUDIT-RDS-001 post-check pending; SES live; Cognito console configured; FDE canon authored; 0/~1,153 FDE chunks). Fixes six workstreams — A (API→RDS), B (FDE programme build), C (TTS), D (Cognito, the un-parked §9 eight), E (infra & routing), H (hardening: 13 PILOT-GATE rows, INC-001, FDE reindex) — with tracker rows N-590–N-616, dependency rules (A first; then parallel lanes; E3 last), and six entry rulings incl. D27 governing FDE pricing (₹15,000 final, no "+GST"). | AG via session |
