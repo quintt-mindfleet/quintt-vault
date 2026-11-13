@@ -26,7 +26,8 @@ hold for COMMIT to print.
 | Local cleanup | `…/migration/BUILD-B1-D3b-local-cleanup.sql` | first guarded cleanup — FK-guard fired on 372 stale assessment_items (evidence; kept) |
 | `…/migration/BUILD-B1-D3b2-local-cleanup.sql` | second guarded cleanup — item-holder guard fired on 372 `assessment_item_keys` (evidence; kept) |
 | `…/migration/BUILD-B1-D3p-local-debris-map.sql` | self-fired on id-less `assessment_item_keys` (evidence; kept) |
-| `…/migration/BUILD-B1-D3p2-local-debris-map.sql` | **run this one:** debris map v2 — no id assumptions, per-holder isolation |
+| `…/migration/BUILD-B1-D3p2-local-debris-map.sql` | ran: map complete (evidence; kept) |
+| `…/migration/BUILD-B1-D3b4-local-cleanup.sql` | **run this one:** map-derived exact cleanup (drift-guard; counted deletes 372/372/37/13; runtime-untouched assert) |
 | `…/migration/BUILD-B1-D3b3-local-cleanup.sql` | superseded before completing (layer-4 `progress` broke the id-model; held for evidence) | generic FK-closure walk + allow-list `{lessons 37, items 372, keys 372}`, deepest-first deletes, anchor insert |
 | Probes | `…/tools/BUILD-B1-P0-probes.sql`, `…-P1p5a/b/c/d/e…sql` | read-only recon that shaped the migration |
 | Tooling | `…/tools/build_pack_records.py`, `verify_pack.py`, `emit_migration.py` | deterministic emit + gates |
@@ -58,6 +59,7 @@ P1.5e: names unique 3/3; AG carrier = `MindFleet Academy` exactly one → `--ten
 2c. **D3 gate-fire 3 (local):** D3b2's item-holder guard found layer 3: `assessment_item_keys.item_id → assessment_items` (372 rows). Zero writes committed (rollback). Successor **D3b3** generalizes: walks the FK graph above `lessons`, enumerates the full dependent closure with exact counts, allow-list asserts exactly `{lessons:37, assessment_items:372, assessment_item_keys:372}` (anything else = named stop), deletes deepest-first with per-table rowcount notices.
 2a. **D3 gate-fire 4 (local):** D3b3's closure walker found layer 4 = `progress(lesson_id)` — a RUNTIME table with no `id` PK (not seed content). Crash-rolled-back before any delete (allow-list never evaluated). Deleting runtime rows is a scope decision, not mechanics → **D3p read-only debris-map probe** ships first (every FK holder of lessons/items/keys: counts, ondelete action, has-id). D3b4's allow-list is then decided ON DATA — including whether founder consents to clearing local runtime debris (progress/activity_submissions rows tied to stale lessons).
 2ab. **D3p probe self-fire:** first debris-map probe assumed `id` on `assessment_item_keys` too (keyed by item_id) — transaction aborted before payload; psql rc=0 masking noted by runner. **D3p2** removes all id-assumptions (referenced-column value sets; per-holder EXCEPTION isolation), adds shapes for both id-less tables, and runs with ON_ERROR_STOP=1 for fail-fast signalling.
+2abc. **Debris map COMPLETE (D3p2, fail-fast):** all 5 FK edges onto the stale sets enumerated — everything is `ON DELETE CASCADE` (silent-by-design schema: hence explicit counted deletes, doctrine vindicated); live debris = keys 372 → items 372 → lessons 37 → modules 13 ONLY; **`progress`/`activity_submissions`/`assessment_attempts` carry 0 stale refs** (the runtime-consent question dissolved — no runtime rows to delete; the layer-4 crash had been the walker's id-assumption, not entanglement). **D3b4** = final cleanup: exact-state pre-asserts (13/37/372/372/anchor-absent), dynamic drift-guard re-verifying every holder's refs against the map (unknown holder/edge/count → named stop), counted deletes deepest-first with rowcount asserts, anchor insert, post-asserts incl. `progress` still = 70 (runtime-untouched proof).
 2b. **Emission determinism:** two consecutive emits byte-identical; manifest hash table cross-verified at emit (abort-on-drift).
 3. F4.1.2 canon one-key completion (`sandbox_required: pyodide`) applied earlier per packet D7b — in the applied fm bytes.
 
@@ -65,7 +67,7 @@ P1.5e: names unique 3/3; AG carrier = `MindFleet Academy` exactly one → `--ten
 
 | ID | What | Gate |
 |---|---|---|
-| D3b→D3b3 | Local rehearsal cleanup + anchor + local apply + local D4 — D3b guard-fired on stale assessment_items; **D3b2 shipped** (deletes items layer under exact-state + FK guards) | founder; file shipped |
+| D3b→D3b4 | Local rehearsal cleanup + anchor + local apply + local D4 — D3b guard-fired on stale assessment_items; **D3b2 shipped** (deletes items layer under exact-state + FK guards) | founder; file shipped |
 | D6 | `fde-syllabus.ts` retirement (frontend stage) | frontend lane |
 | — | Platform-repo commit of the migration file in `academy-platform` | standard flow |
 | — | RDS anchor presentation-field mirror-check into local payload (non-blocking) | records lane |

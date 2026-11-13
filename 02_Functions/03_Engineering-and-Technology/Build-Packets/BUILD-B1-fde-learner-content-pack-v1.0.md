@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.13
+version: v1.14
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -214,6 +214,8 @@ c. tracker N-593 → DONE when D4 is green (D5/D6 ride the frontend stage).
 
 ---
 
+> **v1.14 — map complete; D3b4 final.** D3p2 (fail-fast) mapped all 5 edges: every FK is CASCADE; debris = keys 372/items 372/lessons 37/modules 13; ZERO runtime refs (progress 70 untouched, submissions/attempts 0) → **no founder consent question needed**. D3b4: pre-asserts + per-holder drift-guard against the map + counted deepest-first deletes + runtime-untouched post-assert. Design note banked: schema's CASCADEs make blind deletes silent — the counted-explicit discipline is the counter.
+
 > **v1.13 — probe v2:** D3p self-fired on a second id-less table (`assessment_item_keys`, keyed by item_id). D3p2 builds per-target stale-value sets on whichever column each FK references, isolates every dynamic count with EXCEPTION blocks, adds shape dumps for both id-less tables, runs ON_ERROR_STOP=1. Lesson banked: never assume surrogate `id` PKs in this schema's bridge tables.
 
 > **v1.12 — layer 4 is runtime data.** D3b3's walker hit `progress(lesson_id)` (no `id` PK): ENUMERATION broke before the allow-list — clean rollback. Two lessons banked: ① the local stale surface is entangled with runtime tables (progress, possibly activity_submissions), which are user-scope deletions requiring explicit founder consent on counted numbers; ② the walker needs count-driven handling for id-less tables. D3p probe (read-only debris map incl. ondelete actions + has_id per holder) precedes D3b4; deletion scope then set on the map, founder-signed.
@@ -265,6 +267,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.14 | 2026-11-13 | Debris map landed (all CASCADE, no runtime refs) → D3b4 shipped; consent gate dissolved. |
 | v1.13 | 2026-11-13 | D3p self-fire absorbed (id-less keys table) → D3p2 shipped (no id assumptions; isolated holder probes). |
 | v1.12 | 2026-11-13 | Layer-4 `progress` gate-fire absorbed; D3p debris-map probe shipped; D3b4 scope awaits founder call on runtime-row deletion. |
 | v1.11 | 2026-11-13 | D3b2 guard-fire absorbed (keys layer) → D3b3 shipped (generic FK-closure walk + allow-list). |
