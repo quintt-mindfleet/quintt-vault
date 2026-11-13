@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.5
+version: v1.6
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -47,8 +47,18 @@ AG enrollment → `status='completed'` ⟦P1: measure who writes 'completed' + a
 ## §3 Gates
 G1 one-txn settlement, replay-safe (composite unique) · G2 no standalone-FDE purchasable path (sku 'fde' only ever written by a bundle settlement) · G3 FDE starts `enrolled`; flips only on AG `completed`; auditable · G4 preview positive (F1.1.1/2) + negative (F1.1.3) read tests · G5 50% coupon cap + no GST wording · G6 read-back of a test bundle: 2 payments / 2 enrollments / 1 allocation / counter incremented; rollback-equivalence.
 
+### §3a P1 results (13-Nov, rc=0) — ALL remaining unknowns closed
+
+| Unknown | Measured answer |
+|---|---|
+| Preview mechanism | **DB-driven, not hardcoded:** `programmes.preview_lesson_count` + `requires_active_enrollment_after_preview`; repos compute `is_preview = (sequence <= preview_lesson_count)` (`ModuleRepository.ts:30-31`, `lessons.ts:175-176`). **FDE preview = `UPDATE programmes SET preview_lesson_count=2 WHERE slug='fde'`** — zero code change for the demo surface |
+| Coupon 50% cap | API-enforced: `COUPON_MAX_PERCENT` env (default 50), create `admin/coupons.ts:82`, patch `:112`, fixed-value-below-gross `:60`. DDL-free by design |
+| Webhook handler | `academy-api/src/routes/webhooks.ts`; idempotency on provider_reference at :124–125 — must be extended to the composite (provider_reference, sku) settlement |
+| Completion signal | **No DB triggers** (P1.2=0 rows); `enrollments.status='completed'` is written by exactly two code paths — `routes/certificates.ts:113` and `services/CertificateService.ts:161` — i.e., **certificate issuance flips enrollment to completed**. Lesson completion is engine-only (`ProgressRepository` monotonic, `completion_source='server'`; AssessmentService gate). **Flip hook = CertificateService completion path → FDE `enrolled`→`active`** (single writer site, two call points) |
+| Retrospective catch: has anyone completed? | 0 enrollments at 'completed' yet — flip listener lands before its first real event; no retro-fix needed. `metrics_completions_summary`, `module_progress`, `progress` present for future assertions |
+
 ## §4 Sequence
-1. P0 ✅ (v1.4 results above). 2. **P1** (below): completed-enrollment signal + trigger census (RDS) + academy-api reads (AG preview rule, coupon-cap enforcement, webhook handler, who sets 'completed'). 3. Migrations: m00 composite uniqueness; m01 counter + allocations tables; m02 programmes fde → live (rollout step, content already on RDS). 4. API + frontend implementation. 5. Prod apply + G1–G6 evidence → N-597 CLOSED.
+1. P0 ✅ (v1.4 results above). 2. **P1** (below): completed-enrollment signal + trigger census (RDS) + academy-api reads (AG preview rule, coupon-cap enforcement, webhook handler, who sets 'completed'). 3. Migrations: m00 composite uniqueness; m01 counter + allocations tables; m02 rollout — programmes fde → live + preview_lesson_count=2 (assert the columns exist first; content already on RDS). 4. API + frontend implementation. 5. Prod apply + G1–G6 evidence → N-597 CLOSED.
 
 ## §5 Migrations DDL (engine-facing)
 
@@ -72,6 +82,7 @@ CREATE TABLE bundle_seat_allocations (
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
+| v1.6 | 2026-11-13 | P1 absorbed: preview = preview_lesson_count column flip (no code); flip hook = CertificateService completion writers (certificates.ts:113 / CertificateService.ts:161); coupon cap = COUPON_MAX_PERCENT env; webhook idempotency extension point named. **All unknowns closed; engine-implementable.** |
 | v1.5 | 2026-11-13 | P0 rev2 absorbed: settlement redesigned onto measured schema — composite (provider_reference, sku) uniqueness (single-column index made N-359 impossible); enrollments-status gating (entitlements empty/unused); seat evidence via allocations table (no payments.metadata); discount_cents off-limits (coupon pair check); programmes.fde='locked'→'live' rollout step; coupons app-side cap ⟦P1⟧. |
 | v1.4 | 2026-11-13 | P0.1 column-name miss corrected (rev2 probe). |
 | v1.3 | 2026-11-13 | §5 implementation spec drafted; P0-confirm markers. |
