@@ -2,7 +2,7 @@
 title: "BUILD-A3 — tutor DB path probe + conditional swap + the N-574 identical-citation gate"
 type: build
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -66,33 +66,53 @@ ssh -i ~/.ssh/academy-aws.pem -o BatchMode=yes -o ConnectTimeout=10 ec2-user@15.
 - Tutor env shows a DB var pointing at **Supabase** (pooler/supabase.co) → **Path B-swap**:
   Phase 1 below.
 
-## Phase 1 — W1 (only on Path B-swap): the masked env swap
+## Phase 1 — W1 (S1, on Path C/Supabase-direct): the masked env swap
 
-Same drilled pattern: locate the tutor's env file/compose (`/opt/academy/env/tutor.env` or a
-compose service env), backup → `sed` only the DB URL's host segment to
-`db.internal.quintt.co.in:5432` (user/password/dbname carried through unmoved) →
-`docker compose -f compose.aws.yml up -d --force-recreate <tutor-service>` → health 200 →
-box-side probe from the tutor container: `inet_server_addr()` must be `172.31.19.77`-class
-private. Pre-swap, capture the three gate answers (Phase 2, Supabase-sourced) FIRST — the gate
-needs a before picture.
+**URL-shape note (measured on Phase 0):** the tutor's current value is
+`postgresql://…@aws-0-ap-south-1.pooler.supabase.com:6543/postgres` — **user, host:port, AND
+dbname all change** (Aurora is `academy_admin` / `db.internal.quintt.co.in:5432` /
+`academy_production`; shape must equal the proven api.env line). **A host-only sed is NOT
+sufficient.** Use the full-value masked replacement from the operator credential file (same
+pattern as BUILD-A1 Step 1):
 
-## Phase 2 — the N-574 identical-citation gate
+1. Backup: `cp /opt/academy/env/tutor.env /opt/academy/env/tutor.env.bak.$(date +%Y%m%d%H%M%S)`
+2. Guard: exactly one `^DATABASE_URL=` line present (`grep -c` = 1) — else halt (rule 3).
+3. Replace the line wholesale with the assembled value (operator pastes once; masked on disk;
+   never echoed): `grep -v '^DATABASE_URL=' tutor.env > tutor.env.new && printf '%s\n' "$(cat)" >> tutor.env.new && mv tutor.env.new tutor.env && chmod 600 tutor.env` — piped via ssh heredoc from the Mac's in-memory assembly.
+4. Recreate: `docker compose -f /opt/academy/docker/compose.aws.yml up -d --force-recreate tutor`
+   (confirm service name via `grep -n "tutor" compose.aws.yml` first).
+5. **S1 absolute verification (in the tutor container, node+pg, URL never printed):**
+   - `inet_server_addr()::text` = `172.31.19.77`-class private, `current_database()` =
+     `academy_production`
+   - `SELECT count(*) FROM chunks` = **1153**, `vector_dims` = **768**
+   - **pgvector index liveness smoke:**
+     `WITH probe AS (SELECT embedding FROM chunks ORDER BY id LIMIT 1) SELECT count(*) FROM (SELECT c.id FROM chunks c ORDER BY c.embedding <=> (SELECT embedding FROM probe) LIMIT 5) s;`
+     → **5** (index answers a nearest-neighbour query end-to-end)
+   - health: `learn.quintt.co.in/tutor/v1/health` → 200.
+   Any failure → revert from backup, recreate, stop (drilled path).
 
-Three curriculum-grounded queries (fixed text, recorded in the bundle). Preferred execution:
-**run in the product UI as the testlearner/smoke login** (zero token handling in any relay — the
-Founder or operator pastes the rendered citations). Programmatic fallback: only if the tutor
-route is anonymous-verifiable by config inspection.
+## Phase 2 — the N-574 citation gate: **carried to the E1/N-583 tutor-frontend wiring (S2)**
 
-Queries:
+**Status per v1.1:** NOT executed in this run — the tutor is not wired into any frontend
+(Founder evidence, 13-Nov) and the route needs an API-minted RS256 token (kept out of relays by
+doctrine). The **relative** pre/post comparison also retired on evidence: N-622's W3 copy is
+byte-identical with IDs preserved (platform-measured, all 1,153 rows @768) — there is nothing a
+Supabase-vs-Aurora citation diff could reveal that the parity close did not already guarantee.
+
+The absolute gate is carried, verbatim, as the **acceptance criterion of the tutor-frontend
+wiring row (E1/N-583)**: when the tutor is reachable from the UI, run the three queries below
+through it (testlearner/smoke login — zero token handling), and PASS requires: every query
+returns ≥1 citation; every cited `chunk_id` exists in Aurora `chunks` (box-side
+`SELECT count(*) FROM chunks WHERE id = ANY (ARRAY[<cited ids>]);` equals the cited count).
+
+Queries (fixed text):
 1. `What is the EU AI Act?`
 2. `What is retrieval-augmented generation and why does the AI Governance course teach it?`
 3. `State the learner code of conduct rule on assessment integrity.`
 
-**PASS criteria:** every query returns **≥1 citation**; every cited `chunk_id` **exists in
-Aurora's `chunks`** (verified box-side:
-`SELECT count(*) FROM chunks WHERE id = ANY (ARRAY[<cited ids>]);` equals the cited count);
-and on Path B-swap specifically, **the cited chunk-id sets pre-swap (Supabase) and post-swap
-(Aurora) are identical** — the original N-574 promise, measurable because N-622 preserved IDs.
+This run's own close is S1's absolute infra verification (Phase 1, step 5): connectivity to
+`172.31.19.77`/`academy_production`, chunks 1153, dims 768, pgvector index answering a kNN
+query, health 200.
 
 ## Evidence bundle (BEGIN/END BUILD-A3)
 
@@ -104,4 +124,5 @@ checks + verdict.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | Founder evidence (tutor not frontend-wired) retired the relative pre/post gate — impossible to run today and superseded by N-622's byte-parity proof. Gate re-scoped: **(S1) swap now with absolute infra verification (counts/dims/pgvector index liveness) — (S2) the interactive N-574 citation gate carries to the E1/N-583 tutor-frontend wiring as its acceptance criterion.** Corrected the swap instruction set on Phase-0 evidence: URL is full-shape change (user/host/dbname — a host-only sed would not work); tutor.service discovery step added; proxy is Caddy not nginx. | AG via session |
 | v1.0 | 2026-11-13 | Initial packet. Probe-first design (the route diagnostic's architecture settle made the direct-vs-via-API question the whole row); conditional single-write swap on the drilled BUILD-A1 pattern; N-574 gate as the mandatory close in both paths; UI-execution preferred for the gate (zero token handling); halt rule covers corpus-integrity divergence as a finding class. | AG via session |
