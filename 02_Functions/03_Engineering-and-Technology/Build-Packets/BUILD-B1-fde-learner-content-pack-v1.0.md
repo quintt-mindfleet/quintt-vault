@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.11
+version: v1.12
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -214,6 +214,8 @@ c. tracker N-593 → DONE when D4 is green (D5/D6 ride the frontend stage).
 
 ---
 
+> **v1.12 — layer 4 is runtime data.** D3b3's walker hit `progress(lesson_id)` (no `id` PK): ENUMERATION broke before the allow-list — clean rollback. Two lessons banked: ① the local stale surface is entangled with runtime tables (progress, possibly activity_submissions), which are user-scope deletions requiring explicit founder consent on counted numbers; ② the walker needs count-driven handling for id-less tables. D3p probe (read-only debris map incl. ondelete actions + has_id per holder) precedes D3b4; deletion scope then set on the map, founder-signed.
+
 > **v1.11 — D3b3:** third FK layer (`assessment_item_keys.item_id`, 372) found by D3b2's guard (rollback, no writes). D3b3 = generalized closure walk: FK graph enumerated automatically, allow-list exact-count guard over the known 3-layer set, deepest-first deletes. Chain: D3b (13/37 guard) → D3b2 (items) → D3b3 (keys). Each fire = zero writes + a named report — the guard design working as intended.
 
 > **v1.10 — post-apply:** Step A done — migration committed in `academy-platform` (`9312658`). D3b FK-guard fired on 372 stale `assessment_items` (designed refusal; no writes); D3b2 successor shipped with items-layer delete under exact-state asserts + FK-holder guards both levels. Local lane: D3b2 → migration → D4.
@@ -261,6 +263,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.12 | 2026-11-13 | Layer-4 `progress` gate-fire absorbed; D3p debris-map probe shipped; D3b4 scope awaits founder call on runtime-row deletion. |
 | v1.11 | 2026-11-13 | D3b2 guard-fire absorbed (keys layer) → D3b3 shipped (generic FK-closure walk + allow-list). |
 | v1.10 | 2026-11-13 | Platform commit 9312658 done; D3b guard-fire absorbed → D3b2 shipped (372 stale items layer). |
 | v1.9 | 2026-11-13 | **EXECUTED ON RDS — D3/D4 green, md5==register 36/36.** Results doc authored; D3b shipped; residuals: platform commit, D3b run, D6. |
