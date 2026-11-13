@@ -1,6 +1,6 @@
 ---
 title: "BUILD-B2 — FDE Assessment Item Bank"
-version: v1.0
+version: v1.1
 date: 2026-11-13
 needs: "N-594 (Plan Workstream B row B2: pool ≥ 15/lesson D23 · D24 AG-as-SME · quotes exact-and-contiguous N-60 · global binding extended to FDE N-53)"
 depends: "B1 closed (36 lessons live on RDS+local); debris map schema facts; Plan rows B2/D23/D24; Canon N-60/N-53"
@@ -27,6 +27,19 @@ hash-locked records → deterministic emission → one-transaction migration →
 | F6 | Target tables measured (B1 debris map): `assessment_items` (uuid id, lesson_id), `assessment_item_keys` (`item_id`-keyed: correct_option / canonical_answer / rationale; NO surrogate id), `assessment_attempts` holder (CASCADE) | Results §4 event 2abc |
 | F7 | Full column detail of `assessment_items` on the living AG rows NOT yet measured → probe P0 (below); until it lands, nothing is INSERT-designed | this packet |
 | F8 | N-53: `global_item_binding` assertion table exists (0103-era? migration 0099 named `global_item_binding`) — FDE lessons must extend the binding chain: every lesson proven ≥15 bound items post-apply | Plan B2 row; P0.3 probe |
+
+### §2a P0 results (founder PDF paste, quote-proof transit — new paste discipline noted)
+
+| Block | Result |
+|---|---|
+| P0.1 `assessment_items` | 14 cols; NOT NULL sans default = `lesson_id, type, question, answer_schema(jsonb)`; `status` defaults `'draft'`; **`source_quote` + `lesson_content_md5` exist (nullable)** — N-60 is a schema citizen; `reviewed_by/at` + `batch_id` = the D24 SME-sign-off trail |
+| P0.2 `assessment_item_keys` | 5 cols exactly as debris-map: `item_id, correct_option, canonical_answer, rationale, created_at(default)` |
+| P0.3 `global_item_binding` | **0 rows — no such public table;** migration `0099_global_item_binding.sql` must create a differently-named object (view/fn/assertion) → resolve in P0b.2 |
+| P0.4 AG per-lesson | **every one of 25 lessons carries exactly 15 items** — the D23 convention is LIVE, not aspirational |
+| P0.5 parity | **ag_items = ag_keys = 375 — strict 1:1** |
+| P0.6 | my defect (`coalesce(ks,-)` bare operator — DO never compiled; rc=3, runner stopped correctly) → fixed in `BUILD-B2-P0b-item-columns.sql` |
+
+**P0b (shipped):** fixed per-column walk + binding-object name resolution + type distribution + quote/md5 fill rates, all AG-scoped.
 
 ## §2 Probes (read-only; founder-run; SQL-by-file doctrine)
 
@@ -64,4 +77,5 @@ P0 probe (founder) → strand-by-strand record authoring (F1→F5; each unit cel
 
 | Version | Date | Note | By |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | P0 landed (①-⑤): 15/lesson live across all 25 AG lessons; 375=375 item:key parity; items carry answer_schema jsonb + source_quote + md5 cols; binding object name unresolved → P0b. P0.6 one-char defect absorbed (mine). |
 | v1.0 | 2026-11-13 | Packet scoped on vault-side recon (banks inventory, §5 coverage matrices, AE-D4/D5 conventions, D23 gap arithmetic 240→540+, target-table facts from the B1 debris map). P0 item-shape probe shipped for founder-run. | arena-agent-strand |
