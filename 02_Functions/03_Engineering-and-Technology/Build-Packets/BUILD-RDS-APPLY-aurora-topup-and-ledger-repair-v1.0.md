@@ -2,7 +2,7 @@
 title: "BUILD-RDS-APPLY — Aurora top-up and ledger repair (the lane's only write packet)"
 type: build
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -86,20 +86,34 @@ Aurora side: the identical UNION query through the tunnel. Paste both sets side 
 per table); Aurora equals them on the eight (`programmes`/`chunks`/`auth.users`/ledger excepted by
 design), and identity-plane tables equal on both. Halt rule 3 decides.
 
-### Step 2b — DDL parity probe on the copy targets (read-only; gates the copies)
+### Step 2b — DDL parity probe on the copy targets (✓ done on run 1 — pass result on record)
+
+Result: three-of-four targets byte-identical; the single structural divergence was
+`programmes.tenant_id`. The bounded repair below is authorized and runs now:
+
+```bash
+psql "$PGURL" -X -c "ALTER TABLE public.programmes DROP COLUMN tenant_id;"
+psql "$PGURL" -X -A -t -c "SELECT count(*) FROM information_schema.columns WHERE table_schema='public' AND table_name='programmes';"
+```
+
+Pass: the count reads **16** (parity with the live source). Then W2's own pass query decides.
 
 ```bash
 psql "$PGURL" -X -A -t -c "SELECT table_name || '.' || column_name || ' ' || data_type || ' ' || is_nullable FROM information_schema.columns WHERE table_schema='public' AND table_name IN ('programmes','profiles','payments','chunks') ORDER BY 1,2;"
 ```
 
 and the **same projection against Supabase** via the box pattern (ephemeral client, URL in
-place). Paste both lists plus their `diff`. **Authorized repair (bounded):** where the source
-allows NULL and Aurora says NOT NULL → `ALTER TABLE <table> ALTER COLUMN <col> DROP NOT NULL`
-on Aurora only (run 1's rule-4 halt was exactly this class at `programmes.tenant_id` —
-`ERROR: null value in column "tenant_id" … violates not-null constraint` on the live source
-row `ai_governance`, which carries NULL). Align Aurora to the live source; never fabricate
-values. **Any other divergence class (type, default, missing column) → paste the diff and
-stop** — that becomes its own row.
+place). Paste both lists plus their `diff`. **Authorized repair (bounded, upgraded on run 1's
+probe result):** where the probe shows a *nullability* difference within an otherwise identical
+column set → `ALTER TABLE <table> ALTER COLUMN <col> DROP NOT NULL` on Aurora only; where the
+probe shows Aurora carrying a column the live source **does not have at all** →
+`ALTER TABLE <table> DROP COLUMN <col>` on Aurora only. (Run 1's Step-2b probe measured
+`profiles`, `payments`, `chunks` **byte-identical**, and exactly one structural divergence:
+Aurora's `programmes.tenant_id uuid NOT NULL`, which Supabase lacks entirely — attnum gap,
+sixteen live columns. The live source dropped the column after the 12-Nov tail apply
+`20261113000001`; Aurora's `programmes` has 0 rows, so the drop loses nothing.) Align Aurora to
+the live source; never fabricate values. **Any other divergence class (type, default, missing
+column) → paste the diff and stop** — that becomes its own row.
 
 ### Step 3 — W1: the ledger (schema + data, from source of truth)
 
@@ -173,5 +187,6 @@ Ten parts + the pass table per step + the final parity table + drift-probe sets 
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-13 | Step-2b probe result measured and doctrine upgraded: `profiles`, `payments`, `chunks` are byte-identical on both sides; the lone structural divergence is **Aurora's extra `programmes.tenant_id`, which the live source does not have at all** (dropped-column attnum gap; Supabase dropped it after the 12-Nov tail apply `20261113000001`). Bounded authorization extended from nullability-only to **extra-column drop on Aurora** (empty table, 0 rows lost). Option chosen for the Step-2b halt: mirror the source structurally (`DROP COLUMN tenant_id`), probe first. That run's credential file stays in place and the W2 tables' diff is now on record. | AG via session |
 | v1.1 | 2026-11-13 | Amended on run 1's three correct halts: (1) standing port-22 egress-rotation clause (the trap fired mid-run, fifth time — egress moved `223.236.152.110` → `106.192.166.226`); (2) write set extended W2b/W2c (`profiles` 0→20, `payments` 0→7) on the drift probe's measurement — the missing-load list is actually five, not four; (3) new Step 2b DDL-parity probe + bounded align-to-source authorization (`DROP NOT NULL` on Aurora copy-targets only, diff pasted first) — the guard clause the `programmes.tenant_id` rule-4 halt demanded; parity close extended to profiles/payments/users/tenants. Run 1 state on record: W0 snapshot `academy-prod-pre-apply-2026-11-13` available; W1 ledger landed (66/`20261106120000`); W2 halted pre-load; W3/W4 not run. | AG via session |
 | v1.0 | 2026-11-13 | Initial write packet, scoped entirely from [[AUDIT-RDS-004-Results-2026-11-13-v1.0]]: closed write set (W0 snapshot; three COPY-restores; drift-authorized re-copy within the nine baseline tables only; one RLS flag). Streams-only transfers (no persisted dumps). `auth.users` copy dropped by decision (no referents — R4-F4). Drift-halt on identity plane. Ledger = wholesale copy of the source-of-truth table. Parity close gates N-590. | AG via session |

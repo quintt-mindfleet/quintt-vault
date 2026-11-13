@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.7
+version: v1.8
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -149,8 +149,11 @@ straight to Cognito, forced password reset for the ~45 existing users.
   → one RLS flag → drift rule → parity close). Run 1 then refined it on live evidence
   (v1.1): the cutover's missed list is **five** loads (ledger ✓ landed; `programmes`,
   `chunks`, `profiles`, `payments` pending), and the DDL itself diverged at column level
-  (`programmes.tenant_id`) — repaired by aligning Aurora's nullability to the live source
-  under a bounded authorization, never by fabricating values. `auth.users` copy dropped on evidence (zero FK
+  — and run 1's probe showed the divergence is sharper than nullability: Aurora's
+  `programmes` carries `tenant_id uuid NOT NULL`, a column **the live source dropped**
+  outright after the tail apply (implying the chain's final instruction was applied on 12 Nov
+  then superseded that same day). The resolve is structural mirroring (drop the column on the
+  empty Aurora table), probe-first, never fabricated values; packet v1.2 records the upgrade. `auth.users` copy dropped on evidence (zero FK
   referents; the app's identity plane is `public.users`/`public.tenants`; D reads Supabase Auth
   until its own move). The flip (N-590) remains after
   all of that. E3/N-614 keeps the remaining tightening, on its original last-in-phase ordering.
@@ -214,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.8 | 2026-11-13 | N-622 run 1 mid-flight: Step-2b probe settles the divergence class (3-of-4 identical; `programmes` differs structurally — source has no `tenant_id` at all); bounded authorization upgraded to extra-column-drop-on-empty-table, source-mirroring doctrine confirmed; the 12-Nov cutover's full-chain question is answered functionally for the five touched tables (tail applied, then superseded same-day by Supabase's own later migration). | AG via session |
 | v1.7 | 2026-11-13 | N-622 run 1: W0 snapshot available; W1 ledger landed; three correct halts absorbed into packet v1.1 (standing port-22 clause; W2b/W2c profiles+payments; Step 2b DDL parity probe + bounded align-to-source). Five-load missed list now the record of what 12 Nov skipped: ledger, programmes, chunks, profiles, payments. | AG via session |
 | v1.6 | 2026-11-13 | N-621 evidence processed; BUILD-RDS-APPLY (N-622) authored — the phase's first write packet against Aurora, with a protective snapshot first and a parity re-run as its own close. Seeding decisions (COPY-transfer for chunks; programmes from source; ledger wholesale; auth.users skipped) are now recorded as evidence-derived, not chosen. | AG via session |
 | v1.5 | 2026-11-13 | A0's verdict processed: **PARTIAL — four missing loads enumerated** (ledger, programmes, chunks, auth.users). N-621/N-622 inserted between N-618 and the flip rows; the flip's gate is now explicit: N-622's parity re-run PASS. Seeding method for chunks to be evidence-picked by N-621's size probe; model unchanged (N-575); FDE's own reindex (N-616) lands on top of the seeded corpus later, unchanged. | AG via session |
