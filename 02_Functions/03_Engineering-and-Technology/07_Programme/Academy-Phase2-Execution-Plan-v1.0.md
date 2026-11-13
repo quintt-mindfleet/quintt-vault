@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -30,8 +30,9 @@ tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 
 > **Written 13 Nov 2026 at Phase 2 entry.** Phase 0 (tutor + embeddings on AWS) is DONE and
 > evidenced; Phase 1 (RDS cutover) is recorded DONE on the Founder's statement today, with the
-> ledger post-check ([[AUDIT-RDS-002-post-cutover-verification-v1.0]], tracker N-617) running
-> after the fact. This document fixes what Phase 2 builds and in what
+> ledger post-check — **which has now landed ([[AUDIT-RDS-002-Results-2026-11-13-R2-v1.0]]):
+> provisioned ≠ flipped; N-576 REOPENED; Aurora content/exposure measurement = N-618**.
+> This document fixes what Phase 2 builds and in what
 > order. **Task state lives only in [[academy-platform-completion-tracker]] (rows N-590–N-616);
 > this plan says why and in what order, not where each row stands.**
 
@@ -41,7 +42,7 @@ tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 |---|---|
 | **Phase 0 complete** | N-574 / N-575 DONE 2026-11-12: text tutor on `academy-prod` (t4g.medium) behind Caddy `/tutor/*`, calling Bedrock Mantle directly (`openai.gpt-oss-20b`) via the IAM instance role (`bedrock-mantle:CreateInference` + `ListModels` on `project/default`); gate passed 3/3 — citations in every run, identical chunk IDs across three queries. Ollama `nomic-embed-text` on the box, 768 dims asserted. |
 | **Phase 1 complete (RDS cutover)** | N-576 DONE 2026-11-13, Founder-stated: RDS reachable at `academy-prod.cluster-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com:5432`; one event per D32 — schema + production data + FDE content carried together. |
-| **Phase 1 evidence is partial** | [[AUDIT-RDS-002-post-cutover-verification-v1.0]] runs as the **post-check** (tracker N-617; supersedes [[AUDIT-RDS-001-ledger-reconciliation-v1.0]], which targeted the Supabase-side ledger pre-cutover): production-ledger reconciliation plus content counts against migration ADR §8.2's baseline (progress 70 · certificates 1 · enrollments 16 · assessment_attempts 280 · lessons 25, and zero active enrollments with `granted_by IS NULL`). The `cluster-` endpoint naming suggests Aurora-class provisioning against the ADR's vanilla-RDS sizing (~$14–20/mo); engine, instance class and cost are settled in the same check, and it also measures which database class the running api/tutor containers point at (the A1/A3 precondition). **If the post-check finds gaps, N-576 reopens.** |
+| **Phase 1 evidence is partial** | The post-check [[AUDIT-RDS-002-post-cutover-verification-v1.0]] (tracker N-617) **ran 13 Nov and found the central gap**: Aurora provisioned (aurora-postgresql 17.9, db.t4g.medium) but both containers CLASS=SUPABASE — **N-576 REOPENED**, per this row's own condition. Live-database baseline banked from the same run (Supabase: progress 70 · certificates 1 · enrollments 17 · assessment_attempts 370 · lessons 25 · modules 2 ai_governance-only · active_without_grant 0 · chunks 1153 · dims 768 · auth.users 46). Aurora content + exposure are measured by [[AUDIT-RDS-003-aurora-content-verification-v1.0]] (N-618), which gates the flip. |
 | **SES is live** | N-587: production access granted, `quintt.co.in` verified at Wix, Easy DKIM on, MAIL FROM `mail.quintt.co.in`, quota 50,000/24 h at 14/s. |
 | **Cognito console is configured** | [[Academy-Auth-Migration-Plan-Cognito-v1.0]] §8 — pool `ap-south-1_EnA8V10rK`, app client `academy-web`, SES email integration, branded templates. The 8-task code migration un-parks today as workstream D. |
 | **FDE canon is authored** | 36 chapters in `03_Verticals/09_FDE-Programme/01_Canon/` (5 strands × units × 3; `F{strand}.{unit}.{lesson}`); 108 tutor voiceover scripts committed 9 Nov 2026. |
@@ -124,8 +125,13 @@ straight to Cognito, forced password reset for the ~45 existing users.
 
 ## 3. Order and dependency rules
 
-- **A first, immediately.** Everything else in Phase 2 measures against a database that is
-  actually RDS.
+- **A0 first — AUDIT-RDS-003 (N-618), immediately.** Run 2 measured that the flip never
+  happened (both containers CLASS=SUPABASE) and that Aurora has never been read. No BUILD
+  packet flips a service toward an unmeasured database: Aurora parity + exposure facts land
+  first.
+- **A next, immediately after A0.** Everything else in Phase 2 measures against a database that
+  is actually RDS. **And because production still runs on Supabase, Supabase is the live
+  production database until A3 — nothing Supabase-side is decommissioned or assumed dead.**
 - **Then B, C, D, E, H in parallel** across lanes, subject to these rules:
   - D needs A stable — the cutover changes auth-adjacent environment.
   - C4 needs C3's GPU window; C5 needs C1 + C2.
@@ -142,12 +148,19 @@ straight to Cognito, forced password reset for the ~45 existing users.
 
 1. **D27 governs FDE pricing** (Founder, 2026-11-13): ₹15,000 **final**, no "+GST" wording — we
    are not GST-registered. The brainstorm line "Rs 15,000 + GST" is corrected in tracker N-597.
-2. **N-576 is DONE on Founder-stated evidence**, with the post-check carried by AUDIT-RDS-002
-   (N-617) — AUDIT-RDS-001, which targeted the Supabase-side ledger pre-cutover, is superseded
-   for this purpose. The tracker's evidence rule is satisfied by the statement plus the
-   endpoint; measurement lands after the fact. Gaps reopen the row.
-3. **Database cost reconciles against ADR §8.3** (~$14–20/mo). The `cluster-` endpoint is named
-   in the post-check so the vault stops pricing a vanilla RDS the account may not be running.
+2. **N-576 stood DONE for half a day.** The post-check ([[AUDIT-RDS-002-post-cutover-verification-v1.0]]
+   run 2, 13 Nov — [[AUDIT-RDS-002-Results-2026-11-13-R2-v1.0]]) measured: Aurora provisioned ✓
+   but both containers CLASS=SUPABASE, and Aurora content never read — the recorded flip never
+   happened. The row is **REOPENED** ("gaps reopen the row" — executed), and its closure is
+   redefined: N-618 parity verified + N-590–N-592 landed. The discipline worked as designed:
+   the statement got the phase moving; measurement corrected the record before any BUILD packet
+   trusted it.
+3. **Database cost basis changed by measurement (13 Nov):** the account runs **Aurora —
+   aurora-postgresql 17.9 on db.t4g.medium with writer and reader endpoints** — not the ADR §8.3
+   vanilla-RDS ~$14–20/mo the vault was pricing. The ADR pricing line is flagged for a revision
+   decision (this plan does not edit doctrine). Cost Explorer 1–14 Nov nets ≈ $0 because Activate
+   credits exceed usage; the real Aurora run-rate is unreadable from a credits-zeroed window and
+   stays open until a payable month lands.
 4. **No public claim ahead of product** (build rule 2): Phase 2 changes no site copy until the
    corresponding row is DONE.
 5. **Mock stays off** (N-103): the tutor never answers without retrieval, during Phase 2 work or
@@ -176,5 +189,6 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-13 | The post-check landed and changed the phase's ground truth: **N-576 REOPENED — Aurora provisioned (aurora-postgresql 17.9, db.t4g.medium, writer+reader, encrypted, 7-day) but both production containers CLASS=SUPABASE; Aurora content never read.** Ordering gains **A0 = AUDIT-RDS-003 (N-618): Aurora parity + exposure** gating N-590–N-592; Supabase is recorded as still the live production database until A3 (nothing Supabase-side decommissioned). Ruling 2 records the reopen and closure redefinition; ruling 3 records the Aurora-class cost basis (ADR §8.3 pricing flagged for revision; CE credit-zeroed window noted). PILOT-GATE count and the 13 rows are untouched — the reopen does not move them. | AG via session |
 | v1.1 | 2026-11-13 | Post-check pointer moved from AUDIT-RDS-001 to [[AUDIT-RDS-002-post-cutover-verification-v1.0]] (tracker N-617): RDS-001 targeted the Supabase-side ledger pre-cutover and is superseded for this purpose; RDS-002 is the estate-wide read-only packet authored for the opencode relay, including the engine/class/cost question and the A1/A3 container-class precondition probe. | AG via session |
 | v1.0 | 2026-11-13 | Initial plan at Phase 2 entry. Records the phase state (Phase 0 evidenced DONE; Phase 1 DONE Founder-stated with the AUDIT-RDS-001 post-check pending; SES live; Cognito console configured; FDE canon authored; 0/~1,153 FDE chunks). Fixes six workstreams — A (API→RDS), B (FDE programme build), C (TTS), D (Cognito, the un-parked §9 eight), E (infra & routing), H (hardening: 13 PILOT-GATE rows, INC-001, FDE reindex) — with tracker rows N-590–N-616, dependency rules (A first; then parallel lanes; E3 last), and six entry rulings incl. D27 governing FDE pricing (₹15,000 final, no "+GST"). | AG via session |
