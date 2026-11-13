@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.7
+version: v1.8
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -149,6 +149,8 @@ Both must be `0`. Non-zero → stop; the pack has already (partially) landed —
 
 **D2 EMITTED (13-Nov night, P1.5e happy path).** Tenant resolved dynamically by name (`MindFleet Academy`, unique 3/3 per P1.5e-1) with cardinality zero-division guard. Artefacts committed: `04_Learner-Pack/migration/20261113160000_fde_learner_content_pack.sql` (1,078,470 bytes; single transaction), `migration/BUILD-B1-D4-verify.sql`, `migration/_checksum-register-20261113160000.md`. Emission verification: byte-identical re-emit (determinism); 36/36/36 inserts+md5+jsonb asserts; all 72 fm payloads JSON-valid; 7,200 minutes in-file; ledger row `'20261113160000','fde_learner_content_pack'` with ON CONFLICT. Operational note absorbed: sandbox ~/.local evicts between snapshots → PyYAML installed workspace-persistent at `/home/user/pylibs` (PYTHONPATH) — rerun-safe. Founder apply per §3 D3 (review header+module titles = the amendment window; then local + RDS).
 
+**D3 gate-fire 1 (local, 13-Nov night) — worked as designed.** Local rehearsal DB stopped at the first precondition assert (`pre: fde modules not empty`): local carries a **stale syllabus-era FDE surface — fde_modules=13, fde_lessons=37, programmes.fde anchor ABSENT** (ledger head identical 20261106120000 → data divergence, not schema drift). Founder runner held the stop rule, verified the platform-chain copy hash-matches the KB copy (8ad5a3af…), asked instead of improvising. **Decision: RDS-first (the verified-clean acceptance surface); local rehearsal reset via a guarded cleanup file (asserts the exact 13/37/no-anchor state before any DELETE — provable no-op elsewhere) shipped as D3b awaiting two shape datums (`\d programmes` + `activity_submissions` lesson-FK check on local). `supabase db reset` rejected (would wipe AG dev fixtures for zero benefit).**
+
 ## §3 Build steps
 
 **D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
@@ -253,6 +255,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.8 | 2026-11-13 | D3 local gate-fire (stale 13/37 FDE surface on rehearsal DB) absorbed per design; decision RDS-first; guarded local cleanup = D3b pending two local shape datums; reset rejected. |
 | v1.7 | 2026-11-13 | **D2 EMITTED:** `20261113160000_fde_learner_content_pack.sql` (+D4 +register) committed; tenant by name (MindFleet Academy, cardinality-guarded); determinism + structural suite green. Founder apply is the next and last human step pre-Results. |
 | v1.6 | 2026-11-13 | P1.5d landed (tenants: id/name/created_at, 3 tenants, no slug) → emitter name-mode added + verified; CTE paren guard added after a splice-repair caught by line inspection; P1.5e shipped (name uniqueness + AG-carrier tenant name). Last gate on emission. |
 | v1.5 | 2026-11-13 | D2 engine built+validated (deterministic double-emit, structural suite green, test artefacts discarded); uuid5-pinned ids; jsonb-equality fm asserts + md5 lc asserts; full-36 scope confirmed by founder; blocked solely on P1.5d tenant answer. |
