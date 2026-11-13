@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.3
+version: v1.5
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -139,6 +139,12 @@ Both must be `0`. Non-zero → stop; the pack has already (partially) landed —
 - **modules basis:** `title, programme, description, sequence` (+`slug fde-uNN` if P1.5c shows a slug column; `order_index` mention in earlier §design was an unverified assumption — reconciled by P1.5c-1).
 - **Residual probes:** `BUILD-B1-P1p5c-modules-and-sequence.sql` (modules full detail + AG `lessons.sequence` convention — within-module vs global — before emission fixes `sequence` values).
 
+**P1.5c (rc 0)** — `modules` 7 columns: `id` defaults `gen_random_uuid()`; must-supply = **`tenant_id, title, sequence`**; `created_at` defaults; `description` nullable; `programme` **defaults `'ai_governance'` → FDE inserts set `programme='fde'` explicitly**. Sequence convention confirmed **within-module 1..N** (Tier 1 = 1–10, Tier 2 = 1–15) → FDE lessons sequence 1..3 per module (3 lessons/unit). `skill_tags` = single-element array from a small curated vocabulary (AI Risk Literacy / AI Governance Frameworks / AI Regulation & Compliance / Cross-functional Governance) — confirms the omit decision: FDE has no authored entries in that controlled vocabulary and a mechanical emission must not coin them.
+
+**Open requirement → P1.5d:** modules need `tenant_id`. Design decision: **resolve dynamically by slug at apply time** (`(SELECT id FROM tenants WHERE slug=…)` with count assert) because the same file runs on local postgres AND Aurora and `id` is `gen_random_uuid()` per environment — a hardcoded UUID fetched from one box can be wrong on the other. Probe `BUILD-B1-P1p5d-tenant-resolution.sql` (tenants shape + cardinality + slugs + AG single-tenant confirmation) decides dynamic-vs-fallback; founder already offered the UUID shape as fallback.
+
+**D2 emission engine built and validated (armament stage).** `04_Learner-Pack/tools/emit_migration.py` emits the full-36 single migration + `BUILD-B1-D4-verify.sql` + a checksum register (pinned uuid5 module/lesson ids, md5(lc) table) into `04_Learner-Pack/migration/`. Validation results on a test emit (dummy slug; artefacts discarded, not committed): identical bytes across two runs (determinism); 12/36/36 insert counts; all 72 embedded frontmatter payloads parse as JSON; 36 md5 asserts + 36 jsonb-equality asserts; minutes recount 7,200 inside the file. Design finalisations written into the engine: modules have **no slug column** (P1.5c) → ids pinned deterministically `uuid5(NAMESPACE_URL, fde/unit/U{n} & fde/lesson/{cid})`, recorded in the register so rollback DELETE per §5 is exact; fm asserts use **jsonb semantic equality** (jsonb normalises key order — an offline md5 of the stored rendering isn't reproducible; `=` on jsonb is stronger); lc asserts use md5(text) which is byte-exact; fm is YAML→JSON at emission (PyYAML) with a manifest-hash cross-check before any write; ledger row inserted with `ON CONFLICT DO NOTHING` (keeps `db push` reconciliation clean on both environments). Scope per founder call: **full 36 in ONE migration** (strand-slicing rejected — ceremony is per-migration not per-row; AG-completion gating already stages learner exposure). 12 module titles provisionally signed via the same go-ahead; amendable at apply-review. **Final emit is one command pending P1.5d tenant answer only.**
+
 ## §3 Build steps
 
 **D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
@@ -243,6 +249,8 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.5 | 2026-11-13 | D2 engine built+validated (deterministic double-emit, structural suite green, test artefacts discarded); uuid5-pinned ids; jsonb-equality fm asserts + md5 lc asserts; full-36 scope confirmed by founder; blocked solely on P1.5d tenant answer. |
+| v1.4 | 2026-11-13 | P1.5c landed: modules need tenant_id/title/sequence; programme defaults ai_governance (set 'fde' explicitly); within-module sequence 1..N; skill_tags vocabulary controlled → omit stands. Tenant-id strategy: dynamic slug resolution (file runs on local + Aurora; uuid differs per environment); P1.5d probe shipped. |
 | v1.3 | 2026-11-13 | P1.5a/b landed: column-basis decided (`module_id,title,sequence,frontmatter,learner_content`; hook/activity/session_closer/skill_tags omitted with rationale recorded); P1.5b script fixed (modules.name→title); P1.5c residual probe shipped. |
 | v1.2 | 2026-11-13 | P0 landed clean; §3 column contradiction found per design → P1.5a/P1.5b reconcile probes committed; D2/D3 stay on `frontmatter`+`learner_content` basis pending column-basis note. |
 | v1.1 | 2026-11-13 | P0 first-attempt transit failure absorbed (quotes stripped in paste → probes shipped as committed SQL file; doctrine: SQL-by-file). Chain-head probe answered from repo: date-prefix naming adopted; N-365 collision historically resolved, N-379 rename confirmed. |
