@@ -18,5 +18,5 @@ FROM lessons l JOIN modules m ON m.id=l.module_id
 WHERE m.programme='ai_governance'
 ORDER BY l.id;
 \echo '=== modules exemplar ==='
-SELECT id, name, programme, length(coalesce(description,'')) AS desc_len
+SELECT id, title, programme, length(coalesce(description,'')) AS desc_len
 FROM modules WHERE programme='ai_governance' ORDER BY id LIMIT 1;

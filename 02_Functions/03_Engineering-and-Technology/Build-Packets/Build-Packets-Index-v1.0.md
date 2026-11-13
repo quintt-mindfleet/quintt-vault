@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.122
+version: v1.123
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.123 | 2026-11-13 | `BUILD-B1` → v1.3: P0/P1.5 results landed; column-basis note written; P1.5c residual probe (`modules` detail + `lessons.sequence` convention) committed. | masterpod |
 | v1.122 | 2026-11-13 | `BUILD-B1` → v1.1: P0 paste-transit failure absorbed — probes committed as `04_Learner-Pack/tools/BUILD-B1-P0-probes.sql` (SQL-by-file doctrine); chain-head answered repo-side; date-prefixed migration naming. | masterpod (Strategy & Capital) |
 | v1.121 | 2026-11-13 | `BUILD-B1` pack-side ready: 36/36 records in `04_Learner-Pack/`, hash-locked, verifier gates green; packet unchanged at v1.0. Its D1 gate (pack completeness) can now be ticked. | masterpod (Strategy & Capital) |
 | v1.120 | 2026-11-13 | Adds `BUILD-B1` (FDE learner-content pack → chain migration; executor = Founder). **Workstream B opened.** Pack + manifest + exemplar live in `03_Verticals/09_FDE-Programme/04_Learner-Pack/`. | masterpod (Strategy & Capital) |
