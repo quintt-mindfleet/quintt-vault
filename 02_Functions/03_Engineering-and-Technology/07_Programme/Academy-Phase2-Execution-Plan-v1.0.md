@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.3
+version: v1.4
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -134,8 +134,10 @@ straight to Cognito, forced password reset for the ~45 existing users.
   [[AUDIT-RDS-003-Results-2026-11-13-v1.0]]). Narrow closure NOW: **SEC-EXPOSE-001 (N-619)** —
   revoke the world-5432 rule + `--no-publicly-accessible` (zero production impact: nothing
   consumes Aurora yet). Then **A0-R2** (N-618 rerun, packet v1.1 PATH T — one Founder credential
-  paste over an SSH tunnel). Then **B1 (N-620)**: credential custody into Secrets Manager / SSM,
-  container env FROM it, EIP fate, password rotation scheduled. The flip (N-590) remains after
+  paste over an SSH tunnel). **SEC-EXPOSE-001 landed 13 Nov ~10:35 UTC (all-pass; EIP
+  auto-released by RDS, so N-620's EIP item is closed); the rerun is now staged, halted at the
+  credential gate awaiting the one operator paste.** Then **B1 (N-620)**: credential custody into
+  Secrets Manager / SSM, container env FROM it, password rotation scheduled. The flip (N-590) remains after
   all of that. E3/N-614 keeps the remaining tightening, on its original last-in-phase ordering.
 - **A next, immediately after A0.** Everything else in Phase 2 measures against a database that
   is actually RDS. **And because production still runs on Supabase, Supabase is the live
@@ -197,6 +199,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.4 | 2026-11-13 | SEC-EXPOSE-001 (N-619) executed clean — done before lunch on the same calendar day the exposure was measured; public 5432 closed, private box path opened, EIP auto-released. N-618's rerun staged and correctly credential-gated; the phase's critical path now runs through one human act (the paste), then the parity table. | AG via session |
 | v1.3 | 2026-11-13 | A0 run 1 inserted the security expedite into the ordering: **SEC-EXPOSE-001 (N-619) now runs before the N-618 rerun** (which moves to PATH T — Founder credential paste over an SSH tunnel — once public access closes), then **B1 credential custody (N-620)** before the flip. Q1's blocker is established as human custody of the credential (inventory all-negative). Correction carried from [[AUDIT-RDS-003-Results-2026-11-13-v1.0]]: EIP `13.232.130.144` is the RDS ENI's public address, not an orphan leak. | AG via session |
 | v1.2 | 2026-11-13 | The post-check landed and changed the phase's ground truth: **N-576 REOPENED — Aurora provisioned (aurora-postgresql 17.9, db.t4g.medium, writer+reader, encrypted, 7-day) but both production containers CLASS=SUPABASE; Aurora content never read.** Ordering gains **A0 = AUDIT-RDS-003 (N-618): Aurora parity + exposure** gating N-590–N-592; Supabase is recorded as still the live production database until A3 (nothing Supabase-side decommissioned). Ruling 2 records the reopen and closure redefinition; ruling 3 records the Aurora-class cost basis (ADR §8.3 pricing flagged for revision; CE credit-zeroed window noted). PILOT-GATE count and the 13 rows are untouched — the reopen does not move them. | AG via session |
 | v1.1 | 2026-11-13 | Post-check pointer moved from AUDIT-RDS-001 to [[AUDIT-RDS-002-post-cutover-verification-v1.0]] (tracker N-617): RDS-001 targeted the Supabase-side ledger pre-cutover and is superseded for this purpose; RDS-002 is the estate-wide read-only packet authored for the opencode relay, including the engine/class/cost question and the A1/A3 container-class precondition probe. | AG via session |
