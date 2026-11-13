@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.8
+version: v1.9
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -80,6 +80,7 @@ ON CONFLICT (module_id) DO UPDATE SET preview_lesson_count = EXCLUDED.preview_le
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
+| v1.9 | 2026-11-13 | **m02+m03 applied; FDE LIVE on prod** (programmes.fde=live; module-1 preview=2 → F1.1.1+F1.1.2 unauthenticated-readable, lesson 3 paywalled — verified live). Deploy green (api 065554b). Approved engine deviation: seat_no = MAX(seat_no)+1 monotonic (releases make `consumed` reuse numbers — would violate PK); counter still gates capacity; released seats re-takeable by late capture within cap. Pushes: platform bb9559f+6d95f27, api 8403e4e+065554b@build-027-offers, fe 9d51513@main. G6.6 readback join fixed (modules.programme text key). Remaining: real test order → G6 readback → CLOSE. |
 | v1.8 | 2026-11-13 | **m02 corrected to live schema:** preview is module-scoped (`module_access_policies`, 0 rows live) — no dead programmes columns; rollout = fde status='live' + module-1 preview=2. **m03 approved** (v1.7 seat columns + API release paths; m01 landed without them). m00/m01 applied green on RDS; deploy green (api 8403e4e / fe 9d51513); commits bb9559f/8403e4e/9d51513 (push on approval). `/v1/offers` 500 = pre-existing missing offers table, NOT B5-caused — recorded. |
 | v1.7 | 2026-11-13 | Seat semantics ruled on engine's race question: reserve-at-checkout / captured-at-payment / release on fail-or-48h-sweep / refunds never return. m01 gains `captured`+`released_at`. m00 hardened (index-or-constraint). Engine dry-run green (rolled-back txn: all checks pass; typecheck+prod build clean). Blocker: SSH path (founder action). **Repair: seat-cap doctrine section accidentally dropped by the v1.5 full-file rewrite — restored here with refined semantics; doctrine restated, nothing governing was lost beyond this section.** |
 | v1.6 | 2026-11-13 | P1 absorbed (preview=column flip; flip hook=CertificateService writers; cap=env; zero completed enrollments). |
