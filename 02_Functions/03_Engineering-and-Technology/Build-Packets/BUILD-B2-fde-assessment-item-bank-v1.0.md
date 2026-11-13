@@ -1,0 +1,67 @@
+---
+title: "BUILD-B2 — FDE Assessment Item Bank"
+version: v1.0
+date: 2026-11-13
+needs: "N-594 (Plan Workstream B row B2: pool ≥ 15/lesson D23 · D24 AG-as-SME · quotes exact-and-contiguous N-60 · global binding extended to FDE N-53)"
+depends: "B1 closed (36 lessons live on RDS+local); debris map schema facts; Plan rows B2/D23/D24; Canon N-60/N-53"
+status: SCOPED (recon vault-side complete; P0 probe out for founder run)
+agent: arena-agent-strand (vault-side); founder-local runner applies
+tags: [fde, packet, assessment, N-594, D23, migration]
+---
+
+# BUILD-B2 — FDE Assessment Item Bank
+
+**One line:** every FDE lesson gains a machine-bound assessment pool of **≥15 items** — 240 authored items already exist in the five
+Mastery Banks (8/lesson), so ≥300 more are authored vault-side through the same machinery B1 proved:
+hash-locked records → deterministic emission → one-transaction migration → counted verification.
+
+## §1 Recon findings (13-Nov, vault-side — all read, not assumed)
+
+| # | Finding | Evidence |
+|---|---|---|
+| F1 | Five strand Mastery Banks exist fully authored: `02_Apparatus/Assessment-Bank/F{1..5}-Mastery-Bank-v1.0.md`, 29–56 KB each | directory listing |
+| F2 | Bank shape: `F{strand}-U{unit}-{MCQ\|SA}-{nn}` ids; 18 MCQ + 6 SA per unit; rationale line under each key; per-§5 coverage matrix maps **6 MCQ + 2 SA = 8 to every lesson** | F1 bank §1–§5 |
+| F3 | Item doctrine authored at bank level: distractors = plausible misreadings; A–D balance (defect O-F1-03 recorded, not concealed); SA formative-only, canonical_answer revealed post-submit (AE-D4); answer keys leak-proof via delivery stripping (AE-D5); items must trace to a SMART learning outcome — off-outcome items were REMOVED at authoring | F1 bank §1, §5, changelog |
+| F4 | D23 target: **≥15 items/lesson** → per unit 45 → **36 lessons = 540 items minimum**; banks supply 240 → **≥300 new items to author** (new items extend the SAME conventions: same id scheme continuing the nn sequence, distractor doctrine, outcome-traced) | Plan B2 row + F2 |
+| F5 | N-60: every item carries a **`source_quote`** that is exact-and-contiguous in its canon chapter's learner-facing body — verifier can substring-assert containment | Plan B2 row; BE-068-era doctrine |
+| F6 | Target tables measured (B1 debris map): `assessment_items` (uuid id, lesson_id), `assessment_item_keys` (`item_id`-keyed: correct_option / canonical_answer / rationale; NO surrogate id), `assessment_attempts` holder (CASCADE) | Results §4 event 2abc |
+| F7 | Full column detail of `assessment_items` on the living AG rows NOT yet measured → probe P0 (below); until it lands, nothing is INSERT-designed | this packet |
+| F8 | N-53: `global_item_binding` assertion table exists (0103-era? migration 0099 named `global_item_binding`) — FDE lessons must extend the binding chain: every lesson proven ≥15 bound items post-apply | Plan B2 row; P0.3 probe |
+
+## §2 Probes (read-only; founder-run; SQL-by-file doctrine)
+
+`04_Learner-Pack/tools/BUILD-B2-P0-item-shape.sql` — column details (`assessment_items`, `assessment_item_keys`, `global_item_binding`),
+AG per-lesson item counts (the living ≥15 convention — measured, not asserted), keys-vs-items population parity, and a per-column
+population walk over the AG rows (types/lengths/jsonb key names only — zero item text crosses the wire; per-column EXCEPTION isolation).
+
+**Stop conditions before any writing:** any AG lesson measured at 0 items while live (would contradict D23's convention and
+needs a founder call on what the item engine actually consumes), any P0 contradiction of §1-F6.
+
+## §3 Design contract (written against §1; P0 answers may adjust column lists but not these invariants)
+
+1. **Vault records:** `03_Verticals/09_FDE-Programme/05_Assessment-Pack/<strand-dir>/<chapter-slug>.items.md` — one per lesson, machine-parseable blocks per item: `item_id`, `type`, `stem`, `options` (MCQ), `correct_option` | `canonical_answer`, `rationale`, `outcome_ref`, `source_quote`.
+2. **Bank ingestion first** (240 items, authored-and-defect-logged, never silently rewritten), then **gap authoring** to reach 15/lesson — same conventions, same id scheme, continuing sequences (no renumbering ever).
+3. **Split keeps AE-D5's contract:** `learner_content` never carries keys; keys live only in `assessment_item_keys`; emission cross-checks that no record's quote or stem leaks a key field into content columns.
+4. **Emission:** `tools/emit_items.py` sibling of `emit_migration.py` — pinned uuid5 item ids, quote-containment + counts + distribution asserts inside the transaction, checksum register, D4-style readback file.
+5. **Rollback:** DELETE by pinned ids (`assessment_item_keys` first, then `assessment_items`) — measured CASCADE-safe (attempts holder confirmed 0-refs on FDE rows pre-apply via probe).
+
+## §4 Gates (all green or nothing applies)
+
+- G1: 36/36 lessons with ≥15 items each (540+ total; ≥240 bank-ingested + authored tail).
+- G2: quote containment — every `source_quote` is a substring of its canon chapter's body bytes (authoring-time AND emit-time double-check).
+- G3: keys never in content columns (emit-time scan).
+- G4: rollback-equivalence — DELETE-by-id reproduces the pre-apply state.
+- G5: A–D distribution report per unit appended to the results (defects recorded, per O-F1-03 precedent — recorded, not concealed).
+- G6: post-apply binding assertion per N-53 style — count(bound items)/lesson ≥15 on the live DB.
+
+## §5 Rollback (sketch — refined at emission)
+
+`DELETE FROM assessment_item_keys WHERE item_id IN (…pinned…); DELETE FROM assessment_items WHERE id IN (…pinned…);` — register in the packet's checksum file.
+
+## §6 Sequence
+
+P0 probe (founder) → strand-by-strand record authoring (F1→F5; each unit cell = bank ingest + gap items, ≤3-lesson bounded contexts) → gates G1–G3/G5 vault-side → emit → founder apply → D4 readback → Results doc + SME sign-off line (D24).
+
+| Version | Date | Note | By |
+|---|---|---|---|
+| v1.0 | 2026-11-13 | Packet scoped on vault-side recon (banks inventory, §5 coverage matrices, AE-D4/D5 conventions, D23 gap arithmetic 240→540+, target-table facts from the B1 debris map). P0 item-shape probe shipped for founder-run. | arena-agent-strand |

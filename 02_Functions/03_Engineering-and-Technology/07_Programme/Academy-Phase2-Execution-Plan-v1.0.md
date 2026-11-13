@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.30
+version: v1.31
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -72,7 +72,7 @@ Everything the Foundations (AI Governance) programme has, for FDE — the pack m
 | # | Row | Task | Done when |
 |---|---|---|---|
 | B1 | N-593 | Curriculum content: 36 lessons / 5 strands / 120 hours — lesson content, frontmatter, `learner_content` as chain migrations | The 36 FDE chapters exist in the DB with the N-216 activity shape; static syllabus retired. **13-Nov: packet [[BUILD-B1-fde-learner-content-pack-v1.0]] authored; vault pack in `04_Learner-Pack/` (manifest v1.0 + exemplar); founder-local apply.** |
-| B2 | N-594 | Assessment item bank: items, answers, `source_quote`s; pool ≥ 15 per lesson (D23); D24 rules — AG is SME, coverage matrix; quotes exact-and-contiguous (N-60); global binding assertion extended to FDE (N-53) | 36/36 lessons bind items; validator green; SME sign-off recorded |
+**B2 IN FLIGHT 13-Nov:** packet [[BUILD-B2-fde-assessment-item-bank-v1.0]] scoped on recon — banks carry 240 authored items (8/lesson); gap ≥300 to reach D23's 15/lesson; N-60 source_quotes asserted at emission; RDS P0 probe out. | items, answers, `source_quote`s; pool ≥ 15 per lesson (D23); D24 rules — AG is SME, coverage matrix; quotes exact-and-contiguous (N-60); global binding assertion extended to FDE (N-53) | 36/36 lessons bind items; validator green; SME sign-off recorded |
 | B3 | N-595 | Capstone flow: submission → rubric → viva request → viva record → certificate (blueprint §5: 70% / ≥2 / no critical failure) | FDE capstone runs end to end on the existing machinery; one-rubric model holds (C-12) |
 | B4 | N-596 | Certificate issuance: PDF artifacts, `verify_code` | FDE certificate issues on viva pass (idempotent, D16) and verifies publicly; holder name precondition (B-28) |
 | B5 | N-597 | Enrollment & payments: enrollment flow, payment SKU, ₹15,000 **final** | An FDE enrollment activates on payment; coupons capped 50% (B-02); no GST wording anywhere (D27) |
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.31 | 2026-11-13 | **B1 CLOSED (RDS + local green, byte-verified ×2); B2 STARTED** — packet v1.0 + P0 probe out; banks measured at 240 items vs D23's 540 target. |
 | v1.30 | 2026-11-13 | **B1 vault-side COMPLETE.** 36/36 FDE learner-pack records emitted (all 36 labs read; activities authored per-lab; T1–T8 + T5b applied); verifier green (G1–G7, composition 50/6/44, 7,200 min); manifest v1.1 hash table is the apply-time assertion basis. Next: founder-local BUILD-B1 apply (P0->D5), B2 item bank is the next vault-side lane. | AG via session |
 | v1.29 | 2026-11-13 | **B OPENED — B1 running (N-593 IN PROGRESS).** Canon 36/36 measured; two-part execution (vault pack authored in-repo; founder-local migration apply). BUILD-B1 v1.0 + `_Learner-Pack-Manifest-v1.0` + exemplar record committed; production cadence F1→F5, then D2 emit. B2/B3 queue unchanged. | AG via session |
 | v1.28 | 2026-11-13 | **WORKSTREAM A CLOSED (A1+A2+A3 all PASS).** Phase-2A's 'immediate' item is fully discharged on evidence; parallel lanes (B/C/D/E/H) now open with the database layer finished and proven. Next natural opener: B (FDE revenue build) — content lanes first (B1/B2 don't touch infrastructure). | AG via session |
