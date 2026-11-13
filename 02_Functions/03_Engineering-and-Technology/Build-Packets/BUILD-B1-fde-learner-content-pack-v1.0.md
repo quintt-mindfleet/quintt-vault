@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.12
+version: v1.13
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -214,6 +214,8 @@ c. tracker N-593 → DONE when D4 is green (D5/D6 ride the frontend stage).
 
 ---
 
+> **v1.13 — probe v2:** D3p self-fired on a second id-less table (`assessment_item_keys`, keyed by item_id). D3p2 builds per-target stale-value sets on whichever column each FK references, isolates every dynamic count with EXCEPTION blocks, adds shape dumps for both id-less tables, runs ON_ERROR_STOP=1. Lesson banked: never assume surrogate `id` PKs in this schema's bridge tables.
+
 > **v1.12 — layer 4 is runtime data.** D3b3's walker hit `progress(lesson_id)` (no `id` PK): ENUMERATION broke before the allow-list — clean rollback. Two lessons banked: ① the local stale surface is entangled with runtime tables (progress, possibly activity_submissions), which are user-scope deletions requiring explicit founder consent on counted numbers; ② the walker needs count-driven handling for id-less tables. D3p probe (read-only debris map incl. ondelete actions + has_id per holder) precedes D3b4; deletion scope then set on the map, founder-signed.
 
 > **v1.11 — D3b3:** third FK layer (`assessment_item_keys.item_id`, 372) found by D3b2's guard (rollback, no writes). D3b3 = generalized closure walk: FK graph enumerated automatically, allow-list exact-count guard over the known 3-layer set, deepest-first deletes. Chain: D3b (13/37 guard) → D3b2 (items) → D3b3 (keys). Each fire = zero writes + a named report — the guard design working as intended.
@@ -263,6 +265,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.13 | 2026-11-13 | D3p self-fire absorbed (id-less keys table) → D3p2 shipped (no id assumptions; isolated holder probes). |
 | v1.12 | 2026-11-13 | Layer-4 `progress` gate-fire absorbed; D3p debris-map probe shipped; D3b4 scope awaits founder call on runtime-row deletion. |
 | v1.11 | 2026-11-13 | D3b2 guard-fire absorbed (keys layer) → D3b3 shipped (generic FK-closure walk + allow-list). |
 | v1.10 | 2026-11-13 | Platform commit 9312658 done; D3b guard-fire absorbed → D3b2 shipped (372 stale items layer). |
