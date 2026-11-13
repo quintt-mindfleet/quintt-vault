@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.133
+version: v1.134
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.134 | 2026-11-13 | `BUILD-B1` **EXECUTED end-to-end** (v1.15; RDS + local parity green; residual D6 → frontend) + Results [[BUILD-B1-Results-20261113-v1.0]] v1.1. | masterpod |
 | v1.133 | 2026-11-13 | `BUILD-B1` v1.14: D3b4 final local cleanup (map-derived, drift-guarded, runtime-untouched proof). | masterpod |
 | v1.132 | 2026-11-13 | `BUILD-B1` v1.13: D3p2 (id-assumption-free debris map). | masterpod |
 | v1.131 | 2026-11-13 | `BUILD-B1` v1.12: progress-table gate-fire → D3p debris-map probe; D3b4 pending founder scope consent on runtime rows. | masterpod |
