@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.0
+version: v1.1
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -44,10 +44,10 @@ target_row: N-597
 ### Bundle settlement (extends N-359 to the new price)
 
 One Razorpay order `BUNDLE-17500` → **two payment rows sharing `provider_reference` → two enrollments**:
-- ₹10,000 → `ai_governance` enrollment + `entitlements(status='active', source='razorpay')`
-- ₹7,500 → `fde` enrollment + `entitlements(status='suspended', suspension_reason='Stage 1 incomplete', source='razorpay')`
+- **₹7,000** → `ai_governance` enrollment + `entitlements(status='active', source='razorpay')`
+- **₹10,500** → `fde` enrollment + `entitlements(status='suspended', suspension_reason='Stage 1 incomplete', source='razorpay')`
 
-⚠️ **Allocation open-point:** ₹17,500 = 10,000 + 7,500 (FDE's effective bundle price). N-359's GST-per-programme revenue correctness required an explicit split; 10k/7.5k preserves AG's standalone price invariant. Founder confirms at execution.
+**FOUNDER CORRECTION 13-Nov (supersedes the discarded 10k/7.5k draft):** the bundle is read as **30% off the whole ₹25,000** — each leg discounted 30% (10,000→7,000; 15,000→10,500). **FDE must never carry a lower figure than AG anywhere** — FDE is the flagship. The 7,000/10,500 split is **internal settlement accounting only** (payments rows, N-359 per-programme revenue correctness); the customer-facing surfaces show only ₹17,500 / ₹25,000-struck / "30% off both stages". Ratios: FDE = 1.5× AG inside every bundle, forever.
 
 **Idempotency:** unique key `(provider_reference, programme)` on insert; webhook replay → no second enrollment. Entire settlement in ONE transaction (rollback-equivalence G-gate).
 
