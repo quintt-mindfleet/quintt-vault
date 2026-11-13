@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.139
+version: v1.140
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.140 | 2026-11-13 | `BUILD-B5` → v1.2 seat-cap → v1.3 §5 spec → v1.4 P0 rev2 (column-name miss corrected). | masterpod |
 | v1.139 | 2026-11-13 | **`BUILD-B5-fde-enrollment-payments-v1.0` authored** (fast-track; two-SKU bundle settlement, gating pulled from B6, preview-lesson demo surface; P0 money-path probe shipped). | masterpod |
 | v1.138 | 2026-11-13 | `BUILD-B2` → v1.3: P0c absorbed; 0099 resolved (migration-time DO assert); first ingest proven (8 records); **O-F1-04** recorded — full bank sweep mandated at ingestion. | masterpod |
 | v1.137 | 2026-11-13 | `BUILD-B2` → v1.2: P0b absorbed; emission contract measured; SA ruling + binding resolution queued; P0c shipped. | masterpod |

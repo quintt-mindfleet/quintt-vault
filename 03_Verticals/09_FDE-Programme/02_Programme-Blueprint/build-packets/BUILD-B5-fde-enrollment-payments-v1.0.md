@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.3
+version: v1.4
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
