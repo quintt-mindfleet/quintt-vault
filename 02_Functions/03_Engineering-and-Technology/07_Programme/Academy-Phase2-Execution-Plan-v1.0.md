@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.20
+version: v1.22
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,8 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.22 | 2026-11-13 | N-623 design locked on the Wix answer: public DNS untouched (Wix remains authority); the standard link is a Route 53 **private** hosted zone `internal.quintt.co.in` (VPC-scoped — needs no Wix involvement at all) with CNAME `db.internal.quintt.co.in` → Aurora writer endpoint. Two DNS traps avoided by design: (i) zone apex can never be a CNAME, so `db.quintt.co.in` as its own zone would force a static A record (the raw IP we banned); (ii) a PHZ for all of `quintt.co.in` would shadow Wix inside the VPC and break the box's public-name resolution. | AG via session |
+| v1.21 | 2026-11-13 | **N-590 DONE — the flip is production.** Data plane verified on Aurora (private IPv4, counts, public-gateway catalogue); auth by platform audit-log evidence; curl replication waived by Founder. Parallel lanes open next session. | AG via session |
 | v1.20 | 2026-11-13 | Public catalogue route confirmed (200 anonymous — Pentagon posture scan's unauthenticated-discovery note corroborated); data-plane flip evidence complete; the auth smoke narrows to pure token issuance. Shell-compat lesson logged (zsh read flags). | AG via session |
 | v1.19 | 2026-11-13 | Auth plane final: Supabase-only (no app login route at all); flip correctness rests on data-plane evidence, auth smoke validates JWT validation. Relay hardening: tokens are credentials; curl -sf in pipes. | AG via session |
 | v1.18 | 2026-11-13 | Smoke-account doctrine: **Dashboard Auto-confirm only, never the SQL editor** (Supabase's own warning; hand SQL on auth.users corrupts the auth plane). The flip's last manual gate is one dashboard click away. | AG via session |
