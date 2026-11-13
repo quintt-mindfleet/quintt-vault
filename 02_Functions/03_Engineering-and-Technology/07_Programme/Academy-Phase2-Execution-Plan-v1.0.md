@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.9
+version: v1.10
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.10 | 2026-11-13 | N-622 run 1 at 6-of-8: the W2a coupon load surfaced a production-side anomaly — `VTQFUCLR` gone from *both* databases (morning read vs now), meaning a production coupon was changed during the Production Freeze. Doctrine call: source-of-truth carries (accept present-day as the truth the mirror reflects), record the delta, proceed. The freeze-exception question lands on the Founder's plate (E/U lane hygiene). | AG via session |
 | v1.9 | 2026-11-13 | N-622 run 1 at 5-of-7 writes: ledger (66/head 20261106120000), programmes (2 rows, FDE live@1500000), profiles (20) on Aurora; payments FK-halted on empty parent coupons (Supabase 2, Aurora 0) — the sixth missed load; W2a authorized (parent-first coupon COPY); doctrine added: parents before children, never strip FK columns. | AG via session |
 | v1.8 | 2026-11-13 | N-622 run 1 mid-flight: Step-2b probe settles the divergence class (3-of-4 identical; `programmes` differs structurally — source has no `tenant_id` at all); bounded authorization upgraded to extra-column-drop-on-empty-table, source-mirroring doctrine confirmed; the 12-Nov cutover's full-chain question is answered functionally for the five touched tables (tail applied, then superseded same-day by Supabase's own later migration). | AG via session |
 | v1.7 | 2026-11-13 | N-622 run 1: W0 snapshot available; W1 ledger landed; three correct halts absorbed into packet v1.1 (standing port-22 clause; W2b/W2c profiles+payments; Step 2b DDL parity probe + bounded align-to-source). Six-load missed list now the record of what 12 Nov skipped: ledger, programmes, chunks, profiles, payments, coupons (the last surfaced by W2c's FK halt). | AG via session |
