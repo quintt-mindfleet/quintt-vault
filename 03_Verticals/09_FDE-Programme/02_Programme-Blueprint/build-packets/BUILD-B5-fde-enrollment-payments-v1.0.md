@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.6
+version: v1.7
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -10,64 +10,48 @@ target_row: N-597
 
 # BUILD-B5 — FDE enrollment & payments, two-SKU model
 
-**Founder rulings (2026-11-13):** fast-track B5 (B2–B4 deferred post-demo, progress preserved) · exactly two purchasable SKUs `AG-10000` / `BUNDLE-17500` · FDE ₹15,000 + ₹25,000-struck displayed as published · 2 FDE preview lessons (**F1.1.1 + F1.1.2 — agreed**) = the demo/sales surface · bundle accepts live payment like AG · bundle = **30% off the whole ₹25,000**, FDE≥AG invariant (never quote FDE below AG) · **30% limited to the first 500 bundle settlements — "Limited seats" copy, never the number — list ₹25,000 resumes after** (seat counter, transaction-locked; refunds don't return seats) · flip FDE to active on AG completion (agreed).
+**Founder rulings (2026-11-13):** fast-track B5 (B2–B4 deferred post-demo, progress preserved) · exactly two purchasable SKUs `AG-10000` / `BUNDLE-17500` · FDE ₹15,000 + ₹25,000-struck displayed as published · 2 FDE preview lessons (F1.1.1 + F1.1.2 — agreed) = the demo/sales surface · bundle accepts live payment like AG · bundle = 30% off the whole ₹25,000; **FDE≥AG invariant** (FDE never quoted below AG; internal settlement split under cap ₹7,000 AG / ₹10,500 FDE; past cap ₹10,000 / ₹15,000 — never customer-quoted) · **30% limited to the first 500 bundle settlements — "Limited seats" copy, never the number aloud — list ₹25,000 resumes at cap** · flip FDE to active on AG completion (agreed).
 
-## §1 Recon (vault + P0 rev2 measured 13-Nov, rc=0, all 7 blocks)
+## §1 Recon (P0 rev2 rc0, 7 blocks; P1 rc0; 13-Nov)
 
-| Datum | Value (deployed) | Consequence |
-|---|---|---|
-| `programmes` rows | `ai_governance` (1,000,000 minor, INR, **live**), `fde` (1,500,000, INR, **locked**) | Rollout flips fde → 'live'; display copy is frontend-side |
-| `payments` | cols incl. `amount_cents`, `sku` (vocab {ai_governance,fde,bundle}), `coupon_id`, `discount_cents`, tax/invoice columns; **NO metadata jsonb**; `coupon_pair_check` = discount requires coupon | Seat pricing must NOT use discount_cents (pair check); seat evidence → allocations table |
-| payments uniqueness | **`payments_provider_reference_unique` on (provider_reference) alone** | N-359's two-rows-one-reference **violates this index** → m00 recreates it composite `UNIQUE(provider_reference, sku)` (sku always non-null in settlement) |
-| `enrollments` | status vocab {enrolled, pending_payment, active, suspended, completed}; granted_by {payment, admin, complimentary, grandfathered, org_sponsor} (+active requires granted_by); `granted_note` exists; current rows: 15 active + 2 pending_payment AG | Gating rides enrollment status; FDE bundle row = `enrolled` + granted_by payment + granted_note "Stage 2 starts after Stage 1"; flip → 'active' on AG `completed` |
-| `entitlements` | **0 rows despite 17 enrollments** (source/status vacuums) | Access control is enrollment-status-driven; **entitlements stay unused by B5** |
-| `coupons` | full table (code, discount_type/value, max_discount_cents, min_amount, program, max_redemptions, redemption_count); **50% cap has no CHECK** | Cap = app-side ⟦P1: locate enforcement in academy-api⟧; seat-cap is NOT a coupon |
-| access gate / preview | no DB gate function; `lessons` has no preview column (N-363) | preview + AG-gate = academy-api rules ⟦P1: read the existing AG 2-free-lesson rule⟧ |
+- `programmes`: `ai_governance` (1,000,000 minor, INR, **live**), `fde` (1,500,000, INR, **locked**). Price columns = `list_price_minor`/`currency`; struck-price/bundle display = frontend copy.
+- `payments`: `amount_cents` int; `sku` vocab {ai_governance,fde,bundle}; `coupon_id`/`discount_cents` **paired** (pair check — seat pricing must never touch them); tax/invoice cols exist, unused; **no metadata jsonb**; `payments_provider_reference_unique` is **single-column** → N-359 two-rows-one-reference impossible as deployed → m00 composite `UNIQUE(provider_reference, sku)`. Census: 7 rows / 7 refs (test noise).
+- `enrollments`: status {enrolled, pending_payment, active, suspended, completed}; `granted_by` {payment, admin, complimentary, grandfathered, org_sponsor} (+active requires granted_by); `granted_note` exists; 15 active + 2 pending_payment AG rows; 0 ever completed.
+- `entitlements`: **0 rows / unused** — access is enrollment-status-driven; B5 does not use entitlements.
+- `coupons`: full table (50% cap = **API-side**, `COUPON_MAX_PERCENT` env default 50 — create `admin/coupons.ts:82`, patch `:112`); seat-cap is NOT a coupon.
+- Preview is **DB-driven**: `programmes.preview_lesson_count` + `requires_active_enrollment_after_preview` → `ModuleRepository.ts:30-31`, `lessons.ts:175-176`. **FDE preview = one UPDATE, zero code.**
+- Completion: no DB triggers; `enrollments.status='completed'` written by exactly two sites — `routes/certificates.ts:113`, `services/CertificateService.ts:161` (certificate issuance; lesson completion engine-only, `ProgressRepository` monotonic). **Flip hook lands in CertificateService.**
+- Webhook: `routes/webhooks.ts`; existing idempotency on provider_reference at `:124–125` → extended to composite settlement.
 
 ## §2 Design contract
 
-### SKUs & display
-`AG-10000` (₹10,000) · `BUNDLE-17500` (₹17,500, ₹25,000 struck, "Limited seats" badge while counter open) · FDE block shows ₹15,000 + "Stage 2 requires Stage 1" — display copy everywhere; strike/badge flip atomically to plain ₹25,000 at cap.
+**SKUs & display.** `AG-10000` (₹10,000); `BUNDLE-17500` (₹17,500 with struck ₹25,000 + "SAVE ₹7,500" + "Limited seats" badge while offer open; plain ₹25,000, no strike/badge at cap). FDE block shows ₹15,000 + "Stage 2 requires Stage 1" (never a buy button). No GST wording (D27). API exposes only `offer_active` boolean — never the seat count.
 
-### Bundle settlement (measured shape)
-1. Checkout txn: `UPDATE bundle_discount_seats SET consumed=consumed+1 WHERE consumed<capacity RETURNING consumed` → row = seat priced ₹17,500; none = ₹25,000. Server-decided amount; client only displays.
-2. Razorpay order for that amount.
-3. Webhook captured → ONE txn: two `payments` rows, same `provider_reference`, distinct `sku` ('ai_governance'|'fde'), `amount_cents` per leg — under cap 700,000/1,050,000; past cap 1,000,000/1,500,000 (`discount_cents`/`coupon_id` untouched); plus two `enrollments`: AG (`status='active'`, granted_by `payment`); FDE (`status='enrolled'`, granted_by `payment`, `granted_note='Stage 2 starts after Stage 1'`).
-4. `bundle_seat_allocations` row (seat_no, provider_reference, created_at) when under cap — payments self-describe via this table (no metadata column exists).
-5. Replay-safe by composite unique (m00).
+**Settlement (measured shape).** One transaction per order:
+1. Checkout txn: atomic seat reservation `UPDATE bundle_discount_seats SET consumed=consumed+1 WHERE consumed<capacity RETURNING consumed` → row = seat ₹17,500 total (seat_no = value); no row = ₹25,000. Amount decided server-side; client displays only. Insert `bundle_seat_allocations(seat_no, provider_reference, captured=false)` for reserved seats. **First: lazy sweep** releases expired reservations (captured=false, created_at > 48h old → released_at=now(), counter −1).
+2. Razorpay order for the locked amount.
+3. Capture webhook (`webhooks.ts`, composite idempotency): two `payments` rows sharing `provider_reference`, sku ai_governance/fde, legs 700,000/1,050,000 (cap) or 1,000,000/1,500,000; `bundle_seat_allocations.captured=true`; two `enrollments` — AG `status='active', granted_by='payment'`; FDE `status='enrolled', granted_by='payment', granted_note='Stage 2 starts after Stage 1'`.
+4. `payment_failed`/expiry → release (counter −1, released_at). **Refund of a captured bundle NEVER returns a seat** (buy→refund→rebuy arbitrage stays shut).
 
-### Gating & preview (academy-api — P1 reads the AG rule first)
-- Standalone-FDE checkout/enrollment call → 409 "Stage 2 requires Stage 1".
-- FDE F1.1.1/F1.1.2 readable with no enrollment (preview ≠ enrollment; intentionally bypasses AG-gate — the demo surface); FDE lesson 3+ → paywall/AG-gate.
-- Non-preview FDE access requires: fde enrollment `active` — which exists only via bundle + AG completion (or admin paths).
+**Seat doctrine, restated (v1.7 — spec-author ruling on the engine's race question):** a seat = a *paid* bundle, so abandoned checkouts must not burn seats. Reserve at checkout (atomic; race-honest at the 500 boundary — reservation is the guard, capture finalises); release on fail-webhook or 48h sweep; never on refund.
 
-### Flip (G3)
-AG enrollment → `status='completed'` ⟦P1: measure who writes 'completed' + any trigger⟧: update that student's FDE `enrolled` rows (granted_by='payment') → `status='active'`, audit row written (granted_note preserved by append).
+**Gating (B6 pulled forward).** Standalone-FDE purchase attempt → 409 `STAGE1_REQUIRED`. Non-preview FDE content requires fde enrollment `active`, reachable only via bundle+AG completion (or admin paths).
 
 ## §3 Gates
-G1 one-txn settlement, replay-safe (composite unique) · G2 no standalone-FDE purchasable path (sku 'fde' only ever written by a bundle settlement) · G3 FDE starts `enrolled`; flips only on AG `completed`; auditable · G4 preview positive (F1.1.1/2) + negative (F1.1.3) read tests · G5 50% coupon cap + no GST wording · G6 read-back of a test bundle: 2 payments / 2 enrollments / 1 allocation / counter incremented; rollback-equivalence.
-
-### §3a P1 results (13-Nov, rc=0) — ALL remaining unknowns closed
-
-| Unknown | Measured answer |
-|---|---|
-| Preview mechanism | **DB-driven, not hardcoded:** `programmes.preview_lesson_count` + `requires_active_enrollment_after_preview`; repos compute `is_preview = (sequence <= preview_lesson_count)` (`ModuleRepository.ts:30-31`, `lessons.ts:175-176`). **FDE preview = `UPDATE programmes SET preview_lesson_count=2 WHERE slug='fde'`** — zero code change for the demo surface |
-| Coupon 50% cap | API-enforced: `COUPON_MAX_PERCENT` env (default 50), create `admin/coupons.ts:82`, patch `:112`, fixed-value-below-gross `:60`. DDL-free by design |
-| Webhook handler | `academy-api/src/routes/webhooks.ts`; idempotency on provider_reference at :124–125 — must be extended to the composite (provider_reference, sku) settlement |
-| Completion signal | **No DB triggers** (P1.2=0 rows); `enrollments.status='completed'` is written by exactly two code paths — `routes/certificates.ts:113` and `services/CertificateService.ts:161` — i.e., **certificate issuance flips enrollment to completed**. Lesson completion is engine-only (`ProgressRepository` monotonic, `completion_source='server'`; AssessmentService gate). **Flip hook = CertificateService completion path → FDE `enrolled`→`active`** (single writer site, two call points) |
-| Retrospective catch: has anyone completed? | 0 enrollments at 'completed' yet — flip listener lands before its first real event; no retro-fix needed. `metrics_completions_summary`, `module_progress`, `progress` present for future assertions |
+G1 one-txn settlement, replay-safe (composite unique; re-run of G6.1 returns identical rows) · G2 no standalone-FDE purchasable path · G3 FDE born `enrolled`, flips to `active` only on AG `completed` via CertificateService, audit-logged · G4 preview positive (F1.1.1/2 readable unenrolled) + negative (F1.1.3 paywalled) · G5 50% coupon cap intact + no GST strings · G6 readback script returns 2 payments / 2 enrollments / 1 captured allocation / counter moved; rollback-equivalence.
 
 ## §4 Sequence
-1. P0 ✅ (v1.4 results above). 2. **P1** (below): completed-enrollment signal + trigger census (RDS) + academy-api reads (AG preview rule, coupon-cap enforcement, webhook handler, who sets 'completed'). 3. Migrations: m00 composite uniqueness; m01 counter + allocations tables; m02 rollout — programmes fde → live + preview_lesson_count=2 (assert the columns exist first; content already on RDS). 4. API + frontend implementation. 5. Prod apply + G1–G6 evidence → N-597 CLOSED.
+1. P0 ✅ P1 ✅. 2. m00 index swap (hardened by engine: drops whether standalone index or constraint-owned). 3. m01 counter+allocations (v1.7 DDL below). 4. API + frontend per [[BUILD-B5-engine-handoff-v1.0]]. 5. Deploy → m02 rollout (`fde → live, preview_lesson_count=2` — columns asserted). 6. Real test bundle order → `BUILD-B5-G6-readback.sql -v ref=…` → G1–G6 evidence → N-597 CLOSED. **BLOCKER: SSH 15.252.127.16:22 closed → founder whitelists IP in SG or provides SSM/bastion path.**
 
-## §5 Migrations DDL (engine-facing)
+## §5 Migrations DDL
 
 ```sql
--- m00: composite idempotency (N-359 settlement was impossible under the single-column index)
-DROP INDEX payments_provider_reference_unique;
+-- m00: composite idempotency (engine-hardened: index-or-constraint drop)
+DROP INDEX IF EXISTS payments_provider_reference_unique;
+-- (constraint-owned variant handled by engine's hardened script)
 CREATE UNIQUE INDEX payments_ref_sku_unique ON payments (provider_reference, sku);
 
--- m01: seat counter (single-row) + allocation evidence
+-- m01 (v1.7): seat counter + reservation/evidence table
 CREATE TABLE bundle_discount_seats (
   id boolean PRIMARY KEY DEFAULT true CHECK (id),
   capacity int NOT NULL DEFAULT 500,
@@ -76,16 +60,20 @@ INSERT INTO bundle_discount_seats DEFAULT VALUES;
 CREATE TABLE bundle_seat_allocations (
   seat_no int PRIMARY KEY,
   provider_reference text NOT NULL UNIQUE,
-  created_at timestamptz NOT NULL DEFAULT now());
+  captured boolean NOT NULL DEFAULT false,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  released_at timestamptz);   -- fail-webhook or 48h sweep; never on refund
+
+-- m02 (rollout, after deploy):
+UPDATE programmes SET status='live', preview_lesson_count=2,
+  requires_active_enrollment_after_preview=true WHERE slug='fde';
 ```
 
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
-| v1.6 | 2026-11-13 | P1 absorbed: preview = preview_lesson_count column flip (no code); flip hook = CertificateService completion writers (certificates.ts:113 / CertificateService.ts:161); coupon cap = COUPON_MAX_PERCENT env; webhook idempotency extension point named. **All unknowns closed; engine-implementable.** |
-| v1.5 | 2026-11-13 | P0 rev2 absorbed: settlement redesigned onto measured schema — composite (provider_reference, sku) uniqueness (single-column index made N-359 impossible); enrollments-status gating (entitlements empty/unused); seat evidence via allocations table (no payments.metadata); discount_cents off-limits (coupon pair check); programmes.fde='locked'→'live' rollout step; coupons app-side cap ⟦P1⟧. |
-| v1.4 | 2026-11-13 | P0.1 column-name miss corrected (rev2 probe). |
-| v1.3 | 2026-11-13 | §5 implementation spec drafted; P0-confirm markers. |
-| v1.2 | 2026-11-13 | Seat-cap ruling: first 500 at ₹17,500; "Limited seats" never the number; refunds don't return seats. |
-| v1.1 | 2026-11-13 | Pricing: 30% off whole ₹25,000; internal split 7,000/10,500; FDE≥AG invariant. |
-| v1.0 | 2026-11-13 | Authored: two-SKU settlement, gating from B6, preview demo surface, P0 probe. |
+| v1.7 | 2026-11-13 | Seat semantics ruled on engine's race question: reserve-at-checkout / captured-at-payment / release on fail-or-48h-sweep / refunds never return. m01 gains `captured`+`released_at`. m00 hardened (index-or-constraint). Engine dry-run green (rolled-back txn: all checks pass; typecheck+prod build clean). Blocker: SSH path (founder action). **Repair: seat-cap doctrine section accidentally dropped by the v1.5 full-file rewrite — restored here with refined semantics; doctrine restated, nothing governing was lost beyond this section.** |
+| v1.6 | 2026-11-13 | P1 absorbed (preview=column flip; flip hook=CertificateService writers; cap=env; zero completed enrollments). |
+| v1.5 | 2026-11-13 | Settlement redesigned onto P0 rev2 measurements. |
+| v1.2–v1.4 | 2026-11-13 | Seat-cap pricing (500); 30%-off-whole-₹25,000 + FDE≥AG invariant; probe rev2 fixes. |
+| v1.0–v1.1 | 2026-11-13 | Authored; preview pair + flip trigger agreed. |

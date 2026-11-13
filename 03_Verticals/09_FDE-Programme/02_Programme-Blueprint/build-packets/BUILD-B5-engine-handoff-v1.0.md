@@ -2,7 +2,7 @@
 name: BUILD-B5 engine handoff — academy-platform work order
 type: handoff
 status: ready
-version: v1.0
+version: v1.1
 created: 2026-11-13
 owner: masterpod
 spec: BUILD-B5-fde-assessment... see BUILD-B5-fde-enrollment-payments-v1.0.md v1.6
@@ -16,7 +16,9 @@ Everything here is measured (P0 rc0 / P1 rc0). No discovery remains. Implement i
 
 **m00 — composite idempotency** (`DROP INDEX payments_provider_reference_unique; CREATE UNIQUE INDEX payments_ref_sku_unique ON payments (provider_reference, sku);`). Existing 7 rows have distinct refs; safe.
 
-**m01 — seat counter + allocations** (exact DDL in packet §5: `bundle_discount_seats` single-row, capacity 500; `bundle_seat_allocations(seat_no PK, provider_reference UNIQUE, created_at)`).
+**m01 — seat counter + allocations** (exact DDL in packet §5 **v1.7**: `bundle_discount_seats` single-row, capacity 500; `bundle_seat_allocations(seat_no PK, provider_reference UNIQUE, captured bool, created_at, released_at)`).
+
+**Seat reservation semantics (v1.7 ruling — answers the checkout/capture race):** reserve at checkout (atomic UPDATE…RETURNING + `captured=false` allocation row); `captured=true` at payment capture; **release** (released_at=now(), counter −1) on payment-failed webhook OR lazy sweep inside each new bundle checkout (captured=false & older than 48h); refund of a captured bundle **never** returns a seat. Abandoned carts self-heal; the boundary race closes on the reservation, not the capture.
 
 **m02 — rollout** (final step, after code ships): assert columns exist then
 `UPDATE programmes SET status='live', preview_lesson_count=2, requires_active_enrollment_after_preview=true WHERE slug='fde';`
