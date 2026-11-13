@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -67,6 +67,10 @@ Nothing else moves. No schema change. No auth change. No tutor change (reindex i
 ---
 
 ## §2 Phase 0 — probes (read-only; run all before any write)
+
+> **v1.1 — run the probes from the committed file, never from a chat paste.** First P0 attempt (13-Nov) died in transit: the paste channel stripped every single quote (`table_name='lessons'` → `table_name=lessons`, `string_agg(k, ',')` separator destroyed, `->'segments'` keys lost) and psql sat on an unterminated continuation prompt; nothing executed. Probes now ship as `03_Verticals/09_FDE-Programme/04_Learner-Pack/tools/BUILD-B1-P0-probes.sql` — pulled with the repo, byte-exact. **Doctrine recorded: SQL never crosses chat paste.**
+>
+> **v1.1 — chain-head answered (repo side):** head = `20261106120000_me_analytics_foundations.sql`; `0101_activity_submissions` + `0102_activity_sections_tier2` + the strip as `20261104150000_learner_content_strip_vault_paths.sql` all present — the N-365 `0101` collision class is historically resolved and N-379's rename is confirmed in-tree. `0103`/`0104` never existed as files; the three newest migrations are date-prefixed, so **the B1 migration is named date-prefixed** (`YYYYMMDDhhmmss_fde_learner_content_pack.sql`, version string recorded in the ledger identically). P0.3's '01xx max+1' fallback is retired.
 
 **P0.1 — column shapes.** Against `academy_production`:
 
@@ -221,4 +225,5 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.1 | 2026-11-13 | P0 first-attempt transit failure absorbed (quotes stripped in paste → probes shipped as committed SQL file; doctrine: SQL-by-file). Chain-head probe answered from repo: date-prefix naming adopted; N-365 collision historically resolved, N-379 rename confirmed. |
 | v1.0 | 2026-11-13 | Authored on completed recon: canon 36/36 (F5.3 trilogy confirmed in PR #219 merge — the day's 33-chapter read was a partial-tree artifact and is banked as instrument lesson F10); pack shape fixed to N-216/N-342/§7.2 evidence; executor = Founder (academy-platform sandbox-unreachable); pack production cadence F1→F5 with manifest gates G1–G7 before D2. |
