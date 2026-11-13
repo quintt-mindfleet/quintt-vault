@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.5
+version: v1.6
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -143,7 +143,12 @@ straight to Cognito, forced password reset for the ~45 existing users.
   ([[AUDIT-RDS-003-Results-2026-11-13-R2-v1.0]]). Ordering refinement: **N-621 (gap
   enumeration, read-only) → N-622 (surgical apply + ledger repair + parity re-run)** now stand
   between N-618 and the flip rows; N-590–N-592 remain gated exactly as before. Supabase remains
-  the live production database through all of this — nothing Supabase-side is decommissioned. The flip (N-590) remains after
+  the live production database through all of this — nothing Supabase-side is decommissioned.
+- **13 Nov, afternoon:** N-621 DONE (gap is data-class only — schema, extensions, functions,
+  RLS all present); N-622 authored as a closed-write-set packet (snapshot → three COPY-restores
+  → one RLS flag → drift rule → parity close). `auth.users` copy dropped on evidence (zero FK
+  referents; the app's identity plane is `public.users`/`public.tenants`; D reads Supabase Auth
+  until its own move). The flip (N-590) remains after
   all of that. E3/N-614 keeps the remaining tightening, on its original last-in-phase ordering.
 - **A next, immediately after A0.** Everything else in Phase 2 measures against a database that
   is actually RDS. **And because production still runs on Supabase, Supabase is the live
@@ -205,6 +210,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.6 | 2026-11-13 | N-621 evidence processed; BUILD-RDS-APPLY (N-622) authored — the phase's first write packet against Aurora, with a protective snapshot first and a parity re-run as its own close. Seeding decisions (COPY-transfer for chunks; programmes from source; ledger wholesale; auth.users skipped) are now recorded as evidence-derived, not chosen. | AG via session |
 | v1.5 | 2026-11-13 | A0's verdict processed: **PARTIAL — four missing loads enumerated** (ledger, programmes, chunks, auth.users). N-621/N-622 inserted between N-618 and the flip rows; the flip's gate is now explicit: N-622's parity re-run PASS. Seeding method for chunks to be evidence-picked by N-621's size probe; model unchanged (N-575); FDE's own reindex (N-616) lands on top of the seeded corpus later, unchanged. | AG via session |
 | v1.4 | 2026-11-13 | SEC-EXPOSE-001 (N-619) executed clean — done before lunch on the same calendar day the exposure was measured; public 5432 closed, private box path opened, EIP auto-released. N-618's rerun staged and correctly credential-gated; the phase's critical path now runs through one human act (the paste), then the parity table. | AG via session |
 | v1.3 | 2026-11-13 | A0 run 1 inserted the security expedite into the ordering: **SEC-EXPOSE-001 (N-619) now runs before the N-618 rerun** (which moves to PATH T — Founder credential paste over an SSH tunnel — once public access closes), then **B1 credential custody (N-620)** before the flip. Q1's blocker is established as human custody of the credential (inventory all-negative). Correction carried from [[AUDIT-RDS-003-Results-2026-11-13-v1.0]]: EIP `13.232.130.144` is the RDS ENI's public address, not an orphan leak. | AG via session |
