@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.2
+version: v1.3
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -127,6 +127,18 @@ Both must be `0`. Non-zero → stop; the pack has already (partially) landed —
 
 > **Stop-and-reconcile engaged.** Before D2 emission, founder runs `04_Learner-Pack/tools/BUILD-B1-P1p5a-column-detail.sql` (full column detail incl. defaults + the NOT NULL list) and `…-P1p5b-column-content.sql` (per-column population on the living AG exemplar — lengths/prefixes only). The migration payload stays **2-column basis (`frontmatter`+`learner_content`)** with `skill_tags` defaulting `'{}'` unless the reconcile evidence shows a living convention; whether `content`/`*_content` co-populate is decided in the apply-time column-basis note written from P1.5 answers. This keeps the hash basis stable (manifest v1.1 table is fm/lc).
 
+## §2c P1.5 results + column-basis decision (13-Nov night)
+
+**P1.5a (rc 0)** — `lessons` 12 columns; NOT NULL without defaults = exactly `module_id, title, sequence` (`id`, `created_at`, `skill_tags` default).
+
+**P1.5b (rc 3, self-recovered by founder)** — 25 AG living rows measured: Tier-1 lessons populate `hook_content`/`activity_content` (e.g. 573/1238, 362/2582 chars), Tier-2 carry empty hook/activity (len 0) with populated `session_closer_content` (900–2000); `frontmatter` 3–13 KB; `skill_tags` 20–31 chars (topic-shaped, e.g. `{nist,ai-rmf}` class). One probe line failed on evidence: `modules.name` → real column `title`. Script corrected in-vault (name→title); transcript retained as evidence. Modules observed columns: `id` (uuid), `title`, `programme`, `description`, `sequence` (+2 unprobed).
+
+**Column-basis decision (the apply-time note, now decidable on evidence):**
+- **Lessons INSERT basis:** `module_id, title, sequence, frontmatter, learner_content` — the three required columns + the two hash-locked payload surfaces.
+- **Omitted, deliberately:** `id`/`created_at` (defaults); `skill_tags` (default `'{}'` — canon `tags:` are vault-classification tags, `canon/fde/strand-F1/layer-A/unit-U1/academy`, NOT the topic-shaped AG convention; no authored FDE skill taxonomy exists; inventing one inside a mechanical emission is barred. A later refinement migration can derive them from `frontmatter` if/when FDE skill tags are authored); `content`, `hook_content`, `activity_content`, `session_closer_content` (not uniformly load-bearing in the living rows — Tier-2 leaves hook/activity empty — and the pack deliberately bundles hook→activity→closer into `learner_content` + `frontmatter.segments[]` per manifest T1–T8; co-populating would fork the hash basis).
+- **modules basis:** `title, programme, description, sequence` (+`slug fde-uNN` if P1.5c shows a slug column; `order_index` mention in earlier §design was an unverified assumption — reconciled by P1.5c-1).
+- **Residual probes:** `BUILD-B1-P1p5c-modules-and-sequence.sql` (modules full detail + AG `lessons.sequence` convention — within-module vs global — before emission fixes `sequence` values).
+
 ## §3 Build steps
 
 **D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
@@ -231,6 +243,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.3 | 2026-11-13 | P1.5a/b landed: column-basis decided (`module_id,title,sequence,frontmatter,learner_content`; hook/activity/session_closer/skill_tags omitted with rationale recorded); P1.5b script fixed (modules.name→title); P1.5c residual probe shipped. |
 | v1.2 | 2026-11-13 | P0 landed clean; §3 column contradiction found per design → P1.5a/P1.5b reconcile probes committed; D2/D3 stay on `frontmatter`+`learner_content` basis pending column-basis note. |
 | v1.1 | 2026-11-13 | P0 first-attempt transit failure absorbed (quotes stripped in paste → probes shipped as committed SQL file; doctrine: SQL-by-file). Chain-head probe answered from repo: date-prefix naming adopted; N-365 collision historically resolved, N-379 rename confirmed. |
 | v1.0 | 2026-11-13 | Authored on completed recon: canon 36/36 (F5.3 trilogy confirmed in PR #219 merge — the day's 33-chapter read was a partial-tree artifact and is banked as instrument lesson F10); pack shape fixed to N-216/N-342/§7.2 evidence; executor = Founder (academy-platform sandbox-unreachable); pack production cadence F1→F5 with manifest gates G1–G7 before D2. |
