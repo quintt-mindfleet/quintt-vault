@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.27
+version: v1.28
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.28 | 2026-11-13 | **WORKSTREAM A CLOSED (A1+A2+A3 all PASS).** Phase-2A's 'immediate' item is fully discharged on evidence; parallel lanes (B/C/D/E/H) now open with the database layer finished and proven. Next natural opener: B (FDE revenue build) — content lanes first (B1/B2 don't touch infrastructure). | AG via session |
 | v1.27 | 2026-11-13 | A3 v1.2: sslmode=no-verify authorized on probe evidence (TLS on, CA-verification off — prod-consistent with the API); H-lane gains the CA-pinning row covering both services. Seventh correct stop-before-write. | AG via session |
 | v1.26 | 2026-11-13 | N-592 split into stages on Founder evidence (no tutor frontend exists — N-583's dead Fly URL is the same fact): S1 swap-with-absolute-verification proceeds now; S2 interactive citation gate = N-583 acceptance. Workstream A closes when S1 lands; the gate protects the frontend lane instead. | AG via session |
 | v1.25 | 2026-11-13 | BUILD-A3 Phase 0: tutor = Supabase-direct (frozen corpus risk measured live); swap staged, gated on operator-captured pre-swap citations; box topology corrected (Caddy proxy; ollama embeddings; tutor/api/frontend container map). | AG via session |
