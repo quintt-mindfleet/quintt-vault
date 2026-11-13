@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.7
+version: v1.8
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -19,7 +19,7 @@ target_row: N-597
 - `enrollments`: status {enrolled, pending_payment, active, suspended, completed}; `granted_by` {payment, admin, complimentary, grandfathered, org_sponsor} (+active requires granted_by); `granted_note` exists; 15 active + 2 pending_payment AG rows; 0 ever completed.
 - `entitlements`: **0 rows / unused** — access is enrollment-status-driven; B5 does not use entitlements.
 - `coupons`: full table (50% cap = **API-side**, `COUPON_MAX_PERCENT` env default 50 — create `admin/coupons.ts:82`, patch `:112`); seat-cap is NOT a coupon.
-- Preview is **DB-driven**: `programmes.preview_lesson_count` + `requires_active_enrollment_after_preview` → `ModuleRepository.ts:30-31`, `lessons.ts:175-176`. **FDE preview = one UPDATE, zero code.**
+- Preview is **DB-driven but MODULE-scoped** (v1.8 correction — engine live read): table `module_access_policies(module_id, preview_lesson_count, …)` LEFT-JOINed as alias `p` in `ModuleRepository.ts:30-31` / `LessonRepository.ts:9`; live table currently **0 rows**. `programmes` has NO preview columns (my P1 grep misread the alias — recorded).
 - Completion: no DB triggers; `enrollments.status='completed'` written by exactly two sites — `routes/certificates.ts:113`, `services/CertificateService.ts:161` (certificate issuance; lesson completion engine-only, `ProgressRepository` monotonic). **Flip hook lands in CertificateService.**
 - Webhook: `routes/webhooks.ts`; existing idempotency on provider_reference at `:124–125` → extended to composite settlement.
 
@@ -41,7 +41,7 @@ target_row: N-597
 G1 one-txn settlement, replay-safe (composite unique; re-run of G6.1 returns identical rows) · G2 no standalone-FDE purchasable path · G3 FDE born `enrolled`, flips to `active` only on AG `completed` via CertificateService, audit-logged · G4 preview positive (F1.1.1/2 readable unenrolled) + negative (F1.1.3 paywalled) · G5 50% coupon cap intact + no GST strings · G6 readback script returns 2 payments / 2 enrollments / 1 captured allocation / counter moved; rollback-equivalence.
 
 ## §4 Sequence
-1. P0 ✅ P1 ✅. 2. m00 index swap (hardened by engine: drops whether standalone index or constraint-owned). 3. m01 counter+allocations (v1.7 DDL below). 4. API + frontend per [[BUILD-B5-engine-handoff-v1.0]]. 5. Deploy → m02 rollout (`fde → live, preview_lesson_count=2` — columns asserted). 6. Real test bundle order → `BUILD-B5-G6-readback.sql -v ref=…` → G1–G6 evidence → N-597 CLOSED. **BLOCKER: SSH 15.252.127.16:22 closed → founder whitelists IP in SG or provides SSM/bastion path.**
+1. P0 ✅ P1 ✅. 2. m00 index swap (hardened by engine: drops whether standalone index or constraint-owned). 3. m01 counter+allocations (v1.7 DDL below). 4. API + frontend per [[BUILD-B5-engine-handoff-v1.0]]. 5. Deploy → m02 rollout (`fde → live, preview_lesson_count=2` — columns asserted). 6. Real test bundle order → `BUILD-B5-G6-readback.sql -v ref=…` → G1–G6 evidence → N-597 CLOSED.
 
 ## §5 Migrations DDL
 
@@ -64,14 +64,23 @@ CREATE TABLE bundle_seat_allocations (
   created_at timestamptz NOT NULL DEFAULT now(),
   released_at timestamptz);   -- fail-webhook or 48h sweep; never on refund
 
--- m02 (rollout, after deploy):
-UPDATE programmes SET status='live', preview_lesson_count=2,
-  requires_active_enrollment_after_preview=true WHERE slug='fde';
+-- m02 (v1.8 — real mechanism; programmes has NO preview columns):
+UPDATE programmes SET status='live' WHERE slug='fde';
+INSERT INTO module_access_policies (module_id, preview_lesson_count)
+  SELECT m.id, CASE WHEN m.sequence = 1 THEN 2 ELSE 0 END
+  FROM modules m JOIN programmes pr ON pr.id = m.programme_id
+  WHERE pr.slug='fde'
+ON CONFLICT (module_id) DO UPDATE SET preview_lesson_count = EXCLUDED.preview_lesson_count;
+-- (assert exact module_access_policies columns/PK against live information_schema before write;
+--  F1.1.1+F1.1.2 are sequences 1-2 of FDE module 1 → previews; all other modules 0.)
+-- m03 (v1.7 seat semantics, engine-approved): ALTER bundle_seat_allocations ADD captured/released_at
+--  + API release paths (fail webhook / 48h lazy sweep) — see handoff v1.2.
 ```
 
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
+| v1.8 | 2026-11-13 | **m02 corrected to live schema:** preview is module-scoped (`module_access_policies`, 0 rows live) — no dead programmes columns; rollout = fde status='live' + module-1 preview=2. **m03 approved** (v1.7 seat columns + API release paths; m01 landed without them). m00/m01 applied green on RDS; deploy green (api 8403e4e / fe 9d51513); commits bb9559f/8403e4e/9d51513 (push on approval). `/v1/offers` 500 = pre-existing missing offers table, NOT B5-caused — recorded. |
 | v1.7 | 2026-11-13 | Seat semantics ruled on engine's race question: reserve-at-checkout / captured-at-payment / release on fail-or-48h-sweep / refunds never return. m01 gains `captured`+`released_at`. m00 hardened (index-or-constraint). Engine dry-run green (rolled-back txn: all checks pass; typecheck+prod build clean). Blocker: SSH path (founder action). **Repair: seat-cap doctrine section accidentally dropped by the v1.5 full-file rewrite — restored here with refined semantics; doctrine restated, nothing governing was lost beyond this section.** |
 | v1.6 | 2026-11-13 | P1 absorbed (preview=column flip; flip hook=CertificateService writers; cap=env; zero completed enrollments). |
 | v1.5 | 2026-11-13 | Settlement redesigned onto P0 rev2 measurements. |
