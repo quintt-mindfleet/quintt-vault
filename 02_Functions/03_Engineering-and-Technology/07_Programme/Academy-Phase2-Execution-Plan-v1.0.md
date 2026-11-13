@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.29
+version: v1.30
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.30 | 2026-11-13 | **B1 vault-side COMPLETE.** 36/36 FDE learner-pack records emitted (all 36 labs read; activities authored per-lab; T1–T8 + T5b applied); verifier green (G1–G7, composition 50/6/44, 7,200 min); manifest v1.1 hash table is the apply-time assertion basis. Next: founder-local BUILD-B1 apply (P0->D5), B2 item bank is the next vault-side lane. | AG via session |
 | v1.29 | 2026-11-13 | **B OPENED — B1 running (N-593 IN PROGRESS).** Canon 36/36 measured; two-part execution (vault pack authored in-repo; founder-local migration apply). BUILD-B1 v1.0 + `_Learner-Pack-Manifest-v1.0` + exemplar record committed; production cadence F1→F5, then D2 emit. B2/B3 queue unchanged. | AG via session |
 | v1.28 | 2026-11-13 | **WORKSTREAM A CLOSED (A1+A2+A3 all PASS).** Phase-2A's 'immediate' item is fully discharged on evidence; parallel lanes (B/C/D/E/H) now open with the database layer finished and proven. Next natural opener: B (FDE revenue build) — content lanes first (B1/B2 don't touch infrastructure). | AG via session |
 | v1.27 | 2026-11-13 | A3 v1.2: sslmode=no-verify authorized on probe evidence (TLS on, CA-verification off — prod-consistent with the API); H-lane gains the CA-pinning row covering both services. Seventh correct stop-before-write. | AG via session |

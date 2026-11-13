@@ -3,7 +3,7 @@ title: "FDE Learner Pack — Manifest"
 type: learner-pack-manifest
 programme: fde
 status: living-production-record
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Founder
 classification: internal
@@ -52,6 +52,7 @@ Applied to every chapter; each rule exists because of a measured renderer or cha
 | T5 | Strip any vault-absolute or `03_Verticals/...` path references from the body | N-365 / `0102_learner_content_strip_vault_paths` lesson: absolutes in shipped content are an incident class |
 | T6 | Author exactly one `self_paced_activities[]` entry per chapter, `match_title` = the activity segment's title verbatim (`Lab: …`), `type` from the N-216 enum (`multi_part_response` default for code/artefact labs), `fields[]` derived from the lab's own task/requirements/tests/log sections | N-216 schema; N-342 resolver (`match_title` normalized-equals heading title); N-246/N-250 warning: an activity heading without a matching definition renders as prose with nothing to store |
 | T7 | Every `segments[]` entry must correspond to exactly one `## <title>` heading in the body; the manifest gate re-proves this | Renderer's heading-binding rule |
+| T5b | Wiki-links inside a teachable body become plain citation titles: `[[V3.2.1_DPDPA-2023]]` → `DPDPA 2023` (ID prefix stripped, hyphens humanised). One chapter affected: F3.1.1 (Layer-B Indian anchors, three citations) | Gate-fired at emission; transform is mechanical only |
 | T8 | `status: draft`, `version: "1.0"` until strand-close promotion | Matches canon status; promotion is a strand-close act, not a B1 act |
 
 ## 3. Module (unit) table — proposed rows for the `modules` table
@@ -83,60 +84,63 @@ UTF-8 body bytes; frontmatter = the record's YAML block bytes). Concatenated ass
 follow the chain-is-truth doctrine (N-51: the load-bearing gate is the chain asserting content
 hashes, not a derived file agreeing with itself).
 
-| Lesson | Unit | Week | Title | Min | Layer | Sandbox | Activity match_title | lc/fm hash |
+| Lesson | Unit | Week | Title | Min | Layer | Sandbox | Activity match_title | lc/fm hash (sha256:16) |
 |---|---|---|---|---|---|---|---|---|
 | F1.1.1 | U1 | 1 | Python as an Integration Language | 200 | A | pyodide | Lab: The Record Normalizer | `45a8a43fcf4048a5` / `2e18c3bff9bd54cc` |
-| F1.1.2 | U1 | 1 | TypeScript and JSON Contracts | 200 | A | browser-ts | Lab: The Safe Parser | pending |
-| F1.1.3 | U1 | 1 | Git, Tests and Repeatability | 200 | A | false | Lab: Three Commits and a Test Suite | pending |
-| F1.2.1 | U2 | 2 | HTTP Service Basics | 200 | A | pyodide | Lab: The Validated Endpoint | pending |
-| F1.2.2 | U2 | 2 | Async and Production Hygiene | 200 | A | pyodide | Lab: One Hundred Slow Calls | pending |
-| F1.2.3 | U2 | 2 | Model Internals and Selection | 200 | C | pyodide | Lab: The Model Selection Decision Record | pending |
-| F2.1.1 | U3 | 3 | Specifying the Task | 200 | A | pyodide | Lab: Three Specifications, One Task | pending |
-| F2.1.2 | U3 | 3 | Examples and Context | 200 | A | pyodide | Lab: Curating the Example Set | pending |
-| F2.1.3 | U3 | 3 | Structured Outputs and Rationale | 200 | A | pyodide | Lab: Schema, Validator and Repair | pending |
-| F2.2.1 | U4 | 4 | Ingestion and Chunking | 200 | A | pyodide | Lab: Two Chunkers, One Corpus | pending |
-| F2.2.2 | U4 | 4 | Embeddings and Retrieval | 200 | A | pyodide | Lab: Calibrating the Floor | pending |
-| F2.2.3 | U4 | 4 | Grounded Generation and Citations | 200 | C | pyodide | Lab: The Citation Audit | pending |
-| F2.3.1 | U5 | 5 | Retrieval Quality and Reranking | 200 | A | pyodide | Lab: Measuring, Then Justifying a Reranker | pending |
-| F2.3.2 | U5 | 5 | Tools, Loops and Control | 200 | C | pyodide | Lab: The Bounded Agent | pending |
-| F2.3.3 | U5 | 5 | ReAct, Multi-Agent Patterns and MCP | 200 | C | pyodide | Lab: One Agent, Then Two | pending |
-| F3.1.1 | U6 | 6 | Integration Patterns | 200 | B | pyodide | Lab: The Consent-Bound Integration | pending |
-| F3.1.2 | U6 | 6 | Reliability and Contracts | 200 | C | pyodide | Lab: The Replayable Dispatch | pending |
-| F3.1.3 | U6 | 6 | Identity and Authorization | 200 | A | pyodide | Lab: Three Layers of Denial | pending |
-| F3.2.1 | U7 | 7 | Boundaries and Deployment Shape | 200 | A | pyodide | Lab: Draw It, Then Defend It | pending |
-| F3.2.2 | U7 | 7 | Cloud Landing Zones and Containers | 200 | A | pyodide | Lab: Review a Landing Zone and a Container | pending |
-| F3.2.3 | U7 | 7 | Infrastructure as Code and Resilience | 200 | A | pyodide | Lab: Read a Plan, Design a Drill | pending |
-| F4.1.1 | U8 | 8 | Evaluation Starts with Intended Use | 200 | A | pyodide | Lab: Twenty-Five Items and a Thesis | pending |
-| F4.1.2 | U8 | 8 | RAG and Agent Evaluation | 200 | C | (absent) | Lab: Build the Gate, Then Break It | pending |
-| F4.1.3 | U8 | 8 | Security, Privacy and Compliance | 200 | B | pyodide | Lab: A Data Map, a Deletion Drill, a Consent Event | pending |
-| F4.2.1 | U9 | 9 | Logs, Metrics and Traces | 200 | A | pyodide | Lab: Ten Questions, Then an Incident | pending |
-| F4.2.2 | U9 | 9 | Continuous Delivery and Release Gates | 200 | A | pyodide | Lab: Build the Way Back | pending |
-| F4.2.3 | U9 | 9 | Incident Response | 200 | C | pyodide | Lab: An Incident With a Misleading Theory | pending |
-| F5.1.1 | U10 | 10 | Interview for Workflow Evidence | 200 | C | pyodide | Lab: One Instance, End to End | pending |
-| F5.1.2 | U10 | 10 | Process Mapping and Opportunity Framing | 200 | C | pyodide | Lab: Map Three Versions of One Process | pending |
-| F5.1.3 | U10 | 10 | Success Criteria and Scope | 200 | C | pyodide | Lab: Write the Criteria Before the Build | pending |
-| F5.2.1 | U11 | 11 | Audience-Specific Communication | 200 | C | pyodide | Lab: One Fact Set, Three Artefacts | pending |
-| F5.2.2 | U11 | 11 | Scope, Objections and Change Control | 200 | C | pyodide | Lab: Run the Objection and the Change | pending |
-| F5.2.3 | U11 | 11 | Value Realization | 200 | C | pyodide | Lab: Measure One, Bound One, Claim Neither | pending |
-| F5.3.1 | U12 | 12 | Validating the Integrated System | 200 | C | pyodide | Lab: Walk the Path a Real User Walks | pending |
-| F5.3.2 | U12 | 12 | Demonstration and Executive Narrative | 200 | C | pyodide | Lab: Build the Argument and Break It Yourself | pending |
-| F5.3.3 | U12 | 12 | Handover and Retrospective | 200 | C | pyodide | Lab: Hand It Over and Look Back | pending |
+| F1.1.2 | U1 | 1 | TypeScript and JSON Contracts | 200 | A | browser-ts | Lab: The Safe Parser | `84a6469d0e20fe50` / `d0127459ae9ce213` |
+| F1.1.3 | U1 | 1 | Git, Tests and Repeatability | 200 | A | false | Lab: Three Commits and a Test Suite | `f20d4d4cf0d954af` / `f3e631ba53b64ad0` |
+| F1.2.1 | U2 | 2 | HTTP Service Basics | 200 | A | pyodide | Lab: The Validated Endpoint | `4d970413543b1742` / `3462a718c8e51274` |
+| F1.2.2 | U2 | 2 | Async and Production Hygiene | 200 | A | pyodide | Lab: One Hundred Slow Calls | `03d370ad59935a53` / `2b5dd0bf758cf9ab` |
+| F1.2.3 | U2 | 2 | Model Internals and Selection | 200 | C | pyodide | Lab: The Model Selection Decision Record | `fbcb275a37306355` / `816e3a77c65a7ee9` |
+| F2.1.1 | U3 | 3 | Specifying the Task | 200 | A | pyodide | Lab: Three Specifications, One Task | `4d07e6868726867e` / `68edc3e4d421c2d7` |
+| F2.1.2 | U3 | 3 | Examples and Context | 200 | A | pyodide | Lab: Curating the Example Set | `801b5db7ec89dc96` / `8b559a722e789807` |
+| F2.1.3 | U3 | 3 | Structured Outputs and Rationale | 200 | A | pyodide | Lab: Schema, Validator and Repair | `ac16ab7140229c80` / `ff21ba8a8dcd1d04` |
+| F2.2.1 | U4 | 4 | Ingestion and Chunking | 200 | A | pyodide | Lab: Two Chunkers, One Corpus | `9c5ee374253e375d` / `ad77f71621945aa4` |
+| F2.2.2 | U4 | 4 | Embeddings and Retrieval | 200 | A | pyodide | Lab: Calibrating the Floor | `9c4f4149f0b13c36` / `a39ed0a417eff4dd` |
+| F2.2.3 | U4 | 4 | Grounded Generation and Citations | 200 | C | pyodide | Lab: The Citation Audit | `399b9446fb415b00` / `7443767a6e129b1b` |
+| F2.3.1 | U5 | 5 | Retrieval Quality and Reranking | 200 | A | pyodide | Lab: Measuring, Then Justifying a Reranker | `9721eda44010fe5c` / `64abc1825786d5bd` |
+| F2.3.2 | U5 | 5 | Tools, Loops and Control | 200 | C | pyodide | Lab: The Bounded Agent | `b0b85e4a617448d1` / `3cf01cb95659c9e3` |
+| F2.3.3 | U5 | 5 | ReAct, Multi-Agent Patterns and MCP | 200 | C | pyodide | Lab: One Agent, Then Two | `11c332c1297a7545` / `5f5796c03ba8b56e` |
+| F3.1.1 | U6 | 6 | Integration Patterns | 200 | B | pyodide | Lab: The Consent-Bound Integration | `133b98e6c382d096` / `7e5785b5f82d24f7` |
+| F3.1.2 | U6 | 6 | Reliability and Contracts | 200 | C | pyodide | Lab: The Replayable Dispatch | `500f71e9287b057b` / `e45a1a06e4a2ef53` |
+| F3.1.3 | U6 | 6 | Identity and Authorization | 200 | A | pyodide | Lab: Three Layers of Denial | `910f4981dd1f0aec` / `b5f2f59ae83af3cf` |
+| F3.2.1 | U7 | 7 | Boundaries and Deployment Shape | 200 | A | pyodide | Lab: Draw It, Then Defend It | `c9ceed44ef7b595e` / `1463f836dc13b954` |
+| F3.2.2 | U7 | 7 | Cloud Landing Zones and Containers | 200 | A | pyodide | Lab: Review a Landing Zone and a Container | `a40f7d7ca855ec1f` / `0c08fe8243591ac5` |
+| F3.2.3 | U7 | 7 | Infrastructure as Code and Resilience | 200 | A | pyodide | Lab: Read a Plan, Design a Drill | `26ea5fa2dccffae3` / `698bc4d9dcaf5128` |
+| F4.1.1 | U8 | 8 | Evaluation Starts with Intended Use | 200 | A | pyodide | Lab: Twenty-Five Items and a Thesis | `6e201933c6b918f5` / `6c1ea476af67197c` |
+| F4.1.2 | U8 | 8 | RAG and Agent Evaluation | 200 | C | pyodide | Lab: Build the Gate, Then Break It | `8b89451957ec07d6` / `af89d1e3f23d3a4a` |
+| F4.1.3 | U8 | 8 | Security, Privacy and Compliance | 200 | B | pyodide | Lab: A Data Map, a Deletion Drill, a Consent Event | `abf2b4c97ea088e9` / `84943f7c4ba7db70` |
+| F4.2.1 | U9 | 9 | Logs, Metrics and Traces | 200 | A | pyodide | Lab: Ten Questions, Then an Incident | `dc1d7c2dcb3af177` / `5e34ee5a067a0d11` |
+| F4.2.2 | U9 | 9 | Continuous Delivery and Release Gates | 200 | A | pyodide | Lab: Build the Way Back | `1622e803b9c7ec56` / `2bfdb396950d27dd` |
+| F4.2.3 | U9 | 9 | Incident Response | 200 | C | pyodide | Lab: An Incident With a Misleading Theory | `4fd9ea8fff34643f` / `99a03b066852bc9d` |
+| F5.1.1 | U10 | 10 | Interview for Workflow Evidence | 200 | C | pyodide | Lab: One Instance, End to End | `ecf0b048ce99b626` / `8e1e55a4c375e8b7` |
+| F5.1.2 | U10 | 10 | Process Mapping and Opportunity Framing | 200 | C | pyodide | Lab: Map Three Versions of One Process | `6df01a4adc71f7b1` / `e961f36df74ae3a6` |
+| F5.1.3 | U10 | 10 | Success Criteria and Scope | 200 | C | pyodide | Lab: Write the Criteria Before the Build | `d6cb9c02b39b6a57` / `acaea7125b9f2c68` |
+| F5.2.1 | U11 | 11 | Audience-Specific Communication | 200 | C | pyodide | Lab: One Fact Set, Three Artefacts | `5cacc17c82e6c4fa` / `3ac4f7237a3aa8a7` |
+| F5.2.2 | U11 | 11 | Scope, Objections and Change Control | 200 | C | pyodide | Lab: Run the Objection and the Change | `e0bae180403ebd37` / `e1f9eadd1bd31502` |
+| F5.2.3 | U11 | 11 | Value Realization | 200 | C | pyodide | Lab: Measure One, Bound One, Claim Neither | `df1e95c939d60482` / `0f35767c0a945415` |
+| F5.3.1 | U12 | 12 | Validating the Integrated System | 200 | C | pyodide | Lab: Walk the Path a Real User Walks | `9cc644f4d66454ef` / `b717027851985ce7` |
+| F5.3.2 | U12 | 12 | Demonstration and Executive Narrative | 200 | C | pyodide | Lab: Build the Argument and Break It Yourself | `9755c0f42c8917ca` / `6c392ba05fe8d1b8` |
+| F5.3.3 | U12 | 12 | Handover and Retrospective | 200 | C | pyodide | Lab: Hand It Over and Look Back | `638f863274ac8b23` / `0ac75977a2c87cb0` |
 
 **Composition check (Blueprint §3.1/§3.3):** Layer A 18 (50%) · B 2 (6%) · C 16 (44%) — matches the
 authored target (50/6/44, Layer C floor 35% met). Arithmetic: 12 units × 3 lessons × 200 min = 7,200 min = 120 h.
 
 ## 5. Completeness gates (checked before the migration is authored)
 
-- [ ] G1 — 36/36 record files exist; scan recount equals this table exactly
-- [ ] G2 — every record row carries both hashes (no `pending`)
-- [ ] G3 — per record: every `segments[]` title has exactly one `## ` heading (T7 re-proven by script)
-- [ ] G4 — `self_paced_activities[0].match_title` equals the activity segment title in all 36 (T6)
-- [ ] G5 — zero vault-absolute/`[[`-wiki/`03_Verticals` strings inside any learner_content body (T5)
-- [ ] G6 — canon source agreement: F4.1.2 canon frontmatter lacks `sandbox_required` — **canon patch proposed in the packet §D7**; record inherits the corrected value
-- [ ] G7 — Blueprint §2.4 slug parity: record filenames == canon slugs + `.pack.md`
+**ALL GREEN 2026-11-13 — `tools/verify_pack.py` exit 0; file-measured hashes == emitter-reported hashes (36/36).**
+
+- [x] G1 — 36/36 record files exist; scan recount equals this table exactly
+- [x] G2 — every record row carries both hashes (no `pending`)
+- [x] G3 — per record: every `segments[]` title has exactly one `## ` heading (T7 re-proven by script)
+- [x] G4 — `self_paced_activities[0].match_title` equals the activity segment title in all 36 (T6)
+- [x] G5 — zero vault-absolute/`[[`-wiki/`03_Verticals` strings inside any learner_content body (T5)
+- [x] G6 — canon source agreement: F4.1.2 canon frontmatter lacks `sandbox_required` — **canon patch proposed in the packet §D7**; record inherits the corrected value
+- [x] G7 — Blueprint §2.4 slug parity: record filenames == canon slugs + `.pack.md`
 
 ## 6. Changelog
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-11-13 | **PACK COMPLETE: 36/36 records emitted and hash-locked.** Verifier added (`tools/verify_pack.py`); gates G1-G7 all green; A/B/C 18/2/16; 7,200 min. T5b added (wiki-link citation transform; F3.1.1). Canon one-key completion applied per packet D7b: F4.1.2 `sandbox_required: pyodide` (lab-intro evidence). B1 vault-side therefore complete; founder-local apply per BUILD-B1 P0->D7 remains.
 | v1.0 | 2026-11-13 | Manifest authored. Canon recon measured 36/36 chapters complete (incl. the F5.3 trilogy — authored on the prior sprint branch, merged PR #219; earlier same-day find ran against a partially-materialized tree and is corrected here). Exemplar record F1.1.1 produced and hashed. Remaining 35 records in production cadence F1→F2→F3→F4→F5. |

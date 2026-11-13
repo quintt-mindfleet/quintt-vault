@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.120
+version: v1.121
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.121 | 2026-11-13 | `BUILD-B1` pack-side ready: 36/36 records in `04_Learner-Pack/`, hash-locked, verifier gates green; packet unchanged at v1.0. Its D1 gate (pack completeness) can now be ticked. | masterpod (Strategy & Capital) |
 | v1.120 | 2026-11-13 | Adds `BUILD-B1` (FDE learner-content pack → chain migration; executor = Founder). **Workstream B opened.** Pack + manifest + exemplar live in `03_Verticals/09_FDE-Programme/04_Learner-Pack/`. | masterpod (Strategy & Capital) |
 | v1.119 | 2026-11-13 | `BUILD-A3` verdict S1-PASS — **Workstream A closed.** Paste-shape defect guard-caught and absorbed (packets' own guards now catching their author's errors — the system working at every level). Citation gate formally resident on N-583. | masterpod (Strategy & Capital) |
 | v1.118 | 2026-11-13 | `BUILD-A3` → v1.2: TLS measured pre-write (encrypted yes, CA-verified no — prod-consistent); H-lane inherits CA-pinning for both services. | masterpod (Strategy & Capital) |
