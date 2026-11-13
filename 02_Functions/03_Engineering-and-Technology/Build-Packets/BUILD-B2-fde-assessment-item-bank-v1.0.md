@@ -1,6 +1,6 @@
 ---
 title: "BUILD-B2 — FDE Assessment Item Bank"
-version: v1.2
+version: v1.3
 date: 2026-11-13
 needs: "N-594 (Plan Workstream B row B2: pool ≥ 15/lesson D23 · D24 AG-as-SME · quotes exact-and-contiguous N-60 · global binding extended to FDE N-53)"
 depends: "B1 closed (36 lessons live on RDS+local); debris map schema facts; Plan rows B2/D23/D24; Canon N-60/N-53"
@@ -65,6 +65,21 @@ needs a founder call on what the item engine actually consumes), any P0 contradi
 
 **Residual micro-probe P0c (ships with this):** options element shape (text vs object), difficulty/status vocabularies, batch_id pattern — AG-scoped, measurement-only — plus the 0099 grep read alongside.
 
+### §2c P0c results (13-Nov; rc 0) — emission contract fully measured
+
+| Datum | Value | Consequence |
+|---|---|---|
+| `status` vocabulary | **`approved` — 375/375** (not 'reviewed') | FDE items emit `status='approved'` |
+| `difficulty` | `easy 127 / medium 149 / hard 99` | vocab `{easy,medium,hard}`; tag per record at ingest |
+| options shape | 4-element array, elements are objects `{key,text}` (exclusive, 375/375) | emitted `answer_schema={'options':[{key,text}×4]}` exactly |
+| `batch_id` | `t{unit}-w{wave}-{yyyymmdd}` | FDE: `B2-{date}` per emission wave |
+
+**(B) 0099 resolved (local read, no DB):** `0099_global_item_binding.sql` contains **no CREATE** — it is a pure `DO $$ … $$` assertion over `lessons`/`assessment_items` raising `'item binding failed: …'` on md5/quote drift. N-53 is **enforced at migration time, not by a persistent object**. → G6 = "an 0099-style assertion migration that passes at emission time"; B2 ships `BUILD-B2-G6-binding-assert.sql` in the same shape.
+
+### §2d First bank-ingest proven (F1-U1 → F1.1.1)
+
+`05_Assessment-Pack/` created with `_schema-v1.md` + `tools/ingest_F1U1_L1.py`; **8 records written, 6 emission-eligible, all quotes N-60-verified** against lesson bytes (whitespace-normalised containment — markdown hard-wraps don't defeat it). **NEW DEFECT O-F1-04 (recorded-not-concealed):** bank MCQ-02 (float) and MCQ-05 (subprocess) test distinctions absent from the lesson body — §5's "field notes" never shipped into the pack (`subprocess` grep: bank only). Records flagged `quote_gap: true`, emission-excluded; **B2 surplus-wave items cover the per-lesson count (G1) — and this defect class must be swept across all 240 banked items at ingestion** (ingest tool's containment assert is the detector).
+
 ## §3 Design contract (written against §1; P0 answers may adjust column lists but not these invariants)
 
 1. **Vault records:** `03_Verticals/09_FDE-Programme/05_Assessment-Pack/<strand-dir>/<chapter-slug>.items.md` — one per lesson, machine-parseable blocks per item: `item_id`, `type`, `stem`, `options` (MCQ), `correct_option` | `canonical_answer`, `rationale`, `outcome_ref`, `source_quote`.
@@ -92,6 +107,7 @@ P0 probe (founder) → strand-by-strand record authoring (F1→F5; each unit cel
 
 | Version | Date | Note | By |
 |---|---|---|---|
+| v1.3 | 2026-11-13 | P0c landed: status='approved', difficulty {e,m,h}, options = 4×{key,text}, batch `t{n}-w{m}-date`; 0099 = time-of-migration DO assertion (G6 shape settled). First ingest proven: 8 F1.1.1 records, defect O-F1-04 (2 bank items' distinctions never shipped in lesson body) recorded; ingest assert = sweep detector. |
 | v1.2 | 2026-11-13 | P0b landed: items schema fully measured; `lesson_content_md5` is the chain-native slot (B1 register reuse); type vocabulary = multiple-choice only → **MCQ-pure recommendation, SA emission-held pending founder ruling**; binding object absent on RDS → local-file resolution. P0c micro-probe shipped. |
 | v1.1 | 2026-11-13 | P0 landed (①-⑤): 15/lesson live across all 25 AG lessons; 375=375 item:key parity; items carry answer_schema jsonb + source_quote + md5 cols; binding object name unresolved → P0b. P0.6 one-char defect absorbed (mine). |
 | v1.0 | 2026-11-13 | Packet scoped on vault-side recon (banks inventory, §5 coverage matrices, AE-D4/D5 conventions, D23 gap arithmetic 240→540+, target-table facts from the B1 debris map). P0 item-shape probe shipped for founder-run. | arena-agent-strand |

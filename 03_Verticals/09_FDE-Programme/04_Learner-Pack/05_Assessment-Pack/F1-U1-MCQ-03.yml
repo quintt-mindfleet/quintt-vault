@@ -1,0 +1,11 @@
+item_id: "F1-U1-MCQ-03"
+lesson_ref: "F1.1.1"
+type: "multiple-choice"
+stem: "A normaliser receives a nested record with a missing optional key. What is the correct behaviour?"
+difficulty: "medium"
+status: "approved"
+outcome_ref: "F1.1.1:absence-handled-explicitly"
+rationale: "\"N/A\" is a fabricated value that behaves like data. Explicit None preserves the distinction between absent and present-but-empty."
+options: [{"key": "A", "text": "Raise, so the caller knows data is imperfect"}, {"key": "B", "text": "Substitute a sentinel such as \"N/A\" so downstream code never sees None"}, {"key": "C", "text": "Return None for the absent key and handle absence explicitly downstream"}, {"key": "D", "text": "Drop the record"}]
+key: "C"
+source_quote: "Distinguish clearly between absent, and that is acceptable (get with a default) and absent, which is an error (direct indexing, which raises immediately at the boundary)."
