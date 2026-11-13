@@ -2,7 +2,7 @@
 name: BUILD-B6 — FDE Onboarding (post-gate persistence)
 type: build-packet
 status: open
-version: v1.1
+version: v1.2
 created: 2026-11-13
 owner: masterpod
 target_row: N-598
@@ -36,6 +36,21 @@ target_row: N-598
 - Fields (draft, founder/blueprint confirm): intended deployment context (institution/org name), role, prior platform exposure, device/environment readiness — the blueprint's deployment-first posture (§: "institution that already has one") suggests capturing the target institution context early.
 - Persistence: `profiles.onboarding_data.fde` (jsonb namespace) + `onboarding_version` bump via the existing re-request rig. **Zero DDL.** No rewrite of the AG flow (G2 stands).
 
+### §2a Field spec + rulings (13-Nov, spec-author; founder veto anytime — copy-level)
+
+AG shape measured by engine: `FIELD_CONFIG` flat `{key,label,type,options,required}`; POST/PUT `/v1/profile/onboarding` filtered through API-side `ONBOARDING_DATA_FIELDS` (21 keys — silently drops unknown keys); `completeOnboarding` merges jsonb (`||`), archives `onboarding_previous`, stamps global completed_at/version. **FDE block (namespaced `onboarding_data.fde`):**
+
+| key | label | type | options |
+|---|---|---|---|
+| `institution` | Target institution / employer | text | — (INDEPENDENT of AG `company`: deployment target ≠ employer — ruled) |
+| `role` | Your role there | select | Engineering · Data/AI · Platform/DevOps · Product · Consulting · Other |
+| `prior_exposure` | Prior AI deployment exposure | select | None · Coursework only · Prototype · Production |
+| `environment` | Build environment | select | Own laptop · Cloud sandbox · Employer-managed device · Not sure yet |
+
+plus namespaced `version` + `completed_at` inside the block.
+
+**RULINGS:** (1) **namespaced `fde.version=1`** — a global `CURRENT_ONBOARDING_VERSION` bump to 3 would re-trigger onboarding on all 20 existing profiles (G2 violation; engine's trap analysis adopted). Namespaced version bumps re-trigger ONLY FDE-eligible profiles missing `fde.completed_at` at the required version. (2) **Entry = resumable dashboard card + dedicated `/onboarding/fde` route** (G4 skippable-but-resumable); no auto-redirect walls. (3) API: add `fde` to `ONBOARDING_DATA_FIELDS` with nested zod contract (unknown-nested-keys strict-reject, not silent-drop — silent drops are the bug class that just cost us a probe round); eligibility check server-side: only fde-enrollment (any status incl. enrolled) profiles may write `fde`. Engine call sites: routes/profile + profile service merge path.
+
 ## §3 Gates
 G1 FDE onboarding submission persists and reads back after logout/login · G2 AG onboarding flow unchanged (regression: one AG signup walkthrough) · G3 direct-FDE-entry refusal still 409 · G4 onboarding skippable-but-resumable (no hard wall that strands a paying bundle learner) ⟦founder ruling if contested⟧.
 
@@ -45,5 +60,6 @@ G1 FDE onboarding submission persists and reads back after logout/login · G2 AG
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
+| v1.2 | 2026-11-13 | Field spec ruled (4 fields; institution ≠ company); namespaced fde.version (global bump = G2 violation, trap avoided); dashboard-card + /onboarding/fde entry (G4); API allowlist+nested-zod strict-reject + server-side fde-eligibility. Engine-ready. |
 | v1.1 | 2026-11-13 | P0 absorbed: profiles carries onboarding jsonb + versioning rig → FDE extension is schema-free (`onboarding_data.fde`); single-tenant confirmed; frontend surfaces named. Next: read onboarding.ts for AG field shape, then fix FDE field set with founder. |
 | v1.0 | 2026-11-13 | Authored: B6 scope halved by B5 (gating shipped); remaining = capture+persistence; discovery-first P0. |
