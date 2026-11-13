@@ -30,7 +30,8 @@ tags: [build-packet, audit-results, aurora, security, phase-2]
 >
 > **Q2 — internet-reachable: YES — SEVERITY HIGH.** Verified at four independent layers
 > (R3-F1). The expedited fix is [[SEC-EXPOSE-001-db-public-access-closure-v1.0]] (N-619),
-> two authorized writes, ahead of E3 under the carve-out already recorded on N-614.
+> three narrow authorized writes (v1.1: the box-to-DB private path is opened *before* the world
+> rule is revoked), ahead of E3 under the carve-out already recorded on N-614.
 
 ## Banked facts (strictly from the relayed bundle)
 
@@ -63,9 +64,11 @@ depend on the answer.
 
 ## Next actions (this session)
 
-1. **SEC-EXPOSE-001 (N-619)** — revoke `0.0.0.0/0` tcp/5432 on `sg-0226d0313ce945f4c`;
-   `--no-publicly-accessible --apply-immediately` on `academy-prod-instance-1`. Zero production
-   impact by construction: run 2 proved no service consumes Aurora.
+1. **SEC-EXPOSE-001 (N-619, v1.1)** — three ordered writes: authorize box-SG→5432 on
+   `sg-0226d0313ce945f4c` (the private path the flip needs — without it the closure locks the
+   box itself out), revoke `0.0.0.0/0` tcp/5432, `--no-publicly-accessible --apply-immediately`
+   on `academy-prod-instance-1`. Zero production impact by construction: run 2 proved no
+   service consumes Aurora.
 2. **AUDIT-RDS-003 R2 (v1.1, still N-618)** — Founder pastes the writer credential into
    opencode's shell; PATH S runs the parity query set and the verdict table answers Q1.
 
