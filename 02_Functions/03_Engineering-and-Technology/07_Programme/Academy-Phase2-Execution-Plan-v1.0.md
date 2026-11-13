@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.15
+version: v1.16
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.16 | 2026-11-13 | **The flip is verified live** (BUILD-A1 Step 1 PASS): `db=172.31.19.77/32`, `academy_production`, users 45, chunks 1153, two programmes, clean api logs. What remains: the authenticated smoke (now operator-run-locally due to the relay's no-TTY limit) and the deliberately-held rollback drill. Supabase's long stretch as production is measured, not assumed, at its end. | AG via session |
 | v1.15 | 2026-11-13 | Architecture formally settled: **auth plane = Supabase Auth (JWT-issuing), data plane = the flipped DATABASE_URL (Aurora)** — the flip cannot affect login because login never touches `DATABASE_URL`; it reads Aurora *after* the JWT's already issued. Smoke-account hand-off is Founder-side (UI-created, natural landing in Supabase auth.users). Option B = flip now, auth smoke post-soak. | AG via session |
 | v1.14 | 2026-11-13 | BUILD-A1 in flight. Probe phase measured the live box layout (packet's path assumptions corrected by the executor); IPv6-vs-private-IPv4 pinned as the flip discriminator; founder-password problem resolved by doctrine (no live personal credential in any relay) → one-time smoke account authorized as the auth proof. Flip write still pending. | AG via session |
 | v1.13 | 2026-11-13 | **BUILD-A1 (N-590) authored** — the flip packet: two writes (env line + restart), rollback drill built *into* the run (measured both directions), smoke barrage from the proven audit suite standing as the run's PASS gate. This is the packet whose completion ends "provisioned ≠ flipped." | AG via session |
