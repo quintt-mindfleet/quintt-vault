@@ -2,7 +2,7 @@
 title: "AUDIT-RDS-003 — Aurora content verification and exposure facts (read-only)"
 type: audit
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -117,7 +117,30 @@ ssh -i ~/.ssh/academy-aws.pem -o BatchMode=yes -o ConnectTimeout=10 ec2-user@15.
 A `PostgreSQL 17.9 … aurora` (or similar) version line also independently confirms which engine
 the credential reaches. If it prints `NO_STAGED_RDS_URL`, PATH 2.
 
-**PATH 2 — SSM SecureString + SSH tunnel.** From **2b**, pick the candidate parameter that reads
+**PATH S — the human paste (primary, added in v1.1).** Run 1 proved no credential is persisted
+*anywhere* (container env, SSM, Secrets Manager, box env dirs, runbook naming — all negative
+[[AUDIT-RDS-003-Results-2026-11-13-v1.0]] R3-F3). So the credential comes from the one place it
+lives: the person who created the cluster. The **operator** types this line into opencode's
+shell, substituting the real values:
+
+```bash
+PGURL='postgresql://<user>:<password>@academy-prod.cluster-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com:5432/<db>'   # operator pastes; NEVER echoed
+```
+
+If only the password is in human custody, the operator pastes `RSPW='<password>'` instead and
+opencode assembles `PGURL="postgresql://<user>:${RSPW}@…/<db>"` using user/db discovered without
+reading a value (PATH 1 names, 2c naming, or the operator states them). Opencode never echoes the
+variable; the paste itself is the operator's act and appears in no output block. Direct connect
+from the Mac (`psql "$PGURL" …`) is legal **only while SEC-EXPOSE-001 has not yet closed public
+access**; afterwards, route through PATH T below.
+
+**PATH T — tunnel variant of PATH S (post-closure).** Same credential, different transport:
+`ssh … -N -L 15432:academy-prod.cluster-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com:5432 ec2-user@15.252.127.16 & TUN=$!`
+then `PGURL` rewritten to `127.0.0.1:15432` in-memory; `kill $TUN` afterwards, echoing only
+`tunnel closed`.
+
+**PATH 2 — SSM SecureString + SSH tunnel (secondary — run 1 found `/academy` empty; keep for the
+hygiene record).** From **2b**, pick the candidate parameter that reads
 as the RDS URL. On the Mac:
 
 ```bash
@@ -130,8 +153,9 @@ If the parameter holds a raw password rather than a full URL, assemble
 runbook naming found in 2c — and if user/db are not discoverable without reading a value, stop
 this path and go to PATH 3. **The variable is never echoed; the assembled URL is never echoed.**
 
-**PATH 3 — not measured.** State exactly which source lacks the credential. That is a valid
-outcome; it reroutes the packet question to the Founder's console.
+**PATH 3 — not measured.** State exactly which source lacks the credential — and, after v1.1,
+whether the human paste was declined/unavailable. A valid outcome only when the human could not
+paste either; it reroutes the question to the Founder's console.
 
 **Queries (whichever path connected; identical set so the parity table is mechanical):**
 
@@ -165,7 +189,7 @@ applicable; Not examined; Contradictions), then the verdict table:
 
 | Question | Answer |
 |---|---|
-| Path used | 1 / 2 / 3 (not measured) |
+| Path used | 1 / S / T / 2 / 3 (not measured) |
 | Aurora engine reached | the `version()` line, or n/a |
 | Ledger head on Aurora = disk head `20261106120000`? | yes / no + value |
 | Counts parity vs the Supabase baseline? | per-row table of actuals |
@@ -187,4 +211,5 @@ witnessed by the human on the machine, consistency is checked by the vault agent
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | Run-1 evidence ([[AUDIT-RDS-003-Results-2026-11-13-v1.0]]): **no RDS credential exists anywhere inventoried** — SSM `/academy/**`, Secrets Manager, box env dirs and runbook naming all negative — so PATH 2's premise was empty. Added **PATH S (operator paste of the writer credential, never echoed)** as the primary route and **PATH T** (same over an SSH tunnel, for the post-SEC-EXPOSE-001 posture where the writer is no longer public); PATH 2 kept as a negative-evidence hygiene survey. Verdict path set extended (1/S/T/2/3). Q2 was answered by run 1 (YES — SEVERITY HIGH → SEC-EXPOSE-001/N-619); the rerun is Q1-focused. | AG via session |
 | v1.0 | 2026-11-13 | Initial packet, authored the hour run 2 landed. Two questions only: Aurora content parity vs the 13-Nov Supabase baseline (three credential paths in order — staged box env, SSM+SSH tunnel, not-measured), and the exposure facts deciding the severity of R2B-F4 (default-SG tcp/5432 world-open). Gates N-590–N-592 and every later Phase 2 BUILD packet. | AG via session |
