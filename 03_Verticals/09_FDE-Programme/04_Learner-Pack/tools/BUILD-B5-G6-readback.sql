@@ -27,11 +27,10 @@ SELECT consumed, capacity, (consumed < capacity) AS offer_active FROM bundle_dis
 \echo '=== G1 replay check (re-run this file — counts must be identical) ==='
 SELECT count(*) AS payment_rows FROM payments WHERE provider_reference = :'ref';
 
-\echo '=== G6.6 surface (v1.8: fde live; preview via module_access_policies — expect module-seq-1 = 2, rest 0) ==='
+\echo '=== G6.6 surface (v1.9: modules.programme text-key per live schema; module-seq-1 = 2, rest 0) ==='
 SELECT slug, status FROM programmes ORDER BY slug;
 SELECT m.sequence AS module_seq, map.preview_lesson_count
-FROM modules m JOIN programmes pr ON pr.id=m.programme_id
-LEFT JOIN module_access_policies map ON map.module_id=m.id
-WHERE pr.slug='fde' ORDER BY m.sequence;
+FROM modules m LEFT JOIN module_access_policies map ON map.module_id=m.id
+WHERE m.programme='fde' ORDER BY m.sequence;
 \echo '=== G6.7 seat reservation shape (v1.8/m03: captured flag present after capture) ==='
 SELECT seat_no, captured, released_at FROM bundle_seat_allocations WHERE provider_reference = :'ref';
