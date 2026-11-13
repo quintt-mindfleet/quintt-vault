@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.1
+version: v1.2
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -121,6 +121,12 @@ Both must be `0`. Non-zero → stop; the pack has already (partially) landed —
 
 ---
 
+## §2b P0 findings (13-Nov eve) — reconcile probes P1.5a/b
+
+> Probes ran clean from the committed file (runner: no-fabrication line held; merge-thrash resolved on fresh pull). **DB-side gates green:** `fde_modules=0`, `fde_lessons=0` (empty surface), `programmes.slug='fde'` present, ledger tail date-consistent. **P0.1 contradicts the original INSERT column design** (expected outcome of running probes): `lessons` exposes `content` + `hook_content`/`activity_content`/`session_closer_content`, with NOT NULL `frontmatter`/`learner_content`/`skill_tags`; living AG exemplar (WS-T2-S06, lc_len=17909) carries fm keys `layer,pillar,segments,self_paced_activities,tier,total_minutes` (seg_n=10, act_n=1).
+
+> **Stop-and-reconcile engaged.** Before D2 emission, founder runs `04_Learner-Pack/tools/BUILD-B1-P1p5a-column-detail.sql` (full column detail incl. defaults + the NOT NULL list) and `…-P1p5b-column-content.sql` (per-column population on the living AG exemplar — lengths/prefixes only). The migration payload stays **2-column basis (`frontmatter`+`learner_content`)** with `skill_tags` defaulting `'{}'` unless the reconcile evidence shows a living convention; whether `content`/`*_content` co-populate is decided in the apply-time column-basis note written from P1.5 answers. This keeps the hash basis stable (manifest v1.1 table is fm/lc).
+
 ## §3 Build steps
 
 **D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
@@ -225,5 +231,6 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.2 | 2026-11-13 | P0 landed clean; §3 column contradiction found per design → P1.5a/P1.5b reconcile probes committed; D2/D3 stay on `frontmatter`+`learner_content` basis pending column-basis note. |
 | v1.1 | 2026-11-13 | P0 first-attempt transit failure absorbed (quotes stripped in paste → probes shipped as committed SQL file; doctrine: SQL-by-file). Chain-head probe answered from repo: date-prefix naming adopted; N-365 collision historically resolved, N-379 rename confirmed. |
 | v1.0 | 2026-11-13 | Authored on completed recon: canon 36/36 (F5.3 trilogy confirmed in PR #219 merge — the day's 33-chapter read was a partial-tree artifact and is banked as instrument lesson F10); pack shape fixed to N-216/N-342/§7.2 evidence; executor = Founder (academy-platform sandbox-unreachable); pack production cadence F1→F5 with manifest gates G1–G7 before D2. |
