@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.1
+version: v1.2
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -50,6 +50,16 @@ One Razorpay order `BUNDLE-17500` → **two payment rows sharing `provider_refer
 **FOUNDER CORRECTION 13-Nov (supersedes the discarded 10k/7.5k draft):** the bundle is read as **30% off the whole ₹25,000** — each leg discounted 30% (10,000→7,000; 15,000→10,500). **FDE must never carry a lower figure than AG anywhere** — FDE is the flagship. The 7,000/10,500 split is **internal settlement accounting only** (payments rows, N-359 per-programme revenue correctness); the customer-facing surfaces show only ₹17,500 / ₹25,000-struck / "30% off both stages". Ratios: FDE = 1.5× AG inside every bundle, forever.
 
 **Idempotency:** unique key `(provider_reference, programme)` on insert; webhook replay → no second enrollment. Entire settlement in ONE transaction (rollback-equivalence G-gate).
+
+### Seat-cap pricing (FOUNDER RULING 13-Nov, second message)
+
+- The 30% bundle price is **capacity-limited: first 500 bundle settlements** at ₹17,500; settlement #501 onward is the list **₹25,000** ("the original price resumes").
+- **Copy doctrine: never say the number aloud.** Customer-facing surfaces say "Limited seats" (badge/slot-copy only) — the 500 cap is internal. Public pages must not state the 500 (they may not state any count; scarcity without arithmetic).
+- **Mechanism (server-side, race-honest):** a single-row promotion counter table (`bundle_discount_seats`: capacity, consumed) — checkout transaction `UPDATE … SET consumed = consumed + 1 WHERE consumed < capacity RETURNING consumed`; a returned row ⇒ price 1,750,000 paise; no row ⇒ 2,500,000. Price decided **server-side in the same transaction** that creates the Razorpay order, so the client can never submit its own amount (the client merely displays).
+- **Count semantics:** consumed increments at settlement; refunded/cancelled bundles do NOT return a seat (a seat is a sold seat; and a buy-refund-rebuy loop must not arbitrage the cap). Recorded as consumption-rule doctrine.
+- **Settlement under cap:** ₹7,000 AG + ₹10,500 FDE (30% off each leg, FDE≥AG invariant). **Settlement past cap:** ₹10,000 AG + ₹15,000 FDE (list). Same two-rows-one-reference shape either way; the split is always ratio-honest — never a number the customer saw minus arithmetic.
+- Payment rows record the applied price in metadata (`applied_bundle_price_paise`, `seat_no` when under cap) so the ledger explains any checkout forever without consulting the counter.
+- The struck display flips with the state: under cap → ₹25,000 struck / ₹17,500; at cap → ₹25,000 plain, no strike, badge off.
 
 ### Gating (B6 pulled forward)
 
