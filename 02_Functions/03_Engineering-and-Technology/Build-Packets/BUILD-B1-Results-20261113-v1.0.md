@@ -1,6 +1,6 @@
 ---
 title: "BUILD-B1 Results — FDE learner-content pack applied to Aurora"
-version: v1.0
+version: v1.1
 date: 2026-11-13
 packet: "[[BUILD-B1-fde-learner-content-pack-v1.0]]"
 status: "RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)"
@@ -60,6 +60,7 @@ P1.5e: names unique 3/3; AG carrier = `MindFleet Academy` exactly one → `--ten
 2a. **D3 gate-fire 4 (local):** D3b3's closure walker found layer 4 = `progress(lesson_id)` — a RUNTIME table with no `id` PK (not seed content). Crash-rolled-back before any delete (allow-list never evaluated). Deleting runtime rows is a scope decision, not mechanics → **D3p read-only debris-map probe** ships first (every FK holder of lessons/items/keys: counts, ondelete action, has-id). D3b4's allow-list is then decided ON DATA — including whether founder consents to clearing local runtime debris (progress/activity_submissions rows tied to stale lessons).
 2ab. **D3p probe self-fire:** first debris-map probe assumed `id` on `assessment_item_keys` too (keyed by item_id) — transaction aborted before payload; psql rc=0 masking noted by runner. **D3p2** removes all id-assumptions (referenced-column value sets; per-holder EXCEPTION isolation), adds shapes for both id-less tables, and runs with ON_ERROR_STOP=1 for fail-fast signalling.
 2abc. **Debris map COMPLETE (D3p2, fail-fast):** all 5 FK edges onto the stale sets enumerated — everything is `ON DELETE CASCADE` (silent-by-design schema: hence explicit counted deletes, doctrine vindicated); live debris = keys 372 → items 372 → lessons 37 → modules 13 ONLY; **`progress`/`activity_submissions`/`assessment_attempts` carry 0 stale refs** (the runtime-consent question dissolved — no runtime rows to delete; the layer-4 crash had been the walker's id-assumption, not entanglement). **D3b4** = final cleanup: exact-state pre-asserts (13/37/372/372/anchor-absent), dynamic drift-guard re-verifying every holder's refs against the map (unknown holder/edge/count → named stop), counted deletes deepest-first with rowcount asserts, anchor insert, post-asserts incl. `progress` still = 70 (runtime-untouched proof).
+2d. **Local lane GREEN (13-Nov, night):** D3b4 executed map-exact — 5 guard NOTICEs matched; deletes keys 372 / items 372 / lessons 37 / modules 13; anchor; migration COMMIT rc 0; D4 parity with RDS; `progress` untouched at 70 rows. Both environments now carry the identical FDE surface.
 2b. **Emission determinism:** two consecutive emits byte-identical; manifest hash table cross-verified at emit (abort-on-drift).
 3. F4.1.2 canon one-key completion (`sandbox_required: pyodide`) applied earlier per packet D7b — in the applied fm bytes.
 
@@ -82,4 +83,5 @@ frontend reads the DB surface.
 
 | Version | Date | Note |
 |---|---|---|
+| v1.1 | 2026-11-13 | Local lane green (D3b4 map-exact; runtime untouched; D4 parity). |
 | v1.0 | 2026-11-13 | RDS apply + D4 green; md5 register cross-check 36/36; D3b shipped; residuals tabled |
