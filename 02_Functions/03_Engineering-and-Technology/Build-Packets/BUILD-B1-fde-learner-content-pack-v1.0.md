@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.6
+version: v1.7
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -147,6 +147,8 @@ Both must be `0`. Non-zero → stop; the pack has already (partially) landed —
 
 **P1.5d landing + emitter ready (final pre-emit state).** P1.5d found: `tenants` = `id, name, created_at` — **no slug column; tenant_count = 3** (sandbox box is not single-tenant); d-3 errored as expected under ON_ERROR_STOP and d-4 never ran. Emitter updated: `--tenant-mode {slug,name,uuid}`; **name mode** resolves `SELECT id FROM tenants WHERE name='…'` with a cardinality zero-division guard CTE — environment-proof across local/RDS. Both modes' CTE syntax verified byte-for-byte (one repair absorbed during armament; line-level check now guards paren balance). Residual: which `name` the FDE rows must target = the tenant already carrying AG (`modules.tenant_id`), probed by `BUILD-B1-P1p5e-tenant-by-name.sql` (uniqueness check + minimal-exposure name read; d-4 gap subsumed). Fallback if names aren't unique: `--tenant-mode uuid` with the founder-pasted AG tenant UUID + assert. **This is the last gate on D2 emission.**
 
+**D2 EMITTED (13-Nov night, P1.5e happy path).** Tenant resolved dynamically by name (`MindFleet Academy`, unique 3/3 per P1.5e-1) with cardinality zero-division guard. Artefacts committed: `04_Learner-Pack/migration/20261113160000_fde_learner_content_pack.sql` (1,078,470 bytes; single transaction), `migration/BUILD-B1-D4-verify.sql`, `migration/_checksum-register-20261113160000.md`. Emission verification: byte-identical re-emit (determinism); 36/36/36 inserts+md5+jsonb asserts; all 72 fm payloads JSON-valid; 7,200 minutes in-file; ledger row `'20261113160000','fde_learner_content_pack'` with ON CONFLICT. Operational note absorbed: sandbox ~/.local evicts between snapshots → PyYAML installed workspace-persistent at `/home/user/pylibs` (PYTHONPATH) — rerun-safe. Founder apply per §3 D3 (review header+module titles = the amendment window; then local + RDS).
+
 ## §3 Build steps
 
 **D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
@@ -251,6 +253,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.7 | 2026-11-13 | **D2 EMITTED:** `20261113160000_fde_learner_content_pack.sql` (+D4 +register) committed; tenant by name (MindFleet Academy, cardinality-guarded); determinism + structural suite green. Founder apply is the next and last human step pre-Results. |
 | v1.6 | 2026-11-13 | P1.5d landed (tenants: id/name/created_at, 3 tenants, no slug) → emitter name-mode added + verified; CTE paren guard added after a splice-repair caught by line inspection; P1.5e shipped (name uniqueness + AG-carrier tenant name). Last gate on emission. |
 | v1.5 | 2026-11-13 | D2 engine built+validated (deterministic double-emit, structural suite green, test artefacts discarded); uuid5-pinned ids; jsonb-equality fm asserts + md5 lc asserts; full-36 scope confirmed by founder; blocked solely on P1.5d tenant answer. |
 | v1.4 | 2026-11-13 | P1.5c landed: modules need tenant_id/title/sequence; programme defaults ai_governance (set 'fde' explicitly); within-module sequence 1..N; skill_tags vocabulary controlled → omit stands. Tenant-id strategy: dynamic slug resolution (file runs on local + Aurora; uuid differs per environment); P1.5d probe shipped. |
