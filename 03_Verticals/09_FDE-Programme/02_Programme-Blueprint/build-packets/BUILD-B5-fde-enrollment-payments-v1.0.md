@@ -2,7 +2,7 @@
 name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
 type: build-packet
 status: open
-version: v1.2
+version: v1.3
 created: 2026-11-13
 owner: masterpod
 target_row: N-597
@@ -84,6 +84,46 @@ One Razorpay order `BUNDLE-17500` → **two payment rows sharing `provider_refer
 - **G4** First-2-FDE-lessons preview readable w/o entitlement; lesson 3+ paywalled (positive + negative test).
 - **G5** ← applies to both SKUs: 50% coupon cap enforced; no GST string in checkout/invoice copy.
 - **G6** Read-back: for a test bundle order, DB shows 2 payments (10k+7.5k, same provider_reference) + 2 enrollments + entitlement states as designed; rollback-equivalence re-verified.
+
+## §5 Implementation spec (engine-facing; DDL/table names marked ⟦P0-confirm⟧ where the probe must verify)
+
+### 5.1 Seat counter migration (`BUILD-B5-m01-seat-counter.sql`)
+
+```sql
+CREATE TABLE IF NOT EXISTS bundle_discount_seats (
+  id boolean PRIMARY KEY DEFAULT true CHECK (id),        -- single-row table
+  capacity int NOT NULL DEFAULT 500,
+  consumed int NOT NULL DEFAULT 0 CHECK (consumed <= capacity)
+);
+INSERT INTO bundle_discount_seats DEFAULT VALUES ON CONFLICT DO NOTHING;
+```
+One row, enforced by the boolean PK. Concurrent checkouts serialise on row lock — the 500th-seat boundary cannot double-sell.
+
+### 5.2 Checkout settlement (Razorpay order creation for `BUNDLE`)
+
+Server-side, ONE transaction:
+1. `UPDATE bundle_discount_seats SET consumed = consumed + 1 WHERE consumed < capacity RETURNING consumed` → row ⇒ price 1,750,000 paise, seat_no = returned value; no row ⇒ 2,500,000, seat_no NULL.
+2. Create Razorpay order for that amount (client displays, never submits, the amount).
+3. On payment-captured webhook: two `payments` rows sharing `provider_reference` —
+   - under cap: 700,000 paise → `ai_governance` / 1,050,000 → `fde`;
+   - past cap: 1,000,000 → `ai_governance` / 1,500,000 → `fde`;
+   each row metadata `{applied_bundle_price_paise, seat_no?}` ⟦P0-confirm: payments has/acquires a jsonb metadata column⟧.
+4. Two enrollments ⟦P0-confirm: enrollments.program check vocab includes 'fde'⟧: AG → `entitlements(status='active', source='razorpay')`; FDE → `entitlements(status='suspended', suspension_reason='Stage 1 incomplete', source='razorpay')`.
+5. Idempotency: unique `(provider_reference, programme)` ⟦P0-confirm: no conflicting unique index⟧; webhook replay → zero duplicates.
+
+### 5.3 API rules (academy-api — where the AG paywall already lives, N-363)
+
+- **Standalone-FDE refusal:** any enrollment/checkout call with programme `fde` and SKU ∉ {BUNDLE} → 409 + "Stage 2 requires Stage 1".
+- **FDE preview:** first two published fde lessons (F1.1.1, F1.1.2 — agreed) readable with no entitlement, mirroring the AG 2-free-lesson rule; lesson 3+ paywalled. Preview ≠ enrollment and bypasses the AG-gate by design (it's the sales surface).
+- **Catalogue display:** AG ₹10,000; FDE block ₹15,000 with "Stage 2 requires Stage 1"; bundle ₹17,500/₹25,000-struck + "Limited seats" while `consumed < capacity`, else ₹25,000 plain. ⟦API must expose seat state as boolean `offer_active`, never the count.⟧
+
+### 5.4 Flip listener (G3)
+
+On AG-completion event ⟦P1-probe: exact completion signal — expected: certificate row for programme ai_governance, or a completion flag⟧: for every `entitlements` row of that user with programme fde + status 'suspended' + reason 'Stage 1 incomplete' → `status='active'`, reason cleared, audit row written. One user may hold several (e.g., complimentary) — flip only the razorpay-sourced bundle rows.
+
+### 5.5 Failure & rollback
+
+Every step above is one transaction per order; mid-settlement failure rolls back counter+payments+enrollments together (no partial money state). Rollback of the whole feature = reverse migrations; the counter table is additive, entitlements/payments rows are deletable by `provider_reference` prefix audit.
 
 ## §4 Sequence
 
