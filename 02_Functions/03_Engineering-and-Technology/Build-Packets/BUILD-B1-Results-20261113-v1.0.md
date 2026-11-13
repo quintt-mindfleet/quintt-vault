@@ -23,7 +23,8 @@ hold for COMMIT to print.
 | Migration | `03_Verticals/09_FDE-Programme/04_Learner-Pack/migration/20261113160000_fde_learner_content_pack.sql` (1,078,470 B) | the one-transaction apply (also copied into `academy-platform/supabase/migrations/` — platform commit pending) |
 | Verification | `…/migration/BUILD-B1-D4-verify.sql` | post-apply readback |
 | Register | `…/migration/_checksum-register-20261113160000.md` | pinned uuid5 ids + md5 table (rollback basis) |
-| Local cleanup | `…/migration/BUILD-B1-D3b-local-cleanup.sql` | guarded stale-surface reset for the rehearsal DB |
+| Local cleanup | `…/migration/BUILD-B1-D3b-local-cleanup.sql` | first guarded cleanup — FK-guard fired on 372 stale assessment_items (evidence; kept) |
+| `…/migration/BUILD-B1-D3b2-local-cleanup.sql` | successor cleanup: items-layer delete under exact-state + dual FK guards (run this one) |
 | Probes | `…/tools/BUILD-B1-P0-probes.sql`, `…-P1p5a/b/c/d/e…sql` | read-only recon that shaped the migration |
 | Tooling | `…/tools/build_pack_records.py`, `verify_pack.py`, `emit_migration.py` | deterministic emit + gates |
 | Production record | `04_Learner-Pack/_Learner-Pack-Manifest-v1.2.md` | 36-row hash table, T-rules, G-gates |
@@ -50,14 +51,15 @@ P1.5e: names unique 3/3; AG carrier = `MindFleet Academy` exactly one → `--ten
 ## §4 Events
 
 1. **D3 gate-fire 1 (local):** rehearsal DB stopped at `pre: fde modules not empty` — carrying a stale syllabus-era surface: 13 modules / 37 lessons / no anchor. Stop rule held; migration file hash parity (platform copy == KB copy) verified by runner. Decision: **RDS-first**; local cleanup as the D3b lane (shipped alongside).
-2. **Emission determinism:** two consecutive emits byte-identical; manifest hash table cross-verified at emit (abort-on-drift).
+2. **D3 gate-fire 2 (local):** D3b's FK guard stopped on **372 stale syllabus-era `assessment_items` rows** referencing the stale lessons (rc=3, no writes committed; migration's own gate then refused B2 — double-guard behaved). Successor `BUILD-B1-D3b2-local-cleanup.sql` removes the items layer first (exact-state assert 372; generic FK guards on assessment_items AND lessons holders; then 13/37/anchor). Platform-repo commit of the migration landed: `9312658` in `academy-platform` (per founder step A).
+2b. **Emission determinism:** two consecutive emits byte-identical; manifest hash table cross-verified at emit (abort-on-drift).
 3. F4.1.2 canon one-key completion (`sandbox_required: pyodide`) applied earlier per packet D7b — in the applied fm bytes.
 
 ## §5 Residuals
 
 | ID | What | Gate |
 |---|---|---|
-| D3b | Local rehearsal cleanup + anchor + local apply + local D4 | founder; file shipped |
+| D3b→D3b2 | Local rehearsal cleanup + anchor + local apply + local D4 — D3b guard-fired on stale assessment_items; **D3b2 shipped** (deletes items layer under exact-state + FK guards) | founder; file shipped |
 | D6 | `fde-syllabus.ts` retirement (frontend stage) | frontend lane |
 | — | Platform-repo commit of the migration file in `academy-platform` | standard flow |
 | — | RDS anchor presentation-field mirror-check into local payload (non-blocking) | records lane |

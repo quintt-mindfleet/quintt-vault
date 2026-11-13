@@ -6,7 +6,7 @@ workstream: B
 lane: B1
 tracker_row: N-593
 status: authored-awaiting-pack-completion
-version: v1.9
+version: v1.10
 last_updated: 2026-11-13
 owner: Founder (executor) / Arena agent (author)
 classification: internal
@@ -214,6 +214,8 @@ c. tracker N-593 → DONE when D4 is green (D5/D6 ride the frontend stage).
 
 ---
 
+> **v1.10 — post-apply:** Step A done — migration committed in `academy-platform` (`9312658`). D3b FK-guard fired on 372 stale `assessment_items` (designed refusal; no writes); D3b2 successor shipped with items-layer delete under exact-state asserts + FK-holder guards both levels. Local lane: D3b2 → migration → D4.
+
 > **v1.9 — EXECUTED ON RDS (13-Nov).** §3 D3/D4 complete on Aurora: COMMIT rc 0; D4.1–D4.5 all green; D4.4 md5 cross-check vs emission register **36/36 PASS** (vault-side comparison; evidence in [[BUILD-B1-Results-20261113-v1.0]]). D3b local cleanup shipped (`04_Learner-Pack/migration/BUILD-B1-D3b-local-cleanup.sql` — exact-state asserts 13/37/no-anchor, generic FK-reference guard, anchor insert `status='draft'`; provable no-op on RDS). Remaining: platform-repo commit, D3b run + local apply, D6 at frontend stage.
 
 ## §4 Decision-points and stops
@@ -257,6 +259,7 @@ the A-lane pattern.
 
 | v | Date | Change |
 |---|---|---|
+| v1.10 | 2026-11-13 | Platform commit 9312658 done; D3b guard-fire absorbed → D3b2 shipped (372 stale items layer). |
 | v1.9 | 2026-11-13 | **EXECUTED ON RDS — D3/D4 green, md5==register 36/36.** Results doc authored; D3b shipped; residuals: platform commit, D3b run, D6. |
 | v1.8 | 2026-11-13 | D3 local gate-fire (stale 13/37 FDE surface on rehearsal DB) absorbed per design; decision RDS-first; guarded local cleanup = D3b pending two local shape datums; reset rejected. |
 | v1.7 | 2026-11-13 | **D2 EMITTED:** `20261113160000_fde_learner_content_pack.sql` (+D4 +register) committed; tenant by name (MindFleet Academy, cardinality-guarded); determinism + structural suite green. Founder apply is the next and last human step pre-Results. |
