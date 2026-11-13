@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.18
+version: v1.19
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -217,6 +217,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.19 | 2026-11-13 | Auth plane final: Supabase-only (no app login route at all); flip correctness rests on data-plane evidence, auth smoke validates JWT validation. Relay hardening: tokens are credentials; curl -sf in pipes. | AG via session |
 | v1.18 | 2026-11-13 | Smoke-account doctrine: **Dashboard Auto-confirm only, never the SQL editor** (Supabase's own warning; hand SQL on auth.users corrupts the auth plane). The flip's last manual gate is one dashboard click away. | AG via session |
 | v1.17 | 2026-11-13 | Packet-correctness mid-flight: public smoke URL was extrapolated (`academy.quintt.ai`) rather than cited; Founder corrected to `learn.quintt.co.in` (PRD §3). BUILD-A1 v1.1 fixes all three smoke lines. Standing doctrine added: packet URLs cite the canonical doc. | AG via session |
 | v1.16 | 2026-11-13 | **The flip is verified live** (BUILD-A1 Step 1 PASS): `db=172.31.19.77/32`, `academy_production`, users 45, chunks 1153, two programmes, clean api logs. What remains: the authenticated smoke (now operator-run-locally due to the relay's no-TTY limit) and the deliberately-held rollback drill. Supabase's long stretch as production is measured, not assumed, at its end. | AG via session |
