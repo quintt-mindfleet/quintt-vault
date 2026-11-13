@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.108
+version: v1.109
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -160,6 +160,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.109 | 2026-11-13 | BUILD-A1 → v1.1: Founder caught an extrapolated smoke URL; production = learn.quintt.co.in (PRD §3), all smoke URLs fixed. Second founder-review correction this phase; doctrine: cite canonical sources for public URLs. | masterpod (Strategy & Capital) |
 | v1.108 | 2026-11-13 | BUILD-A1 registered — the flip packet (N-590): smallest-possible write (env line + one restart), rollback as a *drilled* step (timed both directions), smoke barrage as the run's close. Phase posture shifts from remediate → execute the swap. | masterpod (Strategy & Capital) |
 | v1.107 | 2026-11-13 | BUILD-RDS-APPLY **run 1 verdict: PASS — the remediation lane is closed on evidence.** Aurora mirrors the live source end to end; N-590 unblocked. Results doc filed with the five halts, three executor-conduct deviations, and the two U-lane hygiene items the run surfaced. | masterpod (Strategy & Capital) |
 | v1.106 | 2026-11-13 | BUILD-RDS-APPLY → v1.4: the phase's first data anomaly — VTQFUCLR absent from both sides (was ACTIVE in the 13-Nov morning read); coupons now AG20/AG50 both false; source-of-truth doctrine carries; freeze exception → U-lane hygiene. Six-of-eight writes landed; three steps to go. | masterpod (Strategy & Capital) |

@@ -2,7 +2,7 @@
 title: "BUILD-A1 — API connection swap to Aurora (the flip) + embedded smoke + rollback"
 type: build
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -100,8 +100,8 @@ writer; per SEC-EXPOSE-001 the endpoint now resolves privately) with **users 45*
 ## Step 3 — the smoke barrage (AUD-RDS-002's suite, now the PASS gate for the flip)
 
 Same eight checks, executed against PRODUCTION with the flip live:
-- `https://academy.quintt.ai/` → 200 (the site).
-- `https://academy.quintt.ai/login` → 200.
+- `https://learn.quintt.co.in/` → 200 (the site).
+- `https://learn.quintt.co.in/login` → 200.
 - `POST /api/auth/login` with the Founder's creds (curl, 200 expectation, token returned — the
   gold-plated check that auth runs against Aurora's users rows).
 - `GET /api/programmes` (with bearer) → 200, array of **2** programmes.
@@ -140,4 +140,5 @@ Ten parts + the flip window timeline (env-write timestamp, restart, probe result
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | **Erratum fixed mid-flight:** v1.0's smoke block used `academy.quintt.ai` — an extrapolated host never verified against the vault. Founder ("product's official link is learn.quintt.co.in — just provide explanation") corrected it: **production is `https://learn.quintt.co.in` per PRD v6.0 §3**, the canonical product URL every gateway/runbook already uses. All smoke URLs in this packet now point there. Lesson absorbed: when a packet references the public URL, cite the canonical source (PRD §3), don't infer from deploy-adjacent hostnames. | AG via session |
 | v1.0 | 2026-11-13 | Initial flip packet. Two-write design (env line + restart); rollback drill embedded as a *step* rather than an appendix; smoke barrage built from AUD-RDS-002's proven suite; five halt rules incl. immediate-rollback triggers on probe/login/tutor failures. Credential discipline: operator-paste-once, masked-on-disk, never in chat. | AG via session |
