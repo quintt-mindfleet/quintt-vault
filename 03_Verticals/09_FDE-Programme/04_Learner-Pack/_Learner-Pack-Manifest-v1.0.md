@@ -3,7 +3,7 @@ title: "FDE Learner Pack — Manifest"
 type: learner-pack-manifest
 programme: fde
 status: living-production-record
-version: v1.1
+version: v1.2
 last_updated: 2026-11-13
 owner: Founder
 classification: internal
@@ -58,7 +58,9 @@ Applied to every chapter; each rule exists because of a measured renderer or cha
 ## 3. Module (unit) table — proposed rows for the `modules` table
 
 Unit overviews are rendered from module metadata (F1 Strand Register is explicit: no vault doc).
-The 12 titles below are **proposed by B1 and carry Founder sign-off at apply time**; the
+The 12 titles below are **proposed by B1 and carry Founder sign-off at apply time**
+
+**Sign-off status 2026-11-13:** provisionally approved by Founder's full-scope go-ahead (amendable at apply review); module/lesson pinned uuids + md5 register: `migration/_checksum-register-20261113160000.md`.; the
 descriptions derive from the three lesson titles of each unit. Slugs: `fde-u01`…`fde-u12`.
 `programme = 'fde'`, `order_index = week`.
 
@@ -142,5 +144,6 @@ authored target (50/6/44, Layer C floor 35% met). Arithmetic: 12 units × 3 less
 
 | Version | Date | Change |
 |---|---|---|
+| v1.2 | 2026-11-13 | Emission landed (`migration/20261113160000_fde_learner_content_pack.sql` + D4 + checksum register); titles provisionally signed; register reference. |
 | v1.1 | 2026-11-13 | **PACK COMPLETE: 36/36 records emitted and hash-locked.** Verifier added (`tools/verify_pack.py`); gates G1-G7 all green; A/B/C 18/2/16; 7,200 min. T5b added (wiki-link citation transform; F3.1.1). Canon one-key completion applied per packet D7b: F4.1.2 `sandbox_required: pyodide` (lab-intro evidence). B1 vault-side therefore complete; founder-local apply per BUILD-B1 P0->D7 remains.
 | v1.0 | 2026-11-13 | Manifest authored. Canon recon measured 36/36 chapters complete (incl. the F5.3 trilogy — authored on the prior sprint branch, merged PR #219; earlier same-day find ran against a partially-materialized tree and is corrected here). Exemplar record F1.1.1 produced and hashed. Remaining 35 records in production cadence F1→F2→F3→F4→F5. |

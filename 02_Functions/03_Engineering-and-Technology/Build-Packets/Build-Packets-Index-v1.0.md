@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.125
+version: v1.126
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.126 | 2026-11-13 | `BUILD-B1` → v1.7: migration emitted + committed (`04_Learner-Pack/migration/20261113160000_fde_learner_content_pack.sql`, D4, register); awaiting founder apply per D3. | masterpod |
 | v1.125 | 2026-11-13 | `BUILD-B1` → v1.6: P1.5d absorbed (no slug; 3 tenants); emitter name-mode + CTE guard; P1.5e probe committed. | masterpod |
 | v1.124 | 2026-11-13 | `BUILD-B1` → v1.5: D2 emission engine committed (`emit_migration.py`); deterministic, structural suite green; final emit pending P1.5d tenant answer only. | masterpod |
 | v1.123 | 2026-11-13 | `BUILD-B1` → v1.3: P0/P1.5 results landed; column-basis note written; P1.5c residual probe (`modules` detail + `lessons.sequence` convention) committed. | masterpod |
