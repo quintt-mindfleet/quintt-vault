@@ -1,0 +1,83 @@
+---
+name: BUILD-B5 — FDE Enrollment & Payments (fast-track)
+type: build-packet
+status: open
+version: v1.0
+created: 2026-11-13
+owner: masterpod
+target_row: N-597
+---
+
+# BUILD-B5 — FDE enrollment & payments, two-SKU model
+
+**Founder rulings (2026-11-13, this session):**
+1. Fast-track: B2/B3/B4 (N-594/595/596) deferred post-demo; go directly to B5 so payment can be enabled.
+2. **Exactly two purchasable SKUs: `AG-10000` and `BUNDLE-17500`.** FDE is never purchasable standalone.
+3. FDE price must still be *displayed*: ₹15,000 shown for Stage 2, ₹25,000 struck for the bundle — exactly as published on quintt.co.in.
+4. **Two FDE preview lessons**, mirroring AG's two free preview lessons — this *is* the demo surface; no demo-account bypass mechanism.
+5. Bundle accepts payment the same way AG does today (live Razorpay on prod; demo builds keep Razorpay absent per N-107).
+
+## §1 Recon (vault-evidenced; no new DB probe needed for the money path)
+
+| Fact | Source |
+|---|---|
+| `payments` has **no `program` column** (inferred via `enrollment_id`); `enrollment_id` nullable; `provider_reference` NOT NULL | N-359 measured |
+| Bundle = **two payment rows sharing `provider_reference`** + two enrollments; zero schema change; idempotency key = `provider_reference` + programme | N-359 ruling |
+| `entitlements_status_check ∈ {active, revoked, suspended, expired}` — no `pending`; `entitlements_source_check ∈ {preview, razorpay, manual_paid, complimentary, admin_override, sponsored}`; `manual_paid`/`complimentary`/`admin_override` require `reason` | N-363 measured |
+| Honest not-yet-accessible shape = `status='suspended'` + `suspension_reason` (operator-visible, unmistakable for live access) | N-363 ruling |
+| **No access-gate function in the DB;** `lessons` has no `is_free`/`is_preview` column → the 2-free-lesson rule is an **`academy-api` rule**; FDE preview + gating = API change, not data change | N-363 measured |
+| FDE programme catalogue row + syllabus built (code `2c2f9c6` pushed); B1 landed all 36 FDE lessons on RDS with md5 register | N-393, B1 close |
+| Razorpay absent from demo builds by design (payment gateway on a demo tenant = a way to charge a college by accident); prod payments live for AG | N-107, N-393 |
+| Prices stored in paise (₹10,000 = 1,000,000) | N-481 |
+
+**P0 probe still ships** (below) because three things are unverified in the current RDS state: exact check-constraint vocabularies as deployed, `coupons` table shape (B-02 cap enforcement point), and the `fde` row in `programmes`.
+
+## §2 Design contract
+
+### Two SKUs, three displays
+
+| SKU | Price (paise) | Display |
+|---|---|---|
+| `AG-10000` | 1,000,000 | ₹10,000 — Stage 1 |
+| `BUNDLE-17500` | 1,750,000 | ₹17,500, **₹25,000 struck**; ALSO shows FDE ₹15,000 in the stage-2 block (display copy, never a purchasable SKU) |
+
+### Bundle settlement (extends N-359 to the new price)
+
+One Razorpay order `BUNDLE-17500` → **two payment rows sharing `provider_reference` → two enrollments**:
+- ₹10,000 → `ai_governance` enrollment + `entitlements(status='active', source='razorpay')`
+- ₹7,500 → `fde` enrollment + `entitlements(status='suspended', suspension_reason='Stage 1 incomplete', source='razorpay')`
+
+⚠️ **Allocation open-point:** ₹17,500 = 10,000 + 7,500 (FDE's effective bundle price). N-359's GST-per-programme revenue correctness required an explicit split; 10k/7.5k preserves AG's standalone price invariant. Founder confirms at execution.
+
+**Idempotency:** unique key `(provider_reference, programme)` on insert; webhook replay → no second enrollment. Entire settlement in ONE transaction (rollback-equivalence G-gate).
+
+### Gating (B6 pulled forward)
+
+- Direct FDE enrollment API calls → refused (`programme fde not purchasable standalone`).
+- Bundle FDE entitlement flips `suspended → active` when AG programme completion is recorded (certificate-issued event or completion flag — resolution in P1 probe).
+- Demo/complimentary/admin paths keep working unchanged (source vocabulary untouched).
+
+### Preview lessons (the demo + sales hook)
+
+- API rule — mirror AG's existing 2-free-lesson implementation — for `fde`: first two published lessons (F1.1.1, F1.1.2; B1 content already on RDS) readable without entitlement, all else paywalled.
+- Display copy: "Stage 2 requires Stage 1" per website.
+
+### Compliance
+
+- No GST wording anywhere (D27); coupon cap 50% (B-02); Razorpay absent from demo builds (N-107) — bundle purchase demonstrable on prod only.
+
+## §3 Gates
+
+- **G1** Bundle settlement is one transaction; replay-safe (`provider_reference`+programme unique).
+- **G2** No standalone-FDE SKU exists anywhere in DB or API surface.
+- **G3** FDE entitlement born `suspended` + reason; flips only on AG completion event; audit row written.
+- **G4** First-2-FDE-lessons preview readable w/o entitlement; lesson 3+ paywalled (positive + negative test).
+- **G5** ← applies to both SKUs: 50% coupon cap enforced; no GST string in checkout/invoice copy.
+- **G6** Read-back: for a test bundle order, DB shows 2 payments (10k+7.5k, same provider_reference) + 2 enrollments + entitlement states as designed; rollback-equivalence re-verified.
+
+## §4 Sequence
+
+1. **P0 probe** (this packet): constraint vocab as-deployed, coupons table, `programmes.fde` row, payments/enrollments current counts. Founder runs; paste back.
+2. P1 probe: AG-completion definition measured (table/flag that decides "Stage 1 complete") — needed for the G3 flip trigger.
+3. Platform change (academy-api + academy-frontend): SKU display, bundle settlement in webhook handler, standalone-FDE refusal, preview rule extension, flip listener. Engine-authored; vault ledgered.
+4. Prod apply + G1–G6 evidence → N-597 CLOSED.
