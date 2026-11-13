@@ -1,6 +1,6 @@
 ---
 title: "BUILD-B2 — FDE Assessment Item Bank"
-version: v1.1
+version: v1.2
 date: 2026-11-13
 needs: "N-594 (Plan Workstream B row B2: pool ≥ 15/lesson D23 · D24 AG-as-SME · quotes exact-and-contiguous N-60 · global binding extended to FDE N-53)"
 depends: "B1 closed (36 lessons live on RDS+local); debris map schema facts; Plan rows B2/D23/D24; Canon N-60/N-53"
@@ -50,6 +50,21 @@ population walk over the AG rows (types/lengths/jsonb key names only — zero it
 **Stop conditions before any writing:** any AG lesson measured at 0 items while live (would contradict D23's convention and
 needs a founder call on what the item engine actually consumes), any P0 contradiction of §1-F6.
 
+### §2b P0b results (13-Nov; clean sweep, rc 0)
+
+**§3's column contract is now fully measured**, not assumed:
+
+| Datum | Value | Design consequence |
+|---|---|---|
+| `type` vocabulary | `multiple-choice` — **375/375 exclusive** (no SA exists on AG) | D24 ruling needed: FDE banks carry 60 SA; engine's SA rendering unproven. **Recommendation: DB pool = MCQ-pure** (type `multiple-choice`, `answer_schema={'options':[…]}`); SA authored INTO the vault records but emission-held until SA rendering is evidenced |
+| `answer_schema` keys | `options` (only key observed) | emission shape exactly `{options:[A..D]}` |
+| `lesson_content_md5` | 375/375 filled (32-char md5) | **N-51 native slot: B1 register's md5(lc) per lesson drops in verbatim** — items chain-pinned to lesson bytes |
+| `source_quote` | 375/375 (avg ≈99 chars) | N-60 fill is AG-standard; FDE matches via emit-time containment assert (G2) |
+| `status` / `reviewed_at` / `batch_id` / `difficulty` | 375/375; `status` ≈ 8 chars (≈`reviewed`); `reviewed_by` 0/375 (system-reviewed) | FDE items arrive `status='reviewed'`, `reviewed_at=now()`, `reviewed_by NULL`, `batch_id='B2-20261113'`; difficulty vocab probed next (P0c) |
+| binding object | **`global_item_binding` does not exist on Aurora** (any schema-object named like it absent) | N-53's binding is likely an assertion FUNCTION/DO in 0099 — resolve by reading `supabase/migrations/0099_global_item_binding.sql` in the platform checkout (local file, no DB needed) |
+
+**Residual micro-probe P0c (ships with this):** options element shape (text vs object), difficulty/status vocabularies, batch_id pattern — AG-scoped, measurement-only — plus the 0099 grep read alongside.
+
 ## §3 Design contract (written against §1; P0 answers may adjust column lists but not these invariants)
 
 1. **Vault records:** `03_Verticals/09_FDE-Programme/05_Assessment-Pack/<strand-dir>/<chapter-slug>.items.md` — one per lesson, machine-parseable blocks per item: `item_id`, `type`, `stem`, `options` (MCQ), `correct_option` | `canonical_answer`, `rationale`, `outcome_ref`, `source_quote`.
@@ -77,5 +92,6 @@ P0 probe (founder) → strand-by-strand record authoring (F1→F5; each unit cel
 
 | Version | Date | Note | By |
 |---|---|---|---|
+| v1.2 | 2026-11-13 | P0b landed: items schema fully measured; `lesson_content_md5` is the chain-native slot (B1 register reuse); type vocabulary = multiple-choice only → **MCQ-pure recommendation, SA emission-held pending founder ruling**; binding object absent on RDS → local-file resolution. P0c micro-probe shipped. |
 | v1.1 | 2026-11-13 | P0 landed (①-⑤): 15/lesson live across all 25 AG lessons; 375=375 item:key parity; items carry answer_schema jsonb + source_quote + md5 cols; binding object name unresolved → P0b. P0.6 one-char defect absorbed (mine). |
 | v1.0 | 2026-11-13 | Packet scoped on vault-side recon (banks inventory, §5 coverage matrices, AE-D4/D5 conventions, D23 gap arithmetic 240→540+, target-table facts from the B1 debris map). P0 item-shape probe shipped for founder-run. | arena-agent-strand |
