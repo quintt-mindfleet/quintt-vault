@@ -3,8 +3,9 @@
 \pset pager off
 \set QUIET on
 
-\echo '=== B5-P0.1 programmes rows (is fde present? what does SKU surface see?) ==='
-SELECT slug, title, price_paise, is_published FROM programmes ORDER BY slug;
+\echo '=== B5-P0.1 programmes rows (rev2: column names as observed live — slug,label,list_price_minor,currency,status) ==='
+-- v1 assumed title/price_paise/is_published → rc=3. Live names per runner: slug,label,list_price_minor,currency,status(,…).
+SELECT slug, label, list_price_minor, currency, status FROM programmes ORDER BY slug;
 
 \echo '=== B5-P0.2 check-constraint vocabularies AS DEPLOYED (entitlements, payments, enrollments) ==='
 SELECT conrelid::regclass AS tbl, conname, pg_get_constraintdef(oid) AS def
