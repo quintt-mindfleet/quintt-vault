@@ -2,7 +2,7 @@
 title: "BUILD-A3 — tutor DB path probe + conditional swap + the N-574 identical-citation gate"
 type: build
 status: living
-version: v1.1
+version: v1.2
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -79,6 +79,16 @@ pattern as BUILD-A1 Step 1):
 2. Guard: exactly one `^DATABASE_URL=` line present (`grep -c` = 1) — else halt (rule 3).
 3. Replace the line wholesale with the assembled value (operator pastes once; masked on disk;
    never echoed): `grep -v '^DATABASE_URL=' tutor.env > tutor.env.new && printf '%s\n' "$(cat)" >> tutor.env.new && mv tutor.env.new tutor.env && chmod 600 tutor.env` — piped via ssh heredoc from the Mac's in-memory assembly.
+   **Value shape (v1.2, authorized on the executor's read-only SSL pre-flight):**
+   `postgresql://academy_admin:PW@db.internal.quintt.co.in:5432/academy_production?sslmode=no-verify`
+   — probe results that forced this: plain-connect rejected by pg_hba (**Aurora requires TLS
+   from the VPC** — good); `sslmode=require` fails with *unable to get local issuer certificate*
+   (**the box lacks the RDS CA bundle**); `no-verify` connects. This matches the API's existing
+   production posture (`ssl: { rejectUnauthorized: false }`): **transport is TLS-encrypted;
+   CA-chain verification is off** — a known, recorded gap, carried by the H-lane row that now
+   covers both services (pin the RDS CA on the box → move both to `verify-full`). The tutor's
+   Pool takes no ssl option of its own, so the URL param is the only in-packet lever; changing
+   tutor code/image for ssl config is explicitly out of scope.
 4. Recreate: `docker compose -f /opt/academy/docker/compose.aws.yml up -d --force-recreate tutor`
    (confirm service name via `grep -n "tutor" compose.aws.yml` first).
 5. **S1 absolute verification (in the tutor container, node+pg, URL never printed):**
