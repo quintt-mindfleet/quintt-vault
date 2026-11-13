@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.23
+version: v1.30
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -71,7 +71,7 @@ Everything the Foundations (AI Governance) programme has, for FDE — the pack m
 
 | # | Row | Task | Done when |
 |---|---|---|---|
-| B1 | N-593 | Curriculum content: 36 lessons / 5 strands / 120 hours — lesson content, frontmatter, `learner_content` as chain migrations | The 36 FDE chapters exist in the DB with the N-216 activity shape; static syllabus retired |
+| B1 | N-593 | Curriculum content: 36 lessons / 5 strands / 120 hours — lesson content, frontmatter, `learner_content` as chain migrations | The 36 FDE chapters exist in the DB with the N-216 activity shape; static syllabus retired. **13-Nov: packet [[BUILD-B1-fde-learner-content-pack-v1.0]] authored; vault pack in `04_Learner-Pack/` (manifest v1.0 + exemplar); founder-local apply.** |
 | B2 | N-594 | Assessment item bank: items, answers, `source_quote`s; pool ≥ 15 per lesson (D23); D24 rules — AG is SME, coverage matrix; quotes exact-and-contiguous (N-60); global binding assertion extended to FDE (N-53) | 36/36 lessons bind items; validator green; SME sign-off recorded |
 | B3 | N-595 | Capstone flow: submission → rubric → viva request → viva record → certificate (blueprint §5: 70% / ≥2 / no critical failure) | FDE capstone runs end to end on the existing machinery; one-rubric model holds (C-12) |
 | B4 | N-596 | Certificate issuance: PDF artifacts, `verify_code` | FDE certificate issues on viva pass (idempotent, D16) and verifies publicly; holder name precondition (B-28) |
@@ -217,6 +217,13 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.30 | 2026-11-13 | **B1 vault-side COMPLETE.** 36/36 FDE learner-pack records emitted (all 36 labs read; activities authored per-lab; T1–T8 + T5b applied); verifier green (G1–G7, composition 50/6/44, 7,200 min); manifest v1.1 hash table is the apply-time assertion basis. Next: founder-local BUILD-B1 apply (P0->D5), B2 item bank is the next vault-side lane. | AG via session |
+| v1.29 | 2026-11-13 | **B OPENED — B1 running (N-593 IN PROGRESS).** Canon 36/36 measured; two-part execution (vault pack authored in-repo; founder-local migration apply). BUILD-B1 v1.0 + `_Learner-Pack-Manifest-v1.0` + exemplar record committed; production cadence F1→F5, then D2 emit. B2/B3 queue unchanged. | AG via session |
+| v1.28 | 2026-11-13 | **WORKSTREAM A CLOSED (A1+A2+A3 all PASS).** Phase-2A's 'immediate' item is fully discharged on evidence; parallel lanes (B/C/D/E/H) now open with the database layer finished and proven. Next natural opener: B (FDE revenue build) — content lanes first (B1/B2 don't touch infrastructure). | AG via session |
+| v1.27 | 2026-11-13 | A3 v1.2: sslmode=no-verify authorized on probe evidence (TLS on, CA-verification off — prod-consistent with the API); H-lane gains the CA-pinning row covering both services. Seventh correct stop-before-write. | AG via session |
+| v1.26 | 2026-11-13 | N-592 split into stages on Founder evidence (no tutor frontend exists — N-583's dead Fly URL is the same fact): S1 swap-with-absolute-verification proceeds now; S2 interactive citation gate = N-583 acceptance. Workstream A closes when S1 lands; the gate protects the frontend lane instead. | AG via session |
+| v1.25 | 2026-11-13 | BUILD-A3 Phase 0: tutor = Supabase-direct (frozen corpus risk measured live); swap staged, gated on operator-captured pre-swap citations; box topology corrected (Caddy proxy; ollama embeddings; tutor/api/frontend container map). | AG via session |
+| v1.24 | 2026-11-13 | N-592 (A3) packet authored — probe-first with a three-way decision matrix; N-574 identical-citation gate mandatory in every path; UI-preferred execution to keep tokens wholly out of relays. Closing this row completes Workstream A definitionally. | AG via session |
 | v1.23 | 2026-11-13 | **N-623 DONE.** Aurora is not just serving but *addressed by our name*; failover becomes a DNS event, not a deploy. H-lane adds one hygiene row (pg `rejectUnauthorized:false` → pin the CA bundle). | AG via session |
 | v1.22 | 2026-11-13 | N-623 design locked on the Wix answer: public DNS untouched (Wix remains authority); the standard link is a Route 53 **private** hosted zone `internal.quintt.co.in` (VPC-scoped — needs no Wix involvement at all) with CNAME `db.internal.quintt.co.in` → Aurora writer endpoint. Two DNS traps avoided by design: (i) zone apex can never be a CNAME, so `db.quintt.co.in` as its own zone would force a static A record (the raw IP we banned); (ii) a PHZ for all of `quintt.co.in` would shadow Wix inside the VPC and break the box's public-name resolution. | AG via session |
 | v1.21 | 2026-11-13 | **N-590 DONE — the flip is production.** Data plane verified on Aurora (private IPv4, counts, public-gateway catalogue); auth by platform audit-log evidence; curl replication waived by Founder. Parallel lanes open next session. | AG via session |

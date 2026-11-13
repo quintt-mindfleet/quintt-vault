@@ -1,0 +1,224 @@
+---
+title: "BUILD-B1 — FDE Learner-Content Pack into the Chain (36 lessons / 12 modules / 120 h)"
+type: build-packet
+programme: fde
+workstream: B
+lane: B1
+tracker_row: N-593
+status: authored-awaiting-pack-completion
+version: v1.0
+last_updated: 2026-11-13
+owner: Founder (executor) / Arena agent (author)
+classification: internal
+related:
+  - "[[_Learner-Pack-Manifest-v1.0]]"
+  - "[[FDE-Programme-Blueprint-v1.0]]"
+  - "[[Lesson-Module-Architecture-v1.0]]"
+  - "[[academy-platform-completion-tracker]]"
+  - "[[Academy-Phase2-Execution-Plan-v1.0]]"
+tags: [fde, build-packet, B1, content-in-chain, migrations, aurora]
+---
+
+# BUILD-B1 — FDE Learner-Content Pack into the Chain
+
+> **Objective.** Land the FDE learner-content pack — **12 modules (`U1–U12`), 36 lessons,
+> 7,200 minutes** — in the Aurora `academy_production` database as **one append-only chain
+> migration**, sourced 1:1 from the vault pack at
+> `03_Verticals/09_FDE-Programme/04_Learner-Pack/` (manifest: `_Learner-Pack-Manifest-v1.0.md`),
+> and retire the static `fde-syllabus.ts` JSON (I-04) in favour of the DB-backed pack.
+> Content-in-chain per N-200; activity shape per N-216; chain-is-truth per BUILD-CONTENT-008.
+>
+> **Executor: the Founder, locally.** `academy-platform` is not reachable from the agent's
+> sandbox (host-restricted; verified 13-Nov). This packet is written so every step runs in the
+> founder's own checkout and against the live estate `db.internal.quintt.co.in` (post-A3).
+
+---
+
+## §0 Fixed facts (banked this phase — do not re-derive)
+
+| # | Fact | Source |
+|---|---|---|
+| F1 | Canon complete: **36/36 chapters** on disk, incl. the F5.3 trilogy (authored on the prior sprint branch, merged in PR #219, `71cf440`). Layer composition measured: A 18 / B 2 / C 16 = 50/6/44 — matches Blueprint §3.3 target and moat floor | B1 recon scan, manifest §4 |
+| F2 | Every chapter: 200 min, 7 segments (hook / 4–5 content / one `Lab:` activity / closer "What You Now Know"), one activity segment whose title string matches its `##` heading exactly | scan, manifest §4 |
+| F3 | Renderer binds sections to segments by heading text; activity schemas resolve via `self_paced_activities[].match_title` (normalized-equals heading) | Lesson-Module-Architecture §7.2, N-342 |
+| F4 | A heading without a matching `match_title` renders as prose with nothing storable — the G5/N-246/N-250 defect class this pack must not re-introduce | N-216, N-246, N-250 |
+| F5 | The AG estate's `frontmatter` JSONB field set: `match_title`, `type` (`classification` \| `scenario_analysis` \| `multi_part_response` \| `checklist`), `guidance`, `completion_rule`, `fields[]{id,label,instruction,type,required,placeholder[,options]}` | N-216 |
+| F6 | **Chain-head caution, live:** `0101` collided twice; `0102_activity_sections_tier2` is applied but exists in no repository; BUILD-CATALOGUE-021 Part B.0 reserved `0104` and mandates *read the head before naming*. Next number must be read, not assumed | N-365, N-379 |
+| F7 | `supabase db push` against this project is **forbidden** (ledger stops at `0061`; `0062–0100` applied unrecorded; push would re-apply) — every migration applies by paste-through-ledger-registered psql or the established apply route, never by bulk push | N-228 |
+| F8 | Estate: API + tutor read Aurora `academy_production` @ `172.31.19.77` via `db.internal.quintt.co.in`; `programmes` row `fde` exists (CATALOGUE-021, smoke-verified in N-374) | Results docs, 13-Nov |
+| F9 | `modules.programme`, `enrollments.program`, `payments.sku`, `certificates.program` checks all accept `'fde'` | N-373/N-374 |
+| F10 | Recon defect corrected same-day: an early `find` showed 33 chapters vs Blueprint's 36-rooted count — root cause was a partially-materialized sandbox tree; registers/INDEX already listed all 36 (register lines F5.3.1–F5.3.3 PASS). Instrument lesson banked | this packet, §H |
+| F11 | Canon defect, minor: F4.1.2 frontmatter lacks `sandbox_required`. Lab intro proves intent: *"60 minutes. Browser Python."* → value `pyodide` | manifest G6; §D7b |
+
+---
+
+## §1 What changes
+
+| Surface | Change | Where |
+|---|---|---|
+| `modules` | +12 rows (`fde-u01`…`fde-u12`, `programme='fde'`, `order_index=week`, title/description per manifest §3) | one migration |
+| `lessons` | +36 rows (learner_content + frontmatter JSONB from pack records; module binding by slug lookup) | same migration |
+| hash gates | per-row content assertions at insert | same migration (DO blocks) |
+| frontend | retire `fde-syllabus.ts`; `/programmes/fde` syllabus renders from API | frontend repo, §D6 |
+| FDE canon | F4.1.2 one-key completion (`sandbox_required: pyodide`) | vault, §D7b |
+
+Nothing else moves. No schema change. No auth change. No tutor change (reindex is N-616, after B1).
+
+---
+
+## §2 Phase 0 — probes (read-only; run all before any write)
+
+**P0.1 — column shapes.** Against `academy_production`:
+
+```sql
+SELECT ordinal_position, column_name, data_type, is_nullable
+FROM information_schema.columns WHERE table_name = 'lessons' ORDER BY ordinal_position;
+SELECT ordinal_position, column_name, data_type, is_nullable
+FROM information_schema.columns WHERE table_name = 'modules' ORDER BY ordinal_position;
+```
+
+**P0.2 — living exemplar.** Dump the *actual* shape of one AI-Governance lesson row (headings
+redacted from output; report keys + lengths only):
+
+```sql
+SELECT l.id, l.title, m.programme,
+       length(l.learner_content) AS lc_len,
+       (SELECT string_agg(k, ',' ORDER BY k) FROM jsonb_object_keys(l.frontmatter) k) AS fm_keys,
+       jsonb_array_length(COALESCE(l.frontmatter->'segments','[]'::jsonb))  AS seg_n,
+       jsonb_array_length(COALESCE(l.frontmatter->'self_paced_activities','[]'::jsonb)) AS act_n
+FROM lessons l JOIN modules m ON m.id = l.module_id
+WHERE m.programme = 'ai_governance' ORDER BY l.id LIMIT 1;
+```
+
+The insert statement is designed to the probe answers, not to this packet's assumptions. If the
+probe contradicts the pack's frontmatter field list, **stop and report back** — do not adapt silently.
+
+**P0.3 — chain head.** In the `academy-platform` checkout, current `main`:
+
+```bash
+ls supabase/migrations/ | sort | tail -8
+git log --oneline -5 -- supabase/migrations/
+```
+
+The new migration takes `head+1`; if the head is ambiguous (date-prefixed vs `01xx` mix —
+N-365/N-379), name it `0105_fde_learner_content_pack.sql` unless the head already exceeds that,
+in which case `max+1` and note the deviation in the results doc.
+
+**P0.4 — empty-surface check (idempotency precondition):**
+
+```sql
+SELECT count(*) AS fde_modules FROM modules WHERE programme='fde';
+SELECT count(*) AS fde_lessons FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.programme='fde';
+```
+
+Both must be `0`. Non-zero → stop; the pack has already (partially) landed — reconcile instead of inserting.
+
+**P0.5 — programmes anchor:** `SELECT slug FROM programmes WHERE slug='fde';` → exactly one row.
+
+---
+
+## §3 Build steps
+
+**D1 — pack completeness gate (vault-side).** Run manifest §5 G1–G7. All boxes ticked or this
+stops here. (At packet authoring: 1/36 records hashed — production cadence F1→F2→F3→F4→F5.)
+
+**D2 — generate the migration (deterministic, reviewable).** Emitter contract:
+
+- input: `04_Learner-Pack/**/*.pack.md` + manifest §3 module table;
+- per module: `INSERT INTO modules (…, slug, title, programme, order_index, description) VALUES (…, 'fde-u01', …, 'fde', 1, …) RETURNING id` captured into a slug→id map (single transaction; `DO` block with variables is fine);
+- per lesson: `INSERT INTO lessons (…, module_id, title, learner_content, frontmatter, …) VALUES (…, <idem>, $lc$…$lc$, <yaml→jsonb>, …)` — **dollar-quoted bodies**, frontmatter YAML converted to JSON *as-is* (no key additions/removals);
+- per row immediately after insert: content assertion
+  `ASSERT md5(learner_content-output) = '<computed>'` inside a `DO $$ … $$` — md5 because the
+  chain's existing gate convention is md5 (N-51: `0080–0087`, `0098`); sha256 in the manifest is
+  the human-diff basis;
+- lessons ordered `week`-major then chapter-index; an `order_index` per module of 1..3;
+- the whole file in **one transaction** (`BEGIN; … COMMIT;`) so a failed assert rolls everything back.
+
+**D3 — apply.** Registered apply route only (F7). Capture: file name, row counts, assert results,
+duration. Rollback artefact: §5 SQL saved alongside.
+
+**D4 — verification (absolute, DB-level):**
+
+```sql
+-- counts
+SELECT count(*) FROM modules WHERE programme='fde';                       -- 12
+SELECT count(*) FROM lessons l JOIN modules m ON m.id=l.module_id WHERE m.programme='fde';  -- 36
+-- order + minutes
+SELECT m.order_index, m.title, count(l.id), sum((l.frontmatter->>'total_minutes')::int)
+FROM modules m JOIN lessons l ON l.module_id=m.id
+WHERE m.programme='fde' GROUP BY 1,2 ORDER BY 1;                          -- 12 rows, 3 lessons, 600 each
+-- segment/activity conformity on three samples (first/middle/last)
+SELECT l.title, jsonb_array_length(l.frontmatter->'segments') AS segs,
+       l.frontmatter->'self_paced_activities'->0->>'match_title' AS match_title
+FROM lessons l JOIN modules m ON m.id=l.module_id
+WHERE m.programme='fde' AND l.title IN
+ ('Python as an Integration Language','Embeddings and Retrieval','Handover and Retrospective');
+-- hash spot-check against manifest (three rows, md5 vs token embedded in D2)
+```
+
+Then the manifest-hash sweep for all 36 (`md5(l.learner_content)` vs the D2 token table — any
+mismatch = rollback and reconcile; chain-is-truth).
+
+**D5 — renderer parse smoke (API-level, no auth surface invented):** `GET /v1/modules` for the
+founder's own tenant once an FDE test enrollment exists — otherwise SQL-level D4 closes B1, and
+**interactive learner verification defers to the frontend stage** (same doctrine as N-583's
+carried citation gate; do not mint tokens to force an early check).
+
+**D6 — retire `fde-syllabus.ts` (frontend repo):**
+1. delete the static JSON module and its import; `/programmes/fde` syllabus renders from
+   `/v1/modules?programme=fde` (or the established module-list call) with lesson titles from
+   `/v1/modules/:id`;
+2. acceptance: syllabus page shows 12 units / 36 lesson titles / 200-min badges, and the repo
+   grep for `fde-syllabus` returns zero imports;
+3. deploy as the next frontend release and close I-04's content-pack half in the tracker row.
+
+**D7 — vault-side completions:**
+a. registers/INDEX may reference pack + packet (done at authoring);
+b. **F4.1.2 canon patch** (`sandbox_required: pyodide`, evidence F11) — one-key diff, then
+   regenerate that record (or confirm the value if Founder judges otherwise);
+c. tracker N-593 → DONE when D4 is green (D5/D6 ride the frontend stage).
+
+---
+
+## §4 Decision-points and stops
+
+| Condition | Action |
+|---|---|
+| P0.1/P0.2 contradicts pack frontmatter shape | **Stop.** Report diff; do not adapt silently |
+| P0.4 non-zero | **Stop.** Pack partially exists; reconcile route instead |
+| Any hash assert fails during apply | Transaction rolls back (D2 design); investigate as content defect |
+| `fde-syllabus.ts` is imported somewhere unexpected | Record, complete D6 fully, do not leave both live |
+
+## §5 Rollback
+
+```sql
+BEGIN;
+DELETE FROM lessons l USING modules m WHERE l.module_id=m.id AND m.programme='fde';
+DELETE FROM modules WHERE programme='fde';
+COMMIT;
+```
+
+Zero collateral: nothing else references fde lesson/module rows at this stage (B2 items land later;
+no enrollments exist). Frontend: `git revert` the D6 commit restores the static syllabus. The
+migration file itself is append-only history — never edited after apply (N-62).
+
+## §6 Doctrine carried (unchanged)
+
+- Content is authored as migrations in `academy-platform`; lane 1 owns authoring (N-200).
+- `supabase db push` forbidden (F7); single-transaction apply with in-file asserts.
+- No credential, token, or connection string crosses the relay — the env/discipline posture from Workstream A holds.
+- Chain head is read, never assumed (F6).
+
+## §7 Evidence expected back
+
+One paste: P0 outputs (masked where identifiers appear), apply log (counts + asserts), D4 output
+block, D6 grep evidence. Results doc `BUILD-B1-Results-<date>-v1.0.md` authored from it, mirroring
+the A-lane pattern.
+
+---
+
+## Changelog
+
+| v | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-13 | Authored on completed recon: canon 36/36 (F5.3 trilogy confirmed in PR #219 merge — the day's 33-chapter read was a partial-tree artifact and is banked as instrument lesson F10); pack shape fixed to N-216/N-342/§7.2 evidence; executor = Founder (academy-platform sandbox-unreachable); pack production cadence F1→F5 with manifest gates G1–G7 before D2. |
