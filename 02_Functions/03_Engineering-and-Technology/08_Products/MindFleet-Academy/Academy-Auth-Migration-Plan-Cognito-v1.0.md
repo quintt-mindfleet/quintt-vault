@@ -1,9 +1,10 @@
 ---
 title: "Academy Auth Migration Plan — Amazon Cognito"
 type: plan
-status: console-setup-complete
-version: v1.1
+status: living
+version: v1.2
 last_updated: 2026-11-13
+status_note: "Normalised 2026-11-13 from the non-canonical 'console-setup-complete' verbatim: console setup is complete; the section-9 code migration is un-parked and active as Phase 2 workstream D."
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 access: full-read-all-team
@@ -139,6 +140,10 @@ priority, SMS is not" ruling.
 
 > **Status: PARKED.** Do not start until RDS migration (N-576) is complete.
 > The founder's directive: "lets not work on Frontend or backend now, lets make a note of all these. and park aside."
+>
+> **Un-parked 2026-11-13:** N-576 (RDS cutover) is recorded DONE today, so the park condition above is met.
+> The eight tasks below are **Phase 2 workstream D**, tracked as rows N-604–N-611 in
+> [[academy-platform-completion-tracker]] and sequenced in [[Academy-Phase2-Execution-Plan-v1.0]].
 
 The following work is required to actually migrate auth from Supabase to Cognito. **None of this has been done.**
 
@@ -166,3 +171,4 @@ The following work is required to actually migrate auth from Supabase to Cognito
 |---|---|---|---|
 | v1.0 | 2026-11-12 | Initial explainer. Cognito mental model (user pool / app client / identity pool); auth flow; email verification via SES (priority), phone via SNS or email; the migration reality (passwords cannot be ported, JWT validation changes); Path A (interim SES SMTP, then Cognito) vs Path B (straight to Cognito); sequencing SES → Supabase-SMTP-to-SES → Cognito → SNS OTP; open questions. | AG via session |
 | v1.1 | 2026-11-13 | Status: console setup complete. Added Cognito setup details (pool ID, app client, SES integration, email templates). Added pending code migration checklist (8 tasks, PARKED). Path B confirmed. Refresh token 5 days. Email-only verification. | AG via session |
+| v1.2 | 2026-11-13 | **Un-parked.** N-576 (RDS cutover) recorded DONE today on Founder statement, so the §9 park condition is met; the 8 tasks become Phase 2 workstream D (tracker rows N-604–N-611; [[Academy-Phase2-Execution-Plan-v1.0]]). Frontmatter status normalised to the canonical `living` with the former prose value preserved in `status_note` (VMA §8.1 vocabulary). | AG via session |
