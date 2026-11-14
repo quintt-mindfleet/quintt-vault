@@ -1,8 +1,8 @@
 ---
 name: BUILD-B6 — FDE Onboarding (post-gate persistence)
 type: build-packet
-status: open
-version: v1.2
+status: closed-verified
+version: v1.3
 created: 2026-11-13
 owner: masterpod
 target_row: N-598
@@ -60,6 +60,7 @@ G1 FDE onboarding submission persists and reads back after logout/login · G2 AG
 ## CHANGELOG
 | Version | Date | Change |
 |---|---|---|
+| v1.3 | 2026-11-14 | CLOSED-VERIFIED: G1–G4 pass (engine b6-20261114). Findings: grant-codification → N-626; signup-provisioning gap → N-625. |
 | v1.2 | 2026-11-13 | Field spec ruled (4 fields; institution ≠ company); namespaced fde.version (global bump = G2 violation, trap avoided); dashboard-card + /onboarding/fde entry (G4); API allowlist+nested-zod strict-reject + server-side fde-eligibility. Engine-ready. |
 | v1.1 | 2026-11-13 | P0 absorbed: profiles carries onboarding jsonb + versioning rig → FDE extension is schema-free (`onboarding_data.fde`); single-tenant confirmed; frontend surfaces named. Next: read onboarding.ts for AG field shape, then fix FDE field set with founder. |
 | v1.0 | 2026-11-13 | Authored: B6 scope halved by B5 (gating shipped); remaining = capture+persistence; discovery-first P0. |
