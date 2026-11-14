@@ -2,7 +2,7 @@
 title: "Academy Box — Terminal Deploy & Secret-Rotation Runbook v1"
 type: runbook
 status: living
-version: v1.0
+version: v1.1
 last_updated: 2026-11-15
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -41,6 +41,7 @@ Distilled from the 2026-11-15 api dark deploy + N-633 `academy_admin` password r
 | P11 | Needing env propagation without knowing the original source | N-633 mid-flight deadlock risk | — | **Compose override file**: `compose.rotate.yml` with `environment: DATABASE_URL` for api+tutor (environment beats env_file; later -f file wins per-key). Render-gate before applying: `docker compose -f base -f override config | grep -c <marker>` must equal expected count. Then converge: write the value into the real env files, re-render WITHOUT override, expect same count, `rm` the override. |
 | P12 | `curl localhost:8000/health` = 404 while `127.0.0.1:8000` = 200 | False alarm during dark deploy | localhost → IPv6/`docker-proxy` quirk on the box | Canonical verification is the **public** URL via caddy; never read failures into the localhost variant. |
 | P13 | AWS CLI acted as `opencode-bedrock` | `UnauthorizedOperation` on ec2 describe | Service-user creds were **globally exported** in `~/.zshrc`, silently overriding SSO | Never globally export service-user creds; scope per-process. After `unset`, every aws call needs explicit `--region ap-south-1` (no region in default profile). Check SG inbound-22 for founder's current `/32` (`curl -s ifconfig.me`) before ssh. |
+| P14 | My Learning cards fail post-deploy; api log window shows **zero** error lines | 404s in browser, silence in logs | 404 route-miss/domain-miss never logs at error level — absence of error lines ≠ absence of failures. Console stack traces omit the response body, which is the discriminator. | **A/B parity probe:** run the previous image side-by-side on loopback (env cloned via `docker inspect … {{range .Config.Env}}` → /tmp file, never printed; `docker run -p 127.0.0.1:18000:3000 --env-file … `, self-destruct via `trap EXIT`) and probe BOTH with a malformed token: identical `401 Malformed JWT` ⇒ routes exist in both + middleware parity proven; `404` vs `401` ⇒ route tables differ. Always capture the browser response **body**, not just the stack. |
 
 ## 3. Proven deploy template (api dark deploy, went green first try after P1–P13 were known)
 
