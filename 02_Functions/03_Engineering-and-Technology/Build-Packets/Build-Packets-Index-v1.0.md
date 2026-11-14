@@ -2,7 +2,7 @@
 title: "Build Packets — index and relay procedure"
 type: standing-index
 status: living
-version: v1.150
+version: v1.151
 last_updated: 2026-11-05
 owner: Founder
 classification: internal
@@ -164,6 +164,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 | v1.8 | 2026-10-30 | Adds `RECON-BR-007`. The items validator passes, but only proves items agree with the manifest — it cannot see `_src` or the chain, so it cannot decide whether platform #12 is the sync it was asked for or a second variant of the same content. | masterpod (Strategy & Capital) |
 | v1.9 | 2026-10-30 | Adds `BUILD-CONTENT-008`. The answer to RECON-BR-007: the manifest is a frozen production snapshot, the items validator compares the JSONL to it and is therefore circular, and the migration chain is the only artefact whose gate can fail meaningfully. | masterpod (Strategy & Capital) |
 | v1.10 | 2026-10-30 | `BUILD-CONTENT-008` complete — `0099` merged, item binding asserted over all 25 lessons with no exceptions. Records the three things completion does not mean: the JSONL validator is still circular, both chains discard their own notices, and production is unchanged. | masterpod (Strategy & Capital) |
+| v1.151 | 2026-11-14 | **`HANDOFF-ARENA2-coding-agent-topology-v1.0` authored** — second coding-agent account pattern (code-only; founder-terminal deploys); doctrine + platform-disposition work order. Bedrock bridge blocked (N-628). | masterpod |
 | v1.150 | 2026-11-14 | **C2+C5 closed-verified** (lesson_voiceovers + presigned serving live; evidence-grade gates). C-lane remaining: C3 (quota), C4 (batch artifacts, vault-side next). | masterpod |
 | v1.149 | 2026-11-14 | **`BUILD-C2-C5-voiceover-schema-and-serve-v1.0` authored** (DDL + presign route; N-626 grants doctrine applied). | masterpod |
 | v1.148 | 2026-11-14 | `BUILD-B6` → v1.3 CLOSED-VERIFIED (G1–G4); **N-625/N-626 opened.** C3 quota-blocked stands. | masterpod |
