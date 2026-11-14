@@ -39,6 +39,7 @@ tags: [mindfleet-academy, product-index, engineering, index]
 | [[Platform-Completion-Definition-2026-11-03-v1.0]] | Definition of done for the platform |
 | [[MindFleet-for-Quintuple-Build-Sequencing-v1.0]] | Build sequencing for MindFleet for Quintuple |
 | [[academy-tnsdc-demo-runbook]] | TNSDC demo runbook |
+| [[academy-box-deploy-and-rotation-runbook-v1]] | Box terminal-deploy & secret-rotation runbook (failure catalog P1–P13 + proven templates) |
 
 ## Design
 
