@@ -293,7 +293,7 @@ function noPiiError(error) {
       ' AS x(issuer text, subject text, user_id text)' +
       ') INSERT INTO public.identity_links (issuer, subject, user_id) ' +
       'SELECT issuer, subject, user_id FROM input_rows',
-      [JSON.stringify(input.mappings.map(({ issuer, subject, user_id }) => ({ issuer, subject, user_id }))]
+      [JSON.stringify(input.mappings.map(({ issuer, subject, user_id }) => ({ issuer, subject, user_id })))]
     );
     assertion(insert.rowCount === 43, 'RDS_INSERT_ROWCOUNT_NOT_43');
 
