@@ -63,7 +63,13 @@ function sha256File(file) {
 }
 
 function attr(user, name) {
-  const pair = (user.Attributes || []).find((entry) => entry.Name === name);
+  // ListUsers returns Attributes; AdminGetUser returns UserAttributes.
+  // The founder contract uses AdminGetUser, while the pool census uses ListUsers.
+  const attributes = [
+    ...(Array.isArray(user.Attributes) ? user.Attributes : []),
+    ...(Array.isArray(user.UserAttributes) ? user.UserAttributes : []),
+  ];
+  const pair = attributes.find((entry) => entry.Name === name);
   return pair && typeof pair.Value === 'string' ? pair.Value : null;
 }
 
