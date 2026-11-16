@@ -7,9 +7,24 @@
 # Output: /kaggle/working/output/WS-T1-S01/{language}/{segment}.[wav|mp3]
 # ==============================================================================
 
-import os, sys, time, json, hashlib
+import os, sys, time, json, hashlib, subprocess
 
-# 1. Enforce PyTorch and bypass optional TensorFlow image transform checks
+# 1. Self-healing dependency check (auto-installs if session restarted)
+try:
+    import parler_tts
+except ImportError:
+    print("Installing parler_tts and audio dependencies...")
+    subprocess.run([
+        sys.executable, "-m", "pip", "install", "-q", "--no-warn-conflicts",
+        "transformers>=4.46.0",
+        "soundfile>=0.12.1",
+        "mutagen>=1.47.0",
+        "huggingface_hub>=0.25.0",
+        "git+https://github.com/huggingface/parler-tts.git"
+    ], check=True)
+    print("Dependencies ready.")
+
+# 2. Enforce PyTorch and bypass optional TensorFlow image transform checks
 os.environ["USE_TF"] = "0"
 os.environ["USE_TORCH"] = "1"
 os.environ["TF_ENABLE_ONEDNN_OPTS"] = "0"
@@ -37,7 +52,7 @@ if not torch.cuda.is_available():
 device = "cuda:0"
 print(f"Running on GPU: {torch.cuda.get_device_name(0)}")
 
-# 2. Auth from Kaggle Secrets using HF_Secerts
+# 3. Auth from Kaggle Secrets using HF_Secerts
 from kaggle_secrets import UserSecretsClient
 from huggingface_hub import login
 
@@ -51,7 +66,7 @@ except Exception:
 login(token=HF_TOKEN, add_to_git_credential=False)
 print("Hugging Face Authentication: OK (token kept secret)")
 
-# 3. Load AI4Bharat Indic-Parler-TTS
+# 4. Load AI4Bharat Indic-Parler-TTS
 from transformers import AutoTokenizer
 from parler_tts import ParlerTTSForConditionalGeneration
 
@@ -63,7 +78,7 @@ desc_tok = AutoTokenizer.from_pretrained(tts.config.text_encoder._name_or_path)
 SAMPLING_RATE = tts.config.sampling_rate
 print(f"Model loaded successfully @ {SAMPLING_RATE} Hz")
 
-# 4. Master Lesson 1 Granular Inventory (18 modular segments)
+# 5. Master Lesson 1 Granular Inventory (18 modular segments)
 JOBS = [
   {
     "lesson_id": "WS-T1-S01",
@@ -301,7 +316,7 @@ JOBS = [
   }
 ]
 
-# 5. Output Target Directory
+# 6. Output Target Directory
 OUT_BASE = "/kaggle/working/output/WS-T1-S01"
 os.makedirs(OUT_BASE, exist_ok=True)
 manifest = []
@@ -386,14 +401,14 @@ for i, job in enumerate(JOBS, 1):
     })
     print(f"\n  -> OK ({audio_secs:.1f}s audio in {dur:.1f}s | RTF: {audio_secs/dur:.2f}x | SHA: {mp3_sha[:12]}...)")
 
-# 6. Save Provenance Manifest
+# 7. Save Provenance Manifest
 with open(os.path.join(OUT_BASE, "manifest.json"), "w", encoding="utf-8") as fp:
     json.dump(manifest, fp, indent=2, ensure_ascii=False)
 
 print("\n=== Lesson 1 Granular Generation Complete ===")
 print(f"All {len(JOBS)} modular assets successfully generated under {OUT_BASE}")
 
-# 7. Zip Packaging for Local Download
+# 8. Zip Packaging for Local Download
 import shutil
 from IPython.display import FileLink
 zip_path = "/kaggle/working/quintuple_academy_WS_T1_S01_granular_assets"
