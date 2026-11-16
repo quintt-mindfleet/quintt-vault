@@ -91,7 +91,7 @@ JOBS = [
     "char_count": 1068,
     "est_duration_sec": 77,
     "desc": "Kavya speaks clear, warm English at a moderate, explanatory pace, like a teacher addressing a class. Studio-quality recording, no background noise.",
-    "spoken_text": "Imagine you just finished your degree — BCA, BSc CS, B.Com, whatever stream you're in. You've learned Python. You've done a machine learning project. You've used ChatGPT. You go for a job interview at a bank, a pharma company, or a logistics firm.\n\nAnd the interviewer looks at you and asks: *\"Tell me how you would ensure that an AI system your company deploys doesn't get the company fined by a regulator.\"*\n\nTake a moment to think about that. What would you actually say?\n\nMost people answer something like: *\"We test it properly.\"* Or *\"We make sure it's accurate.\"* Or *\"We follow the rules.\"* Those are reasonable answers. But none of them would satisfy a regulator, a board member, or a risk officer at a real company. Not because you're wrong — but because your education hasn't given you the vocabulary, the frameworks, or the mental model to answer that question precisely.\n\nThat's what this programme changes. MindFleet Academy teaches AI Governance — the substrate underneath AI systems that determines whether they actually work inside real organisations."
+    "spoken_text": "Imagine you just finished your degree — BCA, BSc CS, B.Com, whatever stream you're in. You've learned Python. You've done a machine learning project. You've used ChatGPT. You go for a job interview at a bank, a pharma company, or a logistics firm.\n\nAnd the interviewer looks at you and asks: *\"Tell me how you would ensure that an AI system your company deploys doesn't get the company fined by a regulator.\"*\n\nTake a moment to think about that. What would you actually say?\n\nMost people answer something like: *\"We test it properly.\"* Or *\"We make sure it's accurate.\"* Or *\"We follow the rules.\"* Those are reasonable answers. But none of them would satisfy a regulator, a board member, or a risk officer at a real company. Not because you're wrong — but because your education hasn't given you the vocabulary, the frameworks, or the mental model to answer that question precisely.\n\nThat's what this programme changes. Quintuple Academy teaches AI Governance — the substrate underneath AI systems that determines whether they actually work inside real organisations."
   },
   {
     "lesson_id": "WS-T1-S01",
@@ -138,7 +138,7 @@ JOBS = [
     "segment": "block-4",
     "speaker": "Kavya",
     "time_plan_block": "Block 4 (20 min)",
-    "label": "Block 4 — MindFleet Academy Programme Map",
+    "label": "Block 4 — Quintuple Academy Programme Map",
     "word_count": 88,
     "char_count": 512,
     "est_duration_sec": 38,
@@ -208,7 +208,7 @@ JOBS = [
     "char_count": 1159,
     "est_duration_sec": 53,
     "desc": "Anitha speaks clear, warm Tamil at a moderate, explanatory pace, like a teacher addressing a class. Studio-quality recording, no background noise.",
-    "spoken_text": "நீங்கள் உங்கள் பட்டப்படிப்பு — BCA, BSc CS, B.Com, எந்த பாடத்தையும் — முடித்ததாக கற்பனை செய்து பாருங்கள். நீங்கள் Python கற்றுள்ளீர்கள். Machine Learning ப்ராஜெக்ட் செய்துள்ளீர்கள். ChatGPT பயன்படுத்தியுள்ளீர்கள். நீங்கள் ஒரு வங்கி, பார்மா நிறுவனம், அல்லது லாஜிஸ்டிக்ஸ் நிறுவனத்தில் வேலைக்காக நேர்காணலுக்கு செல்கிறீர்கள்.\n\nநேர்காணல் செய்பவர் உங்களைப் பார்த்து கேட்கிறார்: *\"உங்கள் நிறுவனம் பயன்படுத்தும் AI சிஸ்டம், ரெகுலேட்டரால் ஃபைன் செய்யப்படாமல் இருப்பதை எப்படி உறுதி செய்வீர்கள்?\"*\n\nசிறிது நேரம் யோசித்துப் பாருங்கள். நீங்கள் உண்மையில் என்ன சொல்வீர்கள்?\n\nபெரும்பாலானவர்கள் இப்படி பதிலளிப்பார்கள்: *\"நாங்கள் சரியாக டெஸ்ட் செய்கிறோம்.\"* அல்லது *\"அது துல்லியமாக இருக்கும்படி செய்கிறோம்.\"* அல்லது *\"விதிகளை பின்பற்றுகிறோம்.\"* இவை நியாயமான பதில்கள். ஆனால் இவை எதுவும் ரெகுலேட்டர், போர்டு மெம்பர், அல்லது ரிஸ்க் அஃபீசரை திருப்திப்படுத்தாது. ஏனெனில் உங்கள் கல்வி உங்களுக்கு அந்த வார்த்தைச் சொல்லகம், ஃப்ரேம்வொர்க்குகள், அல்லது மன மாதிரியை கொடுக்கவில்லை.\n\nஅதைத்தான் இந்த புரோகிராம் மாற்றுகிறது. MindFleet Academy AI Governance கற்பிக்கிறது — AI சிஸ்டங்களுக்கு அடியில் இருக்கும் அடித்தளம், அவை உண்மையான நிறுவனங்களில் எப்படி வேலை செய்கின்றன என்பதை தீர்மானிக்கிறது."
+    "spoken_text": "நீங்கள் உங்கள் பட்டப்படிப்பு — BCA, BSc CS, B.Com, எந்த பாடத்தையும் — முடித்ததாக கற்பனை செய்து பாருங்கள். நீங்கள் Python கற்றுள்ளீர்கள். Machine Learning ப்ராஜெக்ட் செய்துள்ளீர்கள். ChatGPT பயன்படுத்தியுள்ளீர்கள். நீங்கள் ஒரு வங்கி, பார்மா நிறுவனம், அல்லது லாஜிஸ்டிக்ஸ் நிறுவனத்தில் வேலைக்காக நேர்காணலுக்கு செல்கிறீர்கள்.\n\nநேர்காணல் செய்பவர் உங்களைப் பார்த்து கேட்கிறார்: *\"உங்கள் நிறுவனம் பயன்படுத்தும் AI சிஸ்டம், ரெகுலேட்டரால் ஃபைன் செய்யப்படாமல் இருப்பதை எப்படி உறுதி செய்வீர்கள்?\"*\n\nசிறிது நேரம் யோசித்துப் பாருங்கள். நீங்கள் உண்மையில் என்ன சொல்வீர்கள்?\n\nபெரும்பாலானவர்கள் இப்படி பதிலளிப்பார்கள்: *\"நாங்கள் சரியாக டெஸ்ட் செய்கிறோம்.\"* அல்லது *\"அது துல்லியமாக இருக்கும்படி செய்கிறோம்.\"* அல்லது *\"விதிகளை பின்பற்றுகிறோம்.\"* இவை நியாயமான பதில்கள். ஆனால் இவை எதுவும் ரெகுலேட்டர், போர்டு மெம்பர், அல்லது ரிஸ்க் அஃபீசரை திருப்திப்படுத்தாது. ஏனெனில் உங்கள் கல்வி உங்களுக்கு அந்த வார்த்தைச் சொல்லகம், ஃப்ரேம்வொர்க்குகள், அல்லது மன மாதிரியை கொடுக்கவில்லை.\n\nஅதைத்தான் இந்த புரோகிராம் மாற்றுகிறது. Quintuple Academy AI Governance கற்பிக்கிறது — AI சிஸ்டங்களுக்கு அடியில் இருக்கும் அடித்தளம், அவை உண்மையான நிறுவனங்களில் எப்படி வேலை செய்கின்றன என்பதை தீர்மானிக்கிறது."
   },
   {
     "lesson_id": "WS-T1-S01",
@@ -255,7 +255,7 @@ JOBS = [
     "segment": "block-4",
     "speaker": "Anitha",
     "time_plan_block": "Block 4 (20 min)",
-    "label": "Block 4 — MindFleet Academy Programme Map",
+    "label": "Block 4 — Quintuple Academy Programme Map",
     "word_count": 75,
     "char_count": 563,
     "est_duration_sec": 33,

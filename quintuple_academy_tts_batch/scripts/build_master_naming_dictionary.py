@@ -77,6 +77,7 @@ def parse_tutor_script(file_path):
                 slot_label = f"Lesson Block {idx}"
 
             filename = f"{prog_prefix}-{lang}-{seg}.mp3"
+            sub_fldr = rel_folder.replace("audio/", "", 1)
             entries.append({
                 "program": prog_name,
                 "lesson_id": lesson_id,
@@ -86,6 +87,8 @@ def parse_tutor_script(file_path):
                 "source_file": file_path,
                 "heading_to_copy": f"### {heading}",
                 "target_filename": filename,
+                "subfolder_under_root": f"{sub_fldr}/",
+                "mac_full_path": f"/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/{sub_fldr}/{filename}",
                 "relative_folder": rel_folder,
                 "s3_key": f"{rel_folder}/{filename}"
             })
@@ -110,6 +113,7 @@ def parse_tutor_script(file_path):
             alt_label = f"Alternative {n_str}"
 
         filename = f"{prog_prefix}-{lang}-{alt_slug}.mp3"
+        sub_fldr = rel_folder.replace("audio/", "", 1)
         entries.append({
             "program": prog_name,
             "lesson_id": lesson_id,
@@ -119,6 +123,8 @@ def parse_tutor_script(file_path):
             "source_file": file_path,
             "heading_to_copy": f"## {alt_header_clean}",
             "target_filename": filename,
+            "subfolder_under_root": f"{sub_fldr}/",
+            "mac_full_path": f"/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/{sub_fldr}/{filename}",
             "relative_folder": rel_folder,
             "s3_key": f"{rel_folder}/{filename}"
         })
@@ -147,6 +153,7 @@ for cue_slug, cue_label, cue_text in COMMON_CUES:
     for lang in ["en", "ta", "hi"]:
         fn = f"common-{lang}-{cue_slug}.mp3"
         fldr = f"audio/common/{lang}"
+        sub_fldr = fldr.replace("audio/", "", 1)
         all_entries.append({
             "program": "Common Reusable Assets",
             "lesson_id": "COMMON",
@@ -156,6 +163,8 @@ for cue_slug, cue_label, cue_text in COMMON_CUES:
             "source_file": "quintuple_academy_tts_batch/manifests/common-reusable-assets-manifest.json",
             "heading_to_copy": f"Slug: {cue_slug} ({cue_text[:40]}...)",
             "target_filename": fn,
+            "subfolder_under_root": f"{sub_fldr}/",
+            "mac_full_path": f"/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/{sub_fldr}/{fn}",
             "relative_folder": fldr,
             "s3_key": f"{fldr}/{fn}"
         })
@@ -184,22 +193,23 @@ sh_lines = [
     "#!/usr/bin/env bash",
     "# ==============================================================================",
     "# Quintuple Academy — Master Audio Folder Setup Script",
+    "# Rebranded: Quintuple Academy (formerly MindFleet Academy Platform)",
     "# Creates complete canonical local directory tree for AG (T1, T2), FDE (F1-F5), and Common",
+    "# Default Root Target Directory: /Users/ag/AG Folder/Quintuple/quintuple_academy_tts",
     "# ==============================================================================",
     "set -euo pipefail",
     "",
-    "# Usage: ./setup_audio_folders.sh [OPTIONAL_TARGET_DIR]",
-    "# Default TARGET_DIR: quintuple_academy_tts_batch/audio",
-    'TARGET_DIR="${1:-quintuple_academy_tts_batch/audio}"',
-    'echo "Creating canonical audio folder tree under: ${TARGET_DIR}"',
+    'TARGET_DIR="${1:-/Users/ag/AG Folder/Quintuple/quintuple_academy_tts}"',
+    'echo "Creating Quintuple Academy canonical audio folder tree under: ${TARGET_DIR}"',
     ""
 ]
 for fldr in all_folders:
     sub = fldr.replace("audio/", "", 1)
     sh_lines.append(f'mkdir -p "${{TARGET_DIR}}/{sub}"')
+    sh_lines.append(f'mkdir -p "${{TARGET_DIR}}/audio/{sub}"')
 
 sh_lines.append("")
-sh_lines.append('echo "All audio directories created successfully!"')
+sh_lines.append('echo "All Quintuple Academy audio directories created successfully!"')
 
 with open("quintuple_academy_tts_batch/scripts/setup_audio_folders.sh", "w", encoding="utf-8") as f:
     f.write("\n".join(sh_lines) + "\n")
@@ -209,22 +219,24 @@ os.chmod("quintuple_academy_tts_batch/scripts/setup_audio_folders.sh", 0o755)
 ps_lines = [
     "# ==============================================================================",
     "# Quintuple Academy — Master Audio Folder Setup Script (PowerShell)",
+    "# Rebranded: Quintuple Academy (formerly MindFleet Academy Platform)",
     "# Creates complete canonical directory tree for AG (T1, T2), FDE (F1-F5), and Common",
     "# Usage: .\\setup_audio_folders.ps1 [-TargetDir <Path>]",
     "# ==============================================================================",
     "param(",
-    '    [string]$TargetDir = "quintuple_academy_tts_batch\\audio"',
+    '    [string]$TargetDir = "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts"',
     ")",
     "",
-    'Write-Host "Creating canonical audio folder tree under: $TargetDir" -ForegroundColor Cyan',
+    'Write-Host "Creating Quintuple Academy canonical audio folder tree under: $TargetDir" -ForegroundColor Cyan',
     ""
 ]
 for fldr in all_folders:
     sub = fldr.replace("audio/", "", 1).replace('/', '\\')
     ps_lines.append(f'New-Item -ItemType Directory -Force -Path "$TargetDir\\{sub}" | Out-Null')
+    ps_lines.append(f'New-Item -ItemType Directory -Force -Path "$TargetDir\\audio\\{sub}" | Out-Null')
 
 ps_lines.append("")
-ps_lines.append('Write-Host "All audio directories created successfully!" -ForegroundColor Green')
+ps_lines.append('Write-Host "All Quintuple Academy audio directories created successfully!" -ForegroundColor Green')
 
 with open("quintuple_academy_tts_batch/scripts/setup_audio_folders.ps1", "w", encoding="utf-8") as f:
     f.write("\n".join(ps_lines) + "\n")
@@ -235,17 +247,20 @@ print("Generated setup_audio_folders.sh and setup_audio_folders.ps1.")
 md_lines = [
     "# Quintuple Academy — Master Audio Naming Dictionary",
     "",
-    "**Version:** 2.0 (Globally Unique Option-B Naming Schema)",
+    "**Product:** Quintuple Academy (Rebranded from MindFleet Academy Platform)",
+    "**Local Mac Root Folder:** `/Users/ag/AG Folder/Quintuple/quintuple_academy_tts`",
     "**Audio Output Format:** MP3 (192 kbps)",
     "**TTS Tool:** [https://edge-tts.com/](https://edge-tts.com/)",
+    "**S3 Target Path:** `s3://quintuple-academy-content/audio/`",
     "",
     "## How to Use This Dictionary",
-    "1. **Find your Lesson and Section below.**",
-    "2. **Open the Source Script** path directly in the repository.",
-    "3. **Copy the exact prose** under the indicated `Heading to Copy`.",
-    "4. **Paste into Edge-TTS** and generate the audio.",
-    "5. **Save / Rename** the downloaded file using the exact `Target Filename`.",
-    "6. **Move the file** into the designated `Local / S3 Folder Path`.",
+    "1. **Root Directory Scaffolding:** Run `./quintuple_academy_tts_batch/scripts/setup_audio_folders.sh` to create all subfolders inside `/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/`.",
+    "2. **Find your Lesson and Section below.**",
+    "3. **Open the Source Script** path directly in the repository.",
+    "4. **Copy the exact prose** under the indicated `Heading to Copy`.",
+    "5. **Paste into Edge-TTS** and generate the audio.",
+    "6. **Save / Rename** the downloaded file using the exact `Target Filename`.",
+    "7. **Move the file** into your local folder path (under `/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/`).",
     "",
     "---",
     ""
@@ -262,17 +277,19 @@ for e in all_entries:
     if e["lesson_id"] != current_lesson:
         current_lesson = e["lesson_id"]
         md_lines.append(f"### Lesson: `{current_lesson}`\n")
-        md_lines.append("| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Local / S3 Folder Path |")
-        md_lines.append("| :--- | :---: | :--- | :--- | :--- |")
+        md_lines.append("| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |")
+        md_lines.append("| :--- | :---: | :--- | :--- | :--- | :--- |")
 
     fn = e["target_filename"]
     lang = e["language"]
     slot = e["slot_label"]
     hd = e["heading_to_copy"].replace('|', '\\|')
-    fldr = e["relative_folder"]
-    md_lines.append(f"| `{fn}` | `{lang}` | **{slot}** | `{hd}` | `{fldr}/` |")
+    sub = e["subfolder_under_root"]
+    s3_key = e["s3_key"]
+    md_lines.append(f"| `{fn}` | `{lang}` | **{slot}** | `{hd}` | `{sub}` | `{s3_key}` |")
 
 with open("quintuple_academy_tts_batch/manifests/MASTER-AUDIO-NAMING-DICTIONARY.md", "w", encoding="utf-8") as f:
     f.write("\n".join(md_lines) + "\n")
 
 print("Generated MASTER-AUDIO-NAMING-DICTIONARY.md successfully.")
+
