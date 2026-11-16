@@ -38,7 +38,16 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > `quintuple_academy_tts_batch/` in this Vault; external engineering owns the ongoing audio
 > generation. This amendment adds the cross-gate voice-over delivery track in §6.2. It does not
 > authorize AWS TTS serving, GPU creation, a live voice tutor, public S3 objects, direct frontend
-> S3 access, or any code implementation before its named gate dependencies are met.
+> S3 access, or learner-facing voice-over implementation before its named gate dependencies are
+> met.
+>
+> **Amendment A2 — 2026-11-13, Founder approval.** The safe read-only live-Aurora catalog and
+> migration-ledger audit remains mandatory before any production database migration, deployment,
+> or production-compatibility acceptance. It is not a blocker for bounded, source-only Arena 2
+> implementation in the applicable current gate. Arena 2 may create reviewable source-only PRs
+> and run local tests; it remains prohibited from AWS changes, RDS access, production deployment,
+> migration execution, secret access, and any claim of live-RDS compatibility until the audit
+> evidence is recorded.
 
 ## 1. Naming and scope
 
@@ -284,8 +293,12 @@ named dependencies and must reach its stated acceptance before production-live d
 
 Work inside a gate may run in parallel only if its packet names the dependency and proves that it
 does not alter the critical path, database preservation, auth controls, or another lane's source
-contract. No later gate begins implementation before the preceding gate is `PASS`; read-only
-inventory needed to prepare a packet is allowed but is not implementation.
+contract. No later gate begins implementation before the preceding gate is `PASS`. A blocked
+production-acceptance item within the current gate does not prevent a Founder-authorized,
+bounded source-only Arena 2 packet in that same gate, provided it makes no AWS/RDS connection or
+change, executes no migration, performs no deployment, accesses no secret, and makes no
+live-compatibility claim. Read-only inventory needed to prepare a packet is allowed but is not
+implementation.
 
 | Gate | Measurable entry | Measurable exit / named result artefact |
 |---|---|---|
@@ -318,19 +331,21 @@ implementation work.
 **Owner:** Arena 2 in `academy-platform`; Arena 1 supplies packet/review; Founder local terminal
 applies any approved migration.
 
-**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 is `BLOCKED` pending a safe read-only live-RDS catalog and migration-ledger audit; P3–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
+**State: `BLOCKED` for production exit; source-only implementation authorized.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 remains `BLOCKED` pending a safe read-only live-RDS catalog and migration-ledger audit; P3–P5 remain `NOT_STARTED`. Under Amendment A2, a bounded Arena 2 source-only packet for P2–P5 may proceed with local tests and a reviewable PR, but it must not access or change AWS/RDS, execute a migration, deploy, access secrets, or claim live-RDS compatibility. G1 cannot pass until every P1–P5 result is complete, including the P2 audit.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
 | P1 | FDE runtime metadata contract — **PASS** | `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]` reconciles the sealed 36-lesson pack and existing Aurora apply evidence: canonical `sandbox_required` values only; no server-runner contract; no new implementation or production action |
-| P2 | FDE activity/evidence contract — **BLOCKED** | The Platform source audit is complete, and `academy-api` is proven to use the Platform migration chain as RDS schema input; however, the active Aurora migration ledger and `activity_submissions` catalog contract remain unverified. Closed/unmerged PR #20 is forensic input only. A bounded read-only RDS catalog audit must determine whether version `20261116000000` is applied and whether live constraints, indexes, triggers, identity binding, lifecycle sealing, and FDE activity IDs satisfy the contract before any Platform source change or deployment decision. |
+| P2 | FDE activity/evidence contract — **BLOCKED for production evidence** | The Platform source audit is complete, and `academy-api` is proven to use the Platform migration chain as RDS schema input; however, the active Aurora migration ledger and `activity_submissions` catalog contract remain unverified. Closed/unmerged PR #20 is forensic input only. A bounded read-only RDS catalog audit must determine whether version `20261116000000` is applied and whether live constraints, indexes, triggers, identity binding, lifecycle sealing, and FDE activity IDs satisfy the contract before any production migration, deployment, or live-compatibility acceptance. Under Amendment A2, this audit does not prevent a bounded source-only Arena 2 implementation PR with local tests; it does not authorize RDS access, migration execution, deployment, secret access, or a claim that live Aurora matches the source contract. |
 | P3 | Analytics read-model contract — **NOT_STARTED** | Tenant-safe aggregate models cover completion, enrolment/entitlement, commerce, assessment, Tutor usage/failures, and operational/audit summaries; no answer-key or unnecessary PII exposure |
 | P4 | FDE assessment bank — **NOT_STARTED** | Build B2 closes only when every FDE lesson has approved assessment coverage, answer-key isolation, exact source-quote controls, and stated validator/SME evidence |
 | P5 | FDE capstone/certificate readiness — **NOT_STARTED** | Existing capstone/viva/certificate machinery is assessed against the FDE rubric/criteria before a learner-facing claim is made |
 
-No Platform migration is deployed merely because it exists in a branch. Each migration needs a
-reviewed packet, local rehearsal where applicable, exact expected pre/post state, rollback or
-stop condition, and Founder local-terminal authorization.
+No Platform migration is executed or deployed merely because it exists in a branch. A
+source-only migration definition may be reviewed in an Arena 2 PR under Amendment A2, but each
+execution still needs a reviewed packet, local rehearsal where applicable, exact expected pre/post
+state, rollback or stop condition, the completed P2 live-Aurora audit, and Founder
+local-terminal authorization.
 
 ### Gate 2 — API contracts
 
@@ -554,3 +569,4 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial controlling completion plan. Locks Arena 1/Arena 2/local-terminal roles; records clean GitHub-main baselines; replaces Metabase with governed Platform/API analytics; locks Mantle-only text Tutor and no-voice-TTS scope; applies FDE client-side Pyodide/browser-TypeScript posture; sequences Platform/API/Tutor/Infra before frontend, learner pilot, and later Supabase retirement. |
 | v1.0 / A1 | 2026-11-13 | Founder amendment: records the prepared `quintuple_academy_tts_batch/` voice manifest, external audio-generation handoff, V0–V6 pre-generated voice-over delivery track, private S3/API/edge delivery boundary, frontend playback acceptance, and pilot/production-live evidence requirements. Updates P2 from `PACKET_APPROVED` to `BLOCKED` pending safe read-only active-RDS catalog and migration-ledger verification; records `academy-api` as the RDS runtime owner and Platform migration-chain consumer. |
+| v1.0 / A2 | 2026-11-13 | Founder approval: preserves the read-only live-Aurora catalog and migration-ledger audit as a mandatory pre-production-migration, deployment, and live-compatibility gate, while authorizing bounded source-only Arena 2 implementation and local tests within the current gate. Prohibits AWS/RDS access or changes, migration execution, deployment, secret access, and live-compatibility claims by Arena 2 until the audit evidence is recorded. |
