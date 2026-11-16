@@ -281,15 +281,15 @@ implementation work.
 **Owner:** Arena 2 in `academy-platform`; Arena 1 supplies packet/review; Founder local terminal
 applies any approved migration.
 
-**State: `NOT_STARTED`.** G0 is the only passed delivery gate at this plan's issue date.
+**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
-| P1 | FDE runtime metadata contract | FDE lesson API/source records preserve `sandbox_required`; canonical values are `pyodide`, `browser-ts`, `false`, or `none-role-play`; no server-runner field appears |
-| P2 | FDE activity/evidence contract | Learner artefact/submission model accepts explicit bounded evidence without representing it as server-executed code |
-| P3 | Analytics read-model contract | Tenant-safe aggregate models cover completion, enrolment/entitlement, commerce, assessment, Tutor usage/failures, and operational/audit summaries; no answer-key or unnecessary PII exposure |
-| P4 | FDE assessment bank | Build B2 closes only when every FDE lesson has approved assessment coverage, answer-key isolation, exact source-quote controls, and stated validator/SME evidence |
-| P5 | FDE capstone/certificate readiness | Existing capstone/viva/certificate machinery is assessed against the FDE rubric/criteria before a learner-facing claim is made |
+| P1 | FDE runtime metadata contract — **PASS** | `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]` reconciles the sealed 36-lesson pack and existing Aurora apply evidence: canonical `sandbox_required` values only; no server-runner contract; no new implementation or production action |
+| P2 | FDE activity/evidence contract — **NOT_STARTED** | Learner artefact/submission model accepts explicit bounded evidence without representing it as server-executed code |
+| P3 | Analytics read-model contract — **NOT_STARTED** | Tenant-safe aggregate models cover completion, enrolment/entitlement, commerce, assessment, Tutor usage/failures, and operational/audit summaries; no answer-key or unnecessary PII exposure |
+| P4 | FDE assessment bank — **NOT_STARTED** | Build B2 closes only when every FDE lesson has approved assessment coverage, answer-key isolation, exact source-quote controls, and stated validator/SME evidence |
+| P5 | FDE capstone/certificate readiness — **NOT_STARTED** | Existing capstone/viva/certificate machinery is assessed against the FDE rubric/criteria before a learner-facing claim is made |
 
 No Platform migration is deployed merely because it exists in a branch. Each migration needs a
 reviewed packet, local rehearsal where applicable, exact expected pre/post state, rollback or
