@@ -58,6 +58,16 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > commands, workflow dispatch, and external runtime calls remain prohibited. The default PR test
 > command may run only the isolated static/unit analytics path and may not invoke `npm test`,
 > dotenv, a database-integration test, or environment-dependent configuration.
+>
+> **Amendment A4 — 2026-11-13, Founder approval.** Voice Tutor is progressive pre-generated,
+> segment-aligned instructional narration, not live or learner-specific interaction. The frontend
+> always displays the Voice Tutor feature. It plays lesson-specific audio only after a validated
+> asset is `READY`; otherwise it shows a clear text-first unavailable state. A separately
+> validated common availability cue may play as a non-substitute fallback. Learner progression,
+> AI Governance completion, and FDE unlock never depend on voice availability. Audio may arrive
+> incrementally in private S3 and becomes learner-visible only after manifest validation and
+> authorized API delivery. Public objects, direct frontend S3 access, browser credentials, live
+> TTS, and unrestricted S3 listing remain prohibited.
 
 ## 1. Naming and scope
 
@@ -206,10 +216,10 @@ The Tutor must:
 
 ### R3 — Pre-generated voice-over assets are governed; live voice tutor remains out of scope
 
-Quintuple Academy launches with the existing 24/7 text Tutor and, under Amendment A1, a separate
-pre-generated tutor voice-over playback capability. The voice-over capability is an approved
-product-delivery track, not a new live Tutor modality and not a replacement for canonical lesson
-text.
+Quintuple Academy launches with the existing 24/7 text Tutor and, under Amendments A1 and A4, a
+separate publicly surfaced **Voice Tutor** capability for pre-generated instructional narration.
+Voice Tutor is an approved product-delivery track, not a live Tutor modality, not learner-specific
+interaction, and not a replacement for canonical lesson text.
 
 The authoritative voice asset manifest is prepared in the Vault at
 `quintuple_academy_tts_batch/`. External engineering owns audio generation against that manifest.
@@ -217,13 +227,20 @@ Each approved asset must remain bound to durable lesson/chapter/block or segment
 version, audio version, language, voice, duration, format, and integrity hash. Display titles and
 filenames are not durable bindings.
 
-The delivery posture is:
+The delivery posture is progressive and availability-driven:
 
 - approved base narration is reusable for eligible learners and contains no learner-specific data;
+- an uploaded object is not learner-visible merely because it exists in S3: manifest validation
+  must verify durable segment identity, language, script/audio version, format, duration, and
+  integrity hash before an availability record becomes `READY`;
 - audio objects are private, versioned, encrypted, and delivered only through approved API/edge
-  authorization;
-- RDS stores governed metadata/manifest references, never audio blobs;
-- the frontend renders canonical text first and provides accessible, authorized segment playback;
+  authorization; the frontend never lists/probes S3 or receives S3 credentials;
+- RDS stores governed metadata/manifest references and availability state, never audio blobs;
+- the frontend always displays Voice Tutor: for a `READY` segment it provides accessible,
+  authorized playback; otherwise it shows a text-first unavailable state and may offer only a
+  separately validated common availability cue, never a substitute lesson narration;
+- canonical text, lesson completion, AI Governance completion, and FDE unlock remain fully
+  functional regardless of audio availability; and
 - learner-specific recommendations, speed, language, resume state, or later supplemental tutoring
   are separate API/Tutor concerns and may not rewrite canonical source narration without approval.
 
@@ -370,7 +387,7 @@ local-terminal authorization.
 | A3 | Governed analytics API | Admin-gated, tenant-safe analytics endpoints consume Platform read models; API responses contain no raw credentials, answer keys, or cross-tenant data |
 | A4 | Commerce proof | Controlled test order plus authoritative persisted-state readback prove the FDE enrollment/payment transition before legacy N-597 (FDE enrollment/payments) may be marked complete under this plan |
 | A5 | Operational boundary | Health, metrics, gateway scope, tutor routing, error handling, and rollback contracts are documented and tested |
-| A6 | Voice asset delivery API | Tenant/entitlement-aware API contract returns a versioned lesson/block playback manifest and short-lived authorized delivery path; it never exposes unrestricted S3 keys, credentials, or cross-tenant assets |
+| A6 | Voice Tutor delivery API | Tenant/entitlement-aware API contract returns a versioned lesson/block availability manifest: only `READY` assets receive a short-lived authorized delivery path; unavailable assets receive status only. It never exposes unrestricted S3 keys, credentials, or cross-tenant assets |
 
 The strict TLS/Cognito work in `6c84d44` is preserved. New API work may not weaken its CA,
 hostname, dual-issuer, or identity-link controls.
@@ -403,7 +420,7 @@ No TTS deployment is included in this gate.
 | I2 | IAM and secret posture | Mantle uses instance-role access; no static AWS credential is introduced; RDS/Tutor/API secrets are never logged or committed |
 | I3 | Security-group tightening | Least-privilege rules are applied only after all required support/deployment access paths and rollback paths are proven |
 | I4 | Observability contract | API/Tutor metrics and governed analytics source data are available without dependency on the retired Metabase host |
-| I5 | Private voice-asset delivery foundation | Approved pre-generated assets are stored in private encrypted S3 storage with versioning/lifecycle controls and delivered only through approved API/edge authorization; no public objects, browser credentials, or direct frontend bucket access |
+| I5 | Private progressive Voice Tutor delivery foundation | Approved pre-generated assets are stored in private encrypted/versioned S3 storage. Ingestion validates manifest identity and integrity before availability becomes `READY`; delivery occurs only through approved API/edge authorization. No public objects, browser credentials, direct frontend bucket access, or unrestricted S3 listing is permitted |
 
 AWS GPU, AWS-hosted/live TTS, and speculative infrastructure are prohibited in this gate. I5 concerns only delivery of approved pre-generated assets.
 
@@ -420,8 +437,9 @@ Before frontend work starts, Founder local-terminal evidence must show:
 3. FDE lesson metadata/activity contract and safe corpus boundary are live;
 4. governed analytics APIs are available and admin-gated;
 5. commerce proof is complete if FDE sales activation is in scope;
-6. the approved voice asset manifest, private delivery foundation, and authorized API playback
-   contract meet their applicable §6.2 dependencies;
+6. the declared Voice Tutor launch cohort has manifest-validated `READY` availability, private
+   delivery foundation, authorized API playback, and correct unavailable-state dependencies under
+   §6.2;
 7. rollback image/configuration, snapshot posture, and runtime health are recorded;
 8. no learner/bulk Cognito message has been sent.
 
@@ -437,7 +455,7 @@ Before frontend work starts, Founder local-terminal evidence must show:
 | F2 | FDE client sandbox | Pyodide/browser-TypeScript components run client-side in Web Workers, with pinned assets, bounded output, and explicit submission only |
 | F3 | Analytics & Ops UI | UI consumes governed API analytics contracts only; no direct database access |
 | F4 | Founder UI acceptance | Admin/profile/org/B2B/progress surfaces, FDE lesson path, sandbox behaviour, Tutor path, and rollback path pass in a real browser |
-| F5 | Voice-over playback | Learner-facing lesson text remains canonical while the frontend consumes only the authorized API playback manifest; block/segment controls, captions/transcript access, fallback behaviour, and no-direct-S3 boundary are founder-browser verified |
+| F5 | Voice Tutor playback and unavailable state | Learner-facing lesson text remains canonical while frontend always displays Voice Tutor and consumes only the authorized API availability/playback manifest; `READY` block/segment controls, captions/transcript access, clear text-first unavailable state, any common-cue non-substitute fallback, and no-direct-S3 boundary are founder-browser verified |
 
 Production frontend is not changed before this gate. Existing Cognito source on `academy-frontend`
 `main` is implementation input, not proof of production readiness.
@@ -453,27 +471,29 @@ Production frontend is not changed before this gate. Existing Cognito source on 
 | L1 | Founder explicitly approves a small named learner pilot after Gate 6 passes |
 | L2 | Send one branded reset at a time; never bulk-reset first |
 | L3 | Verify each pilot learner’s canonical link, frontend login, progress, FDE access, and support outcome |
-| L4 | Verify authorized voice-over playback, transcript/text fallback, correct segment binding, and no direct S3 exposure for each named pilot learner where voice assets are in scope |
+| L4 | Verify authorized Voice Tutor playback for `READY` assets and clear text-first unavailable state for missing assets, correct language/segment binding, any common-cue non-substitute boundary, and no direct S3 exposure for each named pilot learner where voice assets are in scope |
 | L5 | Observe API/Tutor/analytics/voice-delivery failures and rollback readiness before expanding cohort |
 | L6 | Authorize broader learner rollout only from pilot evidence |
 | L7 | Consider Supabase Auth retirement only after full migration, observation period, and separate Founder approval |
 
-### 6.2 Voice-over asset delivery readiness track
+### 6.2 Progressive Voice Tutor asset delivery readiness track
 
-This cross-gate track governs delivery of approved pre-generated tutor voice-over assets. It does
-not alter the text-first Tutor ruling, create a live voice tutor, or permit direct access to S3.
-V0 may progress externally in parallel; every other implementation item follows the governing gate
-dependencies in §6.1.
+This cross-gate track governs progressive delivery of approved pre-generated Voice Tutor assets.
+It does not create a live voice tutor, alter the text-first Tutor ruling, or permit direct access
+to S3. V0 may progress externally in parallel; every other implementation item follows the
+governing gate dependencies in §6.1. Completion of the global asset manifest is not a
+production-live prerequisite: each declared launch cohort must meet V1–V6, while unavailable
+segments remain text-first and clearly report Voice Tutor unavailability.
 
 | ID | Deliverable and current state | Acceptance evidence / dependency |
 |---|---|---|
-| V0 | Voice manifest — **PASS**; external batch generation — **in progress outside Arena** | The authoritative manifest exists at `quintuple_academy_tts_batch/` in this Vault. External engineering must later provide a manifest-conformance receipt: expected/generated count, missing or duplicate durable IDs, format, duration, script/audio version, and integrity hash. Generation files alone are not learner-delivery acceptance. |
-| V1 | Asset handover validation — **NOT_STARTED** | Founder-approved conformance receipt validates every accepted asset against V0; no unmanifested file is accepted into learner delivery. |
-| V2 | Platform voice mapping contract — **NOT_STARTED** | After G1 Platform contracts are `PASS` and V1 passes, durable lesson/chapter/block or segment identity maps to approved versioned audio metadata. RDS stores references and metadata only, never audio blobs. |
-| V3 | Authorized API playback manifest — **NOT_STARTED** | After G2 API contracts are `PASS`, API enforces learner/tenant/entitlement access and returns only versioned playback metadata plus an approved short-lived delivery path; unrestricted S3 keys and credentials are excluded. |
-| V4 | Private asset delivery foundation — **NOT_STARTED** | After applicable G4 infrastructure controls and V1 pass, S3 storage is private, encrypted, versioned, lifecycle-governed, and accessible only through approved API/edge authorization. |
-| V5 | Frontend playback and accessibility — **NOT_STARTED** | After G5 backend acceptance plus V2–V4, the frontend implements text-first accessible playback, segment controls, speed/resume behaviour, transcript/text fallback, and no-direct-S3 access. |
-| V6 | Founder and pilot voice acceptance — **NOT_STARTED** | F5 and V5 founder-browser evidence pass, then G7 pilot evidence verifies authorized delivery and fallback for named learners. G7 production-live declaration is blocked until V6 passes where voice-over is in launch scope. |
+| V0 | Voice manifest — **PASS**; external batch generation — **in progress outside Arena** | The authoritative manifest exists at `quintuple_academy_tts_batch/` in this Vault. External engineering maintains expected/generated counts, missing or duplicate durable IDs, format, duration, script/audio version, and integrity hash. The initial declared launch cohort is validated English AI Governance Tier 1 segment narration; audio generation for other lessons/languages may continue independently. Generation files alone are not learner-delivery acceptance. |
+| V1 | Progressive asset validation and availability — **NOT_STARTED** | Every accepted ingestion batch validates each asset against V0 before its durable segment/language/version availability record becomes `READY`; mismatched, corrupt, duplicate, or unmanifested objects remain unavailable. A global 1,581-asset completion count is not required. A common availability cue, if used, is a separately manifested and validated asset. |
+| V2 | Platform voice mapping and availability contract — **NOT_STARTED** | After G1 Platform contracts are `PASS` and V1 passes for a cohort, durable lesson/chapter/block or segment identity maps to approved versioned audio metadata and `READY`/unavailable state. RDS stores references, metadata, and availability state only, never audio blobs. Text/course completion and AI Governance/FDE progression have no audio-availability dependency. |
+| V3 | Authorized API Voice Tutor manifest — **NOT_STARTED** | After G2 API contracts are `PASS`, API enforces learner/tenant/entitlement access and returns Voice Tutor state plus versioned metadata and an approved short-lived delivery path only for `READY` assets. For unavailable assets it returns no S3 key, credential, or unrestricted path. |
+| V4 | Private progressive asset-delivery foundation — **NOT_STARTED** | After applicable G4 infrastructure controls and V1 pass, private encrypted/versioned S3 ingestion validates objects before publishing availability metadata. Delivery is only through approved API/edge authorization; public objects, browser credentials, direct frontend bucket access, and unrestricted S3 listing are excluded. |
+| V5 | Frontend Voice Tutor playback and unavailable state — **NOT_STARTED** | After G5 backend acceptance plus V2–V4, frontend always displays Voice Tutor. It renders text-first accessible segment playback for `READY` assets; otherwise it displays a clear unavailable state and may offer a separately validated common cue only as a non-substitute, learner-initiated fallback. It has no direct-S3 access and never blocks lesson completion. |
+| V6 | Founder and pilot progressive voice acceptance — **NOT_STARTED** | F5 and V5 founder-browser evidence must prove the declared launch cohort plays only validated, authorized assets and that unavailable segments remain text-first with correct Voice Tutor status. G7 pilot evidence verifies ready/unavailable behaviour, language/segment binding, common-cue boundary if present, and no direct S3 exposure. G7 production-live declaration is blocked until this cohort-level V6 passes; later validated assets may become visible without a frontend release. |
 
 ## 7. Work explicitly excluded from current completion path
 
@@ -541,9 +561,10 @@ are evidenced:
    approved launch boundary, and its learner runtime remains client-side only;
 4. governed analytics data/API contracts are live, even though the old Metabase host is retired;
 5. the frontend Cognito and FDE client-sandbox canary passes for Founder in a real browser;
-6. where voice-over is in launch scope, V0–V6 pass: manifest-conformant assets are privately
-   delivered through authorized API/edge paths and text-first accessible playback/fallback passes
-   founder and pilot acceptance;
+6. where Voice Tutor is in launch scope, V0–V6 pass for the Founder-declared launch cohort:
+   manifest-validated `READY` assets are privately delivered through authorized API/edge paths,
+   unavailable segments remain text-first with correct Voice Tutor status, and founder/pilot
+   acceptance passes; completion of later audio cohorts is not required for this declaration;
 7. a learner pilot passes before any broad message or cohort movement;
 8. rollback, snapshot, operational evidence, and no-secret discipline are retained throughout.
 
@@ -581,3 +602,4 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | v1.0 / A1 | 2026-11-13 | Founder amendment: records the prepared `quintuple_academy_tts_batch/` voice manifest, external audio-generation handoff, V0–V6 pre-generated voice-over delivery track, private S3/API/edge delivery boundary, frontend playback acceptance, and pilot/production-live evidence requirements. Updates P2 from `PACKET_APPROVED` to `BLOCKED` pending safe read-only active-RDS catalog and migration-ledger verification; records `academy-api` as the RDS runtime owner and Platform migration-chain consumer. |
 | v1.0 / A2 | 2026-11-13 | Founder approval: preserves the read-only live-Aurora catalog and migration-ledger audit as a mandatory pre-production-migration, deployment, and live-compatibility gate, while authorizing bounded source-only Arena 2 implementation and local tests within the current gate. Prohibits AWS/RDS access or changes, migration execution, deployment, secret access, and live-compatibility claims by Arena 2 until the audit evidence is recorded. |
 | v1.0 / A3 | 2026-11-13 | Founder approval: narrowly permits GitHub Actions' ephemeral read-only checkout credential for G1/P3-E1 Platform PR CI only, with `permissions: contents: read` and `persist-credentials: false`. Keeps GitHub Secrets, OIDC, `.env`, environment/runtime calls, database access/migrations, AWS/RDS, deployment, and non-static test paths prohibited. |
+| v1.0 / A4 | 2026-11-13 | Founder approval: adopts progressive pre-generated Voice Tutor rollout. Voice Tutor is always visible but plays only manifest-validated `READY` segment narration; unavailable segments remain text-first, may use a separately validated common availability cue, and never block learner progression or FDE unlock. Assets may become learner-visible incrementally after private-S3 validation and authorized API delivery; full-manifest completion is not a launch prerequisite. |
