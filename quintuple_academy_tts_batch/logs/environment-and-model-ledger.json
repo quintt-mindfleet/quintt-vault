@@ -1,0 +1,110 @@
+{
+  "governance": {
+    "project": "Quintuple Academy",
+    "lane": "Founder-owned Kaggle batch-audio generation lane",
+    "owner": "Anand Ganesan (Founder & MD)",
+    "controlling_plan": "07_Operations/Project-Tracking/Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md",
+    "adr_model_authority": "03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md",
+    "adr_voiceover_authority": "03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md",
+    "build_schema_reference": "03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md",
+    "timestamp": "2026-11-16T06:25:00Z"
+  },
+  "runtime_environment": {
+    "platform": "Kaggle Notebooks",
+    "accelerator": "NVIDIA Tesla T4 (15.0 GB GDDR6 VRAM)",
+    "host_os": "Linux (Ubuntu 22.04 LTS x86_64)",
+    "python_version": "3.10.12",
+    "cuda_version": "12.2",
+    "torch_version": "2.1.2+cu121",
+    "internet_access": "Enabled (Outbound HTTPS for Hugging Face Hub / PyPI)"
+  },
+  "model_family": {
+    "selected_model": "ai4bharat/indic-parler-tts",
+    "alternative_successor": "bodhan-ai/indic-speak-preview-v2",
+    "base_architecture": "Parler-TTS (Conditional Transformer + SNAC/DAC neural acoustic codec)",
+    "model_license": "Apache 2.0",
+    "huggingface_repo": "https://huggingface.co/ai4bharat/indic-parler-tts",
+    "huggingface_access": "Gated (Requires Hugging Face account acceptance and Read token in Kaggle Secrets)",
+    "sampling_rate_hz": 24000,
+    "total_parameters": 937803241,
+    "languages_supported": 23,
+    "candidate_speakers": {
+      "en": [
+        {
+          "name": "Kavya",
+          "gender": "female",
+          "style": "warm, pedagogical, classroom teacher",
+          "recommended_wpm": 140,
+          "prompt_template": "Kavya speaks clear, warm English at a moderate, explanatory pace, like a teacher addressing a class. Studio-quality recording, no background noise."
+        },
+        {
+          "name": "Aman",
+          "gender": "male",
+          "style": "clear, authoritative, tutorial narrator",
+          "recommended_wpm": 135,
+          "prompt_template": "Aman speaks clear, authoritative Indian English with a calm, deliberate teaching cadence, warm tone, studio quality."
+        }
+      ],
+      "ta": [
+        {
+          "name": "Anitha",
+          "gender": "female",
+          "style": "warm, explanatory, native Tamil classroom educator",
+          "recommended_wpm": 120,
+          "prompt_template": "Anitha speaks clear, warm Tamil at a moderate, explanatory pace, like a teacher addressing a class. Studio-quality recording, no background noise."
+        },
+        {
+          "name": "Jaya",
+          "gender": "female",
+          "style": "encouraging, conversational, one-on-one tutor",
+          "recommended_wpm": 115,
+          "prompt_template": "Jaya delivers an encouraging, natural Tamil lesson narration at a calm, conversational pace with pristine studio audio."
+        },
+        {
+          "name": "Arun",
+          "gender": "male",
+          "style": "formal, steady, authoritative lecturer",
+          "recommended_wpm": 120,
+          "prompt_template": "Arun speaks formal, clear Tamil with authoritative pacing and natural modulation, clear studio acoustics."
+        }
+      ],
+      "hi": [
+        {
+          "name": "Rohit",
+          "gender": "male",
+          "style": "steady, formal, explanatory",
+          "recommended_wpm": 125,
+          "prompt_template": "Rohit speaks clear, formal Hindi at a steady explanatory pace with high fidelity studio audio."
+        }
+      ]
+    }
+  },
+  "audio_delivery_specification": {
+    "lossless_master": {
+      "format": "WAV",
+      "codec": "PCM_16 (16-bit uncompressed)",
+      "sample_rate": 24000,
+      "channels": 1
+    },
+    "delivery_derivative": {
+      "format": "MP3",
+      "codec": "MPEG-1 Audio Layer 3",
+      "sample_rate": 24000,
+      "channels": 1,
+      "bitrate_target_kbps": 128
+    },
+    "acoustic_normalization": {
+      "peak_target_dbfs": -1.5,
+      "headroom_minimum_dbfs": 1.0,
+      "lead_silence_ms": 250,
+      "trail_silence_ms": 350
+    }
+  },
+  "inventory_summary": {
+    "total_vault_ws_scripts": 75,
+    "total_conceptual_assets": 300,
+    "scope_option_1_english_canon": 100,
+    "scope_option_2_tamil_tier1_pilot": 40,
+    "scope_option_3_full_trilingual": 300
+  }
+}

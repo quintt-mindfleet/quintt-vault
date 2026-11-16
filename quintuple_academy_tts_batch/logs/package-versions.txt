@@ -1,0 +1,17 @@
+# Quintuple Academy — Kaggle Batch TTS Generation
+# Package and Environment Versions Specification
+# Verified for Kaggle GPU T4 Environment (CUDA 12.x / PyTorch 2.1+)
+
+python==3.10.12
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers==4.46.3
+parler-tts==0.2
+snac==0.1.2
+soundfile==0.12.1
+mutagen==1.47.0
+scipy==1.14.1
+numpy==1.26.4
+huggingface-hub==0.26.2
+accelerate==1.1.1
+librosa==0.10.2
