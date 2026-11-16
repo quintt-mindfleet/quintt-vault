@@ -1,0 +1,95 @@
+---
+title: "QA G1/P4 FDE Assessment Source Inventory Result"
+type: result
+status: blocked
+version: v1.0
+date: 2026-11-13
+owner: Anand Ganesan (Founder & MD)
+implementation_actor: Arena 2
+repository: quintt-ai/academy-platform
+lane: "ARENA 2 | PLATFORM | G1/P4 | FDE ASSESSMENT SOURCE INVENTORY"
+source_baseline: "d94db1163126ba3264be053defe405b1e4b72519 (local origin/main reference; remote freshness not independently verified)"
+classification: Hybrid IP
+access: full-read-all-team
+related:
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+  - "[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P2-ACTIVITY-EVIDENCE-CONTRACT-AUDIT-v1.0]]"
+---
+
+# QA G1/P4 FDE Assessment Source Inventory Result
+
+## Disposition
+
+```text
+G1/P4_FDE_ASSESSMENT_SOURCE_INVENTORY: BLOCKED
+```
+
+Arena 2 completed a read-only committed-source inventory in `academy-platform`. No files changed,
+no test was run, and no PR was opened. The working tree was clean before and after the inventory
+and matched local `origin/main` reference
+`d94db1163126ba3264be053defe405b1e4b72519`. The task did not contact GitHub, so remote freshness
+was not independently verified. All findings are source findings only, never live-RDS claims.
+
+## Canonical FDE lesson universe
+
+`supabase/migrations/20261113160000_fde_learner_content_pack.sql` is the committed FDE learner
+content source used for this inventory. It establishes exactly **36 FDE lessons in 12 modules**,
+with explicit `frontmatter.chapter_id` values spanning F1.1.1 through F5.3.3.
+
+Each lesson has one self-paced activity identity. The activity contract is not an assessment-bank
+item, answer key, or scoring/SME approval contract. Historical `supabase/` material was inspected
+as source layout only; no Supabase runtime, CLI, connector, or database was used.
+
+## Assessment-bank coverage finding
+
+No committed source establishes an explicitly FDE-linked assessment-bank item for any of the 36
+FDE lessons. Therefore, for all 36 lesson identifiers:
+
+```text
+coverage: NO_ASSESSMENT_SOURCE
+answer-key isolation: NOT_PROVEN_FROM_SOURCE
+exact source-quote control: NOT_PROVEN_FROM_SOURCE
+validator / SME approval: NOT_PROVEN_FROM_SOURCE
+```
+
+The inspected item-bank source contains 375 draft items and generated loaders for 25 explicitly
+non-FDE lessons. It does not contain FDE lesson UUIDs, FDE chapter prefixes, or FDE-linked bank
+item/key bindings.
+
+Existing generic source provides useful but insufficient foundations: separate
+`assessment_items`/`assessment_item_keys` tables, structural file validation, and non-FDE
+quote/binding controls. It does not establish FDE coverage, actual runtime grants, continuous FDE
+quote validation, learner-facing response exclusion, scoring behaviour, or SME approval.
+
+## Required owners and blockers
+
+| Requirement | Current outcome | Owner / safe resolution |
+|---|---|---|
+| FDE-linked assessment content, keys, and source quotes | Absent from inspected committed item-bank source | Founder and named SME must approve source content; no content may be invented by Arena 2 |
+| Per-lesson coverage contract for all 36 lessons | Absent | Platform source-only manifest and static consistency validation may be implemented |
+| Answer-key/learner-data response boundary | Not proven for FDE source | Future API contract and review; no API source was inspected in this task |
+| Applied schema/grants/ledger/live coverage | Unknown | Separately authorized production read-only audit only |
+| Minimum FDE assessment launch boundary | Not established by the inspected source | Founder decision required; current P4 plan rule remains every FDE lesson covered |
+
+## Unchanged posture
+
+No AWS, RDS, PostgreSQL, `.env`, credential, secret, service, migration, Docker, test database,
+deployment, or production action occurred. No assessment content, answer key, score, source quote,
+validation outcome, or SME approval was invented or asserted.
+
+P4 is not complete. G1 remains blocked for production exit.
+
+## Safe next source-only slice
+
+The next safe Platform-only implementation can create a machine-readable FDE lesson-universe
+manifest and static consistency test, without creating assessment items or content. It must:
+
+- use only the committed 36 chapter IDs and lesson UUIDs;
+- verify exactly 36 unique chapter/UUID pairs against the committed learner-content pack;
+- reject embedded questions, answer keys, quotes, scores, approvals, learner answers, or code;
+- read committed source as text only; and
+- use no database, service, migration, environment, or external connection.
+
+This slice improves coverage control but does not close P4. It must not begin until the Founder
+approves the specific source-only scope, and no content/SME claim may accompany it.

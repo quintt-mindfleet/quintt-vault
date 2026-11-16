@@ -9,7 +9,7 @@ implementation_actor: Arena 2
 repository: quintt-ai/academy-platform
 lane: "ARENA 2 | PLATFORM | G1/P3 | SOURCE-ONLY ANALYTICS READ-MODEL CONTRACT"
 platform_pr: "https://github.com/quintt-ai/academy-platform/pull/21"
-platform_merge: "d94db11 (user-reported short merge SHA)"
+platform_merge: "d94db1163126ba3264be053defe405b1e4b72519 (user-reported merge; later observed as local origin/main reference during P4 source inventory)"
 classification: Hybrid IP
 access: full-read-all-team
 related:
@@ -29,8 +29,9 @@ G1/P3: IMPLEMENTED_MAIN — NOT P3 PASS; NOT G1 PASS; NO PRODUCTION ACTION
 
 Founder reported that Academy Platform [PR #21](https://github.com/quintt-ai/academy-platform/pull/21)
 merged into `main` at short merge SHA `d94db11`. GitHub reported one successful check and no
-merge conflict. The short SHA is recorded exactly as reported; this result does not infer or
-substitute an unavailable full SHA.
+merge conflict. A later read-only P4 source inventory recorded local `origin/main` at the matching
+full SHA `d94db1163126ba3264be053defe405b1e4b72519`; that task did not independently verify remote
+freshness. This result records both evidence boundaries without making a live-environment claim.
 
 This establishes the governing active state `IMPLEMENTED_MAIN`: Arena 2's bounded source-only
 implementation is on the Platform mainline. It is not production evidence, a live-Aurora schema
