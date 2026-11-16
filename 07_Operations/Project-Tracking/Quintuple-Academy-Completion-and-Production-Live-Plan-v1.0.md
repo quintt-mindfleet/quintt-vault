@@ -31,6 +31,14 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > **Change rule.** No activity may be added, reordered, skipped, widened, or treated as complete
 > without a Founder-approved amendment recorded in this plan or a linked execution record. A
 > successful command alone is not completion: its stated acceptance evidence is required.
+>
+> **Amendment A1 — 2026-11-13, Founder direction.** Pre-generated, segment/block-aligned
+> tutor voice-over assets are a governed product-delivery requirement for the production-live
+> plan. The authoritative batch manifest is prepared at
+> `quintuple_academy_tts_batch/` in this Vault; external engineering owns the ongoing audio
+> generation. This amendment adds the cross-gate voice-over delivery track in §6.2. It does not
+> authorize AWS TTS serving, GPU creation, a live voice tutor, public S3 objects, direct frontend
+> S3 access, or any code implementation before its named gate dependencies are met.
 
 ## 1. Naming and scope
 
@@ -177,18 +185,41 @@ The Tutor must:
 - receive a bounded real text canary after any configuration/deployment change;
 - add FDE-specific refusal handling before FDE lessons enter the Tutor corpus.
 
-### R3 — Voice tutor and AWS TTS deployment are out of scope
+### R3 — Pre-generated voice-over assets are governed; live voice tutor remains out of scope
 
-Quintuple Academy launches with the existing 24/7 text tutor. This plan excludes:
+Quintuple Academy launches with the existing 24/7 text Tutor and, under Amendment A1, a separate
+pre-generated tutor voice-over playback capability. The voice-over capability is an approved
+product-delivery track, not a new live Tutor modality and not a replacement for canonical lesson
+text.
+
+The authoritative voice asset manifest is prepared in the Vault at
+`quintuple_academy_tts_batch/`. External engineering owns audio generation against that manifest.
+Each approved asset must remain bound to durable lesson/chapter/block or segment identity, script
+version, audio version, language, voice, duration, format, and integrity hash. Display titles and
+filenames are not durable bindings.
+
+The delivery posture is:
+
+- approved base narration is reusable for eligible learners and contains no learner-specific data;
+- audio objects are private, versioned, encrypted, and delivered only through approved API/edge
+  authorization;
+- RDS stores governed metadata/manifest references, never audio blobs;
+- the frontend renders canonical text first and provides accessible, authorized segment playback;
+- learner-specific recommendations, speed, language, resume state, or later supplemental tutoring
+  are separate API/Tutor concerns and may not rewrite canonical source narration without approval.
+
+The cross-gate acceptance sequence is controlled in §6.2. External audio generation may continue
+in parallel, but no learner-facing S3/API/frontend integration is complete merely because files
+exist.
+
+This plan continues to exclude:
 
 - AWS GPU creation;
-- AWS-hosted TTS model serving;
+- AWS-hosted or live TTS model serving;
 - live voice-tutor interaction;
-- TTS deployment as a backend or frontend launch gate.
-
-Kaggle production batch TTS is a separate Founder-owned session in this account. It may generate
-approved production voice assets. Only after that separate work completes may a new, approved
-integration packet cover asset cataloguing, storage, API serving, and playback.
+- public S3 buckets/objects or direct frontend S3 access;
+- learner-specific audio generation/storage without a separate approved privacy and retention
+  contract.
 
 ### R4 — FDE v1 uses client-side learning sandboxes
 
@@ -223,10 +254,13 @@ consumes stable APIs and consists of:
 - client-side Pyodide and browser-TypeScript lesson components in Web Workers;
 - explicit artefact/evidence submission rather than automatic code upload;
 - Analytics & Ops UI over governed API contracts;
+- private, authorized voice-over manifest consumption and accessible segment/block playback only
+  after the §6.2 voice track reaches its applicable dependencies;
 - founder browser acceptance, then learner pilot.
 
 The frontend must not query RDS directly, receive API/admin credentials, execute learner code on
-the server, or trigger learner reset/bulk messaging before the stated gates.
+the server, access S3 objects directly, or trigger learner reset/bulk messaging before the stated
+gates.
 
 ## 6. Delivery sequence and gates
 
@@ -243,6 +277,9 @@ G0 clean mains
  → G5 backend canary and acceptance
  → G6 frontend canary and browser acceptance
  → G7 learner pilot and production-live declaration
+
+V0–V6 governed pre-generated voice-over delivery track (§6.2) runs only at its
+named dependencies and must reach its stated acceptance before production-live declaration.
 ```
 
 Work inside a gate may run in parallel only if its packet names the dependency and proves that it
@@ -257,7 +294,7 @@ inventory needed to prepare a packet is allowed but is not implementation.
 | G2 | G1 `PASS`; an API-only packet starts from the then-current approved API `main` | A1–A5 acceptance is met and `RESULTS-QA-G2-API-CONTRACTS-YYYY-MM-DD-v1.0.md` is approved |
 | G3 | G2 `PASS`; baseline, topology, and no-write canary are explicit | T1–T5 acceptance is met and `RESULTS-QA-G3-TUTOR-FDE-READINESS-YYYY-MM-DD-v1.0.md` is approved |
 | G4 | G3 `PASS`; infra change list and rollback are Founder-reviewed | I1–I4 acceptance is met and `RESULTS-QA-G4-INFRA-OPERATIONS-YYYY-MM-DD-v1.0.md` is approved |
-| G5 | G1–G4 `PASS`; exact merged deployment SHAs and rollback configuration are known | Seven backend acceptance checks pass in `RESULTS-QA-G5-BACKEND-CANARY-YYYY-MM-DD-v1.0.md` |
+| G5 | G1–G4 `PASS`; exact merged deployment SHAs and rollback configuration are known | Eight backend acceptance checks, including applicable voice-over delivery dependencies, pass in `RESULTS-QA-G5-BACKEND-CANARY-YYYY-MM-DD-v1.0.md` |
 | G6 | G5 `PASS`; frontend packet starts from the then-current approved frontend `main` | F1–F4 founder-browser evidence is recorded in `RESULTS-QA-G6-FOUNDER-BROWSER-ACCEPTANCE-YYYY-MM-DD-v1.0.md` |
 | G7 | G6 `PASS`; Founder approves a named, small pilot cohort and support observation window | L1–L5 evidence is recorded in `RESULTS-QA-G7-LEARNER-PILOT-YYYY-MM-DD-v1.0.md`; only then may Founder declare production-live |
 
@@ -281,12 +318,12 @@ implementation work.
 **Owner:** Arena 2 in `academy-platform`; Arena 1 supplies packet/review; Founder local terminal
 applies any approved migration.
 
-**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 is `PACKET_APPROVED` for source preflight; P3–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
+**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 is `BLOCKED` pending a safe read-only live-RDS catalog and migration-ledger audit; P3–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
 | P1 | FDE runtime metadata contract — **PASS** | `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]` reconciles the sealed 36-lesson pack and existing Aurora apply evidence: canonical `sandbox_required` values only; no server-runner contract; no new implementation or production action |
-| P2 | FDE activity/evidence contract — **PACKET_APPROVED** | `[[BUILD-QA-G1-P2-ACTIVITY-EVIDENCE-CONTRACT-AUDIT-v1.0]]` is the sole approved next step: a read-only `academy-platform` source audit at `d2dec2a`; it authorizes no source or production change |
+| P2 | FDE activity/evidence contract — **BLOCKED** | The Platform source audit is complete, and `academy-api` is proven to use the Platform migration chain as RDS schema input; however, the active Aurora migration ledger and `activity_submissions` catalog contract remain unverified. Closed/unmerged PR #20 is forensic input only. A bounded read-only RDS catalog audit must determine whether version `20261116000000` is applied and whether live constraints, indexes, triggers, identity binding, lifecycle sealing, and FDE activity IDs satisfy the contract before any Platform source change or deployment decision. |
 | P3 | Analytics read-model contract — **NOT_STARTED** | Tenant-safe aggregate models cover completion, enrolment/entitlement, commerce, assessment, Tutor usage/failures, and operational/audit summaries; no answer-key or unnecessary PII exposure |
 | P4 | FDE assessment bank — **NOT_STARTED** | Build B2 closes only when every FDE lesson has approved assessment coverage, answer-key isolation, exact source-quote controls, and stated validator/SME evidence |
 | P5 | FDE capstone/certificate readiness — **NOT_STARTED** | Existing capstone/viva/certificate machinery is assessed against the FDE rubric/criteria before a learner-facing claim is made |
@@ -308,6 +345,7 @@ stop condition, and Founder local-terminal authorization.
 | A3 | Governed analytics API | Admin-gated, tenant-safe analytics endpoints consume Platform read models; API responses contain no raw credentials, answer keys, or cross-tenant data |
 | A4 | Commerce proof | Controlled test order plus authoritative persisted-state readback prove the FDE enrollment/payment transition before legacy N-597 (FDE enrollment/payments) may be marked complete under this plan |
 | A5 | Operational boundary | Health, metrics, gateway scope, tutor routing, error handling, and rollback contracts are documented and tested |
+| A6 | Voice asset delivery API | Tenant/entitlement-aware API contract returns a versioned lesson/block playback manifest and short-lived authorized delivery path; it never exposes unrestricted S3 keys, credentials, or cross-tenant assets |
 
 The strict TLS/Cognito work in `6c84d44` is preserved. New API work may not weaken its CA,
 hostname, dual-issuer, or identity-link controls.
@@ -340,8 +378,9 @@ No TTS deployment is included in this gate.
 | I2 | IAM and secret posture | Mantle uses instance-role access; no static AWS credential is introduced; RDS/Tutor/API secrets are never logged or committed |
 | I3 | Security-group tightening | Least-privilege rules are applied only after all required support/deployment access paths and rollback paths are proven |
 | I4 | Observability contract | API/Tutor metrics and governed analytics source data are available without dependency on the retired Metabase host |
+| I5 | Private voice-asset delivery foundation | Approved pre-generated assets are stored in private encrypted S3 storage with versioning/lifecycle controls and delivered only through approved API/edge authorization; no public objects, browser credentials, or direct frontend bucket access |
 
-AWS GPU, AWS TTS, and speculative infrastructure are prohibited in this gate.
+AWS GPU, AWS-hosted/live TTS, and speculative infrastructure are prohibited in this gate. I5 concerns only delivery of approved pre-generated assets.
 
 ### Gate 5 — Backend production acceptance
 
@@ -356,8 +395,10 @@ Before frontend work starts, Founder local-terminal evidence must show:
 3. FDE lesson metadata/activity contract and safe corpus boundary are live;
 4. governed analytics APIs are available and admin-gated;
 5. commerce proof is complete if FDE sales activation is in scope;
-6. rollback image/configuration, snapshot posture, and runtime health are recorded;
-7. no learner/bulk Cognito message has been sent.
+6. the approved voice asset manifest, private delivery foundation, and authorized API playback
+   contract meet their applicable §6.2 dependencies;
+7. rollback image/configuration, snapshot posture, and runtime health are recorded;
+8. no learner/bulk Cognito message has been sent.
 
 ### Gate 6 — Frontend final phase
 
@@ -371,6 +412,7 @@ Before frontend work starts, Founder local-terminal evidence must show:
 | F2 | FDE client sandbox | Pyodide/browser-TypeScript components run client-side in Web Workers, with pinned assets, bounded output, and explicit submission only |
 | F3 | Analytics & Ops UI | UI consumes governed API analytics contracts only; no direct database access |
 | F4 | Founder UI acceptance | Admin/profile/org/B2B/progress surfaces, FDE lesson path, sandbox behaviour, Tutor path, and rollback path pass in a real browser |
+| F5 | Voice-over playback | Learner-facing lesson text remains canonical while the frontend consumes only the authorized API playback manifest; block/segment controls, captions/transcript access, fallback behaviour, and no-direct-S3 boundary are founder-browser verified |
 
 Production frontend is not changed before this gate. Existing Cognito source on `academy-frontend`
 `main` is implementation input, not proof of production readiness.
@@ -386,9 +428,27 @@ Production frontend is not changed before this gate. Existing Cognito source on 
 | L1 | Founder explicitly approves a small named learner pilot after Gate 6 passes |
 | L2 | Send one branded reset at a time; never bulk-reset first |
 | L3 | Verify each pilot learner’s canonical link, frontend login, progress, FDE access, and support outcome |
-| L4 | Observe API/Tutor/analytics failures and rollback readiness before expanding cohort |
-| L5 | Authorize broader learner rollout only from pilot evidence |
-| L6 | Consider Supabase Auth retirement only after full migration, observation period, and separate Founder approval |
+| L4 | Verify authorized voice-over playback, transcript/text fallback, correct segment binding, and no direct S3 exposure for each named pilot learner where voice assets are in scope |
+| L5 | Observe API/Tutor/analytics/voice-delivery failures and rollback readiness before expanding cohort |
+| L6 | Authorize broader learner rollout only from pilot evidence |
+| L7 | Consider Supabase Auth retirement only after full migration, observation period, and separate Founder approval |
+
+### 6.2 Voice-over asset delivery readiness track
+
+This cross-gate track governs delivery of approved pre-generated tutor voice-over assets. It does
+not alter the text-first Tutor ruling, create a live voice tutor, or permit direct access to S3.
+V0 may progress externally in parallel; every other implementation item follows the governing gate
+dependencies in §6.1.
+
+| ID | Deliverable and current state | Acceptance evidence / dependency |
+|---|---|---|
+| V0 | Voice manifest — **PASS**; external batch generation — **in progress outside Arena** | The authoritative manifest exists at `quintuple_academy_tts_batch/` in this Vault. External engineering must later provide a manifest-conformance receipt: expected/generated count, missing or duplicate durable IDs, format, duration, script/audio version, and integrity hash. Generation files alone are not learner-delivery acceptance. |
+| V1 | Asset handover validation — **NOT_STARTED** | Founder-approved conformance receipt validates every accepted asset against V0; no unmanifested file is accepted into learner delivery. |
+| V2 | Platform voice mapping contract — **NOT_STARTED** | After G1 Platform contracts are `PASS` and V1 passes, durable lesson/chapter/block or segment identity maps to approved versioned audio metadata. RDS stores references and metadata only, never audio blobs. |
+| V3 | Authorized API playback manifest — **NOT_STARTED** | After G2 API contracts are `PASS`, API enforces learner/tenant/entitlement access and returns only versioned playback metadata plus an approved short-lived delivery path; unrestricted S3 keys and credentials are excluded. |
+| V4 | Private asset delivery foundation — **NOT_STARTED** | After applicable G4 infrastructure controls and V1 pass, S3 storage is private, encrypted, versioned, lifecycle-governed, and accessible only through approved API/edge authorization. |
+| V5 | Frontend playback and accessibility — **NOT_STARTED** | After G5 backend acceptance plus V2–V4, the frontend implements text-first accessible playback, segment controls, speed/resume behaviour, transcript/text fallback, and no-direct-S3 access. |
+| V6 | Founder and pilot voice acceptance — **NOT_STARTED** | F5 and V5 founder-browser evidence pass, then G7 pilot evidence verifies authorized delivery and fallback for named learners. G7 production-live declaration is blocked until V6 passes where voice-over is in launch scope. |
 
 ## 7. Work explicitly excluded from current completion path
 
@@ -456,8 +516,11 @@ are evidenced:
    approved launch boundary, and its learner runtime remains client-side only;
 4. governed analytics data/API contracts are live, even though the old Metabase host is retired;
 5. the frontend Cognito and FDE client-sandbox canary passes for Founder in a real browser;
-6. a learner pilot passes before any broad message or cohort movement;
-7. rollback, snapshot, operational evidence, and no-secret discipline are retained throughout.
+6. where voice-over is in launch scope, V0–V6 pass: manifest-conformant assets are privately
+   delivered through authorized API/edge paths and text-first accessible playback/fallback passes
+   founder and pilot acceptance;
+7. a learner pilot passes before any broad message or cohort movement;
+8. rollback, snapshot, operational evidence, and no-secret discipline are retained throughout.
 
 Supabase retirement is deliberately **not** part of the first production-live declaration. It is a
 later controlled decommissioning decision.
@@ -490,3 +553,4 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial controlling completion plan. Locks Arena 1/Arena 2/local-terminal roles; records clean GitHub-main baselines; replaces Metabase with governed Platform/API analytics; locks Mantle-only text Tutor and no-voice-TTS scope; applies FDE client-side Pyodide/browser-TypeScript posture; sequences Platform/API/Tutor/Infra before frontend, learner pilot, and later Supabase retirement. |
+| v1.0 / A1 | 2026-11-13 | Founder amendment: records the prepared `quintuple_academy_tts_batch/` voice manifest, external audio-generation handoff, V0–V6 pre-generated voice-over delivery track, private S3/API/edge delivery boundary, frontend playback acceptance, and pilot/production-live evidence requirements. Updates P2 from `PACKET_APPROVED` to `BLOCKED` pending safe read-only active-RDS catalog and migration-ledger verification; records `academy-api` as the RDS runtime owner and Platform migration-chain consumer. |
