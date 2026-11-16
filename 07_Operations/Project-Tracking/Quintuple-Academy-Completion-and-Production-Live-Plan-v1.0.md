@@ -281,12 +281,12 @@ implementation work.
 **Owner:** Arena 2 in `academy-platform`; Arena 1 supplies packet/review; Founder local terminal
 applies any approved migration.
 
-**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
+**State: `BLOCKED`.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 is `PACKET_APPROVED` for source preflight; P3–P5 remain `NOT_STARTED`. G1 cannot pass until every P1–P5 result is complete.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
 | P1 | FDE runtime metadata contract — **PASS** | `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]` reconciles the sealed 36-lesson pack and existing Aurora apply evidence: canonical `sandbox_required` values only; no server-runner contract; no new implementation or production action |
-| P2 | FDE activity/evidence contract — **NOT_STARTED** | Learner artefact/submission model accepts explicit bounded evidence without representing it as server-executed code |
+| P2 | FDE activity/evidence contract — **PACKET_APPROVED** | `[[BUILD-QA-G1-P2-ACTIVITY-EVIDENCE-CONTRACT-AUDIT-v1.0]]` is the sole approved next step: a read-only `academy-platform` source audit at `d2dec2a`; it authorizes no source or production change |
 | P3 | Analytics read-model contract — **NOT_STARTED** | Tenant-safe aggregate models cover completion, enrolment/entitlement, commerce, assessment, Tutor usage/failures, and operational/audit summaries; no answer-key or unnecessary PII exposure |
 | P4 | FDE assessment bank — **NOT_STARTED** | Build B2 closes only when every FDE lesson has approved assessment coverage, answer-key isolation, exact source-quote controls, and stated validator/SME evidence |
 | P5 | FDE capstone/certificate readiness — **NOT_STARTED** | Existing capstone/viva/certificate machinery is assessed against the FDE rubric/criteria before a learner-facing claim is made |
