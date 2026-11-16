@@ -26,7 +26,10 @@ a database-integration test. This packet permits the minimum source-only change 
 the default PR test path safe for the P3 contract review.
 
 It does not authorize a test database, migration execution, any environment/secret access, a
-production connection, or a change to product runtime behaviour.
+production connection, or a change to product runtime behaviour. Amendment A3 adds one narrow
+exception: GitHub Actions may use its automatically injected ephemeral credential solely to check
+out this repository for the default PR CI run, subject to §3.1. It does not authorize the agent,
+application, test code, or any other workflow step to access that credential.
 
 ## 2. Lane and repository lock
 
@@ -52,6 +55,23 @@ minimum Platform-only source changes needed to:
 3. prove from source and a local command run that the selected test path does not read `.env`,
    create or connect to a database, execute migrations, or contact an external environment.
 
+### 3.1 Founder-authorized GitHub PR infrastructure exception
+
+For this packet only, the default GitHub Actions PR workflow may contact GitHub solely through
+`actions/checkout@v4` to check out this same repository. The workflow must declare exactly the
+minimum repository permission:
+
+```yaml
+permissions:
+  contents: read
+```
+
+The checkout step must set `persist-credentials: false`. No workflow step may reference GitHub
+Secrets, an `environment`, OIDC or `id-token`, a token expression, or a credential-bearing
+variable. Arena 2 must not read, print, export, persist, inspect, or pass the GitHub-provided
+credential to application or test code. This exception is for automatic repository checkout only;
+it does not authorize any other external service or runtime call.
+
 The existing uncommitted P3 contract draft may be retained and included with the CI/test-isolation
 change in **one** eventual reviewable PR, after the safe path is established. Do not broaden the
 P3 implementation beyond the original packet.
@@ -60,10 +80,13 @@ P3 implementation beyond the original packet.
 
 The resulting default PR path must satisfy all of the following:
 
-- it uses no `DATABASE_URL`, `PG*`, `.env`, secret, token, or certificate input;
+- the test command uses no `DATABASE_URL`, `PG*`, `.env`, secret, token, or certificate input;
 - it starts no PostgreSQL, Docker database, local service, or database test harness;
 - it executes no migration, seed, schema apply, or SQL command;
 - it makes no AWS/RDS/Cognito/EC2/S3/SES/SSM/Secrets Manager request;
+- the workflow declares only `permissions: contents: read`, uses `actions/checkout@v4` with
+  `persist-credentials: false`, and contains no GitHub Secrets, `environment`, OIDC/`id-token`,
+  or token/credential expression outside GitHub's automatic checkout mechanism;
 - it does not alter production, deployment, release, or workflow-dispatch behaviour; and
 - it continues to run only repository-static/unit tests relevant to this P3 source-only PR.
 
@@ -79,8 +102,8 @@ Arena 2 must not:
 - read, print, copy, edit, or load `.env` or any secret-bearing file;
 - run the current database-integration command, any test that might invoke it, or any command that
   starts a database or executes migrations;
-- use AWS CLI, `psql`, a DB client, a connection string, Docker/database service, external
-  endpoint, or a deployed environment;
+- use AWS CLI, `psql`, a DB client, a connection string, Docker/database service, a deployed
+  environment, or any external endpoint other than the §3.1 GitHub automatic checkout;
 - change application/database runtime logic, schema semantics, authentication, identity links,
   Tutor, voice delivery, infrastructure, deployment, or a second repository;
 - dispatch, rerun, cancel, or otherwise control a GitHub Actions workflow; or
@@ -93,10 +116,13 @@ Before commit/push/PR creation, Arena 2 must provide:
 1. the complete `origin/main` SHA and changed-file list;
 2. the exact default PR CI command before and after the source change;
 3. source-level proof identifying why the after-command cannot reach a database or `.env` path;
-4. the local static/unit test command and its result;
-5. an explicit statement that no database, migration, AWS, RDS, secret, deployment, or workflow
-   command ran; and
-6. confirmation that the P3 analytics draft still records the Tutor-attributed usage/failure and
+4. source-level proof that the workflow has only `permissions: contents: read`, checkout uses
+   `persist-credentials: false`, and it references no GitHub Secrets, `environment`,
+   OIDC/`id-token`, or token/credential expression;
+5. the local static/unit test command and its result;
+6. an explicit statement that no database, migration, AWS, RDS, secret, deployment, or workflow
+   command ran locally; and
+7. confirmation that the P3 analytics draft still records the Tutor-attributed usage/failure and
    commerce-transition-history gaps without speculative substitutes.
 
 Run only the selected static/unit command after this proof. Do not run the old integrated command
@@ -114,8 +140,12 @@ include:
 - every changed file and why it is needed;
 - the P3 analytics coverage matrix and source-contract gaps required by the parent packet;
 - local test command/result; and
-- a clear statement that automatic PR CI may run only the newly isolated static/unit command and
-  that no database/migration/AWS/RDS/secret/deployment operation was performed by Arena 2.
+- a clear statement that automatic PR CI may use only the A3-authorized GitHub checkout
+  (`permissions: contents: read`; `persist-credentials: false`) and the newly isolated
+  static/unit command; and
+- confirmation that no database/migration/AWS/RDS/secret/deployment operation was performed by
+  Arena 2 and no GitHub credential was inspected, printed, exported, persisted, or passed to
+  application/test code.
 
 An automated CI result is not production evidence and does not change P2's live-Aurora audit
 requirement.
@@ -125,7 +155,8 @@ requirement.
 Stop without committing, pushing, opening a PR, or changing scope if:
 
 - proving a safe default PR path requires reading `.env`, running a database test, executing a
-  migration, contacting an environment, or accessing a secret;
+  migration, contacting an environment other than the §3.1 automatic GitHub checkout, or
+  accessing a secret;
 - the current CI topology cannot isolate the source-only command without a broader build-system,
   repository, or deployment change;
 - the same branch contains unrelated edits beyond the reported P3 draft; or

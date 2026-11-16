@@ -48,6 +48,16 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > and run local tests; it remains prohibited from AWS changes, RDS access, production deployment,
 > migration execution, secret access, and any claim of live-RDS compatibility until the audit
 > evidence is recorded.
+>
+> **Amendment A3 — 2026-11-13, Founder approval.** For the bounded G1/P3-E1 Platform PR-CI
+> test-isolation work only, normal GitHub Actions PR infrastructure may use GitHub's automatically
+> injected ephemeral checkout credential solely for repository checkout. The workflow must use
+> `permissions: contents: read` and `actions/checkout` with `persist-credentials: false`; it may
+> not print, export, persist, inspect, or pass that credential to application or test code. GitHub
+> Secrets, OIDC, AWS/RDS, `.env`, database connections, migrations, Docker databases, deployment
+> commands, workflow dispatch, and external runtime calls remain prohibited. The default PR test
+> command may run only the isolated static/unit analytics path and may not invoke `npm test`,
+> dotenv, a database-integration test, or environment-dependent configuration.
 
 ## 1. Naming and scope
 
@@ -570,3 +580,4 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | v1.0 | 2026-11-13 | Initial controlling completion plan. Locks Arena 1/Arena 2/local-terminal roles; records clean GitHub-main baselines; replaces Metabase with governed Platform/API analytics; locks Mantle-only text Tutor and no-voice-TTS scope; applies FDE client-side Pyodide/browser-TypeScript posture; sequences Platform/API/Tutor/Infra before frontend, learner pilot, and later Supabase retirement. |
 | v1.0 / A1 | 2026-11-13 | Founder amendment: records the prepared `quintuple_academy_tts_batch/` voice manifest, external audio-generation handoff, V0–V6 pre-generated voice-over delivery track, private S3/API/edge delivery boundary, frontend playback acceptance, and pilot/production-live evidence requirements. Updates P2 from `PACKET_APPROVED` to `BLOCKED` pending safe read-only active-RDS catalog and migration-ledger verification; records `academy-api` as the RDS runtime owner and Platform migration-chain consumer. |
 | v1.0 / A2 | 2026-11-13 | Founder approval: preserves the read-only live-Aurora catalog and migration-ledger audit as a mandatory pre-production-migration, deployment, and live-compatibility gate, while authorizing bounded source-only Arena 2 implementation and local tests within the current gate. Prohibits AWS/RDS access or changes, migration execution, deployment, secret access, and live-compatibility claims by Arena 2 until the audit evidence is recorded. |
+| v1.0 / A3 | 2026-11-13 | Founder approval: narrowly permits GitHub Actions' ephemeral read-only checkout credential for G1/P3-E1 Platform PR CI only, with `permissions: contents: read` and `persist-credentials: false`. Keeps GitHub Secrets, OIDC, `.env`, environment/runtime calls, database access/migrations, AWS/RDS, deployment, and non-static test paths prohibited. |
