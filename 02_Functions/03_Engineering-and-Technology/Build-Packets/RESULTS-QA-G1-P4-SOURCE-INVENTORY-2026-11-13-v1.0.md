@@ -95,10 +95,10 @@ its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently reti
 not copied here, and it cannot establish a mapping. The first dollar-quote-aware S3g run stopped
 safely at `CHAPTER_LITERAL_CARDINALITY` without printing mappings or source content: a broad
 chapter-pattern scan cannot establish the canonical JSON field. Its JSON-field revision then stopped
-at `FDE_DOCUMENT_COUNT`, because the `$FDEF$` delimiter is not a sufficient document classifier.
-The active S3g correction retains the pinned-object/masking boundary and classifies only
-masked dollar-quoted JSON objects whose top-level `kind` is `fde-chapter`, then reads their
-top-level `chapter_id` field.
+at `FDE_DOCUMENT_COUNT`, because it added an unnecessary `kind` classifier. The active S3g
+correction retains the pinned-object/masking boundary and identifies only masked dollar-quoted JSON
+objects with a valid top-level FDE `chapter_id`; it does not use a delimiter label, `kind`, or
+incidental content. Its emitted revision marker is `TOP_LEVEL_CHAPTER_V3`.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
