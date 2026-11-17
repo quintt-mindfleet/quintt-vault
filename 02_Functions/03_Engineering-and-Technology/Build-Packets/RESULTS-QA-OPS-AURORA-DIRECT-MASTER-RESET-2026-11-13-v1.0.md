@@ -72,15 +72,27 @@ instance report `Available`. The Founder entered the Founder-held candidate at t
 prompt and reached an authenticated PostgreSQL prompt over TLS. No SQL was issued. This proves the
 replacement master password is active. No old password was needed, retrieved, or exposed.
 
-API/Tutor convergence is now the required next action. It must use the same Founder-held candidate
-at a private no-echo prompt and must not retrieve or display an old/new configuration value.
+API/Tutor convergence was then attempted using a blind helper and returned:
+
+```text
+AURORA_ROTATION_SERVICE_STOP
+```
+
+The helper used one aggregate stop marker, so its stage is not established: it may have stopped
+before configuration replacement, after replacement but before a service restart, or after one
+service restart. No configuration value or password was returned. Do not rerun it, re-enter the
+candidate, inspect environment/configuration values, or reset Aurora again.
+
+The sole permitted next action is a no-password, no-value runtime proof: container health state
+plus a suppressed in-container `SELECT 1` against each already-running service configuration. It
+will establish only component/aggregate connectivity markers before a repair decision.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: AUTHORIZED / NOT STARTED
+API_TUTOR_CONVERGENCE: STOPPED / RUNTIME STATE UNMEASURED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

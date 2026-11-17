@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: master-password-proven-pending-api-tutor-convergence
+status: service-convergence-stop-pending-runtime-proof
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -106,9 +106,17 @@ The console success notice establishes that the modification request was accepte
 password is active. The Founder then confirmed in the AWS RDS Console that both `academy-prod` and
 its writer instance report `Available`. The Founder entered the Founder-held candidate at the
 private `psql` prompt and reached an authenticated PostgreSQL prompt over TLS. No SQL was issued.
-This proves the replacement master password is active. API/Tutor convergence is now the required
-next stage; it must use the same Founder-held candidate without retrieving or displaying either
-old or new password.
+This proves the replacement master password is active. API/Tutor convergence was then attempted
+with a blind helper, which returned `AURORA_ROTATION_SERVICE_STOP`. That aggregate marker does not
+establish whether it stopped before configuration replacement, after replacement but before either
+restart, after the API restart, or after the Tutor restart. Do not rerun the helper, enter the
+candidate again, inspect configuration values, or perform an additional password reset.
+
+The sole permitted immediate response is a no-password, no-value runtime proof: it may inspect
+container health state and execute only a suppressed in-container `SELECT 1` using each service's
+already-running configuration. It returns component and aggregate markers only. Its purpose is to
+establish whether either current runtime can connect with the active master password before any
+repair decision.
 
 ## 5. Gate boundary
 
@@ -132,3 +140,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Founder reported direct AWS RDS Console modification success. Await cluster `Available` status, then perform one private candidate-login proof before API/Tutor convergence. |
 | v1.0 | 2026-11-13 | Founder confirmed both cluster and writer `Available` in RDS Console. A private candidate-login proof is now active; no API/Tutor convergence has occurred. |
 | v1.0 | 2026-11-13 | Founder reached an authenticated TLS `psql` prompt using the Founder-held candidate. Master reset is proven active; API/Tutor convergence is authorized and pending. |
+| v1.0 | 2026-11-13 | Blind API/Tutor helper returned `AURORA_ROTATION_SERVICE_STOP`. No helper retry is authorized; a no-password, no-value runtime proof must establish service state before a repair decision. |
