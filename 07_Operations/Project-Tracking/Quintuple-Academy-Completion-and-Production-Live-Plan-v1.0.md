@@ -411,9 +411,9 @@ Platform implementation passed 9/9 isolated Node assertions and is pushed at `9b
 [#22](https://github.com/quintt-ai/academy-platform/pull/22), so its isolated review PR targets
 `feat/p3-audited-analytics-contract`, not `main`: stacked Platform PR
 [#25](https://github.com/quintt-ai/academy-platform/pull/25) is open, conflict-free, and shows one
-commit/three changed files with 686 additions but zero displayed checks. Normal source review is
-pending; no CI result is claimed. Supabase is to be decommissioned; database, compute, identity, and supporting
-infrastructure must be AWS-only. Empty target S3
+commit/three changed files with 686 additions but zero displayed checks. Founder-reported human source
+review is complete with no concerns; no CI result is claimed and the PR remains unmerged. Supabase is
+to be decommissioned; database, compute, identity, and supporting infrastructure must be AWS-only. Empty target S3
 avatar/certificate buckets have been reported in `ap-south-1`, with security/versioning/encryption
 verification pending. PR #21 remains open and unmerged; no migration/decommission action is
 authorized. See

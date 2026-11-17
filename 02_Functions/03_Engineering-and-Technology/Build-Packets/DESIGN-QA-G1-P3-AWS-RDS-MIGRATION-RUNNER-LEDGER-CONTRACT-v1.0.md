@@ -1,7 +1,7 @@
 ---
 title: "DESIGN-QA-G1/P3 — proposed AWS RDS migration runner and ledger contract"
 type: design-contract
-status: source-only-implemented-review-branch-pushed
+status: source-only-implemented-human-review-complete-stacked-pr-open
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -9,7 +9,7 @@ work_item: P3
 owner: Founder / Academy Platform Engineering
 review_owner: Arena 1
 classification: internal
-scope: Proposed source contract only; no implementation, infrastructure, database, or migration execution
+scope: Accepted target contract and bounded source-only implementation; no infrastructure, database, or migration execution
 related:
   - "[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]"
   - "[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]"
@@ -233,8 +233,19 @@ two commits ahead and five behind, so it must **not** open directly to `main`. I
 review path is a stacked PR with base `feat/p3-audited-analytics-contract`; this isolates `9bdb1c6` and its three runner files. Stacked
 Platform PR [#25](https://github.com/quintt-ai/academy-platform/pull/25) is open, conflict-free, and
 shows one commit/three changed files with 686 additions and **zero displayed checks**. No automatic
-CI result is claimed; normal source review is pending. It must not merge independently of its parent
-PR #22.
+CI result is claimed; human source review is complete with no concerns. It must not merge
+independently of its parent PR #22.
+
+### 10.1 Human source-review receipt
+
+The Founder reported: **“P3 AWS RDS runner source review complete — no concerns.”** The review is
+recorded against PR #25's isolated three-file diff and the accepted contract requirements: empty
+versioned manifest, injected-adapter-only runner, prohibited source rejection, lock/preflight/bootstrap/
+transaction/journal/release sequence, and deterministic non-service test coverage.
+
+This is a human source-review result only. PR #25 still has zero displayed automatic checks and is
+open/unmerged; the result does not establish CI passage, merge authorization, RDS connectivity,
+migration execution, deployment, or P3/G1 acceptance.
 
 The permitted source proof passed all nine assertions:
 

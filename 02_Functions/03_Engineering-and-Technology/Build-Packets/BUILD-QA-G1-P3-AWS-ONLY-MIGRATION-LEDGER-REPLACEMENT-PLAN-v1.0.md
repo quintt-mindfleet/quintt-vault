@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1/P3 — AWS-only migration-ledger replacement plan"
 type: build-plan
-status: w1-source-only-implemented-review-branch-pushed
+status: w1-source-only-implemented-human-review-complete-stacked-pr-open
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -33,9 +33,10 @@ established that this is migration-source-only and is not called by API runtime 
 CI ledger fixture is technically possible, but the Founder selected AWS-only replacement planning
 rather than a further compatibility-fixture extension.
 
-**Current rule:** Do not add the ledger fixture, do not alter Platform migrations, do not merge API
-PR #21, and do not treat CI failure as a bypass while this AWS-only replacement plan is awaiting its
-separate implementation authorization.
+**Current rule:** Do not add the ledger fixture, do not alter legacy Platform migrations, do not
+merge API PR #21, and do not treat CI failure as a bypass. The bounded W1 source-only runner is now
+implemented and human-reviewed; that result does not authorize its merge, target-migration additions,
+or any infrastructure/database action.
 
 ## 2. Proven source facts
 
@@ -117,14 +118,17 @@ execution is unresolved. No source evidence establishes target ledger schema/typ
 transaction granularity, locking, retro-version behavior, historical RDS reconciliation, AWS execution
 identity, or target dry-run/audit semantics. These are W1 design decisions, not implementation facts.
 
-No source edit, test, migration, cloud/database action, or configuration/secret inspection occurred.
+The W1 discovery itself made no source edit, test, migration, cloud/database action, or
+configuration/secret inspection.
 
 The Founder accepted the recommended W1 design contract:
 `[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`. It locks Platform-owned AWS
 migration assets/runner, an application-owned `platform_migrations` ledger, raw-byte SHA-256 manifest
 integrity, an advisory-lock/transaction-normalized apply model, plan/apply separation, and forward-only
-correction with RDS snapshot/PITR recovery. A separate bounded source-implementation packet remains
-required before any source implementation.
+correction with RDS snapshot/PITR recovery. Its separately authorized bounded source-only implementation
+is committed at `9bdb1c6` and stacked Platform PR [#25](https://github.com/quintt-ai/academy-platform/pull/25)
+is open. Isolated Node proof passed 9/9 and the Founder reported human source review complete with no
+concerns. PR #25 has zero displayed automatic checks and remains open/unmerged.
 
 ### W2 — Existing migration-chain transition
 
@@ -189,7 +193,7 @@ Supabase retention mechanism.
 
 This plan does not authorize:
 
-- changes to Academy Platform or Academy API source;
+- any further changes to Academy Platform or Academy API source beyond the already reviewed bounded W1 runner diff;
 - a database migration, RDS change, data export/import, or database access;
 - AWS bucket policy/IAM/Cognito/RDS configuration or cloud access;
 - object upload, learner-data access, certificate issuance, or credential claims;
@@ -197,7 +201,8 @@ This plan does not authorize:
 
 ## 7. Next authorization gate
 
-The bounded source implementation is committed and pushed for normal review at Platform
-`9bdb1c6` on `feat/aws-rds-migration-runner-contract`. The next gate is ordinary PR creation,
-automatic CI, and source review. No RDS/AWS/S3/Cognito action, migration execution, deployment, or
-merge is authorized by the source-only result.
+The bounded source implementation is committed at Platform `9bdb1c6` on
+`feat/aws-rds-migration-runner-contract`, is open as stacked PR #25, and has completed human source
+review with no concerns. PR #25 has zero displayed automatic checks. It must remain unmerged absent
+a separate authorization and resolution of its parent-PR/P3 gates. No RDS/AWS/S3/Cognito action,
+migration execution, deployment, CI bypass, or merge is authorized by the source-only/review result.
