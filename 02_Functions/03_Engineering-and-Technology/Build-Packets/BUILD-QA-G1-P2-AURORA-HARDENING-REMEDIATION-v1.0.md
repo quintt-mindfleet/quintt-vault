@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: source-correction-reviewed-platform-commit-ready
+status: platform-source-commit-pass-remote-push-ready
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -668,15 +668,72 @@ against Aurora, or run a migration. Return only the marker and safe Git summary.
 the new commit ID and summary. A later source-only push and a disposable-environment syntax test
 remain separately gated; this commit does not authorize another live migration attempt.
 
-The incomplete draft above is intentionally not executable. It is replaced by the validated exact
-commit command in the next revision of this packet; do not use or reconstruct it.
+### R1.8 outcome and R1.9 source-only remote publication (authorized, no production access)
+
+The Founder reported `P2_REMEDIATION_PLATFORM_SOURCE_COMMIT_PASS`. The reviewed correction is now
+committed locally as Platform `main` commit `33794c9f3984236b8e6b2ce75f5634ac81bfd44f`, with the
+expected two files, `3 insertions(+), 3 deletions(-)`, a clean post-commit checkout, and the reviewed
+forward/rollback hashes retained. No database connection, test, deployment, or live migration was
+performed.
+
+Publish that one local source commit to the existing Platform `main` remote, then read the remote
+head back. This is a Git source-control operation only; it does not dispatch a workflow or deploy.
+
+**Machine / terminal:** Founder Mac, same clean `academy-platform` terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+expected_commit='33794c9f3984236b8e6b2ce75f5634ac81bfd44f'
+expected_parent='d94db1163126ba3264be053defe405b1e4b72519'
+forward='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+rollback='supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql'
+expected_forward_sha='b6105173f1f12f691b0d81aea4cafd399b962722067cb739f2a4792d3e10b8ae'
+expected_rollback_sha='5bf9976c03e5c5712b099645bee4054c0e6956738d2ad815bd036fd3770e75a7'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$expected_commit" ] \
+  && [ "$(git rev-parse HEAD^ 2>/dev/null)" = "$expected_parent" ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ] \
+  && [ "$(shasum -a 256 "$forward" | awk '{print $1}')" = "$expected_forward_sha" ] \
+  && [ "$(shasum -a 256 "$rollback" | awk '{print $1}')" = "$expected_rollback_sha" ]; then
+  git push origin main
+  push_rc=$?
+else
+  push_rc=1
+fi
+
+if [ "$push_rc" -eq 0 ]; then
+  remote_main="$(git ls-remote origin refs/heads/main | awk '{print $1}')"
+else
+  remote_main=''
+fi
+
+if [ "$remote_main" = "$expected_commit" ]; then
+  printf '%s\n' 'P2_REMEDIATION_PLATFORM_SOURCE_PUSH_PASS'
+else
+  printf '%s\n' 'P2_REMEDIATION_PLATFORM_SOURCE_PUSH_STOP'
+fi
+
+unset expected_commit expected_parent forward rollback expected_forward_sha expected_rollback_sha push_rc remote_main
+```
+
+**Expected:** a normal Git push followed by:
+
+```text
+P2_REMEDIATION_PLATFORM_SOURCE_PUSH_PASS
+```
+
+**Stop:** on `P2_REMEDIATION_PLATFORM_SOURCE_PUSH_STOP`, do not force-push, rebase, amend, run a
+workflow, access Aurora, or run a migration. Return the safe Git push result and marker. On `PASS`,
+the next work is a disposable, non-Aurora source validation plan; publication does not authorize a
+new live migration attempt.
 
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: THREE-LINE PLATFORM SOURCE CORRECTION REVIEWED / SOURCE COMMIT NEXT
+P2_REMEDIATION: PLATFORM SOURCE COMMIT PASS / SOURCE-ONLY REMOTE PUSH NEXT
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -696,3 +753,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.5 identified both failing forward `md5` expressions (lines 131/400): unparenthesized JSON key removal causes PostgreSQL's integer-cast error. The explicit JSONB-minus-text correction is defined; R1.6 sweeps forward/rollback/test artifacts before any source change. |
 | v1.0 | 2026-11-13 | R1.6 confirmed exactly three affected expressions: forward lines 131/400 and rollback line 117; no test instance. R1.7's three-line local source correction was fixture-validated and renders an exact diff plus new hashes for review, without database access or commit. |
 | v1.0 | 2026-11-13 | R1.7 review passes: only the exact three lines changed and new forward/rollback SHA-256 values are recorded. R1.8's source-only Platform commit command was fixture-validated; it preflights the exact two-path diff, hashes, base, and clean post-commit state. |
+| v1.0 | 2026-11-13 | R1.8 passed: Platform `main` local commit `33794c9f3984236b8e6b2ce75f5634ac81bfd44f` contains only the reviewed correction and is clean. R1.9's source-only remote-push/readback command was fixture-validated; no database, workflow, deployment, or migration action is included. |
