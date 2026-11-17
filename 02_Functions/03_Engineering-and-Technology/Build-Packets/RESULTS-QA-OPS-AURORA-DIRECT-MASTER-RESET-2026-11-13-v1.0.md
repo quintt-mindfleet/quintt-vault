@@ -96,17 +96,33 @@ candidate, whether either container image reference matches the helper's limited
 whether both runtime health checks failed independently. No resource was changed and no secret
 value was returned.
 
-The sole permitted next action is a value-free convergence diagnostic. It may check only database
-URL **shape**, service-container cardinality, compose-image reference **shape**, and container
-health; it cannot prompt for a password, read/display a value, query the database, restart a
-service, or make a change.
+The permitted value-free convergence diagnostic returned:
+
+```text
+AURORA_DIAG_API_ENV_SHAPE_STOP
+AURORA_DIAG_API_CONTAINER_PASS
+AURORA_DIAG_API_IMAGE_SHAPE_PASS
+AURORA_DIAG_API_HEALTH_PASS
+AURORA_DIAG_TUTOR_ENV_SHAPE_PASS
+AURORA_DIAG_TUTOR_CONTAINER_PASS
+AURORA_DIAG_TUTOR_IMAGE_SHAPE_PASS
+AURORA_DIAG_TUTOR_HEALTH_PASS
+AURORA_DIAG_CONVERGENCE_STOP
+```
+
+It establishes that the API's expected database-URL shape is not confirmed, while both services
+have one container, an expected image shape, and healthy containers. It does not reveal any
+configuration value or establish database connectivity. The next and sole permitted diagnostic is
+a value-free API classification: `postgres://academy_admin`, `postgresql://academy_admin`, other
+non-disclosed form, absent, or ambiguous. It cannot print a variable name/value, prompt for a
+password, query the database, restart a service, or make a change.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: STOPPED / RUNTIME PROOF FAILED / VALUE-FREE DIAGNOSTIC PENDING
+API_TUTOR_CONVERGENCE: STOPPED / API ENV SHAPE UNCLASSIFIED / VALUE-FREE API CLASSIFICATION PENDING
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

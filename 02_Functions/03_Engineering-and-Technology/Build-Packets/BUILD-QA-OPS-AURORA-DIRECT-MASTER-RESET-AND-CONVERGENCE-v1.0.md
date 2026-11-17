@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: service-runtime-stop-pending-value-free-convergence-diagnostic
+status: api-env-shape-unclassified-pending-value-free-api-classification
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -118,11 +118,16 @@ already-running configuration. The Founder ran that proof; API, Tutor, and aggre
 returned `STOP`. It establishes neither the currently persisted configuration shape nor the image
 reference form that stopped the first helper.
 
-One follow-on, value-free convergence diagnostic is permitted before a repair decision. It may
-return only per-service markers for: one expected database-URL line shape, one running service
-container, a compose-image reference shape, and container health. It must not read/display any
-configuration value, prompt for a password, run a database query, restart a service, or modify a
-resource.
+The value-free convergence diagnostic returned: API environment shape `STOP`; API container,
+image-shape, and health `PASS`; Tutor environment shape, container, image-shape, and health all
+`PASS`; aggregate `STOP`. This does not identify or reveal the API configuration value. It confirms
+that the next question is limited to API's database-variable **classification**, not its value.
+
+One final value-free API classification is permitted before a repair decision. It may return only
+one marker describing whether exactly one `DATABASE_URL` uses the `postgres://academy_admin`,
+`postgresql://academy_admin`, another non-disclosed form, is absent, or is ambiguous. It must not
+print variable names/values, prompt for a password, query a database, restart a service, or modify
+a resource.
 
 ## 5. Gate boundary
 
@@ -148,3 +153,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Founder reached an authenticated TLS `psql` prompt using the Founder-held candidate. Master reset is proven active; API/Tutor convergence is authorized and pending. |
 | v1.0 | 2026-11-13 | Blind API/Tutor helper returned `AURORA_ROTATION_SERVICE_STOP`. No helper retry is authorized; a no-password, no-value runtime proof must establish service state before a repair decision. |
 | v1.0 | 2026-11-13 | API/Tutor/aggregate runtime proof markers returned `STOP`. A value-free convergence diagnostic is the only permitted next action before a repair decision. |
+| v1.0 | 2026-11-13 | Value-free diagnostic found API environment-shape `STOP`, while container/image/health and Tutor environment-shape markers passed. One value-free API form classification is pending. |
