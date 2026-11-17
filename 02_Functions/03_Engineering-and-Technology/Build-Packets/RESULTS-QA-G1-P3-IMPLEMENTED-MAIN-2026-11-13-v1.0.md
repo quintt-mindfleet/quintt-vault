@@ -127,10 +127,12 @@ non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](htt
 ## Next decision
 
 Do not deploy or begin a database migration. The Founder directed continued development through
-`[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`, a new static source-discovery lane that
-does not reopen logs/tests/runtime or authorize a source repair. Do not merge either PR. A future P3
-completion decision still requires successful source review/merge evidence for both deltas and must
-not claim a runtime, deployment, or production validation result.
+`[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`, a new static source-discovery lane.
+Its S1 filename capture passed at API head `b938bae`; S2 now reads only the named profile test,
+route-mount, route, repository, and utility contexts. It does not reopen logs/tests/runtime or
+authorize a source repair. Do not merge either PR. A future P3 completion decision still requires
+successful source review/merge evidence for both deltas and must not claim a runtime, deployment, or
+production validation result.
 
 ## Rollback posture
 

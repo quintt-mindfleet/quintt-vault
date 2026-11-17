@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — API profile-names CI root-cause"
 type: build-packet
-status: source-discovery-authorized
+status: source-files-captured-context-discovery-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -77,6 +77,49 @@ fi
 dirty, or the stop marker appears. Do not switch branches, edit source, run a test, inspect config,
 read a log, or access any database/cloud/service.
 
+### S1 outcome and S2 — narrow test/implementation context (authorized, no mutation)
+
+S1 returned its expected capture marker at the P3 API branch head. The discovered candidate set is
+bounded enough to exclude configuration, enrollment, certificate, viva, and unrelated test helpers
+from the next read. The relevant test/implementation path for S2 is limited to:
+
+- `tests/profile-names.test.ts`;
+- `src/app.ts` only for route mounting context;
+- `src/routes/profile.ts`;
+- `src/repositories/ProfileRepository.ts`; and
+- `src/utils/profileNames.ts`.
+
+S2 reads selected tracked source text only. It does not run Node/npm, execute a test, import the app,
+read `src/config/env.ts` or any other configuration, access a log, or mutate source.
+
+**Machine / terminal:** Founder Mac, same clean Academy API source terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  sed -n '1,320p' tests/profile-names.test.ts
+
+  git grep -n -i -C 5 -E 'PROFILE_NAME_REQUIRED|PROFILE_REQUIRED|profile.*name|/v1/profile|display.?name|first.?name|last.?name|validate|c\.json' -- \
+    src/app.ts \
+    src/routes/profile.ts \
+    src/repositories/ProfileRepository.ts \
+    src/utils/profileNames.ts 2>/dev/null | sed -n '1,620p'
+
+  printf '%s\n' 'P3_API_PROFILE_NAMES_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_API_PROFILE_NAMES_CONTEXT_STOP'
+fi
+```
+
+**Expected:** test text plus route/repository/utility contexts followed by
+`P3_API_PROFILE_NAMES_CONTEXT_CAPTURED`.
+
+**Stop:** on the stop marker, or if the displayed test imports a database client, app/configuration,
+or a network helper as its only practical execution path. Do not run a test or inspect any wider
+source/configuration/log/runtime target; return the displayed source context for Arena classification.
+
 ## 4. Required later proof, not yet authorized
 
 A future bounded repair must prove using a safe isolated static/unit command—not the global CI suite—that:
@@ -90,7 +133,7 @@ A future bounded repair must prove using a safe isolated static/unit command—n
 ## 5. Current disposition
 
 ```text
-P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: SOURCE DISCOVERY AUTHORIZED
+P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: SOURCE FILES CAPTURED / CONTEXT DISCOVERY ACTIVE
 P3_API_SOURCE_CHANGE: PR #20 UNSTABLE — NO MERGE
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CLEAN — NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
@@ -102,3 +145,4 @@ G1: BLOCKED — P3, P4, P5
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder-directed bounded, source-only discovery after P3 API PR CI reported unannotated profile-name failures. No test, log, configuration, cloud, database, migration, deployment, or source edit is authorized in S1. |
+| v1.0 | 2026-11-13 | S1 captured the expected profile-name candidate filenames at P3 API head `b938bae`. S2 restricts reading to the named profile test, route, repository, utility, and route-mount source contexts; it does not inspect `src/config/env.ts`, execute a test, or mutate source. |
