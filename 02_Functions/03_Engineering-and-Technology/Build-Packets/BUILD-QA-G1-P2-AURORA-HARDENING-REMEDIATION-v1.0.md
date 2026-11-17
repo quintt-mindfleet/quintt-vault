@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: corrected-atomic-aurora-executor-ready-for-founder-mutation
+status: corrected-aurora-apply-pass-post-apply-read-only-audit-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -1005,13 +1005,40 @@ P2_REMEDIATION_CORRECTED_APPLY_PASS
 credential, or inspect data. Return only the marker/error class. On `PASS`, the next automatic step
 is the defined transaction-read-only post-apply catalog/ledger audit; no new approval is required.
 
+### R3b outcome and R4 post-apply catalog/ledger audit (automatic, transaction-read-only)
+
+The Founder reported `P2_REMEDIATION_CORRECTED_APPLY_PASS`. PostgreSQL output proves one successful
+transaction: the exact source preconditions passed; 36 FDE activities were updated; the new column,
+constraint, partial unique index, enforcement function, revoked direct function execute privilege,
+and trigger were created; one ledger row was inserted; and the transaction committed. No error,
+rollback, deployment, secret exposure, learner-data display, or post-commit rollback action occurred.
+
+R4 now records independent catalog/ledger evidence without reading learner/application rows or
+function body text. It runs entirely inside a transaction explicitly declared read-only and rolls
+back.
+
+**Machine / terminal:** Founder Mac, existing authenticated `academy_production=>` `psql` terminal.
+
+```sql
+BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, current_setting('transaction_read_only') AS transaction_read_only; SELECT version, name, (created_by IS NULL) AS created_by_is_null, (statements IS NULL) AS statements_is_null, (idempotency_key IS NULL) AS idempotency_key_is_null, (rollback IS NULL) AS rollback_is_null FROM supabase_migrations.schema_migrations WHERE version = '20261116000000'; SELECT p.oid::regprocedure AS function_identity, p.pronargs AS argument_count, p.prosecdef AS security_definer, l.lanname AS language, p.provolatile AS volatility, p.proconfig AS function_config, NOT EXISTS (SELECT 1 FROM aclexplode(coalesce(p.proacl, acldefault('f', p.proowner))) AS a WHERE a.grantee = 0 AND a.privilege_type = 'EXECUTE') AS public_execute_revoked FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace JOIN pg_language l ON l.oid = p.prolang WHERE n.nspname = 'public' AND p.proname = 'activity_submissions_fde_enforce' AND p.pronargs = 0; SELECT column_name, data_type, is_nullable FROM information_schema.columns WHERE table_schema = 'public' AND table_name = 'activity_submissions' AND column_name = 'activity_id'; SELECT conname AS constraint_name, contype AS constraint_type FROM pg_constraint WHERE conrelid = 'public.activity_submissions'::regclass AND conname = 'activity_submissions_activity_id_key_check'; SELECT indexname AS index_name, indexdef FROM pg_indexes WHERE schemaname = 'public' AND tablename = 'activity_submissions' AND indexname = 'activity_submissions_activity_id_uq'; SELECT tgname AS trigger_name, tgenabled AS trigger_enabled, pg_get_triggerdef(oid) AS trigger_definition FROM pg_trigger WHERE tgrelid = 'public.activity_submissions'::regclass AND tgname = 'activity_submissions_fde_enforce_trg' AND NOT tgisinternal; ROLLBACK;
+```
+
+**Expected:** `academy_production`/`on`; one `20261116000000` ledger record named
+`harden_fde_activity_evidence` with nullable ancillary fields; zero-argument `plpgsql`
+`SECURITY DEFINER` FDE function with public execute revoked; `activity_id` column; named check
+constraint; named partial unique index; enabled FDE enforcement trigger; then `ROLLBACK`.
+
+**Stop:** if any expected row/attribute is absent, extra, or inconsistent, do not use guarded
+rollback, retry, run raw SQL, deploy, or change a credential. Return the catalog-only result. On
+complete expected evidence, P2 production evidence and G1 can be evaluated from the recorded result.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
-P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: SOURCE/PARSER VALIDATION PASS / CORRECTED ATOMIC AURORA MUTATION READY
-P2_PRODUCTION_EVIDENCE: BLOCKED
+P2_LIVE_HARDENING: CORRECTED ATOMIC APPLY PASS — POST-APPLY CATALOG/LEDGER AUDIT ACTIVE
+P2_REMEDIATION: SOURCE/PARSER VALIDATION PASS / R3B COMMITTED SUCCESSFULLY
+P2_PRODUCTION_EVIDENCE: PENDING R4 READ-ONLY CATALOG/LEDGER EVIDENCE
 G1: BLOCKED
 ```
 
@@ -1034,3 +1061,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.9 Git output reports `d94db11..33794c9 main -> main`, but its remote-head comparison returned `STOP`. R1.9a reads and displays local/remote full refs only; no retry or source/database mutation is permitted. |
 | v1.0 | 2026-11-13 | R1.9a verified local and remote `main` at `33794c9`; an additional historical remote ref caused the earlier non-unique selector result. R1.10 is a statically validated, local-only disposable PostgreSQL parser/semantics probe, conditional on a pre-existing Docker `postgres:17` image; it never pulls an image or accesses any production-like target. |
 | v1.0 | 2026-11-13 | R1.10 passed its disposable PostgreSQL parser/semantics probe. The source publication, hashes, parser validation, live rollback proof, and ledger preflight support the new corrected atomic executor. Its generator was unit-validated for both ready and hash-stop paths; R3b is the next Founder production mutation decision. |
+| v1.0 | 2026-11-13 | R3b passed and committed the corrected source migration atomically: 36 FDE activities updated; target schema/function/trigger artifacts and one migration ledger row created. R4 is the automatic transaction-read-only catalog/ledger audit; P2/G1 remain pending its independent evidence. |
