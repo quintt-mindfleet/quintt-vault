@@ -63,15 +63,19 @@ PostgreSQL rejected the password entered at its prompt. No value was returned to
 does not establish which password was entered. It does establish that the candidate is not proven
 active and that API/Tutor convergence must not begin.
 
-An old/current password is not needed for an Aurora master-password reset. Any later reset retry
-must be explicitly reauthorized and use a fresh, directly operated control-plane method; it must
-use only the Founder-held candidate and must not retrieve, ask for, or expose an old password.
+An old/current password is not needed for an Aurora master-password reset. The Founder then used
+the AWS RDS Console directly and reported that `academy-prod` was successfully modified. This means
+the console accepted a modification request; it does not by itself prove the new password is active.
+
+No `psql` candidate entry or API/Tutor convergence may occur until the console reports the cluster
+as `Available` again. At that point, the next required evidence is one private no-row `psql` login
+proof using the Founder-held candidate. No old password is needed, retrieved, or exposed.
 
 ## 4. Gate disposition
 
 ```text
-AURORA_CLUSTER_LIFECYCLE: AVAILABLE
-AURORA_MASTER_RESET: UNCONFIRMED; entered password rejected by private login proof
+AURORA_CLUSTER_LIFECYCLE: CONSOLE MODIFICATION SUBMITTED; pending available status
+AURORA_MASTER_RESET: CONSOLE SUBMITTED; pending private candidate-login proof
 API_TUTOR_CONVERGENCE: PROHIBITED / NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED

@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: reset-unconfirmed-private-login-rejected
+status: console-master-reset-submitted-pending-availability
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -96,10 +96,16 @@ mid-operation, but reset acceptance remained unproven. The subsequent private `p
 prompt. The result does not reveal or establish which value was entered, and no old/current
 password must be supplied to reset an Aurora master credential.
 
-The candidate is not proven active. API/Tutor convergence remains prohibited. Under this packet's
-stop rule, no reset retry is authorized. The next possible reset attempt requires a fresh Founder
-decision and must use a distinct, directly operated control-plane method; it must again accept only
-the Founder-held candidate and must not ask for, retrieve, or expose an old password.
+The candidate was not proven active at that point, and API/Tutor convergence did not begin. The
+Founder then directly operated the AWS RDS Console and reported that `academy-prod` was successfully
+modified. The Founder retains sole knowledge of which password was entered. This Console operation
+is the new reset attempt authorized by the Founder's direct console action; no old password was
+requested or disclosed.
+
+The console success notice establishes that the modification request was accepted, not that the new
+password is active. Do not enter the candidate into `psql` or update API/Tutor until the console
+reports the cluster as `Available` again. After availability, a single private no-row `psql` login
+proof with the Founder-held candidate is required before API/Tutor convergence.
 
 ## 5. Gate boundary
 
@@ -120,3 +126,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Records the Stage 2A safe stop marker and permits only a password-free Aurora lifecycle-state reconciliation; reset acceptance remains unconfirmed. |
 | v1.0 | 2026-11-13 | Records `AURORA_MASTER_RESET_STATE_AVAILABLE`; permits one private no-row `psql` candidate-login proof before any API/Tutor convergence. |
 | v1.0 | 2026-11-13 | The private proof returned `AURORA_MASTER_PASSWORD_LOGIN_STOP`. Reset acceptance remains unconfirmed; no API/Tutor convergence is authorized, and a later reset requires fresh Founder authorization without an old-password request. |
+| v1.0 | 2026-11-13 | Founder reported direct AWS RDS Console modification success. Await cluster `Available` status, then perform one private candidate-login proof before API/Tutor convergence. |
