@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — API profile-names CI root-cause"
 type: build-packet
-status: validation-context-captured-schema-enrollment-type-discovery-active
+status: root-cause-source-established-repair-contract-ready
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -208,6 +208,62 @@ by `P3_API_PROFILE_NAMES_SCHEMA_ENROLLMENT_TYPE_CONTEXT_CAPTURED`.
 logs, access a database/cloud service, or edit source. Return only the displayed source context for
 Arena classification.
 
+### S4 outcome and S5 — bounded source repair/test contract (authorized)
+
+S4 returned `P3_API_PROFILE_NAMES_SCHEMA_ENROLLMENT_TYPE_CONTEXT_CAPTURED`. It establishes the
+complete source chain:
+
+1. `validateBody` consumes JSON, validates it, and stores only `validatedBody`;
+2. `AppEnv.Variables` declares `validatedBody` but no raw-body counterpart;
+3. the profile `PUT` route then reads JSON a second time before the profile-name branch; and
+4. the enrollment gate correctly distinguishes a missing profile (`PROFILE_REQUIRED`) from a present
+   but unnamed profile while the flag is enabled (`PROFILE_NAME_REQUIRED`).
+
+The double read explains the observed chain without a runtime claim: a profile write can fail before
+its name-gate response or upsert, leaving later enrollment to see no profile and return
+`PROFILE_REQUIRED`. The safe repair is to preserve the middleware's already-parsed raw object in the
+request context and consume that context value in both validated profile handlers, rather than read
+the body twice. The profile schema remains unchanged; it is already `.partial()` at the `PUT` route,
+and no database/schema/environment action is needed.
+
+OpenCode may now change only these tracked files:
+
+- `src/middlewares/validate.ts` — retain the raw parsed object as `rawBody` in request context in
+  addition to the existing `validatedBody`;
+- `src/types/env.ts` — add `rawBody?: Record<string, unknown>` as the corresponding optional,
+  non-secret context variable type;
+- `src/routes/profile.ts` — replace the repeated JSON reads in validated profile handlers with
+  `c.get('rawBody')` while preserving raw-field-presence semantics; and
+- new `tests/p3-profile-names-source-contract.test.mjs` — a Node built-in static source assertion
+  test reading only the preceding tracked source files plus `EnrollmentRepository.ts`.
+
+Do not alter `studentProfileSchema`, the name utility, `EnrollmentRepository`, database code,
+configuration/environment files, migrations, CI/workflow code, the P3 audit files, or any frontend.
+
+The new static source test must prove:
+
+1. `validateBody` parses the request body once, stores both the raw object and parsed
+   `validatedBody`, then calls `next()`;
+2. `AppEnv.Variables` types the optional raw-body context value without a secret/configuration value;
+3. validated `PUT /v1/profile` and `POST /v1/profile/onboarding` use the raw-body context value and
+   do not contain a second `await c.req.json()`;
+4. the profile name gate still returns `422` with `PROFILE_NAME_REQUIRED`; and
+5. `EnrollmentRepository` retains `PROFILE_REQUIRED` only for a missing profile and
+   `PROFILE_NAME_REQUIRED` for invalid name parts under the flag.
+
+After the source edit, run only:
+
+```zsh
+node --test tests/p3-profile-names-source-contract.test.mjs
+npm run lint
+npm run build
+```
+
+**Hard stop:** do not run `npm test`, the existing profile-name Vitest test, any integration/coupon
+test, Docker/container command, CI rerun, migration, cloud/database operation, or environment/config
+inspection. If the repair needs a file outside the four allowed changes, stop and return the proposed
+diff; do not widen scope.
+
 ## 4. Required later proof, not yet authorized
 
 A future bounded repair must prove using a safe isolated static/unit command—not the global CI suite—that:
@@ -221,7 +277,7 @@ A future bounded repair must prove using a safe isolated static/unit command—n
 ## 5. Current disposition
 
 ```text
-P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: VALIDATION CONTEXT CAPTURED / SCHEMA-ENROLLMENT-TYPE DISCOVERY ACTIVE
+P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: ROOT CAUSE SOURCE-ESTABLISHED / REPAIR TEST CONTRACT READY
 P3_API_SOURCE_CHANGE: PR #20 UNSTABLE — NO MERGE
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CLEAN — NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
@@ -236,3 +292,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S1 captured the expected profile-name candidate filenames at P3 API head `b938bae`. S2 restricts reading to the named profile test, route, repository, utility, and route-mount source contexts; it does not inspect `src/config/env.ts`, execute a test, or mutate source. |
 | v1.0 | 2026-11-13 | S2 captured the profile context and rejects `tests/profile-names.test.ts` as DB/app/env-dependent. It found the direct validation/schema dependency boundary—`validateBody(studentProfileSchema.partial())` plus raw body read—and authorizes only S3 source context for those dependencies. |
 | v1.0 | 2026-11-13 | S3 confirmed the direct double-read source candidate (`validateBody` JSON parse followed by profile route raw JSON parse) and displayed the profile-write `PROFILE_NAME_REQUIRED` response. S4 is limited to the direct profile schema, AppEnv variable type, and EnrollmentRepository name-gate contexts; no repair is yet authorized. |
+| v1.0 | 2026-11-13 | S4 established the complete source chain and authorizes a four-file non-frontend repair: retain `rawBody` in validated request context, type it, consume it in validated profile handlers, and add only a Node static source-contract test. Global/database tests and all runtime/configuration/cloud paths remain prohibited. |

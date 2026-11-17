@@ -130,9 +130,11 @@ Do not deploy or begin a database migration. The Founder directed continued deve
 `[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`, a new static source-discovery lane.
 Its S1 filename capture passed at API head `b938bae`; S2 captured the named profile test,
 route-mount, route, repository, and utility contexts. That test is DB/app/env-dependent and cannot
-run in this lane. S3 confirmed the direct JSON-body double-read candidate between validation
-middleware and the profile route; S4 now reads only the profile schema, AppEnv variable type, and
-enrollment name-gate contexts. It does not reopen logs/tests/runtime or authorize a source repair. Do not merge either PR. A future P3 completion decision still requires
+run in this lane. S3 confirmed the direct JSON-body double-read candidate between validation middleware and the profile
+route; S4 established the profile schema, AppEnv variable type, and enrollment name-gate contexts.
+The resulting four-file source repair/test contract is now authorized: persist typed `rawBody` in
+validated context and consume it in validated profile handlers, with a Node static source-contract
+test. It does not reopen global tests/logs/runtime. Do not merge either PR. A future P3 completion decision still requires
 successful source review/merge evidence for both deltas and must not claim a runtime, deployment, or
 production validation result.
 
