@@ -67,7 +67,7 @@ quote validation, learner-facing response exclusion, scoring behaviour, or SME a
 | Requirement | Current outcome | Owner / safe resolution |
 |---|---|---|
 | FDE-linked assessment content, keys, and source quotes | Absent from inspected committed item-bank source | Founder and named SME must approve source content; no content may be invented by Arena 2 |
-| Per-lesson coverage contract for all 36 lessons | Absent | Platform source-only manifest and static consistency validation may be implemented |
+| Per-lesson coverage contract for all 36 lessons | Absent | Dollar-quote-aware canonical lesson-ID mapping must be captured before any manifest/static test may be proposed |
 | Answer-key/learner-data response boundary | Not proven for FDE source | Future API contract and review; no API source was inspected in this task |
 | Applied schema/grants/ledger/live coverage | Unknown | Separately authorized production read-only audit only |
 | Minimum FDE assessment launch boundary | Not established by the inspected source | Founder decision required; current P4 plan rule remains every FDE lesson covered |
@@ -82,14 +82,25 @@ P4 is not complete. G1 remains blocked for production exit.
 
 ## Safe next source-only slice
 
-The next safe Platform-only implementation can create a machine-readable FDE lesson-universe
-manifest and static consistency test, without creating assessment items or content. It must:
+The sole next safe Platform action is S3g in
+`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`: a pinned-object parser that masks **all**
+PostgreSQL dollar-quoted literals before statement or tuple parsing and emits only 36
+`chapter_id` → explicit `lessons.id` UUID mappings and structural counts. It must stop without
+printing source content if any expected shape/cardinality fails.
 
-- use only the committed 36 chapter IDs and lesson UUIDs;
-- verify exactly 36 unique chapter/UUID pairs against the committed learner-content pack;
-- reject embedded questions, answer keys, quotes, scores, approvals, learner answers, or code;
-- read committed source as text only; and
-- use no database, service, migration, environment, or external connection.
+S3d stopped because its generic literal masker crossed FDE sentinels. S3e preserved the sentinels
+but its result is not evidence that the insert structure is absent, because it still treated
+semicolons within dollar-quoted learner-content literals as statement boundaries. S3f then breached
+its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently retired, its output is
+not copied here, and it cannot establish a mapping.
 
-This slice improves coverage control but does not close P4. It must not begin until the Founder
-approves the specific source-only scope, and no content/SME claim may accompany it.
+A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
+test result were outside the controlling gate. They are not P4 evidence and do not authorize an
+implementation. A metadata-only worktree diagnostic subsequently confirmed the pinned P4 worktree
+has no tracked or untracked entries and neither reported file is present, so no source cleanup
+mutation was needed. Only after S3g captures and structurally verifies all 36 mappings may a
+separate manifest/test proposal be considered.
+
+This bounded source capture does not create assessment items or content and does not close P4. It
+uses no database, service, migration, environment, external connection, cloud action, CI action,
+or runtime test.
