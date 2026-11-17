@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: uuid-proximity-capture-authorized
+status: uuid-field-role-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -457,6 +457,156 @@ an ID from a nearby UUID.
 stops, or non-identity content appears, stop there. Do not widen source output, fetch, pull, switch
 branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
 
+### S3c outcome and S3d — UUID field-role capture (authorized, no mutation)
+
+S3c returned its expected 72/36 pair shape. For every chapter, the second duplicate occurrence has a
+UUID at approximately offset `-131` and, except for the first lesson, the preceding chapter's UUID at
+approximately `-257`; the first occurrence also carries a further shared UUID across each three-lesson
+module. This is a consistent source structure, but character position is not semantic evidence. No
+candidate UUID is selected as a lesson identity yet.
+
+S3d masks all non-UUID SQL literals and every FDE JSON document, then derives only the enclosing
+`INSERT` target, the column carrying the JSON sentinel, and the source column name attached to each
+UUID literal in that same values tuple. It prints table/column names and UUID metadata only—never
+lesson text, activities, questions, answer-like content, scores, quotes, learner responses,
+configuration, or secrets. It does not execute Node/npm/tests, alter source, switch/fetch branches,
+or contact database/cloud/service.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
+the current P3 feature branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
+  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+import json
+import re
+import sys
+
+source = sys.stdin.read()
+raw_pattern = re.compile(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", re.DOTALL)
+blocks = list(raw_pattern.finditer(source))
+uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
+chapter_re = re.compile(r"^F[1-5]\\.[1-3]\\.[1-3]$")
+
+sanitized = raw_pattern.sub("<FDE_JSON>", source)
+string_re = re.compile(r"\x27(?:\x27\x27|[^\x27])*\x27")
+def mask_literal(match):
+    value = match.group(0)[1:-1].replace("\x27\x27", "\x27")
+    if uuid_re.fullmatch(value):
+        return f"<UUID:{value}>"
+    return "<LITERAL>"
+masked = string_re.sub(mask_literal, sanitized)
+markers = list(re.finditer(r"<FDE_JSON>", masked))
+
+def split_values(text):
+    values = []
+    depth = 0
+    start = 0
+    for index, char in enumerate(text):
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            depth -= 1
+        elif char == "," and depth == 0:
+            values.append(text[start:index].strip())
+            start = index + 1
+    values.append(text[start:].strip())
+    return values
+
+def tuple_for_marker(marker):
+    statement_start = masked.rfind(";", 0, marker.start()) + 1
+    statement_end = masked.find(";", marker.end())
+    if statement_end == -1:
+        return None
+    statement = masked[statement_start:statement_end]
+    header = re.search(r"INSERT\s+INTO\s+([A-Za-z0-9_.\"]+)\s*\((.*?)\)\s*VALUES\b", statement, re.IGNORECASE | re.DOTALL)
+    if not header:
+        return None
+    columns = [column.strip().strip("\"") for column in header.group(2).split(",")]
+    values_start = header.end()
+    depth = 0
+    tuple_start = None
+    local_marker = marker.start() - statement_start
+    for index in range(values_start, len(statement)):
+        char = statement[index]
+        if char == "(":
+            if depth == 0:
+                tuple_start = index
+            depth += 1
+        elif char == ")":
+            depth -= 1
+            if depth == 0 and tuple_start is not None:
+                if tuple_start <= local_marker <= index:
+                    fields = split_values(statement[tuple_start + 1:index])
+                    return header.group(1), columns, fields
+                tuple_start = None
+    return None
+
+groups = {}
+roles = []
+for index, block in enumerate(blocks):
+    document = json.loads(block.group(1))
+    chapter_id = document.get("chapter_id") or ""
+    mapped = tuple_for_marker(markers[index]) if index < len(markers) else None
+    if mapped is None:
+        roles.append((chapter_id, None))
+        continue
+    target, columns, fields = mapped
+    fde_indices = [field_index for field_index, field in enumerate(fields) if "<FDE_JSON>" in field]
+    uuid_fields = []
+    for field_index, field in enumerate(fields):
+        column = columns[field_index] if field_index < len(columns) else f"POSITION_{field_index + 1}"
+        for value in re.findall(r"<UUID:([0-9a-fA-F-]{36})>", field):
+            uuid_fields.append(f"{column}={value}")
+    fde_field = columns[fde_indices[0]] if len(fde_indices) == 1 and fde_indices[0] < len(columns) else "UNRESOLVED"
+    roles.append((chapter_id, (target, fde_field, uuid_fields)))
+    groups.setdefault(chapter_id, []).append((target, fde_field, uuid_fields))
+
+valid_chapters = all(chapter_re.fullmatch(chapter_id) for chapter_id, _ in roles)
+paired_shape = len(blocks) == 72 and len(groups) == 36 and all(len(entries) == 2 for entries in groups.values())
+resolved = paired_shape and all(role is not None for _, role in roles)
+if valid_chapters and resolved:
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_BEGIN")
+    print(f"CURRENT_BRANCH={sys.argv[1]}")
+    print(f"FDE_DOCUMENT_COUNT={len(blocks)}")
+    print(f"UNIQUE_CHAPTER_COUNT={len(groups)}")
+    for chapter_id in sorted(groups, key=lambda value: tuple(int(part[1:]) if index == 0 else int(part) for index, part in enumerate(value.split(".")))):
+        rendered = []
+        for ordinal, (target, fde_field, uuid_fields) in enumerate(groups[chapter_id], 1):
+            rendered.append("O{}=TARGET:{};FDE_FIELD:{};UUID_FIELDS:{}".format(
+                ordinal, target, fde_field, ",".join(uuid_fields) if uuid_fields else "NONE"
+            ))
+        print(f"{chapter_id}|" + "|".join(rendered))
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_CAPTURED")
+else:
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_STOP documents={} markers={} unique_chapters={} valid_chapters={} resolved={}".format(
+        len(blocks), len(markers), len(groups), valid_chapters, resolved
+    ))
+' "$current_branch"
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_UUID_FIELD_ROLE_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** 36 identity-only chapter rows with two `TARGET`, `FDE_FIELD`, and `UUID_FIELDS`
+structural mappings each, followed by `P4_FDE_MANIFEST_UUID_FIELD_ROLE_CAPTURED`. Only a source
+column named and structurally mapped to a UUID can later be treated as the canonical lesson ID.
+
+**Stop condition:** if the checkout is dirty, the migration object is absent, structural mapping
+stops, or output contains non-structural content, stop there. Do not widen source output, fetch,
+pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
+database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -475,7 +625,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: 36 CANONICAL DUPLICATE PAIRS / UUID PROXIMITY CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID PROXIMITY CAPTURED / UUID FIELD-ROLE CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -491,3 +641,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S2 passed: existing analytics contracts demonstrate an isolated Node built-in static-test style, while the package exposes only unrelated OpenAPI build/conformance scripts. P4 will not modify or run either. S3 emits only bounded identity metadata from the pinned FDE migration before any separate `contracts/fde/` manifest/test pair is specified. |
 | v1.0 | 2026-11-13 | S3 stopped correctly at 72 embedded FDE documents, so it emitted no identity rows and establishes no 36-pair manifest. S3b classifies only duplicate metadata and SHA-256 equality across the proposed 36 chapter pairs; it remains source-only and authorizes no manifest/test edit. |
 | v1.0 | 2026-11-13 | S3b passed: 72 documents form exactly 36 byte-identical, two-document `fde-chapter` pairs. The JSON supplies no lesson ID and each pair has three ambiguous preceding UUID candidates. S3c captures only their relative positions; it does not infer a lesson UUID or authorize a source edit. |
+| v1.0 | 2026-11-13 | S3c passed: the same per-chapter proximity pattern is present across the 36 canonical pairs, but it does not prove any UUID role. S3d emits only masked SQL table/column structure and UUID-to-column field mappings before any canonical lesson-ID rule or manifest edit is authorized. |
