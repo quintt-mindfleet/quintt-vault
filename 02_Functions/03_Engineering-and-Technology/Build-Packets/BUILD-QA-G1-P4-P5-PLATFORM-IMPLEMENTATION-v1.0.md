@@ -79,52 +79,83 @@ or implemented by analogy.
 **Machine / terminal:** Founder Mac, fresh non-production code terminal; not an AWS, RDS, `psql`,
 Docker, service, or secret/configuration terminal.
 
-**Checkout / directory:** clean dedicated Academy Platform worktree:
+**Source checkout to preserve:**
 
 ```zsh
-cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest'
+/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest
 ```
 
-**Purpose:** prove the ready Platform worktree is a clean approved-main successor and return only
-source-path names for the existing P4/P5 primitives. It reads no configuration values or source lines;
-it does not edit a file, run Node/npm, test, migration, service, database, cloud, or network command.
+**Dedicated implementation checkout created by this command:**
 
 ```zsh
+/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-p5-implementation
+```
+
+**Correction:** the ready source checkout is correctly on
+`feat/p4-fde-lesson-universe-manifest`, not `main`; it must remain untouched. Also, zsh reserves
+`status`, so this command uses `source_state` and `implementation_state` instead. It creates a
+separate detached worktree from the locally available `origin/main` only after proving the approved
+P4 merge baseline is an ancestor. It changes no tracked source file and makes no network request.
+
+**Purpose:** create the dedicated source checkout and return only source-path names for existing
+P4/P5 primitives. It reads no configuration values or source lines; it does not run Node/npm, a test,
+migration, service, database, cloud, or network command.
+
+```zsh
+source_root='/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest'
+implementation_root='/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-p5-implementation'
 baseline='0845f4167b9251c6e6143f7141e2032becc5572d'
-branch="$(git branch --show-current 2>/dev/null)"
-status="$(git status --porcelain 2>/dev/null)"
 
-if [ "$branch" = 'main' ] \
-  && [ -z "$status" ] \
+cd "$source_root" 2>/dev/null
+source_branch="$(git branch --show-current 2>/dev/null)"
+source_state="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$source_branch" ] \
+  && [ -z "$source_state" ] \
   && git cat-file -e "${baseline}^{commit}" 2>/dev/null \
-  && git merge-base --is-ancestor "$baseline" HEAD 2>/dev/null; then
-  printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_BEGIN'
-  printf 'BASELINE=%s\n' "$(git rev-parse HEAD)"
+  && git merge-base --is-ancestor "$baseline" origin/main 2>/dev/null \
+  && [ ! -e "$implementation_root" ]; then
+  if git worktree add --detach "$implementation_root" origin/main; then
+    cd "$implementation_root" 2>/dev/null
+    implementation_state="$(git status --porcelain 2>/dev/null)"
 
-  git grep -l -E \
-    'assessment_items|assessment_item_keys|mastery_state_cached|capstone_submissions|viva_records|assessor_assignments|ai_use_disclosure|certificates' \
-    -- . 2>/dev/null | sort | sed -n '1,240p'
+    if [ -z "$implementation_state" ] \
+      && git merge-base --is-ancestor "$baseline" HEAD 2>/dev/null; then
+      printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_BEGIN'
+      printf 'SOURCE_BRANCH_PRESERVED=%s\n' "$source_branch"
+      printf 'BASELINE=%s\n' "$(git rev-parse HEAD)"
 
-  git ls-files -- contracts tests supabase/migrations src app | \
-    grep -E '(^|/)(assessment|capstone|viva|rubric|certificate|completion|migration|contract|test)' | \
-    sort | sed -n '1,240p'
+      git grep -l -E \
+        'assessment_items|assessment_item_keys|mastery_state_cached|capstone_submissions|viva_records|assessor_assignments|ai_use_disclosure|certificates' \
+        -- . 2>/dev/null | sort | sed -n '1,240p'
 
-  printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED'
+      git ls-files -- contracts tests supabase/migrations src app | \
+        grep -E '(^|/)(assessment|capstone|viva|rubric|certificate|completion|migration|contract|test)' | \
+        sort | sed -n '1,240p'
+
+      printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED'
+    else
+      printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP'
+    fi
+  else
+    printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP'
+  fi
 else
   printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP'
 fi
 
-unset baseline branch status
+unset source_root implementation_root baseline source_branch source_state implementation_state
 ```
 
-**Expected result:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED`, the exact clean current
-Platform commit, and path names only. The capture becomes the direct input to P4 implementation;
-there is no further standalone inventory/governance lane.
+**Expected result:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED`, the preserved source-branch
+name, exact detached current Platform commit, and path names only. The capture becomes the direct
+input to P4 implementation; there is no further standalone inventory/governance lane.
 
-**Stop condition:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP`, a non-`main` branch, dirty
-worktree, missing baseline, or unexpected output. Return only the marker/current SHA/path names
-already printed. Do not switch/reset/pull a branch, edit source, run tests, inspect configuration,
-or contact an external service.
+**Stop condition:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP`, a dirty source checkout,
+missing baseline, missing/unsuitable local `origin/main`, pre-existing implementation directory, or
+unexpected output. Return only the marker/current SHA/path names already printed. Do not alter the
+preserved feature branch, delete/reset a worktree, pull/fetch, edit source, run tests, inspect
+configuration, or contact an external service.
 
 2. **P4 implementation first.** Make the smallest coherent source change that materialises the
    ratified FDE banks and validates FDE coverage/key isolation/progression contract. Keep content
