@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: uuid-field-role-capture-authorized
+status: marker-preserving-uuid-field-role-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -457,7 +457,7 @@ an ID from a nearby UUID.
 stops, or non-identity content appears, stop there. Do not widen source output, fetch, pull, switch
 branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
 
-### S3c outcome and S3d — UUID field-role capture (authorized, no mutation)
+### S3c outcome, S3d parser stop, and S3e — marker-preserving UUID field-role capture
 
 S3c returned its expected 72/36 pair shape. For every chapter, the second duplicate occurrence has a
 UUID at approximately offset `-131` and, except for the first lesson, the preceding chapter's UUID at
@@ -465,9 +465,16 @@ approximately `-257`; the first occurrence also carries a further shared UUID ac
 module. This is a consistent source structure, but character position is not semantic evidence. No
 candidate UUID is selected as a lesson identity yet.
 
-S3d masks all non-UUID SQL literals and every FDE JSON document, then derives only the enclosing
-`INSERT` target, the column carrying the JSON sentinel, and the source column name attached to each
-UUID literal in that same values tuple. It prints table/column names and UUID metadata only—never
+S3d correctly stopped with `documents=72 markers=20 unique_chapters=0 valid_chapters=True
+resolved=False`. Its generic SQL-literal masker crossed 52 JSON sentinel boundaries, so it did not
+produce any table/column role or select a UUID. No source content, test, mutation, branch change,
+database/cloud access, or configuration/environment read occurred. The parser stop is recorded as a
+command-design defect, not source evidence.
+
+S3e uses the same bounded structural parser but masks SQL literals **separately between** the 72
+already-inserted JSON sentinels. This preserves every sentinel marker before it derives only the
+enclosing `INSERT` target, the column carrying the JSON sentinel, and the source column name attached
+to each UUID literal in that values tuple. It prints table/column names and UUID metadata only—never
 lesson text, activities, questions, answer-like content, scores, quotes, learner responses,
 configuration, or secrets. It does not execute Node/npm/tests, alter source, switch/fetch branches,
 or contact database/cloud/service.
@@ -503,7 +510,10 @@ def mask_literal(match):
     if uuid_re.fullmatch(value):
         return f"<UUID:{value}>"
     return "<LITERAL>"
-masked = string_re.sub(mask_literal, sanitized)
+masked = "<FDE_JSON>".join(
+    string_re.sub(mask_literal, segment)
+    for segment in sanitized.split("<FDE_JSON>")
+)
 markers = list(re.finditer(r"<FDE_JSON>", masked))
 
 def split_values(text):
@@ -574,7 +584,7 @@ valid_chapters = all(chapter_re.fullmatch(chapter_id) for chapter_id, _ in roles
 paired_shape = len(blocks) == 72 and len(groups) == 36 and all(len(entries) == 2 for entries in groups.values())
 resolved = paired_shape and all(role is not None for _, role in roles)
 if valid_chapters and resolved:
-    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_BEGIN")
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_FIXED_BEGIN")
     print(f"CURRENT_BRANCH={sys.argv[1]}")
     print(f"FDE_DOCUMENT_COUNT={len(blocks)}")
     print(f"UNIQUE_CHAPTER_COUNT={len(groups)}")
@@ -585,22 +595,23 @@ if valid_chapters and resolved:
                 ordinal, target, fde_field, ",".join(uuid_fields) if uuid_fields else "NONE"
             ))
         print(f"{chapter_id}|" + "|".join(rendered))
-    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_CAPTURED")
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_FIXED_CAPTURED")
 else:
-    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_STOP documents={} markers={} unique_chapters={} valid_chapters={} resolved={}".format(
+    print("P4_FDE_MANIFEST_UUID_FIELD_ROLE_FIXED_STOP documents={} markers={} unique_chapters={} valid_chapters={} resolved={}".format(
         len(blocks), len(markers), len(groups), valid_chapters, resolved
     ))
 ' "$current_branch"
 else
-  printf '%s\n' 'P4_FDE_MANIFEST_UUID_FIELD_ROLE_STOP'
+  printf '%s\n' 'P4_FDE_MANIFEST_UUID_FIELD_ROLE_FIXED_STOP'
 fi
 
 unset baseline current_branch current_status
 ```
 
-**Expected result:** 36 identity-only chapter rows with two `TARGET`, `FDE_FIELD`, and `UUID_FIELDS`
-structural mappings each, followed by `P4_FDE_MANIFEST_UUID_FIELD_ROLE_CAPTURED`. Only a source
-column named and structurally mapped to a UUID can later be treated as the canonical lesson ID.
+**Expected result:** `markers=72` is preserved internally, followed by 36 identity-only chapter rows
+with two `TARGET`, `FDE_FIELD`, and `UUID_FIELDS` structural mappings each, then
+`P4_FDE_MANIFEST_UUID_FIELD_ROLE_FIXED_CAPTURED`. Only a source column named and structurally mapped
+to a UUID can later be treated as the canonical lesson ID.
 
 **Stop condition:** if the checkout is dirty, the migration object is absent, structural mapping
 stops, or output contains non-structural content, stop there. Do not widen source output, fetch,
@@ -625,7 +636,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID PROXIMITY CAPTURED / UUID FIELD-ROLE CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID FIELD-ROLE PARSER STOP / MARKER-PRESERVING CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -642,3 +653,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3 stopped correctly at 72 embedded FDE documents, so it emitted no identity rows and establishes no 36-pair manifest. S3b classifies only duplicate metadata and SHA-256 equality across the proposed 36 chapter pairs; it remains source-only and authorizes no manifest/test edit. |
 | v1.0 | 2026-11-13 | S3b passed: 72 documents form exactly 36 byte-identical, two-document `fde-chapter` pairs. The JSON supplies no lesson ID and each pair has three ambiguous preceding UUID candidates. S3c captures only their relative positions; it does not infer a lesson UUID or authorize a source edit. |
 | v1.0 | 2026-11-13 | S3c passed: the same per-chapter proximity pattern is present across the 36 canonical pairs, but it does not prove any UUID role. S3d emits only masked SQL table/column structure and UUID-to-column field mappings before any canonical lesson-ID rule or manifest edit is authorized. |
+| v1.0 | 2026-11-13 | S3d stopped safely before role output because its generic SQL literal masker crossed 52 FDE sentinels (`72` documents / `20` markers). S3e corrects only that parser boundary by masking each sentinel-delimited SQL segment separately; it does not reopen/widen source access or authorize an edit. |
