@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-prs-open-checks-review-pending
+status: source-change-api-ci-failed-platform-ci-pass-diagnostic-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -315,6 +315,19 @@ repository-scoped source PRs; no merge, deployment, migration, database, cloud, 
 occurred under this packet. Arena's GitHub context could not independently resolve the two private
 repository slugs, so PR check/review state remains Founder-visible evidence to capture next.
 
+### S5 outcome — API CI failure stop; Platform CI passed; diagnosis pending
+
+Founder-visible PR state is pinned to the expected source commits and branches:
+
+| Repository | PR / head | State | CI result | Review / merge posture |
+|---|---|---|---|---|
+| Academy API | #20 / `b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0` on `feat/p3-audited-analytics-actions` | `OPEN`, base `main` | `CI / build-and-test` completed **FAILURE** at GitHub run `44096612227`; merge state `UNSTABLE` | No review decision. **STOP** — do not merge or alter the PR until the failing step is diagnosed. |
+| Academy Platform | #22 / `683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea` on `feat/p3-audited-analytics-contract` | `OPEN`, base `main` | `Academy Platform CI / build-and-test` completed **SUCCESS** at GitHub run `44096766034`; merge state `CLEAN` | No review decision. Do not merge while linked API PR #20 is stopped. |
+
+The API failure cause is not inferred from the check conclusion. The next permitted action is a
+read-only, metadata-only job/step summary for run `44096612227`; do not retrieve raw logs, rerun a
+workflow, inspect configuration/secrets, or modify source until its failing step is identified.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -335,9 +348,9 @@ starts a database or contacts an environment.
 
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
-P3_PLATFORM_SOURCE_CHANGE: PR #22 OPEN — CHECKS AND REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 OPEN — CHECKS AND REVIEW PENDING
-P3_SOURCE_CHANGE: REVIEWED COMMITS / SOURCE PRS OPEN / CHECKS AND REVIEW PENDING
+P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
+P3_API_SOURCE_CHANGE: PR #20 CI FAILURE STOP — DIAGNOSTIC PENDING
+P3_SOURCE_CHANGE: API CI FAILURE STOP / PLATFORM CI PASS / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -352,3 +365,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Platform S3 working-tree review passed: exactly the seven action-filtered audit measures replaced the unbounded audit total; static test passed 5/5 and diff check was clean. It remains uncommitted. API S3 remained pending until its required Node source assertion was added. |
 | v1.0 | 2026-11-13 | API S3 working-tree review passed: four bounded Tutor actions, generic upstream audit-before-502/hard-stop behavior, and the three represented payment actions are source-tested; Node test passed 3/3, build passed, lint had zero errors and no new warnings, and diff check was clean. Both source deltas require normal reviewable source PRs; P3 remains not `PASS`. |
 | v1.0 | 2026-11-13 | The reviewed changes were committed on dedicated non-main source branches and source PRs opened: Academy API `b938bae` / PR #20 and Academy Platform `683c096` / PR #22. Founder-visible PR checks and review remain required. |
+| v1.0 | 2026-11-13 | PR-state capture confirmed expected heads/base branches. Platform PR #22 CI passed and is `CLEAN`, pending review. API PR #20 CI failed (`build-and-test`, run `44096612227`) and is `UNSTABLE`; no cause is inferred. Source change stops pending read-only job/step metadata. |
