@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: awaiting-founder-source-owner-decision
+status: source-only-candidate-discovery-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -27,20 +27,75 @@ source:
 1. Tutor-attributed usage and failure events; and
 2. tenant-scoped commerce transition history.
 
-The Founder selected the **map authoritative source and owner** path. This packet captures the
-minimum authoritative decisions needed before any additional P3 implementation packet is drafted.
-It is a decision/source-contract packet only: it does not access a live environment, inspect a
-secret, query a database, deploy, migrate, or modify an Academy repository.
+The Founder selected the **map authoritative source and owner** path and directed Arena to check
+and validate candidate sources before requesting a decision. This packet therefore starts with
+narrow, tracked-source-only discovery. It does not access a live environment, inspect a secret,
+query a database, deploy, migrate, or modify an Academy repository.
 
-## 2. Required Founder source/owner decisions
+## 2. Candidate-source evidence required before a decision
 
-For each category, the Founder must identify an authoritative, durable source and accountable owner.
-A generic session/error log or current payment status is not an acceptable substitute.
+For each category, discovery must identify a candidate durable source and its repository/system
+owner—or establish that no such candidate is present. A generic session/error log or current payment
+status is not an acceptable substitute.
 
-| Required category | Existing P3 finding | Founder must decide |
+| Required category | Existing P3 finding | Candidate evidence required |
 |---|---|---|
-| Tutor usage/failure | No Tutor-attributed event exists in current Platform source; generic sessions/system errors lack attribution | Owning repository/system, accountable owner, durable event/relation identity, tenant boundary, required aggregate fields, and whether the owner will create the source contract or emit events to an existing authoritative store |
-| Commerce transition history | No tenant-scoped payment transition-history event exists in current Platform source; current status is not history | Owning repository/system, accountable owner, durable transition event/relation identity, tenant boundary, allowed aggregate fields, and authoritative transition lifecycle/retention posture |
+| Tutor usage/failure | No Tutor-attributed event exists in current Platform source; generic sessions/system errors lack attribution | Candidate tracked source file(s) defining an attributed usage/failure event or durable event store; repository/system boundary; tenant boundary evidence; and source-owner clues. |
+| Commerce transition history | No tenant-scoped payment transition-history event exists in current Platform source; current status is not history | Candidate tracked source file(s) defining payment/webhook/commerce transition events or a durable history relation; repository/system boundary; tenant boundary evidence; and source-owner clues. |
+
+### S1 — narrow tracked-source candidate discovery (authorized, no mutation)
+
+**Machine / terminal:** Founder Mac, a new Terminal window. No authenticated `psql`, AWS, or
+service terminal is used.
+
+**Purpose:** list only candidate tracked source **filenames** in `academy-tutor` and `academy-api`.
+The commands do not print source lines, configuration, environment values, secrets, learner data, or
+runtime output. They do not alter either repository.
+
+```zsh
+tutor_root='/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-tutor'
+api_root='/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+
+if [ -d "$tutor_root/.git" ]; then
+  cd "$tutor_root"
+  tutor_status="$(git status --porcelain 2>/dev/null)"
+  printf '%s\n' 'P3_TUTOR_SOURCE_HEAD_BEGIN'
+  git rev-parse HEAD
+  printf '%s\n' "$tutor_status"
+  if [ -z "$tutor_status" ]; then
+    git grep -l -i -E 'analytics|telemetry|usage|failure|event|audit|tenant' -- '*.ts' '*.tsx' '*.js' '*.mjs' '*.py' '*.sql' '*.md' 2>/dev/null | sed -n '1,160p'
+    printf '%s\n' 'P3_TUTOR_SOURCE_CANDIDATE_FILES_END'
+  else
+    printf '%s\n' 'P3_TUTOR_SOURCE_CANDIDATE_STOP'
+  fi
+else
+  printf '%s\n' 'P3_TUTOR_SOURCE_CANDIDATE_STOP'
+fi
+
+if [ -d "$api_root/.git" ]; then
+  cd "$api_root"
+  api_status="$(git status --porcelain 2>/dev/null)"
+  printf '%s\n' 'P3_API_SOURCE_HEAD_BEGIN'
+  git rev-parse HEAD
+  printf '%s\n' "$api_status"
+  if [ -z "$api_status" ]; then
+    git grep -l -i -E 'payment|commerce|stripe|webhook|transition|history|event|tutor|analytics|tenant' -- '*.ts' '*.tsx' '*.js' '*.mjs' '*.py' '*.sql' '*.md' 2>/dev/null | sed -n '1,200p'
+    printf '%s\n' 'P3_API_SOURCE_CANDIDATE_FILES_END'
+  else
+    printf '%s\n' 'P3_API_SOURCE_CANDIDATE_STOP'
+  fi
+else
+  printf '%s\n' 'P3_API_SOURCE_CANDIDATE_STOP'
+fi
+
+unset tutor_root api_root tutor_status api_status
+```
+
+**Expected:** two source heads/statuses and candidate file paths only. **Stop:** if either local
+repository is unavailable, dirty, or the candidate list is empty, return the safe marker/head/status
+and filenames only; do not search configuration, environment, secrets, cloud systems, or a database.
+After S1, Arena narrows any candidate to exact tracked source context and validates whether it meets
+the P3 event/history boundary before requesting any authoritative disposition.
 
 ## 3. Non-negotiable P3 data boundaries
 
@@ -72,7 +127,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / SOURCE-OWNER DECISION ACTIVE
+P3: IMPLEMENTED_MAIN / SOURCE-ONLY CANDIDATE DISCOVERY ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -81,3 +136,4 @@ G1: BLOCKED — P3, P4, P5
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder selected the P3 authoritative-source/owner mapping path after P2 production evidence passed. Packet records the two unresolved categories and required decision/evidence boundaries without source mutation or production access. |
+| v1.0 | 2026-11-13 | Founder directed Arena to check and validate before requesting an owner decision. S1 is constrained to filename-only, tracked-source candidate discovery in the two potential source-owner repositories; it has no production, secret, configuration, or source-mutation access. |
