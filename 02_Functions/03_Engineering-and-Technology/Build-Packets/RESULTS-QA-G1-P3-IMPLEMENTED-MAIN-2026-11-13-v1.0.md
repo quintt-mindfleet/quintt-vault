@@ -14,6 +14,7 @@ classification: Hybrid IP
 access: full-read-all-team
 related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+  - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
   - "[[BUILD-QA-G1-P3-E1-PR-CI-SOURCE-ONLY-TEST-ISOLATION-v1.0]]"
@@ -93,10 +94,11 @@ learner data, or weakening tenant isolation.
 
 ## Unchanged gates and production posture
 
-- P2's safe read-only live-Aurora catalog/migration-ledger audit remains required before any
-  production migration, deployment, or live-compatibility acceptance.
-- P4 (FDE assessment bank) and P5 (FDE capstone/certificate readiness) remain `NOT_STARTED`.
-- Gate 1 remains `BLOCKED` for production exit.
+- P2 is now `PASS` by `[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]`; this
+  does not resolve P3's independent source gaps or authorize an unrelated production action.
+- P4 (FDE assessment bank) remains `BLOCKED` pending Founder/SME-approved FDE assessment content;
+  P5 (FDE capstone/certificate readiness) remains `NOT_STARTED`.
+- Gate 1 remains `BLOCKED` for production exit by P3–P5.
 - No API, Tutor, infrastructure, frontend, identity, voice-delivery, or production runtime work
   is authorized by this result.
 
