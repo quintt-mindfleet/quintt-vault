@@ -138,12 +138,26 @@ replace its password component with the Founder-held candidate, set that resulti
 API and Tutor, then recreate/prove API before Tutor. No old password or connection value may be
 shown, retrieved, or restored.
 
+The Founder then entered the Founder-held candidate at the private Tutor-template repair prompt.
+It returned:
+
+```text
+AURORA_ROTATION_API_PASS
+AURORA_ROTATION_TUTOR_PASS
+AURORA_TUTOR_TEMPLATE_REPAIR_PASS
+```
+
+The markers prove API was recreated and reached healthy state plus an in-container Node PostgreSQL
+`SELECT 1` proof before Tutor was recreated and passed the same proof. The helper removed itself
+and cleared its password variable. It emitted no password or connection value. The only pending
+credential-convergence evidence is a password-free public-health check.
+
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: TUTOR-TEMPLATE REPAIR AUTHORIZED / NOT STARTED
+API_TUTOR_CONVERGENCE: CONTAINER DB PROOFS PASS / PUBLIC HEALTH PENDING
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

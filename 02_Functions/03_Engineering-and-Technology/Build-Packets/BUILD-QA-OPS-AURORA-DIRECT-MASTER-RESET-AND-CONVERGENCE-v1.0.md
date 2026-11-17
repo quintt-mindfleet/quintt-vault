@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: api-dsn-nonuri-tutor-template-repair-authorized
+status: api-tutor-db-convergence-proven-pending-public-health
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -143,6 +143,13 @@ prove API before Tutor. The endpoint/database/TLS components are preserved from 
 printed. Any precheck failure stops before the password prompt or write. Any post-write failure
 stops with a component marker; no old-secret configuration restore is permitted.
 
+The Founder entered the candidate at the repair's private prompt. It returned
+`AURORA_ROTATION_API_PASS`, `AURORA_ROTATION_TUTOR_PASS`, and
+`AURORA_TUTOR_TEMPLATE_REPAIR_PASS`. This proves each recreated container reached healthy state
+and its in-container Node PostgreSQL client completed `SELECT 1` with the active configuration.
+The helper erased itself and its password variable; no secret value was emitted. One final,
+password-free public-health check remains before the credential-convergence result is complete.
+
 ## 5. Gate boundary
 
 A completed reset/convergence may restore access needed for P2, but is not P2 catalog/ledger
@@ -170,3 +177,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Value-free diagnostic found API environment-shape `STOP`, while container/image/health and Tutor environment-shape markers passed. One value-free API form classification is pending. |
 | v1.0 | 2026-11-13 | API form classification returned `OTHER`, without a value disclosure. One value-free component classification is pending. |
 | v1.0 | 2026-11-13 | API component classification reported no parseable URI components. Authorizes blind Tutor-template repair: preserve undisclosed endpoint/database/TLS components, replace candidate password, then recreate/prove API before Tutor. |
+| v1.0 | 2026-11-13 | Tutor-template repair returned API/Tutor pass markers with healthy container plus in-container `SELECT 1` proof. Password-free public-health confirmation is pending. |
