@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: route-persistence-filenames-measured-exact-context-validation-active
+status: audit-payment-context-measured-relay-and-commerce-taxonomy-validation-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -247,6 +247,67 @@ receiving Tutor route/persistence or no tenant-scoped payment/audit evidence app
 source-only result; do not infer a source, inspect excluded files, query a database, or modify code.
 Arena will classify the evidence and either map a validated owner or record the remaining gap.
 
+### S4 outcome and S5 relay/taxonomy validation (authorized, no mutation)
+
+S4 establishes:
+
+- Tutor emits `audit_ref` values and declares a governance `AuditClient`, but the displayed
+  controller does not show a `recordTurn` call. Its `AuditPayload` lacks tenant identity and its
+  target API path has not yet been tied to a receiving route.
+- API `AuditRepository` can atomically append tenant-scoped immutable audit records, and admin audit
+  reads are tenant-scoped. This is a durable persistence primitive but is not by itself proof that
+  Tutor turns/failures reach it.
+- API `PaymentRepository` appends tenant-scoped `pending` then `succeeded` payment rows and records
+  `PAYMENT_VERIFIED` atomically with activation. This proves a bounded payment history candidate;
+  it does not yet prove coverage for every transition needed by P3 (for example failure, reversal,
+  refund, or cancellation if applicable).
+
+S1 previously identified `src/routes/relay.ts` as a candidate, but S2/S4 did not inspect it. S5
+corrects that omission by inspecting only the relay's audit binding and application route mount,
+while separately listing any additional tracked payment transition taxonomy files by filename. It
+does not inspect provider/webhook/configuration/environment code or run anything.
+
+**Machine / terminal:** Founder Mac, same clean source-only terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-tutor'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'a62a033060961e235f5b24bd19476ca0db684674' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 3 -E 'new AuditClient|\.recordTurn\(' -- \
+    src/api/tutor.controller.ts \
+    src/pipeline/audit.service.ts 2>/dev/null | sed -n '1,160p'
+  printf '%s\n' 'P3_TUTOR_AUDIT_CALLSITE_CAPTURED'
+else
+  printf '%s\n' 'P3_TUTOR_AUDIT_CALLSITE_STOP'
+fi
+
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = '6c84d444211e07495154bc76d26aa6f3c3f73d41' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 4 -E 'auditRepository|appendAuditLog|TUTOR_RELAY|audit|tenant|decision|failure|tutor' -- \
+    src/routes/relay.ts \
+    src/app.ts \
+    src/types/contracts.ts 2>/dev/null | sed -n '1,360p'
+  printf '%s\n' 'P3_API_RELAY_AUDIT_CONTEXT_CAPTURED'
+
+  git grep -l -i -E 'PAYMENT_[A-Z_]+|failed|refunded|refund|cancelled|canceled|chargeback' -- \
+    src/repositories/PaymentRepository.ts \
+    src/routes/admin/payments.ts \
+    src/routes/payments.ts \
+    src/services 2>/dev/null | sed -n '1,160p'
+  printf '%s\n' 'P3_API_PAYMENT_TAXONOMY_FILES_CAPTURED'
+else
+  printf '%s\n' 'P3_API_RELAY_AUDIT_CONTEXT_STOP'
+  printf '%s\n' 'P3_API_PAYMENT_TAXONOMY_FILES_STOP'
+fi
+```
+
+**Expected:** both Tutor/API audit markers and a payment-taxonomy filename list. **Stop:** if the
+relay has no tenant-scoped immutable audit bind, or no additional taxonomy source is found, record
+that evidence; do not infer missing events, inspect provider/webhook/configuration code, access a
+runtime, or modify source. Arena will classify whether API is an authoritative source for either
+category and state any remaining implementation boundary.
+
 ## 3. Non-negotiable P3 data boundaries
 
 A later implementation may expose aggregates only. Neither source definition nor read model may
@@ -277,7 +338,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / EXACT AUDIT-PAYMENT SOURCE CONTEXT VALIDATION ACTIVE
+P3: IMPLEMENTED_MAIN / RELAY-AND-PAYMENT-TAXONOMY VALIDATION ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -290,3 +351,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S1 passed clean at Tutor `a62a033` and API `6c84d444`; filename candidates do not yet prove either required durable source. S2 is limited to selected tracked controller/audit/contracts and payment/events/error/metrics/contracts contexts, expressly excluding configuration and provider/webhook code. |
 | v1.0 | 2026-11-13 | S2 proves a potential Tutor audit handoff from Tutor to an API path and a credible tenant-scoped payment/audit persistence candidate in API, but neither is accepted as authoritative yet. S3 is filename-only discovery for exact audit route/persistence and payment call sites; metrics, generic errors, and gamification events are excluded as non-evidence. |
 | v1.0 | 2026-11-13 | S3 located the exact Tutor audit service/controller/contracts and API audit/payment repositories/admin routes/contracts. S4 limits inspection to those selected contexts to prove or reject actual receiving persistence, tenant attribution, and payment transition coverage—without opening provider/webhook or configuration code. |
+| v1.0 | 2026-11-13 | S4 establishes a tenant-scoped immutable API audit primitive and a bounded pending/succeeded/verified payment history candidate, but not a durable Tutor call path or complete commerce taxonomy. S5 corrects the earlier omission of the known API relay route and performs filename-only discovery for other payment transitions. |
