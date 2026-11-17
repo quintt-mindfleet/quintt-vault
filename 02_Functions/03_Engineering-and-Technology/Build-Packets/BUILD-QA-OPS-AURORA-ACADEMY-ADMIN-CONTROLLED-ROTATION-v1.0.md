@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — Aurora academy_admin controlled credential rotation"
 type: build-packet
-status: approved-for-stage-1-target-preflight
+status: approved-for-stage-1-service-route-preflight
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal and AWS Console
@@ -39,8 +39,10 @@ requires a fresh explicit approval.
 ### Approval record
 
 - **2026-11-13:** Founder supplied the exact approval phrase for this packet in the Arena control
-  conversation. The approved packet is now at **Stage 1 target preflight**; later stages remain
-  conditional on the preceding documented `PASS` marker. No AWS/Aurora mutation, service
+  conversation. Stage 1A returned `AURORA_ROTATION_TARGET_PASS`: the Founder-local, read-only AWS
+  control-plane check confirmed the intended `academy-prod` target was available with the expected
+  master username. The approved packet is now at **Stage 1B service-route preflight**; later stages
+  remain conditional on the preceding documented `PASS` marker. No AWS/Aurora mutation, service
   configuration rewrite, restart, migration, deployment, or database query has occurred under this
   approval at the time of this record.
 
