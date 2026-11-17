@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: implementation-contract-authorized-output-boundary-stop
+status: s3g-pinned-mapping-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -22,12 +22,14 @@ tags: [build-packet, quintuple-academy, G1, P4, fde, assessment, source-only]
 
 The Founder directed Arena to progress sequentially through the next safe tracker action without
 waiting for a separate prompt after each completed milestone. Under Amendment A6 and the P4 source
-inventory's already-identified safe slice, this packet authorizes **only** the source-only preflight
-for a Platform FDE lesson-universe manifest and static consistency test.
+inventory's already-identified safe slice, this packet authorizes **only S3g**, a pinned-object,
+dollar-quote-aware structural mapping capture. It does not authorize a Platform source edit, test,
+manifest, static test implementation, commit, push, pull request, or worktree change.
 
-The purpose is to create a reviewable control over the existing committed 36-lesson FDE universe.
-It must not create or infer assessment questions, answer keys, source quotes, scoring, passing
-criteria, learner answers, or validator/SME approval. It does not close P4.
+The purpose is to establish—or safely stop before establishing—the committed 36-lesson
+`chapter_id` → explicit `lessons.id` mapping. It must not create or infer assessment questions,
+answer keys, source quotes, scoring, passing criteria, learner answers, or validator/SME approval.
+It does not close P4.
 
 ## 2. Fixed boundaries
 
@@ -618,174 +620,312 @@ stops, or output contains non-structural content, stop there. Do not widen sourc
 pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
 database/cloud/service.
 
-### S3e outcome and S3f — masked statement-shape capture (authorized, no mutation)
+### S3e outcome, S3f boundary breach, and S3g — pinned mapping capture (authorized, no mutation)
 
-S3e correctly preserved all 72 sentinels (`documents=72`, `markers=72`) but stopped before role
-output (`unique_chapters=0`, `resolved=False`). That means the FDE documents are not inside the
-ordinary `INSERT INTO (...) VALUES (...)` tuple shape S3d expected. No source content was printed and
-no UUID was selected. This is a source-structure finding, not a test, runtime, or database result.
+S3e preserved all 72 FDE sentinels but stopped before role output because its ordinary
+`INSERT ... VALUES` parser was not safe for the migration's PostgreSQL dollar-quoted fields. S3f
+then violated the output boundary by semicolon-scanning without first masking `$FDEL$...$FDEL$`
+learner-content literals. **S3f is permanently retired and its output is not evidence.** Do not
+rerun S3d, S3e, S3f, or any broad source-dump/parser command.
 
-S3f was intended to emit only normalized SQL statement shapes, but it failed to mask the migration's
-separate `FDEL` dollar-quoted learner-content delimiter. It therefore displayed course-source text,
-violating this packet's output boundary. **Do not rerun S3f or any source-dump/parser command.** No
-secret, production, database, cloud, configuration, or learner-record access occurred, but the
-terminal output is not further copied into this Vault record. The structural facts already observed
-are sufficient for the bounded source contract below.
+A separate P4 worktree and two uncommitted implementation files were subsequently created on the
+strength of the retired S3f result. That was outside the controlling gate: the reported `4/4` local
+static-test result is **not P4 evidence** and must not be committed, pushed, reviewed, or used as a
+manifest. It must be removed from that worktree before S3g is run. S3g below is the sole permitted
+next source action.
 
-**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
-the current P3 feature branch unchanged.
+**Machine / terminal:** Founder Mac, a fresh non-production Terminal window; do not use an AWS,
+RDS, `psql`, Docker, or service terminal.
+
+**Checkout / directory:** the existing `academy-platform-p4-fde-manifest` worktree only after its
+two unauthorized untracked files have been removed. Never alter the active P3 checkout:
 
 ```zsh
-cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest'
+```
 
+**Required bounded cleanup:** this is not a review or a source implementation; it returns the
+reported uncommitted files to the pinned baseline. It deletes nothing unless the worktree is exactly
+at the pinned baseline and contains exactly those two untracked paths. Do not commit, push, or create
+a pull request.
+
+```zsh
 baseline='d94db1163126ba3264be053defe405b1e4b72519'
+expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
+actual_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
+  && [ "$actual_status" = "$expected_status" ]; then
+  rm -- contracts/fde/lesson-universe.mjs contracts/fde/lesson-universe.test.mjs
+  if [ -z "$(git status --porcelain --untracked-files=all 2>/dev/null)" ]; then
+    printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANED'
+  else
+    printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANUP_STOP'
+  fi
+else
+  printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANUP_STOP'
+fi
+
+unset baseline expected_status actual_status
+```
+
+**Purpose:** read exactly one pinned Git object through file descriptor 3. The Python program masks
+*every* PostgreSQL dollar-quoted literal and ordinary single-quoted literal before statement or tuple
+parsing. It retains literal values only in process memory for cardinality/UUID comparisons and prints
+only allowed structural counts and the 36 chapter-ID/`lessons.id` UUID mappings. It never prints SQL,
+JSON, titles, frontmatter, learner content, source text, configuration, environment data, or a
+traceback.
+
+```zsh
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+migration='supabase/migrations/20261113160000_fde_learner_content_pack.sql'
 current_branch="$(git branch --show-current 2>/dev/null)"
 current_status="$(git status --porcelain 2>/dev/null)"
 
 if [ -n "$current_branch" ] \
   && [ -z "$current_status" ] \
-  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
-  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+  && git cat-file -e "${baseline}:${migration}" 2>/dev/null; then
+  python3 - "$current_branch" 3< <(git show "${baseline}:${migration}") <<'PY'
 import hashlib
+import os
 import re
 import sys
 
-source = sys.stdin.read()
-raw_pattern = re.compile(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", re.DOTALL)
-sanitized = raw_pattern.sub("<FDE_JSON>", source)
-uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
-string_re = re.compile(r"\x27(?:\x27\x27|[^\x27])*\x27")
-def mask_literal(match):
-    value = match.group(0)[1:-1].replace("\x27\x27", "\x27")
-    if uuid_re.fullmatch(value):
-        return "<UUID>"
-    return "<LITERAL>"
-masked = "<FDE_JSON>".join(
-    string_re.sub(mask_literal, segment)
-    for segment in sanitized.split("<FDE_JSON>")
+BASELINE = 'd94db1163126ba3264be053defe405b1e4b72519'
+CHAPTER = re.compile(r'(?<![A-Z0-9])F[1-5]\.[1-3]\.[1-3](?![0-9])')
+UUID = re.compile(r'[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}')
+TOKEN = re.compile(r'__P\d{6}__')
+DOLLAR = re.compile(r'\$(?:[A-Za-z_][A-Za-z_0-9]*)?\$')
+HEADER = re.compile(
+    r'\binsert\s+into\s+(?:[A-Za-z_][A-Za-z_0-9]*\.)?lessons\s*\(([^)]*)\)\s*values\b',
+    re.IGNORECASE | re.DOTALL,
 )
-markers = list(re.finditer(r"<FDE_JSON>", masked))
+WHERE_ID = re.compile(
+    r'\bwhere\s+(?:[A-Za-z_][A-Za-z_0-9]*\.)?id\s*=\s*(__P\d{6}__)(?:\s*::\s*uuid)?',
+    re.IGNORECASE,
+)
+class Stop(Exception):
+    pass
 
-shapes = {}
-for marker in markers:
-    statement_start = masked.rfind(";", 0, marker.start()) + 1
-    statement_end = masked.find(";", marker.end())
-    if statement_end == -1:
-        statement_end = len(masked)
-    statement = masked[statement_start:statement_end]
-    statement = re.sub(r"--[^\n]*", "", statement)
-    statement = re.sub(r"/\\*.*?\\*/", "", statement, flags=re.DOTALL)
-    statement = re.sub(r"<UUID:[^>]+>", "<UUID>", statement)
-    statement = re.sub(r"\s+", " ", statement).strip()
-    digest = hashlib.sha256(statement.encode()).hexdigest()
-    shapes.setdefault(digest, {"count": 0, "shape": statement})["count"] += 1
+def require(condition, reason):
+    if not condition:
+        raise Stop(reason)
 
-if len(markers) == 72 and sum(entry["count"] for entry in shapes.values()) == 72:
-    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_BEGIN")
-    print(f"CURRENT_BRANCH={sys.argv[1]}")
-    print(f"FDE_DOCUMENT_COUNT={len(markers)}")
-    print(f"UNIQUE_STATEMENT_SHAPE_COUNT={len(shapes)}")
-    for ordinal, (digest, entry) in enumerate(sorted(shapes.items()), 1):
-        print("SHAPE_{:02d}|OCCURRENCES={}|SHA256={}|SQL={}".format(
-            ordinal, entry["count"], digest, entry["shape"][:1600]
-        ))
-    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_CAPTURED")
-else:
-    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_STOP markers={} shape_occurrences={}".format(
-        len(markers), sum(entry["count"] for entry in shapes.values())
-    ))
-' "$current_branch"
+def mask_literals(source):
+    literals, output, index = {}, [], 0
+    def store(kind, tag, value):
+        token = f'__P{len(literals):06d}__'
+        literals[token] = (kind, tag, value)
+        output.append(token)
+    while index < len(source):
+        if source.startswith('--', index):
+            end = source.find('\n', index)
+            if end == -1:
+                output.append(' ')
+                break
+            output.append('\n')
+            index = end + 1
+            continue
+        if source.startswith('/*', index):
+            end = source.find('*/', index + 2)
+            require(end != -1, 'UNTERMINATED_COMMENT')
+            output.append(' ')
+            index = end + 2
+            continue
+        if source[index] == "'":
+            start = index
+            index += 1
+            while index < len(source):
+                if source[index] == "'":
+                    if index + 1 < len(source) and source[index + 1] == "'":
+                        index += 2
+                    else:
+                        index += 1
+                        break
+                else:
+                    index += 1
+            require(index <= len(source) and source[index - 1] == "'", 'UNTERMINATED_SINGLE_LITERAL')
+            store('single', '', source[start + 1:index - 1].replace("''", "'"))
+            continue
+        if source[index] == '$':
+            opening = DOLLAR.match(source, index)
+            if opening is not None:
+                delimiter = opening.group(0)
+                end = source.find(delimiter, opening.end())
+                require(end != -1, 'UNTERMINATED_DOLLAR_LITERAL')
+                store('dollar', delimiter, source[opening.end():end])
+                index = end + len(delimiter)
+                continue
+        output.append(source[index])
+        index += 1
+    return ''.join(output), literals
+
+def chapter(value):
+    values = set(CHAPTER.findall(value))
+    require(len(values) == 1, 'CHAPTER_LITERAL_CARDINALITY')
+    return next(iter(values))
+
+def fields(tuple_text):
+    result, start, depth = [], 0, 0
+    for index, char in enumerate(tuple_text):
+        if char == '(':
+            depth += 1
+        elif char == ')':
+            depth -= 1
+            require(depth >= 0, 'TUPLE_PARENTHESIS')
+        elif char == ',' and depth == 0:
+            result.append(tuple_text[start:index].strip())
+            start = index + 1
+    require(depth == 0, 'TUPLE_PARENTHESIS')
+    result.append(tuple_text[start:].strip())
+    return result
+
+def value_tuples(tail):
+    result, index, length = [], 0, len(tail)
+    while True:
+        while index < length and tail[index].isspace():
+            index += 1
+        if index >= length or tail[index] != '(':
+            break
+        start, index, depth = index + 1, index + 1, 1
+        while index < length and depth:
+            if tail[index] == '(':
+                depth += 1
+            elif tail[index] == ')':
+                depth -= 1
+            index += 1
+        require(depth == 0, 'VALUES_TUPLE_UNTERMINATED')
+        result.append(tail[start:index - 1])
+        while index < length and tail[index].isspace():
+            index += 1
+        if index < length and tail[index] == ',':
+            index += 1
+            continue
+        break
+    return result
+
+def token_value(token, literals):
+    require(token in literals, 'UNKNOWN_LITERAL_TOKEN')
+    return literals[token][2]
+
+def only_uuid(field, literals):
+    tokens = TOKEN.findall(field)
+    require(len(tokens) == 1, 'LESSON_ID_LITERAL_CARDINALITY')
+    value = token_value(tokens[0], literals)
+    require(UUID.fullmatch(value) is not None, 'LESSON_ID_NOT_UUID')
+    return value
+
+def fdef_chapter(field, literals):
+    tokens = [token for token in TOKEN.findall(field)
+              if literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$']
+    require(len(tokens) == 1, 'FRONTMATTER_FDEF_CARDINALITY')
+    return chapter(token_value(tokens[0], literals))
+
+def is_fdel(field, literals):
+    return any(literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEL$'
+               for token in TOKEN.findall(field))
+
+def key(chapter_id):
+    return tuple(int(part) for part in chapter_id[1:].split('.'))
+
+def main():
+    source = os.fdopen(3, encoding='utf-8').read()
+    masked, literals = mask_literals(source)
+    documents = {}
+    for kind, tag, value in literals.values():
+        if kind == 'dollar' and tag.upper() == '$FDEF$':
+            documents.setdefault(chapter(value), []).append(hashlib.sha256(value.encode()).hexdigest())
+    require(sum(len(values) for values in documents.values()) == 72, 'FDE_DOCUMENT_COUNT')
+    require(len(documents) == 36, 'UNIQUE_CHAPTER_COUNT')
+    require(all(len(values) == 2 and len(set(values)) == 1 for values in documents.values()), 'FDE_DUPLICATE_PAIRING')
+
+    mappings, assertions = {}, {}
+    for statement in masked.split(';'):
+        header = HEADER.search(statement)
+        if header is not None:
+            columns = tuple(part.strip().strip('"').lower() for part in header.group(1).split(','))
+            require(len(columns) == len(set(columns)), 'LESSONS_DUPLICATE_COLUMNS')
+            require(columns and columns[0] == 'id', 'LESSONS_ID_COLUMN_POSITION')
+            require('frontmatter' in columns and 'learner_content' in columns, 'LESSONS_COLUMN_STRUCTURE')
+            frontmatter_index = columns.index('frontmatter')
+            learner_content_index = columns.index('learner_content')
+            for tuple_text in value_tuples(statement[header.end():]):
+                row = fields(tuple_text)
+                if len(row) != len(columns):
+                    continue
+                has_fdef = any(literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$'
+                               for token in TOKEN.findall(row[frontmatter_index]))
+                if not has_fdef:
+                    continue
+                chapter_id = fdef_chapter(row[frontmatter_index], literals)
+                require(chapter_id not in mappings, 'DUPLICATE_INSERT_CHAPTER')
+                require(is_fdel(row[learner_content_index], literals), 'LEARNER_CONTENT_DOLLAR_MASK')
+                mappings[chapter_id] = only_uuid(row[0], literals)
+        if re.search(r'frontmatter', statement, re.IGNORECASE):
+            where = WHERE_ID.search(statement)
+            fdef_tokens = [token for token in TOKEN.findall(statement)
+                           if literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$']
+            if where is not None and len(fdef_tokens) == 1:
+                chapter_id = chapter(token_value(fdef_tokens[0], literals))
+                lesson_id = token_value(where.group(1), literals)
+                require(UUID.fullmatch(lesson_id) is not None, 'ASSERTION_ID_NOT_UUID')
+                require(chapter_id not in assertions, 'DUPLICATE_ASSERTION_CHAPTER')
+                assertions[chapter_id] = lesson_id
+
+    require(len(mappings) == 36, 'LESSON_INSERT_COUNT')
+    require(set(mappings) == set(documents), 'INSERT_CHAPTER_SET')
+    require(len(set(mappings.values())) == 36, 'LESSON_ID_UNIQUENESS')
+    require(len(assertions) == 36, 'FRONTMATTER_ASSERTION_COUNT')
+    require(assertions == mappings, 'ASSERTION_MAPPING_MISMATCH')
+
+    print('P4_FDE_MANIFEST_S3G_BEGIN')
+    print(f'BASELINE={BASELINE}')
+    print(f'CURRENT_BRANCH={sys.argv[1]}')
+    print('FDE_DOCUMENT_COUNT=72')
+    print('UNIQUE_CHAPTER_COUNT=36')
+    print('LESSON_INSERT_COUNT=36')
+    print('FRONTMATTER_ASSERTION_COUNT=36')
+    for chapter_id in sorted(mappings, key=key):
+        print(f'MAPPING|{chapter_id}|{mappings[chapter_id]}')
+    print('P4_FDE_MANIFEST_S3G_CAPTURED')
+
+try:
+    main()
+except Stop as error:
+    print(f'P4_FDE_MANIFEST_S3G_STOP reason={error}')
+except Exception:
+    print('P4_FDE_MANIFEST_S3G_STOP reason=INTERNAL_PARSER_FAILURE')
+PY
 else
-  printf '%s\n' 'P4_FDE_MANIFEST_STATEMENT_SHAPE_STOP'
+  printf '%s\n' 'P4_FDE_MANIFEST_S3G_STOP reason=PRECONDITION'
 fi
 
-unset baseline current_branch current_status
+unset baseline migration current_branch current_status
 ```
 
-**Expected result:** `FDE_DOCUMENT_COUNT=72`, one or more capped masked structural SQL shapes whose
-occurrence counts total 72, followed by `P4_FDE_MANIFEST_STATEMENT_SHAPE_CAPTURED`. No source edit
-is authorized by the capture.
+**Expected result:** exactly 36 lines in the form `MAPPING|F1.1.1|uuid` (with the established
+chapter-ID formatting), counts of 72/36/36/36, and
+`P4_FDE_MANIFEST_S3G_CAPTURED`. The only permitted emitted source identities are chapter IDs and
+explicit `lessons.id` UUIDs. No source edit is authorized by this capture.
 
-**Stop condition:** if the checkout is dirty, the migration object is absent, statement-shape capture
-stops, or any unmasked content appears, stop there. Do not widen source output, fetch, pull, switch
-branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
+**Stop condition:** any `P4_FDE_MANIFEST_S3G_STOP` marker, any output other than the allowed
+markers/counts/mapping lines, a dirty checkout, or a missing object is a stop. Do not alter the
+parser to force a result. Do not inspect, print, copy, or classify learner content. Do not fetch,
+pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
+database/cloud/service.
 
-### S3f outcome — output-boundary breach stopped; source mapping is sufficient
+## 4. Pending implementation — not authorized
 
-S3f returned its capture marker but violated its stated output boundary because the migration's
-`FDEL` dollar-quoted learner-content field was not masked. That command is permanently retired.
-This packet records no reproduced course text from that output. The failure does not authorize a
-wider audit, re-run, database access, configuration/environment read, or source dump.
-
-The permitted structural observations are sufficient and are now locked:
-
-1. The migration has 36 canonical `chapter_id` values, each represented by one `INSERT INTO lessons`
-   frontmatter document and one matching `ASSERT` frontmatter check, for 72 byte-identical FDE JSON
-   documents in total.
-2. The insert shape explicitly orders `lessons` fields as `id`, `module_id`, `title`, `sequence`,
-   `frontmatter`, and `learner_content`.
-3. For each chapter, the first UUID in its insert occurrence is therefore the explicit `lessons.id`;
-   the immediately following UUID is `module_id`. The matching assertion uses that same lesson UUID
-   in `WHERE id = ...`.
-4. The 36 first-insert UUID values captured as identity metadata are the canonical lesson IDs. The
-   manifest may include only those UUIDs and their paired chapter IDs; it must not include module
-   UUIDs, titles, content, activities, questions, keys, scores, quotes, approvals, learner answers,
-   or executable code.
-
-## 4. Authorized source-only implementation and proof contract
-
-OpenCode may implement only these new files in a **separate clean Platform worktree** based on pinned
-baseline `d94db1163126ba3264be053defe405b1e4b72519`:
-
-- `contracts/fde/lesson-universe.mjs`; and
-- `contracts/fde/lesson-universe.test.mjs`.
-
-It must not modify the active P3 checkout or branch, any existing analytics contract/test, the
-migration, schemas, item-bank content, API/frontend code, package files, configuration/environment,
-workflow/CI code, or a database/cloud resource.
-
-`lesson-universe.mjs` must export one frozen array of exactly 36 plain objects, each with exactly:
-
-```js
-{ chapterId: "F1.1.1", lessonId: "uuid" }
-```
-
-(with the established 36 real chapter IDs, not that single example). It must have
-no imports, no content values, and no executable behaviour beyond exporting immutable metadata.
-
-`lesson-universe.test.mjs` must use only Node built-ins (`node:test`, `node:assert/strict`,
-`node:fs`, and `node:crypto` if needed). It must read the committed learner-content migration as
-local text only, without logging any source content, and assert:
-
-1. the manifest has exactly 36 unique, valid chapter-ID/UUID pairs with no additional object fields;
-2. the migration has exactly 72 FDE JSON documents forming two byte-identical documents per one of
-   the 36 chapter IDs;
-3. exactly 36 `INSERT INTO lessons` frontmatter rows are present, with the explicit first UUID in
-   each row matching the manifest's `lessonId` and its parsed frontmatter `chapter_id` matching the
-   manifest's `chapterId`;
-4. the companion 36 frontmatter assertions use the same lesson IDs; and
-5. the manifest contains none of the prohibited content-bearing fields or values (`answer`, `key`,
-   `quote`, `score`, `approval`, `activity`, `learner_content`); the test may name policy terms and
-   the literal `learner_content` field only to prove the migration shape, but must never embed or
-   print course/assessment content.
-
-After the edit, run **only**:
-
-```zsh
-node --test contracts/fde/lesson-universe.test.mjs
-```
-
-Do not run `npm`, `contracts` build/conformance scripts, global tests, migrations, Docker, CI,
-workflow dispatch, cloud/database/service/configuration commands, or any source-dump/parser command.
-
-A passing static test establishes only source consistency control. It does not establish assessment
-content coverage, answer-key isolation at an API/runtime boundary, a P4 `PASS`, P3 resolution, G1
-`PASS`, deployment, or production readiness.
+Only after S3g emits all 36 mappings and Arena has recorded a structural verification may Arena
+propose a separate manifest/test pair. Until then, do not create, retain, review, commit, push, or
+open a pull request for `contracts/fde/lesson-universe.mjs` or
+`contracts/fde/lesson-universe.test.mjs`. The distinct P4 blocker remains Founder and named
+SME-approved assessment content.
 
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: SOURCE OUTPUT BOUNDARY BREACH STOP / TWO-FILE IMPLEMENTATION AUTHORIZED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G DOLLAR-QUOTE-AWARE CHAPTER-TO-LESSONS.ID CAPTURE REQUIRED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -804,4 +944,5 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3c passed: the same per-chapter proximity pattern is present across the 36 canonical pairs, but it does not prove any UUID role. S3d emits only masked SQL table/column structure and UUID-to-column field mappings before any canonical lesson-ID rule or manifest edit is authorized. |
 | v1.0 | 2026-11-13 | S3d stopped safely before role output because its generic SQL literal masker crossed 52 FDE sentinels (`72` documents / `20` markers). S3e corrects only that parser boundary by masking each sentinel-delimited SQL segment separately; it does not reopen/widen source access or authorize an edit. |
 | v1.0 | 2026-11-13 | S3e preserved all 72 sentinels but correctly stopped because no FDE document is inside the ordinary `INSERT ... VALUES` tuple shape. S3f captures only capped, literal-masked statement structures and occurrence counts to identify the actual source construct before any UUID mapping or manifest/test edit is authorized. |
-| v1.0 | 2026-11-13 | S3f breached its own output boundary by failing to mask `FDEL` learner-content blocks. It is permanently retired; its output is not copied into this record. The already-observed insert/assert structure is sufficient to lock `lessons.id` as the canonical lesson UUID and authorize only the separate two-file static manifest/test implementation. No global/runtime/database/cloud/configuration/CI action is authorized. |
+| v1.0 | 2026-11-13 | S3f breached its own output boundary by failing to mask `FDEL` learner-content blocks. It is permanently retired; its output is not copied into this record. |
+| v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence and are to be discarded. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |

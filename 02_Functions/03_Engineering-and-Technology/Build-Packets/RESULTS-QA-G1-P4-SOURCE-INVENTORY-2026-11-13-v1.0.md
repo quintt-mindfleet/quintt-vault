@@ -67,7 +67,7 @@ quote validation, learner-facing response exclusion, scoring behaviour, or SME a
 | Requirement | Current outcome | Owner / safe resolution |
 |---|---|---|
 | FDE-linked assessment content, keys, and source quotes | Absent from inspected committed item-bank source | Founder and named SME must approve source content; no content may be invented by Arena 2 |
-| Per-lesson coverage contract for all 36 lessons | Absent | Platform source-only manifest and static consistency validation may be implemented |
+| Per-lesson coverage contract for all 36 lessons | Absent | Dollar-quote-aware canonical lesson-ID mapping must be captured before any manifest/static test may be proposed |
 | Answer-key/learner-data response boundary | Not proven for FDE source | Future API contract and review; no API source was inspected in this task |
 | Applied schema/grants/ledger/live coverage | Unknown | Separately authorized production read-only audit only |
 | Minimum FDE assessment launch boundary | Not established by the inspected source | Founder decision required; current P4 plan rule remains every FDE lesson covered |
@@ -82,19 +82,23 @@ P4 is not complete. G1 remains blocked for production exit.
 
 ## Safe next source-only slice
 
-The next safe Platform-only implementation can create a machine-readable FDE lesson-universe
-manifest and static consistency test, without creating assessment items or content. It must:
+The sole next safe Platform action is S3g in
+`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`: a pinned-object parser that masks **all**
+PostgreSQL dollar-quoted literals before statement or tuple parsing and emits only 36
+`chapter_id` → explicit `lessons.id` UUID mappings and structural counts. It must stop without
+printing source content if any expected shape/cardinality fails.
 
-- use only the committed 36 chapter IDs and lesson UUIDs;
-- verify exactly 36 unique chapter/UUID pairs against the committed learner-content pack;
-- reject embedded questions, answer keys, quotes, scores, approvals, learner answers, or code;
-- read committed source as text only; and
-- use no database, service, migration, environment, or external connection.
+S3d stopped because its generic literal masker crossed FDE sentinels. S3e preserved the sentinels
+but its result is not evidence that the insert structure is absent, because it still treated
+semicolons within dollar-quoted learner-content literals as statement boundaries. S3f then breached
+its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently retired, its output is
+not copied here, and it cannot establish a mapping.
 
-This slice improves coverage control but does not close P4. The Founder subsequently directed
-automatic sequential progression through the next safe tracker action; its specific, still
-preflight-only scope is now recorded in
-`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`. Its first branch guard correctly stopped
-on the active P3 feature checkout before any source read or mutation; the packet now uses the
-already-inventoried pinned local Git baseline object without switching the P3 branch. No content/SME
-claim may accompany it. Its branch-preserving pinned-baseline capture passed at `d94db116`; only the learner-content source and generic static-contract layout were observed. The subsequent layout capture passed: existing analytics contracts establish a Node built-in static-test pattern, while the available package scripts are unrelated OpenAPI build/conformance commands and are not approved for P4. The attempted identity extraction stopped at 72 embedded FDE documents, so it emitted no rows and establishes no 36-pair manifest. Duplicate classification then established exactly 36 chapter IDs with two byte-identical `fde-chapter` documents each, so the content identity is canonical once per chapter; no JSON-level lesson ID exists and three nearby UUID candidates remain semantically ambiguous. UUID proximity then established a consistent but non-semantic positional pattern across the 36 canonical pairs. The first masked structural parser stopped before role output because its generic SQL literal masker crossed JSON sentinels (`72` documents but `20` preserved markers); this is a parser-boundary defect, not source evidence. The corrected parser preserved all 72 sentinels but then stopped before role output because the FDE documents do not use the ordinary `INSERT ... VALUES` tuple shape it expected. A later statement-shape command breached its output boundary by failing to mask the migration's separate `FDEL` learner-content delimiter; do not rerun it or any source-dump/parser command, and its output is not copied here. Its already-observed structural facts establish the canonical source mapping: the migration's 36 lesson inserts order `lessons.id`, `module_id`, `title`, `sequence`, `frontmatter`, and `learner_content`; each canonical `chapter_id` has one insert frontmatter document and one matching assertion; and the first insert UUID is the lesson ID. A separate two-file, Node-static manifest/test implementation is now authorized, with no source content/assessment data and no global/runtime/database/cloud/configuration/CI action.
+A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
+test result were outside the controlling gate. They are not P4 evidence, must not be committed,
+pushed, reviewed, or preserved, and do not authorize an implementation. Only after S3g captures
+and structurally verifies all 36 mappings may a separate manifest/test proposal be considered.
+
+This bounded source capture does not create assessment items or content and does not close P4. It
+uses no database, service, migration, environment, external connection, cloud action, CI action,
+or runtime test.
