@@ -49,9 +49,9 @@ It is not authority to access Supabase or an active runtime.
 > **Active execution note — 2026-11-13:** Sections S1 through S3g are retained only as historical
 > evidence. **Do not execute any command in those sections.** The one-run `S3g-OC` exception
 > succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
-> `lessons.id` pairs from the pinned migration object without content output. OpenCode is now
-> authorized only for the two-file manifest/test implementation below; its no-migrations control
-> resumes, and it must not run the static test.
+> `lessons.id` pairs from the pinned migration object without content output. OpenCode then drafted
+> the authorized two files; its no-migrations control resumes. The sole active execution is the
+>Founder-owned isolated Node static test below.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1072,10 +1072,36 @@ Do not run any command after writing. Return only: the two changed paths, their 
 P4_FDE_MANIFEST_IMPLEMENTATION_DRAFTED. Do not return a diff or file contents.
 ```
 
-After OpenCode returns, the Founder—not OpenCode—may run only:
+**Draft result:** OpenCode created the two authorized paths and reported the expected draft marker.
+The reported file hashes are:
+
+```text
+contracts/fde/lesson-universe.mjs bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424
+contracts/fde/lesson-universe.test.mjs d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66
+P4_FDE_MANIFEST_IMPLEMENTATION_DRAFTED
+```
+
+OpenCode additionally displayed its file contents despite the no-diff instruction. The displayed
+material contained only the permitted manifest identities and static-parser code—no raw migration,
+learner, assessment, configuration, or secret value—but that output-protocol deviation is recorded.
+Do not ask it to display the files again.
+
+**Founder test command:** run this only when the worktree is pinned and contains exactly the two
+reported untracked files. It proves source consistency locally; it is not an OpenCode action.
 
 ```zsh
-node --test contracts/fde/lesson-universe.test.mjs
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
+worktree_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
+  && [ "$worktree_status" = "$expected_status" ]; then
+  node --test contracts/fde/lesson-universe.test.mjs
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_STATIC_TEST_STOP'
+fi
+
+unset baseline expected_status worktree_status
 ```
 
 A passing static test establishes source-consistency control only. It does not establish assessment
@@ -1085,7 +1111,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: CAPTURE VERIFIED / TWO-FILE SOURCE-ONLY IMPLEMENTATION AUTHORIZED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: IMPLEMENTATION DRAFTED / FOUNDER STATIC TEST ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1112,3 +1138,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | `TOP_LEVEL_CHAPTER_V3` executed and again stopped at `FDE_DOCUMENT_COUNT` without outputting a mapping or content. Repeated speculative parser changes are retired. Further capture requires a new Founder decision. OpenCode remains prohibited from migration access unless the Founder records a narrow exception with output, storage, and no-mutation limits. |
 | v1.0 | 2026-11-13 | Founder selected the narrow OpenCode migration-read exception. `S3g-OC` authorizes one in-memory read of only the pinned FDE migration object in the clean P4 worktree, with strict no-content-output/storage, no-mutation, no-environment/service/cloud/network, and no-manifest/test boundaries. It must return one safe capture or safe stop marker. |
 | v1.0 | 2026-11-13 | `S3g-OC` captured all 72 documents, 36 canonical chapters, 36 explicit lesson inserts, 36 matching assertions, and 36 chapter-to-`lessons.id` mappings. Arena independently validated cardinality, formats, uniqueness, foundation distribution, and canonical mapping digest `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The migration-read exception is consumed; only the two-file implementation is now authorized. |
+| v1.0 | 2026-11-13 | OpenCode drafted only the authorized manifest/test pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424` and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`. It displayed code despite the no-diff output instruction; no raw source/learner/assessment/configuration/secret value was reported. The only active action is the guarded Founder static test. |

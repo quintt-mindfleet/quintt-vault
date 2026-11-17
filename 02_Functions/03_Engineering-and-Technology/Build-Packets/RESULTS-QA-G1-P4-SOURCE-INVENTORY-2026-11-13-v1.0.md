@@ -106,7 +106,11 @@ manifest/test, and Git-mutation activity. The one permitted capture subsequently
 72/36/36/36 structural counts and 36 chapter-to-explicit-`lessons.id` mappings. Arena validated the
 mapping's cardinality, formats, uniqueness, foundation distribution, and canonical SHA-256
 `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The exception is consumed;
-only the separated two-file source-only implementation is now authorized.
+only the separated two-file source-only implementation is now authorized. OpenCode subsequently
+drafted that pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424`
+and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`; it did not run the test.
+Founder static-test evidence is now required. The implementation does not resolve the separate
+assessment/SME-content blocker.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
