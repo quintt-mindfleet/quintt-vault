@@ -51,10 +51,12 @@ claim, or P5 acceptance condition. It supplies no basis for inventing/implementi
 
 ## Current blocker
 
-P5 requires a Founder decision and named SME-approved FDE capstone/rubric/viva/certificate criteria
-before any content or source implementation can be proposed. No further P5 source implementation,
-test, OpenCode action, API/frontend change, migration, CI, deployment, database/cloud/configuration
-operation, or P5 `PASS` is authorized by this inventory.
+The Founder selected the approval-material route. P5 therefore requires the completed named
+Founder/named-SME receipt and approved FDE capstone/rubric/viva/certificate package described in
+`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]` before any content or source implementation
+can be proposed. No further P5 source implementation, test, OpenCode action, API/frontend change,
+migration, CI, deployment, database/cloud/configuration operation, or P5 `PASS` is authorized by
+this inventory.
 
 ```text
 P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS

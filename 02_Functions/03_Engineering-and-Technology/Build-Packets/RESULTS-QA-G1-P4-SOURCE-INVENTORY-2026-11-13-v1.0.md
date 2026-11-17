@@ -117,6 +117,9 @@ Arena's required GitHub CLI merge attempt could not resolve the private Academy 
 The Founder browser subsequently confirms PR #23 merged and closed at verified main commit
 `0845f41` (parents `33794c9`, `854770e`), so the lesson-universe source control is
 `IMPLEMENTED_MAIN`. The implementation does not resolve the separate assessment/SME-content blocker.
+The Founder selected the approval-material route; no P4 assessment item/key/coverage package has yet
+been received. Its required named Founder/named-SME receipt is defined in
+`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
