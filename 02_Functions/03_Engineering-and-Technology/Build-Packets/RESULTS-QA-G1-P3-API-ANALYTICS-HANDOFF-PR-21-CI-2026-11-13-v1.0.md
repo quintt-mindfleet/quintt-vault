@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-storage-compat-fixture-partial-auto-ci-red-migration-ledger-discovery-pending
+status: source-only-ci-migration-ledger-discovered-repair-decision-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -188,9 +188,30 @@ The automatic recheck progressed beyond `storage.buckets` and applied migrations
 `20261106120000_me_analytics_foundations.sql`, then stopped during the next migration statement
 because the bare test database lacks `supabase_migrations.schema_migrations` (`42P01`). The
 initializer exited with code 1 before the API test suite ran. This establishes that the temporary
-fixture is partial—not that it is a production or AWS-only solution. The failing migration filename
-and exact required ledger surface have not yet been source-mapped, so no further fixture change is
-authorized without a new bounded discovery.
+fixture is partial—not that it is a production or AWS-only solution.
+
+## Migration-ledger source discovery
+
+The Founder-authorized, read-only discovery verified a clean API worktree at `8bf2031` and maps the
+failure to sorted Platform migration 105/115:
+
+```text
+supabase/migrations/20261113160000_fde_learner_content_pack.sql
+```
+
+That migration inserts version/name bookkeeping into `supabase_migrations.schema_migrations`; eight
+subsequent migrations at immutable Platform source `683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea` use
+the same `INSERT ... (version, name) ... ON CONFLICT DO NOTHING` pattern. The exact demonstrated
+minimum surface is the `supabase_migrations` schema and `schema_migrations` table with `version` and
+`name` columns. No migration in the pinned Platform tree creates it, no tracked API runtime source
+references it, and no index/constraint/type requirement is established by the source inspected.
+
+This is a valid **temporary CI-fixture precondition** only: it permits the immutable migration chain
+to apply in an ephemeral test database. Its origin is migration-source-only, not runtime-reachable.
+It does not alter the AWS-only requirement to replace Supabase-specific migration bookkeeping later.
+No repair is authorized by this discovery. A later bounded repair, if separately approved, is limited
+to a test-only `scripts/ci-migration-ledger-compat.sql`, its database-independent static contract
+test, and a pre-migration call in `scripts/init-test-db.ts`; Platform migrations remain untouched.
 
 The Founder also reported creation of two empty target S3 buckets in `ap-south-1`:
 
@@ -216,13 +237,14 @@ P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
 P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
 P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
-P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PARTIAL / LEDGER DISCOVERY PENDING
+P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PARTIAL
+P3_CI_MIGRATION_LEDGER_DISCOVERY: PASS / REPAIR DECISION PENDING
 P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires explicit authorization for a read-only source discovery of the migration-ledger
-precondition, then separately verification of the reported S3 bucket settings. Neither the fixture nor
-S3 bucket creation is a CI bypass, production acceptance, migration application, deployment, or
+The next action requires explicit authorization for a narrowly bounded temporary migration-ledger
+fixture, then separately verification of the reported S3 bucket settings. Neither the fixture nor S3
+bucket creation is a CI bypass, production acceptance, migration application, deployment, or
 Supabase decommission.
