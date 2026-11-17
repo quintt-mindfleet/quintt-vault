@@ -51,8 +51,9 @@ It is not authority to access Supabase or an active runtime.
 > succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
 > `lessons.id` pairs from the pinned migration object without content output. OpenCode then drafted
 > the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
->static test passed 2/2. The sole active execution is now the guarded two-file source commit/push
->on the dedicated P4 branch; no production/runtime action is authorized.
+>static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
+>`feat/p4-fde-lesson-universe-manifest`. The sole active execution is PR preservation; no
+>production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1150,11 +1151,54 @@ fi
 unset baseline expected_branch expected_status worktree_status current_branch
 ```
 
-**Expected result:** a two-file commit/push followed by `P4_FDE_MANIFEST_SOURCE_PUSHED`.
+**Executed result:** `854770e feat(academy): add FDE lesson universe manifest` committed exactly
+the two verified files (422 inserted lines) and pushed the new
+`origin/feat/p4-fde-lesson-universe-manifest` branch. The worktree now tracks that remote branch.
 
-**Stop condition:** any stop marker, unexpected changed path, diff-check failure, commit failure, or
-push failure. Do not amend, force-push, switch branches, create a migration, run a global test, or
-perform a runtime/database/cloud/configuration/service action.
+### Founder pull-request preservation
+
+**Machine / terminal:** Founder GitHub browser session, using the PR URL printed by the successful
+push:
+
+```text
+https://github.com/quintt-ai/academy-platform/pull/new/feat/p4-fde-lesson-universe-manifest
+```
+
+**Purpose:** open a reviewable source-only PR from
+`feat/p4-fde-lesson-universe-manifest` into `main`. Arena's GitHub CLI could not resolve the private
+Academy Platform repository, so it cannot create this PR on the Founder's behalf from the Vault
+workspace. Do not reconnect or expose credentials in response to this record.
+
+**Title:**
+
+```text
+feat(academy): add FDE lesson universe manifest
+```
+
+**Body:**
+
+```text
+## Scope
+- Adds an immutable 36-pair FDE chapter-to-lessons.id manifest.
+- Adds an isolated Node static source-consistency test.
+
+## Structural evidence
+- Pinned learner-content baseline: d94db1163126ba3264be053defe405b1e4b72519
+- Source capture: 72 FDE documents, 36 canonical chapters, 36 explicit lesson inserts, and 36 matching frontmatter assertions.
+- Canonical mapping SHA-256: 2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a
+- Founder static test: pass 2, fail 0.
+
+## Boundaries
+No migration, schema, API/frontend, runtime, cloud, database, configuration, CI, deployment, assessment item, answer-key, score, or learner-content change is included.
+
+## P4 status
+This source control does not complete P4. Founder- and named-SME-approved FDE assessment content remains blocked.
+```
+
+**Expected result:** PR created with base `main`, head
+`feat/p4-fde-lesson-universe-manifest`, and no merge. **Stop condition:** any unexpected base/head,
+extra-file change, or review/merge request. Do not merge, enable auto-merge, dispatch CI, or perform
+any deployment/runtime/database/cloud action.
 
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
@@ -1163,7 +1207,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: STATIC TEST PASS / SOURCE PRESERVATION PUSH ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: SOURCE PUSHED AT 854770e / PR PRESERVATION ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1192,3 +1236,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | `S3g-OC` captured all 72 documents, 36 canonical chapters, 36 explicit lesson inserts, 36 matching assertions, and 36 chapter-to-`lessons.id` mappings. Arena independently validated cardinality, formats, uniqueness, foundation distribution, and canonical mapping digest `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The migration-read exception is consumed; only the two-file implementation is now authorized. |
 | v1.0 | 2026-11-13 | OpenCode drafted only the authorized manifest/test pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424` and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`. It displayed code despite the no-diff output instruction; no raw source/learner/assessment/configuration/secret value was reported. The only active action is the guarded Founder static test. |
 | v1.0 | 2026-11-13 | The guarded Founder Node static test passed 2/2 (`fail 0`) in 177.771749 ms. The active next action is a guarded two-file source commit/push on the existing P4 branch; no PR, deployment, migration, runtime, database, cloud, configuration, or P4 completion is authorized by this result. |
+| v1.0 | 2026-11-13 | The guarded source preservation completed: `854770e` commits exactly the two verified files and is pushed to `origin/feat/p4-fde-lesson-universe-manifest`. Founder PR preservation is active; no merge/auto-merge, CI dispatch, deployment, or P4 completion is authorized. |
