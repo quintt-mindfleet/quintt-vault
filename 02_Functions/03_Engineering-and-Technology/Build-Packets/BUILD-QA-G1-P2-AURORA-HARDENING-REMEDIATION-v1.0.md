@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: source-executor-preflight-ready
+status: pipeline-migrate-executor-source-discovery
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -96,11 +96,29 @@ Expected first marker:
 P2_REMEDIATION_SOURCE_PRECHECK_PASS
 ```
 
-The listed candidate lines are source metadata only. They do not authorize execution. If the marker
-is `STOP`, do not search other directories, change source, run a migration tool, or use a different
-commit. Report only the marker.
+The listed candidate lines are source metadata only. They do not authorize execution. The Founder
+reported `P2_REMEDIATION_SOURCE_PRECHECK_PASS`. The only production-executor candidates returned
+were checked-in `package.json` command `db:migrate` → `tsx pipeline/migrate.ts` and a manual
+GitHub deployment workflow. GitHub Actions is not an execution candidate under the existing A3 CI
+exception; `pipeline/migrate.ts` is the only candidate that may be assessed as a Founder-local
+executor. Its tracked source must be read before any invocation.
 
-## 3. Stage R2 — executor-specific migration plan (prepared after R1)
+### R1.1 — `pipeline/migrate.ts` tracked-source discovery (authorized, no mutation)
+
+Run only in the same clean, confirmed `academy-platform` checkout from R1:
+
+```zsh
+git show --no-ext-diff HEAD:pipeline/migrate.ts | sed -n '1,360p'
+printf '%s\n' 'P2_REMEDIATION_PIPELINE_SOURCE_CAPTURED'
+git show --no-ext-diff HEAD:.github/workflows/platform-deploy.yml | sed -n '1,260p'
+printf '%s\n' 'P2_REMEDIATION_WORKFLOW_SOURCE_CAPTURED'
+```
+
+This reads tracked source only. It does not invoke `npm`, `tsx`, a migration runner, a database
+connection, a secret, or GitHub Actions. Stop and report the captured source if either path is
+absent or the source reveals an unbounded/unreviewable migration-selection or credential path.
+
+## 3. Stage R2 — executor-specific migration plan (prepared after R1.1)
 
 Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
 adds its exact command to this packet. The plan must state:
@@ -128,7 +146,7 @@ R1/R2 or the post-apply validation sequence.
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: R1 SOURCE/EXECUTOR PREFLIGHT READY
+P2_REMEDIATION: R1 SOURCE PREFLIGHT PASS / R1.1 PIPELINE SOURCE DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -138,3 +156,4 @@ G1: BLOCKED
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial staged remediation packet after live read-only evidence proved the target hardening migration/function/trigger absent. R1 is source-only; R3 requires one Founder confirmation at the real migration mutation point. |
+| v1.0 | 2026-11-13 | R1 passed exact-source/hash validation. Candidate discovery found `db:migrate` → `pipeline/migrate.ts`; R1.1 reads its tracked source and the workflow only before executor selection. |
