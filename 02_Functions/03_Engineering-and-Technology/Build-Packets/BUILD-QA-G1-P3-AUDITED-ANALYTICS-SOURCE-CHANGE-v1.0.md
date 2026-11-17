@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-ci-annotation-baseline-comparison-pending
+status: source-change-api-ci-baseline-failed-annotation-equivalence-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -350,6 +350,18 @@ failure predates API commit `b938bae` or was introduced by its source change. Th
 action is a read-only status listing for `CI` runs on fixed baseline API commit
 `6c84d444211e07495154bc76d26aa6f3c3f73d41`; no source change or merge is authorized.
 
+### S7 outcome — fixed API baseline CI is already failing; annotation equivalence pending
+
+The fixed pre-P3 API head `6c84d444211e07495154bc76d26aa6f3c3f73d41` has a completed, failed
+`CI` run `43776531457`. This proves the API CI baseline is non-green before P3 source commit
+`b938bae`; the PR #20 CI failure cannot be treated as a newly established P3-only regression from
+status alone.
+
+The baseline-run status does not establish whether its failing annotations exactly match the PR's
+profile/API-auth and coupon/missing-column failures. The next permitted action is a read-only,
+annotation-only query against the baseline check run. No raw logs, test execution, workflow rerun,
+source edit, merge, deployment, database, cloud, configuration, or secret action is authorized.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -371,8 +383,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 BROAD INTEGRATION/COUPON CI FAILURE STOP — BASELINE COMPARISON PENDING
-P3_SOURCE_CHANGE: API CI FAILURE STOP / PLATFORM CI PASS / NO MERGE
+P3_API_SOURCE_CHANGE: PR #20 BROAD INTEGRATION/COUPON CI FAILURE — BASELINE CI ALSO FAILED / ANNOTATION EQUIVALENCE PENDING
+P3_SOURCE_CHANGE: API BASELINE CI RED / PLATFORM CI PASS / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -390,3 +402,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | PR-state capture confirmed expected heads/base branches. Platform PR #22 CI passed and is `CLEAN`, pending review. API PR #20 CI failed (`build-and-test`, run `44096612227`) and is `UNSTABLE`; no cause is inferred. Source change stops pending read-only job/step metadata. |
 | v1.0 | 2026-11-13 | Read-only run metadata pinned the failed API head and isolated the stop to `build-and-test` → **Test** step #12. No raw log was retrieved and no cause is inferred; a narrow check-annotation query is next. |
 | v1.0 | 2026-11-13 | Check annotations show existing integration/profile HTTP 500 failures and coupon settlement's missing `granted_by` column (`42703`), not a displayed P3 static-test failure. They do not establish provenance; fixed-baseline CI status is required before any source response. |
+| v1.0 | 2026-11-13 | Fixed API baseline `6c84d444` has failed CI run `43776531457`, so baseline CI is already red. Exact failure equivalence remains unproven pending a narrow baseline annotation query; no source response or merge is authorized. |
