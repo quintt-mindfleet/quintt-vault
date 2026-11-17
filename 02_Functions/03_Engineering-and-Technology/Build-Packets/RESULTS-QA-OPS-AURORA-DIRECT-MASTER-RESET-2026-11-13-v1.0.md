@@ -114,15 +114,24 @@ It establishes that the API's expected database-URL shape is not confirmed, whil
 have one container, an expected image shape, and healthy containers. It does not reveal any
 configuration value or establish database connectivity. The next and sole permitted diagnostic is
 a value-free API classification: `postgres://academy_admin`, `postgresql://academy_admin`, other
-non-disclosed form, absent, or ambiguous. It cannot print a variable name/value, prompt for a
-password, query the database, restart a service, or make a change.
+non-disclosed form, absent, or ambiguous. The Founder reported:
+
+```text
+AURORA_DIAG_API_URL_FORM_OTHER
+```
+
+It establishes only that the one `DATABASE_URL` line is neither expected literal prefix. It does
+not expose or establish the scheme, user, password-component presence, authority, or any value.
+The sole permitted follow-on is component classification that returns only those non-secret
+classes; it cannot print a variable name/value, prompt for a password, query the database, restart
+a service, or make a change.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: STOPPED / API ENV SHAPE UNCLASSIFIED / VALUE-FREE API CLASSIFICATION PENDING
+API_TUTOR_CONVERGENCE: STOPPED / API URL FORM OTHER / VALUE-FREE COMPONENT CLASSIFICATION PENDING
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

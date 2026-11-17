@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: api-env-shape-unclassified-pending-value-free-api-classification
+status: api-url-form-other-pending-component-classification
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -125,9 +125,15 @@ that the next question is limited to API's database-variable **classification**,
 
 One final value-free API classification is permitted before a repair decision. It may return only
 one marker describing whether exactly one `DATABASE_URL` uses the `postgres://academy_admin`,
-`postgresql://academy_admin`, another non-disclosed form, is absent, or is ambiguous. It must not
-print variable names/values, prompt for a password, query a database, restart a service, or modify
-a resource.
+`postgresql://academy_admin`, another non-disclosed form, is absent, or is ambiguous. The Founder
+reported `AURORA_DIAG_API_URL_FORM_OTHER`. It establishes only that the one line is neither of the
+two expected literal prefixes; it does not reveal a connection value or identify whether its
+scheme, user component, password component, or quoting differs.
+
+One final component classification is permitted before a repair decision. It may return only
+scheme class, user class, password-component presence, and authority presence. It must not print a
+variable name/value, prompt for a password, query a database, restart a service, or modify a
+resource.
 
 ## 5. Gate boundary
 
@@ -154,3 +160,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Blind API/Tutor helper returned `AURORA_ROTATION_SERVICE_STOP`. No helper retry is authorized; a no-password, no-value runtime proof must establish service state before a repair decision. |
 | v1.0 | 2026-11-13 | API/Tutor/aggregate runtime proof markers returned `STOP`. A value-free convergence diagnostic is the only permitted next action before a repair decision. |
 | v1.0 | 2026-11-13 | Value-free diagnostic found API environment-shape `STOP`, while container/image/health and Tutor environment-shape markers passed. One value-free API form classification is pending. |
+| v1.0 | 2026-11-13 | API form classification returned `OTHER`, without a value disclosure. One value-free component classification is pending. |
