@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-profile-names-ci-baseline-comparison-pending
+status: source-change-api-profile-names-ci-unannotated-provenance-unresolved
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -388,6 +388,19 @@ check `134085284440` and baseline check `133003960789`. No raw logs, test execut
 rerun, source edit, merge, deployment, database, cloud, configuration, or secret action is
 authorized.
 
+### S9 outcome — Profile-names failures are unannotated; metadata-only provenance exhausted
+
+Both targeted annotation queries returned an empty array: GitHub emitted no
+`academy-api/tests/profile-names.test.ts` check annotation on either PR #20 or the fixed baseline.
+This is not a test pass and does not establish that the Founder-reported profile-names failures are
+absent; it establishes only that they are not available through the allowed annotation metadata.
+
+The approved metadata-only diagnostic path is exhausted. The failure is unannotated, its provenance
+is unresolved, and PR #20 must remain stopped. Do not infer baseline equivalence from the unchanged
+P3 file scope or use logs/test execution to fill the gap. Any broader CI root-cause investigation or
+CI-exception/merge policy is a new Founder decision outside this bounded P3 source-only packet.
+Platform PR #22 remains CI-green but must not merge independently while the linked API PR is stopped.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -409,8 +422,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 PROFILE-NAMES CI FAILURE STOP — BASELINE ANNOTATION COMPARISON PENDING
-P3_SOURCE_CHANGE: PLATFORM CI PASS / API PROFILE-NAMES CI PROVENANCE UNRESOLVED / NO MERGE
+P3_API_SOURCE_CHANGE: PR #20 PROFILE-NAMES CI FAILURE STOP — UNANNOTATED / PROVENANCE UNRESOLVED
+P3_SOURCE_CHANGE: PLATFORM CI PASS / API METADATA-ONLY DIAGNOSTIC EXHAUSTED / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -431,3 +444,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Fixed API baseline `6c84d444` has failed CI run `43776531457`, so baseline CI is already red. Exact failure equivalence remains unproven pending a narrow baseline annotation query; no source response or merge is authorized. |
 | v1.0 | 2026-11-13 | Baseline check annotations match the displayed integration/profile and coupon/missing-column subset; the `PaymentRepository` trace line shifts only after P3 insertions. |
 | v1.0 | 2026-11-13 | Founder GitHub review identified additional `tests/profile-names.test.ts` CI failures not present in the truncated annotation transcript. Full CI baseline equivalence is withdrawn pending a narrow, annotation-only profile-names comparison. No merge exception or merge is authorized. |
+| v1.0 | 2026-11-13 | Both PR and fixed-baseline profile-names annotation queries returned `[]`. The failure is unannotated, metadata-only provenance is exhausted, and no P3 source merge is authorized absent a new Founder CI-investigation or CI-exception decision. |
