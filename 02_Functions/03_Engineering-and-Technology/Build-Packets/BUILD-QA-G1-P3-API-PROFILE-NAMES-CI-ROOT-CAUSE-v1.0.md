@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — API profile-names CI root-cause"
 type: build-packet
-status: source-files-captured-context-discovery-authorized
+status: profile-context-captured-validation-dependency-discovery-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -120,6 +120,47 @@ fi
 or a network helper as its only practical execution path. Do not run a test or inspect any wider
 source/configuration/log/runtime target; return the displayed source context for Arena classification.
 
+### S2 outcome and S3 — validation dependency context (authorized, no mutation)
+
+S2 returned `P3_API_PROFILE_NAMES_CONTEXT_CAPTURED`. It establishes that the current
+`tests/profile-names.test.ts` is **not** a safe P3 repair test command: it imports `app`, `pool`, and
+`env`, mutates the environment flag at request time, seeds/deletes database rows through fixture
+helpers, and contains DB-gated route cases. Do not run it or the global Vitest suite.
+
+The source context confirms that `PUT /v1/profile` applies
+`validateBody(studentProfileSchema.partial())` before the handler, then the handler reads
+`c.req.json()` to preserve raw-field presence before applying the name gate. The observed profile
+contract requires direct source context for those two dependencies before a cause or repair is
+claimed: `src/middlewares/validate.ts` and the `studentProfileSchema` definition in
+`src/types/contracts.ts`.
+
+S3 reads only the minimal validation/schema lines from those direct tracked dependencies. It does not
+run Node/npm/tests, import source, read configuration, access a log, or mutate source.
+
+**Machine / terminal:** Founder Mac, same clean Academy API source terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 8 -E 'validateBody|studentProfileSchema|PROFILE_REQUIRED|PROFILE_NAME_REQUIRED|safeParse|validatedBody|c\.req\.json' -- \
+    src/middlewares/validate.ts \
+    src/types/contracts.ts \
+    src/routes/profile.ts 2>/dev/null | sed -n '1,680p'
+
+  printf '%s\n' 'P3_API_PROFILE_NAMES_VALIDATION_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_API_PROFILE_NAMES_VALIDATION_CONTEXT_STOP'
+fi
+```
+
+**Expected:** validation middleware, schema, and profile route context followed by
+`P3_API_PROFILE_NAMES_VALIDATION_CONTEXT_CAPTURED`.
+
+**Stop:** on the stop marker. Do not run a test, inspect `.env`/configuration, access a database,
+read CI logs, or widen into a different route/test/dependency before Arena classifies this context.
+
 ## 4. Required later proof, not yet authorized
 
 A future bounded repair must prove using a safe isolated static/unit command—not the global CI suite—that:
@@ -133,7 +174,7 @@ A future bounded repair must prove using a safe isolated static/unit command—n
 ## 5. Current disposition
 
 ```text
-P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: SOURCE FILES CAPTURED / CONTEXT DISCOVERY ACTIVE
+P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: PROFILE CONTEXT CAPTURED / VALIDATION-DEPENDENCY DISCOVERY ACTIVE
 P3_API_SOURCE_CHANGE: PR #20 UNSTABLE — NO MERGE
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CLEAN — NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
@@ -146,3 +187,4 @@ G1: BLOCKED — P3, P4, P5
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder-directed bounded, source-only discovery after P3 API PR CI reported unannotated profile-name failures. No test, log, configuration, cloud, database, migration, deployment, or source edit is authorized in S1. |
 | v1.0 | 2026-11-13 | S1 captured the expected profile-name candidate filenames at P3 API head `b938bae`. S2 restricts reading to the named profile test, route, repository, utility, and route-mount source contexts; it does not inspect `src/config/env.ts`, execute a test, or mutate source. |
+| v1.0 | 2026-11-13 | S2 captured the profile context and rejects `tests/profile-names.test.ts` as DB/app/env-dependent. It found the direct validation/schema dependency boundary—`validateBody(studentProfileSchema.partial())` plus raw body read—and authorizes only S3 source context for those dependencies. |
