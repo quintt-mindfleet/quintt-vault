@@ -110,7 +110,7 @@ successors.
 | Repository | GitHub `main` baseline | State |
 |---|---|---|
 | `quintt-vault` | `68ac195` at verification; this plan becomes the next approved Vault successor | synchronized |
-| `academy-platform` | `d2dec2a` | synchronized; includes canonical `20261115000009_identity_links.sql` |
+| `academy-platform` | `d94db116` | synchronized; Founder local-terminal remote-main check confirmed this approved successor on 2026-11-13; includes Platform PR #21 and canonical `20261115000009_identity_links.sql` |
 | `academy-api` | `6c84d44` | synchronized; immutable strict-TLS/dual-issuer release |
 | `academy-tutor` | `a62a033` | synchronized |
 | `academy-infra` | `c0a98f9` | synchronized |
@@ -330,7 +330,7 @@ implementation.
 | Gate | Measurable entry | Measurable exit / named result artefact |
 |---|---|---|
 | G0 | All five Academy repositories are clean and synchronized to the exact §3 SHAs | Existing `ALL_ACADEMY_REPOSITORIES_MAINLINE_CONSOLIDATION_PASS` evidence; status `PASS` |
-| G1 | G0 `PASS`; a Platform-only packet starts from `d2dec2a` or an approved successor | P1–P5 acceptance is met and `RESULTS-QA-G1-PLATFORM-CONTRACTS-YYYY-MM-DD-v1.0.md` is approved |
+| G1 | G0 `PASS`; a Platform-only packet starts from `d94db116` or an approved successor | P1–P5 acceptance is met and `RESULTS-QA-G1-PLATFORM-CONTRACTS-YYYY-MM-DD-v1.0.md` is approved |
 | G2 | G1 `PASS`; an API-only packet starts from the then-current approved API `main` | A1–A5 acceptance is met and `RESULTS-QA-G2-API-CONTRACTS-YYYY-MM-DD-v1.0.md` is approved |
 | G3 | G2 `PASS`; baseline, topology, and no-write canary are explicit | T1–T5 acceptance is met and `RESULTS-QA-G3-TUTOR-FDE-READINESS-YYYY-MM-DD-v1.0.md` is approved |
 | G4 | G3 `PASS`; infra change list and rollback are Founder-reviewed | I1–I4 acceptance is met and `RESULTS-QA-G4-INFRA-OPERATIONS-YYYY-MM-DD-v1.0.md` is approved |
