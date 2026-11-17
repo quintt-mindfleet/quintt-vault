@@ -92,9 +92,9 @@ These gaps were documented in the PR rather than being inferred from generic log
 rows. The Founder selected authoritative source/owner mapping and directed source-only validation
 before any decision. Candidate contexts show a potential Tutor-to-API audit handoff and a potential
 API payment/audit persistence path, but neither is accepted as authoritative yet.
-`[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]` now discovers only exact route/repository
-filenames before a final source classification. P3 cannot be marked `PASS` by inventing a source,
-exposing raw learner data, or weakening tenant isolation.
+`[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]` now validates only the exact selected
+audit/payment repository and route contexts before a final source classification. P3 cannot be
+marked `PASS` by inventing a source, exposing raw learner data, or weakening tenant isolation.
 
 ## Unchanged gates and production posture
 

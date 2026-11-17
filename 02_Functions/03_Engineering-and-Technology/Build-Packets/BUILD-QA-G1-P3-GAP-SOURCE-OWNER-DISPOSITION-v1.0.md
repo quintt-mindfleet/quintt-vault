@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: source-context-candidates-measured-route-persistence-discovery-active
+status: route-persistence-filenames-measured-exact-context-validation-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -198,6 +198,55 @@ API matching files, return the safe source-only output; do not open provider/web
 files or infer a durable source. After S3, Arena will read only the exact candidate route/repository
 contexts required to prove or reject each P3 category.
 
+### S3 outcome and S4 exact route/repository context validation (authorized, no mutation)
+
+S3 found these direct tracked candidates:
+
+- Tutor: `tutor.controller`, its test, `audit.service`, its test, and typed contracts.
+- API: `AuditRepository`, `PaymentRepository`, admin audit/payment routes, and typed contracts.
+
+This narrows the potential durable sources to API audit/payment persistence. It does **not** prove
+that Tutor's `/v1/tutor/audit` call is routed/persisted, that every Tutor outcome is recorded, or
+that API payment records cover an authoritative transition taxonomy. S4 therefore reads only the
+specific audit/payment contract and repository/admin-route contexts required to establish or reject
+those assertions. Provider/webhook, configuration, environment, service integration, and runtime
+code remain excluded.
+
+**Machine / terminal:** Founder Mac, same clean source-only terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-tutor'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'a62a033060961e235f5b24bd19476ca0db684674' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 4 -E 'AuditClient|recordTurn|AuditPayload|audit_ref|/v1/tutor/audit' -- \
+    src/api/tutor.controller.ts \
+    src/pipeline/audit.service.ts \
+    src/types/contracts.ts 2>/dev/null | sed -n '1,300p'
+  printf '%s\n' 'P3_TUTOR_AUDIT_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_TUTOR_AUDIT_CONTEXT_STOP'
+fi
+
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = '6c84d444211e07495154bc76d26aa6f3c3f73d41' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 4 -E 'AuditRepository|audit_log|PAYMENT_VERIFIED|appendPayment|verifyPayment|tenantId|transition|status' -- \
+    src/repositories/AuditRepository.ts \
+    src/repositories/PaymentRepository.ts \
+    src/routes/admin/audit.ts \
+    src/routes/admin/payments.ts \
+    src/types/contracts.ts 2>/dev/null | sed -n '1,460p'
+  printf '%s\n' 'P3_API_AUDIT_PAYMENT_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_API_AUDIT_PAYMENT_CONTEXT_STOP'
+fi
+```
+
+**Expected:** selected source context and both `*_CONTEXT_CAPTURED` markers. **Stop:** if no
+receiving Tutor route/persistence or no tenant-scoped payment/audit evidence appears, record that
+source-only result; do not infer a source, inspect excluded files, query a database, or modify code.
+Arena will classify the evidence and either map a validated owner or record the remaining gap.
+
 ## 3. Non-negotiable P3 data boundaries
 
 A later implementation may expose aggregates only. Neither source definition nor read model may
@@ -228,7 +277,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / ROUTE-AND-PERSISTENCE SOURCE DISCOVERY ACTIVE
+P3: IMPLEMENTED_MAIN / EXACT AUDIT-PAYMENT SOURCE CONTEXT VALIDATION ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -240,3 +289,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Founder directed Arena to check and validate before requesting an owner decision. S1 is constrained to filename-only, tracked-source candidate discovery in the two potential source-owner repositories; it has no production, secret, configuration, or source-mutation access. |
 | v1.0 | 2026-11-13 | S1 passed clean at Tutor `a62a033` and API `6c84d444`; filename candidates do not yet prove either required durable source. S2 is limited to selected tracked controller/audit/contracts and payment/events/error/metrics/contracts contexts, expressly excluding configuration and provider/webhook code. |
 | v1.0 | 2026-11-13 | S2 proves a potential Tutor audit handoff from Tutor to an API path and a credible tenant-scoped payment/audit persistence candidate in API, but neither is accepted as authoritative yet. S3 is filename-only discovery for exact audit route/persistence and payment call sites; metrics, generic errors, and gamification events are excluded as non-evidence. |
+| v1.0 | 2026-11-13 | S3 located the exact Tutor audit service/controller/contracts and API audit/payment repositories/admin routes/contracts. S4 limits inspection to those selected contexts to prove or reject actual receiving persistence, tenant attribution, and payment transition coverage—without opening provider/webhook or configuration code. |
