@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-migration-reference-repair-pushed-automatic-ci-pending
+status: source-only-ci-migration-reference-repair-auto-ci-red-storage-fixture-discovery-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -117,8 +117,20 @@ The Founder authorized only the CI-fixture repair. Academy API commit
 only `.github/workflows/ci.yml`, replacing the obsolete immutable Platform reference
 `492cd7395b75f1f8286852ea48a895f59de69294` with the discovered immutable source reference
 `683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea`. Its working-tree and staged `git diff --check` both
-returned no output. The commit is pushed to PR #21; normal automatic CI is pending. No manual CI,
-migration creation/application, database access, deployment, or production action occurred.
+returned no output. The commit is pushed to PR #21.
+
+## Reported automatic CI outcome after the reference repair
+
+The automatic recheck failed during test-database initialization, before the API test suite ran.
+It applied migrations through `20261104150000_learner_content_strip_vault_paths.sql`, after which the
+next migration referenced `storage.buckets`. The PostgreSQL test database lacks that Supabase Storage
+relation and stopped with `42P01` (`relation "storage.buckets" does not exist`). The initializer exited
+with code 1. The log also reported `role "postgres" does not exist` during startup, but the reported
+migration-stopping database error is the missing `storage.buckets` relation.
+
+This replaces neither the earlier stale-pin finding nor the separate `student_signals` gap. It reveals
+a further CI-fixture prerequisite introduced by the now-referenced Platform migration chain. No manual
+CI, migration creation/application, database access, deployment, or production action occurred.
 
 The independent `student_signals` gap remains unresolved. It would require a separately authorized
 Platform migration and strict signal proof; it must not be silently masked by this CI-fixture repair.
@@ -128,11 +140,13 @@ Platform migration and strict signal proof; it must not be silently masked by th
 ```text
 P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
-P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI PENDING
+P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
+P3_API_CI_STORAGE_FIXTURE: DISCOVERY PENDING
 P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action is to wait for ordinary automatic CI. Neither the P3 isolated test result nor the
-CI-fixture repair is a CI bypass, production acceptance, or migration approval.
+The next action requires explicit authorization for a read-only source discovery of the minimum
+Supabase Storage fixture prerequisite. Neither the P3 isolated test result nor the CI-fixture repair
+is a CI bypass, production acceptance, or migration approval.
