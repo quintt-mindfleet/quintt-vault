@@ -94,8 +94,11 @@ semicolons within dollar-quoted learner-content literals as statement boundaries
 its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently retired, its output is
 not copied here, and it cannot establish a mapping. The first dollar-quote-aware S3g run stopped
 safely at `CHAPTER_LITERAL_CARDINALITY` without printing mappings or source content: a broad
-chapter-pattern scan cannot establish the canonical JSON field. The active S3g correction parses
-only the top-level JSON `chapter_id` field while retaining the same pinned-object/masking boundary.
+chapter-pattern scan cannot establish the canonical JSON field. Its JSON-field revision then stopped
+at `FDE_DOCUMENT_COUNT`, because the `$FDEF$` delimiter is not a sufficient document classifier.
+The active S3g correction retains the pinned-object/masking boundary and classifies only
+masked dollar-quoted JSON objects whose top-level `kind` is `fde-chapter`, then reads their
+top-level `chapter_id` field.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
