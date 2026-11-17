@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: masked-statement-shape-capture-authorized
+status: implementation-contract-authorized-output-boundary-stop
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -625,13 +625,12 @@ output (`unique_chapters=0`, `resolved=False`). That means the FDE documents are
 ordinary `INSERT INTO (...) VALUES (...)` tuple shape S3d expected. No source content was printed and
 no UUID was selected. This is a source-structure finding, not a test, runtime, or database result.
 
-S3f derives only the normalized, masked SQL **statement shape** enclosing the FDE sentinels. Every
-FDE JSON document becomes `<FDE_JSON>`, all UUID values become `<UUID>`, all other SQL string
-literals become `<LITERAL>`, and comments are removed. It prints one capped structural statement per
-unique SHA-256 shape with its occurrence count—no lesson text, activity, question, answer-like
-content, score, quote, learner response, configuration, secret, database access, or mutation. Its
-purpose is to identify the actual SQL construct (for example a function call or `INSERT ... SELECT`)
-that owns the UUID field before a final mapping rule is proposed.
+S3f was intended to emit only normalized SQL statement shapes, but it failed to mask the migration's
+separate `FDEL` dollar-quoted learner-content delimiter. It therefore displayed course-source text,
+violating this packet's output boundary. **Do not rerun S3f or any source-dump/parser command.** No
+secret, production, database, cloud, configuration, or learner-record access occurred, but the
+terminal output is not further copied into this Vault record. The structural facts already observed
+are sufficient for the bounded source contract below.
 
 **Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
 the current P3 feature branch unchanged.
@@ -711,25 +710,82 @@ is authorized by the capture.
 stops, or any unmasked content appears, stop there. Do not widen source output, fetch, pull, switch
 branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
 
-## 4. Intended later source-only implementation, not yet authorized
+### S3f outcome — output-boundary breach stopped; source mapping is sufficient
 
-Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
-Node static test. The proposal must be limited to a machine-readable manifest of the committed
-chapter-ID/lesson-UUID pairs and a static consistency test that proves:
+S3f returned its capture marker but violated its stated output boundary because the migration's
+`FDEL` dollar-quoted learner-content field was not masked. That command is permanently retired.
+This packet records no reproduced course text from that output. The failure does not authorize a
+wider audit, re-run, database access, configuration/environment read, or source dump.
 
-1. exactly 36 unique FDE chapter/lesson pairs match the committed learner-content source;
-2. no manifest entry carries a question, answer/key, quote, score, approval, learner response, or
-   executable code; and
-3. the test reads local tracked source text only and never imports application/configuration code or
-   opens a database/service connection.
+The permitted structural observations are sufficient and are now locked:
 
-No implementation is authorized by this S1 preflight. A later packet must preserve the distinct P4
-blocker: Founder and named SME-approved assessment content is still required before P4 can pass.
+1. The migration has 36 canonical `chapter_id` values, each represented by one `INSERT INTO lessons`
+   frontmatter document and one matching `ASSERT` frontmatter check, for 72 byte-identical FDE JSON
+   documents in total.
+2. The insert shape explicitly orders `lessons` fields as `id`, `module_id`, `title`, `sequence`,
+   `frontmatter`, and `learner_content`.
+3. For each chapter, the first UUID in its insert occurrence is therefore the explicit `lessons.id`;
+   the immediately following UUID is `module_id`. The matching assertion uses that same lesson UUID
+   in `WHERE id = ...`.
+4. The 36 first-insert UUID values captured as identity metadata are the canonical lesson IDs. The
+   manifest may include only those UUIDs and their paired chapter IDs; it must not include module
+   UUIDs, titles, content, activities, questions, keys, scores, quotes, approvals, learner answers,
+   or executable code.
+
+## 4. Authorized source-only implementation and proof contract
+
+OpenCode may implement only these new files in a **separate clean Platform worktree** based on pinned
+baseline `d94db1163126ba3264be053defe405b1e4b72519`:
+
+- `contracts/fde/lesson-universe.mjs`; and
+- `contracts/fde/lesson-universe.test.mjs`.
+
+It must not modify the active P3 checkout or branch, any existing analytics contract/test, the
+migration, schemas, item-bank content, API/frontend code, package files, configuration/environment,
+workflow/CI code, or a database/cloud resource.
+
+`lesson-universe.mjs` must export one frozen array of exactly 36 plain objects, each with exactly:
+
+```js
+{ chapterId: "F1.1.1", lessonId: "uuid" }
+```
+
+(with the established 36 real chapter IDs, not that single example). It must have
+no imports, no content values, and no executable behaviour beyond exporting immutable metadata.
+
+`lesson-universe.test.mjs` must use only Node built-ins (`node:test`, `node:assert/strict`,
+`node:fs`, and `node:crypto` if needed). It must read the committed learner-content migration as
+local text only, without logging any source content, and assert:
+
+1. the manifest has exactly 36 unique, valid chapter-ID/UUID pairs with no additional object fields;
+2. the migration has exactly 72 FDE JSON documents forming two byte-identical documents per one of
+   the 36 chapter IDs;
+3. exactly 36 `INSERT INTO lessons` frontmatter rows are present, with the explicit first UUID in
+   each row matching the manifest's `lessonId` and its parsed frontmatter `chapter_id` matching the
+   manifest's `chapterId`;
+4. the companion 36 frontmatter assertions use the same lesson IDs; and
+5. the manifest contains none of the prohibited content-bearing fields or values (`answer`, `key`,
+   `quote`, `score`, `approval`, `activity`, `learner_content`); the test may name policy terms and
+   the literal `learner_content` field only to prove the migration shape, but must never embed or
+   print course/assessment content.
+
+After the edit, run **only**:
+
+```zsh
+node --test contracts/fde/lesson-universe.test.mjs
+```
+
+Do not run `npm`, `contracts` build/conformance scripts, global tests, migrations, Docker, CI,
+workflow dispatch, cloud/database/service/configuration commands, or any source-dump/parser command.
+
+A passing static test establishes only source consistency control. It does not establish assessment
+content coverage, answer-key isolation at an API/runtime boundary, a P4 `PASS`, P3 resolution, G1
+`PASS`, deployment, or production readiness.
 
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID FIELD-ROLE SHAPE STOP / MASKED STATEMENT-SHAPE CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: SOURCE OUTPUT BOUNDARY BREACH STOP / TWO-FILE IMPLEMENTATION AUTHORIZED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -748,3 +804,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3c passed: the same per-chapter proximity pattern is present across the 36 canonical pairs, but it does not prove any UUID role. S3d emits only masked SQL table/column structure and UUID-to-column field mappings before any canonical lesson-ID rule or manifest edit is authorized. |
 | v1.0 | 2026-11-13 | S3d stopped safely before role output because its generic SQL literal masker crossed 52 FDE sentinels (`72` documents / `20` markers). S3e corrects only that parser boundary by masking each sentinel-delimited SQL segment separately; it does not reopen/widen source access or authorize an edit. |
 | v1.0 | 2026-11-13 | S3e preserved all 72 sentinels but correctly stopped because no FDE document is inside the ordinary `INSERT ... VALUES` tuple shape. S3f captures only capped, literal-masked statement structures and occurrence counts to identify the actual source construct before any UUID mapping or manifest/test edit is authorized. |
+| v1.0 | 2026-11-13 | S3f breached its own output boundary by failing to mask `FDEL` learner-content blocks. It is permanently retired; its output is not copied into this record. The already-observed insert/assert structure is sufficient to lock `lessons.id` as the canonical lesson UUID and authorize only the separate two-file static manifest/test implementation. No global/runtime/database/cloud/configuration/CI action is authorized. |
