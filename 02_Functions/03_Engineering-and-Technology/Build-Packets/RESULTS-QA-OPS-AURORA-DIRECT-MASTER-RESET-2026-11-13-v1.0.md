@@ -122,16 +122,28 @@ AURORA_DIAG_API_URL_FORM_OTHER
 
 It establishes only that the one `DATABASE_URL` line is neither expected literal prefix. It does
 not expose or establish the scheme, user, password-component presence, authority, or any value.
-The sole permitted follow-on is component classification that returns only those non-secret
-classes; it cannot print a variable name/value, prompt for a password, query the database, restart
-a service, or make a change.
+The Founder then ran the permitted component classification and reported:
+
+```text
+AURORA_DIAG_API_COMPONENT_SCHEME_ABSENT
+AURORA_DIAG_API_COMPONENT_USER_ABSENT
+AURORA_DIAG_API_COMPONENT_PASSWORD_ABSENT
+AURORA_DIAG_API_COMPONENT_AUTHORITY_ABSENT
+```
+
+The API's one `DATABASE_URL` is therefore not a parseable PostgreSQL URI. No value was disclosed.
+Tutor retains the expected academy-admin PostgreSQL URI shape. The authorized repair is a blind
+Tutor-template convergence: preserve Tutor's undisclosed endpoint/database/TLS components in memory,
+replace its password component with the Founder-held candidate, set that resulting URI for both
+API and Tutor, then recreate/prove API before Tutor. No old password or connection value may be
+shown, retrieved, or restored.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: STOPPED / API URL FORM OTHER / VALUE-FREE COMPONENT CLASSIFICATION PENDING
+API_TUTOR_CONVERGENCE: TUTOR-TEMPLATE REPAIR AUTHORIZED / NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

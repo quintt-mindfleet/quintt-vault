@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: api-url-form-other-pending-component-classification
+status: api-dsn-nonuri-tutor-template-repair-authorized
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -131,9 +131,17 @@ two expected literal prefixes; it does not reveal a connection value or identify
 scheme, user component, password component, or quoting differs.
 
 One final component classification is permitted before a repair decision. It may return only
-scheme class, user class, password-component presence, and authority presence. It must not print a
-variable name/value, prompt for a password, query a database, restart a service, or modify a
-resource.
+scheme class, user class, password-component presence, and authority presence. The Founder reported
+that scheme, user, password, and authority are all `ABSENT`. The API's one `DATABASE_URL` is
+therefore not a parseable PostgreSQL URI; no value was disclosed. Tutor retains the expected
+academy-admin PostgreSQL URI shape.
+
+The Founder-directed repair is now authorized: use the existing Tutor URI only as a private
+in-memory template, replace its password component with the Founder-held candidate, write that
+complete updated URI to API's one `DATABASE_URL` and Tutor's one `DATABASE_URL`, then recreate and
+prove API before Tutor. The endpoint/database/TLS components are preserved from Tutor and never
+printed. Any precheck failure stops before the password prompt or write. Any post-write failure
+stops with a component marker; no old-secret configuration restore is permitted.
 
 ## 5. Gate boundary
 
@@ -161,3 +169,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | API/Tutor/aggregate runtime proof markers returned `STOP`. A value-free convergence diagnostic is the only permitted next action before a repair decision. |
 | v1.0 | 2026-11-13 | Value-free diagnostic found API environment-shape `STOP`, while container/image/health and Tutor environment-shape markers passed. One value-free API form classification is pending. |
 | v1.0 | 2026-11-13 | API form classification returned `OTHER`, without a value disclosure. One value-free component classification is pending. |
+| v1.0 | 2026-11-13 | API component classification reported no parseable URI components. Authorizes blind Tutor-template repair: preserve undisclosed endpoint/database/TLS components, replace candidate password, then recreate/prove API before Tutor. |
