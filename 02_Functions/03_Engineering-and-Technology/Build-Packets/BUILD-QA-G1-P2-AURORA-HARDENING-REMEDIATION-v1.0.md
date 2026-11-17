@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: target-migration-partial-source-confirmed-full-source-and-ledger-discovery
+status: migration-and-rollback-confirmed-ledger-record-shape-discovery
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -175,10 +175,34 @@ BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, curr
 ```
 
 The psql query neither reads ledger rows nor application data. It determines only which column
-shape an eventual executor must use to record a successfully applied migration. No migration,
-configuration change, database write, or secret is permitted in R1.2 follow-on discovery.
+shape an eventual executor must use to record a successfully applied migration.
 
-## 3. Stage R2 — executor-specific migration plan (prepared after complete R1.2 discovery)
+### R1.2 outcome and R1.3 ledger-record-shape discovery (authorized, read-only)
+
+The Founder supplied the remaining source and ledger column output. It establishes:
+
+- the exact forward migration ends in `COMMIT;` after strict postconditions;
+- the rollback companion is transaction-scoped and guarded: it aborts instead of destroying
+  hardened evidence once any durable `activity_id` exists;
+- the provided test script is explicitly disposable/local-only and creates fixture users and
+  activity submissions, so it is prohibited on Aurora production; and
+- the live ledger columns are `version` (required), `statements`, `name`, `created_by`,
+  `idempotency_key`, and `rollback` (the latter five nullable).
+
+An atomic executor must append the migration ledger record **before the source migration's final
+commit**, rather than apply the source file then separately attempt ledger recording. To encode the
+row consistently with the live ledger, read only a small non-application sample of existing ledger
+metadata. In the existing authenticated `academy_production` `psql` terminal, run:
+
+```sql
+BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, current_setting('transaction_read_only') AS transaction_read_only; SELECT version, name, created_by, cardinality(statements) AS statement_count, (idempotency_key IS NULL) AS idempotency_key_is_null, cardinality(rollback) AS rollback_count FROM supabase_migrations.schema_migrations ORDER BY version DESC LIMIT 5; ROLLBACK;
+```
+
+This reads five migration-ledger metadata rows only. It does not return statement text, a
+credential, learner/application data, or any source/runtime secret. No mutation is permitted in
+R1.3.
+
+## 3. Stage R2 — executor-specific migration plan (prepared after R1.3)
 
 Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
 adds its exact command to this packet. The plan must state:
@@ -206,7 +230,7 @@ R1/R2 or the post-apply validation sequence.
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: PARTIAL TARGET SOURCE CONFIRMED / TAIL-ROLLBACK-TEST AND LEDGER METADATA DISCOVERY ACTIVE
+P2_REMEDIATION: FORWARD/ROLLBACK SOURCE CONFIRMED / READ-ONLY LEDGER RECORD-SHAPE DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -219,3 +243,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1 passed exact-source/hash validation. Candidate discovery found `db:migrate` → `pipeline/migrate.ts`; R1.1 reads its tracked source and the workflow only before executor selection. |
 | v1.0 | 2026-11-13 | R1.1 source evidence rejected both candidates: `db:migrate` resets the full `public` schema and workflow uses prohibited Supabase deployment. R1.2 target-migration source discovery is active. |
 | v1.0 | 2026-11-13 | Partial R1.2 source confirms the exact migration is transactional and direct-psql-oriented. Full migration tail, guarded rollback/test source, and read-only live ledger column metadata remain required before executor design. |
+| v1.0 | 2026-11-13 | Full forward/rollback source and ledger columns confirmed. Production test script is excluded because it creates disposable fixtures. R1.3 reads only five ledger metadata rows to encode an atomic ledger record consistently. |
