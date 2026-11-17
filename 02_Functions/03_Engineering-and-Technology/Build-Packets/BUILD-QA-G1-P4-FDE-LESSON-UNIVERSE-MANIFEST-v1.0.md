@@ -635,9 +635,13 @@ rerun S3d, S3e, S3f, or any broad source-dump/parser command.
 
 The first S3g run stopped safely with `reason=CHAPTER_LITERAL_CARDINALITY` before outputting any
 mapping or source content. Its lexer/masking boundary held, but broad chapter-pattern scanning inside
-a valid FDE JSON document is not a canonical field read. The active corrected S3g below parses only
-the JSON object's top-level `chapter_id`; it does not use incidental chapter-like text elsewhere in
-the document. The stopped run establishes no UUID mapping and authorizes no implementation.
+a valid FDE JSON document is not a canonical field read. The JSON-field correction then stopped with
+`reason=FDE_DOCUMENT_COUNT`; it still assumed the historical `$FDEF$` delimiter identified every
+FDE document. Neither stop establishes a UUID mapping or authorizes implementation.
+
+The active corrected S3g below keeps the all-dollar-literal mask and parses only each JSON object's
+top-level `chapter_id`, but it identifies FDE documents semantically: a masked **dollar-quoted** JSON
+object with `kind` equal to `fde-chapter`. It never prints the delimiter, JSON, or other source text.
 
 A prior report described a separate P4 worktree and two uncommitted implementation files created on
 the strength of the retired S3f result. That reported `4/4` local static-test result is **not P4
@@ -753,12 +757,13 @@ def mask_literals(source):
         index += 1
     return ''.join(output), literals
 
-def chapter(value):
+def fde_chapter(value):
     try:
         document = json.loads(value)
     except (TypeError, json.JSONDecodeError):
-        raise Stop('FDE_JSON_PARSE')
-    require(isinstance(document, dict), 'FDE_JSON_OBJECT')
+        return None
+    if not isinstance(document, dict) or document.get('kind') != 'fde-chapter':
+        return None
     chapter_id = document.get('chapter_id')
     require(isinstance(chapter_id, str) and CHAPTER.fullmatch(chapter_id) is not None, 'CHAPTER_ID_FIELD')
     return chapter_id
@@ -813,15 +818,24 @@ def only_uuid(field, literals):
     require(UUID.fullmatch(value) is not None, 'LESSON_ID_NOT_UUID')
     return value
 
-def fdef_chapter(field, literals):
-    tokens = [token for token in TOKEN.findall(field)
-              if literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$']
-    require(len(tokens) == 1, 'FRONTMATTER_FDEF_CARDINALITY')
-    return chapter(token_value(tokens[0], literals))
+def fde_tokens(field, literals):
+    result = []
+    for token in TOKEN.findall(field):
+        kind, _tag, value = literals[token]
+        if kind != 'dollar':
+            continue
+        chapter_id = fde_chapter(value)
+        if chapter_id is not None:
+            result.append((token, chapter_id))
+    return result
 
-def is_fdel(field, literals):
-    return any(literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEL$'
-               for token in TOKEN.findall(field))
+def fde_chapter_from_field(field, literals):
+    matches = fde_tokens(field, literals)
+    require(len(matches) == 1, 'FRONTMATTER_FDE_CARDINALITY')
+    return matches[0][1]
+
+def has_dollar_literal(field, literals):
+    return any(literals[token][0] == 'dollar' for token in TOKEN.findall(field))
 
 def key(chapter_id):
     return tuple(int(part) for part in chapter_id[1:].split('.'))
@@ -830,9 +844,12 @@ def main():
     source = os.fdopen(3, encoding='utf-8').read()
     masked, literals = mask_literals(source)
     documents = {}
-    for kind, tag, value in literals.values():
-        if kind == 'dollar' and tag.upper() == '$FDEF$':
-            documents.setdefault(chapter(value), []).append(hashlib.sha256(value.encode()).hexdigest())
+    for kind, _tag, value in literals.values():
+        if kind != 'dollar':
+            continue
+        chapter_id = fde_chapter(value)
+        if chapter_id is not None:
+            documents.setdefault(chapter_id, []).append(hashlib.sha256(value.encode()).hexdigest())
     require(sum(len(values) for values in documents.values()) == 72, 'FDE_DOCUMENT_COUNT')
     require(len(documents) == 36, 'UNIQUE_CHAPTER_COUNT')
     require(all(len(values) == 2 and len(set(values)) == 1 for values in documents.values()), 'FDE_DUPLICATE_PAIRING')
@@ -851,20 +868,18 @@ def main():
                 row = fields(tuple_text)
                 if len(row) != len(columns):
                     continue
-                has_fdef = any(literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$'
-                               for token in TOKEN.findall(row[frontmatter_index]))
-                if not has_fdef:
+                fde_matches = fde_tokens(row[frontmatter_index], literals)
+                if not fde_matches:
                     continue
-                chapter_id = fdef_chapter(row[frontmatter_index], literals)
+                chapter_id = fde_chapter_from_field(row[frontmatter_index], literals)
                 require(chapter_id not in mappings, 'DUPLICATE_INSERT_CHAPTER')
-                require(is_fdel(row[learner_content_index], literals), 'LEARNER_CONTENT_DOLLAR_MASK')
+                require(has_dollar_literal(row[learner_content_index], literals), 'LEARNER_CONTENT_DOLLAR_MASK')
                 mappings[chapter_id] = only_uuid(row[0], literals)
         if re.search(r'frontmatter', statement, re.IGNORECASE):
             where = WHERE_ID.search(statement)
-            fdef_tokens = [token for token in TOKEN.findall(statement)
-                           if literals[token][0] == 'dollar' and literals[token][1].upper() == '$FDEF$']
-            if where is not None and len(fdef_tokens) == 1:
-                chapter_id = chapter(token_value(fdef_tokens[0], literals))
+            statement_fde_matches = fde_tokens(statement, literals)
+            if where is not None and len(statement_fde_matches) == 1:
+                chapter_id = statement_fde_matches[0][1]
                 lesson_id = token_value(where.group(1), literals)
                 require(UUID.fullmatch(lesson_id) is not None, 'ASSERTION_ID_NOT_UUID')
                 require(chapter_id not in assertions, 'DUPLICATE_ASSERTION_CHAPTER')
@@ -946,3 +961,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |
 | v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |
 | v1.0 | 2026-11-13 | The first S3g run stopped at `CHAPTER_LITERAL_CARDINALITY` without emitting source content or mappings. The all-dollar-literal mask remains the correct boundary, but broad regex scanning is replaced with a top-level JSON `chapter_id` field read. Only this corrected S3g rerun is authorized; no implementation is authorized. |
+| v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. It had used a historical dollar-delimiter label as an FDE classifier. The active correction instead classifies only masked dollar-quoted JSON objects by top-level `kind=fde-chapter` before extracting top-level `chapter_id`; it retains the same pinned-object and output-safety boundaries. |
