@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: platform-push-reported-readback-mismatch-diagnostic
+status: platform-source-publication-verified-disposable-parser-validation-ready
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -757,12 +757,131 @@ mutation. **Expected:** both report `33794c9f3984236b8e6b2ce75f5634ac81bfd44f`. 
 there is any difference or missing ref, do not retry the push, force-push, modify source, or begin
 any database/test action; return the capture only.
 
+### R1.9a outcome and R1.10 disposable PostgreSQL parser validation (authorized, local only)
+
+R1.9a proves that local `HEAD` and remote `refs/heads/main` both equal
+`33794c9f3984236b8e6b2ce75f5634ac81bfd44f`. A separate remote
+`refs/original/refs/heads/main` was also displayed. That extra historical ref explains the wrapper's
+non-unique `ls-remote` comparison; it is not a remote-main mismatch. Source publication is verified.
+
+The complete corrected migration cannot be applied to Aurora, staging, Supabase cloud, or an
+unspecified local database for validation. Instead, R1.10 starts a temporary, unnetworked local
+PostgreSQL 17 container only if the public `postgres:17` image is already present. It uses no
+credential, host-port publication, persistent volume, application data, source mutation, or
+migration file. The one SQL probe parses and evaluates the exact corrected JSONB-minus-text/`md5`
+shape and guarded-rollback key-removal shape against a synthetic JSON object. The container is
+removed in all outcomes.
+
+**Machine / terminal:** Founder Mac, same clean `academy-platform` terminal. The command performs
+no action if Docker or the pre-existing `postgres:17` image is unavailable.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+expected_commit='33794c9f3984236b8e6b2ce75f5634ac81bfd44f'
+forward='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+rollback='supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql'
+expected_forward_sha='b6105173f1f12f691b0d81aea4cafd399b962722067cb739f2a4792d3e10b8ae'
+expected_rollback_sha='5bf9976c03e5c5712b099645bee4054c0e6956738d2ad815bd036fd3770e75a7'
+container_name="qa-p2-parser-$$"
+
+validation_preflight="$(python3 - "$forward" "$rollback" "$expected_commit" "$expected_forward_sha" "$expected_rollback_sha" <<'PY'
+from pathlib import Path
+import hashlib
+import subprocess
+import sys
+
+forward = Path(sys.argv[1])
+rollback = Path(sys.argv[2])
+expected_commit, expected_forward_sha, expected_rollback_sha = sys.argv[3:]
+forward_new = "md5(((l.frontmatter->'self_paced_activities'->0) - 'id'::text)::text)"
+rollback_new = "(l.frontmatter->'self_paced_activities'->0) - 'id'::text"
+
+head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+status = subprocess.check_output(['git', 'status', '--porcelain=v1'], text=True).strip()
+remote_lines = subprocess.check_output(['git', 'ls-remote', 'origin'], text=True).splitlines()
+remote_main = [line.split()[0] for line in remote_lines if len(line.split()) == 2 and line.split()[1] == 'refs/heads/main']
+ok = (
+    head == expected_commit and not status and remote_main == [expected_commit]
+    and hashlib.sha256(forward.read_bytes()).hexdigest() == expected_forward_sha
+    and hashlib.sha256(rollback.read_bytes()).hexdigest() == expected_rollback_sha
+    and forward.read_text(encoding='utf-8').count(forward_new) == 2
+    and rollback.read_text(encoding='utf-8').count(rollback_new) == 1
+)
+print('P2_REMEDIATION_DISPOSABLE_PARSER_PREFLIGHT_PASS' if ok else 'P2_REMEDIATION_DISPOSABLE_PARSER_STOP')
+PY
+)"
+printf '%s\n' "$validation_preflight"
+
+if [ "$validation_preflight" = 'P2_REMEDIATION_DISPOSABLE_PARSER_PREFLIGHT_PASS' ] \
+  && command -v docker >/dev/null 2>&1 \
+  && docker info >/dev/null 2>&1 \
+  && docker image inspect postgres:17 >/dev/null 2>&1; then
+  docker run --rm -d --name "$container_name" -e POSTGRES_HOST_AUTH_METHOD=trust postgres:17 >/dev/null
+  docker_start_rc=$?
+else
+  docker_start_rc=1
+fi
+
+ready=0
+if [ "$docker_start_rc" -eq 0 ]; then
+  for attempt in 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+    if docker exec "$container_name" pg_isready -q -U postgres -d postgres >/dev/null 2>&1; then
+      ready=1
+      break
+    fi
+    sleep 1
+  done
+fi
+
+if [ "$ready" -eq 1 ]; then
+  parser_result="$(docker exec -i "$container_name" psql -X -v ON_ERROR_STOP=1 -U postgres -d postgres -At <<'SQL'
+WITH probe(frontmatter) AS (
+  VALUES ('{"self_paced_activities":[{"id":"fde:F1.1.1:activity:1","type":"reflection","fields":[{"id":"note"}]}]}'::jsonb)
+), activity AS (
+  SELECT frontmatter->'self_paced_activities'->0 AS value FROM probe
+)
+SELECT (
+  jsonb_typeof((value - 'id'::text)) = 'object'
+  AND NOT ((value - 'id'::text) ? 'id')
+  AND (value - 'id'::text)->>'type' = 'reflection'
+  AND md5((value - 'id'::text)::text) IS NOT NULL
+  AND jsonb_array_length(jsonb_build_array(value - 'id'::text)) = 1
+) FROM activity;
+SQL
+)"
+  parser_rc=$?
+else
+  parser_result=''
+  parser_rc=1
+fi
+
+docker rm -f "$container_name" >/dev/null 2>&1
+
+if [ "$parser_rc" -eq 0 ] && [ "$parser_result" = 't' ]; then
+  printf '%s\n' 'P2_REMEDIATION_DISPOSABLE_PARSER_VALIDATION_PASS'
+elif [ "$validation_preflight" = 'P2_REMEDIATION_DISPOSABLE_PARSER_PREFLIGHT_PASS' ] \
+  && { ! command -v docker >/dev/null 2>&1 || ! docker info >/dev/null 2>&1 || ! docker image inspect postgres:17 >/dev/null 2>&1; }; then
+  printf '%s\n' 'P2_REMEDIATION_DISPOSABLE_PARSER_ENVIRONMENT_STOP'
+else
+  printf '%s\n' 'P2_REMEDIATION_DISPOSABLE_PARSER_STOP'
+fi
+
+unset expected_commit forward rollback expected_forward_sha expected_rollback_sha container_name validation_preflight docker_start_rc ready attempt parser_result parser_rc
+```
+
+**Expected:** only `P2_REMEDIATION_DISPOSABLE_PARSER_VALIDATION_PASS`. **Environment stop:**
+`P2_REMEDIATION_DISPOSABLE_PARSER_ENVIRONMENT_STOP` means no Docker engine or pre-existing image;
+it is not a source failure and no image pull or alternative database is allowed. **Stop:** any other
+marker means do not rerun, change source, test against Aurora/Supabase/staging, or perform a live
+migration. Return only the marker and non-sensitive local tool status.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: SOURCE PUSH REPORTED / R1.9A READ-ONLY REMOTE-HEAD VERIFICATION ACTIVE
+P2_REMEDIATION: PLATFORM SOURCE PUBLICATION VERIFIED / R1.10 DISPOSABLE PARSER VALIDATION READY
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -784,3 +903,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.7 review passes: only the exact three lines changed and new forward/rollback SHA-256 values are recorded. R1.8's source-only Platform commit command was fixture-validated; it preflights the exact two-path diff, hashes, base, and clean post-commit state. |
 | v1.0 | 2026-11-13 | R1.8 passed: Platform `main` local commit `33794c9f3984236b8e6b2ce75f5634ac81bfd44f` contains only the reviewed correction and is clean. R1.9's source-only remote-push/readback command was fixture-validated; no database, workflow, deployment, or migration action is included. |
 | v1.0 | 2026-11-13 | R1.9 Git output reports `d94db11..33794c9 main -> main`, but its remote-head comparison returned `STOP`. R1.9a reads and displays local/remote full refs only; no retry or source/database mutation is permitted. |
+| v1.0 | 2026-11-13 | R1.9a verified local and remote `main` at `33794c9`; an additional historical remote ref caused the earlier non-unique selector result. R1.10 is a statically validated, local-only disposable PostgreSQL parser/semantics probe, conditional on a pre-existing Docker `postgres:17` image; it never pulls an image or accesses any production-like target. |
