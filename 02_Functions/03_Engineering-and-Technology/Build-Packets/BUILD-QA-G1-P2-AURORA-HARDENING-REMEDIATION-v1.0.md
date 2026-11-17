@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: source-precedence-defect-confirmed-all-artifact-source-sweep
+status: bounded-platform-source-correction-ready-for-local-review
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -468,12 +468,113 @@ reviewed correction; if none appears outside the two forward lines and known rol
 return the capture so the exact one-file/companion patch and validation can be prepared. No
 database connection, source mutation, executor rerun, or production action is authorized in R1.6.
 
+### R1.6 outcome and R1.7 bounded Platform source correction (authorized, no database access)
+
+The three-artifact sweep confirmed exactly three affected expressions and no test-artifact instance:
+
+1. forward migration line 131 — pre-state activity hash;
+2. forward migration line 400 — postcondition activity hash; and
+3. rollback line 117 — deterministic-id key removal.
+
+The bounded correction changes only precedence/type disambiguation. It makes no logical, corpus,
+frontmatter, schema, function, trigger, migration-version, or runtime configuration change:
+
+```diff
+- md5((l.frontmatter->'self_paced_activities'->0 - 'id')::text)
++ md5(((l.frontmatter->'self_paced_activities'->0) - 'id'::text)::text)
+
+- l.frontmatter->'self_paced_activities'->0 - 'id'
++ (l.frontmatter->'self_paced_activities'->0) - 'id'::text
+```
+
+**Machine / terminal:** Founder Mac, existing clean `academy-platform` terminal.
+
+**Purpose:** apply only the three tracked source replacements to the clean locked checkout and
+render the exact diff for review. It does not open `psql`, access any database or secret, run a
+migration, call Supabase, deploy, or commit.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+forward='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+rollback='supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'd94db1163126ba3264be053defe405b1e4b72519' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ] \
+  && [ -f "$forward" ] \
+  && [ -f "$rollback" ]; then
+  source_edit_marker="$(python3 - "$forward" "$rollback" <<'PY'
+from pathlib import Path
+import sys
+
+forward = Path(sys.argv[1])
+rollback = Path(sys.argv[2])
+forward_old = "md5((l.frontmatter->'self_paced_activities'->0 - 'id')::text)"
+forward_new = "md5(((l.frontmatter->'self_paced_activities'->0) - 'id'::text)::text)"
+rollback_old = "l.frontmatter->'self_paced_activities'->0 - 'id'"
+rollback_new = "(l.frontmatter->'self_paced_activities'->0) - 'id'::text"
+
+forward_text = forward.read_text(encoding='utf-8')
+rollback_text = rollback.read_text(encoding='utf-8')
+if forward_text.count(forward_old) != 2 or rollback_text.count(rollback_old) != 1:
+    print('P2_REMEDIATION_SOURCE_CORRECTION_STOP')
+elif forward_new in forward_text or rollback_new in rollback_text:
+    print('P2_REMEDIATION_SOURCE_CORRECTION_STOP')
+else:
+    forward.write_text(forward_text.replace(forward_old, forward_new), encoding='utf-8')
+    rollback.write_text(rollback_text.replace(rollback_old, rollback_new), encoding='utf-8')
+    print('P2_REMEDIATION_SOURCE_CORRECTION_LOCAL_PASS')
+PY
+)"
+else
+  source_edit_marker='P2_REMEDIATION_SOURCE_CORRECTION_STOP'
+fi
+
+printf '%s\n' "$source_edit_marker"
+
+if [ "$source_edit_marker" = 'P2_REMEDIATION_SOURCE_CORRECTION_LOCAL_PASS' ]; then
+  git diff --check
+  diff_check_rc=$?
+  git diff --quiet -- "$forward" "$rollback"
+  diff_rc=$?
+  changed_lines="$(git diff -- "$forward" "$rollback" | grep -Ec '^[+-][^-+]')"
+else
+  diff_check_rc=1
+  diff_rc=0
+  changed_lines=0
+fi
+
+if [ "$diff_check_rc" -eq 0 ] \
+  && [ "$diff_rc" -eq 1 ] \
+  && [ "$changed_lines" = '6' ]; then
+  git diff -- "$forward" "$rollback"
+  shasum -a 256 "$forward" "$rollback"
+  printf '%s\n' 'P2_REMEDIATION_SOURCE_CORRECTION_REVIEW_READY'
+else
+  printf '%s\n' 'P2_REMEDIATION_SOURCE_CORRECTION_STOP'
+fi
+
+unset forward rollback source_edit_marker diff_check_rc diff_rc changed_lines
+```
+
+**Expected:** exactly the three intended source-line replacements, two changed files, clean
+whitespace check, two new SHA-256 values, and:
+
+```text
+P2_REMEDIATION_SOURCE_CORRECTION_REVIEW_READY
+```
+
+**Stop:** on either `P2_REMEDIATION_SOURCE_CORRECTION_STOP` marker, do not modify files further,
+commit, run a migration, or access Aurora. Return the marker plus the safe `git diff` summary only.
+On `REVIEW_READY`, return the displayed diff and hashes. Arena reviews those exact bytes before the
+Founder commits the source correction; no live mutation follows automatically from this local edit.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: SOURCE PRECEDENCE DEFECT CONFIRMED / R1.6 COMPLETE-ARTIFACT SOURCE SWEEP ACTIVE
+P2_REMEDIATION: THREE-LINE PLATFORM SOURCE CORRECTION READY / LOCAL DIFF REVIEW NEXT
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -491,3 +592,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | The single R3 attempt stopped inside its explicit transaction at source line 150 (`invalid input syntax for type integer: "id"`), before `COMMIT`/pass. No retry is permitted. R1.4 performs only the targeted read-only artifact check and source-context capture before a separately reviewed source correction. |
 | v1.0 | 2026-11-13 | R1.4 proved rollback: target ledger remains `0`; `activity_id`, the zero-argument enforcement function, and enforcement trigger remain absent. The supplied source window did not contain the parse-sensitive expression, so R1.5 is limited to exact tracked-expression discovery; no patch is inferred. |
 | v1.0 | 2026-11-13 | R1.5 identified both failing forward `md5` expressions (lines 131/400): unparenthesized JSON key removal causes PostgreSQL's integer-cast error. The explicit JSONB-minus-text correction is defined; R1.6 sweeps forward/rollback/test artifacts before any source change. |
+| v1.0 | 2026-11-13 | R1.6 confirmed exactly three affected expressions: forward lines 131/400 and rollback line 117; no test instance. R1.7's three-line local source correction was fixture-validated and renders an exact diff plus new hashes for review, without database access or commit. |
