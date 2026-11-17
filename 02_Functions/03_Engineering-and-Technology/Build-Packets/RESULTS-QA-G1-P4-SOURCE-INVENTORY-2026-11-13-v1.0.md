@@ -91,5 +91,10 @@ manifest and static consistency test, without creating assessment items or conte
 - read committed source as text only; and
 - use no database, service, migration, environment, or external connection.
 
-This slice improves coverage control but does not close P4. It must not begin until the Founder
-approves the specific source-only scope, and no content/SME claim may accompany it.
+This slice improves coverage control but does not close P4. The Founder subsequently directed
+automatic sequential progression through the next safe tracker action; its specific, still
+preflight-only scope is now recorded in
+`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`. Its first branch guard correctly stopped
+on the active P3 feature checkout before any source read or mutation; the packet now uses the
+already-inventoried pinned local Git baseline object without switching the P3 branch. No content/SME
+claim may accompany it.
