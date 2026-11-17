@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: pipeline-migrate-executor-source-discovery
+status: unsafe-executors-rejected-target-migration-source-discovery
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -115,10 +115,39 @@ printf '%s\n' 'P2_REMEDIATION_WORKFLOW_SOURCE_CAPTURED'
 ```
 
 This reads tracked source only. It does not invoke `npm`, `tsx`, a migration runner, a database
-connection, a secret, or GitHub Actions. Stop and report the captured source if either path is
-absent or the source reveals an unbounded/unreviewable migration-selection or credential path.
+connection, a secret, or GitHub Actions.
 
-## 3. Stage R2 — executor-specific migration plan (prepared after R1.1)
+### R1.1 outcome — candidate executors rejected
+
+The Founder supplied the tracked source. It establishes both candidates are prohibited:
+
+- `pipeline/migrate.ts` unconditionally drops and recreates the entire `public` schema, runs every
+  SQL migration alphabetically, and applies broad grants. **Never run `npm run db:migrate` against
+  Aurora or any production-like target.**
+- `.github/workflows/platform-deploy.yml` uses Supabase Secrets, the Supabase CLI, `supabase link`,
+  and `supabase db push`. Supabase is not the active production runtime, and A3 does not permit
+  GitHub Actions deployment/secrets/database access. **Never dispatch this workflow.**
+
+No approved Aurora/RDS migration executor exists in the confirmed source. The executor discovery
+stage stopped safely; no command was run beyond tracked-source display.
+
+### R1.2 — exact target-migration source discovery (authorized, no mutation)
+
+Read only the locked target migration and source references to its version. Run in the same clean,
+confirmed `academy-platform` checkout:
+
+```zsh
+git show --no-ext-diff HEAD:supabase/migrations/20261116000000_harden_fde_activity_evidence.sql | sed -n '1,420p'
+printf '%s\n' 'P2_REMEDIATION_TARGET_MIGRATION_SOURCE_CAPTURED'
+git grep -n '20261116000000\|harden_fde_activity_evidence' -- . ':!node_modules' 2>/dev/null | head -n 120
+printf '%s\n' 'P2_REMEDIATION_TARGET_MIGRATION_REFERENCES_CAPTURED'
+```
+
+This reads tracked source only. It does not run SQL, invoke a migration tool, access a database,
+read a secret, or change a file. Its output is used only to construct a new bounded Aurora/RDS
+executor and postcondition plan; it is not migration authorization.
+
+## 3. Stage R2 — executor-specific migration plan (prepared after R1.2)
 
 Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
 adds its exact command to this packet. The plan must state:
@@ -146,7 +175,7 @@ R1/R2 or the post-apply validation sequence.
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: R1 SOURCE PREFLIGHT PASS / R1.1 PIPELINE SOURCE DISCOVERY ACTIVE
+P2_REMEDIATION: UNSAFE EXECUTORS REJECTED / R1.2 TARGET MIGRATION SOURCE DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -157,3 +186,4 @@ G1: BLOCKED
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial staged remediation packet after live read-only evidence proved the target hardening migration/function/trigger absent. R1 is source-only; R3 requires one Founder confirmation at the real migration mutation point. |
 | v1.0 | 2026-11-13 | R1 passed exact-source/hash validation. Candidate discovery found `db:migrate` → `pipeline/migrate.ts`; R1.1 reads its tracked source and the workflow only before executor selection. |
+| v1.0 | 2026-11-13 | R1.1 source evidence rejected both candidates: `db:migrate` resets the full `public` schema and workflow uses prohibited Supabase deployment. R1.2 target-migration source discovery is active. |
