@@ -14,6 +14,7 @@ related:
   - "[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
   - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P4, P5, implementation, platform, production-live]
 ---
@@ -157,15 +158,25 @@ unexpected output. Return only the marker/current SHA/path names already printed
 preserved feature branch, delete/reset a worktree, pull/fetch, edit source, run tests, inspect
 configuration, or contact an external service.
 
-2. **P4 implementation first.** Make the smallest coherent source change that materialises the
+2. **P4 binding input (captured).** Consume
+   `[[RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0]]` and its deterministic Vault
+   manifest (`SHA-256 6cca20a762ab1dbb93df41536b119d03a88dd7991c36694b8c0230e0ef7e3d1c`). It binds all
+   336 existing item IDs across all 36 chapters and preserves their ratified 6+2 or 9+3 chapter
+   density. The loader must retain the two explicit `hold-not-approvable` source-quote gaps
+   (`F1-U1-MCQ-02`, `F1-U1-MCQ-05`); it must not manufacture a quote, silently omit an item, or use
+   generic 15-MCQ logic to mask the hold.
+3. **P4 implementation first.** Make the smallest coherent source change that materialises the
    ratified FDE banks and validates FDE coverage/key isolation/progression contract. Keep content
-   representation deterministic and reviewable.
-3. **P5 implementation second.** Build the capstone/viva flow on actual discovered Platform
+   representation deterministic and reviewable. Use the FDE binding manifest's per-chapter density
+   contract rather than an unmodified generic 15-MCQ loader. A reviewable source guard may prove the
+   explicit holds, but it must not claim all 336 items are approvable until separately authorized,
+   ratified source anchors exist for the two held records.
+4. **P5 implementation second.** Build the capstone/viva flow on actual discovered Platform
    primitives. Add an explicit FDE certificate-path guard/unavailable state; do not create policy.
-4. **Reviewable source proof.** Run only source-isolated tests that do not import application pools,
+5. **Reviewable source proof.** Run only source-isolated tests that do not import application pools,
    configuration, environment, databases, cloud services, Docker, or external services. Record exact
    file list, baseline, static-test result, and stop conditions in a result artefact.
-5. **Normal review/merge path.** Commit and open reviewable source PRs only after source proof passes.
+6. **Normal review/merge path.** Commit and open reviewable source PRs only after source proof passes.
    A merge, deployment, migration execution, CI rerun, or production validation is a later gate and
    is not authorized by this packet.
 
