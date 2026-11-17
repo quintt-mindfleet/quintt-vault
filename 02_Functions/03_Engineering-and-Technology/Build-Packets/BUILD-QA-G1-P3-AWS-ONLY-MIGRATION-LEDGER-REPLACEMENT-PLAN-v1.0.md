@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1/P3 — AWS-only migration-ledger replacement plan"
 type: build-plan
-status: w1-source-discovery-pass-ledger-design-decision-pending
+status: proposed-w1-ledger-design-contract-founder-review-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -14,6 +14,7 @@ related:
   - "[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]"
   - "[[AWS-Activate-Credit-and-Supabase-Migration-v1.0]]"
   - "[[ADR-ENG-002-AWS-Demo-Hosting-v1.0]]"
+  - "[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]"
 tags: [build-plan, quintuple-academy, G1, P3, aws-only, rds, migrations, supabase-decommission]
 ---
 
@@ -118,6 +119,13 @@ identity, or target dry-run/audit semantics. These are W1 design decisions, not 
 
 No source edit, test, migration, cloud/database action, or configuration/secret inspection occurred.
 
+The Founder then authorized preparation—not acceptance—of the recommended W1 design contract:
+`[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`. It proposes Platform-owned
+AWS migration assets/runner, an application-owned `platform_migrations` ledger, raw-byte SHA-256
+manifest integrity, an advisory-lock/transaction-normalized apply model, plan/apply separation, and
+forward-only correction with RDS snapshot/PITR recovery. Founder review remains required before any
+source implementation.
+
 ### W2 — Existing migration-chain transition
 
 1. Determine whether to transform the existing migration source into an AWS bootstrap chain or to
@@ -189,8 +197,7 @@ This plan does not authorize:
 
 ## 7. Next authorization gate
 
-The next gate is a Founder-approved W1 ledger **design contract**. It must select the
-application-owned RDS ledger identity/schema, migration-runner ownership/location, version and
-checksum rules, atomicity, locking, duplicate/retro-version behavior, dry-run/audit evidence, and
-rollback/recovery posture before any Platform/API source implementation begins. No direct Platform
-code edit is authorized by this planning artifact.
+The next gate is Founder review and explicit acceptance or amendment of
+`[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`. No direct Platform/API code
+edit is authorized until that contract is accepted and a subsequent bounded implementation packet
+locks the exact repository/file scope.
