@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — Aurora academy_admin controlled credential rotation"
 type: build-packet
-status: approved-for-stage-1-service-route-preflight
+status: blocked-convergence-preflight-stop
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal and AWS Console
@@ -41,10 +41,12 @@ requires a fresh explicit approval.
 - **2026-11-13:** Founder supplied the exact approval phrase for this packet in the Arena control
   conversation. Stage 1A returned `AURORA_ROTATION_TARGET_PASS`: the Founder-local, read-only AWS
   control-plane check confirmed the intended `academy-prod` target was available with the expected
-  master username. The approved packet is now at **Stage 1B service-route preflight**; later stages
-  remain conditional on the preceding documented `PASS` marker. No AWS/Aurora mutation, service
-  configuration rewrite, restart, migration, deployment, or database query has occurred under this
-  approval at the time of this record.
+  master username. Stage 1B then returned `AURORA_ROTATION_CONVERGENCE_STOP`. The deliberately
+  value-free preflight marker does not identify which protected local/host/service invariant failed,
+  and no secret-bearing diagnostic is authorized by this packet. The approval is therefore expired;
+  a later retry or diagnostic requires a new, explicitly approved named packet. No AWS/Aurora
+  mutation, service configuration rewrite, restart, migration, deployment, or database query
+  occurred under this approval.
 
 The Founder keeps exclusive custody of the candidate password throughout the operation. It is
 entered only into the authorized AWS Console password fields and private, no-echo local/remote
@@ -177,3 +179,4 @@ G1: BLOCKED
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial Founder-only, credential-safe controlled rotation packet. Requires exact contemporaneous approval, encrypted Founder custody, target/convergence preflight, blind service update, secret-free verification, cleanup, and a separate P2 audit afterwards. |
 | v1.0 | 2026-11-13 | Records exact Founder approval and clarifies the secret-free Stage 1A target and Stage 1B service-route markers. This does not expand the approved scope or authorize a credential value disclosure. |
+| v1.0 | 2026-11-13 | Stage 1A passed. Stage 1B returned `AURORA_ROTATION_CONVERGENCE_STOP`; the value-free marker does not identify a cause. Approval is expired, and no credential/Aurora/service mutation occurred. |
