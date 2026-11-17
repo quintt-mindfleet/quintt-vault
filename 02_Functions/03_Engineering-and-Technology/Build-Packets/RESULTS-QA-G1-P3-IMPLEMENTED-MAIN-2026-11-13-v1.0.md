@@ -98,10 +98,15 @@ durable source for audited Tutor usage and recognized unavailable failures; API 
 is durable for its represented pending/succeeded/verified transitions. Generic upstream Tutor
 errors remain un-audited and no additional payment taxonomy was discovered. Platform alignment
 confirmed tenant-safe aggregate boundaries but no safe existing outcome/transition measures.
-`[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]` closes source mapping `PASS`, and
-`[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` has passed source-only preflight and now
-validates static test contracts before OpenCode implementation. P3 cannot be marked `PASS` by
-inventing a source, exposing raw learner data, or weakening tenant isolation.
+`[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]` closes source mapping `PASS`. The
+S2 result in `[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` returned both capture
+markers and classified the source-only proof path: the API global Vitest suite is rejected because
+its payment-activation test is database/environment-dependent; the Platform RLS suite and nested
+contract build are not approved; only the specified Node static/unit test plus API lint/build may
+run after the bounded edit. OpenCode may now implement only the locked API/Platform source files
+and execute only those approved checks. P3 cannot be marked `PASS` by inventing a source, exposing
+raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing
+runtime behavior.
 
 ## Unchanged gates and production posture
 

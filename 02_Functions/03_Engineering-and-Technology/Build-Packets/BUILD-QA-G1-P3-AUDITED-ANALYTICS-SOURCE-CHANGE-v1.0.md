@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-preflight-pass-test-contract-validation-active
+status: source-change-test-contracts-classified
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -177,6 +177,80 @@ fi
 run it or substitute another command. Return the safe source-only output so Arena can constrain or
 reject the proposed implementation path.
 
+### S2 outcome — static test contracts classified
+
+Both expected capture markers were returned at the pinned, clean source heads. No test, build,
+lint, migration, database, cloud, configuration, or runtime command was run during S2.
+
+| Repository | Discovered command or context | Classification | Disposition |
+|---|---|---|---|
+| Academy API | `test=vitest run` | **REJECTED** | It is an unrestricted suite command. The displayed `tests/payment-activation.test.ts` explicitly runs against a local historical Supabase stack, has an environment dependency, opens a pool, and directly writes payment/audit data. It is not an eligible P3 static/unit command. Do not run it, and do not use Supabase in any form. |
+| Academy API | `tests/relay.test.ts` | **NOT A PROVEN TARGET** | The narrow matching context did not expose assertions for the required action taxonomy or generic-upstream durable audit. It must not be treated as proof for this change. |
+| Academy API | `lint=eslint src/**/*.ts` | **APPROVED STATIC CHECK** | This is a source-file lint command only. It may run after the bounded source edit; it is not a database or environment test. |
+| Academy API | `build=tsc` | **APPROVED STATIC CHECK** | This is a TypeScript compilation command only. It may run after the bounded source edit; it is not a database or environment test. |
+| Academy Platform | `test=tsx --test tests/rls.test.ts` | **REJECTED** | It is not the analytics contract test and S2 provides no basis to classify it as source-only or environment-free. Do not run or substitute it. |
+| Academy Platform | `node --test contracts/analytics/read-models.test.mjs` | **APPROVED STATIC/UNIT CHECK** | The existing source-only contract test asserts generated tenant-bound aggregate SQL, predicate allowlists, prohibited-field absence, and source relation documentation. It reads tracked source text only and does not connect to a database. |
+| Academy Platform | `build:contracts=npm --prefix contracts run build` | **NOT APPROVED** | S2 captured only the wrapper; the nested command was not inspected and is not needed for P3 proof. Do not run it. |
+| Academy Platform | `db:migrate=tsx pipeline/migrate.ts` | **CATEGORICALLY PROHIBITED** | Never run it for P3. |
+
+The use of historical `supabase/` paths in the Platform contract is source-layout evidence only.
+It is not an active runtime authority and does not authorize a Supabase query, CLI, cloud access,
+configuration access, migration, or local stack.
+
+### S3 — permitted source-only implementation and proof contract
+
+The test contract is now sufficiently bounded for OpenCode's non-frontend source-only lane. It may
+change only these tracked source files and add the named API static test:
+
+- Academy API: `src/routes/relay.ts`, `src/repositories/PaymentRepository.ts`, and new
+  `tests/p3-audited-analytics-source.test.mjs`;
+- Academy Platform: `contracts/analytics/read-models.mjs`,
+  `contracts/analytics/read-models.test.mjs`, and `contracts/analytics/README.md`.
+
+No migration/schema source, configuration, environment file, runtime/deployment code, frontend,
+cloud resource, database, or historical Supabase asset may change. The API test must be a Node
+built-in source assertion test: it may read only the two named tracked API source files and must not
+import the application, load environment/configuration, make a network request, create a pool, or
+open a database connection.
+
+After the source edit, the complete approved command set is exactly:
+
+```zsh
+# Academy API — source-only assertions, then static source checks
+node --test tests/p3-audited-analytics-source.test.mjs
+npm run lint
+npm run build
+
+# Academy Platform — existing isolated source-only contract test
+node --test contracts/analytics/read-models.test.mjs
+```
+
+The new API static test must prove all of the following from the tracked source text:
+
+1. `src/routes/relay.ts` emits exactly the four Tutor action codes
+   `TUTOR_RELAY_ANSWER`, `TUTOR_RELAY_ABSTAIN`, `TUTOR_RELAY_UNAVAILABLE`, and
+   `TUTOR_RELAY_UPSTREAM_FAILURE` through the immutable audit append path;
+2. the recognized `isTutorUnavailable` 503 branch persists
+   `TUTOR_RELAY_UNAVAILABLE`, while the generic non-503/transport upstream-error branch persists
+   `TUTOR_RELAY_UPSTREAM_FAILURE` before its `UPSTREAM_ERROR` 502 response;
+3. a required Tutor audit write failure remains a hard stop that withholds the normal response; and
+4. `src/repositories/PaymentRepository.ts` emits `PAYMENT_PENDING` when it appends the represented
+   pending ledger row, `PAYMENT_SUCCEEDED` when it appends the represented succeeded row, and
+   retains `PAYMENT_VERIFIED` for settlement/activation—without inventing failed, refunded,
+   cancellation, chargeback, or reversal actions.
+
+The Platform test must be extended to prove that its tenant-filtered, single-relation
+`public.audit_log` aggregate contract counts only these seven action values; projects neither
+action nor payload; remains parameter-bound; and documents the represented coverage plus the
+explicitly unrepresented commerce transitions. Existing `payments` measures remain current-state
+measures, not a transition history.
+
+**Hard stop:** do not run `npm test`, `tsx --test tests/rls.test.ts`, `npm run build:contracts`,
+`npm run db:migrate`, any migration command, or any command that starts a database, requires an
+environment, accesses Supabase/AWS/RDS/cloud/secrets, or calls a service. If the bounded edit cannot
+satisfy the assertions with the approved commands alone, stop and return the source diff for Arena
+review; do not widen scope.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -197,7 +271,7 @@ starts a database or contacts an environment.
 
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
-P3_SOURCE_CHANGE: PREFLIGHT PASS / STATIC TEST-CONTRACT VALIDATION ACTIVE
+P3_SOURCE_CHANGE: PREFLIGHT PASS / TEST CONTRACTS CLASSIFIED / SOURCE-ONLY IMPLEMENTATION READY
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -208,3 +282,4 @@ G1: BLOCKED — P3, P4, P5
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial bounded source-only API/Platform proposal after source discovery mapped Academy API audit/payment persistence and identified the action-coded analytics delta needed for P3. |
 | v1.0 | 2026-11-13 | S1 passed cleanly at API `6c84d444` and Platform `33794c9`; it identified exact relay/payment-activation and analytics static-test candidates. S2 reads only script text and narrow source/test context; it does not execute a command or access an environment. |
+| v1.0 | 2026-11-13 | S2 returned both expected capture markers. It rejects the API global Vitest suite because its payment-activation test is DB/environment-dependent, rejects Platform's unrelated RLS suite and uninspected nested build, and retains only source-only Node/static checks. S3 locks the seven action values, changed-file boundary, exact post-edit checks, and required assertions before OpenCode implementation. |
