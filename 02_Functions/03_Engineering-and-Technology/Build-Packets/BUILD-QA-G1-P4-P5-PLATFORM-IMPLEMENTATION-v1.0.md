@@ -1,0 +1,125 @@
+---
+title: "BUILD-QA-G1 — P4/P5 Platform Implementation Activation"
+type: build-packet
+status: packet-approved-source-only
+version: v1.0
+date: 2026-11-13
+gate: G1
+work_items: [P4, P5]
+implementation_owner: Arena 2 / Academy Platform
+review_owner: Arena 1
+classification: internal
+related:
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+  - "[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
+  - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]"
+tags: [build-packet, quintuple-academy, G1, P4, P5, implementation, platform, production-live]
+---
+
+# BUILD-QA-G1 — P4/P5 Platform Implementation Activation
+
+## 1. Authority and priority
+
+Amendment A7 makes platform development and production-live evidence the sole active Arena objective.
+This packet activates the next product-development slice: source-only Academy Platform implementation
+for P4 assessment delivery and P5 capstone/viva workflow. It replaces further standalone P4/P5
+governance investigation with implementation work.
+
+The current Arena checkout is the Vault only. Source implementation must occur in a clean, dedicated
+Academy Platform worktree under the Arena 2 code lane; no Platform source is to be copied, fabricated,
+or edited in this Vault repository.
+
+## 2. Bounded product scope
+
+### P4 — FDE assessment delivery and mastery progression
+
+Implement the existing, ratified FDE assessment package as a reviewable Platform source slice:
+
+1. bind the 36 canonical FDE chapters and 12 unit gates to the ratified assessment-bank material;
+2. preserve answer-key isolation: correct MCQ options and SA canonical answers remain server-side and
+   are never returned in an ordinary learner item-delivery response;
+3. implement or complete deterministic MCQ attempts, best-attempt mastery, unlimited retry, and the
+   95% unit-progression rule using the approved Platform model; and
+4. make the FDE coverage/data path reviewable and testable without inventing, changing, or silently
+   dropping the ratified assessment content.
+
+The ratified existing apparatus fingerprint is:
+
+```text
+FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
+```
+
+### P5 — FDE capstone and viva workflow
+
+Implement the existing, ratified FDE capstone/viva apparatus as a reviewable Platform source slice:
+
+1. versioned capstone submission with required AI-use disclosure;
+2. assessor-assignment scope and recorded viva result flow;
+3. rubric-linked score/result persistence, including `pass`, `referred`, and `fail`; and
+4. learner-safe result/status presentation contracts without exposing assessor-only apparatus.
+
+**Certificate rule:** certificate issuance, public verification claim, revocation/correction policy,
+and appeal flow are not part of this implementation slice. The selected policy bundle is
+`ADR-P-005+SPEC-AE-001` at
+`c7582d82404d155403279b4682f1249bd828a4877670e61b18f4630c59de5c08`; its remaining policy gaps are
+deliberately deferred. The FDE certificate path must remain unavailable/disabled rather than inferred
+or implemented by analogy.
+
+## 3. Execution sequence
+
+1. **Dedicated source-worktree preflight.** Start from the approved Platform `main` successor of
+   `0845f4167b9251c6e6143f7141e2032becc5572d`, clean and separate from the preserved P3 branch.
+   Identify the existing assessment tables/contracts, capstone/viva primitives, migrations, API
+   ownership boundary, and isolated static-test style. This is a source read only; it must not use
+   environment/configuration values, secrets, services, a database, cloud, or learner data.
+2. **P4 implementation first.** Make the smallest coherent source change that materialises the
+   ratified FDE banks and validates FDE coverage/key isolation/progression contract. Keep content
+   representation deterministic and reviewable.
+3. **P5 implementation second.** Build the capstone/viva flow on actual discovered Platform
+   primitives. Add an explicit FDE certificate-path guard/unavailable state; do not create policy.
+4. **Reviewable source proof.** Run only source-isolated tests that do not import application pools,
+   configuration, environment, databases, cloud services, Docker, or external services. Record exact
+   file list, baseline, static-test result, and stop conditions in a result artefact.
+5. **Normal review/merge path.** Commit and open reviewable source PRs only after source proof passes.
+   A merge, deployment, migration execution, CI rerun, or production validation is a later gate and
+   is not authorized by this packet.
+
+## 4. Non-negotiable limits
+
+- Do not author, paraphrase, or alter assessment questions, keys, rubric dimensions, scores,
+  capstone criteria, certificate eligibility, or learner claims.
+- Do not access or print credentials, `.env`, connection strings, certificates, secrets,
+  learner/application data, or configuration values.
+- Do not execute migrations, access AWS/RDS/Supabase, deploy, call a service, use Docker, rerun broad
+  CI, or claim production compatibility.
+- Do not merge/reopen/rerun P3 PR #20 or Platform PR #22. Their normal review path remains separate.
+- Stop rather than infer a schema/API/content mapping or reuse generic machinery without proving its
+  FDE-safe contract from source.
+
+## 5. Source-only acceptance and stop conditions
+
+The implementation lane may report `SOURCE_PROOF_PASS` only when all are true:
+
+- exact approved Platform baseline and changed-file list are recorded;
+- every changed content binding traces to the ratified apparatus manifest, without content mutation;
+- all 36 chapter and 12 unit coverage obligations are mechanically asserted;
+- learner delivery cannot serialise MCQ keys or SA canonical answers except through the explicitly
+  approved post-submit SA self-assessment result boundary;
+- P4 mastery/progression and P5 capstone/viva result contracts are statically tested in isolation;
+- the FDE certificate path is explicitly unavailable; and
+- no prohibited resource/configuration/production action occurred.
+
+Stop and return a compact source finding if the clean dedicated Platform worktree, required primitive,
+coverage/content binding, isolation proof, or isolated test boundary is unavailable. Do not replace a
+missing contract with a guessed implementation.
+
+## 6. Current disposition
+
+```text
+P4_PLATFORM_IMPLEMENTATION: PACKET APPROVED — SOURCE-ONLY / NOT PASS
+P5_CAPSTONE_VIVA_IMPLEMENTATION: PACKET APPROVED — SOURCE-ONLY / CERTIFICATE UNAVAILABLE / NOT PASS
+P3: PR REVIEW PENDING — NO MERGE
+G1: BLOCKED — P3, P4, P5
+```
