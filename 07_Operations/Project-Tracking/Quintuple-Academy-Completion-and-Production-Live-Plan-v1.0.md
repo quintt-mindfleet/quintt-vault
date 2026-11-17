@@ -32,6 +32,19 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > without a Founder-approved amendment recorded in this plan or a linked execution record. A
 > successful command alone is not completion: its stated acceptance evidence is required.
 >
+> **Founder delivery directive — completion over process, effective immediately.** The Platform
+> launch is overdue against the Founder-stated 15 November target. The controlling objective is
+> complete Platform delivery, not incremental documentation. Work must run in delivery mode:
+> source implementation, relevant tests/CI, prompt clean merge, then the next dependency. Gates
+> are acceptance checkpoints and do not impose a serial documentation queue or prevent parallel
+> source/CI work across G1–G7. Do not create or update a standalone governance/result/design record
+> for a discovery, branch operation, review acknowledgement, static-test checkpoint, or other
+> intermediate step. Update this single tracker only after a whole work item is materially complete
+> (for example P3), after a material CI/implementation blocker requires a decision, or at a final
+> release/prod-evidence boundary; batch related outcomes in that update. This directive supersedes
+> any contrary pacing or documentation convention, but not security controls, explicit scope
+> boundaries, or the current source-and-CI-only authorization boundary.
+>
 > **Amendment A1 — 2026-11-13, Founder direction.** Pre-generated, segment/block-aligned
 > tutor voice-over assets are a governed product-delivery requirement for the production-live
 > plan. The authoritative batch manifest is prepared at
