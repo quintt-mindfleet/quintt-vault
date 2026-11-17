@@ -49,9 +49,13 @@ It is not authority to access Supabase or an active runtime.
 > **Active execution note — 2026-11-13:** Sections S1 through S3g are retained only as historical
 > evidence. **Do not execute any command in those sections.** The one-run `S3g-OC` exception
 > succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
-> `lessons.id` pairs from the pinned migration object without content output. OpenCode is now
-> authorized only for the two-file manifest/test implementation below; its no-migrations control
-> resumes, and it must not run the static test.
+> `lessons.id` pairs from the pinned migration object without content output. OpenCode then drafted
+> the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
+> static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
+> `feat/p4-fde-lesson-universe-manifest`. PR #23 is open against `main`, has one successful automatic
+> check, and the Founder has approved a normal merge. The Founder browser confirms verified merge
+> commit `0845f41` on `main`, with parents `33794c9` and `854770e`, for PR #23. The source-only
+> manifest control is therefore `IMPLEMENTED_MAIN`; no production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1072,11 +1076,141 @@ Do not run any command after writing. Return only: the two changed paths, their 
 P4_FDE_MANIFEST_IMPLEMENTATION_DRAFTED. Do not return a diff or file contents.
 ```
 
-After OpenCode returns, the Founder—not OpenCode—may run only:
+**Draft result:** OpenCode created the two authorized paths and reported the expected draft marker.
+The reported file hashes are:
+
+```text
+contracts/fde/lesson-universe.mjs bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424
+contracts/fde/lesson-universe.test.mjs d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66
+P4_FDE_MANIFEST_IMPLEMENTATION_DRAFTED
+```
+
+OpenCode additionally displayed its file contents despite the no-diff instruction. The displayed
+material contained only the permitted manifest identities and static-parser code—no raw migration,
+learner, assessment, configuration, or secret value—but that output-protocol deviation is recorded.
+Do not ask it to display the files again.
+
+**Founder test command:** run this only when the worktree is pinned and contains exactly the two
+reported untracked files. It proves source consistency locally; it is not an OpenCode action.
 
 ```zsh
-node --test contracts/fde/lesson-universe.test.mjs
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
+worktree_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
+  && [ "$worktree_status" = "$expected_status" ]; then
+  node --test contracts/fde/lesson-universe.test.mjs
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_STATIC_TEST_STOP'
+fi
+
+unset baseline expected_status worktree_status
 ```
+
+**Executed result:** the guarded command passed both static tests (`pass 2`, `fail 0`) in
+177.771749 ms. The precondition guard therefore also established the pinned baseline and exact
+two-file worktree state before Node read the local committed migration text. No application/runtime,
+database, cloud, configuration, or service action occurred.
+
+### Founder source-preservation commit and push
+
+**Machine / terminal:** Founder Mac, same clean P4 worktree after the passing static test.
+
+**Purpose:** commit and push exactly the verified two-file source-control delta to the existing
+`feat/p4-fde-lesson-universe-manifest` branch. This is a reviewable source change only; it is not a
+deployment, migration, runtime, or production mutation.
+
+```zsh
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+expected_branch='feat/p4-fde-lesson-universe-manifest'
+expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
+worktree_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
+current_branch="$(git branch --show-current 2>/dev/null)"
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
+  && [ "$current_branch" = "$expected_branch" ] \
+  && [ "$worktree_status" = "$expected_status" ]; then
+  git add contracts/fde/lesson-universe.mjs contracts/fde/lesson-universe.test.mjs
+  git diff --cached --check
+  if [ "$?" -eq 0 ]; then
+    if git commit -m 'feat(academy): add FDE lesson universe manifest'; then
+      if git push -u origin "$current_branch"; then
+        printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_PUSHED'
+      else
+        printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+      fi
+    else
+      printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+    fi
+  else
+    printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+  fi
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+fi
+
+unset baseline expected_branch expected_status worktree_status current_branch
+```
+
+**Executed result:** `854770e feat(academy): add FDE lesson universe manifest` committed exactly
+the two verified files (422 inserted lines) and pushed the new
+`origin/feat/p4-fde-lesson-universe-manifest` branch. The worktree now tracks that remote branch.
+
+### Founder pull-request preservation
+
+**Machine / terminal:** Founder GitHub browser session, using the PR URL printed by the successful
+push:
+
+```text
+https://github.com/quintt-ai/academy-platform/pull/new/feat/p4-fde-lesson-universe-manifest
+```
+
+**Purpose:** open a reviewable source-only PR from
+`feat/p4-fde-lesson-universe-manifest` into `main`. Arena's GitHub CLI could not resolve the private
+Academy Platform repository, so it cannot create this PR on the Founder's behalf from the Vault
+workspace. Do not reconnect or expose credentials in response to this record.
+
+**Title:**
+
+```text
+feat(academy): add FDE lesson universe manifest
+```
+
+**Body:**
+
+```text
+## Scope
+- Adds an immutable 36-pair FDE chapter-to-lessons.id manifest.
+- Adds an isolated Node static source-consistency test.
+
+## Structural evidence
+- Pinned learner-content baseline: d94db1163126ba3264be053defe405b1e4b72519
+- Source capture: 72 FDE documents, 36 canonical chapters, 36 explicit lesson inserts, and 36 matching frontmatter assertions.
+- Canonical mapping SHA-256: 2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a
+- Founder static test: pass 2, fail 0.
+
+## Boundaries
+No migration, schema, API/frontend, runtime, cloud, database, configuration, CI, deployment, assessment item, answer-key, score, or learner-content change is included.
+
+## P4 status
+This source control does not complete P4. Founder- and named-SME-approved FDE assessment content remains blocked.
+```
+
+**Executed result:** Academy Platform PR [#23](https://github.com/quintt-ai/academy-platform/pull/23)
+is open with base `main`, head `feat/p4-fde-lesson-universe-manifest`, one commit (`854770e`), two
+changed files (422 additions), no conflicts, zero conversation/review comments, and one successful
+`Academy Platform CI / build-and-test (pull_request)` check (run `44133944143`, 27 seconds).
+
+**Executed disposition:** the Founder approved normal merge of PR #23. Arena executed the required
+`gh pr merge 23 --repo quintt-ai/academy-platform --merge` command, but its GitHub connection
+returned a repository-resolution error. The Founder then completed the approved browser merge; PR #23
+is successfully merged and closed at verified main commit `0845f41`, with parents `33794c9` and
+`854770e`. Do not retry Arena `gh` in this lane until its GitHub repository access is reconnected.
+
+**Mainline result:** the two-file manifest/static-test source control is `IMPLEMENTED_MAIN` at
+`0845f41`. Do not delete the source branch, dispatch CI, or perform any
+deployment/runtime/database/cloud action under this result.
 
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
@@ -1085,7 +1219,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: CAPTURE VERIFIED / TWO-FILE SOURCE-ONLY IMPLEMENTATION AUTHORIZED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: IMPLEMENTED_MAIN AT 0845f41
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1112,3 +1246,10 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | `TOP_LEVEL_CHAPTER_V3` executed and again stopped at `FDE_DOCUMENT_COUNT` without outputting a mapping or content. Repeated speculative parser changes are retired. Further capture requires a new Founder decision. OpenCode remains prohibited from migration access unless the Founder records a narrow exception with output, storage, and no-mutation limits. |
 | v1.0 | 2026-11-13 | Founder selected the narrow OpenCode migration-read exception. `S3g-OC` authorizes one in-memory read of only the pinned FDE migration object in the clean P4 worktree, with strict no-content-output/storage, no-mutation, no-environment/service/cloud/network, and no-manifest/test boundaries. It must return one safe capture or safe stop marker. |
 | v1.0 | 2026-11-13 | `S3g-OC` captured all 72 documents, 36 canonical chapters, 36 explicit lesson inserts, 36 matching assertions, and 36 chapter-to-`lessons.id` mappings. Arena independently validated cardinality, formats, uniqueness, foundation distribution, and canonical mapping digest `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The migration-read exception is consumed; only the two-file implementation is now authorized. |
+| v1.0 | 2026-11-13 | OpenCode drafted only the authorized manifest/test pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424` and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`. It displayed code despite the no-diff output instruction; no raw source/learner/assessment/configuration/secret value was reported. The only active action is the guarded Founder static test. |
+| v1.0 | 2026-11-13 | The guarded Founder Node static test passed 2/2 (`fail 0`) in 177.771749 ms. The active next action is a guarded two-file source commit/push on the existing P4 branch; no PR, deployment, migration, runtime, database, cloud, configuration, or P4 completion is authorized by this result. |
+| v1.0 | 2026-11-13 | The guarded source preservation completed: `854770e` commits exactly the two verified files and is pushed to `origin/feat/p4-fde-lesson-universe-manifest`. Founder PR preservation is active; no merge/auto-merge, CI dispatch, deployment, or P4 completion is authorized. |
+| v1.0 | 2026-11-13 | Academy Platform PR #23 is open against `main` with the verified two-file/422-addition delta, zero review comments, no conflict, and successful automatic `build-and-test` check run `44133944143`. Mainline merge is awaiting explicit Founder review/merge disposition; this PR does not resolve the assessment/SME blocker or P4. |
+| v1.0 | 2026-11-13 | Founder approved normal merge of PR #23. Arena executed the required `gh pr merge` command, but its GitHub connection could not resolve the private Academy Platform repository and no merge occurred. The approved browser-session merge is active; no auto-merge, CI dispatch, deployment, database, cloud, or P4 completion action is authorized. |
+| v1.0 | 2026-11-13 | Founder browser reports PR #23 successfully merged and closed. The exact mainline merge SHA is not in the receipt, and Arena cannot query the private repository through its current GitHub connection. Mainline source receipt remains incomplete pending SHA-only browser capture; the source branch is retained pending that evidence. |
+| v1.0 | 2026-11-13 | Founder browser captured verified main merge commit `0845f41`, with parents `33794c9` and `854770e`: “Merge pull request #23 from quintt-ai/feat/p4-fde-lesson-universe-manifest.” The two-file P4 lesson-universe source control is `IMPLEMENTED_MAIN`; the distinct approved assessment/SME-content requirement keeps P4 blocked. |
