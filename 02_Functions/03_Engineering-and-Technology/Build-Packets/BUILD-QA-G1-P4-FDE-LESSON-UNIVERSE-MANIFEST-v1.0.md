@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: source-layout-capture-authorized
+status: source-identity-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -202,6 +202,81 @@ appears, return only the marker and non-sensitive branch information already pri
 pull, switch branches, edit files, run Node/npm/tests, inspect root package/configuration/environment,
 or access database/cloud/service.
 
+### S2 outcome and S3 — FDE identity-pair capture (authorized, no mutation)
+
+S2 returned `P4_FDE_MANIFEST_LAYOUT_CAPTURED` while preserving the active P3 branch. It establishes
+that `contracts/package.json` exposes only unrelated OpenAPI build/conformance scripts, so neither
+script is an approved P4 proof command. The existing `contracts/analytics/read-models.test.mjs`
+uses Node built-ins and static local file reads only; its pattern supports a separate FDE
+`contracts/fde/` module/test pair without modifying any analytics file or invoking a database.
+
+The P4 manifest must represent exactly 36 chapter/lesson identity pairs, but S1b's source slice does
+not yet establish the exact immutable lesson identifier paired with each `chapter_id`. S3 therefore
+uses a standard-library Python reader to parse only the migration's embedded FDE JSON documents and
+print **identity metadata only**: ordinal, `chapter_id`, any JSON-level identifier field, and UUID
+literal candidates found immediately before that document. It never prints lesson text, activities,
+questions, answer-like content, scores, quotes, learner responses, configuration, or secrets. It
+runs no Node/npm/test/application code and makes no network, database, cloud, or source mutation.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
+the current P3 feature branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
+  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+import json
+import re
+import sys
+
+source = sys.stdin.read()
+blocks = list(re.finditer(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", source, re.DOTALL))
+uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
+chapter_re = re.compile(r"^F[1-5]\\.[1-3]\\.[1-3]$")
+
+rows = []
+for ordinal, match in enumerate(blocks, 1):
+    document = json.loads(match.group(1))
+    chapter_id = document.get("chapter_id")
+    json_id = document.get("id") or document.get("lesson_id") or document.get("uuid") or ""
+    preceding = source[max(0, match.start() - 900):match.start()]
+    candidates = sorted(set(uuid_re.findall(preceding)))
+    rows.append((ordinal, chapter_id, json_id, candidates))
+
+if len(rows) == 36 and all(chapter_re.fullmatch(chapter_id or "") for _, chapter_id, _, _ in rows):
+    print("P4_FDE_MANIFEST_IDENTITY_BEGIN")
+    print(f"CURRENT_BRANCH={sys.argv[1]}")
+    print(f"FDE_DOCUMENT_COUNT={len(rows)}")
+    for ordinal, chapter_id, json_id, candidates in rows:
+        rendered = ",".join(candidates) if candidates else "NONE"
+        print("{:02d}|{}|JSON_ID={}|PRECEDING_UUIDS={}".format(ordinal, chapter_id, json_id or "NONE", rendered))
+    print("P4_FDE_MANIFEST_IDENTITY_CAPTURED")
+else:
+    print(f"P4_FDE_MANIFEST_IDENTITY_STOP count={len(rows)}")
+' "$current_branch"
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_IDENTITY_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** exactly 36 identity-only rows and
+`P4_FDE_MANIFEST_IDENTITY_CAPTURED`. `JSON_ID=NONE` or `PRECEDING_UUIDS=NONE` is a source finding,
+not an error; Arena will then define the manifest's safe identifier rule from the captured output.
+
+**Stop condition:** if the checkout is dirty, the migration Git object is absent, the output emits an
+identity stop marker, or any content beyond identity metadata is printed, stop there. Do not retry
+with a wider source dump; do not fetch, pull, switch branches, edit files, run Node/npm/tests,
+inspect configuration/environment, or access database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -220,7 +295,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: PINNED BASELINE SOURCE CAPTURED / STATIC LAYOUT CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: STATIC LAYOUT CAPTURED / IDENTITY-PAIR CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -233,3 +308,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Founder-directed automatic tracker progression records the next P4 safe source-only preflight. It is limited to FDE learner-content identity and test-layout capture; it neither invents assessment content nor authorizes an implementation, runtime, database, cloud, CI, deployment, or P4 completion. |
 | v1.0 | 2026-11-13 | S1 correctly stopped at the active P3 Platform feature branch before any source read or mutation. S1b uses the already-inventoried local Git baseline object only, avoiding a branch switch, fetch, configuration read, test, or P3 working-tree change. |
 | v1.0 | 2026-11-13 | S1b passed at pinned baseline `d94db116`: the learner-content source and generic Node contract-test layout were captured while the P3 checkout remained unchanged. The initial output does not enumerate all 36 pairs or establish any assessment content; S2 is limited to the existing contracts package/module/test style before any manifest path is proposed. |
+| v1.0 | 2026-11-13 | S2 passed: existing analytics contracts demonstrate an isolated Node built-in static-test style, while the package exposes only unrelated OpenAPI build/conformance scripts. P4 will not modify or run either. S3 emits only bounded identity metadata from the pinned FDE migration before any separate `contracts/fde/` manifest/test pair is specified. |
