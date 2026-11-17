@@ -68,6 +68,16 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > incrementally in private S3 and becomes learner-visible only after manifest validation and
 > authorized API delivery. Public objects, direct frontend S3 access, browser credentials, live
 > TTS, and unrestricted S3 listing remain prohibited.
+>
+> **Amendment A5 — 2026-11-13, Founder direction.** No production password, database master or
+> role credential, service credential, or other secret may be reset, rotated, replaced, or
+> propagated without the Founder's contemporaneous, explicit approval of the named production
+> packet. An archived, future-dated, or historical runbook/record is not current execution
+> evidence and does not authorize a credential change or prove which credential is current. Secret
+> discovery from containers, environment files, local configuration, or cloud secret stores remains
+> prohibited. Every approved future rotation must define Founder-controlled custody before the
+> change, private entry outside chat, dependent-service convergence, verification, and cleanup;
+> secret values must never enter the Vault, chat, source control, or an unencrypted local note.
 
 ## 1. Naming and scope
 
@@ -603,3 +613,4 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | v1.0 / A2 | 2026-11-13 | Founder approval: preserves the read-only live-Aurora catalog and migration-ledger audit as a mandatory pre-production-migration, deployment, and live-compatibility gate, while authorizing bounded source-only Arena 2 implementation and local tests within the current gate. Prohibits AWS/RDS access or changes, migration execution, deployment, secret access, and live-compatibility claims by Arena 2 until the audit evidence is recorded. |
 | v1.0 / A3 | 2026-11-13 | Founder approval: narrowly permits GitHub Actions' ephemeral read-only checkout credential for G1/P3-E1 Platform PR CI only, with `permissions: contents: read` and `persist-credentials: false`. Keeps GitHub Secrets, OIDC, `.env`, environment/runtime calls, database access/migrations, AWS/RDS, deployment, and non-static test paths prohibited. |
 | v1.0 / A4 | 2026-11-13 | Founder approval: adopts progressive pre-generated Voice Tutor rollout. Voice Tutor is always visible but plays only manifest-validated `READY` segment narration; unavailable segments remain text-first, may use a separately validated common availability cue, and never block learner progression or FDE unlock. Assets may become learner-visible incrementally after private-S3 validation and authorized API delivery; full-manifest completion is not a launch prerequisite. |
+| v1.0 / A5 | 2026-11-13 | Founder direction: no production credential reset, rotation, replacement, or propagation without contemporaneous explicit approval of a named production packet. Historical or future-dated records cannot establish current credential state or authorize action. Secret discovery is prohibited; every future approved rotation requires Founder-controlled custody, private local entry, service convergence, verification, cleanup, and no secret value in Vault/chat/source control/unencrypted local storage. |
