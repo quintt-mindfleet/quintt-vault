@@ -53,15 +53,26 @@ AURORA_MASTER_RESET_STATE_AVAILABLE
 ```
 
 This confirms only that the cluster is not visibly mid-operation. It does not prove credential
-acceptance. The sole permitted next action is a private candidate-password `psql` login proof via
-the existing Founder SSH forward, restricted to `SELECT 1` and no application/learner rows.
+acceptance. The subsequent private no-row `psql` login proof returned:
+
+```text
+AURORA_MASTER_PASSWORD_LOGIN_STOP
+```
+
+PostgreSQL rejected the password entered at its prompt. No value was returned to Arena, so this
+does not establish which password was entered. It does establish that the candidate is not proven
+active and that API/Tutor convergence must not begin.
+
+An old/current password is not needed for an Aurora master-password reset. Any later reset retry
+must be explicitly reauthorized and use a fresh, directly operated control-plane method; it must
+use only the Founder-held candidate and must not retrieve, ask for, or expose an old password.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE
-AURORA_MASTER_RESET: UNCONFIRMED pending private login proof
-API_TUTOR_CONVERGENCE: NOT STARTED
+AURORA_MASTER_RESET: UNCONFIRMED; entered password rejected by private login proof
+API_TUTOR_CONVERGENCE: PROHIBITED / NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

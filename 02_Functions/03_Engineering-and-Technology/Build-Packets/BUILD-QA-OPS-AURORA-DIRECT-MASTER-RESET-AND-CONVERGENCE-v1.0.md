@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: master-reset-availability-confirmed-pending-private-login-proof
+status: reset-unconfirmed-private-login-rejected
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -90,12 +90,16 @@ AURORA_MASTER_RESET_STATE_STOP
 `PENDING` or `AVAILABLE` does not prove the password changed. It only determines whether an
 asynchronous Aurora control-plane operation is visibly in progress.
 
-The Founder reported `AURORA_MASTER_RESET_STATE_AVAILABLE`. The cluster is therefore not visibly
-mid-operation, but reset acceptance remains unproven. One next-stage instruction is now authorized:
-a private, candidate-password login proof through the existing Founder SSH-forwarded `psql` service.
-It may execute only `SELECT 1`, returns no application/learner rows, and reports only
-`AURORA_MASTER_PASSWORD_LOGIN_PASS` or `AURORA_MASTER_PASSWORD_LOGIN_STOP`. API/Tutor convergence
-remains prohibited until that login proof passes.
+The Founder reported `AURORA_MASTER_RESET_STATE_AVAILABLE`. The cluster was not visibly
+mid-operation, but reset acceptance remained unproven. The subsequent private `psql` proof returned
+`AURORA_MASTER_PASSWORD_LOGIN_STOP`: PostgreSQL rejected the password that was entered at its
+prompt. The result does not reveal or establish which value was entered, and no old/current
+password must be supplied to reset an Aurora master credential.
+
+The candidate is not proven active. API/Tutor convergence remains prohibited. Under this packet's
+stop rule, no reset retry is authorized. The next possible reset attempt requires a fresh Founder
+decision and must use a distinct, directly operated control-plane method; it must again accept only
+the Founder-held candidate and must not ask for, retrieve, or expose an old password.
 
 ## 5. Gate boundary
 
@@ -115,3 +119,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Founder-directed direct master-password reset first, followed by manual API/Tutor convergence. Records no-echo/stdin-only custody and strict per-stage stop boundaries. |
 | v1.0 | 2026-11-13 | Records the Stage 2A safe stop marker and permits only a password-free Aurora lifecycle-state reconciliation; reset acceptance remains unconfirmed. |
 | v1.0 | 2026-11-13 | Records `AURORA_MASTER_RESET_STATE_AVAILABLE`; permits one private no-row `psql` candidate-login proof before any API/Tutor convergence. |
+| v1.0 | 2026-11-13 | The private proof returned `AURORA_MASTER_PASSWORD_LOGIN_STOP`. Reset acceptance remains unconfirmed; no API/Tutor convergence is authorized, and a later reset requires fresh Founder authorization without an old-password request. |
