@@ -89,10 +89,10 @@ The following required P3 categories remain explicitly unresolved:
    transition-history event. Current payment status is not a transition history.
 
 These gaps were documented in the PR rather than being inferred from generic logs or current-state
-rows. The Founder selected authoritative source/owner mapping and directed source-only candidate
-discovery before any decision; `[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]` now runs
-that bounded check. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, or
-weakening tenant isolation.
+rows. The Founder selected authoritative source/owner mapping and directed source-only validation
+before any decision. Filename-only discovery completed cleanly and `[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]`
+now narrows selected tracked contexts. P3 cannot be marked `PASS` by inventing a source, exposing
+raw learner data, or weakening tenant isolation.
 
 ## Unchanged gates and production posture
 

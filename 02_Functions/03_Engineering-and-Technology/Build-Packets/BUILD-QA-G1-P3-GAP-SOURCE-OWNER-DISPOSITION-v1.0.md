@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: source-only-candidate-discovery-active
+status: candidate-file-discovery-pass-source-context-validation-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -97,6 +97,56 @@ and filenames only; do not search configuration, environment, secrets, cloud sys
 After S1, Arena narrows any candidate to exact tracked source context and validates whether it meets
 the P3 event/history boundary before requesting any authoritative disposition.
 
+### S1 outcome and S2 narrow tracked-context validation (authorized, no mutation)
+
+S1 passed. The clean Tutor checkout is at `a62a033060961e235f5b24bd19476ca0db684674`; the clean
+API checkout is at `6c84d444211e07495154bc76d26aa6f3c3f73d41`. Candidate filenames establish:
+
+- Tutor has controller, audit-pipeline, and typed-contract candidates, but filenames alone do not
+  prove a tenant-attributed durable usage/failure event.
+- API has payment, generic events, system-error, and metrics candidates. A payment/webhook filename
+  does not prove durable tenant-scoped transition history; a system-error filename does not prove
+  Tutor attribution.
+
+S2 reads only narrow contexts in selected tracked source files. It deliberately excludes
+configuration, webhook/payment-provider integration, environment, and credential-bearing files.
+
+**Machine / terminal:** Founder Mac, same source-only terminal. Both checkouts must remain clean at
+the S1 heads.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-tutor'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'a62a033060961e235f5b24bd19476ca0db684674' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 3 -E 'audit|usage|failure|event|tenant|session|error' -- \
+    src/api/tutor.controller.ts \
+    src/pipeline/audit.service.ts \
+    src/types/contracts.ts 2>/dev/null | sed -n '1,260p'
+  printf '%s\n' 'P3_TUTOR_SOURCE_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_TUTOR_SOURCE_CONTEXT_STOP'
+fi
+
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = '6c84d444211e07495154bc76d26aa6f3c3f73d41' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 3 -E 'payment|transition|history|status|event|tenant|tutor|failure|error' -- \
+    src/repositories/PaymentRepository.ts \
+    src/repositories/SystemErrorRepository.ts \
+    src/routes/events.ts \
+    src/metrics/metrics.ts \
+    src/types/contracts.ts 2>/dev/null | sed -n '1,360p'
+  printf '%s\n' 'P3_API_SOURCE_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_API_SOURCE_CONTEXT_STOP'
+fi
+```
+
+**Expected:** source context only and both `*_CONTEXT_CAPTURED` markers. **Stop:** any stop marker
+or source contradiction ends S2; do not widen the search to configuration, provider/webhook code,
+cloud systems, logs, production, or a database. Arena will classify only the displayed contract and
+repository evidence before determining whether a durable source owner can be validated.
+
 ## 3. Non-negotiable P3 data boundaries
 
 A later implementation may expose aggregates only. Neither source definition nor read model may
@@ -127,7 +177,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / SOURCE-ONLY CANDIDATE DISCOVERY ACTIVE
+P3: IMPLEMENTED_MAIN / NARROW TRACKED-SOURCE CONTEXT VALIDATION ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -137,3 +187,4 @@ G1: BLOCKED — P3, P4, P5
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder selected the P3 authoritative-source/owner mapping path after P2 production evidence passed. Packet records the two unresolved categories and required decision/evidence boundaries without source mutation or production access. |
 | v1.0 | 2026-11-13 | Founder directed Arena to check and validate before requesting an owner decision. S1 is constrained to filename-only, tracked-source candidate discovery in the two potential source-owner repositories; it has no production, secret, configuration, or source-mutation access. |
+| v1.0 | 2026-11-13 | S1 passed clean at Tutor `a62a033` and API `6c84d444`; filename candidates do not yet prove either required durable source. S2 is limited to selected tracked controller/audit/contracts and payment/events/error/metrics/contracts contexts, expressly excluding configuration and provider/webhook code. |
