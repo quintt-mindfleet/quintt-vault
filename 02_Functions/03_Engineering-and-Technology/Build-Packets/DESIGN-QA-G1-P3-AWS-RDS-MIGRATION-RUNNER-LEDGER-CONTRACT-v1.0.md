@@ -231,8 +231,10 @@ Platform PR [#22](https://github.com/quintt-ai/academy-platform/pull/22), whose 
 head is `feat/p3-audited-analytics-contract` at `683c096`. Relative to `main`, the runner branch is
 two commits ahead and five behind, so it must **not** open directly to `main`. Its correct normal
 review path is a stacked PR with base `feat/p3-audited-analytics-contract`; this isolates `9bdb1c6` and its three runner files. Stacked
-Platform PR [#25](https://github.com/quintt-ai/academy-platform/pull/25) is open; automatic CI and
-normal source review are pending. It must not merge independently of its parent PR #22.
+Platform PR [#25](https://github.com/quintt-ai/academy-platform/pull/25) is open, conflict-free, and
+shows one commit/three changed files with 686 additions and **zero displayed checks**. No automatic
+CI result is claimed; normal source review is pending. It must not merge independently of its parent
+PR #22.
 
 The permitted source proof passed all nine assertions:
 
