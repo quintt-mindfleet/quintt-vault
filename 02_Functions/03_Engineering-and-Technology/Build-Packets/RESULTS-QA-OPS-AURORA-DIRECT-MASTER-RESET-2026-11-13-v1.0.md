@@ -46,15 +46,21 @@ No password/login test
 No configuration/environment inspection
 ```
 
-The sole permitted next action is the packet-defined read-only Aurora lifecycle-state reconciliation
-that does not take a password or mutate any resource. Its output can establish only whether the
-cluster visibly reports an in-progress lifecycle state or an available state; it cannot prove
-credential acceptance.
+The packet-defined read-only Aurora lifecycle-state reconciliation then returned:
+
+```text
+AURORA_MASTER_RESET_STATE_AVAILABLE
+```
+
+This confirms only that the cluster is not visibly mid-operation. It does not prove credential
+acceptance. The sole permitted next action is a private candidate-password `psql` login proof via
+the existing Founder SSH forward, restricted to `SELECT 1` and no application/learner rows.
 
 ## 4. Gate disposition
 
 ```text
-AURORA_MASTER_RESET: UNCONFIRMED
+AURORA_CLUSTER_LIFECYCLE: AVAILABLE
+AURORA_MASTER_RESET: UNCONFIRMED pending private login proof
 API_TUTOR_CONVERGENCE: NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED

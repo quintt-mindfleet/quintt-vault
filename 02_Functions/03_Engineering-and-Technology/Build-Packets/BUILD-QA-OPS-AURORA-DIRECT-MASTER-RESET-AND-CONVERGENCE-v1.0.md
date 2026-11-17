@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: master-reset-stop-pending-read-only-state-reconciliation
+status: master-reset-availability-confirmed-pending-private-login-proof
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -88,9 +88,14 @@ AURORA_MASTER_RESET_STATE_STOP
 ```
 
 `PENDING` or `AVAILABLE` does not prove the password changed. It only determines whether an
-asynchronous Aurora control-plane operation is visibly in progress. A reset retry, private login
-proof, or service convergence remains prohibited until the safe reconciliation result is recorded
-and a next-stage instruction is issued.
+asynchronous Aurora control-plane operation is visibly in progress.
+
+The Founder reported `AURORA_MASTER_RESET_STATE_AVAILABLE`. The cluster is therefore not visibly
+mid-operation, but reset acceptance remains unproven. One next-stage instruction is now authorized:
+a private, candidate-password login proof through the existing Founder SSH-forwarded `psql` service.
+It may execute only `SELECT 1`, returns no application/learner rows, and reports only
+`AURORA_MASTER_PASSWORD_LOGIN_PASS` or `AURORA_MASTER_PASSWORD_LOGIN_STOP`. API/Tutor convergence
+remains prohibited until that login proof passes.
 
 ## 5. Gate boundary
 
@@ -109,3 +114,4 @@ G1: BLOCKED
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder-directed direct master-password reset first, followed by manual API/Tutor convergence. Records no-echo/stdin-only custody and strict per-stage stop boundaries. |
 | v1.0 | 2026-11-13 | Records the Stage 2A safe stop marker and permits only a password-free Aurora lifecycle-state reconciliation; reset acceptance remains unconfirmed. |
+| v1.0 | 2026-11-13 | Records `AURORA_MASTER_RESET_STATE_AVAILABLE`; permits one private no-row `psql` candidate-login proof before any API/Tutor convergence. |
