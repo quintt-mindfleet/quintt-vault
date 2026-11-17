@@ -1,7 +1,7 @@
 ---
 title: "DESIGN-QA-G1/P3 — proposed AWS RDS migration runner and ledger contract"
 type: design-contract
-status: proposed-founder-review-pending
+status: founder-accepted-source-implementation-packet-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -21,12 +21,17 @@ tags: [design-contract, quintuple-academy, G1, P3, aws-only, rds, migration-runn
 
 ## 1. Status and decision requested
 
-This is the recommended W1 design contract produced after source discovery. It is **proposed**, not
-accepted and not implemented. Founder acceptance is required before any Platform/API source change,
-RDS action, AWS/IAM configuration, data migration, CI update, PR merge, or Supabase decommission.
+This recommended W1 design contract was produced after source discovery and accepted by the Founder.
+It locks the target design only; it is not implemented. A separate bounded source-implementation
+packet remains required before any Platform/API source change, RDS action, AWS/IAM configuration,
+data migration, CI update, PR merge, or Supabase decommission.
 
-It defines the target contract for replacing the discovered Supabase-specific migration runner/ledger
-assumptions with an Academy Platform-owned, AWS RDS-compatible mechanism.
+It defines the accepted target contract for replacing the discovered Supabase-specific migration
+runner/ledger assumptions with an Academy Platform-owned, AWS RDS-compatible mechanism.
+
+**Founder acceptance:** accepted as written. This acceptance authorizes preparation of the bounded
+source-implementation packet only; it does not authorize implementation or any runtime/infrastructure
+mutation.
 
 ## 2. Design principles
 
@@ -181,9 +186,9 @@ Before any runtime/database proof, source-only tests must demonstrate:
 - future migration units reject top-level transaction control and direct ledger writes; and
 - CI invokes only the target runner after the AWS bootstrap path is accepted.
 
-## 9. Acceptance criteria for this proposed contract
+## 9. Accepted design contract
 
-Before it becomes an implementation authorization, Founder review must accept or amend:
+The Founder accepted the following design decisions as written:
 
 1. Platform repository/runner ownership and the proposed target layout;
 2. `platform_migrations` schema/table identities and ledger fields;
@@ -193,6 +198,9 @@ Before it becomes an implementation authorization, Founder review must accept or
 6. plan/apply separation and audit requirements;
 7. forward-only correction plus RDS snapshot/PITR recovery posture; and
 8. the AWS bootstrap baseline approach for legacy migration lineage.
+
+This accepted contract constrains the later source implementation. It does not itself authorize that
+implementation or any database/infrastructure action.
 
 ## 10. Explicit non-authorizations
 
