@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: source-identity-capture-authorized
+status: duplicate-identity-classification-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -277,6 +277,104 @@ identity stop marker, or any content beyond identity metadata is printed, stop t
 with a wider source dump; do not fetch, pull, switch branches, edit files, run Node/npm/tests,
 inspect configuration/environment, or access database/cloud/service.
 
+### S3 outcome and S3b — duplicate identity classification (authorized, no mutation)
+
+S3 returned `P4_FDE_MANIFEST_IDENTITY_STOP count=72`. It therefore did not print any migration
+content or identity rows. The result establishes only that the migration contains 72 `$FDEF$` JSON
+documents, rather than the expected 36 direct blocks. It does not establish whether those documents
+are duplicate lesson rows, distinct source representations, or a valid 36-pair manifest. No test,
+source mutation, branch change, database/cloud access, or configuration/environment read occurred.
+
+S3b classifies the 72 documents without printing their content. It groups only `chapter_id` metadata,
+document kind, JSON-level identity fields, UUID candidates in the immediate preceding SQL context,
+and SHA-256 digests of each embedded JSON document. It accepts the expected structural shape only
+when there are exactly 36 unique valid FDE chapter IDs with exactly two documents each. The digest
+comparison identifies whether each duplicate pair is source-identical without exposing its text.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
+the current P3 feature branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
+  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+import hashlib
+import json
+import re
+import sys
+
+source = sys.stdin.read()
+blocks = list(re.finditer(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", source, re.DOTALL))
+uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
+chapter_re = re.compile(r"^F[1-5]\\.[1-3]\\.[1-3]$")
+
+groups = {}
+for match in blocks:
+    raw_document = match.group(1)
+    document = json.loads(raw_document)
+    chapter_id = document.get("chapter_id") or ""
+    json_id = document.get("id") or document.get("lesson_id") or document.get("uuid") or "NONE"
+    document_kind = document.get("doc_kind") or "NONE"
+    preceding = source[max(0, match.start() - 900):match.start()]
+    candidates = sorted(set(uuid_re.findall(preceding)))
+    groups.setdefault(chapter_id, []).append({
+        "digest": hashlib.sha256(raw_document.encode()).hexdigest(),
+        "json_id": json_id,
+        "document_kind": document_kind,
+        "preceding_uuids": candidates,
+    })
+
+valid_chapters = all(chapter_re.fullmatch(chapter_id) for chapter_id in groups)
+paired_shape = len(blocks) == 72 and len(groups) == 36 and all(len(entries) == 2 for entries in groups.values())
+if valid_chapters and paired_shape:
+    print("P4_FDE_MANIFEST_DUPLICATE_CLASSIFICATION_BEGIN")
+    print(f"CURRENT_BRANCH={sys.argv[1]}")
+    print(f"FDE_DOCUMENT_COUNT={len(blocks)}")
+    print(f"UNIQUE_CHAPTER_COUNT={len(groups)}")
+    for chapter_id in sorted(groups, key=lambda value: tuple(int(part[1:]) if index == 0 else int(part) for index, part in enumerate(value.split(".")))):
+        entries = groups[chapter_id]
+        digests = sorted({entry["digest"] for entry in entries})
+        kinds = sorted({entry["document_kind"] for entry in entries})
+        json_ids = sorted({entry["json_id"] for entry in entries})
+        uuids = sorted({uuid for entry in entries for uuid in entry["preceding_uuids"]})
+        print("{}|DOCUMENTS={}|DISTINCT_DIGESTS={}|KINDS={}|JSON_IDS={}|PRECEDING_UUIDS={}".format(
+            chapter_id,
+            len(entries),
+            len(digests),
+            ",".join(kinds),
+            ",".join(json_ids),
+            ",".join(uuids) if uuids else "NONE",
+        ))
+    print("P4_FDE_MANIFEST_DUPLICATE_CLASSIFICATION_CAPTURED")
+else:
+    print("P4_FDE_MANIFEST_DUPLICATE_CLASSIFICATION_STOP documents={} unique_chapters={} valid_chapters={}".format(
+        len(blocks), len(groups), valid_chapters
+    ))
+' "$current_branch"
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_DUPLICATE_CLASSIFICATION_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** `FDE_DOCUMENT_COUNT=72`, `UNIQUE_CHAPTER_COUNT=36`, exactly 36 identity-only
+chapter rows with `DOCUMENTS=2`, and
+`P4_FDE_MANIFEST_DUPLICATE_CLASSIFICATION_CAPTURED`. The `DISTINCT_DIGESTS`/identifier fields are
+source findings to classify; no implementation is authorized until they are reviewed.
+
+**Stop condition:** if the checkout is dirty, the migration object is absent, duplicate classification
+stops, or any non-identity content appears, stop there. Do not widen source output, fetch, pull,
+switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access a
+database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -295,7 +393,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: STATIC LAYOUT CAPTURED / IDENTITY-PAIR CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: 72-DOCUMENT IDENTITY STOP / DUPLICATE CLASSIFICATION ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -309,3 +407,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S1 correctly stopped at the active P3 Platform feature branch before any source read or mutation. S1b uses the already-inventoried local Git baseline object only, avoiding a branch switch, fetch, configuration read, test, or P3 working-tree change. |
 | v1.0 | 2026-11-13 | S1b passed at pinned baseline `d94db116`: the learner-content source and generic Node contract-test layout were captured while the P3 checkout remained unchanged. The initial output does not enumerate all 36 pairs or establish any assessment content; S2 is limited to the existing contracts package/module/test style before any manifest path is proposed. |
 | v1.0 | 2026-11-13 | S2 passed: existing analytics contracts demonstrate an isolated Node built-in static-test style, while the package exposes only unrelated OpenAPI build/conformance scripts. P4 will not modify or run either. S3 emits only bounded identity metadata from the pinned FDE migration before any separate `contracts/fde/` manifest/test pair is specified. |
+| v1.0 | 2026-11-13 | S3 stopped correctly at 72 embedded FDE documents, so it emitted no identity rows and establishes no 36-pair manifest. S3b classifies only duplicate metadata and SHA-256 equality across the proposed 36 chapter pairs; it remains source-only and authorizes no manifest/test edit. |
