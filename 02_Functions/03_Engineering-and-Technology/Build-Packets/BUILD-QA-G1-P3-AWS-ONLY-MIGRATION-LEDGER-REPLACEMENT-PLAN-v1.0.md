@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1/P3 — AWS-only migration-ledger replacement plan"
 type: build-plan
-status: w1-ledger-design-contract-founder-accepted-source-implementation-packet-pending
+status: w1-source-only-implemented-review-branch-pushed
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -197,7 +197,7 @@ This plan does not authorize:
 
 ## 7. Next authorization gate
 
-The next gate is a bounded source-implementation packet that locks the exact Academy Platform/API
-repository/file scope, static proof, review branch, and non-runtime boundary for the accepted
-contract. No direct Platform/API code edit is authorized until that packet receives separate Founder
-approval.
+The bounded source implementation is committed and pushed for normal review at Platform
+`9bdb1c6` on `feat/aws-rds-migration-runner-contract`. The next gate is ordinary PR creation,
+automatic CI, and source review. No RDS/AWS/S3/Cognito action, migration execution, deployment, or
+merge is authorized by the source-only result.

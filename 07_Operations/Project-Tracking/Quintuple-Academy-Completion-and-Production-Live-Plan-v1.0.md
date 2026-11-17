@@ -405,9 +405,10 @@ compatibility-fixture expansion. W1 migration-runner source discovery has passed
 actual API CI/Platform deployment/local runner paths, nine Supabase-ledger writing migrations, and
 unresolved target-ledger design decisions for schema, checksums, locking, atomicity, retro records,
 rollback, and RDS reconciliation. The Founder accepted
-`[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`; a separate bounded
-source-implementation packet is now required before any source implementation. Supabase is to be
-decommissioned; database, compute, identity, and supporting infrastructure must be AWS-only. Empty target S3
+`[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`; its bounded source-only
+Platform implementation passed 9/9 isolated Node assertions and is pushed at `9bdb1c6` on
+`feat/aws-rds-migration-runner-contract` for normal review. Supabase is to be decommissioned;
+database, compute, identity, and supporting infrastructure must be AWS-only. Empty target S3
 avatar/certificate buckets have been reported in `ap-south-1`, with security/versioning/encryption
 verification pending. PR #21 remains open and unmerged; no migration/decommission action is
 authorized. See

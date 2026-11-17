@@ -1,7 +1,7 @@
 ---
 title: "DESIGN-QA-G1/P3 — proposed AWS RDS migration runner and ledger contract"
 type: design-contract
-status: founder-accepted-source-implementation-packet-pending
+status: source-only-implemented-review-branch-pushed
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -22,16 +22,16 @@ tags: [design-contract, quintuple-academy, G1, P3, aws-only, rds, migration-runn
 ## 1. Status and decision requested
 
 This recommended W1 design contract was produced after source discovery and accepted by the Founder.
-It locks the target design only; it is not implemented. A separate bounded source-implementation
-packet remains required before any Platform/API source change, RDS action, AWS/IAM configuration,
-data migration, CI update, PR merge, or Supabase decommission.
+The Founder then authorized its bounded, source-only Platform implementation in a fresh clean worktree.
+The resulting source is committed and pushed for normal review; it is not runtime, infrastructure, or
+production implementation. RDS action, AWS/IAM configuration, data migration, CI update, PR merge,
+and Supabase decommission remain separate gates.
 
 It defines the accepted target contract for replacing the discovered Supabase-specific migration
 runner/ledger assumptions with an Academy Platform-owned, AWS RDS-compatible mechanism.
 
-**Founder acceptance:** accepted as written. This acceptance authorizes preparation of the bounded
-source-implementation packet only; it does not authorize implementation or any runtime/infrastructure
-mutation.
+**Founder acceptance:** accepted as written. **Implementation authority:** bounded source-only
+implementation and isolated static proof only; no runtime/infrastructure mutation is authorized.
 
 ## 2. Design principles
 
@@ -199,11 +199,51 @@ The Founder accepted the following design decisions as written:
 7. forward-only correction plus RDS snapshot/PITR recovery posture; and
 8. the AWS bootstrap baseline approach for legacy migration lineage.
 
-This accepted contract constrains the later source implementation. It does not itself authorize that
-implementation or any database/infrastructure action.
+This accepted contract constrains the later source implementation. It does not itself authorize any
+database/infrastructure action.
 
-## 10. Explicit non-authorizations
+## 10. Source-only implementation result
 
-This proposed contract does not authorize source edits, new migration files, RDS/AWS access,
-connection setup, IAM changes, bucket integration, Cognito changes, data export/import, test database
-execution, CI rerun, deployment, API PR merge, certificate issuance, or Supabase decommission.
+The bounded Platform implementation used a fresh clean detached worktree at immutable source
+`683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea`. It changed exactly three new files:
+
+| File | Role |
+|---|---|
+| `aws-rds-migrations/manifest.json` | Versioned empty target manifest; legacy Supabase migrations are not silently adopted. |
+| `scripts/aws-rds-migrate.mjs` | Platform-owned injected-adapter runner/ledger contract. |
+| `scripts/aws-rds-migrate.test.mjs` | Isolated Node static/unit proof. |
+
+The source implementation is committed at:
+
+```text
+9bdb1c6ea54f47742a77b40b5ab8e09747ed030b
+feat(platform): add AWS RDS migration runner contract
+```
+
+It is pushed on normal-review branch:
+
+```text
+feat/aws-rds-migration-runner-contract
+```
+
+The permitted source proof passed all nine assertions:
+
+```text
+node --test scripts/aws-rds-migrate.test.mjs
+9 passed / 0 failed / 0 skipped
+```
+
+The assertions cover manifest integrity, raw-byte SHA-256 behavior, malformed-manifest stops,
+Supabase/direct-ledger/transaction source rejection, non-mutating plans, injected-adapter lock/bootstrap/
+transaction/journal ordering, failure release, preflight stopping, and absence of environment, network,
+credential, command, cloud client/REST, or connection creation. `git diff --check` returned no output.
+
+Normal PR review, automatic CI, merge, RDS connection, migration execution, deployment, and production
+acceptance remain separate gates.
+
+## 11. Explicit non-authorizations
+
+The bounded review-branch source change above does not authorize any further source edits, new target
+migration files, RDS/AWS access, connection setup, IAM changes, bucket integration, Cognito changes,
+data export/import, test database execution, manual CI rerun, deployment, API PR merge, certificate
+issuance, or Supabase decommission.
