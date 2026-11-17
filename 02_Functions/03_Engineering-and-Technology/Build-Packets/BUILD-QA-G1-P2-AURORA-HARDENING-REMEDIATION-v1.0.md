@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: platform-source-publication-verified-disposable-parser-validation-ready
+status: corrected-atomic-aurora-executor-ready-for-founder-mutation
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -876,12 +876,141 @@ it is not a source failure and no image pull or alternative database is allowed.
 marker means do not rerun, change source, test against Aurora/Supabase/staging, or perform a live
 migration. Return only the marker and non-sensitive local tool status.
 
+### R1.10 outcome and R3b corrected atomic Aurora migration (Founder mutation decision)
+
+The Founder reported both disposable parser preflight and validation `PASS`. The corrected JSONB
+key-removal/`md5` and rollback key-removal expressions parse and preserve the synthetic activity
+object while removing only `id`, under isolated PostgreSQL 17. Along with the source publication,
+exact hashes, prior R3 rollback proof, and existing live ledger/function/trigger evidence, all
+source/executor preparation is complete.
+
+The following is the new exact live-mutation command. It is a distinct Founder decision because it
+runs the corrected source revision. It is the **only** action in this stage that can alter Aurora.
+Pasting it is the Founder confirmation under Amendment A6. It regenerates a private temporary SQL
+file from the committed corrected source, refuses a wrong/dirty source checkout or source hash,
+asserts the database and zero target-ledger count within the same transaction, applies the source,
+records the version/name ledger row before the source's final commit, and deletes temporary files.
+
+**Machine / terminal:** Founder Mac, same clean `academy-platform` terminal. Existing SSH-forward
+and authenticated `psql` terminals remain open.
+
+**Private credential handling:** `psql` may prompt once. The Founder enters the current password
+privately; no password is written, printed, passed as an argument, or recorded.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+migration_path='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+expected_head='33794c9f3984236b8e6b2ce75f5634ac81bfd44f'
+expected_sha='b6105173f1f12f691b0d81aea4cafd399b962722067cb739f2a4792d3e10b8ae'
+executor_py="$(mktemp "${TMPDIR:-/tmp}/qa-p2-corrected-executor.XXXXXX.py")"
+executor_sql="$(mktemp "${TMPDIR:-/tmp}/qa-p2-corrected-migration.XXXXXX.sql")"
+
+cleanup_p2_corrected_executor() {
+  rm -f "$executor_py" "$executor_sql"
+}
+trap cleanup_p2_corrected_executor EXIT
+
+cat > "$executor_py" <<'PY'
+import hashlib
+import os
+import pathlib
+import re
+import sys
+
+source_path = pathlib.Path(sys.argv[1])
+out_path = pathlib.Path(sys.argv[2])
+expected_sha = sys.argv[3]
+source_bytes = source_path.read_bytes()
+actual_sha = hashlib.sha256(source_bytes).hexdigest()
+marker = ''
+if actual_sha != expected_sha:
+    marker = 'P2_REMEDIATION_CORRECTED_SOURCE_HASH_STOP'
+
+source = source_bytes.decode('utf-8')
+begin_matches = list(re.finditer(r'(?m)^BEGIN;[ \t]*(?:\n|$)', source))
+commit_matches = list(re.finditer(r'(?m)^COMMIT;[ \t]*(?:\n|$)', source))
+if not marker and (len(begin_matches) != 1 or len(commit_matches) != 1):
+    marker = 'P2_REMEDIATION_CORRECTED_TRANSACTION_SHAPE_STOP'
+
+if not marker:
+    begin = begin_matches[0]
+    commit = commit_matches[0]
+    if commit.start() <= begin.end() or source[commit.end():].strip():
+        marker = 'P2_REMEDIATION_CORRECTED_TRANSACTION_SHAPE_STOP'
+
+if marker:
+    print(marker)
+else:
+    preflight = """
+DO $p2_executor$
+BEGIN
+  IF current_database() <> 'academy_production' THEN
+    RAISE EXCEPTION 'p2 executor: wrong database %', current_database();
+  END IF;
+  IF (SELECT count(*) FROM supabase_migrations.schema_migrations
+      WHERE version = '20261116000000') <> 0 THEN
+    RAISE EXCEPTION 'p2 executor: migration ledger version 20261116000000 is not zero';
+  END IF;
+END
+$p2_executor$;
+"""
+    ledger = """
+INSERT INTO supabase_migrations.schema_migrations (version, name)
+VALUES ('20261116000000', 'harden_fde_activity_evidence');
+COMMIT;
+"""
+    rendered = source[:begin.end()] + preflight + source[begin.end():commit.start()] + ledger
+    fd = os.open(out_path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, 'w', encoding='utf-8') as target:
+        target.write(rendered)
+    print('P2_REMEDIATION_CORRECTED_ATOMIC_SQL_READY')
+PY
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$expected_head" ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ] \
+  && [ -f "$migration_path" ]; then
+  generator_marker="$(python3 "$executor_py" "$migration_path" "$executor_sql" "$expected_sha")"
+else
+  generator_marker='P2_REMEDIATION_CORRECTED_SOURCE_CHECKOUT_STOP'
+fi
+
+printf '%s\n' "$generator_marker"
+
+if [ "$generator_marker" = 'P2_REMEDIATION_CORRECTED_ATOMIC_SQL_READY' ]; then
+  psql "service=quintt-academy-prod-writer dbname=academy_production" -X -v ON_ERROR_STOP=1 -f "$executor_sql"
+  apply_rc=$?
+else
+  apply_rc=1
+fi
+
+if [ "$apply_rc" -eq 0 ]; then
+  printf '%s\n' 'P2_REMEDIATION_CORRECTED_APPLY_PASS'
+else
+  printf '%s\n' 'P2_REMEDIATION_CORRECTED_APPLY_STOP'
+fi
+
+unset migration_path expected_head expected_sha executor_py executor_sql generator_marker apply_rc
+```
+
+**Expected:** `P2_REMEDIATION_CORRECTED_ATOMIC_SQL_READY`, one private password prompt if needed,
+source progress ending in `COMMIT`, then:
+
+```text
+P2_REMEDIATION_CORRECTED_APPLY_PASS
+```
+
+**Stop:** on a corrected source-hash/transaction-shape `STOP`, any `psql` error, or
+`P2_REMEDIATION_CORRECTED_APPLY_STOP`, do not retry, run raw SQL, use rollback, deploy, change a
+credential, or inspect data. Return only the marker/error class. On `PASS`, the next automatic step
+is the defined transaction-read-only post-apply catalog/ledger audit; no new approval is required.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: PLATFORM SOURCE PUBLICATION VERIFIED / R1.10 DISPOSABLE PARSER VALIDATION READY
+P2_REMEDIATION: SOURCE/PARSER VALIDATION PASS / CORRECTED ATOMIC AURORA MUTATION READY
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -904,3 +1033,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.8 passed: Platform `main` local commit `33794c9f3984236b8e6b2ce75f5634ac81bfd44f` contains only the reviewed correction and is clean. R1.9's source-only remote-push/readback command was fixture-validated; no database, workflow, deployment, or migration action is included. |
 | v1.0 | 2026-11-13 | R1.9 Git output reports `d94db11..33794c9 main -> main`, but its remote-head comparison returned `STOP`. R1.9a reads and displays local/remote full refs only; no retry or source/database mutation is permitted. |
 | v1.0 | 2026-11-13 | R1.9a verified local and remote `main` at `33794c9`; an additional historical remote ref caused the earlier non-unique selector result. R1.10 is a statically validated, local-only disposable PostgreSQL parser/semantics probe, conditional on a pre-existing Docker `postgres:17` image; it never pulls an image or accesses any production-like target. |
+| v1.0 | 2026-11-13 | R1.10 passed its disposable PostgreSQL parser/semantics probe. The source publication, hashes, parser validation, live rollback proof, and ledger preflight support the new corrected atomic executor. Its generator was unit-validated for both ready and hash-stop paths; R3b is the next Founder production mutation decision. |
