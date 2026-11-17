@@ -83,16 +83,30 @@ before configuration replacement, after replacement but before a service restart
 service restart. No configuration value or password was returned. Do not rerun it, re-enter the
 candidate, inspect environment/configuration values, or reset Aurora again.
 
-The sole permitted next action is a no-password, no-value runtime proof: container health state
-plus a suppressed in-container `SELECT 1` against each already-running service configuration. It
-will establish only component/aggregate connectivity markers before a repair decision.
+The Founder then ran the permitted no-password, no-value runtime proof. It returned:
+
+```text
+AURORA_ROTATION_API_RUNTIME_STOP
+AURORA_ROTATION_TUTOR_RUNTIME_STOP
+AURORA_ROTATION_RUNTIME_PROOF_STOP
+```
+
+These markers do not establish whether the persisted API/Tutor configuration carries the active
+candidate, whether either container image reference matches the helper's limited expected form, or
+whether both runtime health checks failed independently. No resource was changed and no secret
+value was returned.
+
+The sole permitted next action is a value-free convergence diagnostic. It may check only database
+URL **shape**, service-container cardinality, compose-image reference **shape**, and container
+health; it cannot prompt for a password, read/display a value, query the database, restart a
+service, or make a change.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: STOPPED / RUNTIME STATE UNMEASURED
+API_TUTOR_CONVERGENCE: STOPPED / RUNTIME PROOF FAILED / VALUE-FREE DIAGNOSTIC PENDING
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

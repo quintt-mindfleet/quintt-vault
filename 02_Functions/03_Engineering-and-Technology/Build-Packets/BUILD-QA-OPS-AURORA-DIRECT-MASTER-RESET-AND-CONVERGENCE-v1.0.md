@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: service-convergence-stop-pending-runtime-proof
+status: service-runtime-stop-pending-value-free-convergence-diagnostic
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -114,9 +114,15 @@ candidate again, inspect configuration values, or perform an additional password
 
 The sole permitted immediate response is a no-password, no-value runtime proof: it may inspect
 container health state and execute only a suppressed in-container `SELECT 1` using each service's
-already-running configuration. It returns component and aggregate markers only. Its purpose is to
-establish whether either current runtime can connect with the active master password before any
-repair decision.
+already-running configuration. The Founder ran that proof; API, Tutor, and aggregate markers all
+returned `STOP`. It establishes neither the currently persisted configuration shape nor the image
+reference form that stopped the first helper.
+
+One follow-on, value-free convergence diagnostic is permitted before a repair decision. It may
+return only per-service markers for: one expected database-URL line shape, one running service
+container, a compose-image reference shape, and container health. It must not read/display any
+configuration value, prompt for a password, run a database query, restart a service, or modify a
+resource.
 
 ## 5. Gate boundary
 
@@ -141,3 +147,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Founder confirmed both cluster and writer `Available` in RDS Console. A private candidate-login proof is now active; no API/Tutor convergence has occurred. |
 | v1.0 | 2026-11-13 | Founder reached an authenticated TLS `psql` prompt using the Founder-held candidate. Master reset is proven active; API/Tutor convergence is authorized and pending. |
 | v1.0 | 2026-11-13 | Blind API/Tutor helper returned `AURORA_ROTATION_SERVICE_STOP`. No helper retry is authorized; a no-password, no-value runtime proof must establish service state before a repair decision. |
+| v1.0 | 2026-11-13 | API/Tutor/aggregate runtime proof markers returned `STOP`. A value-free convergence diagnostic is the only permitted next action before a repair decision. |
