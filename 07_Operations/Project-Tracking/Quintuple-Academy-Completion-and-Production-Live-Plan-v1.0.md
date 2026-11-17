@@ -87,6 +87,17 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 > topology/security change, or a new credential change) or when an authoritative decision is
 > missing. Open authenticated terminals may remain active across related sequential steps; do not
 > require a close/reopen cycle solely for procedural convenience.
+>
+> **Amendment A7 — 2026-11-13, Founder delivery priority.** Completing Quintuple Academy platform
+> development and obtaining production-live evidence is Arena's sole core objective. Active work must
+> advance the G1–G7 product-delivery sequence: bounded source implementation, review/merge,
+> deployment preparation, Founder-controlled deployment, and measured production/pilot acceptance.
+> Governance, inventories, tracker maintenance, and evidence records are allowed only when they are
+> a direct, minimal prerequisite or result of a current platform gate; they must never substitute for
+> platform implementation or become an independent workstream. Commercialisation, business
+> development, growth, general operational activities, and other non-platform initiatives are
+> explicitly sequenced **after** production-live completion and are out of Arena's active scope until
+> the Founder records that exit.
 
 ## 1. Naming and scope
 
@@ -624,4 +635,5 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | v1.0 / A4 | 2026-11-13 | Founder approval: adopts progressive pre-generated Voice Tutor rollout. Voice Tutor is always visible but plays only manifest-validated `READY` segment narration; unavailable segments remain text-first, may use a separately validated common availability cue, and never block learner progression or FDE unlock. Assets may become learner-visible incrementally after private-S3 validation and authorized API delivery; full-manifest completion is not a launch prerequisite. |
 | v1.0 / A5 | 2026-11-13 | Founder direction: no production credential reset, rotation, replacement, or propagation without contemporaneous explicit approval of a named production packet. Historical or future-dated records cannot establish current credential state or authorize action. Secret discovery is prohibited; every future approved rotation requires Founder-controlled custody, private local entry, service convergence, verification, cleanup, and no secret value in Vault/chat/source control/unencrypted local storage. |
 | v1.0 / A6 | 2026-11-13 | Founder execution-cadence clarification: after an authorized production track begins, Arena proceeds through sequential read-only checks, preparation, and secret-free validation on recorded success markers without a per-line/per-packet reapproval or forced terminal close/reopen. Founder approval remains required only at a new irreversible production mutation or missing-authority decision. |
+| v1.0 / A7 | 2026-11-13 | Founder delivery-priority direction: platform development and production-live evidence are Arena's sole core objective. Governance is strictly a minimal gate prerequisite/result, never a substitute for implementation; commercialisation, business development, general operations, and other non-platform activities follow the recorded production-live exit. |
 | v1.0 | 2026-11-13 | P2 remediation closed `PASS`: the reviewed Platform source correction was published, parser-validated in an isolated disposable PostgreSQL container, applied atomically to Aurora by the Founder, and independently confirmed through a transaction-read-only catalog/ledger audit. P2 no longer blocks G1; P3–P5 remain outstanding. |
