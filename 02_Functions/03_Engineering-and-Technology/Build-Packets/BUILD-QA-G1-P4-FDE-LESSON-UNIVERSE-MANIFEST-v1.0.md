@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: marker-preserving-uuid-field-role-capture-authorized
+status: masked-statement-shape-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -618,6 +618,99 @@ stops, or output contains non-structural content, stop there. Do not widen sourc
 pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
 database/cloud/service.
 
+### S3e outcome and S3f — masked statement-shape capture (authorized, no mutation)
+
+S3e correctly preserved all 72 sentinels (`documents=72`, `markers=72`) but stopped before role
+output (`unique_chapters=0`, `resolved=False`). That means the FDE documents are not inside the
+ordinary `INSERT INTO (...) VALUES (...)` tuple shape S3d expected. No source content was printed and
+no UUID was selected. This is a source-structure finding, not a test, runtime, or database result.
+
+S3f derives only the normalized, masked SQL **statement shape** enclosing the FDE sentinels. Every
+FDE JSON document becomes `<FDE_JSON>`, all UUID values become `<UUID>`, all other SQL string
+literals become `<LITERAL>`, and comments are removed. It prints one capped structural statement per
+unique SHA-256 shape with its occurrence count—no lesson text, activity, question, answer-like
+content, score, quote, learner response, configuration, secret, database access, or mutation. Its
+purpose is to identify the actual SQL construct (for example a function call or `INSERT ... SELECT`)
+that owns the UUID field before a final mapping rule is proposed.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
+the current P3 feature branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
+  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+import hashlib
+import re
+import sys
+
+source = sys.stdin.read()
+raw_pattern = re.compile(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", re.DOTALL)
+sanitized = raw_pattern.sub("<FDE_JSON>", source)
+uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
+string_re = re.compile(r"\x27(?:\x27\x27|[^\x27])*\x27")
+def mask_literal(match):
+    value = match.group(0)[1:-1].replace("\x27\x27", "\x27")
+    if uuid_re.fullmatch(value):
+        return "<UUID>"
+    return "<LITERAL>"
+masked = "<FDE_JSON>".join(
+    string_re.sub(mask_literal, segment)
+    for segment in sanitized.split("<FDE_JSON>")
+)
+markers = list(re.finditer(r"<FDE_JSON>", masked))
+
+shapes = {}
+for marker in markers:
+    statement_start = masked.rfind(";", 0, marker.start()) + 1
+    statement_end = masked.find(";", marker.end())
+    if statement_end == -1:
+        statement_end = len(masked)
+    statement = masked[statement_start:statement_end]
+    statement = re.sub(r"--[^\n]*", "", statement)
+    statement = re.sub(r"/\\*.*?\\*/", "", statement, flags=re.DOTALL)
+    statement = re.sub(r"<UUID:[^>]+>", "<UUID>", statement)
+    statement = re.sub(r"\s+", " ", statement).strip()
+    digest = hashlib.sha256(statement.encode()).hexdigest()
+    shapes.setdefault(digest, {"count": 0, "shape": statement})["count"] += 1
+
+if len(markers) == 72 and sum(entry["count"] for entry in shapes.values()) == 72:
+    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_BEGIN")
+    print(f"CURRENT_BRANCH={sys.argv[1]}")
+    print(f"FDE_DOCUMENT_COUNT={len(markers)}")
+    print(f"UNIQUE_STATEMENT_SHAPE_COUNT={len(shapes)}")
+    for ordinal, (digest, entry) in enumerate(sorted(shapes.items()), 1):
+        print("SHAPE_{:02d}|OCCURRENCES={}|SHA256={}|SQL={}".format(
+            ordinal, entry["count"], digest, entry["shape"][:1600]
+        ))
+    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_CAPTURED")
+else:
+    print("P4_FDE_MANIFEST_STATEMENT_SHAPE_STOP markers={} shape_occurrences={}".format(
+        len(markers), sum(entry["count"] for entry in shapes.values())
+    ))
+' "$current_branch"
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_STATEMENT_SHAPE_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** `FDE_DOCUMENT_COUNT=72`, one or more capped masked structural SQL shapes whose
+occurrence counts total 72, followed by `P4_FDE_MANIFEST_STATEMENT_SHAPE_CAPTURED`. No source edit
+is authorized by the capture.
+
+**Stop condition:** if the checkout is dirty, the migration object is absent, statement-shape capture
+stops, or any unmasked content appears, stop there. Do not widen source output, fetch, pull, switch
+branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -636,7 +729,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID FIELD-ROLE PARSER STOP / MARKER-PRESERVING CAPTURE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: UUID FIELD-ROLE SHAPE STOP / MASKED STATEMENT-SHAPE CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -654,3 +747,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3b passed: 72 documents form exactly 36 byte-identical, two-document `fde-chapter` pairs. The JSON supplies no lesson ID and each pair has three ambiguous preceding UUID candidates. S3c captures only their relative positions; it does not infer a lesson UUID or authorize a source edit. |
 | v1.0 | 2026-11-13 | S3c passed: the same per-chapter proximity pattern is present across the 36 canonical pairs, but it does not prove any UUID role. S3d emits only masked SQL table/column structure and UUID-to-column field mappings before any canonical lesson-ID rule or manifest edit is authorized. |
 | v1.0 | 2026-11-13 | S3d stopped safely before role output because its generic SQL literal masker crossed 52 FDE sentinels (`72` documents / `20` markers). S3e corrects only that parser boundary by masking each sentinel-delimited SQL segment separately; it does not reopen/widen source access or authorize an edit. |
+| v1.0 | 2026-11-13 | S3e preserved all 72 sentinels but correctly stopped because no FDE document is inside the ordinary `INSERT ... VALUES` tuple shape. S3f captures only capped, literal-masked statement structures and occurrence counts to identify the actual source construct before any UUID mapping or manifest/test edit is authorized. |
