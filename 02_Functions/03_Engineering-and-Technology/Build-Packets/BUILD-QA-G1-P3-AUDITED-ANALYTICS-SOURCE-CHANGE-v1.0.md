@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-profile-names-ci-unannotated-provenance-unresolved
+status: source-change-api-profile-repair-static-proof-pass-review-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -12,6 +12,7 @@ classification: internal
 related:
   - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P3, analytics, audit, source-only]
@@ -401,6 +402,22 @@ P3 file scope or use logs/test execution to fill the gap. Any broader CI root-ca
 CI-exception/merge policy is a new Founder decision outside this bounded P3 source-only packet.
 Platform PR #22 remains CI-green but must not merge independently while the linked API PR is stopped.
 
+### S10 outcome — authorized profile-body repair passed static proof and updated API PR #20
+
+The bounded follow-on packet
+`[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]` completed its source-only repair at
+Academy API commit `8b6ab0d` on the existing PR #20 branch. The commit changes exactly its four
+permitted files: validation middleware preserves typed raw request input, the profile handlers consume
+that request context rather than parse JSON again, and the new Node static source-contract test proves
+the retained profile and enrollment error-code distinctions.
+
+Founder-reported proof is limited to the authorized commands: the Node test passed 5/5, lint had zero
+errors, and the TypeScript build passed. The staged diff was clean and its scope was exactly the four
+approved files. Neither the global Vitest suite nor any database, configuration/environment,
+container, cloud, migration, deployment, raw-log, or manual-CI-rerun path was used. This resolves a
+static source candidate only; it does not make a runtime causation claim or establish a green CI
+result for the new commit. Normal API PR review and the linked-P3 merge decision remain pending.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -422,8 +439,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 PROFILE-NAMES CI FAILURE STOP — UNANNOTATED / PROVENANCE UNRESOLVED
-P3_SOURCE_CHANGE: PLATFORM CI PASS / API METADATA-ONLY DIAGNOSTIC EXHAUSTED / NO MERGE
+P3_API_SOURCE_CHANGE: PR #20 UPDATED AT 8b6ab0d — PROFILE REPAIR STATIC PROOF PASS / CI NOT RE-EVALUATED / NO MERGE
+P3_SOURCE_CHANGE: PLATFORM CI PASS / API REPAIR STATIC PROOF PASS / NORMAL REVIEW PENDING / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -445,3 +462,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Baseline check annotations match the displayed integration/profile and coupon/missing-column subset; the `PaymentRepository` trace line shifts only after P3 insertions. |
 | v1.0 | 2026-11-13 | Founder GitHub review identified additional `tests/profile-names.test.ts` CI failures not present in the truncated annotation transcript. Full CI baseline equivalence is withdrawn pending a narrow, annotation-only profile-names comparison. No merge exception or merge is authorized. |
 | v1.0 | 2026-11-13 | Both PR and fixed-baseline profile-names annotation queries returned `[]`. The failure is unannotated, metadata-only provenance is exhausted, and no P3 source merge is authorized absent a new Founder CI-investigation or CI-exception decision. |
+| v1.0 | 2026-11-13 | The separately authorized profile-body source repair passed its static proof and was pushed as Academy API `8b6ab0d`: Node source-contract test 5/5, lint zero errors, build pass, and four-file staged scope. No global/runtime/CI/cloud/database/configuration action occurred. API PR #20 still requires normal review; no CI result at the new head was retrieved and no merge is authorized. |

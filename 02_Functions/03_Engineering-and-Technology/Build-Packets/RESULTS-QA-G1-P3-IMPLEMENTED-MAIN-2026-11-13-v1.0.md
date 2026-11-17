@@ -17,6 +17,7 @@ related:
   - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]"
+  - "[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]"
   - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
@@ -125,11 +126,22 @@ non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](htt
 
 ## Next decision
 
-Do not deploy or begin a database migration. The metadata-only profile-names provenance path is
-exhausted. Do not merge either PR. Any broader CI root-cause investigation or decision to accept a
-red/unannotated API CI result requires a new Founder source-control decision outside this bounded
-packet. A future P3 completion decision still requires source-review/merge evidence for both deltas
-and must not claim a runtime, deployment, or production validation result.
+Do not deploy or begin a database migration. The Founder directed continued development through
+`[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`, a new static source-discovery lane.
+Its S1 filename capture passed at API head `b938bae`; S2 captured the named profile test,
+route-mount, route, repository, and utility contexts. That test is DB/app/env-dependent and cannot
+run in this lane. S3 confirmed the direct JSON-body double-read candidate between validation middleware and the profile
+route; S4 established the profile schema, AppEnv variable type, and enrollment name-gate contexts.
+The resulting four-file source repair/test contract was completed at Academy API commit `8b6ab0d`
+on the existing PR #20 branch: typed `rawBody` is retained in validated context and consumed by the
+validated profile handlers, with a Node static source-contract test. The permitted proof passed
+(Node 5/5, lint zero errors, and TypeScript build), and the staged scope was exactly the four
+authorized files. It did not reopen global tests/logs/runtime or access any database, cloud,
+configuration/environment, container, migration, deployment, or manual-CI-rerun path. This is static
+source evidence only; it neither establishes a runtime cause nor a green check at the new API head.
+Do not merge either PR. A future P3 completion decision still requires ordinary successful source
+review/merge evidence for both deltas and must not claim a runtime, deployment, or production
+validation result.
 
 ## Rollback posture
 
