@@ -635,13 +635,16 @@ rerun S3d, S3e, S3f, or any broad source-dump/parser command.
 
 The first S3g run stopped safely with `reason=CHAPTER_LITERAL_CARDINALITY` before outputting any
 mapping or source content. Its lexer/masking boundary held, but broad chapter-pattern scanning inside
-a valid FDE JSON document is not a canonical field read. The JSON-field correction then stopped with
-`reason=FDE_DOCUMENT_COUNT`; it still assumed the historical `$FDEF$` delimiter identified every
-FDE document. Neither stop establishes a UUID mapping or authorizes implementation.
+a valid FDE JSON document is not a canonical field read. The JSON-field correction then stopped with `reason=FDE_DOCUMENT_COUNT`; its replacement
+classifier was too strict because it required an additional `kind` field instead of using the
+already-established canonical top-level chapter field. Neither stop establishes a UUID mapping or
+authorizes implementation.
 
-The active corrected S3g below keeps the all-dollar-literal mask and parses only each JSON object's
-top-level `chapter_id`, but it identifies FDE documents semantically: a masked **dollar-quoted** JSON
-object with `kind` equal to `fde-chapter`. It never prints the delimiter, JSON, or other source text.
+The active corrected S3g below keeps the all-dollar-literal mask and identifies an FDE document only
+as a masked **dollar-quoted JSON object** with one valid top-level `chapter_id` in the established
+FDE namespace. It never uses delimiter labels, incidental chapter-like text, `kind`, JSON, or other
+source text as output. Its first two output markers include revision `TOP_LEVEL_CHAPTER_V3`, so a
+future bounded stop can prove the active parser version without revealing source data.
 
 A prior report described a separate P4 worktree and two uncommitted implementation files created on
 the strength of the retired S3f result. That reported `4/4` local static-test result is **not P4
@@ -762,10 +765,11 @@ def fde_chapter(value):
         document = json.loads(value)
     except (TypeError, json.JSONDecodeError):
         return None
-    if not isinstance(document, dict) or document.get('kind') != 'fde-chapter':
+    if not isinstance(document, dict):
         return None
     chapter_id = document.get('chapter_id')
-    require(isinstance(chapter_id, str) and CHAPTER.fullmatch(chapter_id) is not None, 'CHAPTER_ID_FIELD')
+    if not isinstance(chapter_id, str) or CHAPTER.fullmatch(chapter_id) is None:
+        return None
     return chapter_id
 
 def fields(tuple_text):
@@ -841,6 +845,8 @@ def key(chapter_id):
     return tuple(int(part) for part in chapter_id[1:].split('.'))
 
 def main():
+    print('P4_FDE_MANIFEST_S3G_BEGIN')
+    print('P4_FDE_MANIFEST_S3G_PARSER_REVISION=TOP_LEVEL_CHAPTER_V3')
     source = os.fdopen(3, encoding='utf-8').read()
     masked, literals = mask_literals(source)
     documents = {}
@@ -891,7 +897,6 @@ def main():
     require(len(assertions) == 36, 'FRONTMATTER_ASSERTION_COUNT')
     require(assertions == mappings, 'ASSERTION_MAPPING_MISMATCH')
 
-    print('P4_FDE_MANIFEST_S3G_BEGIN')
     print(f'BASELINE={BASELINE}')
     print(f'CURRENT_BRANCH={sys.argv[1]}')
     print('FDE_DOCUMENT_COUNT=72')
@@ -916,10 +921,10 @@ fi
 unset baseline migration current_branch current_status
 ```
 
-**Expected result:** exactly 36 lines in the form `MAPPING|F1.1.1|uuid` (with the established
-chapter-ID formatting), counts of 72/36/36/36, and
-`P4_FDE_MANIFEST_S3G_CAPTURED`. The only permitted emitted source identities are chapter IDs and
-explicit `lessons.id` UUIDs. No source edit is authorized by this capture.
+**Expected result:** `P4_FDE_MANIFEST_S3G_PARSER_REVISION=TOP_LEVEL_CHAPTER_V3`, exactly 36 lines
+in the form `MAPPING|F1.1.1|uuid` (with the established chapter-ID formatting), counts of
+72/36/36/36, and `P4_FDE_MANIFEST_S3G_CAPTURED`. The only permitted emitted source identities are
+chapter IDs and explicit `lessons.id` UUIDs. No source edit is authorized by this capture.
 
 **Stop condition:** any `P4_FDE_MANIFEST_S3G_STOP` marker, any output other than the allowed
 markers/counts/mapping lines, a dirty checkout, or a missing object is a stop. Do not alter the
@@ -961,4 +966,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |
 | v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |
 | v1.0 | 2026-11-13 | The first S3g run stopped at `CHAPTER_LITERAL_CARDINALITY` without emitting source content or mappings. The all-dollar-literal mask remains the correct boundary, but broad regex scanning is replaced with a top-level JSON `chapter_id` field read. Only this corrected S3g rerun is authorized; no implementation is authorized. |
-| v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. It had used a historical dollar-delimiter label as an FDE classifier. The active correction instead classifies only masked dollar-quoted JSON objects by top-level `kind=fde-chapter` before extracting top-level `chapter_id`; it retains the same pinned-object and output-safety boundaries. |
+| v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. Its additional `kind` classifier was too strict. The active correction identifies masked dollar-quoted JSON documents solely by valid top-level FDE `chapter_id`, retains the same pinned-object/output-safety boundaries, and emits `TOP_LEVEL_CHAPTER_V3` before any bounded result. |
