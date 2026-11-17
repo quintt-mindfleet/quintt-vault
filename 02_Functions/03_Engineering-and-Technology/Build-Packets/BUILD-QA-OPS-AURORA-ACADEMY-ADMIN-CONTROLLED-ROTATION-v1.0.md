@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — Aurora academy_admin controlled credential rotation"
 type: build-packet
-status: awaiting-contemporaneous-founder-approval
+status: blocked-convergence-preflight-stop
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal and AWS Console
@@ -35,6 +35,18 @@ APPROVE BUILD-QA-OPS-AURORA-ACADEMY-ADMIN-CONTROLLED-ROTATION-v1.0
 This approval authorizes only the bounded sequence in §4. It expires if the sequence is stopped,
 the target cannot be verified, a preflight fails, or the Founder withdraws approval. A later retry
 requires a fresh explicit approval.
+
+### Approval record
+
+- **2026-11-13:** Founder supplied the exact approval phrase for this packet in the Arena control
+  conversation. Stage 1A returned `AURORA_ROTATION_TARGET_PASS`: the Founder-local, read-only AWS
+  control-plane check confirmed the intended `academy-prod` target was available with the expected
+  master username. Stage 1B then returned `AURORA_ROTATION_CONVERGENCE_STOP`. The deliberately
+  value-free preflight marker does not identify which protected local/host/service invariant failed,
+  and no secret-bearing diagnostic is authorized by this packet. The approval is therefore expired;
+  a later retry or diagnostic requires a new, explicitly approved named packet. No AWS/Aurora
+  mutation, service configuration rewrite, restart, migration, deployment, or database query
+  occurred under this approval.
 
 The Founder keeps exclusive custody of the candidate password throughout the operation. It is
 entered only into the authorized AWS Console password fields and private, no-echo local/remote
@@ -84,15 +96,16 @@ evidence from their local machine and production operator access:
    or service process; it must not restore a configuration copy containing an old database
    credential.
 
-A preflight can return only one of these markers to Arena:
+The staged preflight returns only the following secret-free markers to Arena:
 
 ```text
-AURORA_ROTATION_PREFLIGHT_PASS
-AURORA_ROTATION_PREFLIGHT_STOP
+Stage 1A: AURORA_ROTATION_TARGET_PASS or AURORA_ROTATION_TARGET_STOP
+Stage 1B: AURORA_ROTATION_SERVICE_ROUTE_PASS or AURORA_ROTATION_CONVERGENCE_STOP
+After both stages pass: AURORA_ROTATION_PREFLIGHT_PASS
 ```
 
-`STOP` means no Aurora password entry, reset, runtime rewrite, restart, migration, or deployment
-may occur. Arena will issue no workaround that retrieves or exposes a secret.
+Any `STOP` means no Aurora password entry, reset, runtime rewrite, restart, migration, or
+deployment may occur. Arena will issue no workaround that retrieves or exposes a secret.
 
 ## 4. Authorized sequence after preflight pass
 
@@ -165,3 +178,5 @@ G1: BLOCKED
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial Founder-only, credential-safe controlled rotation packet. Requires exact contemporaneous approval, encrypted Founder custody, target/convergence preflight, blind service update, secret-free verification, cleanup, and a separate P2 audit afterwards. |
+| v1.0 | 2026-11-13 | Records exact Founder approval and clarifies the secret-free Stage 1A target and Stage 1B service-route markers. This does not expand the approved scope or authorize a credential value disclosure. |
+| v1.0 | 2026-11-13 | Stage 1A passed. Stage 1B returned `AURORA_ROTATION_CONVERGENCE_STOP`; the value-free marker does not identify a cause. Approval is expired, and no credential/Aurora/service mutation occurred. |
