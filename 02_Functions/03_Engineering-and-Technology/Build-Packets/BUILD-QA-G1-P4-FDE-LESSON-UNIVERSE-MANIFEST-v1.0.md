@@ -628,11 +628,12 @@ then violated the output boundary by semicolon-scanning without first masking `$
 learner-content literals. **S3f is permanently retired and its output is not evidence.** Do not
 rerun S3d, S3e, S3f, or any broad source-dump/parser command.
 
-A separate P4 worktree and two uncommitted implementation files were subsequently created on the
-strength of the retired S3f result. That was outside the controlling gate: the reported `4/4` local
-static-test result is **not P4 evidence** and must not be committed, pushed, reviewed, or used as a
-manifest. It must be removed from that worktree before S3g is run. S3g below is the sole permitted
-next source action.
+A prior report described a separate P4 worktree and two uncommitted implementation files created on
+the strength of the retired S3f result. That reported `4/4` local static-test result is **not P4
+evidence** and must not be committed, pushed, reviewed, or used as a manifest. The subsequent
+metadata-only diagnostic confirmed that worktree is already clean at the pinned baseline
+(`tracked_entries=0`, `untracked_entries=0`, and both reported files absent); no cleanup mutation
+occurred. S3g below is the sole permitted next source action.
 
 **Machine / terminal:** Founder Mac, a fresh non-production Terminal window; do not use an AWS,
 RDS, `psql`, Docker, or service terminal.
@@ -644,30 +645,10 @@ two unauthorized untracked files have been removed. Never alter the active P3 ch
 cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest'
 ```
 
-**Required bounded cleanup:** this is not a review or a source implementation; it returns the
-reported uncommitted files to the pinned baseline. It deletes nothing unless the worktree is exactly
-at the pinned baseline and contains exactly those two untracked paths. Do not commit, push, or create
-a pull request.
-
-```zsh
-baseline='d94db1163126ba3264be053defe405b1e4b72519'
-expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
-actual_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
-
-if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
-  && [ "$actual_status" = "$expected_status" ]; then
-  rm -- contracts/fde/lesson-universe.mjs contracts/fde/lesson-universe.test.mjs
-  if [ -z "$(git status --porcelain --untracked-files=all 2>/dev/null)" ]; then
-    printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANED'
-  else
-    printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANUP_STOP'
-  fi
-else
-  printf '%s\n' 'P4_FDE_UNAUTHORIZED_WORKTREE_CLEANUP_STOP'
-fi
-
-unset baseline expected_status actual_status
-```
+**Precondition disposition:** a metadata-only diagnostic has confirmed this worktree is already at
+`d94db1163126ba3264be053defe405b1e4b72519`, has no tracked or untracked entries, and has neither
+reported implementation file. Do **not** rerun the earlier cleanup command; there is nothing to
+delete. If the worktree stops being clean before S3g, stop rather than altering it.
 
 **Purpose:** read exactly one pinned Git object through file descriptor 3. The Python program masks
 *every* PostgreSQL dollar-quoted literal and ordinary single-quoted literal before statement or tuple
@@ -945,4 +926,5 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3d stopped safely before role output because its generic SQL literal masker crossed 52 FDE sentinels (`72` documents / `20` markers). S3e corrects only that parser boundary by masking each sentinel-delimited SQL segment separately; it does not reopen/widen source access or authorize an edit. |
 | v1.0 | 2026-11-13 | S3e preserved all 72 sentinels but correctly stopped because no FDE document is inside the ordinary `INSERT ... VALUES` tuple shape. S3f captures only capped, literal-masked statement structures and occurrence counts to identify the actual source construct before any UUID mapping or manifest/test edit is authorized. |
 | v1.0 | 2026-11-13 | S3f breached its own output boundary by failing to mask `FDEL` learner-content blocks. It is permanently retired; its output is not copied into this record. |
-| v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence and are to be discarded. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |
+| v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |
+| v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |

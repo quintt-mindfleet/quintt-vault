@@ -95,9 +95,11 @@ its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently reti
 not copied here, and it cannot establish a mapping.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
-test result were outside the controlling gate. They are not P4 evidence, must not be committed,
-pushed, reviewed, or preserved, and do not authorize an implementation. Only after S3g captures
-and structurally verifies all 36 mappings may a separate manifest/test proposal be considered.
+test result were outside the controlling gate. They are not P4 evidence and do not authorize an
+implementation. A metadata-only worktree diagnostic subsequently confirmed the pinned P4 worktree
+has no tracked or untracked entries and neither reported file is present, so no source cleanup
+mutation was needed. Only after S3g captures and structurally verifies all 36 mappings may a
+separate manifest/test proposal be considered.
 
 This bounded source capture does not create assessment items or content and does not close P4. It
 uses no database, service, migration, environment, external connection, cloud action, CI action,
