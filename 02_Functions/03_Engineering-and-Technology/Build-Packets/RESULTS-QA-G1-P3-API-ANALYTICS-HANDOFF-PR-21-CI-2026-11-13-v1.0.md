@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-storage-compat-fixture-pushed-automatic-ci-pending-aws-replacement-pending
+status: source-only-ci-storage-compat-fixture-partial-auto-ci-red-migration-ledger-discovery-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -178,9 +178,19 @@ Tests 4 passed (4)
 
 The four assertions prove the fixture is CI/test-only/non-production and temporary, runs before the
 sorted migration chain, defines only the needed storage/auth primitives, and contains no URL,
-credential, Supabase client/REST, network, or AWS call. `git diff --check` returned no output. The
-normal automatic PR CI recheck is pending. This fixture does not contact Supabase, create cloud
-infrastructure, constitute a production migration, or satisfy the AWS-only replacement requirement.
+credential, Supabase client/REST, network, or AWS call. `git diff --check` returned no output. This
+fixture does not contact Supabase, create cloud infrastructure, constitute a production migration, or
+satisfy the AWS-only replacement requirement.
+
+## Reported automatic CI outcome after the storage fixture
+
+The automatic recheck progressed beyond `storage.buckets` and applied migrations through
+`20261106120000_me_analytics_foundations.sql`, then stopped during the next migration statement
+because the bare test database lacks `supabase_migrations.schema_migrations` (`42P01`). The
+initializer exited with code 1 before the API test suite ran. This establishes that the temporary
+fixture is partial—not that it is a production or AWS-only solution. The failing migration filename
+and exact required ledger surface have not yet been source-mapped, so no further fixture change is
+authorized without a new bounded discovery.
 
 The Founder also reported creation of two empty target S3 buckets in `ap-south-1`:
 
@@ -206,12 +216,13 @@ P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
 P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
 P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
-P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PENDING
+P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PARTIAL / LEDGER DISCOVERY PENDING
 P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action is to wait for ordinary automatic CI, then separately verify the reported S3 bucket
-settings. Neither the fixture nor S3 bucket creation is a CI bypass, production acceptance, migration
-application, deployment, or Supabase decommission.
+The next action requires explicit authorization for a read-only source discovery of the migration-ledger
+precondition, then separately verification of the reported S3 bucket settings. Neither the fixture nor
+S3 bucket creation is a CI bypass, production acceptance, migration application, deployment, or
+Supabase decommission.
