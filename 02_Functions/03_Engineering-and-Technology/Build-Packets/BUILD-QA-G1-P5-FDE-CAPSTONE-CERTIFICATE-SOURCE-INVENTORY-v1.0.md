@@ -38,9 +38,11 @@ application runtime, test run, Node/npm command, Docker/container action, cloud 
 secret, learner/application-data access, or source mutation. It does not authorize OpenCode to read
 a migration or source object.
 
-The command reads Git tree/path metadata only from a local object if that object already exists. It
-must not fetch, pull, switch branches, reset, clean, edit files, inspect source contents, print source
-lines, or access any network/cloud/service.
+The command may perform one exact `git fetch --no-tags origin main` to obtain the already-approved
+merged mainline object `0845f41`; it does not alter a checkout, branch, index, source file, runtime,
+or production system. After that exact fetch it reads Git tree/path metadata only. It must not pull,
+switch branches, reset, clean, edit files, inspect source contents, print source lines, or access any
+other network/cloud/service.
 
 ## 3. P5-S1 — pinned merged-source file-layout inventory
 
@@ -58,43 +60,53 @@ cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Aca
 merged object `0845f41`. It does not print file contents or establish FDE assessment coverage.
 
 ```zsh
-baseline='0845f41'
+baseline_short='0845f41'
 current_branch="$(git branch --show-current 2>/dev/null)"
 current_status="$(git status --porcelain 2>/dev/null)"
 
-if [ -n "$current_branch" ] \
-  && [ -z "$current_status" ] \
-  && git cat-file -e "${baseline}^{commit}" 2>/dev/null; then
-  printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_BEGIN'
-  printf 'BASELINE=%s\n' "$baseline"
-  printf 'CURRENT_BRANCH=%s\n' "$current_branch"
+if [ -n "$current_branch" ] && [ -z "$current_status" ]; then
+  if git fetch --no-tags origin main; then
+    baseline="$(git rev-parse --verify "${baseline_short}^{commit}" 2>/dev/null)"
+    if [ -n "$baseline" ] \
+      && [ "$(git rev-parse --short=7 "$baseline" 2>/dev/null)" = "$baseline_short" ] \
+      && git merge-base --is-ancestor "$baseline" origin/main 2>/dev/null; then
+      printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_BEGIN'
+      printf 'BASELINE=%s\n' "$baseline"
+      printf 'CURRENT_BRANCH=%s\n' "$current_branch"
 
-  git ls-tree -r --name-only "$baseline" -- \
-    | grep -E -i '(^|/)(capstone|viva|rubric|assessor|certificate|completion)([._/-]|$)' \
-    | sed -n '1,160p'
+      git ls-tree -r --name-only "$baseline" -- \
+        | grep -E -i '(^|/)(capstone|viva|rubric|assessor|certificate|completion)([._/-]|$)' \
+        | sed -n '1,160p'
 
-  for category in capstone viva rubric assessor certificate completion; do
-    count="$(git ls-tree -r --name-only "$baseline" -- \
-      | grep -E -i "(^|/)${category}([._/-]|$)" \
-      | wc -l | tr -d ' ')"
-    printf 'CATEGORY|%s|PATH_COUNT=%s\n' "$category" "$count"
-  done
+      for category in capstone viva rubric assessor certificate completion; do
+        count="$(git ls-tree -r --name-only "$baseline" -- \
+          | grep -E -i "(^|/)${category}([._/-]|$)" \
+          | wc -l | tr -d ' ')"
+        printf 'CATEGORY|%s|PATH_COUNT=%s\n' "$category" "$count"
+      done
 
-  printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_CAPTURED'
+      printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_CAPTURED'
+    else
+      printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP'
+    fi
+  else
+    printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP'
+  fi
 else
   printf '%s\n' 'P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP'
 fi
 
-unset baseline current_branch current_status
+unset baseline_short baseline current_branch current_status
 ```
 
 **Expected result:** only the begin/baseline/branch markers, capped candidate path names, six path
 counts, and `P5_FDE_CAPSTONE_SOURCE_INVENTORY_CAPTURED`. The output must not contain source content,
 learner records, configuration, credentials, or claims of FDE coverage.
 
-**Stop condition:** `P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP`, an absent local object, a dirty worktree,
-or unexpected output. Stop there; do not fetch, inspect source text, run a test, alter the command,
-or make a Platform/Git/cloud/database/service mutation.
+**Stop condition:** `P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP`, a failed exact `origin/main` fetch,
+an absent/unreachable merged object, a dirty worktree, or unexpected output. Stop there; do not make
+another network request, inspect source text, run a test, alter the command, or make a
+Platform/Git/cloud/database/service mutation.
 
 ## 4. Current disposition
 
