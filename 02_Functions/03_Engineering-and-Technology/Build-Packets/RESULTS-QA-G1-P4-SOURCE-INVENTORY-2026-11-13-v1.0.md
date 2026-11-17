@@ -113,9 +113,10 @@ The guarded Founder Node static test subsequently passed 2/2 (`fail 0`) in 177.7
 verified two-file source control is committed/pushed at `854770e` on
 `feat/p4-fde-lesson-universe-manifest`. Academy Platform PR #23 is open against `main` with one
 successful automatic build-and-test check and no conflict. The Founder approved normal merge, but
-Arena's required GitHub CLI merge attempt could not resolve the private Academy Platform repository,
-so no merge occurred. Founder browser merge is now the active approved action. The implementation
-does not resolve the separate assessment/SME-content blocker.
+Arena's required GitHub CLI merge attempt could not resolve the private Academy Platform repository.
+The Founder browser subsequently reports PR #23 merged and closed; its exact mainline merge SHA must
+still be captured before `IMPLEMENTED_MAIN` can be recorded. The implementation does not resolve the
+separate assessment/SME-content blocker.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an

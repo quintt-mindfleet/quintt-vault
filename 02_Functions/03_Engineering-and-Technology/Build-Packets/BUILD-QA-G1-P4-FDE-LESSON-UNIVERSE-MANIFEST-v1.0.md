@@ -53,9 +53,10 @@ It is not authority to access Supabase or an active runtime.
 > the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
 > static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
 > `feat/p4-fde-lesson-universe-manifest`. PR #23 is open against `main`, has one successful automatic
-> check, and the Founder has approved a normal merge. Arena's `gh pr merge` attempt stopped because
-> its GitHub connection cannot resolve the private Academy Platform repository; no merge occurred.
-> The sole active action is Founder browser merge execution. No production/runtime action is authorized.
+> check, and the Founder has approved a normal merge. The Founder browser reports PR #23 successfully
+> merged and closed. Arena's GitHub connection remains unable to resolve the private Academy Platform
+> repository, so the exact merge commit SHA has not yet been independently captured. The sole active
+> action is SHA-only mainline receipt capture; no production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1202,15 +1203,15 @@ is open with base `main`, head `feat/p4-fde-lesson-universe-manifest`, one commi
 changed files (422 additions), no conflicts, zero conversation/review comments, and one successful
 `Academy Platform CI / build-and-test (pull_request)` check (run `44133944143`, 27 seconds).
 
-**Executed disposition:** the Founder approved a normal merge of PR #23. Arena executed the
-required `gh pr merge 23 --repo quintt-ai/academy-platform --merge` command, but its GitHub
-connection returned repository-resolution error and no merge occurred. Do not retry Arena `gh` in
-this lane until its GitHub repository access is reconnected.
+**Executed disposition:** the Founder approved normal merge of PR #23. Arena executed the required
+`gh pr merge 23 --repo quintt-ai/academy-platform --merge` command, but its GitHub connection
+returned a repository-resolution error. The Founder then completed the approved browser merge; PR #23
+is reported successfully merged and closed. Do not retry Arena `gh` in this lane until its GitHub
+repository access is reconnected.
 
-**Current action:** Founder may now merge PR #23 in the already-authorized Academy Platform GitHub
-browser session using the normal **Create a merge commit** path. Do not enable auto-merge, dispatch
-CI, or perform any deployment/runtime/database/cloud action. After the browser merge, return the
-merged PR state and merge commit SHA.
+**Current action:** capture only the browser-displayed merge commit SHA from PR #23 and return that
+SHA. Do not delete the source branch, dispatch CI, or perform any deployment/runtime/database/cloud
+action until the exact mainline receipt is recorded.
 
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
@@ -1219,7 +1220,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: PR #23 MERGE APPROVED / FOUNDER BROWSER MERGE ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: PR #23 MERGED REPORTED / EXACT MAINLINE SHA RECEIPT REQUIRED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1251,3 +1252,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | The guarded source preservation completed: `854770e` commits exactly the two verified files and is pushed to `origin/feat/p4-fde-lesson-universe-manifest`. Founder PR preservation is active; no merge/auto-merge, CI dispatch, deployment, or P4 completion is authorized. |
 | v1.0 | 2026-11-13 | Academy Platform PR #23 is open against `main` with the verified two-file/422-addition delta, zero review comments, no conflict, and successful automatic `build-and-test` check run `44133944143`. Mainline merge is awaiting explicit Founder review/merge disposition; this PR does not resolve the assessment/SME blocker or P4. |
 | v1.0 | 2026-11-13 | Founder approved normal merge of PR #23. Arena executed the required `gh pr merge` command, but its GitHub connection could not resolve the private Academy Platform repository and no merge occurred. The approved browser-session merge is active; no auto-merge, CI dispatch, deployment, database, cloud, or P4 completion action is authorized. |
+| v1.0 | 2026-11-13 | Founder browser reports PR #23 successfully merged and closed. The exact mainline merge SHA is not in the receipt, and Arena cannot query the private repository through its current GitHub connection. Mainline source receipt remains incomplete pending SHA-only browser capture; the source branch is retained pending that evidence. |
