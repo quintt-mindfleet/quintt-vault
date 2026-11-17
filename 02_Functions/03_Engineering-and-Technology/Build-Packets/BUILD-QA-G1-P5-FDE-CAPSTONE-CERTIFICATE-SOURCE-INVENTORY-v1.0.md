@@ -99,20 +99,23 @@ fi
 unset baseline_short baseline current_branch current_status
 ```
 
-**Expected result:** only the begin/baseline/branch markers, capped candidate path names, six path
-counts, and `P5_FDE_CAPSTONE_SOURCE_INVENTORY_CAPTURED`. The output must not contain source content,
-learner records, configuration, credentials, or claims of FDE coverage.
+**Executed result:** the exact `origin/main` fetch advanced its remote-tracking ref from `33794c9`
+to `0845f41`; the inventory then captured `P5_FDE_CAPSTONE_SOURCE_INVENTORY_CAPTURED` at full object
+`0845f4167b9251c6e6143f7141e2032becc5572d`. All six approved path categories returned count zero
+and no path/source content was printed. See
+`[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]`.
 
-**Stop condition:** `P5_FDE_CAPSTONE_SOURCE_INVENTORY_STOP`, a failed exact `origin/main` fetch,
-an absent/unreachable merged object, a dirty worktree, or unexpected output. Stop there; do not make
-another network request, inspect source text, run a test, alter the command, or make a
-Platform/Git/cloud/database/service mutation.
+**Current stop condition:** no further P5 source action is authorized. Do not make another network
+request, inspect source text, run a test, alter the inventory, or make a Platform/Git/cloud/database/
+service mutation. Founder and named SME criteria decision is required before a new P5 content or
+implementation proposal.
 
 ## 4. Current disposition
 
 ```text
-P5_FDE_CAPSTONE_CERTIFICATE: SOURCE-ONLY FILE-LAYOUT INVENTORY ACTIVE
-P5: NOT STARTED — NOT PASS
+P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS
+P5_CAPSTONE_RUBRIC_CRITERIA: BLOCKED — FOUNDER DECISION AND NAMED SME APPROVAL REQUIRED
+P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -121,3 +124,4 @@ G1: BLOCKED — P3, P4, P5
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Automatic tracker progression opens only the P5 source-layout preflight after P4 lesson-universe source control reached `IMPLEMENTED_MAIN`. The packet cannot create/approve capstone or certificate assessment content and cannot mark P5 or G1 `PASS`. |
+| v1.0 | 2026-11-13 | P5-S1 passed at merged main object `0845f4167b9251c6e6143f7141e2032becc5572d`: all six approved candidate path classifiers returned zero and no source content was emitted. This does not prove generic machinery absence; it blocks P5 on Founder decision and named SME-approved FDE capstone/rubric/viva/certificate criteria. |
