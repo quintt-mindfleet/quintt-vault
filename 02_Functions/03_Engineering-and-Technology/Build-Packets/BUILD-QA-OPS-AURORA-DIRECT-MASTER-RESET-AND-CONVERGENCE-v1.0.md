@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: founder-authorized-stage-2-master-reset
+status: master-reset-stop-pending-read-only-state-reconciliation
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -70,6 +70,28 @@ Each following stage is prohibited until the prior stage's `PASS` marker is reco
 requires no retry, target substitution, secret inspection, or extra password reset without a fresh
 Founder decision.
 
+### 4.1 Stage 2A stop reconciliation
+
+The Founder reported `AURORA_MASTER_PASSWORD_RESET_STOP` after entering the candidate at the local
+no-echo prompt. This marker proves neither that the Aurora control plane accepted the reset nor
+that it rejected it: the initial command intentionally suppressed command diagnostics and reported
+only a safe marker. Do not re-enter the candidate or make any service change.
+
+One immediate, read-only reconciliation is authorized: obtain only the official cluster lifecycle
+state using `DescribeDBClusters`, with no password input, password test, environment/configuration
+read, or mutation. It returns only one of:
+
+```text
+AURORA_MASTER_RESET_STATE_PENDING
+AURORA_MASTER_RESET_STATE_AVAILABLE
+AURORA_MASTER_RESET_STATE_STOP
+```
+
+`PENDING` or `AVAILABLE` does not prove the password changed. It only determines whether an
+asynchronous Aurora control-plane operation is visibly in progress. A reset retry, private login
+proof, or service convergence remains prohibited until the safe reconciliation result is recorded
+and a next-stage instruction is issued.
+
 ## 5. Gate boundary
 
 A completed reset/convergence may restore access needed for P2, but is not P2 catalog/ledger
@@ -86,3 +108,4 @@ G1: BLOCKED
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder-directed direct master-password reset first, followed by manual API/Tutor convergence. Records no-echo/stdin-only custody and strict per-stage stop boundaries. |
+| v1.0 | 2026-11-13 | Records the Stage 2A safe stop marker and permits only a password-free Aurora lifecycle-state reconciliation; reset acceptance remains unconfirmed. |
