@@ -401,7 +401,10 @@ Founder-authorized read-only discovery maps the first failing migration to Platf
 establishes a temporary CI-only ledger relation (`version`, `name`) as the minimal precondition. The
 Founder instead selected `[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]`:
 AWS-only runner/ledger, RDS, S3, and Cognito replacement must be planned before further
-compatibility-fixture expansion. Supabase is to be decommissioned; database, compute, identity, and
+compatibility-fixture expansion. W1 migration-runner source discovery has passed: it establishes the
+actual API CI/Platform deployment/local runner paths, nine Supabase-ledger writing migrations, and
+unresolved target-ledger design decisions for schema, checksums, locking, atomicity, retro records,
+rollback, and RDS reconciliation. Supabase is to be decommissioned; database, compute, identity, and
 supporting infrastructure must be AWS-only. Empty target S3 avatar/certificate buckets have been
 reported in `ap-south-1`, with security/versioning/encryption verification pending. PR #21 remains
 open and unmerged; no migration/decommission action is authorized. See

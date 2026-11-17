@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-migration-ledger-discovered-repair-decision-pending
+status: source-only-aws-only-migration-runner-w1-discovery-pass-ledger-design-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -240,12 +240,13 @@ P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
 P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
 P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PARTIAL
 P3_CI_MIGRATION_LEDGER_DISCOVERY: PASS / AWS-ONLY REPLACEMENT PLAN READY
-P3_API_PR_21: OPEN / AWS-ONLY W1 AUTHORIZATION PENDING / NO MERGE
+P3_AWS_ONLY_MIGRATION_RUNNER_W1_DISCOVERY: PASS / LEDGER DESIGN DECISION PENDING
+P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action is the separate Founder-approved W1 source-discovery/contract gate in
-`[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]`, then separately verification
-of the reported S3 bucket settings. Neither the fixture nor S3 bucket creation is a CI bypass,
-production acceptance, migration application, deployment, or Supabase decommission.
+W1 source discovery is complete. The next action is the separate Founder-approved W1 ledger design
+contract in `[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]`, then separately
+verification of the reported S3 bucket settings. Neither the fixture nor S3 bucket creation is a CI
+bypass, production acceptance, migration application, deployment, or Supabase decommission.

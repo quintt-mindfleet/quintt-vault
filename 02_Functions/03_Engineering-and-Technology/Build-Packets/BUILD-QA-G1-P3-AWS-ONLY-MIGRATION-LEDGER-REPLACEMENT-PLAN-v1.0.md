@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1/P3 — AWS-only migration-ledger replacement plan"
 type: build-plan
-status: founder-directed-planning-no-execution
+status: w1-source-discovery-pass-ledger-design-decision-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -95,6 +95,29 @@ inferred from the Supabase ledger.
 **Acceptance:** a reviewable Platform source change can initialize a fresh RDS-compatible schema and
 record migration state without `supabase_migrations`, a Supabase CLI dependency, or a test shim.
 
+#### W1 outcome — source discovery passed; contract design remains pending
+
+Read-only W1 discovery passed at API `8bf2031` and immutable Platform source `683c096`. It maps the
+current runner/ledger boundary as follows:
+
+| Source path | Observed role | AWS-only replacement implication |
+|---|---|---|
+| Academy API CI workflow and `scripts/init-test-db.ts` | Checks out Platform source, applies CI fixtures, sorts and executes every migration file with direct `client.query(sql)`. | Replace the bare bootstrap and Supabase Auth-role assumptions with an AWS/RDS test runner contract. |
+| Platform `platform-deploy.yml` | GitHub serialization plus Supabase CLI link, dry-run, and push. | Replace with an AWS/RDS runner retaining review, dry-run, serialization, and audit controls. |
+| Platform local clone/head-restore scripts | Read Supabase ledger heads, reset by version, restore data, then use `supabase migration up --local`. | Replace ledger/head semantics and runner; preserve transition/recovery evidence. |
+| Nine ledger-writing migrations | Ten version/name `ON CONFLICT DO NOTHING` inserts into `supabase_migrations.schema_migrations`. | Replace migration bookkeeping without rewriting historical applied state silently. |
+| Platform rollbacks | Twenty-six rollback files exist, but no production runner invokes them. | Define explicit AWS rollback model rather than infer one. |
+
+Observed facts constrain—but do not decide—the new contract: direct CI ordering is JavaScript filename
+sort; 53/115 migrations contain matched top-level `BEGIN`/`COMMIT` while 62 do not; no inspected
+source provides database-level deployment locking; ledger source records only version/name; checksum
+guidance warns of Supabase checksum drift but no runner-owned checksum register was found; and rollback
+execution is unresolved. No source evidence establishes target ledger schema/types/keys/checksums,
+transaction granularity, locking, retro-version behavior, historical RDS reconciliation, AWS execution
+identity, or target dry-run/audit semantics. These are W1 design decisions, not implementation facts.
+
+No source edit, test, migration, cloud/database action, or configuration/secret inspection occurred.
+
 ### W2 — Existing migration-chain transition
 
 1. Determine whether to transform the existing migration source into an AWS bootstrap chain or to
@@ -166,7 +189,8 @@ This plan does not authorize:
 
 ## 7. Next authorization gate
 
-The next implementation gate is a Founder-approved W1 source-discovery/contract packet. It must
-first identify the actual Platform deployment and migration-runner paths before choosing the
-application-owned RDS ledger design. No direct Platform code edit is authorized by this planning
-artifact.
+The next gate is a Founder-approved W1 ledger **design contract**. It must select the
+application-owned RDS ledger identity/schema, migration-runner ownership/location, version and
+checksum rules, atomicity, locking, duplicate/retro-version behavior, dry-run/audit evidence, and
+rollback/recovery posture before any Platform/API source implementation begins. No direct Platform
+code edit is authorized by this planning artifact.
