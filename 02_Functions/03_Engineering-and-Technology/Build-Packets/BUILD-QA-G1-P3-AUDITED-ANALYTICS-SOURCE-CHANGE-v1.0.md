@@ -80,10 +80,16 @@ if [ -d "$api_root/.git" ]; then
   git rev-parse HEAD
   printf '%s\n' "$api_status"
   if [ -z "$api_status" ]; then
-    node -e "const p=require('./package.json'); for (const k of Object.keys(p.scripts||{}).sort()) console.log(k)" 2>/dev/null | sed -n '1,160p'
-    git grep -l -i -E 'relay|TUTOR_RELAY|appendAuditLog|PAYMENT_VERIFIED|appendPayment|verifyPayment' -- \
-      src/routes src/repositories tests 2>/dev/null | sed -n '1,200p'
-    printf '%s\n' 'P3_API_SOURCE_CHANGE_PREFLIGHT_END'
+    api_scripts="$(node -e 'const p=require("./package.json"); for (const k of Object.keys(p.scripts||{}).sort()) console.log(k)' 2>/dev/null)"
+    api_scripts_rc=$?
+    if [ "$api_scripts_rc" -eq 0 ]; then
+      printf '%s\n' "$api_scripts" | sed -n '1,160p'
+      git grep -l -i -E 'relay|TUTOR_RELAY|appendAuditLog|PAYMENT_VERIFIED|appendPayment|verifyPayment' -- \
+        src/routes src/repositories tests 2>/dev/null | sed -n '1,200p'
+      printf '%s\n' 'P3_API_SOURCE_CHANGE_PREFLIGHT_END'
+    else
+      printf '%s\n' 'P3_API_SOURCE_CHANGE_PREFLIGHT_STOP'
+    fi
   else
     printf '%s\n' 'P3_API_SOURCE_CHANGE_PREFLIGHT_STOP'
   fi
@@ -98,10 +104,16 @@ if [ -d "$platform_root/.git" ]; then
   git rev-parse HEAD
   printf '%s\n' "$platform_status"
   if [ -z "$platform_status" ]; then
-    node -e "const p=require('./package.json'); for (const k of Object.keys(p.scripts||{}).sort()) console.log(k)" 2>/dev/null | sed -n '1,160p'
-    git grep -l -i -E 'analyticsReadModels|audit_events|audit_log|payments|tenant' -- \
-      contracts/analytics package.json 2>/dev/null | sed -n '1,160p'
-    printf '%s\n' 'P3_PLATFORM_SOURCE_CHANGE_PREFLIGHT_END'
+    platform_scripts="$(node -e 'const p=require("./package.json"); for (const k of Object.keys(p.scripts||{}).sort()) console.log(k)' 2>/dev/null)"
+    platform_scripts_rc=$?
+    if [ "$platform_scripts_rc" -eq 0 ]; then
+      printf '%s\n' "$platform_scripts" | sed -n '1,160p'
+      git grep -l -i -E 'analyticsReadModels|audit_events|audit_log|payments|tenant' -- \
+        contracts/analytics package.json 2>/dev/null | sed -n '1,160p'
+      printf '%s\n' 'P3_PLATFORM_SOURCE_CHANGE_PREFLIGHT_END'
+    else
+      printf '%s\n' 'P3_PLATFORM_SOURCE_CHANGE_PREFLIGHT_STOP'
+    fi
   else
     printf '%s\n' 'P3_PLATFORM_SOURCE_CHANGE_PREFLIGHT_STOP'
   fi
@@ -109,7 +121,7 @@ else
   printf '%s\n' 'P3_PLATFORM_SOURCE_CHANGE_PREFLIGHT_STOP'
 fi
 
-unset api_root platform_root api_status platform_status
+unset api_root platform_root api_status platform_status api_scripts api_scripts_rc platform_scripts platform_scripts_rc
 ```
 
 **Expected:** clean source heads, package script names, and candidate tracked test/source filenames.
