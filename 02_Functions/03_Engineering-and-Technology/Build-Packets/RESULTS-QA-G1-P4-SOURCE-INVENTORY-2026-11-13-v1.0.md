@@ -102,7 +102,11 @@ The Founder has selected the narrow `S3g-OC` exception recorded in
 `[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`: OpenCode may make one in-memory read of
 only the pinned migration Git object and return only the allowed structural capture or stop marker.
 It remains prohibited from all other migration, source-change, environment, cloud, database, network,
-manifest/test, and Git-mutation activity.
+manifest/test, and Git-mutation activity. The one permitted capture subsequently passed with
+72/36/36/36 structural counts and 36 chapter-to-explicit-`lessons.id` mappings. Arena validated the
+mapping's cardinality, formats, uniqueness, foundation distribution, and canonical SHA-256
+`2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The exception is consumed;
+only the separated two-file source-only implementation is now authorized.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
