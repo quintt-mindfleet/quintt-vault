@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: r3-transaction-aborted-source-compatibility-stop
+status: r3-rollback-proven-exact-failing-expression-discovery
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -405,12 +405,37 @@ content does not correspond to the reported line/context, do not infer a patch o
 source rewrite. A source correction must be separately reviewed, committed in `academy-platform`,
 re-hashed, and receive a new live-mutation decision.
 
+### R1.4 outcome and R1.5 exact-expression discovery (authorized, source-only)
+
+The Founder-provided output proves the failed transaction left the expected pre-migration state:
+`academy_production` and `transaction_read_only = on`, target ledger rows `0`, and each of
+`activity_id` column, zero-argument enforcement function, and enforcement trigger remains absent.
+No partial R3 artifact exists; rollback is proven.
+
+The supplied `sed` context begins at the early FDE pre-state capture and does not include the
+parse-sensitive expression reported by PostgreSQL. This is consistent with the combined temporary
+executor acquiring extra lines before the source, but it is insufficient to prescribe a correction.
+Read only the exact candidate expressions from the immutable target source:
+
+**Machine / terminal:** Founder Mac, existing clean `academy-platform` terminal.
+
+```zsh
+git grep -n -E "md5\\(|self_paced_activities| - 'id'" -- supabase/migrations/20261116000000_harden_fde_activity_evidence.sql
+printf '%s\n' 'P2_REMEDIATION_R3_EXACT_EXPRESSION_DISCOVERY_CAPTURED'
+```
+
+**Purpose:** locate only the checked-in expression that PostgreSQL rejected. **Expected:**
+line-numbered source references; no database connection or write occurs. **Stop:** if no line
+combines the activity JSON with `- 'id'`, do not design a patch from the error excerpt; return the
+source-only output for a narrower inspection. No source edit, temporary rewrite, executor rerun,
+or production mutation is authorized in R1.5.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
-P2_LIVE_HARDENING: NOT APPLIED — R3 TRANSACTION ABORTED BEFORE COMMIT; READ-ONLY ARTIFACT CHECK REQUIRED
-P2_REMEDIATION: R3 SOURCE-COMPATIBILITY STOP / R1.4 READ-ONLY ARTIFACT AND SOURCE-CONTEXT DISCOVERY ACTIVE
+P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
+P2_REMEDIATION: R3 SOURCE-COMPATIBILITY STOP / R1.5 EXACT FAILING-EXPRESSION SOURCE DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -426,3 +451,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Full forward/rollback source and ledger columns confirmed. Production test script is excluded because it creates disposable fixtures. R1.3 reads only five ledger metadata rows to encode an atomic ledger record consistently. |
 | v1.0 | 2026-11-13 | R1.3 ledger metadata confirms version/name-only records. The atomic single-target executor was unit-validated against a fixture migration; it is ready for the one Founder terminal mutation command. |
 | v1.0 | 2026-11-13 | The single R3 attempt stopped inside its explicit transaction at source line 150 (`invalid input syntax for type integer: "id"`), before `COMMIT`/pass. No retry is permitted. R1.4 performs only the targeted read-only artifact check and source-context capture before a separately reviewed source correction. |
+| v1.0 | 2026-11-13 | R1.4 proved rollback: target ledger remains `0`; `activity_id`, the zero-argument enforcement function, and enforcement trigger remain absent. The supplied source window did not contain the parse-sensitive expression, so R1.5 is limited to exact tracked-expression discovery; no patch is inferred. |
