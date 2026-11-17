@@ -817,7 +817,7 @@ if [ "$validation_preflight" = 'P2_REMEDIATION_DISPOSABLE_PARSER_PREFLIGHT_PASS'
   && command -v docker >/dev/null 2>&1 \
   && docker info >/dev/null 2>&1 \
   && docker image inspect postgres:17 >/dev/null 2>&1; then
-  docker run --rm -d --name "$container_name" -e POSTGRES_HOST_AUTH_METHOD=trust postgres:17 >/dev/null
+  docker run --rm -d --network none --name "$container_name" -e POSTGRES_HOST_AUTH_METHOD=trust postgres:17 >/dev/null
   docker_start_rc=$?
 else
   docker_start_rc=1
