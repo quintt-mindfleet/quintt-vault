@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — Aurora academy_admin controlled credential rotation"
 type: build-packet
-status: awaiting-contemporaneous-founder-approval
+status: approved-for-stage-1-target-preflight
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal and AWS Console
@@ -35,6 +35,14 @@ APPROVE BUILD-QA-OPS-AURORA-ACADEMY-ADMIN-CONTROLLED-ROTATION-v1.0
 This approval authorizes only the bounded sequence in §4. It expires if the sequence is stopped,
 the target cannot be verified, a preflight fails, or the Founder withdraws approval. A later retry
 requires a fresh explicit approval.
+
+### Approval record
+
+- **2026-11-13:** Founder supplied the exact approval phrase for this packet in the Arena control
+  conversation. The approved packet is now at **Stage 1 target preflight**; later stages remain
+  conditional on the preceding documented `PASS` marker. No AWS/Aurora mutation, service
+  configuration rewrite, restart, migration, deployment, or database query has occurred under this
+  approval at the time of this record.
 
 The Founder keeps exclusive custody of the candidate password throughout the operation. It is
 entered only into the authorized AWS Console password fields and private, no-echo local/remote
