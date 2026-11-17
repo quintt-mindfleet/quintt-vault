@@ -111,7 +111,7 @@ review: its isolated Node source assertion passed 3/3, TypeScript build passed, 
 and no new warnings, and its diff check was clean. It maps all four bounded Tutor outcomes, audits
 generic upstream failures before a normal 502 while preserving the audit-failure hard stop, and
 emits only the three represented payment actions. The reviewed changes are now committed on dedicated
-non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](https://github.com/quintt-ai/academy-api/pull/20) and Academy Platform `683c096` / [PR #22](https://github.com/quintt-ai/academy-platform/pull/22). Their check/review state was then captured: Platform PR #22's `build-and-test` check passed and it is `CLEAN`, while API PR #20's `build-and-test` check failed at run `44096612227` and it is `UNSTABLE`. Read-only job/step metadata then isolated the API stop to `build-and-test` → **Test** step #12 at the expected head SHA. Check annotations show existing profile/API-auth HTTP-500 expectations and coupon settlement's missing `granted_by` column (`42703`), rather than a displayed P3 static-test assertion. The fixed pre-P3 API commit `6c84d444` also has a failed CI run `43776531457`, establishing a red API CI baseline. Exact failure equivalence remains unproven until baseline check annotations are compared, so neither PR may merge. They are source-only evidence, not runtime/production evidence or a P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing runtime behavior.
+non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](https://github.com/quintt-ai/academy-api/pull/20) and Academy Platform `683c096` / [PR #22](https://github.com/quintt-ai/academy-platform/pull/22). Their check/review state was then captured: Platform PR #22's `build-and-test` check passed and it is `CLEAN`, while API PR #20's `build-and-test` check failed at run `44096612227` and it is `UNSTABLE`. Read-only job/step metadata then isolated the API stop to `build-and-test` → **Test** step #12 at the expected head SHA. Check annotations show existing profile/API-auth HTTP-500 expectations and coupon settlement's missing `granted_by` column (`42703`), rather than a displayed P3 static-test assertion. The fixed pre-P3 API commit `6c84d444` also has a failed CI run `43776531457`, establishing a red API CI baseline. Its check annotations exactly match PR #20's displayed integration/profile and coupon/missing-column failures, including the same settlement update trace; the source line shift follows the P3 insertions. Thus no displayed CI failure is attributed to the P3 source delta. API CI remains red and PR #20 is `UNSTABLE`, so neither PR may merge without normal review and a Founder decision on applicable CI/branch-protection policy. They are source-only evidence, not runtime/production evidence or a P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing runtime behavior.
 
 ## Unchanged gates and production posture
 
@@ -125,11 +125,11 @@ non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](htt
 
 ## Next decision
 
-Do not deploy or begin a database migration. The next source-control step is a Founder-visible,
-read-only baseline check-annotation query for failed API run `43776531457`. Raw logs are out of
-scope. Do not merge either PR. A future P3 completion decision still requires successful
-source-review/merge evidence for both deltas and must not claim a runtime, deployment, or production
-validation result.
+Do not deploy or begin a database migration. The next source-control step is normal review for both
+PRs followed by a Founder decision whether the API baseline-equivalent red CI satisfies the
+repository's CI/branch-protection merge policy. Do not merge either PR before that decision. A future
+P3 completion decision still requires source-review/merge evidence for both deltas and must not claim
+a runtime, deployment, or production validation result.
 
 ## Rollback posture
 
