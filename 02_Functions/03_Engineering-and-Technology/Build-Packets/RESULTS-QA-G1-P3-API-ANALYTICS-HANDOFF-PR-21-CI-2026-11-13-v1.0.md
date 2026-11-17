@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-root-cause-discovered-repair-gate-pending
+status: source-only-ci-migration-reference-repair-pushed-automatic-ci-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -112,21 +112,27 @@ needed migration files. The discovered containing Platform source reference is
 `feat/p3-audited-analytics-contract`; it is an unmerged source reference, not a production/database
 instruction.
 
-No repair was made. A later CI-fixture repair would require a separate decision to change only the
-workflow reference and let normal automatic CI run. The independent `student_signals` gap would
-require a separately authorized Platform migration and a strict signal proof; it must not be silently
-masked by the CI-fixture repair.
+The Founder authorized only the CI-fixture repair. Academy API commit
+`268534543a7c442571154378e8fc9ee56934ba66` (`fix(ci): align API test schema reference`) changes
+only `.github/workflows/ci.yml`, replacing the obsolete immutable Platform reference
+`492cd7395b75f1f8286852ea48a895f59de69294` with the discovered immutable source reference
+`683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea`. Its working-tree and staged `git diff --check` both
+returned no output. The commit is pushed to PR #21; normal automatic CI is pending. No manual CI,
+migration creation/application, database access, deployment, or production action occurred.
+
+The independent `student_signals` gap remains unresolved. It would require a separately authorized
+Platform migration and strict signal proof; it must not be silently masked by this CI-fixture repair.
 
 ## Current disposition
 
 ```text
 P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
-P3_API_PR_21: OPEN / AUTOMATIC BROAD CI RED / REPAIR GATE PENDING / NO MERGE
+P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI PENDING
+P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires explicit authorization of a narrowly bounded repair lane. It must not treat
-the P3 isolated test result or discovery outcome as a CI bypass, production acceptance, or migration
-approval.
+The next action is to wait for ordinary automatic CI. Neither the P3 isolated test result nor the
+CI-fixture repair is a CI bypass, production acceptance, or migration approval.
