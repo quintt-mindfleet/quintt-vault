@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: candidate-file-discovery-pass-source-context-validation-active
+status: source-context-candidates-measured-route-persistence-discovery-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -147,6 +147,57 @@ or source contradiction ends S2; do not widen the search to configuration, provi
 cloud systems, logs, production, or a database. Arena will classify only the displayed contract and
 repository evidence before determining whether a durable source owner can be validated.
 
+### S2 outcome and S3 route/persistence filename discovery (authorized, no mutation)
+
+S2 produced the following bounded source evidence:
+
+- Tutor derives a tenant ID from its verified JWT and emits answer/abstain/error decisions with an
+  `audit_ref`, but its controller explicitly says durable audit is handled upstream by the relay.
+  Its `AuditClient` posts a governance payload to the API `/v1/tutor/audit` path; the displayed
+  payload does not itself establish durable tenant attribution or the receiving persistence route.
+- API defines a tenant-scoped `auditEventSchema`, relay/audit metrics, and a generic
+  `system_errors` repository. Metrics are process counters and generic system errors lack Tutor
+  attribution, so neither is yet a P3 durable Tutor usage/failure source.
+- API `PaymentRepository` appends tenant-scoped `pending` and `succeeded` payment rows and writes a
+  `PAYMENT_VERIFIED` audit record. This is a credible commerce-history candidate, but source context
+  has not yet established the complete receiving route/event taxonomy or whether all relevant
+  transition states are durably represented.
+- The generic `/events` route records gamification events only and is not evidence of Tutor or
+  commerce-transition history.
+
+S3 lists filenames only for the API receiving route/persistence path and all direct audit/payment
+call sites. It does not display source lines, configuration, provider/webhook logic, environment,
+credentials, learner data, or runtime information.
+
+**Machine / terminal:** Founder Mac, same clean source-only terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-tutor'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'a62a033060961e235f5b24bd19476ca0db684674' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -l -i -E 'AuditClient|recordTurn|/v1/tutor/audit|audit_ref' -- \
+    src/api src/pipeline src/types 2>/dev/null | sed -n '1,120p'
+  printf '%s\n' 'P3_TUTOR_AUDIT_PATH_FILES_CAPTURED'
+else
+  printf '%s\n' 'P3_TUTOR_AUDIT_PATH_FILES_STOP'
+fi
+
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = '6c84d444211e07495154bc76d26aa6f3c3f73d41' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -l -i -E 'auditEventSchema|tutor/audit|audit_log|PAYMENT_VERIFIED|INSERT INTO payments' -- \
+    src/routes src/repositories src/services src/types 2>/dev/null | sed -n '1,160p'
+  printf '%s\n' 'P3_API_AUDIT_PAYMENT_PATH_FILES_CAPTURED'
+else
+  printf '%s\n' 'P3_API_AUDIT_PAYMENT_PATH_FILES_STOP'
+fi
+```
+
+**Expected:** filename lists and both `*_FILES_CAPTURED` markers. **Stop:** on a stop marker or no
+API matching files, return the safe source-only output; do not open provider/webhook/configuration
+files or infer a durable source. After S3, Arena will read only the exact candidate route/repository
+contexts required to prove or reject each P3 category.
+
 ## 3. Non-negotiable P3 data boundaries
 
 A later implementation may expose aggregates only. Neither source definition nor read model may
@@ -177,7 +228,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / NARROW TRACKED-SOURCE CONTEXT VALIDATION ACTIVE
+P3: IMPLEMENTED_MAIN / ROUTE-AND-PERSISTENCE SOURCE DISCOVERY ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -188,3 +239,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Founder selected the P3 authoritative-source/owner mapping path after P2 production evidence passed. Packet records the two unresolved categories and required decision/evidence boundaries without source mutation or production access. |
 | v1.0 | 2026-11-13 | Founder directed Arena to check and validate before requesting an owner decision. S1 is constrained to filename-only, tracked-source candidate discovery in the two potential source-owner repositories; it has no production, secret, configuration, or source-mutation access. |
 | v1.0 | 2026-11-13 | S1 passed clean at Tutor `a62a033` and API `6c84d444`; filename candidates do not yet prove either required durable source. S2 is limited to selected tracked controller/audit/contracts and payment/events/error/metrics/contracts contexts, expressly excluding configuration and provider/webhook code. |
+| v1.0 | 2026-11-13 | S2 proves a potential Tutor audit handoff from Tutor to an API path and a credible tenant-scoped payment/audit persistence candidate in API, but neither is accepted as authoritative yet. S3 is filename-only discovery for exact audit route/persistence and payment call sites; metrics, generic errors, and gamification events are excluded as non-evidence. |
