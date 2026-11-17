@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: migration-and-rollback-confirmed-ledger-record-shape-discovery
+status: atomic-aurora-executor-ready-for-founder-terminal-mutation
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -199,38 +199,173 @@ BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, curr
 ```
 
 This reads five migration-ledger metadata rows only. It does not return statement text, a
-credential, learner/application data, or any source/runtime secret. No mutation is permitted in
-R1.3.
+credential, learner/application data, or any source/runtime secret.
 
-## 3. Stage R2 — executor-specific migration plan (prepared after R1.3)
+### R1.3 outcome
 
-Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
-adds its exact command to this packet. The plan must state:
+The Founder measured five current ledger metadata rows. They use a populated `version` and `name`,
+with `created_by`, `statements`, `idempotency_key`, and `rollback` unset/null. The bounded executor
+therefore inserts only:
 
-1. the invocation directory and immutable source head;
-2. zero-secret credential handling (private Founder entry only if the executor prompts);
-3. the target migration/version and expected prior ledger count `0`;
-4. preconditions that halt without changing the target on mismatch;
-5. expected migration ledger/function/trigger/constraint/RLS/aggregate postconditions;
-6. a bounded rollback or explicit irreversible-stop boundary; and
-7. the exact post-apply read-only P2 catalog audit command.
+```text
+version = 20261116000000
+name    = harden_fde_activity_evidence
+```
 
-No raw `psql` schema editing, ad hoc `CREATE FUNCTION`, direct `supabase` access, deployment, or
-alternative target is permitted.
+inside the exact migration transaction before its final commit. No mutation occurred during R1.3.
 
-## 4. Stage R3 — actual live mutation (Founder decision point)
+## 3. Stage R2 — bounded atomic Aurora executor
 
-The exact Stage R2 command applies a live schema migration and is therefore an irreversible
-production mutation. Under Amendment A6, this is the single next point at which the Founder is
-asked to confirm execution. There is no per-line, per-packet, or terminal-close approval burden in
-R1/R2 or the post-apply validation sequence.
+The executor runs only from the same clean `academy-platform` checkout at the locked SHA. It does
+not alter repository files. A temporary SQL file is generated from the exact SHA-256-verified
+migration source. The generator refuses to continue unless the source has exactly the expected
+opening transaction and final `COMMIT;`.
+
+Immediately after `BEGIN;`, the generated SQL asserts that it is in `academy_production` and that
+migration-ledger version `20261116000000` has count zero. Immediately before the exact migration's
+final commit, it inserts the two-column ledger record above. Therefore source changes, ledger
+recording, strict source postconditions, and commit share one transaction: any error makes `psql`
+exit nonzero and PostgreSQL rolls back the uncommitted transaction.
+
+**Machine / terminal:** Founder Mac, a new terminal or the existing clean `academy-platform`
+terminal. Existing SSH-forward and `psql` terminals remain open.
+
+**Directory:**
+
+```text
+/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform
+```
+
+**Private credential handling:** `psql` may prompt once. The Founder enters the already-held
+current password privately; no password is passed as an argument, written to a file, or shown in
+output.
+
+**Mutation command:** The command is presented in §4. Pasting it is the Founder's single live
+mutation confirmation under Amendment A6; no additional chat approval is required.
+
+### R2 expected postconditions
+
+A zero exit/`PASS` means the source migration's own strict preconditions and postconditions passed,
+and one ledger row was inserted atomically. It does not itself complete P2: the next automatic step
+is the existing post-apply read-only P2 catalog/aggregate audit. The production test SQL remains
+prohibited because it inserts fixture users/submissions, even though it rolls back.
+
+### R2 failure / rollback boundary
+
+- Before commit: a `psql` error results in a nonzero exit and the open transaction rolls back;
+  do not rerun or intervene manually.
+- After a committed pass: use only the reviewed guarded rollback companion, and only through a
+  separate Founder terminal decision if its documented no-hardened-evidence preconditions hold.
+  No old-secret configuration restore, raw `CREATE`/`ALTER`, or ad hoc data repair is permitted.
+
+## 4. Stage R3 — exact live mutation command
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+migration_path='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+expected_sha='e9a0605256513c5e3649c6ba195eae017545350159f267321b4009e6b3ab66b2'
+executor_py="$(mktemp "${TMPDIR:-/tmp}/qa-p2-atomic-executor.XXXXXX.py")"
+executor_sql="$(mktemp "${TMPDIR:-/tmp}/qa-p2-atomic-migration.XXXXXX.sql")"
+
+cleanup_p2_executor() {
+  rm -f "$executor_py" "$executor_sql"
+}
+trap cleanup_p2_executor EXIT
+
+cat > "$executor_py" <<'PY'
+import hashlib
+import os
+import pathlib
+import re
+import sys
+
+source_path = pathlib.Path(sys.argv[1])
+out_path = pathlib.Path(sys.argv[2])
+expected_sha = sys.argv[3]
+source_bytes = source_path.read_bytes()
+actual_sha = hashlib.sha256(source_bytes).hexdigest()
+if actual_sha != expected_sha:
+    raise SystemExit('P2_REMEDIATION_SOURCE_HASH_STOP')
+
+source = source_bytes.decode('utf-8')
+begin_matches = list(re.finditer(r'(?m)^BEGIN;[ \t]*(?:\n|$)', source))
+commit_matches = list(re.finditer(r'(?m)^COMMIT;[ \t]*(?:\n|$)', source))
+if len(begin_matches) != 1 or len(commit_matches) != 1:
+    raise SystemExit('P2_REMEDIATION_TRANSACTION_SHAPE_STOP')
+
+begin = begin_matches[0]
+commit = commit_matches[0]
+if commit.start() <= begin.end() or source[commit.end():].strip():
+    raise SystemExit('P2_REMEDIATION_TRANSACTION_SHAPE_STOP')
+
+preflight = """
+DO $p2_executor$
+BEGIN
+  IF current_database() <> 'academy_production' THEN
+    RAISE EXCEPTION 'p2 executor: wrong database %', current_database();
+  END IF;
+  IF (SELECT count(*) FROM supabase_migrations.schema_migrations
+      WHERE version = '20261116000000') <> 0 THEN
+    RAISE EXCEPTION 'p2 executor: migration ledger version 20261116000000 is not zero';
+  END IF;
+END
+$p2_executor$;
+"""
+ledger = """
+INSERT INTO supabase_migrations.schema_migrations (version, name)
+VALUES ('20261116000000', 'harden_fde_activity_evidence');
+COMMIT;
+"""
+rendered = source[:begin.end()] + preflight + source[begin.end():commit.start()] + ledger
+fd = os.open(out_path, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+with os.fdopen(fd, 'w', encoding='utf-8') as target:
+    target.write(rendered)
+print('P2_REMEDIATION_ATOMIC_SQL_READY')
+PY
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'd94db1163126ba3264be053defe405b1e4b72519' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ] \
+  && [ -f "$migration_path" ]; then
+  python3 "$executor_py" "$migration_path" "$executor_sql" "$expected_sha"
+  generator_rc=$?
+else
+  generator_rc=1
+fi
+
+if [ "$generator_rc" -eq 0 ]; then
+  psql "service=quintt-academy-prod-writer dbname=academy_production" -X -v ON_ERROR_STOP=1 -f "$executor_sql"
+  apply_rc=$?
+else
+  apply_rc=1
+fi
+
+if [ "$apply_rc" -eq 0 ]; then
+  print -r -- 'P2_REMEDIATION_APPLY_PASS'
+else
+  print -r -- 'P2_REMEDIATION_APPLY_STOP'
+fi
+
+unset migration_path expected_sha executor_py executor_sql generator_rc apply_rc
+```
+
+**Expected:** `psql` prompts privately if needed, executes one transaction, and ends with:
+
+```text
+P2_REMEDIATION_APPLY_PASS
+```
+
+**Stop:** on `P2_REMEDIATION_SOURCE_HASH_STOP`, `P2_REMEDIATION_TRANSACTION_SHAPE_STOP`, any
+`psql` error, or `P2_REMEDIATION_APPLY_STOP`, do not retry, run raw SQL, use the rollback, deploy,
+or change a credential. Return only the safe marker/error class. If `PASS`, proceed immediately to
+the read-only post-apply P2 catalog/aggregate audit.
 
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: FORWARD/ROLLBACK SOURCE CONFIRMED / READ-ONLY LEDGER RECORD-SHAPE DISCOVERY ACTIVE
+P2_REMEDIATION: ATOMIC SINGLE-TARGET AURORA EXECUTOR READY / FOUNDER TERMINAL MUTATION NEXT
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -244,3 +379,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.1 source evidence rejected both candidates: `db:migrate` resets the full `public` schema and workflow uses prohibited Supabase deployment. R1.2 target-migration source discovery is active. |
 | v1.0 | 2026-11-13 | Partial R1.2 source confirms the exact migration is transactional and direct-psql-oriented. Full migration tail, guarded rollback/test source, and read-only live ledger column metadata remain required before executor design. |
 | v1.0 | 2026-11-13 | Full forward/rollback source and ledger columns confirmed. Production test script is excluded because it creates disposable fixtures. R1.3 reads only five ledger metadata rows to encode an atomic ledger record consistently. |
+| v1.0 | 2026-11-13 | R1.3 ledger metadata confirms version/name-only records. The atomic single-target executor was unit-validated against a fixture migration; it is ready for the one Founder terminal mutation command. |
