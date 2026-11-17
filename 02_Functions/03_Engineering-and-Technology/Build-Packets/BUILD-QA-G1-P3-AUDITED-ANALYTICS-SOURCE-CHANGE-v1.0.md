@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-static-review-pass-source-commit-pr-pending
+status: source-change-prs-open-checks-review-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -301,11 +301,19 @@ mapping, generic-failure audit ordering/hard-stop behavior, and the represented 
 persistence paths. This is **reviewed source-only working-tree evidence**, not a commit, PR,
 merge, deployment, migration, runtime claim, or P3 `PASS`.
 
-Both source-repository changes are now static-review `PASS` but remain uncommitted. Do not commit
-to either local `main` checkout. The next required source-control action is a reviewable API/Platform
-source-only PR from the repositories' established non-main work branches, followed by normal source
-review; it remains outside this Vault branch and does not authorize a migration, deployment, or
-runtime validation.
+### S4 outcome — source PRs opened; checks/review pending
+
+The reviewed deltas were preserved without committing to either `main` checkout:
+
+| Repository | Source branch | Commit | PR | Scope evidence |
+|---|---|---|---|---|
+| Academy API | `feat/p3-audited-analytics-actions` | `b938bae` | [quintt-ai/academy-api#20](https://github.com/quintt-ai/academy-api/pull/20) | Commit reports exactly the two allowed source files plus `tests/p3-audited-analytics-source.test.mjs`. |
+| Academy Platform | `feat/p3-audited-analytics-contract` | `683c096` | [quintt-ai/academy-platform#22](https://github.com/quintt-ai/academy-platform/pull/22) | Commit reports exactly the three allowed analytics contract files. |
+
+The Founder terminal returned both GitHub PR URLs following successful push. These are distinct
+repository-scoped source PRs; no merge, deployment, migration, database, cloud, or runtime action
+occurred under this packet. Arena's GitHub context could not independently resolve the two private
+repository slugs, so PR check/review state remains Founder-visible evidence to capture next.
 
 ## 4. Acceptance and stop conditions
 
@@ -327,9 +335,9 @@ starts a database or contacts an environment.
 
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
-P3_PLATFORM_SOURCE_CHANGE: STATIC REVIEW PASS — UNCOMMITTED WORKING TREE
-P3_API_SOURCE_CHANGE: STATIC REVIEW PASS — UNCOMMITTED WORKING TREE
-P3_SOURCE_CHANGE: STATIC REVIEW PASS / SOURCE COMMIT AND PR PENDING
+P3_PLATFORM_SOURCE_CHANGE: PR #22 OPEN — CHECKS AND REVIEW PENDING
+P3_API_SOURCE_CHANGE: PR #20 OPEN — CHECKS AND REVIEW PENDING
+P3_SOURCE_CHANGE: REVIEWED COMMITS / SOURCE PRS OPEN / CHECKS AND REVIEW PENDING
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -342,4 +350,5 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S1 passed cleanly at API `6c84d444` and Platform `33794c9`; it identified exact relay/payment-activation and analytics static-test candidates. S2 reads only script text and narrow source/test context; it does not execute a command or access an environment. |
 | v1.0 | 2026-11-13 | S2 returned both expected capture markers. It rejects the API global Vitest suite because its payment-activation test is DB/environment-dependent, rejects Platform's unrelated RLS suite and uninspected nested build, and retains only source-only Node/static checks. S3 locks the seven action values, changed-file boundary, exact post-edit checks, and required assertions before OpenCode implementation. |
 | v1.0 | 2026-11-13 | Platform S3 working-tree review passed: exactly the seven action-filtered audit measures replaced the unbounded audit total; static test passed 5/5 and diff check was clean. It remains uncommitted. API S3 remained pending until its required Node source assertion was added. |
-| v1.0 | 2026-11-13 | API S3 working-tree review passed: four bounded Tutor actions, generic upstream audit-before-502/hard-stop behavior, and the three represented payment actions are source-tested; Node test passed 3/3, build passed, lint had zero errors and no new warnings, and diff check was clean. Both source deltas are uncommitted and require normal reviewable source PRs; P3 remains not `PASS`. |
+| v1.0 | 2026-11-13 | API S3 working-tree review passed: four bounded Tutor actions, generic upstream audit-before-502/hard-stop behavior, and the three represented payment actions are source-tested; Node test passed 3/3, build passed, lint had zero errors and no new warnings, and diff check was clean. Both source deltas require normal reviewable source PRs; P3 remains not `PASS`. |
+| v1.0 | 2026-11-13 | The reviewed changes were committed on dedicated non-main source branches and source PRs opened: Academy API `b938bae` / PR #20 and Academy Platform `683c096` / PR #22. Founder-visible PR checks and review remain required. |

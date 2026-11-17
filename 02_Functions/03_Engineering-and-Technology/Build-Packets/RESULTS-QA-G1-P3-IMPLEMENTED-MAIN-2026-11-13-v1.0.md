@@ -110,10 +110,8 @@ Node test 5/5 with a clean diff check. The linked API S3 working-tree change has
 review: its isolated Node source assertion passed 3/3, TypeScript build passed, lint had zero errors
 and no new warnings, and its diff check was clean. It maps all four bounded Tutor outcomes, audits
 generic upstream failures before a normal 502 while preserving the audit-failure hard stop, and
-emits only the three represented payment actions. Both changes remain uncommitted and require normal
-reviewable non-main source PRs; they are source-only evidence, not runtime/production evidence or a
-P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening
-tenant isolation, or treating the future action taxonomy as existing runtime behavior.
+emits only the three represented payment actions. The reviewed changes are now committed on dedicated
+non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](https://github.com/quintt-ai/academy-api/pull/20) and Academy Platform `683c096` / [PR #22](https://github.com/quintt-ai/academy-platform/pull/22). Their check/review state remains pending Founder-visible capture. They are source-only evidence, not runtime/production evidence or a P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing runtime behavior.
 
 ## Unchanged gates and production posture
 
@@ -127,11 +125,10 @@ tenant isolation, or treating the future action taxonomy as existing runtime beh
 
 ## Next decision
 
-Do not deploy or begin a database migration. The next source-control step is to preserve the two
-reviewed working-tree deltas through their normal reviewable non-main source PRs; do not commit
-these changes directly to either local `main` checkout. A future P3 completion decision still
-requires source review/merge evidence for both deltas and must not claim a runtime, deployment, or
-production validation result.
+Do not deploy or begin a database migration. The next source-control step is Founder-visible capture
+of the check/review state for Academy API PR #20 and Academy Platform PR #22. A future P3 completion
+decision still requires successful source-review/merge evidence for both deltas and must not claim a
+runtime, deployment, or production validation result.
 
 ## Rollback posture
 
