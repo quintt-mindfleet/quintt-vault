@@ -103,14 +103,17 @@ S2 result in `[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` returned 
 markers and classified the source-only proof path: the API global Vitest suite is rejected because
 its payment-activation test is database/environment-dependent; the Platform RLS suite and nested
 contract build are not approved; only the specified Node static/unit test plus API lint/build may
-run after the bounded edit. The Platform S3 working-tree change has now passed source review: it is
+run after the bounded edit. The Platform S3 working-tree change has passed source review: it is
 limited to the three permitted analytics files, replaces the unbounded audit total with exactly the
 seven action-filtered measures, retains tenant-bound aggregate-only SQL, and passes its isolated
-Node test 5/5 with a clean diff check. It is intentionally uncommitted pending the linked API
-change. The API S3 implementation is still absent: its required Node source-assertion test was not
-found, so API lint/build output cannot serve as P3 proof. P3 cannot be marked `PASS` by inventing a
-source, exposing raw learner data, weakening tenant isolation, or treating the future action
-taxonomy as existing runtime behavior.
+Node test 5/5 with a clean diff check. The linked API S3 working-tree change has also passed source
+review: its isolated Node source assertion passed 3/3, TypeScript build passed, lint had zero errors
+and no new warnings, and its diff check was clean. It maps all four bounded Tutor outcomes, audits
+generic upstream failures before a normal 502 while preserving the audit-failure hard stop, and
+emits only the three represented payment actions. Both changes remain uncommitted and require normal
+reviewable non-main source PRs; they are source-only evidence, not runtime/production evidence or a
+P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening
+tenant isolation, or treating the future action taxonomy as existing runtime behavior.
 
 ## Unchanged gates and production posture
 
@@ -124,10 +127,11 @@ taxonomy as existing runtime behavior.
 
 ## Next decision
 
-Do not deploy or begin a database migration. The next Platform decision is whether to authorize a
-bounded, source-only P3 gap-disposition task that maps the two unresolved categories to an
-approved future source/owner, or records their approved launch-boundary exclusion. That decision
-must precede a claim that P3 is complete.
+Do not deploy or begin a database migration. The next source-control step is to preserve the two
+reviewed working-tree deltas through their normal reviewable non-main source PRs; do not commit
+these changes directly to either local `main` checkout. A future P3 completion decision still
+requires source review/merge evidence for both deltas and must not claim a runtime, deployment, or
+production validation result.
 
 ## Rollback posture
 
