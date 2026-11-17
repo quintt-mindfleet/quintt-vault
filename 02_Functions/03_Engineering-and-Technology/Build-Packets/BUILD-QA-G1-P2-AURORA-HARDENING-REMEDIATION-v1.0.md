@@ -1,0 +1,140 @@
+---
+title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
+type: build-packet
+status: source-executor-preflight-ready
+version: v1.0
+date: 2026-11-13
+gate: G1
+work_item: P2
+repository: academy-platform
+source_baseline: d94db1163126ba3264be053defe405b1e4b72519
+execution_owner: Founder local terminal
+review_owner: Arena 1
+classification: internal
+related:
+  - "[[RESULTS-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P2-SOURCE-CONTRACT-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P2-LIVE-AURORA-CATALOG-AUDIT-v1.0]]"
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+tags: [build-packet, quintuple-academy, G1, P2, aurora, remediation, migration]
+---
+
+# BUILD-QA-G1-P2 — Aurora FDE hardening remediation
+
+> **Packet class: staged production remediation.** The live Aurora catalog confirms the FDE
+> hardening migration is not applied. This packet advances automatically through source/executor
+> preparation and validation under Amendment A6. It does **not** authorize the actual production
+> migration until the exact official executor, preconditions, postconditions, and rollback/stop
+> boundary are established and the Founder is at the final mutation command.
+
+## 1. Live finding and source target
+
+Live `academy_production` has only the pre-hardening activity-submission touch function/trigger and
+zero migration-ledger entries at version `20261116000000`. The FDE function/trigger required by the
+P2 source contract is not applied.
+
+The locked source target is:
+
+```text
+Repository: academy-platform
+Commit: d94db1163126ba3264be053defe405b1e4b72519
+Migration: supabase/migrations/20261116000000_harden_fde_activity_evidence.sql
+SHA-256: e9a0605256513c5e3649c6ba195eae017545350159f267321b4009e6b3ab66b2
+```
+
+The migration source is historical layout in the Platform repository; the active runtime target is
+Aurora/RDS. This packet must not use the Supabase CLI, access Supabase, or infer that a source path
+is an active production executor.
+
+## 2. Stage R1 — source/executor preflight (authorized, no mutation)
+
+**Machine / terminal:** Founder Mac, a new Terminal window. Existing SSH-forward and authenticated
+`psql` terminals may remain active; no close/reopen is required.
+
+**Repository / directory:** expected local checkout:
+
+```text
+/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform
+```
+
+**Purpose:** confirm exact committed migration bytes and identify only the checked-in candidate RDS/
+PostgreSQL migration executor. This stage does not run an executor, open a database connection,
+read a secret, change source, or change production.
+
+```zsh
+platform_root='/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+if [ -d "$platform_root/.git" ]; then
+  cd "$platform_root"
+  source_head="$(git rev-parse HEAD 2>/dev/null)"
+  source_status="$(git status --porcelain 2>/dev/null)"
+  migration_path='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+
+  if [ "$source_head" = 'd94db1163126ba3264be053defe405b1e4b72519' ] \
+    && [ -z "$source_status" ] \
+    && [ -f "$migration_path" ] \
+    && [ "$(shasum -a 256 "$migration_path" | awk '{print $1}')" = 'e9a0605256513c5e3649c6ba195eae017545350159f267321b4009e6b3ab66b2' ]; then
+    print -r -- 'P2_REMEDIATION_SOURCE_PRECHECK_PASS'
+    print -r -- 'P2_REMEDIATION_EXECUTOR_CANDIDATES_BEGIN'
+    git grep -n -E 'schema_migrations|migrat(e|ion)|postgres|pg[_-]migrate|node-pg|DATABASE_URL' -- package.json scripts .github 2>/dev/null | head -n 80
+    print -r -- 'P2_REMEDIATION_EXECUTOR_CANDIDATES_END'
+  else
+    print -r -- 'P2_REMEDIATION_SOURCE_PRECHECK_STOP'
+  fi
+else
+  print -r -- 'P2_REMEDIATION_SOURCE_PRECHECK_STOP'
+fi
+
+unset platform_root source_head source_status migration_path
+```
+
+### R1 expected result and stop boundary
+
+Expected first marker:
+
+```text
+P2_REMEDIATION_SOURCE_PRECHECK_PASS
+```
+
+The listed candidate lines are source metadata only. They do not authorize execution. If the marker
+is `STOP`, do not search other directories, change source, run a migration tool, or use a different
+commit. Report only the marker.
+
+## 3. Stage R2 — executor-specific migration plan (prepared after R1)
+
+Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
+adds its exact command to this packet. The plan must state:
+
+1. the invocation directory and immutable source head;
+2. zero-secret credential handling (private Founder entry only if the executor prompts);
+3. the target migration/version and expected prior ledger count `0`;
+4. preconditions that halt without changing the target on mismatch;
+5. expected migration ledger/function/trigger/constraint/RLS/aggregate postconditions;
+6. a bounded rollback or explicit irreversible-stop boundary; and
+7. the exact post-apply read-only P2 catalog audit command.
+
+No raw `psql` schema editing, ad hoc `CREATE FUNCTION`, direct `supabase` access, deployment, or
+alternative target is permitted.
+
+## 4. Stage R3 — actual live mutation (Founder decision point)
+
+The exact Stage R2 command applies a live schema migration and is therefore an irreversible
+production mutation. Under Amendment A6, this is the single next point at which the Founder is
+asked to confirm execution. There is no per-line, per-packet, or terminal-close approval burden in
+R1/R2 or the post-apply validation sequence.
+
+## 5. Current disposition
+
+```text
+P2_SOURCE_CONTRACT: PASS
+P2_LIVE_HARDENING: NOT APPLIED
+P2_REMEDIATION: R1 SOURCE/EXECUTOR PREFLIGHT READY
+P2_PRODUCTION_EVIDENCE: BLOCKED
+G1: BLOCKED
+```
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-13 | Initial staged remediation packet after live read-only evidence proved the target hardening migration/function/trigger absent. R1 is source-only; R3 requires one Founder confirmation at the real migration mutation point. |
