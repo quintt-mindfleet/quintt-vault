@@ -12,6 +12,7 @@ classification: internal
 related:
   - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P3, analytics, audit, source-only]

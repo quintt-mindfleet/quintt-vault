@@ -17,6 +17,7 @@ related:
   - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]"
+  - "[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]"
   - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
@@ -125,11 +126,11 @@ non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](htt
 
 ## Next decision
 
-Do not deploy or begin a database migration. The metadata-only profile-names provenance path is
-exhausted. Do not merge either PR. Any broader CI root-cause investigation or decision to accept a
-red/unannotated API CI result requires a new Founder source-control decision outside this bounded
-packet. A future P3 completion decision still requires source-review/merge evidence for both deltas
-and must not claim a runtime, deployment, or production validation result.
+Do not deploy or begin a database migration. The Founder directed continued development through
+`[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`, a new static source-discovery lane that
+does not reopen logs/tests/runtime or authorize a source repair. Do not merge either PR. A future P3
+completion decision still requires successful source review/merge evidence for both deltas and must
+not claim a runtime, deployment, or production validation result.
 
 ## Rollback posture
 

@@ -1,0 +1,104 @@
+---
+title: "BUILD-QA-G1-P3 — API profile-names CI root-cause"
+type: build-packet
+status: source-discovery-authorized
+version: v1.0
+date: 2026-11-13
+gate: G1
+work_item: P3
+implementation_owner: OpenCode source-only lane
+review_owner: Arena 1
+classification: internal
+related:
+  - "[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]"
+  - "[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]"
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+tags: [build-packet, quintuple-academy, G1, P3, academy-api, ci, profile-names, source-only]
+---
+
+# BUILD-QA-G1-P3 — API profile-names CI root-cause
+
+## 1. Authority and bounded purpose
+
+The Founder directed continued development after the P3 source PRs were opened. This packet starts a
+**new, source-only root-cause lane** for the Academy API CI failure that blocks P3 source review.
+It does not reopen the completed metadata-only provenance path, authorize a CI exception, or change
+P3's `NOT PASS` disposition.
+
+Founder-reported GitHub CI evidence identifies failing `tests/profile-names.test.ts` expectations:
+HTTP `500` where the test expects `200`/`404`, `PROFILE_REQUIRED` where it expects
+`PROFILE_NAME_REQUIRED`, and `422` where it expects `201`. The check annotations do not publish
+these failures at either the P3 PR head or its fixed baseline. Source must therefore establish the
+actual test contract and implementation path before any repair is proposed.
+
+OpenCode may inspect and implement non-frontend tracked source only. It must not access AWS/RDS,
+Supabase cloud, a deployed service, secrets, configuration/environment values, learner or application
+data, raw CI logs, execute tests, execute migrations, deploy, or claim live-RDS compatibility.
+
+## 2. Non-goals and hard boundaries
+
+This packet does **not** authorize:
+
+- `npm test`, Vitest, integration/coupon/profile database tests, Docker/containers, or any runtime;
+- migration/schema edits, `db:migrate`, Supabase CLI/cloud, RDS/AWS, deployment, workflow dispatch,
+  or CI rerun;
+- access to `.env`, local configuration, containers, cloud secrets, raw CI logs, credentials, or
+  learner/application data;
+- a Platform PR merge, API PR merge, CI exception, branch-protection bypass, or P3 `PASS`; or
+- any frontend/Voice Tutor work.
+
+A source repair is not authorized until static discovery locks the directly involved files, identifies
+a safe isolated static/unit test command, and Arena reviews the proposed delta.
+
+## 3. S1 — source-only filename discovery
+
+**Machine / terminal:** Founder Mac, existing Academy API source terminal.
+
+**Purpose:** confirm that the current P3 source branch is at its committed head and list only the
+tracked test/source filenames mentioning the profile-name contract. It does not run Node/npm/tests,
+read configuration, call GitHub, or mutate source.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -l -i -E 'profile-names|PROFILE_NAME_REQUIRED|PROFILE_REQUIRED|/v1/profile|profile.*name' -- \
+    tests src 2>/dev/null | sed -n '1,160p'
+  printf '%s\n' 'P3_API_PROFILE_NAMES_SOURCE_FILES_CAPTURED'
+else
+  printf '%s\n' 'P3_API_PROFILE_NAMES_SOURCE_FILES_STOP'
+fi
+```
+
+**Expected:** a bounded filename list followed by `P3_API_PROFILE_NAMES_SOURCE_FILES_CAPTURED`.
+
+**Stop:** if the branch head is not `b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0`, the checkout is
+dirty, or the stop marker appears. Do not switch branches, edit source, run a test, inspect config,
+read a log, or access any database/cloud/service.
+
+## 4. Required later proof, not yet authorized
+
+A future bounded repair must prove using a safe isolated static/unit command—not the global CI suite—that:
+
+1. the returned status and error code align with the established profile-name source contract;
+2. create/update behavior is deliberate and validated, not inferred from a database fixture;
+3. any error mapping is tenant-safe and does not expose identity/profile data; and
+4. the existing P3 audit taxonomy files remain unchanged unless Arena separately approves a directly
+   necessary source relationship.
+
+## 5. Current disposition
+
+```text
+P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: SOURCE DISCOVERY AUTHORIZED
+P3_API_SOURCE_CHANGE: PR #20 UNSTABLE — NO MERGE
+P3_PLATFORM_SOURCE_CHANGE: PR #22 CLEAN — NO MERGE
+P3: IMPLEMENTED_MAIN — NOT PASS
+G1: BLOCKED — P3, P4, P5
+```
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-13 | Founder-directed bounded, source-only discovery after P3 API PR CI reported unannotated profile-name failures. No test, log, configuration, cloud, database, migration, deployment, or source edit is authorized in S1. |
