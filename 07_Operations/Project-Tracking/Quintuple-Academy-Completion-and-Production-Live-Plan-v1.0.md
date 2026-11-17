@@ -396,11 +396,14 @@ its TypeScript build defect repaired. Its red broad CI (7 files / 28 tests) was 
 authorized read-only discovery to an obsolete Platform migration pin missing `profiles.phone`,
 `enrollments.granted_by`, `profiles.onboarding_version`, and the `fde` programme-constraint
 expansion; `student_signals` is separately absent from both current and pinned migration sources.
-The Founder then authorized the one-file CI-fixture reference repair at API commit `2685345`, but
-its automatic recheck stopped before tests during migration initialization: the newly reached Platform
-migration chain references absent `storage.buckets` (`42P01`). A storage-fixture source discovery is
-now required; PR #21 remains open and unmerged, and no migration is authorized. See
-`[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
+The one-file CI fixture reference repair at API `2685345` reached a new migration-initialization stop:
+`storage.buckets` is absent (`42P01`). The subsequent AWS-only source discovery found that the
+migration's avatars bucket/policies require assumed Supabase Storage/Auth primitives, `avatar_path`
+is runtime-reachable, and certificate storage separately calls Supabase Storage REST. The Founder
+reaffirmed the AWS-only target: Supabase is to be decommissioned; database, compute, identity
+(Cognito), and supporting infrastructure must be AWS-only. PR #21 remains open and unmerged pending
+an explicit CI-fixture-versus-AWS-replacement decision; no migration/decommission action is
+authorized. See `[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|

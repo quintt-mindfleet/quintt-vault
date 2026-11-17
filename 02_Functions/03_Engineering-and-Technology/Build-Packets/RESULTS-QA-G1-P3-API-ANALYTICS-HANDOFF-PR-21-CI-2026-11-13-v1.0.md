@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-ci-migration-reference-repair-auto-ci-red-storage-fixture-discovery-pending
+status: source-only-aws-only-storage-dependency-discovered-repair-decision-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -132,8 +132,41 @@ This replaces neither the earlier stale-pin finding nor the separate `student_si
 a further CI-fixture prerequisite introduced by the now-referenced Platform migration chain. No manual
 CI, migration creation/application, database access, deployment, or production action occurred.
 
+## AWS-only Storage dependency discovery
+
+The Founder authorized a read-only discovery and reaffirmed the target architecture: Supabase is to
+be decommissioned, while database, compute, identity, and supporting infrastructure must be
+AWS-only, with Cognito as the intended identity direction. This reiterates the AWS migration
+position in `[[AWS-Activate-Credit-and-Supabase-Migration-v1.0]]`; it is not authorization to touch
+Supabase, AWS, a database, or production infrastructure.
+
+At immutable Platform source `683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea`, exactly one migration
+references `storage.buckets`:
+
+```text
+supabase/migrations/20261104225141_platform_programme_identity_and_onboarding.sql
+```
+
+It creates the `avatars` bucket using `storage.buckets` and recreates four `storage.objects` policies
+for public read and owner-prefix insert/update/delete. The migration assumes pre-existing `storage`
+and `auth` primitives: `storage.buckets`, `storage.objects`, `storage.foldername(name)`, and
+`auth.uid()`. Neither the current Platform source nor the CI bootstrap defines those primitives.
+
+No API route or repository directly queries `storage.buckets`, but `profiles.avatar_path` is
+runtime-reachable through the profile repository/routes, preserving avatar object-key semantics.
+Separately, `CertificateService` makes runtime Supabase Storage REST calls for a certificate bucket.
+The discovery therefore classifies the finding as **source replacement required** for the AWS-only
+target, not an obsolete or CI-only dependency.
+
+A short-lived, test-only SQL compatibility fixture could make the bare CI database emulate the
+minimum `storage` surface before migrations. It must remain outside production migrations, must not
+contact Supabase, and is explicitly not a decommission solution. The target replacement requires a
+separately authorized AWS-only source lane: S3 object storage, Cognito-derived identity-scoped
+access/prefixes, and a replacement for the certificate Storage REST path. No implementation of
+either path is authorized by this discovery.
+
 The independent `student_signals` gap remains unresolved. It would require a separately authorized
-Platform migration and strict signal proof; it must not be silently masked by this CI-fixture repair.
+Platform migration and strict signal proof; it must not be silently masked by any CI-fixture repair.
 
 ## Current disposition
 
@@ -141,12 +174,12 @@ Platform migration and strict signal proof; it must not be silently masked by th
 P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
 P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
-P3_API_CI_STORAGE_FIXTURE: DISCOVERY PENDING
-P3_API_PR_21: OPEN / NO MERGE
+P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
+P3_API_PR_21: OPEN / AWS-ONLY REPAIR DECISION PENDING / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires explicit authorization for a read-only source discovery of the minimum
-Supabase Storage fixture prerequisite. Neither the P3 isolated test result nor the CI-fixture repair
-is a CI bypass, production acceptance, or migration approval.
+The next action requires explicit authorization of either a narrowly temporary CI-fixture compatibility
+lane or an AWS-only storage replacement/decommission planning lane. Neither route is a CI bypass,
+production acceptance, or authorization to apply a migration or decommission infrastructure.
