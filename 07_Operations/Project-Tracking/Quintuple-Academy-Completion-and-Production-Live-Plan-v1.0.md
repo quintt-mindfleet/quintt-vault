@@ -392,11 +392,13 @@ applies any approved migration.
 
 **Latest P3 API handoff result:** Fresh API PR [#21](https://github.com/quintt-ai/academy-api/pull/21)
 (`feat/p3-analytics-handoff-contract`, head `a2b4127`) has isolated static proof passing 5/5 and
-its TypeScript build defect repaired. Its automatic broad `npm test` recheck is red (7 files / 28
-tests) while its new P3 test passes; displayed failures are schema/fixture-dependent missing-column
-and constraint errors outside the two-file contract scope. The existing API baseline is already
-CI-red for the recorded profile/coupon missing-column subset, but full failure equivalence has not
-been established. It remains open and must not merge; see
+its TypeScript build defect repaired, but automatic broad CI remains red (7 files / 28 tests). The
+Founder-authorized, read-only source discovery passed and proves the fresh two-file P3 diff is outside
+the implicated paths. It finds the CI workflow pins an obsolete Platform migration tree that lacks
+`profiles.phone`, `enrollments.granted_by`, `profiles.onboarding_version`, and the `fde` programme
+constraint expansion; it separately identifies `student_signals` as absent from both current and
+pinned migration sources. PR #21 remains open and unmerged pending an explicit CI-fixture repair
+decision; no migration is authorized. See
 `[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
 
 | ID | Deliverable | Acceptance evidence |

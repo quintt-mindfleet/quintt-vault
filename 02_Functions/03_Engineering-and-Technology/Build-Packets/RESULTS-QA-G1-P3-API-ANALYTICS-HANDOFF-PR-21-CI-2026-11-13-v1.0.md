@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-static-proof-pass-pr-ci-red-no-merge
+status: source-only-ci-root-cause-discovered-repair-gate-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -91,15 +91,42 @@ for every current broad-suite failure.
 No CI exception is claimed. No migration, database/cloud/configuration access, deployment, runtime
 validation, certificate action, learner-data action, or production claim occurred in this P3 lane.
 
+## Authorized source-only root-cause discovery
+
+The Founder authorized a read-only source discovery at API branch head `a2b4127`. It verified the
+expected branch/head and a clean worktree. The fresh P3 range changes exactly the two contract/test
+files listed above, so none of the following implicated paths is in that diff.
+
+| CI symptom | Direct source/test expectation | Discovered source state | Classification |
+|---|---|---|---|
+| `profiles.phone` absent | Profile repository and profile/integration/FDE-onboarding tests expect the column. | API CI pins a Platform migration tree lacking `20261104225141_platform_programme_identity_and_onboarding.sql`, which adds it. | Stale/incomplete CI migration fixture. |
+| `enrollments.granted_by` absent | Payment and organization paths expect the column. | The pinned migration tree has only `entitlements.granted_by`; the same omitted Platform migration adds `enrollments.granted_by`. | Stale/incomplete CI migration fixture. |
+| `profiles.onboarding_version` absent | Profile repository and FDE-onboarding/lazy-provisioning tests expect the column. | The pinned migration tree omits the column; the same omitted Platform migration adds it. | Stale/incomplete CI migration fixture. |
+| `fde` rejected by `enrollments_program_check` | FDE-onboarding and enrollment source expect an FDE programme state. | The pinned tree ends at `0054_ai_governance_program.sql`, whose check omits `fde`; `20261104141849_two_programmes_and_payments_sku.sql` adds it. | Stale/incomplete CI migration fixture. |
+| `student_signals` absent | Signal route/repository expects an append target. | No tracked migration in the current or pinned Platform tree creates `student_signals`; the current integration test tolerates HTTP 500 here. | Missing migration source. |
+
+The source discovery identifies `.github/workflows/ci.yml` as pinning Platform commit
+`492cd7395b75f1f8286852ea48a895f59de69294` on `fix/0083-s10-precondition`, which lacks both
+needed migration files. The discovered containing Platform source reference is
+`683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea` on
+`feat/p3-audited-analytics-contract`; it is an unmerged source reference, not a production/database
+instruction.
+
+No repair was made. A later CI-fixture repair would require a separate decision to change only the
+workflow reference and let normal automatic CI run. The independent `student_signals` gap would
+require a separately authorized Platform migration and a strict signal proof; it must not be silently
+masked by the CI-fixture repair.
+
 ## Current disposition
 
 ```text
 P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
-P3_API_PR_21: OPEN / AUTOMATIC BROAD CI RED / NO MERGE
+P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
+P3_API_PR_21: OPEN / AUTOMATIC BROAD CI RED / REPAIR GATE PENDING / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires a separately authorized, bounded root-cause decision for the red broad-suite
-schema/fixture failures. It must not treat the P3 isolated test result as a CI bypass or production
-acceptance.
+The next action requires explicit authorization of a narrowly bounded repair lane. It must not treat
+the P3 isolated test result or discovery outcome as a CI bypass, production acceptance, or migration
+approval.
