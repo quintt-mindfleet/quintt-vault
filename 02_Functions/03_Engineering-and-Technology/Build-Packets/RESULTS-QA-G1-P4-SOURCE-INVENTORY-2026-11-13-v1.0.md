@@ -98,8 +98,11 @@ chapter-pattern scan cannot establish the canonical JSON field. Its JSON-field r
 at `FDE_DOCUMENT_COUNT`, because it added an unnecessary `kind` classifier. The subsequent
 `TOP_LEVEL_CHAPTER_V3` parser also stopped at `FDE_DOCUMENT_COUNT` after emitting its revision
 marker, but before any mapping or source content. Repeated speculative parser changes are retired.
-The source inventory remains blocked pending a new Founder capture-path decision. OpenCode may not
-be assigned this migration-object task under its current no-migrations authorization.
+The Founder has selected the narrow `S3g-OC` exception recorded in
+`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`: OpenCode may make one in-memory read of
+only the pinned migration Git object and return only the allowed structural capture or stop marker.
+It remains prohibited from all other migration, source-change, environment, cloud, database, network,
+manifest/test, and Git-mutation activity.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
