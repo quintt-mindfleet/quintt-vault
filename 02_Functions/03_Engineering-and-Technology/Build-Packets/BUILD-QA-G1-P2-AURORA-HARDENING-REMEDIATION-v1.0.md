@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: atomic-aurora-executor-ready-for-founder-terminal-mutation
+status: r3-transaction-aborted-source-compatibility-stop
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -360,12 +360,57 @@ P2_REMEDIATION_APPLY_PASS
 or change a credential. Return only the safe marker/error class. If `PASS`, proceed immediately to
 the read-only post-apply P2 catalog/aggregate audit.
 
+### R3 outcome — transaction aborted; source-compatibility stop
+
+The Founder ran the exact R3 command once. The generator passed and emitted
+`P2_REMEDIATION_ATOMIC_SQL_READY`. `psql` then began the transaction and reached only the early
+source preconditions (`BEGIN`, three `DO` blocks, and `CREATE TABLE`) before PostgreSQL rejected
+source line 150 with:
+
+```text
+ERROR: invalid input syntax for type integer: "id"
+```
+
+No `COMMIT` or `P2_REMEDIATION_APPLY_PASS` marker occurred; the client returned
+`P2_REMEDIATION_APPLY_STOP`. The R3 command must not be rerun. Because the error occurred inside
+the explicit transaction and `psql` terminated with `ON_ERROR_STOP`, the uncommitted work is
+expected to have been rolled back on session close. That expected rollback must be proven with the
+specific read-only artifact check below before any source correction is considered.
+
+### R1.4 — post-stop artifact check and exact-source diagnosis (authorized, read-only/source-only)
+
+**A. Existing authenticated `academy_production` `psql` terminal — purpose:** prove only that this
+failed transaction left no target ledger record or P2-owned schema artifact. It reads no learner or
+application rows and changes nothing.
+
+```sql
+BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, current_setting('transaction_read_only') AS transaction_read_only; SELECT (SELECT count(*) FROM supabase_migrations.schema_migrations WHERE version = '20261116000000') AS target_ledger_rows, EXISTS (SELECT 1 FROM information_schema.columns WHERE table_schema = 'public' AND table_name = 'activity_submissions' AND column_name = 'activity_id') AS activity_id_column_present, EXISTS (SELECT 1 FROM pg_proc p JOIN pg_namespace n ON n.oid = p.pronamespace WHERE n.nspname = 'public' AND p.proname = 'activity_submissions_fde_enforce' AND p.pronargs = 0) AS fde_function_present, EXISTS (SELECT 1 FROM pg_trigger WHERE tgname = 'activity_submissions_fde_enforce_trg' AND tgrelid = 'public.activity_submissions'::regclass AND NOT tgisinternal) AS fde_trigger_present; ROLLBACK;
+```
+
+**Expected:** `academy_production`, `on`, target ledger rows `0`, and all three artifact flags
+`f`. **Stop:** any other result is evidence of an unexpected partial state; do not correct source,
+retry, roll back, or run any mutation.
+
+**B. Same clean `academy-platform` checkout — purpose:** capture only the exact failing tracked
+source context and its parse-sensitive expression. This reads the immutable checked-in file; it does
+not access a database or alter source.
+
+```zsh
+git show --no-ext-diff HEAD:supabase/migrations/20261116000000_harden_fde_activity_evidence.sql | sed -n '136,164p'
+printf '%s\n' 'P2_REMEDIATION_R3_FAILURE_SOURCE_CONTEXT_CAPTURED'
+```
+
+**Expected:** lines containing the expression reported by PostgreSQL. **Stop:** if the displayed
+content does not correspond to the reported line/context, do not infer a patch or use a temporary
+source rewrite. A source correction must be separately reviewed, committed in `academy-platform`,
+re-hashed, and receive a new live-mutation decision.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
-P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: ATOMIC SINGLE-TARGET AURORA EXECUTOR READY / FOUNDER TERMINAL MUTATION NEXT
+P2_LIVE_HARDENING: NOT APPLIED — R3 TRANSACTION ABORTED BEFORE COMMIT; READ-ONLY ARTIFACT CHECK REQUIRED
+P2_REMEDIATION: R3 SOURCE-COMPATIBILITY STOP / R1.4 READ-ONLY ARTIFACT AND SOURCE-CONTEXT DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -380,3 +425,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Partial R1.2 source confirms the exact migration is transactional and direct-psql-oriented. Full migration tail, guarded rollback/test source, and read-only live ledger column metadata remain required before executor design. |
 | v1.0 | 2026-11-13 | Full forward/rollback source and ledger columns confirmed. Production test script is excluded because it creates disposable fixtures. R1.3 reads only five ledger metadata rows to encode an atomic ledger record consistently. |
 | v1.0 | 2026-11-13 | R1.3 ledger metadata confirms version/name-only records. The atomic single-target executor was unit-validated against a fixture migration; it is ready for the one Founder terminal mutation command. |
+| v1.0 | 2026-11-13 | The single R3 attempt stopped inside its explicit transaction at source line 150 (`invalid input syntax for type integer: "id"`), before `COMMIT`/pass. No retry is permitted. R1.4 performs only the targeted read-only artifact check and source-context capture before a separately reviewed source correction. |
