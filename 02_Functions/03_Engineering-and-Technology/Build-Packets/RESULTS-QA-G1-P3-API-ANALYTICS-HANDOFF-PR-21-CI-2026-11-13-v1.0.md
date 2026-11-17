@@ -14,6 +14,7 @@ related:
   - "[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
   - "[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]"
+  - "[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]"
 tags: [result, quintuple-academy, G1, P3, academy-api, analytics, audit, source-only, ci]
 ---
 
@@ -238,13 +239,13 @@ P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
 P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
 P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
 P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PARTIAL
-P3_CI_MIGRATION_LEDGER_DISCOVERY: PASS / REPAIR DECISION PENDING
-P3_API_PR_21: OPEN / NO MERGE
+P3_CI_MIGRATION_LEDGER_DISCOVERY: PASS / AWS-ONLY REPLACEMENT PLAN READY
+P3_API_PR_21: OPEN / AWS-ONLY W1 AUTHORIZATION PENDING / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires explicit authorization for a narrowly bounded temporary migration-ledger
-fixture, then separately verification of the reported S3 bucket settings. Neither the fixture nor S3
-bucket creation is a CI bypass, production acceptance, migration application, deployment, or
-Supabase decommission.
+The next action is the separate Founder-approved W1 source-discovery/contract gate in
+`[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]`, then separately verification
+of the reported S3 bucket settings. Neither the fixture nor S3 bucket creation is a CI bypass,
+production acceptance, migration application, deployment, or Supabase decommission.

@@ -398,12 +398,13 @@ The temporary CI-only compatibility fixture at API `8bf2031` progressed initiali
 `20261106120000_me_analytics_foundations.sql`, but automatic CI then stopped before tests because
 the next migration expects absent `supabase_migrations.schema_migrations` (`42P01`). The
 Founder-authorized read-only discovery maps the first failing migration to Platform 105/115 and
-establishes a temporary CI-only ledger relation (`version`, `name`) as the minimal precondition;
-its fixture repair awaits explicit authorization. The AWS-only decision remains controlling: Supabase
-is to be decommissioned; database, compute, identity (Cognito), and supporting infrastructure must
-be AWS-only. Empty target S3 avatar/certificate buckets have been reported in `ap-south-1`, with
-security/versioning/encryption verification pending. PR #21 remains open and unmerged; no
-migration/decommission action is authorized. See
+establishes a temporary CI-only ledger relation (`version`, `name`) as the minimal precondition. The
+Founder instead selected `[[BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0]]`:
+AWS-only runner/ledger, RDS, S3, and Cognito replacement must be planned before further
+compatibility-fixture expansion. Supabase is to be decommissioned; database, compute, identity, and
+supporting infrastructure must be AWS-only. Empty target S3 avatar/certificate buckets have been
+reported in `ap-south-1`, with security/versioning/encryption verification pending. PR #21 remains
+open and unmerged; no migration/decommission action is authorized. See
 `[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
 
 | ID | Deliverable | Acceptance evidence |
