@@ -103,10 +103,14 @@ S2 result in `[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` returned 
 markers and classified the source-only proof path: the API global Vitest suite is rejected because
 its payment-activation test is database/environment-dependent; the Platform RLS suite and nested
 contract build are not approved; only the specified Node static/unit test plus API lint/build may
-run after the bounded edit. OpenCode may now implement only the locked API/Platform source files
-and execute only those approved checks. P3 cannot be marked `PASS` by inventing a source, exposing
-raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing
-runtime behavior.
+run after the bounded edit. The Platform S3 working-tree change has now passed source review: it is
+limited to the three permitted analytics files, replaces the unbounded audit total with exactly the
+seven action-filtered measures, retains tenant-bound aggregate-only SQL, and passes its isolated
+Node test 5/5 with a clean diff check. It is intentionally uncommitted pending the linked API
+change. The API S3 implementation is still absent: its required Node source-assertion test was not
+found, so API lint/build output cannot serve as P3 proof. P3 cannot be marked `PASS` by inventing a
+source, exposing raw learner data, weakening tenant isolation, or treating the future action
+taxonomy as existing runtime behavior.
 
 ## Unchanged gates and production posture
 

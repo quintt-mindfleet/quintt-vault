@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-test-contracts-classified
+status: source-change-platform-static-review-pass-api-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -251,6 +251,34 @@ environment, accesses Supabase/AWS/RDS/cloud/secrets, or calls a service. If the
 satisfy the assertions with the approved commands alone, stop and return the source diff for Arena
 review; do not widen scope.
 
+### S3 outcome — Platform static implementation review PASS; API pending
+
+OpenCode reported an uncommitted Platform working-tree change limited to the three allowed
+analytics files. `git diff --check` was clean, and the only approved Platform command,
+`node --test contracts/analytics/read-models.test.mjs`, passed 5 of 5 tests.
+
+Arena review of the supplied diff and targeted test context confirms that the Platform change:
+
+- replaces the unbounded `audit_events.total_rows` measure with exactly seven action-filtered row
+  counts: the four Tutor relay outcomes and the three represented payment actions;
+- uses `action` only as a literal `FILTER` predicate in the existing tenant-bound, one-relation
+  aggregate generator—never as a projection, payload dimension, identity, or free-text field;
+- extends the expected-measure list and predicate allowlist with exactly the same seven values;
+- asserts exact action-to-measure mapping and SQL action-filter order, rejects an unbounded total,
+  and keeps the pre-existing SQL shape, tenant-binding, and prohibited-field tests; and
+- documents represented action coverage while retaining `payments` as current stored state rather
+  than a transition chain or conversion funnel.
+
+This is **reviewed source-only working-tree evidence**, not a commit, PR, merge, deployment,
+migration, runtime claim, or P3 `PASS`. No Platform commit or push is authorized until the linked
+API implementation has been reviewed together.
+
+The Academy API remains pending. Its required
+`tests/p3-audited-analytics-source.test.mjs` was absent when the approved API assertion command was
+attempted; therefore no API action-taxonomy source diff or API source-test pass is recorded. The
+API lint output had zero errors and pre-existing warnings, but it is not evidence for P3 until the
+required source-only test exists and passes.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -271,7 +299,9 @@ starts a database or contacts an environment.
 
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
-P3_SOURCE_CHANGE: PREFLIGHT PASS / TEST CONTRACTS CLASSIFIED / SOURCE-ONLY IMPLEMENTATION READY
+P3_PLATFORM_SOURCE_CHANGE: STATIC REVIEW PASS — UNCOMMITTED WORKING TREE
+P3_API_SOURCE_CHANGE: PENDING — REQUIRED STATIC TEST ABSENT
+P3_SOURCE_CHANGE: PLATFORM REVIEWED / API REQUIRED
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -283,3 +313,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Initial bounded source-only API/Platform proposal after source discovery mapped Academy API audit/payment persistence and identified the action-coded analytics delta needed for P3. |
 | v1.0 | 2026-11-13 | S1 passed cleanly at API `6c84d444` and Platform `33794c9`; it identified exact relay/payment-activation and analytics static-test candidates. S2 reads only script text and narrow source/test context; it does not execute a command or access an environment. |
 | v1.0 | 2026-11-13 | S2 returned both expected capture markers. It rejects the API global Vitest suite because its payment-activation test is DB/environment-dependent, rejects Platform's unrelated RLS suite and uninspected nested build, and retains only source-only Node/static checks. S3 locks the seven action values, changed-file boundary, exact post-edit checks, and required assertions before OpenCode implementation. |
+| v1.0 | 2026-11-13 | Platform S3 working-tree review passed: exactly the seven action-filtered audit measures replaced the unbounded audit total; static test passed 5/5 and diff check was clean. It remains uncommitted. API S3 remains pending because its required new Node source-assertion test was absent; lint/build output does not substitute for that proof. |
