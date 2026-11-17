@@ -92,15 +92,16 @@ evidence from their local machine and production operator access:
    or service process; it must not restore a configuration copy containing an old database
    credential.
 
-A preflight can return only one of these markers to Arena:
+The staged preflight returns only the following secret-free markers to Arena:
 
 ```text
-AURORA_ROTATION_PREFLIGHT_PASS
-AURORA_ROTATION_PREFLIGHT_STOP
+Stage 1A: AURORA_ROTATION_TARGET_PASS or AURORA_ROTATION_TARGET_STOP
+Stage 1B: AURORA_ROTATION_SERVICE_ROUTE_PASS or AURORA_ROTATION_CONVERGENCE_STOP
+After both stages pass: AURORA_ROTATION_PREFLIGHT_PASS
 ```
 
-`STOP` means no Aurora password entry, reset, runtime rewrite, restart, migration, or deployment
-may occur. Arena will issue no workaround that retrieves or exposes a secret.
+Any `STOP` means no Aurora password entry, reset, runtime rewrite, restart, migration, or
+deployment may occur. Arena will issue no workaround that retrieves or exposes a secret.
 
 ## 4. Authorized sequence after preflight pass
 
@@ -173,3 +174,4 @@ G1: BLOCKED
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial Founder-only, credential-safe controlled rotation packet. Requires exact contemporaneous approval, encrypted Founder custody, target/convergence preflight, blind service update, secret-free verification, cleanup, and a separate P2 audit afterwards. |
+| v1.0 | 2026-11-13 | Records exact Founder approval and clarifies the secret-free Stage 1A target and Stage 1B service-route markers. This does not expand the approved scope or authorize a credential value disclosure. |
