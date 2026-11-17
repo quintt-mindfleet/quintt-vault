@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: bounded-platform-source-correction-ready-for-local-review
+status: source-correction-reviewed-platform-commit-ready
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -569,12 +569,114 @@ commit, run a migration, or access Aurora. Return the marker plus the safe `git 
 On `REVIEW_READY`, return the displayed diff and hashes. Arena reviews those exact bytes before the
 Founder commits the source correction; no live mutation follows automatically from this local edit.
 
+### R1.7 outcome and R1.8 Platform source commit (authorized, source only)
+
+The Founder returned `P2_REMEDIATION_SOURCE_CORRECTION_REVIEW_READY`. Review passes exactly:
+
+- only the two intended forward-migration expressions changed, from an ambiguous JSON operator
+  chain to explicit JSONB-minus-text grouping;
+- only the one intended guarded-rollback expression changed identically;
+- no test file changed; and
+- fresh SHA-256 values are forward migration
+  `b6105173f1f12f691b0d81aea4cafd399b962722067cb739f2a4792d3e10b8ae` and rollback
+  `5bf9976c03e5c5712b099645bee4054c0e6956738d2ad815bd036fd3770e75a7`.
+
+The local source correction is approved for a bounded Platform commit. This commits only the already
+reviewed local diff; it does not push, run a test environment, access a database/secret, or perform
+a deployment.
+
+**Machine / terminal:** Founder Mac, same `academy-platform` terminal containing the reviewed local
+diff.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+forward='supabase/migrations/20261116000000_harden_fde_activity_evidence.sql'
+rollback='supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql'
+expected_forward_sha='b6105173f1f12f691b0d81aea4cafd399b962722067cb739f2a4792d3e10b8ae'
+expected_rollback_sha='5bf9976c03e5c5712b099645bee4054c0e6956738d2ad815bd036fd3770e75a7'
+
+commit_preflight="$(python3 - "$forward" "$rollback" "$expected_forward_sha" "$expected_rollback_sha" <<'PY'
+from pathlib import Path
+import hashlib
+import subprocess
+import sys
+
+forward = Path(sys.argv[1])
+rollback = Path(sys.argv[2])
+expected_forward_sha = sys.argv[3]
+expected_rollback_sha = sys.argv[4]
+base = 'd94db1163126ba3264be053defe405b1e4b72519'
+forward_old = "md5((l.frontmatter->'self_paced_activities'->0 - 'id')::text)"
+forward_new = "md5(((l.frontmatter->'self_paced_activities'->0) - 'id'::text)::text)"
+rollback_old = "l.frontmatter->'self_paced_activities'->0 - 'id'"
+rollback_new = "(l.frontmatter->'self_paced_activities'->0) - 'id'::text"
+
+head = subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip()
+status = subprocess.check_output(['git', 'status', '--porcelain=v1'], text=True).splitlines()
+numstat = subprocess.check_output(['git', 'diff', '--numstat', '--', str(forward), str(rollback)], text=True).splitlines()
+check = subprocess.run(['git', 'diff', '--check'], text=True, capture_output=True)
+expected_status = {f' M {forward}', f' M {rollback}'}
+expected_numstat = {f'2\t2\t{forward}', f'1\t1\t{rollback}'}
+
+ok = (
+    head == base
+    and set(status) == expected_status and len(status) == 2
+    and set(numstat) == expected_numstat and len(numstat) == 2
+    and check.returncode == 0
+    and hashlib.sha256(forward.read_bytes()).hexdigest() == expected_forward_sha
+    and hashlib.sha256(rollback.read_bytes()).hexdigest() == expected_rollback_sha
+    and forward.read_text(encoding='utf-8').count(forward_old) == 0
+    and forward.read_text(encoding='utf-8').count(forward_new) == 2
+    and rollback.read_text(encoding='utf-8').count(rollback_old) == 0
+    and rollback.read_text(encoding='utf-8').count(rollback_new) == 1
+)
+print('P2_REMEDIATION_SOURCE_COMMIT_PREFLIGHT_PASS' if ok else 'P2_REMEDIATION_SOURCE_COMMIT_STOP')
+PY
+)"
+printf '%s\n' "$commit_preflight"
+
+if [ "$commit_preflight" = 'P2_REMEDIATION_SOURCE_COMMIT_PREFLIGHT_PASS' ]; then
+  git add -- "$forward" "$rollback"
+  git commit -m 'fix(db): disambiguate FDE activity JSON removal'
+  commit_rc=$?
+else
+  commit_rc=1
+fi
+
+if [ "$commit_rc" -eq 0 ] && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git rev-parse HEAD
+  git show --stat --oneline --summary HEAD
+  shasum -a 256 "$forward" "$rollback"
+  printf '%s\n' 'P2_REMEDIATION_PLATFORM_SOURCE_COMMIT_PASS'
+else
+  printf '%s\n' 'P2_REMEDIATION_PLATFORM_SOURCE_COMMIT_STOP'
+fi
+
+unset forward rollback expected_forward_sha expected_rollback_sha commit_preflight commit_rc
+```
+
+**Expected:** a source-only commit changing exactly the reviewed two files, a clean local checkout,
+the retained two reviewed file hashes, and:
+
+```text
+P2_REMEDIATION_PLATFORM_SOURCE_COMMIT_PASS
+```
+
+**Stop:** if either commit marker is `STOP`, do not amend/retry the commit, push, run any test
+against Aurora, or run a migration. Return only the marker and safe Git summary. On `PASS`, return
+the new commit ID and summary. A later source-only push and a disposable-environment syntax test
+remain separately gated; this commit does not authorize another live migration attempt.
+
+The incomplete draft above is intentionally not executable. It is replaced by the validated exact
+commit command in the next revision of this packet; do not use or reconstruct it.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: THREE-LINE PLATFORM SOURCE CORRECTION READY / LOCAL DIFF REVIEW NEXT
+P2_REMEDIATION: THREE-LINE PLATFORM SOURCE CORRECTION REVIEWED / SOURCE COMMIT NEXT
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -593,3 +695,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.4 proved rollback: target ledger remains `0`; `activity_id`, the zero-argument enforcement function, and enforcement trigger remain absent. The supplied source window did not contain the parse-sensitive expression, so R1.5 is limited to exact tracked-expression discovery; no patch is inferred. |
 | v1.0 | 2026-11-13 | R1.5 identified both failing forward `md5` expressions (lines 131/400): unparenthesized JSON key removal causes PostgreSQL's integer-cast error. The explicit JSONB-minus-text correction is defined; R1.6 sweeps forward/rollback/test artifacts before any source change. |
 | v1.0 | 2026-11-13 | R1.6 confirmed exactly three affected expressions: forward lines 131/400 and rollback line 117; no test instance. R1.7's three-line local source correction was fixture-validated and renders an exact diff plus new hashes for review, without database access or commit. |
+| v1.0 | 2026-11-13 | R1.7 review passes: only the exact three lines changed and new forward/rollback SHA-256 values are recorded. R1.8's source-only Platform commit command was fixture-validated; it preflights the exact two-path diff, hashes, base, and clean post-commit state. |
