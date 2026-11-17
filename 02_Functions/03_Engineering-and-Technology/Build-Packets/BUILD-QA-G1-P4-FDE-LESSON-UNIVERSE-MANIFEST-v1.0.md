@@ -51,9 +51,10 @@ It is not authority to access Supabase or an active runtime.
 > succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
 > `lessons.id` pairs from the pinned migration object without content output. OpenCode then drafted
 > the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
->static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
->`feat/p4-fde-lesson-universe-manifest`. The sole active execution is PR preservation; no
->production/runtime action is authorized.
+> static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
+> `feat/p4-fde-lesson-universe-manifest`. PR #23 is open against `main`, has one successful automatic
+> check, and has no recorded review/merge decision. The sole active decision is normal PR review and
+> Founder merge disposition; no production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1195,10 +1196,14 @@ No migration, schema, API/frontend, runtime, cloud, database, configuration, CI,
 This source control does not complete P4. Founder- and named-SME-approved FDE assessment content remains blocked.
 ```
 
-**Expected result:** PR created with base `main`, head
-`feat/p4-fde-lesson-universe-manifest`, and no merge. **Stop condition:** any unexpected base/head,
-extra-file change, or review/merge request. Do not merge, enable auto-merge, dispatch CI, or perform
-any deployment/runtime/database/cloud action.
+**Executed result:** Academy Platform PR [#23](https://github.com/quintt-ai/academy-platform/pull/23)
+is open with base `main`, head `feat/p4-fde-lesson-universe-manifest`, one commit (`854770e`), two
+changed files (422 additions), no conflicts, zero conversation/review comments, and one successful
+`Academy Platform CI / build-and-test (pull_request)` check (run `44133944143`, 27 seconds).
+
+**Current stop condition:** merging PR #23 is a mainline source mutation. It requires an explicit
+Founder merge disposition after normal review. Do not merge, enable auto-merge, dispatch CI, or
+perform any deployment/runtime/database/cloud action until that disposition is recorded.
 
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
@@ -1207,7 +1212,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: SOURCE PUSHED AT 854770e / PR PRESERVATION ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: PR #23 CHECK PASS / FOUNDER REVIEW-MERGE DISPOSITION REQUIRED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1237,3 +1242,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | OpenCode drafted only the authorized manifest/test pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424` and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`. It displayed code despite the no-diff output instruction; no raw source/learner/assessment/configuration/secret value was reported. The only active action is the guarded Founder static test. |
 | v1.0 | 2026-11-13 | The guarded Founder Node static test passed 2/2 (`fail 0`) in 177.771749 ms. The active next action is a guarded two-file source commit/push on the existing P4 branch; no PR, deployment, migration, runtime, database, cloud, configuration, or P4 completion is authorized by this result. |
 | v1.0 | 2026-11-13 | The guarded source preservation completed: `854770e` commits exactly the two verified files and is pushed to `origin/feat/p4-fde-lesson-universe-manifest`. Founder PR preservation is active; no merge/auto-merge, CI dispatch, deployment, or P4 completion is authorized. |
+| v1.0 | 2026-11-13 | Academy Platform PR #23 is open against `main` with the verified two-file/422-addition delta, zero review comments, no conflict, and successful automatic `build-and-test` check run `44133944143`. Mainline merge is awaiting explicit Founder review/merge disposition; this PR does not resolve the assessment/SME blocker or P4. |

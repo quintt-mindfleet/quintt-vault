@@ -111,8 +111,9 @@ drafted that pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7b
 and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`; it did not run the test.
 The guarded Founder Node static test subsequently passed 2/2 (`fail 0`) in 177.771749 ms. The
 verified two-file source control is committed/pushed at `854770e` on
-`feat/p4-fde-lesson-universe-manifest`; Founder PR preservation is the active next action. The
-implementation does not resolve the separate assessment/SME-content blocker.
+`feat/p4-fde-lesson-universe-manifest`. Academy Platform PR #23 is open against `main` with one
+successful automatic build-and-test check and no conflict; explicit Founder review/merge disposition
+is now required. The implementation does not resolve the separate assessment/SME-content blocker.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an
