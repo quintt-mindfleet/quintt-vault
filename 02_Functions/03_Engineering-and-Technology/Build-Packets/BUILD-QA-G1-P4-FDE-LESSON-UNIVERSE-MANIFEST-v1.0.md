@@ -53,10 +53,9 @@ It is not authority to access Supabase or an active runtime.
 > the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
 > static test passed 2/2, and the verified two-file source change is committed/pushed at `854770e` on
 > `feat/p4-fde-lesson-universe-manifest`. PR #23 is open against `main`, has one successful automatic
-> check, and the Founder has approved a normal merge. The Founder browser reports PR #23 successfully
-> merged and closed. Arena's GitHub connection remains unable to resolve the private Academy Platform
-> repository, so the exact merge commit SHA has not yet been independently captured. The sole active
-> action is SHA-only mainline receipt capture; no production/runtime action is authorized.
+> check, and the Founder has approved a normal merge. The Founder browser confirms verified merge
+> commit `0845f41` on `main`, with parents `33794c9` and `854770e`, for PR #23. The source-only
+> manifest control is therefore `IMPLEMENTED_MAIN`; no production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1206,12 +1205,12 @@ changed files (422 additions), no conflicts, zero conversation/review comments, 
 **Executed disposition:** the Founder approved normal merge of PR #23. Arena executed the required
 `gh pr merge 23 --repo quintt-ai/academy-platform --merge` command, but its GitHub connection
 returned a repository-resolution error. The Founder then completed the approved browser merge; PR #23
-is reported successfully merged and closed. Do not retry Arena `gh` in this lane until its GitHub
-repository access is reconnected.
+is successfully merged and closed at verified main commit `0845f41`, with parents `33794c9` and
+`854770e`. Do not retry Arena `gh` in this lane until its GitHub repository access is reconnected.
 
-**Current action:** capture only the browser-displayed merge commit SHA from PR #23 and return that
-SHA. Do not delete the source branch, dispatch CI, or perform any deployment/runtime/database/cloud
-action until the exact mainline receipt is recorded.
+**Mainline result:** the two-file manifest/static-test source control is `IMPLEMENTED_MAIN` at
+`0845f41`. Do not delete the source branch, dispatch CI, or perform any
+deployment/runtime/database/cloud action under this result.
 
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
@@ -1220,7 +1219,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: PR #23 MERGED REPORTED / EXACT MAINLINE SHA RECEIPT REQUIRED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: IMPLEMENTED_MAIN AT 0845f41
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1253,3 +1252,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Academy Platform PR #23 is open against `main` with the verified two-file/422-addition delta, zero review comments, no conflict, and successful automatic `build-and-test` check run `44133944143`. Mainline merge is awaiting explicit Founder review/merge disposition; this PR does not resolve the assessment/SME blocker or P4. |
 | v1.0 | 2026-11-13 | Founder approved normal merge of PR #23. Arena executed the required `gh pr merge` command, but its GitHub connection could not resolve the private Academy Platform repository and no merge occurred. The approved browser-session merge is active; no auto-merge, CI dispatch, deployment, database, cloud, or P4 completion action is authorized. |
 | v1.0 | 2026-11-13 | Founder browser reports PR #23 successfully merged and closed. The exact mainline merge SHA is not in the receipt, and Arena cannot query the private repository through its current GitHub connection. Mainline source receipt remains incomplete pending SHA-only browser capture; the source branch is retained pending that evidence. |
+| v1.0 | 2026-11-13 | Founder browser captured verified main merge commit `0845f41`, with parents `33794c9` and `854770e`: “Merge pull request #23 from quintt-ai/feat/p4-fde-lesson-universe-manifest.” The two-file P4 lesson-universe source control is `IMPLEMENTED_MAIN`; the distinct approved assessment/SME-content requirement keeps P4 blocked. |
