@@ -50,8 +50,9 @@ It is not authority to access Supabase or an active runtime.
 > evidence. **Do not execute any command in those sections.** The one-run `S3g-OC` exception
 > succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
 > `lessons.id` pairs from the pinned migration object without content output. OpenCode then drafted
-> the authorized two files; its no-migrations control resumes. The sole active execution is the
->Founder-owned isolated Node static test below.
+> the authorized two files; its no-migrations control resumes. The Founder-owned isolated Node
+>static test passed 2/2. The sole active execution is now the guarded two-file source commit/push
+>on the dedicated P4 branch; no production/runtime action is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1104,6 +1105,57 @@ fi
 unset baseline expected_status worktree_status
 ```
 
+**Executed result:** the guarded command passed both static tests (`pass 2`, `fail 0`) in
+177.771749 ms. The precondition guard therefore also established the pinned baseline and exact
+two-file worktree state before Node read the local committed migration text. No application/runtime,
+database, cloud, configuration, or service action occurred.
+
+### Founder source-preservation commit and push
+
+**Machine / terminal:** Founder Mac, same clean P4 worktree after the passing static test.
+
+**Purpose:** commit and push exactly the verified two-file source-control delta to the existing
+`feat/p4-fde-lesson-universe-manifest` branch. This is a reviewable source change only; it is not a
+deployment, migration, runtime, or production mutation.
+
+```zsh
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+expected_branch='feat/p4-fde-lesson-universe-manifest'
+expected_status=$'?? contracts/fde/lesson-universe.mjs\n?? contracts/fde/lesson-universe.test.mjs'
+worktree_status="$(git status --porcelain --untracked-files=all 2>/dev/null)"
+current_branch="$(git branch --show-current 2>/dev/null)"
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = "$baseline" ] \
+  && [ "$current_branch" = "$expected_branch" ] \
+  && [ "$worktree_status" = "$expected_status" ]; then
+  git add contracts/fde/lesson-universe.mjs contracts/fde/lesson-universe.test.mjs
+  git diff --cached --check
+  if [ "$?" -eq 0 ]; then
+    if git commit -m 'feat(academy): add FDE lesson universe manifest'; then
+      if git push -u origin "$current_branch"; then
+        printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_PUSHED'
+      else
+        printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+      fi
+    else
+      printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+    fi
+  else
+    printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+  fi
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_SOURCE_COMMIT_STOP'
+fi
+
+unset baseline expected_branch expected_status worktree_status current_branch
+```
+
+**Expected result:** a two-file commit/push followed by `P4_FDE_MANIFEST_SOURCE_PUSHED`.
+
+**Stop condition:** any stop marker, unexpected changed path, diff-check failure, commit failure, or
+push failure. Do not amend, force-push, switch branches, create a migration, run a global test, or
+perform a runtime/database/cloud/configuration/service action.
+
 A passing static test establishes source-consistency control only. It does not establish assessment
 content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
 or production readiness.
@@ -1111,7 +1163,7 @@ or production readiness.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: IMPLEMENTATION DRAFTED / FOUNDER STATIC TEST ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: STATIC TEST PASS / SOURCE PRESERVATION PUSH ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1139,3 +1191,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Founder selected the narrow OpenCode migration-read exception. `S3g-OC` authorizes one in-memory read of only the pinned FDE migration object in the clean P4 worktree, with strict no-content-output/storage, no-mutation, no-environment/service/cloud/network, and no-manifest/test boundaries. It must return one safe capture or safe stop marker. |
 | v1.0 | 2026-11-13 | `S3g-OC` captured all 72 documents, 36 canonical chapters, 36 explicit lesson inserts, 36 matching assertions, and 36 chapter-to-`lessons.id` mappings. Arena independently validated cardinality, formats, uniqueness, foundation distribution, and canonical mapping digest `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The migration-read exception is consumed; only the two-file implementation is now authorized. |
 | v1.0 | 2026-11-13 | OpenCode drafted only the authorized manifest/test pair at reported hashes `bd7a390012fbb475c85ac30ad83b06a1d8f0da8f7bba9519527ca081cfbfa424` and `d48e190815156d68a98c1f79c04100365b88d8f597d46a525efd2ac7867a7e66`. It displayed code despite the no-diff output instruction; no raw source/learner/assessment/configuration/secret value was reported. The only active action is the guarded Founder static test. |
+| v1.0 | 2026-11-13 | The guarded Founder Node static test passed 2/2 (`fail 0`) in 177.771749 ms. The active next action is a guarded two-file source commit/push on the existing P4 branch; no PR, deployment, migration, runtime, database, cloud, configuration, or P4 completion is authorized by this result. |
