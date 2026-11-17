@@ -62,10 +62,11 @@ attached, or supplied again.
 The audit also records that all four documents are `draft`, and the audited FDE set does not itself
 state certificate issuance authority, revocation/correction, appeal, or an exact final learner-facing
 credential claim. The Founder selected manifest ratification and the route to reference an existing
-governing policy. The Founder/named-SME ratification is recorded for the existing Vault content package. The remaining
-receipt field is the P5 policy identifier/digest, after the candidate-policy audit recorded in
-`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`; this is not content authoring or a
-source change.
+governing policy. The Founder/named-SME ratification is recorded for the existing Vault content package. The Founder
+selected the existing `ADR-P-005+SPEC-AE-001` policy bundle recorded in
+`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]` and deliberately deferred its
+revocation, appeal, and exact-learner-claim gaps. That deferral keeps P5 blocked; it is not content
+authoring or a source-change authorization.
 
 No P5 source implementation, test, OpenCode action, API/frontend change, migration, CI, deployment,
 database/cloud/configuration operation, learner claim, certificate issuance, or P5 `PASS` is
@@ -76,7 +77,8 @@ P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT
 FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE ONLY
-P5_POLICY_REFERENCE_SELECTION: RECORDED — EXACT IDENTIFIER/DIGEST AWAITING CONFIRMATION
+P5_POLICY_REFERENCE: ADR-P-005+SPEC-AE-001 — CONFIRMED
+P5_POLICY_GAPS: DELIBERATELY DEFERRED — P5 REMAINS BLOCKED
 P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5

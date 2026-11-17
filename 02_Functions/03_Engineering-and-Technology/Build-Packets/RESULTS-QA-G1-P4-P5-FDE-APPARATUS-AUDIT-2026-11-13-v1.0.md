@@ -146,8 +146,7 @@ cannot authorize a learner claim, certificate issuance, implementation, or P5 `P
 
 The FDE Blueprint explicitly adopts ADR P-005 in §4.1 and references the Assessment Engine. A
 follow-up read-only Vault filename/content audit located the two existing accepted governance documents
-below. They are an identified candidate for the Founder-selected "reference an existing governing
-policy" route; the selection is **not** presumed to name this bundle until confirmed.
+below. The Founder selected this exact bundle for the "reference an existing governing policy" route.
 
 ```text
 P5_GOVERNING_POLICY_CANDIDATE_ID=ADR-P-005+SPEC-AE-001
@@ -159,9 +158,10 @@ P5_GOVERNING_POLICY_CANDIDATE_BUNDLE_SHA256=c7582d82404d155403279b4682f1249bd828
 | `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md` (`ADR-P-005`) | `Accepted` | `fe9d6f90931a1c6b4a0a10c87a927446d5db5955f183781e9156254b664f1d5c` | Defines the capstone/viva credentialing model and calls for a malpractice/grievance mechanism; it does not state an appeal, revocation, correction, or exact FDE learner-claim policy. |
 | `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Assessment-Engine-v1.0.md` (`SPEC-AE-001`) | `Accepted` | `b75266b2a6324c287497afafe4d19b9c2cd2e1dd07c44d4b48752c94dd77224f` | Defines formative/mastery and capstone/viva certificate triggers plus corrected-certificate reissue by superseding the old append-only row; it does not state a revocation or appeal policy, or an exact FDE learner-facing credential claim. |
 
-This candidate supports assessment/certificate-mechanism context and correction handling only. It does
-not by itself satisfy every P5 policy element. Confirmation of its identifier/digest therefore cannot
-make P5 `PASS` without an explicit disposition for its documented policy gaps.
+This selected bundle supports assessment/certificate-mechanism context and correction handling only.
+It does not by itself satisfy every P5 policy element. The Founder deliberately deferred the
+documented revocation, appeal, and exact-claim gaps; P5 therefore remains blocked and the selection
+cannot make P5 `PASS`.
 
 ## 5. Authoritative disposition — content ratified; P5 policy reference outstanding
 
@@ -174,8 +174,10 @@ Founder-SME ratification against the exact manifest using the stated provenance:
 assessment, capstone, and apparatus content created and personally verified by the Founder. This is
 an approval record for the existing Vault content package only.
 
-The selected P5 governing-policy identifier/digest remains unconfirmed. The candidate in §4.3 is a
-bounded audit finding, not an inferred policy selection.
+The Founder confirmed the §4.3 policy bundle (`ADR-P-005+SPEC-AE-001`, SHA-256
+`c7582d82404d155403279b4682f1249bd828a4877670e61b18f4630c59de5c08`) and deliberately deferred
+its documented revocation, appeal, and exact-claim gaps. The deferral is a block, not permission to
+invent policy or issue a credential.
 
 A completed ratification receipt is not permission for Arena to alter content or implement a learner
 flow. It may only record the receipt and reassess remaining non-content controls under separate
@@ -191,7 +193,8 @@ FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE O
 P4: BLOCKED — NOT PASS
 
 P5_FDE_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT
-P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
+P5_POLICY_REFERENCE: ADR-P-005+SPEC-AE-001 — CONFIRMED
+P5_POLICY_GAPS: DELIBERATELY DEFERRED — P5 REMAINS BLOCKED
 P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 

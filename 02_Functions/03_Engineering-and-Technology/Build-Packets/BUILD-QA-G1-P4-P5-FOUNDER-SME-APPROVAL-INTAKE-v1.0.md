@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1 — P4/P5 existing FDE apparatus ratification intake"
 type: governance-intake
-status: partial-founder-disposition-recorded
+status: p4-content-ratified-p5-policy-gaps-deferred
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -94,17 +94,20 @@ The ratification must cover these existing-source findings without inventing rep
 4. **Change rule.** Founder and named-SME reapproval is required if a ratified content/scoring/
    eligibility rule changes.
 
-## 4. Remaining return format
+## 4. P5 governing-policy disposition recorded
 
-The Founder manifest/P4 selections and the Founder-as-named-SME ratification above have been
-recorded. No content needs to be recreated or attached. The remaining item is to confirm the exact
-P5 governing-policy reference after the candidate policy audit in
-`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`.
+The Founder selected the candidate policy bundle identified by the audit, and deliberately deferred
+its documented gaps: revocation, appeal, and exact FDE learner-facing credential claim. The selected
+bundle is a source/policy reference only; the deferral keeps P5 blocked and does not authorize a
+learner claim, certificate issuance, policy authoring, or implementation.
 
 ```text
-P5_CERTIFICATE_POLICY_ID=<existing governing-policy identifier/path or approved bundle ID>
-P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy or approved bundle>
+P5_CERTIFICATE_POLICY_ID=ADR-P-005+SPEC-AE-001
+P5_CERTIFICATE_POLICY_SHA256=c7582d82404d155403279b4682f1249bd828a4877670e61b18f4630c59de5c08
+P5_POLICY_GAP_DISPOSITION=DELIBERATELY DEFERRED — P5 REMAINS BLOCKED
 ```
+
+No content needs to be recreated or attached.
 
 ## 5. Current disposition
 
@@ -112,7 +115,8 @@ P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy or approved
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P4_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
 FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE ONLY
-P5_POLICY_REFERENCE_SELECTION: RECORDED — EXACT IDENTIFIER/DIGEST AWAITING CONFIRMATION
+P5_POLICY_REFERENCE: ADR-P-005+SPEC-AE-001 — CONFIRMED
+P5_POLICY_GAPS: DELIBERATELY DEFERRED — P5 REMAINS BLOCKED
 P4: BLOCKED — NOT PASS
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
