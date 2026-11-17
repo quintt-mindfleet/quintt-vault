@@ -47,11 +47,11 @@ The committed learner-content SQL remains historical source layout for this stat
 It is not authority to access Supabase or an active runtime.
 
 > **Active execution note — 2026-11-13:** Sections S1 through S3g are retained only as historical
-> evidence. **Do not execute any command in those sections.** The S3g `TOP_LEVEL_CHAPTER_V3` run
-> stopped safely at `FDE_DOCUMENT_COUNT`. The Founder has now granted one narrow, single-run
-> OpenCode exception for `S3g-OC` below: in-memory read of the one pinned migration Git object only,
-> with no raw source output/storage, no Platform change, and no manifest/test implementation. No
-> other OpenCode migration access is authorized.
+> evidence. **Do not execute any command in those sections.** The one-run `S3g-OC` exception
+> succeeded and is consumed: it captured and structurally verified 36 explicit `chapter_id` →
+> `lessons.id` pairs from the pinned migration object without content output. OpenCode is now
+> authorized only for the two-file manifest/test implementation below; its no-migrations control
+> resumes, and it must not run the static test.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -1003,23 +1003,89 @@ After the one capture or stop marker, delete the parser program if one was creat
 a manifest or test, and do not make any Platform/Git mutation.
 ```
 
-**Expected result:** only the safe success or stop shape above. The real 36 mapping rows may use
-only chapter IDs and explicit `lessons.id` UUIDs. A successful capture remains source evidence only;
-Arena must structurally review/record it before any separate manifest/test implementation can be
-proposed.
+**Executed result:** `P4_FDE_MANIFEST_OPENCODE_CAPTURED` returned exactly the required structural
+counts and 36 chapter-ID/explicit-`lessons.id` mappings. Arena independently verified the baseline,
+cardinality, chapter-ID/UUID formats, uniqueness, expected 6/9/6/6/9 foundation distribution, and
+canonical mapping digest:
 
-## 4. Pending implementation — not authorized
+```text
+P4_FDE_OPENCODE_CAPTURE_STRUCTURAL_VERIFICATION_PASS
+P4_FDE_OPENCODE_MAPPING_SHA256=2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a
+```
 
-Only after S3g emits all 36 mappings and Arena has recorded a structural verification may Arena
-propose a separate manifest/test pair. Until then, do not create, retain, review, commit, push, or
-open a pull request for `contracts/fde/lesson-universe.mjs` or
-`contracts/fde/lesson-universe.test.mjs`. The distinct P4 blocker remains Founder and named
-SME-approved assessment content.
+The migration-read exception is consumed. The capture proves only committed-source structural
+identity; it does not create assessment content or a P4 `PASS`.
+
+## 4. Authorized two-file source-only implementation
+
+OpenCode may now create **only** these new files in the same clean P4 worktree:
+
+- `contracts/fde/lesson-universe.mjs`; and
+- `contracts/fde/lesson-universe.test.mjs`.
+
+It may not read the migration or any other source object during this implementation. It may use only
+the already-captured 36 mapping rows from its immediately preceding `S3g-OC` output and the canonical
+SHA-256 above. If those rows are unavailable in its context or do not reproduce that digest, it must
+stop without reading the migration or changing a file.
+
+`lesson-universe.mjs` must export one immutable array of exactly 36 plain objects, each having exactly
+`chapterId` and `lessonId`. It must have no imports, no module/title/content field, no assessment
+field, and no executable behavior beyond the immutable metadata export.
+
+`lesson-universe.test.mjs` must use only Node built-ins and local static reads at **Founder test
+time**. It must not log source text. It must prove the manifest's exact mapping digest, shape,
+uniqueness, and UUID/chapter format; then parse the local migration safely enough to prove the 72
+frontmatter documents form the captured 36 duplicate chapter pairs, the explicit `lessons.id` insert
+values match the manifest, and the 36 matching frontmatter assertions use those same IDs. It may
+name structural field identifiers only; it must not embed or print source/learner/assessment content.
+
+**OpenCode implementation instruction — paste exactly:**
+
+```text
+Implement only contracts/fde/lesson-universe.mjs and
+contracts/fde/lesson-universe.test.mjs in the clean
+academy-platform-p4-fde-manifest worktree.
+
+Use exactly the 36 chapterId/lessonId rows from your immediately preceding successful S3g-OC capture.
+Before writing, serialize them in capture order as chapterId|lessonId followed by a newline per row
+and verify SHA-256 equals:
+2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a
+If the prior rows are unavailable or the digest differs, STOP without reading any migration or
+creating/modifying a file.
+
+Create no other file. Do not read a migration or any other source object. Do not run the test. Do not
+access network, AWS, RDS, Supabase, psql, Docker, secrets, credentials, configuration/environment,
+CI/workflows, database/service, npm, migration/deployment command, or Git mutation command. Do not
+create a branch/worktree, commit, push, or pull request.
+
+lesson-universe.mjs must export an immutable array of exactly 36 plain objects with exactly chapterId
+and lessonId fields. It must have no imports and no module/title/content/assessment fields.
+
+lesson-universe.test.mjs must use only node:test, node:assert/strict, node:fs, and node:crypto. It
+must validate the manifest mapping digest, shape, uniqueness, and formats. It must contain a
+content-safe local static parser for the migration that will run later only under the Founder-owned
+node --test command: it must not print or embed raw migration/learner/assessment text, but must prove
+72 FDE frontmatter documents form 36 byte-identical chapter pairs, their explicit lessons.id insert
+values match the manifest, and their 36 frontmatter assertions reference those exact lesson IDs.
+
+Do not run any command after writing. Return only: the two changed paths, their SHA-256 hashes, and
+P4_FDE_MANIFEST_IMPLEMENTATION_DRAFTED. Do not return a diff or file contents.
+```
+
+After OpenCode returns, the Founder—not OpenCode—may run only:
+
+```zsh
+node --test contracts/fde/lesson-universe.test.mjs
+```
+
+A passing static test establishes source-consistency control only. It does not establish assessment
+content coverage, answer-key isolation at runtime, P4 `PASS`, P3 resolution, G1 `PASS`, deployment,
+or production readiness.
 
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G-OC SINGLE-RUN PINNED-OBJECT CAPTURE AUTHORIZED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: CAPTURE VERIFIED / TWO-FILE SOURCE-ONLY IMPLEMENTATION AUTHORIZED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -1045,3 +1111,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. Its additional `kind` classifier was too strict. The active correction identifies masked dollar-quoted JSON documents solely by valid top-level FDE `chapter_id`, retains the same pinned-object/output-safety boundaries, and emits `TOP_LEVEL_CHAPTER_V3` before any bounded result. |
 | v1.0 | 2026-11-13 | `TOP_LEVEL_CHAPTER_V3` executed and again stopped at `FDE_DOCUMENT_COUNT` without outputting a mapping or content. Repeated speculative parser changes are retired. Further capture requires a new Founder decision. OpenCode remains prohibited from migration access unless the Founder records a narrow exception with output, storage, and no-mutation limits. |
 | v1.0 | 2026-11-13 | Founder selected the narrow OpenCode migration-read exception. `S3g-OC` authorizes one in-memory read of only the pinned FDE migration object in the clean P4 worktree, with strict no-content-output/storage, no-mutation, no-environment/service/cloud/network, and no-manifest/test boundaries. It must return one safe capture or safe stop marker. |
+| v1.0 | 2026-11-13 | `S3g-OC` captured all 72 documents, 36 canonical chapters, 36 explicit lesson inserts, 36 matching assertions, and 36 chapter-to-`lessons.id` mappings. Arena independently validated cardinality, formats, uniqueness, foundation distribution, and canonical mapping digest `2df177c2cd99f5cb107539da7594c93e24e1608dab015f836ae3795b4bdfb38a`. The migration-read exception is consumed; only the two-file implementation is now authorized. |
