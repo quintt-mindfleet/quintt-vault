@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: duplicate-identity-classification-authorized
+status: uuid-proximity-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -375,6 +375,88 @@ stops, or any non-identity content appears, stop there. Do not widen source outp
 switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access a
 database/cloud/service.
 
+### S3b outcome and S3c — UUID proximity capture (authorized, no mutation)
+
+S3b returned the expected structural shape: 72 documents, 36 unique chapter IDs, exactly two
+`fde-chapter` documents per chapter, and exactly one distinct SHA-256 digest per duplicate pair.
+Thus the migration has 36 canonical chapter documents duplicated byte-for-byte; the manifest must
+represent each `chapter_id` once, not 72 times. No JSON-level lesson identifier exists. Each chapter
+has three UUID candidates in its preceding source context, but their semantic role is not established
+by proximity alone; none may be selected as a lesson ID yet.
+
+S3c prints only each duplicate occurrence's UUID candidates with their negative character offsets
+from the JSON-document boundary. It neither prints SQL/lesson text nor decides which candidate is a
+lesson identity. This is a bounded structural read needed to identify the next exact source context
+for an authoritative ID mapping; it does not authorize an implementation.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Keep
+the current P3 feature branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" 2>/dev/null; then
+  git show "${baseline}:supabase/migrations/20261113160000_fde_learner_content_pack.sql" | python3 -c '
+import json
+import re
+import sys
+
+source = sys.stdin.read()
+blocks = list(re.finditer(r"\\$FDEF\\$(.*?)\\$FDEF\\$::jsonb", source, re.DOTALL))
+uuid_re = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}")
+chapter_re = re.compile(r"^F[1-5]\\.[1-3]\\.[1-3]$")
+
+groups = {}
+for match in blocks:
+    document = json.loads(match.group(1))
+    chapter_id = document.get("chapter_id") or ""
+    window_start = max(0, match.start() - 900)
+    occurrences = []
+    for candidate in uuid_re.finditer(source[window_start:match.start()]):
+        occurrences.append((candidate.group(0), candidate.start() + window_start - match.start()))
+    groups.setdefault(chapter_id, []).append(occurrences)
+
+valid_chapters = all(chapter_re.fullmatch(chapter_id) for chapter_id in groups)
+paired_shape = len(blocks) == 72 and len(groups) == 36 and all(len(entries) == 2 for entries in groups.values())
+if valid_chapters and paired_shape:
+    print("P4_FDE_MANIFEST_UUID_PROXIMITY_BEGIN")
+    print(f"CURRENT_BRANCH={sys.argv[1]}")
+    print(f"FDE_DOCUMENT_COUNT={len(blocks)}")
+    print(f"UNIQUE_CHAPTER_COUNT={len(groups)}")
+    for chapter_id in sorted(groups, key=lambda value: tuple(int(part[1:]) if index == 0 else int(part) for index, part in enumerate(value.split(".")))):
+        rendered_occurrences = []
+        for ordinal, occurrences in enumerate(groups[chapter_id], 1):
+            rendered = ",".join(f"{value}@{offset}" for value, offset in occurrences) or "NONE"
+            rendered_occurrences.append(f"O{ordinal}={rendered}")
+        print(f"{chapter_id}|" + "|".join(rendered_occurrences))
+    print("P4_FDE_MANIFEST_UUID_PROXIMITY_CAPTURED")
+else:
+    print("P4_FDE_MANIFEST_UUID_PROXIMITY_STOP documents={} unique_chapters={} valid_chapters={}".format(
+        len(blocks), len(groups), valid_chapters
+    ))
+' "$current_branch"
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_UUID_PROXIMITY_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** 36 identity-only rows, each with two occurrence-labelled UUID proximity lists,
+followed by `P4_FDE_MANIFEST_UUID_PROXIMITY_CAPTURED`. The output proves only position, not semantic
+ownership; Arena will use it to authorize a final bounded structural mapping read rather than infer
+an ID from a nearby UUID.
+
+**Stop condition:** if the checkout is dirty, the migration object is absent, the proximity capture
+stops, or non-identity content appears, stop there. Do not widen source output, fetch, pull, switch
+branches, edit files, run Node/npm/tests, inspect configuration/environment, or access database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -393,7 +475,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: 72-DOCUMENT IDENTITY STOP / DUPLICATE CLASSIFICATION ACTIVE
+P4_FDE_LESSON_UNIVERSE_MANIFEST: 36 CANONICAL DUPLICATE PAIRS / UUID PROXIMITY CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -408,3 +490,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S1b passed at pinned baseline `d94db116`: the learner-content source and generic Node contract-test layout were captured while the P3 checkout remained unchanged. The initial output does not enumerate all 36 pairs or establish any assessment content; S2 is limited to the existing contracts package/module/test style before any manifest path is proposed. |
 | v1.0 | 2026-11-13 | S2 passed: existing analytics contracts demonstrate an isolated Node built-in static-test style, while the package exposes only unrelated OpenAPI build/conformance scripts. P4 will not modify or run either. S3 emits only bounded identity metadata from the pinned FDE migration before any separate `contracts/fde/` manifest/test pair is specified. |
 | v1.0 | 2026-11-13 | S3 stopped correctly at 72 embedded FDE documents, so it emitted no identity rows and establishes no 36-pair manifest. S3b classifies only duplicate metadata and SHA-256 equality across the proposed 36 chapter pairs; it remains source-only and authorizes no manifest/test edit. |
+| v1.0 | 2026-11-13 | S3b passed: 72 documents form exactly 36 byte-identical, two-document `fde-chapter` pairs. The JSON supplies no lesson ID and each pair has three ambiguous preceding UUID candidates. S3c captures only their relative positions; it does not infer a lesson UUID or authorize a source edit. |
