@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P3 API Analytics Handoff PR #21 CI Result"
 type: result
-status: source-only-aws-only-storage-dependency-discovered-repair-decision-pending
+status: source-only-ci-storage-compat-fixture-pushed-automatic-ci-pending-aws-replacement-pending
 date: 2026-11-13
 version: v1.0
 gate: G1
@@ -158,15 +158,46 @@ Separately, `CertificateService` makes runtime Supabase Storage REST calls for a
 The discovery therefore classifies the finding as **source replacement required** for the AWS-only
 target, not an obsolete or CI-only dependency.
 
-A short-lived, test-only SQL compatibility fixture could make the bare CI database emulate the
-minimum `storage` surface before migrations. It must remain outside production migrations, must not
-contact Supabase, and is explicitly not a decommission solution. The target replacement requires a
-separately authorized AWS-only source lane: S3 object storage, Cognito-derived identity-scoped
-access/prefixes, and a replacement for the certificate Storage REST path. No implementation of
-either path is authorized by this discovery.
+The Founder authorized a short-lived, test-only SQL compatibility fixture to let ordinary CI reach
+the API tests. Academy API commit `8bf2031b785627c027b79d9a37533e233c9cd5d2`
+(`test(ci): add temporary storage migration fixture`) is pushed to PR #21. Its scope is exactly:
 
-The independent `student_signals` gap remains unresolved. It would require a separately authorized
-Platform migration and strict signal proof; it must not be silently masked by any CI-fixture repair.
+| Changed file | Role |
+|---|---|
+| `scripts/ci-storage-compat.sql` | Explicitly temporary/non-production SQL compatibility surface for CI bootstrap only. |
+| `scripts/init-test-db.ts` | Applies that fixture before the otherwise unchanged sorted Platform migration sequence. |
+| `tests/ci-storage-compat-fixture.test.ts` | Database-independent fixture source-contract proof. |
+
+The permitted isolated proof passed:
+
+```text
+./node_modules/.bin/vitest run tests/ci-storage-compat-fixture.test.ts
+Test Files 1 passed (1)
+Tests 4 passed (4)
+```
+
+The four assertions prove the fixture is CI/test-only/non-production and temporary, runs before the
+sorted migration chain, defines only the needed storage/auth primitives, and contains no URL,
+credential, Supabase client/REST, network, or AWS call. `git diff --check` returned no output. The
+normal automatic PR CI recheck is pending. This fixture does not contact Supabase, create cloud
+infrastructure, constitute a production migration, or satisfy the AWS-only replacement requirement.
+
+The Founder also reported creation of two empty target S3 buckets in `ap-south-1`:
+
+```text
+quintt-academy-avatars-prod-486208158119-ap-south-1-an
+quintt-academy-certificates-prod-486208158119-ap-south-1-an
+```
+
+Their bucket-detail settings (public-access block, ownership, versioning, and default encryption) are
+not yet verified in this receipt. Their creation alone does not establish application integration,
+object upload, IAM policy, data migration, runtime evidence, or production readiness.
+
+The target replacement still requires a separately authorized AWS-only source lane: S3 object
+storage, Cognito-derived identity-scoped access/prefixes, and replacement of the certificate Storage
+REST path. The independent `student_signals` gap also remains unresolved and requires a separately
+authorized Platform migration and strict signal proof; it must not be silently masked by any
+CI-fixture repair.
 
 ## Current disposition
 
@@ -175,11 +206,12 @@ P3_API_ANALYTICS_HANDOFF_STATIC_PROOF: PASS (5/5)
 P3_API_CI_SCHEMA_ROOT_CAUSE_DISCOVERY: PASS
 P3_API_CI_MIGRATION_REFERENCE_REPAIR: PUSHED at 2685345 / AUTOMATIC CI RED
 P3_AWS_ONLY_STORAGE_DEPENDENCY_DISCOVERY: PASS
-P3_API_PR_21: OPEN / AWS-ONLY REPAIR DECISION PENDING / NO MERGE
+P3_CI_STORAGE_COMPAT_FIXTURE: PUSHED at 8bf2031 / AUTOMATIC CI PENDING
+P3_API_PR_21: OPEN / NO MERGE
 P3: NOT PASS
 G1: BLOCKED
 ```
 
-The next action requires explicit authorization of either a narrowly temporary CI-fixture compatibility
-lane or an AWS-only storage replacement/decommission planning lane. Neither route is a CI bypass,
-production acceptance, or authorization to apply a migration or decommission infrastructure.
+The next action is to wait for ordinary automatic CI, then separately verify the reported S3 bucket
+settings. Neither the fixture nor S3 bucket creation is a CI bypass, production acceptance, migration
+application, deployment, or Supabase decommission.

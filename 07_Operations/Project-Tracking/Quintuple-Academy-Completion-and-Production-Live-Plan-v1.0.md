@@ -391,19 +391,17 @@ applies any approved migration.
 **State: `BLOCKED` for G1 exit; source-only implementation authorized for the remaining items.** P1 is `PASS` by `[[RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0]]`; P2 is `PASS` by `[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]`, which records the reviewed source correction, atomic Aurora apply, and independent read-only catalog/ledger evidence; P3 is `IMPLEMENTED_MAIN` at Academy Platform `main` merge `d94db11` with one automatic check passed by `[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]`; the Founder directed source-only validation in `[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]`; candidate contexts identified a potential Tutor-to-API audit handoff and API payment/audit persistence path; Academy API is now source-mapped for its audited Tutor and currently represented payment events; generic upstream Tutor failures remain un-audited and no additional payment taxonomy was found. Platform contract alignment confirms a bounded action-coded source delta, and `[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` has passed source-only preflight/test-contract classification and static review in both working trees: Platform's isolated contract test passed 5/5 and API's isolated source assertion passed 3/3 with build pass/lint zero errors; the reviewed changes are now committed on dedicated non-main branches and source PRs are open—API `b938bae` / PR #20 and Platform `683c096` / PR #22; Platform CI passed but API CI `build-and-test` failed at run `44096612227`; annotations identify existing broad integration/profile HTTP-500 and coupon/missing-column failures rather than a displayed P3 static-test failure; fixed API baseline `6c84d444` is also CI-red and matches the displayed integration/coupon annotation subset, but Founder GitHub CI review found additional profile-names failures outside the truncated transcript; targeted profile-names annotations are empty at both heads, exhausting the prior metadata-only provenance path; Founder directed the new source-only discovery lane `[[BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0]]`; its S1 filename capture, S2 profile context capture, S3 validation context capture, and S4 schema/enrollment/type context capture passed; the displayed profile test is rejected as DB/app/env-dependent, the source establishes a validation/profile JSON-body double-read chain, and the four-file repair/static-test contract passed at API `8b6ab0d` (Node 5/5, lint zero errors, build pass) while P3 source merge remains stopped; P4 has Founder/named-SME ratification of the existing Vault content package recorded in `[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`; Amendment A7 now activates its source-only assessment-delivery implementation through `[[BUILD-QA-G1-P4-P5-PLATFORM-IMPLEMENTATION-v1.0]]`. P5 source inventory is recorded in `[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]`: all six approved capstone/viva/rubric/assessor/certificate/completion path classifiers returned zero at merged main `0845f41`; its source-only capstone/viva implementation is also activated by that packet, while the selected `ADR-P-005+SPEC-AE-001` policy bundle's revocation, appeal, and exact-claim gaps keep the FDE certificate path unavailable. No content re-supply is required. Under Amendments A2–A3, a bounded Arena 2 source-only packet for P3–P5 may proceed with local tests and a reviewable PR, but it must not access or change AWS/RDS, execute a migration, deploy, access secrets, or claim live-RDS compatibility. G1 cannot pass until every P1–P5 result is complete; P3–P5 remain outstanding.
 
 **Latest P3 API handoff result:** Fresh API PR [#21](https://github.com/quintt-ai/academy-api/pull/21)
-(`feat/p3-analytics-handoff-contract`, head `2685345`) has isolated static proof passing 5/5 and
-its TypeScript build defect repaired. Its red broad CI (7 files / 28 tests) was traced by an
-authorized read-only discovery to an obsolete Platform migration pin missing `profiles.phone`,
-`enrollments.granted_by`, `profiles.onboarding_version`, and the `fde` programme-constraint
-expansion; `student_signals` is separately absent from both current and pinned migration sources.
-The one-file CI fixture reference repair at API `2685345` reached a new migration-initialization stop:
-`storage.buckets` is absent (`42P01`). The subsequent AWS-only source discovery found that the
-migration's avatars bucket/policies require assumed Supabase Storage/Auth primitives, `avatar_path`
-is runtime-reachable, and certificate storage separately calls Supabase Storage REST. The Founder
-reaffirmed the AWS-only target: Supabase is to be decommissioned; database, compute, identity
-(Cognito), and supporting infrastructure must be AWS-only. PR #21 remains open and unmerged pending
-an explicit CI-fixture-versus-AWS-replacement decision; no migration/decommission action is
-authorized. See `[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
+(`feat/p3-analytics-handoff-contract`, head `8bf2031`) has isolated P3 proof passing 5/5 and a
+separate CI-storage-fixture source proof passing 4/4. The earlier stale migration reference was
+corrected at API `2685345`; the subsequent CI stop established an absent `storage.buckets` prerequisite.
+The Founder-authorized temporary CI-only compatibility fixture at API `8bf2031` now supplies no more
+than the required SQL surface before Platform migrations, and awaits ordinary automatic CI. It does
+not contact Supabase or alter production. The AWS-only discovery remains controlling: Supabase is to
+be decommissioned; database, compute, identity (Cognito), and supporting infrastructure must be
+AWS-only. Empty target S3 avatar/certificate buckets have been reported in `ap-south-1`, with their
+security/versioning/encryption configuration verification pending. PR #21 remains open and unmerged;
+no migration/decommission action is authorized. See
+`[[RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0]]`.
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
