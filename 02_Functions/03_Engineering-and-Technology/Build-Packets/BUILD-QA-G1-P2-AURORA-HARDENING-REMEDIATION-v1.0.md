@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: platform-source-commit-pass-remote-push-ready
+status: platform-push-reported-readback-mismatch-diagnostic
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -728,12 +728,41 @@ workflow, access Aurora, or run a migration. Return the safe Git push result and
 the next work is a disposable, non-Aurora source validation plan; publication does not authorize a
 new live migration attempt.
 
+### R1.9 outcome and R1.9a direct remote-head diagnostic (authorized, read-only)
+
+The Founder push output reports a successful ordinary source push:
+
+```text
+d94db11..33794c9  main -> main
+```
+
+but the wrapper returned `P2_REMEDIATION_PLATFORM_SOURCE_PUSH_STOP` because its remote-head
+comparison did not resolve to the expected full ID. The push output is strong publication evidence,
+but the marker means publication is not recorded as verified until the exact remote ref is displayed.
+No force-push, rebase, amend, workflow, database action, deployment, or migration occurred.
+
+**Machine / terminal:** Founder Mac, same clean `academy-platform` terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+printf 'P2_REMEDIATION_LOCAL_HEAD='
+git rev-parse HEAD
+printf 'P2_REMEDIATION_REMOTE_MAIN='
+git ls-remote origin refs/heads/main
+printf '%s\n' 'P2_REMEDIATION_PLATFORM_SOURCE_REMOTE_HEAD_CAPTURED'
+```
+
+**Purpose:** display only the local commit and remote `main` ref. It makes no Git or database
+mutation. **Expected:** both report `33794c9f3984236b8e6b2ce75f5634ac81bfd44f`. **Stop:** if
+there is any difference or missing ref, do not retry the push, force-push, modify source, or begin
+any database/test action; return the capture only.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: PLATFORM SOURCE COMMIT PASS / SOURCE-ONLY REMOTE PUSH NEXT
+P2_REMEDIATION: SOURCE PUSH REPORTED / R1.9A READ-ONLY REMOTE-HEAD VERIFICATION ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -754,3 +783,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.6 confirmed exactly three affected expressions: forward lines 131/400 and rollback line 117; no test instance. R1.7's three-line local source correction was fixture-validated and renders an exact diff plus new hashes for review, without database access or commit. |
 | v1.0 | 2026-11-13 | R1.7 review passes: only the exact three lines changed and new forward/rollback SHA-256 values are recorded. R1.8's source-only Platform commit command was fixture-validated; it preflights the exact two-path diff, hashes, base, and clean post-commit state. |
 | v1.0 | 2026-11-13 | R1.8 passed: Platform `main` local commit `33794c9f3984236b8e6b2ce75f5634ac81bfd44f` contains only the reviewed correction and is clean. R1.9's source-only remote-push/readback command was fixture-validated; no database, workflow, deployment, or migration action is included. |
+| v1.0 | 2026-11-13 | R1.9 Git output reports `d94db11..33794c9 main -> main`, but its remote-head comparison returned `STOP`. R1.9a reads and displays local/remote full refs only; no retry or source/database mutation is permitted. |
