@@ -46,6 +46,11 @@ authorize:
 The committed learner-content SQL remains historical source layout for this static source task only.
 It is not authority to access Supabase or an active runtime.
 
+> **Active execution note — 2026-11-13:** Sections S1 through S3f below are retained only as
+> historical evidence. **Do not execute any command in those sections.** The sole active command is
+> the `S3g — pinned mapping capture` block near the end of this packet. It must run only from the
+> clean `academy-platform-p4-fde-manifest` worktree; never from the active P3 checkout.
+
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
 **Machine / terminal:** Founder Mac, a fresh non-production Terminal window; do not use an
