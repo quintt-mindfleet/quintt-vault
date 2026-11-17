@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: unsafe-executors-rejected-target-migration-source-discovery
+status: target-migration-partial-source-confirmed-full-source-and-ledger-discovery
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -144,10 +144,41 @@ printf '%s\n' 'P2_REMEDIATION_TARGET_MIGRATION_REFERENCES_CAPTURED'
 ```
 
 This reads tracked source only. It does not run SQL, invoke a migration tool, access a database,
-read a secret, or change a file. Its output is used only to construct a new bounded Aurora/RDS
-executor and postcondition plan; it is not migration authorization.
+read a secret, or change a file.
 
-## 3. Stage R2 — executor-specific migration plan (prepared after R1.2)
+### R1.2 partial outcome and follow-on discovery (authorized, no mutation)
+
+The Founder supplied the first target-migration source segment. It confirms the migration itself is
+transactional, append-only/fail-closed, and declares direct `psql -v ON_ERROR_STOP=1 -f` as its
+application method. It also confirms it changes FDE lesson metadata and the activity-submission
+schema/function/trigger; it is therefore a live mutation, not a read-only repair.
+
+The captured segment did not include the target migration's complete tail, guarded rollback, or
+verification script. The direct `psql` command may also require explicit migration-ledger handling;
+that cannot be inferred. Before designing an executor, complete these two bounded discoveries:
+
+**A. Same clean `academy-platform` checkout — tracked source only:**
+
+```zsh
+git show --no-ext-diff HEAD:supabase/migrations/20261116000000_harden_fde_activity_evidence.sql | sed -n '421,900p'
+printf '%s\n' 'P2_REMEDIATION_TARGET_MIGRATION_TAIL_CAPTURED'
+git show --no-ext-diff HEAD:supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql | sed -n '1,420p'
+printf '%s\n' 'P2_REMEDIATION_TARGET_ROLLBACK_SOURCE_CAPTURED'
+git show --no-ext-diff HEAD:supabase/tests/20261116000000_harden_fde_activity_evidence.sql | sed -n '1,420p'
+printf '%s\n' 'P2_REMEDIATION_TARGET_TEST_SOURCE_CAPTURED'
+```
+
+**B. Existing authenticated `academy_production` `psql` terminal — read-only ledger metadata only:**
+
+```sql
+BEGIN TRANSACTION READ ONLY; SELECT current_database() AS current_database, current_setting('transaction_read_only') AS transaction_read_only; SELECT column_name, data_type, is_nullable, column_default FROM information_schema.columns WHERE table_schema = 'supabase_migrations' AND table_name = 'schema_migrations' ORDER BY ordinal_position; ROLLBACK;
+```
+
+The psql query neither reads ledger rows nor application data. It determines only which column
+shape an eventual executor must use to record a successfully applied migration. No migration,
+configuration change, database write, or secret is permitted in R1.2 follow-on discovery.
+
+## 3. Stage R2 — executor-specific migration plan (prepared after complete R1.2 discovery)
 
 Arena identifies one official, committed Aurora/RDS-compatible executor from the R1 output and
 adds its exact command to this packet. The plan must state:
@@ -175,7 +206,7 @@ R1/R2 or the post-apply validation sequence.
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED
-P2_REMEDIATION: UNSAFE EXECUTORS REJECTED / R1.2 TARGET MIGRATION SOURCE DISCOVERY ACTIVE
+P2_REMEDIATION: PARTIAL TARGET SOURCE CONFIRMED / TAIL-ROLLBACK-TEST AND LEDGER METADATA DISCOVERY ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -187,3 +218,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | Initial staged remediation packet after live read-only evidence proved the target hardening migration/function/trigger absent. R1 is source-only; R3 requires one Founder confirmation at the real migration mutation point. |
 | v1.0 | 2026-11-13 | R1 passed exact-source/hash validation. Candidate discovery found `db:migrate` → `pipeline/migrate.ts`; R1.1 reads its tracked source and the workflow only before executor selection. |
 | v1.0 | 2026-11-13 | R1.1 source evidence rejected both candidates: `db:migrate` resets the full `public` schema and workflow uses prohibited Supabase deployment. R1.2 target-migration source discovery is active. |
+| v1.0 | 2026-11-13 | Partial R1.2 source confirms the exact migration is transactional and direct-psql-oriented. Full migration tail, guarded rollback/test source, and read-only live ledger column metadata remain required before executor design. |
