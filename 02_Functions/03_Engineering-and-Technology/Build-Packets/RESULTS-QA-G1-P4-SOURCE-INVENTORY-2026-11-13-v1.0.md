@@ -90,11 +90,11 @@ The separated two-file lesson-universe source control passed its guarded Founder
 assessment approval, a learner-facing assessment flow, runtime enforcement, or P4 completion.
 
 No further Platform source action is authorized by this inventory or the Vault-apparatus audit. The
-Founder manifest/P4 disposition is recorded in
-`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`; its only remaining content-governance
-field is the named-SME ratification. The content already exists and must not be re-authored or
-re-supplied. P4 remains blocked pending that field and later separately authorized non-content
-evidence.
+Founder manifest/P4 disposition and Founder-as-named-SME selection are recorded in
+`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`; the only remaining content-governance
+field is the Founder-SME's domain expertise, date, and explicit approval statement. The content
+already exists and must not be re-authored or re-supplied. P4 remains blocked pending that field and
+later separately authorized non-content evidence.
 
 This work used no database, service, migration, environment, external connection, cloud action, CI
 action, or runtime test.

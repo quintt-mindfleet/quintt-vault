@@ -149,9 +149,11 @@ The 2026-11-13 governance capture records the Founder's selection to ratify the 
 and to accept the existing P4 coverage-row form and documented F3/F4 density variance. It also records
 the decision to reference an existing P5 governing policy rather than defer those policy elements.
 
-The capture does not identify the named SME, their role/domain expertise, date, or explicit approval
-of this manifest; it also does not identify the selected P5 governing-policy identifier or immutable
-digest. Those two references remain required. No SME or policy is inferred from the selection.
+The Founder then selected the Founder as the named SME. The capture does not state the Founder-SME's
+domain expertise, a dated explicit approval of this manifest, or a separate approval sentence; it
+also does not identify the selected P5 governing-policy identifier or immutable digest. Those two
+references remain required. No SME expertise, approval statement, or policy is inferred from the
+selections.
 
 A completed ratification receipt is not permission for Arena to alter content or implement a learner
 flow. It may only record the receipt and reassess remaining non-content controls under separate
@@ -163,7 +165,7 @@ authorization. P4/P5 remain blocked without any content rewrite.
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P4_EXISTING_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
 P4_FDE_EXISTING_ASSESSMENT_CONTENT: PRESENT — 5 DRAFT BANKS / 36 COVERAGE ROWS
-P4_NAMED_SME_RATIFICATION: NOT YET RECORDED
+FOUNDER_AS_NAMED_SME_SELECTION: RECORDED — EXPERTISE/DATE/EXPLICIT APPROVAL NOT YET RECORDED
 P4: BLOCKED — NOT PASS
 
 P5_FDE_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT

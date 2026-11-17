@@ -67,10 +67,12 @@ The Founder selected all of the following against the exact digest in §1:
    the documented 252-MCQ/84-SA variance as the current package.
 3. **Reference an existing P5 governing policy.** This route was selected instead of a deferral.
 
-The capture did **not** identify the named SME, their role/domain expertise, date, or explicit
-approval; it also did not identify the P5 policy or give its immutable digest. Those two concrete
-references are the only outstanding receipt fields. No SME, policy, approval, or policy content is
-inferred from the selection.
+The Founder then selected **Founder is also the named SME**. The Founder identity is already recorded
+as Anand Ganesan (Founder & MD), but the capture did not state the Founder-SME's domain expertise,
+dated explicit approval, or a separate approval sentence for the manifest. It also did not identify
+the selected P5 policy or give its immutable digest. Those two concrete references remain
+outstanding. No SME expertise, approval statement, policy, or policy content is inferred from the
+selections.
 
 The ratification must cover these existing-source findings without inventing replacement content:
 
@@ -90,12 +92,12 @@ The ratification must cover these existing-source findings without inventing rep
 
 ## 4. Remaining return format
 
-The Founder manifest/P4 selections above have been recorded. Return only the two outstanding
-references below; do not recreate or attach the existing content.
+The Founder manifest/P4 selections and the Founder-as-named-SME selection above have been recorded.
+Return only the two outstanding references below; do not recreate or attach the existing content.
 
 ```text
 FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
-NAMED_SME_RATIFICATION=<SME full name, role/domain expertise, date, and explicit approval statement for this digest>
+FOUNDER_AS_NAMED_SME_RATIFICATION=<Founder-SME domain expertise, date, and explicit approval statement for this digest>
 
 P5_CERTIFICATE_POLICY_ID=<existing governing-policy identifier/path>
 P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy>
@@ -106,7 +108,7 @@ P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy>
 ```text
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P4_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
-P4_NAMED_SME_RATIFICATION: NOT YET RECORDED
+FOUNDER_AS_NAMED_SME_SELECTION: RECORDED — EXPERTISE/DATE/EXPLICIT APPROVAL NOT YET RECORDED
 P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
 P4: BLOCKED — NOT PASS
 P5: BLOCKED — NOT PASS
