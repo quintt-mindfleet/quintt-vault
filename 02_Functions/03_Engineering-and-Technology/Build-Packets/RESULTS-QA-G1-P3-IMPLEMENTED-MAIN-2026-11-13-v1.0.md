@@ -111,7 +111,7 @@ review: its isolated Node source assertion passed 3/3, TypeScript build passed, 
 and no new warnings, and its diff check was clean. It maps all four bounded Tutor outcomes, audits
 generic upstream failures before a normal 502 while preserving the audit-failure hard stop, and
 emits only the three represented payment actions. The reviewed changes are now committed on dedicated
-non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](https://github.com/quintt-ai/academy-api/pull/20) and Academy Platform `683c096` / [PR #22](https://github.com/quintt-ai/academy-platform/pull/22). Their check/review state was then captured: Platform PR #22's `build-and-test` check passed and it is `CLEAN`, while API PR #20's `build-and-test` check failed at run `44096612227` and it is `UNSTABLE`. No API failure cause is inferred; PR #20 is stopped pending a read-only job/step metadata diagnostic, and neither PR may merge. They are source-only evidence, not runtime/production evidence or a P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing runtime behavior.
+non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](https://github.com/quintt-ai/academy-api/pull/20) and Academy Platform `683c096` / [PR #22](https://github.com/quintt-ai/academy-platform/pull/22). Their check/review state was then captured: Platform PR #22's `build-and-test` check passed and it is `CLEAN`, while API PR #20's `build-and-test` check failed at run `44096612227` and it is `UNSTABLE`. Read-only job/step metadata then isolated the API stop to `build-and-test` → **Test** step #12 at the expected head SHA. No failure cause is inferred; PR #20 is stopped pending a narrow check-annotation query, and neither PR may merge. They are source-only evidence, not runtime/production evidence or a P3 `PASS`. P3 cannot be marked `PASS` by inventing a source, exposing raw learner data, weakening tenant isolation, or treating the future action taxonomy as existing runtime behavior.
 
 ## Unchanged gates and production posture
 
@@ -126,8 +126,8 @@ non-main branches and have source PRs open: Academy API `b938bae` / [PR #20](htt
 ## Next decision
 
 Do not deploy or begin a database migration. The next source-control step is a Founder-visible,
-read-only job/step metadata diagnostic for the failed Academy API PR #20 run `44096612227`; raw logs
-are out of scope. Do not merge either PR. A future P3 completion decision still requires successful
+read-only check-annotation query for the failed Academy API PR #20 Test step #12; raw logs are out
+of scope. Do not merge either PR. A future P3 completion decision still requires successful
 source-review/merge evidence for both deltas and must not claim a runtime, deployment, or production
 validation result.
 

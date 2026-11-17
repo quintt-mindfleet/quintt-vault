@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-ci-failed-platform-ci-pass-diagnostic-pending
+status: source-change-api-ci-test-step-failed-annotation-diagnostic-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -324,9 +324,11 @@ Founder-visible PR state is pinned to the expected source commits and branches:
 | Academy API | #20 / `b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0` on `feat/p3-audited-analytics-actions` | `OPEN`, base `main` | `CI / build-and-test` completed **FAILURE** at GitHub run `44096612227`; merge state `UNSTABLE` | No review decision. **STOP** — do not merge or alter the PR until the failing step is diagnosed. |
 | Academy Platform | #22 / `683c0961d0c6f23f2fc9b6b8c3c987748c9aeaea` on `feat/p3-audited-analytics-contract` | `OPEN`, base `main` | `Academy Platform CI / build-and-test` completed **SUCCESS** at GitHub run `44096766034`; merge state `CLEAN` | No review decision. Do not merge while linked API PR #20 is stopped. |
 
-The API failure cause is not inferred from the check conclusion. The next permitted action is a
-read-only, metadata-only job/step summary for run `44096612227`; do not retrieve raw logs, rerun a
-workflow, inspect configuration/secrets, or modify source until its failing step is identified.
+The read-only job/step metadata then confirmed the expected API head SHA and identified exactly one
+failed step: `build-and-test` job, **Test** step #12 (`completed` / `failure`). The failure cause is
+still not inferred from its name or conclusion. The next permitted action is a read-only GitHub
+check-annotation query for that check run; do not retrieve raw logs, rerun a workflow, inspect
+configuration/secrets, or modify source until the annotation result is classified.
 
 ## 4. Acceptance and stop conditions
 
@@ -349,8 +351,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 CI FAILURE STOP — DIAGNOSTIC PENDING
-P3_SOURCE_CHANGE: API CI FAILURE STOP / PLATFORM CI PASS / NO MERGE
+P3_API_SOURCE_CHANGE: PR #20 TEST STEP #12 FAILURE STOP — ANNOTATION DIAGNOSTIC PENDING
+P3_SOURCE_CHANGE: API TEST-STEP FAILURE STOP / PLATFORM CI PASS / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -366,3 +368,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | API S3 working-tree review passed: four bounded Tutor actions, generic upstream audit-before-502/hard-stop behavior, and the three represented payment actions are source-tested; Node test passed 3/3, build passed, lint had zero errors and no new warnings, and diff check was clean. Both source deltas require normal reviewable source PRs; P3 remains not `PASS`. |
 | v1.0 | 2026-11-13 | The reviewed changes were committed on dedicated non-main source branches and source PRs opened: Academy API `b938bae` / PR #20 and Academy Platform `683c096` / PR #22. Founder-visible PR checks and review remain required. |
 | v1.0 | 2026-11-13 | PR-state capture confirmed expected heads/base branches. Platform PR #22 CI passed and is `CLEAN`, pending review. API PR #20 CI failed (`build-and-test`, run `44096612227`) and is `UNSTABLE`; no cause is inferred. Source change stops pending read-only job/step metadata. |
+| v1.0 | 2026-11-13 | Read-only run metadata pinned the failed API head and isolated the stop to `build-and-test` → **Test** step #12. No raw log was retrieved and no cause is inferred; a narrow check-annotation query is next. |
