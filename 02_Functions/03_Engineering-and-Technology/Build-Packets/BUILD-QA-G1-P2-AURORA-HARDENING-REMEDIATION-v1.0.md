@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: r3-rollback-proven-exact-failing-expression-discovery
+status: source-precedence-defect-confirmed-all-artifact-source-sweep
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -430,12 +430,50 @@ combines the activity JSON with `- 'id'`, do not design a patch from the error e
 source-only output for a narrower inspection. No source edit, temporary rewrite, executor rerun,
 or production mutation is authorized in R1.5.
 
+### R1.5 outcome and R1.6 complete-artifact source sweep (authorized, source-only)
+
+R1.5 identifies the source defect exactly at forward-migration lines 131 and 400:
+
+```sql
+md5((l.frontmatter->'self_paced_activities'->0 - 'id')::text)
+```
+
+PostgreSQL interpreted the unparenthesized operator chain as an integer subtraction attempt on the
+`0` array index, producing the observed `invalid input syntax for type integer: "id"`. The required
+source correction is to make both operand types and grouping explicit:
+
+```sql
+md5(((l.frontmatter->'self_paced_activities'->0) - 'id'::text)::text)
+```
+
+This is a source bug, not an Aurora data/state mismatch. It must be fixed in the tracked Platform
+source before a new executor is considered. The reviewed rollback companion previously displayed
+one analogous JSON-object key-removal expression; all three packet artifacts must now be swept so
+the correction is complete and mechanically bounded.
+
+**Machine / terminal:** Founder Mac, existing clean `academy-platform` terminal.
+
+```zsh
+git grep -n -C 2 -F -- "- 'id'" -- \
+  supabase/migrations/20261116000000_harden_fde_activity_evidence.sql \
+  supabase/rollbacks/20261116000000_harden_fde_activity_evidence.sql \
+  supabase/tests/20261116000000_harden_fde_activity_evidence.sql
+printf '%s\n' 'P2_REMEDIATION_R16_ALL_ARTIFACT_KEY_REMOVAL_SWEEP_CAPTURED'
+```
+
+**Purpose:** enumerate only tracked key-removal expressions in the forward migration, rollback,
+and test artifacts. **Expected:** source-only contexts. **Stop:** do not edit anything yet. If any
+additional unparenthesized activity-object key-removal expression appears, it must join the same
+reviewed correction; if none appears outside the two forward lines and known rollback expression,
+return the capture so the exact one-file/companion patch and validation can be prepared. No
+database connection, source mutation, executor rerun, or production action is authorized in R1.6.
+
 ## 5. Current disposition
 
 ```text
 P2_SOURCE_CONTRACT: PASS
 P2_LIVE_HARDENING: NOT APPLIED — R3 ROLLBACK PROVEN; NO PARTIAL TARGET ARTIFACT EXISTS
-P2_REMEDIATION: R3 SOURCE-COMPATIBILITY STOP / R1.5 EXACT FAILING-EXPRESSION SOURCE DISCOVERY ACTIVE
+P2_REMEDIATION: SOURCE PRECEDENCE DEFECT CONFIRMED / R1.6 COMPLETE-ARTIFACT SOURCE SWEEP ACTIVE
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
@@ -452,3 +490,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.3 ledger metadata confirms version/name-only records. The atomic single-target executor was unit-validated against a fixture migration; it is ready for the one Founder terminal mutation command. |
 | v1.0 | 2026-11-13 | The single R3 attempt stopped inside its explicit transaction at source line 150 (`invalid input syntax for type integer: "id"`), before `COMMIT`/pass. No retry is permitted. R1.4 performs only the targeted read-only artifact check and source-context capture before a separately reviewed source correction. |
 | v1.0 | 2026-11-13 | R1.4 proved rollback: target ledger remains `0`; `activity_id`, the zero-argument enforcement function, and enforcement trigger remain absent. The supplied source window did not contain the parse-sensitive expression, so R1.5 is limited to exact tracked-expression discovery; no patch is inferred. |
+| v1.0 | 2026-11-13 | R1.5 identified both failing forward `md5` expressions (lines 131/400): unparenthesized JSON key removal causes PostgreSQL's integer-cast error. The explicit JSONB-minus-text correction is defined; R1.6 sweeps forward/rollback/test artifacts before any source change. |
