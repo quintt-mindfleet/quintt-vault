@@ -139,21 +139,43 @@ contain a named-SME receipt. The separate governance intake now records the Foun
 ratification selection, but still lacks the named-SME approval and the selected P5 policy reference.
 
 **P5 finding:** substantive capstone, rubric, viva, assessor, and mastery-to-summative materials are
-already present. The existing FDE set does not itself establish the required ratification or all
-certificate-policy elements. It cannot authorize a learner claim, certificate issuance, implementation,
-or P5 `PASS`.
+already present. The existing FDE set does not itself establish all certificate-policy elements. It
+cannot authorize a learner claim, certificate issuance, implementation, or P5 `PASS`.
 
-## 5. Authoritative disposition — partial Founder record, no re-authoring
+### 4.3 Existing governing-policy candidate follow-up
+
+The FDE Blueprint explicitly adopts ADR P-005 in §4.1 and references the Assessment Engine. A
+follow-up read-only Vault filename/content audit located the two existing accepted governance documents
+below. They are an identified candidate for the Founder-selected "reference an existing governing
+policy" route; the selection is **not** presumed to name this bundle until confirmed.
+
+```text
+P5_GOVERNING_POLICY_CANDIDATE_ID=ADR-P-005+SPEC-AE-001
+P5_GOVERNING_POLICY_CANDIDATE_BUNDLE_SHA256=c7582d82404d155403279b4682f1249bd828a4877670e61b18f4630c59de5c08
+```
+
+| Candidate document | Status | SHA-256 | Bounded finding |
+|---|---|---|---|
+| `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md` (`ADR-P-005`) | `Accepted` | `fe9d6f90931a1c6b4a0a10c87a927446d5db5955f183781e9156254b664f1d5c` | Defines the capstone/viva credentialing model and calls for a malpractice/grievance mechanism; it does not state an appeal, revocation, correction, or exact FDE learner-claim policy. |
+| `03_Verticals/03_MindFleet-Academy-Platform/02_Specs/Academy-Platform-Assessment-Engine-v1.0.md` (`SPEC-AE-001`) | `Accepted` | `b75266b2a6324c287497afafe4d19b9c2cd2e1dd07c44d4b48752c94dd77224f` | Defines formative/mastery and capstone/viva certificate triggers plus corrected-certificate reissue by superseding the old append-only row; it does not state a revocation or appeal policy, or an exact FDE learner-facing credential claim. |
+
+This candidate supports assessment/certificate-mechanism context and correction handling only. It does
+not by itself satisfy every P5 policy element. Confirmation of its identifier/digest therefore cannot
+make P5 `PASS` without an explicit disposition for its documented policy gaps.
+
+## 5. Authoritative disposition — content ratified; P5 policy reference outstanding
 
 The 2026-11-13 governance capture records the Founder's selection to ratify the exact manifest in §2
 and to accept the existing P4 coverage-row form and documented F3/F4 density variance. It also records
 the decision to reference an existing P5 governing policy rather than defer those policy elements.
 
-The Founder then selected the Founder as the named SME. The capture does not state the Founder-SME's
-domain expertise, a dated explicit approval of this manifest, or a separate approval sentence; it
-also does not identify the selected P5 governing-policy identifier or immutable digest. Those two
-references remain required. No SME expertise, approval statement, or policy is inferred from the
-selections.
+The Founder also selected the Founder as the named SME. The governance intake now records the
+Founder-SME ratification against the exact manifest using the stated provenance: FDE programme
+assessment, capstone, and apparatus content created and personally verified by the Founder. This is
+an approval record for the existing Vault content package only.
+
+The selected P5 governing-policy identifier/digest remains unconfirmed. The candidate in §4.3 is a
+bounded audit finding, not an inferred policy selection.
 
 A completed ratification receipt is not permission for Arena to alter content or implement a learner
 flow. It may only record the receipt and reassess remaining non-content controls under separate
@@ -165,7 +187,7 @@ authorization. P4/P5 remain blocked without any content rewrite.
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P4_EXISTING_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
 P4_FDE_EXISTING_ASSESSMENT_CONTENT: PRESENT — 5 DRAFT BANKS / 36 COVERAGE ROWS
-FOUNDER_AS_NAMED_SME_SELECTION: RECORDED — EXPERTISE/DATE/EXPLICIT APPROVAL NOT YET RECORDED
+FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE ONLY
 P4: BLOCKED — NOT PASS
 
 P5_FDE_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT

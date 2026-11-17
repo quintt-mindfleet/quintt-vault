@@ -67,12 +67,16 @@ The Founder selected all of the following against the exact digest in §1:
    the documented 252-MCQ/84-SA variance as the current package.
 3. **Reference an existing P5 governing policy.** This route was selected instead of a deferral.
 
-The Founder then selected **Founder is also the named SME**. The Founder identity is already recorded
-as Anand Ganesan (Founder & MD), but the capture did not state the Founder-SME's domain expertise,
-dated explicit approval, or a separate approval sentence for the manifest. It also did not identify
-the selected P5 policy or give its immutable digest. Those two concrete references remain
-outstanding. No SME expertise, approval statement, policy, or policy content is inferred from the
-selections.
+The Founder then selected **Founder is also the named SME**. The Founder identity is Anand Ganesan
+(Founder & MD). The record below faithfully renders the selections and the stated content provenance:
+
+```text
+FOUNDER_AS_NAMED_SME_RATIFICATION=Anand Ganesan (Founder & MD); domain: FDE programme assessment, capstone, and apparatus content created and personally verified by the Founder; date: 2026-11-13; explicit approval: ratifies manifest f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
+```
+
+This completes the Founder/named-SME disposition for the existing Vault content package only. It
+does not change the underlying `draft` documents, resolve the P5 policy gap, or authorize a learner
+claim or implementation. The P5 policy identifier/digest remains the sole incomplete receipt field.
 
 The ratification must cover these existing-source findings without inventing replacement content:
 
@@ -92,15 +96,14 @@ The ratification must cover these existing-source findings without inventing rep
 
 ## 4. Remaining return format
 
-The Founder manifest/P4 selections and the Founder-as-named-SME selection above have been recorded.
-Return only the two outstanding references below; do not recreate or attach the existing content.
+The Founder manifest/P4 selections and the Founder-as-named-SME ratification above have been
+recorded. No content needs to be recreated or attached. The remaining item is to confirm the exact
+P5 governing-policy reference after the candidate policy audit in
+`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`.
 
 ```text
-FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
-FOUNDER_AS_NAMED_SME_RATIFICATION=<Founder-SME domain expertise, date, and explicit approval statement for this digest>
-
-P5_CERTIFICATE_POLICY_ID=<existing governing-policy identifier/path>
-P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy>
+P5_CERTIFICATE_POLICY_ID=<existing governing-policy identifier/path or approved bundle ID>
+P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy or approved bundle>
 ```
 
 ## 5. Current disposition
@@ -108,8 +111,8 @@ P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy>
 ```text
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P4_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
-FOUNDER_AS_NAMED_SME_SELECTION: RECORDED — EXPERTISE/DATE/EXPLICIT APPROVAL NOT YET RECORDED
-P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
+FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE ONLY
+P5_POLICY_REFERENCE_SELECTION: RECORDED — EXACT IDENTIFIER/DIGEST AWAITING CONFIRMATION
 P4: BLOCKED — NOT PASS
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5

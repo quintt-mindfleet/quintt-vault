@@ -61,9 +61,9 @@ named Founder/named-SME ratification receipt.
 
 | Requirement | Current outcome | Owner / safe resolution |
 |---|---|---|
-| Existing FDE assessment content, keys, and 36-row coverage | Present in audited Vault apparatus; Founder selected manifest ratification; all banks remain `draft` | Record named-SME identity/role/date/explicit approval; Arena must not recreate content |
-| Per-chapter coverage form | Present, with 15 aggregate-count rows and 21 unit-local-range rows; Founder selected acceptance | Named SME confirms that same existing form; do not infer a new mapping |
-| Blueprint-density variance | Existing banks total 252 MCQ / 84 SA versus Blueprint target 216 / 72; Founder selected acceptance | Named SME confirms the documented F3/F4 retained variance; do not edit content without authority |
+| Existing FDE assessment content, keys, and 36-row coverage | Present in audited Vault apparatus; Founder/named-SME ratification recorded for the existing content package; all banks remain `draft` | No re-authoring; later implementation/runtime proof requires separate authorization |
+| Per-chapter coverage form | Present, with 15 aggregate-count rows and 21 unit-local-range rows; Founder/named-SME acceptance recorded | Do not infer a new mapping; later implementation must use only the ratified form or separately approved reference |
+| Blueprint-density variance | Existing banks total 252 MCQ / 84 SA versus Blueprint target 216 / 72; Founder/named-SME acceptance recorded | Do not edit content without separate authority |
 | Answer-key/learner-data response boundary | Vault documents declare `internal-exclude`; runtime enforcement remains unproven | Future separately authorized source/runtime contract review only |
 | Applied schema/grants/ledger/live coverage | Unknown | Separately authorized production read-only audit only |
 | Minimum FDE assessment launch boundary | Not established | Ratification plus later separately authorized implementation evidence; current P4 rule remains every canonical chapter covered |
@@ -90,11 +90,11 @@ The separated two-file lesson-universe source control passed its guarded Founder
 assessment approval, a learner-facing assessment flow, runtime enforcement, or P4 completion.
 
 No further Platform source action is authorized by this inventory or the Vault-apparatus audit. The
-Founder manifest/P4 disposition and Founder-as-named-SME selection are recorded in
-`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`; the only remaining content-governance
-field is the Founder-SME's domain expertise, date, and explicit approval statement. The content
-already exists and must not be re-authored or re-supplied. P4 remains blocked pending that field and
-later separately authorized non-content evidence.
+Founder/named-SME P4 disposition is recorded in
+`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]` for the existing Vault content package. The
+content already exists and must not be re-authored or re-supplied. P4 remains blocked pending later
+separately authorized non-content implementation/runtime evidence; the ratification does not
+authorize that work.
 
 This work used no database, service, migration, environment, external connection, cloud action, CI
 action, or runtime test.

@@ -62,9 +62,9 @@ attached, or supplied again.
 The audit also records that all four documents are `draft`, and the audited FDE set does not itself
 state certificate issuance authority, revocation/correction, appeal, or an exact final learner-facing
 credential claim. The Founder selected manifest ratification and the route to reference an existing
-governing policy. The Founder also selected the Founder as named SME. The remaining receipt fields are the
-Founder-SME's domain expertise/date/explicit approval and the policy identifier/digest, as defined
-in `[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`; this is not content authoring or a
+governing policy. The Founder/named-SME ratification is recorded for the existing Vault content package. The remaining
+receipt field is the P5 policy identifier/digest, after the candidate-policy audit recorded in
+`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`; this is not content authoring or a
 source change.
 
 No P5 source implementation, test, OpenCode action, API/frontend change, migration, CI, deployment,
@@ -75,8 +75,8 @@ authorized by this inventory or audit.
 P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS
 FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
 P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT
-FOUNDER_AS_NAMED_SME_SELECTION: RECORDED — EXPERTISE/DATE/EXPLICIT APPROVAL NOT YET RECORDED
-P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
+FOUNDER_AS_NAMED_SME_RATIFICATION: RECORDED — EXISTING VAULT CONTENT PACKAGE ONLY
+P5_POLICY_REFERENCE_SELECTION: RECORDED — EXACT IDENTIFIER/DIGEST AWAITING CONFIRMATION
 P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
