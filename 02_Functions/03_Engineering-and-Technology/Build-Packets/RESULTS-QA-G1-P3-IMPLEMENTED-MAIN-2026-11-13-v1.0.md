@@ -1,0 +1,113 @@
+---
+title: "QA G1/P3 Analytics Source Contract Implemented-Main Result"
+type: result
+status: implemented_main
+version: v1.0
+date: 2026-11-13
+owner: Anand Ganesan (Founder & MD)
+implementation_actor: Arena 2
+repository: quintt-ai/academy-platform
+lane: "ARENA 2 | PLATFORM | G1/P3 | SOURCE-ONLY ANALYTICS READ-MODEL CONTRACT"
+platform_pr: "https://github.com/quintt-ai/academy-platform/pull/21"
+platform_merge: "d94db1163126ba3264be053defe405b1e4b72519 (user-reported merge; later observed as local origin/main reference during P4 source inventory)"
+classification: Hybrid IP
+access: full-read-all-team
+related:
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+  - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
+  - "[[BUILD-QA-G1-P3-E1-PR-CI-SOURCE-ONLY-TEST-ISOLATION-v1.0]]"
+---
+
+# QA G1/P3 Analytics Source Contract Implemented-Main Result
+
+## Disposition
+
+```text
+G1/P3: IMPLEMENTED_MAIN — NOT P3 PASS; NOT G1 PASS; NO PRODUCTION ACTION
+```
+
+Founder reported that Academy Platform [PR #21](https://github.com/quintt-ai/academy-platform/pull/21)
+merged into `main` at short merge SHA `d94db11`. GitHub reported one successful check and no
+merge conflict. A later read-only P4 source inventory recorded local `origin/main` at the matching
+full SHA `d94db1163126ba3264be053defe405b1e4b72519`; that task did not independently verify remote
+freshness. This result records both evidence boundaries without making a live-environment claim.
+
+This establishes the governing active state `IMPLEMENTED_MAIN`: Arena 2's bounded source-only
+implementation is on the Platform mainline. It is not production evidence, a live-Aurora schema
+claim, P3 `PASS`, or Gate 1 `PASS`.
+
+## Merged source-only scope
+
+The merged PR contains only the reported Platform source-only analytics contract and PR-CI
+isolation scope:
+
+- `.github/workflows/ci.yml`;
+- `contracts/analytics/README.md`;
+- `contracts/analytics/read-models.mjs`; and
+- `contracts/analytics/read-models.test.mjs`.
+
+The contract creates tenant-scoped aggregate query definitions over established Platform source
+relations. It excludes learner answer bodies, learner code, answer keys, tokens, credentials, raw
+email, and direct learner identity fields. The query binder requires a tenant already authorized
+by its caller; it does not implement authentication or authorization.
+
+## Source-only CI evidence
+
+The reported automatic check passed. The PR-specific path used only the Founder A3-authorized
+GitHub Actions checkout and:
+
+```bash
+env -i PATH="$PATH" node --test contracts/analytics/read-models.test.mjs
+```
+
+Arena 2 reported:
+
+- `permissions: contents: read` only;
+- `actions/checkout@v4` with `persist-credentials: false`;
+- no GitHub Secrets, `environment`, OIDC/`id-token`, or token-expression reference;
+- 4 of 4 isolated static/unit tests passed; and
+- `git diff --check` passed.
+
+No database, migration, AWS, RDS, secret, deployment, manual workflow, or production operation
+was performed. No GitHub checkout credential was inspected, printed, exported, persisted, or
+passed to application/test code.
+
+## P3 coverage and remaining gaps
+
+The merged contract provides source-only aggregate definitions for the source relations available
+to Platform for completion/progress, enrolment, entitlement, current commerce status, assessment,
+operations, and audit data.
+
+The following required P3 categories remain explicitly unresolved:
+
+1. **Tutor usage/failure:** Platform source establishes no Tutor-attributed usage/failure event.
+   Generic sessions and system errors do not establish Tutor attribution.
+2. **Commerce transition history:** Platform source establishes no tenant-scoped payment
+   transition-history event. Current payment status is not a transition history.
+
+These gaps were documented in the PR rather than being inferred from generic logs or current-state
+rows. A later Founder-approved source-contract decision must assign an authoritative source and
+owner before P3 can be marked `PASS`. It may not be solved by inventing a source, exposing raw
+learner data, or weakening tenant isolation.
+
+## Unchanged gates and production posture
+
+- P2's safe read-only live-Aurora catalog/migration-ledger audit remains required before any
+  production migration, deployment, or live-compatibility acceptance.
+- P4 (FDE assessment bank) and P5 (FDE capstone/certificate readiness) remain `NOT_STARTED`.
+- Gate 1 remains `BLOCKED` for production exit.
+- No API, Tutor, infrastructure, frontend, identity, voice-delivery, or production runtime work
+  is authorized by this result.
+
+## Next decision
+
+Do not deploy or begin a database migration. The next Platform decision is whether to authorize a
+bounded, source-only P3 gap-disposition task that maps the two unresolved categories to an
+approved future source/owner, or records their approved launch-boundary exclusion. That decision
+must precede a claim that P3 is complete.
+
+## Rollback posture
+
+No production rollback applies. If a source defect is found, use a normal reviewed Git revert in
+`academy-platform`; do not perform any RDS or runtime action.

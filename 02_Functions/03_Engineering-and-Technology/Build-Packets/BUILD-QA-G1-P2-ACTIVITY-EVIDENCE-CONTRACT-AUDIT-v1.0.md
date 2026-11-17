@@ -7,8 +7,8 @@ date: 2026-11-13
 gate: G1
 work_item: P2
 repository: academy-platform
-source_baseline: d2dec2a
-execution_owner: Arena 2
+source_baseline: d94db1163126ba3264be053defe405b1e4b72519
+execution_owner: Founder local terminal (read-only source preflight)
 review_owner: Arena 1
 production_authority: Founder local terminal only
 classification: internal
@@ -39,7 +39,7 @@ lesson. Historical evidence says that `activity_submissions` was introduced to p
 activity submission, but that record predates the current source baseline and cannot be treated as
 proof of the present contract.
 
-This packet establishes, from `academy-platform` GitHub `main` at `d2dec2a`:
+This packet establishes, from `academy-platform` GitHub `main` at `d94db1163126ba3264be053defe405b1e4b72519`:
 
 1. whether the source migration/schema for `activity_submissions` is present and unambiguous;
 2. whether its identity, tenancy, atomic-submit, RLS, and data-only boundaries support P2;
@@ -63,7 +63,7 @@ This packet establishes, from `academy-platform` GitHub `main` at `d2dec2a`:
 
 ### In scope
 
-- Read-only inspection of the clean `academy-platform` source tree at `d2dec2a`.
+- Read-only inspection of the clean `academy-platform` source tree at `d94db1163126ba3264be053defe405b1e4b72519`.
 - Static review of migrations, schema functions/triggers/policies, and code references to
   `activity_submissions`, `activity_key`, and `self_paced_activities`.
 - Read-only search for server-side learner-code execution or runner components.
@@ -78,26 +78,32 @@ This packet establishes, from `academy-platform` GitHub `main` at `d2dec2a`:
 - Altering FDE source content, `sandbox_required`, activities, answer keys, learner submissions,
   progress, or identity data.
 
-## 4. Arena 2 preflight — must all pass before inspection
+## 4. Founder local-terminal preflight — must pass before inspection
 
-Run from the `academy-platform` checkout only. Do not switch to, create, or push any branch.
+Run from the `academy-platform` checkout only. Do not switch to, create, or push any branch. This
+read-only source preflight consumes no OpenCode capacity and makes no production connection.
 
 ```bash
-set -euo pipefail
+# Terminal-safe: reports PASS or STOP without exiting the interactive shell.
+EXPECTED_SHORT='d94db11'
+HEAD="$(git rev-parse HEAD 2>/dev/null || true)"
+EXPECTED="$(git rev-parse "${EXPECTED_SHORT}^{commit}" 2>/dev/null || true)"
+REMOTE_MAIN="$(git ls-remote --exit-code origin 'refs/heads/main' 2>/dev/null | awk 'NR == 1 { print $1 }')"
+WORKTREE="$(git status --porcelain)"
+BRANCH="$(git branch --show-current)"
 
-EXPECTED_SHORT='d2dec2a'
-test "$(git branch --show-current)" = 'main'
-test -z "$(git status --porcelain)"
-git fetch origin main --quiet
+printf 'HEAD=%s\nEXPECTED=%s\nREMOTE_MAIN=%s\nBRANCH=%s\n' \
+  "${HEAD:-UNAVAILABLE}" "${EXPECTED:-UNAVAILABLE}" \
+  "${REMOTE_MAIN:-UNAVAILABLE}" "${BRANCH:-UNAVAILABLE}"
 
-HEAD="$(git rev-parse HEAD)"
-EXPECTED="$(git rev-parse "${EXPECTED_SHORT}^{commit}")"
-REMOTE_MAIN="$(git rev-parse origin/main)"
+if [[ "$BRANCH" = 'main' && -z "$WORKTREE" && \
+      "$HEAD" = "$EXPECTED" && "$REMOTE_MAIN" = "$EXPECTED" ]]; then
+  printf 'QA_G1_P2_PREFLIGHT_PASS\n'
+else
+  printf 'QA_G1_P2_PREFLIGHT_STOP: baseline, branch, working tree, or remote-main mismatch\n'
+fi
 
-printf 'HEAD=%s\nEXPECTED=%s\nORIGIN_MAIN=%s\n' "$HEAD" "$EXPECTED" "$REMOTE_MAIN"
-test "$HEAD" = "$EXPECTED"
-test "$REMOTE_MAIN" = "$EXPECTED"
-printf 'QA_G1_P2_PREFLIGHT_PASS\n'
+true
 ```
 
 **Stop and report, with no further command, if any preflight check fails.** A newer source
@@ -109,16 +115,19 @@ Arena 1 must amend the source baseline first.
 ### A. Locate the authoritative migration history
 
 ```bash
-set -euo pipefail
-
+# Terminal-safe, macOS-compatible source inspection. No database connection or source edit.
 printf '%s\n' '--- migration files that mention activity submissions ---'
-rg -l --glob '*.sql' 'activity_submissions' supabase/migrations | sort
+rg -l --glob '*.sql' 'activity_submissions' supabase/migrations | sort || \
+  printf '%s\n' 'NO_ACTIVITY_SUBMISSIONS_MIGRATION_HIT'
 
 printf '%s\n' '--- every migration reference with line numbers ---'
-rg -n --glob '*.sql' 'activity_submissions|activity_key|self_paced_activities' supabase/migrations
+rg -n --glob '*.sql' 'activity_submissions|activity_key|self_paced_activities' supabase/migrations || \
+  printf '%s\n' 'NO_ACTIVITY_CONTRACT_REFERENCE_HIT'
 
 printf '%s\n' '--- migration chain tail ---'
-find supabase/migrations -maxdepth 1 -type f -name '*.sql' -printf '%f\n' | sort | tail -20
+find supabase/migrations -maxdepth 1 -type f -name '*.sql' -exec basename {} \; | sort | tail -20
+
+true
 ```
 
 Record every matching migration filename and SHA-256. Do not assume that historical migration
@@ -143,15 +152,18 @@ schema text, but do not print environment files, URLs, tokens, or credentials.
 ### C. Locate application-facing source references without changing them
 
 ```bash
-set -euo pipefail
-
+# Terminal-safe source inspection. No source edit, dependency install, or runtime execution.
 printf '%s\n' '--- platform references ---'
 rg -n --glob '!node_modules/**' --glob '!dist/**' \
-  'activity_submissions|activitySubmission|activity_key|self_paced_activities' .
+  'activity_submissions|activitySubmission|activity_key|self_paced_activities' . || \
+  printf '%s\n' 'NO_PLATFORM_ACTIVITY_REFERENCE_HIT'
 
 printf '%s\n' '--- execution/runner deny-list search ---'
 rg -n -i --glob '!node_modules/**' --glob '!dist/**' \
-  'judge0|code[ _-]?runner|container[ _-]?runner|server[ _-]?side.*execut|execute.*learner.*code|docker.*run|child_process|spawn\(|exec\(' . || true
+  'judge0|code[ _-]?runner|container[ _-]?runner|server[ _-]?side.*execut|execute.*learner.*code|docker.*run|child_process|spawn\(|exec\(' . || \
+  printf '%s\n' 'NO_RUNNER_DENYLIST_HIT'
+
+true
 ```
 
 Classify each hit as one of: migration/schema, test-only, documentation/comment, unrelated
@@ -188,7 +200,7 @@ Stop immediately and return the evidence gathered so far if any of these occurs:
 
 Do not fix, delete, migrate, commit, or “test by applying” after a stop.
 
-## 7. Required Arena 2 return
+## 7. Required Founder-terminal return
 
 Return one secret-free report with this exact structure:
 
@@ -239,11 +251,12 @@ changes_made: none
 
 ## 9. Acceptance of this packet
 
-This packet passes when Arena 2 returns the required report from the exact baseline with
-`changes_made: none`. It intentionally does not pass G1/P2.
+This packet passes when the Founder local terminal returns the required report from the exact
+baseline with `changes_made: none`. It intentionally does not pass G1/P2.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-13 | Initial bounded, read-only Platform-source preflight for G1/P2. Separates discovery from implementation; prevents server-execution drift; requires proof of evidence bounds and durable activity identity before a P2 pass or change packet. |
+| v1.1 | 2026-11-13 | Rebased the source contract to confirmed Academy Platform GitHub `main` `d94db1163126ba3264be053defe405b1e4b72519` (includes Platform PR #21). Moves this non-implementation preflight to the Founder local terminal, replaces stale `origin/main` checking with a direct remote-main lookup, and makes every supplied command terminal-safe/macOS-compatible. No production connection, source change, or P2 disposition is authorized. |
