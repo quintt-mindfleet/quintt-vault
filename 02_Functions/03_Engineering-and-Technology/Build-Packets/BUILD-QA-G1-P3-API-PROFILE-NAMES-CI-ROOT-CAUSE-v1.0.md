@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — API profile-names CI root-cause"
 type: build-packet
-status: profile-context-captured-validation-dependency-discovery-active
+status: validation-context-captured-schema-enrollment-type-discovery-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -161,6 +161,53 @@ fi
 **Stop:** on the stop marker. Do not run a test, inspect `.env`/configuration, access a database,
 read CI logs, or widen into a different route/test/dependency before Arena classifies this context.
 
+### S3 outcome and S4 — schema/enrollment/type dependency context (authorized, no mutation)
+
+S3 returned `P3_API_PROFILE_NAMES_VALIDATION_CONTEXT_CAPTURED` and establishes a direct
+source-level failure candidate: `validateBody` consumes `c.req.json()` and stores only parsed data in
+`validatedBody`, while `PUT /v1/profile` subsequently consumes `c.req.json()` again to obtain raw
+field-presence semantics. The route has no displayed body-read recovery path; this double-read is
+consistent with the observed profile-route `500` outcomes, but no runtime causation claim is made.
+
+The route's `PROFILE_NAME_REQUIRED` response is displayed and aligns with the profile-write test's
+expected reason. To determine the remaining profile-name/error-code paths and a type-safe minimal
+repair, direct source context is still required for:
+
+- the actual `profileSchema` definition behind `studentProfileSchema`;
+- the `AppEnv` variables/type boundary that currently defines `validatedBody`; and
+- the name-gate branch in `EnrollmentRepository.createEnrollment`, which the displayed test calls
+  with its fake client.
+
+S4 reads only those direct tracked source contexts. It does not run Node/npm/tests, import source,
+read environment/configuration values, access a log, or mutate source.
+
+**Machine / terminal:** Founder Mac, same clean Academy API source terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-api'
+
+if [ "$(git rev-parse HEAD 2>/dev/null)" = 'b938bae2046a8bd3c763aee0d1d5ac1d90ac07f0' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 10 -E 'profileSchema|studentProfileSchema|first_name|last_name|PROFILE_NAME_REQUIRED|PROFILE_REQUIRED|createEnrollment|REQUIRE_PROFILE_NAMES|validatedBody|Variables' -- \
+    src/types/contracts.ts \
+    src/types/env.ts \
+    src/repositories/EnrollmentRepository.ts \
+    src/middlewares/validate.ts \
+    src/routes/profile.ts 2>/dev/null | sed -n '1,760p'
+
+  printf '%s\n' 'P3_API_PROFILE_NAMES_SCHEMA_ENROLLMENT_TYPE_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_API_PROFILE_NAMES_SCHEMA_ENROLLMENT_TYPE_CONTEXT_STOP'
+fi
+```
+
+**Expected:** schema, AppEnv variable, validation, enrollment name-gate, and route contexts followed
+by `P3_API_PROFILE_NAMES_SCHEMA_ENROLLMENT_TYPE_CONTEXT_CAPTURED`.
+
+**Stop:** on the stop marker. Do not run a test, inspect `.env` or a configuration value, read CI
+logs, access a database/cloud service, or edit source. Return only the displayed source context for
+Arena classification.
+
 ## 4. Required later proof, not yet authorized
 
 A future bounded repair must prove using a safe isolated static/unit command—not the global CI suite—that:
@@ -174,7 +221,7 @@ A future bounded repair must prove using a safe isolated static/unit command—n
 ## 5. Current disposition
 
 ```text
-P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: PROFILE CONTEXT CAPTURED / VALIDATION-DEPENDENCY DISCOVERY ACTIVE
+P3_API_PROFILE_NAMES_CI_ROOT_CAUSE: VALIDATION CONTEXT CAPTURED / SCHEMA-ENROLLMENT-TYPE DISCOVERY ACTIVE
 P3_API_SOURCE_CHANGE: PR #20 UNSTABLE — NO MERGE
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CLEAN — NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
@@ -188,3 +235,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Founder-directed bounded, source-only discovery after P3 API PR CI reported unannotated profile-name failures. No test, log, configuration, cloud, database, migration, deployment, or source edit is authorized in S1. |
 | v1.0 | 2026-11-13 | S1 captured the expected profile-name candidate filenames at P3 API head `b938bae`. S2 restricts reading to the named profile test, route, repository, utility, and route-mount source contexts; it does not inspect `src/config/env.ts`, execute a test, or mutate source. |
 | v1.0 | 2026-11-13 | S2 captured the profile context and rejects `tests/profile-names.test.ts` as DB/app/env-dependent. It found the direct validation/schema dependency boundary—`validateBody(studentProfileSchema.partial())` plus raw body read—and authorizes only S3 source context for those dependencies. |
+| v1.0 | 2026-11-13 | S3 confirmed the direct double-read source candidate (`validateBody` JSON parse followed by profile route raw JSON parse) and displayed the profile-write `PROFILE_NAME_REQUIRED` response. S4 is limited to the direct profile schema, AppEnv variable type, and EnrollmentRepository name-gate contexts; no repair is yet authorized. |
