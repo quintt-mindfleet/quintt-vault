@@ -67,14 +67,15 @@ An old/current password is not needed for an Aurora master-password reset. The F
 the AWS RDS Console directly and reported that `academy-prod` was successfully modified. This means
 the console accepted a modification request; it does not by itself prove the new password is active.
 
-No `psql` candidate entry or API/Tutor convergence may occur until the console reports the cluster
-as `Available` again. At that point, the next required evidence is one private no-row `psql` login
-proof using the Founder-held candidate. No old password is needed, retrieved, or exposed.
+The Founder then confirmed in the AWS RDS Console that both the `academy-prod` cluster and writer
+instance report `Available`. The next required evidence is one private no-row `psql` login proof
+using the Founder-held candidate. No old password is needed, retrieved, or exposed. API/Tutor
+convergence remains prohibited until that proof passes.
 
 ## 4. Gate disposition
 
 ```text
-AURORA_CLUSTER_LIFECYCLE: CONSOLE MODIFICATION SUBMITTED; pending available status
+AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: CONSOLE SUBMITTED; pending private candidate-login proof
 API_TUTOR_CONVERGENCE: PROHIBITED / NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
