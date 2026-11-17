@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-ci-test-step-failed-annotation-diagnostic-pending
+status: source-change-api-ci-annotation-baseline-comparison-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -330,6 +330,26 @@ still not inferred from its name or conclusion. The next permitted action is a r
 check-annotation query for that check run; do not retrieve raw logs, rerun a workflow, inspect
 configuration/secrets, or modify source until the annotation result is classified.
 
+### S6 outcome — API test annotations captured; baseline comparison pending
+
+The check-annotation query returned no P3 static-source assertion failure. Its displayed failures
+are in the existing broad integration/coupon suite:
+
+- `tests/integration.test.ts` Profile/API-auth expectations received HTTP `500` where `200` or `404`
+  was expected; and
+- `tests/coupons.test.ts` settlement expected a duplicate/cap error but received PostgreSQL `42703`
+  because column `granted_by` was absent, with the trace reaching the pre-existing enrollment update
+  in `PaymentRepository.verifyPayment`.
+
+The annotation query also returned an unrelated GitHub Actions Node 20 deprecation warning. No raw
+log, database, migration, environment, configuration, secret, service, or test rerun was accessed.
+
+These annotations establish that the failed CI step is a broad DB-backed integration/coupon path,
+not a displayed P3 static test assertion. They do **not** by themselves establish whether the
+failure predates API commit `b938bae` or was introduced by its source change. The next permitted
+action is a read-only status listing for `CI` runs on fixed baseline API commit
+`6c84d444211e07495154bc76d26aa6f3c3f73d41`; no source change or merge is authorized.
+
 ## 4. Acceptance and stop conditions
 
 A future source implementation must prove by static/unit tests only:
@@ -351,8 +371,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 TEST STEP #12 FAILURE STOP — ANNOTATION DIAGNOSTIC PENDING
-P3_SOURCE_CHANGE: API TEST-STEP FAILURE STOP / PLATFORM CI PASS / NO MERGE
+P3_API_SOURCE_CHANGE: PR #20 BROAD INTEGRATION/COUPON CI FAILURE STOP — BASELINE COMPARISON PENDING
+P3_SOURCE_CHANGE: API CI FAILURE STOP / PLATFORM CI PASS / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -369,3 +389,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | The reviewed changes were committed on dedicated non-main source branches and source PRs opened: Academy API `b938bae` / PR #20 and Academy Platform `683c096` / PR #22. Founder-visible PR checks and review remain required. |
 | v1.0 | 2026-11-13 | PR-state capture confirmed expected heads/base branches. Platform PR #22 CI passed and is `CLEAN`, pending review. API PR #20 CI failed (`build-and-test`, run `44096612227`) and is `UNSTABLE`; no cause is inferred. Source change stops pending read-only job/step metadata. |
 | v1.0 | 2026-11-13 | Read-only run metadata pinned the failed API head and isolated the stop to `build-and-test` → **Test** step #12. No raw log was retrieved and no cause is inferred; a narrow check-annotation query is next. |
+| v1.0 | 2026-11-13 | Check annotations show existing integration/profile HTTP 500 failures and coupon settlement's missing `granted_by` column (`42703`), not a displayed P3 static-test failure. They do not establish provenance; fixed-baseline CI status is required before any source response. |
