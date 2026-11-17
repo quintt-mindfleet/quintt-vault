@@ -74,6 +74,58 @@ or implemented by analogy.
    Identify the existing assessment tables/contracts, capstone/viva primitives, migrations, API
    ownership boundary, and isolated static-test style. This is a source read only; it must not use
    environment/configuration values, secrets, services, a database, cloud, or learner data.
+### 3.1 Preflight command — Founder local terminal
+
+**Machine / terminal:** Founder Mac, fresh non-production code terminal; not an AWS, RDS, `psql`,
+Docker, service, or secret/configuration terminal.
+
+**Checkout / directory:** clean dedicated Academy Platform worktree:
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform-p4-fde-manifest'
+```
+
+**Purpose:** prove the ready Platform worktree is a clean approved-main successor and return only
+source-path names for the existing P4/P5 primitives. It reads no configuration values or source lines;
+it does not edit a file, run Node/npm, test, migration, service, database, cloud, or network command.
+
+```zsh
+baseline='0845f4167b9251c6e6143f7141e2032becc5572d'
+branch="$(git branch --show-current 2>/dev/null)"
+status="$(git status --porcelain 2>/dev/null)"
+
+if [ "$branch" = 'main' ] \
+  && [ -z "$status" ] \
+  && git cat-file -e "${baseline}^{commit}" 2>/dev/null \
+  && git merge-base --is-ancestor "$baseline" HEAD 2>/dev/null; then
+  printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_BEGIN'
+  printf 'BASELINE=%s\n' "$(git rev-parse HEAD)"
+
+  git grep -l -E \
+    'assessment_items|assessment_item_keys|mastery_state_cached|capstone_submissions|viva_records|assessor_assignments|ai_use_disclosure|certificates' \
+    -- . 2>/dev/null | sort | sed -n '1,240p'
+
+  git ls-files -- contracts tests supabase/migrations src app | \
+    grep -E '(^|/)(assessment|capstone|viva|rubric|certificate|completion|migration|contract|test)' | \
+    sort | sed -n '1,240p'
+
+  printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED'
+else
+  printf '%s\n' 'P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP'
+fi
+
+unset baseline branch status
+```
+
+**Expected result:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_CAPTURED`, the exact clean current
+Platform commit, and path names only. The capture becomes the direct input to P4 implementation;
+there is no further standalone inventory/governance lane.
+
+**Stop condition:** `P4_P5_PLATFORM_IMPLEMENTATION_PREFLIGHT_STOP`, a non-`main` branch, dirty
+worktree, missing baseline, or unexpected output. Return only the marker/current SHA/path names
+already printed. Do not switch/reset/pull a branch, edit source, run tests, inspect configuration,
+or contact an external service.
+
 2. **P4 implementation first.** Make the smallest coherent source change that materialises the
    ratified FDE banks and validates FDE coverage/key isolation/progression contract. Keep content
    representation deterministic and reviewable.
