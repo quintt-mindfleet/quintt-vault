@@ -1,7 +1,7 @@
 ---
 title: "Proposal — P4 F1.1.1 Assessment Source-Anchor Amendment"
 type: amendment-proposal
-status: prepared-for-founder-named-sme-review-not-approved
+status: superseded-by-approved-source-only-amendment-result
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -11,6 +11,7 @@ review_owner: Anand Ganesan (Founder & MD; named SME for existing FDE content)
 classification: internal
 related:
   - "[[RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
   - "[[BUILD-QA-G1-P4-P5-PLATFORM-IMPLEMENTATION-v1.0]]"
   - "[[FDE-Programme-Blueprint-v1.0]]"
@@ -22,26 +23,22 @@ tags: [proposal, amendment, quintuple-academy, G1, P4, fde, assessment, source-a
 
 ## 1. Status and authority
 
-This is a **review proposal only**. The Founder selected “prepare a content-amendment proposal” after
-the deterministic P4 binding check identified two existing assessment items with no exact
-chapter-contained source quote. That selection authorizes preparation of this bounded proposal; it is
-**not** approval to alter any canon, learner pack, assessment-bank question, option, answer key,
-rationale, score, learning outcome, or learner claim.
+This document was prepared as a **review proposal** after the deterministic P4 binding check
+identified two existing assessment items with no exact chapter-contained source quote. The Founder,
+who is the named SME for the existing FDE content, subsequently approved both candidates. The
+source-only implementation and validation record is
+`[[RESULTS-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-2026-11-13-v1.0]]`.
 
-No source content has been changed. The existing ratified assessment package remains the source of
-truth at:
+This proposal remains the historical review target. It did not authorize and the approved amendment
+did not make any assessment-bank, answer-key, rationale, score, learning-outcome, or learner-claim
+change. The original audited assessment/capstone apparatus set remains identified by:
 
 ```text
 FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
 ```
 
-The two affected existing assessment IDs remain bound but `hold-not-approvable` in the current
-technical manifest:
-
-```text
-F1-U1-MCQ-02
-F1-U1-MCQ-05
-```
+The two original item IDs are no longer held: the approved learner-source anchors let the regenerated
+technical manifest verify 336 exact chapter-contained quotes. Their assessment content is unchanged.
 
 ## 2. Bounded problem statement
 
@@ -125,6 +122,9 @@ ASSESSMENT_BANK_CHANGE_AUTHORIZED=no
 SCORING_OR_POLICY_CHANGE_AUTHORIZED=no
 ```
 
+The completed receipt and its implementation evidence are recorded in
+`[[RESULTS-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-2026-11-13-v1.0]]`.
+
 ## 6. Conditional, post-approval implementation boundary
 
 Only after the receipt in §5 is complete may an approved implementation change the canonical chapter,
@@ -148,9 +148,9 @@ CI rerun, certificate action, or learner-facing claim is authorized by this prop
 ## 7. Current disposition
 
 ```text
-F1_1_1_SOURCE_ANCHOR_AMENDMENT: PREPARED FOR FOUNDER/NAMED-SME REVIEW — NOT APPROVED
-F1-U1-MCQ-02: HOLD-NOT-APPROVABLE
-F1-U1-MCQ-05: HOLD-NOT-APPROVABLE
-P4_PLATFORM_IMPLEMENTATION: SOURCE-ONLY GUARD MAY PROCEED / ASSESSMENT DELIVERY NOT PASS
+F1_1_1_SOURCE_ANCHOR_AMENDMENT: APPROVED / SOURCE-ONLY IMPLEMENTED
+F1-U1-MCQ-02: ELIGIBLE FOR PLATFORM INTEGRITY CHECK
+F1-U1-MCQ-05: ELIGIBLE FOR PLATFORM INTEGRITY CHECK
+P4_PLATFORM_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTATION PENDING / NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```

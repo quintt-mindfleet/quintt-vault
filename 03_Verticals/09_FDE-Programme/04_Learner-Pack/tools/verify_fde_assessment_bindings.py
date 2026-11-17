@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TOOL = Path(__file__).with_name("build_fde_assessment_bindings.py")
 MANIFEST = ROOT / "04_Learner-Pack" / "05_Assessment-Pack" / "fde-assessment-binding-manifest-v1.0.json"
-KNOWN_GAPS = {"F1-U1-MCQ-02", "F1-U1-MCQ-05"}
+KNOWN_GAPS: set[str] = set()
 ITEM_FIELDS_FORBIDDEN = {"stem", "options", "key", "rationale", "canonical_answer", "marking_note"}
 
 
@@ -119,10 +119,10 @@ def main() -> int:
 
     if gap_ids != KNOWN_GAPS:
         return stop(f"unexpected known quote gaps: {sorted(gap_ids)}")
-    if manifest.get("summary", {}).get("quote_complete_items") != 334:
-        return stop("quote-complete summary does not equal 334")
-    if manifest.get("summary", {}).get("quote_gap_items") != 2:
-        return stop("quote-gap summary does not equal 2")
+    if manifest.get("summary", {}).get("quote_complete_items") != 336:
+        return stop("quote-complete summary does not equal 336")
+    if manifest.get("summary", {}).get("quote_gap_items") != 0:
+        return stop("quote-gap summary does not equal 0")
 
     for chapter_id, density in by_chapter.items():
         expected_mcq, expected_sa = expected_density(chapter_id)
@@ -132,8 +132,8 @@ def main() -> int:
     print("FDE_ASSESSMENT_BINDING_MANIFEST_CURRENT_PASS")
     print("FDE_ASSESSMENT_BINDING_COVERAGE_PASS chapters=36 units=12 items=336 mcq=252 sa=84")
     print("FDE_ASSESSMENT_BINDING_KEY_ISOLATION_PASS manifest_assessment_content_fields=0")
-    print("FDE_ASSESSMENT_BINDING_QUOTE_INTEGRITY_PASS quote_complete=334 quote_gaps=2")
-    print("FDE_ASSESSMENT_BINDING_HOLD_PASS items=F1-U1-MCQ-02,F1-U1-MCQ-05")
+    print("FDE_ASSESSMENT_BINDING_QUOTE_INTEGRITY_PASS quote_complete=336 quote_gaps=0")
+    print("FDE_ASSESSMENT_BINDING_HOLD_CLEAR_PASS items=none")
     print("FDE_ASSESSMENT_BINDING_STATIC_VALIDATION_PASS")
     return 0
 

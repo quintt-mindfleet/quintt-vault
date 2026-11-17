@@ -42,14 +42,14 @@ RATIFIED_BANK_SHA256 = {
     "F5-Mastery-Bank-v1.0.md": "fecf092743d00a20f0ebeed962702bbe5c4e55263315a024b5d5082536aebf94",
 }
 RATIFIED_APPARATUS_MANIFEST_SHA256 = "f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56"
-# These two gaps were already established by the existing, source-isolated
-# F1.1.1 ingest tool. Do not manufacture a tangential quote to mask a missing
-# source anchor; the Platform loader must hold these rows until their ratified
-# chapter-contained anchors exist.
-KNOWN_SOURCE_QUOTE_GAPS = {
-    "F1-U1-MCQ-02",
-    "F1-U1-MCQ-05",
+# Founder/named-SME-approved F1.1.1 amendment anchors. Pin these exact source
+# passages so the two formerly held records are never associated with a merely
+# tangential quote by the general deterministic selector.
+SOURCE_QUOTE_OVERRIDES = {
+    "F1-U1-MCQ-02": "**Numeric representation is a separate runtime contract.** Python `float` uses binary floating point, so many decimal fractions, including `0.1`, cannot be represented exactly. For monetary arithmetic, use `Decimal` or integer minor units and make the representation rule explicit at the boundary.",
+    "F1-U1-MCQ-05": "**An external command is another boundary.** With `subprocess`, `shell=True` asks a command shell to parse the command string, so untrusted text can become shell syntax. Pass arguments as a list with `shell=False`, the default, rather than constructing a shell command.",
 }
+KNOWN_SOURCE_QUOTE_GAPS: set[str] = set()
 STOP_WORDS = {
     "about", "after", "again", "also", "because", "being", "between", "both", "build",
     "could", "does", "each", "from", "have", "into", "itself", "lesson", "more", "most",
@@ -323,7 +323,9 @@ def build_manifest() -> dict[str, object]:
                 }
             )
         else:
-            quote, _ = select_quote(item_text, learner_quote_candidates(pack_body))
+            quote = SOURCE_QUOTE_OVERRIDES.get(item_id)
+            if quote is None:
+                quote, _ = select_quote(item_text, learner_quote_candidates(pack_body))
             if quote not in normalise_whitespace(pack_body):
                 raise ValueError(f"N-60 quote-containment failure for {item_id}")
             record.update(
@@ -350,8 +352,8 @@ def build_manifest() -> dict[str, object]:
         "binding_rules": {
             "coverage_range_rows": "Use the existing explicit unit-local item ranges. Match ordered unit-local ordinals to the ratified bank item order; retain each bank's exact item identifier without renumbering.",
             "aggregate_count_rows": "Use existing coverage-row order and per-row counts, as authorized on 2026-11-13.",
-            "source_quote": "Each non-null source_quote is an exact, whitespace-normalised contiguous quote from its named learner pack. Platform must re-check containment against loaded learner content before approving the item. A known missing anchor is explicit and non-approvable, never substituted with a tangential quote.",
-            "known_source_quote_gaps": "F1-U1-MCQ-02 and F1-U1-MCQ-05 are retained as ratified assessment IDs but are hold-not-approvable because their existing F1.1.1 source tool establishes no exact chapter-contained source quote.",
+            "source_quote": "Every source_quote is an exact, whitespace-normalised contiguous quote from its named learner pack. Platform must re-check containment against loaded learner content before approving the item.",
+            "approved_source_anchor_amendment": "Founder/named-SME approval on 2026-11-13 added the two bounded F1.1.1 source anchors. The associated assessment-bank questions, keys, rationales, difficulty, scoring, density, and policy remain unchanged.",
         },
         "source_files_sha256": {**bank_hashes, **pack_hashes},
         "summary": {
