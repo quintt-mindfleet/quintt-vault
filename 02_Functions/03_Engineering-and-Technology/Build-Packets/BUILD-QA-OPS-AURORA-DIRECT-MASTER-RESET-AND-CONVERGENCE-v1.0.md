@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: api-tutor-db-convergence-proven-pending-public-health
+status: pass
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -147,8 +147,11 @@ The Founder entered the candidate at the repair's private prompt. It returned
 `AURORA_ROTATION_API_PASS`, `AURORA_ROTATION_TUTOR_PASS`, and
 `AURORA_TUTOR_TEMPLATE_REPAIR_PASS`. This proves each recreated container reached healthy state
 and its in-container Node PostgreSQL client completed `SELECT 1` with the active configuration.
-The helper erased itself and its password variable; no secret value was emitted. One final,
-password-free public-health check remains before the credential-convergence result is complete.
+The helper erased itself and its password variable; no secret value was emitted. The Founder then
+ran the password-free public-health check, which returned API, Tutor, and aggregate `PASS` markers.
+Credential convergence is complete: the new master password is private to Founder custody, Aurora
+login is proven, API/Tutor container database proofs and public health are proven, and no
+old-secret configuration restore is permitted.
 
 ## 5. Gate boundary
 
@@ -178,3 +181,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | API form classification returned `OTHER`, without a value disclosure. One value-free component classification is pending. |
 | v1.0 | 2026-11-13 | API component classification reported no parseable URI components. Authorizes blind Tutor-template repair: preserve undisclosed endpoint/database/TLS components, replace candidate password, then recreate/prove API before Tutor. |
 | v1.0 | 2026-11-13 | Tutor-template repair returned API/Tutor pass markers with healthy container plus in-container `SELECT 1` proof. Password-free public-health confirmation is pending. |
+| v1.0 | 2026-11-13 | API/Tutor/aggregate public-health markers passed. Credential recovery and API/Tutor convergence are complete; P2 audit remains distinct and pending. |

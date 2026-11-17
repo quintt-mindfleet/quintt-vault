@@ -149,15 +149,26 @@ AURORA_TUTOR_TEMPLATE_REPAIR_PASS
 
 The markers prove API was recreated and reached healthy state plus an in-container Node PostgreSQL
 `SELECT 1` proof before Tutor was recreated and passed the same proof. The helper removed itself
-and cleared its password variable. It emitted no password or connection value. The only pending
-credential-convergence evidence is a password-free public-health check.
+and cleared its password variable. It emitted no password or connection value.
+
+The Founder then ran the password-free public-health check and reported:
+
+```text
+AURORA_ROTATION_API_PUBLIC_HEALTH_PASS
+AURORA_ROTATION_TUTOR_PUBLIC_HEALTH_PASS
+AURORA_ROTATION_PUBLIC_HEALTH_PASS
+```
+
+Credential convergence is complete. The Founder-held candidate is proven for Aurora, API, and
+Tutor. No old-secret configuration restore is allowed.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
 AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
-API_TUTOR_CONVERGENCE: CONTAINER DB PROOFS PASS / PUBLIC HEALTH PENDING
+API_TUTOR_CONVERGENCE: PASS — container DB proofs and public health pass
+AURORA_ROTATION_CLEANUP: PASS — helper self-removed; no secret value was emitted
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```
