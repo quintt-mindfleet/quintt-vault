@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: api-source-candidates-validated-platform-contract-alignment-active
+status: pass
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -10,6 +10,8 @@ execution_owner: Founder decision
 review_owner: Arena 1
 classification: internal
 related:
+  - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]"
   - "[[RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -383,7 +385,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / PLATFORM ANALYTICS-CONTRACT ALIGNMENT ACTIVE
+P3: IMPLEMENTED_MAIN / SOURCE-OWNER MAPPING PASS / SOURCE-ONLY CHANGE PREFLIGHT READY
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -398,3 +400,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3 located the exact Tutor audit service/controller/contracts and API audit/payment repositories/admin routes/contracts. S4 limits inspection to those selected contexts to prove or reject actual receiving persistence, tenant attribution, and payment transition coverage—without opening provider/webhook or configuration code. |
 | v1.0 | 2026-11-13 | S4 establishes a tenant-scoped immutable API audit primitive and a bounded pending/succeeded/verified payment history candidate, but not a durable Tutor call path or complete commerce taxonomy. S5 corrects the earlier omission of the known API relay route and performs filename-only discovery for other payment transitions. |
 | v1.0 | 2026-11-13 | S5 validates Academy API relay/audit persistence as the durable source for audited Tutor usage and recognized unavailable failures, and API payment/audit persistence for currently represented payment transitions. Generic upstream Tutor errors remain un-audited and no additional payment taxonomy was found. S6 checks the Platform static aggregate contract before any source-change plan. |
+| v1.0 | 2026-11-13 | S6 passed: Platform contract is tenant-safe/aggregate-only but can only count total audit rows and payment current states, so it cannot safely derive Tutor outcomes from payload or commerce history from state. Source-owner mapping is `PASS`; a bounded action-coded API/Platform source-change preflight is ready. |

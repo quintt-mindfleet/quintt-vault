@@ -15,6 +15,8 @@ access: full-read-all-team
 related:
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]"
   - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
   - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
@@ -94,8 +96,10 @@ before any decision. Candidate contexts show a potential Tutor-to-API audit hand
 API payment/audit persistence path. Relay source now validates the Academy API audit log as the
 durable source for audited Tutor usage and recognized unavailable failures; API payment/audit source
 is durable for its represented pending/succeeded/verified transitions. Generic upstream Tutor
-errors remain un-audited and no additional payment taxonomy was discovered. `[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]`
-now checks static Platform aggregate-contract alignment before a bounded source-change plan. P3
+errors remain un-audited and no additional payment taxonomy was discovered. Platform alignment
+confirmed tenant-safe aggregate boundaries but no safe existing outcome/transition measures.
+`[[RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0]]` closes source mapping `PASS`, and
+`[[BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0]]` begins bounded source-only preflight. P3
 cannot be marked `PASS` by inventing a source, exposing raw learner data, or weakening tenant
 isolation.
 
