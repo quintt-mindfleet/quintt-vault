@@ -68,16 +68,19 @@ the AWS RDS Console directly and reported that `academy-prod` was successfully m
 the console accepted a modification request; it does not by itself prove the new password is active.
 
 The Founder then confirmed in the AWS RDS Console that both the `academy-prod` cluster and writer
-instance report `Available`. The next required evidence is one private no-row `psql` login proof
-using the Founder-held candidate. No old password is needed, retrieved, or exposed. API/Tutor
-convergence remains prohibited until that proof passes.
+instance report `Available`. The Founder entered the Founder-held candidate at the private `psql`
+prompt and reached an authenticated PostgreSQL prompt over TLS. No SQL was issued. This proves the
+replacement master password is active. No old password was needed, retrieved, or exposed.
+
+API/Tutor convergence is now the required next action. It must use the same Founder-held candidate
+at a private no-echo prompt and must not retrieve or display an old/new configuration value.
 
 ## 4. Gate disposition
 
 ```text
 AURORA_CLUSTER_LIFECYCLE: AVAILABLE — cluster and writer instance confirmed in RDS Console
-AURORA_MASTER_RESET: CONSOLE SUBMITTED; pending private candidate-login proof
-API_TUTOR_CONVERGENCE: PROHIBITED / NOT STARTED
+AURORA_MASTER_RESET: PASS — private TLS `psql` authenticated with Founder-held candidate
+API_TUTOR_CONVERGENCE: AUTHORIZED / NOT STARTED
 P2_PRODUCTION_EVIDENCE: BLOCKED
 G1: BLOCKED
 ```

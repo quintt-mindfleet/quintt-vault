@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
 type: build-packet
-status: console-master-reset-available-pending-private-login-proof
+status: master-password-proven-pending-api-tutor-convergence
 version: v1.0
 date: 2026-11-13
 owner: Founder local terminal
@@ -104,8 +104,11 @@ requested or disclosed.
 
 The console success notice establishes that the modification request was accepted, not that the new
 password is active. The Founder then confirmed in the AWS RDS Console that both `academy-prod` and
-its writer instance report `Available`. One private no-row `psql` login proof with the
-Founder-held candidate is now required before API/Tutor convergence.
+its writer instance report `Available`. The Founder entered the Founder-held candidate at the
+private `psql` prompt and reached an authenticated PostgreSQL prompt over TLS. No SQL was issued.
+This proves the replacement master password is active. API/Tutor convergence is now the required
+next stage; it must use the same Founder-held candidate without retrieving or displaying either
+old or new password.
 
 ## 5. Gate boundary
 
@@ -128,3 +131,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | The private proof returned `AURORA_MASTER_PASSWORD_LOGIN_STOP`. Reset acceptance remains unconfirmed; no API/Tutor convergence is authorized, and a later reset requires fresh Founder authorization without an old-password request. |
 | v1.0 | 2026-11-13 | Founder reported direct AWS RDS Console modification success. Await cluster `Available` status, then perform one private candidate-login proof before API/Tutor convergence. |
 | v1.0 | 2026-11-13 | Founder confirmed both cluster and writer `Available` in RDS Console. A private candidate-login proof is now active; no API/Tutor convergence has occurred. |
+| v1.0 | 2026-11-13 | Founder reached an authenticated TLS `psql` prompt using the Founder-held candidate. Master reset is proven active; API/Tutor convergence is authorized and pending. |
