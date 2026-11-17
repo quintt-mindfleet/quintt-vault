@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — analytics gap source/owner disposition"
 type: decision-packet
-status: audit-payment-context-measured-relay-and-commerce-taxonomy-validation-active
+status: api-source-candidates-validated-platform-contract-alignment-active
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -308,6 +308,51 @@ that evidence; do not infer missing events, inspect provider/webhook/configurati
 runtime, or modify source. Arena will classify whether API is an authoritative source for either
 category and state any remaining implementation boundary.
 
+### S5 outcome and S6 Platform contract alignment (authorized, source-only)
+
+S5 validates Academy API as the source-system candidate for both P3 categories:
+
+- `POST /v1/tutor/relay` is tenant-authenticated/RLS-scoped, passes tenant context to Tutor, and
+  persists an immutable tenant-scoped `audit_log` record with action `TUTOR_RELAY`, decision,
+  turn/session identifiers, hashed query reference, latency, and abstention/error information before
+  returning a normal Tutor response. It separately records the recognized `tutor_unavailable` 503
+  as `decision: error`. This is a valid durable source for audited Tutor usage and recognized
+  unavailable failures.
+- The same source reveals a remaining failure boundary: generic upstream errors return before the
+  normal audit write. That un-audited class cannot be claimed as covered until a future bounded API
+  source change defines/persists it.
+- `PaymentRepository` appends tenant-scoped `pending` and `succeeded` payment ledger rows and
+  atomically writes `PAYMENT_VERIFIED`; the admin verification route uses the same transaction. This
+  is a valid durable source for the currently represented payment transitions. S5 did not discover
+  an additional payment-transition taxonomy in the selected source scope, so unavailable states
+  such as refunds/chargebacks may not be inferred.
+
+Before accepting the mapping, check that Platform's already-merged aggregate contract can bind these
+shared durable relations without exposing prohibited fields, and identify the exact source-only
+contract delta needed for the explicitly remaining Tutor generic-upstream-error boundary. This reads
+only the known static analytics contract files in the clean published Platform checkout.
+
+**Machine / terminal:** Founder Mac, same source-only terminal.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+if [ "$(git rev-parse HEAD 2>/dev/null)" = '33794c9f3984236b8e6b2ce75f5634ac81bfd44f' ] \
+  && [ -z "$(git status --porcelain 2>/dev/null)" ]; then
+  git grep -n -i -C 4 -E 'audit_log|payments|tutor|relay|commerce|transition|status|tenant' -- \
+    contracts/analytics/read-models.mjs \
+    contracts/analytics/read-models.test.mjs \
+    contracts/analytics/README.md 2>/dev/null | sed -n '1,420p'
+  printf '%s\n' 'P3_PLATFORM_ANALYTICS_CONTRACT_CONTEXT_CAPTURED'
+else
+  printf '%s\n' 'P3_PLATFORM_ANALYTICS_CONTRACT_CONTEXT_STOP'
+fi
+```
+
+**Expected:** static contract/test/documentation context and the capture marker. **Stop:** on a
+stop marker or if no tenant-safe aggregate path exists, do not alter source, open a database, access
+API/Tutor runtime/configuration, or infer a contract. Arena will record only the measured alignment
+and bounded source-change need, if any.
+
 ## 3. Non-negotiable P3 data boundaries
 
 A later implementation may expose aggregates only. Neither source definition nor read model may
@@ -338,7 +383,7 @@ acceptance criteria.
 
 ```text
 P2: PASS
-P3: IMPLEMENTED_MAIN / RELAY-AND-PAYMENT-TAXONOMY VALIDATION ACTIVE
+P3: IMPLEMENTED_MAIN / PLATFORM ANALYTICS-CONTRACT ALIGNMENT ACTIVE
 G1: BLOCKED — P3, P4, P5
 ```
 
@@ -352,3 +397,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S2 proves a potential Tutor audit handoff from Tutor to an API path and a credible tenant-scoped payment/audit persistence candidate in API, but neither is accepted as authoritative yet. S3 is filename-only discovery for exact audit route/persistence and payment call sites; metrics, generic errors, and gamification events are excluded as non-evidence. |
 | v1.0 | 2026-11-13 | S3 located the exact Tutor audit service/controller/contracts and API audit/payment repositories/admin routes/contracts. S4 limits inspection to those selected contexts to prove or reject actual receiving persistence, tenant attribution, and payment transition coverage—without opening provider/webhook or configuration code. |
 | v1.0 | 2026-11-13 | S4 establishes a tenant-scoped immutable API audit primitive and a bounded pending/succeeded/verified payment history candidate, but not a durable Tutor call path or complete commerce taxonomy. S5 corrects the earlier omission of the known API relay route and performs filename-only discovery for other payment transitions. |
+| v1.0 | 2026-11-13 | S5 validates Academy API relay/audit persistence as the durable source for audited Tutor usage and recognized unavailable failures, and API payment/audit persistence for currently represented payment transitions. Generic upstream Tutor errors remain un-audited and no additional payment taxonomy was found. S6 checks the Platform static aggregate contract before any source-change plan. |
