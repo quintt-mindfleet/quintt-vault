@@ -95,10 +95,14 @@ its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently reti
 not copied here, and it cannot establish a mapping. The first dollar-quote-aware S3g run stopped
 safely at `CHAPTER_LITERAL_CARDINALITY` without printing mappings or source content: a broad
 chapter-pattern scan cannot establish the canonical JSON field. Its JSON-field revision then stopped
-at `FDE_DOCUMENT_COUNT`, because it added an unnecessary `kind` classifier. The active S3g
-correction retains the pinned-object/masking boundary and identifies only masked dollar-quoted JSON
-objects with a valid top-level FDE `chapter_id`; it does not use a delimiter label, `kind`, or
-incidental content. Its emitted revision marker is `TOP_LEVEL_CHAPTER_V3`.
+at `FDE_DOCUMENT_COUNT`, because it added an unnecessary `kind` classifier. The subsequent
+`TOP_LEVEL_CHAPTER_V3` parser also stopped at `FDE_DOCUMENT_COUNT` after emitting its revision
+marker, but before any mapping or source content. Repeated speculative parser changes are retired.
+The Founder has selected the narrow `S3g-OC` exception recorded in
+`[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`: OpenCode may make one in-memory read of
+only the pinned migration Git object and return only the allowed structural capture or stop marker.
+It remains prohibited from all other migration, source-change, environment, cloud, database, network,
+manifest/test, and Git-mutation activity.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an

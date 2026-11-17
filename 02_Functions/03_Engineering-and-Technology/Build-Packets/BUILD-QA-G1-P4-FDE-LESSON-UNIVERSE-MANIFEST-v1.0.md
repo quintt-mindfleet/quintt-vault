@@ -46,10 +46,12 @@ authorize:
 The committed learner-content SQL remains historical source layout for this static source task only.
 It is not authority to access Supabase or an active runtime.
 
-> **Active execution note — 2026-11-13:** Sections S1 through S3f below are retained only as
-> historical evidence. **Do not execute any command in those sections.** The sole active command is
-> the `S3g — pinned mapping capture` block near the end of this packet. It must run only from the
-> clean `academy-platform-p4-fde-manifest` worktree; never from the active P3 checkout.
+> **Active execution note — 2026-11-13:** Sections S1 through S3g are retained only as historical
+> evidence. **Do not execute any command in those sections.** The S3g `TOP_LEVEL_CHAPTER_V3` run
+> stopped safely at `FDE_DOCUMENT_COUNT`. The Founder has now granted one narrow, single-run
+> OpenCode exception for `S3g-OC` below: in-memory read of the one pinned migration Git object only,
+> with no raw source output/storage, no Platform change, and no manifest/test implementation. No
+> other OpenCode migration access is authorized.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -921,16 +923,90 @@ fi
 unset baseline migration current_branch current_status
 ```
 
-**Expected result:** `P4_FDE_MANIFEST_S3G_PARSER_REVISION=TOP_LEVEL_CHAPTER_V3`, exactly 36 lines
-in the form `MAPPING|F1.1.1|uuid` (with the established chapter-ID formatting), counts of
-72/36/36/36, and `P4_FDE_MANIFEST_S3G_CAPTURED`. The only permitted emitted source identities are
-chapter IDs and explicit `lessons.id` UUIDs. No source edit is authorized by this capture.
+**Executed result:** the active revision marker was emitted and the parser stopped at
+`P4_FDE_MANIFEST_S3G_STOP reason=FDE_DOCUMENT_COUNT`. It printed no mapping or source content. The
+V3 parser is retired and must not be rerun or altered further without a new Founder decision.
 
-**Stop condition:** any `P4_FDE_MANIFEST_S3G_STOP` marker, any output other than the allowed
-markers/counts/mapping lines, a dirty checkout, or a missing object is a stop. Do not alter the
-parser to force a result. Do not inspect, print, copy, or classify learner content. Do not fetch,
-pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
-database/cloud/service.
+**Current stop condition for the historical S3g commands:** they are retired. Do not inspect,
+print, copy, or classify learner content; fetch, pull, switch branches, edit files, run Node/npm/tests;
+or access database/cloud/service. The sole exception is the one-run `S3g-OC` protocol below.
+
+### S3g-OC — Founder-authorized, single-run OpenCode capture
+
+**Machine / terminal:** Founder Mac, OpenCode launched only in the already-clean
+`academy-platform-p4-fde-manifest` worktree at pinned baseline
+`d94db1163126ba3264be053defe405b1e4b72519`.
+
+**Authority:** the Founder has granted a narrow exception solely for OpenCode to read this one Git
+object in memory:
+
+```text
+d94db1163126ba3264be053defe405b1e4b72519:supabase/migrations/20261113160000_fde_learner_content_pack.sql
+```
+
+It does **not** authorize OpenCode to read another migration, checkout, configuration/environment,
+secret, credential, learner record, service, database, cloud resource, network, CI/workflow, or
+any live system. It does not authorize it to create/modify/retain a Platform source file, manifest,
+test, worktree, branch, commit, push, pull request, deployment, or migration execution.
+
+**OpenCode instruction — paste exactly:**
+
+```text
+Perform exactly one bounded P4 source-only capture. Work only in the clean
+academy-platform-p4-fde-manifest worktree at commit
+d94db1163126ba3264be053defe405b1e4b72519.
+
+You are authorized to read exactly one Git object, and only by streaming it into an in-memory parser:
+d94db1163126ba3264be053defe405b1e4b72519:supabase/migrations/20261113160000_fde_learner_content_pack.sql
+
+Do not open, print, copy, quote, summarize, store, or place the raw SQL, JSON, titles, learner
+content, activity content, comments, or any other source value into terminal output, chat, a file,
+a diff, or a temporary source-data file. Do not use an interactive file viewer or a command that
+prints the object. A temporary parser program may be created only under /tmp, must contain no source
+values, and must be deleted before you finish.
+
+Do not access any other file or migration; do not use network, AWS, RDS, Supabase, psql, Docker,
+secrets, credentials, configuration/environment, npm, Node, tests, CI, workflows, migrations,
+deployment, git checkout/switch/reset/clean/add/commit/push, or any database/service command. Do
+not modify any tracked or untracked Platform file.
+
+Write and run one in-memory structural parser. It must mask every PostgreSQL dollar-quoted and
+single-quoted literal before semicolon or tuple parsing. It must not infer a lesson UUID from
+position, proximity, duplicate order, delimiter labels, or any undocumented JSON field. It may
+output a chapter/UUID pair only when both conditions are structurally proven from the pinned object:
+1. an explicit `INSERT INTO lessons` source form binds that UUID to the `id` field; and
+2. the paired frontmatter assertion/equality source form references that exact UUID through
+   `lessons.id`/`WHERE id` for the same top-level valid FDE `chapter_id`.
+
+Before emitting a capture, verify 72 FDE frontmatter documents form 36 byte-identical chapter pairs,
+36 unique valid chapter IDs, 36 unique explicit lesson IDs, and 36 matching assertion IDs. Do not
+rely on the failed S3g tag, kind, or broad-regex classifier assumptions; derive the actual committed
+source structure internally without exposing it.
+
+The final terminal output must be exactly one of these two safe forms, with no progress logs,
+tracebacks, SQL, JSON, raw content, titles, or prose:
+
+Success:
+P4_FDE_MANIFEST_OPENCODE_BEGIN
+BASELINE=d94db1163126ba3264be053defe405b1e4b72519
+FDE_DOCUMENT_COUNT=72
+UNIQUE_CHAPTER_COUNT=36
+LESSON_INSERT_COUNT=36
+FRONTMATTER_ASSERTION_COUNT=36
+MAPPING|F1.1.1|uuid  (exactly 36 real rows)
+P4_FDE_MANIFEST_OPENCODE_CAPTURED
+
+Stop:
+P4_FDE_MANIFEST_OPENCODE_STOP reason=SAFE_STRUCTURAL_REASON
+
+After the one capture or stop marker, delete the parser program if one was created. Do not implement
+a manifest or test, and do not make any Platform/Git mutation.
+```
+
+**Expected result:** only the safe success or stop shape above. The real 36 mapping rows may use
+only chapter IDs and explicit `lessons.id` UUIDs. A successful capture remains source evidence only;
+Arena must structurally review/record it before any separate manifest/test implementation can be
+proposed.
 
 ## 4. Pending implementation — not authorized
 
@@ -943,7 +1019,7 @@ SME-approved assessment content.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G DOLLAR-QUOTE-AWARE CHAPTER-TO-LESSONS.ID CAPTURE REQUIRED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G-OC SINGLE-RUN PINNED-OBJECT CAPTURE AUTHORIZED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -967,3 +1043,5 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |
 | v1.0 | 2026-11-13 | The first S3g run stopped at `CHAPTER_LITERAL_CARDINALITY` without emitting source content or mappings. The all-dollar-literal mask remains the correct boundary, but broad regex scanning is replaced with a top-level JSON `chapter_id` field read. Only this corrected S3g rerun is authorized; no implementation is authorized. |
 | v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. Its additional `kind` classifier was too strict. The active correction identifies masked dollar-quoted JSON documents solely by valid top-level FDE `chapter_id`, retains the same pinned-object/output-safety boundaries, and emits `TOP_LEVEL_CHAPTER_V3` before any bounded result. |
+| v1.0 | 2026-11-13 | `TOP_LEVEL_CHAPTER_V3` executed and again stopped at `FDE_DOCUMENT_COUNT` without outputting a mapping or content. Repeated speculative parser changes are retired. Further capture requires a new Founder decision. OpenCode remains prohibited from migration access unless the Founder records a narrow exception with output, storage, and no-mutation limits. |
+| v1.0 | 2026-11-13 | Founder selected the narrow OpenCode migration-read exception. `S3g-OC` authorizes one in-memory read of only the pinned FDE migration object in the clean P4 worktree, with strict no-content-output/storage, no-mutation, no-environment/service/cloud/network, and no-manifest/test boundaries. It must return one safe capture or safe stop marker. |
