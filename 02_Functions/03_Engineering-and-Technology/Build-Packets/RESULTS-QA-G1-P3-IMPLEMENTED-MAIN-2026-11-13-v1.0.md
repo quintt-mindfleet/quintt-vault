@@ -17,6 +17,7 @@ related:
   - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0]]"
+  - "[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]"
   - "[[BUILD-QA-G1-P3-E1-PR-CI-SOURCE-ONLY-TEST-ISOLATION-v1.0]]"
 ---
 
@@ -88,9 +89,9 @@ The following required P3 categories remain explicitly unresolved:
    transition-history event. Current payment status is not a transition history.
 
 These gaps were documented in the PR rather than being inferred from generic logs or current-state
-rows. A later Founder-approved source-contract decision must assign an authoritative source and
-owner before P3 can be marked `PASS`. It may not be solved by inventing a source, exposing raw
-learner data, or weakening tenant isolation.
+rows. The Founder selected authoritative source/owner mapping; `[[BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0]]`
+now awaits the two named decisions before P3 can be marked `PASS`. It may not be solved by inventing
+a source, exposing raw learner data, or weakening tenant isolation.
 
 ## Unchanged gates and production posture
 
