@@ -12,6 +12,7 @@ related:
   - "[[BUILD-QA-G1-P4-P5-PLATFORM-IMPLEMENTATION-v1.0]]"
   - "[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
+  - "[[PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0]]"
   - "[[FDE-Programme-Blueprint-v1.0]]"
 tags: [result, quintuple-academy, G1, P4, fde, assessment, binding, source-only]
 ---
@@ -80,7 +81,9 @@ They are retained in the complete 336-item binding map with `loader_disposition:
 hold-not-approvable`. The derivation intentionally does **not** replace either missing source anchor
 with an unrelated/tangential quote, alter a question, revise a key, or add lesson material. Resolving
 those holds requires a separately authorized and ratified content decision; it is outside the granted
-technical-metadata authority.
+technical-metadata authority. The Founder selected preparation, not application, of
+`[[PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0]]`; both holds remain effective unless that
+proposal receives its explicit Founder/named-SME receipt.
 
 ## 5. Direct Platform implementation input
 
@@ -111,6 +114,7 @@ learner-data access, or production claim occurred. No Platform code changed in t
 
 ```text
 P4_FDE_BINDING_METADATA: SOURCE INPUT READY / 334 QUOTE-COMPLETE / 2 HOLD-NOT-APPROVABLE
+F1_1_1_SOURCE_ANCHOR_AMENDMENT: PROPOSAL PREPARED / FOUNDER-NAMED-SME REVIEW REQUIRED
 P4_PLATFORM_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTATION PENDING / NOT PASS
 P5_CAPSTONE_VIVA_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTATION PENDING / CERTIFICATE UNAVAILABLE / NOT PASS
 G1: BLOCKED — P3, P4, P5

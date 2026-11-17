@@ -15,6 +15,7 @@ related:
   - "[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]"
   - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0]]"
+  - "[[PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0]]"
   - "[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]"
 tags: [build-packet, quintuple-academy, G1, P4, P5, implementation, platform, production-live]
 ---
@@ -164,7 +165,9 @@ configuration, or contact an external service.
    336 existing item IDs across all 36 chapters and preserves their ratified 6+2 or 9+3 chapter
    density. The loader must retain the two explicit `hold-not-approvable` source-quote gaps
    (`F1-U1-MCQ-02`, `F1-U1-MCQ-05`); it must not manufacture a quote, silently omit an item, or use
-   generic 15-MCQ logic to mask the hold.
+   generic 15-MCQ logic to mask the hold. The Founder has requested review preparation only in
+   `[[PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0]]`; do not apply that proposal or clear a
+   hold without its explicit Founder/named-SME receipt.
 3. **P4 implementation first.** Make the smallest coherent source change that materialises the
    ratified FDE banks and validates FDE coverage/key isolation/progression contract. Keep content
    representation deterministic and reviewable. Use the FDE binding manifest's per-chapter density
