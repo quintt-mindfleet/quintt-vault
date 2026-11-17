@@ -226,6 +226,13 @@ It is pushed on normal-review branch:
 feat/aws-rds-migration-runner-contract
 ```
 
+Read-only GitHub comparison established that this branch is one new runner commit on top of open
+Platform PR [#22](https://github.com/quintt-ai/academy-platform/pull/22), whose base is `main` and
+head is `feat/p3-audited-analytics-contract` at `683c096`. Relative to `main`, the runner branch is
+two commits ahead and five behind, so it must **not** open directly to `main`. Its correct normal
+review path is a stacked PR with base `feat/p3-audited-analytics-contract`; this will isolate
+`9bdb1c6` and its three runner files. The stacked PR has not yet been created.
+
 The permitted source proof passed all nine assertions:
 
 ```text

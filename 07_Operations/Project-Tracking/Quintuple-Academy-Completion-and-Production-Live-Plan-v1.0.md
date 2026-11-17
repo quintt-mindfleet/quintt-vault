@@ -407,8 +407,10 @@ unresolved target-ledger design decisions for schema, checksums, locking, atomic
 rollback, and RDS reconciliation. The Founder accepted
 `[[DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0]]`; its bounded source-only
 Platform implementation passed 9/9 isolated Node assertions and is pushed at `9bdb1c6` on
-`feat/aws-rds-migration-runner-contract` for normal review. Supabase is to be decommissioned;
-database, compute, identity, and supporting infrastructure must be AWS-only. Empty target S3
+`feat/aws-rds-migration-runner-contract`. GitHub comparison confirms it stacks on open Platform PR
+[#22](https://github.com/quintt-ai/academy-platform/pull/22), so its isolated review PR must target
+`feat/p3-audited-analytics-contract`, not `main`. Supabase is to be decommissioned; database,
+compute, identity, and supporting infrastructure must be AWS-only. Empty target S3
 avatar/certificate buckets have been reported in `ap-south-1`, with security/versioning/encryption
 verification pending. PR #21 remains open and unmerged; no migration/decommission action is
 authorized. See
