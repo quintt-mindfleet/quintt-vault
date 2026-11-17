@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P2 — Aurora FDE hardening remediation"
 type: build-packet
-status: corrected-aurora-apply-pass-post-apply-read-only-audit-active
+status: pass
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -12,6 +12,7 @@ execution_owner: Founder local terminal
 review_owner: Arena 1
 classification: internal
 related:
+  - "[[RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P2-SOURCE-CONTRACT-2026-11-13-v1.0]]"
   - "[[BUILD-QA-G1-P2-LIVE-AURORA-CATALOG-AUDIT-v1.0]]"
@@ -1036,10 +1037,11 @@ complete expected evidence, P2 production evidence and G1 can be evaluated from 
 
 ```text
 P2_SOURCE_CONTRACT: PASS
-P2_LIVE_HARDENING: CORRECTED ATOMIC APPLY PASS — POST-APPLY CATALOG/LEDGER AUDIT ACTIVE
-P2_REMEDIATION: SOURCE/PARSER VALIDATION PASS / R3B COMMITTED SUCCESSFULLY
-P2_PRODUCTION_EVIDENCE: PENDING R4 READ-ONLY CATALOG/LEDGER EVIDENCE
-G1: BLOCKED
+P2_LIVE_HARDENING: PASS — R3B ATOMIC APPLY AND R4 CATALOG/LEDGER EVIDENCE CONFIRMED
+P2_REMEDIATION: PASS
+P2_PRODUCTION_EVIDENCE: PASS
+P2: PASS
+G1: BLOCKED — P3, P4, AND P5 REMAIN INCOMPLETE
 ```
 
 ## CHANGELOG
@@ -1062,3 +1064,4 @@ G1: BLOCKED
 | v1.0 | 2026-11-13 | R1.9a verified local and remote `main` at `33794c9`; an additional historical remote ref caused the earlier non-unique selector result. R1.10 is a statically validated, local-only disposable PostgreSQL parser/semantics probe, conditional on a pre-existing Docker `postgres:17` image; it never pulls an image or accesses any production-like target. |
 | v1.0 | 2026-11-13 | R1.10 passed its disposable PostgreSQL parser/semantics probe. The source publication, hashes, parser validation, live rollback proof, and ledger preflight support the new corrected atomic executor. Its generator was unit-validated for both ready and hash-stop paths; R3b is the next Founder production mutation decision. |
 | v1.0 | 2026-11-13 | R3b passed and committed the corrected source migration atomically: 36 FDE activities updated; target schema/function/trigger artifacts and one migration ledger row created. R4 is the automatic transaction-read-only catalog/ledger audit; P2/G1 remain pending its independent evidence. |
+| v1.0 | 2026-11-13 | R4 passed: read-only `academy_production` catalog/ledger evidence confirms the target ledger record, FDE enforcement function/privilege posture, column, constraint, partial unique index, and trigger. P2 production evidence is `PASS`; G1 remains blocked only by P3–P5. |
