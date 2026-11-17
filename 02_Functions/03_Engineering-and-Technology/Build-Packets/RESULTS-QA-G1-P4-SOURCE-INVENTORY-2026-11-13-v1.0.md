@@ -92,7 +92,10 @@ S3d stopped because its generic literal masker crossed FDE sentinels. S3e preser
 but its result is not evidence that the insert structure is absent, because it still treated
 semicolons within dollar-quoted learner-content literals as statement boundaries. S3f then breached
 its output boundary by failing to mask `$FDEL$...$FDEL$`; it is permanently retired, its output is
-not copied here, and it cannot establish a mapping.
+not copied here, and it cannot establish a mapping. The first dollar-quote-aware S3g run stopped
+safely at `CHAPTER_LITERAL_CARDINALITY` without printing mappings or source content: a broad
+chapter-pattern scan cannot establish the canonical JSON field. The active S3g correction parses
+only the top-level JSON `chapter_id` field while retaining the same pinned-object/masking boundary.
 
 A subsequently reported uncommitted two-file manifest/static-test implementation and local `4/4`
 test result were outside the controlling gate. They are not P4 evidence and do not authorize an

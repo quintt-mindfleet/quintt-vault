@@ -633,6 +633,12 @@ then violated the output boundary by semicolon-scanning without first masking `$
 learner-content literals. **S3f is permanently retired and its output is not evidence.** Do not
 rerun S3d, S3e, S3f, or any broad source-dump/parser command.
 
+The first S3g run stopped safely with `reason=CHAPTER_LITERAL_CARDINALITY` before outputting any
+mapping or source content. Its lexer/masking boundary held, but broad chapter-pattern scanning inside
+a valid FDE JSON document is not a canonical field read. The active corrected S3g below parses only
+the JSON object's top-level `chapter_id`; it does not use incidental chapter-like text elsewhere in
+the document. The stopped run establishes no UUID mapping and authorizes no implementation.
+
 A prior report described a separate P4 worktree and two uncommitted implementation files created on
 the strength of the retired S3f result. That reported `4/4` local static-test result is **not P4
 evidence** and must not be committed, pushed, reviewed, or used as a manifest. The subsequent
@@ -673,6 +679,7 @@ if [ -n "$current_branch" ] \
   && git cat-file -e "${baseline}:${migration}" 2>/dev/null; then
   python3 - "$current_branch" 3< <(git show "${baseline}:${migration}") <<'PY'
 import hashlib
+import json
 import os
 import re
 import sys
@@ -747,9 +754,14 @@ def mask_literals(source):
     return ''.join(output), literals
 
 def chapter(value):
-    values = set(CHAPTER.findall(value))
-    require(len(values) == 1, 'CHAPTER_LITERAL_CARDINALITY')
-    return next(iter(values))
+    try:
+        document = json.loads(value)
+    except (TypeError, json.JSONDecodeError):
+        raise Stop('FDE_JSON_PARSE')
+    require(isinstance(document, dict), 'FDE_JSON_OBJECT')
+    chapter_id = document.get('chapter_id')
+    require(isinstance(chapter_id, str) and CHAPTER.fullmatch(chapter_id) is not None, 'CHAPTER_ID_FIELD')
+    return chapter_id
 
 def fields(tuple_text):
     result, start, depth = [], 0, 0
@@ -933,3 +945,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | S3f breached its own output boundary by failing to mask `FDEL` learner-content blocks. It is permanently retired; its output is not copied into this record. |
 | v1.0 | 2026-11-13 | Correction: S3f's unsafe capture cannot establish a canonical mapping or authorize implementation. A reported uncommitted two-file worktree implementation and its local `4/4` test result are not P4 evidence. S3g is the sole next permitted source action: it masks all dollar-quoted literals before statement/tuple parsing and emits only structural 36 chapter-ID/explicit-`lessons.id` mappings plus counts, or a bounded stop marker. |
 | v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |
+| v1.0 | 2026-11-13 | The first S3g run stopped at `CHAPTER_LITERAL_CARDINALITY` without emitting source content or mappings. The all-dollar-literal mask remains the correct boundary, but broad regex scanning is replaced with a top-level JSON `chapter_id` field read. Only this corrected S3g rerun is authorized; no implementation is authorized. |
