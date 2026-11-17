@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1 — P4/P5 existing FDE apparatus ratification intake"
 type: governance-intake
-status: ratification-requested
+status: partial-founder-disposition-recorded
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -32,10 +32,13 @@ content package, rewrite, or re-upload. The audited manifest fingerprint is:
 FDE_APPARATUS_AUDIT_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
 ```
 
-The fingerprint is an audit reference only until expressly ratified. This intake itself does not
-change any existing document from `draft`, approve a learner claim, authorize a Platform/API source
-change, test, runtime/database/cloud/configuration operation, deployment, certificate issuance, or
-P4/P5/G1 `PASS`.
+The Founder subsequently selected ratification of this exact manifest in the 2026-11-13 governance
+capture. That selection does not complete the shared receipt: the named-SME identity/role/date/
+explicit approval and the selected P5 policy identifier/digest were not supplied in the capture.
+
+This intake does not change any existing document from `draft`, approve a learner claim, authorize a
+Platform/API source change, test, runtime/database/cloud/configuration operation, deployment,
+certificate issuance, or P4/P5/G1 `PASS`.
 
 ## 2. Existing content references — no re-supply requested
 
@@ -55,6 +58,20 @@ The Founder and a named subject-matter expert (SME) must supply an explicit disp
 expertise, and state a date and approval or decline. A generic title, unnamed "SME", verbal approval,
 or reference without the manifest digest does not satisfy the receipt.
 
+### Founder disposition captured on 2026-11-13
+
+The Founder selected all of the following against the exact digest in §1:
+
+1. **Ratify the existing content set.** This confirms the content is to be ratified, not recreated.
+2. **Accept the existing P4 coverage and density form.** This accepts the existing 36-row form and
+   the documented 252-MCQ/84-SA variance as the current package.
+3. **Reference an existing P5 governing policy.** This route was selected instead of a deferral.
+
+The capture did **not** identify the named SME, their role/domain expertise, date, or explicit
+approval; it also did not identify the P5 policy or give its immutable digest. Those two concrete
+references are the only outstanding receipt fields. No SME, policy, approval, or policy content is
+inferred from the selection.
+
 The ratification must cover these existing-source findings without inventing replacement content:
 
 1. **P4 coverage form.** The source has 36 coverage rows. Fifteen F1/F2 rows state aggregate item
@@ -71,26 +88,26 @@ The ratification must cover these existing-source findings without inventing rep
 4. **Change rule.** Founder and named-SME reapproval is required if a ratified content/scoring/
    eligibility rule changes.
 
-## 4. Return format
+## 4. Remaining return format
 
-Return the completed receipt below. It is deliberately limited to a ratification disposition; do not
-recreate or attach the existing content.
+The Founder manifest/P4 selections above have been recorded. Return only the two outstanding
+references below; do not recreate or attach the existing content.
 
 ```text
 FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
-FOUNDER_RATIFICATION=<Founder name, date, and explicit approve/decline statement for this digest>
-NAMED_SME_RATIFICATION=<SME full name, role/domain expertise, date, and explicit approve/decline statement for this digest>
+NAMED_SME_RATIFICATION=<SME full name, role/domain expertise, date, and explicit approval statement for this digest>
 
-P4_COVERAGE_ROW_DISPOSITION=<accept existing 36-row form | decline; authoritative reference required>
-P4_DENSITY_VARIANCE_DISPOSITION=<accept 252 MCQ / 84 SA existing-bank variance | decline>
-P5_CERTIFICATE_POLICY_DISPOSITION=<governing policy identifier and digest | deliberately deferred; P5 remains blocked>
+P5_CERTIFICATE_POLICY_ID=<existing governing-policy identifier/path>
+P5_CERTIFICATE_POLICY_SHA256=<immutable digest for that exact policy>
 ```
 
 ## 5. Current disposition
 
 ```text
-P4_EXISTING_ASSESSMENT_CONTENT: PRESENT — RATIFICATION NOT ESTABLISHED
-P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — RATIFICATION NOT ESTABLISHED
+FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
+P4_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
+P4_NAMED_SME_RATIFICATION: NOT YET RECORDED
+P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
 P4: BLOCKED — NOT PASS
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5

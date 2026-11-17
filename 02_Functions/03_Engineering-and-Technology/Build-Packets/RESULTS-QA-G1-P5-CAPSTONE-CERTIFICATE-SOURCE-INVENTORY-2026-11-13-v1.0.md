@@ -59,11 +59,12 @@ brief, capstone rubric, viva rubric, and assessor/exception protocol already exi
 `[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`. No content needs to be recreated,
 attached, or supplied again.
 
-The audit also records that all four documents are `draft`, the required Founder/named-SME
-ratification receipt is not present, and the audited FDE set does not itself state certificate
-issuance authority, revocation/correction, appeal, or an exact final learner-facing credential
-claim. The remaining safe action is the narrow ratification/policy disposition in
-`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`—not content authoring or a source change.
+The audit also records that all four documents are `draft`, and the audited FDE set does not itself
+state certificate issuance authority, revocation/correction, appeal, or an exact final learner-facing
+credential claim. The Founder selected manifest ratification and the route to reference an existing
+governing policy. The remaining receipt fields are the named-SME ratification and the policy
+identifier/digest, as defined in `[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`; this is
+not content authoring or a source change.
 
 No P5 source implementation, test, OpenCode action, API/frontend change, migration, CI, deployment,
 database/cloud/configuration operation, learner claim, certificate issuance, or P5 `PASS` is
@@ -71,7 +72,10 @@ authorized by this inventory or audit.
 
 ```text
 P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS
-P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT / RATIFICATION NOT ESTABLISHED
+FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
+P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT
+P5_NAMED_SME_RATIFICATION: NOT YET RECORDED
+P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
 P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5

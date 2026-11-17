@@ -135,39 +135,40 @@ separate governing policy exists elsewhere; it was outside this bounded FDE-appa
 
 All reviewed capstone, capstone-rubric, viva-rubric, and exception-protocol documents remain
 `status: draft`, and their changelogs identify Founder ratification. The audited documents do not
-contain the required named-SME receipt or a Founder approval statement for the manifest above.
+contain a named-SME receipt. The separate governance intake now records the Founder's manifest
+ratification selection, but still lacks the named-SME approval and the selected P5 policy reference.
 
 **P5 finding:** substantive capstone, rubric, viva, assessor, and mastery-to-summative materials are
 already present. The existing FDE set does not itself establish the required ratification or all
 certificate-policy elements. It cannot authorize a learner claim, certificate issuance, implementation,
 or P5 `PASS`.
 
-## 5. Required authoritative disposition — ratification, not re-authoring
+## 5. Authoritative disposition — partial Founder record, no re-authoring
 
-The remaining safe action is a narrow Founder and named-SME disposition against the existing manifest
-in §2. It must identify the approving Founder, the named SME and role/domain expertise, date, and an
-explicit statement approving or declining the exact manifest digest. For P4 it must also state whether
-the existing 36 coverage rows—including the 15 aggregate-count rows—are accepted as the authoritative
-coverage binding, and whether the documented F3/F4 density deviation is accepted. For P5 it must
-state whether the certificate-policy elements in §4.2 are governed by a named, versioned policy or are
-deliberately deferred.
+The 2026-11-13 governance capture records the Founder's selection to ratify the exact manifest in §2
+and to accept the existing P4 coverage-row form and documented F3/F4 density variance. It also records
+the decision to reference an existing P5 governing policy rather than defer those policy elements.
 
-A ratification is not permission for Arena to alter content or implement a learner flow. If it is
-approved, Arena may only record the receipt and reassess the remaining non-content controls under a
-separate authorization. If it is declined or conditional, P4/P5 remain blocked without any content
-rewrite.
+The capture does not identify the named SME, their role/domain expertise, date, or explicit approval
+of this manifest; it also does not identify the selected P5 governing-policy identifier or immutable
+digest. Those two references remain required. No SME or policy is inferred from the selection.
+
+A completed ratification receipt is not permission for Arena to alter content or implement a learner
+flow. It may only record the receipt and reassess remaining non-content controls under separate
+authorization. P4/P5 remain blocked without any content rewrite.
 
 ## 6. Result
 
 ```text
+FOUNDER_MANIFEST_RATIFICATION_SELECTION: RECORDED
+P4_EXISTING_COVERAGE_AND_DENSITY_SELECTION: ACCEPTED
 P4_FDE_EXISTING_ASSESSMENT_CONTENT: PRESENT — 5 DRAFT BANKS / 36 COVERAGE ROWS
-P4_FDE_EXISTING_ASSESSMENT_DENSITY: 252_MCQ_84_SA — 36_MCQ_12_SA ABOVE BLUEPRINT_TARGET
-P4_FDE_RATIFICATION_RECEIPT: NOT ESTABLISHED
+P4_NAMED_SME_RATIFICATION: NOT YET RECORDED
 P4: BLOCKED — NOT PASS
 
 P5_FDE_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT
-P5_FDE_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
-P5_FDE_RATIFICATION_RECEIPT: NOT ESTABLISHED
+P5_POLICY_REFERENCE_SELECTION: RECORDED — IDENTIFIER/DIGEST NOT YET RECORDED
+P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 
 G1: BLOCKED — P3, P4, P5
