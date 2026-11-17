@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P3 — audited analytics source change"
 type: build-packet
-status: source-change-api-ci-baseline-equivalent-pr-review-merge-decision-pending
+status: source-change-api-profile-names-ci-baseline-comparison-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -362,27 +362,31 @@ profile/API-auth and coupon/missing-column failures. The next permitted action i
 annotation-only query against the baseline check run. No raw logs, test execution, workflow rerun,
 source edit, merge, deployment, database, cloud, configuration, or secret action is authorized.
 
-### S8 outcome — CI failure is baseline-equivalent; PR review/merge decision pending
+### S8 outcome — displayed annotations partially match; Profile-names provenance unresolved
 
-Baseline check `133003960789` returned the same failure set as PR #20:
+Baseline check `133003960789` matches the displayed PR #20 annotation subset for:
 
-- the same three `tests/integration.test.ts` Profile/API-auth assertions (`500` received where
+- the three `tests/integration.test.ts` Profile/API-auth assertions (`500` received where
   `200`/`404` is expected);
-- the same coupon-cap assertion at `tests/coupons.test.ts:591` receiving PostgreSQL `42703` for
-  absent `granted_by` rather than the expected `23505`; and
-- the same settlement trace through `PaymentRepository.verifyPayment` to the enrollment update. The
+- the coupon-cap assertion at `tests/coupons.test.ts:591` receiving PostgreSQL `42703` for absent
+  `granted_by` rather than the expected `23505`; and
+- the settlement trace through `PaymentRepository.verifyPayment` to the enrollment update. The
   source line shifts from baseline line 152 to PR line 180 only because the reviewed P3 additions
   precede the pre-existing update.
 
-The annotation warning about GitHub Actions Node 20 deprecation is also identical. This proves the
-API PR's displayed CI failure is baseline-equivalent; no shown CI failure is attributed to the P3
-source delta. It does not make the API CI check green, waive repository branch protection, approve a
-PR, or authorize a merge.
+The annotation warning about GitHub Actions Node 20 deprecation is also identical. However, the
+Founder-reported GitHub CI diagnostic identifies additional failing
+`tests/profile-names.test.ts` assertions—unexpected HTTP `500`,
+`PROFILE_REQUIRED` in place of `PROFILE_NAME_REQUIRED`, and `422` in place of `201`. The prior
+annotation transcripts were display-truncated, so they do not establish whether this complete
+profile-names failure set is also present in the fixed baseline.
 
-Platform PR #22 is CI-green; API PR #20 remains `UNSTABLE` because the base CI is red. Both PRs
-need the normal source review, and merging the API change with a red baseline requires a Founder
-source-control decision on the repository's applicable CI/branch-protection policy. No migration,
-deployment, database, cloud, runtime, or P3 `PASS` action is authorized.
+Therefore the earlier full baseline-equivalence disposition is withdrawn. API PR #20 remains
+`UNSTABLE`; no CI exception, approval, or merge is authorized. The next permitted action is a
+read-only, annotation-only comparison of `academy-api/tests/profile-names.test.ts` between PR
+check `134085284440` and baseline check `133003960789`. No raw logs, test execution, workflow
+rerun, source edit, merge, deployment, database, cloud, configuration, or secret action is
+authorized.
 
 ## 4. Acceptance and stop conditions
 
@@ -405,8 +409,8 @@ starts a database or contacts an environment.
 ```text
 P3_SOURCE_OWNER_MAPPING: PASS
 P3_PLATFORM_SOURCE_CHANGE: PR #22 CI PASS — REVIEW PENDING
-P3_API_SOURCE_CHANGE: PR #20 CI FAILURE BASELINE-EQUIVALENT — REVIEW AND FOUNDER MERGE DECISION PENDING
-P3_SOURCE_CHANGE: PLATFORM CI PASS / API BASELINE-EQUIVALENT CI RED / NO MERGE WITHOUT DECISION
+P3_API_SOURCE_CHANGE: PR #20 PROFILE-NAMES CI FAILURE STOP — BASELINE ANNOTATION COMPARISON PENDING
+P3_SOURCE_CHANGE: PLATFORM CI PASS / API PROFILE-NAMES CI PROVENANCE UNRESOLVED / NO MERGE
 P3: IMPLEMENTED_MAIN — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
@@ -425,4 +429,5 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | Read-only run metadata pinned the failed API head and isolated the stop to `build-and-test` → **Test** step #12. No raw log was retrieved and no cause is inferred; a narrow check-annotation query is next. |
 | v1.0 | 2026-11-13 | Check annotations show existing integration/profile HTTP 500 failures and coupon settlement's missing `granted_by` column (`42703`), not a displayed P3 static-test failure. They do not establish provenance; fixed-baseline CI status is required before any source response. |
 | v1.0 | 2026-11-13 | Fixed API baseline `6c84d444` has failed CI run `43776531457`, so baseline CI is already red. Exact failure equivalence remains unproven pending a narrow baseline annotation query; no source response or merge is authorized. |
-| v1.0 | 2026-11-13 | Baseline check annotations exactly match PR #20's displayed integration/profile and coupon/missing-column failures; the `PaymentRepository` trace line shifts only after P3 insertions. PR #20 failure is baseline-equivalent, but API CI remains red and no merge can proceed without normal review plus Founder CI/branch-protection decision. |
+| v1.0 | 2026-11-13 | Baseline check annotations match the displayed integration/profile and coupon/missing-column subset; the `PaymentRepository` trace line shifts only after P3 insertions. |
+| v1.0 | 2026-11-13 | Founder GitHub review identified additional `tests/profile-names.test.ts` CI failures not present in the truncated annotation transcript. Full CI baseline equivalence is withdrawn pending a narrow, annotation-only profile-names comparison. No merge exception or merge is authorized. |
