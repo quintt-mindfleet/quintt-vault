@@ -1,7 +1,7 @@
 ---
-title: "BUILD-QA-G1 — P4/P5 Founder and named-SME approval intake"
+title: "BUILD-QA-G1 — P4/P5 existing FDE apparatus ratification intake"
 type: governance-intake
-status: approval-material-requested
+status: ratification-requested
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -9,99 +9,88 @@ work_items: [P4, P5]
 owner: Anand Ganesan (Founder & MD)
 classification: internal
 related:
+  - "[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
   - "[[RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0]]"
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
-tags: [governance, approval-intake, quintuple-academy, G1, P4, P5, fde]
+tags: [governance, ratification-intake, quintuple-academy, G1, P4, P5, fde]
 ---
 
-# BUILD-QA-G1 — P4/P5 Founder and named-SME approval intake
+# BUILD-QA-G1 — P4/P5 existing FDE apparatus ratification intake
 
-## 1. Purpose and authority
+## 1. Purpose and correction
 
-The Founder selected **provide approved P4 package** and **provide approved P5 criteria**. This
-intake records what must be supplied before Arena may propose a bounded source implementation. It is
-not approval material, does not contain any assessment/capstone content, and does not authorize an
-implementation, learner claim, test, runtime, database/cloud action, deployment, or G1/P4/P5 `PASS`.
+The prior intake assumed that approved P4/P5 content still had to be supplied. That premise is
+withdrawn. The Founder-created FDE assessment, capstone, rubric, viva, and supporting apparatus
+already exists under `03_Verticals/09_FDE-Programme`; it was read-only audited in
+`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`.
 
-Only the Founder and a named subject-matter expert (SME) may complete the approval sections. Do not
-include credentials, learner data, configuration, secrets, or production information.
-
-## 2. Shared approval receipt
-
-Supply all fields below for each P4/P5 package:
-
-| Required field | Founder / named SME must supply |
-|---|---|
-| Package identifier and immutable version/digest | A unique content/version identifier and SHA-256 or equivalent immutable digest |
-| Founder approval | Named Founder, date, and explicit approval statement for the exact package identifier/digest |
-| Named SME approval | SME full name, professional role/domain expertise, date, and explicit approval statement for the exact package identifier/digest |
-| Scope | Exact FDE lesson/capstone/certificate population covered and explicit exclusions |
-| Content custody | Approved secure repository/path or attachment reference; no credentials in this intake |
-| Change rule | Founder and named SME reapproval required if any approved content or scoring/eligibility rule changes |
-
-A generic title, an unnamed “SME”, a verbal approval, a source link without a version/digest, or an
-unapproved draft does not satisfy this receipt.
-
-## 3. P4 — FDE assessment-bank approval package
-
-The Founder and named SME must supply an approved content package covering all 36 canonical FDE
-lesson chapter IDs. The package must contain, for each chapter, the approved assessment item(s),
-expected answer/key or evaluator guidance, the approved source/evidence basis where applicable,
-scoring/passing rule if applicable, and an explicit learner/API answer-key exposure boundary.
-
-The package must also supply:
-
-1. a 36-row coverage matrix binding each FDE `chapter_id` to its approved assessment item identifier;
-2. approval of any required source quotation/citation policy and content provenance; and
-3. acceptance criteria for validation, reviewer workflow, accessibility, retry/remediation, and
-   learner-facing completion/assessment claims.
-
-**No Arena action permitted until received:** do not write an item bank, question, key, quote, score,
-validator, API endpoint, learner UI, or approval claim.
-
-## 4. P5 — capstone/rubric/viva/certificate approval package
-
-The Founder and named SME must supply an approved FDE summative package covering:
-
-1. capstone purpose, permitted artefact formats, scope, and submission requirements;
-2. rubric dimensions, observable criteria, weights/thresholds, assessor guidance, and moderation/
-   appeal expectations;
-3. viva purpose, scheduling/assessor controls, evidence expectations, and pass/fail/escalation rules;
-4. certificate eligibility conditions, issuance authority, revocation/correction policy, and the exact
-   learner-facing claim; and
-5. mapping from the P4 assessment/completion evidence to any P5 eligibility condition.
-
-The package must state any content or policy deliberately deferred. It must not rely on a generic
-existing certificate/capstone feature as proof of FDE readiness.
-
-**No Arena action permitted until received:** do not create a capstone, rubric, viva flow,
-certificate rule, eligibility calculation, learner claim, schema, API/frontend change, or test.
-
-## 5. Return format
-
-Return only the completed shared receipt and the two approved package references/version digests:
+This intake therefore asks for **ratification of the existing Vault content set**, not a duplicate
+content package, rewrite, or re-upload. The audited manifest fingerprint is:
 
 ```text
-P4_APPROVED_PACKAGE_ID=<identifier>
-P4_APPROVED_PACKAGE_SHA256=<digest>
-P4_FOUNDER_APPROVAL=<name and date>
-P4_NAMED_SME_APPROVAL=<name, role, and date>
-
-P5_APPROVED_PACKAGE_ID=<identifier>
-P5_APPROVED_PACKAGE_SHA256=<digest>
-P5_FOUNDER_APPROVAL=<name and date>
-P5_NAMED_SME_APPROVAL=<name, role, and date>
+FDE_APPARATUS_AUDIT_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
 ```
 
-Arena will then record the receipt and propose—not automatically implement—the smallest source-only
-contract required by the approved materials.
+The fingerprint is an audit reference only until expressly ratified. This intake itself does not
+change any existing document from `draft`, approve a learner claim, authorize a Platform/API source
+change, test, runtime/database/cloud/configuration operation, deployment, certificate issuance, or
+P4/P5/G1 `PASS`.
 
-## 6. Current disposition
+## 2. Existing content references — no re-supply requested
+
+| Package | Existing audited source | Current factual state |
+|---|---|---|
+| P4 assessment package | Five mastery banks in `03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/` | 36 canonical-chapter coverage rows; 252 MCQ and 84 SA entries; all five documents are `draft` |
+| P5 summative package | `03_Capstone/FDE-Capstone-Brief-v1.0.md`, `02_Apparatus/Rubrics/FDE-Capstone-Rubric-v1.0.md`, `02_Apparatus/Rubrics/FDE-Viva-Rubric-v1.0.md`, and `02_Apparatus/Faculty-Protocol/FDE-Exception-Protocol-v1.0.md` | Capstone, rubric, viva, and assessor materials are present; all four documents are `draft` |
+| Governing context | `FDE-Programme-Blueprint-v1.0.md` and `FDE-CAS-Addendum-v1.0.md` | Assessment/capstone model and apparatus boundary; both are `draft` |
+
+No assessment question, answer key, rubric anchor, capstone criterion, scenario, eligibility rule, or
+learner-facing claim is reproduced in this intake.
+
+## 3. Ratification receipt required
+
+The Founder and a named subject-matter expert (SME) must supply an explicit disposition for the
+**exact manifest digest above**. The receipt must name the Founder and SME, give the SME's role/domain
+expertise, and state a date and approval or decline. A generic title, unnamed "SME", verbal approval,
+or reference without the manifest digest does not satisfy the receipt.
+
+The ratification must cover these existing-source findings without inventing replacement content:
+
+1. **P4 coverage form.** The source has 36 coverage rows. Fifteen F1/F2 rows state aggregate item
+   counts; twenty-one F3/F4/F5 rows state unit-local item ranges. State whether those existing rows
+   are accepted as the authoritative per-chapter coverage binding, or declined pending a separately
+   approved authoritative reference. Arena must not infer an item mapping.
+2. **P4 density variance.** Blueprint §4.3 states a 216-MCQ/72-SA target; the existing banks hold
+   252 MCQ/84 SA because F3 and F4 each retain 27/9 per-unit density. State whether that documented
+   variance is accepted or declined. This is a ratification decision, not a request to edit content.
+3. **P5 certificate policy.** The audited FDE set contains the capstone/viva result path, but does not
+   itself state issuance authority, revocation/correction, appeal, or exact final learner-facing
+   credential-claim policy. State either the identifier/digest of the governing policy, or that those
+   elements are deliberately deferred. A deferral keeps P5 blocked and authorizes no learner claim.
+4. **Change rule.** Founder and named-SME reapproval is required if a ratified content/scoring/
+   eligibility rule changes.
+
+## 4. Return format
+
+Return the completed receipt below. It is deliberately limited to a ratification disposition; do not
+recreate or attach the existing content.
 
 ```text
-P4_ASSESSMENT_CONTENT: APPROVAL MATERIAL REQUESTED — NOT YET RECEIVED
-P5_CAPSTONE_RUBRIC_CRITERIA: APPROVAL MATERIAL REQUESTED — NOT YET RECEIVED
+FDE_APPARATUS_MANIFEST_SHA256=f0382bf10d6cb324a081b5e41b3e5243952e77f273e3ab7a49368a6401703d56
+FOUNDER_RATIFICATION=<Founder name, date, and explicit approve/decline statement for this digest>
+NAMED_SME_RATIFICATION=<SME full name, role/domain expertise, date, and explicit approve/decline statement for this digest>
+
+P4_COVERAGE_ROW_DISPOSITION=<accept existing 36-row form | decline; authoritative reference required>
+P4_DENSITY_VARIANCE_DISPOSITION=<accept 252 MCQ / 84 SA existing-bank variance | decline>
+P5_CERTIFICATE_POLICY_DISPOSITION=<governing policy identifier and digest | deliberately deferred; P5 remains blocked>
+```
+
+## 5. Current disposition
+
+```text
+P4_EXISTING_ASSESSMENT_CONTENT: PRESENT — RATIFICATION NOT ESTABLISHED
+P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — RATIFICATION NOT ESTABLISHED
 P4: BLOCKED — NOT PASS
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5

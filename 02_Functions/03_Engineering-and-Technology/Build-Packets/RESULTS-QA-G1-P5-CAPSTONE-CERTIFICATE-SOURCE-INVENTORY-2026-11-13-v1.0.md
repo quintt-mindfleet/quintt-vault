@@ -13,6 +13,7 @@ related:
   - "[[BUILD-QA-G1-P5-FDE-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-v1.0]]"
   - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0]]"
+  - "[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]"
 tags: [result, quintuple-academy, G1, P5, fde, capstone, certificate, source-only]
 ---
 
@@ -49,18 +50,29 @@ classifier**. This does not prove that generic or differently named capstone/cer
 absent, and it does not prove any FDE rubric, viva, certificate eligibility, assessor, learner-facing
 claim, or P5 acceptance condition. It supplies no basis for inventing/implementing such content.
 
-## Current blocker
+## Vault-apparatus reconciliation and current blocker
 
-The Founder selected the approval-material route. P5 therefore requires the completed named
-Founder/named-SME receipt and approved FDE capstone/rubric/viva/certificate package described in
-`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]` before any content or source implementation
-can be proposed. No further P5 source implementation, test, OpenCode action, API/frontend change,
-migration, CI, deployment, database/cloud/configuration operation, or P5 `PASS` is authorized by
-this inventory.
+The zero-path result is limited to the Platform tree and does not mean FDE capstone/rubric/viva
+content is absent. The separate read-only Vault audit confirms that the Founder-created capstone
+brief, capstone rubric, viva rubric, and assessor/exception protocol already exist at
+`03_Verticals/09_FDE-Programme`; see
+`[[RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0]]`. No content needs to be recreated,
+attached, or supplied again.
+
+The audit also records that all four documents are `draft`, the required Founder/named-SME
+ratification receipt is not present, and the audited FDE set does not itself state certificate
+issuance authority, revocation/correction, appeal, or an exact final learner-facing credential
+claim. The remaining safe action is the narrow ratification/policy disposition in
+`[[BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0]]`—not content authoring or a source change.
+
+No P5 source implementation, test, OpenCode action, API/frontend change, migration, CI, deployment,
+database/cloud/configuration operation, learner claim, certificate issuance, or P5 `PASS` is
+authorized by this inventory or audit.
 
 ```text
 P5_FDE_CAPSTONE_CERTIFICATE_SOURCE_INVENTORY: PASS — NO CANDIDATE PATHS
-P5_CAPSTONE_RUBRIC_CRITERIA: BLOCKED — FOUNDER DECISION AND NAMED SME APPROVAL REQUIRED
+P5_EXISTING_CAPSTONE_RUBRIC_VIVA_APPARATUS: PRESENT — DRAFT / RATIFICATION NOT ESTABLISHED
+P5_CERTIFICATE_POLICY_ELEMENTS_IN_AUDITED_SET: INCOMPLETE
 P5: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
 ```
