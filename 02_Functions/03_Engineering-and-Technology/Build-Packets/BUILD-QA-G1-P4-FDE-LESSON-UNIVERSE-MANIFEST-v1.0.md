@@ -46,10 +46,12 @@ authorize:
 The committed learner-content SQL remains historical source layout for this static source task only.
 It is not authority to access Supabase or an active runtime.
 
-> **Active execution note — 2026-11-13:** Sections S1 through S3f below are retained only as
-> historical evidence. **Do not execute any command in those sections.** The sole active command is
-> the `S3g — pinned mapping capture` block near the end of this packet. It must run only from the
-> clean `academy-platform-p4-fde-manifest` worktree; never from the active P3 checkout.
+> **Active execution note — 2026-11-13:** Sections S1 through S3g are retained only as historical
+> evidence. **Do not execute any command in those sections.** The S3g `TOP_LEVEL_CHAPTER_V3` run
+> stopped safely at `FDE_DOCUMENT_COUNT`; no further source parser is pre-authorized. A new Founder
+> decision is required before an alternative capture path is designed. The standing OpenCode control
+> prohibits its access to migrations, so OpenCode cannot be delegated this migration-object task
+> without an explicit, narrowly recorded exception.
 
 ## 3. S1 — FDE lesson-source and static-test-layout capture
 
@@ -921,16 +923,13 @@ fi
 unset baseline migration current_branch current_status
 ```
 
-**Expected result:** `P4_FDE_MANIFEST_S3G_PARSER_REVISION=TOP_LEVEL_CHAPTER_V3`, exactly 36 lines
-in the form `MAPPING|F1.1.1|uuid` (with the established chapter-ID formatting), counts of
-72/36/36/36, and `P4_FDE_MANIFEST_S3G_CAPTURED`. The only permitted emitted source identities are
-chapter IDs and explicit `lessons.id` UUIDs. No source edit is authorized by this capture.
+**Executed result:** the active revision marker was emitted and the parser stopped at
+`P4_FDE_MANIFEST_S3G_STOP reason=FDE_DOCUMENT_COUNT`. It printed no mapping or source content. The
+V3 parser is retired and must not be rerun or altered further without a new Founder decision.
 
-**Stop condition:** any `P4_FDE_MANIFEST_S3G_STOP` marker, any output other than the allowed
-markers/counts/mapping lines, a dirty checkout, or a missing object is a stop. Do not alter the
-parser to force a result. Do not inspect, print, copy, or classify learner content. Do not fetch,
-pull, switch branches, edit files, run Node/npm/tests, inspect configuration/environment, or access
-database/cloud/service.
+**Current stop condition:** no additional P4 source parsing is authorized. Do not inspect, print,
+copy, or classify learner content; fetch, pull, switch branches, edit files, run Node/npm/tests;
+or access database/cloud/service. The standing OpenCode control also prohibits migration access.
 
 ## 4. Pending implementation — not authorized
 
@@ -943,7 +942,7 @@ SME-approved assessment content.
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G DOLLAR-QUOTE-AWARE CHAPTER-TO-LESSONS.ID CAPTURE REQUIRED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: S3G V3 SAFE STOP / FOUNDER CAPTURE-PATH DECISION REQUIRED
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -967,3 +966,4 @@ G1: BLOCKED — P3, P4, P5
 | v1.0 | 2026-11-13 | The prior guarded cleanup correctly stopped. A follow-up metadata-only diagnostic confirmed the P4 worktree HEAD is pinned, has zero tracked/untracked entries, and neither reported implementation file exists. No source cleanup mutation occurred; the worktree is now an eligible clean location for S3g. |
 | v1.0 | 2026-11-13 | The first S3g run stopped at `CHAPTER_LITERAL_CARDINALITY` without emitting source content or mappings. The all-dollar-literal mask remains the correct boundary, but broad regex scanning is replaced with a top-level JSON `chapter_id` field read. Only this corrected S3g rerun is authorized; no implementation is authorized. |
 | v1.0 | 2026-11-13 | The JSON-field S3g revision stopped at `FDE_DOCUMENT_COUNT` without outputting source content or mappings. Its additional `kind` classifier was too strict. The active correction identifies masked dollar-quoted JSON documents solely by valid top-level FDE `chapter_id`, retains the same pinned-object/output-safety boundaries, and emits `TOP_LEVEL_CHAPTER_V3` before any bounded result. |
+| v1.0 | 2026-11-13 | `TOP_LEVEL_CHAPTER_V3` executed and again stopped at `FDE_DOCUMENT_COUNT` without outputting a mapping or content. Repeated speculative parser changes are retired. Further capture requires a new Founder decision. OpenCode remains prohibited from migration access unless the Founder records a narrow exception with output, storage, and no-mutation limits. |
