@@ -1,7 +1,7 @@
 ---
 title: "QA G1/P4/P5 FDE Source Implementation Result"
 type: result
-status: source-only-implemented-ci-pass-source-review-complete-merge-gate-pending
+status: source-only-implemented-main-merged-later-acceptance-pending
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -104,16 +104,17 @@ REVIEW_HEAD=ac046620be3577344a5600fa92b8630b3fe02c76
 The normal review PR is open as Academy Platform [#24](https://github.com/quintt-ai/academy-platform/pull/24),
 from `feat/p4-p5-fde-contracts` into `main`. Founder browser review records two commits, four changed
 files, no conflicts, no review conversation, and one successful `Academy Platform CI / build-and-test`
-check (28 seconds). The Founder reported normal source review complete on 2026-11-13. This remains
-CI/source-review evidence only: merge is a later gate and is not authorized by the source-only packet.
-No certificate issuance, public verification, learner credential claim, revocation/correction, appeal,
-migration, deployment, or runtime behavior is implemented or evidenced by this result.
+check (28 seconds). The Founder reported normal source review complete on 2026-11-13 and authorized
+the normal merge gate. PR #24 merged at `2026-11-17T20:16:10Z` into Academy Platform `main` commit
+`cfb148cb989baa10c4fe723447138fea4cc0e89e`. This remains source/CI/merge evidence only. No certificate
+issuance, public verification, learner credential claim, revocation/correction, appeal, migration,
+deployment, or runtime behavior is implemented or evidenced by this result.
 
 ## 5. Current disposition
 
 ```text
-P4_PLATFORM_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTED / PR #24 OPEN / CI PASS / SOURCE REVIEW COMPLETE / MERGE GATE PENDING / NOT PASS
-P5_CAPSTONE_VIVA_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTED / CERTIFICATE UNAVAILABLE / PR #24 OPEN / CI PASS / SOURCE REVIEW COMPLETE / MERGE GATE PENDING / NOT PASS
+P4_PLATFORM_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTED_MAIN cfb148c / NOT PASS
+P5_CAPSTONE_VIVA_IMPLEMENTATION: SOURCE-ONLY IMPLEMENTED_MAIN cfb148c / CERTIFICATE UNAVAILABLE / NOT PASS
 P3: PR REVIEW PENDING — NO MERGE
 G1: BLOCKED — P3, P4, P5 NORMAL REVIEW AND LATER ACCEPTANCE
 ```
