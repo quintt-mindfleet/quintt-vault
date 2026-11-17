@@ -1,7 +1,7 @@
 ---
 title: "BUILD-QA-G1-P4 — FDE lesson-universe manifest"
 type: build-packet
-status: pinned-baseline-object-capture-authorized
+status: source-layout-capture-authorized
 version: v1.0
 date: 2026-11-13
 gate: G1
@@ -148,6 +148,60 @@ absent, or the stop marker appears, return the marker and any non-sensitive bran
 already printed. Do not fetch, pull, switch branches, edit source, execute Node/npm/tests, inspect
 configuration/environment, access database/cloud/service, or widen into assessment content.
 
+### S1b outcome and S2 — static source-layout capture (authorized, no mutation)
+
+S1b returned `P4_FDE_MANIFEST_BASELINE_OBJECT_CAPTURED` at the pinned baseline
+`d94db1163126ba3264be053defe405b1e4b72519` while preserving the active P3 feature branch. It
+confirms the learner-content migration is present and that Platform has an existing Node static
+contract-test pattern under `contracts/analytics/`. No existing FDE manifest or FDE static test is
+present in the captured paths, so the analytics files must remain untouched.
+
+The displayed migration text confirms `chapter_id` is carried in the committed FDE source. The output
+is intentionally only a bounded first slice and does **not** itself enumerate all 36 stable
+chapter/lesson pairs or establish assessment-bank content, keys, source quotes, scoring, or approval.
+Those remain outside the manifest and outside P4 completion.
+
+S2 reads only the pinned baseline's `contracts/package.json` and existing analytics contract/test
+source to select a compatible, source-only manifest/test layout. It does not execute Node/npm, read
+any root package/configuration/environment file, import application code, access a database/cloud/
+service, or mutate a checkout.
+
+**Machine / terminal:** Founder Mac, the same clean non-production Academy Platform terminal. Leave
+its active P3 branch unchanged.
+
+```zsh
+cd '/Users/ag/AG Folder/Quintuple/Devlopment/Repositories/In-house/MindFleet Academy/academy-platform'
+
+baseline='d94db1163126ba3264be053defe405b1e4b72519'
+current_branch="$(git branch --show-current 2>/dev/null)"
+current_status="$(git status --porcelain 2>/dev/null)"
+
+if [ -n "$current_branch" ] \
+  && [ -z "$current_status" ] \
+  && git cat-file -e "${baseline}:contracts/package.json" 2>/dev/null \
+  && git cat-file -e "${baseline}:contracts/analytics/read-models.mjs" 2>/dev/null \
+  && git cat-file -e "${baseline}:contracts/analytics/read-models.test.mjs" 2>/dev/null; then
+  printf '%s\n' 'P4_FDE_MANIFEST_LAYOUT_BEGIN'
+  printf '%s\n' "CURRENT_BRANCH=${current_branch}"
+  git show "${baseline}:contracts/package.json" | sed -n '1,220p'
+  git show "${baseline}:contracts/analytics/read-models.mjs" | sed -n '1,280p'
+  git show "${baseline}:contracts/analytics/read-models.test.mjs" | sed -n '1,360p'
+  printf '%s\n' 'P4_FDE_MANIFEST_LAYOUT_CAPTURED'
+else
+  printf '%s\n' 'P4_FDE_MANIFEST_LAYOUT_STOP'
+fi
+
+unset baseline current_branch current_status
+```
+
+**Expected result:** current P3 branch preservation marker, the contracts package/test metadata and
+existing static-test style, followed by `P4_FDE_MANIFEST_LAYOUT_CAPTURED`.
+
+**Stop condition:** if the working tree is dirty, any listed Git object is absent, or the stop marker
+appears, return only the marker and non-sensitive branch information already printed. Do not fetch,
+pull, switch branches, edit files, run Node/npm/tests, inspect root package/configuration/environment,
+or access database/cloud/service.
+
 ## 4. Intended later source-only implementation, not yet authorized
 
 Only after S1 identifies the existing static-test layout may Arena propose exact files and a minimal
@@ -166,7 +220,7 @@ blocker: Founder and named SME-approved assessment content is still required bef
 ## 5. Current disposition
 
 ```text
-P4_FDE_LESSON_UNIVERSE_MANIFEST: S1 BRANCH GUARD STOPPED / PINNED BASELINE OBJECT CAPTURE AUTHORIZED
+P4_FDE_LESSON_UNIVERSE_MANIFEST: PINNED BASELINE SOURCE CAPTURED / STATIC LAYOUT CAPTURE ACTIVE
 P4_ASSESSMENT_CONTENT: BLOCKED — FOUNDER AND NAMED SME APPROVAL REQUIRED
 P4: BLOCKED — NOT PASS
 G1: BLOCKED — P3, P4, P5
@@ -178,3 +232,4 @@ G1: BLOCKED — P3, P4, P5
 |---|---|---|
 | v1.0 | 2026-11-13 | Founder-directed automatic tracker progression records the next P4 safe source-only preflight. It is limited to FDE learner-content identity and test-layout capture; it neither invents assessment content nor authorizes an implementation, runtime, database, cloud, CI, deployment, or P4 completion. |
 | v1.0 | 2026-11-13 | S1 correctly stopped at the active P3 Platform feature branch before any source read or mutation. S1b uses the already-inventoried local Git baseline object only, avoiding a branch switch, fetch, configuration read, test, or P3 working-tree change. |
+| v1.0 | 2026-11-13 | S1b passed at pinned baseline `d94db116`: the learner-content source and generic Node contract-test layout were captured while the P3 checkout remained unchanged. The initial output does not enumerate all 36 pairs or establish any assessment content; S2 is limited to the existing contracts package/module/test style before any manifest path is proposed. |

@@ -97,4 +97,4 @@ preflight-only scope is now recorded in
 `[[BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0]]`. Its first branch guard correctly stopped
 on the active P3 feature checkout before any source read or mutation; the packet now uses the
 already-inventoried pinned local Git baseline object without switching the P3 branch. No content/SME
-claim may accompany it.
+claim may accompany it. Its branch-preserving pinned-baseline capture passed at `d94db116`; only the learner-content source and generic static-contract layout were observed. The next source-only step reads the pinned contracts package/module/test style before proposing any new manifest/test path.
