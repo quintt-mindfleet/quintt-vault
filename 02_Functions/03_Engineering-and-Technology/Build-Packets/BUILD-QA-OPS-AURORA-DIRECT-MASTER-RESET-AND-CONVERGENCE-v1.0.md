@@ -1,0 +1,88 @@
+---
+title: "BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence"
+type: build-packet
+status: founder-authorized-stage-2-master-reset
+version: v1.0
+date: 2026-11-13
+owner: Founder local terminal
+review_owner: Arena 1
+classification: restricted-ops
+related:
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+  - "[[RESULTS-QA-OPS-AURORA-ROTATION-PREFLIGHT-2026-11-13-v1.0]]"
+  - "[[BUILD-QA-G1-P2-LIVE-AURORA-CATALOG-AUDIT-v1.0]]"
+tags: [build-packet, academy, aurora, master-password-reset, api, tutor, founder-only]
+---
+
+# BUILD-QA-OPS — direct Aurora master reset and API/Tutor convergence
+
+> **Packet class: Founder-directed production credential recovery.** It records the Founder's
+> direct instruction to reset the official Aurora master credential first and then manually
+> converge API and Tutor. This is a new packet: the earlier value-free convergence preflight
+> stopped and its approval remains expired.
+
+## 1. Authorization and acknowledged order
+
+On 2026-11-13, the Founder explicitly directed the following order: change the master database
+password using a private manual prompt, then rotate API and Tutor using a private manual prompt.
+The Founder holds the sole encrypted record of the candidate password.
+
+The Founder acknowledges that database-dependent API/Tutor connections can experience a bounded
+interruption between a successful Aurora reset and successful runtime convergence. No reset occurs
+unless the Founder personally enters the candidate at the no-echo prompt; the value is never
+provided to Arena.
+
+## 2. Scope
+
+This packet authorizes only:
+
+1. a direct control-plane reset of `academy-prod`'s `academy_admin` master credential;
+2. waiting for the Aurora cluster to become available again;
+3. blind, manual API/Tutor convergence using the same Founder-entered candidate; and
+4. secret-free verification, cleanup, then the separately approved P2 read-only audit.
+
+It does not authorize password retrieval, old-password testing, secret/configuration-value display,
+AWS topology/security changes, database schema/data change, application-code deployment, or an IAM
+database-authentication redesign.
+
+## 3. Password-handling controls
+
+- The Founder must paste the previously saved 48-character alphanumeric candidate into a no-echo
+  prompt only. The prompt is local to the Founder's terminal; no value is printed.
+- The password must travel to the AWS CLI only as standard input to `--cli-input-json file:///dev/stdin`,
+  never as a command argument, exported environment variable, shell-history entry, or temporary
+  file.
+- A command may report only the defined secret-free marker. Its variables are unset before it
+  returns.
+- The later service-convergence procedure must again request the password at a no-echo prompt;
+  it must not transmit a local shell value to the host or print an old/new connection value.
+
+## 4. Ordered execution and markers
+
+| Stage | Action | Permitted result |
+|---|---|---|
+| 2A | Founder enters candidate at local no-echo prompt; AWS CLI submits the live master-password reset for `academy-prod` with immediate apply | `AURORA_MASTER_PASSWORD_RESET_ACCEPTED` or `AURORA_MASTER_PASSWORD_RESET_STOP` |
+| 2B | Read-only status wait confirms the same cluster is available | `AURORA_MASTER_PASSWORD_AVAILABLE` or `AURORA_MASTER_PASSWORD_AVAILABILITY_STOP` |
+| 2C | Founder enters the same candidate at a remote no-echo prompt; a reviewed blind rewrite converges API/Tutor and recreates each service | `AURORA_ROTATION_API_PASS` and `AURORA_ROTATION_TUTOR_PASS`, or `AURORA_ROTATION_SERVICE_STOP` |
+| 2D | Private `psql` accepts the Founder-entered candidate; cleanup completes | `AURORA_ROTATION_PSQL_PASS` and `AURORA_ROTATION_CLEANUP_PASS`, or `AURORA_ROTATION_PSQL_STOP` / `AURORA_ROTATION_SERVICE_STOP` |
+
+Each following stage is prohibited until the prior stage's `PASS` marker is recorded. A `STOP`
+requires no retry, target substitution, secret inspection, or extra password reset without a fresh
+Founder decision.
+
+## 5. Gate boundary
+
+A completed reset/convergence may restore access needed for P2, but is not P2 catalog/ledger
+evidence. The disposition remains:
+
+```text
+P2_SOURCE_CONTRACT: PASS
+P2_PRODUCTION_EVIDENCE: BLOCKED until the separate read-only audit passes
+G1: BLOCKED
+```
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-13 | Founder-directed direct master-password reset first, followed by manual API/Tutor convergence. Records no-echo/stdin-only custody and strict per-stage stop boundaries. |
