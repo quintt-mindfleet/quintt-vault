@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: path-a-protocol-drafted-execution-decision-pending-platform-proof-blocked-browser-evidence-pending
+status: path-a-schema-capture-approved-platform-proof-blocked-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -16,6 +16,7 @@ infra_baseline_design_captured_date: 2026-11-13
 founder_path_b_provenance_authority_date: 2026-11-13
 platform_path_b_evidence_captured_date: 2026-11-13
 founder_path_a_protocol_design_authority_date: 2026-11-13
+founder_path_a_execution_authority_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -37,6 +38,7 @@ related:
   - "[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]"
   - "[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]"
+  - "[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -64,10 +66,12 @@ recorded in `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`. Founder s
 `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` confirms that no qualifying
 canonical artifact exists in tracked Platform source.
 
-Founder has now approved/drafted **Path A protocol design only**:
-`[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`. It establishes later execution
-safety gates but does not authorize a Terminal command, database read, capture or artifact creation. A
-separate Founder execution decision remains required.
+Founder approved/drafted **Path A protocol design**:
+`[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`, and then separately approved one
+guarded Local Mac execution using an existing undisclosed `DATABASE_URL` environment variable
+(`[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`). The approved operation is
+limited to private local schema-only candidate capture and no-secret role metadata; it may not read
+application rows, mutate production, create a repository artifact or perform deployment work.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -286,25 +290,25 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Infra Lane — no-code design | Defined the required isolated baseline contract and rejected unsafe provenance models. No compliant artifact is yet demonstrated. | `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]` | Path B evidence audit approved. |
 | Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | Evidence completed; no artifact found. |
 | Platform Lane — Path B evidence | Inspected all tracked candidate artifact classes; no frozen, data-free, load-once pre-candidate artifact exists. Candidate migration has no experimental-version source dependency. | `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` | Path B negative; Path A protocol drafted. |
-| Founder / Vault | Approved and drafted a no-execution Path A schema-only capture protocol. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]` | **Separate execution decision required.** |
+| Founder / Vault | Approved/drafted Path A protocol, then approved one guarded Local Mac schema-only execution using an existing undisclosed `DATABASE_URL`. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]` | Direct Terminal packet authorised; no mutation or repository artifact. |
 
 ## Next routed packets
 
-1. **After separate Founder execution approval: Path A schema-only capture packet — Local Mac Terminal
-   only.** It will be direct executable code, not an English prompt. It may perform one bounded,
-   read-only schema-only capture under the drafted fail-closed gates; it may not read rows, create an
-   artifact in a repository, alter production or access AWS/deployment controls.
+1. **`PATH-A-SCHEMA-ONLY-CAPTURE-01` — Local Mac Terminal only.** This is direct executable code, not
+   an English/Arena prompt. It performs one bounded, read-only schema-only capture and no-secret role
+   metadata capture under fail-closed gates. It may not read application rows, create a repository
+   artifact, alter production or access AWS/deployment controls.
 2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
    Terminal command and not an Arena-agent inference. It remains the sole learner Analytics pre-code
    packet.
 
-No PR/merge-to-`main`, API HTTP regression, local Mac activity or release/deployment action may begin
-until Founder separately authorizes and accepts Path A execution, a safe baseline is separately
-approved/implemented, the Platform proof is executed, the API HTTP regression returns, and Vault
-reviews migration sequence/rollback evidence. No learner Analytics API or Frontend implementation
-prompt may be issued until the fresh Browser Contract Manifest is returned and reviewed.
+No PR/merge-to-`main`, API HTTP regression or release/deployment action may begin until the Path A
+capture is accepted, a safe baseline is separately approved/implemented, the Platform proof is
+executed, the API HTTP regression returns, and Vault reviews migration sequence/rollback evidence. No
+learner Analytics API or Frontend implementation prompt may be issued until the fresh Browser Contract
+Manifest is returned and reviewed.
 
-**CONTRACT LOCK UPDATE — PATH A PROTOCOL IS DRAFTED BUT NOT EXECUTABLE; NO BASELINE CREATION, MERGE,
-PRODUCTION DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**
+**CONTRACT LOCK UPDATE — PATH A GUARDED LOCAL SCHEMA-ONLY CAPTURE IS FOUNDER-APPROVED; NO BASELINE
+CREATION, MERGE, PRODUCTION MUTATION, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**

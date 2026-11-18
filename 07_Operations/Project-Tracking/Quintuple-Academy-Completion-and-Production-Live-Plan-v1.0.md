@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.3
+version: v3.4
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -29,6 +29,7 @@ related:
   - "[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]"
   - "[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]"
   - "[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]"
+  - "[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -94,7 +95,7 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Path A protocol drafted; execution decision pending
+### 1.2.1 API and Platform contract-lock — guarded Path A schema-only capture approved
 
 The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
 
@@ -110,8 +111,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`;
 - `[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]`;
-- `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; and
-- `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`.
+- `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; and
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`.
 
 The Platform Lane reports one source-only candidate migration,
 `20261118170637_admin_entitlements_read_columns`, committed/pushed as `51115f8a`. It grants the
@@ -141,11 +143,13 @@ with real role/helper/RLS/ACL fidelity in the candidate source tree. It also con
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The source candidate remains proof-blocked and unmerged.
 
-**Path A protocol is drafted, not executable.** It defines only the eventual fail-closed, read-only,
-schema-only capture boundary: no rows, clones, replay, role/global dump, secrets, raw artifact sharing
-or repository output. A separate Founder decision is required before it can become a Local Mac Terminal
-packet. No Terminal/local Mac execution, database access, artifact creation, baseline creation, merge
-or deployment is authorised now.
+**Guarded Path A execution is approved.** The Founder may run exactly one direct Local Mac Terminal
+schema-only capture using an existing undisclosed `DATABASE_URL` environment variable. It is limited to
+private local `public`/`auth` DDL candidate capture and no-secret minimum role/membership metadata. It
+must fail closed and destroy local candidates on any pre-flight, capture or hygiene-scan failure; no
+rows, global-role dump, secrets, raw output sharing, repository artifact, baseline creation, merge or
+deployment are authorised. The resulting sanitized summary/hashes return to Vault before any next
+decision.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
