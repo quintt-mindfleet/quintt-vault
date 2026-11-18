@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: platform-proof-blocked-baseline-design-decision-pending-browser-evidence-pending
+status: infra-baseline-design-approved-platform-proof-blocked-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -11,6 +11,7 @@ platform_admin_design_captured_date: 2026-11-13
 founder_admin_approval_date: 2026-11-13
 platform_admin_implementation_reported_date: 2026-11-13
 infra_baseline_readiness_captured_date: 2026-11-13
+founder_baseline_design_authority_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -26,7 +27,8 @@ related:
   - "[[Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]"
   - "[[Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]"
   - "[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]"
-  - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]
+  - "[[Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]"
+  - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
 
@@ -48,8 +50,9 @@ column-specific entitlement SELECT capability only; no API change was made.
 The required disposable proof is blocked because the completed Infra readiness audit found no
 already-safe Platform-compatible non-production baseline
 (`[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]`). The candidate branch is therefore not
-merge- or release-ready. Founder must decide whether Infra Lane may produce a no-code design for a
-new dedicated baseline; no baseline creation is currently authorised.
+merge- or release-ready. Founder has approved Infra Lane **no-code design authority only**, recorded in
+`[[Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]`; no baseline creation is
+authorised.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -263,14 +266,15 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Platform Lane — final design | Concluded the exact 15 column-specific SELECT capability is sufficient for both unmodified queries, including `COUNT(*)`; defined synthetic disposable-baseline proof and release/rollback boundary. | `[[Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]` | Founder-approved limited implementation/proof scope. |
 | Founder | Approved the exact 15-column forward-only Platform migration and focused synthetic disposable-baseline proof only. | `[[Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]` | Source implementation/proof packet authorised; no production action. |
 | Platform Lane — implementation | Added/pushed one reported migration, `20261118170637_admin_entitlements_read_columns`, at reported commit `51115f8a`. Static diff checks pass; no test baseline existed. | `[[Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]` | **Proof blocked; not merge- or release-ready.** |
-| Infra Lane — readiness audit | Inspected all declared candidates and found no safe non-production PostgreSQL-compatible disposable baseline. | `[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]` | **Founder baseline-governance decision required.** |
+| Infra Lane — readiness audit | Inspected all declared candidates and found no safe non-production PostgreSQL-compatible disposable baseline. | `[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]` | Founder approved no-code baseline design only. |
+| Founder | Approved no-code Infra Lane baseline design authority; no baseline implementation/creation. | `[[Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]` | `INFRA-DISPOSABLE-BASELINE-DESIGN-01` authorised. |
 
 ## Next routed packets
 
-1. **After Founder design authority only: `INFRA-DISPOSABLE-BASELINE-DESIGN-01` — relay to Arena 2
-   Infra Lane.** No-code source/design task only. It may define, but not create, a dedicated isolated
-   baseline and its provenance/lifecycle/teardown boundary. It must not modify source, create
-   infrastructure, run AWS/database commands or access production.
+1. **`INFRA-DISPOSABLE-BASELINE-DESIGN-01` — relay to Arena 2 Infra Lane.** No-code source/design task
+   only. It may define, but not create, a dedicated isolated baseline and its provenance/lifecycle/
+   teardown boundary. It must not modify source, create infrastructure, run AWS/database commands or
+   access production.
 2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -278,10 +282,10 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
    packet.
 
 No PR/merge-to-`main`, API HTTP regression, local Mac activity or release/deployment action may begin
-until Founder resolves baseline governance, a safe disposable baseline is later approved/available, the
-Platform proof is executed, the API HTTP regression returns, and Vault reviews migration
+until the no-code baseline design returns, Founder separately approves a safe baseline implementation,
+the Platform proof is executed, the API HTTP regression returns, and Vault reviews migration
 sequence/rollback evidence. No learner Analytics API or Frontend implementation prompt may be issued
 until the fresh Browser Contract Manifest is returned and reviewed.
 
-**CONTRACT LOCK UPDATE — NO SAFE DISPOSABLE BASELINE EXISTS; FOUNDER BASELINE-GOVERNANCE DECISION IS
-REQUIRED. NO MERGE, PRODUCTION DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**
+**CONTRACT LOCK UPDATE — INFRA NO-CODE BASELINE DESIGN IS FOUNDER-APPROVED; NO BASELINE CREATION,
+MERGE, PRODUCTION DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**
