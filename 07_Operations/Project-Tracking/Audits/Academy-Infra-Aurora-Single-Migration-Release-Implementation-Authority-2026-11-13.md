@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: merged-offline-diagnostic-failed-safe-platform-static-attestation-pending
+status: merged-platform-attestation-passed-infra-verifier-static-review-pending
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -26,6 +26,8 @@ related:
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -111,11 +113,12 @@ That separately authorised offline-only readiness diagnostic was executed once a
 `forward_artifact_verification`, without executor preflight or a migration
 (`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). It is consumed.
 
-The current route is the Platform-only immutable Git-object attestation in
-`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It must resolve
-the forward artifact checksum/path discriminator before any Infra manifest/verifier source review. It
-cannot unlock the one-migration apply packet; only a future, separately authorised revised executor
-preflight PASS could do so.
+Platform Lane passed the immutable Git-object attestation: the forward artifact path/SHA-256 matched
+and its worktree was not mutated
+(`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The current
+route is `[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`, the focused
+Infra manifest/verifier/structured-output review. It cannot unlock the one-migration apply packet; only a
+future, separately authorised revised executor preflight PASS could do so.
 
 **INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY
 WITHOUT MUTATION. NO EXECUTOR/DATABASE RETRY OR PRODUCTION EXECUTION IS AUTHORISED.**

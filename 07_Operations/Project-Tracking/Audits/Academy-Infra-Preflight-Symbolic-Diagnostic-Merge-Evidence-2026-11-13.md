@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence"
 type: infra-source-merge-evidence
-status: merged-offline-diagnostic-failed-safe-platform-static-attestation-pending
+status: merged-platform-attestation-passed-infra-verifier-static-review-pending
 merged_date: 2026-11-13
 repository: quintt-ai/academy-infra
 pull_request: 3
@@ -17,6 +17,8 @@ related:
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, infra, preflight, diagnostics, source-merge, release]
@@ -57,10 +59,11 @@ Neither preflight packet may be retried. The one separately authorised offline-o
 diagnostic was also consumed at `forward_artifact_verification`, without executor preflight or a migration
 (`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`).
 
-The next route is the Platform-only immutable Git-object attestation in
-`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It must resolve
-the pinned Platform artifact discriminator before any Infra manifest/verifier source review. It cannot
-unlock apply.
+Platform Lane passed the immutable Git-object attestation: the forward artifact path/SHA-256 matched
+and its worktree was not mutated
+(`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The next route
+is `[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`, the focused Infra
+manifest/verifier/structured-output review. It cannot unlock apply.
 
 **SYMBOLIC DIAGNOSTIC SOURCE REMAINS MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY WITHOUT
 MUTATION; NO RETRY, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

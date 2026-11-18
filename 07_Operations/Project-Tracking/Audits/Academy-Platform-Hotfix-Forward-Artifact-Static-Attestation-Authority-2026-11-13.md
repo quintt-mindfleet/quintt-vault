@@ -1,9 +1,13 @@
 ---
 title: "Academy Platform Hotfix — Forward Artifact Static Attestation Authority"
 type: delegated-platform-source-static-attestation-authority
-status: authorised-awaiting-platform-lane-source-only-result
+status: completed-pass-infra-verifier-static-review-pending
 recorded_date: 2026-11-13
+attested_date: 2026-11-13
 packet_id: PLATFORM-HOTFIX-FORWARD-ARTIFACT-STATIC-ATTESTATION-01
+sanitized_status: pass
+forward_artifact_checksum_match: true
+worktree_mutated: false
 owner_lane: arena-2-platform-lane
 repository: academy-platform
 immutable_platform_main: 8b71c918e03402e7327b49da00bf24224e1764a9
@@ -13,6 +17,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -77,5 +83,15 @@ On a PASS, Vault routes a separate Infra-only source review of the pinned manife
 a FAILED checksum comparison or missing object, stop: the forward artifact is immutable and no edit,
 replacement, Local Mac retry, apply/revoke or manual SQL action is authorised.
 
-**PLATFORM-ONLY STATIC ATTESTATION AUTHORISED — NO SOURCE CHANGE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
-LOCAL MAC OPERATION OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed result
+
+Platform Lane returned PASS: the actual forward artifact SHA-256 equals the immutable expected digest and
+its worktree was not mutated. The attestation outcome is recorded in
+`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`.
+
+The active next gate is
+`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`. It is source-only and
+cannot authorise a Local Mac retry, apply or revocation.
+
+**PLATFORM-ONLY STATIC ATTESTATION PASSED — NO SOURCE CHANGE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
+LOCAL MAC OPERATION OR PRODUCTION MUTATION OCCURRED. ROUTE ONLY THE INFRA SOURCE-ONLY REVIEW.**

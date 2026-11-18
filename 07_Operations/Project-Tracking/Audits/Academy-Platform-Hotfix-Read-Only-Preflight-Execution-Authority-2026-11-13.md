@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix — Delegated Read-Only Release Preflight Authority"
 type: delegated-production-read-only-preflight-authority
-status: amended-revised-preflight-and-offline-diagnostic-consumed-platform-static-attestation-pending
+status: amended-preflight-and-offline-diagnostic-consumed-platform-attestation-passed-infra-review-pending
 recorded_date: 2026-11-13
 amended_date: 2026-11-13
 revised_preflight_attempted_date: 2026-11-13
@@ -27,6 +27,8 @@ related:
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -70,9 +72,12 @@ readiness diagnostic was executed once and stopped safely at `forward_artifact_v
 executor preflight or a migration
 (`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). It is consumed.
 
-The current gate is the Platform-only immutable Git-object attestation in
-`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It cannot
-invoke executor `preflight`, connect to the database, or unlock apply.
+Platform Lane passed the immutable Git-object attestation: the exact forward artifact path and SHA-256
+match and no worktree mutation occurred
+(`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The current gate
+is the Infra-only static review in
+`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`. It cannot invoke
+executor `preflight`, connect to the database, or unlock apply.
 
 ## Required fail-closed assertions
 

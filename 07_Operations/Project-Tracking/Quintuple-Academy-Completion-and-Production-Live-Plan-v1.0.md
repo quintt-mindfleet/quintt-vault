@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.17
+version: v3.18
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -126,8 +126,10 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -156,11 +158,15 @@ preflight, with no migration applied and raw logs destroyed
 (`[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). No preflight
 retry is authorised. That one offline-only diagnostic was then consumed at
 `forward_artifact_verification`, without executor preflight or a migration
-(`[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). The current
-gate is a Platform-only immutable Git-object attestation; it cannot connect to a database or unlock
-apply (`[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`).
-Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API
-HTTP responses remain unproven until the normal controlled release and post-release regression.
+(`[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). Platform Lane
+then passed the immutable Git-object attestation: the exact forward artifact path and SHA-256 match and
+no worktree mutation occurred
+(`[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The
+current gate is an Infra-only static review of the pinned manifest/verifier/structured-output contract;
+it cannot connect to a database or unlock apply
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`). Actual
+role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
+responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -177,9 +183,9 @@ candidate and its paired Platform revocation artifact are merged to Platform `ma
 Aurora release/rollback mechanism is also merged, and its first read-only preflight failed safely with
 an opaque query error. The source-only diagnostic-status correction then merged, but its one revised
 preflight stopped safely at offline integrity before executor preflight. Its separately authorised
-offline-only diagnostic then stopped at forward-artifact verification. The current gate is a Platform-
-only immutable Git-object attestation before any Infra source review or future preflight authority can be
-considered.
+offline-only diagnostic then stopped at forward-artifact verification. Platform Lane subsequently
+attested the immutable forward artifact successfully. The current gate is the Infra-only static review of
+its manifest/verifier/structured-output contract before any future preflight authority can be considered.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -200,9 +206,9 @@ The revised authority reconciled the profile prohibition: it used only the exist
 packet stopped at offline integrity before executor preflight, returned no underlying diagnostic and is
 consumed. Its one offline-only corrective diagnostic is also consumed at forward-artifact verification.
 No preflight/diagnostic retry, manual SQL grant, broad entitlement access or unrelated release scope is
-authorised. The Platform-only immutable artifact attestation is the current source-only gate. A future
-apply packet remains blocked unless a separately authorised revised executor preflight returns PASS after
-that source route is reviewed.
+authorised. The Platform-only immutable artifact attestation has passed; the Infra verifier static review
+is the current source-only gate. A future apply packet remains blocked unless a separately authorised
+revised executor preflight returns PASS after that source route is reviewed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
