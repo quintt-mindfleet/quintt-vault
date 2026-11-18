@@ -2,8 +2,8 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.1
-last_updated: 2026-11-18
+version: v2.2
+last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -15,6 +15,7 @@ related:
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
   - "[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
   - "[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
+  - "[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -80,29 +81,41 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — source complete, runtime evidence pending
+### 1.2.1 API and Platform contract-lock — Aurora metadata confirmed; browser evidence pending
 
 `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]` records the parallel API and Platform
-contract-lock packets. Their source conclusions are now fixed for the learner Analytics/Admin stream:
+contract-lock. The accompanying
+`[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]` is the completed local,
+read-only catalog-evidence packet for the Admin reads. Together they establish:
 
 - `GET /v1/admin/students` and `GET /v1/admin/audit/ledger-health` are registered, authenticated,
-  transaction/RLS-scoped, Admin-gated, and depend on entitlement reads; supplied runtime evidence
-  classifies the current failure as PostgreSQL `42501` on `public.entitlements` under the request role.
+  transaction/RLS-scoped, Admin-gated, and depend on entitlement reads. The observed `42501` is now
+  narrowed to a precise compatibility gap: `authenticated` has `public` schema usage and can select
+  `users`/`enrollments`, but cannot select `public.entitlements` or any of the checked relevant
+  entitlement columns.
+- The required `authenticated` Admin/tenant `SELECT` RLS policy exists on `entitlements`. RLS is
+  enabled; `authenticated` does not have `BYPASSRLS`; the table is owned by `academy_admin` and
+  FORCE RLS is disabled. The lack of table/column privilege precedes policy evaluation and must not
+  be worked around by service-role substitution, a definer read wrapper, role escalation, or RLS
+  bypass.
+- The `suspension_evidence` constraint is `NOT VALID`; Ledger Health must continue to report
+  incomplete visible suspension/revocation evidence as HTTP 200 / `healthy: false`, while a privilege
+  or SQL error remains an HTTP 500 and is never synthesized as healthy/empty.
 - `GET /v1/certificates` is canonical; `/v1/me/certificates` is frontend path drift and does not
-  justify an API alias.
-- The six remaining learner Analytics `/v1/me/*` 404s have no source-proven route/payload contract;
-  do not invent handlers or a `/v1/me` API family from the count of failures.
-- Platform source has the required entitlement/read-model concepts, policies and evidence fields, but
-  does not establish the effective live ACL/RLS/helper contract. **No Platform migration, grant,
-  policy change, API query rewrite, RLS bypass, service-role workaround, or source commit is
-  authorised for either Admin endpoint yet.**
+  justify an API alias. The six remaining learner Analytics `/v1/me/*` 404s still have no
+  source-proven route/payload contract; do not invent handlers or a `/v1/me` API family from their
+  number.
 
-The remaining pre-code evidence is intentionally narrow and local-operational: a single read-only
-Aurora metadata packet for effective role/ACL/RLS/function metadata, plus a privacy-safe browser
-manifest containing only the normalized learner method/path/status and required response contract.
-Neither packet may retrieve application rows, claims, credentials, tokens, or secret values. After both
-are reviewed, issue only the bounded Platform/API code-writing tasks and their focused synthetic-data
-regressions.
+**Next routed work:** relay the completed Aurora evidence to the **Arena 2 Platform Lane** for
+source-lineage reconciliation and a no-code decision on the smallest possible forward-only,
+tenant/RLS-preserving compatibility objective. Separately collect the privacy-safe browser manifest and
+relay it to the **Arena 2 API Lane**. The browser manifest must contain only normalized
+method/path/status and consumer/UI contract information, never application rows, claims, credentials,
+tokens or secret values.
+
+**No Platform migration, grant, policy change, API query rewrite, RLS bypass, service-role workaround,
+or source commit is authorised for either Admin endpoint until the Platform Lane returns that
+reconciliation.**
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

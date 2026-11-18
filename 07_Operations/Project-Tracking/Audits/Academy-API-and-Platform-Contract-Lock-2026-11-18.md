@@ -1,8 +1,9 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: source-contract-complete-runtime-evidence-pending
+status: aurora-metadata-confirmed-browser-evidence-pending
 audit_date: 2026-11-18
+aurora_metadata_captured_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -10,6 +11,7 @@ related:
   - "[[Academy-API-As-Is-Audit-2026-11-18]]"
   - "[[Academy-Platform-As-Is-Audit-2026-11-18]]"
   - "[[Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
+  - "[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -23,9 +25,11 @@ As-Is audits. It transforms the source findings into a bounded implementation ga
 Analytics and the two failing Admin reads. It is not a source change, a database change, an authority
 to grant privileges, or a release decision.
 
-**Source contract lock is complete. Runtime metadata and learner-browser contract evidence remain
-pending.** No API route, API query, Platform policy, Platform grant, migration, database object, AWS
-resource, or deployment may be changed from these source packets alone.
+**Source contract lock and read-only Aurora metadata capture are complete. Learner-browser contract
+evidence remains pending.** The metadata capture confirms a precise `authenticated` entitlement-read
+privilege gap; it does not authorise a grant, policy change, migration, API query rewrite, or other
+source/database/AWS/deployment change. The Platform Lane must first reconcile the live metadata to
+tracked source lineage and exact API projections.
 
 ## Control records
 
@@ -117,15 +121,23 @@ prove their effective live access under the API request transaction.
 
 ### Platform disposition
 
+Read-only live metadata is captured in
+`[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`. It confirms that `authenticated` has
+`public` schema usage and `SELECT` on `users`/`enrollments`, but no relation or checked-column `SELECT`
+on `public.entitlements`; the relation ACL names only `academy_admin` and `service_role`. The relevant
+Admin/tenant `SELECT` RLS policy is present. This resolves the observed `42501` as a precise
+privilege/access compatibility gap, rather than a missing endpoint, missing policy, or empty-data case.
+
 | Admin route | Disposition | Reason |
 |---|---|---|
-| `GET /v1/admin/students` | **Evidence insufficient — metadata-only live confirmation required before code.** | Source has the model/policy but cannot establish exact live projection or effective ACL under `authenticated`. |
-| `GET /v1/admin/audit/ledger-health` | **Evidence insufficient — metadata-only live confirmation required before code.** | Source has evidence columns/policy but cannot establish deployed aggregate inputs/effective ACL. |
+| `GET /v1/admin/students` | **Precise privilege/policy gap confirmed — Platform source reconciliation required before code.** | Its entitlement lateral read cannot pass relation/column ACL; existing Admin/tenant RLS must remain in force. |
+| `GET /v1/admin/audit/ledger-health` | **Precise privilege/policy gap confirmed — Platform source reconciliation required before code.** | Its entitlement aggregate cannot pass relation/column ACL; its healthy/unhealthy semantics must remain unchanged. |
 
-**No Platform change is authorised.** If metadata later proves the intended invoker cannot read an
-exact required projection, the only possible future Platform objective is a separately reviewed,
-forward-only, tenant/RLS-preserving read compatibility delta. It is not an approval to issue a direct
-or blanket grant.
+**No Platform change is authorised yet.** The next decision belongs to the **Platform Lane**, which must
+compare live metadata with source migration lineage and exact API projection, then define the smallest
+possible forward-only, tenant/RLS-preserving compatibility objective if one is justified. This is not
+approval for a direct or blanket grant, role escalation, service-role substitution, RLS bypass,
+`SECURITY DEFINER` read wrapper, policy weakening, or production database command.
 
 ## Required Platform/API compatibility surface
 
@@ -183,14 +195,39 @@ Cognito cutover, SES, S3/storage convergence, Tutor/embedding changes, payment r
 redesign, Caddy/EC2/network changes, deployment changes, schema reconstruction and historical
 migration replay.
 
-## Next evidence packets
+## Mandatory packet routing label
 
-1. `Aurora Metadata Confirmation Packet`: local authorised terminal, single read-only transaction,
-   system-catalog metadata only.
-2. `Browser Contract Manifest`: six learner Analytics requests plus certificate path, with normalized
-   method/path/status and consumer requirements only; no headers, tokens, payloads or learner data.
+Every future packet in this programme must begin with these literal fields:
 
-After both packets are reviewed in Vault, issue the true Platform/API code-writing prompts. Until then,
-source contract discovery is complete but source modification remains intentionally locked.
+```text
+PACKET ID:
+PACKET NAME:
+RELAY TO ARENA 2 LANE: Platform Lane | API Lane | Frontend Lane | Infra Lane | Tutor Lane
+LOCAL EXECUTION REQUIRED: Yes | No
+LOCAL EXECUTION SURFACE: Local Mac Terminal | Authenticated Browser | None
+RETURN OUTPUT TO: named Arena 2 lane, then Vault
+```
 
-**CONTRACT LOCK COMPLETE — NO API SOURCE, PLATFORM SOURCE, DATABASE, AWS, OR DEPLOYMENT CHANGE WAS MADE.**
+The five named Arena 2 lanes are the only agent lanes. The Local Mac is not a lane: Terminal receives
+only directly executable shell/SQL commands, while the authenticated browser is used only for manual
+privacy-safe observation. English analysis prompts are relayed only to a named Arena 2 lane (or,
+where deliberately chosen, to the local OpenCode agent), never pasted into Terminal.
+
+## Next routed packets
+
+1. **Packet A result — Platform Lane:** the local, read-only Aurora metadata result is now recorded in
+   `[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`. Relay its results to the **Arena 2
+   Platform Lane** for source-lineage reconciliation and a no-code implementation decision packet.
+   This is an Arena agent prompt, not a local-terminal instruction.
+2. **Packet B — API Lane:** collect a privacy-safe `Browser Contract Manifest` for the six learner
+   Analytics requests plus the certificate caller. Relay the completed manifest to the **Arena 2 API
+   Lane** to map each request to a canonical route, frontend path drift, or an as-yet unspecified
+   backend contract. It must include normalized method/path/status and consumer requirements only;
+   never headers, tokens, payloads or learner data.
+
+No code-writing prompt may be issued until the Platform Lane returns its source reconciliation. No
+learner Analytics API or Frontend implementation prompt may be issued until the Browser Contract
+Manifest is returned and reviewed. The contract remains intentionally source-modification locked.
+
+**CONTRACT LOCK UPDATE — READ-ONLY AURORA METADATA WAS CAPTURED; NO API SOURCE, PLATFORM SOURCE,
+DATABASE, AWS, OR DEPLOYMENT CHANGE WAS MADE.**
