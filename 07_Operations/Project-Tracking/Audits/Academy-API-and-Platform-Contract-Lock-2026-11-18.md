@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: local-readonly-preflight-authorised-browser-evidence-pending
+status: preflight-failed-safe-symbolic-diagnostic-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -62,6 +62,7 @@ related:
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -333,23 +334,27 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 
 ## Next routed packets
 
-1. **Controlled Local Mac read-only preflight — Founder copy/paste only.** The source-exact packet is
-   authorised in `[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. It
-   pulls merged canonical sources, verifies offline artifacts and invokes only executor preflight using
-   the named least-privilege Aurora migration service profile. It may not apply/revoke a migration,
-   substitute a manual SQL grant or disclose credentials/data.
-2. **Controlled Local Mac apply — only after a sanitized preflight pass.** Vault will then supply a
-   separate one-migration apply packet with identical immutable-artifact and fail-closed guards.
-3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
+1. **`INFRA-HOTFIX-PREFLIGHT-SYMBOLIC-DIAGNOSTIC-01` — Arena 2 Infra Lane.** Improve the merged
+   executor source to return a safe symbolic failed preflight stage/check and symbolic error code, without
+   raw SQL, logs, hosts, credentials or profile values. It may not contact production/AWS, inspect
+   secrets, deploy or rerun a database preflight.
+2. **Revised Local Mac read-only preflight — Founder copy/paste only, after source review/merge.** Vault
+   will issue one revised packet that returns only symbolic stage/check status. It may not apply/revoke a
+   migration, substitute a manual SQL grant or disclose credentials/data.
+3. **Controlled Local Mac apply — only after a sanitized revised-preflight pass.** Vault will then supply
+   a separate one-migration apply packet with identical immutable-artifact and fail-closed guards.
+4. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
    Terminal command and not an Arena-agent inference. It remains independent from the narrow Platform
    hotfix and must not delay it.
 
-Platform source PRs #30 and #31 and Infra PR #2 are merged. The only production gate before the narrow
-apply is the executor's source-exact read-only Local Mac preflight. The learner Analytics route remains
-blocked until its fresh Browser Contract Manifest is returned and reviewed.
+Platform source PRs #30 and #31 and Infra PR #2 are merged. The first read-only Local Mac preflight
+failed safely with only `PREFLIGHT_QUERY_FAILED`, no migration applied and raw logs destroyed. The next
+gate is the symbolic diagnostic source correction, then one revised preflight. The learner Analytics route
+remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION AND INFRA RELEASE-MECHANISM SOURCES ARE MERGED.
-THE ONLY PRODUCTION OPERATIONS GATE IS THE REPOSITORY-OWNED EXECUTOR'S SOURCE-EXACT READ-ONLY PREFLIGHT.
-PATH A IS CLOSED; NO BROAD ACCESS, MANUAL GRANT, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**
+THE FIRST READ-ONLY PREFLIGHT FAILED SAFELY WITHOUT MUTATION; THE ONLY NEXT GATE IS A SOURCE-ONLY
+SYMBOLIC DIAGNOSTIC CORRECTION. PATH A IS CLOSED; NO BROAD ACCESS, MANUAL GRANT, UNRELATED RELEASE OR
+UNSANITIZED OUTPUT IS AUTHORISED.**

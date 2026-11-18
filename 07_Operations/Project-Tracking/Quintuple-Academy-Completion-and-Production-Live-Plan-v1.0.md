@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.13
+version: v3.14
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -120,8 +120,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -139,10 +140,13 @@ The Platform companion revocation artifact is now merged in PR #31 at Platform `
 that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests. It is
 now merged to Infra `main` at `683d193e522858d7ec43dc73b205e28d44d57928`, with evidence in
 `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. The next production
-gate is one source-exact read-only executor preflight, authorised under
-`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. Actual
-role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
-responses remain unproven until the normal controlled release and post-release regression.
+gate was one source-exact read-only executor preflight, authorised under
+`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. It failed
+safely with only `PREFLIGHT_QUERY_FAILED`; no migration applied and raw logs were destroyed
+(`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`). The next action is a
+source-only symbolic diagnostic improvement, not a retry of the opaque preflight. Actual role/ACL/RLS,
+unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain
+unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -155,8 +159,9 @@ non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
 with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The disposable-baseline proof route remains unavailable, but the separately validated narrow source
-candidate and its paired Platform revocation artifact are merged to Platform `main`; production execution
-is blocked only pending finalisation and review of the repository-owned Aurora release/rollback mechanism.
+candidate and its paired Platform revocation artifact are merged to Platform `main`; the repository-owned
+Aurora release/rollback mechanism is also merged, but its first read-only preflight failed safely with an
+opaque symbolic query error and now requires a source-only diagnostic-status correction.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -171,9 +176,10 @@ affect or diagnose this capture attempt.
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
 the narrow Platform hotfix. Platform PRs #30 and #31 and Infra PR #2 are merged. Infra `main` now has
 the bounded executor, runbook, rollback binding, named local libpq service-profile mode and 15 passing
-offline tests. Vault extracts the exact source interface, then gives the Founder the single ready-to-run
-Local Mac preflight packet; only a pass can unlock the separate apply packet and sanitized post-release
-verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
+offline tests. The first Local Mac preflight failed safely before any migration and returned only
+`PREFLIGHT_QUERY_FAILED`; Vault now routes a source-only symbolic diagnostic correction. Only a revised
+sanitized preflight pass can unlock the separate apply packet and post-release verification. No manual
+SQL grant, broad entitlement access or unrelated release scope is allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
