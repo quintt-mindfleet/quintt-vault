@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix Release — Founder-Delegated Delivery Authority"
 type: founder-delegated-delivery-authority
-status: infra-pr-merge-authorised-local-preflight-pending
+status: infra-merged-local-preflight-command-extraction-pending
 recorded_date: 2026-11-13
 owner: Vault coordination
 execution_surface: arena-2-platform-lane-then-founder-local-mac
@@ -16,6 +16,7 @@ related:
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
+  - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, founder-delegated, platform, hotfix, release, entitlements]
@@ -64,13 +65,13 @@ The Platform hotfix now moves through this controlled route:
 3. **Platform companion revocation complete:** Platform Lane merged the checksum-pinned narrow
    compensating-revocation artifact in PR #31. It reverses only the candidate's column-privilege delta
    and introduced no other source change.
-4. **Infra merge:** Infra Lane merges reviewed PR #2. It may not connect to or deploy to Aurora; merge is
-   source control only.
-5. **Local Mac controlled preflight:** only after the merged Infra mechanism and canonical Aurora
-   execution command are known, Vault supplies the Founder one executable Local Mac packet to pull
-   canonical sources, verify offline artifacts and perform the read-only executor preflight. The packet
-   must not print credentials, connection values, raw logs or application data. Only a sanitized
-   preflight pass unlocks the separate one-migration apply packet.
+4. **Infra merge complete:** Infra Lane merged reviewed PR #2 at `683d193e`. It did not connect to or
+   deploy to Aurora; the merge is source control only.
+5. **Local Mac controlled preflight:** Vault extracts the exact merged runbook/executor interface, then
+   supplies the Founder one executable Local Mac packet to pull canonical sources, verify offline
+   artifacts and perform the read-only executor preflight. The packet must not print credentials,
+   connection values, raw logs or application data. Only a sanitized preflight pass unlocks the separate
+   one-migration apply packet.
 6. **Post-release proof:** run read-only ACL/RLS metadata confirmation plus a minimal, tenant-safe Admin
    regression through the normal application surface. Confirm the two unchanged Admin projections work
    for an eligible Admin, non-Admin/tenant boundaries remain protected, no table-wide or `id` access was
@@ -93,7 +94,7 @@ path, the limited post-release Admin regression succeeds, the tenant/non-Admin b
 and Vault records the sanitized release and verification evidence. Source merge alone is not completion;
 Path A capture alone was never completion.
 
-**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — PLATFORM FORWARD/REVOCATION ARTIFACTS ARE MERGED AND
-INFRA PR #2 IS REVIEWED FOR MERGE. THE ONLY PRODUCTION OPERATIONS GATE IS THE REPOSITORY-OWNED
-EXECUTOR'S READ-ONLY LOCAL MAC PREFLIGHT AFTER SOURCE MERGE. VAULT OWNS ROUTING, GATES AND NEXT ACTIONS
-WITHIN THIS LOCKED HOTFIX SCOPE; THE FOUNDER RECEIVES ONLY READY-TO-RUN COPY/PASTE PACKETS.**
+**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — PLATFORM FORWARD/REVOCATION ARTIFACTS AND INFRA PR #2
+ARE MERGED. THE ONLY PRODUCTION OPERATIONS GATE IS THE SOURCE-EXACT READ-ONLY LOCAL MAC EXECUTOR
+PREFLIGHT. VAULT OWNS ROUTING, GATES AND NEXT ACTIONS WITHIN THIS LOCKED HOTFIX SCOPE; THE FOUNDER
+RECEIVES ONLY READY-TO-RUN COPY/PASTE PACKETS.**

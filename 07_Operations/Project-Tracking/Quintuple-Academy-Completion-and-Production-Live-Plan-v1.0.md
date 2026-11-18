@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.11
+version: v3.12
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -118,8 +118,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -134,11 +135,12 @@ longer a prerequisite for the merged source fix. It remains unavailable for pre-
 The Platform companion revocation artifact is now merged in PR #31 at Platform `main`
 `8b71c918e03402e7327b49da00bf24224e1764a9`, with its SHA pinned in
 `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 has now bound
-that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests.
-`[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]` authorises its source merge.
-The next production gate after that merge is one read-only executor preflight. Actual role/ACL/RLS,
-unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain
-unproven until the normal controlled release and post-release regression.
+that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests. It is
+now merged to Infra `main` at `683d193e522858d7ec43dc73b205e28d44d57928`, with evidence in
+`[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. The next production
+gate is one source-exact read-only executor preflight. Actual role/ACL/RLS, unchanged Ledger Health
+`COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven until the
+normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -165,12 +167,11 @@ local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on th
 affect or diagnose this capture attempt.
 
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
-the narrow Platform hotfix. Platform PRs #30 and #31 are merged. Infra PR #2 has the bounded executor,
-runbook, rollback binding, named local libpq service-profile mode and 15 passing offline tests; Vault
-review authorises its normal source merge. Once merged, Vault will give the Founder the single ready-to-run
-Local Mac preflight packet, then only a pass can unlock the separate apply packet and sanitized
-post-release verification. No manual SQL grant, broad entitlement access or unrelated release scope is
-allowed.
+the narrow Platform hotfix. Platform PRs #30 and #31 and Infra PR #2 are merged. Infra `main` now has
+the bounded executor, runbook, rollback binding, named local libpq service-profile mode and 15 passing
+offline tests. Vault extracts the exact source interface, then gives the Founder the single ready-to-run
+Local Mac preflight packet; only a pass can unlock the separate apply packet and sanitized post-release
+verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
