@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.4
+version: v1.5
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -121,6 +121,29 @@ approved AWS secret/configuration service and deployment controls.
    as the approved authorized-delivery implementation.
 8. **Operational acceptance:** defined SLO/alert ownership, audit retention, rollback exercise,
    vulnerability/image hygiene and a named production release approver.
+
+### DNS and email-delivery register — Wix authoritative zone
+
+Wix is the authoritative DNS owner for `quintt.co.in` through nameservers `ns4.wixdns.net` and
+`ns5.wixdns.net`. This register reflects a Founder-supplied read-only zone snapshot. It is an
+ownership/classification record, not permission to mutate DNS. **Do not copy DNS verification tokens,
+DKIM public-key material, ACME values, or provider verification values into this tracker.**
+
+| DNS/service group | Observed public record posture | Delivery interpretation and required control |
+|---|---|---|
+| Academy public ingress | `api.quintt.co.in`, `learn.quintt.co.in`, and `www.learn.quintt.co.in` are A records to the same public target `15.252.127.161`. | This is consistent with a shared EC2/Caddy ingress endpoint, but DNS alone does not prove Caddy upstream routing, TLS certificate ownership, host-header behavior, CORS, rate limits, or security-group path. Validate those read-only before any DNS change. |
+| Corporate apex and `www` | Apex and `www.quintt.co.in` resolve to separate public A targets. | Treat as a distinct corporate-site routing concern; do not change while Academy delivery is being stabilized. |
+| Legacy/other web aliases | `academy` points to Fly; `app`, `portfolio`, and `try` point to Vercel; `login` points to an Okta custom-domain target. | These records are not evidence of current Academy runtime ownership or Cognito cutover. Each requires an owner/retention decision before modification or removal. |
+| ACME and platform-verification records | ACME/Fly/Vercel ownership records exist for multiple names. | Retain until the named certificate/platform owner confirms they are unused; premature removal can break renewal, validation, or another live property. |
+| Academy email / SES indicators | Three SES DKIM CNAME selectors and SES SPF sender subdomains are published. | DNS proves intended SES-domain authentication only; it does not prove SES identity verification, production send authorization, region, IAM path, bounce/complaint handling, or successful delivery. |
+| Corporate mailbox and other senders | Zoho MX/SPF records and additional ZeptoMail, Resend, and other mail-routing/DKIM records are present. | Multiple email providers exist in the zone. The Academy SES stream must use an explicitly named sender subdomain and not disturb corporate mailbox/mail-provider records. |
+| DMARC | The observed root DMARC policy is monitoring-only (`p=none`). | Preserve during inventory. Any alignment/enforcement change requires a separate sender inventory, delivery evidence, rollback plan, and Founder approval. |
+
+**DNS/email acceptance rule.** `academy-infra` is the intended owner for the infrastructure-as-code
+or governed change path, but Wix remains the registrar/authoritative zone control plane. Before an
+Academy DNS, TLS, Cognito-domain, SES, or asset-delivery change, record: the hostname/subdomain,
+purpose, target class, owner, authentication/verification method, test, rollback record, and whether
+any other product relies on it. Credentials and verification values remain outside the tracker.
 
 ## 2. Gate status and delivery crosswalk
 
