@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.9
+version: v2.0
 last_updated: 2026-11-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -13,6 +13,7 @@ related:
   - "[[Archive/Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0-pre-live-rebaseline-archive]]"
   - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
+  - "[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -59,7 +60,26 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
   that baseline before merge. This was a source-control correction only: no EC2 deployment, RDS
   migration, or live-service change occurred.
 
-## 1.2 Infrastructure and non-secret connectivity register
+### 1.2 Approved API and Platform As-Is development baseline
+
+The Founder-approved, read-only source audits dated **2026-11-18** are consolidated in
+`[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]`, with the underlying API and
+Platform reports retained beside it. They are the mandatory planning baseline for remaining
+completion/remediation work: use them to establish repository ownership, source contract, protected
+behaviour, test coverage, release implications, and required evidence before assigning a source change.
+
+The audits permit narrow, evidence-led work to resume; they do not authorize a rebuild, an
+empty-schema reconstruction, historical migration replay, a production migration, a deployment, or
+any AWS/DNS/IAM/Caddy/security-group change. Actual runtime facts remain governed by the verified
+browser/EC2/RDS/AWS evidence in this tracker. When source and runtime evidence differ, resolve the
+mismatch before coding rather than changing the production baseline to fit the source.
+
+**Completion work entry rule:** every Arena 2 task must name the affected outcome, repository owner,
+verified evidence, protected behaviour, expected contract and tenant/role boundary, test evidence, and
+release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
+operator; Arena 2 remains the one-repository-per-instance source-development plane.
+
+## 1.3 Infrastructure and non-secret connectivity register
 
 This is the single operational map for required production connections. It records only purpose,
 endpoint class, authentication model, owner, verification state, and rollback relationship. **Never
