@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix — Offline Integrity Diagnostic Authority"
 type: delegated-local-offline-diagnostic-authority
-status: consumed-failed-safe-platform-attestation-passed-infra-verifier-review-pending
+status: consumed-failed-safe-infra-test-coverage-patch-pending
 recorded_date: 2026-11-13
 attempted_date: 2026-11-13
 sanitized_status: failed
@@ -77,11 +77,12 @@ The outcome is recorded in
 `[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`.
 
 Platform Lane passed the immutable Git-object attestation: the exact forward artifact path/SHA-256
-matched and its worktree was not mutated
-(`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The next route
-is the Infra-only verifier static review in
-`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`. It cannot unlock a
-Local Mac retry or apply.
+matched and its worktree was not mutated. Infra then found only insufficient focused offline successful-
+verifier coverage
+(`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). The next route is the
+one-file test-only patch in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`. It
+cannot unlock a Local Mac retry or apply.
 
 **OFFLINE-ONLY DIAGNOSTIC FAILED SAFELY — NO EXECUTOR PREFLIGHT, DATABASE/AWS/SECRET ACCESS, SOURCE
 CHANGE, APPLY/REVOKE OR PRODUCTION MUTATION OCCURRED. DO NOT RETRY.**

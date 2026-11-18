@@ -1,9 +1,15 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Static Review Authority"
 type: delegated-infra-source-static-review-authority
-status: authorised-awaiting-infra-lane-source-only-result
+status: completed-failed-safe-test-coverage-insufficient-test-patch-authorised
 recorded_date: 2026-11-13
+reviewed_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-STATIC-REVIEW-01
+sanitized_status: failed
+root_cause_class: test_coverage
+source_change_required: true
+worktree_mutated: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 immutable_infra_main: 0597da79a3505f267e6cf892df08c568e2df6937
@@ -15,6 +21,8 @@ access: internal-restricted
 related:
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -87,5 +95,16 @@ packet and require normal review/merge before considering any new Local Mac auth
 no source defect, Vault must separately review the Local Mac wrapper/output interface; neither outcome
 authorises a Local Mac retry, apply or revocation.
 
-**ONE INFRA-ONLY STATIC REVIEW IS AUTHORISED — NO SOURCE CHANGE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
-LOCAL MAC OPERATION, EXECUTOR PREFLIGHT OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed result
+
+The review returned `FAILED` solely because focused offline test coverage was insufficient. Manifest path
+and SHA binding, verifier dispatch and successful structured output all conformed; no worktree mutation
+or production access occurred. The result is recorded in
+`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`.
+
+The active next gate is the one-file test-only source patch in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`. It
+cannot authorise Local Mac activity, a new preflight, apply or revocation.
+
+**INFRA-ONLY STATIC REVIEW FAILED SAFELY ON TEST COVERAGE — NO SOURCE CHANGE, DATABASE/AWS/SECRET ACCESS,
+DEPLOYMENT, LOCAL MAC OPERATION, EXECUTOR PREFLIGHT OR PRODUCTION MUTATION OCCURRED.**

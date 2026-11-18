@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: platform-attestation-passed-infra-verifier-static-review-pending-browser-evidence-pending
+status: infra-verifier-review-failed-safe-test-coverage-patch-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: infra-forward-artifact-verifier-static-review-pending
+platform_hotfix_operations_gate: infra-forward-artifact-verifier-test-coverage-patch-pending
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -71,6 +71,8 @@ related:
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -126,8 +128,11 @@ diagnostic is also consumed, stopping at `forward_artifact_verification` without
 (`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). Platform Lane then
 passed the immutable Git-object attestation: the exact forward path/SHA-256 matched and its worktree was
 not mutated (`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). The
-next gate is an Infra-only static review of the pinned manifest/verifier/structured-output contract; it
-does not authorise a manual SQL grant, broader access or an unrelated release.
+Infra static review then found manifest binding, verifier dispatch and successful output conforming, but
+focused offline successful-verifier coverage insufficient
+(`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). The next gate is a
+one-file Infra test-only patch; it does not authorise a manual SQL grant, broader access or an unrelated
+release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -353,17 +358,18 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Infra Lane — symbolic diagnostic correction and merge | Merged PR #3, adding only paired symbolic preflight error/check diagnostics, focused runbook text and focused tests. | `[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]` | Source merged at Infra `main` `0597da79`; its one revised packet is consumed after a safe offline-integrity stop before executor preflight. |
 | Founder / Vault — revised preflight outcome | Executed the one revised Local Mac packet; it returned only an offline-integrity failure, no migration and raw-log destruction. | `[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]` | **Safe failure.** No executor preflight, apply/revoke or retry is authorised. |
 | Founder / Vault — offline diagnostic outcome | Executed the one offline-only diagnostic; it returned only `forward_artifact_verification`, with no executor preflight, migration or raw logs retained. | `[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]` | **Safe failure.** No diagnostic retry; Platform-only immutable artifact attestation was required. |
-| Platform Lane — forward artifact static attestation | Read the immutable Platform Git object only; the exact forward path and expected SHA-256 matched, with no worktree mutation. | `[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]` | **PASS.** Narrowed the prior stop away from Platform artifact content/path/checksum; Infra verifier static review is next. |
+| Platform Lane — forward artifact static attestation | Read the immutable Platform Git object only; the exact forward path and expected SHA-256 matched, with no worktree mutation. | `[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]` | **PASS.** Narrowed the prior stop away from Platform artifact content/path/checksum. |
+| Infra Lane — verifier static review | Found manifest binding, verifier dispatch and successful output contract conforming, but no focused offline test for successful verification. | `[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]` | **Safe failure.** One-file Infra test-only patch is next; no Local Mac retry. |
 
 ## Next routed packets
 
-1. **`INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-STATIC-REVIEW-01` — Arena 2 Infra Lane.** Platform
-   attestation passed, narrowing the prior stop away from the immutable forward artifact. Inspect only
-   the pinned Infra manifest/verifier/structured-output contract and focused offline tests; no source
-   change, Platform access, database, AWS, secret or deployment access is allowed.
-2. **Controlled Local Mac apply — blocked.** It remains unavailable unless a future separately authorised
-   revised executor preflight returns a sanitized PASS after the Infra source-only review and any required
-   normal source correction/merge are resolved.
+1. **`INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-01` — Arena 2 Infra Lane.** The static review
+   found only a successful-verifier test-coverage gap. Add one deterministic, data-free, one-file offline
+   test in `tests/aurora/test_single_migration_executor.py`; no manifest/executor/runbook/artifact,
+   Platform access, database, AWS, secret or deployment access is allowed.
+2. **Controlled Local Mac apply — blocked.** It remains unavailable unless the one-file test patch passes
+   normal source review/merge and a future separately authorised revised executor preflight returns a
+   sanitized PASS.
 3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -376,10 +382,12 @@ The one revised packet then stopped safely at `offline-integrity` before executo
 consumed, yielded no underlying diagnostic and did not apply a migration. Its one offline-only diagnostic
 then stopped safely at `forward_artifact_verification`, also without executor preflight or mutation.
 Platform Lane then passed the immutable forward-artifact attestation with the exact expected SHA-256 and
-no worktree mutation. The next gate is the Infra-only verifier static review. The learner Analytics route
-remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
+no worktree mutation. Infra then found the manifest/verifier contract conforming but focused successful-
+verifier test coverage insufficient. The next gate is the one-file Infra test-only patch. The learner
+Analytics route remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION, INFRA RELEASE-MECHANISM AND SYMBOLIC
 PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH PREFLIGHT PACKETS AND THE ONE OFFLINE DIAGNOSTIC FAILED
-SAFELY WITHOUT MUTATION; THE PLATFORM IMMUTABLE-ARTIFACT ATTESTATION PASSED. PATH A IS CLOSED; NO RETRY,
-BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**
+SAFELY WITHOUT MUTATION; THE PLATFORM IMMUTABLE-ARTIFACT ATTESTATION PASSED; INFRA FOUND ONLY A FOCUSED
+TEST-COVERAGE GAP. PATH A IS CLOSED; NO RETRY, BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED
+RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**
