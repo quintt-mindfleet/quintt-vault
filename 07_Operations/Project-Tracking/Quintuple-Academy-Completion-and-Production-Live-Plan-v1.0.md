@@ -2,8 +2,8 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.0
-last_updated: 2026-11-18
+version: v3.8
+last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -14,6 +14,22 @@ related:
   - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
   - "[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
+  - "[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
+  - "[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
+  - "[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
+  - "[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]"
+  - "[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]"
+  - "[[Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]"
+  - "[[Audits/Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]"
+  - "[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]"
+  - "[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]"
+  - "[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]"
+  - "[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]"
+  - "[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -78,6 +94,86 @@ mismatch before coding rather than changing the production baseline to fit the s
 verified evidence, protected behaviour, expected contract and tenant/role boundary, test evidence, and
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
+
+### 1.2.1 API and Platform contract-lock — Path A attempted safely, no capture evidence
+
+The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
+
+- `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]`;
+- `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`;
+- `[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]`;
+- `[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]`;
+- `[[Audits/Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`;
+- `[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`;
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`.
+
+`PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate for candidate
+`51115f8a6bdd8b0e99bcdf2e2e670843d0c42211`: current `main` and the merge base are
+`d59ba9019a1a30fa6467e2390f3dc7b3493db9d7`; the candidate is one clean commit ahead and contains only
+`supabase/migrations/20261118170637_admin_entitlements_read_columns.sql`. Its recorded SHA-256,
+static-validation results and exact 15-column boundary are in
+`[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`. Source merge is authorised.
+
+**The production operations gate is now the sole Admin-hotfix blocker.** The completed Infra audit found
+no declared safe non-production PostgreSQL-compatible disposable baseline, but that baseline is no
+longer a prerequisite for merging this exact source fix. It remains unavailable for pre-release runtime
+proof. Production release cannot proceed yet because tracked Platform source lacks a safe canonical
+Aurora migration/release command and rollback procedure: its Supabase workflow does not establish an
+Aurora route and `npm run db:migrate` rebuilds `public`. Actual role/ACL/RLS, unchanged Ledger Health
+`COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven until the
+normal controlled release and post-release regression.
+
+**The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
+empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
+capture. It finds only two possible provenance routes: (A) a separately Founder-authorized one-time,
+read-only, sanitized schema-only DDL capture into a frozen Vault-reviewed data-free artifact; or (B) a
+read-only Platform Lane evidence packet establishing that an existing drift-free, non-replay,
+non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
+
+**Path B is negative.** The Platform Lane found no frozen, data-free, load-once pre-candidate artifact
+with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
+experimental migration versions exist in that tree and the candidate has no source dependency on them.
+The disposable-baseline proof route remains unavailable, but the separately validated narrow source
+candidate is authorised for normal PR/merge; it is blocked from production execution only pending the
+canonical Aurora release runbook.
+
+**The guarded Path A execution was attempted once and failed safely.** The only returned status was
+`PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
+logs, connection values, hostnames or application data was returned, so no schema-capture evidence,
+baseline provenance or runtime proof exists to accept. The one-time approval is consumed: no retry or
+diagnostic production run is authorised without a separate Founder decision.
+
+The capture depended only on the approved Local Mac `academy_prod_catalog_readonly` libpq profile and
+local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on the Local Mac does not
+affect or diagnose this capture attempt.
+
+**Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
+the narrow Platform hotfix. The Platform source gate has passed; Vault now routes two parallel tasks:
+Platform Lane creates and merges the normal PR for only the validated migration, while Infra Lane
+establishes the canonical Aurora release/rollback runbook without touching production. Once both are
+complete, Vault will give the Founder the single ready-to-run Local Mac pull/release packet and record
+the sanitized post-release verification. No manual SQL grant, broad entitlement access or unrelated
+release scope is allowed.
+
+The learner result remains independently blocked. The review in
+`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
+`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but is not a fresh
+browser manifest. The six learner Analytics 404s have no identified method, path, component or UI
+contract; no learner endpoint, alias or Frontend implementation is authorised. Collect a fresh
+privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
+
+Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
+commands when an approved operation specifically requires it; no local operation is currently needed.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 
