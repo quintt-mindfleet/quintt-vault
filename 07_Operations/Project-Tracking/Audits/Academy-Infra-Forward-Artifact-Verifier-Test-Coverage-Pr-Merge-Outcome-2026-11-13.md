@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Merge Outcome"
 type: infra-source-pr-merge-outcome
-status: merged-source-only-offline-verifier-diagnostic-normal-merge-authorised
+status: merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required
 merged_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 pull_request: 4
@@ -52,5 +52,5 @@ the explicit normal merge authority
 production or issue a new Local Mac packet.
 
 **INFRA PR #4 MERGED SOURCE-ONLY — TEST COVERAGE IS CLOSED, BUT THE OFFLINE VERIFIER STOP REMAINS
-UNRESOLVED. PR #5 IS AUTHORISED FOR ONE NORMAL SOURCE MERGE; NO LOCAL MAC RETRY,
-DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+UNRESOLVED. PR #5 HAS MERGED SOURCE-ONLY; NO LOCAL MAC RETRY, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
+APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED. A FRESH EXPLICIT NON-RETRY LOCAL DECISION IS REQUIRED.**

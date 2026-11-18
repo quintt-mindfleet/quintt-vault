@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Implementation Authority"
 type: delegated-infra-source-diagnostic-implementation-authority
-status: completed-pr-reviewed-normal-merge-authorised
+status: completed-merged-source-only-fresh-local-authority-required
 recorded_date: 2026-11-13
 implemented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-IMPLEMENTATION-01

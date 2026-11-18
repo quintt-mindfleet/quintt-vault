@@ -1,9 +1,14 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Merge Authority"
 type: delegated-infra-source-pr-merge-authority
-status: authorised-awaiting-infra-lane-normal-merge
+status: completed-source-only-fresh-local-authority-required
 recorded_date: 2026-11-13
+merged_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-MERGE-01
+merge_commit: a6f41422d21694bac7f591bb2be3992d6196d108
+infra_main_after_merge: a6f41422d21694bac7f591bb2be3992d6196d108
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 pull_request: 5
@@ -17,6 +22,7 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
@@ -81,6 +87,14 @@ A successful merge is source-only evidence. Vault must record it and separately 
 offline/Local Mac authority; it does not itself authorise a diagnostic retry, preflight, apply or
 revocation.
 
-**ONE EXPLICIT NORMAL SOURCE-CONTROL MERGE IS AUTHORISED — NO DEPLOYMENT, LOCAL MAC OPERATION,
-DATABASE/AWS/NETWORK/SECRET ACCESS, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION IS
-AUTHORISED.**
+## Completed merge
+
+PR #5 merged normally at Infra `main` `a6f41422d21694bac7f591bb2be3992d6196d108`, with no deployment or
+production access. The outcome is recorded in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`.
+
+No existing Local Mac authority is reopened. Any new local operation requires a fresh explicit decision
+and must be designed as a new non-retry scope.
+
+**EXPLICIT NORMAL SOURCE-CONTROL MERGE COMPLETED — NO DEPLOYMENT, LOCAL MAC OPERATION,
+DATABASE/AWS/NETWORK/SECRET ACCESS, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION OCCURRED.**

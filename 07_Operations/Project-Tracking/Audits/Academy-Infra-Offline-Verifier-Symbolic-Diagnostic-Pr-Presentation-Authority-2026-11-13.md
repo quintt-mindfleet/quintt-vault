@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Presentation Authority"
 type: delegated-infra-source-pr-presentation-authority
-status: completed-pass-normal-merge-authorised
+status: completed-merged-source-only-fresh-local-authority-required
 recorded_date: 2026-11-13
 presented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-OPEN-01

@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Review Outcome"
 type: infra-source-pr-review-outcome
-status: passed-normal-merge-authorised
+status: merged-source-only-fresh-local-authority-required
 reviewed_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 pull_request: 5
@@ -28,6 +28,7 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -50,11 +51,9 @@ service-profile behavior or unrelated source path is within the candidate bounda
 
 ## Decision and next route
 
-Under the delegated bounded-delivery authority, one explicit normal source-control merge of PR #5 is
-authorised. It must immediately recheck the PR identity, candidate/base, literal three-file boundary and
-clean mergeability before merging. It must use an explicit merge commit and must not deploy or contact a
-local/production surface.
+The explicit normal source-control merge of PR #5 completed at
+`a6f41422d21694bac7f591bb2be3992d6196d108`, with no deployment or production access. The source merge
+does not reopen the consumed Local Mac packets or authorise a fresh operation.
 
-**OFFLINE VERIFIER PR #5 REVIEW PASSED — ONE NORMAL SOURCE MERGE IS AUTHORISED. NO LOCAL MAC RETRY,
-EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS
-AUTHORISED.**
+**OFFLINE VERIFIER PR #5 REVIEW AND NORMAL SOURCE MERGE COMPLETED — NO LOCAL MAC RETRY, EXECUTOR
+PREFLIGHT, APPLY/REVOKE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT OR PRODUCTION MUTATION IS AUTHORISED.**

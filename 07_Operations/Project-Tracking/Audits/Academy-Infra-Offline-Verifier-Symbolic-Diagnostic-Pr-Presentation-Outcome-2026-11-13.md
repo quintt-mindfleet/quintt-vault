@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Presentation Outcome"
 type: infra-source-pr-presentation-outcome
-status: pr-reviewed-normal-merge-authorised
+status: merged-source-only-fresh-local-authority-required
 presented_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 base_infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143

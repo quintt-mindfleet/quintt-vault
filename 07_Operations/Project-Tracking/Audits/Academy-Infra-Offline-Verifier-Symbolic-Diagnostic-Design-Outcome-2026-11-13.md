@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Design Outcome"
 type: infra-source-diagnostic-design-outcome
-status: implementation-pr-reviewed-normal-merge-authorised
+status: implementation-merged-source-only-fresh-local-authority-required
 reviewed_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
