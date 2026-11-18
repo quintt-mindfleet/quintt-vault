@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.7
+version: v2.8
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -22,6 +22,7 @@ related:
   - "[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]"
   - "[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]"
   - "[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]"
+  - "[[Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -87,17 +88,18 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Platform candidate implemented; proof blocked
+### 1.2.1 API and Platform contract-lock — candidate proof blocked; baseline governance decision pending
 
-The complete Admin evidence/design/approval/implementation chain is retained in:
+The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
 
 - `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]`;
 - `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`;
 - `[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]`;
-- `[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]`.
+- `[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]`.
 
 The Platform Lane reports one source-only candidate migration,
 `20261118170637_admin_entitlements_read_columns`, committed/pushed as `51115f8a`. It grants the
@@ -106,19 +108,19 @@ validation. No other Platform source file, API source, database, AWS, browser or
 changed. Vault cannot independently retrieve that private-repository commit through its current GitHub
 integration because the read-only API request returned HTTP 403; no workaround was attempted.
 
-**The candidate is not merge- or release-ready.** Disposable proof is blocked: no existing safe
-Platform-compatible non-production baseline was available, and the Platform Lane correctly did not
-provision a database, install dependencies, reset/replay migrations or contact production. Therefore
-real role/ACL/RLS execution, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing
-`42501` behaviour and API HTTP responses remain unproven. Before proof/merge consideration, the
-candidate migration sequence must also be reviewed to confirm no unapproved predecessor dependency can
-cause the prohibited experimental migrations to be applied/replayed/revived.
+**The candidate is not merge- or release-ready.** The completed Infra audit found no declared safe
+non-production PostgreSQL-compatible disposable baseline. No production target, AWS Compose setup,
+Metabase/Fly configuration, excluded external test variable, capacity/staging reference or test/CI
+scaffold qualifies. The Platform Lane correctly did not provision a database, install dependencies,
+reset/replay migrations or contact production. Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*)
+FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven. The migration
+sequence must also be reviewed before merge/proof to ensure no unapproved predecessor causes prohibited
+experimental migrations to be applied/replayed/revived.
 
-**Next exact packet:** relay `INFRA-DISPOSABLE-BASELINE-READINESS-AUDIT-01` only to the **Arena 2 Infra
-Lane**. It is a read-only repository audit that must identify an existing safe non-production disposable
-baseline or record its absence; it must not create infrastructure, change source, run AWS/database
-commands or access production. When a safe baseline is identified, Platform proof runs first; then API
-Lane proves HTTP behaviour. No PR/merge to `main`, local Mac activity or deployment is authorised now.
+**Founder decision required:** whether the Infra Lane may produce a strictly no-code design for a
+future dedicated isolated baseline, including its no-production-data, no-clone, no-reset/replay,
+provenance, ownership and teardown boundaries. It is not approval to create any baseline. No
+PR/merge-to-`main`, local Mac activity or deployment is authorised now.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
