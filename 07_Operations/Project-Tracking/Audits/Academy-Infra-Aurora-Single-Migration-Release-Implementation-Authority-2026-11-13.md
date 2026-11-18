@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: merged-revised-preflight-authorised
+status: merged-revised-preflight-failed-safe-offline-diagnostic-pending
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -22,6 +22,8 @@ related:
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -97,11 +99,17 @@ Local Mac preflight failed safely without mutation but returned only opaque `PRE
 Infra PR #3 then merged at `0597da79a3505f267e6cf892df08c568e2df6937`, adding only symbolic
 preflight diagnostics (`[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`).
 
-The only next stage is one revised source-exact Local Mac read-only preflight: offline manifest/artifact
-verification followed by `preflight --service-profile academy_prod_catalog_readonly`. The existing
-approved read-only profile name is passed to the executor only; its configuration is not inspected or
-exposed. The first opaque preflight must not be rerun. Only a sanitized revised preflight PASS may unlock
-the separate one-migration apply packet.
+That one revised source-exact Local Mac packet was executed and stopped at `offline-integrity` before
+executor preflight, with no migration applied and raw logs destroyed
+(`[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). It is consumed. The
+existing approved read-only profile configuration was neither inspected nor exposed. Neither the original
+opaque preflight nor this revised packet may be rerun.
 
-**INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — NO PRODUCTION EXECUTION UNTIL THE ONE REVISED
-SOURCE-EXACT READ-ONLY EXECUTOR PREFLIGHT PASSES.**
+The next route is the separately authorised
+`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` offline-only readiness
+diagnostic. It may return only a symbolic local check and may not invoke executor `preflight`, any
+database or AWS action, secrets, deployment, apply or revocation. It cannot unlock the one-migration
+apply packet; only a future, separately authorised revised executor preflight PASS could do so.
+
+**INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY
+WITHOUT MUTATION. NO EXECUTOR/DATABASE RETRY OR PRODUCTION EXECUTION IS AUTHORISED.**

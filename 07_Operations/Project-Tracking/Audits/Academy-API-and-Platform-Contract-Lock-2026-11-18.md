@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: revised-readonly-preflight-authorised-browser-evidence-pending
+status: revised-preflight-failed-safe-offline-diagnostic-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: revised-read-only-preflight-authorised
+platform_hotfix_operations_gate: offline-only-corrective-diagnostic-authorised
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -65,6 +65,8 @@ related:
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -112,10 +114,14 @@ Platform `main` is `8b71c918e03402e7327b49da00bf24224e1764a9`; the source eviden
 `[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. Its first executor
 preflight failed safely and opaquely without mutation. Infra PR #3 is now merged at
 `0597da79a3505f267e6cf892df08c568e2df6937`, adding only the reviewed symbolic preflight diagnostics
-(`[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`). The next and only
-production gate is one revised source-exact read-only Local Mac executor preflight using the authorised
-existing read-only profile name; it does not authorise a manual SQL grant, broader access or an unrelated
-release.
+(`[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`). That one revised
+source-exact Local Mac packet has now stopped safely at `offline-integrity`, before executor preflight,
+with no migration applied and raw logs destroyed
+(`[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). One separately recorded
+offline-only corrective diagnostic is now authorised
+(`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`); it may not invoke
+executor preflight or a database connection, and it does not authorise a manual SQL grant, broader
+access or an unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -338,15 +344,17 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Founder / Vault | Delegated the narrow Platform hotfix delivery decisions to Vault; Path A no longer delays this incident. | `[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]` | Platform sources merged; Infra PR #2 reviewed and authorised for merge. |
 | Platform Lane — release validation and merges | Confirmed `51115f8a` scope, merged forward PR #30, then merged the exact paired narrow revocation PR #31. | `[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`; `[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`; `[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]` | **Forward and revocation sources merged** at Platform `main` `8b71c918`. |
 | Infra Lane — release mechanism, review and merge | Created/amended PR #2 with a fail-closed executor, pinned manifest, local service-profile mode, runbook and 15 passing offline tests; then merged it normally. | `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`; `[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`; `[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]` | Source merged at Infra `main` `683d193e`; its one opaque preflight failed safely without mutation. |
-| Infra Lane — symbolic diagnostic correction and merge | Merged PR #3, adding only paired symbolic preflight error/check diagnostics, focused runbook text and focused tests. | `[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]` | **Source merged** at Infra `main` `0597da79`; one revised read-only preflight only, with no apply/revoke authority. |
+| Infra Lane — symbolic diagnostic correction and merge | Merged PR #3, adding only paired symbolic preflight error/check diagnostics, focused runbook text and focused tests. | `[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]` | Source merged at Infra `main` `0597da79`; its one revised packet is consumed after a safe offline-integrity stop before executor preflight. |
+| Founder / Vault — revised preflight outcome | Executed the one revised Local Mac packet; it returned only an offline-integrity failure, no migration and raw-log destruction. | `[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]` | **Safe failure.** No executor preflight, apply/revoke or retry is authorised. |
 
 ## Next routed packets
 
-1. **Revised Local Mac read-only preflight — Founder copy/paste only.** Infra PR #3 is merged and the
-   source-exact packet now returns only symbolic stage/check status on failure. It may not apply/revoke a
-   migration, substitute a manual SQL grant or disclose credentials/data.
-2. **Controlled Local Mac apply — only after a sanitized revised-preflight pass.** Vault will then supply
-   a separate one-migration apply packet with identical immutable-artifact and fail-closed guards.
+1. **Offline-only Local Mac corrective diagnostic — Founder copy/paste only.** The one revised packet is
+   consumed after stopping at `offline-integrity`; it may not be retried. The separately authorised
+   diagnostic remains local/pinned/source-only, returns a symbolic offline check only, and may not invoke
+   executor `preflight`, a database, AWS, secrets or deployment.
+2. **Controlled Local Mac apply — blocked.** It remains unavailable unless a future separately authorised
+   revised executor preflight returns a sanitized PASS after the offline corrective route is resolved.
 3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -355,12 +363,12 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 
 Platform source PRs #30 and #31 and Infra PRs #2 and #3 are merged. The first read-only Local Mac
 preflight failed safely with only `PREFLIGHT_QUERY_FAILED`, no migration applied and raw logs destroyed.
-The symbolic correction is merged; the next gate is exactly one revised source-exact preflight, using
-only the authorised existing read-only service-profile name and returning only approved symbolic failure
-status. The learner Analytics route remains blocked until its fresh Browser Contract Manifest is returned
-and reviewed.
+The one revised packet then stopped safely at `offline-integrity` before executor preflight; it is
+consumed, yielded no underlying diagnostic and did not apply a migration. The next gate is the separately
+authorised offline-only corrective diagnostic. The learner Analytics route remains blocked until its fresh
+Browser Contract Manifest is returned and reviewed.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION, INFRA RELEASE-MECHANISM AND SYMBOLIC
-PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. THE FIRST READ-ONLY PREFLIGHT FAILED SAFELY WITHOUT MUTATION;
-THE ONLY NEXT GATE IS ONE REVISED READ-ONLY PREFLIGHT. PATH A IS CLOSED; NO BROAD ACCESS, MANUAL GRANT,
-UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**
+PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH AUTHORISED PREFLIGHT PACKETS HAVE FAILED SAFELY WITHOUT
+MUTATION; THE REVISED PACKET STOPPED BEFORE EXECUTOR PREFLIGHT. PATH A IS CLOSED; NO RETRY, BROAD ACCESS,
+MANUAL GRANT, APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**

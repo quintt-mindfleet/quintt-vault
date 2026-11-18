@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence"
 type: infra-source-merge-evidence
-status: merged-revised-read-only-preflight-authorised
+status: merged-revised-preflight-failed-safe-offline-diagnostic-pending
 merged_date: 2026-11-13
 repository: quintt-ai/academy-infra
 pull_request: 3
@@ -13,6 +13,8 @@ access: internal-restricted
 related:
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, infra, preflight, diagnostics, source-merge, release]
@@ -42,12 +44,17 @@ Reported merge validation passed: PR/head/boundary/contract/mergeability review,
 Python compilation, manifest JSON validation, `validate-manifest`, CLI/preflight help and all 17 offline
 Aurora executor tests. No production, AWS, database, credential, secret or deployment access occurred.
 
-## Next gate
+## Outcome and next gate
 
-The first preflight's opaque `PREFLIGHT_QUERY_FAILED` result is now diagnosable through one revised
-read-only Local Mac preflight. It must use the merged Infra main in this record, preserve all immutable
-artifact and source-state checks, and return only a symbolic error code plus `PREFLIGHT_FAILED_CHECK` on
-failure. It still may not apply or revoke a migration.
+The one revised read-only Local Mac packet was executed and stopped safely at `offline-integrity` before
+it invoked executor preflight. It returned no underlying diagnostic, applied no migration and destroyed
+its raw output (`[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). The
+symbolic executor contract was consequently not reached and has no new runtime result.
 
-**SYMBOLIC DIAGNOSTIC SOURCE MERGED — ONE REVISED READ-ONLY PREFLIGHT IS AUTHORISED; NO APPLY/REVOKE OR
-PRODUCTION MUTATION IS AUTHORISED.**
+Neither preflight packet may be retried. The separately authorised
+`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` is an offline-only local
+readiness diagnostic: it may return a symbolic local prerequisite check but may not invoke executor
+preflight, a database, AWS, secrets, apply or revocation. It cannot unlock apply.
+
+**SYMBOLIC DIAGNOSTIC SOURCE REMAINS MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY WITHOUT
+MUTATION; NO RETRY, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

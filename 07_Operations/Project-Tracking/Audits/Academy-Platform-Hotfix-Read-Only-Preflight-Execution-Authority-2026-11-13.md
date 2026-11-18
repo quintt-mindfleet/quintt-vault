@@ -1,9 +1,13 @@
 ---
 title: "Academy Platform Hotfix — Delegated Read-Only Release Preflight Authority"
 type: delegated-production-read-only-preflight-authority
-status: amended-revised-preflight-authorised-awaiting-founder-local-mac-execution
+status: amended-revised-preflight-consumed-failed-safe-offline-diagnostic-pending
 recorded_date: 2026-11-13
 amended_date: 2026-11-13
+revised_preflight_attempted_date: 2026-11-13
+revised_preflight_sanitized_status: failed
+revised_preflight_failure_stage: offline-integrity
+revised_executor_preflight_invoked: false
 execution_surface: founder-local-mac-terminal
 original_infra_main: 683d193e522858d7ec43dc73b205e28d44d57928
 revised_infra_main: 0597da79a3505f267e6cf892df08c568e2df6937
@@ -19,6 +23,8 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -47,6 +53,20 @@ artifact against its SHA-256. It may then invoke only:
 
 On failure the revised executor may return only the approved symbolic error code paired with
 `PREFLIGHT_FAILED_CHECK`, never a raw underlying error.
+
+## Revised-preflight outcome
+
+The replacement packet has now been consumed. It returned only `FAILED` at `offline-integrity`,
+`NO_MIGRATION_APPLIED=YES` and `RAW_LOGS_DESTROYED=YES`, as recorded in
+`[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`. By the packet's reviewed
+control flow, that stage occurs before executor `preflight`; the executor database preflight was not
+invoked. The failure does not identify an underlying prerequisite, and its destroyed raw output may not
+be recovered or inferred.
+
+This authority therefore permits no retry, apply or revocation. The separately recorded
+`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` authorises one
+offline-only readiness diagnostic; it cannot invoke executor `preflight`, connect to the database, or
+unlock apply.
 
 ## Required fail-closed assertions
 
