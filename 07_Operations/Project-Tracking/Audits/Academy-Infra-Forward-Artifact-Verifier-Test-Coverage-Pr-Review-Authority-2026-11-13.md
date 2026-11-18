@@ -1,9 +1,19 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Review Authority"
 type: delegated-infra-source-pr-review-authority
-status: authorised-awaiting-infra-lane-source-only-review
+status: completed-pass-normal-merge-authorised
 recorded_date: 2026-11-13
+reviewed_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-REVIEW-01
+sanitized_status: pass
+boundary_check: pass
+successful_verifier_contract_assertions: pass
+focused_offline_tests: pass
+diff_check: pass
+pr_mergeability: clean
+merged: false
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 pull_request: 4
@@ -14,6 +24,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -80,5 +92,15 @@ PRODUCTION_ACCESS=NO
 A PASS may unlock a separate normal merge decision for PR #4 only. It does not authorise Local Mac
 activity, an executor preflight, apply or revocation.
 
-**ONE INDEPENDENT INFRA PR REVIEW IS AUTHORISED — NO SOURCE CHANGE, MERGE, DEPLOYMENT, DATABASE/AWS/SECRET
-ACCESS, LOCAL MAC OPERATION OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed review
+
+The independent review passed all candidate/base identity, one-file boundary, assertion, focused-test,
+diff-check and clean-mergeability requirements. No merge, deployment or production access occurred. The
+outcome is recorded in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`.
+
+The reviewed PR is now eligible only for the explicit normal source merge controlled by
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]`.
+
+**INDEPENDENT INFRA PR REVIEW PASSED — NO SOURCE CHANGE, MERGE, DEPLOYMENT, DATABASE/AWS/SECRET ACCESS,
+LOCAL MAC OPERATION OR PRODUCTION MUTATION OCCURRED.**

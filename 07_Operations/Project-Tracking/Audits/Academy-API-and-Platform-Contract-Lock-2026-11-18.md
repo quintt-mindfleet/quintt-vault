@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-test-pr-presented-review-pending-browser-evidence-pending
+status: infra-test-pr-reviewed-normal-merge-authorised-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: infra-forward-artifact-verifier-test-pr-review-pending
+platform_hotfix_operations_gate: infra-forward-artifact-verifier-test-pr-normal-merge-authorised
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -77,6 +77,8 @@ related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -141,8 +143,10 @@ file boundary needs source-control verification
 then presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, without merge,
 deployment or production access
 (`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`). The
-next gate is independent PR/boundary review only; it does not authorise a manual SQL grant, broader
-access or an unrelated release.
+independent PR/boundary review then passed every scoped check and clean mergeability
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`). The next gate
+is one explicit normal source merge only; it does not authorise a manual SQL grant, broader access or an
+unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -371,17 +375,17 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Platform Lane — forward artifact static attestation | Read the immutable Platform Git object only; the exact forward path and expected SHA-256 matched, with no worktree mutation. | `[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]` | **PASS.** Narrowed the prior stop away from Platform artifact content/path/checksum. |
 | Infra Lane — verifier static review | Found manifest binding, verifier dispatch and successful output contract conforming, but no focused offline test for successful verification. | `[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]` | **Safe failure.** One-file Infra test-only patch required; no Local Mac retry. |
 | Infra Lane — verifier test-only patch | Reported local PASS for the successful-contract test, focused offline tests and diff check, without production access. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]` | Local validation passed; source-control presentation required. |
-| Infra Lane — test patch PR presentation | Presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused tests and diff check passing. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]` | **Review pending.** No merge/deployment/production access occurred. |
+| Infra Lane — test patch PR presentation | Presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused tests and diff check passing. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]` | Presented without merge/deployment/production access. |
+| Infra Lane — test patch independent PR review | Verified PR #4 candidate/base identity, one-file boundary, success-contract assertions, focused tests, diff check and clean mergeability. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]` | **PASS.** One explicit normal source merge is authorised; no deployment. |
 
 ## Next routed packets
 
-1. **`INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-REVIEW-01` — Arena 2 Infra Lane.** PR #4
-   presents candidate `6544562a5313e4545439817afbe106cb547e84e2`. Independently verify its literal
-   one-file boundary, successful-contract assertions, focused test result, diff check and mergeability;
-   no source change, merge, database, AWS, secret or deployment access is allowed.
-2. **Controlled Local Mac apply — blocked.** It remains unavailable unless the test-only PR passes normal
-   independent review/merge and a future separately authorised revised executor preflight returns a
-   sanitized PASS.
+1. **`INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-MERGE-01` — Arena 2 Infra Lane.** PR #4
+   passed independent review. Immediately recheck its identity, one-file boundary and clean mergeability,
+   then perform one explicit normal merge only; no source change, deployment, database, AWS, secret or
+   Local Mac access is allowed.
+2. **Controlled Local Mac apply — blocked.** It remains unavailable unless PR #4 is normally merged and a
+   future separately authorised revised executor preflight returns a sanitized PASS.
 3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -396,11 +400,11 @@ then stopped safely at `forward_artifact_verification`, also without executor pr
 Platform Lane then passed the immutable forward-artifact attestation with the exact expected SHA-256 and
 no worktree mutation. Infra then found the manifest/verifier contract conforming but focused successful-
 verifier test coverage insufficient. The one-file test patch has passed local validation; its
-candidate PR #4's independent boundary/source review is the next gate. The learner Analytics route
-remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
+candidate PR #4's one explicit normal source merge is the next gate. The learner Analytics route remains
+blocked until its fresh Browser Contract Manifest is returned and reviewed.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION, INFRA RELEASE-MECHANISM AND SYMBOLIC
 PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH PREFLIGHT PACKETS AND THE ONE OFFLINE DIAGNOSTIC FAILED
 SAFELY WITHOUT MUTATION; THE PLATFORM IMMUTABLE-ARTIFACT ATTESTATION PASSED; INFRA PATCHED THE FOCUSED
-TEST-COVERAGE GAP AND PRESENTED PR #4. NO RETRY, BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED
-RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED PENDING INDEPENDENT PR REVIEW.**
+TEST-COVERAGE GAP, PRESENTED PR #4 AND PASSED INDEPENDENT REVIEW. NO RETRY, BROAD ACCESS, MANUAL GRANT,
+APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED PENDING THE NORMAL SOURCE MERGE.**
