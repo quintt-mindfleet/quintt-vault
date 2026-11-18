@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.14
+version: v3.15
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -121,8 +121,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`.
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -143,10 +144,12 @@ now merged to Infra `main` at `683d193e522858d7ec43dc73b205e28d44d57928`, with e
 gate was one source-exact read-only executor preflight, authorised under
 `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. It failed
 safely with only `PREFLIGHT_QUERY_FAILED`; no migration applied and raw logs were destroyed
-(`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`). The next action is a
-source-only symbolic diagnostic improvement, not a retry of the opaque preflight. Actual role/ACL/RLS,
-unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain
-unproven until the normal controlled release and post-release regression.
+(`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`). The symbolic diagnostic
+improvement is now merged to Infra `main` at `0597da79a3505f267e6cf892df08c568e2df6937`
+(`[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`). One revised
+read-only preflight is now authorised; it must return only the new symbolic check/code on failure. Actual
+role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
+responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -160,8 +163,9 @@ with real role/helper/RLS/ACL fidelity in the candidate source tree. It also con
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The disposable-baseline proof route remains unavailable, but the separately validated narrow source
 candidate and its paired Platform revocation artifact are merged to Platform `main`; the repository-owned
-Aurora release/rollback mechanism is also merged, but its first read-only preflight failed safely with an
-opaque symbolic query error and now requires a source-only diagnostic-status correction.
+Aurora release/rollback mechanism is also merged, and its first read-only preflight failed safely with
+an opaque query error. The source-only diagnostic-status correction is now merged and the sole next
+production gate is the separately authorised revised preflight.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -174,12 +178,14 @@ local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on th
 affect or diagnose this capture attempt.
 
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
-the narrow Platform hotfix. Platform PRs #30 and #31 and Infra PR #2 are merged. Infra `main` now has
-the bounded executor, runbook, rollback binding, named local libpq service-profile mode and 15 passing
-offline tests. The first Local Mac preflight failed safely before any migration and returned only
-`PREFLIGHT_QUERY_FAILED`; Vault now routes a source-only symbolic diagnostic correction. Only a revised
-sanitized preflight pass can unlock the separate apply packet and post-release verification. No manual
-SQL grant, broad entitlement access or unrelated release scope is allowed.
+the narrow Platform hotfix. Platform PRs #30 and #31 and Infra PRs #2 and #3 are merged. Infra `main`
+now has the bounded executor, rollback binding, symbolic diagnostics and 17 passing offline tests. The
+first Local Mac preflight failed safely before any migration and returned only `PREFLIGHT_QUERY_FAILED`.
+The revised authority reconciles the profile prohibition: it uses only the existing approved
+`academy_prod_catalog_readonly` name without reading or exposing configuration values. Exactly one
+revised sanitized preflight is authorised; only its PASS can unlock the separate apply packet and
+post-release verification. No manual SQL grant, broad entitlement access or unrelated release scope is
+allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
@@ -189,7 +195,8 @@ contract; no learner endpoint, alias or Frontend implementation is authorised. C
 privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
-commands when an approved operation specifically requires it; no local operation is currently needed.
+commands when an approved operation specifically requires it; the single revised read-only preflight is
+the current approved Local Mac operation.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

@@ -1,0 +1,53 @@
+---
+title: "Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence"
+type: infra-source-merge-evidence
+status: merged-revised-read-only-preflight-authorised
+merged_date: 2026-11-13
+repository: quintt-ai/academy-infra
+pull_request: 3
+merge_commit: 0597da79a3505f267e6cf892df08c568e2df6937
+main_sha_after_merge: 0597da79a3505f267e6cf892df08c568e2df6937
+reviewed_candidate_commit: a717aa8f0fcbd312887a784216fda8d910fb19c5
+classification: Hybrid IP
+access: internal-restricted
+related:
+  - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
+  - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
+  - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+tags: [quintuple-academy, infra, preflight, diagnostics, source-merge, release]
+---
+
+# Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence
+
+## Merged source result
+
+Infra Lane merged PR #3. Merge commit and resulting `origin/main` are both
+`0597da79a3505f267e6cf892df08c568e2df6937`. The merged changed-file boundary is exactly:
+
+- `deploy/aurora/single_migration_executor.py`;
+- `runbooks/aurora-single-migration-20261118170637.md`; and
+- `tests/aurora/test_single_migration_executor.py`.
+
+The merged executor permits only `connection`, `target_sentinel`, `pg_major`, `tls_active`,
+`least_privilege_role`, `existing_ledger`, `predecessor_head`, `target_absence`, `internal` or `null` as
+`preflight_failed_check`. Its paired symbolic codes are `PREFLIGHT_CONNECTION_FAILED`,
+`PREFLIGHT_TARGET_SENTINEL_FAILED`, `PREFLIGHT_PG_MAJOR_FAILED`, `PREFLIGHT_TLS_ACTIVE_FAILED`,
+`PREFLIGHT_LEAST_PRIVILEGE_ROLE_FAILED`, `PREFLIGHT_EXISTING_LEDGER_FAILED`,
+`PREFLIGHT_PREDECESSOR_HEAD_FAILED`, `PREFLIGHT_TARGET_ABSENCE_FAILED` and
+`PREFLIGHT_INTERNAL_FAILED`. It emits no raw PostgreSQL message, SQL fragment,
+connection/profile/host value, credential, user name or stack trace.
+
+Reported merge validation passed: PR/head/boundary/contract/mergeability review, `git diff --check`,
+Python compilation, manifest JSON validation, `validate-manifest`, CLI/preflight help and all 17 offline
+Aurora executor tests. No production, AWS, database, credential, secret or deployment access occurred.
+
+## Next gate
+
+The first preflight's opaque `PREFLIGHT_QUERY_FAILED` result is now diagnosable through one revised
+read-only Local Mac preflight. It must use the merged Infra main in this record, preserve all immutable
+artifact and source-state checks, and return only a symbolic error code plus `PREFLIGHT_FAILED_CHECK` on
+failure. It still may not apply or revoke a migration.
+
+**SYMBOLIC DIAGNOSTIC SOURCE MERGED — ONE REVISED READ-ONLY PREFLIGHT IS AUTHORISED; NO APPLY/REVOKE OR
+PRODUCTION MUTATION IS AUTHORISED.**

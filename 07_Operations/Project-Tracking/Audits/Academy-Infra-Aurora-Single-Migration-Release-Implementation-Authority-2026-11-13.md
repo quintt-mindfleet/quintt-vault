@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: merged-local-preflight-command-extraction-pending
+status: merged-revised-preflight-authorised
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -21,6 +21,7 @@ related:
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -91,10 +92,16 @@ boundary and authorises normal merge of PR #2. The merge remains source-only.
 ## Source merge and next stage
 
 Infra PR #2 merged normally at `683d193e522858d7ec43dc73b205e28d44d57928`, as recorded in
-`[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. Vault now extracts the
-exact merged runbook/executor interface before issuing the first Local Mac stage: offline artifact
-verification and one read-only fail-closed executor preflight. Only a sanitized preflight pass may unlock
+`[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. Its first source-exact
+Local Mac preflight failed safely without mutation but returned only opaque `PREFLIGHT_QUERY_FAILED`.
+Infra PR #3 then merged at `0597da79a3505f267e6cf892df08c568e2df6937`, adding only symbolic
+preflight diagnostics (`[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`).
+
+The only next stage is one revised source-exact Local Mac read-only preflight: offline manifest/artifact
+verification followed by `preflight --service-profile academy_prod_catalog_readonly`. The existing
+approved read-only profile name is passed to the executor only; its configuration is not inspected or
+exposed. The first opaque preflight must not be rerun. Only a sanitized revised preflight PASS may unlock
 the separate one-migration apply packet.
 
-**INFRA SOURCE MERGED — NO PRODUCTION EXECUTION UNTIL THE SOURCE-EXACT READ-ONLY EXECUTOR PREFLIGHT
-PASSES.**
+**INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — NO PRODUCTION EXECUTION UNTIL THE ONE REVISED
+SOURCE-EXACT READ-ONLY EXECUTOR PREFLIGHT PASSES.**
