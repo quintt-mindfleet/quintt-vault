@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.10
+version: v3.11
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -117,8 +117,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -132,12 +133,12 @@ no declared safe non-production PostgreSQL-compatible disposable baseline, but t
 longer a prerequisite for the merged source fix. It remains unavailable for pre-release runtime proof.
 The Platform companion revocation artifact is now merged in PR #31 at Platform `main`
 `8b71c918e03402e7327b49da00bf24224e1764a9`, with its SHA pinned in
-`[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 now needs only
-its manifest binding and named local libpq service-profile contract finalisation before Vault source
-review. The governing authority is
-`[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`. Actual
-role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
-responses remain unproven until the normal controlled release and post-release regression.
+`[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 has now bound
+that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests.
+`[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]` authorises its source merge.
+The next production gate after that merge is one read-only executor preflight. Actual role/ACL/RLS,
+unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain
+unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -165,10 +166,11 @@ affect or diagnose this capture attempt.
 
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
 the narrow Platform hotfix. Platform PRs #30 and #31 are merged. Infra PR #2 has the bounded executor,
-runbook and offline tests; Vault now routes its final manifest binding and named local libpq
-service-profile contract update. Once that Infra source result is reviewed and merged, Vault will give
-the Founder the single ready-to-run Local Mac pull/release packet and record the sanitized post-release
-verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
+runbook, rollback binding, named local libpq service-profile mode and 15 passing offline tests; Vault
+review authorises its normal source merge. Once merged, Vault will give the Founder the single ready-to-run
+Local Mac preflight packet, then only a pass can unlock the separate apply packet and sanitized
+post-release verification. No manual SQL grant, broad entitlement access or unrelated release scope is
+allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical

@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: candidate-pr-awaiting-revocation-binding-and-service-reference-contract
+status: merge-authorised-local-preflight-pending
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -19,6 +19,7 @@ access: internal-restricted
 related:
   - "[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
+  - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -71,29 +72,26 @@ Platform `main` commit and SHA-256 are pinned in this record and evidenced in
 `[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. It is limited to the inverse
 privilege delta for this migration.
 
-## Candidate implementation and required finalisation
+## Candidate implementation and Vault review
 
-Infra Lane created source-only PR #2 at `1483d25063bc36cde5efd1f75b4fd2238327e1ca`, containing the
-manifest, executor, runbook and 12 passing offline tests. It correctly fails closed until the Platform
-rollback input is bound. The lane must now update that same candidate to:
+Infra Lane amended source-only PR #2 at `8125d7dc1d34ebc970258fdf8de6a4984ac1325e`. The manifest now
+pins the merged Platform rollback path and SHA-256, marks rollback `READY`, preserves ledger history
+with `ledger_action: none`, binds the forward relative path/predecessor/metadata target, and fails closed
+on a mismatch. The executor implements an explicit named local libpq service-profile option with strict
+non-secret identifier validation, isolated `PGSERVICE` child propagation and sanitized output.
 
-1. bind the pinned rollback artifact path and SHA-256 in the manifest, mark rollback readiness only after
-   checksum validation, and retain the manifest's fail-closed behavior;
-2. use a ledger-preserving compensating action (`none`) unless tracked repository evidence establishes a
-   safer existing alternative. A rollback must never delete or rewrite applied migration history;
-3. support an explicitly named local libpq service-profile reference as a non-secret execution option,
-   without hardcoding a profile name, exposing a service value or weakening the existing named
-   secret-reference mode. The service-profile mode must have the same target, role, ledger, checksum,
-   timeout, lock, transaction and sanitized-output protections;
-4. add or update offline tests for rollback binding, safe service-profile name validation/propagation and
-   ledger-preserving revocation behavior; and
-5. return the amended PR/commit, changed-file inventory and static test results. No merge, database
-   connection, AWS access or secret access is authorised in this finalisation task.
+The candidate's reported changed-file boundary remains the migration manifest, executor, runbook and
+focused tests. Diff, compilation, JSON validation, CLI help validation and all 15 offline unit tests
+passed. No merge, database connection, AWS access, secret access or production action occurred.
+
+`[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]` accepts the candidate source
+boundary and authorises normal merge of PR #2. The merge remains source-only.
 
 ## Acceptance
 
-Vault reviews the finalised Infra candidate together with the merged Platform revocation artifact before
-routing the normal Infra PR merge. Only then may Vault issue the single Local Mac production packet.
+After Infra PR #2 merges, Vault issues the first Local Mac stage: offline artifact verification and one
+read-only fail-closed executor preflight. Only a sanitized preflight pass may unlock the separate one
+migration apply packet.
 
-**INFRA SOURCE-ONLY IMPLEMENTATION ACTIVE — ONE IMMUTABLE MIGRATION, ONE PINNED BOUNDED REVOCATION
-PATH, LEDGER-PRESERVING ROLLBACK, NO GENERIC SQL RUNNER, NO SECRET VALUES AND NO PRODUCTION EXECUTION.**
+**INFRA SOURCE REVIEW PASSED — PR #2 MERGE AUTHORISED; NO PRODUCTION EXECUTION UNTIL THE READ-ONLY
+EXECUTOR PREFLIGHT PASSES.**
