@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: platform-source-merged-infra-release-mechanism-and-revocation-pending-browser-evidence-pending
+status: platform-forward-and-revocation-merged-infra-finalisation-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -23,8 +23,12 @@ founder_delegated_hotfix_delivery_authority_date: 2026-11-13
 platform_hotfix_source_validation_date: 2026-11-13
 platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
-platform_hotfix_operations_gate: infra-mechanism-and-platform-revocation-pending
+platform_hotfix_revocation_pull_request: 31
+platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
+platform_hotfix_operations_gate: infra-finalisation-pending
 infra_single_migration_release_implementation_authority_date: 2026-11-13
+infra_single_migration_release_candidate_pull_request: 2
+infra_single_migration_release_candidate_commit: 1483d25063bc36cde5efd1f75b4fd2238327e1ca
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -50,6 +54,7 @@ related:
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -89,13 +94,14 @@ baseline provenance or runtime proof, and no retry is currently authorised.
 The Founder has now delegated the narrow Platform hotfix delivery decisions to Vault
 (`[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`).
 `[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]` recorded a passed source gate and Platform
-Lane merged PR #30; merge commit and resulting Platform `main` are
-`10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`, with the exact one-file validated migration
-(`[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`). The operations gate remains blocked:
-Infra found no tracked canonical Aurora release/rollback route. The delegated source-only correction is
-now governed by `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`
-and needs a paired narrow Platform revocation artifact. It does not authorise a manual SQL grant,
-broader access or an unrelated release.
+Lane merged PR #30, then merged the checksum-pinned paired revocation artifact in PR #31. Current
+Platform `main` is `8b71c918e03402e7327b49da00bf24224e1764a9`; the source evidence is recorded in
+`[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]` and
+`[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 now provides the
+source-only executor/runbook/manifest and offline tests, but deliberately fails closed pending the
+rollback manifest binding and named local libpq service-profile contract. The delegated finalisation is
+governed by `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`.
+It does not authorise a manual SQL grant, broader access or an unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -315,34 +321,32 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | Evidence completed; no artifact found. |
 | Platform Lane — Path B evidence | Inspected all tracked candidate artifact classes; no frozen, data-free, load-once pre-candidate artifact exists. Candidate migration has no experimental-version source dependency. | `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` | Path B negative; Path A protocol drafted. |
 | Founder / Vault | Approved/drafted Path A protocol, then executed the single guarded Local Mac schema-only packet using only `academy_prod_catalog_readonly`; writer profile excluded. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]` | Returned sanitized failure with raw candidates destroyed; no artifact/evidence accepted and no retry authorised. |
-| Founder / Vault | Delegated the narrow Platform hotfix delivery decisions to Vault; Path A no longer delays this incident. | `[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]` | Platform source is merged; bounded Infra mechanism and Platform revocation artifact now routed. |
-| Platform Lane — release validation and merge | Confirmed `51115f8a` scope, created PR #30 and merged the exact one-file migration to Platform `main` at `10ab396d`. | `[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`; `[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]` | **Source merged.** Production operations remain blocked pending repository-owned release/rollback mechanism. |
-| Infra Lane — Aurora release-runbook audit | Found no tracked Aurora/RDS single-migration runner, deployment path or rollback procedure in canonical `academy-infra`. | `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]` | **Bounded source-only implementation authorised.** No production/AWS/secret access. |
+| Founder / Vault | Delegated the narrow Platform hotfix delivery decisions to Vault; Path A no longer delays this incident. | `[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]` | Platform forward/revocation sources are merged; Infra finalisation routed. |
+| Platform Lane — release validation and merges | Confirmed `51115f8a` scope, merged forward PR #30, then merged the exact paired narrow revocation PR #31. | `[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`; `[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`; `[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]` | **Forward and revocation sources merged** at Platform `main` `8b71c918`. |
+| Infra Lane — release-runbook audit and implementation | Found no route, then created PR #2 containing a fail-closed executor, manifest, runbook and 12 passing offline tests. | `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]` | **Candidate source only.** Final rollback binding and local service-reference contract required before review/merge. |
 
 ## Next routed packets
 
-1. **`INFRA-HOTFIX-AURORA-SINGLE-MIGRATION-IMPLEMENTATION-01` — Arena 2 Infra Lane.** Implement the
-   bounded source-only one-migration Aurora release/rollback mechanism and runbook exactly under
-   `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`. It may not
-   access production/AWS/secrets, deploy, or introduce a generic SQL runner.
-2. **`PLATFORM-HOTFIX-REVOCATION-ARTIFACT-01` — Arena 2 Platform Lane.** Add the paired, checksum-pinned
-   narrow compensating-revocation artifact through the established Platform rollback convention. It may
-   reverse only the candidate's 15 column-specific privilege delta; no source expansion or deployment.
-3. **Controlled Local Mac release — Founder copy/paste only, after packets 1 and 2 pass and merge.**
-   Vault will supply one ready-to-run packet to pull merged canonical sources, preflight migration state,
-   use the established repository-owned Aurora release command and perform sanitized boundary
-   verification. It may not substitute a manual SQL grant or disclose credentials/data.
+1. **`INFRA-HOTFIX-ROLLBACK-BINDING-AND-SERVICE-CONTRACT-01` — Arena 2 Infra Lane.** Update PR #2 only
+   to bind the merged Platform rollback path/SHA, preserve ledger history during compensating revocation,
+   and support a named local libpq service-profile reference under the same fail-closed checks. It may
+   not access production/AWS/secrets, deploy, or introduce a generic SQL runner.
+2. **Infra PR review and merge — Vault-directed after packet 1 passes.** Vault reviews the exact amended
+   PR #2 diff, then routes its normal merge. No database or deployment action is part of the merge.
+3. **Controlled Local Mac release — Founder copy/paste only, after merged Infra source review.** Vault
+   will supply one ready-to-run packet to pull merged canonical sources, run offline artifact verification,
+   perform the read-only preflight, then apply the one pinned migration only if every fail-closed gate
+   passes. It may not substitute a manual SQL grant or disclose credentials/data.
 4. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
    Terminal command and not an Arena-agent inference. It remains independent from the narrow Platform
    hotfix and must not delay it.
 
-Platform source PR #30 is merged. Controlled deployment waits only for the merged repository-owned
-Aurora release/rollback mechanism and paired Platform revocation artifact. The learner Analytics route
-remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
+Platform source PRs #30 and #31 are merged. Controlled deployment waits only for finalisation, review
+and merge of the repository-owned Infra mechanism. The learner Analytics route remains blocked until its
+fresh Browser Contract Manifest is returned and reviewed.
 
-**CONTRACT LOCK UPDATE — PLATFORM HOTFIX SOURCE IS MERGED. THE ONLY PRODUCTION OPERATIONS BLOCKER IS
-THE BOUNDED REPOSITORY-OWNED AURORA SINGLE-MIGRATION RELEASE/ROLLBACK MECHANISM AND PINNED PLATFORM
-REVOCATION ARTIFACT, NOW ROUTED IN PARALLEL. PATH A IS CLOSED; NO BROAD ACCESS, MANUAL GRANT, UNRELATED
-RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**
+**CONTRACT LOCK UPDATE — PLATFORM FORWARD AND REVOCATION SOURCES ARE MERGED. THE ONLY PRODUCTION
+OPERATIONS BLOCKER IS FINALISATION AND REVIEW OF INFRA PR #2. PATH A IS CLOSED; NO BROAD ACCESS, MANUAL
+GRANT, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED.**

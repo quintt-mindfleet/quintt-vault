@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.9
+version: v3.10
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -116,7 +116,8 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`; and
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
@@ -129,9 +130,11 @@ has not applied a migration to Aurora.
 **The production operations gate is now the sole Admin-hotfix blocker.** The completed Infra audit found
 no declared safe non-production PostgreSQL-compatible disposable baseline, but that baseline is no
 longer a prerequisite for the merged source fix. It remains unavailable for pre-release runtime proof.
-Infra also confirmed no canonical Aurora release/rollback mechanism exists. The delegated next work is
-therefore source-only implementation in `academy-infra` of the bounded immutable one-migration executor
-and runbook, plus a paired checksum-pinned Platform revocation artifact. The governing authority is
+The Platform companion revocation artifact is now merged in PR #31 at Platform `main`
+`8b71c918e03402e7327b49da00bf24224e1764a9`, with its SHA pinned in
+`[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 now needs only
+its manifest binding and named local libpq service-profile contract finalisation before Vault source
+review. The governing authority is
 `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`. Actual
 role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
 responses remain unproven until the normal controlled release and post-release regression.
@@ -147,8 +150,8 @@ non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
 with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The disposable-baseline proof route remains unavailable, but the separately validated narrow source
-candidate is now merged to Platform `main`; it is blocked from production execution only pending the
-repository-owned Aurora release/rollback mechanism and paired Platform revocation artifact.
+candidate and its paired Platform revocation artifact are merged to Platform `main`; production execution
+is blocked only pending finalisation and review of the repository-owned Aurora release/rollback mechanism.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -161,12 +164,11 @@ local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on th
 affect or diagnose this capture attempt.
 
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
-the narrow Platform hotfix. Platform PR #30 is merged. Vault now routes two parallel source-only tasks:
-Infra Lane implements the bounded canonical Aurora one-migration release/rollback mechanism, while
-Platform Lane adds the paired checksum-pinned narrow revocation artifact. Once both source results are
-reviewed and merged, Vault will give the Founder the single ready-to-run Local Mac pull/release packet
-and record the sanitized post-release verification. No manual SQL grant, broad entitlement access or
-unrelated release scope is allowed.
+the narrow Platform hotfix. Platform PRs #30 and #31 are merged. Infra PR #2 has the bounded executor,
+runbook and offline tests; Vault now routes its final manifest binding and named local libpq
+service-profile contract update. Once that Infra source result is reviewed and merged, Vault will give
+the Founder the single ready-to-run Local Mac pull/release packet and record the sanitized post-release
+verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
