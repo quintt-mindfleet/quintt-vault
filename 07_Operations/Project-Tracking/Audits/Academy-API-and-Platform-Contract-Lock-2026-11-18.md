@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-test-pr-reviewed-normal-merge-authorised-browser-evidence-pending
+status: infra-test-merged-offline-verifier-diagnostic-design-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: infra-forward-artifact-verifier-test-pr-normal-merge-authorised
+platform_hotfix_operations_gate: infra-offline-verifier-symbolic-diagnostic-design-pending
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -79,6 +79,8 @@ related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -144,9 +146,12 @@ then presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, wi
 deployment or production access
 (`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`). The
 independent PR/boundary review then passed every scoped check and clean mergeability
-(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`). The next gate
-is one explicit normal source merge only; it does not authorise a manual SQL grant, broader access or an
-unrelated release.
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`). PR #4 then
+merged normally at Infra `main` `5e49084af5d5583236c8b82f42d72492bcbff143`, source-only with no
+deployment or production access
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`). The next gate
+is an Infra-only design review for safe symbolic offline-verifier diagnostics; it does not authorise a
+manual SQL grant, broader access or an unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or

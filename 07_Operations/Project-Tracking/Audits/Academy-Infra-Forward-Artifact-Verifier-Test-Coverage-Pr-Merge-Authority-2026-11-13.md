@@ -1,9 +1,14 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Merge Authority"
 type: delegated-infra-source-pr-merge-authority
-status: authorised-awaiting-infra-lane-normal-merge
+status: completed-source-only-offline-verifier-diagnostic-design-pending
 recorded_date: 2026-11-13
+merged_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-MERGE-01
+merge_commit: 5e49084af5d5583236c8b82f42d72492bcbff143
+infra_main_after_merge: 5e49084af5d5583236c8b82f42d72492bcbff143
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 pull_request: 4
