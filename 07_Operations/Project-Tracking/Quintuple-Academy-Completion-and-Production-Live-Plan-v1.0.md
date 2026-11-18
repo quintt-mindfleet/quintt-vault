@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.0
+version: v2.1
 last_updated: 2026-11-18
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -14,6 +14,7 @@ related:
   - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
   - "[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
+  - "[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -78,6 +79,30 @@ mismatch before coding rather than changing the production baseline to fit the s
 verified evidence, protected behaviour, expected contract and tenant/role boundary, test evidence, and
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
+
+### 1.2.1 API and Platform contract-lock — source complete, runtime evidence pending
+
+`[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]` records the parallel API and Platform
+contract-lock packets. Their source conclusions are now fixed for the learner Analytics/Admin stream:
+
+- `GET /v1/admin/students` and `GET /v1/admin/audit/ledger-health` are registered, authenticated,
+  transaction/RLS-scoped, Admin-gated, and depend on entitlement reads; supplied runtime evidence
+  classifies the current failure as PostgreSQL `42501` on `public.entitlements` under the request role.
+- `GET /v1/certificates` is canonical; `/v1/me/certificates` is frontend path drift and does not
+  justify an API alias.
+- The six remaining learner Analytics `/v1/me/*` 404s have no source-proven route/payload contract;
+  do not invent handlers or a `/v1/me` API family from the count of failures.
+- Platform source has the required entitlement/read-model concepts, policies and evidence fields, but
+  does not establish the effective live ACL/RLS/helper contract. **No Platform migration, grant,
+  policy change, API query rewrite, RLS bypass, service-role workaround, or source commit is
+  authorised for either Admin endpoint yet.**
+
+The remaining pre-code evidence is intentionally narrow and local-operational: a single read-only
+Aurora metadata packet for effective role/ACL/RLS/function metadata, plus a privacy-safe browser
+manifest containing only the normalized learner method/path/status and required response contract.
+Neither packet may retrieve application rows, claims, credentials, tokens, or secret values. After both
+are reviewed, issue only the bounded Platform/API code-writing tasks and their focused synthetic-data
+regressions.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

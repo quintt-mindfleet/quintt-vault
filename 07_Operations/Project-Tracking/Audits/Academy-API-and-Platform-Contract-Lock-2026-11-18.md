@@ -1,0 +1,196 @@
+---
+title: "Academy API and Platform Contract-Lock Packet"
+type: backend-contract-lock
+status: source-contract-complete-runtime-evidence-pending
+audit_date: 2026-11-18
+scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
+classification: Hybrid IP
+access: internal-restricted
+related:
+  - "[[Academy-API-As-Is-Audit-2026-11-18]]"
+  - "[[Academy-Platform-As-Is-Audit-2026-11-18]]"
+  - "[[Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
+  - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
+tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
+---
+
+# Academy API and Platform Contract-Lock Packet
+
+## Purpose and status
+
+This document records the parallel API and Platform contract-lock packets that followed the approved
+As-Is audits. It transforms the source findings into a bounded implementation gate for learner
+Analytics and the two failing Admin reads. It is not a source change, a database change, an authority
+to grant privileges, or a release decision.
+
+**Source contract lock is complete. Runtime metadata and learner-browser contract evidence remain
+pending.** No API route, API query, Platform policy, Platform grant, migration, database object, AWS
+resource, or deployment may be changed from these source packets alone.
+
+## Control records
+
+| Repository | Audited branch | Exact source revision | Change status |
+|---|---|---|---|
+| `academy-api` | `arena/d25201e9-academy-api` | `6c84d444211e07495154bc76d26aa6f3c3f73d41` | Clean; no source, database, AWS, or deployment change. This exact revision maps to verified live image `local/academy-api:cognito-6c84d44-arm64`. |
+| `academy-platform` | `arena/337fbe28-academy-platform` | `d59ba9019a1a30fa6467e2390f3dc7b3493db9d7` | Clean; no source, database, AWS, or deployment change. Supplied live Aurora ledger head `20261116000000 harden_fde_activity_evidence` remains authoritative. |
+
+The API packet used static source/Git inspection only. The Platform packet used static source/Git
+inspection and in-memory SQL metadata scans only. Neither accessed a live service, executed a test,
+ran dependencies, read `.env` values, exposed secrets, read application data, or modified a file.
+
+## Locked facts
+
+### Learner route contract
+
+`src/app.ts` mounts routes at literal prefixes; there is no automatic translation from
+`/v1/me/<name>` to `/v1/<name>`. `src/routes/me.ts` contains only:
+
+- `GET /v1/me/preferences`;
+- `PUT /v1/me/preferences`;
+- `GET /v1/me/billing`.
+
+The application fallback returns JSON `NOT_FOUND` for an unregistered path. This is distinct from a
+registered scoped resource route that returns its own empty/not-found semantics.
+
+| Learner outcome | Canonical source route | Contract decision | Guardrail |
+|---|---|---|---|
+| Certificate list | `GET /v1/certificates` | **Frontend path drift — correct later.** The known `/v1/me/certificates` call must not cause an API alias to be added. | Preserve authenticated `{ certificates }` response, empty list behaviour, tenant/self scope and nullable download URL. |
+| Consent preferences | `GET/PUT /v1/me/preferences` | Use existing canonical route when that is the actual consumer need. | PUT is not an analytics read. |
+| Billing history | `GET /v1/me/billing` | Use existing canonical route if payment history is required. | Payment history is not entitlement or enrolment state. |
+| Profile/onboarding | `GET /v1/profile` | Use existing canonical route if fields match consumer need. | It is not a general analytics summary. |
+| Progress/module progress | `GET /v1/progress`; `GET /v1/module-progress` | Use existing routes only after consumer field/unit/aggregation comparison. | Do not substitute one detail level for another. |
+| Lesson mastery/activity evidence | `GET /v1/mastery/:lessonId`; `GET /v1/lessons/:lessonId/activities/:activityKey` | Use existing routes only with known identifiers and matching outcome. | Per-resource read is not a learner-wide aggregate. |
+| Modules, lessons, assessments, enrolments | Existing scoped `/v1/modules`, `/v1/lessons`, `/v1/assessments`, `/v1/enrollments` families | Existing route candidates only. | Content discovery, payment, enrolment and access remain distinct concepts. |
+| Six absent learner Analytics paths | No corresponding `/v1/me/*` handler registration found. | **Exact browser path required.** No new backend contract is authorised. | Number of 404s is not number of endpoints to create. |
+
+### Admin Students execution contract
+
+`GET /v1/admin/students` is mounted and not a route-registration failure. The source execution path is:
+
+1. app dispatch, bearer authentication and verified subject/tenant context;
+2. transaction middleware: `BEGIN`, `SET LOCAL ROLE authenticated`, transaction-local
+   `request.jwt.claims`, shared request client;
+3. `public.is_admin()` authorization check;
+4. tenant-filtered roster query, including lateral latest enrolment and latest entitlement reads;
+5. optional Supabase Admin email enrichment only after SQL succeeds;
+6. response or caught `INTERNAL_SERVER_ERROR` envelope and rollback.
+
+The roster query joins `public.users`, `public.enrollments` and `public.entitlements` by tenant. It
+uses the latest entitlement by `updated_at`; it must not be silently rewritten to mean latest active
+entitlement. An absent visible entitlement produces `entitlement: null`; no matching roster produces
+`{ students: [] }`. The supplied live failure classification is `SQLSTATE 42501` because the request
+transaction role lacks `SELECT` on `public.entitlements`. That proves neither a missing route nor a
+safe target privilege/policy fix.
+
+### Admin Ledger Health execution contract
+
+`GET /v1/admin/audit/ledger-health` follows the same auth, transaction and Admin gate. It aggregates
+`public.entitlements` within the verified tenant, counting active/suspended/revoked entries and rows
+with incomplete suspension/revocation evidence.
+
+| State | Required HTTP semantics |
+|---|---|
+| Legitimately empty visible tenant | HTTP 200, zero counts, `healthy: true`. |
+| Visible suspended/revoked row missing required evidence | HTTP 200, counts present, `healthy: false`. |
+| Non-Admin caller | HTTP 403 before aggregate. |
+| Other tenant row | Not visible/countable to caller. |
+| Privilege/query failure such as `42501` | HTTP 500 error; never translate into empty counts or healthy result. |
+
+This endpoint measures entitlement-evidence health, not database connectivity or the migration ledger.
+
+## Platform compatibility findings
+
+The tracked Platform schema has the required entitlement, user and enrolment concepts but does not
+prove their effective live access under the API request transaction.
+
+- Tracked migrations define entitlement tenant/user keys, source/status/effective-window/verification
+  evidence, suspension/revocation evidence, relevant indexes, RLS and authenticated Admin policies.
+- The source migration trace does **not** show an executable forward grant of authenticated
+  entitlement `SELECT`. Source RLS policy is not a substitute for relation/column privilege.
+- The Platform source cannot prove live table or column ACLs, ownership, role inheritance,
+  `BYPASSRLS`, `SET ROLE` capability, policy set, helper execution access, or deployed constraint
+  validation state.
+- `public.is_admin()` is a `SECURITY DEFINER` helper in source and does not lend its privileges to the
+  outer entitlement SELECT. API Admin enforcement and tenant binding remain separate controls.
+- Source policy/read semantics do not authorize a broad table grant, service-role workaround,
+  definer workaround, RLS bypass, direct production SQL, or role escalation.
+
+### Platform disposition
+
+| Admin route | Disposition | Reason |
+|---|---|---|
+| `GET /v1/admin/students` | **Evidence insufficient — metadata-only live confirmation required before code.** | Source has the model/policy but cannot establish exact live projection or effective ACL under `authenticated`. |
+| `GET /v1/admin/audit/ledger-health` | **Evidence insufficient — metadata-only live confirmation required before code.** | Source has evidence columns/policy but cannot establish deployed aggregate inputs/effective ACL. |
+
+**No Platform change is authorised.** If metadata later proves the intended invoker cannot read an
+exact required projection, the only possible future Platform objective is a separately reviewed,
+forward-only, tenant/RLS-preserving read compatibility delta. It is not an approval to issue a direct
+or blanket grant.
+
+## Required Platform/API compatibility surface
+
+The metadata comparison must cover, without reading application rows:
+
+- `public.entitlements` columns: `id`, `tenant_id`, `user_id`, `source`, `status`, `reason`,
+  `transaction_reference`, `verified_at`, `updated_at`, `created_at`, `program`, `scope`,
+  `effective_from`, `effective_until`, `suspended_by`, `suspended_at`, `suspension_reason`,
+  `revoked_by`, `revoked_at`, `revocation_reason`;
+- `public.users`: `id`, `tenant_id`, `role`, `created_at`;
+- `public.enrollments`: `id`, `student_id`, `tenant_id`, `status`, `program`, `updated_at`,
+  `created_at`;
+- effective `authenticated` schema/table/column `SELECT` capability;
+- relation ownership, RLS/force-RLS state, all relevant SELECT policies and constraint validation;
+- `authenticated` role existence/membership/assumption capability, without changing role;
+- identity/owner/security-definer/execution metadata for `public.is_admin()`,
+  `public.current_user_id()` and `public.current_tenant_id()`.
+
+The required check is metadata-only. Do not execute the failing statements, set a role, read a table,
+return counts/rows, or expose claims, tokens, credentials or connection values.
+
+## Test contract locked for later implementation
+
+No tests were executed because dependencies and an approved disposable Platform-compatible baseline
+were unavailable. Once the runtime metadata gate resolves, add only focused, synthetic-data tests.
+
+| Proposed test | Required proof |
+|---|---|
+| `tests/learner-certificates-route.test.ts` | Authenticated self list, empty list, same-tenant peer exclusion, cross-tenant exclusion and nullable download URL. Mock artifact signing/storage only; real route/caller filter uses disposable baseline. |
+| `tests/admin-students-route.test.ts` | Intended Admin roster/latest relation projection, no entitlement → `null`, legitimate empty result, non-Admin 403, cross-tenant exclusion and explicit `42501` error envelope. External email enrichment may be mocked/disabled only after actual SQL path. |
+| `tests/admin-ledger-health-route.test.ts` | Complete evidence → healthy, incomplete visible evidence → unhealthy 200, empty tenant → healthy zeroes, non-Admin 403, cross-tenant exclusion and `42501` error envelope. |
+
+Tests must use synthetic identities/data, actual request role/transaction/RLS paths, and a disposable
+baseline checked against approved metadata. They must not use production data, a reset/replay sequence,
+a cloned production database, service role, external Auth/email/storage calls, or skipped assertions.
+
+## Implementation boundary
+
+### Permitted only after evidence gate
+
+- API direct regressions for the two Admin reads and canonical certificates route.
+- API query/handler adjustment only if exact Platform metadata proves it necessary.
+- A Platform forward-only delta only if live metadata establishes a specific compatible read gap.
+- Later frontend-only correction of `/v1/me/certificates` to canonical `/v1/certificates`.
+
+### Blocked pending browser evidence
+
+- Mapping the six learner Analytics 404s to existing routes.
+- Defining any composite learner Analytics read.
+- Choosing any new `/v1/me/*` route name, payload, time window, grouping, entitlement rule or test.
+
+### Explicitly out of this incident release
+
+Cognito cutover, SES, S3/storage convergence, Tutor/embedding changes, payment redesign, global
+redesign, Caddy/EC2/network changes, deployment changes, schema reconstruction and historical
+migration replay.
+
+## Next evidence packets
+
+1. `Aurora Metadata Confirmation Packet`: local authorised terminal, single read-only transaction,
+   system-catalog metadata only.
+2. `Browser Contract Manifest`: six learner Analytics requests plus certificate path, with normalized
+   method/path/status and consumer requirements only; no headers, tokens, payloads or learner data.
+
+After both packets are reviewed in Vault, issue the true Platform/API code-writing prompts. Until then,
+source contract discovery is complete but source modification remains intentionally locked.
+
+**CONTRACT LOCK COMPLETE — NO API SOURCE, PLATFORM SOURCE, DATABASE, AWS, OR DEPLOYMENT CHANGE WAS MADE.**
