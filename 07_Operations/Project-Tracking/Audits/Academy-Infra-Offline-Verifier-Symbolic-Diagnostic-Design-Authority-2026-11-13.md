@@ -1,9 +1,16 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Design Authority"
 type: delegated-infra-source-diagnostic-design-authority
-status: authorised-awaiting-infra-lane-source-only-design
+status: completed-pass-minimal-source-implementation-authorised
 recorded_date: 2026-11-13
+reviewed_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-DESIGN-01
+sanitized_status: pass
+existing_symbolic_diagnostics: insufficient
+minimal_source_change_required: true
+preflight_error_contract_unchanged: true
+production_access: false
+worktree_mutated: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -15,6 +22,8 @@ related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, infra, verifier, diagnostics, source-only, design]
@@ -76,9 +85,18 @@ PRODUCTION_ACCESS=NO
 WORKTREE_MUTATED=NO
 ```
 
-A PASS design result does not authorise implementation or a Local Mac retry. Vault will review the exact
-proposal and separately authorise only the minimum source implementation, if needed.
+A PASS design result does not authorise a Local Mac retry. Vault reviews the exact proposal and may
+separately authorise only the minimum source implementation.
 
-**ONE INFRA-ONLY DIAGNOSTIC DESIGN REVIEW IS AUTHORISED — NO SOURCE CHANGE, LOCAL MAC OPERATION,
-DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION IS
-AUTHORISED.**
+## Completed design review
+
+The review passed with existing symbolic diagnostics `INSUFFICIENT`, a three-file minimal source boundary
+and an unchanged preflight error contract. The exact finite verifier mapping is recorded in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`.
+
+The active next gate is the one source-only implementation packet in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]`. It does not
+authorise a Local Mac retry, executor invocation, deployment, apply or revocation.
+
+**INFRA-ONLY DIAGNOSTIC DESIGN REVIEW PASSED — NO SOURCE CHANGE, LOCAL MAC OPERATION, DATABASE/AWS/SECRET
+ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION OCCURRED.**
