@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-merged-local-preflight-command-extraction-pending-browser-evidence-pending
+status: local-readonly-preflight-authorised-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -61,6 +61,7 @@ related:
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]"
   - "[[Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -332,17 +333,14 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 
 ## Next routed packets
 
-1. **`INFRA-HOTFIX-LOCAL-PREFLIGHT-COMMAND-EXTRACTION-01` — Arena 2 Infra Lane.** Read merged Infra
-   `main` only and return the exact runbook-backed Local Mac offline-verification and preflight command
-   syntax, expected paths, interpreter requirements, accepted exit/status forms and required argument
-   ordering. It may not contact any external service or execute the runner against a database.
-2. **Controlled Local Mac read-only preflight — Founder copy/paste only, after packet 1.** Vault will
-   supply one ready-to-run packet to pull merged canonical sources, verify offline artifacts and invoke
-   only the executor preflight using the named least-privilege Aurora migration service profile. It may
-   not apply/revoke a migration, substitute a manual SQL grant or disclose credentials/data.
-3. **Controlled Local Mac apply — only after a sanitized preflight pass.** Vault will then supply a
+1. **Controlled Local Mac read-only preflight — Founder copy/paste only.** The source-exact packet is
+   authorised in `[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. It
+   pulls merged canonical sources, verifies offline artifacts and invokes only executor preflight using
+   the named least-privilege Aurora migration service profile. It may not apply/revoke a migration,
+   substitute a manual SQL grant or disclose credentials/data.
+2. **Controlled Local Mac apply — only after a sanitized preflight pass.** Vault will then supply a
    separate one-migration apply packet with identical immutable-artifact and fail-closed guards.
-4. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
+3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
    Terminal command and not an Arena-agent inference. It remains independent from the narrow Platform

@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.12
+version: v3.13
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -119,8 +119,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -138,9 +139,10 @@ The Platform companion revocation artifact is now merged in PR #31 at Platform `
 that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests. It is
 now merged to Infra `main` at `683d193e522858d7ec43dc73b205e28d44d57928`, with evidence in
 `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. The next production
-gate is one source-exact read-only executor preflight. Actual role/ACL/RLS, unchanged Ledger Health
-`COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven until the
-normal controlled release and post-release regression.
+gate is one source-exact read-only executor preflight, authorised under
+`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. Actual
+role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
+responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
