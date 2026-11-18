@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix Release — Founder-Delegated Delivery Authority"
 type: founder-delegated-delivery-authority
-status: source-merge-authorised-aurora-release-runbook-pending
+status: platform-source-merged-infra-release-mechanism-and-revocation-pending
 recorded_date: 2026-11-13
 owner: Vault coordination
 execution_surface: arena-2-platform-lane-then-founder-local-mac
@@ -12,6 +12,8 @@ related:
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]"
+  - "[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, founder-delegated, platform, hotfix, release, entitlements]
@@ -40,32 +42,34 @@ be retried or used as a production diagnostic.
 
 ## Source validation outcome and ordered delivery route
 
-`[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]` records a passed source gate: current
-`main` and the merge base are `d59ba901`, candidate `51115f8a` is one clean commit ahead, and its only
-delta is the locked forward migration with the expected SHA-256. Static validation passed and no
-prohibited access or source expansion was found.
+`[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]` records a passed source gate. Platform
+Lane then merged PR #30, with resulting `main` commit
+`10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`, as recorded in
+`[[Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`. The merged delta remains the locked
+forward migration with the expected SHA-256; static validation passed and no prohibited access or source
+expansion was found.
 
 The Platform hotfix now moves through this controlled route:
 
-1. **Normal PR and source merge:** Platform Lane creates a normal PR for exactly candidate `51115f8a`
-   and merges only that validated one-file change to `main`. This advances source only; it is not a
-   production migration and must not be substituted by manual SQL.
-2. **Infra release-runbook gate:** `INFRA-HOTFIX-AURORA-RELEASE-RUNBOOK-01` inspects the canonical
-   `academy-infra` repository without production/AWS access and returns the tracked normal Aurora
-   release command, preflight, rollback/revocation procedure and ownership. The tracked Platform source
-   did not contain this route; its Supabase workflow is not established for Aurora and its `db:migrate`
-   route is unsafe because it rebuilds `public`.
-3. **Bounded release-mechanism correction if absent:** if Infra confirms no existing safe canonical
-   route, it must implement only the minimal repository-owned release mechanism needed for this exact
-   migration, with credential references but no values, immutable migration-SHA guard, migration-head
-   preflight, transaction/lock control, explicit rollback and no destructive/reset behavior. Vault will
-   route that bounded source change through normal review before using it.
-4. **Local Mac controlled release:** only after the merged SHA and canonical Aurora release command are
-   known, Vault supplies the Founder one executable Local Mac packet to pull canonical
-   `academy-platform` `main`, preflight the expected migration state, run the repository-owned release
-   command and stop on failure. The packet must not print credentials, connection values, raw logs or
-   application data.
-5. **Post-release proof:** run read-only ACL/RLS metadata confirmation plus a minimal, tenant-safe Admin
+1. **Source merge complete:** the exact one-file migration is now in Platform `main`. This advances
+   source only; it has not applied a production migration and must not be substituted by manual SQL.
+2. **Bounded Infra implementation:** `INFRA-HOTFIX-AURORA-RELEASE-RUNBOOK-01` confirmed no existing
+   canonical Aurora path. Infra Lane now implements the minimal repository-owned, source-only
+   single-migration executor/runbook under
+   `[[Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`. It must
+   use immutable SHA and migration-head guards, bounded transaction/lock behavior, secret references
+   only, sanitized status and no reset/replay/data path.
+3. **Platform companion revocation:** Platform Lane adds the checksum-pinned narrow compensating
+   revocation artifact through the existing Platform rollback convention. It may reverse only the
+   candidate's column-privilege delta and must introduce no other source change.
+4. **Source review and merge:** Vault reviews the Infra mechanism and companion revocation artifact,
+   then routes their normal PR/merge steps. Neither source result may connect to or deploy to Aurora.
+5. **Local Mac controlled release:** only after the merged Infra mechanism, Platform revocation artifact
+   and canonical Aurora execution command are known, Vault supplies the Founder one executable Local
+   Mac packet to pull canonical sources, preflight expected migration state, run the repository-owned
+   release command and stop on failure. The packet must not print credentials, connection values, raw
+   logs or application data.
+6. **Post-release proof:** run read-only ACL/RLS metadata confirmation plus a minimal, tenant-safe Admin
    regression through the normal application surface. Confirm the two unchanged Admin projections work
    for an eligible Admin, non-Admin/tenant boundaries remain protected, no table-wide or `id` access was
    granted, and no unrelated API behavior changed. A failed check triggers the prevalidated rollback or
@@ -87,6 +91,7 @@ path, the limited post-release Admin regression succeeds, the tenant/non-Admin b
 and Vault records the sanitized release and verification evidence. Source merge alone is not completion;
 Path A capture alone was never completion.
 
-**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — SOURCE MERGE IS AUTHORISED; THE ONLY PRODUCTION
-OPERATIONS BLOCKER IS THE MISSING CANONICAL AURORA RELEASE RUNBOOK. VAULT OWNS ROUTING, GATES AND NEXT
-ACTIONS WITHIN THIS LOCKED HOTFIX SCOPE; THE FOUNDER RECEIVES ONLY READY-TO-RUN COPY/PASTE PACKETS.**
+**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — PLATFORM SOURCE IS MERGED. THE ONLY PRODUCTION
+OPERATIONS BLOCKER IS THE REPOSITORY-OWNED AURORA SINGLE-MIGRATION RELEASE/ROLLBACK MECHANISM AND ITS
+PINNED PLATFORM REVOCATION ARTIFACT. VAULT OWNS ROUTING, GATES AND NEXT ACTIONS WITHIN THIS LOCKED
+HOTFIX SCOPE; THE FOUNDER RECEIVES ONLY READY-TO-RUN COPY/PASTE PACKETS.**
