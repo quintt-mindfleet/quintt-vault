@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.28
+version: v3.29
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -147,8 +147,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -207,11 +208,11 @@ independent review then passed all boundary and protection checks with clean mer
 (`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`). PR #5 then
 merged normally at Infra `main` `a6f41422d21694bac7f591bb2be3992d6196d108`, source-only with no
 deployment or production access
-(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`). No Local
-Mac operation is authorised; a fresh explicit non-retry local decision is required before any further
-operation. Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing
-`42501` and API HTTP responses remain unproven until the normal controlled release and post-release
-regression.
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`). Founder
+has approved source-only design of a potential fresh non-retry Local Mac diagnostic, not execution
+(`[[Audits/Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`). Actual
+role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
+responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -234,8 +235,8 @@ contract conforming but its focused offline successful-verifier coverage insuffi
 patch passed local validation, underwent independent PR review and merged in PR #4. The subsequent
 source-only design found its existing failure diagnostics insufficient. The exact three-file symbolic
 diagnostic implementation passed local validation, was presented in PR #5, passed its independent
-literal-boundary review and merged normally. No future preflight authority can be considered without a
-fresh explicit non-retry Local Mac decision.
+literal-boundary review and merged normally. Founder has approved source-only design of a fresh
+non-retry diagnostic; no future Local Mac execution authority has been granted.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -261,9 +262,10 @@ authorised. The Platform-only immutable artifact attestation has passed; the Inf
 found only missing focused test coverage, and the focused test patch subsequently passed normal review and
 merged. The latest source-only design found the existing verifier failure diagnostics insufficient, and
 its exact three-file implementation passed local validation, is presented in PR #5, passed independent
-literal-boundary review and merged normally. The current gate is no further Local Mac operation without a
-fresh explicit non-retry decision. A future apply packet remains blocked unless a future fresh local
-authority is granted and its separately authorised executor preflight returns PASS.
+literal-boundary review and merged normally. The current gate is source-only design of a potential fresh
+non-retry Local Mac diagnostic; no Local Mac operation is authorised. A future apply packet remains
+blocked unless a future fresh local execution authority is granted and its separately authorised executor
+preflight returns PASS.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
@@ -274,8 +276,8 @@ privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane*
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
 commands when an approved operation specifically requires it; no Local Mac executor, database or
-production operation is currently authorised. The Platform-hotfix operations gate is blocked pending a
-fresh explicit non-retry Local Mac decision.
+production operation is currently authorised. The Platform-hotfix operations gate is at the authorised
+source-only design of a potential fresh non-retry Local Mac diagnostic.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

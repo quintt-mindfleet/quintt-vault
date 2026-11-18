@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Merge Authority"
 type: delegated-infra-source-pr-merge-authority
-status: completed-source-only-fresh-local-authority-required
+status: completed-source-only-fresh-nonretry-diagnostic-design-authorised
 recorded_date: 2026-11-13
 merged_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-MERGE-01
@@ -23,6 +23,7 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"

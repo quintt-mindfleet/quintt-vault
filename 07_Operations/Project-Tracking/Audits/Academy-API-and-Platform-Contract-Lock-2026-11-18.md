@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-offline-verifier-diagnostic-merged-fresh-local-authority-required-browser-evidence-pending
+status: infra-fresh-nonretry-diagnostic-design-authorised-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: infra-offline-verifier-symbolic-diagnostic-merged-fresh-local-authority-required
+platform_hotfix_operations_gate: infra-fresh-nonretry-local-diagnostic-design-authorised
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -90,6 +90,7 @@ related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -173,9 +174,10 @@ contracts, focused tests, diff check and clean mergeability
 (`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`). PR #5 then
 merged normally at Infra `main` `a6f41422d21694bac7f591bb2be3992d6196d108`, source-only with no
 deployment or production access
-(`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`). No Local Mac
-operation is now authorised: a fresh explicit non-retry local decision is required before any further
-operation is considered. The merge does not authorise a manual SQL grant, broader access or an unrelated
+(`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`). Founder has
+approved source-only design of a possible fresh non-retry Local Mac diagnostic, not execution
+(`[[Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`). The merge and design
+authority do not authorise a manual SQL grant, broader access, Local Mac execution or an unrelated
 release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
@@ -416,12 +418,13 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 
 ## Next routed packets
 
-1. **No further Platform-hotfix operation is currently authorised.** PR #5 merged source-only. The two
-   preflight packets and the one offline diagnostic remain consumed; a fresh explicit decision must define
-   any future non-retry Local Mac scope before Vault may issue a design or execution packet.
+1. **`INFRA-HOTFIX-FRESH-NONRETRY-LOCAL-DIAGNOSTIC-DESIGN-01` — Arena 2 Infra Lane.** Founder approved
+   source-only design of a fresh non-retry diagnostic. Determine whether the merged symbolic verifier can
+   support a new fail-closed local scope; no source change, Local Mac execution, database, AWS, secret or
+   deployment access is allowed.
 2. **Controlled Local Mac apply — blocked.** It remains unavailable unless a future fresh explicit local
-   authority is granted, its resulting separately authorised executor preflight returns a sanitized PASS,
-   and all existing release gates remain satisfied.
+   execution authority is granted, its resulting separately authorised executor preflight returns a
+   sanitized PASS, and all existing release gates remain satisfied.
 3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -446,5 +449,6 @@ until its fresh Browser Contract Manifest is returned and reviewed.
 PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH PREFLIGHT PACKETS AND THE ONE OFFLINE DIAGNOSTIC FAILED
 SAFELY WITHOUT MUTATION; THE PLATFORM IMMUTABLE-ARTIFACT ATTESTATION PASSED; INFRA CLOSED THE FOCUSED
 TEST-COVERAGE GAP, PASSED THE DIAGNOSTIC DESIGN REVIEW, LOCALLY VALIDATED THE THREE-FILE PATCH, PRESENTED
-AND MERGED PR #5. NO LOCAL MAC RETRY, BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED RELEASE OR
-UNSANITIZED OUTPUT IS AUTHORISED; A FRESH EXPLICIT NON-RETRY LOCAL DECISION IS REQUIRED.**
+AND MERGED PR #5. FOUNDER APPROVED ONLY SOURCE-LEVEL DESIGN OF A FRESH NON-RETRY DIAGNOSTIC. NO LOCAL MAC
+EXECUTION, BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS
+AUTHORISED.**

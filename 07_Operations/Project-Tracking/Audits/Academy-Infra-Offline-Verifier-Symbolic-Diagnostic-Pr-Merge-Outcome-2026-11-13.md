@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Merge Outcome"
 type: infra-source-pr-merge-outcome
-status: merged-source-only-fresh-local-authority-required
+status: merged-source-only-fresh-nonretry-diagnostic-design-authorised
 merged_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 pull_request: 5
@@ -24,6 +24,7 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -46,11 +47,12 @@ and no cause may be inferred from it.
 
 ## Gate after merge
 
-No Local Mac operation is currently authorised. A fresh explicit decision is required before Vault may
-consider any new bounded local diagnostic design or executor-preflight authority. Such a future decision
-must define a new non-retry scope, preserve the consumed-packet boundary, use no manual SQL, and retain
-the existing prohibition on apply/revoke until a separately authorised future preflight returns PASS.
+Founder has now approved source-only design of a possible future non-retry diagnostic, but no Local Mac
+execution. That design is governed by
+`[[Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`. It must preserve the
+consumed-packet boundary, use no manual SQL, and retain the existing prohibition on apply/revoke until a
+separately authorised future preflight returns PASS.
 
-**INFRA PR #5 MERGED SOURCE-ONLY — SYMBOLIC VERIFIER DIAGNOSTICS ARE NOW IN INFRA MAIN. NO LOCAL MAC
-RETRY, EXECUTOR PREFLIGHT, APPLY/REVOKE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT OR PRODUCTION MUTATION IS
-AUTHORISED.**
+**INFRA PR #5 MERGED SOURCE-ONLY — SYMBOLIC VERIFIER DIAGNOSTICS ARE NOW IN INFRA MAIN. ONE SOURCE-ONLY
+NON-RETRY DIAGNOSTIC DESIGN REVIEW IS AUTHORISED; NO LOCAL MAC EXECUTION, EXECUTOR PREFLIGHT,
+APPLY/REVOKE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT OR PRODUCTION MUTATION IS AUTHORISED.**
