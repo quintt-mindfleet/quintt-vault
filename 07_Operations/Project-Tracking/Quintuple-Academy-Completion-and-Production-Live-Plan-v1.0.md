@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.6
+version: v3.7
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -112,8 +112,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`;
-- `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; and
-- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`.
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`;
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`.
 
 The Platform Lane reports one source-only candidate migration,
 `20261118170637_admin_entitlements_read_columns`, committed/pushed as `51115f8a`. It grants the
@@ -151,8 +152,15 @@ diagnostic production run is authorised without a separate Founder decision.
 
 The capture depended only on the approved Local Mac `academy_prod_catalog_readonly` libpq profile and
 local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on the Local Mac does not
-affect or diagnose this capture attempt. A Local Mac pull of `main` remains required only after approved
-source work has merged and before a separately authorised controlled local test or deployment activity.
+affect or diagnose this capture attempt.
+
+**Founder-delegated hotfix delivery is now active.** Path A is closed for this incident and does not
+block the narrow Platform hotfix. Vault owns the remaining routing and release-gate decisions under
+`[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`: Platform Lane must
+revalidate the exact one-migration release candidate against current `main`, report the normal
+release/rollback procedure and merge only the validated source change. Once merged, Vault will give the
+Founder the single ready-to-run Local Mac pull/release packet and record the sanitized post-release
+verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical

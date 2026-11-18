@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: path-a-attempted-failed-safe-no-evidence-platform-proof-blocked-browser-evidence-pending
+status: founder-delegated-platform-hotfix-release-revalidation-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -19,6 +19,7 @@ founder_path_a_protocol_design_authority_date: 2026-11-13
 founder_path_a_execution_authority_date: 2026-11-13
 path_a_execution_attempted_date: 2026-11-13
 path_a_sanitized_execution_result: failed-raw-candidates-destroyed
+founder_delegated_hotfix_delivery_authority_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -41,6 +42,7 @@ related:
   - "[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -75,6 +77,12 @@ guarded Local Mac execution using only the existing `academy_prod_catalog_readon
 excluded. That one attempt returned only the sanitized failure status and confirmed raw-candidate
 destruction; it produced no candidate artifact or accepted evidence. It therefore cannot supply
 baseline provenance or runtime proof, and no retry is currently authorised.
+
+The Founder has now delegated the narrow Platform hotfix delivery decisions to Vault
+(`[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`). The absence of a disposable
+baseline no longer delays this exact normal-release candidate: the required next gate is Platform Lane
+revalidation of the current-main release diff, normal deployment/rollback procedure and post-release
+boundary regression. It does not authorise a manual SQL grant, broader access or an unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -294,24 +302,30 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | Evidence completed; no artifact found. |
 | Platform Lane — Path B evidence | Inspected all tracked candidate artifact classes; no frozen, data-free, load-once pre-candidate artifact exists. Candidate migration has no experimental-version source dependency. | `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` | Path B negative; Path A protocol drafted. |
 | Founder / Vault | Approved/drafted Path A protocol, then executed the single guarded Local Mac schema-only packet using only `academy_prod_catalog_readonly`; writer profile excluded. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]` | Returned sanitized failure with raw candidates destroyed; no artifact/evidence accepted and no retry authorised. |
+| Founder / Vault | Delegated the narrow Platform hotfix delivery decisions to Vault; Path A no longer delays this incident. | `[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]` | Platform release revalidation routed; then normal PR/merge and controlled Local Mac release. |
 
 ## Next routed packets
 
-1. **No active Path A Local Mac packet.** `PATH-A-SCHEMA-ONLY-CAPTURE-01` has been attempted once and
-   failed safely with raw candidates destroyed. Do not retry, inspect deleted local logs or candidates,
-   change the connection profile, or run a diagnostic production command without separate Founder
-   authorization.
-2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
+1. **`PLATFORM-HOTFIX-RELEASE-VALIDATION-01` — Arena 2 Platform Lane.** Revalidate the one approved
+   migration against current `main`, return the exact release diff and source/rollback procedure, then
+   prepare the normal PR/merge route. It may not modify a database, access production, alter scope or
+   merge an unvalidated diff. The Founder-delegated authority is recorded in
+   `[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`.
+2. **Controlled Local Mac release — Founder copy/paste only, after source gate passes.** Vault will
+   supply one ready-to-run packet to pull the merged canonical Platform `main`, preflight the migration
+   state, use the repository's normal release command and perform sanitized boundary verification. It
+   may not substitute a manual SQL grant or disclose credentials/data.
+3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
-   Terminal command and not an Arena-agent inference. It remains the sole learner Analytics pre-code
-   packet.
+   Terminal command and not an Arena-agent inference. It remains independent from the narrow Platform
+   hotfix and must not delay it.
 
-No PR/merge-to-`main`, API HTTP regression or release/deployment action may begin until a safe baseline
-is separately approved/implemented, the Platform proof is executed, the API HTTP regression returns,
-and Vault reviews migration sequence/rollback evidence. No learner Analytics API or Frontend
-implementation prompt may be issued until the fresh Browser Contract Manifest is returned and reviewed.
+The Platform source merge and controlled deployment may proceed after the exact one-migration release
+candidate, normal rollback procedure and source gate are returned and accepted by Vault. The learner
+Analytics route remains blocked until its fresh Browser Contract Manifest is returned and reviewed.
 
-**CONTRACT LOCK UPDATE — PATH A WAS ATTEMPTED ONCE, FAILED SAFELY, AND PRODUCED NO ACCEPTED EVIDENCE.
-NO BASELINE CREATION, MERGE, PRODUCTION MUTATION, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS
+**CONTRACT LOCK UPDATE — FOUNDER-DELEGATED PLATFORM HOTFIX DELIVERY IS ACTIVE. PATH A IS CLOSED FOR
+THIS INCIDENT; VAULT OWNS THE REMAINING ROUTING AND RELEASE GATES. ONLY THE VALIDATED NARROW PLATFORM
+MIGRATION MAY PROCEED; NO BROAD ACCESS, MANUAL GRANT, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS
 AUTHORISED.**
