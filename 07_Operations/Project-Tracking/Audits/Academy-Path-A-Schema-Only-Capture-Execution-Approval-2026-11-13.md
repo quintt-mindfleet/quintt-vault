@@ -4,7 +4,7 @@ type: founder-controlled-read-only-execution-approval
 status: approved-guarded-local-schema-only-capture
 approved_date: 2026-11-13
 execution_surface: local-mac-terminal
-connection_method: existing-DATABASE_URL-environment-variable-not-disclosed
+connection_method: local-PGSERVICE-academy_prod_catalog_readonly-no-values-disclosed
 scope: [aurora-postgresql, schema-only, role-metadata, provenance]
 classification: Hybrid IP
 access: internal-restricted
@@ -21,10 +21,12 @@ tags: [quintuple-academy, founder-approved, path-a, schema-only, local-terminal,
 
 ## Approved operation
 
-Founder approved one guarded, Local Mac Terminal-only, read-only Path A capture using an already-set
-local `DATABASE_URL` environment variable. Its value must never be displayed, pasted, logged, or stored
-in source/Vault. The operation may create only private local temporary candidate files outside any
-repository; it may not create a repository/cloud/shared artifact.
+Founder initially selected an existing local `DATABASE_URL` environment method, but the safe local
+discovery found no exported value. Founder then explicitly approved the existing Local Mac libpq service
+profile `academy_prod_catalog_readonly` instead. This profile is the only approved connection method;
+`quintt-academy-prod-writer` is explicitly excluded. No profile values may be displayed, pasted,
+logged or stored in source/Vault. The operation may create only private local temporary candidate files
+outside any repository; it may not create a repository/cloud/shared artifact.
 
 The approved capture is limited to schema-only DDL for `public` and `auth`, plus no-secret role/
 membership metadata for the minimum named roles needed to evaluate future baseline fidelity. It may not
@@ -33,8 +35,9 @@ change, AWS action or deployment control.
 
 ## Fail-closed conditions
 
-The direct code packet must stop and remove local candidates if `DATABASE_URL`, required local clients,
-read-only pre-flight, schema-only dump, role metadata query, or local data/secret-hygiene scan fails.
+The direct code packet must stop and remove local candidates if the approved `PGSERVICE`, required local
+clients, read-only pre-flight, schema-only dump, role metadata query, or local data/secret-hygiene scan
+fails.
 It must never print raw DDL, metadata contents, log contents, connection values or file contents to the
 terminal/chat. Only a sanitized success/failure summary and artifact hashes may be returned to Vault.
 

@@ -68,10 +68,11 @@ canonical artifact exists in tracked Platform source.
 
 Founder approved/drafted **Path A protocol design**:
 `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`, and then separately approved one
-guarded Local Mac execution using an existing undisclosed `DATABASE_URL` environment variable
-(`[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`). The approved operation is
-limited to private local schema-only candidate capture and no-secret role metadata; it may not read
-application rows, mutate production, create a repository artifact or perform deployment work.
+guarded Local Mac execution using only the existing `academy_prod_catalog_readonly` libpq service profile
+(`[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`). The writer profile is
+excluded. The approved operation is limited to private local schema-only candidate capture and
+no-secret role metadata; it may not read application rows, mutate production, create a repository
+artifact or perform deployment work.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -290,7 +291,7 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Infra Lane — no-code design | Defined the required isolated baseline contract and rejected unsafe provenance models. No compliant artifact is yet demonstrated. | `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]` | Path B evidence audit approved. |
 | Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | Evidence completed; no artifact found. |
 | Platform Lane — Path B evidence | Inspected all tracked candidate artifact classes; no frozen, data-free, load-once pre-candidate artifact exists. Candidate migration has no experimental-version source dependency. | `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` | Path B negative; Path A protocol drafted. |
-| Founder / Vault | Approved/drafted Path A protocol, then approved one guarded Local Mac schema-only execution using an existing undisclosed `DATABASE_URL`. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]` | Direct Terminal packet authorised; no mutation or repository artifact. |
+| Founder / Vault | Approved/drafted Path A protocol, then approved one guarded Local Mac schema-only execution using only `academy_prod_catalog_readonly`; writer profile excluded. | `[[Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`; `[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]` | Direct Terminal packet authorised; no mutation or repository artifact. |
 
 ## Next routed packets
 

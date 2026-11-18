@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.4
+version: v3.5
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -144,12 +144,12 @@ experimental migration versions exist in that tree and the candidate has no sour
 The source candidate remains proof-blocked and unmerged.
 
 **Guarded Path A execution is approved.** The Founder may run exactly one direct Local Mac Terminal
-schema-only capture using an existing undisclosed `DATABASE_URL` environment variable. It is limited to
-private local `public`/`auth` DDL candidate capture and no-secret minimum role/membership metadata. It
-must fail closed and destroy local candidates on any pre-flight, capture or hygiene-scan failure; no
-rows, global-role dump, secrets, raw output sharing, repository artifact, baseline creation, merge or
-deployment are authorised. The resulting sanitized summary/hashes return to Vault before any next
-decision.
+schema-only capture using only the existing `academy_prod_catalog_readonly` libpq service profile; the
+writer profile is excluded. It is limited to private local `public`/`auth` DDL candidate capture and
+no-secret minimum role/membership metadata. It must fail closed and destroy local candidates on any
+pre-flight, capture or hygiene-scan failure; no rows, global-role dump, secrets, raw output sharing,
+repository artifact, baseline creation, merge or deployment are authorised. The resulting sanitized
+summary/hashes return to Vault before any next decision.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
