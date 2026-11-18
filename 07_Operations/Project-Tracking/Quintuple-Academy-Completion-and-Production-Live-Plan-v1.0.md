@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.5
+version: v3.6
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -95,7 +95,7 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — guarded Path A schema-only capture approved
+### 1.2.1 API and Platform contract-lock — Path A attempted safely, no capture evidence
 
 The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
 
@@ -143,13 +143,16 @@ with real role/helper/RLS/ACL fidelity in the candidate source tree. It also con
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The source candidate remains proof-blocked and unmerged.
 
-**Guarded Path A execution is approved.** The Founder may run exactly one direct Local Mac Terminal
-schema-only capture using only the existing `academy_prod_catalog_readonly` libpq service profile; the
-writer profile is excluded. It is limited to private local `public`/`auth` DDL candidate capture and
-no-secret minimum role/membership metadata. It must fail closed and destroy local candidates on any
-pre-flight, capture or hygiene-scan failure; no rows, global-role dump, secrets, raw output sharing,
-repository artifact, baseline creation, merge or deployment are authorised. The resulting sanitized
-summary/hashes return to Vault before any next decision.
+**The guarded Path A execution was attempted once and failed safely.** The only returned status was
+`PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
+logs, connection values, hostnames or application data was returned, so no schema-capture evidence,
+baseline provenance or runtime proof exists to accept. The one-time approval is consumed: no retry or
+diagnostic production run is authorised without a separate Founder decision.
+
+The capture depended only on the approved Local Mac `academy_prod_catalog_readonly` libpq profile and
+local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on the Local Mac does not
+affect or diagnose this capture attempt. A Local Mac pull of `main` remains required only after approved
+source work has merged and before a separately authorised controlled local test or deployment activity.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
