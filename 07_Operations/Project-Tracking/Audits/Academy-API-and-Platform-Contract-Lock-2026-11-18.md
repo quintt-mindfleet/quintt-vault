@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-fresh-nonretry-diagnostic-design-authorised-browser-evidence-pending
+status: infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -34,6 +34,7 @@ infra_single_migration_release_merge_commit: 683d193e522858d7ec43dc73b205e28d44d
 infra_single_migration_release_merge_authorised: true
 infra_preflight_symbolic_diagnostic_pull_request: 3
 infra_preflight_symbolic_diagnostic_merge_commit: 0597da79a3505f267e6cf892df08c568e2df6937
+learner_analytics_gate: browser-manifest-captured-api-route-reconciliation-authorised
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -44,6 +45,8 @@ related:
   - "[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
   - "[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
   - "[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
+  - "[[Academy-Learner-Analytics-Browser-Manifest-2026-11-13]]"
+  - "[[Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13]]"
   - "[[Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]"
   - "[[Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]"
   - "[[Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]"
@@ -180,10 +183,12 @@ approved source-only design of a possible fresh non-retry Local Mac diagnostic, 
 authority do not authorise a manual SQL grant, broader access, Local Mac execution or an unrelated
 release.
 
-This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
-request before any learner contract can be defined. It also does not authorise table-wide or
-unlisted-column access, API query/route change, Frontend work, direct production database action, AWS
-or deployment activity.
+A fresh privacy-safe learner Analytics browser manifest is now captured: six absent `/v1/me/*` paths and
+one separate certificate frontend-path drift all occur on initial page load. The current learner gate is
+API source route reconciliation only
+(`[[Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13]]`). It still does not
+authorise table-wide or unlisted-column access, API query/route change, Frontend work, direct production
+database action, AWS or deployment activity.
 
 ## Control records
 
@@ -219,7 +224,7 @@ registered scoped resource route that returns its own empty/not-found semantics.
 | Progress/module progress | `GET /v1/progress`; `GET /v1/module-progress` | Use existing routes only after consumer field/unit/aggregation comparison. | Do not substitute one detail level for another. |
 | Lesson mastery/activity evidence | `GET /v1/mastery/:lessonId`; `GET /v1/lessons/:lessonId/activities/:activityKey` | Use existing routes only with known identifiers and matching outcome. | Per-resource read is not a learner-wide aggregate. |
 | Modules, lessons, assessments, enrolments | Existing scoped `/v1/modules`, `/v1/lessons`, `/v1/assessments`, `/v1/enrollments` families | Existing route candidates only. | Content discovery, payment, enrolment and access remain distinct concepts. |
-| Six absent learner Analytics paths | No corresponding `/v1/me/*` handler registration found. | **Exact browser path required.** No new backend contract is authorised. | Number of 404s is not number of endpoints to create. |
+| Six absent learner Analytics paths | Fresh browser manifest confirms all six are `GET` requests made on learner Analytics initial load and return `404`. | **API source reconciliation authorised.** No new backend contract is authorised. | Number of 404s is not number of endpoints to create. |
 
 ### Admin Students execution contract
 
@@ -352,9 +357,9 @@ a cloned production database, service role, external Auth/email/storage calls, o
 - A Platform forward-only delta only if live metadata establishes a specific compatible read gap.
 - Later frontend-only correction of `/v1/me/certificates` to canonical `/v1/certificates`.
 
-### Blocked pending browser evidence
+### Blocked pending API route reconciliation
 
-- Mapping the six learner Analytics 404s to existing routes.
+- Mapping the six manifest-confirmed learner Analytics 404s to existing route semantics, if any.
 - Defining any composite learner Analytics read.
 - Choosing any new `/v1/me/*` route name, payload, time window, grouping, entitlement rule or test.
 
@@ -388,6 +393,7 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 |---|---|---|---|
 | Platform Lane | Reconciled static migration lineage with Aurora metadata; confirmed the precise missing authenticated entitlement read capability while RLS/policies remain correct. | `[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]` | No code authorised; exact API projection inventory required. |
 | API Lane — learner review | Reviewed available learner evidence. The six Analytics rows are unidentified placeholders, not a fresh browser manifest. Certificate caller is confirmed frontend path drift to canonical `GET /v1/certificates`. | `[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` | No learner endpoint or Frontend change authorised. |
+| Founder — learner Analytics browser manifest | Captured initial-page-load `GET`/404 evidence for six absent Analytics paths and one separate certificate frontend-path drift, without retaining sensitive browser content. | `[[Academy-Learner-Analytics-Browser-Manifest-2026-11-13]]` | API route reconciliation authorised; no implementation. |
 | API Lane — Admin projection | Inventoried the two current Admin SQL statements: 15 distinct required entitlement columns; Students latest row by `updated_at`, then `created_at`; Ledger Health uses `COUNT(*)` plus status/evidence predicates. | `[[Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]` | No API code change required by this incident. |
 | Platform Lane — final design | Concluded the exact 15 column-specific SELECT capability is sufficient for both unmodified queries, including `COUNT(*)`; defined synthetic disposable-baseline proof and release/rollback boundary. | `[[Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]` | Founder-approved limited implementation/proof scope. |
 | Founder | Approved the exact 15-column forward-only Platform migration and focused synthetic disposable-baseline proof only. | `[[Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]` | Source implementation/proof packet authorised; no production action. |
@@ -425,11 +431,10 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 2. **Controlled Local Mac apply — blocked.** It remains unavailable unless a future fresh explicit local
    execution authority is granted, its resulting separately authorised executor preflight returns a
    sanitized PASS, and all existing release gates remain satisfied.
-3. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
-   learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
-   contract for the six learner Analytics 404s. This collection is manual browser observation, not a
-   Terminal command and not an Arena-agent inference. It remains independent from the narrow Platform
-   hotfix and must not delay it.
+3. **`API-LEARNER-ANALYTICS-BROWSER-MANIFEST-REVIEW-01` — Arena 2 API Lane.** The fresh browser capture
+   identifies six absent Analytics paths plus a separate certificate frontend-path drift on initial page
+   load. Reconcile route registration and canonical source candidates only; no API/Frontend implementation,
+   database, AWS, secret or deployment access is allowed.
 
 Platform source PRs #30 and #31 and Infra PRs #2 and #3 are merged. The first read-only Local Mac
 preflight failed safely with only `PREFLIGHT_QUERY_FAILED`, no migration applied and raw logs destroyed.
@@ -442,8 +447,8 @@ verifier test coverage insufficient. The focused one-file test patch was reviewe
 Infra `main` `5e49084af5d5583236c8b82f42d72492bcbff143`. The subsequent source-only verifier-diagnostic
 design passed, finding the existing symbolic diagnostics insufficient and defining the exact three-file
 implementation. That implementation then passed local validation, was presented as PR #5, passed its
-independent boundary/protection review and merged normally. The learner Analytics route remains blocked
-until its fresh Browser Contract Manifest is returned and reviewed.
+independent boundary/protection review and merged normally. The fresh learner Analytics browser manifest
+is now captured; API route reconciliation is the current learner gate.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION, INFRA RELEASE-MECHANISM AND SYMBOLIC
 PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH PREFLIGHT PACKETS AND THE ONE OFFLINE DIAGNOSTIC FAILED

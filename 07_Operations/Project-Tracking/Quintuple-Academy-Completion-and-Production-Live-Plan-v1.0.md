@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.29
+version: v3.30
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -267,12 +267,12 @@ non-retry Local Mac diagnostic; no Local Mac operation is authorised. A future a
 blocked unless a future fresh local execution authority is granted and its separately authorised executor
 preflight returns PASS.
 
-The learner result remains independently blocked. The review in
-`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
-`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but is not a fresh
-browser manifest. The six learner Analytics 404s have no identified method, path, component or UI
-contract; no learner endpoint, alias or Frontend implementation is authorised. Collect a fresh
-privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
+The fresh privacy-safe learner Analytics browser manifest is now captured in
+`[[Audits/Academy-Learner-Analytics-Browser-Manifest-2026-11-13]]`: six absent Analytics `GET` paths and
+one separate certificate frontend-path drift occur on initial page load, all with `404`. The current
+learner gate is source-only API route reconciliation under
+`[[Audits/Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13]]`; no learner
+endpoint, alias or Frontend implementation is authorised.
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
 commands when an approved operation specifically requires it; no Local Mac executor, database or
