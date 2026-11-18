@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: merged-revised-preflight-failed-safe-offline-diagnostic-pending
+status: merged-offline-diagnostic-failed-safe-platform-static-attestation-pending
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -24,6 +24,8 @@ related:
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -105,11 +107,15 @@ executor preflight, with no migration applied and raw logs destroyed
 existing approved read-only profile configuration was neither inspected nor exposed. Neither the original
 opaque preflight nor this revised packet may be rerun.
 
-The next route is the separately authorised
-`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` offline-only readiness
-diagnostic. It may return only a symbolic local check and may not invoke executor `preflight`, any
-database or AWS action, secrets, deployment, apply or revocation. It cannot unlock the one-migration
-apply packet; only a future, separately authorised revised executor preflight PASS could do so.
+That separately authorised offline-only readiness diagnostic was executed once and stopped safely at
+`forward_artifact_verification`, without executor preflight or a migration
+(`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). It is consumed.
+
+The current route is the Platform-only immutable Git-object attestation in
+`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It must resolve
+the forward artifact checksum/path discriminator before any Infra manifest/verifier source review. It
+cannot unlock the one-migration apply packet; only a future, separately authorised revised executor
+preflight PASS could do so.
 
 **INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY
 WITHOUT MUTATION. NO EXECUTOR/DATABASE RETRY OR PRODUCTION EXECUTION IS AUTHORISED.**

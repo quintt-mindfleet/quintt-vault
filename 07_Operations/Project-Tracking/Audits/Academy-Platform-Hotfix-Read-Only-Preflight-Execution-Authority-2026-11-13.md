@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix — Delegated Read-Only Release Preflight Authority"
 type: delegated-production-read-only-preflight-authority
-status: amended-revised-preflight-consumed-failed-safe-offline-diagnostic-pending
+status: amended-revised-preflight-and-offline-diagnostic-consumed-platform-static-attestation-pending
 recorded_date: 2026-11-13
 amended_date: 2026-11-13
 revised_preflight_attempted_date: 2026-11-13
@@ -25,6 +25,8 @@ related:
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -63,10 +65,14 @@ control flow, that stage occurs before executor `preflight`; the executor databa
 invoked. The failure does not identify an underlying prerequisite, and its destroyed raw output may not
 be recovered or inferred.
 
-This authority therefore permits no retry, apply or revocation. The separately recorded
-`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` authorises one
-offline-only readiness diagnostic; it cannot invoke executor `preflight`, connect to the database, or
-unlock apply.
+This authority therefore permits no retry, apply or revocation. The separately recorded offline-only
+readiness diagnostic was executed once and stopped safely at `forward_artifact_verification`, without
+executor preflight or a migration
+(`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). It is consumed.
+
+The current gate is the Platform-only immutable Git-object attestation in
+`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It cannot
+invoke executor `preflight`, connect to the database, or unlock apply.
 
 ## Required fail-closed assertions
 

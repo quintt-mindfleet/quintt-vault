@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence"
 type: infra-source-merge-evidence
-status: merged-revised-preflight-failed-safe-offline-diagnostic-pending
+status: merged-offline-diagnostic-failed-safe-platform-static-attestation-pending
 merged_date: 2026-11-13
 repository: quintt-ai/academy-infra
 pull_request: 3
@@ -15,6 +15,8 @@ related:
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, infra, preflight, diagnostics, source-merge, release]
@@ -51,10 +53,14 @@ it invoked executor preflight. It returned no underlying diagnostic, applied no 
 its raw output (`[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). The
 symbolic executor contract was consequently not reached and has no new runtime result.
 
-Neither preflight packet may be retried. The separately authorised
-`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]` is an offline-only local
-readiness diagnostic: it may return a symbolic local prerequisite check but may not invoke executor
-preflight, a database, AWS, secrets, apply or revocation. It cannot unlock apply.
+Neither preflight packet may be retried. The one separately authorised offline-only local readiness
+diagnostic was also consumed at `forward_artifact_verification`, without executor preflight or a migration
+(`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`).
+
+The next route is the Platform-only immutable Git-object attestation in
+`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It must resolve
+the pinned Platform artifact discriminator before any Infra manifest/verifier source review. It cannot
+unlock apply.
 
 **SYMBOLIC DIAGNOSTIC SOURCE REMAINS MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY WITHOUT
 MUTATION; NO RETRY, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.16
+version: v3.17
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -124,8 +124,10 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -152,11 +154,13 @@ improvement is now merged to Infra `main` at `0597da79a3505f267e6cf892df08c568e2
 read-only preflight was then consumed and stopped safely at `offline-integrity`, before executor
 preflight, with no migration applied and raw logs destroyed
 (`[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). No preflight
-retry is authorised. One separately recorded offline-only diagnostic is authorised to identify only a
-symbolic local prerequisite; it cannot contact a database or unlock apply
-(`[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`). Actual
-role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
-responses remain unproven until the normal controlled release and post-release regression.
+retry is authorised. That one offline-only diagnostic was then consumed at
+`forward_artifact_verification`, without executor preflight or a migration
+(`[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). The current
+gate is a Platform-only immutable Git-object attestation; it cannot connect to a database or unlock
+apply (`[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`).
+Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API
+HTTP responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -172,8 +176,9 @@ The disposable-baseline proof route remains unavailable, but the separately vali
 candidate and its paired Platform revocation artifact are merged to Platform `main`; the repository-owned
 Aurora release/rollback mechanism is also merged, and its first read-only preflight failed safely with
 an opaque query error. The source-only diagnostic-status correction then merged, but its one revised
-preflight stopped safely at offline integrity before executor preflight. One separately authorised
-offline-only corrective diagnostic is the current gate before any future preflight authority can be
+preflight stopped safely at offline integrity before executor preflight. Its separately authorised
+offline-only diagnostic then stopped at forward-artifact verification. The current gate is a Platform-
+only immutable Git-object attestation before any Infra source review or future preflight authority can be
 considered.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
@@ -193,10 +198,11 @@ first Local Mac preflight failed safely before any migration and returned only `
 The revised authority reconciled the profile prohibition: it used only the existing approved
 `academy_prod_catalog_readonly` name without reading or exposing configuration values. That one revised
 packet stopped at offline integrity before executor preflight, returned no underlying diagnostic and is
-consumed. No preflight retry, manual SQL grant, broad entitlement access or unrelated release scope is
-authorised. One offline-only corrective diagnostic is authorised; a future apply packet remains blocked
-unless a separately authorised revised executor preflight returns PASS after that diagnostic route is
-reviewed.
+consumed. Its one offline-only corrective diagnostic is also consumed at forward-artifact verification.
+No preflight/diagnostic retry, manual SQL grant, broad entitlement access or unrelated release scope is
+authorised. The Platform-only immutable artifact attestation is the current source-only gate. A future
+apply packet remains blocked unless a separately authorised revised executor preflight returns PASS after
+that source route is reviewed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
@@ -206,8 +212,8 @@ contract; no learner endpoint, alias or Frontend implementation is authorised. C
 privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
-commands when an approved operation specifically requires it; the one offline-only diagnostic is the
-current authorised Local Mac operation. No executor, database or production operation is authorised.
+commands when an approved operation specifically requires it; no Local Mac executor, database or
+production operation is currently authorised. The current gate is Platform Lane source-only work.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

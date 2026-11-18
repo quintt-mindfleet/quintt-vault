@@ -1,8 +1,12 @@
 ---
 title: "Academy Platform Hotfix — Offline Integrity Diagnostic Authority"
 type: delegated-local-offline-diagnostic-authority
-status: authorised-awaiting-founder-local-mac-execution
+status: consumed-failed-safe-forward-artifact-verification-platform-static-attestation-pending
 recorded_date: 2026-11-13
+attempted_date: 2026-11-13
+sanitized_status: failed
+sanitized_failed_check: forward_artifact_verification
+executor_preflight_invoked: false
 execution_surface: founder-local-mac-terminal
 infra_main: 0597da79a3505f267e6cf892df08c568e2df6937
 platform_main: 8b71c918e03402e7327b49da00bf24224e1764a9
@@ -13,6 +17,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -60,5 +66,17 @@ It must destroy all raw local output on every path and may not be rerun in the s
 only local/offline readiness; it does not authorise a new executor preflight or apply. Vault must review
 its sanitized result and issue any future production authority separately.
 
-**ONE OFFLINE-ONLY DIAGNOSTIC IS AUTHORISED — NO EXECUTOR PREFLIGHT, DATABASE/AWS/SECRET ACCESS,
-SOURCE CHANGE, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+## Consumed outcome
+
+The diagnostic was executed once and returned only `FAILED` with
+`OFFLINE_FAILED_CHECK=forward_artifact_verification`, `EXECUTOR_PREFLIGHT_INVOKED=NO`,
+`NO_MIGRATION_APPLIED=YES` and `RAW_LOGS_DESTROYED=YES`. It is therefore consumed and must not be retried.
+The outcome is recorded in
+`[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`.
+
+The next route is the Platform-only immutable Git-object attestation in
+`[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`. It cannot
+unlock a Local Mac retry or apply.
+
+**OFFLINE-ONLY DIAGNOSTIC FAILED SAFELY — NO EXECUTOR PREFLIGHT, DATABASE/AWS/SECRET ACCESS, SOURCE
+CHANGE, APPLY/REVOKE OR PRODUCTION MUTATION OCCURRED. DO NOT RETRY.**
