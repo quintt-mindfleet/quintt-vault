@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.20
+version: v3.21
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -132,8 +132,10 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -172,9 +174,11 @@ offline successful-verifier coverage was insufficient
 reported the one-file test patch locally validated: successful contract test, focused offline tests and
 diff check passed, with no production access
 (`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`).
-The current gate is source-control presentation only: verify the literal one-file boundary and open a
-normal Infra PR without merge
-(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`).
+Infra then presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused
+offline tests/diff check passing and no merge or production access
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`).
+The current gate is independent Infra PR/boundary review; it cannot merge or unlock Local Mac activity
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]`).
 Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API
 HTTP responses remain unproven until the normal controlled release and post-release regression.
 

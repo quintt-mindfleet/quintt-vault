@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage Implementation Authority"
 type: delegated-infra-source-test-implementation-authority
-status: local-validation-passed-pr-presentation-pending
+status: local-validation-passed-pr-presented-review-pending
 recorded_date: 2026-11-13
 implemented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-01

@@ -1,9 +1,17 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Presentation Authority"
 type: delegated-infra-source-pr-presentation-authority
-status: authorised-awaiting-infra-lane-pr-presentation
+status: completed-pass-pr-review-pending
 recorded_date: 2026-11-13
+presented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-OPEN-01
+candidate_commit: 6544562a5313e4545439817afbe106cb547e84e2
+pull_request: 4
+focused_offline_tests: pass
+diff_check: pass
+merged: false
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 base_infra_main: 0597da79a3505f267e6cf892df08c568e2df6937
@@ -12,6 +20,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -80,5 +90,16 @@ A passing presentation result is review-ready evidence only. Vault must conduct 
 review before normal merge, and neither presentation nor review authorises a Local Mac retry, apply or
 revocation.
 
-**ONE SOURCE-CONTROL PRESENTATION IS AUTHORISED — NO ADDITIONAL CODE CHANGE, MERGE, DEPLOYMENT,
-DATABASE/AWS/SECRET ACCESS, LOCAL MAC OPERATION OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed presentation
+
+Infra Lane presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused
+offline tests and `git diff --check` passing. No merge, deployment or production access occurred. The
+presentation outcome is recorded in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`.
+
+The current gate is the independent review in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]`. It must
+verify the literal changed-file boundary from Git before any normal merge decision.
+
+**SOURCE-CONTROL PRESENTATION PASSED — NO ADDITIONAL CODE CHANGE, MERGE, DEPLOYMENT, DATABASE/AWS/SECRET
+ACCESS, LOCAL MAC OPERATION OR PRODUCTION MUTATION OCCURRED.**
