@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix Release — Founder-Delegated Delivery Authority"
 type: founder-delegated-delivery-authority
-status: active-platform-release-revalidation
+status: source-merge-authorised-aurora-release-runbook-pending
 recorded_date: 2026-11-13
 owner: Vault coordination
 execution_surface: arena-2-platform-lane-then-founder-local-mac
@@ -11,6 +11,7 @@ access: internal-restricted
 related:
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]"
+  - "[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]"
   - "[[Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, founder-delegated, platform, hotfix, release, entitlements]
@@ -37,31 +38,38 @@ The failed Path A schema-only capture is closed for the current incident. It is 
 shipping the narrow Admin entitlement hotfix. Its safe failure produced no baseline evidence and must not
 be retried or used as a production diagnostic.
 
-The Platform hotfix moves through the normal controlled source-and-release route, in this order:
+## Source validation outcome and ordered delivery route
 
-1. **Platform Lane revalidation:** inspect the current Platform repository and establish the exact
-   release candidate relative to current `main`. The lane must confirm that the release diff contains
-   only forward migration `20261118170637_admin_entitlements_read_columns`, granting `authenticated`
-   column-specific `SELECT` on exactly these 15 `public.entitlements` columns: `tenant_id`, `status`,
-   `user_id`, `source`, `reason`, `transaction_reference`, `verified_at`, `updated_at`, `created_at`,
-   `suspended_by`, `suspended_at`, `suspension_reason`, `revoked_by`, `revoked_at`, and
-   `revocation_reason`.
-2. **Source release gate:** the Platform Lane reports current-main SHA, candidate SHA, merge-base,
-   changed-file list, migration-file SHA-256, syntax/static validation, precise rollback/revocation
-   procedure and the normal repository deployment command. Any extra file, table-wide/unlisted-column
-   access, role/policy/RLS/helper/API change, grant option, write capability or experimental migration
-   dependency is an objective stop requiring a corrected Platform Lane packet.
-3. **Normal PR and merge:** after the release gate passes, merge only the validated Platform change to
-   `main` through the normal repository mechanism. No manual SQL substitute is permitted.
-4. **Local Mac controlled release:** only after the merged SHA is known, Vault supplies the Founder one
-   executable Local Mac packet to pull canonical `academy-platform` `main`, preflight the expected
-   migration state, run the repository's normal migration/release command, and stop on failure. The
-   packet must not print credentials, connection values, raw logs or application data.
+`[[Academy-Platform-Hotfix-Release-Validation-2026-11-13]]` records a passed source gate: current
+`main` and the merge base are `d59ba901`, candidate `51115f8a` is one clean commit ahead, and its only
+delta is the locked forward migration with the expected SHA-256. Static validation passed and no
+prohibited access or source expansion was found.
+
+The Platform hotfix now moves through this controlled route:
+
+1. **Normal PR and source merge:** Platform Lane creates a normal PR for exactly candidate `51115f8a`
+   and merges only that validated one-file change to `main`. This advances source only; it is not a
+   production migration and must not be substituted by manual SQL.
+2. **Infra release-runbook gate:** `INFRA-HOTFIX-AURORA-RELEASE-RUNBOOK-01` inspects the canonical
+   `academy-infra` repository without production/AWS access and returns the tracked normal Aurora
+   release command, preflight, rollback/revocation procedure and ownership. The tracked Platform source
+   did not contain this route; its Supabase workflow is not established for Aurora and its `db:migrate`
+   route is unsafe because it rebuilds `public`.
+3. **Bounded release-mechanism correction if absent:** if Infra confirms no existing safe canonical
+   route, it must implement only the minimal repository-owned release mechanism needed for this exact
+   migration, with credential references but no values, immutable migration-SHA guard, migration-head
+   preflight, transaction/lock control, explicit rollback and no destructive/reset behavior. Vault will
+   route that bounded source change through normal review before using it.
+4. **Local Mac controlled release:** only after the merged SHA and canonical Aurora release command are
+   known, Vault supplies the Founder one executable Local Mac packet to pull canonical
+   `academy-platform` `main`, preflight the expected migration state, run the repository-owned release
+   command and stop on failure. The packet must not print credentials, connection values, raw logs or
+   application data.
 5. **Post-release proof:** run read-only ACL/RLS metadata confirmation plus a minimal, tenant-safe Admin
    regression through the normal application surface. Confirm the two unchanged Admin projections work
    for an eligible Admin, non-Admin/tenant boundaries remain protected, no table-wide or `id` access was
    granted, and no unrelated API behavior changed. A failed check triggers the prevalidated rollback or
-   corrective Platform packet.
+   corrective Platform/Infra packet.
 
 ## Workstream separation
 
@@ -79,5 +87,6 @@ path, the limited post-release Admin regression succeeds, the tenant/non-Admin b
 and Vault records the sanitized release and verification evidence. Source merge alone is not completion;
 Path A capture alone was never completion.
 
-**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — VAULT OWNS ROUTING, GATES AND NEXT ACTIONS WITHIN THIS
-LOCKED HOTFIX SCOPE; THE FOUNDER RECEIVES ONLY READY-TO-RUN LOCAL MAC COPY/PASTE PACKETS.**
+**FOUNDER-DELEGATED DELIVERY AUTHORITY ACTIVE — SOURCE MERGE IS AUTHORISED; THE ONLY PRODUCTION
+OPERATIONS BLOCKER IS THE MISSING CANONICAL AURORA RELEASE RUNBOOK. VAULT OWNS ROUTING, GATES AND NEXT
+ACTIONS WITHIN THIS LOCKED HOTFIX SCOPE; THE FOUNDER RECEIVES ONLY READY-TO-RUN COPY/PASTE PACKETS.**

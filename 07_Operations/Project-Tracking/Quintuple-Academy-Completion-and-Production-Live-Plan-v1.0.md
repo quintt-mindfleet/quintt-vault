@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.7
+version: v3.8
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -113,24 +113,25 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]`;
 - `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`;
 - `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`;
-- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`.
 
-The Platform Lane reports one source-only candidate migration,
-`20261118170637_admin_entitlements_read_columns`, committed/pushed as `51115f8a`. It grants the
-Founder-approved 15 column-specific `authenticated` entitlement reads and reports clean static diff
-validation. No other Platform source file, API source, database, AWS, browser or deployment state was
-changed. Vault cannot independently retrieve that private-repository commit through its current GitHub
-integration because the read-only API request returned HTTP 403; no workaround was attempted.
+`PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate for candidate
+`51115f8a6bdd8b0e99bcdf2e2e670843d0c42211`: current `main` and the merge base are
+`d59ba9019a1a30fa6467e2390f3dc7b3493db9d7`; the candidate is one clean commit ahead and contains only
+`supabase/migrations/20261118170637_admin_entitlements_read_columns.sql`. Its recorded SHA-256,
+static-validation results and exact 15-column boundary are in
+`[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`. Source merge is authorised.
 
-**The candidate is not merge- or release-ready.** The completed Infra audit found no declared safe
-non-production PostgreSQL-compatible disposable baseline. No production target, AWS Compose setup,
-Metabase/Fly configuration, excluded external test variable, capacity/staging reference or test/CI
-scaffold qualifies. The Platform Lane correctly did not provision a database, install dependencies,
-reset/replay migrations or contact production. Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*)
-FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven. The migration
-sequence must also be reviewed before merge/proof to ensure no unapproved predecessor causes prohibited
-experimental migrations to be applied/replayed/revived.
+**The production operations gate is now the sole Admin-hotfix blocker.** The completed Infra audit found
+no declared safe non-production PostgreSQL-compatible disposable baseline, but that baseline is no
+longer a prerequisite for merging this exact source fix. It remains unavailable for pre-release runtime
+proof. Production release cannot proceed yet because tracked Platform source lacks a safe canonical
+Aurora migration/release command and rollback procedure: its Supabase workflow does not establish an
+Aurora route and `npm run db:migrate` rebuilds `public`. Actual role/ACL/RLS, unchanged Ledger Health
+`COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven until the
+normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -142,7 +143,9 @@ non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
 **Path B is negative.** The Platform Lane found no frozen, data-free, load-once pre-candidate artifact
 with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
-The source candidate remains proof-blocked and unmerged.
+The disposable-baseline proof route remains unavailable, but the separately validated narrow source
+candidate is authorised for normal PR/merge; it is blocked from production execution only pending the
+canonical Aurora release runbook.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -154,13 +157,13 @@ The capture depended only on the approved Local Mac `academy_prod_catalog_readon
 local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on the Local Mac does not
 affect or diagnose this capture attempt.
 
-**Founder-delegated hotfix delivery is now active.** Path A is closed for this incident and does not
-block the narrow Platform hotfix. Vault owns the remaining routing and release-gate decisions under
-`[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`: Platform Lane must
-revalidate the exact one-migration release candidate against current `main`, report the normal
-release/rollback procedure and merge only the validated source change. Once merged, Vault will give the
-Founder the single ready-to-run Local Mac pull/release packet and record the sanitized post-release
-verification. No manual SQL grant, broad entitlement access or unrelated release scope is allowed.
+**Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
+the narrow Platform hotfix. The Platform source gate has passed; Vault now routes two parallel tasks:
+Platform Lane creates and merges the normal PR for only the validated migration, while Infra Lane
+establishes the canonical Aurora release/rollback runbook without touching production. Once both are
+complete, Vault will give the Founder the single ready-to-run Local Mac pull/release packet and record
+the sanitized post-release verification. No manual SQL grant, broad entitlement access or unrelated
+release scope is allowed.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
