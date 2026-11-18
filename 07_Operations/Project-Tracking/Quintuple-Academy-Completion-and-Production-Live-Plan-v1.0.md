@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.2
+version: v1.3
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -58,6 +58,69 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
   `cb22d0001f373a8e51ee1d801929e9d533baf68b`; its candidate tree was byte-for-byte equivalent to
   that baseline before merge. This was a source-control correction only: no EC2 deployment, RDS
   migration, or live-service change occurred.
+
+## 1.2 Infrastructure and non-secret connectivity register
+
+This is the single operational map for required production connections. It records only purpose,
+endpoint class, authentication model, owner, verification state, and rollback relationship. **Never
+record passwords, tokens, private keys, connection strings, certificate private material, environment
+values, learner data, account IDs, resource IDs, or secret values here.** Those remain only in the
+approved AWS secret/configuration service and deployment controls.
+
+### Current runtime and target-service register
+
+| Component | Role and connection boundary | Current state | Required production control / owner |
+|---|---|---|---|
+| EC2 / Docker Compose | Runs the observed API, Tutor, and Frontend containers from `/opt/academy/docker`. It is the runtime release target, not the source of truth. | **Verified live** for API, Tutor, and Frontend images. No evidence yet establishes a separate embedding container or worker. | `academy-infra`: Compose/service definition, image selection, health checks, release/rollback, host hardening, and no secret logging. |
+| API service | Authenticated HTTPS application boundary for learner, admin, commerce, certificate, asset, and governed analytics reads. | **Verified live** at source `6c84d44`; learner analytics/Admin entitlement repair is active G1 work. | `academy-api`: contract tests, tenant isolation, strict TLS to RDS, health/metrics, and controlled rollback image. |
+| Tutor service | Authenticated Tutor boundary; may use RDS and the approved Mantle/embedding route, but no browser direct database/storage path. | **Verified live container**, source SHA and exact embedding/Mantle topology not yet attested. | `academy-tutor` + `academy-infra`: map image-to-source, service route, IAM path, citations/fail-closed behavior, and recovery path. |
+| Frontend service | Public learner/admin web UI. Browser calls only approved API/Tutor routes; it never connects directly to RDS, private S3, secrets, or privileged AWS services. | **Verified live container**, source SHA not yet mapped. Frontend redesign is deferred until backend readiness acceptance. | `academy-frontend`: later single frontend programme; `academy-infra`: public TLS/gateway and release routing. |
+| RDS PostgreSQL | Authoritative product database. API/Tutor connect using approved TLS and tenant/role controls. | **Verified live**: PostgreSQL 17.9, database `academy_production`, historical ledger head `20261116000000`. | `academy-infra` owns network/access/backup/PITR/rollback posture; application repositories own only tested query contracts. No empty-schema reconstruction or historical replay. |
+| Cognito | Target identity provider and issuer/JWKS validation boundary for controlled cutover. | **Required, not yet production-accepted.** Supabase Auth remains the active live identity service during controlled migration. | `academy-api`, `academy-frontend`, and `academy-infra`: dual-issuer regression tests, identity links, user-pool/app-client/domain configuration, rollback-token acceptance, and cutover evidence. |
+| SES | Branded transactional email delivery boundary. | **Required, delivery acceptance not yet recorded.** | `academy-infra` owns verified sender/domain, DKIM/SPF/DMARC, IAM/send policy, bounce/complaint path, and observability; API owns idempotent send contracts and no secret logging. |
+| S3 | Private objects for avatars, generated certificate artifacts, and progressive Voice Tutor assets. | **Target boundary; not accepted as a live general asset-delivery stream.** | `academy-infra` owns private bucket policy, encryption, versioning, lifecycle, IAM/KMS and audit; API owns authorization and short-lived approved delivery only. Browser never receives bucket credentials or unrestricted object paths. |
+| Mantle / embedding path | Tutor text/embedding/citation capability. The compute/provider, vector/index storage, ingestion worker, and IAM route must be explicit before release. | **Topology unresolved.** It must not be assumed to be an EC2 container solely from the current container list. | `academy-tutor` + `academy-infra`: T1–T5 evidence, service/IAM path, data-store ownership, bounded ingestion, citations, refusal and fail-closed verification. |
+| Public gateway, DNS, TLS and edge controls | Routes public learner/API traffic to the intended services; enforces TLS, origin/rate boundaries, and optional authorized asset edge delivery. | **Required; detailed ownership/topology not yet attested.** | `academy-infra`: DNS, certificate lifecycle, reverse proxy/load balancer, WAF/rate limit/CORS posture, health routing, and rollback. |
+| Build, image registry and deployment path | Produces immutable API/Tutor/Frontend artifacts and selects them for EC2 release. | **Release provenance is only partially attested**: API image maps to source; Tutor/Frontend do not yet. | `academy-infra`: registry/pipeline ownership, immutable image revision labels, promotion controls, SBOM/image scan policy, release/rollback evidence. |
+| Secrets, IAM and KMS | Provides workload identity and encrypted configuration without static credentials in source/browser/logs. | **Required; detailed inventory not yet accepted.** | `academy-infra`: EC2 instance/workload roles, least privilege, secret rotation, KMS ownership, audit, and emergency revoke. |
+| Observability and operations | Health, structured logs, metrics, alarms, tracing/correlation, and on-call release evidence. | API/Tutor runtime health is partially observed; complete contract not accepted. | `academy-infra` + service owners: governed logs with no learner/secret leakage, alarms, dashboards, smoke checks, and incident/rollback procedure. |
+| Async/event processing | Certificate generation, asset ingestion, embedding/corpus jobs, and SES bounce/complaint handling require an explicit bounded worker/event design when enabled. | **Not yet inventoried; do not assume a worker or queue exists.** | `academy-infra` + owning service: choose and attest worker/queue/DLQ/idempotency/retry/monitoring only for an approved feature stream. |
+| Payments/webhooks | Required only while commerce/FDE sales activation is in scope. | Existing commerce behavior is live-baseline protected; external provider and webhook topology are not re-attested here. | `academy-api` + `academy-infra`: signature verification, idempotency, state readback, secret boundary, audit, and rollback. |
+
+### Required connection matrix
+
+| From | To | Allowed purpose | Authentication and data rule | Acceptance evidence |
+|---|---|---|---|---|
+| Browser | Frontend public endpoint | Render learner/admin UI. | TLS only; no database, private-bucket, or privileged AWS connection. | Browser smoke and TLS/gateway evidence. |
+| Browser / Frontend | API public endpoint | Authenticated product requests. | Bearer/session only; frontend uses governed API contracts and no embedded secrets. | Contract/browser tests; CORS/rate-limit evidence. |
+| API | RDS | Tenant-scoped product reads/writes. | Strict TLS; least-privilege runtime access; transaction tenant context; no direct manual production query from application flow. | API integration/release smoke; access/rollback evidence. |
+| Tutor | RDS | Approved Tutor state/corpus reads and writes only. | Strict TLS and approved role policy; no obsolete DB route or no-verify TLS. | T1/T2 evidence and Tutor release smoke. |
+| API / Tutor | Cognito | Controlled token issuer/JWKS validation during cutover. | Verified issuer/audience; identity-link rules; no token logging. | A1/F1 cutover evidence and rollback-token test. |
+| API | SES | Transactional email only. | IAM/workload identity; verified sender; no static credentials or recipient leakage in logs. | Send, bounce/complaint, idempotency and support-path evidence. |
+| API | Private S3 / approved edge | Authorized avatar, certificate, and Voice Tutor delivery. | IAM plus learner/tenant/entitlement check; short-lived approved delivery only; no direct browser bucket access. | A6, I5 and V1–V6 acceptance. |
+| Tutor | Mantle / embedding and vector path | Bounded text, retrieval, citation and approved corpus work. | IAM/workload identity; approved data boundary; no learner-code execution. | T1–T5 acceptance. |
+| CI/CD | Image registry → EC2 | Build, scan, promote, deploy and rollback immutable images. | Least-privilege deployment identity; image revision/source provenance required. | Release manifest, health check and rollback evidence. |
+| Infrastructure control plane | RDS/EC2/S3/Cognito/SES | Provision and change approved resources. | Version-controlled IaC/change path, review, least privilege and rollback; never manual secret capture in tracker. | Reviewed plan/apply record and post-change verification. |
+
+### Production completion prerequisites beyond the named services
+
+1. **Networking and edge:** a named owner for DNS, TLS certificates, gateway/load balancer or reverse
+   proxy, WAF/rate limiting, CORS, security groups and egress controls.
+2. **Workload identity and secrets:** IAM roles, KMS, secret/config reference ownership, rotation,
+   revocation and log-redaction controls. The tracker records references and owners—not secret values.
+3. **Release engineering:** immutable image provenance for API, Tutor and Frontend; registry,
+   automated build/test/scan/promotion pipeline; explicit EC2 deployment and rollback runbook.
+4. **Resilience:** RDS automated backups/PITR and restore test, snapshot/rollback posture, S3
+   versioning/lifecycle/restore path, health checks, alarms and documented incident ownership.
+5. **Tutor/embedding architecture:** explicit provider/compute, vector/index storage, corpus ingestion,
+   worker/queue/DLQ policy where needed, IAM, citation, safety and fail-closed evidence.
+6. **Email operations:** SES sender/domain verification, DKIM/SPF/DMARC, bounce/complaint event
+   handling, support workflow and delivery observability.
+7. **Asset delivery:** private S3 object lifecycle, certificate generation/storage, avatar policy, and
+   Voice Tutor manifest-to-authorized-delivery path. Cloud/edge delivery is required only if selected
+   as the approved authorized-delivery implementation.
+8. **Operational acceptance:** defined SLO/alert ownership, audit retention, rollback exercise,
+   vulnerability/image hygiene and a named production release approver.
 
 ## 2. Gate status and delivery crosswalk
 
