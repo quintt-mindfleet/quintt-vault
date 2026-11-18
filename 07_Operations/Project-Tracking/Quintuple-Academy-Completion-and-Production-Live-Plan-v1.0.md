@@ -201,17 +201,37 @@ text-first and explicitly unavailable.
 5. **No intermediate paperwork.** Source branches, static tests, PR checks, and review notes remain in their repositories. Update this tracker only at the outcome boundary defined above.
 6. **No secret exposure.** Credentials, environment values, private keys, database URLs, and learner data must never enter chat, the Vault, source control, or release records.
 
-## 13. Immediate next action
+## 13. Integrated learner/admin recovery — material release blocker
 
-Begin the **Analytics live-flow diagnosis**:
+The live-flow diagnosis is complete. Authenticated learner calls to six absent `/v1/me/*`
+analytics routes return `404`; `/v1/me/certificates` is frontend-path drift because the existing
+canonical API route is `/v1/certificates`. Admin Students and Admin Ledger Health both return `500`
+because the request transaction role lacks `SELECT` on `public.entitlements` (PostgreSQL `42501`).
+These are a route-contract failure and one shared entitlement-access failure, not an RDS outage or
+schema-reconstruction problem.
 
-1. name the exact learner Analytics screen/action that fails;
-2. capture its browser request/response status and safe error shape;
-3. map it to the deployed API `6c84d44` route and existing live RDS analytics foundation;
-4. make one coherent cross-repository fix only if the actual failure is established.
+A single clean API recovery worktree is based on deployed release `6c84d44`; a single clean Platform
+recovery worktree is tree-equivalent to verified baseline `cb22d000`. The uncommitted API recovery
+implements a proposed authenticated learner-summary contract and has focused checks passing. It is
+not releasable: the required full API suite is blocked by 11 pre-existing local schema mismatches,
+and the deployed frontend image `b6-20261114` has no revision/source label, so its source baseline
+is still unproven. No source commit, push, PR, EC2 deployment, RDS schema change, data mutation, or
+role/grant change has occurred.
 
-The Admin stream begins after Analytics has a named failure and repair scope, unless the Founder
-explicitly reprioritizes a named admin screen.
+**Founder decision gates before any release or source commit:**
+
+1. Establish an approved, production-compatible disposable test baseline that permits the Platform
+   runner and full API suite to pass together, without empty-schema reconstruction, copied learner
+   data, or the quarantined CI fixture.
+2. Separately scope the AWS-native entitlement-read access model and governed delivery/rollback
+   method. The observed legacy-style `authenticated` role grant is diagnostic evidence only and is
+   not authorized as the target solution.
+3. Map the deployed frontend image to a source revision before changing or releasing the frontend
+   request integration.
+
+Until these gates are resolved, source work may remain uncommitted for static/focused correction
+only; no workaround may convert unavailable evidence into fabricated learner analytics or bypass
+entitlement authorization.
 
 ## 14. Archived material
 
