@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.6
+version: v1.7
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -71,7 +71,7 @@ approved AWS secret/configuration service and deployment controls.
 
 | Component | Role and connection boundary | Current state | Required production control / owner |
 |---|---|---|---|
-| EC2 / Docker Compose | Runs the observed API, Tutor, Frontend, and embedding containers from `/opt/academy/docker`. A separate Caddy container is also running as the probable public reverse-proxy/gateway boundary. EC2 is the runtime release target, not the source of truth. | **Verified live:** API `local/academy-api:cognito-6c84d44-arm64` (healthy); Tutor `local/academy-tutor:mantle-2` (healthy); Frontend `local/academy-frontend:b6-20261114`; embedding service `ollama/ollama:0.5.7`; and Caddy `caddy:2-alpine`. Container audit was read-only; it does not establish Caddy configuration, port exposure, consumer wiring, model inventory, persistent volumes, or worker behavior. | `academy-infra`: Compose/service definition, image selection, health checks, release/rollback, host hardening, and no secret logging. |
+| EC2 / Docker Compose | Runs the observed API, Tutor, Frontend, and embedding containers from `/opt/academy/docker`. A separate Caddy container is the reverse-proxy/gateway component. EC2 is the runtime release target, not the source of truth. | **Verified live:** API `local/academy-api:cognito-6c84d44-arm64` (healthy); Tutor `local/academy-tutor:mantle-2` (healthy); Frontend `local/academy-frontend:b6-20261114`; embedding service `ollama/ollama:0.5.7`; and Caddy `caddy:2-alpine`. Host audit observed 2 CPUs, 3.7 GiB RAM, and root disk 78% used with 4.6 GiB free. Direct host port exposure is recorded separately as a material boundary issue. | `academy-infra`: Compose/service definition, image selection, health checks, release/rollback, host hardening/capacity, and no secret logging. |
 | API service | Authenticated HTTPS application boundary for learner, admin, commerce, certificate, asset, and governed analytics reads. | **Verified live** at source `6c84d44`; learner analytics/Admin entitlement repair is active G1 work. | `academy-api`: contract tests, tenant isolation, strict TLS to RDS, health/metrics, and controlled rollback image. |
 | Tutor service | Authenticated Tutor boundary; may use RDS and the approved Mantle/embedding route, but no browser direct database/storage path. | **Verified live container**, source SHA not yet attested. A separate live Ollama embedding container is now verified, but the Tutor-to-Ollama/Mantle call path, model inventory, vector/index storage, corpus ingestion, and persistence remain unverified. | `academy-tutor` + `academy-infra`: map image-to-source, service route, IAM path, citations/fail-closed behavior, and recovery path. |
 | Frontend service | Public learner/admin web UI. Browser calls only approved API/Tutor routes; it never connects directly to RDS, private S3, secrets, or privileged AWS services. | **Verified live container**, source SHA not yet mapped. Frontend redesign is deferred until backend readiness acceptance. | `academy-frontend`: later single frontend programme; `academy-infra`: public TLS/gateway and release routing. |
@@ -153,7 +153,9 @@ Caddy, DNS, certificate, firewall, or application routing changes.
 | Boundary | Verified evidence | Remaining requirement |
 |---|---|---|
 | Listener and network mode | Caddy runs in host-network mode; the EC2 host listens on TCP 80 and 443. Caddy therefore has no Docker published-port map of its own. | Record host firewall/security-group ownership and verify that only intended public paths are exposed. |
-| Caddy to application network | API, Frontend, Tutor, and Ollama containers are on `docker_default`; Caddy reverse-proxies only to loopback targets `127.0.0.1:3000`, `127.0.0.1:8000`, and `127.0.0.1:8001`. | Map each loopback target to its specific published application container/port; do not infer the mapping from port number alone. |
+| Caddy to application network | API, Frontend, Tutor, and Ollama containers are on `docker_default`. Exact Caddy loopback mappings are now verified: `127.0.0.1:3000` → Frontend container port 3000; `127.0.0.1:8000` → API container port 3000; `127.0.0.1:8001` → Tutor container port 3001. Caddy does not proxy the Ollama port. | Preserve this mapping as the release baseline; route changes require named smoke and rollback evidence. |
+| Direct container-port exposure | API is published on host TCP 8000, Frontend on 3000, Tutor on 8001, and Ollama on 11434; all bind `0.0.0.0` and IPv6 rather than loopback only. This means Caddy is **not** the sole host-level ingress boundary. | **Material security gate:** read-only verify AWS security-group ingress and legitimate operator/deployment dependencies. Before production acceptance, approve a rollback-safe restriction that leaves only intended public ingress exposed and binds internal Caddy upstreams to loopback/private access. Do not change ports or security groups ad hoc. |
+| Persistence and capacity | Caddy persists `/data` and `/config` in named local volumes; Ollama persists `/root/.ollama` in the named embedding-cache volume. Docker reports 53 images using about 10 GiB, with roughly half image storage reclaimable; root disk has 4.6 GiB free. | Identify backup/restore expectation for Caddy certificate state and Ollama model cache; set capacity/cleanup policy. No Docker image/volume cleanup without a rollback/redeploy plan. |
 | Configured Academy hostnames | Caddyfile contains `api.quintt.co.in`, `learn.quintt.co.in`, `www.learn.quintt.co.in`, and `quintt.co.in`. | Classify the apex route separately because its current public DNS target differs from the Academy API/learner target. |
 | TLS | Caddy has no explicit `tls` directive, consistent with automatic HTTPS. Read-only public checks observed valid Let's Encrypt certificates for API, learner, and canonical learner `www` names, each with matching single-name SAN; all observed certificates expire `2027-01-31` UTC. | Record certificate renewal ownership/alerting and validate renewal/rollback without changing current ACME records. |
 | Public route behavior | `https://api.quintt.co.in/` reaches the ingress and returns unauthenticated root `404`; `https://learn.quintt.co.in/` redirects to `/auth`; `https://www.learn.quintt.co.in/` permanently redirects to canonical learner host. | Run named authenticated API/learner smoke paths only after the relevant release; keep current route behavior as baseline. |
@@ -316,8 +318,10 @@ Tutor, Infrastructure, and Frontend repositories: API `main` is restored to depl
 `6c84d44`, while Platform `main` is restored to `d59ba90`, whose tree is equivalent to verified
 baseline `cb22d000`. The earlier learner-summary draft is not retained or releasable. The previously
 observed full-suite schema mismatch and the unresolved frontend image provenance remain blockers to
-new source work. No source commit, push, PR, EC2 deployment, RDS schema change, data mutation, or
-role/grant change has occurred.
+new source work. A subsequent EC2 audit also established that API, Frontend, Tutor, and Ollama ports
+are directly host-published in addition to Caddy's public listener; Caddy is therefore not the sole
+host-level ingress boundary. No source commit, push, PR, EC2 deployment, RDS schema change, data
+mutation, or role/grant change has occurred.
 
 **Founder decision gates before any release or source commit:**
 
@@ -329,6 +333,9 @@ role/grant change has occurred.
    not authorized as the target solution.
 3. Map the deployed frontend image to a source revision before changing or releasing the frontend
    request integration.
+4. Confirm AWS security-group ingress and legitimate operational dependencies for direct host ports
+   3000, 8000, 8001, and 11434; then approve a rollback-safe Caddy/port-binding boundary that does
+   not expose application or Ollama services directly beyond the intended public ingress.
 
 Until these gates are resolved, source work may remain uncommitted for static/focused correction
 only; no workaround may convert unavailable evidence into fabricated learner analytics or bypass
