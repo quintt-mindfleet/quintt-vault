@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Presentation Outcome"
 type: infra-source-pr-presentation-outcome
-status: passed-pr-review-pending
+status: pr-reviewed-normal-merge-authorised
 presented_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 base_infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -26,6 +26,8 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -48,11 +50,11 @@ Git before a normal merge decision.
 
 ## Decision and next route
 
-Route one independent Infra-only PR review. It may inspect PR/Git objects and run only the same focused
-offline tests and diff check. It must verify the three-file boundary, finite verifier mapping, success
-contract, unchanged preflight contract, raw-error guard and mergeability. It may not modify source, merge,
-deploy or access a local/production surface.
+The independent Infra-only PR review passed every boundary and contract requirement, including clean
+mergeability. The next gate is one explicit normal source merge under
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`; it may not modify
+source, deploy or access a local/production surface.
 
-**OFFLINE VERIFIER PR #5 PRESENTED — INDEPENDENT STATIC PR REVIEW IS REQUIRED. NO MERGE, LOCAL MAC RETRY,
-EXECUTOR PREFLIGHT/APPLY/REVOKE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT OR PRODUCTION MUTATION IS
-AUTHORISED.**
+**OFFLINE VERIFIER PR #5 PRESENTATION AND INDEPENDENT REVIEW PASSED — ONE NORMAL SOURCE MERGE IS
+AUTHORISED. NO LOCAL MAC RETRY, EXECUTOR PREFLIGHT/APPLY/REVOKE, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT
+OR PRODUCTION MUTATION IS AUTHORISED.**

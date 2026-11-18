@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Implementation Outcome"
 type: infra-source-diagnostic-implementation-outcome
-status: pr-presented-review-pending
+status: pr-reviewed-normal-merge-authorised
 implemented_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 base_infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -48,10 +48,10 @@ evidence. Presentation and independent review must verify the exact three-file b
 
 ## Decision and next route
 
-The local patch has now been committed and presented in PR #5. Its exact three-file boundary still needs
-independent Git verification before a merge decision. It may not make a further source change, merge,
-deploy or conduct any Local Mac/production operation.
+The local patch was committed and presented in PR #5, then passed independent Git boundary and contract
+review. It may not make a further source change, deploy or conduct any Local Mac/production operation; the
+only next source action is the separately authorised normal merge.
 
-**OFFLINE VERIFIER IMPLEMENTATION PRESENTED IN PR #5 — INDEPENDENT REVIEW IS REQUIRED. NO MERGE, LOCAL
-MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION
-MUTATION IS AUTHORISED.**
+**OFFLINE VERIFIER IMPLEMENTATION REVIEWED IN PR #5 — ONE NORMAL SOURCE MERGE IS AUTHORISED. NO LOCAL MAC
+RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION
+IS AUTHORISED.**

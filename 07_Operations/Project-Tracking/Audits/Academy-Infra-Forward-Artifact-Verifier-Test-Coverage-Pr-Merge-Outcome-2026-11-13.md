@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Merge Outcome"
 type: infra-source-pr-merge-outcome
-status: merged-source-only-offline-verifier-diagnostic-pr-review-pending
+status: merged-source-only-offline-verifier-diagnostic-normal-merge-authorised
 merged_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 pull_request: 4
@@ -46,11 +46,11 @@ an executor preflight, apply or revocation.
 ## Decision and next route
 
 The source-only Infra design review passed and its exact three-file executor/test/runbook implementation
-then passed local validation with no preflight-contract regression or raw-error leakage and is presented
-in PR #5. It is now governed by the independent review authority
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]` and may not access
+then passed local validation, was presented in PR #5 and passed independent review. It is now governed by
+the explicit normal merge authority
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]` and may not access
 production or issue a new Local Mac packet.
 
 **INFRA PR #4 MERGED SOURCE-ONLY — TEST COVERAGE IS CLOSED, BUT THE OFFLINE VERIFIER STOP REMAINS
-UNRESOLVED. PR #5 REQUIRES INDEPENDENT REVIEW; NO LOCAL MAC RETRY, DATABASE/AWS/SECRET ACCESS,
-DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+UNRESOLVED. PR #5 IS AUTHORISED FOR ONE NORMAL SOURCE MERGE; NO LOCAL MAC RETRY,
+DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

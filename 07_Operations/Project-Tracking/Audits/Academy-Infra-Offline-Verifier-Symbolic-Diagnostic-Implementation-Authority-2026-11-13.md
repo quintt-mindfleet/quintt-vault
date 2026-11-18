@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Implementation Authority"
 type: delegated-infra-source-diagnostic-implementation-authority
-status: completed-pr-presented-review-pending
+status: completed-pr-reviewed-normal-merge-authorised
 recorded_date: 2026-11-13
 implemented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-IMPLEMENTATION-01
@@ -154,11 +154,11 @@ The reported three-file local implementation passed every required enum, regress
 focused-test and diff check. The result is recorded in
 `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`.
 
-PR #5 has now presented the local patch. The active next gate is independent review under
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`. It must verify
-the literal Git boundary and contract protection before any normal merge decision; it cannot authorise
-Local Mac activity, executor invocation, apply or revocation.
+PR #5 presented the local patch and then passed independent review. The active next gate is the explicit
+normal merge under
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`; it cannot
+authorise Local Mac activity, executor invocation, apply or revocation.
 
-**THREE-FILE INFRA SOURCE-ONLY PATCH LOCAL VALIDATION AND PR PRESENTATION PASSED — NO MERGE, LOCAL MAC
-OPERATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION
+**THREE-FILE INFRA SOURCE-ONLY PATCH LOCAL VALIDATION, PR PRESENTATION AND REVIEW PASSED — NO MERGE, LOCAL
+MAC OPERATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION
 MUTATION OCCURRED.**

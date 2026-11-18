@@ -1,9 +1,23 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Review Authority"
 type: delegated-infra-source-pr-review-authority
-status: authorised-awaiting-infra-lane-independent-source-only-review
+status: completed-pass-normal-merge-authorised
 recorded_date: 2026-11-13
+reviewed_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-REVIEW-01
+sanitized_status: pass
+boundary_check: pass
+verifier_mapping_contract: pass
+success_verifier_contract: pass
+preflight_error_contract_unchanged: true
+raw_error_leakage_guard: pass
+runbook_scope: pass
+focused_offline_tests: pass
+diff_check: pass
+pr_mergeability: clean
+merged: false
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 pull_request: 5
@@ -18,6 +32,8 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
@@ -106,5 +122,15 @@ PRODUCTION_ACCESS=NO
 A PASS may unlock a separate normal merge decision for PR #5 only. Neither review nor a later merge
 authorises a Local Mac retry, executor preflight, apply or revocation.
 
-**ONE INDEPENDENT INFRA PR REVIEW IS AUTHORISED — NO SOURCE CHANGE, MERGE, DEPLOYMENT, DATABASE/AWS/
-NETWORK/SECRET ACCESS, LOCAL MAC OPERATION, EXECUTOR INVOCATION OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed review
+
+The independent review passed all candidate/base identity, three-file boundary, mapping/contract,
+raw-error, runbook, focused-test, diff-check and clean-mergeability requirements. No merge, deployment or
+production access occurred. The outcome is recorded in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`.
+
+The reviewed PR is now eligible only for the explicit normal source merge controlled by
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`.
+
+**INDEPENDENT INFRA PR REVIEW PASSED — NO SOURCE CHANGE, MERGE, DEPLOYMENT, DATABASE/AWS/NETWORK/SECRET
+ACCESS, LOCAL MAC OPERATION, EXECUTOR INVOCATION OR PRODUCTION MUTATION OCCURRED.**

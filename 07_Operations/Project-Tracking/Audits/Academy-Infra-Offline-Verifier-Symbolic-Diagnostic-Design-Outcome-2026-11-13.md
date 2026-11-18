@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Design Outcome"
 type: infra-source-diagnostic-design-outcome
-status: implementation-pr-presented-review-pending
+status: implementation-pr-reviewed-normal-merge-authorised
 reviewed_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -64,10 +64,10 @@ No worktree mutation or production access occurred in the design review.
 ## Decision and next route
 
 Under the delegated bounded-delivery authority, the exact three-file implementation passed local checks
-and has been presented as PR #5. It remains source-only evidence: independent review and merge are
-separate gates. The current review gate is
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`.
+and has been presented as PR #5. The independent review then passed; the explicit normal merge is the
+sole remaining source-control gate under
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`.
 
-**OFFLINE VERIFIER DESIGN AND IMPLEMENTATION WERE PRESENTED IN PR #5 — INDEPENDENT REVIEW IS REQUIRED.
-NO MERGE, LOCAL MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR
+**OFFLINE VERIFIER DESIGN, IMPLEMENTATION AND PR REVIEW PASSED — ONE NORMAL SOURCE MERGE IS AUTHORISED.
+NO LOCAL MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR
 PRODUCTION MUTATION IS AUTHORISED.**

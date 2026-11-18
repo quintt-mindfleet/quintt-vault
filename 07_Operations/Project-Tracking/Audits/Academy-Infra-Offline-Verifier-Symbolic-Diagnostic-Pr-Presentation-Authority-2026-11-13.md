@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Presentation Authority"
 type: delegated-infra-source-pr-presentation-authority
-status: completed-pass-pr-review-pending
+status: completed-pass-normal-merge-authorised
 recorded_date: 2026-11-13
 presented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-OPEN-01
@@ -117,10 +117,10 @@ contract, focused-test and diff checks passed; no merge, deployment or productio
 outcome is recorded in
 `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]`.
 
-The active next gate is the independent literal-boundary PR review in
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`. It must verify
-all three changed paths and contract protections directly from Git before any normal merge decision.
+The independent literal-boundary review then passed all paths and contract protections. The active next
+gate is the explicit normal merge in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`.
 
-**SOURCE-CONTROL PRESENTATION PASSED — NO FURTHER SOURCE CHANGE, MERGE, LOCAL MAC OPERATION,
-DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION
-OCCURRED.**
+**SOURCE-CONTROL PRESENTATION AND INDEPENDENT REVIEW PASSED — NO FURTHER SOURCE CHANGE, MERGE, LOCAL MAC
+OPERATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION
+MUTATION OCCURRED.**
