@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.1
+version: v3.2
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -26,6 +26,7 @@ related:
   - "[[Audits/Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]"
   - "[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]"
   - "[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -91,7 +92,7 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Path B provenance evidence approved
+### 1.2.1 API and Platform contract-lock — Path B negative; Path A protocol decision pending
 
 The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
 
@@ -104,8 +105,9 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]`;
 - `[[Audits/Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`; and
-- `[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`;
+- `[[Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]`.
 
 The Platform Lane reports one source-only candidate migration,
 `20261118170637_admin_entitlements_read_columns`, committed/pushed as `51115f8a`. It grants the
@@ -130,10 +132,15 @@ read-only, sanitized schema-only DDL capture into a frozen Vault-reviewed data-f
 read-only Platform Lane evidence packet establishing that an existing drift-free, non-replay,
 non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
 
-**Founder selected Path B.** Relay `PLATFORM-CANONICAL-BASELINE-PROVENANCE-EVIDENCE-01` only to the
-Arena 2 Platform Lane. It is source/Git evidence only and changes nothing. Path A remains unapproved
-and no Terminal/local Mac activity may occur. No PR/merge-to-`main`, baseline creation or deployment is
-authorised now.
+**Path B is negative.** The Platform Lane found no frozen, data-free, load-once pre-candidate artifact
+with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
+experimental migration versions exist in that tree and the candidate has no source dependency on them.
+The source candidate remains proof-blocked and unmerged.
+
+**Founder protocol decision required:** the only remaining provenance route is Path A. Founder may
+approve preparation of a no-execution, controlled schema-only capture protocol for later review; that
+would still not permit Terminal/local Mac execution, database access, artifact creation, merge or
+deployment. Without that protocol decision, the candidate remains blocked.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical

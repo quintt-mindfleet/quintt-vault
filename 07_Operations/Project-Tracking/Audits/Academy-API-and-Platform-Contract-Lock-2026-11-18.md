@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: path-b-provenance-evidence-approved-platform-proof-blocked-browser-evidence-pending
+status: path-b-negative-path-a-protocol-decision-pending-platform-proof-blocked-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -14,6 +14,7 @@ infra_baseline_readiness_captured_date: 2026-11-13
 founder_baseline_design_authority_date: 2026-11-13
 infra_baseline_design_captured_date: 2026-11-13
 founder_path_b_provenance_authority_date: 2026-11-13
+platform_path_b_evidence_captured_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -32,6 +33,7 @@ related:
   - "[[Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]"
   - "[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]"
   - "[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]"
+  - "[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -54,10 +56,11 @@ column-specific entitlement SELECT capability only; no API change was made.
 The required disposable proof is blocked because the completed Infra readiness audit found no
 already-safe Platform-compatible non-production baseline
 (`[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]`). The resulting no-code Infra design is
-recorded in `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`. Founder selected the recommended
-**Path B** and authorised only a read-only Platform canonical-artifact provenance evidence audit
-(`[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]`). No baseline creation is
-authorised.
+recorded in `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]`. Founder selected and completed
+**Path B**, but the Platform provenance evidence is negative:
+`[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` confirms that no qualifying
+canonical artifact exists in tracked Platform source. No baseline creation is authorised; Path A
+capture-protocol design requires a new Founder decision.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -274,14 +277,14 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Infra Lane — readiness audit | Inspected all declared candidates and found no safe non-production PostgreSQL-compatible disposable baseline. | `[[Academy-Infra-Disposable-Baseline-Readiness-2026-11-13]]` | Founder approved no-code baseline design only. |
 | Founder | Approved no-code Infra Lane baseline design authority; no baseline implementation/creation. | `[[Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13]]` | Design completed; provenance decision required. |
 | Infra Lane — no-code design | Defined the required isolated baseline contract and rejected unsafe provenance models. No compliant artifact is yet demonstrated. | `[[Academy-Infra-Disposable-Baseline-Design-2026-11-13]]` | Path B evidence audit approved. |
-| Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | `PLATFORM-CANONICAL-BASELINE-PROVENANCE-EVIDENCE-01` authorised. |
+| Founder | Selected Path B: read-only Platform provenance evidence only. | `[[Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13]]` | Evidence completed; no artifact found. |
+| Platform Lane — Path B evidence | Inspected all tracked candidate artifact classes; no frozen, data-free, load-once pre-candidate artifact exists. Candidate migration has no experimental-version source dependency. | `[[Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13]]` | **Path B negative; Path A protocol decision required.** |
 
 ## Next routed packets
 
-1. **`PLATFORM-CANONICAL-BASELINE-PROVENANCE-EVIDENCE-01` — relay to Arena 2 Platform Lane.**
-   Read-only source/Git evidence only. It must establish whether a drift-free, non-replay,
-   non-reconstructed, data-free canonical DDL artifact and compatible role/helper/RLS manifest already
-   exist; it may not modify source, access a database or run tests.
+1. **After Founder approves no-execution Path A protocol design: Path A capture-protocol design packet
+   — Vault/coordination only.** It may define a later controlled, read-only schema-only capture
+   procedure but may not execute a Terminal command, access production, or create an artifact.
 2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
    learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
@@ -289,10 +292,10 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
    packet.
 
 No PR/merge-to-`main`, API HTTP regression, local Mac activity or release/deployment action may begin
-until Path B establishes/does not establish artifact provenance, a safe baseline is separately
-approved/implemented, the Platform proof is executed, the API HTTP regression returns, and Vault
-reviews migration sequence/rollback evidence. No learner Analytics API or Frontend implementation
-prompt may be issued until the fresh Browser Contract Manifest is returned and reviewed.
+until Founder resolves Path A, a safe baseline is separately approved/implemented, the Platform proof
+is executed, the API HTTP regression returns, and Vault reviews migration sequence/rollback evidence.
+No learner Analytics API or Frontend implementation prompt may be issued until the fresh Browser
+Contract Manifest is returned and reviewed.
 
-**CONTRACT LOCK UPDATE — PATH B PLATFORM PROVENANCE EVIDENCE IS FOUNDER-APPROVED; NO BASELINE CREATION,
-MERGE, PRODUCTION DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**
+**CONTRACT LOCK UPDATE — PATH B IS NEGATIVE; NO BASELINE CREATION, MERGE, PRODUCTION DATABASE, AWS,
+BROWSER STATE, OR DEPLOYMENT CHANGE IS AUTHORISED.**
