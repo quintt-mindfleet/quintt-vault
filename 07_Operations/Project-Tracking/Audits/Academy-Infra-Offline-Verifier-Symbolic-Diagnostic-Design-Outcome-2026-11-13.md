@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Design Outcome"
 type: infra-source-diagnostic-design-outcome
-status: implementation-local-pass-pr-presentation-pending
+status: implementation-pr-presented-review-pending
 reviewed_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -38,6 +38,8 @@ related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -61,11 +63,11 @@ No worktree mutation or production access occurred in the design review.
 
 ## Decision and next route
 
-Under the delegated bounded-delivery authority, the exact three-file implementation has now passed its
-local enum, regression, raw-error, focused-test and diff checks. It remains source-only evidence: normal
-PR presentation, independent review and merge are separate gates. The current presentation gate is
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`.
+Under the delegated bounded-delivery authority, the exact three-file implementation passed local checks
+and has been presented as PR #5. It remains source-only evidence: independent review and merge are
+separate gates. The current review gate is
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`.
 
-**OFFLINE VERIFIER DESIGN AND LOCAL IMPLEMENTATION PASSED — ONE SOURCE-CONTROL PR PRESENTATION IS
-AUTHORISED. NO MERGE, LOCAL MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
-APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+**OFFLINE VERIFIER DESIGN AND IMPLEMENTATION WERE PRESENTED IN PR #5 — INDEPENDENT REVIEW IS REQUIRED.
+NO MERGE, LOCAL MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR
+PRODUCTION MUTATION IS AUTHORISED.**

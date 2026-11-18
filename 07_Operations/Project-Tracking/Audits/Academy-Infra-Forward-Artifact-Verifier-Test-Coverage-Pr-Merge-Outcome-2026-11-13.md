@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Merge Outcome"
 type: infra-source-pr-merge-outcome
-status: merged-source-only-offline-verifier-diagnostic-pr-presentation-pending
+status: merged-source-only-offline-verifier-diagnostic-pr-review-pending
 merged_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 pull_request: 4
@@ -22,6 +22,8 @@ related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
@@ -44,11 +46,11 @@ an executor preflight, apply or revocation.
 ## Decision and next route
 
 The source-only Infra design review passed and its exact three-file executor/test/runbook implementation
-then passed local validation with no preflight-contract regression or raw-error leakage. It is now
-governed by the source-control presentation authority
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]` and may not
-access production or issue a new Local Mac packet.
+then passed local validation with no preflight-contract regression or raw-error leakage and is presented
+in PR #5. It is now governed by the independent review authority
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]` and may not access
+production or issue a new Local Mac packet.
 
 **INFRA PR #4 MERGED SOURCE-ONLY — TEST COVERAGE IS CLOSED, BUT THE OFFLINE VERIFIER STOP REMAINS
-UNRESOLVED. ONE SOURCE-CONTROL PRESENTATION OF THE LOCALLY VALIDATED DIAGNOSTIC PATCH IS AUTHORISED; NO
-LOCAL MAC RETRY, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+UNRESOLVED. PR #5 REQUIRES INDEPENDENT REVIEW; NO LOCAL MAC RETRY, DATABASE/AWS/SECRET ACCESS,
+DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

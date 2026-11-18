@@ -1,9 +1,23 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic PR Presentation Authority"
 type: delegated-infra-source-pr-presentation-authority
-status: authorised-awaiting-infra-lane-source-control-presentation
+status: completed-pass-pr-review-pending
 recorded_date: 2026-11-13
+presented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-OPEN-01
+sanitized_status: pass
+candidate_commit: 3856c9c9b57bc1dfc759691404f096bb9934000d
+pull_request: 5
+verifier_failed_check_enum_coverage: pass
+verifier_error_code_enum_coverage: pass
+success_verifier_contract_regression: pass
+preflight_error_contract_unchanged: true
+raw_error_leakage_guard: pass
+focused_offline_tests: pass
+diff_check: pass
+merged: false
+deployed: false
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 base_infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -15,6 +29,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
@@ -94,6 +110,17 @@ A passing presentation result is review-ready evidence only. Vault must issue a 
 PR/boundary review before normal merge. Neither presentation nor review authorises a Local Mac retry,
 executor preflight, apply or revocation.
 
-**ONE SOURCE-CONTROL PRESENTATION OF THE REVIEWED THREE-FILE PATCH IS AUTHORISED — NO FURTHER SOURCE
-CHANGE, MERGE, LOCAL MAC OPERATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION,
-APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
+## Completed presentation
+
+Infra presented candidate `3856c9c9b57bc1dfc759691404f096bb9934000d` in PR #5. All reported local
+contract, focused-test and diff checks passed; no merge, deployment or production access occurred. The
+outcome is recorded in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]`.
+
+The active next gate is the independent literal-boundary PR review in
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`. It must verify
+all three changed paths and contract protections directly from Git before any normal merge decision.
+
+**SOURCE-CONTROL PRESENTATION PASSED — NO FURTHER SOURCE CHANGE, MERGE, LOCAL MAC OPERATION,
+DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION
+OCCURRED.**

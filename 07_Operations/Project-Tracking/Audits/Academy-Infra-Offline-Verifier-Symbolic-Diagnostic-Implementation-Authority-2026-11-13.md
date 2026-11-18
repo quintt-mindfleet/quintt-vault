@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Implementation Authority"
 type: delegated-infra-source-diagnostic-implementation-authority
-status: local-validation-passed-pr-presentation-pending
+status: completed-pr-presented-review-pending
 recorded_date: 2026-11-13
 implemented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-IMPLEMENTATION-01
@@ -47,6 +47,8 @@ related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -152,11 +154,11 @@ The reported three-file local implementation passed every required enum, regress
 focused-test and diff check. The result is recorded in
 `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`.
 
-The active next gate is source-control presentation only under
-`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`. It must
-verify the literal Git boundary before staging, commit/push and normal PR presentation; it cannot
-authorise merge, Local Mac activity, executor invocation, apply or revocation.
+PR #5 has now presented the local patch. The active next gate is independent review under
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`. It must verify
+the literal Git boundary and contract protection before any normal merge decision; it cannot authorise
+Local Mac activity, executor invocation, apply or revocation.
 
-**THREE-FILE INFRA SOURCE-ONLY PATCH LOCAL VALIDATION PASSED — NO PR, MERGE, LOCAL MAC OPERATION,
-DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION MUTATION
-OCCURRED.**
+**THREE-FILE INFRA SOURCE-ONLY PATCH LOCAL VALIDATION AND PR PRESENTATION PASSED — NO MERGE, LOCAL MAC
+OPERATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, EXECUTOR INVOCATION, APPLY/REVOKE OR PRODUCTION
+MUTATION OCCURRED.**
