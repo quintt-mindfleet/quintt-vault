@@ -54,6 +54,10 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
 - Version `20261116000000` (`harden_fde_activity_evidence`) is the observed RDS ledger head.
 - No live RDS ledger evidence exists for experimental target versions `20261118000001` through
   `20261118000005`.
+- Platform PR #29 aligned source `main` to the verified live-RDS mainline baseline
+  `cb22d0001f373a8e51ee1d801929e9d533baf68b`; its candidate tree was byte-for-byte equivalent to
+  that baseline before merge. This was a source-control correction only: no EC2 deployment, RDS
+  migration, or live-service change occurred.
 
 ## 2. Gate status and delivery crosswalk
 
@@ -183,10 +187,10 @@ text-first and explicitly unavailable.
 | Item | State | Rule |
 |---|---|---|
 | Empty-schema AWS/RDS reconstruction | Frozen | Do not use API CI failures from a synthetic database to redesign the already working live RDS schema. |
-| Experimental Platform target migrations `20261118000001`–`20261118000005` | Source merged; absent from live RDS ledger | Do not deploy, apply, or treat as a replacement for the live RDS schema. |
-| Platform-owned migration runner and manifest | Source-only foundation | Do not connect it to production RDS or use it to replay historical migrations without an explicit replacement decision. |
-| API P3 runner-bootstrap branch/PR #21 | Open; not API `main` | Do not merge or deploy while its synthetic-schema CI path is red. |
-| API certificate object-store PR #23 | Open; not API `main` | Do not merge/deploy until the live S3 delivery stream is implemented and focused checks pass. |
+| Experimental Platform target migrations `20261118000001`–`20261118000005` | Reverted from Platform `main` by PR #29; absent from live RDS ledger | Retained only in Git history/branches. Do not deploy, apply, or treat as a replacement for the live RDS schema. |
+| Platform-owned migration runner and manifest | Reverted from Platform `main`; source history retained | Do not connect it to production RDS or use it to replay historical migrations without an explicit replacement decision. |
+| API P3 runner-bootstrap branch/PR #21 | Closed; not API `main` | Quarantined in retained branch/history. Do not merge or deploy its synthetic-schema CI path. |
+| API certificate object-store PR #23 | Closed; not API `main` | Quarantined in retained branch/history. Reimplement S3 only through the active live S3 delivery stream. |
 
 ## 12. Delivery controls
 
