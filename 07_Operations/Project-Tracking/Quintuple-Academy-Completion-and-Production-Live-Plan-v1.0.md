@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.2
+version: v2.3
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -16,6 +16,8 @@ related:
   - "[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
   - "[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
+  - "[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
+  - "[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -81,41 +83,42 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Aurora metadata confirmed; browser evidence pending
+### 1.2.1 API and Platform contract-lock — Platform reconciliation complete; two evidence gates remain
 
-`[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]` records the parallel API and Platform
-contract-lock. The accompanying
-`[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]` is the completed local,
-read-only catalog-evidence packet for the Admin reads. Together they establish:
+The contract lock, local read-only Aurora evidence, and Platform source reconciliation are retained in:
 
-- `GET /v1/admin/students` and `GET /v1/admin/audit/ledger-health` are registered, authenticated,
-  transaction/RLS-scoped, Admin-gated, and depend on entitlement reads. The observed `42501` is now
-  narrowed to a precise compatibility gap: `authenticated` has `public` schema usage and can select
-  `users`/`enrollments`, but cannot select `public.entitlements` or any of the checked relevant
-  entitlement columns.
-- The required `authenticated` Admin/tenant `SELECT` RLS policy exists on `entitlements`. RLS is
-  enabled; `authenticated` does not have `BYPASSRLS`; the table is owned by `academy_admin` and
-  FORCE RLS is disabled. The lack of table/column privilege precedes policy evaluation and must not
-  be worked around by service-role substitution, a definer read wrapper, role escalation, or RLS
-  bypass.
-- The `suspension_evidence` constraint is `NOT VALID`; Ledger Health must continue to report
-  incomplete visible suspension/revocation evidence as HTTP 200 / `healthy: false`, while a privilege
-  or SQL error remains an HTTP 500 and is never synthesized as healthy/empty.
-- `GET /v1/certificates` is canonical; `/v1/me/certificates` is frontend path drift and does not
-  justify an API alias. The six remaining learner Analytics `/v1/me/*` 404s still have no
-  source-proven route/payload contract; do not invent handlers or a `/v1/me` API family from their
-  number.
+- `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]`;
+- `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`; and
+- `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`.
 
-**Next routed work:** relay the completed Aurora evidence to the **Arena 2 Platform Lane** for
-source-lineage reconciliation and a no-code decision on the smallest possible forward-only,
-tenant/RLS-preserving compatibility objective. Separately collect the privacy-safe browser manifest and
-relay it to the **Arena 2 API Lane**. The browser manifest must contain only normalized
-method/path/status and consumer/UI contract information, never application rows, claims, credentials,
-tokens or secret values.
+They establish that both existing Admin reads are mounted, authenticated, Admin-gated and
+transaction/RLS-scoped; `authenticated` has schema usage plus `users`/`enrollments` access, but lacks
+the entitlement relation/checked-column read capability. The tracked Platform source explains that
+precise `42501` gap: it creates the Admin/tenant entitlement RLS SELECT policy but does not provision
+the corresponding `authenticated` read access. Do not substitute a service role, definer-read wrapper,
+role escalation or RLS bypass. Ledger Health must retain its HTTP 200 / `healthy: false` response for
+incomplete visible evidence and HTTP 500 for permission/SQL faults; the suspension-evidence check is
+`NOT VALID`.
 
-**No Platform migration, grant, policy change, API query rewrite, RLS bypass, service-role workaround,
-or source commit is authorised for either Admin endpoint until the Platform Lane returns that
-reconciliation.**
+The API Lane learner review is retained in
+`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]`. It confirms canonical
+`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but it does **not**
+constitute a fresh browser manifest: the six learner Analytics 404s have no identified method, path,
+component or UI contract. No learner endpoint, alias or Frontend implementation is authorised.
+
+**Next exact packets:**
+
+1. Relay `API-ADMIN-PROJECTION-01` to the **Arena 2 API Lane**. It must inventory the exact existing
+   Admin entitlement projection, joins, filters, order and aggregate inputs by static source inspection
+   only; it must make no source or database change.
+2. Independently collect a fresh privacy-safe browser manifest manually, then relay the result to the
+   **Arena 2 API Lane**. This is browser observation, not a Terminal command and not an Arena-agent
+   inference.
+
+No Platform migration/grant, API query rewrite, route addition, learner implementation, deployment or
+source commit is authorised until the API projection packet returns and its minimal joint contract is
+reviewed in Vault. Arena 2 remains one repository per lane; the Local Mac is not a lane and receives
+only executable commands when an approved operation specifically requires it.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

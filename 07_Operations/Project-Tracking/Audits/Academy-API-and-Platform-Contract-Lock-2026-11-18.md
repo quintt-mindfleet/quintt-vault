@@ -1,9 +1,11 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: aurora-metadata-confirmed-browser-evidence-pending
+status: platform-reconciliation-complete-api-projection-and-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
+platform_reconciliation_captured_date: 2026-11-13
+api_learner_evidence_review_captured_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -12,6 +14,8 @@ related:
   - "[[Academy-Platform-As-Is-Audit-2026-11-18]]"
   - "[[Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]"
   - "[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
+  - "[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
+  - "[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -25,11 +29,15 @@ As-Is audits. It transforms the source findings into a bounded implementation ga
 Analytics and the two failing Admin reads. It is not a source change, a database change, an authority
 to grant privileges, or a release decision.
 
-**Source contract lock and read-only Aurora metadata capture are complete. Learner-browser contract
-evidence remains pending.** The metadata capture confirms a precise `authenticated` entitlement-read
-privilege gap; it does not authorise a grant, policy change, migration, API query rewrite, or other
-source/database/AWS/deployment change. The Platform Lane must first reconcile the live metadata to
-tracked source lineage and exact API projections.
+**Source contract lock, read-only Aurora metadata capture and Platform source reconciliation are
+complete.** The live `authenticated` entitlement-read privilege gap is confirmed and its missing
+source-lineage grant is identified. Two items remain intentionally open: the API Lane must inventory
+the exact existing Admin entitlement projections before a minimal Platform change can be proposed, and
+a fresh browser manifest must identify each learner Analytics request before any learner contract can
+be defined.
+
+No grant, policy change, migration, API query rewrite, route addition, source/database/AWS/deployment
+change or Frontend implementation is authorised by these audit conclusions alone.
 
 ## Control records
 
@@ -133,11 +141,17 @@ privilege/access compatibility gap, rather than a missing endpoint, missing poli
 | `GET /v1/admin/students` | **Precise privilege/policy gap confirmed — Platform source reconciliation required before code.** | Its entitlement lateral read cannot pass relation/column ACL; existing Admin/tenant RLS must remain in force. |
 | `GET /v1/admin/audit/ledger-health` | **Precise privilege/policy gap confirmed — Platform source reconciliation required before code.** | Its entitlement aggregate cannot pass relation/column ACL; its healthy/unhealthy semantics must remain unchanged. |
 
-**No Platform change is authorised yet.** The next decision belongs to the **Platform Lane**, which must
-compare live metadata with source migration lineage and exact API projection, then define the smallest
-possible forward-only, tenant/RLS-preserving compatibility objective if one is justified. This is not
-approval for a direct or blanket grant, role escalation, service-role substitution, RLS bypass,
-`SECURITY DEFINER` read wrapper, policy weakening, or production database command.
+The completed Platform reconciliation is recorded in
+`[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`. It confirms that tracked source
+creates the authenticated Admin/tenant SELECT policy but never provides the corresponding entitlement
+read capability; historical grants cover `users`/`enrollments` or `service_role`, not this invoker.
+
+**No Platform change is authorised yet.** The next required result is an **API Lane** inventory of the
+exact entitlement projection, join/filter/order and aggregate inputs used by the two existing Admin
+statements. Only then can Vault present the smallest forward-only, tenant/RLS-preserving Platform
+objective for Founder approval. This remains not an approval for a direct or blanket grant, role
+escalation, service-role substitution, RLS bypass, `SECURITY DEFINER` read wrapper, policy weakening,
+or production database command.
 
 ## Required Platform/API compatibility surface
 
@@ -213,21 +227,29 @@ only directly executable shell/SQL commands, while the authenticated browser is 
 privacy-safe observation. English analysis prompts are relayed only to a named Arena 2 lane (or,
 where deliberately chosen, to the local OpenCode agent), never pasted into Terminal.
 
+## Completed lane results
+
+| Lane | Completed result | Vault record | Implementation status |
+|---|---|---|---|
+| Platform Lane | Reconciled static migration lineage with Aurora metadata; confirmed the precise missing authenticated entitlement read capability while RLS/policies remain correct. | `[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]` | No code authorised; exact API projection inventory required. |
+| API Lane | Reviewed available learner evidence. The six Analytics rows are unidentified placeholders, not a fresh browser manifest. Certificate caller is confirmed frontend path drift to canonical `GET /v1/certificates`. | `[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` | No learner endpoint or Frontend change authorised. |
+
 ## Next routed packets
 
-1. **Packet A result — Platform Lane:** the local, read-only Aurora metadata result is now recorded in
-   `[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`. Relay its results to the **Arena 2
-   Platform Lane** for source-lineage reconciliation and a no-code implementation decision packet.
-   This is an Arena agent prompt, not a local-terminal instruction.
-2. **Packet B — API Lane:** collect a privacy-safe `Browser Contract Manifest` for the six learner
-   Analytics requests plus the certificate caller. Relay the completed manifest to the **Arena 2 API
-   Lane** to map each request to a canonical route, frontend path drift, or an as-yet unspecified
-   backend contract. It must include normalized method/path/status and consumer requirements only;
-   never headers, tokens, payloads or learner data.
+1. **`API-ADMIN-PROJECTION-01` — relay to Arena 2 API Lane.** Static source inspection only. It must
+   return the exact entitlement projection, joins, filters, order inputs and aggregate inputs of the
+   existing Admin Students and Ledger Health statements. It must not modify source or connect to a
+   database. This is now the sole Admin pre-code packet.
+2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The previous
+   result is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
+   contract for the six learner Analytics 404s. This collection is manual browser observation, not a
+   Terminal command and not an Arena-agent inference. It remains the sole learner Analytics pre-code
+   packet.
 
-No code-writing prompt may be issued until the Platform Lane returns its source reconciliation. No
-learner Analytics API or Frontend implementation prompt may be issued until the Browser Contract
-Manifest is returned and reviewed. The contract remains intentionally source-modification locked.
+No Admin code-writing prompt may be issued until `API-ADMIN-PROJECTION-01` returns and the resulting
+minimal Platform/API contract is reviewed in Vault. No learner Analytics API or Frontend
+implementation prompt may be issued until the fresh Browser Contract Manifest is returned and
+reviewed. The contract remains intentionally source-modification locked.
 
-**CONTRACT LOCK UPDATE — READ-ONLY AURORA METADATA WAS CAPTURED; NO API SOURCE, PLATFORM SOURCE,
-DATABASE, AWS, OR DEPLOYMENT CHANGE WAS MADE.**
+**CONTRACT LOCK UPDATE — PLATFORM RECONCILIATION AND API EVIDENCE REVIEW ARE RECORDED; NO API SOURCE,
+PLATFORM SOURCE, DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE WAS MADE.**
