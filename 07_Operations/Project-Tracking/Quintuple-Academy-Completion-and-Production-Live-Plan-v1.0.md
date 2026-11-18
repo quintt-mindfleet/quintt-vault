@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.7
+version: v1.8
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -42,7 +42,7 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
 | API | Running image is `local/academy-api:cognito-6c84d44-arm64`, mapping to API source `6c84d444211e07495154bc76d26aa6f3c3f73d41`; container is healthy. | API `main` at `6c84d44` is the verified live API release baseline. |
 | Tutor | Running image is `local/academy-tutor:mantle-2`; container is healthy. | Tutor is live; its exact source SHA remains to be mapped before a Tutor change is released. |
 | Frontend | Running image is `local/academy-frontend:b6-20261114`. | Frontend is live; its exact source SHA remains to be mapped before a Frontend change is released. |
-| Database | `academy_production` on RDS PostgreSQL 17.9. API/Tutor database recovery after the RDS credential convergence independently proves live RDS use. | RDS is the live product database and authoritative schema baseline. |
+| Database | `academy_production` runs on Amazon Aurora PostgreSQL 17.9. API/Tutor database recovery after the RDS credential convergence independently proves live Aurora/RDS use. | Aurora/RDS is the live product database and authoritative schema baseline. |
 | RDS ledger | `supabase_migrations.schema_migrations` is a historical ledger namespace inside RDS. Its current head is `20261116000000 harden_fde_activity_evidence`; FDE, payments, voiceovers, access policy, and analytics-foundation versions are present. | The ledger name is not evidence of a live Supabase database dependency. Do not replace/replay it as a prerequisite to feature delivery. |
 | Auth | Supabase Auth remains the active live identity service. | Cognito is a required controlled cutover, not evidence that the current learner platform is unusable. |
 
@@ -75,7 +75,7 @@ approved AWS secret/configuration service and deployment controls.
 | API service | Authenticated HTTPS application boundary for learner, admin, commerce, certificate, asset, and governed analytics reads. | **Verified live** at source `6c84d44`; learner analytics/Admin entitlement repair is active G1 work. | `academy-api`: contract tests, tenant isolation, strict TLS to RDS, health/metrics, and controlled rollback image. |
 | Tutor service | Authenticated Tutor boundary; may use RDS and the approved Mantle/embedding route, but no browser direct database/storage path. | **Verified live container**, source SHA not yet attested. A separate live Ollama embedding container is now verified, but the Tutor-to-Ollama/Mantle call path, model inventory, vector/index storage, corpus ingestion, and persistence remain unverified. | `academy-tutor` + `academy-infra`: map image-to-source, service route, IAM path, citations/fail-closed behavior, and recovery path. |
 | Frontend service | Public learner/admin web UI. Browser calls only approved API/Tutor routes; it never connects directly to RDS, private S3, secrets, or privileged AWS services. | **Verified live container**, source SHA not yet mapped. Frontend redesign is deferred until backend readiness acceptance. | `academy-frontend`: later single frontend programme; `academy-infra`: public TLS/gateway and release routing. |
-| RDS PostgreSQL | Authoritative product database. API/Tutor connect using approved TLS and tenant/role controls. | **Verified live**: PostgreSQL 17.9, database `academy_production`, historical ledger head `20261116000000`. | `academy-infra` owns network/access/backup/PITR/rollback posture; application repositories own only tested query contracts. No empty-schema reconstruction or historical replay. |
+| Aurora PostgreSQL / RDS | Authoritative product database. API/Tutor connect using approved TLS and tenant/role controls. | **Verified live:** Aurora PostgreSQL 17.9, database `academy_production`, historical ledger head `20261116000000`; observed Aurora instance is private, encrypted, has 7-day backup retention and 60-second monitoring. The current cluster/instance posture reports single-AZ, no deletion protection, and no IAM database authentication. | `academy-infra` owns network/access/backup/PITR/rollback posture; application repositories own only tested query contracts. No empty-schema reconstruction or historical replay. |
 | Cognito | Target identity provider and issuer/JWKS validation boundary for controlled cutover. | **Required, not yet production-accepted.** Supabase Auth remains the active live identity service during controlled migration. | `academy-api`, `academy-frontend`, and `academy-infra`: dual-issuer regression tests, identity links, user-pool/app-client/domain configuration, rollback-token acceptance, and cutover evidence. |
 | SES | Branded transactional email delivery boundary. | **Required, delivery acceptance not yet recorded.** | `academy-infra` owns verified sender/domain, DKIM/SPF/DMARC, IAM/send policy, bounce/complaint path, and observability; API owns idempotent send contracts and no secret logging. |
 | S3 | Private objects for avatars, generated certificate artifacts, and progressive Voice Tutor assets. | **Target boundary; not accepted as a live general asset-delivery stream.** | `academy-infra` owns private bucket policy, encryption, versioning, lifecycle, IAM/KMS and audit; API owns authorization and short-lived approved delivery only. Browser never receives bucket credentials or unrestricted object paths. |
@@ -160,6 +160,30 @@ Caddy, DNS, certificate, firewall, or application routing changes.
 | TLS | Caddy has no explicit `tls` directive, consistent with automatic HTTPS. Read-only public checks observed valid Let's Encrypt certificates for API, learner, and canonical learner `www` names, each with matching single-name SAN; all observed certificates expire `2027-01-31` UTC. | Record certificate renewal ownership/alerting and validate renewal/rollback without changing current ACME records. |
 | Public route behavior | `https://api.quintt.co.in/` reaches the ingress and returns unauthenticated root `404`; `https://learn.quintt.co.in/` redirects to `/auth`; `https://www.learn.quintt.co.in/` permanently redirects to canonical learner host. | Run named authenticated API/learner smoke paths only after the relevant release; keep current route behavior as baseline. |
 | Caddyfile controls | Compression (`encode`) is configured. No Caddyfile `header` or `rate_limit` directive was observed; public root-header check did not return HSTS. | Determine whether security headers, rate limiting, WAF, and CORS are enforced by Caddy, application code, or an external layer before adding/replacing any control. |
+
+### AWS control-plane register — non-secret operational metadata
+
+The tracker must hold the internal, non-secret connection and ownership detail needed for development,
+operations, IaC, incident response, and rollback: AWS account ID, region, resource names/IDs/ARNs,
+endpoint addresses, bucket names, image digests, IAM role/policy names, network identifiers/rules,
+and configuration references are operational metadata, not credentials. Store them here or in a linked
+internal register once read-only evidence is obtained. **Never store secret values, passwords, tokens,
+private keys, IAM access keys, database connection strings, full environment values, learner data, or
+raw secret/parameter contents.**
+
+| Area | Read-only AWS control-plane evidence | Required disposition |
+|---|---|---|
+| Scope of inventory | AWS Resource Explorer reports a complete current result set for the configured inventory view. It includes Academy-relevant EC2, Aurora/RDS, S3, Cognito, SES, KMS, logs, Lambda and X-Ray resources alongside potentially legacy/unrelated App Runner, Athena, ElastiCache, MemoryDB and other resources. | Every resource must be classified as Academy active, Academy retained/legacy, another product, or retire candidate before modification. Resource existence alone is not product ownership. |
+| EC2 | Two running ARM instances are present: the Academy web instance is `t4g.medium` with an attached instance profile and the `academy-web` security group; a separate `t4g.small` uses `launch-wizard-1` and remains unclassified. | Map the second instance to owner/purpose before changing shared VPC or security controls. Record instance IDs, role/profile, EIP and subnet in the internal register. |
+| Public ingress security group | `academy-web` permits public IPv4 TCP only on 80, 443 and 22; it has unrestricted outbound. The Academy web instance has this group attached. | This confirms current AWS IPv4 ingress blocks direct API/Frontend/Tutor/Ollama host ports despite their Docker host bindings. Keep Caddy as the intended external application ingress; separately review public SSH necessity, egress least privilege, IPv6 posture and host firewall. |
+| VPC observability | One VPC, three subnets, one internet gateway, no NAT gateway, and no VPC Flow Logs were reported. | Establish whether the Academy host is intentionally public-subnet only; decide NAT/private-subnet strategy and add flow-log/observability coverage through approved IaC. |
+| Aurora/RDS resilience | The observed private encrypted Aurora PostgreSQL instance is not publicly accessible, has 7-day backup retention, 60-second monitoring, one attached security group, and reports no deletion protection or IAM database authentication. | Confirm writer/reader topology, restore test, retention/RPO/RTO, deletion-protection decision and least-privilege database access plan. Do not mutate the live schema for this audit. |
+| S3 | Four buckets are present in `ap-south-1`; all report account-level/bucket public-access blocks. Two have versioning enabled; one uses KMS default encryption and the others report SSE-S3. Public-policy status is unresolved by the current identity. | Map each bucket name/ARN to avatar, certificate, voice, logs or other owner; verify bucket policy, ownership controls, lifecycle/restore, KMS key and authorized-delivery path before feature use. |
+| Cognito | One user pool exists. | Record pool ID/ARN, domain, app-client IDs, token issuer/JWKS, callback/logout URLs, groups, identity-link relationship and rollback posture in the internal register; never record client secrets. |
+| SES | Production access and sending are enabled; two email identities and one configuration set are present. | Record identity/configuration-set names, region, sender subdomain, DKIM status, event destinations, bounce/complaint path, IAM sender role and support owner. |
+| Image supply chain | No ECR repositories were found in this inventory. | Current EC2 images are locally tagged; establish the non-ECR build/source/provenance/promotion path before accepting any API/Tutor/Frontend release. |
+| Observability and audit | Two log groups and X-Ray resources exist, but no CloudWatch alarms, CloudTrail trails, AWS Backup vaults, Config recorders, or load balancers were reported. | Establish alarms, audit trail, configuration tracking, backup governance and release observability through the infrastructure stream. |
+| Configuration and encryption | Three KMS keys are present. No Secrets Manager or SSM Parameter Store entries were returned by the current inventory. | Record key aliases/ARNs and actual configuration/secret ownership references; determine where runtime configuration is managed without extracting secret values. |
 
 ## 2. Gate status and delivery crosswalk
 
@@ -333,9 +357,11 @@ mutation, or role/grant change has occurred.
    not authorized as the target solution.
 3. Map the deployed frontend image to a source revision before changing or releasing the frontend
    request integration.
-4. Confirm AWS security-group ingress and legitimate operational dependencies for direct host ports
-   3000, 8000, 8001, and 11434; then approve a rollback-safe Caddy/port-binding boundary that does
-   not expose application or Ollama services directly beyond the intended public ingress.
+4. Complete the AWS ingress boundary record: the current `academy-web` IPv4 security group admits
+   public traffic only on 80, 443 and 22, blocking direct external access to host ports 3000, 8000,
+   8001 and 11434. Confirm IPv6/other attachment posture, public-SSH necessity and operational
+   dependencies; then decide whether loopback-only application port bindings are required as a
+   defense-in-depth release change with rollback.
 
 Until these gates are resolved, source work may remain uncommitted for static/focused correction
 only; no workaround may convert unavailable evidence into fabricated learner analytics or bypass
