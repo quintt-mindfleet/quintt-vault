@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.3
+version: v2.4
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -18,6 +18,7 @@ related:
   - "[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
   - "[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
   - "[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
+  - "[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -83,42 +84,39 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Platform reconciliation complete; two evidence gates remain
+### 1.2.1 API and Platform contract-lock — exact Admin projection complete; final design and browser evidence pending
 
-The contract lock, local read-only Aurora evidence, and Platform source reconciliation are retained in:
+The Admin evidence chain is retained in:
 
 - `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]`;
-- `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`.
+- `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`; and
+- `[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`.
 
-They establish that both existing Admin reads are mounted, authenticated, Admin-gated and
-transaction/RLS-scoped; `authenticated` has schema usage plus `users`/`enrollments` access, but lacks
-the entitlement relation/checked-column read capability. The tracked Platform source explains that
-precise `42501` gap: it creates the Admin/tenant entitlement RLS SELECT policy but does not provision
-the corresponding `authenticated` read access. Do not substitute a service role, definer-read wrapper,
-role escalation or RLS bypass. Ledger Health must retain its HTTP 200 / `healthy: false` response for
-incomplete visible evidence and HTTP 500 for permission/SQL faults; the suspension-evidence check is
-`NOT VALID`.
+It fixes the incident boundary: the two mounted, authenticated, Admin-gated, transaction/RLS-scoped
+reads fail because `authenticated` lacks entitlement read capability while the correct Admin/tenant RLS
+policy already exists. API source requires 15 distinct entitlement inputs: nine for the latest
+Students lateral read and eight for Ledger Health, with `tenant_id` and `status` shared. Students uses
+latest `updated_at`, then `created_at`, with no active-status filter. Ledger Health uses `COUNT(*)`,
+not `COUNT(id)`, and checks the exact suspension/revocation NULL evidence triples. Its established HTTP
+semantics remain protected: visible incomplete evidence is HTTP 200 / `healthy: false`; permission or
+SQL failure is HTTP 500, never healthy or empty.
 
-The API Lane learner review is retained in
-`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]`. It confirms canonical
-`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but it does **not**
-constitute a fresh browser manifest: the six learner Analytics 404s have no identified method, path,
-component or UI contract. No learner endpoint, alias or Frontend implementation is authorised.
+**The next and only Admin pre-approval packet is
+`PLATFORM-ADMIN-IMPLEMENTATION-DESIGN-01` to the Arena 2 Platform Lane.** It must produce a no-code,
+forward-only implementation design for this exact query surface, including PostgreSQL `COUNT(*)`
+privilege semantics and disposable-baseline proof. It may not select a production action or modify
+source. Vault will then present the final Platform/API contract for Founder approval before any code.
 
-**Next exact packets:**
+The learner result remains independently blocked. The review in
+`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
+`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but is not a fresh
+browser manifest. The six learner Analytics 404s have no identified method, path, component or UI
+contract; no learner endpoint, alias or Frontend implementation is authorised. Collect a fresh
+privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
 
-1. Relay `API-ADMIN-PROJECTION-01` to the **Arena 2 API Lane**. It must inventory the exact existing
-   Admin entitlement projection, joins, filters, order and aggregate inputs by static source inspection
-   only; it must make no source or database change.
-2. Independently collect a fresh privacy-safe browser manifest manually, then relay the result to the
-   **Arena 2 API Lane**. This is browser observation, not a Terminal command and not an Arena-agent
-   inference.
-
-No Platform migration/grant, API query rewrite, route addition, learner implementation, deployment or
-source commit is authorised until the API projection packet returns and its minimal joint contract is
-reviewed in Vault. Arena 2 remains one repository per lane; the Local Mac is not a lane and receives
-only executable commands when an approved operation specifically requires it.
+Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
+commands when an approved operation specifically requires it; no local operation is currently needed.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

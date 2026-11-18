@@ -1,11 +1,12 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: platform-reconciliation-complete-api-projection-and-browser-evidence-pending
+status: admin-projection-complete-platform-design-and-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
 api_learner_evidence_review_captured_date: 2026-11-13
+api_admin_projection_captured_date: 2026-11-13
 scope: [academy-api, academy-platform, analytics, admin-students, admin-ledger-health]
 classification: Hybrid IP
 access: internal-restricted
@@ -16,6 +17,7 @@ related:
   - "[[Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]"
   - "[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]"
   - "[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
+  - "[[Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
 ---
@@ -29,12 +31,12 @@ As-Is audits. It transforms the source findings into a bounded implementation ga
 Analytics and the two failing Admin reads. It is not a source change, a database change, an authority
 to grant privileges, or a release decision.
 
-**Source contract lock, read-only Aurora metadata capture and Platform source reconciliation are
-complete.** The live `authenticated` entitlement-read privilege gap is confirmed and its missing
-source-lineage grant is identified. Two items remain intentionally open: the API Lane must inventory
-the exact existing Admin entitlement projections before a minimal Platform change can be proposed, and
-a fresh browser manifest must identify each learner Analytics request before any learner contract can
-be defined.
+**Source contract lock, read-only Aurora metadata capture, Platform source reconciliation and exact API
+Admin projection inventory are complete.** The live `authenticated` entitlement-read privilege gap and
+the exact existing API inputs are now fixed. The remaining Admin pre-code task is a Platform Lane
+no-code implementation design that applies PostgreSQL privilege semantics to those exact inputs,
+including the Ledger Health `COUNT(*)` aggregate. Separately, a fresh browser manifest must identify
+each learner Analytics request before any learner contract can be defined.
 
 No grant, policy change, migration, API query rewrite, route addition, source/database/AWS/deployment
 change or Frontend implementation is authorised by these audit conclusions alone.
@@ -146,12 +148,17 @@ The completed Platform reconciliation is recorded in
 creates the authenticated Admin/tenant SELECT policy but never provides the corresponding entitlement
 read capability; historical grants cover `users`/`enrollments` or `service_role`, not this invoker.
 
-**No Platform change is authorised yet.** The next required result is an **API Lane** inventory of the
-exact entitlement projection, join/filter/order and aggregate inputs used by the two existing Admin
-statements. Only then can Vault present the smallest forward-only, tenant/RLS-preserving Platform
-objective for Founder approval. This remains not an approval for a direct or blanket grant, role
-escalation, service-role substitution, RLS bypass, `SECURITY DEFINER` read wrapper, policy weakening,
-or production database command.
+The completed API source inventory is recorded in
+`[[Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`. It fixes the required
+source inputs at 15 distinct entitlement columns and establishes that Ledger Health uses `COUNT(*)`,
+not `COUNT(id)` or another column count.
+
+**No Platform change is authorised yet.** The next required result is a **Platform Lane** no-code
+implementation design that determines the narrowest forward-only read-compatibility approach capable
+of running these existing statements, including `COUNT(*)`, without API rewrite or boundary weakening.
+Only then can Vault present the final Platform/API contract for Founder approval. This remains not an
+approval for a direct or blanket grant, role escalation, service-role substitution, RLS bypass,
+`SECURITY DEFINER` read wrapper, policy weakening, or production database command.
 
 ## Required Platform/API compatibility surface
 
@@ -232,24 +239,27 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Lane | Completed result | Vault record | Implementation status |
 |---|---|---|---|
 | Platform Lane | Reconciled static migration lineage with Aurora metadata; confirmed the precise missing authenticated entitlement read capability while RLS/policies remain correct. | `[[Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]` | No code authorised; exact API projection inventory required. |
-| API Lane | Reviewed available learner evidence. The six Analytics rows are unidentified placeholders, not a fresh browser manifest. Certificate caller is confirmed frontend path drift to canonical `GET /v1/certificates`. | `[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` | No learner endpoint or Frontend change authorised. |
+| API Lane — learner review | Reviewed available learner evidence. The six Analytics rows are unidentified placeholders, not a fresh browser manifest. Certificate caller is confirmed frontend path drift to canonical `GET /v1/certificates`. | `[[Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` | No learner endpoint or Frontend change authorised. |
+| API Lane — Admin projection | Inventoried the two current Admin SQL statements: 15 distinct required entitlement columns; Students latest row by `updated_at`, then `created_at`; Ledger Health uses `COUNT(*)` plus status/evidence predicates. | `[[Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]` | No API code change authorised; Platform design is required. |
 
 ## Next routed packets
 
-1. **`API-ADMIN-PROJECTION-01` — relay to Arena 2 API Lane.** Static source inspection only. It must
-   return the exact entitlement projection, joins, filters, order inputs and aggregate inputs of the
-   existing Admin Students and Ledger Health statements. It must not modify source or connect to a
-   database. This is now the sole Admin pre-code packet.
-2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The previous
-   result is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
+1. **`PLATFORM-ADMIN-IMPLEMENTATION-DESIGN-01` — relay to Arena 2 Platform Lane.** Static source and
+   supplied-contract analysis only. It must define the narrowest possible forward-only compatibility
+   design for the exact 15-column/API-aggregate surface, including the PostgreSQL implication of
+   `COUNT(*)`; it must not write code, create a migration or access a database. This is the sole Admin
+   pre-approval packet.
+2. **Fresh Browser Contract Manifest — collect manually, then relay to Arena 2 API Lane.** The prior
+   learner review is explicitly insufficient: no fresh browser capture supplied a method/path/component/UI
    contract for the six learner Analytics 404s. This collection is manual browser observation, not a
    Terminal command and not an Arena-agent inference. It remains the sole learner Analytics pre-code
    packet.
 
-No Admin code-writing prompt may be issued until `API-ADMIN-PROJECTION-01` returns and the resulting
-minimal Platform/API contract is reviewed in Vault. No learner Analytics API or Frontend
+No Admin code-writing prompt may be issued until `PLATFORM-ADMIN-IMPLEMENTATION-DESIGN-01` returns and
+the resulting final Platform/API contract is reviewed in Vault. No learner Analytics API or Frontend
 implementation prompt may be issued until the fresh Browser Contract Manifest is returned and
 reviewed. The contract remains intentionally source-modification locked.
 
-**CONTRACT LOCK UPDATE — PLATFORM RECONCILIATION AND API EVIDENCE REVIEW ARE RECORDED; NO API SOURCE,
-PLATFORM SOURCE, DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT CHANGE WAS MADE.**
+**CONTRACT LOCK UPDATE — PLATFORM RECONCILIATION, LEARNER EVIDENCE REVIEW AND API ADMIN PROJECTION
+INVENTORY ARE RECORDED; NO API SOURCE, PLATFORM SOURCE, DATABASE, AWS, BROWSER STATE, OR DEPLOYMENT
+CHANGE WAS MADE.**
