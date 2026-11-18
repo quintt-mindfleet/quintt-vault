@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage PR Merge Authority"
 type: delegated-infra-source-pr-merge-authority
-status: completed-source-only-offline-verifier-diagnostic-implementation-pending
+status: completed-source-only-offline-verifier-diagnostic-pr-presentation-pending
 recorded_date: 2026-11-13
 merged_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-PR-MERGE-01
@@ -24,6 +24,8 @@ related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, infra, verifier, tests, pull-request, merge-authority]

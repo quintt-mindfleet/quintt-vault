@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.24
+version: v3.25
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -140,8 +140,10 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`;
 - `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]`;
-- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`; and
-- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]`.
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`.
 
 `PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
 resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
@@ -191,9 +193,11 @@ deployment or production access
 (`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`). The
 Infra-only design review then passed: existing verifier diagnostics are insufficient and an exact
 three-file source-only implementation is authorised
-(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`). The current
-gate is that implementation; it cannot unlock Local Mac activity
-(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]`).
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`). The exact
+implementation then passed local enum/regression/raw-error/focused-test/diff validation without production
+access (`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`).
+The current gate is its literal-boundary source-control presentation; it cannot unlock Local Mac activity
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`).
 Actual role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API
 HTTP responses remain unproven until the normal controlled release and post-release regression.
 
@@ -216,8 +220,9 @@ offline-only diagnostic then stopped at forward-artifact verification. Platform 
 attested the immutable forward artifact successfully. The Infra static review then found the source
 contract conforming but its focused offline successful-verifier coverage insufficient. The one-file test
 patch passed local validation, underwent independent PR review and merged in PR #4. The subsequent
-source-only design found its existing failure diagnostics insufficient and authorised only the exact
-three-file symbolic diagnostic implementation before any future preflight authority can be considered.
+source-only design found its existing failure diagnostics insufficient. The exact three-file symbolic
+diagnostic implementation has now passed local validation and must undergo literal-boundary
+source-control presentation before any future preflight authority can be considered.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -241,10 +246,11 @@ consumed. Its one offline-only corrective diagnostic is also consumed at forward
 No preflight/diagnostic retry, manual SQL grant, broad entitlement access or unrelated release scope is
 authorised. The Platform-only immutable artifact attestation has passed; the Infra verifier static review
 found only missing focused test coverage, and the focused test patch subsequently passed normal review and
-merged. The latest source-only design found the existing verifier failure diagnostics insufficient. The
-current gate is only the exact three-file symbolic-diagnostic implementation. A future apply packet
-remains blocked unless that implementation passes normal presentation/review/merge, then a separately
-authorised revised executor preflight returns PASS.
+merged. The latest source-only design found the existing verifier failure diagnostics insufficient, and
+its exact three-file implementation has passed local validation. The current gate is only its
+literal-boundary source-control presentation. A future apply packet remains blocked unless that
+implementation passes normal presentation/review/merge, then a separately authorised revised executor
+preflight returns PASS.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
@@ -255,8 +261,8 @@ privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane*
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
 commands when an approved operation specifically requires it; no Local Mac executor, database or
-production operation is currently authorised. The current gate is the authorised Infra Lane source-only
-symbolic-diagnostic implementation.
+production operation is currently authorised. The current gate is the authorised Infra Lane
+literal-boundary source-control presentation of the locally validated symbolic-diagnostic patch.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 

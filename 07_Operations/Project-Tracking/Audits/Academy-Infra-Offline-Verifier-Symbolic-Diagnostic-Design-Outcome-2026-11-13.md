@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Hotfix — Offline Verifier Symbolic Diagnostic Design Outcome"
 type: infra-source-diagnostic-design-outcome
-status: passed-minimal-source-implementation-authorised
+status: implementation-local-pass-pr-presentation-pending
 reviewed_date: 2026-11-13
 execution_surface: arena-2-infra-lane-source-only
 infra_main: 5e49084af5d5583236c8b82f42d72492bcbff143
@@ -36,6 +36,8 @@ access: internal-restricted
 related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -59,12 +61,11 @@ No worktree mutation or production access occurred in the design review.
 
 ## Decision and next route
 
-Under the delegated bounded-delivery authority, route one Infra-only implementation packet for the exact
-three-file design boundary. The implementation must add deterministic, data-free offline coverage for the
-verifier mapping, preserve all existing successful verifier fields, retain the preflight contract unchanged
-and prevent raw exception/error disclosure. It must then return only local validation evidence; normal PR
-presentation, independent review and merge remain separate gates.
+Under the delegated bounded-delivery authority, the exact three-file implementation has now passed its
+local enum, regression, raw-error, focused-test and diff checks. It remains source-only evidence: normal
+PR presentation, independent review and merge are separate gates. The current presentation gate is
+`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`.
 
-**OFFLINE VERIFIER DESIGN PASSED — ONE MINIMAL SOURCE-ONLY IMPLEMENTATION IS AUTHORISED. NO LOCAL MAC
-RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, APPLY/REVOKE OR PRODUCTION MUTATION
-IS AUTHORISED.**
+**OFFLINE VERIFIER DESIGN AND LOCAL IMPLEMENTATION PASSED — ONE SOURCE-CONTROL PR PRESENTATION IS
+AUTHORISED. NO MERGE, LOCAL MAC RETRY, EXECUTOR INVOCATION, DATABASE/AWS/SECRET ACCESS, DEPLOYMENT,
+APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**

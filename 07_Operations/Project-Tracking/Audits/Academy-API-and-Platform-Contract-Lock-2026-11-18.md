@@ -1,7 +1,7 @@
 ---
 title: "Academy API and Platform Contract-Lock Packet"
 type: backend-contract-lock
-status: infra-offline-verifier-diagnostic-implementation-pending-browser-evidence-pending
+status: infra-offline-verifier-diagnostic-pr-presentation-pending-browser-evidence-pending
 audit_date: 2026-11-18
 aurora_metadata_captured_date: 2026-11-13
 platform_reconciliation_captured_date: 2026-11-13
@@ -25,7 +25,7 @@ platform_hotfix_merged_pull_request: 30
 platform_hotfix_merge_commit: 10ab396d8e4dd2aee33e94a4acd657e1c3d63b87
 platform_hotfix_revocation_pull_request: 31
 platform_hotfix_revocation_merge_commit: 8b71c918e03402e7327b49da00bf24224e1764a9
-platform_hotfix_operations_gate: infra-offline-verifier-symbolic-diagnostic-implementation-pending
+platform_hotfix_operations_gate: infra-offline-verifier-symbolic-diagnostic-pr-presentation-pending
 infra_single_migration_release_implementation_authority_date: 2026-11-13
 infra_single_migration_release_candidate_pull_request: 2
 infra_single_migration_release_candidate_commit: 8125d7dc1d34ebc970258fdf8de6a4984ac1325e
@@ -83,6 +83,8 @@ related:
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[../Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
 tags: [quintuple-academy, api, platform, contract-lock, analytics, admin, rls, entitlements]
@@ -154,9 +156,12 @@ deployment or production access
 (`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`). The
 source-only diagnostic design then passed: existing verifier symbols are insufficient, the exact
 three-file remediation boundary is defined, and the preflight contract remains unchanged
-(`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`). The next gate is
-that Infra-only implementation; it does not authorise a manual SQL grant, broader access or an unrelated
-release.
+(`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`). The exact
+three-file implementation then passed local validation with all enum/contract/raw-error/test/diff checks
+passing and no production access
+(`[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`). The next
+gate is literal-boundary source-control presentation only; it does not authorise a manual SQL grant,
+broader access or an unrelated release.
 
 This state does not cover learner Analytics. A fresh browser manifest must still identify each learner
 request before any learner contract can be defined. It also does not authorise table-wide or
@@ -388,13 +393,15 @@ where deliberately chosen, to the local OpenCode agent), never pasted into Termi
 | Infra Lane — test patch PR presentation | Presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused tests and diff check passing. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]` | Presented without merge/deployment/production access. |
 | Infra Lane — test patch independent PR review | Verified PR #4 candidate/base identity, one-file boundary, success-contract assertions, focused tests, diff check and clean mergeability. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]` | **PASS.** One explicit normal source merge is authorised; no deployment. |
 | Infra Lane — test patch normal merge | Merged PR #4 normally at `5e49084af5d5583236c8b82f42d72492bcbff143`; the sole change remains the focused verifier test. | `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]` | Source-only merge; no deployment or production access. |
-| Infra Lane — offline verifier diagnostic design | Found existing symbolic verifier diagnostics insufficient; defined the exact three-file remediation while preserving the preflight contract. | `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]` | **PASS.** Exact source-only implementation is authorised; no Local Mac retry. |
+| Infra Lane — offline verifier diagnostic design | Found existing symbolic verifier diagnostics insufficient; defined the exact three-file remediation while preserving the preflight contract. | `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]` | Design passed; no Local Mac retry. |
+| Infra Lane — offline verifier diagnostic implementation | Implemented the exact executor/test/runbook boundary; enum, contract, raw-error, focused-test and diff checks all passed. | `[[Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]` | **Local PASS.** Literal-boundary PR presentation is authorised; no merge or deployment. |
 
 ## Next routed packets
 
-1. **`INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-IMPLEMENTATION-01` — Arena 2 Infra Lane.**
-   Implement only the reviewed executor/test/runbook boundary and exact finite verifier mappings. No PR,
-   deployment, database, AWS, secret or Local Mac access is allowed.
+1. **`INFRA-HOTFIX-OFFLINE-VERIFIER-SYMBOLIC-DIAGNOSTIC-PR-OPEN-01` — Arena 2 Infra Lane.** The
+   implementation passed local validation. Verify its literal three-file Git boundary and present one
+   normal PR only; no further source change, merge, deployment, database, AWS, secret or Local Mac access
+   is allowed.
 2. **Controlled Local Mac apply — blocked.** It remains unavailable unless the implementation completes
    normal PR presentation/review/merge and a future separately authorised revised executor preflight
    returns a sanitized PASS.
@@ -413,13 +420,14 @@ Platform Lane then passed the immutable forward-artifact attestation with the ex
 no worktree mutation. Infra then found the manifest/verifier contract conforming but focused successful-
 verifier test coverage insufficient. The focused one-file test patch was reviewed and merged in PR #4 at
 Infra `main` `5e49084af5d5583236c8b82f42d72492bcbff143`. The subsequent source-only verifier-diagnostic
-design passed, finding the existing symbolic diagnostics insufficient and authorising only its exact
-three-file implementation. The learner Analytics route remains blocked until its fresh Browser Contract
-Manifest is returned and reviewed.
+design passed, finding the existing symbolic diagnostics insufficient and defining the exact three-file
+implementation. That implementation then passed local validation; its literal Git boundary still requires
+source-control presentation and independent review. The learner Analytics route remains blocked until its
+fresh Browser Contract Manifest is returned and reviewed.
 
 **CONTRACT LOCK UPDATE — PLATFORM FORWARD/REVOCATION, INFRA RELEASE-MECHANISM AND SYMBOLIC
 PRE-FLIGHT-DIAGNOSTIC SOURCES ARE MERGED. BOTH PREFLIGHT PACKETS AND THE ONE OFFLINE DIAGNOSTIC FAILED
 SAFELY WITHOUT MUTATION; THE PLATFORM IMMUTABLE-ARTIFACT ATTESTATION PASSED; INFRA CLOSED THE FOCUSED
-TEST-COVERAGE GAP AND PASSED THE DIAGNOSTIC DESIGN REVIEW. NO RETRY, BROAD ACCESS, MANUAL GRANT,
-APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED PENDING THE MINIMAL SOURCE-ONLY
-DIAGNOSTIC IMPLEMENTATION.**
+TEST-COVERAGE GAP, PASSED THE DIAGNOSTIC DESIGN REVIEW AND LOCALLY VALIDATED THE THREE-FILE PATCH. NO
+RETRY, BROAD ACCESS, MANUAL GRANT, APPLY/REVOKE, UNRELATED RELEASE OR UNSANITIZED OUTPUT IS AUTHORISED
+PENDING SOURCE-CONTROL PRESENTATION.**
