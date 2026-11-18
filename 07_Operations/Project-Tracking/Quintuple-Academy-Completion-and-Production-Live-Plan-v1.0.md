@@ -210,12 +210,13 @@ because the request transaction role lacks `SELECT` on `public.entitlements` (Po
 These are a route-contract failure and one shared entitlement-access failure, not an RDS outage or
 schema-reconstruction problem.
 
-A single clean API recovery worktree is based on deployed release `6c84d44`; a single clean Platform
-recovery worktree is tree-equivalent to verified baseline `cb22d000`. The uncommitted API recovery
-implements a proposed authenticated learner-summary contract and has focused checks passing. It is
-not releasable: the required full API suite is blocked by 11 pre-existing local schema mismatches,
-and the deployed frontend image `b6-20261114` has no revision/source label, so its source baseline
-is still unproven. No source commit, push, PR, EC2 deployment, RDS schema change, data mutation, or
+Local workspace consolidation intentionally discarded all uncommitted recovery/experimental drafts
+and removed redundant worktrees. The only active local repositories are the canonical API, Platform,
+Tutor, Infrastructure, and Frontend repositories: API `main` is restored to deployed release
+`6c84d44`, while Platform `main` is restored to `d59ba90`, whose tree is equivalent to verified
+baseline `cb22d000`. The earlier learner-summary draft is not retained or releasable. The previously
+observed full-suite schema mismatch and the unresolved frontend image provenance remain blockers to
+new source work. No source commit, push, PR, EC2 deployment, RDS schema change, data mutation, or
 role/grant change has occurred.
 
 **Founder decision gates before any release or source commit:**
