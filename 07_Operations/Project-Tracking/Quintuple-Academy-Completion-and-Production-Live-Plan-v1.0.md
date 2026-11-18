@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.8
+version: v3.30
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -114,24 +114,105 @@ The complete Admin evidence/design/approval/implementation/readiness chain is re
 - `[[Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13]]`;
 - `[[Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13]]`;
 - `[[Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13]]`;
-- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`.
+- `[[Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13]]`;
+- `[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`; and
+- `[[Audits/Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`.
 
-`PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate for candidate
-`51115f8a6bdd8b0e99bcdf2e2e670843d0c42211`: current `main` and the merge base are
-`d59ba9019a1a30fa6467e2390f3dc7b3493db9d7`; the candidate is one clean commit ahead and contains only
-`supabase/migrations/20261118170637_admin_entitlements_read_columns.sql`. Its recorded SHA-256,
-static-validation results and exact 15-column boundary are in
-`[[Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13]]`. Source merge is authorised.
+`PLATFORM-HOTFIX-RELEASE-VALIDATION-01` passed the source gate and Platform Lane merged PR #30. The
+resulting Platform `main` merge commit is `10ab396d8e4dd2aee33e94a4acd657e1c3d63b87`. Its diff remains
+exactly `supabase/migrations/20261118170637_admin_entitlements_read_columns.sql`, with the recorded
+immutable SHA-256 and exact 15-column scope. CI and static validation passed. The merge evidence is in
+`[[Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13]]`; it is a source result only and
+has not applied a migration to Aurora.
 
 **The production operations gate is now the sole Admin-hotfix blocker.** The completed Infra audit found
 no declared safe non-production PostgreSQL-compatible disposable baseline, but that baseline is no
-longer a prerequisite for merging this exact source fix. It remains unavailable for pre-release runtime
-proof. Production release cannot proceed yet because tracked Platform source lacks a safe canonical
-Aurora migration/release command and rollback procedure: its Supabase workflow does not establish an
-Aurora route and `npm run db:migrate` rebuilds `public`. Actual role/ACL/RLS, unchanged Ledger Health
-`COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP responses remain unproven until the
-normal controlled release and post-release regression.
+longer a prerequisite for the merged source fix. It remains unavailable for pre-release runtime proof.
+The Platform companion revocation artifact is now merged in PR #31 at Platform `main`
+`8b71c918e03402e7327b49da00bf24224e1764a9`, with its SHA pinned in
+`[[Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13]]`. Infra PR #2 has now bound
+that artifact, implemented its named local libpq service-profile mode and passed 15 offline tests. It is
+now merged to Infra `main` at `683d193e522858d7ec43dc73b205e28d44d57928`, with evidence in
+`[[Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13]]`. The next production
+gate was one source-exact read-only executor preflight, authorised under
+`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13]]`. It failed
+safely with only `PREFLIGHT_QUERY_FAILED`; no migration applied and raw logs were destroyed
+(`[[Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13]]`). The symbolic diagnostic
+improvement is now merged to Infra `main` at `0597da79a3505f267e6cf892df08c568e2df6937`
+(`[[Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]`). The one revised
+read-only preflight was then consumed and stopped safely at `offline-integrity`, before executor
+preflight, with no migration applied and raw logs destroyed
+(`[[Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13]]`). No preflight
+retry is authorised. That one offline-only diagnostic was then consumed at
+`forward_artifact_verification`, without executor preflight or a migration
+(`[[Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13]]`). Platform Lane
+then passed the immutable Git-object attestation: the exact forward artifact path and SHA-256 match and
+no worktree mutation occurred
+(`[[Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]`). Infra
+then reviewed the pinned manifest/verifier/structured-output contract: all conformed, but focused
+offline successful-verifier coverage was insufficient
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). Infra then
+reported the one-file test patch locally validated: successful contract test, focused offline tests and
+diff check passed, with no production access
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`).
+Infra then presented candidate `6544562a5313e4545439817afbe106cb547e84e2` in PR #4, with focused
+offline tests/diff check passing and no merge or production access
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13]]`).
+The independent PR review then passed the literal boundary, test assertions, focused tests, diff check and
+clean mergeability, without merge/deployment/production access
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13]]`). PR #4
+then merged normally at Infra `main` `5e49084af5d5583236c8b82f42d72492bcbff143`, source-only with no
+deployment or production access
+(`[[Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13]]`). The
+Infra-only design review then passed: existing verifier diagnostics are insufficient and an exact
+three-file source-only implementation is authorised
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13]]`). The exact
+implementation then passed local enum/regression/raw-error/focused-test/diff validation without production
+access (`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13]]`).
+The implementation has now been presented in PR #5 with reported local checks still passing
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13]]`). The
+independent review then passed all boundary and protection checks with clean mergeability
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13]]`). PR #5 then
+merged normally at Infra `main` `a6f41422d21694bac7f591bb2be3992d6196d108`, source-only with no
+deployment or production access
+(`[[Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13]]`). Founder
+has approved source-only design of a potential fresh non-retry Local Mac diagnostic, not execution
+(`[[Audits/Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13]]`). Actual
+role/ACL/RLS, unchanged Ledger Health `COUNT(*) FILTER`, tenant isolation, missing `42501` and API HTTP
+responses remain unproven until the normal controlled release and post-release regression.
 
 **The Infra no-code design is complete.** It rejects production data dump/clone, shared reset,
 empty-schema reconstruction, full historical replay, mocks/superuser paths and unapproved live schema
@@ -144,8 +225,18 @@ non-reconstructed canonical artifact and role/helper/RLS manifest already exist.
 with real role/helper/RLS/ACL fidelity in the candidate source tree. It also confirms that no prohibited
 experimental migration versions exist in that tree and the candidate has no source dependency on them.
 The disposable-baseline proof route remains unavailable, but the separately validated narrow source
-candidate is authorised for normal PR/merge; it is blocked from production execution only pending the
-canonical Aurora release runbook.
+candidate and its paired Platform revocation artifact are merged to Platform `main`; the repository-owned
+Aurora release/rollback mechanism is also merged, and its first read-only preflight failed safely with
+an opaque query error. The source-only diagnostic-status correction then merged, but its one revised
+preflight stopped safely at offline integrity before executor preflight. Its separately authorised
+offline-only diagnostic then stopped at forward-artifact verification. Platform Lane subsequently
+attested the immutable forward artifact successfully. The Infra static review then found the source
+contract conforming but its focused offline successful-verifier coverage insufficient. The one-file test
+patch passed local validation, underwent independent PR review and merged in PR #4. The subsequent
+source-only design found its existing failure diagnostics insufficient. The exact three-file symbolic
+diagnostic implementation passed local validation, was presented in PR #5, passed its independent
+literal-boundary review and merged normally. Founder has approved source-only design of a fresh
+non-retry diagnostic; no future Local Mac execution authority has been granted.
 
 **The guarded Path A execution was attempted once and failed safely.** The only returned status was
 `PATH_A_STATUS=FAILED` with `RAW_CANDIDATES_DESTROYED=YES`. No raw candidate, hash, DDL, role metadata,
@@ -158,22 +249,35 @@ local PostgreSQL clients. Arena 2 GitHub source work that remains unpulled on th
 affect or diagnose this capture attempt.
 
 **Founder-delegated hotfix delivery is active.** Path A is closed for this incident and does not block
-the narrow Platform hotfix. The Platform source gate has passed; Vault now routes two parallel tasks:
-Platform Lane creates and merges the normal PR for only the validated migration, while Infra Lane
-establishes the canonical Aurora release/rollback runbook without touching production. Once both are
-complete, Vault will give the Founder the single ready-to-run Local Mac pull/release packet and record
-the sanitized post-release verification. No manual SQL grant, broad entitlement access or unrelated
-release scope is allowed.
+the narrow Platform hotfix. Platform PRs #30 and #31 and Infra PRs #2 and #3 are merged. Infra `main`
+now has the bounded executor, rollback binding, symbolic preflight diagnostics and merged focused
+successful-verifier test coverage. The first Local Mac preflight failed safely before any migration and
+returned only `PREFLIGHT_QUERY_FAILED`.
+The revised authority reconciled the profile prohibition: it used only the existing approved
+`academy_prod_catalog_readonly` name without reading or exposing configuration values. That one revised
+packet stopped at offline integrity before executor preflight, returned no underlying diagnostic and is
+consumed. Its one offline-only corrective diagnostic is also consumed at forward-artifact verification.
+No preflight/diagnostic retry, manual SQL grant, broad entitlement access or unrelated release scope is
+authorised. The Platform-only immutable artifact attestation has passed; the Infra verifier static review
+found only missing focused test coverage, and the focused test patch subsequently passed normal review and
+merged. The latest source-only design found the existing verifier failure diagnostics insufficient, and
+its exact three-file implementation passed local validation, is presented in PR #5, passed independent
+literal-boundary review and merged normally. The current gate is source-only design of a potential fresh
+non-retry Local Mac diagnostic; no Local Mac operation is authorised. A future apply packet remains
+blocked unless a future fresh local execution authority is granted and its separately authorised executor
+preflight returns PASS.
 
-The learner result remains independently blocked. The review in
-`[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
-`GET /v1/certificates` and later frontend path drift for `/v1/me/certificates`, but is not a fresh
-browser manifest. The six learner Analytics 404s have no identified method, path, component or UI
-contract; no learner endpoint, alias or Frontend implementation is authorised. Collect a fresh
-privacy-safe browser manifest manually, then relay it to the **Arena 2 API Lane**.
+The fresh privacy-safe learner Analytics browser manifest is now captured in
+`[[Audits/Academy-Learner-Analytics-Browser-Manifest-2026-11-13]]`: six absent Analytics `GET` paths and
+one separate certificate frontend-path drift occur on initial page load, all with `404`. The current
+learner gate is source-only API route reconciliation under
+`[[Audits/Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13]]`; no learner
+endpoint, alias or Frontend implementation is authorised.
 
 Arena 2 remains one repository per lane. The Local Mac is not a lane and receives only executable
-commands when an approved operation specifically requires it; no local operation is currently needed.
+commands when an approved operation specifically requires it; no Local Mac executor, database or
+production operation is currently authorised. The Platform-hotfix operations gate is at the authorised
+source-only design of a potential fresh non-retry Local Mac diagnostic.
 
 ## 1.3 Infrastructure and non-secret connectivity register
 
