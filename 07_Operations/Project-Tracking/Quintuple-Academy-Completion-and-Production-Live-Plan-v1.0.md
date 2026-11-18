@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v1.5
+version: v1.6
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -144,6 +144,20 @@ or governed change path, but Wix remains the registrar/authoritative zone contro
 Academy DNS, TLS, Cognito-domain, SES, or asset-delivery change, record: the hostname/subdomain,
 purpose, target class, owner, authentication/verification method, test, rollback record, and whether
 any other product relies on it. Credentials and verification values remain outside the tracker.
+
+### Caddy routing, TLS and public-boundary evidence
+
+A bounded read-only EC2 audit establishes the current ingress boundary below. It does not authorize
+Caddy, DNS, certificate, firewall, or application routing changes.
+
+| Boundary | Verified evidence | Remaining requirement |
+|---|---|---|
+| Listener and network mode | Caddy runs in host-network mode; the EC2 host listens on TCP 80 and 443. Caddy therefore has no Docker published-port map of its own. | Record host firewall/security-group ownership and verify that only intended public paths are exposed. |
+| Caddy to application network | API, Frontend, Tutor, and Ollama containers are on `docker_default`; Caddy reverse-proxies only to loopback targets `127.0.0.1:3000`, `127.0.0.1:8000`, and `127.0.0.1:8001`. | Map each loopback target to its specific published application container/port; do not infer the mapping from port number alone. |
+| Configured Academy hostnames | Caddyfile contains `api.quintt.co.in`, `learn.quintt.co.in`, `www.learn.quintt.co.in`, and `quintt.co.in`. | Classify the apex route separately because its current public DNS target differs from the Academy API/learner target. |
+| TLS | Caddy has no explicit `tls` directive, consistent with automatic HTTPS. Read-only public checks observed valid Let's Encrypt certificates for API, learner, and canonical learner `www` names, each with matching single-name SAN; all observed certificates expire `2027-01-31` UTC. | Record certificate renewal ownership/alerting and validate renewal/rollback without changing current ACME records. |
+| Public route behavior | `https://api.quintt.co.in/` reaches the ingress and returns unauthenticated root `404`; `https://learn.quintt.co.in/` redirects to `/auth`; `https://www.learn.quintt.co.in/` permanently redirects to canonical learner host. | Run named authenticated API/learner smoke paths only after the relevant release; keep current route behavior as baseline. |
+| Caddyfile controls | Compression (`encode`) is configured. No Caddyfile `header` or `rate_limit` directive was observed; public root-header check did not return HSTS. | Determine whether security headers, rate limiting, WAF, and CORS are enforced by Caddy, application code, or an external layer before adding/replacing any control. |
 
 ## 2. Gate status and delivery crosswalk
 
