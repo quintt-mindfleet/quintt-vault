@@ -1,9 +1,16 @@
 ---
 title: "Academy Infra Hotfix — Forward Artifact Verifier Test-Coverage Implementation Authority"
 type: delegated-infra-source-test-implementation-authority
-status: authorised-awaiting-infra-lane-source-only-implementation
+status: local-validation-passed-pr-presentation-pending
 recorded_date: 2026-11-13
+implemented_date: 2026-11-13
 packet_id: INFRA-HOTFIX-FORWARD-ARTIFACT-VERIFIER-TEST-COVERAGE-01
+sanitized_status: pass
+successful_verifier_contract_test: pass
+focused_offline_tests: pass
+diff_check: pass
+worktree_source_change: true
+production_access: false
 owner_lane: arena-2-infra-lane
 repository: academy-infra
 base_infra_main: 0597da79a3505f267e6cf892df08c568e2df6937
@@ -14,6 +21,8 @@ classification: Hybrid IP
 access: internal-restricted
 related:
   - "[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]"
+  - "[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]"
   - "[[Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13]]"
   - "[[Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13]]"
   - "[[Academy-API-and-Platform-Contract-Lock-2026-11-18]]"
@@ -82,5 +91,17 @@ PRODUCTION_ACCESS=NO
 A passing local source result must be committed on the assigned Infra branch and presented for ordinary
 source review/merge. It does not authorise Local Mac activity, a new preflight, apply or revocation.
 
-**ONE INFRA TEST-ONLY SOURCE PATCH IS AUTHORISED — NO MANIFEST/EXECUTOR/RUNBOOK/ARTIFACT CHANGE,
+## Completed local validation
+
+The Infra Lane reported PASS for the successful verifier-contract test, focused offline tests and
+`git diff --check`, with a source worktree change and no production access. Candidate commit/PR identity
+and a literal changed-file boundary were not returned. The outcome is recorded in
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`.
+
+The current step is source-control presentation only under
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`; it must
+verify the exact one-file boundary before commit/push/normal PR presentation. It cannot authorise merge,
+Local Mac activity, a new preflight, apply or revocation.
+
+**LOCAL TEST PATCH VALIDATION PASSED — NO MANIFEST/EXECUTOR/RUNBOOK/ARTIFACT CHANGE, MERGE,
 DATABASE/AWS/SECRET ACCESS, DEPLOYMENT, LOCAL MAC OPERATION OR PRODUCTION MUTATION IS AUTHORISED.**

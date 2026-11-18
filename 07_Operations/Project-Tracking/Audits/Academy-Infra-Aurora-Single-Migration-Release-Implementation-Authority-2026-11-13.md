@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Aurora Single-Migration Release Mechanism — Delegated Implementation Authority"
 type: delegated-infra-source-implementation-authority
-status: merged-infra-verifier-review-test-coverage-patch-pending
+status: merged-infra-test-patch-local-pass-pr-presentation-pending
 recorded_date: 2026-11-13
 owner_lane: arena-2-infra-lane
 repository: academy-infra
@@ -115,11 +115,12 @@ That separately authorised offline-only readiness diagnostic was executed once a
 
 Platform Lane passed the immutable Git-object attestation: the forward artifact path/SHA-256 matched
 and its worktree was not mutated. Infra then found the manifest/verifier/structured-output contract
-conforming but focused successful-verifier test coverage insufficient
-(`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). The current route is
-`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`, the
-one-file offline test-only patch. It cannot unlock the one-migration apply packet; only a future,
-separately authorised revised executor preflight PASS could do so.
+conforming but focused successful-verifier test coverage insufficient. The one-file test patch then
+passed local validation, but requires literal-boundary commit/push/normal-PR presentation
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`). The
+current route is `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`.
+It cannot unlock the one-migration apply packet; only a future, separately authorised revised executor
+preflight PASS could do so.
 
 **INFRA SOURCE AND SYMBOLIC DIAGNOSTICS ARE MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY
 WITHOUT MUTATION. NO EXECUTOR/DATABASE RETRY OR PRODUCTION EXECUTION IS AUTHORISED.**

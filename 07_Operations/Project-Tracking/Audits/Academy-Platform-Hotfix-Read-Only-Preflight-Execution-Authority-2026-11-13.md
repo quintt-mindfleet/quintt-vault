@@ -1,7 +1,7 @@
 ---
 title: "Academy Platform Hotfix — Delegated Read-Only Release Preflight Authority"
 type: delegated-production-read-only-preflight-authority
-status: amended-preflight-and-offline-diagnostic-consumed-infra-test-coverage-patch-pending
+status: amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending
 recorded_date: 2026-11-13
 amended_date: 2026-11-13
 revised_preflight_attempted_date: 2026-11-13
@@ -74,10 +74,11 @@ executor preflight or a migration
 
 Platform Lane passed the immutable Git-object attestation: the exact forward artifact path and SHA-256
 match and no worktree mutation occurred. Infra then found only insufficient focused offline successful-
-verifier coverage
-(`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). The current gate is the
-one-file test-only patch in
-`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`. It
+verifier coverage. The one-file test patch then passed local validation, but requires exact-boundary
+commit/push/normal-PR presentation
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`). The
+current gate is
+`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`. It
 cannot invoke executor `preflight`, connect to the database, or unlock apply.
 
 ## Required fail-closed assertions

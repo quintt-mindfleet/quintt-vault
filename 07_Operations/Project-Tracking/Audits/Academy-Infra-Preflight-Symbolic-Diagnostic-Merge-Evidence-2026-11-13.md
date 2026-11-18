@@ -1,7 +1,7 @@
 ---
 title: "Academy Infra Preflight Symbolic Diagnostic — Source Merge Evidence"
 type: infra-source-merge-evidence
-status: merged-infra-verifier-review-test-coverage-patch-pending
+status: merged-infra-test-patch-local-pass-pr-presentation-pending
 merged_date: 2026-11-13
 repository: quintt-ai/academy-infra
 pull_request: 3
@@ -61,10 +61,11 @@ diagnostic was also consumed at `forward_artifact_verification`, without executo
 
 Platform Lane passed the immutable Git-object attestation: the forward artifact path/SHA-256 matched
 and its worktree was not mutated. Infra then found the manifest/verifier/structured-output contract
-conforming but focused successful-verifier test coverage insufficient
-(`[[Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13]]`). The next route is
-`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13]]`, the
-one-file offline test-only patch. It cannot unlock apply.
+conforming but focused successful-verifier test coverage insufficient. The one-file test patch then
+passed local validation, but requires literal-boundary commit/push/normal-PR presentation
+(`[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13]]`). The next
+route is `[[Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13]]`.
+It cannot unlock apply.
 
 **SYMBOLIC DIAGNOSTIC SOURCE REMAINS MERGED — BOTH AUTHORISED PREFLIGHT PACKETS FAILED SAFELY WITHOUT
 MUTATION; NO RETRY, APPLY/REVOKE OR PRODUCTION MUTATION IS AUTHORISED.**
