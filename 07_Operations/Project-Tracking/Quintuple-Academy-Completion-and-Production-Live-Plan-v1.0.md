@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v2.5
+version: v2.6
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -20,6 +20,7 @@ related:
   - "[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]"
   - "[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]"
   - "[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]"
+  - "[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]"
 tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, ses, s3, frontend]
 ---
 
@@ -85,31 +86,31 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — final Admin design ready for Founder approval
+### 1.2.1 API and Platform contract-lock — Founder-approved Platform implementation/proof
 
-The complete Admin evidence/design chain is retained in:
+The complete Admin evidence/design/approval chain is retained in:
 
 - `[[Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18]]`;
 - `[[Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13]]`;
 - `[[Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13]]`;
-- `[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`; and
-- `[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]`.
+- `[[Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13]]`;
+- `[[Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13]]`; and
+- `[[Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13]]`.
 
-It fixes the incident boundary and the proposed minimum change. The mounted, authenticated,
-Admin-gated, transaction/RLS-scoped reads fail because `authenticated` lacks entitlement read
-capability while the correct Admin/tenant RLS policy already exists. The two unchanged API statements
-require exactly 15 distinct entitlement columns. A single future forward-only Platform migration may
-grant column-specific `SELECT` to `authenticated` on exactly those 15 columns; it must not grant
-table-wide SELECT, unlisted column access, writes, grant option, role change, service-role/owner path,
-RLS bypass, helper/policy change or API rewrite. The Platform Lane establishes that the existing
-Ledger Health `COUNT(*)` does not require `id` or table-wide read, but end-to-end proof remains required
-on an isolated disposable baseline.
+The founder approved exactly one bounded source-development task for the **Arena 2 Platform Lane**:
+create a new forward-only migration granting `authenticated` column-specific `SELECT` on the exact
+15 locked `public.entitlements` fields, and add/run only focused synthetic disposable-baseline proof.
+It must retain the existing Admin/tenant RLS policy and unchanged API statements. It must not grant
+table-wide SELECT, unlisted-column access, writes, grant option, role change, service-role/owner path,
+RLS bypass, helper/policy change or API rewrite. Ledger Health remains `COUNT(*)`; the approved
+proof must verify that exact unmodified statement, and must prove its existing HTTP semantics together
+with Students latest-row/null/empty semantics and tenant/Admin boundaries.
 
-**Founder approval required:** authorize only the Platform Lane to implement that one migration and
-the focused synthetic disposable-baseline proof. The approval excludes all production database action,
-deployment, API change, learner Analytics, Frontend change, Cognito/SES/S3/Tutor/EC2/AWS work and
-infrastructure change. After approval, the Platform Lane is the sole Arena 2 recipient of the Admin
-implementation/proof packet.
+**Routing and delivery:** relay
+`PLATFORM-ADMIN-COMPATIBILITY-IMPLEMENTATION-AND-PROOF-01` only to the **Arena 2 Platform Lane**. It
+may commit and push only its assigned branch after validation; it may not merge to `main`, touch
+production, access AWS/Aurora, deploy, or alter another repository. Vault review of its exact diff,
+commit, proof result and rollback implication is required before any merge or local release activity.
 
 The learner result remains independently blocked. The review in
 `[[Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13]]` confirms canonical
