@@ -1,10 +1,10 @@
 ---
 title: "Academy Auth Migration Plan — Amazon Cognito"
 type: plan
-status: living
-version: v1.2
+status: superseded-for-current-delivery
+version: v1.3
 last_updated: 2026-11-13
-status_note: "Normalised 2026-11-13 from the non-canonical 'console-setup-complete' verbatim: console setup is complete; the section-9 code migration is un-parked and active as Phase 2 workstream D."
+status_note: "Retained for Cognito design context. The Production-Live Delivery Tracker is the current cutover/release authority; historical Path A/Path B and SMS/signup language below must not be treated as current execution authority."
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 access: full-read-all-team
@@ -13,6 +13,7 @@ related:
   - "[[AWS-Activate-Credit-and-Supabase-Migration-v1.0]]"
   - "[[ADR-ENG-003-Inference-Gateway-Without-LiteLLM-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[Academy-Frontend-Completion-Plan-v1.0]]"
   - "[[BUILD-AWS-014-ses-sns-setup-v1.0]]"
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Academy-Auth-Migration-Plan-Cognito-v1.0.md"
@@ -21,13 +22,23 @@ tags: [academy, auth, cognito, supabase, migration, ses, plan]
 
 # Academy Auth Migration Plan — Amazon Cognito
 
-> **Status: console setup COMPLETE — code migration pending.** The Cognito user pool, app client, email
-> verification (via SES), and message templates are configured in the AWS console. **The code migration
-> (frontend SDK swap, API JWT validation, user password migration) has NOT started.** Supabase Auth and
-> Resend **cannot be decommissioned** until that code work is done and verified.
+> **Current-state pointer — 13 Nov 2026.** This retains Cognito design context, not a current cutover
+> runbook. `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]` is the governing authority
+> for MVP-cutover and production-live acceptance.
 >
-> **Decision (Founder, 2026-11-13):** Path B — straight to Cognito. The frontend/backend migration is
-> **parked** pending the RDS database migration (N-576). Once RDS is live, auth migration resumes.
+> **Active rules superseding older Path A/Path B, signup, SMS, and dual-run language below.** Cognito is
+> invite/password-reset only. There is no dual-auth or dual-issuer cutover, self-service migration
+> path, bulk reset, or bulk invitation. Each controlled learner reset/invitation is sequenced through
+> the approved named-pilot decision and its evidence. Supabase Auth and Resend remain live-baseline
+> dependencies until the complete AWS-only cutover is accepted; at cutover no active
+> Supabase/Resend runtime, package, endpoint, configuration, CI, deploy, credential or environment trace
+> may remain. SES acceptance, canonical identity binding, database-authoritative roles, transaction-local
+> authenticated RLS, restricted HTTPS/Cognito QA and a tested rollback path are all required.
+>
+> Platform PR #33/PR #34 at `academy-platform/main`
+> `d15dcba2ff3bd477d099fea540ca5d2566600245` is a source-only schema-1 execution/safety contract
+> milestone. It authorizes none of the code migration, Cognito configuration, email delivery, deployment,
+> AWS/production access, database mutation, or learner communication described in older sections below.
 
 ## 1. Purpose
 
@@ -172,3 +183,4 @@ The following work is required to actually migrate auth from Supabase to Cognito
 | v1.0 | 2026-11-12 | Initial explainer. Cognito mental model (user pool / app client / identity pool); auth flow; email verification via SES (priority), phone via SNS or email; the migration reality (passwords cannot be ported, JWT validation changes); Path A (interim SES SMTP, then Cognito) vs Path B (straight to Cognito); sequencing SES → Supabase-SMTP-to-SES → Cognito → SNS OTP; open questions. | AG via session |
 | v1.1 | 2026-11-13 | Status: console setup complete. Added Cognito setup details (pool ID, app client, SES integration, email templates). Added pending code migration checklist (8 tasks, PARKED). Path B confirmed. Refresh token 5 days. Email-only verification. | AG via session |
 | v1.2 | 2026-11-13 | **Un-parked.** N-576 (RDS cutover) recorded DONE today on Founder statement, so the §9 park condition is met; the 8 tasks become Phase 2 workstream D (tracker rows N-604–N-611; [[Academy-Phase2-Execution-Plan-v1.0]]). Frontmatter status normalised to the canonical `living` with the former prose value preserved in `status_note` (VMA §8.1 vocabulary). | AG via session |
+| v1.3 | 2026-11-13 | Reclassified this document as Cognito design context, not a current cutover runbook. Added active invite/password-reset-only, no-dual-auth, no-bulk-reset/invitation and complete Supabase/Resend-removal constraints; pointed acceptance decisions to the Production-Live Delivery Tracker. | Arena |

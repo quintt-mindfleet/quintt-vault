@@ -1,9 +1,9 @@
 ---
 title: "AWS Activate Credit — Documentation and Supabase Migration Benefits Analysis"
 type: adr
-status: living
-version: v1.2
-last_updated: 2026-11-12
+status: superseded-for-current-delivery
+version: v1.3
+last_updated: 2026-11-13
 tags: [aws, activate, credit, supabase, migration, infrastructure, cost]
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -16,6 +16,25 @@ related:
 ---
 
 # AWS Activate Credit — Documentation and Supabase Migration Benefits Analysis
+
+> **Current-state pointer — 13 Nov 2026.** This analysis retains its credit, service-option and
+> historical migration rationale. It is not the current production-cutover runbook or release authority.
+> The active authority is `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]`.
+>
+> Platform PR #33 (including PR #34) is merged to `academy-platform/main` at
+> `d15dcba2ff3bd477d099fea540ca5d2566600245`, completing a canonical schema-1 execution/safety
+> contract in **source control only**. It does not prove or authorise deployment, migration/bootstrap
+> execution, Local Mac execution, AWS/production/database/secrets access, or data mutation. Infra PR #7
+> remains blocked until it consumes this schema-1 contract and real Platform artifacts, then completes
+> independent review.
+>
+> **Active cutover policy superseding older execution language below.** The AWS MVP must remove every
+> active Supabase/Resend runtime, package, endpoint, configuration, CI, deploy, credential and
+> environment trace; Razorpay is the sole external production exception. Cognito is invite/password-reset
+> only, with no dual-auth route. Certificates regenerate on demand to private S3, not by bulk Supabase
+> Storage copy. No deployment or production operation is implied by this document or by the Platform
+> source merge. Full production-live remains a later G1–G7, Founder-browser, named-pilot,
+> observation/rollback and Founder-rollout decision.
 
 ## 1. Credit Details
 
@@ -350,6 +369,7 @@ The credit directly accelerates 18 of the 87 tasks in the Enterprise Production 
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
-| v1.0 | 2026-11-07 | Initial document. Credit details (ID 10070096768, $1,000, exp 2028-12-01). 200+ applicable services mapped to platform needs. Supabase migration benefits analysis with 5-phase approach. 18 of 87 enterprise readiness tasks have infrastructure covered by credit. Benefits analysis: single-cloud commitment, enterprise procurement readiness, full infrastructure control, enterprise readiness acceleration, AI cost optimization, DR capabilities, compliance alignment. | Anand Ganesan (Founder & MD) |
-| v1.1 | 2026-11-07 | Local clone first (§8): **corrected 2026-11-11 per technical review (B1–B6).** Data-only `pg_dump` from cloud Supabase (public + auth.users/identities) → local stack (Docker, 54422); no DDL, no `--clean`, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result (pre-onboarding trap vs head-restore). `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). Idempotency fix applied to `225141` (BUILD-PLATFORM-028). Cloud stays live until the AWS migration; FDE content seeds into local PG (not Supabase) and migrates to RDS in one cutover. RDS sizing/costing locked (§8.3): one instance hosts multiple databases; ~$14–20/month; website DB stays on Supabase free tier while funneling-only. CLI pinned at v2.107.0 through the local migration. Runbook script: `Build-Packets/run-local-clone-migration.sh`. | AG via session decision |
+| v1.3 | 2026-11-13 | Reclassified this as historical decision support and pointed current cutover/release decisions to the Production-Live Delivery Tracker. Recorded the Platform schema-1 source-contract merge at `d15dcba2ff3bd477d099fea540ca5d2566600245` as source-only and restated the active AWS-only cutover constraints. | Arena |
 | v1.2 | 2026-11-12 | **Auth, email and verification committed to AWS.** Auth → **Amazon Cognito** (Supabase Auth decommissioned); transactional email → **Amazon SES** (Resend decommissioned); OTP phone verification → **Amazon SNS** on the onboarding screen (mobile number verified before account creation). All identity, email and verification stay in AWS; Supabase and Resend fully decommissioned in the RDS cutover. Phase 3 (auth) is no longer deferred. | Anand Ganesan (Founder & MD) |
+| v1.1 | 2026-11-07 | Local clone first (§8): **corrected 2026-11-11 per technical review (B1–B6).** Data-only `pg_dump` from cloud Supabase (public + auth.users/identities) → local stack (Docker, 54422); no DDL, no `--clean`, no `--no-privileges` on restore; migration chain stays authoritative for schema. Gate on prod head, branch on result (pre-onboarding trap vs head-restore). `supabase db reset --version` for schema pinning, `--no-seed` for auth collision avoidance, `supabase migration up` for delta (not `psql -f`). Idempotency fix applied to `225141` (BUILD-PLATFORM-028). Cloud stays live until the AWS migration; FDE content seeds into local PG (not Supabase) and migrates to RDS in one cutover. RDS sizing/costing locked (§8.3): one instance hosts multiple databases; ~$14–20/month; website DB stays on Supabase free tier while funneling-only. CLI pinned at v2.107.0 through the local migration. Runbook script: `Build-Packets/run-local-clone-migration.sh`. | AG via session decision |
+| v1.0 | 2026-11-07 | Initial document. Credit details (ID 10070096768, $1,000, exp 2028-12-01). 200+ applicable services mapped to platform needs. Supabase migration benefits analysis with 5-phase approach. 18 of 87 enterprise readiness tasks have infrastructure covered by credit. Benefits analysis: single-cloud commitment, enterprise procurement readiness, full infrastructure control, enterprise readiness acceleration, AI cost optimization, DR capabilities, compliance alignment. | Anand Ganesan (Founder & MD) |

@@ -1,9 +1,9 @@
 ---
 title: "Academy Delivery Roadmap — Q4 2026: go live on AWS, then make AI Governance worth watching"
 type: plan
-status: living
-version: v1.18
-last_updated: 2026-11-12
+status: superseded-for-current-delivery
+version: v1.19
+last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 vault_path: "Quintuple-KB/02_Functions/03_Engineering-and-Technology/Programme/Academy-Delivery-Roadmap-2026-Q4-v1.0.md"
@@ -25,7 +25,22 @@ persona_routing:
 
 # Academy Delivery Roadmap — Q4 2026
 
-> **Written 30 Oct 2026.** This is the plan of record for the next four weeks. It supersedes the hosting assumptions in `Distributor-OS-Pilot-Ready-Plan-v0.1` and `MindFleet-Academy-Platform-Technical-Status-v1.0`, both of which name Fly.io.
+> **Current-state pointer — 13 Nov 2026.** This dated four-week roadmap is retained for its original
+> planning rationale and historical sequencing. It is **not** the current delivery or release authority.
+> Use `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]` for the active distinction
+> between source completion, AWS-only MVP-cutover readiness, and full production-live approval.
+>
+> Platform PR #33 (including stacked PR #34) has merged to `academy-platform/main` at
+> `d15dcba2ff3bd477d099fea540ca5d2566600245`, completing the canonical schema-1 Platform
+> execution/safety contract in source control only. It did not deploy, execute a migration/bootstrap,
+> grant AWS/production/database/secrets access, mutate data, or authorize MVP launch. Infra PR #7 is
+> blocked until it consumes that schema-1 contract and real Platform artifacts, then is independently
+> reviewed. The AWS-only MVP remains pending its removal proof for active Supabase/Resend traces,
+> AWS-path integration and controlled operational acceptance; full production-live additionally requires
+> all G1–G7, Founder browser acceptance, a named pilot, observation/rollback evidence, and a separate
+> broader-rollout decision. Frontend redesign and non-gate Analytics work remain frozen until MVP launch.
+>
+> **Written 30 Oct 2026.** At the time of writing, this was the four-week plan of record. It superseded the hosting assumptions in `Distributor-OS-Pilot-Ready-Plan-v0.1` and `MindFleet-Academy-Platform-Technical-Status-v1.0`, both of which named Fly.io.
 
 ## Where the platform actually is
 
@@ -192,6 +207,7 @@ Underneath: two tracks that no longer block each other, a deploy that takes 90 s
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.19 | 2026-11-13 | Reclassified this dated roadmap as a historical/reference plan and added the current Delivery Tracker pointer. Recorded the Platform schema-1 source-contract merge at `d15dcba2ff3bd477d099fea540ca5d2566600245` as source-only, with no implied execution or launch approval. | Arena |
 | v1.18 | 2026-11-12 | **Auth plan clarified; SMS deprioritized.** Founder ruling: SES (email verification) is the priority; SNS SMS/OTP is not. New [[Academy-Auth-Migration-Plan-Cognito-v1.0]] explains Cognito and lays out Path A (interim Supabase Auth SMTP → SES, decommission Resend) vs Path B (straight to Cognito). New tracker rows N-588 (Supabase Auth SMTP → SES) and N-589 (Cognito auth migration); N-586 → NOT PRIORITY; N-587 notes SES priority. PMO tracker → v1.188. |
 | v1.17 | 2026-11-12 | **SES + SNS setup moved ahead of the RDS cutover.** Founder ruling: SES + SNS land **before** N-576 so email and OTP are available when Supabase Auth and Resend are decommissioned in the same event. Packet [[BUILD-AWS-014-ses-sns-setup-v1.0]] (founder-executed): SES production access + domain/Easy-DKIM verification at Wix DNS + scoped IAM; SNS OTP topic + India sender ID/TRAI DLT (longest pole) + OTP Lambda/DynamoDB + `/v1/otp/*`. PMO tracker → v1.187. |
 | v1.16 | 2026-11-12 | **Auth, email and verification committed to AWS — Supabase and Resend fully decommissioned.** Founder ruling: auth → Amazon Cognito (N-584), transactional email → Amazon SES (N-585), OTP phone verification → Amazon SNS on the onboarding screen (N-586). All identity, email and verification stay in AWS. New `Academy-Frontend-Completion-Plan-v1.0` created as the frontend scope note (FDE code-run first, branding from the renaming plan, deferred redesign, start gate). PMO tracker → v1.186; Migration ADR → v1.2. New `Website-Team-Relay-and-Handover-Note-v1.0` records all website-related requirements; final handover deferred until the frontend designs complete. |

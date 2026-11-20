@@ -2,8 +2,8 @@
 title: "MindFleet Academy — Engineering Index"
 type: product-index
 status: living
-version: v1.0
-last_updated: 2026-11-07
+version: v1.2
+last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -32,8 +32,9 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 | Document | Purpose |
 |----------|---------|
-| [[MindFleet-Academy-Platform-Technical-Status-v1.0]] | Current technical status of the platform |
-| [[academy-platform-completion-tracker]] | Completion tracker (N-XXX numbered items) |
+| [[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]] | **Authoritative current launch-readiness tracker** — distinguishes source milestones, AWS-only MVP cutover, and full production-live rollout. |
+| [[MindFleet-Academy-Platform-Technical-Status-v1.0]] | Concise current technical-status summary; defer all release/readiness decisions to the Production-Live Delivery Tracker. |
+| [[academy-platform-completion-tracker]] | N-XXX task register and historical execution detail; not the final production-live release authority. |
 | [[academy-platform-engineering-handoff]] | Engineering handoff document |
 | [[academy-institutional-model-v1]] | Institutional model (college partnership) |
 | [[Platform-Completion-Definition-2026-11-03-v1.0]] | Definition of done for the platform |
@@ -141,5 +142,6 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
-| v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/03_MindFleet-Academy-Platform/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |
+| v1.2 | 2026-11-13 | Added the Production-Live Delivery Tracker as the first status entry and clarified that it is the source of truth for source-only, MVP-cutover and full-rollout decisions. Reclassified the N-XXX task register as execution detail rather than final release authority. | Arena |
 | v1.1 | 2026-11-07 | Added ADR-P007 (TTS model), P008 (Scheduled Premium Mentor v1.1), P009 (GPU Sizing v1.1), P010 (Lesson Voiceover). Added marketing content link. | masterpod (Strategy & Capital) |
+| v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/03_MindFleet-Academy-Platform/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |

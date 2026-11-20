@@ -2,7 +2,7 @@
 title: "Quintuple Academy Production-Live Delivery Tracker"
 type: production-delivery-tracker
 status: active-delivery-baseline
-version: v3.30
+version: v3.31
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -63,7 +63,34 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
 | RDS ledger | `supabase_migrations.schema_migrations` is a historical ledger namespace inside RDS. Its current head is `20261116000000 harden_fde_activity_evidence`; FDE, payments, voiceovers, access policy, and analytics-foundation versions are present. | The ledger name is not evidence of a live Supabase database dependency. Do not replace/replay it as a prerequisite to feature delivery. |
 | Auth | Supabase Auth remains the active live identity service. | Cognito is a required controlled cutover, not evidence that the current learner platform is unusable. |
 
-### 1.1 Live schema facts that constrain work
+### 1.1 Launch-readiness decision snapshot — 2026-11-13
+
+> **Decision use.** This is the current authority for distinguishing a source milestone, controlled
+> AWS-only MVP-cutover readiness, and full production-live approval. It supersedes conflicting
+> readiness language in older plans and status summaries; those documents retain their historical
+> design or sequencing value only.
+
+| Lens | Current state | What it means / does not mean |
+|---|---|---|
+| Verified live baseline | **Exists.** The EC2/Aurora learner product remains the protected production baseline described above. | It is neither evidence that the AWS-only replacement is complete nor permission to alter it without a named, approved release path. |
+| Platform execution/safety contract | **Completed in source control only.** Platform PR #33, including the stacked PR #34 safety amendment, merged to `academy-platform/main` at `d15dcba2ff3bd477d099fea540ca5d2566600245`; the reported combined-head PostgreSQL-17, contract, build-and-test checks passed. | This establishes the Platform-owned canonical **schema-1** execution/safety contract. It is not an AWS deployment, migration run, bootstrap run, production-access result, database mutation, or runtime acceptance result. |
+| AWS-only MVP cutover | **Not launch-ready.** A controlled MVP is the smallest AWS-only release that preserves paid-user payment/enrolment/progress/identity/certificates, RDS tenant isolation and transaction-local authenticated RLS, while exposing only the approved restricted HTTPS/Cognito QA paths. | It is not reached by a source merge. It remains blocked by the corrected Infra execution runner, estate-wide removal proof for active Supabase/Resend runtime/configuration/CI/secrets, AWS-path API/frontend integration, controlled Cognito and SES acceptance, private-S3 certificate/asset authorization, FDE controls, release provenance, observability/backups/restore/rollback, and restricted-QA evidence. Razorpay is the sole intended external production exception. |
+| Full production-live rollout | **Not ready.** It is a later Founder decision after the MVP-cutover controls and every active G1–G7 boundary are accepted. | In addition to MVP readiness it requires integrated runtime proof, Founder browser acceptance, a named small learner pilot, monitored observation with a usable rollback path, and a separate Founder decision before wider learner rollout. |
+
+**Immediate source blocker and next bounded handoff.** Infra PR #7 must not be merged in its
+schema-2/`entries[]` form. It must be corrected to consume the merged Platform schema-1 contract and
+real Platform artifacts, then independently reviewed. That is source-only follow-on work. It does not
+authorize coordinated merging, deployment, cutover, migration/bootstrap execution, Local Mac execution,
+AWS or production access, database target access, or secret access.
+
+**Scope guards.** Cognito is invite/password-reset only; there is no dual-auth cutover. Certificates
+regenerate on demand to private S3; there is no bulk Supabase Storage copy. FDE remains AWS-hosted,
+browser-local Pyodide and separate TypeScript Workers only: no server code execution/grading. FDE
+activity writes are fail-closed except for the dedicated Cognito learner, QA tenant, and exact mapped
+activities. Optional frontend redesign and non-gate Analytics/Insights/Skills/certificate-summary/streak/
+recommendation work remain frozen until the AWS MVP launch; required G1 repair work is not expansion work.
+
+### 1.2 Live schema facts that constrain work
 
 - Version `20261106120000` (analytics foundation) is present in live RDS.
 - Version `20261113160000` (`fde_learner_content_pack`) is present in live RDS.
@@ -76,7 +103,7 @@ tags: [quintuple-academy, production-live, delivery-tracker, rds, ec2, cognito, 
   that baseline before merge. This was a source-control correction only: no EC2 deployment, RDS
   migration, or live-service change occurred.
 
-### 1.2 Approved API and Platform As-Is development baseline
+### 1.3 Approved API and Platform As-Is development baseline
 
 The Founder-approved, read-only source audits dated **2026-11-18** are consolidated in
 `[[Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18]]`, with the underlying API and
@@ -95,7 +122,7 @@ verified evidence, protected behaviour, expected contract and tenant/role bounda
 release/rollback implication. Local Mac terminals remain the only approved production/AWS/deployment
 operator; Arena 2 remains the one-repository-per-instance source-development plane.
 
-### 1.2.1 API and Platform contract-lock — Path A attempted safely, no capture evidence
+### 1.3.1 API and Platform contract-lock — Path A attempted safely, no capture evidence
 
 The complete Admin evidence/design/approval/implementation/readiness chain is retained in:
 
@@ -279,7 +306,7 @@ commands when an approved operation specifically requires it; no Local Mac execu
 production operation is currently authorised. The Platform-hotfix operations gate is at the authorised
 source-only design of a potential fresh non-retry Local Mac diagnostic.
 
-## 1.3 Infrastructure and non-secret connectivity register
+## 1.4 Infrastructure and non-secret connectivity register
 
 This is the single operational map for required production connections. It records only purpose,
 endpoint class, authentication model, owner, verification state, and rollback relationship. **Never
@@ -296,7 +323,7 @@ approved AWS secret/configuration service and deployment controls.
 | Tutor service | Authenticated Tutor boundary; may use RDS and the approved Mantle/embedding route, but no browser direct database/storage path. | **Verified live container**, source SHA not yet attested. A separate live Ollama embedding container is now verified, but the Tutor-to-Ollama/Mantle call path, model inventory, vector/index storage, corpus ingestion, and persistence remain unverified. | `academy-tutor` + `academy-infra`: map image-to-source, service route, IAM path, citations/fail-closed behavior, and recovery path. |
 | Frontend service | Public learner/admin web UI. Browser calls only approved API/Tutor routes; it never connects directly to RDS, private S3, secrets, or privileged AWS services. | **Verified live container**, source SHA not yet mapped. Frontend redesign is deferred until backend readiness acceptance. | `academy-frontend`: later single frontend programme; `academy-infra`: public TLS/gateway and release routing. |
 | Aurora PostgreSQL / RDS | Authoritative product database. API/Tutor connect using approved TLS and tenant/role controls. | **Verified live:** Aurora PostgreSQL 17.9, database `academy_production`, historical ledger head `20261116000000`; observed Aurora instance is private, encrypted, has 7-day backup retention and 60-second monitoring. The current cluster/instance posture reports single-AZ, no deletion protection, and no IAM database authentication. | `academy-infra` owns network/access/backup/PITR/rollback posture; application repositories own only tested query contracts. No empty-schema reconstruction or historical replay. |
-| Cognito | Target identity provider and issuer/JWKS validation boundary for controlled cutover. | **Required, not yet production-accepted.** Supabase Auth remains the active live identity service during controlled migration. | `academy-api`, `academy-frontend`, and `academy-infra`: dual-issuer regression tests, identity links, user-pool/app-client/domain configuration, rollback-token acceptance, and cutover evidence. |
+| Cognito | Target identity provider and issuer/JWKS validation boundary for controlled cutover. | **Required, not yet production-accepted.** Supabase Auth remains the active live identity service until the single-Cognito cutover is accepted. | `academy-api`, `academy-frontend`, and `academy-infra`: canonical identity binding, single-issuer Cognito regression tests, user-pool/app-client/domain configuration, versioned release rollback evidence, and controlled cutover evidence. No dual-auth/token-acceptance path. |
 | SES | Branded transactional email delivery boundary. | **Required, delivery acceptance not yet recorded.** | `academy-infra` owns verified sender/domain, DKIM/SPF/DMARC, IAM/send policy, bounce/complaint path, and observability; API owns idempotent send contracts and no secret logging. |
 | S3 | Private objects for avatars, generated certificate artifacts, and progressive Voice Tutor assets. | **Target boundary; not accepted as a live general asset-delivery stream.** | `academy-infra` owns private bucket policy, encryption, versioning, lifecycle, IAM/KMS and audit; API owns authorization and short-lived approved delivery only. Browser never receives bucket credentials or unrestricted object paths. |
 | Mantle / embedding path | Tutor text/embedding/citation capability. The compute/provider, vector/index storage, ingestion worker, and IAM route must be explicit before release. | **Partially verified:** a Compose embedding service runs `ollama/ollama:0.5.7` on EC2. The exact Tutor-to-Ollama/Mantle route, embedding model and model lifecycle, vector/index storage, corpus ingestion, worker/queue and persistence are unresolved. | `academy-tutor` + `academy-infra`: T1–T5 evidence, service/IAM path, data-store ownership, bounded ingestion, citations, refusal and fail-closed verification. |
@@ -315,7 +342,7 @@ approved AWS secret/configuration service and deployment controls.
 | Browser / Frontend | API public endpoint | Authenticated product requests. | Bearer/session only; frontend uses governed API contracts and no embedded secrets. | Contract/browser tests; CORS/rate-limit evidence. |
 | API | RDS | Tenant-scoped product reads/writes. | Strict TLS; least-privilege runtime access; transaction tenant context; no direct manual production query from application flow. | API integration/release smoke; access/rollback evidence. |
 | Tutor | RDS | Approved Tutor state/corpus reads and writes only. | Strict TLS and approved role policy; no obsolete DB route or no-verify TLS. | T1/T2 evidence and Tutor release smoke. |
-| API / Tutor | Cognito | Controlled token issuer/JWKS validation during cutover. | Verified issuer/audience; identity-link rules; no token logging. | A1/F1 cutover evidence and rollback-token test. |
+| API / Tutor | Cognito | Controlled single-issuer token/JWKS validation at cutover. | Verified issuer/audience; canonical identity binding; no token logging and no dual-auth acceptance. | A1/F1 cutover evidence and versioned release rollback exercise. |
 | API | SES | Transactional email only. | IAM/workload identity; verified sender; no static credentials or recipient leakage in logs. | Send, bounce/complaint, idempotency and support-path evidence. |
 | API | Private S3 / approved edge | Authorized avatar, certificate, and Voice Tutor delivery. | IAM plus learner/tenant/entitlement check; short-lived approved delivery only; no direct browser bucket access. | A6, I5 and V1–V6 acceptance. |
 | Tutor | Mantle / embedding and vector path | Bounded text, retrieval, citation and approved corpus work. | IAM/workload identity; approved data boundary; no learner-code execution. | T1–T5 acceptance. |
@@ -425,7 +452,7 @@ No resource, deployment, DNS, security group, IAM policy, or application configu
 | Aurora PostgreSQL | Cluster `academy-prod` / ARN `arn:aws:rds:ap-south-1:486208158119:cluster:academy-prod` / resource ID `cluster-A5UP73DQP7FESMDENDDK6EB7R4`; writer `academy-prod-instance-1` / ARN `arn:aws:rds:ap-south-1:486208158119:db:academy-prod-instance-1` / resource ID `db-EAZI4F5IYHRQELB5PY7KEN3O3M`; engine `aurora-postgresql` 17.9, provisioned, port 5432. Writer endpoint `academy-prod.cluster-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com`; reader endpoint `academy-prod.cluster-ro-cv0uuouw4aqm.ap-south-1.rds.amazonaws.com`; instance endpoint `academy-prod-instance-1.cv0uuouw4aqm.ap-south-1.rds.amazonaws.com`; hosted zone `Z2VFMSZA74J7XZ`. VPC SG `sg-0226d0313ce945f4c`; DB subnet group `default` / ARN `arn:aws:rds:ap-south-1:486208158119:subgrp:default` across all three listed subnets. KMS key `arn:aws:kms:ap-south-1:486208158119:key/fe544e13-4196-4df1-a592-f9910202fdb7` (`alias/aws/rds`). | **Academy active.** `Project=Quintuple Academy` and `Environment=Production` tags, verified live database use, and network linkage establish purpose. Private, encrypted, writer-only topology; backups 7 days; enhanced monitoring 60 seconds / role `arn:aws:iam::486208158119:role/rds-monitoring-role`; Performance Insights enabled (465-day retention); no public access, IAM DB auth, deletion protection, HTTP endpoint, or local write forwarding. | API/Tutor only through the approved private TLS route; `academy-infra` owns backup/PITR, SG, monitoring, restore and rollback posture. Validate restore exercise, delete-protection decision, endpoint use (writer vs reader), and least-privilege runtime database role without recording credentials. |
 | S3 — Academy assets | `quintt-academy-avatars-prod-486208158119-ap-south-1-an` / `arn:aws:s3:::quintt-academy-avatars-prod-486208158119-ap-south-1-an`; `quintt-academy-certificates-prod-486208158119-ap-south-1-an` / `arn:aws:s3:::quintt-academy-certificates-prod-486208158119-ap-south-1-an`; `quintt-academy-voiceovers` / `arn:aws:s3:::quintt-academy-voiceovers`. All report block-public-access protections and bucket-owner-enforced ownership controls. Avatar and voiceovers default to AES256; certificates default to SSE-KMS with `arn:aws:kms:ap-south-1:486208158119:alias/aws/s3`. Avatar and certificates versioning are enabled; voiceovers versioning output is empty (do not infer state). Archive inventory returned policy/lifecycle/replication as `NOT_AVAILABLE_OR_ACCESS_DENIED`; logging output was empty. | **Academy active** by exact purpose names. Existence does not yet prove application wiring or authorized delivery use. | `academy-infra` owns policy, lifecycle, restore, KMS and audit; API owns authorization/short-lived delivery. Obtain read-only policy/lifecycle/replication and application-reference evidence before relying on any bucket in a release. |
 | S3 — website transfer | `quintt-website-transfer-10nov2026` / `arn:aws:s3:::quintt-website-transfer-10nov2026`; AES256 default encryption; block-public-access and bucket-owner-enforced ownership controls; versioning output empty; policy/lifecycle/replication unavailable in archive; logging output empty. | **Another product / retire candidate pending owner confirmation.** Name indicates website-transfer work, not an Academy runtime link. | Determine purpose, retention, legal/rollback need, and product owner before deletion or policy change. |
-| Cognito / custom messaging | User pool `User pool - qbsbuz`, ID `ap-south-1_EnA8V10rK`, ARN `arn:aws:cognito-idp:ap-south-1:486208158119:userpool/ap-south-1_EnA8V10rK`; issuer/JWKS base is `https://cognito-idp.ap-south-1.amazonaws.com/ap-south-1_EnA8V10rK`; deletion protection active; email is required and auto-verified; email sign-in; groups file empty. App client `academy-web`, ID `2ij10slqa3pmmbuaqds375ste6`, OAuth authorization-code flow, callback/logout `https://learn.quintt.co.in`, scopes `openid`, `email`, `phone`, Cognito provider, token revocation enabled. Custom-message Lambda `academy-cognito-custom-message-v1` / ARN `arn:aws:lambda:ap-south-1:486208158119:function:academy-cognito-custom-message-v1`, Node.js 22.x, handler `index.handler`, 128 MiB/10 sec, non-VPC, role `arn:aws:iam::486208158119:role/academy-cognito-custom-message-v1-role`; log group `/aws/lambda/academy-cognito-custom-message-v1` / ARN `arn:aws:logs:ap-south-1:486208158119:log-group:/aws/lambda/academy-cognito-custom-message-v1` (no retention value reported). | **Academy retained / cutover candidate; not active live identity.** It is configured for Academy, but Supabase Auth remains active production identity until A1/F1 controlled cutover acceptance. No Cognito hosted UI domain or resource-server evidence was present in this archive. | `academy-api`, `academy-frontend`, `academy-infra` own dual-issuer, identity-link, audience/JWKS validation, client-secret boundary, browser canary and rollback-token acceptance. Do not infer a domain or record a client secret. Set Lambda/log retention, message-content/privacy and operational ownership only through approved review. |
+| Cognito / custom messaging | User pool `User pool - qbsbuz`, ID `ap-south-1_EnA8V10rK`, ARN `arn:aws:cognito-idp:ap-south-1:486208158119:userpool/ap-south-1_EnA8V10rK`; issuer/JWKS base is `https://cognito-idp.ap-south-1.amazonaws.com/ap-south-1_EnA8V10rK`; deletion protection active; email is required and auto-verified; email sign-in; groups file empty. App client `academy-web`, ID `2ij10slqa3pmmbuaqds375ste6`, OAuth authorization-code flow, callback/logout `https://learn.quintt.co.in`, scopes `openid`, `email`, `phone`, Cognito provider, token revocation enabled. Custom-message Lambda `academy-cognito-custom-message-v1` / ARN `arn:aws:lambda:ap-south-1:486208158119:function:academy-cognito-custom-message-v1`, Node.js 22.x, handler `index.handler`, 128 MiB/10 sec, non-VPC, role `arn:aws:iam::486208158119:role/academy-cognito-custom-message-v1-role`; log group `/aws/lambda/academy-cognito-custom-message-v1` / ARN `arn:aws:logs:ap-south-1:486208158119:log-group:/aws/lambda/academy-cognito-custom-message-v1` (no retention value reported). | **Academy retained / cutover candidate; not active live identity.** It is configured for Academy, but Supabase Auth remains active production identity until A1/F1 controlled cutover acceptance. No Cognito hosted UI domain or resource-server evidence was present in this archive. | `academy-api`, `academy-frontend`, `academy-infra` own canonical identity binding, single-issuer audience/JWKS validation, client-secret boundary, browser canary and versioned release rollback evidence. No dual-auth/token-acceptance path. Do not infer a domain or record a client secret. Set Lambda/log retention, message-content/privacy and operational ownership only through approved review. |
 | SES transactional sending | SES production access/sending enabled; transactional mail; region `ap-south-1`; account status `HEALTHY`; identities `quintt.co.in` (domain) and `admin@quintt.co.in` (address), both verified and sending-enabled. Domain DKIM successful/signing enabled; configuration set `my-first-configuration-set`; feedback forwarding enabled. Custom MAIL FROM `mail.quintt.co.in` is configured but reports `FAILED`, with default-value fallback on MX failure. Account suppression covers bounce and complaint; VDM engagement metrics and optimized shared delivery enabled. | **Academy retained / delivery candidate.** Academy branding and learner URL provide intended purpose, but current live API send path, event destinations and operational handling remain unverified. The failed MAIL FROM state is a material delivery prerequisite. | `academy-infra` owns sender/DNS/DKIM/DMARC, configuration-set event destinations, bounce/complaint runbook and support owner; API owns idempotent sending and recipient-data-safe logs. Reconcile `mail.quintt.co.in` with Wix records and correct only through an approved DNS/SES rollback plan. |
 | IAM workload identities | `academy-prod` has instance profile `academy-tutor` / ID `AIPAXCNCDXGTUJFEPFHSE` / ARN `arn:aws:iam::486208158119:instance-profile/academy-tutor`, using role `academy-tutor` / ID `AROAXCNCDXGTRH2GYR3XC` / ARN `arn:aws:iam::486208158119:role/academy-tutor`; managed policy `AcademyVoiceoversPresignRead` / `arn:aws:iam::486208158119:policy/AcademyVoiceoversPresignRead`; inline policy name `academy-tutor`. `website-prod` uses profile/role `website-ec2-ssm-role` / profile ID `AIPAXCNCDXGT7BLUMBUYJ` / role ID `AROAXCNCDXGTTUYTSNDIK`, with `AmazonSSMManagedInstanceCore`. | `academy-tutor` profile/role and named voiceover policy are **Academy active** (attached to verified Academy EC2), although policy documents were not extracted. The website SSM role is **another product / unclassified**. | `academy-infra` must review effective least privilege and inline/managed policy documents through an approved non-secret policy audit. Preserve no-static-credential boundary; do not infer permissions from names alone. |
 | KMS | Customer-resource links evidence `alias/aws/rds` target key `fe544e13-4196-4df1-a592-f9910202fdb7` for Aurora and `alias/aws/ebs` target key `0e7f83f3-dbd3-4a88-80d6-6d8cceafb259` for the website volume. AWS-managed aliases also include `alias/aws/s3`, `alias/aws/ssm`, and service aliases for DynamoDB, EFS, ES, Glue, Kinesis Video, Redshift and X-Ray. | RDS key is **Academy active** by Aurora linkage; website EBS key is **another product / unclassified**. Remaining aliases are service defaults, not application-ownership evidence. | Record key policy/rotation and actual workload use only from a permitted metadata audit; never extract key material or secret data. |
@@ -483,15 +510,15 @@ These remain required even where source exists. They are not archived or implied
 
 | ID | Deliverable | Acceptance evidence |
 |---|---|---|
-| A1 | Auth regression contract | Tests prove Supabase rollback-token acceptance, Cognito plus identity-link acceptance, unlinked Cognito denial, and disabled lazy provisioning. |
+| A1 | Auth regression contract | Tests prove single-issuer Cognito acceptance with canonical identity binding, unlinked Cognito denial, disabled lazy provisioning, database-authoritative roles, transaction-local authenticated RLS, and a versioned release rollback exercise—not dual-auth/token acceptance. |
 | A2 | FDE lesson/activity API contract | API returns FDE runtime/activity metadata, accepts only explicit bounded artefact submissions, and never executes learner code. |
 | A3 | Governed analytics API | Admin-gated, tenant-safe analytics endpoints consume Platform read models; responses contain no raw credentials, answer keys, or cross-tenant data. |
 | A4 | Commerce proof | Controlled test order plus authoritative persisted-state readback prove the FDE enrollment/payment transition before legacy FDE enrollment/payment work is marked complete. |
 | A5 | Operational boundary | Health, metrics, gateway scope, Tutor routing, error handling, and rollback contracts are documented and tested. |
 | A6 | Voice Tutor delivery API | Tenant/entitlement-aware API returns a versioned lesson/block availability manifest. Only `READY` assets receive a short-lived authorized delivery path; unavailable assets return status only and never expose S3 keys, credentials, or unrestricted paths. |
 
-The deployed strict-TLS/dual-issuer API baseline must not be weakened. Cognito source presence is not
-Cognito cutover acceptance.
+The deployed strict-TLS API boundary must not be weakened. Cognito source presence is not Cognito
+cutover acceptance, and no dual-auth/token-acceptance path is permitted.
 
 ## 5. Gate 3 — Tutor and FDE corpus
 
@@ -565,13 +592,13 @@ text-first and explicitly unavailable.
 | V5 | **NOT STARTED** | Frontend always displays Voice Tutor. It renders accessible text-first segment playback for `READY` assets; otherwise a clear unavailable state and, only if separately validated, a learner-initiated non-substitute common cue. |
 | V6 | **NOT STARTED** | Founder and pilot evidence proves the declared cohort plays only validated authorized assets; unavailable segments remain text-first with correct language/segment binding and no direct S3 exposure. Later assets may become visible without a frontend release only after their own validation. |
 
-## 11. Frozen and non-active work
+## 11. Frozen, superseded and source-only work
 
 | Item | State | Rule |
 |---|---|---|
 | Empty-schema AWS/RDS reconstruction | Frozen | Do not use API CI failures from a synthetic database to redesign the already working live RDS schema. |
 | Experimental Platform target migrations `20261118000001`–`20261118000005` | Reverted from Platform `main` by PR #29; absent from live RDS ledger | Retained only in Git history/branches. Do not deploy, apply, or treat as a replacement for the live RDS schema. |
-| Platform-owned migration runner and manifest | Reverted from Platform `main`; source history retained | Do not connect it to production RDS or use it to replay historical migrations without an explicit replacement decision. |
+| Platform-owned execution/safety contract | **Source foundation merged** to Platform `main` at `d15dcba2ff3bd477d099fea540ca5d2566600245` (PR #33 with PR #34 safety amendment); canonical schema-1 contract. | Source-only completion. Do not connect it to production RDS, run bootstrap/migrations, or replay historical migrations. Correct Infra PR #7 to consume this contract before any separately authorised execution consideration. |
 | API P3 runner-bootstrap branch/PR #21 | Closed; not API `main` | Quarantined in retained branch/history. Do not merge or deploy its synthetic-schema CI path. |
 | API certificate object-store PR #23 | Closed; not API `main` | Quarantined in retained branch/history. Reimplement S3 only through the active live S3 delivery stream. |
 
@@ -632,3 +659,9 @@ The previous 681-line tracker remains intact at:
 
 It retains historic P1–P5 narratives, old execution sequence, source/CI receipts, and detailed proof.
 It is provenance only; this tracker is the active requirements and delivery authority.
+
+## 15. Revision record
+
+| Version | Date | Outcome-level update |
+|---|---|---|
+| v3.31 | 2026-11-13 | Recorded the completed Platform source-contract foundation at `d15dcba2ff3bd477d099fea540ca5d2566600245`, the required Infra schema-1 handoff, and the explicit separation between source completion, AWS-only MVP-cutover readiness, and full production-live rollout. Reconciled the current Cognito boundary to single-issuer invite/password-reset only, with no dual-auth/token acceptance. No deployment, production access, migration/bootstrap execution, database mutation, or secrets/AWS access is recorded or authorised by this update. |

@@ -2,7 +2,7 @@
 title: "Academy Phase 2 Execution Plan — backend hardening on RDS, FDE programme, TTS, Cognito auth"
 type: plan
 status: living
-version: v1.31
+version: v1.32
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -28,6 +28,27 @@ tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 
 # Academy Phase 2 Execution Plan
 
+> **Current-delivery authority update — 13 Nov 2026.** This is retained as the Phase 2 sequencing
+> plan, not as the launch-readiness authority. The active MVP-cutover and full-production-live decision
+> record is `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]`. Where this plan's retained
+> task narrative conflicts with that tracker, the tracker governs.
+>
+> **Source-contract milestone, not a release.** Platform PR #33 (including the stacked PR #34 safety
+> amendment) is now merged to `academy-platform/main` at
+> `d15dcba2ff3bd477d099fea540ca5d2566600245`. This is the canonical Platform schema-1
+> execution/safety contract and a source-only completion. It does not authorise or prove deployment,
+> migration/bootstrap execution, Local Mac execution, AWS/production/database/secrets access, or an MVP
+> launch. Infra PR #7 remains blocked until it consumes that schema-1 contract and real Platform
+> artifacts, then passes independent review.
+>
+> **Cutover constraints that supersede older path language below.** The AWS MVP must have no active
+> Supabase/Resend runtime, package, endpoint, configuration, CI, deploy, credential or environment
+> dependency at cutover; Razorpay is the sole external production exception. Cognito is
+> invite/password-reset only, not a dual-auth path. Certificates regenerate on demand to private S3;
+> there is no bulk Supabase Storage copy. Browser QA is restricted to HTTPS API/Cognito access, with the
+> separately constrained FDE activity-write exception. Frontend redesign and non-gate Analytics/Insights
+> expansion remain frozen until the MVP launch.
+>
 > **Written 13 Nov 2026 at Phase 2 entry.** Phase 0 (tutor + embeddings on AWS) is DONE and
 > evidenced; Phase 1 (RDS cutover) is recorded DONE on the Founder's statement today, with the
 > ledger post-check — **which has now landed ([[AUDIT-RDS-002-Results-2026-11-13-R2-v1.0]]):
@@ -90,14 +111,15 @@ Everything the Foundations (AI Governance) programme has, for FDE — the pack m
 
 ### D — Cognito auth migration (the parked 8 tasks, un-parked today)
 
-Executes [[Academy-Auth-Migration-Plan-Cognito-v1.0]] §9 one-to-one. **Path B is the ruling:**
-straight to Cognito, forced password reset for the ~45 existing users.
+This retained sequence is governed by the current tracker constraint: **straight to Cognito through
+controlled invite/password-reset only.** Existing learners are handled one at a time through the approved
+pilot/cutover evidence path; no bulk reset, self-service migration, or dual-auth route is permitted.
 
 | # | Row | Task |
 |---|---|---|
 | D1 | N-604 | Frontend SDK swap — `react-oidc-context` + `oidc-client-ts` replace Supabase Auth SDK |
 | D2 | N-605 | API JWT validation — Cognito JWKS + issuer replace Supabase JWKS/issuer (hard item) |
-| D3 | N-606 | Password migration — forced reset, with user comms before the flip (hard item) |
+| D3 | N-606 | Controlled learner-by-learner invitation/password-reset with user communication and named-pilot evidence before the flip (hard item); no bulk reset. |
 | D4 | N-607 | Attribute mapping — email/phone/`user_metadata` → Cognito, incl. the `tenant_id` claim the RLS layer reads (N-420) |
 | D5 | N-608 | Verification state migration — no verified learner regresses |
 | D6 | N-609 | Test sign-up — SES delivers the branded verification email |
@@ -217,6 +239,7 @@ N-590–N-616 is DONE with evidence in tracker §9.
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.32 | 2026-11-13 | Added an outcome-level current-delivery authority notice: Platform PR #33/PR #34 source contract merged at `d15dcba2ff3bd477d099fea540ca5d2566600245`; Infra PR #7 must be corrected to canonical schema-1. Explicitly separates that source result from AWS MVP readiness and any production operation, and points launch decisions to the active Production-Live Delivery Tracker. | Arena |
 | v1.31 | 2026-11-13 | **B1 CLOSED (RDS + local green, byte-verified ×2); B2 STARTED** — packet v1.0 + P0 probe out; banks measured at 240 items vs D23's 540 target. |
 | v1.30 | 2026-11-13 | **B1 vault-side COMPLETE.** 36/36 FDE learner-pack records emitted (all 36 labs read; activities authored per-lab; T1–T8 + T5b applied); verifier green (G1–G7, composition 50/6/44, 7,200 min); manifest v1.1 hash table is the apply-time assertion basis. Next: founder-local BUILD-B1 apply (P0->D5), B2 item bank is the next vault-side lane. | AG via session |
 | v1.29 | 2026-11-13 | **B OPENED — B1 running (N-593 IN PROGRESS).** Canon 36/36 measured; two-part execution (vault pack authored in-repo; founder-local migration apply). BUILD-B1 v1.0 + `_Learner-Pack-Manifest-v1.0` + exemplar record committed; production cadence F1→F5, then D2 emit. B2/B3 queue unchanged. | AG via session |
