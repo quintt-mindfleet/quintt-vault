@@ -2,9 +2,9 @@
 title: MindFleet Academy Platform — Technical Status
 type: vertical-kb
 status: living
-version: v1.0
+version: v1.1
 canon_version: v1.0
-last_updated: 2026-09-17
+last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -13,6 +13,7 @@ related:
   - "[[Academy-Platform-Master-KB-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Production-Release-and-Observability-Baseline-v1.0]]"
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[Engineering-and-Technology-Blueprint-v1.0]]"
 vault_path: 02_Functions/03_Engineering-and-Technology/MindFleet-Academy-Platform-Technical-Status-v1.0.md
 tags: [engineering, academy-platform, technical-status, function-summary]
@@ -22,33 +23,37 @@ tags: [engineering, academy-platform, technical-status, function-summary]
 
 ## Intent
 
-This is the Engineering function's own summary of the Academy Platform's technical
-state. Unlike Distributor OS and AgriFly, Academy Platform is a live commercial
-product with real enrolled students — this document reflects that directly rather
-than applying pre-launch framing.
+This is Engineering's short technical-status and navigation summary for the live
+Academy product. It is **not** the release authority: MVP-cutover and full
+production-live decisions are governed by
+[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]. The former Fly.io
+summary below was a point-in-time record and must not be used to infer the current
+runtime, launch status, or release authorization.
 
-## Build Status
+## Current delivery status — 2026-11-13
 
-**Live in production.** MindFleet Academy Platform serves paying, enrolled students
-at `https://learn.quintt.co.in`. The learner path — Dashboard → Module → Lesson,
-including full lesson-completion (S03) — has been validated in production.
+| Lens | Current status |
+|---|---|
+| Existing product baseline | The Academy remains a live product with paying/enrolled learners. The verified operational baseline is AWS EC2/Docker Compose with Aurora PostgreSQL/RDS; the tracker holds the governing runtime and release facts. |
+| Identity and service replacement | Supabase Auth remains the live identity baseline pending a controlled AWS-only Cognito cutover. The target has no active Supabase/Resend runtime, configuration, CI, deploy, credential, endpoint, package or environment dependency; Razorpay is the sole intended external production exception. |
+| Platform source foundation | Platform PR #33, including the stacked PR #34 safety amendment, merged to `academy-platform/main` at `d15dcba2ff3bd477d099fea540ca5d2566600245`. It establishes the canonical schema-1 execution/safety contract in source only. |
+| MVP readiness | **Not ready.** The outstanding gates include a corrected schema-1-consuming Infra runner, estate-wide Supabase/Resend removal proof, AWS-path API/frontend integration, Cognito/SES/private-S3 acceptance, controlled FDE delivery, release provenance, observability/backups/restore/rollback and restricted QA evidence. |
+| Full production-live readiness | **Not ready.** It additionally requires all G1–G7 acceptance boundaries: integrated runtime proof, Founder browser acceptance, named learner pilot, observation and rollback readiness, then a separate Founder broader-rollout decision. |
 
-Current deployment: frontend (`mindfleet-academy-frontend`) and API
-(`mindfleet-academy-api`) run on Fly.io. Supabase is the application database and
-migration authority. Auth includes Google OAuth, Forgot/Reset Password, and
-transactional email via Supabase Custom SMTP through Zoho ZeptoMail. The lesson
-player is metadata-driven, rendering curriculum-defined Hook/Block/Activity/Session-
-Closer sequences rather than a fixed structure.
+**Source-only boundary.** The Platform merge did **not** deploy anything, run a migration or
+bootstrap, grant AWS/production/database/secrets access, mutate data, or authorize a cutover. Infra
+PR #7 remains unmergeable until it is corrected from its incompatible schema-2/`entries[]` model to the
+merged Platform schema-1 contract and independently reviewed.
 
-**Known open incident:** `GET /v1/admin/students` returns HTTP 500
-([[INC-001-admin-students-500]]). This is isolated from the learner path — student
-enrollment, dashboard, and lesson delivery are unaffected. Remediation is in progress
-via controlled migration 0024 verification.
+**Operating constraints.** Cognito is invite/password-reset only; there is no dual-auth launch path.
+Certificates regenerate on demand to private S3 rather than through a bulk Supabase Storage copy. FDE is
+AWS-hosted browser-local Pyodide plus a separate TypeScript Worker, never server code execution or
+grading; its QA write exception is dedicated-learner, QA-tenant and exact-activity only. Optional
+frontend redesign and non-gate Analytics/Insights work remain frozen until the AWS MVP launch.
 
-Release governance follows exact-commit-SHA verification, coordinated frontend/API
-deploys where contracts change, canary smoke tests, and verified rollback targets
-([[Production-Release-and-Observability-Baseline-v1.0]]) — a `git push` is never
-treated as evidence of production deployment.
+Release governance still requires exact source/image provenance, changed-flow tests, an explicitly
+approved release target, health checks, a rollback target, and Founder approval. A source merge or
+`git push` is never production deployment evidence.
 
 ## Architecture
 
@@ -93,14 +98,14 @@ operating log and are updated far more frequently than this document.
 
 ## Cross-Reference Note
 
-This document is a point-in-time summary (2026-09-17). Given the pace of release
-activity in this vertical (multiple dated feature releases per week, e.g. AP-S7
-onboarding/support/entitlement work), Engineering should re-verify this document's
-Build Status section against the live corpus before citing it in any external or
-investor-facing context rather than assuming it stays current.
+This document is a concise point-in-time summary, refreshed on 2026-11-13. For any
+operational, external, investor-facing, release, MVP-cutover, or production-live
+statement, consult the active Production-Live Delivery Tracker first rather than
+extrapolating from this page or an older vertical document.
 
 ## CHANGELOG
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.1 | 2026-11-13 | Replaced the obsolete Fly/Supabase current-state summary with the active AWS baseline and a bounded outcome record for the Platform source-contract merge. Clearly separates source-only completion, MVP-cutover readiness, and full production-live readiness; makes the Production-Live Delivery Tracker authoritative. | Arena |
 | v1.0 | 2026-09-17 | Initial function-level technical status for Academy Platform. | ctopod (Engineering) |

@@ -1,15 +1,16 @@
 ---
 title: "Academy Frontend Completion Plan"
 type: plan
-status: draft
-version: v1.1
-last_updated: 2026-11-12
+status: superseded-for-current-delivery
+version: v1.2
+last_updated: 2026-11-13
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 access: full-read-all-team
 persona_routing: [ctopod, masterpod, pmopod, engineer]
 related:
   - "[[academy-platform-completion-tracker]]"
+  - "[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]"
   - "[[Academy-Programme-Catalogue-v1.0]]"
   - "[[Academy-Delivery-Roadmap-2026-Q4-v1.0]]"
   - "[[AWS-Activate-Credit-and-Supabase-Migration-v1.0]]"
@@ -19,6 +20,25 @@ tags: [academy, frontend, fde, branding, redesign, deferred, plan]
 ---
 
 # Academy Frontend Completion Plan
+
+> **Current-state pointer — 13 Nov 2026.** This document retains earlier frontend scope and sequencing;
+> it is not a current implementation or release authority. The governing AWS-only MVP and
+> production-live acceptance record is `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]`.
+> Frontend redesign and non-gate Analytics/Insights/Skills/certificate-summary/streak/recommendation work
+> remain frozen until MVP launch.
+>
+> **Active constraints superseding older alternatives below.** FDE is delivered AWS-hosted but executed
+> only in browser-local Pyodide and a separate TypeScript Worker. There is no server-side runner,
+> server code execution, server grading, server-verified correctness, assessment completion, viva or
+> certificate completion from a local run. A successful local run plus the required evidence can advance
+> only guarded practice progress. FDE write QA is fail-closed except for the dedicated Cognito learner,
+> QA tenant and exact mapped activities. Cognito is invite/password-reset only; browser QA is restricted
+> to HTTPS API/Cognito access, not direct database, service-role or broad production access.
+>
+> Platform PR #33/PR #34 at `academy-platform/main`
+> `d15dcba2ff3bd477d099fea540ca5d2566600245` is source-only completion of the canonical schema-1
+> execution/safety contract. It is not a frontend release, FDE acceptance, deployment, cutover or
+> authorization for AWS/production/database/secrets access.
 
 ## 1. Purpose and the locked sequence
 
@@ -146,5 +166,6 @@ The frontend pass begins only when **all** of the following are true:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
+| v1.2 | 2026-11-13 | Reclassified as earlier scope/sequencing context and pointed current decisions to the Production-Live Delivery Tracker. Added the frozen-redesign rule and the mandated Worker-only FDE, guarded-progress and restricted-QA boundaries; recorded the Platform source merge as non-release evidence. | Arena |
 | v1.1 | 2026-11-12 | Adds §5 Auth and verification — Amazon Cognito auth flow (N-584), Amazon SNS OTP mobile verification on the onboarding screen (N-586), Amazon SES email receipts (N-585); Supabase Auth and Resend decommissioned in the RDS cutover. Renumbers immediate items → §6, start gate → §7. | AG via session |
 | v1.0 | 2026-10-29 | Initial document. Locked sequence (backend/DB/platform first, frontend last). FDE code-writing/compilation run functions integrated first (pyodide per canon; server-side runner is the open platform decision). Branding mapping from the vault renaming plan, landing as frontend copy + tokens (vertical is read-only). Consolidated deferred redesign items (N-69–N-78, catalogue Phase 3). Immediate small items (N-583, B-13/B-14/B-19/B-20, B-05b/B-15). Frontend start gate §7. | AG via session |
