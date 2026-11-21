@@ -28,61 +28,73 @@
 | `common-hi-greeting-morning.mp3` | `hi` | **Greeting (Morning)** | `### Greeting (Morning)` | `common/hi/` | `audio/common/hi/common-hi-greeting-morning.mp3` |
 | `common-kn-greeting-morning.mp3` | `kn` | **Greeting (Morning)** | `### Greeting (Morning)` | `common/kn/` | `audio/common/kn/common-kn-greeting-morning.mp3` |
 | `common-ml-greeting-morning.mp3` | `ml` | **Greeting (Morning)** | `### Greeting (Morning)` | `common/ml/` | `audio/common/ml/common-ml-greeting-morning.mp3` |
+| `common-te-greeting-morning.mp3` | `te` | **Greeting (Morning)** | `### Greeting (Morning)` | `common/te/` | `audio/common/te/common-te-greeting-morning.mp3` |
 | `common-en-greeting-afternoon.mp3` | `en` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/en/` | `audio/common/en/common-en-greeting-afternoon.mp3` |
 | `common-ta-greeting-afternoon.mp3` | `ta` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/ta/` | `audio/common/ta/common-ta-greeting-afternoon.mp3` |
 | `common-hi-greeting-afternoon.mp3` | `hi` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/hi/` | `audio/common/hi/common-hi-greeting-afternoon.mp3` |
 | `common-kn-greeting-afternoon.mp3` | `kn` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/kn/` | `audio/common/kn/common-kn-greeting-afternoon.mp3` |
 | `common-ml-greeting-afternoon.mp3` | `ml` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/ml/` | `audio/common/ml/common-ml-greeting-afternoon.mp3` |
+| `common-te-greeting-afternoon.mp3` | `te` | **Greeting (Afternoon)** | `### Greeting (Afternoon)` | `common/te/` | `audio/common/te/common-te-greeting-afternoon.mp3` |
 | `common-en-greeting-evening.mp3` | `en` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/en/` | `audio/common/en/common-en-greeting-evening.mp3` |
 | `common-ta-greeting-evening.mp3` | `ta` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/ta/` | `audio/common/ta/common-ta-greeting-evening.mp3` |
 | `common-hi-greeting-evening.mp3` | `hi` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/hi/` | `audio/common/hi/common-hi-greeting-evening.mp3` |
 | `common-kn-greeting-evening.mp3` | `kn` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/kn/` | `audio/common/kn/common-kn-greeting-evening.mp3` |
 | `common-ml-greeting-evening.mp3` | `ml` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/ml/` | `audio/common/ml/common-ml-greeting-evening.mp3` |
+| `common-te-greeting-evening.mp3` | `te` | **Greeting (Evening)** | `### Greeting (Evening)` | `common/te/` | `audio/common/te/common-te-greeting-evening.mp3` |
 | `common-en-closing-standard.mp3` | `en` | **Closing (Standard)** | `### Closing (Standard)` | `common/en/` | `audio/common/en/common-en-closing-standard.mp3` |
 | `common-ta-closing-standard.mp3` | `ta` | **Closing (Standard)** | `### Closing (Standard)` | `common/ta/` | `audio/common/ta/common-ta-closing-standard.mp3` |
 | `common-hi-closing-standard.mp3` | `hi` | **Closing (Standard)** | `### Closing (Standard)` | `common/hi/` | `audio/common/hi/common-hi-closing-standard.mp3` |
 | `common-kn-closing-standard.mp3` | `kn` | **Closing (Standard)** | `### Closing (Standard)` | `common/kn/` | `audio/common/kn/common-kn-closing-standard.mp3` |
 | `common-ml-closing-standard.mp3` | `ml` | **Closing (Standard)** | `### Closing (Standard)` | `common/ml/` | `audio/common/ml/common-ml-closing-standard.mp3` |
+| `common-te-closing-standard.mp3` | `te` | **Closing (Standard)** | `### Closing (Standard)` | `common/te/` | `audio/common/te/common-te-closing-standard.mp3` |
 | `common-en-closing-next-lesson.mp3` | `en` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/en/` | `audio/common/en/common-en-closing-next-lesson.mp3` |
 | `common-ta-closing-next-lesson.mp3` | `ta` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/ta/` | `audio/common/ta/common-ta-closing-next-lesson.mp3` |
 | `common-hi-closing-next-lesson.mp3` | `hi` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/hi/` | `audio/common/hi/common-hi-closing-next-lesson.mp3` |
 | `common-kn-closing-next-lesson.mp3` | `kn` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/kn/` | `audio/common/kn/common-kn-closing-next-lesson.mp3` |
 | `common-ml-closing-next-lesson.mp3` | `ml` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/ml/` | `audio/common/ml/common-ml-closing-next-lesson.mp3` |
+| `common-te-closing-next-lesson.mp3` | `te` | **Closing (Next Lesson)** | `### Closing (Next Lesson)` | `common/te/` | `audio/common/te/common-te-closing-next-lesson.mp3` |
 | `common-en-closing-assessment.mp3` | `en` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/en/` | `audio/common/en/common-en-closing-assessment.mp3` |
 | `common-ta-closing-assessment.mp3` | `ta` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/ta/` | `audio/common/ta/common-ta-closing-assessment.mp3` |
 | `common-hi-closing-assessment.mp3` | `hi` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/hi/` | `audio/common/hi/common-hi-closing-assessment.mp3` |
 | `common-kn-closing-assessment.mp3` | `kn` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/kn/` | `audio/common/kn/common-kn-closing-assessment.mp3` |
 | `common-ml-closing-assessment.mp3` | `ml` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/ml/` | `audio/common/ml/common-ml-closing-assessment.mp3` |
+| `common-te-closing-assessment.mp3` | `te` | **Closing (Assessment)** | `### Closing (Assessment)` | `common/te/` | `audio/common/te/common-te-closing-assessment.mp3` |
 | `common-en-cue-activity-start.mp3` | `en` | **Activity Start Cue** | `### Activity Start Cue` | `common/en/` | `audio/common/en/common-en-cue-activity-start.mp3` |
 | `common-ta-cue-activity-start.mp3` | `ta` | **Activity Start Cue** | `### Activity Start Cue` | `common/ta/` | `audio/common/ta/common-ta-cue-activity-start.mp3` |
 | `common-hi-cue-activity-start.mp3` | `hi` | **Activity Start Cue** | `### Activity Start Cue` | `common/hi/` | `audio/common/hi/common-hi-cue-activity-start.mp3` |
 | `common-kn-cue-activity-start.mp3` | `kn` | **Activity Start Cue** | `### Activity Start Cue` | `common/kn/` | `audio/common/kn/common-kn-cue-activity-start.mp3` |
 | `common-ml-cue-activity-start.mp3` | `ml` | **Activity Start Cue** | `### Activity Start Cue` | `common/ml/` | `audio/common/ml/common-ml-cue-activity-start.mp3` |
+| `common-te-cue-activity-start.mp3` | `te` | **Activity Start Cue** | `### Activity Start Cue` | `common/te/` | `audio/common/te/common-te-cue-activity-start.mp3` |
 | `common-en-cue-activity-complete.mp3` | `en` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/en/` | `audio/common/en/common-en-cue-activity-complete.mp3` |
 | `common-ta-cue-activity-complete.mp3` | `ta` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/ta/` | `audio/common/ta/common-ta-cue-activity-complete.mp3` |
 | `common-hi-cue-activity-complete.mp3` | `hi` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/hi/` | `audio/common/hi/common-hi-cue-activity-complete.mp3` |
 | `common-kn-cue-activity-complete.mp3` | `kn` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/kn/` | `audio/common/kn/common-kn-cue-activity-complete.mp3` |
 | `common-ml-cue-activity-complete.mp3` | `ml` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/ml/` | `audio/common/ml/common-ml-cue-activity-complete.mp3` |
+| `common-te-cue-activity-complete.mp3` | `te` | **Activity Complete Cue** | `### Activity Complete Cue` | `common/te/` | `audio/common/te/common-te-cue-activity-complete.mp3` |
 | `common-en-cue-analogy.mp3` | `en` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/en/` | `audio/common/en/common-en-cue-analogy.mp3` |
 | `common-ta-cue-analogy.mp3` | `ta` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/ta/` | `audio/common/ta/common-ta-cue-analogy.mp3` |
 | `common-hi-cue-analogy.mp3` | `hi` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/hi/` | `audio/common/hi/common-hi-cue-analogy.mp3` |
 | `common-kn-cue-analogy.mp3` | `kn` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/kn/` | `audio/common/kn/common-kn-cue-analogy.mp3` |
 | `common-ml-cue-analogy.mp3` | `ml` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/ml/` | `audio/common/ml/common-ml-cue-analogy.mp3` |
+| `common-te-cue-analogy.mp3` | `te` | **Branching Cue (Analogy)** | `### Branching Cue (Analogy)` | `common/te/` | `audio/common/te/common-te-cue-analogy.mp3` |
 | `common-en-cue-eli5.mp3` | `en` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/en/` | `audio/common/en/common-en-cue-eli5.mp3` |
 | `common-ta-cue-eli5.mp3` | `ta` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/ta/` | `audio/common/ta/common-ta-cue-eli5.mp3` |
 | `common-hi-cue-eli5.mp3` | `hi` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/hi/` | `audio/common/hi/common-hi-cue-eli5.mp3` |
 | `common-kn-cue-eli5.mp3` | `kn` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/kn/` | `audio/common/kn/common-kn-cue-eli5.mp3` |
 | `common-ml-cue-eli5.mp3` | `ml` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/ml/` | `audio/common/ml/common-ml-cue-eli5.mp3` |
+| `common-te-cue-eli5.mp3` | `te` | **Branching Cue (ELI5)** | `### Branching Cue (ELI5)` | `common/te/` | `audio/common/te/common-te-cue-eli5.mp3` |
 | `common-en-cue-examples.mp3` | `en` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/en/` | `audio/common/en/common-en-cue-examples.mp3` |
 | `common-ta-cue-examples.mp3` | `ta` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/ta/` | `audio/common/ta/common-ta-cue-examples.mp3` |
 | `common-hi-cue-examples.mp3` | `hi` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/hi/` | `audio/common/hi/common-hi-cue-examples.mp3` |
 | `common-kn-cue-examples.mp3` | `kn` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/kn/` | `audio/common/kn/common-kn-cue-examples.mp3` |
 | `common-ml-cue-examples.mp3` | `ml` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/ml/` | `audio/common/ml/common-ml-cue-examples.mp3` |
+| `common-te-cue-examples.mp3` | `te` | **Branching Cue (Examples)** | `### Branching Cue (Examples)` | `common/te/` | `audio/common/te/common-te-cue-examples.mp3` |
 | `common-en-cue-review-notes.mp3` | `en` | **Review Notes Cue** | `### Review Notes Cue` | `common/en/` | `audio/common/en/common-en-cue-review-notes.mp3` |
 | `common-ta-cue-review-notes.mp3` | `ta` | **Review Notes Cue** | `### Review Notes Cue` | `common/ta/` | `audio/common/ta/common-ta-cue-review-notes.mp3` |
 | `common-hi-cue-review-notes.mp3` | `hi` | **Review Notes Cue** | `### Review Notes Cue` | `common/hi/` | `audio/common/hi/common-hi-cue-review-notes.mp3` |
 | `common-kn-cue-review-notes.mp3` | `kn` | **Review Notes Cue** | `### Review Notes Cue` | `common/kn/` | `audio/common/kn/common-kn-cue-review-notes.mp3` |
 | `common-ml-cue-review-notes.mp3` | `ml` | **Review Notes Cue** | `### Review Notes Cue` | `common/ml/` | `audio/common/ml/common-ml-cue-review-notes.mp3` |
+| `common-te-cue-review-notes.mp3` | `te` | **Review Notes Cue** | `### Review Notes Cue` | `common/te/` | `audio/common/te/common-te-cue-review-notes.mp3` |
 ## AI Governance Tier 1
 
 ### Lesson: `WS-T1-S01`

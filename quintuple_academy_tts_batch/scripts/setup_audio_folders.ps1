@@ -320,6 +320,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\common\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\common\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\common\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\hi" | Out-Null

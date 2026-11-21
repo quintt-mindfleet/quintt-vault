@@ -72,6 +72,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "greeting-morning",
+    "slot_label": "Greeting (Morning)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Greeting (Morning)",
+    "target_filename": "common-te-greeting-morning.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-greeting-morning.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-greeting-morning.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "greeting-afternoon",
     "slot_label": "Greeting (Afternoon)",
@@ -138,6 +152,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-greeting-afternoon.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-greeting-afternoon.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "greeting-afternoon",
+    "slot_label": "Greeting (Afternoon)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Greeting (Afternoon)",
+    "target_filename": "common-te-greeting-afternoon.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-greeting-afternoon.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-greeting-afternoon.mp3"
   },
   {
     "program": "Common Reusable Assets",
@@ -212,6 +240,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "greeting-evening",
+    "slot_label": "Greeting (Evening)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Greeting (Evening)",
+    "target_filename": "common-te-greeting-evening.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-greeting-evening.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-greeting-evening.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "closing-standard",
     "slot_label": "Closing (Standard)",
@@ -278,6 +320,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-closing-standard.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-closing-standard.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "closing-standard",
+    "slot_label": "Closing (Standard)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Closing (Standard)",
+    "target_filename": "common-te-closing-standard.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-closing-standard.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-closing-standard.mp3"
   },
   {
     "program": "Common Reusable Assets",
@@ -352,6 +408,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "closing-next-lesson",
+    "slot_label": "Closing (Next Lesson)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Closing (Next Lesson)",
+    "target_filename": "common-te-closing-next-lesson.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-closing-next-lesson.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-closing-next-lesson.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "closing-assessment",
     "slot_label": "Closing (Assessment)",
@@ -418,6 +488,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-closing-assessment.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-closing-assessment.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "closing-assessment",
+    "slot_label": "Closing (Assessment)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Closing (Assessment)",
+    "target_filename": "common-te-closing-assessment.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-closing-assessment.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-closing-assessment.mp3"
   },
   {
     "program": "Common Reusable Assets",
@@ -492,6 +576,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-activity-start",
+    "slot_label": "Activity Start Cue",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Activity Start Cue",
+    "target_filename": "common-te-cue-activity-start.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-activity-start.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-activity-start.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "cue-activity-complete",
     "slot_label": "Activity Complete Cue",
@@ -558,6 +656,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-cue-activity-complete.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-cue-activity-complete.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-activity-complete",
+    "slot_label": "Activity Complete Cue",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Activity Complete Cue",
+    "target_filename": "common-te-cue-activity-complete.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-activity-complete.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-activity-complete.mp3"
   },
   {
     "program": "Common Reusable Assets",
@@ -632,6 +744,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-analogy",
+    "slot_label": "Branching Cue (Analogy)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Branching Cue (Analogy)",
+    "target_filename": "common-te-cue-analogy.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-analogy.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-analogy.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "cue-eli5",
     "slot_label": "Branching Cue (ELI5)",
@@ -698,6 +824,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-cue-eli5.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-cue-eli5.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-eli5",
+    "slot_label": "Branching Cue (ELI5)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Branching Cue (ELI5)",
+    "target_filename": "common-te-cue-eli5.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-eli5.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-eli5.mp3"
   },
   {
     "program": "Common Reusable Assets",
@@ -772,6 +912,20 @@
   {
     "program": "Common Reusable Assets",
     "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-examples",
+    "slot_label": "Branching Cue (Examples)",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Branching Cue (Examples)",
+    "target_filename": "common-te-cue-examples.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-examples.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-examples.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
     "language": "en",
     "segment_slug": "cue-review-notes",
     "slot_label": "Review Notes Cue",
@@ -838,6 +992,20 @@
     "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/ml/common-ml-cue-review-notes.mp3",
     "relative_folder": "audio/common/ml",
     "s3_key": "audio/common/ml/common-ml-cue-review-notes.mp3"
+  },
+  {
+    "program": "Common Reusable Assets",
+    "lesson_id": "COMMON",
+    "language": "te",
+    "segment_slug": "cue-review-notes",
+    "slot_label": "Review Notes Cue",
+    "source_file": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/TE/Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md",
+    "heading_to_copy": "### Review Notes Cue",
+    "target_filename": "common-te-cue-review-notes.mp3",
+    "subfolder_under_root": "common/te/",
+    "mac_full_path": "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/common/te/common-te-cue-review-notes.mp3",
+    "relative_folder": "audio/common/te",
+    "s3_key": "audio/common/te/common-te-cue-review-notes.mp3"
   },
   {
     "program": "AI Governance Tier 1",
