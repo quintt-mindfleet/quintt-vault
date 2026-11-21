@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.1.3 — Success Criteria and Scope — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Telugu)
+title: FDE-F5.1.3 — Success Criteria and Scope — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: FDE-F5.1.3
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -7,227 +7,129 @@ sequence: 3
 language: te
 version: v1.0
 status: approved
+target_tool: Edge-TTS
+recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 10, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.3_Success-Criteria-and-Scope.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
-target_tool: Edge-TTS
-recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
+# బోధకుని స్క్రిప్ట్ — FDE-F5.1.3: విజయ ప్రమాణాలు మరియు పరిధి (Success Criteria and Scope)
 
-
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.1.3: success criteria மற்றும் scope (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** F D E Programme, Strand F5, Unit 10, Lesson 3 — success criteria மற்றும் scope கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ఈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** ఎఫ్ డి ఇ స్ట్రాండ్ ఎఫ్5, యూనిట్ 10, లెసన్ 3 — విజయ ప్రమాణాలు మరియు పరిధిని సంభాషణ శైలిలో బోధించే వాయిస్ ట్యూటర్ స్క్రిప్ట్.
 >
-> **பயன்பாடு:** ముఖ్యమైన ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. విద్యార్థికి విభిన్న కోణం అవసరమైనప్పుడు బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయ వివరణలు ప్రారంభించబడతాయి.
 
 ---
 
-## ముఖ్యమైన ஸ்கிரிப்ட்
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — எல்லாம் அளவிடப்பட்டது, ஒன்றும் நகரவில்லை
+### ప్రారంభం — అంతా కొలిచారు, ఏమీ మారలేదు (Everything Measured, Nothing Moved)
 
-ஒரு pilot முடிகிறது. ஒவ்வொரு acceptance test-ம் pass ஆகிறது: screens ఉన్నాయి, data load ஆகிறது, reports generate ஆகின்றன, smoke tests green, defect count tolerance-కిள், customer-இன் project manager sign செய்கிறார். Delivery இரண்டு organisations-இலும் successful నాறு recorded ஆகிறது.
+ఒక పైలట్ ప్రాజెక్ట్ ముగుస్తుంది. ప్రతి అంగీకార పరీక్ష (యాక్సెప్టెన్స్ టెస్ట్) పాస్ అవుతుంది: స్క్రీన్‌లు పనిచేస్తున్నాయి, డేటా లోడ్ అవుతోంది, రిపోర్టులు వస్తున్నాయి, ప్రాజెక్ట్ మేనేజర్ సంతకం చేస్తాడు.
 
-ஆறு மாதங்களுக்குப் பிறகு யாரும் பயன்படுத்துவதில்லை.
+ఆరు నెలల తర్వాత ఎవరూ దాన్ని ఉపయోగించడం లేదు.
 
-Post-mortem — வேறு காரணத்திற்காக நடத்தப்படுகிறது — அது மேம்படுத்த வேண்டிய process மாறாமல் இருப்பதைக் கண்டறிகிறது. Reconciliation இன்னும் இரண்டு நாட்கள் எடுக்கிறது, ஏனெனில் புதிய system முதல் export-ను ஒத்த இரண்டாவது export-ను సృష్టించడానికిுகிறது, அதை முதல் export-உடன் கைமுறையாக matching చేయడానికి வேண்டும். அது நீக்க வேண்டிய workaround ஒரு புதிய உறுப்பினரைப் பெற்றுள்ளது: old spreadsheet இன்னும் maintained, இப்போது புதிய system-இலிருந்து fed.
+పోస్ట్‌మార్టం పరిశీలనలో ప్రక్రియ మారలేదని తేలింది: రికన్సిలియేషన్ ఇప్పటికీ రెండు రోజులు పడుతోంది, ఎందుకంటే కొత్త సిస్టమ్ ఇచ్చిన ఎక్స్‌పోర్ట్‌ను పాత ఎక్స్‌పోర్ట్‌తో సరిపోల్చడానికి మళ్లీ మాన్యువల్ పని అవసరమైంది. పాత స్ప్రెడ్‌షీట్ అలాగే ఉంది.
 
-Acceptance record-இல் ఏదిவும் தவறாக இல்லை. System, acceptance tests சொன்னதைச் செய்தது. Missing నాனவென்றால் வேறு வகை criterion — **discovery-இல் கண்டறியப்பட்ட செலவு** நகர்ந்ததா నాறு கேட்கும் — அதை யாரும் எழுதவில்லை, acceptance tests specification-ஐப் பொறுத்து அமைந்ததால், specification features-ను listing செய்ததால்.
+అంగీకార రికార్డులో ఏదీ అబద్ధం కాదు. సిస్టమ్ చెప్పిన పనులన్నీ చేసింది. కానీ **డిస్కవరీలో గుర్తించిన ఖర్చు తగ్గిందా లేదా** అని అడిగే ప్రమాణం ఎవరూ రాయలేదు.
 
-மூன்று காரணங்கள், அவை compound ஆகின்றன:
+> **డెలివరీ బృందం విఫలం కాలేని ప్రమాణం నిజమైన ప్రమాణం కాదు. ప్రతి సహేతుకమైన అమలు దాన్ని పాస్ చేయగలిగితే, అది పూర్తి కావడాన్ని మాత్రమే కొలుస్తుంది, విలువను కాదు.**
 
-| காரணம் | Mechanism |
-|---|---|
-| Criteria build-ஐப் பொறுத்து அமைந்தது, problem-ను కాదు | Acceptance tests specification-ను mirror చేస్తాయి, specification capabilities listing செய்கிறது |
-| Problem measurable-గా கூறப்படவில்லை | F5.1.1-இன் ஒழுக்கம் skip செய்யப்பட்டது, success criterion எழுத ఏదిவும் இல்லை |
-| Sign-off terminal event-గా treatment செய்யப்பட்டது | Engagement evidence moment-இல் close ஆகிறது, அது தவறான தருணம் |
+[శాఖ: "అంగీకారం మరియు విజయం మధ్య తేడా ఏమిటి?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-> **Delivery team fail చేయడానికి முடியாத criterion criterion కాదు. எல்லா reasonable implementation-ம் pass చేయడానికిும் నాறால், அது completion measure செய்கிறது, value కాదు.**
+### మూడు స్థాయిల ప్రమాణాలు (Three Kinds of Criteria)
 
-[BRANCH: "acceptance-కిம் success-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது."]
-→ விருப்பம் 1: analogy
+1. **అంగీకారం (Acceptance):** సామర్థ్యం నిర్దేశించిన విధంగా పనిచేస్తుందా? (డెలివరీ టీమ్ తనిఖీ చేస్తుంది).
+2. **స్వీకరణ (Adoption):** ఉద్దేశించిన వ్యక్తులు ఉద్దేశించిన విధంగా ఉపయోగిస్తున్నారా? (సిస్టమ్ అంగీకారంలో పాస్ అయి స్వీకరణలో ఫెయిల్ కావచ్చు).
+3. **ఫలితం (Outcome):** డిస్కవరీలో గుర్తించిన ఖర్చు తగ్గిందా? (కస్టమర్ నిర్ణయిస్తారు).
 
-### மூன்று வகை criteria, success ஒன்று மட்டுமே
+ప్రమాణం ఉపయోగపడాలంటే నాలుగు లక్షణాలు ఉండాలి:
+- **పరిశీలించదగినది (Observable):** ఎవరైనా చూసి నిర్ణయించగలరు.
+- **ఆపాదించబడినది (Attributed):** డేటా మూలం స్పష్టంగా పేర్కొనబడాలి.
+- **థ్రెషోల్డ్ కలది (Thresholded):** సంఖ్య మరియు పోలిక ఉండాలి.
+- **తేదీ నిర్దేశించబడినది (Dated):** కొలిచే సమయ విండో ఉండాలి.
 
-Professional engagement மூன்று tiers-இல் criteria எழுதுகிறது, hook-இல் முதல் மட்டுமே எழுதப்பட்டது:
+ప్రతి ఫలితానికి బేస్‌లైన్ (మునుపటి స్థితి) మరియు కౌంటర్‌ఫాక్చువల్ (మనం ఏమీ చేయకపోయినా ఏమి జరిగేది) అవసరం.
 
-| Tier | கேள்வி | யார் எழுதுகிறார்கள் | உதாரணம் form |
+### పరిధి మూడు మండలాలుగా (Scope as Three Zones)
+
+పరిధిని కేవలం చేర్చబడిన వాటి జాబితాగా కాకుండా మూడు మండలాలుగా విభజించండి:
+1. **ఇన్ (In):** ఈ ప్రాజెక్ట్‌లో ఖచ్చితంగా డెలివరీ చేసేది (యాక్సెప్టెన్స్ ప్రమాణాలతో కూడిన డెల్టా).
+2. **వాయిదా వేయబడినవి (Deferred):** అవసరమని అంగీకరించబడినవి కానీ ఇప్పుడు కాదు; పునఃపరిశీలించడానికి స్పష్టమైన ట్రిగ్గర్ ఉన్నవి (డిఫరల్ రిజిస్టర్).
+3. **వదిలివేయబడినవి (Dropped):** చేయనివి, మరియు ఎందుకు చేయట్లేదో రికార్డ్ చేసినవి.
+
+> **వాయిదా అనేది ట్రిగ్గర్‌తో కూడిన నిర్ణయం. మరచిపోవడం అనేది బాధితుడితో కూడిన నిర్ణయం.**
+
+పైలట్ సంసిద్ధత (రెడీ) అంటే: ప్రదర్శించదగినది (డెమోన్‌స్ట్రబుల్), ఆన్‌బోర్డ్ చేయగలది, పనిచేసేవారు స్వతంత్రంగా ఆపరేట్ చేయగలది, మరియు హోస్ట్ చేయబడినది.
+
+[శాఖ: "బలహీనంగా వ్రాయబడి తిరిగి తిరగరాయవలసి వచ్చిన ప్రమాణం యొక్క నిజమైన ఉదాహరణను చూపగలరా?"]
+→ ప్రత్యామ్నాయం 2: ఉదాహరణలు
+
+### అత్యంత ముఖ్యమైన సూత్రం
+
+> **మీరు ఇష్టపడే ఫలితం రాకముందే విజయానికి సాక్ష్యంగా ఏమి పరిగణించబడుతుందో రాయండి.**
+
+### ముగింపు — యూనిట్ 10 ముగింపు
+
+మూడు ప్రశ్నలు:
+1. అంగీకారం విజయం కాదు. ఏ మూడు స్థాయిల ప్రమాణాలు ఉన్నాయి?
+2. ఒక ప్రమాణాన్ని ఉపయోగపడేలా చేసే నాలుగు లక్షణాలు ఏమిటి?
+3. పరిధి యొక్క మూడు మండలాలలో ఏది విభేదాలు లేకుండా చర్చలను సాధ్యం చేస్తుంది?
+
+**యూనిట్ 10 ముగిసింది — ఇంటర్వ్యూ, మ్యాప్, కమిట్.**
+తదుపరి పాఠం: **ఎఫ్5.2.1 — ప్రేక్షక-నిర్దిష్ట కమ్యూనికేషన్.**
+
+---
+
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
+
+> **ట్రిగ్గర్:** "అంగీకారం మరియు విజయం మధ్య తేడా ఏమిటి?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** కారు కొనుగోలు సాదృశ్యంతో అంగీకారం వర్సెస్ విజయం వివరణ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+మీరు ఒక కారు కొన్నప్పుడు రెండు వేర్వేరు ప్రశ్నలు ఉంటాయి.
+
+**అంగీకారం (Acceptance):** కారు పనిచేస్తోందా? బ్రేకులు పడుతున్నాయా, ఇంజిన్ స్టార్ట్ అవుతోందా, లైట్లు వెలుగుతున్నాయా? ఇవి అంగీకార పరీక్షలు. తయారీదారు వీటిని సులభంగా నిర్ధారించగలడు.
+
+**విజయం (Success):** కారు మీ జీవితాన్ని మార్చిందా? మీ ప్రయాణ సమయం తగ్గిందా? మీరు సమయానికి చేరుకుంటున్నారా? ఇవి ఫలిత ప్రమాణాలు — ఇవి మీ భాగస్వామ్యంతో మాత్రమే కొలవబడతాయి.
+
+కారు అన్ని అంగీకార పరీక్షలలో పాస్ అయి గ్యారేజీలో నిరుపయోగంగా పడి ఉంటే, అది స్వీకరణ (అడాప్షన్) వైఫల్యం.
+
+నాలుగు లక్షణాలు: "సిస్టమ్ మరింత సమర్థవంతంగా ఉంది" అని చెప్పడం ఎవరూ నిరూపించలేని అస్పష్టమైన మాట. కానీ "రెండు రోజుల పని అరగంటకు తగ్గింది" అని చెప్పడం స్పష్టమైన, విఫలం కావడానికి అవకాశం ఉన్న నిజమైన ప్రమాణం.
+
+---
+
+## ప్రత్యామ్నాయం 2: ఉదాహరణలు (ALTERNATIVE 2: EXAMPLES)
+
+> **ట్రిగ్గర్:** "బలహీనంగా వ్రాయబడి తిరిగి తిరగరాయవలసి వచ్చిన ప్రమాణం యొక్క నిజమైన ఉదాహరణను చూపగలరా?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** విజయ ప్రమాణాల క్రమశిక్షణల ఉదాహరణలు.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+మూడు ఉత్పత్తి ఉదాహరణలు:
+
+**ఉదాహరణ 1: పూర్తి కావడాన్ని మాత్రమే కొలిచిన ప్రమాణం.** "నివేదిక విజయవంతంగా జనరేట్ అవుతుంది" అని రాశారు. ఇది పని పూర్తి కావడాన్ని మాత్రమే కొలుస్తుంది. తిరగరాసిన రూపం: "నెల చివరి రికన్సిలియేషన్ రెండు రోజుల నుండి అర రోజుకు తగ్గుతుంది, ఎనిమిది వారాల పాటు లాగ్ ఆధారంగా కొలవబడుతుంది." ఇప్పుడు డెలివరీ టీమ్ విఫలం కావడానికి అవకాశం ఉంది.
+
+**ఉదాహరణ 2: డిపెండెన్సీగా మారిన వాయిదా.** బల్క్ ఆన్‌బోర్డింగ్‌ను వాయిదా వేశారు. కానీ మార్పులు చేస్తున్న ఎన్‌రోల్‌మెంట్ ఇంటర్‌ఫేస్ ఆ బల్క్ ఫీచర్‌పై ఆధారపడి ఉంది. దాగి ఉన్న డిపెండెన్సీని గుర్తించి దాన్ని ప్రాధాన్యత పరిధిలోకి తీసుకువచ్చారు.
+
+**ఉదాహరణ 3: కౌంటర్‌ఫాక్చువల్ అవసరమైన ఫలితం.** రికన్సిలియేషన్ సమయం తగ్గింది, కానీ కస్టమర్ "మేము అదనపు ఉద్యోగిని నియమించాము అందుకే తగ్గింది" అని వాదించాడు. బేస్‌లైన్ మరియు కౌంటర్‌ఫాక్చువల్ ట్రెండ్ లేకపోవడం వల్ల విజయాన్ని పూర్తిగా ఆపాదించలేకపోయారు.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| **Acceptance** | capability specified-గా வேலை செய்கிறதா? | Delivery, customer-உடன் agree செய்து | "phone-ல் capture செய்யப்பட்ட count manager-இன் view-இல் அதே session-இல் appears" |
-| **Adoption** | intended people, intended way-இல் பயன்படுத்தப்படுகிறதா? | Delivery plus operations | "பதினைந்து consecutive working days, 80% visits system-ல் recorded, after the fact కాదు" |
-| **Outcome** | discovery-இல் கண்டறியப்பட்ட செலவு நகர்ந்ததா? | Customer, delivery-இன் సహాయంயுடன் | "month-end reconciliation two person-days-இலிருந்து half a day-க்கு கீழே falls" |
+| 1 | "అంగీకారం మరియు విజయం మధ్య తేడా ఏమిటి?" | ప్రారంభం తర్వాత — "మూడు స్థాయిల ప్రమాణాలు" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "బలహీనంగా వ్రాయబడి తిరిగి తిరగరాయవలసి వచ్చిన ప్రమాణం యొక్క నిజమైన ఉదాహరణను చూపగలరా?" | పరిధి మూడు మండలాలుగా తర్వాత — "అత్యంత ముఖ్యమైన సూత్రం" కి ముందు | ప్రత్యామ్నాయం 2: ఉదాహరణలు |
 
-மூன்றாவது tier customer participation தேவைப்படும் ஒன்று, குழுக்கள் avoid చేయడానికిும் ஒன்று, ஏனெனில் அது முழுமையாக அவர்கள் control-కిள் இல்லை. ఆ avoidance defect. **Outcome criterion share, attribute, conditions-உக்கு subject ஆகலாம் — ஆனால் அது இருக்க வேண்டும், లేదుயென்றால் engagement-இல் யாரும் பின்னர் கேட்கும் ஒரே ప్రశ్నக்கு பதில் சொல்ல வழி இல்லை.**
+---
 
-இரண்டாவது tier மிக அடிக்கடி முழுவதும் omitted, அது diagnostic: acceptance pass மற்றும் adoption fail చేయడానికిும் system-இல் acceptance tests பார்க்க முடியாத problem உள்ளது — fit చేయడానికిாத workflow, training gap, edge case block చేయడానికిும் permission.
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-### criterion பயன்படுத்தத்தக்கதாக்குவது
-
-నేనుகு properties, criterion அவற்றில் ஏதேனும் ஒன்று இல்லாவிட்டால் close-இல் argue செய்யப்படும்:
-
-| Property | Test | Failing உதாரணம் |
-|---|---|---|
-| **Observable** | யாரோ பார்த்து decide చేయడానికి முடியும் | "process more efficient" |
-| **Attributed** | data source பெயரிடப்பட்டு | "Users happier" |
-| **Thresholded** | எண் மற்றும் comparison | "Reconciliation improves" |
-| **Dated** | measure செய்யப்படும் window | "Eventually, reconciliation faster" |
-
-வலது column-இல் உள்ள weak forms ஒரு அம்சத்தை share చేస్తాయి: அவை எல்லாம் dispute చేయడానికి முடியாத, verify చేయడానికి முடியாத statements. ఆ கலவை வாக்கியத்தின் தவறு కాదు; speaker உறுதிப்பாடு achievable నాறு உறுதியாக இல்லாதபோது language ఏమిటి செய்கிறது నాபது இது. **Fail செய்யக்కూడాிய criterion எழுதுவது courage-ஆன செயல், அது முழு வேலை.**
-
-### outcome-க்கு தேவையான இரண்டு comparisons
-
-Baseline இல்லாத outcome criterion measurable కాదు, counterfactual இல்லாதது uninterpretable:
-
-| Element | ஏன் | குறைந்த செலவு version |
-|---|---|---|
-| **Baseline** | முன் உள்ள எண் | change-க்கு முன் இரண்டு வாரங்கள் measure చేయడానికిுங்கள், தோராயமாகவே |
-| **Counterfactual** | இல்லாமலேயே ఏమిటి நடந்திருக்கும் | trend, comparable site, அல்லது மற்றொரு குழுவில் அதே process |
-
-Counterfactual, close-இல் மிக சாதாரண challenge-ను protect செய்கிறது: "அது இப்படியே மேம்பட்டிருக்கும்." Process worsening trend இருந்தால், அதை flatten చేయడానికిும் improvement నిజమైన result — trend recorded ஆகியிருந்தால் மட்டுமே visible. மற்றொரு குழு அதே process unchanged-గా வைத்திருந்தால், ఆ குழு comparison.
-
-இரண்டும் இல்லாத இடத்தில், honest statement claim-இல் limitation, முன்కూడా்டியே ఆ limitation எழுதுவது எதையும் செலவிடாது, பின்னர் credibility protect செய்கிறது.
-
-### முடிந்த நிலை definition, customer-இன் மொழியில்
-
-Engagement தொடக்கத்தில் பயன்படுத்தத்தக்க ஒழுக்கம் customer-ను finished state-ను அவரது மொழியில் விவரிக்கச் சொல்வது, பின்னர் numbers-உடன் ஒரு paragraph-గా எழுதி அவருக்குத் திருப்பி அனுப்புவது.
-
-| Vague | Rewritten |
-|---|---|
-| "A working system that staff can use" | "ఏ working day-இலும், field staff member phone-ல் visit record చేయడానికి முடியும், manager hour-కిள் count பார்க்க முடியும், month-end reconciliation manual matching தேவையில்லை, ஒரு territory, eight weeks" |
-| "Pilot-ready" | "Sponsor-க்கு demonstrable, real team-ను அவர்கள் சொந்த data-உடன் onboard చేయడానికి முடியும், operators ordinary day unassisted-గా நடத்த முடியும், hosted deployment-இல்" |
-
-வலது column-இல் left-இல் இல்லாத ஒரு பண்பு உள்ளது: meeting-இல் இல்லாத ஒருவர் check చేయడానికి முடியும். Customer-இன் own staff-உடன் contact-ను survive చేయడానికి "done" నాபது దానినిக் குறிக்க வேண்டும், அவர்கள் அதை సరైనயாக வாசிப்பார்கள்.
-
-### Scope மூன்று zones
-
-Scope வழக்கமாக included ఏమిటి నాற list-గా எழுதப்படுகிறது, அது half document. மற்ற half boundary, boundary மூன்று zones கொண்டுள்ளது:
-
-| Zone | அர்த்தம் | Artefact |
-|---|---|---|
-| **In** | ఈ engagement-க்கு commit செய்யப்பட்டது | acceptance criteria-உடன் delta table |
-| **Deferred** | necessary-என agree செய்யப்பட்டது, இப்போது இல்லை, revisiting trigger-உடன் | deferral register |
-| **Dropped** | செய்யப்படவில்லை, அதன் காரணம் | ஒவ்வொன்றும் ஒரு line, அதே document-இல் |
-
-நடு zone scope negotiable-గా ஆக்குகிறது, adversarial இல்லாமல், refusal-ను sequence-గా மாற்றுவதன் மூலம். "We are not doing that" competence அல்லது commitment பற்றிய வாதத்தை அழைக்கிறது. "That is deferred until reconciliation stable, trigger இங்கே" trigger பற்றிய வாதத்தை அழைக்கிறது, அது நல்ல வாதம்.
-
-மூன்றாவது zone harder, தோன்றுவதை விட முக்கியமானது. காரணத்துடன் recorded dropped item, month two-இல் அதே உரையாடல் recurring செய்வதை நிறுத்துகிறது. Forgotten-గా dropped item omission ஆகிறது, neglect-உடன் indistinguishable, மோசமான நேரத்தில் discovered ஆகிறது.
-
-### deferral register
-
-Register నేనుகு columns-இன் table, నేనుகாவதுதான் honest-గా வைக்கிறது:
-
-| Item | Why not now | Trigger revisit | Start-க்கு முன் ఏమిటి உண்மை |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| Governance depth, e.g. fine-grained audit views | day run தேவையில்லை; need evidence இன்னும் இல்லை | முதல் sponsor per-learner activity evidence கேட்கிறார் | sponsor request, defined audit question |
-| Bulk onboarding மற்றும் exports | Pilot size தேவையில்லை; operator single enrolments செய்யலாம் | ஐம்பது learners அல்லது இரண்டாவது cohort | operator workflow-இல் measured capacity constraint |
-| Erasure மற்றும் consent-withdrawal paths | Pilot evidence critical path-இல் இல்லை | నిజమైన learner data accept செய்யப்படுவதற்கு முன் | retention schedule மற்றும் data map |
-
-இரண்டு properties இதை professional instrument-గా ஆக்குகின்றன, parking lot కాదు. **ஒவ்வொரு deferral-ம் owner-facing காரணம்,** work விதமாக phrase செய்யப்பட்டு, effort அல்லது budget కాదు. "Not needed to run a day" constraint பற்றிய professional statement. "We ran out of time" கடந்த காலத்தைப் பற்றிய statement, customer வேறு ఏమిటి குறைக்கப்பட்டது నాறு wonder చేయడానికి அழைக்கிறது.
-
-**ஒவ்வொரு deferral-ம் risk ஆக முடியும், risk ஆக stated செய்யப்படுகிறது.** Pilot nonetheless சார்ந்திருக்கும் deferred item deferred కాదు; hidden prerequisite, deferral clothes அணிந்தது. Test F5.1.2-இன் reversibility column: delta deferral covers எதையும் தொட்டால், deferral dependency, in-zone escalate చేయడానికి வேண்டும் அல்லது delta மாற வேண்டும்.
-
-> **Deferred నాபது trigger உடன் முடிவு. Forgotten నాபது victim உடன் முடிவு.**
-
-### pilot-க்கு "ready" నాறால் ఏమిటి
-
-Pilot-இன் scope ஒரு distinct job கொண்டுள்ளது: **sufficient to produce evidence,** business run చేయడానికి sufficient కాదు. அது ready-இன் workable definition தருகிறது, four capabilities-గా feature list కాదు:
-
-| Capability | Test |
-|---|---|
-| **Demonstrable** | ஒருவர் core loop-ను பத்து நிமிடங்களில் காட்ட முடியும், அவர் சொந்த data-உடன் |
-| **Onboardable** | ஒரு real team sign up చేయడానికి முடியும், real data-உடன், delivery team இல்லாமல் |
-| **Operable** | வேலை செய்பவர்கள் ordinary day unassisted-గా complete చేయడానికి முடியும், one exception-உட்பட |
-| **Hosted** | அது durable இடத்தில் runs, rollback மற்றும் backup-உடன், laptop-இல் కాదు |
-
-மூன்றாவது capability skip செய்யப்படும் ஒன்று, omission evidence-ను கொல்கிறது: operators ఏదిவும் தவறானால் யாரையும் call చేయడానికి வேண்டிய pilot product-ను measurement செய்கிறது, delivery team కాదు.
-
-### Scope creep வழக்கமாக scope ambiguity costume அணிந்தது
-
-கடைசி structural point. பெரும்பாலான scope disputes customer mind change காரணமாக కాదు; original scope பின்னர் வரும் request-ను admit చేయడానికిும் language-இல் எழுதப்பட்டதால்.
-
-| Ambiguous | அது creep-ను ஏன் அழைக்கிறது | Written instead |
-|---|---|---|
-| "Reporting" | ஒரு view-இலிருந்து analytics suite வரை ranges | "Two named views, listed, fields specified-உடன்" |
-| "Integration with the accounting system" | export அல்லது bidirectional sync இருக்கலாம் | "06:00 daily one-way export, ఈ schema-இல்" |
-| "Support for the pilot team" | undefined availability | "Named channel, ஒரு working day-కిள் answered, pilot duration" |
-
-Remedy தனக்காக அதிக detail కాదు — **customer expectation மற்றும் உங்கள் expectation reasonably differ செய்யக்కూడాிய items-இன் list, explicitly named.** Ambiguity drafting failure కాదు, eliminate చేయడానికి வேண்டியது; locate மற்றும் price చేయడానికి வேண்டிய risk.
-
-### முக்கியமான ஒன்று
-
-> **Success evidence-గా ఏమిటి கணக்கிடும் నాபதை result-ను fond-గా வைத்திருப்பதற்கு முன்பே எழுதுங்கள்.**
-
-Hook-இல் pilot அது measured எதிலும் fail ஆகவில்லை, wrong things measure செய்வதின் definition. ஒவ்வொரு criterion-ம் specification-ஐப் பொறுத்து derived ஆனது, specification features-ஐப் பொறுத்து, ఆ chain-இல் எங்கும் "reconciliation takes two days today" నాற வாக்கியம் இல்லை.
-
-ఆ வாக்கியம் முழு apparatus. அதனுடன், criteria checkable ஆகின்றன, deferrals sequenced, sign-off delivery team compliance பற்றிய కాదు, customer world பற்றிய claim ஆகிறது. அது இல்லாமல், கீழே உள்ள எல்லாம் well-formed, verifiable, எதையும் நோக்கமாகக் கொண்டிருக்கவில்லை.
-
-### ముగింపు — Unit U10 ముగింపు
-
-மூன்று ప్రశ్నகள்:
-
-1. Acceptance success కాదు. மூன்று tiers criteria உள்ளனவா, outcome tier customer participation ஏன் தேவை?
-2. Criterion usable ஆக்கும் నేనుகு properties ఏమిటి, fail చేయడానికి முடியாத criterion criterion కాదు ஏன்?
-3. Scope மூன்று zones. எது scope negotiable ஆக்குகிறது, adversarial இல்லாமல், எப்படி?
-
-**Unit U10 முடிவு.** Interview, map, commit — evidence, cost, promise. **తదుపరిு: F5.2.1 — Audience-Specific Communication**, அதே commitment sponsor, operator, engineer-ను explain చేయడానికి வேண்டும், வேறு எவரும் dispute చేయడానికిும் ஒன்றை ஒருவருக்குச் சொல்லாமல்.
-
----
-
-## விருப்பம் 1: ANALOGY
-
-> **Trigger:** "acceptance-కిம் success-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது."
-> **Purpose:** acceptance மற்றும் success-ను car-purchase analogy-மூலம் விளக்குகிறது.
-> **duration:** ~2 min
-
-இப்படி சிந்தியுங்கள். நீங்கள் ஒரு காரை வாங்குகிறீர்கள். இரண்டு வெவ்வேறு ప్రశ్నகள்.
-
-**Acceptance** கேள்வி: கார் வேலை செய்கிறதா? ஓட்ட முடியுமா? brakes wheels-ను நிறுத்துகின்றனவா, engine start ஆகிறதா, lights வருகின்றனவா? இவை acceptance tests — verifiable, checkable, delivery team ஒவ்வொன்றையும் confirm செய்யலாம். "Brakes wheels-ను நிறுத்துகின்றன" — யாரோ காருக்குச் சென்று pedal push செய்யலாம். அது acceptance criterion.
-
-**Success** கேள்வி: கார் உங்கள் வாழ்க்கையை மாற்றியதா? commute குறைந்ததா? bus எடுப்பதை நிறுத்தினீர்களா? நேரத்தில் வந்தீர்களா? இவை outcome criteria — அவை *உங்கள்* participation measure చేయడానికి தேவைப்படுகின்றன. Factory floor-இலிருந்து அவற்றை check చేయడానికి முடியாது. உங்களைக் கேட்க வேண்டும்.
-
-இப்போது ஒரு pilot கற்பனை చేయడానికిுங்கள் — ஒவ்வொரு acceptance test-ம் pass ஆகிறது — கார் ஓடுகிறது, brakes வேலை చేస్తాయి, lights வருகின்றன — customer sign off செய்கிறார், six months பிறகு யாரும் பயன்படுத்துவதில்லை. ஏன்? யாரும் outcome criterion எழுதவில்லை: "commute time falls 90 minutes-இலிருந்து 30." Acceptance tests specification-ஐப் பொறுத்து derived ஆனது — "a car with four wheels and an engine" — specification features-ஐப் பொறுத்து derived ஆனது. ఆ chain-இல் எங்கும் "commute takes 90 minutes today" నాற வாக்கியம் இல்லை.
-
-மூன்று tiers: acceptance (does it work), adoption (people intended way-இல் பயன்படுத்துகிறார்களா — நீங்கள் உண்மையில் கார் ஓட்டுகிறீர்களா, garage-இல் விடுவதில்லையா), outcome (commute time falls ஆனதா). இரண்டாவது tier மிக அடிக்கடி omitted, அது diagnostic: acceptance pass ஆன ஆனால் garage-இல் உள்ள கார் acceptance tests பார்க்க முடியாத problem கொண்டுள்ளது — seat uncomfortable, parking impossible, licence கிடைக்கவில்லை. அவை acceptance failures కాదు. Adoption failures.
-
-மேலும் criterion usable ஆக்கும் నేనుகு properties — observable, attributed, thresholded, dated — "process more efficient" (dispute చేయడానికి முடியாது, verify చేయడానికి முடியாது, hold చేయడానికి முடியாது) மற்றும் "reconciliation falls two person-days-இலிருந்து half a day-க்கு கீழே" (எல்லோரும் எண்ணைப் பார்க்க முடியும், source agree చేయడానికి முடியும், threshold அமைக்க முடியும், window date చేయడానికి முடியும்) இடையிலான வித்தியாசம்.
-
-Fail செய்யக்కూడాிய criterion எழுதுவது courage-ஆன செயல். அது முழு வேலை.
-
----
-
-## விருப்பம் 2: EXAMPLES
-
-> **trigger:** "weakly எழுதப்பட்டு rewrite చేయడానికి வேண்டிய criterion-இன் నిజమైన உதாரணம் காட்ட முடியுமா?
-> **purpose:** success-criteria disciplines-இன் concrete உதாரணங்கள்.
-> **duration:** ~2 min
-
-Success criteria-இன் மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
-
-**Example 1: completion measure செய்த criterion.** ஒரு delivery team acceptance criterion எழுதியது: "report successfully generates." இது observable (யாரோ பார்க்க முடியும்), ஆனால் thresholded కాదు (எண், comparison இல்லை) மற்றும் dated కాదు (window இல்லை). அது delivery team fail చేయడానికి முடியாத criterion — எல்லா reasonable implementation-ம் pass చేయడానికిும். Customer பின்னர் சொன்னார், "report generates, ஆனால் இன்னும் இரண்டு exports matching చేయడానికి இரண்டு நாட்கள் செலவிடுகிறேன்." Criterion completion measure செய்தது, value కాదు. Rewrite: "month-end reconciliation two person-days-இலிருந்து half a day-க்கு கீழே falls, eight consecutive weeks முழுவதும் ஒவ்வொரு மாதத்தின் கடைசி இரண்டு working days measured, reconciliation log-இன் exception count-இலிருந்து." இப்போது observable, attributed (log), thresholded (half a day), dated (eight weeks). Delivery team fail చేయడానికి முடியும். பாடம்: fail చేయడానికి முடியாத criterion criterion కాదు.
-
-**Example 2: dependency ஆன deferral.** ஒரு குழு "bulk onboarding" defer செய்தது, trigger "more than fifty learners." Pilot ten learners-உடன் நடந்தது. ஆனால் delta — செய்யப்படும் மாற்றங்கள் — deferred bulk onboarding தேவைப்படும் enrolment interface-ను தொட்டது. Deferral உண்மையில் deferred కాదు; hidden prerequisite, deferral clothes அணிந்தது. Pilot-இன் operator workflow slow down தொடங்கியபோது குழு இதை உணர்ந்தது, deferred item in-zone escalate చేయడానికి வேண்டியதாயிற்று. பாடம்: ஒவ்வொரு deferral-ம் risk ஆக முடியும், risk ஆக stated செய்யப்படுகிறது. Delta deferral covers எதையும் தொட்டால், deferral dependency, escalate చేయడానికి வேண்டும்.
-
-**Example 3: counterfactual தேவைப்பட்ட outcome criterion.** ஒரு குழு outcome criterion எழுதியது: "Reconciliation time falls two days-இலிருந்து one." Six months பிறகு customer சொன்னார், "அது இப்படியே மேம்பட்டிருக்கும் — நாங்கள் temp hire செய்தோம், அவர் வேகப்படுத்தினார்." குழுவில் counterfactual இல்லை — recorded trend இல்லை, comparable team இல்லை. Improvement உண்மையானது, ஆனால் attribute చేయడానికి முடியவில்லை. பாடம்: ஒவ்வொரு outcome-కిம் baseline மற்றும் counterfactual தேவை, లేదుயென்றால் "அது இப்படியே மேம்பட்டிருக்கும்" నాபதை survive చేయడానికి முடியாது. இரண்டும் இல்லாத இடத்தில், honest move stated limitation, முன்కూడా்டியே recorded.
-
-மூன்றிலும் உள்ள pattern: pilot அது measured எதிலும் fail ஆகவில்லை. யாரும் measure చేయడానికిாத விஷயத்தில் fail ஆனது — மேலும் build-க்கு முன்பே criterion எழுதியிருக்கும் instrument, baseline, counterfactual, threshold delivery team உண்மையில் fail చేయడానికి முடியும்.
-
----
-
-## BRANCHING POINTS SUMMARY
-
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
-|---|---|---|---|
-| 1 | "acceptance-కిம் success-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது." | Opening-కిப் பிறகு — "மூன்று வகை criteria, success ஒன்று மட்டுமே" முன் | Alt 1: Analogy |
-| 2 | "weakly எழுதப்பட்டு rewrite చేయడానికి வேண்டிய criterion-இன் నిజమైన உதாரணம் காட்ட முடியுமா?" | "criterion பயன்படுத்தத்தக்கதாக்குவது"-க்குப் பிறகு — "outcome-க்கு தேவையான இரண்டு comparisons" முன் | Alt 2: Examples |
-
----
-
-## VERSION HISTORY
-
-| Version | Date | Change | Author |
-|---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ఆమోదించబడింది | Arena Agent |

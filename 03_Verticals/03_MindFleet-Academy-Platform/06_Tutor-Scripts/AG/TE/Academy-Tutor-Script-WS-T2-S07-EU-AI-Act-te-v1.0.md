@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S07 — EU AI Act — Tutor Script (Telugu)
+title: WS-T2-S07 — EU AI Act — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S07
 tier: 2
 sequence: 7
@@ -9,259 +9,238 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 7)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md
-estimated_audio_duration: 11 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
+estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
 recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S07: యూరోపియన్ యూనియన్ ఏ ఐ చట్టం (E U A I Act)
 
-# Tutor Script — WS-T2-S07: E U A I Act (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 7 கான உரையாடல் வடிவ ஸ்கிரிப் — E U A I Act-ன் risk-based classification system, banned practices, transparency obligations, aur Quintuple framework-ல் அதன் operational alignment-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 7 బోధించే వాయిస్ ట్యూటర్ — యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క రిస్క్ శ్రేణులు, బాధ్యతలు మరియు ప్రపంచ ప్రభావం, నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్‌ను ఐరోపా సమాఖ్య చట్టపరమైన బాధ్యతలతో అనుసంధానించడం.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary pedagogical narrative. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — The Regulation That Defines A I Risk Categories
+### ప్రారంభం — ప్రతిదాన్నీ మార్చేసిన చట్టం
 
-Last session aapne N I S T A I RMF learn kiya. Aaj aap woh regulation dekhenge jo woh framework implement karne ke under use hota hai — the E U A I Act. Yeh global A I governance ka sabse significant legal instrument hai. 8 February 2025 se lagataar apply hota raha hai, aur 2 August 2026 tak pura apply ho jayega.
+2024 జూలై 12న అధికారిక జర్నల్‌లో ప్రచురించబడిన యూరోపియన్ యూనియన్ ఏ ఐ చట్టం, కృత్రిమ మేధస్సు కోసం ప్రపంచంలోనే మొట్టమొదటి సమగ్ర చట్టపరమైన ఫ్రేమ్‌వర్క్. ఇది కేవలం నియమాలను మాత్రమే సృష్టించలేదు — ప్రపంచవ్యాప్తంగా ప్రతి సంస్థ ఏ ఐ రిస్క్ గురించి ఎలా ఆలోచిస్తుందో మార్చేసింది.
 
-E U A I Act A I systems ko risk-based tiers mein classify karti hai. Tiers actions determine karte hain. Tiers rules determine karte hain. Tiers accountability determine karte hain.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టానికి ముందు, ఏ ఐ పాలన స్వచ్ఛందంగా ఉండేది. నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ వంటి ఫ్రేమ్‌వర్క్‌లను సంస్థలు ఉత్తమ అభ్యాసం కాబట్టి అనుసరించాయి. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం తర్వాత, ఐరోపా సమాఖ్యలో పనిచేసే లేదా దానిలోకి ఏ ఐ వ్యవస్థలను విక్రయించే ఎవరికైనా ఏ ఐ పాలన చట్టపరమైన బాధ్యతగా మారింది.
 
-Quintuple framework E U A I Act ka align karta hai risk-based approach — Governance Cycle euphemism nahi hai. Yeh tiers ko operational actions mein translаtе karti hai.
+ఈ చట్టం ప్రభావం ప్రపంచవ్యాప్తమైనది. ఒక భారతీయ ఎన్‌బిఎఫ్‌సి ఐరోపా సమాఖ్యలో పనిచేయకపోవచ్చు. కానీ ఇది యూరోపియన్ కంపెనీ అభివృద్ధి చేసిన ఏ ఐ వ్యవస్థను ఉపయోగిస్తుంటే, లేదా దాని ఏ ఐ వ్యవస్థ ఐరోపా కస్టమర్లకు విక్రయించబడితే, లేదా దాని ఏ ఐ నిర్ణయాలు ఐరోపా నివాసితులను ప్రభావితం చేస్తే — యూరోపియన్ యూనియన్ ఏ ఐ చట్టం వర్తిస్తుంది. చట్టం యొక్క సరిహద్దులు దాటిన పరిధి అంటే ఏ సంస్థ కూడా నిజంగా దాని పరిధికి వెలుపల లేదు.
 
-### The Risk-Based Classification System
+### మూడు శ్రేణుల రిస్క్ వర్గీకరణ
 
-E U A I Act chaar risk categories mein A I systems classify karti hai. Har category represent karti hai ek governance intensity level.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ఏ ఐ వ్యవస్థలను నాలుగు రిస్క్ వర్గాలుగా వర్గీకరిస్తుంది, మూడు శ్రేణులు నిర్దిష్ట బాధ్యతలను కలిగి ఉంటాయి:
 
-**1. Unacceptable Risk — Banned Practices (Article 5)**
+**ఆమోదయోగ్యం కాని రిస్క్ — నిషేధించబడినవి (Unacceptable Risk — Prohibited)**
+భద్రత, జీవనోపాధి మరియు హక్కులకు స్పష్టమైన ముప్పుగా భావించే ఏ ఐ వ్యవస్థలు నిషేధించబడ్డాయి. ఇందులో ఇవి ఉన్నాయి:
+- ప్రభుత్వాల సామాజిక స్కోరింగ్
+- బహిరంగ ప్రదేశాలలో రియల్ టైమ్ రిమోట్ బయోమెట్రిక్ గుర్తింపు
+- కేవలం ప్రొఫైలింగ్ ఆధారంగా ప్రిడిక్టివ్ పోలీసింగ్
+- దోపిడీ పద్ధతులను ఉపయోగించి ప్రజలను తారుమారు చేయడం
 
-Is category mein A I practices completely banned hain. Risk zerotolerance hai. Har nind wala member ka respect Not a single exemption except in highly constrained cases — yeh category impossible to comply with otherwise — same thing. Yeh practices legally prohibited hain kyunki woh fundamentally incompatible hain fundamental rights aur democratic values se.
+ఈ వ్యవస్థలు "నియంత్రించబడవు" — అవి చట్టవిరుద్ధం. అంతే.
 
-Banned practices include karti hain:
+**అధిక రిస్క్ — నియంత్రించబడినవి (High Risk — Regulated)**
+అధిక-ప్రమాదకరంగా వర్గీకరించబడిన ఏ ఐ వ్యవస్థలు విస్తరణకు ముందు కఠినమైన బాధ్యతలను పాటించాలి. వీటిలో ఇవి ఉన్నాయి:
+- రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్
+- డేటా గవర్నెన్స్
+- పారదర్శకత
+- మానవ పర్యవేక్షణ
+- ఖచ్చితత్వం, దృఢత్వం మరియు సైబర్‌సెక్యూరిటీ
+- అనుగుణ్యత అంచనా
+- యూరోపియన్ యూనియన్ డేటాబేస్‌లో నమోదు
 
-- **Social scoring** — Government or private actors A I use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based, ek universal scoring system ke under. Yeh applies saree citizens ko regardless of context. Yeh leads to discriminatory exclusion.
-- **Untargeted facial image scraping** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-- **Manipulative social scoring** — Deceptive techniques use karte hue, human behaviour ko distort ya manipulate, yeh individual weakness ya vulnerability exploit karte hue — harming physical, mental, or behavioural health.
-- **Predictive policing based solely on profiling** — Statistical inferences, individual location, or characteristics ke solely based, crime commission probability analyse karte hue — PETs (Predictive Policing Using A I) operational use from trained neural networks profiling ko target karte hue.
-- **Emotion recognition in workplaces and educational institutions** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect karte hue — badha kara defective classification.
-- **Biometric categorisation based on sensitive attributes** — Biometric systems human characteristics ke based classify ya categorise karte hue, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-- **Some circumstances-specific biometric identification** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — ki allowed hai, ek exhaustive list ke under.
+అధిక-ప్రమాదకర వర్గాలలో ఇవి ఉన్నాయి: ఉపాధి నిర్ణయాలు, క్రెడిట్ స్కోరింగ్, ముఖ్యమైన సేవలు (క్రెడిట్, భీమా, ఆరోగ్య సంరక్షణ), చట్ట అమలు మరియు క్లిష్టమైన మౌలిక సదుపాయాలలో ఉపయోగించే ఏ ఐ.
 
-**2. High Risk — The Regulated Tier (Annex III + Annex I)**
+**పరిమిత రిస్క్ — పారదర్శకత బాధ్యతలు (Limited Risk — Transparency Obligations)**
+పరిమిత రిస్క్ ఉన్న ఏ ఐ వ్యవస్థలు పారదర్శకత బాధ్యతలను పాటించాలి — వినియోగదారులు తాము ఏ ఐ తో సంభాషిస్తున్నారని తెలుసుకోవాలి. ఇందులో చాట్‌బాట్‌లు, డీప్‌ఫేక్‌లు మరియు భావోద్వేగ గుర్తింపు వ్యవస్థలు ఉన్నాయి.
 
-High-risk A I systems woh hain jo significant adverse impact on health, safety, ya fundamental rights of people produce kar sakte hain. Yeh ban nahi hain, lekin strict obligations hain.
+**కనిష్ట రిస్క్ — నిర్దిష్ట బాధ్యతలు లేవు (Minimal Risk — No Specific Obligations)**
+కనిష్ట రిస్క్ ఉన్న ఏ ఐ వ్యవస్థలకు చట్టం కింద నిర్దిష్ట బాధ్యతలు లేవు. ఇందులో చాలా ఏ ఐ అప్లికేషన్లు ఉన్నాయి — స్పామ్ ఫిల్టర్లు, ఏ ఐ సహాయక గేమ్‌లు మరియు సారూప్యమైనవి.
 
-E U A I Act Annex III pe specific high-risk use cases ke list rakhti hai:
+### అధిక-రిస్క్ బాధ్యతలు — ఆరు ప్రధాన అవసరాలు
 
-- **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-- **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein A I.
-- **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
-- **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-- **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
-- **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-- **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
-- **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
+అధిక-ప్రమాదకర ఏ ఐ వ్యవస్థల కోసం, యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ఆరు ప్రధాన బాధ్యతలను నిర్దేశిస్తుంది:
 
-**3. Limited Risk — Transparency Obligations (Article 50)**
+**రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్ (Risk Management System)** — ప్రొవైడర్ తప్పనిసరిగా ఏ ఐ సిస్టమ్ జీవిత చక్రం అంతటా రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్‌ను ఏర్పాటు చేయాలి, అమలు చేయాలి, డాక్యుమెంట్ చేయాలి మరియు నిర్వహించాలి. ఇది నేరుగా నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ యొక్క మ్యాప్ మరియు మెజర్ విధులకు మ్యాప్ అవుతుంది.
 
-Limited-risk A I systems woh hain jo transparency obligations ke under aate hain. Yeh ban nahi hain, high-risk obligations bhi nahi apply hote — bas woh utilisation certain ways mein transparent hona chahiye.
+**డేటా గవర్నెన్స్ (Data Governance)** — శిక్షణ, ధృవీకరణ మరియు పరీక్ష డేటాసెట్‌లు నాణ్యతా ప్రమాణాలను చేరుకోవాలి. అవి సంబంధితమైనవిగా, ప్రాతినిధ్యంగా, లోపం లేనివిగా మరియు సంపూర్ణంగా ఉండాలి. ఇది పీరియాడిక్ టేబుల్ యొక్క ఎమ్-2 (శిక్షణ డేటా విషపూరితం) మరియు ఎమ్-3 (డేటా డ్రిఫ్ట్) నష్టాలకు మ్యాప్ అవుతుంది.
 
-Article 50 pe specific transparency obligations rakhti hai:
+**పారదర్శకత (Transparency)** — వినియోగదారులు దాని అవుట్‌పుట్‌ను సరిగ్గా అర్థం చేసుకునేలా ఏ ఐ సిస్టమ్ తగినంత పారదర్శకంగా రూపొందించబడాలి. ఇందులో సిస్టమ్ సామర్థ్యాలు, పరిమితులు మరియు ఉద్దేశించిన ప్రయోజనం గురించిన స్పష్టమైన సమాచారం ఉంటుంది.
 
-- **Chatbots and conversational A I** — Users ko inform karna chahiye ki woh A I-driven hai, ek machine se baat kar rahe hain, not a real human — clear, prominent, machine-readable way mein, har conversation ke start pe, before user interacts.
-- **Emotion recognition systems** — System jo human emotions detect karti hai, use karte waale people ko inform karna chahiye ki system emotion recognition use karti hai, before woh use hoti hai — har time.
-- **Biometric categorisation systems** — Systems jo biometric data use karti hain — gender, race, ethnicity, religion, sexual orientation — sensitive attributes ke based categorise karne ke liye — wahan transparency requirement hai.
-- **Deepfakes and synthetic content** — Generative A I systems producing deepfake images, videos, audio, ya text, original source, identity, ya authenticity distort ya fabricate karte hue — content ko machine-readable tag karna chahiye, artificially generated ya manipulated hone ke liye.
-- **A I-generated content labelling** — Commercial publications global circulation mein A I-generated texts publication, human review required? Machine-readable format mein mark karna chahiye, except if authorial work highly substantive contribution that doesn't qualify as fully automated.
-- **Human oversight obligations** — Transparency obligations ke under aane waale systems ko robust, secure, generally applicable, machine-readable format use karna chahiye — logs embed karna chahiye, basic logging capabilities.
+**మానవ పర్యవేక్షణ (Human Oversight)** — సమర్థవంతమైన మానవ పర్యవేక్షణను అనుమతించేలా ఏ ఐ వ్యవస్థ రూపొందించబడాలి. మానవులు వ్యవస్థ అవుట్‌పుట్‌ను అర్థం చేసుకోగలగాలి, దానిని భర్తీ చేయగలగాలి లేదా విస్మరించగలగాలి మరియు స్టాప్ బటన్ లేదా సారూప్య ప్రక్రియ ద్వారా సిస్టమ్‌ను నిలిపివేయగలగాలి. ఇది గవర్నెన్స్ సైకిల్ యొక్క ఆమోదం మరియు అమలు & పర్యవేక్షణ దశలకు మ్యాప్ అవుతుంది.
 
-**4. Minimal Risk — No Specific Obligations**
+**ఖచ్చితత్వం, దృఢత్వం మరియు సైబర్‌సెక్యూరిటీ (Accuracy, Robustness, and Cybersecurity)** — ఏ ఐ సిస్టమ్ తగిన స్థాయి ఖచ్చితత్వం, దృఢత్వం మరియు సైబర్‌సెక్యూరిటీని సాధించాలి. ఇది ఒవాస్ప్ యొక్క LLM02, LLM05 మరియు LLM08 లకు మ్యాప్ అవుతుంది.
 
-Minimal-risk A I systems woh hain jo phobia, spam filter, ya game recommendation jaise hain. E U A I Act ke under yeh banned nahi hain, specific obligations bhi nahi hain, Lekin yeh voluntary codes of conduct follow kar sakte hain — transparency, fairness, accountability — although yeh optional hain.
+**అనుగుణ్యత అంచనా (Conformity Assessment)** — మార్కెట్లో అధిక-రిస్క్ ఏ ఐ వ్యవస్థను ఉంచడానికి ముందు, ప్రొవైడర్ తప్పనిసరిగా అనుగుణ్యత అంచనా ప్రక్రియను నిర్వహించాలి. ఇందులో సి ఇ మార్కింగ్, సాంకేతిక డాక్యుమెంటేషన్ మరియు యూరోపియన్ యూనియన్ డేటాబేస్‌లో నమోదు ఉన్నాయి.
 
-### Transparency Obligations — Additional Context
+[శాఖ: "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం టి ఎ పి టైర్డ్ అధికారానికి ఎలా మ్యాప్ అవుతుంది?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-Article 50 ke under, high-risk A I systems ko specific transparency obligations rakhti hai:
+### ప్రపంచ ప్రభావం — సరిహద్దులు దాటిన పరిధి
 
-- **User-facing documentation** — Users ko system capabilities, limitations, aur intended purpose ke baare mein inform karna chahiye — clear, comprehensive, user-friendly manner mein.
-- **Impact assessment disclosures** — Deployers with high-risk A I systems ko fundamental rights impact assessment (FRIA) pe records rakhna chahiye, woh regular check ke under chalna chahiye, aur Dutch Authority (national supervisory authority) ke saath share karna chahiye.
-- **Human oversight measures** — High-risk systems ko human oversight measures implement karni chahiye, woh clear aur transparent hone chahiye.
-- **Monitoring, logging, and audit** — High-risk systems ko automatic logging capabilities rakhna chahiye, monitoring mechanisms, aur periodic audits.
-- **Accuracy, robustness, and cybersecurity** — High-risk systems ko accurate, robust, aur cybersecurity standards meet karna chahiye.
-- **Risk management** — High-risk systems ko risk management system apply karna chahiye — risk identification, analysis, aur mitigation — har nind waale stage ke under.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క ఎక్స్‌ట్రాటెరిటోరియల్ నిబంధనల ప్రకారం ఇది వర్తిస్తుంది:
+1. యూరోపియన్ యూనియన్ మార్కెట్లో ఏ ఐ వ్యవస్థలను ఉంచే ప్రొవైడర్లు (ప్రొవైడర్ ఎక్కడ స్థాపించబడిందనే దానితో సంబంధం లేకుండా)
+2. యూరోపియన్ యూనియన్‌లో ఉన్న ఏ ఐ వ్యవస్థల విస్తరణదారులు
+3. ఏ ఐ వ్యవస్థ యొక్క అవుట్‌పుట్ యూరోపియన్ యూనియన్‌లో ఉపయోగించబడితే యూరోపియన్ యూనియన్ వెలుపల ఉన్న ప్రొవైడర్లు మరియు విస్తరణదారులు
 
-### Article 5 — Banned Practices (Detail)
+ఇది వాస్తవ ప్రపంచ ప్రమాణాన్ని సృష్టిస్తుంది. భారతీయ వినియోగదారుల కోసం ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అభివృద్ధి చేస్తున్న భారతీయ ఎన్‌బిఎఫ్‌సి చట్టబద్ధంగా యూరోపియన్ యూనియన్ ఏ ఐ చట్టానికి కట్టుబడి ఉండకపోవచ్చు. కానీ ఎన్‌బిఎఫ్‌సి యొక్క ఏ ఐ విక్రేత యూరోపియన్ అయితే, లేదా ఎన్‌బిఎఫ్‌సి ఐరోపా కస్టమర్లకు ఆర్థిక సేవలను ఎగుమతి చేస్తే, లేదా ఎన్‌బిఎఫ్‌సి యొక్క ఏ ఐ నిర్ణయాలు ఐరోపా నివాసితులను ప్రభావితం చేస్తే — యూరోపియన్ యూనియన్ ఏ ఐ చట్టం వర్తిస్తుంది.
 
-Article 5 pe ban karda 下乡 practices exhaustive hain. Isliye details matter. Woh practices prohibited hain kyunki woh fundamentally incompatible hain fundamental rights se:
+ఈ చట్టం అనుగుణ్యత అంచనా అవసరాన్ని కూడా సృష్టిస్తుంది, ఇది తప్పనిసరిగా నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ అమరికను తప్పనిసరి చేస్తుంది. యూరోపియన్ యూనియన్ ఏ ఐ చట్టానికి అనుగుణంగా ఏ ఐ సిస్టమ్‌ను ధృవీకరించడానికి, మీరు రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్ (నిస్ట్ మ్యాప్), డేటా గవర్నెన్స్ (నిస్ట్ మ్యాప్), పారదర్శకత (నిస్ట్ మెజర్), మానవ పర్యవేక్షణ (నిస్ట్ మేనేజ్) మరియు ఖచ్చితత్వాన్ని (నిస్ట్ మెజర్) ప్రదర్శించాలి. నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ద్వారా అవసరం లేదు — కానీ ఇది సమ్మతికి అత్యంత ఆచరణాత్మక రోడ్‌మ్యాప్.
 
-1. **Social scoring (Article 5(1)(c))** — Government ya private actors A I use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based — yeh system applies saree citizens ko, regardless of context — yeh leads to discriminatory exclusion.
-2. **Untargeted facial image scraping (Article 5(1)(b))** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-3. **Manipulative techniques (Article 5(1)(a))** — Deceptive techniques use kartе huе, human behaviour ko distort ya manipulate — individual weakness ya vulnerability exploit karte hue — harming physical, mental, or behavioural health.
-4. **Predictive policing (Article 5(1)(h))** — Statistical inferences, individual location, ya characteristics ke solely based, crime commission probability analyse karte hue — PETs profiling operational use trained neural networks profiling ko target kartе huе.
-5. **Emotion recognition in workplaces (Article 5(1)(f))** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect kartе hue — badha kara defective classification.
-6. **Biometric categorisation based on sensitive attributes (Article 5(1)(g))** — Biometric systems human characteristics ke based classify ya categorise karte hue, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-7. **Specific biometric identification (Article 5(1)(i))** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — allowed hai, ek exhaustive list ke under.
+### ఎంటర్‌ప్రైజ్ కేస్ స్టడీ — ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్
 
-### Annex III — High-Risk Use Cases (Detail)
+ఒక ₹480 కోట్ల భారతీయ ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేసింది. ఎన్‌బిఎఫ్‌సి పూర్తిగా భారతదేశంలో పనిచేస్తున్నప్పటికీ, ఇది మూడు కారణాల వల్ల యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరికను అమలు చేసింది:
 
-Annex III pe 8 categories ke list rakhti hai high-risk use cases ke:
+1. **విక్రేత సమ్మతి:** ఎన్‌బిఎఫ్‌సి యొక్క ఏ ఐ ప్లాట్‌ఫారమ్ విక్రేత యూరోపియన్. విక్రేత ఒప్పంద షరతుగా యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరికను ప్రదర్శించాలని ఎన్‌బిఎఫ్‌సిని కోరింది.
+2. **పెట్టుబడిదారుల అంచనాలు:** ఎన్‌బిఎఫ్‌సి పెట్టుబడిదారులలో యూరోపియన్ సంస్థలు ఉన్నాయి. పెట్టుబడి షరతుగా ఐరోపా ప్రమాణాలతో ఏ ఐ గవర్నెన్స్ అమరికను వారు కోరారు.
+3. **ఉత్తమ అభ్యాసం:** యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరిక అనేది అందుబాటులో ఉన్న అత్యంత సమగ్రమైన పాలనా ఫ్రేమ్‌వర్క్ అని ఎన్‌బిఎఫ్‌సి నాయకత్వం గుర్తించింది — భారతీయ కార్యకలాపాలకు కూడా.
 
-1. **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-2. **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein A I.
-3. **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
-4. **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-5. **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
-6. **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-7. **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
-8. **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
+ఎన్‌బిఎఫ్‌సి యొక్క యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరిక ప్రక్రియ:
 
-Article 6 pe additional high-risk classification rakhti hai: Annex I products (machines, appliances, equipment) with A I components,欧盟 product safety legislation (machinery, medical devices, aviation, vehicle, marine equipment) jo high-risk hain, aur textile products.
+**రిస్క్ వర్గీకరణ:** ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థ అధిక-ప్రమాదకరమైనదిగా వర్గీకరించబడింది (క్రెడిట్ స్కోరింగ్ చట్టం యొక్క అనెక్స్ III లో స్పష్టంగా జాబితా చేయబడింది).
 
-### Article 9 — Risk Management System
+**రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్:** ఎన్‌బిఎఫ్‌సి నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ యొక్క మ్యాప్ మరియు మెజర్ విధులను అమలు చేసింది. నష్టాలను వర్గీకరించడానికి పీరియాడిక్ టేబుల్ ఉపయోగించబడింది. జి-1 (పక్షపాత తీర్పు, ఎస్4) మరియు హెచ్-3 (మానవ పర్యవేక్షణ అసమర్థత, ఎస్4) ప్రాథమిక నష్టాలు.
 
-Article 9 pe high-risk A I systems ko risk management system establish karna required karti hai:
+**డేటా గవర్నెన్స్:** ప్రాతినిధ్యం కోసం శిక్షణ డేటా ధృవీకరించబడింది. మోడల్ మూల్యాంకనానికి జనాభా పక్షపాత పరీక్ష జోడించబడింది. విషపూరిత నష్టాల కోసం డేటా పైప్‌లైన్ ఆడిట్ చేయబడింది.
 
-1. **Risk identification** — Risks identify karna chahiye system ke use ke baare mein, system design aur development, aur context change ke saath system lifecycle har stage ke under.
-2. **Risk analysis and evaluation** — Identified risks analysis karna chahiye, risk severity evaluate karna chahiye, aur system European and national standards ko satisfy karna chahiye.
-3. **Risk mitigation measures** — Appropriate measures implement karni chahiye, risk reduce karne ke liye.
-4. **Risk management measures** — Measures implement karni chahiye, risk manage karne ke liye.
-5. **Documentation and justification** — Har measure ko document karna chahiye, woh justified hona chahiye — minimum risk risk index evaluate karne ke liye.
-6. **Accuracy, robustness, and cybersecurity** — System accurate, robust, aur cybersecurity standards meet karni chahiye.
-7. **Resilience and fallback mechanisms** — System kaam kar sakta hai system failure ya unexpected environment changes ke saath — fallback mechanisms rakhna chahiye.
-8. **Human oversight** — Human oversight measures implement karni chahiye — system aapke har task ke standard operations ko safely handle kar sake.
-9. **Transparency** — User-facing documentation, impact assessment disclosures, human oversight measures, monitoring, logging, aur audit — clear aur transparent manner mein.
+**మానవ పర్యవేక్షణ:** టి ఎ పి టైర్డ్ అథారిటీ అమలు చేయబడింది — ఏ ఐ సిస్టమ్ క్రెడిట్ నిర్ణయాలను సిఫార్సు చేయగలదు, కానీ ₹5 లక్షల కంటే ఎక్కువ ఉన్న అన్ని నిర్ణయాలకు మానవ ఆమోదం అవసరం. ఏ ఐ సిస్టమ్ సిఫార్సులు విశ్వసనీయత స్థాయిలను కలిగి ఉన్నాయి మరియు లోన్ అధికారులు వారి సమీక్షను డాక్యుమెంట్ చేయవలసి వచ్చింది.
 
-### Quintuple Framework's E U A I Act Alignment
+**అనుగుణ్యత అంచనా:** ఎన్‌బిఎఫ్‌సి యొక్క ఏ ఐ విక్రేత అనుగుణ్యత అంచనాను నిర్వహించారు. ఎన్‌బిఎఫ్‌సి సాంకేతిక డాక్యుమెంటేషన్, రిస్క్ వర్గీకరణ మరియు మానవ పర్యవేక్షణ ఆధారాలను అందించింది.
 
-E U A I Act aapke Quintuple Governance Cycle alignment operational structure provide karti hai. Risk classification tiers Governance Cycle ke actions determine karte hain:
+ఫలితం: ఎన్‌బిఎఫ్‌సి చట్టబద్ధంగా అవసరం లేనప్పటికీ యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరికను సాధించింది — ఎందుకంటే అది సరైన పని మరియు దాని వాటాదారులు దానిని డిమాండ్ చేశారు.
 
-**Unacceptable Risk (Banned)** → Governance Cycle prohibits all drafts and actions in banned categories. Prohibition enforced through Draft validation and Pre-Execute validation gates.
+[శాఖ: "ఒక సంస్థ యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-**High Risk** → Governance Cycle demands full Governance Cycle lifecycle with all quality gates applicable at every transition. An action with high-risk classification cannot be drafted without documentation, cannot be approved without committee review and threshold check, cannot be executed without TAP tiered authority, and cannot be continued without real-time monitoring and retrospective audit.
+### యూరోపియన్ యూనియన్ ఏ ఐ చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్
 
-**Limited Risk** → Governance Cycle demands appropriate risk assessment at Draft stage, Approve stage threshold check, aur Execute & Monitor stage real-time monitoring — proportional to risk classification.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క బాధ్యతలు క్వింటుపుల్ ఫ్రేమ్‌వర్క్‌కు స్పష్టంగా మ్యాప్ అవుతాయి:
 
-**Minimal Risk** → Governance Cycle applies without restrictions. Risk assessment, threshold checks, monitoring, aur audits — full Governance Cycle pipeline.
+**యూరోపియన్ యూనియన్ ఏ ఐ చట్టం హై-రిస్క్ బాధ్యతలు → క్వింటుపుల్ అమలు**
+- రిస్క్ మేనేజ్‌మెంట్ సిస్టమ్ → గవర్నెన్స్ సైకిల్ దశలు 1–2 (డ్రాఫ్ట్, ఆమోదం) + పీరియాడిక్ టేబుల్ రిస్క్ వర్గీకరణ
+- డేటా గవర్నెన్స్ → పీరియాడిక్ టేబుల్ ఎమ్-2, ఎమ్-3 నష్టాలు + క్రాస్-టెనెంట్ ఐసోలేషన్
+- పారదర్శకత → ప్రోటోకాల్ స్టాక్ అవుట్‌పుట్ ధృవీకరణ + విశ్వాస ప్రాతినిధ్యం
+- మానవ పర్యవేక్షణ → టి ఎ పి టైర్డ్ అథారిటీ + గవర్నెన్స్ సైకిల్ దశ 2 (ఆమోదం)
+- ఖచ్చితత్వం, దృఢత్వం, సైబర్‌సెక్యూరిటీ → ఒవాస్ప్ దుర్బలత్వ నివారణ + పీరియాడిక్ టేబుల్ ఎమ్-1, ఎమ్-7 నష్టాలు
+- అనుగుణ్యత అంచనా → గవర్నెన్స్ సైకిల్ దశ 4 (ఆడిట్) + మార్పులేని ఆడిట్ ట్రయల్
 
-### Enterprise Case Study — European Bank Compliance Implementation
+[శాఖ: "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
 
-€2 billion European retail bank A I customer service deployment (not a financial sector decision) ke liye E U A I Act compliance implement kiya. Bank yeh ensure kiya ki woh full risk-based tiers ka mapping kare.
+### క్యాప్‌స్టోన్ సహకారం — వి1 యూరోపియన్ యూనియన్ ఏ ఐ చట్ట సమ్మతి అంచనా
 
-Bank ke paas high-risk classifications mein multiple include the: creditworthiness (Annex III), biometric identification (Annex III), aur risk management (Article 9).
+ఈ సెషన్ మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి1 కళాఖండానికి మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం మీ యూరోపియన్ యూనియన్ ఏ ఐ చట్ట సమ్మతి అంచనా అవసరం.
 
-Implementation:
+నేటి పని: మీ యూరోపియన్ యూనియన్ ఏ ఐ చట్ట సమ్మతి అంచనాను సృష్టించండి. మొదట, చట్టం యొక్క రిస్క్ శ్రేణుల క్రింద మీ విస్తరణను వర్గీకరించండి. అధిక-రిస్క్ అయితే, మీ విస్తరణ ఆరు ప్రధాన బాధ్యతలలో ప్రతిదానిని ఎలా తీరుస్తుందో పేర్కొనండి. అప్పుడు మీ యూరోపియన్ యూనియన్ ఏ ఐ చట్ట సమ్మతిలో మూడు అత్యధిక ప్రాధాన్యత కలిగిన అంతరాలను గుర్తించండి.
 
-- **GOVERN:** Bank E U A I Act-mandated governance structures establish kiye: A I oversight committee, compliance officer, Article 9-mandated risk management system, Article 6(3) human oversight policies.
-- **MAP:** Bank E U A I Act-mandated risk classification performed: Annex III categories ke under mapping, Article 5 banned practices check, Article 50 transparency requirements, Annex III high-risk use cases.
-- **MEASURE:** Bank Article 9-mandated risk analysis aur evaluation performed: system accuracy, robustness, cybersecurity, transparency, aur human oversight effectiveness quantified.
-- **MANAGE:** Bank Article 9-mandated risk mitigation measures implement kiye: risk treatment plans, monitoring mechanisms, aur audit schedules.
+### ముగింపు — సెషన్ 8 కి ముందు ఆలోచించవలసిన విషయాలు
 
-Implementation bank ko E U A I Act full compliance dene mein successful raha. Bank approve ke liye Commission ki pre-approval prospect ko nahi bheji.
+సెషన్ 8 భారతీయ ఏ ఐ గవర్నెన్స్ విధాన చట్రాన్ని బోధిస్తుంది — భారతదేశ నియంత్రణ ముఖచిత్రం ఏ ఐ ని ఎలా నిర్వహిస్తుంది మరియు ఇది యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది.
 
-### Capstone Contribution — V1 Deployment Classification Matrix
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-Yeh session aapke V1 A I Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke deployment classification matrix chahiye:
-
-1. Aapke chosen deployment ke liye E U A I Act tiers (banned, high-risk, limited-risk, minimal-risk) map karo.
-2. Har tier ke under applicable obligations specify karo.
-3. Aapke Quintuple Governance Cycle alignment specify karo — Governance Cycle gates har tier ke under applicable.
-4. Aapke compliance gaps identify karo — where your deployment diverges from E U A I Act requirements.
-
-### ముగింపు — Session 8 Se Pehle Sochna
-
-Session 8 Indian A I Governance Laws sikhayega — woh regulatory frameworks jo India mein A I deployments apply karte hain.
-
-Teen questions aapke samajhne ke liye:
-
-1. E U A I Act-ki high-risk classification — what makes an A I system "high-risk" nahin hai?
-2. Transparency obligations kab apply hote hain — chatbots, emotion recognition, aur deepfakes mein?
-3. Governance Cycle E U A I Act tiers ko operational actions mein kaise translаtе karta hai?
+1. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క సరిహద్దులు దాటిన పరిధి దీనిని ప్రపంచ ప్రమాణంగా ఎందుకు చేస్తుంది?
+2. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క అధిక-రిస్క్ వర్గీకరణ పీరియాడిక్ టేబుల్ యొక్క ఎస్4-ఎస్5 స్థాయిలతో ఎలా పోలుస్తుంది?
+3. యూరోపియన్ యూనియన్ ఏ ఐ చట్ట సమ్మతికి నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ అమరిక ఎందుకు అవసరం?
 
 ---
 
-## ALTERNATIVE 1: ANALOGY
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?"
-> **Purpose:** Banned practices concept simple terms mein samjhao.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం టి ఎ పి టైర్డ్ అధికారానికి ఎలా మ్యాప్ అవుతుంది?"
+> **ఉద్దేశం:** చట్టపరమైన బాధ్యత మరియు సాంకేతిక అమలు మధ్య సంబంధాన్ని వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Traffic rules ke baare mein socho. Kuch rules hamesha apply hote hain — red light pe ruko, stop sign pe ruko, speed limit ka paas rakho. Kuch rules specific situations mein apply hote hain — school zones mein zyada slow chalna, highway pe overtake allowed hai. Kuch rules alag alag countries mein alag hain — US mein right turn on red allowed hai (certain conditions ke under), India mein allowed nahi.
+వంతెన నిర్మించడం లాంటిది ఆలోచించండి. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం "ఈ వంతెనపై మీరు తప్పనిసరిగా భద్రతా అడ్డంకులను కలిగి ఉండాలి" అని చెబుతుంది. అది చట్టపరమైన అవసరం. టి ఎ పి టైర్డ్ అధికారం ఆ అడ్డంకుల కోసం ఇంజనీరింగ్ వివరణ లాంటిది — అవి ఎంత ఎత్తుగా ఉండాలి, అవి ఏ పదార్థాలతో తయారు చేయబడ్డాయి, అవి ఎక్కడ ఉంచబడ్డాయి మరియు అవి ఎలా పనిచేస్తాయి.
 
-E U A I Act ke banned practices traffic rules zyada strict hain — red lights. Yeh rules kabhi apply nahi hote, kisi situation mein, kisi condition pe. Yeh sirf allow karte hain — jaise driving license ke liye medical exam karna — woh specific case mein allow hai, jaise terrorism ke liye biometric identification.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం చట్టపరమైన బాధ్యత: అధిక-ప్రమాదకర ఏ ఐ వ్యవస్థలు సమర్థవంతమైన మానవ పర్యవేక్షణను అనుమతించాలి. మానవులు అవుట్‌పుట్‌ను అర్థం చేసుకోగలగాలి, దానిని భర్తీ చేయగలగాలి మరియు వ్యవస్థను ఆపివేయగలగాలి.
 
-Social scoring — har nind waala member ko scoring — fundamentally incompatible hai kyunki yeh fundamental rights ko harm karta hai. Judicial authorities bhi sanction nahi de sakte. Yeh sirf allow karte hain — national security ke certain cases mein, wahan fundamental rights protect karna zaroori hai.
+టి ఎ పి టైర్డ్ అధికారం సాంకేతిక అమలు: ఏ ఐ వ్యవస్థకు ఎలాంటి అధికారం ఉంది, ఏ చర్యలకు మానవ ఆమోదం అవసరం మరియు డెలిగేషన్ ఎలా పనిచేస్తుందో ఇది ఖచ్చితంగా నిర్వచిస్తుంది. టి ఎ పి గ్రాడ్యుయేట్ అధికార స్థాయిలను సృష్టిస్తుంది — తరగతి 1 (తక్కువ రిస్క్, రివర్సిబుల్) స్వయంప్రతిపత్తితో ఉండవచ్చు, తరగతి 3 (అధిక రిస్క్, రివర్సిబుల్) క్రాస్-పర్సనా ఆమోదం అవసరం, తరగతి 4 (అధిక రిస్క్, తిరిగి మార్చలేనిది) మానవ ఆమోదం అవసరం, తరగతి 5 (విపత్తు) బహుళ పక్షాల ఆమోదం అవసరం.
 
-Untargeted facial image scraping — face recognition systems jo indiscriminately collect karte hain — yeh violation hai fundamental rights. Yeh allowed nahi hai kisi situation mein — kyunki yeh indiscriminate surveillance hai.
+సంబంధం: టి ఎ పి యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరాన్ని సాంకేతిక స్థాయిలో అమలు చేస్తుంది. చట్టం "మానవులు భర్తీ చేయగలగాలి" అని చెబుతుంది. టి ఎ పి "మానవులు ఎప్పుడు మరియు ఎలా భర్తీ చేస్తారో ఇక్కడ ఉంది — మరియు భర్తీ జరిగిందని నిరూపించే ఆడిట్ ట్రయల్ ఇక్కడ ఉంది" అని చెబుతుంది.
 
-Manipulative techniques — exploitation of vulnerability — yeh allow hai fundamental rights ke exploitation ke cases mein — yeh allowed nahi hai.
+టి ఎ పి లేకుండా, మానవ పర్యవేక్షణ అవసరం చట్టపరమైన పత్రంలోని ఒక వాక్యం మాత్రమే. టి ఎ పి తో, ఇది స్పష్టమైన అధికార సరిహద్దులు, ఎస్కిలేషన్ మార్గాలు మరియు ఆడిట్ ట్రయల్స్‌తో కూడిన కార్యాచరణ యంత్రాంగం.
 
-Predictive policing — statistical profiling — yeh allowed nahi hai kyunki yeh biased hota hai aur fundamental rights harm karta hai. Yeh allowed hai only certain cases mein — jaise terrorism, national security.
-
-Emotion recognition — workplaces aur educational institutions mein — yeh allowed nahi hai kyunki yeh people ko surveillance karta hai unki internal states ke under. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
-
-Biometric categorisation — sensitive attributes ke based — gender, race, ethnicity, religion, sexual orientation — yeh categorisation allowed nahi hai kyunki yeh discrimination karta hai. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
-
-Yeh sirf N I S T ka opinion nahi hai. Yeh human rights ka concept hai. E U A I Act yeh ensure karta hai ki A I systems fundamentally incompatible rights ke against nahi ja sakte — even in high-risk situations, even when deployed for national security.
+అదే నమూనా: యూరోపియన్ యూనియన్ ఏ ఐ చట్టం చట్టపరమైన బాధ్యతను అందిస్తుంది. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ — ప్రత్యేకంగా టి ఎ పి, గవర్నెన్స్ సైకిల్ మరియు ప్రోటోకాల్ స్టాక్ — సాంకేతిక అమలును అందిస్తుంది. చట్టం "ఏమిటి" అని చెబుతుంది. ఫ్రేమ్‌వర్క్ "ఎలా" అని చెబుతుంది.
 
 ---
 
-## ALTERNATIVE 2: ELI5
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-> **Trigger:** "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?"
-> **Purpose:** Annex III aur Annex I ke difference samjhao.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "ఒక సంస్థ యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?"
+> **ఉద్దేశం:** సమ్మతి పాటించకపోవడం వల్ల కలిగే పరిణామాలను సరళమైన భాషలో వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Annex III aur Annex I dono hi high-risk use cases ke list rakhte hain. Lekin woh dono alag alag tarike se.
+సరే, దీన్ని వేగంగా నడపడం లాగా ఆలోచించండి. మీరు చాలా వేగంగా డ్రైవ్ చేస్తే, మీకు జరిమానా విధించబడుతుంది. మీరు వేగంగా డ్రైవ్ చేస్తూనే ఉంటే, మీరు మీ లైసెన్స్ కోల్పోతారు. మీరు మద్యం సేవించి వేగంగా డ్రైవ్ చేస్తూ పట్టుబడితే, అది చాలా ఘోరంగా ఉంటుంది — పెద్ద జరిమానా, ఎక్కువ కాలం లైసెన్స్ సస్పెన్షన్, బహుశా జైలు.
 
-**Annex III** pe list rakhti hai woh use cases jo specific areas mein high-risk hote hain: biometric identification, critical infrastructure management, education, employment, access to essential services (credit scoring), law enforcement, migration, aur administration of justice. Yeh list specific use cases ke liye — chatbots nahi hai, education A I nahi hai, aur general computer vision nahi hai — lekin specific use cases hain.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం కూడా అదే విధంగా పనిచేస్తుంది. మీరు పాటించకపోతే:
 
-**Annex I** pe list rakhti hai woh products jo EU product safety legislation ke under aate hain: machinery, medical devices, toys, radio equipment, aviation, vehicles, marine equipment, aur textile products. Yeh list specific products ke liye — high-risk technologies jo already strict safety rules ke under aate hain, A I components ke saath.
+**చిన్న ఉల్లంఘనలు** — మీ ఏ ఐ చాట్‌బాట్‌ను ఏ ఐ గా లేబుల్ చేయకపోవడం వంటివి — మీకు జరిమానాను తెస్తాయి. జరిమానా గరిష్టంగా €7 మిలియన్లు లేదా మీ వార్షిక ప్రపంచ టర్నోవర్‌లో 1% వరకు ఉండవచ్చు, ఏది ఎక్కువైతే అది.
 
-**Difference:** Annex III pe use cases ke list hai. Annex I pe products ke list hai. High-risk A I systems dono annex mein include ho sakte hain — ya use case Annex III mein ho sakta hai, ya product Annex I mein ho sakta hai.
+**మితమైన ఉల్లంఘనలు** — అధిక-రిస్క్ ఏ ఐ సిస్టమ్ కోసం సరైన మానవ పర్యవేక్షణ లేకపోవడం వంటివి — మీకు పెద్ద జరిమానాను తెస్తాయి. గరిష్టంగా €15 మిలియన్లు లేదా మీ వార్షిక ప్రపంచ టర్నోవర్‌లో 3% వరకు.
 
-Practical implication yahan hai: agar aapka A I system woh use case hai jo Annex III mein list hai (jaise credit scoring, employment decisions, ya biometric identification), toh woh high-risk hai. agar aapka A I system woh product hai jo Annex I mein list hai (jaise medical device jo A I use karta hai, ya machinery equipment jo A I use karta hai), toh woh bhi high-risk hai.
+**తీవ్రమైన ఉల్లంఘనలు** — నిషేధించబడిన ఏ ఐ సిస్టమ్‌ను విస్తరించడం (సామాజిక స్కోరింగ్, తారుమారు చేసే ఏ ఐ) — మీకు అతిపెద్ద జరిమానాను తెస్తుంది. గరిష్టంగా €35 మిలియన్లు లేదా మీ వార్షిక ప్రపంచ టర్నోవర్‌లో 7% వరకు. €1 బిలియన్ ఆదాయం ఉన్న కంపెనీకి, అది €70 మిలియన్లు.
 
-Chahiye kisi bhi high-risk system ke liye full risk management obligations (Article 9), transparency obligations (Article 50), aur monitoring requirements (Article 72). High-risk classification itna far-reaching hai kyunki yeh yeh systems fundamental rights directly affect karte hain.
+కానీ జరిమానాలు ప్రారంభం మాత్రమే. సమ్మతి పాటించకపోవడం అంటే:
+- మీ ఏ ఐ సిస్టమ్ ఐరోపా సమాఖ్యలో విక్రయించబడదు — మీరు ఆ మార్కెట్‌ను కోల్పోతారు.
+- మీ ఏ ఐ సిస్టమ్ ఐరోపా సమాఖ్యలో విస్తరించబడదు — మీరు ఆ ఆదాయాన్ని కోల్పోతారు.
+- మీ ప్రతిష్ట దెబ్బతింటుంది — కస్టమర్లు మరియు పెట్టుబడిదారులు నమ్మకాన్ని కోల్పోతారు.
+- మీ భాగస్వాములు మరియు విక్రేతలు ఒప్పందాలను రద్దు చేసుకోవచ్చు — వారు సమ్మతి లేని ఏ ఐ తో సంబంధం కలిగి ఉండటానికి ఇష్టపడరు.
 
----
+నిజమైన ఖర్చు జరిమానా కాదు. ఇది కోల్పోయిన మార్కెట్ యాక్సెస్, కోల్పోయిన ఆదాయం మరియు కోల్పోయిన నమ్మకం. చాలా సంస్థలకు, ఇది ఏదైనా జరిమానా కంటే చాలా ఖరీదైనది.
 
-## ALTERNATIVE 3: EXAMPLES
-
-> **Trigger:** "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?"
-> **Purpose:** Article 9 risk management system ke requirements samjhao.
-> **Duration:** ~2 min
-
-Article 9-mandated risk management system sirf aasaan process nahi hai — yeh structured framework hai, jo har high-risk A I system ke liye mandatory hai. Hum iske liye teen concrete examples de sakte hain:
-
-**Example 1 — Credit Scoring A I System.** Ek bank credit scoring ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, bank identify karegi: G-1 (Biased Adjudication, S4), H-1 (Human Delegation, S4), G-3 (Data Poisoning, S4), B-1 (Model Drift, S3), aur R-2 (Rate Limiting, S1). Bank analysis karegi: system accuracy, demographic bias, human oversight effectiveness, aur operational resilience. Bank mitigation measures implement karegi: demographic bias testing, human review gates, model drift monitoring, aur governance oversight. Bank documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
-
-**Example 2 — Employment A I System.** Ek company recruitment ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, company identify karegi: G-1 (Biased Adjudication, S4), H-2 (Human Oversight Ineffectiveness, S3), aur G-2 (Data Leakage, S2). Company analysis karegi: résumé screening accuracy, interview performance prediction, aur human review effectiveness. Company mitigation measures implement karegi: résumé bias testing, human interviewer oversight, aur monitoring for adverse impact. Company documentation karegi: risk register, mitigation plans, aur monitoring results.
-
-**Example 3 — Healthcare A I System.** Ek hospital patient diagnosis ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, hospital identify karegi: G-1 (Biased Adjudication, S5), H-2 (Human Oversight Ineffectiveness, S4), G-3 (Data Poisoning, S4), B-2 (Model Poisoning, S3), aur R-1 (Model-to-World Mismatch, S3). Hospital analysis karegi: diagnostic accuracy, demographic bias, human oversight effectiveness, model robustness, aur operational resilience. Hospital mitigation measures implement karegi: demographic bias testing, human specialist review, model robustness testing, aur clinical workflow monitoring. Hospital documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
-
-Pattern: Article 9 risk management system chaar components ke through operate karti hai — risk identification, risk analysis, risk mitigation, aur documentation. Har component specific activities ke through pura hota hai. Har activity specific evidence ke through document hota hai. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo Article 9 ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
+అందుకే యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ప్రపంచ ప్రమాణంగా ఉంది — ప్రతి ఒక్కరూ జరిమానాలకు భయపడుతున్నారని కాదు, ప్రతి ఒక్కరూ ఐరోపా మార్కెట్‌కు ప్రాప్యతను కోరుకుంటున్నారు మరియు దానిని యాక్సెస్ చేయడానికి ఏకైక మార్గం చట్టానికి లోబడి ఉండటం.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"
+> **ఉద్దేశం:** మానవ పర్యవేక్షణ అమలు యొక్క ఖచ్చితమైన వాక్‌త్రూ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+ఒక నిర్దిష్ట ఉదాహరణ ద్వారా చూద్దాం. ఒక యూరోపియన్ బ్యాంక్ క్రెడిట్ స్కోరింగ్ కోసం ఏ ఐ వ్యవస్థను అమలు చేస్తుంది — రుణాలను ఆమోదించాలా వద్దా మరియు ఏ వడ్డీ రేటుతో నిర్ణయించడం. ఇది యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ప్రకారం అధిక-ప్రమాదకరమైనదిగా స్పష్టంగా జాబితా చేయబడింది.
+
+**మానవ పర్యవేక్షణ అవసరం:** మానవులు ఏ ఐ అవుట్‌పుట్‌ను అర్థం చేసుకోగలగాలి, దానిని భర్తీ చేయగలగాలి మరియు వ్యవస్థను ఆపగలగాలి.
+
+**టి ఎ పి టైర్డ్ అధికారాన్ని ఉపయోగించి బ్యాంక్ దీన్ని ఎలా అమలు చేస్తుందో ఇక్కడ ఉంది:**
+
+**దశ 1 — అధికార వర్గీకరణ.** ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థ తరగతి 3 (అధిక రిస్క్, రివర్సిబుల్) గా వర్గీకరించబడింది. లోన్ ఆమోదాలు రివర్సిబుల్ — రుణం తప్పుగా ఆమోదించబడితే, దానిని రీకాల్ చేయవచ్చు. కానీ రిస్క్ ఎక్కువగా ఉంటుంది ఎందుకంటే తప్పుడు ఆమోదాలు ఆర్థిక హానిని కలిగిస్తాయి.
+
+**దశ 2 — టి ఎ పి డెలిగేషన్.** ఏ ఐ సిస్టమ్ లోన్ నిర్ణయాలను సిఫార్సు చేయగలదు — ఆమోదించడం, తిరస్కరించడం లేదా వడ్డీ రేటును సర్దుబాటు చేయడం. కానీ అది నిర్ణయాన్ని అమలు చేయలేదు. €50,000 కంటే ఎక్కువ ఉన్న అన్ని నిర్ణయాలకు మానవ ఆమోదం అవసరం. లోన్ అధికారి ఏ ఐ సిఫార్సును సమీక్షిస్తారు, విశ్వాస స్థాయిని చూస్తారు మరియు ఆమోదిస్తారు, సవరిస్తారు లేదా తిరస్కరిస్తారు.
+
+**దశ 3 — భర్తీ యంత్రాంగం.** లోన్ అధికారి ఏ సమయంలోనైనా ఏ ఐ సిఫార్సును భర్తీ చేయవచ్చు. ఏ ఐ ఆమోదాన్ని సిఫార్సు చేస్తే, కానీ అధికారి ఏ ఐ తప్పిపోయినదాన్ని చూస్తే — క్రెడిట్ చరిత్రలో ఎరుపు జెండా — అధికారి తిరస్కరించవచ్చు. భర్తీ ఆడిట్ ట్రయల్‌లో నమోదు చేయబడుతుంది.
+
+**దశ 4 — స్టాప్ మెకానిజం.** వ్యవస్థ "కిల్ స్విచ్" ని కలిగి ఉంది — తప్పుడు నిర్ణయాల నమూనా కనుగొనబడితే మానవుడు మొత్తం ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను నిలిపివేయవచ్చు. ఇది యూరోపియన్ యూనియన్ ఏ ఐ చట్టం కోరే "స్టాప్ బటన్".
+
+**దశ 5 — అవుట్‌పుట్ అర్థం చేసుకోవడం.** ఏ ఐ సిఫార్సులో కేవలం "ఆమోదం/తిరస్కరణ" మాత్రమే కాకుండా నిర్ణయాన్ని ప్రభావితం చేసిన అంశాలు కూడా ఉంటాయి — ఆదాయం, క్రెడిట్ చరిత్ర, ఉపాధి స్థిరత్వం. అధికారి ఏ ఐ ఎందుకు తన సిఫార్సును చేసిందో చూడగలరు, అది ఏమి నిర్ణయించిందో మాత్రమే కాదు.
+
+**దశ 6 — ఆడిట్ ట్రయల్.** ప్రతి నిర్ణయం — ఏ ఐ సిఫార్సు, మానవ భర్తీ, తుది ఫలితం — మార్పులేని ఆడిట్ ట్రయల్‌లో నమోదు చేయబడుతుంది. యూరోపియన్ యూనియన్ రెగ్యులేటర్లు బ్యాంకును ఆడిట్ చేస్తే, మానవ పర్యవేక్షణ కార్యాచరణ, ప్రభావవంతమైనది మరియు డాక్యుమెంట్ చేయబడిందని అది నిరూపించగలదు.
+
+ఆచరణలో యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం ఎలా పనిచేస్తుందో ఇది — చట్టపరమైన నైరూప్యతగా కాదు, టి ఎ పి టైర్డ్ అధికారం, గవర్నెన్స్ సైకిల్ మరియు ప్రోటోకాల్ స్టాక్ ద్వారా అమలు చేయబడిన కార్యాచరణ యంత్రాంగంగా.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?" | "The Risk-Based Classification System" ke baad — "Transparency Obligations — Additional Context" se pehle | Alt 1: Analogy |
-| 2 | "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?" | "Article 5 — Banned Practices (Detail)" ke baad — "Annex III — High-Risk Use Cases (Detail)" se pehle | Alt 2: ELI5 |
-| 3 | "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?" | "Article 9 — Risk Management System" ke baad — "Quintuple Framework's E U A I Act Alignment" se pehle | Alt 3: Examples |
+| 1 | "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం టి ఎ పి టైర్డ్ అధికారానికి ఎలా మ్యాప్ అవుతుంది?" | "అధిక-రిస్క్ బాధ్యతలు" తర్వాత — "ప్రపంచ ప్రభావం" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "ఒక సంస్థ యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?" | "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" తర్వాత — "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క మానవ పర్యవేక్షణ అవసరం ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?" | "యూరోపియన్ యూనియన్ ఏ ఐ చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్" తర్వాత — "క్యాప్‌స్టోన్ సహకారం" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |

@@ -1,5 +1,5 @@
 ---
-title: WS-T1-S07 — India's AI Regulatory Landscape — Tutor Script (Telugu)
+title: WS-T1-S07 — India's AI Regulatory Landscape — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T1-S07
 tier: 1
 sequence: 7
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: be67feac-8b76-48ce-8488-41bd40e2b5b2, sequence: 7)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md
-translation_of: Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,192 +16,191 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T1-S07: భారతదేశపు ఏ ఐ నియంత్రణ ముఖచిత్రం (India's A I Regulatory Landscape)
 
-# Tutor Script — WS-T1-S07: India's A I Regulatory Landscape (Telugu)
-
-> **ఈ ஸ்கிரிப் ఏమిటి செய்கிறது:** Session 7 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — D P D P Act 2023-இன் core obligations, India-இன் sector regulators (R B I, I R D A I, S E B I, Companies Act), மற்றும் national A I policy trajectory.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** సెషన్ 7 భావనలను బోధించే వాయిస్ ట్యూటర్ — డి పి డి పి చట్టం 2023 యొక్క ప్రధాన బాధ్యతలు, భారతదేశపు రంగ నియంత్రకులు (ఆర్ బి ఐ, ఐ ఆర్ డి ఎ ఐ, సెబి, కంపెనీల చట్టం) మరియు జాతీయ ఏ ఐ విధాన పథం.
 >
-> **பயன்படுத்தும் முறை:** Main script ముఖ్యమైన கற்பித்தல். Alternatives నాபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — எல்லாவற்றையும் மாற்றிய சட்டம்
+### ప్రారంభం — ప్రతిదాన్నీ మార్చేసిన చట్టం
 
-11 August 2023-ல், India-இன் Parliament Digital Personal Data Protection Act — D P D P Act — ஐ pass செய்தது. India-ல் personal data process చేయడానికిும் ஒவ்வொரு company, startup, hospital, school, மற்றும் government department-కిம், ఈ சட்டம் overnight legally enforceable obligations సృష్టించడానికిியது.
+2023 ఆగస్టు 11న, భారత పార్లమెంట్ డిజిటల్ పర్సనల్ డేటా ప్రొటెక్షన్ యాక్ట్ — డి పి డి పి చట్టాన్ని ఆమోదించింది. భారతదేశంలో వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ప్రతి కంపెనీ, స్టార్టప్, ఆసుపత్రి, పాఠశాల మరియు ప్రభుత్వ విభాగానికి, ఈ చట్టం రాత్రికి రాత్రే చట్టబద్ధంగా అమలు చేయగల బాధ్యతలను సృష్టించింది.
 
-Personal data processing broadly defined ஆக உள்ளது. Customers-இன் purchase history-ను பயன்படுத்தி recommendations చేయడానికిும் A I model personal data process செய்கிறது. Job applications screen చేయడానికిும் A I system personal data process செய்கிறது. Patient health records analyse చేయడానికిும் A I diagnostic tool personal data process செய்கிறது. D P D P Act அவை அனைத்திற்கும் applies செய்கிறது.
+వ్యక్తిగత డేటా ప్రాసెసింగ్ చాలా విస్తృతంగా నిర్వచించబడింది. సిఫార్సులు చేయడానికి కస్టమర్ల కొనుగోలు చరిత్రను ఉపయోగించే ఏ ఐ మోడల్ వ్యక్తిగత డేటాను ప్రాసెస్ చేస్తుంది. ఉద్యోగ దరఖాస్తులను పరిశీలించే ఏ ఐ వ్యవస్థ వ్యక్తిగత డేటాను ప్రాసెస్ చేస్తుంది. రోగి ఆరోగ్య రికార్డులను విశ్లేషించే ఏ ఐ రోగనిర్ధారణ సాధనం వ్యక్తిగత డేటాను ప్రాసెస్ చేస్తుంది. డి పి డి పి చట్టం వీటన్నింటికీ వర్తిస్తుంది.
 
-Serious non-compliance-க்கு penalty: per instance ₹250 crore வரை — multiple violations-க்கு aggregate penalties-ல் upper cap இல்லை.
+తీవ్రమైన ఉల్లంఘనకు పెనాల్టీ: ఒక్కో ఉల్లంఘనకు గరిష్టంగా ₹250 కోట్ల వరకు — బహుళ ఉల్లంఘనల మొత్తం పెనాల్టీలపై ఎగువ పరిమితి లేదు.
 
-இது future risk కాదు. A I-க்கான current legal environment இது India-ல். India-ல் தற்போது deployed ஆகியுள்ள பெரும்பாலான A I சிஸ்டங்கள் D P D P Act compliance மனதில் கொண்டு designed செய்யப்படவில்லை. A I governance மற்றும் D P D P Act compliance இடையே bridge செய்யக்కూడాிய professionals இப்போது rare மற்றும் valuable ஆக உள்ளனர். நீங்கள் அதில் ஒருவராக மாற கற்றுக்கொள்கிறீர்கள்.
+ఇది భవిష్యత్ రిస్క్ కాదు. ఇది భారతదేశంలో ఏ ఐ కోసం ప్రస్తుత చట్టపరమైన వాతావరణం. మరియు ప్రస్తుతం భారతదేశంలో విస్తరించబడిన చాలా ఏ ఐ వ్యవస్థలు డి పి డి పి చట్ట సమ్మతిని దృష్టిలో ఉంచుకుని రూపొందించబడలేదు. ఏ ఐ గవర్నెన్స్ మరియు డి పి డి పి చట్ట సమ్మతిని అనుసంధానించగల నిపుణులు ఈ సమయంలో చాలా అరుదుగా మరియు విలువైనవారుగా ఉన్నారు. మీరు వారిలో ఒకరిగా మారడానికి నేర్చుకుంటున్నారు.
 
-### A I-க்கு Regulation ஏன் உள்ளது
+### ఏ ఐ కోసం నియంత్రణ ఎందుకు ఉంది
 
-Markets harmful outcomes produce చేసేபோது, market forces மட்டும் correct చేయడానికిாதபோது regulation exists ஆகிறது. A I-க்கு, மூன்று market failures regulation justify చేస్తాయి:
+మార్కెట్లు మార్కెట్ శక్తులు మాత్రమే సరిదిద్దలేని హానికరమైన ఫలితాలను ఉత్పత్తి చేసినప్పుడు నియంత్రణ ఏర్పడుతుంది. ఏ ఐ కోసం, మూడు మార్కెట్ వైఫల్యాలు నియంత్రణను సమర్థిస్తాయి:
 
-**Information asymmetry:** A I சிஸ்டங்களின் users பெரும்பாலும் ఆ A I எப்படி வேலை செய்கிறது, அது ఏ data-ను பயன்படுத்துகிறது, அல்லது அது ఏ రిస్క్குகளை సృష్టించడానికిுகிறது నాபதை assess చేయడానికి முடியாது. A I diagnostic tool பயன்படுத்தும் ஒரு patient ఆ tool biased ஆக உள்ளதா నాபதை evaluate చేయడానికి ఏ வழியும் இல்லை.
+**సమాచార అసమానత (Information asymmetry):** ఏ ఐ వ్యవస్థల వినియోగదారులు సాధారణంగా ఏ ఐ ఎలా పనిచేస్తుందో, ఏ డేటాను ఉపయోగిస్తుందో లేదా ఎలాంటి నష్టాలను సృష్టిస్తుందో అంచనా వేయలేరు. ఏ ఐ రోగనిర్ధారణ సాధనాన్ని ఉపయోగించే రోగికి ఆ సాధనం పక్షపాతంతో కూడినదో కాదో అంచనా వేసే మార్గం లేదు.
 
-**Externalities:** A I சிஸ்டங்கள் transaction-இன் party ஆக இல்லாத people-ను harm செய்யலாம். ஒரு வங்கியின் credit A I loan applicants-ను harm செய்யலாம், அவர்கள் அதை assess చేయడానికి ஒப்புக்கொண்டிருக்கவில்லை.
+**బాహ్య ప్రభావాలు (Externalities):** లావాదేవీలో భాగస్వాములు కాని వ్యక్తులకు ఏ ఐ వ్యవస్థలు హాని కలిగించవచ్చు. బ్యాంక్ క్రెడిట్ ఏ ఐ రుణం కోసం దరఖాస్తు చేసుకున్న వారిని నష్టపరచవచ్చు, వారు దాని ద్వారా అంచనా వేయడానికి ఎప్పుడూ అంగీకరించకపోయినా సరే.
 
-**Accountability gaps:** Regulation இல்லாமல், A I சிஸ்டங்கள் harm cause చేసేபோது யாரையும் accountable hold చేయడానికి பெரும்பாலும் முடியாது. Algorithm-க்கு legal standing இல்லை. Vendor customer-ను blame செய்கிறது. Customer algorithm-ను blame செய்கிறது.
+**జవాబుదారీతనపు అంతరాలు (Accountability gaps):** నియంత్రణ లేకుండా, ఏ ఐ వ్యవస్థలు హాని కలిగించినప్పుడు ఎవరినీ బాధ్యులను చేయడం అసాధ్యం. అల్గారిథమ్‌కు ఎలాంటి చట్టపరమైన గుర్తింపు లేదు. విక్రేత కస్టమర్‌ను నిందిస్తాడు. కస్టమర్ అల్గారిథమ్‌ను నిందిస్తాడు.
 
-India hybrid approach தேர்வு செய்துள்ளது: ஒரு cross-sectoral data protection law (D P D P Act) all personal data processing-க்கு applies செய்கிறது, financial, insurance, மற்றும் securities regulators-இடமிருந்து sector-specific A I governance requirements உடன் combined ஆக உள்ளது.
+భారతదేశం ఒక హైబ్రిడ్ విధానాన్ని ఎంచుకుంది: అన్ని వ్యక్తిగత డేటా ప్రాసెసింగ్‌లకు వర్తించే ఒక క్రాస్-సెక్టోరల్ డేటా రక్షణ చట్టం (డి పి డి పి చట్టం), ఆర్థిక, భీమా మరియు సెక్యూరిటీస్ నియంత్రకుల నుండి రంగ-నిర్దిష్ట ఏ ఐ గవర్నెన్స్ అవసరాలతో కలిపి ఉంటుంది.
 
-[BRANCH: "Data Fiduciary నాறால் ఏమిటి? அது எனக்கு ఏమిటి அர்த்தம்?"]
-→ Alternative 1: Analogy
+[శాఖ: "డేటా ఫిడూషియరీ అంటే ఏమిటి? నా కోసం దాని అర్థం ఏమిటి?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### D P D P Act 2023 — Core Obligations
+### డి పి డి పి చట్టం 2023 — ప్రధాన బాధ్యతలు
 
-D P D P Act இரண்டு roles establish செய்கிறது:
+డి పి డి పి చట్టం రెండు పాత్రలను ఏర్పాటు చేస్తుంది:
 
-**Data Fiduciary:** personal data processing-இன் purpose மற்றும் means தீர்மானிக்கும் entity. Primary legal accountability bears செய்கிறது. Almost all A I deployments-இல்: A I deploy చేయడానికి முடிவு చేయడానికిும் organisation.
+**డేటా ఫిడూషియరీ (Data Fiduciary):** వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ప్రయోజనం మరియు మార్గాలను నిర్ణయించే సంస్థ. ప్రాథమిక చట్టపరమైన జవాబుదారీతనాన్ని కలిగి ఉంటుంది. దాదాపు అన్ని ఏ ఐ విస్తరణలలో: ఏ ఐ ని విస్తరించాలని నిర్ణయించుకునే సంస్థ.
 
-**Data Processor:** Data Fiduciary-இன் பெயரில், மற்றும் instructions-க்கு கீழ், personal data process చేయడానికిும் entity. உதாரணம்: ஒரு வங்கியின் பெயரில் customer data process చేయడానికిும் A I vendor. Bank Fiduciary; vendor Processor.
+**డేటా ప్రాసెసర్ (Data Processor):** డేటా ఫిడూషియరీ తరపున మరియు వారి సూచనల ప్రకారం వ్యక్తిగత డేటాను ప్రాసెస్ చేసే సంస్థ. ఉదాహరణ: బ్యాంక్ తరపున కస్టమర్ డేటాను ప్రాసెస్ చేసే ఏ ఐ విక్రేత. బ్యాంక్ ఫిడూషియరీ; విక్రేత ప్రాసెసర్.
 
-Fiduciary-இன் ஏழு core obligations:
+ఏడు ప్రధాన ఫిడూషియరీ బాధ్యతలు ఇక్కడ ఉన్నాయి:
 
-**1. Lawful Processing** — personal data valid legal basis-உடன் மட்டும் process செய்யப்படலாம் — primarily consent most commercial processing-க்கு. Legal basis இல்லாமல் personal data process చేయడానికిும் A I சிஸ்டம் unlawfully process செய்கிறது, அதன் technical quality ఏదిவாக இருந்தாலும்.
+**1. చట్టబద్ధమైన ప్రాసెసింగ్ (Lawful Processing)** — వ్యక్తిగత డేటా చెల్లుబాటు అయ్యే చట్టపరమైన ప్రాతిపదికతో మాత్రమే ప్రాసెస్ చేయబడాలి — చాలా వాణిజ్య ప్రాసెసింగ్ కోసం ప్రధానంగా సమ్మతి. చట్టపరమైన ప్రాతిపదిక లేకుండా వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ ఐ వ్యవస్థ దాని సాంకేతిక నాణ్యతతో సంబంధం లేకుండా చట్టవిరుద్ధంగా ప్రాసెస్ చేస్తున్నట్లే.
 
-**2. Purpose Limitation** — ஒரு purpose-க்கு collected ஆன data another purpose-க்கு separate legal basis இல்லாமல் பயன்படுத்த முடியாது. Customer transaction data (payment processing-க்காக collected) credit risk scoring-க்கு பயன்படுத்தும் A I சிஸ்டம் potentially its stated purpose-க்கு அப்பால் data பயன்படுத்துகிறது.
+**2. ప్రయోజన పరిమితి (Purpose Limitation)** — ఒక ప్రయోజనం కోసం సేకరించిన డేటాను ప్రత్యేక చట్టపరమైన ప్రాతిపదిక లేకుండా మరొక ప్రయోజనం కోసం ఉపయోగించలేము. చెల్లింపు ప్రాసెసింగ్ కోసం సేకరించిన కస్టమర్ లావాదేవీ డేటాను క్రెడిట్ రిస్క్ స్కోరింగ్ కోసం ఉపయోగించే ఏ ఐ వ్యవస్థ దాని పేర్కొన్న ప్రయోజనానికి మించి డేటాను ఉపయోగిస్తోంది.
 
-**3. Data Minimisation** — stated purpose-க்கு necessary ஆன personal data மட்டும் collected செய்யப்பட வேண்டும். A I சிஸ்டம் 15 data fields sufficient ஆக இருந்தால் 50 data fields பயன்படுத்தக்కూడాாது.
+**3. డేటా కనిష్టీకరణ (Data Minimisation)** — పేర్కొన్న ప్రయోజనం కోసం అవసరమైన వ్యక్తిగత డేటాను మాత్రమే సేకరించాలి. 15 ఫీల్డ్‌లు సరిపోతుంటే ఏ ఐ వ్యవస్థ 50 డేటా ఫీల్డ్‌లను ఉపయోగించకూడదు.
 
-**4. Accuracy** — Data Fiduciaries A I சிஸ்டங்களில் பயன்படுத்தப்படும் personal data accurate மற்றும் up to date வைக்க ensure చేయడానికి வேண்டும். இது Pillar 3 (Data Quality Checks) உடன் நேரடியாக connect ஆகிறது.
+**4. ఖచ్చితత్వం (Accuracy)** — ఏ ఐ వ్యవస్థలలో ఉపయోగించే వ్యక్తిగత డేటా ఖచ్చితమైనదిగా మరియు తాజాగా ఉంచబడిందని డేటా ఫిడూషియరీలు నిర్ధారించుకోవాలి. ఇది నేరుగా స్తంభం 3 (డేటా క్వాలిటీ తనిఖీలు) కి కనెక్ట్ అవుతుంది.
 
-**5. Data Principal Rights** — data process செய்யப்படும் individuals-க்கு rights ఉన్నాయి: access, correction, erasure, மற்றும் objection. Personal data process చేయడానికిும் A I சிஸ்டம் ఈ rights-க்கு respond చేయడానికిும் திறன் வைத்திருக்க வேண்டும்.
+**5. డేటా ప్రిన్సిపల్ హక్కులు (Data Principal Rights)** — ఎవరి డేటా ప్రాసెస్ చేయబడుతుందో ఆ వ్యక్తులకు హక్కులు ఉన్నాయి: యాక్సెస్, దిద్దుబాటు, తొలగింపు మరియు అభ్యంతరం. వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ ఐ వ్యవస్థ ఈ హక్కులకు ప్రతిస్పందించే సామర్థ్యాన్ని కలిగి ఉండాలి.
 
-**6. Security Safeguards** — Data Fiduciaries personal data breach-லிருந்து protect చేయడానికి "reasonable security safeguards" implement చేయడానికి வேண்டும். இது Pillar 4 (Data Security) உடன் நேரடியாக connect ஆகிறது.
+**6. భద్రతా రక్షణలు (Security Safeguards)** — వ్యక్తిగత డేటాను ఉల్లంఘన నుండి రక్షించడానికి డేటా ఫిడూషియరీలు "సహేతుకమైన భద్రతా రక్షణలను" అమలు చేయాలి. ఇది నేరుగా స్తంభం 4 (డేటా సెక్యూరిటీ) కి కనెక్ట్ అవుతుంది.
 
-**7. Breach Notification** — personal data breach நடக்கும்போது, Data Fiduciary Data Protection Board மற்றும் affected Data Principals ஆகியோருக்கு notify చేయడానికి வேண்டும். இது Pillar 8 (Audit Logs) உடன் connect ஆகிறது.
+**7. ఉల్లంఘన నోటిఫికేషన్ (Breach Notification)** — వ్యక్తిగత డేటా ఉల్లంఘన జరిగినప్పుడు, డేటా ఫిడూషియరీ డేటా ప్రొటెక్షన్ బోర్డుకు మరియు ప్రభావిత డేటా ప్రిన్సిపల్స్‌కు తెలియజేయాలి. ఇది స్తంభం 8 (ఆడిట్ లాగ్స్) కి కనెక్ట్ అవుతుంది.
 
-### Consent Architecture
+### సమ్మతి నిర్మాణం (The Consent Architecture)
 
-D P D P Act 2023-இன் கீழ் Consent: free, specific, informed, unconditional, மற்றும் unambiguous ஆக இருக்க வேண்டும். Pre-ticked box consent కాదు. Terms and conditions-ல் buried ஆனது informed కాదు. "We may use your data for various purposes" specific కాదు.
+డి పి డి పి చట్టం 2023 ప్రకారం సమ్మతి ఇలా ఉండాలి: ఉచితమైనది, నిర్దిష్టమైనది, తెలియజేయబడినది, షరతులు లేనిది మరియు స్పష్టమైనది. ముందే టిక్ చేసిన పెట్టె సమ్మతి కాదు. నిబంధనలు మరియు షరతులలో దాచడం తెలియజేయబడినది కాదు. "మేము మీ డేటాను వివిధ ప్రయోజనాల కోసం ఉపయోగించవచ్చు" అనేది నిర్దిష్టమైనది కాదు.
 
-Consent-ను அடிப்படையாகக் கொண்டு personal data process చేయడానికిும் A I சிஸ்டங்களுக்கு — most commercial A I அது — consent specific A I processing purpose-க்கு obtained ஆக வேண்டும். A I recommendation engine A I-based profiling-க்கு consent தேவைப்படுகிறது. A I HR tool A I-assisted assessment-க்கு consent தேவைப்படுகிறது. Basic account registration-க்கு obtained consent A I profiling-க்கு separate consent இல்லாமல் extend చేయడానికిாது.
+సమ్మతి ఆధారంగా వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ ఐ వ్యవస్థల కోసం — ఇది చాలా వాణిజ్య ఏ ఐ — నిర్దిష్ట ఏ ఐ ప్రాసెసింగ్ ప్రయోజనం కోసం సమ్మతిని పొందాలి. ఏ ఐ రికమండేషన్ ఇంజిన్‌కు ఏ ఐ ఆధారిత ప్రొఫైలింగ్ కోసం సమ్మతి అవసరం. ఏ ఐ హెచ్ ఆర్ టూల్‌కు ఏ ఐ ఆధారిత మూల్యాంకనం కోసం సమ్మతి అవసరం. ప్రాథమిక ఖాతా నమోదు కోసం పొందిన సమ్మతి ప్రత్యేక సమ్మతి లేకుండా ఏ ఐ ప్రొఫైలింగ్‌కు విస్తరించదు.
 
-[BRANCH: "Consent valid ஆக எது ஆக்குகிறது? Consent real నాறு எப்படி தெரிந்து கொள்வது?"]
-→ Alternative 2: ELI5
+[శాఖ: "సమ్మతిని ఏది చెల్లుబాటు చేస్తుంది? సమ్మతి నిజమైనదా కాదా అని నాకు ఎలా తెలుస్తుంది?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-### India-இன் Sector Regulators
+### భారతదేశపు రంగ నియంత్రకులు (India's Sector Regulators)
 
-D P D P Act-க்கு மேல், India sector-specific A I governance requirements నేనుகு key regulators-இடமிருந்து ఉన్నాయి:
+డి పి డి పి చట్టం పైన, భారతదేశంలో నాలుగు కీలక నియంత్రకుల నుండి రంగ-నిర్దిష్ట ఏ ఐ గవర్నెన్స్ అవసరాలు ఉన్నాయి:
 
-**R B I (Banks, NBFCs, payments):** Board-level A I governance, audit trail, explainability, model validation. R B I-இன் Master Direction on IT Governance 2021 all scheduled commercial banks மற்றும் select NBFCs-க்கு applies செய்கிறது. India-இன் banking sector India-ல் technology professionals-இன் largest employer — R B I-இன் A I governance requirements புரிந்து கொள்வது நேரடி career asset.
+**ఆర్ బి ఐ (బ్యాంకులు, ఎన్‌బిఎఫ్‌సిలు, చెల్లింపులు):** బోర్డు స్థాయి ఏ ఐ గవర్నెన్స్, ఆడిట్ ట్రయల్, వివరణాత్మకత, మోడల్ ధృవీకరణ. ఐటి గవర్నెన్స్‌పై ఆర్ బి ఐ యొక్క మాస్టర్ డైరెక్షన్ 2021 అన్ని షెడ్యూల్డ్ కమర్షియల్ బ్యాంకులు మరియు ఎంపిక చేసిన ఎన్‌బిఎఫ్‌సిలకు వర్తిస్తుంది. భారతదేశ బ్యాంకింగ్ రంగం భారతదేశంలో సాంకేతిక నిపుణులను నియమించే అతిపెద్ద రంగం — ఆర్ బి ఐ యొక్క ఏ ఐ గవర్నెన్స్ అవసరాలను అర్థం చేసుకోవడం ప్రత్యక్ష కెరీర్ ఆస్తి.
 
-**I R D A I (Insurance):** Board level-ல் Information Security Committee, A I சிஸ்டங்கள் உட்பட comprehensive information security framework, third-party A I providers-க்கு mandatory vendor assessment. Insurance A I fastest deployed ஆகும் sector — underwriting, claims, fraud detection, customer service.
+**ఐ ఆర్ డి ఎ ఐ (భీమా):** బోర్డు స్థాయిలో సమాచార భద్రతా కమిటీ, ఏ ఐ వ్యవస్థలను కవర్ చేసే సమగ్ర సమాచార భద్రతా ఫ్రేమ్‌వర్క్, థర్డ్-పార్టీ ఏ ఐ ప్రొవైడర్ల కోసం తప్పనిసరి విక్రేత అంచనా. భీమా అనేది ఏ ఐ అత్యంత వేగంగా విస్తరిస్తున్న రంగం — అండర్‌రైటింగ్, క్లెయిమ్‌లు, మోసం గుర్తింపు, కస్టమర్ సర్వీస్.
 
-**S E B I (Capital markets):** A I/M L governance framework, kill switch, periodic model validation, disclosure. S E B I algorithmic trading systems-க்கு kill switches mandate செய்தது 2012-ல் — India-இன் most experienced A I regulator ஆக்கியது. Fintech அல்லது capital markets-ను கருத்தில் கொண்டால், S E B I-இன் framework essential knowledge.
+**సెబి (క్యాపిటల్ మార్కెట్లు):** ఏ ఐ/ఎం ఎల్ గవర్నెన్స్ ఫ్రేమ్‌వర్క్, కిల్ స్విచ్, ఆవర్తన మోడల్ ధృవీకరణ, బహిర్గతం. 2012 లోనే అల్గారిథమిక్ ట్రేడింగ్ సిస్టమ్‌ల కోసం సెబి కిల్ స్విచ్‌లను తప్పనిసరి చేసింది — ఇది భారతదేశంలో అత్యంత అనుభవజ్ఞుడైన ఏ ఐ రెగ్యులేటర్‌గా మారింది. మీరు ఫిన్‌టెక్ లేదా క్యాపిటల్ మార్కెట్‌లను పరిశీలిస్తుంటే, సెబి ఫ్రేమ్‌వర్క్ ముఖ్యమైన జ్ఞానం.
 
-**Companies Act + MCA (All registered companies):** A I உட்பட material risks-க்கு Director accountability. Section 166 (duty of care and diligence) மற்றும் Section 134 (board report on internal controls) A I material business risk ஆக apply చేస్తాయి. அதன் governance architecture అర్థం చేసుకోవడానికిாமல் A I deployment approve చేయడానికిும் director duty of diligence discharge చేయడానికిாமல் இருக்கலாம்.
+**కంపెనీల చట్టం + ఎం సి ఎ (అన్ని నమోదిత కంపెనీలు):** ఏ ఐ తో సహా భౌతిక నష్టాలకు డైరెక్టర్ జవాబుదారీతనం. సెక్షన్ 166 (శ్రద్ధ మరియు శ్రద్ధ వహించే విధి) మరియు సెక్షన్ 134 (అంతర్గత నియంత్రణలపై బోర్డు నివేదిక) ఏ ఐ కి ఒక ముఖ్యమైన వ్యాపార రిస్క్‌గా వర్తిస్తాయి. గవర్నెన్స్ ఆర్కిటెక్చర్‌ను అర్థం చేసుకోకుండా ఏ ఐ విస్తరణను ఆమోదించే డైరెక్టర్ తన విధిని సరిగ్గా నిర్వహించకపోవచ్చు.
 
-### India-இன் National A I Policy — Trajectory
+### భారతదేశపు జాతీయ ఏ ఐ పాలసీ — పథం
 
-India-ல் yet comprehensive A I-specific law இல்லை — E U A I Act enact செய்ததைப் போல. India-இன் current A I governance framework enacted D P D P Act, sector-specific regulations, மற்றும் NITI Aayog மற்றும் MeitY-இடமிருந்து advisory principles ஆகியவற்றை இணைக்கிறது.
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని రూపొందించిన యూరోపియన్ యూనియన్ వలె కాకుండా — భారతదేశంలో ఇంకా సమగ్రమైన ఏ ఐ-నిర్దిష్ట చట్టం లేదు. భారతదేశ ప్రస్తుత ఏ ఐ గవర్నెన్స్ ఫ్రేమ్‌వర్క్ డి పి డి పి చట్టం, రంగ-నిర్దిష్ట నిబంధనలు మరియు నీతి ఆయోగ్ మరియు మీటీ నుండి సలహా సూత్రాలను మిళితం చేస్తుంది.
 
-NITI Aayog-இன் "Responsible A I" document seven principles identify செய்கிறது: safety and reliability, equality and non-discrimination, privacy and security, transparency, accountability, மற்றும் protection of positive human values. இவை advisory — law కాదు — ஆனால் India-இன் regulatory trajectory heading எங்கு உள்ளது నాபதை சமிக்ஞை చేస్తాయి.
+నీతి ఆయోగ్ యొక్క "రెస్పాన్సిబుల్ ఏ ఐ" పత్రం ఏడు సూత్రాలను గుర్తిస్తుంది: భద్రత మరియు విశ్వసనీయత, సమానత్వం మరియు వివక్ష చూపకపోవడం, గోప్యత మరియు భద్రత, పారదర్శకత, జవాబుదారీతనం మరియు సానుకూల మానవ విలువల రక్షణ. ఇవి సలహా సూత్రాలు మాత్రమే — చట్టం కాదు — కానీ భారతదేశ నియంత్రణ దిశ ఎటువైపు వెళుతుందో అవి సూచిస్తాయి.
 
-Proposed Digital India Act India risk-based classification approach-ను நோக்கி நகர்கிறது నాறு கூறுகிறது — E U A I Act-ను போல. ఈ trajectory புரிந்து கொள்வதன் professional advantage: நீங்கள் இன்று build చేయడానికిும் governance architectures tomorrow-இன் requirements ஐ absorb చేయడానికి design செய்யப்படலாம், full rebuild இல்லாமல்.
+ప్రతిపాదిత డిజిటల్ ఇండియా చట్టం భారతదేశం రిస్క్ ఆధారిత వర్గీకరణ విధానం వైపు పయనిస్తోందని సూచిస్తుంది — యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని పోలి ఉంటుంది. ఈ పథాన్ని అర్థం చేసుకోవడం వల్ల వృత్తిపరమైన ప్రయోజనం ఏమిటంటే: మీరు ఈ రోజు నిర్మించే గవర్నెన్స్ ఆర్కిటెక్చర్‌లు భవిష్యత్ అవసరాలను సంపూర్ణ పునర్నిర్మాణం లేకుండా స్వీకరించేలా రూపొందించబడతాయి.
 
-[BRANCH: "ఏ regulator எனக்கு applies செய்கிறது? நான் ఏ rules follow చేయడానికి வேண்டும் నాறு எப்படி தெரிந்து கொள்வது?"]
-→ Alternative 3: Examples
+[శాఖ: "ఏ రెగ్యులేటర్ నాకు వర్తిస్తుంది? నేను ఏ నిబంధనలను పాటించాలో నాకు ఎలా తెలుస్తుంది?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
 
-### Closing — What to Think About Before Session 8
+### ముగింపు — సెషన్ 8 కి ముందు ఆలోచించవలసిన విషయాలు
 
-India-இன் A I-க்கான regulatory environment active, accelerating, மற்றும் consequential. D P D P Act law ஆகும். R B I, I R D A I, மற்றும் S E B I requirements in force ஆக ఉన్నాయి. ఈ landscape అర్థం చేసుకోవడానికిும் professionals இன்று rare மற்றும் next decade valuable ஆக இருக்கும்.
+ఏ ఐ కోసం భారతదేశ నియంత్రణ వాతావరణం చురుకుగా, వేగంగా మరియు పర్యవసానంగా ఉంది. డి పి డి పి చట్టం అమలులో ఉంది. ఆర్ బి ఐ, ఐ ఆర్ డి ఎ ఐ మరియు సెబి అవసరాలు అమలులో ఉన్నాయి. ఈ ముఖచిత్రాన్ని అర్థం చేసుకునే నిపుణులు ఈ రోజు చాలా అరుదు మరియు తదుపరి దశాబ్దానికి విలువైనవారుగా ఉంటారు.
 
-மூன்று questions:
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-1. Data Fiduciary மற்றும் Data Processor இடையே வித்தியாசம் ఏమిటి? ஒரு company A I vendor ஐ பயன்படுத்தி அதன் customer data analyse செய்தால், Fiduciary யார், Processor யார்?
-2. A I சிஸ்டம் எப்படி design చేయడానికి வேண்டும் నాபதை நேரடியாக affect చేయడానికిும் மூன்று core D P D P Act obligations பெயரிடுங்கள்.
-3. ஒரு student சொல்கிறார்: "D P D P Act only big companies-க்கு applies செய்கிறது, customer data அதிகம் உள்ளவை." இது accurate ஆக உள்ளதா?
-
----
-
-## ALTERNATIVE 1: ANALOGY
-
-> **Trigger:** "Data Fiduciary నాறால் ఏమిటి? அது எனக்கு ఏమిటి அர்த்தம்?"
-> **Purpose:** restaurant analogy பயன்படுத்தி Fiduciary/Processor distinction விளக்கவும்
-> **Duration:** ~2 min
-
-ஒரு restaurant-ஐப் போல யோசித்துப் பாருங்கள்.
-
-**Data Fiduciary** restaurant owner. Owner ఏమిటి food serve చేయడానికి வேண்டும், ఏ ingredients பயன்படுத்த வேண்டும், menu ఏమిటి இருக்கும் నాபதை தீர்மானிக்கிறார். Owner food-இன் quality மற்றும் safety-க்கு responsible ஆகும். ஒருவர் sick ஆனால், owner accountable ஆகும் — farmer కాదు, delivery driver కాదు, chef కాదు. Owner primary responsibility bears செய்கிறார்.
-
-**Data Processor** chef. Chef owner-இன் instructions-க்கு கீழ் ingredients process செய்கிறார். Chef ఏమిటి cook చేయడానికి வேண்டும் నాறு decide చేయడానికిாது — owner சொல்லும் அதை cook செய்கிறார். Food bad ஆனால், owner responsible ஆகும், chef కాదు.
-
-இப்போது இதை A I-க்கு apply చేయడానికిுங்கள். ஒரு வங்கி A I சிஸ்டம் deploy చేయడానికి முடிவு செய்கிறது, customer data analyse చేయడానికి. வங்கி Data Fiduciary ஆகும் — அது ఏ data process చేయడానికి வேண்டும் மற்றும் ஏன் నాறு தீர்மானிக்கிறது. சிஸ்டத்தை built செய்து operates చేయడానికిும் A I vendor Data Processor ஆகும் — அது வங்கியின் instructions-க்கு கீழ் data process செய்கிறது.
-
-A I சிஸ்டம் D P D P Act violate செய்தால் — சொல்ல, proper consent இல்லாமல் customer data பயன்படுத்தினால் — bank Data Protection Board fine చేయడానికిும். Vendor కాదు. ஏனெனில் வங்கி ఆ data-ను ఆ வழியில் பயன்படுத்த முடிவு செய்தது.
-
-ஆனால் vendor-కిம் obligations ఉన్నాయి. Vendor data-ను வங்கியின் instructions-க்கு கீழ் மட்டுமே process చేయడానికి வேண்டும், security safeguards implement చేయడానికి வேண்டும், மற்றும் bank-க்கு data principal rights requests respond చేయడానికి help చేయడానికి வேண்டும். இருவருக்கும் obligations ఉన్నాయి, Fiduciary-இன் more extensive ஆகும்.
-
-Professional ஆக: A I deploy చేయడానికిும் company-இல் நீங்கள் வேலை செய்தால், உங்கள் company almost always Data Fiduciary ஆகும். நீங்கள் primary legal accountability bears செய்கிறீர்கள். அதனால்தான் A I governance literacy முக்கியமாக உள்ளது — A I technically working மட்டும் కాదు, compliant నాறு ensure చేయడానికి நீங்கள் தான்.
+1. డేటా ఫిడూషియరీ మరియు డేటా ప్రాసెసర్ మధ్య తేడా ఏమిటి? ఒక కంపెనీ తన కస్టమర్ డేటాను విశ్లేషించడానికి ఏ ఐ విక్రేతను ఉపయోగిస్తే, ఎవరు ఫిడూషియరీ మరియు ఎవరు ప్రాసెసర్?
+2. ఏ ఐ వ్యవస్థను ఎలా రూపొందించాలో నేరుగా ప్రభావితం చేసే మూడు ప్రధాన డి పి డి పి చట్ట బాధ్యతలను పేర్కొనండి.
+3. ఒక విద్యార్థి ఇలా అంటాడు: "డి పి డి పి చట్టం చాలా కస్టమర్ డేటా ఉన్న పెద్ద కంపెనీలకు మాత్రమే వర్తిస్తుంది." ఇది నిజమేనా?
 
 ---
 
-## ALTERNATIVE 2: ELI5
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "Consent valid ஆக எது ஆக்குகிறது? Consent real నాறு எப்படி தெரிந்து கொள்வது?"
-> **Purpose:** D P D P Act-இன் கீழ் valid consent-ను simplest terms-ல் விளக்கவும்
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "డేటా ఫిడూషియరీ అంటే ఏమిటి? నా కోసం దాని అర్థం ఏమిటి?"
+> **ఉద్దేశం:** రెస్టారెంట్ సాదృశ్యాన్ని ఉపయోగించి ఫిడూషియరీ/ప్రాసెసర్ వ్యత్యాసాన్ని వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Valid consent பற்றி யோசிக்க மிக எளிய வழி. அது ఈ ஐந்து விஷயங்கள் அனைத்தும் ஆக இருக்க வேண்டும்:
+రెస్టారెంట్ లాగా ఆలోచించండి.
 
-**Free** — நீங்கள் forced அல்லது tricked ஆகவில்லை. ஒரு company சொல்கிறது "agree to our terms or we'll delete your account" — அது free consent కాదు.
+**డేటా ఫిడూషియరీ** రెస్టారెంట్ యజమాని. ఏ ఆహారాన్ని అందించాలి, ఏ పదార్థాలను ఉపయోగించాలి మరియు మెనూ ఏమిటో యజమాని నిర్ణయిస్తాడు. ఆహారం యొక్క నాణ్యత మరియు భద్రతకు యజమాని బాధ్యత వహిస్తాడు. ఎవరైనా అనారోగ్యానికి గురైతే, యజమాని జవాబుదారీగా ఉంటాడు — రైతు కాదు, డెలివరీ డ్రైవర్ కాదు, చెఫ్ కాదు. యజమాని ప్రాథమిక బాధ్యతను కలిగి ఉంటాడు.
 
-**Specific** — நீங்கள் exactly ఏమిటి ஒப்புக்கொள்கிறீர்கள் నాறு தெரியும். "We may use your data for various purposes" specific కాదు. "We use your purchase history to recommend products you might like" specific ஆகும்.
+**డేటా ప్రాసెసర్** అనేది చెఫ్. చెఫ్ యజమాని సూచనల ప్రకారం పదార్థాలను ప్రాసెస్ చేస్తాడు. చెఫ్ ఏమి వండాలో నిర్ణయించడు — యజమాని ఏమి వండమని చెబితే అది వండుతాడు. ఆహారం చెడ్డదైతే, యజమాని బాధ్యత వహిస్తాడు, చెఫ్ కాదు.
 
-**Informed** — நீங்கள் actually ఏమిటి consenting செய்கிறீர்கள் నాறு புரிந்து கொள்கிறீர்கள். Consent request 40 pages of terms and conditions-ல் fine print-ல் buried ஆக இருந்தால், அது informed కాదు. Clear, plain-language explanation ஆக இருந்தால், அது informed ஆகும்.
+ఇప్పుడు దీన్ని ఏ ఐ కి అన్వయించండి. ఒక బ్యాంక్ కస్టమర్ డేటాను విశ్లేషించడానికి ఏ ఐ వ్యవస్థను ప్రవేశపెట్టాలని నిర్ణయిస్తుంది. బ్యాంక్ డేటా ఫిడూషియరీ — ఇది ఏ డేటాను ఎందుకు ప్రాసెస్ చేయాలో నిర్ణయిస్తుంది. వ్యవస్థను నిర్మించి నిర్వహించే ఏ ఐ విక్రేత డేటా ప్రాసెసర్ — ఇది బ్యాంక్ సూచనల ప్రకారం డేటాను ప్రాసెస్ చేస్తుంది.
 
-**Unconditional** — ஒன்றுக்கு consent மற்றொன்றுக்கு bundled ஆக வராது. Account create செய்வதற்கு consent A I profiling-க்கு automatically include చేయడానికిாது. ஒவ்வொரு purpose-కిம் அதன் சொந்த consent தேவைப்படுகிறது.
+ఏ ఐ సిస్టమ్ డి పి డి పి చట్టాన్ని ఉల్లంఘిస్తే — సరైన సమ్మతి లేకుండా కస్టమర్ డేటాను ఉపయోగిస్తే — డేటా ప్రొటెక్షన్ బోర్డు జరిమానా విధించేది బ్యాంక్‌కే. విక్రేతకు కాదు. ఎందుకంటే ఆ విధంగా డేటాను ఉపయోగించాలని బ్యాంక్ నిర్ణయించింది.
 
-**Unambiguous** — நீங்கள் clearly agreed. Pre-ticked box ambiguous కాదు — அது consent-க்கு எதிரானது. நீங்கள் actively ஒரு விஷயம் చేయడానికి வேண்டும் — "I agree" click செய்யவும், box check செய்யவும், sign செய்யவும் — நீங்கள் consented నాறு காட்ட.
+కానీ విక్రేతకు కూడా బాధ్యతలు ఉన్నాయి. విక్రేత బ్యాంక్ సూచనల ప్రకారం మాత్రమే డేటాను ప్రాసెస్ చేయాలి, భద్రతా రక్షణలను అమలు చేయాలి మరియు డేటా ప్రిన్సిపల్ హక్కుల అభ్యర్థనలకు ప్రతిస్పందించడంలో బ్యాంక్‌కు సహాయం చేయాలి. ఇద్దరికీ బాధ్యతలు ఉన్నాయి, కానీ ఫిడూషియరీ బాధ్యతలు చాలా విస్తృతమైనవి.
 
-A I-க்கான key insight: ஒரு company account sign up చేసేபோது உங்கள் data collect செய்தால், பின்னர் ఆ data-ను A I-க்கு train చేయడానికి பயன்படுத்தினால் — credit scoring, job screening, medical risk assessment — அது ஒரு separate purpose. Account-signup consent அதை cover చేయడానికిாது. Company A I processing-க்கு separate, specific consent தேவைப்படுகிறது.
-
-India-ல் பெரும்பாலான companies இதை இன்னும் resolve செய்யவில்லை. A I already running ஆக உள்ளது. Consent architecture basic data collection-க்கு designed செய்யப்பட்டது, A I processing-க்கு కాదు. ఆ gap closing నాபது India-ல் across D P D P Act compliance teams-க்கு right now active work.
+ఒక నిపుణుడిగా మీ కోసం: మీరు ఏ ఐ ని విస్తరించే కంపెనీలో పనిచేస్తుంటే, మీ కంపెనీ దాదాపు ఎల్లప్పుడూ డేటా ఫిడూషియరీ. మీరు ప్రాథమిక చట్టపరమైన జవాబుదారీతనాన్ని కలిగి ఉంటారు. అందుకే ఏ ఐ గవర్నెన్స్ అక్షరాస్యత ముఖ్యం — ఏ ఐ కేవలం సాంకేతికంగా పనిచేయడమే కాకుండా చట్టబద్ధంగా ఉండేలా చూసుకోవాల్సిన వ్యక్తి మీరే.
 
 ---
 
-## ALTERNATIVE 3: EXAMPLES
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-> **Trigger:** "ఏ regulator எனக்கு applies செய்கிறது? நான் ఏ rules follow చేయడానికి வேண்டும் నాறு எப்படி தெரிந்து கொள்வது?"
-> **Purpose:** different organisations-க்கான regulatory mapping-இன் worked examples
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "సమ్మతిని ఏది చెల్లుబాటు చేస్తుంది? సమ్మతి నిజమైనదా కాదా అని నాకు ఎలా తెలుస్తుంది?"
+> **ఉద్దేశం:** డి పి డి పి చట్టం ప్రకారం చెల్లుబాటు అయ్యే సమ్మతిని సరళమైన మాటల్లో వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-నేనుகு organisations இங்கே, மற்றும் அவற்றின் applicable regulatory frameworks எப்படி map செய்யப்படும்:
+చెల్లుబాటు అయ్యే సమ్మతి గురించి ఆలోచించడానికి ఇక్కడ సరళమైన మార్గం ఉంది. అది ఈ ఐదు విషయాలను కలిగి ఉండాలి:
 
-**1. A I-powered personal loan processing வழங்கும் ஒரு private sector bank.**
-Applicable regulators: **R B I + D P D P Act + Companies Act.** R B I-இன் Master Direction on IT Governance board-level A I governance, audit trails, மற்றும் explainability தேவைப்படுகிறது. D P D P Act applies செய்கிறது, ஏனெனில் A I personal data process செய்கிறது. Companies Act applies செய்கிறது, ஏனெனில் A I directors account for చేయడానికి வேண்டிய material operational risk ஆகும்.
+**ఉచితం (Free)** — మీరు బలవంతం చేయబడలేదు లేదా మోసగించబడలేదు. ఒక కంపెనీ "మా నిబంధనలను అంగీకరించండి లేదా మీ ఖాతాను తొలగిస్తాము" అని చెబితే, అది ఉచిత సమ్మతి కాదు.
 
-**2. A I diagnostics-ను B 2 B service ஆக hospitals-க்கு வழங்கும் ஒரு Series B health-tech startup.**
-Applicable regulators: **D P D P Act + Companies Act.** Health data D P D P Act-இன் கீழ் sensitive personal data ஆகும் — அனைத்து ஏழு obligations apply చేస్తాయి. India-ல் healthcare-specific A I framework currently இல்லை — அது ஒரு regulatory gap. Startup D P D P Act-ను comply చేయడానికి வேண்டும் மற்றும் அதன் governance architecture future healthcare A I regulations absorb చేయడానికి robust enough ஆக உள்ளது నాறு ensure చేయడానికి வேண்டும்.
+**నిర్దిష్టమైనది (Specific)** — మీరు దేనికి అంగీకరిస్తున్నారో మీకు ఖచ్చితంగా తెలుసు. "మేము మీ డేటాను వివిధ ప్రయోజనాల కోసం ఉపయోగించవచ్చు" అనేది నిర్దిష్టమైనది కాదు. "మీరు ఇష్టపడే ఉత్పత్తులను సిఫార్సు చేయడానికి మేము మీ కొనుగోలు చరిత్రను ఉపయోగిస్తాము" అనేది నిర్దిష్టమైనది.
 
-**3. A I-ను motor vehicle claims assessment-க்கு பயன்படுத்தும் ஒரு general insurance company.**
-Applicable regulators: **I R D A I + D P D P Act + Companies Act.** I R D A I-இன் Information and Cyber Security Guidelines 2023 Information Security Committee, comprehensive security framework, மற்றும் vendor assessment தேவைப்படுகிறது. D P D P Act customer claim data-க்கு applies செய்கிறது. Companies Act director accountability-க்கு applies செய்கிறது.
+**తెలియజేయబడినది (Informed)** — మీరు దేనికి సమ్మతిస్తున్నారో వాస్తవంగా అర్థం చేసుకుంటారు. సమ్మతి అభ్యర్థన చిన్న అక్షరాలలో 40 పేజీల నిబంధనలలో దాగి ఉంటే, అది తెలియజేయబడినది కాదు. ఇది స్పష్టమైన, సాధారణ భాషా వివరణ అయితే, అది తెలియజేయబడినది.
 
-**4. A I-ను production quality control-க்கு deploy చేయడానికిும் ஒரு listed manufacturing company.**
-Applicable regulators: **Companies Act + S E B I LODR + D P D P Act.** Listed company ஆக, S E B I-இன் Listing Obligations and Disclosure Requirements apply చేస్తాయి. Companies Act director accountability-க்கு applies செய்கிறது. D P D P Act applies செய்கிறது, employee அல்லது customer data A I-ல் process செய்யப்பட்டால்.
+**షరతులు లేనిది (Unconditional)** — ఒక విషయానికి ఇచ్చే సమ్మతి మరొక విషయానికి ఇచ్చే సమ్మతితో ముడిపడి ఉండదు. ఖాతాను సృష్టించడానికి సమ్మతి ఇవ్వడం అనేది ఏ ఐ ప్రొఫైలింగ్ కోసం స్వయంచాలకంగా సమ్మతిని కలిగి ఉండదు. ప్రతి ప్రయోజనానికి దాని స్వంత సమ్మతి అవసరం.
 
-Key insight: **D P D P Act மற்றும் Companies Act near-universal.** India-ல் almost every A I deployment-க்கு அவை apply చేస్తాయి. Sector-specific frameworks — R B I, I R D A I, S E B I — industry-ను பொறுத்து layers add చేస్తాయి. Sector framework satisfy చేయడానికిும் A I governance architecture almost always D P D P Act baseline-ను விட satisfies செய்கிறது — vice versa కాదు.
+**స్పష్టమైనది (Unambiguous)** — మీరు స్పష్టంగా అంగీకరించారు. ముందే టిక్ చేసిన పెట్టె స్పష్టమైనది కాదు — ఇది సమ్మతికి వ్యతిరేకం. మీరు సమ్మతించారని చూపించడానికి మీరు చురుకుగా ఏదైనా చేయాలి — "నేను అంగీకరిస్తున్నాను" అని క్లిక్ చేయడం, పెట్టెను తనిఖీ చేయడం, సంతకం చేయడం వంటివి.
+
+ఏ ఐ కోసం కీలకమైన విషయం: మీరు ఖాతా కోసం సైన్ అప్ చేసినప్పుడు కంపెనీ మీ డేటాను సేకరించి, ఆపై మీ గురించి నిర్ణయాలు తీసుకునే ఏ ఐ కి శిక్షణ ఇవ్వడానికి ఆ డేటాను ఉపయోగిస్తే — క్రెడిట్ స్కోరింగ్, జాబ్ స్క్రీనింగ్, మెడికల్ రిస్క్ అసెస్‌మెంట్ — అది ఒక ప్రత్యేక ప్రయోజనం. ఖాతా సైన్-అప్ సమ్మతి దానిని కవర్ చేయదు. కంపెనీకి ఏ ఐ ప్రాసెసింగ్ కోసం ప్రత్యేక, నిర్దిష్ట సమ్మతి అవసరం.
+
+చాలా భారతీయ కంపెనీలు దీనిని ఇంకా పరిష్కరించలేదు. ఏ ఐ ఇప్పటికే నడుస్తోంది. సమ్మతి నిర్మాణం ప్రాథమిక డేటా సేకరణ కోసం రూపొందించబడింది, ఏ ఐ ప్రాసెసింగ్ కోసం కాదు. ఆ అంతరాన్ని పూడ్చడం ప్రస్తుతం భారతదేశం అంతటా డి పి డి పి చట్ట సమ్మతి బృందాలకు చురుకైన పని.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "ఏ రెగ్యులేటర్ నాకు వర్తిస్తుంది? నేను ఏ నిబంధనలను పాటించాలో నాకు ఎలా తెలుస్తుంది?"
+> **ఉద్దేశం:** వేర్వేరు సంస్థల కోసం నియంత్రణ మ్యాపింగ్ యొక్క వివరణాత్మక ఉదాహరణలు.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+నాలుగు సంస్థలు మరియు వాటి వర్తించే నియంత్రణ ఫ్రేమ్‌వర్క్‌లను మీరు ఎలా మ్యాప్ చేస్తారో ఇక్కడ ఉంది:
+
+**1. ఏ ఐ ఆధారిత వ్యక్తిగత రుణ ప్రాసెసింగ్‌ను అందిస్తున్న ప్రైవేట్ రంగ బ్యాంక్.**
+వర్తించే నియంత్రకులు: **ఆర్ బి ఐ + డి పి డి పి చట్టం + కంపెనీల చట్టం.** ఆర్ బి ఐ యొక్క మాస్టర్ డైరెక్షన్ బోర్డు స్థాయి ఏ ఐ గవర్నెన్స్, ఆడిట్ ట్రయల్స్ మరియు వివరణాత్మకతను కోరుతుంది. ఏ ఐ వ్యక్తిగత డేటాను ప్రాసెస్ చేస్తుంది కాబట్టి డి పి డి పి చట్టం వర్తిస్తుంది. ఏ ఐ అనేది డైరెక్టర్లు తప్పనిసరిగా పరిగణనలోకి తీసుకోవలసిన కార్యాచరణ రిస్క్ కాబట్టి కంపెనీల చట్టం వర్తిస్తుంది.
+
+**2. ఆసుపత్రులకు బి 2 బి సేవగా ఏ ఐ డయాగ్నస్టిక్స్‌ను అందిస్తున్న సిరీస్ బి హెల్త్-టెక్ స్టార్టప్.**
+వర్తించే నియంత్రకులు: **డి పి డి పి చట్టం + కంపెనీల చట్టం.** డి పి డి పి చట్టం కింద ఆరోగ్య డేటా సున్నితమైన వ్యక్తిగత డేటా — మొత్తం ఏడు బాధ్యతలు వర్తిస్తాయి. భారతదేశంలో ప్రస్తుతం నిర్దిష్ట ఆరోగ్య సంరక్షణ ఏ ఐ ఫ్రేమ్‌వర్క్ లేదు — ఇది ఒక నియంత్రణ అంతరం. స్టార్టప్ తప్పనిసరిగా డి పి డి పి చట్టానికి లోబడి ఉండాలి మరియు దాని పాలనా నిర్మాణం భవిష్యత్ ఆరోగ్య సంరక్షణ ఏ ఐ నిబంధనలను స్వీకరించేంత బలంగా ఉండేలా చూసుకోవాలి.
+
+**3. మోటారు వాహన క్లెయిమ్‌ల అంచనా కోసం ఏ ఐ ని ఉపయోగిస్తున్న జనరల్ ఇన్సూరెన్స్ కంపెనీ.**
+వర్తించే నియంత్రకులు: **ఐ ఆర్ డి ఎ ఐ + డి పి డి పి చట్టం + కంపెనీల చట్టం.** ఐ ఆర్ డి ఎ ఐ యొక్క మార్గదర్శకాలు 2023 సమాచార భద్రతా కమిటీ, సమగ్ర భద్రతా ఫ్రేమ్‌వర్క్ మరియు విక్రేత అంచనాను కోరుతాయి. కస్టమర్ క్లెయిమ్ డేటా కోసం డి పి డి పి చట్టం వర్తిస్తుంది. డైరెక్టర్ జవాబుదారీతనం కోసం కంపెనీల చట్టం వర్తిస్తుంది.
+
+**4. ఉత్పత్తి నాణ్యత నియంత్రణ కోసం ఏ ఐ ని అమలు చేస్తున్న లిస్టెడ్ తయారీ సంస్థ.**
+వర్తించే నియంత్రకులు: **కంపెనీల చట్టం + సెబి ఎల్ ఒ డి ఆర్ + డి పి డి పి చట్టం.** లిస్టెడ్ కంపెనీగా, సెబి యొక్క లిస్టింగ్ బాధ్యతలు మరియు బహిర్గత అవసరాలు వర్తిస్తాయి. డైరెక్టర్ జవాబుదారీతనం కోసం కంపెనీల చట్టం వర్తిస్తుంది. ఏ ఐ లో ఉద్యోగి లేదా కస్టమర్ డేటా ప్రాసెస్ చేయబడితే డి పి డి పి చట్టం వర్తిస్తుంది.
+
+కీలకమైన విషయం: **డి పి డి పి చట్టం మరియు కంపెనీల చట్టం దాదాపు సార్వత్రికమైనవి.** భారతదేశంలో దాదాపు ప్రతి ఏ ఐ విస్తరణకు అవి వర్తిస్తాయి. రంగ-నిర్దిష్ట ఫ్రేమ్‌వర్క్‌లు — ఆర్ బి ఐ, ఐ ఆర్ డి ఎ ఐ, సెబి — పరిశ్రమను బట్టి పైన అదనపు పొరలను జోడిస్తాయి. ఒక రంగ ఫ్రేమ్‌వర్క్‌ను సంతృప్తిపరిచే ఏ ఐ గవర్నెన్స్ ఆర్కిటెక్చర్ దాదాపు ఎల్లప్పుడూ డి పి డి పి చట్ట బేస్‌లైన్‌ను కూడా సంతృప్తిపరుస్తుంది — కానీ దీనికి విరుద్ధంగా కాదు.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "Data Fiduciary నాறால் ఏమిటి? அது எனக்கு ఏమిటి அர்த்தம்?" | After "Why Regulation Exists" — before D P D P Act Obligations | Alt 1: Analogy |
-| 2 | "Consent valid ஆக எது ஆக்குகிறது? Consent real నాறு எப்படி தெரிந்து கொள்வது?" | After Consent Architecture — before Sector Regulators | Alt 2: ELI5 |
-| 3 | "ఏ regulator எனக்கு applies செய்கிறது? நான் ఏ rules follow చేయడానికి வேண்டும் నాறு எப்படி தெரிந்து கொள்வது?" | After National A I Policy — before Closing | Alt 3: Examples |
+| 1 | "డేటా ఫిడూషియరీ అంటే ఏమిటి? నా కోసం దాని అర్థం ఏమిటి?" | "ఏ ఐ కోసం నియంత్రణ ఎందుకు ఉంది" తర్వాత — డి పి డి పి చట్ట బాధ్యతలకు ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "సమ్మతిని ఏది చెల్లుబాటు చేస్తుంది? సమ్మతి నిజమైనదా కాదా అని నాకు ఎలా తెలుస్తుంది?" | సమ్మతి నిర్మాణం తర్వాత — రంగ నియంత్రకులకు ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "ఏ రెగ్యులేటర్ నాకు వర్తిస్తుంది? నేను ఏ నిబంధనలను పాటించాలో నాకు ఎలా తెలుస్తుంది?" | జాతీయ ఏ ఐ పాలసీ తర్వాత — ముగింపుకు ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |

@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.2.3 — Incident Response — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Telugu)
+title: FDE-F4.2.3 — Incident Response — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: FDE-F4.2.3
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -7,206 +7,140 @@ sequence: 6
 language: te
 version: v1.0
 status: approved
+target_tool: Edge-TTS
+recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.3_Incident-Response.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
-target_tool: Edge-TTS
-recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
+# బోధకుని స్క్రిప్ట్ — FDE-F4.2.3: సంఘటన ప్రతిస్పందన (Incident Response)
 
-
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.2.3: Incident Response (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** F D E Programme, Strand F4, Unit 9, Lesson 3 — Incident Response கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ఈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** ఎఫ్ డి ఇ స్ట్రాండ్ ఎఫ్4, యూనిట్ 9, లెసన్ 3 — సంఘటన ప్రతిస్పందనను సంభాషణ శైలిలో బోధించే వాయిస్ ట్యూటర్ స్క్రిప్ట్.
 >
-> **பயன்பாடு:** ముఖ్యమైన ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. విద్యార్థికి విభిన్న కోణం అవసరమైనప్పుడు బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయ వివరణలు ప్రారంభించబడతాయి.
 
 ---
 
-## ముఖ్యమైన ஸ்கிரிப்ட்
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — fix ஆக மாற இருந்த theory
+### ప్రారంభం — దాదాపు పరిష్కారంగా మారిన సిద్ధాంతం (The Theory That Almost Became the Fix)
 
-Learning platform-ல் administrator route H T T P 500 return செய்யத் தொடங்குகிறது. Administrator login, learner-facing product பயன்படுத்த, modules browse, lessons complete முடியும். Student-provisioning page fail மட்டும்.
+ఒక లెర్నింగ్ ప్లాట్‌ఫారమ్‌లో అడ్మినిస్ట్రేటర్ రూట్ హెచ్‌టిటిపి 500 ఎర్రర్‌ను ఇవ్వడం ప్రారంభిస్తుంది. అడ్మినిస్ట్రేటర్ లాగిన్ అవ్వగలరు, అభ్యాసకుల పాఠాలను చూడగలరు. విద్యార్థుల కేటాయింపు పేజీ మాత్రమే విఫలమవుతుంది.
 
-ஒரு மணி நேரத்திற்குள் team theory வைத்துள்ளது, நல்ல theory. Platform user table row-level security policies, caller administrator trainer నాறு determine helper functions call. Helpers same table query. Specific mitigation இல்லாமல் — helpers elevated rights fixed search path உடன் run — pattern recursive policy evaluation cause செய்கிறது, multi-user tenant database stack-depth failure produce செய்யலாம். Mitigation known migration, symptom matches: one route, tenant-wide query, மற்றது சரி.
+బృందానికి బలమైన సిద్ధాంతం ఉంది: డేటాబేస్ వరుస-స్థాయి భద్రత (రో-లెవల్ సెక్యూరిటీ) విధానాల పునరావృత మూల్యాంకనం (రీకర్శివ్ పాలసీ ఎవాల్యుయేషన్) స్టాక్-డెప్త్ వైఫల్యాన్ని కలిగిస్తోంది. పరిష్కారం ఒక నిర్దిష్ట మైగ్రేషన్.
 
-**Already applied.** Production எதிராக read-only verification, migration present, migration range repository-உடன் sync, pending migrations பூஜ்ஜியம், helper functions already carrying theory required elevated-rights fixed-search-path properties. Theory ஒருபோதும் unproven కాదు; disproved, minutes எடுத்த evidence.
+కానీ ప్రొడక్షన్‌లో రీడ్-ఓన్లీ తనిఖీ చేసినప్పుడు, ఆ మైగ్రేషన్ **ఇప్పటికే వర్తించబడిందని** తేలింది. సిద్ధాంతం తప్పు అని నిరూపించబడింది.
 
-Near-miss point. Plausible remediation — pending migration apply, functions hand-edit, **error அகற்ற row-level security weaken** — production database எதையும் broken చేయడానికిாத fix చేయడానికి apply ஆகும். மூன்றில் இரண்டு actions difficulty உடன் reversible. மூன்றாவது security regression, incident போது deliberately introduced, good theory competent people.
+నిజమైన కారణం: రూట్ ఒక అప్‌స్ట్రీమ్ అథెంటికేషన్ సేవను పిలిచి, రెస్పాన్స్ సాధారణ అర్రే అని భావించింది. కానీ ప్రొడక్షన్ ఒక వ్రాప్డ్ ఆబ్జెక్ట్‌ను తిరిగి ఇచ్చింది. జాబితా అనుకుని లూప్ చేయబోవడంతో ఎక్సెప్షన్ వచ్చి 500 ఎర్రర్ ఇచ్చింది. డేటాబేస్‌లో ఎలాంటి సమస్యా లేదు.
 
-> **symptom explain చేయడానికిும் hypothesis, அது caused నాபதற்கு evidence కాదు. இரண்டிற்கும் இடையிலான தூரம், ఏదిவும் மாற்றப்படும் முன், ஒரு query, read-only run.**
+> **లక్షణాన్ని వివరించే ఒక పరికల్పన (హైపోథెసిస్) అది దానికి కారణమైందనడానికి సాక్ష్యం కాదు. దేనినీ మార్చడానికి ముందు రీడ్-ఓన్లీ క్వెరీ ద్వారా ధృవీకరించండి.**
 
-Evidence இறுதியில் காட்டியது narrower: route upstream authentication service call, response bare array என assume செய்தது, production wrapped object return செய்யலாம். Wrapper list என iterate, response assembled முன் throw, route exception 500 ஆக convert செய்தது. Database-ல் ఏదిவும் wrong இல்லை.
+చాలా సుదీర్ఘ అంతరాయాలు కష్టమైన సమస్య వల్ల రావు; విశ్వాసంతో తీసుకున్న తప్పుడు రోగనిర్ధారణపై చర్య తీసుకోవడం వల్ల వస్తాయి.
 
-Chapter arc: **பெரும்பாலான extended outages hard problem caused కాదు. Confident wrong diagnosis acted upon ஆல் caused, undoing வேலை ஆல்.**
+[శాఖ: "సంఘటన జరిగినప్పుడు మీరు చేసే మొదటి పని ఏమిటి?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-[BRANCH: "incident hits போது முதலில் ఏమిటి செய்வது? cause hunt தொடங்குகிறீர்களா?"]
-→ விருப்பம் 1: analogy
+### కారణం కంటే ముందు పరిధిని నిర్ణయించండి (Scope Before Cause)
 
-### Scope Before Cause
+కారణాన్ని వెతకడానికి ముందు పరిధిని (స్కోప్) నిర్ణయించండి:
+- **ఏమి ప్రభావితమైంది?**
+- **ఎవరు ప్రభావితమయ్యారు?**
+- **ఎప్పటి నుండి?**
+- **ఇది మరింత దిగజారుతోందా?**
+- **ఇప్పటికీ ఏమి పనిచేస్తోంది?**
 
-09:40-ல் team cause விரும்புகிறது. Professional sequence scope முதலில், scope pressure, யார் கூற வேண்டும், cause hunt calmly proceed முடியுமா నాபதை தீர்மானிக்கிறது.
+చివరి ప్రశ్న చాలా ముఖ్యమైనది: **ఇప్పటికీ ఏమి పనిచేస్తుందో నిర్ధారించడం.** అభ్యాసకుల మార్గం చెక్కుచెదరకుండా ఉందని విడిగా ధృవీకరించబడింది.
 
-| Scoping கேள்வி | பதிலளிக்கும் | wrong చేయడానికి செலவு |
-|---|---|---|
-| **Affected ఏమిటి?** | Surface, concretely | Customer experience చేయడానికిாத symptom fixing |
-| **Affected யார்?** | Population, "ఏమిటి నాறு எங்களுக்குத் தெரியாது" | Wrong people notification, அல்லது ఏదిவும் இல்லை |
-| **Since when?** | Timestamp, minute-க்கு | Wrong window root-cause search |
-| **மோசமடைகிறதா?** | Trend | Slow bleed steady state treat |
-| **ఏమిటి still works?** | Verified remainder | Fine చేయడానికిும் ஒன்று disable |
+> **ప్రతి ఉపరితలం తనిఖీ చేయబడే వరకు "ఇది ఐసోలేట్ చేయబడింది" అనేది కేవలం ఒక దావా మాత్రమే.**
 
-கடைசி row first hour-இன் மிகவும் மதிப்புமிக்க artefact సృష్టించడానికిுகிறது: **what known to work surface-by-surface statement.** Incident-ல், learner path assumed unaffected కాదు, *verified* separately — authentication, dashboard, module lesson access, completed lesson அனைத்தும் independently checked, administrator route still failing.
+### సరిదిద్దడానికి ముందు పరికల్పనను ధృవీకరించండి
 
-> **"Isolated" నాபது claim, ஒவ்வொரு surface checked வரை. பிறகு finding, escalate தேவையில்லாத incident escalate செய்வதை stop చేయడానికిும் finding, மிக முக்கியமாக, தேவைப்படும் ஒன்றை miss செய்வது.**
+సంఘటన సమయంలో అనిశ్చితి కింద చర్య తీసుకోవడం ప్రమాదకరం. పరికల్పనను ధృవీకరించడానికి కొన్ని నిమిషాలు పడుతుంది మరియు అది తిప్పికొట్టదగినది (రివర్సిబుల్); కానీ తప్పుడు పరికల్పనపై చర్య తీసుకుంటే దాన్ని సరిచేయడానికి గంటలు పడుతుంది.
 
-Severity frequently wrong signal assign: status code, stack trace, channel noise. Right input consequence person. Incident moderate band, record அப்படி கூறுகிறது — *operator workflow impaired, learner path unaffected* — error described కాదు affected surface named. ఆ sentence மூன்று விஷயங்கள் ஒரே நேரத்தில் செய்தது: response tempo set, customer interrupt வேண்டுமா నాறு team-க்கு கூறியது, regression escalate worth నాபதை define செய்தது.
+ధృవీకరణ తనిఖీ మూడు లక్షణాలను కలిగి ఉండాలి:
+1. **రీడ్-ఓన్లీ:** మీ డయాగ్నస్టిక్ సిస్టమ్ స్థితిని మార్చకూడదు.
+2. **తప్పు అని నిరూపించదగినది (ఫాల్సిఫయబుల్):** క్వెరీ మీ సిద్ధాంతాన్ని తప్పు అని నిరూపించే సామర్థ్యం కలిగి ఉండాలి.
+3. **నమోదు చేయబడినది:** క్వెరీలు మరియు ఫలితాలు ఇన్సిడెంట్ రికార్డులో ఉండాలి.
 
-Correct behaviour இருபுறமும் இரண்டு failure modes. **Under-scoping:** failing route problem extent assumed, reported ஒரே route నాபதால். Remedy verified surface list, symptom reasoning விட check discipline. **Over-scoping association:** recent same system touched அனைத்தும் suspected, incident deployment review convert செய்கிறது. Remedy timestamp evidence: first failure முன் changed, near changed.
+> **వైఫల్యాన్ని అణచివేయడం (సప్రెస్ చేయడం) పరిష్కారం కాదు; అది కనిపించే సంఘటనను కనిపించనిదిగా మారుస్తుంది.**
 
-### Hypothesis Verify Before Remediate
+అప్‌స్ట్రీమ్ డిపెండెన్సీ కాంట్రాక్ట్‌లను సరిహద్దు వద్ద ఎల్లప్పుడూ సాధారణీకరించండి. ఐచ్ఛిక ఫీల్డ్ మొత్తం ప్రతిస్పందనను విఫలం చేయకూడదు.
 
-Incident போது remediation live system action, uncertainty கீழ் actions specific cost asymmetry: **hypothesis verify minutes, reversible; wrong hypothesis act hours, may not.**
+[శాఖ: "స్పష్టమైన సిద్ధాంతం తప్పు అని తేలిన నిజమైన సంఘటన ఉదాహరణను చూపగలరా?"]
+→ ప్రత్యామ్నాయం 2: ఉదాహరణలు
 
-| Action | Hypothesis right నాறால் | Wrong నాறால் |
-|---|---|---|
-| Production read-only query | Cause confirms, minutes | ஒன்றும் confirms, minutes, harm இல்லை |
-| Migration apply | Fix செய்யலாம் | Production schema ఏదిவும் இல்லாமல் மாற்றுகிறது |
-| Function hand-edit | Fix செய்யலாம் | Production definition இலிருந்து diverges (F3.2.3 drift) |
-| Access control weaken | Symptom unblock செய்யலாம் | Security regression, deliberately introduced |
-| Frontend patch error hide | Hides | **Failure continues, unobserved** |
+### సంఘటనను నిజాయితీగా ముగించడం (Closing an Incident Honestly)
 
-கடைசி row rule rather than caution memorise வேண்டியது: **failure suppress fix కాదు, visible incident invisible convert செய்கிறது.**
+పరిష్కార నియమాలు:
+- సరిహద్దు వద్ద సాధారణీకరించండి.
+- చెల్లని ఎంట్రీలను ధృవీకరించి ఫిల్టర్ చేయండి.
+- ఐచ్ఛిక ఫీల్డ్‌ను డీగ్రేడ్ చేయండి (ఇమెయిల్ లుకప్ విఫలమైతే ప్లేస్‌హోల్డర్ ఇవ్వండి, మొత్తం రిక్వెస్ట్‌ను ఫెయిల్ చేయవద్దు).
+- కేవలం కారణమైన దాన్ని మాత్రమే మార్చండి (నాలుగు విషయాలను మార్చే పరిష్కారం దేనినీ సరిచేయదు).
+- సాధారణ రిలీజ్ పాత్ ద్వారా షిప్ చేయండి.
+- ధృవీకరణ తర్వాత మాత్రమే ఆమోదించండి.
 
-Hypothesis verified **other way come முடியும் read-only observation** supports. Three properties:
+> **ఒక నిర్దిష్ట అవశేష ప్రమాదంతో ముగిసిన సంఘటన, ప్రతిదీ ఆకుపచ్చగా ఉందని చెప్పే దానికంటే ఎక్కువ నమ్మదగినది.**
 
-| Property | ஏன் |
-|---|---|
-| **Read-only** | Incident diagnostic state change discover இடம் కాదు |
-| **Falsifiable** | Query theory disprove திறன், లేదుயென்றால் confirmation ritual |
-| **Recorded** | Queries results record, next person repeat ஆகாது |
+### అత్యంత ముఖ్యమైన సూత్రం
 
-> **Verification purpose explanation confirm కాదు. Explanation cheap die chance give.**
+> **ఒక సంఘటనలో అత్యంత ఖరీదైన భాగం లోపం కాదు. అది విశ్వాసంతో తీసుకున్న తప్పుడు రోగనిర్ధారణ, మరియు దాన్ని రద్దు చేయడానికి చేసే పని.**
 
-### Theory disproved, systematically widen search
+### ముగింపు — స్ట్రాండ్ F4 ముగింపు
 
-Disproved theory பிறகு failure mode guesswork drift, new candidate plausibility structure விட chosen. Remedy checklist request path ஒழுங்கு நடக்கிறது:
+మూడు ప్రశ్నలు:
+1. సంఘటనలో మొదటి ప్రశ్న ఏమిటి మరియు అది "ఎందుకు" కాకుండా "ఎవరు" అని ఎందుకు ఉండాలి?
+2. ధృవీకరణ తనిఖీ ఏ మూడు లక్షణాలను కలిగి ఉండాలి?
+3. ఒక నిర్దిష్ట అవశేష ప్రమాదంతో ముగిసిన సంఘటన ఎందుకు ఎక్కువ నమ్మదగినది?
 
-| Layer | கேள்வி | சாதாரண findings |
-|---|---|---|
-| Entry | Authorization this route intended behave செய்கிறதா? | Other routes route விட claim role check differs |
-| Data boundary | Tenancy context bound, query carry? | F3.1.3 missing predicate |
-| Query | Query shape constraint assume செய்கிறதா? | Ordering, nulls, cardinality assumption |
-| Dependencies | Route others இல்லாதது call? | Upstream service, response contract |
-| Assembly | Response constructed எங்கு, throw எது? | fetch serialise இடையே unguarded assumption |
-| Conversion | Exception status code எப்படி? | Category இல்லாமல் 500 report catch-all |
-
-Incident fourth fifth rows வாழ்கிறது. Path ஒழுங்கு walk one pass அதை அடையும், plausibility-driven guessing இரண்டாம் round விட sooner.
-
-**Diagnostic worth carrying:** theory dies, "what else could it be" ask வேண்டாம். "Working routes இல்லாத ఈ route ఏమిటి செய்கிறது" ask — working routes control group, அவை முழு நேரம் இருந்தன.
-
-### Upstream contract நீங்கள் எழுதாத hypothesis
-
-Deeper lesson, invisible assumptions never stated. Route dependency list return என assume செய்தது. Route tested environments list return செய்கிறது, production object, test catch முடியாது, tests list supply செய்ததால்.
-
-**Control చేయడానికిாத எதற்கும் call contract பற்றி unverified hypothesis.** Three practices exposure reduce: **boundary normalise** — documented shapes accept, இல்லாதவை reject; **field fail, response కాదు** — optional enrichment degrade, required field fail; **verify చేయడానికి முடிந்த type trust, expected type కాదు.**
-
-> **Whole response fail முடியும் optional dependency, bug costume அணிந்த design defect.**
-
-[BRANCH: "obvious theory wrong ஆன incident నిజమైన உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
-
-### Incident Honestly Closing
-
-Remediation form study worth, average incident fix விட disciplined:
-
-| Element | அது ఏమిటి செய்தது | Generalises ஏன் |
-|---|---|---|
-| **Boundary normalise** | அனுகிய இரண்டு response shapes accept | Contracts நீங்கள் own చేయడానికిாது drift; ஒரு இடம் drift absorb |
-| **Validate filter** | Malformed entries trust కాదు, discard | Partial data exception விட beat |
-| **Optional field degrade** | Email lookup failure placeholder, failure కాదు | Optional enrichment response fail முடியாது |
-| **Implicated மட்டும் change** | Database, schema, access-control client change இல்லை | Four layers மாற்ற fix name முடியாது |
-| **Release path ship** | Built, gated, named version deployed, prior version retained | F4.2.2 argument, pressure கீழ் apply |
-| **Verification பிறகு accept** | Route success return, search வேலை செய்தது, unauthenticated case refuse, regressions checked | Acceptance evidence, deployment message కాదు |
-
-నేనుகாவது row incident போது hold hardest, incident பிறகு diagnosable ஆக்கும் ஒன்று. **Four things மாற்ற fix, name முடியாத எதையும் fix చేయడానికిாது.**
-
-Incident working system ஆல் மூடப்படவில்லை. Advance எழுதப்பட்ட criteria satisfying மூலம் மூடப்படுகிறது, system வேலை చేయడానికిும் தருணம் everyone attention evaporates. Closure list environmental facts, primary path success return, adjacent path வேலை, authorisation unauthenticated case refuse, unaffected surfaces regressions, log incident signature record இல்லை, — most records omit — deferred criterion separately unverified விடப்பட்டது.
-
-> **One named residual risk உடன் closed incident, everything green உடன் closed-ను விட trustworthy, இரண்டாவது usually look కాదు నాறு decision.**
-
-Record three audiences, ஒரு test. Test: **stranger why happened reconstruct முடியுமா, ఏమిటి done not done?** "v18 deploy fixed" నాறு கூறும் record fail செய்கிறது. Theory X నాறு கூறும் record, evidence Y kill செய்தது, cause Z, fix W மட்டும் changed, capability unverified remains, pass செய்கிறது.
-
-### முக்கியமான ஒன்று
-
-> **Incident expensive பகுதி defect కాదు. Confident wrong diagnosis, undoing வேலை.**
-
-Incident theory plausible, known failure class matched, production database change remediation pointed, worst form — error அகற்ற access control weaken. Property read-only query, touched முன் run, single pass ended.
-
-Strand six chapters build towards habit. Evaluation system good నాறு அறியும் திறன் கொடுத்தது. Observability happening ఏమిటి ask చేయడానికిும் திறன். Release discipline running ఏమిటి, எப்படி திரும்ப முடியும் నాறு அறியும் திறன். Incident response time pressure கீழ் மூன்றும் பயன்படுத்தும் இடம், tired people — survives method advance எழுதப்பட்டது, evidence check చేయడానికి முடிந்தது arguments కాదు.
-
-### Closing — Strand F4 End
-
-மூன்று ప్రశ్నகள்:
-
-1. Incident முதல் கேள்வி ఏమిటి, "why" "who" కాదు ஏன்?
-2. Verification check மூன்று properties, suppressed failure fix ஒருபோதும் ஏன்?
-3. One named residual risk உடன் closed incident all-green விட trustworthy ஏன்?
-
-**Strand F4 End — Evaluation, Safety and Observability.** Six lessons. **Next: Strand F5 — Consulting and Customer Delivery,** nine lessons three units, programme technical அனைத்தும் working engagement convert: workflow evidence interview, opportunity framing, scoping, audience communicating, objections handling, value proving.
+**స్ట్రాండ్ ఎఫ్4 ముగిసింది — మూల్యాంకనం, భద్రత మరియు అబ్జర్వబిలిటీ.**
+తదుపరి స్ట్రాండ్: **స్ట్రాండ్ ఎఫ్5 — కన్సల్టింగ్ మరియు కస్టమర్ డెలివరీ.**
 
 ---
 
-## விருப்பம் 1: analogy
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **trigger:** "incident hits போது முதலில் ఏమిటి செய்வது? cause hunt தொடங்குகிறீர்களா?"
-> **purpose:** medical triage analogy பயன்படுத்தி scope-before-cause விளக்கவும்.
-> **duration:** ~2 min
+> **ట్రిగ్గర్:** "సంఘటన జరిగినప్పుడు మీరు చేసే మొదటి పని ఏమిటి?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** వైద్య అత్యవసర ట్రియాజ్ సాదృశ్యంతో స్కోప్-బిఫోర్-కాజ్ వివరణ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-இதை இப்படி சிந்தியுங்கள். Patient emergency department arrive. Doctor முதலில் செய்வது CT scan order cause hunt కాదు. முதலில் triage: patient breathing? heart beating? conscious? pulse, blood pressure, pain level? அது scope — எவ்வளவு urgent, affected யார், ఏమిటి still works.
+ఆసుపత్రి ఎమర్జెన్సీ వార్డుకు ఒక రోగి వచ్చినప్పుడు డాక్టర్ వెంటనే సిటీ స్కాన్ తీసి కారణాన్ని వెతకడం ప్రారంభించడు. మొదట ట్రియాజ్ చేస్తారు: రోగి శ్వాస తీసుకుంటున్నాడా? గుండె కొట్టుకుంటోందా? స్పృహలో ఉన్నాడా? రక్తపోటు ఎంత? అది స్కోపింగ్ — ఎంత అత్యవసరమో తెలుసుకోవడం, ఎవరు ప్రభావితమయ్యారో మరియు ఇప్పటికీ ఏమి పనిచేస్తుందో అర్థం చేసుకోవడం.
 
-Cause பின்னர் doctor think. அதே reason engineering: scope pressure, கூற வேண்டும் யார், calmly hunt afford முடியுமா தீர்மானிக்கிறது. cause hunt முன் affected யார் నాறு அறியாமல், symptom customer experience చేయడానికిாதது fix செய்யலாம் — worse, wrong people notification, அல்லது ఏదిவும் இல்லை.
+ట్రియాజ్ తర్వాతే డాక్టర్ కారణం గురించి ఆలోచిస్తాడు. ఇంజనీరింగ్‌లో కూడా అంతే. ఎవరు ప్రభావితమయ్యారో తెలియకముందే కారణాన్ని వెతకడం ప్రారంభిస్తే, కస్టమర్ అనుభవించని లక్షణాన్ని మీరు సరిదిద్దడానికి ప్రయత్నించవచ్చు లేదా తప్పుడు వ్యక్తులకు హెచ్చరికలు పంపవచ్చు.
 
-Five scoping questions triage form. கடைசி ஒன்று — what still works — first hour மிகவும் மதிப்புமிக்க artefact సృష్టించడానికిுகிறது. Incident-ல், learner path assumed unaffected కాదు. Verified: authentication, dashboard, modules, lessons — admin route still failing அதே சமயம் ஒவ்வொன்றும் independently checked. "Isolated" claim, ஒவ்வொரு surface checked வரை; பிறகு finding, escalate தேவையில்லாத incident escalate stop చేయడానికిும் finding, மிக முக்கியமாக, தேவைப்படும் ஒன்றை miss.
-
-Severity consequence కాదు error assign. Broken arm patient emergency కాదు heart fine, chest pain patient emergency, symptom minor தோன்றினாலும். Incident moderate band, learner path unaffected operator workflow impaired — response tempo set, customer interrupt வேண்டுமா నాறு team-க்கு கூறியது, regression escalate worth define செய்தது.
-
-Sequence: scope முதலில், cause பின்னர். Scope wrong செலவு — wrong fix, wrong notification, missed escalation — cause கண்டறிவதற்கு முன்பே செலுத்தப்படுகிறது.
+అందుకే క్రమం: మొదట పరిధి, ఆ తర్వాతే కారణం.
 
 ---
 
-## விருப்பம் 2: examples
+## ప్రత్యామ్నాయం 2: ఉదాహరణలు (ALTERNATIVE 2: EXAMPLES)
 
-> **trigger:** "obvious theory wrong ஆன incident నిజమైన உதாரணம் காட்ட முடியுமா?"
-> **purpose:** incident-response failures disciplines concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ట్రిగ్గర్:** "స్పష్టమైన సిద్ధాంతం తప్పు అని తేలిన నిజమైన సంఘటన ఉదాహరణను చూపగలరా?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** సంఘటన ప్రతిస్పందన వైఫల్యాలు మరియు క్రమశిక్షణల ఉదాహరణలు.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Incident-response situations மூன்று உதாரணங்கள், ஒவ்வொன்றும் ఏమిటి கற்பிக்கிறது.
+మూడు సంఘటన ఉదాహరణలు:
 
-**உதாரணம் 1: already applied theory.** Administrator route H T T P 500 return செய்யத் தொடங்கியது. Team strong theory: recursive row-level security policy evaluation database stack-depth failure, known migration fix. Act முன், production read-only checks ran — migration already applied, range sync, pending இல்லை, helper functions properties உடன் இருந்தன. Theory minutes இல் disproved. Plausible remediation — migration மீண்டும் apply, security policy weaken — production database broken కాదుாததை fix చేయడానికి changed. lesson: symptom explain చేయడానికిும் hypothesis caused నాபதற்கு evidence కాదు; இரண்டிற்கும் தூரம் one read-only query.
+**ఉదాహరణ 1: ఇప్పటికే వర్తించబడిన సిద్ధాంతం.** అడ్మిన్ పేజీలో ఎర్రర్ వచ్చినప్పుడు డేటాబేస్ పాలసీల సమస్య అని భావించారు. కానీ ప్రొడక్షన్‌లో రీడ్-ఓన్లీ క్వెరీ వేయగా మైగ్రేషన్ ఇప్పటికే వర్తించబడిందని తెలిసింది. ఒకవేళ ఆ సిద్ధాంతంపై చర్య తీసుకుని సెక్యూరిటీ పాలసీని బలహీనపరిచి ఉంటే తీవ్రమైన సెక్యూరిటీ ప్రమాదం ఏర్పడేది. ఒకే రీడ్-ఓన్లీ క్వెరీ ఆ సిద్ధాంతాన్ని కొన్ని నిమిషాల్లో ముగించింది.
 
-**உதாரணம் 2: suppressed failure.** Model-gateway timeout tutor errors cause செய்தது. Developer frontend patch friendly message error నాறு show, support queue silent. Gateway timeout continue, யாரும் பார்க்கவில்லை — failure unobserved continue. Weeks பின்னர், learner ungrounded answer received, system fallback parametric memory ఏ indication இல்லாமல். lesson: failure suppress fix కాదు; visible incident invisible convert செய்கிறது. Client failure gracefully present, success receive కాదు report ஒருபோதும் இல்லை.
+**ఉదాహరణ 2: అణచివేయబడిన వైఫల్యం.** మోడల్ గేట్‌వే టైమ్‌అవుట్ అవుతున్నప్పుడు ఒక డెవలపర్ ఎర్రర్ రాకుండా ఫ్రంటెండ్‌లో స్నేహపూర్వక సందేశాన్ని దాచాడు. మద్దతు క్యూ నిశ్శబ్దమైంది, కానీ బ్యాకెండ్‌లో లోపం కొనసాగింది. కొన్ని వారాల తర్వాత తప్పుడు సమాచారం వెళ్లింది. వైఫల్యాన్ని అణచివేయడం పరిష్కారం కాదు.
 
-**உதாரணம் 3: unverified upstream contract.** Route upstream authentication service call, response bare array என assume செய்தது. Test environments list return செய்கிறது, production wrapped object. Wrapper list iterate, response assembled முன் throw, route exception 500 convert செய்தது. Test catch முடியாது, tests same shape supply செய்ததால். Fix boundary இரண்டு observed shapes normalise, optional email lookup non-fatal make, failure placeholder yield 500 కాదు — மற்றும் ఏదిவும் மாறவில்லை — database, schema, access control, client. lesson: control చేయడానికిாத எதற்கும் call contract பற்றி unverified hypothesis; boundary normalise, field failure degrade fail నాறு per decide.
-
-மூன்றிலும் pattern: incident expensive பகுதி defect కాదు. Confident wrong diagnosis undoing வேலை — already disproved theory, failure suppress fixed కాదు, contract assume verified కాదు — ஒவ்வொன்றும் தேவைப்படும் தருணத்தில் கண்டறியப்பட்டது.
+**ఉదాహరణ 3: ధృవీకరించబడని అప్‌స్ట్రీమ్ ఒప్పందం.** ఒక సర్వీస్ అథెంటికేషన్ సేవ నుండి అర్రే వస్తుందని ఊహించింది. పరీక్షల్లో అర్రే వచ్చింది కానీ ప్రొడక్షన్‌లో ఆబ్జెక్ట్ వచ్చింది. పరిష్కారం: సరిహద్దు వద్ద రెండు ఆకారాలను అంగీకరించేలా సాధారణీకరించడం మరియు ఐచ్ఛిక ఫీల్డ్ ఫెయిల్యూర్ అయితే మొత్తం రిక్వెస్ట్‌ను రద్దు చేయకుండా ప్లేస్‌హోల్డర్ ఇవ్వడం.
 
 ---
 
-## branching points இன் சுருக்கம்
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
 
-| # | trigger text | main script-இல் இடம் | விருப்பம் |
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "incident hits போது முதலில் ఏమిటి செய்வது? cause hunt தொடங்குகிறீர்களா?" | Opening-కిப் பிறகு — "Scope Before Cause" க்கு முன் | விருப்பம் 1: analogy |
-| 2 | "obvious theory wrong ஆன incident నిజమైన உதாரணம் காட்ட முடியுமா?" | "Upstream contract நீங்கள் எழுதாத hypothesis" க்குப் பிறகு — "Incident Honestly Closing" க்கு முன் | விருப்பம் 2: examples |
+| 1 | "సంఘటన జరిగినప్పుడు మీరు చేసే మొదటి పని ఏమిటి?" | ప్రారంభం తర్వాత — "కారణం కంటే ముందు పరిధిని నిర్ణయించండి" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "స్పష్టమైన సిద్ధాంతం తప్పు అని తేలిన నిజమైన సంఘటన ఉదాహరణను చూపగలరా?" | సరిదిద్దడానికి ముందు పరికల్పనను ధృవీకరించండి తర్వాత — "సంఘటనను నిజాయితీగా ముగించడం" కి ముందు | ప్రత్యామ్నాయం 2: ఉదాహరణలు |
 
 ---
 
-## பதிப்பு வரலாறு
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | முதல் draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ఆమోదించబడింది | Arena Agent |

@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S02 — Quintuple Governance Cycle — Tutor Script (Telugu)
+title: WS-T2-S02 — Quintuple Governance Cycle — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S02
 tier: 2
 sequence: 2
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 2)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,194 +16,193 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S02: క్వింటుపుల్ గవర్నెన్స్ సైకిల్ (Quintuple Governance Cycle)
 
-# Tutor Script — WS-T2-S02: Quintuple Governance Cycle (தமிழ்) (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 2-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — the five-stage Quintuple Governance Cycle at Tier 2 depth: Draft, Approve, Execute & Monitor, Audit, Learn.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 2 బోధించే వాయిస్ ట్యూటర్ — టైర్ 2 లోతులో ఐదు దశల క్వింటుపుల్ గవర్నెన్స్ సైకిల్: డ్రాఫ్ట్, ఆమోదం, అమలు మరియు పర్యవేక్షణ, ఆడిట్ మరియు నేర్చుకోవడం.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் నాபது ముఖ్యమైన கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### துவக்கம் — Decision aur Execution இடையே ఏమిటి நடக்கிறது?
+### ప్రారంభం — నిర్ణయం మరియు అమలు మధ్య ఏమి జరుగుతుంది?
 
-Thaarai proposes ஒரு dispatch adjustment — re-route a delivery truck traffic jam avoid చేయడానికి, forty minutes save చేయడానికి. That proposal aur truck actual-ல் move செய்வது இடையே, ఏమిటి நடக்கிறது? Most A I systems-ல், ఏదిவும் இல்லை: system acts, பின் observes ఏమిటి நடந்தது నాறு. Observation consequence-க்கு பிறகு arrives. நேரத்தில் system problem notice చేయడానికిும் போது, action already occurred.
+తారై ఒక డిస్పాచ్ సర్దుబాటును ప్రతిపాదిస్తుంది — ట్రాఫిక్ జామ్‌ను నివారించడానికి డెలివరీ ట్రక్కును మళ్లించడం, నలభై నిమిషాల సమయాన్ని ఆదా చేయడం. ఆ ప్రతిపాదనకు మరియు ట్రక్ వాస్తవంగా కదలడానికి మధ్య ఏమి జరుగుతుంది? చాలా ఏ ఐ వ్యవస్థలలో ఏమీ జరగదు: వ్యవస్థ పనిచేస్తుంది, ఆపై ఏమి జరిగిందో గమనిస్తుంది. పర్యవసానం తర్వాత పరిశీలన వస్తుంది. వ్యవస్థ సమస్యను గమనించే సమయానికి, చర్య ఇప్పటికే జరిగిపోయింది.
 
-The Quintuple inversion: governance execution-க்கு முன் வர வேண்டும், execution-உடன் வர வேண்டும், execution-க்கு பிறகு persist చేయడానికి வேண்டும். Every action proposed ஆக வேண்டும் approve செய்யப்படுவதற்கு முன், approved execute செய்யப்படுவதற்கு முன், monitored செய்யப்படுகிறது அது execute செய்யப்படும் போது, audited execute செய்யப்பட்ட பிறகு, learned from next action proposed ஆகும் முன்.
+క్వింటుపుల్ విలోమం: పాలన తప్పనిసరిగా అమలుకు ముందు ఉండాలి, అమలుతో పాటు ఉండాలి మరియు అమలు తర్వాత కొనసాగాలి. ప్రతి చర్య ఆమోదించబడటానికి ముందు ప్రతిపాదించబడాలి, అమలు చేయడానికి ముందు ఆమోదించబడాలి, అది అమలు చేయబడుతున్నప్పుడు పర్యవేక్షించబడాలి, అమలు చేసిన తర్వాత ఆడిట్ చేయబడాలి మరియు తదుపరి చర్య ప్రతిపాదించబడటానికి ముందు నేర్చుకోవాలి.
 
-### The Five Stages
+### ఐదు దశలు
 
-Quintuple Governance Cycle నాபது five-stage continuous architecture Governance-First A I system perform చేయడానికిும் every action govern செய்கிறது:
+క్వింటుపుల్ గవర్నెన్స్ సైకిల్ అనేది గవర్నెన్స్-ఫస్ట్ ఏ ఐ సిస్టమ్ ద్వారా నిర్వహించబడే ప్రతి చర్యను పాలించే ఐదు దశల నిరంతర నిర్మాణం:
 
-**Stage 1 — DRAFT:** A proposed action full context, rationale, risk classification உடன் structured ஆகிறது அது governance pipeline-ல் செல்வதற்கு முன். A Draft request కాదు — action description, context anchor, rationale, risk classification (A I Risk Periodic Table-க்கு cross-referenced), expected outcome, reversibility assessment, authority required, drafted-by உடன் ஒரு complete proposal.
+**దశ 1 — డ్రాఫ్ట్ (DRAFT - ముసాయిదా):** ప్రతిపాదిత చర్య గవర్నెన్స్ పైప్‌లైన్‌లోకి ప్రవేశించే ముందు పూర్తి సందర్భం, తార్కికం మరియు రిస్క్ వర్గీకరణతో రూపొందించబడుతుంది. డ్రాఫ్ట్ అనేది అభ్యర్థన కాదు — ఇది చర్య వివరణ, సందర్భ లంగరు, తార్కికం, రిస్క్ వర్గీకరణ (ఏ ఐ రిస్క్ పీరియాడిక్ టేబుల్‌కు క్రాస్-రిఫరెన్స్ చేయబడింది), ఆశించిన ఫలితం, రివర్సిబిలిటీ అంచనా, అవసరమైన అధికారం మరియు డ్రాఫ్ట్ చేసిన వారితో కూడిన పూర్తి ప్రతిపాదన.
 
-Har action Draft artefact-గా forcing-ஆன discipline itself governance act. Non-governed system-ல் casually executed ஆகும் many actions Draft stage-ல் abandoned ஆகின்றன ஏனெனில் rationale articulation-ను hold up చేయడానికిாது.
+ప్రతి చర్యను డ్రాఫ్ట్ ఆర్టిఫాక్ట్‌గా మార్చమని బలవంతం చేసే క్రమశిక్షణే ఒక పాలనా చర్య. పాలించబడని వ్యవస్థలో సాధారణంగా అమలు చేయబడే అనేక చర్యలు డ్రాఫ్ట్ దశలోనే విడిచిపెట్టబడతాయి ఎందుకంటే తార్కికం స్పష్టతకు నిలబడదు.
 
-**Stage 2 — APPROVE:** Draft governance policy-க்கு எதிராக evaluated ஆகிறது approve, reject, escalate చేయడానికి rights உள்ள authority-ஆல். Approval authority action class-ஆல் mapped: Class 1 (low-risk, reversible) AGORA-ஆல் auto-approved; Class 2 (medium-risk) same-persona governance check require செய்கிறது; Class 3 (high-risk, reversible) cross-persona approval require செய்கிறது; Class 4 (high-risk, irreversible) human-in-loop approval require செய்கிறது; Class 5 (catastrophic) multi-party approval cooling-off period உடன் require செய்கிறது.
+**దశ 2 — ఆమోదం (APPROVE):** ఆమోదించడానికి, తిరస్కరించడానికి లేదా పెంచడానికి హక్కులు కలిగిన అధికారం ద్వారా డ్రాఫ్ట్ పాలనా విధానానికి వ్యతిరేకంగా మూల్యాంకనం చేయబడుతుంది. ఆమోద అధికారం చర్య తరగతి ద్వారా మ్యాప్ చేయబడుతుంది: తరగతి 1 (తక్కువ రిస్క్, రివర్సిబుల్) అగోరా ద్వారా స్వయంచాలకంగా ఆమోదించబడుతుంది; తరగతి 2 (మధ్యస్థ రిస్క్) అదే పర్సనా పాలనా తనిఖీ అవసరం; తరగతి 3 (అధిక రిస్క్, రివర్సిబుల్) క్రాస్-పర్సనా ఆమోదం అవసరం; తరగతి 4 (అధిక రిస్క్, తిరిగి మార్చలేనిది) మానవ ఆమోదం అవసరం; తరగతి 5 (తీవ్రమైన విపత్తు) శీతలీకరణ కాలంతో బహుళ పక్షాల ఆమోదం అవసరం.
 
-Critical design property: approval Draft-ను reshape செய்யலாம். An approver approve-with-conditions செய்யலாம் — "execute this action, but X threshold breach ஆனால் pause." Yeh conditions Stage 3-ல் runtime constraints ஆக மாறும்.
+క్లిష్టమైన డిజైన్ లక్షణం: ఆమోదం డ్రాఫ్ట్‌ను పునర్నిర్మించగలదు. ఆమోదించేవారు షరతులతో ఆమోదించవచ్చు — "ఈ చర్యను అమలు చేయండి, కానీ అమలు సమయంలో X థ్రెషోల్డ్ ఉల్లంఘించబడితే పాజ్ చేయండి." ఈ షరతులు దశ 3 లో రన్‌టైమ్ పరిమితులుగా మారతాయి.
 
-**Stage 3 — EXECUTE & MONITOR:** Approved action real-time observation உடன் performed ஆகிறது execution itself-ல் inseparably embedded. Execution aur monitoring sequential இல்லை — அவை single stage-ல் simultaneous operations. System act చేయడానికిாமல் watching itself act చేయడానికి முடியாது. Yeh Governance-First A I-ன் architectural signature.
+**దశ 3 — అమలు మరియు పర్యవేక్షణ (EXECUTE & MONITOR):** ఆమోదించబడిన చర్య అమలు చర్యలోనే విడదీయరాని విధంగా పొందుపరచబడిన నిజ-సమయ పరిశీలనతో నిర్వహించబడుతుంది. అమలు మరియు పర్యవేక్షణ వరుస క్రమం కాదు — అవి ఒకే దశలో ఏకకాలంలో జరిగే కార్యకలాపాలు. వ్యవస్థ స్వయంగా చర్యను గమనించకుండా చర్య తీసుకోలేదు. ఇది గవర్నెన్స్-ఫస్ట్ ఏ ఐ యొక్క నిర్మాణ సంతకం.
 
-**Stage 4 — AUDIT:** Execution போது நடந்ததை retrospective review. Compliance record produce செய்கிறது — Draft se Approval, Execution se Outcome வரை complete chain, immutable audit trail ஆக stored. Outcome assessment, anomaly review, rollback decision, learning input preparation include செய்கிறது. Audit optional இல்லை — complete Execute & Monitor செய்யப்பட்ட every action Audit-ல் enter செய்கிறது, outcome பொருட்படுத்தாமல்.
+**దశ 4 — ఆడిట్ (AUDIT):** అమలు సమయంలో ఏమి జరిగిందో పునరాలోచన సమీక్ష. సమ్మతి రికార్డును ఉత్పత్తి చేస్తుంది — డ్రాఫ్ట్ నుండి ఆమోదం వరకు అమలు నుండి ఫలితం వరకు పూర్తి గొలుసు, మార్పులేని ఆడిట్ ట్రయల్‌గా నిల్వ చేయబడుతుంది. ఫలిత అంచనా, క్రమరాహిత్య సమీక్ష, రోల్‌బ్యాక్ నిర్ణయం మరియు అభ్యాస ఇన్‌పుట్ తయారీని కలిగి ఉంటుంది. ఆడిట్ ఐచ్ఛికం కాదు — ఫలితంతో సంబంధం లేకుండా ఎగ్జిక్యూట్ & మానిటర్‌ను పూర్తి చేసే ప్రతి చర్య ఆడిట్‌లోకి ప్రవేశిస్తుంది.
 
-**Stage 5 — LEARN:** Compounding intelligence stage. Audit உள்ளிருந்து signals system-உள்ளே feed back చేస్తాయి next Draft inform చేయడానికి. Pattern recognition, threshold calibration, risk classification refinement, persona memory update, context compounding. Yeh I = MC²-ன் operational expression — Learn Context² accumulate చేయడానికిும் இடம்.
+**దశ 5 — నేర్చుకోవడం (LEARN):** సమ్మేళన మేధస్సు దశ. తదుపరి డ్రాఫ్ట్‌ను తెలియజేయడానికి ఆడిట్ నుండి సంకేతాలు సిస్టమ్‌కు తిరిగి వస్తాయి. నమూనా గుర్తింపు, థ్రెషోల్డ్ అమరిక, రిస్క్ వర్గీకరణ శుద్ధీకరణ, పర్సనా జ్ఞాపకశక్తి నవీకరణ మరియు సందర్భ సమ్మేళనం. ఇది ఐ ఈక్వల్స్ ఎమ్ సి స్క్వేర్డ్ యొక్క కార్యాచరణ వ్యక్తీకరణ — లెర్న్ అనేది సందర్భం స్క్వేర్డ్ పేరుకుపోయే ప్రదేశం.
 
-[BRANCH: "Execute & Monitor ஏன் ஒரு single stage? Execute அல்லது monitor இல்லை?"]
-→ Alternative 1: Analogy
+[శాఖ: "ఎగ్జిక్యూట్ & మానిటర్ ఎందుకు ఒకే దశ? ముందుగా అమలు చేసి, తర్వాత ఎందుకు పర్యవేక్షించకూడదు?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### The Möbius Closure
+### మోబియస్ ముగింపు (The Möbius Closure)
 
-Cycle closes onto itself — Learn next Draft feed செய்கிறது — continuous loop produce செய்கிறது Möbius strip ஆக visualised. Quintuple Möbius strip logo IS framework diagram. Cycle-க்கு beginning இல்லை end இல்லை — அது continuous single-surface loop அங்கு every stage next-గా flows. Learn Audit-ன் output Draft-ன் input-க்கு same continuous surface-ல் back-గా bring చేయడానికిும் visible bend.
+ఈ చక్రం తనపైనే మూసివేయబడుతుంది — లెర్న్ తదుపరి డ్రాఫ్ట్‌కు సమాచారాన్ని అందిస్తుంది — మోబియస్ స్ట్రిప్‌గా దృశ్యమానం చేయబడిన నిరంతర లూప్‌ను ఉత్పత్తి చేస్తుంది. క్వింటుపుల్ మోబియస్ స్ట్రిప్ లోగో ఫ్రేమ్‌వర్క్ రేఖాచిత్రం. చక్రానికి ప్రారంభం మరియు ముగింపు లేదు — ఇది నిరంతర సింగిల్-సర్ఫేస్ లూప్, ఇక్కడ ప్రతి దశ తదుపరి దానిలోకి ప్రవహిస్తుంది. లెర్న్ అనేది ఆడిట్ యొక్క అవుట్‌పుట్‌ను ఒకే నిరంతర ఉపరితలంపై డ్రాఫ్ట్ యొక్క ఇన్‌పుట్‌కు తిరిగి తెచ్చే కనిపించే వంపు.
 
-### The Cycle is Fractal
+### చక్రం ఫ్రాక్టల్ (The Cycle is Fractal)
 
-Governance Cycle multiple nested scales simultaneously operate செய்கிறது:
+పాలనా చక్రం ఏకకాలంలో బహుళ సమూహ ప్రమాణాలలో పనిచేస్తుంది:
 
-**Macro-level:** A strategic action — "launch new operating environment for a vertical" — weeks or months over all 5 stages flows.
+**స్థూల స్థాయి (Macro-level):** ఒక వ్యూహాత్మక చర్య — "ఒక నిలువు కోసం కొత్త ఆపరేటింగ్ వాతావరణాన్ని ప్రారంభించండి" — వారాలు లేదా నెలల్లో మొత్తం 5 దశల గుండా ప్రవహిస్తుంది.
 
-**Meso-level:** An operational action — "approve invoice payment to supplier" — hours or days over all 5 stages flows.
+**మధ్యమ స్థాయి (Meso-level):** ఒక కార్యాచరణ చర్య — "సరఫరాదారుకు ఇన్వాయిస్ చెల్లింపును ఆమోదించండి" — గంటలు లేదా రోజులలో మొత్తం 5 దశల గుండా ప్రవహిస్తుంది.
 
-**Micro-level:** A single tool call — "Thaarai requests data from inventory system" — milliseconds over all 5 stages flows.
+**సూక్ష్మ స్థాయి (Micro-level):** ఒకే టూల్ కాల్ — "ఇన్వెంటరీ సిస్టమ్ నుండి తారై డేటాను అభ్యర్థిస్తుంది" — మిల్లీసెకన్లలో మొత్తం 5 దశల గుండా ప్రవహిస్తుంది.
 
-Same 5 stages, same Möbius loop, same governance discipline — every scale-ல்.
+అదే 5 దశలు, అదే మోబియస్ లూప్, అదే పాలనా క్రమశిక్షణ — ప్రతి స్థాయిలోనూ.
 
-### Cross-Stage Integration
+### క్రాస్-స్టేజ్ ఇంటిగ్రేషన్
 
-Governance Cycle failures typically stage-isolated இல்லை. Stage 1 (Draft) inadequacy Stage 4 (Audit) findings produce செய்கிறது. Stage 5 (Learn) absence Stage 1 (Draft) brittle ஆக time-ను make செய்கிறது. Tier 2 graduate cycle integrated system ஆக operate செய்கிறார்கள், five separate stages కాదు.
+గవర్నెన్స్ సైకిల్ వైఫల్యాలు సాధారణంగా వేరుచేయబడిన దశలు కావు. దశ 1 (డ్రాఫ్ట్) అసమర్థత దశ 4 (ఆడిట్) ఫలితాలను ఉత్పత్తి చేస్తుంది. దశ 5 (లెర్న్) లేకపోవడం కాలక్రమేణా దశ 1 (డ్రాఫ్ట్) ను పెళుసుగా చేస్తుంది. టైర్ 2 గ్రాడ్యుయేట్ చక్రాన్ని ఐదు వేర్వేరు దశలుగా కాకుండా సమగ్ర వ్యవస్థగా నిర్వహిస్తాడు.
 
-Stage 1-ல் Operational specificity: *"Reduce average delivery time by 15-20% within 90 days while maintaining ≤2% delivery exceptions"* — NOT *"improve dispatch efficiency."* Every Stage 1 statement operational specificity ஆக இருக்க வேண்டும், aspirational language కాదు.
+దశ 1 వద్ద కార్యాచరణ విశిష్టత ఇలా ఉంటుంది: *"≤2% డెలివరీ మినహాయింపులను నిర్వహిస్తూ 90 రోజుల్లో సగటు డెలివరీ సమయాన్ని 15-20% తగ్గించండి"* — *"డిస్పాచ్ సామర్థ్యాన్ని మెరుగుపరచండి"* అని కాదు. ప్రతి దశ 1 ప్రకటన తప్పనిసరిగా కార్యాచరణ విశిష్టతతో ఉండాలి, ఆకాంక్షాత్మక భాష కాదు.
 
-[BRANCH: "Learn ஏன் dedicated stage? அது naturally happen చేయడానికిும் ஏதாவது ஏன் இல்லை?"]
-→ Alternative 2: ELI5
+[శాఖ: "లెర్న్ ఎందుకు ప్రత్యేక దశ? అది సహజంగా జరిగే విషయం కాదా?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-### Operational Specificity — The Dispatch Optimisation Example
+### కార్యాచరణ విశిష్టత — డిస్పాచ్ ఆప్టిమైజేషన్ ఉదాహరణ
 
-Concrete example வழியாக walk செய்வோம். 220 delivery shops உள்ள B 2 B distributor A I dispatch optimisation deploy చేయడానికి விரும்புகிறது. Currently, routes manually dispatch supervisors-ஆல் assigned ஆகின்றன sector tenure 25 years.
+ఒక ఖచ్చితమైన ఉదాహరణను పరిశీలిద్దాం. 220 డెలివరీ షాపులను కలిగి ఉన్న బి 2 బి డిస్ట్రిబ్యూటర్ ఏ ఐ డిస్పాచ్ ఆప్టిమైజేషన్‌ను అమలు చేయాలనుకుంటున్నారు. ప్రస్తుతం, 25 సంవత్సరాల అనుభవం ఉన్న డిస్పాచ్ సూపర్‌వైజర్లు మాన్యువల్‌గా మార్గాలను కేటాయిస్తారు.
 
-Stage 1 (Draft) artefacts Stage 2 proceed செய்வதற்கு முன் produce செய்யப்பட வேண்டும். Canonical Stage 1 artefacts include: deployment specification, stakeholder map, risk register draft, data governance assessment, regulatory mapping, success criteria, failure criteria, persona authority bounds, escalation pathway, audit pre-design.
+దశ 2 కు వెళ్లడానికి ముందు దశ 1 (డ్రాఫ్ట్) కళాఖండాలు తప్పనిసరిగా ఉత్పత్తి చేయబడాలి. ప్రామాణిక దశ 1 కళాఖండాలలో ఇవి ఉన్నాయి: విస్తరణ వివరణ, వాటాదారుల పటం, రిస్క్ రిజిస్టర్ డ్రాఫ్ట్, డేటా గవర్నెన్స్ అంచనా, నియంత్రణ మ్యాపింగ్, విజయ ప్రమాణాలు, వైఫల్య ప్రమాణాలు, పర్సనా అధికార సరిహద్దులు, ఎస్కిలేషన్ మార్గం మరియు ముందస్తు ఆడిట్ రూపకల్పన.
 
-Operational specificity నాறால்:
-- Success criteria: *"Reduce average delivery time by 15-20% within 90 days while maintaining ≤2% delivery exceptions"* — not *"improve dispatch efficiency"*
-- Persona authority bounds: *"A I proposes routes; dispatch supervisor approves or modifies; system never executes routes without human approval gate"* — not *"human oversight maintained"*
-- Failure criteria: *"Halt deployment if route exception rate exceeds 5% over any rolling 7-day window"* — not *"monitor for issues"*
+కార్యాచరణ విశిష్టత అంటే:
+- విజయ ప్రమాణాలు: *"≤2% డెలివరీ మినహాయింపులను నిర్వహిస్తూ 90 రోజుల్లో సగటు డెలివరీ సమయాన్ని 15-20% తగ్గించండి"* — *"డిస్పాచ్ సామర్థ్యాన్ని మెరుగుపరచండి"* అని కాదు
+- పర్సనా అధికార సరిహద్దులు: *"ఏ ఐ మార్గాలను ప్రతిపాదిస్తుంది; డిస్పాచ్ సూపర్‌వైజర్ ఆమోదిస్తాడు లేదా సవరిస్తాడు; మానవ ఆమోద ద్వారం లేకుండా సిస్టమ్ ఎన్నడూ మార్గాలను అమలు చేయదు"* — *"మానవ పర్యవేక్షణ నిర్వహించబడుతుంది"* అని కాదు
+- వైఫల్య ప్రమాణాలు: *"ఏదైనా రోలింగ్ 7 రోజుల వ్యవధిలో రూట్ మినహాయింపు రేటు 5% మించితే విస్తరణను నిలిపివేయండి"* — *"సమస్యల కోసం పర్యవేక్షించండి"* అని కాదు
 
-Tier 2 graduate's discipline: every Stage 1 statement operational specificity, aspirational language కాదు. Stage 1-ல் Specificity Governance Cycle integrity-ன் foundation.
+టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: ప్రతి దశ 1 ప్రకటన కార్యాచరణ విశిష్టత, ఆకాంక్షాత్మక భాష కాదు. దశ 1 వద్ద విశిష్టత అనేది గవర్నెన్స్ సైకిల్ సమగ్రతకు పునాది.
 
-### Why Stage 5 Matters — The Quintuple Existence Proof
+### దశ 5 ఎందుకు ముఖ్యం — క్వింటుపుల్ ఉనికి రుజువు
 
-Stage 5 footnote இல்லை. இது compounding intelligence-ன் engine. Clearest example client deployment కాదు — Quintuple-ன் apna build process. Edu-OS, ஒரு governance-first education system, nothing se demonstrable working state வரை days mein liya gaya months-க்கு பதிலாக, same governed-agentic-development method ఈ programme-ல் taught உடன்: execute, validate, audit, learn, canonize each cycle next begin ஆகும் முன்.
+దశ 5 కేవలం ఒక ఫుట్‌నోట్ కాదు. ఇది సమ్మేళన మేధస్సు యొక్క ఇంజిన్. స్పష్టమైన ఉదాహరణ క్లయింట్ విస్తరణ కాదు — ఇది క్వింటుపుల్ యొక్క స్వంత నిర్మాణ ప్రక్రియ. గవర్నెన్స్-ఫస్ట్ విద్యా వ్యవస్థ అయిన ఎడు-ఓఎస్, నెలల తరబడి కాకుండా రోజుల్లోనే ఏమీ లేని స్థితి నుండి ప్రదర్శించదగిన పని స్థితికి తీసుకురాబడింది, ఈ ప్రోగ్రామ్‌లో బోధించే అదే పాలిత-ఏజెంటిక్-అభివృద్ధి పద్ధతిని ఉపయోగించి: తదుపరి చక్రం ప్రారంభమయ్యే ముందు ప్రతి చక్రాన్ని అమలు చేయడం, ధృవీకరించడం, ఆడిట్ చేయడం, నేర్చుకోవడం మరియు ప్రామాణీకరించడం.
 
-Edu-OS-ல் demonstrated அனைத்து governance properties — tutor abstaining rather than fabricating an answer question certified curriculum-க்கு வெளியே falls ஆன போது, cross-tenant queries database layer-ல் refused, student records append-only ledger-ல் held — same discipline ఈ session-ல் taught உடன் learned and canonized, பின் next build-க்கு re-applied. The method proved itself on itself.
+ఎడు-ఓఎస్‌లో ప్రదర్శించబడిన ప్రతి పాలనా లక్షణం — ధృవీకరించబడిన పాఠ్యాంశాల వెలుపల ఒక ప్రశ్న వచ్చినప్పుడు సమాధానాన్ని రూపొందించడానికి బదులుగా ట్యూటర్ తప్పుకోవడం, డేటాబేస్ లేయర్‌లో క్రాస్-టెనెంట్ ప్రశ్నలను తిరస్కరించడం, అపెండ్-ఓన్లీ లెడ్జర్‌లో విద్యార్థి రికార్డులు ఉంచడం — ఈ సెషన్‌లో బోధించబడుతున్న అదే క్రమశిక్షణ నుండి నేర్చుకుని ప్రామాణీకరించబడింది, ఆపై తదుపరి నిర్మాణానికి మళ్లీ వర్తించబడింది. పద్ధతి తనపై తాను నిరూపించుకుంది.
 
-[BRANCH: "ఈ cycle N I S T A I RMF-ను relate செய்கிறது எப்படி? Yeh same thing தானே?"]
-→ Alternative 3: Examples
+[శాఖ: "ఈ చక్రం నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ తో ఎలా సంబంధం కలిగి ఉంది? అవి రెండూ ఒకటేనా?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
 
-### Capstone Contribution — V2 Governance Cycle Element
+### క్యాప్‌స్టోన్ సహకారం — వి2 గవర్నెన్స్ సైకిల్ మూలకం
 
-ఈ session உங்கள் V2 Governance Architecture Specification capstone artefact-க்கு contribute செய்கிறது. V2 artefact-க்கு Governance Cycle implementation map தேவை — A I lifecycle-ன் each stage human oversight gates specified.
+ఈ సెషన్ మీ వి2 గవర్నెన్స్ ఆర్కిటెక్చర్ స్పెసిఫికేషన్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి2 కళాఖండానికి గవర్నెన్స్ సైకిల్ అమలు పటం అవసరం — మానవ పర్యవేక్షణ గేట్లు పేర్కొనబడిన ఏ ఐ జీవిత చక్రం యొక్క ప్రతి దశ.
 
-Today's Hour 3 work: your chosen deployment context-க்கான governance cycle implementation map draft செய்க. five stages-ல் ஒவ்வொன்றிற்கும், human oversight gate மற்றும் Stage 4 audit check చేయడానికిும் operational indicator specify செய்க. பின் one cross-stage hook மற்றும் one Stage 5 mechanism add செய்க.
+నేటి పని: మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం పాలనా చక్ర అమలు పటాన్ని రూపొందించండి. ఐదు దశలలో ప్రతిదానికీ, మానవ పర్యవేక్షణ గేట్ మరియు దశ 4 ఆడిట్ తనిఖీ చేసే కార్యాచరణ సూచికను పేర్కొనండి. అప్పుడు ఒక క్రాస్-స్టేజ్ హుక్ మరియు ఒక దశ 5 యంత్రాంగాన్ని జోడించండి.
 
-### ముగింపు — Session 3-க்கு முன் சிந்திக்க
+### ముగింపు — సెషన్ 3 కి ముందు ఆలోచించవలసిన విషయాలు
 
-Session 3 Quintuple Protocol Stack-ஐக் கற்பிக்கும் — cycle movements operate చేయడానికిும் rulebook.
+సెషన్ 3 క్వింటుపుల్ ప్రోటోకాల్ స్టాక్‌ను బోధిస్తుంది — ఆ చక్ర కదలికలు పనిచేసే నియమ పుస్తకం.
 
-மூன்று questions புரிதலுக்காக:
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-1. Execute & Monitor ஏன் "execute, then monitor" కాదు, single inseparable stage ஆக உள்ளது?
-2. Cycle complete ஆகும் போது Möbius closure land செய்கிறது எங்கே?
-3. Stage 1-ல் operational specificity Governance Cycle integrity-ன் foundation ஏன்?
-
----
-
-## ALTERNATIVE 1: ANALOGY
-
-> **Trigger:** "Execute & Monitor ஏன் ஒரு single stage? Execute அல்லது monitor இல்லை?"
-> **Purpose:** driving analogy உடன் simultaneous execution and monitoring விளக்கு.
-> **Duration:** ~2 min
-
-Car drive செய்வது போல நினைத்துப் பாருங்கள். நீங்கள் drive చేయడానికిும் போது, நீங்கள் simultaneously execute செய்கிறீர்கள் (turning the wheel, pressing the pedals) மற்றும் monitor செய்கிறீர்கள் (checking your speed, watching the road, checking mirrors). நீங்கள் drive first செய்வதில்லை, பின் check your speed afterwards. நீங்கள் monitor செய்கிறீர்கள் நீங்கள் drive చేయడానికిும் போது. நீங்கள் இல்லை నాறால், உங்களுக்குத் தெரியாமல் speed-ను exceed செய்வீர்கள், அல்லது hit செய்த பின்னரே hazard miss செய்வீர்கள்.
-
-That's what "Execute & Monitor" Governance Cycle-ல் నాறு பொருள். A I system action perform செய்கிறது — routes a delivery, approves a loan, sends an email — மற்றும் simultaneously observes அது ఏమిటి செய்கிறது నాறு. அது check செய்கிறது: action behaving as expected ஆக உள்ளதா? Parameters within bounds ஆக உள்ளனவா? Anomalies உள்ளனவா?
-
-இப்போது alternative imagine చేయడానికిுங்கள்: execute first, monitor later. A I routes a delivery truck. ஒரு மணிநேரம் பிறகு, someone route check செய்து wrong address-ను notice செய்கிறது. Truck already wrong location-க்கு delivered ஆகிவிட்டது. Customer unhappy. Delivery wasted. Monitoring consequence-க்கு பிறகு arrived — too late.
-
-Governance-First A I-ல், monitoring execution itself-ல் built ஆகிறது. A I act చేయడానికిாமல் watching itself act చేయడానికి முடியாது. Execution-ல் anomaly detect செய்தால் — parameter breach, deviation expected behaviour-ல் — halt அல்லது escalate immediately செய்யலாம், action complete ஆகி harm cause செய்த பிறகு కాదు.
-
-Yeh Governance-First A I மற்றும் monitored A I-ను பிரிக்கிறது. Monitored A I outcomes observe செய்கிறது after the fact. Governance-First A I execution-ல் participate செய்கிறது action unfolds ஆக. System in flight govern செய்கிறது.
+1. ఎగ్జిక్యూట్ & మానిటర్‌ను "అమలు చేసి, ఆపై పర్యవేక్షించడం" కాకుండా ఒకే విడదీయరాని దశగా ఏది మారుస్తుంది?
+2. చక్రం పూర్తయినప్పుడు మోబియస్ మూసివేత ఎక్కడ ల్యాండ్ అవుతుంది?
+3. దశ 1 వద్ద కార్యాచరణ విశిష్టత గవర్నెన్స్ సైకిల్ సమగ్రతకు పునాది ఎందుకు?
 
 ---
 
-## ALTERNATIVE 2: ELI5
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "Learn ஏன் dedicated stage? அது naturally happen చేయడానికిும் ஏதாவது ஏன் இல்லை?"
-> **Purpose:** Learn structured stage ஏன், emergent property కాదు నాறு விளக்கு.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "ఎగ్జిక్యూట్ & మానిటర్ ఎందుకు ఒకే దశ? ముందుగా అమలు చేసి, తర్వాత ఎందుకు పర్యవేక్షించకూడదు?"
+> **ఉద్దేశం:** డ్రైవింగ్ సాదృశ్యాన్ని ఉపయోగించి ఏకకాలంలో అమలు మరియు పర్యవేక్షణను వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Okay, everyday life-ல் learning பற்றி நினைத்துப் பாருங்கள். நீங்கள் ஒரு விஷயம் ஒரு முறை செய்து well ஆக விட்டால், automatically better ஆகிறீர்களா? அவசியமில்லை. நீங்கள் same thing again செய்யலாம் same mistake make செய்யலாம். Learning automatically happen செய்வதில்லை — நீங்கள் actively reflect చేయడానికిும் போது மற்றும் adjust your behaviour చేయడానికిும் போது happen ஆகிறது.
+కారు నడపడం గురించి ఆలోచించండి. మీరు డ్రైవ్ చేస్తున్నప్పుడు, మీరు ఏకకాలంలో అమలు చేస్తున్నారు (స్టీరింగ్ తిప్పడం, పెడల్స్ నొక్కడం) మరియు పర్యవేక్షిస్తున్నారు (మీ వేగాన్ని తనిఖీ చేయడం, రహదారిని చూడటం, అద్దాలను తనిఖీ చేయడం). మీరు మొదట డ్రైవ్ చేసి, ఆ తర్వాత మీ వేగాన్ని తనిఖీ చేయరు. మీరు డ్రైవ్ చేస్తున్నట్లే పర్యవేక్షిస్తారు. మీరు అలా చేయకపోతే, మీకు తెలియకుండానే మీరు వేగంగా వెళతారు, లేదా ప్రమాదాన్ని తాకే వరకు దాన్ని కోల్పోతారు.
 
-Most governance frameworks learning ko அப்படி treat చేస్తాయి ki woh ho sakta hai agar koi audit records review செய்தால். Emergent hai — அது depend செய்கிறது koi time உள்ளதா மற்றும் inclination உள்ளதா ఏమిటి நடந்தது నాறு பார்க்க மற்றும் ఏమిటి change చేయడానికి வேண்டும் నాறு figure out.
+గవర్నెన్స్ సైకిల్‌లో "ఎగ్జిక్యూట్ & మానిటర్" అంటే అదే. ఏ ఐ సిస్టమ్ ఒక చర్యను నిర్వహిస్తుంది — డెలివరీని రూట్ చేస్తుంది, రుణాన్ని ఆమోదిస్తుంది, ఇమెయిల్ పంపుతుంది — మరియు ఏకకాలంలో అది ఏమి చేస్తుందో గమనిస్తుంది. ఇది తనిఖీ చేస్తుంది: చర్య ఊహించిన విధంగా ప్రవర్తిస్తోందా? పారామితులు పరిమితుల్లో ఉన్నాయా? క్రమరాహిత్యాలు ఏమైనా ఉన్నాయా?
 
-Quintuple Governance Cycle emergence-ను நம்புவதில்லை. இது Learn dedicated, structured stage ஆக make செய்கிறது own artefacts மற்றும் outcomes உடன். Every action Audit stage complete ஆன பிறகு, system explicitly paanch cheez செய்கிறது:
+ఇప్పుడు ప్రత్యామ్నాయాన్ని ఊహించుకోండి: మొదట అమలు చేయండి, తర్వాత పర్యవేక్షించండి. ఏ ఐ డెలివరీ ట్రక్కును రూట్ చేస్తుంది. ఒక గంట తర్వాత, ఎవరో మార్గాన్ని తనిఖీ చేసి, అది తప్పుడు చిరునామాకు వెళ్లిందని గమనించారు. ట్రక్ ఇప్పటికే తప్పుడు స్థానానికి డెలివరీ చేసింది. కస్టమర్ అసంతృప్తిగా ఉన్నారు. డెలివరీ వృధా అయింది. పర్యవసానం తర్వాత పర్యవేక్షణ వచ్చింది — చాలా ఆలస్యం అయింది.
 
-1. **Pattern recognition** — yeh action class-ஆல் ஒன்றா? Similar actions similar outcomes produce செய்கின்றனவா?
-2. **Threshold calibration** — approval thresholds adjust செய்யப்பட வேண்டும் observed ఏమిటి నాறு based on?
-3. **Risk classification refinement** — ఈ action class-க்கான risk classification update தேவைப்படுகிறதா?
-4. **Persona memory update** — action drafted செய்த persona அதன் apna decision-making heuristics update செய்கிறதா?
-5. **Context compounding** — next Draft quality improve చేయడానికిும் new context layers add செய்யப்படுகின்றனவா?
+గవర్నెన్స్-ఫస్ట్ ఏ ఐ లో, పర్యవేక్షణ అమలులోనే నిర్మించబడింది. ఏ ఐ స్వయంగా చర్యను గమనించకుండా చర్య తీసుకోలేదు. అమలు సమయంలో ఇది క్రమరాహిత్యాన్ని గుర్తిస్తే — పారామితి ఉల్లంఘన, ఊహించిన ప్రవర్తన నుండి విచలనం — చర్య పూర్తయి హాని కలిగించిన తర్వాత కాకుండా, తక్షణమే ఆపవచ్చు లేదా పెంచవచ్చు.
 
-Yeh accident ஆக நடக்கும் விஷயங்கள் కాదు. Yeh system deliberately చేయడానికిும் விஷயங்கள், every cycle, process-ன் mandatory part ஆக. Yehi liye Learn stage ஆக உள்ளது — footnote కాదు. Yeh system-ஆல் time-ను compound its intelligence చేయడానికి engine.
-
-Stage 5 இல்லாமல், cycle closed sequence ஆக இருக்கும் — actions performed and forgotten. Stage 5 உடன், every cycle context accumulates, system decision class N over time without proportional headcount growth more intelligent get செய்கிறது. Yeh I = MC² operation-ல்.
+ఇది పర్యవేక్షించబడే ఏ ఐ నుండి గవర్నెన్స్-ఫస్ట్ ఏ ఐ ని వేరు చేస్తుంది. పర్యవేక్షించబడే ఏ ఐ వాస్తవం తర్వాత ఫలితాలను గమనిస్తుంది. చర్య విప్పుతున్నప్పుడు గవర్నెన్స్-ఫస్ట్ ఏ ఐ అమలులో పాల్గొంటుంది. వ్యవస్థ ప్రయాణంలో తనను తాను పాలిస్తుంది.
 
 ---
 
-## ALTERNATIVE 3: EXAMPLES
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-> **Trigger:** "ఈ cycle N I S T A I RMF-ను relate செய்கிறது எப்படி? Yeh same thing தானே?"
-> **Purpose:** Quintuple Governance Cycle aur N I S T A I RMF இடையே concrete mapping.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "లెర్న్ ఎందుకు ప్రత్యేక దశ? అది సహజంగా జరిగే విషయం కాదా?"
+> **ఉద్దేశం:** నేర్చుకోవడం అనేది ఒక ఆవిర్భావ ఆస్తి కాకుండా నిర్మాణాత్మక దశ ఎందుకు అని వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-No, same thing இல்லை — ஆனால் deeply connected. Mapping show செய்கிறேன்:
+సరే, రోజువారీ జీవితంలో నేర్చుకోవడం గురించి ఆలోచించండి. మీరు ఒకసారి ఏదైనా చేస్తే మరియు అది బాగా జరిగితే, మీరు స్వయంచాలకంగా మెరుగ్గా మారతారా? తప్పనిసరిగా కాదు. మీరు మళ్లీ అదే పనిని చేయవచ్చు మరియు అదే తప్పు చేయవచ్చు. నేర్చుకోవడం స్వయంచాలకంగా జరగదు — ఏమి జరిగిందో మీరు చురుకుగా ఆలోచించి, మీ ప్రవర్తనను సర్దుబాటు చేసినప్పుడు ఇది జరుగుతుంది.
 
-**N I S T GOVERN → Cycle Stage 1 (Draft) prerequisites**
-GOVERN organisational policies, accountability structures, culture establish செய்கிறது. Governance Cycle-ல், yeh Plan stage-ன் pehla activity — purpose defining, accountability assigning, governance prerequisites establishing. Action Draft చేయడానికి முடியும் முன், governance policies exist ஆக வேண்டும்.
+ఎవరైనా ఆడిట్ రికార్డులను సమీక్షిస్తే నేర్చుకోవడం అనేది జరిగే అవకాశంగా చాలా గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లు పరిగణిస్తాయి. ఇది ఆవిర్భావం — ఏమి జరిగిందో పరిశీలించడానికి మరియు ఏమి మార్చాలో గుర్తించడానికి ఎవరికైనా సమయం మరియు ఆసక్తి ఉందా లేదా అనే దానిపై ఆధారపడి ఉంటుంది.
 
-**N I S T MAP → Cycle Stage 1 (Draft) risk classification**
-MAP A I risks identify செய்து classify செய்கிறது. Governance Cycle-ல், yeh Draft-ன் risk classification component — action A I Risk Periodic Table-க்கு cross-referencing, which risks yeh action implicates నాறு identify செய்து severity-ను ఏమిటి. Risk classification action class Stage 2-ல் flows.
+క్వింటుపుల్ గవర్నెన్స్ సైకిల్ ఆవిర్భావంపై ఆధారపడదు. ఇది దాని స్వంత కళాఖండాలు మరియు ఫలితాలతో అంకితమైన, నిర్మాణాత్మక దశను నేర్చుకుంటుంది. ప్రతి చర్య దాని ఆడిట్ దశను పూర్తి చేసిన తర్వాత, సిస్టమ్ స్పష్టంగా ఐదు పనులను చేస్తుంది:
 
-**N I S T MEASURE → Cycle Stages 2 (Approve) + 3 (Execute & Monitor)**
-MEASURE identified risks quantify செய்கிறது — likelihood, impact, response thresholds. Governance Cycle-ல், yeh do stages spans: Stage 2-ல் approval threshold check (is this action within its class's governance bar?) மற்றும் Stage 3-ல் real-time monitoring (parameters within bounds execution-ல் ஆகின்றனவா?).
+1. **నమూనా గుర్తింపు** — ఈ చర్య ఒక తరగతికి చెందినదా? సారూప్య చర్యలు సారూప్య ఫలితాలను ఇస్తున్నాయా?
+2. **థ్రెషోల్డ్ క్రమాంకనం** — మనం గమనించిన దాని ఆధారంగా ఆమోద పరిమితులను సర్దుబాటు చేయాలా?
+3. **రిస్క్ వర్గీకరణ శుద్ధీకరణ** — ఈ చర్య తరగతి కోసం రిస్క్ వర్గీకరణను నవీకరించాల్సిన అవసరం ఉందా?
+4. **పర్సనా జ్ఞాపకశక్తి నవీకరణ** — ఈ చర్యను రూపొందించిన పర్సనా దాని స్వంత నిర్ణయాధికార విధానాలను నవీకరిస్తుందా?
+5. **సందర్భ సమ్మేళనం** — తదుపరి డ్రాఫ్ట్ నాణ్యతను మెరుగుపరిచే ఏ కొత్త సందర్భ పొరలు జోడించబడ్డాయి?
 
-**N I S T MANAGE → Cycle Stages 3 (Execute & Monitor) + 4 (Audit) + 5 (Learn)**
-MANAGE risk treatments implement செய்கிறது, effectiveness monitor செய்கிறது, governance time-ను maintain செய்கிறது. Governance Cycle-ல், yeh full post-approval pipeline: execution monitoring உடன், retrospective audit, learning next cycle feed.
+ఇవి ప్రమాదవశాత్తు జరిగే విషయాలు కావు. ప్రక్రియలో తప్పనిసరి భాగంగా సిస్టమ్ ఉద్దేశపూర్వకంగా, ప్రతి చక్రంలోనూ చేసే పనులు ఇవి. అందుకే లెర్న్ ఒక దశ — ఫుట్‌నోట్ కాదు. కాలక్రమేణా వ్యవస్థ తన మేధస్సును సమ్మేళనం చేసేలా చేసే ఇంజిన్ ఇది.
 
-Concrete example இங்கே. A bank A I credit scoring system deploy செய்கிறது:
-
-- **GOVERN:** Bank-ன் board A I governance policy approve செய்கிறது, C T O accountability assign செய்கிறது, risk committee establish செய்கிறது.
-- **MAP:** Har credit decision-க்கான Draft action-ன் risk implications Periodic Table உடன் classifies — which risks apply నాறு identify செய்து severity ఏమిటి.
-- **MEASURE:** System validates har credit decision its action class's governance bar-కిள் falls, real-time monitor செய்கிறது decision parameters within bounds.
-- **MANAGE:** System approved decision execute செய்கிறது, outcome audit செய்கிறது, pattern-லிருந்து learn செய்கிறது, learning next Draft-ன் context-க்கு feed back செய்கிறது.
-
-Bank N I S T-aligned ஆக உள்ளது — N I S T document read செய்ததால் కాదు, ஆனால் same governance discipline implement செய்ததால். Quintuple Governance Cycle N I S T A I RMF-ன் strategic framework-ன் operational implementation.
+దశ 5 లేకుండా, చక్రం మూసివేసిన క్రమం అవుతుంది — చర్యలు నిర్వహించబడతాయి మరియు మరచిపోతాయి. దశ 5 తో, ప్రతి చక్రం సందర్భాన్ని కూడబెట్టుకుంటుంది మరియు దామాషా ఉద్యోగుల సంఖ్య పెరుగుదల లేకుండా సిస్టమ్ నిర్ణయ తరగతి N వద్ద కాలక్రమేణా మరింత తెలివైనదిగా మారుతుంది. అది ఆపరేషన్‌లో ఉన్న ఐ ఈక్వల్స్ ఎమ్ సి స్క్వేర్డ్.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "ఈ చక్రం నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ తో ఎలా సంబంధం కలిగి ఉంది? అవి రెండూ ఒకటేనా?"
+> **ఉద్దేశం:** క్వింటుపుల్ గవర్నెన్స్ సైకిల్ మరియు నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ మధ్య ఖచ్చితమైన మ్యాపింగ్.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+లేదు, అవి ఒకే విషయం కాదు — కానీ అవి లోతుగా అనుసంధానించబడి ఉన్నాయి. మ్యాపింగ్‌ను మీకు చూపించనివ్వండి:
+
+**నిస్ట్ GOVERN → సైకిల్ దశ 1 (డ్రాఫ్ట్) ముందస్తు షరతులు**
+గవర్న్ సంస్థాగత విధానాలు, జవాబుదారీతనపు నిర్మాణాలు మరియు సంస్కృతిని ఏర్పాటు చేస్తుంది. గవర్నెన్స్ సైకిల్‌లో, ఇది ప్లాన్ దశ యొక్క మొదటి కార్యాచరణ — ఉద్దేశ్యాన్ని నిర్వచించడం, జవాబుదారీతనాన్ని కేటాయించడం మరియు పాలనా ముందస్తు షరతులను ఏర్పాటు చేయడం. మీరు చర్యను డ్రాఫ్ట్ చేయడానికి ముందు, పాలనా విధానాలు తప్పనిసరిగా ఉనికిలో ఉండాలి.
+
+**నిస్ట్ MAP → సైకిల్ దశ 1 (డ్రాఫ్ట్) రిస్క్ వర్గీకరణ**
+మ్యాప్ ఏ ఐ నష్టాలను గుర్తిస్తుంది మరియు వర్గీకరిస్తుంది. గవర్నెన్స్ సైకిల్‌లో, ఇది డ్రాఫ్ట్ యొక్క రిస్క్ వర్గీకరణ భాగం — చర్యను ఏ ఐ రిస్క్ పీరియాడిక్ టేబుల్‌కు క్రాస్-రిఫరెన్స్ చేయడం, ఈ చర్య ఏ నష్టాలను ఏ తీవ్రతతో సూచిస్తుందో గుర్తించడం. రిస్క్ వర్గీకరణ దశ 2 లోకి ప్రవహించే చర్య తరగతిని నిర్ణయిస్తుంది.
+
+**నిస్ట్ MEASURE → సైకిల్ దశలు 2 (ఆమోదం) + 3 (అమలు మరియు పర్యవేక్షణ)**
+మెజర్ గుర్తించిన నష్టాలను పరిమాణాత్మకంగా అంచనా వేస్తుంది — సంభావ్యత, ప్రభావం, ప్రతిస్పందన పరిమితులు. గవర్నెన్స్ సైకిల్‌లో, ఇది రెండు దశలను విస్తరిస్తుంది: దశ 2 వద్ద ఆమోద పరిమితి తనిఖీ (ఈ చర్య దాని తరగతి పాలనా ప్రమాణంలో ఉందా?) మరియు దశ 3 వద్ద నిజ-సమయ పర్యవేక్షణ (అమలు సమయంలో పారామితులు పరిమితుల్లో ఉన్నాయా?).
+
+**నిస్ట్ MANAGE → సైకిల్ దశలు 3 (అమలు మరియు పర్యవేక్షణ) + 4 (ఆడిట్) + 5 (నేర్చుకోవడం)**
+మేనేజ్ రిస్క్ చికిత్సలను అమలు చేస్తుంది, ప్రభావాన్ని పర్యవేక్షిస్తుంది మరియు కాలక్రమేణా పాలనను నిర్వహిస్తుంది. గవర్నెన్స్ సైకిల్‌లో, ఇది పూర్తి పోస్ట్-ఆమోదం పైప్‌లైన్: పర్యవేక్షణతో అమలు, పునరాలోచన ఆడిట్ మరియు తదుపరి చక్రానికి సమాచారాన్ని అందించే అభ్యాసం.
+
+ఇక్కడ ఒక ఖచ్చితమైన ఉదాహరణ ఉంది. ఒక బ్యాంక్ ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేస్తుంది:
+
+- **GOVERN:** బ్యాంక్ బోర్డు ఏ ఐ గవర్నెన్స్ పాలసీని ఆమోదిస్తుంది, సి టి ఒ కి జవాబుదారీతనాన్ని కేటాయిస్తుంది మరియు రిస్క్ కమిటీని ఏర్పాటు చేస్తుంది.
+- **MAP:** ప్రతి క్రెడిట్ నిర్ణయం కోసం డ్రాఫ్ట్ పీరియాడిక్ టేబుల్‌ని ఉపయోగించి చర్య యొక్క రిస్క్ ప్రభావాలను వర్గీకరిస్తుంది — ఏ నష్టాలు వర్తిస్తాయో మరియు ఏ తీవ్రతతో వర్తిస్తాయో గుర్తిస్తుంది.
+- **MEASURE:** ప్రతి క్రెడిట్ నిర్ణయం దాని చర్య తరగతి పాలనా ప్రమాణంలోకి వస్తుందని సిస్టమ్ ధృవీకరిస్తుంది మరియు నిర్ణయ పారామితులు పరిమితుల్లో ఉన్నాయని నిజ సమయంలో పర్యవేక్షిస్తుంది.
+- **MANAGE:** సిస్టమ్ ఆమోదించబడిన నిర్ణయాన్ని అమలు చేస్తుంది, ఫలితాన్ని ఆడిట్ చేస్తుంది, నమూనా నుండి నేర్చుకుంటుంది మరియు అభ్యాసాన్ని తదుపరి డ్రాఫ్ట్ సందర్భంలోకి అందిస్తుంది.
+
+బ్యాంక్ నిస్ట్-సమలేఖనం చేయబడింది — ఎందుకంటే అది నిస్ట్ పత్రాన్ని చదివినందున కాదు, అదే పాలనా క్రమశిక్షణను అమలు చేసినందున. క్వింటుపుల్ గవర్నెన్స్ సైకిల్ అనేది నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ వ్యూహాత్మక ఫ్రేమ్‌వర్క్ యొక్క కార్యాచరణ అమలు.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "Execute & Monitor ஏன் ஒரு single stage? Execute அல்லது monitor இல்லை?" | "Five Stages" பிறகு — "Möbius Closure"-க்கு முன் | Alt 1: Analogy |
-| 2 | "Learn ஏன் dedicated stage? அது naturally happen చేయడానికిும் ஏதாவது ஏன் இல்லை?" | "Cross-Stage Integration" பிறகு — "Operational Specificity"-க்கு முன் | Alt 2: ELI5 |
-| 3 | "ఈ cycle N I S T A I RMF-ను relate செய்கிறது எப்படி? Yeh same thing தானே?" | "Why Stage 5 Matters" பிறகு — "Capstone Contribution"-க்கு முன் | Alt 3: Examples |
+| 1 | "ఎగ్జిక్యూట్ & మానిటర్ ఎందుకు ఒకే దశ? ముందుగా అమలు చేసి, తర్వాత ఎందుకు పర్యవేక్షించకూడదు?" | "ఐదు దశలు" తర్వాత — "మోబియస్ ముగింపు" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "లెర్న్ ఎందుకు ప్రత్యేక దశ? అది సహజంగా జరిగే విషయం కాదా?" | "క్రాస్-స్టేజ్ ఇంటిగ్రేషన్" తర్వాత — "కార్యాచరణ విశిష్టత" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "ఈ చక్రం నిస్ట్ ఏ ఐ ఆర్ ఎమ్ ఎఫ్ తో ఎలా సంబంధం కలిగి ఉంది? అవి రెండూ ఒకటేనా?" | "దశ 5 ఎందుకు ముఖ్యం" తర్వాత — "క్యాప్‌స్టోన్ సహకారం" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |

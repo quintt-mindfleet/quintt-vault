@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S12 — RBI Master Direction on IT — Tutor Script (Telugu)
+title: WS-T2-S12 — RBI Master Direction on IT — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S12
 tier: 2
 sequence: 12
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 12)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,229 +16,228 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S12: ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ (R B I Master Direction on IT)
 
-# Tutor Script — WS-T2-S12: R B I Master Direction on IT (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 12-க்கான உரையாடல் வடிவ voice tutor script — R B I Master Direction on Information Technology, financial sector-இன் IT governance requirements aur A I systems-ல் அவற்றின் implications-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 12 బోధించే వాయిస్ ట్యూటర్ — ఇన్ఫర్మేషన్ టెక్నాలజీపై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్, ఆర్థిక రంగం యొక్క ఐటి పాలనా అవసరాలు మరియు ఏ ఐ వ్యవస్థలకు వాటి చిక్కులు.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — The Financial Sector's IT Governance Foundation
+### ప్రారంభం — ఆర్థిక రంగం యొక్క ఐటి పాలనా పునాది
 
-Session 11 D P D P Act — India's data protection law — பற்றி சொன்னது. இப்போது financial sector-இன் IT governance requirements-ல் ஆழமாகச் செல்கிறோம்: the R B I Master Direction on Information Technology. இது ஒவ்வொரு Indian bank aur financial institution-ம் பின்பற்ற வேண்டிய regulatory foundation — aur financial sector-ல் deploy செய்யப்படும் A I systems-க்கு இதன் direct implications ఉన్నాయి.
+సెషన్ 11 డి పి డి పి చట్టాన్ని బోధించింది — భారతదేశపు డేటా రక్షణ చట్టం. ఇప్పుడు మీరు ఆర్థిక రంగం యొక్క ఐటి పాలనా అవసరాలపై లోతుగా వెళతారు: ఇన్ఫర్మేషన్ టెక్నాలజీపై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్. ప్రతి భారతీయ బ్యాంక్ మరియు ఆర్థిక సంస్థ తప్పనిసరిగా పాటించాల్సిన నియంత్రణ పునాది ఇది — మరియు ఆర్థిక రంగంలో విస్తరించబడిన ఏ ఐ వ్యవస్థలకు ఇది ప్రత్యక్ష చిక్కులను కలిగి ఉంది.
 
-R B I Master Direction on IT banking sector-ல் IT governance consolidate aur strengthen చేయడానికి அனுப்பப்பட்டது. இது R B I ஆல் regulate செய்யப்படும் அனைத்து banks aur financial institutions-కిம் பொருந்தும். A I systems-க்கு, இதன் பொருள்: ஒரு bank deploy చేయడానికిும் ஒவ்வொரு A I system-ம் bank-இன் IT governance framework-உடன் integrate செய்யப்பட வேண்டும், cybersecurity standards meet చేయడానికి வேண்டும், aur business continuity plans இருக்க வேண்டும்.
+బ్యాంకింగ్ రంగం అంతటా ఐటి పాలనను ఏకీకృతం చేయడానికి మరియు బలోపేతం చేయడానికి ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ జారీ చేయబడింది. ఇది ఆర్ బి ఐ ద్వారా నియంత్రించబడే అన్ని బ్యాంకులు మరియు ఆర్థిక సంస్థలకు వర్తిస్తుంది. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: బ్యాంక్ విస్తరించే ప్రతి ఏ ఐ సిస్టమ్ తప్పనిసరిగా బ్యాంక్ యొక్క ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లో విలీనం కావాలి, సైబర్‌సెక్యూరిటీ ప్రమాణాలకు అనుగుణంగా ఉండాలి మరియు వ్యాపార కొనసాగింపు ప్రణాళికలను కలిగి ఉండాలి.
 
-### The Master Direction's Core Requirements
+### మాస్టర్ డైరెక్షన్ యొక్క ప్రధాన అవసరాలు
 
-Master Direction several key areas-ను cover செய்கிறது:
+మాస్టర్ డైరెక్షన్ అనేక కీలక రంగాలను కవర్ చేస్తుంది:
 
-**IT Governance Framework:** Banks clear accountability-உடன் ஒரு IT governance framework establish చేయడానికి வேண்டும். Board of Directors IT governance-க்கு பொறுப்பானவர்கள். C E O aur C T O implementation-க்கு accountable ஆவர். ஒரு IT Governance Committee IT strategy aur risk management-ను oversee செய்கிறது.
+**ఐటి పాలనా చట్రం (IT Governance Framework):** బ్యాంకులు స్పష్టమైన జవాబుదారీతనంతో ఐటి పాలనా చట్రాన్ని ఏర్పాటు చేయాలి. డైరెక్టర్ల బోర్డు ఐటి పాలనకు బాధ్యత వహిస్తుంది. సి ఇ ఒ మరియు సి టి ఒ అమలుకు జవాబుదారీగా ఉంటారు. ఒక ఐటి గవర్నెన్స్ కమిటీ ఐటి వ్యూహం మరియు రిస్క్ నిర్వహణను పర్యవేక్షిస్తుంది.
 
-**Risk Management:** Banks comprehensive IT risk management framework maintain చేయడానికి வேண்டும். இது risk identification, assessment, mitigation, aur monitoring உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I risks Periodic Table பயன்படுத்தி identify aur assess செய்யப்பட வேண்டும், Governance Cycle பயன்படுத்தி mitigate செய்யப்பட வேண்டும், aur Protocol Stack மூலம் monitor செய்யப்பட வேண்டும்.
+**రిస్క్ నిర్వహణ (Risk Management):** బ్యాంకులు సమగ్ర ఐటి రిస్క్ మేనేజ్‌మెంట్ ఫ్రేమ్‌వర్క్‌ను నిర్వహించాలి. ఇందులో రిస్క్ గుర్తింపు, అంచనా, ఉపశమనం మరియు పర్యవేక్షణ ఉన్నాయి. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: పీరియాడిక్ టేబుల్‌ని ఉపయోగించి ఏ ఐ నష్టాలను గుర్తించాలి మరియు అంచనా వేయాలి, గవర్నెన్స్ సైకిల్‌ని ఉపయోగించి తగ్గించాలి మరియు ప్రోటోకాల్ స్టాక్ ద్వారా పర్యవేక్షించాలి.
 
-**Cybersecurity:** Banks robust cybersecurity measures implement చేయడానికి வேண்டும். இது network security, application security, data security, aur security operations உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system-இன் data pipelines secured ஆக இருக்க வேண்டும், model-இன் outputs validated ஆக இருக்க வேண்டும், aur system adversarial attacks-ను எதிர்த்து பாதுகாக்கப்பட வேண்டும்.
+**సైబర్‌సెక్యూరిటీ (Cybersecurity):** బ్యాంకులు బలమైన సైబర్‌సెక్యూరిటీ చర్యలను అమలు చేయాలి. ఇందులో నెట్‌వర్క్ భద్రత, అప్లికేషన్ భద్రత, డేటా భద్రత మరియు భద్రతా కార్యకలాపాలు ఉన్నాయి. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: ఏ ఐ సిస్టమ్ యొక్క డేటా పైప్‌లైన్‌లు తప్పనిసరిగా భద్రపరచబడాలి, మోడల్ అవుట్‌పుట్‌లు ధృవీకరించబడాలి మరియు వ్యవస్థను విరోధి దాడుల నుండి రక్షించాలి.
 
-**Business Continuity Planning:** Banks IT systems-க்கு business continuity plans maintain చేయడానికి வேண்டும். இது disaster recovery, backup and restoration, aur incident response உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system fail ஆனால், bank operations continue చేయడానికి முடியும் — manual processes மூலம் அல்லது fallback system மூலம்.
+**వ్యాపార కొనసాగింపు ప్రణాళిక (Business Continuity Planning):** బ్యాంకులు ఐటి వ్యవస్థల కోసం వ్యాపార కొనసాగింపు ప్రణాళికలను నిర్వహించాలి. ఇందులో విపత్తు పునరుద్ధరణ, బ్యాకప్ మరియు పునరుద్ధరణ మరియు సంఘటన ప్రతిస్పందన ఉన్నాయి. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: ఏ ఐ సిస్టమ్ విఫలమైతే, బ్యాంక్ కార్యకలాపాలను కొనసాగించగలగాలి — మాన్యువల్ ప్రక్రియల ద్వారా లేదా ఫాల్‌బ్యాక్ సిస్టమ్ ద్వారా.
 
-**Outsourcing and Vendor Management:** Banks IT outsourcing risks manage చేయడానికి வேண்டும். இது vendor due diligence, contractual safeguards, aur ongoing monitoring உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system third-party vendor-ஆல் provided செய்யப்பட்டால், bank vendor Master Direction-இன் requirements meet செய்கிறது నాபதை ensure చేయడానికి வேண்டும்.
+**అవుట్‌సోర్సింగ్ మరియు విక్రేత నిర్వహణ (Outsourcing and Vendor Management):** బ్యాంకులు ఐటి అవుట్‌సోర్సింగ్ నష్టాలను నిర్వహించాలి. ఇందులో విక్రేత డ్యూ డిలిజెన్స్, కాంట్రాక్చువల్ సేఫ్‌గార్డ్‌లు మరియు కొనసాగుతున్న పర్యవేక్షణ ఉన్నాయి. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: ఏ ఐ సిస్టమ్ థర్డ్-పార్టీ విక్రేత ద్వారా అందించబడితే, విక్రేత మాస్టర్ డైరెక్షన్ అవసరాలను తీరుస్తుందని బ్యాంక్ నిర్ధారించుకోవాలి.
 
-**Data Governance:** Banks data governance policies maintain చేయడానికి வேண்டும். இது data quality, data security, data privacy, aur data lifecycle management உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: data governance-யின் eight pillars (Session 10-ல் இருந்து) implement செய்யப்பட வேண்டும்.
+**డేటా గవర్నెన్స్ (Data Governance):** బ్యాంకులు డేటా గవర్నెన్స్ విధానాలను నిర్వహించాలి. ఇందులో డేటా నాణ్యత, డేటా భద్రత, డేటా గోప్యత మరియు డేటా జీవిత చక్ర నిర్వహణ ఉన్నాయి. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: డేటా గవర్నెన్స్ యొక్క ఎనిమిది స్తంభాలు (సెషన్ 10 నుండి) అమలు చేయబడాలి.
 
-### The Master Direction and A I Systems
+### మాస్టర్ డైరెక్షన్ మరియు ఏ ఐ వ్యవస్థలు
 
-Master Direction specifically A I-ను mention செய்யவில்லை — A I governance priority ஆவதற்கு முன்பே எழுதப்பட்டது. ஆனால் அதன் requirements A I systems-ను அவற்றின் IT infrastructure மூலம் apply చేస్తాయి:
+మాస్టర్ డైరెక్షన్ ప్రత్యేకంగా ఏ ఐ ని ప్రస్తావించదు — ఏ ఐ పాలన ప్రాధాన్యతగా మారకముందే ఇది వ్రాయబడింది. కానీ దాని అవసరాలు వాటి ఐటి మౌలిక సదుపాయాల ద్వారా ఏ ఐ వ్యవస్థలకు వర్తిస్తాయి:
 
-**A I as IT Asset:** A I system ஒரு IT asset. இது inventoried, risk-assessed, aur governed செய்யப்பட வேண்டும் like any other IT system. Bank-இன் IT governance framework A I system-ను cover చేయడానికి வேண்டும்.
+**ఐటి ఆస్తిగా ఏ ఐ:** ఏ ఐ సిస్టమ్ ఒక ఐటి ఆస్తి. ఇతర ఐటి సిస్టమ్ మాదిరిగానే దీనిని ఇన్వెంటరీ చేయాలి, రిస్క్-అసెస్ చేయాలి మరియు పాలించాలి. బ్యాంక్ యొక్క ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్ తప్పనిసరిగా ఏ ఐ సిస్టమ్‌ను కవర్ చేయాలి.
 
-**A I Data Pipelines:** A I system-இன் data pipelines IT systems ஆகும். அவை cybersecurity standards meet చేయడానికి வேண்டும். Data encrypted ஆக இருக்க வேண்டும், access controlled ஆக இருக்க வேண்டும், aur breaches detected ஆக இருக்க வேண்டும்.
+**ఏ ఐ డేటా పైప్‌లైన్‌లు:** ఏ ఐ సిస్టమ్ యొక్క డేటా పైప్‌లైన్‌లు ఐటి సిస్టమ్‌లు. అవి తప్పనిసరిగా సైబర్‌సెక్యూరిటీ ప్రమాణాలను చేరుకోవాలి. డేటాను తప్పనిసరిగా ఎన్‌క్రిప్ట్ చేయాలి, యాక్సెస్‌ను నియంత్రించాలి మరియు ఉల్లంఘనలను గుర్తించాలి.
 
-**A I Model Risk:** A I model IT risk-இன் source. Model failures, bias, aur drift manage செய்யப்பட வேண்டிய IT risks. Bank-இன் risk management framework A I model risk-ను cover చేయడానికి வேண்டும்.
+**ఏ ఐ మోడల్ రిస్క్:** ఏ ఐ మోడల్ ఐటి రిస్క్ యొక్క మూలం. మోడల్ వైఫల్యాలు, పక్షపాతం మరియు డ్రిఫ్ట్ అనేవి నిర్వహించాల్సిన ఐటి నష్టాలు. బ్యాంక్ యొక్క రిస్క్ మేనేజ్‌మెంట్ ఫ్రేమ్‌వర్క్ తప్పనిసరిగా ఏ ఐ మోడల్ రిస్క్‌ను కవర్ చేయాలి.
 
-**A I Business Continuity:** A I system-இன் failure ஒரு IT disruption. Bank-இடம் A I system failures-க்கான business continuity plan இருக்க வேண்டும் — A I system down ஆனால் operations continue செய்வது எப்படி.
+**ఏ ఐ వ్యాపార కొనసాగింపు:** ఏ ఐ సిస్టమ్ వైఫల్యం ఒక ఐటి అంతరాయం. ఏ ఐ సిస్టమ్ వైఫల్యాల కోసం బ్యాంక్ తప్పనిసరిగా వ్యాపార కొనసాగింపు ప్రణాళికను కలిగి ఉండాలి — ఏ ఐ సిస్టమ్ ఆగిపోతే కార్యకలాపాలను ఎలా కొనసాగించాలి.
 
-**A I Vendor Risk:** A I system third-party vendor-ஆல் provided செய்யப்பட்டால், bank vendor risk manage చేయడానికి வேண்டும். Vendor Master Direction-இன் requirements meet చేయడానికి வேண்டும் IT governance, cybersecurity, aur data protection-ல்.
+**ఏ ఐ విక్రేత రిస్క్:** ఏ ఐ సిస్టమ్ థర్డ్-పార్టీ విక్రేత ద్వారా అందించబడితే, బ్యాంక్ తప్పనిసరిగా విక్రేత రిస్క్‌ను నిర్వహించాలి. ఐటి పాలన, సైబర్‌సెక్యూరిటీ మరియు డేటా రక్షణ కోసం విక్రేత తప్పనిసరిగా మాస్టర్ డైరెక్షన్ అవసరాలను తీర్చాలి.
 
-[BRANCH: "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"]
-→ Alternative 1: Analogy
+[శాఖ: "బ్యాంక్ అంతర్గతంగా అభివృద్ధి చేసిన ఏ ఐ వ్యవస్థను ఉపయోగిస్తే ఏమిటి? మాస్టర్ డైరెక్షన్ ఇప్పటికీ వర్తిస్తుందా?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### Enterprise Case Study — NBFC A I Governance
+### ఎంటర్‌ప్రైజ్ కేస్ స్టడీ — ఎన్‌బిఎఫ్‌సి ఏ ఐ పాలన
 
-A 480 கோடி ரூபாய் Indian NBFC A I credit scoring system deploy செய்தது. NBFC R B I Master Direction on IT-ను பின்பற்ற வேண்டியிருந்தது:
+ఒక ₹480 కోట్ల భారతీయ ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేసింది. ఎన్‌బిఎఫ్‌సి ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్‌ను పాటించాల్సి వచ్చింది:
 
-**IT Governance Framework:** NBFC-இன் Board IT governance policy approve செய்தது. C T O IT governance-க்கு accountability assign செய்யப்பட்டது. IT Governance Committee establish செய்யப்பட்டது — C T O, CFO, aur ஒரு risk management representative உள்ளடக்கிய — IT strategy aur risk management-ను oversee செய்வதற்கு.
+**ఐటి పాలనా చట్రం:** ఎన్‌బిఎఫ్‌సి బోర్డు ఐటి గవర్నెన్స్ పాలసీని ఆమోదించింది. ఐటి పాలనకు సి టి ఒ కి జవాబుదారీతనం కేటాయించబడింది. ఐటి వ్యూహం మరియు రిస్క్ మేనేజ్‌మెంట్‌ను పర్యవేక్షించడానికి ఒక ఐటి గవర్నెన్స్ కమిటీ ఏర్పాటు చేయబడింది — ఇందులో సి టి ఒ, సిఎఫ్ఒ మరియు రిస్క్ మేనేజ్‌మెంట్ ప్రతినిధి ఉన్నారు.
 
-**Risk Management:** A I credit scoring system Periodic Table பயன்படுத்தி risk-assessed செய்யப்பட்டது. G-1 (Biased Adjudication, S4) aur H-3 (Human Oversight Ineffectiveness, S4) primary risks-గా identified செய்யப்பட்டன. Governance Cycle implement செய்யப்பட்டது — ஒவ்வொரு A I credit decision-ம் Draft, Approve, Execute & Monitor, Audit, aur Learn வழியாக flow செய்யப்பட்டது.
+**రిస్క్ నిర్వహణ:** ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థ పీరియాడిక్ టేబుల్‌ని ఉపయోగించి రిస్క్-అసెస్ చేయబడింది. జి-1 (పక్షపాత తీర్పు, ఎస్4) మరియు హెచ్-3 (మానవ పర్యవేక్షణ అసమర్థత, ఎస్4) ప్రాథమిక నష్టాలుగా గుర్తించబడ్డాయి. గవర్నెన్స్ సైకిల్ అమలు చేయబడింది — ప్రతి ఏ ఐ క్రెడిట్ నిర్ణయం డ్రాఫ్ట్, ఆమోదం, అమలు & పర్యవేక్షణ, ఆడిట్ మరియు నేర్చుకోవడం ద్వారా ప్రవహించింది.
 
-**Cybersecurity:** A I system-இன் data pipelines secured செய்யப்பட்டன — encryption at rest aur in transit, access controls, network security. Model-இன் outputs validated செய்யப்பட்டன — sensitive information A I recommendations மூலம் leak ஆக முடியாது. System adversarial attacks-ను எதிர்த்து பாதுகாக்கப்பட்டது — prompt injection attempts detected செய்யப்பட்டன aur blocked செய்யப்பட்டன.
+**సైబర్‌సెక్యూరిటీ:** ఏ ఐ సిస్టమ్ యొక్క డేటా పైప్‌లైన్‌లు భద్రపరచబడ్డాయి — నిల్వ మరియు రవాణాలో ఎన్‌క్రిప్షన్, యాక్సెస్ నియంత్రణలు, నెట్‌వర్క్ భద్రత. మోడల్ అవుట్‌పుట్‌లు ధృవీకరించబడ్డాయి — ఏ ఐ సిఫార్సుల ద్వారా సున్నితమైన సమాచారం లీక్ కాకూడదు. వ్యవస్థ విరోధి దాడుల నుండి రక్షించబడింది — ప్రాంప్ట్ ఇంజెక్షన్ ప్రయత్నాలు గుర్తించబడ్డాయి మరియు నిరోధించబడ్డాయి.
 
-**Business Continuity Planning:** Business continuity plan developed செய்யப்பட்டது — A I system fail ஆனால், loan officers manual credit scoring பயன்படுத்தி traditional methods-ను மீண்டும் அமைப்பார்கள். Plan quarterly tested செய்யப்பட்டது.
+**వ్యాపార కొనసాగింపు ప్రణాళిక:** ఒక వ్యాపార కొనసాగింపు ప్రణాళిక అభివృద్ధి చేయబడింది — ఏ ఐ సిస్టమ్ విఫలమైతే, లోన్ అధికారులు సాంప్రదాయ పద్ధతులను ఉపయోగించి మాన్యువల్ క్రెడిట్ స్కోరింగ్‌కు తిరిగి వెళతారు. ప్రణాళిక త్రైమాసికానికి పరీక్షించబడింది.
 
-**Vendor Management:** NBFC-இன் A I platform vendor due diligence-க்கு subject செய்யப்பட்டது — vendor-இன் IT governance, cybersecurity, aur data protection practices audited செய்யப்பட்டன. Contractual safeguards implement செய்யப்பட்டன — vendor Master Direction-இன் standards maintain చేయడానికి required செய்யப்பட்டது.
+**విక్రేత నిర్వహణ:** ఎన్‌బిఎఫ్‌సి యొక్క ఏ ఐ ప్లాట్‌ఫారమ్ విక్రేత డ్యూ డిలిజెన్స్‌కు లోబడి ఉంది — విక్రేత యొక్క ఐటి పాలన, సైబర్‌సెక్యూరిటీ మరియు డేటా రక్షణ పద్ధతులు ఆడిట్ చేయబడ్డాయి. ఒప్పంద రక్షణలు అమలు చేయబడ్డాయి — విక్రేత మాస్టర్ డైరెక్షన్ ప్రమాణాలను నిర్వహించవలసి వచ్చింది.
 
-**Data Governance:** Data governance-யின் eight pillars implement செய்யப்பட்டன. Data quality, security, privacy, lifecycle, ownership, lineage, framework, aur compliance அனைத்தும் addressed செய்யப்பட்டன.
+**డేటా గవర్నెన్స్:** డేటా గవర్నెన్స్ యొక్క ఎనిమిది స్తంభాలు అమలు చేయబడ్డాయి. డేటా నాణ్యత, భద్రత, గోప్యత, జీవిత చక్రం, యాజమాన్యం, వంశపారంపర్యం, ఫ్రేమ్‌వర్క్ మరియు సమ్మతి అన్నీ పరిష్కరించబడ్డాయి.
 
-Result: NBFC R B I Master Direction compliant ஆக இருந்தது. R B I annual inspection நடத்தியபோது, NBFC complete IT governance demonstrate చేయడానికి முடிந்தது — A I system-இன் IT governance framework-உடன் integration உள்ளடக்கிய.
+ఫలితం: ఎన్‌బిఎఫ్‌సి ఆర్ బి ఐ మాస్టర్ డైరెక్షన్‌కు అనుగుణంగా ఉంది. ఆర్ బి ఐ తన వార్షిక తనిఖీని నిర్వహించినప్పుడు, ఎన్‌బిఎఫ్‌సి పూర్తి ఐటి పాలనను ప్రదర్శించగలిగింది — ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లో ఏ ఐ సిస్టమ్ యొక్క ఏకీకరణతో సహా.
 
-[BRANCH: "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"]
-→ Alternative 2: ELI5
+[శాఖ: "ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది కఠినమైనది?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-### R B I Digital Lending Guidelines — Additional A I Requirements
+### ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాలు — అదనపు ఏ ఐ అవసరాలు
 
-R B I Digital Lending Guidelines-ஐயும் issue செய்துள்ளது, இது digital lenders, fintech companies உள்ளடக்கிய, specifically apply செய்கிறது. ఈ guidelines specific A I-related requirements ఉన్నాయి:
+ఫిన్‌టెక్ కంపెనీలతో సహా డిజిటల్ రుణదాతలకు ప్రత్యేకంగా వర్తించే డిజిటల్ లెండింగ్ మార్గదర్శకాలను కూడా ఆర్ బి ఐ జారీ చేసింది. ఈ మార్గదర్శకాలు నిర్దిష్ట ఏ ఐ-సంబంధిత అవసరాలను కలిగి ఉన్నాయి:
 
-**Transparency in Lending Algorithms:** A I system-இன் decision-making process borrowers-க்கு transparent ஆக இருக்க வேண்டும். A I loan deny செய்தால், borrower explanation receive చేయడానికి வேண்டும் — decision-ను influence செய்த factors ఏమిటి.
+**రుణ అల్గారిథమ్‌లలో పారదర్శకత:** ఏ ఐ వ్యవస్థ యొక్క నిర్ణయాత్మక ప్రక్రియ రుణగ్రహీతలకు పారదర్శకంగా ఉండాలి. ఏ ఐ రుణాన్ని తిరస్కరిస్తే, రుణగ్రహీత ఎందుకు తిరస్కరించబడిందో వివరణను అందుకోవాలి — ఏ అంశాలు నిర్ణయాన్ని ప్రభావితం చేశాయి.
 
-**Prohibition of Unfair Practices:** A I system unfair practices-ல் engage செய்யக்కూడాாது — discriminatory lending, predatory pricing, ya misleading borrowers. இது Periodic Table G-1 (Biased Adjudication, S4)-உடன் map ஆகிறது.
+**అన్యాయమైన పద్ధతుల నిషేధం:** ఏ ఐ సిస్టమ్ అన్యాయమైన పద్ధతులలో పాల్గొనకూడదు — వివక్షాపూరిత రుణాలు, దోపిడీ ధరలు లేదా రుణగ్రహీతలను తప్పుదోవ పట్టించడం. ఇది పీరియాడిక్ టేబుల్ జి-1 (పక్షపాత తీర్పు, ఎస్4) కి మ్యాప్ అవుతుంది.
 
-**Human Oversight:** A I system human oversight-க்கு subject ஆக இருக்க வேண்டும். அனைத்து credit decisions-லும் human review gate இருக்க வேண்டும் — A I recommends செய்கிறது, ஆனால் human approves செய்கிறது. இது TAP tiered authority aur Governance Cycle-இன் Approve stage-உடன் map ஆகிறது.
+**మానవ పర్యవేక్షణ:** ఏ ఐ వ్యవస్థ మానవ పర్యవేక్షణకు లోబడి ఉండాలి. అన్ని క్రెడిట్ నిర్ణయాలకు మానవ సమీక్ష గేట్ ఉండాలి — ఏ ఐ సిఫార్సు చేస్తుంది, కానీ మానవుడు ఆమోదిస్తాడు. ఇది టి ఎ పి టైర్డ్ అధికారం మరియు గవర్నెన్స్ సైకిల్ యొక్క ఆమోదం దశకు మ్యాప్ అవుతుంది.
 
-**Algorithmic Accountability:** Lender A I system-இன் decisions-க்கு accountable ஆகும். A I system discriminatory decisions make செய்தால், lender responsible ஆகும் — A I vendor కాదు, algorithm కాదు, ஆனால் lender.
+**అల్గారిథమిక్ జవాబుదారీతనం:** ఏ ఐ వ్యవస్థ నిర్ణయాలకు రుణదాత జవాబుదారీగా ఉంటాడు. ఏ ఐ వ్యవస్థ వివక్షాపూరిత నిర్ణయాలు తీసుకుంటే, రుణదాత బాధ్యత వహిస్తాడు — ఏ ఐ విక్రేత కాదు, అల్గారిథమ్ కాదు, కానీ రుణదాతే.
 
-### R B I Master Direction and the Quintuple Framework
+### ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్
 
-Master Direction-இன் requirements Quintuple framework-உடன் cleanly map ஆகின்றன:
+మాస్టర్ డైరెక్షన్ యొక్క అవసరాలు క్వింటుపుల్ ఫ్రేమ్‌వర్క్‌కు స్పష్టంగా మ్యాప్ అవుతాయి:
 
-**Master Direction Requirements → Quintuple Implementation**
-- IT Governance Framework → Governance Cycle Stage 1 (Draft) prerequisites + Data Governance Pillar 7 (Framework)
-- Risk Management → Periodic Table risk classification + Governance Cycle Stages 1–2 (Draft, Approve)
-- Cybersecurity → Data Governance Pillar 2 (Security) + Protocol Stack validation
-- Business Continuity Planning → Governance Cycle Stage 3 (Execute & Monitor) + fallback procedures
-- Outsourcing and Vendor Management → Protocol Stack governance boundary + vendor due diligence
-- Data Governance → Eight Pillars of Data Governance (Session 10)
+**మాస్టర్ డైరెక్షన్ అవసరాలు → క్వింటుపుల్ అమలు**
+- ఐటి పాలనా చట్రం → గవర్నెన్స్ సైకిల్ దశ 1 (డ్రాఫ్ట్) ముందస్తు షరతులు + డేటా గవర్నెన్స్ స్తంభం 7 (ఫ్రేమ్‌వర్క్)
+- రిస్క్ నిర్వహణ → పీరియాడిక్ టేబుల్ రిస్క్ వర్గీకరణ + గవర్నెన్స్ సైకిల్ దశలు 1–2 (డ్రాఫ్ట్, ఆమోదం)
+- సైబర్‌సెక్యూరిటీ → డేటా గవర్నెన్స్ స్తంభం 2 (భద్రత) + ప్రోటోకాల్ స్టాక్ ధృవీకరణ
+- వ్యాపార కొనసాగింపు ప్రణాళిక → గవర్నెన్స్ సైకిల్ దశ 3 (ఎగ్జిక్యూట్ & మానిటర్) + ఫాల్‌బ్యాక్ విధానాలు
+- అవుట్‌సోర్సింగ్ మరియు విక్రేత నిర్వహణ → ప్రోటోకాల్ స్టాక్ గవర్నెన్స్ సరిహద్దు + విక్రేత డ్యూ డిలిజెన్స్
+- డేటా గవర్నెన్స్ → డేటా గవర్నెన్స్ యొక్క ఎనిమిది స్తంభాలు (సెషన్ 10)
 
-[BRANCH: "Can you give a concrete example of how business continuity planning works for an A I system?"]
-→ Alternative 3: Examples
+[శాఖ: "ఏ ఐ సిస్టమ్ కోసం వ్యాపార కొనసాగింపు ప్రణాళిక ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
 
-### Capstone Contribution — V1 R B I Master Direction Compliance Assessment
+### క్యాప్‌స్టోన్ సహకారం — వి1 ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ సమ్మతి అంచనా
 
-ఈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-ல் contribute செய்கிறது. V1 artefact-க்கு உங்கள் R B I Master Direction compliance assessment தேவை உங்கள் chosen deployment context-க்கு (financial sector-ல் இருந்தால்).
+ఈ సెషన్ మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి1 కళాఖండానికి మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం మీ ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ సమ్మతి అంచనా అవసరం (ఆర్థిక రంగంలో ఉంటే).
 
-இன்றைய Hour 3 work: உங்கள் R B I Master Direction compliance assessment create చేయడానికిுங்கள். Six core requirements-ல் ஒவ்வொன்றிற்கும், உங்கள் deployment-இன் current state assess చేయడానికిுங்கள். பின்னர் three highest-priority gaps identify செய்து remediation plan specify చేయడానికిுங்கள்.
+నేటి పని: మీ ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ సమ్మతి అంచనాను సృష్టించండి. ఆరు ప్రధాన అవసరాలలో ప్రతిదానికీ, మీ విస్తరణ యొక్క ప్రస్తుత స్థితిని అంచనా వేయండి. అప్పుడు మూడు అత్యధిక ప్రాధాన్యత కలిగిన అంతరాలను గుర్తించండి మరియు నివారణ ప్రణాళికను పేర్కొనండి.
 
-### ముగింపు — Session 13 Se Pehle Sochna
+### ముగింపు — సెషన్ 13 కి ముందు ఆలోచించవలసిన విషయాలు
 
-Session 13 I R D A I Information and Cyber Security Guidelines பற்றி சொல்லும் — insurance sector-இன் IT governance requirements.
+సెషన్ 13 ఐ ఆర్ డి ఎ ఐ ఇన్ఫర్మేషన్ అండ్ సైబర్ సెక్యూరిటీ మార్గదర్శకాలను బోధిస్తుంది — భీమా రంగం యొక్క ఐటి పాలనా అవసరాలు.
 
-உங்கள் comprehension-க்கு மூன்று ప్రశ్నகள்:
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-1. R B I Master Direction ஏன் specifically A I-ను mention చేయడానికిாமல் A I systems-க்கு apply செய்கிறது?
-2. R B I Digital Lending Guidelines-இன் transparency requirement Protocol Stack-இன் output validation-உடன் எவ்வாறு map ஆகிறது?
-3. Algorithmic accountability R B I-இன் A I governance approach-ல் key principle ஏன்?
-
----
-
-## ALTERNATIVE 1: ANALOGY
-
-> **Trigger:** "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"
-> **Purpose:** Internal A I systems ஏன் same governance-க்கு subject ஆகின்றன నాபதை விளக்கவும்.
-> **Duration:** ~2 min
-
-ஒரு வீடு கட்டுவது போல சிந்தியுங்கள். நீங்கள் சொந்தமாக ஒரு வீடு கட்டினாலும், உங்களுக்கு building code பின்பற்ற வேண்டும். Code "yeh contractors-ஆல் கட்டப்பட்ட வீடுகளுக்கு மட்டுமே பொருந்தும்" నాறு சொல்லாது. இது ஒவ்வொரு வீட்டிற்கும் பொருந்தும் — நீங்கள் சொந்தமாக கட்டினாலும் அல்லது ஒருவரை hir செய்தாலும்.
-
-R B I Master Direction அதே மாதிரி செயல்படுகிறது. இது "yeh sirf vendor-provided IT systems-க்கு மட்டுமே பொருந்தும்" నాறு சொல்லாது. இது அனைத்து IT systems-కిம் பொருந்தும் — அவை in-house developed, vendor-ஆல் purchased, ya open-source నాறாலும்.
-
-காரணம் simple: risk system-ను யார் கட்டினார்கள் అనే విషయాన్నిப் பற்றி கவலைப்படாது. ஒரு biased A I credit scoring model ஒரு risk — அது third-party vendor-ஆல் developed ஆனாலும் அல்லது bank-இன் சொந்த data science team-ஆல் developed ஆனாலும். Risk same — discriminatory lending, regulatory violation, reputational damage. Governance same ஆக இருக்க வேண்டும்.
-
-உண்மையில், in-house A I systems MORE governance attention தேவைப்படுகிறது, ஏனெனில்:
-- Bank full responsibility — accountability share చేయడానికి vendor இல்லை.
-- Bank-இன் சொந்த staff-இடம் A I governance expertise இல்லாமல் இருக்கலாம் — vendor-இடம் அதிக experience இருக்கலாம்.
-- In-house systems independently audit చేయడానికి கடினம் — system கட்டியவர்கள் அதை audit చేయడానికిும் நபர்கள்.
-
-Master Direction-இன் requirements ensure చేస్తాయి ki A I system எவ்வாறு developed ஆனாலும், அது same governance standards meet செய்கிறது. Tier 2 graduate-இன் discipline: in-house அல்லது vendor, governance requirements same. Quintuple framework இரண்டிற்கும் apply செய்கிறது.
+1. ప్రత్యేకంగా ఏ ఐ ని ప్రస్తావించకపోయినా ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ ఏ ఐ వ్యవస్థలకు ఎందుకు వర్తిస్తుంది?
+2. ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాల పారదర్శకత అవసరం ప్రోటోకాల్ స్టాక్ యొక్క అవుట్‌పుట్ ధృవీకరణకు ఎలా మ్యాప్ అవుతుంది?
+3. ఆర్ బి ఐ యొక్క ఏ ఐ పాలనా విధానంలో అల్గారిథమిక్ జవాబుదారీతనం ఎందుకు కీలకమైన సూత్రం?
 
 ---
 
-## ALTERNATIVE 2: ELI5
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"
-> **Purpose:** India-இன் sectoral approach EU-இன் comprehensive approach-உடன் ஒப்பிடவும்.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "బ్యాంక్ అంతర్గతంగా అభివృద్ధి చేసిన ఏ ఐ వ్యవస్థను ఉపయోగిస్తే ఏమిటి? మాస్టర్ డైరెక్షన్ ఇప్పటికీ వర్తిస్తుందా?"
+> **ఉద్దేశం:** అంతర్గత ఏ ఐ వ్యవస్థలు ఎందుకు అదే పాలనకు లోబడి ఉంటాయో వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-சரி, இரண்டு வெவ்வேறு school systems போல சிந்தியுங்கள். E U A I Act national curriculum-ను ஒத்திருக்கிறது — ஒவ்வொரு school-కిம் ஒரு set of rules, ஒவ்வொரு subject-ஐயும் cover செய்கிறது. R B I Master Direction subject-specific curriculum-ను ஒத்திருக்கிறது — math-க்கு detailed rules, ஆனால் English rules different, aur science rules different.
+ఇల్లు నిర్మించడం లాంటిది ఆలోచించండి. మీరు మీ స్వంత ఇంటిని నిర్మిస్తే, మీరు ఇప్పటికీ భవన నిర్మాణ కోడ్‌ను అనుసరించాలి. కోడ్ "ఇది కాంట్రాక్టర్లు నిర్మించిన ఇళ్లకు మాత్రమే వర్తిస్తుంది" అని చెప్పదు. ఇది ప్రతి ఇంటికి వర్తిస్తుంది — మీరు దాన్ని మీరే నిర్మించినా లేదా ఎవరినైనా నియమించినా.
 
-எது stricter? இது நீங்கள் ఏమిటి படிக்கிறீர்கள் అనే విషయాన్నిப் பொறுத்தது.
+ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ కూడా అదే విధంగా పనిచేస్తుంది. ఇది "విక్రేత అందించిన ఐటి వ్యవస్థలకు మాత్రమే ఇది వర్తిస్తుంది" అని చెప్పదు. ఇది అన్ని ఐటి సిస్టమ్‌లకు వర్తిస్తుంది — అవి అంతర్గతంగా అభివృద్ధి చేయబడినా, విక్రేత నుండి కొనుగోలు చేయబడినా లేదా ఓపెన్ సోర్స్ అయినా.
 
-Financial sector A I systems-க்கு, R B I Master Direction உண்மையில் quite strict — transparency, human oversight, algorithmic accountability, aur data governance-க்கான specific requirements ఉన్నాయి E U A I Act-இன் high-risk requirements-உடன் comparable.
+కారణం సరళమైనది: వ్యవస్థను ఎవరు నిర్మించారనే దానితో రిస్క్ సంబంధం కలిగి ఉండదు. పక్షపాత ఏ ఐ క్రెడిట్ స్కోరింగ్ మోడల్ అనేది మూడవ పక్ష విక్రేత ద్వారా అభివృద్ధి చేయబడినా లేదా బ్యాంక్ స్వంత డేటా సైన్స్ బృందం ద్వారా అభివృద్ధి చేయబడినా అది రిస్క్. రిస్క్ ఒక్కటే — వివక్షాపూరిత రుణాలు, నియంత్రణ ఉల్లంఘన, ప్రతిష్ట నష్టం. పాలన ఒకేలా ఉండాలి.
 
-Non-financial sector A I systems-க்கு, R B I Master Direction apply చేయడానికిாது — இது banks aur financial institutions-க்கு மட்டுமே. E U A I Act comprehensive ஆக இருப்பதால், அனைத்து sectors-కిம் apply செய்கிறது.
+అంతర్గత ఏ ఐ వ్యవస్థలకు మరింత పాలనా శ్రద్ధ అవసరం, ఎందుకంటే:
+- బ్యాంక్‌కు పూర్తి బాధ్యత ఉంటుంది — జవాబుదారీతనాన్ని పంచుకోవడానికి విక్రేత ఎవరూ లేరు.
+- బ్యాంక్ స్వంత సిబ్బందికి ఏ ఐ పాలనలో నైపుణ్యం ఉండకపోవచ్చు — విక్రేతకు ఎక్కువ అనుభవం ఉండవచ్చు.
+- అంతర్గత వ్యవస్థలను స్వతంత్రంగా ఆడిట్ చేయడం కష్టం — వ్యవస్థను నిర్మించిన వ్యక్తులే దానిని ఆడిట్ చేసే వ్యక్తులు కూడా.
 
-Yahan key difference:
-- E U A I Act broad — இது every sector-లோ Every A I system-ను cover செய்கிறது. ஆனால் ஏதேனும் specific sector-க்கு, அதன் requirements sector-specific regulation-ను விட zyada detailed இல்லாமல் இருக்கலாம்.
-- R B I Master Direction narrow — இது financial sector IT systems-ను மட்டுமே cover செய்கிறது. ஆனால் financial A I systems-க்கு, அதன் requirements detailed aur specific.
-
-நீங்கள் Indian financial services-ல் A I deploy செய்தால், உங்களுக்கு R B I Master Direction-ను பின்பற்ற வேண்டும். இது உங்கள் context-க்கான strictest framework — E U A I Act-ను விட சில areas-ல் stricter (credit decisions-க்கான human oversight requirements போல).
-
-நீங்கள் Indian non-financial services-ல் A I deploy செய்தால், R B I Master Direction apply చేయడానికిாது. உங்களுக்கு D P D P Act, MeitY advisories, aur sector-specific regulations-ను பின்பற்ற வேண்டும்.
-
-Tier 2 graduate-இன் discipline: "எது stricter?" నాறு கேளுங்கள். "எது என் context-க்கு apply செய்கிறது?" నాறு கேளுங்கள். Financial services-ல், R B I Master Direction governing framework ஆகும். Other sectors-ல், different regulations apply. Quintuple framework unifying tool ஆகும் — இது all sectors-ல் regulatory requirements-ను satisfy చేయడానికిும் operational architecture provide செய்கிறது.
+మాస్టర్ డైరెక్షన్ యొక్క అవసరాలు ఏ ఐ వ్యవస్థ ఎలా అభివృద్ధి చేయబడిందనే దానితో సంబంధం లేకుండా ఒకే పాలనా ప్రమాణాలకు అనుగుణంగా ఉండేలా నిర్ధారిస్తాయి. టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: అంతర్గతమైనా లేదా విక్రేత అయినా, పాలనా అవసరాలు ఒకే విధంగా ఉంటాయి. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ రెండింటికీ వర్తిస్తుంది.
 
 ---
 
-## ALTERNATIVE 3: EXAMPLES
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-> **Trigger:** "Can you give a concrete example of how business continuity planning works for an A I system?"
-> **Purpose:** A I business continuity planning-இன் concrete walkthrough.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది కఠినమైనది?"
+> **ఉద్దేశం:** భారతదేశ రంగాల విధానాన్ని ఐరోపా సమాఖ్య సమగ్ర విధానంతో పోల్చడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-ஒரு specific example செல்வோம். ஒரு bank A I credit scoring system deploy செய்கிறது. System 10,000 loan applications per day process செய்கிறது. Business continuity planning இவ்வாறு வேலை செய்கிறது:
+సరే, రెండు వేర్వేరు పాఠశాల వ్యవస్థల లాగా ఆలోచించండి. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ఒక జాతీయ పాఠ్యాంశం లాంటిది — ప్రతి సబ్జెక్ట్‌ను కవర్ చేస్తూ ప్రతి పాఠశాలకు ఒకే నియమాల సమితి. ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ అనేది ఒక సబ్జెక్ట్-నిర్దిష్ట పాఠ్యాంశం లాంటిది — గణితానికి వివరణాత్మక నియమాలు, కానీ ఇంగ్లీష్ నియమాలు భిన్నంగా ఉంటాయి మరియు సైన్స్ నియమాలు భిన్నంగా ఉంటాయి.
 
-**Scenario 1 — A I System Goes Down (System Failure)**
-A I credit scoring system crashes — model server goes down, ya data pipeline fails.
+ఏది కఠినమైనది? మీరు ఏమి చదువుతున్నారనే దానిపై ఇది ఆధారపడి ఉంటుంది.
 
-Business continuity plan:
-- 5 minutes-కిள்: System-இன் monitoring failure detect செய்து IT operations team-ను alert செய்கிறது.
-- 15 minutes-కిள்: Loan officers notified செய்யப்படுகிறார்கள் — "A I credit scoring unavailable. Manual credit scoring process-க்கு switch చేయడానికిுங்கள்."
-- 30 minutes-కిள்: Loan officers manual credit scoring பயன்படுத்தத் தொடங்குகிறார்கள் — traditional credit bureau reports, income verification, employment verification. Process slower, ஆனால் functional.
-- 4 hours-కిள்: IT team failure diagnose செய்து fix செய்கிறது. A I system restore செய்யப்படுகிறது.
-- 24 hours-కిள்: Loan officers A I credit scoring-க்கு revert செய்கிறார்கள். Outage நேரத்தில் processed applications A I system பயன்படுத்தி re-evaluated செய்யப்படுகின்றன.
+ఆర్థిక రంగ ఏ ఐ వ్యవస్థల కోసం, ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ నిజానికి చాలా కఠినమైనది — ఇది పారదర్శకత, మానవ పర్యవేక్షణ, అల్గారిథమిక్ జవాబుదారీతనం మరియు డేటా పాలన కోసం నిర్దిష్ట అవసరాలను కలిగి ఉంది, ఇవి యూరోపియన్ యూనియన్ ఏ ఐ చట్టం యొక్క అధిక-రిస్క్ అవసరాలతో పోల్చదగినవి.
 
-**Scenario 2 — A I System Becomes Biased (Model Drift)**
-A I system-இன் accuracy degrade ஆகிறது over time — data drift காரணமாக biased decisions make செய்கிறது.
+ఆర్థికేతర రంగ ఏ ఐ వ్యవస్థల కోసం, ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ వర్తించదు — ఇది బ్యాంకులు మరియు ఆర్థిక సంస్థలకు మాత్రమే. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం సమగ్రమైనది కాబట్టి అన్ని రంగాలకు వర్తిస్తుంది.
 
-Business continuity plan:
-- 1 hour-కిள்: System-இன் monitoring bias metrics threshold exceed செய்வதை detect செய்கிறது. System review-க்கு flag செய்யப்படுகிறது.
-- 4 hours-కిள்: Model previous version-க்கு rolled back (uske bias metrics acceptable the). Loan officers notified செய்யப்படுகிறார்கள்.
-- 24 hours-కిள்: Model team drift investigate செய்து, cause identify செய்கிறது, aur corrected model train செய்கிறது.
-- 72 hours-కిள்: Corrected model deploy செய்யப்படுகிறது. Bias metrics acceptable range-కిள் back.
+ఇక్కడ ముఖ్యమైన తేడా ఉంది:
+- యూరోపియన్ యూనియన్ ఏ ఐ చట్టం **విస్తృతమైనది** — ఇది ప్రతి రంగంలోని ప్రతి ఏ ఐ వ్యవస్థను కవర్ చేస్తుంది. కానీ ఏదైనా నిర్దిష్ట రంగానికి, దాని అవసరాలు రంగ-నిర్దిష్ట నియంత్రణ కంటే తక్కువ వివరణాత్మకంగా ఉండవచ్చు.
+- ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ **ఇరుకైనది** — ఇది ఆర్థిక రంగ ఐటి వ్యవస్థలను మాత్రమే కవర్ చేస్తుంది. కానీ ఆర్థిక ఏ ఐ వ్యవస్థల కోసం, దాని అవసరాలు వివరణాత్మకంగా మరియు నిర్దిష్టంగా ఉంటాయి.
 
-**Scenario 3 — A I System Compromised (Adversarial Attack)**
-A threat actor prompt injection அல்லது data poisoning மூலம் A I system manipulate చేయడానికి முயல்கிறது.
+మీరు భారతీయ ఆర్థిక సేవలలో ఏ ఐ ని విస్తరిస్తుంటే, మీరు ఆర్ బి ఐ మాస్టర్ డైరెక్షన్‌ను పాటించాలి. ఇది మీ సందర్భానికి అత్యంత కఠినమైన ఫ్రేమ్‌వర్క్ — కొన్ని రంగాలలో (క్రెడిట్ నిర్ణయాల కోసం మానవ పర్యవేక్షణ అవసరాలు వంటివి) యూరోపియన్ యూనియన్ ఏ ఐ చట్టం కంటే కూడా కఠినమైనది.
 
-Business continuity plan:
-- 15 minutes-కిள்: System-இன் security monitoring anomalous input patterns detect செய்கிறது. System flag செய்யப்படுகிறது.
-- 1 hour-కిள்: Suspected attack vectors isolated செய்யப்படுகின்றன. A I system additional validation layers உடன் operate continue செய்கிறது.
-- 24 hours-కిள்: Security team investigate செய்து, attack vectors identify செய்கிறது, aur fixes implement செய்கிறது.
-- 72 hours-కిள்: System fully secured. Normal operations resume.
+మీరు భారతీయ ఆర్థికేతర సేవలలో ఏ ఐ ని విస్తరిస్తుంటే, ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ వర్తించదు. మీరు డి పి డి పి చట్టం, మీటీ సలహాలు మరియు రంగ-నిర్దిష్ట నిబంధనలను పాటించాలి.
 
-**Scenario 4 — A I Vendor Bankruptcy (Vendor Failure)**
-A I platform vendor bankrupt ஆகி support provide చేయడానికి முடியாமல் போகிறது.
-
-Business continuity plan:
-- 30 days-కిள்: Bank alternative A I platform-க்கு migrate செய்கிறது (vendor management-இன் under identified aur pre-negotiated).
-- 90 days-కిள்: Bank-இன் data science team new platform-ல் model retrain செய்கிறது.
-- 180 days-కిள்: Full migration complete. Bank failed vendor-இலிருந்து independently operate செய்கிறது.
-
-அனைத்து scenarios-லும், bank operations continue செய்கிறது — A I system perfect నాபதால் కాదు, ஆனால் business continuity plan ensure செய்கிறது ki bank A I system status-ను பொருட்படுத்தாமல் function చేయడానికి முடியும். இது R B I Master Direction-இன் requirement: IT systems, A I systems உள்ளடக்கிய, business continuity plans இருக்க வேண்டும்.
+టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: "ఏది కఠినమైనది?" అని అడగవద్దు. "నా సందర్భానికి ఏది వర్తిస్తుంది?" అని అడగండి. ఆర్థిక సేవలలో, ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ పాలక చట్రం. ఇతర రంగాలలో, వేర్వేరు నిబంధనలు వర్తిస్తాయి. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ అనేది ఏకీకృత సాధనం — ఇది అన్ని రంగాలలో నియంత్రణ అవసరాలను తీర్చే కార్యాచరణ నిర్మాణాన్ని అందిస్తుంది.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "ఏ ఐ సిస్టమ్ కోసం వ్యాపార కొనసాగింపు ప్రణాళిక ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"
+> **ఉద్దేశం:** ఏ ఐ వ్యాపార కొనసాగింపు ప్రణాళిక యొక్క ఖచ్చితమైన వాక్‌త్రూ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+ఒక నిర్దిష్ట ఉదాహరణ ద్వారా చూద్దాం. ఒక బ్యాంక్ ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేస్తుంది. సిస్టమ్ రోజుకు 10,000 రుణ దరఖాస్తులను ప్రాసెస్ చేస్తుంది. వ్యాపార కొనసాగింపు ప్రణాళిక ఎలా పనిచేస్తుందో ఇక్కడ ఉంది:
+
+**సన్నివేశం 1 — ఏ ఐ సిస్టమ్ డౌన్ అవుతుంది (సిస్టమ్ వైఫల్యం)**
+ఏ ఐ క్రెడిట్ స్కోరింగ్ సిస్టమ్ క్రాష్ అవుతుంది — మోడల్ సర్వర్ డౌన్ అవుతుంది లేదా డేటా పైప్‌లైన్ విఫలమవుతుంది.
+
+వ్యాపార కొనసాగింపు ప్రణాళిక:
+- 5 నిమిషాల్లోపు: సిస్టమ్ పర్యవేక్షణ వైఫల్యాన్ని గుర్తిస్తుంది మరియు ఐటి ఆపరేషన్స్ బృందాన్ని హెచ్చరిస్తుంది.
+- 15 నిమిషాల్లోపు: లోన్ అధికారులకు తెలియజేయబడుతుంది — "ఏ ఐ క్రెడిట్ స్కోరింగ్ అందుబాటులో లేదు. మాన్యువల్ క్రెడిట్ స్కోరింగ్ ప్రక్రియకు మారండి."
+- 30 నిమిషాల్లోపు: లోన్ అధికారులు మాన్యువల్ క్రెడిట్ స్కోరింగ్‌ను ఉపయోగించడం ప్రారంభిస్తారు — సాంప్రదాయ క్రెడిట్ బ్యూరో నివేదికలు, ఆదాయ ధృవీకరణ, ఉపాధి ధృవీకరణ. ప్రక్రియ నెమ్మదిగా ఉన్నప్పటికీ పనిచేస్తుంది.
+- 4 గంటల్లోపు: ఐటి బృందం వైఫల్యాన్ని నిర్ధారించి పరిష్కరిస్తుంది. ఏ ఐ వ్యవస్థ పునరుద్ధరించబడుతుంది.
+- 24 గంటల్లోపు: లోన్ అధికారులు ఏ ఐ క్రెడిట్ స్కోరింగ్‌కు తిరిగి వెళతారు. అంతరాయం సమయంలో ప్రాసెస్ చేయబడిన అప్లికేషన్‌లు ఏ ఐ సిస్టమ్‌ని ఉపయోగించి మళ్లీ మూల్యాంకనం చేయబడతాయి.
+
+**సన్నివేశం 2 — ఏ ఐ సిస్టమ్ పక్షపాతంగా మారుతుంది (మోడల్ డ్రిఫ్ట్)**
+కాలక్రమేణా ఏ ఐ సిస్టమ్ ఖచ్చితత్వం క్షీణిస్తుంది — డేటా డ్రిఫ్ట్ కారణంగా ఇది పక్షపాత నిర్ణయాలు తీసుకోవడం ప్రారంభిస్తుంది.
+
+వ్యాపార కొనసాగింపు ప్రణాళిక:
+- 1 గంటలోపు: సిస్టమ్ పర్యవేక్షణ పక్షపాత కొలమానాలు పరిమితిని మించినట్లు గుర్తిస్తుంది. సిస్టమ్ సమీక్ష కోసం ఫ్లాగ్ చేయబడింది.
+- 4 గంటల్లోపు: మోడల్ మునుపటి వెర్షన్‌కు రోల్‌బ్యాక్ చేయబడుతుంది (ఇది ఆమోదయోగ్యమైన పక్షపాత కొలమానాలను కలిగి ఉంది). లోన్ అధికారులకు తెలియజేయబడుతుంది.
+- 24 గంటల్లోపు: మోడల్ బృందం డ్రిఫ్ట్‌ను పరిశోధిస్తుంది, కారణాన్ని గుర్తిస్తుంది మరియు సరిదిద్దబడిన మోడల్‌కు శిక్షణ ఇస్తుంది.
+- 72 గంటల్లోపు: సరిదిద్దబడిన మోడల్ విస్తరించబడింది. పక్షపాత కొలమానాలు ఆమోదయోగ్యమైన పరిధిలోకి తిరిగి వస్తాయి.
+
+**సన్నివేశం 3 — ఏ ఐ సిస్టమ్ రాజీపడుతుంది (విరోధి దాడి)**
+ప్రాంప్ట్ ఇంజెక్షన్ లేదా డేటా విషపూరితం ద్వారా ముప్పు నటుడు ఏ ఐ సిస్టమ్‌ను తారుమారు చేయడానికి ప్రయత్నిస్తాడు.
+
+వ్యాపార కొనసాగింపు ప్రణాళిక:
+- 15 నిమిషాల్లోపు: సిస్టమ్ భద్రతా పర్యవేక్షణ అసాధారణ ఇన్‌పుట్ నమూనాలను గుర్తిస్తుంది. సిస్టమ్ ఫ్లాగ్ చేయబడింది.
+- 1 గంటలోపు: అనుమానిత దాడి వెక్టర్‌లు వేరుచేయబడతాయి. ఏ ఐ సిస్టమ్ అదనపు ధృవీకరణ పొరలతో పనిచేయడం కొనసాగిస్తుంది.
+- 24 గంటల్లోపు: భద్రతా బృందం దర్యాప్తు చేస్తుంది, దాడి వెక్టర్‌లను గుర్తిస్తుంది మరియు పరిష్కారాలను అమలు చేస్తుంది.
+- 72 గంటల్లోపు: సిస్టమ్ పూర్తిగా సురక్షితం చేయబడింది. సాధారణ కార్యకలాపాలు పునఃప్రారంభించబడతాయి.
+
+**సన్నివేశం 4 — ఏ ఐ విక్రేత దివాలా (విక్రేత వైఫల్యం)**
+ఏ ఐ ప్లాట్‌ఫారమ్ విక్రేత దివాలా తీస్తుంది మరియు ఇకపై మద్దతును అందించలేదు.
+
+వ్యాపార కొనసాగింపు ప్రణాళిక:
+- 30 రోజుల్లోపు: బ్యాంక్ ప్రత్యామ్నాయ ఏ ఐ ప్లాట్‌ఫారమ్‌కు మారుతుంది (విక్రేత నిర్వహణలో భాగంగా గుర్తించబడింది మరియు ముందే చర్చించబడింది).
+- 90 రోజుల్లోపు: బ్యాంక్ డేటా సైన్స్ బృందం కొత్త ప్లాట్‌ఫారమ్‌పై మోడల్‌ను రీట్రైన్ చేస్తుంది.
+- 180 రోజుల్లోపు: పూర్తి వలస పూర్తయింది. బ్యాంక్ విఫలమైన విక్రేతతో సంబంధం లేకుండా స్వతంత్రంగా పనిచేస్తుంది.
+
+అన్ని సందర్భాల్లోనూ, బ్యాంక్ కార్యకలాపాలను కొనసాగిస్తుంది — ఏ ఐ సిస్టమ్ ఖచ్చితమైనది అయినందున కాదు, ఏ ఐ సిస్టమ్ స్థితితో సంబంధం లేకుండా బ్యాంక్ పనిచేయగలదని వ్యాపార కొనసాగింపు ప్రణాళిక నిర్ధారిస్తుంది కాబట్టి. ఇది ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ యొక్క అవసరం: ఏ ఐ సిస్టమ్‌లతో సహా ఐటి సిస్టమ్‌లు తప్పనిసరిగా వ్యాపార కొనసాగింపు ప్రణాళికలను కలిగి ఉండాలి.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?" | "Master Direction and A I Systems" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 1: Analogy |
-| 2 | "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?" | "Enterprise Case Study" க்குப் பிறகு — "R B I Digital Lending Guidelines" க்கு முன் | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of how business continuity planning works for an A I system?" | "R B I Master Direction and the Quintuple Framework" க்குப் பிறகு — "Capstone Contribution" க்கு முன் | Alt 3: Examples |
+| 1 | "బ్యాంక్ అంతర్గతంగా అభివృద్ధి చేసిన ఏ ఐ వ్యవస్థను ఉపయోగిస్తే ఏమిటి? మాస్టర్ డైరెక్షన్ ఇప్పటికీ వర్తిస్తుందా?" | "మాస్టర్ డైరెక్షన్ మరియు ఏ ఐ వ్యవస్థలు" తర్వాత — "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది కఠినమైనది?" | "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" తర్వాత — "ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాలు" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "ఏ ఐ సిస్టమ్ కోసం వ్యాపార కొనసాగింపు ప్రణాళిక ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?" | "ఆర్ బి ఐ మాస్టర్ డైరెక్షన్ మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్" తర్వాత — "క్యాప్‌స్టోన్ సహకారం" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-இன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |

@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S08 — Indian AI Governance Laws — Tutor Script (Telugu)
+title: WS-T2-S08 — Indian AI Governance Laws — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S08
 tier: 2
 sequence: 8
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 8)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,222 +16,211 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S08: భారతీయ ఏ ఐ పాలనా విధాన చట్రం మరియు చట్టాలు (Indian A I Governance Policy Framework)
 
-# Tutor Script — WS-T2-S08: Indian A I Governance Laws (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 8-க்கான உரையாடல் வடிவ voice tutor script — Indian A I governance landscape, NISCIZ Policy 2025, R B I A I circulars, S E B I A I guidelines, aur Quintuple framework-ல் அவற்றின் operational alignment-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 8 బోధించే వాయిస్ ట్యూటర్ — భారతదేశపు ఏ ఐ పాలనా ముఖచిత్రం: మీటీ సలహాలు, ఆర్ బి ఐ మార్గదర్శకాలు, డి పి డి పి చట్టం మరియు భారతీయ సంస్థలు ప్రపంచ ఫ్రేమ్‌వర్క్‌లతో ఎలా సమలేఖనం అవుతాయి.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary pedagogical narrative. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — The Indian Regulatory Landscape
+### ప్రారంభం — భారతదేశపు ఏ ఐ పాలనా ముఖచిత్రం
 
-Last session aapne E U A I Act learn kiya. Aaj aap woh laws dekhenge jo India mein A I deployments regulate karte hain. India ka approach alag hai — woh sectoral regulations ke through operate karta hai, EU-jaise comprehensive cross-sector law ke liye nahi. Integrated framework NISCIZ Policy 2025 (National Strategy for A I, Data, and Cybersecurity) provide karti hai, lekin sector-specific regulators — R B I, S E B I, I R D A I — operational enforcement karenge.
+భారతదేశం ఏ ఐ పాలనకు తన స్వంత విధానాన్ని అభివృద్ధి చేస్తోంది — ఇది ఐరోపా సమాఖ్య యొక్క సమగ్ర నియంత్రణ నమూనా మరియు యుఎస్ యొక్క ఫ్రేమ్‌వర్క్-ఆధారిత విధానం రెండింటికీ భిన్నంగా ఉంటుంది. భారతదేశ విధానం రంగ-నిర్దిష్టమైనది: రంగాన్ని బట్టి వేర్వేరు నియంత్రకులు ఏ ఐ యొక్క వివిధ అంశాలను పాలిస్తారు.
 
-Tier 2 graduate ka perspective dono laws aur industry-specific circulars par operate karta hai. Local regulatory obligations aur A I risk management ke aapke practices don't silently converge — explicitly converge karna hota hai. Yeh convergence the Quintuple framework ka core deliverable hai — Indian regulation ko operational structure dene ka aapke deployment ka answer hai.
+భారతీయ ఏ ఐ గవర్నెన్స్ ముఖచిత్రం ఒక ప్యాచ్‌వర్క్ — ఒకే చట్టం కాదు, కానీ కలిసి పాలనా వాతావరణాన్ని సృష్టించే ఆదేశాలు, సలహాలు మరియు రంగ నిబంధనల సమితి. ఏ ఐ వ్యవస్థలను విస్తరించే ఏ భారతీయ సంస్థకైనా మరియు భారతదేశంలో పనిచేస్తున్న ఏ ప్రపంచ సంస్థకైనా ఈ ప్యాచ్‌వర్క్‌ను అర్థం చేసుకోవడం చాలా అవసరం.
 
-### NISCIZ Policy 2025 — The Integrated Framework
+### మీటీ సలహాలు — ప్రారంభ స్థానం (The MeitY Advisories)
 
-February 2025 mein NISCIZ Policy 2025 launch hua. Yeh National Strategy for A I, Data, and Cybersecurity hai. Yeh India-ki pehli integrated policy hai jo A I, data, aur cybersecurity ko ek saath address karti hai. Yeh five pillars par operate karti hai:
+ఎలక్ట్రానిక్స్ మరియు ఇన్ఫర్మేషన్ టెక్నాలజీ మంత్రిత్వ శాఖ (మీటీ) మార్చి 2024 లో భారతదేశంలో "పరీక్షలో ఉన్న లేదా నమ్మదగని" ఏ ఐ వ్యవస్థలను విస్తరించడానికి ముందు ప్రభుత్వ అనుమతిని పొందాలని ఏ ఐ ప్లాట్‌ఫారమ్‌లను కోరుతూ ఒక సలహాను జారీ చేసింది. ఈ సలహా ప్రత్యేకంగా ఉత్పాదక ఏ ఐ ప్లాట్‌ఫారమ్‌లను లక్ష్యంగా చేసుకుంది.
 
-1. **Computational Infrastructure** — India-made A I infrastructure build karna — indigenous GPU manufacturing, data centres, aur cloud capacity.
-2. **Innovation and Market Building** — A I startups aur industry ke support — incubators, funding, aur market access.
-3. **Transparency and Trust** — A I governance aur accountability — ethics, transparency, aur trust frameworks.
-4. **Skill and Talent** — A I workforce development — education, training, aur upskilling.
-5. **Security and Safety** — National security, cybersecurity, aur A I safety — critical infrastructure protection, defense applications.
+సలహా యొక్క ముఖ్య అవసరాలు:
+- పరీక్షలో లేని వ్యవస్థలను విస్తరించే ముందు ఏ ఐ ప్లాట్‌ఫారమ్‌లు తప్పనిసరిగా ప్రభుత్వ అనుమతిని పొందాలి
+- ప్లాట్‌ఫారమ్‌లు పక్షపాత లేదా వివక్షాపూరిత కంటెంట్‌ను అనుమతించకూడదు
+- ప్లాట్‌ఫారమ్‌లు ఏ ఐ రూపొందించిన కంటెంట్ గురించి పారదర్శకతను నిర్ధారించాలి
+- ప్లాట్‌ఫారమ్‌లు భాషా వైవిధ్యాన్ని గౌరవించాలి
 
-NSCIZ Policy governance ka three-tier structure provide karti hai:
+ఈ సలహా జాతీయ స్థాయిలో ఏ ఐ పాలనతో భారతదేశం యొక్క మొదటి అధికారిక నిశ్చితార్థాన్ని సూచించింది. "పరీక్షలో ఉన్న లేదా నమ్మదగని" అనేది నిర్వచించబడనందున ఇది పరిశ్రమ నుండి విమర్శలను ఎదుర్కొంది — కానీ భారతదేశం ఏ ఐ పాలనను తీవ్రంగా పరిగణిస్తోందని ఇది సూచించింది.
 
-1. **High-Level Board** — National A I mission ke under — PM ka chair, ministers across departments.
-2. **Ministry-Level Committee** — Individual ministries/departments ke liye sectoral implementation.
-3. **Sector-Level Coordination** — R B I, S E B I, I R D A I jaise regulators ke through sectoral enforcement.
+### ఆర్ బి ఐ మార్గదర్శకాలు — ఆర్థిక రంగం (R B I Guidelines)
 
-NSCIZ Policy specific rules define nahi karti — woh guiding framework hai. Actual enforcement sectoral regulators karenge. Isliye aapko dono NISCIZ Policy ke principles aur sectoral regulator guidelines ko operationalize karna hai.
+రిజర్వ్ బ్యాంక్ ఆఫ్ ఇండియా ఆర్థిక రంగంలో ఏ ఐ విస్తరణకు సంబంధించిన మార్గదర్శకాలను జారీ చేసింది:
 
-### R B I A I Circulars — Banking Sector
+**ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్** — ఇన్ఫర్మేషన్ టెక్నాలజీపై ఆర్ బి ఐ యొక్క మాస్టర్ డైరెక్షన్ అన్ని బ్యాంకులు మరియు ఆర్థిక సంస్థలకు వర్తిస్తుంది. దీనికి ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లు, సైబర్‌సెక్యూరిటీ చర్యలు మరియు వ్యాపార కొనసాగింపు ప్రణాళిక అవసరం. ఏ ఐ వ్యవస్థల కోసం, దీని అర్థం: బ్యాంకులు విస్తరించే ఏ ఐ వ్యవస్థలు తప్పనిసరిగా బ్యాంక్ యొక్క ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లో విలీనం కావాలి, సైబర్‌సెక్యూరిటీ ప్రమాణాలకు అనుగుణంగా ఉండాలి మరియు వ్యాపార కొనసాగింపు ప్రణాళికలను కలిగి ఉండాలి.
 
-R B I has issued A I operational guidelines for banking sector — 2024 aur 2025 mein. Yeh guidelines banking operations mein A I use ke liye operational principles establish karti hain. Yeh important hai kyunki R B I India-ki financial sector ka primary regulator hai, aur banks aur NBFCs A I deployments ke liye yeh principles follow karenge.
+**ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాలు** — ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాలు ఫిన్‌టెక్ కంపెనీలతో సహా డిజిటల్ రుణదాతలకు వర్తిస్తాయి. రుణాలు ఇచ్చే అల్గారిథమ్‌లలో పారదర్శకత, అన్యాయమైన పద్ధతుల నిషేధం మరియు అల్గారిథమిక్ నిర్ణయాలపై మానవ పర్యవేక్షణ అవసరం. ఏ ఐ క్రెడిట్ స్కోరింగ్ సిస్టమ్‌ల కోసం, దీని అర్థం: ఏ ఐ సిస్టమ్ నిర్ణయాలు తప్పనిసరిగా పారదర్శకంగా ఉండాలి, వివక్షాపూరితంగా ఉండకూడదు మరియు మానవ సమీక్షకు లోబడి ఉండాలి.
 
-**R B I A I Circular — February 2025:** R B I bank and NBFC operations mein A I systems use karne ka guidance issue kiya. Yeh cover karta hai:
+### డి పి డి పి చట్టం 2023 — డేటా రక్షణ పునాది
 
-- **Model Risk Management** — A I models ka governance aur risk management. Model development, validation, aur monitoring ke liye principles.
-- **Human Oversight** — Credit decisions mein human oversight — A I recommendations pe human review ka requirement, human override authority, aur human accountability.
-- **Data Governance** — A I training data quality aur governance — data provenance, data quality assurance, aur demographic bias mitigation.
-- **Transparency and Documentation** — A I systems documentation — model documentation, decision logic, aur performance monitoring.
-- **Cybersecurity** — A I systems cybersecurity — model security, data protection, aur operational resilience.
+డిజిటల్ పర్సనల్ డేటా ప్రొటెక్షన్ యాక్ట్ 2023 (డి పి డి పి చట్టం) భారతదేశపు డేటా రక్షణ చట్టం. ఇది "డేటా ఫిడూషియరీల" కోసం బాధ్యతలను ఏర్పాటు చేస్తుంది — వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ప్రయోజనం మరియు మార్గాలను నిర్ణయించే సంస్థలు.
 
-**R B I A I Circular — November 2024:** R B I banks aur NBFCs ke liye operational guidelines issue kiye, jo A I systems ke use ke operational risks address karte hain:
+ఏ ఐ వ్యవస్థల కోసం, డి పి డి పి చట్టం నిర్దిష్ట బాధ్యతలను సృష్టిస్తుంది:
+- **సమ్మతి (Consent):** వ్యక్తిగత డేటాను సమ్మతితో మాత్రమే ప్రాసెస్ చేయవచ్చు (లేదా నిర్దిష్ట మినహాయింపుల కింద)
+- **ప్రయోజన పరిమితి (Purpose limitation):** డేటాను సేకరించిన ప్రయోజనం కోసం మాత్రమే ఉపయోగించవచ్చు
+- **డేటా కనిష్టీకరణ (Data minimisation):** ప్రయోజనం కోసం అవసరమైన డేటాను మాత్రమే సేకరించవచ్చు
+- **డేటా ఖచ్చితత్వం (Data accuracy):** డేటా ఖచ్చితమైనదిగా మరియు సంపూర్ణంగా ఉండాలి
+- **భద్రతా రక్షణలు (Security safeguards):** తగిన భద్రతా చర్యలను ఉపయోగించి డేటాను రక్షించాలి
+- **ఉల్లంఘన నోటిఫికేషన్ (Breach notification):** డేటా ఉల్లంఘనలను తప్పనిసరిగా డేటా ప్రొటెక్షన్ బోర్డుకు తెలియజేయాలి
 
-- **Excessive Reliance on A I** — Banks and NBFCs ensure karna chahiye ki A I systems pe excessive reliance na ho. Yeh islie hoga kyunki A I errors lead to major financial harm ho sakte hain.
-- **Lack of Understanding of A I Mechanics** — Model mechanics ko samajhna zaroori hai — "black box" models nahi, explainable A I pe emphasis.
-- **Poor Model Monitoring** — A I models performance monitoring continuous hona chahiye. Model drift, demographic bias, aur unexpected behaviour detect karne ke liye monitoring.
+డి పి డి పి చట్టం నేరుగా ఏ ఐ ని నియంత్రించదు — ఇది డేటా ప్రాసెసింగ్‌ను నియంత్రిస్తుంది. కానీ ఏ ఐ వ్యవస్థలు డేటా-ఇంటెన్సివ్, కాబట్టి డి పి డి పి చట్టం వాటి డేటా పైప్‌లైన్‌ల ద్వారా ఏ ఐ వ్యవస్థలను సమర్థవంతంగా పాలిస్తుంది. సమ్మతి లేకుండా వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ ఐ క్రెడిట్ స్కోరింగ్ సిస్టమ్, లేదా సేకరించిన ప్రయోజనాలకు మించి డేటాను ఉపయోగించే వ్యవస్థ డి పి డి పి చట్టాన్ని ఉల్లంఘిస్తుంది.
 
-Yeh dono circulars important hain kyunki yeh R B I ka first major steps hain A I governance ke area mein — Indian banking sector ke liye comprehensive A I regulations layenge.
+### భారతదేశ విధానం — రంగ-నిర్దిష్టమైనది, సమగ్రమైనది కాదు
 
-### S E B I A I Guidelines — Securities Markets
+భారతదేశ ఏ ఐ పాలన సమగ్రమైనది కాకుండా రంగ-నిర్దిష్టమైనది. ఒకే "ఏ ఐ చట్టం" లేదు — బదులుగా, బహుళ నియంత్రకులు వివిధ అంశాలను పాలిస్తారు:
 
-S E B I has issued A I operational guidelines for securities markets — January 2025 mein. Yeh guidelines investment advisors, brokers, aur market infrastructure providers ke liye A I use ke operational principles establish karti hain.
+- **మీటీ (MeitY)** — ఏ ఐ ప్లాట్‌ఫారమ్‌లు, సాఫ్ట్‌వేర్ మరియు సాధారణ ఐటి
+- **ఆర్ బి ఐ (RBI)** — ఆర్థిక రంగ ఏ ఐ వ్యవస్థలు
+- **సెబి (SEBI)** — సెక్యూరిటీస్ మార్కెట్ ఏ ఐ వ్యవస్థలు
+- **ఐ ఆర్ డి ఎ ఐ (IRDAI)** — భీమా రంగ ఏ ఐ వ్యవస్థలు
+- **డి పి డి పి చట్టం** — అన్ని రంగాలలో డేటా ప్రాసెసింగ్
 
-**S E B I A I Circular — January 2025:** S E B I investment advisors aur brokers ke liye A I systems operational guidelines issue kiye:
+ఈ రంగ-నిర్దిష్ట విధానం ప్రయోజనాలను కలిగి ఉంది: ప్రతి నియంత్రకుడు దాని రంగం యొక్క నిర్దిష్ట నష్టాలను అర్థం చేసుకుంటాడు మరియు నిబంధనలను తగిన విధంగా రూపొందించగలడు. ఇది ప్రతికూలతలను కూడా కలిగి ఉంది: సంస్థలు బహుళ నియంత్రణ ఫ్రేమ్‌వర్క్‌లను పాటించాలి మరియు రంగాల మధ్య అంతరాలు ఏర్పడవచ్చు.
 
-- **Client Recommendations** — A I systems client recommendations generate kar sakte hain, lekin unme human oversight zaroori hai. Recommendations automated hone se pehle, human review zaroori hai.
-- **Suitability Assessment** — Client suitability assessment A I use se complete ho sakta hai, lekin human oversight zaroori hai. Recommendations suitability check ke through pass honi chahiye.
-- **Documentation** — A I systems documentation zaroori hai — model logic, data sources, aur limitations.
-- **Transparency** — Clients ko inform karna chahiye ki recommendations A I-generated hai, aur unme human oversight hai.
+[శాఖ: "భారతదేశ విధానం యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది మంచిది?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### Other Sectoral Regulators — I R D A I, and Beyond
+### ఎంటర్‌ప్రైజ్ కేస్ స్టడీ — ఎన్‌బిఎఫ్‌సి ఏ ఐ అమరిక
 
-Other Indian regulators bhi A I guidelines issue kar rahe hain. Insurance Regulatory and Development Authority of India (I R D A I) insurance sector ke liye A I guidelines issue kar raha hai:
+ఒక ₹480 కోట్ల భారతీయ ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేసింది. ఎన్‌బిఎఫ్‌సి ఏకకాలంలో బహుళ భారతీయ నిబంధనలకు లోబడి ఉండాల్సి వచ్చింది:
 
-- **Claim Processing** — Insurance claims processing mein A I use ke operational guidelines.
-- **Underwriting** — Policy underwriting A I use ke operational guidelines.
-- **Customer Interaction** — Customer service A I systems ke operational guidelines.
+**ఆర్ బి ఐ డిజిటల్ లెండింగ్ మార్గదర్శకాలు:** ఏ ఐ సిస్టమ్ నిర్ణయాలు పారదర్శకంగా ఉండాలి — ఏ ఐ తన నిర్ణయాన్ని ఎలా తీసుకుందో ఎన్‌బిఎఫ్‌సి రుణగ్రహీతలకు వివరించాలి. ఏ ఐ సిస్టమ్ మానవ సమీక్షకు లోబడి ఉండాలి — లోన్ అధికారులు ఏ ఐ సిఫార్సులను భర్తీ చేయవచ్చు.
 
-Government ministries bhi A I guidelines issue kar rahe hain:
+**డి పి డి పి చట్టం:** ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ కోసం వ్యక్తిగత డేటాను (ఆదాయం, క్రెడిట్ చరిత్ర, ఉపాధి వివరాలు) ప్రాసెస్ చేసింది. ఎన్‌బిఎఫ్‌సి రుణగ్రహీతల నుండి సమ్మతిని పొందాలి, డేటాను సేకరించిన ప్రయోజనం కోసం మాత్రమే ఉపయోగించాలి మరియు భద్రతా రక్షణలను అమలు చేయాలి.
 
-- **Ministry of Electronics and IT (MeitY)** — IT sector ke liye A I guidelines — data protection, cybersecurity, aur digital ethics.
-- **Ministry of Health and Family Welfare** — Healthcare sector ke liye A I guidelines — clinical decision support, medical diagnostics, aur patient data protection.
-- **Ministry of Education** — Education sector ke liye A I guidelines — student assessment, teacher support, aur educational content generation.
+**ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్:** ఏ ఐ సిస్టమ్ తప్పనిసరిగా ఎన్‌బిఎఫ్‌సి యొక్క ఐటి గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌లో విలీనం కావాలి. సైబర్‌సెక్యూరిటీ చర్యలు అమలు చేయాలి. వ్యాపార కొనసాగింపు ప్రణాళికలు ఏ ఐ సిస్టమ్ వైఫల్యాలను కవర్ చేయాలి.
 
-### Indian A I Governance vs. N I S T A I RMF vs. E U A I Act
+ఎన్‌బిఎఫ్‌సి యూరోపియన్ యూనియన్ ఏ ఐ చట్ట అమరికను (సెషన్ 7 నుండి) కూడా అమలు చేసింది ఎందుకంటే దాని ఏ ఐ విక్రేత యూరోపియన్ మరియు దాని పెట్టుబడిదారులలో యూరోపియన్ సంస్థలు ఉన్నాయి. ఎన్‌బిఎఫ్‌సి పాలనా వ్యవస్థ ఏకకాలంలో భారతీయ నిబంధనలు మరియు ఐరోపా అంచనాలు రెండింటినీ సంతృప్తిపరచాల్సి వచ్చింది.
 
-Indian A I Governance N I S T A I RMF aur E U A I Act se different hai. Woh dono principles aur regulations are, lekin Indian approach sectoral hai — sectoral regulators ke through, not one comprehensive law. Yeh important difference hai kyunki:
+పాఠం: ఏ ఐ ని అమలు చేస్తున్న భారతీయ సంస్థలు సంక్లిష్టమైన నియంత్రణ ముఖచిత్రాన్ని నావిగేట్ చేయాలి — దేశీయ నిబంధనలు, రంగాల మార్గదర్శకాలు మరియు ప్రపంచ అంచనాలు. టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: వర్తించే ప్రతి నియంత్రణను క్వింటుపుల్ ఫ్రేమ్‌వర్క్‌కు మ్యాప్ చేయడం, అంతరాలను గుర్తించడం మరియు అన్ని అవసరాలను ఏకకాలంలో తీర్చే పాలనా యంత్రాంగాలను అమలు చేయడం.
 
-**R B I Circulars vs. E U A I Act:** R B I circulars banks aur NBFCs ke liye sector-specific hain. E U A I Act har nind waala A I deployment ko affect karta hai. R B I circulars banking operations pe focus karta hai, E U A I Act pe broad.
+[శాఖ: "ఫైనాన్స్‌లో లేని సంస్థల సంగతి ఏమిటి? వారికి ఏ నిబంధనలు వర్తిస్తాయి?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-**S E B I Guidelines vs. N I S T A I RMF:** S E B I guidelines investment advisors aur brokers ke liye sector-specific hain. N I S T A I RMF voluntary framework hai, har sector ke liye. S E B I guidelines S E B I ke under mandatory hai, N I S T voluntary.
+### భారతదేశపు ఏ ఐ పాలన — గ్లోబల్ పోలిక
 
-**NSCIZ Policy vs. Both:** NSCIZ Policy guiding framework hai — principles provide karti hai, enforcement sectoral regulators karenge. N I S T A I RMF operational framework hai, E U A I Act legal obligation hai. NSCIZ guiding hai — N I S T aur E U A I Act woh principles operationalize karte hain.
+భారతదేశ ఏ ఐ పాలనా విధానం యూరోపియన్ యూనియన్ సమగ్ర నియంత్రణ మరియు యుఎస్ యొక్క ఫ్రేమ్‌వర్క్-ఆధారిత విధానం మధ్య ఉంటుంది:
 
-### Quintuple Framework's Indian A I Governance Alignment
-
-Indian A I governance Quintuple Governance Cycle alignment operational structure provide karta hai. Sector-specific obligations Governance Cycle ke actions determine karte hain:
-
-**R B I Compliance** → Governance Cycle Governance policies establish karti hai: R B I-mandated model risk management committee, human oversight policies, aur data governance framework. Draft validation R B I-mandated documentation requirements check karta hai. Approval R B I compliance thresholds check karta hai.
-
-**S E B I Compliance** → Governance Cycle Governance policies establish karti hai: S E B I-mandated human oversight for client recommendations, suitability assessment framework, aur A I system documentation. Draft validation S E B I compliance check karta hai. Approval S E B I compliance thresholds check karta hai.
-
-**NSCIZ Policy Alignment** → Governance Cycle Governance policies establish karti hai: NSCIZ Policy ke principles ko operationalize karna — transparency and trust, security and safety, aur skill and talent development. Governance Cycle ke framework yeh principles implement karta hai.
-
-**Sectoral Regulator Alignment** → Governance Cycle Governance policies establish karti hai: I R D A I, MeitY, Ministry of Health, aur Ministry of Education guidelines ko operationalize karna. Har sector ke liye Governance Cycle ke framework aapke deployment ke liye applicable guidelines apply karta hai.
-
-### Enterprise Case Study — Indian Bank A I Governance Implementation
-
-₹1,200 crore Indian bank (public sector) apni A I credit scoring aur customer service deployments ke liye Indian A I governance alignment implement kiya. Bank yeh ensure kiya ki woh full NISCIZ Policy aur sectoral regulator alignment ka mapping kare.
-
-Bank ke paas multiple regulatory alignments the: NISCIZ Policy (integrated framework), R B I circulars (banking sector), S E B I guidelines (if securities products), aur MeitY guidelines (data protection).
-
-Implementation:
-
-- **GOVERN:** Bank NISCIZ Policy-mandated governance structures establish kiye: A I oversight committee, model risk management committee, aur data governance framework. R B I-mandated human oversight policies implement kiye.
-- **MAP:** Bank sectoral regulator risk classification performed: R B I circulars check, S E B I guidelines check, aur MeitY data protection guidelines check.
-- **MEASURE:** Bank R B I-mandated risk analysis aur evaluation performed: model accuracy, demographic bias, human oversight effectiveness, aur operational resilience quantified.
-- **MANAGE:** Bank R B I-mandated risk mitigation measures implement kiye: risk treatment plans, monitoring mechanisms, aur audit schedules.
-
-Implementation bank ko Indian A I governance full compliance dene mein successful raha. Bank NSCIZ Policy ke under nahi aaya, lekin R B I circulars aur sectoral guidelines ke under aaya.
-
-### Capstone Contribution — V1 Indian Regulatory Compliance Map
-
-Yeh session aapke V1 A I Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke Indian regulatory compliance map chahiye:
-
-1. Aapke chosen deployment ke liye applicable Indian regulations map karo — NISCIZ Policy, R B I circulars, S E B I guidelines, I R D A I guidelines, MeitY guidelines, aur any applicable sectoral guidelines.
-2. Har regulation ke under applicable obligations specify karo.
-3. Aapke Quintuple Governance Cycle alignment specify karo — Governance Cycle gates har regulation ke under applicable.
-4. Aapke compliance gaps identify karo — where your deployment diverges from Indian regulatory requirements.
-
-### ముగింపు — Session 9 Se Pehle Sochna
-
-Session 9 Autonomous Enterprise sikhayega — woh concepts jo aapke deployments autonomous decision-making ke liye extend karte hain.
-
-Teen questions aapke samajhne ke liye:
-
-1. Indian A I governance N I S T A I RMF aur E U A I Act se kaise different hai?
-2. R B I circulars banks ke liye specific obligations kya hain?
-3. Governance Cycle Indian sectoral regulations ko operational actions mein kaise translаtе karta hai?
-
----
-
-## ALTERNATIVE 1: ANALOGY
-
-> **Trigger:** "NSCIZ Policy kya hai? R B I A I circulars se kya difference hai?"
-> **Purpose:** NSCIZ Policy aur R B I A I circulars ke difference simple terms mein samjhao.
-> **Duration:** ~2 min
-
-National Highway ka concept samjho. Ek national highway — National Highway 1 — Delhi se Kanyakumari tak chalata hai. Yeh dono cities ko connect karta hai, lekin yeh har local road ka structure nahi determine karta. Har city ke under aapke local roads alag alag tarike se built ho sakte hain — wide roads, narrow roads, one-way roads, ya roundabouts.
-
-NSCIZ Policy woh national highway hai. Yeh guiding framework hai — India-wide A I governance principles provide karti hai. Yeh har sector ke liye uniform guidance provide karti hai — computational infrastructure, innovation, transparency, skills, aur security. Lekin yeh har sector ke liye specific rules nahi define karti.
-
-R B I A I circulars woh local roads hain. Yeh banking sector ke liye specific operational guidelines establish karti hain — model risk management, human oversight, data governance, aur cybersecurity. Yeh banking sector ke under mandatory hain. Yeh NISCIZ Policy ke principles ko banking sector ke under operationalize karti hain.
-
-S E B I A I guidelines woh securities markets ke under local roads hain. Yeh investment advisors aur brokers ke liye specific operational guidelines establish karti hain — client recommendations, suitability assessment, aur documentation. Yeh securities sector ke under mandatory hain. Yeh NISCIZ Policy ke principles ko securities sector ke under operationalize karti hain.
-
-I R D A I A I guidelines insurance sector ke under local roads hain. MeitY A I guidelines IT sector ke under local roads hain. Ministry of Health A I guidelines healthcare sector ke under local roads hain.
-
-Pattern: NSCIZ Policy guiding framework hai, sectoral regulators operational enforcement karenge. Woh compete nahi karte — woh complement karte hain. NSCIZ Policy uniform principles provide karti hai, sectoral regulators unhe sector-specific operational guidelines mein translate karte hain.
-
-Tier 2 graduate ka perspective dono levels par operate karta hai — NISCIZ Policy ke principles par, aur sectoral regulator guidelines par. Yeh convergence the Quintuple framework ka core deliverable hai — Indian regulation ko operational structure dene ka aapke deployment ka answer hai.
-
----
-
-## ALTERNATIVE 2: ELI5
-
-> **Trigger:** "R B I A I circulars kya hain? Banks kaun se A I systems use kar sakte hain?"
-> **Purpose:** R B I A I circulars ke requirements samjhao.
-> **Duration:** ~2 min
-
-R B I A I circulars woh rules hain jo banks aur NBFCs ke liye mandatory hain — A I systems use karne ke under. Yeh rules R B I ne February 2025 mein issue kiye the, aur November 2024 mein issue kiye the.
-
-**February 2025 R B I A I Circular** banks aur NBFCs ke operations mein A I systems use ke liye operational principles establish karta hai:
-
-1. **Model Risk Management:** Banks ko A I models ka governance aur risk management karna chahiye — model development, validation, aur monitoring. Models accurate hain, explainable hain, aur monitored hain.
-2. **Human Oversight:** Credit decisions mein human oversight chahiye. A I recommendations pe human review chahiye, human override authority chahiye, aur human accountability chahiye.
-3. **Data Governance:** A I training data quality aur governance chahiye — data provenance, data quality assurance, aur demographic bias mitigation.
-4. **Transparency and Documentation:** A I systems documentation chahiye — model documentation, decision logic, aur performance monitoring.
-5. **Cybersecurity:** A I systems cybersecurity chahiye — model security, data protection, aur operational resilience.
-
-**November 2024 R B I A I Circular** banks aur NBFCs ke operations mein A I systems use ke operational risks address karta hai:
-
-1. **Excessive Reliance on A I:** Banks ensure karna chahiye ki A I systems pe excessive reliance na ho. A I errors lead to major financial harm ho sakte hain.
-2. **Lack of Understanding of A I Mechanics:** Model mechanics ko samajhna zaroori hai — "black box" models nahi, explainable A I pe emphasis.
-3. **Poor Model Monitoring:** A I models performance monitoring continuous hona chahiye. Model drift, demographic bias, aur unexpected behaviour detect karne ke liye monitoring.
-
-Practical implication yahan hai: agar aap banking sector mein A I deploy kar rahe hain, toh R B I circulars mandatory hain. Aapke paas human oversight policies honi chahiye, data governance framework hona chahiye, documentation honi chahiye, aur continuous monitoring hona chahiye. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo R B I ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
-
----
-
-## ALTERNATIVE 3: EXAMPLES
-
-> **Trigger:** "S E B I A I guidelines kya hain? Hum kaun se sectors ke liye compliance map kare?"
-> **Purpose:** S E B I A I guidelines ke requirements samjhao.
-> **Duration:** ~2 min
-
-S E B I A I guidelines investment advisors, brokers, aur market infrastructure providers ke liye mandatory operational guidelines hain, jo January 2025 mein issue kiye gaye the. Yeh guidelines securities markets mein A I use ke operational principles establish karti hain. Hum iske liye teen concrete examples de sakte hain:
-
-**Example 1 — Investment Advisor.** Ek investment advisor robo-advisory platform operate kar raha hai. S E B I A I guidelines ke under, advisor ensure karegi: client recommendations A I-generated hai, lekin unme human oversight hai. Suitability assessment framework hai — recommendations suitability check ke through pass hoti hain. Documentation hai — model logic, data sources, aur limitations. Clients ko inform kiya gaya hai ki recommendations A I-generated hai, aur unme human oversight hai.
-
-**Example 2 — Stock Broker.** Ek stock broker A I trading recommendations provide kar raha hai. S E B I A I guidelines ke under, broker ensure karegi: recommendations A I-generated hai, lekin unme human oversight hai. Suitability assessment framework hai — recommendations client risk profile ke against check hoti hain. Documentation hai — model logic, data sources, aur limitations. Clients ko inform kiya gaya hai ki recommendations A I-generated hai, aur unme human oversight hai.
-
-**Example 3 — Market Infrastructure Provider.** Ek stock exchange A I surveillance systems operate kar raha hai. S E B I A I guidelines ke under, exchange ensure karegi: A I surveillance systems accurate hain, monitored hain, aur documented hain. Human oversight hai — false positives ke review ke liye. Documentation hai — model logic, data sources, aur limitations.
-
-Pattern: S E B I A I guidelines chaar components ke through operate karti hai — client recommendations, suitability assessment, documentation, aur transparency. Har component specific activities ke through pura hota hai. Har activity specific evidence ke through document hota hai. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo S E B I ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
-
----
-
-## BRANCHING POINTS SUMMARY
-
-| # | Trigger Text | Location in Main Script | Alternative |
+| అంశం | యూరోపియన్ యూనియన్ ఏ ఐ చట్టం | భారతదేశం | యుఎస్ |
 |---|---|---|---|
-| 1 | "NSCIZ Policy kya hai? R B I A I circulars se kya difference hai?" | "NSCIZ Policy 2025 — The Integrated Framework" ke baad — "R B I A I Circulars — Banking Sector" se pehle | Alt 1: Analogy |
-| 2 | "R B I A I circulars kya hain? Banks kaun se A I systems use kar sakte hain?" | "R B I A I Circulars — Banking Sector" ke baad — "S E B I A I Guidelines — Securities Markets" se pehle | Alt 2: ELI5 |
-| 3 | "S E B I A I guidelines kya hain? Hum kaun se sectors ke liye compliance map kare?" | "S E B I A I Guidelines — Securities Markets" ke baad — "Other Sectoral Regulators — I R D A I, and Beyond" se pehle | Alt 3: Examples |
+| విధానం | సమగ్ర చట్టం | రంగాల నిబంధనలు | ఫ్రేమ్‌వర్క్ + రంగాల |
+| రిస్క్ వర్గీకరణ | నాలుగు శ్రేణులు | రంగ-నిర్దిష్ట | స్వచ్ఛంద ఫ్రేమ్‌వర్క్‌లు |
+| సరిహద్దులు దాటిన పరిధి | అవును | పరిమితం | లేదు |
+| మానవ పర్యవేక్షణ | అధిక-రిస్క్ కోసం తప్పనిసరి | రంగ-నిర్దిష్ట | నిస్ట్ సిఫార్సు |
+| డేటా రక్షణ | జి డి పి ఆర్ | డి పి డి పి చట్టం 2023 | రాష్ట్ర స్థాయి (సిసిపిఎ, మొదలైనవి) |
+| అమలు | గరిష్టంగా €35 మిలియన్లు / 7% జరిమానాలు | రంగాల నిర్దిష్ట జరిమానాలు | రంగాన్ని బట్టి మారుతుంది |
+
+భారతదేశ విధానం ఆచరణాత్మకమైనది — ఇది రంగాల నియంత్రణ ద్వారా ఏ ఐ నష్టాలను పరిష్కరిస్తూనే సమగ్ర చట్టం యొక్క సమ్మతి భారాన్ని నివారిస్తుంది. డి పి డి పి చట్టం డేటా రక్షణ పునాదిని అందిస్తుంది మరియు రంగాల నియంత్రకులు (ఆర్ బి ఐ, సెబి, ఐ ఆర్ డి ఎ ఐ) రంగ-నిర్దిష్ట ఏ ఐ పాలనను అందిస్తారు.
+
+[శాఖ: "భారతదేశం తన స్వంత ఏ ఐ చట్టాన్ని అభివృద్ధి చేస్తుందా? తదుపరి ఏమి వస్తుంది?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
+
+### క్యాప్‌స్టోన్ సహకారం — వి1 భారతదేశ ఏ ఐ గవర్నెన్స్ అమరిక
+
+ఈ సెషన్ మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి1 కళాఖండానికి మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం మీ భారతదేశ ఏ ఐ గవర్నెన్స్ అమరిక అంచనా అవసరం.
+
+నేటి పని: మీ భారతదేశ ఏ ఐ గవర్నెన్స్ అమరిక పటాన్ని సృష్టించండి. మీ విస్తరణ సందర్భానికి ఏ భారతీయ నిబంధనలు వర్తిస్తాయో గుర్తించండి. వర్తించే ప్రతి నియంత్రణ కోసం, మీ విస్తరణ ఎలా కట్టుబడి ఉందో పేర్కొనండి. అప్పుడు మీ భారతదేశ ఏ ఐ గవర్నెన్స్ అమరికలో మూడు అత్యధిక ప్రాధాన్యత కలిగిన అంతరాలను గుర్తించండి.
+
+### ముగింపు — సెషన్ 9 కి ముందు ఆలోచించవలసిన విషయాలు
+
+సెషన్ 9 అటానమస్ ఎంటర్‌ప్రైజ్‌ను బోధిస్తుంది — ఏ ఐ గవర్నెన్స్ పూర్తిగా స్వయంప్రతిపత్త వ్యాపార కార్యకలాపాలను ఎలా ప్రారంభిస్తుంది.
+
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
+
+1. భారతదేశ ఏ ఐ పాలన సమగ్రమైనది కాకుండా రంగ-నిర్దిష్టమైనది ఎందుకు?
+2. డి పి డి పి చట్టం వాటి డేటా పైప్‌లైన్‌ల ద్వారా ఏ ఐ వ్యవస్థలను ఎలా పాలిస్తుంది?
+3. యూరోపియన్ యూనియన్ సమగ్ర విధానంతో పోలిస్తే భారతదేశ రంగాల విధానం యొక్క ప్రయోజనాలు మరియు ప్రతికూలతలు ఏమిటి?
 
 ---
 
-## VERSION HISTORY
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-| Version | Date | Change | Author |
+> **ట్రిగ్గర్:** "భారతదేశ విధానం యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది మంచిది?"
+> **ఉద్దేశం:** రంగాల వర్సెస్ సమగ్ర నియంత్రణను పోల్చడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+భవన నిర్మాణ నిబంధనల లాగా ఆలోచించండి. యూరోపియన్ యూనియన్ ఏ ఐ చట్టం ఒకే జాతీయ భవన నిర్మాణ కోడ్ లాంటిది — పునాదుల నుండి పైకప్పు వరకు ఎలక్ట్రికల్ వైరింగ్ వరకు నిర్మాణంలోని ప్రతి అంశాన్ని కవర్ చేసే ఒక సమగ్ర పత్రం. దేశంలోని ప్రతి బిల్డర్ ఒకే కోడ్‌ను అనుసరిస్తారు.
+
+భారతదేశ విధానం నగరం-నిర్దిష్ట భవన నిర్మాణ కోడ్‌ల లాంటిది — ప్రతి నగరానికి స్థానిక పరిస్థితులకు అనుగుణంగా దాని స్వంత కోడ్ ఉంటుంది. వరదలు వచ్చే ప్రాంతాల కోడ్ భూకంప మండలాల కోడ్‌కు భిన్నంగా ఉంటుంది. ప్రతి కోడ్ దాని సందర్భానికి తగినది, కానీ మీరు బహుళ నగరాల్లో నిర్మిస్తుంటే, మీరు బహుళ కోడ్‌లను పాటించాలి.
+
+ఏది మంచిది? ఇది మీ దృక్పథంపై ఆధారపడి ఉంటుంది.
+
+మీరు ఒక నగరంలో బిల్డర్ అయితే, నగరం-నిర్దిష్ట కోడ్ మెరుగ్గా ఉంటుంది — ఇది మీ స్థానిక పరిస్థితులకు అనుగుణంగా ఉంటుంది మరియు అసంబద్ధమైన జాతీయ ప్రమాణాలకు లోబడి ఉండమని మిమ్మల్ని బలవంతం చేయదు.
+
+మీరు బహుళ నగరాల్లో పనిచేసే బిల్డర్ అయితే, జాతీయ కోడ్ ఉత్తమమైనది — ఇది స్థిరంగా ఉంటుంది, ఊహించదగినది మరియు మీరు ఒకే నియమాల సమితిని మాత్రమే పాటించాలి.
+
+మీరు రెగ్యులేటర్ అయితే, నగరం-నిర్దిష్ట కోడ్‌ను అమలు చేయడం కష్టం — మీరు బహుళ కోడ్‌లను పర్యవేక్షించాలి మరియు అసమానతలతో వ్యవహరించాలి. జాతీయ కోడ్ అమలు చేయడం సులభం — ఒకే ప్రమాణం, ఒకే అమలు విభాగం.
+
+ఏ ఐ పాలన కోసం, అదే ట్రేడ్-ఆఫ్ వర్తిస్తుంది. రంగ-నిర్దిష్ట నష్టాలకు భారతదేశ రంగాల విధానం ఉత్తమమైనది — సాధారణ ఏ ఐ రెగ్యులేటర్ కంటే ఆర్ బి ఐ ఆర్థిక ఏ ఐ నష్టాలను బాగా అర్థం చేసుకుంటుంది. యూరోపియన్ యూనియన్ సమగ్ర విధానం స్థిరత్వం మరియు ఊహాజనితానికి ఉత్తమమైనది — ఒక చట్టం, ఒక అమలు విభాగం, ఒక ప్రమాణం.
+
+టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: "ఏది మంచిది?" అని అడగవద్దు. "నా విస్తరణ సందర్భానికి ఏది వర్తిస్తుంది?" అని అడగండి. మీరు భారతీయ ఆర్థిక సేవలలో ఏ ఐ ని విస్తరిస్తుంటే, మీరు భారతీయ రంగాల నిబంధనలను పాటించాలి. మీరు ఐరోపా సమాఖ్యలో ఏ ఐ ని విస్తరిస్తుంటే, మీరు యూరోపియన్ యూనియన్ ఏ ఐ చట్టాన్ని పాటించాలి. మీరు ప్రపంచవ్యాప్తంగా విస్తరిస్తుంటే, మీరు రెండింటినీ పాటించాలి — మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్ అనేది బహుళ-అధికార పరిధి సమ్మతిని సాధ్యం చేసే కార్యాచరణ సాధనం.
+
+---
+
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
+
+> **ట్రిగ్గర్:** "ఫైనాన్స్‌లో లేని సంస్థల సంగతి ఏమిటి? వారికి ఏ నిబంధనలు వర్తిస్తాయి?"
+> **ఉద్దేశం:** భారతదేశంలోని ఆర్థికేతర రంగాల కోసం ఏ ఐ పాలనను వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+సరే, ఏ ఐ పాలనలో ఆర్ బి ఐ చురుకుగా ఉన్నందున ఫైనాన్స్ ఉదాహరణలు ప్రముఖంగా ఉన్నాయి, కానీ అదే సూత్రాలు ఇతర రంగాలకు వర్తిస్తాయి. భారతదేశంలోని ఆర్థికేతర సంస్థలకు వర్తించేది ఇక్కడ ఉంది:
+
+**వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ సంస్థకైనా:** డి పి డి పి చట్టం 2023 వర్తిస్తుంది. మీరు వ్యక్తిగత డేటాను ప్రాసెస్ చేయడానికి ఏ ఐ ని ఉపయోగిస్తుంటే — కస్టమర్ పేర్లు, ఈమెయిల్ చిరునామాలు, బ్రౌజింగ్ ప్రవర్తన, కొనుగోలు చరిత్ర — మీరు డి పి డి పి చట్టం కింద డేటా ఫిడూషియరీ. మీకు సమ్మతి, ప్రయోజన పరిమితి, డేటా కనిష్టీకరణ, భద్రతా రక్షణలు మరియు ఉల్లంఘన నోటిఫికేషన్ అవసరం.
+
+**ఏ ఐ ప్లాట్‌ఫారమ్‌లను ఉపయోగించే ఏ సంస్థకైనా:** మీటీ యొక్క సలహా వర్తిస్తుంది. మీరు ఉత్పాదక ఏ ఐ ప్లాట్‌ఫారమ్‌ను అమలు చేస్తుంటే — చాట్‌బాట్ లేదా కంటెంట్ జెనరేటర్ వంటివి — ఇది పక్షపాత లేదా వివక్షాపూరిత కంటెంట్‌ను ఉత్పత్తి చేయకుండా చూసుకోవాలి మరియు మీరు ఏ ఐ రూపొందించిన కంటెంట్ గురించి పారదర్శకంగా ఉండాలి.
+
+**నిర్దిష్ట రంగాలలోని సంస్థల కోసం:**
+- **ఆరోగ్య సంరక్షణ:** మెడికల్ కౌన్సిల్ ఆఫ్ ఇండియా మరియు డిజిటల్ ఇన్ఫర్మేషన్ సెక్యూరిటీ ఇన్ హెల్త్‌కేర్ యాక్ట్ (దిశా) ఆరోగ్య సంరక్షణలో ఏ ఐ ని పాలిస్తాయి.
+- **భీమా:** ఐ ఆర్ డి ఎ ఐ యొక్క ఇన్ఫర్మేషన్ అండ్ సైబర్ సెక్యూరిటీ మార్గదర్శకాలు భీమాలో ఏ ఐ ని పాలిస్తాయి.
+- **సెక్యూరిటీస్:** సెబి యొక్క నిబంధనలు సెక్యూరిటీస్ మార్కెట్లలో ఏ ఐ ని పాలిస్తాయి.
+- **టెలికాం:** టెలికమ్యూనికేషన్స్ చట్టం మరియు ట్రాయ్ నిబంధనలు టెలికాంలో ఏ ఐ ని పాలిస్తాయి.
+- **విద్య:** యుజిసి మరియు విద్యా మంత్రిత్వ శాఖ విద్యలో ఏ ఐ కి మార్గదర్శకాలను కలిగి ఉన్నాయి.
+
+నమూనా: ప్రతి రంగానికి దాని స్వంత నియంత్రకుడు ఉంటాడు మరియు ప్రతి నియంత్రకుడు ఏ ఐ ని పరిష్కరించడం ప్రారంభిస్తున్నాడు. టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: మీ విస్తరణ సందర్భానికి ఏ నియంత్రకులు వర్తిస్తారో గుర్తించండి మరియు ప్రతి ఒక్కరి అవసరాలకు అనుగుణంగా ఉండండి.
+
+క్వింటుపుల్ ఫ్రేమ్‌వర్క్ అనేది ఏకీకృత సాధనం — ఇది అన్ని రంగాలలో నియంత్రణ అవసరాలను తీర్చే కార్యాచరణ నిర్మాణాన్ని అందిస్తుంది. మీరు ఫైనాన్స్, హెల్త్‌కేర్, ఇన్సూరెన్స్ లేదా విద్యలో ఉన్నా, గవర్నెన్స్ సైకిల్, పీరియాడిక్ టేబుల్ మరియు ప్రోటోకాల్ స్టాక్ మీకు రంగాల నిబంధనలను పాటించే యంత్రాంగాలను అందిస్తాయి.
+
+---
+
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
+
+> **ట్రిగ్గర్:** "భారతదేశం తన స్వంత ఏ ఐ చట్టాన్ని అభివృద్ధి చేస్తుందా? తదుపరి ఏమి వస్తుంది?"
+> **ఉద్దేశం:** భారతదేశ ఏ ఐ పాలన పథాన్ని వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+భారతదేశం మరింత అధికారిక ఏ ఐ గవర్నెన్స్ ఫ్రేమ్‌వర్క్ వైపు పయనిస్తోంది, కానీ యూరోపియన్ యూనియన్ ఏ ఐ చట్ట శైలిలో కాదు. తదుపరి ఏమి వస్తుందో ఇక్కడ ఉంది:
+
+**1. ఇండియా ఏ ఐ మిషన్ (IndiaAI Mission):** భారత ప్రభుత్వం ₹10,397 కోట్ల బడ్జెట్‌తో ఇండియా ఏ ఐ మిషన్‌ను ప్రారంభించింది. ఈ మిషన్ ఏ ఐ మౌలిక సదుపాయాలను నిర్మించడం, ఏ ఐ పరిశోధనను ప్రోత్సహించడం మరియు ఆరోగ్య సంరక్షణ, వ్యవసాయం మరియు విద్య వంటి రంగాల కోసం ఏ ఐ అప్లికేషన్లను అభివృద్ధి చేయడం లక్ష్యంగా పెట్టుకుంది. ఈ మిషన్‌లో బాధ్యతాయుతమైన ఏ ఐ పై దృష్టి ఉంది — ఏ ఐ వ్యవస్థలు న్యాయమైనవి, పారదర్శకమైనవి మరియు జవాబుదారీగా ఉండేలా చూడటం.
+
+**2. ఏ ఐ సేఫ్టీ ఇన్‌స్టిట్యూట్:** యుకె యొక్క ఏ ఐ సేఫ్టీ ఇన్‌స్టిట్యూట్ మరియు యుఎస్ యొక్క ఏ ఐ సేఫ్టీ ఇన్‌స్టిట్యూట్ మాదిరిగానే భారతదేశం ఏ ఐ సేఫ్టీ ఇన్‌స్టిట్యూట్‌ను ఏర్పాటు చేస్తోంది. ఈ సంస్థ ఏ ఐ భద్రతా ప్రమాణాలను అభివృద్ధి చేస్తుంది, ఏ ఐ సిస్టమ్ మూల్యాంకనాలను నిర్వహిస్తుంది మరియు బాధ్యతాయుతమైన ఏ ఐ విస్తరణపై మార్గదర్శకత్వాన్ని అందిస్తుంది.
+
+**3. రంగాల ఏ ఐ మార్గదర్శకాలు:** వ్యక్తిగత నియంత్రకులు ఏ ఐ-నిర్దిష్ట మార్గదర్శకాలను అభివృద్ధి చేస్తున్నారు:
+- బ్యాంకులు మరియు ఆర్థిక సంస్థల కోసం ఆర్ బి ఐ వివరణాత్మక ఏ ఐ గవర్నెన్స్ మార్గదర్శకాలను జారీ చేస్తుందని భావిస్తున్నారు.
+- ఐ ఆర్ డి ఎ ఐ ఇప్పటికే ఏ ఐ వ్యవస్థలను పరిష్కరించే ఇన్ఫర్మేషన్ అండ్ సైబర్ సెక్యూరిటీ మార్గదర్శకాలను జారీ చేసింది.
+- సెబి సెక్యూరిటీస్ మార్కెట్ భాగస్వాముల కోసం ఏ ఐ గవర్నెన్స్ మార్గదర్శకాలను అభివృద్ధి చేస్తోంది.
+- మీటీ తన మార్చి 2024 సలహా ఆధారంగా మరింత వివరణాత్మక ఏ ఐ గవర్నెన్స్ ఫ్రేమ్‌వర్క్‌ను జారీ చేస్తుందని భావిస్తున్నారు.
+
+**4. డి పి డి పి చట్టం అమలు:** డి పి డి పి చట్టం యొక్క నియమాలు ఖరారు చేయబడుతున్నాయి. నియమాలు జారీ చేయబడినప్పుడు, అవి వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ఏ ఐ సిస్టమ్‌లతో సహా డేటా ఫిడూషియరీల కోసం నిర్దిష్ట బాధ్యతలను సృష్టిస్తాయి.
+
+**5. ఒకే ఏ ఐ చట్టం లేదు:** యూరోపియన్ యూనియన్ ఏ ఐ చట్టం వంటి ఒకే సమగ్ర ఏ ఐ చట్టాన్ని భారతదేశం రూపొందించే అవకాశం లేదు. బదులుగా, భారతదేశం తన రంగాల విధానాన్ని కొనసాగిస్తుంది — ప్రతి నియంత్రకుడు దాని రంగానికి తగిన ఏ ఐ పాలనా మార్గదర్శకాలను అభివృద్ధి చేస్తాడు మరియు డి పి డి పి చట్టం డేటా రక్షణ పునాదిని అందిస్తుంది.
+
+టైర్ 2 గ్రాడ్యుయేట్ కోసం ఆచరణాత్మక ప్రభావం: మీ రంగంలో నియంత్రణ పరిణామాలను పర్యవేక్షించండి. భారతదేశ ఏ ఐ గవర్నెన్స్ ముఖచిత్రం వేగంగా అభివృద్ధి చెందుతోంది. కొత్త నిబంధనలు జారీ చేయబడినప్పుడు మీరు ఈ రోజు నేర్చుకునే ఫ్రేమ్‌వర్క్‌లను నవీకరించాల్సి ఉంటుంది. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ యొక్క మాడ్యులర్ డిజైన్ — పీరియాడిక్ టేబుల్, గవర్నెన్స్ సైకిల్, ప్రోటోకాల్ స్టాక్ — మొత్తం సిస్టమ్‌ను పునర్నిర్మించకుండా పాలనా యంత్రాంగాలను నవీకరించడానికి మిమ్మల్ని అనుమతిస్తుంది.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Tamil translation | Arena Agent |
+| 1 | "భారతదేశ విధానం యూరోపియన్ యూనియన్ ఏ ఐ చట్టంతో ఎలా పోలుస్తుంది? ఏది మంచిది?" | "భారతదేశ విధానం — రంగ-నిర్దిష్టమైనది" తర్వాత — "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "ఫైనాన్స్‌లో లేని సంస్థల సంగతి ఏమిటి? వారికి ఏ నిబంధనలు వర్తిస్తాయి?" | "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" తర్వాత — "భారతదేశపు ఏ ఐ పాలన — గ్లోబల్ పోలిక" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "భారతదేశం తన స్వంత ఏ ఐ చట్టాన్ని అభివృద్ధి చేస్తుందా? తదుపరి ఏమి వస్తుంది?" | "భారతదేశపు ఏ ఐ పాలన — గ్లోబల్ పోలిక" తర్వాత — "క్యాప్‌స్టోన్ సహకారం" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
+
+---
+
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
+
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
+|---|---|---|---|
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |
