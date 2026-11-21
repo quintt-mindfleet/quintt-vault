@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S11 — DPDPA 2023 — Tutor Script (Telugu)
+title: WS-T2-S11 — DPDPA 2023 — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S11
 tier: 2
 sequence: 11
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 11)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,244 +16,243 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S11: డి పి డి పి చట్టం 2023 (D P D P Act 2023)
 
-# Tutor Script — WS-T2-S11: D P D P Act 2023 (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 11-க்கான உரையாடல் வடிவ voice tutor script — Digital Personal Data Protection Act 2023 (D P D P Act), India-இன் data protection law aur A I systems-ல் அதன் implications-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 11 బోధించే వాయిస్ ట్యూటర్ — డిజిటల్ పర్సనల్ డేటా ప్రొటెక్షన్ యాక్ట్ 2023, భారతదేశపు డేటా రక్షణ చట్టం మరియు ఏ ఐ వ్యవస్థలకు దాని చిక్కులు.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — India's Data Protection Law
+### ప్రారంభం — భారతదేశపు డేటా రక్షణ చట్టం
 
-Session 10 eight pillars of data governance பற்றி சொன்னது. இப்போது மிக முக்கியமான compliance pillar-ல் ஆழமாகச் செல்கிறோம்: the Digital Personal Data Protection Act 2023 — the D P D P Act. இது India-இன் data protection law, aur A I systems personal data எவ்வாறு process చేస్తాయి నాபதை கட்டுப்படுத்துகிறது.
+సెషన్ 10 డేటా గవర్నెన్స్ యొక్క ఎనిమిది స్తంభాలను బోధించింది. ఇప్పుడు మీరు అత్యంత ముఖ్యమైన సమ్మతి స్తంభాలలో ఒకదానిపై లోతుగా వెళతారు: డిజిటల్ పర్సనల్ డేటా ప్రొటెక్షన్ యాక్ట్ 2023 — డి పి డి పి చట్టం. ఇది భారతదేశపు డేటా రక్షణ చట్టం, మరియు ఏ ఐ వ్యవస్థలు వ్యక్తిగత డేటాను ఎలా ప్రాసెస్ చేస్తాయో ఇది పాలిస్తుంది.
 
-D P D P Act 11 August 2023-ல் enacted செய்யப்பட்டது. இது personal data — ஒரு individual-ను அடையாளம் காட்டும் data — భద్రతக்கான ஒரு framework அமைக்கிறது. இது ஒரு A I law కాదు, ஆனால் அது A I systems-ను அவற்றின் data pipelines மூலம் கட்டுப்படுத்துகிறது. ஒவ்வொரு A I system-ம் personal data process చేయడానికిும் — అదిதான் பெரும்பாலான A I systems — D P D P Act-ను பின்பற்ற வேண்டும்.
+డి పి డి పి చట్టం 2023 ఆగస్టు 11న రూపొందించబడింది. ఇది వ్యక్తిగత డేటా రక్షణ కోసం ఒక ఫ్రేమ్‌వర్క్‌ను ఏర్పాటు చేస్తుంది — ఒక వ్యక్తిని గుర్తించే డేటా. ఇది ఏ ఐ చట్టం కాదు, కానీ ఇది వాటి డేటా పైప్‌లైన్‌ల ద్వారా ఏ ఐ వ్యవస్థలను పాలిస్తుంది. వ్యక్తిగత డేటాను ప్రాసెస్ చేసే ప్రతి ఏ ఐ సిస్టమ్ — మరియు చాలా వరకు ఏ ఐ వ్యవస్థలు — డి పి డి పి చట్టానికి లోబడి ఉండాలి.
 
-### The D P D P Act's Core Principles
+### డి పి డి పి చట్టం యొక్క ప్రధాన సూత్రాలు
 
-D P D P Act ஏழு core principles அமைக்கிறது:
+డి పి డి పి చట్టం ఏడు ప్రధాన సూత్రాలను ఏర్పాటు చేస్తుంది:
 
-**1. Consent (சம்மதம்):** Personal data ஒரு individual-இன் (the "Data Principal") consent-உடன் மட்டுமே process చేయడానికి முடியும். Consent free, specific, informed, unconditional, and unambiguous ஆக இருக்க வேண்டும்.
+**1. సమ్మతి (Consent):** వ్యక్తిగత డేటాను వ్యక్తి (డేటా ప్రిన్సిపల్) యొక్క సమ్మతితో మాత్రమే ప్రాసెస్ చేయవచ్చు. సమ్మతి ఉచితంగా, నిర్దిష్టంగా, తెలియజేయబడి, షరతులు లేకుండా మరియు స్పష్టంగా ఉండాలి.
 
-**2. Purpose Limitation (நோக்க வரையறை):** Data அது collected செய்யப்பட்ட நோக்கத்திற்காக மட்டுமே process చేయడానికి முடியும். Credit scoring-க்கு data collected செய்தால், marketing-க்கு பயன்படுத்த முடியாது.
+**2. ప్రయోజన పరిమితి (Purpose Limitation):** డేటాను సేకరించిన ప్రయోజనం కోసం మాత్రమే ప్రాసెస్ చేయవచ్చు. మీరు క్రెడిట్ స్కోరింగ్ కోసం డేటాను సేకరిస్తే, మీరు దానిని మార్కెటింగ్ కోసం ఉపయోగించలేరు.
 
-**3. Data Minimisation (தரவு குறைப்பு):** குறிப்பிட்ட நோக்கத்திற்கு தேவையான data-வை மட்டுமே collected చేయడానికి முடியும். Credit scoring income aur credit history தேவைப்பட்டால், individual-இன் medical records collected చేయడానికి முடியாது.
+**3. డేటా కనిష్టీకరణ (Data Minimisation):** పేర్కొన్న ప్రయోజనం కోసం అవసరమైన డేటాను మాత్రమే సేకరించవచ్చు. క్రెడిట్ స్కోరింగ్‌కు ఆదాయం మరియు క్రెడిట్ చరిత్ర అవసరమైతే, మీరు వ్యక్తి యొక్క వైద్య రికార్డులను సేకరించలేరు.
 
-**4. Data Accuracy (தரவு துல்லியம்):** Data accurate aur complete ஆக இருக்க வேண்டும். Inaccurate data incorrect A I decisions-க்கு வழிவகுக்கும்.
+**4. డేటా ఖచ్చితత్వం (Data Accuracy):** డేటా ఖచ్చితమైనదిగా మరియు సంపూర్ణంగా ఉండాలి. సరికాని డేటా తప్పుడు ఏ ఐ నిర్ణయాలకు దారితీస్తుంది.
 
-**5. Data Retention Limitation (தரவு வைத்திருக்கும் கால வரையறை):** Data குறிப்பிட்ட நோக்கத்திற்கு தேவையான காலத்திற்கு மட்டுமே retained చేయడానికి முடியும். దానికిப் பிறகு, அது deleted or anonymised செய்யப்பட வேண்டும்.
+**5. డేటా నిలుపుదల పరిమితి (Data Retention Limitation):** పేర్కొన్న ప్రయోజనం కోసం అవసరమైనంత కాలం మాత్రమే డేటాను ఉంచవచ్చు. ఆ తర్వాత, దానిని తొలగించాలి లేదా అనామకంగా మార్చాలి.
 
-**6. Security Safeguards (பாதுகாப்பு நடவடிக்கைகள்):** Data appropriate security measures பயன்படுத்தி பாதுகாக்கப்பட வேண்டும். Breaches notified செய்யப்பட வேண்டும்.
+**6. భద్రతా రక్షణలు (Security Safeguards):** తగిన భద్రతా చర్యలను ఉపయోగించి డేటాను రక్షించాలి. ఉల్లంఘనలను తప్పనిసరిగా తెలియజేయాలి.
 
-**7. Accountability (பொறுப்பு):** Personal data process చేయడానికిும் entity (the "Data Fiduciary") compliance-க்கு பொறுப்பானவை. Data Fiduciary சில cases-ல் Data Protection Officer designate చేయడానికి வேண்டும்.
+**7. జవాబుదారీతనం (Accountability):** వ్యక్తిగత డేటాను ప్రాసెస్ చేసే సంస్థ (డేటా ఫిడూషియరీ) సమ్మతికి జవాబుదారీగా ఉంటుంది. నిర్దిష్ట సందర్భాలలో డేటా ఫిడూషియరీ డేటా ప్రొటెక్షన్ ఆఫీసర్‌ను నియమించాలి.
 
-### The D P D P Act and A I Systems
+### డి పి డి పి చట్టం మరియు ఏ ఐ వ్యవస్థలు
 
-D P D P Act directly A I-ను regulate చేయడానికిாது. அது data processing-ను regulate செய்கிறது. ஆனால் A I systems data-intensive — அவை personal data-ను input-గా எடுத்துக்கொள்கின்றன, personal data-ను output-గా సృష్టించడానికిுகின்றன, aur training pipelines-ல் personal data maintained చేస్తాయి. D P D P Act ஒவ்வொரு stage-ஐயும் கட்டுப்படுத்துகிறது:
+డి పి డి పి చట్టం నేరుగా ఏ ఐ ని నియంత్రించదు. ఇది డేటా ప్రాసెసింగ్‌ను నియంత్రిస్తుంది. కానీ ఏ ఐ వ్యవస్థలు డేటా-ఇంటెన్సివ్ — అవి వ్యక్తిగత డేటాను ఇన్‌పుట్‌గా వినియోగిస్తాయి, వ్యక్తిగత డేటాను అవుట్‌పుట్‌గా ఉత్పత్తి చేస్తాయి మరియు వాటి శిక్షణ పైప్‌లైన్‌లలో వ్యక్తిగత డేటాను నిర్వహిస్తాయి. డి పి డి పి చట్టం ప్రతి దశను పాలిస్తుంది:
 
-**Training Data:** A I models-ను train చేయడానికి பயன்படுத்தப்படும் personal data consent-உடன் process செய்யப்பட வேண்டும். Training data-ல் consent இல்லாத personal data இருந்தால் — customer names, email addresses, purchase history — A I system-இன் training D P D P Act-ను violate செய்கிறது.
+**శిక్షణ డేటా (Training Data):** ఏ ఐ మోడళ్లకు శిక్షణ ఇవ్వడానికి ఉపయోగించే వ్యక్తిగత డేటా తప్పనిసరిగా సమ్మతితో ప్రాసెస్ చేయబడాలి. శిక్షణ డేటాలో సమ్మతి లేని వ్యక్తిగత డేటా ఉంటే — కస్టమర్ పేర్లు, ఈమెయిల్ చిరునామాలు, కొనుగోలు చరిత్ర — ఏ ఐ సిస్టమ్ యొక్క శిక్షణ డి పి డి పి చట్టాన్ని ఉల్లంఘిస్తుంది.
 
-**Input Data:** A I system receive చేయడానికిும் personal data consent aur purpose limitation-உடன் process செய்யப்பட வேண்டும். Income aur credit history data receive చేయడానికిும் A I credit scoring system ఆ specific purpose-க்கு consent obtained செய்திருக்க வேண்டும்.
+**ఇన్‌పుట్ డేటా (Input Data):** ఏ ఐ సిస్టమ్ ఇన్‌పుట్‌గా స్వీకరించే వ్యక్తిగత డేటా తప్పనిసరిగా సమ్మతి మరియు ప్రయోజన పరిమితితో ప్రాసెస్ చేయబడాలి. ఆదాయం మరియు క్రెడిట్ చరిత్ర డేటాను స్వీకరించే ఏ ఐ క్రెడిట్ స్కోరింగ్ సిస్టమ్ ఆ నిర్దిష్ట ప్రయోజనం కోసం సమ్మతిని పొంది ఉండాలి.
 
-**Output Data:** A I system-இன் output-ல் personal data இருக்கலாம். A I system personal data உள்ள personalised recommendations generate செய்தால், output processing D P D P Act-ను பின்பற்ற வேண்டும்.
+**అవుట్‌పుట్ డేటా (Output Data):** ఏ ఐ సిస్టమ్ యొక్క అవుట్‌పుట్ వ్యక్తిగత డేటాను కలిగి ఉండవచ్చు. ఏ ఐ సిస్టమ్ వ్యక్తిగత డేటాను కలిగి ఉన్న వ్యక్తిగతీకరించిన సిఫార్సులను ఉత్పత్తి చేస్తే, అవుట్‌పుట్ ప్రాసెసింగ్ తప్పనిసరిగా డి పి డి పి చట్టానికి అనుగుణంగా ఉండాలి.
 
-**Model Memory:** Personal data-இன் "memory" maintained చేయడానికిும் A I systems — conversation history, preference data, behavioural patterns — D P D P Act-இன் retention limitation-ను பின்பற்ற வேண்டும். System personal data தேவைக்கு அதிகமாக retained செய்தால், அது Act-ను violate செய்கிறது.
+**మోడల్ జ్ఞాపకశక్తి (Model Memory):** సంభాషణ చరిత్ర, ప్రాధాన్యత డేటా, ప్రవర్తనా నమూనాలు వంటి వ్యక్తిగత డేటా యొక్క "జ్ఞాపకశక్తి" ని నిర్వహించే ఏ ఐ వ్యవస్థలు తప్పనిసరిగా డి పి డి పి చట్టం యొక్క నిలుపుదల పరిమితికి లోబడి ఉండాలి. సిస్టమ్ వ్యక్తిగత డేటాను అవసరమైన దానికంటే ఎక్కువ కాలం ఉంచితే, అది చట్టాన్ని ఉల్లంఘిస్తుంది.
 
-### The D P D P Act's Extraterritorial Reach
+### డి పి డి పి చట్టం యొక్క సరిహద్దులు దాటిన పరిధి (Extraterritorial Reach)
 
-E U A I Act-ஐப் போல, D P D P Act extraterritorial provisions ఉన్నాయి. இது பின்வருவனவற்றிற்கு பொருந்தும்:
-1. India-ல் personal data-ను process செய்வது
-2. India-க்கு வெளியே personal data-ను process செய்வது, ஆனால் Indian data principals-க்கு offered செய்யப்பட்டால்
+యూరోపియన్ యూనియన్ ఏ ఐ చట్టం వలె, డి పి డి పి చట్టం ఎక్స్‌ట్రాటెరిటోరియల్ నిబంధనలను కలిగి ఉంది. ఇది వర్తిస్తుంది:
+1. భారతదేశంలో వ్యక్తిగత డేటా ప్రాసెసింగ్
+2. భారతదేశం వెలుపల వ్యక్తిగత డేటాను ప్రాసెస్ చేయడం, అది భారతీయ డేటా ప్రిన్సిపల్స్‌కు అందించబడితే
 
-இதன் பொருள் — Singapore or US-ல் உருவாக்கப்பட்ட A I system — Indian customers-இன் personal data process செய்தால் — D P D P Act-ను பின்பற்ற வேண்டும். Act data-ஐப் பின்தொடர்கிறது, organisation-ను కాదు.
+దీని అర్థం భారతదేశం వెలుపల అభివృద్ధి చేయబడిన ఏ ఐ సిస్టమ్ — సింగపూర్ లేదా యుఎస్‌లో అనుకుందాం — భారతీయ వినియోగదారుల వ్యక్తిగత డేటాను ప్రాసెస్ చేస్తే అది తప్పనిసరిగా డి పి డి పి చట్టానికి లోబడి ఉండాలి. చట్టం డేటాను అనుసరిస్తుంది, సంస్థను కాదు.
 
-[BRANCH: "How does the D P D P Act compare to GDPR? Are they the same?"]
-→ Alternative 1: Analogy
+[శాఖ: "డి పి డి పి చట్టం జి డి పి ఆర్ తో ఎలా పోలుస్తుంది? అవి రెండూ ఒకటేనా?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### Enterprise Case Study — NBFC A I Compliance
+### ఎంటర్‌ప్రైజ్ కేస్ స్టడీ — ఎన్‌బిఎఫ్‌సి ఏ ఐ సమ్మతి
 
-A 480 கோடி ரூபாய் Indian NBFC A I credit scoring system deploy செய்தது. NBFC ஒவ்வொரு stage-லும் D P D P Act-ను பின்பற்ற வேண்டியிருந்தது:
+ఒక ₹480 కోట్ల భారతీయ ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేసింది. ఎన్‌బిఎఫ్‌సి ప్రతి దశలోనూ డి పి డి పి చట్టాన్ని పాటించాల్సి వచ్చింది:
 
-**Consent:** Borrowers-இன் personal data (income, credit history, employment details) process செய்வதற்கு சம்மதம் அளித்தனர் — credit scoring-க்கான specific purpose-க்கு. Consent clear, informed consent form மூலம் obtained செய்யப்பட்டது — terms and conditions-ல் புதைக்கப்படவில்லை.
+**సమ్మతి:** రుణగ్రహీతలు క్రెడిట్ స్కోరింగ్ యొక్క నిర్దిష్ట ప్రయోజనం కోసం వారి వ్యక్తిగత డేటాను (ఆదాయం, క్రెడిట్ చరిత్ర, ఉపాధి వివరాలు) ప్రాసెస్ చేయడానికి సమ్మతించారు. స్పష్టమైన, సమాచారంతో కూడిన సమ్మతి ఫారమ్ ద్వారా సమ్మతి పొందబడింది — నిబంధనలు మరియు షరతులలో దాచబడలేదు.
 
-**Purpose Limitation:** NBFC borrower data credit scoring-க்கு மட்டுமே பயன்படுத்தியது. Marketing, cross-selling, or other purposes-க்கு data பயன்படுத்தவில்லை. NBFC credit scoring aur marketing-க்கு separate data pipelines maintained செய்தது — data purposes-க்கு இடையே பகிரப்படவில்லை.
+**ప్రయోజన పరిమితి:** ఎన్‌బిఎఫ్‌సి రుణగ్రహీత డేటాను క్రెడిట్ స్కోరింగ్ కోసం మాత్రమే ఉపయోగించింది. ఇది మార్కెటింగ్, క్రాస్-సెల్లింగ్ లేదా ఇతర ప్రయోజనాల కోసం డేటాను ఉపయోగించలేదు. ఎన్‌బిఎఫ్‌సి క్రెడిట్ స్కోరింగ్ మరియు మార్కెటింగ్ కోసం ప్రత్యేక డేటా పైప్‌లైన్‌లను నిర్వహించింది — ప్రయోజనాల అంతటా డేటా భాగస్వామ్యం చేయబడలేదు.
 
-**Data Minimisation:** NBFC credit scoring-க்கு தேவையான data-வை மட்டுமே collected செய்தது. Medical records, political opinions, or other data not relevant to credit assessment collected செய்யவில்லை.
+**డేటా కనిష్టీకరణ:** ఎన్‌బిఎఫ్‌సి క్రెడిట్ స్కోరింగ్‌కు అవసరమైన డేటాను మాత్రమే సేకరించింది. ఇది వైద్య రికార్డులు, రాజకీయ అభిప్రాయాలు లేదా క్రెడిట్ అంచనాకు సంబంధం లేని ఇతర డేటాను సేకరించలేదు.
 
-**Data Accuracy:** NBFC borrower data-இன் accuracy validate செய்தது credit scoring-க்கு பயன்படுத்தும் முன். Credit bureau report-ல் incorrect information இருந்தால், NBFC borrower correct செய்வதற்கான mechanism provide செய்தது.
+**డేటా ఖచ్చితత్వం:** క్రెడిట్ స్కోరింగ్ కోసం ఉపయోగించే ముందు ఎన్‌బిఎఫ్‌సి రుణగ్రహీత డేటా యొక్క ఖచ్చితత్వాన్ని ధృవీకరించింది. క్రెడిట్ బ్యూరో నివేదిక తప్పుడు సమాచారాన్ని చూపిస్తే, రుణగ్రహీత దానిని సరిదిద్దడానికి ఎన్‌బిఎఫ్‌సి ఒక యంత్రాంగాన్ని అందించింది.
 
-**Retention Limitation:** Borrower data seven years retained செய்யப்பட்டது (R B I guidelines-க்கு உட்பட்ட regulatory requirement), பின்னர் securely destroyed செய்யப்பட்டது. Training data versioned செய்யப்பட்டது — ஒவ்வொரு model version specific data snapshot பயன்படுத்தியது, aur outdated data destroyed செய்யப்பட்டது.
+**నిలుపుదల పరిమితి:** రుణగ్రహీత డేటా ఏడు సంవత్సరాలు (ఆర్ బి ఐ మార్గదర్శకాల ప్రకారం నియంత్రణ అవసరం) అలాగే ఉంచబడింది, ఆపై సురక్షితంగా నాశనం చేయబడింది. శిక్షణ డేటా వెర్షన్ చేయబడింది — ప్రతి మోడల్ వెర్షన్ నిర్దిష్ట డేటా స్నాప్‌షాట్‌ను ఉపయోగించింది మరియు పాత డేటా నాశనం చేయబడింది.
 
-**Security Safeguards:** Borrower data at rest aur in transit encrypted செய்யப்பட்டது. Access controls implemented செய்யப்பட்டன. Breaches Data Protection Board-க்கு 72 hours-కిள் notified செய்யப்பட்டன.
+**భద్రతా రక్షణలు:** రుణగ్రహీత డేటా విశ్రాంతి సమయంలో మరియు రవాణాలో ఎన్‌క్రిప్ట్ చేయబడింది. యాక్సెస్ నియంత్రణలు అమలు చేయబడ్డాయి. ఉల్లంఘనలు 72 గంటల్లోగా డేటా ప్రొటెక్షన్ బోర్డుకు తెలియజేయబడ్డాయి.
 
-**Accountability:** NBFC Data Protection Officer designate செய்தது. DPO அனைத்து data processing activities-லும் D P D P Act compliance ensure செய்வதற்கு பொறுப்பானவர்.
+**జవాబుదారీతనం:** ఎన్‌బిఎఫ్‌సి డేటా ప్రొటెక్షన్ ఆఫీసర్‌ను నియమించింది. అన్ని డేటా ప్రాసెసింగ్ కార్యకలాపాలలో డి పి డి పి చట్ట సమ్మతిని నిర్ధారించడానికి డిపిఓ బాధ్యత వహించారు.
 
-Result: NBFC day one-ல் இருந்து D P D P Act compliant ஆக இருந்தது. Data Protection Board-இன் முதல் audit நடத்தியபோது, NBFC complete compliance நிரூபிக்க முடிந்தது — consent management, purpose limitation, data minimisation, accuracy, retention, security, and accountability.
+ఫలితం: ఎన్‌బిఎఫ్‌సి మొదటి రోజు నుండే డి పి డి పి చట్టానికి అనుగుణంగా ఉంది. డేటా ప్రొటెక్షన్ బోర్డు తన మొదటి ఆడిట్‌ను నిర్వహించినప్పుడు, ఎన్‌బిఎఫ్‌సి పూర్తి సమ్మతిని ప్రదర్శించగలిగింది — సమ్మతి నిర్వహణ, ప్రయోజన పరిమితి, డేటా కనిష్టీకరణ, ఖచ్చితత్వం, నిలుపుదల, భద్రత మరియు జవాబుదారీతనం.
 
-[BRANCH: "What happens if an organisation doesn't comply with the D P D P Act?"]
-→ Alternative 2: ELI5
+[శాఖ: "ఒక సంస్థ డి పి డి పి చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-### D P D P Act and the Quintuple Framework
+### డి పి డి పి చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్
 
-D P D P Act-இன் requirements Quintuple framework-உடன் cleanly map ஆகின்றன:
+డి పి డి పి చట్టం యొక్క అవసరాలు క్వింటుపుల్ ఫ్రేమ్‌వర్క్‌కు స్పష్టంగా మ్యాప్ అవుతాయి:
 
-**D P D P Act Principles → Quintuple Implementation**
-- Consent → Protocol Stack input validation + Data Governance Pillar 3 (Privacy)
-- Purpose Limitation → Governance Cycle Stage 1 (Draft) purpose specification + Data Governance Pillar 7 (Framework)
-- Data Minimisation → Data Governance Pillar 4 (Lifecycle) + Data Governance Pillar 3 (Privacy)
-- Data Accuracy → Data Governance Pillar 1 (Quality) + Periodic Table M-3 (Data Drift)
-- Retention Limitation → Data Governance Pillar 4 (Lifecycle) + Governance Cycle Stage 5 (Learn)
-- Security Safeguards → Data Governance Pillar 2 (Security) + Periodic Table G-5 (Unauthorised Access)
-- Accountability → Data Governance Pillar 5 (Ownership) + Governance Cycle Stage 4 (Audit)
+**డి పి డి పి చట్టం సూత్రాలు → క్వింటుపుల్ అమలు**
+- సమ్మతి → ప్రోటోకాల్ స్టాక్ ఇన్‌పుట్ ధృవీకరణ + డేటా గవర్నెన్స్ స్తంభం 3 (గోప్యత)
+- ప్రయోజన పరిమితి → గవర్నెన్స్ సైకిల్ దశ 1 (డ్రాఫ్ట్) ప్రయోజన వివరణ + డేటా గవర్నెన్స్ స్తంభం 7 (ఫ్రేమ్‌వర్క్)
+- డేటా కనిష్టీకరణ → డేటా గవర్నెన్స్ స్తంభం 4 (జీవిత చక్రం) + డేటా గవర్నెన్స్ స్తంభం 3 (గోప్యత)
+- డేటా ఖచ్చితత్వం → డేటా గవర్నెన్స్ స్తంభం 1 (నాణ్యత) + పీరియాడిక్ టేబుల్ ఎమ్-3 (డేటా డ్రిఫ్ట్)
+- నిలుపుదల పరిమితి → డేటా గవర్నెన్స్ స్తంభం 4 (జీవిత చక్రం) + గవర్నెన్స్ సైకిల్ దశ 5 (నేర్చుకోవడం)
+- భద్రతా రక్షణలు → డేటా గవర్నెన్స్ స్తంభం 2 (భద్రత) + పీరియాడిక్ టేబుల్ జి-5 (అనధికారిక ప్రాప్యత)
+- జవాబుదారీతనం → డేటా గవర్నెన్స్ స్తంభం 5 (యాజమాన్యం) + గవర్నెన్స్ సైకిల్ దశ 4 (ఆడిట్)
 
-[BRANCH: "Can you give a concrete example of how consent works in an A I system?"]
-→ Alternative 3: Examples
+[శాఖ: "ఏ ఐ వ్యవస్థలో సమ్మతి ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"]
+→ ప్రత్యామ్నాయం 3: ఉదాహరణలు
 
-### The D P D P Act's Implementation — Rules and Regulations
+### డి పి డి పి చట్టం అమలు — నియమాలు మరియు నిబంధనలు
 
-D P D P Act-இன் rules government finalise செய்யப்படுகின்றன. Rules issued செய்யப்பட்டால், அவை specific obligations సృష్టించడానికిும்:
+డి పి డి పి చట్టం యొక్క నియమాలను ప్రభుత్వం ఖరారు చేస్తోంది. నియమాలు జారీ చేయబడినప్పుడు, అవి నిర్దిష్ట బాధ్యతలను సృష్టిస్తాయి:
 
-- **Consent Management:** Consent obtained, recorded, aur managed செய்யப்பட வேண்டிய விதிகள்.
-- **Data Principal Rights:** Individual rights — access, correction, deletion, grievance redressal — விதிகள்.
-- **Data Fiduciary Obligations:** Data Fiduciary responsibilities — DPO designation, breach notification, audit — விதிகள்.
-- **Significant Data Fiduciary:** Large volumes of personal data process చేయడానికిும் entities-க்கு additional obligations — independent audit, data localisation.
-- **Data Protection Board:** Data Protection Board-இன் establishment aur powers.
+- **సమ్మతి నిర్వహణ:** సమ్మతిని ఎలా పొందాలో, రికార్డ్ చేయాలో మరియు నిర్వహించాలో నియమాలు.
+- **డేటా ప్రిన్సిపల్ హక్కులు:** వ్యక్తిగత హక్కుల కోసం నియమాలు — యాక్సెస్, దిద్దుబాటు, తొలగింపు, ఫిర్యాదుల పరిష్కారం.
+- **డేటా ఫిడూషియరీ బాధ్యతలు:** డేటా ఫిడూషియరీ బాధ్యతల కోసం నియమాలు — డిపిఓ నియామకం, ఉల్లంఘన నోటిఫికేషన్, ఆడిట్.
+- **ముఖ్యమైన డేటా ఫిడూషియరీ:** పెద్ద మొత్తంలో వ్యక్తిగత డేటాను ప్రాసెస్ చేసే సంస్థల కోసం అదనపు బాధ్యతలు — స్వతంత్ర ఆడిట్, డేటా స్థానికీకరణ.
+- **డేటా ప్రొటెక్షన్ బోర్డు:** డేటా ప్రొటెక్షన్ బోర్డు ఏర్పాటు మరియు అధికారాలు.
 
-Tier 2 graduate rule-making process-ను monitor చేయడానికి வேண்டும் — Act framework provide செய்கிறது, ஆனால் rules operational detail provide చేస్తాయి. Quintuple framework Act aur rules issued செய்யப்பட்ட பின்பும் இரண்டிற்கும் compliant ஆக வடிவமைக்கப்பட்டுள்ளது.
+టైర్ 2 గ్రాడ్యుయేట్ నియమ రూపకల్పన ప్రక్రియను పర్యవేక్షించాలి — చట్టం ఫ్రేమ్‌వర్క్‌ను అందిస్తుంది, కానీ నియమాలు కార్యాచరణ వివరాలను అందిస్తాయి. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ చట్టం మరియు నియమాలు రెండింటికీ అనుగుణంగా రూపొందించబడింది.
 
-### Capstone Contribution — V1 D P D P Act Compliance Assessment
+### క్యాప్‌స్టోన్ సహకారం — వి1 డి పి డి పి చట్ట సమ్మతి అంచనా
 
-ఈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-ல் contribute செய்கிறது. V1 artefact-க்கு உங்கள் chosen deployment context-க்கான D P D P Act compliance assessment தேவை.
+ఈ సెషన్ మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి1 కళాఖండానికి మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం మీ డి పి డి పి చట్ట సమ్మతి అంచనా అవసరం.
 
-இன்றைய Hour 3 work: உங்கள் D P D P Act compliance assessment create చేయడానికిுங்கள். ஏழு core principles-ல் ஒவ்வொன்றிற்கும், உங்கள் deployment-இன் current state assess చేయడానికిுங்கள். பின்னர் three highest-priority D P D P Act compliance gaps identify செய்து remediation plan specify చేయడానికిுங்கள்.
+నేటి పని: మీ డి పి డి పి చట్ట సమ్మతి అంచనాను సృష్టించండి. ఏడు ప్రధాన సూత్రాలలో ప్రతిదానికీ, మీ విస్తరణ యొక్క ప్రస్తుత స్థితిని అంచనా వేయండి. అప్పుడు మూడు అత్యధిక ప్రాధాన్యత కలిగిన డి పి డి పి చట్ట సమ్మతి అంతరాలను గుర్తించండి మరియు నివారణ ప్రణాళికను పేర్కొనండి.
 
-### ముగింపు — Session 12 Se Pehle Sochna
+### ముగింపు — సెషన్ 12 కి ముందు ఆలోచించవలసిన విషయాలు
 
-Session 12 R B I Master Direction on IT பற்றி சொல்லும் — financial sector-இன் IT governance requirements.
+సెషన్ 12 ఐటి పై ఆర్ బి ఐ మాస్టర్ డైరెక్షన్‌ను బోధిస్తుంది — ఆర్థిక రంగం యొక్క ఐటి పాలనా అవసరాలు.
 
-உங்கள் comprehension-க்கு மூன்று ప్రశ్నகள்:
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-1. D P D P Act ஏன் A I systems-ను directly regulate చేయడానికిாமல் data pipelines மூலம் கட்டுப்படுத்துகிறது?
-2. D P D P Act-இன் கீழ் consent GDPR-இன் கீழ் consent-லிருந்து எவ்வாறு வேறுபடுகிறது?
-3. D P D P Act-இன் extraterritorial reach A I deployments-க்கு ஏன் முக்கியமானது?
-
----
-
-## ALTERNATIVE 1: ANALOGY
-
-> **Trigger:** "How does the D P D P Act compare to GDPR? Are they the same?"
-> **Purpose:** India's D P D P Act உடன் EU's GDPR ஒப்பிடுக.
-> **Duration:** ~2 min
-
-இரண்டு வெவ்வேறு driving licences போல சிந்தியுங்கள். GDPR aur D P D P Act இரண்டும் drive చేయడానికి அனுமதிக்கின்றன — இரண்டும் personal data process చేయడానికి அனுமதிக்கின்றன. ஆனால் அவை வெவ்வேறு rules, வெவ்வேறு tests, aur வெவ்வேறு requirements ఉన్నాయి.
-
-இரண்டு frameworks-உம் ஒரே core principles-ను பகிர்ந்துகொள்கின்றன: consent, purpose limitation, data minimisation, accuracy, retention limitation, security, aur accountability. அவை இரண்டும் ஒரே foundation-ல் அமைக்கப்பட்டுள்ளன — individuals-க்கு அவர்களின் personal data-இல் rights ఉన్నాయి నాற கருத்து.
-
-ஆனால் details வேறுபடுகின்றன:
-
-**Consent:** GDPR ஒவ்வொரு specific purpose-కిம் explicit, informed consent தேவைப்படுகிறது. D P D P Act சில contexts-ல் implied consent அனுமதிக்கிறது — எடுத்துக்காட்டாக, data principal voluntarily stated purpose-க்கு data provide చేయడానికిும் போது. GDPR consent-ல் stricter.
-
-**Data Localisation:** D P D P Act பெரும்பாலான categories-க்கு data localisation mandate చేయడానికిாது. GDPR localisation mandate చేయడానికిாது, ஆனால் adequacy decisions aur standard contractual clauses மூலம் EU-க்கு வெளியே data transfers restrict செய்கிறது. D P D P Act cross-border data flows-ல் more flexible.
-
-**Penalties:** GDPR fines €20 million or 4% of global turnover வரை இருக்கலாம். D P D P Act fines குறைவு — significant breaches-க்கு ₹250 crore (தோராயமாக €27 million) வரை. Penalty structures வேறுபட்டவை.
-
-**Enforcement:** GDPR national Data Protection Authorities-ஆல் enforce செய்யப்படுகிறது. D P D P Act central Data Protection Board-ஆல் enforce செய்யப்படுகிறது. Enforcement structures வேறுபட்டவை.
-
-**Right to erasure:** GDPR-ல் well-established right to erasure (Article 17) உள்ளது. D P D P Act-ல் right to erasure உள்ளது, ஆனால் more exceptions ఉన్నాయి — எடுத்துக்காட்டாக, retention law-ஆல் required செய்யப்பட்டால்.
-
-Practical implication: நீங்கள் EU aur India இரண்டிலும் operating செய்தால், GDPR aur D P D P Act இரண்டையும் பின்பற்ற வேண்டும். Quintuple framework-இன் data governance pillars இரண்டையும் satisfy చేయడానికి வடிவமைக்கப்பட்டுள்ளன — GDPR-இன் stricter standard-ను meet చేయడానికిும் consent management D P D P Act-இன் requirements-ను satisfy செய்கிறது, aur GDPR-இன் standards-ను meet చేయడానికిும் security safeguards D P D P Act-இன் minimums-ను exceed చేస్తాయి.
-
-Tier 2 graduate-இன் discipline: stricter standard-ను implement చేయడానికిுங்கள். GDPR-compliant consent management implement செய்தால், நீங்கள் D P D P Act compliant ஆக இருக்கிறீர்கள். D P D P Act-compliant security implement செய்தால், GDPR compliant ஆக இருக்க முடியாது. Stricter standard-ను implement செய்து இரண்டையும் satisfy చేయడానికిுங்கள்.
+1. డి పి డి పి చట్టం నేరుగా ఏ ఐ ని నియంత్రించకుండా వాటి డేటా పైప్‌లైన్‌ల ద్వారా ఏ ఐ వ్యవస్థలను ఎందుకు పాలిస్తుంది?
+2. డి పి డి పి చట్టం కింద సమ్మతి జి డి పి ఆర్ కింద సమ్మతి నుండి ఎలా భిన్నంగా ఉంటుంది?
+3. ఏ ఐ విస్తరణలకు డి పి డి పి చట్టం యొక్క సరిహద్దులు దాటిన పరిధి ఎందుకు ముఖ్యమైనది?
 
 ---
 
-## ALTERNATIVE 2: ELI5
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "What happens if an organisation doesn't comply with the D P D P Act?"
-> **Purpose:** D P D P Act non-compliance-இன் consequences விளக்கவும்.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "డి పి డి పి చట్టం జి డి పి ఆర్ తో ఎలా పోలుస్తుంది? అవి రెండూ ఒకటేనా?"
+> **ఉద్దేశం:** భారతదేశపు డి పి డి పి చట్టాన్ని యూరోపియన్ యూనియన్ యొక్క జి డి పి ఆర్ తో పోల్చడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-சரி, speeding ticket போல சிந்தியுங்கள். நீங்கள் speeding செய்தால், fine கிடைக்கும். நீங்கள் தொடர்ந்து speeding செய்தால், license இழப்பீர்கள். நீங்கள் drunk-గా speeding చేసేபோது caught ஆனால், அது மிகவும் மோசமானது.
+రెండు వేర్వేరు డ్రైవింగ్ లైసెన్స్‌ల లాగా ఆలోచించండి. జి డి పి ఆర్ మరియు డి పి డి పి చట్టం రెండూ డ్రైవ్ చేయడానికి మిమ్మల్ని అనుమతిస్తాయి — అవి రెండూ వ్యక్తిగత డేటాను ప్రాసెస్ చేయడానికి మిమ్మల్ని అనుమతిస్తాయి. కానీ అవి వేర్వేరు నియమాలు, వేర్వేరు పరీక్షలు మరియు వేర్వేరు అవసరాలను కలిగి ఉంటాయి.
 
-D P D P Act அதே மாதிரி செயல்படுகிறது:
+రెండు ఫ్రేమ్‌వర్క్‌లు ఒకే ప్రధాన సూత్రాలను పంచుకుంటాయి: సమ్మతి, ప్రయోజన పరిమితి, డేటా కనిష్టీకరణ, ఖచ్చితత్వం, నిలుపుదల పరిమితి, భద్రత మరియు జవాబుదారీతనం. వ్యక్తులకు వారి వ్యక్తిగత డేటాపై హక్కులు ఉంటాయనే ఒకే పునాదిపై అవి రెండూ నిర్మించబడ్డాయి.
 
-**Minor violations** — clear consent mechanism இல்லாதது போல — fine கிடைக்கும். Fine ₹50 crore (€5 million தோராயமாக) வரை இருக்கலாம்.
+కానీ వివరాలు విభిన్నంగా ఉంటాయి:
 
-**Moderate violations** — proper security safeguards இல்லாதது, or breach notified చేయడానికిாதது போல — பெரிய fine கிடைக்கும். ₹150 crore (€16 million தோராயமாக) வரை.
+**సమ్మతి:** జి డి పి ఆర్ ప్రతి నిర్దిష్ట ప్రయోజనం కోసం స్పష్టమైన, సమాచారంతో కూడిన సమ్మతిని కోరుతుంది. డి పి డి పి చట్టం నిర్దిష్ట సందర్భాలలో సమ్మతిని సూచించడానికి అనుమతిస్తుంది — ఉదాహరణకు, డేటా ప్రిన్సిపల్ పేర్కొన్న ప్రయోజనం కోసం స్వచ్ఛందంగా డేటాను అందించినప్పుడు. జి డి పి ఆర్ సమ్మతి విషయంలో మరింత కఠినంగా ఉంటుంది.
 
-**Serious violations** — consent இல்லாமல் personal data process செய்வது, or retention period-కిப் பிறகு data delete చేయడానికిாதது போல — பெரிய fine கிடைக்கும். ₹250 crore (€27 million தோராயமாக) வரை.
+**డేటా స్థానికీకరణ:** డి పి డి పి చట్టం చాలా వర్గాలకు డేటా స్థానికీకరణను తప్పనిసరి చేయదు. జి డి పి ఆర్ కూడా స్థానికీకరణను తప్పనిసరి చేయదు, కానీ ఇది సమర్ధత నిర్ణయాలు మరియు ప్రామాణిక ఒప్పంద నిబంధనల ద్వారా యూరోపియన్ యూనియన్ వెలుపల డేటా బదిలీలను పరిమితం చేస్తుంది. డి పి డి పి చట్టం సరిహద్దు డేటా ప్రవాహాలపై మరింత సరళంగా ఉంటుంది.
 
-ஆனால் fines தொடங்குவது மட்டுமே. Non-compliance-உம் அர்த்தம்:
-- உங்கள் customers trust இழப்பார்கள் — நீங்கள் mishandle செய்வீர்கள் నాறு அறிந்தால் அவர்கள் data give చేయడానికి விரும்ப மாட்டார்கள்.
-- உங்கள் reputation suffers — data breach-இன் negative media coverage customer relationships destroy చేయడానికిும்.
-- உங்கள் partners contracts terminate செய்யலாம் — vendors aur partners non-compliant organisations-உடன் தொடர்பு வைத்துக்கொள்ள விரும்ப மாட்டார்கள்.
-- நீங்கள் legal action face செய்யலாம் — data mishandled செய்யப்பட்ட individuals Data Protection Board-உடன் complaints file செய்யலாம்.
+**జరిమానాలు:** జి డి పి ఆర్ జరిమానాలు €20 మిలియన్లు లేదా ప్రపంచ టర్నోవర్‌లో 4% వరకు చేరుకోవచ్చు. డి పి డి పి చట్టం జరిమానాలు తక్కువగా ఉంటాయి — గణనీయమైన ఉల్లంఘనలకు గరిష్టంగా ₹250 కోట్ల వరకు (సుమారు €27 మిలియన్లు). పెనాల్టీ నిర్మాణాలు విభిన్నంగా ఉంటాయి.
 
-Real cost fine కాదు. Lost trust, lost customers, aur lost reputation. Most organisations-க்கு, அது ఏ fine-ஐயும் விட அதிக விலை கொண்டது.
+**అమలు:** జి డి పి ఆర్ జాతీయ డేటా రక్షణ అధికారులచే అమలు చేయబడుతుంది. డి పి డి పి చట్టం కేంద్ర డేటా ప్రొటెక్షన్ బోర్డుచే అమలు చేయబడుతుంది. అమలు నిర్మాణాలు విభిన్నంగా ఉంటాయి.
 
-அதனால் D P D P Act முக்கியமானது — fines devastating నాபதால் కాదు, customers தங்கள் data பாதுகாக்கப்படும் నాறு எதிர்பார்க்கும் உலகில் business செய்வதற்கான cost compliance నాபதால்.
+**తొలగించే హక్కు:** జి డి పి ఆర్ బాగా స్థిరపడిన తొలగించే హక్కును కలిగి ఉంది (ఆర్టికల్ 17). డి పి డి పి చట్టం తొలగించే హక్కును కలిగి ఉంది కానీ మరిన్ని మినహాయింపులతో — ఉదాహరణకు, చట్టం ప్రకారం నిలుపుదల అవసరమైతే.
 
----
+ఆచరణాత్మక ప్రభావం: మీరు యూరోపియన్ యూనియన్ మరియు భారతదేశం రెండింటిలోనూ పనిచేస్తుంటే, మీరు జి డి పి ఆర్ మరియు డి పి డి పి చట్టం రెండింటికీ లోబడి ఉండాలి. క్వింటుపుల్ ఫ్రేమ్‌వర్క్ యొక్క డేటా పాలన స్తంభాలు రెండింటినీ సంతృప్తిపరిచేలా రూపొందించబడ్డాయి — జి డి పి ఆర్ యొక్క కఠినమైన ప్రమాణాన్ని చేరుకునే సమ్మతి నిర్వహణ డి పి డి పి చట్టం యొక్క అవసరాలను సంతృప్తిపరుస్తుంది, మరియు జి డి పి ఆర్ ప్రమాణాలకు అనుగుణంగా ఉండే భద్రతా రక్షణలు డి పి డి పి చట్టం యొక్క కనిష్ట స్థాయిలను మించిపోతాయి.
 
-## ALTERNATIVE 3: EXAMPLES
-
-> **Trigger:** "Can you give a concrete example of how consent works in an A I system?"
-> **Purpose:** A I-ல் consent management-இன் concrete walkthrough.
-> **Duration:** ~2 min
-
-ஒரு specific example செல்வோம். A healthcare A I system personalised health recommendations provide செய்கிறது — patient data ஆய்வு செய்து lifestyle changes, medication adherence tips, aur preventive care reminders suggest செய்கிறது.
-
-**Step 1 — What data is collected?**
-- Demographic data: age, gender, location
-- Health data: medical history, medication list, lab results
-- Behavioural data: exercise habits, diet logs, sleep patterns
-- Device data: wearable devices-லிருந்து (heart rate, steps, sleep quality)
-
-**Step 2 — What consent is needed?**
-Data-இன் ஒவ்வொரு category specific consent தேவைப்படுகிறது:
-- Demographic data: General consent — patient registration போது collected செய்யப்படுகிறது.
-- Health data: Specific consent — first A I consultation போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — அவரது medical history A I system health recommendations-க்கு process செய்யப்படும் నాறு.
-- Behavioural data: Specific consent — patient behavioural tracking feature பயன்படுத்தத் தொடங்கும்போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — அவரது exercise, diet, aur sleep data personalised recommendations-க்கு process செய்யப்படும் నాறு.
-- Device data: Specific consent — patient wearable device connect చేసేபோது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — device data health monitoring-க்கு process செய்யப்படும் నాறு.
-
-**Step 3 — How is consent recorded?**
-Consent consent management system-ல் recorded செய்யப்படுகிறது:
-- ஒவ்வொரு consent-உம் logged செய்யப்படுகிறது: what data, what purpose, when obtained, from whom, in what format.
-- Patient ఏ நேரத்திலும் அவர்களின் consent history view செய்யலாம்.
-- Patient ఏ நேரத்திலும் consent withdraw செய்யலாம் — அவர்கள் చేసేபோது, data deleted or anonymised செய்யப்படும்.
-
-**Step 4 — How does consent constrain the A I system?**
-A I system-இன் data access consent-ஆல் constrained செய்யப்படுகிறது:
-- A I system consent obtained செய்யப்பட்ட data-ను மட்டுமே access చేయడానికి முடியும்.
-- Patient behavioural data-க்கான consent withdraw செய்தால், A I system recommendations-க்கு ఆ data பயன்படுத்துவதை நிறுத்துகிறது.
-- Patient health data-க்கான consent withdraw செய்தால், A I system health recommendations provide செய்வதை நிறுத்துகிறது — general wellness information provide செய்யலாம், ஆனால் personalised health advice இல்லை.
-
-**Step 5 — How is consent audited?**
-Consent management system audit trail provide செய்கிறது:
-- ஒவ்வொரு A I recommendation-కిம், system ఏ data பயன்படுத்தப்பட்டது trace చేయడానికి முடியும்.
-- பயன்படுத்தப்பட்ட ஒவ்வொரு data point-కిம், system consent obtained செய்யப்பட்டது verify చేయడానికి முடியும்.
-- Audit நடந்தால், system processed அனைத்து data valid consent இருந்தது నాறு நிரூபிக்க முடியும்.
-
-இது consent management in practice — legal formality மட்டுமல்ல, operational mechanism அது A I system behaviour constrained செய்கிறது aur audit compliance enable செய்கிறது.
+టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ: కఠినమైన ప్రమాణానికి అమలు చేయండి. మీరు జి డి పి ఆర్-కంప్లైంట్ సమ్మతి నిర్వహణను అమలు చేస్తే, మీరు డి పి డి పి చట్టానికి అనుగుణంగా ఉంటారు. మీరు డి పి డి పి చట్టానికి అనుగుణంగా భద్రతను అమలు చేస్తే, మీరు జి డి పి ఆర్ కు అనుగుణంగా ఉండకపోవచ్చు. కఠినమైన ప్రమాణానికి అమలు చేయండి మరియు రెండింటినీ సంతృప్తిపరచండి.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "ఒక సంస్థ డి పి డి పి చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?"
+> **ఉద్దేశం:** డి పి డి పి చట్టాన్ని పాటించకపోవడం వల్ల కలిగే పరిణామాలను వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+సరే, దీన్ని ట్రాఫిక్ చలాన్ లాగా ఆలోచించండి. మీరు వేగంగా వెళితే, మీకు జరిమానా విధించబడుతుంది. మీరు వేగంగా డ్రైవ్ చేస్తూనే ఉంటే, మీరు మీ లైసెన్స్ కోల్పోతారు. మీరు మద్యం సేవించి వేగంగా డ్రైవ్ చేస్తూ పట్టుబడితే, అది చాలా ఘోరంగా ఉంటుంది.
+
+డి పి డి పి చట్టం కూడా అదే విధంగా పనిచేస్తుంది:
+
+**చిన్న ఉల్లంఘనలు** — స్పష్టమైన సమ్మతి యంత్రాంగం లేకపోవడం వంటివి — మీకు జరిమానాను తెస్తాయి. జరిమానా ₹50 కోట్ల వరకు (సుమారు €5 మిలియన్లు) ఉండవచ్చు.
+
+**మితమైన ఉల్లంఘనలు** — సరైన భద్రతా రక్షణలు లేకపోవడం లేదా ఉల్లంఘనను తెలియజేయకపోవడం వంటివి — మీకు పెద్ద జరిమానాను తెస్తాయి. ₹150 కోట్ల వరకు (సుమారు €16 మిలియన్లు).
+
+**తీవ్రమైన ఉల్లంఘనలు** — సమ్మతి లేకుండా వ్యక్తిగత డేటాను ప్రాసెస్ చేయడం లేదా నిలుపుదల కాలం తర్వాత డేటాను తొలగించడంలో విఫలమవడం వంటివి — మీకు అతిపెద్ద జరిమానాను తెస్తాయి. ₹250 కోట్ల వరకు (సుమారు €27 మిలియన్లు).
+
+కానీ జరిమానాలు ప్రారంభం మాత్రమే. సమ్మతి పాటించకపోవడం అంటే:
+- మీ కస్టమర్‌లు నమ్మకాన్ని కోల్పోతారు — మీరు వారి డేటాను దుర్వినియోగం చేస్తారని తెలిస్తే వారు తమ డేటాను మీకు ఇవ్వడానికి ఇష్టపడరు.
+- మీ ప్రతిష్ట దెబ్బతింటుంది — డేటా ఉల్లంఘన గురించిన ప్రతికూల మీడియా కవరేజ్ కస్టమర్ సంబంధాలను నాశనం చేస్తుంది.
+- మీ భాగస్వాములు ఒప్పందాలను రద్దు చేసుకోవచ్చు — విక్రేతలు మరియు భాగస్వాములు సమ్మతి లేని సంస్థలతో సంబంధం కలిగి ఉండటానికి ఇష్టపడరు.
+- మీరు చట్టపరమైన చర్యలను ఎదుర్కోవచ్చు — డేటా దుర్వినియోగం చేయబడిన వ్యక్తులు డేటా ప్రొటెక్షన్ బోర్డుకు ఫిర్యాదు చేయవచ్చు.
+
+నిజమైన ఖర్చు జరిమానా కాదు. ఇది కోల్పోయిన నమ్మకం, కోల్పోయిన కస్టమర్లు మరియు కోల్పోయిన ప్రతిష్ట. చాలా సంస్థలకు, ఇది ఏదైనా జరిమానా కంటే చాలా ఖరీదైనది.
+
+అందుకే డి పి డి పి చట్టం ముఖ్యం — జరిమానాలు వినాశకరమైనవి కాబట్టి మాత్రమే కాదు, కస్టమర్‌లు తమ డేటాను రక్షించుకోవాలని ఆశించే ప్రపంచంలో వ్యాపారం చేయడానికి సమ్మతి అవసరం కాబట్టి.
+
+---
+
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
+
+> **ట్రిగ్గర్:** "ఏ ఐ వ్యవస్థలో సమ్మతి ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?"
+> **ఉద్దేశం:** ఏ ఐ లో సమ్మతి నిర్వహణ యొక్క ఖచ్చితమైన వాక్‌త్రూ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+ఒక నిర్దిష్ట ఉదాహరణ ద్వారా చూద్దాం. ఒక ఆరోగ్య సంరక్షణ ఏ ఐ సిస్టమ్ వ్యక్తిగతీకరించిన ఆరోగ్య సిఫార్సులను అందిస్తుంది — జీవనశైలి మార్పులు, మందుల సమ్మతి చిట్కాలు మరియు నివారణ సంరక్షణ రిమైండర్‌లను సూచించడానికి రోగి డేటాను విశ్లేషించడం.
+
+**దశ 1 — ఏ డేటా సేకరించబడుతుంది?**
+- జనాభా డేటా: వయస్సు, లింగం, స్థానం
+- ఆరోగ్య డేటా: వైద్య చరిత్ర, మందుల జాబితా, ల్యాబ్ ఫలితాలు
+- ప్రవర్తనా డేటా: వ్యాయామ అలవాట్లు, ఆహార లాగ్‌లు, నిద్ర నమూనాలు
+- పరికర డేటా: ధరించగలిగే పరికరాల నుండి (హృదయ స్పందన రేటు, అడుగులు, నిద్ర నాణ్యత)
+
+**దశ 2 — ఎలాంటి సమ్మతి అవసరం?**
+డేటా యొక్క ప్రతి వర్గానికి నిర్దిష్ట సమ్మతి అవసరం:
+- జనాభా డేటా: సాధారణ సమ్మతి — రోగి నమోదు సమయంలో సేకరించబడుతుంది.
+- ఆరోగ్య డేటా: నిర్దిష్ట సమ్మతి — మొదటి ఏ ఐ సంప్రదింపుల సమయంలో పొందబడుతుంది. ఆరోగ్య సిఫార్సుల కోసం వారి వైద్య చరిత్రను ఏ ఐ సిస్టమ్ ప్రాసెస్ చేస్తుందని రోగికి తెలియజేయబడుతుంది.
+- ప్రవర్తనా డేటా: నిర్దిష్ట సమ్మతి — రోగి ప్రవర్తనా ట్రాకింగ్ ఫీచర్‌ను ఉపయోగించడం ప్రారంభించినప్పుడు పొందబడుతుంది. వ్యక్తిగతీకరించిన సిఫార్సుల కోసం వారి వ్యాయామం, ఆహారం మరియు నిద్ర డేటా ప్రాసెస్ చేయబడుతుందని రోగికి తెలియజేయబడుతుంది.
+- పరికర డేటా: నిర్దిష్ట సమ్మతి — రోగి వారి ధరించగలిగే పరికరాన్ని కనెక్ట్ చేసినప్పుడు పొందబడుతుంది. ఆరోగ్య పర్యవేక్షణ కోసం పరికర డేటా ప్రాసెస్ చేయబడుతుందని రోగికి తెలియజేయబడుతుంది.
+
+**దశ 3 — సమ్మతి ఎలా రికార్డ్ చేయబడుతుంది?**
+సమ్మతి నిర్వహణ వ్యవస్థలో సమ్మతి నమోదు చేయబడుతుంది:
+- ప్రతి సమ్మతి లాగ్ చేయబడుతుంది: ఏ డేటా, ఏ ప్రయోజనం, ఎప్పుడు పొందబడింది, ఎవరి నుండి, ఏ ఫార్మాట్‌లో.
+- రోగి ఎప్పుడైనా వారి సమ్మతి చరిత్రను చూడవచ్చు.
+- రోగి ఎప్పుడైనా సమ్మతిని ఉపసంహరించుకోవచ్చు — మరియు వారు ఉపసంహరించుకున్నప్పుడు, డేటా తొలగించబడుతుంది లేదా అనామకంగా మార్చబడుతుంది.
+
+**దశ 4 — సమ్మతి ఏ ఐ వ్యవస్థను ఎలా పరిమితం చేస్తుంది?**
+ఏ ఐ సిస్టమ్ యొక్క డేటా యాక్సెస్ సమ్మతి ద్వారా పరిమితం చేయబడింది:
+- ఏ ఐ సిస్టమ్ సమ్మతి పొందిన డేటాను మాత్రమే యాక్సెస్ చేయగలదు.
+- రోగి ప్రవర్తనా డేటా కోసం సమ్మతిని ఉపసంహరించుకుంటే, ఏ ఐ సిస్టమ్ సిఫార్సుల కోసం ఆ డేటాను ఉపయోగించడం ఆపివేస్తుంది.
+- రోగి ఆరోగ్య డేటా కోసం సమ్మతిని ఉపసంహరించుకుంటే, ఏ ఐ సిస్టమ్ ఆరోగ్య సిఫార్సులను అందించడం ఆపివేస్తుంది — ఇది ఇప్పటికీ సాధారణ వెల్‌నెస్ సమాచారాన్ని అందించగలదు, కానీ వ్యక్తిగతీకరించిన ఆరోగ్య సలహాలను కాదు.
+
+**దశ 5 — సమ్మతి ఎలా ఆడిట్ చేయబడుతుంది?**
+సమ్మతి నిర్వహణ వ్యవస్థ ఆడిట్ ట్రయల్‌ను అందిస్తుంది:
+- ప్రతి ఏ ఐ సిఫార్సు కోసం, సిస్టమ్ ఏ డేటాను ఉపయోగించిందో గుర్తించగలదు.
+- ఉపయోగించిన ప్రతి డేటా పాయింట్ కోసం, సమ్మతి పొందబడిందని సిస్టమ్ ధృవీకరించగలదు.
+- ఆడిట్ జరిగితే, ప్రాసెస్ చేయబడిన అన్ని డేటాకు చెల్లుబాటు అయ్యే సమ్మతి ఉందని సిస్టమ్ నిరూపించగలదు.
+
+ఆచరణలో సమ్మతి నిర్వహణ ఇది — కేవలం చట్టపరమైన లాంఛనం మాత్రమే కాదు, ఏ ఐ సిస్టమ్ ప్రవర్తనను పరిమితం చేసే మరియు ఆడిట్ సమ్మతిని ప్రారంభించే కార్యాచరణ యంత్రాంగం.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "How does the D P D P Act compare to GDPR? Are they the same?" | "Extraterritorial Reach" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 1: Analogy |
-| 2 | "What happens if an organisation doesn't comply with the D P D P Act?" | "Enterprise Case Study" க்குப் பிறகு — "D P D P Act and the Quintuple Framework" க்கு முன் | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of how consent works in an A I system?" | "D P D P Act and the Quintuple Framework" க்குப் பிறகு — "Implementation — Rules and Regulations" க்கு முன் | Alt 3: Examples |
+| 1 | "డి పి డి పి చట్టం జి డి పి ఆర్ తో ఎలా పోలుస్తుంది? అవి రెండూ ఒకటేనా?" | "సరిహద్దులు దాటిన పరిధి" తర్వాత — "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "ఒక సంస్థ డి పి డి పి చట్టాన్ని పాటించకపోతే ఏమి జరుగుతుంది?" | "ఎంటర్‌ప్రైజ్ కేస్ స్టడీ" తర్వాత — "డి పి డి పి చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "ఏ ఐ వ్యవస్థలో సమ్మతి ఎలా పనిచేస్తుందో ఒక ఖచ్చితమైన ఉదాహరణ ఇవ్వగలరా?" | "డి పి డి పి చట్టం మరియు క్వింటుపుల్ ఫ్రేమ్‌వర్క్" తర్వాత — "అమలు — నియమాలు మరియు నిబంధనలు" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-இன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |

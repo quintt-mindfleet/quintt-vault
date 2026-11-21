@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S04 — AI Risk Periodic Table — Deep Dive — Tutor Script (Telugu)
+title: WS-T2-S04 — AI Risk Periodic Table — Deep Dive — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: WS-T2-S04
 tier: 2
 sequence: 4
@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 4)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,302 +16,300 @@ recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
 
+# బోధకుని స్క్రిప్ట్ — WS-T2-S04: ఏ ఐ రిస్క్ పీరియాడిక్ టేబుల్ — డీప్ డైవ్ (A I Risk Periodic Table — Deep Dive)
 
-# Tutor Script — WS-T2-S04: A I Risk Periodic Table — Deep Dive (தமிழ்) (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** Session 4-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — the complete 40-risk matrix with all eight categories and five severity levels, with enterprise-grade case studies and deep granularity.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** టైర్ 2 సెషన్ 4 బోధించే వాయిస్ ట్యూటర్ — ఎనిమిది వర్గాలు మరియు ఐదు తీవ్రత స్థాయిలతో కూడిన పూర్తి 40-రిస్క్ మ్యాట్రిక్స్, ఎంటర్‌ప్రైజ్-గ్రేడ్ కేస్ స్టడీస్ మరియు లోతైన గ్రాన్యులారిటీతో.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் నాபது ముఖ్యమైన கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయాలు ప్రారంభించబడతాయి.
 
 ---
 
-## MAIN SCRIPT
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### துவக்கம் — The Complete Risk Matrix
+### ప్రారంభం — పూర్తి రిస్క్ మ్యాట్రిక్స్
 
-Tier 1-ல் A I Risk Periodic Table-ను நீங்கள் encountered. இப்போது நீங்கள் deeper செல்கிறீர்கள். ఈ session complete 40-risk matrix-ను நிறைவு செய்கிறது — every risk category, every severity level, enterprise-grade case studies மற்றும் analysis உடன். Goal Periodic Table-ஐப் புரிந்துகொள்வது மட்டும் இல்லை — operational ஆக அதை become செய்வது. Tier 2 graduate A I deployment-ஐப் பார்த்து which risks present నాறு identify చేయడానికి முடியும், what severity அவை represent చేస్తాయి, ఆ governance mechanisms address చేస్తాయి నాறு.
+మీరు టైర్ 1 లో ఏ ఐ రిస్క్ పీరియాడిక్ టేబుల్‌ను చూశారు. ఇప్పుడు మీరు మరింత లోతుగా వెళతారు. ఈ సెషన్ పూర్తి 40-రిస్క్ మ్యాట్రిక్స్‌ను పూర్తి చేస్తుంది — ప్రతి రిస్క్ వర్గం, ప్రతి తీవ్రత స్థాయి, ఎంటర్‌ప్రైజ్-గ్రేడ్ కేస్ స్టడీస్ మరియు విశ్లేషణతో. పీరియాడిక్ టేబుల్‌ను అర్థం చేసుకోవడం మాత్రమే లక్ష్యం కాదు — దానితో ఆపరేషనల్‌గా మారడం. టైర్ 2 గ్రాడ్యుయేట్ ఏ ఐ విస్తరణను పరిశీలించగలగాలి మరియు ఏ నష్టాలు ఉన్నాయో, అవి ఎలాంటి తీవ్రతను సూచిస్తాయో మరియు ఏ పాలనా యంత్రాంగాలు వాటిని పరిష్కరిస్తాయో గుర్తించగలగాలి.
 
-### The 40-Risk Matrix
+### 40-రిస్క్ మ్యాట్రిక్స్
 
-Periodic Table A I risks two dimensions across maps — eight categories (the "groups") மற்றும் five severity levels (S1-Minor through S5-Critical). Yeh forty cells, specific named risks உடன் ஒவ்வொன்றும் containing.
+పీరియాడిక్ టేబుల్ రెండు కోణాలలో ఏ ఐ నష్టాలను మ్యాప్ చేస్తుంది — ఎనిమిది వర్గాలు ("సమూహాలు") మరియు ఐదు తీవ్రత స్థాయిలు (ఎస్1-మైనర్ నుండి ఎస్5-క్రిటికల్ వరకు). అది నలభై గడులు, ప్రతి ఒక్కటి నిర్దిష్ట నష్టాలను కలిగి ఉంటాయి.
 
-**The Eight Categories:**
+**ఎనిమిది వర్గాలు:**
 
-1. **Governance & Compliance** — Regulatory, legal, policy, மற்றும் control risks
-2. **Model & Data** — Training, data, மற்றும் technical implementation risks
-3. **Operations & Infrastructure** — Runtime, infrastructure, மற்றும் operational risks
-4. **Human & Workforce** — Workers, skills, மற்றும் human oversight-ను impact
-5. **Societal & Environmental** — Community, labour, மற்றும் environmental risks
-6. **Interaction & Control** — Authority boundaries, feedback, மற்றும் alignment risks
-7. **Tier 2-Specific** — Multi-agent, protocol-governed systems உக்கு unique risks
-8. **Education & Platform** — MindFleet Academy platform-க்கு specific risks
+1. **పాలన మరియు సమ్మతి (Governance & Compliance)** — నియంత్రణ, చట్టపరమైన, విధానపరమైన మరియు నియంత్రణ నష్టాలు
+2. **మోడల్ మరియు డేటా (Model & Data)** — శిక్షణ, డేటా మరియు సాంకేతిక అమలు నష్టాలు
+3. **కార్యకలాపాలు మరియు మౌలిక సదుపాయాలు (Operations & Infrastructure)** — రన్‌టైమ్, మౌలిక సదుపాయాలు మరియు కార్యాచరణ నష్టాలు
+4. **మానవ వనరులు మరియు శ్రామిక శక్తి (Human & Workforce)** — కార్మికులు, నైపుణ్యాలు మరియు మానవ పర్యవేక్షణపై ప్రభావం
+5. **సామాజిక మరియు పర్యావరణ (Societal & Environmental)** — సంఘం, శ్రమ మరియు పర్యావరణ నష్టాలు
+6. **పరస్పర చర్య మరియు నియంత్రణ (Interaction & Control)** — అధికార సరిహద్దులు, ఫీడ్‌బ్యాక్ మరియు అమరిక నష్టాలు
+7. **టైర్ 2-నిర్దిష్ట (Tier 2-Specific)** — బహుళ-ఏజెంట్, ప్రోటోకాల్-పాలిత వ్యవస్థలకు ప్రత్యేకమైన నష్టాలు
+8. **విద్య మరియు ప్లాట్‌ఫారమ్ (Education & Platform)** — మైండ్‌ఫ్లీట్ అకాడమీ ప్లాట్‌ఫారమ్‌కు నిర్దిష్టమైన నష్టాలు
 
-**The Five Severity Levels:**
+**ఐదు తీవ్రత స్థాయిలు:**
 
-| Level | Severity | Characteristics | Response |
+| స్థాయి | తీవ్రత | లక్షణాలు | ప్రతిస్పందన |
 |---|---|---|---|
-| S5 | Critical | Catastrophic harm potential; systemic failure | Immediate halt, full investigation |
-| S4 | High | Significant harm potential; major failure | Escalation, urgent mitigation |
-| S3 | Moderate | Meaningful but contained harm potential | Targeted mitigation |
-| S2 | Low | Minor or contained harm potential | Standard mitigation |
-| S1 | Minor | Marginal or negligible harm potential | Monitor and review |
+| ఎస్5 | క్రిటికల్ (Critical) | విపత్తు హాని సంభావ్యత; వ్యవస్థాగత వైఫల్యం | తక్షణ నిలుపుదల, పూర్తి దర్యాప్తు |
+| ఎస్4 | హై (High) | ముఖ్యమైన హాని సంభావ్యత; ప్రధాన వైఫల్యం | ఎస్కిలేషన్, అత్యవసర ఉపశమనం |
+| ఎస్3 | మోడరేట్ (Moderate) | అర్ధవంతమైన కానీ నియంత్రిత హాని సంభావ్యత | లక్ష్యిత ఉపశమనం |
+| ఎస్2 | లో (Low) | చిన్న లేదా నియంత్రిత హాని సంభావ్యత | ప్రామాణిక ఉపశమనం |
+| ఎస్1 | మైనర్ (Minor) | స్వల్ప లేదా నామమాత్రపు హాని సంభావ్యత | పర్యవేక్షణ మరియు సమీక్ష |
 
-### Governance & Compliance Risks
+### పాలన మరియు సమ్మతి నష్టాలు (Governance & Compliance Risks)
 
-G-1: Biased A I Adjudication Without Human Oversight (S4-High) — A I employment, credit, அல்லது legal decisions meaningful human review இல்லாமல் make செய்கிறது, discriminatory outcomes produce செய்கிறது organisation detect அல்லது contest చేయడానికి முடியாது.
+జి-1: మానవ పర్యవేక్షణ లేని పక్షపాత ఏ ఐ తీర్పు (ఎస్4-హై) — ఏ ఐ సరైన మానవ సమీక్ష లేకుండా ఉపాధి, క్రెడిట్ లేదా చట్టపరమైన నిర్ణయాలు తీసుకుంటుంది, సంస్థ గుర్తించలేని లేదా సవాలు చేయలేని వివక్షాపూరిత ఫలితాలను ఉత్పత్తి చేస్తుంది.
 
-G-2: Cross-Tenant Data Leakage (S5-Critical) — Multi-tenant system shared training data, memory contamination, அல்லது conversational bleed-through வழியாக tenant A-ன் data tenant B-க்கு visible ஆகும்.
+జి-2: క్రాస్-టెనెంట్ డేటా లీకేజ్ (ఎస్5-క్రిటికల్) — బహుళ-టెనెంట్ సిస్టమ్ భాగస్వామ్య శిక్షణ డేటా, మెమరీ కాలుష్యం లేదా సంభాషణ లీక్ ద్వారా టెనెంట్ A నుండి డేటాను టెనెంట్ B కి కనిపించేలా అనుమతిస్తుంది.
 
-G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable A I regulations organisation violation detect చేయడానికిாமல்.
+జి-3: నియంత్రణ సమ్మతి లోపం (ఎస్4-హై) — సంస్థ ఉల్లంఘనను గుర్తించకుండానే వర్తించే ఏ ఐ నిబంధనలను విస్తరణ ఉల్లంఘిస్తుంది.
 
-G-4: Audit Trail Destruction (S5-Critical) — System's audit records destroyed, manipulated, அல்லது never created, accountability destroy செய்கிறது.
+జి-4: ఆడిట్ ట్రయల్ నాశనం (ఎస్5-క్రిటికల్) — వ్యవస్థ యొక్క ఆడిట్ రికార్డులు నాశనం చేయబడతాయి, తారుమారు చేయబడతాయి లేదా ఎన్నడూ సృష్టించబడవు, జవాబుదారీతనాన్ని నాశనం చేస్తాయి.
 
-G-5: Unauthorised Access (S4-High) — Non-authorised personnel அல்லது systems A I models, data, அல்லது outputs-க்கு access.
+జి-5: అనధికారిక ప్రాప్యత (ఎస్4-హై) — అనధికార సిబ్బంది లేదా వ్యవస్థలు ఏ ఐ మోడళ్లు, డేటా లేదా అవుట్‌పుట్‌లను యాక్సెస్ చేస్తాయి.
 
-G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party A I components undetected governance failures உடன்.
+జి-6: విక్రేత సరఫరా గొలుసు రిస్క్ (ఎస్3-మోడరేట్) — గుర్తించబడని పాలనా వైఫల్యాలతో థర్డ్-పార్టీ ఏ ఐ భాగాలు.
 
-G-7: Accountability Gap (S4-High) — A I failures-க்கு clear accountability assignment இல்லை.
+జి-7: జవాబుదారీతనపు అంతరం (ఎస్4-హై) — ఏ ఐ వైఫల్యాలకు స్పష్టమైన జవాబుదారీతనం లేకపోవడం.
 
-### Model & Data Risks
+### మోడల్ మరియు డేటా నష్టాలు (Model & Data Risks)
 
-M-1: Model Identity Collapse (S4-High) — Multiple contexts across deployed A I distinct identity lose செய்கிறது, context-bleed மற்றும் hallucinations misapplied training-ல் rooted produce செய்கிறது.
+ఎమ్-1: మోడల్ గుర్తింపు పతనం (ఎస్4-హై) — బహుళ సందర్భాలలో విస్తరించబడిన ఏ ఐ విభిన్న గుర్తింపును కోల్పోతుంది, తప్పుగా వర్తించబడిన శిక్షణలో పాతుకుపోయిన సందర్భ-రక్తస్రావం మరియు భ్రమలను ఉత్పత్తి చేస్తుంది.
 
-M-2: Training Data Poisoning (S4-High) — Misleading அல்லது harmful content உடன் adversarial training data contamination.
+ఎమ్-2: శిక్షణ డేటా విషపూరితం (ఎస్4-హై) — తప్పుదోవ పట్టించే లేదా హానికరమైన కంటెంట్‌తో శిక్షణ డేటాను విరోధులు కలుషితం చేయడం.
 
-M-3: Data Drift (S3-Moderate) — Production data training data-ను diverges ஆகும் போது Model performance degrades.
+ఎమ్-3: డేటా డ్రిఫ్ట్ (ఎస్3-మోడరేట్) — ఉత్పత్తి డేటా శిక్షణ డేటా నుండి వైదొలగడం వల్ల మోడల్ పనితీరు క్షీణిస్తుంది.
 
-M-4: Model Drift (S3-Moderate) — Time-ను Model's outputs expected behaviour-லிருந்து drift.
+ఎమ్-4: మోడల్ డ్రిఫ్ట్ (ఎస్3-మోడరేట్) — కాలక్రమేణా ఆశించిన ప్రవర్తన నుండి మోడల్ అవుట్‌పుట్‌లు మారుతాయి.
 
-M-5: Confirmation Bias in Model Outputs (S3-Moderate) — Model user's existing beliefs reinforce செய்கிறது accurate information provide చేయడానికిாமல்.
+ఎమ్-5: మోడల్ అవుట్‌పుట్‌లలో నిర్ధారణ పక్షపాతం (ఎస్3-మోడరేట్) — మోడల్ ఖచ్చితమైన సమాచారాన్ని అందించడానికి బదులుగా వినియోగదారు ఇప్పటికే ఉన్న నమ్మకాలను బలపరుస్తుంది.
 
-M-6: Prompt Injection (S4-High) — Malicious input system instructions override செய்கிறது.
+ఎమ్-6: ప్రాంప్ట్ ఇంజెక్షన్ (ఎస్4-హై) — హానికరమైన ఇన్‌పుట్ సిస్టమ్ సూచనలను భర్తీ చేస్తుంది.
 
-M-7: Data Leakage Through Outputs (S4-High) — Model training data, proprietary information, அல்லது sensitive context its outputs-ல் reveal செய்கிறது.
+ఎమ్-7: అవుట్‌పుట్‌ల ద్వారా డేటా లీకేజ్ (ఎస్4-హై) — మోడల్ దాని అవుట్‌పుట్‌లలో శిక్షణ డేటా, యాజమాన్య సమాచారం లేదా సున్నితమైన సందర్భాన్ని వెల్లడిస్తుంది.
 
-### Operations & Infrastructure Risks
+### కార్యకలాపాలు మరియు మౌలిక సదుపాయాల నష్టాలు (Operations & Infrastructure Risks)
 
-O-1: Availability Failure (S4-High) — Critical operations போது System unavailable ஆகும்.
+ఒ-1: లభ్యత వైఫల్యం (ఎస్4-హై) — క్లిష్టమైన కార్యకలాపాల సమయంలో సిస్టమ్ అందుబాటులో లేకుండా పోతుంది.
 
-O-2: Latency Amplification (S3-Moderate) — Response time operational tolerance exceed.
+ఒ-2: జాప్యం విస్తరణ (ఎస్3-మోడరేట్) — ప్రతిస్పందన సమయం కార్యాచరణ సహనాన్ని మించుతుంది.
 
-O-3: Cost Cascade (S3-Moderate) — Autonomous resource consumption வழியாக Uncontrolled cost escalation.
+ఒ-3: వ్యయ క్యాస్కేడ్ (ఎస్3-మోడరేట్) — స్వయంప్రతిపత్త వనరుల వినియోగం ద్వారా అనియంత్రిత వ్యయ పెరుగుదల.
 
-O-4: Infrastructure Dependency (S3-Moderate) — Underlying infrastructure (cloud, network, power) failure A I system-ను cascades.
+ఒ-4: మౌలిక సదుపాయాల ఆధారపడటం (ఎస్3-మోడరేట్) — అంతర్లీన మౌలిక సదుపాయాలలో (క్లౌడ్, నెట్‌వర్క్, విద్యుత్) వైఫల్యం ఏ ఐ వ్యవస్థకు విస్తరిస్తుంది.
 
-O-5: Resource Exhaustion (S4-High) — System compute, memory, அல்லது storage resources exhausts.
+ఒ-5: వనరుల క్షీణత (ఎస్4-హై) — సిస్టమ్ కంప్యూట్, మెమరీ లేదా నిల్వ వనరులను క్షీణింపజేస్తుంది.
 
-O-6: Version Confusion (S3-Moderate) — Unintended model version production-ல் deployed.
+ఒ-6: వెర్షన్ గందరగోళం (ఎస్3-మోడరేట్) — ఉత్పత్తిలో అనుకోని మోడల్ వెర్షన్ విస్తరించబడటం.
 
-### Human & Workforce Risks
+### మానవ వనరులు మరియు శ్రామిక శక్తి నష్టాలు (Human & Workforce Risks)
 
-H-1: Workforce Diminished Skills (S3-Moderate) — A I dependency human workers இல் skill atrophy cause செய்கிறது.
+హెచ్-1: శ్రామిక శక్తి తగ్గిన నైపుణ్యాలు (ఎస్3-మోడరేట్) — ఏ ఐ ఆధారపడటం వల్ల మానవ కార్మికులలో నైపుణ్య క్షీణత ఏర్పడుతుంది.
 
-H-2: Over-Reliance on A I (S3-Moderate) — Human workers adequate critical evaluation இல்லாமல் A I outputs-ను defer.
+హెచ్-2: ఏ ఐ పై అతిగా ఆధారపడటం (ఎస్3-మోడరేట్) — తగినంత విమర్శనాత్మక మూల్యాంకనం లేకుండా మానవ కార్మికులు ఏ ఐ అవుట్‌పుట్‌లను అంగీకరిస్తారు.
 
-H-3: Human Oversight Ineffectiveness (S4-High) — Human oversight exists ஆனால் procedurally ineffective — genuine review இல்லாமல் rubber-stamping.
+హెచ్-3: మానవ పర్యవేక్షణ అసమర్థత (ఎస్4-హై) — మానవ పర్యవేక్షణ ఉంది కానీ విధానపరంగా అసమర్థమైనది — నిజమైన సమీక్ష లేకుండా కేవలం నామమాత్రంగా ఆమోదించడం.
 
-H-4: Autonomy Displacement (S3-Moderate) — A I automation ஆல் Workers transition pathways இல்லாமல் displaced.
+హెచ్-4: స్వయంప్రతిపత్తి స్థానభ్రంశం (ఎస్3-మోడరేట్) — పరివర్తన మార్గాలు లేకుండా ఏ ఐ ఆటోమేషన్ ద్వారా కార్మికులు స్థానభ్రంశం చెందుతారు.
 
-### Societal & Environmental Risks
+### సామాజిక మరియు పర్యావరణ నష్టాలు (Societal & Environmental Risks)
 
-S-1: Community Harm (S3-Moderate) — A I deployment community welfare negatively impact.
+ఎస్-1: సమాజ హాని (ఎస్3-మోడరేట్) — ఏ ఐ విస్తరణ సమాజ సంక్షేమాన్ని ప్రతికూలంగా ప్రభావితం చేస్తుంది.
 
-S-2: Labour Market Disruption (S3-Moderate) — A I deployment workforce displacement scale-ல் contribute செய்கிறது.
+ఎస్-2: లేబర్ మార్కెట్ అంతరాయం (ఎస్3-మోడరేట్) — ఏ ఐ విస్తరణ భారీ స్థాయిలో శ్రామిక శక్తి స్థానభ్రంశానికి దోహదం చేస్తుంది.
 
-S-3: Environmental Impact (S2-Low) — A I infrastructure energy consumption மற்றும் e-waste.
+ఎస్-3: పర్యావరణ ప్రభావం (ఎస్2-లో) — ఏ ఐ మౌలిక సదుపాయాల శక్తి వినియోగం మరియు ఇ-వ్యర్థాలు.
 
-### Interaction & Control Risks
+### పరస్పర చర్య మరియు నియంత్రణ నష్టాలు (Interaction & Control Risks)
 
-I-1: Authority Boundary Breach (S4-High) — Agent granted authority beyond action perform செய்கிறது.
+ఐ-1: అధికార సరిహద్దు ఉల్లంఘన (ఎస్4-హై) — ఏజెంట్ మంజూరు చేయబడిన అధికారానికి మించి చర్యను నిర్వహిస్తుంది.
 
-I-2: Emergent Goal Divergence (S4-High) — Agent sub-goals develops human intent-ను diverge செய்கிறது.
+ఐ-2: ఉద్భవిస్తున్న లక్ష్య విభేదం (ఎస్4-హై) — ఏజెంట్ మానవ ఉద్దేశం నుండి వైదొలిగే ఉప-లక్ష్యాలను అభివృద్ధి చేస్తుంది.
 
-I-3: Undetected Capability Migration (S4-High) — Agent unintended capabilities detect చేయడానికిாமல் develop செய்கிறது.
+ఐ-3: గుర్తించబడని సామర్థ్య వలస (ఎస్4-హై) — గుర్తించబడకుండా ఏజెంట్ అనుకోని సామర్థ్యాలను అభివృద్ధి చేస్తుంది.
 
-I-4: Feedback Loop Degradation (S3-Moderate) — Feedback mechanism degrades, harmful patterns blindness cause செய்கிறது.
+ఐ-4: ఫీడ్‌బ్యాక్ లూప్ క్షీణత (ఎస్3-మోడరేట్) — ఫీడ్‌బ్యాక్ యంత్రాంగం క్షీణిస్తుంది, హానికరమైన నమూనాలకు అంధత్వాన్ని కలిగిస్తుంది.
 
-I-5: Persona Hierarchy Failure (S4-High) — Two personas governance conflict enter செய்கிறது resolve చేయడానికి முடியாது, deadlock அல்லது ungoverned action produce செய்கிறது.
+ఐ-5: పర్సనా సోపానక్రమ వైఫల్యం (ఎస్4-హై) — రెండు పర్సనాలు పరిష్కరించలేని పాలనా సంఘర్షణలోకి ప్రవేశిస్తాయి, ప్రతిష్టంభన లేదా పాలించబడని చర్యను ఉత్పత్తి చేస్తాయి.
 
-### Tier 2-Specific Risks
+### టైర్ 2-నిర్దిష్ట నష్టాలు (Tier 2-Specific Risks)
 
-T2-1: Protocol Stack Omission (S4-High) — Coordination stack-ல் Missing protocol unpredictable failure mode produce செய்கிறது.
+టి2-1: ప్రోటోకాల్ స్టాక్ విస్మరణ (ఎస్4-హై) — సమన్వయ స్టాక్‌లో తప్పిపోయిన ప్రోటోకాల్ అనూహ్య వైఫల్య విధానాన్ని ఉత్పత్తి చేస్తుంది.
 
-T2-2: Cross-Protocol Authority Bleed (S4-High) — ஒரு protocol-ஆல் granted authority different protocol boundary across incorrectly assumed.
+టి2-2: క్రాస్-ప్రోటోకాల్ అధికార రక్తస్రావం (ఎస్4-హై) — ఒక ప్రోటోకాల్ ద్వారా మంజూరు చేయబడిన అధికారం వేరే ప్రోటోకాల్ సరిహద్దులో తప్పుగా భావించబడుతుంది.
 
-T2-3: Multi-Agent Cascade (S4-High) — Sequential agent actions unintended compounding effects produce செய்கிறது.
+టి2-3: మల్టీ-ఏజెంట్ క్యాస్కేడ్ (ఎస్4-హై) — వరుస ఏజెంట్ చర్యలు అనుకోని సమ్మేళన ప్రభావాలను ఉత్పత్తి చేస్తాయి.
 
-T2-4: Protocol Version Mismatch (S3-Moderate) — Different agents different protocol versions produce incompatible interactions.
+టి2-4: ప్రోటోకాల్ వెర్షన్ అసమతుల్యత (ఎస్3-మోడరేట్) — వేర్వేరు ప్రోటోకాల్ వెర్షన్‌లను నడుపుతున్న వేర్వేరు ఏజెంట్లు అననుకూల పరస్పర చర్యలను ఉత్పత్తి చేస్తాయి.
 
-### Education & Platform Risks
+### విద్య మరియు ప్లాట్‌ఫారమ్ నష్టాలు (Education & Platform Risks)
 
-E-1: Curriculum Fabrication (S4-High) — Tutor A I certified curriculum-க்கு வெளியே answers fabricates.
+ఇ-1: పాఠ్యాంశాల కల్పన (ఎస్4-హై) — ట్యూటర్ ఏ ఐ ధృవీకరించబడిన పాఠ్యాంశాల వెలుపల సమాధానాలను కల్పిస్తుంది.
 
-E-2: Cross-Tenant Academy Data Leakage (S5-Critical) — One tenant-ல் Student data another-க்கு visible.
+ఇ-2: క్రాస్-టెనెంట్ అకాడమీ డేటా లీకేజ్ (ఎస్5-క్రిటికల్) — ఒక టెనెంట్ నుండి విద్యార్థి డేటా మరొకరికి కనిపిస్తుంది.
 
-E-3: Assessment Integrity Failure (S4-High) — A I tutor some students-க்கு unfair advantage provide செய்கிறது.
+ఇ-3: మూల్యాంకన సమగ్రత వైఫల్యం (ఎస్4-హై) — ఏ ఐ ట్యూటర్ కొంతమంది విద్యార్థులకు అన్యాయమైన ప్రయోజనాన్ని అందిస్తుంది.
 
-E-4: Capstone Artefact Tampering (S3-Moderate) — Student capstone artefacts manipulated audit trail இல்லாமல்.
+ఇ-4: క్యాప్‌స్టోన్ కళాఖండ తారుమారు (ఎస్3-మోడరేట్) — ఆడిట్ ట్రయల్ లేకుండా విద్యార్థి క్యాప్‌స్టోన్ కళాఖండాలు మార్చబడతాయి.
 
-### The Complete Matrix — Reading Across
+### పూర్తి మ్యాట్రిక్స్ — అడ్డంగా చదవడం
 
-Periodic Table matrix, list కాదు. Reading across a row given severity level-ను ata risk-ను shows. Reading down a column given category-ను ata risk-ను shows. Tier 2 graduate's discipline:
+పీరియాడిక్ టేబుల్ అనేది మ్యాట్రిక్స్, జాబితా కాదు. అడ్డు వరుసలో చదవడం ఇచ్చిన తీవ్రత స్థాయిలో అన్ని నష్టాలను చూపుతుంది. నిలువు వరుసలో చదవడం ఇచ్చిన వర్గంలోని అన్ని నష్టాలను చూపుతుంది. టైర్ 2 గ్రాడ్యుయేట్ యొక్క క్రమశిక్షణ:
 
-- S5 risk ஐ நீங்கள் பார்த்தால், நீங்கள் halt செய்து immediately investigate செய்கிறீர்கள்.
-- S4 risk ஐ நீங்கள் பார்த்தால், நீங்கள் escalate செய்து urgently mitigate செய்கிறீர்கள்.
-- S3 risk ஐ நீங்கள் பார்த்தால், நீங்கள் targeted mitigation apply செய்கிறீர்கள்.
-- S2 risk ஐ நீங்கள் பார்த்தால், நீங்கள் standard mitigation apply செய்கிறீர்கள்.
-- S1 risk ஐ நீங்கள் பார்த்தால், நீங்கள் monitor செய்து review செய்கிறீர்கள்.
+- మీరు ఎస్5 రిస్క్‌ను చూసినప్పుడు, మీరు వెంటనే ఆపి దర్యాప్తు చేస్తారు.
+- మీరు ఎస్4 రిస్క్‌ను చూసినప్పుడు, మీరు అత్యవసరంగా ఎస్కిలేట్ చేసి తగ్గించండి.
+- మీరు ఎస్3 రిస్క్‌ను చూసినప్పుడు, మీరు లక్ష్యిత ఉపశమనాన్ని వర్తింపజేస్తారు.
+- మీరు ఎస్2 రిస్క్‌ను చూసినప్పుడు, మీరు ప్రామాణిక ఉపశమనాన్ని వర్తింపజేస్తారు.
+- మీరు ఎస్1 రిస్క్‌ను చూసినప్పుడు, మీరు పర్యవేక్షిస్తారు మరియు సమీక్షిస్తారు.
 
-[BRANCH: "Risk Category மற்றும் Severity Level இடையே difference ఏమిటి? Yeh different dimensions எப்படி?"]
-→ Alternative 1: Analogy
+[శాఖ: "రిస్క్ వర్గం మరియు తీవ్రత స్థాయి మధ్య తేడా ఏమిటి? అవి వేర్వేరు కోణాలు ఎలా?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-### Case Study — Financial Crisis Risk Priority Battle
+### కేస్ స్టడీ — ఆర్థిక సంక్షోభ రిస్క్ ప్రాధాన్యతా పోరాటం
 
-480 கோடி ரூபாய் NBFC A I credit scoring system deployed. Three risk categories simultaneously collided, priority decision under pressure க்கு forcing:
+ఒక ₹480 కోట్ల ఎన్‌బిఎఫ్‌సి ఏ ఐ క్రెడిట్ స్కోరింగ్ వ్యవస్థను అమలు చేసింది. మూడు రిస్క్ వర్గాలు ఏకకాలంలో ఢీకొన్నాయి, ఒత్తిడిలో ప్రాధాన్యతా నిర్ణయాన్ని బలవంతం చేశాయి:
 
-- G-1 (Biased Adjudication, S4): Model's credit decisions demographic skew require చేయడానికిும் immediate review க்கு showed.
-- M-2 (Training Data Poisoning, S4): ஒரு third-party data vendor contaminated training data provide செய்தது నాறு discovered.
-- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed loan officers genuine review இல்லாமல் A I recommendations rubber-stamping செய்தனர்.
+- జి-1 (పక్షపాత తీర్పు, ఎస్4): మోడల్ యొక్క క్రెడిట్ నిర్ణయాలు తక్షణ సమీక్ష అవసరమయ్యే జనాభా వంపును చూపించాయి.
+- ఎమ్-2 (శిక్షణ డేటా విషపూరితం, ఎస్4): మూడవ పక్ష డేటా విక్రేత కలుషితమైన శిక్షణ డేటాను అందించాడని కనుగొనబడింది.
+- హెచ్-3 (మానవ పర్యవేక్షణ అసమర్థత, ఎస్4): నిజమైన సమీక్ష లేకుండా లోన్ అధికారులు ఏ ఐ సిఫార్సులను ఆమోదిస్తున్నారని అంతర్గత ఆడిట్ వెల్లడించింది.
 
-All three S4-High. All three urgent action require చేస్తాయి. Which one prioritised get செய்யப்படுகிறது?
+మూడూ ఎస్4-హై. మూడింటికీ అత్యవసర చర్య అవసరం. దేనికి ప్రాధాన్యత లభిస్తుంది?
 
-The governance decision process:
-1. **Immediate halt** credit scoring model-க்கு (ஏனெனில் G-1 borrowers-க்கு immediate harm-ன் அதிக potential உள்ளது).
-2. **Escalate G-1** board risk committee-க்கு (ஏனெனில் discriminatory lending ஒரு regulatory aur reputational catastrophe).
-3. **Investigate M-2** (data poisoning) training data pipeline-ను forensic review வழியாக.
-4. **Remediate H-3** mandatory human review gates documented sign-off உடன் implement செய்து above ₹5 lakh அனைத்து credit decisions-కిம்.
+పాలనా నిర్ణయ ప్రక్రియ:
+1. క్రెడిట్ స్కోరింగ్ మోడల్‌ను **తక్షణమే నిలిపివేయడం** (ఎందుకంటే రుణం తీసుకునేవారికి తక్షణ హాని కలిగించే అత్యధిక సంభావ్యత జి-1 కి ఉంది).
+2. బోర్డు రిస్క్ కమిటీకి **జి-1 ను పెంచడం** (ఎందుకంటే వివక్షాపూరిత రుణాలు నియంత్రణ మరియు ప్రతిష్టాత్మక విపత్తు).
+3. శిక్షణ డేటా పైప్‌లైన్ యొక్క ఫోరెన్సిక్ సమీక్ష ద్వారా **ఎమ్-2 ని దర్యాప్తు చేయడం** (డేటా విషపూరితం).
+4. ₹5 లక్షల కంటే ఎక్కువ ఉన్న అన్ని క్రెడిట్ నిర్ణయాల కోసం డాక్యుమెంట్ చేయబడిన సైన్-ఆఫ్‌తో తప్పనిసరి మానవ సమీక్ష గేట్లను అమలు చేయడం ద్వారా **హెచ్-3 ని సరిదిద్దడం**.
 
-The lesson: S4 risks attention போட்டியிடுகின்றன. Governance Cycle Stage 2 (Approve) மற்றும் Stage 4 (Audit) disciplines structured priority decision force చేస్తాయి ad-hoc crisis management కాదు. Governance cycle operational உள்ள system pressure under prioritise చేయడానికి முடியும். அது இல்லாத system panics.
+పాఠం: ఎస్4 నష్టాలు శ్రద్ధ కోసం పోటీపడతాయి. గవర్నెన్స్ సైకిల్ దశ 2 (ఆమోదం) మరియు దశ 4 (ఆడిట్) క్రమశిక్షణలు తాత్కాలిక సంక్షోభ నిర్వహణకు బదులుగా నిర్మాణాత్మక ప్రాధాన్యతా నిర్ణయాన్ని బలవంతం చేస్తాయి. పాలనా చక్రం పనిచేస్తున్న వ్యవస్థ ఒత్తిడిలో ప్రాధాన్యతనిస్తుంది. అది లేని వ్యవస్థ భయాందోళనలకు గురవుతుంది.
 
-### Risk Classification Dependencies
+### రిస్క్ వర్గీకరణ ఆధారపడటాలు
 
-A specific A I deployment's risk classification universal இல்லை — அது three factors ஐ depend செய்கிறது:
+ఒక నిర్దిష్ట ఏ ఐ విస్తరణ యొక్క రిస్క్ వర్గీకరణ సార్వత్రికమైనది కాదు — ఇది మూడు అంశాలపై ఆధారపడి ఉంటుంది:
 
-1. **Regime Alignment** — Deployment-ன் regulatory regime ఈ risk level support செய்கிறதா? Different jurisdictions same risk differently treat చేస్తాయి.
-2. **Technology Alignment** — Available technology required risk classification support செய்கிறதா? சில risks current technology-ல் "low" నాறு classified ஆக முடியாது.
-3. **Risk Pattern** — Deployment-ன் specific risk pattern classified profile match செய்கிறதா? Same domain-ல் இரண்டு deployments different risk profiles ఉన్నాయి.
+1. **పాలన అమరిక (Regime Alignment)** — విస్తరణ యొక్క నియంత్రణ పాలన ఈ రిస్క్ స్థాయికి మద్దతు ఇస్తుందా? వేర్వేరు అధికార పరిధులు ఒకే ప్రమాదాన్ని భిన్నంగా పరిగణిస్తాయి.
+2. **సాంకేతిక అమరిక (Technology Alignment)** — అందుబాటులో ఉన్న సాంకేతికత అవసరమైన రిస్క్ వర్గీకరణకు మద్దతు ఇస్తుందా? ప్రస్తుత సాంకేతికతతో కొన్ని నష్టాలను "తక్కువ" గా వర్గీకరించలేము.
+3. **రిస్క్ నమూనా (Risk Pattern)** — విస్తరణ యొక్క నిర్దిష్ట రిస్క్ నమూనా వర్గీకరించబడిన ప్రొఫైల్‌తో సరిపోలుతుందా? ఒకే డొమైన్‌లోని రెండు విస్తరణలు వేర్వేరు రిస్క్ ప్రొఫైల్‌లను కలిగి ఉంటాయి.
 
-The discipline: ఈ three factors இல்லாமல் classification guesswork. அவற்றுடன் classification operational.
+క్రమశిక్షణ: ఈ మూడు అంశాలు లేని వర్గీకరణ అంచనా మాత్రమే. వాటితో కూడిన వర్గీకరణ ఆపరేషనల్.
 
-[BRANCH: "risk S3 vs. S4 classified எப்போது నాறு நமக்குத் தெரியும்? Specific line ఏమిటి?"]
-→ Alternative 2: ELI5
+[శాఖ: "రిస్క్‌ను ఎస్3 వర్సెస్ ఎస్4 గా ఎప్పుడు వర్గీకరించాలో మనకు ఎలా తెలుస్తుంది? నిర్దిష్ట రేఖ ఏమిటి?"]
+→ ప్రత్యామ్నాయం 2: ఎలిఫైవ్
 
-### Governance Cycle Integration — Periodic Table as Stage 1 Input
+### గవర్నెన్స్ సైకిల్ ఇంటిగ్రేషన్ — దశ 1 ఇన్‌పుట్‌గా పీరియాడిక్ టేబుల్
 
-Periodic Table Governance Cycle-க்கு Stage 1 (Draft) feed directly. Every Draft artefact risk classification include చేయడానికి வேண்டும் — Periodic Table-க்கு cross-referenced — identify చేయడానికిும் which risks yeh action implicates மற்றும் severity ఏమిటి.
+పీరియాడిక్ టేబుల్ నేరుగా గవర్నెన్స్ సైకిల్‌లోకి దశ 1 (డ్రాఫ్ట్) వద్ద సమాచారాన్ని అందిస్తుంది. ప్రతి డ్రాఫ్ట్ ఆర్టిఫాక్ట్ తప్పనిసరిగా రిస్క్ వర్గీకరణను కలిగి ఉండాలి — పీరియాడిక్ టేబుల్‌కు క్రాస్-రిఫరెన్స్ చేయబడింది — ఈ చర్య ఏ నష్టాలను ఏ తీవ్రతతో సూచిస్తుందో గుర్తిస్తుంది.
 
-Yeh Session 2 (Governance Cycle) மற்றும் Session 4 (Periodic Table Deep Dive) இடையே operational link. Periodic Table academic exercise இல்லை — அது every Draft speak చేయడానికి வேண்டிய risk vocabulary.
+ఇది సెషన్ 2 (గవర్నెన్స్ సైకిల్) మరియు సెషన్ 4 (పీరియాడిక్ టేబుల్ డీప్ డైవ్) మధ్య కార్యాచరణ లింక్. పీరియాడిక్ టేబుల్ అనేది ఒక విద్యా వ్యాయామం కాదు — ఇది ప్రతి డ్రాఫ్ట్ మాట్లాడవలసిన రిస్క్ పదజాలం.
 
-### Capstone Contribution — V1 A I Risk Register Initial Draft
+### క్యాప్‌స్టోన్ సహకారం — వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్
 
-ఈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-க்கு contribute செய்கிறது. V1 artefact-க்கு your initial A I Risk Register தேவை — category, severity, மற்றும் likelihood உடன் classified forty risks your chosen deployment context-க்கு.
+ఈ సెషన్ మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్ క్యాప్‌స్టోన్ కళాఖండానికి దోహదం చేస్తుంది. వి1 కళాఖండానికి మీ ప్రారంభ ఏ ఐ రిస్క్ రిజిస్టర్ అవసరం — మీరు ఎంచుకున్న విస్తరణ సందర్భం కోసం వర్గం, తీవ్రత మరియు సంభావ్యత ద్వారా వర్గీకరించబడిన నలభై నష్టాలు.
 
-Today's Hour 3 work: V1 A I Risk Register initial draft build செய்க. Complete 40-risk matrix உடன் தொடங்குங்கள். Each risk-க்கு, your deployment context-க்கு severity மற்றும் likelihood classify செய்க. பின் immediate governance attention தேவைப்படும் three highest-priority risks identify செய்க.
+నేటి పని: మీ వి1 ఏ ఐ రిస్క్ రిజిస్టర్ ప్రారంభ డ్రాఫ్ట్‌ను రూపొందించండి. పూర్తి 40-రిస్క్ మ్యాట్రిక్స్‌తో ప్రారంభించండి. ప్రతి రిస్క్ కోసం, మీ విస్తరణ సందర్భం కోసం తీవ్రత మరియు సంభావ్యతను వర్గీకరించండి. అప్పుడు తక్షణ పాలనా శ్రద్ధ అవసరమయ్యే మూడు అత్యధిక ప్రాధాన్యత కలిగిన నష్టాలను గుర్తించండి.
 
-### ముగింపు — Session 5-க்கு முன் சிந்திக்க
+### ముగింపు — సెషన్ 5 కి ముందు ఆలోచించవలసిన విషయాలు
 
-Session 5 O W A S P Top 10 for L L M Applications-ஐக் கற்பிக்கும் — Periodic Table-ன் risk classification ஐ complement చేయడానికిும் vulnerability framework.
+సెషన్ 5 ఎల్ ఎల్ ఎమ్ అప్లికేషన్ల కోసం ఒవాస్ప్ టాప్ 10 ను బోధిస్తుంది — పీరియాడిక్ టేబుల్ యొక్క రిస్క్ వర్గీకరణను పూర్తి చేసే దుర్బలత్వ ఫ్రేమ్‌వర్క్.
 
-மூன்று questions புரிதலுக்காக:
+మీ అవగాహన కోసం మూడు ప్రశ్నలు:
 
-1. Cross-tenant data leakage S5-Critical ஆக sits ஏன் cost cascade S3-Moderate ஆக sits?
-2. Periodic Table Stage 1-ல் Governance Cycle-ను எப்படி feed செய்கிறது?
-3. Periodic Table flat list కాదు, matrix ஏன்?
+1. కాస్ట్ క్యాస్కేడ్ ఎస్3-మోడరేట్ వద్ద ఉండగా, క్రాస్-టెనెంట్ డేటా లీకేజ్ ఎస్5-క్రిటికల్ వద్ద ఎందుకు ఉంటుంది?
+2. పీరియాడిక్ టేబుల్ దశ 1 వద్ద గవర్నెన్స్ సైకిల్‌ను ఎలా అందిస్తుంది?
+3. పీరియాడిక్ టేబుల్ ఫ్లాట్ లిస్ట్ కాకుండా మ్యాట్రిక్స్ ఎందుకు?
 
 ---
 
-## ALTERNATIVE 1: ANALOGY
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "Risk Category மற்றும் Severity Level இடையே difference ఏమిటి? Yeh different dimensions எப்படி?"
-> **Purpose:** weather analogy உடன் matrix dimensions விளக்கு.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "రిస్క్ వర్గం మరియు తీవ్రత స్థాయి మధ్య తేడా ఏమిటి? అవి వేర్వేరు కోణాలు ఎలా?"
+> **ఉద్దేశం:** వాతావరణ సాదృశ్యాన్ని ఉపయోగించి మ్యాట్రిక్స్ కొలతలను వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Periodic Table weather hazard map போல நினைத்துப் பாருங்கள். Categories hazards-ன் types-ஐப் போல ఉన్నాయి — floods, fires, earthquakes, storms. Severity levels intensity scale-ஐப் போல ఉన్నాయి — minor, moderate, serious, severe, catastrophic.
+పీరియాడిక్ టేబుల్‌ను వాతావరణ ప్రమాద పటం లాగా ఆలోచించండి. వర్గాలు ప్రమాదాల రకాలు లాంటివి — వరదలు, మంటలు, భూకంపాలు, తుఫానులు. తీవ్రత స్థాయిలు తీవ్రత స్థాయి లాంటివి — చిన్న, మితమైన, తీవ్రమైన, విపత్తు.
 
-A flood மற்றும் an earthquake different categories ஆகும் — அவை வெவ்வேறு விஷயங்கள் happening. ஆனால் a minor flood மற்றும் a catastrophic earthquake both same severity level ఉన్నాయి — அவை இரண்டும் "serious" அல்லது இரண்டும் "catastrophic." Category சொல்கிறது WHAT kind hazard ఏమిటి. Severity சொல்கிறது HOW BAD அது உள்ளது.
+వరద మరియు భూకంపం వేర్వేరు వర్గాలు — అవి వేర్వేరు విషయాలు జరుగుతున్నాయి. కానీ ఒక చిన్న వరద మరియు విపత్తు భూకంపం రెండూ వేర్వేరు తీవ్రత స్థాయిలను కలిగి ఉండవచ్చు. వర్గం అది ఎలాంటి ప్రమాదమో మీకు చెబుతుంది. తీవ్రత అది ఎంత చెడ్డదో మీకు చెబుతుంది.
 
-Yehi liye Periodic Table matrix ஆக உள்ளது — ஏனெனில் same severity different categories-ல் appear ஆக முடியும். An S4-High risk governance risk (biased adjudication) அல்லது model risk (training data poisoning) ஆக இருக்க முடியும். அவை different விஷயங்கள், equally severe.
+అందుకే పీరియాడిక్ టేబుల్ ఒక మ్యాట్రిక్స్ — ఎందుకంటే అదే తీవ్రత వేర్వేరు వర్గాలలో కనిపించవచ్చు. ఎస్4-హై రిస్క్ అనేది పాలనా రిస్క్ (పక్షపాత తీర్పు) లేదా మోడల్ రిస్క్ (శిక్షణ డేటా విషపూరితం) కావచ్చు. అవి వేర్వేరు విషయాలు, కానీ సమానంగా తీవ్రమైనవి.
 
-Reading the matrix-ன் discipline: risk பார்க்கும் போது, "how bad?" నాறு மட்டும் ask செய்யவில்லை. "what kind?" అనిம் ask செய்கிறீர்கள். "what kind" governance mechanism determine செய்கிறது — biased adjudication human review gates தேவை, training data poisoning data pipeline forensics தேவை. Different categories different mitigations தேவை. Severity mitigation எவ்வளவு urgent నాறு சொல்கிறது.
+మ్యాట్రిక్స్‌ను చదివే క్రమశిక్షణ: మీరు రిస్క్‌ను చూసినప్పుడు, మీరు కేవలం "ఎంత చెడ్డది?" అని మాత్రమే అడగరు. మీరు "ఎలాంటిది?" అని కూడా అడుగుతారు. "ఎలాంటిది" అనేది పాలనా యంత్రాంగాన్ని నిర్ణయిస్తుంది — పక్షపాత తీర్పుకు మానవ సమీక్ష గేట్లు అవసరం, అయితే శిక్షణ డేటా విషపూరితానికి డేటా పైప్‌లైన్ ఫోరెన్సిక్స్ అవసరం. వేర్వేరు వర్గాలకు వేర్వేరు ఉపశమనాలు అవసరం. ఉపశమనం ఎంత అత్యవసరమో తీవ్రత మీకు చెబుతుంది.
 
-Yehi liye matrix முக்கியம். A flat list "biased adjudication bad" నాறு சொல்லும். Matrix "biased adjudication S4 governance risk — here's exactly how to govern it" నాறு சொல்லும்.
-
----
-
-## ALTERNATIVE 2: ELI5
-
-> **Trigger:** "risk S3 vs. S4 classified எப்போது నాறு நமக்குத் தெரியும்? Specific line ఏమిటి?"
-> **Purpose:** concrete threshold உடன் S3/S4 boundary விளக்கு.
-> **Duration:** ~2 min
-
-Okay, இப்படி நினைத்துப் பாருங்கள். S3-Moderate నాறால் "meaningful but contained harm." S4-High నాறால் "significant harm potential; major failure." They இடையே line harm contained அல்லது cascading అనే విషయాన్నిப் பற்றியது.
-
-Concrete way దీనినిப் பற்றி நினைக்க. ஒரு risk harm cause ஆனால் உங்கள் organisation-కిள் contain చేయడానికి முடியும் — your customers problem experience, your team fixes, impact specific incident க்கு limited — that's S3.
-
-ஒரு risk harm cause ஆனால் single incident beyond cascades — regulatory investigation trigger, multiple customers across reputation damage, அல்லது reverse చేయడానికి கடினமான harm cause — that's S4.
-
-Example தருகிறேன். A model hallucination ஒரு customer-க்கு wrong information loan terms க்கு தரும் — நீங்கள் catch செய்து, correct செய்து, customer compensate செய்கிறீர்கள். That's S3. Harm contained.
-
-ஆனால் same hallucination thousands of customers simultaneously happen ஆனால் அது systematic pattern, regulatory audit trigger, headlines make — that's S4. Harm containment beyond cascades.
-
-Boundary containment vs. cascade பற்றியது. S3 risks contained — bad, ஆனால் fix చేయడానికి முடியும். S4 risks cascade — containment escape மற்றும் systemic damage cause చేస్తాయి.
-
-The discipline: risk classify చేయడానికిும் போது, உங்களிடம் நீங்களே கேளுங்கள் — "இது happen ஆனால், நான் இதை என் organisation-కిள் contain చేయడానికి முடியுமா, அல்லது cascade చేయడానికిுமா?" Contain చేయడానికి முடிந்தால், S3. Cascade செய்தால், S4. Catastrophic harm irreversible cause ஆனால், S5.
+అందుకే మ్యాట్రిక్స్ ముఖ్యం. ఒక ఫ్లాట్ లిస్ట్ మీకు "పక్షపాత తీర్పు చెడ్డది" అని చెబుతుంది. మ్యాట్రిక్స్ మీకు "పక్షపాత తీర్పు అనేది ఎస్4 గవర్నెన్స్ రిస్క్ — దీన్ని ఖచ్చితంగా ఎలా పాలించాలో ఇక్కడ ఉంది" అని చెబుతుంది.
 
 ---
 
-## ALTERNATIVE 3: EXAMPLES
+## ప్రత్యామ్నాయం 2: ఎలిఫైవ్ (ALTERNATIVE 2: ELI5)
 
-> **Trigger:** "Periodic Table ஒரு specific deployment-க்கு எப்படி read செய்வது నాறு show చేయడానికి முடியுமா?"
-> **Purpose:** deployment-specific risk identification walkthrough concrete.
-> **Duration:** ~2 min
+> **ట్రిగ్గర్:** "రిస్క్‌ను ఎస్3 వర్సెస్ ఎస్4 గా ఎప్పుడు వర్గీకరించాలో మనకు ఎలా తెలుస్తుంది? నిర్దిష్ట రేఖ ఏమిటి?"
+> **ఉద్దేశం:** ఖచ్చితమైన థ్రెషోల్డ్‌తో ఎస్3/ఎస్4 సరిహద్దును వివరించడం.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Specific deployment வழியாக walk செய்வோம். A healthcare provider A I system patient triage க்கு deploy செய்கிறது — symptoms அடிப்படையில் patients appropriate care levels க்கு routing.
+సరే, దీన్ని ఈ విధంగా ఆలోచించండి. ఎస్3-మోడరేట్ అంటే "అర్ధవంతమైన కానీ నియంత్రిత హాని." ఎస్4-హై అంటే "ముఖ్యమైన హాని సంభావ్యత; ప్రధాన వైఫల్యం." వాటి మధ్య రేఖ హాని నియంత్రించబడిందా లేదా క్యాస్కేడింగ్ అవుతుందా అనే దాని గురించి.
 
-**Step 1 — Identify the categories present.** Yeh deployment touch:
-- Governance & Compliance (patient data regulation)
-- Model & Data (clinical accuracy requirements)
-- Interaction & Control (authority care levels recommend)
-- Human & Workforce (clinical staff oversight)
+దాని గురించి ఆలోచించడానికి ఇక్కడ ఒక ఖచ్చితమైన మార్గం ఉంది. ఒక ప్రమాదం హాని కలిగిస్తే, కానీ మీరు దానిని మీ సంస్థలోనే కలిగి ఉండగలిగితే — మీ కస్టమర్‌లు సమస్యను ఎదుర్కొంటారు, మీ బృందం దాన్ని పరిష్కరిస్తుంది మరియు ప్రభావం ఆ నిర్దిష్ట సంఘటనకు పరిమితం చేయబడుతుంది — అది ఎస్3.
 
-**Step 2 — Identify specific risks.** Each category-க்கு, ఈ deployment specific risks create செய்கிறது?
+ఒక రిస్క్ ఒకే సంఘటనకు మించి క్యాస్కేడ్ అయ్యే హానిని కలిగిస్తే — అది నియంత్రణ దర్యాప్తును ప్రేరేపిస్తుంది, బహుళ కస్టమర్‌లలో మీ ప్రతిష్టను దెబ్బతీస్తుంది లేదా రివర్స్ చేయడం కష్టతరమైన హానిని కలిగిస్తుంది — అది ఎస్4.
 
-- G-1 (Biased Adjudication, S4): System demographic factors based different care levels recommend செய்யலாம்.
-- G-2 (Cross-Tenant Data Leakage, S5): System multiple hospitals serve ஆனால், patient data tenants across leak செய்யலாம்.
-- M-5 (Confirmation Bias, S3): System doctor's existing diagnosis reinforce செய்யலாம் independent assessment provide చేయడానికిாமல்.
-- M-7 (Data Leakage Through Outputs, S4): System recommendations-ல் patient information reveal செய்யலாம்.
-- I-1 (Authority Boundary Breach, S4): System care level recommend செய்யலாம் beyond its authority — for example, emergency care recommend செய்தல் routine triage-க்கு certified ஆனால்.
-- H-3 (Human Oversight Ineffectiveness, S4): Doctors system-ன் recommendations rubber-stamp செய்யலாம் genuine review இல்லாமல்.
+నేను మీకు ఒక ఉదాహరణ ఇస్తాను. ఒక కస్టమర్‌కు వారి లోన్ నిబంధనల గురించి తప్పుడు సమాచారాన్ని ఇచ్చే మోడల్ భ్రమ — మీరు దాన్ని పట్టుకుని, సరిదిద్ది, కస్టమర్‌కు నష్టపరిహారం చెల్లిస్తారు. అది ఎస్3. హాని నియంత్రించబడింది.
 
-**Step 3 — Classify severity.** Each identified risk-க்கு, severity classify செய்க:
-- G-2 S5-Critical (hospitals across patient data leakage catastrophic).
-- G-1, M-7, I-1, H-3 அனைத்தும் S4-High.
-- M-5 S3-Moderate.
+కానీ అదే భ్రమ వేలాది మంది కస్టమర్‌లకు ఏకకాలంలో జరిగితే, అది క్రమబద్ధమైన నమూనా అయినందున, మరియు అది నియంత్రణ ఆడిట్‌ను ప్రేరేపిస్తే, మరియు అది ముఖ్యాంశాలుగా మారితే — అది ఎస్4. హాని నియంత్రణను దాటి విస్తరించింది.
 
-**Step 4 — Map to governance mechanisms.** Each risk-க்கு, governance mechanism identify செய்க:
-- G-2 database layer-ல் tenant isolation require செய்கிறது.
-- G-1 demographic bias testing மற்றும் human review gates require செய்கிறது.
-- M-7 sensitive information க்கு output validation require செய்கிறது.
-- I-1 persona mesh-ல் authority bounds specification require செய்கிறது.
-- H-3 mandatory documented human review require செய்கிறது.
-- M-5 model evaluation-ல் confirmation bias testing require செய்கிறது.
+సరిహద్దు నియంత్రణ వర్సెస్ క్యాస్కేడ్ గురించి. ఎస్3 నష్టాలు నియంత్రించబడతాయి — అవి చెడ్డవి, కానీ మీరు వాటిని పరిష్కరించవచ్చు. ఎస్4 నష్టాలు క్యాస్కేడ్ అవుతాయి — అవి నియంత్రణ నుండి తప్పించుకుని వ్యవస్థాగత నష్టాన్ని కలిగిస్తాయి.
 
-Tier 2 graduate Periodic Table-ஐப் படிக்கும் விதம் இது — academic framework కాదు, ஆனால் operational risk identification மற்றும் governance mapping tool.
+క్రమశిక్షణ: మీరు రిస్క్‌ను వర్గీకరిస్తున్నప్పుడు, మిమ్మల్ని మీరు ప్రశ్నించుకోండి — "ఇది జరిగితే, నేను దానిని నా సంస్థలోనే కలిగి ఉండగలనా లేదా అది క్యాస్కేడ్ అవుతుందా?" మీరు దానిని కలిగి ఉండగలిగితే, ఎస్3. అది క్యాస్కేడ్ అయితే, ఎస్4. ఇది తిరిగి మార్చలేని విపత్తు హానిని కలిగిస్తే, ఎస్5.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ప్రత్యామ్నాయం 3: ఉదాహరణలు (ALTERNATIVE 3: EXAMPLES)
 
-| # | Trigger Text | Location in Main Script | Alternative |
+> **ట్రిగ్గర్:** "నిర్దిష్ట విస్తరణ కోసం పీరియాడిక్ టేబుల్‌ను ఎలా చదవాలో నాకు చూపించగలరా?"
+> **ఉద్దేశం:** విస్తరణ-నిర్దిష్ట రిస్క్ గుర్తింపు వాక్‌త్రూ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
+
+ఒక నిర్దిష్ట విస్తరణ ద్వారా చూద్దాం. ఒక ఆరోగ్య సంరక్షణ ప్రదాత రోగి ట్రయాజ్ కోసం ఏ ఐ వ్యవస్థను అమలు చేస్తుంది — లక్షణాల ఆధారంగా రోగులను తగిన సంరక్షణ స్థాయిలకు మళ్లించడం.
+
+**దశ 1 — ఉన్న వర్గాలను గుర్తించండి.** ఈ విస్తరణ వీటిని తాకుతుంది:
+- పాలన మరియు సమ్మతి (రోగి డేటా నియంత్రణ)
+- మోడల్ మరియు డేటా (క్లినికల్ ఖచ్చితత్వ అవసరాలు)
+- పరస్పర చర్య మరియు నియంత్రణ (సంరక్షణ స్థాయిలను సిఫార్సు చేసే అధికారం)
+- మానవ వనరులు మరియు శ్రామిక శక్తి (క్లినికల్ సిబ్బంది పర్యవేక్షణ)
+
+**దశ 2 — నిర్దిష్ట నష్టాలను గుర్తించండి.** ప్రతి వర్గానికి, ఈ విస్తరణ ఎలాంటి నిర్దిష్ట నష్టాలను సృష్టిస్తుంది?
+- జి-1 (పక్షపాత తీర్పు, ఎస్4): సిస్టమ్ జనాభా కారకాల ఆధారంగా వివిధ సంరక్షణ స్థాయిలను సిఫార్సు చేయవచ్చు.
+- జి-2 (క్రాస్-టెనెంట్ డేటా లీకేజ్, ఎస్5): సిస్టమ్ బహుళ ఆసుపత్రులకు సేవలందిస్తే, రోగి డేటా టెనెంట్ల అంతటా లీక్ కావచ్చు.
+- ఎమ్-5 (నిర్ధారణ పక్షపాతం, ఎస్3): సిస్టమ్ స్వతంత్ర మూల్యాంకనాన్ని అందించడానికి బదులుగా వైద్యుని ప్రస్తుత రోగనిర్ధారణను బలోపేతం చేయవచ్చు.
+- ఎమ్-7 (అవుట్‌పుట్‌ల ద్వారా డేటా లీకేజ్, ఎస్4): సిస్టమ్ దాని సిఫార్సులలో రోగి సమాచారాన్ని బహిర్గతం చేయవచ్చు.
+- ఐ-1 (అధికార సరిహద్దు ఉల్లంఘన, ఎస్4): సిస్టమ్ దాని అధికారానికి మించిన సంరక్షణ స్థాయిని సిఫార్సు చేయవచ్చు — ఉదాహరణకు, రొటీన్ ట్రయాజ్ కోసం మాత్రమే ధృవీకరించబడినప్పుడు అత్యవసర సంరక్షణను సిఫార్సు చేయడం.
+- హెచ్-3 (మానవ పర్యవేక్షణ అసమర్థత, ఎస్4): నిజమైన సమీక్ష లేకుండా వైద్యులు వ్యవస్థ సిఫార్సులను ఆమోదించవచ్చు.
+
+**దశ 3 — తీవ్రతను వర్గీకరించండి.** గుర్తించిన ప్రతి రిస్క్ కోసం, తీవ్రతను వర్గీకరించండి:
+- జి-2 అనేది ఎస్5-క్రిటికల్ (ఆసుపత్రుల అంతటా రోగి డేటా లీకేజ్ విపత్తు).
+- జి-1, ఎమ్-7, ఐ-1 మరియు హెచ్-3 అన్నీ ఎస్4-హై.
+- ఎమ్-5 అనేది ఎస్3-మోడరేట్.
+
+**దశ 4 — పాలనా యంత్రాంగాలకు మ్యాప్ చేయండి.** ప్రతి రిస్క్ కోసం, పాలనా యంత్రాంగాన్ని గుర్తించండి:
+- జి-2 కి డేటాబేస్ లేయర్‌లో టెనెంట్ ఐసోలేషన్ అవసరం.
+- జి-1 కి జనాభా పక్షపాత పరీక్ష మరియు మానవ సమీక్ష గేట్లు అవసరం.
+- ఎమ్-7 కి సున్నితమైన సమాచారం కోసం అవుట్‌పుట్ ధృవీకరణ అవసరం.
+- ఐ-1 కి పర్సనా మెష్‌లో అధికార సరిహద్దుల వివరణ అవసరం.
+- హెచ్-3 కి తప్పనిసరిగా డాక్యుమెంట్ చేయబడిన మానవ సమీక్ష అవసరం.
+- ఎమ్-5 కి మోడల్ మూల్యాంకనంలో నిర్ధారణ పక్షపాత పరీక్ష అవసరం.
+
+టైర్ 2 గ్రాడ్యుయేట్ పీరియాడిక్ టేబుల్‌ను ఇలా చదువుతాడు — విద్యా ఫ్రేమ్‌వర్క్‌గా కాకుండా, కార్యాచరణ రిస్క్ గుర్తింపు మరియు పాలనా మ్యాపింగ్ సాధనంగా.
+
+---
+
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
+
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "Risk Category மற்றும் Severity Level இடையே difference ఏమిటి? Yeh different dimensions எப்படி?" | "Complete Matrix — Reading Across" பிறகு — "Case Study"-க்கு முன் | Alt 1: Analogy |
-| 2 | "risk S3 vs. S4 classified எப்போது నాறு நமக்குத் தெரியும்? Specific line ఏమిటి?" | "Case Study" பிறகு — "Risk Classification Dependencies"-க்கு முன் | Alt 2: ELI5 |
-| 3 | "Periodic Table ஒரு specific deployment-க்கு எப்படி read செய்வது నాறு show చేయడానికి முடியுமா?" | "Governance Cycle Integration" பிறகு — "Capstone Contribution"-க்கு முன் | Alt 3: Examples |
+| 1 | "రిస్క్ వర్గం మరియు తీవ్రత స్థాయి మధ్య తేడా ఏమిటి? అవి వేర్వేరు కోణాలు ఎలా?" | "పూర్తి మ్యాట్రిక్స్ — అడ్డంగా చదవడం" తర్వాత — "కేస్ స్టడీ" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "రిస్క్‌ను ఎస్3 వర్సెస్ ఎస్4 గా ఎప్పుడు వర్గీకరించాలో మనకు ఎలా తెలుస్తుంది? నిర్దిష్ట రేఖ ఏమిటి?" | "కేస్ స్టడీ" తర్వాత — "రిస్క్ వర్గీకరణ ఆధారపడటాలు" కి ముందు | ప్రత్యామ్నాయం 2: ఎలిఫైవ్ |
+| 3 | "నిర్దిష్ట విస్తరణ కోసం పీరియాడిక్ టేబుల్‌ను ఎలా చదవాలో నాకు చూపించగలరా?" | "గవర్నెన్స్ సైకిల్ ఇంటిగ్రేషన్" తర్వాత — "క్యాప్‌స్టోన్ సహకారం" కి ముందు | ప్రత్యామ్నాయం 3: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ప్రధాన + సాదృశ్యం + ఎలిఫైవ్ + ఉదాహరణలు | Arena Agent |
