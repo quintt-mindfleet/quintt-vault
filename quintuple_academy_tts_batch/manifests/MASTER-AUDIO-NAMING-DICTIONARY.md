@@ -1156,14 +1156,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s02-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — A I தோல்வி செய்தித்தாள்` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-hook.mp3` |
-| `ag-t1-s02-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### A I Risk Periodic Table ನನ್ನறால் ಏನು?` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-1.mp3` |
-| `ag-t1-s02-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Category 1 — Strategic Risk` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-2.mp3` |
-| `ag-t1-s02-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Category 2 — Governance Risk` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-3.mp3` |
-| `ag-t1-s02-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Category 3 — Data Risk` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-4.mp3` |
-| `ag-t1-s02-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Category 4 — Model Risk` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-5.mp3` |
-| `ag-t1-s02-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The Periodic Table as a Working Tool` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-6.mp3` |
-| `ag-t1-s02-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 3` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-closing.mp3` |
+| `ag-t1-s02-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — A I ವೈಫಲ್ಯಗಳ ಮುಖ್ಯಾಂಶಗಳು` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-hook.mp3` |
+| `ag-t1-s02-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### A I ರಿಸ್ಕ್ ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಎಂದರೇನು?` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-1.mp3` |
+| `ag-t1-s02-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ವರ್ಗ 1 — ಕಾರ್ಯತಂತ್ರದ ಅಪಾಯ (Strategic Risk)` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-2.mp3` |
+| `ag-t1-s02-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ವರ್ಗ 2 — ಆಡಳಿತಾತ್ಮಕ ಅಪಾಯ (Governance Risk)` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-3.mp3` |
+| `ag-t1-s02-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ವರ್ಗ 3 — ಡೇಟಾ ಅಪಾಯ (Data Risk)` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-4.mp3` |
+| `ag-t1-s02-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ವರ್ಗ 4 — ಮಾದರಿ ಅಪಾಯ (Model Risk)` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-block-5.mp3` |
+| `ag-t1-s02-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-closing.mp3` |
 | `ag-t1-s02-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-alt-analogy.mp3` |
 | `ag-t1-s02-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-alt-eli5.mp3` |
 | `ag-t1-s02-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s02/kn/` | `audio/ag/t1/s02/kn/ag-t1-s02-kn-alt-examples.mp3` |
@@ -1171,14 +1170,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s03-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — விரைவான மீள்பார்வை` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-hook.mp3` |
-| `ag-t1-s03-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Category 5 — Technology Risk` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-1.mp3` |
-| `ag-t1-s03-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Category 6 — Human Risk` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-2.mp3` |
-| `ag-t1-s03-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Category 7 — Operational Risk` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-3.mp3` |
-| `ag-t1-s03-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Category 8 — External Risk` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-4.mp3` |
-| `ag-t1-s03-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### The Severity Framework` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-5.mp3` |
-| `ag-t1-s03-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Risk Register Production — The Capstone` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-6.mp3` |
-| `ag-t1-s03-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 4` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-closing.mp3` |
+| `ag-t1-s03-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸಂಕ್ಷಿಪ್ತ ಮರುನೋಟ` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-hook.mp3` |
+| `ag-t1-s03-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ವರ್ಗ 5 — ತಂತ್ರಜ್ಞಾನದ ಅಪಾಯ (Technology Risk)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-1.mp3` |
+| `ag-t1-s03-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ವರ್ಗ 6 — ಮಾನವ ಅಪಾಯ (Human Risk)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-2.mp3` |
+| `ag-t1-s03-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ವರ್ಗ 7 — ಕಾರ್ಯಾಚರಣೆಯ ಅಪಾಯ (Operational Risk)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-3.mp3` |
+| `ag-t1-s03-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ವರ್ಗ 8 — ಬಾಹ್ಯ ಅಪಾಯ (External Risk)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-4.mp3` |
+| `ag-t1-s03-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ತೀವ್ರತೆಯ ಚೌಕಟ್ಟು (The Severity Framework)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-5.mp3` |
+| `ag-t1-s03-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ರಿಸ್ಕ್ ರಿಜಿಸ್ಟರ್ ರಚನೆ (Risk Register Production)` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-block-6.mp3` |
+| `ag-t1-s03-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 4 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-closing.mp3` |
 | `ag-t1-s03-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-alt-analogy.mp3` |
 | `ag-t1-s03-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-alt-eli5.mp3` |
 | `ag-t1-s03-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s03/kn/` | `audio/ag/t1/s03/kn/ag-t1-s03-kn-alt-examples.mp3` |
@@ -1186,13 +1185,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s04-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ₹3,000 கோடி டேட்டா அபாயம்` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-hook.mp3` |
-| `ag-t1-s04-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Data Governance IS A I Governance ஏன்` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-1.mp3` |
-| `ag-t1-s04-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Pillar 1 — Data Catalog` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-2.mp3` |
-| `ag-t1-s04-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Pillar 2 — Data Lineage` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-3.mp3` |
-| `ag-t1-s04-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Pillar 3 — Data Quality Checks` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-4.mp3` |
-| `ag-t1-s04-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Pillar 4 — Data Security` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-5.mp3` |
-| `ag-t1-s04-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 5` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-closing.mp3` |
+| `ag-t1-s04-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — 3,000 ಕೋಟಿ ರೂಪಾಯಿಗಳ ಡೇಟಾ ದುರಂತ` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-hook.mp3` |
+| `ag-t1-s04-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಏಕೆ A I ಗವರ್ನೆನ್ಸ್ ಆಗಿದೆ?` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-1.mp3` |
+| `ag-t1-s04-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸ್ತಂಭ 1 — ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ (Data Catalog)` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-2.mp3` |
+| `ag-t1-s04-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸ್ತಂಭ 2 — ಡೇಟಾ ಲಿನಿಯೇಜ್ (Data Lineage)` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-3.mp3` |
+| `ag-t1-s04-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಸ್ತಂಭ 3 — ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳು (Data Quality Checks)` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-4.mp3` |
+| `ag-t1-s04-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಸ್ತಂಭ 4 — ಡೇಟಾ ಭದ್ರತೆ (Data Security)` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-block-5.mp3` |
+| `ag-t1-s04-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 5 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-closing.mp3` |
 | `ag-t1-s04-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-alt-analogy.mp3` |
 | `ag-t1-s04-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-alt-eli5.mp3` |
 | `ag-t1-s04-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s04/kn/` | `audio/ag/t1/s04/kn/ag-t1-s04-kn-alt-examples.mp3` |
@@ -1200,13 +1199,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s05-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — மீள்பார்வை மற்றும் பாலம்` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-hook.mp3` |
-| `ag-t1-s05-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Pillar 5 — Access Control` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-1.mp3` |
-| `ag-t1-s05-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Pillar 6 — Metadata Management` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-2.mp3` |
-| `ag-t1-s05-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Pillar 7 — Compliance Tracking` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-3.mp3` |
-| `ag-t1-s05-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Pillar 8 — Audit Logs` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-4.mp3` |
-| `ag-t1-s05-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Eight Pillars Integrated System ஆக` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-5.mp3` |
-| `ag-t1-s05-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 6` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-closing.mp3` |
+| `ag-t1-s05-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಮರುಪರಿಶೀಲನೆ ಮತ್ತು ಸೇತುವೆ` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-hook.mp3` |
+| `ag-t1-s05-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಸ್ತಂಭ 5 — ಪ್ರವೇಶ ನಿಯಂತ್ರಣ (Access Control)` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-1.mp3` |
+| `ag-t1-s05-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸ್ತಂಭ 6 — ಮೆಟಾಡೇಟಾ ನಿರ್ವಹಣೆ (Metadata Management)` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-2.mp3` |
+| `ag-t1-s05-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸ್ತಂಭ 7 — ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್ (Compliance Tracking)` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-3.mp3` |
+| `ag-t1-s05-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಸ್ತಂಭ 8 — ಆಡಿಟ್ ಲಾಗ್‌ಗಳು (Audit Logs)` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-4.mp3` |
+| `ag-t1-s05-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯಾಗಿ ಎಂಟು ಸ್ತಂಭಗಳು (The Eight Pillars as an Integrated System)` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-block-5.mp3` |
+| `ag-t1-s05-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 6 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-closing.mp3` |
 | `ag-t1-s05-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-alt-analogy.mp3` |
 | `ag-t1-s05-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-alt-eli5.mp3` |
 | `ag-t1-s05-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s05/kn/` | `audio/ag/t1/s05/kn/ag-t1-s05-kn-alt-examples.mp3` |
@@ -1214,13 +1213,15 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s06-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The ₹10 Crore Question` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-hook.mp3` |
-| `ag-t1-s06-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Five-Stage Lifecycle` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-1.mp3` |
-| `ag-t1-s06-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Governance Gates — The Five Checkpoints` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-2.mp3` |
-| `ag-t1-s06-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The Lifecycle as a Loop` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-3.mp3` |
-| `ag-t1-s06-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Deployment` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-4.mp3` |
-| `ag-t1-s06-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Capstone Contribution — V1 Governance Lifecycle Map` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-5.mp3` |
-| `ag-t1-s06-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 7` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-closing.mp3` |
+| `ag-t1-s06-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಯೋಜನೆಯಿಲ್ಲದ ನಿಯೋಜನೆ` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-hook.mp3` |
+| `ag-t1-s06-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್ ಪರಿಕಲ್ಪನೆ` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-1.mp3` |
+| `ag-t1-s06-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಹಂತ 1 — ಯೋಜನೆ (Plan)` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-2.mp3` |
+| `ag-t1-s06-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಹಂತ 2 — ನಿರ್ಮಾಣ (Build)` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-3.mp3` |
+| `ag-t1-s06-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಹಂತ 3 — ನಿಯೋಜನೆ (Deploy)` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-4.mp3` |
+| `ag-t1-s06-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಹಂತ 4 — ಕಾರ್ಯಾಚರಣೆ (Operate)` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-5.mp3` |
+| `ag-t1-s06-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಹಂತ 5 — ಪರಿಶೀಲನೆ (Review)` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-6.mp3` |
+| `ag-t1-s06-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### N I S T A I RMF — ಸಂಕ್ಷಿಪ್ತ ಪರಿಚಯ` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-block-7.mp3` |
+| `ag-t1-s06-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 7 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-closing.mp3` |
 | `ag-t1-s06-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-alt-analogy.mp3` |
 | `ag-t1-s06-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-alt-eli5.mp3` |
 | `ag-t1-s06-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s06/kn/` | `audio/ag/t1/s06/kn/ag-t1-s06-kn-alt-examples.mp3` |
@@ -1228,13 +1229,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s07-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — எல்லாவற்றையும் மாற்றிய சட்டம்` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-hook.mp3` |
-| `ag-t1-s07-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### A I-க்கு Regulation ஏன் உள்ளது` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-1.mp3` |
-| `ag-t1-s07-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### D P D P Act 2023 — Core Obligations` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-2.mp3` |
-| `ag-t1-s07-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Consent Architecture` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-3.mp3` |
-| `ag-t1-s07-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### India-இன் Sector Regulators` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-4.mp3` |
-| `ag-t1-s07-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### India-இன் National A I Policy — Trajectory` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-5.mp3` |
-| `ag-t1-s07-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 8` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-closing.mp3` |
+| `ag-t1-s07-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎಲ್ಲವನ್ನೂ ಬದಲಿಸಿದ ಮಹತ್ವದ ಕಾನೂನು` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-hook.mp3` |
+| `ag-t1-s07-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### A I ಗಾಗಿ ನಿಯಂತ್ರಣ ಏಕೆ ಬೇಕು?` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-1.mp3` |
+| `ag-t1-s07-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### D P D P Act 2023 — ಪ್ರಮುಖ ಬಾಧ್ಯತೆಗಳು` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-2.mp3` |
+| `ag-t1-s07-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸಮ್ಮತಿಯ ಆರ್ಕಿಟೆಕ್ಚರ್ (Consent Architecture)` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-3.mp3` |
+| `ag-t1-s07-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಭಾರತದ ವಲಯ ನಿಯಂತ್ರಕರು (Sector Regulators)` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-4.mp3` |
+| `ag-t1-s07-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಭಾರತದ ರಾಷ್ಟ್ರೀಯ A I ನೀತಿಯ ಪಥ` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-block-5.mp3` |
+| `ag-t1-s07-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 8 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-closing.mp3` |
 | `ag-t1-s07-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-alt-analogy.mp3` |
 | `ag-t1-s07-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-alt-eli5.mp3` |
 | `ag-t1-s07-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s07/kn/` | `audio/ag/t1/s07/kn/ag-t1-s07-kn-alt-examples.mp3` |
@@ -1242,12 +1243,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s08-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — கடலைத் தாண்டிய fine` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-hook.mp3` |
-| `ag-t1-s08-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Indian Professionals-க்கு Global Frameworks ஏன் முக்கியம்` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-1.mp3` |
-| `ag-t1-s08-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### E U A I Act — Risk Classification Approach` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-2.mp3` |
-| `ag-t1-s08-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### O W A S P Top 10 for L L M Applications` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-3.mp3` |
-| `ag-t1-s08-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Other Global Frameworks` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-4.mp3` |
-| `ag-t1-s08-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 9-க்கு முன் சிந்திக்க` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-closing.mp3` |
+| `ag-t1-s08-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸಾಗರ ದಾಟಿದ ನಿಯಂತ್ರಕ ದಂಡ` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-hook.mp3` |
+| `ag-t1-s08-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಜಾಗತಿಕ ಚೌಕಟ್ಟುಗಳು ಭಾರತೀಯರಿಗೆ ಏಕೆ ಮುಖ್ಯ?` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-1.mp3` |
+| `ag-t1-s08-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### E U A I Act — ಅಪಾಯ ವರ್ಗೀಕರಣ ವಿಧಾನ (Risk Classification)` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-2.mp3` |
+| `ag-t1-s08-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### L L M ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗಾಗಿ O W A S P Top 10 ಭದ್ರತಾ ಮಾನದಂಡಗಳು` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-3.mp3` |
+| `ag-t1-s08-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಇತರ ಪ್ರಮುಖ ಜಾಗತಿಕ ಚೌಕಟ್ಟುಗಳು` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-block-4.mp3` |
+| `ag-t1-s08-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 9 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-closing.mp3` |
 | `ag-t1-s08-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-alt-analogy.mp3` |
 | `ag-t1-s08-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-alt-eli5.mp3` |
 | `ag-t1-s08-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s08/kn/` | `audio/ag/t1/s08/kn/ag-t1-s08-kn-alt-examples.mp3` |
@@ -1255,14 +1256,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s09-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — தன் வேலைகளையே obsolete செய்த company` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-hook.mp3` |
-| `ag-t1-s09-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Autonomous Enterprise — The Category Argument` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-1.mp3` |
-| `ag-t1-s09-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### What This Is Not` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-2.mp3` |
-| `ag-t1-s09-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Intelligence Scaling Mechanism` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-3.mp3` |
-| `ag-t1-s09-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Why Governance-First Is the Autonomous Enterprise Prerequisite` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-4.mp3` |
-| `ag-t1-s09-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Where A I Governance Careers Are Growing` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-5.mp3` |
-| `ag-t1-s09-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Your Stream-to-Role Guide` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-6.mp3` |
-| `ag-t1-s09-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 10-க்கு முன் சிந்திக்க` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-closing.mp3` |
+| `ag-t1-s09-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ತನ್ನ ಸ್ವಂತ ಕೆಲಸಗಳನ್ನು ಬದಲಿಸಿದ ಸಂಸ್ಥೆ` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-hook.mp3` |
+| `ag-t1-s09-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆ — ವರ್ಗದ ತಾರ್ಕಿಕ ವಿವರಣೆ` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-1.mp3` |
+| `ag-t1-s09-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಇದು ಏನಲ್ಲ?` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-2.mp3` |
+| `ag-t1-s09-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಬುದ್ಧಿವಂತಿಕೆಯ ಸ್ಕೇಲಿಂಗ್ ವ್ಯವಸ್ಥೆ (I = MC²)` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-3.mp3` |
+| `ag-t1-s09-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಗವರ್ನೆನ್ಸ್ ಏಕೆ ಪೂರ್ವಭಾವಿ ಷರತ್ತು?` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-4.mp3` |
+| `ag-t1-s09-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### A I ಗವರ್ನೆನ್ಸ್‌ನಲ್ಲಿ ವೃತ್ತಿಜೀವನದ ಅವಕಾಶಗಳು` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-5.mp3` |
+| `ag-t1-s09-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ನಿಮ್ಮ ಪದವಿಗೆ ತಕ್ಕ ಪಾತ್ರಗಳ ಮಾರ್ಗದರ್ಶಿ` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-block-6.mp3` |
+| `ag-t1-s09-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 10 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-closing.mp3` |
 | `ag-t1-s09-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-alt-analogy.mp3` |
 | `ag-t1-s09-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-alt-eli5.mp3` |
 | `ag-t1-s09-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s09/kn/` | `audio/ag/t1/s09/kn/ag-t1-s09-kn-alt-examples.mp3` |
@@ -1270,13 +1271,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s10-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — Gap Exercise Revisit` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-hook.mp3` |
-| `ag-t1-s10-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Programme Synthesis — The Full Picture` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-1.mp3` |
-| `ag-t1-s10-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Regulatory Layer on Top` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-2.mp3` |
-| `ag-t1-s10-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The Autonomous Enterprise Horizon` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-3.mp3` |
-| `ag-t1-s10-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### How to Use Your Tier 1 Certificate` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-4.mp3` |
-| `ag-t1-s10-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Tier 2 Preview and Pathway` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-5.mp3` |
-| `ag-t1-s10-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — The Programme Close` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-closing.mp3` |
+| `ag-t1-s10-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಆರಂಭಿಕ ಅಂತರದ ಮರುಪರಿಶೀಲನೆ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-hook.mp3` |
+| `ag-t1-s10-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಕೋರ್ಸ್ ಸಂಶ್ಲೇಷಣೆ — ಸಮಗ್ರ ಚಿತ್ರಣ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-1.mp3` |
+| `ag-t1-s10-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಮೇಲ್ಭಾಗದ ನಿಯಂತ್ರಕ ಕವಚ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-2.mp3` |
+| `ag-t1-s10-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯ ಹೊಸ ದಿಗಂತ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-3.mp3` |
+| `ag-t1-s10-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ನಿಮ್ಮ Tier 1 ಪ್ರಮಾಣಪತ್ರವನ್ನು ಹೇಗೆ ಬಳಸುವುದು?` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-4.mp3` |
+| `ag-t1-s10-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Tier 2 ಪರಿಚಯ ಮತ್ತು ಮುಂದಿನ ಹಾದಿ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-block-5.mp3` |
+| `ag-t1-s10-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಕಾರ್ಯಕ್ರಮದ ಮುಕ್ತಾಯ` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-closing.mp3` |
 | `ag-t1-s10-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-alt-analogy.mp3` |
 | `ag-t1-s10-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-alt-eli5.mp3` |
 | `ag-t1-s10-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s10/kn/` | `audio/ag/t1/s10/kn/ag-t1-s10-kn-alt-examples.mp3` |
@@ -1286,16 +1287,15 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s01-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — Thaarai தனியே ಏನು decide ಮಾಡಲು முடியும்?` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-hook.mp3` |
-| `ag-t2-s01-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Three Layers: Performer, Rhythm, Rulebook` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-1.mp3` |
-| `ag-t2-s01-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Why the Persona Mesh Exists` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-2.mp3` |
-| `ag-t2-s01-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Five Classes, Thirteen Personas` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-3.mp3` |
-| `ag-t2-s01-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Authority Bounds — The Tier 2 Discipline` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-4.mp3` |
-| `ag-t2-s01-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Mesh Interaction Patterns` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-5.mp3` |
-| `ag-t2-s01-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Persona Hierarchy — Persona / Lead / Specialist` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-6.mp3` |
-| `ag-t2-s01-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Persona Lifecycle — From Designed to Live` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-7.mp3` |
-| `ag-t2-s01-kn-block-8.mp3` | `kn` | **Lesson Block 8** | `### Capstone Contribution — V2 Persona Mesh Specification` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-8.mp3` |
-| `ag-t2-s01-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 2-க்கு முன் சிந்திக்க` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-closing.mp3` |
+| `ag-t2-s01-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ತಾರೈ ಸ್ವತಂತ್ರವಾಗಿ ಏನನ್ನು ನಿರ್ಧರಿಸಬಹುದು?` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-hook.mp3` |
+| `ag-t2-s01-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಮೂರು ಸ್ತರಗಳು: ಕಲಾವಿದ, ಲಯ, ನಿಯಮಾವಳಿ` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-1.mp3` |
+| `ag-t2-s01-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಪರ್ಸೋನಾ ಮೆಶ್ ಏಕೆ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ?` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-2.mp3` |
+| `ag-t2-s01-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಐದು ವರ್ಗಗಳು, ಹದಿಮೂರು ಪರ್ಸೋನಾಗಳು` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-3.mp3` |
+| `ag-t2-s01-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಅಧಿಕಾರ ಮಿತಿಗಳು — Tier 2 ಶಿಸ್ತು` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-4.mp3` |
+| `ag-t2-s01-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಮೆಶ್ ಸಂವಹನ ಮಾದರಿಗಳು (Interaction Patterns)` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-5.mp3` |
+| `ag-t2-s01-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪರ್ಸೋನಾ ಹಂತಗಳು — 735 ಏಜೆಂಟ್‌ಗಳು` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-6.mp3` |
+| `ag-t2-s01-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-block-7.mp3` |
+| `ag-t2-s01-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-closing.mp3` |
 | `ag-t2-s01-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-alt-analogy.mp3` |
 | `ag-t2-s01-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-alt-eli5.mp3` |
 | `ag-t2-s01-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s01/kn/` | `audio/ag/t2/s01/kn/ag-t2-s01-kn-alt-examples.mp3` |
@@ -1303,15 +1303,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s02-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — Decision aur Execution இடையே ಏನು நடக்கிறது?` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-hook.mp3` |
-| `ag-t2-s02-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Five Stages` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-1.mp3` |
-| `ag-t2-s02-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Möbius Closure` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-2.mp3` |
-| `ag-t2-s02-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The Cycle is Fractal` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-3.mp3` |
-| `ag-t2-s02-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Cross-Stage Integration` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-4.mp3` |
-| `ag-t2-s02-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Operational Specificity — The Dispatch Optimisation Example` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-5.mp3` |
-| `ag-t2-s02-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Why Stage 5 Matters — The Quintuple Existence Proof` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-6.mp3` |
-| `ag-t2-s02-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Capstone Contribution — V2 Governance Cycle Element` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-7.mp3` |
-| `ag-t2-s02-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 3-க்கு முன் சிந்திக்க` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-closing.mp3` |
+| `ag-t2-s02-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ನಿರ್ಧಾರ ಮತ್ತು ಕ್ರಿಯೆಯ ನಡುವೆ ಏನು ನಡೆಯುತ್ತದೆ?` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-hook.mp3` |
+| `ag-t2-s02-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಐದು ಹಂತಗಳು` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-1.mp3` |
+| `ag-t2-s02-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಮೋಬಿಯಸ್ ರಿಂಗ್ ಕ್ಲೋಷರ್ (Möbius Closure)` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-2.mp3` |
+| `ag-t2-s02-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಚಕ್ರವು ಫ್ರ್ಯಾಕ್ಟಲ್ ಆಗಿದೆ (Fractal Nature)` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-3.mp3` |
+| `ag-t2-s02-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕಾರ್ಯಾಚರಣೆಯ ನಿಖರತೆ (Operational Specificity)` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-4.mp3` |
+| `ag-t2-s02-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-block-5.mp3` |
+| `ag-t2-s02-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-closing.mp3` |
 | `ag-t2-s02-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-alt-analogy.mp3` |
 | `ag-t2-s02-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-alt-eli5.mp3` |
 | `ag-t2-s02-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s02/kn/` | `audio/ag/t2/s02/kn/ag-t2-s02-kn-alt-examples.mp3` |
@@ -1319,17 +1317,15 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s03-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — Protocols Fail ஆகும் போது` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-hook.mp3` |
-| `ag-t2-s03-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Five Protocol Classes` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-1.mp3` |
-| `ag-t2-s03-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Six Key Protocols` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-2.mp3` |
-| `ag-t2-s03-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### A Critical Distinction: Protocols vs. Interacting Agents` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-3.mp3` |
-| `ag-t2-s03-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Built-on-Protocol Principle` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-4.mp3` |
-| `ag-t2-s03-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Validation Mechanisms` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-5.mp3` |
-| `ag-t2-s03-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Case Study — The Budget Runaway Scenario` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-6.mp3` |
-| `ag-t2-s03-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Protocol Omission Analysis` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-7.mp3` |
-| `ag-t2-s03-kn-block-8.mp3` | `kn` | **Lesson Block 8** | `### Protocol Stack as Governance Boundary` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-8.mp3` |
-| `ag-t2-s03-kn-block-9.mp3` | `kn` | **Lesson Block 9** | `### Capstone Contribution — V2 Protocol Composition Element` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-9.mp3` |
-| `ag-t2-s03-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 4-க்கு முன் சிந்திக்க` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-closing.mp3` |
+| `ag-t2-s03-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ವಿಫಲವಾದಾಗ` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-hook.mp3` |
+| `ag-t2-s03-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಐದು ಪ್ರೋಟೋಕಾಲ್ ವರ್ಗಗಳು` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-1.mp3` |
+| `ag-t2-s03-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಆರು ಪ್ರಮುಖ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-2.mp3` |
+| `ag-t2-s03-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ನಿರ್ಣಾಯಕ ವ್ಯತ್ಯಾಸ: ಕೇವಲ ಸಂವಹನ vs ಪ್ರೋಟೋಕಾಲ್` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-3.mp3` |
+| `ag-t2-s03-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಮೌಲ್ಯೀಕರಣ ಕಾರ್ಯವಿಧಾನಗಳು (Validation Mechanisms)` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-4.mp3` |
+| `ag-t2-s03-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಬಜೆಟ್ ಮಿತಿಮೀರಿದ ಸನ್ನಿವೇಶ` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-5.mp3` |
+| `ag-t2-s03-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರೋಟೋಕಾಲ್ ಲೋಪಗಳ ವಿಶ್ಲೇಷಣೆ (Protocol Omission)` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-6.mp3` |
+| `ag-t2-s03-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-block-7.mp3` |
+| `ag-t2-s03-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 4 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-closing.mp3` |
 | `ag-t2-s03-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-alt-analogy.mp3` |
 | `ag-t2-s03-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-alt-eli5.mp3` |
 | `ag-t2-s03-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s03/kn/` | `audio/ag/t2/s03/kn/ag-t2-s03-kn-alt-examples.mp3` |
@@ -1337,22 +1333,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s04-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — The Complete Risk Matrix` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-hook.mp3` |
-| `ag-t2-s04-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The 40-Risk Matrix` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-1.mp3` |
-| `ag-t2-s04-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Governance & Compliance Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-2.mp3` |
-| `ag-t2-s04-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Model & Data Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-3.mp3` |
-| `ag-t2-s04-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Operations & Infrastructure Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-4.mp3` |
-| `ag-t2-s04-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Human & Workforce Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-5.mp3` |
-| `ag-t2-s04-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Societal & Environmental Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-6.mp3` |
-| `ag-t2-s04-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Interaction & Control Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-7.mp3` |
-| `ag-t2-s04-kn-block-8.mp3` | `kn` | **Lesson Block 8** | `### Tier 2-Specific Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-8.mp3` |
-| `ag-t2-s04-kn-block-9.mp3` | `kn` | **Lesson Block 9** | `### Education & Platform Risks` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-9.mp3` |
-| `ag-t2-s04-kn-block-10.mp3` | `kn` | **Lesson Block 10** | `### The Complete Matrix — Reading Across` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-10.mp3` |
-| `ag-t2-s04-kn-block-11.mp3` | `kn` | **Lesson Block 11** | `### Case Study — Financial Crisis Risk Priority Battle` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-11.mp3` |
-| `ag-t2-s04-kn-block-12.mp3` | `kn` | **Lesson Block 12** | `### Risk Classification Dependencies` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-12.mp3` |
-| `ag-t2-s04-kn-block-13.mp3` | `kn` | **Lesson Block 13** | `### Governance Cycle Integration — Periodic Table as Stage 1 Input` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-13.mp3` |
-| `ag-t2-s04-kn-block-14.mp3` | `kn` | **Lesson Block 14** | `### Capstone Contribution — V1 A I Risk Register Initial Draft` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-14.mp3` |
-| `ag-t2-s04-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 5-க்கு முன் சிந்திக்க` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-closing.mp3` |
+| `ag-t2-s04-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸಂಪೂರ್ಣ ಅಪಾಯದ ಮ್ಯಾಟ್ರಿಕ್ಸ್` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-hook.mp3` |
+| `ag-t2-s04-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### 40-ಅಪಾಯಗಳ ಮ್ಯಾಟ್ರಿಕ್ಸ್ (The 40-Risk Matrix)` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-1.mp3` |
+| `ag-t2-s04-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಪ್ರಮುಖ ಅಪಾಯಗಳ ಅವಲೋಕನ` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-2.mp3` |
+| `ag-t2-s04-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಹಣಕಾಸು ಸಂಸ್ಥೆಯ ಆದ್ಯತೆಯ ಕದನ` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-3.mp3` |
+| `ag-t2-s04-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-block-4.mp3` |
+| `ag-t2-s04-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 5 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-closing.mp3` |
 | `ag-t2-s04-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-alt-analogy.mp3` |
 | `ag-t2-s04-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-alt-eli5.mp3` |
 | `ag-t2-s04-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s04/kn/` | `audio/ag/t2/s04/kn/ag-t2-s04-kn-alt-examples.mp3` |
@@ -1360,14 +1346,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s05-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — Two Frameworks, One Goal` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-hook.mp3` |
-| `ag-t2-s05-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The O W A S P Top 10 for L L M Applications` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-1.mp3` |
-| `ag-t2-s05-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Evolution: v1.x → 2025` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-2.mp3` |
-| `ag-t2-s05-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Quintuple Operational Alignment Map` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-3.mp3` |
-| `ag-t2-s05-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Case Study — Customer-Facing Chatbot Threat Model` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-4.mp3` |
-| `ag-t2-s05-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### O W A S P as Vulnerability Pattern Library` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-5.mp3` |
-| `ag-t2-s05-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Capstone Contribution — V1 O W A S P Integration into Register` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-6.mp3` |
-| `ag-t2-s05-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 6-க்கு முன் சிந்திக்க` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-closing.mp3` |
+| `ag-t2-s05-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎರಡು ಚೌಕಟ್ಟುಗಳು, ಒಂದೇ ಗುರಿ` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-hook.mp3` |
+| `ag-t2-s05-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### L L M ಅಪ್ಲಿಕೇಶನ್‌ಗಳಿಗಾಗಿ O W A S P Top 10` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-1.mp3` |
+| `ag-t2-s05-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಕ್ವಿಂಟುಪಲ್ ಕಾರ್ಯಾಚರಣಾ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-2.mp3` |
+| `ag-t2-s05-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕೇಸ್ ಸ್ಟಡಿ — ವಿಮಾ ಚಾಟ್‌ಬಾಟ್ ಥ್ರೆಟ್ ಮಾಡೆಲ್` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-3.mp3` |
+| `ag-t2-s05-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-block-4.mp3` |
+| `ag-t2-s05-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 6 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-closing.mp3` |
 | `ag-t2-s05-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-alt-analogy.mp3` |
 | `ag-t2-s05-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-alt-eli5.mp3` |
 | `ag-t2-s05-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s05/kn/` | `audio/ag/t2/s05/kn/ag-t2-s05-kn-alt-examples.mp3` |
@@ -1375,15 +1359,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s06-kn-hook.mp3` | `kn` | **Opening Hook** | `### துவக்கம் — The Framework That Connects Everything` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-hook.mp3` |
-| `ag-t2-s06-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Four N I S T Functions` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-1.mp3` |
-| `ag-t2-s06-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The GOVERN-MAP-MEASURE-MANAGE Loop` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-2.mp3` |
-| `ag-t2-s06-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### N I S T A I RMF and the Periodic Table` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-3.mp3` |
-| `ag-t2-s06-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### N I S T A I RMF and O W A S P` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-4.mp3` |
-| `ag-t2-s06-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### N I S T A I RMF 1.0 vs. 2.0` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-5.mp3` |
-| `ag-t2-s06-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Enterprise Case Study — Banking Sector Alignment` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-6.mp3` |
-| `ag-t2-s06-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Capstone Contribution — V1 N I S T A I RMF Alignment Map` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-7.mp3` |
-| `ag-t2-s06-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 7-க்கு முன் சிந்திக்க` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-closing.mp3` |
+| `ag-t2-s06-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎಲ್ಲವನ್ನೂ ಬೆಸೆಯುವ ಜಾಗತಿಕ ಚೌಕಟ್ಟು` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-hook.mp3` |
+| `ag-t2-s06-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### N I S T ಯ ನಾಲ್ಕು ಪ್ರಮುಖ ಕಾರ್ಯಗಳು (Functions)` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-1.mp3` |
+| `ag-t2-s06-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### N I S T ಮತ್ತು ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-2.mp3` |
+| `ag-t2-s06-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಬ್ಯಾಂಕಿಂಗ್ ಕೇಸ್ ಸ್ಟಡಿ — N I S T ಸಮನ್ವಯ` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-3.mp3` |
+| `ag-t2-s06-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-block-4.mp3` |
+| `ag-t2-s06-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 7 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-closing.mp3` |
 | `ag-t2-s06-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-alt-analogy.mp3` |
 | `ag-t2-s06-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-alt-eli5.mp3` |
 | `ag-t2-s06-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s06/kn/` | `audio/ag/t2/s06/kn/ag-t2-s06-kn-alt-examples.mp3` |
@@ -1391,16 +1372,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s07-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The Regulation That Defines A I Risk Categories` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-hook.mp3` |
-| `ag-t2-s07-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Risk-Based Classification System` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-1.mp3` |
-| `ag-t2-s07-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Transparency Obligations — Additional Context` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-2.mp3` |
-| `ag-t2-s07-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Article 5 — Banned Practices (Detail)` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-3.mp3` |
-| `ag-t2-s07-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Annex III — High-Risk Use Cases (Detail)` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-4.mp3` |
-| `ag-t2-s07-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Article 9 — Risk Management System` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-5.mp3` |
-| `ag-t2-s07-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Quintuple Framework's E U A I Act Alignment` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-6.mp3` |
-| `ag-t2-s07-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Enterprise Case Study — European Bank Compliance Implementation` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-7.mp3` |
-| `ag-t2-s07-kn-block-8.mp3` | `kn` | **Lesson Block 8** | `### Capstone Contribution — V1 Deployment Classification Matrix` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-8.mp3` |
-| `ag-t2-s07-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 8 Se Pehle Sochna` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-closing.mp3` |
+| `ag-t2-s07-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಪ್ರಪಂಚವನ್ನೇ ಬದಲಿಸಿದ ಐತಿಹಾಸಿಕ ಕಾಯ್ದೆ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-hook.mp3` |
+| `ag-t2-s07-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಅಪಾಯದ ಹಂತಗಳ ವರ್ಗೀಕರಣ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-1.mp3` |
+| `ag-t2-s07-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಹೈ-ರಿಸ್ಕ್ A I ಗಾಗಿ ಆರು ಪ್ರಮುಖ ಬಾಧ್ಯತೆಗಳು` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-2.mp3` |
+| `ag-t2-s07-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಜಾಗತಿಕ ವಿಸ್ತಾರ — ಅಂತರರಾಷ್ಟ್ರೀಯ ವ್ಯಾಪ್ತಿ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-3.mp3` |
+| `ag-t2-s07-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಭಾರತೀಯ ಬ್ಯಾಂಕ್‌ನ ಸ್ವಯಂಪ್ರೇರಿತ ಅನುಸರಣೆ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-4.mp3` |
+| `ag-t2-s07-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನೊಂದಿಗೆ ನೇರ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-5.mp3` |
+| `ag-t2-s07-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-block-6.mp3` |
+| `ag-t2-s07-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 8 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-closing.mp3` |
 | `ag-t2-s07-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-alt-analogy.mp3` |
 | `ag-t2-s07-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-alt-eli5.mp3` |
 | `ag-t2-s07-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s07/kn/` | `audio/ag/t2/s07/kn/ag-t2-s07-kn-alt-examples.mp3` |
@@ -1408,16 +1387,15 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s08-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The Indian Regulatory Landscape` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-hook.mp3` |
-| `ag-t2-s08-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### NISCIZ Policy 2025 — The Integrated Framework` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-1.mp3` |
-| `ag-t2-s08-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### R B I A I Circulars — Banking Sector` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-2.mp3` |
-| `ag-t2-s08-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### S E B I A I Guidelines — Securities Markets` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-3.mp3` |
-| `ag-t2-s08-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Other Sectoral Regulators — I R D A I, and Beyond` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-4.mp3` |
-| `ag-t2-s08-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Indian A I Governance vs. N I S T A I RMF vs. E U A I Act` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-5.mp3` |
-| `ag-t2-s08-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Quintuple Framework's Indian A I Governance Alignment` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-6.mp3` |
-| `ag-t2-s08-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Enterprise Case Study — Indian Bank A I Governance Implementation` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-7.mp3` |
-| `ag-t2-s08-kn-block-8.mp3` | `kn` | **Lesson Block 8** | `### Capstone Contribution — V1 Indian Regulatory Compliance Map` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-8.mp3` |
-| `ag-t2-s08-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 9 Se Pehle Sochna` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-closing.mp3` |
+| `ag-t2-s08-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಭಾರತದ A I ಗವರ್ನೆನ್ಸ್ ಚಿತ್ರಣ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-hook.mp3` |
+| `ag-t2-s08-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### MeitY ಸಲಹೆಗಳು — ಆರಂಭಿಕ ಹೆಜ್ಜೆ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-1.mp3` |
+| `ag-t2-s08-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### R B I ಮಾರ್ಗಸೂಚಿಗಳು — ಹಣಕಾಸು ವಲಯ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-2.mp3` |
+| `ag-t2-s08-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### D P D P Act 2023 — ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಅಡಿಪಾಯ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-3.mp3` |
+| `ag-t2-s08-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ವಲಯ-ಆಧಾರಿತ ಮಾದರಿ (Sectoral Approach)` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-4.mp3` |
+| `ag-t2-s08-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಭಾರತೀಯ ಬ್ಯಾಂಕಿನ ನಿಯಂತ್ರಕ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-5.mp3` |
+| `ag-t2-s08-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಭಾರತದ ಜಾಗತಿಕ ಹೋಲಿಕೆ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-6.mp3` |
+| `ag-t2-s08-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-block-7.mp3` |
+| `ag-t2-s08-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 9 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-closing.mp3` |
 | `ag-t2-s08-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-alt-analogy.mp3` |
 | `ag-t2-s08-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-alt-eli5.mp3` |
 | `ag-t2-s08-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s08/kn/` | `audio/ag/t2/s08/kn/ag-t2-s08-kn-alt-examples.mp3` |
@@ -1425,13 +1403,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s09-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — From A I Systems to A I Agents` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-hook.mp3` |
-| `ag-t2-s09-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Agent Autonomy Taxonomy` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-1.mp3` |
-| `ag-t2-s09-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Three Anti-Patterns — Detail` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-2.mp3` |
-| `ag-t2-s09-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Quintuple Framework's Autonomous Enterprise Safeguards` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-3.mp3` |
-| `ag-t2-s09-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Enterprise Case Study — Bank Deployment of Autonomous Collections` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-4.mp3` |
-| `ag-t2-s09-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Capstone Contribution — V1 Autonomy Tier Assessment` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-5.mp3` |
-| `ag-t2-s09-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 10 Se Pehle Sochna` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-closing.mp3` |
+| `ag-t2-s09-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ತನ್ನನ್ನು ತಾನೇ ನಡೆಸಿಕೊಳ್ಳುವ ಸಂಸ್ಥೆ` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-hook.mp3` |
+| `ag-t2-s09-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಸ್ವಾಯತ್ತತೆಯ ಮೂರು ಸ್ತರಗಳು (Three Layers)` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-1.mp3` |
+| `ag-t2-s09-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಚಕ್ರಬಡ್ಡಿ ಬುದ್ಧಿವಂತಿಕೆಯ ಲಾಭ (I = MC²)` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-2.mp3` |
+| `ag-t2-s09-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ನೈಜ ಕೇಸ್ ಸ್ಟಡಿ — ಹಸ್ತಚಾಲಿತದಿಂದ ಸಂಪೂರ್ಣ ಸ್ವಾಯತ್ತತೆಯವರೆಗೆ` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-3.mp3` |
+| `ag-t2-s09-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಸ್ವಾಯತ್ತತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಸುವ ಐದು ಕವಚಗಳು` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-4.mp3` |
+| `ag-t2-s09-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-block-5.mp3` |
+| `ag-t2-s09-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 10 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-closing.mp3` |
 | `ag-t2-s09-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-alt-analogy.mp3` |
 | `ag-t2-s09-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-alt-eli5.mp3` |
 | `ag-t2-s09-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s09/kn/` | `audio/ag/t2/s09/kn/ag-t2-s09-kn-alt-examples.mp3` |
@@ -1439,14 +1417,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s10-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The Strategic Framework That Anchors Everything` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-hook.mp3` |
-| `ag-t2-s10-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Eight Pillars — Overview` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-1.mp3` |
-| `ag-t2-s10-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Eight Pillars — Foundational Components` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-2.mp3` |
-| `ag-t2-s10-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Quintuple Framework's Eight Pillars Alignment` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-3.mp3` |
-| `ag-t2-s10-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Assessing Your Eight Pillars Readiness` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-4.mp3` |
-| `ag-t2-s10-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Enterprise Case Study — IT Company Eight Pillars Maturity Assessment` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-5.mp3` |
-| `ag-t2-s10-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Capstone Contribution — V1 Eight Pillars Readiness Assessment` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-6.mp3` |
-| `ag-t2-s10-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 11: The Capstone` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-closing.mp3` |
+| `ag-t2-s10-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಡೇಟಾ ಎಂಬ ಅಡಿಪಾಯ` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-hook.mp3` |
+| `ag-t2-s10-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಎಂಟು ಸ್ತಂಭಗಳು (The Eight Pillars)` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-1.mp3` |
+| `ag-t2-s10-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸ್ತಂಭಗಳ ಪರಸ್ಪರ ಸಮನ್ವಯ` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-2.mp3` |
+| `ag-t2-s10-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಬ್ಯಾಂಕಿಂಗ್ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-3.mp3` |
+| `ag-t2-s10-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-block-4.mp3` |
+| `ag-t2-s10-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 11 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-closing.mp3` |
 | `ag-t2-s10-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-alt-analogy.mp3` |
 | `ag-t2-s10-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-alt-eli5.mp3` |
 | `ag-t2-s10-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s10/kn/` | `audio/ag/t2/s10/kn/ag-t2-s10-kn-alt-examples.mp3` |
@@ -1454,15 +1430,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s11-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — India's Data Protection Law` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-hook.mp3` |
-| `ag-t2-s11-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The D P D P Act's Core Principles` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-1.mp3` |
-| `ag-t2-s11-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The D P D P Act and A I Systems` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-2.mp3` |
-| `ag-t2-s11-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The D P D P Act's Extraterritorial Reach` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-3.mp3` |
-| `ag-t2-s11-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Compliance` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-4.mp3` |
-| `ag-t2-s11-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### D P D P Act and the Quintuple Framework` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-5.mp3` |
-| `ag-t2-s11-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The D P D P Act's Implementation — Rules and Regulations` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-6.mp3` |
-| `ag-t2-s11-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### Capstone Contribution — V1 D P D P Act Compliance Assessment` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-7.mp3` |
-| `ag-t2-s11-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 12 Se Pehle Sochna` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-closing.mp3` |
+| `ag-t2-s11-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಭಾರತದ ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-hook.mp3` |
+| `ag-t2-s11-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### D P D P ಕಾಯ್ದೆಯ ಏಳು ಪ್ರಮುಖ ತತ್ವಗಳು` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-1.mp3` |
+| `ag-t2-s11-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### A I ವ್ಯವಸ್ಥೆಗಳು ಮತ್ತು D P D P ಕಾಯ್ದೆ` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-2.mp3` |
+| `ag-t2-s11-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಬ್ಯಾಂಕಿನ D P D P ಅನುಸರಣೆ` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-3.mp3` |
+| `ag-t2-s11-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನೊಂದಿಗೆ ನೇರ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-4.mp3` |
+| `ag-t2-s11-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-block-5.mp3` |
+| `ag-t2-s11-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 12 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-closing.mp3` |
 | `ag-t2-s11-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-alt-analogy.mp3` |
 | `ag-t2-s11-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-alt-eli5.mp3` |
 | `ag-t2-s11-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s11/kn/` | `audio/ag/t2/s11/kn/ag-t2-s11-kn-alt-examples.mp3` |
@@ -1470,14 +1444,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s12-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The Financial Sector's IT Governance Foundation` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-hook.mp3` |
-| `ag-t2-s12-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Master Direction's Core Requirements` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-1.mp3` |
-| `ag-t2-s12-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Master Direction and A I Systems` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-2.mp3` |
-| `ag-t2-s12-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Enterprise Case Study — NBFC A I Governance` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-3.mp3` |
-| `ag-t2-s12-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### R B I Digital Lending Guidelines — Additional A I Requirements` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-4.mp3` |
-| `ag-t2-s12-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### R B I Master Direction and the Quintuple Framework` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-5.mp3` |
-| `ag-t2-s12-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Capstone Contribution — V1 R B I Master Direction Compliance Assessment` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-6.mp3` |
-| `ag-t2-s12-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 13 Se Pehle Sochna` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-closing.mp3` |
+| `ag-t2-s12-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಹಣಕಾಸು ವಲಯದ ಐಟಿ ಗವರ್ನೆನ್ಸ್ ಅಡಿಪಾಯ` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-hook.mp3` |
+| `ag-t2-s12-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಮಾಸ್ಟರ್ ಡೈರೆಕ್ಷನ್‌ನ ಆರು ಪ್ರಮುಖ ಅಗತ್ಯತೆಗಳು` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-1.mp3` |
+| `ag-t2-s12-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### R B I ಡಿಜಿಟಲ್ ಲೆಂಡಿಂಗ್ ಮಾರ್ಗಸೂಚಿಗಳು` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-2.mp3` |
+| `ag-t2-s12-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕೇಸ್ ಸ್ಟಡಿ — NBFC ಯ R B I ಅನುಸರಣೆ` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-3.mp3` |
+| `ag-t2-s12-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-4.mp3` |
+| `ag-t2-s12-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-block-5.mp3` |
+| `ag-t2-s12-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 13 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-closing.mp3` |
 | `ag-t2-s12-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-alt-analogy.mp3` |
 | `ag-t2-s12-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-alt-eli5.mp3` |
 | `ag-t2-s12-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s12/kn/` | `audio/ag/t2/s12/kn/ag-t2-s12-kn-alt-examples.mp3` |
@@ -1485,14 +1458,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s13-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — The Insurance Sector's IT Governance` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-hook.mp3` |
-| `ag-t2-s13-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The I R D A I Guidelines' Core Requirements` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-1.mp3` |
-| `ag-t2-s13-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The I R D A I Guidelines and A I Systems` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-2.mp3` |
-| `ag-t2-s13-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Enterprise Case Study — Insurance A I Claims Processing` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-3.mp3` |
-| `ag-t2-s13-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### I R D A I Guidelines and the Quintuple Framework` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-4.mp3` |
-| `ag-t2-s13-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Sectoral Regulation — The Indian Pattern` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-5.mp3` |
-| `ag-t2-s13-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Capstone Contribution — V1 I R D A I Compliance Assessment` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-6.mp3` |
-| `ag-t2-s13-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 14 Se Pehle Sochna` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-closing.mp3` |
+| `ag-t2-s13-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ವಿಮಾ ವಲಯದ ಐಟಿ ಗವರ್ನೆನ್ಸ್` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-hook.mp3` |
+| `ag-t2-s13-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### I R D A I ನ ಪ್ರಮುಖ ಏಳು ಅಗತ್ಯತೆಗಳು` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-1.mp3` |
+| `ag-t2-s13-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಕೇಸ್ ಸ್ಟಡಿ — ಜನರಲ್ ಇನ್ಶೂರೆನ್ಸ್ ಕ್ಲೈಮ್ ಪ್ರಕ್ರಿಯೆ` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-2.mp3` |
+| `ag-t2-s13-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನೊಂದಿಗೆ ಹೊಂದಾಣಿಕೆ` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-3.mp3` |
+| `ag-t2-s13-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-block-4.mp3` |
+| `ag-t2-s13-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 14 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-closing.mp3` |
 | `ag-t2-s13-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-alt-analogy.mp3` |
 | `ag-t2-s13-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-alt-eli5.mp3` |
 | `ag-t2-s13-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s13/kn/` | `audio/ag/t2/s13/kn/ag-t2-s13-kn-alt-examples.mp3` |
@@ -1500,14 +1471,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s14-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — From Sessions to Artefact` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-hook.mp3` |
-| `ag-t2-s14-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Capstone Architecture — Five Layers` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-1.mp3` |
-| `ag-t2-s14-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Integration Architecture` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-2.mp3` |
-| `ag-t2-s14-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Selection Pathways — Three Deployment Contexts` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-3.mp3` |
-| `ag-t2-s14-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Enterprise Case Study — NBFC Capstone Integration` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-4.mp3` |
-| `ag-t2-s14-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### The Minimum Viable Capstone` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-5.mp3` |
-| `ag-t2-s14-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Capstone Contribution — V2 Governance Architecture Specification` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-6.mp3` |
-| `ag-t2-s14-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಮುಕ್ತಾಯ — Session 15 Se Pehle Sochna` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-closing.mp3` |
+| `ag-t2-s14-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಅವಧಿಗಳಿಂದ ವೃತ್ತಿಪರ ಕಲಾಕೃತಿಗೆ` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-hook.mp3` |
+| `ag-t2-s14-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್‌ನ ಐದು ಸ್ತರಗಳು (Five Layers)` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-1.mp3` |
+| `ag-t2-s14-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸಂಯೋಜಿತ ಆರ್ಕಿಟೆಕ್ಚರ್` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-2.mp3` |
+| `ag-t2-s14-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಮೂರು ಸಾಮಾನ್ಯ ನಿಯೋಜನಾ ಪಾಥ್‌ವೇಗಳು` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-3.mp3` |
+| `ag-t2-s14-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕನಿಷ್ಠ ಕಾರ್ಯಸಾಧ್ಯ ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ (Minimum Viable Capstone)` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-4.mp3` |
+| `ag-t2-s14-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-block-5.mp3` |
+| `ag-t2-s14-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಸೆಷನ್ 15 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-closing.mp3` |
 | `ag-t2-s14-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-alt-analogy.mp3` |
 | `ag-t2-s14-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-alt-eli5.mp3` |
 | `ag-t2-s14-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s14/kn/` | `audio/ag/t2/s14/kn/ag-t2-s14-kn-alt-examples.mp3` |
@@ -1515,15 +1485,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s15-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — From Build to Defence` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-hook.mp3` |
-| `ag-t2-s15-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Defence Protocol — Three Phases` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-1.mp3` |
-| `ag-t2-s15-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Defence Panel — Who Challenges You` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-2.mp3` |
-| `ag-t2-s15-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The Defence Discipline — Five Principles` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-3.mp3` |
-| `ag-t2-s15-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Common Challenges — And How to Respond` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-4.mp3` |
-| `ag-t2-s15-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### The Defence — What It Tests` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-5.mp3` |
-| `ag-t2-s15-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The Defence — What It Doesn't Test` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-6.mp3` |
-| `ag-t2-s15-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### The Closing — Beyond the Capstone` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-7.mp3` |
-| `ag-t2-s15-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Final Comprehension Check` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-closing.mp3` |
+| `ag-t2-s15-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ನಿರ್ಮಾಣದಿಂದ ಸಮರ್ಥನೆಯವರೆಗೆ` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-hook.mp3` |
+| `ag-t2-s15-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಡಿಫೆನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್‌ನ ಮೂರು ಹಂತಗಳು` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-1.mp3` |
+| `ag-t2-s15-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಮೌಲ್ಯಮಾಪನ ಸಮಿತಿಯ ಮೂವರು ತಜ್ಞರು` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-2.mp3` |
+| `ag-t2-s15-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಡಿಫೆನ್ಸ್‌ನ ಐದು ಸುವರ್ಣ ತತ್ವಗಳು` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-3.mp3` |
+| `ag-t2-s15-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಡಿಫೆನ್ಸ್ ಏನನ್ನು ಪರೀಕ್ಷಿಸುತ್ತದೆ?` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-block-4.mp3` |
+| `ag-t2-s15-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಕ್ಯಾಪ್‌ಸ್ಟೋನ್‌ನ ನಂತರದ ಹಾದಿ` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-closing.mp3` |
 | `ag-t2-s15-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-alt-analogy.mp3` |
 | `ag-t2-s15-kn-alt-eli5.mp3` | `kn` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-alt-eli5.mp3` |
 | `ag-t2-s15-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s15/kn/` | `audio/ag/t2/s15/kn/ag-t2-s15-kn-alt-examples.mp3` |
@@ -2295,396 +2262,6 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 | `ag-t2-s15-ta-alt-analogy.mp3` | `ta` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s15/ta/` | `audio/ag/t2/s15/ta/ag-t2-s15-ta-alt-analogy.mp3` |
 | `ag-t2-s15-ta-alt-eli5.mp3` | `ta` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s15/ta/` | `audio/ag/t2/s15/ta/ag-t2-s15-ta-alt-eli5.mp3` |
 | `ag-t2-s15-ta-alt-examples.mp3` | `ta` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s15/ta/` | `audio/ag/t2/s15/ta/ag-t2-s15-ta-alt-examples.mp3` |
-## AI Governance Tier 1
-
-### Lesson: `WS-T1-S01`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s01-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — வேலை நேர்காணல் கேள்வி` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-hook.mp3` |
-| `ag-t1-s01-te-block-1.mp3` | `te` | **Lesson Block 1** | `### உங்கள் கல்வி கற்றுக்கொடுத்தது vs. இண்டஸ்ட்ரி தேவை` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-block-1.mp3` |
-| `ag-t1-s01-te-block-2.mp3` | `te` | **Lesson Block 2** | `### MindFleet கதை — Governance-First A I எப்படி இருக்கிறது` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-block-2.mp3` |
-| `ag-t1-s01-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Governance-First A I உண்மையில் ఏమిటి தேவைப்படுகிறது` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-block-3.mp3` |
-| `ag-t1-s01-te-block-4.mp3` | `te` | **Lesson Block 4** | `### நீங்கள் ఏమిటి கற்றுக்கொள்வீர்கள் — புரோகிராம் வரைபடம்` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-block-4.mp3` |
-| `ag-t1-s01-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 2-க்கு முன் யோசிக்க` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-closing.mp3` |
-| `ag-t1-s01-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-alt-analogy.mp3` |
-| `ag-t1-s01-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-alt-eli5.mp3` |
-| `ag-t1-s01-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s01/te/` | `audio/ag/t1/s01/te/ag-t1-s01-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S02`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s02-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — A I தோல்வி செய்தித்தாள்` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-hook.mp3` |
-| `ag-t1-s02-te-block-1.mp3` | `te` | **Lesson Block 1** | `### A I Risk Periodic Table నాறால் ఏమిటి?` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-1.mp3` |
-| `ag-t1-s02-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Category 1 — Strategic Risk` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-2.mp3` |
-| `ag-t1-s02-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Category 2 — Governance Risk` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-3.mp3` |
-| `ag-t1-s02-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Category 3 — Data Risk` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-4.mp3` |
-| `ag-t1-s02-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Category 4 — Model Risk` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-5.mp3` |
-| `ag-t1-s02-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The Periodic Table as a Working Tool` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-block-6.mp3` |
-| `ag-t1-s02-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 3` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-closing.mp3` |
-| `ag-t1-s02-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-alt-analogy.mp3` |
-| `ag-t1-s02-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-alt-eli5.mp3` |
-| `ag-t1-s02-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s02/te/` | `audio/ag/t1/s02/te/ag-t1-s02-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S03`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s03-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — விரைவான மீள்பார்வை` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-hook.mp3` |
-| `ag-t1-s03-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Category 5 — Technology Risk` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-1.mp3` |
-| `ag-t1-s03-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Category 6 — Human Risk` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-2.mp3` |
-| `ag-t1-s03-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Category 7 — Operational Risk` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-3.mp3` |
-| `ag-t1-s03-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Category 8 — External Risk` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-4.mp3` |
-| `ag-t1-s03-te-block-5.mp3` | `te` | **Lesson Block 5** | `### The Severity Framework` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-5.mp3` |
-| `ag-t1-s03-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Risk Register Production — The Capstone` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-block-6.mp3` |
-| `ag-t1-s03-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 4` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-closing.mp3` |
-| `ag-t1-s03-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-alt-analogy.mp3` |
-| `ag-t1-s03-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-alt-eli5.mp3` |
-| `ag-t1-s03-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s03/te/` | `audio/ag/t1/s03/te/ag-t1-s03-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S04`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s04-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — ₹3,000 கோடி டேட்டா அபாயம்` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-hook.mp3` |
-| `ag-t1-s04-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Data Governance IS A I Governance ஏன்` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-block-1.mp3` |
-| `ag-t1-s04-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Pillar 1 — Data Catalog` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-block-2.mp3` |
-| `ag-t1-s04-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Pillar 2 — Data Lineage` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-block-3.mp3` |
-| `ag-t1-s04-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Pillar 3 — Data Quality Checks` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-block-4.mp3` |
-| `ag-t1-s04-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Pillar 4 — Data Security` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-block-5.mp3` |
-| `ag-t1-s04-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 5` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-closing.mp3` |
-| `ag-t1-s04-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-alt-analogy.mp3` |
-| `ag-t1-s04-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-alt-eli5.mp3` |
-| `ag-t1-s04-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s04/te/` | `audio/ag/t1/s04/te/ag-t1-s04-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S05`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s05-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — மீள்பார்வை மற்றும் பாலம்` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-hook.mp3` |
-| `ag-t1-s05-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Pillar 5 — Access Control` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-block-1.mp3` |
-| `ag-t1-s05-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Pillar 6 — Metadata Management` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-block-2.mp3` |
-| `ag-t1-s05-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Pillar 7 — Compliance Tracking` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-block-3.mp3` |
-| `ag-t1-s05-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Pillar 8 — Audit Logs` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-block-4.mp3` |
-| `ag-t1-s05-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Eight Pillars Integrated System ஆக` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-block-5.mp3` |
-| `ag-t1-s05-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 6` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-closing.mp3` |
-| `ag-t1-s05-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-alt-analogy.mp3` |
-| `ag-t1-s05-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-alt-eli5.mp3` |
-| `ag-t1-s05-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s05/te/` | `audio/ag/t1/s05/te/ag-t1-s05-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S06`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s06-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The ₹10 Crore Question` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-hook.mp3` |
-| `ag-t1-s06-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Five-Stage Lifecycle` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-block-1.mp3` |
-| `ag-t1-s06-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Governance Gates — The Five Checkpoints` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-block-2.mp3` |
-| `ag-t1-s06-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The Lifecycle as a Loop` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-block-3.mp3` |
-| `ag-t1-s06-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Deployment` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-block-4.mp3` |
-| `ag-t1-s06-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Capstone Contribution — V1 Governance Lifecycle Map` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-block-5.mp3` |
-| `ag-t1-s06-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 7` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-closing.mp3` |
-| `ag-t1-s06-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-alt-analogy.mp3` |
-| `ag-t1-s06-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-alt-eli5.mp3` |
-| `ag-t1-s06-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s06/te/` | `audio/ag/t1/s06/te/ag-t1-s06-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S07`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s07-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — எல்லாவற்றையும் மாற்றிய சட்டம்` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-hook.mp3` |
-| `ag-t1-s07-te-block-1.mp3` | `te` | **Lesson Block 1** | `### A I-க்கு Regulation ஏன் உள்ளது` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-block-1.mp3` |
-| `ag-t1-s07-te-block-2.mp3` | `te` | **Lesson Block 2** | `### D P D P Act 2023 — Core Obligations` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-block-2.mp3` |
-| `ag-t1-s07-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Consent Architecture` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-block-3.mp3` |
-| `ag-t1-s07-te-block-4.mp3` | `te` | **Lesson Block 4** | `### India-இன் Sector Regulators` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-block-4.mp3` |
-| `ag-t1-s07-te-block-5.mp3` | `te` | **Lesson Block 5** | `### India-இன் National A I Policy — Trajectory` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-block-5.mp3` |
-| `ag-t1-s07-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 8` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-closing.mp3` |
-| `ag-t1-s07-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-alt-analogy.mp3` |
-| `ag-t1-s07-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-alt-eli5.mp3` |
-| `ag-t1-s07-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s07/te/` | `audio/ag/t1/s07/te/ag-t1-s07-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S08`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s08-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — கடலைத் தாண்டிய fine` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-hook.mp3` |
-| `ag-t1-s08-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Indian Professionals-க்கு Global Frameworks ஏன் முக்கியம்` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-block-1.mp3` |
-| `ag-t1-s08-te-block-2.mp3` | `te` | **Lesson Block 2** | `### E U A I Act — Risk Classification Approach` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-block-2.mp3` |
-| `ag-t1-s08-te-block-3.mp3` | `te` | **Lesson Block 3** | `### O W A S P Top 10 for L L M Applications` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-block-3.mp3` |
-| `ag-t1-s08-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Other Global Frameworks` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-block-4.mp3` |
-| `ag-t1-s08-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 9-க்கு முன் சிந்திக்க` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-closing.mp3` |
-| `ag-t1-s08-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-alt-analogy.mp3` |
-| `ag-t1-s08-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-alt-eli5.mp3` |
-| `ag-t1-s08-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s08/te/` | `audio/ag/t1/s08/te/ag-t1-s08-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S09`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s09-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — தன் வேலைகளையே obsolete செய்த company` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-hook.mp3` |
-| `ag-t1-s09-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Autonomous Enterprise — The Category Argument` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-1.mp3` |
-| `ag-t1-s09-te-block-2.mp3` | `te` | **Lesson Block 2** | `### What This Is Not` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-2.mp3` |
-| `ag-t1-s09-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Intelligence Scaling Mechanism` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-3.mp3` |
-| `ag-t1-s09-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Why Governance-First Is the Autonomous Enterprise Prerequisite` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-4.mp3` |
-| `ag-t1-s09-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Where A I Governance Careers Are Growing` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-5.mp3` |
-| `ag-t1-s09-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Your Stream-to-Role Guide` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-block-6.mp3` |
-| `ag-t1-s09-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 10-க்கு முன் சிந்திக்க` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-closing.mp3` |
-| `ag-t1-s09-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-alt-analogy.mp3` |
-| `ag-t1-s09-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-alt-eli5.mp3` |
-| `ag-t1-s09-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s09/te/` | `audio/ag/t1/s09/te/ag-t1-s09-te-alt-examples.mp3` |
-### Lesson: `WS-T1-S10`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s10-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — Gap Exercise Revisit` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-hook.mp3` |
-| `ag-t1-s10-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Programme Synthesis — The Full Picture` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-block-1.mp3` |
-| `ag-t1-s10-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Regulatory Layer on Top` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-block-2.mp3` |
-| `ag-t1-s10-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The Autonomous Enterprise Horizon` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-block-3.mp3` |
-| `ag-t1-s10-te-block-4.mp3` | `te` | **Lesson Block 4** | `### How to Use Your Tier 1 Certificate` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-block-4.mp3` |
-| `ag-t1-s10-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Tier 2 Preview and Pathway` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-block-5.mp3` |
-| `ag-t1-s10-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — The Programme Close` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-closing.mp3` |
-| `ag-t1-s10-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-alt-analogy.mp3` |
-| `ag-t1-s10-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-alt-eli5.mp3` |
-| `ag-t1-s10-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s10/te/` | `audio/ag/t1/s10/te/ag-t1-s10-te-alt-examples.mp3` |
-## AI Governance Tier 2
-
-### Lesson: `WS-T2-S01`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s01-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — Thaarai தனியே ఏమిటి decide చేయడానికి முடியும்?` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-hook.mp3` |
-| `ag-t2-s01-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Three Layers: Performer, Rhythm, Rulebook` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-1.mp3` |
-| `ag-t2-s01-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Why the Persona Mesh Exists` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-2.mp3` |
-| `ag-t2-s01-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Five Classes, Thirteen Personas` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-3.mp3` |
-| `ag-t2-s01-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Authority Bounds — The Tier 2 Discipline` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-4.mp3` |
-| `ag-t2-s01-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Mesh Interaction Patterns` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-5.mp3` |
-| `ag-t2-s01-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Persona Hierarchy — Persona / Lead / Specialist` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-6.mp3` |
-| `ag-t2-s01-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Persona Lifecycle — From Designed to Live` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-7.mp3` |
-| `ag-t2-s01-te-block-8.mp3` | `te` | **Lesson Block 8** | `### Capstone Contribution — V2 Persona Mesh Specification` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-block-8.mp3` |
-| `ag-t2-s01-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 2-க்கு முன் சிந்திக்க` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-closing.mp3` |
-| `ag-t2-s01-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-alt-analogy.mp3` |
-| `ag-t2-s01-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-alt-eli5.mp3` |
-| `ag-t2-s01-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s01/te/` | `audio/ag/t2/s01/te/ag-t2-s01-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S02`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s02-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — Decision aur Execution இடையே ఏమిటి நடக்கிறது?` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-hook.mp3` |
-| `ag-t2-s02-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Five Stages` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-1.mp3` |
-| `ag-t2-s02-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Möbius Closure` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-2.mp3` |
-| `ag-t2-s02-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The Cycle is Fractal` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-3.mp3` |
-| `ag-t2-s02-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Cross-Stage Integration` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-4.mp3` |
-| `ag-t2-s02-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Operational Specificity — The Dispatch Optimisation Example` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-5.mp3` |
-| `ag-t2-s02-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Why Stage 5 Matters — The Quintuple Existence Proof` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-6.mp3` |
-| `ag-t2-s02-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Capstone Contribution — V2 Governance Cycle Element` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-block-7.mp3` |
-| `ag-t2-s02-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 3-க்கு முன் சிந்திக்க` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-closing.mp3` |
-| `ag-t2-s02-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-alt-analogy.mp3` |
-| `ag-t2-s02-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-alt-eli5.mp3` |
-| `ag-t2-s02-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s02/te/` | `audio/ag/t2/s02/te/ag-t2-s02-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S03`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s03-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — Protocols Fail ஆகும் போது` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-hook.mp3` |
-| `ag-t2-s03-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Five Protocol Classes` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-1.mp3` |
-| `ag-t2-s03-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Six Key Protocols` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-2.mp3` |
-| `ag-t2-s03-te-block-3.mp3` | `te` | **Lesson Block 3** | `### A Critical Distinction: Protocols vs. Interacting Agents` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-3.mp3` |
-| `ag-t2-s03-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Built-on-Protocol Principle` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-4.mp3` |
-| `ag-t2-s03-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Validation Mechanisms` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-5.mp3` |
-| `ag-t2-s03-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Case Study — The Budget Runaway Scenario` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-6.mp3` |
-| `ag-t2-s03-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Protocol Omission Analysis` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-7.mp3` |
-| `ag-t2-s03-te-block-8.mp3` | `te` | **Lesson Block 8** | `### Protocol Stack as Governance Boundary` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-8.mp3` |
-| `ag-t2-s03-te-block-9.mp3` | `te` | **Lesson Block 9** | `### Capstone Contribution — V2 Protocol Composition Element` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-block-9.mp3` |
-| `ag-t2-s03-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 4-க்கு முன் சிந்திக்க` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-closing.mp3` |
-| `ag-t2-s03-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-alt-analogy.mp3` |
-| `ag-t2-s03-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-alt-eli5.mp3` |
-| `ag-t2-s03-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s03/te/` | `audio/ag/t2/s03/te/ag-t2-s03-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S04`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s04-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — The Complete Risk Matrix` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-hook.mp3` |
-| `ag-t2-s04-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The 40-Risk Matrix` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-1.mp3` |
-| `ag-t2-s04-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Governance & Compliance Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-2.mp3` |
-| `ag-t2-s04-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Model & Data Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-3.mp3` |
-| `ag-t2-s04-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Operations & Infrastructure Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-4.mp3` |
-| `ag-t2-s04-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Human & Workforce Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-5.mp3` |
-| `ag-t2-s04-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Societal & Environmental Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-6.mp3` |
-| `ag-t2-s04-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Interaction & Control Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-7.mp3` |
-| `ag-t2-s04-te-block-8.mp3` | `te` | **Lesson Block 8** | `### Tier 2-Specific Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-8.mp3` |
-| `ag-t2-s04-te-block-9.mp3` | `te` | **Lesson Block 9** | `### Education & Platform Risks` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-9.mp3` |
-| `ag-t2-s04-te-block-10.mp3` | `te` | **Lesson Block 10** | `### The Complete Matrix — Reading Across` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-10.mp3` |
-| `ag-t2-s04-te-block-11.mp3` | `te` | **Lesson Block 11** | `### Case Study — Financial Crisis Risk Priority Battle` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-11.mp3` |
-| `ag-t2-s04-te-block-12.mp3` | `te` | **Lesson Block 12** | `### Risk Classification Dependencies` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-12.mp3` |
-| `ag-t2-s04-te-block-13.mp3` | `te` | **Lesson Block 13** | `### Governance Cycle Integration — Periodic Table as Stage 1 Input` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-13.mp3` |
-| `ag-t2-s04-te-block-14.mp3` | `te` | **Lesson Block 14** | `### Capstone Contribution — V1 A I Risk Register Initial Draft` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-block-14.mp3` |
-| `ag-t2-s04-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 5-க்கு முன் சிந்திக்க` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-closing.mp3` |
-| `ag-t2-s04-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-alt-analogy.mp3` |
-| `ag-t2-s04-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-alt-eli5.mp3` |
-| `ag-t2-s04-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s04/te/` | `audio/ag/t2/s04/te/ag-t2-s04-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S05`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s05-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — Two Frameworks, One Goal` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-hook.mp3` |
-| `ag-t2-s05-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The O W A S P Top 10 for L L M Applications` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-1.mp3` |
-| `ag-t2-s05-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Evolution: v1.x → 2025` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-2.mp3` |
-| `ag-t2-s05-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Quintuple Operational Alignment Map` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-3.mp3` |
-| `ag-t2-s05-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Case Study — Customer-Facing Chatbot Threat Model` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-4.mp3` |
-| `ag-t2-s05-te-block-5.mp3` | `te` | **Lesson Block 5** | `### O W A S P as Vulnerability Pattern Library` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-5.mp3` |
-| `ag-t2-s05-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Capstone Contribution — V1 O W A S P Integration into Register` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-block-6.mp3` |
-| `ag-t2-s05-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 6-க்கு முன் சிந்திக்க` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-closing.mp3` |
-| `ag-t2-s05-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-alt-analogy.mp3` |
-| `ag-t2-s05-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-alt-eli5.mp3` |
-| `ag-t2-s05-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s05/te/` | `audio/ag/t2/s05/te/ag-t2-s05-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S06`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s06-te-hook.mp3` | `te` | **Opening Hook** | `### துவக்கம் — The Framework That Connects Everything` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-hook.mp3` |
-| `ag-t2-s06-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Four N I S T Functions` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-1.mp3` |
-| `ag-t2-s06-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The GOVERN-MAP-MEASURE-MANAGE Loop` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-2.mp3` |
-| `ag-t2-s06-te-block-3.mp3` | `te` | **Lesson Block 3** | `### N I S T A I RMF and the Periodic Table` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-3.mp3` |
-| `ag-t2-s06-te-block-4.mp3` | `te` | **Lesson Block 4** | `### N I S T A I RMF and O W A S P` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-4.mp3` |
-| `ag-t2-s06-te-block-5.mp3` | `te` | **Lesson Block 5** | `### N I S T A I RMF 1.0 vs. 2.0` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-5.mp3` |
-| `ag-t2-s06-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Enterprise Case Study — Banking Sector Alignment` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-6.mp3` |
-| `ag-t2-s06-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Capstone Contribution — V1 N I S T A I RMF Alignment Map` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-block-7.mp3` |
-| `ag-t2-s06-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 7-க்கு முன் சிந்திக்க` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-closing.mp3` |
-| `ag-t2-s06-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-alt-analogy.mp3` |
-| `ag-t2-s06-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-alt-eli5.mp3` |
-| `ag-t2-s06-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s06/te/` | `audio/ag/t2/s06/te/ag-t2-s06-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S07`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s07-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The Regulation That Defines A I Risk Categories` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-hook.mp3` |
-| `ag-t2-s07-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Risk-Based Classification System` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-1.mp3` |
-| `ag-t2-s07-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Transparency Obligations — Additional Context` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-2.mp3` |
-| `ag-t2-s07-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Article 5 — Banned Practices (Detail)` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-3.mp3` |
-| `ag-t2-s07-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Annex III — High-Risk Use Cases (Detail)` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-4.mp3` |
-| `ag-t2-s07-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Article 9 — Risk Management System` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-5.mp3` |
-| `ag-t2-s07-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Quintuple Framework's E U A I Act Alignment` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-6.mp3` |
-| `ag-t2-s07-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Enterprise Case Study — European Bank Compliance Implementation` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-7.mp3` |
-| `ag-t2-s07-te-block-8.mp3` | `te` | **Lesson Block 8** | `### Capstone Contribution — V1 Deployment Classification Matrix` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-block-8.mp3` |
-| `ag-t2-s07-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 8 Se Pehle Sochna` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-closing.mp3` |
-| `ag-t2-s07-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-alt-analogy.mp3` |
-| `ag-t2-s07-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-alt-eli5.mp3` |
-| `ag-t2-s07-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s07/te/` | `audio/ag/t2/s07/te/ag-t2-s07-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S08`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s08-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The Indian Regulatory Landscape` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-hook.mp3` |
-| `ag-t2-s08-te-block-1.mp3` | `te` | **Lesson Block 1** | `### NISCIZ Policy 2025 — The Integrated Framework` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-1.mp3` |
-| `ag-t2-s08-te-block-2.mp3` | `te` | **Lesson Block 2** | `### R B I A I Circulars — Banking Sector` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-2.mp3` |
-| `ag-t2-s08-te-block-3.mp3` | `te` | **Lesson Block 3** | `### S E B I A I Guidelines — Securities Markets` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-3.mp3` |
-| `ag-t2-s08-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Other Sectoral Regulators — I R D A I, and Beyond` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-4.mp3` |
-| `ag-t2-s08-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Indian A I Governance vs. N I S T A I RMF vs. E U A I Act` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-5.mp3` |
-| `ag-t2-s08-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Quintuple Framework's Indian A I Governance Alignment` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-6.mp3` |
-| `ag-t2-s08-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Enterprise Case Study — Indian Bank A I Governance Implementation` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-7.mp3` |
-| `ag-t2-s08-te-block-8.mp3` | `te` | **Lesson Block 8** | `### Capstone Contribution — V1 Indian Regulatory Compliance Map` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-block-8.mp3` |
-| `ag-t2-s08-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 9 Se Pehle Sochna` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-closing.mp3` |
-| `ag-t2-s08-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-alt-analogy.mp3` |
-| `ag-t2-s08-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-alt-eli5.mp3` |
-| `ag-t2-s08-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s08/te/` | `audio/ag/t2/s08/te/ag-t2-s08-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S09`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s09-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — From A I Systems to A I Agents` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-hook.mp3` |
-| `ag-t2-s09-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Agent Autonomy Taxonomy` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-block-1.mp3` |
-| `ag-t2-s09-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Three Anti-Patterns — Detail` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-block-2.mp3` |
-| `ag-t2-s09-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Quintuple Framework's Autonomous Enterprise Safeguards` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-block-3.mp3` |
-| `ag-t2-s09-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Enterprise Case Study — Bank Deployment of Autonomous Collections` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-block-4.mp3` |
-| `ag-t2-s09-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Capstone Contribution — V1 Autonomy Tier Assessment` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-block-5.mp3` |
-| `ag-t2-s09-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 10 Se Pehle Sochna` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-closing.mp3` |
-| `ag-t2-s09-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-alt-analogy.mp3` |
-| `ag-t2-s09-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-alt-eli5.mp3` |
-| `ag-t2-s09-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s09/te/` | `audio/ag/t2/s09/te/ag-t2-s09-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S10`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s10-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The Strategic Framework That Anchors Everything` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-hook.mp3` |
-| `ag-t2-s10-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Eight Pillars — Overview` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-1.mp3` |
-| `ag-t2-s10-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Eight Pillars — Foundational Components` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-2.mp3` |
-| `ag-t2-s10-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Quintuple Framework's Eight Pillars Alignment` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-3.mp3` |
-| `ag-t2-s10-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Assessing Your Eight Pillars Readiness` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-4.mp3` |
-| `ag-t2-s10-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Enterprise Case Study — IT Company Eight Pillars Maturity Assessment` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-5.mp3` |
-| `ag-t2-s10-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Capstone Contribution — V1 Eight Pillars Readiness Assessment` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-block-6.mp3` |
-| `ag-t2-s10-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 11: The Capstone` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-closing.mp3` |
-| `ag-t2-s10-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-alt-analogy.mp3` |
-| `ag-t2-s10-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-alt-eli5.mp3` |
-| `ag-t2-s10-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s10/te/` | `audio/ag/t2/s10/te/ag-t2-s10-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S11`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s11-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — India's Data Protection Law` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-hook.mp3` |
-| `ag-t2-s11-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The D P D P Act's Core Principles` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-1.mp3` |
-| `ag-t2-s11-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The D P D P Act and A I Systems` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-2.mp3` |
-| `ag-t2-s11-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The D P D P Act's Extraterritorial Reach` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-3.mp3` |
-| `ag-t2-s11-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Compliance` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-4.mp3` |
-| `ag-t2-s11-te-block-5.mp3` | `te` | **Lesson Block 5** | `### D P D P Act and the Quintuple Framework` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-5.mp3` |
-| `ag-t2-s11-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The D P D P Act's Implementation — Rules and Regulations` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-6.mp3` |
-| `ag-t2-s11-te-block-7.mp3` | `te` | **Lesson Block 7** | `### Capstone Contribution — V1 D P D P Act Compliance Assessment` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-block-7.mp3` |
-| `ag-t2-s11-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 12 Se Pehle Sochna` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-closing.mp3` |
-| `ag-t2-s11-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-alt-analogy.mp3` |
-| `ag-t2-s11-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-alt-eli5.mp3` |
-| `ag-t2-s11-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s11/te/` | `audio/ag/t2/s11/te/ag-t2-s11-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S12`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s12-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The Financial Sector's IT Governance Foundation` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-hook.mp3` |
-| `ag-t2-s12-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Master Direction's Core Requirements` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-1.mp3` |
-| `ag-t2-s12-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Master Direction and A I Systems` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-2.mp3` |
-| `ag-t2-s12-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Enterprise Case Study — NBFC A I Governance` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-3.mp3` |
-| `ag-t2-s12-te-block-4.mp3` | `te` | **Lesson Block 4** | `### R B I Digital Lending Guidelines — Additional A I Requirements` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-4.mp3` |
-| `ag-t2-s12-te-block-5.mp3` | `te` | **Lesson Block 5** | `### R B I Master Direction and the Quintuple Framework` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-5.mp3` |
-| `ag-t2-s12-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Capstone Contribution — V1 R B I Master Direction Compliance Assessment` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-block-6.mp3` |
-| `ag-t2-s12-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 13 Se Pehle Sochna` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-closing.mp3` |
-| `ag-t2-s12-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-alt-analogy.mp3` |
-| `ag-t2-s12-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-alt-eli5.mp3` |
-| `ag-t2-s12-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s12/te/` | `audio/ag/t2/s12/te/ag-t2-s12-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S13`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s13-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — The Insurance Sector's IT Governance` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-hook.mp3` |
-| `ag-t2-s13-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The I R D A I Guidelines' Core Requirements` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-1.mp3` |
-| `ag-t2-s13-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The I R D A I Guidelines and A I Systems` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-2.mp3` |
-| `ag-t2-s13-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Enterprise Case Study — Insurance A I Claims Processing` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-3.mp3` |
-| `ag-t2-s13-te-block-4.mp3` | `te` | **Lesson Block 4** | `### I R D A I Guidelines and the Quintuple Framework` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-4.mp3` |
-| `ag-t2-s13-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Sectoral Regulation — The Indian Pattern` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-5.mp3` |
-| `ag-t2-s13-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Capstone Contribution — V1 I R D A I Compliance Assessment` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-block-6.mp3` |
-| `ag-t2-s13-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 14 Se Pehle Sochna` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-closing.mp3` |
-| `ag-t2-s13-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-alt-analogy.mp3` |
-| `ag-t2-s13-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-alt-eli5.mp3` |
-| `ag-t2-s13-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s13/te/` | `audio/ag/t2/s13/te/ag-t2-s13-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S14`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s14-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — From Sessions to Artefact` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-hook.mp3` |
-| `ag-t2-s14-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Capstone Architecture — Five Layers` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-1.mp3` |
-| `ag-t2-s14-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Integration Architecture` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-2.mp3` |
-| `ag-t2-s14-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Selection Pathways — Three Deployment Contexts` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-3.mp3` |
-| `ag-t2-s14-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Enterprise Case Study — NBFC Capstone Integration` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-4.mp3` |
-| `ag-t2-s14-te-block-5.mp3` | `te` | **Lesson Block 5** | `### The Minimum Viable Capstone` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-5.mp3` |
-| `ag-t2-s14-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Capstone Contribution — V2 Governance Architecture Specification` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-block-6.mp3` |
-| `ag-t2-s14-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### ముగింపు — Session 15 Se Pehle Sochna` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-closing.mp3` |
-| `ag-t2-s14-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-alt-analogy.mp3` |
-| `ag-t2-s14-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-alt-eli5.mp3` |
-| `ag-t2-s14-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s14/te/` | `audio/ag/t2/s14/te/ag-t2-s14-te-alt-examples.mp3` |
-### Lesson: `WS-T2-S15`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s15-te-hook.mp3` | `te` | **Opening Hook** | `### ప్రారంభం — From Build to Defence` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-hook.mp3` |
-| `ag-t2-s15-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Defence Protocol — Three Phases` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-1.mp3` |
-| `ag-t2-s15-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Defence Panel — Who Challenges You` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-2.mp3` |
-| `ag-t2-s15-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The Defence Discipline — Five Principles` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-3.mp3` |
-| `ag-t2-s15-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Common Challenges — And How to Respond` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-4.mp3` |
-| `ag-t2-s15-te-block-5.mp3` | `te` | **Lesson Block 5** | `### The Defence — What It Tests` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-5.mp3` |
-| `ag-t2-s15-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The Defence — What It Doesn't Test` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-6.mp3` |
-| `ag-t2-s15-te-block-7.mp3` | `te` | **Lesson Block 7** | `### The Closing — Beyond the Capstone` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-block-7.mp3` |
-| `ag-t2-s15-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Final Comprehension Check` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-closing.mp3` |
-| `ag-t2-s15-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-alt-analogy.mp3` |
-| `ag-t2-s15-te-alt-eli5.mp3` | `te` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-alt-eli5.mp3` |
-| `ag-t2-s15-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s15/te/` | `audio/ag/t2/s15/te/ag-t2-s15-te-alt-examples.mp3` |
 ## FDE Strand 1
 
 ### Lesson: `FDE-F1.1.1`
@@ -3548,75 +3125,420 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### Opening — The Compiler That Leaves` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-hook.mp3` |
-| `fde-f1-u1-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Types Describe, Don't Enforce` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-1.mp3` |
-| `fde-f1-u1-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### J SON Is a Format, Not a Schema` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-2.mp3` |
-| `fde-f1-u1-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### The Boundary Rule: unknown In, Validated Type Out` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-3.mp3` |
-| `fde-f1-u1-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### The Three Ways J SON Breaks You` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-4.mp3` |
-| `fde-f1-u1-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Contracts Across the Wire` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-5.mp3` |
-| `fde-f1-u1-1-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-6.mp3` |
-| `fde-f1-u1-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 3` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-closing.mp3` |
+| `fde-f1-u1-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಹೊರಟುಹೋಗುವ ಕಂಪೈಲರ್` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-hook.mp3` |
+| `fde-f1-u1-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಟೈಪ್‌ಗಳು ವಿವರಿಸುತ್ತವೆ, ಆದರೆ ಜಾರಿಗೊಳಿಸುವುದಿಲ್ಲ (Types Describe, Don't Enforce)` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-1.mp3` |
+| `fde-f1-u1-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### J SON ಎಂಬುದು ಕೇವಲ ಫಾರ್ಮ್ಯಾಟ್, ಸ್ಕೀಮಾ ಅಲ್ಲ` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-2.mp3` |
+| `fde-f1-u1-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಗಡಿಯ ಸುವರ್ಣ ನಿಯಮ: unknown ಒಳಗೆ, ಮೌಲ್ಯೀಕೃತ ಟೈಪ್ ಹೊರಗೆ` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-3.mp3` |
+| `fde-f1-u1-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### J SON ಕೈಕೊಡುವ ಮೂರು ಮಾರ್ಗಗಳು` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-4.mp3` |
+| `fde-f1-u1-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ನೆಟ್‌ವರ್ಕ್ ಗಡಿಯ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್‌ಗಳು` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-5.mp3` |
+| `fde-f1-u1-1-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸಾರಾಂಶ` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-block-6.mp3` |
+| `fde-f1-u1-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-closing.mp3` |
 | `fde-f1-u1-1-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-alt-analogy.mp3` |
 | `fde-f1-u1-1-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-2/kn/` | `audio/fde/f1/u1-1-2/kn/fde-f1-u1-1-2-kn-alt-examples.mp3` |
 ### Lesson: `FDE-F1.1.3`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### Opening — The Repository as an Argument` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-hook.mp3` |
-| `fde-f1-u1-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Commits Are Arguments, Not Savepoints` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-1.mp3` |
-| `fde-f1-u1-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Diff Is the Review Surface` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-2.mp3` |
-| `fde-f1-u1-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Tests That Survive Change` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-3.mp3` |
-| `fde-f1-u1-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### The Test Matrix` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-4.mp3` |
-| `fde-f1-u1-1-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Reproducibility from a Clean Checkout` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-5.mp3` |
-| `fde-f1-u1-1-3-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-6.mp3` |
-| `fde-f1-u1-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 4` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-closing.mp3` |
+| `fde-f1-u1-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ರೆಪೊಸಿಟರಿ ಎಂಬುದು ಒಂದು ಬಲವಾದ ವಾದ` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-hook.mp3` |
+| `fde-f1-u1-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಕಮಿಟ್‌ಗಳು ಕೇವಲ ಸೇವ್‌ಪಾಯಿಂಟ್‌ಗಳಲ್ಲ — ಅವು ತಾರ್ಕಿಕ ವಾದಗಳು!` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-1.mp3` |
+| `fde-f1-u1-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಡಿಫ್ (Diff) ಎಂಬುದು ರಿವ್ಯೂ ಮೇಲ್ಮೈ` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-2.mp3` |
+| `fde-f1-u1-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಬದಲಾವಣೆಗಳನ್ನು ಮೀರಿ ಉಳಿಯುವ ಟೆಸ್ಟ್‌ಗಳು` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-3.mp3` |
+| `fde-f1-u1-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಎಂಟು ಹಂತಗಳ ಟೆಸ್ಟ್ ಮ್ಯಾಟ್ರಿಕ್ಸ್ (The Test Matrix)` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-4.mp3` |
+| `fde-f1-u1-1-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕ್ಲೀನ್ ಚೆಕ್‌ಔಟ್ ಪರೀಕ್ಷೆ (Clean-Checkout Test)` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-5.mp3` |
+| `fde-f1-u1-1-3-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-block-6.mp3` |
+| `fde-f1-u1-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 4 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-closing.mp3` |
 | `fde-f1-u1-1-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-alt-analogy.mp3` |
 | `fde-f1-u1-1-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-3/kn/` | `audio/fde/f1/u1-1-3/kn/fde-f1-u1-1-3-kn-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.1`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### Opening — The A P I Is a Promise About Failure` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-hook.mp3` |
-| `fde-f1-u1-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Five-Part Contract` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-1.mp3` |
-| `fde-f1-u1-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Status Codes That Mean Something` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-2.mp3` |
-| `fde-f1-u1-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Fail Closed: The Decision That Defines the F D E Role` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-3.mp3` |
-| `fde-f1-u1-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Errors That Do Not Leak` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-4.mp3` |
-| `fde-f1-u1-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Validate Before You Act` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-5.mp3` |
-| `fde-f1-u1-2-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### Handler, Service, Provider` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-6.mp3` |
-| `fde-f1-u1-2-1-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-7.mp3` |
-| `fde-f1-u1-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 5` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-closing.mp3` |
+| `fde-f1-u1-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — A P I ಎಂಬುದು ವೈಫಲ್ಯದ ಬಗೆಗಿನ ಭರವಸೆ` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-hook.mp3` |
+| `fde-f1-u1-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಐದು ಭಾಗಗಳ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ (Five-Part Contract)` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-1.mp3` |
+| `fde-f1-u1-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ನಿಖರವಾದ ಅರ್ಥವಿರುವ ಸ್ಟೇಟಸ್ ಕೋಡ್‌ಗಳು` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-2.mp3` |
+| `fde-f1-u1-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಫೇಲ್-ಕ್ಲೋಸ್ಡ್ (Fail Closed): FDE ಪಾತ್ರವನ್ನು ವ್ಯಾಖ್ಯಾನಿಸುವ ತೀರ್ಮಾನ` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-3.mp3` |
+| `fde-f1-u1-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಗೌಪ್ಯತೆ ಸೋರಿಕೆ ಮಾಡದ ದೋಷಗಳು (Errors That Do Not Leak)` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-4.mp3` |
+| `fde-f1-u1-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಎಂಡ್‌ಪಾಯಿಂಟ್ ಆರ್ಕಿಟೆಕ್ಚರ್: ಹ್ಯಾಂಡ್ಲರ್, ಸರ್ವಿಸ್, ಪ್ರೊವೈಡರ್` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-5.mp3` |
+| `fde-f1-u1-2-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-block-6.mp3` |
+| `fde-f1-u1-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 5 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-closing.mp3` |
 | `fde-f1-u1-2-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-alt-analogy.mp3` |
 | `fde-f1-u1-2-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-1/kn/` | `audio/fde/f1/u1-2-1/kn/fde-f1-u1-2-1-kn-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.2`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### Opening — Throughput Is a Promise Under Load` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-hook.mp3` |
-| `fde-f1-u1-2-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### Concurrency vs Parallelism` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-1.mp3` |
-| `fde-f1-u1-2-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### The Event Loop Is a Single Lane` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-2.mp3` |
-| `fde-f1-u1-2-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Bounded Concurrency, Not Maximum Concurrency` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-3.mp3` |
-| `fde-f1-u1-2-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Timeouts, Retries and the Idempotency Key` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-4.mp3` |
-| `fde-f1-u1-2-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### Backpressure: Honesty Under Load` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-5.mp3` |
-| `fde-f1-u1-2-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### The Hygiene Checklist` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-6.mp3` |
-| `fde-f1-u1-2-2-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-7.mp3` |
-| `fde-f1-u1-2-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 6` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-closing.mp3` |
+| `fde-f1-u1-2-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಒತ್ತಡದಲ್ಲಿ ನೀಡುವ ಥ್ರೂಪುಟ್ ಭರವಸೆ` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-hook.mp3` |
+| `fde-f1-u1-2-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಕನ್‌ಕರೆನ್ಸಿ vs ಪ್ಯಾರಲಲಿಸಂ (Concurrency vs Parallelism)` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-1.mp3` |
+| `fde-f1-u1-2-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಈವೆಂಟ್ ಲೂಪ್ ಎಂಬುದು ಒಂದೇ ಪಥದ ರಸ್ತೆ` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-2.mp3` |
+| `fde-f1-u1-2-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಮಿತಿಯಿಲ್ಲದ ಕನ್‌ಕರೆನ್ಸಿ ಅಲ್ಲ — ಬೌಂಡೆಡ್ ಕನ್‌ಕರೆನ್ಸಿ (Bounded Concurrency)` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-3.mp3` |
+| `fde-f1-u1-2-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಟೈಮ್‌ಔಟ್, ರೀಟ್ರೈ ಮತ್ತು ಐಡೆಂಪೊಟೆನ್ಸಿ ಕೀ (Idempotency Key)` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-4.mp3` |
+| `fde-f1-u1-2-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಬ್ಯಾಕ್‌ಪ್ರೆಶರ್ (Backpressure): ಒತ್ತಡದಲ್ಲಿ ಪ್ರಾಮಾಣಿಕತೆ` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-5.mp3` |
+| `fde-f1-u1-2-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-block-6.mp3` |
+| `fde-f1-u1-2-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 6 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-closing.mp3` |
 | `fde-f1-u1-2-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-alt-analogy.mp3` |
 | `fde-f1-u1-2-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-2/kn/` | `audio/fde/f1/u1-2-2/kn/fde-f1-u1-2-2-kn-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.3`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### Opening — The Model Is a Component, Not the Product` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-hook.mp3` |
-| `fde-f1-u1-2-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### The Five Questions` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-1.mp3` |
-| `fde-f1-u1-2-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### Benchmarks Shortlist. Your Set Decides.` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-2.mp3` |
-| `fde-f1-u1-2-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### Tiers and Routing` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-3.mp3` |
-| `fde-f1-u1-2-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### Where the Routing Decision Lives` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-4.mp3` |
-| `fde-f1-u1-2-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### The Swap Gate: Eval-Equivalence Before Migration` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-5.mp3` |
-| `fde-f1-u1-2-3-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### How to Run a Swap Safely` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-6.mp3` |
-| `fde-f1-u1-2-3-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-7.mp3` |
-| `fde-f1-u1-2-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Closing — What to Think About Before Strand F2` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-closing.mp3` |
+| `fde-f1-u1-2-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಮಾಡೆಲ್ ಎಂಬುದು ಕೇವಲ ಒಂದು ಭಾಗ, ಅದೇ ಪ್ರಾಡಕ್ಟ್ ಅಲ್ಲ!` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-hook.mp3` |
+| `fde-f1-u1-2-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಮಾಡೆಲ್ ಆಯ್ಕೆಯ ಐದು ಪ್ರಶ್ನೆಗಳು` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-1.mp3` |
+| `fde-f1-u1-2-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಬೆಂಚ್‌ಮಾರ್ಕ್‌ಗಳು ಶಾರ್ಟ್‌ಲಿಸ್ಟ್ ಮಾಡುತ್ತವೆ; ನಿಮ್ಮ ಡೇಟಾಸೆಟ್ ನಿರ್ಧರಿಸುತ್ತದೆ` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-2.mp3` |
+| `fde-f1-u1-2-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಹಂತಗಳು ಮತ್ತು ಗೇಟ್‌ವೇ ರೂಟಿಂಗ್ (Tiers and Routing)` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-3.mp3` |
+| `fde-f1-u1-2-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಸ್ವ್ಯಾಪ್ ಗೇಟ್ (The Swap Gate): ಮೈಗ್ರೇಷನ್‌ಗೆ ಮುನ್ನ ಮೌಲ್ಯಮಾಪನ` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-4.mp3` |
+| `fde-f1-u1-2-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-block-5.mp3` |
+| `fde-f1-u1-2-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — Strand F2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-closing.mp3` |
 | `fde-f1-u1-2-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-alt-analogy.mp3` |
 | `fde-f1-u1-2-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-3/kn/` | `audio/fde/f1/u1-2-3/kn/fde-f1-u1-2-3-kn-alt-examples.mp3` |
+## FDE Strand 2
+
+### Lesson: `FDE-F2.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ನೀವು ಹೇಳಿದ್ದನ್ನು ಮಾತ್ರ ಮಾಡೆಲ್ ಮಾಡಿದೆ!` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-hook.mp3` |
+| `fde-f2-u2-1-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಟಾಸ್ಕ್ ಎಂಬುದು ಸ್ಪೆಸಿಫಿಕೇಶನ್, ಹಾರೈಕೆಯಲ್ಲ` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-block-1.mp3` |
+| `fde-f2-u2-1-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಗುಣವಾಚಕಗಳು ಕಂಟ್ರೋಲ್ ಮಿತಿಗಳಲ್ಲ (Adjectives Are Not Constraints)` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-block-2.mp3` |
+| `fde-f2-u2-1-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಏಳು ಸ್ಪೆಸಿಫಿಕೇಶನ್ ಕ್ಷೇತ್ರಗಳು (Seven Specification Fields)` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-block-3.mp3` |
+| `fde-f2-u2-1-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಡೆಟರ್ಮಿನಿಸಂ ಎಂಬುದು ಸ್ಪೆಸಿಫಿಕೇಶನ್‌ನ ಗುಣ` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-block-4.mp3` |
+| `fde-f2-u2-1-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-block-5.mp3` |
+| `fde-f2-u2-1-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-closing.mp3` |
+| `fde-f2-u2-1-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-alt-analogy.mp3` |
+| `fde-f2-u2-1-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-1/kn/` | `audio/fde/f2/u2-1-1/kn/fde-f2-u2-1-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಅವಸರದಲ್ಲಿ ಆರಿಸಿದ ಮೂರು ಉದಾಹರಣೆಗಳು` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-hook.mp3` |
+| `fde-f2-u2-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಒಂದು ಉದಾಹರಣೆ ನಿಜವಾಗಿಯೂ ಏನನ್ನು ಕಲಿಸುತ್ತದೆ?` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-1.mp3` |
+| `fde-f2-u2-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸಂಖ್ಯೆಗಿಂತ ಪ್ರಾತಿನಿಧ್ಯ ಮುಖ್ಯ (Representation Beats Quantity)` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-2.mp3` |
+| `fde-f2-u2-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಜನರು ಮರೆಯುವ ನೆಗೆಟಿವ್ ಉದಾಹರಣೆಗಳು` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-3.mp3` |
+| `fde-f2-u2-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕ್ರಮ ಮತ್ತು ಇತ್ತೀಚಿನ ಪ್ರಭಾವ (Ordering and Recency Effects)` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-4.mp3` |
+| `fde-f2-u2-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಸಂದರ್ಭದ ಬಜೆಟ್ ಮತ್ತು 'ಲಾಸ್ಟ್ ಇನ್ ದಿ ಮಿಡಲ್' (Lost in the Middle)` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-5.mp3` |
+| `fde-f2-u2-1-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-block-6.mp3` |
+| `fde-f2-u2-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-closing.mp3` |
+| `fde-f2-u2-1-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-alt-analogy.mp3` |
+| `fde-f2-u2-1-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-2/kn/` | `audio/fde/f2/u2-1-2/kn/fde-f2-u2-1-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಆತ್ಮವಿಶ್ವಾಸದ, ಆಕರ್ಷಕ ಆದರೆ ಪತ್ತೆಹಚ್ಚಲಾಗದ ಗದ್ಯ ವಾಕ್ಯಗಳು!` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-hook.mp3` |
+| `fde-f2-u2-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಔಟ್‌ಪುಟ್ ಅನ್ನು ಮಷಿನ್-ಪರಿಶೀಲಿಸಬಹುದಾಗಿಸುವುದು (Machine-Checkable)` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-block-1.mp3` |
+| `fde-f2-u2-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸ್ಕೀಮಾ ಎಂಬುದು ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ (The Schema Is the Contract)` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-block-2.mp3` |
+| `fde-f2-u2-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕನ್‌ಸ್ಟ್ರೇನ್ಡ್ ಡಿಕೋಡಿಂಗ್ (Constrained Decoding)` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-block-3.mp3` |
+| `fde-f2-u2-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ರೇಷನಲ್ (Rationale): ತಾರ್ಕಿಕತೆಯ ಬಗೆಗಿನ ಕ್ಲೈಮ್, ಟ್ರಾನ್ಸ್‌ಕ್ರಿಪ್ಟ್ ಅಲ್ಲ` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-block-4.mp3` |
+| `fde-f2-u2-1-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-block-5.mp3` |
+| `fde-f2-u2-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 4 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-closing.mp3` |
+| `fde-f2-u2-1-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-alt-analogy.mp3` |
+| `fde-f2-u2-1-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-3/kn/` | `audio/fde/f2/u2-1-3/kn/fde-f2-u2-1-3-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಉತ್ತರವು ಕಾರ್ಪಸ್‌ನಲ್ಲಿತ್ತು, ಆದರೆ ಚಂಕ್‌ನಲ್ಲಿರಲಿಲ್ಲ!` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-hook.mp3` |
+| `fde-f2-u2-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಇಂಜೆಶನ್ ಎಂಬುದು ನಿರ್ಧಾರ, ಕೇವಲ ಹಂತವಲ್ಲ` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-1.mp3` |
+| `fde-f2-u2-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಅಡ್ಮಿಷನ್ ಎಂಬುದು ಗವರ್ನೆನ್ಸ್ ಗಡಿರೇಖೆ` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-2.mp3` |
+| `fde-f2-u2-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ (Scaffolding) ಹೊರಗಿಡಿ` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-3.mp3` |
+| `fde-f2-u2-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಚಂಕ್ ಎಂಬುದು ಎಲ್ಲದರ ಮೂಲ ಘಟಕ (The Unit of Everything)` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-4.mp3` |
+| `fde-f2-u2-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಮೂರು ಚಂಕಿಂಗ್ ತಂತ್ರಗಳು` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-5.mp3` |
+| `fde-f2-u2-2-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-block-6.mp3` |
+| `fde-f2-u2-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 5 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-closing.mp3` |
+| `fde-f2-u2-2-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-alt-analogy.mp3` |
+| `fde-f2-u2-2-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-1/kn/` | `audio/fde/f2/u2-2-1/kn/fde-f2-u2-2-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ವೆಕ್ಟರ್ ಜಾಗದಲ್ಲಿ ಹತ್ತಿರ, ಆದರೆ ಸತ್ಯದಲ್ಲಿ ತಪ್ಪು!` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-hook.mp3` |
+| `fde-f2-u2-2-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಸಾಮೀಪ್ಯ ಎಂಬುದು ಅಳತೆ, ತೀರ್ಪಲ್ಲ` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-1.mp3` |
+| `fde-f2-u2-2-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಹೈಬ್ರಿಡ್ ರಿಟ್ರೀವಲ್ (Hybrid Retrieval): ಎಂಬೆಡ್ಡಿಂಗ್ ಜೊತೆಗೆ BM25` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-2.mp3` |
+| `fde-f2-u2-2-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಥ್ರೆಶೋಲ್ಡ್ (Threshold) ಮತ್ತು ಟ್ಯೂನಿಂಗ್ ಅಪಾಯ` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-3.mp3` |
+| `fde-f2-u2-2-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಚಂಕಿಂಗ್ ತಪ್ಪಾಗಿದ್ದರೆ ರಿಕಾಲ್ (Recall) ಹೆಚ್ಚಿಸಲು ಸಾಧ್ಯವೇ ಇಲ್ಲ!` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-4.mp3` |
+| `fde-f2-u2-2-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರೆಸಿಶನ್ ಮತ್ತು ರಿಕಾಲ್ (Precision & Recall) ರೋಗನಿರ್ಣಯ` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-5.mp3` |
+| `fde-f2-u2-2-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-block-6.mp3` |
+| `fde-f2-u2-2-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 6 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-closing.mp3` |
+| `fde-f2-u2-2-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-alt-analogy.mp3` |
+| `fde-f2-u2-2-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-2/kn/` | `audio/fde/f2/u2-2-2/kn/fde-f2-u2-2-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಬೇರೆಡೆಗೆ ಬೆರಳು ತೋರಿಸುವ ಸೈಟೇಶನ್!` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-hook.mp3` |
+| `fde-f2-u2-2-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಗ್ರೌಂಡಿಂಗ್: ಉತ್ತರವು ಹಿಂಪಡೆದ ಪಠ್ಯದಿಂದಲೇ ಬರಬೇಕು` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-block-1.mp3` |
+| `fde-f2-u2-2-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸೈಟೇಶನ್ ಸಿಂಧುತ್ವದ ಮೂರು ವೈಫಲ್ಯಗಳು` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-block-2.mp3` |
+| `fde-f2-u2-2-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಅಬ್‌ಸ್ಟೆನ್ಶನ್ (Abstention): ಮಾಹಿತಿ ಇಲ್ಲದಿದ್ದಾಗ ನಿರಾಕರಣೆ` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-block-3.mp3` |
+| `fde-f2-u2-2-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಪರಿಶೀಲನೆ (Verification): ಅದು ಕೆಲಸ ಮಾಡಿದೆ ಎಂದು ತಿಳಿಯುವುದು ಹೇಗೆ?` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-block-4.mp3` |
+| `fde-f2-u2-2-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-block-5.mp3` |
+| `fde-f2-u2-2-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 7 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-closing.mp3` |
+| `fde-f2-u2-2-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-alt-analogy.mp3` |
+| `fde-f2-u2-2-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-3/kn/` | `audio/fde/f2/u2-2-3/kn/fde-f2-u2-2-3-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಮೆಟ್ರಿಕ್ ಹೆಚ್ಚಾಯಿತು, ಆದರೆ ಪ್ರಾಡಕ್ಟ್ ಹಾಳಾಯಿತು!` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-hook.mp3` |
+| `fde-f2-u2-3-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಪ್ರೆಸಿಶನ್ ಮತ್ತು ರಿಕಾಲ್ ವಿಭಿನ್ನ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತವೆ` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-block-1.mp3` |
+| `fde-f2-u2-3-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಮೆಟ್ರಿಕ್ ಜೋಡಿಯು ದೋಷವಿರುವ ಜಾಗವನ್ನು ತೋರಿಸುತ್ತದೆ` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-block-2.mp3` |
+| `fde-f2-u2-3-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಚಂಕಿಂಗ್ ತಪ್ಪಾಗಿದ್ದರೆ ರಿಕಾಲ್ ಹೆಚ್ಚಿಸಲು ಸಾಧ್ಯವೇ ಇಲ್ಲ` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-block-3.mp3` |
+| `fde-f2-u2-3-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ರೀ-ರ್ಯಾಂಕಿಂಗ್: ಸಮರ್ಥಿಸಬೇಕಾದ ತೀರ್ಮಾನ` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-block-4.mp3` |
+| `fde-f2-u2-3-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-block-5.mp3` |
+| `fde-f2-u2-3-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 8 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-closing.mp3` |
+| `fde-f2-u2-3-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-alt-analogy.mp3` |
+| `fde-f2-u2-3-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-1/kn/` | `audio/fde/f2/u2-3-1/kn/fde-f2-u2-3-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ನೀವು ಅಧಿಕಾರ ನೀಡಿದ್ದನ್ನು ಮಾತ್ರ ಏಜೆಂಟ್ ಮಾಡಿದೆ!` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-hook.mp3` |
+| `fde-f2-u2-3-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಟೂಲ್ ಕಾಲ್ ಎಂಬುದು ಕ್ರಿಯೆ, ಕೇವಲ ಸಂದೇಶವಲ್ಲ!` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-block-1.mp3` |
+| `fde-f2-u2-3-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಕನಿಷ್ಠ ಸವಲತ್ತು (Least Privilege) ಸ್ಕೀಮಾ ತೀರ್ಮಾನ` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-block-2.mp3` |
+| `fde-f2-u2-3-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಐಡೆಂಪೊಟೆನ್ಸಿ ಕೀ: ಶಿಸ್ತು ಮರಳಿ ಬಂದಿದೆ` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-block-3.mp3` |
+| `fde-f2-u2-3-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಬೌಂಡೆಡ್ ಲೂಪ್‌ಗಳು ಮತ್ತು ಸ್ಟಾಪಿಂಗ್ ಕಂಡಿಷನ್` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-block-4.mp3` |
+| `fde-f2-u2-3-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-block-5.mp3` |
+| `fde-f2-u2-3-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 9 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-closing.mp3` |
+| `fde-f2-u2-3-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-alt-analogy.mp3` |
+| `fde-f2-u2-3-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-2/kn/` | `audio/fde/f2/u2-3-2/kn/fde-f2-u2-3-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಹೊಸ ಏಜೆಂಟ್ ಸೇರಿಸುವುದು ಹೊಸ ಸಮನ್ವಯ ಸಮಸ್ಯೆಯನ್ನು ತರುತ್ತದೆ!` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-hook.mp3` |
+| `fde-f2-u2-3-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಲೇಯರ್ ಸಿ (Layer C): ಏಜೆಂಟ್‌ಗಳ ಬಗ್ಗೆ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನ ನಿಲುವು` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-1.mp3` |
+| `fde-f2-u2-3-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ರಿಯಾಕ್ಟ್ (ReAct): ಥಾಟ್, ಆಕ್ಷನ್, ಅಬ್ಸರ್ವೇಶನ್` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-2.mp3` |
+| `fde-f2-u2-3-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಥಾಟ್-ಆಕ್ಷನ್ ಮಿಸ್‌ಮ್ಯಾಚ್ (Thought-Action Mismatch)` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-3.mp3` |
+| `fde-f2-u2-3-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕಾಂಟೆಕ್ಸ್ಟ್ ಬೆಳವಣಿಗೆಯ ಮಿತಿ ಮತ್ತು ಮಲ್ಟಿ-ಏಜೆಂಟ್ ಟ್ರೇಡ್-ಆಫ್` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-4.mp3` |
+| `fde-f2-u2-3-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಎಂ ಸಿ ಪಿ (MCP - Model Context Protocol)` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-5.mp3` |
+| `fde-f2-u2-3-3-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-block-6.mp3` |
+| `fde-f2-u2-3-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — Strand F3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-closing.mp3` |
+| `fde-f2-u2-3-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-alt-analogy.mp3` |
+| `fde-f2-u2-3-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-3/kn/` | `audio/fde/f2/u2-3-3/kn/fde-f2-u2-3-3-kn-alt-examples.mp3` |
+## FDE Strand 3
+
+### Lesson: `FDE-F3.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ದೇಶದ ಗಡಿ ದಾಟಲಾಗದ ಇಂಟಿಗ್ರೇಷನ್!` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-hook.mp3` |
+| `fde-f3-u3-1-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಪ್ಯಾಟರ್ನ್ ಎಂಬುದು ಪ್ರೋಟೋಕಾಲ್ ಅಲ್ಲ!` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-1.mp3` |
+| `fde-f3-u3-1-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸಿಂಕ್ರೊನಸ್ ರಿಕ್ವೆಸ್ಟ್-ರೆಸ್ಪಾನ್ಸ್: ಮಿತಿಗಳು ಮತ್ತು ವೆಚ್ಚ` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-2.mp3` |
+| `fde-f3-u3-1-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಅಸಿಂಕ್ರೊನಸ್ ಮೆಸೇಜಿಂಗ್ (Asynchronous Messaging)` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-3.mp3` |
+| `fde-f3-u3-1-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಔಟ್‌ಬಾಕ್ಸ್ ಪ್ಯಾಟರ್ನ್ (The Outbox Pattern)` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-4.mp3` |
+| `fde-f3-u3-1-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಭಾರತೀಯ ಇಂಟಿಗ್ರೇಷನ್ ಪರಿಸರ (The Indian Integration Surface)` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-5.mp3` |
+| `fde-f3-u3-1-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-block-6.mp3` |
+| `fde-f3-u3-1-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-closing.mp3` |
+| `fde-f3-u3-1-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-alt-analogy.mp3` |
+| `fde-f3-u3-1-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-1/kn/` | `audio/fde/f3/u3-1-1/kn/fde-f3-u3-1-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F3.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎರಡನೇ ಬಾರಿಗೆ ದೃಢೀಕರಿಸಲ್ಪಟ್ಟ ಆರ್ಡರ್!` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-hook.mp3` |
+| `fde-f3-u3-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ವಿಶ್ವಾಸಾರ್ಹ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್‌ನ ನಾಲ್ಕು ನಿಯಮಗಳು` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-1.mp3` |
+| `fde-f3-u3-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಆಪ್ಟಿಮಿಸ್ಟಿಕ್ ಕನ್‌ಕರೆನ್ಸಿ (Optimistic Concurrency)` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-2.mp3` |
+| `fde-f3-u3-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಫಲಿತಾಂಶದ ಕವಚ: `already_applied` ನ ಮಹತ್ವ` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-3.mp3` |
+| `fde-f3-u3-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಎಕ್ಸಾಕ್ಟ್ಲಿ-ಒನ್ಸ್ ಎಂಬುದು ಸ್ವಾಗತಿಸುವ ಕಡೆಯ ಸತ್ಯ!` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-4.mp3` |
+| `fde-f3-u3-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಲೆಡ್ಜರ್ ಮತ್ತು ಇಮ್ಮ್ಯೂಟೇಬಲ್ ರೆಕಾರ್ಡ್ಸ್` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-5.mp3` |
+| `fde-f3-u3-1-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಡಿಟರ್ಮಿನಿಸ್ಟಿಕ್ ಕೋರ್ ಮತ್ತು ಅಡ್ವೈಸರಿ ಎಡ್ಜ್ (Deterministic Core, Advisory Edge)` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-6.mp3` |
+| `fde-f3-u3-1-2-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-block-7.mp3` |
+| `fde-f3-u3-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-closing.mp3` |
+| `fde-f3-u3-1-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-alt-analogy.mp3` |
+| `fde-f3-u3-1-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-2/kn/` | `audio/fde/f3/u3-1-2/kn/fde-f3-u3-1-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F3.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ತುಂಬಾ ಬೇಗನೆ ರನ್ ಆದ ಆ ತಪಾಸಣೆ!` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-hook.mp3` |
+| `fde-f3-u3-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಅಥೆಂಟಿಕೇಶನ್ ಎಂಬುದು ಕ್ಲೈಮ್; ಆಥರೈಸೇಶನ್ ಎಂಬುದು ತೀರ್ಮಾನ!` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-block-1.mp3` |
+| `fde-f3-u3-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ತೀರ್ಮಾನವು ಎಲ್ಲಿ ನಡೆಯಬೇಕು?` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-block-2.mp3` |
+| `fde-f3-u3-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಟೆನೆನ್ಸಿ: ಮನುಷ್ಯ ನೆನಪಿನಲ್ಲಿಡಬಾರದ ಗಡಿರೇಖೆ` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-block-3.mp3` |
+| `fde-f3-u3-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಅಪ್ಲಿಕೇಶನ್ ಕೋಡ್‌ನಲ್ಲಿ ಆಥರೈಸೇಶನ್ ಕೇವಲ ಒಂದು ಶಿಫಾರಸು!` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-block-4.mp3` |
+| `fde-f3-u3-1-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-block-5.mp3` |
+| `fde-f3-u3-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಯೂನಿಟ್ 7 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-closing.mp3` |
+| `fde-f3-u3-1-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-alt-analogy.mp3` |
+| `fde-f3-u3-1-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-3/kn/` | `audio/fde/f3/u3-1-3/kn/fde-f3-u3-1-3-kn-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — 'ಕ್ಲೌಡ್' ಎಂದು ಹೆಸರಿಸಿದ ಆ ಒಂದು ಪೆಟ್ಟಿಗೆ!` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-hook.mp3` |
+| `fde-f3-u3-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಬೌಂಡರಿ (Boundary) ನಮಗೆ ಏನನ್ನು ನೀಡುತ್ತದೆ?` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-block-1.mp3` |
+| `fde-f3-u3-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸೇವೆಗಳ ವಿಭಜನೆಯ ಸುವರ್ಣ ನಿಯಮ` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-block-2.mp3` |
+| `fde-f3-u3-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಡಿಸ್ಟ್ರಿಬ್ಯೂಟೆಡ್-ಡೇಟಾ ತೆರಿಗೆ (The Distributed-Data Tax)` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-block-3.mp3` |
+| `fde-f3-u3-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಡೆಪ್ಲಾಯ್ಮೆಂಟ್ ಆಕಾರ ಮತ್ತು ಪ್ರದೇಶ (Region) ತೀರ್ಮಾನ` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-block-4.mp3` |
+| `fde-f3-u3-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-block-5.mp3` |
+| `fde-f3-u3-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-closing.mp3` |
+| `fde-f3-u3-2-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-alt-analogy.mp3` |
+| `fde-f3-u3-2-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-1/kn/` | `audio/fde/f3/u3-2-1/kn/fde-f3-u3-2-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎಲ್ಲವನ್ನೂ ಸಂಪರ್ಕಿಸಬಲ್ಲ ಆ ಅಪಾಯಕಾರಿ ಪರಿಸರ!` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-hook.mp3` |
+| `fde-f3-u3-2-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಲ್ಯಾಂಡಿಂಗ್ ಜೋನ್: ಪ್ರೊವಿಷನಿಂಗ್ ಮೂಲಕ ಪ್ರತ್ಯೇಕತೆ` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-1.mp3` |
+| `fde-f3-u3-2-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಅಕೌಂಟ್ ಮಟ್ಟದ ಪ್ರತ್ಯೇಕತೆ ಅತ್ಯುನ್ನತ ತಡೆಗೋಡೆ` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-2.mp3` |
+| `fde-f3-u3-2-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಎಗ್ರೆಸ್ (Egress) ನಿಯಂತ್ರಣ: ಡೇಟಾ ರೆಸಿಡೆನ್ಸಿಯ ನೈಜ ಕಂಟ್ರೋಲ್` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-3.mp3` |
+| `fde-f3-u3-2-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಗುರುತು (Identity) ಎಂಬುದು ಹೊಸ ಗಡಿರೇಖೆ` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-4.mp3` |
+| `fde-f3-u3-2-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಕಂಟೈನರ್‌ಗಳು (Containers): ಅವು ಏನು ನೀಡುತ್ತವೆ ಮತ್ತು ಏನು ನೀಡುವುದಿಲ್ಲ?` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-5.mp3` |
+| `fde-f3-u3-2-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-block-6.mp3` |
+| `fde-f3-u3-2-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಪಾಠ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-closing.mp3` |
+| `fde-f3-u3-2-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-alt-analogy.mp3` |
+| `fde-f3-u3-2-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-2/kn/` | `audio/fde/f3/u3-2-2/kn/fde-f3-u3-2-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸಿಸ್ಟಮ್ ಮರುನಿರ್ಮಿಸಲು ತಗುಲಿದ ಒಂಬತ್ತು ದಿನಗಳು!` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-hook.mp3` |
+| `fde-f3-u3-2-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಮೂಲಸೌಕರ್ಯ ಮರುನಿರ್ಮಾಣ ಪರೀಕ್ಷೆ` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-1.mp3` |
+| `fde-f3-u3-2-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### IaC ಪರಿಸರವನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ, ಒಳಗಿನ ಡೇಟಾವನ್ನಲ್ಲ!` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-2.mp3` |
+| `fde-f3-u3-2-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಡ್ರಿಫ್ಟ್ (Drift): ಸಿಸ್ಟಮ್‌ನ ನಿಜವಾದ ಶತ್ರು` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-3.mp3` |
+| `fde-f3-u3-2-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಎರಡು ಪ್ರಮುಖ ಸಂಖ್ಯೆಗಳು: RPO ಮತ್ತು RTO` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-4.mp3` |
+| `fde-f3-u3-2-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಮೂರು ಗೊಂದಲಕಾರಿ ಪದಗಳು: ರೆಪ್ಲಿಕೇಶನ್, ಬ್ಯಾಕಪ್, ಮತ್ತು ರಿಬಿಲ್ಡ್` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-5.mp3` |
+| `fde-f3-u3-2-3-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ರಿಸ್ಟೋರ್ ಮಾಡಿ ಪರೀಕ್ಷಿಸಿದ ಬ್ಯಾಕಪ್ ಮಾತ್ರ ನಿಜವಾದ ಬ್ಯಾಕಪ್!` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-6.mp3` |
+| `fde-f3-u3-2-3-kn-block-7.mp3` | `kn` | **Lesson Block 7** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-block-7.mp3` |
+| `fde-f3-u3-2-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Strand F3 ರ ಸಂಪೂರ್ಣ ಸಾರಾಂಶ` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-closing.mp3` |
+| `fde-f3-u3-2-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-alt-analogy.mp3` |
+| `fde-f3-u3-2-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-3/kn/` | `audio/fde/f3/u3-2-3/kn/fde-f3-u3-2-3-kn-alt-examples.mp3` |
+## FDE Strand 4
+
+### Lesson: `FDE-F4.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — 0.94 ಸ್ಕೋರ್ ಪಡೆದರೂ ನಿಷ್ಪ್ರಯೋಜಕ!` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-hook.mp3` |
+| `fde-f4-u4-1-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಉದ್ದೇಶಿತ ಬಳಕೆಯೇ ಪರೀಕ್ಷೆಯ ಸ್ಪೆಸಿಫಿಕೇಶನ್ (Intended Use)` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-1.mp3` |
+| `fde-f4-u4-1-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸ್ಕೋರ್‌ಗೆ ಬೇಕಾದ ಮೂರು ಉಲ್ಲೇಖಗಳು (Three Comparisons)` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-2.mp3` |
+| `fde-f4-u4-1-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಇವ್ಯಾಲ್ಯುಯೇಷನ್ ಡೇಟಾಸೆಟ್ ಮಾಲಿನ್ಯ (Contamination)` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-3.mp3` |
+| `fde-f4-u4-1-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ರೆಸಲ್ಯೂಶನ್: ಪ್ರಶ್ನೆಗಳ ಸಂಖ್ಯೆ ಮಿತಿಗಿಂತ ಹೆಚ್ಚಿರಬೇಕು` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-4.mp3` |
+| `fde-f4-u4-1-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಾಮಾಣಿಕವಾಗಿ ವಿಫಲವಾಗಬಲ್ಲ ಸೆಟ್ ಅನ್ನು ನಿರ್ಮಿಸುವುದು` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-5.mp3` |
+| `fde-f4-u4-1-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-block-6.mp3` |
+| `fde-f4-u4-1-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F4.1.2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-closing.mp3` |
+| `fde-f4-u4-1-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-alt-analogy.mp3` |
+| `fde-f4-u4-1-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-1/kn/` | `audio/fde/f4/u4-1-1/kn/fde-f4-u4-1-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F4.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸರಾಸರಿಯಲ್ಲಿ ಪಾಸ್ ಆಯಿತು, ಆದರೆ ಪ್ರೊಡಕ್ಷನ್‌ನಲ್ಲಿ ಸೋತಿತು!` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-hook.mp3` |
+| `fde-f4-u4-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ನಾಲ್ಕು ಆಯಾಮಗಳು, ಎರಡು ಭಾಗಗಳು` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-1.mp3` |
+| `fde-f4-u4-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಐದನೇ ಪ್ರಶ್ನೆ: ಕಾರ್ಪಸ್‌ನಲ್ಲೇ ಉತ್ತರವಿಲ್ಲದಿದ್ದರೆ?` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-2.mp3` |
+| `fde-f4-u4-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಜಡ್ಜ್ (The Judge) ಎಂಬುದು ಮಾಪನಾಂಕ ಉಪಕರಣ` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-3.mp3` |
+| `fde-f4-u4-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಗೇಟ್ ನಿರಾಕರಿಸಬೇಕಾದ ನಾಲ್ಕು ವಿಷಯಗಳು` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-4.mp3` |
+| `fde-f4-u4-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಏಜೆಂಟ್ ಮೌಲ್ಯಮಾಪನ: ಪ್ರಕ್ರಿಯೆಯೇ ಉತ್ಪನ್ನ (Trajectory)` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-5.mp3` |
+| `fde-f4-u4-1-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-block-6.mp3` |
+| `fde-f4-u4-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F4.1.3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-closing.mp3` |
+| `fde-f4-u4-1-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-alt-analogy.mp3` |
+| `fde-f4-u4-1-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-2/kn/` | `audio/fde/f4/u4-1-2/kn/fde-f4-u4-1-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F4.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಸಂಪೂರ್ಣವಾಗಿ ಅಳಿಸಿದರೂ ಉಳಿದುಕೊಂಡ ಆ ವ್ಯಕ್ತಿಯ ಡೇಟಾ!` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-hook.mp3` |
+| `fde-f4-u4-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಡಿ ಪಿ ಡಿ ಪಿ ಕಾಯ್ದೆಯ ಇಂಜಿನಿಯರಿಂಗ್ ಸಾರಾಂಶ` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-block-1.mp3` |
+| `fde-f4-u4-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಒಂದು ರೆಕಾರ್ಡ್ ಜೀವಿಸುವ ಏಳು ಸ್ಥಳಗಳು (Seven Places)` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-block-2.mp3` |
+| `fde-f4-u4-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಬೂಲಿಯನ್ ಕಾಲಮ್ ಬದಲು ಕೋಡ್ ರೂಪದ ಸಮ್ಮತಿ (Consent as Code)` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-block-3.mp3` |
+| `fde-f4-u4-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-block-4.mp3` |
+| `fde-f4-u4-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F4.2.1 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-closing.mp3` |
+| `fde-f4-u4-1-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-alt-analogy.mp3` |
+| `fde-f4-u4-1-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-3/kn/` | `audio/fde/f4/u4-1-3/kn/fde-f4-u4-1-3-kn-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಮೂರು ಸಿಗ್ನಲ್‌ಗಳು, ಆದರೆ ಉತ್ತರವಿಲ್ಲದ ಆ ಒಂದು ಪ್ರಶ್ನೆ!` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-hook.mp3` |
+| `fde-f4-u4-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಪ್ರತಿಯೊಂದು ಸಿಗ್ನಲ್‌ನ ನೈಜ ಸಾಮರ್ಥ್ಯ ಮತ್ತು ಮಿತಿಗಳು` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-1.mp3` |
+| `fde-f4-u4-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಕಾರ್ಡಿನಾಲಿಟಿ (Cardinality) ಎಂಬ ಗಣಿತದ ಮಿತಿ` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-2.mp3` |
+| `fde-f4-u4-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಲಾಗ್ ನಿಯಮ: ಕಥೆಗಳಲ್ಲ, ಫೀಲ್ಡ್‌ಗಳನ್ನು ಬರೆಯಿರಿ!` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-3.mp3` |
+| `fde-f4-u4-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕೊರಿಲೇಶನ್ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್ (The Correlation Contract)` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-4.mp3` |
+| `fde-f4-u4-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಗ್ರಾಹಕರ ಅನುಭವದ ಮೇಲೆ ಅಲರ್ಟ್ ಇರಲಿ (Alert on Symptoms)` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-5.mp3` |
+| `fde-f4-u4-2-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-block-6.mp3` |
+| `fde-f4-u4-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F4.2.2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-closing.mp3` |
+| `fde-f4-u4-2-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-alt-analogy.mp3` |
+| `fde-f4-u4-2-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-1/kn/` | `audio/fde/f4/u4-2-1/kn/fde-f4-u4-2-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ತಾನಾಗಿಯೇ ಮುಚ್ಚಿಕೊಂಡ ಆ ಸಪೋರ್ಟ್ ಟಿಕೆಟ್!` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-hook.mp3` |
+| `fde-f4-u4-2-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ರಿಲೀಸ್ ಎಂಬುದು ಗುರುತು, ಕೇವಲ ಘಟನೆಯಲ್ಲ!` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-1.mp3` |
+| `fde-f4-u4-2-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಗೇಟ್‌ಗಳ ನಿಯಮ: ವರದಿಯಲ್ಲ, ತಡೆಗೋಡೆ!` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-2.mp3` |
+| `fde-f4-u4-2-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ವಿನಾಯಿತಿ ಮಾರ್ಗ (The Exception Path)` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-3.mp3` |
+| `fde-f4-u4-2-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಡೆಪ್ಲಾಯ್ ಬೇರೆ, ರಿಲೀಸ್ ಬೇರೆ!` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-4.mp3` |
+| `fde-f4-u4-2-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಬ್ಯಾಚ್ ಸೈಜ್ (Batch Size) ಎಂಬ ಪ್ರಮುಖ ಅಸ್ಥಿರ` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-5.mp3` |
+| `fde-f4-u4-2-2-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-block-6.mp3` |
+| `fde-f4-u4-2-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F4.2.3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-closing.mp3` |
+| `fde-f4-u4-2-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-alt-analogy.mp3` |
+| `fde-f4-u4-2-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-2/kn/` | `audio/fde/f4/u4-2-2/kn/fde-f4-u4-2-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಬಹುತೇಕ ಪರಿಹಾರವಾಗುತ್ತಿದ್ದ ಆ ತಪ್ಪು ಸಿದ್ಧಾಂತ!` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-hook.mp3` |
+| `fde-f4-u4-2-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಕಾರಣಕ್ಕಿಂತ ಮುಂಚೆ ವ್ಯಾಪ್ತಿ (Scope Before Cause)` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-block-1.mp3` |
+| `fde-f4-u4-2-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಸರಿಪಡಿಸುವ ಮುನ್ನ ಸಿದ್ಧಾಂತವನ್ನು ಸಾಬೀತುಪಡಿಸಿ (Verify Before You Remediate)` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-block-2.mp3` |
+| `fde-f4-u4-2-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಪ್ರಾಮಾಣಿಕವಾಗಿ ಘಟನೆಯನ್ನು ಮುಕ್ತಾಯಗೊಳಿಸುವುದು (Closing Honestly)` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-block-3.mp3` |
+| `fde-f4-u4-2-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-block-4.mp3` |
+| `fde-f4-u4-2-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### Strand F4 ರ ಸಂಪೂರ್ಣ ಮುಕ್ತಾಯ` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-closing.mp3` |
+| `fde-f4-u4-2-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-alt-analogy.mp3` |
+| `fde-f4-u4-2-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-3/kn/` | `audio/fde/f4/u4-2-3/kn/fde-f4-u4-2-3-kn-alt-examples.mp3` |
+## FDE Strand 5
+
+### Lesson: `FDE-F5.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಒಂಬತ್ತು ದಾಖಲೆಗಳು ಮತ್ತು ಒಬ್ಬ ಮಾಲೀಕನ ವಿವರಣೆ!` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-hook.mp3` |
+| `fde-f5-u5-1-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಪುರಾವೆ ಎಂದು ಯಾವುದನ್ನು ಕರೆಯುತ್ತೇವೆ?` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-1.mp3` |
+| `fde-f5-u5-1-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ನಾಲ್ಕು ಪ್ರಮುಖ ಲೇಬಲ್‌ಗಳು (Four Labels)` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-2.mp3` |
+| `fde-f5-u5-1-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಅಭಿಪ್ರಾಯವನ್ನು ಪುರಾವೆಯನ್ನಾಗಿ ಬದಲಿಸುವ ಮೂರು ಪ್ರಶ್ನೆಗಳು` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-3.mp3` |
+| `fde-f5-u5-1-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಗ್ರಾಹಕರು ಹೇಳುವ ನಿಯಮವೇ ಯಾವಾಗಲೂ ಶಾಸನಬದ್ಧ ಗಡಿಯಲ್ಲ!` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-4.mp3` |
+| `fde-f5-u5-1-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಅಳೆಯಬಹುದಾದ ನೈಜ ನೋವು (Measurable Pain)` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-5.mp3` |
+| `fde-f5-u5-1-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-block-6.mp3` |
+| `fde-f5-u5-1-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F5.1.2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-closing.mp3` |
+| `fde-f5-u5-1-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-alt-analogy.mp3` |
+| `fde-f5-u5-1-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-1/kn/` | `audio/fde/f5/u5-1-1/kn/fde-f5-u5-1-1-kn-alt-examples.mp3` |
+### Lesson: `FDE-F5.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-2-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎಲ್ಲರೂ ಒಪ್ಪಿದ ಆ ಸುಂದರ ನಕ್ಷೆ!` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-hook.mp3` |
+| `fde-f5-u5-1-2-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಸಮಯ ನಿಜವಾಗಿ ಎಲ್ಲಿ ಕಳೆಯುತ್ತದೆ?` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-block-1.mp3` |
+| `fde-f5-u5-1-2-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ನಕ್ಷೆ ತೋರಿಸಬೇಕಾದ ನಾಲ್ಕು ಅಂಶಗಳು` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-block-2.mp3` |
+| `fde-f5-u5-1-2-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಬ್ಯಾಚಿಂಗ್ (Batching): ಕಾಯುವಿಕೆಯ ರಹಸ್ಯ ಕಾರಣ` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-block-3.mp3` |
+| `fde-f5-u5-1-2-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಕನ್ಸ್‌ಟ್ರೇಂಟ್ (The Constraint) ಮತ್ತು ಮೂರು ನಕ್ಷೆಗಳು` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-block-4.mp3` |
+| `fde-f5-u5-1-2-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-block-5.mp3` |
+| `fde-f5-u5-1-2-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F5.1.3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-closing.mp3` |
+| `fde-f5-u5-1-2-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-alt-analogy.mp3` |
+| `fde-f5-u5-1-2-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-2/kn/` | `audio/fde/f5/u5-1-2/kn/fde-f5-u5-1-2-kn-alt-examples.mp3` |
+### Lesson: `FDE-F5.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-3-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಎಲ್ಲವನ್ನೂ ಅಳೆದರೂ ಬದಲಾಗದ ಆ ವ್ಯವಹಾರ!` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-hook.mp3` |
+| `fde-f5-u5-1-3-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ಮಾನದಂಡಗಳ ಮೂರು ಹಂತಗಳು (Three Tiers)` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-block-1.mp3` |
+| `fde-f5-u5-1-3-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಮಾನದಂಡವನ್ನು ಬಳಸಲು ಯೋಗ್ಯವಾಗಿಸುವ ನಾಲ್ಕು ಗುಣಗಳು` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-block-2.mp3` |
+| `fde-f5-u5-1-3-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಸ್ಕೋಪ್‌ನ ಮೂರು ವಲಯಗಳು (Three Zones)` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-block-3.mp3` |
+| `fde-f5-u5-1-3-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### ಡಿಫೆರಲ್ ರಿಜಿಸ್ಟರ್ (The Deferral Register)` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-block-4.mp3` |
+| `fde-f5-u5-1-3-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-block-5.mp3` |
+| `fde-f5-u5-1-3-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — ಯುನಿಟ್ U10 ರ ಮುಕ್ತಾಯ` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-closing.mp3` |
+| `fde-f5-u5-1-3-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-alt-analogy.mp3` |
+| `fde-f5-u5-1-3-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-3/kn/` | `audio/fde/f5/u5-1-3/kn/fde-f5-u5-1-3-kn-alt-examples.mp3` |
+### Lesson: `FDE-F5.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-2-1-kn-hook.mp3` | `kn` | **Opening Hook** | `### ಆರಂಭ — ಒಂದೇ ಸ್ಲೈಡ್, ಆದರೆ ಮೂರು ಕೋಣೆಗಳಲ್ಲಿ ಮೂರು ಅಪಾರ್ಥಗಳು!` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-hook.mp3` |
+| `fde-f5-u5-2-1-kn-block-1.mp3` | `kn` | **Lesson Block 1** | `### ನಾಲ್ಕು ಪ್ರೇಕ್ಷಕರು ಮತ್ತು ಅವರ ನೈಜ ಪ್ರಶ್ನೆಗಳು` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-1.mp3` |
+| `fde-f5-u5-2-1-kn-block-2.mp3` | `kn` | **Lesson Block 2** | `### ಒಂದು ಸತ್ಯ ಸಂಗತಿ, ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳು (One Fact Set, Four Framings)` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-2.mp3` |
+| `fde-f5-u5-2-1-kn-block-3.mp3` | `kn` | **Lesson Block 3** | `### ಕ್ರಾಸ್-ಆಡಿಯನ್ಸ್ ಪರೀಕ್ಷೆ (The Cross-Audience Test)` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-3.mp3` |
+| `fde-f5-u5-2-1-kn-block-4.mp3` | `kn` | **Lesson Block 4** | `### 'ಗೊತ್ತಿಲ್ಲ' ಎಂದು ಹೇಳುವುದು ಹೇಗೆ?` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-4.mp3` |
+| `fde-f5-u5-2-1-kn-block-5.mp3` | `kn` | **Lesson Block 5** | `### ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿ (The Unverified List) ಒಂದು ಅಧಿಕೃತ ಸಾಕ್ಷಿ!` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-5.mp3` |
+| `fde-f5-u5-2-1-kn-block-6.mp3` | `kn` | **Lesson Block 6** | `### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-block-6.mp3` |
+| `fde-f5-u5-2-1-kn-closing.mp3` | `kn` | **Comprehension Check & Close** | `### ಉಪಸಂಹಾರ — F5.2.2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-closing.mp3` |
+| `fde-f5-u5-2-1-kn-alt-analogy.mp3` | `kn` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-alt-analogy.mp3` |
+| `fde-f5-u5-2-1-kn-alt-examples.mp3` | `kn` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-2-1/kn/` | `audio/fde/f5/u5-2-1/kn/fde-f5-u5-2-1-kn-alt-examples.mp3` |
+## FDE Strand 1
+
 ### Lesson: `FDE-F1.1.1`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
@@ -4209,90 +4131,3 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 | `fde-f1-u1-2-3-ta-closing.mp3` | `ta` | **Comprehension Check & Close** | `### Closing — What to Think About Before Strand F2` | `fde/f1/u1-2-3/ta/` | `audio/fde/f1/u1-2-3/ta/fde-f1-u1-2-3-ta-closing.mp3` |
 | `fde-f1-u1-2-3-ta-alt-analogy.mp3` | `ta` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-3/ta/` | `audio/fde/f1/u1-2-3/ta/fde-f1-u1-2-3-ta-alt-analogy.mp3` |
 | `fde-f1-u1-2-3-ta-alt-examples.mp3` | `ta` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-3/ta/` | `audio/fde/f1/u1-2-3/ta/fde-f1-u1-2-3-ta-alt-examples.mp3` |
-### Lesson: `FDE-F1.1.1`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-1-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — The Glue That Connects Everything` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-hook.mp3` |
-| `fde-f1-u1-1-1-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Python as Honest About What It Promises` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-1.mp3` |
-| `fde-f1-u1-1-1-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Functions Are Contracts` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-2.mp3` |
-| `fde-f1-u1-1-1-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Data Structures: The Right Tool for the Right Job` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-3.mp3` |
-| `fde-f1-u1-1-1-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Exceptions: Control Flow You Actually Want` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-4.mp3` |
-| `fde-f1-u1-1-1-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Type Hints: Describe, Don't Enforce` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-5.mp3` |
-| `fde-f1-u1-1-1-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The Three Failure Modes` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-block-6.mp3` |
-| `fde-f1-u1-1-1-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 2` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-closing.mp3` |
-| `fde-f1-u1-1-1-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-alt-analogy.mp3` |
-| `fde-f1-u1-1-1-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-1/te/` | `audio/fde/f1/u1-1-1/te/fde-f1-u1-1-1-te-alt-examples.mp3` |
-### Lesson: `FDE-F1.1.2`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-2-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — The Compiler That Leaves` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-hook.mp3` |
-| `fde-f1-u1-1-2-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Types Describe, Don't Enforce` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-1.mp3` |
-| `fde-f1-u1-1-2-te-block-2.mp3` | `te` | **Lesson Block 2** | `### J SON Is a Format, Not a Schema` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-2.mp3` |
-| `fde-f1-u1-1-2-te-block-3.mp3` | `te` | **Lesson Block 3** | `### The Boundary Rule: unknown In, Validated Type Out` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-3.mp3` |
-| `fde-f1-u1-1-2-te-block-4.mp3` | `te` | **Lesson Block 4** | `### The Three Ways J SON Breaks You` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-4.mp3` |
-| `fde-f1-u1-1-2-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Contracts Across the Wire` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-5.mp3` |
-| `fde-f1-u1-1-2-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-block-6.mp3` |
-| `fde-f1-u1-1-2-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 3` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-closing.mp3` |
-| `fde-f1-u1-1-2-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-alt-analogy.mp3` |
-| `fde-f1-u1-1-2-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-2/te/` | `audio/fde/f1/u1-1-2/te/fde-f1-u1-1-2-te-alt-examples.mp3` |
-### Lesson: `FDE-F1.1.3`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-3-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — The Repository as an Argument` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-hook.mp3` |
-| `fde-f1-u1-1-3-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Commits Are Arguments, Not Savepoints` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-1.mp3` |
-| `fde-f1-u1-1-3-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Diff Is the Review Surface` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-2.mp3` |
-| `fde-f1-u1-1-3-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Tests That Survive Change` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-3.mp3` |
-| `fde-f1-u1-1-3-te-block-4.mp3` | `te` | **Lesson Block 4** | `### The Test Matrix` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-4.mp3` |
-| `fde-f1-u1-1-3-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Reproducibility from a Clean Checkout` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-5.mp3` |
-| `fde-f1-u1-1-3-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-block-6.mp3` |
-| `fde-f1-u1-1-3-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 4` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-closing.mp3` |
-| `fde-f1-u1-1-3-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-alt-analogy.mp3` |
-| `fde-f1-u1-1-3-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-3/te/` | `audio/fde/f1/u1-1-3/te/fde-f1-u1-1-3-te-alt-examples.mp3` |
-### Lesson: `FDE-F1.2.1`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-1-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — The A P I Is a Promise About Failure` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-hook.mp3` |
-| `fde-f1-u1-2-1-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Five-Part Contract` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-1.mp3` |
-| `fde-f1-u1-2-1-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Status Codes That Mean Something` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-2.mp3` |
-| `fde-f1-u1-2-1-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Fail Closed: The Decision That Defines the F D E Role` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-3.mp3` |
-| `fde-f1-u1-2-1-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Errors That Do Not Leak` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-4.mp3` |
-| `fde-f1-u1-2-1-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Validate Before You Act` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-5.mp3` |
-| `fde-f1-u1-2-1-te-block-6.mp3` | `te` | **Lesson Block 6** | `### Handler, Service, Provider` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-6.mp3` |
-| `fde-f1-u1-2-1-te-block-7.mp3` | `te` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-block-7.mp3` |
-| `fde-f1-u1-2-1-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 5` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-closing.mp3` |
-| `fde-f1-u1-2-1-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-alt-analogy.mp3` |
-| `fde-f1-u1-2-1-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-1/te/` | `audio/fde/f1/u1-2-1/te/fde-f1-u1-2-1-te-alt-examples.mp3` |
-### Lesson: `FDE-F1.2.2`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-2-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — Throughput Is a Promise Under Load` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-hook.mp3` |
-| `fde-f1-u1-2-2-te-block-1.mp3` | `te` | **Lesson Block 1** | `### Concurrency vs Parallelism` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-1.mp3` |
-| `fde-f1-u1-2-2-te-block-2.mp3` | `te` | **Lesson Block 2** | `### The Event Loop Is a Single Lane` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-2.mp3` |
-| `fde-f1-u1-2-2-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Bounded Concurrency, Not Maximum Concurrency` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-3.mp3` |
-| `fde-f1-u1-2-2-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Timeouts, Retries and the Idempotency Key` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-4.mp3` |
-| `fde-f1-u1-2-2-te-block-5.mp3` | `te` | **Lesson Block 5** | `### Backpressure: Honesty Under Load` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-5.mp3` |
-| `fde-f1-u1-2-2-te-block-6.mp3` | `te` | **Lesson Block 6** | `### The Hygiene Checklist` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-6.mp3` |
-| `fde-f1-u1-2-2-te-block-7.mp3` | `te` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-block-7.mp3` |
-| `fde-f1-u1-2-2-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 6` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-closing.mp3` |
-| `fde-f1-u1-2-2-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-alt-analogy.mp3` |
-| `fde-f1-u1-2-2-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-2/te/` | `audio/fde/f1/u1-2-2/te/fde-f1-u1-2-2-te-alt-examples.mp3` |
-### Lesson: `FDE-F1.2.3`
-
-| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
-| :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-3-te-hook.mp3` | `te` | **Opening Hook** | `### Opening — The Model Is a Component, Not the Product` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-hook.mp3` |
-| `fde-f1-u1-2-3-te-block-1.mp3` | `te` | **Lesson Block 1** | `### The Five Questions` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-1.mp3` |
-| `fde-f1-u1-2-3-te-block-2.mp3` | `te` | **Lesson Block 2** | `### Benchmarks Shortlist. Your Set Decides.` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-2.mp3` |
-| `fde-f1-u1-2-3-te-block-3.mp3` | `te` | **Lesson Block 3** | `### Tiers and Routing` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-3.mp3` |
-| `fde-f1-u1-2-3-te-block-4.mp3` | `te` | **Lesson Block 4** | `### Where the Routing Decision Lives` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-4.mp3` |
-| `fde-f1-u1-2-3-te-block-5.mp3` | `te` | **Lesson Block 5** | `### The Swap Gate: Eval-Equivalence Before Migration` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-5.mp3` |
-| `fde-f1-u1-2-3-te-block-6.mp3` | `te` | **Lesson Block 6** | `### How to Run a Swap Safely` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-6.mp3` |
-| `fde-f1-u1-2-3-te-block-7.mp3` | `te` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-block-7.mp3` |
-| `fde-f1-u1-2-3-te-closing.mp3` | `te` | **Comprehension Check & Close** | `### Closing — What to Think About Before Strand F2` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-closing.mp3` |
-| `fde-f1-u1-2-3-te-alt-analogy.mp3` | `te` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-alt-analogy.mp3` |
-| `fde-f1-u1-2-3-te-alt-examples.mp3` | `te` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-3/te/` | `audio/fde/f1/u1-2-3/te/fde-f1-u1-2-3-te-alt-examples.mp3` |
