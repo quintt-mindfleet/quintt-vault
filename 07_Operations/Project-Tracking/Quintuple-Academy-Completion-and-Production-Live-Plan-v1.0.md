@@ -2,7 +2,7 @@
 title: "Quintuple Academy — MVP Launch & Production-Live PMO Tracker"
 type: pmo-delivery-tracker
 status: active
-version: v4.2
+version: v4.3
 last_updated: 2026-11-13
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -50,10 +50,10 @@ tags: [quintuple-academy, pmo, mvp-launch, production-live, kpi, delivery-govern
 |---|---|---|---|
 | **MVP exit KPIs accepted** | **1 of 9** | 🔴 RED | MVP-K01 is accepted as a source-only prerequisite. The remaining eight KPIs still prevent MVP Launch. |
 | **Production-Live KPIs measured** | **0 of 4** | ⚪ GREY | Measurement starts only after the controlled MVP/pilot stage is accepted. |
-| **Platform execution/safety contract** | **Source-only complete.** Platform PR #33, including PR #34, merged to `academy-platform/main` at `d15dcba2ff3bd477d099fea540ca5d2566600245`. | 🟢 GREEN | Establishes the canonical Platform schema-1 source contract only. It is not deployment, execution or runtime acceptance. |
+| **Platform execution/safety contract** | **Source-only complete.** Schema-1 base contract is at `d15dcba2ff3bd477d099fea540ca5d2566600245`; the reviewed bundle coupon reservation extension is at `academy-platform/main` `ea54e3d1fad1cc4157e1d0347b144c81fb5dbc1a` with source CI validation. | 🟢 GREEN | Establishes source contracts only. It is not deployment, execution, coupon provisioning or runtime acceptance. |
 | **Canonical execution readiness** | **Source-only accepted.** `academy-infra` PR #7 was independently accepted and merged at reviewed head `c72d09c9f6ceed76d58107ae8fac13b44483305f` (merge `ce8da74f00abc158bf6e436b71908f0847bc353f`). | 🟢 GREEN | Closes the MVP-K01 source prerequisite only. It does not authorise execution, deployment, AWS/database/secrets access, migration/bootstrap action or cutover. |
 | **MVP-03/MVP-04 source tranche** | **Source-only merged and independently reviewed.** Cognito-only API/frontend and API-owned private-S3 source boundaries are merged; no active Supabase/Resend vendor runtime path was found in the reviewed API/frontend source scope. | 🟠 AMBER | Estate-wide configuration/deploy/runtime negative proof, Metabase RDS migration, bundle discovery and controlled AWS-path acceptance remain open. |
-| **Scope control** | Frontend redesign and non-gate Analytics/Insights/Skills/certificate-summary/streak/recommendation work are frozen until MVP Launch. | 🟢 GREEN | Required launch-gate repair and validation work remains active; optional expansion does not. |
+| **Scope control** | Complete core learner-journey frontend redesign is MVP-critical. Non-gate Analytics/Insights/Skills/certificate-summary/streak/recommendation expansion remains frozen. | 🟠 AMBER | The MVP redesign is limited to preview, authentication, onboarding, dashboard, catalogue, payment, enrolment, learning, FDE, certificate, profile/support and clear unavailable states. |
 | **Current operational authority** | Existing EC2/Aurora learner product remains the protected production baseline. | 🟢 GREEN | Do not rebuild it from an empty synthetic schema or change it to fit incomplete local/CI reconstruction. |
 
 ### 1.3 Top launch blockers
@@ -62,7 +62,7 @@ tags: [quintuple-academy, pmo, mvp-launch, production-live, kpi, delivery-govern
 |---:|---|---|---|---|
 | 1 | Estate-wide AWS-only negative proof remains incomplete. The Metabase Supabase reporting source needs a separately governed least-privilege RDS migration, and configuration/deploy/runtime evidence is absent. | MVP cannot be declared AWS-only. | MVP-03 | Approve and complete the Metabase RDS migration and the controlled negative-proof plan; source review alone is insufficient. |
 | 2 | AWS-path integration remains incomplete. Bundle-payment source discovery, private-S3 runtime acceptance and controlled API/frontend target-flow evidence are open. | A learner-safe paid-flow pilot cannot be authorised. | MVP-04, MVP-06, MVP-07 | Complete the bounded bundle discovery and approved target-flow acceptance pack. |
-| 3 | Identity, FDE controls and release operations have not passed integrated acceptance. | A learner-safe pilot cannot be authorised. | MVP-05, MVP-08 to MVP-12 | Close each defined exit KPI; no aggregate launch claim substitutes for a failed boundary. |
+| 3 | Cognito self-service registration/SES, free-preview entitlement, lesson-audio delivery, FDE controls and release operations have not passed integrated acceptance. | A learner-safe pilot cannot be authorised. | MVP-05, MVP-08 to MVP-12 | Close each defined exit KPI; no aggregate launch claim substitutes for a failed boundary. |
 
 ### 1.4 Current PMO position
 
@@ -108,17 +108,20 @@ tags: [quintuple-academy, pmo, mvp-launch, production-live, kpi, delivery-govern
 
 ## 3. MVP Launch KPI Scorecard
 
-**MVP definition:** a controlled AWS-only launch that preserves paid-user payments, enrolment, progress,
-identity, certificates, RDS tenant isolation, verified-subject binding, transaction-local authenticated
-RLS and database-authoritative roles; exposes only the approved restricted HTTPS/Cognito QA boundary;
-and proceeds to a Founder-approved named learner pilot.
+**MVP definition:** a controlled AWS-only launch with Cognito self-service sign-up/sign-in, onboarding,
+dashboard and a free Cognito-preview entitlement for the first two AI Governance and FDE lessons; paid
+Razorpay enrolment unlocks the applicable remaining learner path. It preserves payments, enrolment,
+progress, identity, private lesson-audio delivery, capstone/viva and on-demand private certificates,
+RDS tenant isolation, verified-subject binding, transaction-local authenticated RLS and database-authoritative
+roles; exposes only the approved restricted HTTPS/Cognito QA boundary; and proceeds to a Founder-approved
+named learner pilot.
 
 | KPI | Target / exit measure | Current state | Status | RAG | Accountable owner | Next acceptance milestone |
 |---|---|---|---|---|---|---|
 | **MVP-K01** Canonical execution readiness | Platform schema-1 contract and an Infra runner that consumes real Platform artifacts are independently accepted. | **Source-only accepted.** Platform contract is at `d15dcba2ff3bd477d099fea540ca5d2566600245`; reviewed `academy-infra` PR #7 head `c72d09c9f6ceed76d58107ae8fac13b44483305f` merged as `ce8da74f00abc158bf6e436b71908f0847bc353f`. No runtime action occurred. | **ACCEPTED** | 🟢 | Academy Platform + `academy-infra` | Retain source evidence; execution remains disabled and requires separate Founder authorisation, if ever proposed. |
 | **MVP-K02** AWS-only estate | No active Supabase/Resend runtime, package, endpoint, configuration, CI, deploy, credential or environment trace remains at cutover. | **Source baseline merged.** Reviewed API/frontend source has no active Supabase/Resend vendor runtime path; estate-wide configuration/deploy/runtime negative proof and Metabase RDS migration remain unaccepted. | **VALIDATION PENDING** | 🟠 | `academy-api` + `academy-frontend` + `academy-infra` | Complete approved configuration/removal, Metabase RDS migration, controlled negative proof and rollback boundary. |
-| **MVP-K03** Identity and transactional email | Cognito invite/password-reset and SES delivery are accepted with canonical identity binding, database-authoritative roles and no dual-auth path. | Cognito/SES configuration is not controlled-cutover acceptance. | **NOT STARTED** | 🔴 | `academy-api` + `academy-frontend` + `academy-infra` | Accept single-issuer Cognito/SES flow, individual reset/invitation procedure and release rollback. |
-| **MVP-K04** Critical paid-learner flow | Payment, enrolment, identity, progress, certificate regeneration and supported recovery pass end-to-end on the AWS target. | **Source baseline merged.** Cognito-only and API-owned private-S3 boundaries are reviewed; bundle payment discovery and all controlled AWS-target evidence remain incomplete. | **VALIDATION PENDING** | 🟠 | `academy-api` + `academy-frontend` | Complete bounded bundle discovery, then pass controlled end-to-end acceptance cases. |
+| **MVP-K03** Identity and transactional email | Cognito self-service sign-up/sign-in, email verification/password reset and SES delivery are accepted with canonical identity binding, database-authoritative roles and no dual-auth path. | Cognito-only source exists; self-service registration and SES configuration have not passed controlled-cutover acceptance. | **VALIDATION PENDING** | 🟠 | `academy-api` + `academy-frontend` + `academy-infra` | Accept public Cognito registration/verification, sign-in/reset, SES delivery, identity binding and rollback. |
+| **MVP-K04** Critical paid-learner flow | Free preview, payment, enrolment, identity, progress, certificate regeneration and supported recovery pass end-to-end on the AWS target. | **Source baseline merged.** Cognito-only and API-owned private-S3 boundaries are reviewed; bundle payment, preview entitlement and controlled AWS-target evidence remain incomplete. | **VALIDATION PENDING** | 🟠 | `academy-api` + `academy-frontend` | Complete the bundle/preview source train, then pass controlled end-to-end acceptance cases. |
 | **MVP-K05** Data and authorisation boundary | Tenant isolation, verified-subject binding, transaction-local authenticated RLS and database-authoritative roles are accepted in target flows. | Aurora/RDS is the protected baseline; target-flow acceptance is incomplete. | **VALIDATION PENDING** | 🟠 | Academy Platform + `academy-api` + `academy-infra` | Execute accepted integration/authorisation evidence against the approved path. |
 | **MVP-K06** Private certificates and assets | Certificates regenerate on demand to private S3; every asset path is authorised, short-lived where applicable, and exposes no bucket credential or unrestricted object path. | **Source baseline merged.** API-owned private-S3 boundaries are reviewed and fail closed for missing bucket configuration; delivery and denial behaviour remain unaccepted. No bulk Supabase Storage copy is permitted. | **VALIDATION PENDING** | 🟠 | `academy-api` + `academy-infra` | Accept private S3 certificate/asset delivery and denial behaviour. |
 | **MVP-K07** FDE controlled delivery | Browser-local Pyodide Worker plus separate TypeScript Worker, paid/enrolled access, deterministic activity identity, evidence submission and guarded practice progress are accepted. | Required Worker-only and fail-closed control evidence is not accepted. | **NOT STARTED** | 🔴 | `academy-frontend` + `academy-api` | Validate Worker isolation, entitlement/access boundaries and exact QA-write exception. |
@@ -129,8 +132,9 @@ and proceeds to a Founder-approved named learner pilot.
 
 | Control | PMO rule |
 |---|---|
-| **Identity** | Cognito is invite/password-reset only. No dual-auth, dual-issuer/token-acceptance, self-service migration, bulk reset or bulk invitation. |
-| **Certificates** | Regenerate on demand to private S3. Do not bulk-copy Supabase Storage. |
+| **Identity** | Cognito public self-service sign-up/sign-in, email verification and password reset are permitted for MVP. No dual-auth, dual-issuer/token-acceptance or self-service migration from Supabase is permitted. |
+| **Free preview** | A Cognito learner may access the allowlisted first two AI Governance and FDE lessons before payment. Preview never grants paid enrolment, certificate eligibility, capstone/viva completion or unrestricted FDE server-side progress. |
+| **Certificates** | Regenerate on demand to private S3 only after the established paid/enrolled completion rule. Do not bulk-copy Supabase Storage. |
 | **FDE** | Browser-local Worker execution only. A successful local run plus required evidence can advance guarded practice progress; it is not server-verified correctness, assessment, viva or certificate completion. |
 | **QA writes** | Fail closed except for the dedicated Cognito learner, QA tenant and exact mapped FDE activities. |
 | **Production access** | Arena browser QA is HTTPS API/Cognito only—never direct DB, service-role, broad production or secret access. |
@@ -169,7 +173,7 @@ promotion rule.
 
 | ID | Deliverable / outcome | Accountable owner | Status | RAG | Dependency or blocker | Next decision-ready milestone |
 |---|---|---|---|---|---|---|
-| **MVP-05** | Cognito invite/password-reset cutover and SES delivery acceptance | `academy-api` + `academy-frontend` + `academy-infra` | **NOT STARTED** | 🔴 | Single issuer, canonical identity binding, individual learner reset/invitation and rollback must be proven. | Controlled Cognito/SES browser and API acceptance. |
+| **MVP-05** | Cognito self-service registration/sign-in, verification/password-reset and SES delivery acceptance | `academy-api` + `academy-frontend` + `academy-infra` | **IN DELIVERY** | 🟠 | Public registration, verification, canonical identity binding, reset, SES delivery and rollback must be proven without dual auth. | Controlled Cognito/SES browser and API acceptance. |
 | **MVP-06** | Paid learner critical-flow acceptance: payment, enrolment, identity, progress and recovery | `academy-api` + `academy-frontend` | **NOT STARTED** | 🔴 | AWS-target end-to-end flow is unaccepted. Razorpay remains the sole external exception. | Controlled test transaction and authoritative readback. |
 | **MVP-07** | Certificate regeneration and learner support recovery | `academy-api` + `academy-frontend` + `academy-infra` | **NOT STARTED** | 🔴 | Requires private-S3 authorization and supported recovery path. | On-demand certificate and recovery acceptance. |
 
@@ -180,7 +184,7 @@ promotion rule.
 | **MVP-08** | RDS tenant/role/RLS acceptance in target flows | Academy Platform + `academy-api` + `academy-infra` | **VALIDATION PENDING** | 🟠 | Baseline exists; integrated target evidence remains incomplete. | Accepted tenant-isolation, verified-subject and transaction-local RLS proof. |
 | **MVP-09** | Private S3 certificate and asset authorisation | `academy-api` + `academy-infra` | **NOT STARTED** | 🔴 | No accepted private delivery/denial proof. | Authorised delivery, no-direct-bucket and restore evidence. |
 | **MVP-10** | FDE browser Worker delivery and guarded practice progression | `academy-frontend` + `academy-api` | **NOT STARTED** | 🔴 | Worker isolation, entitlement boundary, evidence and exact QA exception unaccepted. | Controlled learner and QA-path acceptance. |
-| **MVP-11** | Declared Voice Tutor launch cohort, if included in MVP scope | `academy-api` + `academy-frontend` + `academy-infra` | **NOT STARTED** | 🔴 | Requires manifest validation, private authorised delivery and text-first unavailable state. | Founder confirms declared cohort and accepts applicable V1–V6 evidence. |
+| **MVP-11** | Approved English/Tamil lesson-audio delivery for the declared AI Governance and FDE launch content | `academy-api` + `academy-frontend` + `academy-infra` | **IN DELIVERY** | 🟠 | Approved assets are being produced/uploaded; manifest validation, private authorised delivery, language/lesson mapping and text-first unavailable state remain unaccepted. | Accept the approved launch manifest and private learner delivery/denial evidence. |
 
 ### 5.4 Release assurance and MVP decision
 
@@ -227,10 +231,10 @@ promotion rule.
 |---|---|---|---|---|---|---|
 | **RAID-01** | Closed issue — source only | Infra PR #7 schema-1 incompatibility was corrected, independently accepted and merged as source-only at `ce8da74f00abc158bf6e436b71908f0847bc353f`. | MVP Launch | 🟢 | `academy-infra` | Retain evidence; no execution, deployment or data action is authorised by closure. |
 | **RAID-02** | Risk | API/frontend source paths were corrected, but Supabase/Resend traces may persist in estate configuration, deployment, reporting or runtime without an estate-wide negative proof. | MVP Launch | 🔴 | API, Frontend, Infra | Complete Metabase RDS migration and prove absence across configuration, CI/deploy, credentials, egress and runtime evidence. |
-| **RAID-03** | Risk | Cognito/SES configuration could be mistaken for controlled identity/email acceptance. | MVP Launch | 🔴 | API, Frontend, Infra | Test single-issuer, individual invite/reset, canonical identity, delivery and rollback paths. |
+| **RAID-03** | Risk | Cognito/SES configuration could be mistaken for controlled public registration, identity/email or preview-entitlement acceptance. | MVP Launch | 🔴 | API, Frontend, Infra | Test single issuer, self-service registration/verification, reset, canonical identity, preview boundary, delivery and rollback paths. |
 | **RAID-04** | Risk | Missing release provenance, restore or rollback evidence could turn a source change into an unsafe release. | MVP Launch and Production-Live | 🔴 | `academy-infra` | Establish immutable provenance, restore evidence, alerting and release rollback controls. |
 | **RAID-05** | Constraint | Existing live EC2/Aurora learner product must be protected; empty-schema reconstruction and historical replay are prohibited. | Both stages | 🟠 | All delivery owners | Use the verified production baseline and focused changed-flow evidence only. |
-| **RAID-06** | Scope control | Optional frontend redesign and non-gate analytics expansion could dilute launch work. | MVP Launch | 🟢 | Founder + PMO | Keep frozen until MVP Launch is accepted. |
+| **RAID-06** | Scope control | Required core learner-journey redesign and lesson-audio delivery could expand beyond defined MVP flows. | MVP Launch | 🟠 | Founder + PMO | Limit work to the approved core learner journey and declared lesson-audio manifest; keep non-gate analytics expansion frozen. |
 
 ### 7.2 Active dependencies
 
@@ -257,6 +261,8 @@ promotion rule.
 | **DEC-07** | 2026-11-13 | Do not create a new archive copy of the superseded v3.31 tracker. | The prior pre-live archive remains historic provenance; v4.0 is the current PMO authority. |
 | **DEC-08** | 2026-11-13 | `academy-infra` PR #7 was independently accepted and source-only merged at reviewed head `c72d09c9f6ceed76d58107ae8fac13b44483305f` (merge `ce8da74f00abc158bf6e436b71908f0847bc353f`). | MVP-02 and MVP-K01 source acceptance are recorded. No deployment, execution, AWS/database/secrets access, migration/bootstrap action, cutover or MVP launch decision is authorised. |
 | **DEC-09** | 2026-11-13 | The independently reviewed MVP-03/MVP-04 source tranche was source-only merged: `academy-api` `ad2db2331b3b143e631243d6efe94db08d73e228`, `academy-frontend` `755d5448e86d2db7c84d77db4eada92ba6cea03c`, and `academy-infra` `7eed81d5166bed4699c5e8c2ef2e875d44ab2be3`. | Records source readiness only for Cognito/private-S3 boundaries and estate removal work. It does not accept MVP-K02/K04/K06, authorise runtime/configuration action, or close bundle discovery, Metabase RDS migration or negative-proof evidence. |
+| **DEC-10** | 2026-11-13 | Founder rebaselined MVP around the complete core learner journey: Cognito self-service sign-up/sign-in, free Cognito preview of the first two AI Governance and FDE lessons, paid-path completion/certification, enterprise learner-journey redesign, approved English/Tamil lesson-audio delivery, Academy30 bundle, and Metabase RDS migration. | Supersedes invite-only and frontend-freeze assumptions. Razorpay remains the approved external exception; Supabase/Resend must be fully decommissioned. Preview never grants paid enrolment, certificate, capstone/viva or unrestricted FDE server-side progress. |
+| **DEC-11** | 2026-11-13 | Platform bundle coupon reservation contract is source-only merged at `academy-platform/main` `ea54e3d1fad1cc4157e1d0347b144c81fb5dbc1a`; static and authorised ephemeral PostgreSQL CI validation passed. | The contract is ready for API/Frontend/Infra source consumption only. It does not create Academy30, execute against production, or accept the bundle learner flow. |
 
 ---
 
@@ -264,7 +270,7 @@ promotion rule.
 
 | Evidence class | PMO use | Supporting record / source |
 |---|---|---|
-| Platform source contract | Confirms source-only completion for MVP-01. | `academy-platform/main` `d15dcba2ff3bd477d099fea540ca5d2566600245`; PR #33 and PR #34 evidence. |
+| Platform source contract | Confirms source-only completion for MVP-01 and the bundle reservation source contract; neither authorises runtime action. | `academy-platform/main` schema-1 base `d15dcba2ff3bd477d099fea540ca5d2566600245`; bundle reservation extension `ea54e3d1fad1cc4157e1d0347b144c81fb5dbc1a`; PR #33/#34 and Platform CI evidence. |
 | Infra runner source acceptance | Confirms source-only acceptance for MVP-02 and MVP-K01; does not authorise runtime action. | `academy-infra` PR #7, independently reviewed head `c72d09c9f6ceed76d58107ae8fac13b44483305f`, merge `ce8da74f00abc158bf6e436b71908f0847bc353f`. |
 | MVP-03/MVP-04 source tranche | Confirms reviewed, source-only Cognito/private-S3 and removal-work readiness; it is not runtime/cutover proof. | `academy-api` `ad2db2331b3b143e631243d6efe94db08d73e228`; `academy-frontend` `755d5448e86d2db7c84d77db4eada92ba6cea03c`; `academy-infra` `7eed81d5166bed4699c5e8c2ef2e875d44ab2be3`. |
 | Programme sequencing | Provides earlier delivery context; does not override this tracker. | [[Academy-Phase2-Execution-Plan-v1.0]] |
@@ -283,6 +289,7 @@ its governed evidence record and state only the outcome required for the decisio
 
 | Version | Date | Change |
 |---|---|---|
+| **v4.3** | 2026-11-13 | Recorded the Founder MVP rebaseline: public Cognito registration, free preview entitlement, complete core learner-journey redesign, approved lesson-audio delivery, Academy30 bundle and Metabase RDS migration. Retained MVP Launch/Production-Live at NO-GO and all runtime gates. |
 | **v4.2** | 2026-11-13 | Recorded the independently reviewed, source-only MVP-03/MVP-04 tranche across API, Frontend and Infra. Moved MVP-03 and supporting KPI evidence to source-only validation states, kept MVP-04 in source delivery, and retained MVP Launch/Production-Live at NO-GO. No runtime authority changed. |
 | **v4.1** | 2026-11-13 | Recorded the independently accepted, source-only merge of `academy-infra` PR #7. Marked MVP-02 and MVP-K01 accepted only at the source prerequisite level; kept MVP Launch and Production-Live at NO-GO and recorded that no runtime authority changed. |
 | **v4.0** | 2026-11-13 | Rebuilt the former technical delivery tracker as a concise enterprise PMO control document, at Founder approval. Introduced the two-stage model (MVP Launch → Production-Live), executive dashboard, KPI scorecards, workstream register, binary go/no-go matrices, RAID, decision log and evidence index. No new v3.31 archive copy was created by Founder decision. |
