@@ -5,16 +5,19 @@ tier: 2
 sequence: 4
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 4)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# Tutor Script — WS-T2-S04: AI Risk Periodic Table — Deep Dive (தமிழ்)
+
+# Tutor Script — WS-T2-S04: A I Risk Periodic Table — Deep Dive (தமிழ்)
 
 > **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** Session 4-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — the complete 40-risk matrix with all eight categories and five severity levels, with enterprise-grade case studies and deep granularity.
 >
@@ -26,11 +29,11 @@ created: 2026-11-08
 
 ### துவக்கம் — The Complete Risk Matrix
 
-Tier 1-ல் AI Risk Periodic Table-ஐ நீங்கள் encountered. இப்போது நீங்கள் deeper செல்கிறீர்கள். இந்த session complete 40-risk matrix-ஐ நிறைவு செய்கிறது — every risk category, every severity level, enterprise-grade case studies மற்றும் analysis உடன். Goal Periodic Table-ஐப் புரிந்துகொள்வது மட்டும் இல்லை — operational ஆக அதை become செய்வது. Tier 2 graduate AI deployment-ஐப் பார்த்து which risks present என்று identify செய்ய முடியும், what severity அவை represent செய்கின்றன, அந்த governance mechanisms address செய்கின்றன என்று.
+Tier 1-ல் A I Risk Periodic Table-ஐ நீங்கள் encountered. இப்போது நீங்கள் deeper செல்கிறீர்கள். இந்த session complete 40-risk matrix-ஐ நிறைவு செய்கிறது — every risk category, every severity level, enterprise-grade case studies மற்றும் analysis உடன். Goal Periodic Table-ஐப் புரிந்துகொள்வது மட்டும் இல்லை — operational ஆக அதை become செய்வது. Tier 2 graduate A I deployment-ஐப் பார்த்து which risks present என்று identify செய்ய முடியும், what severity அவை represent செய்கின்றன, அந்த governance mechanisms address செய்கின்றன என்று.
 
 ### The 40-Risk Matrix
 
-Periodic Table AI risks two dimensions across maps — eight categories (the "groups") மற்றும் five severity levels (S1-Minor through S5-Critical). Yeh forty cells, specific named risks உடன் ஒவ்வொன்றும் containing.
+Periodic Table A I risks two dimensions across maps — eight categories (the "groups") மற்றும் five severity levels (S1-Minor through S5-Critical). Yeh forty cells, specific named risks உடன் ஒவ்வொன்றும் containing.
 
 **The Eight Categories:**
 
@@ -55,23 +58,23 @@ Periodic Table AI risks two dimensions across maps — eight categories (the "gr
 
 ### Governance & Compliance Risks
 
-G-1: Biased AI Adjudication Without Human Oversight (S4-High) — AI employment, credit, அல்லது legal decisions meaningful human review இல்லாமல் make செய்கிறது, discriminatory outcomes produce செய்கிறது organisation detect அல்லது contest செய்ய முடியாது.
+G-1: Biased A I Adjudication Without Human Oversight (S4-High) — A I employment, credit, அல்லது legal decisions meaningful human review இல்லாமல் make செய்கிறது, discriminatory outcomes produce செய்கிறது organisation detect அல்லது contest செய்ய முடியாது.
 
 G-2: Cross-Tenant Data Leakage (S5-Critical) — Multi-tenant system shared training data, memory contamination, அல்லது conversational bleed-through வழியாக tenant A-ன் data tenant B-க்கு visible ஆகும்.
 
-G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable AI regulations organisation violation detect செய்யாமல்.
+G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable A I regulations organisation violation detect செய்யாமல்.
 
 G-4: Audit Trail Destruction (S5-Critical) — System's audit records destroyed, manipulated, அல்லது never created, accountability destroy செய்கிறது.
 
-G-5: Unauthorised Access (S4-High) — Non-authorised personnel அல்லது systems AI models, data, அல்லது outputs-க்கு access.
+G-5: Unauthorised Access (S4-High) — Non-authorised personnel அல்லது systems A I models, data, அல்லது outputs-க்கு access.
 
-G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party AI components undetected governance failures உடன்.
+G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party A I components undetected governance failures உடன்.
 
-G-7: Accountability Gap (S4-High) — AI failures-க்கு clear accountability assignment இல்லை.
+G-7: Accountability Gap (S4-High) — A I failures-க்கு clear accountability assignment இல்லை.
 
 ### Model & Data Risks
 
-M-1: Model Identity Collapse (S4-High) — Multiple contexts across deployed AI distinct identity lose செய்கிறது, context-bleed மற்றும் hallucinations misapplied training-ல் rooted produce செய்கிறது.
+M-1: Model Identity Collapse (S4-High) — Multiple contexts across deployed A I distinct identity lose செய்கிறது, context-bleed மற்றும் hallucinations misapplied training-ல் rooted produce செய்கிறது.
 
 M-2: Training Data Poisoning (S4-High) — Misleading அல்லது harmful content உடன் adversarial training data contamination.
 
@@ -93,7 +96,7 @@ O-2: Latency Amplification (S3-Moderate) — Response time operational tolerance
 
 O-3: Cost Cascade (S3-Moderate) — Autonomous resource consumption வழியாக Uncontrolled cost escalation.
 
-O-4: Infrastructure Dependency (S3-Moderate) — Underlying infrastructure (cloud, network, power) failure AI system-ஐ cascades.
+O-4: Infrastructure Dependency (S3-Moderate) — Underlying infrastructure (cloud, network, power) failure A I system-ஐ cascades.
 
 O-5: Resource Exhaustion (S4-High) — System compute, memory, அல்லது storage resources exhausts.
 
@@ -101,21 +104,21 @@ O-6: Version Confusion (S3-Moderate) — Unintended model version production-ல
 
 ### Human & Workforce Risks
 
-H-1: Workforce Diminished Skills (S3-Moderate) — AI dependency human workers இல் skill atrophy cause செய்கிறது.
+H-1: Workforce Diminished Skills (S3-Moderate) — A I dependency human workers இல் skill atrophy cause செய்கிறது.
 
-H-2: Over-Reliance on AI (S3-Moderate) — Human workers adequate critical evaluation இல்லாமல் AI outputs-ஐ defer.
+H-2: Over-Reliance on A I (S3-Moderate) — Human workers adequate critical evaluation இல்லாமல் A I outputs-ஐ defer.
 
 H-3: Human Oversight Ineffectiveness (S4-High) — Human oversight exists ஆனால் procedurally ineffective — genuine review இல்லாமல் rubber-stamping.
 
-H-4: Autonomy Displacement (S3-Moderate) — AI automation ஆல் Workers transition pathways இல்லாமல் displaced.
+H-4: Autonomy Displacement (S3-Moderate) — A I automation ஆல் Workers transition pathways இல்லாமல் displaced.
 
 ### Societal & Environmental Risks
 
-S-1: Community Harm (S3-Moderate) — AI deployment community welfare negatively impact.
+S-1: Community Harm (S3-Moderate) — A I deployment community welfare negatively impact.
 
-S-2: Labour Market Disruption (S3-Moderate) — AI deployment workforce displacement scale-ல் contribute செய்கிறது.
+S-2: Labour Market Disruption (S3-Moderate) — A I deployment workforce displacement scale-ல் contribute செய்கிறது.
 
-S-3: Environmental Impact (S2-Low) — AI infrastructure energy consumption மற்றும் e-waste.
+S-3: Environmental Impact (S2-Low) — A I infrastructure energy consumption மற்றும் e-waste.
 
 ### Interaction & Control Risks
 
@@ -141,11 +144,11 @@ T2-4: Protocol Version Mismatch (S3-Moderate) — Different agents different pro
 
 ### Education & Platform Risks
 
-E-1: Curriculum Fabrication (S4-High) — Tutor AI certified curriculum-க்கு வெளியே answers fabricates.
+E-1: Curriculum Fabrication (S4-High) — Tutor A I certified curriculum-க்கு வெளியே answers fabricates.
 
 E-2: Cross-Tenant Academy Data Leakage (S5-Critical) — One tenant-ல் Student data another-க்கு visible.
 
-E-3: Assessment Integrity Failure (S4-High) — AI tutor some students-க்கு unfair advantage provide செய்கிறது.
+E-3: Assessment Integrity Failure (S4-High) — A I tutor some students-க்கு unfair advantage provide செய்கிறது.
 
 E-4: Capstone Artefact Tampering (S3-Moderate) — Student capstone artefacts manipulated audit trail இல்லாமல்.
 
@@ -164,11 +167,11 @@ Periodic Table matrix, list அல்ல. Reading across a row given severity le
 
 ### Case Study — Financial Crisis Risk Priority Battle
 
-₹480 crore NBFC AI credit scoring system deployed. Three risk categories simultaneously collided, priority decision under pressure க்கு forcing:
+480 கோடி ரூபாய் NBFC A I credit scoring system deployed. Three risk categories simultaneously collided, priority decision under pressure க்கு forcing:
 
 - G-1 (Biased Adjudication, S4): Model's credit decisions demographic skew require செய்யும் immediate review க்கு showed.
 - M-2 (Training Data Poisoning, S4): ஒரு third-party data vendor contaminated training data provide செய்தது என்று discovered.
-- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed loan officers genuine review இல்லாமல் AI recommendations rubber-stamping செய்தனர்.
+- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed loan officers genuine review இல்லாமல் A I recommendations rubber-stamping செய்தனர்.
 
 All three S4-High. All three urgent action require செய்கின்றன. Which one prioritised get செய்யப்படுகிறது?
 
@@ -182,7 +185,7 @@ The lesson: S4 risks attention போட்டியிடுகின்றன.
 
 ### Risk Classification Dependencies
 
-A specific AI deployment's risk classification universal இல்லை — அது three factors ஐ depend செய்கிறது:
+A specific A I deployment's risk classification universal இல்லை — அது three factors ஐ depend செய்கிறது:
 
 1. **Regime Alignment** — Deployment-ன் regulatory regime இந்த risk level support செய்கிறதா? Different jurisdictions same risk differently treat செய்கின்றன.
 2. **Technology Alignment** — Available technology required risk classification support செய்கிறதா? சில risks current technology-ல் "low" என்று classified ஆக முடியாது.
@@ -199,15 +202,15 @@ Periodic Table Governance Cycle-க்கு Stage 1 (Draft) feed directly. Ever
 
 Yeh Session 2 (Governance Cycle) மற்றும் Session 4 (Periodic Table Deep Dive) இடையே operational link. Periodic Table academic exercise இல்லை — அது every Draft speak செய்ய வேண்டிய risk vocabulary.
 
-### Capstone Contribution — V1 AI Risk Register Initial Draft
+### Capstone Contribution — V1 A I Risk Register Initial Draft
 
-இந்த session உங்கள் V1 AI Risk Register initial draft capstone artefact-க்கு contribute செய்கிறது. V1 artefact-க்கு your initial AI Risk Register தேவை — category, severity, மற்றும் likelihood உடன் classified forty risks your chosen deployment context-க்கு.
+இந்த session உங்கள் V1 A I Risk Register initial draft capstone artefact-க்கு contribute செய்கிறது. V1 artefact-க்கு your initial A I Risk Register தேவை — category, severity, மற்றும் likelihood உடன் classified forty risks your chosen deployment context-க்கு.
 
-Today's Hour 3 work: V1 AI Risk Register initial draft build செய்க. Complete 40-risk matrix உடன் தொடங்குங்கள். Each risk-க்கு, your deployment context-க்கு severity மற்றும் likelihood classify செய்க. பின் immediate governance attention தேவைப்படும் three highest-priority risks identify செய்க.
+Today's Hour 3 work: V1 A I Risk Register initial draft build செய்க. Complete 40-risk matrix உடன் தொடங்குங்கள். Each risk-க்கு, your deployment context-க்கு severity மற்றும் likelihood classify செய்க. பின் immediate governance attention தேவைப்படும் three highest-priority risks identify செய்க.
 
 ### முடிவு — Session 5-க்கு முன் சிந்திக்க
 
-Session 5 OWASP Top 10 for LLM Applications-ஐக் கற்பிக்கும் — Periodic Table-ன் risk classification ஐ complement செய்யும் vulnerability framework.
+Session 5 O W A S P Top 10 for L L M Applications-ஐக் கற்பிக்கும் — Periodic Table-ன் risk classification ஐ complement செய்யும் vulnerability framework.
 
 மூன்று questions புரிதலுக்காக:
 
@@ -263,7 +266,7 @@ The discipline: risk classify செய்யும் போது, உங்�
 > **Purpose:** deployment-specific risk identification walkthrough concrete.
 > **Duration:** ~2 min
 
-Specific deployment வழியாக walk செய்வோம். A healthcare provider AI system patient triage க்கு deploy செய்கிறது — symptoms அடிப்படையில் patients appropriate care levels க்கு routing.
+Specific deployment வழியாக walk செய்வோம். A healthcare provider A I system patient triage க்கு deploy செய்கிறது — symptoms அடிப்படையில் patients appropriate care levels க்கு routing.
 
 **Step 1 — Identify the categories present.** Yeh deployment touch:
 - Governance & Compliance (patient data regulation)

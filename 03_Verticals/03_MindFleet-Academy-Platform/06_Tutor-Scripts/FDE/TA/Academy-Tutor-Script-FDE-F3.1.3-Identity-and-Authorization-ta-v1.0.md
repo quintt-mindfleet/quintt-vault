@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 3
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 6, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.3_Identity-and-Authorization.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F3.1.3: அடையாளம் மற்றும் அனுமதி
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F3, Unit 6, Lesson 3 — அடையாளம் மற்றும் அனுமதி என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F3.1.3: அடையாளம் மற்றும் அனுமதி
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 6, Lesson 3 — அடையாளம் மற்றும் அனுமதி என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -28,17 +31,8 @@ created: 2026-10-29
 
 ஒரு invoice-ஐ fetch செய்யும் endpoint இதைச் செய்கிறது:
 
-```python
-def get_invoice(request):
-    user = authenticate(request)          # இவர் யார்?
-    if not user: raise Unauthorized
+> *(ஆடியோ விளக்கம்)*: மல்டி-டெனன்ட் பாதுகாப்பில்: வாடிக்கையாளர் உள்ளீட்டிலிருந்து டெனன்ட் ஐடியை நம்பாமல், சரிபார்க்கப்பட்ட டோக்கனிலிருந்து பிரித்தெடுத்து தரவுத்தள வினவலில் இணைக்கிறோம்.
 
-    invoice = db.query(f"SELECT * FROM invoices WHERE id = {request.id}")
-    if invoice.tenant_id != user.tenant_id:
-        raise Forbidden
-
-    return invoice
-```
 
 இது உலகில் மிகவும் பொதுவான authorization code வடிவம், மேலும் திறமையானவர்களால் எழுதப்பட்டது. இதில் நான்கு வெவ்வேறு குறைபாடுகளும் உள்ளன, அவை எதுவும் review-இல் bug போல் தெரியாது.
 
@@ -112,25 +106,20 @@ single-tenant அமைப்பில், authorization bug ஒரு வாட
 
 பொதுவான வடிவமைப்பு `tenant_id`-ஐ payload அல்லது query string-இல் வைக்கிறது, client அதைப் பற்றி உண்மையாக இருப்பார் என்று நம்புகிறது:
 
-```python
-# Fragile: client தனது சொந்த tenancy-ஐ assert செய்கிறது
-tenant = request.json["tenant_id"]
-```
+> *(ஆடியோ விளக்கம்)*: பலவீனமான அணுகுமுறையில் கிளையண்ட் அனுப்பும் வாடகைதாரர் ஐடியை நேரடியாக நம்புவது ஆபத்தானது; எந்த ஒரு பயனரும் மற்றொரு பயனரின் ஐடியை அனுப்பி தரவை அணுகிவிடக்கூடும்.
+
 
 அது ஒரு client-controlled authorization boundary, அதற்கு வேறு அர்த்தம் என்னவென்றால் எல்லை இல்லை. சரியான வடிவம், verified token-இலிருந்து tenant-ஐ server-இல் establish செய்கிறது, மேலும் client எதையும் set செய்ய முடியாது:
 
-```text
-request → verify token → resolve tenant from token → bind tenant context → query
-```
+> *(ஆடியோ விளக்கம்)*: வலுவான பாதுகாப்பில்: கோரிக்கை பெறப்பட்டதும் டோக்கன் சரிபார்க்கப்பட்டு, அதிலிருந்து வாடகைதாரர் ஐடி பெறப்பட்டு தரவுத்தள வினவலில் பாதுகாப்பாக இணைக்கப்படுகிறது.
+
 
 platform-இன் இந்த விதியின் பதிப்பு blunt-ஆக உள்ளது, மனப்பாடம் செய்ய வேண்டியது: **tenant assignment server-side, client-supplied tenant identifiers ignored.** Ignored, validated அல்ல — ஏனெனில் client-இன் சொந்த tenancy பற்றிய claim-ஐ validate செய்வது, claim-ஐ input ஆக விடுகிறது.
 
 row-level security, tenancy predicate-ஐ query க்கு முன்பாக table-க்கு இணைக்கிறது:
 
-```sql
-CREATE POLICY tenant_isolation ON invoices
-  USING (tenant_id = current_setting('app.tenant_id')::uuid);
-```
+> *(ஆடியோ விளக்கம்)*: தரவுத்தள மட்டத்தில் வரிசை-நிலை பாதுகாப்பு: டெனன்ட் தனிமைப்படுத்தல் கொள்கையானது தற்போதைய டெனன்ட்டின் தரவை மட்டுமே ஏற்ற அனுமதிக்கிறது.
+
 
 `invoices`-க்கு எதிரான ஒவ்வொரு query-உம் — application, report, connection role-ஐ பகிரும் ad-hoc script ஆகியவற்றிலிருந்து — database-ஆல் filter செய்யப்படுகிறது. மறக்க ஒரு code path இல்லை, ஏனெனில் engine-ஐத் தவிர்க்கும் பாதை இல்லை.
 

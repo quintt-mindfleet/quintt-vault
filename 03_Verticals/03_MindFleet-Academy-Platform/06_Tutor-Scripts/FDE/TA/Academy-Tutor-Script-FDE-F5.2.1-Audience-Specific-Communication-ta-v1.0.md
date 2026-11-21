@@ -6,17 +6,20 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 1
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 11, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.1_Audience-Specific-Communication.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F5.2.1: audience-specific communication
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F5, Unit 11, Lesson 1 — audience-specific communication கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.2.1: audience-specific communication
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F5, Unit 11, Lesson 1 — audience-specific communication கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 

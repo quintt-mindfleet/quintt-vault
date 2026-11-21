@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 3
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 3, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.3_Structured-Outputs-and-Rationale.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F2.1.3: structured outputs மற்றும் rationale
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F2, Unit 3, Lesson 3 — structured outputs மற்றும் rationale என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F2.1.3: structured outputs மற்றும் rationale
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F2, Unit 3, Lesson 3 — structured outputs மற்றும் rationale என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -32,16 +35,8 @@ created: 2026-10-29
 
 இப்போது அதே case, structured:
 
-```json
-{
-  "finding": "retention_period_exceeded",
-  "evidence_field": "records_retained_after_retention_date",
-  "confidence": "high",
-  "recommended_action": "escalate_to_dpo",
-  "requires_human_review": true,
-  "basis": "the case record states 18 months retained against a 12-month policy"
-}
-```
+> *(ஆடியோ விளக்கம்)*: கட்டமைப்பு அவுட்புட்டில்: மாதிரி ஒரு தெளிவான J SON ஆப்ஜெக்ட்டை உருவாக்குகிறது, அதில் கண்டுபிடிப்பு 'finding' மற்றும் ஆதாரம் 'evidence_field' ஆகியவை துல்லியமாக வரையறுக்கப்பட்டுள்ளன.
+
 
 இரண்டாவது பதிப்பு குறைவான அச்சுப்பிரமாணமான உரை, ஆனால் மிக அதிக பயனுள்ளது. அதை schema-உடன் சரிபார்க்கலாம். confidence high எத்தனை முறை thin evidence-உடன் வருகிறது என எண்ணலாம். requires_human_review true-ஐ ஒரு queue-க்கு route செய்யலாம். evidence_field input-இல் இருக்கும் ஒரு புலத்தின் பெயரைக் குறிப்பிடுகிறதா என்பதை ஒரு test-இல் assert செய்யலாம்.
 
@@ -62,21 +57,8 @@ structure அலங்காரம் அல்ல. அது உங்களு
 
 output வடிவத்தை ஒருமுறை, code-இல், runtime enforce செய்யக்கூடிய வடிவத்தில் declare செய்யுங்கள்:
 
-```json
-{
-  "type": "object",
-  "required": ["finding", "evidence_field", "confidence", "recommended_action", "requires_human_review", "basis"],
-  "additionalProperties": false,
-  "properties": {
-    "finding":            { "enum": ["retention_period_exceeded", "consent_missing", "transfer_unmapped", "none_identified"] },
-    "evidence_field":     { "type": "string", "minLength": 1 },
-    "confidence":         { "enum": ["high", "medium", "low"] },
-    "recommended_action": { "enum": ["escalate_to_dpo", "request_evidence", "close_no_action"] },
-    "requires_human_review": { "type": "boolean" },
-    "basis":              { "type": "string", "minLength": 1, "maxLength": 400 }
-  }
-}
-```
+> *(ஆடியோ விளக்கம்)*: கட்டமைப்பு அவுட்புட்டில்: மாதிரி ஒரு தெளிவான J SON ஆப்ஜெக்ட்டை உருவாக்குகிறது, அதில் கண்டுபிடிப்பு 'finding' மற்றும் ஆதாரம் 'evidence_field' ஆகியவை துல்லியமாக வரையறுக்கப்பட்டுள்ளன.
+
 
 அந்த schema-இல் ஐந்து design decisions, அவை ஒவ்வொன்றும் நீங்கள் conscious ஆக எடுக்க வேண்டிய முடிவு.
 

@@ -5,14 +5,17 @@ tier: 2
 sequence: 14
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 14)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
+
 
 # Tutor Script — WS-T2-S14: Capstone Integration Architecture & Selection Pathways (Tamil)
 
@@ -26,11 +29,11 @@ created: 2026-11-08
 
 ### தொடக்கம் — From Sessions to Artefact
 
-நீங்கள் பதிமூன்று Tier 2 sessions முடித்துவிட்டீர்கள் — Quintuple Persona Mesh, Governance Cycle, Protocol Stack, Periodic Table, OWASP, NIST AI RMF, EU AI Act, Indian AI Governance, Autonomous Enterprise, Data Governance, DPDP Act, RBI Master Direction, aur IRDAI Guidelines. ஒவ்வொரு session-ம் ஒரு framework, ஒரு case study, aur ஒரு capstone contribution கற்பித்தது.
+நீங்கள் பதிமூன்று Tier 2 sessions முடித்துவிட்டீர்கள் — Quintuple Persona Mesh, Governance Cycle, Protocol Stack, Periodic Table, O W A S P, N I S T A I RMF, E U A I Act, Indian A I Governance, Autonomous Enterprise, Data Governance, D P D P Act, R B I Master Direction, aur I R D A I Guidelines. ஒவ்வொரு session-ம் ஒரு framework, ஒரு case study, aur ஒரு capstone contribution கற்பித்தது.
 
 இப்போது integrate செய்ய வேண்டிய நேரம். இந்த session அவை அனைத்தையும் ஒரு coherent capstone artefact — the V2 Governance Architecture Specification — ஆக compose செய்வது எப்படி என்று கற்பிக்கிறது. நீங்கள் integration architecture, selection pathways, aur உங்கள் deployment context-க்கு right frameworks combination எவ்வாறு choose செய்வது என்று கற்பீர்கள்.
 
-Capstone ஒரு test அல்ல. இது ஒரு build — ஒரு operational artefact அது உங்கள் ability-ஐ demonstrate செய்கிறது — ஒரு real deployment context-க்கு Governance-First AI architecture compose செய்யும்.
+Capstone ஒரு test அல்ல. இது ஒரு build — ஒரு operational artefact அது உங்கள் ability-ஐ demonstrate செய்கிறது — ஒரு real deployment context-க்கு Governance-First A I architecture compose செய்யும்.
 
 ### The Capstone Architecture — Five Layers
 
@@ -38,13 +41,13 @@ V2 Governance Architecture Specification five layers-ல் structured ஆகி
 
 **Layer 1 — Risk Classification (Periodic Table):** உங்கள் deployment context-க்கான complete 40-risk matrix. ஒவ்வொரு risk-ம் category, severity, aur likelihood ஆல் classified. Three highest-priority risks identified.
 
-**Layer 2 — Governance Cycle Implementation:** உங்கள் deployment-இன் AI lifecycle-க்கு mapped five-stage Governance Cycle. ஒவ்வொரு stage-ம் human oversight gate aur operational indicator உடன். One cross-stage hook aur one Stage 5 mechanism specified.
+**Layer 2 — Governance Cycle Implementation:** உங்கள் deployment-இன் A I lifecycle-க்கு mapped five-stage Governance Cycle. ஒவ்வொரு stage-ம் human oversight gate aur operational indicator உடன். One cross-stage hook aur one Stage 5 mechanism specified.
 
 **Layer 3 — Protocol Stack Composition:** உங்கள் deployment-க்கான protocol stack. Five protocol classes specified. Protocols ஒவ்வொரு class-லிருந்தும் selected (QS-native, external, ya custom). ஒவ்வொரு interaction point-லும் validation mechanisms.
 
 **Layer 4 — Persona Mesh Specification:** உங்கள் deployment-க்கான 5 classes aur 13 personas. ஒவ்வொரு persona-க்கும் Authority bounds specified (autonomous, approval-required, outside bounds, escalation). Mesh interaction patterns defined.
 
-**Layer 5 — Regulatory Compliance Map:** உங்கள் deployment context-க்கான regulatory landscape. NIST AI RMF alignment, EU AI Act classification, DPDP Act compliance, sectoral regulator requirements. Three highest-priority gaps identified.
+**Layer 5 — Regulatory Compliance Map:** உங்கள் deployment context-க்கான regulatory landscape. N I S T A I RMF alignment, E U A I Act classification, D P D P Act compliance, sectoral regulator requirements. Three highest-priority gaps identified.
 
 ### The Integration Architecture
 
@@ -58,7 +61,7 @@ Five layers independent அல்ல. அவை ஒன்றுக்கொன�
 
 **Persona Mesh feeds Regulatory Compliance:** Persona mesh-இன் authority bounds human oversight-க்கான regulatory requirements satisfy செய்கின்றன. Mesh-இன் audit trails transparency requirements satisfy செய்கின்றன. Mesh-இன் data isolation data protection requirements satisfy செய்கின்றன.
 
-**Regulatory Compliance feeds Risk Classification:** Regulatory requirements எந்த risks material என்பதை determine செய்கின்றன. EU AI Act உங்கள் deployment-ஐ high-risk என்று classify செய்தால், உங்கள் Periodic Table S4-S5 risks present என்று classify செய்ய வேண்டும்.
+**Regulatory Compliance feeds Risk Classification:** Regulatory requirements எந்த risks material என்பதை determine செய்கின்றன. E U A I Act உங்கள் deployment-ஐ high-risk என்று classify செய்தால், உங்கள் Periodic Table S4-S5 risks present என்று classify செய்ய வேண்டும்.
 
 Tier 2 graduate-இன் discipline: five layers-ஐ ஒரு integrated system-ஆக implement செய்யுங்கள், five separate documents அல்ல. Layers interact — ஒரு layer-ல் ஒரு weakness மற்ற layer-களில் vulnerabilities உருவாக்குகிறது.
 
@@ -69,37 +72,37 @@ Tier 2 graduate-இன் discipline: five layers-ஐ ஒரு integrated syste
 
 Capstone architecture deployment context-க்கு adapt ஆகிறது. Three common pathways:
 
-**Pathway 1 — Financial Services AI (Credit Scoring, Fraud Detection):**
+**Pathway 1 — Financial Services A I (Credit Scoring, Fraud Detection):**
 - Risk Classification: G-1, H-3, M-2 primary risks (S4-High)
 - Governance Cycle: Full five-stage implementation human-in-loop-உடன் Class 3-4 actions-க்கு
 - Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு
 - Persona Mesh: Credit Scoring persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: RBI Master Direction, DPDP Act, NIST AI RMF, EU AI Act (if applicable)
+- Regulatory Compliance: R B I Master Direction, D P D P Act, N I S T A I RMF, E U A I Act (if applicable)
 
-**Pathway 2 — Insurance AI (Claims Processing, Underwriting):**
+**Pathway 2 — Insurance A I (Claims Processing, Underwriting):**
 - Risk Classification: G-1, E-2, M-6 primary risks (S4-S5)
 - Governance Cycle: Full five-stage implementation claims above threshold-க்கு human-in-loop-உடன்
 - Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு, A2A cross-product coordination-க்கு
 - Persona Mesh: Claims Adjudication persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: IRDAI Guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: I R D A I Guidelines, D P D P Act, N I S T A I RMF
 
-**Pathway 3 — Education AI (Tutor System, Assessment):**
+**Pathway 3 — Education A I (Tutor System, Assessment):**
 - Risk Classification: E-1, E-2, E-3 primary risks (S4-S5)
 - Governance Cycle: Full five-stage implementation tutor abstention protocol-உடன்
 - Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு, MCP external context-க்கு
 - Persona Mesh: Tutor persona (Class 1, restricted), Assessment persona (Class 2), Student Support persona (Class 2)
-- Regulatory Compliance: UGC guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: UGC guidelines, D P D P Act, N I S T A I RMF
 
 [BRANCH: "What if my deployment context doesn't fit any of these pathways?"]
 → Alternative 2: ELI5
 
 ### Enterprise Case Study — NBFC Capstone Integration
 
-A ₹480 crore Indian NBFC AI credit scoring system deploy செய்தது. இந்த deployment-க்கான capstone architecture:
+A 480 கோடி ரூபாய் Indian NBFC A I credit scoring system deploy செய்தது. இந்த deployment-க்கான capstone architecture:
 
 **Layer 1 — Risk Classification:**
 - G-1 (Biased Adjudication, S4): Primary risk — credit decisions-ல் demographic skew
-- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers AI recommendations rubber-stamping
+- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers A I recommendations rubber-stamping
 - M-2 (Training Data Poisoning, S4): Tertiary risk — third-party data vendor contamination
 
 **Layer 2 — Governance Cycle:**
@@ -120,16 +123,16 @@ A ₹480 crore Indian NBFC AI credit scoring system deploy செய்தது
 - Credit Scoring persona (Class 2): Credit decisions draft செய்கிறது, approval/rejection recommend செய்கிறது
 - Finance persona (Class 2): Cost implications review செய்கிறது, budget allocations approve செய்கிறது
 - Fraud Detection persona (Class 2): Anomalous patterns detect செய்கிறது, suspicious applications flag செய்கிறது
-- Human Review persona (Class 4): ₹5 lakh-ஐ மிஞ்சிய decisions approve/reject செய்கிறது, AI recommendations override செய்கிறது
+- Human Review persona (Class 4): ₹5 lakh-ஐ மிஞ்சிய decisions approve/reject செய்கிறது, A I recommendations override செய்கிறது
 
 **Layer 5 — Regulatory Compliance:**
-- RBI Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
-- RBI Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
-- DPDP Act: Consent, purpose limitation, data minimisation, security safeguards
-- NIST AI RMF: GOVERN, MAP, MEASURE, MANAGE alignment
-- EU AI Act: High-risk classification, six core obligations (vendor compliance-க்கு)
+- R B I Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
+- R B I Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
+- D P D P Act: Consent, purpose limitation, data minimisation, security safeguards
+- N I S T A I RMF: GOVERN, MAP, MEASURE, MANAGE alignment
+- E U A I Act: High-risk classification, six core obligations (vendor compliance-க்கு)
 
-Result: ஒரு complete, integrated capstone artefact அது அனைத்து five layers-ஐயும் simultaneously satisfy செய்கிறது. NBFC-இன் capstone demonstrate செய்தது ki Governance-First AI architecture ஒரு real deployment context-க்கு compose செய்ய முடியும்.
+Result: ஒரு complete, integrated capstone artefact அது அனைத்து five layers-ஐயும் simultaneously satisfy செய்கிறது. NBFC-இன் capstone demonstrate செய்தது ki Governance-First A I architecture ஒரு real deployment context-க்கு compose செய்ய முடியும்.
 
 [BRANCH: "How do I know if my capstone is complete? What's the minimum viable artefact?"]
 → Alternative 3: Examples
@@ -140,7 +143,7 @@ Minimum viable capstone artefact அனைத்து five layers-ஐயும�
 
 **Layer 1 — Risk Classification:** Periodic Table-லிருந்து உங்கள் context-க்கான top 5 risks identify செய்யுங்கள். Severity aur likelihood classify செய்யுங்கள். ஒவ்வொன்றிற்கும் governance mechanism specify செய்யுங்கள்.
 
-**Layer 2 — Governance Cycle:** Five stages உங்கள் AI lifecycle-க்கு map செய்யுங்கள். ஒவ்வொரு stage-க்கும் ஒரு human oversight gate specify செய்யுங்கள். ஒரு cross-stage hook identify செய்யுங்கள்.
+**Layer 2 — Governance Cycle:** Five stages உங்கள் A I lifecycle-க்கு map செய்யுங்கள். ஒவ்வொரு stage-க்கும் ஒரு human oversight gate specify செய்யுங்கள். ஒரு cross-stage hook identify செய்யுங்கள்.
 
 **Layer 3 — Protocol Stack:** உங்கள் deployment எந்த protocol classes require செய்கிறது என்பதை identify செய்யுங்கள். ஒவ்வொரு required class-லிருந்தும் ஒரு protocol select செய்யுங்கள். ஒரு validation mechanism specify செய்யுங்கள்.
 
@@ -202,11 +205,11 @@ Discipline: foundation-ஐத் தொடங்குங்கள். Build up.
 
 சரி, மூன்று pathways examples — மட்டுமே options அல்ல. Framework any context-க்கு adapt ஆகிறது. இவ்வாறு:
 
-**Step 1 — உங்கள் context-இன் characteristics identify செய்யுங்கள்.** நீங்கள் எந்த sector-ல் இருக்கிறீர்கள்? எந்த AI capabilities deploy செய்கிறீர்கள்? எந்த data process செய்கிறீர்கள்? எந்த regulations apply செய்கின்றன?
+**Step 1 — உங்கள் context-இன் characteristics identify செய்யுங்கள்.** நீங்கள் எந்த sector-ல் இருக்கிறீர்கள்? எந்த A I capabilities deploy செய்கிறீர்கள்? எந்த data process செய்கிறீர்கள்? எந்த regulations apply செய்கின்றன?
 
 **Step 2 — உங்கள் context frameworks-உடன் map செய்யுங்கள்.** Periodic Table பயன்படுத்தி எந்த risks relevant என்பதை identify செய்யுங்கள். Governance Cycle பயன்படுத்தி governance process design செய்யுங்கள். Protocol Stack பயன்படுத்தி technical implementation design செய்யுங்கள். Persona Mesh பயன்படுத்தி actors design செய்யுங்கள். Regulatory Compliance Map பயன்படுத்தி applicable regulations identify செய்யுங்கள்.
 
-**Step 3 — Adapt செய்யுங்கள், copy செய்யாதீர்கள்.** மூன்று pathways examples, templates அல்ல. நீங்கள் healthcare-ல் AI deploy செய்தால், உங்கள் primary risks financial services-லிருந்து different — ஆனால் framework same. நீங்கள் manufacturing-ல் AI deploy செய்தால், உங்கள் personas different — ஆனால் Protocol Stack same.
+**Step 3 — Adapt செய்யுங்கள், copy செய்யாதீர்கள்.** மூன்று pathways examples, templates அல்ல. நீங்கள் healthcare-ல் A I deploy செய்தால், உங்கள் primary risks financial services-லிருந்து different — ஆனால் framework same. நீங்கள் manufacturing-ல் A I deploy செய்தால், உங்கள் personas different — ஆனால் Protocol Stack same.
 
 **Step 4 — fit-ஐ validate செய்யுங்கள்.** உங்களிடம் கேளுங்கள்: இந்த architecture என் context-இன் specific risks address செய்கிறதா? அது applicable regulations satisfy செய்கிறதா? அது governance principles implement செய்கிறதா? Haan என்றால், fit good. Nahi என்றால், iterate செய்யுங்கள்.
 
@@ -237,7 +240,7 @@ Capstone complete ஆகிறது அனைத்து five layers-ஐயு
 5. E-2 (Cross-Tenant Data Leakage, S5) — governance: database-level tenant isolation
 
 **Layer 2 — Governance Cycle (Minimum):**
-- Five stages உங்கள் AI lifecycle-க்கு map செய்யுங்கள்.
+- Five stages உங்கள் A I lifecycle-க்கு map செய்யுங்கள்.
 - ஒவ்வொரு stage-க்கும் ஒரு human oversight gate specify செய்யுங்கள்.
 - ஒரு cross-stage hook identify செய்யுங்கள்.
 
@@ -262,7 +265,7 @@ Capstone complete ஆகிறது அனைத்து five layers-ஐயு
 - ஒவ்வொன்றும் எவ்வாறு satisfied ஆகிறது என்பதை specify செய்யுங்கள்.
 - ஒரு compliance gap identify செய்யுங்கள்.
 
-*Example:* RBI Master Direction (IT governance framework மூலம் satisfied), DPDP Act (consent management aur data minimisation மூலம் satisfied), NIST AI RMF (GOVERN-MAP-MEASURE-MANAGE alignment மூலம் satisfied). Gap: EU AI Act conformity assessment இன்னும் complete செய்யப்படவில்லை.
+*Example:* R B I Master Direction (IT governance framework மூலம் satisfied), D P D P Act (consent management aur data minimisation மூலம் satisfied), N I S T A I RMF (GOVERN-MAP-MEASURE-MANAGE alignment மூலம் satisfied). Gap: E U A I Act conformity assessment இன்னும் complete செய்யப்படவில்லை.
 
 உங்கள் capstone அனைத்து five layers-ஐயும் இந்த minimum depth-ல் address செய்தால், அது complete. நீங்கள் எப்போதும் ஆழப்படுத்தலாம் — ஆனால் minimum viable artefact ஒரு solid foundation.
 

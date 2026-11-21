@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 5
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 2, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.2_Async-and-Production-Hygiene.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# Tutor Script — FDE-F1.2.2: Async and Production Hygiene (Tamil)
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style in Tamil. Code examples are in English.
+# Tutor Script — F D E-F1.2.2: Async and Production Hygiene (Tamil)
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style in Tamil. Code examples are in English.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle.
 
@@ -30,7 +33,7 @@ created: 2026-10-29
 
 Throughput. சரியான தன்மை அல்ல — சரியான தன்மை முடிந்தது. Load-ன் கீழ் throughput.
 
-இதோ சூழ்நிலை: உங்கள் எண்ட்பொயிண்ட் ஒரு கீழ்நோக்கி சார்பை அழைக்கிறது — model provider, database, வேறு API. ஒவ்வொரு அழைப்பும் 100 மில்லி வினாடிகள் எடுக்கும். உங்களுக்கு 100 கோரிக்கைகள் வருகின்றன. நீங்கள் அவற்றை ஒவ்வொன்றாக செயலாக்கினால், மொத்தம் 10 வினாடிகள். ஆனால் நீங்கள் அவற்றை concurrently — overlapping the waiting — செயலாக்கினால், அது தோராயமாக 100 மில்லி வினாடிகள். விகிதம் 100x. அந்த விகிதம்தான் async இருப்பதன் முழு காரணம்.
+இதோ சூழ்நிலை: உங்கள் எண்ட்பொயிண்ட் ஒரு கீழ்நோக்கி சார்பை அழைக்கிறது — model provider, database, வேறு A P I. ஒவ்வொரு அழைப்பும் 100 மில்லி வினாடிகள் எடுக்கும். உங்களுக்கு 100 கோரிக்கைகள் வருகின்றன. நீங்கள் அவற்றை ஒவ்வொன்றாக செயலாக்கினால், மொத்தம் 10 வினாடிகள். ஆனால் நீங்கள் அவற்றை concurrently — overlapping the waiting — செயலாக்கினால், அது தோராயமாக 100 மில்லி வினாடிகள். விகிதம் 100x. அந்த விகிதம்தான் async இருப்பதன் முழு காரணம்.
 
 ஆனால் async-லும் விஷயங்கள் கடுமையாக தவறுகின்றன. async handler-ல் ஒரு blocking call, ஒரு கோரிக்கையை மட்டும் மெதுவாக்குவதில்லை — அது செயலில் உள்ள ஒவ்வொரு கோரிக்கையையும் stall செய்கிறது. event loop ஒரு ஒற்றை வழித்தடம். அந்த வழித்தடத்தை அடைக்கும் ஒரு கார், அனைவரையும் நிறுத்துகிறது.
 
@@ -41,11 +44,11 @@ Throughput. சரியான தன்மை அல்ல — சரியா�
 
 இவை ஒன்றல்ல, மேலும் அவற்றை குழப்புவது தவறான கட்டமைப்பு முடிவுகளுக்கு வழிவகுக்கும்.
 
-**Concurrency** பல பணிகளின் காத்திருப்பு காலங்களை overlapping செய்வது. ஒரு பணி database பதிலுக்கு காத்திருக்கிறது, அதனால் அமைப்பு ஒரு API பதிலுக்கு காத்திருக்கும் மற்றொரு பணிக்கு மாறுகிறது. வேலை நிலுவையில் இருக்கும்போது கணினி வெற்று இல்லை. ஆனால் — முக்கியமாக — எந்த நேரத்திலும் ஒரே ஒரு பணி உண்மையில் இயங்குகிறது. பணிகள் interleaved, simultaneous execution அல்ல.
+**Concurrency** பல பணிகளின் காத்திருப்பு காலங்களை overlapping செய்வது. ஒரு பணி database பதிலுக்கு காத்திருக்கிறது, அதனால் அமைப்பு ஒரு A P I பதிலுக்கு காத்திருக்கும் மற்றொரு பணிக்கு மாறுகிறது. வேலை நிலுவையில் இருக்கும்போது கணினி வெற்று இல்லை. ஆனால் — முக்கியமாக — எந்த நேரத்திலும் ஒரே ஒரு பணி உண்மையில் இயங்குகிறது. பணிகள் interleaved, simultaneous execution அல்ல.
 
 **Parallelism** தனி கோர்களில் ஒரே நேரத்தில் பல கணினிகளை இயக்குவது. இரண்டு பணிகள் உண்மையில் ஒரே நேரத்தில் இயங்குகின்றன, வேறுபட்ட CPU கோர்களில்.
 
-இந்த வித்தியாசம் ஏன் முக்கியம் என்பதை சொல்கிறேன். Async — Python-ன் `asyncio`, JavaScript-ன் `async/await` — உங்களுக்கு concurrency தருகிறது, parallelism அல்ல. அது I/O பிரச்சினையை தீர்க்கிறது: ஒரு பணி நெட்வொர்க் பதிலுக்கு காத்திருக்கும்போது, மற்றொரு பணி இயங்குகிறது. ஆனால் ஒரு பணி CPU-intensive வேலை செய்தால் — ஒரு பெரிய ஆவணத்தை பார்ஸ் செய்வது, ஒரு ML மாதிரியை இயக்குவது — async உதவாது. event loop கணினியால் தடுக்கப்படுகிறது, மற்றும் அனைத்து மற்ற பணிகளும் stall ஆகின்றன.
+இந்த வித்தியாசம் ஏன் முக்கியம் என்பதை சொல்கிறேன். Async — Python-ன் `asyncio`, JavaScript-ன் `async/await` — உங்களுக்கு concurrency தருகிறது, parallelism அல்ல. அது I/O பிரச்சினையை தீர்க்கிறது: ஒரு பணி நெட்வொர்க் பதிலுக்கு காத்திருக்கும்போது, மற்றொரு பணி இயங்குகிறது. ஆனால் ஒரு பணி CPU-intensive வேலை செய்தால் — ஒரு பெரிய ஆவணத்தை பார்ஸ் செய்வது, ஒரு M L மாதிரியை இயக்குவது — async உதவாது. event loop கணினியால் தடுக்கப்படுகிறது, மற்றும் அனைத்து மற்ற பணிகளும் stall ஆகின்றன.
 
 விதி: async I/O-க்கு. CPU-bound வேலைக்கு threads அல்லது processes தேவை. கருவியை தேர்ந்தெடுப்பதற்கு முன் வேலையை வகைப்படுத்தவும்.
 
@@ -53,19 +56,11 @@ Throughput. சரியான தன்மை அல்ல — சரியா�
 
 Async-ஐப் பற்றி நீங்கள் புரிந்து கொள்ள வேண்டிய மிக முக்கியமான விஷயம் இது. event loop cooperative — அது ஒரு நேரத்தில் ஒரு பணியை இயக்குகிறது, மேலும் தற்போதைய பணி yield செய்யும்போது மட்டுமே மற்றொரு பணிக்கு மாற முடியும். ஒரு பணி ஒருபோதும் yield செய்யாவிட்டால் — `time.sleep()` அல்லது synchronous file read போன்ற blocking operation செய்தால் — event loop மற்றொரு பணிக்கு மாற வாய்ப்பு பெறாது. அனைத்து மற்ற பணிகளும் stall ஆகின்றன.
 
-```python
-# WRONG: blocking call inside async — stalls everything
-async def handler():
-    time.sleep(0.1)  # This blocks the entire event loop
-    await call_database()
-```
+> *(ஆடியோ விளக்கம்)*: ஏசின்க் கோடில் பிளாக்கிங் கால் முழு நிகழ்வு வளையத்தையும் (event loop) முடக்குகிறது; சரியான வழி `asyncio.sleep` பயன்படுத்துவது.
 
-```python
-# RIGHT: non-blocking — yields control back to the event loop
-async def handler():
-    await asyncio.sleep(0.1)  # This yields, letting other tasks run
-    await call_database()
-```
+
+> *(ஆடியோ விளக்கம்)*: நான்-பிளாக்கிங் ஏசின்க் கால் கட்டுப்பாட்டை திருப்பி ஒப்படைக்கிறது, மற்ற பணிகள் பின்னணியில் தடையின்றி இயங்க அனுமதிக்கிறது.
+
 
 வித்தியாசம் ஒரு வினாடிக்கு ஒரு கோரிக்கையில் காணாது. நூறு கோரிக்கைகளில் மரணம். async handler-ல் ஒரு ஒற்றை `time.sleep()` call, உங்கள் throughput-ஐ "concurrent"-லிருந்து "sequential"-க்கு கொண்டு செல்கிறது — மற்றும் மோசமாக, blocking call மற்ற அனைத்து கோரிக்கைகளையும் தொடங்குவதை தடுக்கிறது.
 
@@ -73,13 +68,8 @@ async def handler():
 
 இதுதான் counterintuitive பகுதி. ஒரு சார்பின் மீது நூறு simultaneous calls-ஐ தீப்பொறி போல் அனுப்புவது throughput மூலோபாயம் அல்ல. அது நீங்கள் ஒரு கூட்டாளியிடம் அனுப்பும் ஒரு செயலிழப்பு.
 
-```python
-sem = asyncio.Semaphore(10)
+> *(ஆடியோ விளக்கம்)*: செமாஃபோர் பயன்படுத்தி: ஒரே நேரத்தில் நடக்கும் அழைப்புகளின் எண்ணிக்கையை அதிகபட்சமாக பத்தாகக் கட்டுப்படுத்துகிறோம், டவுன்ஸ்ட்ரீம் சர்வீஸ் ஓவர்லோட் ஆகாமல் பாதுகாக்கிறோம்.
 
-async def bounded(call):
-    async with sem:
-        return await call()
-```
 
 பத்தின் semaphore: அதிகபட்சம் பத்து in flight, மீதமுள்ளவை queue. சார்பின் ஆவணப்படுத்தப்பட்ட திறன் மற்றும் உங்கள் சொந்த connection pool-ஐ அடிப்படையாகக் கொண்டு எண்ணிக்கையை நீங்கள் தேர்ந்தெடுக்கிறீர்கள் — நீங்கள் எவ்வளவு வேகமாக செல்ல விரும்புகிறீர்கள் என்பதை அடிப்படையாகக் கொள்ளாதீர்கள்.
 
@@ -87,7 +77,7 @@ Unbounded fan-out மூன்று குறிப்பிட்ட பிர
 
 ### Timeouts, Retries and the Idempotency Key
 
-ஒவ்வொரு outbound call-உம் timeout தேவை. அநேக HTTP clients-ல் default timeout என்பது timeout இல்லை — பதிலளிக்க நின்றுவிட்ட ஆனால் connection-ஐ மூடாத சார்புக்கு ஒரு அழைப்பு, OS கைவிடும் வரை தொங்குகிறது, இது நிமிடங்கள் ஆகலாம்.
+ஒவ்வொரு outbound call-உம் timeout தேவை. அநேக H T T P clients-ல் default timeout என்பது timeout இல்லை — பதிலளிக்க நின்றுவிட்ட ஆனால் connection-ஐ மூடாத சார்புக்கு ஒரு அழைப்பு, OS கைவிடும் வரை தொங்குகிறது, இது நிமிடங்கள் ஆகலாம்.
 
 Timeouts ஒரு எண் அல்ல, மூன்று:
 
@@ -117,14 +107,8 @@ Timeouts ஒரு எண் அல்ல, மூன்று:
 
 தீர்வு: ஒரு **idempotency key**. கிளையண்ட் ஒவ்வொரு logical operation-க்கும் ஒரு தனித்துவமான மதிப்பை உருவாக்குகிறது, header-ல் அனுப்புகிறது, மற்றும் சேவையகம் அதை பதிவு செய்கிறது. அதே key-உடன் ஒரு repeat, பணியை மீண்டும் செய்வதற்கு பதிலாக அசல் முடிவை திருப்பி தருகிறது.
 
-```python
-def create_case(payload, idempotency_key: str):
-    if (previous := store.get(idempotency_key)):
-        return previous                    # replay the original answer
-    result = _do_create(payload)
-    store.put(idempotency_key, result)
-    return result
-```
+> *(ஆடியோ விளக்கம்)*: ஐடெம்போடென்சி ஃபங்ஷனில்: கோரிக்கையின் விசை ஏற்கனவே சேமிப்பில் இருந்தால், பழைய பதிலையே மீண்டும் வழங்கி நகல் உருவாதலைத் தடுக்கிறோம்.
+
 
 Key **atomically with the effect-உடன்** பதிவு செய்யப்பட வேண்டும் — create-க்கு பிறகு எழுதப்பட்ட key, create மற்றும் பதிவு இடையே crash-ல் இழக்கப்படலாம் — மேலும் key operation மற்றும் caller-க்கு scoping செய்யப்பட வேண்டும், global அல்ல.
 
@@ -171,7 +155,7 @@ Unbounded queue buffer அல்ல. அது இறுதியில் memor
 
 1. Concurrency parallelism-ல் இருந்து எப்படி வேறுபட்டது? Async எப்போது உதவுகிறது, எப்போது உதவாது?
 2. உங்கள் timeout உங்கள் அழைப்பவரின் timeout-ஐ விட குறுகியதாக இருக்க வேண்டும் ஏன்? இல்லாவிட்டால் என்ன நடக்கும்?
-3. Idempotency key என்றால் என்ன, அது retries-ஐ எப்படி பாதுகாப்பாக்குகிறது? எந்த HTTP method specification-ல் idempotent இல்லை?
+3. Idempotency key என்றால் என்ன, அது retries-ஐ எப்படி பாதுகாப்பாக்குகிறது? எந்த H T T P method specification-ல் idempotent இல்லை?
 
 பாடம் 6 — Model Internals and Selection — க்கு முன் இதை சிந்தியுங்கள்: நீங்கள் இப்போது load-ன் கீழ் ஒரு வாக்குறுதியை காப்பாற்ற முடியும். Strand-ன் கடைசி பாடம், அந்த வாக்குறுதியை நீங்கள் காப்பாற்றும் கூறு — நீங்கள் தேர்ந்தெடுக்கும் மாதிரிகளுக்கு இடையே உண்மையில் என்ன வேறுபாடு, மற்றும் பில் வரும்போது அந்த தேர்வை எப்படி நியாயப்படுத்துவது.
 
@@ -203,16 +187,10 @@ Unbounded queue buffer அல்ல. அது இறுதியில் memor
 
 இரண்டு உண்மையான retry storms, மற்றும் அவற்றை தடுக்க என்ன.
 
-**உதாரணம் 1: Synchronized retry.** ஒரு fintech தளம் transaction categories-ஐ வகைப்படுத்த AI model-ஐ பயன்படுத்தியது. அவர்களின் எண்ட்பொயிண்டில் retry policy: தோல்வியில், ஒரு வினாடி காத்திருந்து retry செய்யவும். Model provider-ல் ஒரு சிறிய செயலிழப்பு — 42 வினாடிகள். அந்த window-ல், ஒவ்வொரு கோரிக்கையும் தோல்வியடைந்து சரியாக ஒரு வினாடிக்குப் பிறகு retry செய்தது. அனைத்து clients — நூற்றுக்கணக்கானவை — lockstep-ல் retry செய்து கொண்டிருந்தன. ஒரு வினாடியின் மார்க்கில், ஒவ்வொரு client-ம் ஒரே நேரத்தில் retry அனுப்பியது. Model provider, ஏற்கனவே degrade, normal traffic-ஐ விட பெரிய retry burst-ஐ பெற்றது. செயலிழப்பு 42 வினாடிகள் நீடித்தது, ஆனால் 8 நிமிடங்கள் recover செய்ய எடுத்தது, ஏனெனில் retries recovering provider-ஐ தொடர்ந்து hit செய்து மீண்டும் down செய்தன. தீர்வு: full jitter — fixed one-second delay-ஐ பயன்படுத்துவதற்கு பதிலாக, retry delay-ஐ ஒரு window-ல் randomize செய்யவும். அனைத்து clients-ம் ஒரே நேரத்தில் retry செய்வதற்கு பதிலாக, அவை spread-out window-ல் retry செய்கின்றன. Burst slope ஆகிறது.
+**உதாரணம் 1: Synchronized retry.** ஒரு fintech தளம் transaction categories-ஐ வகைப்படுத்த A I model-ஐ பயன்படுத்தியது. அவர்களின் எண்ட்பொயிண்டில் retry policy: தோல்வியில், ஒரு வினாடி காத்திருந்து retry செய்யவும். Model provider-ல் ஒரு சிறிய செயலிழப்பு — 42 வினாடிகள். அந்த window-ல், ஒவ்வொரு கோரிக்கையும் தோல்வியடைந்து சரியாக ஒரு வினாடிக்குப் பிறகு retry செய்தது. அனைத்து clients — நூற்றுக்கணக்கானவை — lockstep-ல் retry செய்து கொண்டிருந்தன. ஒரு வினாடியின் மார்க்கில், ஒவ்வொரு client-ம் ஒரே நேரத்தில் retry அனுப்பியது. Model provider, ஏற்கனவே degrade, normal traffic-ஐ விட பெரிய retry burst-ஐ பெற்றது. செயலிழப்பு 42 வினாடிகள் நீடித்தது, ஆனால் 8 நிமிடங்கள் recover செய்ய எடுத்தது, ஏனெனில் retries recovering provider-ஐ தொடர்ந்து hit செய்து மீண்டும் down செய்தன. தீர்வு: full jitter — fixed one-second delay-ஐ பயன்படுத்துவதற்கு பதிலாக, retry delay-ஐ ஒரு window-ல் randomize செய்யவும். அனைத்து clients-ம் ஒரே நேரத்தில் retry செய்வதற்கு பதிலாக, அவை spread-out window-ல் retry செய்கின்றன. Burst slope ஆகிறது.
 
-```python
-# Wrong: everyone retries at the same instant
-await asyncio.sleep(1)
+> *(ஆடியோ விளக்கம்)*: ரீட்ரையில் அனைவரும் ஒரே நேரத்தில் கோரிக்கை அனுப்புவது தவறு; சரியான வழி முழு ஜிட்டருடன் கூடிய எக்ஸ்போனென்ஷியல் பேக்-ஆஃப் முறை.
 
-# Right: exponential growth with full jitter
-delay = random.uniform(0, min(cap, base * 2 ** attempt))
-await asyncio.sleep(delay)
-```
 
 **உதாரணம் 2: Retried validation error.** ஒரு சுகாதார தளத்தின் எண்ட்பொயிண்ட் patient ரெக்கார்டுகளை செயலாக்குவதற்கு முன் சரிபார்த்தது. Upstream அமைப்பில் ஒரு பிழை — `patient_id` இல்லாத — ஒரு `400` status-உடன் malformed ரெக்கார்டுகளை அனுப்பியது. Retry policy `400`-ஐ retry செய்தது. எனவே ஒவ்வொரு malformed ரெக்கார்டும் மூன்று முறை retry செய்யப்பட்டது, ஒவ்வொன்றும் அதே `400`-உடன் தோல்வியடைந்தது. Upstream அமைப்பு தொடர்ந்து malformed ரெக்கார்டுகளை அனுப்பியது, எண்ட்பொயிண்ட் தொடர்ந்து retry செய்து கொண்டிருந்தது, queue வளர்ந்தது எண்ட்பொயிண்ட் memory-ஐ காலி செய்யும் வரை. தீர்வு: ஒருபோதும் `400` அல்லது `422` retry செய்யாதீர்கள். கோரிக்கை தவறானது. மீண்டும் தவறாக இருக்கும். Validation error-ஐ retry செய்வது, நீங்கள் தோற்ற கணித தேர்வை மீண்டும் எடுப்பது போன்றது — உடனடியாக மீண்டும் எடுக்க வேண்டும் அல்ல, படிக்க வேண்டும்.
 

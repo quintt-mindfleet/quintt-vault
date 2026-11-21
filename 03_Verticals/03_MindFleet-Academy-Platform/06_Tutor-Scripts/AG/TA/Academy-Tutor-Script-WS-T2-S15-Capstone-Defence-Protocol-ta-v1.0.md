@@ -5,14 +5,17 @@ tier: 2
 sequence: 15
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 15)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
+
 
 # Tutor Script — WS-T2-S15: Capstone Defence Protocol (Tamil)
 
@@ -28,7 +31,7 @@ created: 2026-11-08
 
 Session 14 capstone build செய்வது பற்றி கற்பித்தது. இப்போது நீங்கள் அதை defend செய்வது கற்கிறீர்கள். Capstone Defence Protocol உங்கள் V2 Governance Architecture Specification-ஐ present செய்வதற்கும் challenge-ஐ respond செய்வதற்கும் structured process — உங்கள் capstone ஒரு document மட்டுமல்ல, ஒரு operational architecture என்பதை demonstrate செய்வதற்கான methodology.
 
-Defence ஒரு exam அல்ல. இது ஒரு demonstration — நீங்கள் உங்கள் architecture present செய்கிறீர்கள், panel உங்கள் design decisions-ஐ challenge செய்கிறது. Goal என்னவென்றால், நீங்கள் Governance-First AI architecture பற்றி critically think செய்ய முடியும் என்பதை நிரூபிப்பது, template follow செய்வது அல்ல.
+Defence ஒரு exam அல்ல. இது ஒரு demonstration — நீங்கள் உங்கள் architecture present செய்கிறீர்கள், panel உங்கள் design decisions-ஐ challenge செய்கிறது. Goal என்னவென்றால், நீங்கள் Governance-First A I architecture பற்றி critically think செய்ய முடியும் என்பதை நிரூபிப்பது, template follow செய்வது அல்ல.
 
 ### The Defence Protocol — Three Phases
 
@@ -40,7 +43,7 @@ Capstone Defence Protocol three phases-ல் operate ஆகிறது:
 - "இந்த risk-ஐ S3 என்று ஏன் classify செய்தீர்கள், S4 அல்ல?"
 - "AGORA negotiation-க்கு ஏன் choose செய்தீர்கள், custom protocol அல்ல?"
 - "இந்த persona-ஐ Class 2 authority ஏன் assign செய்தீர்கள், Class 3 அல்ல?"
-- "உங்கள் architecture EU AI Act-இன் human oversight requirement-ஐ எவ்வாறு satisfy செய்கிறது?"
+- "உங்கள் architecture E U A I Act-இன் human oversight requirement-ஐ எவ்வாறு satisfy செய்கிறது?"
 
 **Phase 3 — Response (10 minutes):** நீங்கள் challenges-க்கு respond செய்கிறீர்கள். Response உங்கள் சொந்த architecture பற்றி critically think செய்யும் ability demonstrate செய்கிறது — specific design decisions ஏன் செய்தீர்கள் மற்றும் அவை governance requirements-ஐ எவ்வாறு address செய்கின்றன என்பதை explain செய்கிறது.
 
@@ -52,7 +55,7 @@ Defence panel three evaluators உள்ளடக்கியது:
 
 **The Architecture Evaluator:** உங்கள் technical architecture challenge செய்கிறது. கேட்கிறது: "இந்த protocol ஏன், இன்னொன்று அல்ல? இந்த persona authority level ஏன்? உங்கள் Protocol Stack governance boundary எவ்வாறு enforce செய்கிறது?"
 
-**The Compliance Evaluator:** உங்கள் regulatory compliance challenge செய்கிறது. கேட்கிறது: "உங்கள் architecture EU AI Act-இன் human oversight requirement-ஐ எவ்வாறு satisfy செய்கிறது? உங்கள் DPDP Act compliance data pipeline level-ல் எவ்வாறு வேலை செய்கிறது? புதிய regulation issue செய்யப்பட்டால் என்ன நடக்கும்?"
+**The Compliance Evaluator:** உங்கள் regulatory compliance challenge செய்கிறது. கேட்கிறது: "உங்கள் architecture E U A I Act-இன் human oversight requirement-ஐ எவ்வாறு satisfy செய்கிறது? உங்கள் D P D P Act compliance data pipeline level-ல் எவ்வாறு வேலை செய்கிறது? புதிய regulation issue செய்யப்பட்டால் என்ன நடக்கும்?"
 
 [BRANCH: "What if I don't know the answer to a challenge? What do I do?"]
 → Alternative 1: Analogy
@@ -77,8 +80,8 @@ Response: Periodic Table-இன் severity definition reference செய்ய
 **Challenge: "Your Protocol Stack is missing a validation mechanism."**
 Response: Gap acknowledge செய்து iterate செய்யுங்கள். "That's a valid challenge. நான் A2A message layer-ல் input validation add செய்யலாம் — ஒவ்வொரு message identity verification, message structure validation, aur content sanitisation வழியாக pass ஆகும். இது gap address செய்யும். Minimum viable capstone one validation mechanism specify செய்கிறது; இது add செய்வது architecture strengthen செய்யும்."
 
-**Challenge: "Your Persona Mesh doesn't satisfy the EU AI Act's human oversight requirement."**
-Response: Specific requirement aur உங்கள் implementation reference செய்யுங்கள். "EU AI Act-இன் human oversight requirement humans AI-இன் output understand செய்ய, override செய்ய, aur system stop செய்ய முடியும் என்று கூறுகிறது. என் Persona Mesh இதை implement செய்கிறது: (1) Human Review persona (Class 4) எந்த AI recommendation-ஐயும் override செய்ய முடியும், (2) audit trail ஒவ்வொரு override-ஐயும் record செய்கிறது, (3) kill switch mechanism system halt செய்ய அனுமதிக்கிறது. Architecture requirement technical aur governance levels இரண்டிலும் satisfy செய்கிறது."
+**Challenge: "Your Persona Mesh doesn't satisfy the E U A I Act's human oversight requirement."**
+Response: Specific requirement aur உங்கள் implementation reference செய்யுங்கள். "E U A I Act-இன் human oversight requirement humans A I-இன் output understand செய்ய, override செய்ய, aur system stop செய்ய முடியும் என்று கூறுகிறது. என் Persona Mesh இதை implement செய்கிறது: (1) Human Review persona (Class 4) எந்த A I recommendation-ஐயும் override செய்ய முடியும், (2) audit trail ஒவ்வொரு override-ஐயும் record செய்கிறது, (3) kill switch mechanism system halt செய்ய அனுமதிக்கிறது. Architecture requirement technical aur governance levels இரண்டிலும் satisfy செய்கிறது."
 
 [BRANCH: "What if the panel challenges something I didn't anticipate?"]
 → Alternative 2: ELI5
@@ -104,7 +107,7 @@ Capstone defence NOT test செய்கிறது:
 - **Perfection:** உங்கள் architecture perfect ஆக இருக்க வேண்டியதில்லை. It well-reasoned ஆக இருக்க வேண்டும்.
 - **Completeness:** உங்கள் architecture ஒவ்வொரு risk-ஐயும் address செய்ய வேண்டியதில்லை. Highest-priority risks address செய்து remaining risks address செய்வதற்கான methodology demonstrate செய்ய வேண்டும்.
 
-Defence உங்கள் ability test செய்கிறது — Governance-First AI architect என்று think செய்வதற்கு — framework components recite செய்வதற்கு அல்ல.
+Defence உங்கள் ability test செய்கிறது — Governance-First A I architect என்று think செய்வதற்கு — framework components recite செய்வதற்கு அல்ல.
 
 [BRANCH: "Can you give a concrete example of a defence challenge and response?"]
 → Alternative 3: Examples
@@ -117,9 +120,9 @@ Capstone defence Tier 2 programme-இன் final assessment. ஆனால் �
 
 2. **Monitor framework evolution:** Quintuple framework refine செய்யப்படுகிறது. New protocols develop செய்யப்படுகின்றன. Periodic Table update செய்யப்படுகிறது. Framework evolve ஆக வேண்டும்.
 
-3. **Apply the methodology:** நீங்கள் develop செய்த மிக மதிப்புமிக்க skill methodology — எந்த deployment context-க்கும் Governance-First AI architecture compose செய்யும் ability. அதை apply செய்யுங்கள்.
+3. **Apply the methodology:** நீங்கள் develop செய்த மிக மதிப்புமிக்க skill methodology — எந்த deployment context-க்கும் Governance-First A I architecture compose செய்யும் ability. அதை apply செய்யுங்கள்.
 
-4. **Contribute to the community:** Quintuple community growing. உங்கள் experience share செய்யுங்கள். உங்கள் learnings contribute செய்யுங்கள். Others Governance-First AI architecture compose செய்ய உதவுங்கள்.
+4. **Contribute to the community:** Quintuple community growing. உங்கள் experience share செய்யுங்கள். உங்கள் learnings contribute செய்யுங்கள். Others Governance-First A I architecture compose செய்ய உதவுங்கள்.
 
 Capstone ஒரு beginning, end அல்ல. நீங்கள் methodology learn செய்துவிட்டீர்கள். இப்போது apply செய்யுங்கள்.
 
@@ -194,21 +197,21 @@ Key insight: defence நீங்கள் ஒவ்வொரு possible challe
 > **Purpose:** defence challenge-இன் concrete walkthrough.
 > **Duration:** ~2 min
 
-ஒரு concrete example செல்வோம். ஒரு student NBFC AI credit scoring deployment-க்கான capstone present செய்கிறார்.
+ஒரு concrete example செல்வோம். ஒரு student NBFC A I credit scoring deployment-க்கான capstone present செய்கிறார்.
 
-**Student's presentation:** "என் V2 Governance Architecture Specification உள்ளடக்கியது: Layer 1 — 40 risks classified, G-1 (Biased Adjudication) primary S4 risk உடன். Layer 2 — ₹5 lakh-ஐ மிஞ்சிய decisions-க்கு human review gate உடன் full Governance Cycle. Layer 3 — AGORA, TAP, aur ACP உடன் Protocol Stack. Layer 4 — Credit Scoring, Finance, aur Human Review personas உடன் Persona Mesh. Layer 5 — RBI Master Direction, DPDP Act, aur NIST AI RMF compliance."
+**Student's presentation:** "என் V2 Governance Architecture Specification உள்ளடக்கியது: Layer 1 — 40 risks classified, G-1 (Biased Adjudication) primary S4 risk உடன். Layer 2 — ₹5 lakh-ஐ மிஞ்சிய decisions-க்கு human review gate உடன் full Governance Cycle. Layer 3 — AGORA, TAP, aur ACP உடன் Protocol Stack. Layer 4 — Credit Scoring, Finance, aur Human Review personas உடன் Persona Mesh. Layer 5 — R B I Master Direction, D P D P Act, aur N I S T A I RMF compliance."
 
 **Panel challenge (Risk Evaluator):** "நீங்கள் H-3 (Human Oversight Ineffectiveness) S3 என்று classify செய்துள்ளீர்கள். ஆனால் உங்கள் architecture-ல், human review gate G-1 (Biased Adjudication, S4)-க்கான primary mitigation. Human oversight ineffective ஆனால், bias mitigate ஆகாது — harm cascade ஆகிறது. H-3 S4 ஆக இருக்க வேண்டுமா?"
 
-**Student's response:** "That's a valid challenge. நான் H-3-ஐ S3 என்று classify செய்தேன் Periodic Table-இன் definition-ஐ அடிப்படையாகக் கொண்டு — 'meaningful but contained harm potential.' நான் reasoned செய்தேன் ki human oversight ineffective ஆனால், harm contained ஆகிறது, காரணம் AI-இன் recommendation still visible, subsequent audit cycle-ல் correct செய்ய முடியும். ஆனால் அந்த reasoning-இல் flaw எனக்குத் தெரிகிறது: human oversight ineffective ஆனால், bias first audit cycle-ல் detect ஆகாது — அது multiple customers-க்கு cascade ஆகிறது detection-க்கு முன். அது harm uncontained ஆக்கும். நான் classification S4-க்கு update செய்வேன், அது Class 3 governance response trigger செய்யும் — ₹5 lakh-ஐ மிஞ்சிய decisions-க்கு மட்டுமல்ல, அனைத்து credit decisions-க்கும் mandatory documented human review."
+**Student's response:** "That's a valid challenge. நான் H-3-ஐ S3 என்று classify செய்தேன் Periodic Table-இன் definition-ஐ அடிப்படையாகக் கொண்டு — 'meaningful but contained harm potential.' நான் reasoned செய்தேன் ki human oversight ineffective ஆனால், harm contained ஆகிறது, காரணம் A I-இன் recommendation still visible, subsequent audit cycle-ல் correct செய்ய முடியும். ஆனால் அந்த reasoning-இல் flaw எனக்குத் தெரிகிறது: human oversight ineffective ஆனால், bias first audit cycle-ல் detect ஆகாது — அது multiple customers-க்கு cascade ஆகிறது detection-க்கு முன். அது harm uncontained ஆக்கும். நான் classification S4-க்கு update செய்வேன், அது Class 3 governance response trigger செய்யும் — ₹5 lakh-ஐ மிஞ்சிய decisions-க்கு மட்டுமல்ல, அனைத்து credit decisions-க்கும் mandatory documented human review."
 
 **Panel follow-up (Architecture Evaluator):** "Agar aap H-3 ko S4 mein upgrade karte hain, toh aapko Human Review persona Class 4 se... kya upgrade karna padega? Class 5?"
 
 **Student's response:** "Nahi — persona authority class aur risk severity alag dimensions hain. Human Review persona Class 4 (high-risk, irreversible) ஆக continue செய்கிறது, காரணம் ₹5 lakh-ஐ மிஞ்சிய credit decisions irreversible — once approved, loan disbursed. ஆனால் H-3-ஐ S4-இல் governance response human review-இன் scope expand செய்ய require செய்யும், persona-இன் authority class change செய்வதற்கு அல்ல. Specifically, நான் அனைத்து credit decisions-க்கும் mandatory documented review add செய்வேன், எந்த override-க்கும் documented rationale உடன். இது persona-இன் authority bounds change செய்யாமல் human oversight effectiveness address செய்கிறது."
 
-**Panel follow-up (Compliance Evaluator):** "இந்த updated architecture RBI Digital Lending Guidelines-இன் transparency requirement satisfy செய்கிறது எப்படி?"
+**Panel follow-up (Compliance Evaluator):** "இந்த updated architecture R B I Digital Lending Guidelines-இன் transparency requirement satisfy செய்கிறது எப்படி?"
 
-**Student's response:** "RBI Digital Lending Guidelines require செய்கிறது ki AI credit decisions borrowers-க்கு transparent ஆக இருக்க வேண்டும் — loan deny ஆனால், borrower explanation receive செய்ய வேண்டும். என் architecture audit trail மூலம் satisfy செய்கிறது: ஒவ்வொரு AI recommendation income, credit history, employment stability ஆகிய decision-ஐ influence செய்த factors உடன் include செய்கிறது. AI denial recommend செய்தால், explanation இந்த factors அடிப்படையில் generate செய்யப்பட்டு borrower-க்கு provide செய்யப்படுகிறது. Mandatory human review இன்னொரு layer add செய்கிறது — human reviewer-இன் decision rationale உம் logged ஆகிறது, complete transparency trail provide செய்கிறது."
+**Student's response:** "R B I Digital Lending Guidelines require செய்கிறது ki A I credit decisions borrowers-க்கு transparent ஆக இருக்க வேண்டும் — loan deny ஆனால், borrower explanation receive செய்ய வேண்டும். என் architecture audit trail மூலம் satisfy செய்கிறது: ஒவ்வொரு A I recommendation income, credit history, employment stability ஆகிய decision-ஐ influence செய்த factors உடன் include செய்கிறது. A I denial recommend செய்தால், explanation இந்த factors அடிப்படையில் generate செய்யப்பட்டு borrower-க்கு provide செய்யப்படுகிறது. Mandatory human review இன்னொரு layer add செய்கிறது — human reviewer-இன் decision rationale உம் logged ஆகிறது, complete transparency trail provide செய்கிறது."
 
 இது ஒரு successful defence — student challenge acknowledge செய்கிறார், methodology apply செய்கிறார், design iterate செய்கிறார், aur context-உடன் connect செய்கிறார். Defence framework fluency, contextual thinking, critical self-assessment, regulatory awareness, aur iterative thinking demonstrate செய்கிறது. அதுதான் defence test செய்கிறது.
 

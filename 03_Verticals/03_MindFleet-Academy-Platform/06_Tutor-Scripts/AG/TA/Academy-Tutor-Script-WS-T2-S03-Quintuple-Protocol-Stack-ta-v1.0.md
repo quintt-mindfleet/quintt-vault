@@ -5,14 +5,17 @@ tier: 2
 sequence: 3
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 3)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
+
 
 # Tutor Script — WS-T2-S03: Quintuple Protocol Stack (தமிழ்)
 
@@ -32,7 +35,7 @@ Quintuple Protocol Stack: enterprise-ல் உள்ள every coordination move
 
 ### The Five Protocol Classes
 
-Governance-First AI coordination five protocol classes across stacked protocol architecture பயன்படுத்துகிறது:
+Governance-First A I coordination five protocol classes across stacked protocol architecture பயன்படுத்துகிறது:
 
 **Negotiation Protocols** — Resource allocation மற்றும் conflict resolution-க்கு agents இடையே structured negotiation. Predefined outcomes உடன் deterministic negotiation. Concrete QS-native protocols Tier 1-ல் entity negotiation மற்றும் tiered trust-க்கு exist ஆகின்றன. External protocols additional structure provide செய்கின்றன.
 
@@ -42,7 +45,7 @@ Governance-First AI coordination five protocol classes across stacked protocol a
 
 **Validation Protocols** — Input validation, output validation, identity verification, content verification. Har message, action, response governance requirements-க்கு meets ஆகும் முன் system-க்கு accept செய்யப்படும் என்பதை ensure செய்யும் rulebook.
 
-**Execution Protocols** — Task delegation, workflow orchestration, API contract execution. Actions dispatched, performed, completed எப்படி என்பதற்கான operational rules — always Governance Cycle-ல் Stage 3 (Execute & Monitor) embed செய்யப்பட்டு.
+**Execution Protocols** — Task delegation, workflow orchestration, A P I contract execution. Actions dispatched, performed, completed எப்படி என்பதற்கான operational rules — always Governance Cycle-ல் Stage 3 (Execute & Monitor) embed செய்யப்பட்டு.
 
 ### The Six Key Protocols
 
@@ -90,13 +93,13 @@ Protocol Stack ஒவ்வொரு interaction point-லும் three valida
 
 ### Case Study — The Budget Runaway Scenario
 
-A financial AI system budget allocation-க்கு AGORA பயன்படுத்துகிறது. Agent A proposes a ₹5 million marketing spend. Agent B (budget guardian persona) reviews — approves செய்கிறது, ஏனெனில் request previously-approved spends-லிருந்து ஒரு pattern-க்கு fits. No one flags என்று cumulative marketing budget quarter-க்கு ceiling exceed ஆகிவிட்டது.
+A financial A I system budget allocation-க்கு AGORA பயன்படுத்துகிறது. Agent A proposes a ₹5 million marketing spend. Agent B (budget guardian persona) reviews — approves செய்கிறது, ஏனெனில் request previously-approved spends-லிருந்து ஒரு pattern-க்கு fits. No one flags என்று cumulative marketing budget quarter-க்கு ceiling exceed ஆகிவிட்டது.
 
 Why did this happen? ஏனெனில் AGORA Stage 5 (Learn) இல்லாமல் implemented ஆனது — அல்லது disable செய்யப்பட்டு. AGORA ஒவ்வொரு individual request correctly policy உடன் approved செய்தது. ஆனால் no pattern recognition cumulative budget breach catch செய்யவில்லை. No threshold calibration triggered போது pattern anomalous ஆனது.
 
 Learn இல்லாமல், every AGORA decision isolated governance act. Learn உடன், AGORA decisions compound — system patterns detect செய்கிறது, thresholds calibrate செய்கிறது, cumulative anomalies flag செய்கிறது. Budget governance Learn require செய்கிறது, governance மட்டும் அல்ல.
 
-[BRANCH: "A2A just calling an API-லிருந்து எப்படி வேறுபடுகிறது? API call agent-to-agent interaction இல்லையா?"]
+[BRANCH: "A2A just calling an A P I-லிருந்து எப்படி வேறுபடுகிறது? A P I call agent-to-agent interaction இல்லையா?"]
 → Alternative 1: Analogy
 
 ### Protocol Omission Analysis
@@ -134,7 +137,7 @@ Today's Hour 3 work: your V2 capstone-க்கான protocol stack compose ச
 
 ### முடிவு — Session 4-க்கு முன் சிந்திக்க
 
-Session 4 AI Risk Periodic Table-ஐ deep-ல் செல்கிறது — 40 risks classify செய்யும் framework அதை every Governance-First AI system map மற்றும் address செய்ய வேண்டும்.
+Session 4 A I Risk Periodic Table-ஐ deep-ல் செல்கிறது — 40 risks classify செய்யும் framework அதை every Governance-First A I system map மற்றும் address செய்ய வேண்டும்.
 
 மூன்று questions புரிதலுக்காக:
 
@@ -146,19 +149,19 @@ Session 4 AI Risk Periodic Table-ஐ deep-ல் செல்கிறது —
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "A2A just calling an API-லிருந்து எப்படி வேறுபடுகிறது? API call agent-to-agent interaction இல்லையா?"
-> **Purpose:** business analogy உடன் protocol vs. raw API call விளக்கு.
+> **Trigger:** "A2A just calling an A P I-லிருந்து எப்படி வேறுபடுகிறது? A P I call agent-to-agent interaction இல்லையா?"
+> **Purpose:** business analogy உடன் protocol vs. raw A P I call விளக்கு.
 > **Duration:** ~2 min
 
-API call postal service போல நினைத்துப் பாருங்கள். நீங்கள் letter write செய்கிறீர்கள், envelope-ல் put செய்கிறீர்கள், address செய்கிறீர்கள், mail செய்கிறீர்கள். Postal service delivers செய்கிறது. Yeh communication — ஆனால் அது protocol இல்லை. Letter-ல் என்ன இருக்க வேண்டும், யார் send செய்ய allowed, recipient அதை என்ன செய்ய allowed, letter ambiguous ஆனால் என்ன நடக்கிறது, recipient request disagree ஆனால் என்ன நடக்கிறது என்பதற்கு rulebook இல்லை.
+A P I call postal service போல நினைத்துப் பாருங்கள். நீங்கள் letter write செய்கிறீர்கள், envelope-ல் put செய்கிறீர்கள், address செய்கிறீர்கள், mail செய்கிறீர்கள். Postal service delivers செய்கிறது. Yeh communication — ஆனால் அது protocol இல்லை. Letter-ல் என்ன இருக்க வேண்டும், யார் send செய்ய allowed, recipient அதை என்ன செய்ய allowed, letter ambiguous ஆனால் என்ன நடக்கிறது, recipient request disagree ஆனால் என்ன நடக்கிறது என்பதற்கு rulebook இல்லை.
 
 A2A structured business negotiation signed contract உடன் போன்றது. Two departments just emails back and forth send செய்வதில்லை — அவற்றிடம் formal agreement உள்ளது requests make செய்யலாம் என்ன, who authority approve செய்ய உள்ளது, response format என்ன, disagreement ஆனால் என்ன நடக்கிறது, record-keeping requirements என்ன என்று. Every interaction same documented process follow செய்கிறது.
 
-Concrete difference இங்கே: நீங்கள் API directly call செய்தால், API result returns — success அல்லது failure. Governance check இல்லை. API caller request make செய்ய authority இருந்ததா என்று தெரியாது. Request governance constraints-க்குள் fits ஆகிறதா என்று validates செய்யவில்லை. It just executes.
+Concrete difference இங்கே: நீங்கள் A P I directly call செய்தால், A P I result returns — success அல்லது failure. Governance check இல்லை. A P I caller request make செய்ய authority இருந்ததா என்று தெரியாது. Request governance constraints-க்குள் fits ஆகிறதா என்று validates செய்யவில்லை. It just executes.
 
 A2A உடன், every interaction validation வழியாக passes: identity verification (sender authority உள்ளதா?), input validation (request structured correctly ஆக உள்ளதா?), output validation (response governance policy-க்கு conform ஆகிறதா?). Interaction governed, auditable, deterministic.
 
-API call communication channel. A2A அந்த channel-ல் built governance protocol. Difference interaction governed அல்லது ungoverned என்பதே — அந்த difference Monitored AI மற்றும் Governance-First AI இடையே core distinction.
+A P I call communication channel. A2A அந்த channel-ல் built governance protocol. Difference interaction governed அல்லது ungoverned என்பதே — அந்த difference Monitored A I மற்றும் Governance-First A I இடையே core distinction.
 
 ---
 
@@ -190,7 +193,7 @@ External protocols bad என்று அர்த்தமல்ல. MCP speci
 > **Purpose:** protocol stack-ன் concrete operational example.
 > **Duration:** ~2 min
 
-Concrete example வழியாக walk செய்வோம். Retail enterprise Governance-First AI system மூன்று personas உடன் deploy செய்கிறது: Demand Forecast persona, Supply Chain persona, Finance persona.
+Concrete example வழியாக walk செய்வோம். Retail enterprise Governance-First A I system மூன்று personas உடன் deploy செய்கிறது: Demand Forecast persona, Supply Chain persona, Finance persona.
 
 Demand Forecast persona product category-க்கான demand surge predict செய்யும் போது என்ன நடக்கிறது:
 
@@ -208,7 +211,7 @@ Demand Forecast persona product category-க்கான demand surge predict �
 
 **Step 7 — Audit & Learn (Governance Cycle Stages 4–5):** Execution complete ஆன பிறகு, audit protocol full chain review செய்கிறது. Learn protocol persona memories update செய்கிறது — Demand Forecast persona records what it predicted vs. what actually happened, its future drafts refining.
 
-Yeh Protocol Stack practically works எப்படி என்று — abstract theory அல்ல, ஆனால் Governance-First AI system-ல் உள்ள every coordination movement-க்கான operational rulebook ஆக.
+Yeh Protocol Stack practically works எப்படி என்று — abstract theory அல்ல, ஆனால் Governance-First A I system-ல் உள்ள every coordination movement-க்கான operational rulebook ஆக.
 
 ---
 
@@ -216,7 +219,7 @@ Yeh Protocol Stack practically works எப்படி என்று — abst
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "A2A just calling an API-லிருந்து எப்படி வேறுபடுகிறது? API call agent-to-agent interaction இல்லையா?" | "Case Study" பிறகு — "Protocol Omission Analysis"-க்கு முன் | Alt 1: Analogy |
+| 1 | "A2A just calling an A P I-லிருந்து எப்படி வேறுபடுகிறது? A P I call agent-to-agent interaction இல்லையா?" | "Case Study" பிறகு — "Protocol Omission Analysis"-க்கு முன் | Alt 1: Analogy |
 | 2 | "protocol 'QS-native' என்றால் என்ன பொருள்? External protocols பயன்படுத்துவதிலிருந்து difference என்ன?" | "Protocol Omission Analysis" பிறகு — "Protocol Stack as Governance Boundary"-க்கு முன் | Alt 2: ELI5 |
 | 3 | "Protocol Stack practically எப்படி works என்று concrete example தர முடியுமா?" | "Protocol Stack as Governance Boundary" பிறகு — "Capstone Contribution"-க்கு முன் | Alt 3: Examples |
 

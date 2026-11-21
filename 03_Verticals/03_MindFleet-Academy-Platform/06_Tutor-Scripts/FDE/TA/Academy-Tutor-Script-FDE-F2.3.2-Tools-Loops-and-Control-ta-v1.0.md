@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 8
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 5, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F2.3.2: கருவிகள், வளையங்கள் மற்றும் கட்டுப்பாடு
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F2, Unit 5, Lesson 2 — கருவிகள், வளையங்கள் மற்றும் கட்டுப்பாடு என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F2.3.2: கருவிகள், வளையங்கள் மற்றும் கட்டுப்பாடு
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F2, Unit 5, Lesson 2 — கருவிகள், வளையங்கள் மற்றும் கட்டுப்பாடு என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -43,15 +46,8 @@ Strand F2 இல் இதுவரை உள்ள அனைத்தும் 
 
 ஒரு கருவி வரையறை ஆவணமாக்கல் அல்ல. இது ஒரு திறன் வழங்கல், ஒரு schema இல் வெளிப்படுத்தப்படுகிறது. நீங்கள் விவரிப்பது, அமைப்பு செய்ய முடியும்; நீங்கள் விட்டுவிடுவது, அது செய்ய முடியாது.
 
-```python
-@tool
-def lookup_customer(customer_id: str) -> Customer:
-    """Read-only. Returns the customer record."""
+> *(ஆடியோ விளக்கம்)*: டூல் டெக்கரேட்டருடன்: ஃபங்ஷன் மாடலுக்கு ஒரு தெளிவான டாக்ஸ்ட்ரிங் மற்றும் டைப் ஹிண்ட்டுகளுடன் டூலாகக் கிடைக்கிறது.
 
-@tool
-def issue_refund(order_id: str, amount_minor: int, idempotency_key: str) -> Refund:
-    """Irreversible. Issues a refund; requires an idempotency key."""
-```
 
 இரண்டு கருவிகளையும் வேறுபடுத்தும் மூன்று பண்புகள், மேலும் அவை schema இல் காணப்பட வேண்டும், உரையில் அல்ல:
 

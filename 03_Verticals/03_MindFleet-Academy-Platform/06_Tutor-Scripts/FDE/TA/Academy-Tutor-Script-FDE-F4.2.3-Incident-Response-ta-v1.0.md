@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 6
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.3_Incident-Response.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F4.2.3: Incident Response
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F4, Unit 9, Lesson 3 — Incident Response கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.2.3: Incident Response
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F4, Unit 9, Lesson 3 — Incident Response கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### தொடக்கம் — fix ஆக மாற இருந்த theory
 
-Learning platform-ல் administrator route HTTP 500 return செய்யத் தொடங்குகிறது. Administrator login, learner-facing product பயன்படுத்த, modules browse, lessons complete முடியும். Student-provisioning page fail மட்டும்.
+Learning platform-ல் administrator route H T T P 500 return செய்யத் தொடங்குகிறது. Administrator login, learner-facing product பயன்படுத்த, modules browse, lessons complete முடியும். Student-provisioning page fail மட்டும்.
 
 ஒரு மணி நேரத்திற்குள் team theory வைத்துள்ளது, நல்ல theory. Platform user table row-level security policies, caller administrator trainer என்று determine helper functions call. Helpers same table query. Specific mitigation இல்லாமல் — helpers elevated rights fixed search path உடன் run — pattern recursive policy evaluation cause செய்கிறது, multi-user tenant database stack-depth failure produce செய்யலாம். Mitigation known migration, symptom matches: one route, tenant-wide query, மற்றது சரி.
 
@@ -182,7 +185,7 @@ Sequence: scope முதலில், cause பின்னர். Scope wrong 
 
 Incident-response situations மூன்று உதாரணங்கள், ஒவ்வொன்றும் என்ன கற்பிக்கிறது.
 
-**உதாரணம் 1: already applied theory.** Administrator route HTTP 500 return செய்யத் தொடங்கியது. Team strong theory: recursive row-level security policy evaluation database stack-depth failure, known migration fix. Act முன், production read-only checks ran — migration already applied, range sync, pending இல்லை, helper functions properties உடன் இருந்தன. Theory minutes இல் disproved. Plausible remediation — migration மீண்டும் apply, security policy weaken — production database broken அல்லாததை fix செய்ய changed. lesson: symptom explain செய்யும் hypothesis caused என்பதற்கு evidence அல்ல; இரண்டிற்கும் தூரம் one read-only query.
+**உதாரணம் 1: already applied theory.** Administrator route H T T P 500 return செய்யத் தொடங்கியது. Team strong theory: recursive row-level security policy evaluation database stack-depth failure, known migration fix. Act முன், production read-only checks ran — migration already applied, range sync, pending இல்லை, helper functions properties உடன் இருந்தன. Theory minutes இல் disproved. Plausible remediation — migration மீண்டும் apply, security policy weaken — production database broken அல்லாததை fix செய்ய changed. lesson: symptom explain செய்யும் hypothesis caused என்பதற்கு evidence அல்ல; இரண்டிற்கும் தூரம் one read-only query.
 
 **உதாரணம் 2: suppressed failure.** Model-gateway timeout tutor errors cause செய்தது. Developer frontend patch friendly message error என்று show, support queue silent. Gateway timeout continue, யாரும் பார்க்கவில்லை — failure unobserved continue. Weeks பின்னர், learner ungrounded answer received, system fallback parametric memory எந்த indication இல்லாமல். lesson: failure suppress fix அல்ல; visible incident invisible convert செய்கிறது. Client failure gracefully present, success receive அல்ல report ஒருபோதும் இல்லை.
 

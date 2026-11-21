@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 2
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 3, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.2_Examples-and-Context.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F2.1.2: உதாரணங்கள் மற்றும் context
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F2, Unit 3, Lesson 2 — உதாரணங்கள் மற்றும் context என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F2.1.2: உதாரணங்கள் மற்றும் context
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F2, Unit 3, Lesson 2 — உதாரணங்கள் மற்றும் context என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -63,11 +66,8 @@ Boundary pairs, typical உதாரணங்களை விட அதிக �
 
 ஒரு positive உதாரணம் "இது ஒரு bug" என்று சொல்கிறது. ஒரு negative உதாரணம் "இது bug அல்ல, அது ஒரு bug-ஐப் போல இருந்தாலும்" என்று சொல்கிறது.
 
-```text
-Positive: "Button does nothing on click" → bug
-Negative: "Button does nothing on click — please make it open the report
-           in a new tab instead" → feature_request
-```
+> *(ஆடியோ விளக்கம்)*: சூழல்சார் உதாரணங்களில்: மாடலுக்கு நேர்மறை மற்றும் எதிர்மறை உதாரணங்களை வழங்கி எது பிழை, எது அம்சக் கோரிக்கை என்று கற்பிக்கிறோம்.
+
 
 இரண்டாவது ஒன்று பிரித்தறியும் பண்பைக் கொண்டுள்ளது — வேறு நடத்தைக்கான ஒரு வெளிப்படையான request — முதல் ஒன்றால் அதை வெளிப்படுத்த முடியாது. negatives இல்லாமல், மாதிரி மேற்பரப்பு வடிவத்திலிருந்து generalise செய்கிறது, ஏனெனில் மேற்பரப்பு வடிவம்தான் அதற்குக் காட்டப்பட்டது.
 
