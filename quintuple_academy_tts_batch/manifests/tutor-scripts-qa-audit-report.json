@@ -1,9 +1,9 @@
 {
   "summary": {
-    "audit_timestamp": "2026-11-21 19:03:09 UTC",
+    "audit_timestamp": "2026-11-21 19:58:55 UTC",
     "total_files_audited": 372,
-    "total_pass": 311,
-    "total_fail": 61,
+    "total_pass": 321,
+    "total_fail": 51,
     "total_warn": 0,
     "languages": {
       "en": {
@@ -53,13 +53,13 @@
       },
       "te": {
         "total": 62,
-        "pass": 1,
-        "fail": 61,
+        "pass": 11,
+        "fail": 51,
         "warn": 0,
-        "target_chars": 43914,
-        "foreign_chars": 356437,
+        "target_chars": 174969,
+        "foreign_chars": 306966,
         "foreign_breakdown": {
-          "Tamil": 356437
+          "Tamil": 306966
         }
       }
     }
@@ -6736,20 +6736,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 959,
-      "foreign_chars": 8907,
-      "contamination_pct": 90.3,
-      "foreign_breakdown": {
-        "Tamil": 8907
-      },
-      "latin_chars": 4304,
-      "digits": 150,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 13583,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 632,
+      "digits": 143,
       "code_blocks": 0,
       "raw_tables": 5,
       "raw_acronyms_count": 2,
-      "has_main_script": true
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md",
@@ -6757,20 +6755,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 690,
-      "foreign_chars": 5467,
-      "contamination_pct": 88.8,
-      "foreign_breakdown": {
-        "Tamil": 5467
-      },
-      "latin_chars": 9409,
-      "digits": 207,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 15689,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 1117,
+      "digits": 199,
       "code_blocks": 0,
       "raw_tables": 5,
-      "raw_acronyms_count": 2,
-      "has_main_script": true
+      "raw_acronyms_count": 1,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md",
@@ -6778,20 +6774,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 596,
-      "foreign_chars": 5906,
-      "contamination_pct": 90.8,
-      "foreign_breakdown": {
-        "Tamil": 5906
-      },
-      "latin_chars": 10692,
-      "digits": 189,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 15830,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 1307,
+      "digits": 182,
       "code_blocks": 0,
       "raw_tables": 17,
-      "raw_acronyms_count": 2,
-      "has_main_script": true
+      "raw_acronyms_count": 1,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md",
@@ -6799,20 +6793,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 644,
-      "foreign_chars": 4769,
-      "contamination_pct": 88.1,
-      "foreign_breakdown": {
-        "Tamil": 4769
-      },
-      "latin_chars": 8259,
-      "digits": 184,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 13158,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 690,
+      "digits": 178,
       "code_blocks": 0,
       "raw_tables": 5,
       "raw_acronyms_count": 1,
-      "has_main_script": true
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md",
@@ -6820,20 +6812,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 694,
-      "foreign_chars": 4709,
-      "contamination_pct": 87.2,
-      "foreign_breakdown": {
-        "Tamil": 4709
-      },
-      "latin_chars": 8315,
-      "digits": 159,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 12512,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 620,
+      "digits": 148,
       "code_blocks": 0,
       "raw_tables": 5,
       "raw_acronyms_count": 0,
-      "has_main_script": true
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md",
@@ -6841,20 +6831,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 447,
-      "foreign_chars": 3831,
-      "contamination_pct": 89.6,
-      "foreign_breakdown": {
-        "Tamil": 3831
-      },
-      "latin_chars": 7773,
-      "digits": 149,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 14517,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 698,
+      "digits": 116,
       "code_blocks": 0,
       "raw_tables": 5,
-      "raw_acronyms_count": 2,
-      "has_main_script": true
+      "raw_acronyms_count": 1,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md",
@@ -6862,20 +6850,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 962,
-      "foreign_chars": 4153,
-      "contamination_pct": 81.2,
-      "foreign_breakdown": {
-        "Tamil": 4153
-      },
-      "latin_chars": 9146,
-      "digits": 158,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 13365,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 816,
+      "digits": 152,
       "code_blocks": 0,
       "raw_tables": 5,
-      "raw_acronyms_count": 3,
-      "has_main_script": true
+      "raw_acronyms_count": 2,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md",
@@ -6883,20 +6869,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 761,
-      "foreign_chars": 4084,
-      "contamination_pct": 84.3,
-      "foreign_breakdown": {
-        "Tamil": 4084
-      },
-      "latin_chars": 8319,
-      "digits": 182,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 12798,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 886,
+      "digits": 178,
       "code_blocks": 0,
       "raw_tables": 5,
-      "raw_acronyms_count": 5,
-      "has_main_script": true
+      "raw_acronyms_count": 2,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md",
@@ -6904,20 +6888,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 732,
-      "foreign_chars": 4017,
-      "contamination_pct": 84.6,
-      "foreign_breakdown": {
-        "Tamil": 4017
-      },
-      "latin_chars": 9711,
-      "digits": 171,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 14028,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 724,
+      "digits": 156,
       "code_blocks": 0,
       "raw_tables": 5,
-      "raw_acronyms_count": 0,
-      "has_main_script": true
+      "raw_acronyms_count": 6,
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md",
@@ -6925,20 +6907,18 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 616,
-      "foreign_chars": 3628,
-      "contamination_pct": 85.5,
-      "foreign_breakdown": {
-        "Tamil": 3628
-      },
-      "latin_chars": 8966,
-      "digits": 212,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 12676,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 558,
+      "digits": 207,
       "code_blocks": 0,
       "raw_tables": 5,
       "raw_acronyms_count": 0,
-      "has_main_script": true
+      "has_main_script": false
     },
     {
       "file_path": "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md",

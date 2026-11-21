@@ -1,8 +1,8 @@
 # Quintuple Academy — Tutor Scripts Intensive Quality Assurance (QA) Report
 
-**Audit Execution Timestamp:** 2026-11-21 19:03:09 UTC  
+**Audit Execution Timestamp:** 2026-11-21 19:58:55 UTC  
 **Total Scripts Audited:** 372  
-**Overall Status:** 311 PASSED | 61 FAILED (Critical) | 0 WARNINGS  
+**Overall Status:** 321 PASSED | 51 FAILED (Critical) | 0 WARNINGS  
 
 ---
 
@@ -15,7 +15,7 @@
 | **KN** | 62 | ✅ PRODUCTION READY | **62** | **0** | 428,243 | 0 | None (0) |
 | **ML** | 62 | ✅ PRODUCTION READY | **62** | **0** | 479,235 | 0 | None (0) |
 | **TA** | 62 | ✅ PRODUCTION READY | **62** | **0** | 395,770 | 0 | None (0) |
-| **TE** | 62 | ❌ HALT AUDIO GENERATION | **1** | **61** | 43,914 | 356,437 | Tamil: 356,437 |
+| **TE** | 62 | ❌ HALT AUDIO GENERATION | **11** | **51** | 174,969 | 306,966 | Tamil: 306,966 |
 
 ---
 
@@ -28,7 +28,7 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 2. **Total Cross-Script Contamination Volume:**
    - **Malayalam (`ml`):** 59 out of 62 scripts contain **0 Tamil characters** (83.4% of total Indic text is Tamil).
    - **Kannada (`kn`):** 59 out of 62 scripts contain **0 Tamil characters** (84.3% of total Indic text is Tamil).
-   - **Telugu (`te`):** 61 out of 62 scripts contain **356,437 Tamil characters** (89.0% of total Indic text is Tamil).
+   - **Telugu (`te`):** 61 out of 62 scripts contain **306,966 Tamil characters** (89.0% of total Indic text is Tamil).
 3. **Audio Synthesis Impact:** When neural models such as `ml-IN-SobhanaNeural`, `kn-IN-SapnaNeural`, or `te-IN-ShrutiNeural` process Tamil Unicode glyphs, the synthesizer either skips them (creating choppy audio), garbles the phonetic synthesis into robotic noise, or displays Tamil text in the accompanying subtitle/karaoke streams.
 
 ---
@@ -88,16 +88,6 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 | `FDE-F5.3.1` | `te` | 714 | 3,700 | **83.8%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `FDE-F5.3.2` | `te` | 788 | 2,996 | **79.2%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `FDE-F5.3.3` | `te` | 652 | 3,103 | **82.6%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S01` | `te` | 959 | 8,907 | **90.3%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S02` | `te` | 690 | 5,467 | **88.8%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S03` | `te` | 596 | 5,906 | **90.8%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S04` | `te` | 644 | 4,769 | **88.1%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S05` | `te` | 694 | 4,709 | **87.2%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S06` | `te` | 447 | 3,831 | **89.6%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S07` | `te` | 962 | 4,153 | **81.2%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S08` | `te` | 761 | 4,084 | **84.3%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S09` | `te` | 732 | 4,017 | **84.6%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
-| `WS-T1-S10` | `te` | 616 | 3,628 | **85.5%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `WS-T2-S01` | `te` | 769 | 3,283 | **81.0%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `WS-T2-S02` | `te` | 466 | 2,708 | **85.3%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `WS-T2-S03` | `te` | 586 | 3,220 | **84.6%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
