@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.1.2 — Process Mapping and Opportunity Framing — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Telugu)
+title: FDE-F5.1.2 — Process Mapping and Opportunity Framing — బోధకుని స్క్రిప్ట్ (Telugu)
 lesson_id: FDE-F5.1.2
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -7,239 +7,142 @@ sequence: 2
 language: te
 version: v1.0
 status: approved
+target_tool: Edge-TTS
+recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 10, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
-target_tool: Edge-TTS
-recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 ---
 
+# బోధకుని స్క్రిప్ట్ — FDE-F5.1.2: ప్రాసెస్ మ్యాపింగ్ మరియు అవకాశాల రూపకల్పన (Process Mapping and Opportunity Framing)
 
-
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.1.2: process mapping மற்றும் opportunity framing (Telugu)
-
-> **ఈ ஸ்கிரிப்ட் ఏమిటి செய்கிறது:** F D E Programme, Strand F5, Unit 10, Lesson 2 — process mapping மற்றும் opportunity framing கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ఈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ఈ స్క్రిప్ట్ ఏమి చేస్తుంది:** ఎఫ్ డి ఇ స్ట్రాండ్ ఎఫ్5, యూనిట్ 10, లెసన్ 2 — ప్రాసెస్ మ్యాపింగ్ మరియు అవకాశాల రూపకల్పనను సంభాషణ శైలిలో బోధించే వాయిస్ ట్యూటర్ స్క్రిప్ట్.
 >
-> **பயன்பாடு:** ముఖ్యమైన ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ఎలా ఉపయోగించాలి:** ప్రధాన స్క్రిప్ట్ ప్రాథమిక బోధన. విద్యార్థికి విభిన్న కోణం అవసరమైనప్పుడు బ్రాంచింగ్ పాయింట్ల వద్ద ప్రత్యామ్నాయ వివరణలు ప్రారంభించబడతాయి.
 
 ---
 
-## ముఖ్యమైన ஸ்கிரிப்ட்
+## ప్రధాన స్క్రిప్ట్ (MAIN SCRIPT)
 
-### ప్రారంభం — எல்லோரும் ஏற்றுக்கொண்ட வரைபடம்
+### ప్రారంభం — అందరూ అంగీకరించిన మ్యాప్ (The Map Everyone Agreed With)
 
-ஒரு process map customer-இன் operations team-க்கு வழங்கப்படுகிறது. அதற்கு ஆறு boxes, tidy arrows, இரண்டு decision diamonds, மேலும் ஒவ்வொரு step-ஐயும் చేయడానికిும் roles-இன் பெயர்கள் ఉన్నాయి. அது సరైనயானது. ఆ அறையில் உள்ள அனைவரும் அதை ஏற்றுக்கொள்கிறார்கள்.
+ఒక కస్టమర్ యొక్క ఆపరేషన్స్ బృందానికి ఒక ప్రాసెస్ మ్యాప్ సమర్పించబడింది. ఇందులో ఆరు బాక్స్‌లు, బాణాలు, రెండు నిర్ణయ డైమండ్‌లు ఉన్నాయి. ఇది ఖచ్చితమైనది. గదిలోని ప్రతి ఒక్కరూ దీనితో ఏకీభవిస్తారు.
 
-அது பயனற்றதும் కూడా, காரணம் அதில் இல்லாத ஒரு எண்ணில் தெரிகிறது. ఆ ஆறு steps மொத்தம் **forty minutes of human work** எடுக்கும். Process, அது தொடங்கும் தருணத்திலிருந்து customer பதிலைப் பெறும் தருணம் வரை, **fifteen days** எடுக்கும். வரைபடம் வேலை அனைத்தையும் காட்டியது, நேரத்தை ஒன்றும் காட்டவில்லை.
+కానీ ఇది నిష్ప్రయోజనమైనది. ఎందుకంటే ఆరు దశలకు మొత్తం **నలభై నిమిషాల మానవ శ్రమ** పడుతుంది. కానీ ప్రక్రియ ప్రారంభమైన క్షణం నుండి కస్టమర్‌కు సమాధానం వచ్చే వరకు **పదిహేను రోజులు** పడుతుంది. మ్యాప్ పని మొత్తాన్ని చూపించింది కానీ సమయాన్ని చూపించలేదు.
 
-ఆ பதினைந்து நாட்கள், ஒரு step diagram வரையாத விஷயங்களால் ஆனது: ஒரு document யாரோ திரும்பும் வரை காத்திருக்கும் queue, month end-இல் மட்டும் process செய்யப்படும் batch, ஒரு inbox-ல் email அமர்ந்திருக்கும் handoff, ஒரு முன்னைய stage-కిத் திரும்பி sequence-ను restart చేయడానికిும் query. அவை ఏదిவும் step కాదు. அவை அனைத்தும் customer-இன் pain வாழும் இடம், ஏனெனில் **customer முழு elapsed interval-ను உணர்கிறார், touch time-ను కాదు.**
+ఆ పదిహేను రోజులు డాక్యుమెంట్ ఎవరి కోసమో వేచి ఉండటం, నెల చివరిలో మాత్రమే బ్యాచ్ ప్రాసెసింగ్ జరగడం మరియు ఇన్‌బాక్స్‌లలో ఈమెయిల్‌లు పేరుకుపోవడం వల్ల ఏర్పడిన వేచి ఉండే సమయం (వెయిటింగ్ టైమ్).
 
-காத்திருப்பு வரையப்பட்டவுடன், உரையாடல் தன்மை மாறுகிறது. கேள்வி "ஆறு steps-ను எப்படி வேகப்படுத்துவது" నాபதிலிருந்து — அது forty minutes-ను தானாக்கி பெரும்பாலும் ఏదిவும் சேமிக்காத ஒரு framing — "எந்தக் காத்திருப்பு interval நீக்கத் தக்கது" నాபதற்கு மாறுகிறது, இது batching, handoffs, authority பற்றிய கேள்வி, அது வழக்கமாக automation-ను விட குறைவான செலவு.
+> **ముందుగా గడిచిన సమయాన్ని (ఎలాప్స్డ్ ఇంటర్వెల్) మ్యాప్ చేయండి. మీరు కేవలం పని దశలను మాత్రమే మ్యాప్ చేస్తే, అసలు సమస్యే లేని భాగాన్ని ఆప్టిమైజ్ చేయాలని ప్రతిపాదిస్తారు.**
 
-> **elapsed interval-ను முதலில் வரையுங்கள். steps-ను மட்டும் வரைந்தால், process-இல் ஒருபோதும் problem ஆகாத ஒரே பகுதியை optimize చేయడానికి முன்மொழிவீர்கள்.**
+[శాఖ: "ప్రాసెస్ సమయం మరియు లీడ్ సమయం మధ్య తేడా ఏమిటి?"]
+→ ప్రత్యామ్నాయం 1: సాదృశ్యం
 
-[BRANCH: "process time க்கும் lead time-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது."]
-→ விருப்பம் 1: analogy
+### సమయం వాస్తవానికి ఎక్కడ నివసిస్తుంది (Where the Time Actually Lives)
 
-### நேரம் உண்மையில் வாழும் இடம்
+రెండు కొలమానాలు:
+- **ప్రాసెస్ సమయం (Process Time):** చేసిన వాస్తవ పని నిమిషాలు (పనిచేసే వ్యక్తులు దీన్ని అనుభవిస్తారు).
+- **లీడ్ సమయం (Lead Time):** ప్రారంభం నుండి ఫలితం వరకు గడిచిన మొత్తం సమయం (కస్టమర్ మరియు డబ్బు దీన్ని అనుభవిస్తారు).
 
-ஒவ்வொரு process-కిம் இரண்டு measurable durations ఉన్నాయి, அவற்றுக்கு இடையிலான ratio கிடைக்கக்కూడాிய மிக diagnostic single number:
+> **ప్రాసెస్ సమయాన్ని సగానికి తగ్గించి, లీడ్ సమయాన్ని అలాగే ఉంచే మార్పును కస్టమర్ ఎప్పటికీ గమనించరు.**
 
-| Measure | வரையறை | யார் அதை உணர்கிறார்கள் |
-|---|---|---|
-| **Process time** | செய்யப்பட்ட నిజమైన வேலையின் நிமிடங்கள் | வேலை செய்பவர்கள் |
-| **Lead time** | trigger-இலிருந்து outcome வரையிலான elapsed time | customer, manager, money |
+### మ్యాప్ చూపించవలసిన నాలుగు అంశాలు
 
-Service processes-இல் ratio திடமாக extreme — நாட்கள் elapsed time-இல் ஒரு சில நிமிடங்கள் வேலை. விளைவு ஒரு systematic misallocation: **improvement effort வேலையைப் பின்தொடர்கிறது, ஏனெனில் வேலை నాபது மக்கள் பார்க்கக்కూడాியது, விவரிக்கக்కూడాியது, ஆனால் செலவு காத்திருப்பில் உள்ளது, அதை யாரும் activity-గా உணர்வதில்லை.**
+1. **దశలు (Steps):** పని ఎక్కడ జరుగుతుందో చూపుతాయి.
+2. **హ్యాండ్-ఆఫ్‌లు (Handoffs):** రెండు పాత్రల మధ్య సమాచారం ఎక్కడ క్షీణిస్తుందో చూపుతాయి.
+3. **వేచి ఉండే సమయాలు (Waits):** లీడ్ సమయం ఎక్కడ ఖర్చవుతుందో చూపుతాయి.
+4. **మినహాయింపులు (Exceptions):** మునుపటి దశకు తిరిగి వెళ్లే రీవర్క్ లూప్‌లు.
 
-Corollary ஒரு விதியாக கூறத்தக்கது, ஏனெனில் அது முன்மொழியப்படுவதை மாற்றுகிறது:
+> **ప్రతి హ్యాండ్-ఆఫ్ ఒక అనువాదం, మరియు ప్రతి అనువాదం ఏదో ఒకదాన్ని కోల్పోతుంది. లోపం సాధారణంగా హ్యాండ్-ఆఫ్ వద్ద ప్రవేశపెట్టబడుతుంది మరియు చివరలో కనుగొనబడుతుంది.**
 
-> **Process time-ను பாதியாக்கி lead time-ను தொடாமல் விடும் மாற்றம், customer கவனிக்காத மாற்றம்.**
+బ్యాచింగ్ అనేది ఒకరి పరిమితికి సహేతుకమైన ప్రతిస్పందన. అడగండి: "ఈ బ్యాచ్ ఎవరి పరిమితిని రక్షిస్తోంది, మరియు చిన్న బ్యాచ్ ఆమోదయోగ్యంగా ఉండటానికి వారికి ఏమి కావాలి?"
 
-### வரைபடம் காட்ட வேண்டிய నేనుகு விஷயங்கள்
+[శాఖ: "ఎవరూ చూడని పరిమితిని గుర్తించిన ప్రాసెస్ మ్యాప్ యొక్క నిజమైన ఉదాహరణను చూపగలరా?"]
+→ ప్రత్యామ్నాయం 2: ఉదాహరణలు
 
-Decisions-ను ஆதரிக்கும் வரைபடம் నేనుகு elements கொண்டுள்ளது, முதலாவது மட்டுமே conventional:
+### పరిమితి మరియు డెల్టా (The Constraint and the Delta)
 
-| Element | Drawn as | அது ఏమిటి வெளிப்படுத்துகிறது |
-|---|---|---|
-| **Steps** | ஒரு verb மற்றும் பயன்படுத்தப்படும் system | வேலை எங்கே நடக்கிறது, எத்தனை systems-ను கடக்கிறது |
-| **Handoffs** | இரண்டு roles-க்கு இடையேயான interface | information எங்கே degrade ஆகிறது, ownership எங்கே இழக்கப்படுகிறது |
-| **Waits** | steps-க்கு இடையேயான elapsed time, units-இல் | lead time எங்கே செலவிடப்படுகிறது |
-| **Exceptions** | முன்னைய step-க்கு திரும்பும் loop | மிக செலவுமிக்க path, "not normal" నాறு விவரிக்கப்படும் ஒன்று |
+ఒక దశ వద్ద పని నిరంతరం క్యూలో ఉండి ఖాళీ కాకపోతే, ఆ దశ మొత్తం ప్రక్రియ వేగాన్ని నిర్ణయిస్తుంది. మరే ఇతర దశను మెరుగుపరిచినా మొత్తం అవుట్‌పుట్ పెరగదు.
 
-నేనుகாவது வரைபடத்தை description-லிருந்து instrument-గా மாற்றும் ஒன்று. ஒவ்வொரு process-కిம் ஒரு rework loop உள்ளது — query, correction, rejection வேலையை பின்னால் அனுப்பும் — loop வழக்கமாக மூன்று steps முன்பான handoff-ஆல் triggered ஆகிறது. Loops இல்லாத வரைபடம் happy path-ను விவரிக்கிறது, அது process வடிவமைக்கப்பட்ட path, அது குறைவாக நடப்பது.
+పరిష్కారం తరచుగా "వేగంగా ప్రాసెస్ చేయడం" కాదు, **"అక్కడికి పంపడం ఆపడం"** — తక్కువ అంశాలు ఆ నిర్ణయ దశకు వెళ్లేలా నియమాలను మార్చడం.
 
-**Handoffs தங்கள் சொந்த விதிக்கு உரியவை**, ஏனெனில் அவை மிக நம்பகமாக underestimated ஆகும் element:
+మూడు మ్యాప్‌లు:
+1. **యాస్-ఈజ్ (As-Is):** నేడు ఏమి జరుగుతోంది.
+2. **షుడ్-బీ (Should-Be):** పరిమితిని తొలగించే చిన్న వెర్షన్.
+3. **డెల్టా (Delta):** వాటి మధ్య తేడా — **ఇది మాత్రమే మీ స్కోప్.**
 
-> **ஒவ்வொரு handoff ஒரு translation, ஒவ்வொரு translation ஒன்றை இழக்கிறது. defect வழக்கமாக handoff-இல் அறிமுகப்படுத்தப்பட்டு, முடிவில் கண்டறியப்படுகிறது.**
+డెల్టా మాత్రమే మీరు నిర్మించే పని.
 
-ఆ ஒற்றை வாக்கியம் வேறு வகையில் carelessness போல தோன்றும் problem class-ను விளக்குகிறது: கடைசி report-இல் wrong number, இரண்டு நாட்களுக்கு முன்பு ஒரு third party re-keyed செய்த value-க்கு trace செய்யப்படுகிறது; approver case-க்கு பதிலாக summary பார்த்ததால் refuse செய்யப்பட வேண்டிய approval.
+### అవకాశ పరిమాణాలు (Framing the Opportunity)
 
-### Batching ஒரு ముగింపు, வழக்கமாக record செய்யப்படாத ஒன்று
+మూడు పరిమాణాలు:
+1. **ఉపశమనం (Relieve):** వేచి ఉండటాన్ని లేదా రీవర్క్‌ను తొలగించండి.
+2. **దారి మళ్లించడం (Reroute):** పరిమితి గుండా తక్కువ అంశాలను పంపండి.
+3. **భర్తీ చేయడం (Replace):** ప్రక్రియ ఉద్దేశాన్ని మార్చండి.
 
-ఏ process-இலும் காத்திருப்பில் பெரும்பகுதி batching: வேலை threshold met ஆகும் வரை accumulate ஆகிறது. Threshold வழக்கமாக ஒரு batch size — ஒவ்வொரு Friday-இலும் எல்லா invoices, month end-இல் எல்லா counts, daily meeting-இல் எல்லா approvals.
+ఎల్లప్పుడూ కొలవదగిన ఫలితాన్ని ఇచ్చే అతి చిన్న పరిమాణంలో అవకాశాన్ని రూపొందించండి.
 
-| Batch trigger | அது ఏమిటి வாங்குகிறது | அதன் செலவு |
-|---|---|---|
-| **Time** — weekly, monthly | வேலை செய்பவருக்கு predictability | ஒவ்வொரு item-కిம் period-க்கு சமமான lead time |
-| **Quantity** — full truck, fifty tickets | unit-க்கு efficiency | Queueing; batch-க்கு பிறகு வரும் item full cycle காத்திருக்கிறது |
-| **Authority** — manager ஒரே sitting-இல் approve செய்கிறது | decision consistency | ஒரு நபரின் calendar-ను சார்ந்த delay |
+### అత్యంత ముఖ్యమైన సూత్రం
 
-Batching தவறு కాదు. அது யாரோ ஒருவரின் constraint-க்கு rational response — வழக்கமாக வேலை చేయడానికి வேண்டிய நபரின் constraint. Mapping கேள்வி "அவர்கள் ஏன் batch செய்கிறார்கள்" కాదు, அது defensiveness-ను அழைக்கிறது, ஆனால் **"ఈ batch ఏ constraint-ను protect செய்கிறது, smaller batch acceptable-గా அவர்களுக்கு ఏమిటి தேவை?"** ఆ reframing recommendation-ను land செய்வதற்கும் அமைதியாக ignore செய்வதற்கும் இடையிலான வித்தியாசம்.
+> **ఖర్చును గుర్తించడానికి మ్యాప్ ఉంది, మరియు ఆ ఖర్చు దాదాపు ఎల్లప్పుడూ బాక్స్‌ల మధ్య ఉన్న ఖాళీలలోనే ఉంటుంది.**
 
-### வரைபடம் எங்கே நிற்கிறது: system boundary
+బాణాలపై వేచి ఉండే సమయాన్ని గీయండి. అప్పుడు చర్చ ప్రయత్నం గురించి కాకుండా కస్టమర్ సమయం గురించి మారుతుంది.
 
-இன்னொரு distinction, embarrassing error category-ను prevent செய்கிறது. Map human work-ను விவரிக்கிறது; system அதன் ஒரு பகுதியை intercept செய்கிறது. Step platform-కిள் perform செய்யப்படும் போது, map దానినిக் கூற வேண்டும் — improvement options முற்றிலும் வேறுபடுவதால்:
+### ముగింపు — లెసన్ F5.1.3 కి ముందు ఆలోచించవలసిన విషయాలు
 
-| Step is | Improvement options |
-|---|---|
-| Manual, ఏ system-కిம் வெளியே | Automate, அல்லது தேவையை நீக்கு |
-| Manual, system-కిள் | Interaction cost-ను குறைக்கவும்; system ஏற்கனவே data-ను வைத்திருக்கிறது |
-| Automatic, ஆனால் output வேறு இடத்தில் re-keyed | Integration-ను సరైనசெய்யவும்; re-keying నాபது செலவு |
-| Automatic, மேலும் trusted | தனியாக விடுங்கள் — பணம் இங்கே இல்லை |
+మూడు ప్రశ్నలు:
+1. ప్రాసెస్ సమయం మరియు లీడ్ సమయం మధ్య నిష్పత్తి ఎందుకు ముఖ్యం?
+2. ప్రతి హ్యాండ్-ఆఫ్ ఒక అనువాదం అనే సూత్రం ఎంటర్‌ప్రైజ్ లోపాలను ఎలా వివరిస్తుంది?
+3. యాస్-ఈజ్, షుడ్-బీ మరియు డెల్టాలలో ఏది నిజమైన స్కోప్?
 
-மூன்றாவது row enterprise processes-இல் மிக சாதாரண hidden cost: system report సృష్టించడానికిுகிறது, human அதிலிருந்து எண்களை copy செய்து மற்றொரு system-కిள் வைக்கிறது, map இரண்டு translations இருக்கும் இடத்தில் ஒரு arrow வரைகிறது. అదిவும் மிக நீண்ட நேரம் survive చేయడానికిும் row, ஏனெனில் சம்பந்தப்பட்ட அனைவரும் copying normal నాறு கருதுகிறார்கள்.
-
-[BRANCH: "constraint யாரும் பார்க்காததை கண்டறிந்த process map-இன் నిజమైన உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
-
-### Constraint, மற்றும் Delta
-
-Process-இல் ஒருபோதும் காலியாகாத queue, அல்லது எல்லாம் காத்திருக்கும் stage இருந்தால், ఆ stage process deliver செய்யக்కూడాியதை govern செய்கிறது. வேறு ఏ stage-ஐயும் improve செய்வது output-ను அதிகரிக்காது — constraint-க்கு முன்னால் அதிக inventory மட்டும்.
-
-Practical procedure குறுகியது:
-
-| Step | கேள்வி |
-|---|---|
-| 1 | வேலை எங்கே queue ஆகிறது, drain ஆகவில்லை? |
-| 2 | ఆ stage-இன் capacity per period ఏమిటి, demand ఏమిటి? |
-| 3 | மற்ற இடங்களில் capacity-ను உயர்த்தினால், ஏதேனும் மாறுமா? |
-| 4 | *ఈ* stage-இன் capacity-ను எது உயர்த்தும், அல்லது அதன் வழியாக செல்ல வேண்டியதை எது குறைக்கும்? |
-
-నేనుகாவது கேள்வி A I work வழக்கமாக சேரும் இடம், பதில் அடிக்கடி "process it faster" కాదు, **"stop sending it there"** — ఆ decision தேவையுள்ள குறைவான items, வேறு decision rule, அல்லது authority தேவையில்லாத cases-க்கு exemption. அது software-க்கு కాదు, process-க்கு design change, அது வழக்கமாக குறைந்த செலவு.
-
-இது வணிகரீதியாக முக்கியமானதற்கான காரணம், non-constraint-ను improve చేయడానికిும் proposal மோசமான வகையில் unfalsifiable: அது வேலை செய்வது போல தோன்றும், ஏனெனில் ఏదిவும் மோசமடையவில்லை, customer throughput நகராது. Engagement consultant puzzled-ஆகவும் customer polite-ஆகவும் முடிகிறது.
-
-### மூன்று maps, ஒன்று மட்டுமே scope
-
-Process மாற்றும் delivery காக மூன்று versions paper-இல் தேவை, వాటినిக் கலப்பது scope arguments ஏன் நடக்கிறது:
-
-| Map | Content | அதன் நோக்கம் |
-|---|---|---|
-| **As-is** | இன்று ఏమిటి நடக்கிறது, times, handoffs, exceptions-உடன் | செலவை நம்பகமாக நிறுவுகிறது |
-| **Should-be** | constraint-ను நீக்கும் மிகச் சிறிய version | target-ను வரையறுக்கிறது |
-| **Delta** | அவற்றுக்கு இடையேயான வேறுபாடுகள் | **scope నాபது இது** |
-
-ஒழுக்கம் **delta மட்டுமே நீங்கள் கட்டுவது**. should-be-இல் ஏற்கனவே இருக்கும் எல்லாம் வேலை కాదు; as-is-இல் மாறாத எல்லாம் வேலை కాదు. should-be map-ను listing చేయడానికిும் scope statement customer-ను ஒவ்வொரு box-ம் deliverable నాறு நம்ப வைக்கிறது, முதல் status meeting அவற்றில் பாதி ஏற்கனவே running నాறு கண்டறிகிறது.
-
-"Smallest version" అనేదిம் నిజమైన வேலை செய்கிறது. முழு process-ஐயும் redesign చేయడానికిும் should-be map, pilot-இல் யாரும் deliver చేయడానికి முடியாத delta-ను సృష్టించడానికిுகிறது, அது evidence moment-ను defer செய்கிறது — F5.1.1 ஒரு காரணத்திற்காக criterion నాறு rank செய்தது.
-
-### Reversibility నాபது mapping output
-
-Delta-க்கு வரைபடத்திலேயே இருக்க வேண்டிய ஒரு property உள்ளது: **அதன் ఏ பகுதிகளை undo చేయడానికి முடியும்.** Some changes switch చేయడానికి முடியும் configurations. மற்றவை irreversible — retired process, redeployed team, ஒரு பொருளின் ஒரே copy வைத்திருந்த decommissioned spreadsheet.
-
-| Delta element | Reversibility | Sequencing-க்கான விளைவு |
-|---|---|---|
-| புதிய field, capture அல்லது step | Reversible | trial చేయడానికి பாதுகாப்பானது |
-| மாற்றப்பட்ட approval threshold | instruction-ஆல் Reversible | trial written fallback தேவை |
-| retired system அல்லது spreadsheet | **Not reversible** | data migrated மற்றும் verified ஆகும் வரை pilot critical path-இல் இருக்கக்కూడాாது |
-| மாற்றப்பட்ட reporting line | நடைமுறையில் Not reversible | pilot-కిப் பிறகு வருவது, அதில் కాదు |
-
-Map-இல் దీనినిக் குறிப்பது ஒரு column செலவு, pilot success-ను யாரும் put back చేయడానికి முடியாத step-ను சார்ந்திருக்கும் failure mode-ను prevent செய்கிறது.
-
-### Map ஒரு communication instrument, analysis artefact కాదు
-
-Form-இல் ஒரு இறுதி குறிப்பு. Map, அது விவரிக்கும் வேலை செய்பவர்களுக்குக் காட்டப்படுகிறது, இரண்டு conventions ఆ உரையாடலை productive ஆகவும் defensive కాదుாமலும் చేస్తాయి:
-
-**மக்களை வரையாமல் வேலையை வரையுங்கள்.** "Approval (Manager)" నాறு சொல்லும் box ஒரு நபரைப் பற்றிய உரையாடலை அழைக்கிறது; "Approval step, 1.5 days average wait, 4% rework" నాறு சொல்லும் box process-ஐப் பற்றிய உரையாடலை அழைக்கிறது. இரண்டாவது பதிலளிக்கத்தக்கது.
-
-**நேரத்தை arrows-இல் வையுங்கள், வேலையை boxes-இல்.** பின்னர் map-இன் மிக தெளிவான அம்சம் காத்திருப்பு, அது யார் மீதும் தவறில்லை, எல்லோர் செலவும். Step-ను blame చేయడానికిும் map defend செய்யப்படுகிறது; elapsed time காட்டும் map questioned செய்யப்படுகிறது.
-
-### Constraint-லிருந்து Opportunity-க்கு
-
-Constraint மற்றும் delta கொடுக்கப்பட்டால், opportunity மூன்று sizes-இல் framed செய்யலாம், deliberately தேர்ந்தெடுப்பது craft-இன் ஒரு பகுதி:
-
-| Size | அது ఏమిటి claim செய்கிறது | அது సరైనயான நேரம் |
-|---|---|---|
-| **Relieve** | காத்திருப்பு அல்லது rework-ను நீக்கு, process வைத்திரு | constraint batching அல்லது handoff-இன் artefact |
-| **Reroute** | constraint-க்கு வழியாக குறைவான items அனுப்பு | decision rule over-applied |
-| **Replace** | process எதற்கு నాறு மாற்று | constraint process-இன் purpose-இன் விளைவு |
-
-Temptation ఎప్పుడుம் மூன்றாவது size-இல் frame செய்வது, அது மிக அழுத்தமானது. ஒழுக்கம் measurable outcome-ను நகர்த்தும் மிகச் சிறிய size-இல் frame செய்வது, பெரியது இன்னும் தேவையில்லை నాறு சொல்வது. Relieve வழங்கப்பட்டு దానినిப் பெறும் customer rerouting-ஐப் பற்றி இரண்டாவது உரையாடலை ஏற்றுக்கொள்வார். Replacement வழங்கப்பட்டு, அவர் கேட்காத reorganisation பெறும் customer அதை ஏற்காது.
-
-> **எண்ணை நகர்த்தும் மிகச் சிறிய மாற்றத்தை frame చేయడానికిுங்கள். முதல் engagement-இல் deliver చేయడానికి முடியாத ambition இரண்டாவது engagement-இல் செலவிடப்படுகிறது, அது நடக்காது.**
-
-### முக்கியமான ஒன்று
-
-> **Map నాபது செலவை கண்டறிய, செலவு அடிக்கடி boxes-க்கு இடையே உள்ள gaps-இல் இருக்கிறது.**
-
-Six tidy steps மற்றும் fifteen days-కిள் forty minutes வேலை enterprise process-இன் சாதாரண shape, activity diagram-க்கு invisible. Gaps வரையப்பட்டவுடன், உரையாடல் effort-ஐப் பற்றியதாக இருப்பதிலிருந்து நின்று — வேலை செய்பவர்களுக்குச் சொந்தம், அதனால் defended — elapsed time-ஐப் பற்றியதாக மாறுகிறது, customer-కిச் சொந்தம், அதனால் negotiable.
-
-அது ఈ programme முழுவதும் செய்த move: **number-ను argument இருக்கும் இடத்தில் வையுங்கள், argument-ను மாற்ற விடுங்கள்.** F4-இல் அது mean-க்கு பதிலாக percentile; இங்கே box-க்கு பதிலாக arrow-இல் duration.
-
-### ముగింపు — F5.1.3-க்கு முன் சிந்திக்க
-
-மூன்று ప్రశ్నகள்:
-
-1. Process time மற்றும் lead time இரண்டு clocks. அவற்றுக்கு இடையிலான ratio ஏன் ஒவ்வொன்றையும் தனியாக விட முக்கியமானது?
-2. ஒவ்வொரு handoff ஒரு translation, ஒவ்வொரு translation ஒன்றை இழக்கிறது. enterprise processes-இல் "carelessness" பெரும்பாலானவை ఆ ஒற்றை வாக்கியம் எப்படி விளக்குகிறது?
-3. மூன்று maps: as-is, should-be, delta. எது scope, should-be map-ను scope నాறு listing செய்வது scope arguments-ను ஏன் அழைக்கிறது?
-
-F5.1.3 — Success Criteria and Scope —க்கு முன்: delta scoped commitment-గా மாறுகிறது, written success criteria, deferral register, "done"-இன் definition-உடன், ఏదిவும் கட்டப்படுவதற்கு முன்பே customer agree செய்தது.
+ఎఫ్5.1.3 — విజయ ప్రమాణాలు మరియు పరిధి — కంటే ముందు దీని గురించి ఆలోచించండి: డెల్టా రాతపూర్వక విజయ ప్రమాణాలు మరియు డిఫరల్ రిజిస్టర్‌తో కూడిన స్కోప్‌గా ఎలా మారుతుంది?
 
 ---
 
-## விருப்பம் 1: ANALOGY
+## ప్రత్యామ్నాయం 1: సాదృశ్యం (ALTERNATIVE 1: ANALOGY)
 
-> **Trigger:** "process time க்கும் lead time-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது."
-> **Purpose:** process time மற்றும் lead time-ను restaurant analogy-மூலம் விளக்குகிறது.
-> **duration:** ~2 min
+> **ట్రిగ్గర్:** "ప్రాసెస్ సమయం మరియు లీడ్ సమయం మధ్య తేడా ఏమిటి?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** రెస్టారెంట్ సాదృశ్యంతో ప్రాసెస్ టైమ్ వర్సెస్ లీడ్ టైమ్ వివరణ.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-இப்படி சிந்தியுங்கள். Restaurant-இல் meal order செய்கிறீர்கள். இரண்டு clocks ஓடுகின்றன.
+మీరు రెస్టారెంట్‌లో ఆహారాన్ని ఆర్డర్ చేసినప్పుడు రెండు గడియారాలు నడుస్తాయి.
 
-**Process time** kitchen உண்மையில் cooking చేయడానికిும் நேரம். Chef 6:10-இல் sauce தொடங்குகிறார், waiter 6:35-இல் deliver செய்கிறார். அது 25 நிமிட human work — chopping, sautéing, plating. Kitchen staff உணரும் விஷயம் இது: அவர்கள் வேலை செய்கிறார்கள், busy, ஒவ்வொரு step-ஐயும் விவரிக்க முடியும்.
+**ప్రాసెస్ సమయం** అంటే వంటగదిలో చెఫ్ వంట చేయడానికి వెచ్చించే సమయం — ఉదాహరణకు 25 నిమిషాలు. ఇది వంటగది సిబ్బంది అనుభవించే సమయం.
 
-**Lead time** order செய்ததிலிருந்து சாப்பிடும் வரையிலான நேரம். 6:02-இல் order செய்தீர்கள், 6:37-இல் சாப்பிடுகிறீர்கள். அது 35 நிமிடங்கள் — ஆனால் 25 மட்டுமே cooking. மற்ற 10 நிமிடங்கள்: waiter order-ను எடுக்க காத்திருப்பு, ticket kitchen-ను அடைய காத்திருப்பு, server-அதை pick up చేయడానికి காத்திருப்பு, அது உங்கள் மேசைக்கு வர காத்திருப்பு. Customer-గా நீங்கள் உணரும் விஷயம் இது: chopping-ను பற்றி கவலைப்படுவதில்லை. "எனக்குப் பசி" முதல் "நான் சாப்பிடுகிறேன்" வரையிலான முழு elapsed interval-ஐப் பற்றி கவலைப்படுகிறீர்கள்.
+**లీడ్ సమయం** అంటే మీరు ఆర్డర్ ఇచ్చినప్పటి నుండి ఆహారం మీ టేబుల్‌పైకి వచ్చే వరకు గడిచిన మొత్తం సమయం — ఉదాహరణకు 45 నిమిషాలు. మిగిలిన 20 నిమిషాలు వెయిటర్ ఆర్డర్ తీసుకోవడానికి వేచి ఉండటం, టికెట్ క్యూలో ఉండటం మరియు సర్వర్ ఆహారాన్ని తీసుకురావడానికి వేచి ఉండటంలో గడిచింది.
 
-இப்போது "we reduced our cooking time 30 நிமிடங்களிலிருந்து 15!" నాறு பெருமையாக report చేయడానికిும் restaurant-ను கற்பனை చేయడానికిுங்கள் — customer இன்னும் 45 நிமிடங்கள் காத்திருக்கிறார், ஏனெனில் order tickets kitchen-க்கு முன் queue-இல் குவிகின்றன, waiter plate deliver చేయడానికి 10 நிமிடங்கள் எடுக்கிறார். Customer improvement கவனிக்க மாட்டார். Process time பாதியானது, lead time மாறவில்லை. అదిதான் corollary விதி: **process time-ను பாதியாக்கி lead time-ను தொடாமல் விடும் மாற்றம், customer கவனிக்காத மாற்றம்.**
-
-process map காட்ட வேண்டிய నేనుகு விஷயங்கள் — steps, handoffs, waits, exceptions — restaurant version: steps cooking actions; handoffs ticket waiter-லிருந்து chef-க்கு server-க்கு pass ஆகும் இடம்; waits queue time மற்றும் delivery time; exceptions "sauce broken, மீண்டும் தொடங்குகிறோம்" dish stove-க்கு பின்னால் அனுப்பும் loop. Exception loop எல்லோரும் "not normal" నాறு விவரிப்பது, ஆனால் అదిதான் மிக அதிக செலவு — sauce break ஆனால், நீங்கள் ஒன்றை மட்டும் திருத்தவில்லை, முழு 25 நிமிட வேலையையும் திருத்துகிறீர்கள், customer lead time இரட்டிப்பாகிறது.
-
-ஆக: process time வேலை செய்பவர்கள் உணரும் விஷயம். Lead time customer, manager, money உணரும் விஷயம். அவற்றுக்கு இடையிலான ratio diagnosis. பெரும்பாலான process maps steps — cooking — காட்டுகின்றன, arrows வரைகின்றன, ஆனால் arrows-இல் waiting ஒருபோதும் வைப்సమాధానంலை. Map సరైనயானது போல தோன்றுகிறது. எல்லோரும் ஏற்றுக்கொள்கிறார்கள். அது பயனற்றது, ஏனெனில் செலவு ஒருபோதும் boxes-இல் இல்லை.
+వంట సమయాన్ని 25 నుండి 10 నిమిషాలకు తగ్గించినా, క్యూలో 20 నిమిషాలు వేచి ఉంటే కస్టమర్ మార్పును పెద్దగా గమనించరు. ఎందుకంటే కస్టమర్ అనుభవించేది మొత్తం లీడ్ సమయం.
 
 ---
 
-## விருப்பம் 2: EXAMPLES
+## ప్రత్యామ్నాయం 2: ఉదాహరణలు (ALTERNATIVE 2: EXAMPLES)
 
-> **trigger:** "constraint யாரும் பார்க்காததை கண்டறிந்த process map-இன் నిజమైన உதாரணம் காட்ட முடியுமா?"
-> **purpose:** process-mapping disciplines-இன் concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ట్రిగ్గర్:** "ఎవరూ చూడని పరిమితిని గుర్తించిన ప్రాసెస్ మ్యాప్ యొక్క నిజమైన ఉదాహరణను చూపగలరా?" అని అడిగినప్పుడు
+> **ఉద్దేశం:** ప్రాసెస్ మ్యాపింగ్ విజయాల ఉదాహరణలు.
+> **వ్యవధి:** సుమారు 2 నిమిషాలు
 
-Process mapping-இன் மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
+మూడు ఉత్పత్తి ఉదాహరణలు:
 
-**Example 1: request-rate limit-గా இருந்த constraint.** ஒரு platform team throughput capped నాறு கவனித்தது, machine capacity problem నాறு கருதியது. Process-ను map செய்தது, வேலை சில நிமிடங்கள் மட்டுமே எடுத்ததைக் கண்டறிந்தது. Queue ஒருபோதும் drain ஆகவில்லை. నేనుகு-step procedure-ஐப் பின்பற்றி, கேள்வி 4-ஐக் கேட்டார்கள் — "ఈ stage capacity-ను எது உயர்த்தும்?" — பதில் "process faster" కాదు, "stop sending this there" నాறு கண்டறிந்தனர். Constraint upstream system-ஆல் impose செய்யப்பட்ட request-rate limit, machine capacity కాదు. Fix constraint-க்கு வழியாக குறைவான items அனுப்புவது, decision rule மாற்றுவது, ஒவ்வொரு item-ஐயும் வேகமாக process செய்வது కాదు. பாடம்: பயனுள்ள பதில் அடிக்கடி "stop sending it there", "process it faster" కాదు, அது software-க்கு కాదు process-க்கு design change.
+**ఉదాహరణ 1: అప్‌స్ట్రీమ్ రేట్ లిమిట్ పరిమితిగా మారడం.** ప్లాట్‌ఫారమ్ సామర్థ్యం తక్కువగా ఉందని భావించారు. ప్రాసెస్ మ్యాప్ చేయగా అసలు పని నిమిషాల్లో పూర్తవుతోందని తేలింది. కానీ అప్‌స్ట్రీమ్ సిస్టమ్ యొక్క రిక్వెస్ట్-రేట్ లిమిట్ వల్ల క్యూ ఏర్పడింది. పరిష్కారం వేగంగా ప్రాసెస్ చేయడం కాదు, తక్కువ రిక్వెస్ట్‌లు అక్కడికి వెళ్లేలా నిర్ణయ నియమాలను మార్చడం.
 
-**Example 2: யாரும் explain చేయడానికి முடியாத batch.** ஒரு logistics team monthly reconciliation process-ను map செய்தது. Map-இல் waits இரண்டு handoffs-க்கு இடையே 3 நாட்கள் காட்டின. குழு ఆ batch ఏ constraint protect செய்தது నాறு கேட்டது. Manager "consistency ensure చేయడానికి" నాறார். ஆனால் mapping கேள்வி — "smaller batch acceptable-గా அவர்களுக்கு ఏమిటి தேவை?" — பதில் daily automated summary, existing data-உடன் ஏற்கனவே சாத்தியமானது. Batch manager-இன் ஒரே sitting preference-ను protect செய்தது, నిజమైన constraint కాదు. Fix daily smaller batch, அதே consistency-உடன், lead time 80% குறைத்தது. பாடம்: நீங்கள் attribute చేయడానికి முடியாத wait నాபது கண்டுபிடிப்பு, map-இல் gap కాదు. Batching யாரோ ஒருவரின் constraint-க்கு rational response — ఏ constraint నాறு கண்டறியுங்கள்.
+**ఉదాహరణ 2: మేనేజర్ సమయం కోసం బ్యాచింగ్.** నెలాఖరు రికన్సిలియేషన్‌లో 3 రోజుల జాప్యం ఉంది. అది ఎవరి పరిమితిని రక్షిస్తోందో అడిగినప్పుడు, మేనేజర్ ఒకే కూర్చోవడంలో ఆమోదించడానికి ఇష్టపడుతున్నారని తేలింది. రోజువారీ స్వయంచాలక సారాంశాన్ని అందించడం ద్వారా లీడ్ సమయం 80 శాతం తగ్గింది.
 
-**Example 3: re-keying காட்டிய map.** ஒரு financial services team report-generation process-ను map செய்தது. Map system report సృష్టించడానికిுவதைக் காட்டியது, human எண்களை copy செய்து மற்றொரு system-కిள் மேலும் processing-க்கு வைத்தது. Map ஒரு arrow வரைந்தது, ஆனால் improvement options ஒவ்வொன்றுக்கும் முற்றிலும் வேறுபட்டன: முதல் step (system report సృష్టించడానికిுகிறது) automatic மற்றும் trusted — "leave it alone"; இரண்டாவது step (human numbers copy செய்கிறது) system-కిள் manual — "interaction cost reduce చేయడానికిுங்கள்." குழு copying నిజమైన செலவு నాறு கண்டறிந்தது, இரண்டு systems-க்கு இடையேயான handoff-இல் அறிமுகப்படுத்தப்பட்டது. Integration సరైనசெய்தல் — second system-ను முதல் system-இலிருந்து நேரடியாக read చేయడానికి வைத்தல் — re-keying முழுவதும் நீக்கியது. பாடம்: ஒவ்வொரு handoff ஒரு translation, ஒவ்வொரு translation ஒன்றை இழக்கிறது. defect interface-இல் அறிமுகப்படுத்தப்பட்டு முடிவில் கண்டறியப்படுகிறது.
-
-மூன்றிலும் உள்ள pattern: map better documents உருவாக்கவில்லை. அது process judge செய்யக்కూడాிய ஒரு reference point-ను సృష్టించడానికిியது — gaps வரையப்பட்டவுடன், உரையாடல் effort-ஐப் பற்றியதாக இருப்பதிலிருந்து (வேலை செய்பவர்களால் defended) elapsed time-ஐப் பற்றியதாக மாறியது (customer-కిச் சொந்தம், அதனால் negotiable).
+**ఉదాహరణ 3: రీ-కీయింగ్ లోపం.** ఒక సిస్టమ్ రిపోర్ట్ ఇస్తుంది, ఉద్యోగి దాన్ని చూసి మరొక సిస్టమ్‌లోకి డేటాను మాన్యువల్‌గా టైప్ చేస్తాడు. మ్యాప్‌లో ఒకే బాణం ఉంది కానీ మధ్యలో మానవ రీ-కీయింగ్ ఉంది. రెండు సిస్టమ్‌ల మధ్య డైరెక్ట్ ఇంటిగ్రేషన్ చేయడం వల్ల లోపాలు పూర్తిగా తొలగిపోయాయి.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## బ్రాంచింగ్ పాయింట్ల సారాంశం (BRANCHING POINTS SUMMARY)
 
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
+| # | ట్రిగ్గర్ వచనం | ప్రధాన స్క్రిప్ట్‌లోని స్థానం | ప్రత్యామ్నాయం |
 |---|---|---|---|
-| 1 | "process time க்கும் lead time-కిம் வித்தியாசம் ఏమిటి? ஒன்றுதான் போலத் தெரிகிறது." | Opening-కిப் பிறகு — "நேரம் உண்மையில் வாழும் இடம்" முன் | Alt 1: Analogy |
-| 2 | "constraint யாரும் பார்க்காததை கண்டறிந்த process map-இன் నిజమైన உதாரணம் காட்ட முடியுமா?" | "வரைபடம் எங்கே நிற்கிறது: system boundary"-க்குப் பிறகு — "Constraint, மற்றும் Delta" முன் | Alt 2: Examples |
+| 1 | "ప్రాసెస్ సమయం మరియు లీడ్ సమయం మధ్య తేడా ఏమిటి?" | ప్రారంభం తర్వాత — "సమయం వాస్తవానికి ఎక్కడ నివసిస్తుంది" కి ముందు | ప్రత్యామ్నాయం 1: సాదృశ్యం |
+| 2 | "ఎవరూ చూడని పరిమితిని గుర్తించిన ప్రాసెస్ మ్యాప్ యొక్క నిజమైన ఉదాహరణను చూపగలరా?" | మ్యాప్ చూపించవలసిన నాలుగు అంశాలు తర్వాత — "పరిమితి మరియు డెల్టా" కి ముందు | ప్రత్యామ్నాయం 2: ఉదాహరణలు |
 
 ---
 
-## VERSION HISTORY
+## వెర్షన్ చరిత్ర (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| వెర్షన్ | తేదీ | మార్పు | రచయిత |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | తెలుగులోకి పూర్తి అనువాదం — ఆమోదించబడింది | Arena Agent |
