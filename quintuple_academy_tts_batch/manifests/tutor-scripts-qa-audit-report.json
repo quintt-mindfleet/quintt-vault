@@ -1,9 +1,9 @@
 {
   "summary": {
-    "audit_timestamp": "2026-11-21 21:53:47 UTC",
+    "audit_timestamp": "2026-11-21 22:14:00 UTC",
     "total_files_audited": 372,
-    "total_pass": 357,
-    "total_fail": 15,
+    "total_pass": 363,
+    "total_fail": 9,
     "total_warn": 0,
     "languages": {
       "en": {
@@ -53,13 +53,13 @@
       },
       "te": {
         "total": 62,
-        "pass": 47,
-        "fail": 15,
+        "pass": 53,
+        "fail": 9,
         "warn": 0,
-        "target_chars": 514873,
-        "foreign_chars": 83270,
+        "target_chars": 542211,
+        "foreign_chars": 52135,
         "foreign_breakdown": {
-          "Tamil": 83270
+          "Tamil": 52135
         }
       }
     }
@@ -6379,19 +6379,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 1466,
-      "foreign_chars": 9419,
-      "contamination_pct": 86.5,
-      "foreign_breakdown": {
-        "Tamil": 9419
-      },
-      "latin_chars": 7829,
-      "digits": 178,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 5838,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 770,
+      "digits": 129,
       "code_blocks": 0,
-      "raw_tables": 45,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
@@ -6400,19 +6398,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 1112,
-      "foreign_chars": 6200,
-      "contamination_pct": 84.8,
-      "foreign_breakdown": {
-        "Tamil": 6200
-      },
-      "latin_chars": 8200,
-      "digits": 166,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 5108,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 703,
+      "digits": 115,
       "code_blocks": 0,
-      "raw_tables": 24,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
@@ -6421,19 +6417,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 653,
-      "foreign_chars": 4506,
-      "contamination_pct": 87.3,
-      "foreign_breakdown": {
-        "Tamil": 4506
-      },
-      "latin_chars": 10265,
-      "digits": 160,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 5568,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 656,
+      "digits": 110,
       "code_blocks": 0,
-      "raw_tables": 30,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
@@ -6442,19 +6436,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 645,
-      "foreign_chars": 4176,
-      "contamination_pct": 86.6,
-      "foreign_breakdown": {
-        "Tamil": 4176
-      },
-      "latin_chars": 8631,
-      "digits": 239,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 5302,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 620,
+      "digits": 139,
       "code_blocks": 0,
-      "raw_tables": 34,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
@@ -6463,19 +6455,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 517,
-      "foreign_chars": 3712,
-      "contamination_pct": 87.8,
-      "foreign_breakdown": {
-        "Tamil": 3712
-      },
-      "latin_chars": 8514,
-      "digits": 91,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 4959,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 654,
+      "digits": 84,
       "code_blocks": 0,
-      "raw_tables": 34,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
@@ -6484,19 +6474,17 @@
       "language": "te",
       "expected_script": "Telugu",
       "recommended_voice": "te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)",
-      "status": "FAIL",
-      "severity": "CRITICAL_CORRUPTED",
-      "target_chars": 513,
-      "foreign_chars": 3122,
-      "contamination_pct": 85.9,
-      "foreign_breakdown": {
-        "Tamil": 3122
-      },
-      "latin_chars": 9549,
-      "digits": 105,
+      "status": "PASS",
+      "severity": "CLEAN",
+      "target_chars": 5469,
+      "foreign_chars": 0,
+      "contamination_pct": 0.0,
+      "foreign_breakdown": {},
+      "latin_chars": 602,
+      "digits": 83,
       "code_blocks": 0,
-      "raw_tables": 23,
-      "raw_acronyms_count": 3,
+      "raw_tables": 4,
+      "raw_acronyms_count": 4,
       "has_main_script": false
     },
     {
