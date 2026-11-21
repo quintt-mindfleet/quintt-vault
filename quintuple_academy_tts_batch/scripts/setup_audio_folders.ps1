@@ -20,6 +20,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s01\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s01\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s01\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s01\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s01\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s01\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s02\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s02\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s02\hi" | Out-Null
@@ -30,6 +32,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s02\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s02\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s02\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s02\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s02\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s02\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s03\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s03\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s03\hi" | Out-Null
@@ -40,6 +44,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s03\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s03\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s03\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s03\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s03\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s03\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s04\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s04\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s04\hi" | Out-Null
@@ -50,6 +56,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s04\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s04\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s04\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s04\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s04\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s04\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s05\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s05\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s05\hi" | Out-Null
@@ -60,6 +68,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s05\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s05\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s05\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s05\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s05\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s05\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s06\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s06\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s06\hi" | Out-Null
@@ -70,6 +80,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s06\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s06\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s06\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s06\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s06\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s06\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s07\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s07\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s07\hi" | Out-Null
@@ -80,6 +92,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s07\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s07\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s07\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s07\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s07\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s07\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s08\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s08\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s08\hi" | Out-Null
@@ -90,6 +104,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s08\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s08\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s08\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s08\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s08\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s08\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s09\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s09\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s09\hi" | Out-Null
@@ -100,6 +116,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s09\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s09\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s09\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s09\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s09\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s09\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s10\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s10\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s10\hi" | Out-Null
@@ -110,6 +128,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s10\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s10\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s10\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s10\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t1\s10\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t1\s10\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s01\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s01\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s01\hi" | Out-Null
@@ -120,6 +140,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s01\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s01\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s01\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s01\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s01\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s01\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s02\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s02\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s02\hi" | Out-Null
@@ -130,6 +152,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s02\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s02\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s02\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s02\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s02\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s02\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s03\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s03\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s03\hi" | Out-Null
@@ -140,6 +164,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s03\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s03\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s03\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s03\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s03\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s03\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s04\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s04\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s04\hi" | Out-Null
@@ -150,6 +176,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s04\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s04\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s04\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s04\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s04\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s04\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s05\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s05\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s05\hi" | Out-Null
@@ -160,6 +188,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s05\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s05\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s05\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s05\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s05\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s05\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s06\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s06\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s06\hi" | Out-Null
@@ -170,6 +200,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s06\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s06\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s06\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s06\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s06\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s06\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s07\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s07\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s07\hi" | Out-Null
@@ -180,6 +212,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s07\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s07\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s07\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s07\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s07\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s07\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s08\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s08\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s08\hi" | Out-Null
@@ -190,6 +224,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s08\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s08\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s08\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s08\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s08\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s08\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s09\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s09\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s09\hi" | Out-Null
@@ -200,6 +236,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s09\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s09\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s09\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s09\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s09\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s09\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s10\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s10\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s10\hi" | Out-Null
@@ -210,6 +248,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s10\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s10\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s10\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s10\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s10\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s10\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s11\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s11\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s11\hi" | Out-Null
@@ -220,6 +260,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s11\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s11\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s11\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s11\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s11\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s11\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s12\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s12\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s12\hi" | Out-Null
@@ -230,6 +272,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s12\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s12\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s12\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s12\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s12\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s12\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s13\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s13\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s13\hi" | Out-Null
@@ -240,6 +284,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s13\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s13\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s13\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s13\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s13\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s13\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s14\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s14\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s14\hi" | Out-Null
@@ -250,6 +296,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s14\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s14\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s14\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s14\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s14\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s14\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s15\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s15\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s15\hi" | Out-Null
@@ -260,6 +308,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s15\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s15\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s15\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s15\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\ag\t2\s15\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\ag\t2\s15\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\common\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\common\hi" | Out-Null
@@ -280,6 +330,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-1\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-1\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-1\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-2\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-2\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-2\hi" | Out-Null
@@ -290,6 +342,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-2\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-2\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-2\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-2\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-2\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-2\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-3\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-3\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-3\hi" | Out-Null
@@ -300,6 +354,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-3\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-3\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-3\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-3\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-3\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-1-3\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-1\hi" | Out-Null
@@ -310,6 +366,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-1\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-1\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-1\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-1\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-1\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-1\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-2\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-2\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-2\hi" | Out-Null
@@ -320,6 +378,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-2\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-2\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-2\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-2\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-2\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-2\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-3\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-3\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-3\hi" | Out-Null
@@ -330,6 +390,8 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-3\ml" | Out-Nu
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-3\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-3\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-3\ta" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-2-3\te" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f1\u1-2-3\te" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f2\u2-1-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\fde\f2\u2-1-1\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f2\u2-1-2\en" | Out-Null
