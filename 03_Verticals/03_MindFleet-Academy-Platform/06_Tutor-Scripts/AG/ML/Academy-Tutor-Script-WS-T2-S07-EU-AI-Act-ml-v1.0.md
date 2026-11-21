@@ -10,7 +10,7 @@ tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 7)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md
-estimated_audio_duration: 11 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
+estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
 recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
@@ -19,233 +19,173 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 
 # Tutor Script — WS-T2-S07: E U A I Act (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 7 கான உரையாடல் வடிவ ஸ்கிரிப் — E U A I Act-ன் risk-based classification system, banned practices, transparency obligations, aur Quintuple framework-ல் அதன் operational alignment-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 7 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — E U A I ആക്ടിന്റെ റിസ്ക് തട്ടുകൾ, നിയമപരമായ ബാധ്യതകൾ, ആഗോള പ്രത്യാഘാതങ്ങൾ, ക്വിന്റപ്പിൾ ചട്ടക്കൂടുമായുള്ള സമന്വയം.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary pedagogical narrative. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### തുടക്കം — The Regulation That Defines A I Risk Categories
+### തുടക്കം — ലോകത്തെ മാറ്റിമറിച്ച ആദ്യ സമഗ്ര A I നിയമം
 
-Last session aapne N I S T A I RMF learn kiya. Aaj aap woh regulation dekhenge jo woh framework implement karne ke under use hota hai — the E U A I Act. Yeh global A I governance ka sabse significant legal instrument hai. 8 February 2025 se lagataar apply hota raha hai, aur 2 August 2026 tak pura apply ho jayega.
+2024 ജൂലൈ 12-ന് യൂറോപ്യൻ യൂണിയൻ്റെ ഔദ്യോഗിക ഗസറ്റിൽ പ്രസിദ്ധീകരിച്ച E U A I Act, കൃത്രിമ ബുദ്ധിക്കായുള്ള ലോകത്തിലെ ആദ്യത്തെ സമഗ്ര നിയമ ചട്ടക്കൂടാണ്. ഇത് വെറുമൊരു നിയമം ഉണ്ടാക്കുക മാത്രമല്ല ചെയ്തത് — മറിച്ച് ആഗോളതലത്തിൽ ഓരോ സ്ഥാപനവും A I റിസ്കുകളെ എങ്ങനെ കാണുന്നു എന്നതിനെത്തന്നെ മാറ്റിമറിച്ചു.
 
-E U A I Act A I systems ko risk-based tiers mein classify karti hai. Tiers actions determine karte hain. Tiers rules determine karte hain. Tiers accountability determine karte hain.
+E U A I ആക്ടിന് മുൻപ്, A I ഗവേണൻസ് സ്വമേധയാ നടപ്പിലാക്കുന്ന ഒന്നായിരുന്നു. N I S T A I R M F പോലുള്ള ചട്ടക്കൂടുകൾ സ്ഥാപനങ്ങൾ പിന്തുടർന്നത് നല്ലൊരു സമ്പ്രദായം എന്ന നിലയിലാണ്. എന്നാൽ E U A I ആക്ടിനു ശേഷം, യൂറോപ്യൻ യൂണിയനിൽ പ്രവർത്തിക്കുന്ന അല്ലെങ്കിൽ അവിടേക്ക് A I സിസ്റ്റങ്ങൾ വിൽക്കുന്ന ഏതൊരു സ്ഥാപനത്തിനും ഗവേണൻസ് എന്നത് നിയമപരമായ ബാധ്യതയായി മാറി.
 
-Quintuple framework E U A I Act ka align karta hai risk-based approach — Governance Cycle euphemism nahi hai. Yeh tiers ko operational actions mein translаtе karti hai.
+ഈ നിയമത്തിൻ്റെ ആഘാതം ആഗോളവ്യാപകമാണ്. ഒരു ഇന്ത്യൻ N B F C യൂറോപ്പിൽ നേരിട്ട് ശാഖകൾ തുറന്നിട്ടില്ലായിരിക്കാം. പക്ഷെ ആ N B F C ഉപയോഗിക്കുന്ന A I സിസ്റ്റം ഒരു യൂറോപ്യൻ കമ്പനി നിർമ്മിച്ചതാണെങ്കിലോ, അല്ലെങ്കിൽ അവരുടെ സേവനങ്ങൾ യൂറോപ്യൻ പൗരന്മാരെ ബാധിക്കുന്നതാണെങ്കിലോ — E U A I ആക്ട് ബാധകമാണ്. നിയമത്തിൻ്റെ എക്‌സ്‌ട്രാ-ടെറിട്ടോറിയൽ അധികാരം കാരണം ഒരു ആഗോള സ്ഥാപനത്തിനും ഇതിൽ നിന്ന് ഒഴിഞ്ഞുമാറാനാവില്ല.
 
-### The Risk-Based Classification System
+### മൂന്ന് തട്ടുകളിലുള്ള റിസ്ക് വർഗ്ഗീകരണം
 
-E U A I Act chaar risk categories mein A I systems classify karti hai. Har category represent karti hai ek governance intensity level.
+E U A I ആക്ട് A I സിസ്റ്റങ്ങളെ നാല് റിസ്ക് വിഭാഗങ്ങളായി തരംതിരിക്കുന്നു, അതിൽ മൂന്ന് വിഭാഗങ്ങൾക്ക് പ്രത്യേക ബാധ്യതകളുണ്ട്:
 
-**1. Unacceptable Risk — Banned Practices (Article 5)**
+**അസ്വീകാര്യമായ റിസ്ക് (Unacceptable Risk) — പൂർണ്ണ നിരോധനം**  
+മനുഷ്യരുടെ സുരക്ഷയ്ക്കും അവകാശങ്ങൾക്കും വ്യക്തമായ ഭീഷണി ഉയർത്തുന്ന A I സിസ്റ്റങ്ങൾ പൂർണ്ണമായി നിരോധിച്ചിരിക്കുന്നു. ഇതിൽ ഉൾപ്പെടുന്നവ:
+- സർക്കാരുകൾ നടത്തുന്ന സോഷ്യൽ സ്കോറിംഗ്
+- പൊതുസ്ഥലങ്ങളിലെ തത്സമയ വിദൂര ബയോമെട്രിക് തിരിച്ചറിയൽ
+- വ്യക്തിഗത പ്രൊഫൈലിംഗ് മാത്രം അടിസ്ഥാനമാക്കിയുള്ള പ്രിഡിക്റ്റീവ് പോലീസിംഗ്
+- ആളുകളെ വഞ്ചനാപരമായി സ്വാധീനിക്കുന്ന കൃത്രിമ വിദ്യകൾ
 
-Is category mein A I practices completely banned hain. Risk zerotolerance hai. Har nind wala member ka respect Not a single exemption except in highly constrained cases — yeh category impossible to comply with otherwise — same thing. Yeh practices legally prohibited hain kyunki woh fundamentally incompatible hain fundamental rights aur democratic values se.
+ഇവ നിയന്ത്രിക്കപ്പെടേണ്ടവയല്ല — പൂർണ്ണമായും നിയമവിരുദ്ധമാണ്.
 
-Banned practices include karti hain:
+**ഉയർന്ന റിസ്ക് (High Risk) — കർശന നിയന്ത്രണം**  
+ഹൈ-റിസ്ക് വിഭാഗത്തിൽപ്പെടുന്ന സിസ്റ്റങ്ങൾ വിന്യസിക്കുന്നതിന് മുൻപ് കർശനമായ നിയമങ്ങൾ പാലിക്കണം:
+- റിസ്ക് മാനേജ്മെന്റ് സിസ്റ്റം
+- ഡാറ്റാ ഗവേണൻസ്
+- സുതാര്യത
+- മനുഷ്യ മേൽനോട്ടം (Human Oversight)
+- കൃത്യതയും സൈബർ സുരക്ഷയും
+- കോൺഫോർമിറ്റി അസസ്‌മെന്റ്
+- E U ഡാറ്റാബേസിൽ രജിസ്ട്രേഷൻ
 
-- **Social scoring** — Government or private actors A I use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based, ek universal scoring system ke under. Yeh applies saree citizens ko regardless of context. Yeh leads to discriminatory exclusion.
-- **Untargeted facial image scraping** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-- **Manipulative social scoring** — Deceptive techniques use karte hue, human behaviour ko distort ya manipulate, yeh individual weakness ya vulnerability exploit karte hue — harming physical, mental, or behavioural health.
-- **Predictive policing based solely on profiling** — Statistical inferences, individual location, or characteristics ke solely based, crime commission probability analyse karte hue — PETs (Predictive Policing Using A I) operational use from trained neural networks profiling ko target karte hue.
-- **Emotion recognition in workplaces and educational institutions** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect karte hue — badha kara defective classification.
-- **Biometric categorisation based on sensitive attributes** — Biometric systems human characteristics ke based classify ya categorise karte hue, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-- **Some circumstances-specific biometric identification** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — ki allowed hai, ek exhaustive list ke under.
+തൊഴിൽ നിയമനങ്ങൾ, വായ്പാ സ്കോറിംഗ്, ആരോഗ്യ സംരക്ഷണം, ഇൻഷുറൻസ്, നിയമപാലനം, നിർണായക ഇൻഫ്രാസ്ട്രക്ചർ എന്നിവയിൽ ഉപയോഗിക്കുന്ന A I സിസ്റ്റങ്ങൾ ഹൈ-റിസ്കിൽ വരുന്നു.
 
-**2. High Risk — The Regulated Tier (Annex III + Annex I)**
+**പരിമിതമായ റിസ്ക് (Limited Risk) — സുതാര്യതാ ബാധ്യതകൾ**  
+ചാറ്റ്‌ബോട്ടുകൾ, ഡീപ്‌ഫേക്കുകൾ, ഇമോഷൻ റെക്കഗ്നിഷൻ എന്നിവ ഇതിൽ വരുന്നു. തങ്ങൾ സംസാരിക്കുന്നത് ഒരു A I യോടാണെന്ന് ഉപയോക്താക്കൾക്ക് വ്യക്തമായി അറിയാനുള്ള അവകാശമുണ്ട്.
 
-High-risk A I systems woh hain jo significant adverse impact on health, safety, ya fundamental rights of people produce kar sakte hain. Yeh ban nahi hain, lekin strict obligations hain.
+**കുറഞ്ഞ റിസ്ക് (Minimal Risk) — പ്രത്യേക ബാധ്യതകളില്ല**  
+സ്പാം ഫിൽട്ടറുകൾ, ഗെയിമുകൾ എന്നിവ പോലുള്ള സാധാരണ ആപ്ലിക്കേഷനുകൾ.
 
-E U A I Act Annex III pe specific high-risk use cases ke list rakhti hai:
+### ഹൈ-റിസ്ക് സിസ്റ്റങ്ങൾക്കുള്ള ആറ് പ്രധാന ബാധ്യതകൾ
 
-- **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-- **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein A I.
-- **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
-- **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-- **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
-- **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-- **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
-- **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
+ഹൈ-റിസ്ക് A I സിസ്റ്റങ്ങൾക്ക് ആറ് കാതൽ ബാധ്യതകളാണ് നിയമം നിഷ്കർഷിക്കുന്നത്:
 
-**3. Limited Risk — Transparency Obligations (Article 50)**
+**1. റിസ്ക് മാനേജ്മെന്റ് സിസ്റ്റം** — A I ലൈഫ് സൈക്കിളിലുടനീളം തുടർച്ചയായി പ്രവർത്തിക്കുന്ന ഒരു റിസ്ക് മാനേജ്മെന്റ് സിസ്റ്റം സ്ഥാപിക്കുക. ഇത് N I S T-യുടെ MAP, MEASURE ഘട്ടങ്ങളുമായി യോജിക്കുന്നു.
 
-Limited-risk A I systems woh hain jo transparency obligations ke under aate hain. Yeh ban nahi hain, high-risk obligations bhi nahi apply hote — bas woh utilisation certain ways mein transparent hona chahiye.
+**2. ഡാറ്റാ ഗവേണൻസ്** — ട്രെയിനിംഗ്, ടെസ്റ്റിംഗ് ഡാറ്റാസെറ്റുകൾ ഉയർന്ന നിലവാരമുള്ളതും, പ്രസക്തവും, പക്ഷപാതരഹിതവുമായിരിക്കണം. ഇത് പീരിയോഡിക് ടേബിളിലെ M-2, M-3 റിസ്കുകളെ തടയുന്നു.
 
-Article 50 pe specific transparency obligations rakhti hai:
+**3. സുതാര്യത** — ഉപയോക്താക്കൾക്ക് ഔട്ട്പുട്ടുകൾ ശരിയായി മനസ്സിലാക്കാനും വ്യാഖ്യാനിക്കാനും കഴിയുന്ന വിധത്തിൽ സിസ്റ്റം രൂപകൽപ്പന ചെയ്യുക.
 
-- **Chatbots and conversational A I** — Users ko inform karna chahiye ki woh A I-driven hai, ek machine se baat kar rahe hain, not a real human — clear, prominent, machine-readable way mein, har conversation ke start pe, before user interacts.
-- **Emotion recognition systems** — System jo human emotions detect karti hai, use karte waale people ko inform karna chahiye ki system emotion recognition use karti hai, before woh use hoti hai — har time.
-- **Biometric categorisation systems** — Systems jo biometric data use karti hain — gender, race, ethnicity, religion, sexual orientation — sensitive attributes ke based categorise karne ke liye — wahan transparency requirement hai.
-- **Deepfakes and synthetic content** — Generative A I systems producing deepfake images, videos, audio, ya text, original source, identity, ya authenticity distort ya fabricate karte hue — content ko machine-readable tag karna chahiye, artificially generated ya manipulated hone ke liye.
-- **A I-generated content labelling** — Commercial publications global circulation mein A I-generated texts publication, human review required? Machine-readable format mein mark karna chahiye, except if authorial work highly substantive contribution that doesn't qualify as fully automated.
-- **Human oversight obligations** — Transparency obligations ke under aane waale systems ko robust, secure, generally applicable, machine-readable format use karna chahiye — logs embed karna chahiye, basic logging capabilities.
+**4. മനുഷ്യ മേൽനോട്ടം (Human Oversight)** — സിസ്റ്റത്തിൻ്റെ പ്രവർത്തനം മനസ്സിലാക്കാനും, അതിൻ്റെ ശുപാർശകളെ മറികടക്കാനും (override), അടിയന്തര ഘട്ടത്തിൽ സിസ്റ്റം നിർത്തിവെക്കാനും (kill switch) മനുഷ്യർക്ക് പൂർണ്ണ അധികാരമുണ്ടായിരിക്കണം.
 
-**4. Minimal Risk — No Specific Obligations**
+**5. കൃത്യത, കരുത്ത്, സൈബർ സുരക്ഷ** — ആക്യൂറസിയും സുരക്ഷയും കർശനമായി ഉറപ്പുവരുത്തുക. ഇത് O W A S P സുരക്ഷാ മാനദണ്ഡങ്ങളുമായി പൊരുത്തപ്പെടുന്നു.
 
-Minimal-risk A I systems woh hain jo phobia, spam filter, ya game recommendation jaise hain. E U A I Act ke under yeh banned nahi hain, specific obligations bhi nahi hain, Lekin yeh voluntary codes of conduct follow kar sakte hain — transparency, fairness, accountability — although yeh optional hain.
+**6. കോൺഫോർമിറ്റി അസസ്‌മെന്റ്** — വിപണിയിൽ ഇറക്കുന്നതിന് മുൻപ് സാങ്കേതിക ഡോക്യുമെന്റേഷനും സി ഇ മാർക്കിംഗും E U രജിസ്ട്രേഷനും പൂർത്തിയാക്കുക.
 
-### Transparency Obligations — Additional Context
+[BRANCH: "E U A I ആക്ടിന്റെ മനുഷ്യ മേൽനോട്ട നിബന്ധന T A P പ്രോട്ടോക്കോളുമായി എങ്ങനെ യോജിക്കുന്നു?"]
+→ Alternative 1: Analogy
 
-Article 50 ke under, high-risk A I systems ko specific transparency obligations rakhti hai:
+### ആഗോള പ്രത്യാഘാതവും അതിർത്തി കടന്നുള്ള വ്യാപ്തിയും
 
-- **User-facing documentation** — Users ko system capabilities, limitations, aur intended purpose ke baare mein inform karna chahiye — clear, comprehensive, user-friendly manner mein.
-- **Impact assessment disclosures** — Deployers with high-risk A I systems ko fundamental rights impact assessment (FRIA) pe records rakhna chahiye, woh regular check ke under chalna chahiye, aur Dutch Authority (national supervisory authority) ke saath share karna chahiye.
-- **Human oversight measures** — High-risk systems ko human oversight measures implement karni chahiye, woh clear aur transparent hone chahiye.
-- **Monitoring, logging, and audit** — High-risk systems ko automatic logging capabilities rakhna chahiye, monitoring mechanisms, aur periodic audits.
-- **Accuracy, robustness, and cybersecurity** — High-risk systems ko accurate, robust, aur cybersecurity standards meet karna chahiye.
-- **Risk management** — High-risk systems ko risk management system apply karna chahiye — risk identification, analysis, aur mitigation — har nind waale stage ke under.
+E U A I ആക്ട് ആഗോളതലത്തിൽ ബാധകമാകുന്നത് മൂന്ന് സാഹചര്യങ്ങളിലാണ്:
+1. യൂറോപ്യൻ യൂണിയൻ വിപണിയിൽ A I വിൽക്കുന്നവർ (കമ്പനി എവിടെയാണെങ്കിലും).
+2. യൂറോപ്പിൽ പ്രവർത്തിക്കുന്ന A I ഡെപ്ലോയർമാർ.
+3. യൂറോപ്പിന് പുറത്തുള്ള കമ്പനികൾ, അവരുടെ A I ഔട്ട്പുട്ട് യൂറോപ്യൻ പൗരന്മാരിലേക്ക് എത്തുന്നുവെങ്കിൽ.
 
-### Article 5 — Banned Practices (Detail)
+ഇത് യഥാർത്ഥത്തിൽ ഒരു ആഗോള നിലവാരം സൃഷ്ടിക്കുന്നു. ചെന്നൈയിലെ ഒരു N B F C യൂറോപ്പിലേക്ക് വായ്പാ സേവനങ്ങൾ നൽകുന്നുവെങ്കിൽ അവർക്കും ഈ നിയമം ബാധകമാണ്. കൂടാതെ, ഈ നിയമം അനുസരിക്കാൻ N I S T A I R M F ചട്ടക്കൂട് കൃത്യമായി നടപ്പിലാക്കുകയാണ് ഏറ്റവും എളുപ്പമുള്ള വഴി.
 
-Article 5 pe ban karda 下乡 practices exhaustive hain. Isliye details matter. Woh practices prohibited hain kyunki woh fundamentally incompatible hain fundamental rights se:
+### എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — N B F C ക്രെഡിറ്റ് സ്കോറിംഗ്
 
-1. **Social scoring (Article 5(1)(c))** — Government ya private actors A I use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based — yeh system applies saree citizens ko, regardless of context — yeh leads to discriminatory exclusion.
-2. **Untargeted facial image scraping (Article 5(1)(b))** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-3. **Manipulative techniques (Article 5(1)(a))** — Deceptive techniques use kartе huе, human behaviour ko distort ya manipulate — individual weakness ya vulnerability exploit karte hue — harming physical, mental, or behavioural health.
-4. **Predictive policing (Article 5(1)(h))** — Statistical inferences, individual location, ya characteristics ke solely based, crime commission probability analyse karte hue — PETs profiling operational use trained neural networks profiling ko target kartе huе.
-5. **Emotion recognition in workplaces (Article 5(1)(f))** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect kartе hue — badha kara defective classification.
-6. **Biometric categorisation based on sensitive attributes (Article 5(1)(g))** — Biometric systems human characteristics ke based classify ya categorise karte hue, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-7. **Specific biometric identification (Article 5(1)(i))** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — allowed hai, ek exhaustive list ke under.
+₹480 കോടിയുടെ ഒരു ഇന്ത്യൻ N B F C തങ്ങളുടെ ക്രെഡിറ്റ് സ്കോറിംഗിൽ E U A I ആക്ട് അലൈൻമെന്റ് നടപ്പിലാക്കി. ഇന്ത്യയിൽ മാത്രമാണ് പ്രവർത്തിക്കുന്നതെങ്കിലും അവർ ഇത് ചെയ്തതിന് മൂന്ന് കാരണങ്ങളുണ്ട്:
 
-### Annex III — High-Risk Use Cases (Detail)
+1. **വെണ്ടർ ബാധ്യത:** അവരുടെ വെണ്ടർ യൂറോപ്യൻ കമ്പനിയായിരുന്നു. കരാർ പ്രകാരം നിയമം പാലിക്കണമായിരുന്നു.
+2. **നിക്ഷേപകരുടെ താത്പര്യം:** അവരുടെ വിദേശ നിക്ഷേപകർ യൂറോപ്യൻ സുരക്ഷാ മാനദണ്ഡങ്ങൾ ആവശ്യപ്പെട്ടു.
+3. **ഉന്നത നിലവാരം:** ഏറ്റവും സുരക്ഷിതമായ ഗവേണൻസ് ചട്ടക്കൂടാണ് ഇതെന്ന ബോധ്യം അവർക്കുണ്ടായിരുന്നു.
 
-Annex III pe 8 categories ke list rakhti hai high-risk use cases ke:
+അവർ ചെയ്ത കാര്യങ്ങൾ: സിസ്റ്റത്തെ ഹൈ-റിസ്ക് ആയി പ്രഖ്യാപിച്ചു, പക്ഷപാത പരിശോധന കർശനമാക്കി, ₹5 ലക്ഷത്തിന് മുകളിലുള്ള വായ്പകൾക്ക് T A P പ്രോട്ടോക്കോൾ വഴി നിർബന്ധിത മനുഷ്യ പരിശോധന ഏർപ്പെടുത്തി, കൃത്യമായ ഓഡിറ്റ് രേഖകൾ സൂക്ഷിച്ചു.
 
-1. **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-2. **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein A I.
-3. **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
-4. **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-5. **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
-6. **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-7. **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
-8. **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
+[BRANCH: "ഒരു സ്ഥാപനം E U A I ആക്ട് പാലിച്ചില്ലെങ്കിൽ എന്തു സംഭവിക്കും?"]
+→ Alternative 2: ELI5
 
-Article 6 pe additional high-risk classification rakhti hai: Annex I products (machines, appliances, equipment) with A I components,欧盟 product safety legislation (machinery, medical devices, aviation, vehicle, marine equipment) jo high-risk hain, aur textile products.
+### E U A I ആക്ടും ക്വിന്റപ്പിൾ ചട്ടക്കൂടും
 
-### Article 9 — Risk Management System
+E U നിയമപരമായ ബാധ്യതകൾ ക്വിന്റപ്പിൾ ചട്ടക്കൂടുമായി കൃത്യമായി യോജിക്കുന്നു:
 
-Article 9 pe high-risk A I systems ko risk management system establish karna required karti hai:
+- **റിസ്ക് മാനേജ്മെന്റ് സിസ്റ്റം** → ഗവേണൻസ് സൈക്കിൾ ഘട്ടങ്ങൾ 1 ഉം 2 ഉം + പീരിയോഡിക് ടേബിൾ
+- **ഡാറ്റാ ഗവേണൻസ്** → പീരിയോഡിക് ടേബിൾ M-2, M-3 + ക്രോസ്-ടെനന്റ് ഐസൊലേഷൻ
+- **സുതാര്യത** → പ്രോട്ടോക്കോൾ സ്റ്റാക്ക് ഔട്ട്പുട്ട് വാലിഡേഷൻ
+- **മനുഷ്യ മേൽനോട്ടം** → T A P ടയേർഡ് അതോറിറ്റി + അപ്രൂവൽ ഗേറ്റുകൾ
+- **സൈബർ സുരക്ഷ** → O W A S P റിസ്ക് ലഘൂകരണം
+- **കോൺഫോർമിറ്റി അസസ്‌മെന്റ്** → ഗവേണൻസ് സൈക്കിൾ ഘട്ടം 4 (ഓഡിറ്റ്)
 
-1. **Risk identification** — Risks identify karna chahiye system ke use ke baare mein, system design aur development, aur context change ke saath system lifecycle har stage ke under.
-2. **Risk analysis and evaluation** — Identified risks analysis karna chahiye, risk severity evaluate karna chahiye, aur system European and national standards ko satisfy karna chahiye.
-3. **Risk mitigation measures** — Appropriate measures implement karni chahiye, risk reduce karne ke liye.
-4. **Risk management measures** — Measures implement karni chahiye, risk manage karne ke liye.
-5. **Documentation and justification** — Har measure ko document karna chahiye, woh justified hona chahiye — minimum risk risk index evaluate karne ke liye.
-6. **Accuracy, robustness, and cybersecurity** — System accurate, robust, aur cybersecurity standards meet karni chahiye.
-7. **Resilience and fallback mechanisms** — System kaam kar sakta hai system failure ya unexpected environment changes ke saath — fallback mechanisms rakhna chahiye.
-8. **Human oversight** — Human oversight measures implement karni chahiye — system aapke har task ke standard operations ko safely handle kar sake.
-9. **Transparency** — User-facing documentation, impact assessment disclosures, human oversight measures, monitoring, logging, aur audit — clear aur transparent manner mein.
+[BRANCH: "മനുഷ്യ മേൽനോട്ട നിബന്ധന പ്രായോഗികമായി പ്രവർത്തിക്കുന്നതിന് ഒരു ഉദാഹരണം നൽകാമോ?"]
+→ Alternative 3: Examples
 
-### Quintuple Framework's E U A I Act Alignment
+### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 E U A I ആക്ട് കംപ്ലയൻസ് അസസ്‌മെന്റ്
 
-E U A I Act aapke Quintuple Governance Cycle alignment operational structure provide karti hai. Risk classification tiers Governance Cycle ke actions determine karte hain:
+നിങ്ങളുടെ V1 റിസ്ക് രജിസ്റ്റർ ഡ്രാഫ്റ്റിലേക്ക് E U A I ആക്ട് അസസ്‌മെന്റ് തയ്യാറാക്കുക എന്നതാണ് ഇന്നത്തെ ലക്ഷ്യം. നിങ്ങളുടെ സിസ്റ്റം ഹൈ-റിസ്ക് ആണോ എന്ന് പരിശോധിക്കുകയും, ആറ് കാതൽ നിബന്ധനകൾ പാലിക്കാൻ എന്തൊക്കെ ചെയ്യുന്നു എന്ന് രേഖപ്പെടുത്തുകയും ചെയ്യുക.
 
-**Unacceptable Risk (Banned)** → Governance Cycle prohibits all drafts and actions in banned categories. Prohibition enforced through Draft validation and Pre-Execute validation gates.
+### ഉപസംഹാരം — സെഷൻ 8-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-**High Risk** → Governance Cycle demands full Governance Cycle lifecycle with all quality gates applicable at every transition. An action with high-risk classification cannot be drafted without documentation, cannot be approved without committee review and threshold check, cannot be executed without TAP tiered authority, and cannot be continued without real-time monitoring and retrospective audit.
+സെഷൻ 8 ഇന്ത്യൻ A I ഗവേണൻസ് പോളിസി ചട്ടക്കൂട് പഠിപ്പിക്കുന്നു — ഇന്ത്യയുടെ നിയന്ത്രണങ്ങൾ യൂറോപ്യൻ നിയമങ്ങളുമായി എങ്ങനെ വ്യത്യാസപ്പെട്ടിരിക്കുന്നു എന്ന് പരിശോധിക്കുന്നു.
 
-**Limited Risk** → Governance Cycle demands appropriate risk assessment at Draft stage, Approve stage threshold check, aur Execute & Monitor stage real-time monitoring — proportional to risk classification.
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-**Minimal Risk** → Governance Cycle applies without restrictions. Risk assessment, threshold checks, monitoring, aur audits — full Governance Cycle pipeline.
-
-### Enterprise Case Study — European Bank Compliance Implementation
-
-€2 billion European retail bank A I customer service deployment (not a financial sector decision) ke liye E U A I Act compliance implement kiya. Bank yeh ensure kiya ki woh full risk-based tiers ka mapping kare.
-
-Bank ke paas high-risk classifications mein multiple include the: creditworthiness (Annex III), biometric identification (Annex III), aur risk management (Article 9).
-
-Implementation:
-
-- **GOVERN:** Bank E U A I Act-mandated governance structures establish kiye: A I oversight committee, compliance officer, Article 9-mandated risk management system, Article 6(3) human oversight policies.
-- **MAP:** Bank E U A I Act-mandated risk classification performed: Annex III categories ke under mapping, Article 5 banned practices check, Article 50 transparency requirements, Annex III high-risk use cases.
-- **MEASURE:** Bank Article 9-mandated risk analysis aur evaluation performed: system accuracy, robustness, cybersecurity, transparency, aur human oversight effectiveness quantified.
-- **MANAGE:** Bank Article 9-mandated risk mitigation measures implement kiye: risk treatment plans, monitoring mechanisms, aur audit schedules.
-
-Implementation bank ko E U A I Act full compliance dene mein successful raha. Bank approve ke liye Commission ki pre-approval prospect ko nahi bheji.
-
-### Capstone Contribution — V1 Deployment Classification Matrix
-
-Yeh session aapke V1 A I Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke deployment classification matrix chahiye:
-
-1. Aapke chosen deployment ke liye E U A I Act tiers (banned, high-risk, limited-risk, minimal-risk) map karo.
-2. Har tier ke under applicable obligations specify karo.
-3. Aapke Quintuple Governance Cycle alignment specify karo — Governance Cycle gates har tier ke under applicable.
-4. Aapke compliance gaps identify karo — where your deployment diverges from E U A I Act requirements.
-
-### ഉപസംഹാരം — Session 8 Se Pehle Sochna
-
-Session 8 Indian A I Governance Laws sikhayega — woh regulatory frameworks jo India mein A I deployments apply karte hain.
-
-Teen questions aapke samajhne ke liye:
-
-1. E U A I Act-ki high-risk classification — what makes an A I system "high-risk" nahin hai?
-2. Transparency obligations kab apply hote hain — chatbots, emotion recognition, aur deepfakes mein?
-3. Governance Cycle E U A I Act tiers ko operational actions mein kaise translаtе karta hai?
+1. E U A I ആക്ടിന്റെ അതിർത്തി കടന്നുള്ള വ്യാപ്തി അതിനെ ഒരു ആഗോള നിലവാരമാക്കുന്നത് എന്തുകൊണ്ട്?
+2. E U ഹൈ-റിസ്ക് വിഭാഗവും പീരിയോഡിക് ടേബിളിലെ S4, S5 തലങ്ങളും തമ്മിലുള്ള സാമ്യം എന്താണ്?
+3. E U A I ആക്ട് പാലിക്കാൻ N I S T ചട്ടക്കൂട് എങ്ങനെയൊരു വഴികാട്ടിയാകുന്നു?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?"
-> **Purpose:** Banned practices concept simple terms mein samjhao.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "E U A I ആക്ടിന്റെ മനുഷ്യ മേൽനോട്ട നിബന്ധന T A P പ്രോട്ടോക്കോളുമായി എങ്ങനെ യോജിക്കുന്നു?"  
+> **ലക്ഷ്യം:** നിയമപരമായ ബാധ്യതയും സാങ്കേതിക നിർവ്വഹണവും തമ്മിലുള്ള ബന്ധം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Traffic rules ke baare mein socho. Kuch rules hamesha apply hote hain — red light pe ruko, stop sign pe ruko, speed limit ka paas rakho. Kuch rules specific situations mein apply hote hain — school zones mein zyada slow chalna, highway pe overtake allowed hai. Kuch rules alag alag countries mein alag hain — US mein right turn on red allowed hai (certain conditions ke under), India mein allowed nahi.
+ഒരു വലിയ പാലം പണിയുന്നതുപോലെ ഇതിനെ ചിന്തിക്കുക. നിയമം പറയുന്നു: "ഈ പാലത്തിൽ സുരക്ഷാ കൈവരികൾ നിർബന്ധമാണ്." അതാണ് E U A I ആക്ടിന്റെ നിയമപരമായ നിബന്ധന.
 
-E U A I Act ke banned practices traffic rules zyada strict hain — red lights. Yeh rules kabhi apply nahi hote, kisi situation mein, kisi condition pe. Yeh sirf allow karte hain — jaise driving license ke liye medical exam karna — woh specific case mein allow hai, jaise terrorism ke liye biometric identification.
+T A P ടയേർഡ് അതോറിറ്റി എന്നത് ആ കൈവരികളുടെ എഞ്ചിനീയറിംഗ് സ്പെസിഫിക്കേഷനാണ് — അവയ്ക്ക് എത്ര ഉയരം വേണം, ഏത് ലോഹം കൊണ്ട് നിർമ്മിക്കണം, അപകടമുണ്ടായാൽ എങ്ങനെ തടയണം എന്ന കൃത്യമായ സാങ്കേതിക രൂപം.
 
-Social scoring — har nind waala member ko scoring — fundamentally incompatible hai kyunki yeh fundamental rights ko harm karta hai. Judicial authorities bhi sanction nahi de sakte. Yeh sirf allow karte hain — national security ke certain cases mein, wahan fundamental rights protect karna zaroori hai.
+നിയമം പറയുന്നു: "മനുഷ്യർക്ക് അന്തിമ മേൽനോട്ടം വേണം." T A P പറയുന്നു: "ഏതൊക്കെ തീരുമാനങ്ങൾക്കാണ് മനുഷ്യന്റെ അനുമതി വേണ്ടത്, ഏതൊക്കെ തീരുമാനങ്ങൾ സിസ്റ്റത്തിന് സ്വയം എടുക്കാം, എപ്പോഴാണ് മനുഷ്യന് അതിനെ തിരുത്താൻ അധികാരം ഉള്ളത്."
 
-Untargeted facial image scraping — face recognition systems jo indiscriminately collect karte hain — yeh violation hai fundamental rights. Yeh allowed nahi hai kisi situation mein — kyunki yeh indiscriminate surveillance hai.
-
-Manipulative techniques — exploitation of vulnerability — yeh allow hai fundamental rights ke exploitation ke cases mein — yeh allowed nahi hai.
-
-Predictive policing — statistical profiling — yeh allowed nahi hai kyunki yeh biased hota hai aur fundamental rights harm karta hai. Yeh allowed hai only certain cases mein — jaise terrorism, national security.
-
-Emotion recognition — workplaces aur educational institutions mein — yeh allowed nahi hai kyunki yeh people ko surveillance karta hai unki internal states ke under. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
-
-Biometric categorisation — sensitive attributes ke based — gender, race, ethnicity, religion, sexual orientation — yeh categorisation allowed nahi hai kyunki yeh discrimination karta hai. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
-
-Yeh sirf N I S T ka opinion nahi hai. Yeh human rights ka concept hai. E U A I Act yeh ensure karta hai ki A I systems fundamentally incompatible rights ke against nahi ja sakte — even in high-risk situations, even when deployed for national security.
+T A P ഇല്ലാതെ മനുഷ്യ മേൽനോട്ടം എന്നത് വെറുമൊരു നിയമപരമായ വാചകം മാത്രമാണ്. എന്നാൽ T A P വരുമ്പോൾ അതൊരു കർശനമായ എഞ്ചിനീയറിംഗ് സംവിധാനമായി മാറുന്നു. നിയമം "എന്ത് വേണം" എന്ന് പറയുമ്പോൾ, ക്വിന്റപ്പിൾ ചട്ടക്കൂട് "അതെങ്ങനെ സാങ്കേതികമായി നടപ്പിലാക്കണം" എന്ന് കാണിച്ചുതരുന്നു.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?"
-> **Purpose:** Annex III aur Annex I ke difference samjhao.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു സ്ഥാപനം E U A I ആക്ട് പാലിച്ചില്ലെങ്കിൽ എന്തു സംഭവിക്കും?"  
+> **ലക്ഷ്യം:** നിയമലംഘനത്തിന്റെ പ്രത്യാഘാതങ്ങൾ ലളിതമായ ഭാഷയിൽ വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Annex III aur Annex I dono hi high-risk use cases ke list rakhte hain. Lekin woh dono alag alag tarike se.
+വാഹനമോടിക്കുമ്പോൾ വേഗപരിധി ലംഘിച്ചാൽ എന്തുസംഭവിക്കും എന്ന് ചിന്തിക്കുക. ചെറിയ ലംഘനത്തിന് ചെറിയ പിഴ, വലിയ അപകടകരമായ ലംഘനങ്ങൾക്ക് വലിയ പിഴയും ലൈസൻസ് റദ്ദാക്കലും.
 
-**Annex III** pe list rakhti hai woh use cases jo specific areas mein high-risk hote hain: biometric identification, critical infrastructure management, education, employment, access to essential services (credit scoring), law enforcement, migration, aur administration of justice. Yeh list specific use cases ke liye — chatbots nahi hai, education A I nahi hai, aur general computer vision nahi hai — lekin specific use cases hain.
+E U A I ആക്ടും ഇതുപോലെയാണ്:
 
-**Annex I** pe list rakhti hai woh products jo EU product safety legislation ke under aate hain: machinery, medical devices, toys, radio equipment, aviation, vehicles, marine equipment, aur textile products. Yeh list specific products ke liye — high-risk technologies jo already strict safety rules ke under aate hain, A I components ke saath.
+1. **ചെറിയ ലംഘനങ്ങൾ:** ചാറ്റ്‌ബോട്ടിനെ A I എന്ന് ലേബൽ ചെയ്യാതിരുന്നാൽ ₹60 കോടി (€7 ദശലക്ഷം) അല്ലെങ്കിൽ വാർഷിക വിറ്റുവരവിൻ്റെ 1% വരെ പിഴ.
+2. **ഇടത്തരം ലംഘനങ്ങൾ:** ഹൈ-റിസ്ക് സിസ്റ്റത്തിൽ മനുഷ്യ മേൽനോട്ടം ഇല്ലാതിരുന്നാൽ ₹130 കോടി (€15 ദശലക്ഷം) അല്ലെങ്കിൽ വിറ്റുവരവിൻ്റെ 3% വരെ പിഴ.
+3. **ഗുരുതരമായ ലംഘനങ്ങൾ:** നിരോധിത A I സിസ്റ്റങ്ങൾ വിന്യസിച്ചാൽ ₹300 കോടി (€35 ദശലക്ഷം) അല്ലെങ്കിൽ ആഗോള വിറ്റുവരവിൻ്റെ 7% വരെ ഭീമമായ പിഴ!
 
-**Difference:** Annex III pe use cases ke list hai. Annex I pe products ke list hai. High-risk A I systems dono annex mein include ho sakte hain — ya use case Annex III mein ho sakta hai, ya product Annex I mein ho sakta hai.
-
-Practical implication yahan hai: agar aapka A I system woh use case hai jo Annex III mein list hai (jaise credit scoring, employment decisions, ya biometric identification), toh woh high-risk hai. agar aapka A I system woh product hai jo Annex I mein list hai (jaise medical device jo A I use karta hai, ya machinery equipment jo A I use karta hai), toh woh bhi high-risk hai.
-
-Chahiye kisi bhi high-risk system ke liye full risk management obligations (Article 9), transparency obligations (Article 50), aur monitoring requirements (Article 72). High-risk classification itna far-reaching hai kyunki yeh yeh systems fundamental rights directly affect karte hain.
+എന്നാൽ പിഴയേക്കാൾ വലിയ നഷ്ടം വിപണി നഷ്ടപ്പെടലാണ് — യൂറോപ്പിൽ ഈ സിസ്റ്റം വിൽക്കാൻ കഴിയില്ല, ബിസിനസ്സ് സ്തംഭിക്കും, നിക്ഷേപകർ പിൻവാങ്ങും. അതുകൊണ്ടാണ് ലോകത്തെമ്പാടുമുള്ള കമ്പനികൾ ഈ നിയമം ഭയത്തോടെയും ബഹുമാനത്തോടെയും പാലിക്കുന്നത്.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?"
-> **Purpose:** Article 9 risk management system ke requirements samjhao.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "മനുഷ്യ മേൽനോട്ട നിബന്ധന പ്രായോഗികമായി പ്രവർത്തിക്കുന്നതിന് ഒരു ഉദാഹരണം നൽകാമോ?"  
+> **ലക്ഷ്യം:** ഒരു യൂറോപ്യൻ ബാങ്ക് വായ്പാ സ്കോറിംഗിലൂടെ മനുഷ്യ മേൽനോട്ടം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Article 9-mandated risk management system sirf aasaan process nahi hai — yeh structured framework hai, jo har high-risk A I system ke liye mandatory hai. Hum iske liye teen concrete examples de sakte hain:
+ഒരു യൂറോപ്യൻ ബാങ്കിലെ വായ്പാ ക്രെഡിറ്റ് സ്കോറിംഗ് പരിശോധിക്കുക:
 
-**Example 1 — Credit Scoring A I System.** Ek bank credit scoring ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, bank identify karegi: G-1 (Biased Adjudication, S4), H-1 (Human Delegation, S4), G-3 (Data Poisoning, S4), B-1 (Model Drift, S3), aur R-2 (Rate Limiting, S1). Bank analysis karegi: system accuracy, demographic bias, human oversight effectiveness, aur operational resilience. Bank mitigation measures implement karegi: demographic bias testing, human review gates, model drift monitoring, aur governance oversight. Bank documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
+1. **അധികാര തരംതിരിക്കൽ:** ക്രെഡിറ്റ് സ്കോറിംഗ് ക്ലാസ് 3 (ഹൈ-റിസ്ക്) ആയി നിശ്ചയിക്കുന്നു.
+2. **T A P നിർവ്വഹണം:** A I-ക്ക് ശുപാർശ മാത്രമേ നൽകാൻ കഴിയൂ, വായ്പ നേരിട്ട് അനുവദിക്കാൻ കഴിയില്ല. €50,000-ന് മുകളിലുള്ള വായ്പകൾക്ക് ലോൺ ഓഫീസറുടെ ഒപ്പ് നിർബന്ധമാണ്.
+3. **തിരുത്തൽ അധികാരം (Override):** A I വായ്പ നിരസിച്ചാലും, ഉദ്യോഗസ്ഥന് കാരണം പരിശോധിച്ച് അതിനെ തിരുത്തി വായ്പ അനുവദിക്കാൻ അധികാരമുണ്ട്.
+4. **കിൽ സ്വിച്ച് (Kill Switch):** സിസ്റ്റം തുടർച്ചയായി തെറ്റായ തീരുമാനങ്ങൾ എടുത്താൽ ഒരു ബട്ടൺ അമർത്തി സിസ്റ്റം മുഴുവനായി ഓഫ് ചെയ്യാം.
+5. **ഓഡിറ്റ് രേഖകൾ:** ആരാണ് എന്ത് തീരുമാനിച്ചു എന്നതിന്റെ സമ്പൂർണ്ണ രേഖകൾ ക്രിപ്റ്റോഗ്രാഫിക്കലായി സൂക്ഷിക്കുന്നു.
 
-**Example 2 — Employment A I System.** Ek company recruitment ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, company identify karegi: G-1 (Biased Adjudication, S4), H-2 (Human Oversight Ineffectiveness, S3), aur G-2 (Data Leakage, S2). Company analysis karegi: résumé screening accuracy, interview performance prediction, aur human review effectiveness. Company mitigation measures implement karegi: résumé bias testing, human interviewer oversight, aur monitoring for adverse impact. Company documentation karegi: risk register, mitigation plans, aur monitoring results.
-
-**Example 3 — Healthcare A I System.** Ek hospital patient diagnosis ke liye A I system implement kar rahi hai. Article 9 risk management system ke under, hospital identify karegi: G-1 (Biased Adjudication, S5), H-2 (Human Oversight Ineffectiveness, S4), G-3 (Data Poisoning, S4), B-2 (Model Poisoning, S3), aur R-1 (Model-to-World Mismatch, S3). Hospital analysis karegi: diagnostic accuracy, demographic bias, human oversight effectiveness, model robustness, aur operational resilience. Hospital mitigation measures implement karegi: demographic bias testing, human specialist review, model robustness testing, aur clinical workflow monitoring. Hospital documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
-
-Pattern: Article 9 risk management system chaar components ke through operate karti hai — risk identification, risk analysis, risk mitigation, aur documentation. Har component specific activities ke through pura hota hai. Har activity specific evidence ke through document hota hai. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo Article 9 ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
+ഇതാണ് പ്രായോഗിക മനുഷ്യ മേൽനോട്ടം — സിസ്റ്റം ശുപാർശ ചെയ്യും, അന്തിമ നിയന്ത്രണം എപ്പോഴും മനുഷ്യന്റെ കയ്യിലായിരിക്കും.
 
 ---
 
@@ -253,9 +193,9 @@ Pattern: Article 9 risk management system chaar components ke through operate ka
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?" | "The Risk-Based Classification System" ke baad — "Transparency Obligations — Additional Context" se pehle | Alt 1: Analogy |
-| 2 | "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?" | "Article 5 — Banned Practices (Detail)" ke baad — "Annex III — High-Risk Use Cases (Detail)" se pehle | Alt 2: ELI5 |
-| 3 | "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?" | "Article 9 — Risk Management System" ke baad — "Quintuple Framework's E U A I Act Alignment" se pehle | Alt 3: Examples |
+| 1 | "E U A I ആക്ടിന്റെ മനുഷ്യ മേൽനോട്ട നിബന്ധന T A P പ്രോട്ടോക്കോളുമായി എങ്ങനെ യോജിക്കുന്നു?" | After ഹൈ-റിസ്ക് സിസ്റ്റങ്ങൾക്കുള്ള ബാധ്യതകൾ — before ആഗോള പ്രത്യാഘാതം | Alt 1: Analogy |
+| 2 | "ഒരു സ്ഥാപനം E U A I ആക്ട് പാലിച്ചില്ലെങ്കിൽ എന്തു സംഭവിക്കും?" | After എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — before ക്വിന്റപ്പിൾ ചട്ടക്കൂടുമായുള്ള സമന്വയം | Alt 2: ELI5 |
+| 3 | "മനുഷ്യ മേൽനോട്ട നിബന്ധന പ്രായോഗികമായി പ്രവർത്തിക്കുന്നതിന് ഒരു ഉദാഹരണം നൽകാമോ?" | After ക്വിന്റപ്പിൾ ചട്ടക്കൂടുമായുള്ള സമന്വയം — before കാപ്‌സ്റ്റോൺ സംഭാവന | Alt 3: Examples |
 
 ---
 
@@ -263,4 +203,4 @@ Pattern: Article 9 risk management system chaar components ke through operate ka
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
