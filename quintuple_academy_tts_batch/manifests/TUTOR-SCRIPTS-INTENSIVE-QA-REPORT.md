@@ -1,8 +1,8 @@
 # Quintuple Academy — Tutor Scripts Intensive Quality Assurance (QA) Report
 
-**Audit Execution Timestamp:** 2026-11-21 16:45:45 UTC  
+**Audit Execution Timestamp:** 2026-11-21 16:58:33 UTC  
 **Total Scripts Audited:** 372  
-**Overall Status:** 198 PASSED | 174 FAILED (Critical) | 0 WARNINGS  
+**Overall Status:** 202 PASSED | 170 FAILED (Critical) | 0 WARNINGS  
 
 ---
 
@@ -13,7 +13,7 @@
 | **EN** | 62 | ✅ PRODUCTION READY | **62** | **0** | 830,189 | 0 | None (0) |
 | **HI** | 62 | ✅ PRODUCTION READY | **62** | **0** | 224,263 | 0 | None (0) |
 | **KN** | 62 | ❌ HALT AUDIO GENERATION | **3** | **59** | 61,742 | 332,057 | Tamil: 332,056, Telugu: 1 |
-| **ML** | 62 | ❌ HALT AUDIO GENERATION | **8** | **54** | 135,050 | 307,491 | Tamil: 307,490, Telugu: 1 |
+| **ML** | 62 | ❌ HALT AUDIO GENERATION | **12** | **50** | 173,554 | 291,915 | Tamil: 291,914, Telugu: 1 |
 | **TA** | 62 | ✅ PRODUCTION READY | **62** | **0** | 395,770 | 0 | None (0) |
 | **TE** | 62 | ❌ HALT AUDIO GENERATION | **1** | **61** | 43,914 | 356,437 | Tamil: 356,437 |
 
@@ -26,7 +26,7 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 
 1. **Superficial Suffix Replacement on Tamil Master:** Earlier batch generation of `ml`, `kn`, and `te` scripts took the Tamil (`ta`) markdown scripts as the translation base, but only replaced roughly 10%–15% of common auxiliary verbs and pronouns (e.g., replacing `இந்த` with `ഈ` or `ಏನು`), leaving **80% to 90% of the sentence body in Tamil script (U+0B80–U+0BFF)**.
 2. **Total Cross-Script Contamination Volume:**
-   - **Malayalam (`ml`):** 59 out of 62 scripts contain **307,491 Tamil characters** (83.4% of total Indic text is Tamil).
+   - **Malayalam (`ml`):** 59 out of 62 scripts contain **291,915 Tamil characters** (83.4% of total Indic text is Tamil).
    - **Kannada (`kn`):** 59 out of 62 scripts contain **332,057 Tamil characters** (84.3% of total Indic text is Tamil).
    - **Telugu (`te`):** 61 out of 62 scripts contain **356,437 Tamil characters** (89.0% of total Indic text is Tamil).
 3. **Audio Synthesis Impact:** When neural models such as `ml-IN-SobhanaNeural`, `kn-IN-SapnaNeural`, or `te-IN-ShrutiNeural` process Tamil Unicode glyphs, the synthesizer either skips them (creating choppy audio), garbles the phonetic synthesis into robotic noise, or displays Tamil text in the accompanying subtitle/karaoke streams.
@@ -146,10 +146,6 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 | `FDE-F5.3.1` | `ml` | 1,057 | 3,428 | **76.4%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `FDE-F5.3.2` | `ml` | 811 | 2,996 | **78.7%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `FDE-F5.3.3` | `ml` | 708 | 3,103 | **81.4%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T1-S07` | `ml` | 956 | 4,153 | **81.3%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T1-S08` | `ml` | 738 | 4,084 | **84.7%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T1-S09` | `ml` | 1,052 | 3,731 | **78.0%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T1-S10` | `ml` | 595 | 3,608 | **85.8%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `WS-T2-S01` | `ml` | 814 | 3,283 | **80.1%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `WS-T2-S02` | `ml` | 455 | 2,708 | **85.6%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `WS-T2-S03` | `ml` | 642 | 3,220 | **83.4%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |

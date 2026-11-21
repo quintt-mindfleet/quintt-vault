@@ -1,5 +1,5 @@
 ---
-title: WS-T1-S08 — Global AI Governance — Tutor Script (Malayalam)
+title: WS-T1-S08 — AI Governance Around the World — Tutor Script (Malayalam)
 lesson_id: WS-T1-S08
 tier: 1
 sequence: 8
@@ -17,171 +17,167 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T1-S08: A I Governance Around the World (தமிழ்) (Malayalam)
+# Tutor Script — WS-T1-S08: A I Governance Around the World (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 8-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — E U A I Act இன் risk classification approach, L L M Applications-க்கான O W A S P Top 10, மற்றும் பிற global frameworks.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** സെഷൻ 8 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — E U A I Act-ൻ്റെ റിസ്ക് ക്ലാസിഫിക്കേഷൻ സമീപനം, O W A S P Top 10 for L L M Applications, കൂടാതെ മറ്റ് ആഗോള ഗവേണൻസ് ചട്ടക്കൂടുകൾ.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — கடலைத் தாண்டிய fine
+### തുടക്കം — സമുദ്രങ്ങൾ കടന്നെത്തിയ ആ വിലക്ക്
 
-மே 2023-ல், Italian data protection authority (ஐரோப்பிய ஒன்றியத்தின் ஒரு பகுதி) Italy-ல் ChatGPT ஐ தற்காலிகமாகத் தடைசெய்தது — GDPR compliance എൻ്റെறு கூறியது. OpenAI, ஒரு US company, Italian regulator-ன் requirements-നെ பூர்த்தி செய்து சேவையை மீட்டெடுக்க வேண்டியிருந்தது.
+2023 മെയ് മാസത്തിൽ, ഇറ്റലിയിലെ ഡാറ്റാ സംരക്ഷണ അതോറിറ്റി താൽക്കാലികമായി ChatGPT നിരോധിച്ചു — ജി ഡി പി ആർ (GDPR) നിയമങ്ങൾ പാലിക്കുന്നില്ല എന്ന് ചൂണ്ടിക്കാണിച്ചായിരുന്നു ആ നടപടി. അമേരിക്കൻ കമ്പനിയായ OpenAI-ക്ക് ഇറ്റലിയിൽ തങ്ങളുടെ സർവീസ് പുനഃസ്ഥാപിക്കാൻ അവിടുത്തെ റെഗുലേറ്ററുടെ നിബന്ധനകൾ അംഗീകരിക്കേണ്ടി വന്നു.
 
-இது global A I governance-ன் புதிய உண்மை: A I எங்கு built എൻ്റെறு இல்லாமல், எங்கு deployed എൻ്റെபதே, ഏത് laws பொருந்தும் എന്നതിനെத் தீர்மானிக்கிறது. EU citizens-ஐப் பாதிக்கும் ஒரு Indian A I company, E U A I Act-ன் scope-ல் வருகிறது. Indian citizens-ன் data ஐ process ചെയ്യാൻும் ஒரு US company, D P D P Act scope-ல் வருகிறது.
+ഇതാണ് ആഗോള A I ഗവേണൻസിൻ്റെ പുതിയ യാഥാർത്ഥ്യം: ഒരു സിസ്റ്റം എവിടെ നിർമ്മിച്ചു എന്നതല്ല, മറിച്ച് അത് എവിടെ വിന്യസിക്കപ്പെട്ടു എന്നതും ആരെ ബാധിക്കുന്നു എന്നതുമാണ് ഏത് നിയമമാണ് ബാധകമാകുന്നത് എന്ന് നിർണ്ണയിക്കുന്നത്. യൂറോപ്യൻ പൗരന്മാരെ ബാധിക്കുന്ന ഒരു ഇന്ത്യൻ A I കമ്പനി E U A I Act-ൻ്റെ പരിധിയിൽ വരുന്നു. ഇന്ത്യൻ പൗരന്മാരുടെ വിവരങ്ങൾ കൈകാര്യം ചെയ്യുന്ന ഒരു അമേരിക്കൻ കമ്പനി D P D P Act-ൻ്റെ പരിധിയിൽ വരുന്നു.
 
-ஒரு A I governance professional-ലേക്ക്த் தன் சொந்த நாட்டின் regulations மட்டும் புரிந்தால், அவர் தன் சொந்த நாட்டில் மட்டுமே qualified ஆக இருக்க முடியும். Global frameworks-ஐப் புரிந்தவர் எங்கும் வேலை செய்யலாம் — மற்றும் internationally செயல்படும் ഏത് company-ലേക്ക്ம் advise செய்யலாம்.
+സ്വന്തം രാജ്യത്തെ നിയമങ്ങൾ മാത്രം അറിയാവുന്ന ഒരു A I ഗവേണൻസ് പ്രൊഫഷണലിന് സ്വന്തം നാട്ടിൽ മാത്രമേ ജോലി ചെയ്യാൻ സാധിക്കൂ. എന്നാൽ ആഗോള ചട്ടക്കൂടുകൾ മനസ്സിലാക്കുന്ന ഒരാൾക്ക് ലോകത്ത് എവിടെയും പ്രവർത്തിക്കാൻ കഴിയും — കൂടാതെ അന്താരാഷ്ട്ര തലത്തിൽ പ്രവർത്തിക്കുന്ന ഏത് കമ്പനിയെയും ഉപദേശിക്കാനും സാധിക്കും.
 
-### Indian Professionals-க்கு Global Frameworks ஏன் முக்கியம்
+### എന്തുകൊണ്ട് ആഗോള ചട്ടക്കൂടുകൾ ഇന്ത്യൻ പ്രൊഫഷണലുകൾക്ക് പ്രധാനമാകുന്നു?
 
-மூன்று reasons:
+മൂന്ന് കാരണങ്ങൾ:
 
-**Indian companies ஐ EU markets-க்கு export ചെയ്യുന്നു.** EU customers-க்கு products அல்லது services விற்கும், அல்லது EU residents-ன் data ஐ process ചെയ്യാൻும் ഏത് Indian company உம் E U A I Act-ன் scope-ல் வரலாம். EU clients-க்கு A I built ചെയ്യാൻும் Indian IT services companies EU compliance requirements-നെ எதிர்கொள்கின்றன.
+**ഇന്ത്യൻ കമ്പനികൾ യൂറോപ്യൻ വിപണിയിലേക്ക് കയറ്റുമതി ചെയ്യുന്നു.** യൂറോപ്യൻ ഉപഭോക്താക്കൾക്ക് സേവനം നൽകുന്ന ഏതൊരു ഇന്ത്യൻ കമ്പനിക്കും E U A I Act ബാധകമാണ്. യൂറോപ്യൻ ക്ലയന്റുകൾക്കായി A I നിർമ്മിക്കുന്ന ഇന്ത്യൻ I T കമ്പനികൾ ഈ നിബന്ധനകൾ പാലിക്കണം.
 
-**Indian professionals global companies-ல் வேலை செய்கின்றனர்.** India-ல் செயல்படும் Multinational companies global A I governance frameworks-ஐப் பயன்படுத்துகின்றன. N I S T A I RMF மற்றும் E U A I Act requirements-ஐப் புரிந்த Indian professional global compliance programmes-க்கு பங்களிக்க முடியும்.
+**ഇന്ത്യൻ പ്രൊഫഷണലുകൾ ആഗോള കമ്പനികളിൽ ജോലി ചെയ്യുന്നു.** ഇന്ത്യയിൽ പ്രവർത്തിക്കുന്ന മൾട്ടിനാഷണൽ കമ്പനികൾ അന്താരാഷ്ട്ര ഗവേണൻസ് ചട്ടക്കൂടുകളാണ് ഉപയോഗിക്കുന്നത്. N I S T A I RMF-ഉം E U A I Act-ഉം മനസ്സിലാക്കുന്ന ഒരു പ്രൊഫഷണലിന് അവരുടെ ആഗോള കംപ്ലയൻസ് പ്രോഗ്രാമുകളിൽ നിർണായക പങ്കുവഹിക്കാൻ കഴിയും.
 
-**India-வின் frameworks global precedents-ஆல் influence செய்யப்படுகின்றன.** NITI Aayog-ன் Responsible A I principles, GDPR-ன் principles-നെ ஒத்து ഉണ്ട്. India-வின் proposed A I risk classification approach, E U A I Act-ன் structure-നെ ஒத்து உள்ளது. Global frameworks-ஐப் புரிந்தால், India-வின் regulations ഏത് direction-നെ நோக்கிப் போகின்றன എന്നതിനെப் புரிந்துகொள்ளலாம்.
+**ഇന്ത്യയുടെ സ്വന്തം നിയമങ്ങൾ അന്താരാഷ്ട്ര മുൻമാതൃകകളെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്.** NITI Aayog-ൻ്റെ Responsible A I തത്വങ്ങൾ യൂറോപ്യൻ തത്വങ്ങളോട് സാമ്യമുള്ളതാണ്. നിർദ്ദിഷ്ട ഇന്ത്യൻ ഡിജിറ്റൽ നിയമങ്ങൾ E U A I Act-ൻ്റെ മാതൃകയിലാണ് നീങ്ങുന്നത്. ആഗോള ചട്ടക്കൂടുകൾ മനസ്സിലാക്കുന്നത് ഇന്ത്യയുടെ നിയമങ്ങൾ എങ്ങോട്ടാണ് പോകുന്നതെന്ന് മുൻകൂട്ടി കാണാൻ സഹായിക്കുന്നു.
 
-### E U A I Act — Risk Classification Approach
+### E U A I Act — റിസ്ക് ക്ലാസിഫിക്കേഷൻ സമീപനം
 
-E U A I Act, 2024-ல் enact செய்யப்பட்டு, 2025–2026 வரை progressively நடைமுறைக்கு வருகிறது. இது உலகின் முதல் comprehensive A I-specific law. India-வின் D P D P Act (data protection பற்றியது) அல்லது sector regulations போல் இல்லாமல், E U A I Act குறிப்பாக A I systems பற்றியது — அவை എന്ത്, എന്ത് risks create ചെയ്യുന്നു, എന്ത് governance தேவை.
+2024-ൽ പാസ്സാക്കപ്പെടുകയും 2025–2026 കാലഘട്ടത്തിൽ ഘട്ടം ഘട്ടമായി പ്രാബല്യത്തിൽ വരികയും ചെയ്യുന്ന E U A I Act ലോകത്തിലെ ആദ്യത്തെ സമഗ്രമായ A I നിയമമാണ്. ഡാറ്റാ സംരക്ഷണ നിയമങ്ങളിൽ നിന്ന് വ്യത്യസ്തമായി, ഇത് കൃത്യമായി A I സിസ്റ്റങ്ങളെയും അവയുണ്ടാക്കുന്ന റിസ്കുകളെയും നിയന്ത്രിക്കാൻ നിർമ്മിച്ചതാണ്.
 
-இதன் risk classification approach — A I systems-നെ risk level-ஆல் tier செய்து, governance requirements-നെ ആ tier-க்கு calibrate செய்வது — global-அளவில் அதிகம் விவாதிக்கப்பட்ட A I governance framework ஆகும். India உட்பட பல நாடுகள் ഈ approach-ஆல் influence செய்யப்பட்ட frameworks-നെ സൃഷ്ടിക്കാൻிக்கொண்டிருக்கின்றன.
+റിസ്കിൻ്റെ അടിസ്ഥാനത്തിൽ സിസ്റ്റങ്ങളെ തരംതിരിക്കുകയും അതിനനുസരിച്ച് നിയന്ത്രണങ്ങൾ നിശ്ചയിക്കുകയും ചെയ്യുന്ന ഇതിൻ്റെ സമീപനം ആഗോളതലത്തിൽ ഏറ്റവും കൂടുതൽ ചർച്ച ചെയ്യപ്പെടുന്ന ഒന്നാണ്.
 
-ഞാൻகு risk tiers:
+നാല് റിസ്ക് തലങ്ങൾ:
 
-**Tier 1 — Unacceptable Risk (Prohibited):** fundamental rights-க்கு முரணான risks create ചെയ്യാൻும் A I systems-നെ directly ban செய்கிறது. Examples: governments-ன் social scoring systems, public spaces-ல் real-time biometric surveillance, subliminal techniques-ஆல் people-നെ manipulate ചെയ്യാൻும் A I. Prohibited എൻ്റെறால் governance architecture quality ഏത്வாக இருந்தாலும் deployment அனுமதிக்கப்படாது.
+**Tier 1 — Unacceptable Risk (നിരോധിതമായവ):** മൗലികാവകാശങ്ങൾക്ക് ഭീഷണിയാകുന്ന സിസ്റ്റങ്ങൾ പൂർണ്ണമായി നിരോധിച്ചിരിക്കുന്നു. ഉദാഹരണങ്ങൾ: സർക്കാരുകൾ നടത്തുന്ന സോഷ്യൽ സ്കോറിംഗ് സിസ്റ്റങ്ങൾ, പൊതുസ്ഥലങ്ങളിലെ തത്സമയ ബയോമെട്രിക് നിരീക്ഷണം, ഉപബോധമനസ്സിനെ സ്വാധീനിക്കുന്ന കൃത്രിമ വിദ്യകൾ. നിരോധിതം എന്നാൽ ഗവേണൻസ് എത്ര മികച്ചതാണെങ്കിലും വിന്യസിക്കാൻ അനുവാദമില്ല എന്നാണ് അർത്ഥം.
 
-**Tier 2 — High Risk:** people-ன் safety, health, fundamental rights, அல்லது livelihoods-നെ significantly impact செய்யக்പോലുംிய A I systems. Key high-risk categories: critical infrastructure, education, employment, credit scoring மற்றும் insurance risk assessment போன்ற essential services, law enforcement, migration மற்றும் border control, administration of justice. இவை require: technical documentation, quality management, human oversight, logging, transparency, accuracy standards, deployment-க்கு முன் conformity assessment.
+**Tier 2 — High Risk (ഉയർന്ന റിസ്ക് ഉള്ളവ):** മനുഷ്യരുടെ സുരക്ഷ, ആരോഗ്യം, ഉപജീവനമാർഗ്ഗം, മൗലികാവകാശങ്ങൾ എന്നിവയെ ബാധിക്കുന്നവ. ഉദാഹരണങ്ങൾ: നിർണായക ഇൻഫ്രാസ്ട്രക്ചർ, വിദ്യാഭ്യാസം, തൊഴിൽ നിയമനം, ക്രെഡിറ്റ് സ്കോറിംഗ്, ഇൻഷുറൻസ് അസസ്‌മെന്റ്, നിയമപാലനം, ജുഡീഷ്യൽ സംവിധാനങ്ങൾ. ഇവയ്ക്ക് കർശനമായ നിബന്ധനകൾ പാലിക്കണം: സാങ്കേതിക രേഖകൾ, ക്വാളിറ്റി മാനേജ്‌മെന്റ്, മനുഷ്യ മേൽനോട്ടം, ലോഗിംഗ്, സുതാര്യത, വിന്യാസത്തിന് മുൻപുള്ള കൺഫോർമിറ്റി അസസ്‌മെന്റ്.
 
-**Tier 3 — Limited Risk:** specific transparency obligations உள்ள A I systems — primarily chatbots மற்றும் synthetic content generate ചെയ്യാൻும் systems. Users-ലേക്ക്த் தாங்கள் A I-உடன் தொடர்பு கொள்கிறார்கள் എൻ്റെறு inform ചെയ്യാൻ வேண்டும்.
+**Tier 3 — Limited Risk (പരിമിത റിസ്ക് ഉള്ളവ):** സുതാര്യതാ നിബന്ധനകൾ മാത്രമുള്ളവ — പ്രധാനമായും ചാറ്റ്‌ബോട്ടുകളും സിന്തറ്റിക് ഉള്ളടക്കങ്ങൾ നിർമ്മിക്കുന്ന സിസ്റ്റങ്ങളും. ഉപയോക്താവ് ആശയവിനിമയം നടത്തുന്നത് ഒരു A I-യുമായാണെന്ന് അവർക്ക് വ്യക്തമായ അറിവ് നൽകിയിരിക്കണം.
 
-**Tier 4 — Minimal Risk:** negligible risk உள்ள A I systems — spam filters, video games-ல் A I, failure-க்கு limited consequence உள்ள recommendation engines. Applicable data law-ஐத் தவிர mandatory governance requirements இல்லை.
+**Tier 4 — Minimal Risk (ഏറ്റവും കുറഞ്ഞ റിസ്ക് ഉള്ളവ):** സ്പാം ഫിൽട്ടറുകൾ, വീഡിയോ ഗെയിമുകളിലെ A I, അപകടസാധ്യത കുറഞ്ഞ റെക്കമൻഡേഷൻ എൻജിനുകൾ. പൊതുവായ ഡാറ്റാ നിയമങ്ങൾക്ക് പുറമെ പ്രത്യേക നിയന്ത്രണങ്ങൾ ആവശ്യമില്ല.
 
-[BRANCH: "My A I system multiple tiers-ல் வந்தால்? எது apply ചെയ്യാൻும்?"]
+[BRANCH: "എൻ്റെ A I സിസ്റ്റം ഒന്നിലധികം കാറ്റഗറികളിൽ വന്നാൽ എന്ത് ചെയ്യും? ഏതാണ് ബാധകമാകുന്നത്?"]
 → Alternative 1: Analogy
 
 ### O W A S P Top 10 for L L M Applications
 
-O W A S P — Open Web Application Security Project — free, open security standards-നെ publish செய்கிறது. L L M Applications-க்கான இதன் Top 10 உலகளவில் security risk identification-க்கான practitioner standard ஆகும். Most enterprise security teams O W A S P-നെ baseline-ஆகப் பயன்படுத்துகின்றன.
+ഓപ്പൺ വെബ് ആപ്ലിക്കേഷൻ സെക്യൂരിറ്റി പ്രോജക്റ്റ് (O W A S P) പുറത്തിറക്കുന്ന Top 10 ഫോർ L L M ആപ്ലിക്കേഷൻസ് എന്നത് സെക്യൂരിറ്റി റിസ്കുകൾ തിരിച്ചറിയാനുള്ള ആഗോള മാനദണ്ഡമാണ്.
 
-பத்து vulnerabilities:
+പ്രധാന പത്ത് സുരക്ഷാ വീഴ്ചകൾ:
 
-**LLM01 — Prompt Injection:** A I-ன் intended behaviour-നെ override ചെയ്യാൻும் malicious inputs.
+**LLM01 — Prompt Injection:** മോഡലിൻ്റെ യഥാർത്ഥ നിർദ്ദേശങ്ങളെ മറികടക്കാൻ മനഃപൂർവ്വം നൽകുന്ന ഇൻപുട്ടുകൾ.
 
-**LLM02 — Insecure Output Handling:** A I-ன் output, validation இல்லாமல் downstream systems-ல் பயன்படுத்தப்படுகிறது.
+**LLM02 — Insecure Output Handling:** A I നൽകുന്ന ഔട്ട്പുട്ടുകൾ യാതൊരു പരിശോധനയുമില്ലാതെ മറ്റ് ഡൗൺസ്ട്രീം സിസ്റ്റങ്ങളിലേക്ക് നൽകുന്നത്.
 
-**LLM03 — Training Data Poisoning:** malicious actors training dataset-നെ contaminate செய்கின்றனர்.
+**LLM03 — Training Data Poisoning:** ദുരുദ്ദേശ്യത്തോടെ ട്രെയിനിംഗ് ഡാറ്റയെ വിഷലിപ്തമാക്കുന്നത്.
 
-**LLM04 — Model Denial of Service:** A I-നെ degrade ചെയ്യാൻும் computationally expensive inputs.
+**LLM04 — Model Denial of Service:** ഉയർന്ന കമ്പ്യൂട്ടേഷൻ ആവശ്യപ്പെടുന്ന ഇൻപുട്ടുകൾ വഴി സിസ്റ്റത്തെ സ്തംഭിപ്പിക്കുന്നത്.
 
-**LLM05 — Supply Chain Vulnerabilities:** A I அடிப்படையில் செயல்படும் third-party components-ல் weaknesses.
+**LLM05 — Supply Chain Vulnerabilities:** മോഡൽ ആശ്രയിക്കുന്ന തേർഡ് പാർട്ടി ഘടകങ്ങളിലെ തകരാറുകൾ.
 
-**LLM06 — Sensitive Information Disclosure:** A I training data-ல் உள்ள sensitive information-നെ reveal செய்கிறது.
+**LLM06 — Sensitive Information Disclosure:** ട്രെയിനിംഗ് ഡാറ്റയിലുള്ള സെൻസിറ്റീവ് വിവരങ്ങൾ മോഡൽ പുറത്തുവിടുന്നത്.
 
-**LLM07 — Insecure Plugin Design:** adequate security controls இல்லாமல் சேர்க்கப்பட்ட plugins.
+**LLM07 — Insecure Plugin Design:** മതിയായ സുരക്ഷയില്ലാതെ പ്ലഗിനുകൾ കൂട്ടിച്ചേർക്കുന്നത്.
 
-**LLM08 — Excessive Agency:** A I agents-க்கு necessary ஆன அதிக authority வழங்கப்படுகிறது.
+**LLM08 — Excessive Agency:** ആവശ്യത്തിലധികം സ്വതന്ത്ര അധികാരങ്ങൾ ഏജന്റുകൾക്ക് നൽകുന്നത്.
 
-**LLM09 — Overreliance:** appropriate verification இல்லாமல் users A I outputs-നെ rely செய்கின்றனர்.
+**LLM09 — Overreliance:** യാതൊരു പരിശോധനയുമില്ലാതെ ആളുകൾ A I ഔട്ട്പുട്ടുകളെ അന്ധമായി വിശ്വസിക്കുന്നത്.
 
-**LLM10 — Model Theft:** crafted query patterns-ஆல் A I models extracted செய்யப்படுகின்றன.
+**LLM10 — Model Theft:** ചോദ്യങ്ങൾ വഴി സിസ്റ്റത്തിൻ്റെ ആന്തരിക ഘടന ചോർത്തിയെടുക്കുന്നത്.
 
-പ്രധാന connection: O W A S P-ன் Top 10 എൻ്റെபது ஒரு separate risk framework இல்லை — அது உங்கள் Periodic Table ஏற்கனவே cover செய்துள்ள risks-നെ security-specialised view ஆகும். LLM01 (Prompt Injection) மற்றும் LLM08 (Excessive Agency) Technology Risk elements ஆகும். LLM03 (Training Data Poisoning) Data Risk element ஆகும். LLM09 (Overreliance) Human Risk element ஆகும்.
+ഇവിടെ ശ്രദ്ധിക്കുക: O W A S P എന്നത് തികച്ചും വ്യത്യസ്തമായ ഒരു ചട്ടക്കൂടല്ല — നമ്മുടെ A I Risk Periodic Table-ൽ നാം പഠിച്ച ടെക്‌നോളജി, ഡാറ്റാ, ഹ്യൂമൻ റിസ്കുകളുടെ സെക്യൂരിറ്റി കാഴ്ചപ്പാടാണിത്.
 
-[BRANCH: "O W A S P-ல் எது அதிக dangerous risk? எதைப் பற்றி worry ചെയ്യാൻ வேண்டும்?"]
+[BRANCH: "O W A S P-ൽ ഏറ്റവും അപകടകരമായ റിസ്ക് ഏതാണ്? ഏറ്റവും കൂടുതൽ ഭയപ്പെടേണ്ടത് എന്തിനെയാണ്?"]
 → Alternative 2: ELI5
 
-### Other Global Frameworks
+### മറ്റ് ആഗോള ചട്ടക്കൂടുകൾ
 
-மூன்று frameworks-ஐப் பெயரால் தெரிந்துகொள்ள வேண்டும்:
+നിങ്ങൾ പേര് ഓർത്തുവെക്കേണ്ട മൂന്ന് പ്രധാന ചട്ടക്കൂടുകൾ:
 
-**N I S T A I RMF (US):** US National Institute of Standards and Technology-ன் voluntary framework for A I risk management — ഞാൻகு functions: GOVERN, MAP, MEASURE, MANAGE. Global-அளவில் baseline ആയി பரவலாக adopted.
+**N I S T A I RMF (യു എസ്):** നാല് പ്രവർത്തനങ്ങളുള്ള അമേരിക്കൻ ചട്ടക്കൂട് — GOVERN, MAP, MEASURE, MANAGE.
 
-**ISO/IEC 42001 (International):** A I management systems-க்கான international standard — ISO 9001 (quality)-ஐப் போன்றது. Verified A I governance posture வேண்டும் എൻ്റെறு விரும்பும் organisations-க்கு certifiable management system framework-നെ வழங்குகிறது.
+**ISO/IEC 42001 (അന്താരാഷ്ട്ര മാനദണ്ഡം):** ക്വാളിറ്റിക്ക് ഐ എസ് ഒ 9001 പോലെ, സർട്ടിഫൈ ചെയ്യാവുന്ന അന്താരാഷ്ട്ര A I മാനേജ്‌മെന്റ് സിസ്റ്റം.
 
-**UNESCO Recommendation on A I Ethics (Global):** 193 member states-ஆல் adopted ஆன non-binding recommendation — available ஆன மிகவும் globally representative A I ethics guidance.
+**UNESCO Recommendation on A I Ethics:** 193 രാജ്യങ്ങൾ അംഗീകരിച്ച ആഗോള ധാർമ്മിക ശുപാർശകൾ.
 
-Quintuple Governance Cycle மற்றும் Eight Pillars-ஆல் built உங்கள் governance architecture இவை அனைத்துடனும் broadly consistent ஆக உள்ளது.
+Quintuple Governance Cycle-ഉം Eight Pillars-ഉം അടിസ്ഥാനമാക്കി നിങ്ങൾ നിർമ്മിക്കുന്ന ആർക്കിടെക്ചർ ഈ എല്ലാ ആഗോള മാനദണ്ഡങ്ങളുമായും പൊരുത്തപ്പെടുന്നതാണ്.
 
-[BRANCH: "E U A I Act Indian companies-க்கு apply ചെയ്യാൻுமா? நான் India-ல் உள்ளேன், EU-ல் ഇല്ലயே."]
+[BRANCH: "ഇന്ത്യയിലുള്ള കമ്പനികൾക്ക് E U A I Act ബാധകമാകുമോ? ഞാൻ ഇന്ത്യയിലാണല്ലോ ഉള്ളത്."]
 → Alternative 3: Examples
 
-### ഉപസംഹാരം — Session 9-க்கு முன் சிந்திக்க
+### ഉപസംഹാരം — സെഷൻ 9-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-நீங்கள் இப்போது globally fluent. India-வின் regulatory landscape மற்றும் மிக முக்கியமான international frameworks-ஐப் புரிந்துகொண்டீர்கள். Session 9-ல் — penultimate session — Autonomous Enterprise lens-ஆல் அனைத்தையும் ஒன்றாகக் கொண்டு வருவீர்கள்: A I-ஆல் govern செய்யப்படும் உலகம் businesses, careers, economy-க்கு எப்படி இருக்கும்?
+ഇപ്പോൾ നിങ്ങൾ ആഗോളതലത്തിൽ പരിചിതരായിരിക്കുന്നു. ഇന്ത്യയുടെ നിയമങ്ങളും അന്താരാഷ്ട്ര ചട്ടക്കൂടുകളും നിങ്ങൾക്കറിയാം. സെഷൻ 9-ൽ, ഓട്ടോണമസ് എൻ്റർപ്രൈസ് വീക്ഷണത്തിലൂടെ നാം ഇതെല്ലാം കൂട്ടിച്ചേർക്കുന്നു — ബിസിനസ്സുകൾക്കും, ജോലികൾക്കും, സമ്പദ്‌വ്യവസ്ഥയ്ക്കും A I നയിക്കുന്ന ഒരു ലോകം എങ്ങനെയായിരിക്കും?
 
-மூன்று questions புரிதலுக்காக:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. ஒரு recruitment company A I பயன்படுத்தி job applications-നെ screen செய்கிறது. E U A I Act-ன் கீழ், இது ഏത് tier-ல் வருகிறது, governance requirements-க்கு அதன் பொருள் എന്ത്?
-2. LLM01 (Prompt Injection) மற்றும் LLM08 (Excessive Agency) இடையேயான difference എന്ത്? Excessive Agency agentic A I deployments-ல் ஏன் அதிக dangerous?
-3. ஒரு Indian IT company European bank-க்கு A I-powered credit assessment system built செய்கிறது. E U A I Act Indian company-க்கு apply ചെയ്യാൻுமா?
+1. തൊഴിൽ അപേക്ഷകൾ സ്ക്രീൻ ചെയ്യാൻ ഒരു കമ്പനി A I ഉപയോഗിക്കുന്നു. E U A I Act പ്രകാരം ഇത് ഏത് കാറ്റഗറിയിലാണ് വരുന്നത്, അതിൻ്റെ നിബന്ധനകൾ എന്തൊക്കെയാണ്?
+2. LLM01 (Prompt Injection)-ഉം LLM08 (Excessive Agency)-യും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? ഏജൻ്റിക് സിസ്റ്റങ്ങളിൽ Excessive Agency കൂടുതൽ അപകടകരമാകുന്നത് എന്തുകൊണ്ട്?
+3. ഒരു യൂറോപ്യൻ ബാങ്കിനായി ക്രെഡിറ്റ് അസസ്‌മെന്റ് സിസ്റ്റം നിർമ്മിക്കുന്ന ഇന്ത്യൻ ഐ ടി കമ്പനിക്ക് E U A I Act ബാധകമാണോ?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "My A I system multiple tiers-ல் வந்தால்? எது apply ചെയ്യാൻும்?"
-> **Purpose:** systems span multiple tiers ஆக ഉണ്ടാകുംபோது risk classification எப்படி வேலை செய்கிறது എൻ്റെறு விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എൻ്റെ A I സിസ്റ്റം ഒന്നിലധികം കാറ്റഗറികളിൽ വന്നാൽ എന്ത് ചെയ്യും? ഏതാണ് ബാധകമാകുന്നത്?"  
+> **ലക്ഷ്യം:** ഒരു കെട്ടിട നിർമ്മാണ ചട്ട സാദൃശ്യത്തിലൂടെ റിസ്ക് വർഗ്ഗീകരണം വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ഇതിനെக் construction-க்கான building codes போல நினைத்துப் பாருங்கள்.
+കെട്ടിട നിർമ്മാണ ചട്ടങ്ങൾ പോലെ ഇതിനെ ചിന്തിക്കുക.
 
-ஒரு school-ஆகப் பயன்படுத்தப்படும் building, warehouse-നെ விட வித்தியாசமான safety requirements கொண்டது. Building code சொல்வது இல்லை "ഈ building 50% school மற்றும் 50% warehouse." அது சொல்வது: ഈ building-ல் ஏதேனும் ஒரு பகுதி school-ஆகப் பயன்படுத்தப்பட்டால், school safety requirements முழு building-ലേക്ക്ம் apply ചെയ്യാൻும்.
+ഒരു സ്കൂളായി ഉപയോഗിക്കുന്ന കെട്ടിടത്തിന് ഒരു വെയർഹൗസിനേക്കാൾ കർശനമായ സുരക്ഷാ മാനദണ്ഡങ്ങൾ ആവശ്യമാണ്. "ഈ കെട്ടിടം 50% സ്കൂളും 50% വെയർഹൗസുമാണ്" എന്ന് നിയമം പറയില്ല. കെട്ടിടത്തിൻ്റെ ഏതെങ്കിലും ഒരു ഭാഗം സ്കൂളായി പ്രവർത്തിക്കുന്നുണ്ടെങ്കിൽ, ആ സ്കൂളിൻ്റെ സുരക്ഷാ നിയമങ്ങൾ മുഴുവൻ കെട്ടിടത്തിനും ബാധകമാണ്.
 
-E U A I Act அதேபோல் வேலை செய்கிறது. உங்கள் A I system ஒரு higher-risk tier-ல் விழும் ஒரு விஷயத்தைச் செய்தால் — credit scoring (High Risk) போல — மற்ற பகுதிகள் Minimal Risk ஆக இருந்தாலும் High Risk requirements முழு system-ലേക്ക്ம் apply ചെയ്യാൻும்.
+E U A I Act പ്രവർത്തിക്കുന്നതും ഇതുപോലെയാണ്. നിങ്ങളുടെ A I സിസ്റ്റം ചെയ്യുന്ന ഒരു കാര്യം ഉയർന്ന റിസ്ക് ഉള്ളതാണെങ്കിൽ — ഉദാഹരണത്തിന് ക്രെഡിറ്റ് സ്കോറിംഗ് (High Risk) — ആ സിസ്റ്റത്തിലെ മറ്റ് പ്രവർത്തനങ്ങൾ ലളിതമാണെങ്കിലും ഹൈ-റിസ്ക് മാനദണ്ഡങ്ങൾ മുഴുവൻ സിസ്റ്റത്തിനും ബാധകമാകും.
 
-ஒரு hospital A I system இரண்டு விஷயங்களைச் செய்கிறது എൻ്റെறு நினையுங்கள்: appointments schedule செய்கிறது (தனியாக Minimal Risk) மற்றும் diagnostic recommendations வழங்குகிறது (High Risk). E U A I Act சொல்வது இல்லை "schedule part fine, diagnostic part only governance தேவை." அது சொல்வது: ഈ system High Risk ஆகும், ஏனெனில் அது high-risk function செய்கிறது. முழு system — schedule உட்பட — High Risk governance requirements பூர்த்தி ചെയ്യാൻ வேண்டும்.
+ഒരു ആശുപത്രിയിലെ A I സിസ്റ്റം രണ്ട് കാര്യങ്ങൾ ചെയ്യുന്നു: അപ്പോയിന്റ്‌മെന്റുകൾ ഷെഡ്യൂൾ ചെയ്യുന്നു (സാധാരണ മിനിമൽ റിസ്ക്), കൂടാതെ രോഗനിർണ്ണയ ശുപാർശകൾ നൽകുന്നു (ഹൈ റിസ്ക്). ഇവിടെ രോഗനിർണ്ണയ ശുപാർശ നൽകുന്നതുകൊണ്ട് മുഴുവൻ സിസ്റ്റവും ഹൈ-റിസ്ക് ആയി കണക്കാക്കപ്പെടുന്നു.
 
-ഈ principle: **the highest applicable tier governs the entire system.** இது lower-risk parts dangerous എൻ്റെபதால் இல்லை — ஒரு A I system-ல் உள்ள வெவ்வேறு functions-ன் governance-നെ எளிதில் பிரிக்க முடியாது എൻ്റെபதால். Schedule A I-உடன் data share ചെയ്യാൻும் diagnostic A I முழுவதுமாக govern செய்யப்பட வேண்டும்.
-
-இதனால் classification-ல் context முக்கியமாகிறது. ஒரே A I technology — natural language processing போல — அது எதற்குப் பயன்படுத்தப்படுகிறது എന്നതിനെப் பொறுத்து வெவ்வேறு tiers-ல் வரலாம். E-commerce site-ல் customers-க்கு products find ചെയ്യാൻ உதவும் chatbot Limited Risk. Medical advice வழங்கும் chatbot High Risk. Technology ஒன்றே. Function தான் tier-നെ தீர்மானிக்கிறது.
+സുവർണ്ണ നിയമം: **ഏറ്റവും ഉയർന്ന കാറ്റഗറിയാണ് മുഴുവൻ സിസ്റ്റത്തിൻ്റെയും ഗവേണൻസിനെ നിയന്ത്രിക്കുന്നത്.** ഒരു സിസ്റ്റത്തിൻ്റെ വിവിധ പ്രവർത്തനങ്ങളെ പരസ്പരം വേർതിരിക്കാൻ കഴിയില്ല എന്നതിനാലാണ് ഈ സമീപനം.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "O W A S P-ல் எது அதிக dangerous risk? எதைப் பற்றி worry ചെയ്യാൻ வேண்டும்?"
-> **Purpose:** most consequential O W A S P vulnerabilities highlight செய்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "O W A S P-ൽ ഏറ്റവും അപകടകരമായ റിസ്ക് ഏതാണ്? ഏറ്റവും കൂടുതൽ ഭയപ്പെടേണ്ടത് എന്തിനെയാണ്?"  
+> **ലക്ഷ്യം:** ഏറ്റവും നിർണായകമായ O W A S P വീഴ്ച വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ஒன்றைப் பற்றி worry செய்வதென்றால், **LLM08 — Excessive Agency** பற்றி worry ചെയ്യാൻுங்கள்.
+നിങ്ങൾ ഒരൊറ്റ റിസ്കിനെക്കുറിച്ച് മാത്രം ശ്രദ്ധിക്കാൻ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, അത് **LLM08 — Excessive Agency** ആയിരിക്കണം.
 
-ஏன் എൻ്റെறு பார்ப்போம். இப்படி நினைத்துப் பாருங்கள்: other O W A S P risks A I mistakes செய்வதைப் பற்றியவை. Prompt injection എൻ്റെபது யாரோ A I-നെ trick செய்வது. Training data poisoning എൻ്റെபது யாரோ A I-ன் knowledge-നെ contaminate செய்வது. Model theft എൻ്റെபது யாரோ A I-നെ steal செய்வது. இவை அனைத்தும் bad — ஆனால் அவை mostly A I-നെ attack செய்வதைப் பற்றியவை.
+കാരണം ഇതാ: മറ്റ് റിസ്കുകൾ A I തെറ്റുകൾ വരുത്തുന്നതിനെക്കുറിച്ചോ അറ്റാക്ക് ചെയ്യപ്പെടുന്നതിനെക്കുറിച്ചോ ഉള്ളതാണ്. പ്രോംപ്റ്റ് ഇൻജക്ഷൻ എന്നാൽ ആരെങ്കിലും A I-നെ പറ്റിക്കുന്നതാണ്. ഡാറ്റാ പോയിസണിംഗ് എന്നാൽ വിവരം മലിനമാക്കുന്നതാണ്.
 
-Excessive Agency வித்தியாசமானது. இது A I-க்கு அதிக power இருப்பதைப் பற்றியது. இது attack இல்லை — risk create ചെയ്യാൻும் design choice.
+എന്നാൽ Excessive Agency വ്യത്യസ്തമാണ്. അത് A I-ക്ക് അമിതമായ അധികാരം നൽകുന്നതിനെക്കുറിച്ചാണ്. ഇതൊരു അറ്റാക്ക് അല്ല — മറിച്ച് നമ്മൾ വരുത്തുന്ന ഒരു ഡിസൈൻ പിശകാണ്.
 
-உங்கள் assistant-க்கு company credit card கொடுத்து "உனக்குத் தேவையான supplies-നെ order செய்" എൻ്റെறு சொல்வது போல எண்ணுங்கள். Assistant pens மற்றும் paper order செய்தால் fine. ஆனால் assistant expensive equipment order ചെയ്യാൻ ஆரம்பித்தால், அல்லது company-നെ long-term contracts-க்கு commit ചെയ്യാൻும் orders place செய்தால், problem assistant trick செய்யப்பட்டது എൻ്റെபதல்ல — assistant-க்கு அதிக authority இருந்தது എൻ്റെபதே.
+നിങ്ങളുടെ ഓഫീസിലെ ഒരു അസിസ്റ്റന്റിന് കമ്പനിയുടെ ക്രെഡിറ്റ് കാർഡ് നൽകി "നിനക്ക് ആവശ്യമുള്ള സാധനങ്ങൾ വാങ്ങിക്കോളൂ" എന്ന് പറയുന്നതായി സങ്കൽപ്പിക്കുക. പേനയും പേപ്പറും വാങ്ങുന്നിടത്തോളം കുഴപ്പമില്ല. എന്നാൽ അവർ വലിയ ഉപകരണങ്ങൾ ഓർഡർ ചെയ്യാനോ കോടികളുടെ കരാറുകളിൽ ഒപ്പിടാനോ തുടങ്ങിയാൽ, ആ അസിസ്റ്റന്റിനെ ആരും പറ്റിച്ചതല്ല — അവർക്ക് ആവശ്യത്തിലധികം അധികാരം നൽകിയതാണ് യഥാർത്ഥ തെറ്റ്.
 
-Tool access உள்ள A I agent-க்கு — emails send ചെയ്യാൻ, purchases make ചെയ്യാൻ, records modify ചെയ്യാൻ முடிந்த — excessive agency എൻ്റെபது தேவைக்கு அதிக access வழங்குவது. Refunds issue ചെയ്യാൻ முடிந்த customer service A I, certain amount-க்கு மட்டும் refunds issue ചെയ്യാൻ முடிந்திருக்க வேண்டும். Unlimited refund authority இருந்தால், excessive agency ஆகும். A I malicious இல்லை — boundaries இல்லாமல் செயல்படுகிறது.
+സ്വയമേവ പ്രവർത്തനങ്ങൾ ഏറ്റെടുക്കുന്ന ഏജൻ്റിക് A I സിസ്റ്റങ്ങളിൽ — ഇമെയിലുകൾ അയക്കുക, വാങ്ങലുകൾ നടത്തുക, റെക്കോർഡുകൾ മാറ്റുക — അമിതമായ അധികാരം നൽകുന്നത് അപകടകരമാണ്. റീഫണ്ട് നൽകാൻ അധികാരമുള്ള ഒരു ചാറ്റ്‌ബോട്ടിന് ഒരു പരിധി വരെ മാത്രമേ റീഫണ്ട് നൽകാൻ അനുവാദം ഉണ്ടാകാവൂ. അതിന് പരിധിയില്ലാത്ത അധികാരം നൽകിയാൽ അതാണ് Excessive Agency.
 
-"agentic" A I-ல் இது அதிக dangerous — A I தானே actions take ചെയ്യാൻும். A I agent emails send ചെയ്യാൻ, transactions make ചെയ്യാൻ, அல்லது data modify ചെയ്യാൻ appropriate limits இல்லாமல் முடிந்தால், real-world harm scale-அளவில் cause செய்யலாம். Intelligent എൻ്റെபதால் இல்லை — accountability இல்லாமல் power இருப்பதால்.
-
-Fix better A I இல்லை. Better governance: A I എന്ത് ചെയ്യാൻ முடியும் എൻ്റെபதை limit செய்து, அது take ചെയ്യാൻும் ஒவ்வொரு action-ஐயும் log செய்து, consequential decisions-க்கு human approval require செய்தல். ഇത്தான் நீங்கள் கற்றுக்கொண்ட governance architecture — மற்றும் excessive agency-க்கு direct response.
+പരിഹാരം മികച്ച A I അല്ല — മികച്ച ഗവേണൻസാണ്: അതിന് എന്ത് ചെയ്യാൻ കഴിയുമെന്ന് കൃത്യമായി പരിമിതപ്പെടുത്തുക, ഓരോ പ്രവർത്തനവും ലോഗ് ചെയ്യുക, വലിയ തീരുമാനങ്ങൾക്ക് മനുഷ്യ അംഗീകാരം നിർബന്ധമാക്കുക.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "E U A I Act Indian companies-க்கு apply ചെയ്യാൻுமா? நான் India-ல் உள்ளேன், EU-ல் ഇല്ലயே."
-> **Purpose:** E U A I Act-ன் Indian companies applicability-க்கு worked examples.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഇന്ത്യയിലുള്ള കമ്പനികൾക്ക് E U A I Act ബാധകമാകുമോ? ഞാൻ ഇന്ത്യയിലാണല്ലോ ഉള്ളത്."  
+> **ലക്ഷ്യം:** ഇന്ത്യൻ കമ്പനികൾക്ക് E U A I Act ബാധകമാകുന്നതിൻ്റെ മൂന്ന് ഉദാഹരണങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Yes, apply ചെയ്യാൻும் — இதோ மூன்று concrete examples:
+അതെ, തീർച്ചയായും ബാധകമാകും — മൂന്ന് കൃത്യമായ ഉദാഹരണങ്ങൾ ഇതാ:
 
-**Example 1: EU bank-க்கு A I built ചെയ്യാൻும் Indian IT company.**
-ஒரு Indian IT company European bank-க்கு A I-powered credit assessment system built செய்கிறது. A I EU-ல் operate செய்து EU persons-ஐப் பாதிக்கும். E U A I Act, EU market-ல் A I place ചെയ്യാൻும் providers-க்கு regardless of where they are based apply ചെയ്യാൻும். Indian company EU market-ல் place செய்யப்படும் A I built செய்கிறது — provider ആയി scope-ல் வருகிறது. Company E U A I Act requirements comply ചെയ്യാൻ வேண்டும், high-risk A I-க்கு conformity assessment, technical documentation, human oversight requirements உட்பட.
+**ഉദാഹരണം 1: യൂറോപ്യൻ ബാങ്കിനായി സിസ്റ്റം നിർമ്മിക്കുന്ന ഇന്ത്യൻ ഐ ടി കമ്പനി.**  
+യൂറോപ്യൻ ബാങ്കിനായി ഒരു ഇന്ത്യൻ ഐ ടി കമ്പനി ക്രെഡിറ്റ് അസസ്‌മെന്റ് സിസ്റ്റം നിർമ്മിക്കുന്നു. ഈ സിസ്റ്റം പ്രവർത്തിക്കുന്നത് യൂറോപ്പിലാണ്, അവിടുത്തെ പൗരന്മാരെയാണ് ബാധിക്കുന്നത്. കമ്പനി എവിടെയാണെന്നതല്ല, യൂറോപ്യൻ വിപണിയിലേക്ക് A I എത്തിക്കുന്നുണ്ടോ എന്നാണ് നിയമം നോക്കുന്നത്. അതിനാൽ ഇന്ത്യൻ കമ്പനി ഹൈ-റിസ്ക് മാനദണ്ഡങ്ങൾ പാലിച്ചിരിക്കണം.
 
-**Example 2: EU customers-க்கு விற்கும் Indian e-commerce company.**
-ஒரு Indian e-commerce company EU customers-க்கு products ship ചെയ്യാൻும் website launch செய்கிறது. Company EU visitors-க்கு product suggestions personalise ചെയ്യാൻ A I recommendation engine deployed செய்கிறது. A I EU residents-ன் personal data process செய்து product recommendations-ஐப் பற்றி decisions make செய்கிறது. இது company-നെ E U A I Act-ன் scope-ல் கொண்டு வருகிறது — A I "placed on the EU market," EU users-க்கு available ஆக்கப்படுவதால், company India-ல் based ஆக இருந்தாலும்.
+**ഉദാഹരണം 2: യൂറോപ്പിലേക്ക് ഉൽപ്പന്നങ്ങൾ വിൽക്കുന്ന ഇന്ത്യൻ ഇ-കൊമേഴ്‌സ് കമ്പനി.**  
+ഇന്ത്യൻ കമ്പനിയുടെ വെബ്‌സൈറ്റ് യൂറോപ്യൻ ഉപഭോക്താക്കൾക്ക് ഉൽപ്പന്നങ്ങൾ അയക്കുന്നു. അവരുടെ പേഴ്സണലൈസ്ഡ് റെക്കമൻഡേഷൻ എൻജിൻ യൂറോപ്യൻ ഉപയോക്താക്കൾക്ക് ലഭ്യമാണ്. ഇത് E U A I Act-ൻ്റെ പരിധിയിൽ വരുന്നു.
 
-**Example 3: EU clinic customers-க்கு Indian health-tech startup.**
-ஒரு Indian health-tech startup Germany மற்றும் France-ல் உள்ள clinics-க்கு A I-assisted diagnostic reports வழங்குகிறது. A I EU patients-ன் data process செய்து clinical recommendations generate செய்கிறது. E U A I Act-ன் கீழ் இது high-risk A I (healthcare safety-critical A I). Indian startup E U A I Act high-risk requirements comply ചെയ്യാൻ வேண்டும் — technical documentation, human oversight, logging, accuracy standards, conformity assessment — company India-ல் operating ஆக இருந்தாலும்.
+**ഉദാഹരണം 3: ഫ്രാൻസിലെ ക്ലിനിക്കുകൾക്ക് സേവനം നൽകുന്ന ഇന്ത്യൻ ഹെൽത്ത്-ടെക് സ്റ്റാർട്ടപ്പ്.**  
+യൂറോപ്പിലെ ആശുപത്രികൾക്ക് ഡയഗ്നോസ്റ്റിക് റിപ്പോർട്ടുകൾ നൽകുന്ന ഒരു ഇന്ത്യൻ കമ്പനി. ഇത് E U A I Act പ്രകാരം ഹൈ-റിസ്ക് മെഡിക്കൽ A I ആണ്. സാങ്കേതിക രേഖകളും കൺഫോർമിറ്റി അസസ്‌മെന്റും ആ ഇന്ത്യൻ കമ്പനി പൂർത്തിയാക്കിയിരിക്കണം.
 
-പ്രധാന principle: **E U A I Act, A I எங்கு deployed மற்றும் அது யாரைப் பாதிக்கிறது എന്നതിനെப் பொறுத்து apply செய்கிறது, company headquartered எங்கு എന്നതിനെப் பொறுத்து இல்லை.** EU persons-ஐப் பாதிக்கும் A I — customers, patients, employees, users என யாரையும் — scope-ல் வருகிறது. இதனால்தான் global fluency முக்கியம்: E U A I Act-ஐப் புரிந்த Indian professional company-க்கு compliance failures-ஐத் தவிர்க்க உதவ முடியும், market access block செய்யலாம், fines attract செய்யலாம், reputation damage செய்யலாம்.
+പ്രധാന തത്വം: **കമ്പനിയുടെ ആസ്ഥാനമല്ല, സിസ്റ്റം എവിടെ വിന്യസിക്കപ്പെടുന്നു, ആരെ ബാധിക്കുന്നു എന്നതാണ് നിയമം ബാധകമാകുമോ എന്ന് നിർണ്ണയിക്കുന്നത്.** ആഗോള സാക്ഷരത നിങ്ങൾക്ക് നൽകുന്നത് വലിയൊരു വിപണി സാധ്യതയാണ്.
 
 ---
 
@@ -189,9 +185,9 @@ Yes, apply ചെയ്യാൻும் — இதோ மூன்று concr
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "My A I system multiple tiers-ல் வந்தால்? எது apply ചെയ്യാൻும்?" | E U A I Act tiers பிறகு — O W A S P-க்கு முன் | Alt 1: Analogy |
-| 2 | "O W A S P-ல் எது அதிக dangerous risk? எதைப் பற்றி worry ചെയ്യാൻ வேண்டும்?" | O W A S P Top 10 பிறகு — Other Global Frameworks-க்கு முன் | Alt 2: ELI5 |
-| 3 | "E U A I Act Indian companies-க்கு apply ചെയ്യാൻுமா? நான் India-ல் உள்ளேன், EU-ல் ഇല്ലயே." | Other Global Frameworks பிறகு — Closing-க்கு முன் | Alt 3: Examples |
+| 1 | "എൻ്റെ A I സിസ്റ്റം ഒന്നിലധികം കാറ്റഗറികളിൽ വന്നാൽ എന്ത് ചെയ്യും? ഏതാണ് ബാധകമാകുന്നത്?" | After E U A I Act കാറ്റഗറികൾ — before O W A S P | Alt 1: Analogy |
+| 2 | "O W A S P-ൽ ഏറ്റവും അപകടകരമായ റിസ്ക് ഏതാണ്? ഏറ്റവും കൂടുതൽ ഭയപ്പെടേണ്ടത് എന്തിനെയാണ്?" | After O W A S P Top 10 — before മറ്റ് ആഗോള ചട്ടക്കൂടുകൾ | Alt 2: ELI5 |
+| 3 | "ഇന്ത്യയിലുള്ള കമ്പനികൾക്ക് E U A I Act ബാധകമാകുമോ? ഞാൻ ഇന്ത്യയിലാണല്ലോ ഉള്ളത്." | After മറ്റ് ആഗോള ചട്ടക്കൂടുകൾ — before ഉപസംഹാരം | Alt 3: Examples |
 
 ---
 
@@ -199,4 +195,4 @@ Yes, apply ചെയ്യാൻும் — இதோ மூன்று concr
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

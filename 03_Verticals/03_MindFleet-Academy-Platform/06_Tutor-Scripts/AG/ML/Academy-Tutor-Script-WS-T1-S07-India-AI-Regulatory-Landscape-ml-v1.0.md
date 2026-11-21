@@ -19,174 +19,172 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 
 # Tutor Script — WS-T1-S07: India's A I Regulatory Landscape (Malayalam)
 
-> **ഈ ஸ்கிரிப் എന്ത് செய்கிறது:** Session 7 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — D P D P Act 2023-இன் core obligations, India-இன் sector regulators (R B I, I R D A I, S E B I, Companies Act), மற்றும் national A I policy trajectory.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** സെഷൻ 7 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — D P D P Act 2023-ൻ്റെ പ്രധാന ബാധ്യതകൾ, ഇന്ത്യയിലെ മേഖലാ റെഗുലേറ്റർമാർ (R B I, I R D A I, S E B I, Companies Act), കൂടാതെ ദേശീയ A I നയത്തിൻ്റെ ഭാവി ദിശ.
 >
-> **பயன்படுத்தும் முறை:** Main script പ്രധാന கற்பித்தல். Alternatives എൻ്റെபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### തുടക്കം — எல்லாவற்றையும் மாற்றிய சட்டம்
+### തുടക്കം — എല്ലാത്തിനെയും മാറ്റിമറിച്ച നിയമം
 
-11 August 2023-ல், India-இன் Parliament Digital Personal Data Protection Act — D P D P Act — ஐ pass செய்தது. India-ல் personal data process ചെയ്യാൻும் ஒவ்வொரு company, startup, hospital, school, மற்றும் government department-ലേക്ക്ம், ഈ சட்டம் overnight legally enforceable obligations സൃഷ്ടിക്കാൻியது.
+2023 ആഗസ്റ്റ് 11-ന്, ഇന്ത്യൻ പാർലമെന്റ് ഡിജിറ്റൽ വ്യക്തിഗത ഡാറ്റാ സംരക്ഷണ നിയമം — അഥവാ D P D P Act — പാസ്സാക്കി. വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്ന ഇന്ത്യയിലെ ഓരോ കമ്പനിക്കും, സ്റ്റാർട്ടപ്പിനും, ആശുപത്രിക്കും, സ്കൂളിനും, സർക്കാർ വകുപ്പിനും ഈ നിയമം ഒറ്റരാത്രികൊണ്ട് നിയമപരമായ ബാധ്യതകൾ സൃഷ്ടിച്ചു.
 
-Personal data processing broadly defined ஆக உள்ளது. Customers-இன் purchase history-നെ பயன்படுத்தி recommendations ചെയ്യാൻும் A I model personal data process செய்கிறது. Job applications screen ചെയ്യാൻும் A I system personal data process செய்கிறது. Patient health records analyse ചെയ്യാൻும் A I diagnostic tool personal data process செய்கிறது. D P D P Act அவை அனைத்திற்கும் applies செய்கிறது.
+വ്യക്തിഗത ഡാറ്റാ പ്രോസസ്സിംഗ് വളരെ വിപുലമായാണ് ഇവിടെ നിർവ്വചിക്കപ്പെട്ടിരിക്കുന്നത്. ഉപഭോക്താക്കളുടെ പർച്ചേസ് ഹിസ്റ്ററി ഉപയോഗിച്ച് നിർദ്ദേശങ്ങൾ നൽകുന്ന ഒരു A I മോഡൽ വ്യക്തിഗത ഡാറ്റയാണ് പ്രോസസ്സ് ചെയ്യുന്നത്. ജോലി അപേക്ഷകൾ സ്ക്രീൻ ചെയ്യുന്ന ഒരു A I സിസ്റ്റം വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്നു. രോഗികളുടെ ഹെൽത്ത് റെക്കോർഡുകൾ വിശകലനം ചെയ്യുന്ന ഒരു A I ഡയഗ്നോസ്റ്റിക് ടൂൾ വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്നു. ഇവയ്ക്കെല്ലാം D P D P Act ബാധകമാണ്.
 
-Serious non-compliance-க்கு penalty: per instance ₹250 crore வரை — multiple violations-க்கு aggregate penalties-ல் upper cap இல்லை.
+ഗുരുതരമായ നിയമലംഘനങ്ങൾക്കുള്ള പിഴ: ഓരോ ലംഘനത്തിനും 250 കോടി രൂപ വരെ — കൂടാതെ ഒന്നിലധികം ലംഘനങ്ങൾക്ക് മൊത്തം പിഴയ്ക്ക് ഉയർന്ന പരിധിയില്ല.
 
-இது future risk അല്ല. A I-க்கான current legal environment இது India-ல். India-ல் தற்போது deployed ஆகியுள்ள பெரும்பாலான A I சிஸ்டங்கள் D P D P Act compliance மனதில் கொண்டு designed செய்யப்படவில்லை. A I governance மற்றும் D P D P Act compliance இடையே bridge செய்யக்പോലുംிய professionals இப்போது rare மற்றும் valuable ஆக உள்ளனர். நீங்கள் அதில் ஒருவராக மாற கற்றுக்கொள்கிறீர்கள்.
+ഇതൊരു ഭാവിയിലെ അപകടസാധ്യതയല്ല. ഇന്ത്യയിലെ A I വിന്യാസങ്ങൾ നിലവിൽ നേരിടുന്ന യഥാർത്ഥ നിയമ പരിസ്ഥിതിയാണിത്. ഇന്ത്യയിൽ ഇപ്പോൾ വിന്യസിച്ചിട്ടുള്ള ഭൂരിഭാഗം A I സിസ്റ്റങ്ങളും D P D P Act പാലിക്കുന്ന രീതിയിലല്ല രൂപകൽപ്പന ചെയ്തിട്ടുള്ളത്. A I ഗവേണൻസും D P D P Act അനുസരണയും തമ്മിൽ ബന്ധിപ്പിക്കാൻ കഴിയുന്ന പ്രൊഫഷണലുകൾക്ക് ഇന്ന് വലിയ ഡിമാൻഡാണുള്ളത്. അത്തരമൊരു പ്രൊഫഷണലായി മാറാനാണ് നിങ്ങൾ ഇവിടെ പഠിക്കുന്നത്.
 
-### A I-க்கு Regulation ஏன் உள்ளது
+### എന്തുകൊണ്ട് A I-ക്ക് നിയന്ത്രണങ്ങൾ ആവശ്യമായി വരുന്നു?
 
-Markets harmful outcomes produce ചെയ്യുന്നபோது, market forces மட்டும் correct ചെയ്യാൻாதபோது regulation exists ஆகிறது. A I-க்கு, மூன்று market failures regulation justify ചെയ്യുന്നു:
+വിപണിയിലെ ശക്തികൾക്ക് മാത്രം പരിഹരിക്കാൻ കഴിയാത്ത ദോഷകരമായ ഫലങ്ങൾ ഉണ്ടാകുമ്പോഴാണ് റെഗുലേഷനുകൾ ആവശ്യമായി വരുന്നത്. A I-ൻ്റെ കാര്യത്തിൽ, മൂന്ന് വിപണി പരാജയങ്ങളാണ് റെഗുലേഷനെ ന്യായീകരിക്കുന്നത്:
 
-**Information asymmetry:** A I சிஸ்டங்களின் users பெரும்பாலும் ആ A I எப்படி வேலை செய்கிறது, அது ഏത് data-നെ பயன்படுத்துகிறது, அல்லது அது ഏത് റിസ്ക്குகளை സൃഷ്ടിക്കാൻுகிறது എൻ്റെபதை assess ചെയ്യാൻ முடியாது. A I diagnostic tool பயன்படுத்தும் ஒரு patient ആ tool biased ஆக உள்ளதா എൻ്റെபதை evaluate ചെയ്യാൻ ഏത് வழியும் இல்லை.
+**ഇൻഫർമേഷൻ അസമമിതി (Information Asymmetry):** A I സിസ്റ്റങ്ങൾ എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്നോ, ഏത് ഡാറ്റയാണ് ഉപയോഗിക്കുന്നതെന്നോ, എന്തൊക്കെ റിസ്കുകളാണ് ഉണ്ടാക്കുന്നതെന്നോ വിലയിരുത്താൻ സാധാരണ ഉപയോക്താക്കൾക്ക് കഴിയില്ല. ഒരു ഡയഗ്നോസ്റ്റിക് ടൂൾ ഉപയോഗിക്കുന്ന രോഗിക്ക് ആ ടൂൾ പക്ഷപാതപരമാണോ എന്ന് പരിശോധിക്കാൻ കഴിയില്ല.
 
-**Externalities:** A I சிஸ்டங்கள் transaction-இன் party ஆக இல்லாத people-നെ harm செய்யலாம். ஒரு வங்கியின் credit A I loan applicants-നെ harm செய்யலாம், அவர்கள் அதை assess ചെയ്യാൻ ஒப்புக்கொண்டிருக்கவில்லை.
+**ബാഹ്യ പ്രത്യാഘാതങ്ങൾ (Externalities):** ആ ഇടപാടിൽ നേരിട്ട് പങ്കാളികളല്ലാത്ത ആളുകൾക്കും A I ദോഷം വരുത്തിവെക്കാം. ഒരു ബാങ്കിൻ്റെ ക്രെഡിറ്റ് സ്കോറിംഗ് A I, തങ്ങളെ വിലയിരുത്താൻ ഒരിക്കലും സമ്മതം നൽകാത്ത അപേക്ഷകരെയും ദോഷകരമായി ബാധിച്ചേക്കാം.
 
-**Accountability gaps:** Regulation இல்லாமல், A I சிஸ்டங்கள் harm cause ചെയ്യുന്നபோது யாரையும் accountable hold ചെയ്യാൻ பெரும்பாலும் முடியாது. Algorithm-க்கு legal standing இல்லை. Vendor customer-നെ blame செய்கிறது. Customer algorithm-നെ blame செய்கிறது.
+**ഉത്തരവാദിത്ത വിടവുകൾ (Accountability Gaps):** നിയന്ത്രണങ്ങളില്ലെങ്കിൽ, A I സിസ്റ്റങ്ങൾ ദോഷമുണ്ടാക്കുമ്പോൾ ആരെയും ഉത്തരവാദിയാക്കാൻ കഴിയില്ല. അൽഗോരിതത്തിന് നിയമപരമായ നിലനിൽപ്പില്ല. വെണ്ടർ ഉപഭോക്താവിനെ കുറ്റപ്പെടുത്തുന്നു; ഉപഭോക്താവ് അൽഗോരിതത്തെ കുറ്റപ്പെടുത്തുന്നു.
 
-India hybrid approach தேர்வு செய்துள்ளது: ஒரு cross-sectoral data protection law (D P D P Act) all personal data processing-க்கு applies செய்கிறது, financial, insurance, மற்றும் securities regulators-இடமிருந்து sector-specific A I governance requirements உடன் combined ஆக உள்ளது.
+ഇന്ത്യ ഒരു ഹൈബ്രിഡ് സമീപനമാണ് സ്വീകരിച്ചിരിക്കുന്നത്: എല്ലാ വ്യക്തിഗത ഡാറ്റാ പ്രോസസ്സിംഗിനും ബാധകമായ ഒരു പൊതു ഡാറ്റാ സംരക്ഷണ നിയമം (D P D P Act), ഒപ്പം ധനകാര്യ, ഇൻഷുറൻസ്, സെക്യൂരിറ്റീസ് റെഗുലേറ്റർമാരിൽ നിന്നുള്ള മേഖലാടിസ്ഥാനത്തിലുള്ള നിർദ്ദിഷ്ട A I ഗവേണൻസ് ചട്ടങ്ങൾ.
 
-[BRANCH: "Data Fiduciary എൻ്റെறால் എന്ത്? அது எனக்கு എന്ത് அர்த்தம்?"]
+[BRANCH: "എന്താണ് ഡാറ്റാ ഫിഡ്യൂഷ്യറി? എന്നെ സംബന്ധിച്ച് അതിൻ്റെ അർത്ഥമെന്താണ്?"]
 → Alternative 1: Analogy
 
-### D P D P Act 2023 — Core Obligations
+### D P D P Act 2023 — പ്രധാന ബാധ്യതകൾ
 
-D P D P Act இரண்டு roles establish செய்கிறது:
+D P D P Act രണ്ട് റോളുകൾ നിർവ്വചിക്കുന്നു:
 
-**Data Fiduciary:** personal data processing-இன் purpose மற்றும் means தீர்மானிக்கும் entity. Primary legal accountability bears செய்கிறது. Almost all A I deployments-இல்: A I deploy ചെയ്യാൻ முடிவு ചെയ്യാൻும் organisation.
+**Data Fiduciary:** വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്നതിൻ്റെ ഉദ്ദേശ്യവും മാർഗ്ഗങ്ങളും തീരുമാനിക്കുന്ന സ്ഥാപനം. പ്രാഥമിക നിയമപരമായ ഉത്തരവാദിത്തം ഇവർക്കാണ്. ഏതാണ്ട് എല്ലാ A I വിന്യാസങ്ങളിലും: ആ A I വിന്യസിക്കാൻ തീരുമാനിച്ച സ്ഥാപനമാണിത്.
 
-**Data Processor:** Data Fiduciary-இன் பெயரில், மற்றும் instructions-க்கு கீழ், personal data process ചെയ്യാൻும் entity. உதாரணம்: ஒரு வங்கியின் பெயரில் customer data process ചെയ്യാൻும் A I vendor. Bank Fiduciary; vendor Processor.
+**Data Processor:** ഒരു ഡാറ്റാ ഫിഡ്യൂഷ്യറിയുടെ നിർദ്ദേശപ്രകാരം അവർക്കുവേണ്ടി വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്ന സ്ഥാപനം. ഉദാഹരണം: ഒരു ബാങ്കിനുവേണ്ടി ഉപഭോക്തൃ ഡാറ്റ വിശകലനം ചെയ്യുന്ന ഒരു A I വെണ്ടർ. ബാങ്ക് ഫിഡ്യൂഷ്യറിയും, വെണ്ടർ പ്രൊസസ്സറുമാണ്.
 
-Fiduciary-இன் ஏழு core obligations:
+ഡാറ്റാ ഫിഡ്യൂഷ്യറിയുടെ ഏഴ് പ്രധാന ബാധ്യതകൾ ഇതാ:
 
-**1. Lawful Processing** — personal data valid legal basis-உடன் மட்டும் process செய்யப்படலாம் — primarily consent most commercial processing-க்கு. Legal basis இல்லாமல் personal data process ചെയ്യാൻும் A I சிஸ்டம் unlawfully process செய்கிறது, அதன் technical quality ഏത്வாக இருந்தாலும்.
+**1. Lawful Processing (നിയമാനുസൃത പ്രോസസ്സിംഗ്)** — കൃത്യമായ നിയമപരമായ അടിത്തറയോടെ മാത്രമേ വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യാവൂ — വാണിജ്യ ആവശ്യങ്ങൾക്ക് ഇത് പ്രധാനമായും സമ്മതപത്രമാണ് (consent). നിയമപരമായ അടിത്തറയില്ലാതെ വ്യക്തിഗത ഡാറ്റ പ്രോസസ്സ് ചെയ്യുന്ന ഒരു A I സിസ്റ്റം, സാങ്കേതികമായി എത്ര മികച്ചതാണെങ്കിലും നിയമവിരുദ്ധമാണ്.
 
-**2. Purpose Limitation** — ஒரு purpose-க்கு collected ஆன data another purpose-க்கு separate legal basis இல்லாமல் பயன்படுத்த முடியாது. Customer transaction data (payment processing-க்காக collected) credit risk scoring-க்கு பயன்படுத்தும் A I சிஸ்டம் potentially its stated purpose-க்கு அப்பால் data பயன்படுத்துகிறது.
+**2. Purpose Limitation (ഉദ്ദേശ്യ പരിമിതി)** — ഒരു ആവശ്യത്തിനായി ശേഖരിച്ച ഡാറ്റ മറ്റൊരു ആവശ്യത്തിനായി പ്രത്യേക അനുമതിയില്ലാതെ ഉപയോഗിക്കാൻ പാടില്ല. പേയ്‌മെന്റ് പ്രോസസ്സിംഗിനായി ശേഖരിച്ച ഇടപാട് വിവരങ്ങൾ ക്രെഡിറ്റ് സ്കോറിംഗിനായി ഉപയോഗിക്കുന്നത് ഇതിന് ഉദാഹരണമാണ്.
 
-**3. Data Minimisation** — stated purpose-க்கு necessary ஆன personal data மட்டும் collected செய்யப்பட வேண்டும். A I சிஸ்டம் 15 data fields sufficient ஆக இருந்தால் 50 data fields பயன்படுத்தக்പോലുംாது.
+**3. Data Minimisation (ഡാറ്റാ മിനിമൈസേഷൻ)** — പ്രഖ്യാപിത ലക്ഷ്യത്തിന് ആവശ്യമായ വ്യക്തിഗത ഡാറ്റ മാത്രമേ ശേഖരിക്കാവൂ. 15 ഫീൽഡുകൾ മതിയെങ്കിൽ 50 ഫീൽഡുകൾ ശേഖരിക്കരുത്.
 
-**4. Accuracy** — Data Fiduciaries A I சிஸ்டங்களில் பயன்படுத்தப்படும் personal data accurate மற்றும் up to date வைக்க ensure ചെയ്യാൻ வேண்டும். இது Pillar 3 (Data Quality Checks) உடன் நேரடியாக connect ஆகிறது.
+**4. Accuracy (കൃത്യത)** — A I സിസ്റ്റങ്ങളിൽ ഉപയോഗിക്കുന്ന വ്യക്തിഗത ഡാറ്റ കൃത്യവും കാലികവുമാണെന്ന് ഫിഡ്യൂഷ്യറി ഉറപ്പാക്കണം. ഇത് പില്ലർ 3-മായി (Data Quality Checks) നേരിട്ട് ബന്ധപ്പെടുന്നു.
 
-**5. Data Principal Rights** — data process செய்யப்படும் individuals-க்கு rights ഉണ്ട്: access, correction, erasure, மற்றும் objection. Personal data process ചെയ്യാൻும் A I சிஸ்டம் ഈ rights-க்கு respond ചെയ്യാൻும் திறன் வைத்திருக்க வேண்டும்.
+**5. Data Principal Rights (ഡാറ്റാ പ്രിൻസിപ്പൽ അവകാശങ്ങൾ)** — ആരുടെ ഡാറ്റയാണോ പ്രോസസ്സ് ചെയ്യുന്നത് ആ വ്യക്തികൾക്ക് അവകാശങ്ങളുണ്ട്: വിവരങ്ങൾ അറിയാനുള്ള അവകാശം, തിരുത്താനുള്ള അവകാശം, മായ്ച്ചുകളയാനുള്ള അവകാശം. ഈ ആവശ്യങ്ങളോട് പ്രതികരിക്കാൻ A I സിസ്റ്റങ്ങൾക്ക് കഴിയണം.
 
-**6. Security Safeguards** — Data Fiduciaries personal data breach-லிருந்து protect ചെയ്യാൻ "reasonable security safeguards" implement ചെയ്യാൻ வேண்டும். இது Pillar 4 (Data Security) உடன் நேரடியாக connect ஆகிறது.
+**6. Security Safeguards (സുരക്ഷാ മുൻകരുതലുകൾ)** — ഡാറ്റാ ചോർച്ച തടയാൻ "ന്യായമായ സുരക്ഷാ മുൻകരുതലുകൾ" ഏർപ്പെടുത്തണം. ഇത് പില്ലർ 4-മായി (Data Security) നേരിട്ട് ബന്ധപ്പെടുന്നു.
 
-**7. Breach Notification** — personal data breach நடக்கும்போது, Data Fiduciary Data Protection Board மற்றும் affected Data Principals ஆகியோருக்கு notify ചെയ്യാൻ வேண்டும். இது Pillar 8 (Audit Logs) உடன் connect ஆகிறது.
+**7. Breach Notification (ചോർച്ച അറിയിപ്പ്)** — ഡാറ്റാ ചോർച്ച ഉണ്ടായാൽ, ഡാറ്റാ പ്രൊട്ടക്ഷൻ ബോർഡിനെയും ബാധിക്കപ്പെട്ട വ്യക്തികളെയും ഫിഡ്യൂഷ്യറി നിർബന്ധമായും അറിയിക്കണം. ഇത് പില്ലർ 8-മായി (Audit Logs) ബന്ധപ്പെടുന്നു.
 
-### Consent Architecture
+### സമ്മതപത്ര ആർക്കിടെക്ചർ (The Consent Architecture)
 
-D P D P Act 2023-இன் கீழ் Consent: free, specific, informed, unconditional, மற்றும் unambiguous ஆக இருக்க வேண்டும். Pre-ticked box consent അല്ല. Terms and conditions-ல் buried ஆனது informed അല്ല. "We may use your data for various purposes" specific അല്ല.
+D P D P Act പ്രകാരം സമ്മതം എന്നത്: സ്വതന്ത്രവും (free), നിർദ്ദിഷ്ടവും (specific), അറിവോടെയുള്ളതും (informed), നിരുപാധികവും (unconditional), വ്യക്തവുമായ ഒന്നായിരിക്കണം (unambiguous). മുൻകൂട്ടി ടിക്ക് ചെയ്ത ബോക്സ് സമ്മതമല്ല. നിബന്ധനകൾക്കുള്ളിൽ ഒളിപ്പിച്ചുവെക്കുന്നത് അറിവോടെയുള്ള സമ്മതമല്ല. "പല ആവശ്യങ്ങൾക്കായി ഞങ്ങൾ ഡാറ്റ ഉപയോഗിച്ചേക്കാം" എന്നത് നിർദ്ദിഷ്ടമല്ല.
 
-Consent-നെ அடிப்படையாகக் கொண்டு personal data process ചെയ്യാൻும் A I சிஸ்டங்களுக்கு — most commercial A I அது — consent specific A I processing purpose-க்கு obtained ஆக வேண்டும். A I recommendation engine A I-based profiling-க்கு consent தேவைப்படுகிறது. A I HR tool A I-assisted assessment-க்கு consent தேவைப்படுகிறது. Basic account registration-க்கு obtained consent A I profiling-க்கு separate consent இல்லாமல் extend ചെയ്യാൻாது.
+സമ്മതത്തെ അടിസ്ഥാനമാക്കി പ്രവർത്തിക്കുന്ന A I സിസ്റ്റങ്ങൾക്ക്, ആ നിർദ്ദിഷ്ട A I പ്രോസസ്സിംഗിനായിത്തന്നെ പ്രത്യേകം സമ്മതം വാങ്ങിയിരിക്കണം. ഒരു റെക്കമൻഡേഷൻ എൻജിന് A I പ്രൊഫൈലിംഗിനായി പ്രത്യേക സമ്മതം വേണം. അക്കൗണ്ട് രജിസ്ട്രേഷനായി വാങ്ങിയ സമ്മതം കൊണ്ട് A I പ്രൊഫൈലിംഗ് നടത്താൻ കഴിയില്ല.
 
-[BRANCH: "Consent valid ஆக எது ஆக்குகிறது? Consent real എൻ്റെறு எப்படி தெரிந்து கொள்வது?"]
+[BRANCH: "ഒരു സമ്മതം സാധുവാകുന്നത് എപ്പോഴാണ്? അത് യഥാർത്ഥമാണെന്ന് എങ്ങനെ അറിയാം?"]
 → Alternative 2: ELI5
 
-### India-இன் Sector Regulators
+### ഇന്ത്യയിലെ മേഖലാ റെഗുലേറ്റർമാർ
 
-D P D P Act-க்கு மேல், India sector-specific A I governance requirements ഞാൻகு key regulators-இடமிருந்து ഉണ്ട്:
+D P D P Act-ന് പുറമെ, ഇന്ത്യയിലെ നാല് പ്രധാന റെഗുലേറ്റർമാരിൽ നിന്നുള്ള മേഖലാടിസ്ഥാനത്തിലുള്ള നിയമങ്ങൾ നിലവിലുണ്ട്:
 
-**R B I (Banks, NBFCs, payments):** Board-level A I governance, audit trail, explainability, model validation. R B I-இன் Master Direction on IT Governance 2021 all scheduled commercial banks மற்றும் select NBFCs-க்கு applies செய்கிறது. India-இன் banking sector India-ல் technology professionals-இன் largest employer — R B I-இன் A I governance requirements புரிந்து கொள்வது நேரடி career asset.
+**R B I (ബാങ്കുകൾ, എൻ ബി എഫ് സികൾ, പേയ്‌മെന്റുകൾ):** ബോർഡ് തലത്തിലുള്ള A I ഗവേണൻസ്, ഓഡിറ്റ് ട്രയൽ, എക്സ്പ്ലെയ്നബിലിറ്റി, മോഡൽ വാലിഡേഷൻ. R B I-ൻ്റെ Master Direction on IT Governance 2021 എല്ലാ കൊമേഴ്‌സ്യൽ ബാങ്കുകൾക്കും ബാധകമാണ്. ഇന്ത്യയിലെ ബാങ്കിംഗ് മേഖല സാങ്കേതിക പ്രൊഫഷണലുകളുടെ വലിയൊരു തൊഴിൽദാതാവാണ് — R B I-ൻ്റെ A I ഗവേണൻസ് നിയമങ്ങൾ മനസ്സിലാക്കുന്നത് നിങ്ങളുടെ കരിയറിന് വലിയ മുതൽക്കൂട്ടാണ്.
 
-**I R D A I (Insurance):** Board level-ல் Information Security Committee, A I சிஸ்டங்கள் உட்பட comprehensive information security framework, third-party A I providers-க்கு mandatory vendor assessment. Insurance A I fastest deployed ஆகும் sector — underwriting, claims, fraud detection, customer service.
+**I R D A I (ഇൻഷുറൻസ്):** ബോർഡ് തലത്തിലുള്ള ഇൻഫർമേഷൻ സെക്യൂരിറ്റി കമ്മിറ്റി, A I സിസ്റ്റങ്ങളെ ഉൾക്കൊള്ളുന്ന സുരക്ഷാ ചട്ടക്കൂട്, തേർഡ് പാർട്ടി A I വെണ്ടർമാർക്കുള്ള നിർബന്ധിത അസസ്‌മെന്റ്. ക്ലെയിം സെറ്റിൽമെന്റിലും ഫ്രോഡ് ഡിറ്റക്ഷനിലും ഇൻഷുറൻസ് മേഖലയിലാണ് A I ഏറ്റവും വേഗത്തിൽ വിന്യസിക്കപ്പെടുന്നത്.
 
-**S E B I (Capital markets):** A I/M L governance framework, kill switch, periodic model validation, disclosure. S E B I algorithmic trading systems-க்கு kill switches mandate செய்தது 2012-ல் — India-இன் most experienced A I regulator ஆக்கியது. Fintech அல்லது capital markets-നെ கருத்தில் கொண்டால், S E B I-இன் framework essential knowledge.
+**S E B I (മൂലധന വിപണി):** A I/M L ഗവേണൻസ് ചട്ടക്കൂട്, കിൽ സ്വിച്ച്, ഇടവേളകളിലുള്ള മോഡൽ വാലിഡേഷൻ, വെളിപ്പെടുത്തലുകൾ. 2012-ൽ തന്നെ അൽഗോരിതമിക് ട്രേഡിംഗിന് കിൽ സ്വിച്ച് നിർബന്ധമാക്കിയ S E B I ഇന്ത്യയിലെ ഏറ്റവും പരിചയസമ്പന്നനായ A I റെഗുലേറ്ററാണ്.
 
-**Companies Act + MCA (All registered companies):** A I உட்பட material risks-க்கு Director accountability. Section 166 (duty of care and diligence) மற்றும் Section 134 (board report on internal controls) A I material business risk ஆக apply ചെയ്യുന്നു. அதன் governance architecture മനസ്സിലാക്കാൻாமல் A I deployment approve ചെയ്യാൻும் director duty of diligence discharge ചെയ്യാൻாமல் இருக்கலாம்.
+**Companies Act + MCA (എല്ലാ രജിസ്റ്റർ ചെയ്ത കമ്പനികളും):** ഡയറക്ടർമാർക്ക് A I റിസ്കുകളിൽ നേരിട്ടുള്ള ബാധ്യതയുണ്ട്. സെക്ഷൻ 166 (ഡ്യൂട്ടി ഓഫ് കെയർ) പ്രകാരം, ഒരു A I വിന്യാസത്തിൻ്റെ ഗവേണൻസ് ആർക്കിടെക്ചർ മനസ്സിലാക്കാതെ അതിന് അനുമതി നൽകുന്ന ഒരു ഡയറക്ടർ തങ്ങളുടെ നിയമപരമായ കടമ നിർവ്വഹിക്കുന്നതിൽ പരാജയപ്പെടുന്നു.
 
-### India-இன் National A I Policy — Trajectory
+### ഇന്ത്യയുടെ ദേശീയ A I നയം — ഭാവി ദിശ
 
-India-ல் yet comprehensive A I-specific law இல்லை — E U A I Act enact செய்ததைப் போல. India-இன் current A I governance framework enacted D P D P Act, sector-specific regulations, மற்றும் NITI Aayog மற்றும் MeitY-இடமிருந்து advisory principles ஆகியவற்றை இணைக்கிறது.
+യൂറോപ്യൻ യൂണിയനെപ്പോലെ സമഗ്രമായ ഒരു പ്രത്യേക A I നിയമം ഇന്ത്യ ഇതുവരെ പാസ്സാക്കിയിട്ടില്ല. നിലവിൽ D P D P Act, മേഖലാ നിയമങ്ങൾ, NITI Aayog, MeitY എന്നിവയുടെ മാർഗ്ഗനിർദ്ദേശങ്ങൾ എന്നിവ ചേർന്നതാണ് ഇന്ത്യയുടെ സമീപനം.
 
-NITI Aayog-இன் "Responsible A I" document seven principles identify செய்கிறது: safety and reliability, equality and non-discrimination, privacy and security, transparency, accountability, மற்றும் protection of positive human values. இவை advisory — law അല്ല — ஆனால் India-இன் regulatory trajectory heading எங்கு உள்ளது എൻ്റെபதை சமிக்ஞை ചെയ്യുന്നു.
+NITI Aayog-ൻ്റെ "Responsible A I" രേഖ ഏഴ് തത്വങ്ങൾ മുന്നോട്ടുവെക്കുന്നു: സുരക്ഷയും വിശ്വാസ്യതയും, തുല്യതയും വിവേചനമില്ലായ്മയും, സ്വകാര്യതയും സുരക്ഷയും, സുതാര്യത, ഉത്തരവാദിത്തം, മാനുഷിക മൂല്യങ്ങളുടെ സംരക്ഷണം. ഇവ നിലവിൽ നിയമമല്ലെങ്കിലും, ഇന്ത്യയുടെ നിയമ നിർമ്മാണം ഏത് ദിശയിലേക്കാണ് പോകുന്നതെന്ന് ഇത് സൂചിപ്പിക്കുന്നു.
 
-Proposed Digital India Act India risk-based classification approach-നെ நோக்கி நகர்கிறது എൻ്റെறு கூறுகிறது — E U A I Act-നെ போல. ഈ trajectory புரிந்து கொள்வதன் professional advantage: நீங்கள் இன்று build ചെയ്യാൻும் governance architectures tomorrow-இன் requirements ஐ absorb ചെയ്യാൻ design செய்யப்படலாம், full rebuild இல்லாமல்.
+നിർദ്ദിഷ്ട Digital India Act യൂറോപ്യൻ മാതൃകയിലുള്ള റിസ്ക് അധിഷ്ഠിത സമീപനത്തിലേക്കാണ് നീങ്ങുന്നത്. ഇന്ന് നിങ്ങൾ നിർമ്മിക്കുന്ന ഗവേണൻസ് ആർക്കിടെക്ചറുകൾ നാളത്തെ നിയമങ്ങൾ വരുമ്പോൾ അടിമുടി മാറ്റാതെ തന്നെ ഉൾക്കൊള്ളാൻ കഴിയുന്ന രീതിയിൽ രൂപകൽപ്പന ചെയ്യണം.
 
-[BRANCH: "ഏത് regulator எனக்கு applies செய்கிறது? நான் ഏത് rules follow ചെയ്യാൻ வேண்டும் എൻ്റെறு எப்படி தெரிந்து கொள்வது?"]
+[BRANCH: "ഏത് റെഗുലേറ്ററാണ് എനിക്ക് ബാധകമാകുന്നത്? ഞാൻ ഏത് നിയമങ്ങളാണ് പാലിക്കേണ്ടതെന്ന് എങ്ങനെ അറിയാം?"]
 → Alternative 3: Examples
 
-### Closing — What to Think About Before Session 8
+### ഉപസംഹാരം — സെഷൻ 8-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-India-இன் A I-க்கான regulatory environment active, accelerating, மற்றும் consequential. D P D P Act law ஆகும். R B I, I R D A I, மற்றும் S E B I requirements in force ஆக ഉണ്ട്. ഈ landscape മനസ്സിലാക്കാൻும் professionals இன்று rare மற்றும் next decade valuable ஆக இருக்கும்.
+ഇന്ത്യയുടെ റെഗുലേറ്ററി പരിസ്ഥിതി സജീവവും, ശക്തവും, പ്രത്യാഘാതങ്ങളുള്ളതുമാണ്. D P D P Act നിലവിലുള്ള നിയമമാണ്. R B I, I R D A I, S E B I ചട്ടങ്ങൾ നിലവിലുണ്ട്. ഈ ലാൻഡ്‌സ്‌കേപ്പ് മനസ്സിലാക്കുന്ന പ്രൊഫഷണലുകൾക്ക് അടുത്ത ഒരു ദശാബ്ദക്കാലത്തേക്ക് വലിയ പ്രാധാന്യമുണ്ടാകും.
 
-மூன்று questions:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. Data Fiduciary மற்றும் Data Processor இடையே வித்தியாசம் എന്ത്? ஒரு company A I vendor ஐ பயன்படுத்தி அதன் customer data analyse செய்தால், Fiduciary யார், Processor யார்?
-2. A I சிஸ்டம் எப்படி design ചെയ്യാൻ வேண்டும் എൻ്റെபதை நேரடியாக affect ചെയ്യാൻும் மூன்று core D P D P Act obligations பெயரிடுங்கள்.
-3. ஒரு student சொல்கிறார்: "D P D P Act only big companies-க்கு applies செய்கிறது, customer data அதிகம் உள்ளவை." இது accurate ஆக உள்ளதா?
+1. Data Fiduciary-യും Data Processor-ഉം തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? ഒരു കമ്പനി ഉപഭോക്തൃ ഡാറ്റ വിശകലനം ചെയ്യാൻ ഒരു A I വെണ്ടറെ ഉപയോഗിക്കുമ്പോൾ, ആരാണ് ഫിഡ്യൂഷ്യറി, ആരാണ് പ്രൊസസ്സർ?
+2. ഒരു A I സിസ്റ്റം എങ്ങനെ രൂപകൽപ്പന ചെയ്യണമെന്ന് നേരിട്ട് സ്വാധീനിക്കുന്ന D P D P Act-ൻ്റെ മൂന്ന് പ്രധാന ബാധ്യതകൾ പറയുക.
+3. ഒരു വിദ്യാർത്ഥി പറയുന്നു: "D P D P Act വലിയ കമ്പനികൾക്ക് മാത്രമേ ബാധകമാകൂ." ഇത് ശരിയാണോ?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Data Fiduciary എൻ്റെறால் എന്ത്? அது எனக்கு എന്ത് அர்த்தம்?"
-> **Purpose:** restaurant analogy பயன்படுத்தி Fiduciary/Processor distinction விளக்கவும்
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എന്താണ് ഡാറ്റാ ഫിഡ്യൂഷ്യറി? എന്നെ സംബന്ധിച്ച് അതിൻ്റെ അർത്ഥമെന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു റെസ്റ്റോറന്റ് സാദൃശ്യത്തിലൂടെ ഫിഡ്യൂഷ്യറി/പ്രൊസസ്സർ വ്യത്യാസം വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ஒரு restaurant-ஐப் போல யோசித்துப் பாருங்கள்.
+ഒരു റെസ്റ്റോറന്റ് പോലെ ഇതിനെ ചിന്തിക്കുക.
 
-**Data Fiduciary** restaurant owner. Owner എന്ത് food serve ചെയ്യാൻ வேண்டும், ഏത് ingredients பயன்படுத்த வேண்டும், menu എന്ത് இருக்கும் എൻ്റെபதை தீர்மானிக்கிறார். Owner food-இன் quality மற்றும் safety-க்கு responsible ஆகும். ஒருவர் sick ஆனால், owner accountable ஆகும் — farmer അല്ല, delivery driver അല്ല, chef അല്ല. Owner primary responsibility bears செய்கிறார்.
+**Data Fiduciary** എന്നത് റെസ്റ്റോറന്റ് ഉടമയാണ്. എന്ത് ഭക്ഷണം വിളമ്പണം, ഏത് ചേരുവകൾ ഉപയോഗിക്കണം, മെനു എന്തായിരിക്കണം എന്ന് ഉടമ തീരുമാനിക്കുന്നു. ഭക്ഷണത്തിൻ്റെ ഗുണനിലവാരത്തിനും സുരക്ഷയ്ക്കും പൂർണ്ണ ഉത്തരവാദിത്തം ഉടമയ്ക്കാണ്. ആർക്കെങ്കിലും അസുഖം വന്നാൽ, കർഷകനെയോ, ഡെലിവറി ഡ്രൈവറെയോ അല്ല, ഉടമയെയാണ് നിയമപരമായി ചോദ്യം ചെയ്യുന്നത്.
 
-**Data Processor** chef. Chef owner-இன் instructions-க்கு கீழ் ingredients process செய்கிறார். Chef എന്ത് cook ചെയ്യാൻ வேண்டும் എൻ്റെறு decide ചെയ്യാൻாது — owner சொல்லும் அதை cook செய்கிறார். Food bad ஆனால், owner responsible ஆகும், chef അല്ല.
+**Data Processor** എന്നത് പാചകക്കാരനാണ് (chef). ഉടമയുടെ നിർദ്ദേശങ്ങൾക്കനുസരിച്ച് പാചകക്കാരൻ ചേരുവകൾ തയ്യാറാക്കുന്നു. എന്ത് പാചകം ചെയ്യണമെന്ന് അവർ തീരുമാനിക്കുന്നില്ല — ഉടമ പറയുന്നതാണ് അവർ ചെയ്യുന്നത്.
 
-இப்போது இதை A I-க்கு apply ചെയ്യാൻுங்கள். ஒரு வங்கி A I சிஸ்டம் deploy ചെയ്യാൻ முடிவு செய்கிறது, customer data analyse ചെയ്യാൻ. வங்கி Data Fiduciary ஆகும் — அது ഏത് data process ചെയ്യാൻ வேண்டும் மற்றும் ஏன் എൻ്റെறு தீர்மானிக்கிறது. சிஸ்டத்தை built செய்து operates ചെയ്യാൻும் A I vendor Data Processor ஆகும் — அது வங்கியின் instructions-க்கு கீழ் data process செய்கிறது.
+ഇനി ഇത് A I-ലേക്ക് ബാധകമാക്കുക. ഉപഭോക്തൃ ഡാറ്റ വിശകലനം ചെയ്യാൻ ഒരു ബാങ്ക് ഒരു A I സിസ്റ്റം വിന്യസിക്കാൻ തീരുമാനിക്കുന്നു. ഇവിടെ ബാങ്കാണ് Data Fiduciary — ഏത് ഡാറ്റ എന്തിന് പ്രോസസ്സ് ചെയ്യണമെന്ന് ബാങ്ക് തീരുമാനിക്കുന്നു. ആ സിസ്റ്റം നിർമ്മിച്ച് പ്രവർത്തിപ്പിക്കുന്ന A I വെണ്ടർ Data Processor ആണ് — അവർ ബാങ്കിൻ്റെ നിർദ്ദേശപ്രകാരം പ്രവർത്തിക്കുന്നു.
 
-A I சிஸ்டம் D P D P Act violate செய்தால் — சொல்ல, proper consent இல்லாமல் customer data பயன்படுத்தினால் — bank Data Protection Board fine ചെയ്യാൻும். Vendor അല്ല. ஏனெனில் வங்கி ആ data-നെ ആ வழியில் பயன்படுத்த முடிவு செய்தது.
+ആ സിസ്റ്റം D P D P Act ലംഘിച്ചാൽ — അനുമതിയില്ലാതെ ഡാറ്റ ഉപയോഗിച്ചാൽ — ഡാറ്റാ പ്രൊട്ടക്ഷൻ ബോർഡ് പിഴ ചുമത്തുന്നത് ബാങ്കിനാണ്, വെണ്ടർക്കല്ല. കാരണം ഡാറ്റ അങ്ങനെ ഉപയോഗിക്കാൻ തീരുമാനിച്ചത് ബാങ്കാണ്.
 
-ஆனால் vendor-ലേക്ക്ம் obligations ഉണ്ട്. Vendor data-നെ வங்கியின் instructions-க்கு கீழ் மட்டுமே process ചെയ്യാൻ வேண்டும், security safeguards implement ചെയ്യാൻ வேண்டும், மற்றும் bank-க்கு data principal rights requests respond ചെയ്യാൻ help ചെയ്യാൻ வேண்டும். இருவருக்கும் obligations ഉണ്ട്, Fiduciary-இன் more extensive ஆகும்.
+എന്നാൽ വെണ്ടർക്കും കടമകളുണ്ട്. ബാങ്കിൻ്റെ നിർദ്ദേശപ്രകാരം മാത്രമേ പ്രവർത്തിക്കാവൂ, സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കണം, ഉപഭോക്തൃ അവകാശങ്ങളോട് പ്രതികരിക്കാൻ ബാങ്കിനെ സഹായിക്കണം.
 
-Professional ஆக: A I deploy ചെയ്യാൻும் company-இல் நீங்கள் வேலை செய்தால், உங்கள் company almost always Data Fiduciary ஆகும். நீங்கள் primary legal accountability bears செய்கிறீர்கள். அதனால்தான் A I governance literacy முக்கியமாக உள்ளது — A I technically working மட்டும் അല്ല, compliant എൻ്റെறு ensure ചെയ്യാൻ நீங்கள் தான்.
+നിങ്ങൾ ഒരു കമ്പനിയിൽ A I വിന്യസിക്കുമ്പോൾ, നിങ്ങളുടെ കമ്പനിയാണ് മിക്കവാറും Data Fiduciary. പ്രാഥമിക നിയമപരമായ ബാധ്യത നിങ്ങൾക്കാണ്. അതുകൊണ്ടാണ് A I ഗവേണൻസ് സാക്ഷരത ഇത്രയധികം പ്രധാനമാകുന്നത് — സിസ്റ്റം പ്രവർത്തിക്കുന്നുണ്ടെന്ന് മാത്രമല്ല, നിയമപരമായി സുരക്ഷിതമാണെന്നും നിങ്ങൾ ഉറപ്പാക്കണം.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Consent valid ஆக எது ஆக்குகிறது? Consent real എൻ്റെறு எப்படி தெரிந்து கொள்வது?"
-> **Purpose:** D P D P Act-இன் கீழ் valid consent-നെ simplest terms-ல் விளக்கவும்
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു സമ്മതം സാധുവാകുന്നത് എപ്പോഴാണ്? അത് യഥാർത്ഥമാണെന്ന് എങ്ങനെ അറിയാം?"  
+> **ലക്ഷ്യം:** D P D P Act പ്രകാരമുള്ള സാധുവായ സമ്മതം ലളിതമായി വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Valid consent பற்றி யோசிக்க மிக எளிய வழி. அது ഈ ஐந்து விஷயங்கள் அனைத்தும் ஆக இருக்க வேண்டும்:
+സാധുവായ ഒരു സമ്മതത്തിന് ഈ അഞ്ച് കാര്യങ്ങളും ഉണ്ടായിരിക്കണം:
 
-**Free** — நீங்கள் forced அல்லது tricked ஆகவில்லை. ஒரு company சொல்கிறது "agree to our terms or we'll delete your account" — அது free consent അല്ല.
+**Free (സ്വതന്ത്രം)** — നിങ്ങളെ ആരും നിർബന്ധിക്കുകയോ കബളിപ്പിക്കുകയോ ചെയ്തിട്ടില്ല. "ഈ നിബന്ധനകൾ അംഗീകരിച്ചില്ലെങ്കിൽ ഞങ്ങൾ നിങ്ങളുടെ അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്യും" എന്ന് പറയുന്നത് സ്വതന്ത്ര സമ്മതമല്ല.
 
-**Specific** — நீங்கள் exactly എന്ത് ஒப்புக்கொள்கிறீர்கள் എൻ്റെறு தெரியும். "We may use your data for various purposes" specific അല്ല. "We use your purchase history to recommend products you might like" specific ஆகும்.
+**Specific (നിർദ്ദിഷ്ടം)** — നിങ്ങൾ എന്തിനാണ് സമ്മതിക്കുന്നതെന്ന് വ്യക്തമായി അറിയാം. "പല ആവശ്യങ്ങൾക്കായി ഞങ്ങൾ വിവരങ്ങൾ ഉപയോഗിച്ചേക്കാം" എന്നത് തെറ്റാണ്. "നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ട ഉൽപ്പന്നങ്ങൾ ശുപാർശ ചെയ്യാൻ നിങ്ങളുടെ പർച്ചേസ് വിവരങ്ങൾ ഞങ്ങൾ ഉപയോഗിക്കുന്നു" എന്നത് കൃത്യമാണ്.
 
-**Informed** — நீங்கள் actually എന്ത് consenting செய்கிறீர்கள் എൻ്റെறு புரிந்து கொள்கிறீர்கள். Consent request 40 pages of terms and conditions-ல் fine print-ல் buried ஆக இருந்தால், அது informed അല്ല. Clear, plain-language explanation ஆக இருந்தால், அது informed ஆகும்.
+**Informed (അറിവോടെയുള്ളത്)** — എന്തിനാണ് സമ്മതിക്കുന്നതെന്ന് നിങ്ങൾക്ക് യഥാർത്ഥത്തിൽ മനസ്സിലായിട്ടുണ്ട്. 40 പേജുള്ള ചെറു അക്ഷരങ്ങൾക്കിടയിൽ ഒളിപ്പിച്ചുവെക്കുന്നത് അറിവോടെയുള്ളതല്ല. ലളിതമായ ഭാഷയിൽ വ്യക്തമാക്കുന്നതാണ് ശരി.
 
-**Unconditional** — ஒன்றுக்கு consent மற்றொன்றுக்கு bundled ஆக வராது. Account create செய்வதற்கு consent A I profiling-க்கு automatically include ചെയ്യാൻாது. ஒவ்வொரு purpose-ലേക്ക്ம் அதன் சொந்த consent தேவைப்படுகிறது.
+**Unconditional (നിരുപാധികം)** — ഒരു കാര്യത്തിനുള്ള സമ്മതം മറ്റൊന്നിനൊപ്പം ചേർത്ത് കെട്ടിവെയ്ക്കാൻ പാടില്ല. അക്കൗണ്ട് തുറക്കാനുള്ള അനുമതി സ്വയമേവ A I പ്രൊഫൈലിംഗിനുള്ള അനുമതിയാകുന്നില്ല. ഓരോ ആവശ്യത്തിനും വെവ്വേറെ സമ്മതം വേണം.
 
-**Unambiguous** — நீங்கள் clearly agreed. Pre-ticked box ambiguous അല്ല — அது consent-க்கு எதிரானது. நீங்கள் actively ஒரு விஷயம் ചെയ്യാൻ வேண்டும் — "I agree" click செய்யவும், box check செய்யவும், sign செய்யவும் — நீங்கள் consented എൻ്റെறு காட்ட.
+**Unambiguous (വ്യക്തം)** — നിങ്ങൾ വ്യക്തമായി സമ്മതിച്ചിട്ടുണ്ട്. മുൻകൂട്ടി ടിക്ക് ചെയ്ത ബോക്സ് സമ്മതമല്ല. നിങ്ങൾ സ്വമേധയാ "I Agree" എന്ന് ക്ലിക്ക് ചെയ്യുകയോ ടിക്ക് ചെയ്യുകയോ വേണം.
 
-A I-க்கான key insight: ஒரு company account sign up ചെയ്യുന്നபோது உங்கள் data collect செய்தால், பின்னர் ആ data-നെ A I-க்கு train ചെയ്യാൻ பயன்படுத்தினால் — credit scoring, job screening, medical risk assessment — அது ஒரு separate purpose. Account-signup consent அதை cover ചെയ്യാൻாது. Company A I processing-க்கு separate, specific consent தேவைப்படுகிறது.
-
-India-ல் பெரும்பாலான companies இதை இன்னும் resolve செய்யவில்லை. A I already running ஆக உள்ளது. Consent architecture basic data collection-க்கு designed செய்யப்பட்டது, A I processing-க்கு അല്ല. ആ gap closing എൻ്റെபது India-ல் across D P D P Act compliance teams-க்கு right now active work.
+A I-ൽ ഇത് ഓർക്കുക: അക്കൗണ്ട് തുറക്കാൻ ഉപഭോക്താവ് നൽകിയ ഡാറ്റ എടുത്ത്, പിന്നീട് അവർക്കെതിരെ ക്രെഡിറ്റ് സ്കോറിംഗിനോ റിസ്ക് അസസ്‌മെന്റിനോ ഒരു A I പരിശീലിപ്പിക്കാൻ ഉപയോഗിച്ചാൽ, അത് മറ്റൊരു ആവശ്യമാണ്. അതിന് പ്രത്യേക സമ്മതം ആവശ്യമാണ്.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "ഏത് regulator எனக்கு applies செய்கிறது? நான் ഏത് rules follow ചെയ്യാൻ வேண்டும் എൻ്റെறு எப்படி தெரிந்து கொள்வது?"
-> **Purpose:** different organisations-க்கான regulatory mapping-இன் worked examples
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഏത് റെഗുലേറ്ററാണ് എനിക്ക് ബാധകമാകുന്നത്? ഞാൻ ഏത് നിയമങ്ങളാണ് പാലിക്കേണ്ടതെന്ന് എങ്ങനെ അറിയാം?"  
+> **ലക്ഷ്യം:** വ്യത്യസ്ത സ്ഥാപനങ്ങൾക്കുള്ള റെഗുലേറ്ററി മാപ്പിംഗിൻ്റെ ഉദാഹരണങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ഞാൻகு organisations இங்கே, மற்றும் அவற்றின் applicable regulatory frameworks எப்படி map செய்யப்படும்:
+നാല് വ്യത്യസ്ത സ്ഥാപനങ്ങളുടെ റെഗുലേറ്ററി മാപ്പിംഗ് ഇതാ:
 
-**1. A I-powered personal loan processing வழங்கும் ஒரு private sector bank.**
-Applicable regulators: **R B I + D P D P Act + Companies Act.** R B I-இன் Master Direction on IT Governance board-level A I governance, audit trails, மற்றும் explainability தேவைப்படுகிறது. D P D P Act applies செய்கிறது, ஏனெனில் A I personal data process செய்கிறது. Companies Act applies செய்கிறது, ஏனெனில் A I directors account for ചെയ്യാൻ வேண்டிய material operational risk ஆகும்.
+**1. A I വായ്പാ പരിശോധന നടത്തുന്ന ഒരു സ്വകാര്യ ബാങ്ക്:**  
+ബാധകമായ ചട്ടങ്ങൾ: **R B I + D P D P Act + Companies Act.** R B I-ൻ്റെ Master Direction പ്രകാരം ബോർഡ് തല ഗവേണൻസും, ഓഡിറ്റ് ട്രയലുകളും, എക്സ്പ്ലെയ്നബിലിറ്റിയും വേണം. ഉപഭോക്തൃ ഡാറ്റ ഉള്ളതിനാൽ D P D P Act ബാധകമാണ്. ഡയറക്ടർമാരുടെ ബാധ്യത കാരണം Companies Act ബാധകമാണ്.
 
-**2. A I diagnostics-നെ B 2 B service ஆக hospitals-க்கு வழங்கும் ஒரு Series B health-tech startup.**
-Applicable regulators: **D P D P Act + Companies Act.** Health data D P D P Act-இன் கீழ் sensitive personal data ஆகும் — அனைத்து ஏழு obligations apply ചെയ്യുന്നു. India-ல் healthcare-specific A I framework currently இல்லை — அது ஒரு regulatory gap. Startup D P D P Act-നെ comply ചെയ്യാൻ வேண்டும் மற்றும் அதன் governance architecture future healthcare A I regulations absorb ചെയ്യാൻ robust enough ஆக உள்ளது എൻ്റെறு ensure ചെയ്യാൻ வேண்டும்.
+**2. ആശുപത്രികൾക്ക് A I ഡയഗ്നോസ്റ്റിക്സ് നൽകുന്ന ഒരു ഹെൽത്ത്-ടെക് സ്റ്റാർട്ടപ്പ്:**  
+ബാധകമായ ചട്ടങ്ങൾ: **D P D P Act + Companies Act.** ആരോഗ്യ വിവരങ്ങൾ സെൻസിറ്റീവ് ഡാറ്റയാണ് — D P D P Act-ൻ്റെ എല്ലാ ഏഴ് ബാധ്യതകളും ബാധകമാണ്. നിലവിൽ പ്രത്യേകം ഹെൽത്ത് കെയർ A I ചട്ടക്കൂടുകൾ ഇന്ത്യയിലില്ല — ഇതൊരു വിടവാണ്.
 
-**3. A I-നെ motor vehicle claims assessment-க்கு பயன்படுத்தும் ஒரு general insurance company.**
-Applicable regulators: **I R D A I + D P D P Act + Companies Act.** I R D A I-இன் Information and Cyber Security Guidelines 2023 Information Security Committee, comprehensive security framework, மற்றும் vendor assessment தேவைப்படுகிறது. D P D P Act customer claim data-க்கு applies செய்கிறது. Companies Act director accountability-க்கு applies செய்கிறது.
+**3. മോട്ടോർ ക്ലെയിമുകൾക്കായി A I ഉപയോഗിക്കുന്ന ഒരു ഇൻഷുറൻസ് കമ്പനി:**  
+ബാധകമായ ചട്ടങ്ങൾ: **I R D A I + D P D P Act + Companies Act.** I R D A I-ൻ്റെ ഇൻഫർമേഷൻ സെക്യൂരിറ്റി മാർഗ്ഗനിർദ്ദേശങ്ങൾ പ്രകാരം സുരക്ഷാ സമിതിയും വെണ്ടർ അസസ്‌മെന്റും നിർബന്ധമാണ്.
 
-**4. A I-നെ production quality control-க்கு deploy ചെയ്യാൻும் ஒரு listed manufacturing company.**
-Applicable regulators: **Companies Act + S E B I LODR + D P D P Act.** Listed company ஆக, S E B I-இன் Listing Obligations and Disclosure Requirements apply ചെയ്യുന്നു. Companies Act director accountability-க்கு applies செய்கிறது. D P D P Act applies செய்கிறது, employee அல்லது customer data A I-ல் process செய்யப்பட்டால்.
+**4. ഉൽപ്പാദന നിലവാരം പരിശോധിക്കാൻ A I ഉപയോഗിക്കുന്ന ഒരു ലിസ്റ്റഡ് മാനുഫാക്ചറിംഗ് കമ്പനി:**  
+ബാധകമായ ചട്ടങ്ങൾ: **Companies Act + S E B I LODR + D P D P Act.** ലിസ്റ്റ് ചെയ്ത കമ്പനിയായതിനാൽ S E B I ബാധകമാണ്. ജീവനക്കാരുടെ വിവരങ്ങൾ ഉപയോഗിക്കുന്നുണ്ടെങ്കിൽ D P D P Act ബാധകമാകും.
 
-Key insight: **D P D P Act மற்றும் Companies Act near-universal.** India-ல் almost every A I deployment-க்கு அவை apply ചെയ്യുന്നു. Sector-specific frameworks — R B I, I R D A I, S E B I — industry-നെ பொறுத்து layers add ചെയ്യുന്നു. Sector framework satisfy ചെയ്യാൻும் A I governance architecture almost always D P D P Act baseline-നെ விட satisfies செய்கிறது — vice versa അല്ല.
+പ്രധാന തത്വം: **D P D P Act-ഉം Companies Act-ഉം സാർവ്വത്രികമാണ്.** ഇന്ത്യയിലെ ഏതാണ്ട് എല്ലാ A I വിന്യാസങ്ങൾക്കും അവ ബാധകമാണ്. മേഖലാ റെഗുലേറ്റർമാർ അതിനു മുകളിൽ അധിക നിബന്ധനകൾ വെക്കുന്നു.
 
 ---
 
@@ -194,9 +192,9 @@ Key insight: **D P D P Act மற்றும் Companies Act near-universal.**
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Data Fiduciary എൻ്റെறால் എന്ത്? அது எனக்கு എന്ത് அர்த்தம்?" | After "Why Regulation Exists" — before D P D P Act Obligations | Alt 1: Analogy |
-| 2 | "Consent valid ஆக எது ஆக்குகிறது? Consent real എൻ്റെறு எப்படி தெரிந்து கொள்வது?" | After Consent Architecture — before Sector Regulators | Alt 2: ELI5 |
-| 3 | "ഏത് regulator எனக்கு applies செய்கிறது? நான் ഏത് rules follow ചെയ്യാൻ வேண்டும் എൻ്റെறு எப்படி தெரிந்து கொள்வது?" | After National A I Policy — before Closing | Alt 3: Examples |
+| 1 | "എന്താണ് ഡാറ്റാ ഫിഡ്യൂഷ്യറി? എന്നെ സംബന്ധിച്ച് അതിൻ്റെ അർത്ഥമെന്താണ്?" | After "എന്തുകൊണ്ട് A I-ക്ക് നിയന്ത്രണങ്ങൾ" — before D P D P Act പ്രധാന ബാധ്യതകൾ | Alt 1: Analogy |
+| 2 | "ഒരു സമ്മതം സാധുവാകുന്നത് എപ്പോഴാണ്? അത് യഥാർത്ഥമാണെന്ന് എങ്ങനെ അറിയാം?" | After സമ്മതപത്ര ആർക്കിടെക്ചർ — before മേഖലാ റെഗുലേറ്റർമാർ | Alt 2: ELI5 |
+| 3 | "ഏത് റെഗുലേറ്ററാണ് എനിക്ക് ബാധകമാകുന്നത്? ഞാൻ ഏത് നിയമങ്ങളാണ് പാലിക്കേണ്ടതെന്ന് എങ്ങനെ അറിയാം?" | After ദേശീയ A I നയം — before ഉപസംഹാരം | Alt 3: Examples |
 
 ---
 
@@ -204,4 +202,4 @@ Key insight: **D P D P Act மற்றும் Companies Act near-universal.**
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
