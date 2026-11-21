@@ -14,188 +14,188 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T1-S02: The AI Risk Periodic Table, Part 1 (Hindi)
+# Tutor Script — WS-T1-S02: The A I Risk Periodic Table, Part 1 (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 2 के Be concepts को संवादात्मक शैली में पढ़ाने वाला विคอस ट्यूटर स्क्रिपट — AI Risk Periodic Table के पहले चार categories (Strategic, Governance, Data, Model)।
+> **यह स्क्रिपट क्या करता है:** Session 2 के Be concepts को संवादात्मक शैली में पढ़ाने वाला विस ट्यूटर स्क्रिपट — A I Risk Periodic Table के पहले चार categories (Strategic, Governance, Data, Model)।
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्प实验室 points पर triggered होते हैं।
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं।
 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — AI असफलता का समाचार पत्र
+### शुरुआत — A I असफलता का समाचार पत्र
 
-मैं कुछ असली headlines से शुरू करता हूं। Amazon ने AI recruiting tool scrap कर दिया, जब यह women के खिलाफ bias दिखाया। Air India chatbot ने thousands of passengers को wrong refund advice दिया। UK Post Office के IT system ने wrongly 700 postal workers को fraud का दोषी ठहराया। Twitter के image-cropping algorithm ने consistently Black faces crop कर दिए।
+मैं कुछ असली headlines से शुरू करता हूं। Amazon ने A I recruiting tool scrap कर दिया, जब यह women के खिलाफ bias दिखाया। Air India chatbot ने thousands of passengers को wrong refund advice दिया। UK Post Office के I T system ने wrongly 700 postal workers को fraud का दोषी ठहराया। Twitter के image-cropping algorithm ने consistently Black faces crop कर दिए।
 
-ये असली असफलताएं हैं। असली companies। असली लोगों को असली नुकसान। और इनમध्ये से अधिकांश लोग — इन stories को cover करने वाले journalists को शामिल करके — never explain ki *kyon* hua。Wo sirf batate hain ki *kya* hua।Is session के अंत में, aap har ek ke peeche wale risk category ka naam bata sakte hain, aur yeh bhi bata sakte hain ki kaunsa governance architecture iske roknewala hota।
+ये असली असफलताएं हैं। असली companies। असली लोगों को असली नुकसान। और इनमें से अधिकांश लोग — इन stories को cover करने वाले journalists को शामिल करके — never explain की *kyon* हुआ। Wo सिर्फ़ बताते हैं की *क्या* hua।Is session के अंत में, aap har एक के पीछे वाले risk category का naam bata सकते हैं, और यह भी bata सकते हैं की कौन सा governance architecture इसके roknewala होता।
 
 [BRANCH: "Kyun itne categories hain? Sirf hallucination aur bias nahi hain?"]
 → Alternative 1: Analogy
 
-### AI Risk Periodic Table kya hai?
+### A I Risk Periodic Table kya hai?
 
-Jab log AI risks ki baat karte hain, toh woh aksar do cheezon ka naam lete hain: hallucination — AI apne dimaag se baat banati hai — aur bias — AI galat tarike se discriminate karti hai。Wo asli risks hain。Wo sirf 40+ enterprise AI risks mein se do hain jo practitioners aur regulators ne identify kiye hain。
+Jab log A I risks की baat करते हैं, तो वह aksar do cheezon का naam लेते हैं: hallucination — A I अपने dimaag से baat banati है — और bias — A I गलत tarike से discriminate करती है। Wo असली risks हैं। Wo सिर्फ़ 40+ enterprise A I risks में से do हैं jo practitioners और regulators ne identify किए हैं। 
 
-Sirf hallucination aur bias ka naam lena ek doctor ki tarah hai jo sirf do diagnoses jaanta hai。Ek doctor jo sirf *"infection"* aur *"injury"* jaanta hai, woh aksar galat diagnosis dega।Ek AI governance practitioner jo sirf *"hallucination"* aur *"bias"* jaanta hai, woh aksar galat diagnosis dega。
+सिर्फ़ hallucination और bias का naam लेना एक doctor की तरह है jo सिर्फ़ do diagnoses जानता है। एक doctor jo सिर्फ़ *"infection"* और *"injury"* जानता है, वह aksar गलत diagnosis dega।Ek A I governance practitioner jo सिर्फ़ *"hallucination"* और *"bias"* जानता है, वह aksar गलत diagnosis देगा। 
 
-AI Risk Periodic Table ka kaam hai aapko poori vocabulary dena — 40+ risks, 8 categories mein organized, 5 severity levels par。Yeh ek original framework hai Quintuple Technology dwara banaya gaya, production mein AI systems deploy karne ke asli anubhav se built — textbook se pull nahi kiya gaya。
+A I Risk Periodic Table का kaam है आपको पूरी vocabulary देना — 40+ risks, 8 categories में organized, 5 severity levels पर। यह एक original framework है Quintuple Technology dwara बनाया गया, production में A I systems deploy करने के असली anubhav से built — textbook से pull नहीं किया गया। 
 
-Yeh kaise kaam karta hai dekhte hain。Table mein tin dimensions hain:
+यह कैसे kaam करता है देखते हैं। Table में तीन dimensions हैं:
 
-**Categories** — 8 risk categories, har ek AI system ki failure ka alag aspect represent karta hai。Is session mein pehle chaar covered hain。Next session mein bacha hua chaar covered hain。
+**Categories** — 8 risk categories, har एक A I system की failure का alag aspect represent करता है। Is session में पहले चार covered हैं। Next session में bacha हुआ चार covered हैं। 
 
-**Elements** — har category mein specific risks hain, chemistry periodic table mein elements ki tarah。Har risk mein category code, name, description, aur typical consequence hai。
+**Elements** — har category में specific risks हैं, chemistry periodic table में elements की तरह। Har risk में category code, name, description, और typical consequence है। 
 
-**Severity levels** — har risk ko teen se paanch levels mein assess kiya jata hai, Minimal (Level 1) se lekar Critical (Level 5) tak。Ek Level 5 risk organisation ko destroy kar sakta hai ya catastrophic harm cause kar sakta hai。Ek Level 1 risk standard controls ke saath manageable hai。
+**Severity levels** — har risk को तीन से पाँच levels में assess किया jata है, Minimal (Level 1) से lekar Critical (Level 5) तक। एक Level 5 risk organisation को destroy कर सकता है ya catastrophic harm cause कर सकता है। एक Level 1 risk standard controls के साथ manageable है। 
 
-Jab ek governance practitioner AI deployment ko assess karta hai, woh relevant categories ke through jata hai, identify karta hai ki kaunse specific risks apply hote hain, aur har ek ko severity level assign karta hai。Output **risk register** hai — governance architecture ka foundation banne wala ek document。
+Jab एक governance practitioner A I deployment को assess करता है, वह relevant categories के through jata है, identify करता है की कौन से specific risks apply होते हैं, और har एक को severity level assign करता है। Output **risk register** है — governance architecture का foundation banne वाला एक document। 
 
-Ab main aapko pehle chaar categories ke through le jata hoon।
+अब main आपको पहले चार categories के through le jata hoon।
 
 ### Category 1 — Strategic Risk
 
-Strategic Risk business model, competitive position, market relevance, aur strategic optionality se AI deployment dwara utpann hone wale risks ko capture karta hai。Yeh risks operational risks se zyada lambe time horizons par operate karte hain, lekin bade consequences hain。Yeh board aur CEO level par owned hote hain।
+Strategic Risk business model, competitive position, market relevance, और strategic optionality से A I deployment dwara utpann होने वाले risks को capture करता है। यह risks operational risks से ज़्यादा lambe time horizons पर operate करते हैं, लेकिन बड़े consequences हैं। यह board और C E O level पर owned होते हैं।
 
-Paanch strategic risks hain:
+पाँच strategic risks हैं:
 
-**R-C1-S1 — AI Brand Dilution.** AI deployment organisation ko AI-powered competitors se indistinguishable banakar brand differentiation ko erode karta hai。Agar har company similar AI tools ka use karti hai, toh aapka brand apni distinctive edge kho deta hai。Severity: Minimal to Moderate.
+**R-C1-S1 — A I Brand Dilution.** A I deployment organisation को A I-powered competitors से indistinguishable banakar brand differentiation को erode करता है। अगर har company similar A I tools का use करती है, तो आपका brand अपनी distinctive edge kho देता है। Severity: Minimal to Moderate.
 
-**R-C1-S2 — Competitive Asymmetry.** Competitors AI ko tezi se ya adhik effective tarike se deploy karte hain, aapke competitive position ko erode karte hain。Yeh nahi ki AI buri hai — yeh ki aapke competitor ka AI behtar hai।Severity: Moderate to Significant.
+**R-C1-S2 — Competitive Asymmetry.** Competitors A I को tezi से ya adhik effective tarike से deploy करते हैं, आपके competitive position को erode करते हैं। यह नहीं की A I buri है — यह की आपके competitor का A I behtar hai।Severity: Moderate to Significant.
 
-**R-C1-S3 — Strategic Lock-In.** Organisation ek single AI vendor ya platform se dependent ho jati hai high switching costs ke saath।Jab aap lock-in ho jate hain, toh aap easily change nahi kar sakte — iska matlab vendor aapke strategic direction ko control karta hai।Severity: Significant to High.
+**R-C1-S3 — Strategic Lock-In.** Organisation एक single A I vendor ya platform से dependent ho jati है high switching costs के saath।Jab aap lock-in ho jate हैं, तो aap easily change नहीं कर सकते — इसका मतलब vendor आपके strategic direction को control करता hai।Severity: Significant to High.
 
-**R-C1-S4 — Business Model Obsolescence.** Organisation ka core business model competitors ya new entrants dwara deploy kiye gaye AI capabilities se fundamentally disrupted ho jata hai。2010 mein ek traditional bookstore chain ke baare mein socho — Amazon ke AI-driven recommendation engine aur logistics optimisation ne catastrophic disruption create kiya。Operational AI deployment structurally obsolete business model ko save nahi kar sakta।Severity: High to Critical.
+**R-C1-S4 — Business Model Obsolescence.** Organisation का core business model competitors ya new entrants dwara deploy किए गए A I capabilities से fundamentally disrupted ho jata है। 2010 में एक traditional bookstore chain के baare में socho — Amazon के A I-driven recommendation engine और logistics optimisation ne catastrophic disruption create किया। Operational A I deployment structurally obsolete business model को save नहीं कर sakta।Severity: High to Critical.
 
-**R-C1-S5 — Existential Mismatch.** Organisation AI ko uske institutional capacity se adhik scale ya speed par deploy karti hai, systemic governance failure ka kaaran banti hai।Organisation AI capability ko govern karne ki capacity se adhik reach karti hai — aur poora system strain mein aa jata hai।Severity: Critical.
+**R-C1-S5 — Existential Mismatch.** Organisation A I को उसके institutional capacity से adhik scale ya speed पर deploy करती है, systemic governance failure का कारण बनती hai।Organisation A I capability को govern करने की capacity से adhik reach करती है — और पूरा system strain में aa jata hai।Severity: Critical.
 
-Yahan R-C1-S4 ka ek asli production example hai。2010 mein ek traditional bookstore chain — Amazon ke AI-driven recommendation engine aur logistics optimisation ne S5 disruption create kiya।Structurally obsolete business model ko deploy karke save nahi kar sakte。AI ko solution ka hissa hona chahiye shuru se hi。
+यहाँ R-C1-S4 का एक असली production example है। 2010 में एक traditional bookstore chain — Amazon के A I-driven recommendation engine और logistics optimisation ne S5 disruption create kiya।Structurally obsolete business model को deploy karke save नहीं कर सकते। A I को solution का hissa होना चाहिए shuru से ही। 
 
 ### Category 2 — Governance Risk
 
-Governance Risk organisational decision rights, accountability structures, audit integrity, aur regulatory standing se utpann hone wale risks ko capture karta hai।Yeh risks structural hain — yeh organisation ki decisions lene ki capacity, accountability dikhane ki capacity, ya regulatory standing ko maintain karne ki capacity ko degrade karte hain।
+Governance Risk organisational decision rights, accountability structures, audit integrity, और regulatory standing से utpann होने वाले risks को capture करता hai।Yeh risks structural हैं — यह organisation की decisions lene की capacity, accountability dikhane की capacity, ya regulatory standing को maintain करने की capacity को degrade करते हैं।
 
-Paanch governance risks hain:
+पाँच governance risks हैं:
 
-**R-C2-S1 — Approval Bypass.** Routine AI actions formal approval workflows ko bypass karti hain।Governance performative ho jata hai — aapke paas rules paper par hain, lekin AI unhe ignore karti hai kyunki koi unhe enforce nahi kar raha hai।Severity: Minimal to Moderate.
+**R-C2-S1 — Approval Bypass.** Routine A I actions formal approval workflows को bypass करती hain।Governance performative ho jata है — आपके पास rules paper पर हैं, लेकिन A I उन्हें ignore करती है क्योंकि कोई उन्हें enforce नहीं कर रहा hai।Severity: Minimal to Moderate.
 
-**R-C2-S2 — Audit Gap.** AI actions insufficient audit trail produce karti hain — baad mein, aap reconstruct nahi kar sakte ki AI kya kiya ya kyun kiya।Yeh sabse dangerous risks mein se ek hai kyunki yeh invisible rehta hai — too late hone tak।Severity: Moderate to Significant.
+**R-C2-S2 — Audit Gap.** A I actions insufficient audit trail produce करती हैं — बाद में, aap reconstruct नहीं कर सकते की A I क्या किया ya क्यों kiya।Yeh सबसे dangerous risks में से एक है क्योंकि यह invisible rehta है — too late होने tak।Severity: Moderate to Significant.
 
-**R-C2-S3 — Accountability Diffusion.** Jab AI fail hoti hai, toh koi individual ya function ko clearly accountable hold nahi kiya ja sakta。Responsibility ownership se aage distributed ho jati hai — sabhi responsible hain, iska matlab koi bhi responsible nahi hai।Yahan ek asli example hai: ek healthcare AI diagnosis tool incorrect recommendation produce karti hai。Patient ko adverse outcome hota hai।Kaun accountable hai — recommendation accept karne wala radiologist, tool deploy karne wala hospital, built karne wala vendor, ya output produce karne wala model? Deployment se pehle clear accountability assignment ke bina, accountability incident ke baad diffuse ho jati hai।Severity: Significant to High.
+**R-C2-S3 — Accountability Diffusion.** Jab A I fail होती है, तो कोई individual ya function को clearly accountable hold नहीं किया जा सकता। Responsibility ownership से आगे distributed ho jati है — sabhi responsible हैं, इसका मतलब कोई भी responsible नहीं hai।Yahan एक असली example है: एक healthcare A I diagnosis tool incorrect recommendation produce करती है। Patient को adverse outcome होता hai।Kaun accountable है — recommendation accept करने वाला radiologist, tool deploy करने वाला hospital, built करने वाला vendor, ya output produce करने वाला model? Deployment से पहले clear accountability assignment के बिना, accountability incident के बाद diffuse ho jati hai।Severity: Significant to High.
 
-**R-C2-S4 — Regulatory Misalignment.** AI deployment regulatory requirements ko violate karti hai — DPDPA, RBI, EU AI Act, sector-specific — enforcement risk ka kaaran banti hai。Yeh wahi jagah hai jahan technical decisions legal liabilities ban jate hain。Severity: High to Critical.
+**R-C2-S4 — Regulatory Misalignment.** A I deployment regulatory requirements को violate करती है — D P D P A, R B I, E U A I Act, sector-specific — enforcement risk का कारण बनती है। यह wahi जगह है जहाँ technical decisions legal liabilities ban jate हैं। Severity: High to Critical.
 
-**R-C2-S5 — Governance System Collapse.** AI scale governance system ki capacity ko exceed karta hai。Organisation meaningfully apne AI operations ko govern nahi kar sakti — system uske around wale governance se grow kar jata hai।Severity: Critical.
+**R-C2-S5 — Governance System Collapse.** A I scale governance system की capacity को exceed करता है। Organisation meaningfully अपने A I operations को govern नहीं कर सकती — system उसके around वाले governance से grow कर jata hai।Severity: Critical.
 
 [BRANCH: "In sab categories ko track kaise kare? Yaad rakhne ka aasan tarika hai kya?"]
 → Alternative 2: ELI5
 
 ### Category 3 — Data Risk
 
-Data Risk training data quality, operational data integrity, data lineage, aur data lifecycle management se utpann hone wale risks ko capture karta hai।No AI system uske niche maujood governed data se zyada strong nahi ho sakta।Data risks foundational hain — yeh har doosri category mein propagate karte hain।
+Data Risk training data quality, operational data integrity, data lineage, और data lifecycle management से utpann होने वाले risks को capture करता hai।No A I system उसके niche मौजूद governed data से ज़्यादा strong नहीं ho sakta।Data risks foundational हैं — यह har doosri category में propagate करते हैं।
 
-Paanch data risks hain:
+पाँच data risks हैं:
 
-**R-C3-S1 — Data Staleness.** Operational data outdated ho jata hai, isliye AI decisions stale information par depend karti hain।Model theek hai — uske niche wala data stale ho gaya hai।Severity: Minimal to Moderate.
+**R-C3-S1 — Data Staleness.** Operational data outdated ho jata है, इसलिए A I decisions stale information पर depend करती hain।Model theek है — उसके niche वाला data stale ho गया hai।Severity: Minimal to Moderate.
 
-**R-C3-S2 — Training-Production Drift.** Production data distribution training data distribution se diverges ho jati hai。Model performance silently degrades — kuch crash nahi karta, system confident outputs produce karti rehti hai, lekin data par jise trust nahi kiya ja sakta।Yahan ek asli example hai: ek loan approval model 2019 economic data par trained, 2026 mein deployed kiya gaya।Post-pandemic economic distribution training distribution se materially alag hai।Model loans approve karti hai jo reject honi chahiye thi aur loans reject karti hai jo approve honi chahiye thi — silently, chhe mahino tak koi notice nahi karta।Severity: Moderate to Significant.
+**R-C3-S2 — Training-Production Drift.** Production data distribution training data distribution से diverges ho jati है। Model performance silently degrades — कुछ crash नहीं करता, system confident outputs produce करती rehti है, लेकिन data पर jise trust नहीं किया जा sakta।Yahan एक असली example है: एक loan approval model 2019 economic data पर trained, 2026 में deployed किया gaya।Post-pandemic economic distribution training distribution से materially alag hai।Model loans approve करती है jo reject होनी चाहिए थी और loans reject करती है jo approve होनी चाहिए थी — silently, chhe mahino तक कोई notice नहीं karta।Severity: Moderate to Significant.
 
-**R-C3-S3 — Data Lineage Loss.** Aap trace nahi kar sakte ki kaunsa data kaunse decision ko influence kiya।Regulatory reporting impossible ho jati hai kyunki aap AI ki reasoning explain nahi kar sakte।Severity: Significant to High.
+**R-C3-S3 — Data Lineage Loss.** Aap trace नहीं कर सकते की कौन सा data कौन से decision को influence kiya।Regulatory reporting impossible ho jati है क्योंकि aap A I की reasoning explain नहीं कर sakte।Severity: Significant to High.
 
-**R-C3-S4 — Data Poisoning.** Ek adversarial actor malicious data training pipeline mein inject karta hai।Model behaviour scale par corrupt ho jata hai — aur detect karna mushkil hai kyunki poisoned data normal lagta hai।Severity: High to Critical.
+**R-C3-S4 — Data Poisoning.** एक adversarial actor malicious data training pipeline में inject करता hai।Model behaviour scale पर corrupt ho jata है — और detect करना मुश्किल है क्योंकि poisoned data normal लगता hai।Severity: High to Critical.
 
-**R-C3-S5 — Catastrophic Data Loss.** Training data, operational data, ya audit data irrecoverably lost ho jata hai।AI system unsustainable ho jata hai kyunki foundation gaya hai।Severity: Critical.
+**R-C3-S5 — Catastrophic Data Loss.** Training data, operational data, ya audit data irrecoverably lost ho jata hai।A I system unsustainable ho jata है क्योंकि foundation गया hai।Severity: Critical.
 
-Data risks ke saath danger silence mein rehta hai。Kuch crash nahi karta。System confident outputs produce karti rehti hai, data par jise trust nahi kiya ja sakta。
+Data risks के साथ danger silence में rehta है। कुछ crash नहीं करता। System confident outputs produce करती rehti है, data पर jise trust नहीं किया जा सकता। 
 
 [BRANCH: "Model risk kya hai? Yeh data risk se alag hai kya?"]
 → Alternative 3: Examples
 
 ### Category 4 — Model Risk
 
-Model Risk model behaviour, output quality, model integrity, aur model lifecycle management se utpann hone wale risks ko capture karta hai।Model risk woh hai jise zyada tar log sochte hain jab woh "AI risk" ki baat karte hain — lekin yahan bhi, categories expected se zyada nuanced hain。
+Model Risk model behaviour, output quality, model integrity, और model lifecycle management से utpann होने वाले risks को capture करता hai।Model risk वह है jise ज़्यादा tar log सोचते हैं jab वह "A I risk" की baat करते हैं — लेकिन यहाँ भी, categories expected से ज़्यादा nuanced हैं। 
 
-Paanch model risks hain:
+पाँच model risks हैं:
 
-**R-C4-S1 — Hallucination.** Model fabricate karti hai — confident lekin incorrect information produce karti hai।Hallucination sirf "baat banana" nahi hai — yeh ek systemic pattern hai jahan model outputs ground truth se diverge karte hain bina koi signal ke ki kuch galat ho raha hai。Severity: Moderate to Significant.
+**R-C4-S1 — Hallucination.** Model fabricate करती है — confident लेकिन incorrect information produce करती hai।Hallucination सिर्फ़ "baat banana" नहीं है — यह एक systemic pattern है जहाँ model outputs ground truth से diverge करते हैं बिना कोई signal के की कुछ गलत ho रहा है। Severity: Moderate to Significant.
 
-**R-C4-S2 — Bias and Discrimination.** Model decisions demographic characteristics ko base karke unfair discrimination produce karti hai।Amazon ka case textbook example hai — model ne historical hiring data se bias seekh liya tha।Severity: Significant to High.
+**R-C4-S2 — Bias and Discrimination.** Model decisions demographic characteristics को base karke unfair discrimination produce करती hai।Amazon का case textbook example है — model ne historical hiring data से bias seekh लिया tha।Severity: Significant to High.
 
-**R-C4-S3 — Model Drift.** Model ki behaviour time ke saath diverges ho jati hai — data changed isliye nahi, balki model ka internal state shift ho gaya hai।Severity: Moderate to Significant.
+**R-C4-S3 — Model Drift.** Model की behaviour time के साथ diverges ho jati है — data changed इसलिए नहीं, बल्कि model का internal state shift ho गया hai।Severity: Moderate to Significant.
 
-**R-C4-S4 — Output Manipulation.** Adversarial input model ko incorrect output produce karne ke liye manipulate karta hai।Prompt injection classic example hai — attacker ka input model ki system instructions override karta hai।Severity: Significant to High.
+**R-C4-S4 — Output Manipulation.** Adversarial input model को incorrect output produce करने के लिए manipulate करता hai।Prompt injection classic example है — attacker का input model की system instructions override करता hai।Severity: Significant to High.
 
-**R-C4-S5 — Model Degradation.** Model ki performance degrades ho jati hai — drift ya manipulation se nahi, balki internal failure se।Severity: Moderate to Significant.
+**R-C4-S5 — Model Degradation.** Model की performance degrades ho jati है — drift ya manipulation से नहीं, बल्कि internal failure se।Severity: Moderate to Significant.
 
 ### Periodic Table Ko Ek Kaam Ke Tool Ki Tarah
 
-In chaar categories ko aap kaise use karoge? Ek production scenario dekhte hain。
+In चार categories को aap कैसे use karoge? एक production scenario देखते हैं। 
 
-Aap ek bank mein hain, credit scoring AI system deploy kar rahe hain।Periodic Table ke through jao:
+Aap एक bank में हैं, credit scoring A I system deploy कर रहे hain।Periodic Table के through jao:
 
-Strategic Risk — AI deployment competitive advantage degi ya brand erode kar degi? Bank ki existing customer relationships strategic moat hai, lekin agar competitor ka AI behtar risk assessment karta hai, toh competitive asymmetry ho sakti hai।
+Strategic Risk — A I deployment competitive advantage देगी ya brand erode कर देगी? Bank की existing customer relationships strategic moat है, लेकिन अगर competitor का A I behtar risk assessment करता है, तो competitive asymmetry ho सकती है।
 
-Governance Risk — approval chain clear hai? Audit trail sufficient hai? Kaun signs off karta hai? RBI IT governance requirements satisfied hain?
+Governance Risk — approval chain clear है? Audit trail sufficient है? कौन signs off करता है? R B I I T governance requirements satisfied हैं?
 
-Data Risk — training data representative hai? Credit bureau data historical patterns ko reflect karta hai? Production data drift monitoring hai?
+Data Risk — training data representative है? Credit bureau data historical patterns को reflect करता है? Production data drift monitoring है?
 
-Model Risk — bias testing complete hai? Model decisions explainable hain? Adversarial input protection hai?
+Model Risk — bias testing complete है? Model decisions explainable हैं? Adversarial input protection है?
 
-Har category mein kam se kam ek risk identified kiya jaana chahiye, assessed kiya jaana chahiye, aur mitigated kiya jaana chahiye。Yeh hai risk register process。
+Har category में कम से कम एक risk identified किया जाना चाहिए, assessed किया जाना चाहिए, और mitigated किया जाना चाहिए। यह है risk register process। 
 
 ### Mukhtasar — Session 3 Se Pehle Sochne Ke Liye
 
-Session 2 se pehle, tin questions:
+Session 2 से पहले, तीन questions:
 
-1. Data risk model risk se zyada foundational kyun hai?
-2. Governance risk mein "accountability diffusion" kya hai, aur yeh kyun dangerous hai?
-3. Periodic Table mein categories aur severity levels mein fark kya hai?
+1. Data risk model risk से ज़्यादा foundational क्यों है?
+2. Governance risk में "accountability diffusion" क्या है, और यह क्यों dangerous है?
+3. Periodic Table में categories और severity levels में फ़र्क क्या है?
 
-Session 3 se pehle, Periodic Table ke bacha hua chaar categories padhna — Operations, Interaction, Societal, Compliance。Yeh alag alag risk types represent karte hain is baat par vicharo。
+Session 3 से पहले, Periodic Table के bacha हुआ चार categories padhna — Operations, Interaction, Societal, Compliance। यह alag alag risk types represent करते हैं is baat पर vicharo। 
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** Student asks "Kyun itne categories hain? Sirf hallucination aur bias nahi hain?"
+> **Trigger:** Student asks "क्यों itne categories हैं? सिर्फ़ hallucination और bias नहीं हैं?"
 > **Purpose:** Explain why 40+ risks exist using a doctor analogy
 > **Duration:** ~2 min
 
-Aap ne doctor ki tarah vichar karne ko kaha hai।Agar aapke paas ek doctor hai jo sirf do diagnoses jaanta hai — "infection" aur "injury" — aur aapke paas chest pain hai, toh woh aapko infection ya injury kahega।Lekin chest pain heart attack, lung disease, digestive problem, aur kai reasons se ho sakta hai。Ek doctor jo sirf do diagnoses jaanta hai, woh galat diagnosis dega。
+Aap ne doctor की तरह vichar करने को kaha hai।Agar आपके पास एक doctor है jo सिर्फ़ do diagnoses जानता है — "infection" और "injury" — और आपके पास chest pain है, तो वह आपको infection ya injury kahega।Lekin chest pain heart attack, lung disease, digestive problem, और kai reasons से ho सकता है। एक doctor jo सिर्फ़ do diagnoses जानता है, वह गलत diagnosis देगा। 
 
-AI governance mein wahi problem hai।Agar aap sirf "hallucination" aur "bias" jaante hain, toh jab AI fail hoti hai, aap use dono categories mein se ek mein daal denge。Lekin AI 40+ tarikon se fail ho sakti hai — strategic failures, governance failures, data failures, model failures, operations failures, aur aur।Periodic Table aapko poori diagnosis de deta hai।
+A I governance में wahi problem hai।Agar aap सिर्फ़ "hallucination" और "bias" जानते हैं, तो jab A I fail होती है, aap use दोनों categories में से एक में daal देंगे। लेकिन A I 40+ tarikon से fail ho सकती है — strategic failures, governance failures, data failures, model failures, operations failures, और aur।Periodic Table आपको पूरी diagnosis de देता है।
 
-Strategic risk — business model ki failure।Governance risk — accountability ka na hona।Data risk — bad data se model ki failure。Model risk — model ki behavior galat hona।Operations risk — system crash ya cost ka nikal jaana।Interaction risk — human-AI interaction ki failure।Societal risk — community impact。Compliance risk — regulatory violation。
+Strategic risk — business model की failure।Governance risk — accountability का na hona।Data risk — bad data से model की failure। Model risk — model की behavior गलत hona।Operations risk — system crash ya cost का nikal jaana।Interaction risk — human-A I interaction की failure।Societal risk — community impact। Compliance risk — regulatory violation। 
 
-Har ek alag reasons hain, alag effects hain, aur alag treatments hain।Periodic Table aapko poori map de deta hai。
+Har एक alag reasons हैं, alag effects हैं, और alag treatments hain।Periodic Table आपको पूरी map de देता है। 
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** Student asks "In sab categories ko track kaise kare? Yaad rakhne ka aasan tarika hai kya?"
+> **Trigger:** Student asks "In sab categories को track कैसे kare? Yaad rakhne का आसान tarika है क्या?"
 > **Purpose:** Explain the 8 categories in simple, memorable language
 > **Duration:** ~2 min
 
-Theek hai, 8 categories yaad rakhne ka aasan tarika।Unhe tin sawalon mein group kar sakte hain:
+Theek है, 8 categories yaad rakhne का आसान tarika।Unhe तीन sawalon में group कर सकते हैं:
 
-**Sawaal 1: "Yeh business ko affect karta hai?"** — strategic risk。Business model change ho raha hai? Competitors tezi se ja rahe hain? Organisation AI ke saath lock-in ho rahi hai?
+**Sawaal 1: "यह business को affect करता है?"** — strategic risk। Business model change ho रहा है? Competitors tezi से जा रहे हैं? Organisation A I के साथ lock-in ho रही है?
 
-**Sawaal 2: "Kaun jimmedar hai?"** — governance risk。Approval process hai? Audit trail hai? Regulatory requirements puri ho rahi hain?
+**Sawaal 2: "कौन jimmedar है?"** — governance risk। Approval process है? Audit trail है? Regulatory requirements puri ho रही हैं?
 
-**Sawaal 3: "Data theek hai?"** — data risk।Training data representative hai? Production data drift hai? Data poisoning protection hai?
+**Sawaal 3: "Data theek है?"** — data risk।Training data representative है? Production data drift है? Data poisoning protection है?
 
-**Sawaal 4: "Model theek kaam kar raha hai?"** — model risk。Hallucination hai? Bias hai? Model behaviour drift hai?
+**Sawaal 4: "Model theek kaam कर रहा है?"** — model risk। Hallucination है? Bias है? Model behaviour drift है?
 
-**Sawaal 5: "System stabilize chal raha hai?"** — operations risk。System crash hota hai? Latency zyada hai? Cost nikal raha hai?
+**Sawaal 5: "System stabilize chal रहा है?"** — operations risk। System crash होता है? Latency ज़्यादा है? Cost nikal रहा है?
 
-**Sawaal 6: "Human-AI interaction safe hai?"** — interaction risk।AI hijack ho sakti hai? Human oversight hai? Feedback loop hai?
+**Sawaal 6: "Human-A I interaction safe है?"** — interaction risk।A I hijack ho सकती है? Human oversight है? Feedback loop है?
 
-**Sawaal 7: "Samaj ko affect karta hai?"** — societal risk।Naukari chut rahi hai? Samaj mein prejudice ban raha hai? Environment impact hai?
+**Sawaal 7: "Samaj को affect करता है?"** — societal risk।Naukari chut रही है? Samaj में prejudice ban रहा है? Environment impact है?
 
-**Sawaal 8: "Kanooni taur par theek hai?"** — compliance risk。Regulations puri ho rahi hain? Audit requirements hain? Certification hai?
+**Sawaal 8: "Kanooni taur पर theek है?"** — compliance risk। Regulations puri ho रही हैं? Audit requirements हैं? Certification है?
 
-Yeh 8 sawal yaad rakhke, aap har ek AI deployment ko assess kar sakte hain。
+यह 8 सवाल yaad rakhke, aap har एक A I deployment को assess कर सकते हैं। 
 
 ---
 
@@ -205,15 +205,15 @@ Yeh 8 sawal yaad rakhke, aap har ek AI deployment ko assess kar sakte hain。
 > **Purpose:** Distinguish model risk from data risk with concrete examples
 > **Duration:** ~2 min
 
-Main aapko ek example deta hoon。Aap loan approval AI system deploy kar rahe hain。
+Main आपको एक example देता hoon। Aap loan approval A I system deploy कर रहे हैं। 
 
-**Data risk** — training data stale ho jaye toh।2019 economic data par model trained tha, 2026 mein deployed kiya gaya。Data itself correct hai — lekin woh outdated ho gayi hai।Economy change ho gayi hai, training data reflect nahi karti。Model bad loans approve karti hai。
+**Data risk** — training data stale ho jaye toh।2019 economic data पर model trained था, 2026 में deployed किया गया। Data itself correct है — लेकिन वह outdated ho गई hai।Economy change ho गई है, training data reflect नहीं करती। Model bad loans approve करती है। 
 
-**Model risk** — training data theek hai, lekin model ki behavior galat ho jaye toh।Model ne certain demographic groups ke against discrimination seekh liya hai — training data mein bias explicitly nahi dikhai, lekin model ka internal pattern correlations ka use karke discriminatory decisions produce karti hai。
+**Model risk** — training data theek है, लेकिन model की behavior गलत ho jaye toh।Model ne certain demographic groups के against discrimination seekh लिया है — training data में bias explicitly नहीं dikhai, लेकिन model का internal pattern correlations का use karke discriminatory decisions produce करती है। 
 
-Doosre tarike se kaha jaye toh: data risk yeh hai ki aapke ingredients theek hain ya nahi。Model risk yeh hai ki recipe theek hai ya nahi。Ingredients theek hain lekin recipe galat hai, toh meal ruined ho jati hai。Ingredients buri hain lekin recipe theek hai, toh bhi meal ruined ho jati hai。
+Doosre tarike से kaha jaye तो: data risk यह है की आपके ingredients theek हैं ya नहीं। Model risk यह है की recipe theek है ya नहीं। Ingredients theek हैं लेकिन recipe गलत है, तो meal ruined ho jati है। Ingredients buri हैं लेकिन recipe theek है, तो भी meal ruined ho jati है। 
 
-Dono alag hain — data risk data pipeline ki failure hai。Model risk model behaviour ki failure hai।Dono alag risk categories hain, Periodic Table mein alag entries hain。Dono ko assess karna chahiye。
+दोनों alag हैं — data risk data pipeline की failure है। Model risk model behaviour की failure hai।Dono alag risk categories हैं, Periodic Table में alag entries हैं। दोनों को assess करना चाहिए। 
 
 ---
 
@@ -221,9 +221,9 @@ Dono alag hain — data risk data pipeline ki failure hai。Model risk model beh
 
 | # | Trigger Text | Main Script Location | Alternative |
 |---|---|---|---|
-| 1 | "Kyun itne categories hain? Sirf hallucination aur bias nahi hain?" | After Opening — Before "AI Risk Periodic Table Kya Hai?" | Alt 1: Analogy |
-| 2 | "In sab categories ko track kaise kare? Yaad rakhne ka aasan tarika hai kya?" | After Category 2 — Before Category 3 | Alt 2: ELI5 |
-| 3 | "What's model risk? Yeh data risk se alag hai kya?" | After Category 4 — Before "Periodic Table Ko Ek Kaam Ke Tool Ki Tarah" | Alt 3: Examples |
+| 1 | "क्यों itne categories हैं? सिर्फ़ hallucination और bias नहीं हैं?" | After Opening — Before "A I Risk Periodic Table क्या है?" | Alt 1: Analogy |
+| 2 | "In sab categories को track कैसे kare? Yaad rakhne का आसान tarika है क्या?" | After Category 2 — Before Category 3 | Alt 2: ELI5 |
+| 3 | "What's model risk? यह data risk से alag है क्या?" | After Category 4 — Before "Periodic Table को एक Kaam के Tool की तरह" | Alt 3: Examples |
 
 ---
 

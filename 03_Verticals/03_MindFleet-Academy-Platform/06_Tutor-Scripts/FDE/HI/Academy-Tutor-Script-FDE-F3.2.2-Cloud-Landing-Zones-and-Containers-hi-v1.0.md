@@ -1,5 +1,5 @@
 ---
-title: FDE-F3.2.2 — Cloud Landing Zones and Containers — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F3.2.2 — Cloud Landing Zones and Containers — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F3.2.2
 strand: F3
 strand_title: "Enterprise Integration and Architecture"
@@ -14,175 +14,175 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F3.2.2: cloud landing zones aur containers
+# ट्यूटर स्प्ट — F D E-F3.2.2: cloud landing zones aur containers
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F3, Unit 7, Lesson 2 — cloud landing zones aur containers padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध aur code ke examples se yeh material ko real feel karati hai.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F3, Unit 7, Lesson 2 — cloud landing zones और containers padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और code के examples से यह material को real feel karati है।
 >
-> **उपयोग:** main script hi primary teaching hai. Alternatives branching points pe chalati hain jab student ko koi alag angle chahiye. Code examples sabhi languages mein English mein hi rehte hain.
+> **उपयोग:** main script ही primary teaching है। Alternatives branching points पर chalati हैं jab student को कोई alag angle चाहिए। Code examples sabhi languages में English में ही rehte हैं।
 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — woh environment jo sab tak pahuch sakta hai
 
-ek team apna pehla AI service stand up karti hai. cloud account ek hackathon se hi open hai, aur usmein sab hai: demo environment, staging environment, production, ek proof of concept se aaya database, aur koi binary scripts chalane ke liye virtual machine.
+एक team अपना pehla A I service stand up करती है। cloud account एक hackathon से ही open है, और उसमें sab है: demo environment, staging environment, production, एक proof of concept से आया database, और कोई binary scripts chalane के लिए virtual machine.
 
-woh kaam karta hai. deploys asaan hain, kyunki kuch bhi separated nahi hai. staging service directly production database tak pahuchti hai, jo debugging ke liye convenient hai — aur isiliye ek test fixture nau mahino baad real customer table mein ja girta hai. batch job uske environment mein stored ek long-lived credential use karti hai, jo laptop kho jaane tak theek hai. model calls default route se baahar jaati hain, matlab woh address cloud provider ke networking ka property hai, kisi decision ka nahi.
+वह kaam करता है। deploys asaan हैं, क्योंकि कुछ भी separated नहीं है। staging service directly production database तक pahuchti है, jo debugging के लिए convenient है — और isiliye एक test fixture नौ mahino बाद real customer table में जा girta है। batch job उसके environment में stored एक long-lived credential use करती है, jo laptop kho jaane तक theek है। model calls default route से baahar जाती हैं, मतलब वह address cloud provider के networking का property है, किसी decision का नहीं।
 
-yeh engineering skill ki failure nahi hai. yeh environments ko ek-ek karke add karne ka aam result hai, kyunki har waqt fastest path flat hi raha. cost baad mein, aur lump mein aata hai.
+यह engineering skill की failure नहीं है। यह environments को ek-ek karke add करने का aam result है, क्योंकि har waqt fastest path flat ही रहा। cost बाद में, और lump में आता है।
 
-pehla, environment ko rebuild ya reason nahi kiya ja sakta. koi bhi nahi bata sakta ki kaunse workloads customer database tak pahuch sakte hain, kyunki jawab hai "network jo bhi allow kare", aur network accretion se ban raha hai. doosra, residency obligation mein enforcement point nahi hai — flat account mein outbound traffic mein choke point nahi hai, toh model calls kabhi bhi approved regions mein approved destinations tak jaate hain yeh assert karne ke liye koi jagah nahi hai. teesra, har credential permanent hai — environment variable mein ek key, jise rotate yaad aane tak valid.
+pehla, environment को rebuild ya reason नहीं किया जा सकता। कोई भी नहीं bata सकता की कौन से workloads customer database तक pahuch सकते हैं, क्योंकि jawab है "network jo भी allow kare", और network accretion से ban रहा है। doosra, residency obligation में enforcement point नहीं है — flat account में outbound traffic में choke point नहीं है, तो model calls kabhi भी approved regions में approved destinations तक जाते हैं यह assert करने के लिए कोई जगह नहीं है। teesra, har credential permanent है — environment variable में एक key, jise rotate yaad aane तक valid.
 
-remedy re-architecture nahi hai. yeh ek **landing zone** hai: environment hierarchy, network shape, identity model aur egress policy — pehle workload lands se pehle sab define kiya hua, aur sab reviewed configuration ke roop mein.
+remedy re-architecture नहीं है। यह एक **landing zone** है: environment hierarchy, network shape, identity model और egress policy — पहले workload lands से पहले sab define किया हुआ, और sab reviewed configuration के roop में।
 
 [BRANCH: "landing zone kya hai asli mein? yeh term marketing lag rahi hai."]
 → वैकल्पिक 1: analogy
 
 ### landing zone: provisioning jaise isolation
 
-landing zone woh pre-provisioned, policy-bound substrate hai jismein workloads deployed hote hain. chaar decisions, har ek ke paas long shadow:
+landing zone वह pre-provisioned, policy-bound substrate है जिसमें workloads deployed होते हैं। चार decisions, har एक के पास long shadow:
 
 | Decision | Expressed as | Reversal cost |
 |---|---|---|
-| **Hierarchy** — accounts, subscriptions ya projects ko kaise partition kiya jata hai | Org structure, policy inheritance | Very high; accounts mein workload move karte waqt identities aur data paths break hote |
-| **Network** — segmentation, ingress, egress | VPCs, subnets, firewalls, NAT, private endpoints | High; live system re-IP-ing ek project hai |
-| **Identity** — workloads aur humans kaun ban kar chalte hain | Roles, service identities, federation | Medium; drifting identities audited hone tak invisible rehti |
-| **Guardrails** — quotas, allowed regions, allowed services | Policy documents, organisation policies | Badalne mein low, ignore karne mein high |
+| **Hierarchy** — accounts, subscriptions ya projects को कैसे partition किया jata है | Org structure, policy inheritance | Very high; accounts में workload move करते waqt identities और data paths break होते |
+| **Network** — segmentation, ingress, egress | VPCs, subnets, firewalls, NAT, private endpoints | High; live system re-I P-ing एक project है |
+| **Identity** — workloads और humans कौन ban कर चलते हैं | Roles, service identities, federation | Medium; drifting identities audited होने तक invisible rehti |
+| **Guardrails** — quotas, allowed regions, allowed services | Policy documents, organisation policies | Badalne में low, ignore करने में high |
 
-yeh operations curriculum mein nahi, architecture curriculum mein kyun hai, iski wajah fourth column hai. **guardrail ek architectural decision ko forgetting possible nahi hone wala roop mein express karna hai.** F3.1.3 mein data tenancy ke liye yeh bola tha; F3.2.1 mein region ke liye; yahan yeh environment ki apni structure ban gayi hai.
+यह operations curriculum में नहीं, architecture curriculum में क्यों है, इसकी wajah fourth column है। **guardrail एक architectural decision को forgetting possible नहीं होने वाला roop में express करना है.** F3.1.3 में data tenancy के लिए यह bola था; F3.2.1 में region के लिए; यहाँ यह environment की अपनी structure ban गई है।
 
 ### hierarchy hi primary isolation primitive hai
 
-instinct networks se isolate karne ki hai. practice jiska scale hota hai woh accounts se isolate karna hai, aur unmein networks ka istemal karna hai. account boundary provider ke control plane se enforced hoti hai, uski apni quota aur billing lekar aati hai, aur uske andar workload ka koi misconfiguration usse cross nahi kar sakta. network boundary rules se enforced hoti hai, jo us account mein sufficient privilege wale kisi vyakti kar sakte hain.
+instinct networks से isolate करने की है। practice जिसका scale होता है वह accounts से isolate करना है, और उनमें networks का istemal करना है। account boundary provider के control plane से enforced होती है, उसकी अपनी quota और billing lekar आती है, और उसके अंदर workload का कोई misconfiguration उससे cross नहीं कर सकता। network boundary rules से enforced होती है, jo us account में sufficient privilege वाले किसी vyakti कर सकते हैं।
 
 | Boundary | Enforced by | Defeated by |
 |---|---|---|
-| Account / project | Provider's control plane | Dono ke paas credentials wale koi vyakti |
-| Network segment | Firewall rules | Wahi account mein koi rule change |
+| Account / project | Provider's control plane | दोनों के पास credentials वाले कोई vyakti |
+| Network segment | Firewall rules | Wahi account में कोई rule change |
 | Container / process | Kernel namespaces | privileged container, ya host |
-| Application | Code | Bhool gaya check |
+| Application | Code | Bhool गया check |
 
-yeh progression tenancy ke liye dikha hua wahi hai: configure kare wale rules se inside se reconfigure nahi kara ja sakne wale boundaries tak. almost kisi bhi system ke liye minimum viable partition:
+यह progression tenancy के लिए dikha हुआ wahi है: configure kare वाले rules से inside से reconfigure नहीं kara जा sakne वाले boundaries तक। almost किसी भी system के लिए minimum viable partition:
 
-| Account | Contains | Kyun separate |
+| Account | Contains | क्यों separate |
 |---|---|---|
-| **Production** | Customer-facing workloads aur unki data | woh blast radius jiske liye aap sabse jaada care karte ho |
-| **Non-production** | Staging, development, review environments | Yahan mistakes expected hain, isliye iske production mein err nahi karna chahiye |
-| **Shared services** | Registry, logging, identity, network hub | Doosron se reached; sensitive kuch bhi reach nahi karta |
+| **Production** | Customer-facing workloads और उनकी data | वह blast radius जिसके लिए aap सबसे jaada care करते ho |
+| **Non-production** | Staging, development, review environments | यहाँ mistakes expected हैं, इसलिए इसके production में err नहीं करना चाहिए |
+| **Shared services** | Registry, logging, identity, network hub | Doosron से reached; sensitive कुछ भी reach नहीं करता |
 | **Data / analytics** | Warehouse, exports, read replicas | Read-heavy, credential-rich, frequently weakest link |
 
-chaar accounts bureaucracy nahi hai. "a bug in staging corrupted customer data" headline banne ya footnote banne ke beech ka farak hai.
+चार accounts bureaucracy नहीं है। "a bug in staging corrupted customer data" headline banne ya footnote banne के बीच का farak है।
 
 ### egress woh enforcement point hai jise residency chahiye
 
-Default-deny egress, destinations ki explicit allowlist ke saath, teeno kaam ek saath karta hai. yeh residency enforce karta hai — approved regions mein hi providers reachable hote hain. yeh exfiltration resist karta hai — compromised workload kabhi bhi data apni marzi ki jagah nahi bhej sakta. aur yeh cost aur dependency visible banata hai — woh sab jo system baat-cheet karta hai enumerated hota hai, kyunki list kiya jaana padna.
+Default-deny egress, destinations की explicit allowlist के साथ, तीनों kaam एक साथ करता है। यह residency enforce करता है — approved regions में ही providers reachable होते हैं। यह exfiltration resist करता है — compromised workload kabhi भी data अपनी marzi की जगह नहीं bhej सकता। और यह cost और dependency visible banata है — वह sab jo system baat-cheet करता है enumerated होता है, क्योंकि list किया जाना padna.
 
-teena surprise wala hai. egress allowlist, practice mein, ek system ke external dependencies ka ek complete list hai — aur jyadatar teams pehli baar iske liye koshish karte hain toh woh do-teen dependencies kho dete hain jo unko bhool chuke the.
+teena surprise वाला है। egress allowlist, practice में, एक system के external dependencies का एक complete list है — और jyadatar teams pehli baar इसके लिए koshish करते हैं तो वह do-teen dependencies kho देते हैं jo unko bhool chuke the.
 
-> **Allowlist aap ek known design pe impose kare wali restriction nahi hai. yeh woh mechanism hai jisse aap pata karte hain ki design asli mein kya hai.**
+> **Allowlist aap एक known design पर impose kare वाली restriction नहीं है। यह वह mechanism है जिससे aap pata करते हैं की design असली में क्या है.**
 
-isiliye yeh firewall task nahi, architecture review artefact hai. ek requested egress list ko review karna system ke true dependency graph ko review karna hai.
+isiliye यह firewall task नहीं, architecture review artefact है। एक requested egress list को review करना system के true dependency graph को review करना है।
 
-Quotas blast radius teesre dimension mein hai. ek runaway loop, ek retry storm, ya ek hot loop mein model call shaam tak mahine ka budget khatm kar sakta hai. controls boring aur effective hain: per-account budget alerts ke saath automatic brake, notification nahi; request-rate limits per tenant aur per credential; aur per environment quotas, taki development spike production capacity khatm na kar de. jo system ke paas spending ceiling nahi hai, uska failure mode unbounded hai.
+Quotas blast radius teesre dimension में है। एक runaway loop, एक retry storm, ya एक hot loop में model call shaam तक mahine का budget khatm कर सकता है। controls boring और effective हैं: per-account budget alerts के साथ automatic brake, notification नहीं; request-rate limits per tenant और per credential; और per environment quotas, taki development spike production capacity khatm na कर de. jo system के पास spending ceiling नहीं है, उसका failure mode unbounded है।
 
 ### identity perimeter hai
 
-flat-account hook mein chaar workloads environment variables mein long-lived keys share kar rahe the. us arrangement ki har property usse jaise dikh rahi hai use se badi hai. key expire nahi karta. key attributed nahi hota — logs mein key dikhta hai, workload nahi, toh "kaun kiya yeh" ka koi jawab nahi hai. key copyable hai. key boundaries cross karta hai — ek low-value workload se leak hua ek key high-value resources tak pahuch sakta hai. aur offboarding pe koi natural expiry nahi hai — deleted service ka credential valid rehta hai.
+flat-account hook में चार workloads environment variables में long-lived keys share कर रहे the. us arrangement की har property उससे जैसे dikh रही है use से बड़ी है। key expire नहीं करता। key attributed नहीं होता — logs में key dikhta है, workload नहीं, तो "कौन किया यह" का कोई jawab नहीं है। key copyable है। key boundaries cross करता है — एक low-value workload से leak हुआ एक key high-value resources तक pahuch सकता है। और offboarding पर कोई natural expiry नहीं है — deleted service का credential valid rehta है।
 
-Workload identity shared secret ko replace karta hai, ek credential se, jo platform workload ko issues karta hai, usi par scoped, automatically expiring, aur usi workload ke roop mein verifiable. mechanism provider-se-provider differ karta hai; principle nahi:
+Workload identity shared secret को replace करता है, एक credential से, jo platform workload को issues करता है, usi पर scoped, automatically expiring, और usi workload के roop में verifiable. mechanism provider-se-provider differ करता है; principle नहीं:
 
-> **Workload ko bhi bolna chahiye ki woh kya hai, na ki woh kya janta hai.**
+> **Workload को भी bolna चाहिए की वह क्या है, na की वह क्या janta है.**
 
-enterprise AI systems mein do short-lived exchanges recur karte hain, aur dono static secret ko negotiation se replace karte hain. **Federated deploy identity:** CI system ke paas koi cloud credential nahi hai; woh apni hi identity ka assert karta hua signed token pesh karta hai, cloud specific repository aur branch ke liye us issuer ko trust karta hai, aur short-lived session issues karta hai. **Credential brokering:** ek workload ek provider ko call karna chahta hai; uske paas provider key rakhne se bach kar, woh apni hi identity se broker pe authenticate karta hai, jo decide karta hai ki scoped, short-lived credential mint karega ya nahi. dono mein architectural benefit sirf security nahi hai — short-lived credential permission graph ko observable banata hai, kyunki long-lived keys many purposes serve karke graph ko chhupate hain, aur kuch nahi record karte.
+enterprise A I systems में do short-lived exchanges recur करते हैं, और दोनों static secret को negotiation से replace करते हैं। **Federated deploy identity:** CI system के पास कोई cloud credential नहीं है; वह अपनी ही identity का assert करता हुआ signed token pesh करता है, cloud specific repository और branch के लिए us issuer को trust करता है, और short-lived session issues करता है। **Credential brokering:** एक workload एक provider को call करना चाहता है; उसके पास provider key rakhne से bach कर, वह अपनी ही identity से broker पर authenticate करता है, jo decide करता है की scoped, short-lived credential mint karega ya नहीं। दोनों में architectural benefit सिर्फ़ security नहीं है — short-lived credential permission graph को observable banata है, क्योंकि long-lived keys many purposes serve karke graph को chhupate हैं, और कुछ नहीं record करते।
 
-ek short checklist aapke design review mein jaada problem pakad lega:
+एक short checklist आपके design review में jaada problem pakad लेगा:
 
-| Check | Kyun |
+| Check | क्यों |
 |---|---|
-| Code, image, environment ya state file mein koi long-lived credential nahi | Har static secret ek permanent grant hai with no attribution |
-| Har workload ke apni identity hai, uski apni permissions hain | Shared identity attribution khatam karta hai aur blast radius badhata hai |
-| Permissions resources pe scoped hain, wildcards nahi | resource pe `*` analysis skip ka decision hai |
-| ek human break-glass path hai aur audited hai | Iske bina log aapse alag tarike se workarounds build karenge jo badi cheez hain |
-| Withdrawal workload delete karna hai, key rotate nahi | Agar offboarding ke liye checklist chahiye, toh woh chot jayega |
+| Code, image, environment ya state file में कोई long-lived credential नहीं | Har static secret एक permanent grant है with no attribution |
+| Har workload के अपनी identity है, उसकी अपनी permissions हैं | Shared identity attribution खत्म करता है और blast radius badhata है |
+| Permissions resources पर scoped हैं, wildcards नहीं | resource पर `*` analysis skip का decision है |
+| एक human break-glass path है और audited है | इसके बिना log आपसे alag tarike से workarounds build करेंगे jo बड़ी cheez हैं |
+| Withdrawal workload delete करना है, key rotate नहीं | अगर offboarding के लिए checklist चाहिए, तो वह chot jayega |
 
 ### containers: woh kya lete hain aur woh kya nahi
 
-containerisation ko aksar packaging story ke roop mein padhaya jata hai. do properties jisse architecture change hota hai, woh zyada narrow aur useful hain. **Immutability of the artefact** — woh cheez jo staging mein chali, wohi byte-identical production mein chali, kyunki woh same image digest hai, na ki same commit se rebuild. **Replaceability of the process** — kyunki container mein state ka koi anupmaan nahi hai jise preserve karna chahiye, process kabhi bhi kill kar ke ek new start kiya ja sakta hai.
+containerisation को aksar packaging story के roop में padhaya jata है। do properties जिससे architecture change होता है, वह ज़्यादा narrow और useful हैं। **Immutability of the artefact** — वह cheez jo staging में chali, wohi byte-identical production में chali, क्योंकि वह same image digest है, na की same commit से rebuild. **Replaceability of the process** — क्योंकि container में state का कोई anupmaan नहीं है jise preserve करना चाहिए, process kabhi भी kill कर के एक new start किया जा सकता है।
 
-Note karo list mein kya *nahi* hai: isolation. Yeh deliberate hai. ek container security boundary nahi hai — containers ek hi host kernel share karte hain. ek privileged container, mounted host path, ya ek kernel vulnerability separation collapse kar deta hai. containers se reproducibility aur density ke liye istemal karo, aur isolation ke liye accounts aur networks. ek design jo containers ko compromised workload contain karne ke liye rely karta hai, woh do no confused kar raha hai.
+Note करें list में क्या *नहीं* है: isolation. यह deliberate है। एक container security boundary नहीं है — containers एक ही host kernel share करते हैं। एक privileged container, mounted host path, ya एक kernel vulnerability separation collapse कर देता है। containers से reproducibility और density के लिए istemal करें, और isolation के लिए accounts और networks. एक design jo containers को compromised workload contain करने के लिए rely करता है, वह do no confused कर रहा है।
 
-supply chain workload ka hissa hai. ek image assembled hota hai ek base image, ek language runtime, aur ek dependency tree se. teeno controls assembly trustworthy banate hain, aur sabhi checks hain intentions nahi: **pin by digest, not tag** — tag repointed ho sakta hai, digest nahi; **scan aur gate on known vulnerabilities** — scan useful tab tak hai jab failing scan build block kare; aur **provenance attestation** — assert karo ki yeh image kaunse pipeline ne kaunse commit se banaya.
+supply chain workload का hissa है। एक image assembled होता है एक base image, एक language runtime, और एक dependency tree से। तीनों controls assembly trustworthy banate हैं, और sabhi checks हैं intentions नहीं: **pin by digest, not tag** — tag repointed ho सकता है, digest नहीं; **scan और gate on known vulnerabilities** — scan useful tab तक है jab failing scan build block kare; और **provenance attestation** — assert करें की यह image कौन से pipeline ne कौन से commit से बनाया।
 
-review mein jo chaar defects recur hote hain: **a secret baked into a layer**, jahan later layer mein file delete karne se bytes khatam nahi hote; **running as root by default**; **a floating base tag**, jahan environment changes without a commit; aur **rebuilding per environment**, jahan staging aur production different artefacts hain, toh staging kisi cheez ko prove nahi karta. chautha wahi hai jo quietly release process ruin karta hai — build once, promote by digest.
+review में jo चार defects recur होते हैं: **a secret baked into a layer**, जहाँ later layer में file delete करने से bytes खत्म नहीं होते; **running as root by default**; **a floating base tag**, जहाँ environment changes without a commit; और **rebuilding per environment**, जहाँ staging और production different artefacts हैं, तो staging किसी cheez को prove नहीं करता। chautha wahi है jo quietly release process ruin करता है — build once, promote by digest.
 
-ek decision architectural hai, operational nahi: ek request-serving workload aur ek background workload alag shapes hain aur differently deployed hona chahiye. requests ka jawab many identical processes dete hain; work few resumable ones karte hain. dono ko ek shape mein deploy karna unme se ek ko wrong bana deta hai.
+एक decision architectural है, operational नहीं: एक request-serving workload और एक background workload alag shapes हैं और differently deployed होना चाहिए। requests का jawab many identical processes देते हैं; work few resumable ones करते हैं। दोनों को एक shape में deploy करना unme से एक को wrong bana देता है।
 
 [BRANCH: "containers ko isolation ke roop mein treat karta hoon."]
 → वैकल्पिक 1: analogy
 
 ### woh jo important hai
 
-> **cloud — yahin woh jagah hai jahan aap apne chizein ko launch karte ho. landing zone unka planning karta hai.**
+> **cloud — yahin वह जगह है जहाँ aap अपने chizein को launch करते ho. landing zone उनका planning करता है.**
 
-is chapter mein baki sab us sentence ke around ka structure hai. hierarchy — woh boundary jo account se alag identify karti hai — aur yeh aapke liye, bahut kaafi, doosre companies ke liye, kaafi, aapke liye. aur kisi bhi audit mein carry karne layak corollary hai: landing zone establish hone par, suhana sawaal "code sahi hai" nahi rehta, aur "landing zone ke aas paas jaane wala credential kaun pakadta hai" ban jata hai.
+is chapter में baki sab us sentence के around का structure है। hierarchy — वह boundary jo account से alag identify करती है — और यह आपके लिए, बहुत kaafi, doosre companies के लिए, kaafi, आपके लिए। और किसी भी audit में carry करने layak corollary है: landing zone establish होने पर, suhana sawaal "code सही है" नहीं rehta, और "landing zone के aas पास jaane वाला credential कौन pakadta है" ban jata है।
 
 ### closing — unit 8 se pehle kya sochna hai
 
-chaar sawaal:
+चार sawaal:
 
-1. landing zone ke chaar decisions ka naam batao. kaun si sabse important thi?
-2. hierarchy primary isolation primitive hai — kya matlab hai?
-3. containers reproducibility aur replaceability lete hain, isolation nahi. kya matlab hai?
+1. landing zone के चार decisions का naam batao. कौन si सबसे important थी?
+2. hierarchy primary isolation primitive है — क्या मतलब है?
+3. containers reproducibility और replaceability लेते हैं, isolation नहीं। क्या मतलब है?
 
-unit 8 — infrastructure-as-code aur resilience — se pehle: aapke paas ab pata hai landing zone kya hai, hierarchy ek isolation primitive hai, aur containers kya lete hain. agla yeh hai ki aap environment ko recoverable banate hain — restore aur reconstruction drills.
+unit 8 — infrastructure-as-code और resilience — से पहले: आपके पास अब pata है landing zone क्या है, hierarchy एक isolation primitive है, और containers क्या लेते हैं। agla यह है की aap environment को recoverable banate हैं — restore और reconstruction drills.
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "landing zone kya hai asli mein? yeh term marketing lag rahi hai."
-> **purpose:** housing-development analogy se landing zone ka concept samjhana.
+> **trigger:** "landing zone क्या है असली में? यह term marketing lag रही है."
+> **purpose:** housing-development analogy से landing zone का concept samjhana.
 > **duration:** ~2 min
 
-ise is tarah sochiye. ek housing development mein — buildings aur plots hote hain. plots boundaries hain, buildings unmein banti hain, aur roads connections hain. yahan aapke workloads buildings hain, accounts/subscriptions plots hain, aur network segments roads hain.
+ise is तरह sochiye. एक housing development में — buildings और plots होते हैं। plots boundaries हैं, buildings उनमें बनती हैं, और roads connections हैं। यहाँ आपके workloads buildings हैं, accounts/subscriptions plots हैं, और network segments roads हैं।
 
-landing zone ek housing development ki tarah hai — yeh pehle se planned hai, roads already laid hain, zones already designated hain, aur aap bina planning ke kuch bhi alag nahi bana sakte. buildings aapke workloads hain — woh internal aur external kaam karti hain — aur buildings aapke workloads ko — environment mein launch karti hain.
+landing zone एक housing development की तरह है — यह पहले से planned है, roads already laid हैं, zones already designated हैं, और aap बिना planning के कुछ भी alag नहीं bana सकते। buildings आपके workloads हैं — वह internal और external kaam करती हैं — और buildings आपके workloads को — environment में launch करती हैं।
 
-ab sochtein hain ki landing zone ek housing development mein kya hai. aap ek plot mein sab rehte hain ya kai plots mein? plot boundary aapke plot ke andar misconfiguration se cross nahi ho sakta — woh bahar ke rules se enforced hai.
+अब sochtein हैं की landing zone एक housing development में क्या है। aap एक plot में sab rehte हैं ya kai plots में? plot boundary आपके plot के अंदर misconfiguration से cross नहीं ho सकता — वह बाहर के rules से enforced है।
 
-egress allowlist ek residential area ki tarah hai — sirf approved roads se baahar ja sakte ho. default route ek ghar ke darwaaje ki tarah hai jahan se koi bhi baahar ja sakta hai — jo ek kadam bada suraksha risk hai.
+egress allowlist एक residential area की तरह है — सिर्फ़ approved roads से baahar जा सकते ho. default route एक ghar के darwaaje की तरह है जहाँ से कोई भी baahar जा सकता है — jo एक kadam बड़ा suraksha risk है।
 
-ek dusri analogy mein, sochtein hain: aap apne buildings ko neighbourhood mein deploy karte ho. yeh buildings aapke workloads hain — woh internal aur external kaam karti hain — aur buildings aapke workloads ko — environment mein launch karta hai.
+एक dusri analogy में, sochtein हैं: aap अपने buildings को neighbourhood में deploy करते ho. यह buildings आपके workloads हैं — वह internal और external kaam करती हैं — और buildings आपके workloads को — environment में launch करता है।
 
-containers ek building ki tarah hain — woh aapke liye reproducibility aur replaceability lete hain. containers ek isolation primitive nahi hain — woh aapke liye reproducibility aur replaceability lete hain. yeh aapke chizein ko — environment mein launch karta hai.
+containers एक building की तरह हैं — वह आपके लिए reproducibility और replaceability लेते हैं। containers एक isolation primitive नहीं हैं — वह आपके लिए reproducibility और replaceability लेते हैं। यह आपके chizein को — environment में launch करता है।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "containers ko isolation ke roop mein treat karta hoon."
-> **purpose:** production systems mein containers ke concrete examples aur unke failure modes.
+> **trigger:** "containers को isolation के roop में treat करता hoon."
+> **purpose:** production systems में containers के concrete examples और उनके failure modes.
 > **duration:** ~2 min
 
-yahan containers ke teen real examples hain, aur har ek kya sikhata hai.
+यहाँ containers के तीन real examples हैं, और har एक क्या sikhata है।
 
-**example 1: secret-in-layer.** ek image ke ek layer mein secret bake hota hai. log mein file ek later layer se delete kar diya jaata hai — lekin bytes abhi bhi hain, kyunki image layers stacked hote hain. yeh leaked secret abhi bhi base image ke same deployment mein rehta hai.
+**example 1: secret-in-layer.** एक image के एक layer में secret bake होता है। log में file एक later layer से delete कर दिया जाता है — लेकिन bytes abhi भी हैं, क्योंकि image layers stacked होते हैं। यह leaked secret abhi भी base image के same deployment में rehta है।
 
-**example 2: floating-tag.** base image pe `latest` tag hai. deploy ke time woh image ek month puraani hai, kyunki tag float karta raha. commit ek new image banati hai, lekin tag repoint nahi hua. aap apne staging ke tested build ko production mein nahi le ja rahe ho.
+**example 2: floating-tag.** base image पर `latest` tag है। deploy के time वह image एक month puraani है, क्योंकि tag float करता रहा। commit एक new image banati है, लेकिन tag repoint नहीं हुआ। aap अपने staging के tested build को production में नहीं le जा रहे ho.
 
-**example 3: rebuild-that-proved-nothing.** aap staging aur production alag alag images rebuild karte ho, kabhi same commit se. staging test karke production mein deploy karte ho — lekin woh same bytes nahi hain. staging kisi cheez ko prove nahi karta.
+**example 3: rebuild-that-proved-nothing.** aap staging और production alag alag images rebuild करते ho, kabhi same commit से। staging test karke production में deploy करते ho — लेकिन वह same bytes नहीं हैं। staging किसी cheez को prove नहीं करता।
 
-teenon mein pattern: containers ek isolation primitive nahi hain — woh aapke liye reproducibility aur replaceability lete hain. yeh aapke chizein ko — environment mein launch karta hai — aapke company ke bahut kaafi satisfied nawaabi quality ke saath.
+teenon में pattern: containers एक isolation primitive नहीं हैं — वह आपके लिए reproducibility और replaceability लेते हैं। यह आपके chizein को — environment में launch करता है — आपके company के बहुत kaafi satisfied nawaabi quality के साथ।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "landing zone kya hai asli mein? yeh term marketing lag rahi hai." | "landing zone: provisioning jaise isolation" section ke baad | alt 1: analogy |
-| 2 | "containers ko isolation ke roop mein treat karta hoon." | containers section ke baad — "woh jo important hai" se pehle | alt 2: examples |
+| 1 | "landing zone क्या है असली में? यह term marketing lag रही है." | "landing zone: provisioning जैसे isolation" section के बाद | alt 1: analogy |
+| 2 | "containers को isolation के roop में treat करता hoon." | containers section के बाद — "वह jo important है" से पहले | alt 2: examples |
 
 ---
 

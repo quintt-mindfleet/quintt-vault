@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.3.2 — Tools, Loops and Control — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.3.2 — Tools, Loops and Control — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.3.2
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,11 +14,11 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.3.2: tools, loops aur control
+# ट्यूटर स्प्ट — F D E-F2.3.2: tools, loops aur control
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 5, Lesson 2 — tools, loops aur control ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 5, Lesson 2 — tools, loops और control को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
@@ -26,130 +26,123 @@ created: 2026-10-29
 
 ### शुरुवात — woh kiya jo aap ne authorise kiya
 
-ek support agent ke paas tiino tools di gayi hain: ek customer ko lookup karna, refund eligibility check karna, aur refund issue karna. use instructed kiya gaya hai "customer ke issue ko resolve karo."
+एक support agent के पास tiino tools di गई हैं: एक customer को lookup करना, refund eligibility check करना, और refund issue करना। use instructed किया गया है "customer के issue को resolve करें."
 
-ek customer likhta hai: "mujhe abhi tak mere refund nahi mila jo chhah weeks pehle ka tha."
+एक customer likhta है: "मुझे abhi तक मेरे refund नहीं मिला jo chhah weeks पहले का था."
 
-agent customer ko lookup karta hai. eligibility check karta hai — refund eligible hai. issue karta hai. phir, kyoki instruction tha issue resolve karna aur koi bhi nahi bola tha ki issue ab resolve ho gaya hai, woh phir se check karta hai. abhi bhi eligible hai — eligibility check ek status read karta hai jo downstream abhi tak update nahi hua hai. woh phir issue karta hai.
+agent customer को lookup करता है। eligibility check करता है — refund eligible है। issue करता है। phir, kyoki instruction था issue resolve करना और कोई भी नहीं bola था की issue अब resolve ho गया है, वह phir से check करता है। abhi भी eligible है — eligibility check एक status read करता है jo downstream abhi तक update नहीं हुआ है। वह phir issue करता है।
 
-chhah calls. chhah refunds. tools exactly wahi kiya jo specify kiya gaya tha. loop ke paas koi stopping condition nahi tha, eligibility check idempotent nahi tha issuance ke respect mein, aur system mein koi bhi nahi authorise tha ki job khatam ho gaya hai.
+chhah calls. chhah refunds. tools exactly wahi किया jo specify किया गया था। loop के पास कोई stopping condition नहीं था, eligibility check idempotent नहीं था issuance के respect में, और system में कोई भी नहीं authorise था की job खत्म ho गया है।
 
 [BRANCH: "tool call aur message mein kya farak hai? yeh important kyo hai?"]
 → वैकल्पिक 1: analogy
 
 ### ek tool call ek action hai, message nahi
 
-Strand F2 mein ab tak ki sabhi chiz text produce karti hai, aur text check, block, aur correct kiya ja sakta hai use dikhane se pehle. ek action tab tak duniya badal chuki hoti hai jab aap use review kar sakte ho. aap refund ko un-issue nahi kar sakte. aap email ko un-send nahi kar sakte. aap record ko un-delete nahi kar sakte.
+Strand F2 में अब तक की sabhi chiz text produce करती है, और text check, block, और correct किया जा सकता है use dikhane से पहले। एक action tab तक duniya badal chuki होती है jab aap use review कर सकते ho. aap refund को un-issue नहीं कर सकते। aap email को un-send नहीं कर सकते। aap record को un-delete नहीं कर सकते।
 
-ek tool definition documentation nahi hai模特兒 ke liye. yeh ek capability grant hai, schema mein express kiya gaya hai. jo aap describe karte ho, woh system kar sakti hai; jo aap omit karte ho, woh nahi.
+एक tool definition documentation नहीं haiमॉडल के लिए। यह एक capability grant है, schema में express किया गया है। jo aap describe करते ho, वह system कर सकती है; jo aap omit करते ho, वह नहीं।
 
-```python
-@tool
-def lookup_customer(customer_id: str) -> Customer:
-    """Read-only. Returns the customer record."""
+> *(ऑडियो व्याख्या)*: टूल डेकोरेटर के साथ: फ़ंक्शन मॉडल को एक स्पष्ट डॉकस्ट्रिंग और टाइप हिंट्स के साथ टूल के रूप में उपलब्ध कराया जाता है।
 
-@tool
-def issue_refund(order_id: str, amount_minor: int, idempotency_key: str) -> Refund:
-    """Irreversible. Issues a refund; requires an idempotency key."""
-```
 
-tiino properties in tiino tools ko distinguish karti hain, aur yeh schema mein visible honi chahiye na ki prose mein dafan:
+tiino properties in tiino tools को distinguish करती हैं, और यह schema में visible होनी चाहिए na की prose में dafan:
 
-**reversibility.** `lookup_customer` reversible hai — yeh duniya par koi effect nahi dalti. `issue_refund` irreversible hai — issue hote hi use undo nahi kiya ja sakta.
+**reversibility.** `lookup_customer` reversible है — यह duniya पर कोई effect नहीं dalti. `issue_refund` irreversible है — issue होते ही use undo नहीं किया जा सकता।
 
-**idempotency.** `lookup_customer` naturally safe hai repeat karne ke liye. `issue_refund` caller-supplied idempotency key mangta hai — key ke bina repeat karne se doosra refund create hota hai.
+**idempotency.** `lookup_customer` naturally safe है repeat करने के लिए। `issue_refund` caller-supplied idempotency key mangta है — key के बिना repeat करने से doosra refund create होता है।
 
-**authority.** `lookup_customer` kisi bhi tarike se call kiya ja sakta hai. `issue_refund` approval mang sakti hai — ek insaan sign off karna chahiye refund issue hone se pehle.
+**authority.** `lookup_customer` किसी भी tarike से call किया जा सकता है। `issue_refund` approval mang सकती है — एक insaan sign off करना चाहिए refund issue होने से पहले।
 
-agar yeh properties declare nahi ki jaati, toh yeh enforce nahi hoti — aur模特兒 ke paas read aur refund ke beech koi farak treat karne ka koi tarika nahi hai, kyoki uski perspective se yeh dono sirf functions hain jo woh call kar sakta hai.
+अगर यह properties declare नहीं की जाती, तो यह enforce नहीं होती — aurमॉडल के पास read और refund के बीच कोई farak treat करने का कोई tarika नहीं है, kyoki उसकी perspective से यह दोनों सिर्फ़ functions हैं jo वह call कर सकता है।
 
 ### least privilege ek schema decision hai
 
-agent par sabse effective control ek guardrail prompt nahi hai. yeh use tool nahi dena hai.
+agent पर सबसे effective control एक guardrail prompt नहीं है। यह use tool नहीं देना है।
 
-har ek capability aap grant karte ho woh chiz hone wale zyadatar chizo ke space badhata hai, aur cost monitor, approval design, aur incident response mein paya jaata hai. toh sawal hai nahi "kya useful ho sakta hai" lekin "kya hai woh chhoti se actions ka set jo ise banaane ke liye worth karta hai."
+har एक capability aap grant करते ho वह chiz होने वाले zyadatar chizo के space badhata है, और cost monitor, approval design, और incident response में paya जाता है। तो सवाल है नहीं "क्या useful ho सकता है" लेकिन "क्या है वह छोटी से actions का set jo ise banaane के लिए worth करता है."
 
-har action ke ek tool, action ki authority ke saath joda. `update_order(status, refund, note)` nahi — kyoki woh single tool agent ko refund chunne deti hai, aur aap "chiz dhundna" grant nahi kar sakte bina "refund issue" grant kiye.
+har action के एक tool, action की authority के साथ joda. `update_order(status, refund, note)` नहीं — kyoki वह single tool agent को refund chunne देती है, और aap "chiz dhundna" grant नहीं कर सकते बिना "refund issue" grant किए।
 
 ### idempotency: discipline wahi aata hai
 
-F1.2.2 ne establish kiya ki idempotency key ke bina POST ko retry karna ek duplicate create kar sakta hai. ek agent loop mein, retries exceptional nahi hain — yeh normal mode of operation hai, kyoki loop ki poori structure hai attempt, observe, phir se decide karna.
+F1.2.2 ne establish किया की idempotency key के बिना POST को retry करना एक duplicate create कर सकता है। एक agent loop में, retries exceptional नहीं हैं — यह normal mode of operation है, kyoki loop की पूरी structure है attempt, observe, phir से decide करना।
 
-toh idempotency requirement yahan zyada strong hai: har irreversible tool ek key mangta hai, aur key run ke intent se derive hoti hai, attempt se nahi. ek key attempt se derive hui — har call par ek fresh UUID — kuch protect nahi karti. ek key intent se derive hui — run identifier aur action ke target aur parameters — ka matlab hai ki doosra attempt same intent ke roop mein recognize hota hai aur original result return karta hai.
+तो idempotency requirement यहाँ ज़्यादा strong है: har irreversible tool एक key mangta है, और key run के intent से derive होती है, attempt से नहीं। एक key attempt से derive हुई — har call पर एक fresh UUID — कुछ protect नहीं करती। एक key intent से derive हुई — run identifier और action के target और parameters — का मतलब है की doosra attempt same intent के roop में recognize होता है और original result return करता है।
 
 ### bounded loops aur stopping conditions
 
-chhah-refund failure hua kyoki loop ke paas "task complete" ke baad kuch bhi stopping condition nahi tha. agent ne socha ki kab rukna hai, aur woh galat chuka.
+chhah-refund failure हुआ kyoki loop के पास "task complete" के बाद कुछ भी stopping condition नहीं था। agent ne सोचा की कब rukna है, और वह गलत chuka.
 
-har loop ko tiino chiz chahiye: ek per-run budget (maximum iterations), ek stopping condition jo checkable hai aur model se delegate nahi ki gayi hai, aur ek tarika loop ke stuck hone ko detect karne ka (same action, same result, koi progress nahi).
+har loop को tiino chiz चाहिए: एक per-run budget (maximum iterations), एक stopping condition jo checkable है और model से delegate नहीं की गई है, और एक tarika loop के stuck होने को detect करने का (same action, same result, कोई progress नहीं).
 
-MindFleet Academy Platform ka sabse instructive control decision ek capability hai jo use ship nahi karne ka faisla kiya: Tutor read-only hai v1 mein, precisely kyoki ek surfaced response ko un-surfaced nahi kiya ja sakta. woh restraint is chapter ka subject hai.
+MindFleet Academy Platform का सबसे instructive control decision एक capability है jo use ship नहीं करने का फ़ैसला किया: Tutor read-only है v1 में, precisely kyoki एक surfaced response को un-surfaced नहीं किया जा सकता। वह restraint is chapter का subject है।
 
 [BRANCH: "kya aap ek asli example dikha sakte hain ek agent loop failure ka?"]
 → वैकल्पिक 2: examples
 
 ### woh ek jo important hai
 
-> **ek galat jawab ko agle sentence mein correct kiya ja sakta hai. ek galat action ho chuki hai — aur woh loop jo use produce kiya uske wapas khushi se phir se chalne mein.**
+> **एक गलत jawab को agle sentence में correct किया जा सकता है। एक गलत action ho chuki है — और वह loop jo use produce किया उसके wapas khushi से phir से chalne में.**
 
-text aur action ke beech ka farak ek galti ka hai jo aap fix kar sakte ho aur ek galti ka hai jo duniya badal chuki hai. Strand F2 mein is point tak ki sab chiz text produce karne ke baare mein thi — use specify karna, structure karna, ground karna, uski retrieval measure karna. yeh chapter text kab action ban jata hai us moment ke baare mein hai, aur kyo us moment ko ek alag discipline ki zaroorat hoti hai.
+text और action के बीच का farak एक galti का है jo aap fix कर सकते ho और एक galti का है jo duniya badal chuki है। Strand F2 में is point तक की sab chiz text produce करने के baare में थी — use specify करना, structure करना, ground करना, उसकी retrieval measure करना। यह chapter text कब action ban jata है us moment के baare में है, और kyo us moment को एक alag discipline की ज़रूरत होती है।
 
 ### closing — lesson 9 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. read tool aur write tool mein kya farak hai? schema mein inhe alag kyo treat karna chahiye?
-2. kyo "least privilege" ek schema decision hai prompt decision nahi? kya farak hai?
-3. kyo idempotency key intent se derive honi chahiye attempt se nahi? yeh kya rokti hai?
+1. read tool और write tool में क्या farak है? schema में inhe alag kyo treat करना चाहिए?
+2. kyo "least privilege" एक schema decision है prompt decision नहीं? क्या farak है?
+3. kyo idempotency key intent से derive होनी चाहिए attempt से नहीं? यह क्या rokti है?
 
-lesson 9 se pehle — ReAct, multi-agent aur MCP — yeh sochna hai: pichhla lesson ne agent ko ek ek tool diya. jab aap use multiple tools dete ho aur use chunne dete ho toh kya hota hai? jab aap use multiple agents dete ho jo ek-dusre se baat karte hain toh kya hota hai? yeh sawal hai jo Strand F2 ke aakhiri lesson answer karta hai.
+lesson 9 से पहले — ReAct, multi-agent और M C P — यह सोचना है: pichhla lesson ne agent को एक एक tool दिया। jab aap use multiple tools देते ho और use chunne देते ho तो क्या होता है? jab aap use multiple agents देते ho jo ek-dusre से baat करते हैं तो क्या होता है? यह सवाल है jo Strand F2 के aakhiri lesson answer करता है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "tool call aur message mein kya farak hai? yeh important kyo hai?"
-> **purpose:** ek phone call ki analogy se text aur action ke beech farak samjhao.
+> **trigger:** विद्यार्थी poochta है "tool call और message में क्या farak है? यह important kyo है?"
+> **purpose:** एक phone call की analogy से text और action के बीच farak samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap ek customer service representative hain jiske paas ek script hai.
+aise socho. imagine करें की aap एक customer service representative हैं जिसके पास एक script है।
 
-jab aap script padhte ho — "Hello, thank you for calling, how can I help you?" — woh text hai. aap galat padh sakte ho, apni words par stumble kar sakte ho, ya ek line bhool sakte ho. Lekin isse duniya kuch nahi badalti. customer abhi bhi wait kar raha hai, problem abhi bhi unresolved hai, aur aap phir se shuru kar sakte ho.
+jab aap script padhte ho — "Hello, thank you for calling, how can I help you?" — वह text है। aap गलत padh सकते ho, अपनी words पर stumble कर सकते ho, ya एक line bhool सकते ho. लेकिन इससे duniya कुछ नहीं badalti. customer abhi भी wait कर रहा है, problem abhi भी unresolved है, और aap phir से shuru कर सकते ho.
 
-jab aap ek action lete ho — "main abhi aap ka refund process kar raha hoon" — woh ek tool call hai. aap duniya badal chuke ho. refund process ho raha hai. aap use un-process nahi kar sakte. aap phir se shuru karke "process nahi karna" nahi kah sakte. action ho chuki hai.
+jab aap एक action लेते ho — "main abhi aap का refund process कर रहा hoon" — वह एक tool call है। aap duniya badal chuke ho. refund process ho रहा है। aap use un-process नहीं कर सकते। aap phir से shuru karke "process नहीं करना" नहीं kah सकते। action ho chuki है।
 
-ab imagine karo ki aap ke manager ne aap ko ek script diya jo kehti "customer ke issue ko resolve karo." aap script padhte ho. aap apne paas available tools dekhte ho. aap ke paas ek "process refund" button hai. aap use press karte ho. refund process ho jata hai. Lekin script bhi to kehti thi "issue resolve karo" — aur koi bhi nahi bola tha ki button ek baar press karne se kaam khatam ho jayega. toh aap use phir press karte ho. Aur phir. chhah baar.
+अब imagine करें की aap के manager ne aap को एक script दिया jo kehti "customer के issue को resolve करें." aap script padhte ho. aap अपने पास available tools देखते ho. aap के पास एक "process refund" button है। aap use press करते ho. refund process ho jata है। लेकिन script भी to kehti थी "issue resolve करें" — और कोई भी नहीं bola था की button एक baar press करने से kaam खत्म ho jayega. तो aap use phir press करते ho. और phir. chhah baar.
 
-tools exactly wahi kiya jo specify kiya gaya tha. button woh kiya jo use karna tha. problem button nahi tha — problem yeh tha ki koi bhi nahi bata raha tha ki kab ruke. ek message correct kiya ja sakta hai: "oh, main ne abhi kar diya hai, main dobara nahi karunga." ek action nahi: refund abhi chhah baar process ho chuki hai.
+tools exactly wahi किया jo specify किया गया था। button वह किया jo use करना था। problem button नहीं था — problem यह था की कोई भी नहीं bata रहा था की कब ruke. एक message correct किया जा सकता है: "oh, main ne abhi कर दिया है, main dobara नहीं karunga." एक action नहीं: refund abhi chhah baar process ho chuki है।
 
-yeh hai text aur action ke beech ka farak. text use dikhane se pehle check, block, aur correct kiya ja sakta hai. action tab tak duniya badal chuki hoti hai jab aap use review kar sakte ho.
+यह है text और action के बीच का farak. text use dikhane से पहले check, block, और correct किया जा सकता है। action tab तक duniya badal chuki होती है jab aap use review कर सकते ho.
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap ek asli example dikha sakte hain ek agent loop failure ka?"]
-> **purpose:** production mein agent loop failures ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap एक असली example dikha सकते हैं एक agent loop failure का?"]
+> **purpose:** production में agent loop failures के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno agent loop failures production systems se.
+यह हैं तीनों agent loop failures production systems से।
 
-**example 1: email flood.** ek sales platform ne ek agent deploy kiya jo potential customers ko follow-up emails draft aur send karta tha. agent ko instructed kiya gaya "customer respond kare tab tak follow up karo." agent ke paas "customer respond karta hai" ke baad kuch bhi stopping condition nahi tha. kabhi respond nahi karte wale customers ke liye, agent har din follow-up emails send karta tha — 30 emails 30 dino mein. customers ne spam ki complaint ki, aur company ki email reputation damage hui. fix tha ek per-run budget (max 5 emails) aur ek stopping condition jo model se delegate nahi ki gayi thi ("5 attempts ya 14 dino ke baad ruk jao").
+**example 1: email flood.** एक sales platform ne एक agent deploy किया jo potential customers को follow-up emails draft और send करता था। agent को instructed किया गया "customer respond kare tab तक follow up करें." agent के पास "customer respond करता है" के बाद कुछ भी stopping condition नहीं था। kabhi respond नहीं करते वाले customers के लिए, agent har din follow-up emails send करता था — 30 emails 30 dino में। customers ne spam की complaint की, और company की email reputation damage हुई। fix था एक per-run budget (max 5 emails) और एक stopping condition jo model से delegate नहीं की गई थी ("5 attempts ya 14 dino के बाद ruk jao").
 
-**example 2: data overwrite.** ek data management platform ne ek agent deploy kiya jo customer records update karta tha. agent ke paas ek tool tha `update_record(field, value)`. agent ko instructed kiya "customer ka address current ensure karo." agent address field update karta tha, lekin kyoki koi bhi nahi bola tha ki update khatam ho gaya hai, woh address phir se update karta tha — kabhi thoda alag formatting ke saath, change log mein duplicate entries create karte hue. ek month mein, change log 1,000 customers ke liye 10,000 entries tak badh gayi. fix tha tool ko `lookup_address(customer_id)` aur `update_address(customer_id, address)` mein split karna — pehla read-only hai, doosra idempotent hai (yeh check karta hai ki address change hua hai ya nahi likhne se pehle).
+**example 2: data overwrite.** एक data management platform ne एक agent deploy किया jo customer records update करता था। agent के पास एक tool था `update_record(field, value)`. agent को instructed किया "customer का address current ensure करें." agent address field update करता था, लेकिन kyoki कोई भी नहीं bola था की update खत्म ho गया है, वह address phir से update करता था — kabhi थोड़ा alag formatting के साथ, change log में duplicate entries create करते हुए। एक month में, change log 1,000 customers के लिए 10,000 entries तक badh गई। fix था tool को `lookup_address(customer_id)` और `update_address(customer_id, address)` में split करना — pehla read-only है, doosra idempotent है (यह check करता है की address change हुआ है ya नहीं likhne से पहले).
 
-**example 3: self-modifying agent.** ek DevOps platform ne ek agent deploy kiya jo cloud infrastructure manage karta tha. agent ke paas deploy, rollback, aur scale karne ke tools the. agent ko instructed kiya "application correct scale par chal raha hai ensure karo." agent scale up karta tha, check karta tha, phir se scale up karta tha kyoki check propagate nahi hua tha, aur aise hi — 10 ki zaroorat ke wajood 200 instances create kiye. cost spike ek din mein $40,000 ho gaya jab tak koi nahi notice kiya. fix tha ek per-run budget (max 3 scaling actions), ek stopping condition jo actual instance count check karti thi expected count ke bajaye, aur ek approval gate har action ke liye jo cost 20% se zyada badhaye.
+**example 3: self-modifying agent.** एक DevOps platform ne एक agent deploy किया jo cloud infrastructure manage करता था। agent के पास deploy, rollback, और scale करने के tools the. agent को instructed किया "application correct scale पर chal रहा है ensure करें." agent scale up करता था, check करता था, phir से scale up करता था kyoki check propagate नहीं हुआ था, और aise ही — 10 की ज़रूरत के wajood 200 instances create किए। cost spike एक din में $40,000 ho गया jab तक कोई नहीं notice किया। fix था एक per-run budget (max 3 scaling actions), एक stopping condition jo actual instance count check करती थी expected count के bajaye, और एक approval gate har action के लिए jo cost 20% से ज़्यादा badhaye.
 
-har teeno mein pattern hai: **agent ne exactly waha kiya jo use authorise kiya gaya tha, lekin koi bhi nahi bata raha tha ki kab ruke, aur tools repeat hone par safe nahi banaye gaye the.** fix kabhi "better prompts" nahi hai — yeh bounded loops, idempotent tools, least privilege, aur stopping conditions hain jo checkable hain aur model se delegate nahi ki gayi hain.
+har तीनों में pattern है: **agent ne exactly waha किया jo use authorise किया गया था, लेकिन कोई भी नहीं bata रहा था की कब ruke, और tools repeat होने पर safe नहीं banaye गए the.** fix kabhi "better prompts" नहीं है — यह bounded loops, idempotent tools, least privilege, और stopping conditions हैं jo checkable हैं और model से delegate नहीं की गई हैं।
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "tool call aur message mein kya farak hai? yeh important kyo hai?" | शुरुवात ke baad — "ek tool call ek action hai, message nahi" se pehle | alt 1: analogy |
-| 2 | "kya aap ek asli example dikha sakte hain ek agent loop failure ka?" | "bounded loops aur stopping conditions" ke baad — "woh ek jo important hai" se pehle | alt 2: examples |
+| 1 | "tool call और message में क्या farak है? यह important kyo है?" | शुरुवात के बाद — "एक tool call एक action है, message नहीं" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक असली example dikha सकते हैं एक agent loop failure का?" | "bounded loops और stopping conditions" के बाद — "वह एक jo important है" से पहले | alt 2: examples |
 
 ---
 

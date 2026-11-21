@@ -15,11 +15,11 @@ estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# टीचर स्क्रिप्ट — FDE-F5.3.1: validating the integrated system
+# टीचर स्क्रिप्ट — F D E-F5.3.1: validating the integrated system
 
-> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching FDE Strand F5, Unit 12, Lesson 1 — validating the integrated system सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code se material real lagne lagta hai।
+> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching F D E Strand F5, Unit 12, Lesson 1 — validating the integrated system सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real lagne लगता है।
 >
-> **कैसे उपयोग:** Main script pehle teaching hai. Alternatives branching points par trigger hote hain, jab student ko alag angle chahiye. Code examples sabhi bhasha versions mein angrezi mein hain.
+> **कैसे उपयोग:** Main script पहले teaching है। Alternatives branching points पर trigger होते हैं, jab student को alag angle चाहिए। Code examples sabhi bhasha versions में angrezi में हैं।
 
 ---
 
@@ -27,245 +27,214 @@ created: 2026-10-29
 
 ### शुरुआत — paanch trishtay tested hue, aur kisi ko login nahi ho paaya
 
-Release covered tha. Paanch trishtay ke paanch trisht tests pass hue. Deployment gaya, aur minute bhar mein har administrator aur har student ne server error paya.
+Release covered था। पाँच trishtay के पाँच trisht tests pass हुए। Deployment गया, और minute bhar में har administrator और har student ne server error paya.
 
-Cause exotic nahi tha. Ek upstream dependency ne authentication payload ek **wrapped** shape mein return kiya, **bare** shape ke bajaye jo code expect karta tha. Application ke andar kuch bhi galat nahi tha. Boundary galat tha — ek response ka shape jo system ke bahar se andar aata hai — aur boundary, by construction, wahi jagah thi jahan test suite dekh nahi sakta tha, kyunki tests ne woh shape supply kiya jo code expect karta tha.
+Cause exotic नहीं था। एक upstream dependency ne authentication payload एक **wrapped** shape में return किया, **bare** shape के bajaye jo code expect करता था। Application के अंदर कुछ भी गलत नहीं था। Boundary गलत था — एक response का shape jo system के बाहर से अंदर आता है — और boundary, by construction, wahi जगह थी जहाँ test suite dekh नहीं सकता था, क्योंकि tests ne वह shape supply किया jo code expect करता था।
 
-Incident ke teen cheez hain jo rakhne worthy hain. **Tests galat likhe hue nahi the.** Woh unit test what test kar sakta hai woh test kiya, aur thorough kiya. Defect ek seam pe rehta hai, aur seam woh hai jo unit test replace kar deta hai ek stand-in se.
+Incident के तीन cheez हैं jo rakhne worthy हैं। **Tests गलत likhe हुए नहीं the.** वह unit test what test कर सकता है वह test किया, और thorough किया। Defect एक seam पर rehta है, और seam वह है jo unit test replace कर देता है एक stand-in से।
 
-**Ek hypothesis generate hua phir measurement se reject kiya gaya.** Pehla doubt tha ek migration jo release ke saath gaya tha. Production read-only reading ne dikha ki migration cause nahi tha. Woh reject ek aisi repair se roka jo galat theory ke response mein achhe system ko change kar dega — aur yeh possible hai jab koi look kare phir act kare.
+**एक hypothesis generate हुआ phir measurement से reject किया गया.** Pehla doubt था एक migration jo release के साथ गया था। Production read-only reading ne dikha की migration cause नहीं था। वह reject एक aisi repair से roka jo गलत theory के response में achhe system को change कर देगा — और यह possible है jab कोई look kare phir act kare.
 
-**Fix ek ghanta kam leta tha; release versioned tha.** Corrected API build ek successor ke roop mein deployed kiya gaya, prior deployment rollback target ke roop mein recorded kiya gaya. Rollback available tha kyunki yeh decide kiya gaya tha pehle se, kisi ne under pressure improvise nahi kiya tha.
+**Fix एक ghanta कम लेता था; release versioned था.** Corrected A P I build एक successor के roop में deployed किया गया, prior deployment rollback target के roop में recorded किया गया। Rollback available था क्योंकि यह decide किया गया था पहले से, किसी ne under pressure improvise नहीं किया था।
 
-Aur ek chiz nahi hui, jo sabse useful hissa hai: **access-granting path unverified reh gaya.** Yeh work karta tha. Kisi ne use do baar test nahi kiya tha. Record mein yeh ek line validation ke liye paanch trishtay passing tests se bhi achha indicator hai, kyunki yeh hai validation ka honest residue jo apne boundary janta tha.
+और एक chiz नहीं हुई, jo सबसे useful hissa है: **access-granting path unverified reh गया.** यह work करता था। किसी ne use do baar test नहीं किया था। Record में यह एक line validation के लिए पाँच trishtay passing tests से भी achha indicator है, क्योंकि यह है validation का honest residue jo अपने boundary janta था।
 
-> **Validation system work karta hai yeh prove karne ka kaam nahi hai. Yeh kaam hai ki kya test kiya gaya, kis environment mein, kis version ke against — aur woh kya bacha unverified hai woh same document mein bataya jaye.**
+> **Validation system work करता है यह prove करने का kaam नहीं है। यह kaam है की क्या test किया गया, kis environment में, kis version के against — और वह क्या bacha unverified है वह same document में बताया jaye.**
 
 [BRANCH: "seam aur bug mein difference kya hai? Ek jaise lagte hain."]
 → Alternative 1: Analogy
 
 ### teenon levels, aur unke beech seams
 
-Validation teenon levels pe hota hai, aur har ek alag question ke answer deta hai. Ek delivery jo sirf pehla karta hai woh hook hai:
+Validation teenon levels पर होता है, और har एक alag question के answer देता है। एक delivery jo सिर्फ़ pehla करता है वह hook है:
 
-| Level | Woh question | Kaun run karta hai | Woh kya dekh nahi sakta |
+| Level | वह question | कौन run करता है | वह क्या dekh नहीं सकता |
 |---|---|---|---|
-| **Unit aur component** | Yeh piece isolation mein specified roop mein behave karta hai? | Engineers, har change pe | Doosre piece tak jane wali kisi bhi cheez |
-| **Integration aur system** | Pieces saath work karte hain, real data pe, poore path ke through? | Delivery, deployed environment pe | Kya ek real vyakti use karega |
-| **Acceptance** | Yeh criteria satisfied karta hai jo customer agree kiya? | Delivery aur customer saath | Kya outcome move hua — yeh F5.2.3 hai |
+| **Unit और component** | यह piece isolation में specified roop में behave करता है? | Engineers, har change पर | Doosre piece तक jane वाली किसी भी cheez |
+| **Integration और system** | Pieces साथ work करते हैं, real data पर, पूरे path के through? | Delivery, deployed environment पर | क्या एक real vyakti use karega |
+| **Acceptance** | यह criteria satisfied करता है jo customer agree किया? | Delivery और customer साथ | क्या outcome move हुआ — यह F5.2.3 है |
 
-Middle level yeh chapter ka topic hai, aur yeh level hai jo jada tar assumption se replace kiya jata hai. Assumption ka roop hamesha same hota hai: *component tested hai, isliye system tested hai.* Hook yeh hai ki woh assumption kaisi cost karta hai jab seam ek third-party payload shape ho.
+Middle level यह chapter का topic है, और यह level है jo jada tar assumption से replace किया jata है। Assumption का roop hamesha same होता है: *component tested है, इसलिए system tested है.* Hook यह है की वह assumption kaisi cost करता है jab seam एक third-party payload shape ho.
 
 ### defects seams pe concentrate kyun hote hain
 
-Seam ek aisi jagah hai jahan ek system ka output doosre ka input ban jata hai. Seams kaafi reasons se fail hote hain, aur har ek ek specific check suggest karta hai:
+Seam एक aisi जगह है जहाँ एक system का output doosre का input ban jata है। Seams kaafi reasons से fail होते हैं, और har एक एक specific check suggest करता है:
 
-| Seam property | Yeh kyun fail karta hai | Woh check |
+| Seam property | यह क्यों fail करता है | वह check |
 |---|---|---|
-| **Shape assume kiya gaya** | Payload structure woh hai jo consumer expect karta hai, producer send karta hai woh nahi | Real payload pe assert karo, real dependency se capture kiya hua |
-| **Ownership split hai** | Kisi bhi taraf ke tests boundary cover nahi karte, kyunki yeh kisi ki unit nahi hai | Har seam ke liye ek named owner, contract test ke saath |
-| **Configuration alag hai** | Yeh environment mein work karta hai jahan configuration hand se supply kiya gaya tha | Environments ke beech configuration compare karo, explicitly |
-| **Failure silent hai** | Seam gracefully wrong answer mein degrade ho jata hai error nahi | Failure path test karo: consumer kya karta hai jab producer misbehave karta hai |
+| **Shape assume किया गया** | Payload structure वह है jo consumer expect करता है, producer send करता है वह नहीं | Real payload पर assert करें, real dependency से capture किया हुआ |
+| **Ownership split है** | किसी भी taraf के tests boundary cover नहीं करते, क्योंकि यह किसी की unit नहीं है | Har seam के लिए एक named owner, contract test के साथ |
+| **Configuration alag है** | यह environment में work करता है जहाँ configuration hand से supply किया गया था | Environments के बीच configuration compare करें, explicitly |
+| **Failure silent है** | Seam gracefully wrong answer में degrade ho jata है error नहीं | Failure path test करें: consumer क्या करता है jab producer misbehave करता है |
 
-Chauta woh hai jo sabse dangerous hai aur kam se kam tested hai. Error signal hai. EK seam jo empty list return karta hai raise karne ke bajaye, ya default value return karta hai fail karne ke bajaye, ek aise system produce karta hai jo work karta hai — galat data pe — aur discovery ek user se aata hai jo number pe trust karta hai.
+Chauta वह है jo सबसे dangerous है और कम से कम tested है। Error signal है। एक seam jo empty list return करता है raise करने के bajaye, ya default value return करता है fail करने के bajaye, एक aise system produce करता है jo work करता है — गलत data पर — और discovery एक user से आता है jo number पर trust करता है।
 
-> **Producer actually sends woh shape pe seam test karo, aur test karo ki consumer kya karta hai jab producer kuch aur send karta hai.**
+> **Producer actually sends वह shape पर seam test करें, और test करें की consumer क्या करता है jab producer कुछ और send करता है.**
 
 ### real data, real configuration, real volume
 
-Teen substitutions integration pass ko integration assumption mein convert karte hain:
+तीन substitutions integration pass को integration assumption में convert करते हैं:
 
-| Substitution | Yeh kya chhupata hai | Woh version jo reveal karta hai |
+| Substitution | यह क्या chhupata है | वह version jo reveal करता है |
 |---|---|---|
-| Real data ke liye representative sample | Null, malformed, duplicate ya legacy format mein ek value | Production-shaped data ka ek full slice, worst records including |
-| Deployed configuration ke liye local configuration | Environment variables, secrets, hosts, feature flags | Do environments ke beech configuration ka comparison, item by item |
-| Expected volume ke liye small volume | Queues, batch windows, rate limits, timeouts | Expected peak pe ek run, criterion defined run se pehle |
+| Real data के लिए representative sample | Null, malformed, duplicate ya legacy format में एक value | Production-shaped data का एक full slice, worst records including |
+| Deployed configuration के लिए local configuration | Environment variables, secrets, hosts, feature flags | Do environments के बीच configuration का comparison, item by item |
+| Expected volume के लिए small volume | Queues, batch windows, rate limits, timeouts | Expected peak पर एक run, criterion defined run से पहले |
 
-Teesra ek specific trap hai: ek load test jinki failure counter galat field se read kiya gaya tha usne ek failure rate produce kiya jo catastrophic lag raha tha aur tha nahi, aur uska apparent ceiling ek **request-rate setting** tha capacity limit ke bajaye. Dono errors measurement ki **reading** mein the, system mein nahi. **Performance test ka pass criterion ek deliverable hai uski result ke jaisa hi,** aur yeh run se pehle likha jaana chahiye.
+Teesra एक specific trap है: एक load test jinki failure counter गलत field से read किया गया था usne एक failure rate produce किया jo catastrophic lag रहा था और था नहीं, और उसका apparent ceiling एक **request-rate setting** था capacity limit के bajaye. दोनों errors measurement की **reading** में the, system में नहीं। **Performance test का pass criterion एक deliverable है उसकी result के jaisa ही,** और यह run से पहले likha जाना चाहिए।
 
 ### evidence rule
 
-Har validation ek artefact produce karta hai ya yeh nahi hua. Artefact ke chaar fields hain, aur chauta woh hai jo use baad mein usable banata hai:
+Har validation एक artefact produce करता है ya यह नहीं हुआ। Artefact के चार fields हैं, और chauta वह है jo use बाद में usable banata है:
 
 | Field | Content |
 |---|---|
-| **Kya run kiya gaya** | Check, ek sentence mein, expected result ke saath |
-| **Kahaan** | Environment, aur deployed version ya digest |
-| **Result** | Pass, fail, ya nahi run — "nahi run" ek permitted aur valuable outcome hai |
-| **Kaun aur kab** | Ek vyakti ka naam aur date |
+| **क्या run किया गया** | Check, एक sentence में, expected result के साथ |
+| **Kahaan** | Environment, और deployed version ya digest |
+| **Result** | Pass, fail, ya नहीं run — "नहीं run" एक permitted और valuable outcome है |
+| **कौन और कब** | एक vyakti का naam और date |
 
-Deployed version ke bina result evidence nahi hai, kyunki yeh reproduce nahi ho sakta aur ship kiye hue cheez se attributed nahi ho sakta. Yeh F4 rule ka same discipline hai ki runtime-reported version verified identity hai: **digest se bound artefact evidence hai; "verified" kehne wala message bhule hue vyakti ka claim hai ki woh kaunsa build dekh raha tha.**
+Deployed version के बिना result evidence नहीं है, क्योंकि यह reproduce नहीं ho सकता और ship किए हुए cheez से attributed नहीं ho सकता। यह F4 rule का same discipline है की runtime-reported version verified identity है: **digest से bound artefact evidence है; "verified" kehne वाला message bhule हुए vyakti का claim है की वह कौन सा build dekh रहा था.**
 
 ### Saat-Point Integration Pass
 
-Saat checks, is order mein, deployed environment pe real configuration ke saath:
+सात checks, is order में, deployed environment पर real configuration के साथ:
 
-| # | Check | Woh specific question |
+| # | Check | वह specific question |
 |---|---|---|
-| 1 | **Poora path, ek user ke roop mein** | Pehle contact se aakhri state change tak, real account ke saath, ek sitting mein, kisi ka help nahi lete |
-| 2 | **Seam inventory** | Har external boundary name kiya, uska owner name kiya, uska real payload shape capture kiya |
-| 3 | **Configuration parity** | Har setting environments ke beech compare kiya; har difference explain kiya ya eliminate kiya |
-| 4 | **Pehla-run aur empty state** | Woh jo brand-new account no data dekhta hai, aur yeh correct empty state hai ya broken |
-| 5 | **Failure paths** | Har dependency slow, unavailable, ya malformed return karta hai to kya hota hai |
-| 6 | **Repeat aur idempotency** | Same action do baar perform kiya gaya: same result, ya duplicate? |
-| 7 | **Rollback rehearsal** | Wapas jane ki tarah, perform kiya, time kiya, aur recorded kiya — plan nahi |
+| 1 | **पूरा path, एक user के roop में** | पहले contact से aakhri state change तक, real account के साथ, एक sitting में, किसी का help नहीं लेते |
+| 2 | **Seam inventory** | Har external boundary name किया, उसका owner name किया, उसका real payload shape capture किया |
+| 3 | **Configuration parity** | Har setting environments के बीच compare किया; har difference explain किया ya eliminate किया |
+| 4 | **Pehla-run और empty state** | वह jo brand-new account no data देखता है, और यह correct empty state है ya broken |
+| 5 | **Failure paths** | Har dependency slow, unavailable, ya malformed return करता है to क्या होता है |
+| 6 | **Repeat और idempotency** | Same action do baar perform किया गया: same result, ya duplicate? |
+| 7 | **Rollback rehearsal** | Wapas jane की तरह, perform किया, time किया, और recorded किया — plan नहीं |
 
-Woh order kyun matter karta hai. Pehla check pehle aata hai kyunki yeh wahi hai jo customer experience se resemble karta hai, aur kyunki yeh surprising effective hai: ek vyakti jo author nahi hai, system bina madad ke use karta hai, woh bees minute mein wahi paya deta hai jo component testing ka hafta nahi le saka. Rule yeh hai ki **path chalane wala vyakti builtne wala nahi ho sakta** — author unconsciously missing step supply karta hai.
+वह order क्यों matter करता है। Pehla check पहले आता है क्योंकि यह wahi है jo customer experience से resemble करता है, और क्योंकि यह surprising effective है: एक vyakti jo author नहीं है, system बिना madad के use करता है, वह bees minute में wahi paya देता है jo component testing का hafta नहीं le saka. Rule यह है की **path chalane वाला vyakti builtne वाला नहीं ho सकता** — author unconsciously missing step supply करता है।
 
-Chhata check exist karta hai kyunki hook ka ek unverified item yahi tha: ek access-granting path jo work karta tha, uski doosri invocation kabhi try nahi hui thi. Idempotency ek optimisation nahi hai; yeh ek property hai jo decide karta hai ki retry, double-click ya network timeout duplicate record, double credit, ya customer ko doosri email create karta hai.
+Chhata check exist करता है क्योंकि hook का एक unverified item yahi था: एक access-granting path jo work करता था, उसकी doosri invocation kabhi try नहीं हुई थी। Idempotency एक optimisation नहीं है; यह एक property है jo decide करता है की retry, double-click ya network timeout duplicate record, double credit, ya customer को doosri email create करता है।
 
-Saatwa exist karta hai kyunki perform nahi kiya gaya rollback ek plan hai. Rehearsal ke outputs teenon hain: **kitna time leta hai,** **release ke baad likha gaya data compatible hai ya nahi pehle version ke saath** (frequently nahi hota hai), aur **kiske paas authority hai calling ka.**
+Saatwa exist करता है क्योंकि perform नहीं किया गया rollback एक plan है। Rehearsal के outputs teenon हैं: **kitna time लेता है,** **release के बाद likha गया data compatible है ya नहीं पहले version के साथ** (frequently नहीं होता है), और **किसके पास authority है calling का.**
 
 ### code walkthrough: assumed shape ke bajaye real payload pe assert karo
 
-Check 2 se seam check ek chhota code piece hai. Hook ka failure ek payload shape tha — wrapped versus bare. Yeh hai ki tum woh assumption real producer ke output pe assertion mein turn karte ho:
+Check 2 से seam check एक छोटा code piece है। Hook का failure एक payload shape था — wrapped versus bare. यह है की tum वह assumption real producer के output पर assertion में turn करते ho:
 
-```python
-def assert_seam_shape(auth_response, expected_shape):
- """
- Seam check: real payload assert karo jo producer send karta hai,
- consumer assume karta hai woh shape nahi.
- Bare ke bajaye wrapped payload hook hai.
- """
- # Pehle normalise karo, phir assert karo — shape contract hai.
- user = auth_response.get("user", auth_response.get("data", {}).get("user"))
- if user is None:
- raise AssertionError(
- f"Seam violated: payload shape {list(auth_response)} "
- f"has no user; expected {expected_shape}"
- )
- # Ek silent seam yahan {} return karega aur pass karega. Empty
- # list error nahi hai — yeh galat answer hai jo consumer trust karta hai.
- if not user.get("token"):
- raise AssertionError("Seam violated: missing token in real payload")
- return user["token"]
+> *(ऑडियो व्याख्या)*: सीम वैलिडेशन में: हम ऑथेंटिकेशन रिस्पॉन्स की हर की और टाइप की अपेक्षित आकार से तुलना करते हैं और किसी भी विचलन पर स्पष्ट असर्शन एरर उठाते हैं।
 
-# REAL dependency se capture kiya hua payload pass karo:
-assert_seam_shape({"user": {"token": "t_123"}}, "bare")
-# Wrapped, bare nahi — hook ka defect:
-assert_seam_shape({"data": {"user": {"token": "t_123"}}}, "bare") # assert pass? Nahi.
-```
 
-Exercise ka point last line hai. Above normalisation wrapped shape ko *tolerate* karega — jo hook mein assertion useless banaya. EK seam check mismatch pe loudly fail hona chahiye, silently accommodate nahi, kyunki phir consumer wrong shape pe work karta hai aur discovery user se aata hai, test se nahi.
+Exercise का point last line है। Above normalisation wrapped shape को *tolerate* karega — jo hook में assertion useless बनाया। एक seam check mismatch पर loudly fail होना चाहिए, silently accommodate नहीं, क्योंकि phir consumer wrong shape पर work करता है और discovery user से आता है, test से नहीं।
 
-```python
-# Robust roop: unknown shape explicitly reject karo.
-def strict_seam(auth_response, expected):
- if list(auth_response) != [expected]:
- raise AssertionError(
- f"Seam shape changed: got {list(auth_response)}, "
- f"expected [{expected}]. Kisi ne producer change kiya."
- )
- return auth_response["user"]["token"]
-```
+> *(ऑडियो व्याख्या)*: कोड ब्लॉक में परिभाषित लॉजिक (`def strict_seam(auth_response, expected):`) सिस्टम के लिए एक सख्त नियम और डेटा कॉन्ट्रैक्ट स्थापित करता है।
 
-Yeh seam pe contract test ka shape hai: ek named owner, ek explicit expected shape, aur ek failure jo producer name karta hai. Yeh ek aise check hai jo unit test nahi kar sakta, kyunki unit test stand-in supply karta hai.
+
+यह seam पर contract test का shape है: एक named owner, एक explicit expected shape, और एक failure jo producer name करता है। यह एक aise check है jo unit test नहीं कर सकता, क्योंकि unit test stand-in supply करता है।
 
 ### unverified list, rakhi hui
 
-Pass do documents produce karta hai, ek nahi: results, aur **unverified list.** List validation ka failure nahi hai; yeh uska output hai. Items uspe teeno directions se aate hain: ek check jo available environment mein run nahi ho saka; ek path jo work karta hai lekin uske edges exercise nahi hue; ek property jipe belief reasoning pe hai measurement pe nahi. Har entry carry karta hai woh kya close karega, aur kab.
+Pass do documents produce करता है, एक नहीं: results, और **unverified list.** List validation का failure नहीं है; यह उसका output है। Items uspe तीनों directions से आते हैं: एक check jo available environment में run नहीं ho saka; एक path jo work करता है लेकिन उसके edges exercise नहीं हुए; एक property jipe belief reasoning पर है measurement पर नहीं। Har entry carry करता है वह क्या close karega, और कब।
 
-> **Empty unverified list ke saath validation report thorough report nahi hai. Yeh ek aise vyakti ka report hai jo dekhne mein zyada nahi laga, ya jo decide kiya ki list confession ke roop me read hogi.**
+> **Empty unverified list के साथ validation report thorough report नहीं है। यह एक aise vyakti का report है jo dekhne में ज़्यादा नहीं लगा, ya jo decide किया की list confession के roop me read होगी.**
 
 ### validation kya establish nahi kar sakta
 
-Validation report apne boundary batane par zyada credible hota hai exhaustive hone par nahi, aur chhota questions isse bahar hain:
+Validation report अपने boundary batane पर ज़्यादा credible होता है exhaustive होने पर नहीं, और छोटा questions इससे बाहर हैं:
 
-| Woh question | Kyun pass answer nahi kar sakta | Woh kahan answer kiya jata hai |
+| वह question | क्यों pass answer नहीं कर सकता | वह कहाँ answer किया jata है |
 |---|---|---|
-| Log use karege? | Adoption ek behaviour hai, property nahi | Adoption criterion, weeks over measured (F5.1.3) |
-| Outcome move hua? | Baseline aur counterfactual require karta hai | Realization review (F5.2.3) |
-| Yeh tees guna volume pe hold rahega? | Peak testing ek condition ka sample hai | Instrumented measurement real load ke under, time bhar |
-| Yeh adversary se secure hai? | Pass behaviour test karta hai, resistance nahi | Alag assessment alag discipline ke saath |
+| Log use karege? | Adoption एक behaviour है, property नहीं | Adoption criterion, weeks over measured (F5.1.3) |
+| Outcome move हुआ? | Baseline और counterfactual require करता है | Realization review (F5.2.3) |
+| यह tees guna volume पर hold रहेगा? | Peak testing एक condition का sample है | Instrumented measurement real load के under, time bhar |
+| यह adversary से secure है? | Pass behaviour test करता है, resistance नहीं | Alag assessment alag discipline के साथ |
 
-Woh distinction jo report honest rakhta hai woh hai **"humne try kiya to yeh work kiya"** aur **"yeh work karta hai"** ke beech. Pehla ek occasion ka fact hai; doosra ek occasion population ka claim hai. Kewal doosra responsibly banaya ja sakta hai, aur kewal aise paths ke liye jinko conditions pe exercise kiya gaya tha jo actually occur hoga.
+वह distinction jo report honest रखता है वह है **"humne try किया to यह work किया"** और **"यह work करता है"** के बीच। Pehla एक occasion का fact है; doosra एक occasion population का claim है। केवल doosra responsibly बनाया जा सकता है, और केवल aise paths के लिए jinko conditions पर exercise किया गया था jo actually occur होगा।
 
 ### assurance trap
 
-Ek specific failure mode hai jo hone ke samay invisible rehta hai worth naming: **green ka accumulation.** Hazare passing checks ek feeling produce karte hain confidence ka jo coverage ke proportion mein nahi hai. Yeh feeling evidence nahi hai, aur uska characteristic symptom hai — jab pucha jata hai ki kya koi specific path verified hai, answer general feeling se draw kiya jata hai record se nahi: "ha, humne uske sab test kiya."
+एक specific failure mode है jo होने के samay invisible rehta है worth naming: **green का accumulation.** Hazare passing checks एक feeling produce करते हैं confidence का jo coverage के proportion में नहीं है। यह feeling evidence नहीं है, और उसका characteristic symptom है — jab पूछा jata है की क्या कोई specific path verified है, answer general feeling से draw किया jata है record से नहीं: "ha, humne उसके sab test किया."
 
-Remedy mechanical hai aur yeh hai reason unverified list exist karta hai. **List report ka woh ek hissa hai jo work improve hone ke saath accurate banti jati hai.** Ek team jinki unverified list chhoti ho rahi hai aur more specific ho rahi hai vo validating hai. Ek team no list ke saath nahi hai.
+Remedy mechanical है और यह है reason unverified list exist करता है। **List report का वह एक hissa है jo work improve होने के साथ accurate बनती jati है.** एक team jinki unverified list छोटी ho रही है और more specific ho रही है vo validating है। एक team no list के साथ नहीं है।
 
 ### demonstration mein ek sentence le jaana
 
-Chapter ke sabse baat ek sentence mein compress ho jati hai jo har delivery complete kar sake bina kisi cheez up Look Kiya, kisi bhi path ke baare mein:
+Chapter के सबसे baat एक sentence में compress ho jati है jo har delivery complete कर sake बिना किसी cheez up Look किया, किसी भी path के baare में:
 
-> **"Woh path verified hai, build X pe, is date pe, is check se — ya woh unverified list pe hai."**
+> **"वह path verified है, build X पर, is date पर, is check से — ya वह unverified list पर है."**
 
-EK delivery jo yeh sentence complete kar sakta hai woh demonstrate hone ke liye ready hai, kyunki woh apne system se surprise nahi ho sakta. EK delivery jo nahi kar sakta woh sponsor ke samne kuch discover karne wala hai, jo sabse expensive possible moment hai aur agle chapter ka topic hai.
+एक delivery jo यह sentence complete कर सकता है वह demonstrate होने के लिए ready है, क्योंकि वह अपने system से surprise नहीं ho सकता। एक delivery jo नहीं कर सकता वह sponsor के samne कुछ discover करने वाला है, jo सबसे expensive possible moment है और agle chapter का topic है।
 
 ### The one that matters
 
-> **Empty unverified list ke saath report thorough report nahi hai. Yeh ek vyakti ka report hai jo nahi dekha, ya jo decide kiya ki list confession ke roop me read hogi.**
+> **Empty unverified list के साथ report thorough report नहीं है। यह एक vyakti का report है jo नहीं देखा, ya jo decide किया की list confession के roop me read होगी.**
 
-Hook ka incident ek ghanta kam mein repair hua aur release recoverable tha, kyunki wapas jane ki tarah decide kiya gaya tha jab kisi ko usse jarurat padi. Jo ispaad reh gaya tha woh ek line tha ek untested repeat ke baare mein — aur woh line ek aise delivery ka mark hai jo apne boundary samajhta tha.
+Hook का incident एक ghanta कम में repair हुआ और release recoverable था, क्योंकि wapas jane की तरह decide किया गया था jab किसी को उससे jarurat padi. Jo ispaad reh गया था वह एक line था एक untested repeat के baare में — और वह line एक aise delivery का mark है jo अपने boundary समझता था।
 
 ### Closing — F5.3.2 ke pehle socho
 
-Teen questions:
+तीन questions:
 
-1. Defects seams pe concentrate kyun hote hain, aur unit test by construction unhe miss karta hai kyun?
-2. Saatwa check "rollback rehearsal" hai. Perform nahi kiya gaya rollback sirf plan hai kyun?
-3. Assurance trap kya hai, aur empty unverified list sign hai poori validation ka ya ghata validation ka?
+1. Defects seams पर concentrate क्यों होते हैं, और unit test by construction उन्हें miss करता है क्यों?
+2. Saatwa check "rollback rehearsal" है। Perform नहीं किया गया rollback सिर्फ़ plan है क्यों?
+3. Assurance trap क्या है, और empty unverified list sign है पूरी validation का ya ghata validation का?
 
-**Next: F5.3.2 — Demonstration and Executive Narrative,** jahan validated system dikha gaya hai woh logon ko jo decide karenge ki usme kya hoga, aur narrative question survive karega jo kisi ne prepare nahi kiya tha.
+**Next: F5.3.2 — Demonstration and Executive Narrative,** जहाँ validated system dikha गया है वह logon को jo decide करेंगे की usme क्या होगा, और narrative question survive karega jo किसी ne prepare नहीं किया था।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "seam aur bug mein difference kya hai? Ek jaise lagte hain.**"
-> **Purpose:** plumbing analogy उपयोग seam vs bug explain karta hai.
+> **Trigger:** "seam और bug में difference क्या है? एक जैसे लगते हैं.**"
+> **Purpose:** plumbing analogy उपयोग seam vs bug explain करता है।
 > **duration:** ~2 min
 
-Ek plumbing system imagine karo. Har pipe isolation mein tested kiya jata hai — paani flow karta hai, joint tight hai, valve open karta hai. Yeh unit test hai.
+एक plumbing system imagine करें। Har pipe isolation में tested किया jata है — paani flow करता है, joint tight है, valve open करता है। यह unit test है।
 
-**Bug ek pipe ke andar ek problem hai.** Pipe crack hai, ya valve open nahi hota. Unit test use paya deta hai.
+**Bug एक pipe के अंदर एक problem है.** Pipe crack है, ya valve open नहीं होता। Unit test use paya देता है।
 
-**Seam woh joint hai jahan ek pipe doosre se milta hai.** Ek taraf ka pipe paani ek shape mein deliver karta hai, aur doosri taraf ka pipe use ek shape mein expect karta hai. Agar joint misshapen hai, paani across flow nahi karta — aur har pipe ka unit test yeh nahi dekha, kyunki har pipe apne expectation se match karne wala stand-in se tested kiya gaya tha. Joint kisi ki unit nahi hai. Dono taraf assume karte hain ki doosri taraf sahi hai, aur kisi bhi taraf boundary test nahi karta.
+**Seam वह joint है जहाँ एक pipe doosre से मिलता है.** एक taraf का pipe paani एक shape में deliver करता है, और doosri taraf का pipe use एक shape में expect करता है। अगर joint misshapen है, paani across flow नहीं करता — और har pipe का unit test यह नहीं देखा, क्योंकि har pipe अपने expectation से match करने वाला stand-in से tested किया गया था। Joint किसी की unit नहीं है। दोनों taraf assume करते हैं की doosri taraf सही है, और किसी भी taraf boundary test नहीं करता।
 
-ab hook. Platform par paanch trishtay tests passing the. Har pipe tested. Lekin ek upstream dependency — building ke bahar ek pipe — authentication payload return karta hai ek **wrapped** shape mein **bare** shape ke bajaye jo application expect karta tha. Application ke andar kuch bhi galat nahi tha. Joint galat tha. Aur joint, by construction, wahi jagah thi jahan test suite dekh nahi sakta tha, kyunki tests ne woh shape supply kiya jo code expect karta tha.
+अब hook. Platform पर पाँच trishtay tests passing the. Har pipe tested. लेकिन एक upstream dependency — building के बाहर एक pipe — authentication payload return करता है एक **wrapped** shape में **bare** shape के bajaye jo application expect करता था। Application के अंदर कुछ भी गलत नहीं था। Joint गलत था। और joint, by construction, wahi जगह थी जहाँ test suite dekh नहीं सकता था, क्योंकि tests ne वह shape supply किया jo code expect करता था।
 
-Analogy chaar seam failure modes explain karta hai:
+Analogy चार seam failure modes explain करता है:
 
-**Shape assume kiya gaya** — payload structure woh hai jo consumer expect karta hai, producer send karta hai woh nahi. EK joint jaise jo do-inch pipe expect karta hai aur three-inch milta hai.
+**Shape assume किया गया** — payload structure वह है jo consumer expect करता है, producer send करता है वह नहीं। एक joint जैसे jo do-inch pipe expect करता है और three-inch मिलता है।
 
-**Ownership split hai** — kisi bhi taraf ke tests boundary cover nahi karte, kyunki yeh kisi ki unit nahi hai. Chhota pipe left tested karta hai, chhota pipe right tested karta hai, aur joint khud unowned hai.
+**Ownership split है** — किसी भी taraf के tests boundary cover नहीं करते, क्योंकि यह किसी की unit नहीं है। छोटा pipe left tested करता है, छोटा pipe right tested करता है, और joint खुद unowned है।
 
-**Configuration alag hai** — yeh environment mein work karta hai jahan configuration hand se supply kiya gaya tha, lekin deployed environment mein nahi jahan configuration differently set kiya gaya hai.
+**Configuration alag है** — यह environment में work करता है जहाँ configuration hand से supply किया गया था, लेकिन deployed environment में नहीं जहाँ configuration differently set किया गया है।
 
-**Failure silent hai** — joint gracefully wrong answer mein degrade ho jata hai error nahi. Paani through flow karta hai, lekin contaminated hai. System work karta hai — galat data pe — aur discovery ek user se aata hai jo paani pe trust karta hai.
+**Failure silent है** — joint gracefully wrong answer में degrade ho jata है error नहीं। Paani through flow करता है, लेकिन contaminated है। System work करता है — गलत data पर — और discovery एक user से आता है jo paani पर trust करता है।
 
-Aur chauta woh hai jo sabse dangerous hai aur kam se kam tested hai. Error signal hai. Ek silent seam ek wrong answer hai jo success lagta hai.
+और chauta वह है jo सबसे dangerous है और कम से कम tested है। Error signal है। एक silent seam एक wrong answer है jo success लगता है।
 
-To: bug ek pipe ke andar problem hai, aur unit test use paya deta hai. Seam pipe joint hai, aur unit test use stand-in se replace kar deta hai — jo yeh hai ki seam pe defect rehta hai. Integration pass woh level hai jo boundary test karta hai component ke bajaye.
+To: bug एक pipe के अंदर problem है, और unit test use paya देता है। Seam pipe joint है, और unit test use stand-in से replace कर देता है — jo यह है की seam पर defect rehta है। Integration pass वह level है jo boundary test करता है component के bajaye.
 
 ---
 
 ## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "unit tests nahi catch kar sakte woh seam failure ka real example dikha sakte hain?
-> **purpose:** seam validation practice mein concrete examples.
+> **trigger:** "unit tests नहीं catch कर सकते वह seam failure का real example dikha सकते हैं?
+> **purpose:** seam validation practice में concrete examples.
 > **duration:** ~2 min
 
-Seam failures ke teenon examples hain, aur har ek kya sikhata hai.
+Seam failures के teenon examples हैं, और har एक क्या sikhata है।
 
-**Example 1: wrapped payload.** Platform release paanch trishtay tests passing the. Har component tested. Deployment gaya, aur minute bhar mein har administrator aur student ne server error paya. Cause: ek upstream dependency ne authentication payload wrapped shape mein return kiya — `{"data": {"user": ...}}` — bare shape `{"user": ...}` ke bajaye jo code expect karta tha. Application ke andar kuch bhi galat nahi tha. Boundary galat tha. Aur boundary woh jagah thi jahan test suite dekh nahi sakta tha, kyunki tests ne woh shape supply kiya jo code expect karta tha. Lesson: **seam woh hai jo unit test stand-in se replace kar deta hai, aur defect seam pe rehta hai.** Fix ek-line normalisation tha, lekin discipline check hai: real dependency se capture kiya hua real payload pe assert karo, assume kiya hua shape pe nahi.
+**Example 1: wrapped payload.** Platform release पाँच trishtay tests passing the. Har component tested. Deployment गया, और minute bhar में har administrator और student ne server error paya. Cause: एक upstream dependency ne authentication payload wrapped shape में return किया — `{"data": {"user": ...}}` — bare shape `{"user": ...}` के bajaye jo code expect करता था। Application के अंदर कुछ भी गलत नहीं था। Boundary गलत था। और boundary वह जगह थी जहाँ test suite dekh नहीं सकता था, क्योंकि tests ne वह shape supply किया jo code expect करता था। Lesson: **seam वह है jo unit test stand-in से replace कर देता है, और defect seam पर rehta है.** Fix ek-line normalisation था, लेकिन discipline check है: real dependency से capture किया हुआ real payload पर assert करें, assume किया हुआ shape पर नहीं।
 
-**Example 2: silent failure.** Ek reconciliation process empty list return karta tha jab dependency unavailable hota tha, raise karna chahiye tha. System "work" karta tha — woh empty list process karta tha aur success report karta tha. Numbers galat the, lekin kisi ne notice nahi kiya jab tak koi user total pe trust nahi kiya. Lesson: **seam jo gracefully wrong answer mein degrade ho jata hai error nahi woh sabse dangerous hai aur kam se kam tested hai.** Error signal hai. Ek silent seam ek aise system produce karta hai jo work karta hai — galat data pe — aur discovery ek user se aata hai jo number pe trust karta hai. Check: failure path test karo — consumer kya karta hai jab producer slow, unavailable, ya malformed return karta hai? Wrong answer finding hai.
+**Example 2: silent failure.** एक reconciliation process empty list return करता था jab dependency unavailable होता था, raise करना चाहिए था। System "work" करता था — वह empty list process करता था और success report करता था। Numbers गलत the, लेकिन किसी ne notice नहीं किया jab तक कोई user total पर trust नहीं किया। Lesson: **seam jo gracefully wrong answer में degrade ho jata है error नहीं वह सबसे dangerous है और कम से कम tested है.** Error signal है। एक silent seam एक aise system produce करता है jo work करता है — गलत data पर — और discovery एक user से आता है jo number पर trust करता है। Check: failure path test करें — consumer क्या करता है jab producer slow, unavailable, ya malformed return करता है? Wrong answer finding है।
 
-**Example 3: galat se read load test.** EK load test ne ek failure rate produce kiya jo catastrophic lag raha tha. Yeh nahi tha. Failure counter galat field se read kiya gaya tha. Aur apparent capacity ceiling — "system 100 requests per minute pe top out karta hai" — ek request-rate setting tha, capacity limit nahi. Dono errors measurement ki **reading** mein the, system mein nahi. Lesson: **performance test ka pass criterion deliverable hai uski result ke jaisa hi, aur yeh run se pehle likha jaana chahiye.** Criterion (kya pass mana jayega) aur reading (kaunsa field dekhte ho) dono measurement ka hissa hain — aur dono galat ho sakte hain system theek hone par bhi.
+**Example 3: गलत से read load test.** एक load test ne एक failure rate produce किया jo catastrophic lag रहा था। यह नहीं था। Failure counter गलत field से read किया गया था। और apparent capacity ceiling — "system 100 requests per minute पर top out करता है" — एक request-rate setting था, capacity limit नहीं। दोनों errors measurement की **reading** में the, system में नहीं। Lesson: **performance test का pass criterion deliverable है उसकी result के jaisa ही, और यह run से पहले likha जाना चाहिए.** Criterion (क्या pass mana jayega) और reading (कौन सा field देखते ho) दोनों measurement का hissa हैं — और दोनों गलत ho सकते हैं system theek होने पर भी।
 
-Teenon mein pattern: validation system work karta hai yeh prove karne ka kaam nahi hai. Yeh kaam hai ki kya test kiya gaya, kis environment mein, kis version ke against — aur woh kya bacha unverified hai woh same document mein bataya jaya. Aur demonstration mein le jaane wala sentence: **"woh path verified hai, build X pe, is date pe, is check se — ya woh unverified list pe hai."**
+Teenon में pattern: validation system work करता है यह prove करने का kaam नहीं है। यह kaam है की क्या test किया गया, kis environment में, kis version के against — और वह क्या bacha unverified है वह same document में बताया jaya. और demonstration में le jaane वाला sentence: **"वह path verified है, build X पर, is date पर, is check से — ya वह unverified list पर है."**
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script mein sthan | Alternative |
+| # | Trigger Text | Main Script में sthan | Alternative |
 |---|---|---|---|
-| 1 | "seam aur bug mein difference kya hai? Ek jaise lagte hain.**" | Opening ke baad — "teenon levels, aur unke beech seams" se pehle | Alt 1: Analogy |
-| 2 | "unit tests nahi catch kar sakte woh seam failure ka real example dikha sakte hain?" | "evidence rule" ke baad — "Saat-Point Integration Pass" se pehle | Alt 2: Examples |
+| 1 | "seam और bug में difference क्या है? एक जैसे लगते हैं.**" | Opening के बाद — "teenon levels, और उनके बीच seams" से पहले | Alt 1: Analogy |
+| 2 | "unit tests नहीं catch कर सकते वह seam failure का real example dikha सकते हैं?" | "evidence rule" के बाद — "Saat-Point Integration Pass" से पहले | Alt 2: Examples |
 
 ---
 

@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.3.3 — ReAct, Multi-Agent and MCP — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.3.3 — ReAct, Multi-Agent and MCP — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.3.3
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,11 +14,11 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.3.3: ReAct, multi-agent aur MCP
+# ट्यूटर स्प्ट — F D E-F2.3.3: ReAct, multi-agent aur M C P
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 5, Lesson 3 — ReAct, multi-agent aur MCP ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 5, Lesson 3 — ReAct, multi-agent और M C P को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
@@ -26,136 +26,133 @@ created: 2026-10-29
 
 ### शुरुवात — agent joda toh coordination problem joda
 
-ek team ne ek hard problem ek agent se solve kiya: woh long tasks par context limits exceed kar jati hai. jo fix architecture ke instincts ke saath aati hai woh yeh hai use split karna — sub-agents ke upar ek coordinator rakhna, har ek task ke part par kaam karna.
+एक team ne एक hard problem एक agent से solve किया: वह long tasks पर context limits exceed कर jati है। jo fix architecture के instincts के साथ आती है वह यह है use split करना — sub-agents के ऊपर एक coordinator रखना, har एक task के part पर kaam करना।
 
-sub-agents behad achhe se kaam karti hain. har ek apne context budget mein rehti hai, ek focused result return karti hai, aur coordinator jawab assemble karta hai. system zyada lambe tasks handle karti hai, unme se zyada handle karti hai, aur aisa zyada tezi se karti hai.
+sub-agents behad achhe से kaam करती हैं। har एक अपने context budget में rehti है, एक focused result return करती है, और coordinator jawab assemble करता है। system ज़्यादा lambe tasks handle करती है, unme से ज़्यादा handle करती है, और aisa ज़्यादा tezi से करती है।
 
-phir ek user kuch poochta hai jise ek sub-agent ke paas rakha ek fact ko doosre sub-agent ke use hona chahiye. coordinator request unke beech pass karta hai, har sub-agent fact ki  बजाय uski summary return karta hai, aur summary original ke paas rakhta detail kho deti hai. jawab plausible hai aur galat hai, aur koi bhi nahi dhund sakta ki yeh galat kahan hua kyoki yeh tiino agents se guzri, har ek ne summarize kiya.
+phir एक user कुछ poochta है jise एक sub-agent के पास रखा एक fact को doosre sub-agent के use होना चाहिए। coordinator request उनके बीच pass करता है, har sub-agent fact की  बजाय उसकी summary return करता है, और summary original के पास रखता detail kho देती है। jawab plausible है और गलत है, और कोई भी नहीं dhund सकता की यह गलत कहाँ हुआ kyoki यह tiino agents से guzri, har एक ne summarize किया।
 
-team ne ek agent nahi banaya. unhonne ek coordination problem banaya, aur woh coordination problem ne ek correctness problem banaya, aur woh correctness problem ne ek trust problem banaya.
+team ne एक agent नहीं बनाया। unhonne एक coordination problem बनाया, और वह coordination problem ne एक correctness problem बनाया, और वह correctness problem ne एक trust problem बनाया।
 
 [BRANCH: "ReAct kya hai? yeh ek normal agent loop se kya farak hai?"]
 → वैकल्पिक 1: analogy
 
 ### Layer C: platform ka agents par stance
 
-MindFleet Academy Platform multi-agent patterns ko apne Canon mein address karti hai. Layer C — Agentic and Autonomy Canon — yeh sochta hai ki model intelligence ko model layer mein manage kiya jata hai jabki platform stateful, deterministic, compliant, aur observable hai. academic ReAct pattern, Thought-Action-Observation loops, ek technical exercise ke roop mein incorporate kiye gaye hain aur unhe govern karne wala architectural decision yeh hai ki loop state platform ke paas hai, na ki model ke.
+MindFleet Academy Platform multi-agent patterns को अपने Canon में address करती है। Layer C — Agentic and Autonomy Canon — यह सोचता है की model intelligence को model layer में manage किया jata है jabki platform stateful, deterministic, compliant, और observable है। academic ReAct pattern, Thought-Action-Observation loops, एक technical exercise के roop में incorporate किए गए हैं और उन्हें govern करने वाला architectural decision यह है की loop state platform के पास है, na की model के।
 
-yeh ek asli faisla hai, rhetorical nahi. agar loop state — thoughts, actions, aur observations ki history — conversation mein model ke paas hai, toh aap use deterministically replay, audit, ya recover nahi kar sakte jab模特 ek mismatched Thought/Action pair produce karta hai. agar loop state platform ke paas hai, toh aap kar sakte hain.
+यह एक असली फ़ैसला है, rhetorical नहीं। अगर loop state — thoughts, actions, और observations की history — conversation में model के पास है, तो aap use deterministically replay, audit, ya recover नहीं कर सकते jabमॉडल एक mismatched Thought/Action pair produce करता है। अगर loop state platform के पास है, तो aap कर सकते हैं।
 
 ### ReAct: thought, action, observation
 
-ReAct pattern reasoning traces ko actions ke saath interleave karta hai: Thought — main kya kar raha hoon; Action — main kya call karunga; Observation — tool ne kya return kiya.
+ReAct pattern reasoning traces को actions के साथ interleave करता है: Thought — main क्या कर रहा hoon; Action — main क्या call karunga; Observation — tool ne क्या return किया।
 
-```
-Thought: Customer ka refund eligible hai. main order history check karna chahta hoon.
-Action: lookup_orders(customer_id="C-123")
-Observation: [3 orders, 2 refundable]
-```
+> *(ऑडियो व्याख्या)*: रीएक्ट (ReAct) लूप में: एजेंट पहले थॉट बनाता है, फिर टूल एक्शन लेता है, ऑब्ज़र्वेशन देखता है, और अंत में फ़ाइनल उत्तर देता है।
 
-critical requirement yeh hai ki Thought aur Action pair kiye gaye hain — action us reasoning ke saath correspond karna chahiye jo uske pehle tha. ek Thought jo kehti "main refund eligibility check karna chahta hoon" aur uske aage ek Action jo refund issue karti hai woh ek mismatch hai, aur yeh woh failure mode hai jise ReAct ki structure expose karne ke liye exist karti hai.
+
+critical requirement यह है की Thought और Action pair किए गए हैं — action us reasoning के साथ correspond करना चाहिए jo उसके पहले था। एक Thought jo kehti "main refund eligibility check करना चाहता hoon" और उसके आगे एक Action jo refund issue करती है वह एक mismatch है, और यह वह failure mode है jise ReAct की structure expose करने के लिए exist करती है।
 
 ### thought-action mismatch ek asli failure hai
 
-ek Thought-Action mismatch theoretical problem nahi hai. yeh woh failure mode hai jo tab aati hai jab model ki reasoning aur uski actions diverge karti hai.
+एक Thought-Action mismatch theoretical problem नहीं है। यह वह failure mode है jo tab आती है jab model की reasoning और उसकी actions diverge करती है।
 
-Thought kehta hai: "main check karna chahta hoon ki refund already issue hua hai ya nahi." Action kehta hai: "issue_refund(order_id, amount, idempotency_key)." reasoning ek check tak pahunchi; action ek issuance perform kiya. mismatch loop se nahi catch hoti — loop sirf Thought record karta hai, Action execute karta hai, aur Observation store karta hai. mismatch sirf tab catch hoti hai jab kuch check karta hai ki Action koi Thought se follow hui thi ya nahi.
+Thought kehta है: "main check करना चाहता hoon की refund already issue हुआ है ya नहीं." Action kehta है: "issue_refund(order_id, amount, idempotency_key)." reasoning एक check तक pahunchi; action एक issuance perform किया। mismatch loop से नहीं catch होती — loop सिर्फ़ Thought record करता है, Action execute करता है, और Observation store करता है। mismatch सिर्फ़ tab catch होती है jab कुछ check करता है की Action कोई Thought से follow हुई थी ya नहीं।
 
-MindFleet Academy Platform mein, yeh layer hai jo ek academic ReAct demonstration ko ek governed agent se alag karta hai: platform pairing validate karta hai. ek mismatch malformed message nahi hai — yeh loop contract ka ek violation hai.
+MindFleet Academy Platform में, यह layer है jo एक academic ReAct demonstration को एक governed agent से alag करता है: platform pairing validate करता है। एक mismatch malformed message नहीं है — यह loop contract का एक violation है।
 
 ### context growth practical limit hai
 
-har ek thought, action, aur observation conversation history ka hissa ban jata hai. history har step par badhti hai. ek task jo tiino steps leti hai usme context window mein tiino thoughts, tiino actions, aur tiino observations hoti hain — aur kahin na kahin, history model ke context window se exceed ho jati hai.
+har एक thought, action, और observation conversation history का hissa ban jata है। history har step पर badhti है। एक task jo tiino steps लेती है usme context window में tiino thoughts, tiino actions, और tiino observations होती हैं — और kahin na kahin, history model के context window से exceed ho jati है।
 
-yeh theoretical concern nahi hai. yeh practical limit hai ki ek ReAct loop itna complex ho sakti hai us se pehle ki use sub-agents mein split kiya jaana chahiye, aur yeh hai kyo multi-agent architectures exist karti hain: har ek agent ke paas rakha context bound karne ke liye.
+यह theoretical concern नहीं है। यह practical limit है की एक ReAct loop itna complex ho सकती है us से पहले की use sub-agents में split किया जाना चाहिए, और यह है kyo multi-agent architectures exist करती हैं: har एक agent के पास रखा context bound करने के लिए।
 
 ### multi-agent: tradeoff
 
-task ko sub-agents mein split karna har ek agent ke context bounded kar deta hai. Lekin yeh tiino naye problems introduce karta hai:
+task को sub-agents में split करना har एक agent के context bounded कर देता है। लेकिन यह tiino नए problems introduce करता है:
 
-**summarisation loss.** agents ke beech pass ki jaane wali information summarize ki jati hai, aur summarisation detail kho deti hai. ek fact jo ek sub-agent ke paas hai, jab doosre ke paas pass ki jati hai, toh ek summary ke roop mein aati hai — aur summary mein woh detail nahi ho sakti jo receiving agent ko chahiye.
+**summarisation loss.** agents के बीच pass की jaane वाली information summarize की jati है, और summarisation detail kho देती है। एक fact jo एक sub-agent के पास है, jab doosre के पास pass की jati है, तो एक summary के roop में आती है — और summary में वह detail नहीं ho सकती jo receiving agent को चाहिए।
 
-**coordination failure.** jab ek task agents ke beech coordination ki zaroorat leti hai, toh coordinator yeh decide karna hota hai ki woh kon se agent se puche, kya puche, aur response ko kaise interpret kare. agar coordinator galat agent se puchta hai, ya response galat interpret karta hai, toh jawab galat hai — aur error ko trace karne ke liye poori coordination history trace karni padti hai.
+**coordination failure.** jab एक task agents के बीच coordination की ज़रूरत लेती है, तो coordinator यह decide करना होता है की वह kon से agent से puche, क्या puche, और response को कैसे interpret kare. अगर coordinator गलत agent से पूछता है, ya response गलत interpret करता है, तो jawab गलत है — और error को trace करने के लिए पूरी coordination history trace karni padti है।
 
-**trust dilution.** jab ek jawab tiino agents se guzri hai, har ek ne summarize kiya hai, toh user iski koi bhi part verify nahi kar sakta. jawab plausible hai lekin unverifiable hai, aur user ki system mein rakhee trust tiino layers of summarisation mein dilute ho jati hai.
+**trust dilution.** jab एक jawab tiino agents से guzri है, har एक ne summarize किया है, तो user इसकी कोई भी part verify नहीं कर सकता। jawab plausible है लेकिन unverifiable है, और user की system में rakhee trust tiino layers of summarisation में dilute ho jati है।
 
-### MCP: tool interfaces ka emerging standard
+### M C P: tool interfaces ka emerging standard
 
-Model Context Protocol agents ko tools aur data sources se connect karne ka ek emerging standard hai. yeh tool discovery, invocation, aur result formatting ke liye ek standardised interface provide karta hai.
+Model Context Protocol agents को tools और data sources से connect करने का एक emerging standard है। यह tool discovery, invocation, और result formatting के लिए एक standardised interface provide करता है।
 
-MCP ka key value yeh nahi hai ki yeh nayi capabilities enable karta hai. yeh hai ki yeh capabilities ko describe, discover, aur invoke kaise kiya jaata hai yeh standardise karta hai — ek tool ko adding ka cost ek custom integration project se ek configuration change tak kam karta hai.
+M C P का key value यह नहीं है की यह नई capabilities enable करता है। यह है की यह capabilities को describe, discover, और invoke कैसे किया जाता है यह standardise करता है — एक tool को adding का cost एक custom integration project से एक configuration change तक कम करता है।
 
-lekin MCP yeh requirements change nahi karta jo is chapter ne establish kiye hain: tool abhi bhi ek capability grant hai, schema abhi bhi reversibility aur idempotency declare karti hai, aur loop abhi bhi bounded iterations aur checkable stopping conditions ki zaroorat leti hai. ek unbounded loop tak standardised interface abhi bhi ek unbounded loop hai.
+लेकिन M C P यह requirements change नहीं करता jo is chapter ne establish किए हैं: tool abhi भी एक capability grant है, schema abhi भी reversibility और idempotency declare करती है, और loop abhi भी bounded iterations और checkable stopping conditions की ज़रूरत लेती है। एक unbounded loop तक standardised interface abhi भी एक unbounded loop है।
 
 [BRANCH: "kya aap ek asli example dikha sakte hain ek multi-agent failure ka?"]
 → वैकल्पिक 2: examples
 
 ### woh ek jo important hai
 
-> **agent joda jaane se capability nahi jodi jaati. coordination problem jodi jaati hai, aur woh coordination problem correctness problem banati hai, aur woh correctness problem trust problem banati hai.**
+> **agent joda jaane से capability नहीं jodi जाती। coordination problem jodi जाती है, और वह coordination problem correctness problem banati है, और वह correctness problem trust problem banati है.**
 
-har ek agent jo aap jodte ho woh information khone, coordination fail hone, aur trust dilute hone ka ek naya jagah hai. sawal hai nahi "kiya architecture zyada agents support kar sakti hai?" lekin "kiya task zyada agents ki zaroorat leti hai, aur agar han, toh yeh kon se naye problems introduce karti hai?"
+har एक agent jo aap jodte ho वह information khone, coordination fail होने, और trust dilute होने का एक नया जगह है। सवाल है नहीं "किया architecture ज़्यादा agents support कर सकती है?" लेकिन "किया task ज़्यादा agents की ज़रूरत लेती है, और अगर han, तो यह kon से नए problems introduce करती है?"
 
 ### closing — Strand F3 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. ReAct mein Thought aur Action mein kya farak hai? yeh paired kyo honi chahiye?
-2. multi-agent architectures jo tiino problems introduce karti hain unka naam batao. kon sa detect karna sabse hard hai?
-3. kyo context growth multi-agent splitting force karta hai? tradeoff kya hai?
+1. ReAct में Thought और Action में क्या farak है? यह paired kyo होनी चाहिए?
+2. multi-agent architectures jo tiino problems introduce करती हैं उनका naam batao. kon sa detect करना सबसे hard है?
+3. kyo context growth multi-agent splitting force करता है? tradeoff क्या है?
 
-Strand F3 se pehle — enterprise integration aur architecture — yeh sochna hai: Strand F2 individual patterns ke baare mein rahi hai. ReAct, embeddings, tools, loops. Strand F3 yeh hai ki yeh patterns enterprise scale par ek saath kaise fit hoti hain — multiple models, multiple data sources, multiple tenants, aur woh architecture jo inhe ek saath rok rahi hai.
+Strand F3 से पहले — enterprise integration और architecture — यह सोचना है: Strand F2 individual patterns के baare में रही है। ReAct, embeddings, tools, loops. Strand F3 यह है की यह patterns enterprise scale पर एक साथ कैसे fit होती हैं — multiple models, multiple data sources, multiple tenants, और वह architecture jo inhe एक साथ rok रही है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "ReAct kya hai? yeh ek normal agent loop se kya farak hai?"
-> **purpose:** ek detective investigation ki analogy se ReAct samjhao.
+> **trigger:** विद्यार्थी poochta है "ReAct क्या है? यह एक normal agent loop से क्या farak है?"
+> **purpose:** एक detective investigation की analogy से ReAct samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap ek detective hain ek case solve kar rahe hain. aap sirf evidence gather karke ek conclusion produce kar sakte hain. Lekin ek achha detective out loud sochta hai — record karta hai ki woh kya soch raha hai, woh kya karne wala hai, aur use kya mila.
+aise socho. imagine करें की aap एक detective हैं एक case solve कर रहे हैं। aap सिर्फ़ evidence gather karke एक conclusion produce कर सकते हैं। लेकिन एक achha detective out loud सोचता है — record करता है की वह क्या soch रहा है, वह क्या करने वाला है, और use क्या मिला।
 
-yeh ReAct hai. iski tiino parts hain:
+यह ReAct है। इसकी tiino parts हैं:
 
-**Thought:** "main sochta hoon ki suspect scene par tha. main security camera footage check karna chahta hoon."
+**Thought:** "main सोचता hoon की suspect scene पर था। main security camera footage check करना चाहता hoon."
 
-**Action:** "Building A, entrance B, time window 8:00-9:00 PM ke security camera footage mango."
+**Action:** "Building A, entrance B, time window 8:00-9:00 PM के security camera footage mango."
 
-**Observation:** "Footage ek person dikhata hai jo suspect ki description match karta hai 8:15 PM mein entering."
+**Observation:** "Footage एक person dikhata है jo suspect की description match करता है 8:15 PM में entering."
 
-key yeh hai ki Thought aur Action match karna chahiye. agar aap ki Thought hai "main security camera footage check karna chahta hoon" lekin aap ki Action hai "arrest warrant issue karo," toh woh ek mismatch hai — aap evidence gather karne se action lena tak jump kiya bina evidence ke support ke.
+key यह है की Thought और Action match करना चाहिए। अगर aap की Thought है "main security camera footage check करना चाहता hoon" लेकिन aap की Action है "arrest warrant issue करें," तो वह एक mismatch है — aap evidence gather करने से action लेना तक jump किया बिना evidence के support के।
 
-ab imagine karo ki aap ke paas ek detective hai jo out loud nahi sochta. woh sirf kehta hai "suspect guilty hai" aur arrest warrant issue karta hai. aap check nahi kar sakte ki kya uski reasoning uske action tak pahunchi. aap dekh nahi sakte ki woh kahan galat hua. ReAct reasoning expose karta hai, isliye aap check kar sakte ho ki action koi thought se follow hui thi ya nahi.
+अब imagine करें की aap के पास एक detective है jo out loud नहीं सोचता। वह सिर्फ़ kehta है "suspect guilty है" और arrest warrant issue करता है। aap check नहीं कर सकते की क्या उसकी reasoning उसके action तक pahunchi. aap dekh नहीं सकते की वह कहाँ गलत हुआ। ReAct reasoning expose करता है, इसलिए aap check कर सकते ho की action कोई thought से follow हुई थी ya नहीं।
 
-lekin yeh catch hai. har Thought, Action, aur Observation detective ke notebook mein jagah leti hai. tiino steps ke baad, notebook full ho jata hai. aap sab yaad nahi rakh sakte. yeh context growth hai — ek ReAct loop itni complex ho sakti hai uski practical limit. Aur yeh hai kyo multi-agent architectures exist karti hain: case ko multiple detectives mein split karne ke liye, har ek ke apne notebook ke saath.
+लेकिन यह catch है। har Thought, Action, और Observation detective के notebook में जगह लेती है। tiino steps के बाद, notebook full ho jata है। aap sab yaad नहीं rakh सकते। यह context growth है — एक ReAct loop itni complex ho सकती है उसकी practical limit. और यह है kyo multi-agent architectures exist करती हैं: case को multiple detectives में split करने के लिए, har एक के अपने notebook के साथ।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap ek asli example dikha sakte hain ek multi-agent failure ka?"
-> **purpose:** production mein multi-agent failures ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap एक असली example dikha सकते हैं एक multi-agent failure का?"
+> **purpose:** production में multi-agent failures के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno multi-agent failures production systems se.
+यह हैं तीनों multi-agent failures production systems से।
 
-**example 1: summarisation cascade.** ek financial analysis platform ne ek multi-agent system deploy kiya: ek agent financial reports retrieve karti thi, ek agent unhe analyse karti thi, ek agent analysis summarize karti thi, aur ek agent final response likh rahi thi. ek user poochta hai "Company Y ka Q3 2025 mein revenue growth kya tha?" retrieval agent ne relevant report dhundi. analysis agent ne growth rate compute kiya — 12.3%. summarisation agent ne use "approximately 12%" ke roop mein summarize kiya. response agent ne likha "Company Y ka revenue growth Q3 2025 mein 12% tha." user, 12% dekhke, samajhta hai ki yeh precise hai. asal figure 12.3% tha, aur difference investment decisions ke liye important hai. error summarisation step mein introduce hua, response step mein amplified hua, aur chain mein kisi ek point par undetectable tha.
+**example 1: summarisation cascade.** एक financial analysis platform ne एक multi-agent system deploy किया: एक agent financial reports retrieve करती थी, एक agent उन्हें analyse करती थी, एक agent analysis summarize करती थी, और एक agent final response likh रही थी। एक user poochta है "Company Y का Q3 2025 में revenue growth क्या था?" retrieval agent ne relevant report dhundi. analysis agent ne growth rate compute किया — 12.3%. summarisation agent ne use "approximately 12%" के roop में summarize किया। response agent ne likha "Company Y का revenue growth Q3 2025 में 12% था." user, 12% dekhke, समझता है की यह precise है। asal figure 12.3% था, और difference investment decisions के लिए important है। error summarisation step में introduce हुआ, response step में amplified हुआ, और chain में किसी एक point पर undetectable था।
 
-**example 2: coordination deadlock.** ek DevOps platform ne incident response ke liye ek multi-agent system deploy kiya: ek agent infrastructure monitor karti thi, ek agent remediation scripts likh rahi thi, ek agent unhe execute karti thi. ek critical incident hua. monitoring agent ne detect kiya aur remediation agent ko notified kiya. remediation agent ne ek script likha lekin infrastructure agent se confirm chahiye tha target environment ka. infrastructure agent busy monitoring thi, immediately respond nahi kiya. remediation agent wait kara. incident escalate ho gaya. root cause technical nahi tha — woh coordination failure tha: koi bhi nahi specify kiya tha ki handoff ka responsibility kiske thi, ya expected response time kya tha.
+**example 2: coordination deadlock.** एक DevOps platform ne incident response के लिए एक multi-agent system deploy किया: एक agent infrastructure monitor करती थी, एक agent remediation scripts likh रही थी, एक agent उन्हें execute करती थी। एक critical incident हुआ। monitoring agent ne detect किया और remediation agent को notified किया। remediation agent ne एक script likha लेकिन infrastructure agent से confirm चाहिए था target environment का। infrastructure agent busy monitoring थी, immediately respond नहीं किया। remediation agent wait kara. incident escalate ho गया। root cause technical नहीं था — वह coordination failure था: कोई भी नहीं specify किया था की handoff का responsibility किसके थी, ya expected response time क्या था।
 
-**example 3: trust dilution.** ek customer support platform ne complex queries ke liye ek multi-agent system deploy kiya. ek user poochta hai "mera refund reject kya gaya?" query agent ne sawal receive kiya aur billing agent ko delegate kiya. billing agent ne refund policy check kiya aur return kiya "refund reject hua kyoki order 30-din window se bahar tha." query agent ne yeh response agent ko pass kiya. response agent ne likha: "aap ka refund ek policy issue ke karan reject hua." user, "policy issue" dekhke, verify nahi kar sakta ki reason 30-din window tha, fraud flag, ya system error. specific, verifiable fact — "30-din window se bahar" — response mein kho gaya. user jawab par trust nahi kar sakta kyoki yeh generalise ho gayi thi kisi bhi ek agent verify karne se zyada.
+**example 3: trust dilution.** एक customer support platform ne complex queries के लिए एक multi-agent system deploy किया। एक user poochta है "मेरा refund reject क्या गया?" query agent ne सवाल receive किया और billing agent को delegate किया। billing agent ne refund policy check किया और return किया "refund reject हुआ kyoki order 30-din window से बाहर था." query agent ne यह response agent को pass किया। response agent ne likha: "aap का refund एक policy issue के karan reject हुआ." user, "policy issue" dekhke, verify नहीं कर सकता की reason 30-din window था, fraud flag, ya system error. specific, verifiable fact — "30-din window से बाहर" — response में kho गया। user jawab पर trust नहीं कर सकता kyoki यह generalise ho गई थी किसी भी एक agent verify करने से ज़्यादा।
 
-har teeno mein pattern hai: **chain mein har ek agent interpretation ki ek layer add ki, aur interpretation ki har layer information kho ya badal di.** final answer plausible tha lekin unverifiable, aur user use trust nahi kar saka. multi-agent architectures free nahi hain — yeh coordination complexity ko context bounds ke liye trade karti hain, aur tradeoff worth hoti hai sirf tab jab task genuinely multiple context-bounded agents ki zaroorat leti hai.
+har तीनों में pattern है: **chain में har एक agent interpretation की एक layer add की, और interpretation की har layer information kho ya badal di.** final answer plausible था लेकिन unverifiable, और user use trust नहीं कर saka. multi-agent architectures free नहीं हैं — यह coordination complexity को context bounds के लिए trade करती हैं, और tradeoff worth होती है सिर्फ़ tab jab task genuinely multiple context-bounded agents की ज़रूरत लेती है।
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "ReAct kya hai? yeh ek normal agent loop se kya farak hai?" | शुरुवात ke baad — "Layer C: platform ka agents par stance" se pehle | alt 1: analogy |
-| 2 | "kya aap ek asli example dikha sakte hain ek multi-agent failure ka?" | "MCP: tool interfaces ka emerging standard" ke baad — "woh ek jo important hai" se pehle | alt 2: examples |
+| 1 | "ReAct क्या है? यह एक normal agent loop से क्या farak है?" | शुरुवात के बाद — "Layer C: platform का agents पर stance" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक असली example dikha सकते हैं एक multi-agent failure का?" | "M C P: tool interfaces का emerging standard" के बाद — "वह एक jo important है" से पहले | alt 2: examples |
 
 ---
 

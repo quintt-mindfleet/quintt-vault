@@ -14,9 +14,9 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# टीचर स्क्रिप्ट — FDE-F5.1.1: interview for workflow evidence
+# टीचर स्क्रिप्ट — F D E-F5.1.1: interview for workflow evidence
 
-> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching FDE Strand F5, Unit 10, Lesson 1 — interview for workflow evidence सिखाता है। बातचीत के one-on-one teaching style. explanation, connection, code से material real लगने लगता है.
+> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching F D E Strand F5, Unit 10, Lesson 1 — interview for workflow evidence सिखाता है। बातचीत के one-on-one teaching style. explanation, connection, code से material real लगने लगता है। 
 >
 > **कैसे उपयोग:** Main script पहले teaching है। Alternatives branching points पर trigger होते हैं, जब छात्र को अलग angle चाहिए। Code examples सभी भाषा संस्करणों में अंग्रेज़ी में हैं।
 
@@ -197,17 +197,17 @@ F5.1.2 — Process Mapping and Opportunity Framing — के पहले, य�
 
 इसे इस तरह सोचें। A detective crime scene पर आता है। Four kinds of information हैं, और वे बराबर नहीं हैं।
 
-**Observed work** scene खुद walk करना है — physical evidence। You see blood spatter pattern, door jimmied, missing item। यह वास्तव में हुई things के सबसे करीब है, लेकिन slow है: आपको वहाँ होना है, और वहाँ मौजूद लोग differently behave सकते हैं जब वे जानते हैं कि watch किया जा रहा है।
+**Observed work** scene खुद walk करना है — physical evidence। You see blood spatter pattern, दूर jimmied, missing item। यह वास्तव में हुई things के सबसे करीब है, लेकिन slow है: आपको वहाँ होना है, और वहाँ मौजूद लोग differently behave सकते हैं जब वे जानते हैं कि watch किया जा रहा है।
 
-**Documents and systems** CCTV recordings और burglar-alarm logs हैं। They show what intended था कि क्या होए — camera door cover करना था, alarm 2am sound करना था। लेकिन वे एक समय पर frozen हैं। Camera norm recorded की; यह exception नहीं दिखाता जब किसी ने chair से door propped किया क्योंकि alarm faulty था।
+**Documents and systems** CCTV recordings और burglar-alarm logs हैं। They show what intended था कि क्या होए — camera दूर cover करना था, alarm 2am sound करना था। लेकिन वे एक समय पर frozen हैं। Camera norm recorded की; यह exception नहीं दिखाता जब किसी ने chair से दूर propped किया क्योंकि alarm faulty था।
 
-**Spoken accounts** witness statements हैं। "मैं night shift पर काम कर रहा था, और 2:30 के आसपास आवाज़ आई, मैंने check किया, और back door open थी।" यह valuable है क्योंकि यह को व्यक्ति की समझ है, लेकिन known distortions हैं: memory compress करती है — "2:30 के आसपास" वास्तव में 2:15 या 2:45 हो सकता है; लोग describe करते हैं कि वे *सक्रित* थे क्या, वास्तव में क्या किया; और memory memorable select करती है, boring steps smooth करती है जो अक्सर cost है।
+**Spoken accounts** witness statements हैं। "मैं night shift पर काम कर रहा था, और 2:30 के आसपास आवाज़ आई, मैंने check किया, और back दूर open थी।" यह valuable है क्योंकि यह को व्यक्ति की समझ है, लेकिन known distortions हैं: memory compress करती है — "2:30 के आसपास" वास्तव में 2:15 या 2:45 हो सकता है; लोग describe करते हैं कि वे *सक्रित* थे क्या, वास्तव में क्या किया; और memory memorable select करती है, boring steps smooth करती है जो अक्सर cost है।
 
 **Stated requirements** witness का यह कहना है "मुझे एक security system चाहिए जो तुरंत alert करे।" यह है कि कोई *banना चाहता है*। यह है "आपको क्या चाहिए?" का answer — और यह अक्सर solution है problem established होने से पहले।
 
 Detective discipline है rank them work की proximity के अनुसार: observed work पहले, फिर documents, फिर spoken accounts, फिर stated requirements। Last है जिस पर सब reach करते हैं — "आपको क्या चाहिए?" — लेकिन work करने वाले व्यक्ति से feature list just hypothesis है authority पहने हुए।
 
-और चार labels — FACT, READING, HYPOTHESIS, DECISION — हैं ताक detective record करता है कि उसने क्या सीखा। "The door was jimmied" FACT है — कोई scene पर जा सकता है और re-check कर सकता है। "The door was propped from the inside" READING है — interpretation, stated confidence के साथ। "The intruder was the night-shift guard" HYPOTHESIS है — plausible, check के साथ जो settle करेगा। "We will not prosecute until guard's alibi verified" DECISION है — choice, authority named के साथ।
+और चार labels — FACT, READING, HYPOTHESIS, DECISION — हैं ताक detective record करता है कि उसने क्या सीखा। "The दूर was jimmied" FACT है — कोई scene पर जा सकता है और re-check कर सकता है। "The दूर was propped from the inside" READING है — interpretation, stated confidence के साथ। "The intruder was the night-shift guard" HYPOTHESIS है — plausible, check के साथ जो settle करेगा। "We will not prosecute until guard's alibi verified" DECISION है — choice, authority named के साथ।
 
 Point यह है: unlabelled claim 100% confidence का claim है। और कोई 100% on purpose नहीं लिखता।
 

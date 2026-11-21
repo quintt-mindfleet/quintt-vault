@@ -14,11 +14,11 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# टीचर स्क्रिप्ट — FDE-F5.3.3: handover and retrospective
+# टीचर स्क्रिप्ट — F D E-F5.3.3: handover and retrospective
 
-> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching FDE Strand F5, Unit 12, Lesson 3 — handover aur retrospective सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code se material real lagne lagta hai.
+> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching F D E Strand F5, Unit 12, Lesson 3 — handover और retrospective सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real lagne लगता है।
 >
-> **कैसे उपयोग:** Main script pehle teaching hai. Alternatives branching points par trigger hote hain, jab student ko alag angle chahiye. Code examples sabhi bhasha versions mein angrezi mein hain.
+> **कैसे उपयोग:** Main script पहले teaching है। Alternatives branching points पर trigger होते हैं, jab student को alag angle चाहिए। Code examples sabhi bhasha versions में angrezi में हैं।
 
 ---
 
@@ -26,218 +26,218 @@ created: 2026-10-29
 
 ### शुरुआत — woh configuration jise explain karna kisi ke paas nahi tha
 
-Ek safal handover ke chahe mahine baad, ek engineer configuration file dhool kar ek aise setting dhundti hai jo galat lagti hai. Ek retry limit ek particular path par set hai ek, jahan baki sabhi paanch allow karte hain. Yeh inconsistency hai, yeh undocumented hai, aur yeh ek workflow ko slow kar rahi hai jispe sabhi complaint karte hain. Woh use thik karti hai, samajhdari se, aur change weekly release ke saath baher jata hai.
+एक safal handover के chahe mahine बाद, एक engineer configuration file dhool कर एक aise setting dhundti है jo गलत लगती है। एक retry limit एक particular path पर set है एक, जहाँ baki sabhi पाँच allow करते हैं। यह inconsistency है, यह undocumented है, और यह एक workflow को slow कर रही है jispe sabhi complaint करते हैं। वह use thik करती है, samajhdari से, और change weekly release के साथ baher jata है।
 
-Woh path ek operation do baar handle karta hai, aur yeh idempotent nahi hai. Paanch retry limit ke saath, timeout case ab duplicate record produce karta hai lagbhag chaar sau attempts mein se ek mein. Kisi ne notice nahi kiya chahe mahine tak, jab tak reconciliation transactions se zyada entries dikhana shuru nahi karti.
+वह path एक operation do baar handle करता है, और यह idempotent नहीं है। पाँच retry limit के साथ, timeout case अब duplicate record produce करता है lagbhag चार sau attempts में से एक में। किसी ne notice नहीं किया chahe mahine तक, jab तक reconciliation transactions से ज़्यादा entries dikhana shuru नहीं करती।
 
-Setting correct tha. Yeh correct tha kyunki, pilot ke during, kisi ne dekha tha ki woh exact path duplicate record produce karta hai aur retries bound ki thi ussese roke ke liye — aur fix likhi thi commit message mein, ek sentence mein jo change batati thi ki woh kya kiya aur nahi ki kyun constraint exist karta tha. Engineer jise remove kiya uske paas jaanne ke liye koi tareeka nahi tha. Woh careless nahi thi; woh **aise handover se uninformed thi jise access transfer kiya gaya tha aur reasoning nahi.**
+Setting correct था। यह correct था क्योंकि, pilot के during, किसी ne देखा था की वह exact path duplicate record produce करता है और retries bound की थी ussese roke के लिए — और fix likhi थी commit message में, एक sentence में jo change बताती थी की वह क्या किया और नहीं की क्यों constraint exist करता था। Engineer jise remove किया उसके पास jaanne के लिए कोई tareeka नहीं था। वह careless नहीं थी; वह **aise handover से uninformed थी jise access transfer किया गया था और reasoning नहीं.**
 
-Is failure ke teenon facts ek saath rakhne chahiye. **Handover apne criteria ke by own complete tha.** Access granted tha, runbook delivered tha, repository transferred tha, team do din trained thi. Har checklist item ticked tha. **Woh information jo matter karti thi woh kabhi document mein nahi thi.** Woh exist karti thi incident, constraint, aur ek-line commit ke roop mein. Teeno mein se do vanish ho gai thi. **Failure mein koi villain nahi hai.** Engineer correctly act karti thi available information pe. Gap structural hai — aur yeh chapter ka subject hai.
+Is failure के teenon facts एक साथ rakhne चाहिए। **Handover अपने criteria के by own complete था.** Access granted था, runbook delivered था, repository transferred था, team do din trained थी। Har checklist item ticked था। **वह information jo matter करती थी वह kabhi document में नहीं थी.** वह exist करती थी incident, constraint, और ek-line commit के roop में। तीनों में से do vanish ho gai थी। **Failure में कोई villain नहीं है.** Engineer correctly act करती थी available information पर। Gap structural है — और यह chapter का subject है।
 
-> **Jo bhi cheez decide kiya gaya reason ke liye jo likhi nahi gayi woh akele undone kar diya jayega, kisi competency wale vyakti se, achhe iraade se.**
+> **Jo भी cheez decide किया गया reason के लिए jo likhi नहीं गई वह akele undone कर दिया jayega, किसी competency वाले vyakti से, achhe iraade से.**
 
 [BRANCH: "handover aur transfer mein difference kya hai? Ek jaise lagte hain."]
 → Alternative 1: Analogy
 
 ### teenon cheez transfer hoti hain, aur ek usually nahi
 
-Ek handover jo receiving team ko genuinely operate kar sakne mein madad karta hai woh chhor components hai, aur unki transfer difficulty steeply ascend karti hai:
+एक handover jo receiving team को genuinely operate कर sakne में madad करता है वह chhor components है, और उनकी transfer difficulty steeply ascend करती है:
 
-| Component | Yeh kya hai | Difficulty |
+| Component | यह क्या है | Difficulty |
 |---|---|---|
 | **Access** | Credentials, repositories, environments, permissions | Mechanical, verifiable |
-| **Procedure** | Runbook: kya karna hai, kaise check karna hai, kaise restore karna hai | Moderate; rehearsal se checkable |
-| **Evidence** | Kya validate kiya gaya, kis build pe, aur kya bacha hai unverified | Moderate; exist karta hai agar F5.3.1 kiya tha |
-| **Reasoning** | Kya kyun system is shape mein hai, aur kya reject kiya gaya tha | Hard; almost kabhi transfer nahi hota |
+| **Procedure** | Runbook: क्या करना है, कैसे check करना है, कैसे restore करना है | Moderate; rehearsal से checkable |
+| **Evidence** | क्या validate किया गया, kis build पर, और क्या bacha है unverified | Moderate; exist करता है अगर F5.3.1 किया था |
+| **Reasoning** | क्या क्यों system is shape में है, और क्या reject किया गया था | Hard; almost kabhi transfer नहीं होता |
 
-Pehle teenon artefacts hain. Chauta ek **decisions ka body hai unke reasons ke saath,** aur yeh wahi hai jo disappear ho jata hai, kyunki yeh logon ke heads mein rehta hai jo jaane wala hai aur conversations mein jo use produce kiya tha.
+पहले teenon artefacts हैं। Chauta एक **decisions का body है उनके reasons के साथ,** और यह wahi है jo disappear ho jata है, क्योंकि यह logon के heads में rehta है jo jaane वाला है और conversations में jo use produce किया था।
 
 ### why register
 
-Chauta component ka instrument ek aise document hai jo runbook nahi hai. Use why register keh lo: future engineer jise reasonably reverse kar sakta hai uske liye har decision ek row.
+Chauta component का instrument एक aise document है jo runbook नहीं है। Use why register keh lo: future engineer jise reasonably reverse कर सकता है उसके लिए har decision एक row.
 
 | Column | Content | Example |
 |---|---|---|
-| **Decision** | Ab kya case hai | "Grant path pe retries limited hai ek tak" |
-| **Reason** | Warna kya hota hai, specifically | "Operation idempotent nahi hai; retries duplicate grants produce karte hain" |
-| **Evidence** | Yeh establish kaise hua | "Pilot ke during observe kiya; recovery run mein duplicate records" |
-| **Woh kya badalega** | Woh condition jise revisit karna hoga | "Operation idempotent bana ke, uske saath test jo do baar perform karta hai" |
-| **Kya uska cost hai** | Use rakhne ke liye keemat | "Genuine timeouts pe recovery slow; sirf ek retry" |
+| **Decision** | अब क्या case है | "Grant path पर retries limited है एक तक" |
+| **Reason** | Warna क्या होता है, specifically | "Operation idempotent नहीं है; retries duplicate grants produce करते हैं" |
+| **Evidence** | यह establish कैसे हुआ | "Pilot के during observe किया; recovery run में duplicate records" |
+| **वह क्या badalega** | वह condition jise revisit करना होगा | "Operation idempotent bana के, उसके साथ test jo do baar perform करता है" |
+| **क्या उसका cost है** | Use rakhne के लिए keemat | "Genuine timeouts पर recovery slow; सिर्फ़ एक retry" |
 
-Chauta column yeh hai jo use professional instrument banata hai annotations ke set se. Ek decision jise record kiya "revisit nahi karenge" ke roop mein folklore hai aur aise treat kiya jayega. Ek decision jise **record kiya woh kya badalega** future engineer ko legitimate way dekta hai change kare ke — aur, importantly, use batata hai ki pehle kya karna hai.
+Chauta column यह है jo use professional instrument banata है annotations के set से। एक decision jise record किया "revisit नहीं करेंगे" के roop में folklore है और aise treat किया jayega. एक decision jise **record किया वह क्या badalega** future engineer को legitimate way dekta है change kare के — और, importantly, use बताता है की पहले क्या करना है।
 
-Paanchwa column exist karta hai kyunki reverse failure bhi same tarah common hai: ek constraint preserved kiya jata hai aadha aaise waqt tak jise uska cost worth nahi raha, kyunki kisi ko nahi pata tha ki yeh ek trade tha. **Cost record karna hi future engineer ko allow karta hai ki trade ab worth nahi hai decide kare, sirf jaanne ke liye nahi ki yeh ek trade tha.**
+Paanchwa column exist करता है क्योंकि reverse failure भी same तरह common है: एक constraint preserved किया jata है aadha aaise waqt तक jise उसका cost worth नहीं रहा, क्योंकि किसी को नहीं pata था की यह एक trade था। **Cost record करना ही future engineer को allow करता है की trade अब worth नहीं है decide kare, सिर्फ़ jaanne के लिए नहीं की यह एक trade था.**
 
 ### owner test
 
-Handover actual mein landing hua hai ya nahi uska blunt instrument ek question hai har component ke liye:
+Handover actual में landing हुआ है ya नहीं उसका blunt instrument एक question है har component के लिए:
 
-> **Agar yeh break ho jaye to tihaare ko tees baje raat mein uthaya jayega?**
+> **अगर यह break ho jaye to tihaare को tees baje raat में uthaya jayega?**
 
-Agar answer delivery team mein koi vyakti hai, ya shared inbox hai, ya "vendor" hai, to component handover nahi hua hai — yeh loan kiya gaya hai. Yeh uncomfortable hai aur yeh correct standard hai, kyunki handover ka poora purpose yeh hai ki delivery team removable ho.
+अगर answer delivery team में कोई vyakti है, ya shared inbox है, ya "vendor" है, to component handover नहीं हुआ है — यह loan किया गया है। यह uncomfortable है और यह correct standard है, क्योंकि handover का पूरा purpose यह है की delivery team removable ho.
 
-Do refinements worth hai, kyunki dono frequently assume kiya jata hai aur dono frequently false hain: "Receiving team hame escalate karna jaanti hai" — escalation likhi hai, trigger condition aur response time ke saath? Aur "Unke paas access hai jo unhe chahiye" — receiving team pe ek vyakti ne har operation perform kiya hai, bina madad, ek baar? Doosra rehearsal hai, checklist nahi hai. Access granted hua aur access exercised hua alag cheez hai, aur doosra wahi hai jo runbook ke liye tha.
+Do refinements worth है, क्योंकि दोनों frequently assume किया jata है और दोनों frequently false हैं: "Receiving team hame escalate करना जानती है" — escalation likhi है, trigger condition और response time के साथ? और "उनके पास access है jo उन्हें चाहिए" — receiving team पर एक vyakti ne har operation perform किया है, बिना madad, एक baar? Doosra rehearsal है, checklist नहीं है। Access granted हुआ और access exercised हुआ alag cheez है, और doosra wahi है jo runbook के लिए था।
 
 ### unverified list pehle travel karta hai
 
-Boundary par jo kuch cross karta hai usse sabse valuable item F5.3.1 ka unverified list hai. Yeh wahi hai jo most likely drop kiya jayega, kyunki yeh closure ke moment par admission ki tarah read hota hai.
+Boundary पर jo कुछ cross करता है उससे सबसे valuable item F5.3.1 का unverified list है। यह wahi है jo most likely drop किया jayega, क्योंकि यह closure के moment पर admission की तरह read होता है।
 
-Professional handling yeh hai ki yeh handover ka pehla section banaya jaye, aur use wahi roop mein frame kiya jaye jo hai: **receiving team jo chiz karni chahiye unke liye list jab tak woh system pe trust nahi karte quiet afternoon pe.**
+Professional handling यह है की यह handover का pehla section बनाया jaye, और use wahi roop में frame किया jaye jo है: **receiving team jo chiz karni चाहिए उनके लिए list jab तक वह system पर trust नहीं करते quiet afternoon पर.**
 
-| Unverified list pe hai | Receiver kyun need karta hai |
+| Unverified list पर है | Receiver क्यों need करता है |
 |---|---|
-| Ek path work karta hai lekin uske edges exercise nahi hue | Woh edges pe pahle pahunchenge, koi supervision nahi |
-| Ek property reasoning pe believe kiya gaya hai | Woh reasoning galat tha shayad baad mein worst time pe discover karenge |
-| Ek check environment mein run nahi ho saka | Woh run kar sakte hain, aur karna chahiye, scaling se pehle |
+| एक path work करता है लेकिन उसके edges exercise नहीं हुए | वह edges पर pahle pahunchenge, कोई supervision नहीं |
+| एक property reasoning पर believe किया गया है | वह reasoning गलत था shayad बाद में worst time पर discover करेंगे |
+| एक check environment में run नहीं ho saka | वह run कर सकते हैं, और करना चाहिए, scaling से पहले |
 
-Writing mein transferred unverified list receiver ke liye ek gift hai. Woh same list baad mein discover hua — incident se, tees baje raat mein — ek grievance hai.
+Writing में transferred unverified list receiver के लिए एक gift है। वह same list बाद में discover हुआ — incident से, tees baje raat में — एक grievance है।
 
-> **Jo jaante ho woh hand over karo, aur jo nahi jaante ho. Doosra list zyada worth hai, kyunki pehla ek koi bhi code padhne wala reconstruct kar sakta hai.**
+> **Jo जानते ho वह hand over करें, और jo नहीं जानते ho. Doosra list ज़्यादा worth है, क्योंकि pehla एक कोई भी code padhne वाला reconstruct कर सकता है.**
 
 ### retrospective jo kuch badalta hai
 
-Most retrospectives ek aise list produce karte hai jo engagement shuru hone se pehle likha ja sakta tha: communication better ho sakta tha, estimates optimistic the, requirements change hue, pehle testing zyada. Yeh true hai, isliye yeh survive karte hain, aur useless hai, isliye next engagement phir yeh produce karta hai.
+Most retrospectives एक aise list produce करते है jo engagement shuru होने से पहले likha जा सकता था: communication better ho सकता था, estimates optimistic the, requirements change हुए, पहले testing ज़्यादा। यह true है, इसलिए यह survive करते हैं, और useless है, इसलिए next engagement phir यह produce करता है।
 
-Instrument lambi list nahi hai. Yeh hai **ek chhoti list teeth ke saath,** aur teenon questions use produce karte hain:
+Instrument lambi list नहीं है। यह है **एक छोटी list teeth के साथ,** और teenon questions use produce करते हैं:
 
-| Woh prompt | Woh kya deta hai |
+| वह prompt | वह क्या देता है |
 |---|---|
-| **Woh hum phir se kya karege, identically?** | Woh practices jise value produce kiya, specifically name kiya gaye repeat karne ke liye |
-| **Woh hum phir se kya karna mana karege?** | Woh decisions jo necessary lage aur galat the, alternative identified |
-| **Woh hum kya decide kiya bina notice liya ki decision le rahe hain?** | Woh default choices jise outcome shape kiya aur kabhi deliberate nahi kiya |
+| **वह hum phir से क्या karege, identically?** | वह practices jise value produce किया, specifically name किया गए repeat करने के लिए |
+| **वह hum phir से क्या करना mana karege?** | वह decisions jo necessary lage और गलत the, alternative identified |
+| **वह hum क्या decide किया बिना notice लिया की decision le रहे हैं?** | वह default choices jise outcome shape किया और kabhi deliberate नहीं किया |
 
-Teesra woh hai jo new information produce karta hai. Engagement outcome ko determine kare wali most cheez kabhi explicitly choose nahi ki gayi: kaam ka order, ek document likhne wale audience, kisi cheez specify kare wali detail ka level, woh vyakti jise question pehle answer mili. Yeh defaults se decisions hain, aur defaults invisible rehte hain jab tak kisi ne nahi pucha ki yeh kya the.
+Teesra वह है jo new information produce करता है। Engagement outcome को determine kare वाली most cheez kabhi explicitly choose नहीं की गई: kaam का order, एक document likhne वाले audience, किसी cheez specify kare वाली detail का level, वह vyakti jise question पहले answer mili. यह defaults से decisions हैं, और defaults invisible rehte हैं jab तक किसी ne नहीं पूछा की यह क्या the.
 
 ### blameless, aur still toothless — avoid karne wala trade-off
 
-"Blameless" ek real aur necessary discipline hai: jo retrospective fault assign karta hai woh concealment produce karta hai, aur concealment defect se worse hai. Lekin blameless frequently kuch nahi kehne ki licence ke roop mein use kiya jata hai:
+"Blameless" एक real और necessary discipline है: jo retrospective fault assign करता है वह concealment produce करता है, और concealment defect से worse है। लेकिन blameless frequently कुछ नहीं kehne की licence के roop में use किया jata है:
 
-| Blameless aur useful | Blameless aur useless |
+| Blameless और useful | Blameless और useless |
 |---|---|
-| "Release integration pass ke bina gaya. Humke paas ek nahi tha, aur hum use run nahi karenge." | "Release process mein kuch challenges the." |
-| "Pilot ke date pane ke liye humne chhota scope choose kiya. Yeh sahi tha, aur humne keh ke nahi bola." | "Communication better ho sakta tha." |
-| "Customer ne mind change kiya teenon baar. Humke paas pehle change se hi change record hona chahiye tha." | "Requirements expected tarah evolve hue." |
+| "Release integration pass के बिना गया। Humke पास एक नहीं था, और hum use run नहीं करेंगे." | "Release process में कुछ challenges the." |
+| "Pilot के date pane के लिए humne छोटा scope choose किया। यह सही था, और humne keh के नहीं bola." | "Communication better ho सकता था." |
+| "Customer ne mind change किया teenon baar. Humke पास पहले change से ही change record होना चाहिए था." | "Requirements expected तरह evolve हुए." |
 
-Difference blame nahi hai; yeh hai **specificity.** Ek blameless retrospective decision name karta hai, waqt ka reasoning, aur woh better version kya ho sakta tha — kisi vyakti ko uska cause ke roop mein name nahi karta.
+Difference blame नहीं है; यह है **specificity.** एक blameless retrospective decision name करता है, waqt का reasoning, और वह better version क्या ho सकता था — किसी vyakti को उसका cause के roop में name नहीं करता।
 
 ### do outputs, dono likhein
 
-Retrospective ke do outputs hai aur sirf conversation ban ke rehta hai jab tak dono exist nahi karte:
+Retrospective के do outputs है और सिर्फ़ conversation ban के rehta है jab तक दोनों exist नहीं करते:
 
 | Output | Content | Audience |
 |---|---|---|
-| **Practice record** | Teen se paanch items, har ek practice ke saath, woh kya roka ya produce kiya, aur woh kaise recognise hoga next time | Delivery team future engagements |
-| **Residue list** | Har chiz undone chhor diya gaya, owner aur trigger ke saath — F5.1.3 deferral register aur F5.3.1 unverified list carry forward | Receiving team aur customer |
+| **Practice record** | तीन से पाँच items, har एक practice के साथ, वह क्या roka ya produce किया, और वह कैसे recognise होगा next time | Delivery team future engagements |
+| **Residue list** | Har chiz undone chhor दिया गया, owner और trigger के साथ — F5.1.3 deferral register और F5.3.1 unverified list carry forward | Receiving team और customer |
 
-Doosra frequently bhula jata hai, aur uski absence closure document ek aise claim mein badal jati hai ki kuch bacha nahi hai. **Residue ke bina closure ya to ek bahut chhota engagement hai ya ek aise document hai jo reality describe karna band kar diya hai.**
+Doosra frequently bhula jata है, और उसकी absence closure document एक aise claim में badal jati है की कुछ bacha नहीं है। **Residue के बिना closure ya to एक बहुत छोटा engagement है ya एक aise document है jo reality describe करना band कर दिया है.**
 
 ### woh ek sawaal jo retrospective hamesha puchna chahiye
 
-Agar sirf ek sawaal pucha ja sakta hai, to yeh hona chahiye:
+अगर सिर्फ़ एक sawaal पूछा जा सकता है, to यह होना चाहिए:
 
-> **Agar hum yeh engagement same log aur same constraints ke saath phir se run kare, woh ek chiz jo hum pehle badalege woh kya hai?**
+> **अगर hum यह engagement same log और same constraints के साथ phir से run kare, वह एक chiz jo hum पहले badalege वह क्या है?**
 
-Singular ek ranking force karta hai, aur ranking woh finding hai. EK retrospective jisme saat equal weighted improvements produce kiye hai woh ek bhi produce nahi karta, kyunki kisi ko nahi pata Monday ko kya karna hai.
+Singular एक ranking force करता है, और ranking वह finding है। एक retrospective jisme सात equal weighted improvements produce किए है वह एक भी produce नहीं करता, क्योंकि किसी को नहीं pata Monday को क्या करना है।
 
 ### engagement band karna door band nahi karke
 
-Engagement close hota hai jab ek aise document hai jo kisi anjaan vyakti ko saal baad samajhne de sake ki kya promise kiya gaya, kya delivered kiya gaya, kya nahi kiya gaya, aur kyun. Niche dee gaye aath criteria woh same structure hai F4.2.3 jise incident pe apply kiya gaya tha, deliberately: **closure ek claim hai, aur claim ko apne evidence aur exceptions same jagah mein chahiye.**
+Engagement close होता है jab एक aise document है jo किसी anjaan vyakti को saal बाद samajhne de sake की क्या promise किया गया, क्या delivered किया गया, क्या नहीं किया गया, और क्यों। Niche dee गए आठ criteria वह same structure है F4.2.3 jise incident पर apply किया गया था, deliberately: **closure एक claim है, और claim को अपने evidence और exceptions same जगह में चाहिए.**
 
-| # | Criterion | Yeh kya rokta hai |
+| # | Criterion | यह क्या rokta है |
 |---|---|---|
-| 1 | Agreed criteria, F5.1.3 se verbatim restated | After-fact likhe hue criteria ke against closure |
-| 2 | Har ek ka evidence, version aur date se bound | Record ke liye "verified tha" substitute |
-| 3 | Har deviation, aur kyun | Woh silent substitution jise customer baad mein discover karta hai |
-| 4 | Benefits realized, unke bounds aur attribution ke saath | Woh unbounded claim jo finance review mein challenge hoga |
-| 5 | Cost | Utpann karne ke liye achieve kiya hua benefit report kiya gaya |
-| 6 | **Woh residual risk, named** | Yeh impression ki kuch bacha nahi hai |
-| 7 | Accountable owner, handover date ke baad | Woh system jo kisi ke paas belong nahi karta |
-| 8 | Date, aur kaun sign kar raha hai | Woh signed nahi document jo do organisations differently yaad karte hain |
+| 1 | Agreed criteria, F5.1.3 से verbatim restated | After-fact likhe हुए criteria के against closure |
+| 2 | Har एक का evidence, version और date से bound | Record के लिए "verified था" substitute |
+| 3 | Har deviation, और क्यों | वह silent substitution jise customer बाद में discover करता है |
+| 4 | Benefits realized, उनके bounds और attribution के साथ | वह unbounded claim jo finance review में challenge होगा |
+| 5 | Cost | Utpann करने के लिए achieve किया हुआ benefit report किया गया |
+| 6 | **वह residual risk, named** | यह impression की कुछ bacha नहीं है |
+| 7 | Accountable owner, handover date के बाद | वह system jo किसी के पास belong नहीं करता |
+| 8 | Date, और कौन sign कर रहा है | वह signed नहीं document jo do organisations differently yaad करते हैं |
 
-Teesra woh hai jo most closure documents avoid karte hain, aur yeh wahi hai jo determine karta hai ki closure believe kiya jayega ya nahi. **Woh closure jo ek residual risk name karta hai, owner aur consequence ke saath, woh none name karne wala closure se zyada credible hai** — kyunki reader ne iss business mein kaam kiya hai aur janta hai ki kuch bhi cleanly nahi close hota.
+Teesra वह है jo most closure documents avoid करते हैं, और यह wahi है jo determine करता है की closure believe किया jayega ya नहीं। **वह closure jo एक residual risk name करता है, owner और consequence के साथ, वह none name करने वाला closure से ज़्यादा credible है** — क्योंकि reader ne iss business में kaam किया है और janta है की कुछ भी cleanly नहीं close होता।
 
 ### relationship asset hai
 
-Next engagement ka strongest predictor satisfaction nahi hai. Yeh hai ki sponsor **woh decision defend kar sakta hai jo unhe liya tha** — jo F5.2.3 ka reframing hai, aakhir mein phir aa raha hai. EK sponsor jo apne board ko dikha sakta hai ki decision measured result produce kiya woh ek aur decision lega. EK sponsor jo nahi dikha sakta woh subject se bachega, aur avoidance dissatisfaction se indistinguishable hai.
+Next engagement का strongest predictor satisfaction नहीं है। यह है की sponsor **वह decision defend कर सकता है jo उन्हें लिया था** — jo F5.2.3 का reframing है, aakhir में phir aa रहा है। एक sponsor jo अपने board को dikha सकता है की decision measured result produce किया वह एक और decision लेगा। एक sponsor jo नहीं dikha सकता वह subject से bachega, और avoidance dissatisfaction से indistinguishable है।
 
-Teesra practice woh hai jo quietly decisive hai. EK delivery team jiska system unke jaane ke baad bhi work karta hai woh ek aise team hai jiska kaam safely repeat ho sakta hai. EK team jiska system unke bina degrade karta hai woh apne aap ek aise cheez prove karta hai jo koi case study record nahi karega aur har future customer sunega.
+Teesra practice वह है jo quietly decisive है। एक delivery team जिसका system उनके jaane के बाद भी work करता है वह एक aise team है जिसका kaam safely repeat ho सकता है। एक team जिसका system उनके बिना degrade करता है वह अपने aap एक aise cheez prove करता है jo कोई case study record नहीं karega और har future customer sunega.
 
 ### is programme ke baare mein akhri baat worth kehna
 
-Tum is programme se agent ko apne reasoning ke liye puchna sikhne ke liye shuru kiya tha. Paanch strands baad, discipline change nahi hua hai; sirf subject hai. F1 pucha ki kya likhe jaana chahiye jab tak koi model kisi cheez ko touch nahi karta. F2 pucha ki system kya banaya jaana chahiye. F3 pucha ki yeh kahan run karta hai. F4 pucha ki aap kaise jaan sakte hain ki yeh work kiya. F5 puchta hai **ki kaam actual mein kya hai kaise dhundte ho, aur kya chhorte ho woh cheez jise kisi anjaan vyakti operate kar sake.**
+Tum is programme से agent को अपने reasoning के लिए puchna sikhne के लिए shuru किया था। पाँच strands बाद, discipline change नहीं हुआ है; सिर्फ़ subject है। F1 पूछा की क्या likhe जाना चाहिए jab तक कोई model किसी cheez को touch नहीं करता। F2 पूछा की system क्या बनाया जाना चाहिए। F3 पूछा की यह कहाँ run करता है। F4 पूछा की aap कैसे jaan सकते हैं की यह work किया। F5 पूछता है **की kaam actual में क्या है कैसे dhundte ho, और क्या chhorte ho वह cheez jise किसी anjaan vyakti operate कर sake.**
 
-Through-line ek rule raha hai, aur yeh har strand mein alag costume mein appear kiya hai: **number argument ke jagah rakho, aur argument change hone do.** EK evaluation percentile ban jata hai mean ke bajaye. EK process arrow pe duration ban jata hai box ke bajaye. EK scope dated promise ban jata hai feature list ke bajaye. EK benefit bounded claim ban jata hai projected saving ke bajaye. EK handover reasons ka register ban jata hai access transfer ke bajaye.
+Through-line एक rule रहा है, और यह har strand में alag costume में appear किया है: **number argument के जगह rakho, और argument change होने do.** एक evaluation percentile ban jata है mean के bajaye. एक process arrow पर duration ban jata है box के bajaye. एक scope dated promise ban jata है feature list के bajaye. एक benefit bounded claim ban jata है projected saving के bajaye. एक handover reasons का register ban jata है access transfer के bajaye.
 
-Yeh wahi hai jo yeh work engineering banata hai advocacy ke bajaye, aur yeh wahi hai jo customer actual mein purchase karta hai.
+यह wahi है jo यह work engineering banata है advocacy के bajaye, और यह wahi है jo customer actual में purchase करता है।
 
-> **Tum ek system chhorte nahi ho. Tum ek aise system chhorte ho jo koi doosra vyakti samajh sake, operate kar sake, aur safely change kar sake — aur understanding wahi hissa hai jise hand over karna hard hai.**
+> **Tum एक system chhorte नहीं ho. Tum एक aise system chhorte ho jo कोई doosra vyakti samajh sake, operate कर sake, और safely change कर sake — और understanding wahi hissa है jise hand over करना hard है.**
 
 ### The one that matters
 
-> **Jo bhi cheez kisi reason ke liye decide kiya gaya aur woh reason likhi nahi gayi, woh akele undone kar diya jayega — kisi competency wale vyakti se, achhe iraade se.**
+> **Jo भी cheez किसी reason के लिए decide किया गया और वह reason likhi नहीं गई, वह akele undone कर दिया jayega — किसी competency वाले vyakti से, achhe iraade से.**
 
-Hook ka retry limit correct tha, aur yeh ek engineer ne remove kiya jo information use thik tarah se act kar rahi thi. Us story mein koi culprit nahi hai, jo exactly yeh hai kyun failure study karna worth hai: yeh care se nahi roki ja sakti, sirf ek aise document se jo exist nahi karta tha.
+Hook का retry limit correct था, और यह एक engineer ne remove किया jo information use thik तरह से act कर रही थी। Us story में कोई culprit नहीं है, jo exactly यह है क्यों failure study करना worth है: यह care से नहीं roki जा सकती, सिर्फ़ एक aise document से jo exist नहीं करता था।
 
-Yeh wahi lesson hai jo programme paanch registers mein repeat kiya hai — build se pehle ek specification, seam pe ek contract, digest se bound ek artefact, ek bounded claim, reasons ka register. **Jo cheez sirf tum jaante ho woh likh do, kisi aise roop mein jise doosra vyakti act kar sake.** Har strand is sentence ka ek version raha hai.
+यह wahi lesson है jo programme पाँच registers में repeat किया है — build से पहले एक specification, seam पर एक contract, digest से bound एक artefact, एक bounded claim, reasons का register. **Jo cheez सिर्फ़ tum जानते ho वह likh do, किसी aise roop में jise doosra vyakti act कर sake.** Har strand is sentence का एक version रहा है।
 
 ### Closing — Strand F5 ka end, programme canon ka end
 
-Teen questions:
+तीन questions:
 
-1. Handover mein chaar cheez transfer hoti hain. Woh ek jo usually nahi hoti hai woh kya hai, aur woh vanish kyun hoti hai?
-2. Why register mein paanch columns hain. Chauta column kya hai, aur woh future engineer ko legitimate route kyun deta hai?
-3. Woh ek sawaal jo retrospective hamesha puchna chahiye woh kya hai, aur singular ranking force karta hai kyun?
+1. Handover में चार cheez transfer होती हैं। वह एक jo usually नहीं होती है वह क्या है, और वह vanish क्यों होती है?
+2. Why register में पाँच columns हैं। Chauta column क्या है, और वह future engineer को legitimate route क्यों देता है?
+3. वह एक sawaal jo retrospective hamesha puchna चाहिए वह क्या है, और singular ranking force करता है क्यों?
 
-**Strand F5 end. Programme canon end.** Chaar strands aath chapters paper pe, Blueprint mein tees trisht; ab kaam mastery bank hai, strand register, aur Capstone — jahan tum ek real system se unfinished problem se handover tak le jate ho, aur artefacts pe assess kiye jate ho recalllation ke bajaye.
+**Strand F5 end. Programme canon end.** चार strands आठ chapters paper पर, Blueprint में tees trisht; अब kaam mastery bank है, strand register, और Capstone — जहाँ tum एक real system से unfinished problem से handover तक le jate ho, और artefacts पर assess किए jate ho recalllation के bajaye.
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "handover aur transfer mein difference kya hai? Ek jaise lagte hain.**"
-> **Purpose:** house-keys analogy उपयोग handover vs transfer explain karta hai.
+> **Trigger:** "handover और transfer में difference क्या है? एक जैसे लगते हैं.**"
+> **Purpose:** house-keys analogy उपयोग handover vs transfer explain करता है।
 > **duration:** ~2 min
 
-Ek ghar ki tarah socho. Tum do hafta ke liye ghar chhorte ho aur use someone ke paas chhorte ho jo wahan rehega.
+एक ghar की तरह socho. Tum do hafta के लिए ghar chhorte ho और use someone के पास chhorte ho jo वहाँ rehega.
 
-**Access ka transfer** keys dena hai. Key work karta hai, darwaza khul jata hai, vyakti andar aa jata hai. Yeh access hai — mechanical, verifiable. Tumne use andar jaane ke liye jo chahiye woh de diya hai.
+**Access का transfer** keys देना है। Key work करता है, darwaza khul jata है, vyakti अंदर aa jata है। यह access है — mechanical, verifiable. Tumne use अंदर jaane के लिए jo चाहिए वह de दिया है।
 
-**Understanding ka handover** yeh batana hai: "pehla darwaza humidity mein stuck ho jata hai, bas handle uthao; thermostat raat mein 22 set karna hai, kyunki pipes 18 se kam hone par freeze jaate hain; old toilet flush nahi karo, woh tees baar jam jata hai; aur smoke alarm toast pakaane par gooff jata hai — yeh false alarm hai, aag nahi hai." Yeh reasoning hai. Kya kyun system is shape mein hai, kya try kiya aur reject kiya gaya tha, aur unmein se kaun si properties load-bearing hai.
+**Understanding का handover** यह बताना है: "pehla darwaza humidity में stuck ho jata है, bas handle uthao; thermostat raat में 22 set करना है, क्योंकि pipes 18 से कम होने पर freeze जाते हैं; old toilet flush नहीं करें, वह tees baar jam jata है; और smoke alarm toast pakaane पर gooff jata है — यह false alarm है, aag नहीं है." यह reasoning है। क्या क्यों system is shape में है, क्या try किया और reject किया गया था, और उनमें से कौन si properties load-bearing है।
 
-ab woh vyakti imagine karo jise sirf keys mili. Chahe mahine baad, woh dhool kar ek thermostat 18 pe set paya. "Yeh galat lag raha hai," woh sochta hai. "Baaki sab 22 hai." Woh use 22 pe turn karti hai — aur pipes freeze jaati hain, kyunki reasoning kabhi likhi nahi gayi thi: ghar renovation ho raha tha, heating contractor Tuesday aane wala tha, aur 18 se kam pipes vulnerable the us window ke during. Setting correct tha. Yeh correct tha kyunki, renovation ke during, kisi ne pipes freeze dekha tha aur thermostat low set kiya tha — aur change likhi thi sticky note pe, ek sentence mein jo batati thi ki kya kiya gaya aur nahi ki kyun constraint exist karta tha. Jisne use badla uske paas jaanne ke liye koi tareeka nahi tha. Woh careless nahi thi; woh **aise handover se uninformed thi jise access transfer kiya gaya tha aur reasoning nahi.**
+अब वह vyakti imagine करें jise सिर्फ़ keys mili. Chahe mahine बाद, वह dhool कर एक thermostat 18 पर set paya. "यह गलत lag रहा है," वह सोचता है। "Baaki sab 22 है." वह use 22 पर turn करती है — और pipes freeze जाती हैं, क्योंकि reasoning kabhi likhi नहीं गई थी: ghar renovation ho रहा था, heating contractor Tuesday aane वाला था, और 18 से कम pipes vulnerable the us window के during. Setting correct था। यह correct था क्योंकि, renovation के during, किसी ne pipes freeze देखा था और thermostat low set किया था — और change likhi थी sticky note पर, एक sentence में jo बताती थी की क्या किया गया और नहीं की क्यों constraint exist करता था। जिसने use badla उसके पास jaanne के लिए कोई tareeka नहीं था। वह careless नहीं थी; वह **aise handover से uninformed थी jise access transfer किया गया था और reasoning नहीं.**
 
-To: access ka transfer keys dena hai. Understanding ka handover yeh batana hai ki ghar kyun is shape mein hai. Aur chaar cheez jo transfer hoti hain woh hain: access (keys), procedure (runbook — kya karna hai, kaise check karna hai, kaise restore karna hai), evidence (kya validate kiya gaya, kis build pe, kya bacha hai unverified), aur reasoning (kya kyun system is shape mein hai). Pehle teenon artefacts hain. Chauta wahi hai jo conversations mein rehta hai aur logon ke heads mein jo jaane wala hai.
+To: access का transfer keys देना है। Understanding का handover यह बताना है की ghar क्यों is shape में है। और चार cheez jo transfer होती हैं वह हैं: access (keys), procedure (runbook — क्या करना है, कैसे check करना है, कैसे restore करना है), evidence (क्या validate किया गया, kis build पर, क्या bacha है unverified), और reasoning (क्या क्यों system is shape में है). पहले teenon artefacts हैं। Chauta wahi है jo conversations में rehta है और logon के heads में jo jaane वाला है।
 
-Handover actual mein landing hua hai ya nahi uska blunt instrument ek sawaal hai: **agar yeh break ho jaye to tihaare ko tees baje raat mein uthaya jayega?** Agar answer delivery team mein koi vyakti hai, ya shared inbox hai, ya "vendor," to system loan kiya gaya tha, handover nahi. Handover ka poora purpose yeh hai ki delivery team removable ho.
+Handover actual में landing हुआ है ya नहीं उसका blunt instrument एक sawaal है: **अगर यह break ho jaye to tihaare को tees baje raat में uthaya jayega?** अगर answer delivery team में कोई vyakti है, ya shared inbox है, ya "vendor," to system loan किया गया था, handover नहीं। Handover का पूरा purpose यह है की delivery team removable ho.
 
-Aur why register chauta component ka instrument hai: future engineer jise reasonably reverse kar sakta hai uske liye har decision ek row — decision, reason, evidence, woh kya badalega, aur uske rakhne ka cost. Chauta column yeh hai jo use professional instrument banata hai annotations ke set se. Ek decision jise record kiya "revisit nahi karenge" ke roop mein folklore hai. Ek decision jise record kiya "woh kya badalega" future engineer ko legitimate way deta hai change kare ke.
+और why register chauta component का instrument है: future engineer jise reasonably reverse कर सकता है उसके लिए har decision एक row — decision, reason, evidence, वह क्या badalega, और उसके rakhne का cost. Chauta column यह है jo use professional instrument banata है annotations के set से। एक decision jise record किया "revisit नहीं करेंगे" के roop में folklore है। एक decision jise record किया "वह क्या badalega" future engineer को legitimate way देता है change kare के।
 
 ---
 
 ## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "reasoning transfer nahi hua isliye handover fail hua woh real example dikha sakte hain?
-> **purpose:** handover disciplines practice mein concrete examples.
+> **trigger:** "reasoning transfer नहीं हुआ इसलिए handover fail हुआ वह real example dikha सकते हैं?
+> **purpose:** handover disciplines practice में concrete examples.
 > **duration:** ~2 min
 
-Handover ke teenon examples hain, aur har ek kya sikhata hai.
+Handover के teenon examples हैं, और har एक क्या sikhata है।
 
-**Example 1: woh retry limit jo remove hua.** Chahe mahine baad ek handover jisme har checklist item meet kiya hua tha — access granted, runbook delivered, repository transferred, team do din trained — ek engineer ne retry limit paya ek path par set jisme baaki sab paanch allow karte hain. Yeh inconsistency aur undocumented lag raha tha, to woh use paanch pe set kiya. Path idempotent nahi tha; paanch retry limit ke saath, timeout case lagbhag chaar sau attempts mein se ek mein duplicate record produce karta tha. Chahe mahine baad reconciliation transactions se zyada entries dikhana shuru hui. Setting correct tha — pilot ke during, kisi ne dekha tha ki woh path duplicate record produce karta hai aur retries bound ki thi — lekin reason kabhi likhi nahi gayi thi. Lesson: **jo bhi cheez decide kiya gaya reason ke liye jo likhi nahi gayi woh akele undone kar diya jayega, kisi competency wale vyakti se, achhe iraade se.** Koi villain nahi tha. Engineer information pe thik tarah se act kar rahi thi. Yeh sirf ek aise document se roki ja sakti hai jo exist nahi karta tha.
+**Example 1: वह retry limit jo remove हुआ.** Chahe mahine बाद एक handover jisme har checklist item meet किया हुआ था — access granted, runbook delivered, repository transferred, team do din trained — एक engineer ne retry limit paya एक path पर set jisme baaki sab पाँच allow करते हैं। यह inconsistency और undocumented lag रहा था, to वह use पाँच पर set किया। Path idempotent नहीं था; पाँच retry limit के साथ, timeout case lagbhag चार sau attempts में से एक में duplicate record produce करता था। Chahe mahine बाद reconciliation transactions से ज़्यादा entries dikhana shuru हुई। Setting correct था — pilot के during, किसी ne देखा था की वह path duplicate record produce करता है और retries bound की थी — लेकिन reason kabhi likhi नहीं गई थी। Lesson: **jo भी cheez decide किया गया reason के लिए jo likhi नहीं गई वह akele undone कर दिया jayega, किसी competency वाले vyakti से, achhe iraade से.** कोई villain नहीं था। Engineer information पर thik तरह से act कर रही थी। यह सिर्फ़ एक aise document से roki जा सकती है jo exist नहीं करता था।
 
-**Example 2: woh unverified list jo grievance ban gayi.** EK team ne system ek unverified list ke saath transfer kiya — ek path jo work karta tha lekin uske edges exercise nahi hue the, ek property reasoning pe believe kiya gaya, ek check jo environment mein run nahi ho saka. Receivers ne list ek lambe handover document ke beech dhundi, use admission ke roop mein padha, aur alag kar diya. Chahe mahine baad, exercise nahi hua edge ek incident ban gaya tees baje raat mein, aur receivers ne list paya aur bola, "humko yeh open bataya gaya tha." Lesson: **writing mein transferred unverified list receiver ke liye gift hai; woh same list baad mein discover hua, incident se, woh grievance hai.** Professional handling yeh hai ki yeh handover ka pehla section banaya jaye, use wahi roop mein frame kiya jaye jo hai: receiving team jo chiz karni chahiye unke liye list jab tak woh system pe trust nahi karte quiet afternoon pe.
+**Example 2: वह unverified list jo grievance ban गई.** एक team ne system एक unverified list के साथ transfer किया — एक path jo work करता था लेकिन उसके edges exercise नहीं हुए the, एक property reasoning पर believe किया गया, एक check jo environment में run नहीं ho saka. Receivers ne list एक lambe handover document के बीच dhundi, use admission के roop में padha, और alag कर दिया। Chahe mahine बाद, exercise नहीं हुआ edge एक incident ban गया tees baje raat में, और receivers ne list paya और bola, "humko यह open बताया गया था." Lesson: **writing में transferred unverified list receiver के लिए gift है; वह same list बाद में discover हुआ, incident से, वह grievance है.** Professional handling यह है की यह handover का pehla section बनाया jaye, use wahi roop में frame किया jaye jo है: receiving team jo chiz karni चाहिए उनके लिए list jab तक वह system पर trust नहीं करते quiet afternoon पर।
 
-**Example 3: woh closure jisme named residual risk tha.** EK team ne engagement close kiya. Closure record ne criteria restated ki, evidence versions se bound ki, har deviation aur reason lista diya, benefits unke bounds aur attribution ke saath report kiya, cost bataya, accountable owner nam kiya, aur sign-off dated kiya. Yeh ek residual risk bhi nam kiya: grant path doosri invocation ke liye unverified reh gaya, aur owner receiving team ka engineer tha, consequence stated ke saath — "retry pe duplicate grant, reconciliation se discover hua." Reader baad mein bola, "yeh pehla closure hai jise maine believe kiya." Lesson: **woh closure jo ek residual risk nam karta hai, owner aur consequence ke saath, woh none nam karne wala closure se zyada credible hai** — kyunki reader janta hai ki kuch bhi cleanly nahi close hota. Residue ke bina closure ya to ek bahut chhota engagement hai ya ek aise document hai jo reality describe karna band kar diya hai.
+**Example 3: वह closure jisme named residual risk था.** एक team ne engagement close किया। Closure record ne criteria restated की, evidence versions से bound की, har deviation और reason lista दिया, benefits उनके bounds और attribution के साथ report किया, cost बताया, accountable owner nam किया, और sign-off dated किया। यह एक residual risk भी nam किया: grant path doosri invocation के लिए unverified reh गया, और owner receiving team का engineer था, consequence stated के साथ — "retry पर duplicate grant, reconciliation से discover हुआ." Reader बाद में bola, "यह pehla closure है jise maine believe किया." Lesson: **वह closure jo एक residual risk nam करता है, owner और consequence के साथ, वह none nam करने वाला closure से ज़्यादा credible है** — क्योंकि reader janta है की कुछ भी cleanly नहीं close होता। Residue के बिना closure ya to एक बहुत छोटा engagement है ya एक aise document है jo reality describe करना band कर दिया है।
 
-Teenon mein pattern: handover access transfer karta hai. Jo inheriting team ko jarurat hai woh understanding hai. Aur why register — future engineer jise reasonably reverse kar sakta hai uske liye har decision ek row — reasoning ka instrument hai, kyunki reasoning wahi hissa hai jise hand over karna hard hai. **Jo cheez sirf tum jaante ho woh likh do, kisi aise roop mein jise doosra vyakti act kar sake.**
+Teenon में pattern: handover access transfer करता है। Jo inheriting team को jarurat है वह understanding है। और why register — future engineer jise reasonably reverse कर सकता है उसके लिए har decision एक row — reasoning का instrument है, क्योंकि reasoning wahi hissa है jise hand over करना hard है। **Jo cheez सिर्फ़ tum जानते ho वह likh do, किसी aise roop में jise doosra vyakti act कर sake.**
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script mein sthan | Alternative |
+| # | Trigger Text | Main Script में sthan | Alternative |
 |---|---|---|---|
-| 1 | "handover aur transfer mein difference kya hai? Ek jaise lagte hain.**" | Opening ke baad — "teeon cheez transfer hoti hain" se pehle | Alt 1: Analogy |
-| 2 | "reasoning transfer nahi hua isliye handover fail hua woh real example dikha sakte hain?" | "woh ek sawaal jo retrospective hamesha puchna chahiye" ke baad — "engagement band karna door band nahi karke" se pehle | Alt 2: Examples |
+| 1 | "handover और transfer में difference क्या है? एक जैसे लगते हैं.**" | Opening के बाद — "teeon cheez transfer होती हैं" से पहले | Alt 1: Analogy |
+| 2 | "reasoning transfer नहीं हुआ इसलिए handover fail हुआ वह real example dikha सकते हैं?" | "वह एक sawaal jo retrospective hamesha puchna चाहिए" के बाद — "engagement band करना दूर band नहीं karke" से पहले | Alt 2: Examples |
 
 ---
 

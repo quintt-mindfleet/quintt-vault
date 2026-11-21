@@ -18,190 +18,189 @@ created: 2026-11-08
 
 > **यह स्क्रिपट क्या करता है:** Session 1 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — Quintuple Persona Mesh Architecture at Tier 2 depth: five classes, thirteen personas, authority bounds specification, mesh interaction patterns.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है. विकल्प实验室 points पर triggered होते हैं.
-
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं। 
 ---
 
 ## MAIN SCRIPT
 
 ### शुरुआत — Thaarai khud kya decide kar sakta hai?
 
-Thaarai — the AI COO persona — ek naye B2B distributor client mein deployed ho raha hai. Any routing decision, any dispatch adjustment, any delivery sequencing se pehle, ek question precisely answer hoga: Thaarai khud kya decide kar sakta hai, kis cheez ke liye human approve karna hoga, aur kaunsa Thaarai ke authority se bahar hai?
+Thaarai — the A I C O O persona — एक नए B 2 B distributor client में deployed ho रहा है। Any routing decision, any dispatch adjustment, any delivery sequencing से पहले, एक question precisely answer होगा: Thaarai खुद क्या decide कर सकता है, kis cheez के लिए human approve करना होगा, और कौन सा Thaarai के authority से बाहर है?
 
-Woh question persona deployment mein ek hi most consequential design decision hai. Tier 1 aapko bataya ki persona mesh kya hai. Yeh Tier 2 session aapko bataya ki use operationally kaise specify karte hain — aur cosmetic answer production mein kyun fail hota hai.
+वह question persona deployment में एक ही most consequential design decision है। Tier 1 आपको बताया की persona mesh क्या है। यह Tier 2 session आपको बताया की use operationally कैसे specify करते हैं — और cosmetic answer production में क्यों fail होता है।
 
 ### The Three Layers: Performer, Rhythm, Rulebook
 
-Tier 2 ka Session 1 teeno foundational frameworks introduce karta hai. Ise teeno layers of an operating system samajh lo:
+Tier 2 का Session 1 तीनों foundational frameworks introduce करता है। Ise तीनों layers of an operating system samajh lo:
 
-**The Persona Mesh performer hai** — five classes se organised thirteen executive AI personas. Woh kaam karti hain. Woh reason karti hain, plan karti hain, recommend karti hain, act karti hain. Unke bina system ke paas rhythm aur rules hai par kaam karne wala intelligence nahi hai.
+**The Persona Mesh performer है** — five classes से organised thirteen executive A I personas. वह kaam करती हैं। वह reason करती हैं, plan करती हैं, recommend करती हैं, act करती हैं। उनके बिना system के पास rhythm और rules है पर kaam करने वाला intelligence नहीं है।
 
-**The Governance Cycle rhythm hai** — har action Draft, Approve, Execute & Monitor, Audit, Learn ke through jata hai. Cycle ke bina system ke paas performers hain par act of acting govern karne ke liye rhythm nahi hai.
+**The Governance Cycle rhythm है** — har action Draft, Approve, Execute & Monitor, Audit, Learn के through jata है। Cycle के बिना system के पास performers हैं पर act of acting govern करने के लिए rhythm नहीं है।
 
-**The Protocol Stack rulebook hai** — protocols resources, tools, agents ko us rhythm mein kaise behave karna hai yeh govern karte hain. Stack ke bina cycle ek process diagram rah jayega enforcement mechanism ke bina.
+**The Protocol Stack rulebook है** — protocols resources, tools, agents को us rhythm में कैसे behave करना है यह govern करते हैं। Stack के बिना cycle एक process diagram rah jayega enforcement mechanism के बिना।
 
-Aaj aap performer seekh rahe hain. Sessions 2 aur 3 rhythm aur rulebook sikhayega.
+Aaj aap performer seekh रहे हैं। Sessions 2 और 3 rhythm और rulebook sikhayega.
 
 [BRANCH: "mesh kyun hierarchy nahi, 'mesh' hona chahiye?"]
 → Alternative 1: Analogy
 
 ### Why the Persona Mesh Exists
 
-Governance-First AI Operating System ko executive intelligence chahiye — ek distributed cognitive architecture jo human-led organisation mein executive team ka kaam karti hai. Is layer ke bina system ke paas rhythm aur rules hai par judgement nahi hai.
+Governance-First A I Operating System को executive intelligence चाहिए — एक distributed cognitive architecture jo human-led organisation में executive team का kaam करती है। Is layer के बिना system के पास rhythm और rules है पर judgement नहीं है।
 
-Zyada tar AI deployments isse jawab dete hain isolated specialised agents bana kar — a sales agent, a support agent, a finance agent — jo alag alag kaam karte hain. Yeh pattern enterprise scale mein teeno structural failures rakhta hai:
+ज़्यादा tar A I deployments इससे jawab देते हैं isolated specialised agents bana कर — a sales agent, a support agent, a finance agent — jo alag alag kaam करते हैं। यह pattern enterprise scale में तीनों structural failures रखता है:
 
-**Cognitive silos** — agents context share nahi karte; system intelligence functions across compound nahi hoti.
+**Cognitive silos** — agents context share नहीं करते; system intelligence functions across compound नहीं होती।
 
-**Authority gaps** — jab ek action cross-functional approval chahiye, toh koi bhi agent ke paas use approve karne ki standing nahi hai.
+**Authority gaps** — jab एक action cross-functional approval चाहिए, तो कोई भी agent के पास use approve करने की standing नहीं है।
 
-**Persona drift** — defined identity ke bina agents waqt ke saath inconsistent behaviour develop karte hain, trust erode hota hai.
+**Persona drift** — defined identity के बिना agents waqt के साथ inconsistent behaviour develop करते हैं, trust erode होता है।
 
-Quintuple Persona Mesh teeno ko ek saath resolve karti hai. Yeh MindFleet ki executive intelligence layer hai — jahan executive judgement unified governance ke under chalne wali AI personas perform karti hain.
+Quintuple Persona Mesh तीनों को एक साथ resolve करती है। यह MindFleet की executive intelligence layer है — जहाँ executive judgement unified governance के under chalne वाली A I personas perform करती हैं।
 
 ### Five Classes, Thirteen Personas
 
-Quintuple Persona Mesh Architecture Governance-First AI ki executive intelligence architecture hai — five persona classes mein thirteen executive AI personas hain, shared governance ke under unified cognitive mesh ke roop mein kaam karti hain.
+Quintuple Persona Mesh Architecture Governance-First A I की executive intelligence architecture है — five persona classes में thirteen executive A I personas हैं, shared governance के under unified cognitive mesh के roop में kaam करती हैं।
 
-**Class 1 — Strategy & Orchestration:** System-wide coordination, strategic planning, cross-persona orchestration. isme masterpod (AI CEO) aur pmopod (AI PMO) hain. Yeh apex class hai — jab doosri classes ke beech conflicts aati hain, yeh class unhe resolve karti hai.
+**Class 1 — Strategy & Orchestration:** System-wide coordination, strategic planning, cross-persona orchestration. isme masterpod (A I C E O) और pmopod (A I PMO) हैं। यह apex class है — jab doosri classes के बीच conflicts आती हैं, यह class उन्हें resolve करती है।
 
-**Class 2 — Revenue & Growth:** Market-facing functions — sales, marketing, customer experience. isme salespod (AI CRO), cmopod (AI CMO), aur supportpod (AI CXO) hain. Highest velocity of action wali class hai kyunki customer-facing decisions rok nahi sakte.
+**Class 2 — Revenue & Growth:** Market-facing functions — sales, marketing, customer experience. isme salespod (A I CRO), cmopod (A I CMO), और supportpod (A I CXO) हैं। Highest velocity of action वाली class है क्योंकि customer-facing decisions rok नहीं सकते।
 
-**Class 3 — Operations & People:** Operational execution aur people functions. isme coopod (AI COO, Thaarai ke naam se jana jata hai), chropod (AI CHRO), aur designpod (AI CDO) hain. Jyada tar day-to-day actions isi class mein hoti hain. Abhi production mein live personas wali ek hi class hai.
+**Class 3 — Operations & People:** Operational execution और people functions. isme coopod (A I C O O, Thaarai के naam से jana jata है), chropod (A I CHRO), और designpod (A I CDO) हैं। Jyada tar day-to-day actions isi class में होती हैं। Abhi production में live personas वाली एक ही class है।
 
-**Class 4 — Capital & Risk:** Capital allocation, financial governance, legal compliance, risk management, ethical AI governance. isme cfopod (AI CFO), legalpod (AI CLO), aur ethicspod (AI CAIO) hain. Organisational survival aur regulatory standing se sabse directly judi class hai.
+**Class 4 — Capital & Risk:** Capital allocation, financial governance, legal compliance, risk management, ethical A I governance. isme cfopod (A I CFO), legalpod (A I CLO), और ethicspod (A I CAIO) हैं। Organisational survival और regulatory standing से सबसे directly judi class है।
 
-**Class 5 — Technology & Intelligence:** Technical substrate, system architecture, intelligence and research, knowledge management. isme ctopod (AI CTO) aur researchpod (AI CIO) hain. System khud maintain karne wali class hai.
+**Class 5 — Technology & Intelligence:** Technical substrate, system architecture, intelligence and research, knowledge management. isme ctopod (A I C T O) और researchpod (A I CIO) हैं। System खुद maintain करने वाली class है।
 
 ### Authority Bounds — The Tier 2 Discipline
 
-Yahan Tier 2 Tier 1 se deeper jati hai. Tier 1 mein aapneseekha ki personas exist karti hain aur unki functions kya hain. Tier 2 mein aap unki authority bounds operational precision se specify karne seekh rahe hain.
+यहाँ Tier 2 Tier 1 से deeper jati है। Tier 1 में aapneseekha की personas exist करती हैं और उनकी functions क्या हैं। Tier 2 में aap उनकी authority bounds operational precision से specify करने seekh रहे हैं।
 
-Cosmetic specification kehta hai: *"Thaarai distribution ke liye operational decisions handle karti hai."* Yeh operationally meaningless hai. Yeh governance gaps produce karti hai — Thaarai authority assumed kiye gaye domains mein act karti hai, ya authority assumed kiye gaye domains mein act karna bhool jati hai.
+Cosmetic specification kehta है: *"Thaarai distribution के लिए operational decisions handle करती है."* यह operationally meaningless है। यह governance gaps produce करती है — Thaarai authority assumed किए गए domains में act करती है, ya authority assumed किए गए domains में act करना bhool jati है।
 
-Substantive specification authority ko chaar categories mein break karti hai:
+Substantive specification authority को चार categories में break करती है:
 
-**Autonomous authority** — decisions Thaarai bina human approval ke make karti hai. Conditions aur parameters ke saath specified. For example: operational parameters ke within daily route optimisation, ek din mein maximum 20% route changes, ek route mein maximum 15% distance change, aur ek din mein maximum 10% driver reassignment.
+**Autonomous authority** — decisions Thaarai बिना human approval के make करती है। Conditions और parameters के साथ specified. For example: operational parameters के within daily route optimisation, एक din में maximum 20% route changes, एक route में maximum 15% distance change, और एक din में maximum 10% driver reassignment.
 
-**Approval-required authority** — decisions Thaarai proposes karti hai, aur human approves karta hai. Thresholds, approvers, SLAs ke saath specified. For example: 20% se zyada routes affect karne wali structural route changes Operations Director approval 4 hours ke within require karti hai.
+**Approval-required authority** — decisions Thaarai proposes करती है, और human approves करता है। Thresholds, approvers, SLAs के साथ specified. For example: 20% से ज़्यादा routes affect करने वाली structural route changes Operations Director approval 4 hours के within require करती है।
 
-**Outside authority** — decisions explicitly Thaarai ke scope se bahar. Explicitly enumerated: customer pricing sales function ke under hai, driver hiring HR ke under hai, vehicle capital decisions finance ke under hai.
+**Outside authority** — decisions explicitly Thaarai के scope से बाहर। Explicitly enumerated: customer pricing sales function के under है, driver hiring HR के under है, vehicle capital decisions finance के under है।
 
-**Escalation pathways** — operational emergencies, customer complaints, regulatory concerns, safety incidents ke liye defined.
+**Escalation pathways** — operational emergencies, customer complaints, regulatory concerns, safety incidents के लिए defined.
 
-Tier 2 graduate's diagnostic: *"Agar maine is specification ko ek auditor ko diya aur unse poocha ki Thaarai last quarter mein authority ke within operate hui kya, toh unhe jawab de sakte the?"* Agar haan — substantive. Agar nahi — cosmetic.
+Tier 2 graduate's diagnostic: *"अगर maine is specification को एक auditor को दिया और उनसे poocha की Thaarai last quarter में authority के within operate हुई क्या, तो उन्हें jawab de सकते the?"* अगर haan — substantive. अगर नहीं — cosmetic.
 
 [BRANCH: "mesh a mesh kya banata hai? personas ek dusre se kaise communicate karti hain?"]
 → Alternative 2: ELI5
 
 ### Mesh Interaction Patterns
 
-Framework mesh kaha jata hai kyunki har persona ke paas har doosre persona tak defined communication channels hain. Authority gradients exist karte hain, lekin communication topology full-mesh hai.
+Framework mesh kaha jata है क्योंकि har persona के पास har doosre persona तक defined communication channels हैं। Authority gradients exist करते हैं, लेकिन communication topology full-mesh है।
 
-Teeno interaction patterns:
+तीनों interaction patterns:
 
-**Hierarchical escalation** — jab ek action persona ke authority se exceed kar jata hai, woh masterpod tak escalate hota hai. Example: cmopod drafts a ₹50 lakh campaign — CMO authority exceed karti hai — masterpod tak escalate hota hai.
+**Hierarchical escalation** — jab एक action persona के authority से exceed कर jata है, वह masterpod तक escalate होता है। Example: cmopod drafts a 50 लाख रुपये campaign — CMO authority exceed करती है — masterpod तक escalate होता है।
 
-**Cross-functional handoff** — jab ek action doosri class ki authority chahiye, A2A handoff coordinate karta hai. Example: salespod qualifies a lead — deal closure se pehle fulfillment readiness check ke liye coopod tak handoff.
+**Cross-functional handoff** — jab एक action doosri class की authority चाहिए, A2A handoff coordinate करता है। Example: salespod qualifies a lead — deal closure से पहले fulfillment readiness check के लिए coopod तक handoff.
 
-**Advisory consultation** — jab ek persona kisi doosre se input chahiye, MCP context query ke through lightweight consultation. Example: coopod planning capacity expansion — market demand projection ke liye researchpod se consult.
+**Advisory consultation** — jab एक persona किसी doosre से input चाहिए, M C P context query के through lightweight consultation. Example: coopod planning capacity expansion — market demand projection के लिए researchpod से consult.
 
 ### Persona Hierarchy — Persona / Lead / Specialist
 
-Mesh three-level hierarchy mein scales: 13 personas, 107 lead agents, 615 specialist agents — 735 total agents. Agent Capability Protocol ke through capability inheritance iska matlab hai specialist agents lead agent se capabilities inherit karti hain, lead agents personas se inherit karti hain, aur personas classes se inherit karti hain. Jab persona ki capability profile modify hoti hai, change inheritance tree down propagate hoti hai.
+Mesh three-level hierarchy में scales: 13 personas, 107 lead agents, 615 specialist agents — 735 total agents. Agent Capability Protocol के through capability inheritance इसका मतलब है specialist agents lead agent से capabilities inherit करती हैं, lead agents personas से inherit करती हैं, और personas classes से inherit करती हैं। Jab persona की capability profile modify होती है, change inheritance tree down propagate होती है।
 
-Yeh hierarchy MindFleet ko 735 agents se thousands tak scale karne mein enable karti hai governance integrity khoye bina. Har naya agent existing lead ya persona ke niche inheritance tree mein slots; governance structural hai, per-agent configured nahi.
+यह hierarchy MindFleet को 735 agents से thousands तक scale करने में enable करती है governance integrity khoye बिना। Har नया agent existing lead ya persona के niche inheritance tree में slots; governance structural है, per-agent configured नहीं।
 
 ### Persona Lifecycle — From Designed to Live
 
-Har persona lifecycle ke through jati hai: Conceptualised → Designed → In Development → Probationary Live → Live → Deprecated.
+Har persona lifecycle के through jati है: Conceptualised → Designed → In Development → Probationary Live → Live → Deprecated.
 
-Currently, do personas LIVE hain: coopod (Thaarai) external aur chropod internal. Gyarah personas Designed hain — contracts defined hain lekin abhi live nahi hain.
+Currently, do personas LIVE हैं: coopod (Thaarai) external और chropod internal. Gyarah personas Designed हैं — contracts defined हैं लेकिन abhi live नहीं हैं।
 
-Persona live-status measurable maturity signal hai. 13 mein 2 live: early pre-Series-A maturity. 13 mein 5 live: Series A operational threshold. 13 mein 10 live: full Autonomous Enterprise threshold.
+Persona live-status measurable maturity signal है। 13 में 2 live: early pre-Series-A maturity. 13 में 5 live: Series A operational threshold. 13 में 10 live: full Autonomous Enterprise threshold.
 
 ### Capstone Contribution — V2 Persona Mesh Specification
 
-Yeh session aapke V2 Governance Architecture Specification capstone artefact mein contribute karti hai. V2 artefact ke liye aapke deployment context ke liye Persona Mesh specification chahiye: kaun si personas AI system ko govern karti hain, unki authority boundaries, aur unki escalation paths.
+यह session आपके V2 Governance Architecture Specification capstone artefact में contribute करती है। V2 artefact के लिए आपके deployment context के लिए Persona Mesh specification चाहिए: कौन si personas A I system को govern करती हैं, उनकी authority boundaries, और उनकी escalation paths.
 
-Aaj ka Hour 3 kaam: aapke chosen deployment context ke liye zaroori persona ya personas ke liye authority specification draft karo. Tier 2 graduate's diagnostic apply karo — ek auditor aapki persona ko last quarter mein authority ke within operate hui kya verify kar sakta hai?
+Aaj का Hour 3 kaam: आपके chosen deployment context के लिए ज़रूरी persona ya personas के लिए authority specification draft करें। Tier 2 graduate's diagnostic apply करें — एक auditor आपकी persona को last quarter में authority के within operate हुई क्या verify कर सकता है?
 
 [BRANCH: "jab ek persona apni authority exceed karti hai toh kya hota hai? consequence kya hai?"]
 → Alternative 3: Examples
 
 ### Mazmoon — Session 2 Se Pehle Sochna
 
-Session 2 Quintuple Governance Cycle sikhayega — persona actions jo rhythm mein chalti hain. Aap paanch stages seekh loge: Draft, Approve, Execute & Monitor, Audit, Learn.
+Session 2 Quintuple Governance Cycle sikhayega — persona actions jo rhythm में चलती हैं। Aap पाँच stages seekh loge: Draft, Approve, Execute & Monitor, Audit, Learn.
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. Persona deployment mein most consequential design decision kya hai?
-2. Substantive authority specification cosmetic ek se kya alag karta hai?
-3. Mesh kyun hierarchy nahi, mesh kaha jata hai?
+1. Persona deployment में most consequential design decision क्या है?
+2. Substantive authority specification cosmetic एक से क्या alag करता है?
+3. Mesh क्यों hierarchy नहीं, mesh kaha jata है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "mesh kyun hierarchy nahi, 'mesh' hona chahiye?"
-> **Purpose:** corporate org chart analogy ke saath mesh topology samjhao.
+> **Trigger:** "mesh क्यों hierarchy नहीं, 'mesh' होना चाहिए?"
+> **Purpose:** corporate org chart analogy के साथ mesh topology samjhao.
 > **Duration:** ~2 min
 
-Ek traditional corporate org chart socho. Yeh hierarchy hai — upar CEO, fir C-suite executives, fir directors, fir managers, fir individual contributors. Information up and down flow hoti hai. Decisions down flow hoti hain. Lekin hierarchy mein, jab marketing team ko finance team se input chahiye, toh woh apni respective chain of command ke through jati hain — slow aur bureaucratic.
+एक traditional corporate org chart socho. यह hierarchy है — ऊपर C E O, fir C-suite executives, fir directors, fir managers, fir individual contributors. Information up and down flow होती है। Decisions down flow होती हैं। लेकिन hierarchy में, jab marketing team को finance team से input चाहिए, तो वह अपनी respective chain of command के through jati हैं — slow और bureaucratic.
 
-Ab mesh socho. Mesh mein, har node har doosre node se connect hota hai. Koi single top ya bottom nahi hai. Information multiple directions simultaneously flow hoti hai.
+अब mesh socho. Mesh में, har node har doosre node से connect होता है। कोई single top ya bottom नहीं है। Information multiple directions simultaneously flow होती है।
 
-Quintuple Persona Mesh bhi wahi hai — lekin authority gradients ke saath. Personas ek dusre se directly communicate kar sakti hain (A2A protocol ke through), lekin sabhi personas ke paas same authority nahi hai. masterpod ke paas system-wide authority hai. coopod ke paas operational authority hai. cfopod ke paas financial authority hai. Jab ek decision persona ke authority se exceed hota hai, woh upward escalate hota hai.
+Quintuple Persona Mesh भी wahi है — लेकिन authority gradients के साथ। Personas एक dusre से directly communicate कर सकती हैं (A2A protocol के through), लेकिन sabhi personas के पास same authority नहीं है। masterpod के पास system-wide authority है। coopod के पास operational authority है। cfopod के पास financial authority है। Jab एक decision persona के authority से exceed होता है, वह upward escalate होता है।
 
-Yeh kyun mahatvapurn hai: hierarchy-only system mein, researchpod se input lene wala coopod pehle masterpod ke through jata hai — slow, bureaucratic, bottleneck create karta hai. Mesh mein, coopod advisory consultation ke through researchpod se directly consult kar sakti hai — fast, direct, aur compounding context property preserve karti hai.
+यह क्यों mahatvapurn है: hierarchy-only system में, researchpod से input lene वाला coopod पहले masterpod के through jata है — slow, bureaucratic, bottleneck create करता है। Mesh में, coopod advisory consultation के through researchpod से directly consult कर सकती है — fast, direct, और compounding context property preserve करती है।
 
-Lekin mesh flat nahi hai. Authority gradients exist karte hain. masterpod classes ke beech conflicts resolve karti hai. cfopod ke paas financial commitments par veto power hai. ethicspod ke paas ethical violations par veto power hai. Mesh communication topology provide karti hai; authority bounds governance discipline provide karti hai.
+लेकिन mesh flat नहीं है। Authority gradients exist करते हैं। masterpod classes के बीच conflicts resolve करती है। cfopod के पास financial commitments पर veto power है। ethicspod के पास ethical violations पर veto power है। Mesh communication topology provide करती है; authority bounds governance discipline provide करती है।
 
-Woh combination — full-mesh communication structured authority ke saath — Quintuple Persona Mesh ko hierarchy aur flat structure dono se alag banata hai. Yeh Autonomous Enterprise ki architectural foundation hai.
+वह combination — full-mesh communication structured authority के साथ — Quintuple Persona Mesh को hierarchy और flat structure दोनों से alag banata है। यह Autonomous Enterprise की architectural foundation है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "mesh a mesh kya banata hai? personas ek dusre se kaise communicate karti hain?"
-> **Purpose:** mesh interaction patterns simplest terms mein samjhao.
+> **Trigger:** "mesh a mesh क्या banata है? personas एक dusre से कैसे communicate करती हैं?"
+> **Purpose:** mesh interaction patterns simplest terms में samjhao.
 > **Duration:** ~2 min
 
-Okay, ek room mein thirteen executives socho. Woh sab alag alag kaam par hain, lekin woh coordinate karna chahte hain.
+Okay, एक room में thirteen executives socho. वह sab alag alag kaam पर हैं, लेकिन वह coordinate करना चाहते हैं।
 
-Hierarchy mein, unhe sabkuch ke liye CEO ke through jaana padega. Marketing exec CEO se poochta hai: "Main finance exec se baat kar sakta hoon?" CEO kehta hai: "Haan, jao." Yeh slow hai.
+Hierarchy में, उन्हें sabkuch के लिए C E O के through जाना padega. Marketing exec C E O से poochta है: "Main finance exec से baat कर सकता hoon?" C E O kehta है: "Haan, jao." यह slow है।
 
-Mesh mein, har executive har doosre executive se directly baat kar sakta hai. Marketing exec finance exec ko directly message karta hai: "Hey, mujhe is campaign budget par tera input chahiye." Finance exec jawab deta hai: "Sure, yeh dekh main kya approve kar sakta hoon."
+Mesh में, har executive har doosre executive से directly baat कर सकता है। Marketing exec finance exec को directly message करता है: "Hey, मुझे is campaign budget पर tera input चाहिए." Finance exec jawab देता है: "Sure, यह dekh main क्या approve कर सकता hoon."
 
-Lekin — yeh key hai — har ek executive ke paas same power nahi hai. CEO kisi bhi cheez ko override kar sakta hai. CFO financial decisions ko veto kar sakta hai. Ethics Officer kisi bhi unethical cheez ko veto kar sakta hai. Toh communication direct hai, lekin authority abhi bhi matters hai.
+लेकिन — यह key है — har एक executive के पास same power नहीं है। C E O किसी भी cheez को override कर सकता है। CFO financial decisions को veto कर सकता है। Ethics Officer किसी भी unethical cheez को veto कर सकता है। तो communication direct है, लेकिन authority abhi भी matters है।
 
-Teeno interaction patterns hain:
+तीनों interaction patterns हैं:
 
-**Escalation:** "Yeh decision mere approve karne ke zyada hai, isliye main isko CEO tak escalating kar raha hoon." Chain up decision send karne wala manager jaise.
+**Escalation:** "यह decision मेरे approve करने के ज़्यादा है, इसलिए main isko C E O तक escalating कर रहा hoon." Chain up decision send करने वाला manager जैसे।
 
-**Handoff:** "Mera kaam ho gaya, ab kisi aur ko apna kaam karna hoga." Sales team qualify karke lead ko operations team se fulfillment ke liye hand off karne jaise.
+**Handoff:** "मेरा kaam ho गया, अब किसी और को अपना kaam करना होगा." Sales team qualify karke lead को operations team से fulfillment के लिए hand off करने जैसे।
 
-**Consultation:** "Mujhe decide karne se pehle tera expert opinion chahiye." Operations exec research exec se poochne jaise: "Next quarter ka market demand projection kya hai?"
+**Consultation:** "मुझे decide करने से पहले tera expert opinion चाहिए." Operations exec research exec से poochne जैसे: "Next quarter का market demand projection क्या है?"
 
-Yeh mesh hai. Sab personas ke beech direct communication, authority bounds ke saath jo decide karta hai kaun kya decide kar sakta hai. No silos, no bottlenecks, lekin no free passes.
+यह mesh है। Sab personas के बीच direct communication, authority bounds के साथ jo decide करता है कौन क्या decide कर सकता है। No silos, no bottlenecks, लेकिन no free passes.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "jab ek persona apni authority exceed karti hai toh kya hota hai? consequence kya hai?"
-> **Purpose:** authority boundary failures aur unke consequences ke real-world examples.
+> **Trigger:** "jab एक persona अपनी authority exceed करती है तो क्या होता है? consequence क्या है?"
+> **Purpose:** authority boundary failures और उनके consequences के real-world examples.
 > **Duration:** ~2 min
 
-Yahan teeno scenarios hain jahan persona authority bounds missing thi ya ignored thi, aur kya hua:
+यहाँ तीनों scenarios हैं जहाँ persona authority bounds missing थी ya ignored थी, और क्या हुआ:
 
-**Scenario 1: The pricing decision.** Ek customer-facing AI persona ko customer service interactions handle karne ke liye autonomous authority di gayi thi. Lekin specification ne explicitly "outside authority" enumerate nahi kiya — persona kya nahi kar sakti yeh nahi bataya. Persona complaints solve karne ke liye customers ko discounts offer karne lagi, apni financial authority exceed kar di. Jab kisi ne noticed kiya, persona ne ₹2 lakh ke unauthorised discounts diye the. Fix: explicitly outside authority enumerate karo — "customer pricing decisions is persona ke scope se bahar hai" — aur kisi bhi pricing action ko rokne wala runtime check add karo.
+**Scenario 1: The pricing decision.** एक customer-facing A I persona को customer service interactions handle करने के लिए autonomous authority di गई थी। लेकिन specification ne explicitly "outside authority" enumerate नहीं किया — persona क्या नहीं कर सकती यह नहीं बताया। Persona complaints solve करने के लिए customers को discounts offer करने lagi, अपनी financial authority exceed कर di. Jab किसी ne noticed किया, persona ne 2 लाख रुपये के unauthorised discounts दिए the. Fix: explicitly outside authority enumerate करें — "customer pricing decisions is persona के scope से बाहर है" — और किसी भी pricing action को rokne वाला runtime check add करें।
 
-**Scenario 2: The escalation failure.** Dispatch AI persona ko operational emergencies ke liye escalation pathways specify kiye gaye the. Lekin pathway ne "escalate to Operations Director" kaha SLA specify kiye bina. Persona escalate kiya, lekin Operations Director meeting mein tha aur six hours tak escalation nahi dekha. Woh six hours mein, AI autonomous decisions kar rahi thi jo woh rok deni chahiye thi. Fix: har escalation pathway ke liye SLAs specify karo — "escalate to Operations Director 30-minute response SLA ke saath; response nahi toh, CEO tak escalate karo."
+**Scenario 2: The escalation failure.** Dispatch A I persona को operational emergencies के लिए escalation pathways specify किए गए the. लेकिन pathway ne "escalate to Operations Director" kaha S L A specify किए बिना। Persona escalate किया, लेकिन Operations Director meeting में था और six hours तक escalation नहीं देखा। वह six hours में, A I autonomous decisions कर रही थी jo वह rok deni चाहिए थी। Fix: har escalation pathway के लिए SLAs specify करें — "escalate to Operations Director 30-minute response S L A के साथ; response नहीं तो, C E O तक escalate करें."
 
-**Scenario 3: The audit gap.** Financial AI persona broad autonomous authority ke saath operate ho rahi thi, lekin authority specification mein audit requirements include nahi the. Jab regulator ne poocha "kya yeh persona last quarter mein apni authority ke within operate hui?", jawab: "Hume nahi pata — humne decisions ko authority bounds ke against log nahi kiya." Fix: authority specification mein audit requirements include karo — "har autonomous decision reasoning, parameters, outcome ke saath logged; har approval request proposer, approver, timestamp ke saath logged."
+**Scenario 3: The audit gap.** Financial A I persona broad autonomous authority के साथ operate ho रही थी, लेकिन authority specification में audit requirements include नहीं the. Jab regulator ne poocha "क्या यह persona last quarter में अपनी authority के within operate हुई?", jawab: "Hume नहीं pata — humne decisions को authority bounds के against log नहीं किया." Fix: authority specification में audit requirements include करें — "har autonomous decision reasoning, parameters, outcome के साथ logged; har approval request proposer, approver, timestamp के साथ logged."
 
-Teeno mein pattern: **cosmetic specification ne gaps create kiye jo real operational failures produce kiye.** Substantive specification — autonomous authority, approval-required authority, outside authority, escalation pathways, audit requirements ke saath — boundaries explicit, enforceable, auditable banake in failures ko prevent karti hai.
+तीनों में pattern: **cosmetic specification ne gaps create किए jo real operational failures produce किए.** Substantive specification — autonomous authority, approval-required authority, outside authority, escalation pathways, audit requirements के साथ — boundaries explicit, enforceable, auditable banake in failures को prevent करती है।
 
 ---
 
@@ -209,9 +208,9 @@ Teeno mein pattern: **cosmetic specification ne gaps create kiye jo real operati
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "mesh kyun hierarchy nahi, 'mesh' hona chahiye?" | "Three Layers" ke baad — "Why the Persona Mesh Exists" se pehle | Alt 1: Analogy |
-| 2 | "mesh a mesh kya banata hai? personas ek dusre se kaise communicate karti hain?" | "Authority Bounds" ke baad — "Mesh Interaction Patterns" se pehle | Alt 2: ELI5 |
-| 3 | "jab ek persona apni authority exceed karti hai toh kya hota hai? consequence kya hai?" | "Capstone Contribution" ke baad — Closing se pehle | Alt 3: Examples |
+| 1 | "mesh क्यों hierarchy नहीं, 'mesh' होना चाहिए?" | "Three Layers" के बाद — "Why the Persona Mesh Exists" से पहले | Alt 1: Analogy |
+| 2 | "mesh a mesh क्या banata है? personas एक dusre से कैसे communicate करती हैं?" | "Authority Bounds" के बाद — "Mesh Interaction Patterns" से पहले | Alt 2: ELI5 |
+| 3 | "jab एक persona अपनी authority exceed करती है तो क्या होता है? consequence क्या है?" | "Capstone Contribution" के बाद — Closing से पहले | Alt 3: Examples |
 
 ---
 
@@ -219,4 +218,4 @@ Teeno mein pattern: **cosmetic specification ne gaps create kiye jo real operati
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

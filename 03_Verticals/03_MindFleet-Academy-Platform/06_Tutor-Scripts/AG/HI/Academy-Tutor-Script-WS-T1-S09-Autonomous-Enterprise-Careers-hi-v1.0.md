@@ -16,196 +16,189 @@ created: 2026-11-08
 
 # Tutor Script — WS-T1-S09: The Autonomous Enterprise (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 9 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — Autonomous Enterprise category argument, AI governance mein career pathways, aur personal career mapping.
+> **यह स्क्रिपट क्या करता है:** Session 9 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — Autonomous Enterprise category argument, A I governance में career pathways, और personal career mapping.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है. विकल्प实验室 points पर triggered होते हैं.
-
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं। 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — اپنے اپنے jobs ko obsolete kar liya
+### शुरुआत — अपने अपने jobs ko obsolete kar liya
 
-2022 में, Singapore mein ek mid-size logistics company ne AI-driven operations system deployed kiya. 18 months mein, system dispatch coordination, route optimisation, supplier communication, performance monitoring — tasks jo pehle 14 operations managers ke liye required the — handle kar rahi thi.
+2022 में, Singapore में एक mid-size logistics company ne A I-driven operations system deployed किया। 18 months में, system dispatch coordination, route optimisation, supplier communication, performance monitoring — tasks jo पहले 14 operations managers के लिए required the — handle कर रही थी।
 
-Company ne woh managers ko fire nahi kiya. Woh redeploy kiya: six AI governance roles mein moved — AI system ki decisions oversee karke, edge cases manage karke, data quality maintain karke, compliance monitor karke. Four business development mein moved. Four client relationship management mein moved.
+Company ne वह managers को fire नहीं किया। वह redeploy किया: six A I governance roles में moved — A I system की decisions oversee karke, edge cases manage karke, data quality maintain karke, compliance monitor karke. Four business development में moved. Four client relationship management में moved.
 
-Yeh company ne Autonomous Enterprise ka fundamental shift dkha: intelligence scaled without adding people. Operations headcount same raha. Operational capacity 340% se grow hua. Jo log ruk gaye woh the jo AI govern kar sakte the, sirf usme operate nahi.
+यह company ne Autonomous Enterprise का fundamental shift dkha: intelligence scaled without adding people. Operations headcount same रहा। Operational capacity 340% से grow हुआ। Jo log ruk गए वह the jo A I govern कर सकते the, सिर्फ़ usme operate नहीं।
 
-[BRANCH: "Yeh 'Autonomous' kyun hai? Yeh bas AI use karne se kya difference hai?"]
+[BRANCH: "Yeh 'Autonomous' kyun hai? Yeh bas A I use karne se kya difference hai?"]
 → Alternative 1: Analogy
 
 ### The Autonomous Enterprise — The Category Argument
 
-Autonomous Enterprise ek organisation hai jisme intelligence headcount se jaldi scale hota hai.
+Autonomous Enterprise एक organisation है jisme intelligence headcount से jaldi scale होता है।
 
-Is definition mein teeno precise components hain:
+Is definition में तीनों precise components हैं:
 
-**"Intelligence"** — data processing nahi, automation nahi, task execution nahi. Cognitive capacity: complex situations ke baare mein reason karne ka kshmta, contextual decisions make karne ka kshmta, aur outcomes produce karne ka kshmta jo judgment ke liye required hai.
+**"Intelligence"** — data processing नहीं, automation नहीं, task execution नहीं। Cognitive capacity: complex situations के baare में reason करने का kshmta, contextual decisions make करने का kshmta, और outcomes produce करने का kshmta jo judgment के लिए required है।
 
-**"Scales"** — capacity mein increase. Autonomous Enterprise time ke saath adhik cognitive work handle kar sakta hai proportional human effort increase nahi kerte.
+**"Scales"** — capacity में increase. Autonomous Enterprise time के साथ adhik cognitive work handle कर सकता है proportional human effort increase नहीं kerte.
 
-**"Faster than headcount"** — yeh key distinction hai. Yeh "AI use karke more efficient hone waali organisation" nahi hai. Zyada tar organisations AI use karke more efficient hoti hain. Autonomous Enterprise woh hai jisme intelligence capacity human addition ke bina grow hota hai. Aap ten times more kar sakte hain bina ten times more people hire kiye.
+**"Faster than headcount"** — यह key distinction है। यह "A I use karke more efficient होने waali organisation" नहीं है। ज़्यादा tar organisations A I use karke more efficient होती हैं। Autonomous Enterprise वह है jisme intelligence capacity human addition के बिना grow होता है। Aap ten times more कर सकते हैं बिना ten times more people hire किए।
 
 ### What This Is Not
 
-Autonomous Enterprise automation nahi hai. Yeh distinction mahatvapurn hai.
+Autonomous Enterprise automation नहीं है। यह distinction mahatvapurn है।
 
-Automation fixed rules execute karta hai. Same joint same tarike se har baar weld karne wala factory robot automation hai. Woh reason nahi karta. Woh adapt nahi karta. Woh decide nahi karta jab rule apply nahi hoti.
+Automation fixed rules execute करता है। Same joint same tarike से har baar weld करने वाला factory robot automation है। वह reason नहीं करता। वह adapt नहीं करता। वह decide नहीं करता jab rule apply नहीं होती।
 
-Autonomous Enterprise mein AI situations ke baare mein reason karta hai, context ko adapt karta hai, governance boundaries mein decisions make karta hai, aur context accumulate karne ke saath apni capacity compound karta hai.
+Autonomous Enterprise में A I situations के baare में reason करता है, context को adapt करता है, governance boundaries में decisions make करता है, और context accumulate करने के साथ अपनी capacity compound करता है।
 
-Difference: automation same decision faster make karta hai. AI governance right decision make karta hai — context mein, accountability ke saath, oversight ke under.
+Difference: automation same decision faster make करता है। A I governance right decision make करता है — context में, accountability के साथ, oversight के under.
 
 ### Intelligence Scaling Mechanism
 
-Traditional enterprise mein:
-```
-More work → More people → More management → More cost
-Intelligence is person-dependent
-Knowledge leaves when people leave
-```
+Traditional enterprise में:
+> *(ऑडियो व्याख्या)*: पारंपरिक एंटरप्राइज में: अधिक काम का मतलब अधिक लोग, अधिक मैनेजमेंट, और अधिक लागत है। ज्ञान व्यक्तियों में सीमित रहता है। जबकि ऑटोनॉमस एंटरप्राइज में: अधिक काम से गहरा संदर्भ बनता है, बेहतर A I निर्णय होते हैं, और ज्ञान सिस्टम के साथ कंपाउंड होता है।
 
-Autonomous Enterprise mein:
-```
-More work → Deeper context → Better AI decisions → More capability
-Intelligence is architecture-dependent
-Knowledge compounds as the system learns
-```
 
-Traditional enterprise mein, organisation ki cognitive capacity intelligent people ki ginti se bounded hoti hai. Hiring months leti hai. Training years leti hai. Aur jab koi leave karta hai, unki institutional knowledge unke saath chali jati hai.
+Autonomous Enterprise में:
+> *(ऑडियो व्याख्या)*: कोड ब्लॉक में परिभाषित लॉजिक (`More work → Deeper context → Better A I decisions → More capability`) सिस्टम के लिए एक सख्त नियम और डेटा कॉन्ट्रैक्ट स्थापित करता है।
 
-Autonomous Enterprise mein, AI system ka context time ke saath accumulate hota hai — woh har decision make karta hai, har exception woh encounter karta hai, har governance review woh undergo karta hai — yeh usko zyada capable banata hai. Yeh model bada hone se nahi, balki woh context richer hone se hota hai jisme woh operate karta hai. Yehi I = MC² ka matlab hai: Intelligence equals Models times Context squared. Model same ho sakta hai. Context compounds — decisions ki quality non-linearly improve hoti hai.
+
+Traditional enterprise में, organisation की cognitive capacity intelligent people की ginti से bounded होती है। Hiring months लेती है। Training years लेती है। और jab कोई leave करता है, उनकी institutional knowledge उनके साथ chali jati है।
+
+Autonomous Enterprise में, A I system का context time के साथ accumulate होता है — वह har decision make करता है, har exception वह encounter करता है, har governance review वह undergo करता है — यह usko ज़्यादा capable banata है। यह model बड़ा होने से नहीं, बल्कि वह context richer होने से होता है jisme वह operate करता है। Yehi I = MC² का मतलब है: Intelligence equals Models times Context squared. Model same ho सकता है। Context compounds — decisions की quality non-linearly improve होती है।
 
 [BRANCH: "I = MC² asli mein kaise kaam karta hai? Kya aap math explain kar sakte hain?"]
 → Alternative 2: ELI5
 
 ### Why Governance-First Is the Autonomous Enterprise Prerequisite
 
-Autonomous Enterprise banne wali har organisation ke liye yeh governance question answer zaroori hai: *"How do we AI system ko cognitive authority delegate kare accountability lose bina?"*
+Autonomous Enterprise banne वाली har organisation के लिए यह governance question answer ज़रूरी है: *"How do we A I system को cognitive authority delegate kare accountability lose बिना?"*
 
-Accountability ke bina delegation Autonomous Enterprise nahi hai — yeh ek uncontrolled system hai. Governance architecture delegation ko safe banati hai: AI defined boundaries mein operate karta hai, uski decisions logged hoti hain, human oversight genuine hoti hai, aur Review cycle boundary update ki zaroorat padhne par catch karta hai.
+Accountability के बिना delegation Autonomous Enterprise नहीं है — यह एक uncontrolled system है। Governance architecture delegation को safe banati है: A I defined boundaries में operate करता है, उसकी decisions logged होती हैं, human oversight genuine होती है, और Review cycle boundary update की ज़रूरत padhne पर catch करता है।
 
-Governance-first design ke bina, Autonomous Enterprise liability machine ban jati hai: decisions scale par make hoti hain, accountability ke bina, human correction baad mein impossible hota hai.
+Governance-first design के बिना, Autonomous Enterprise liability machine ban jati है: decisions scale पर make होती हैं, accountability के बिना, human correction बाद में impossible होता है।
 
-Yehi liye AI governance practitioners Autonomous Enterprise transition mein sabse zaroori professionals ban jate hain. Yeh woh log hain jo delegation ko safe banate hain.
+Yehi लिए A I governance practitioners Autonomous Enterprise transition में सबसे ज़रूरी professionals ban jate हैं। यह वह log हैं jo delegation को safe banate हैं।
 
-### Where AI Governance Careers Are Growing
+### Where A I Governance Careers Are Growing
 
-India lagbhag 1.5 million engineering graduates per year produce karti hai. India ka AI sector lagbhag 2 million AI-skilled professionals by 2027 require karega. Supply gap lagbhag 500,000 se 800,000 professionals.
+India lagbhag 1.5 million engineering graduates per year produce करती है। India का A I sector lagbhag 2 million A I-skilled professionals by 2027 require karega. Supply gap lagbhag 500,000 से 800,000 professionals.
 
-Lekin yeh ek aur important gap hai: AI professionals ko sector require karega, woh governance-literate subset lagbhag 15–20% total demand hai — lekin sirf 1–2% current AI graduate output hai.
+लेकिन यह एक और important gap है: A I professionals को sector require karega, वह governance-literate subset lagbhag 15–20% total demand है — लेकिन सिर्फ़ 1–2% current A I graduate output है।
 
-AI governance professionals ki demand aur supply ke beech massive, growing gap hai. Yeh hai woh career opportunity jisme aapki is programme mein education aapko positioned karta hai.
+A I governance professionals की demand और supply के बीच massive, growing gap है। यह है वह career opportunity jisme आपकी is programme में education आपको positioned करता है।
 
 [BRANCH: "Kaunsa career mere stream ke liye fit hai? Main Commerce padh raha hoon, CS nahi."]
 → Alternative 3: Examples
 
-AI governance literacy direct qualification differentiator banne waali Eight career roles:
+A I governance literacy direct qualification differentiator banne waali Eight career roles:
 
-**1. AI Risk Analyst** — AI deployments ko AI Risk Periodic Table ke against assess karti hai. Enterprise risk management functions mein kaam karti hai. Entry: BCA/BSc CS governance literacy ke saath.
+**1. A I Risk Analyst** — A I deployments को A I Risk Periodic Table के against assess करती है। Enterprise risk management functions में kaam करती है। Entry: B C A/B S c CS governance literacy के साथ।
 
-**2. Data Governance Analyst** — Eight Pillars implement aur maintain karti hai. Banks, insurance, healthcare mein zyada required. Entry: data governance literacy ke saath kisi bhi analytical stream.
+**2. Data Governance Analyst** — Eight Pillars implement और maintain करती है। Banks, insurance, healthcare में ज़्यादा required. Entry: data governance literacy के साथ किसी भी analytical stream.
 
-**3. AI Compliance Officer** — AI deployments DPDPA, RBI, IRDAI, SEBI, EU AI Act comply karti hain yeh ensure karti hai. BFSI mein high demand. Entry: Commerce/Law/BCA regulatory literacy ke saath.
+**3. A I Compliance Officer** — A I deployments D P D P A, R B I, I R D A I, S E B I, E U A I Act comply करती हैं यह ensure करती है। BFSI में high demand. Entry: Commerce/Law/B C A regulatory literacy के साथ।
 
-**4. AI Product Manager (Governance-Focused)** — AI systems own karti hai, aur ensure karti hai woh built aur operated governance requirements ke saath ho. Entry: BBA/BCA governance + product thinking ke saath.
+**4. A I Product Manager (Governance-Focused)** — A I systems own करती है, और ensure करती है वह built और operated governance requirements के साथ ho. Entry: BBA/B C A governance + product thinking के साथ।
 
-**5. AI Governance Consultant** — external advisory, organisations ko AI governance architectures design karne mein help karti hai. 3–5 years domain experience require karta hai.
+**5. A I Governance Consultant** — external advisory, organisations को A I governance architectures design करने में help करती है। 3–5 years domain experience require करता है।
 
-**6. Digital Policy Analyst** — government agencies, think tanks, policy organisations mein AI regulation development ke baare mein kaam karti hai. Entry: BA Economics/Political Science/Law AI governance awareness ke saath.
+**6. Digital Policy Analyst** — government agencies, think tanks, policy organisations में A I regulation development के baare में kaam करती है। Entry: BA Economics/Political Science/Law A I governance awareness के साथ।
 
-**7. AI Auditor** — AI systems ko governance frameworks aur regulatory requirements ke against audit karti hai. Audit firms mein emerging specialisation. Entry: B.Com/CA AI governance literacy ke saath.
+**7. A I Auditor** — A I systems को governance frameworks और regulatory requirements के against audit करती है। Audit firms में emerging specialisation. Entry: B C o m/CA A I governance literacy के साथ।
 
-**8. AI Ethics Researcher / Responsible AI Specialist** — fairness, bias, explainability, societal impact par focus karti hai. Entry: social sciences, philosophy, computer science governance aur ethics orientation ke saath.
+**8. A I Ethics Researcher / Responsible A I Specialist** — fairness, bias, explainability, societal impact पर focus करती है। Entry: social sciences, philosophy, computer science governance और ethics orientation के साथ।
 
 ### Your Stream-to-Role Guide
 
-- **BCA / BSc CS / BSc IT** → AI Risk Analyst, Data Governance Analyst, AI Product Manager
-- **B.Com / BBA / MBA** → AI Compliance Officer, AI Auditor, AI Product Manager
-- **BA / Humanities / Social Sciences** → Digital Policy Analyst, AI Ethics Researcher, AI Compliance Officer
-- **BSc Sciences** → Data Governance Analyst, AI Risk Analyst, AI Governance Consultant
+- **B C A / B S c CS / B S c I T** → A I Risk Analyst, Data Governance Analyst, A I Product Manager
+- **B C o m / BBA / MBA** → A I Compliance Officer, A I Auditor, A I Product Manager
+- **BA / Humanities / Social Sciences** → Digital Policy Analyst, A I Ethics Researcher, A I Compliance Officer
+- **B S c Sciences** → Data Governance Analyst, A I Risk Analyst, A I Governance Consultant
 
-Inmein koi bhi role aapko AI build karne ke liye require nahi karta. Yeh aapko AI govern karne ke liye require karte hain.
+इनमें कोई भी role आपको A I build करने के लिए require नहीं करता। यह आपको A I govern करने के लिए require करते हैं।
 
 ### Mazmoon — Session 10 Se Pehle Sochna
 
-Session 10 last session hai. Yeh synthesis aur assessment hai. Aap Session 1 se gap exercise revisit karoge — start par aap assess kiye gaye ten AI governance capabilities ki list. Phir se fill karoge. Session 1 assessment aur Session 10 assessment ke beech delta aapka learning evidence hai.
+Session 10 last session है। यह synthesis और assessment है। Aap Session 1 से gap exercise revisit karoge — start पर aap assess किए गए ten A I governance capabilities की list. Phir से fill karoge. Session 1 assessment और Session 10 assessment के बीच delta आपका learning evidence है।
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. Autonomous Enterprise ki one-sentence definition kya hai? Yeh bas AI tools use karne waali company se kaise alag hai?
-2. Bank mein data governance analyst role "AI governance literacy" require karta hai. Is programme se kaunse specific capabilities graduate ko is role ke liye qualify karti hain?
-3. Quintuple kyun AI applications company nahi, AI infrastructure company banata hai?
+1. Autonomous Enterprise की one-sentence definition क्या है? यह bas A I tools use करने waali company से कैसे alag है?
+2. Bank में data governance analyst role "A I governance literacy" require करता है। Is programme से कौन से specific capabilities graduate को is role के लिए qualify करती हैं?
+3. Quintuple क्यों A I applications company नहीं, A I infrastructure company banata है?
 
-Session 10 se pehle: Sessions 2, 4, 6, aur 7 ke notes review karo — yeh most heavily tested areas hain. Ready aaye. Yeh certification gate hai.
+Session 10 से पहले: Sessions 2, 4, 6, और 7 के notes review करें — यह most heavily tested areas हैं। Ready आए। यह certification gate है।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Yeh 'Autonomous' kyun hai? Yeh bas AI use karne se kya difference hai?"
-> **Purpose:** restaurant analogy use karke Autonomous Enterprise ko AI-tool-use se distinguish karo.
+> **Trigger:** "यह 'Autonomous' क्यों है? यह bas A I use करने से क्या difference है?"
+> **Purpose:** restaurant analogy use karke Autonomous Enterprise को A I-tool-use से distinguish करें।
 > **Duration:** ~2 min
 
-Ise restaurant ki kitchen ki tarah socho.
+Ise restaurant की kitchen की तरह socho.
 
-**AI-tool-user:** Aap high-tech food processor buy karte hain. Woh vegetables human se jaldi chop karti hai. Lekin human still decide karta hai kya cook karna hai, kab cook karna hai, kitna banana hai, aur dish achhi hai ya nahi. Machine help karti hai, lekin intelligence — decision-making — abhi bhi human hai.
+**A I-tool-user:** Aap high-tech food processor buy करते हैं। वह vegetables human से jaldi chop करती है। लेकिन human still decide करता है क्या cook करना है, कब cook करना है, kitna banana है, और dish achhi है ya नहीं। Machine help करती है, लेकिन intelligence — decision-making — abhi भी human है।
 
-**Autonomous Enterprise:** Aap ek kitchen rakhte hain jahan system khud decide karti hai kya cook karna hai, available ingredients ke aadhar par, historically customers ne kya order kiya, season ka hai, aur kaunse food safety rules apply hote hain. System real-time adjust karti hai recipes jab supplier stock mein nahi ho. Woh flag karti hai jab dish galat tarike se prepare ho rahi hai aur process stop karti hai. Humans restaurant own karte hain — woh review karte hain, boundaries set karte hain, exceptions handle karte hain — lekin kitchen run karne ka day-to-day cognitive work system ke karna hai.
+**Autonomous Enterprise:** Aap एक kitchen रखते हैं जहाँ system खुद decide करती है क्या cook करना है, available ingredients के aadhar पर, historically customers ne क्या order किया, season का है, और कौन से food safety rules apply होते हैं। System real-time adjust करती है recipes jab supplier stock में नहीं ho. वह flag करती है jab dish गलत tarike से prepare ho रही है और process stop करती है। Humans restaurant own करते हैं — वह review करते हैं, boundaries set करते हैं, exceptions handle करते हैं — लेकिन kitchen run करने का day-to-day cognitive work system के करना है।
 
-Difference tools ke baare mein nahi hai. **decisions kaun leta hai** iske baare mein hai. AI-tool-user mein, humans decide karte hain AI help execute karta hai. Autonomous Enterprise mein, AI decide karta hai (governance boundaries ke under) humans oversee karte hain.
+Difference tools के baare में नहीं है। **decisions कौन लेता है** इसके baare में है। A I-tool-user में, humans decide करते हैं A I help execute करता है। Autonomous Enterprise में, A I decide करता है (governance boundaries के under) humans oversee करते हैं।
 
-Woh company jo ChatGPT use karke marketing copy draft karti hai woh AI-tool-user hai. Woh company jahan AI persona dispatch, inventory, supplier orders manage karti hai — har decision logged, auditable, aur human ko escalated jab authority bounds se bahar ho — woh Autonomous Enterprise bana rahi hai.
+वह company jo ChatGPT use karke marketing copy draft करती है वह A I-tool-user है। वह company जहाँ A I persona dispatch, inventory, supplier orders manage करती है — har decision logged, auditable, और human को escalated jab authority bounds से बाहर ho — वह Autonomous Enterprise bana रही है।
 
-Key test: **last quarter governance ke under AI ke dwara make kiye gaye operational decisions kaunsa percentage hai?** Agar 5% se kam hai, toh aap AI-tool-user hai. Agar 50% se zyada hai, toh aap transition kar rahe hain. Yeh structural difference hai.
+Key test: **last quarter governance के under A I के dwara make किए गए operational decisions कौन सा percentage है?** अगर 5% से कम है, तो aap A I-tool-user है। अगर 50% से ज़्यादा है, तो aap transition कर रहे हैं। यह structural difference है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "I = MC² asli mein kaise kaam karta hai? Kya aap math explain kar sakte hain?"
-> **Purpose:** Intelligence = Models × Context² formula simplest terms mein samjhao.
+> **Trigger:** "I = MC² असली में कैसे kaam करता है? क्या aap math explain कर सकते हैं?"
+> **Purpose:** Intelligence = Models × Context² formula simplest terms में samjhao.
 > **Duration:** ~2 min
 
-Okay, formula hai: **I = M × C²** — Intelligence equals Models times Context squared.
+Okay, formula है: **I = M × C²** — Intelligence equals Models times Context squared.
 
-Yeh bataata hai ki har part kya matlab hai, simple language mein:
+यह bataata है की har part क्या मतलब है, simple language में:
 
-**M (Models)** — AI model khud. Uski raw intelligence. Reason karne ki kshmta, connections banane ki kshmta, information process karne ki kshmta. Ise car ka engine ki tarah socho. Bada engine zyada potential power rakhta hai.
+**M (Models)** — A I model खुद। उसकी raw intelligence. Reason करने की kshmta, connections बनाने की kshmta, information process करने की kshmta. Ise car का engine की तरह socho. बड़ा engine ज़्यादा potential power रखता है।
 
-**C (Context)** — AI ko woh sab pata hai jo woh operate kar raha hai us specific situation ke baare mein. Sirf general knowledge nahi, balki business ki accumulated history: pehle kya chal raha tha, kya fail ho raha tha, customers kya expect karte hain, supply chain kaisa behave karta hai, exceptions kaisa dikhta hai. Ise driver jo road map follow karta hai uski tarah socho.
+**C (Context)** — A I को वह sab pata है jo वह operate कर रहा है us specific situation के baare में। सिर्फ़ general knowledge नहीं, बल्कि business की accumulated history: पहले क्या chal रहा था, क्या fail ho रहा था, customers क्या expect करते हैं, supply chain kaisa behave करता है, exceptions kaisa dikhta है। Ise driver jo road map follow करता है उसकी तरह socho.
 
-**Squared part (C²)** — yehi key insight hai. Context sirf linearly add nahi hota. Woh compound hota hai. Context mein har new piece existing context ko zyada valuable banati hai. Ise snowball rolling downhill jaisi socho — har layer ek aur layer ko bada aur tezi se banati hai.
+**Squared part (C²)** — yehi key insight है। Context सिर्फ़ linearly add नहीं होता। वह compound होता है। Context में har new piece existing context को ज़्यादा valuable banati है। Ise snowball rolling downhill jaisi socho — har layer एक और layer को बड़ा और tezi से banati है।
 
-Yeh hai concrete example. Dairy distribution company mein deployed ek AI model:
+यह है concrete example. Dairy distribution company में deployed एक A I model:
 
-- **Year 1:** Model routes, suppliers, basic rules ko jaanti hai. Woh decent decisions make karti hai. C chhoti hai.
-- **Year 2:** Model Year 1 mein make kiye gaye har decision se learn kar rahi hai — kaunse routes kaunse seasons mein work karti hain, kaunse suppliers reliable hain, exceptions kaisa dikhta hai. C grow hua hai. Decisions better hain.
-- **Year 3:** Model compound ho chuki hai — woh problems ke hone se pehle predict kar sakti hai, patterns ko optimise kar sakti hai jo Year 1 mein invisible the, aur exceptions handle kar sakti hai jo Year 1 mein human intervention require karte the. C² ab zyada bada ho chuka hai. Decisions dramatically better hain — jabki model (M) unchanged raha.
+- **Year 1:** Model routes, suppliers, basic rules को जानती है। वह decent decisions make करती है। C छोटी है।
+- **Year 2:** Model Year 1 में make किए गए har decision से learn कर रही है — कौन से routes कौन से seasons में work करती हैं, कौन से suppliers reliable हैं, exceptions kaisa dikhta है। C grow हुआ है। Decisions better हैं।
+- **Year 3:** Model compound ho chuki है — वह problems के होने से पहले predict कर सकती है, patterns को optimise कर सकती है jo Year 1 में invisible the, और exceptions handle कर सकती है jo Year 1 में human intervention require करते the. C² अब ज़्यादा बड़ा ho chuka है। Decisions dramatically better हैं — jabki model (M) unchanged रहा।
 
-Model smarter nahi hui. Woh context jisme woh operate karti hai woh richer hua. Yehi compounding hai. Aur yehi liye Autonomous Enterprise time ke saath competition se harder hota ja raha hai — competitor 12 months mein three years accumulated context ko replicate nahi kar sakta, chahe woh kitni bhi money spend kare.
+Model smarter नहीं हुई। वह context jisme वह operate करती है वह richer हुआ। Yehi compounding है। और yehi लिए Autonomous Enterprise time के साथ competition से harder होता जा रहा है — competitor 12 months में three years accumulated context को replicate नहीं कर सकता, chahe वह kitni भी money spend kare.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Kaunsa career mere stream ke liye fit hai? Main Commerce padh raha hoon, CS nahi."
-> **Purpose:** alag alag streams ke liye career pathways worked examples.
+> **Trigger:** "कौन सा career मेरे stream के लिए fit है? Main Commerce padh रहा hoon, CS नहीं."
+> **Purpose:** alag alag streams के लिए career pathways worked examples.
 > **Duration:** ~2 min
 
-Yeh hai teeno concrete examples batate hain ki different streams AI governance careers se kaise connect hoti hain:
+यह है तीनों concrete examples बताते हैं की different streams A I governance careers से कैसे connect होती हैं:
 
-**Commerce / B.Com — Bank mein AI Compliance Officer.**
-Aap Commerce padh rahe hain. Financial regulations, accounting principles, corporate governance samajh rahe hain. Aapne abhi DPDPA obligations, RBI AI governance requirements, aur AI governance lifecycle seekh liya hai. AI credit scoring systems deploy karne wali bank ko kaun rule follow karna chahiye yeh ensure karna wala chahiye — RBI ka Master Direction on IT Governance, DPDPA ke under processing records maintain karke, regulatory audits respond karke. Yeh aapka role hai. Code karne ki zaroorat nahi hai. Aapko sirf pata hona chahiye AI kya kar raha hai, kaunse regulations apply hote hain, aur compliance demonstrate kaise karna hai. Entry-level salary range: ₹6–10 lakhs per annum.
+**Commerce / B C o m — Bank में A I Compliance Officer.**
+Aap Commerce padh रहे हैं। Financial regulations, accounting principles, corporate governance samajh रहे हैं। Aapne abhi D P D P A obligations, R B I A I governance requirements, और A I governance lifecycle seekh लिया है। A I credit scoring systems deploy करने वाली bank को कौन rule follow करना चाहिए यह ensure करना वाला चाहिए — R B I का Master Direction on I T Governance, D P D P A के under processing records maintain karke, regulatory audits respond karke. यह आपका role है। Code करने की ज़रूरत नहीं है। आपको सिर्फ़ pata होना चाहिए A I क्या कर रहा है, कौन से regulations apply होते हैं, और compliance demonstrate कैसे करना है। Entry-level salary range: 6 रुपये–10 lakhs per annum.
 
-**BA / Humanities — Think tank mein Digital Policy Analyst.**
-Aap Political Science ya Economics padh rahe hain. Policy frameworks, regulatory analysis, technology ke social implications samajh rahe hain. Aapne abhi India ka AI regulatory landscape, EU AI Act ka risk classification approach, aur NITI Aayog ki Responsible AI principles seekh liya hai. Government agency ya think tank AI regulation ke baare mein kaam karne ke liye koi chahiye jo analyse kar sake — regulatory approaches, frameworks countries across compare karke, policy design par advise karke. Yeh aapka role hai. AI build karne ki zaroorat nahi hai. Aapko sirf pata hona chahiye AI governance frameworks design kaise hoti hain, jurisdictions across kaise differ hoti hain, effective aur practical policy kaise craft hoti hai.
+**BA / Humanities — Think tank में Digital Policy Analyst.**
+Aap Political Science ya Economics padh रहे हैं। Policy frameworks, regulatory analysis, technology के social implications samajh रहे हैं। Aapne abhi India का A I regulatory landscape, E U A I Act का risk classification approach, और NITI Aayog की Responsible A I principles seekh लिया है। Government agency ya think tank A I regulation के baare में kaam करने के लिए कोई चाहिए jo analyse कर sake — regulatory approaches, frameworks countries across compare karke, policy design पर advise karke. यह आपका role है। A I build करने की ज़रूरत नहीं है। आपको सिर्फ़ pata होना चाहिए A I governance frameworks design कैसे होती हैं, jurisdictions across कैसे differ होती हैं, effective और practical policy कैसे craft होती है।
 
-**BCA / BSc CS — Fintech company mein AI Risk Analyst.**
-Aap Computer Applications padh rahe hain. Programming, data structures, system architecture samajh rahe hain. Aapne abhi AI Risk Periodic Table, Eight Pillars of Data Governance, aur governance lifecycle seekh liya hai. AI fraud detection deploy karne wali fintech company ko koi chahiye jo AI system ko risk register ke against assess kar sake, model drift monitor kar sake, data governance maturity evaluate kar sake, aur risk committee ko report kar sake. Yeh aapka role hai. Model build karne ki zaroorat nahi hai — koi doosra build karta hai. Aapko sirf govern karna hai: risks identify karke, model validate karke, data governance ensure karke, performance monitor karke.
+**B C A / B S c CS — Fintech company में A I Risk Analyst.**
+Aap Computer Applications padh रहे हैं। Programming, data structures, system architecture samajh रहे हैं। Aapne abhi A I Risk Periodic Table, Eight Pillars of Data Governance, और governance lifecycle seekh लिया है। A I fraud detection deploy करने वाली fintech company को कोई चाहिए jo A I system को risk register के against assess कर sake, model drift monitor कर sake, data governance maturity evaluate कर sake, और risk committee को report कर sake. यह आपका role है। Model build करने की ज़रूरत नहीं है — कोई doosra build करता है। आपको सिर्फ़ govern करना है: risks identify karke, model validate karke, data governance ensure karke, performance monitor karke.
 
-Common thread: **inmein se koi bhi role AI build karne ke liye require nahi karta.** Yeh aapko AI govern karne ke liye require karte hain. Aur woh foundational qualification jo woh sab share karte hain woh hai AI governance literacy — yehi hai jo is programme provide karta hai. Aapka stream aapko domain knowledge deta hai. Yeh programme aapko governance framework deta hai. Together, yeh aapko roles ke liye qualified banate hain jo massive demand mein hain aur under-supplied hain.
+Common thread: **इनमें से कोई भी role A I build करने के लिए require नहीं करता.** यह आपको A I govern करने के लिए require करते हैं। और वह foundational qualification jo वह sab share करते हैं वह है A I governance literacy — yehi है jo is programme provide करता है। आपका stream आपको domain knowledge देता है। यह programme आपको governance framework देता है। Together, यह आपको roles के लिए qualified banate हैं jo massive demand में हैं और under-supplied हैं।
 
 ---
 
@@ -213,9 +206,9 @@ Common thread: **inmein se koi bhi role AI build karne ke liye require nahi kart
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Yeh 'Autonomous' kyun hai? Yeh bas AI use karne se kya difference hai?" | Opening ke baad — Category Argument se pehle | Alt 1: Analogy |
-| 2 | "I = MC² asli mein kaise kaam karta hai? Kya aap math explain kar sakte hain?" | Intelligence Scaling Mechanism ke baad — Why Governance-First se pehle | Alt 2: ELI5 |
-| 3 | "Kaunsa career mere stream ke liye fit hai? Main Commerce padh raha hoon, CS nahi." | Career Roles ke baad — Stream-to-Role Guide se pehle | Alt 3: Examples |
+| 1 | "यह 'Autonomous' क्यों है? यह bas A I use करने से क्या difference है?" | Opening के बाद — Category Argument से पहले | Alt 1: Analogy |
+| 2 | "I = MC² असली में कैसे kaam करता है? क्या aap math explain कर सकते हैं?" | Intelligence Scaling Mechanism के बाद — Why Governance-First से पहले | Alt 2: ELI5 |
+| 3 | "कौन सा career मेरे stream के लिए fit है? Main Commerce padh रहा hoon, CS नहीं." | Career Roles के बाद — Stream-to-Role Guide से पहले | Alt 3: Examples |
 
 ---
 
@@ -223,4 +216,4 @@ Common thread: **inmein se koi bhi role AI build karne ke liye require nahi kart
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

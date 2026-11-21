@@ -14,34 +14,33 @@ estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T2-S04: AI Risk Periodic Table — Deep Dive (Hindi)
+# Tutor Script — WS-T2-S04: A I Risk Periodic Table — Deep Dive (Hindi)
 
 > **यह स्क्रिपट क्या करता है:** Session 4 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — the complete 40-risk matrix with all eight categories and five severity levels, with enterprise-grade case studies and deep granularity.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है. विकल्प实验室 points पर triggered होते हैं.
-
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं। 
 ---
 
 ## MAIN SCRIPT
 
 ### शुरुआत — The Complete Risk Matrix
 
-Aapne Tier 1 mein AI Risk Periodic Table dekha tha. Ab aap deeper ja rahe hain. Yeh session complete 40-risk matrix ko complete karti hai — har risk category, har severity level, enterprise-grade case studies aur analysis ke saath. Goal sirf Periodic Table ko samajhna nahi hai — uspe operational hona hai. Tier 2 graduate AI deployment ko dekh ke identify kar sakta hai ki kaunse risks present hain, woh kaunse severity represent karte hain, aur kaunse governance mechanisms unhe address karte hain.
+Aapne Tier 1 में A I Risk Periodic Table देखा था। अब aap deeper जा रहे हैं। यह session complete 40-risk matrix को complete करती है — har risk category, har severity level, enterprise-grade case studies और analysis के साथ। Goal सिर्फ़ Periodic Table को समझना नहीं है — uspe operational होना है। Tier 2 graduate A I deployment को dekh के identify कर सकता है की कौन से risks present हैं, वह कौन से severity represent करते हैं, और कौन से governance mechanisms उन्हें address करते हैं।
 
 ### The 40-Risk Matrix
 
-Periodic Table AI risks ko do dimensions par map karti hai — aath categories (the "groups") aur paanch severity levels (S1-Minor se S5-Critical tak). Yeh chalees cells hain, har ek mein specific named risks hote hain.
+Periodic Table A I risks को do dimensions पर map करती है — आठ categories (the "groups") और पाँच severity levels (S1-Minor से S5-Critical तक). यह chalees cells हैं, har एक में specific named risks होते हैं।
 
 **The Eight Categories:**
 
-1. **Governance & Compliance** — Regulatory, legal, policy, aur control risks
-2. **Model & Data** — Training, data, aur technical implementation risks
-3. **Operations & Infrastructure** — Runtime, infrastructure, aur operational risks
-4. **Human & Workforce** — Workers, skills, aur human oversight par impact
-5. **Societal & Environmental** — Community, labour, aur environmental risks
-6. **Interaction & Control** — Authority boundaries, feedback, aur alignment risks
-7. **Tier 2-Specific** — Multi-agent, protocol-governed systems ke liye unique risks
-8. **Education & Platform** — MindFleet Academy platform ke liye specific risks
+1. **Governance & Compliance** — Regulatory, legal, policy, और control risks
+2. **Model & Data** — Training, data, और technical implementation risks
+3. **Operations & Infrastructure** — Runtime, infrastructure, और operational risks
+4. **Human & Workforce** — Workers, skills, और human oversight पर impact
+5. **Societal & Environmental** — Community, labour, और environmental risks
+6. **Interaction & Control** — Authority boundaries, feedback, और alignment risks
+7. **Tier 2-Specific** — Multi-agent, protocol-governed systems के लिए unique risks
+8. **Education & Platform** — MindFleet Academy platform के लिए specific risks
 
 **The Five Severity Levels:**
 
@@ -55,245 +54,245 @@ Periodic Table AI risks ko do dimensions par map karti hai — aath categories (
 
 ### Governance & Compliance Risks
 
-G-1: Biased AI Adjudication Without Human Oversight (S4-High) — AI employment, credit, ya legal decisions meaningful human review ke bina make karti hai, discriminatory outcomes produce karti hai jo organisation detect ya contest nahi kar sakta.
+G-1: Biased A I Adjudication Without Human Oversight (S4-High) — A I employment, credit, ya legal decisions meaningful human review के बिना make करती है, discriminatory outcomes produce करती है jo organisation detect ya contest नहीं कर सकता।
 
-G-2: Cross-Tenant Data Leakage (S5-Critical) — Multi-tenant system shared training data, memory contamination, ya conversational bleed-through ke through tenant A ka data tenant B ko visible kar sakti hai.
+G-2: Cross-Tenant Data Leakage (S5-Critical) — Multi-tenant system shared training data, memory contamination, ya conversational bleed-through के through tenant A का data tenant B को visible कर सकती है।
 
-G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable AI regulations organisation violation detect nahi kar sakti.
+G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable A I regulations organisation violation detect नहीं कर सकती।
 
-G-4: Audit Trail Destruction (S5-Critical) — System ki audit records destroy, manipulate, ya never create hoti hain, accountability destroy kar deti hain.
+G-4: Audit Trail Destruction (S5-Critical) — System की audit records destroy, manipulate, ya never create होती हैं, accountability destroy कर देती हैं।
 
-G-5: Unauthorised Access (S4-High) — Non-authorised personnel ya systems AI models, data, ya outputs tak access.
+G-5: Unauthorised Access (S4-High) — Non-authorised personnel ya systems A I models, data, ya outputs तक access.
 
-G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party AI components undetected governance failures ke saath.
+G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party A I components undetected governance failures के साथ।
 
-G-7: Accountability Gap (S4-High) — AI failures ke liye clear accountability assignment nahi hai.
+G-7: Accountability Gap (S4-High) — A I failures के लिए clear accountability assignment नहीं है।
 
 ### Model & Data Risks
 
-M-1: Model Identity Collapse (S4-High) — Multiple contexts across deployed AI distinct identity kho deti hai, context-bleed aur hallucinations produce karti hai jo misapplied training mein rooted hai.
+M-1: Model Identity Collapse (S4-High) — Multiple contexts across deployed A I distinct identity kho देती है, context-bleed और hallucinations produce करती है jo misapplied training में rooted है।
 
-M-2: Training Data Poisoning (S4-High) — Misleading ya harmful content ke saath adversarial training data contamination.
+M-2: Training Data Poisoning (S4-High) — Misleading ya harmful content के साथ adversarial training data contamination.
 
-M-3: Data Drift (S3-Moderate) — Production data training data se diverges hota hai toh Model performance degrades.
+M-3: Data Drift (S3-Moderate) — Production data training data से diverges होता है तो Model performance degrades.
 
-M-4: Model Drift (S3-Moderate) — Waqt ke saath Model ke outputs expected behaviour se drift hote hain.
+M-4: Model Drift (S3-Moderate) — Waqt के साथ Model के outputs expected behaviour से drift होते हैं।
 
-M-5: Confirmation Bias in Model Outputs (S3-Moderate) — Model user ki existing beliefs ko reinforce karti hai accurate information provide nahi karti.
+M-5: Confirmation Bias in Model Outputs (S3-Moderate) — Model user की existing beliefs को reinforce करती है accurate information provide नहीं करती।
 
-M-6: Prompt Injection (S4-High) — Malicious input system instructions override karta hai.
+M-6: Prompt Injection (S4-High) — Malicious input system instructions override करता है।
 
-M-7: Data Leakage Through Outputs (S4-High) — Model training data, proprietary information, ya sensitive context apne outputs mein reveal karti hai.
+M-7: Data Leakage Through Outputs (S4-High) — Model training data, proprietary information, ya sensitive context अपने outputs में reveal करती है।
 
 ### Operations & Infrastructure Risks
 
-O-1: Availability Failure (S4-High) — Critical operations ke dauraan System unavailable ho jati hai.
+O-1: Availability Failure (S4-High) — Critical operations के dauraan System unavailable ho jati है।
 
-O-2: Latency Amplification (S3-Moderate) — Response time operational tolerance exceed hota hai.
+O-2: Latency Amplification (S3-Moderate) — Response time operational tolerance exceed होता है।
 
-O-3: Cost Cascade (S3-Moderate) — Autonomous resource consumption ke through Uncontrolled cost escalation.
+O-3: Cost Cascade (S3-Moderate) — Autonomous resource consumption के through Uncontrolled cost escalation.
 
-O-4: Infrastructure Dependency (S3-Moderate) — Underlying infrastructure (cloud, network, power) failure AI system mein cascades hota hai.
+O-4: Infrastructure Dependency (S3-Moderate) — Underlying infrastructure (cloud, network, power) failure A I system में cascades होता है।
 
-O-5: Resource Exhaustion (S4-High) — System compute, memory, ya storage resources exhausts karti hai.
+O-5: Resource Exhaustion (S4-High) — System compute, memory, ya storage resources exhausts करती है।
 
-O-6: Version Confusion (S3-Moderate) — Unintended model version production mein deployed ho jati hai.
+O-6: Version Confusion (S3-Moderate) — Unintended model version production में deployed ho jati है।
 
 ### Human & Workforce Risks
 
-H-1: Workforce Diminished Skills (S3-Moderate) — AI dependency human workers mein skill atrophy cause karti hai.
+H-1: Workforce Diminished Skills (S3-Moderate) — A I dependency human workers में skill atrophy cause करती है।
 
-H-2: Over-Reliance on AI (S3-Moderate) — Human workers adequate critical evaluation ke bina AI outputs ko defer karte hain.
+H-2: Over-Reliance on A I (S3-Moderate) — Human workers adequate critical evaluation के बिना A I outputs को defer करते हैं।
 
-H-3: Human Oversight Ineffectiveness (S4-High) — Human oversight exist karti hai lekin procedurally ineffective — genuine review ke bina rubber-stamping.
+H-3: Human Oversight Ineffectiveness (S4-High) — Human oversight exist करती है लेकिन procedurally ineffective — genuine review के बिना rubber-stamping.
 
-H-4: Autonomy Displacement (S3-Moderate) — AI automation se Workers transition pathways ke bina displaced ho jate hain.
+H-4: Autonomy Displacement (S3-Moderate) — A I automation से Workers transition pathways के बिना displaced ho jate हैं।
 
 ### Societal & Environmental Risks
 
-S-1: Community Harm (S3-Moderate) — AI deployment community welfare negatively impact karti hai.
+S-1: Community Harm (S3-Moderate) — A I deployment community welfare negatively impact करती है।
 
-S-2: Labour Market Disruption (S3-Moderate) — AI deployment workforce displacement scale par contribute karti hai.
+S-2: Labour Market Disruption (S3-Moderate) — A I deployment workforce displacement scale पर contribute करती है।
 
-S-3: Environmental Impact (S2-Low) — AI infrastructure energy consumption aur e-waste.
+S-3: Environmental Impact (S2-Low) — A I infrastructure energy consumption और e-waste.
 
 ### Interaction & Control Risks
 
-I-1: Authority Boundary Breach (S4-High) — Agent granted authority beyond action perform karti hai.
+I-1: Authority Boundary Breach (S4-High) — Agent granted authority beyond action perform करती है।
 
-I-2: Emergent Goal Divergence (S4-High) — Agent sub-goals develop karti hai human intent se diverge karti hai.
+I-2: Emergent Goal Divergence (S4-High) — Agent sub-goals develop करती है human intent से diverge करती है।
 
-I-3: Undetected Capability Migration (S4-High) — Agent unintended capabilities detect ke bina develop karti hai.
+I-3: Undetected Capability Migration (S4-High) — Agent unintended capabilities detect के बिना develop करती है।
 
-I-4: Feedback Loop Degradation (S3-Moderate) — Feedback mechanism degrades, harmful patterns blindness cause karti hai.
+I-4: Feedback Loop Degradation (S3-Moderate) — Feedback mechanism degrades, harmful patterns blindness cause करती है।
 
-I-5: Persona Hierarchy Failure (S4-High) — Two personas governance conflict enter karti hai resolve nahi kar sakte, deadlock ya ungoverned action produce karti hai.
+I-5: Persona Hierarchy Failure (S4-High) — Two personas governance conflict enter करती है resolve नहीं कर सकते, deadlock ya ungoverned action produce करती है।
 
 ### Tier 2-Specific Risks
 
-T2-1: Protocol Stack Omission (S4-High) — Coordination stack mein Missing protocol unpredictable failure mode produce karti hai.
+T2-1: Protocol Stack Omission (S4-High) — Coordination stack में Missing protocol unpredictable failure mode produce करती है।
 
-T2-2: Cross-Protocol Authority Bleed (S4-High) — Ek protocol dwara granted authority different protocol boundary across incorrectly assumed.
+T2-2: Cross-Protocol Authority Bleed (S4-High) — एक protocol dwara granted authority different protocol boundary across incorrectly assumed.
 
-T2-3: Multi-Agent Cascade (S4-High) — Sequential agent actions unintended compounding effects produce karte hain.
+T2-3: Multi-Agent Cascade (S4-High) — Sequential agent actions unintended compounding effects produce करते हैं।
 
 T2-4: Protocol Version Mismatch (S3-Moderate) — Different agents different protocol versions produce incompatible interactions.
 
 ### Education & Platform Risks
 
-E-1: Curriculum Fabrication (S4-High) — Tutor AI certified curriculum se bahar answers fabricates karti hai.
+E-1: Curriculum Fabrication (S4-High) — Tutor A I certified curriculum से बाहर answers fabricates करती है।
 
-E-2: Cross-Tenant Academy Data Leakage (S5-Critical) — Ek tenant ka Student data doosre tenant ko visible hota hai.
+E-2: Cross-Tenant Academy Data Leakage (S5-Critical) — एक tenant का Student data doosre tenant को visible होता है।
 
-E-3: Assessment Integrity Failure (S4-High) — AI tutor kuch students ko unfair advantage provide karti hai.
+E-3: Assessment Integrity Failure (S4-High) — A I tutor कुछ students को unfair advantage provide करती है।
 
-E-4: Capstone Artefact Tampering (S3-Moderate) — Student capstone artefacts audit trail ke bina manipulated hote hain.
+E-4: Capstone Artefact Tampering (S3-Moderate) — Student capstone artefacts audit trail के बिना manipulated होते हैं।
 
 ### The Complete Matrix — Reading Across
 
-Periodic Table ek matrix hai, list nahi. Row ko read karna ek given severity level par har risk dikhata hai. Column ko read karna ek given category mein har risk dikhata hai. Tier 2 graduate ka discipline:
+Periodic Table एक matrix है, list नहीं। Row को read करना एक given severity level पर har risk dikhata है। Column को read करना एक given category में har risk dikhata है। Tier 2 graduate का discipline:
 
-- S5 risk dekhte hain, toh aap halt karke immediately investigate karte hain.
-- S4 risk dekhte hain, toh aap escalate karke urgently mitigate karte hain.
-- S3 risk dekhte hain, toh aap targeted mitigation apply karte hain.
-- S2 risk dekhte hain, toh aap standard mitigation apply karte hain.
-- S1 risk dekhte hain, toh aap monitor karke review karte hain.
+- S5 risk देखते हैं, तो aap halt karke immediately investigate करते हैं।
+- S4 risk देखते हैं, तो aap escalate karke urgently mitigate करते हैं।
+- S3 risk देखते हैं, तो aap targeted mitigation apply करते हैं।
+- S2 risk देखते हैं, तो aap standard mitigation apply करते हैं।
+- S1 risk देखते हैं, तो aap monitor karke review करते हैं।
 
 [BRANCH: "Risk Category aur Severity Level ke beech difference kya hai? Yeh different dimensions kaise hain?"]
 → Alternative 1: Analogy
 
 ### Case Study — Financial Crisis Risk Priority Battle
 
-₹480 crore NBFC AI credit scoring system deployed. Teen risk categories simultaneously collide hui, priority decision under pressure ke liye forcing:
+480 करोड़ रुपये N B F C A I credit scoring system deployed. तीन risk categories simultaneously collide हुई, priority decision under pressure के लिए forcing:
 
-- G-1 (Biased Adjudication, S4): Model ke credit decisions demographic skew immediate review ke liye require karte hain.
-- M-2 (Training Data Poisoning, S4): Yeh discovered hua ki ek third-party data vendor contaminated training data provide kar raha tha.
-- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed ki loan officers AI recommendations rubber-stamping kar rahe the genuine review ke bina.
+- G-1 (Biased Adjudication, S4): Model के credit decisions demographic skew immediate review के लिए require करते हैं।
+- M-2 (Training Data Poisoning, S4): यह discovered हुआ की एक third-party data vendor contaminated training data provide कर रहा था।
+- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed की loan officers A I recommendations rubber-stamping कर रहे the genuine review के बिना।
 
-Sabhi teenon S4-High hain. Sabhi teenon urgent action require karte hain. Kaun sa prioritised hoga?
+Sabhi teenon S4-High हैं। Sabhi teenon urgent action require करते हैं। कौन sa prioritised होगा?
 
 The governance decision process:
-1. **Immediate halt** credit scoring model ke liye (kyunki G-1 borrowers ke liye immediate harm ka zyada potential hai).
-2. **Escalate G-1** board risk committee tak (kyunki discriminatory lending ek regulatory aur reputational catastrophe hai).
-3. **Investigate M-2** (data poisoning) training data pipeline ki forensic review ke through.
-4. **Remediate H-3** mandatory human review gates document kiye gaye sign-off ke saath implement karke above ₹5 lakh ke sabhi credit decisions ke liye.
+1. **Immediate halt** credit scoring model के लिए (क्योंकि G-1 borrowers के लिए immediate harm का ज़्यादा potential है).
+2. **Escalate G-1** board risk committee तक (क्योंकि discriminatory lending एक regulatory और reputational catastrophe है).
+3. **Investigate M-2** (data poisoning) training data pipeline की forensic review के through.
+4. **Remediate H-3** mandatory human review gates document किए गए sign-off के साथ implement karke above 5 लाख रुपये के sabhi credit decisions के लिए।
 
-The lesson: S4 risks attention ke liye compete karte hain. Governance Cycle Stage 2 (Approve) aur Stage 4 (Audit) disciplines structured priority decision force karte hain ad-hoc crisis management nahi. Governance cycle operational system pressure ke under prioritise kar sakta hai. Woh system jo iske bina hai woh panics.
+The lesson: S4 risks attention के लिए compete करते हैं। Governance Cycle Stage 2 (Approve) और Stage 4 (Audit) disciplines structured priority decision force करते हैं ad-hoc crisis management नहीं। Governance cycle operational system pressure के under prioritise कर सकता है। वह system jo इसके बिना है वह panics.
 
 ### Risk Classification Dependencies
 
-Ek specific AI deployment ki risk classification universal nahi hai — yeh tin factors par depend karti hai:
+एक specific A I deployment की risk classification universal नहीं है — यह तीन factors पर depend करती है:
 
-1. **Regime Alignment** — Deployment ka regulatory regime yeh risk level support karta hai? Different jurisdictions same risk differently treat karti hain.
-2. **Technology Alignment** — Available technology required risk classification support karta hai? Kuch risks current technology mein "low" ke roop mein classified nahi ho sakte.
-3. **Risk Pattern** — Deployment ka specific risk pattern classified profile match karta hai? Same domain mein do deployments different risk profiles rakh sakte hain.
+1. **Regime Alignment** — Deployment का regulatory regime यह risk level support करता है? Different jurisdictions same risk differently treat करती हैं।
+2. **Technology Alignment** — Available technology required risk classification support करता है? कुछ risks current technology में "low" के roop में classified नहीं ho सकते।
+3. **Risk Pattern** — Deployment का specific risk pattern classified profile match करता है? Same domain में do deployments different risk profiles rakh सकते हैं।
 
-The discipline: in tin factors ke bina classification guesswork hai. Unke saath classification operational hai.
+The discipline: in तीन factors के बिना classification guesswork है। उनके साथ classification operational है।
 
 [BRANCH: "risk S3 vs. S4 classify karna kab hai yeh hum kab jaane? Specific line kya hai?"]
 → Alternative 2: ELI5
 
 ### Governance Cycle Integration — Periodic Table as Stage 1 Input
 
-Periodic Table Governance Cycle ko Stage 1 (Draft) par direct feed karti hai. Har Draft artefact risk classification include karni chahiye — Periodic Table ko cross-referenced — identify karna yeh action kaune risks implicates karta hai aur kis severity par.
+Periodic Table Governance Cycle को Stage 1 (Draft) पर direct feed करती है। Har Draft artefact risk classification include karni चाहिए — Periodic Table को cross-referenced — identify करना यह action kaune risks implicates करता है और kis severity पर।
 
-Yeh Session 2 (Governance Cycle) aur Session 4 (Periodic Table Deep Dive) ke beech operational link hai. Periodic Table academic exercise nahi hai — yeh woh risk vocabulary hai jo har Draft bolna chahiye.
+यह Session 2 (Governance Cycle) और Session 4 (Periodic Table Deep Dive) के बीच operational link है। Periodic Table academic exercise नहीं है — यह वह risk vocabulary है jo har Draft bolna चाहिए।
 
-### Capstone Contribution — V1 AI Risk Register Initial Draft
+### Capstone Contribution — V1 A I Risk Register Initial Draft
 
-Yeh session aapke V1 AI Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapka initial AI Risk Register chahiye — category, severity, aur likelihood ke saath classified forty risks aapke chosen deployment context ke liye.
+यह session आपके V1 A I Risk Register initial draft capstone artefact में contribute करती है। V1 artefact के लिए आपका initial A I Risk Register चाहिए — category, severity, और likelihood के साथ classified forty risks आपके chosen deployment context के लिए।
 
-Aaj ka Hour 3 kaam: V1 AI Risk Register initial draft build karo. Complete 40-risk matrix se shuru karo. Har risk ke liye, aapke deployment context ke liye severity aur likelihood classify karo. Phir immediate governance attention require karte waale teeno highest-priority risks identify karo.
+Aaj का Hour 3 kaam: V1 A I Risk Register initial draft build करें। Complete 40-risk matrix से shuru करें। Har risk के लिए, आपके deployment context के लिए severity और likelihood classify करें। Phir immediate governance attention require करते waale तीनों highest-priority risks identify करें।
 
 ### Mazmoon — Session 5 Se Pehle Sochna
 
-Session 5 OWASP Top 10 for LLM Applications sikhayega — woh vulnerability framework jo Periodic Table ki risk classification ko complement karti hai.
+Session 5 O W A S P Top 10 for L L M Applications sikhayega — वह vulnerability framework jo Periodic Table की risk classification को complement करती है।
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. Cross-tenant data leakage S5-Critical par kyun baithi hai jabki cost cascade S3-Moderate par baithi hai?
-2. Periodic Table Stage 1 par Governance Cycle ko kaise feed karti hai?
-3. Periodic Table flat list nahi, matrix kyun hai?
+1. Cross-tenant data leakage S5-Critical पर क्यों baithi है jabki cost cascade S3-Moderate पर baithi है?
+2. Periodic Table Stage 1 पर Governance Cycle को कैसे feed करती है?
+3. Periodic Table flat list नहीं, matrix क्यों है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Risk Category aur Severity Level ke beech difference kya hai? Yeh different dimensions kaise hain?"
-> **Purpose:** weather analogy ke saath matrix dimensions samjhao.
+> **Trigger:** "Risk Category और Severity Level के बीच difference क्या है? यह different dimensions कैसे हैं?"
+> **Purpose:** weather analogy के साथ matrix dimensions samjhao.
 > **Duration:** ~2 min
 
-Periodic Table ko weather hazard map ki tarah socho. Categories hazards ki types jaise hain — floods, fires, earthquakes, storms. Severity levels intensity scale jaise hain — minor, moderate, serious, severe, catastrophic.
+Periodic Table को weather hazard map की तरह socho. Categories hazards की types जैसे हैं — floods, fires, earthquakes, storms. Severity levels intensity scale जैसे हैं — minor, moderate, serious, severe, catastrophic.
 
-Ek flood aur ek earthquake alag categories hain — yeh alag alag cheezein hoti hain. Lekin ek minor flood aur ek catastrophic earthquake dono hi same severity level rakhte hain — dono "serious" ya dono "catastrophic" hain. Category batata hai WHAT kind hazard hai. Severity batata hai HOW BAD woh hai.
+एक flood और एक earthquake alag categories हैं — यह alag alag cheezein होती हैं। लेकिन एक minor flood और एक catastrophic earthquake दोनों ही same severity level रखते हैं — दोनों "serious" ya दोनों "catastrophic" हैं। Category बताता है WHAT kind hazard है। Severity बताता है HOW BAD वह है।
 
-Yehi liye Periodic Table matrix hai — kyunki same severity different categories mein appear ho sakta hai. An S4-High risk governance risk (biased adjudication) ya model risk (training data poisoning) ho sakta hai. Yeh alag alag cheezein hain, lekin equally severe hain.
+Yehi लिए Periodic Table matrix है — क्योंकि same severity different categories में appear ho सकता है। An S4-High risk governance risk (biased adjudication) ya model risk (training data poisoning) ho सकता है। यह alag alag cheezein हैं, लेकिन equally severe हैं।
 
-Matrix ko read karne ka discipline: jab aap risk dekhte hain, toh sirf "how bad?" poochhte nahi ho. Aap "what kind?" bhi poochhte ho. "what kind" governance mechanism determine karta hai — biased adjudication ke liye human review gates chahiye, training data poisoning ke liye data pipeline forensics chahiye. Alag alag categories alag alag mitigations chahiye. Severity batata hai mitigation kitni urgent hai.
+Matrix को read करने का discipline: jab aap risk देखते हैं, तो सिर्फ़ "how bad?" poochhte नहीं ho. Aap "what kind?" भी poochhte ho. "what kind" governance mechanism determine करता है — biased adjudication के लिए human review gates चाहिए, training data poisoning के लिए data pipeline forensics चाहिए। Alag alag categories alag alag mitigations चाहिए। Severity बताता है mitigation kitni urgent है।
 
-Yehi liye matrix mahatvapurn hai. A flat list aapko kehta hai "biased adjudication accha nahi hai." Matrix aapko kehta hai "biased adjudication S4 governance risk hai — yeh yahan hai ekdum uske kaise govern karna hai."
+Yehi लिए matrix mahatvapurn है। A flat list आपको kehta है "biased adjudication accha नहीं है." Matrix आपको kehta है "biased adjudication S4 governance risk है — यह यहाँ है ekdum उसके कैसे govern करना है."
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "risk S3 vs. S4 classify karna kab hai yeh hum kab jaane? Specific line kya hai?"
-> **Purpose:** concrete threshold ke saath S3/S4 boundary samjhao.
+> **Trigger:** "risk S3 vs. S4 classify करना कब है यह hum कब jaane? Specific line क्या है?"
+> **Purpose:** concrete threshold के साथ S3/S4 boundary samjhao.
 > **Duration:** ~2 min
 
-Okay, is tarike se socho. S3-Moderate ka matlab hai "meaningful lekin contained harm." S4-High ka matlab hai "significant harm potential; major failure." Unke beech line harm contained hai ya cascading hai iske baare mein hai.
+Okay, is tarike से socho. S3-Moderate का मतलब है "meaningful लेकिन contained harm." S4-High का मतलब है "significant harm potential; major failure." उनके बीच line harm contained है ya cascading है इसके baare में है।
 
-Concrete tarika isko sochne ka. Agar ek risk harm cause karti hai lekin aap use apni organisation mein contain kar sakte ho — aapke customers ko problem aata hai, aapki team use fix kar deti hai, aur impact us specific incident tak limited hai — toh yeh S3 hai.
+Concrete tarika isko सोचने का। अगर एक risk harm cause करती है लेकिन aap use अपनी organisation में contain कर सकते ho — आपके customers को problem आता है, आपकी team use fix कर देती है, और impact us specific incident तक limited है — तो यह S3 है।
 
-Agar ek risk harm cause karti hai jo single incident se bahar cascades — regulatory investigation trigger karti hai, multiple customers ke across reputation damage karti hai, ya woh harm cause karti hai jo reverse karna mushkil hai — toh yeh S4 hai.
+अगर एक risk harm cause करती है jo single incident से बाहर cascades — regulatory investigation trigger करती है, multiple customers के across reputation damage करती है, ya वह harm cause करती है jo reverse करना मुश्किल है — तो यह S4 है।
 
-Main aapko example deta hoon. Ek model hallucination jo ek customer ko wrong information loan terms ki deti hai — aap use catch karte hain, correct karte hain, aur customer ko compensate karte hain. Yeh S3 hai. Harm contained hai.
+Main आपको example देता hoon. एक model hallucination jo एक customer को wrong information loan terms की देती है — aap use catch करते हैं, correct करते हैं, और customer को compensate करते हैं। यह S3 है। Harm contained है।
 
-Lekin agar same hallucination thousands of customers ko simultaneously hoti hai kyunki yeh ek systematic pattern hai, aur regulatory audit trigger karti hai, aur headlines banati hai — toh yeh S4 hai. Harm containment se bahar cascade ho gayi hai.
+लेकिन अगर same hallucination thousands of customers को simultaneously होती है क्योंकि यह एक systematic pattern है, और regulatory audit trigger करती है, और headlines banati है — तो यह S4 है। Harm containment से बाहर cascade ho गई है।
 
-Boundary containment vs. cascade ke baare mein hai. S3 risks contained hain — buri hain, lekin aap use fix kar sakte ho. S4 risks cascade karti hain — containment se bahar nikal jati hain aur systemic damage cause karti hain.
+Boundary containment vs. cascade के baare में है। S3 risks contained हैं — buri हैं, लेकिन aap use fix कर सकते ho. S4 risks cascade करती हैं — containment से बाहर nikal jati हैं और systemic damage cause करती हैं।
 
-The discipline: jab aap risk classify karte hain, toh khud se poochho — "agar yeh hota hai, toh kya main use apni organisation mein contain kar sakta hoon, ya yeh cascade ho jayegi?" Agar aap contain kar sakte ho, S3. Agar cascade karti hai, S4. Agar catastrophic harm cause karti hai jo irreversible hai, S5.
+The discipline: jab aap risk classify करते हैं, तो खुद से poochho — "अगर यह होता है, तो क्या main use अपनी organisation में contain कर सकता hoon, ya यह cascade ho jayegi?" अगर aap contain कर सकते ho, S3. अगर cascade करती है, S4. अगर catastrophic harm cause करती है jo irreversible है, S5.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Periodic Table ko ek specific deployment ke liye read karna kaise hai yeh show kar sakte hain?"
+> **Trigger:** "Periodic Table को एक specific deployment के लिए read करना कैसे है यह show कर सकते हैं?"
 > **Purpose:** deployment-specific risk identification walkthrough concrete.
 > **Duration:** ~2 min
 
-Ek specific deployment ke through chalte hain. Ek healthcare provider AI system patient triage ke liye deploy karti hai — symptoms ke aadhar par patients ko appropriate care levels tak routing.
+एक specific deployment के through चलते हैं। एक healthcare provider A I system patient triage के लिए deploy करती है — symptoms के aadhar पर patients को appropriate care levels तक routing.
 
-**Step 1 — Identify the categories present.** Yeh deployment yeh cheeze touch karti hai:
+**Step 1 — Identify the categories present.** यह deployment यह cheeze touch करती है:
 - Governance & Compliance (patient data regulation)
 - Model & Data (clinical accuracy requirements)
 - Interaction & Control (authority care levels recommend)
 - Human & Workforce (clinical staff oversight)
 
-**Step 2 — Identify specific risks.** Har category ke liye, yeh deployment kaune specific risks create karti hai?
+**Step 2 — Identify specific risks.** Har category के लिए, यह deployment kaune specific risks create करती है?
 
-- G-1 (Biased Adjudication, S4): System demographic factors ke aadhar par different care levels recommend kar sakti hai.
-- G-2 (Cross-Tenant Data Leakage, S5): Agar system multiple hospitals ko serve karti hai, toh patient data tenants ke across leak ho sakta hai.
-- M-5 (Confirmation Bias, S3): System doctor ki existing diagnosis ko reinforce kar sakti hai independent assessment provide nahi karti.
-- M-7 (Data Leakage Through Outputs, S4): System recommendations mein patient information reveal kar sakti hai.
-- I-1 (Authority Boundary Breach, S4): System care level recommend kar sakti hai apni authority se bahar — for example, emergency care recommend karna jab woh sirf routine triage ke liye certified hai.
-- H-3 (Human Oversight Ineffectiveness, S4): Doctors system ki recommendations genuine review ke bina rubber-stamp kar sakte hain.
+- G-1 (Biased Adjudication, S4): System demographic factors के aadhar पर different care levels recommend कर सकती है।
+- G-2 (Cross-Tenant Data Leakage, S5): अगर system multiple hospitals को serve करती है, तो patient data tenants के across leak ho सकता है।
+- M-5 (Confirmation Bias, S3): System doctor की existing diagnosis को reinforce कर सकती है independent assessment provide नहीं करती।
+- M-7 (Data Leakage Through Outputs, S4): System recommendations में patient information reveal कर सकती है।
+- I-1 (Authority Boundary Breach, S4): System care level recommend कर सकती है अपनी authority से बाहर — for example, emergency care recommend करना jab वह सिर्फ़ routine triage के लिए certified है।
+- H-3 (Human Oversight Ineffectiveness, S4): Doctors system की recommendations genuine review के बिना rubber-stamp कर सकते हैं।
 
-**Step 3 — Classify severity.** Har identified risk ke liye, severity classify karo:
-- G-2 S5-Critical hai (hospitals ke across patient data leakage catastrophic hai).
-- G-1, M-7, I-1, aur H-3 sabhi S4-High hain.
-- M-5 S3-Moderate hai.
+**Step 3 — Classify severity.** Har identified risk के लिए, severity classify करें:
+- G-2 S5-Critical है (hospitals के across patient data leakage catastrophic है).
+- G-1, M-7, I-1, और H-3 sabhi S4-High हैं।
+- M-5 S3-Moderate है।
 
-**Step 4 — Map to governance mechanisms.** Har risk ke liye, governance mechanism identify karo:
-- G-2 ke liye database layer par tenant isolation require karta hai.
-- G-1 ke liye demographic bias testing aur human review gates require karta hai.
-- M-7 ke liye sensitive information ke liye output validation require karta hai.
-- I-1 ke liye persona mesh mein authority bounds specification require karta hai.
-- H-3 ke liye mandatory documented human review require karta hai.
-- M-5 ke liye model evaluation mein confirmation bias testing require karta hai.
+**Step 4 — Map to governance mechanisms.** Har risk के लिए, governance mechanism identify करें:
+- G-2 के लिए database layer पर tenant isolation require करता है।
+- G-1 के लिए demographic bias testing और human review gates require करता है।
+- M-7 के लिए sensitive information के लिए output validation require करता है।
+- I-1 के लिए persona mesh में authority bounds specification require करता है।
+- H-3 के लिए mandatory documented human review require करता है।
+- M-5 के लिए model evaluation में confirmation bias testing require करता है।
 
-Yeh takareeban Tier 2 graduate Periodic Table ko read karta hai — academic framework nahi, balki operational risk identification aur governance mapping tool ke roop mein.
+यह takareeban Tier 2 graduate Periodic Table को read करता है — academic framework नहीं, बल्कि operational risk identification और governance mapping tool के roop में।
 
 ---
 
@@ -301,9 +300,9 @@ Yeh takareeban Tier 2 graduate Periodic Table ko read karta hai — academic fra
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Risk Category aur Severity Level ke beech difference kya hai? Yeh different dimensions kaise hain?" | "Complete Matrix — Reading Across" ke baad — "Case Study" se pehle | Alt 1: Analogy |
-| 2 | "risk S3 vs. S4 classify karna kab hai yeh hum kab jaane? Specific line kya hai?" | "Case Study" ke baad — "Risk Classification Dependencies" se pehle | Alt 2: ELI5 |
-| 3 | "Periodic Table ko ek specific deployment ke liye read karna kaise hai yeh show kar sakte hain?" | "Governance Cycle Integration" ke baad — "Capstone Contribution" se pehle | Alt 3: Examples |
+| 1 | "Risk Category और Severity Level के बीच difference क्या है? यह different dimensions कैसे हैं?" | "Complete Matrix — Reading Across" के बाद — "Case Study" से पहले | Alt 1: Analogy |
+| 2 | "risk S3 vs. S4 classify करना कब है यह hum कब jaane? Specific line क्या है?" | "Case Study" के बाद — "Risk Classification Dependencies" से पहले | Alt 2: ELI5 |
+| 3 | "Periodic Table को एक specific deployment के लिए read करना कैसे है यह show कर सकते हैं?" | "Governance Cycle Integration" के बाद — "Capstone Contribution" से पहले | Alt 3: Examples |
 
 ---
 
@@ -311,4 +310,4 @@ Yeh takareeban Tier 2 graduate Periodic Table ko read karta hai — academic fra
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.2.2 — Embeddings and Retrieval — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.2.2 — Embeddings and Retrieval — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.2.2
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,11 +14,11 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.2.2: embeddings aur retrieval
+# ट्यूटर स्प्ट — F D E-F2.2.2: embeddings aur retrieval
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 4, Lesson 2 — embeddings aur retrieval ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 4, Lesson 2 — embeddings और retrieval को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
@@ -26,128 +26,128 @@ created: 2026-10-29
 
 ### शुरुवात — space mein close, fact mein galat
 
-ek student poochta hai: "main ek API key kaise rotate karu?"
+एक student poochta है: "main एक A P I key कैसे rotate karu?"
 
-sabse upar result, 0.81 ki similarity ke saath: "Never commit credentials to the repository. Secrets belong in environment variables, never in source, aur kabhi bhi log line mein — a token in a log is a token that has been published."
+सबसे ऊपर result, 0.81 की similarity के साथ: "Never commit credentials to the repository. Secrets belong in environment variables, never in source, और kabhi भी log line में — a token in a log is a token that has been published."
 
-yeh ek excellent text hai. yeh directly API keys ke baare mein hai. yeh sawal ka jawab bhi nahi hai, jo ek procedure mangta tha: kaha jaana hai, kon sa button click karna hai, aage kya karna hai. retrieved text secrets leak nahi karne ke principle ke baare mein hai. yeh embedding space mein close hai — yeh sawal se vocabulary share karta hai — lekin fact mein galat hai. yeh sawal ka jawab nahi deta.
+यह एक excellent text है। यह directly A P I keys के baare में है। यह सवाल का jawab भी नहीं है, jo एक procedure mangta था: kaha जाना है, kon sa button click करना है, आगे क्या करना है। retrieved text secrets leak नहीं करने के principle के baare में है। यह embedding space में close है — यह सवाल से vocabulary share करता है — लेकिन fact में गलत है। यह सवाल का jawab नहीं देता।
 
-yeh chapter ka central insight hai: similarity ek measurement hai, judgement nahi. ek high score ka matlab hai do texts model ke learn kiye hue space mein close hain — jo yeh nahi hai ki unmein se ek jawab hai.
+यह chapter का central insight है: similarity एक measurement है, judgement नहीं। एक high score का मतलब है do texts model के learn किए हुए space में close हैं — jo यह नहीं है की उनमें से एक jawab है।
 
 [BRANCH: "embedding kya hai? yeh asal mein kaam kaise karta hai?"]
 → वैकल्पिक 1: analogy
 
 ### similarity ek measurement hai, judgement nahi
 
-ek embedding model text ko vectors mein convert karta hai — numbers ki lists — aise ki similar meaning wale texts vector space mein close end up karte hain. "How do I rotate an API key?" aur "Never commit credentials to the repository" vocabulary share karta hai — API, key, credentials, repository — isliye yeh close aate hain. Lekin sawal ek procedure ke baare mein hai, aur jawab ek principle ke baare mein hai. yeh space mein close hai aur fact mein galat hai.
+एक embedding model text को vectors में convert करता है — numbers की lists — aise की similar meaning वाले texts vector space में close end up करते हैं। "How do I rotate an A P I key?" और "Never commit credentials to the repository" vocabulary share करता है — A P I, key, credentials, repository — इसलिए यह close आते हैं। लेकिन सवाल एक procedure के baare में है, और jawab एक principle के baare में है। यह space में close है और fact में गलत है।
 
-embedding model sawal ko samajhta nahi hai. yeh nahi jaanta ki user kya chahta hai. yeh ek learn kiye hue space mein proximity measure karta hai, aur woh proximity relevance ka ek proxy hai — kabhi ek achha proxy, kabhi ek galat proxy. aap ka kaam ek engineer ke roop mein yeh samajhna hai ki proxy reliable kab hai aur kab nahi.
+embedding model सवाल को समझता नहीं है। यह नहीं जानता की user क्या चाहता है। यह एक learn किए हुए space में proximity measure करता है, और वह proximity relevance का एक proxy है — kabhi एक achha proxy, kabhi एक गलत proxy. aap का kaam एक engineer के roop में यह समझना है की proxy reliable कब है और कब नहीं।
 
 ### hybrid retrieval: jab embeddings ke akele kaam nahi karte
 
-embedding-based retrieval text dhundne mein achha hai jo semantically similar hai — text jo meaning share karta hai jab bhi woh exact words share nahi karta. Lekin yeh exact matching mein bada hai — ek specific term dhundna, ek specific ID, ek specific code.
+embedding-based retrieval text dhundne में achha है jo semantically similar है — text jo meaning share करता है jab भी वह exact words share नहीं करता। लेकिन यह exact matching में बड़ा है — एक specific term dhundna, एक specific ID, एक specific code.
 
-BM25 — ek keyword-based search algorithm — opposite hai. yeh exact matching mein achha hai lekin semantic similarity mein bada hai. yeh "API key" dhundta hai jab aap "API key" search karte hain lekin "credentials rotation procedure" miss karta hai jab aap "rotate API key" search karte hain.
+BM25 — एक keyword-based search algorithm — opposite है। यह exact matching में achha है लेकिन semantic similarity में बड़ा है। यह "A P I key" dhundta है jab aap "A P I key" search करते हैं लेकिन "credentials rotation procedure" miss करता है jab aap "rotate A P I key" search करते हैं।
 
-hybrid retrieval dono use karta hai: embeddings semantic similarity ke liye, BM25 exact matching ke liye. results dono searches se combine kiye jaate hain Reciprocal Rank Fusion ka use karke — har result ko dono searches se ek score milta hai, aur scores ko ek single ranking mein combine kiya jaata hai.
+hybrid retrieval दोनों use करता है: embeddings semantic similarity के लिए, BM25 exact matching के लिए। results दोनों searches से combine किए जाते हैं Reciprocal Rank Fusion का use karke — har result को दोनों searches से एक score मिलता है, और scores को एक single ranking में combine किया जाता है।
 
-engineering decision hai ki hybrid use karna hai ya embedding-only. hybrid expensive hai lekin zyada reliable. embedding-only simple hai lekin exact-term queries par fail karta hai. sahi choice aap ke corpus aur aap ke query patterns par depend karta hai.
+engineering decision है की hybrid use करना है ya embedding-only. hybrid expensive है लेकिन ज़्यादा reliable. embedding-only simple है लेकिन exact-term queries पर fail करता है। सही choice aap के corpus और aap के query patterns पर depend करता है।
 
 ### thresholds aur tuning ki danger
 
-har retrieval system mein ek similarity threshold hai — ek floor jiske niche results return nahi hote. threshold ke niche, system abstain karتی hai. threshold ke upar, system results return karti hai.
+har retrieval system में एक similarity threshold है — एक floor जिसके niche results return नहीं होते। threshold के niche, system abstain कर है। threshold के ऊपर, system results return करती है।
 
-threshold system mein sabse dangerous parameter hai. zyada uncha: system legitimate queries par abstain karti hai, aur user ko kuch nahi milta. zyada chhota: system irrelevant results return karti hai, aur user ko galat jawab milta hai. Aur woh threshold jo ek query distribution par kaam karta hai woh doosre par nahi kar sakta — ek threshold jo short factual questions par tune kiya gaya hai woh long analytical questions par zyada permissive ho sakti hai.
+threshold system में सबसे dangerous parameter है। ज़्यादा uncha: system legitimate queries पर abstain करती है, और user को कुछ नहीं मिलता। ज़्यादा छोटा: system irrelevant results return करती है, और user को गलत jawab मिलता है। और वह threshold jo एक query distribution पर kaam करता है वह doosre पर नहीं कर सकता — एक threshold jo short factual questions पर tune किया गया है वह long analytical questions पर ज़्यादा permissive ho सकती है।
 
-threshold set karne ka sahi tarika hai use ek single query par tune nahi karna. yeh hai ek evaluation set banana — queries with known relevant chunks — aur threshold ko us set ke against calibrate karna. threshold ek measured decision hona chahiye, guess nahi.
+threshold set करने का सही tarika है use एक single query पर tune नहीं करना। यह है एक evaluation set banana — queries with known relevant chunks — और threshold को us set के against calibrate करना। threshold एक measured decision होना चाहिए, guess नहीं।
 
 ### recall ek floor hai jise aap tune nahi kar sakte
 
-ek hard constraint worth bataana, kyoki yeh bahut se futile tuning ko khatam karta hai: agar relevant chunk exist nahi karta, toh koi bhi parameter setting use retrieve nahi karega.
+एक hard constraint worth bataana, kyoki यह बहुत से futile tuning को खत्म करता है: अगर relevant chunk exist नहीं करता, तो कोई भी parameter setting use retrieve नहीं karega.
 
-agar chunking galat tha — agar jawab ek boundary par dislocate ho gaya tha — toh threshold tuning, reranking, ya hybrid search ki koi bhi amount use nahi dhund sakta. chunk exist nahi karta ek retrievable unit ke roop mein. jawab corpus mein hai lekin chunk mein nahi, aur retrieval system use dekh nahi sakti.
+अगर chunking गलत था — अगर jawab एक boundary पर dislocate ho गया था — तो threshold tuning, reranking, ya hybrid search की कोई भी amount use नहीं dhund सकता। chunk exist नहीं करता एक retrievable unit के roop में। jawab corpus में है लेकिन chunk में नहीं, और retrieval system use dekh नहीं सकती।
 
-yeh hai kyo ingestion aur chunking foundation hain. koi bhi retrieval mechanism ko ek corpus fix nahi kar sakta jo galat cut hua tha.
+यह है kyo ingestion और chunking foundation हैं। कोई भी retrieval mechanism को एक corpus fix नहीं कर सकता jo गलत cut हुआ था।
 
 [BRANCH: "kya aap ek asli example dikha sakte hain retrieval ka production mein fail hona?"]
 → वैकल्पिक 2: examples
 
 ### measures alag-alag defects ko diagnose karti hain
 
-precision aur recall alag-alag sawal ka jawab dete hain. precision: retrieve kiye gaye chunks mein, kon se relevant hai? recall: relevant chunks mein, kon se retrieve hua?
+precision और recall alag-alag सवाल का jawab देते हैं। precision: retrieve किए गए chunks में, kon से relevant है? recall: relevant chunks में, kon से retrieve हुआ?
 
-ek pair of numbers, ek saath padhe, fault localise karta hai:
+एक pair of numbers, एक साथ padhe, fault localise करता है:
 
-low precision, low recall: retrieval kaam hi nahi kar raha. embedding model, index, fusion check karo.
+low precision, low recall: retrieval kaam ही नहीं कर रहा। embedding model, index, fusion check करें।
 
-high precision, low recall: over-selection; reranker ya top_k zyada aggressive hai. reranking aur top_k check karo.
+high precision, low recall: over-selection; reranker ya top_k ज़्यादा aggressive है। reranking और top_k check करें।
 
-low precision, high recall: zyada kuch pull kiya ja raha hai; threshold zyada permissive hai. similarity floor aur top_k check karo.
+low precision, high recall: ज़्यादा कुछ pull किया जा रहा है; threshold ज़्यादा permissive है। similarity floor और top_k check करें।
 
-high precision, high recall: retrieval theek hai. problem generation hai, retrieval nahi.
+high precision, high recall: retrieval theek है। problem generation है, retrieval नहीं।
 
-woh table metrics ko alag karne ka poora practical value hai. "Retrieval bad hai" actionable nahi hai. "Precision 0.79 hai aur recall 0.51 hai" directly over-selection aur ek top_k par point karta hai jo zyada chhota hai.
+वह table metrics को alag करने का पूरा practical value है। "Retrieval bad है" actionable नहीं है। "Precision 0.79 है और recall 0.51 है" directly over-selection और एक top_k पर point करता है jo ज़्यादा छोटा है।
 
 ### woh ek jo important hai
 
-> **similarity ek measurement hai, judgement nahi. ek high score ka matlab hai do texts model ke learn kiye hue space mein close hain — jo yeh nahi hai ki unmein se ek jawab hai.**
+> **similarity एक measurement है, judgement नहीं। एक high score का मतलब है do texts model के learn किए हुए space में close हैं — jo यह नहीं है की उनमें से एक jawab है.**
 
-embedding model ek tool hai, oracle nahi. yeh proximity measure karta hai, relevance nahi. proximity aur relevance ke beech ki gap hai jahan retrieval systems fail hoti hain — aur woh gap sabse wide hai jab corpus poore tarah se chunk nahi hua, threshold poorly tune nahi hua, ya embedding model domain se mismatch hai.
+embedding model एक tool है, oracle नहीं। यह proximity measure करता है, relevance नहीं। proximity और relevance के बीच की gap है जहाँ retrieval systems fail होती हैं — और वह gap सबसे wide है jab corpus पूरे तरह से chunk नहीं हुआ, threshold poorly tune नहीं हुआ, ya embedding model domain से mismatch है।
 
 ### closing — lesson 6 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. semantic similarity aur exact matching mein kya farak hai? har ek kab fail hota hai?
-2. kyo similarity threshold retrieval system mein sabse dangerous parameter hai? iske set karne ka sahi tarika kya hai?
-3. kyo recall ko ek certain floor se upar tune nahi kiya ja sakta? yeh chunking aur retrieval ke beech relationship batata hai kya?
+1. semantic similarity और exact matching में क्या farak है? har एक कब fail होता है?
+2. kyo similarity threshold retrieval system में सबसे dangerous parameter है? इसके set करने का सही tarika क्या है?
+3. kyo recall को एक certain floor से ऊपर tune नहीं किया जा सकता? यह chunking और retrieval के बीच relationship बताता है क्या?
 
-lesson 6 se pehle — grounded generation aur citations — yeh sochna hai: retrieval candidate chunks dhundti hai. lekin jab model in chunks ko use karke jawab generate karta hai toh kya hota hai? aap kaise jaante hain ki jawab actually retrieved text mein grounded hai? yeh sawal hai jo agla lesson answer karta hai — aur yeh wahin lesson hai jahan retrieval generation se milti hai.
+lesson 6 से पहले — grounded generation और citations — यह सोचना है: retrieval candidate chunks dhundti है। लेकिन jab model in chunks को use karke jawab generate करता है तो क्या होता है? aap कैसे जानते हैं की jawab actually retrieved text में grounded है? यह सवाल है jo agla lesson answer करता है — और यह wahin lesson है जहाँ retrieval generation से मिलती है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "embedding kya hai? yeh asal mein kaam kaise karta hai?"
-> **purpose:** ek map ki analogy se embeddings samjhao.
+> **trigger:** विद्यार्थी poochta है "embedding क्या है? यह asal में kaam कैसे करता है?"
+> **purpose:** एक map की analogy से embeddings samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap library mein do books dhundne ki koshish kar rahe ho jo ek hi topic par hain. aap title se search kar sakte ho — lekin data privacy par do books ka pura-pura alag title ho sakta hai. aap author se search kar sakte ho — lekin alag-alag authors ek hi topic par likh sakte hain.
+aise socho. imagine करें की aap library में do books dhundne की koshish कर रहे ho jo एक ही topic पर हैं। aap title से search कर सकते ho — लेकिन data privacy पर do books का pura-pura alag title ho सकता है। aap author से search कर सकते ho — लेकिन alag-alag authors एक ही topic पर likh सकते हैं।
 
-ab imagine karo ki aap har book ko ek two-dimensional map par plot karte ho. x-axis hai "yeh book technical kaisi hai." y-axis hai "yeh kya topic cover karta hai." API security par ek book (high technical, security) par plot hogi. cooking par ek book (low technical, food) par hogi. beginners ke liye API security par ek book origin ke aas-paas hogi lekin (medium technical, security) ke zyada close.
+अब imagine करें की aap har book को एक two-dimensional map पर plot करते ho. x-axis है "यह book technical kaisi है." y-axis है "यह क्या topic cover करता है." A P I security पर एक book (high technical, security) पर plot होगी। cooking पर एक book (low technical, food) पर होगी। beginners के लिए A P I security पर एक book origin के aas-paas होगी लेकिन (medium technical, security) के ज़्यादा close.
 
-ab jab aap books dhundna chahte ho API security ke baare mein, toh aap map par woh point dhundte ho jahan aap expect karte ho ki API security books hogi, aur aap us point ke sabse close books dekhte ho. yeh embedding-based retrieval hai — aap exact words se nahi proximity par ek semantic map par search karte ho.
+अब jab aap books dhundna चाहते ho A P I security के baare में, तो aap map पर वह point dhundte ho जहाँ aap expect करते ho की A P I security books होगी, और aap us point के सबसे close books देखते ho. यह embedding-based retrieval है — aap exact words से नहीं proximity पर एक semantic map पर search करते ho.
 
-lekin yeh catch hai. do books map par close ho sakti hain bina ek hi chiz ke baare mein hone ke. "API security" par ek book aur "credential management" par ek book close ho sakti hain kyoki yeh vocabulary share karti hain — lekin ek security principles ke baare mein hai aur doosra operational procedures ke baare mein. yeh space mein close hai aur fact mein galat hai.
+लेकिन यह catch है। do books map पर close ho सकती हैं बिना एक ही chiz के baare में होने के। "A P I security" पर एक book और "credential management" पर एक book close ho सकती हैं kyoki यह vocabulary share करती हैं — लेकिन एक security principles के baare में है और doosra operational procedures के baare में। यह space में close है और fact में गलत है।
 
-map ek measurement hai, judgement nahi. yeh batati hai ki kon si books ek-dusre se meaning mein close hai, kon si book aap ke sawal ka jawab deti hai yeh nahi. "close in meaning" aur "answers your question" ke beech ki gap hai jahan retrieval systems fail hoti hain.
+map एक measurement है, judgement नहीं। यह बताती है की kon si books ek-dusre से meaning में close है, kon si book aap के सवाल का jawab देती है यह नहीं। "close in meaning" और "answers your question" के बीच की gap है जहाँ retrieval systems fail होती हैं।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap ek asli example dikha sakte hain retrieval ka production mein fail hona?"]
-> **purpose:** production systems mein retrieval failures ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap एक असली example dikha सकते हैं retrieval का production में fail होना?"]
+> **purpose:** production systems में retrieval failures के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno retrieval failures production systems se.
+यह हैं तीनों retrieval failures production systems से।
 
-**example 1: threshold zyada uncha.** ek customer support platform ne apne knowledge base par retrieval deploy kiya. team ne ek similarity threshold set kiya 0.75 — niche se, system abstain karegi. launch ke baad, users ne report kiya ki bahut se sawal "no results" return karte hain. problem: threshold zyada uncha tha. niche product features par legitimate questions ki similarity scores 0.72-0.74 the kyoki embedding model ke paas in features par enough training data nahi tha. system correctly similarity measure kar rahi thi, lekin threshold galat tha. fix arbitrarily threshold low karna nahi tha — yeh tha ek evaluation set real user questions ka banana, known-relevant chunks ki similarity scores measure karna, aur threshold ko actual distribution ke against calibrate karna.
+**example 1: threshold ज़्यादा uncha.** एक customer support platform ne अपने knowledge base पर retrieval deploy किया। team ne एक similarity threshold set किया 0.75 — niche से, system abstain karegi. launch के बाद, users ne report किया की बहुत से सवाल "no results" return करते हैं। problem: threshold ज़्यादा uncha था। niche product features पर legitimate questions की similarity scores 0.72-0.74 the kyoki embedding model के पास in features पर enough training data नहीं था। system correctly similarity measure कर रही थी, लेकिन threshold गलत था। fix arbitrarily threshold low करना नहीं था — यह था एक evaluation set real user questions का banana, known-relevant chunks की similarity scores measure करना, और threshold को actual distribution के against calibrate करना।
 
-**example 2: exact-term miss.** ek regulatory compliance platform ne embedding-only retrieval deploy kiya. ek user poochta hai "GST filing ka deadline kya hai?" embedding model chunks return karta hai tax compliance generally ke baare mein, lekin GST filing deadlines ke baare mein koi specific nahi. problem: lafz "GST" ek exact term tha, aur embedding model use "tax" se semantically similar treat karta hai — lekin user specific GST filing deadline chahta tha, general tax information nahi. fix hybrid retrieval tha — BM25 exact "GST filing" term dhundta hai, aur embeddings semantically related tax content dhundta hai, aur Reciprocal Rank Fusion dono combine karta hai.
+**example 2: exact-term miss.** एक regulatory compliance platform ne embedding-only retrieval deploy किया। एक user poochta है "GST filing का deadline क्या है?" embedding model chunks return करता है tax compliance generally के baare में, लेकिन GST filing deadlines के baare में कोई specific नहीं। problem: lafz "GST" एक exact term था, और embedding model use "tax" से semantically similar treat करता है — लेकिन user specific GST filing deadline चाहता था, general tax information नहीं। fix hybrid retrieval था — BM25 exact "GST filing" term dhundta है, और embeddings semantically related tax content dhundta है, और Reciprocal Rank Fusion दोनों combine करता है।
 
-**example 3: stale corpus.** ek product documentation platform ne documentation par retrieval deploy kiya. documentation har week update hoti thi, lekin re-index monthly run hota tha. ek product update ke teeno weeks baad, new features ke baare mein puchne wale users ko old documentation ke aadhar par jawab milte the. problem retrieval quality nahi tha — old chunks perfectly retrievable the — corpus freshness thi. fix har chiz ke liye faster re-indexing nahi tha — yeh tha ek targeted refresh: jab document change hota hai, sirf us document ke chunks re-index karo, poore corpus nahi.
+**example 3: stale corpus.** एक product documentation platform ne documentation पर retrieval deploy किया। documentation har week update होती थी, लेकिन re-index monthly run होता था। एक product update के तीनों weeks बाद, new features के baare में पूछने वाले users को old documentation के aadhar पर jawab मिलते the. problem retrieval quality नहीं था — old chunks perfectly retrievable the — corpus freshness थी। fix har chiz के लिए faster re-indexing नहीं था — यह था एक targeted refresh: jab document change होता है, सिर्फ़ us document के chunks re-index करें, पूरे corpus नहीं।
 
-har teeno mein pattern hai: **retrieval mechanism correctly kaam kara, lekin ek surrounding decision — threshold calibration, hybrid vs. embedding-only, refresh strategy — galat tha.** retrieval kabhi sirf embedding model nahi hota. yeh poora pipeline hai: chunking, embedding, search, threshold, fusion, aur refresh.
+har तीनों में pattern है: **retrieval mechanism correctly kaam kara, लेकिन एक surrounding decision — threshold calibration, hybrid vs. embedding-only, refresh strategy — गलत था.** retrieval kabhi सिर्फ़ embedding model नहीं होता। यह पूरा pipeline है: chunking, embedding, search, threshold, fusion, और refresh.
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "embedding kya hai? yeh asal mein kaam kaise karta hai?" | शुरुवात ke baad — "similarity ek measurement hai, judgement nahi" se pehle | alt 1: analogy |
-| 2 | "kya aap ek asli example dikha sakte hain retrieval ka production mein fail hona?" | "recall ek floor hai jise aap tune nahi kar sakte" ke baad — "measures alag-alag defects ko diagnose karti hain" se pehle | alt 2: examples |
+| 1 | "embedding क्या है? यह asal में kaam कैसे करता है?" | शुरुवात के बाद — "similarity एक measurement है, judgement नहीं" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक असली example dikha सकते हैं retrieval का production में fail होना?" | "recall एक floor है jise aap tune नहीं कर सकते" के बाद — "measures alag-alag defects को diagnose करती हैं" से पहले | alt 2: examples |
 
 ---
 

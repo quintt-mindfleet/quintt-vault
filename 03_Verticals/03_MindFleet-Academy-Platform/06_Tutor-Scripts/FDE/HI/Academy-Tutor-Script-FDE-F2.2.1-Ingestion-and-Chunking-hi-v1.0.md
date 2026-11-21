@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.2.1 — Ingestion and Chunking — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.2.1 — Ingestion and Chunking — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.2.1
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,138 +14,138 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.2.1: ingestion aur chunking
+# ट्यूटर स्प्ट — F D E-F2.2.1: ingestion aur chunking
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 4, Lesson 1 — ingestion aur chunking ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 4, Lesson 1 — ingestion और chunking को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — jawab corpus mein tha
 
-ek student Tutor se poochta hai: "platform kya karta hai jab model provider unreachable ho?"
+एक student Tutor से poochta है: "platform क्या करता है jab model provider unreachable ho?"
 
-sahi jawab curriculum mein hai. yeh ek table row mein aata hai, ek heading ke niche failure behaviour ke baare mein, ek section mein jo retry policy bhi discuss karta hai: "Model provider unreachable — Return unavailable with a retryable marker; never fabricate."
+सही jawab curriculum में है। यह एक table row में आता है, एक heading के niche failure behaviour के baare में, एक section में jo retry policy भी discuss करता है: "Model provider unreachable — Return unavailable with a retryable marker; never fabricate."
 
-retrieval system documents fixed size se chunk karta hai — 512 tokens, har 512 tokens se upper se cut. heading ek chunk ke aakhir mein baitha hai; table doosre chunk ke shuru mein hai. student ka sawal chunk A mein heading text se match karta hai, jo heading aur uske aage ki prose retry policy ke baare mein contains karta hai. chunk A retrieve hota hai. woh row contain nahi karta.
+retrieval system documents fixed size से chunk करता है — 512 tokens, har 512 tokens से upper से cut. heading एक chunk के aakhir में baitha है; table doosre chunk के shuru में है। student का सवाल chunk A में heading text से match करता है, jo heading और उसके आगे की prose retry policy के baare में contains करता है। chunk A retrieve होता है। वह row contain नहीं करता।
 
-jawab missing nahi hai. woh dislocated hai — ek boundary par split hai jo document ko koi matlab nahi rakhta aur retrieval system ko har matlab rakhta hai. system accurate aur unhelpful dono tarike se jawab deti hai: woh retry policy describe karti hai aur kabhi nahi kehti ki provider down ho toh kya hota hai. kuch bhi error nahi hua. koi metric nahi hilaa. chunker ne galat jagah par ek cut kiya, chhah weeks pehle jab koi sawal nahi pucha tha.
+jawab missing नहीं है। वह dislocated है — एक boundary पर split है jo document को कोई मतलब नहीं रखता और retrieval system को har मतलब रखता है। system accurate और unhelpful दोनों tarike से jawab देती है: वह retry policy describe करती है और kabhi नहीं kehti की provider down ho तो क्या होता है। कुछ भी error नहीं हुआ। कोई metric नहीं hilaa. chunker ne गलत जगह पर एक cut किया, chhah weeks पहले jab कोई सवाल नहीं पूछा था।
 
 [BRANCH: "chunking kya hai? yeh itna kyo important hai?"]
 → वैकल्पिक 1: analogy
 
 ### ingestion ek decision hai, step nahi
 
-"yeh sirf documents ko vector database mein load karna hai" ek aisa sentence hai jo kafi bada retrieval ship kar chuka hai. ingestion chhah decisions karta hai, har ek saath consequences hai jo baad mein quality problems ke roop mein surface hoti hain jisper koi bhi trace nahi kar sakta.
+"यह सिर्फ़ documents को vector database में load करना है" एक aisa sentence है jo kafi बड़ा retrieval ship कर chuka है। ingestion chhah decisions करता है, har एक साथ consequences है jo बाद में quality problems के roop में surface होती हैं jisper कोई भी trace नहीं कर सकता।
 
-**admission** — corpus mein kya aa sakta hai. default banaya gaya: jo folder mein hai. consequence: confused answers, scope creep, material ka leakage jo readable nahi hona chahiye.
+**admission** — corpus में क्या aa सकता है। default बनाया गया: jo folder में है। consequence: confused answers, scope creep, material का leakage jo readable नहीं होना चाहिए।
 
-**granularity** — text kaise chunks mein cut kiya jaata hai. default banaya gaya: ek fixed character ya token count. consequence: citation lineage break hoti hai, answers apne evidence kho deti hain.
+**granularity** — text कैसे chunks में cut किया जाता है। default बनाया गया: एक fixed character ya token count. consequence: citation lineage break होती है, answers अपने evidence kho देती हैं।
 
-**metadata** — har piece ke saath kya travel karta hai. default banaya gaya: usually kuch bhi nahi. consequence: koi citation, koi filtering, koi audit, koi tarika nahi delete karne ka ek tenant ka data.
+**metadata** — har piece के साथ क्या travel करता है। default बनाया गया: usually कुछ भी नहीं। consequence: कोई citation, कोई filtering, कोई audit, कोई tarika नहीं delete करने का एक tenant का data.
 
-**refresh** — yeh kaise current rehta hai. default banaya gaya: phir se sab run karo, kabhi-kabhi. consequence: stale answers, ya ek re-index jo aapni value se zyada cost karta hai.
+**refresh** — यह कैसे current rehta है। default बनाया गया: phir से sab run करें, kabhi-kabhi. consequence: stale answers, ya एक re-index jo aapni value से ज़्यादा cost करता है।
 
-pehla sabse consequential hai aur sabse kam technical.
+pehla सबसे consequential है और सबसे कम technical.
 
 ### admission ek governance boundary hai
 
-ek retrieval system woh sabse jawab dega jo woh dekh sakta hai. toh sawal "kya ingest kiya ja sakta hai" uske barabar hai "yeh system kya bol sakta hai," aur ise policy se pehle jawab dena chahiye script se pehle.
+एक retrieval system वह सबसे jawab देगा jo वह dekh सकता है। तो सवाल "क्या ingest किया जा सकता है" उसके barabar है "यह system क्या bol सकता है," और ise policy से पहले jawab देना चाहिए script से पहले।
 
-tiin admission rules. declared scope ke saath admit karo, directory ke saath nahi — ek document ka frontmatter batana chahiye ki kon padh sakta hai, aur ingestion us declared value par filter karta hai. fail closed karo — agar scope absent ya unrecognised hai, toh document excluded hai. Aur admission ek build-time gate hai, per-query filter nahi — agar excluded material index mein aa jata hai, toh baad mein query filter mein koi bug use expose karta hai.
+tiin admission rules. declared scope के साथ admit करें, directory के साथ नहीं — एक document का frontmatter बताना चाहिए की kon padh सकता है, और ingestion us declared value पर filter करता है। fail closed करें — अगर scope absent ya unrecognised है, तो document excluded है। और admission एक build-time gate है, per-query filter नहीं — अगर excluded material index में aa jata है, तो बाद में query filter में कोई bug use expose करता है।
 
-MindFleet Academy Platform isse architecturally treat karti hai: corpus index-build time par bounded hai taaki retrieval layer physically material tak nahi pahunch sake declared scope ke bahar. ek per-query filter ek promise hai; ek index boundary ek fact hai.
+MindFleet Academy Platform इससे architecturally treat करती है: corpus index-build time पर bounded है taaki retrieval layer physically material तक नहीं pahunch sake declared scope के बाहर। एक per-query filter एक promise है; एक index boundary एक fact है।
 
 ### scaffolding ko exclude karna
 
-ek kaam ka document aksar content nahi hai. frontmatter, section rules, changelogs, maintenance notes, status blockquotes, tables of contents — sabhi ek insaan ke navigation ke liye design kiya gaya hai aur koi bhi sawal ka jawab nahi deta.
+एक kaam का document aksar content नहीं है। frontmatter, section rules, changelogs, maintenance notes, status blockquotes, tables of contents — sabhi एक insaan के navigation के लिए design किया गया है और कोई भी सवाल का jawab नहीं देता।
 
-badh kar, scaffolding subject ki vocabulary mein likha jata hai isliye yeh galat reasons par zyada achhe se retrieve hota hai. ek changelog row jismein "chunking: locked at 512 tokens" hai woh chunk sizes ke baare mein sawal se match karega aur surface hoga jaise woh explanation hai. yeh ek record hai ki ek faisla kiya gaya tha, faisle ki reasoning nahi, aur ise jawab ke roop mein quote karna bilkul wahi plausible-but-thin output hai jo pichhla chapter aap ko detect karna sikhaya.
+badh कर, scaffolding subject की vocabulary में likha jata है इसलिए यह गलत reasons पर ज़्यादा achhe से retrieve होता है। एक changelog row जिसमें "chunking: locked at 512 tokens" है वह chunk sizes के baare में सवाल से match karega और surface होगा जैसे वह explanation है। यह एक record है की एक फ़ैसला किया गया था, faisle की reasoning नहीं, और ise jawab के roop में quote करना bilkul wahi plausible-but-thin output है jo pichhla chapter aap को detect करना sikhaya.
 
 ### chunk har chiz ka unit hai
 
-jab ingestion ho jata hai, toh chunk ek saath retrieval unit, citation unit, cost unit, aur evaluation unit hai.
+jab ingestion ho jata है, तो chunk एक साथ retrieval unit, citation unit, cost unit, और evaluation unit है।
 
-retrieval unit ke roop mein: zyada bada ka matlab hai yeh broadly match karta hai aur vaguely jawab deta hai. zyada chhota ka matlab hai yeh terms match karta hai aur meaning kho deta hai. citation unit ke roop mein: ek chunk jo do sections ko span karta hai woh kisi ek ka bhi honest citation nahi kar sakta. cost unit ke roop mein: har retrieved chunk har call par pay kiya jata hai jo use retrieve karta hai. evaluation unit ke roop mein: retrieval metrics chunks par compute kiye jaate hain, isliye ek bada boundary unme invisible rehta hai.
+retrieval unit के roop में: ज़्यादा बड़ा का मतलब है यह broadly match करता है और vaguely jawab देता है। ज़्यादा छोटा का मतलब है यह terms match करता है और meaning kho देता है। citation unit के roop में: एक chunk jo do sections को span करता है वह किसी एक का भी honest citation नहीं कर सकता। cost unit के roop में: har retrieved chunk har call पर pay किया jata है jo use retrieve करता है। evaluation unit के roop में: retrieval metrics chunks पर compute किए जाते हैं, इसलिए एक बड़ा boundary unme invisible rehta है।
 
-woh last point chunking defects ko itna durable banata hai. evaluation measure karta hai ki sahi chunk retrieve hua tha. yeh aap se nahi bata sakta ki sahi chunk exist nahi karta tha kyoki document ek line pehle cut hua tha.
+वह last point chunking defects को itna durable banata है। evaluation measure करता है की सही chunk retrieve हुआ था। यह aap से नहीं bata सकता की सही chunk exist नहीं करता था kyoki document एक line पहले cut हुआ था।
 
 [BRANCH: "kya aap ek asli example dikha sakte hain bad chunking ka?"]
 → वैकल्पिक 2: examples
 
 ### tiino strategies, aur har ek kya optimize karti hai
 
-fixed-size chunking simple aur predictable hai — har 512 tokens se cut. yeh simplicity optimize karti hai lekin document structure ko ignore karti hai, isliye heading aur table alag-alag chunks mein end hui.
+fixed-size chunking simple और predictable है — har 512 tokens से cut. यह simplicity optimize करती है लेकिन document structure को ignore करती है, इसलिए heading और table alag-alag chunks में end हुई।
 
-structure-aware chunking headings, paragraphs, aur tables ko respect karti hai — yeh natural boundaries par cut karta hai. yeh semantic coherence optimize karti hai lekin document structure ko parsing ki zaroorat hai, jo sabhi formats support nahi karte.
+structure-aware chunking headings, paragraphs, और tables को respect करती है — यह natural boundaries पर cut करता है। यह semantic coherence optimize करती है लेकिन document structure को parsing की ज़रूरत है, jo sabhi formats support नहीं करते।
 
-semantic chunking embedding model khud ko use kar ke topic boundaries detect karta hai — yeh meaning mein close text ko group karta hai. yeh retrieval quality optimize karti hai lekin compute expensive hai aur reproduce consistent karna hard hai.
+semantic chunking embedding model खुद को use कर के topic boundaries detect करता है — यह meaning में close text को group करता है। यह retrieval quality optimize करती है लेकिन compute expensive है और reproduce consistent करना hard है।
 
-sahi choice aap ke document format, aap ke retrieval quality requirements, aur aap ke compute budget par depend karta hai. galat choice koi bhi choice hai jo bina soche ki ek chunk mein kya aana chahiye sawal ka jawab dene ke liye.
+सही choice aap के document format, aap के retrieval quality requirements, और aap के compute budget पर depend करता है। गलत choice कोई भी choice है jo बिना soche की एक chunk में क्या आना चाहिए सवाल का jawab dene के लिए।
 
 ### woh ek jo important hai
 
-> **jawab corpus mein tha. Woh chunk mein nahi tha. retrieval system jo kuch bhi kar sakti hai uski bounds ek insaan ke text kaise cut kiya is par hai — aur woh cut months pehle hua tha, ek script se, bina kisi ceremony ke.**
+> **jawab corpus में था। वह chunk में नहीं था। retrieval system jo कुछ भी कर सकती है उसकी bounds एक insaan के text कैसे cut किया is पर है — और वह cut months पहले हुआ था, एक script से, बिना किसी ceremony के.**
 
-ingestion ek technical step nahi hai jo interesting kaam se pehle hota hai. yeh poore retrieval pipeline mein sabse consequential design decision hai, aur yeh ek baar, early, aur rarely revisit kiya jaata hai. chunking strategy aap aaj chun rahe ho woh har ek jawab ki quality ceiling determine karti hai jo system kabhi degi.
+ingestion एक technical step नहीं है jo interesting kaam से पहले होता है। यह पूरे retrieval pipeline में सबसे consequential design decision है, और यह एक baar, early, और rarely revisit किया जाता है। chunking strategy aap aaj chun रहे ho वह har एक jawab की quality ceiling determine करती है jo system kabhi देगी।
 
 ### closing — lesson 5 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. ingestion ki chhah decisions ka naam batao. kon sa ek governance boundary hai technical nahi?
-2. kyo scaffolding ek retrieval corpus mein dangerous hai? ek record jo ki ek faisla kiya gaya tha uske beech kya farak hai aur us faisle ki reasoning?
-3. chunk ek saath retrieval unit, citation unit, cost unit, aur evaluation unit hai yeh kya matlab hai?
+1. ingestion की chhah decisions का naam batao. kon sa एक governance boundary है technical नहीं?
+2. kyo scaffolding एक retrieval corpus में dangerous है? एक record jo की एक फ़ैसला किया गया था उसके बीच क्या farak है और us faisle की reasoning?
+3. chunk एक साथ retrieval unit, citation unit, cost unit, और evaluation unit है यह क्या मतलब है?
 
-lesson 5 se pehle — embeddings aur retrieval — yeh sochna hai: chunking decide karta hai ki retrieval system kya dekh sakti hai. lekin yeh asal mein search kaise karti hai? agla lesson embeddings, similarity, aur ek text jo space mein close hai aur ek text jo jawab hai uske beech farak ke baare mein hai.
+lesson 5 से पहले — embeddings और retrieval — यह सोचना है: chunking decide करता है की retrieval system क्या dekh सकती है। लेकिन यह asal में search कैसे करती है? agla lesson embeddings, similarity, और एक text jo space में close है और एक text jo jawab है उसके बीच farak के baare में है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "chunking kya hai? yeh itna kyo important hai?"
-> **purpose:** ek book indexing ki analogy se chunking samjhao.
+> **trigger:** विद्यार्थी poochta है "chunking क्या है? यह itna kyo important है?"
+> **purpose:** एक book indexing की analogy से chunking samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap ke paas ek reference library hai — sai kare books — aur ek student koi sawal poochta hai. aap ko jaldi jawab dhundna hai.
+aise socho. imagine करें की aap के पास एक reference library है — sai kare books — और एक student कोई सवाल poochta है। aap को jaldi jawab dhundna है।
 
-ek approach: aap har book ka har page photocopy karte ho aur har photocopy ek alag folder mein daalte ho. jab student sawal poochta hai, toh aap folders mein search karte ho us page ko jo jawab contain karta hai. yeh fixed-size chunking hai — har 512 tokens, cut. simple, predictable, lekin page do folders mein split ho sakta hai, ya heading ek page par ho aur jawab doosre par.
+एक approach: aap har book का har page photocopy करते ho और har photocopy एक alag folder में daalte ho. jab student सवाल poochta है, तो aap folders में search करते ho us page को jo jawab contain करता है। यह fixed-size chunking है — har 512 tokens, cut. simple, predictable, लेकिन page do folders में split ho सकता है, ya heading एक page पर ho और jawab doosre पर।
 
-ek better approach: aap ek card catalog banate ho. har card ek book section describe karta hai — uski topic, headings, key points. jab student sawal poochta hai, toh aap pehle card catalog search karte ho, relevant section dhundte ho, aur phir specific page retrieve karte ho. yeh structure-aware chunking hai — yeh document ki natural boundaries ko respect karta hai.
+एक better approach: aap एक card catalog banate ho. har card एक book section describe करता है — उसकी topic, headings, key points. jab student सवाल poochta है, तो aap पहले card catalog search करते ho, relevant section dhundte ho, और phir specific page retrieve करते ho. यह structure-aware chunking है — यह document की natural boundaries को respect करता है।
 
-sabse achha approach: aap har book carefully padhte ho aur ek detailed index banate ho jo topics ko specific pages se map karta hai. jab student sawal poochta hai, toh index aap ko exact batata hai ki kon sa page jawab contain karta hai. yeh semantic chunking hai — yeh content khud ko use karta hai boundaries decide karne ke liye.
+सबसे achha approach: aap har book carefully padhte ho और एक detailed index banate ho jo topics को specific pages से map करता है। jab student सवाल poochta है, तो index aap को exact बताता है की kon sa page jawab contain करता है। यह semantic chunking है — यह content खुद को use करता है boundaries decide करने के लिए।
 
-woh key insight: aap ke search ki quality aap ke indexing ki quality se bounded hai. agar aap ka index galat hai — agar heading aur uska jawab alag cards par hai — toh search ki koi bhi amount jawab nahi dhund sakegi. indexing ka faisla ek baar, early kiya jaata hai, aur har baad ki search us par depend karti hai.
+वह key insight: aap के search की quality aap के indexing की quality से bounded है। अगर aap का index गलत है — अगर heading और उसका jawab alag cards पर है — तो search की कोई भी amount jawab नहीं dhund सकेगी। indexing का फ़ैसला एक baar, early किया जाता है, और har बाद की search us पर depend करती है।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap ek asli example dikha sakte hain bad chunking ka?"
-> **purpose:** production retrieval systems mein chunking failures ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap एक असली example dikha सकते हैं bad chunking का?"
+> **purpose:** production retrieval systems में chunking failures के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno chunking failures production retrieval systems se.
+यह हैं तीनों chunking failures production retrieval systems से।
 
-**example 1: split table.** ek policy management platform ne apne policy documents par retrieval system deploy kiya. documents 512 tokens par chunk kiye gaye. data retention par ek policy ke aakhir mein ek table tha jo different data types ke retention periods list karta tha. table do chunks mein split ho gaya — pehla half ek chunk mein, doosra half agle mein. jab ek user poochta hai "financial records ka retention period kya hai?", toh retrieval system woh chunk dhundta hai jo table ke pehle half ko contain karta hai, jo email aur document retention list karta hai financial records nahi. jawab accurate tha lekin incomplete — financial records row agle chunk mein tha, jo retrieve kabhi nahi hua. fix structure-aware chunking tha jo tables ko ek hi chunk mein intact rakhta hai.
+**example 1: split table.** एक policy management platform ne अपने policy documents पर retrieval system deploy किया। documents 512 tokens पर chunk किए गए। data retention पर एक policy के aakhir में एक table था jo different data types के retention periods list करता था। table do chunks में split ho गया — pehla half एक chunk में, doosra half agle में। jab एक user poochta है "financial records का retention period क्या है?", तो retrieval system वह chunk dhundta है jo table के पहले half को contain करता है, jo email और document retention list करता है financial records नहीं। jawab accurate था लेकिन incomplete — financial records row agle chunk में था, jo retrieve kabhi नहीं हुआ। fix structure-aware chunking था jo tables को एक ही chunk में intact रखता है।
 
-**example 2: orphaned heading.** ek compliance platform ne regulatory documents par retrieval deploy kiya. ek regulation mein ek section tha titled "Requirements for Data Processors" jismein detailed requirements bullet points mein list kiye gaye the. heading ek chunk ke aakhir mein aa gaya, aur bullet points agle chunk mein. jab user ne processor requirements ke baare mein pucha, toh retrieval system woh chunk dhundta hai jo heading contain karta hai lekin koi requirement nahi. yeh heading text return karta hai — "Requirements for Data Processors" — jawab ke roop mein, bina kisi content ke. user ko ek title mila bina information ke. fix tha ensure karna ki headings aur unka content ek hi chunk mein rahen.
+**example 2: orphaned heading.** एक compliance platform ne regulatory documents पर retrieval deploy किया। एक regulation में एक section था titled "Requirements for Data Processors" जिसमें detailed requirements bullet points में list किए गए the. heading एक chunk के aakhir में aa गया, और bullet points agle chunk में। jab user ne processor requirements के baare में पूछा, तो retrieval system वह chunk dhundta है jo heading contain करता है लेकिन कोई requirement नहीं। यह heading text return करता है — "Requirements for Data Processors" — jawab के roop में, बिना किसी content के। user को एक title मिला बिना information के। fix था ensure करना की headings और उनका content एक ही chunk में rahen.
 
-**example 3: changelog contamination.** ek product documentation platform ne apne documentation par retrieval deploy kiya. documentation mein ek changelog section tha jo product ki har change ko record karta tha. changelog entries product ki vocabulary mein likha gaya — "Fixed: chunking strategy now respects document structure." jab user poochta hai "chunking strategy kya hai?", toh retrieval system ek changelog entry dhundta hai chunking strategy change describe karta hai. yeh changelog entry ko jawab ke roop mein surface karta hai — lekin ek changelog entry ek record hai ki ek change kiya gaya tha, strategy ki documentation nahi. user ko ek historical note mila asli documentation ke bajaye. fix tha changelog sections ko ingestion corpus se exclude karna.
+**example 3: changelog contamination.** एक product documentation platform ne अपने documentation पर retrieval deploy किया। documentation में एक changelog section था jo product की har change को record करता था। changelog entries product की vocabulary में likha गया — "Fixed: chunking strategy now respects document structure." jab user poochta है "chunking strategy क्या है?", तो retrieval system एक changelog entry dhundta है chunking strategy change describe करता है। यह changelog entry को jawab के roop में surface करता है — लेकिन एक changelog entry एक record है की एक change किया गया था, strategy की documentation नहीं। user को एक historical note मिला असली documentation के bajaye. fix था changelog sections को ingestion corpus से exclude करना।
 
-har teeno mein pattern hai: **chunking decision yeh determine karta hai ki retrieval system kya dhund sakti hai, aur galat chunking decision ne sahi jawab ko invisible bana diya.** koi metric nahi hilaa — retrieval precision theek dikh rahi thi — kyoki evaluation measure karta hai ki sahi chunk retrieve hua tha ya nahi, yeh nahi ki sahi jawab retrieve kiye gaye chunk mein exist karta tha ya nahi.
+har तीनों में pattern है: **chunking decision यह determine करता है की retrieval system क्या dhund सकती है, और गलत chunking decision ne सही jawab को invisible bana दिया.** कोई metric नहीं hilaa — retrieval precision theek dikh रही थी — kyoki evaluation measure करता है की सही chunk retrieve हुआ था ya नहीं, यह नहीं की सही jawab retrieve किए गए chunk में exist करता था ya नहीं।
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "chunking kya hai? yeh itna kyo important hai?" | शुरुवात ke baad — "ingestion ek decision hai, step nahi" se pehle | alt 1: analogy |
-| 2 | "kya aap ek asli example dikha sakte hain bad chunking ka?" | "tiino strategies, aur har ek kya optimize karti hai" ke baad — "woh ek jo important hai" se pehle | alt 2: examples |
+| 1 | "chunking क्या है? यह itna kyo important है?" | शुरुवात के बाद — "ingestion एक decision है, step नहीं" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक असली example dikha सकते हैं bad chunking का?" | "tiino strategies, और har एक क्या optimize करती है" के बाद — "वह एक jo important है" से पहले | alt 2: examples |
 
 ---
 

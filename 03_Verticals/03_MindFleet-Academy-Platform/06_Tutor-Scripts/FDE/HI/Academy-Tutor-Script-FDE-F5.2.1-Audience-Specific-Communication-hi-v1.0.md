@@ -14,9 +14,9 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# टीचर स्क्रिप्ट — FDE-F5.2.1: audience-specific communication
+# टीचर स्क्रिप्ट — F D E-F5.2.1: audience-specific communication
 
-> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching FDE Strand F5, Unit 11, Lesson 1 — audience-specific communication सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real लगने लगता है।
+> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching F D E Strand F5, Unit 11, Lesson 1 — audience-specific communication सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real लगने लगता है।
 >
 > **कैसे उपयोग:** Main script पहले teaching है। Alternatives branching points पर trigger होते हैं, जब छात्र को अलग angle चाहिए। Code examples सभी भाषा संस्करणों में अंग्रेज़ी में हैं।
 
@@ -26,207 +26,207 @@ created: 2026-10-29
 
 ### शुरुआत — एक slide, तीन अलग-अलग briefings
 
-एक single status slide एक week में तीन rooms में shown किया जाता है। Yah कhti hai: *Core loop working end to end real data पर। Reporting में two known gaps। Pilot team के लिए ready।*
+एक single status slide एक week में तीन rooms में shown किया जाता है। Yah कhti है: *Core loop working end to end real data पर। Reporting में two known gaps। Pilot team के लिए ready।*
 
-**Sponsor "ready" सुनता है।** Woh date के लिए wait कर रहा है। Woh word board conversation में repeat करता है, reporting के sentence के बिना, क्योंकि reporting के sentence date की तरह sounded नहीं।
+**Sponsor "ready" सुनता है।** वह date के लिए wait कर रहा है। वह word board conversation में repeat करता है, reporting के sentence के बिना, क्योंकि reporting के sentence date की तरह sounded नहीं।
 
-**Operator "it will replace the thing I do" सुनता है।** Kisi ne yeh nahi kaha। Lekin "core loop working" room me jisme operator present nahi tha, manager ke medi mt shortened relay, redundancy के बारे में rumour बन jata hai — aur onboarding के दौरान operator cooperation quietly बदल jati hai।
+**Operator "it will replace the thing I do" सुनता है।** किसी ne यह नहीं kaha। लेकिन "core loop working" room me jisme operator present नहीं था, manager के medi mt shortened relay, redundancy के बारे में rumour बन jata है — और onboarding के दौरान operator cooperation quietly बदल jati है।
 
-**Engineer "two known gaps, aur pilot soon hai" sunta hai.** Woh assume karti hai ki gaps scheduled hain। Woh scheduled nahi hain; yeh discovered hain, listed hain, aur ab kisi ke plan me nahi hain, kyunki slide ne ek state describe kiya aur commitment nahi।
+**Engineer "two known gaps, और pilot soon है" sunta है.** वह assume करती है की gaps scheduled हैं। वह scheduled नहीं हैं; यह discovered हैं, listed हैं, और अब किसी के plan me नहीं हैं, क्योंकि slide ne एक state describe किया और commitment नहीं।
 
-Slide par kisi bhi sentence mein false nahi tha। Har audience use aage badhaya uske jaruri sunne ke liye, aur teenon completions incompatible the। Reconciliation, jab aayi, truth ke baare mein argument nahi thi — sabhi ne slide par abhi tak agree kiya tha — lekin teenon alag expectations ke baare mein thi jo absence me hardened ho gai thi jiske liye kisi ne likha tha person ko jo unhe hold kar raha tha।
+Slide पर किसी भी sentence में false नहीं था। Har audience use आगे badhaya उसके jaruri sunne के लिए, और teenon completions incompatible the। Reconciliation, jab आई, truth के baare में argument नहीं थी — sabhi ne slide पर abhi तक agree किया था — लेकिन teenon alag expectations के baare में थी jo absence me hardened ho gai थी जिसके लिए किसी ne likha था person को jo उन्हें hold कर रहा था।
 
-> **Failure mode kisi ek audience ko lying nahi hai। Yeh hai ek audience ko ek sachai batana uske roop mein jo dusre audience dispute karega, aur teeno rooms me bina record ke karna।**
+> **Failure mode किसी एक audience को lying नहीं है। यह है एक audience को एक sachai बताना उसके roop में jo dusre audience dispute karega, और तीनों rooms me बिना record के करना।**
 
 [BRANCH: "communication mein truth btane aur lie btane mein difference kya hai?"]
 → Alternative 1: Analogy
 
 ### चारे audiences, aur harek puchta hai question
 
-Har audience "what does this mean for me" version puchta hai, aur roop itna alag hai ki ek single message ek ka answer dega aur teenon ko mislead karega:
+Har audience "what does this mean for me" version पूछता है, और roop itna alag है की एक single message एक का answer देगा और teenon को mislead karega:
 
-| Audience | Woh question puchta hai sach mein | Woh kya answer dega |
+| Audience | वह question पूछता है sach में | वह क्या answer देगा |
 |---|---|---|
-| **Sponsor** — money aur risk hold karta hai | Kya alag hoga, kab tak, aur kya rok sakta hai | Measured pain, bounded change, outcome criterion, named risks |
-| **Operator** — work karta hai | Meri din me kya badalega, aur jab wrong ho to kya hoga | Apne tasks ka before-and-after, exceptions, kinhe call karna hai |
-| **Engineer** — build aur run karta hai | Kya true hona chahiye, kya unverified hai, kya break hoga | Contracts, invariants, unverified list, rollback |
-| **Risk ya compliance** — obligation hold karta hai | Kaunsa data, kis instrument ke under, kya evidence ke saath | Data map, instrument, control, record |
+| **Sponsor** — money और risk hold करता है | क्या alag होगा, कब तक, और क्या rok सकता है | Measured pain, bounded change, outcome criterion, named risks |
+| **Operator** — work करता है | मेरी din me क्या badalega, और jab wrong ho to क्या होगा | अपने tasks का before-and-after, exceptions, kinhe call करना है |
+| **Engineer** — build और run करता है | क्या true होना चाहिए, क्या unverified है, क्या break होगा | Contracts, invariants, unverified list, rollback |
+| **Risk ya compliance** — obligation hold करता है | कौन सा data, kis instrument के under, क्या evidence के साथ | Data map, instrument, control, record |
 
-Sponsor question outcomes aur confidence के बारे mein hai। Operator apne din ke baare mein hai, aur ashcharya hai ki ek new system ki briefing operator Tuesday kabhi describe nahi karti — sirf system features। Engineer jo true hai woh ke baare mein hai। Compliance question kya dena hai, kiske liye, kis authority ke under hai।
+Sponsor question outcomes और confidence के बारे में है। Operator अपने din के baare में है, और ashcharya है की एक new system की briefing operator Tuesday kabhi describe नहीं करती — सिर्फ़ system features। Engineer jo true है वह के baare में है। Compliance question क्या देना है, किसके लिए, kis authority के under है।
 
-Sponsor ke liye message — outcome, date, risk — operator ko apni future employment ke baare mein statement ke roop me aur engineer ko ek aise promise ke roop me sunayi deta hai jo unhe nahi kiya tha। Engineer ke liye message — contracts aur caveats — sponsor ko yeh sunayi deta hai ki yeh ready nahi hai।
+Sponsor के लिए message — outcome, date, risk — operator को अपनी future employment के baare में statement के roop me और engineer को एक aise promise के roop me sunayi देता है jo उन्हें नहीं किया था। Engineer के लिए message — contracts और caveats — sponsor को यह sunayi देता है की यह ready नहीं है।
 
 ### Ek fact set, chaar framings
 
-Professional roop chaar alag stories nahi hain। Yeh hai **ek fact set, stated once, aur uske chaar selections** — har selection true hai, har selection uske audience ke liye complete hai, koi bhi doosron se contradict nahi karta:
+Professional roop चार alag stories नहीं हैं। यह है **एक fact set, stated once, और उसके चार selections** — har selection true है, har selection उसके audience के लिए complete है, कोई भी doosron से contradict नहीं करता:
 
-| Fact set ka element | Sponsor selection | Operator selection | Engineer selection |
+| Fact set का element | Sponsor selection | Operator selection | Engineer selection |
 |---|---|---|---|
-| Measured pain | Number, aur woh month me kya cost karta hai | Task jisme woh hota hai | Process step aur uska data source |
-| Bounded change | Pilot kya karega aur kya nahi karega | Woh kya alag karega, kab se | Delta, dependencies ke saath |
-| Kya verified hai | Woh evidence jo hai | Woh kya rely kar sakte hain | Woh test jise produce kiya |
-| Kya verified nahi hai | Risk, consequence terms me | "Agar yeh hota hai to yeh karo aur kisi se call karo" | Unverified list, uske check jo close karega |
-| Kya aage hai | Woh decision jiske liye pucha ja raha hai | Unki training ka date | Next milestone aur uska gate |
+| Measured pain | Number, और वह month me क्या cost करता है | Task jisme वह होता है | Process step और उसका data source |
+| Bounded change | Pilot क्या karega और क्या नहीं karega | वह क्या alag karega, कब से | Delta, dependencies के साथ |
+| क्या verified है | वह evidence jo है | वह क्या rely कर सकते हैं | वह test jise produce किया |
+| क्या verified नहीं है | Risk, consequence terms me | "अगर यह होता है to यह करें और किसी से call करें" | Unverified list, उसके check jo close karega |
+| क्या आगे है | वह decision जिसके लिए पूछा जा रहा है | उनकी training का date | Next milestone और उसका gate |
 
-"Kya verified nahi hai" row wahi hai jo briefing ko pitch se alag karta hai। Yeh teenon columns me appear karta hai, har ek audience consequence language me phrase kiya gaya — aur yeh vastav mein yeh hai jo doosron rows ko credible banata hai।
+"क्या verified नहीं है" row wahi है jo briefing को pitch से alag करता है। यह teenon columns me appear करता है, har एक audience consequence language me phrase किया गया — और यह vastav में यह है jo doosron rows को credible banata है।
 
 ### consulting communication ke teen sins
 
-| Sin | Uska roop | Yeh fatal kyu hai |
+| Sin | उसका roop | यह fatal kyu है |
 |---|---|---|
-| **Omni-message** | Ek document write kiya sabko satisfy karne ke liye | Yeh dense hai, nahi padha jata, aur kisi ke actual question ka answer nahi deta |
-| **Compatible lie** | Har room ke liye alag emphasis | Rooms akhir mein notes compare karte hain, aur comparison unrecoverable hai |
-| **Caveat flood** | Har statement equal hedged | Sabko hedge karna batata hai ki kuch bhi pata nahi, unki bhi including jo hai |
+| **Omni-message** | एक document write किया sabko satisfy करने के लिए | यह dense है, नहीं padha jata, और किसी के actual question का answer नहीं देता |
+| **Compatible lie** | Har room के लिए alag emphasis | Rooms akhir में notes compare करते हैं, और comparison unrecoverable है |
+| **Caveat flood** | Har statement equal hedged | Sabko hedge करना बताता है की कुछ भी pata नहीं, उनकी भी including jo है |
 
-Doosra woh hai jo careers destroy karta hai, aur yeh usually intended nahi hota। Yeh uthta hai kyunki har audience question moment me important lagta hai। Remedy structural hai: **fact set pehle write karo, jab tak nahi pata ki tum kaun briefing kar rahe ho**, aur phir select karo। Ek speaker jise fact set prepare kiya hai woh accidentally room mein chauthav version invent nahi kar sakta, kyunki unke dimag mein koi aisi cheez nahi hai jo page par nahi hai।
+Doosra वह है jo careers destroy करता है, और यह usually intended नहीं होता। यह uthta है क्योंकि har audience question moment me important लगता है। Remedy structural है: **fact set पहले write करें, jab तक नहीं pata की tum कौन briefing कर रहे ho**, और phir select करें। एक speaker jise fact set prepare किया है वह accidentally room में chauthav version invent नहीं कर सकता, क्योंकि उनके dimag में कोई aisi cheez नहीं है jo page पर नहीं है।
 
 ### numbers different rooms mein differently behave karte hain
 
-Ek number different freight carry karta hai kisne suna hai, aur professional deliberately roop choose karta hai:
+एक number different freight carry करता है kisne suna है, और professional deliberately roop choose करता है:
 
 | Same fact | Sponsor | Operator | Engineer |
 |---|---|---|---|
-| Reconciliation month mein two person-days leti hai | "Two person-days a month, har month, hamesha" | "Month-end close ke do din pehle" | "Two person-days, measured three cycles across, ledger export se" |
-| System 100 requests per minute handle karta hai | "Yeh expected load ke under hold karta hai" | "Yeh fast rehta hai jab bhi sabhi uspe hain" | "100 per minute bounded, measured, derived nahi" |
-| Ek path unverified hai | "Ek open item hai, yeh cost dega agar yeh bite karta hai" | "Agar grants fail ho, yeh re-run karo aur call karo" | "Idempotency unverified; check X hai" |
+| Reconciliation month में two person-days लेती है | "Two person-days a month, har month, hamesha" | "Month-end close के do din पहले" | "Two person-days, measured three cycles across, ledger export से" |
+| System 100 requests per minute handle करता है | "यह expected load के under hold करता है" | "यह fast rehta है jab भी sabhi uspe हैं" | "100 per minute bounded, measured, derived नहीं" |
+| एक path unverified है | "एक open item है, यह cost देगा अगर यह bite करता है" | "अगर grants fail ho, यह re-run करें और call करें" | "Idempotency unverified; check X है" |
 
-Note ki engineer version wahi hai jo technical challenge survive karega, aur isliye yeh pehle write karni hai। **Most sceptical audience ke liye draft karo aur select down karo** Sponsor ke liye draft karke upward inflate karna claim banana hai jo engineer ko finally puchne par kisi se defend nahi ho sakta।
+Note की engineer version wahi है jo technical challenge survive karega, और इसलिए यह पहले write karni है। **Most sceptical audience के लिए draft करें और select down करें** Sponsor के लिए draft karke upward inflate करना claim banana है jo engineer को finally पूछने पर किसी से defend नहीं ho सकता।
 
 ### Cross-Audience Test
 
-Ek test yeh nearly sab catch karta hai, aur yeh cheap hai:
+एक test यह nearly sab catch करता है, और यह cheap है:
 
-> **Kisi ek audience ko koi statement nahi karni jise aap doosron ke samne read aloud hone se mana nahi karoge.**
+> **किसी एक audience को कोई statement नहीं karni jise aap doosron के samne read aloud होने से mana नहीं karoge.**
 
-Yeh honesty ke abstract rule nahi hai Yeh ek specific failure ka rule hai: woh sentence jo ek room mein defensible hai aur doosre mein indefensible। "Pilot-ready" sponsor ke liye defensible hai jo uska matlab janta hai aur engineer ke liye indefensible hai jo janta hai kaunsa paths unverified hain। "Two known gaps" build stand-up mein defensible hai aur board meeting mein indefensible hai "scheduled" word ke bina.
+यह honesty के abstract rule नहीं है यह एक specific failure का rule है: वह sentence jo एक room में defensible है और doosre में indefensible। "Pilot-ready" sponsor के लिए defensible है jo उसका मतलब janta है और engineer के लिए indefensible है jo janta है कौन सा paths unverified हैं। "Two known gaps" build stand-up में defensible है और board meeting में indefensible है "scheduled" word के बिना।
 
-Test ka practical roop ek single document hai — **fact set** — jo teenon audience dekh chuke hain, kam se kam summary mein, aur jo har briefing demonstrably ek selection hai Phir test checkable ban jata hai: kisi bhi room mein koi bhi statement jo fact set traceable nahi hai, woh new information hai, isliye woh fact set me jayega, ya woh invention hai.
+Test का practical roop एक single document है — **fact set** — jo teenon audience dekh chuke हैं, कम से कम summary में, और jo har briefing demonstrably एक selection है Phir test checkable ban jata है: किसी भी room में कोई भी statement jo fact set traceable नहीं है, वह new information है, इसलिए वह fact set me jayega, ya वह invention है।
 
-Yeh test kya nahi require karta: yeh har ek ko har chiz nahi batana require karta hai। Sponsor ko retry policy ki jarurat nahi hai Test consistency hai, completeness nahi:
+यह test क्या नहीं require करता: यह har एक को har chiz नहीं बताना require करता है। Sponsor को retry policy की jarurat नहीं है Test consistency है, completeness नहीं:
 
-| Permitted | Permitted nahi |
+| Permitted | Permitted नहीं |
 |---|---|
-| Har audience ke liye facts ka subset select karna | Fact set contradict karne wali emphasis jorrna |
-| Har audience consequence language me translate karna | Stronger claim me translate karna |
-| Audience irrelevant detail omit karna | Ask weaken karne ke liye unverified list omit karna |
-| "Mujhe yahan yeh number nahi hai, aur main use send karunga" kehna | Room mein estimate dena aur estimate ko fact ke roop me circulate hone dena |
+| Har audience के लिए facts का subset select करना | Fact set contradict करने वाली emphasis jorrna |
+| Har audience consequence language me translate करना | Stronger claim me translate करना |
+| Audience irrelevant detail omit करना | Ask weaken करने के लिए unverified list omit करना |
+| "मुझे यहाँ यह number नहीं है, और main use send karunga" kehna | Room में estimate देना और estimate को fact के roop me circulate होने देना |
 
-Chauta row woh hai practice karna worth hai. Meeting mein offer kiya gaya estimate, speaker mouth se bahar nikalne par woh status hasil karta hai jo uske paas nahi tha. Professional move hai number *aur* uska status ek hi saans me dena: "roughly a day, aur yeh ek estimate hai ek observation se, measurement nahi."
+Chauta row वह है practice करना worth है। Meeting में offer किया गया estimate, speaker mouth से बाहर nikalne पर वह status hasil करता है jo उसके पास नहीं था। Professional move है number *और* उसका status एक ही saans me देना: "roughly a day, और यह एक estimate है एक observation से, measurement नहीं."
 
 ### chaar labels travel karte hain
 
-F5.1.1 ke labels — FACT, READING, HYPOTHESIS, DECISION — discovery ka artefact nahi hain Yeh communication instrument hain, aur discipline yeh hai ki **labels claim ke saath wherever ho travel karte hain:**
+F5.1.1 के labels — FACT, READING, HYPOTHESIS, DECISION — discovery का artefact नहीं हैं यह communication instrument हैं, और discipline यह है की **labels claim के साथ wherever ho travel करते हैं:**
 
-| Label | Sponsor briefing mein | Operator note mein | Engineer ticket mein |
+| Label | Sponsor briefing में | Operator note में | Engineer ticket में |
 |---|---|---|---|
-| FACT | "Measured: two person-days a month" | "Close ke do din pehle, aise abhi" | "Three cycles measured; source: ledger export" |
-| READING | "We yeh approval threshold ke roop me read karte hain, yeh kyun hai yahan" | "Shayad approval step jise cause karta hai" | "Three interviews se inferred; instrumented nahi" |
-| HYPOTHESIS | "Our view, unconfirmed: batch unnecessary hai" | "Shayad yeh jayega; abhi establish nahi hua" | "Hypothesis; check hai one week of timestamps" |
-| DECISION | "We pilot one territory karne ka decision liya hai" | "Aap ek territory ke liye yeh karoge" | "Decided; scope fixed ek territory me, yeh schema" |
+| FACT | "Measured: two person-days a month" | "Close के do din पहले, aise abhi" | "Three cycles measured; source: ledger export" |
+| READING | "We यह approval threshold के roop me read करते हैं, यह क्यों है यहाँ" | "Shayad approval step jise cause करता है" | "Three interviews से inferred; instrumented नहीं" |
+| HYPOTHESIS | "Our view, unconfirmed: batch unnecessary है" | "Shayad यह jayega; abhi establish नहीं हुआ" | "Hypothesis; check है one week of timestamps" |
+| DECISION | "We pilot one territory करने का decision लिया है" | "Aap एक territory के लिए यह karoge" | "Decided; scope fixed एक territory me, यह schema" |
 
-Claim jo sponsor tak uske label ke bina aata hai woh fact ke roop me repeat kiya jayega. Yeh sponsor error nahi hai; yeh briefer error hai, kyunki label woh hissa tha jo claim honest banata tha aur woh hissa tha jo fluency ke liye drop kiya gaya tha।
+Claim jo sponsor तक उसके label के बिना आता है वह fact के roop me repeat किया jayega. यह sponsor error नहीं है; यह briefer error है, क्योंकि label वह hissa था jo claim honest banata था और वह hissa था jo fluency के लिए drop किया गया था।
 
 ### "we do not know" kehna room khona bina
 
-"we do not know" jadee rooms mein "this is not under control" ke roop me sunayi deta hai, aur reason yeh hai ki sentence boundary ke baare mein koi information carry nahi karta Yeh nahi kehta ki kya unknown hai, kya matter karta hai, kaun dhund raha hai, ya kab tak। Remedy confidence nahi hai; yeh hai **structure:**
+"we do not know" jadee rooms में "this is not under control" के roop me sunayi देता है, और reason यह है की sentence boundary के baare में कोई information carry नहीं करता यह नहीं kehta की क्या unknown है, क्या matter करता है, कौन dhund रहा है, ya कब तक। Remedy confidence नहीं है; यह है **structure:**
 
 | Weak form | Structured form |
 |---|---|
-| "Hum numbers ke baare mein sure nahi hain abhi" | "Pain measured hai two person-days; approval step attribution three interviews se reading hai, unconfirmed. Timestamps ka ek week yeh settle kar dega, aur yeh Monday se shuru hoga." |
-| "Scale ke saath issues ho sakte hain" | "Humne measured kiya hai ek hundred requests per minute. Humne nahi measured kiya kya hota hai isse das guna, kyunki path exercised nahi hua abhi. Yeh unverified hai, unknown nahi — check exist karta hai." |
-| "Their data ke saath work karega" | "Yeh ek territory se real data par run hua hai. Yeh doosre se data par nahi run hua, aur schema mein ek field alag hai jise humne handle nahi kiya." |
+| "Hum numbers के baare में sure नहीं हैं abhi" | "Pain measured है two person-days; approval step attribution three interviews से reading है, unconfirmed. Timestamps का एक week यह settle कर देगा, और यह Monday से shuru होगा." |
+| "Scale के साथ issues ho सकते हैं" | "Humne measured किया है एक hundred requests per minute. Humne नहीं measured किया क्या होता है इससे दस guna, क्योंकि path exercised नहीं हुआ abhi. यह unverified है, unknown नहीं — check exist करता है." |
+| "Their data के साथ work karega" | "यह एक territory से real data पर run हुआ है। यह doosre से data पर नहीं run हुआ, और schema में एक field alag है jise humne handle नहीं किया." |
 
-Teen properties structured form ko credible banati hain, aur teenon weak form mein absent hain: **boundary** (kya exactly unknown hai), **assessment** (kya matter karta hai, aur kiske liye), aur **next event** (check, aur kab)।
+तीन properties structured form को credible banati हैं, और teenon weak form में absent हैं: **boundary** (क्या exactly unknown है), **assessment** (क्या matter करता है, और किसके लिए), और **next event** (check, और कब)।
 
 ### unverified list credential hai, confession nahi
 
-Ek briefer jo unverified cheezon ka short, specific list lega, har item ke saath check ke, meeting ke end par uski zyada trust kiya jayega woh ek jise kuch outstanding nahi hai claim karta hai Reason inferential hai: room mein har koi janta hai ki non-trivial delivery mein open items hote hain, isliye presenter ko koi nahi hai ya to woh work ke close nahi hai jabki pata ho, ya concealing hai.
+एक briefer jo unverified cheezon का short, specific list लेगा, har item के साथ check के, meeting के end पर उसकी ज़्यादा trust किया jayega वह एक jise कुछ outstanding नहीं है claim करता है Reason inferential है: room में har कोई janta है की non-trivial delivery में open items होते हैं, इसलिए presenter को कोई नहीं है ya to वह work के close नहीं है jabki pata ho, ya concealing है।
 
-| The list | Woh kya signal karta hai |
+| The list | वह क्या signal करता है |
 |---|---|
-| Empty | Presenter apne system nahi janta |
-| Long, undifferentiated | Kuch bhi triaged nahi hua |
-| Short, itemised, har ek check aur owner ke saath | Presenter janta hai kya fail ho sakta hai aur uske watch kar raha hai |
-| Short, lekin room already janta hai item missing hai | **Empty se bhi worse** — omission ab credibility event ban gayi hai |
+| Empty | Presenter अपने system नहीं janta |
+| Long, undifferentiated | कुछ भी triaged नहीं हुआ |
+| Short, itemised, har एक check और owner के साथ | Presenter janta है क्या fail ho सकता है और उसके watch कर रहा है |
+| Short, लेकिन room already janta है item missing है | **Empty से भी worse** — omission अब credibility event ban गई है |
 
-Chauta row woh hai plan karna against. Agar known gap aapke list par nahi hai, audience conclude karega ya to tumko pata nahi hai, ya tum sochta rahe ho ki woh nahi uthayenge Dono conclusion gap se worse hain.
+Chauta row वह है plan करना against. अगर known gap आपके list पर नहीं है, audience conclude karega ya to tumko pata नहीं है, ya tum सोचता रहे ho की वह नहीं uthayenge दोनों conclusion gap से worse हैं।
 
 ### date ke saath do chiz kabhi nahi karni chahiye
 
-**Kabhi bhi date evidence support nahi karta hai conversation khatam karne ke liye dena.** Conversation end ho jata hai, date plan ban jata hai, aur plan failure ban jata hai
+**Kabhi भी date evidence support नहीं करता है conversation खत्म करने के लिए देना.** Conversation end ho jata है, date plan ban jata है, और plan failure ban jata है
 
-**Kabhi bhi date structure offer nahi karte huye refuse nahi karna.** "Mujhe date nahi de sakta" "there is no plan" ke roop me sunayi deta hai. Professional form hai: kya committed hai (milestone gate ke saath), kya nahi hai (date, kyunki yeh check pe depend karta hai jo run nahi hua), aur kya date available banega (check, duration, owner).
+**Kabhi भी date structure offer नहीं करते huye refuse नहीं करना.** "मुझे date नहीं de सकता" "there is no plan" के roop me sunayi देता है। Professional form है: क्या committed है (milestone gate के साथ), क्या नहीं है (date, क्योंकि यह check पर depend करता है jo run नहीं हुआ), और क्या date available banega (check, duration, owner).
 
-> **Date jise defend nahi kar sakta debt hai. Interest meeting mein diya jata hai jahan aap delay explain nahi kar sakte.**
+> **Date jise defend नहीं कर सकता debt है। Interest meeting में दिया jata है जहाँ aap delay explain नहीं कर सकते.**
 
 ### The one that matters
 
-> **Woh sentence jo ek room mein defensible hai aur doosre mein indefensible hai woh whole risk hai, aur yeh almost hamesha ek aise sentence hai jo translation mein strong ho gaya.**
+> **वह sentence jo एक room में defensible है और doosre में indefensible है वह whole risk है, और यह almost hamesha एक aise sentence है jo translation में strong ho गया.**
 
-Hook mein kuch bhi lie nahi tha. Slide accurate thi, sponsor enthusiasm reasonable tha, manager relay ek shortening thi, aur rumour ek listener gap complete kar raha tha. Teen incompatible expectations, aur koi moment nahi jisme kisi ne decide kiya ho mislead karne ka.
+Hook में कुछ भी lie नहीं था। Slide accurate थी, sponsor enthusiasm reasonable था, manager relay एक shortening थी, और rumour एक listener gap complete कर रहा था। तीन incompatible expectations, और कोई moment नहीं jisme किसी ne decide किया ho mislead करने का।
 
-Fact set write karo. Usmein select karo. Labels attached rakho. Phir teenon rooms same picture hold karte hain different resolutions me, jo communication ke liye hai.
+Fact set write करें। उसमें select करें। Labels attached rakho. Phir teenon rooms same picture hold करते हैं different resolutions me, jo communication के लिए है।
 
 ### Closing — F5.2.2 ke pehle socho
 
-Teen questions:
+तीन questions:
 
-1. Chaar audiences, chaar alag questions. Woh chaar questions kya hain, aur single message ek ka answer deta hai aur teenon ko mislead karta hai kyun?
-2. Professional form "one fact set, four selections" hai. Fact set pehle write karna room mein chauthav version invent nahi hone se kyun rokta hai?
-3. Cross-audience test strengthening prohibit karta hai. Yeh kya permit karta hai, aur consistency completeness nahi hai kyun?
+1. चार audiences, चार alag questions. वह चार questions क्या हैं, और single message एक का answer देता है और teenon को mislead करता है क्यों?
+2. Professional form "one fact set, four selections" है। Fact set पहले write करना room में chauthav version invent नहीं होने से क्यों rokta है?
+3. Cross-audience test strengthening prohibit करता है। यह क्या permit करता है, और consistency completeness नहीं है क्यों?
 
-**Next: F5.2.2 — Scope, Objections and Change Control,** commitment expand karne ki request se milta hai, ek objection jo sahi ho sakta hai, aur ek change jo accommodation nahi decision ki jarurat hai.
+**Next: F5.2.2 — Scope, Objections and Change Control,** commitment expand करने की request से मिलता है, एक objection jo सही ho सकता है, और एक change jo accommodation नहीं decision की jarurat है।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "communication mein truth btana aur lie btana mein difference kya hai?"
-> **Purpose:** restaurant analogy उपयोग truth vs lie communication explain karta hai.
+> **Trigger:** "communication में truth btana और lie btana में difference क्या है?"
+> **Purpose:** restaurant analogy उपयोग truth vs lie communication explain करता है।
 > **duration:** ~2 min
 
-Ek restaurant mein socho. Tum teenon logo ke saath restaurant jate ho. Tumhare paas ek menu hai. Har vyakti use differently read karta hai.
+एक restaurant में socho. Tum teenon logo के साथ restaurant jate ho. Tumhare पास एक menu है। Har vyakti use differently read करता है।
 
-**Sponsor — tumhara investor — "open for business" sunta hai.** Woh date chahta hai: "Mujhe kab khana kha sakta hoon?" Woh "open for business" investor meeting mein repeat karta hai, kitchen partially staffed ke sentence ke bina. Kyun? Kyunki "kitchen partially staffed" date ki tarah sound nahi karta. Yeh delay ki tarah sound karta hai.
+**Sponsor — tumhara investor — "open for business" sunta है.** वह date चाहता है: "मुझे कब khana kha सकता hoon?" वह "open for business" investor meeting में repeat करता है, kitchen partially staffed के sentence के बिना। क्यों? क्योंकि "kitchen partially staffed" date की तरह sound नहीं करता। यह delay की तरह sound करता है।
 
-**Operator — waiter — "yeh restaurant waitstaff replace karta hai" sunta hai.** Kisi ne yeh nahi kaha. Lekin "open for business" room me jisme waiter present nahi tha, manager ke medi mt shortened relay, redundancy ke baare mein rumour ban jata hai — aur onboarding ke doran waiter cooperation quietly badal jati hai. Waiter other jobs ke liye apply karta hai.
+**Operator — waiter — "यह restaurant waitstaff replace करता है" sunta है.** किसी ne यह नहीं kaha. लेकिन "open for business" room me jisme waiter present नहीं था, manager के medi mt shortened relay, redundancy के baare में rumour ban jata है — और onboarding के doran waiter cooperation quietly badal jati है। Waiter other jobs के लिए apply करता है।
 
-**Engineer — chef — "kitchen mein two known gaps hain, aur opening soon hai" sunta hai.** Woh assume karti hai ki gaps scheduled hain — ki kisi ne missing equipment order kiya hai aur woh aane wala hai. Yeh scheduled nahi hai; yeh discovered hai, listed hai, aur ab kisi ke plan me nahi hai.
+**Engineer — chef — "kitchen में two known gaps हैं, और opening soon है" sunta है.** वह assume करती है की gaps scheduled हैं — की किसी ne missing equipment order किया है और वह aane वाला है। यह scheduled नहीं है; यह discovered है, listed है, और अब किसी के plan me नहीं है।
 
-Menu par kisi bhi sentence mein false nahi tha. Har vyakti use aage badhaya uske jaruri sunne ke liye, aur teenon completions incompatible the. Reconciliation — jab aayi — menu ke baare mein argument nahi thi. Sabhi ne menu par abhi tak agree kiya tha. Yeh teenon alag expectations ke baare mein argument thi jo absence me hardened ho gai thi jiske liye kisi ne likha tha person ko jo unhe hold kar raha tha.
+Menu पर किसी भी sentence में false नहीं था। Har vyakti use आगे badhaya उसके jaruri sunne के लिए, और teenon completions incompatible the. Reconciliation — jab आई — menu के baare में argument नहीं थी। Sabhi ne menu पर abhi तक agree किया था। यह teenon alag expectations के baare में argument थी jo absence me hardened ho gai थी जिसके लिए किसी ne likha था person को jo उन्हें hold कर रहा था।
 
-ab yahan mukhya baat hai: **failure mode kisi ek audience ko lying nahi hai.** Tumne lie nahi kaha. Menu accurate thi. **Failure mode hai ek audience ko ek sachai batana uske roop mein jo doosre audience dispute karega, aur teenon rooms mein bina record ke karna.** "Open for business" investor ke liye defensible hai jo menu janta hai aur chef ke liye indefensible hai jo janta hai ki kitchen partially staffed hai. "Two known gaps" kitchen stand-up mein defensible hai aur investor meeting mein indefensible hai "scheduled" word ke bina.
+अब यहाँ mukhya baat है: **failure mode किसी एक audience को lying नहीं है.** Tumne lie नहीं kaha. Menu accurate थी। **Failure mode है एक audience को एक sachai बताना उसके roop में jo doosre audience dispute karega, और teenon rooms में बिना record के करना.** "Open for business" investor के लिए defensible है jo menu janta है और chef के लिए indefensible है jo janta है की kitchen partially staffed है। "Two known gaps" kitchen stand-up में defensible है और investor meeting में indefensible है "scheduled" word के बिना।
 
-Aur consulting communication ke teen sins communication teen tarikon se break karta hai: **omni-message** (ek menu sabko satisfy karne ke liye likha — dense, nahi padha, kisi ke actual question ka answer nahi deta); **compatible lie** (har room ke liye alag emphasis — rooms akhir mein notes compare karte hain, aur comparison unrecoverable hai); aur **caveat flood** (har statement equal hedged — sabko hedge karna batata hai ki kuch bhi pata nahi, unki bhi including jo hai).
+और consulting communication के तीन sins communication तीन tarikon से break करता है: **omni-message** (एक menu sabko satisfy करने के लिए likha — dense, नहीं padha, किसी के actual question का answer नहीं देता); **compatible lie** (har room के लिए alag emphasis — rooms akhir में notes compare करते हैं, और comparison unrecoverable है); और **caveat flood** (har statement equal hedged — sabko hedge करना बताता है की कुछ भी pata नहीं, उनकी भी including jo है).
 
-Remedy structural hai: **fact set pehle write karo, jab tak nahi pata ki tum kaun briefing kar rahe ho.** Phir select karo. Ek speaker jise fact set prepare kiya hai woh accidentally room mein chauthav version invent nahi kar sakta, kyunki unke dimag mein koi aisi cheez nahi hai jo page par nahi hai.
+Remedy structural है: **fact set पहले write करें, jab तक नहीं pata की tum कौन briefing कर रहे ho.** Phir select करें। एक speaker jise fact set prepare किया है वह accidentally room में chauthav version invent नहीं कर सकता, क्योंकि उनके dimag में कोई aisi cheez नहीं है jo page पर नहीं है।
 
 ---
 
 ## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "fact set chaar selections ke saath real example dikha sakte hain?
-> **purpose:** audience-specific communication practice mein concrete examples.
+> **trigger:** "fact set चार selections के साथ real example dikha सकते हैं?
+> **purpose:** audience-specific communication practice में concrete examples.
 > **duration:** ~2 min
 
-Yeh hai chaar ek fact set chaar selections produce karta hai, aur har ek kya sikhata hai.
+यह है चार एक fact set चार selections produce करता है, और har एक क्या sikhata है।
 
-**Example 1: throttling setting jo capacity limit ke roop me read kiya gaya.** Platform team measured ki system 100 requests per minute handle karta hai. Woh sponsor ko us number ka report kiya, jo capacity limit ke roop me read kiya — "yeh 100 per minute hold karta hai, aur yeh hi sabkuch kar sakta hai." Lekin 100 throttling setting tha, measured capacity nahi. Jab same number engineer ko measurement ke saath report kiya gaya — "bounded at 100 per minute, measured, derived nahi" — engineer janta tha ki yeh configuration choice hai jo change ho sakta hai, physical limit nahi. Lesson: **numbers different rooms mein differently behave karte hain.** Woh number jo measurement carry karta hai technical challenge survive karta hai; woh number uske bina setting ho to capacity limit ke roop me read hota hai. Har waqt number *aur* uska status dena.
+**Example 1: throttling setting jo capacity limit के roop me read किया गया.** Platform team measured की system 100 requests per minute handle करता है। वह sponsor को us number का report किया, jo capacity limit के roop me read किया — "यह 100 per minute hold करता है, और यह ही sabkuch कर सकता है." लेकिन 100 throttling setting था, measured capacity नहीं। Jab same number engineer को measurement के साथ report किया गया — "bounded at 100 per minute, measured, derived नहीं" — engineer janta था की यह configuration choice है jo change ho सकता है, physical limit नहीं। Lesson: **numbers different rooms में differently behave करते हैं.** वह number jo measurement carry करता है technical challenge survive करता है; वह number उसके बिना setting ho to capacity limit के roop me read होता है। Har waqt number *और* उसका status देना।
 
-**Example 2: operator Tuesday.** Delivery team ek new system length mein brief kiya — features, architecture, contracts, invariants. Operator pucha, "Jab main visit record karne ki koshish karta hoon aur system down hai to kya hota hai?" Briefer ko koi answer nahi tha. Kisi ne operator Tuesday describe nahi kiya tha. Fact set mein operator ke liye ek row tha: "meri din me kya badalega, aur jab wrong ho to kya hoga." Lekin briefing yeh omit kiya tha, kyunki briefing engineer ke liye aimed tha. Operator cooperation during onboarding quietly badal gayi. Lesson: **operator question apne din ke baare mein hai, system features ke baare mein nahi.** Ek briefing jo operator Tuesday kabhi describe nahi karti woh galat question ka answer degi.
+**Example 2: operator Tuesday.** Delivery team एक new system length में brief किया — features, architecture, contracts, invariants. Operator पूछा, "Jab main visit record करने की koshish करता hoon और system down है to क्या होता है?" Briefer को कोई answer नहीं था। किसी ne operator Tuesday describe नहीं किया था। Fact set में operator के लिए एक row था: "मेरी din me क्या badalega, और jab wrong ho to क्या होगा." लेकिन briefing यह omit किया था, क्योंकि briefing engineer के लिए aimed था। Operator cooperation during onboarding quietly badal गई। Lesson: **operator question अपने din के baare में है, system features के baare में नहीं.** एक briefing jo operator Tuesday kabhi describe नहीं करती वह गलत question का answer देगी।
 
-**Example 3: unverified list jo credential ban gaya.** Team sponsor ke saath unverified cheezon ka short, itemised list gaya — har item check aur owner ke saath. Sponsor baad mein bola, "Main us team se zyada trust karta tha, kyunki woh wahi the jo jante the ki kya fail ho sakta hai." Doosra team sponsor ke saath lambe, undifferentiated list gaya, aur sponsor conclude kiya ki kuch bhi triaged nahi hua tha. Lesson: **unverified list credential hai, confession nahi.** Ek short, itemised list — har item check ke saath — signal karta hai ki presenter janta hai kya fail ho sakta hai aur uske watch kar raha hai. Empty list signal karta hai ki presenter apne system nahi janta. Aur list missing item room already janta hai woh empty se bhi worse hai — omission credibility event ban jati hai.
+**Example 3: unverified list jo credential ban गया.** Team sponsor के साथ unverified cheezon का short, itemised list गया — har item check और owner के साथ। Sponsor बाद में bola, "Main us team से ज़्यादा trust करता था, क्योंकि वह wahi the jo jante the की क्या fail ho सकता है." Doosra team sponsor के साथ lambe, undifferentiated list गया, और sponsor conclude किया की कुछ भी triaged नहीं हुआ था। Lesson: **unverified list credential है, confession नहीं.** एक short, itemised list — har item check के साथ — signal करता है की presenter janta है क्या fail ho सकता है और उसके watch कर रहा है। Empty list signal करता है की presenter अपने system नहीं janta. और list missing item room already janta है वह empty से भी worse है — omission credibility event ban jati है।
 
-Teenon mein pattern: failure mode lying nahi hai. Ek audience ko ek sachai batana uske roop mein jo doosre audience dispute karega. Fix structural hai — **fact set pehle write karo, usmein select karo, labels attached rakho.** Phir teenon rooms same picture hold karte hain different resolutions mein.
+Teenon में pattern: failure mode lying नहीं है। एक audience को एक sachai बताना उसके roop में jo doosre audience dispute karega. Fix structural है — **fact set पहले write करें, उसमें select करें, labels attached rakho.** Phir teenon rooms same picture hold करते हैं different resolutions में।
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script mein sthan | Alternative |
+| # | Trigger Text | Main Script में sthan | Alternative |
 |---|---|---|---|
-| 1 | "communication mein truth btana aur lie btana mein difference kya hai?" | Opening ke baad — "chaare audiences, aur harek puchta hai question" se pehle | Alt 1: Analogy |
-| 2 | "fact set chaar selections ke saath real example dikha sakte hain?" | "numbers different rooms mein differently behave karte hain" ke baad — "cross-audience test" se pehle | Alt 2: Examples |
+| 1 | "communication में truth btana और lie btana में difference क्या है?" | Opening के बाद — "chaare audiences, और harek पूछता है question" से पहले | Alt 1: Analogy |
+| 2 | "fact set चार selections के साथ real example dikha सकते हैं?" | "numbers different rooms में differently behave करते हैं" के बाद — "cross-audience test" से पहले | Alt 2: Examples |
 
 ---
 

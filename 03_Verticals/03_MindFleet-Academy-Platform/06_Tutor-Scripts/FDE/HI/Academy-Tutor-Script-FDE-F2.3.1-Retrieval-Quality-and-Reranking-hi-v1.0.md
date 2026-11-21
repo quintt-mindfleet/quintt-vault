@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.3.1 — Retrieval Quality and Reranking — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.3.1 — Retrieval Quality and Reranking — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.3.1
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,11 +14,11 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.3.1: retrieval quality aur reranking
+# ट्यूटर स्प्ट — F D E-F2.3.1: retrieval quality aur reranking
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 5, Lesson 1 — retrieval quality aur reranking ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 5, Lesson 1 — retrieval quality और reranking को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
@@ -26,126 +26,126 @@ created: 2026-10-29
 
 ### शुरुवात — metric upar gaya
 
-ek team ne apni retrieval improve kiya. unhonne ek reranker joda, use ek week tak tune kiya, aur context precision 0.66 se 0.79 aai — 0.80 gate ke paas. number asli hai, harness honest hai, aur improvement genuine hai.
+एक team ne अपनी retrieval improve किया। unhonne एक reranker joda, use एक week तक tune किया, और context precision 0.66 से 0.79 aai — 0.80 gate के पास। number असली है, harness honest है, और improvement genuine है।
 
-phir unhonne use ship kiya. Aur product zyada galat ho gaya.
+phir unhonne use ship किया। और product ज़्यादा गलत ho गया।
 
-reranker precision optimize karne ke liye tune kiya gaya tha — retrieve kiye gaye chunks ka woh hissa jo relevant hai. Lekin precision fewer, zyada relevant chunks return karne par reward deta hai. reranker ne woh chunks return karne seekh liya jis par woh zyada confident tha, unsure wale chunks drop kar ke. recall 0.82 se 0.61 aa gayi. system chunks return karte samay zyada relevant chunks return kar rahi thi jab woh chunks return kar rahi thi — lekin woh overall fewer chunks return kar rahi thi, aur woh chunks miss kar rahi thi jo important the.
+reranker precision optimize करने के लिए tune किया गया था — retrieve किए गए chunks का वह hissa jo relevant है। लेकिन precision fewer, ज़्यादा relevant chunks return करने पर reward देता है। reranker ne वह chunks return करने seekh लिया jis पर वह ज़्यादा confident था, unsure वाले chunks drop कर के। recall 0.82 से 0.61 aa गई। system chunks return करते samay ज़्यादा relevant chunks return कर रही थी jab वह chunks return कर रही थी — लेकिन वह overall fewer chunks return कर रही थी, और वह chunks miss कर रही थी jo important the.
 
-team ne ek metric optimize kiya jabki doosre ka naam report kiya. unhonne precision improve kiya aur use "retrieval quality" kaha. Lekin retrieval quality ek metric nahi hai. yeh do hain, aur yeh alag-alag sawal ka jawab dete hain.
+team ne एक metric optimize किया jabki doosre का naam report किया। unhonne precision improve किया और use "retrieval quality" kaha. लेकिन retrieval quality एक metric नहीं है। यह do हैं, और यह alag-alag सवाल का jawab देते हैं।
 
 [BRANCH: "precision aur recall mein kya farak hai? yeh alag-alag kyo important hain?"]
 → वैकल्पिक 1: analogy
 
 ### precision aur recall alag-alag sawal ka jawab dete hain
 
-**precision** poochta hai: retrieve kiye gaye chunks mein, kon se relevant hain? yeh accuracy ki measure hai — main kam se kam irrelevant results return kar raha hoon?
+**precision** poochta है: retrieve किए गए chunks में, kon से relevant हैं? यह accuracy की measure है — main कम से कम irrelevant results return कर रहा hoon?
 
-**recall** poochta hai: exist karte wale relevant chunks mein, main ne kon se retrieve kiya? yeh completeness ki measure hai — main kon se relevant results miss kar raha hoon?
+**recall** poochta है: exist करते वाले relevant chunks में, main ne kon से retrieve किया? यह completeness की measure है — main kon से relevant results miss कर रहा hoon?
 
-yeh ek hi chiz ke complementary views nahi hain. yeh alag-alag sawal hain alag-alag failure modes ke saath. ek system high precision aur low recall ho sakta hai — woh sirf woh chunks return karti hai jis par woh certain hai, jo relevant hain unme se bahut se miss karti hai. ek system low precision aur high recall ho sakta hai — woh sab relevant return karti hai, lekin bahut se irrelevant chunks bhi return karti hai.
+यह एक ही chiz के complementary views नहीं हैं। यह alag-alag सवाल हैं alag-alag failure modes के साथ। एक system high precision और low recall ho सकता है — वह सिर्फ़ वह chunks return करती है jis पर वह certain है, jo relevant हैं unme से बहुत से miss करती है। एक system low precision और high recall ho सकता है — वह sab relevant return करती है, लेकिन बहुत से irrelevant chunks भी return करती है।
 
-upar wale reranker failure ek classic precision-recall tradeoff hai. reranker ne zyada selective banne se precision improve kiya, lekin woh chunks drop karne se recall reduce kiya jo relevant the lekin kam score kar rahe the.
+ऊपर वाले reranker failure एक classic precision-recall tradeoff है। reranker ne ज़्यादा selective banne से precision improve किया, लेकिन वह chunks drop करने से recall reduce किया jo relevant the लेकिन कम score कर रहे the.
 
 ### metric ka joda fault localise karta hai
 
-yeh useful hissa hai. numbers ka ek pair, ek saath padha, aap ko batata hai ki problem kahan hai:
+यह useful hissa है। numbers का एक pair, एक साथ padha, aap को बताता है की problem कहाँ है:
 
-low precision, low recall: retrieval kaam hi nahi kar raha. embedding model, index, fusion check karo.
+low precision, low recall: retrieval kaam ही नहीं कर रहा। embedding model, index, fusion check करें।
 
-high precision, low recall: over-selection; reranker ya top_k zyada aggressive hai. reranking aur top_k check karo.
+high precision, low recall: over-selection; reranker ya top_k ज़्यादा aggressive है। reranking और top_k check करें।
 
-low precision, high recall: zyada kuch pull kiya ja raha hai; threshold zyada permissive hai. similarity floor aur top_k check karo.
+low precision, high recall: ज़्यादा कुछ pull किया जा रहा है; threshold ज़्यादा permissive है। similarity floor और top_k check करें।
 
-high precision, high recall: retrieval theek hai. problem generation hai, retrieval nahi.
+high precision, high recall: retrieval theek है। problem generation है, retrieval नहीं।
 
-woh table metrics ko alag karne ka poora practical value hai. "retrieval bad hai" actionable nahi hai. "precision 0.79 hai aur recall 0.51 hai" directly over-selection aur ek top_k par point karta hai jo zyada chhota hai.
+वह table metrics को alag करने का पूरा practical value है। "retrieval bad है" actionable नहीं है। "precision 0.79 है और recall 0.51 है" directly over-selection और एक top_k पर point करता है jo ज़्यादा छोटा है।
 
 ### recall ek floor hai jise aap tune nahi kar sakte
 
-ek hard constraint worth bataana, kyoki yeh bahut se futile tuning ko khatam karta hai: agar relevant chunk exist nahi karta, toh koi bhi parameter setting use retrieve nahi karega.
+एक hard constraint worth bataana, kyoki यह बहुत से futile tuning को खत्म करता है: अगर relevant chunk exist नहीं करता, तो कोई भी parameter setting use retrieve नहीं karega.
 
-agar chunking galat tha — agar jawab ek boundary par dislocate ho gaya tha — toh reranking, threshold tuning, ya hybrid search ki koi bhi amount use nahi dhund sakta. chunk exist nahi karta ek retrievable unit ke roop mein. jawab corpus mein hai lekin chunk mein nahi, aur retrieval system use dekh nahi sakti.
+अगर chunking गलत था — अगर jawab एक boundary पर dislocate ho गया था — तो reranking, threshold tuning, ya hybrid search की कोई भी amount use नहीं dhund सकता। chunk exist नहीं करता एक retrievable unit के roop में। jawab corpus में है लेकिन chunk में नहीं, और retrieval system use dekh नहीं सकती।
 
-yeh hai kyo ingestion aur chunking foundation hain. koi bhi reranker corpus fix nahi kar sakta jo galat cut hua tha. floor tuning problem nahi hai — yeh ingestion problem hai.
+यह है kyo ingestion और chunking foundation हैं। कोई भी reranker corpus fix नहीं कर सकता jo गलत cut हुआ था। floor tuning problem नहीं है — यह ingestion problem है।
 
 ### reranking: woh faisla jo justify kiya jaana chahiye
 
-ek reranker initial search se retrieve kiye gaye chunks leta hai aur unhe reorder karta hai. yeh precision improve kar sakta hai un chunks ko promoting karke jo relevant hone ke zyada chance rakhte hain aur woh chunks demoting karke jo nahi hain.
+एक reranker initial search से retrieve किए गए chunks लेता है और उन्हें reorder करता है। यह precision improve कर सकता है un chunks को promoting karke jo relevant होने के ज़्यादा chance रखते हैं और वह chunks demoting karke jo नहीं हैं।
 
-lekin reranking ek faisla hai jo justify kiya jaana chahiye. reranker ki accuracy khud ek metric hai — woh kab correctly identify karta hai ki kon se chunks relevant hain? ek reranker jo relevant chunk ko irrelevant wale ke niche misrank karta hai woh sirf recall reduce nahi karta; woh precision ki ek false impression banata hai.
+लेकिन reranking एक फ़ैसला है jo justify किया जाना चाहिए। reranker की accuracy खुद एक metric है — वह कब correctly identify करता है की kon से chunks relevant हैं? एक reranker jo relevant chunk को irrelevant वाले के niche misrank करता है वह सिर्फ़ recall reduce नहीं करता; वह precision की एक false impression banata है।
 
-reranker evaluate karne ka sahi tarika hai uski khud ki accuracy measure karna — woh kab correctly relevant chunks identify karta hai — aur reranking ke baad system ki recall measure karna, sirf precision nahi.
+reranker evaluate करने का सही tarika है उसकी खुद की accuracy measure करना — वह कब correctly relevant chunks identify करता है — और reranking के बाद system की recall measure करना, सिर्फ़ precision नहीं।
 
 [BRANCH: "kya aap ek asli example dikha sakte hain precision-recall tradeoff ka?"]
 → वैकल्पिक 2: examples
 
 ### woh ek jo important hai
 
-> **precision aur recall alag-alag sawal ka jawab dete hain, aur ek team jo ek optimize karti hai jabki doosre ka naam report karti hai woh ek quarter spend kar degi ek number improve karne mein jo product ke zyada galat kiya.**
+> **precision और recall alag-alag सवाल का jawab देते हैं, और एक team jo एक optimize करती है jabki doosre का naam report करती है वह एक quarter spend कर देगी एक number improve करने में jo product के ज़्यादा गलत किया.**
 
-retrieval quality ek metric nahi hai. yeh do hain, aur inhe ek saath measure karna chahiye. ek system jo precision par achha dikhti hai lekin recall par bura hai woh ek achhi retrieval system nahi hai — woh ek system hai jo kam, accurate results return karti hai aur bahut se relevant miss karti hai. product galat hota hai kyoki users apne zaroorat ke jawab nahi dhund paate.
+retrieval quality एक metric नहीं है। यह do हैं, और inhe एक साथ measure करना चाहिए। एक system jo precision पर achha dikhti है लेकिन recall पर bura है वह एक achhi retrieval system नहीं है — वह एक system है jo कम, accurate results return करती है और बहुत से relevant miss करती है। product गलत होता है kyoki users अपने ज़रूरत के jawab नहीं dhund paate.
 
 ### closing — lesson 8 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. precision kya sawal ka jawab deta hai? recall kya sawal ka jawab deta hai? yeh alag kya hai?
-2. jab aap recall measure kiye bina precision optimize karte hain toh kya hota hai? product kyo galat hota hai?
-3. kyo recall ko ek certain floor se upar tune nahi kiya ja sakta? yeh chunking aur retrieval ke beech relationship batata hai kya?
+1. precision क्या सवाल का jawab देता है? recall क्या सवाल का jawab देता है? यह alag क्या है?
+2. jab aap recall measure किए बिना precision optimize करते हैं तो क्या होता है? product kyo गलत होता है?
+3. kyo recall को एक certain floor से ऊपर tune नहीं किया जा सकता? यह chunking और retrieval के बीच relationship बताता है क्या?
 
-lesson 8 se pehle — tools, loops aur control — yeh sochna hai: retrieval quality yeh decide karta hai ki system kya dhund sakti hai. lekin jab system ke paas sirf dhundne se zyada kaam karne ki capability hai toh kya hota hai? jab woh act kar sakti hai — tools call kar sakti hai, actions execute kar sakti hai, duniya badal sakti hai? yeh sawal hai jo agla lesson answer karta hai, aur yeh wahin hai jahan text action ban jata hai.
+lesson 8 से पहले — tools, loops और control — यह सोचना है: retrieval quality यह decide करता है की system क्या dhund सकती है। लेकिन jab system के पास सिर्फ़ dhundne से ज़्यादा kaam करने की capability है तो क्या होता है? jab वह act कर सकती है — tools call कर सकती है, actions execute कर सकती है, duniya badal सकती है? यह सवाल है jo agla lesson answer करता है, और यह wahin है जहाँ text action ban jata है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "precision aur recall mein kya farak hai? yeh alag-alag kyo important hain?"
-> **purpose:** ek search party ki analogy se precision vs recall samjhao.
+> **trigger:** विद्यार्थी poochta है "precision और recall में क्या farak है? यह alag-alag kyo important हैं?"
+> **purpose:** एक search party की analogy से precision vs recall samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap ek missing person ko forest mein dhund rahe hain. aap ke paas ek search team hai jo wahi log la sakti hai jo woh dhundti hai.
+aise socho. imagine करें की aap एक missing person को forest में dhund रहे हैं। aap के पास एक search team है jo wahi log la सकती है jo वह dhundti है।
 
-**precision** poochta hai: team jo log la rahi hai unmein se, kon sa missing person tha? agar team 10 log lati hai aur sirf 1 missing person hai, toh precision 10% hai. team bahut se irrelevant log la rahi hai.
+**precision** poochta है: team jo log la रही है उनमें से, kon sa missing person था? अगर team 10 log lati है और सिर्फ़ 1 missing person है, तो precision 10% है। team बहुत से irrelevant log la रही है।
 
-**recall** poochta hai: missing person ke possible locations mein, team ne kon se search kiya? agar person 10 locations mein ho sakta hai aur team ne 8 mein search kiya, toh recall 80% hai. team ne 2 locations miss kiye.
+**recall** poochta है: missing person के possible locations में, team ne kon से search किया? अगर person 10 locations में ho सकता है और team ne 8 में search किया, तो recall 80% है। team ne 2 locations miss किए।
 
-ab yeh key insight hai. yeh alag-alag problems hain alag-alag fixes ke saath:
+अब यह key insight है। यह alag-alag problems हैं alag-alag fixes के साथ:
 
-- agar precision low hai, toh team zyada irrelevant log la rahi hai. fix hai team ko zyada selective banana — sirf woh log lana jin par woh confident hai ki woh missing person hai. Lekin yeh recall reduce kar sakta hai, kyoki team woh locations skip kar sakti hai jis par woh unsure hai.
+- अगर precision low है, तो team ज़्यादा irrelevant log la रही है। fix है team को ज़्यादा selective banana — सिर्फ़ वह log lana jin पर वह confident है की वह missing person है। लेकिन यह recall reduce कर सकता है, kyoki team वह locations skip कर सकती है jis पर वह unsure है।
 
-- agar recall low hai, toh team enough locations search nahi kar rahi hai. fix hai zyada locations search karna. Lekin yeh precision reduce kar sakta hai, kyoki team additional locations se zyada irrelevant log la sakti hai.
+- अगर recall low है, तो team enough locations search नहीं कर रही है। fix है ज़्यादा locations search करना। लेकिन यह precision reduce कर सकता है, kyoki team additional locations से ज़्यादा irrelevant log la सकती है।
 
-ek team jo sirf precision measure karti hai woh soch sakti hai ki woh achha kaam kar rahi hai — woh sirf woh log lati hai jin par woh sure hai. Lekin agar woh sirf 50% forest search kar rahi hai, toh woh half possible locations miss kar rahi hai. missing person woh 50% mein hai jise team ne search nahi kiya, aur searched areas mein precision ki koi bhi amount use nahi dhund sakti.
+एक team jo सिर्फ़ precision measure करती है वह soch सकती है की वह achha kaam कर रही है — वह सिर्फ़ वह log lati है jin पर वह sure है। लेकिन अगर वह सिर्फ़ 50% forest search कर रही है, तो वह half possible locations miss कर रही है। missing person वह 50% में है jise team ne search नहीं किया, और searched areas में precision की कोई भी amount use नहीं dhund सकती।
 
-yeh bilkul wahi hai jo retrieval team ke saath hua. unhonne selective banne se precision improve kiya, lekin kam areas search karne se recall reduce kiya. product galat hua kyoki users system woh areas mein jawab nahi dhund sake jise woh ab search nahi kar rahi thi.
+यह bilkul wahi है jo retrieval team के साथ हुआ। unhonne selective banne से precision improve किया, लेकिन कम areas search करने से recall reduce किया। product गलत हुआ kyoki users system वह areas में jawab नहीं dhund sake jise वह अब search नहीं कर रही थी।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap ek asli example dikha sakte hain precision-recall tradeoff ka?"
-> **purpose:** production mein precision-recall tradeoffs ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap एक असली example dikha सकते हैं precision-recall tradeoff का?"
+> **purpose:** production में precision-recall tradeoffs के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno precision-recall tradeoff failures production systems se.
+यह हैं तीनों precision-recall tradeoff failures production systems से।
 
-**example 1: aggressive reranker.** ek product support platform ne retrieval system reranker ke saath deploy kiya. reranker precision optimize karne ke liye tune kiya gaya — woh chunks promote karta tha jis par woh zyada confident tha aur baaki demot karta tha. ek week ke baad, precision 0.66 se 0.79 aai. Lekin recall 0.82 se 0.61 aa gayi. reranker correctly sabse relevant chunks identify kar raha tha — lekin woh chunks drop kar raha tha jo relevant the lekin kam score kar rahe the. niche features ke baare mein puchne wale users, jo lower-scoring chunks mein cover kiye gaye the, "no results" milne lage kyoki reranker ne woh chunks return threshold ke niche demot kiya tha. product zyada galat hua wahi users ke liye jinhe sabse zaroorat thi.
+**example 1: aggressive reranker.** एक product support platform ne retrieval system reranker के साथ deploy किया। reranker precision optimize करने के लिए tune किया गया — वह chunks promote करता था jis पर वह ज़्यादा confident था और baaki demot करता था। एक week के बाद, precision 0.66 से 0.79 aai. लेकिन recall 0.82 से 0.61 aa गई। reranker correctly सबसे relevant chunks identify कर रहा था — लेकिन वह chunks drop कर रहा था jo relevant the लेकिन कम score कर रहे the. niche features के baare में पूछने वाले users, jo lower-scoring chunks में cover किए गए the, "no results" milne lage kyoki reranker ne वह chunks return threshold के niche demot किया था। product ज़्यादा गलत हुआ wahi users के लिए जिन्हें सबसे ज़रूरत थी।
 
-**example 2: permissive threshold.** ek regulatory compliance platform ne retrieval low similarity threshold ke saath deploy kiya — 0.30. team ko high recall chahiye tha, toh unhonne threshold low rakha taaki woh kabhi bhi relevant chunk miss nahi karein. Lekin low threshold ka matlab tha ki system bahut se irrelevant chunks return karti thi — unrelated regulations se compliance text, boilerplate legal language, general policy statements. precision 0.41 par aa gayi. users ko bahut se irrelevant results se ek relevant chunk dhundne ke liye sift karna padta tha. team ke paas high recall thi lekin low precision, aur user experience ekdam galat tha. fix arbitrarily threshold badhana nahi tha — yeh tha ek evaluation set banana, known-relevant chunks ke relevance scores ki distribution measure karna, aur dono metrics ko balance karne wali level par threshold set karna.
+**example 2: permissive threshold.** एक regulatory compliance platform ne retrieval low similarity threshold के साथ deploy किया — 0.30. team को high recall चाहिए था, तो unhonne threshold low रखा taaki वह kabhi भी relevant chunk miss नहीं करें। लेकिन low threshold का मतलब था की system बहुत से irrelevant chunks return करती थी — unrelated regulations से compliance text, boilerplate legal language, general policy statements. precision 0.41 पर aa गई। users को बहुत से irrelevant results से एक relevant chunk dhundne के लिए sift करना padta था। team के पास high recall थी लेकिन low precision, और user experience ekdam गलत था। fix arbitrarily threshold badhana नहीं था — यह था एक evaluation set banana, known-relevant chunks के relevance scores की distribution measure करना, और दोनों metrics को balance करने वाली level पर threshold set करना।
 
-**example 3: small top_k.** ek knowledge management platform ne retrieval top_k set karke deploy kiya 3 — system sirf top 3 chunks return karti thi. team ne socha ki 3 enough hai kyoki sabse relevant chunk usually top 3 mein hota tha. Lekin complex questions ke liye jinhe multiple chunks se information ki zaroorat padti thi, top 3 enough nahi the — system relevant chunks miss kar rahi thi jo 4, 5, aur 6 rank par the. recall 0.58 aa gayi. complex questions puchne wale users ko incomplete jawab milte the. fix top_k 100 tak badhana nahi tha — yeh tha use 8 tak badhana, jo additional relevant chunks capture karta hai bina context window ko overwhelm karne.
+**example 3: small top_k.** एक knowledge management platform ne retrieval top_k set karke deploy किया 3 — system सिर्फ़ top 3 chunks return करती थी। team ne सोचा की 3 enough है kyoki सबसे relevant chunk usually top 3 में होता था। लेकिन complex questions के लिए जिन्हें multiple chunks से information की ज़रूरत padti थी, top 3 enough नहीं the — system relevant chunks miss कर रही थी jo 4, 5, और 6 rank पर the. recall 0.58 aa गई। complex questions पूछने वाले users को incomplete jawab मिलते the. fix top_k 100 तक badhana नहीं था — यह था use 8 तक badhana, jo additional relevant chunks capture करता है बिना context window को overwhelm करने।
 
-har teeno mein pattern hai: **ek metric optimize kiye bina doosre ka measure kiye product galat kiya.** fix hamesha wahi hai — dono precision aur recall measure karo, samajho ki har ek metric aap ko kya batati hai, aur system ko us combination ke against tune karo, ek single number ke against nahi.
+har तीनों में pattern है: **एक metric optimize किए बिना doosre का measure किए product गलत किया.** fix hamesha wahi है — दोनों precision और recall measure करें, samajho की har एक metric aap को क्या बताती है, और system को us combination के against tune करें, एक single number के against नहीं।
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "precision aur recall mein kya farak hai? yeh alag-alag kyo important hain?" | शुरुवात ke baad — "precision aur recall alag-alag sawal ka jawab dete hain" se pehle | alt 1: analogy |
-| 2 | "kya aap ek asli example dikha sakte hain precision-recall tradeoff ka?" | "reranking: woh faisla jo justify kiya jaana chahiye" ke baad — "woh ek jo important hai" se pehle | alt 2: examples |
+| 1 | "precision और recall में क्या farak है? यह alag-alag kyo important हैं?" | शुरुवात के बाद — "precision और recall alag-alag सवाल का jawab देते हैं" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक असली example dikha सकते हैं precision-recall tradeoff का?" | "reranking: वह फ़ैसला jo justify किया जाना चाहिए" के बाद — "वह एक jo important है" से पहले | alt 2: examples |
 
 ---
 
