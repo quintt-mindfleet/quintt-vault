@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 4
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.1_Boundaries-and-Deployment-Shape.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F3.2.1: எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம்
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F3, Unit 7, Lesson 1 — எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F3.2.1: எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம்
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 7, Lesson 1 — எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### துவக்கம் — Cloud என அடையாளம் காணப்பட்ட ஒரு box
 
-ஒரு solutions architect ஒரு enterprise customer-க்கு ஒரு design-ஐ வழங்குகிறார். அது தூய்மையானது: API, model gateway, vector store, database, object store. அவற்றுக்கிடையேயான arrows, அனைத்தும் horizontal, அனைத்தும் symmetric. customer-இன் security lead சிறிது நேரம் அதைப் பார்த்து ஒரு கேள்வியைக் கேட்கிறார்.
+ஒரு solutions architect ஒரு enterprise customer-க்கு ஒரு design-ஐ வழங்குகிறார். அது தூய்மையானது: A P I, model gateway, vector store, database, object store. அவற்றுக்கிடையேயான arrows, அனைத்தும் horizontal, அனைத்தும் symmetric. customer-இன் security lead சிறிது நேரம் அதைப் பார்த்து ஒரு கேள்வியைக் கேட்கிறார்.
 
 *Vector store எந்த region-இல் உள்ளது?*
 
@@ -102,7 +105,7 @@ Region ஒரு compliance decision, deploy நேரத்தில் frozen.
 
 ### Gateway pattern மற்றும் statelessness
 
-AI அமைப்புகள் பெரும்பாலும் model calls-ஐ application code-இலிருந்து providers-ஐ அழைப்பதை விட ஒரு ஒற்றை outbound gateway வழியாக route செய்கின்றன. இது egress-ஐ centralise செய்கிறது — ஒவ்வொரு model call-உம் ஒரு point வழியாக செல்கிறது, cost, latency, volume measurable. provider swappable ஆக்குகிறது — application capability பெயரிடுகிறது; gateway அதை provider மற்றும் region-க்கு resolve செய்கிறது. residency enforceable ஆக்குகிறது — gateway provider-இன் region முடிவு செய்யப்படும் இடம், obligation met அல்லது broken ஆகும் இடம். failure shared ஆக்குகிறது — ஒரு gateway ஒரு blast radius; அதன் outage model-dependent ஒவ்வொரு feature-இன் outage.
+A I அமைப்புகள் பெரும்பாலும் model calls-ஐ application code-இலிருந்து providers-ஐ அழைப்பதை விட ஒரு ஒற்றை outbound gateway வழியாக route செய்கின்றன. இது egress-ஐ centralise செய்கிறது — ஒவ்வொரு model call-உம் ஒரு point வழியாக செல்கிறது, cost, latency, volume measurable. provider swappable ஆக்குகிறது — application capability பெயரிடுகிறது; gateway அதை provider மற்றும் region-க்கு resolve செய்கிறது. residency enforceable ஆக்குகிறது — gateway provider-இன் region முடிவு செய்யப்படும் இடம், obligation met அல்லது broken ஆகும் இடம். failure shared ஆக்குகிறது — ஒரு gateway ஒரு blast radius; அதன் outage model-dependent ஒவ்வொரு feature-இன் outage.
 
 கடைசி வரிசை நேர்மையான செலவு. centralised gateway ஒரு **single point of compliance மற்றும் single point of failure**, இரண்டு பக்கங்களிலிருந்து பார்க்கப்படும் ஒரே design decision. gateway-க்கு சொந்த degradation plan தேவை — fallback provider, circuit breaker, no provider reachable போது ஒரு stated behaviour — அதன் unavailability partial degradation அல்ல, model-dependent எதற்கும் total.
 
@@ -178,7 +181,7 @@ Lesson 2 — Cloud Landing Zones and Containers — முன்: எது sepa
 
 **உதாரணம் 1: நாட்டை விட்டு வெளியேறிய handbook.** ஒரு mining நிறுவனம் தனது safety handbook-க்கு ஒரு internal assistant கட்டியது. diagram-இல் vector store இருந்தது, region கூறப்படவில்லை. vector store India-க்கு வெளியே ஒரு region-இல் hosted ஆக இருந்தது. embedding store, நிறுவனத்தின் internal handbook-இன் chunked text-ஐ வைத்திருந்தது, மேலும் நிறுவனத்தின் counsel handbook content-ஐ India-க்கு வெளியே செயல்படுத்த முடியாது என்று தீர்ப்பளித்துள்ளார். design procurement-இல் reject செய்யப்பட்டது — component தவறாக இருந்ததால் அல்ல, customer அதிகம் கவனித்த முடிவை சுமந்த ஒரே ஒரு unstated field காரணமாக. சரிசெய்வது rewrite அல்ல; diagram-இல் ஒவ்வொரு data-holding component-இன் region-ஐக் கூறுவது, reviewer lawful என்று சொல்ல முடியும். பாடம்: deployment diagram jurisdiction பற்றிய ஒரு அறிக்கை, unstated region ஒரு பதிலளிக்கப்படாத legal கேள்வி.
 
-**உதாரணம் 2: border கடந்த backup.** ஒரு payment reconciliation service, resilience-க்காக database-ஐ இரண்டு regions முழுவதும் replicate செய்ய configured ஆனது. primary region fail ஆனபோது, standby promoted — standby India-க்கு வெளியே ஒரு region-இல் இருந்தது. service நான்கு மணி நேரத்தில் recovered, பின்னர் compliance, பணப்பரிவர்த்தனை தரவு India-க்கு வெளியே சேமிக்கப்பட்டு செயல்படுத்தப்பட்டது என்பதைக் கண்டறிந்தது, RBI directive பணப்பரிவர்த்தனை தரவு India-இல் மட்டுமே சேமிக்கப்பட வேண்டும் என்று கோருகிறது. India-only தரவுக்கு multi-region replication uptime justification உடன் compliance incident ஆக இருந்தது. சரிசெய்வது அதே jurisdiction-இல் ஒரு standby, longer recovery time accept செய்வது. பாடம்: resilience மற்றும் residency conflict ஆகும்போது, residency wins, மேலும் resilience பதில் jurisdiction-இல் இருக்க வேண்டும்.
+**உதாரணம் 2: border கடந்த backup.** ஒரு payment reconciliation service, resilience-க்காக database-ஐ இரண்டு regions முழுவதும் replicate செய்ய configured ஆனது. primary region fail ஆனபோது, standby promoted — standby India-க்கு வெளியே ஒரு region-இல் இருந்தது. service நான்கு மணி நேரத்தில் recovered, பின்னர் compliance, பணப்பரிவர்த்தனை தரவு India-க்கு வெளியே சேமிக்கப்பட்டு செயல்படுத்தப்பட்டது என்பதைக் கண்டறிந்தது, R B I directive பணப்பரிவர்த்தனை தரவு India-இல் மட்டுமே சேமிக்கப்பட வேண்டும் என்று கோருகிறது. India-only தரவுக்கு multi-region replication uptime justification உடன் compliance incident ஆக இருந்தது. சரிசெய்வது அதே jurisdiction-இல் ஒரு standby, longer recovery time accept செய்வது. பாடம்: resilience மற்றும் residency conflict ஆகும்போது, residency wins, மேலும் resilience பதில் jurisdiction-இல் இருக்க வேண்டும்.
 
 **உதாரணம் 3: check இல்லாத config.** ஒரு fintech நிறுவனத்தின் model gateway, approved region-இல் provider-க்கு calls route செய்ய configured ஆனது. region, config file-இல் ஒரு value, deploy rights உள்ள எவரும் மாற்றலாம். ஒரு developer, latency debugging செய்து, region-ஐ faster inference உள்ள ஒன்றுக்கு மாற்றினார் — approved set-க்கு வெளியே உள்ள ஒன்று. test fail ஆகவில்லை, reviewer கவனிக்கவில்லை, personal data restricted destination-க்கு flow செய்ய ஆரம்பித்தது. breach வாரங்களுக்குப் பிறகு audit-இல் கண்டறியப்பட்டது. சரிசெய்வது "regions-ஐ கவனமாக" பற்றிய policy statement அல்ல. அது CI-இல் check: declared region-ஐ per-data-class allowlist-க்கு assert செய்யவும், mismatch-ஐ fail the build செய்யவும். பாடம்: design document-இல் மட்டுமே வாழும் residency requirement, one-line config change மீறக்கூடிய requirement.
 

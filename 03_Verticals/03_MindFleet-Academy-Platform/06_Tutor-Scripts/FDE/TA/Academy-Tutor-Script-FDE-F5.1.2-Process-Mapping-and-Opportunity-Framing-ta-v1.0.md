@@ -6,17 +6,20 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 2
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 10, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F5.1.2: process mapping மற்றும் opportunity framing
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F5, Unit 10, Lesson 2 — process mapping மற்றும் opportunity framing கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.1.2: process mapping மற்றும் opportunity framing
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F5, Unit 10, Lesson 2 — process mapping மற்றும் opportunity framing கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -114,7 +117,7 @@ Practical procedure குறுகியது:
 | 3 | மற்ற இடங்களில் capacity-ஐ உயர்த்தினால், ஏதேனும் மாறுமா? |
 | 4 | *இந்த* stage-இன் capacity-ஐ எது உயர்த்தும், அல்லது அதன் வழியாக செல்ல வேண்டியதை எது குறைக்கும்? |
 
-நான்காவது கேள்வி AI work வழக்கமாக சேரும் இடம், பதில் அடிக்கடி "process it faster" அல்ல, **"stop sending it there"** — அந்த decision தேவையுள்ள குறைவான items, வேறு decision rule, அல்லது authority தேவையில்லாத cases-க்கு exemption. அது software-க்கு அல்ல, process-க்கு design change, அது வழக்கமாக குறைந்த செலவு.
+நான்காவது கேள்வி A I work வழக்கமாக சேரும் இடம், பதில் அடிக்கடி "process it faster" அல்ல, **"stop sending it there"** — அந்த decision தேவையுள்ள குறைவான items, வேறு decision rule, அல்லது authority தேவையில்லாத cases-க்கு exemption. அது software-க்கு அல்ல, process-க்கு design change, அது வழக்கமாக குறைந்த செலவு.
 
 இது வணிகரீதியாக முக்கியமானதற்கான காரணம், non-constraint-ஐ improve செய்யும் proposal மோசமான வகையில் unfalsifiable: அது வேலை செய்வது போல தோன்றும், ஏனெனில் எதுவும் மோசமடையவில்லை, customer throughput நகராது. Engagement consultant puzzled-ஆகவும் customer polite-ஆகவும் முடிகிறது.
 

@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 6
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.3_Infrastructure-as-Code-and-Resilience.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F3.2.3: குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன்
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F3, Unit 7, Lesson 3 — குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F3.2.3: குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன்
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 7, Lesson 3 — குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -174,7 +177,7 @@ Six lessons ago, இந்த strand payment-data jurisdiction மீதான p
 
 Hook-இன் குழுவிடம் runbook, standby, confidence இருந்தது. completed reconstruction இல்லை, அதனால் three hand-made resources system அவற்றை needing முன் invisible ஆக இருந்தன — ஒன்பது நாட்கள் never true ஆன definition கண்டறிய செலவிடப்பட்டது.
 
-அது Strand F3 முழுவதும் ஒரு வாக்கியத்தில். ஒவ்வொரு chapter, same கேள்வியை different register-இல் கேட்டது: *இந்த claim checkable ஆகுமா?* தரவு எங்கு போகலாம். effect duplicate ஆகுமா. யார் invoke செய்யலாம். எது separate. அது எதை reach செய்யும். அதை rebuild செய்ய முடியுமா. **Artefact பின்னால் உள்ள claim enterprise review survive செய்கிறது; ஒன்றுமில்லாத claim promise, FDE role அதை replace செய்ய உள்ளது.**
+அது Strand F3 முழுவதும் ஒரு வாக்கியத்தில். ஒவ்வொரு chapter, same கேள்வியை different register-இல் கேட்டது: *இந்த claim checkable ஆகுமா?* தரவு எங்கு போகலாம். effect duplicate ஆகுமா. யார் invoke செய்யலாம். எது separate. அது எதை reach செய்யும். அதை rebuild செய்ய முடியுமா. **Artefact பின்னால் உள்ள claim enterprise review survive செய்கிறது; ஒன்றுமில்லாத claim promise, F D E role அதை replace செய்ய உள்ளது.**
 
 ### முடிவு — Strand F4-க்கு முன் யோசிக்க
 

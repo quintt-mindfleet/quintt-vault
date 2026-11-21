@@ -5,18 +5,21 @@ tier: 2
 sequence: 11
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 11)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# Tutor Script — WS-T2-S11: DPDPA 2023 (Tamil)
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** Session 11-க்கான உரையாடல் வடிவ voice tutor script — Digital Personal Data Protection Act 2023 (DPDP Act), India-இன் data protection law aur AI systems-ல் அதன் implications-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+# Tutor Script — WS-T2-S11: D P D P Act 2023 (Tamil)
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** Session 11-க்கான உரையாடல் வடிவ voice tutor script — Digital Personal Data Protection Act 2023 (D P D P Act), India-இன் data protection law aur A I systems-ல் அதன் implications-ன் முழு விவரத்தையும் உள்ளடக்கியது.
 >
 > **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
 
@@ -26,13 +29,13 @@ created: 2026-11-08
 
 ### தொடக்கம் — India's Data Protection Law
 
-Session 10 eight pillars of data governance பற்றி சொன்னது. இப்போது மிக முக்கியமான compliance pillar-ல் ஆழமாகச் செல்கிறோம்: the Digital Personal Data Protection Act 2023 — the DPDP Act. இது India-இன் data protection law, aur AI systems personal data எவ்வாறு process செய்கின்றன என்பதை கட்டுப்படுத்துகிறது.
+Session 10 eight pillars of data governance பற்றி சொன்னது. இப்போது மிக முக்கியமான compliance pillar-ல் ஆழமாகச் செல்கிறோம்: the Digital Personal Data Protection Act 2023 — the D P D P Act. இது India-இன் data protection law, aur A I systems personal data எவ்வாறு process செய்கின்றன என்பதை கட்டுப்படுத்துகிறது.
 
-DPDP Act 11 August 2023-ல் enacted செய்யப்பட்டது. இது personal data — ஒரு individual-ஐ அடையாளம் காட்டும் data — பாதுகாப்புக்கான ஒரு framework அமைக்கிறது. இது ஒரு AI law அல்ல, ஆனால் அது AI systems-ஐ அவற்றின் data pipelines மூலம் கட்டுப்படுத்துகிறது. ஒவ்வொரு AI system-ம் personal data process செய்யும் — அதுதான் பெரும்பாலான AI systems — DPDP Act-ஐ பின்பற்ற வேண்டும்.
+D P D P Act 11 August 2023-ல் enacted செய்யப்பட்டது. இது personal data — ஒரு individual-ஐ அடையாளம் காட்டும் data — பாதுகாப்புக்கான ஒரு framework அமைக்கிறது. இது ஒரு A I law அல்ல, ஆனால் அது A I systems-ஐ அவற்றின் data pipelines மூலம் கட்டுப்படுத்துகிறது. ஒவ்வொரு A I system-ம் personal data process செய்யும் — அதுதான் பெரும்பாலான A I systems — D P D P Act-ஐ பின்பற்ற வேண்டும்.
 
-### The DPDP Act's Core Principles
+### The D P D P Act's Core Principles
 
-DPDP Act ஏழு core principles அமைக்கிறது:
+D P D P Act ஏழு core principles அமைக்கிறது:
 
 **1. Consent (சம்மதம்):** Personal data ஒரு individual-இன் (the "Data Principal") consent-உடன் மட்டுமே process செய்ய முடியும். Consent free, specific, informed, unconditional, and unambiguous ஆக இருக்க வேண்டும்.
 
@@ -40,7 +43,7 @@ DPDP Act ஏழு core principles அமைக்கிறது:
 
 **3. Data Minimisation (தரவு குறைப்பு):** குறிப்பிட்ட நோக்கத்திற்கு தேவையான data-வை மட்டுமே collected செய்ய முடியும். Credit scoring income aur credit history தேவைப்பட்டால், individual-இன் medical records collected செய்ய முடியாது.
 
-**4. Data Accuracy (தரவு துல்லியம்):** Data accurate aur complete ஆக இருக்க வேண்டும். Inaccurate data incorrect AI decisions-க்கு வழிவகுக்கும்.
+**4. Data Accuracy (தரவு துல்லியம்):** Data accurate aur complete ஆக இருக்க வேண்டும். Inaccurate data incorrect A I decisions-க்கு வழிவகுக்கும்.
 
 **5. Data Retention Limitation (தரவு வைத்திருக்கும் கால வரையறை):** Data குறிப்பிட்ட நோக்கத்திற்கு தேவையான காலத்திற்கு மட்டுமே retained செய்ய முடியும். அதற்குப் பிறகு, அது deleted or anonymised செய்யப்பட வேண்டும்.
 
@@ -48,32 +51,32 @@ DPDP Act ஏழு core principles அமைக்கிறது:
 
 **7. Accountability (பொறுப்பு):** Personal data process செய்யும் entity (the "Data Fiduciary") compliance-க்கு பொறுப்பானவை. Data Fiduciary சில cases-ல் Data Protection Officer designate செய்ய வேண்டும்.
 
-### The DPDP Act and AI Systems
+### The D P D P Act and A I Systems
 
-DPDP Act directly AI-ஐ regulate செய்யாது. அது data processing-ஐ regulate செய்கிறது. ஆனால் AI systems data-intensive — அவை personal data-ஐ input-ஆக எடுத்துக்கொள்கின்றன, personal data-ஐ output-ஆக உருவாக்குகின்றன, aur training pipelines-ல் personal data maintained செய்கின்றன. DPDP Act ஒவ்வொரு stage-ஐயும் கட்டுப்படுத்துகிறது:
+D P D P Act directly A I-ஐ regulate செய்யாது. அது data processing-ஐ regulate செய்கிறது. ஆனால் A I systems data-intensive — அவை personal data-ஐ input-ஆக எடுத்துக்கொள்கின்றன, personal data-ஐ output-ஆக உருவாக்குகின்றன, aur training pipelines-ல் personal data maintained செய்கின்றன. D P D P Act ஒவ்வொரு stage-ஐயும் கட்டுப்படுத்துகிறது:
 
-**Training Data:** AI models-ஐ train செய்ய பயன்படுத்தப்படும் personal data consent-உடன் process செய்யப்பட வேண்டும். Training data-ல் consent இல்லாத personal data இருந்தால் — customer names, email addresses, purchase history — AI system-இன் training DPDP Act-ஐ violate செய்கிறது.
+**Training Data:** A I models-ஐ train செய்ய பயன்படுத்தப்படும் personal data consent-உடன் process செய்யப்பட வேண்டும். Training data-ல் consent இல்லாத personal data இருந்தால் — customer names, email addresses, purchase history — A I system-இன் training D P D P Act-ஐ violate செய்கிறது.
 
-**Input Data:** AI system receive செய்யும் personal data consent aur purpose limitation-உடன் process செய்யப்பட வேண்டும். Income aur credit history data receive செய்யும் AI credit scoring system அந்த specific purpose-க்கு consent obtained செய்திருக்க வேண்டும்.
+**Input Data:** A I system receive செய்யும் personal data consent aur purpose limitation-உடன் process செய்யப்பட வேண்டும். Income aur credit history data receive செய்யும் A I credit scoring system அந்த specific purpose-க்கு consent obtained செய்திருக்க வேண்டும்.
 
-**Output Data:** AI system-இன் output-ல் personal data இருக்கலாம். AI system personal data உள்ள personalised recommendations generate செய்தால், output processing DPDP Act-ஐ பின்பற்ற வேண்டும்.
+**Output Data:** A I system-இன் output-ல் personal data இருக்கலாம். A I system personal data உள்ள personalised recommendations generate செய்தால், output processing D P D P Act-ஐ பின்பற்ற வேண்டும்.
 
-**Model Memory:** Personal data-இன் "memory" maintained செய்யும் AI systems — conversation history, preference data, behavioural patterns — DPDP Act-இன் retention limitation-ஐ பின்பற்ற வேண்டும். System personal data தேவைக்கு அதிகமாக retained செய்தால், அது Act-ஐ violate செய்கிறது.
+**Model Memory:** Personal data-இன் "memory" maintained செய்யும் A I systems — conversation history, preference data, behavioural patterns — D P D P Act-இன் retention limitation-ஐ பின்பற்ற வேண்டும். System personal data தேவைக்கு அதிகமாக retained செய்தால், அது Act-ஐ violate செய்கிறது.
 
-### The DPDP Act's Extraterritorial Reach
+### The D P D P Act's Extraterritorial Reach
 
-EU AI Act-ஐப் போல, DPDP Act extraterritorial provisions உள்ளன. இது பின்வருவனவற்றிற்கு பொருந்தும்:
+E U A I Act-ஐப் போல, D P D P Act extraterritorial provisions உள்ளன. இது பின்வருவனவற்றிற்கு பொருந்தும்:
 1. India-ல் personal data-ஐ process செய்வது
 2. India-க்கு வெளியே personal data-ஐ process செய்வது, ஆனால் Indian data principals-க்கு offered செய்யப்பட்டால்
 
-இதன் பொருள் — Singapore or US-ல் உருவாக்கப்பட்ட AI system — Indian customers-இன் personal data process செய்தால் — DPDP Act-ஐ பின்பற்ற வேண்டும். Act data-ஐப் பின்தொடர்கிறது, organisation-ஐ அல்ல.
+இதன் பொருள் — Singapore or US-ல் உருவாக்கப்பட்ட A I system — Indian customers-இன் personal data process செய்தால் — D P D P Act-ஐ பின்பற்ற வேண்டும். Act data-ஐப் பின்தொடர்கிறது, organisation-ஐ அல்ல.
 
-[BRANCH: "How does the DPDP Act compare to GDPR? Are they the same?"]
+[BRANCH: "How does the D P D P Act compare to GDPR? Are they the same?"]
 → Alternative 1: Analogy
 
-### Enterprise Case Study — NBFC AI Compliance
+### Enterprise Case Study — NBFC A I Compliance
 
-A ₹480 crore Indian NBFC AI credit scoring system deploy செய்தது. NBFC ஒவ்வொரு stage-லும் DPDP Act-ஐ பின்பற்ற வேண்டியிருந்தது:
+A 480 கோடி ரூபாய் Indian NBFC A I credit scoring system deploy செய்தது. NBFC ஒவ்வொரு stage-லும் D P D P Act-ஐ பின்பற்ற வேண்டியிருந்தது:
 
 **Consent:** Borrowers-இன் personal data (income, credit history, employment details) process செய்வதற்கு சம்மதம் அளித்தனர் — credit scoring-க்கான specific purpose-க்கு. Consent clear, informed consent form மூலம் obtained செய்யப்பட்டது — terms and conditions-ல் புதைக்கப்படவில்லை.
 
@@ -83,22 +86,22 @@ A ₹480 crore Indian NBFC AI credit scoring system deploy செய்தது
 
 **Data Accuracy:** NBFC borrower data-இன் accuracy validate செய்தது credit scoring-க்கு பயன்படுத்தும் முன். Credit bureau report-ல் incorrect information இருந்தால், NBFC borrower correct செய்வதற்கான mechanism provide செய்தது.
 
-**Retention Limitation:** Borrower data seven years retained செய்யப்பட்டது (RBI guidelines-க்கு உட்பட்ட regulatory requirement), பின்னர் securely destroyed செய்யப்பட்டது. Training data versioned செய்யப்பட்டது — ஒவ்வொரு model version specific data snapshot பயன்படுத்தியது, aur outdated data destroyed செய்யப்பட்டது.
+**Retention Limitation:** Borrower data seven years retained செய்யப்பட்டது (R B I guidelines-க்கு உட்பட்ட regulatory requirement), பின்னர் securely destroyed செய்யப்பட்டது. Training data versioned செய்யப்பட்டது — ஒவ்வொரு model version specific data snapshot பயன்படுத்தியது, aur outdated data destroyed செய்யப்பட்டது.
 
 **Security Safeguards:** Borrower data at rest aur in transit encrypted செய்யப்பட்டது. Access controls implemented செய்யப்பட்டன. Breaches Data Protection Board-க்கு 72 hours-க்குள் notified செய்யப்பட்டன.
 
-**Accountability:** NBFC Data Protection Officer designate செய்தது. DPO அனைத்து data processing activities-லும் DPDP Act compliance ensure செய்வதற்கு பொறுப்பானவர்.
+**Accountability:** NBFC Data Protection Officer designate செய்தது. DPO அனைத்து data processing activities-லும் D P D P Act compliance ensure செய்வதற்கு பொறுப்பானவர்.
 
-Result: NBFC day one-ல் இருந்து DPDP Act compliant ஆக இருந்தது. Data Protection Board-இன் முதல் audit நடத்தியபோது, NBFC complete compliance நிரூபிக்க முடிந்தது — consent management, purpose limitation, data minimisation, accuracy, retention, security, and accountability.
+Result: NBFC day one-ல் இருந்து D P D P Act compliant ஆக இருந்தது. Data Protection Board-இன் முதல் audit நடத்தியபோது, NBFC complete compliance நிரூபிக்க முடிந்தது — consent management, purpose limitation, data minimisation, accuracy, retention, security, and accountability.
 
-[BRANCH: "What happens if an organisation doesn't comply with the DPDP Act?"]
+[BRANCH: "What happens if an organisation doesn't comply with the D P D P Act?"]
 → Alternative 2: ELI5
 
-### DPDP Act and the Quintuple Framework
+### D P D P Act and the Quintuple Framework
 
-DPDP Act-இன் requirements Quintuple framework-உடன் cleanly map ஆகின்றன:
+D P D P Act-இன் requirements Quintuple framework-உடன் cleanly map ஆகின்றன:
 
-**DPDP Act Principles → Quintuple Implementation**
+**D P D P Act Principles → Quintuple Implementation**
 - Consent → Protocol Stack input validation + Data Governance Pillar 3 (Privacy)
 - Purpose Limitation → Governance Cycle Stage 1 (Draft) purpose specification + Data Governance Pillar 7 (Framework)
 - Data Minimisation → Data Governance Pillar 4 (Lifecycle) + Data Governance Pillar 3 (Privacy)
@@ -107,12 +110,12 @@ DPDP Act-இன் requirements Quintuple framework-உடன் cleanly map ஆ
 - Security Safeguards → Data Governance Pillar 2 (Security) + Periodic Table G-5 (Unauthorised Access)
 - Accountability → Data Governance Pillar 5 (Ownership) + Governance Cycle Stage 4 (Audit)
 
-[BRANCH: "Can you give a concrete example of how consent works in an AI system?"]
+[BRANCH: "Can you give a concrete example of how consent works in an A I system?"]
 → Alternative 3: Examples
 
-### The DPDP Act's Implementation — Rules and Regulations
+### The D P D P Act's Implementation — Rules and Regulations
 
-DPDP Act-இன் rules government finalise செய்யப்படுகின்றன. Rules issued செய்யப்பட்டால், அவை specific obligations உருவாக்கும்:
+D P D P Act-இன் rules government finalise செய்யப்படுகின்றன. Rules issued செய்யப்பட்டால், அவை specific obligations உருவாக்கும்:
 
 - **Consent Management:** Consent obtained, recorded, aur managed செய்யப்பட வேண்டிய விதிகள்.
 - **Data Principal Rights:** Individual rights — access, correction, deletion, grievance redressal — விதிகள்.
@@ -122,61 +125,61 @@ DPDP Act-இன் rules government finalise செய்யப்படுக�
 
 Tier 2 graduate rule-making process-ஐ monitor செய்ய வேண்டும் — Act framework provide செய்கிறது, ஆனால் rules operational detail provide செய்கின்றன. Quintuple framework Act aur rules issued செய்யப்பட்ட பின்பும் இரண்டிற்கும் compliant ஆக வடிவமைக்கப்பட்டுள்ளது.
 
-### Capstone Contribution — V1 DPDP Act Compliance Assessment
+### Capstone Contribution — V1 D P D P Act Compliance Assessment
 
-இந்த session உங்கள் V1 AI Risk Register initial draft capstone artefact-ல் contribute செய்கிறது. V1 artefact-க்கு உங்கள் chosen deployment context-க்கான DPDP Act compliance assessment தேவை.
+இந்த session உங்கள் V1 A I Risk Register initial draft capstone artefact-ல் contribute செய்கிறது. V1 artefact-க்கு உங்கள் chosen deployment context-க்கான D P D P Act compliance assessment தேவை.
 
-இன்றைய Hour 3 work: உங்கள் DPDP Act compliance assessment create செய்யுங்கள். ஏழு core principles-ல் ஒவ்வொன்றிற்கும், உங்கள் deployment-இன் current state assess செய்யுங்கள். பின்னர் three highest-priority DPDP Act compliance gaps identify செய்து remediation plan specify செய்யுங்கள்.
+இன்றைய Hour 3 work: உங்கள் D P D P Act compliance assessment create செய்யுங்கள். ஏழு core principles-ல் ஒவ்வொன்றிற்கும், உங்கள் deployment-இன் current state assess செய்யுங்கள். பின்னர் three highest-priority D P D P Act compliance gaps identify செய்து remediation plan specify செய்யுங்கள்.
 
 ### முடிவு — Session 12 Se Pehle Sochna
 
-Session 12 RBI Master Direction on IT பற்றி சொல்லும் — financial sector-இன் IT governance requirements.
+Session 12 R B I Master Direction on IT பற்றி சொல்லும் — financial sector-இன் IT governance requirements.
 
 உங்கள் comprehension-க்கு மூன்று கேள்விகள்:
 
-1. DPDP Act ஏன் AI systems-ஐ directly regulate செய்யாமல் data pipelines மூலம் கட்டுப்படுத்துகிறது?
-2. DPDP Act-இன் கீழ் consent GDPR-இன் கீழ் consent-லிருந்து எவ்வாறு வேறுபடுகிறது?
-3. DPDP Act-இன் extraterritorial reach AI deployments-க்கு ஏன் முக்கியமானது?
+1. D P D P Act ஏன் A I systems-ஐ directly regulate செய்யாமல் data pipelines மூலம் கட்டுப்படுத்துகிறது?
+2. D P D P Act-இன் கீழ் consent GDPR-இன் கீழ் consent-லிருந்து எவ்வாறு வேறுபடுகிறது?
+3. D P D P Act-இன் extraterritorial reach A I deployments-க்கு ஏன் முக்கியமானது?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "How does the DPDP Act compare to GDPR? Are they the same?"
-> **Purpose:** India's DPDP Act உடன் EU's GDPR ஒப்பிடுக.
+> **Trigger:** "How does the D P D P Act compare to GDPR? Are they the same?"
+> **Purpose:** India's D P D P Act உடன் EU's GDPR ஒப்பிடுக.
 > **Duration:** ~2 min
 
-இரண்டு வெவ்வேறு driving licences போல சிந்தியுங்கள். GDPR aur DPDP Act இரண்டும் drive செய்ய அனுமதிக்கின்றன — இரண்டும் personal data process செய்ய அனுமதிக்கின்றன. ஆனால் அவை வெவ்வேறு rules, வெவ்வேறு tests, aur வெவ்வேறு requirements உள்ளன.
+இரண்டு வெவ்வேறு driving licences போல சிந்தியுங்கள். GDPR aur D P D P Act இரண்டும் drive செய்ய அனுமதிக்கின்றன — இரண்டும் personal data process செய்ய அனுமதிக்கின்றன. ஆனால் அவை வெவ்வேறு rules, வெவ்வேறு tests, aur வெவ்வேறு requirements உள்ளன.
 
 இரண்டு frameworks-உம் ஒரே core principles-ஐ பகிர்ந்துகொள்கின்றன: consent, purpose limitation, data minimisation, accuracy, retention limitation, security, aur accountability. அவை இரண்டும் ஒரே foundation-ல் அமைக்கப்பட்டுள்ளன — individuals-க்கு அவர்களின் personal data-இல் rights உள்ளன என்ற கருத்து.
 
 ஆனால் details வேறுபடுகின்றன:
 
-**Consent:** GDPR ஒவ்வொரு specific purpose-க்கும் explicit, informed consent தேவைப்படுகிறது. DPDP Act சில contexts-ல் implied consent அனுமதிக்கிறது — எடுத்துக்காட்டாக, data principal voluntarily stated purpose-க்கு data provide செய்யும் போது. GDPR consent-ல் stricter.
+**Consent:** GDPR ஒவ்வொரு specific purpose-க்கும் explicit, informed consent தேவைப்படுகிறது. D P D P Act சில contexts-ல் implied consent அனுமதிக்கிறது — எடுத்துக்காட்டாக, data principal voluntarily stated purpose-க்கு data provide செய்யும் போது. GDPR consent-ல் stricter.
 
-**Data Localisation:** DPDP Act பெரும்பாலான categories-க்கு data localisation mandate செய்யாது. GDPR localisation mandate செய்யாது, ஆனால் adequacy decisions aur standard contractual clauses மூலம் EU-க்கு வெளியே data transfers restrict செய்கிறது. DPDP Act cross-border data flows-ல் more flexible.
+**Data Localisation:** D P D P Act பெரும்பாலான categories-க்கு data localisation mandate செய்யாது. GDPR localisation mandate செய்யாது, ஆனால் adequacy decisions aur standard contractual clauses மூலம் EU-க்கு வெளியே data transfers restrict செய்கிறது. D P D P Act cross-border data flows-ல் more flexible.
 
-**Penalties:** GDPR fines €20 million or 4% of global turnover வரை இருக்கலாம். DPDP Act fines குறைவு — significant breaches-க்கு ₹250 crore (தோராயமாக €27 million) வரை. Penalty structures வேறுபட்டவை.
+**Penalties:** GDPR fines €20 million or 4% of global turnover வரை இருக்கலாம். D P D P Act fines குறைவு — significant breaches-க்கு ₹250 crore (தோராயமாக €27 million) வரை. Penalty structures வேறுபட்டவை.
 
-**Enforcement:** GDPR national Data Protection Authorities-ஆல் enforce செய்யப்படுகிறது. DPDP Act central Data Protection Board-ஆல் enforce செய்யப்படுகிறது. Enforcement structures வேறுபட்டவை.
+**Enforcement:** GDPR national Data Protection Authorities-ஆல் enforce செய்யப்படுகிறது. D P D P Act central Data Protection Board-ஆல் enforce செய்யப்படுகிறது. Enforcement structures வேறுபட்டவை.
 
-**Right to erasure:** GDPR-ல் well-established right to erasure (Article 17) உள்ளது. DPDP Act-ல் right to erasure உள்ளது, ஆனால் more exceptions உள்ளன — எடுத்துக்காட்டாக, retention law-ஆல் required செய்யப்பட்டால்.
+**Right to erasure:** GDPR-ல் well-established right to erasure (Article 17) உள்ளது. D P D P Act-ல் right to erasure உள்ளது, ஆனால் more exceptions உள்ளன — எடுத்துக்காட்டாக, retention law-ஆல் required செய்யப்பட்டால்.
 
-Practical implication: நீங்கள் EU aur India இரண்டிலும் operating செய்தால், GDPR aur DPDP Act இரண்டையும் பின்பற்ற வேண்டும். Quintuple framework-இன் data governance pillars இரண்டையும் satisfy செய்ய வடிவமைக்கப்பட்டுள்ளன — GDPR-இன் stricter standard-ஐ meet செய்யும் consent management DPDP Act-இன் requirements-ஐ satisfy செய்கிறது, aur GDPR-இன் standards-ஐ meet செய்யும் security safeguards DPDP Act-இன் minimums-ஐ exceed செய்கின்றன.
+Practical implication: நீங்கள் EU aur India இரண்டிலும் operating செய்தால், GDPR aur D P D P Act இரண்டையும் பின்பற்ற வேண்டும். Quintuple framework-இன் data governance pillars இரண்டையும் satisfy செய்ய வடிவமைக்கப்பட்டுள்ளன — GDPR-இன் stricter standard-ஐ meet செய்யும் consent management D P D P Act-இன் requirements-ஐ satisfy செய்கிறது, aur GDPR-இன் standards-ஐ meet செய்யும் security safeguards D P D P Act-இன் minimums-ஐ exceed செய்கின்றன.
 
-Tier 2 graduate-இன் discipline: stricter standard-ஐ implement செய்யுங்கள். GDPR-compliant consent management implement செய்தால், நீங்கள் DPDP Act compliant ஆக இருக்கிறீர்கள். DPDP Act-compliant security implement செய்தால், GDPR compliant ஆக இருக்க முடியாது. Stricter standard-ஐ implement செய்து இரண்டையும் satisfy செய்யுங்கள்.
+Tier 2 graduate-இன் discipline: stricter standard-ஐ implement செய்யுங்கள். GDPR-compliant consent management implement செய்தால், நீங்கள் D P D P Act compliant ஆக இருக்கிறீர்கள். D P D P Act-compliant security implement செய்தால், GDPR compliant ஆக இருக்க முடியாது. Stricter standard-ஐ implement செய்து இரண்டையும் satisfy செய்யுங்கள்.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "What happens if an organisation doesn't comply with the DPDP Act?"
-> **Purpose:** DPDP Act non-compliance-இன் consequences விளக்கவும்.
+> **Trigger:** "What happens if an organisation doesn't comply with the D P D P Act?"
+> **Purpose:** D P D P Act non-compliance-இன் consequences விளக்கவும்.
 > **Duration:** ~2 min
 
 சரி, speeding ticket போல சிந்தியுங்கள். நீங்கள் speeding செய்தால், fine கிடைக்கும். நீங்கள் தொடர்ந்து speeding செய்தால், license இழப்பீர்கள். நீங்கள் drunk-ஆக speeding செய்யும்போது caught ஆனால், அது மிகவும் மோசமானது.
 
-DPDP Act அதே மாதிரி செயல்படுகிறது:
+D P D P Act அதே மாதிரி செயல்படுகிறது:
 
 **Minor violations** — clear consent mechanism இல்லாதது போல — fine கிடைக்கும். Fine ₹50 crore (€5 million தோராயமாக) வரை இருக்கலாம்.
 
@@ -192,17 +195,17 @@ DPDP Act அதே மாதிரி செயல்படுகிறது:
 
 Real cost fine அல்ல. Lost trust, lost customers, aur lost reputation. Most organisations-க்கு, அது எந்த fine-ஐயும் விட அதிக விலை கொண்டது.
 
-அதனால் DPDP Act முக்கியமானது — fines devastating என்பதால் அல்ல, customers தங்கள் data பாதுகாக்கப்படும் என்று எதிர்பார்க்கும் உலகில் business செய்வதற்கான cost compliance என்பதால்.
+அதனால் D P D P Act முக்கியமானது — fines devastating என்பதால் அல்ல, customers தங்கள் data பாதுகாக்கப்படும் என்று எதிர்பார்க்கும் உலகில் business செய்வதற்கான cost compliance என்பதால்.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Can you give a concrete example of how consent works in an AI system?"
-> **Purpose:** AI-ல் consent management-இன் concrete walkthrough.
+> **Trigger:** "Can you give a concrete example of how consent works in an A I system?"
+> **Purpose:** A I-ல் consent management-இன் concrete walkthrough.
 > **Duration:** ~2 min
 
-ஒரு specific example செல்வோம். A healthcare AI system personalised health recommendations provide செய்கிறது — patient data ஆய்வு செய்து lifestyle changes, medication adherence tips, aur preventive care reminders suggest செய்கிறது.
+ஒரு specific example செல்வோம். A healthcare A I system personalised health recommendations provide செய்கிறது — patient data ஆய்வு செய்து lifestyle changes, medication adherence tips, aur preventive care reminders suggest செய்கிறது.
 
 **Step 1 — What data is collected?**
 - Demographic data: age, gender, location
@@ -213,7 +216,7 @@ Real cost fine அல்ல. Lost trust, lost customers, aur lost reputation. Mo
 **Step 2 — What consent is needed?**
 Data-இன் ஒவ்வொரு category specific consent தேவைப்படுகிறது:
 - Demographic data: General consent — patient registration போது collected செய்யப்படுகிறது.
-- Health data: Specific consent — first AI consultation போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — அவரது medical history AI system health recommendations-க்கு process செய்யப்படும் என்று.
+- Health data: Specific consent — first A I consultation போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — அவரது medical history A I system health recommendations-க்கு process செய்யப்படும் என்று.
 - Behavioural data: Specific consent — patient behavioural tracking feature பயன்படுத்தத் தொடங்கும்போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — அவரது exercise, diet, aur sleep data personalised recommendations-க்கு process செய்யப்படும் என்று.
 - Device data: Specific consent — patient wearable device connect செய்யும்போது obtained செய்யப்படுகிறது. Patient-இடம் informed செய்யப்படுகிறது — device data health monitoring-க்கு process செய்யப்படும் என்று.
 
@@ -223,19 +226,19 @@ Consent consent management system-ல் recorded செய்யப்படு
 - Patient எந்த நேரத்திலும் அவர்களின் consent history view செய்யலாம்.
 - Patient எந்த நேரத்திலும் consent withdraw செய்யலாம் — அவர்கள் செய்யும்போது, data deleted or anonymised செய்யப்படும்.
 
-**Step 4 — How does consent constrain the AI system?**
-AI system-இன் data access consent-ஆல் constrained செய்யப்படுகிறது:
-- AI system consent obtained செய்யப்பட்ட data-ஐ மட்டுமே access செய்ய முடியும்.
-- Patient behavioural data-க்கான consent withdraw செய்தால், AI system recommendations-க்கு அந்த data பயன்படுத்துவதை நிறுத்துகிறது.
-- Patient health data-க்கான consent withdraw செய்தால், AI system health recommendations provide செய்வதை நிறுத்துகிறது — general wellness information provide செய்யலாம், ஆனால் personalised health advice இல்லை.
+**Step 4 — How does consent constrain the A I system?**
+A I system-இன் data access consent-ஆல் constrained செய்யப்படுகிறது:
+- A I system consent obtained செய்யப்பட்ட data-ஐ மட்டுமே access செய்ய முடியும்.
+- Patient behavioural data-க்கான consent withdraw செய்தால், A I system recommendations-க்கு அந்த data பயன்படுத்துவதை நிறுத்துகிறது.
+- Patient health data-க்கான consent withdraw செய்தால், A I system health recommendations provide செய்வதை நிறுத்துகிறது — general wellness information provide செய்யலாம், ஆனால் personalised health advice இல்லை.
 
 **Step 5 — How is consent audited?**
 Consent management system audit trail provide செய்கிறது:
-- ஒவ்வொரு AI recommendation-க்கும், system எந்த data பயன்படுத்தப்பட்டது trace செய்ய முடியும்.
+- ஒவ்வொரு A I recommendation-க்கும், system எந்த data பயன்படுத்தப்பட்டது trace செய்ய முடியும்.
 - பயன்படுத்தப்பட்ட ஒவ்வொரு data point-க்கும், system consent obtained செய்யப்பட்டது verify செய்ய முடியும்.
 - Audit நடந்தால், system processed அனைத்து data valid consent இருந்தது என்று நிரூபிக்க முடியும்.
 
-இது consent management in practice — legal formality மட்டுமல்ல, operational mechanism அது AI system behaviour constrained செய்கிறது aur audit compliance enable செய்கிறது.
+இது consent management in practice — legal formality மட்டுமல்ல, operational mechanism அது A I system behaviour constrained செய்கிறது aur audit compliance enable செய்கிறது.
 
 ---
 
@@ -243,9 +246,9 @@ Consent management system audit trail provide செய்கிறது:
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "How does the DPDP Act compare to GDPR? Are they the same?" | "Extraterritorial Reach" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 1: Analogy |
-| 2 | "What happens if an organisation doesn't comply with the DPDP Act?" | "Enterprise Case Study" க்குப் பிறகு — "DPDP Act and the Quintuple Framework" க்கு முன் | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of how consent works in an AI system?" | "DPDP Act and the Quintuple Framework" க்குப் பிறகு — "Implementation — Rules and Regulations" க்கு முன் | Alt 3: Examples |
+| 1 | "How does the D P D P Act compare to GDPR? Are they the same?" | "Extraterritorial Reach" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 1: Analogy |
+| 2 | "What happens if an organisation doesn't comply with the D P D P Act?" | "Enterprise Case Study" க்குப் பிறகு — "D P D P Act and the Quintuple Framework" க்கு முன் | Alt 2: ELI5 |
+| 3 | "Can you give a concrete example of how consent works in an A I system?" | "D P D P Act and the Quintuple Framework" க்குப் பிறகு — "Implementation — Rules and Regulations" க்கு முன் | Alt 3: Examples |
 
 ---
 

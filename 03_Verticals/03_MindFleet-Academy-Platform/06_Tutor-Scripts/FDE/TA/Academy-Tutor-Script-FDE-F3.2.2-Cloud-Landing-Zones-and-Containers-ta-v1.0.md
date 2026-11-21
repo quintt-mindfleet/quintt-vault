@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 5
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.2_Cloud-Landing-Zones-and-Containers.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F3.2.2: கிளவுட் தரையிறங்கு பகுதிகள் மற்றும் கொள்கலன்கள்
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F3, Unit 7, Lesson 2 — கிளவுட் தரையிறங்கு பகுதிகள் மற்றும் கொள்கலன்கள் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F3.2.2: கிளவுட் தரையிறங்கு பகுதிகள் மற்றும் கொள்கலன்கள்
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 7, Lesson 2 — கிளவுட் தரையிறங்கு பகுதிகள் மற்றும் கொள்கலன்கள் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### துவக்கம் — எல்லாவற்றையும் reach செய்ய முடிந்த environment
 
-ஒரு குழு தனது முதல் AI service-ஐ நிறுவுகிறது. cloud account, ஒரு hackathon முதல் திறந்திருந்தது, அதில் அனைத்தும் உள்ளன: demo environment, staging environment, production, proof of concept-இலிருந்து ஒரு database, யாரோ scripts இயக்க பயன்படுத்தும் ஒரு virtual machine.
+ஒரு குழு தனது முதல் A I service-ஐ நிறுவுகிறது. cloud account, ஒரு hackathon முதல் திறந்திருந்தது, அதில் அனைத்தும் உள்ளன: demo environment, staging environment, production, proof of concept-இலிருந்து ஒரு database, யாரோ scripts இயக்க பயன்படுத்தும் ஒரு virtual machine.
 
 அது வேலை செய்கிறது. deploys எளிது, ஏனெனில் எதுவும் பிரிக்கப்படவில்லை. staging service production database-ஐ நேரடியாக reach செய்கிறது, debugging செய்ய வசதியானது, மேலும் அதனால்தான் ஒரு test fixture ஒன்பது மாதங்களுக்குப் பிறகு உண்மையான customer table-இல் முடிகிறது. batch job, environment-இல் stored ஒரு long-lived credential பயன்படுத்துகிறது, laptop தொலைந்தால் மோசமாகிறது. model calls default route வழியாக வெளியேறுகின்றன, அதாவது அவை resolve செய்யப்படும் address cloud provider-இன் networking-இன் property, யாரும் எடுத்த முடிவின் property அல்ல.
 
@@ -94,7 +97,7 @@ Workload identity, shared secret-ஐ platform-ஆல் workload-க்கு is
 
 > **A workload, அது என்ன அறியும் என்பதை விட அது என்ன என்பதை prove செய்ய வேண்டும்.**
 
-Enterprise AI அமைப்புகளில் இரண்டு short-lived exchanges recurring ஆகும், இரண்டும் static secret-ஐ negotiation ஆக மாற்றுகின்றன. Federated deploy identity: CI system எந்த cloud credential-ஐயும் வைத்திருக்காது; அது அதன் சொந்த அடையாளத்தை assert செய்யும் signed token-ஐ வழங்குகிறது, cloud specific repository மற்றும் branch-க்கு issuer-ஐ நம்புகிறது, short-lived session issue செய்கிறது. Credential brokering: workload provider-ஐ அழைக்க வேண்டும்; provider key வைத்திருப்பதற்கு பதிலாக, அது தன்னை ஒரு broker-க்கு authenticate செய்கிறது, broker scoped, short-lived credential mint செய்ய வேண்டுமா என முடிவு செய்கிறது. இரண்டிலும் architectural benefit, security மட்டும் அல்ல: **short-lived credential permission graph observable ஆக்குகிறது**, long-lived keys ஒரே key many purposes-க்கு பயன்படுத்தி graph-ஐ hide செய்து, எதையும் recorded செய்யாமல்.
+Enterprise A I அமைப்புகளில் இரண்டு short-lived exchanges recurring ஆகும், இரண்டும் static secret-ஐ negotiation ஆக மாற்றுகின்றன. Federated deploy identity: CI system எந்த cloud credential-ஐயும் வைத்திருக்காது; அது அதன் சொந்த அடையாளத்தை assert செய்யும் signed token-ஐ வழங்குகிறது, cloud specific repository மற்றும் branch-க்கு issuer-ஐ நம்புகிறது, short-lived session issue செய்கிறது. Credential brokering: workload provider-ஐ அழைக்க வேண்டும்; provider key வைத்திருப்பதற்கு பதிலாக, அது தன்னை ஒரு broker-க்கு authenticate செய்கிறது, broker scoped, short-lived credential mint செய்ய வேண்டுமா என முடிவு செய்கிறது. இரண்டிலும் architectural benefit, security மட்டும் அல்ல: **short-lived credential permission graph observable ஆக்குகிறது**, long-lived keys ஒரே key many purposes-க்கு பயன்படுத்தி graph-ஐ hide செய்து, எதையும் recorded செய்யாமல்.
 
 design review-இல் most problems ஐ catch செய்யும் short checklist:
 
@@ -169,7 +172,7 @@ raw land-இல், தயாரிக்கப்பட்ட site-ஐ skip ச
 
 இங்கு மூன்று container மற்றும் environment failures, மற்றும் ஒவ்வொன்றும் என்ன கற்பிக்கிறது.
 
-**உதாரணம் 1: layer-இல் உள்ள secret.** ஒரு payments நிறுவனம் reconciliation service-க்கு container image built செய்தது. Dockerfile service account key-ஐ image-க்கு கொண்டு சென்றது, பின்னர் ஒரு later layer-இல் file delete செய்தது. image-ஐ pull செய்த ஒரு attacker deleted layer-இலிருந்து key extract செய்ய முடிந்தது — layers extractable, file delete செய்வது bytes ஐ remove செய்யாது. attacker environment-க்கு வெளியே payments API-ஐ reach செய்ய key பயன்படுத்தினார். சரிசெய்வது images-இல் secrets வைப்பதை நிறுத்துவது: runtime-இல் inject செய்யவும், `ENV` அல்லது `COPY` secret ஒருபோதும் அல்ல. பாடம்: layer-இல் baked secret, attribution இல்லாத permanent grant.
+**உதாரணம் 1: layer-இல் உள்ள secret.** ஒரு payments நிறுவனம் reconciliation service-க்கு container image built செய்தது. Dockerfile service account key-ஐ image-க்கு கொண்டு சென்றது, பின்னர் ஒரு later layer-இல் file delete செய்தது. image-ஐ pull செய்த ஒரு attacker deleted layer-இலிருந்து key extract செய்ய முடிந்தது — layers extractable, file delete செய்வது bytes ஐ remove செய்யாது. attacker environment-க்கு வெளியே payments A P I-ஐ reach செய்ய key பயன்படுத்தினார். சரிசெய்வது images-இல் secrets வைப்பதை நிறுத்துவது: runtime-இல் inject செய்யவும், `ENV` அல்லது `COPY` secret ஒருபோதும் அல்ல. பாடம்: layer-இல் baked secret, attribution இல்லாத permanent grant.
 
 **உதாரணம் 2: floating tag.** ஒரு content platform service image-ஐ base image `latest` tag-க்கு pin செய்தது. ஒரு காலை base image updated ஆனது, platform-இன் rebuilt image new base ஐ pick up செய்தது — vulnerable library உள்ளது. vulnerability இரண்டு வாரங்களுக்குப் பிறகு கண்டறியப்பட்டது, platform-க்கு எந்த base image உண்மையில் இயங்கியது என்பதற்கான record இல்லை, tag commit இல்லாமல் moved என்பதால். சரிசெய்வது base image-ஐ digest-ஆல் pin செய்வது, environment commit இல்லாமல் மாற முடியாது. பாடம்: floating tag, environment commit இல்லாமல் மாறுகிறது; `latest` version அல்ல, wish.
 

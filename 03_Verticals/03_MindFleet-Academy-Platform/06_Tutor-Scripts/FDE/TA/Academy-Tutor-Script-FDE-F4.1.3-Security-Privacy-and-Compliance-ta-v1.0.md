@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 3
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.3_Security-Privacy-and-Compliance.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F4.1.3: Security, Privacy மற்றும் Compliance
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F4, Unit 8, Lesson 3 — Security, Privacy மற்றும் Compliance கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.1.3: Security, Privacy மற்றும் Compliance
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F4, Unit 8, Lesson 3 — Security, Privacy மற்றும் Compliance கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -34,7 +37,7 @@ created: 2026-10-29
 
 | எங்கு | என்ன மிஞ்சியது | யாரும் ஏன் expected செய்யவில்லை |
 |---|---|---|
-| API application log | Email, question text | Redaction success path-க்கு apply செய்யப்பட்டது; exception path whole request serialised |
+| A P I application log | Email, question text | Redaction success path-க்கு apply செய்யப்பட்டது; exception path whole request serialised |
 | Vector index | Embedded question text | Embeddings derived data, deletion scope-ல் ஒருபோதும் இல்லை |
 | Analytics export | Daily CSV, 400 நாட்கள் retained | Export separate store, separate schedule யாரும் owned செய்யவில்லை |
 | Test fixture | Real ticket-லிருந்து sanitised-looking உதாரணம் | Sanitisation names removed, identifying detail இல்லை |
@@ -43,18 +46,18 @@ deletion வேலை செய்தது. person மறையவில்ல�
 
 அந்த நான்கு stores ஒவ்வொன்றும் real problem solve செய்த engineer உருவாக்கியவை: debug log failure reproduce கடினம் என்பதால், embedding tutor retrieval தேவைப்பட்டதால், export dashboard history தேவைப்பட்டதால், fixture bug reproduction தேவைப்பட்டதால். **அவை எதுவும் செய்யப்பட்ட தருணத்தில் mistake அல்ல.** personal data எங்கு போகிறது என்ற model இல்லாமல் ஒவ்வொன்றும் செய்யப்பட்டது, model இந்த chapter வழங்குகிறது.
 
-[BRANCH: "DPDPA இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?"]
+[BRANCH: "D P D P Act இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?"]
 → விருப்பம் 1: analogy
 
 ### Redaction நீங்கள் மறந்த layer-ல் fail ஆகிறது
 
-DPDPA §8(4) மற்றும் §8(5), Data Fiduciary appropriate technical organisational measures, reasonable security safeguards implement செய்ய தேவைப்படுகின்றன. அந்த சொற்கள் statute; engineering form narrower, more useful:
+D P D P Act §8(4) மற்றும் §8(5), Data Fiduciary appropriate technical organisational measures, reasonable security safeguards implement செய்ய தேவைப்படுகின்றன. அந்த சொற்கள் statute; engineering form narrower, more useful:
 
 > **Personal data collection point-ல் minimised, தேவைப்படும் ஒன்றைத் தவிர ஒவ்வொரு persistence point-லும் masked செய்யப்பட வேண்டும்.**
 
 இரண்டு clauses, இரண்டும் testable. Minimisation schema decision. Masking pipeline decision. policy-ஆல் எதுவும் satisfied ஆகாது.
 
-AI system CRUD application-ஐ விட personal data-ஐ அதிக இடங்களில் கையாளுகிறது, escape routes அதற்கேற்ப less obvious:
+A I system CRUD application-ஐ விட personal data-ஐ அதிக இடங்களில் கையாளுகிறது, escape routes அதற்கேற்ப less obvious:
 
 | Route | எப்படி நடக்கிறது | ஏன் missed ஆகிறது |
 |---|---|---|
@@ -78,7 +81,7 @@ hook-இன் failure பொது pattern: developer நினைத்த இ
 
 ### Retention: record வாழும் ஏழு இடங்கள்
 
-DPDPA §8(7) purpose served அல்லது consent withdrawn ஆன பிறகு erasure தேவைப்படுகிறது, §12 Data Principal erasure உரிமை. Engineering consequence **erasure operation அல்ல, inventory.** நீங்கள் enumerate செய்யாததை delete முடியாது, enumeration data map — diagram அல்ல, owner per entry உள்ள register.
+D P D P Act §8(7) purpose served அல்லது consent withdrawn ஆன பிறகு erasure தேவைப்படுகிறது, §12 Data Principal erasure உரிமை. Engineering consequence **erasure operation அல்ல, inventory.** நீங்கள் enumerate செய்யாததை delete முடியாது, enumeration data map — diagram அல்ல, owner per entry உள்ள register.
 
 Modern system record primary table-ஐ விட அதிக இடங்களில் store செய்கிறது:
 
@@ -104,11 +107,11 @@ Two sections prose obligations ஆக படிக்கின்றன, columns
 
 **§8(6) — breach notification.** Data Fiduciary Board மற்றும் affected Data Principals personal data breach பற்றி notify செய்ய வேண்டும். notification window-க்குள் பதிலளிக்க தேவைப்படுகிறது, **which data subjects affected, what categories data** — telemetry-லிருந்து.
 
-> **DPDPA-இன் இரண்டு obligations, engineering terms-ல், index requirements: processors data subject-ஐ விட look up, data subjects incident-ஐ விட look up.**
+> **D P D P Act-இன் இரண்டு obligations, engineering terms-ல், index requirements: processors data subject-ஐ விட look up, data subjects incident-ஐ விட look up.**
 
 ### Engineering task அல்லாத launch gate
 
-DPDPA cross-border regime F3.1.1-இன் subject — open list notified negative list, destinations configuration. Engineering addition **instrument traffic-க்கு முன் முன்வருகிறது.**
+D P D P Act cross-border regime F3.1.1-இன் subject — open list notified negative list, destinations configuration. Engineering addition **instrument traffic-க்கு முன் முன்வருகிறது.**
 
 Processor relationship personal data flows முன் executed data processing instrument தேவைப்படுகிறது, gate peculiar property உருவாக்குகிறது: launch blocker engineering clear முடியாது. platform-இன் own record: launch inference provider-க்கு compliant processing agreement executed முன் gated, gateway enforced — route synthetic data tested முடியும், real data instrument confirmed வரை blocked.
 
@@ -126,7 +129,7 @@ Processor relationship personal data flows முன் executed data processing
 
 ### Consent as Code
 
-DPDPA §6 consent தேவைப்படுகிறது — free, specific, informed, unconditional, unambiguous, clear affirmative action, purpose தேவையான data-க்கு limited, withdrawable same ease ஆக. Boolean column எதையும் satisfied செய்யாது:
+D P D P Act §6 consent தேவைப்படுகிறது — free, specific, informed, unconditional, unambiguous, clear affirmative action, purpose தேவையான data-க்கு limited, withdrawable same ease ஆக. Boolean column எதையும் satisfied செய்யாது:
 
 | Requirement | Boolean record செய்ய முடியாதது |
 |---|---|
@@ -172,7 +175,7 @@ hook deletion competent, person remain, record row அல்ல — row plus sys
 
 மூன்று கேள்விகள்:
 
-1. DPDPA §8(4) §8(5) இரண்டு engineering rules ஆகின்றன. அவை என்ன, schema decision pipeline decision எது?
+1. D P D P Act §8(4) §8(5) இரண்டு engineering rules ஆகின்றன. அவை என்ன, schema decision pipeline decision எது?
 2. Backup restore lawfully erased data resurrect ஏன், restore drill safe என்ன step?
 3. Boolean column §6 consent hold முடியாது ஏன், withdrawal computable என்ன ஆக்குகிறது?
 
@@ -182,8 +185,8 @@ F4.2.1 — Logs, Metrics and Traces — க்கு முன்: இந்த 
 
 ## விருப்பம் 1: analogy
 
-> **trigger:** "DPDPA இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?"
-> **purpose:** landlord-tenant analogy பயன்படுத்தி DPDPA engineering consequences விளக்கவும்.
+> **trigger:** "D P D P Act இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?"
+> **purpose:** landlord-tenant analogy பயன்படுத்தி D P D P Act engineering consequences விளக்கவும்.
 > **duration:** ~2 min
 
 இதை இப்படி சிந்தியுங்கள். Privacy obligation landlord duty tenant போல. Law landlord tenant personal information safe, lease end deposit return, tenant-ஐ விட key வைத்திருப்பவர் யார் என்று கூற வேண்டும்.
@@ -192,7 +195,7 @@ F4.2.1 — Logs, Metrics and Traces — க்கு முன்: இந்த 
 
 Deletion story அதே. Learner platform-ஐ data erase கேட்டார் — lease முடிக்க. Platform database row delete, posters எடுத்தது போல. data log-லும் (landlord எழுதிய note), embedding store-லும் (maintenance team key copy), analytics export-லும் (accounts office spreadsheet), test fixture-லும் (problem demonstrate model flat). Person மறையவில்லை, record ஒரே இடத்தில் இருக்கவில்லை.
 
-Landlord analogy consent part விளக்குகிறது. Boolean consent flag lease-ல் single checkbox "tenant agrees" போல. DPDPA §6 specific consent தேவை — tenant *எதற்கு* agree செய்கிறார்? informed — lease terms *எந்த version*? affirmative — tenant உண்மையில் sign செய்தாரா, pre-ticked ஆனதா? equal ease உடன் withdrawable — tenant entered அதே door மூலம் வெளியேற முடியுமா? Checkbox எதையும் record செய்ய முடியாது. Engineering form event log: tenant ஒவ்வொரு முறை consent give withdraw, எந்த purpose, notice எந்த version, எந்த action. Consent tenant-இல் இருக்கும் state அல்ல — specific things authorise செய்யும் events series.
+Landlord analogy consent part விளக்குகிறது. Boolean consent flag lease-ல் single checkbox "tenant agrees" போல. D P D P Act §6 specific consent தேவை — tenant *எதற்கு* agree செய்கிறார்? informed — lease terms *எந்த version*? affirmative — tenant உண்மையில் sign செய்தாரா, pre-ticked ஆனதா? equal ease உடன் withdrawable — tenant entered அதே door மூலம் வெளியேற முடியுமா? Checkbox எதையும் record செய்ய முடியாது. Engineering form event log: tenant ஒவ்வொரு முறை consent give withdraw, எந்த purpose, notice எந்த version, எந்த action. Consent tenant-இல் இருக்கும் state அல்ல — specific things authorise செய்யும் events series.
 
 எனவே கேள்வி "நாம் compliant ஆக இருக்கிறோமா?" document இருப்பது என்ற அர்த்தத்தில் அல்ல. கேள்வி "duty discharge செய்தது என்பதை prove செய்யும் artefact என்ன?" — artefact கட்டவும்.
 
@@ -220,7 +223,7 @@ Privacy consent failures மூன்று உதாரணங்கள், ஒ�
 
 | # | trigger text | main script-இல் இடம் | விருப்பம் |
 |---|---|---|---|
-| 1 | "DPDPA இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?" | Opening-க்குப் பிறகு — "Redaction நீங்கள் மறந்த layer-ல் fail ஆகிறது" க்கு முன் | விருப்பம் 1: analogy |
+| 1 | "D P D P Act இங்கே உண்மையில் என்ன தேவைப்படுகிறது? Act பற்றி கேள்விப்பட்டேன் — engineering form என்ன?" | Opening-க்குப் பிறகு — "Redaction நீங்கள் மறந்த layer-ல் fail ஆகிறது" க்கு முன் | விருப்பம் 1: analogy |
 | 2 | "consent boolean-ஆக stored ஆனதால் பிரச்சனை ஏற்பட்ட உண்மையான உதாரணம் காட்ட முடியுமா?" | "Engineering task அல்லாத launch gate" க்குப் பிறகு — "Consent as Code" க்கு முன் | விருப்பம் 2: examples |
 
 ---

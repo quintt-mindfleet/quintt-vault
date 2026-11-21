@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 2
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.2_RAG-and-Agent-Evaluation.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F4.1.2: RAG மற்றும் Agent Evaluation
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F4, Unit 8, Lesson 2 — RAG மற்றும் Agent Evaluation கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.1.2: RAG மற்றும் Agent Evaluation
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F4, Unit 8, Lesson 2 — RAG மற்றும் Agent Evaluation கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -189,7 +192,7 @@ Transferable habit: gate green report செய்யும் போது, pro
 2. failing dimension-இன் நான்கு causes என்ன, number items-ஐ விட ஏன் பிரிக்க முடியாது?
 3. Agent-க்கு trajectory artefact, outcome அல்ல ஏன்?
 
-F4.1.3 — Security, Privacy and Compliance — க்கு முன்: DPDPA policy document அல்ல, redaction failures, retention logs telemetry, cross-border processor terms, code-ல் எழுதப்பட்ட consent capture ஆகிறது.
+F4.1.3 — Security, Privacy and Compliance — க்கு முன்: D P D P Act policy document அல்ல, redaction failures, retention logs telemetry, cross-border processor terms, code-ல் எழுதப்பட்ட consent capture ஆகிறது.
 
 ---
 
@@ -221,7 +224,7 @@ less அளவிடுவதால் pass ஆன evaluation gates மூன்
 
 **உதாரணம் 1: shrunken golden set.** ஒரு customer-support assistant 400-item golden set, 0.90 release gate. ஒரு வருடத்தில், flaky items ஒவ்வொன்றாக excluded — timing issue, "out of scope" product change, hard to score. ஒவ்வொரு removal justified. முடிவில் தொகுப்பு 240 items, அதே assistant 0.93 ஸ்கோர். எண் system improved என்பதால் அல்ல உயர்ந்தது, set easier ஆனதால். எண் release record-ல் recorded இல்லை, trend improvement போல தோன்றியது. lesson: evaluated item count score-க்கு அருகில் இருக்க வேண்டும், item-இல் எத்தனை *என்று அறிக்காத gate* shrinkage-ஐ audit செய்ய முடியாது.
 
-**உதாரணம் 2: unpinned judge.** Quality gate faithfulness LLM judge ஸ்கோர் செய்தது. judge-இன் model routine dependency bump-ல் upgrade செய்யப்பட்டது — யாரும் metric change என கருதவில்லை. next build 0.90 gate 0.86 எதிராக fail, build fail செய்தது. investigation ஒரு வாரம்: system regression? இல்லை. judge same outputs கடுமையாக இருந்தது. ஒவ்வொரு historical ஸ்கோர் இப்போது எதற்கும் comparable அல்ல. lesson: judge-இன் model, prompt metric-இன் பகுதி; dependency போல pin செய்யுங்கள், score-உடன் version record செய்யுங்கள்.
+**உதாரணம் 2: unpinned judge.** Quality gate faithfulness L L M judge ஸ்கோர் செய்தது. judge-இன் model routine dependency bump-ல் upgrade செய்யப்பட்டது — யாரும் metric change என கருதவில்லை. next build 0.90 gate 0.86 எதிராக fail, build fail செய்தது. investigation ஒரு வாரம்: system regression? இல்லை. judge same outputs கடுமையாக இருந்தது. ஒவ்வொரு historical ஸ்கோர் இப்போது எதற்கும் comparable அல்ல. lesson: judge-இன் model, prompt metric-இன் பகுதி; dependency போல pin செய்யுங்கள், score-உடன் version record செய்யுங்கள்.
 
 **உதாரணம் 3: ignored dimension.** Retrieval gate நான்கு dimensions கணக்கிட்டது, faithfulness, relevancy release conditions மட்டும் enforce செய்தது. Context precision 0.80 gate 0.656-ல் மாதங்கள் உள்ளது. team implicitly, standup-ல், precision "dashboard thing", release blocker அல்ல என ஒப்புக்கொண்டது. learners module-ல் support thread தோன்றியது, citations weaker version claim-ஐ support செய்யும் documents சுட்டிக்காட்டுகின்றன. gate green ஆனது, rule majority easy cases minority matter செய்ததை speak செய்ய அனுமதித்ததால். lesson: எல்லோரும் ignore செய்ய ஒப்புக்கொண்ட gate gate அல்ல; threshold attached shared assumption.
 

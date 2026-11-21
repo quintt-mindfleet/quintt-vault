@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 2
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 6, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.2_Reliability-and-Contracts.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F3.1.2: நம்பகத்தன்மை மற்றும் ஒப்பந்தங்கள்
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F3, Unit 6, Lesson 2 — நம்பகத்தன்மை மற்றும் ஒப்பந்தங்கள் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F3.1.2: நம்பகத்தன்மை மற்றும் ஒப்பந்தங்கள்
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 6, Lesson 2 — நம்பகத்தன்மை மற்றும் ஒப்பந்தங்கள் என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -76,11 +79,8 @@ simultaneous writers-ஐ கையாள இரண்டு வழிகள் �
 
 Pessimistic locking, writer சிந்திக்கும் போது lock-ஐ வைத்திருக்கிறது. அது சரி, மேலும் அது திரும்ப வராத mobile client-ஐ விட scale ஆகாது. Optimistic concurrency, record-உடன் ஒரு version-ஐ சுமக்கிறது. ஒரு write, அது படித்த version-ஐக் கூறுகிறது; record அந்த version-இல் இருந்தால் மட்டுமே அமைப்பு ஏற்றுக்கொள்கிறது.
 
-```text
-POST /dispatches/D-4471/confirm   { "expected_version": 7 }
-  → 200 OK, version now 8        (accepted)
-  → 409 CONFLICT, version is 9   (someone else acted first)
-```
+> *(ஆடியோ விளக்கம்)*: பதிப்பு மற்றும் ஒரே நேரத்தில் அணுகலில்: புதுப்பிப்பு கோரிக்கையில் எதிர்பார்க்கப்படும் பதிப்பு அனுப்பப்படுகிறது, இரண்டு செயல்முறைகள் ஒரே நேரத்தில் ஒரே பதிவை மேலெழுதாமல் இது தடுக்கிறது.
+
 
 இரண்டாவது response மதிப்புள்ளது. அது ஒரு சத்தமில்லாத overwrite-ஐ ஒரு வெளிப்படையான conflict-ஆக மாற்றுகிறது — platform version pinning-ஐ ஒரு concurrency optimisation அல்ல, governance gate எனக் கருதுவதன் காரணம் இதுதான். concurrent override-ஐ overwrite செய்யும் ஒரு dispatch approval, data-ஐ மட்டும் இழக்கவில்லை; யாரோ எடுத்த ஒரு முடிவின் பதிவையும் இழந்தது.
 
@@ -128,11 +128,8 @@ Key derivation இயங்குமுறை, மேலும் implementation
 
 standard remedy, operation-ஐ delta-இலிருந்து decision recorded once ஆக மாற்றுவது:
 
-```text
-Fragile:   stock = stock - 1                    (repeat = two decrements)
-Reliable:  record_confirmation(order_id, key)   (repeat = rejected, no decrement)
-           then apply the change exactly once from the decision
-```
+> *(ஆடியோ விளக்கம்)*: பலவீனமான செயல்பாட்டில்: 'stock = stock - 1' போன்ற செயல்பாடு மீண்டும் இயங்கினால் இருமுறை கழித்துவிடும்; அதேசமயம் உறுதியான செயல்பாட்டில் ஐடெம்போடென்சி விசை மூலம் நகல் கழித்தல் தடுக்கப்படுகிறது.
+
 
 financial systems immutable records வைத்து balances-ஐ derive செய்வது இதனால்தான், balance-ஐ in place-இல் mutate செய்வதை விட. record என்பது சத்தியம்; balance என்பது projection. ஒரு repeat இரண்டாவது record attempt-ஐ சேர்க்கலாம், refused ஆகலாம், ஆனால் truth கணக்கிடப்பட்ட ஒரு எண்ணை சத்தமில்லாமல் மாற்ற முடியாது.
 
@@ -150,14 +147,14 @@ interview-க்கு கொண்டு செல்ல வேண்டிய 
 
 platform-இன் பதில் ஒரு boundary:
 
-> **Operational mutations deterministic ஆக இருக்க வேண்டும், approved endpoints மூலம் மட்டுமே இயங்கும். AI surfaces read-only advisors; அவை propose செய்யும் எந்த mutation-ம் explicit policy மற்றும் audit உடன் deterministic API வழியாக routing செய்யப்பட வேண்டும்.**
+> **Operational mutations deterministic ஆக இருக்க வேண்டும், approved endpoints மூலம் மட்டுமே இயங்கும். A I surfaces read-only advisors; அவை propose செய்யும் எந்த mutation-ம் explicit policy மற்றும் audit உடன் deterministic A P I வழியாக routing செய்யப்பட வேண்டும்.**
 
 | Layer | செய்யலாம் | செய்யக்கூடாது |
 |---|---|---|
 | **Deterministic core** | versioned approved endpoints வழியாக operational மற்றும் financial state-ஐ mutate செய்தல் | compute path-இல் model-ஐ invoke செய்தல் |
 | **Advisory edge** | read, suggest, rank, draft, orchestrate | operational state-ஐ நேரடியாக எழுதுதல் |
 
-நான்கு விளைவுகள், ஒவ்வொன்றும் AI property அல்ல, reliability property. core replayable ஆகும். edge change செய்ய மலிவானது. audit decidable ஆகும் — ஒவ்வொரு mutation-க்கும் நீங்கள் பெயரிடக்கூடிய ஒரு deterministic cause உள்ளது. failure attributable ஆகும் — edge தவறானபோது, core அது என்ன கேட்கப்பட்டது என்பதன் valid record-ஐ இன்னும் கொண்டுள்ளது.
+நான்கு விளைவுகள், ஒவ்வொன்றும் A I property அல்ல, reliability property. core replayable ஆகும். edge change செய்ய மலிவானது. audit decidable ஆகும் — ஒவ்வொரு mutation-க்கும் நீங்கள் பெயரிடக்கூடிய ஒரு deterministic cause உள்ளது. failure attributable ஆகும் — edge தவறானபோது, core அது என்ன கேட்கப்பட்டது என்பதன் valid record-ஐ இன்னும் கொண்டுள்ளது.
 
 F2.3.2 safety திசையிலிருந்து அதே பிரிவினை. மூன்று independent arguments ஒரே architecture-ஐ உருவாக்கும்போது, அது load-bearing என்பதற்கான அறிகுறி.
 

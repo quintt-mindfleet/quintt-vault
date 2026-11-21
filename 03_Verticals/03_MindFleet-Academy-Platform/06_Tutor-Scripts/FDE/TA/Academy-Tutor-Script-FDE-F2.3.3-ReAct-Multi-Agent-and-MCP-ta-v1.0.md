@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 9
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 5, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.3_ReAct-Multi-Agent-and-MCP.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# விரிவுரை உரை — FDE-F2.3.3: ReAct, Multi-Agent மற்றும் MCP
 
-> **இந்த உரை என்ன செய்கிறது:** FDE பாடத்திட்டம், Strand F2, Unit 5, Lesson 3 — ReAct, Multi-Agent மற்றும் MCP என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+# விரிவுரை உரை — F D E-F2.3.3: ReAct, Multi-Agent மற்றும் MCP
+
+> **இந்த உரை என்ன செய்கிறது:** F D E பாடத்திட்டம், Strand F2, Unit 5, Lesson 3 — ReAct, Multi-Agent மற்றும் MCP என்பதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் இந்த உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
 >
 > **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -47,11 +50,8 @@ MindFleet Academy Platform அதன் Canon இல் multi-agent patterns ஐ
 
 ReAct pattern reasoning traces ஐ actions உடன் இணைக்கிறது: Thought — நான் என்ன செய்கிறேன்; Action — நான் என்ன அழைப்பேன்; Observation — கருவி என்ன திரும்பப் பெற்றது.
 
-```
-Thought: வாடிக்கையாளரின் மீள்தொகை தகுதியுடையது. நான் ஆர்டர் வரலாற்றை சரிபார்க்க வேண்டும்.
-Action: lookup_orders(customer_id="C-123")
-Observation: [3 ஆர்டர்கள், 2 refundable]
-```
+> *(ஆடியோ விளக்கம்)*: ReAct லூப்பில்: ஏஜென்ட் முதலில் யோசிக்கிறது (Thought), பின்னர் டூல் ஆக்ஷன் எடுக்கிறது, முடிவுகளைக் கண்காணிக்கிறது (Observation), இறுதியில் இறுதிப் பதிலை அளிக்கிறது.
+
 
 முக்கிய தேவை என்னவென்றால், Thought மற்றும் Action பிணைக்கப்பட்டுள்ளன — செயல் அதற்கு முன் வந்த காரணத்துடன் தொடர்புடையதாக இருக்க வேண்டும். "நான் மீள்தொகை தகுதியை சரிபார்க்க வேண்டும்" என்று கூறும் Thought, "issue_refund(order_id, amount, idempotency_key)" என்ற Action ஐப் பின்தொடர்வது ஒரு mismatch, மேலும் அது ReAct இன் கட்டமைப்பு வெளிப்படுத்த இருக்கும் தோல்வி முறை.
 

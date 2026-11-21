@@ -6,18 +6,21 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 1
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 includes_code_walkthrough: true
 source_content: FDE Programme Canon, Strand F5, Unit 12, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.1_Validating-the-Integrated-System.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F5.3.1: validating the integrated system
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F5, Unit 12, Lesson 1 — validating the integrated system கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.3.1: validating the integrated system
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F5, Unit 12, Lesson 1 — validating the integrated system கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -35,7 +38,7 @@ Incident-இல் மூன்று விஷயங்கள் worth keeping.
 
 **Hypothesis generated, measurement ஆல் rejected.** Immediate suspicion release உடன் வெளியேறிய migration. Production read-only reading migration cause இல்லை என்று show செய்தது. Rejection wrong theory response good system change செய்யும் repair prevent செய்தது — possible ஆகும் ஏனெனில் யாரோ act செய்வதற்கு முன் look செய்கிறார்கள்.
 
-**Fix hour-க்கு குறைவாக எடுத்தது; release versioned ஆகிறது.** Corrected API build successor ஆக deployed, prior deployment rollback target என recorded. Rollback available ஆகிறது ஏனெனில் advance-இல் decided ஆனது, pressure-இல் யாரும் improvise செய்யவில்லை.
+**Fix hour-க்கு குறைவாக எடுத்தது; release versioned ஆகிறது.** Corrected A P I build successor ஆக deployed, prior deployment rollback target என recorded. Rollback available ஆகிறது ஏனெனில் advance-இல் decided ஆனது, pressure-இல் யாரும் improvise செய்யவில்லை.
 
 ஒரு விஷயம் நடக்கவில்லை, அது most useful part: **access-granting path unverified ஆக விடப்பட்டது.** Work என்று தோன்றியது. யாரும் அதை twice tested செய்யவில்லை. Record-இல் அந்த single line fifty-three passing tests விட mature delivery சிறந்த indicator, ஏனெனில் validation அதன் boundary அறிந்தது என்பதன் honest residue.
 
@@ -120,44 +123,13 @@ Seventh exists rollback performed ஆகாது plan என்பதால்.
 
 Check 2-இன் seam check small code. Hook failure payload shape — wrapped அல்லது bare. assumption real producer output assertion-ஆக turn செய்வது எப்படி:
 
-```python
-def assert_seam_shape(auth_response, expected_shape):
-    """
-    Seam check: assert the REAL payload the producer sends,
-    not the shape the consumer assumes.
-    A wrapped payload where a bare one is expected is the hook.
-    """
-    # Normalise first, then assert — the shape is the contract.
-    user = auth_response.get("user", auth_response.get("data", {}).get("user"))
-    if user is None:
-        raise AssertionError(
-            f"Seam violated: payload shape {list(auth_response)} "
-            f"has no user; expected {expected_shape}"
-        )
-    # A silent seam would return {} here and pass. An empty
-    # list is not an error — it is a wrong answer the consumer trusts.
-    if not user.get("token"):
-        raise AssertionError("Seam violated: missing token in real payload")
-    return user["token"]
+> *(ஆடியோ விளக்கம்)*: சீம் வேலிடேஷனில்: அங்கீகார பதிலின் ஒவ்வொரு விசை மற்றும் வகையையும் எதிர்பார்க்கப்படும் வடிவத்துடன் ஒப்பிட்டு, ஏதேனும் விலகல் இருந்தால் பிழையை எழுப்புகிறோம்.
 
-# Pass a payload captured from the REAL dependency:
-assert_seam_shape({"user": {"token": "t_123"}}, "bare")
-# Wrapped, not bare — the hook's defect:
-assert_seam_shape({"data": {"user": {"token": "t_123"}}}, "bare")  # passes the assert? No.
-```
 
 Exercise point last line. Normalisation above wrapped shape tolerate — hook-இல் assertion useless ஆக்கியது. Seam check mismatch loudly fail ஆக வேண்டும், silently accommodate அல்ல, consumer wrong shape வேலை செய்கிறது, discovery test அல்ல user-இடமிருந்து வருகிறது.
 
-```python
-# The robust form: reject the unknown shape explicitly.
-def strict_seam(auth_response, expected):
-    if list(auth_response) != [expected]:
-        raise AssertionError(
-            f"Seam shape changed: got {list(auth_response)}, "
-            f"expected [{expected}]. Someone changed the producer."
-        )
-    return auth_response["user"]["token"]
-```
+> *(ஆடியோ விளக்கம்)*: உறுதியான சீம் வேலிடேஷனில்: எதிர்பாராத அல்லது புதிய வடிவங்களை மௌனமாக ஏற்காமல் வெளிப்படையாக நிராகரித்து பிழையை எழுப்புகிறோம்.
+
 
 Seam contract test shape: named owner, explicit expected shape, failure producer name செய்யும். Unit test make முடியாத check, unit test stand-in supplies.
 

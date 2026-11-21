@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 5
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.2_Continuous-Delivery-and-Release-Gates.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# ஆசிரியர் ஸ்கிரிப்ட் — FDE-F4.2.2: Continuous Delivery மற்றும் Release Gates
 
-> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** FDE Programme, Strand F4, Unit 9, Lesson 2 — Continuous Delivery மற்றும் Release Gates கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
+# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.2.2: Continuous Delivery மற்றும் Release Gates
+
+> **இந்த ஸ்கிரிப்ட் என்ன செய்கிறது:** F D E Programme, Strand F4, Unit 9, Lesson 2 — Continuous Delivery மற்றும் Release Gates கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் இந்த பொருளை உண்மையில் உணர வைக்கிறது.
 >
 > **பயன்பாடு:** முக்கிய ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
 
@@ -78,7 +81,7 @@ System-ல் ஒன்றை விட அதிக deployable, release version
 
 | Change touching | Requires | Independently released என்றால் |
 |---|---|---|
-| Request contract | Frontend API ஒன்றாக released | One side field அனுப்புகிறது other parse முடியாது |
+| Request contract | Frontend A P I ஒன்றாக released | One side field அனுப்புகிறது other parse முடியாது |
 | Schema | Code முன்பு migration | Code column query செய்கிறது exists இல்லை |
 | Model prompt | Evaluation gate new pair re-run | Gate nobody running combination certified |
 | Authentication claim | Issuer verifier இரண்டும் | Valid tokens rejected, invalid accepted |
@@ -94,7 +97,7 @@ Gates question 2 பதிலளிக்கின்றன, complete set நா
 | Class | எது protect செய்கிறது | உதாரணங்கள் |
 |---|---|---|
 | **Correctness** | Code கூறுவதை செய்கிறது | Unit integration tests, type checking |
-| **Contract** | Components still agree | Schema API conformance, drift build failure |
+| **Contract** | Components still agree | Schema A P I conformance, drift build failure |
 | **Quality** | System purpose செய்வது இன்னும் நன்றாக உள்ளது | Thresholds per-mode floors evaluation gate |
 | **Constraint** | Legal safety obligations hold | Telemetry payloads இல்லை, residency assertion, dependency policy |
 

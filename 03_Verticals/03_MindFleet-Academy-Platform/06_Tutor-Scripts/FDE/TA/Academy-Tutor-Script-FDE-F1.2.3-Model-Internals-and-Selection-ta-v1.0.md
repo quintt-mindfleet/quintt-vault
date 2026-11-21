@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 6
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 2, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.3_Model-Internals-and-Selection.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# Tutor Script — FDE-F1.2.3: Model Internals and Selection (Tamil)
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style in Tamil. Code examples are in English.
+# Tutor Script — F D E-F1.2.3: Model Internals and Selection (Tamil)
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style in Tamil. Code examples are in English.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### Opening — The Model Is a Component, Not the Product
 
-ஒவ்வொரு AI தயாரிப்பு குழுவிலும் தொடர்ந்து வரும் ஒரு உரையாடல் உள்ளது, அது அநேகமாக தவறான உரையாடல்:
+ஒவ்வொரு A I தயாரிப்பு குழுவிலும் தொடர்ந்து வரும் ஒரு உரையாடல் உள்ளது, அது அநேகமாக தவறான உரையாடல்:
 
 > "நாம் எந்த model-ஐ பயன்படுத்த வேண்டும்?"
 
@@ -47,7 +50,7 @@ Model ஒரு கூறு. அதற்கு ஒரு விலை, ஒர�
 
 **2. தவறாக செய்வதற்கு பணி என்ன செலவு?** தவறாக லேபிளிடப்பட்ட support ticket மற்றும் தவறாக கூறப்பட்ட compliance கடமை ஒரே பிழை அல்ல. உங்கள் அமைப்பில் தவறான பதிலுக்கு ஒரு விதிமுறை அபராதம் என்றால், தவறான பதிலுக்கு ஒரு வாடிக்கையாளர் குழப்பமான மின்னஞ்சல் பெறுவதை விட அதிக செலவான மாதிரி தேவை.
 
-**3. பயனர் எந்த latency-ஐ பொறுத்துக்கொள்கிறார்?** ஒரு பத்தியைப் படிக்கும் மனிதருக்கு streaming வித்தியாசமானது, மற்றொரு அமைப்பு காத்திருக்கும் API-க்குள் synchronous call. ஸ்ட்ரீமிங் பயனருக்கு perceived speed-ஐ Time to first token ஆதிக்கம் செலுத்துகிறது. Synchronous caller-க்கு Total completion time ஆதிக்கம் செலுத்துகிறது.
+**3. பயனர் எந்த latency-ஐ பொறுத்துக்கொள்கிறார்?** ஒரு பத்தியைப் படிக்கும் மனிதருக்கு streaming வித்தியாசமானது, மற்றொரு அமைப்பு காத்திருக்கும் A P I-க்குள் synchronous call. ஸ்ட்ரீமிங் பயனருக்கு perceived speed-ஐ Time to first token ஆதிக்கம் செலுத்துகிறது. Synchronous caller-க்கு Total completion time ஆதிக்கம் செலுத்துகிறது.
 
 **4. ஒரு turn-ன் மதிப்பு என்ன?** ₹3-க்கு விலை நிர்ணயிக்கப்பட்ட ஒரு tutor turn, ஒரு உள் batch job-ஐ விட வித்தியாசமான ceiling கொண்டுள்ளது. Price per million tokens என்பது விற்பனையாளரின் அலகு. உங்கள் அலகு cost per completed turn — prompt tokens, output tokens, retries, மற்றும் நீங்கள் பணம் செலுத்தி வீசிய தோல்வியடைந்த turns-ன் பங்கு ஆகியவை அடங்கும்.
 
@@ -61,7 +64,7 @@ Leaderboards, நீங்கள் ஓட்டாத benchmarks-ல், உங
 
 **Task accuracy.** இரண்டு models benchmark-ல் ஒரு புள்ளிக்குள் இருக்கலாம், மேலும் உங்கள் extraction பணியில் 30 சதவீத புள்ளிகள் வேறுபடலாம், ஏனெனில் உங்கள் பணி ஒரு குறிப்பிட்ட கட்டமைப்பை கொண்டுள்ளது — நீண்ட ஆவணங்கள், domain vocabulary, ஒரு fixed output schema. உங்கள் சொந்த 20-50 உருப்படி evaluation set-ல், நீங்கள் சரி என்று தெரிந்த பதில்களுக்கு எதிராக ஸ்கோர் செய்யவும்.
 
-**Output validity.** Valid JSON-ஐ நம்பகமாக திருப்பி தரும் model, உங்களுக்கு ஒரு முழு repair layer-ஐ சேமிக்கிறது. JSON-ஐ prose-உடன் wrap செய்யும் model, ஒன்றை கட்ட உங்களை கட்டாயப்படுத்துகிறது — மேலும் அந்த repair layer, நீங்கள் சோதித்து பராமரிக்க வேண்டிய ஒரு கூறாகும். Invalid outputs-ஐ incorrect என கணக்கிடவும், near miss அல்ல.
+**Output validity.** Valid J SON-ஐ நம்பகமாக திருப்பி தரும் model, உங்களுக்கு ஒரு முழு repair layer-ஐ சேமிக்கிறது. J SON-ஐ prose-உடன் wrap செய்யும் model, ஒன்றை கட்ட உங்களை கட்டாயப்படுத்துகிறது — மேலும் அந்த repair layer, நீங்கள் சோதித்து பராமரிக்க வேண்டிய ஒரு கூறாகும். Invalid outputs-ஐ incorrect என கணக்கிடவும், near miss அல்ல.
 
 **Latency.** உங்கள் சொந்த p50 மற்றும் p95 end-to-end, உங்கள் உண்மையான payload sizes-ல் அளவிடவும். Vendor claims அல்ல.
 
@@ -90,9 +93,8 @@ Leaderboards, நீங்கள் ஓட்டாத benchmarks-ல், உங
 
 மாற்றக்கூடிய அமைப்பை பூட்டப்பட்ட அமைப்பிலிருந்து பிரிக்கும் வடிவமைப்பு முடிவு இது.
 
-```text
-application  →  gateway (routing table)  →  provider A / provider B / self-hosted
-```
+> *(ஆடியோ விளக்கம்)*: கேட்வே ரூட்டிங்கில்: பயன்பாட்டுக் கோரிக்கை கேட்வேக்கு செல்கிறது, அது ரூட்டிங் அட்டவணையின் அடிப்படையில் புரொவைடர் A, B அல்லது செல்ஃப்-ஹோஸ்டட் மாடலை அழைக்கிறது.
+
 
 Routing application code-ல் இருந்தால், tier adjustment ஒரு குறியீடு மாற்றம், review, test cycle, deploy. Routing gateway-ன் configuration-ல் இருந்தால், அது audit trail-உடன் ஒரு configuration மாற்றம்.
 
@@ -150,7 +152,7 @@ Faithfulness குறிப்பாக generated answer retrieved-ஐ அட�
 2. Cost per turn மற்றும் cost per successful turn-க்கு வித்தியாசம் என்ன? இரண்டாவது ஏன் மிகவும் முக்கியமானது?
 3. Swap gate என்ன? Candidate-ஐ incumbent-உடன் ஒரே set-ல் ஏன் சோதிக்க வேண்டும்?
 
-Strand F2 — Applied AI and Agentic Systems — க்கு முன் இதை சிந்தியுங்கள்: Strand F1 உங்களுக்கு பொறியியல் அடித்தளங்களை தந்தது. எல்லையில் சரிபார்க்கலாம், load-ன் கீழ் வாக்குறுதிகளை காப்பாற்றலாம், model முடிவை ஆவணப்படுத்தலாம். ஆனால் இப்போது கேள்வி "சேவை சரியானதா" என்பதில் இருந்து நிறுத்தி, "பணி சரியாக இருக்க சரியாக வரையறுக்கப்பட்டதா" என்ற கேள்வியாகிறது. Strand F2 பணியை வரையறுப்பது, வேலை செய்யும் AI அமைப்புகளை கட்டுவது, அவை உண்மையில் வேலை செய்கின்றனவா என்பதை மதிப்பீடு செய்வது பற்றியது.
+Strand F2 — Applied A I and Agentic Systems — க்கு முன் இதை சிந்தியுங்கள்: Strand F1 உங்களுக்கு பொறியியல் அடித்தளங்களை தந்தது. எல்லையில் சரிபார்க்கலாம், load-ன் கீழ் வாக்குறுதிகளை காப்பாற்றலாம், model முடிவை ஆவணப்படுத்தலாம். ஆனால் இப்போது கேள்வி "சேவை சரியானதா" என்பதில் இருந்து நிறுத்தி, "பணி சரியாக இருக்க சரியாக வரையறுக்கப்பட்டதா" என்ற கேள்வியாகிறது. Strand F2 பணியை வரையறுப்பது, வேலை செய்யும் A I அமைப்புகளை கட்டுவது, அவை உண்மையில் வேலை செய்கின்றனவா என்பதை மதிப்பீடு செய்வது பற்றியது.
 
 **End of Strand F1.** நீங்கள் ஒரு validated boundary, load-ன் கீழ் வாக்குறுதியை காப்பாற்றும் ஒரு சேவை, மற்றும் gate உடன் மாற்றும் ஒரு documented model முடிவை கட்டியுள்ளீர்கள்.
 
@@ -162,7 +164,7 @@ Strand F2 — Applied AI and Agentic Systems — க்கு முன் இ�
 > **Purpose:** Explain the five axes of model selection using a car-buying analogy.
 > **Duration:** ~2 min
 
-AI model-ஐ தேர்ந்தெடுப்பதை, ஒரு குறிப்பிட்ட வேலைக்கு வாகனத்தை வாங்குவது போல கற்பனை செய்யுங்கள்.
+A I model-ஐ தேர்ந்தெடுப்பதை, ஒரு குறிப்பிட்ட வேலைக்கு வாகனத்தை வாங்குவது போல கற்பனை செய்யுங்கள்.
 
 "எந்த வாகனத்தை வாங்க வேண்டும்?" ஒரு கேள்வி போல் தெரிகிறது. இது உண்மையில் ஐந்து:
 
@@ -170,7 +172,7 @@ AI model-ஐ தேர்ந்தெடுப்பதை, ஒரு குற�
 
 **2. தவறாக செய்வதற்கு என்ன செலவு?** நீங்கள் ஒரு school bus ஓட்டுகிறீர்கள், தவறாக செய்தால், குழந்தைகள் காயமடைகிறார்கள். நீங்கள் ஒரு private track-ல் go-kart ஓட்டுகிறீர்கள், தவறாக செய்தால், உங்கள் பெருமை காயமடைகிறது. பிழையின் செலவு, நீங்கள் model quality-க்கு எவ்வளவு செலவழிக்க வேண்டும் — safety features — model quality-ஐ தீர்மானிக்கிறது.
 
-**3. பயனர் எதை பொறுத்துக்கொள்கிறார்?** ஒரு delivery van அதன் இலக்கை அடைய பத்து நிமிடங்கள் எடுக்கலாம். ஒரு Formula 1 கார் வினாடிகளில் பதிலளிக்க வேண்டும். உங்கள் பயனர் streaming பதிலுக்கு காத்திருந்தால், time to first token முக்கியம். உங்கள் பயனர் ஒரு API caller என்றால், total completion time முக்கியம். Latency tolerance ஒரு user-experience constraint, தொழில்நுட்ப preference அல்ல.
+**3. பயனர் எதை பொறுத்துக்கொள்கிறார்?** ஒரு delivery van அதன் இலக்கை அடைய பத்து நிமிடங்கள் எடுக்கலாம். ஒரு Formula 1 கார் வினாடிகளில் பதிலளிக்க வேண்டும். உங்கள் பயனர் streaming பதிலுக்கு காத்திருந்தால், time to first token முக்கியம். உங்கள் பயனர் ஒரு A P I caller என்றால், total completion time முக்கியம். Latency tolerance ஒரு user-experience constraint, தொழில்நுட்ப preference அல்ல.
 
 **4. ஒவ்வொரு பயணமும் என்ன மதிப்பு?** ஒரு taxi பயணத்திற்கு கிலோமீட்டருக்கு கட்டணம் வசூலிக்கிறது. ஆனால் முக்கியமானது successful trip-க்கான செலவு — தவறான இடத்திற்கு சென்ற பயணங்கள் மற்றும் அங்கு செல்ல வீணான எரிபொருள் ஆகியவை அடங்கும். அடிக்கடி பழுதடையும் ஒரு மலிவான கார், பழுதடையாத விலையுயர்ந்த காரை விட ஒரு successful trip-க்கு அதிக செலவாகும். Cost per successful turn, price per token அல்ல.
 

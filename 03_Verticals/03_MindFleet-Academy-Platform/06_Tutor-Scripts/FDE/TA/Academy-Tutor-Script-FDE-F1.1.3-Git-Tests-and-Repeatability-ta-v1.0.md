@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 3
 language: ta
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 1, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.3_Git-Tests-and-Repeatability.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: ta-IN-ValluvarNeural (Male) / ta-IN-PallaviNeural (Female)
 ---
 
-# Tutor Script — FDE-F1.1.3: Git, Tests and Repeatability (Tamil)
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 1, Lesson 3 — Git, Tests and Repeatability. Conversational one-on-one teaching style in Tamil. Code examples are in English.
+# Tutor Script — F D E-F1.1.3: Git, Tests and Repeatability (Tamil)
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 1, Lesson 3 — Git, Tests and Repeatability. Conversational one-on-one teaching style in Tamil. Code examples are in English.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle.
 
@@ -43,17 +46,8 @@ Git-ஐப் பற்றி அநேகர் தவறாக புரிந
 
 ஒரு நல்ல commit செய்தியில் இரண்டு பகுதிகள் உள்ளன. சப்ஜெக்ட் வரி மாற்றத்தை கூறுகிறது. பாடி காரணத்தை கூறுகிறது.
 
-```text
-Subject: Fix zero-amount case rejection in normalise_case
+> *(ஆடியோ விளக்கம்)*: கமிட் மெசேஜில்: பூஜ்ஜிய தொகை கொண்ட கேஸ் நிராகரிப்பு சரிசெய்யப்பட்டதாக சப்ஜெக்ட் தெரிவிக்கிறது, ஏன் என்று பாடி விளக்குகிறது.
 
-The normaliser used `if amount:` to check whether an amount was
-present. This is falsy for the value 0, which is a legitimate
-amount. Cases with amount=0 were being treated as if no amount
-was provided, causing downstream reports to undercount.
-
-Changed the check to `if amount is not None:` to distinguish
-between "no amount provided" and "amount is zero."
-```
 
 அந்த commit ஒரு அந்நியருக்கு என்ன மாறியது என்றும் ஏன் என்றும் சரியாக சொல்கிறது. அவர் சப்ஜெக்டை படித்து, மாற்றத்தைப் புரிந்து கொள்ளலாம். அவர் பாடியைப் படித்து, பகுத்தறிவைப் புரிந்து கொள்ளலாம். அவர் உங்களைக் கேட்க தேவையில்லை — commit கேள்விக்கு பதிலளிக்கிறது.
 
@@ -75,18 +69,8 @@ between "no amount provided" and "amount is zero."
 
 ஒரு சோதனை குறியீடு என்ன வாக்குறுதி செய்கிறது என்பதை உறுதிப்படுத்த வேண்டும், இன்று எப்படி எழுதப்பட்டது என்பதை அல்ல. இதோ வித்தியாசம்:
 
-```python
-# Behaviour — survives a refactor
-def test_rejects_non_numeric_amount():
-    with pytest.raises(ValueError, match="amount"):
-        normalise_case({"case_id": "A-1", "amount": "twelve"})
+> *(ஆடியோ விளக்கம்)*: யூனிட் டெஸ்ட்டில்: எண் அல்லாத தொகைக்கு ஃபங்ஷன் Value Error-ஐ எழுப்புகிறது என்று சோதிக்கப்படுகிறது, இது கோட் ரீஃபாக்டரிங்கிற்கு பிறகும் சிஸ்டத்தின் சரியான நடத்தையைப் பாதுகாக்கிறது.
 
-# Implementation — breaks when the code improves
-def test_calls_parse_float():
-    with patch("normalise.parse_float") as m:
-        normalise_case({"case_id": "A-1", "amount": "12.50"})
-        m.assert_called_once_with("12.50")
-```
 
 முதல் சோதனை வாக்குறுதியை சரிபார்க்கிறது: "இந்த செயல்பாடு எண்ணற்ற amount-ஐ நிராகரிக்கிறது." நீங்கள் பார்சரை முழுவதுமாக மீண்டும் எழுதினால் — `parse_float`-ஐ முற்றிலும் வேறுபட்ட validation மூலோபாயத்திற்கு மாற்றினால் — அந்த சோதனை இன்னும் தேர்ச்சி பெறுகிறது, வாக்குறுதி நிலைத்திருந்தால்.
 
@@ -151,7 +135,7 @@ def test_calls_parse_float():
 2. நடத்தை சோதனை மற்றும் செயல்பாட்டு சோதனைக்கு என்ன வித்தியாசம்? செயல்பாட்டு சோதனை எப்படி உங்களுக்கு தீங்கு விளைவிக்கிறது?
 3. அனைவரும் மறக்கும் இரண்டு சோதனை வழக்குகளை பெயரிடவும். ஒவ்வொன்றிலும் பிழை என்ன?
 
-பாடம் 4 — HTTP Service Basics — க்கு முன் இதை சிந்தியுங்கள்: இதுவரை அனைத்தும் நீங்கள் அழைத்த ஒரு செயல்பாடு, உங்கள் சூழலில். அடுத்தது உங்களுக்கு ஒருபோதும் சந்திக்காதவர்களால், நீங்கள் தேர்ந்தெடுக்காத நிபந்தனைகளில் அழைக்கப்படும் ஒரு எண்ட்பொயிண்ட் ஆகிறது. அழைப்பவர் ஒரு அந்நியராக இருக்கும்போது விதிகள் மாறுகின்றன.
+பாடம் 4 — H T T P Service Basics — க்கு முன் இதை சிந்தியுங்கள்: இதுவரை அனைத்தும் நீங்கள் அழைத்த ஒரு செயல்பாடு, உங்கள் சூழலில். அடுத்தது உங்களுக்கு ஒருபோதும் சந்திக்காதவர்களால், நீங்கள் தேர்ந்தெடுக்காத நிபந்தனைகளில் அழைக்கப்படும் ஒரு எண்ட்பொயிண்ட் ஆகிறது. அழைப்பவர் ஒரு அந்நியராக இருக்கும்போது விதிகள் மாறுகின்றன.
 
 ---
 
@@ -179,11 +163,11 @@ def test_calls_parse_float():
 > **Purpose:** Concrete examples of reproducibility failures and how to prevent them.
 > **Duration:** ~2 min
 
-மூன்று உண்மையான மறு உருவாக்கம் தோல்விகள், அனைத்தும் நீங்கள் FDE-ஆக சந்திக்கும் சூழ்நிலைகளில் இருந்து.
+மூன்று உண்மையான மறு உருவாக்கம் தோல்விகள், அனைத்தும் நீங்கள் F D E-ஆக சந்திக்கும் சூழ்நிலைகளில் இருந்து.
 
 **உதாரணம் 1: Unpinned சார்பு.** ஒரு குழு case ரெக்கார்டுகளை செயலாக்கும் Python சேவையை கட்டியது. அவர்களின் `requirements.txt` `pydantic>=2.0.0` என்று சொன்னது. இது டெவலப்பரின் கணினியில் வேலை செய்தது, Pydantic 2.9.2 நிறுவப்பட்டது. ஆனால் QA பொறியாளர் ரிபோசிட்டரியை புதிதாக க்ளோன் செய்து `pip install -r requirements.txt` இயக்கியபோது, அவருக்கு Pydantic 2.10.1 கிடைத்தது, இது விருப்ப புலங்களை கையாளும் விதத்தில் ஒரு உடைப்பு மாற்றத்தை கொண்டிருந்தது. மூன்று விருப்ப சோதனை வழக்குகள் தோல்வியடைந்தன. டெவலப்பரின் சூழல் நன்றாக இருந்தது, ஏனெனில் அவருக்கு சரியான வெர்ஷன் இருந்தது. QA பொறியாளரின் சூழல் தோல்வியடைந்தது, ஏனெனில் சார்பு unpinned-ஆக இருந்தது. தீர்வு: சரியாக பின் செய்யவும் — `pydantic==2.9.2` — அதனால் ஒரு புதிய நிறுவல் சோதனை செய்யப்பட்ட வெர்ஷனை மீண்டும் உருவாக்குகிறது.
 
-**உதாரணம் 2: காணாமல் போன சூழல் மாறி.** ஒரு குழு உள் API-ஐ அழைக்கும் ஒரு சேவையை டெப்ளாய் செய்தது. டெவலப்பரின் உள்ளூர் அமைப்பில் `API_URL` அவரது shell சூழலில் அமைக்கப்பட்டது. இது வேலை செய்தது. QA பொறியாளர் ரிபோசிட்டரியை க்ளோன் செய்து, சோதனைகளை ஓட்டினார், connection error பெற்றார். அவர் இரண்டு மணிநேரம் நெட்வொர்க் பிரச்சினைகளை debug செய்தார். பிரச்சினை: டெவலப்பர் `API_URL` தேவைப்படுகிறது என்று ஒருபோதும் ஆவணப்படுத்தவில்லை. README "சோதிக்க `pytest` ஐ இயக்கவும்" என்று சொன்னது, ஆனால் `API_URL` அமைக்கப்பட வேண்டும் என்று குறிப்பிடவில்லை. தீர்வு: README ஒவ்வொரு தேவையான சூழல் மாறியையும் பட்டியலிடுகிறது, `.env.example` கோப்பு ஒவ்வொன்றையும் ஒரு comment உடன் பட்டியலிடுகிறது, மற்றும் குறியீடு துவக்கத்தில் தேவையான மாறி காணாமல் போனால் சத்தமாக தோல்வியடைகிறது — சோதனை மத்தியில் குழப்பமாக தோல்வியடைவதற்கு பதிலாக.
+**உதாரணம் 2: காணாமல் போன சூழல் மாறி.** ஒரு குழு உள் A P I-ஐ அழைக்கும் ஒரு சேவையை டெப்ளாய் செய்தது. டெவலப்பரின் உள்ளூர் அமைப்பில் `API_URL` அவரது shell சூழலில் அமைக்கப்பட்டது. இது வேலை செய்தது. QA பொறியாளர் ரிபோசிட்டரியை க்ளோன் செய்து, சோதனைகளை ஓட்டினார், connection error பெற்றார். அவர் இரண்டு மணிநேரம் நெட்வொர்க் பிரச்சினைகளை debug செய்தார். பிரச்சினை: டெவலப்பர் `API_URL` தேவைப்படுகிறது என்று ஒருபோதும் ஆவணப்படுத்தவில்லை. README "சோதிக்க `pytest` ஐ இயக்கவும்" என்று சொன்னது, ஆனால் `API_URL` அமைக்கப்பட வேண்டும் என்று குறிப்பிடவில்லை. தீர்வு: README ஒவ்வொரு தேவையான சூழல் மாறியையும் பட்டியலிடுகிறது, `.env.example` கோப்பு ஒவ்வொன்றையும் ஒரு comment உடன் பட்டியலிடுகிறது, மற்றும் குறியீடு துவக்கத்தில் தேவையான மாறி காணாமல் போனால் சத்தமாக தோல்வியடைகிறது — சோதனை மத்தியில் குழப்பமாக தோல்வியடைவதற்கு பதிலாக.
 
 **உதாரணம் 3: மறைக்கப்பட்ட கைமுறை படி.** ஒரு குழுவின் சோதனை suite ஒரு குறிப்பிட்ட schema-உடன் தரவுத்தளத்தை துவக்க தேவைப்பட்டது. டெவலப்பரின் உள்ளூர் அமைப்பில் ஒரு ஸ்கிரிப்ட் — `init_db.py` — இருந்தது, அவர் சோதனைகளுக்கு முன் கைமுறையாக இயக்கினார். ஆனால் README-ல் அதை குறிப்பிடவில்லை. QA பொறியாளர் ரிபோசிட்டரியை க்ளோன் செய்து, README-ஐ சரியாக பின்பற்றி, `pytest` ஐ இயக்கினார், 40 சோதனை தோல்விகளைப் பெற்றார் — அனைத்தும் தரவுத்தளம் தொடர்பானவை. தரவுத்தளம் துவக்கப்பட வேண்டும் என்று அவருக்கு தெரியாது. தீர்வு: README சோதனைகளை ஓட்டுவதற்கு முன் தரவுத்தளத்தை துவக்குவதற்கான சரியான கட்டளையை உள்ளடக்கியது. Clean-checkout சோதனை — க்ளோன், README-ஐ பின்பற்று, சோதனைகளை ஓட்டு — இந்த இடைவெளியை உடனடியாக வெளிப்படுத்துகிறது.
 
