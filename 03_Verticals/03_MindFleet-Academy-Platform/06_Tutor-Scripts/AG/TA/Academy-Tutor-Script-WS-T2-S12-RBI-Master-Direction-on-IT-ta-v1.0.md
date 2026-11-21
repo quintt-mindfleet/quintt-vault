@@ -168,7 +168,7 @@ Financial sector A I systems-க்கு, R B I Master Direction உண்ம�
 Non-financial sector A I systems-க்கு, R B I Master Direction apply செய்யாது — இது banks aur financial institutions-க்கு மட்டுமே. E U A I Act comprehensive ஆக இருப்பதால், அனைத்து sectors-க்கும் apply செய்கிறது.
 
 Yahan key difference:
-- E U A I Act broad — இது every sector-లோ Every A I system-ஐ cover செய்கிறது. ஆனால் ஏதேனும் specific sector-க்கு, அதன் requirements sector-specific regulation-ஐ விட zyada detailed இல்லாமல் இருக்கலாம்.
+- E U A I Act broad — இது every sector-லோ Every A I system-ஐ cover செய்கிறது. ஆனால் ஏதேனும் specific sector-க்கு, அதன் requirements sector-specific regulation-ஐ விட zyada detailed இல்லாமல் இருக்கலாம்.
 - R B I Master Direction narrow — இது financial sector IT systems-ஐ மட்டுமே cover செய்கிறது. ஆனால் financial A I systems-க்கு, அதன் requirements detailed aur specific.
 
 நீங்கள் Indian financial services-ல் A I deploy செய்தால், உங்களுக்கு R B I Master Direction-ஐ பின்பற்ற வேண்டும். இது உங்கள் context-க்கான strictest framework — E U A I Act-ஐ விட சில areas-ல் stricter (credit decisions-க்கான human oversight requirements போல).
