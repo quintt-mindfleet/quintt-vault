@@ -1,8 +1,8 @@
 # Quintuple Academy — Audio Production Tracker & Audit Dashboard
 
 > **Product:** Quintuple Academy (Rebranded from MindFleet Academy Platform)  
-> **Root Directory:** `/home/user/quintt-vault/quintuple_academy_tts_batch`  
-> **Last Updated:** `2026-11-21 12:17:47 UTC`  
+> **Root Directory:** `/home/user/quintt-vault`  
+> **Last Updated:** `2026-11-21 17:49:34 UTC`  
 > **Total Curriculum Assets:** **1,605 files**  
 
 ---
@@ -11,15 +11,15 @@
 
 ### Overall Curriculum Completion
 ```text
-[██░░░░░░░░░░░░░░░░░░░░░░░░]   7.7%  (123 / 1,605 Completed)
-Pending Files  : 1,482
+[░░░░░░░░░░░░░░░░░░░░░░░░░░]   0.0%  (0 / 1,605 Completed)
+Pending Files  : 1,605
 Naming Mismatch: 0
 Corrupt/0-Byte : 0
 ```
 
 ### Language Velocity
 
-- **English (`en`):** `[████░░░░░░░░░░░░░░░░░░]  17.0%` — **123 / 725 completed** (602 pending)
+- **English (`en`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 725 completed** (725 pending)
 - **Tamil (`ta`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 361 completed** (361 pending)
 - **Hindi (`hi`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 495 completed** (495 pending)
 - **Kannada (`kn`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 12 completed** (12 pending)
@@ -29,15 +29,15 @@ Corrupt/0-Byte : 0
 
 | Program & Strand | Total Assets | EN | TA | HI | KN | ML | Total Done | Progress | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AI Governance — Tier 1 (Lessons 1–10)** | 304 | 102/102 | 0/101 | 0/101 | 0/0 | 0/0 | 102/304 | **33.6%** | 🟡 In Progress |
+| **AI Governance — Tier 1 (Lessons 1–10)** | 304 | 0/102 | 0/101 | 0/101 | 0/0 | 0/0 | 0/304 | **0.0%** | ⚪ Pending |
 | **AI Governance — Tier 2 (Lessons 1–15)** | 552 | 0/182 | 0/185 | 0/185 | 0/0 | 0/0 | 0/552 | **0.0%** | ⚪ Pending |
-| **FDE — Strand 1 (Python & Core Foundations)** | 191 | 21/64 | 0/63 | 0/64 | 0/0 | 0/0 | 21/191 | **11.0%** | 🟡 In Progress |
+| **FDE — Strand 1 (Python & Core Foundations)** | 191 | 0/64 | 0/63 | 0/64 | 0/0 | 0/0 | 0/191 | **0.0%** | ⚪ Pending |
 | **FDE — Strand 2 (Storage & Data Models)** | 88 | 0/88 | 0/0 | 0/0 | 0/0 | 0/0 | 0/88 | **0.0%** | ⚪ Pending |
 | **FDE — Strand 3 (Pipelines & Orchestration)** | 69 | 0/69 | 0/0 | 0/0 | 0/0 | 0/0 | 0/69 | **0.0%** | ⚪ Pending |
 | **FDE — Strand 4 (Quality, Gov & Validation)** | 75 | 0/75 | 0/0 | 0/0 | 0/0 | 0/0 | 0/75 | **0.0%** | ⚪ Pending |
 | **FDE — Strand 5 (Enterprise Distributed)** | 266 | 0/133 | 0/0 | 0/133 | 0/0 | 0/0 | 0/266 | **0.0%** | ⚪ Pending |
 | **Common Reusable Assets (Cues & Closings)** | 60 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/60 | **0.0%** | ⚪ Pending |
-| **TOTAL CURRICULUM** | **1605** | **123/725** | **0/361** | **0/495** | **0/12** | **0/12** | **123/1605** | **7.7%** | 🚀 Active Production |
+| **TOTAL CURRICULUM** | **1605** | **0/725** | **0/361** | **0/495** | **0/12** | **0/12** | **0/1605** | **0.0%** | 🚀 Active Production |
 
 ---
 
@@ -105,108 +105,108 @@ Corrupt/0-Byte : 0
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-review-notes.mp3` | ⏳ NO | No | `common/hi/` |
 | Common | Common | `COMMON` | `kn` | `common-kn-cue-review-notes.mp3` | ⏳ NO | No | `common/kn/` |
 | Common | Common | `COMMON` | `ml` | `common-ml-cue-review-notes.mp3` | ⏳ NO | No | `common/ml/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-hook.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-1.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-2.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-3.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-4.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-closing.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-hook.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-1.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-2.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-3.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-4.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-5.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-closing.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s02/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-hook.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-1.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-2.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-3.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-4.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-5.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-6.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-closing.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s03/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-hook.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-1.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-2.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-3.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-4.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-5.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-closing.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s04/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-hook.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-1.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-2.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-3.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-4.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-5.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-closing.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s05/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-hook.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-1.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-2.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-3.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-4.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-5.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-6.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-7.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-closing.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s06/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-hook.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-1.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-2.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-3.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-4.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-5.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-closing.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s07/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-hook.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-1.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-2.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-3.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-4.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-closing.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s08/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-hook.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-1.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-2.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-3.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-4.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-5.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-6.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-closing.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s09/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-hook.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-1.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-2.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-3.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-4.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-5.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-closing.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-analogy.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-eli5.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
-| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-examples.mp3` | ✅ YES | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-hook.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-closing.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s01/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-hook.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-closing.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S02` | `en` | `ag-t1-s02-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s02/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-hook.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-block-6.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-closing.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S03` | `en` | `ag-t1-s03-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s03/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-hook.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-closing.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S04` | `en` | `ag-t1-s04-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s04/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-hook.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-closing.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S05` | `en` | `ag-t1-s05-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s05/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-hook.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-6.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-block-7.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-closing.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S06` | `en` | `ag-t1-s06-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s06/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-hook.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-closing.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S07` | `en` | `ag-t1-s07-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s07/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-hook.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-closing.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S08` | `en` | `ag-t1-s08-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s08/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-hook.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-block-6.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-closing.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S09` | `en` | `ag-t1-s09-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s09/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-hook.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-1.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-2.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-3.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-4.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-block-5.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-closing.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-analogy.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-eli5.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
+| AI Governance | Tier 1 | `WS-T1-S10` | `en` | `ag-t1-s10-en-alt-examples.mp3` | ⏳ NO | No | `ag/t1/s10/en/` |
 | AI Governance | Tier 2 | `WS-T2-S01` | `en` | `ag-t2-s01-en-hook.mp3` | ⏳ NO | No | `ag/t2/s01/en/` |
 | AI Governance | Tier 2 | `WS-T2-S01` | `en` | `ag-t2-s01-en-block-1.mp3` | ⏳ NO | No | `ag/t2/s01/en/` |
 | AI Governance | Tier 2 | `WS-T2-S01` | `en` | `ag-t2-s01-en-block-2.mp3` | ⏳ NO | No | `ag/t2/s01/en/` |
@@ -961,27 +961,27 @@ Corrupt/0-Byte : 0
 | AI Governance | Tier 2 | `WS-T2-S15` | `ta` | `ag-t2-s15-ta-alt-analogy.mp3` | ⏳ NO | No | `ag/t2/s15/ta/` |
 | AI Governance | Tier 2 | `WS-T2-S15` | `ta` | `ag-t2-s15-ta-alt-eli5.mp3` | ⏳ NO | No | `ag/t2/s15/ta/` |
 | AI Governance | Tier 2 | `WS-T2-S15` | `ta` | `ag-t2-s15-ta-alt-examples.mp3` | ⏳ NO | No | `ag/t2/s15/ta/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-hook.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-1.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-2.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-3.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-4.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-5.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-6.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-7.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-closing.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-alt-analogy.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-alt-examples.mp3` | ✅ YES | No | `fde/f1/u1-1-1/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-hook.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-1.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-2.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-3.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-4.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-5.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-6.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-closing.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-alt-analogy.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
-| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-alt-examples.mp3` | ✅ YES | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-hook.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-1.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-2.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-3.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-4.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-5.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-6.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-block-7.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-closing.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-alt-analogy.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.1` | `en` | `fde-f1-u1-1-1-en-alt-examples.mp3` | ⏳ NO | No | `fde/f1/u1-1-1/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-hook.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-1.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-2.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-3.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-4.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-5.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-block-6.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-closing.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-alt-analogy.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
+| FDE | F1 | `FDE-F1.1.2` | `en` | `fde-f1-u1-1-2-en-alt-examples.mp3` | ⏳ NO | No | `fde/f1/u1-1-2/en/` |
 | FDE | F1 | `FDE-F1.1.3` | `en` | `fde-f1-u1-1-3-en-hook.mp3` | ⏳ NO | No | `fde/f1/u1-1-3/en/` |
 | FDE | F1 | `FDE-F1.1.3` | `en` | `fde-f1-u1-1-3-en-block-1.mp3` | ⏳ NO | No | `fde/f1/u1-1-3/en/` |
 | FDE | F1 | `FDE-F1.1.3` | `en` | `fde-f1-u1-1-3-en-block-2.mp3` | ⏳ NO | No | `fde/f1/u1-1-3/en/` |

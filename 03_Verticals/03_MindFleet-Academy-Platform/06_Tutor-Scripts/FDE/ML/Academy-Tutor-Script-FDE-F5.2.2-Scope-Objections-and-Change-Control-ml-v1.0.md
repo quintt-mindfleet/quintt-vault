@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.2.2 — Scope, Objections and Change Control — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F5.2.2 — Scope, Objections and Change Control — Tutor Script (Malayalam)
 lesson_id: FDE-F5.2.2
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 11, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.2_Scope-Objections-and-Change-Control.md
+translation_of: Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,236 +18,145 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.2.2: scope, objections and change control (Malayalam)
+# Tutor Script — F D E-F5.2.2: Scope, Objections and Change Control (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F5, Unit 11, Lesson 2 — scope management, objections, change control கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F5, Unit 11, Lesson 2 — Scope, Objections and Change Control സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — யாரும் recorded ചെയ്യാൻாத change
+### തുടക്കം — ആരും എഴുതിവെക്കാത്ത ആ ചെറിയ മാറ്റം
 
-Customer-இன் operations lead, weekly call-இல், ஒரு சிறிய விஷயம் கேட்கிறார்: export customer-இன் சொந்த reference number மற்றும் system's ஆக உள்ளடக்க வேண்டும்.
+ആഴ്ചതോറുമുള്ള ഒരു മീറ്റിംഗിൽ ക്ലയന്റിന്റെ ഓപ്പറേഷൻസ് ഹെഡ് വളരെ ചെറിയൊരു ആവശ്യം മുന്നോട്ട് വെക്കുന്നു: "എക്സ്പോർട്ട് ചെയ്യുന്ന ഫയലിൽ ഞങ്ങളുടെ പഴയ റഫറൻസ് നമ്പർ കൂടി ചേർക്കാമോ?"
 
-அது reasonable request. சிறியது. Call-இல் engineer yes എൻ്റെறு சொல்கிறார், ஏனெனில் one-field change എൻ്റെறு சொல்ல முடியாது absurd, மற்றும் alternative process பற்றிய conversation, change-നെ விட நீளமானது.
+വളരെ ലളിതമായ ഒരു ചോദ്യം. മീറ്റിംഗിൽ ഇരുന്ന സോഫ്റ്റ്‌വെയർ എഞ്ചിനീയർ ഉടൻ തന്നെ പറഞ്ഞു: "തീർച്ചയായും, അത് ഞങ്ങൾ ചെയ്തോളാം!" കാരണം ഒരൊറ്റ ഫീൽഡ് ചേർക്കുന്നതിന് 'ഇല്ല' എന്ന് പറയുന്നത് മോശമായി തോന്നി.
 
-ഏത്வும் எழுதப்படவில்லை. Field சேர்க்கப்படுகிறது. Half a day எடுக்கிறது, அது பிரச்சினை இல்லை.
+ആരും ഒന്നും എഴുതിവെച്ചില്ല. ആ പുതിയ ഫീൽഡ് ചേർത്തു. അര ദിവസത്തെ ജോലി മാത്രമേ വേണ്ടി വന്നുള്ളൂ.
 
-பிரச்சினை ஆறு வாரங்களுக்குப் பிறகு வருகிறது, மூன்று instalments-இல். Field legacy records-இல் inconsistently populated ஆகிறது, அதனால் backfill தேவை, data decision தேவை, customer's finance team தேவை. Export format changes, downstream reconciliation break ஆகிறது, customer mention செய்யவில்லை, export எது consume செய்கிறது എൻ്റെறு யாரும் கேட்கவில்லை. Original schedule slack ഏത്வும் இல்லை, இப்போது ആ வாரத்தில் half-day unplanned work உள்ளது.
+പക്ഷെ യഥാർത്ഥ പ്രശ്നം ആറാഴ്ചയ്ക്ക് ശേഷം മൂന്ന് ഘട്ടങ്ങളായി പൊട്ടിത്തെറിച്ചു!
+1. പഴയ രേഖകളിൽ പലതിലും ഈ റഫറൻസ് നമ്പർ ഇല്ലായിരുന്നു. അതിനാൽ ബാക്ക്ഫിൽ (Backfill) ചെയ്യേണ്ടി വന്നു. അതിനായി ഫിനാൻസ് ടീമിന്റെ അനുമതി വേണ്ടി വന്നു.
+2. ഫയലിന്റെ ഫോർമാറ്റ് മാറിയതുകൊണ്ട് ക്ലയന്റിന്റെ മറ്റൊരു ഇന്റേണൽ സിസ്റ്റം തകർന്നു! ആ സിസ്റ്റത്തെക്കുറിച്ച് ആരും മുൻപ് പറഞ്ഞിട്ടുണ്ടായിരുന്നില്ല.
+3. അവസാന ആഴ്ചകളിൽ ചെയ്യേണ്ടിയിരുന്ന മറ്റ് പ്രധാന ജോലികൾ ഇതോടെ വൈകി.
 
-Close-இல், customer's project manager delivery late എൻ്റെறு சொல்கிறார். Delivery team change made എൻ്റെறு சொல்கிறது. Change request இல்லை, அதனால் discussion memory பற்றியது, memory work செய்யச் சொல்லப்படாத நபருக்கு சாதகமாக உள்ளது.
+പ്രൊജക്റ്റ് റിവ്യൂവിൽ ക്ലയന്റ് പറഞ്ഞു: "നിങ്ങൾ വൈകിയാണ് ഡെലിവറി ചെയ്തത്!" ഡെലിവറി ടീം പറഞ്ഞു: "നിങ്ങൾ പറഞ്ഞ മാറ്റം ചെയ്തതുകൊണ്ടാണ് വൈകിയത്!" പക്ഷെ അങ്ങനെ ഒരു ചേഞ്ച് റിക്വസ്റ്റ് എവിടെയും എഴുതിവെച്ചിട്ടില്ലാത്തതിനാൽ ഇരുപക്ഷവും തമ്മിൽ തർക്കമായി.
 
-> **Change-இன் size field-இன் size അല്ല. அது field touches எல்லாவற்றின் size, nobody moment-இல் nod அப்போது தெரியாது.**
+> **ഒരു മാറ്റത്തിന്റെ വ്യാപ്തി എന്നത് ആ ഒരു ഫീൽഡിന്റെ വലിപ്പമല്ല. മറിച്ച് ആ ഫീൽഡ് തൊട്ടുണർത്തുന്ന മറ്റു സിസ്റ്റങ്ങളുടെയും ജോലികളുടെയും ആകെത്തുകയാണ്. സമ്മതം മൂളുന്ന ആ നിമിഷത്തിൽ ആർക്കും അത് മുൻകൂട്ടി കാണാൻ കഴിയില്ല.**
 
-[BRANCH: "position மற்றும் interest-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது."]
-→ விருப்பம் 1: analogy
+[BRANCH: "പൊസിഷനും (Position) ഇന്ററസ്റ്റും (Interest) തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"]
+→ Alternative 1: Analogy
 
-### Objection എൻ്റെபது interest over position
+### ഓരോ എതിർപ്പും ഒരു താത്പര്യത്തിന്റെ പ്രതിഫലനമാണ്
 
-Almost every objection **position**-ஆக வருகிறது — objector விரும்புவது എന്ത് എൻ്റെபது statement — almost every position **interest**-ஆக மாற்று — அவர்கள் பாதுகாக்கும் ஒன்று. Position உடன் respond செய்வது argument தருகிறது; interest உடன் respond செய்வது solution தருகிறது.
+ക്ലയന്റ് ഉന്നയിക്കുന്ന ഓരോ എതിർപ്പും ഒരു നിലപാടാണ് (Position). എന്നാൽ അതിന് പിന്നിൽ അവർ സംരക്ഷിക്കാൻ ശ്രമിക്കുന്ന ഒരു ആന്തരിക താത്പര്യമുണ്ട് (Interest). നിലപാടിനോട് തർക്കിച്ചാൽ വാഗ്വാദങ്ങൾ മാത്രമേ ഉണ്ടാകൂ; എന്നാൽ അവരുടെ ആന്തരിക താത്പര്യത്തിന് പരിഹാരം കണ്ടാൽ സൗഹൃദം നിലനിൽക്കും.
 
-| Position, stated | Interest, unstated |
-|---|---|
-| "Our data quality-உடன் இது ஒருபோதும் வேலை ചെയ്യാൻாது." | "It fails போது நான் blame செய்யப்படுவேன், அது live ஆன பிறகு அதை stop ചെയ്യാൻ வழி இல்லை." |
-| "New അല്ല existing system-இல் இது வேண்டும்." | "My team another tool absorb ചെയ്യാൻ முடியாது, headcount justify ചെയ്യാൻ முடியாது." |
-| "Pilot whole organisation ஆக இருக்க வேண்டும், one team അല്ല." | "Small pilot ignore செய்யப்படும், ഈ mattering மீது credibility stake செய்துள்ளேன்." |
-| "We already have a report that does this." | "This work மீது judgement போல் தெரிகிறது." |
-| "It has to be auditable down to the individual action." | "Current design-இன் கீழ் discharge ചെയ്യാൻ முடியாத obligation உள்ளது, accountable ஆக இருக்கிறேன்." |
+- "ഞങ്ങളുടെ മോശം ഡാറ്റ വെച്ച് ഇത് ഒരിക്കലും നടക്കില്ല" (നിലപാട്). യഥാർത്ഥ ഭയം: "ഇത് പരാജയപ്പെട്ടാൽ എന്റെ തലയിൽ കുറ്റം വരും" (താത്പര്യം).
+- "ഞങ്ങൾക്ക് പുതിയൊരു സോഫ്റ്റ്‌വെയർ പഠിക്കാൻ സമയമില്ല" (നിലപാട്). യഥാർത്ഥ താത്പര്യം: "എന്റെ ടീമിലെ ജോലിഭാരം താങ്ങാൻ കഴിയില്ല."
+- "ഓരോ ചെറിയ കാര്യവും ഓഡിറ്റ് ലോഗിൽ വേണം" (നിലപാട്). യഥാർത്ഥ താത്പര്യം: "നിയമപ്രകാരം എനിക്ക് ഓഡിറ്റ് രേഖകൾ കാണിക്കേണ്ട ബാധ്യതയുണ്ട്."
 
-ஐந்தாவது row அங்கீகரிக்க வேண்டியது, ஏனெனில் objection **correct** ஆகும், frequently obstruction എൻ്റെறு heard ஆகிறது. Obligation name ചെയ്യാൻும் position பொதுவாக instrument-உடன் grounded — statute, regulator's direction, internal policy — மற்றும் F5.1.1 discipline apply செய்கிறது: accommodate ചെയ്യാൻ முடியுமா എൻ്റെறு முடிவு செய்வதற்கு முன் instrument-നെ trace ചെയ്യാൻுங்கள். Frequently sound விட குறைவான செலவு, occasionally whole point.
+അവസാനത്തെ പോയിന്റ് വളരെ പ്രധാനമാണ്. കാരണം അവരുടെ എതിർപ്പ് നിയമപരമായി ശരിയായിരിക്കാം! അതിനെ തടസ്സമായി കാണാതെ ഒരു അനിവാര്യമായ ഘടകമായി കാണുക.
 
-### மூன்று kinds of objection, மூன்று வெவ்வேறு moves
+### തർക്കങ്ങളില്ലാതെ 'നോ' പറയുന്ന നാല് ഘട്ടങ്ങൾ
 
-Not all objections same kind, ஒன்றை மற்றொன்றாக treat செய்வது conversation waste செய்கிறது:
+ഒരു കാര്യത്തിന് 'ഇല്ല' എന്ന് നേരിട്ട് പറഞ്ഞാൽ ആളുകൾക്ക് ദേഷ്യം വരും. അതിന് പകരം നാല് ഘട്ടങ്ങളിലൂടെ സമാധാനപരമായി വിസമ്മതം അറിയിക്കുക:
 
-| Kind | அது എന്ത് | Move |
-|---|---|---|
-| **Factual** | World பற்றிய claim, wrong அல்லது right | Test ചെയ്യാൻுங்கள் — right എൻ്റെறால் immediately concede, wrong എൻ്റെறால் evidence produce ചെയ്യാൻுங்கள் |
-| **Interest** | Objector protecting ஒன்று பற்றிய concern | Interest protect ചെയ്യാൻும் smallest accommodation find ചെയ്യാൻுங்கள் |
-| **Authority** | Elsewhere-இலிருந்து objector மீது imposed constraint | Instrument trace ചെയ്യാൻுங்கள்; requirement, opinion അല്ല എൻ്റെறு treat ചെയ്യാൻுங்கள் |
+1. **അംഗീകരിക്കുക (Acknowledgement):** അവരുടെ ആവശ്യത്തിന്റെ പ്രാധാന്യം മനസ്സിലാക്കിയെന്ന് പറയുക. ("ഫിനാൻസ് ടീമിന് റീകൺസിലിയേഷൻ ചെയ്യാൻ ഈ നമ്പർ അത്യാവശ്യമാണെന്ന് ഞാൻ മനസ്സിലാക്കുന്നു").
+2. **പരിധി വ്യക്തമാക്കുക (Boundary):** എന്തുകൊണ്ട് ഇപ്പോൾ ചെയ്യാൻ കഴിയില്ല എന്ന് സാങ്കേതികമായി പറയുക. ("ഈ എക്സ്പോർട്ട് ഫോർമാറ്റ് മാറിയാൽ മറ്റ് സിസ്റ്റങ്ങൾ തകരും").
+3. **ബദൽ നിർദ്ദേശം നൽകുക (Alternative):** ഉള്ള പരിധിക്കുള്ളിൽ നിന്നുകൊണ്ട് അവരുടെ ആവശ്യം എങ്ങനെ സഹായിക്കാം എന്ന് പറയുക. ("സ്ക്രീനിൽ ഇപ്പോൾ ഈ നമ്പർ കാണിച്ചു തരാം. എക്സ്പോർട്ട് അടുത്ത ഘട്ടത്തിൽ മാറ്റാം").
+4. **നിബന്ധന വ്യക്തമാക്കുക (Condition):** മുഴുവൻ കാര്യവും എപ്പോൾ നടപ്പിലാക്കാം എന്ന് പറയുക. ("പഴയ ഡാറ്റ ഫിനാൻസ് ടീം അപ്‌ഡേറ്റ് ചെയ്തു കഴിഞ്ഞാൽ അടുത്ത ആഴ്ച തന്നെ ഇത് ചെയ്യാം").
 
-Diagnostic follow-up question: **"இது உங்களுக்கு acceptable ஆக എന്ത് true ஆக வேண்டும்?"** Factual objection test உடன் answer செய்கிறது. Interest objection condition உடன் answer செய்கிறது — usually original position suggested விட smaller. Authority objection who imposed എൻ്റെறு name செய்து answer செய்கிறது.
+ഇങ്ങനെ പറയുമ്പോൾ അവർക്ക് മുന്നിൽ പുതിയൊരു വാതിൽ തുറന്നുകിട്ടുന്നു. അവർ സന്തോഷത്തോടെ അത് സ്വീകരിക്കും.
 
-ഞാൻகாவது category objection അല്ല, ஒன்றுடன் confusing expensive:
+### ഒരിക്കലും ചെയ്യാൻ പാടില്ലാത്ത വിട്ടുവീഴ്ചകൾ
 
-| Not an objection | அது உண்மையில் എന്ത് |
-|---|---|
-| Meeting-இல் silence, private-இல் resistance | Unstated interest, objector பற்றிய consequences பற்றியது |
-| Repeatedly asked question | Concern answered ஆகவில்லை, addressed எத்தனை முறை |
-| Conversation இல்லாமல் sponsor-க்கு escalation | Delivery recognise ചെയ്യാൻாத stake, heard ஆகும் இடத்தில் raised |
+ഒരു കാരണവശാലും സമ്മതിക്കാൻ പാടില്ലാത്ത ചില ആവശ്യങ്ങളുണ്ട്: **പ്രൊജക്റ്റിന്റെ യഥാർത്ഥ വിജയത്തെ അളക്കാൻ കഴിയാത്ത വിധം മാറ്റുന്ന ആവശ്യങ്ങൾ!**
 
-Repeated questions most common, most misinterpreted. Objector listen செய்யவில்லை എൻ്റെபது അല്ല; nothing said so far worried എൻ്റെறு thing addressed ஆகவில்லை. **Answer the worry, not the question.**
+- "ബേസ്‌ലൈൻ അളക്കണ്ട, നമുക്ക് നേരെ തുടങ്ങാം." (സമ്മതിക്കരുത്, പിന്നീട് തെളിയിക്കാൻ കഴിയില്ല!).
+- "ഡെമോ ഡാറ്റ വെച്ച് പൈലറ്റ് നടത്താം." (സമ്മതിക്കരുത്, റിയൽ യൂസർമാരുടെ പ്രശ്നങ്ങൾ വെളിപ്പെടില്ല).
+- "വിജയ മാനദണ്ഡങ്ങൾ അവസാനം തീരുമാനിക്കാം." (സമ്മതിക്കരുത്!).
 
-### Tone content അല്ല
+ഇതിനെയെല്ലാം സാങ്കേതിക ചിലവിന്റെ പേരിലല്ല നിരസിക്കേണ്ടത്, മറിച്ച് **തെളിവുകൾ നഷ്ടപ്പെടും (Evidentiary grounds)** എന്ന കാരണം പറഞ്ഞാണ് നിരസിക്കേണ്ടത്.
 
-Objections heat உடன் வருகின்றன, heat objector's exposure பற்றியது, delivery பற்றியது അല്ല. Professional response two தனியாக பிரிக்கிறது, speech முன் thought-இல்:
+### ഓരോ മാറ്റവും ചിലത് വാങ്ങുന്നു അല്ലെങ്കിൽ കടം വെക്കുന്നു
 
-| Delivered as | Containing | Response |
-|---|---|---|
-| Group-இல் sharp question | Legitimate factual challenge | Group-இல் முழுமையாக answer ചെയ്യാൻுங்கள்; sharpness address ചെയ്യാൻ வேண்டியது இல்லை |
-| Long list of concerns | இரண்டு real ones, eight rehearsed | இரண்டை name ചെയ്യാൻுங்கள், அதை சொல்லுங்கள்: "two here load-bearing എൻ്റെறு நினைக்கிறேன்" |
-| Absolute refusal | Specific condition | "If we did X, objection remove ஆகுமா?" |
-| Delivery team மீது personal criticism | Usually accountability பற்றிய fear | Interest-க்கு கொண்டு செல்லுங்கள்: "இது fails എൻ്റെறால் உங்களுக்கு എന്ത് நடக்கிறது?" |
+നിശ്ചിത സമയപരിധിയുള്ള ഒരു പ്രൊജക്റ്റിൽ ശേഷി പരിമിതമാണ്. പുതിയൊരു മാറ്റം സ്വീകരിക്കുമ്പോൾ അത് നാല് കാര്യങ്ങളിൽ ഒന്നിനെ ബാധിക്കും:
+1. സമയം വൈകുന്നു.
+2. നേരത്തെ വാഗ്ദാനം ചെയ്ത മറ്റൊരു ഫീച്ചർ ഉപേക്ഷിക്കേണ്ടി വരുന്നു.
+3. ടെസ്റ്റിംഗിന്റെ അളവ് കുറയുന്നു.
+4. ബാഹ്യ ഡിപൻഡൻസി കൂടുന്നു.
 
-கடைசி question uncomfortable, works. Competence dispute exposure conversation ആയി convert செய்கிறது, objector விரும்பும் conversation, start ചെയ്യാൻ முடியாது.
+തീരുമാന രേഖയിൽ ഈ ഒരൊറ്റ വാചകം നിർബന്ധമായും എഴുതുക:
 
-### Facts-இல் fast concede, structure உடன் refuse
+> **"ഈ പുതിയ മാറ്റം സ്വീകരിക്കുമ്പോൾ നാം ഉപേക്ഷിക്കുന്നത് അല്ലെങ്കിൽ മാറ്റിവെക്കുന്നത് ഇന്ന കാര്യമാണ്."**
 
-Objection factually correct എൻ്റെறால், immediately completely அதை சொல்லுங்கள், பின்னர் அது എന്ത് மாற்றுகிறது എൻ്റെறு சொல்லுங்கள். Delay helps എൻ്റെறு வெர்ஷன் இல்லை.
+[BRANCH: "ഒരു മാറ്റം അനൗദ്യോഗികമായി സ്വീകരിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ ദുരന്തം പറയാമോ?"]
+→ Alternative 2: Examples
 
-Early concession credibility deposit. Defence பிறகு extracted concession defeat, objector மற்றும் watching அனைவராலும் remembered. Early concession possible F5.2.1 unverified list: not verified itemised team concession அனுமதிக்கிறது, delivery concede ചെയ്യാൻாமல்.
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-Boundary மட்டும் name ചെയ്യാൻும் refusal unwillingness എൻ്റെறு heard ஆகிறது. Professional refusal ഞാൻகு பகுதிகள் உள்ளது:
+> **ഒരു ചേഞ്ച് റിക്വസ്റ്റിനും ആ നിമിഷത്തിൽ വെറുതെ "ശരി" എന്ന് പറയരുത്. മറിച്ച് "തീർച്ചയായും ചെയ്യാം, ഇതാ അതിന്റെ രേഖ" എന്ന് പറഞ്ഞുകൊണ്ട് തൊണ്ണൂറ് സെക്കൻഡ് കൊണ്ട് ആ മാറ്റം രേഖപ്പെടുത്തുക.**
 
-| Part | Content | Example |
-|---|---|---|
-| **Acknowledgement** | Request-இன் terms-இல் request for എന്ത് | "You need the reference number because finance matches on it." |
-| **Boundary** | എന്ത് ചെയ്യാൻ முடியாது, willingness பற்றிய fact system ആയി stated | "Export format reconciliation consumed, அதனால் changing അതിനെயும் changes." |
-| **Alternative** | Interest serve ചെയ്യാൻும் smallest thing boundary-இல் | "We can add field screen-இல் now, export change next window format agreed முன்." |
-| **Condition** | Full request possible ஆகும் എന്ത് | "Backfill legacy records-இல் ചെയ്യാൻ முடிந்தால், export change next week fits." |
+നിങ്ങൾ ക്ലയന്റിൽ നിന്ന് നിങ്ങളുടെ ടീമിനെ സംരക്ഷിക്കുകയല്ല ചെയ്യുന്നത്; മറിച്ച് പ്രൊജക്റ്റിന്റെ വിജയത്തെയും തെളിവുകളെയുമാണ് സംരക്ഷിക്കുന്നത്.
 
-ഞാൻகு பகுதிகள் உடன் refusal பொதுவாக accepted, reason rhetorical അല്ല. Requester's interest alternative serve செய்கிறது, condition asked എന്ത് ചെയ്യാൻ வேண்டும் എൻ്റെறு சொல்கிறது. Path உடன் leave ஆகிறார்கள், wall അല്ല.
+### ഉപസംഹാരം — പാഠം 5.2.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-### Concede செய்யக்പോലുംாத concession
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-Request category ஒன்று correct answer no, alternative available இல்லை: **change engagement evidence produce ability removes.** Baseline measurement skip, real team உடன் pilot இல்லாமல், synthetic data உடன் demonstrate validated എൻ്റെறு call. Small accommodations போல் தோன்றுகின்றன, pilot purpose empty ചെയ്യുന്നു.
+1. എന്തുകൊണ്ടാണ് ക്ലയന്റിന്റെ നിലപാടിനേക്കാൾ (Position) അവരുടെ ആന്തരിക താത്പര്യത്തിന് (Interest) മറുപടി നൽകേണ്ടത്?
+2. ഒരു കാര്യത്തിന് വിസമ്മതം അറിയിക്കുന്നതിലെ നാല് ഘട്ടങ്ങൾ ഏതാണ്?
+3. എന്തുകൊണ്ടാണ് ഒരു ചേഞ്ച് റിക്വസ്റ്റ് വരുമ്പോൾ "ഇത് സ്വീകരിക്കുമ്പോൾ എന്ത് ഉപേക്ഷിക്കണം" എന്ന് നിർബന്ധമായും ചോദിക്കുന്നത്?
 
-| Request | Why refused |
-|---|---|
-| "Baseline skip, தோராயமாக എന്ത് தெரியும்" | Outcome criterion unfalsifiable ஆகிறது, close assertion ஆகிறது |
-| "Demo data pilot-க்கு, faster" | Pilot demo measure, adoption untested |
-| "Go live everyone, phased rollout skip" | Counterfactual இல்லை, rollback இல்லை, failure unrecoverable |
-| "Success criteria end-இல் decide செய்யலாம்" | Every criterion happened fit written |
-
-Language matters. Effort grounds இல்லை refusal, effort negotiation invite. Evidentiary grounds இல்லை refusal: change engagement worked എൻ്റെறு தெரிந்துகொள்ள முடியாது, customer உட்பட. Framework almost always accepted, sponsor pilot prove ஒன்றும் இல்லை விரும்புவதில்லை.
-
-### Every change buys something அல்லது owes something
-
-Fixed engagement-இல் capacity finite. Accepted change consume செய்கிறது, ഞാൻகு விஷயங்கள் consume ചെയ്യാൻ முடியும்:
-
-| Change consume ചെയ്യാൻ முடியும் | Unknowingly consume ചെയ്യാൻும் அறிகுறி |
-|---|---|
-| **Time** | Date slips, காரணம் late discovered |
-| **Committed feature** | Delta-இல் ஏதாவது silently வராது |
-| **Test coverage or validation** | Path unverified ships, user found |
-| **A dependency** | Engagement வெளியே உள்ள team critical path-இல் |
-
-Discipline decision record-இல் ஒரு sentence: **"Accepting this displaces X."** எதையும் name ചെയ്യാൻ முடியாது എൻ്റെறால், change genuinely free — occasionally true, configuration அல்லது copy change — அல்லது cost found இல்லை.
-
-> **Named trade இல்லாமல் accepted change cost யாரோ வேறு யாரால் discovered, பின்னர், context இல்லாமல்.**
-
-### Decision-இன் ഞാൻகு fields
-
-| Field | Why required |
-|---|---|
-| **What is being decided** | One sentence, behavior terms-இல், implementation അല്ല |
-| **Why now** | Interest மற்றும் urgency — ഇല്ലயெனில் decision revisited intelligently ஆக முடியாது |
-| **What it displaces** | Trade, named |
-| **Who decides, and by when** | Person, date, date pass എന്ത് நடக்கிறது |
-
-ഞാൻகாவது field informal accommodation end செய்கிறது, default explicit ஆக்குகிறது. Decider இல்லாத decision most available-க்கு default ஆகிறது, பொதுவாக call-இல் engineer, yes சொல்வார்.
-
-### Informal accommodation, அது worst failure ஏன்
-
-Hook-இல் change தோல்வி reason precisely name ചെയ്യാൻ வேண்டியது: **change wrong അല്ല.** Reference number well right thing build ஆகலாம். தோல்வி plan no record channel உடன் entered, அதனால் sequence, resource, defend முடியவில்லை.
-
-மூன்று properties informal accommodation uniquely destructive. Planning invisible — வேலை schedule எதிரும் appears, cost slippage வேறு இடத்தில் appears, ആ வாரத்தில் இருந்த வேறு எதற்கும் attributed. Boundary unfalsifiable ஆக்குகிறது — once one request process வெளியே granted, every subsequent refusal preference rather than rule. Close-இல் defend முடியாது — record original scope மற்றும் missed date shows, miss caused change யாருடைய document-இலும் இல்லை.
-
-Remedy rigidity അല്ല. Single, cheap convention: **change request answer moment-இல் "yes" അല്ല — "yes, and here is the record".** Change log-இல் one-line entry, requester முன் எழுதப்பட்டது, accommodation decision ஆக convert செய்கிறது, decision ninety seconds எடுக்கும்.
-
-[BRANCH: "named trade இல்லாமல் accepted change യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
-
-### Relationship spend ചെയ്യാൻாமல் no சொல்வது
-
-Commercial reality — everything refuse ചെയ്യാൻும் delivery team மீண்டும் invited ஆகவில்லை, everything accept ചെയ്യാൻும் ஒன்று வெவ்வேறு வழியில் மீண்டும் invited ஆகவில்லை. Sustainable position reputation **hold ചെയ്യാൻும் boundary மற்றும் exists ஆகும் path:**
-
-| Practice | Effect |
-|---|---|
-| Request refuse, interest അല്ല | Requester path உடன் leave ஆகிறார், wall അല്ല |
-| Always trade out loud name ചെയ്യാൻுங்கள் | Requester decision receive അല്ല participate |
-| Deferred register visible status note-இல் ஒவ்வொன்றிலும் keep ചെയ്യാൻுங்கள் | Deferrals sequencing എൻ്റെறு seen, refusal അല്ല |
-| Each cycle possible എൻ്റെறால் one small request deliver ചെയ്യാൻுங்கள் | Relationship flexibility evidence, process അല്ല |
-
-### Boundary customer-க்கு service
-
-Scope control self-protection എൻ്റെறு taught — team customer-இலிருந்து பாதுகாக்குதல். Framework predicts behavior produce செய்கிறது: rigid, adversarial, eventually circumvented.
-
-Better framework boundary protects **customer evidence.** Every request absorb pilot late, too many things testing, change produced which result എൻ്റെறு சொல்ல முடியாது. Customer interest bounded engagement measurement produce செய்கிறது, activity produce ചെയ്യാൻும் unbounded അല്ല.
-
-> **Customer-இலிருந்து உங்கள் capacity பாதுகாக்கவில்லை. Customer worked എൻ്റെறு தெரிந்துகொள்ளும் ability பாதுகாக்கிறீர்கள்.**
-
-### முக்கியமான ஒன்று
-
-> **Change request answer moment-இல் "yes" അല്ല. "Yes, and here is the record".**
-
-Convention ninety seconds, delivery most destructive failure ordinary decision ஆக convert செய்கிறது. Hook change right thing build ஆகலாம்; தோல்வி sequence, defend, remember முடியவில்லை — engineering தோல்வி അല്ല.
-
-### ഉപസംഹാരം — F5.2.3-க்கு முன் சிந்திக்க
-
-மூன்று ചോദ്യംகள்:
-
-1. Objection position interest over. Position respond செய்வது argument, interest respond செய்வது solution ஏன்?
-2. Professional refusal ഞാൻகு பகுதிகள். அவை എന്ത്, ഞാൻகு உடன் refusal accepted ஏன்?
-3. Every change buys something owes something. Change consume ചെയ്യാൻ முடியும் ഞാൻகு விஷயங்கள் name ചെയ്യാൻுங்கள், "Accepting this displaces X" discipline ஏன்?
-
-**അടുത്തு: F5.2.3 — Value Realization,** F5.1.3 outcome criterion finally measure செய்யப்படுகிறது, measurement inconvenient இருந்தாலும் honestly reported.
+പാഠം 5.2.3 വാല്യു റിയലൈസേഷൻ വിശദീകരിക്കുന്നു — തുടക്കത്തിൽ നിശ്ചയിച്ച ആ ബിസിനസ്സ് മൂല്യം പ്രൊജക്റ്റിന്റെ അവസാനം കസ്റ്റമർക്ക് എങ്ങനെ അളന്നു കാണിച്ചുകൊടുക്കാമെന്ന് നാം പഠിക്കും.
 
 ---
 
-## விருப்பம் 1: ANALOGY
+## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "position மற்றும் interest-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது."
-> **Purpose:** negotiation analogy-നെ பயன்படுத்தி position vs interest விளக்குகிறது.
-> **duration:** ~2 min
+> **ട്രിഗർ:** "പൊസിഷനും (Position) ഇന്ററസ്റ്റും (Interest) തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു ബിസിനസ്സ് ചർച്ച സാദൃശ്യത്തിലൂടെ നിലപാടും താത്പര്യവും വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இப்படி சிந்தியுங்கள். Customer meeting-ലേക്ക്ள் வருகிறீர்கள், export-க்கு new field சேர்க்க விரும்புகிறார். அது **position** — "reference number சேர்க்கவும்." ஆனால் அதற்கு கீழே interest, discover ചെയ്യാൻ வேண்டும்.
+ഒരു കസ്റ്റമർ മീറ്റിംഗിൽ വന്ന് ദേഷ്യത്തോടെ പറയുന്നു: "ഈ എക്സ്പോർട്ടിൽ ഞങ്ങളുടെ റഫറൻസ് നമ്പർ ഇപ്പോൾ തന്നെ ചേർത്തേ പറ്റൂ!" ഇതാണ് അവരുടെ നിലപാട് (Position).
 
-இப்போது customer சொல்கிறார்: "Reference number finance matches ചെയ്യാൻ வேண்டும் എൻ്റെபதால் தேவை." அது position. Interest: "Finance data reconcile ചെയ്യാൻ வேண்டும், இப்போது own numbers-നെ match ചെയ്യാൻ முடியாததால் manually ചെയ്യാൻ வேண்டும்." Position respond செய்வது — "field சேர்க்க மாட்டேன்" — argument கிடைக்கிறது. Interest respond செய்வது — "finance reconcile ചെയ്യാൻ எப்படி உதவுவது?" — export வெளியே solution find செய்யலாம். Maybe mapping table, maybe one-time backfill. Position interest stand-in.
+നിങ്ങൾ ആ നിലപാടിനോട് തർക്കിക്കാൻ തുടങ്ങിയാൽ — "ഞങ്ങൾക്ക് ഇപ്പോൾ സമയം കിട്ടില്ല, അത് സ്കോപ്പിൽ ഇല്ല" — അവർക്ക് വാശികൂടും. തർക്കം വഷളാകും.
 
-மூன்று kinds of objections, மூன்று வெவ்வேறு moves:
+എന്നാൽ ആ നിലപാടിന് പിന്നിലെ താത്പര്യം (Interest) എന്താണെന്ന് നോക്കുക. അവർ എന്തിനാണ് ആ നമ്പർ ചോദിക്കുന്നത്? "ഫിനാൻസ് ടീമിന് പഴയ സിസ്റ്റവുമായി ഒത്തുനോക്കാൻ ഈ നമ്പർ വേണം." ഇതാണ് അവരുടെ യഥാർത്ഥ പ്രശ്നം.
 
-**Factual** — "Our data quality-உடன் இது ஒருபோதும் வேலை ചെയ്യാൻாது." World claim. Move test ചെയ്യാൻுங்கள். Right എൻ്റെறால் immediately concede — delay helps version இல்லை. Wrong എൻ്റെறால் evidence produce ചെയ്യാൻுங்கள். Catch: objection fear stand-in. "It fails blame செய்யப்படுவேன், live ஆன பிறகு stop ചെയ്യാൻ வழி இல்லை." Interest.
+ഈ താത്പര്യം മനസ്സിലാക്കിയാൽ എക്സ്പോർട്ട് ഫയൽ മാറ്റാതെ തന്നെ പ്രശ്നം പരിഹരിക്കാം! ഒരുപക്ഷെ സ്ക്രീനിൽ ആ നമ്പർ കാണിച്ചു കൊടുത്താൽ മതിയാകും, അല്ലെങ്കിൽ ചെറിയൊരു മാപ്പിംഗ് ടേബിൾ കൊടുത്താൽ മതിയാകും.
 
-**Interest** — "My team another tool absorb ചെയ്യാൻ முடியாது." Move interest protect ചെയ്യാൻும் smallest accommodation find ചെയ്യാൻுங்கள் — phased rollout, training session. Position അല്ല — "existing system-இல் இது வேண்டும்" — interest underneath.
+കൂടാതെ മൂന്ന് തരം എതിർപ്പുകൾ തിരിച്ചറിയുക:
+- വസ്തുതാപരമായ എതിർപ്പ്: ശരിയാണെങ്കിൽ ഉടൻ സമ്മതിക്കുക.
+- ആന്തരിക താത്പര്യം: പരിഹാരം കണ്ടെത്തുക.
+- നിയമപരമായ ബാധ്യത: ബഹുമാനത്തോടെ അത് പ്രൊജക്റ്റിൽ ഉൾപ്പെടുത്തുക.
 
-**Authority** — "Individual action-க்கு down auditable இருக்க வேண்டும்." Obligation elsewhere-இலிருந்து imposed — statute, regulator, policy. Move instrument trace ചെയ്യാൻுங்கள்: ഏത് specific regulation? Statute configuration satisfied ஆக முடியுமா, law required விட stricter internal policy? Requirement opinion അല്ല എൻ്റെறு treat ചെയ്യാൻுங்கள் — objection correct, frequently obstruction heard.
-
-ഞാൻகாவது category — objection അല്ല — **repeated questions.** Customer same question மூன்று முறை asks. Listen செய்யவில்லை അല്ല. Nothing said worried thing addressed. Answer the worry, not the question.
-
-Diagnostic question surfaces அனைத்தும்: **"இது acceptable உங்களுக்கு എന്ത് true ஆக வேண்டும்?"** Factual objection test உடன் answer. Interest objection condition உடன் — usually position suggested விட smaller. Authority objection who imposed എൻ്റെறு name செய்து answer.
-
-So: position respond ചെയ്യാൻுங்கள், argument கிடைக்கும். Interest respond ചെയ്യാൻுங்கள், solution கிடைக்கும். ஐந்தாவது row — obligation name ചെയ്യാൻும் objection — correct ஆகும், frequently obstruction heard. Accommodate ചെയ്യാൻ முடியுமா എൻ്റെறு முடிவு செய்வதற்கு முன் instrument trace ചെയ്യാൻுங்கள்.
+ഒരാൾ ഒരേ ചോദ്യം തന്നെ വീണ്ടും വീണ്ടും ചോദിക്കുന്നുണ്ടെങ്കിൽ, അവർ ശ്രദ്ധിക്കുന്നില്ല എന്നല്ല അർത്ഥം; മറിച്ച് അവരുടെ ഉള്ളിലെ ആ വലിയ ഭയത്തിന് നിങ്ങൾ ഇതുവരെ ശരിയായ ഉത്തരം നൽകിയിട്ടില്ല എന്നാണ്.
 
 ---
 
-## விருப்பம் 2: EXAMPLES
+## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "named trade இல்லாமல் accepted change യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?
-> **purpose:** change control disciplines practice-இல் concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു മാറ്റം അനൗദ്യോഗികമായി സ്വീകരിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ ദുരന്തം പറയാമോ?"  
+> **ലക്ഷ്യം:** ചേഞ്ച് കൺട്രോൾ പരാജയപ്പെട്ട മൂന്ന് പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Change control மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
 
-**Example 1: three weeks cost செய்த one-field change.** Customer operations lead export-இல் ஒரு field கேட்டார் — reference number. Engineer weekly call-இல் yes എൻ്റെறு சொன்னார். ഏത്வும் எழுதப்படவில்லை. ஆறு வாரங்களுக்குப் பிறகு, field legacy records-இல் inconsistently populated (backfill தேவை), export format change downstream reconciliation nobody mentioned break (finance team தேவை), schedule half-day unplanned work ആ வாரத்தில். Close: customer delivery late എൻ്റെறு சொல்கிறார்; delivery team change made എൻ്റെறு சொல்கிறது; change request exists இல்லை. Lesson: **change size field size അല്ല. Field touches எல்லாவற்றின் size.** Remedy rigidity അല്ല — change log-இல் one-line entry, requester முன்: "yes, and here is the record."
+1. **മൂന്ന് ആഴ്ച നഷ്ടപ്പെടുത്തിയ ആ ഒറ്റ ഫീൽഡ്:** ക്ലയന്റ് ചോദിച്ചപ്പോൾ എഞ്ചിനീയർ 'ശരി' എന്ന് പറഞ്ഞു. ഫീൽഡ് മാറിയപ്പോൾ ബാക്ക്ഫിൽ ചെയ്യേണ്ടി വന്നു, മറ്റ് സിസ്റ്റങ്ങൾ തകർന്നു, മൂന്ന് ആഴ്ച വൈകി. ക്ലയന്റ് പരാതി പറഞ്ഞപ്പോൾ ചേഞ്ച് റിക്വസ്റ്റ് രേഖയിലില്ലാത്തതുകൊണ്ട് എഞ്ചിനീയറിംഗ് ടീമിന് പഴി കേൾക്കേണ്ടി വന്നു. പരിഹാരം: "ചെയ്യാം, ഇതാ അതിന്റെ രേഖ" എന്ന് പറഞ്ഞ് അപ്പോൾത്തന്നെ ലോഗ് ചെയ്യാൻ തുടങ്ങി.
+2. **ചെയ്യാൻ പാടില്ലാതിരുന്ന വിട്ടുവീഴ്ച:** "ബേസ്‌ലൈൻ ഇപ്പോൾ എടുക്കണ്ട, പൈലറ്റ് വേഗം തുടങ്ങാം" എന്ന് ക്ലയന്റ് പറഞ്ഞപ്പോൾ ടീം സമ്മതിച്ചു. പൈലറ്റ് കഴിഞ്ഞപ്പോൾ ജോലി സമയം കുറഞ്ഞതായി ടീം അവകാശപ്പെട്ടു. പക്ഷെ തുടക്കത്തിലെ കണക്കുകൾ ഇല്ലാത്തതുകൊണ്ട് "നിങ്ങൾ കാരണമല്ല, വേറെ ആളുകൾ സഹായിച്ചതുകൊണ്ടാണ് സമയം കുറഞ്ഞത്" എന്ന് ക്ലയന്റ് പറഞ്ഞു. പരിഹാരം: തെളിവുകൾ ഇല്ലാതാക്കുന്ന വിട്ടുവീഴ്ചകൾ പൂർണ്ണമായി ഒഴിവാക്കി.
+3. **നാല് ഘട്ടങ്ങളിലൂടെ തർക്കം പരിഹരിച്ച അനുഭവം:** ഫിനാൻസ് ടീം എക്സ്പോർട്ട് മാറ്റാൻ ആവശ്യപ്പെട്ടപ്പോൾ നാല് ഘട്ടങ്ങൾ പാലിച്ച് മറുപടി നൽകി: ആവശ്യം അംഗീകരിച്ചു, ഇപ്പോൾ മാറ്റിയാലുള്ള തടസ്സം പറഞ്ഞു, സ്ക്രീനിൽ നമ്പർ കാണിക്കാമെന്ന ബദൽ നൽകി, എപ്പോൾ പൂർണ്ണമായി മാറ്റാമെന്ന നിബന്ധന വെച്ചു. ക്ലയന്റ് പൂർണ്ണ സംതൃപ്തിയോടെ ആ നിർദ്ദേശം സ്വീകരിച്ചു.
 
-**Example 2: concession made ஆகாது.** Sponsor "Baseline skip — roughly എന്ത് தெரியும்" എൻ്റെறு கேட்டார். Delivery team customer happy keep yes എൻ്റെறு சொன்னது. Pilot ran. Outcome criterion — "reconciliation two days-இலிருந்து one ആയി falls" — unfalsifiable ஆகிறது, baseline இல்லை. Customer பின்னர் "முன்பு faster, ஆனால் our change அல்லது new temp?" யாரும் answer முடியாது. Lesson: **evidence produce ability removes change evidentiary grounds refused.** Baseline skip, demo data, everyone go live — small accommodations போல், pilot purpose empty. Effort grounds അല്ല evidentiary grounds refusal. "Change engagement worked എൻ്റെறு தெரிந்துகொள்ள முடியாது, உங்களுக்கு உட்பட." Framework almost always accepted.
-
-**Example 3: four பகுதிகள் உடன் refusal.** Finance team export format change கேட்டது. Delivery team refuse — bare "no" അല്ല. (acknowledgement) "You need the reference number because finance matches on it." (boundary) "Export format reconciliation consumed, changing അതിനെயும் changes." (alternative) "We can add field screen-இல் now, export change next window format agreed முன்." (condition) "Backfill legacy records-இல் ചെയ്യാൻ முடிந்தால், export change next week fits." Finance lead accepted, interest alternative serve, full request பாதை இருந்தது. Lesson: **four பகுதிகள் உடன் refusal பொதுவாக accepted,** interest serve, condition എന്ത് ചെയ്യാൻ வேண்டும் എൻ്റെறு சொல்கிறது. Path உடன் leave, wall അല്ല.
-
-மூன்றிலும் pattern: change request answer moment-இல் "yes" അല്ല. "Yes, and here is the record." Every accepted change buys — time, committed feature, validation, dependency. Trade name ചെയ്യാൻுங்கள், cost someone else வேறு யாரால் discovered, பின்னர், context இல்லாமல்.
+പാഠം: മാറ്റങ്ങൾ വരുത്തുന്നത് തെറ്റല്ല; മാറ്റങ്ങൾ രേഖപ്പെടുത്താതെയും പരിണിതഫലങ്ങൾ ചിന്തിക്കാതെയും സ്വീകരിക്കുന്നതാണ് തെറ്റ്.
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "position மற்றும் interest-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது." | Opening-ലേക്ക്ப் பிறகு — "Objection interest over position" முன் | Alt 1: Analogy |
-| 2 | "named trade இல்லாமல் accepted change യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Informal accommodation"-க்குப் பிறகு — "Relationship spend ചെയ്യാൻாமல் no" முன் | Alt 2: Examples |
+| 1 | "പൊസിഷനും (Position) ഇന്ററസ്റ്റും (Interest) തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?" | After തുടക്കം — before ഓരോ എതിർപ്പും ഒരു താത്പര്യത്തിന്റെ പ്രതിഫലനമാണ് | Alt 1: Analogy |
+| 2 | "ഒരു മാറ്റം അനൗദ്യോഗികമായി സ്വീകരിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ ദുരന്തം പറയാമോ?" | After ഓരോ മാറ്റവും ചിലത് വാങ്ങുന്നു — before ഓർക്കേണ്ട പ്രധാന തത്വം | Alt 2: Examples |
 
 ---
 
@@ -254,4 +164,4 @@ Change control மூன்று உதாரணங்கள், ஒவ்வ�
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

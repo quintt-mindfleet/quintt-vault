@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.1.3 — Security, Privacy and Compliance — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F4.1.3 — Security, Privacy and Compliance — Tutor Script (Malayalam)
 lesson_id: FDE-F4.1.3
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.3_Security-Privacy-and-Compliance.md
+translation_of: Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,219 +18,137 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.1.3: Security, Privacy மற்றும் Compliance (Malayalam)
+# Tutor Script — F D E-F4.1.3: Security, Privacy and Compliance (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F4, Unit 8, Lesson 3 — Security, Privacy மற்றும் Compliance கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F4, Unit 8, Lesson 3 — Security, Privacy and Compliance സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — வேலை செய்த deletion
+### തുടക്കം — വിജയകരമായി നടന്ന ഡിലീഷൻ
 
-ஒரு learner erasure உரிமையை exercise செய்கிறார். platform அதை properly செய்கிறது: `users`-ல் row delete, profile gone, enrolment anonymised, request timestamp-உடன் complete marked.
+ഒരു വിദ്യാർത്ഥി തന്റെ സ്വകാര്യ വിവരങ്ങൾ സിസ്റ്റത്തിൽ നിന്ന് മായ്ച്ചുകളയാൻ (Right to Erasure) ആവശ്യപ്പെടുന്നു. പ്ലാറ്റ്‌ഫോം വളരെ കൃത്യമായി അത് ചെയ്തു: `users` ടേബിളിലെ വരി മായ്ച്ചു, പ്രൊഫൈൽ കളഞ്ഞു, എൻറോൾമെന്റ് അജ്ഞാതമാക്കി, പൂർത്തിയായ വിവരം രേഖപ്പെടുത്തി.
 
-ஆறு வாரங்களுக்குப் பிறகு, unrelated payment issue investigate ചെയ്യാൻும் support engineer transaction reference എൻ്റെறு logs-ல் search செய்கிறார். search learner-இன் **full email address மற்றும் employer-இன் salary structure பற்றிய paraphrased கேள்வி** திரும்புகிறது — debug log line-ல் captured, tutor call fail செய்த தருணத்தில், error handler request body diagnosis-க்கு useful என நினைத்ததால்.
+ആറാഴ്ചയ്ക്ക് ശേഷം, പേയ്‌മെന്റുമായി ബന്ധപ്പെട്ട മറ്റൊരു പ്രശ്നം പരിശോധിക്കാൻ സപ്പോർട്ട് എഞ്ചിനീയർ സിസ്റ്റം ലോഗുകൾ പരതി. അപ്പോൾ അതാ കിടക്കുന്നു: ആ വിദ്യാർത്ഥിയുടെ പൂർണ്ണമായ ഇമെയിൽ വിലാസവും, അദ്ദേഹം തന്റെ കമ്പനിയുടെ ശമ്പള ഘടനയെക്കുറിച്ച് അസിസ്റ്റന്റിനോട് ചോദിച്ച ചോദ്യവും ലോഗിൽ തെളിഞ്ഞുനിൽക്കുന്നു!
 
-மேலும் மூன்று searches, மூன்று இடங்கள்:
+തുടർന്ന് നടത്തിയ പരിശോധനയിൽ മറ്റ് മൂന്ന് സ്ഥലങ്ങളിൽ കൂടി ഈ വിവരങ്ങൾ കണ്ടെത്തി:
+1. എ പി ഐ (API) ആപ്ലിക്കേഷൻ ലോഗിൽ: എറർ വന്നപ്പോൾ റിക്വസ്റ്റ് ബോഡി മുഴുവനായി ലോഗിലേക്ക് പ്രിന്റ് ചെയ്തിരുന്നു.
+2. വെക്റ്റർ ഡാറ്റാബേസിൽ: ചോദ്യത്തിന്റെ എംബെഡ്ഡിംഗ് വെക്റ്റർ അവിടെത്തന്നെയുണ്ട്.
+3. അനലിറ്റിക്സ് എക്സ്പോർട്ട് സി എസ് വി (CSV) ഫയലിൽ: 400 ദിവസത്തെ ഡാറ്റ സൂക്ഷിക്കുന്ന വേറൊരു സ്റ്റോറേജ്.
 
-| எங்கு | എന്ത് மிஞ்சியது | யாரும் ஏன் expected செய்யவில்லை |
-|---|---|---|
-| A P I application log | Email, question text | Redaction success path-க்கு apply செய்யப்பட்டது; exception path whole request serialised |
-| Vector index | Embedded question text | Embeddings derived data, deletion scope-ல் ஒருபோதும் இல்லை |
-| Analytics export | Daily CSV, 400 நாட்கள் retained | Export separate store, separate schedule யாரும் owned செய்யவில்லை |
-| Test fixture | Real ticket-லிருந்து sanitised-looking உதாரணம் | Sanitisation names removed, identifying detail இல்லை |
+ഡിലീഷൻ നടന്നു, പക്ഷെ ആ വ്യക്തിയുടെ വിവരങ്ങൾ മാഞ്ഞുപോയില്ല! കാരണം **ഒരു വ്യക്തിയുടെ രേഖ ഒരിക്കലും ഒരൊറ്റ സ്ഥലത്ത് മാത്രമായി ഇരിക്കുന്നില്ല.**
 
-deletion வேலை செய்தது. person மறையவில்லை, **record ஒரே இடத்தில் இருக்கவில்லை** — developer நினைத்த இடங்களிலும், platform put செய்த இடங்களிலும் இருந்தது.
+[BRANCH: "ഡി പി ഡി പി (DPDP) ആക്ട് യഥാർത്ഥത്തിൽ എന്താണ് ആവശ്യപ്പെടുന്നത്?"]
+→ Alternative 1: Analogy
 
-ആ ഞാൻகு stores ஒவ்வொன்றும் real problem solve செய்த engineer സൃഷ്ടിക്കാൻியவை: debug log failure reproduce கடினம் എൻ്റെபதால், embedding tutor retrieval தேவைப்பட்டதால், export dashboard history தேவைப்பட்டதால், fixture bug reproduction தேவைப்பட்டதால். **அவை ഏത്வும் செய்யப்பட்ட தருணத்தில் mistake അല്ല.** personal data எங்கு போகிறது എൻ്റെற model இல்லாமல் ஒவ்வொன்றும் செய்யப்பட்டது, model ഈ chapter வழங்குகிறது.
+### ഡാറ്റ മായ്ക്കാൻ മറന്നുപോകുന്ന പാളികൾ
 
-[BRANCH: "D P D P Act இங்கே உண்மையில் എന്ത് தேவைப்படுகிறது? Act பற்றி ചോദ്യംப்பட்டேன் — engineering form എന്ത്?"]
-→ விருப்பம் 1: analogy
+ഇന്ത്യയിലെ D P D P ആക്ട് സെക്ഷൻ 8(4), 8(5) അനുസരിച്ച് ഡാറ്റാ ഫിഡ്യൂഷ്യറി ഉചിതമായ സാങ്കേതിക സുരക്ഷാ നടപടികൾ സ്വീകരിക്കണം. എഞ്ചിനീയറിംഗ് തലത്തിൽ ഇതിന്റെ അർത്ഥം ഇതാണ്:
 
-### Redaction நீங்கள் மறந்த layer-ல் fail ஆகிறது
+> **വ്യക്തിഗത വിവരങ്ങൾ ശേഖരിക്കുന്ന സമയത്ത് തന്നെ ഏറ്റവും ചുരുങ്ങിയ അളവിലേക്ക് പരിമിതപ്പെടുത്തുക (Data minimisation). അത്യാവശ്യമായ ഒരു ഡാറ്റാബേസിൽ അല്ലാതെ മറ്റെല്ലാ സ്ഥലങ്ങളിലും ഇത് മാസ്ക് (Mask) ചെയ്ത് സൂക്ഷിക്കുക.**
 
-D P D P Act §8(4) மற்றும் §8(5), Data Fiduciary appropriate technical organisational measures, reasonable security safeguards implement ചെയ്യാൻ தேவைப்படுகின்றன. ആ சொற்கள் statute; engineering form narrower, more useful:
+എ ഐ സിസ്റ്റങ്ങളിൽ സ്വകാര്യ വിവരങ്ങൾ പല വഴികളിലൂടെ പുറത്തുപോകാം:
+- പ്രോംപ്റ്റുകളിലൂടെയും കോൺടെക്സ്റ്റിലൂടെയും എ ഐ മോഡൽ പ്രൊവൈഡർക്ക് പോകുമ്പോൾ.
+- എറർ ലോഗുകളിൽ റിക്വസ്റ്റ് ബോഡി പ്രിന്റ് ചെയ്യുമ്പോൾ.
+- ടെസ്റ്റിംഗിനായി റിയൽ ഡാറ്റ എടുത്ത് ഉപയോഗിക്കുമ്പോൾ.
 
-> **Personal data collection point-ல் minimised, தேவைப்படும் ஒன்றைத் தவிர ஒவ்வொரு persistence point-லும் masked செய்யப்பட வேண்டும்.**
+സുരക്ഷിതമായി ഡാറ്റ മായ്ക്കാൻ ആപ്ലിക്കേഷന്റെ ഓരോ സിങ്കിലും (Sink) സ്‌ക്രബ്ബിംഗ് പൈപ്പ്‌ലൈൻ വെക്കണം. ലോഗിലേക്ക് വ്യക്തിഗത വിവരങ്ങൾ പോകുന്നില്ല എന്ന് ഉറപ്പുവരുത്താൻ കാനറി ടെസ്റ്റുകൾ (Canary tests) സി ഐ പൈപ്പ്‌ലൈനിൽ നിർബന്ധമാക്കണം.
 
-இரண்டு clauses, இரண்டும் testable. Minimisation schema decision. Masking pipeline decision. policy-ஆல் ഏത്வும் satisfied ஆகாது.
+### ഏഴ് സ്ഥലങ്ങളിൽ ജീവിക്കുന്ന ഒരു രേഖ
 
-A I system CRUD application-നെ விட personal data-നെ அதிக இடங்களில் கையாளுகிறது, escape routes அதற்கேற்ப less obvious:
+D P D P ആക്ട് സെക്ഷൻ 8(7), സെക്ഷൻ 12 എന്നിവ പ്രകാരം ഉദ്ദേശ്യം കഴിഞ്ഞാലോ സമ്മതം പിൻവലിച്ചാലോ ഡാറ്റ പൂർണ്ണമായി മായ്ക്കണം. എന്നാൽ ഒരു രേഖ പ്രധാനമായും ഏഴ് സ്ഥലങ്ങളിൽ ഉണ്ടാകാം:
+1. പ്രൈമറി ഡാറ്റാബേസ്.
+2. ആപ്ലിക്കേഷൻ ആക്സസ് ലോഗുകൾ.
+3. ട്രേസുകളും ടെലിമെട്രിയും.
+4. ബാക്കപ്പുകൾ (Backup).
+5. കാഷെകളും ഡെറൈവ്ഡ് സ്റ്റോറുകളും.
+6. വെക്റ്റർ ഇൻഡക്സും എംബെഡ്ഡിംഗുകളും.
+7. ഡാറ്റാ വെയർഹൗസ് അനലിറ്റിക്സ് എക്സ്പോർട്ടുകൾ.
 
-| Route | எப்படி நடக்கிறது | ஏன் missed ஆகிறது |
-|---|---|---|
-| **Prompt and context** | Retrieved documents personal data கொண்டுள்ளன, model provider-க்கு அனுப்பப்படுகின்றன | Provider system-இன் பகுதி என rather than recipient என கருதப்படுகிறது |
-| **Model output** | Answer context-லிருந்து personal data paraphrases செய்கிறது | Output user-இன் சொந்த data, disclosure അല്ല என assumed செய்யப்படுகிறது |
-| **Application logs** | Exception handlers request bodies serialise ചെയ്യുന്നു | Success paths redaction பெறுகின்றன; failure paths இல்லை |
-| **Traces and spans** | Observability tooling request response payloads default ആയി records செய்கிறது | Tool setup-ல் ஒருமுறை configured, setup செய்தவரால் |
-| **Test fixtures eval items** | Real cases examples பயன்படுத்தப்படுகின்றன | "Already anonymised" എൻ്റെபது belief, check അല്ല |
+ഇതിൽ ബാക്കപ്പുകൾ റീസ്റ്റോർ ചെയ്യുമ്പോൾ മായ്ച്ചുകളഞ്ഞ വിവരങ്ങൾ വീണ്ടും സിസ്റ്റത്തിൽ പുനർജനിക്കാൻ സാധ്യതയുണ്ട്! അതിനാൽ ബാക്കപ്പ് റീസ്റ്റോർ ചെയ്യുമ്പോൾ മായ്ച്ച വിവരങ്ങൾ വീണ്ടും ഡിലീറ്റ് ചെയ്യുന്ന പ്രക്രിയ (Post-restore erasure) നിർബന്ധമാണ്.
 
-முதல் row ഈ domain-க்கு specific, architecture மாற்றும் ஒன்று. F3.2.2 model egress boundary என ഘട്ടംநாட்டியது; privacy consequence **provider Data Processor, personal data அனுப்புவது legal terms attached disclosure.**
+> **നിങ്ങൾ രേഖപ്പെടുത്തിയിട്ടില്ലാത്ത ഒന്നിനെയും നിങ്ങൾക്ക് മായ്ച്ചുകളയാൻ കഴിയില്ല. നിങ്ങൾ ലിസ്റ്റ് ചെയ്യാത്ത ആരെയും ഒരു ഡാറ്റാ ചോർച്ച ഉണ്ടായാൽ അറിയിക്കാനും കഴിയില്ല.**
 
-hook-இன் failure பொது pattern: developer நினைத்த இடத்தில் redaction apply, data written இடத்தில் അല്ല. reliable placement **ஒவ்வொரு sink boundary-ல்**, call site-ல் അല്ല. control sink-ல் scrubbing stage, plus known-personal string sink-നെ அடைய முடியாது എൻ്റെற test. **Test എൻ്റെபது artefact** — "redaction எல்லா இடங்களிலும் apply செய்யப்பட்டதா?" review-ல் பதிலளிக்க முடியாது, "canary string log-നെ அடைகிறதா?" എൻ്റെபது இரண்டு வரி assertion.
+### സമ്മതം (Consent) ഒരു ബൂളിയൻ വാല്യൂ അല്ല
 
-மூன்று honest statements, privacy பற்றி completeness கூறும் chapter lying ஆகும்:
+D P D P ആക്ട് സെക്ഷൻ 6 അനുസരിച്ച് സമ്മതം വ്യക്തവും, സ്വതന്ത്രവും, നിർദ്ദിഷ്ട ഉദ്ദേശ്യത്തിനുള്ളതും, എളുപ്പത്തിൽ പിൻവലിക്കാൻ കഴിയുന്നതുമായിരിക്കണം. ഡാറ്റാബേസിൽ `consent = true` എന്ന ഒരൊറ്റ കോളം വെച്ചാൽ ഇത് നടക്കില്ല!
 
-- **Pattern-based detectors pattern இல்லாததை miss ചെയ്യുന്നു.** Regex Aadhaar-format string, card number கண்டறிகிறது; "Chennai plant operations manager, wife unwell" கண்டறியாது.
-- **Pseudonymisation anonymisation അല്ല.** Identifier token ആയി replace செய்வது, retained field join மூலம் re-linkage allow செய்கிறது.
-- **Minimisation masking-നെ விட beat செய்கிறது.** Protect ചെയ്യാൻ மலிவான data, நீங்கள் ஒருபோதும் collected ചെയ്യാൻாத field.
+കാരണം ഒരു ട്രൂ/ഫോൾസ് വാല്യൂവിന് ഇത്രയും കാര്യങ്ങൾ പറയാൻ കഴിയില്ല:
+- ഏത് ഉദ്ദേശ്യത്തിനാണ് സമ്മതം നൽകിയത്?
+- ഏത് തീയതിയിലെ നോട്ടീസ് കണ്ടാണ് സമ്മതിച്ചത്?
+- എങ്ങനെയാണ് സമ്മതം പിൻവലിച്ചത്?
 
-மூன்றாவது sentence designs மாற்றும் ஒன்று. Stored question-and-answer history UX benefit உள்ள liability; benefit liability விட worth എൻ്റെபது business decision, "நமக்கு தேவைப்படலாம்" என defaulting செய்வதை விட explicit ஆக செய்யப்பட வேண்டும்.
+അതുകൊണ്ട് സമ്മതത്തെ ഒരു അപൻഡ്-ഒൺലി ഇവന്റ് ലോഗ് (Append-only event log) ആയി സൂക്ഷിക്കുക. സമ്മതം പിൻവലിച്ചാൽ ഏത് പ്രത്യേക ആവശ്യത്തിനുള്ള സമ്മതമാണ് പിൻവലിച്ചത് എന്ന് കൃത്യമായി മനസ്സിലാക്കാൻ ഇത് സഹായിക്കും.
 
-### Retention: record வாழும் ஏழு இடங்கள்
+[BRANCH: "സമ്മതം വെറുമൊരു ബൂളിയൻ ആയി സൂക്ഷിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ പ്രശ്നം കാണിക്കാമോ?"]
+→ Alternative 2: Examples
 
-D P D P Act §8(7) purpose served அல்லது consent withdrawn ஆன பிறகு erasure தேவைப்படுகிறது, §12 Data Principal erasure உரிமை. Engineering consequence **erasure operation അല്ല, inventory.** நீங்கள் enumerate ചെയ്യാൻாததை delete முடியாது, enumeration data map — diagram അല്ല, owner per entry உள்ள register.
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-Modern system record primary table-നെ விட அதிக இடங்களில் store செய்கிறது:
+> **നിങ്ങൾ ലിസ്റ്റ് ചെയ്യാത്ത ഒരു ഡാറ്റയും നിങ്ങൾക്ക് മായ്ക്കാൻ കഴിയില്ല; നിങ്ങൾ കൃത്യമായി ട്രാക്ക് ചെയ്യാത്ത ഒരു യൂസറെയും ഡാറ്റാ ലംഘനമുണ്ടായാൽ അറിയിക്കാനും കഴിയില്ല.**
 
-| # | இடம் | சாதாரண retention | deletion ஏன் miss செய்கிறது |
+ഒരു ബാക്കപ്പും ലോഗും പോലും ഒഴിവാക്കാതെ നിങ്ങളുടെ സിസ്റ്റത്തിലെ വ്യക്തിഗത വിവരങ്ങളുടെ സമഗ്രമായ ഡാറ്റാ മാപ്പ് തയ്യാറാക്കുക.
+
+### ഉപസംഹാരം — പാഠം 4.2.1-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
+
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
+
+1. D P D P ആക്ട് സെക്ഷൻ 8(4), 8(5) എന്നിവ നിർദ്ദേശിക്കുന്ന രണ്ട് എഞ്ചിനീയറിംഗ് നിയമങ്ങൾ എന്തൊക്കെയാണ്?
+2. എന്തുകൊണ്ടാണ് ബാക്കപ്പ് റീസ്റ്റോർ ചെയ്യുമ്പോൾ നേരത്തെ മായ്ച്ചുകളഞ്ഞ വിവരങ്ങൾ തിരികെ വരുന്നത്? അതിനുള്ള പരിഹാരമെന്ത്?
+3. സമ്മതം സൂക്ഷിക്കാൻ ഒരു ബൂളിയൻ കോളം പര്യാപ്തമല്ലാത്തത് എന്തുകൊണ്ട്?
+
+പാഠം 4.2.1 ലോഗുകൾ, മെട്രിക്സ്, ട്രേസുകൾ എന്നിവ പരിശോധിക്കുന്നു — സിസ്റ്റം സുരക്ഷിതമായി നിരീക്ഷിക്കാൻ ഒബ്‌സർവബിലിറ്റി പൈപ്പ്‌ലൈൻ എങ്ങനെ നിർമ്മിക്കാമെന്ന് നാം പഠിക്കും.
+
+---
+
+## ALTERNATIVE 1: ANALOGY
+
+> **ട്രിഗർ:** "ഡി പി ഡി പി (DPDP) ആക്ട് യഥാർത്ഥത്തിൽ എന്താണ് ആവശ്യപ്പെടുന്നത്?"  
+> **ലക്ഷ്യം:** ഒരു വാടകവീട് സാദൃശ്യത്തിലൂടെ പ്രൈവസി നിയമങ്ങൾ വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
+
+ഒരു വീട്ടുടമസ്ഥനും വാടകക്കാരനും തമ്മിലുള്ള ബന്ധം ആലോചിക്കുക.
+
+നിയമപ്രകാരം വാടകക്കാരന്റെ സ്വകാര്യത വീട്ടുടമസ്ഥൻ മാനിക്കണം, വീട് ഒഴിയുമ്പോൾ അവരുടെ സാധനങ്ങളെല്ലാം നൽകണം, ആ വീടിന്റെ താക്കോൽ വേറെ ആർക്കൊക്കെ കൊടുത്തിട്ടുണ്ട് എന്ന് പറയണം.
+
+വാടകക്കാരൻ വീടൊഴിഞ്ഞു പോയി എന്ന് വിചാരിക്കുക. വീട്ടുടമസ്ഥൻ സ്വീകരണമുറിയിലെ പോസ്റ്ററുകൾ മാറ്റി പുതിയ പെയിന്റ് അടിച്ചു. പക്ഷെ അടുക്കളയിലെ ഡ്രോയറിലും, ടെറസിലെ സ്റ്റോർ റൂമിലും, പഴയ പെട്ടിയിലും വാടകക്കാരന്റെ രേഖകളും ഫോട്ടോകളും അവിടെത്തന്നെയുണ്ട്! വാടകക്കാരൻ വീടൊഴിഞ്ഞു, പക്ഷെ അവരുടെ സാധനങ്ങൾ അവിടെത്തന്നെയുണ്ട്.
+
+ഇതാണ് ഡാറ്റാബേസിൽ നിന്ന് യൂസറെ ഡിലീറ്റ് ചെയ്താലും ലോഗിലും ബാക്കപ്പിലും വിവരങ്ങൾ അവശേഷിക്കുന്ന അവസ്ഥ.
+
+സമ്മതത്തിന്റെ കാര്യവും ഇതുപോലെയാണ്. വാടകക്കരാറിൽ "വാടകക്കാരൻ എല്ലാം സമ്മതിക്കുന്നു" എന്ന് വെറുതെ എഴുതിയാൽ പോരാ. വീട് താമസിക്കാൻ മാത്രമേ ഉപയോഗിക്കാവൂ എന്നാണോ, വാടക എത്രയാണെന്നാണോ സമ്മതിച്ചത് എന്ന് വ്യക്തമാക്കണം. ഓരോ ആവശ്യത്തിനും വെവ്വേറെ സമ്മത രേഖകൾ വേണം.
+
+---
+
+## ALTERNATIVE 2: EXAMPLES
+
+> **ട്രിഗർ:** "സമ്മതം വെറുമൊരു ബൂളിയൻ ആയി സൂക്ഷിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ പ്രശ്നം കാണിക്കാമോ?"  
+> **ലക്ഷ്യം:** പ്രൈവസി ലംഘനങ്ങളിലെ മൂന്ന് പ്രൊഡക്ഷൻ പരാജയങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
+
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
+
+1. **പിൻവലിക്കാൻ കഴിയാതെ പോയ മാർക്കറ്റിംഗ് സമ്മതം:** ഒരു ലേണിംഗ് പ്ലാറ്റ്‌ഫോം യൂസർ ടേബിളിൽ `consent = true` എന്ന് മാത്രം വെച്ചു. ഒരു വിദ്യാർത്ഥി മാർക്കറ്റിംഗ് മെയിലുകൾ ഒഴിവാക്കാൻ ആവശ്യപ്പെട്ടപ്പോൾ അഡ്മിൻ അത് `false` ആക്കി. എന്നാൽ കുറച്ചുനാൾ കഴിഞ്ഞ് ആ വിദ്യാർത്ഥി തനിക്കെതിരെ ഏതൊക്കെ ആവശ്യങ്ങൾക്ക് കമ്പനി ഡാറ്റ ഉപയോഗിച്ചു എന്ന് ചോദിച്ചപ്പോൾ ഒരു ഉത്തരവും നൽകാൻ കമ്പനിക്ക് കഴിഞ്ഞില്ല. പരിഹാരം: ഉദ്ദേശ്യങ്ങൾ വേർതിരിച്ചുള്ള ഇവന്റ് ലോഗ് സൂക്ഷിച്ചു.
+2. **വെക്റ്റർ ഡാറ്റാബേസിൽ അവശേഷിച്ച ചോദ്യങ്ങൾ:** വിദ്യാർത്ഥിയുടെ അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്തെങ്കിലും അദ്ദേഹം ചോദിച്ച ചോദ്യങ്ങളുടെ എംബെഡ്ഡിംഗ് വെക്റ്ററുകൾ അവിടെത്തന്നെയുണ്ടായിരുന്നു. വെക്റ്ററുകൾ മെഷീൻ ഡാറ്റയാണെന്നും പേഴ്സണൽ ഡാറ്റയല്ലെന്നുമുള്ള തെറ്റായ ധാരണയായിരുന്നു കാരണം. പരിഹാരം: എംബെഡ്ഡിംഗുകളും പേഴ്സണൽ ഡാറ്റയായി കണ്ട് പൂർണ്ണമായി മായ്ച്ചുകളഞ്ഞു.
+3. **ബാക്കപ്പിലൂടെ തിരിച്ചെത്തിയ പഴയ വിവരങ്ങൾ:** അക്കൗണ്ട് ഡിലീറ്റ് ചെയ്ത യൂസറുടെ വിവരങ്ങൾ രണ്ടാഴ്ചയ്ക്ക് ശേഷം നടന്ന ഡിസാസ്റ്റർ റിക്കവറി റീസ്റ്റോറിലൂടെ തിരികെ ഡാറ്റാബേസിൽ വന്നു! പരിഹാരം: റീസ്റ്റോർ കഴിഞ്ഞ ഉടൻ തന്നെ നേരത്തെ മായ്ച്ച യൂസർമാരെ വീണ്ടും നീക്കം ചെയ്യുന്ന പോസ്റ്റ്-റീസ്റ്റോർ ക്ലീനപ്പ് ജോബ് നിർബന്ധമാക്കി.
+
+പാഠം: കടമകൾ പാലിച്ചു എന്ന് തെളിയിക്കാൻ കൃത്യമായ സാങ്കേതിക ആർട്ടിഫാക്റ്റുകൾ തന്നെ സിസ്റ്റത്തിൽ നിർമ്മിക്കണം.
+
+---
+
+## BRANCHING POINTS SUMMARY
+
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | Primary database row | Purpose முடியும் வரை | எல்லோரும் delete செய்வது |
-| 2 | Application access logs | 30–400 நாட்கள் | Framework-ஆல் written, feature-ஆல் അല്ല |
-| 3 | Traces telemetry | 7–90 நாட்கள் | Setup-ல் ஒருமுறை configured |
-| 4 | Backups | 30–365 நாட்கள் | Backup restore deleted data re-creates செய்கிறது |
-| 5 | Caches derived stores | Minutes indefinite | Ephemeral, assumption |
-| 6 | Vector index embeddings | Rebuild வரை | Derived, "personal data അല്ല", forgotten |
-| 7 | Analytics warehouse exports | 1–7 ஆண்டுகள் | Different team, different schedule |
-
-**Backups:** backup point-in-time copy, restore lawfully erased data resurrect செய்கிறது. resolution erasure restore-നെ மீண்டும் apply — F3.2.3 restore drill தேவைப்படும் documented, tested step. **Embeddings:** vector personal data இல்லை എൻ്റെபது instinct, readable இல்லை എൻ്റെபதால். instinct twice wrong — embedding invert அல்லது known text எதிராக matched, *chunk* அருகில் இருக்கிறது. Derived exempt അല്ല.
-
-> **Erasure data map-இன் பண்பு. record வாழும் ஒவ்வொரு இடத்தையும் enumerate ചെയ്യാൻ முடியாவிட்டால், erasure முடியாது — நீங்கள் நினைத்த இடத்தை மட்டும் erase முடியும்.**
-
-### Act impose ചെയ്യാൻும் இரண்டு schema requirements
-
-Two sections prose obligations ஆக படிக்கின்றன, columns ആയി நேரடியாக translate:
-
-**§11 — information உரிமை.** Data Principal processing செய்யப்படும் personal data summary, processing activities, *data shared ஆன all other Data Fiduciaries Data Processors identities.* Engineering form **data subject-നെ விட per queryable processor register**: which processors this person data பெற்றன, which instrument, which purpose.
-
-**§8(6) — breach notification.** Data Fiduciary Board மற்றும் affected Data Principals personal data breach பற்றி notify ചെയ്യാൻ வேண்டும். notification window-ലേക്ക്ள் பதிலளிக்க தேவைப்படுகிறது, **which data subjects affected, what categories data** — telemetry-லிருந்து.
-
-> **D P D P Act-இன் இரண்டு obligations, engineering terms-ல், index requirements: processors data subject-നെ விட look up, data subjects incident-നെ விட look up.**
-
-### Engineering task അല്ലாத launch gate
-
-D P D P Act cross-border regime F3.1.1-இன் subject — open list notified negative list, destinations configuration. Engineering addition **instrument traffic-க்கு முன் முன்வருகிறது.**
-
-Processor relationship personal data flows முன் executed data processing instrument தேவைப்படுகிறது, gate peculiar property സൃഷ്ടിക്കാൻுகிறது: launch blocker engineering clear முடியாது. platform-இன் own record: launch inference provider-க்கு compliant processing agreement executed முன் gated, gateway enforced — route synthetic data tested முடியும், real data instrument confirmed வரை blocked.
-
-| Element | Engineering form |
-|---|---|
-| Instrument உள்ளது | Release checklist gate, counsel-ஆல் owned, engineering അല്ല |
-| Data அதற்கு முன் flow ஆகாது | Gateway-level block, documentation note അല്ല |
-| Testing தொடர்கிறது | Same route synthetic data, legal பின் serialised readiness അല്ല |
-| Processing region | Declared, per data class asserted value |
-
-மூன்றாவது row programme moving வைக்கும் ஒன்று: "legal signs வரை test முடியாது" എൻ്റെபதற்கான மாற்று "synthetic data test, real data gateway-ல் block", இரண்டும் faster, safer.
-
-[BRANCH: "consent boolean ആയി stored ஆனதால் பிரச்சனை ஏற்பட்ட യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
-
-### Consent as Code
-
-D P D P Act §6 consent தேவைப்படுகிறது — free, specific, informed, unconditional, unambiguous, clear affirmative action, purpose தேவையான data-க்கு limited, withdrawable same ease ஆக. Boolean column எதையும் satisfied ചെയ്യാൻாது:
-
-| Requirement | Boolean record ചെയ്യാൻ முடியாதது |
-|---|---|
-| **Specific** | ഏത് purpose consent covers — one flag purpose-നെ bind முடியாது |
-| **Informed** | person உண்மையில் பார்த்த notice ഏത് version |
-| **Affirmative** | grant-നെ constituted എന്ത് action, pre-ticked ஆனதா |
-| **Equal ease உடன் withdrawable** | withdrawal எப்போது எப்படி நடந்தது |
-| **Necessary data-க்கு limited** | ஒன்றும் இல்லை — nothing എൻ്റെபது finding |
-
-Engineering form **append-only consent event log**, current state events-லிருந்து derived, அவற்றுக்கு அருகில் stored അല്ല: subject purpose, notice version, timestamp mechanism, action (grant withdraw, both first-class events), evidence affirmative act.
-
-இரண்டு consequences. **Notice version first-class field.** notice materially changes, previously given consent different disclosure. **Purpose binding withdrawal computable ஆக்கும் ஒன்று.** "Consent withdraw" unactionable; "purpose X-க்கு consent withdraw" query. ஒவ்வொரு derived store rule: X-க்கு consent withdrawn records delete, tombstone அல்லது rebuild.
-
-> **Consent user-இல் இருக்கும் state അല്ല. Specific processing authorise ചെയ്യാൻும் events series, purpose இது names அளவிற்கு useful.**
-
-§4 consent அல்லது §7-இன் specified legitimate use மீது processing அனுமதிக்கிறது. distinction withdrawal processing stop செய்கிறதா தீர்மானிக்கிறது: consent, processing நிறுத்த வேண்டும்; legitimate use, withdrawal apply ஆகாது, basis record செய்யப்பட வேண்டும். failure mode, consent inconvenient ஆகும் போது consent-based processing-க்கு legitimate use escape hatch பயன்படுத்துவது — legal judgement counsel உடையது, cheaper schema தேர்ந்தெடுக்கும் engineer അല്ല.
-
-### Compliance surface, ஒரு அட்டவணை
-
-| Obligation | Section | Engineering artefact |
-|---|---|---|
-| Lawful basis recorded | §4 | §7 ground, processing activity basis field |
-| Notice given, versioned | §5, §6 | Notice version consent event உடன் stored |
-| Consent events, purpose-bound | §6 | Mechanism evidence append-only log |
-| Purpose-end withdrawal erasure | §6, §8(7), §12 | ஏழு-இடம் deletion, post-restore step, derived-store rule |
-| Security safeguards | §8(4), §8(5) | Sinks redaction canary test; access control; encryption |
-| Breach notification | §8(6) | Subject-by-incident index; timing measured |
-| Children's data | §9 | Age assurance, no behavioural tracking targeted advertising |
-| Processor disclosure | §11 | Processor register per subject queryable |
-| Correction | §12 | Audit mutable; correction itself recorded |
-| Grievance | §13 | Clock route, email address അല്ല |
-| Cross-border destinations | §16 | Configuration routing, per data class asserted |
-
-இரண்டு rows cautions. **Children's data (§9)** child age eighteen, children-க்கு directed tracking, behavioural monitoring, targeted advertising prohibits — learning product edge case അല്ല, engineering கேள்வி age assurance real, analytics pipeline "tracked ஆகக்പോലുംாது" category உள்ளதா. **SDF designation (§10)** government-ஆல் imposed, chosen അല്ല, DPIA, India-based DPO, independent annual audit. Design consequence anticipatory: DPIA மலிவானது, data map, processor register, retention schedule artefacts ஆக ஏற்கனவே exist.
-
-### முக்கியமான ஒன்று
-
-> **Enumerate ചെയ്യാൻாததை delete முடியாது, கண்டறிய முடியாதவர்-ஐ notify முடியாது.**
-
-hook deletion competent, person remain, record row അല്ല — row plus system good reasons செய்த ஒவ்வொரு copy. professional habit jurisdiction மாற்றம் survive: **duty என கூறப்படும் obligation, discharge செய்தது എൻ്റെபதை prove ചെയ്യാൻும் artefact എന്ത് എൻ്റെறு கேளுங்கள், artefact கட்டவும்.** retention policy deleting job இல்லை, redaction function canary test இல்லை, contract folder processor list — ஒவ்வொன்றும் test இல்லாத கூற்று. privacy work, untested claim உரக்க படிக்கப்படும் ஒன்று.
-
-### Closing — F4.2.1 க்கு முன் എന്ത് சிந்திக்க வேண்டும்
-
-மூன்று ചോദ്യംகள்:
-
-1. D P D P Act §8(4) §8(5) இரண்டு engineering rules ஆகின்றன. அவை എന്ത്, schema decision pipeline decision எது?
-2. Backup restore lawfully erased data resurrect ஏன், restore drill safe എന്ത് step?
-3. Boolean column §6 consent hold முடியாது ஏன், withdrawal computable എന്ത് ஆக்குகிறது?
-
-F4.2.1 — Logs, Metrics and Traces — க்கு முன்: ഈ chapter constrain செய்த observability — record എന്ത്, must എന്ത് — evaluation, release gates, incidents சார்ந்த evidence ஆகிறது.
+| 1 | "ഡി പി ഡി പി (DPDP) ആക്ട് യഥാർത്ഥത്തിൽ എന്താണ് ആവശ്യപ്പെടുന്നത്?" | After തുടക്കം — before ഡാറ്റ മായ്ക്കാൻ മറന്നുപോകുന്ന പാളികൾ | Alt 1: Analogy |
+| 2 | "സമ്മതം വെറുമൊരു ബൂളിയൻ ആയി സൂക്ഷിച്ചതുകൊണ്ട് ഉണ്ടായ ഒരു യഥാർത്ഥ പ്രശ്നം കാണിക്കാമോ?" | After സമ്മതം ഒരു ബൂളിയൻ വാല്യൂ അല്ല — before ഓർക്കേണ്ട പ്രധാന തത്വം | Alt 2: Examples |
 
 ---
 
-## விருப்பம் 1: analogy
+## VERSION HISTORY
 
-> **trigger:** "D P D P Act இங்கே உண்மையில் എന്ത് தேவைப்படுகிறது? Act பற்றி ചോദ്യംப்பட்டேன் — engineering form എന്ത്?"
-> **purpose:** landlord-tenant analogy பயன்படுத்தி D P D P Act engineering consequences விளக்கவும்.
-> **duration:** ~2 min
-
-இதை இப்படி சிந்தியுங்கள். Privacy obligation landlord duty tenant போல. Law landlord tenant personal information safe, lease end deposit return, tenant-നെ விட key வைத்திருப்பவர் யார் എൻ്റെறு கூற வேண்டும்.
-
-ஆனால் — law duties terms-ல் எழுதப்பட்டுள்ளது, landlord உண்மையில் എന്ത് செய்கிறார் എൻ്റെபதில் അല്ല. Engineering form உண்மையில் എന്ത് நடக்கிறது. "Personal information safe" ஆகிறது: tenant phone number public noticeboard-ல் எழுத வேண்டாம், mail table-ல் யாரும் read ചെയ്യാൻும் இடத்தில் வைக்க வேண்டாம். "Lease end deposit return" ஆகிறது: tenant வெளியேறும் போது flat empty செய்யவும் — posters மட்டும் எடுக்க வேண்டாம், drawer, cupboard, basement storage unit, attic backup box-ல் உள்ள சாமான்களை நிஜமாக அகற்றவும்.
-
-Deletion story அதே. Learner platform-നെ data erase கேட்டார் — lease முடிக்க. Platform database row delete, posters எடுத்தது போல. data log-லும் (landlord எழுதிய note), embedding store-லும் (maintenance team key copy), analytics export-லும் (accounts office spreadsheet), test fixture-லும் (problem demonstrate model flat). Person மறையவில்லை, record ஒரே இடத்தில் இருக்கவில்லை.
-
-Landlord analogy consent part விளக்குகிறது. Boolean consent flag lease-ல் single checkbox "tenant agrees" போல. D P D P Act §6 specific consent தேவை — tenant *எதற்கு* agree செய்கிறார்? informed — lease terms *ഏത് version*? affirmative — tenant உண்மையில் sign செய்தாரா, pre-ticked ஆனதா? equal ease உடன் withdrawable — tenant entered அதே door மூலம் வெளியேற முடியுமா? Checkbox எதையும் record ചെയ്യാൻ முடியாது. Engineering form event log: tenant ஒவ்வொரு முறை consent give withdraw, ഏത് purpose, notice ഏത് version, ഏത് action. Consent tenant-இல் இருக்கும் state അല്ല — specific things authorise ചെയ്യാൻும் events series.
-
-எனவே கேள்வி "நாம் compliant ஆக இருக்கிறோமா?" document இருப்பது എൻ്റെற அர்த்தத்தில் അല്ല. கேள்வி "duty discharge செய்தது എൻ്റെபதை prove ചെയ്യാൻும் artefact എന്ത്?" — artefact கட்டவும்.
-
----
-
-## விருப்பம் 2: examples
-
-> **trigger:** "consent boolean ആയി stored ஆனதால் பிரச்சனை ஏற்பட்ட യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"
-> **purpose:** production-ல் privacy consent failures concrete உதாரணங்கள்.
-> **duration:** ~2 min
-
-Privacy consent failures மூன்று உதாரணங்கள், ஒவ்வொன்றும் എന്ത് கற்பிக்கிறது.
-
-**உதாரணம் 1: boolean withdraw முடியவில்லை.** Learning platform user record-ல் single `consent = true` boolean column stored. Learner marketing emails-க்கு consent withdraw கேட்டார். Support engineer boolean false ஆக flip — learner emails நிறுத்தினார். system-க்கு consent *covered*, learner பார்த்த notice version, withdrawal எப்போது நடந்தது എൻ്റെற record இல்லை. மாதங்கள் கழித்து, learner §11 கீழ் வைத்திருந்த data എന്ത് கேட்டார். Platform user row உற்பத்தி ചെയ്യാൻ முடிந்தது, but consent covers purposes, processors data பெற்றன, withdrawal analytics export-നെ அடைந்ததா എൻ്റെறு கூற முடியவில்லை. Boolean decision இருந்தது என record செய்தது, decision எதற்காக എൻ്റെபது അല്ല. lesson: consent event log purpose binding, state അല്ല.
-
-**உதாரணம் 2: deletion vector index missed.** Knowledge-base assistant user queries embeddings vector index-ல் stored, retrieval. User erasure உரிமை exercise செய்தார். Platform user row, profile, enrolment delete. ஆறு வாரங்களுக்குப் பிறகு, support engineer user query found — embedded, raw text readable இல்லை, context-ஆல் identifiable — vector index-ல் இருந்தது. "Derived data personal data അല്ല" deletion scope வெளியே விட அனுமதித்த belief. lesson: derived exempt അല്ല; embedding reconstructable, built chunk அருகில் இருக்கிறது.
-
-**உதாரணம் 3: erased data மீண்டும் வந்த backup.** SaaS platform nightly backups run. User account delete, row erased. மூன்று வாரங்களுக்குப் பிறகு, database failure restore-നെ கட்டாயப்படுத்தியது — user row reappeared, backup snapshot erasure முன் taken. Platform post-restore erasure step இல்லை, disaster recovery exercise privacy incident, data மீண்டும் வந்த person-ஆல் கண்டறியப்பட்டது. lesson: backup point-in-time copy, restore lawfully erased data resurrect செய்கிறது; erasure restore-നെ மீண்டும் apply, documented tested step.
-
-மூன்றிலும் pattern: தோல்வி document இல்லை, bad actor അല്ല. decision scope record ചെയ്യാൻாத system, primary store delete derived അല്ല, backup restore erasure மீண்டும் apply ചെയ്യാൻாமல் — obligation intention rather than artefact ஆக reduced செய்யப்பட்டது, need ചെയ്യാൻும் தருணத்தில் ஒவ்வொன்றும் கண்டறியப்பட்டது.
-
----
-
-## branching points இன் சுருக்கம்
-
-| # | trigger text | main script-இல் இடம் | விருப்பம் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| 1 | "D P D P Act இங்கே உண்மையில் എന്ത് தேவைப்படுகிறது? Act பற்றி ചോദ്യംப்பட்டேன் — engineering form എന്ത്?" | Opening-ലേക്ക്ப் பிறகு — "Redaction நீங்கள் மறந்த layer-ல் fail ஆகிறது" க்கு முன் | விருப்பம் 1: analogy |
-| 2 | "consent boolean ആയി stored ஆனதால் பிரச்சனை ஏற்பட்ட യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Engineering task അല്ലாத launch gate" க்குப் பிறகு — "Consent as Code" க்கு முன் | விருப்பம் 2: examples |
-
----
-
-## பதிப்பு வரலாறு
-
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
-|---|---|---|---|
-| v1.0 | 2026-10-29 | முதல் draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

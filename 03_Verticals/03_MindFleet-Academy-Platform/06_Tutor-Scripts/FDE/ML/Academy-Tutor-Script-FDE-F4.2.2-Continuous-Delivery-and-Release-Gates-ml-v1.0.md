@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.2.2 — Continuous Delivery and Release Gates — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F4.2.2 — Continuous Delivery and Release Gates — Tutor Script (Malayalam)
 lesson_id: FDE-F4.2.2
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.2_Continuous-Delivery-and-Release-Gates.md
+translation_of: Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,238 +18,135 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.2.2: Continuous Delivery மற்றும் Release Gates (Malayalam)
+# Tutor Script — F D E-F4.2.2: Continuous Delivery and Release Gates (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F4, Unit 9, Lesson 2 — Continuous Delivery மற்றும் Release Gates கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F4, Unit 9, Lesson 2 — Continuous Delivery and Release Gates സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — தானே மூடிய ticket
+### തുടക്കം — തനിയെ പരിഹരിക്കപ്പെട്ട ടിക്കറ്റ്
 
-Support ticket learner-இன் completed lesson complete show ஆகவில்லை എൻ്റെறு report செய்கிறது. cause ஒரு மணி நேரத்தில் கண்டறியப்பட்டு, இருபது நிமிடங்களில் fixed. Change merge, main-க்கு push, ticket commit link-உடன் resolved marked.
+ഒരു വിദ്യാർത്ഥി താൻ പൂർത്തിയാക്കിയ പാഠം സിസ്റ്റത്തിൽ 'പൂർത്തിയായി' എന്ന് കാണിക്കുന്നില്ല എന്ന് പരാതിപ്പെടുന്നു. സപ്പോർട്ട് ടീം ഒരു മണിക്കൂറിനുള്ളിൽ ബഗ്ഗ് കണ്ടെത്തി ഇരുപത് മിനിറ്റിൽ പരിഹരിച്ചു. കോഡ് മെയിൻ ബ്രാഞ്ചിലേക്ക് പുഷ് ചെയ്തു, കമ്മിറ്റ് ലിങ്ക് നൽകി ടിക്കറ്റ് ക്ലോസ് ചെയ്തു.
 
-Learner இரண்டு நாட்களுக்குப் பிறகு reply, இன்னும் வேலை செய்யவில்லை എൻ്റെறு.
+രണ്ട് ദിവസങ്ങൾക്ക് ശേഷം ആ വിദ്യാർത്ഥി വീണ്ടും മെയിൽ അയച്ചു: "ഇപ്പോഴും ഇത് ശരിയായിട്ടില്ല!"
 
-Investigation மூன்று விஷயங்களை கண்டறிகிறது:
+തുടർന്ന് നടത്തിയ അന്വേഷണത്തിൽ മൂന്ന് ഞെട്ടിപ്പിക്കുന്ന കാര്യങ്ങൾ വെളിപ്പെട്ടു:
+1. **ഡിപ്ലോയ്‌മെന്റ് നടന്നിട്ടേയില്ലായിരുന്നു:** സി ഐ പൈപ്പ്‌ലൈൻ റൺ ചെയ്തു, പക്ഷെ ലിന്റ് സ്റ്റെപ്പിൽ തട്ടി പരാജയപ്പെട്ടു. നോട്ടിഫിക്കേഷൻ ചാനൽ മ്യൂട്ട് ചെയ്തിരുന്നതിനാൽ പരാജയം ആരും കണ്ടില്ല.
+2. **കമ്മിറ്റ് എന്നാൽ റിലീസ് അല്ലായിരുന്നു:** പ്രൊഡക്ഷനിൽ അപ്പോഴും റൺ ചെയ്തുകൊണ്ടിരുന്നത് 12 മണിക്കൂർ മുൻപത്തെ പഴയ ഇമേജ് ആയിരുന്നു. 'കോഡ് പുഷ് ചെയ്താൽ തനിയെ ഡിപ്ലോയ് ആകും' എന്നത് വെറുമൊരു അന്ധവിശ്വാസം മാത്രമായിരുന്നു.
+3. **റോൾബാക്ക് ചെയ്യാനുള്ള പഴയ വേർഷൻ കാണാനില്ലായിരുന്നു:** തിരികെ പോകേണ്ടിയിരുന്ന പഴയ സുരക്ഷിത പതിപ്പ് രജിസ്ട്രിയിൽ നിന്ന് നേരത്തെ ഡിലീറ്റ് ചെയ്യപ്പെട്ടിരുന്നു.
 
-**Deployment ஒருபோதும் run ஆகவில்லை.** Pipeline triggered, lint step-ல் fail, notification unrelated incident போது muted channel சென்றதால் யாரும் கவனிக்கவில்லை, running release main-നെ விட eleven commits பின்னால்.
+ഇത് അശ്രദ്ധയല്ല. മറിച്ച് ഡെലിവറി പ്രക്രിയയിലെ ഘടനാപരമായ പിഴവാണ്.
 
-**Commit release അല്ല.** Production-ல் run image, commit twelve hours முன்பு build செய்யப்பட்டது, "merged" "serving customers" இடையே உள்ள உறவு assumption தவிர வேறில்லை.
+> **ഒരു `git push` ഒരിക്കലും സിസ്റ്റം ഡിപ്ലോയ് ആയി എന്നതിന്റെ തെളിവല്ല. ഇപ്പോൾ പ്രൊഡക്ഷനിൽ പ്രവർത്തിക്കുന്ന റൺടൈം ആർട്ടിഫാക്റ്റിന്റെ ഐഡന്റിറ്റി പരിശോധിച്ചാൽ മാത്രമേ അത് തെളിവാകൂ.**
 
-**Rollback target drift ஆனது.** Last known-good release outage window-ல் இரண்டு முறை superseded, "previous one" എൻ്റെறு யாரும் named version registry-ல் இப்போது இல்லை.
+[BRANCH: "ഡിപ്ലോയ്‌മെന്റും റിലീസും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"]
+→ Alternative 1: Analogy
 
-மூன்றில் ഏത്வும் exotic അല്ല; ஒவ்வொன்றும் pipeline plus habit എൻ്റെற delivery process சாதாரண consequence. Habit — "push, deploy ஆகிறது" — 95% accurate, 5% accuracy matters എൻ്റെற தருணங்கள்: incidents, freezes, partial failures, long day முடிவு.
+### റിലീസ് എന്നത് ഒരു സംഭവമല്ല, ഒരു ഐഡന്റിറ്റിയാണ്
 
-> **`git push` deployment evidence അല്ല. Runtime artefact identity மட்டுமே evidence, நீங்கள் checked செய்தால் மட்டுமே.**
+ഓരോ റിലീസിനും നാല് ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാൻ കഴിയണം:
+1. **ഞാൻ എന്താണ് ഷിപ്പ് ചെയ്യുന്നത്?** കൃത്യമായ കമ്മിറ്റ് ഹാഷും, കണ്ടെയ്നർ ഇമേജ് ഡൈജസ്റ്റും.
+2. **ടെസ്റ്റുകൾ പാസ്സായോ?** അതേ ആർട്ടിഫാക്റ്റിൽ തന്നെയാണോ ടെസ്റ്റുകൾ നടന്നത്?
+3. **ഇപ്പോൾ പ്രൊഡക്ഷനിൽ എന്താണ് റൺ ചെയ്യുന്നത്?** ആപ്പ് തനിയെ പറയുന്ന വേർഷൻ നമ്പർ (ഹെൽത്ത് എൻഡ്‌പോയിന്റ് വഴി).
+4. **തിരിച്ചുപോകാനുള്ള വഴി എവിടെ?** പരാജയപ്പെട്ടാൽ തിരികെ പോകാൻ കൃത്യമായി പരിശോധിച്ചുറപ്പിച്ച ഒരു പഴയ വേർഷൻ.
 
-Two consequences chapter organise. **முதலில்**, release identity verify ചെയ്യാൻ முடியும் — commit digest, actually serving എൻ്റെபதற்கு எதிராக confirmed. **இரண்டாவது**, way back way forward முன் exists, verified rollback target இல்லாத release release അല്ല; progress bar உள்ள one-way door.
+നാലാമത്തെ ചോദ്യം വളരെ പ്രധാനമാണ്. മുന്നോട്ട് പോകുന്നതിന് മുൻപ് തന്നെ പിന്നോട്ട് പോകാനുള്ള വഴി ഉറപ്പുവരുത്തണം.
 
-[BRANCH: "deployment release வித்தியாசம் എന്ത്? ஒரே வார்த்தை போல பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்."]
-→ விருப்பம் 1: analogy
+### റിലീസ് ഗേറ്റുകൾ (Release Gates)
 
-### Release Identity, Event അല്ല
+നാല് തരം അപകടങ്ങളെ തടയാൻ നാല് ഗേറ്റുകൾ വേണം:
+- **കറക്റ്റ്നസ്സ് ഗേറ്റ്:** യൂണിറ്റ് ടെസ്റ്റുകൾ, ടൈപ്പ് ചെക്കിംഗ്.
+- **കോൺട്രാക്റ്റ് ഗേറ്റ്:** എ പി ഐ സ്കീമകളിൽ മാറ്റമില്ലെന്ന് ഉറപ്പാക്കൽ.
+- **ക്വാളിറ്റി ഗേറ്റ്:** ഇവാലുവേഷൻ സ്കോറുകൾ.
+- **കൺസ്ട്രെയിന്റ് ഗേറ്റ്:** ലോഗുകളിൽ വ്യക്തിഗത വിവരങ്ങൾ പോകുന്നില്ലെന്നും, അനുവദനീയമായ റീജിയണുകളിലാണ് ഡാറ്റ ഇരിക്കുന്നതെന്നും ഉറപ്പാക്കൽ.
 
-ஒவ்வொரு release-உம் ഞാൻகு ചോദ്യംகளுக்கு பதிலளிக்க வேண்டும், ഞാൻகு பதிலளிக்க முடியாத process delivery process അല്ല — automation உள்ள hope.
+ചിലവ് കുറഞ്ഞതും പെട്ടെന്ന് പരാജയപ്പെടാൻ സാധ്യതയുള്ളതുമായ ചെക്കുകൾ ആദ്യം റൺ ചെയ്യുക.
 
-| # | கேள்வி | Evidence required |
-|---|---|---|
-| 1 | **എന്ത് shipping செய்கிறேன்?** | Exact commit, immutable artefact digest |
-| 2 | **Pass ஆனதா?** | *That* artefact-க்கு bound gate results, similar അല്ല |
-| 3 | **இப்போது running എന്ത്?** | Pipeline belief അല്ല, runtime-இன் own version report |
-| 4 | **Way back എന്ത്?** | Named, verified, present prior release |
+### വിസമ്മതിക്കുന്ന ഗേറ്റുകൾ (Gates That Refuse)
 
-Question 3 skip ஆகும் ஒன்று, hook turns on. Pipeline success report, own execution report. Service health endpoint version report, reality report. **இரண்டையும் compare, comparison deployment verified release ஆக்கும் act.**
+ഒരു ഗേറ്റ് എന്നത് ഒരു ഡാഷ്‌ബോർഡ് റിപ്പോർട്ട് അല്ല. അത് പരാജയപ്പെട്ടാൽ ബിൽഡ് തടഞ്ഞുനിർത്തണം.
 
-Question 4 precondition, contingency അല്ല. Way back way forward முன் established, need ചെയ്യാൻும் தருணங்கள் establish hardest தருணங்கள்.
+ഒരു ഗേറ്റിന് മൂന്ന് ഉത്തരങ്ങളുണ്ട്:
+- **പാസ്സ് (Pass):** എല്ലാം ശരിയായി കഴിഞ്ഞു.
+- **ഫെയിൽ (Fail):** പരാജയപ്പെട്ടു, പ്രശ്നം പരിഹരിക്കുക.
+- **ഇൻവാലിഡ് (Invalid):** ടെസ്റ്റ് റൺ ചെയ്യാൻ കഴിഞ്ഞില്ല (ഉദാഹരണത്തിന് ഇവാലുവേഷൻ ഡാറ്റ ലഭ്യമല്ല).
 
-### Identity, மூன்று layers
+ശ്രദ്ധിക്കുക: **ഇൻവാലിഡ് ആയ ഒരു റിസൾട്ടിനെ ഒരിക്കലും പാസ്സായതായി കണക്കാക്കരുത്!** പരിശോധിക്കപ്പെടാത്ത ഒരു റിലീസും സുരക്ഷിതമല്ല. പരാജയം രേഖപ്പെടുത്തിയില്ല എന്നതിനർത്ഥം സിസ്റ്റം സുരക്ഷിതമാണ് എന്നല്ല.
 
-| Layer | Artefact | பண்பு |
-|---|---|---|
-| **Source** | Commit SHA | Immutable, build determine முடியாது |
-| **Build** | Image digest | Content-addressed, exactly running എൻ്റെபதை identify செய்கிறது |
-| **Runtime** | Health surface reported version | Customer experience describe ചെയ്യാൻும் ஒரே ஒன்று |
+[BRANCH: "റോൾബാക്ക് ചെയ്യാനുള്ള ടാർഗറ്റ് ഇല്ലാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?"]
+→ Alternative 2: Examples
 
-Layers இடையே உள்ள உறவு F3.2.2 ഘട്ടംநாட்டியது: build once, digest-ஆல் promote, environment per rebuild வேண்டாம். இங்கே addition மூன்றாவது layer — **runtime அதன் சொந்த identity கூற வேண்டும்**, verify ചെയ്യാൻ முடிந்த ஒரே claim trust അല്ല. Own version report முடியாத system, ஒவ்வொரு incident archaeological ചോദ്യംயில் தொடங்க கட்டாயப்படுத்துகிறது.
+### ഡിപ്ലോയ്മെന്റ് വേറെ, റിലീസ് വേറെ
 
-### Coordinated releases: partial state பிரச்சனை
+കോഡ് സെർവറിൽ ഇൻസ്റ്റാൾ ചെയ്യുന്നതാണ് ഡിപ്ലോയ്മെന്റ്. ഉപയോക്താക്കൾക്ക് അത് ലഭ്യമാക്കുന്നതാണ് റിലീസ്.
 
-System-ல் ஒன்றை விட அதிக deployable, release versions set, set atomic ആയി மாறாது. Consequence versions disagree window, components எண்ணிக்கை உடன் disagreement வெளிப்பாடு வளர்கிறது.
+ഫീച്ചർ ഫ്ലാഗുകൾ (Feature flags) ഉപയോഗിച്ച് ഇവ രണ്ടിനെയും വേർതിരിക്കാം. കോഡ് പ്രൊഡക്ഷനിൽ ഉണ്ടെങ്കിലും ഫ്ലാഗ് ഓഫ് ചെയ്തു വെക്കാം. എന്തെങ്കിലും കുഴപ്പമുണ്ടായാൽ റീ-ഡിപ്ലോയ്മെന്റ് ചെയ്യാതെ ഒരൊറ്റ ക്ലിക്ക് കൊണ്ട് ഫ്ലാഗ് ഓഫ് ചെയ്യാം.
 
-| Change touching | Requires | Independently released എൻ്റെறால் |
-|---|---|---|
-| Request contract | Frontend A P I ஒன்றாக released | One side field அனுப்புகிறது other parse முடியாது |
-| Schema | Code முன்பு migration | Code column query செய்கிறது exists இல்லை |
-| Model prompt | Evaluation gate new pair re-run | Gate nobody running combination certified |
-| Authentication claim | Issuer verifier இரண்டும் | Valid tokens rejected, invalid accepted |
+ബാച്ച് സൈസ് (Batch size) ചെറുതാക്കുക. വലിയ ബാച്ചുകളായി മാസത്തിലൊരിക്കൽ റിലീസ് ചെയ്യുന്നതിനേക്കാൾ വളരെ സുരക്ഷിതമാണ് ദിവസേന ചെറിയ ചെറിയ മാറ്റങ്ങൾ റിലീസ് ചെയ്യുന്നത്. കാരണം ഒരു പ്രശ്നമുണ്ടായാൽ ഏത് മാറ്റമാണ് വില്ലനായതെന്ന് പെട്ടെന്ന് കണ്ടെത്താം.
 
-Rule "എപ്പോൾம் ஒன்றாக release" അല്ല — **safely separate முடியாத changes identify, one release unit one identity treat செய்யவும்.** மற்ற அனைத்தும் independently proceed, should.
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-Migrations சொந்த sentence  deserve, common irreversible element. Code expects முன்பு migration apply, additive direction-ல் previous code compatible. Drop rename migration இல்லை, two releases expand-then-contract pair ஆக sequenced ஆக வேண்டும். **Column stop using ചെയ്യാൻும் code அதே release-ல் destructive migration, rollback முடியாத release கொடுக்கிறது.**
+> **ഡെലിവറി അച്ചടക്കം രണ്ട് വാക്യങ്ങളെ സത്യമാക്കാൻ വേണ്ടിയുള്ളതാണ്: "ഈ പ്രത്യേക കണ്ടെയ്നർ ഇമേജാണ് ഇപ്പോൾ ഉപയോക്താക്കൾ ഉപയോഗിക്കുന്നത്", ഒപ്പം "ആവശ്യം വന്നാൽ ഈ നിമിഷം തന്നെ പഴയ പതിപ്പിലേക്ക് തിരിച്ചുപോകാൻ ഞങ്ങൾക്ക് കഴിയും."**
 
-### Gate set, ordering rule
+### ഉപസംഹാരം — പാഠം 4.2.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-Gates question 2 பதிலளிக்கின்றன, complete set ഞാൻகு தனி வெளிப்பாடு risks:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-| Class | எது protect செய்கிறது | உதாரணங்கள் |
-|---|---|---|
-| **Correctness** | Code கூறுவதை செய்கிறது | Unit integration tests, type checking |
-| **Contract** | Components still agree | Schema A P I conformance, drift build failure |
-| **Quality** | System purpose செய்வது இன்னும் நன்றாக உள்ளது | Thresholds per-mode floors evaluation gate |
-| **Constraint** | Legal safety obligations hold | Telemetry payloads இல்லை, residency assertion, dependency policy |
+1. ഓരോ റിലീസും ഉത്തരം നൽകേണ്ട നാല് ചോദ്യങ്ങൾ ഏതാണ്?
+2. ഒരു ഗേറ്റിന്റെ മൂന്ന് ഫലങ്ങൾ ഏതാണ്? 'ഇൻവാലിഡ്' ഗേറ്റ് ഒരിക്കലും പാസ്സാകാൻ പാടില്ലാത്തത് എന്തുകൊണ്ട്?
+3. വലിയ ബാച്ചുകളേക്കാൾ ചെറിയ ബാച്ചുകൾ സുരക്ഷിതമാകുന്നത് എന്തുകൊണ്ട്?
 
-Ordering rule economic: **cheapest most likely-to-fail gate முதலில் run.** Lint failure twenty minutes evaluation compute consume പോലുംாது, evaluation failure staging deploy பிறகு discovered പോലുംாது.
+പാഠം 4.2.3 ഇൻസിഡന്റ് റെസ്‌പോൺസ് വിശദീകരിക്കുന്നു — ലൈവ് പ്രൊഡക്ഷൻ പരാജയങ്ങളിൽ മുൻധാരണകളില്ലാതെ എങ്ങനെ അന്വേഷണം നടത്താമെന്ന് നാം പഠിക്കും.
 
-Binding rule ordering விட முக்கியமானது: **gate shipped artefact-നെ bind ചെയ്യാൻ வேண்டும்.** Same commit rebuild ran gate sibling measured, release അല്ല. F3.2.2 build-once-promote rule different hat, prevent தோல்வி subtle — everything green, certified artefact deployed അല്ല.
+---
 
-### Gates That Refuse
+## ALTERNATIVE 1: ANALOGY
 
-Gate report അല്ല, refusal:
+> **ട്രിഗർ:** "ഡിപ്ലോയ്‌മെന്റും റിലീസും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു റെസ്റ്റോറന്റ് സാദൃശ്യത്തിലൂടെ രണ്ടും വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-| Report | Gate |
-|---|---|
-| எண் surfaces | Build fail |
-| Scroll past முடியும் | Pipeline block |
-| Audience உள்ளது | Owner உள்ளது |
-| Time over trend | Threshold hold |
+ഒരു വലിയ റസ്റ്റോറന്റ് സങ്കൽപ്പിക്കുക.
 
-Gate എന്ത് എൻ്റെற சோதனை, யாரோ ship விரும்பிய release அது ஒருபோதும் stop செய்ததா. Eleven months pass, ஒருபோதும் block ചെയ്യാൻாத quality check very good அல்லது pipeline connected അല്ല, இரண்டாவது சாத்தியம்.
+ഷെഫ് അടുക്കളയിൽ പുതിയൊരു വിഭവം പാകം ചെയ്ത് പ്ലേറ്റിൽ വെച്ച് കൗണ്ടറിൽ എടുത്തു വെക്കുന്നു. ഇതാണ് ഡിപ്ലോയ്‌മെന്റ് (Deployment) — സാധനം തയ്യാറായി കഴിഞ്ഞു, കെട്ടിടത്തിന് അകത്തുണ്ട്. ഇനി വെയ്റ്റർ ആ പ്ലേറ്റ് എടുത്ത് ഡൈനിംഗ് ടേബിളിൽ ഇരിക്കുന്ന കസ്റ്റമറുടെ മുന്നിൽ വെച്ച് അവർ അത് കഴിക്കാൻ തുടങ്ങുന്നു. ഇതാണ് റിലീസ് (Release).
 
-Three ways gates decay:
+ഇവ രണ്ടും രണ്ടാണ്. ഭക്ഷണം കൗണ്ടറിൽ വെച്ചതുകൊണ്ട് മാത്രം കസ്റ്റമർ അത് കഴിച്ചു എന്നർത്ഥമില്ല. കൗണ്ടറിലേക്ക് പോകുന്ന വഴിയിൽ അത് തട്ടിമറിഞ്ഞ് പോയാലോ? അതാണ് പൈപ്പ്‌ലൈൻ ഫെയിലിയർ.
 
-| Decay | எப்படி நடக்கிறது | Tell |
-|---|---|---|
-| **Threshold drift** | Inconsvenient ஒவ்வொரு முறையும் எண் குறைக்கப்படுகிறது, "temporarily" | Threshold history exceptions record |
-| **Scope narrowing** | Failing cases set-ல் இருந்து exclude, fixed അല്ല | Evaluated item count recorded reason இல்லாமல் falls |
-| **Silent detachment** | Check runs, failure block ചെയ്യാൻாது | Green pipeline red result |
+കൂടാതെ പഴയ വിഭവത്തിന്റെ റെസിപ്പി കളഞ്ഞു കുളിച്ച ശേഷം പുതിയ വിഭവം ഉണ്ടാക്കരുത്. പുതിയ വിഭവത്തിന് ഉപ്പ് കൂടിയാൽ കസ്റ്റമർക്ക് കൊടുക്കാൻ പഴയ ഭക്ഷണം കയ്യിൽ കരുതണം. ഇതാണ് റോൾബാക്ക് ലക്ഷ്യം മുൻകൂട്ടി തയ്യാറാക്കി വെക്കുക എന്നത്.
 
-Gate result three outcomes, இரண்டு അല്ല, collapse governance error:
+---
 
-| Outcome | பொருள் | Required action |
-|---|---|---|
-| **Pass** | Shipped artefact threshold cleared | None |
-| **Fail** | Threshold missed | Fix, recorded exception invoke |
-| **Invalid** | Gate evaluate முடியவில்லை — eval data இல்லை, dependency unreachable | Fail treat; pass ஒருபோதும் இல்லை |
+## ALTERNATIVE 2: EXAMPLES
 
-மூன்றாவது outcome systems quietly break. Eval set fail load gate, judge timeout, fixture absent frequently pass report, failure absence failure பெரும்பாலான code-ல் இல்லை. **Evaluate செய்யப்படாத release passing release അല്ല**, protect fail-closed rule.
+> **ട്രിഗർ:** "റോൾബാക്ക് ചെയ്യാനുള്ള ടാർഗറ്റ് ഇല്ലാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?"  
+> **ലക്ഷ്യം:** റിലീസ് പരാജയങ്ങളിലെ മൂന്ന് പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-### Exception path gate பகுதி
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
 
-Real system அனைத்தும் gate fail ஆன எதையும் ship, responsible system decaying வித்தியாசம் recorded decision എൻ്റെபது.
+1. **രജിസ്ട്രിയിൽ നിന്ന് അപ്രത്യക്ഷമായ പഴയ വേർഷൻ:** പുതിയ റിലീസിൽ ബഗ്ഗ് വന്നപ്പോൾ പഴയ വേർഷനിലേക്ക് റോൾബാക്ക് ചെയ്യാൻ റൺബുക്ക് നോക്കി. എന്നാൽ രജിസ്ട്രി ക്ലീനപ്പ് പ്രോഗ്രാം ആ പഴയ വേർഷൻ ഡിലീറ്റ് ചെയ്തിരുന്നു! തൊണ്ണൂറ് മിനിറ്റ് യൂസർമാർ എറർ കണ്ടുകൊണ്ടിരുന്നു. പരിഹാരം: റിലീസ് ചെയ്യുന്നതിന് മുൻപ് റോൾബാക്ക് ഇമേജ് നിലവിലുണ്ടെന്ന് ഉറപ്പുവരുത്തി.
+2. **ഡാറ്റ കിട്ടാതെ പാസ്സായ ക്വാളിറ്റി ഗേറ്റ്:** ഫിക്സ്ചർ ഫയൽ പാത്ത് മാറിയതുകൊണ്ട് ഇവാലുവേഷൻ ഡാറ്റ ലോഡ് ആയില്ല. എറർ ഒന്നും വരാതിരുന്നതുകൊണ്ട് ഗേറ്റ് 'പാസ്സ്' എന്ന് കാണിച്ചു. മൂന്ന് ദിവസത്തിന് ശേഷം കസ്റ്റമർമാർ ഗുരുതരമായ ബഗ്ഗുകൾ കണ്ടെത്തി. പരിഹാരം: ടെസ്റ്റ് ഡാറ്റ ഇല്ലാത്ത അവസ്ഥയെ 'ഇൻവാലിഡ്' ആയി പ്രഖ്യാപിച്ച് റിലീസ് ബ്ലോക്ക് ചെയ്തു.
+3. **ഡാറ്റാബേസ് കോളം ഡിലീറ്റ് ചെയ്ത റിലീസ്:** പുതിയ ഫീച്ചറിനൊപ്പം പഴയ കോളം ഡിലീറ്റ് ചെയ്യുന്ന സ്ക്രിപ്റ്റും ഒരൊറ്റ റിലീസിൽ വെച്ചു. കോഡ് പരാജയപ്പെട്ടപ്പോൾ റോൾബാക്ക് ചെയ്യാൻ കഴിഞ്ഞില്ല, കാരണം പഴയ കോളം ഡാറ്റാബേസിൽ നിന്ന് നഷ്ടപ്പെട്ടിരുന്നു! പരിഹാരം: കോളം ഡിലീറ്റ് ചെയ്യുന്നത് മറ്റൊരു റിലീസിലേക്ക് മാറ്റി വെച്ചു.
 
-| Element | ஏன் |
-|---|---|
-| Named approver risk accept authority | ഇല്ലயென்றால் exception on call யாரோ ஒருவர் taken |
-| Risk accepted written statement | தவறாக நடந்தால் உரக்க படிக்கப்படும் sentence |
-| Expiry | Expiry இல்லாத exceptions new threshold ஆகின்றன |
-| Follow-up item owner | Debt tracked, absorbed അല്ല |
+പാഠം: റിലീസ് എന്നാൽ മുന്നോട്ട് പോകൽ മാത്രമല്ല; കൃത്യമായി തിരികെ പോകാനുള്ള വാതിൽ തുറന്നിടൽ കൂടിയാണ്.
 
-மூன்றாவது row gate year survive എൻ്റെபதை தீர்மானிக்கும் ஒன்று. Permanent exception exception അല്ല; documented threshold change.
+---
 
-[BRANCH: "target இல்லாததால் rollback fail ஆன യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
+## BRANCHING POINTS SUMMARY
 
-### Deploy Release അല്ല
-
-Deploying artefact environment-ல் வைப்பது. Releasing users affected அனுமதிப்பது. Conflating ஒவ்வொரு மாற்றமும் ஒரே நேரத்தில் இரண்டும், ஒவ்வொரு rollback redeploy, ஒவ்வொரு experiment release.
-
-| Mechanism | Deploy | Release | Rollback |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| Previous version redeploy | Needed | Automatic | Slow, coarse |
-| Feature flag | Once | Flag-നെ | Immediate, surgical |
-| Traffic shift | Once | Router-നെ | Immediate |
-
-Flag row risk profile மாற்றும் ஒன்று, அதன் சொந்த obligations: **flag default, owner removal date decision.** Failure mode documented, boring — flags accumulate, defaults forgotten, system behaviour configuration nobody enumerate முடியாததன் function.
-
-### Batch size പ്രധാന variable
-
-Gate அது பார்க்க முடியும் defects protect செய்கிறது. Batch size defects invisible எத்தனை, one கடந்தால் diagnosis hard എൻ്റെபதை determine செய்கிறது.
-
-| Batch | Defect கண்டறியப்படும் போது | செலவு |
-|---|---|---|
-| One change | Immediately, attributable | Pipeline overhead, change per |
-| Twenty changes | முடிவில், bisection guesswork | Set debugging, change അല്ല |
-| Quarter's work | Production-ல், customer | Release forensic exercise ஆகிறது |
-
-Release cadence question primarily velocity question അല്ല എൻ്റെபது ஏன். **Small releases safer, diagnosable,** gate value change small എൻ്റെபதை சார்ந்தது failure cause names.
-
-### Gates എന്ത് ചെയ്യാൻ முடியாது
-
-Three limits, automation முடிவடையும் chapter misleading എൻ്റെபதால் stated. **Gate artefact eval set எதிராக அளவிடுகிறது, world അല്ല.** **Gate requirement absence detect முடியாது.** Tenant isolation test யாரும் எழுதவில்லை എൻ്റെறால், gate absence fail ஆகாது. **Gate person-க்கு உரிய முடிவு எடுக்க முடியாது.** Friday ship, known risk accept — judgement calls. Gate job judgement *explicit recorded* ஆக மாற்றுவது, remove അല്ല.
-
-> **Automation decisions remove ചെയ്യാൻாது. முன்பு நகர்த்துகிறது, reverse cheap, who made record வைக்கிறது.**
-
-### முக்கியமான ஒன்று
-
-> **Delivery discipline இரண்டு sentences true ஆக்க: "customers பயன்படுத்தும் குறிப்பிட்ட artefact இது", "முந்தையதை திரும்ப வைக்க முடியும், இப்போது."**
-
-Hook team இரண்டையும் கூற முடியவில்லை, release process மற்ற அனைத்தும் downstream. Gates, tests, observability അല്ല — அனைத்தும் fine, verify செய்யப்படாத identity-க்கு indexed.
-
-Strand-இன் recurring shape, இன்னும் ஒருமுறை stated: **artefact பின்னால் உள்ள கூற்று review survive செய்கிறது; ஒன்று இல்லாத கூற்று promise.** Chapter இரண்டு sentences promises അല്ല, digest timestamp உடன் meeting demonstrate முடியும் things ஆகிறது.
-
-### Closing — F4.2.3 க்கு முன் എന്ത് சிந்திக்க வேண்டும்
-
-மூன்று ചോദ്യംகள்:
-
-1. Release ഞാൻகு ചോദ്യംகளுக்கு பதிலளிக்க வேண்டும். Hook failure எது, deployment evidence ஆக மாற்றும் எது?
-2. Gate மூன்று outcomes return ചെയ്യാൻ முடியும், invalid gate ஒருபோதும் pass ஏன்?
-3. Batch size உண்மையில் matters variable, cadence ஏன்?
-
-F4.2.3 — Incident Response — க்கு முன்: strand final chapter, obvious hypothesis wrong ஆன real resolved incident மூலம் taught, impact surface surface ஆக scoped, honest record unverified എൻ്റെறு முடிகிறது.
+| 1 | "ഡിപ്ലോയ്‌മെന്റും റിലീസും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?" | After തുടക്കം — before റിലീസ് എന്നത് ഒരു സംഭവമല്ല | Alt 1: Analogy |
+| 2 | "റോൾബാക്ക് ചെയ്യാനുള്ള ടാർഗറ്റ് ഇല്ലാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?" | After വിസമ്മതിക്കുന്ന ഗേറ്റുകൾ — before ഡിപ്ലോയ്മെന്റ് വേറെ, റിലീസ് വേറെ | Alt 2: Examples |
 
 ---
 
-## விருப்பம் 1: analogy
+## VERSION HISTORY
 
-> **trigger:** "deployment release வித்தியாசம் എന്ത്? ஒரே வார்த்தை போல பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்."
-> **purpose:** restaurant analogy பயன்படுத்தி deploy release விளக்கவும்.
-> **duration:** ~2 min
-
-இதை இப்படி சிந்தியுங்கள். Deploy chef new dish kitchen prepare, pass வைப்பது போல — plate ready, exists, building-ல். Release waiter plate customer എൻ്റെறு carry, அவர்கள் eat.
-
-Distinction matters, first without second. Dish pass இருக்க முடியும் — prepared, plated, sous-chef verify — ஒருபோதும் customer serve ஆகாது. deployment release ஆகாது. Restaurant அவற்றை conflate, ஒவ்வொரு new dish immediate customer-facing treat, ஒவ்வொரு experiment customer experience, ஒவ்வொரு mistake diner அடைகிறது.
-
-Hook team dish pass — commit merge, pipeline ran — plate customer அடையவில்லை, deployment step silently fail, யாரும் check செய்யவில்லை. Commit release അല്ല. Runtime — waiter plate உண்மையில் carry — commit twelve hours முன்பு built dish serve செய்கிறது, just prepared അല്ല.
-
-Way back இரண்டு உலகிலும் அதே. Rollback plan இல்லாத restaurant kitchen previous recipe throw away போல — new dish inedible, திரும்ப முடியாது. Discipline previous recipe verified present *முன்* new serve. "way back before way forward establish" എൻ്റെபதன் பொருள்: rollback target named, verified, registry present, need ചെയ്യാൻும் தருணம் survive എൻ്റെபதை கண்டறியும் தருணம்.
-
-Deploy environment-ல் artefact வைப்பது. Release users affected அனுமதிப்பது. Feature flag mechanism அவற்றை பிரிக்கிறது — dish pass (deployed) waiter serve പോലുംாது (not released). Flag default, owner removal date, ഇല്ലயென்றால் half-served dishes nobody remembers kitchen முடிவடையும்.
-
----
-
-## விருப்பம் 2: examples
-
-> **trigger:** "target இல்லாததால் rollback fail ஆன യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"
-> **purpose:** production-ல் release rollback failures concrete உதாரணங்கள்.
-> **duration:** ~2 min
-
-Release rollback failures மூன்று உதாரணங்கள், ஒவ்வொன்றும் എന്ത് கற்பிக்கிறது.
-
-**உதாரணம் 1: drift ஆன rollback target.** Platform release regression introduced. On-call engineer runbook follow, rollback target "previous release" എൻ്റെறு named. Registry pruned — release outage window-ல் இரண்டு முறை superseded, runbook named version இப்போது இல்லை. Engineer functionally equivalent still-present artefact கண்டறிய தொண்ணூறு நிமிடங்கள் spent, users broken release மீது இருந்தன. lesson: release no longer present rollback plan plan അല്ല; check cheap — reference resolve, இன்று, release முன் மீண்டும்.
-
-**உதாரணம் 2: missing data gate pass returned.** Quality gate evaluation set ran, eval data silently fail load — fixture path wrong. Gate pass report, failure absence failure code-ல் இல்லை. Release evaluate செய்யப்படாத system ship. மூன்று நாட்களுக்குப் பிறகு, real user gate catch ஆகும் defect hit. lesson: evaluate முடியாத gate invalid return, pass ஒருபோதும் இல்லை — evaluate செய்யப்படாத release passing release അല്ല, fail-closed rule authorization spending ഘട്ടംநாட்டியது.
-
-**உதாரணம் 3: அதே release-ல் destructive migration.** Team new column add, old rename, old drop — அனைத்தும் ஒரு release-ல். Old column use ചെയ്യാൻும் code same release updated. Release regressed, team rollback try, rollback dropped column restore, new code break, அல்லது new column வைத்து old code nothing pointing. Release rollback முடியாது. lesson: code stop using column அதே release-ல் destructive migration, rollback முடியாத release கொடுக்கிறது — migrations two releases expand-then-contract ஆக sequenced ஆக வேண்டும்.
-
-மூன்றிலும் pattern: தோல்வி missing tool bad threshold അല്ല. Release process way back real ஆக்கவில்லை — drift target, nothing gate pass, migration door பின்னால் மூடியது — need ചെയ്യാൻும் தருணத்தில் assumed existed എൻ്റെறு ஒவ்வொன்றும் கண்டறியப்பட்டது.
-
----
-
-## branching points இன் சுருக்கம்
-
-| # | trigger text | main script-இல் இடம் | விருப்பம் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| 1 | "deployment release வித்தியாசம் എന്ത്? ஒரே வார்த்தை போல பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்." | Opening-ലേക്ക്ப் பிறகு — "Release Identity, Event അല്ല" க்கு முன் | விருப்பம் 1: analogy |
-| 2 | "target இல்லாததால் rollback fail ஆன യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Exception path gate பகுதி" க்குப் பிறகு — "Deploy Release അല്ല" க்கு முன் | விருப்பம் 2: examples |
-
----
-
-## பதிப்பு வரலாறு
-
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
-|---|---|---|---|
-| v1.0 | 2026-10-29 | முதல் draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

@@ -3634,75 +3634,494 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### Opening — The Compiler That Leaves` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-hook.mp3` |
-| `fde-f1-u1-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Types Describe, Don't Enforce` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-1.mp3` |
-| `fde-f1-u1-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### J SON Is a Format, Not a Schema` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-2.mp3` |
-| `fde-f1-u1-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### The Boundary Rule: unknown In, Validated Type Out` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-3.mp3` |
-| `fde-f1-u1-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### The Three Ways J SON Breaks You` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-4.mp3` |
-| `fde-f1-u1-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Contracts Across the Wire` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-5.mp3` |
-| `fde-f1-u1-1-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-6.mp3` |
-| `fde-f1-u1-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 3` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-closing.mp3` |
+| `fde-f1-u1-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പരിശോധന കഴിഞ്ഞ് സ്ഥലംവിടുന്ന കംപൈലർ` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-hook.mp3` |
+| `fde-f1-u1-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ടൈപ്പുകൾ വിവരിക്കുക മാത്രമേ ചെയ്യുന്നുള്ളൂ, നടപ്പിലാക്കുന്നില്ല (Types Describe, Don't Enforce)` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-1.mp3` |
+| `fde-f1-u1-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### J SON എന്നത് ഒരു ഫോർമാറ്റ് മാത്രമാണ്, സ്കീമയല്ല` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-2.mp3` |
+| `fde-f1-u1-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അതിർത്തി നിയമം: അൺനോൺ ഇൻപുട്ട്, വാലിഡേറ്റഡ് ടൈപ്പ് ഔട്ട്പുട്ട്` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-3.mp3` |
+| `fde-f1-u1-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### J SON നിങ്ങളെ ചതിക്കുന്ന മൂന്ന് വഴികൾ` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-4.mp3` |
+| `fde-f1-u1-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### നെറ്റ്‌വർക്കിലൂടെയുള്ള കോൺട്രാക്റ്റുകൾ` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-5.mp3` |
+| `fde-f1-u1-1-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-block-6.mp3` |
+| `fde-f1-u1-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-closing.mp3` |
 | `fde-f1-u1-1-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-alt-analogy.mp3` |
 | `fde-f1-u1-1-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-2/ml/` | `audio/fde/f1/u1-1-2/ml/fde-f1-u1-1-2-ml-alt-examples.mp3` |
 ### Lesson: `FDE-F1.1.3`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### Opening — The Repository as an Argument` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-hook.mp3` |
-| `fde-f1-u1-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Commits Are Arguments, Not Savepoints` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-1.mp3` |
-| `fde-f1-u1-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Diff Is the Review Surface` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-2.mp3` |
-| `fde-f1-u1-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Tests That Survive Change` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-3.mp3` |
-| `fde-f1-u1-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### The Test Matrix` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-4.mp3` |
-| `fde-f1-u1-1-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Reproducibility from a Clean Checkout` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-5.mp3` |
-| `fde-f1-u1-1-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-6.mp3` |
-| `fde-f1-u1-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 4` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-closing.mp3` |
+| `fde-f1-u1-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — റെപ്പോസിറ്ററി എന്നത് ഒരു യുക്തിപരമായ വാദമാണ്` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-hook.mp3` |
+| `fde-f1-u1-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### കമ്മിറ്റുകൾ എന്നാൽ യുക്തിയുടെ യൂണിറ്റുകളാണ്, വെറും സേവ് പോയിന്റുകളല്ല` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-1.mp3` |
+| `fde-f1-u1-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഡിഫ് (Diff) ആണ് റിവ്യൂ ഉപരിതലം` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-2.mp3` |
+| `fde-f1-u1-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### മാറ്റങ്ങളെ അതിജീവിക്കുന്ന ടെസ്റ്റുകൾ` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-3.mp3` |
+| `fde-f1-u1-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ടെസ്റ്റ് മാട്രിക്സ് (The Test Matrix)` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-4.mp3` |
+| `fde-f1-u1-1-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ക്ലീൻ ചെക്ക്ഔട്ട് പരിശോധന (Clean-Checkout Test)` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-5.mp3` |
+| `fde-f1-u1-1-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-block-6.mp3` |
+| `fde-f1-u1-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-closing.mp3` |
 | `fde-f1-u1-1-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-alt-analogy.mp3` |
 | `fde-f1-u1-1-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-3/ml/` | `audio/fde/f1/u1-1-3/ml/fde-f1-u1-1-3-ml-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.1`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### Opening — The A P I Is a Promise About Failure` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-hook.mp3` |
-| `fde-f1-u1-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Five-Part Contract` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-1.mp3` |
-| `fde-f1-u1-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Status Codes That Mean Something` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-2.mp3` |
-| `fde-f1-u1-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Fail Closed: The Decision That Defines the F D E Role` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-3.mp3` |
-| `fde-f1-u1-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Errors That Do Not Leak` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-4.mp3` |
-| `fde-f1-u1-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Validate Before You Act` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-5.mp3` |
-| `fde-f1-u1-2-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Handler, Service, Provider` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-6.mp3` |
-| `fde-f1-u1-2-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-7.mp3` |
-| `fde-f1-u1-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 5` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-closing.mp3` |
+| `fde-f1-u1-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പരാജയങ്ങളെക്കുറിച്ചുള്ള വാഗ്ദാനമാണ് ഓരോ A P I-യും` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-hook.mp3` |
+| `fde-f1-u1-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### അഞ്ച് ഭാഗങ്ങളുള്ള കരാർ (The Five-Part Contract)` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-1.mp3` |
+| `fde-f1-u1-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കൃത്യമായ അർത്ഥമുള്ള സ്റ്റാറ്റസ് കോഡുകൾ` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-2.mp3` |
+| `fde-f1-u1-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഫെയിൽ ക്ലോസ്ഡ് (Fail Closed) — F D E-യുടെ നിർണായക നിലപാട്` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-3.mp3` |
+| `fde-f1-u1-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ആന്തരിക രഹസ്യങ്ങൾ ചോർത്താത്ത എററുകൾ` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-4.mp3` |
+| `fde-f1-u1-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### പ്രവർത്തിക്കുന്നതിന് മുൻപ് പരിശോധിക്കുക (Validate Before You Act)` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-5.mp3` |
+| `fde-f1-u1-2-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഹാൻഡ്‌ലർ, സർവീസ്, പ്രൊവൈഡർ (Handler, Service, Provider)` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-6.mp3` |
+| `fde-f1-u1-2-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-block-7.mp3` |
+| `fde-f1-u1-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-closing.mp3` |
 | `fde-f1-u1-2-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-alt-analogy.mp3` |
 | `fde-f1-u1-2-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-1/ml/` | `audio/fde/f1/u1-2-1/ml/fde-f1-u1-2-1-ml-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.2`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### Opening — Throughput Is a Promise Under Load` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-hook.mp3` |
-| `fde-f1-u1-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Concurrency vs Parallelism` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-1.mp3` |
-| `fde-f1-u1-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Event Loop Is a Single Lane` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-2.mp3` |
-| `fde-f1-u1-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Bounded Concurrency, Not Maximum Concurrency` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-3.mp3` |
-| `fde-f1-u1-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Timeouts, Retries and the Idempotency Key` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-4.mp3` |
-| `fde-f1-u1-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Backpressure: Honesty Under Load` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-5.mp3` |
-| `fde-f1-u1-2-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### The Hygiene Checklist` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-6.mp3` |
-| `fde-f1-u1-2-2-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-7.mp3` |
-| `fde-f1-u1-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 6` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-closing.mp3` |
+| `fde-f1-u1-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ലോഡിലും പതറാത്ത ത്രൂപുട്ട് വാഗ്ദാനം` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-hook.mp3` |
+| `fde-f1-u1-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### കൺകറൻസി വേഴ്സസ് പാരലലിസം (Concurrency vs Parallelism)` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-1.mp3` |
+| `fde-f1-u1-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഇവന്റ് ലൂപ്പ് ഒരു സിംഗിൾ ലെയ്നാണ്` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-2.mp3` |
+| `fde-f1-u1-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അനിയന്ത്രിതമായ വേഗതയല്ല, നിയന്ത്രിതമായ കൺകറൻസിയാണ് ആവശ്യം` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-3.mp3` |
+| `fde-f1-u1-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ടൈംഔട്ടുകൾ, റീട്രൈകൾ, ഐഡംപൊട്ടൻസി കീ (Idempotency Key)` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-4.mp3` |
+| `fde-f1-u1-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ബാക്ക്പ്രഷർ (Backpressure): ഉയർന്ന ലോഡിലെ സത്യസന്ധത` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-5.mp3` |
+| `fde-f1-u1-2-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### പ്രൊഡക്ഷൻ ഹൈജീൻ ചെക്ക്‌ലിസ്റ്റ്` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-6.mp3` |
+| `fde-f1-u1-2-2-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-block-7.mp3` |
+| `fde-f1-u1-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 6-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-closing.mp3` |
 | `fde-f1-u1-2-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-alt-analogy.mp3` |
 | `fde-f1-u1-2-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-2/ml/` | `audio/fde/f1/u1-2-2/ml/fde-f1-u1-2-2-ml-alt-examples.mp3` |
 ### Lesson: `FDE-F1.2.3`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### Opening — The Model Is a Component, Not the Product` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-hook.mp3` |
-| `fde-f1-u1-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Five Questions` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-1.mp3` |
-| `fde-f1-u1-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Benchmarks Shortlist. Your Set Decides.` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-2.mp3` |
-| `fde-f1-u1-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Tiers and Routing` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-3.mp3` |
-| `fde-f1-u1-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Where the Routing Decision Lives` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-4.mp3` |
-| `fde-f1-u1-2-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### The Swap Gate: Eval-Equivalence Before Migration` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-5.mp3` |
-| `fde-f1-u1-2-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### How to Run a Swap Safely` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-6.mp3` |
-| `fde-f1-u1-2-3-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### The One That Matters` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-7.mp3` |
-| `fde-f1-u1-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Strand F2` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-closing.mp3` |
+| `fde-f1-u1-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മോഡൽ എന്നത് ഒരു ഘടകം മാത്രമാണ്, ഉൽപ്പന്നമല്ല` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-hook.mp3` |
+| `fde-f1-u1-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ആ അഞ്ച് നിർണായക ചോദ്യങ്ങൾ` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-1.mp3` |
+| `fde-f1-u1-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ലീഡർബോർഡുകൾ വെറും ഷോർട്ട്‌ലിസ്റ്റ് ചെയ്യാനുള്ളതാണ്; നിങ്ങളുടെ സ്വന്തം ഇവാല്വാണ് തീരുമാനം എടുക്കേണ്ടത്` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-2.mp3` |
+| `fde-f1-u1-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ടയറുകളും റൂട്ടിംഗും (Tiers and Routing)` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-3.mp3` |
+| `fde-f1-u1-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### റൂട്ടിംഗ് കോഡിലല്ല, ഗേറ്റ്‌വേയിലാണ് ഇരിക്കേണ്ടത്` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-4.mp3` |
+| `fde-f1-u1-2-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### സ്വാപ്പ് ഗേറ്റ് (The Swap Gate)` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-5.mp3` |
+| `fde-f1-u1-2-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### സുരക്ഷിതമായി മോഡൽ മാറ്റാനുള്ള ആറ് ചുവടുകൾ` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-6.mp3` |
+| `fde-f1-u1-2-3-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-block-7.mp3` |
+| `fde-f1-u1-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Strand F2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-closing.mp3` |
 | `fde-f1-u1-2-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-alt-analogy.mp3` |
 | `fde-f1-u1-2-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-2-3/ml/` | `audio/fde/f1/u1-2-3/ml/fde-f1-u1-2-3-ml-alt-examples.mp3` |
+## FDE Strand 2
+
+### Lesson: `FDE-F2.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — നിങ്ങൾ പറഞ്ഞത് മാത്രമാണ് മോഡൽ ചെയ്തത്!` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-hook.mp3` |
+| `fde-f2-u2-1-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ടാസ്ക് എന്നത് ഒരു സ്പെസിഫിക്കേഷനാണ്, വെറുമൊരു ആഗ്രഹമല്ല` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-block-1.mp3` |
+| `fde-f2-u2-1-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### വിശേഷണങ്ങൾ ഒരിക്കലും നിയന്ത്രണങ്ങളല്ല (Adjectives Are Not Constraints)` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-block-2.mp3` |
+| `fde-f2-u2-1-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഏഴ് സ്പെസിഫിക്കേഷൻ ഫീൽഡുകൾ` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-block-3.mp3` |
+| `fde-f2-u2-1-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-block-4.mp3` |
+| `fde-f2-u2-1-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-closing.mp3` |
+| `fde-f2-u2-1-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-alt-analogy.mp3` |
+| `fde-f2-u2-1-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-1/ml/` | `audio/fde/f2/u2-1-1/ml/fde-f2-u2-1-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ധൃതിപിടിച്ച് തിരഞ്ഞെടുത്ത മൂന്ന് ഉദാഹരണങ്ങൾ` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-hook.mp3` |
+| `fde-f2-u2-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഒരു ഉദാഹരണം യഥാർത്ഥത്തിൽ എന്താണ് പഠിപ്പിക്കുന്നത്?` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-1.mp3` |
+| `fde-f2-u2-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### എണ്ണത്തേക്കാൾ പ്രധാനം പ്രതിനിധ്യമാണ് (Representation Beats Quantity)` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-2.mp3` |
+| `fde-f2-u2-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ആളുകൾ ഒഴിവാക്കുന്ന നെഗറ്റീവ് ഉദാഹരണങ്ങൾ` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-3.mp3` |
+| `fde-f2-u2-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർഡറും റീസെൻസി ഇഫക്റ്റും (Ordering Effects)` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-4.mp3` |
+| `fde-f2-u2-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### കോൺടെക്സ്റ്റ് ബഡ്ജറ്റും മധ്യഭാഗവും (Lost in the Middle)` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-5.mp3` |
+| `fde-f2-u2-1-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-block-6.mp3` |
+| `fde-f2-u2-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-closing.mp3` |
+| `fde-f2-u2-1-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-alt-analogy.mp3` |
+| `fde-f2-u2-1-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-2/ml/` | `audio/fde/f2/u2-1-2/ml/fde-f2-u2-1-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ആത്മവിശ്വാസമുള്ള, സുന്ദരമായ, തെളിയിക്കാനാവാത്ത വാചകങ്ങൾ` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-hook.mp3` |
+| `fde-f2-u2-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഔട്ട്പുട്ടിനെ മെഷീൻ വഴി പരിശോധിക്കാൻ പാകത്തിലാക്കുക` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-block-1.mp3` |
+| `fde-f2-u2-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### സ്കീമയാണ് കോൺട്രാക്റ്റ്` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-block-2.mp3` |
+| `fde-f2-u2-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### റേഷണൽ (Rationale): ചിന്തയുടെ രേഖയല്ല, തെളിവിനെക്കുറിച്ചുള്ള അവകാശവാദം` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-block-3.mp3` |
+| `fde-f2-u2-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-block-4.mp3` |
+| `fde-f2-u2-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-closing.mp3` |
+| `fde-f2-u2-1-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-alt-analogy.mp3` |
+| `fde-f2-u2-1-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-1-3/ml/` | `audio/fde/f2/u2-1-3/ml/fde-f2-u2-1-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ഉത്തരം ഡോക്യുമെന്റിലുണ്ടായിരുന്നു, പക്ഷെ കഷ്ണം തെറ്റിപ്പോയി!` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-hook.mp3` |
+| `fde-f2-u2-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഇൻജഷൻ എന്നത് ഒരു വെറും സ്റ്റെപ്പല്ല, വലിയൊരു തീരുമാനമാണ്` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-1.mp3` |
+| `fde-f2-u2-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### അഡ്മിഷൻ എന്നത് ഒരു ഗവേണൻസ് അതിർത്തിയാണ്` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-2.mp3` |
+| `fde-f2-u2-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### സ്കാഫോൾഡിംഗ് ഒഴിവാക്കുക (Excluding the Scaffolding)` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-3.mp3` |
+| `fde-f2-u2-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ചങ്ക് ആണ് എല്ലാത്തിൻ്റെയും ഏകകം (The Unit of Everything)` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-4.mp3` |
+| `fde-f2-u2-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മൂന്ന് ചങ്കിംഗ് സ്ട്രാറ്റജികൾ` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-5.mp3` |
+| `fde-f2-u2-2-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-block-6.mp3` |
+| `fde-f2-u2-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-closing.mp3` |
+| `fde-f2-u2-2-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-alt-analogy.mp3` |
+| `fde-f2-u2-2-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-1/ml/` | `audio/fde/f2/u2-2-1/ml/fde-f2-u2-2-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — വെക്റ്റർ സ്പേസിൽ അടുത്താണ്, പക്ഷെ ഉത്തരത്തിൽ തെറ്റാണ്!` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-hook.mp3` |
+| `fde-f2-u2-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### സിമിലാരിറ്റി എന്നത് ഒരു അളവാണ്, തീരുമാനമല്ല` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-1.mp3` |
+| `fde-f2-u2-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഹൈബ്രിഡ് റീട്രീവൽ (Hybrid Retrieval): എംബെഡ്ഡിംഗ് മാത്രം പോരാതെ വരുമ്പോൾ` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-2.mp3` |
+| `fde-f2-u2-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ത്രെഷോൾഡുകളും അവ തെറ്റായി ട്യൂൺ ചെയ്യുന്നതിൻ്റെ അപകടവും` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-3.mp3` |
+| `fde-f2-u2-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### റീകോളിന് (Recall) മാറ്റാനാവാത്ത ഒരു പരിധിയുണ്ട്` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-4.mp3` |
+| `fde-f2-u2-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### പ്രിസിഷനും റീകോളും (Precision vs Recall)` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-5.mp3` |
+| `fde-f2-u2-2-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-block-6.mp3` |
+| `fde-f2-u2-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 6-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-closing.mp3` |
+| `fde-f2-u2-2-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-alt-analogy.mp3` |
+| `fde-f2-u2-2-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-2/ml/` | `audio/fde/f2/u2-2-2/ml/fde-f2-u2-2-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മറ്റെവിടെയോ വിരൽ ചൂണ്ടുന്ന തെറ്റായ സൈറ്റേഷൻ` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-hook.mp3` |
+| `fde-f2-u2-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഗ്രൗണ്ടിംഗ്: ഉത്തരം നൽകിയ രേഖകളിൽ നിന്ന് തന്നെ വരണം` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-block-1.mp3` |
+| `fde-f2-u2-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### സൈറ്റേഷൻ സാധുത: വാഗ്ദാനം പരിശോധിക്കാൻ കഴിയണം` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-block-2.mp3` |
+| `fde-f2-u2-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അബ്സ്റ്റെൻഷൻ (Abstention): രേഖകളിൽ ഉത്തരമില്ലാത്തപ്പോൾ ഒഴിഞ്ഞുനിൽക്കുക` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-block-3.mp3` |
+| `fde-f2-u2-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### വെരിഫിക്കേഷൻ: ഇത് പ്രവർത്തിക്കുന്നുവെന്ന് എങ്ങനെ അറിയാം?` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-block-4.mp3` |
+| `fde-f2-u2-2-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-block-5.mp3` |
+| `fde-f2-u2-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 7-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-closing.mp3` |
+| `fde-f2-u2-2-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-alt-analogy.mp3` |
+| `fde-f2-u2-2-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-2-3/ml/` | `audio/fde/f2/u2-2-3/ml/fde-f2-u2-2-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മെട്രിക് ഉയർന്നു, പക്ഷെ ഉൽപ്പന്നം തകർന്നു!` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-hook.mp3` |
+| `fde-f2-u2-3-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### പ്രിസിഷനും റീകോളും ചോദിക്കുന്നത് രണ്ട് ചോദ്യങ്ങളാണ്` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-block-1.mp3` |
+| `fde-f2-u2-3-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### തകരാർ കണ്ടെത്താൻ മെട്രിക് ജോഡി സഹായിക്കുന്നു` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-block-2.mp3` |
+| `fde-f2-u2-3-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### റീകോളിന് മാറ്റാനാവാത്ത ഒരു തറയുണ്ട്` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-block-3.mp3` |
+| `fde-f2-u2-3-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### റീറാങ്കിംഗ്: ന്യായീകരിക്കപ്പെടേണ്ട ഒരു തീരുമാനം` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-block-4.mp3` |
+| `fde-f2-u2-3-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-block-5.mp3` |
+| `fde-f2-u2-3-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 8-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-closing.mp3` |
+| `fde-f2-u2-3-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-alt-analogy.mp3` |
+| `fde-f2-u2-3-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-1/ml/` | `audio/fde/f2/u2-3-1/ml/fde-f2-u2-3-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — നിങ്ങൾ അധികാരം നൽകിയത് മാത്രമാണ് അത് ചെയ്തത്!` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-hook.mp3` |
+| `fde-f2-u2-3-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ടൂൾ കോൾ എന്നത് ഒരു പ്രവൃത്തിയാണ്, വെറും സന്ദേശമല്ല` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-block-1.mp3` |
+| `fde-f2-u2-3-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കുറഞ്ഞ അധികാരം എന്ന സ്കീമ തീരുമാനം (Least Privilege)` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-block-2.mp3` |
+| `fde-f2-u2-3-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഐഡംപൊട്ടൻസി: ഉദ്ദേശ്യത്തിൽ നിന്നുള്ള കീ (Intent-Derived Key)` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-block-3.mp3` |
+| `fde-f2-u2-3-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ബൗണ്ടഡ് ലൂപ്പുകളും സ്റ്റോപ്പിംഗ് കണ്ടീഷനുകളും` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-block-4.mp3` |
+| `fde-f2-u2-3-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-block-5.mp3` |
+| `fde-f2-u2-3-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 9-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-closing.mp3` |
+| `fde-f2-u2-3-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-alt-analogy.mp3` |
+| `fde-f2-u2-3-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-2/ml/` | `audio/fde/f2/u2-3-2/ml/fde-f2-u2-3-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F2.3.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f2-u2-3-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പുതിയ ഏജന്റിനെ ചേർക്കുമ്പോൾ കൂടെ വരുന്നത് ഏകോപന പ്രശ്നമാണ്!` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-hook.mp3` |
+| `fde-f2-u2-3-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ലെയർ സി: ഏജന്റുകളെക്കുറിച്ചുള്ള പ്ലാറ്റ്‌ഫോമിന്റെ നിലപാട്` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-1.mp3` |
+| `fde-f2-u2-3-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### റിയാക്ട്: തോട്ട്, ആക്ഷൻ, ഒബ്സർവേഷൻ (Thought, Action, Observation)` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-2.mp3` |
+| `fde-f2-u2-3-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### തോട്ട്-ആക്ഷൻ പൊരുത്തക്കേട് ഒരു യഥാർത്ഥ പരാജയമാണ്` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-3.mp3` |
+| `fde-f2-u2-3-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### കോൺടെക്സ്റ്റ് വളർച്ചയാണ് പ്രായോഗിക പരിധി` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-4.mp3` |
+| `fde-f2-u2-3-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മൾട്ടി-ഏജന്റ്: കൊടുക്കൽ വാങ്ങലുകൾ (The Tradeoff)` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-5.mp3` |
+| `fde-f2-u2-3-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### എം സി പി (MCP): ടൂൾ ഇന്റർഫേസുകളുടെ പുതിയ നിലവാരം` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-6.mp3` |
+| `fde-f2-u2-3-3-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-block-7.mp3` |
+| `fde-f2-u2-3-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Strand F3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-closing.mp3` |
+| `fde-f2-u2-3-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-alt-analogy.mp3` |
+| `fde-f2-u2-3-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f2/u2-3-3/ml/` | `audio/fde/f2/u2-3-3/ml/fde-f2-u2-3-3-ml-alt-examples.mp3` |
+## FDE Strand 3
+
+### Lesson: `FDE-F3.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — രാജ്യത്തിന് പുറത്തുപോകാൻ കഴിയാത്ത ഇന്റഗ്രേഷൻ` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-hook.mp3` |
+| `fde-f3-u3-1-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### പാറ്റേൺ എന്നത് പ്രോട്ടോക്കോൾ അല്ല (Pattern Is Not the Protocol)` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-1.mp3` |
+| `fde-f3-u3-1-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### സിൻക്രണസ് റിക്വസ്റ്റ്-റെസ്‌പോൺസ്: പരിധികൾ` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-2.mp3` |
+| `fde-f3-u3-1-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അസിൻക്രണസ് മെസ്സേജിംഗ് (Asynchronous Messaging)` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-3.mp3` |
+| `fde-f3-u3-1-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### പ്രധാനപ്പെട്ട പാറ്റേണുകൾ` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-4.mp3` |
+| `fde-f3-u3-1-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഇന്ത്യൻ ഇന്റഗ്രേഷൻ ഉപരിതലം (Indian Integration Surface)` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-5.mp3` |
+| `fde-f3-u3-1-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### മൂന്ന് അടരുകളുള്ള നിയമ ചട്ടക്കൂട്` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-6.mp3` |
+| `fde-f3-u3-1-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-block-7.mp3` |
+| `fde-f3-u3-1-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-closing.mp3` |
+| `fde-f3-u3-1-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-alt-analogy.mp3` |
+| `fde-f3-u3-1-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-1/ml/` | `audio/fde/f3/u3-1-1/ml/fde-f3-u3-1-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F3.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — രണ്ടാമത്തെ കൺഫർമേഷൻ` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-hook.mp3` |
+| `fde-f3-u3-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### പരാജയപ്പെടുമ്പോഴുള്ള പെരുമാറ്റത്തിന്റെ വാഗ്ദാനമാണ് കോൺട്രാക്റ്റ്` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-1.mp3` |
+| `fde-f3-u3-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഒപ്റ്റിമിസ്റ്റിക് കൺകറൻസി (Optimistic Concurrency)` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-2.mp3` |
+| `fde-f3-u3-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഔട്ട്കം എൻവലപ്പ് (Outcome Envelope)` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-3.mp3` |
+| `fde-f3-u3-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### 'എക്സാക്റ്റ്‌ലി വൺസ്' എന്നത് നിർമ്മിച്ചെടുക്കുന്ന ഒരു ഫലമാണ്` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-4.mp3` |
+| `fde-f3-u3-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഡെൽറ്റ മാറ്റങ്ങൾക്ക് പകരം ലെഡ്ജർ റെക്കോർഡുകൾ` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-5.mp3` |
+| `fde-f3-u3-1-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### റീകൺസിലിയേഷൻ (Reconciliation) ഒരു ഫീച്ചറാണ്` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-6.mp3` |
+| `fde-f3-u3-1-2-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഡിറ്റർമിനിസ്റ്റിക് കോർ, അഡ്വൈസറി എഡ്ജ് (Deterministic Core, Advisory Edge)` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-7.mp3` |
+| `fde-f3-u3-1-2-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-block-8.mp3` |
+| `fde-f3-u3-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-closing.mp3` |
+| `fde-f3-u3-1-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-alt-analogy.mp3` |
+| `fde-f3-u3-1-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-2/ml/` | `audio/fde/f3/u3-1-2/ml/fde-f3-u3-1-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F3.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — വളരെ നേരത്തെ നടന്ന പരിശോധന` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-hook.mp3` |
+| `fde-f3-u3-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഓതന്റിക്കേഷൻ എന്നത് ഒരു അവകാശവാദമാണ്, ഓതറൈസേഷൻ എന്നത് ഒരു തീരുമാനമാണ്` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-block-1.mp3` |
+| `fde-f3-u3-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### തീരുമാനം എവിടെ എടുക്കണം?` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-block-2.mp3` |
+| `fde-f3-u3-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### മൾട്ടി-ടെനൻസി (Multi-Tenancy): കോഡിൽ ഓർത്തു വെക്കേണ്ട ഒന്നല്ല` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-block-3.mp3` |
+| `fde-f3-u3-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓഡിറ്റ് ട്രയൽ സുരക്ഷയുടെ ഭാഗമാണ്` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-block-4.mp3` |
+| `fde-f3-u3-1-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-block-5.mp3` |
+| `fde-f3-u3-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — യൂണിറ്റ് 7-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-closing.mp3` |
+| `fde-f3-u3-1-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-alt-analogy.mp3` |
+| `fde-f3-u3-1-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-1-3/ml/` | `audio/fde/f3/u3-1-3/ml/fde-f3-u3-1-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ക്ലൗഡ് എന്ന് പേരിട്ട ഒരൊറ്റ ബോക്സ്` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-hook.mp3` |
+| `fde-f3-u3-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### സിസ്റ്റം അതിർത്തികൾ എന്തിനാണ്?` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-1.mp3` |
+| `fde-f3-u3-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കോഡ് വിഭജിക്കേണ്ട മാനദണ്ഡം` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-2.mp3` |
+| `fde-f3-u3-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഡിസ്ട്രിബ്യൂട്ടഡ് ഡാറ്റാ ടാക്സ് (The Distributed-Data Tax)` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-3.mp3` |
+| `fde-f3-u3-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### റീജിയൺ തിരഞ്ഞെടുപ്പ് (The Region Decision)` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-4.mp3` |
+| `fde-f3-u3-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മോഡൽ ഗേറ്റ്‌വേ പാറ്റേണും സ്റ്റേറ്റ്‌ലെസ്നസ്സും (Statelessness)` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-5.mp3` |
+| `fde-f3-u3-2-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### തകരാറുകളുടെ ആഘാതം (Blast Radius)` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-6.mp3` |
+| `fde-f3-u3-2-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-block-7.mp3` |
+| `fde-f3-u3-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-closing.mp3` |
+| `fde-f3-u3-2-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-alt-analogy.mp3` |
+| `fde-f3-u3-2-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-1/ml/` | `audio/fde/f3/u3-2-1/ml/fde-f3-u3-2-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — എല്ലാത്തിലേക്കും എത്താൻ കഴിഞ്ഞ എൻവയോൺമെന്റ്` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-hook.mp3` |
+| `fde-f3-u3-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ലാൻഡിംഗ് സോൺ: പ്രൊവിഷനിംഗ് വഴിയുള്ള ഐസൊലേഷൻ` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-1.mp3` |
+| `fde-f3-u3-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### അക്കൗണ്ടുകളാണ് പ്രാഥമിക അതിർത്തി` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-2.mp3` |
+| `fde-f3-u3-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഇഗ്രസ് പോളിസിയും ഡാറ്റാ റെസിഡൻസിയും (Egress Policy)` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-3.mp3` |
+| `fde-f3-u3-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഐഡന്റിറ്റിയാണ് സുരക്ഷാ അതിര്` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-4.mp3` |
+| `fde-f3-u3-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### കണ്ടെയ്നറുകൾ: അവ എന്ത് തരുന്നു, എന്ത് തരുന്നില്ല` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-5.mp3` |
+| `fde-f3-u3-2-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-block-6.mp3` |
+| `fde-f3-u3-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-closing.mp3` |
+| `fde-f3-u3-2-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-alt-analogy.mp3` |
+| `fde-f3-u3-2-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-2/ml/` | `audio/fde/f3/u3-2-2/ml/fde-f3-u3-2-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F3.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f3-u3-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പുനർനിർമ്മിക്കാൻ എടുത്ത ഒമ്പത് ദിവസങ്ങൾ` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-hook.mp3` |
+| `fde-f3-u3-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### പുനർനിർമ്മാണ പരീക്ഷണം (The Rebuild Test)` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-1.mp3` |
+| `fde-f3-u3-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കോഡ് എൻവയോൺമെന്റ് നിർമ്മിക്കും, ഡാറ്റ നിർമ്മിക്കില്ല!` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-2.mp3` |
+| `fde-f3-u3-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഡ്രിഫ്റ്റ് (Drift) ആണ് യഥാർത്ഥ ശത്രു` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-3.mp3` |
+| `fde-f3-u3-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### പ്ലാൻ റിവ്യൂ ചെയ്യുക (The Plan Is the Review)` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-4.mp3` |
+| `fde-f3-u3-2-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### രണ്ട് പ്രധാന നമ്പറുകൾ: RPO ഉം RTO ഉം` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-5.mp3` |
+| `fde-f3-u3-2-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### മൂന്ന് വ്യത്യസ്ത ആശയങ്ങൾ` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-6.mp3` |
+| `fde-f3-u3-2-3-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### സ്ട്രാൻഡ് F3-ന്റെ പൂർണ്ണരൂപം` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-7.mp3` |
+| `fde-f3-u3-2-3-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-block-8.mp3` |
+| `fde-f3-u3-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സ്ട്രാൻഡ് F4-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-closing.mp3` |
+| `fde-f3-u3-2-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-alt-analogy.mp3` |
+| `fde-f3-u3-2-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f3/u3-2-3/ml/` | `audio/fde/f3/u3-2-3/ml/fde-f3-u3-2-3-ml-alt-examples.mp3` |
+## FDE Strand 4
+
+### Lesson: `FDE-F4.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പൂജ്യം പോയിന്റ് ഒമ്പത് നാലും ഒന്നിനും കൊള്ളാത്ത ഫലവും` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-hook.mp3` |
+| `fde-f4-u4-1-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഉദ്ദേശിച്ച ഉപയോഗമാണ് (Intended Use) ടെസ്റ്റിന്റെ ബ്ലൂപ്രിന്റ്` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-1.mp3` |
+| `fde-f4-u4-1-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഒരു സ്കോറിന് ആവശ്യമായ മൂന്ന് മാനദണ്ഡങ്ങൾ` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-2.mp3` |
+| `fde-f4-u4-1-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അളവുകോലുകളുടെ തരംതിരിവ് (Metric Hierarchy)` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-3.mp3` |
+| `fde-f4-u4-1-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഇവാലുവേഷൻ സെറ്റ് ഒരു അസറ്റ് ആണ്` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-4.mp3` |
+| `fde-f4-u4-1-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### സത്യസന്ധമായി പരാജയപ്പെടാൻ കഴിയുന്ന ഒരു ടെസ്റ്റ് സെറ്റ് നിർമ്മിക്കുക` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-5.mp3` |
+| `fde-f4-u4-1-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### പരാജയങ്ങളിൽ നിന്ന് ടെസ്റ്റ് സെറ്റ് വളർത്തുക` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-6.mp3` |
+| `fde-f4-u4-1-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-block-7.mp3` |
+| `fde-f4-u4-1-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4.1.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-closing.mp3` |
+| `fde-f4-u4-1-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-alt-analogy.mp3` |
+| `fde-f4-u4-1-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-1/ml/` | `audio/fde/f4/u4-1-1/ml/fde-f4-u4-1-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F4.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പാസ്സായ ആവറേജ് സ്കോർ` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-hook.mp3` |
+| `fde-f4-u4-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### നാല് ഡൈമൻഷനുകൾ, രണ്ട് ഭാഗങ്ങൾ` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-block-1.mp3` |
+| `fde-f4-u4-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### അഞ്ചാമത്തെ പ്രധാന ചോദ്യം` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-block-2.mp3` |
+| `fde-f4-u4-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### എൽ എൽ എം ജഡ്ജ് (LLM Judge) ഒരു അളവുകോലാണ്` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-block-3.mp3` |
+| `fde-f4-u4-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഏജന്റുകളെ വിലയിരുത്തുമ്പോൾ: പാതയാണ് പ്രധാനം (Trajectory)` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-block-4.mp3` |
+| `fde-f4-u4-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-block-5.mp3` |
+| `fde-f4-u4-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4.1.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-closing.mp3` |
+| `fde-f4-u4-1-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-alt-analogy.mp3` |
+| `fde-f4-u4-1-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-2/ml/` | `audio/fde/f4/u4-1-2/ml/fde-f4-u4-1-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F4.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — വിജയകരമായി നടന്ന ഡിലീഷൻ` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-hook.mp3` |
+| `fde-f4-u4-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഡാറ്റ മായ്ക്കാൻ മറന്നുപോകുന്ന പാളികൾ` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-block-1.mp3` |
+| `fde-f4-u4-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഏഴ് സ്ഥലങ്ങളിൽ ജീവിക്കുന്ന ഒരു രേഖ` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-block-2.mp3` |
+| `fde-f4-u4-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### സമ്മതം (Consent) ഒരു ബൂളിയൻ വാല്യൂ അല്ല` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-block-3.mp3` |
+| `fde-f4-u4-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-block-4.mp3` |
+| `fde-f4-u4-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4.2.1-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-closing.mp3` |
+| `fde-f4-u4-1-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-alt-analogy.mp3` |
+| `fde-f4-u4-1-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-1-3/ml/` | `audio/fde/f4/u4-1-3/ml/fde-f4-u4-1-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മൂന്ന് സിഗ്നലുകൾ, ഉത്തരം കിട്ടാത്ത ഒരു ചോദ്യം` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-hook.mp3` |
+| `fde-f4-u4-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഓരോ സിഗ്നലും എന്തിനുവേണ്ടിയാണ്?` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-block-1.mp3` |
+| `fde-f4-u4-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കോറിലേഷൻ ഐ ഡി കരാർ (Correlation Contract)` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-block-2.mp3` |
+| `fde-f4-u4-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### പത്ത് പ്രധാന ചോദ്യങ്ങളുടെ ലിസ്റ്റ്` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-block-3.mp3` |
+| `fde-f4-u4-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### യൂസർമാർക്ക് അനുഭവപ്പെടുന്ന കാര്യങ്ങളിൽ അലേർട്ട് വെക്കുക` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-block-4.mp3` |
+| `fde-f4-u4-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-block-5.mp3` |
+| `fde-f4-u4-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4.2.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-closing.mp3` |
+| `fde-f4-u4-2-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-alt-analogy.mp3` |
+| `fde-f4-u4-2-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-1/ml/` | `audio/fde/f4/u4-2-1/ml/fde-f4-u4-2-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — തനിയെ പരിഹരിക്കപ്പെട്ട ടിക്കറ്റ്` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-hook.mp3` |
+| `fde-f4-u4-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### റിലീസ് എന്നത് ഒരു സംഭവമല്ല, ഒരു ഐഡന്റിറ്റിയാണ്` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-block-1.mp3` |
+| `fde-f4-u4-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### റിലീസ് ഗേറ്റുകൾ (Release Gates)` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-block-2.mp3` |
+| `fde-f4-u4-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### വിസമ്മതിക്കുന്ന ഗേറ്റുകൾ (Gates That Refuse)` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-block-3.mp3` |
+| `fde-f4-u4-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഡിപ്ലോയ്മെന്റ് വേറെ, റിലീസ് വേറെ` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-block-4.mp3` |
+| `fde-f4-u4-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-block-5.mp3` |
+| `fde-f4-u4-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 4.2.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-closing.mp3` |
+| `fde-f4-u4-2-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-alt-analogy.mp3` |
+| `fde-f4-u4-2-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-2/ml/` | `audio/fde/f4/u4-2-2/ml/fde-f4-u4-2-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F4.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f4-u4-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — തെറ്റായ അനുമാനം വരുത്തിവെച്ച ആപത്ത്` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-hook.mp3` |
+| `fde-f4-u4-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### കാരണത്തിന് മുൻപ് വ്യാപ്തി മനസ്സിലാക്കുക (Scope Before Cause)` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-block-1.mp3` |
+| `fde-f4-u4-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### പരിഹരിക്കുന്നതിന് മുൻപ് സിദ്ധാന്തങ്ങൾ പരിശോധിക്കുക` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-block-2.mp3` |
+| `fde-f4-u4-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഒരു ഇൻസിഡന്റ് സത്യസന്ധമായി ക്ലോസ് ചെയ്യുക` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-block-3.mp3` |
+| `fde-f4-u4-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-block-4.mp3` |
+| `fde-f4-u4-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സ്ട്രാൻഡ് F4-ന്റെ പൂർണ്ണരൂപം` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-closing.mp3` |
+| `fde-f4-u4-2-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-alt-analogy.mp3` |
+| `fde-f4-u4-2-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f4/u4-2-3/ml/` | `audio/fde/f4/u4-2-3/ml/fde-f4-u4-2-3-ml-alt-examples.mp3` |
+## FDE Strand 5
+
+### Lesson: `FDE-F5.1.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ഒമ്പത് രേഖകളും ഒരൊറ്റ വിവരണവും` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-hook.mp3` |
+| `fde-f5-u5-1-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### എന്തിനെയാണ് തെളിവായി കാണേണ്ടത്?` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-1.mp3` |
+| `fde-f5-u5-1-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### നാല് ലേബലുകൾ (The Four Labels)` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-2.mp3` |
+| `fde-f5-u5-1-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അഭിപ്രായങ്ങളെ തെളിവുകളാക്കി മാറ്റുന്ന മൂന്ന് ചോദ്യങ്ങൾ` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-3.mp3` |
+| `fde-f5-u5-1-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### കസ്റ്റമർ പറയുന്ന നിയമങ്ങൾ എപ്പോഴും യഥാർത്ഥ നിയന്ത്രണങ്ങളാകണമെന്നില്ല` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-4.mp3` |
+| `fde-f5-u5-1-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ചോദ്യങ്ങൾ ചോദിക്കേണ്ട ശൈലി` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-5.mp3` |
+| `fde-f5-u5-1-1-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### വേദന കൃത്യമായി അളക്കുക` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-6.mp3` |
+| `fde-f5-u5-1-1-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-block-7.mp3` |
+| `fde-f5-u5-1-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.1.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-closing.mp3` |
+| `fde-f5-u5-1-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-alt-analogy.mp3` |
+| `fde-f5-u5-1-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-1/ml/` | `audio/fde/f5/u5-1-1/ml/fde-f5-u5-1-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.1.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — എല്ലാവരും യോജിച്ച ആ പ്രോസസ്സ് മാപ്പ്` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-hook.mp3` |
+| `fde-f5-u5-1-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### സമയം എവിടെയാണ് ഒളിച്ചിരിക്കുന്നത്?` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-1.mp3` |
+| `fde-f5-u5-1-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഒരു നല്ല മാപ്പിൽ ഉണ്ടാകേണ്ട നാല് കാര്യങ്ങൾ` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-2.mp3` |
+| `fde-f5-u5-1-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ബാച്ചിംഗ് (Batching) എന്നത് ഒരു തീരുമാനമാണ്` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-3.mp3` |
+| `fde-f5-u5-1-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### തടസ്സവും മാറ്റങ്ങളും (The Constraint and the Delta)` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-4.mp3` |
+| `fde-f5-u5-1-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മൂന്ന് തരം മാപ്പുകൾ` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-5.mp3` |
+| `fde-f5-u5-1-2-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### മാറ്റങ്ങളുടെ വ്യാപ്തി നിർണ്ണയിക്കുക` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-6.mp3` |
+| `fde-f5-u5-1-2-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-block-7.mp3` |
+| `fde-f5-u5-1-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.1.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-closing.mp3` |
+| `fde-f5-u5-1-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-alt-analogy.mp3` |
+| `fde-f5-u5-1-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-2/ml/` | `audio/fde/f5/u5-1-2/ml/fde-f5-u5-1-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.1.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-1-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — എല്ലാം അളന്നു, പക്ഷെ ഒന്നും മാറിയില്ല` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-hook.mp3` |
+| `fde-f5-u5-1-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### മൂന്ന് തരം മാനദണ്ഡങ്ങൾ` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-block-1.mp3` |
+| `fde-f5-u5-1-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഉപയോഗപ്രദമായ ഒരു മാനദണ്ഡത്തിന്റെ നാല് ഗുണങ്ങൾ` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-block-2.mp3` |
+| `fde-f5-u5-1-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### പൂർത്തിയായി (Done) എന്നതിന്റെ നിർവ്വചനം` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-block-3.mp3` |
+| `fde-f5-u5-1-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### സ്കോപ്പിന്റെ മൂന്ന് മേഖലകൾ (Scope as Three Zones)` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-block-4.mp3` |
+| `fde-f5-u5-1-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-block-5.mp3` |
+| `fde-f5-u5-1-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — യൂണിറ്റ് 10 പൂർത്തിയാകുന്നു` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-closing.mp3` |
+| `fde-f5-u5-1-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-alt-analogy.mp3` |
+| `fde-f5-u5-1-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-1-3/ml/` | `audio/fde/f5/u5-1-3/ml/fde-f5-u5-1-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.2.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-2-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ഒരൊറ്റ സ്ലൈഡ്, മൂന്ന് വ്യത്യസ്ത വ്യാഖ്യാനങ്ങൾ` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-hook.mp3` |
+| `fde-f5-u5-2-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### നാല് തരം കേൾവിക്കാരും അവരുടെ ചോദ്യങ്ങളും` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-block-1.mp3` |
+| `fde-f5-u5-2-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഒരു വസ്തുതാ ശേഖരം, നാല് തിരഞ്ഞെടുപ്പുകൾ (One Fact Set, Four Framings)` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-block-2.mp3` |
+| `fde-f5-u5-2-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ക്രോസ്-ഓഡിയൻസ് പരീക്ഷണം (The Cross-Audience Test)` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-block-3.mp3` |
+| `fde-f5-u5-2-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### "അറിയില്ല" എന്ന് അന്തസ്സോടെ പറയുക` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-block-4.mp3` |
+| `fde-f5-u5-2-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-block-5.mp3` |
+| `fde-f5-u5-2-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.2.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-closing.mp3` |
+| `fde-f5-u5-2-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-alt-analogy.mp3` |
+| `fde-f5-u5-2-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-2-1/ml/` | `audio/fde/f5/u5-2-1/ml/fde-f5-u5-2-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.2.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-2-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ആരും എഴുതിവെക്കാത്ത ആ ചെറിയ മാറ്റം` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-hook.mp3` |
+| `fde-f5-u5-2-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഓരോ എതിർപ്പും ഒരു താത്പര്യത്തിന്റെ പ്രതിഫലനമാണ്` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-block-1.mp3` |
+| `fde-f5-u5-2-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### തർക്കങ്ങളില്ലാതെ 'നോ' പറയുന്ന നാല് ഘട്ടങ്ങൾ` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-block-2.mp3` |
+| `fde-f5-u5-2-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഒരിക്കലും ചെയ്യാൻ പാടില്ലാത്ത വിട്ടുവീഴ്ചകൾ` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-block-3.mp3` |
+| `fde-f5-u5-2-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓരോ മാറ്റവും ചിലത് വാങ്ങുന്നു അല്ലെങ്കിൽ കടം വെക്കുന്നു` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-block-4.mp3` |
+| `fde-f5-u5-2-2-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-block-5.mp3` |
+| `fde-f5-u5-2-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.2.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-closing.mp3` |
+| `fde-f5-u5-2-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-alt-analogy.mp3` |
+| `fde-f5-u5-2-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-2-2/ml/` | `audio/fde/f5/u5-2-2/ml/fde-f5-u5-2-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.2.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-2-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ആവിയായിപ്പോയ ലാഭക്കണക്കുകൾ` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-hook.mp3` |
+| `fde-f5-u5-2-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### നാല് തരം മൂല്യങ്ങൾ, നാല് തരം തെളിവുകൾ` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-block-1.mp3` |
+| `fde-f5-u5-2-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഓരോ നേട്ടത്തിനും ഒരു അളവുകാരൻ വേണം` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-block-2.mp3` |
+| `fde-f5-u5-2-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അളക്കലുകൾ തമ്മിലുള്ള പാലം (The Bridge)` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-block-3.mp3` |
+| `fde-f5-u5-2-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഒരു കോളവും വെറുതെ പൂരിപ്പിക്കരുത്` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-block-4.mp3` |
+| `fde-f5-u5-2-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-block-5.mp3` |
+| `fde-f5-u5-2-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — യൂണിറ്റ് 11 പൂർത്തിയാകുന്നു` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-closing.mp3` |
+| `fde-f5-u5-2-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-alt-analogy.mp3` |
+| `fde-f5-u5-2-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-2-3/ml/` | `audio/fde/f5/u5-2-3/ml/fde-f5-u5-2-3-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.3.1`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-3-1-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — അൻപത്തിമൂന്ന് ടെസ്റ്റുകളും പാസ്സായി, പക്ഷെ ആർക്കും ലോഗിൻ ചെയ്യാൻ കഴിഞ്ഞില്ല!` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-hook.mp3` |
+| `fde-f5-u5-3-1-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### മൂന്ന് തട്ടുകളിലെ വാലിഡേഷൻ` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-block-1.mp3` |
+| `fde-f5-u5-3-1-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### സിസ്റ്റം അതിർത്തികളിൽ (Seams) എന്തിനാണ് തകരാറുകൾ കൂടുന്നത്?` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-block-2.mp3` |
+| `fde-f5-u5-3-1-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഏഴ് ഘട്ടങ്ങളുള്ള ഇന്റഗ്രേഷൻ പരിശോധന (Seven-Point Integration Pass)` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-block-3.mp3` |
+| `fde-f5-u5-3-1-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഇനിയും പരീക്ഷിക്കാത്തവയുടെ ലിസ്റ്റ് (Unverified List) ഒരു ബഹുമതിയാണ്` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-block-4.mp3` |
+| `fde-f5-u5-3-1-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-block-5.mp3` |
+| `fde-f5-u5-3-1-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.3.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-closing.mp3` |
+| `fde-f5-u5-3-1-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-alt-analogy.mp3` |
+| `fde-f5-u5-3-1-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-3-1/ml/` | `audio/fde/f5/u5-3-1/ml/fde-f5-u5-3-1-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.3.2`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-3-2-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ഒന്നും തെറ്റാതിരുന്നിട്ടും ഒന്നും തീരുമാനിക്കപ്പെടാതെ പോയ ആ മികച്ച ഡെമോ` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-hook.mp3` |
+| `fde-f5-u5-3-2-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഡെമോൺസ്ട്രേഷൻ എന്നാൽ ഒരു ശക്തമായ വാദമാണ്` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-block-1.mp3` |
+| `fde-f5-u5-3-2-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### കാണിക്കേണ്ട ആ ഒറ്റ വഴി` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-block-2.mp3` |
+| `fde-f5-u5-3-2-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### തകരാറുകൾ വരുമ്പോൾ പറയേണ്ട ആ സുവർണ്ണ വാക്യം` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-block-3.mp3` |
+| `fde-f5-u5-3-2-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-block-4.mp3` |
+| `fde-f5-u5-3-2-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠം 5.3.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-closing.mp3` |
+| `fde-f5-u5-3-2-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-alt-analogy.mp3` |
+| `fde-f5-u5-3-2-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-3-2/ml/` | `audio/fde/f5/u5-3-2/ml/fde-f5-u5-3-2-ml-alt-examples.mp3` |
+### Lesson: `FDE-F5.3.3`
+
+| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| `fde-f5-u5-3-3-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ആർക്കും വിശദീകരിക്കാൻ കഴിയാത്ത ആ കോൺഫിഗറേഷൻ` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-hook.mp3` |
+| `fde-f5-u5-3-3-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### കൈമാറ്റം ചെയ്യപ്പെടേണ്ട നാല് കാര്യങ്ങൾ` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-1.mp3` |
+| `fde-f5-u5-3-3-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### 'വൈ രജിസ്റ്റർ' (The Why Register)` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-2.mp3` |
+| `fde-f5-u5-3-3-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഓണർ ടെസ്റ്റ് (The Owner Test)` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-3.mp3` |
+| `fde-f5-u5-3-3-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### പുതിയൊരു ദിശ നൽകുന്ന റിട്രോസ്പെക്റ്റീവ്` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-4.mp3` |
+| `fde-f5-u5-3-3-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### പ്രൊജക്റ്റ് ക്ലോസ് ചെയ്യുമ്പോൾ ബാക്കിവെക്കേണ്ട സത്യസന്ധത` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-5.mp3` |
+| `fde-f5-u5-3-3-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### നമ്മുടെ മുഴുവൻ പഠനയാത്രയുടെ കാതൽ` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-6.mp3` |
+| `fde-f5-u5-3-3-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### ഓർക്കേണ്ട പ്രധാന തത്വം` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-block-7.mp3` |
+| `fde-f5-u5-3-3-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — പാഠ്യപദ്ധതി പൂർത്തിയാകുന്നു` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-closing.mp3` |
+| `fde-f5-u5-3-3-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-alt-analogy.mp3` |
+| `fde-f5-u5-3-3-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f5/u5-3-3/ml/` | `audio/fde/f5/u5-3-3/ml/fde-f5-u5-3-3-ml-alt-examples.mp3` |
+## FDE Strand 1
+
 ### Lesson: `FDE-F1.1.1`
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
