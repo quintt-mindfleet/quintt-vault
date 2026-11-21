@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 6
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 4, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.2.3_Grounded-Generation-and-Citations.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.2.3: Grounded Generation and Citations
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 4, Lesson 3 — Grounded Generation and Citations. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.2.3: Grounded Generation and Citations
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 4, Lesson 3 — Grounded Generation and Citations. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -120,7 +123,7 @@ Here are three ungrounded generation failures from production systems.
 
 **Example 1: The real citation, fabricated claim.** A legal research platform deployed a retrieval-augmented generation system over court filings. A user asked "What was the ruling in Case X?" The system returned: "The ruling in Case X was that the contract was voidable under Section 13 of the Indian Contract Act, as cited in the judgment." The citation was real — Section 13 was cited in the judgment. But Section 13 was about consideration, not about voidability. The model fabricated the claim and attached a real citation to make it look grounded. The user, seeing a real citation, assumed the claim was accurate. The failure was only detected when a lawyer checked the cited section against the claim.
 
-**Example 2: The invented citation.** A product support platform deployed a retrieval-augmented chatbot over its documentation. A user asked "How do I configure the API gateway?" The chatbot returned: "To configure the API gateway, navigate to Settings > API Gateway > Advanced Configuration, as described in Section 12.3 of the Admin Guide." There was no Section 12.3 in the retrieved context. The model invented a section number to make the answer look grounded. The user, seeing a specific section reference, assumed it was real and spent time looking for a section that did not exist.
+**Example 2: The invented citation.** A product support platform deployed a retrieval-augmented chatbot over its documentation. A user asked "How do I configure the A P I gateway?" The chatbot returned: "To configure the A P I gateway, navigate to Settings > A P I Gateway > Advanced Configuration, as described in Section 12.3 of the Admin Guide." There was no Section 12.3 in the retrieved context. The model invented a section number to make the answer look grounded. The user, seeing a specific section reference, assumed it was real and spent time looking for a section that did not exist.
 
 **Example 3: The parametric leak.** A financial analysis platform deployed a retrieval-augmented generation system over financial reports. A user asked "What was Company Y's revenue growth in Q3 2025?" The retrieved chunks were from Company Y's Q3 2024 report, which did not contain 2025 data. The model, instead of abstaining, generated a plausible revenue growth figure from its parametric memory — a figure that sounded realistic but was not based on any retrieved data. The user received a confident, specific number that was fabricated. The failure was only detected when an analyst compared the generated figure against the actual Q3 2025 report, which the system had not retrieved.
 

@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 4
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.1_Logs-Metrics-and-Traces.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F4.2.1: Logs, Metrics and Traces
 
-> **What this script does:** Voice tutor teaching FDE Strand F4, Unit 9, Lesson 1 — Logs, Metrics and Traces. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F4.2.1: Logs, Metrics and Traces
+
+> **What this script does:** Voice tutor teaching F D E Strand F4, Unit 9, Lesson 1 — Logs, Metrics and Traces. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -30,7 +33,7 @@ A tutor service starts failing for a subset of learners. The team has telemetry 
 
 | Signal | What it showed |
 |---|---|
-| **Metrics** | HTTP 500 rate rose from 0.2% to 4.1% over eleven minutes; p95 latency up 300 ms |
+| **Metrics** | H T T P 500 rate rose from 0.2% to 4.1% over eleven minutes; p95 latency up 300 ms |
 | **Logs** | `ERROR upstream_model_call_failed` — 1,843 occurrences, stack trace identical every time |
 | **Traces** | 412 sampled traces with the failing span: the model gateway call, timing out at 30 seconds |
 

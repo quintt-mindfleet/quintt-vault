@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 3, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.3_Structured-Outputs-and-Rationale.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.1.3: Structured Outputs and Rationale
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 3, Lesson 3 — Structured Outputs and Rationale. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.1.3: Structured Outputs and Rationale
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 3, Lesson 3 — Structured Outputs and Rationale. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -32,16 +35,8 @@ Every sentence is well-formed. Read it twice and you will notice something: ther
 
 Now the same case, structured:
 
-```json
-{
-  "finding": "retention_period_exceeded",
-  "evidence_field": "records_retained_after_retention_date",
-  "confidence": "high",
-  "recommended_action": "escalate_to_dpo",
-  "requires_human_review": true,
-  "basis": "the case record states 18 months retained against a 12-month policy"
-}
-```
+> *(Audio walkthrough)*: In structured outputs: the model emits a validated J SON object with explicit fields for finding, evidence field, and recommended action.
+
 
 The second version is less impressive prose and vastly more useful. You can validate it against a schema. You can count how often confidence high accompanies thin evidence. You can route requires_human_review true to a queue. You can assert in a test that evidence_field names a field that exists in the input.
 
@@ -62,21 +57,8 @@ A system whose output cannot be validated has no way to fail loudly. It fails qu
 
 Declare the output shape once, in code, in a form the runtime can enforce:
 
-```json
-{
-  "type": "object",
-  "required": ["finding", "evidence_field", "confidence", "recommended_action", "requires_human_review", "basis"],
-  "additionalProperties": false,
-  "properties": {
-    "finding":            { "enum": ["retention_period_exceeded", "consent_missing", "transfer_unmapped", "none_identified"] },
-    "evidence_field":     { "type": "string", "minLength": 1 },
-    "confidence":         { "enum": ["high", "medium", "low"] },
-    "recommended_action": { "enum": ["escalate_to_dpo", "request_evidence", "close_no_action"] },
-    "requires_human_review": { "type": "boolean" },
-    "basis":              { "type": "string", "minLength": 1, "maxLength": 400 }
-  }
-}
-```
+> *(Audio walkthrough)*: In structured outputs: the model emits a validated J SON object with explicit fields for finding, evidence field, and recommended action.
+
 
 Five design decisions in that schema, each of them a decision you must make consciously.
 

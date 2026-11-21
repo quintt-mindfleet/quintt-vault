@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 6
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.3_Infrastructure-as-Code-and-Resilience.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.2.3: Infrastructure as Code and Resilience
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 7, Lesson 3 — Infrastructure as Code and Resilience. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.2.3: Infrastructure as Code and Resilience
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 7, Lesson 3 — Infrastructure as Code and Resilience. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -151,7 +154,7 @@ Every one of those is a question you will be asked by an enterprise customer's a
 
 The hook's team had a runbook, a standby, and confidence. What they did not have was a completed reconstruction, so the three hand-made resources were invisible until the system needed them — and the nine days were spent discovering a definition that had never been true.
 
-That is the whole of Strand F3 in one sentence. Every chapter asked the same question in a different register: is this claim checkable? A claim with an artefact behind it survives an enterprise review; a claim without one is a promise, and promises are what the FDE role exists to replace.
+That is the whole of Strand F3 in one sentence. Every chapter asked the same question in a different register: is this claim checkable? A claim with an artefact behind it survives an enterprise review; a claim without one is a promise, and promises are what the F D E role exists to replace.
 
 ### Closing — What to Think About Before Strand F4
 

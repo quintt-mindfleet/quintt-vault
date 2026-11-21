@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 2
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 3, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.2_Examples-and-Context.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.1.2: Examples and Context
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 3, Lesson 2 — Examples and Context. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.1.2: Examples and Context
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 3, Lesson 2 — Examples and Context. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -63,11 +66,8 @@ Boundary pairs do more work than typical examples per token spent. If you can on
 
 A positive example says "this is a bug." A negative example says "this is not a bug, even though it resembles one."
 
-```text
-Positive: "Button does nothing on click" → bug
-Negative: "Button does nothing on click — please make it open the report
-           in a new tab instead" → feature_request
-```
+> *(Audio walkthrough)*: In in-context examples: we supply the model with positive and negative few-shot examples so it learns to differentiate between bugs and feature requests.
+
 
 The second carries the discriminating feature — an explicit request for different behaviour — that the first cannot express. Without negatives, the model generalises from surface form, because surface form is all it has been shown.
 

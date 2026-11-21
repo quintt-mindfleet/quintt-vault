@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 2
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 6, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.2_Reliability-and-Contracts.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.1.2: Reliability and Contracts
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 6, Lesson 2 — Reliability and Contracts. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.1.2: Reliability and Contracts
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 6, Lesson 2 — Reliability and Contracts. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -76,11 +79,8 @@ There are two ways to handle two simultaneous writers, and only one is acceptabl
 
 Pessimistic locking holds a lock while a writer thinks. It is correct, and it does not scale into a mobile client that may never come back. Optimistic concurrency carries a version with the record. A write states the version it read; the system accepts only if the record is still at that version.
 
-```text
-POST /dispatches/D-4471/confirm   { "expected_version": 7 }
-  → 200 OK, version now 8        (accepted)
-  → 409 CONFLICT, version is 9   (someone else acted first)
-```
+> *(Audio walkthrough)*: In versioning and concurrency control: update requests supply an expected version header, ensuring two workers do not overwrite each other's changes.
+
 
 The second response is the valuable one. It converts a silent overwrite into an explicit conflict that a human or a policy can resolve — which is why the platform treats version pinning as a governance gate rather than a concurrency optimisation. A dispatch approval that overwrites a concurrent override has not merely lost data; it has lost the record of a decision someone made.
 
@@ -126,11 +126,8 @@ Two further requirements that are easy to miss. The key must be recorded atomica
 
 Some effects cannot be made idempotent directly: decrementing a counter, appending to a journal, firing an action in the physical world. The standard remedy is to convert the operation from a delta into a decision recorded once:
 
-```text
-Fragile:   stock = stock - 1                    (repeat = two decrements)
-Reliable:  record_confirmation(order_id, key)   (repeat = rejected, no decrement)
-           then apply the change exactly once from the decision
-```
+> *(Audio walkthrough)*: In a fragile non-idempotent operation: repeating 'stock = stock minus one' double-decrements inventory; a robust implementation uses idempotency keys to guarantee at-most-once mutation.
+
 
 This is why financial systems keep immutable records and derive balances, rather than mutating a balance in place. The record is the truth; the balance is a projection. A repeat can add a second record attempt and be refused, but it cannot silently alter a number the truth was computed from.
 
@@ -148,14 +145,14 @@ A system is only as reliable as its least predictable component. If a non-determ
 
 The platform's answer is a boundary:
 
-> **Operational mutations must be deterministic, executed only through approved endpoints. AI surfaces are read-only advisors; any mutation they propose must be routed through a deterministic API with explicit policy and audit.**
+> **Operational mutations must be deterministic, executed only through approved endpoints. A I surfaces are read-only advisors; any mutation they propose must be routed through a deterministic A P I with explicit policy and audit.**
 
 | Layer | May do | May not do |
 |---|---|---|
 | **Deterministic core** | Mutate operational and financial state, via versioned approved endpoints | Invoke a model in the compute path |
 | **Advisory edge** | Read, suggest, rank, draft, orchestrate | Write operational state directly |
 
-Four consequences follow, and each is a reliability property rather than an AI property. The core is replayable. The edge is cheap to change. The audit is decidable — every mutation has a deterministic cause you can name. And failure is attributable — when the edge is wrong, the core still contains a valid record of what it was asked to do.
+Four consequences follow, and each is a reliability property rather than an A I property. The core is replayable. The edge is cheap to change. The audit is decidable — every mutation has a deterministic cause you can name. And failure is attributable — when the edge is wrong, the core still contains a valid record of what it was asked to do.
 
 This is the same separation F2.3.2 arrived at from a safety direction. When three independent arguments produce the same architecture, that is usually a sign it is load-bearing.
 

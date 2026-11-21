@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 5
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 2, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.2_Async-and-Production-Hygiene.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F1.2.2: Async and Production Hygiene
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F1.2.2: Async and Production Hygiene
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -30,7 +33,7 @@ In the last lesson, your endpoint promised the right things — the right status
 
 Throughput. Not correctness — correctness is done. Throughput under load.
 
-Here's the scenario: your endpoint calls a downstream dependency — a model provider, a database, another API. Each call takes 100 milliseconds. You receive 100 requests. If you process them one at a time, that's 10 seconds total. But if you process them concurrently — overlapping the waiting — it's roughly 100 milliseconds total. The ratio is 100x. That ratio is the entire reason async exists.
+Here's the scenario: your endpoint calls a downstream dependency — a model provider, a database, another A P I. Each call takes 100 milliseconds. You receive 100 requests. If you process them one at a time, that's 10 seconds total. But if you process them concurrently — overlapping the waiting — it's roughly 100 milliseconds total. The ratio is 100x. That ratio is the entire reason async exists.
 
 But async is also where things go catastrophically wrong. One blocking call in an async handler doesn't just slow down one request — it stalls every request in the entire process. The event loop is a single lane. One car blocking the lane stops everyone.
 
@@ -41,7 +44,7 @@ But async is also where things go catastrophically wrong. One blocking call in a
 
 These are not the same thing, and confusing them leads to bad architecture decisions.
 
-**Concurrency** is overlapping the waiting periods of multiple tasks. One task is waiting for a database response, so the system switches to another task that's waiting for an API response. The machine isn't idle while work is outstanding. But — crucially — only one task is actually running at any given instant. The tasks are interleaved, not simultaneously executed.
+**Concurrency** is overlapping the waiting periods of multiple tasks. One task is waiting for a database response, so the system switches to another task that's waiting for an A P I response. The machine isn't idle while work is outstanding. But — crucially — only one task is actually running at any given instant. The tasks are interleaved, not simultaneously executed.
 
 **Parallelism** is executing multiple computations simultaneously on separate cores. Two tasks are genuinely running at the same time, on different CPU cores.
 
@@ -53,19 +56,11 @@ The rule: async is for I/O. CPU-bound work needs threads or processes. Classify 
 
 This is the most important thing to understand about async. The event loop is cooperative — it runs one task at a time, and it can only switch tasks when the current task yields. If a task never yields — if it does a blocking operation like `time.sleep()` or a synchronous file read — the event loop never gets a chance to switch. Every other task stalls.
 
-```python
-# WRONG: blocking call inside async — stalls everything
-async def handler():
-    time.sleep(0.1)  # This blocks the entire event loop
-    await call_database()
-```
+> *(Audio walkthrough)*: In asynchronous code, a blocking call like `time.sleep` freezes the entire event loop; the proper approach is using `asyncio.sleep` which yields control back to the event loop.
 
-```python
-# RIGHT: non-blocking — yields control back to the event loop
-async def handler():
-    await asyncio.sleep(0.1)  # This yields, letting other tasks run
-    await call_database()
-```
+
+> *(Audio walkthrough)*: A non-blocking asynchronous call yields control, allowing concurrent background tasks to execute without interruption.
+
 
 The difference is invisible at one request per second. It's fatal at a hundred. A single `time.sleep()` call inside an async handler takes your throughput from "concurrent" to "sequential" — and worse, because the blocking call also prevents all other requests from even starting.
 
@@ -73,13 +68,8 @@ The difference is invisible at one request per second. It's fatal at a hundred. 
 
 Here's the counterintuitive part. Firing a hundred simultaneous calls at one dependency is not a throughput strategy. It's an outage you're sending to a partner.
 
-```python
-sem = asyncio.Semaphore(10)
+> *(Audio walkthrough)*: Using an asynchronous semaphore: we cap concurrent calls to a maximum of ten, protecting downstream services from being overwhelmed.
 
-async def bounded(call):
-    async with sem:
-        return await call()
-```
 
 A semaphore of ten says: at most ten in flight, the rest queue. You choose the number based on the dependency's documented capacity and your own connection pool — not on how fast you'd like to go.
 
@@ -87,7 +77,7 @@ Unbounded fan-out produces three specific problems, in this order: the dependenc
 
 ### Timeouts, Retries and the Idempotency Key
 
-Every outbound call needs a timeout. The default timeout in many HTTP clients is no timeout — a call to a dependency that's stopped responding but not closed its connection will hang until the OS gives up, which can be minutes.
+Every outbound call needs a timeout. The default timeout in many H T T P clients is no timeout — a call to a dependency that's stopped responding but not closed its connection will hang until the OS gives up, which can be minutes.
 
 Timeouts are three numbers, not one:
 
@@ -115,14 +105,8 @@ That last row is the one that bites. A read timeout doesn't mean the server did 
 
 The fix: an **idempotency key**. The client generates a unique value per logical operation, sends it in a header, and the server records it. A repeat with the same key returns the original result instead of performing the operation again.
 
-```python
-def create_case(payload, idempotency_key: str):
-    if (previous := store.get(idempotency_key)):
-        return previous                    # replay the original answer
-    result = _do_create(payload)
-    store.put(idempotency_key, result)
-    return result
-```
+> *(Audio walkthrough)*: In the idempotency function: if the request key is already in our store, we return the cached response, preventing accidental duplicate creations.
+
 
 The key must be recorded **atomically with the effect** — a key written after the create can be lost in a crash between the two. And it must be scoped to the operation and the caller, not global.
 
@@ -169,7 +153,7 @@ Three questions:
 
 1. Why is concurrency different from parallelism? When does async help and when does it not?
 2. Why must your timeout be shorter than your caller's? What happens when it isn't?
-3. What's an idempotency key, and why does it make retries safe? Which HTTP method is NOT idempotent by specification?
+3. What's an idempotency key, and why does it make retries safe? Which H T T P method is NOT idempotent by specification?
 
 Before Lesson 6 — Model Internals and Selection — think about this: you can now keep a promise under load. The last chapter in this strand is about the component you're keeping it with — what actually differs between the models you'll be asked to choose between, and how to defend that choice when the bill arrives.
 
@@ -201,16 +185,10 @@ The rule: if the work involves waiting — for water to boil, for a customer to 
 
 Here are two real retry storms, and what would have prevented each one.
 
-**Example 1: The synchronized retry.** A fintech platform used an AI model to classify transaction categories. Their endpoint had a retry policy: on failure, wait one second and retry. The model provider had a brief outage — 42 seconds. During that window, every request failed and retried after exactly one second. All the clients — hundreds of them — were retrying in lockstep. At the one-second mark, every client sent a retry simultaneously. The model provider, already degraded, received a burst of retries that was larger than its normal traffic. The outage lasted 42 seconds but took 8 minutes to recover, because the retries kept hitting the recovering provider and knocking it back down. The fix: full jitter — randomize the retry delay across a window instead of using a fixed one-second delay. Instead of all clients retrying at the same instant, they retry across a spread-out window. The burst becomes a slope.
+**Example 1: The synchronized retry.** A fintech platform used an A I model to classify transaction categories. Their endpoint had a retry policy: on failure, wait one second and retry. The model provider had a brief outage — 42 seconds. During that window, every request failed and retried after exactly one second. All the clients — hundreds of them — were retrying in lockstep. At the one-second mark, every client sent a retry simultaneously. The model provider, already degraded, received a burst of retries that was larger than its normal traffic. The outage lasted 42 seconds but took 8 minutes to recover, because the retries kept hitting the recovering provider and knocking it back down. The fix: full jitter — randomize the retry delay across a window instead of using a fixed one-second delay. Instead of all clients retrying at the same instant, they retry across a spread-out window. The burst becomes a slope.
 
-```python
-# Wrong: everyone retries at the same instant
-await asyncio.sleep(1)
+> *(Audio walkthrough)*: When retrying failed requests, having all clients retry simultaneously causes a thundering herd; the resilient strategy is exponential backoff with full jitter.
 
-# Right: exponential growth with full jitter
-delay = random.uniform(0, min(cap, base * 2 ** attempt))
-await asyncio.sleep(delay)
-```
 
 **Example 2: The retried validation error.** A healthcare platform's endpoint validated patient records before processing. A bug in the upstream system sent malformed records — missing `patient_id` — with a `400` status. The retry policy retried on `400`. So every malformed record was retried three times, each time failing with the same `400`. The upstream system kept sending malformed records, the endpoint kept retrying, and the queue grew until the endpoint ran out of memory. The fix: never retry `400` or `422`. The request is wrong. It will be wrong again. Retrying a validation error is like retrying a math exam you failed — you need to study, not retake it immediately.
 

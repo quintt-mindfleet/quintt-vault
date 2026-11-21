@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 9
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 5, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.3_ReAct-Multi-Agent-and-MCP.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.3.3: ReAct, Multi-Agent and MCP
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 5, Lesson 3 — ReAct, Multi-Agent and MCP. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.3.3: ReAct, Multi-Agent and MCP
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 5, Lesson 3 — ReAct, Multi-Agent and MCP. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -47,11 +50,8 @@ This is a real decision, not a rhetorical one. If the loop state — the history
 
 The ReAct pattern interleaves reasoning traces with actions: Thought — what I am doing; Action — what I will call; Observation — what the tool returned.
 
-```
-Thought: The customer's refund is eligible. I need to check the order history.
-Action: lookup_orders(customer_id="C-123")
-Observation: [3 orders, 2 refundable]
-```
+> *(Audio walkthrough)*: In the ReAct loop: the agent reasons through a Thought, takes a Tool Action, observes the execution result, and produces the final answer.
+
 
 The critical requirement is that the Thought and Action are paired — the action must correspond to the reasoning that preceded it. A Thought that says "I need to check refund eligibility" followed by an Action that issues a refund is a mismatch, and it is the failure mode that ReAct's structure exists to expose.
 

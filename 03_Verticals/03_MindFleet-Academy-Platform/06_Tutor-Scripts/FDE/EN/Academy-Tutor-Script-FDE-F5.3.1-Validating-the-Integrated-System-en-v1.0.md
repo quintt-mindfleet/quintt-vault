@@ -6,18 +6,21 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 1
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 includes_code_walkthrough: true
 source_content: FDE Programme Canon, Strand F5, Unit 12, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.1_Validating-the-Integrated-System.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F5.3.1: Validating the Integrated System
 
-> **What this script does:** Voice tutor teaching FDE Strand F5, Unit 12, Lesson 1 — Validating the Integrated System. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F5.3.1: Validating the Integrated System
+
+> **What this script does:** Voice tutor teaching F D E Strand F5, Unit 12, Lesson 1 — Validating the Integrated System. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -35,7 +38,7 @@ Three things about the incident are worth keeping. **The tests were not badly wr
 
 **A hypothesis was generated and then rejected by measurement.** The immediate suspicion was a migration that had gone out with the release. Reading production read-only showed the migration was not the cause. That rejection prevented a repair that would have changed a good system in response to a wrong theory — and it is only possible if someone looks before acting.
 
-**The fix took less than an hour; the release was versioned.** The corrected API build was deployed as a successor, with the prior deployment recorded as the rollback target. The rollback was available because it had been decided in advance, not because anyone improvised it under pressure.
+**The fix took less than an hour; the release was versioned.** The corrected A P I build was deployed as a successor, with the prior deployment recorded as the rollback target. The rollback was available because it had been decided in advance, not because anyone improvised it under pressure.
 
 And one thing did not happen, which is the most useful part: **the access-granting path was left unverified.** It appeared to work. Nobody had tested it twice. That single line in the record is a better indicator of a mature delivery than the fifty-three passing tests, because it is the honest residue of a validation that knew its own boundary.
 
@@ -120,44 +123,13 @@ The seventh exists because a rollback that has not been performed is a plan. The
 
 The seam check from check 2 is a small piece of code. The failure in the hook was a payload shape — wrapped versus bare. Here is how you turn that assumption into an assertion on the real producer's output:
 
-```python
-def assert_seam_shape(auth_response, expected_shape):
-    """
-    Seam check: assert the REAL payload the producer sends,
-    not the shape the consumer assumes.
-    A wrapped payload where a bare one is expected is the hook.
-    """
-    # Normalise first, then assert — the shape is the contract.
-    user = auth_response.get("user", auth_response.get("data", {}).get("user"))
-    if user is None:
-        raise AssertionError(
-            f"Seam violated: payload shape {list(auth_response)} "
-            f"has no user; expected {expected_shape}"
-        )
-    # A silent seam would return {} here and pass. An empty
-    # list is not an error — it is a wrong answer the consumer trusts.
-    if not user.get("token"):
-        raise AssertionError("Seam violated: missing token in real payload")
-    return user["token"]
+> *(Audio walkthrough)*: In seam validation: we compare the authentication response structure against the expected shape, raising an assertion error on any discrepancy.
 
-# Pass a payload captured from the REAL dependency:
-assert_seam_shape({"user": {"token": "t_123"}}, "bare")
-# Wrapped, not bare — the hook's defect:
-assert_seam_shape({"data": {"user": {"token": "t_123"}}}, "bare")  # passes the assert? No.
-```
 
 The point of the exercise is the last line. The normalisation above would *tolerate* the wrapped shape — which is what made the assertion useless in the hook. A seam check has to fail loudly on the mismatch, not silently accommodate it, because the consumer then works on the wrong shape and the discovery comes from a user, not from the test.
 
-```python
-# The robust form: reject the unknown shape explicitly.
-def strict_seam(auth_response, expected):
-    if list(auth_response) != [expected]:
-        raise AssertionError(
-            f"Seam shape changed: got {list(auth_response)}, "
-            f"expected [{expected}]. Someone changed the producer."
-        )
-    return auth_response["user"]["token"]
-```
+> *(Audio walkthrough)*: In defensive integration: instead of silently absorbing unexpected data shapes, the code explicitly validates and rejects unknown structures at the system boundary.
+
 
 That is the shape of a contract test at a seam: a named owner, an explicit expected shape, and a failure that names the producer. It is the check a unit test cannot make, because a unit test supplies the stand-in.
 

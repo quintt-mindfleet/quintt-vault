@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 5
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.2_Cloud-Landing-Zones-and-Containers.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.2.2: Cloud Landing Zones and Containers
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 7, Lesson 2 — Cloud Landing Zones and Containers. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.2.2: Cloud Landing Zones and Containers
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 7, Lesson 2 — Cloud Landing Zones and Containers. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### Opening — The Environment That Could Reach Everything
 
-A team stands up its first AI service. The cloud account has been open since a hackathon, and everything lives in it: the demo environment, the staging environment, production, a database from a proof of concept, and a virtual machine somebody uses to run scripts.
+A team stands up its first A I service. The cloud account has been open since a hackathon, and everything lives in it: the demo environment, the staging environment, production, a database from a proof of concept, and a virtual machine somebody uses to run scripts.
 
 It works. Deploys are easy, because nothing is separated. The staging service reaches the production database directly, which is convenient for debugging and is how a test fixture ends up in a real customer table nine months later. The batch job uses a long-lived credential stored in its environment, which is fine until the laptop it was copied to is lost. The model calls leave through the default route, which means the address they resolve to is a property of the cloud provider's networking, not of any decision anyone made.
 
@@ -94,7 +97,7 @@ Workload identity replaces the shared secret with a credential the platform issu
 
 > **A workload should prove what it is, not what it knows.**
 
-Two short-lived exchanges recur in enterprise AI systems and both replace a static secret with a negotiation. Federated deploy identity: the CI system holds no cloud credential; it presents a signed token asserting its own identity, the cloud trusts that issuer for a specific repository and branch, and issues a short-lived session. Credential brokering: a workload needs to call a provider; instead of holding the provider key, it authenticates as itself to a broker, which decides whether to mint a scoped, short-lived credential. The architectural benefit in both is not only security — a short-lived credential makes the permission graph observable, because long-lived keys hide the graph by serving many purposes and recording nothing.
+Two short-lived exchanges recur in enterprise A I systems and both replace a static secret with a negotiation. Federated deploy identity: the CI system holds no cloud credential; it presents a signed token asserting its own identity, the cloud trusts that issuer for a specific repository and branch, and issues a short-lived session. Credential brokering: a workload needs to call a provider; instead of holding the provider key, it authenticates as itself to a broker, which decides whether to mint a scoped, short-lived credential. The architectural benefit in both is not only security — a short-lived credential makes the permission graph observable, because long-lived keys hide the graph by serving many purposes and recording nothing.
 
 A short checklist will catch most problems in a design review:
 
@@ -169,7 +172,7 @@ So the question "what is a landing zone?" has a crisp answer: it is the set of d
 
 Here are three examples of container and environment failures, and what each teaches.
 
-**Example 1: The secret in the layer.** A payments company built a container image for its reconciliation service. The Dockerfile copied a service account key into the image, then deleted the file in a later layer. An attacker who pulled the image could extract the key from the deleted layer — because layers are extractable, and deleting the file does not remove the bytes. The attacker used the key to reach the payments API from outside the environment. The fix was to stop putting secrets in images at all: inject them at runtime, and never `ENV` or `COPY` a secret. The lesson: a secret baked into a layer is a permanent grant with no attribution.
+**Example 1: The secret in the layer.** A payments company built a container image for its reconciliation service. The Dockerfile copied a service account key into the image, then deleted the file in a later layer. An attacker who pulled the image could extract the key from the deleted layer — because layers are extractable, and deleting the file does not remove the bytes. The attacker used the key to reach the payments A P I from outside the environment. The fix was to stop putting secrets in images at all: inject them at runtime, and never `ENV` or `COPY` a secret. The lesson: a secret baked into a layer is a permanent grant with no attribution.
 
 **Example 2: The floating tag.** A content platform pinned its service image to a base image tagged `latest`. One morning the base image was updated, and the platform's rebuilt image picked up the new base — which happened to contain a vulnerable library. The vulnerability was discovered two weeks later, and the platform had no record of which base image was actually running, because the tag moved without a commit. The fix was to pin the base image by digest, so the environment cannot change without a commit. The lesson: a floating tag means the environment changes without a decision; `latest` is not a version, it is a wish.
 

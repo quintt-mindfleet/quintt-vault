@@ -91,8 +91,8 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t1-s01-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Job Interview Question` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-hook.mp3` |
 | `ag-t1-s01-en-block-1.mp3` | `en` | **Lesson Block 1** | `### What Your Education Taught vs. What Industry Needs` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-1.mp3` |
-| `ag-t1-s01-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The MindFleet Story — What Governance-First AI Looks Like` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-2.mp3` |
-| `ag-t1-s01-en-block-3.mp3` | `en` | **Lesson Block 3** | `### What Governance-First AI Actually Requires` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-3.mp3` |
+| `ag-t1-s01-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The MindFleet Story — What Governance-First A I Looks Like` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-2.mp3` |
+| `ag-t1-s01-en-block-3.mp3` | `en` | **Lesson Block 3** | `### What Governance-First A I Actually Requires` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-3.mp3` |
 | `ag-t1-s01-en-block-4.mp3` | `en` | **Lesson Block 4** | `### What You'll Learn — The Programme Map` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-block-4.mp3` |
 | `ag-t1-s01-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 2` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-closing.mp3` |
 | `ag-t1-s01-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s01/en/` | `audio/ag/t1/s01/en/ag-t1-s01-en-alt-analogy.mp3` |
@@ -102,8 +102,8 @@
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s02-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The AI Failure Newspaper` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-hook.mp3` |
-| `ag-t1-s02-en-block-1.mp3` | `en` | **Lesson Block 1** | `### What Is the AI Risk Periodic Table?` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-block-1.mp3` |
+| `ag-t1-s02-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The A I Failure Newspaper` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-hook.mp3` |
+| `ag-t1-s02-en-block-1.mp3` | `en` | **Lesson Block 1** | `### What Is the A I Risk Periodic Table?` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-block-1.mp3` |
 | `ag-t1-s02-en-block-2.mp3` | `en` | **Lesson Block 2** | `### Category 1 — Strategic Risk` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-block-2.mp3` |
 | `ag-t1-s02-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Category 2 — Governance Risk` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-block-3.mp3` |
 | `ag-t1-s02-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Category 3 — Data Risk` | `ag/t1/s02/en/` | `audio/ag/t1/s02/en/ag-t1-s02-en-block-4.mp3` |
@@ -132,7 +132,7 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t1-s04-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The ₹3,000 Crore Data Disaster` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-hook.mp3` |
-| `ag-t1-s04-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Why Data Governance IS AI Governance` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-block-1.mp3` |
+| `ag-t1-s04-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Why Data Governance IS A I Governance` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-block-1.mp3` |
 | `ag-t1-s04-en-block-2.mp3` | `en` | **Lesson Block 2** | `### Pillar 1 — Data Catalog` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-block-2.mp3` |
 | `ag-t1-s04-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Pillar 2 — Data Lineage` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-block-3.mp3` |
 | `ag-t1-s04-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Pillar 3 — Data Quality Checks` | `ag/t1/s04/en/` | `audio/ag/t1/s04/en/ag-t1-s04-en-block-4.mp3` |
@@ -166,7 +166,7 @@
 | `ag-t1-s06-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Stage 3 — Deploy` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-block-4.mp3` |
 | `ag-t1-s06-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Stage 4 — Operate` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-block-5.mp3` |
 | `ag-t1-s06-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Stage 5 — Review` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-block-6.mp3` |
-| `ag-t1-s06-en-block-7.mp3` | `en` | **Lesson Block 7** | `### NIST AI RMF — Brief Introduction` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-block-7.mp3` |
+| `ag-t1-s06-en-block-7.mp3` | `en` | **Lesson Block 7** | `### N I S T A I RMF — Brief Introduction` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-block-7.mp3` |
 | `ag-t1-s06-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 7` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-closing.mp3` |
 | `ag-t1-s06-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-alt-analogy.mp3` |
 | `ag-t1-s06-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s06/en/` | `audio/ag/t1/s06/en/ag-t1-s06-en-alt-eli5.mp3` |
@@ -176,11 +176,11 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t1-s07-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Law That Changed Everything` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-hook.mp3` |
-| `ag-t1-s07-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Why Regulation Exists for AI` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-1.mp3` |
-| `ag-t1-s07-en-block-2.mp3` | `en` | **Lesson Block 2** | `### DPDPA 2023 — Core Obligations` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-2.mp3` |
+| `ag-t1-s07-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Why Regulation Exists for A I` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-1.mp3` |
+| `ag-t1-s07-en-block-2.mp3` | `en` | **Lesson Block 2** | `### D P D P Act 2023 — Core Obligations` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-2.mp3` |
 | `ag-t1-s07-en-block-3.mp3` | `en` | **Lesson Block 3** | `### The Consent Architecture` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-3.mp3` |
 | `ag-t1-s07-en-block-4.mp3` | `en` | **Lesson Block 4** | `### India's Sector Regulators` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-4.mp3` |
-| `ag-t1-s07-en-block-5.mp3` | `en` | **Lesson Block 5** | `### India's National AI Policy — Trajectory` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-5.mp3` |
+| `ag-t1-s07-en-block-5.mp3` | `en` | **Lesson Block 5** | `### India's National A I Policy — Trajectory` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-block-5.mp3` |
 | `ag-t1-s07-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 8` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-closing.mp3` |
 | `ag-t1-s07-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-alt-analogy.mp3` |
 | `ag-t1-s07-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s07/en/` | `audio/ag/t1/s07/en/ag-t1-s07-en-alt-eli5.mp3` |
@@ -191,8 +191,8 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t1-s08-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Fine That Crossed the Ocean` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-hook.mp3` |
 | `ag-t1-s08-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Why Global Frameworks Matter for Indian Professionals` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-1.mp3` |
-| `ag-t1-s08-en-block-2.mp3` | `en` | **Lesson Block 2** | `### EU AI Act — Risk Classification Approach` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-2.mp3` |
-| `ag-t1-s08-en-block-3.mp3` | `en` | **Lesson Block 3** | `### OWASP Top 10 for LLM Applications` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-3.mp3` |
+| `ag-t1-s08-en-block-2.mp3` | `en` | **Lesson Block 2** | `### E U A I Act — Risk Classification Approach` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-2.mp3` |
+| `ag-t1-s08-en-block-3.mp3` | `en` | **Lesson Block 3** | `### O W A S P Top 10 for L L M Applications` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-3.mp3` |
 | `ag-t1-s08-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Other Global Frameworks` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-block-4.mp3` |
 | `ag-t1-s08-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 9` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-closing.mp3` |
 | `ag-t1-s08-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s08/en/` | `audio/ag/t1/s08/en/ag-t1-s08-en-alt-analogy.mp3` |
@@ -207,7 +207,7 @@
 | `ag-t1-s09-en-block-2.mp3` | `en` | **Lesson Block 2** | `### What This Is Not` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-2.mp3` |
 | `ag-t1-s09-en-block-3.mp3` | `en` | **Lesson Block 3** | `### The Intelligence Scaling Mechanism` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-3.mp3` |
 | `ag-t1-s09-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Why Governance-First Is the Autonomous Enterprise Prerequisite` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-4.mp3` |
-| `ag-t1-s09-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Where AI Governance Careers Are Growing` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-5.mp3` |
+| `ag-t1-s09-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Where A I Governance Careers Are Growing` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-5.mp3` |
 | `ag-t1-s09-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Your Stream-to-Role Guide` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-block-6.mp3` |
 | `ag-t1-s09-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 10` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-closing.mp3` |
 | `ag-t1-s09-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s09/en/` | `audio/ag/t1/s09/en/ag-t1-s09-en-alt-analogy.mp3` |
@@ -298,7 +298,7 @@
 | `ag-t2-s04-en-block-11.mp3` | `en` | **Lesson Block 11** | `### Case Study — Financial Crisis Risk Priority Battle` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-block-11.mp3` |
 | `ag-t2-s04-en-block-12.mp3` | `en` | **Lesson Block 12** | `### Risk Classification Dependencies` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-block-12.mp3` |
 | `ag-t2-s04-en-block-13.mp3` | `en` | **Lesson Block 13** | `### Governance Cycle Integration — Periodic Table as Stage 1 Input` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-block-13.mp3` |
-| `ag-t2-s04-en-block-14.mp3` | `en` | **Lesson Block 14** | `### Capstone Contribution — V1 AI Risk Register Initial Draft` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-block-14.mp3` |
+| `ag-t2-s04-en-block-14.mp3` | `en` | **Lesson Block 14** | `### Capstone Contribution — V1 A I Risk Register Initial Draft` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-block-14.mp3` |
 | `ag-t2-s04-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 5` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-closing.mp3` |
 | `ag-t2-s04-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-alt-analogy.mp3` |
 | `ag-t2-s04-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s04/en/` | `audio/ag/t2/s04/en/ag-t2-s04-en-alt-eli5.mp3` |
@@ -308,12 +308,12 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t2-s05-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — Two Frameworks, One Goal` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-hook.mp3` |
-| `ag-t2-s05-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The OWASP Top 10 for LLM Applications` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-1.mp3` |
+| `ag-t2-s05-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The O W A S P Top 10 for L L M Applications` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-1.mp3` |
 | `ag-t2-s05-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The Evolution: v1.x → 2025` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-2.mp3` |
 | `ag-t2-s05-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Quintuple Operational Alignment Map` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-3.mp3` |
 | `ag-t2-s05-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Case Study — Customer-Facing Chatbot Threat Model` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-4.mp3` |
-| `ag-t2-s05-en-block-5.mp3` | `en` | **Lesson Block 5** | `### OWASP as Vulnerability Pattern Library` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-5.mp3` |
-| `ag-t2-s05-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 OWASP Integration into Register` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-6.mp3` |
+| `ag-t2-s05-en-block-5.mp3` | `en` | **Lesson Block 5** | `### O W A S P as Vulnerability Pattern Library` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-5.mp3` |
+| `ag-t2-s05-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 O W A S P Integration into Register` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-block-6.mp3` |
 | `ag-t2-s05-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 6` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-closing.mp3` |
 | `ag-t2-s05-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-alt-analogy.mp3` |
 | `ag-t2-s05-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s05/en/` | `audio/ag/t2/s05/en/ag-t2-s05-en-alt-eli5.mp3` |
@@ -323,13 +323,13 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t2-s06-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Framework That Connects Everything` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-hook.mp3` |
-| `ag-t2-s06-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The Four NIST Functions` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-1.mp3` |
+| `ag-t2-s06-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The Four N I S T Functions` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-1.mp3` |
 | `ag-t2-s06-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The GOVERN-MAP-MEASURE-MANAGE Loop` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-2.mp3` |
-| `ag-t2-s06-en-block-3.mp3` | `en` | **Lesson Block 3** | `### NIST AI RMF and the Periodic Table` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-3.mp3` |
-| `ag-t2-s06-en-block-4.mp3` | `en` | **Lesson Block 4** | `### NIST AI RMF and OWASP` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-4.mp3` |
-| `ag-t2-s06-en-block-5.mp3` | `en` | **Lesson Block 5** | `### NIST AI RMF 1.0 vs. 2.0` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-5.mp3` |
+| `ag-t2-s06-en-block-3.mp3` | `en` | **Lesson Block 3** | `### N I S T A I RMF and the Periodic Table` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-3.mp3` |
+| `ag-t2-s06-en-block-4.mp3` | `en` | **Lesson Block 4** | `### N I S T A I RMF and O W A S P` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-4.mp3` |
+| `ag-t2-s06-en-block-5.mp3` | `en` | **Lesson Block 5** | `### N I S T A I RMF 1.0 vs. 2.0` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-5.mp3` |
 | `ag-t2-s06-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Enterprise Case Study — Banking Sector Alignment` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-6.mp3` |
-| `ag-t2-s06-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 NIST AI RMF Alignment Map` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-7.mp3` |
+| `ag-t2-s06-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 N I S T A I RMF Alignment Map` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-block-7.mp3` |
 | `ag-t2-s06-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 7` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-closing.mp3` |
 | `ag-t2-s06-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-alt-analogy.mp3` |
 | `ag-t2-s06-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s06/en/` | `audio/ag/t2/s06/en/ag-t2-s06-en-alt-eli5.mp3` |
@@ -342,9 +342,9 @@
 | `ag-t2-s07-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The Three-Tier Risk Classification` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-1.mp3` |
 | `ag-t2-s07-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The High-Risk Obligations — Six Core Requirements` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-2.mp3` |
 | `ag-t2-s07-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Global Impact — Extraterritorial Reach` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-3.mp3` |
-| `ag-t2-s07-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Enterprise Case Study — NBFC AI Credit Scoring` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-4.mp3` |
-| `ag-t2-s07-en-block-5.mp3` | `en` | **Lesson Block 5** | `### EU AI Act and the Quintuple Framework` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-5.mp3` |
-| `ag-t2-s07-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 EU AI Act Compliance Assessment` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-6.mp3` |
+| `ag-t2-s07-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Credit Scoring` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-4.mp3` |
+| `ag-t2-s07-en-block-5.mp3` | `en` | **Lesson Block 5** | `### E U A I Act and the Quintuple Framework` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-5.mp3` |
+| `ag-t2-s07-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 E U A I Act Compliance Assessment` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-block-6.mp3` |
 | `ag-t2-s07-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 8` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-closing.mp3` |
 | `ag-t2-s07-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-alt-analogy.mp3` |
 | `ag-t2-s07-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s07/en/` | `audio/ag/t2/s07/en/ag-t2-s07-en-alt-eli5.mp3` |
@@ -353,14 +353,14 @@
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s08-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — India's AI Governance Landscape` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-hook.mp3` |
+| `ag-t2-s08-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — India's A I Governance Landscape` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-hook.mp3` |
 | `ag-t2-s08-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The MeitY Advisories — The Starting Point` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-1.mp3` |
-| `ag-t2-s08-en-block-2.mp3` | `en` | **Lesson Block 2** | `### RBI Guidelines — The Financial Sector` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-2.mp3` |
-| `ag-t2-s08-en-block-3.mp3` | `en` | **Lesson Block 3** | `### DPDP Act 2023 — The Data Protection Foundation` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-3.mp3` |
+| `ag-t2-s08-en-block-2.mp3` | `en` | **Lesson Block 2** | `### R B I Guidelines — The Financial Sector` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-2.mp3` |
+| `ag-t2-s08-en-block-3.mp3` | `en` | **Lesson Block 3** | `### D P D P Act 2023 — The Data Protection Foundation` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-3.mp3` |
 | `ag-t2-s08-en-block-4.mp3` | `en` | **Lesson Block 4** | `### India's Approach — Sectoral, Not Comprehensive` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-4.mp3` |
-| `ag-t2-s08-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Enterprise Case Study — NBFC AI Alignment` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-5.mp3` |
-| `ag-t2-s08-en-block-6.mp3` | `en` | **Lesson Block 6** | `### India's AI Governance — Global Comparison` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-6.mp3` |
-| `ag-t2-s08-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 India AI Governance Alignment` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-7.mp3` |
+| `ag-t2-s08-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Enterprise Case Study — NBFC A I Alignment` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-5.mp3` |
+| `ag-t2-s08-en-block-6.mp3` | `en` | **Lesson Block 6** | `### India's A I Governance — Global Comparison` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-6.mp3` |
+| `ag-t2-s08-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 India A I Governance Alignment` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-block-7.mp3` |
 | `ag-t2-s08-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 9` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-closing.mp3` |
 | `ag-t2-s08-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-alt-analogy.mp3` |
 | `ag-t2-s08-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s08/en/` | `audio/ag/t2/s08/en/ag-t2-s08-en-alt-eli5.mp3` |
@@ -399,13 +399,13 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t2-s11-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — India's Data Protection Law` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-hook.mp3` |
-| `ag-t2-s11-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The DPDP Act's Core Principles` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-1.mp3` |
-| `ag-t2-s11-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The DPDP Act and AI Systems` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-2.mp3` |
-| `ag-t2-s11-en-block-3.mp3` | `en` | **Lesson Block 3** | `### The DPDP Act's Extraterritorial Reach` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-3.mp3` |
-| `ag-t2-s11-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Enterprise Case Study — NBFC AI Compliance` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-4.mp3` |
-| `ag-t2-s11-en-block-5.mp3` | `en` | **Lesson Block 5** | `### DPDP Act and the Quintuple Framework` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-5.mp3` |
-| `ag-t2-s11-en-block-6.mp3` | `en` | **Lesson Block 6** | `### The DPDP Act's Implementation — Rules and Regulations` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-6.mp3` |
-| `ag-t2-s11-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 DPDP Act Compliance Assessment` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-7.mp3` |
+| `ag-t2-s11-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The D P D P Act's Core Principles` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-1.mp3` |
+| `ag-t2-s11-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The D P D P Act and A I Systems` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-2.mp3` |
+| `ag-t2-s11-en-block-3.mp3` | `en` | **Lesson Block 3** | `### The D P D P Act's Extraterritorial Reach` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-3.mp3` |
+| `ag-t2-s11-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Compliance` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-4.mp3` |
+| `ag-t2-s11-en-block-5.mp3` | `en` | **Lesson Block 5** | `### D P D P Act and the Quintuple Framework` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-5.mp3` |
+| `ag-t2-s11-en-block-6.mp3` | `en` | **Lesson Block 6** | `### The D P D P Act's Implementation — Rules and Regulations` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-6.mp3` |
+| `ag-t2-s11-en-block-7.mp3` | `en` | **Lesson Block 7** | `### Capstone Contribution — V1 D P D P Act Compliance Assessment` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-block-7.mp3` |
 | `ag-t2-s11-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 12` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-closing.mp3` |
 | `ag-t2-s11-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-alt-analogy.mp3` |
 | `ag-t2-s11-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s11/en/` | `audio/ag/t2/s11/en/ag-t2-s11-en-alt-eli5.mp3` |
@@ -416,11 +416,11 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t2-s12-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Financial Sector's IT Governance Foundation` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-hook.mp3` |
 | `ag-t2-s12-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The Master Direction's Core Requirements` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-1.mp3` |
-| `ag-t2-s12-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The Master Direction and AI Systems` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-2.mp3` |
-| `ag-t2-s12-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Enterprise Case Study — NBFC AI Governance` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-3.mp3` |
-| `ag-t2-s12-en-block-4.mp3` | `en` | **Lesson Block 4** | `### RBI Digital Lending Guidelines — Additional AI Requirements` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-4.mp3` |
-| `ag-t2-s12-en-block-5.mp3` | `en` | **Lesson Block 5** | `### RBI Master Direction and the Quintuple Framework` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-5.mp3` |
-| `ag-t2-s12-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 RBI Master Direction Compliance Assessment` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-6.mp3` |
+| `ag-t2-s12-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The Master Direction and A I Systems` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-2.mp3` |
+| `ag-t2-s12-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Enterprise Case Study — NBFC A I Governance` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-3.mp3` |
+| `ag-t2-s12-en-block-4.mp3` | `en` | **Lesson Block 4** | `### R B I Digital Lending Guidelines — Additional A I Requirements` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-4.mp3` |
+| `ag-t2-s12-en-block-5.mp3` | `en` | **Lesson Block 5** | `### R B I Master Direction and the Quintuple Framework` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-5.mp3` |
+| `ag-t2-s12-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 R B I Master Direction Compliance Assessment` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-block-6.mp3` |
 | `ag-t2-s12-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 13` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-closing.mp3` |
 | `ag-t2-s12-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-alt-analogy.mp3` |
 | `ag-t2-s12-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s12/en/` | `audio/ag/t2/s12/en/ag-t2-s12-en-alt-eli5.mp3` |
@@ -430,12 +430,12 @@
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `ag-t2-s13-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Insurance Sector's IT Governance` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-hook.mp3` |
-| `ag-t2-s13-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The IRDAI Guidelines' Core Requirements` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-1.mp3` |
-| `ag-t2-s13-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The IRDAI Guidelines and AI Systems` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-2.mp3` |
-| `ag-t2-s13-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Enterprise Case Study — Insurance AI Claims Processing` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-3.mp3` |
-| `ag-t2-s13-en-block-4.mp3` | `en` | **Lesson Block 4** | `### IRDAI Guidelines and the Quintuple Framework` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-4.mp3` |
+| `ag-t2-s13-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The I R D A I Guidelines' Core Requirements` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-1.mp3` |
+| `ag-t2-s13-en-block-2.mp3` | `en` | **Lesson Block 2** | `### The I R D A I Guidelines and A I Systems` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-2.mp3` |
+| `ag-t2-s13-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Enterprise Case Study — Insurance A I Claims Processing` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-3.mp3` |
+| `ag-t2-s13-en-block-4.mp3` | `en` | **Lesson Block 4** | `### I R D A I Guidelines and the Quintuple Framework` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-4.mp3` |
 | `ag-t2-s13-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Sectoral Regulation — The Indian Pattern` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-5.mp3` |
-| `ag-t2-s13-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 IRDAI Compliance Assessment` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-6.mp3` |
+| `ag-t2-s13-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Capstone Contribution — V1 I R D A I Compliance Assessment` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-block-6.mp3` |
 | `ag-t2-s13-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 14` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-closing.mp3` |
 | `ag-t2-s13-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-alt-analogy.mp3` |
 | `ag-t2-s13-en-alt-eli5.mp3` | `en` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s13/en/` | `audio/ag/t2/s13/en/ag-t2-s13-en-alt-eli5.mp3` |
@@ -2044,7 +2044,7 @@
 | `fde-f1-u1-1-1-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Exceptions: Control Flow You Actually Want` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-block-4.mp3` |
 | `fde-f1-u1-1-1-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Type Hints: Describe, Don't Enforce` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-block-5.mp3` |
 | `fde-f1-u1-1-1-en-block-6.mp3` | `en` | **Lesson Block 6** | `### The Three Failure Modes` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-block-6.mp3` |
-| `fde-f1-u1-1-1-en-block-7.mp3` | `en` | **Lesson Block 7** | `### What This Means for You as an FDE` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-block-7.mp3` |
+| `fde-f1-u1-1-1-en-block-7.mp3` | `en` | **Lesson Block 7** | `### What This Means for You as an F D E` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-block-7.mp3` |
 | `fde-f1-u1-1-1-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 2` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-closing.mp3` |
 | `fde-f1-u1-1-1-en-alt-analogy.mp3` | `en` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-alt-analogy.mp3` |
 | `fde-f1-u1-1-1-en-alt-examples.mp3` | `en` | **Alternative 3 — Examples** | `## ALTERNATIVE 2: EXAMPLES` | `fde/f1/u1-1-1/en/` | `audio/fde/f1/u1-1-1/en/fde-f1-u1-1-1-en-alt-examples.mp3` |
@@ -2054,9 +2054,9 @@
 | :--- | :---: | :--- | :--- | :--- | :--- |
 | `fde-f1-u1-1-2-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The Compiler That Leaves` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-hook.mp3` |
 | `fde-f1-u1-1-2-en-block-1.mp3` | `en` | **Lesson Block 1** | `### Types Describe, Don't Enforce` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-1.mp3` |
-| `fde-f1-u1-1-2-en-block-2.mp3` | `en` | **Lesson Block 2** | `### JSON Is a Format, Not a Schema` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-2.mp3` |
+| `fde-f1-u1-1-2-en-block-2.mp3` | `en` | **Lesson Block 2** | `### J SON Is a Format, Not a Schema` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-2.mp3` |
 | `fde-f1-u1-1-2-en-block-3.mp3` | `en` | **Lesson Block 3** | `### The Boundary Rule: unknown In, Validated Type Out` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-3.mp3` |
-| `fde-f1-u1-1-2-en-block-4.mp3` | `en` | **Lesson Block 4** | `### The Three Ways JSON Breaks You` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-4.mp3` |
+| `fde-f1-u1-1-2-en-block-4.mp3` | `en` | **Lesson Block 4** | `### The Three Ways J SON Breaks You` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-4.mp3` |
 | `fde-f1-u1-1-2-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Contracts Across the Wire` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-5.mp3` |
 | `fde-f1-u1-1-2-en-block-6.mp3` | `en` | **Lesson Block 6** | `### The One That Matters` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-block-6.mp3` |
 | `fde-f1-u1-1-2-en-closing.mp3` | `en` | **Comprehension Check & Close** | `### Closing — What to Think About Before Lesson 3` | `fde/f1/u1-1-2/en/` | `audio/fde/f1/u1-1-2/en/fde-f1-u1-1-2-en-closing.mp3` |
@@ -2080,10 +2080,10 @@
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `fde-f1-u1-2-1-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The API Is a Promise About Failure` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-hook.mp3` |
+| `fde-f1-u1-2-1-en-hook.mp3` | `en` | **Opening Hook** | `### Opening — The A P I Is a Promise About Failure` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-hook.mp3` |
 | `fde-f1-u1-2-1-en-block-1.mp3` | `en` | **Lesson Block 1** | `### The Five-Part Contract` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-1.mp3` |
 | `fde-f1-u1-2-1-en-block-2.mp3` | `en` | **Lesson Block 2** | `### Status Codes That Mean Something` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-2.mp3` |
-| `fde-f1-u1-2-1-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Fail Closed: The Decision That Defines the FDE Role` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-3.mp3` |
+| `fde-f1-u1-2-1-en-block-3.mp3` | `en` | **Lesson Block 3** | `### Fail Closed: The Decision That Defines the F D E Role` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-3.mp3` |
 | `fde-f1-u1-2-1-en-block-4.mp3` | `en` | **Lesson Block 4** | `### Errors That Do Not Leak` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-4.mp3` |
 | `fde-f1-u1-2-1-en-block-5.mp3` | `en` | **Lesson Block 5** | `### Validate Before You Act` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-5.mp3` |
 | `fde-f1-u1-2-1-en-block-6.mp3` | `en` | **Lesson Block 6** | `### Handler, Service, Provider` | `fde/f1/u1-2-1/en/` | `audio/fde/f1/u1-2-1/en/fde-f1-u1-2-1-en-block-6.mp3` |

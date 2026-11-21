@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 2
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.2_RAG-and-Agent-Evaluation.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F4.1.2: RAG and Agent Evaluation
 
-> **What this script does:** Voice tutor teaching FDE Strand F4, Unit 8, Lesson 2 — RAG and Agent Evaluation. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F4.1.2: RAG and Agent Evaluation
+
+> **What this script does:** Voice tutor teaching F D E Strand F4, Unit 8, Lesson 2 — RAG and Agent Evaluation. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -189,7 +192,7 @@ Three questions:
 2. What are the four causes of a failing dimension, and why can only the items — not the number — distinguish them?
 3. For an agent, why is the trajectory the artefact rather than the outcome?
 
-Before F4.1.3 — Security, Privacy and Compliance — think about this: DPDPA stops being a policy document and becomes redaction failures, retention in logs and telemetry, cross-border processor terms, and consent capture written in code.
+Before F4.1.3 — Security, Privacy and Compliance — think about this: D P D P Act stops being a policy document and becomes redaction failures, retention in logs and telemetry, cross-border processor terms, and consent capture written in code.
 
 ---
 
@@ -221,7 +224,7 @@ Here are three examples of evaluation gates that passed by measuring less, and w
 
 **Example 1: The shrunken golden set.** A customer-support assistant had a 400-item golden set and a release gate of 0.90. Over a year, flaky items were excluded one by one — an item that occasionally failed due to a timing issue, an item that was "out of scope" after a product change, an item that was hard to score. Each removal was justified. By the end the set was 240 items and the same assistant scored 0.93. The number went up not because the system improved but because the set became easier. Nobody recorded the shrinkage in the release record, so the trend looked like improvement. The lesson: the evaluated item count belongs beside the score, and a gate that reports 0.93 without reporting *of how many items* cannot be audited for shrinkage.
 
-**Example 2: The unpinned judge.** A quality gate scored faithfulness using an LLM judge. The judge's model was upgraded in a routine dependency bump — nobody considered it a metric change. The next build scored 0.86 against a 0.90 gate and failed. Investigation took a week: was it a regression in the system? No. The judge had simply become stricter on the same outputs. Every historical score was now comparable to nothing. The lesson: the judge's model and prompt are part of the metric; pin them the way you pin a dependency, and record the version with the score.
+**Example 2: The unpinned judge.** A quality gate scored faithfulness using an L L M judge. The judge's model was upgraded in a routine dependency bump — nobody considered it a metric change. The next build scored 0.86 against a 0.90 gate and failed. Investigation took a week: was it a regression in the system? No. The judge had simply become stricter on the same outputs. Every historical score was now comparable to nothing. The lesson: the judge's model and prompt are part of the metric; pin them the way you pin a dependency, and record the version with the score.
 
 **Example 3: The ignored dimension.** A retrieval gate computed all four dimensions but only enforced faithfulness and relevancy as release conditions. Context precision sat at 0.656 against a 0.80 gate for months. The team had agreed — implicitly, in a standup — that precision was "a dashboard thing" and not a release blocker. A support thread appeared from learners in a module whose citations pointed at documents supporting a weaker version of the claim. The gate had been green because the rule let the majority of easy cases speak for the minority that mattered. The lesson: a gate that everyone has agreed to ignore is not a gate; it is a shared assumption with a threshold attached.
 

@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 5
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.2_Continuous-Delivery-and-Release-Gates.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F4.2.2: Continuous Delivery and Release Gates
 
-> **What this script does:** Voice tutor teaching FDE Strand F4, Unit 9, Lesson 2 — Continuous Delivery and Release Gates. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F4.2.2: Continuous Delivery and Release Gates
+
+> **What this script does:** Voice tutor teaching F D E Strand F4, Unit 9, Lesson 2 — Continuous Delivery and Release Gates. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -78,7 +81,7 @@ Once a system has more than one deployable, a release is a set of versions, and 
 
 | Change touching | Requires | If released independently |
 |---|---|---|
-| A request contract | Frontend and API released together | One side sends a field the other cannot parse |
+| A request contract | Frontend and A P I released together | One side sends a field the other cannot parse |
 | A schema | Migration before the code that needs it | The code queries a column that does not exist |
 | A model or prompt | The evaluation gate re-run for the new pair | The gate certified a combination nobody is running |
 | An authentication claim | Both the issuer and the verifier | Valid tokens are rejected, or invalid ones accepted |
@@ -94,7 +97,7 @@ Gates answer question 2, and a complete set covers four distinct risks:
 | Class | What it protects | Examples |
 |---|---|---|
 | **Correctness** | The code does what it says | Unit and integration tests, type checking |
-| **Contract** | Components still agree | Schema and API conformance, drift as a build failure |
+| **Contract** | Components still agree | Schema and A P I conformance, drift as a build failure |
 | **Quality** | The system is still good at its purpose | The evaluation gate with its thresholds and per-mode floors |
 | **Constraint** | Legal and safety obligations hold | No payloads in telemetry, residency assertion, dependency policy |
 

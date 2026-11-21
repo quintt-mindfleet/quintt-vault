@@ -5,13 +5,16 @@ tier: 2
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 3)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
+
 
 # Tutor Script — WS-T2-S03: Quintuple Protocol Stack
 
@@ -31,7 +34,7 @@ The Quintuple Protocol Stack: the rulebook that every coordination movement with
 
 ### The Five Protocol Classes
 
-Governance-First AI coordination uses a stacked protocol architecture across five protocol classes:
+Governance-First A I coordination uses a stacked protocol architecture across five protocol classes:
 
 **Negotiation Protocols** — Structured negotiation between agents for resource allocation and conflict resolution. Deterministic negotiation with predefined outcomes. Concrete QS-native protocols exist at Tier 1 for entity negotiation and tiered trust. External protocols provide additional structure.
 
@@ -41,7 +44,7 @@ Governance-First AI coordination uses a stacked protocol architecture across fiv
 
 **Validation Protocols** — Input validation, output validation, identity verification, and content verification. The rulebook that ensures every message, action, and response meets governance requirements before it's accepted into the system.
 
-**Execution Protocols** — Task delegation, workflow orchestration, and API contract execution. The operational rules for how actions are dispatched, performed, and completed — always with Stage 3 (Execute & Monitor) from the Governance Cycle embedded.
+**Execution Protocols** — Task delegation, workflow orchestration, and A P I contract execution. The operational rules for how actions are dispatched, performed, and completed — always with Stage 3 (Execute & Monitor) from the Governance Cycle embedded.
 
 ### The Six Key Protocols
 
@@ -89,13 +92,13 @@ The Protocol Stack supports three validation mechanisms at each interaction poin
 
 ### Case Study — The Budget Runaway Scenario
 
-A financial AI system uses AGORA for budget allocation. Agent A proposes a ₹5 million marketing spend. Agent B (budget guardian persona) reviews — and approves, because the request fits a pattern of previously-approved spends. No one flags that the cumulative marketing budget for the quarter has exceeded the ceiling.
+A financial A I system uses AGORA for budget allocation. Agent A proposes a ₹5 million marketing spend. Agent B (budget guardian persona) reviews — and approves, because the request fits a pattern of previously-approved spends. No one flags that the cumulative marketing budget for the quarter has exceeded the ceiling.
 
 Why did this happen? Because AGORA was implemented without Stage 5 (Learn) — or with it disabled. AGORA approved each individual request correctly according to policy. But no pattern recognition caught the cumulative budget breach. No threshold calibration triggered when the pattern became anomalous.
 
 Without Learn, every AGORA decision is an isolated governance act. With Learn, AGORA decisions compound — the system detects patterns, calibrates thresholds, and flags cumulative anomalies. Budget governance requires Learn, not just governance.
 
-[BRANCH: "How does A2A differ from just calling an API? Isn't an API call an agent-to-agent interaction?"]
+[BRANCH: "How does A2A differ from just calling an A P I? Isn't an A P I call an agent-to-agent interaction?"]
 → Alternative 1: Analogy
 
 ### Protocol Omission Analysis
@@ -133,7 +136,7 @@ Today's Hour 3 work: compose the protocol stack for your V2 capstone. Start by l
 
 ### Closing — What to Think About Before Session 4
 
-Session 4 goes deep on the AI Risk Periodic Table — the framework that classifies the 40 risks that every Governance-First AI system must map and address.
+Session 4 goes deep on the A I Risk Periodic Table — the framework that classifies the 40 risks that every Governance-First A I system must map and address.
 
 Three questions for your comprehension:
 
@@ -145,19 +148,19 @@ Three questions for your comprehension:
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "How does A2A differ from just calling an API? Isn't an API call an agent-to-agent interaction?"
-> **Purpose:** Explain protocol vs. raw API call using a business analogy.
+> **Trigger:** "How does A2A differ from just calling an A P I? Isn't an A P I call an agent-to-agent interaction?"
+> **Purpose:** Explain protocol vs. raw A P I call using a business analogy.
 > **Duration:** ~2 min
 
-Think of an API call like a postal service. You write a letter, put it in an envelope, address it, and mail it. The postal service delivers it. That's a communication — but it's not a protocol. There's no rulebook for: what should be in the letter, who's allowed to send it, what the recipient is allowed to do with it, what happens if the letter is ambiguous, or what happens if the recipient disagrees with the request.
+Think of an A P I call like a postal service. You write a letter, put it in an envelope, address it, and mail it. The postal service delivers it. That's a communication — but it's not a protocol. There's no rulebook for: what should be in the letter, who's allowed to send it, what the recipient is allowed to do with it, what happens if the letter is ambiguous, or what happens if the recipient disagrees with the request.
 
 A2A is like a structured business negotiation with a signed contract. Two departments don't just send emails back and forth — they have a formal agreement about what requests can be made, who has authority to approve them, what the response format is, what happens if there's a disagreement, and what the record-keeping requirements are. Every interaction follows the same documented process.
 
-Here's the concrete difference: if you call an API directly, the API returns a result — success or failure. There's no governance check. The API doesn't know whether the caller had authority to make the request. It doesn't validate whether the request fits within the governance constraints. It just executes.
+Here's the concrete difference: if you call an A P I directly, the A P I returns a result — success or failure. There's no governance check. The A P I doesn't know whether the caller had authority to make the request. It doesn't validate whether the request fits within the governance constraints. It just executes.
 
 With A2A, every interaction passes through validation: identity verification (does the sender have authority?), input validation (is this request structured correctly?), and output validation (does the response conform to the governance policy?). The interaction is governed, auditable, and deterministic.
 
-An API call is a communication channel. A2A is a governance protocol built on that channel. The difference is whether the interaction is governed or ungoverned — and that difference is the core distinction between Monitored AI and Governance-First AI.
+An A P I call is a communication channel. A2A is a governance protocol built on that channel. The difference is whether the interaction is governed or ungoverned — and that difference is the core distinction between Monitored A I and Governance-First A I.
 
 ---
 
@@ -189,7 +192,7 @@ That doesn't mean external protocols are bad. MCP has a specific purpose — del
 > **Purpose:** Concrete operational example of the protocol stack.
 > **Duration:** ~2 min
 
-Let's walk through a concrete example. A retail enterprise deploys a Governance-First AI system with three personas: a Demand Forecast persona, a Supply Chain persona, and a Finance persona.
+Let's walk through a concrete example. A retail enterprise deploys a Governance-First A I system with three personas: a Demand Forecast persona, a Supply Chain persona, and a Finance persona.
 
 Here's what happens when the Demand Forecast persona predicts a surge in demand for a product category:
 
@@ -207,7 +210,7 @@ Here's what happens when the Demand Forecast persona predicts a surge in demand 
 
 **Step 7 — Audit & Learn (Governance Cycle Stages 4–5):** After execution completes, the audit protocol reviews the full chain. The Learn protocol updates the persona memories — the Demand Forecast persona records what it predicted vs. what actually happened, refining its future drafts.
 
-This is how the Protocol Stack works in practice — not as abstract theory, but as the operational rulebook for every coordination movement in a Governance-First AI system.
+This is how the Protocol Stack works in practice — not as abstract theory, but as the operational rulebook for every coordination movement in a Governance-First A I system.
 
 ---
 
@@ -215,7 +218,7 @@ This is how the Protocol Stack works in practice — not as abstract theory, but
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "How does A2A differ from just calling an API? Isn't an API call an agent-to-agent interaction?" | After "Case Study" — before "Protocol Omission Analysis" | Alt 1: Analogy |
+| 1 | "How does A2A differ from just calling an A P I? Isn't an A P I call an agent-to-agent interaction?" | After "Case Study" — before "Protocol Omission Analysis" | Alt 1: Analogy |
 | 2 | "What does it mean for a protocol to be 'QS-native'? What's the difference from using external protocols?" | After "Protocol Omission Analysis" — before "Protocol Stack as Governance Boundary" | Alt 2: ELI5 |
 | 3 | "Can you give a concrete example of how the Protocol Stack works in practice?" | After "Protocol Stack as Governance Boundary" — before "Capstone Contribution" | Alt 3: Examples |
 

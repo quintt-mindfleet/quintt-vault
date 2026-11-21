@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 5
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 4, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.2.2_Embeddings-and-Retrieval.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.2.2: Embeddings and Retrieval
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 4, Lesson 2 — Embeddings and Retrieval. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.2.2: Embeddings and Retrieval
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 4, Lesson 2 — Embeddings and Retrieval. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,11 +29,11 @@ created: 2026-10-29
 
 ### Opening — Close in Space, Wrong in Fact
 
-A student asks: "How do I rotate an API key?"
+A student asks: "How do I rotate an A P I key?"
 
 The top result, with a similarity of 0.81: "Never commit credentials to the repository. Secrets belong in environment variables, never in source, and never in a log line — a token in a log is a token that has been published."
 
-That is excellent text. It is directly about API keys. It is also not an answer to the question, which asked for a procedure: where to go, what button to click, what to do next. The retrieved text is about the principle of not leaking secrets. It is close in the embedding space — it shares vocabulary with the question — but it is wrong in fact. It does not answer the question.
+That is excellent text. It is directly about A P I keys. It is also not an answer to the question, which asked for a procedure: where to go, what button to click, what to do next. The retrieved text is about the principle of not leaking secrets. It is close in the embedding space — it shares vocabulary with the question — but it is wrong in fact. It does not answer the question.
 
 This is the central insight of this chapter: similarity is a measurement, not a judgement. A high score means two texts are close in the space the model learned — which is not the same as one of them being the answer.
 
@@ -39,7 +42,7 @@ This is the central insight of this chapter: similarity is a measurement, not a 
 
 ### Similarity Is a Measurement, Not a Judgement
 
-An embedding model converts text into vectors — lists of numbers — such that texts with similar meaning end up close together in the vector space. "How do I rotate an API key?" and "Never commit credentials to the repository" share vocabulary — API, key, credentials, repository — so they end up close. But the question is about a procedure, and the answer is about a principle. They are close in space and wrong in fact.
+An embedding model converts text into vectors — lists of numbers — such that texts with similar meaning end up close together in the vector space. "How do I rotate an A P I key?" and "Never commit credentials to the repository" share vocabulary — A P I, key, credentials, repository — so they end up close. But the question is about a procedure, and the answer is about a principle. They are close in space and wrong in fact.
 
 The embedding model does not understand the question. It does not know what the user wants. It measures proximity in a learned space, and that proximity is a proxy for relevance — sometimes a good proxy, sometimes a bad one. Your job as an engineer is to understand when the proxy is reliable and when it is not.
 
@@ -47,7 +50,7 @@ The embedding model does not understand the question. It does not know what the 
 
 Embedding-based retrieval is good at finding text that is semantically similar — text that shares meaning even when it does not share exact words. But it is bad at exact matching — finding a specific term, a specific ID, a specific code.
 
-BM25 — a keyword-based search algorithm — is the opposite. It is good at exact matching but bad at semantic similarity. It finds "API key" when you search for "API key" but misses "credentials rotation procedure" when you search for "rotate API key."
+BM25 — a keyword-based search algorithm — is the opposite. It is good at exact matching but bad at semantic similarity. It finds "A P I key" when you search for "A P I key" but misses "credentials rotation procedure" when you search for "rotate A P I key."
 
 Hybrid retrieval uses both: embeddings for semantic similarity, BM25 for exact matching. The results are combined using Reciprocal Rank Fusion — each result gets a score from each search, and the scores are combined into a single ranking.
 
@@ -114,11 +117,11 @@ Before Lesson 6 — Grounded Generation and Citations — think about this: retr
 
 Think of it this way. Imagine you are trying to find two books in a library that are about the same topic. You could search by title — but two books about "data privacy" might have completely different titles. You could search by author — but different authors can write about the same topic.
 
-Instead, imagine you take every book and plot it on a two-dimensional map. The x-axis is "how technical is this book." The y-axis is "what topic does it cover." A book about API security would be plotted at (high technical, security). A book about cooking would be at (low technical, food). A book about API security for beginners would be near (medium technical, security) but closer to the origin.
+Instead, imagine you take every book and plot it on a two-dimensional map. The x-axis is "how technical is this book." The y-axis is "what topic does it cover." A book about A P I security would be plotted at (high technical, security). A book about cooking would be at (low technical, food). A book about A P I security for beginners would be near (medium technical, security) but closer to the origin.
 
-Now, when you want to find books about API security, you find the point on the map where you expect API security books to be, and you look at the books closest to that point. This is embedding-based retrieval — you are searching by proximity on a semantic map, not by exact words.
+Now, when you want to find books about A P I security, you find the point on the map where you expect A P I security books to be, and you look at the books closest to that point. This is embedding-based retrieval — you are searching by proximity on a semantic map, not by exact words.
 
-But here's the catch. Two books can be close on the map without being about the same thing. A book about "API security" and a book about "credential management" might be close because they share vocabulary — but one is about security principles and the other is about operational procedures. They are close in space and wrong in fact.
+But here's the catch. Two books can be close on the map without being about the same thing. A book about "A P I security" and a book about "credential management" might be close because they share vocabulary — but one is about security principles and the other is about operational procedures. They are close in space and wrong in fact.
 
 The map is a measurement, not a judgement. It tells you which books are close to each other in meaning, not which book answers your question. The gap between "close in meaning" and "answers your question" is where retrieval systems fail.
 
