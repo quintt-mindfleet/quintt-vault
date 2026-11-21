@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.2.1 — Logs, Metrics and Traces — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F4.2.1 — Logs, Metrics and Traces — Tutor Script (Malayalam)
 lesson_id: FDE-F4.2.1
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.1_Logs-Metrics-and-Traces.md
+translation_of: Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,221 +18,140 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.2.1: Logs, Metrics மற்றும் Traces (Malayalam)
+# Tutor Script — F D E-F4.2.1: Logs, Metrics and Traces (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F4, Unit 9, Lesson 1 — Logs, Metrics மற்றும் Traces கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F4, Unit 9, Lesson 1 — Logs, Metrics and Traces സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — மூன்று signals, பதிலளிக்கப்படாத ஒரு கேள்வி
+### തുടക്കം — മൂന്ന് സിഗ്നലുകൾ, ഉത്തരം കിട്ടാത്ത ഒരു ചോദ്യം
 
-Tutor service learners subset-க்கு fail செய்யத் தொடங்குகிறது. Team telemetry வைத்திருக்கிறது — properly, vendor dashboard, fired alert:
+ഒരു തിങ്കളാഴ്ച രാവിലെ എ ഐ (AI) ട്യൂട്ടർ സർവീസിൽ തകരാറുകൾ ഉണ്ടാകുന്നു. ടീമിന്റെ പക്കൽ എല്ലാ മോണിറ്ററിംഗ് ടൂളുകളുമുണ്ട്:
 
-| Signal | அது എന്ത് காட்டியது |
-|---|---|
-| **Metrics** | H T T P 500 rate 0.2% 4.1% வரை eleven minutes; p95 latency 300 ms உயர்ந்தது |
-| **Logs** | `ERROR upstream_model_call_failed` — 1,843 occurrences, stack trace ஒரே மாதிரி ஒவ்வொரு முறையும் |
-| **Traces** | 412 sampled traces failing span: model gateway call, 30 seconds timeout |
+- **മെട്രിക്സ് (Metrics):** എച്ച് ടി ടി പി 500 എറർ റേറ്റ് 0.2 ശതമാനത്തിൽ നിന്ന് 4.1 ശതമാനമായി ഉയർന്നു. ലേറ്റൻസി കൂടി.
+- **ലോഗുകൾ (Logs):** മോഡൽ കോൾ പരാജയപ്പെട്ടതായി 1843 തവണ ഒരേ എറർ മെസ്സേജ് കാണിക്കുന്നു.
+- **ട്രേസുകൾ (Traces):** 412 ട്രേസുകൾ പരിശോധിച്ചപ്പോൾ മോഡൽ ഗേറ്റ്‌വേ 30 സെക്കൻഡിൽ ടൈംഔട്ട് ആകുന്നതായി കാണുന്നു.
 
-ஒவ்வொரு signal-உம் correct, team இன்னும் Monday 09:40-ல் matters എൻ്റെற ஒரே ചോദ്യംக்கு பதிலளிக்க முடியாது: **ഏത് learners affected, அவர்களிடம் நான் എന്ത് சொல்வது?**
+എല്ലാ സിഗ്നലുകളും കൃത്യമാണ്. പക്ഷെ സപ്പോർട്ട് ഹെൽപ്പ് ഡെസ്കിൽ വിദ്യാർത്ഥികളുടെ പരാതികൾ കുന്നുകൂടുമ്പോൾ ആ സമയത്ത് ഏറ്റവും പ്രധാനപ്പെട്ട ഒരു ചോദ്യത്തിന് ഉത്തരം നൽകാൻ ടീമിന് കഴിഞ്ഞില്ല: **"ഏതൊക്കെ വിദ്യാർത്ഥികളെയാണ് ഇത് ബാധിച്ചത്? അവരോട് എന്ത് മറുപടി പറയണം?"**
 
-Metric rate அறியும், population அறியாது. Log error அறியும், F4.1.3 constraint காரணமாக deliberately யார் എൻ്റെறு அறியாது. Trace failing call அறியும், sampled, count produce முடியாது. Three accurate instruments, *people* பற்றி ஒரு ചോദ്യംக்கும் பதிலளிக்க முடியாது, support queue நிரப்புகிறது, engineer population கைமுறையாக reconstruct செய்கிறார்.
+മെട്രിക്കിന് ശതമാനം അറിയാം, പക്ഷെ വിദ്യാർത്ഥികളെ അറിയില്ല. ലോഗുകൾക്ക് എറർ അറിയാം, പക്ഷെ പ്രൈവസി കാരണം യൂസർ ആരാണെന്ന് അറിയില്ല. ട്രേസുകൾ സാമ്പിളുകൾ മാത്രമാണ്.
 
-Team failure detect செய்தது. Detection monitoring இலவசமாக தரும் பகுதி. Missing **context** — failure பற்றி new questions ask ചെയ്യാൻும் திறன், instrumentation சேர்க்காமல், redeploy ചെയ്യാൻாமல், பதில் more telemetry അല്ല. schema decision மாதங்களுக்கு முன்பு எடுக்கப்பட்டது: learner session carry செய்த request, tenant, release SHA அல்லது correlation identifier model call path-ஆல் carry செய்யவில்லை, three signals join முடியாது.
+ഇവിടെ ഒരു പരാജയം ടീം കണ്ടെത്തി (Detection). എന്നാൽ ഒരു പുതിയ ചോദ്യത്തിന് ഉത്തരം നൽകാനുള്ള സന്ദർഭം (Context) അവർക്കില്ലായിരുന്നു! കാരണം മാസങ്ങൾക്ക് മുൻപ് കോഡ് എഴുതിയപ്പോൾ യൂസർ സെഷനുകളെയും, കമ്പനി ഐ ഡിയെയും, കോറിലേഷൻ ഐ ഡിയെയും പരസ്പരം ബന്ധിപ്പിക്കാൻ ടീം വിട്ടുപോയി.
 
-> **Monitoring நீங்கள் anticipated செய்த ചോദ്യംகளுக்கு பதிலளிக்கிறது. Observability நீங்கள் ചെയ്യാൻாத ചോദ്യംகளுக்கு பதிலளிக்கிறது. வித்தியாசம் signals ஒன்றுக்கொன்று, நீங்கள் care ചെയ്യാൻும் entities join ചെയ്യാൻ முடியுமா എൻ്റെபது.**
+> **മോണിറ്ററിംഗ് എന്നാൽ നിങ്ങൾ മുൻകൂട്ടി കണ്ട ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകലാണ്. എന്നാൽ ഒബ്‌സർവബിലിറ്റി എന്നാൽ നിങ്ങൾ മുൻകൂട്ടി കാണാത്ത ചോദ്യങ്ങൾക്ക് പോലും കൃത്യമായി ഉത്തരം കണ്ടെത്താൻ കഴിയുന്ന അവസ്ഥയാണ്.**
 
-[BRANCH: "logs, metrics, traces வித்தியாசம் എന്ത്? interchangeably பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்."]
-→ விருப்பம் 1: analogy
+[BRANCH: "ലോഗുകൾ, മെട്രിക്സ്, ട്രേസുകൾ എന്നിവ തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"]
+→ Alternative 1: Analogy
 
-### What Each Signal Is For
+### ഓരോ സിഗ്നലും എന്തിനുവേണ്ടിയാണ്?
 
-பொதுவான instrumentation error logs, metrics, traces interchangeable evidence என treat செய்வது, emit அதிகம் answer குறைவு systems സൃഷ്ടിക്കാൻுகிறது. ஒவ்வொன்றும் structurally certain questions capable, structurally மற்றவை incapable:
+മൂന്ന് സിഗ്നലുകൾക്കും സവിശേഷമായ ധർമ്മങ്ങളുണ്ട്:
 
-| Signal | Cost shape | Uniquely good at | Structurally cannot |
+1. **മെട്രിക്സ് (Metrics):** ആകെ കണക്കുകൾ, ട്രെൻഡുകൾ, ശതമാനങ്ങൾ, അലേർട്ടുകൾ എന്നിവയ്ക്ക് ഏറ്റവും മികച്ചത്. എന്നാൽ ഏത് പ്രത്യേക യൂസർ ആണെന്ന് പറയാൻ മെട്രിക്കുകൾക്ക് കഴിയില്ല. (കാർഡിനാലിറ്റി ചിലവ് കൂടും).
+2. **ലോഗുകൾ (Logs):** ഒരു പ്രത്യേക റിക്വസ്റ്റിൽ കൃത്യമായി എന്ത് സംഭവിച്ചു എന്ന് വിശദമായി പറയാൻ ഏറ്റവും മികച്ചത്. എന്നാൽ ലോഗുകൾ വാചകങ്ങളായി എഴുതാതെ സ്ട്രക്ചേർഡ് കീ-വാല്യൂ ആയി എഴുതണം.
+3. **ട്രേസുകൾ (Traces):** ഒരു റിക്വസ്റ്റ് കടന്നുപോയ പാതയും, എവിടെയാണ് സമയം നഷ്ടപ്പെട്ടതെന്നും കണ്ടെത്താൻ.
+
+മെട്രിക്കുകൾ ഒരു വലിയ ഗ്രൂപ്പിന് തകരാർ പറ്റി എന്ന് നമ്മോട് പറയുന്നു. ട്രേസുകളും ലോഗുകളും ആ പ്രത്യേക സംഭവങ്ങൾ എന്താണെന്ന് കാണിക്കുന്നു. ഇവയെ പരസ്പരം ബന്ധിപ്പിക്കുന്ന പാലമാണ് കോറിലേഷൻ ഐ ഡി (Correlation ID).
+
+### കോറിലേഷൻ ഐ ഡി കരാർ (Correlation Contract)
+
+ഓരോ റിക്വസ്റ്റിലും ഒരു കോറിലേഷൻ ഐ ഡി ഉണ്ടായിരിക്കണം. ഇതിന് അഞ്ച് പ്രധാന നിബന്ധനകളുണ്ട്:
+1. റീട്രൈ (Retry) ചെയ്യുമ്പോഴും ഈ ഐ ഡി മാറരുത്.
+2. സിസ്റ്റത്തിന്റെ ഓരോ സ്റ്റെപ്പിലേക്കും ഈ ഐ ഡി കൈമാറണം.
+3. ക്ലയന്റിന് നൽകുന്ന റെസ്‌പോൺസ് ഹെഡറിലും ഈ ഐ ഡി നൽകണം. എങ്കിൽ മാത്രമേ യൂസർ പരാതി പറയുമ്പോൾ ആ റിക്വസ്റ്റ് എളുപ്പത്തിൽ കണ്ടെത്താൻ കഴിയൂ!
+4. മെട്രിക്സിലും ലോഗുകളിലും ട്രേസുകളിലും ഇതേ ഐ ഡി രേഖപ്പെടുത്തണം.
+5. ഈ ഐ ഡിയിൽ യൂസർ പേരുകളോ സ്വകാര്യ വിവരങ്ങളോ ഒളിപ്പിച്ചു വെക്കരുത്.
+
+കൂടാതെ ഓരോ ലോഗ് ലൈനിലും **റിലീസ് വേർഷൻ (Git Commit SHA)** നിർബന്ധമായും ഉണ്ടായിരിക്കണം. പ്രൊഡക്ഷനിൽ ഒരു പ്രശ്നമുണ്ടായാൽ "ഇത് തുടങ്ങിയത് കഴിഞ്ഞ ഡിപ്ലോയ്‌മെന്റോടെയാണോ?" എന്ന് ഉത്തരം നൽകാൻ ഇത് കൂടിയേ തീരൂ.
+
+### പത്ത് പ്രധാന ചോദ്യങ്ങളുടെ ലിസ്റ്റ്
+
+സിസ്റ്റം ഉണ്ടാക്കുമ്പോൾ തന്നെ ഒരു ഇൻസിഡന്റ് ഉണ്ടായാൽ ചോദിക്കേണ്ട പത്ത് ചോദ്യങ്ങൾ എഴുതിവെക്കുക:
+- ഇപ്പോൾ പ്രശ്നം നടക്കുന്നുണ്ടോ, ഏത് നിരക്കിൽ?
+- ഏത് മിനിറ്റിലാണ് ഇത് തുടങ്ങിയത്?
+- പുതിയൊരു റിലീസിന് ശേഷമാണോ തുടങ്ങിയത്?
+- ബാധിച്ചത് ഒരു കസ്റ്റമറെയാണോ അതോ എല്ലാവരെയുമോ?
+- പരാജയപ്പെട്ട കോൾ ഏതാണ്?
+- എവിടെയാണ് തടസ്സമുണ്ടായത്?
+- സിസ്റ്റം എന്ത് തീരുമാനമാണ് എടുത്തത്?
+- ഒരു വിദ്യാർത്ഥിയുടെ പ്രശ്നം ആദ്യം മുതൽ അവസാനം വരെ ട്രാക്ക് ചെയ്യാൻ കഴിയുമോ?
+- ബാധിച്ചത് റീഡിംഗിനെയാണോ റൈറ്റിംഗിനെയാണോ?
+- ഉപയോക്താവിന് ഇപ്പോൾ കാണാൻ കഴിയുന്ന അനുഭവം എന്താണ്?
+
+[BRANCH: "അലേർട്ട് വന്നിട്ടും പ്രയോജനമില്ലാതെ പോയ ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?"]
+→ Alternative 2: Examples
+
+### യൂസർമാർക്ക് അനുഭവപ്പെടുന്ന കാര്യങ്ങളിൽ അലേർട്ട് വെക്കുക
+
+സി പി യു (CPU) 80 ശതമാനമായി എന്ന് കണ്ട് അലേർട്ട് അടിക്കുന്നത് ശരിയായ രീതിയല്ല. ഒരുപക്ഷെ ബാക്ക്ഗ്രൗണ്ടിൽ നടക്കുന്ന ഒരു നിരുപദ്രവകരമായ ജോബ് ആയിരിക്കാം അത്.
+
+പകരം സർവീസ് ലെവൽ ഒബ്‌ജക്റ്റീവിൽ (SLO) അലേർട്ട് വെക്കുക: **"കഴിഞ്ഞ 5 മിനിറ്റിൽ 99 ശതമാനത്തിൽ താഴെ വിദ്യാർത്ഥികൾക്ക് മാത്രമേ വിജയകരമായി ഉത്തരം കിട്ടിയുള്ളൂ."** ഇത് യൂസറെ നേരിട്ട് ബാധിക്കുന്ന കാര്യമാണ്, അർദ്ധരാത്രിയാണെങ്കിലും എഞ്ചിനീയറെ വിളിച്ച് ഉണർത്തേണ്ട വിഷയമാണ്.
+
+ശരാശരി (Mean) അബദ്ധങ്ങളിൽ വീഴരുത്. 98 ശതമാനം റിക്വസ്റ്റുകളും 200 മില്ലിസെക്കൻഡിൽ നടന്നാലും, ബാക്കി 2 ശതമാനം റിക്വസ്റ്റുകൾ 30 സെക്കൻഡ് കാത്തുനിൽക്കുന്നുണ്ടാകാം! ആ 2 ശതമാനമാണ് കമ്പനിക്ക് പരാതി അയക്കുന്നത്. അതുകൊണ്ട് p95, p99 ലേറ്റൻസികൾ പരിശോധിക്കുക.
+
+### ഓർക്കേണ്ട പ്രധാന തത്വം
+
+> **ഒബ്‌സർവബിലിറ്റി എന്നാൽ പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുന്ന ഒരു സിസ്റ്റത്തിൽ യാതൊരു മാറ്റവും വരുത്താതെ പുതിയ ചോദ്യങ്ങൾ ചോദിക്കാനുള്ള കഴിവാണ്. എന്നാൽ നിങ്ങൾക്ക് എന്ത് ചോദിക്കാൻ കഴിയും എന്നത് ആ സിസ്റ്റം നിർമ്മിച്ച സമയത്ത് എഴുതിയ സ്കീമയാണ് തീരുമാനിക്കുന്നത്.**
+
+### ഉപസംഹാരം — പാഠം 4.2.2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
+
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
+
+1. എന്തുകൊണ്ടാണ് മെട്രിക്കുകൾക്ക് 'ഏത് യൂസർ' എന്ന് കൃത്യമായി ഉത്തരം നൽകാൻ കഴിയാത്തത്?
+2. ഒരു കോറിലേഷൻ ഐ ഡി പാലിക്കേണ്ട അഞ്ച് നിബന്ധനകൾ ഏതാണ്?
+3. ശരാശരി (Mean) ലേറ്റൻസി എങ്ങനെയാണ് സിസ്റ്റത്തിലെ ഗുരുതര പ്രശ്നങ്ങളെ മറച്ചുവെക്കുന്നത്?
+
+പാഠം 4.2.2 കണ്ടിന്യൂവസ് ഡെലിവറിയും റിലീസ് ഗേറ്റുകളും പരിശോധിക്കുന്നു — കൃത്യമായ ഈ തെളിവുകളുടെ അടിസ്ഥാനത്തിൽ ഒരു പുതിയ റിലീസ് തടഞ്ഞുനിർത്താനും സുരക്ഷിതമായി റോൾബാക്ക് ചെയ്യാനും നാം പഠിക്കും.
+
+---
+
+## ALTERNATIVE 1: ANALOGY
+
+> **ട്രിഗർ:** "ലോഗുകൾ, മെട്രിക്സ്, ട്രേസുകൾ എന്നിവ തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു നഗരത്തിലെ ട്രാഫിക് സംവിധാനവുമായി മൂന്ന് സിഗ്നലുകളെ സാദൃശ്യപ്പെടുത്തുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
+
+ഒരു നഗരത്തിലെ റോഡ് ഗതാഗതം സങ്കൽപ്പിക്കുക. സിറ്റി കൗൺസിൽ ട്രാഫിക് മനസ്സിലാക്കാൻ മൂന്ന് വഴികൾ ഉപയോഗിക്കുന്നു:
+
+1. **മെട്രിക്സ് (Metrics):** ഓരോ ജംഗ്ഷനിലും സ്ഥാപിച്ചിട്ടുള്ള ട്രാഫിക് കൗണ്ടറുകൾ. ഓരോ മണിക്കൂറിലും എത്ര കാറുകൾ കടന്നുപോയി എന്ന് ഇത് എണ്ണുന്നു. നിരക്ക് കൂടിയോ കുറഞ്ഞോ എന്ന് പറയാൻ ഇത് നല്ലതാണ്. പക്ഷെ റോഡിൽ ബ്ലോക്ക് ഉണ്ടാക്കിയ ആ പ്രത്യേക കാർ ഏതാണെന്ന് ഈ കൗണ്ടറിന് പറയാൻ കഴിയില്ല.
+2. **ലോഗുകൾ (Logs):** ഒരു അപകടം നടക്കുമ്പോൾ പോലീസ് ഉദ്യോഗസ്ഥൻ ഡയറിയിൽ എഴുതുന്ന വിശദമായ റിപ്പോർട്ട്. "രാവിലെ 9:14-ന് ചുവന്ന കാർ സിഗ്നൽ തെറ്റിച്ചു." കൃത്യമായ ഓരോ സംഭവവും വിശദമായി അറിയാൻ ഇത് വേണം. പക്ഷെ നഗരത്തിൽ ആകെ എത്ര അപകടം ഉണ്ടായി എന്ന് കണ്ടെത്താൻ എല്ലാ ഡയറികളും വായിച്ചു നോക്കണം!
+3. **ട്രേസുകൾ (Traces):** ഒരു കാറിന്റെ ജി പി എസ് (GPS) ട്രാക്കിംഗ്. ആ കാർ എവിടെ നിന്നാണ് തുടങ്ങിയത്, ഏത് സിഗ്നലിലാണ് അഞ്ച് മിനിറ്റ് കിടന്നത് എന്ന് കാട്ടിത്തരുന്നു.
+
+ഇവ മൂന്നും പരസ്പരം ബന്ധിപ്പിക്കാൻ കാറിന്റെ രജിസ്ട്രേഷൻ നമ്പർ വേണം. അതാണ് കോറിലേഷൻ ഐ ഡി. കാർ നമ്പർ ഉണ്ടെങ്കിൽ കൗണ്ടർ കാണിച്ച ബ്ലോക്കിൽ പെട്ട കാറിന്റെ ജി പി എസ് മാപ്പും, പോലീസ് എഴുതിയ റിപ്പോർട്ടും ഒരുമിച്ച് കണ്ട് പ്രശ്നം പരിഹരിക്കാം.
+
+---
+
+## ALTERNATIVE 2: EXAMPLES
+
+> **ട്രിഗർ:** "അലേർട്ട് വന്നിട്ടും പ്രയോജനമില്ലാതെ പോയ ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?"  
+> **ലക്ഷ്യം:** മോണിറ്ററിംഗ് പരാജയപ്പെട്ട മൂന്ന് പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
+
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
+
+1. **സി പി യു കൂടിയെന്ന് പറഞ്ഞ് ഉറക്കം കളഞ്ഞ അലേർട്ട്:** രാത്രി മൂന്ന് മണിക്ക് ബാക്ക്ഗ്രൗണ്ട് ബാച്ച് ജോബ് നടന്നപ്പോൾ സി പി യു 80 ശതമാനമായി എന്ന് കാണിച്ച് ഓൺ-കോൾ എഞ്ചിനീയറെ അലേർട്ട് വിളിച്ചുണർത്തി. എന്നാൽ ഒരു ഉപയോക്താവിനെയും ഇത് ബാധിച്ചിരുന്നില്ല. യഥാർത്ഥത്തിൽ എ ഐ സർവീസ് തകരാറിലായപ്പോൾ സി പി യു കുറവായതുകൊണ്ട് ഈ അലേർട്ട് വന്നതുമില്ല! പരിഹാരം: സി പി യു നോക്കാതെ യൂസർമാർക്ക് ഉണ്ടായ എറർ നിരക്ക് നോക്കി മാത്രം അലേർട്ട് വെച്ചു.
+2. **ടെയിൽ ലേറ്റൻസി ഒളിപ്പിച്ച ആവറേജ്:** ശരാശരി ലേറ്റൻസി 200 മില്ലിസെക്കൻഡ് ആണെന്ന് കണ്ട് ഡാഷ്‌ബോർഡ് പച്ചയായി ഇരുന്നു. എന്നാൽ 2 ശതമാനം കസ്റ്റമർമാർക്ക് 30 സെക്കൻഡ് കാത്തിരിക്കേണ്ടി വന്നു. പരിഹാരം: p95, p99 ലേറ്റൻസി അളക്കാൻ തുടങ്ങി.
+3. **കോറിലേഷൻ ഐ ഡി ഇല്ലാത്ത അന്വേഷണം:** എറർ റേറ്റ് കൂടിയപ്പോൾ 1843 ലോഗുകൾ വന്നു. പക്ഷെ ബാധിച്ച വിദ്യാർത്ഥികൾ ആരാണെന്ന് കണ്ടെത്താൻ കോറിലേഷൻ ഐ ഡി ഇല്ലാത്തതിനാൽ ഒന്നര മണിക്കൂർ സമയം എടുത്തു. പരിഹാരം: എൻഡ്-ടു-എൻഡ് കോറിലേഷൻ ഐ ഡി നിർബന്ധമാക്കി.
+
+പാഠം: അളവുകൾ ശേഖരിച്ചതുകൊണ്ട് മാത്രം കാര്യമായില്ല, ഇൻസിഡന്റ് സമയത്ത് ശരിയായ ചോദ്യങ്ങൾക്ക് ഉത്തരം തരാൻ അവയ്ക്ക് കഴിയണം.
+
+---
+
+## BRANCHING POINTS SUMMARY
+
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| **Metric** | Constant per series; new label value per expensive | Aggregates, rates, trends, alerting | "Which one" பதிலளிக்க — cardinality cost |
-| **Log** | Per event; storage traffic உடன் வளர்கிறது | Single case exact detail | "How many" மலிவாக பதிலளிக்க — logs-லிருந்து count compute எல்லாவற்றின் மீதான query |
-| **Trace** | Per request, usually sampled | Causality time எங்கு போனது എൻ്റെபது | "How many" — sample population അല്ല |
-
-மூன்றாவது column design content. ஒரு கேள்வி பதிலளிக்க முடியும், சில signal *capable* എൻ്റെறால் மட்டுமே, question list இல்லாமல் instrumenting capability guessing ஆகும்.
-
-**Cardinality metrics "which one" பதிலளிக்க முடியாது காரணம்.** `user_id` label metric, user-க்கு ஒரு time series. ten thousand learners-ல் metric operation-க்கு ten thousand series, series number store hold முடியும் அளவை விட அதிகமாகும் தருணத்தில், system data silently drop அல்லது fall over. vendor limitation അല്ല; data model arithmetic.
-
-| Label | Cardinality | Effect |
-|---|---|---|
-| `status_code`, `method`, `route` | Tens low hundreds | Safe |
-| `release_sha` | Week-க்கு சில | Safe, retention-ஆல் trimmed |
-| `tenant_id` | Tens thousands | Borderline; acceptable, monitor |
-| `user_id`, `session_id`, `request_id` | Unbounded | Metric label അല്ല — traces logs இதற்காக |
-
-Consequence division of labour preference അല്ല: **metrics population trouble-ல் இருக்கிறது എൻ്റെறு கூறுகின்றன; traces logs individual case identify ചെയ്യുന്നു; join population enumerate செய்கிறது.** Join இல்லாமல், engineer interpolates, incident செயல்படும் போது population interpolating customer வரை wrong answer எப்படி அடைகிறது.
-
-### Logs case-க்கானவை, query-க்கான structured
-
-Log line available richest evidence, useless ஆக்க எளிதானது. Two disciplines instrument ஆக்குகின்றன: **fields emit, sentences അല്ല** — `user=u_2291 route=/tutor/ask status=500 code=upstream_timeout duration_ms=30012` queryable; "Error: upstream model call failed for user u_2291 while asking about..." readable, aggregate முடியாது. **narrative record-നെ விட பிரிக்கவும்** — useful incident logs prose இல்லை.
-
-### Traces causality வாழும் இடம்
-
-Trace request-க்கு spans tree, unique contribution **timing உடன் causal structure**: ഏത് call slow, ഏത് parent which child wait, retry loop வேலை double செய்த இடம்.
-
-Two rules traces incident-ல் usable ஆக்குகின்றன: **failures force-sample** — 1% base rate-லும் 100% error traces வைக்கவும்; **correlation identifier ஒவ்வொரு hop-ஐயும் propagate செய்யவும்**, நீங்கள் own ചെയ്യാൻாத எதற்கும் calls உட்பட, trace failure வாழும் boundary-ல் precise ആയി முடிவடைகிறது.
-
-### நீங்கள் claim ചെയ്യാൻ முடியும் എൻ്റെபதை தீர்மானிக்கும் sampling arithmetic
-
-Sampling unavoidable, silently bounds நீங்கள் கூற முடியும்:
-
-| Sample rate | நீங்கள் கூறலாம் | நீங்கள் கூறக்പോലുംாது |
-|---|---|---|
-| 100% | "1,843 requests failed" | — |
-| 1% | "about 1,800 failed, ±" | "1,843 users affected" |
-| 0.1% | "failure exists, இப்படி தோன்றுகிறது" | magnitude பற்றி ഏത്வும் |
-
-Trap முதல் row-നെ போல நடுவு row read. Dashboard 1,800 sampled-ல் 18 failing traces காட்டுகிறது, ஒருவர் status update-ல் "18 learners affected" எழுதுகிறார், honest statement "approximately 1,800 requests, 18 examples". **Count estimate வித்தியாசம் customer-க்கு அனுப்பும் sentence.**
-
-### Correlation Contract
-
-Distributed system-ல் ஒவ்வொரு request-ലേക്ക്ம் ஒரு single identifier தேவை, entry முதல் deepest outbound call வரை exists, three signals join:
-
-| Requirement | வித்தியாசமாக fail ஏன் |
-|---|---|
-| **Retries stable** | ஒவ்வொரு attempt new ID, retries separate incidents |
-| **Every hop propagated** | Boundary நிறுத்த ID நீங்கள் own ചെയ്യാൻும் system half மட்டும் join |
-| **Caller-ஏ திரும்பியது** | Response header இல்லை, support conversation server evidence tie முடியாது |
-| **Every signal recorded** | Metrics exemplar link, logs field, traces trace span identifier |
-| **Meaning இல்லாமல் free** | tenant user encode ID personal data routing input ஆகிறது |
-
-Identifier தனியாக people பற்றிய ചോദ്യംக்கு பதிலளிக்க முடியாது. Four attributes, consistently attached, வேலையில் பெரும்பாலானவை:
-
-| Attribute | பதிலளிக்கும் | Notes |
-|---|---|---|
-| **Correlation identifier** | "ഈ ஒரு request பற்றி எல்லாம் show ചെയ്യാൻுங்கள்" | Join key |
-| **Release version commit SHA** | "Deploy உடன் தொடங்கியதா?" | Incident-ல் highest-value attribute |
-| **Tenant account** | "One customer அல்லது அனைவரும்?" | Bounded cardinality, metric label safe |
-| **Outcome category** | "failure, refusal, slow success?" | Degraded product broken-നെ விட distinguishes |
-
-இரண்டாவது row emphasis  deserves. Production regressions பெரும்பாலானவற்றில், first useful கேள்வி "what changed", telemetry release identity carry ചെയ്യാൻாத system deploy log கைமுறையாக maintained-ல் ആ ചോദ്യംக்கு பதிலளிக்க கட்டாயப்படுத்துகிறது. **Release identity இல்லாத observability stack, தாங்கள் broken എൻ്റെறு கூறும் system, ஏன் എൻ്റെறு கூறாது.**
-
-ഞാൻகாவது row A I systems specific. Refusal, grounding failure, timeout மூன்று வெவ்வேறு problems மூன்று வெவ்வேறு owners, அனைத்தையும் `status=200` அல்லது அனைத்தையும் `status=500` ஆக record ചെയ്യാൻும் system, act ചെയ്യാൻ முடியாத ஒன்றாக merge செய்கிறது.
-
-### Question list design artefact
-
-Instrumentation decisions build time-ல் cheap, incident செயல்படும் போது expensive. அவற்றை early முறையாக்கும் method எழுதப்பட்ட list:
-
-> **Incident-ல் நீங்கள் ask ചെയ്യാൻும் பத்து ചോദ്യംகளை எழுதுங்கள், telemetry build ചെയ്യാൻ விருக்கும் ஒவ்வொன்றும் பதிலளிக்க முடியுமா എൻ്റെறு check ചെയ്യാൻுங்கள்.**
-
-| # | கேள்வி | Signal பதிலளிக்கிறது |
-|---|---|---|
-| 1 | இப்போது நடக்கிறதா, rate எவ்வளவு? | Metric |
-| 2 | எப்போது தொடங்கியது, minute-க்கு? | Metric, release SHA உடன் |
-| 3 | Release உடன் தொடங்கியதா? | SHA-ஆல் Metric grouped |
-| 4 | One tenant, one route, அல்லது அனைத்தும்? | Bounded labels Metric |
-| 5 | Which requests fail, concretely? | Trace, force-sampled errors |
-| 6 | Request-ல் எங்கு fail ஆனது? | Trace span |
-| 7 | System decision, basis എന്ത്? | Outcome category Structured log |
-| 8 | One learner report end end follow ചെയ്യാൻ முடியுமா? | Response header correlation identifier |
-| 9 | Failure reads, writes, இரண்டும் affect செய்கிறதா? | Method route Metric |
-| 10 | User-visible experience right now എന്ത്? | Synthetic check critical path metric |
-
-Question 8 telemetry support capability ആയി மாற்றும் ஒன்று, question 10 teams skip ஒன்று. generic agent தரும் instrumentation இரண்டும் இல்லை, build time-ல் இரண்டும் cheap.
-
-[BRANCH: "help அளிக்காத alert fired യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
-
-### Alerting What Users Feel
-
-Alert raise இரண்டு வழிகள், ஒன்று pages யாரும் விரும்பாதது:
-
-| Basis | உதாரணம் | Fails ஏன் |
-|---|---|---|
-| **Cause** | "CPU 80%-க்கு மேல்" | Threshold user experience fixed relation இல்லை |
-| **Symptom** | "கடைசி 5 minutes-ல் 99% tutor requests succeeded-നെ விட குறைவு" | அது affected ஆனால் மட்டும் fire, wake விடுவதற்கு worth എൻ്റെபதன் definition |
-
-Discipline alert **service-level objective** — users பெறுவது promise — cause metrics explain alert மட்டும், raise ஒருபோதும் இல்லை.
-
-Three alert classes, three responses:
-
-| Class | பொருள் | Response |
-|---|---|---|
-| **Page** | Users affected, action help ചെയ്യാൻ முடியும் | Immediate, wake ஒருவர் |
-| **Ticket** | Days-ல் matter ചെയ്യാൻும் deterioration | അടുത്ത வேலை நாள், trend attached |
-| **Record** | Decision, change, outcome worth keeping | யாரும் இல்லை |
-
-மூன்றாவது class effort waste ஆகும் ஒன்று. Events எதிலும் act ചെയ്യാൻாத alerts emit, responders ignore channel பயிற்சி, first class degrade.
-
-இரண்டு summary choices real problems invisible, defaults. **Mean tail hide செய்கிறது.** p50 latency 200 ms, 2% requests 30 seconds எடுக்க compatible, 2% support எழுதுகிறவர்கள். Latency population tolerance-க்கு ஏற்ற percentile report ചെയ്യാൻ வேண்டும் — பொதுவாக p95 p99 — request count tail absolute size visible. **Pool cohort hide செய்கிறது.** learners முழுவதும் aggregate error rate 1%-க்கு கீழே இருக்கலாம், ஒரு institution, region, device class 40%-ல் உள்ளது. F4.1.2 per-mode rule தீர்க்கும் அதே aggregation error, metrics-ல் appearing: **heterogeneous population மீது aggregate, majority minority பேச விடும் முடிவு.**
-
-### முக்கியமான ஒன்று
-
-> **Observability running system-നെ மாற்றாமல் new question ask ചെയ്യാൻும் திறன் — நீங்கள் ask ചെയ്യാൻ முடியும் ചോദ്യംகள், incident தேவைப்படும் மாதங்களுக்கு முன்பு schema ஆல் decided.**
-
-Hook-இல் team three accurate instruments, affected learner name முடியாது, four attributes ஒருபோதும் request attach செய்யப்படவில்லை. Nothing misconfigured. Something omitted, cheaply, நீங்கள் എന്ത് தேவைப்படும் എൻ്റെறு எழுதிய தருணத்தில்.
-
-Question list paperwork അല്ല എൻ്റെபது ஏன். அது imagined future incident-നെ today log line field ആയി மாற்றும் ஒரே mechanism — happened എന്ത് എൻ്റെறு learn ചെയ്യാൻும் team arguments എൻ്റെறு வாதிடும் team வித்தியாசம்.
-
-### Closing — F4.2.2 க்கு முன் എന്ത് சிந்திக்க வேண்டும்
-
-மூன்று ചോദ്യംகள்:
-
-1. Metric "which one" பதிலளிக்க முடியாது ஏன், vendor limitation structural reason എന്ത്?
-2. Correlation identifier ഏത് ஐந்து requirements satisfy ചെയ്യാൻ வேண்டும், meaning free ஏன் இருக்க வேண்டும்?
-3. Mean incident hide ஏன், வேறு instrument-ல் தெரியும் அதே error എന്ത്?
-
-F4.2.2 — Continuous Delivery and Release Gates — க்கு முன்: ഈ evidence release refuse ചെയ്യാൻும் basis, exactly running എന്ത് verify, rollback இல்லாத version invent ചെയ്യാൻாமல் ஆகிறது.
+| 1 | "ലോഗുകൾ, മെട്രിക്സ്, ട്രേസുകൾ എന്നിവ തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?" | After തുടക്കം — before ഓരോ സിഗ്നലും എന്തിനുവേണ്ടിയാണ്? | Alt 1: Analogy |
+| 2 | "അലേർട്ട് വന്നിട്ടും പ്രയോജനമില്ലാതെ പോയ ഒരു യഥാർത്ഥ അനുഭവം പറയാമോ?" | After പത്ത് പ്രധാന ചോദ്യങ്ങളുടെ ലിസ്റ്റ് — before യൂസർമാർക്ക് അനുഭവപ്പെടുന്ന കാര്യങ്ങളിൽ അലേർട്ട് വെക്കുക | Alt 2: Examples |
 
 ---
 
-## விருப்பம் 1: analogy
+## VERSION HISTORY
 
-> **trigger:** "logs, metrics, traces வித்தியாசம் എന്ത്? interchangeably பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்."
-> **purpose:** city-traffic analogy பயன்படுத்தி மூன்று signals விளக்கவும்.
-> **duration:** ~2 min
-
-Distributed system-നെ city என சிந்தியுங்கள், observability city council roads-ல் എന്ത് நடக்கிறது എൻ്റെறு அறிந்துகொள்ளும் விதம். மூன்று instruments, ஒவ்வொன்றும் structurally different கேள்வி வகை.
-
-**Metrics** traffic counters — intersection ஒவ்வொன்றிலும் tally, cars hour எத்தனை கடந்தன. rate கூறுகின்றன: "bridge 9am-ல் 20% உயர்ந்தது." per intersection cheap, new road count ചെയ്യാൻ per expensive. crucially, traffic counter *which car* causing problem கூற முடியாது. every individual license plate count counter put, ten thousand series, system fall over. cardinality — "which one" cost.
-
-**Logs** incident reports — crash பின் police officer notebook. ஒரு specific case நடந்தது ശരിயாக கூறுகின்றன: "car A 5th street intersection 9:14 red light ஓடியது, weather clear." rich detailed, count cheaply பெற முடியாது — crash count ஒவ்வொரு notebook read தேவை. prose ആയി எழுத log — "driver upset, weather bad" — unqueryable; field-based form — "intersection=5th, status=red_light, duration_ms=30" — aggregateable.
-
-**Traces** one car GPS tracking. causal structure கூறுகின்றன — ഏത് road slow, intersection which wait, detour ten minutes சேர்த்த இடம். sampled: ஒவ்வொரு second ஒவ்வொரு car track முடியாது. trace "one failing request time எப்படி spent" എൻ്റെறு கூறலாம் "how many requests failed" അല്ല — sample population അല്ല.
-
-Mistake interchangeable என treat செய்வது. "which learner affected" traffic counter-லிருந்து பதிலளிக்க முடியாது, identity கேள்வி, identity unbounded cardinality. "how many affected" single incident report-லிருந்து பதிலளிக்க முடியாது. மூன்று signals, correlation identifier-ஆல் join — license plate GPS tag entry exit வரை carry — "rate up" (metric) "ഈ ஒரு request fail" (log) "population இது" (join). Join இல்லாமல், ஒவ்வொன்றும் work ചെയ്യാൻும் மூன்று instruments, connect ഏത്வும் இல்லை.
-
----
-
-## விருப்பம் 2: examples
-
-> **trigger:** "help அளிக்காத alert fired യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"
-> **purpose:** production-ல் observability failures concrete உதாரணங்கள்.
-> **duration:** ~2 min
-
-Observability failures மூன்று உதாரணங்கள், ஒவ்வொன்றும் എന്ത് கற்பிக்கிறது.
-
-**உதாரணம் 1: யாரையும் wake ചെയ്യാൻாத CPU alert.** Platform cause-based alert: "CPU 80% மேல்". nightly batch job 3am-ல் fire, on-call engineer ஒவ்வொரு முறை wake, no users affect ചെയ്യാൻும் நிலை — batch deadline இல்லாத background work. real incident — peak hours model gateway timeout — CPU alert raise ஆகவில்லை, requests queued போது CPU low இருந்தது. cause metric user experience fixed relation இல்லை: affect ഏത്வும் இல்லாத conditions pages, affect ചെയ്യാൻும் ஒன்றுக்கு silent. fix symptom alert: "கடைசி 5 minutes-ல் 99% tutor requests succeeded-നെ விட குறைவு". lesson: service-level objective alert, cause metrics alert explain மட்டும், raise ஒருபோதும் இல்லை.
-
-**உதாரணம் 2: tail hide செய்த mean.** Dashboard p50 latency 200 ms report, tolerance உள்ளளவு. 2% requests 30 seconds எடுத்தன — model gateway timeout retry. 2% support எழுதுகிறவர்கள், p50 fast பெரும்பாலான requests എൻ്റെபதால் compatible. mean tail hide செய்கிறது. Latency population tolerance-க்கு ஏற்ற percentile report — பொதுவாக p95 p99 — request count tail absolute size visible. lesson: mean default, real problems invisible.
-
-**உதாரணம் 3: missing correlation identifier.** Tutor service learners subset-க்கு fail. metrics (rate 4.1% வரை), logs (1,843 identical errors), traces (412 sampled, gateway timeout) team வைத்திருந்தது. ஒவ்வொரு signal correct. learner session carry செய்த request, tenant, release SHA correlation identifier model call path-ஆல் carry செய்யவில்லை — three signals join முடியாது. Engineer affected population ninety minutes கைமுறையாக reconstruct, support queue நிரப்பியது. lesson: question list design artefact; missing attribute cost line code അല്ല, hour அதிகம் எடுக்கும் incident.
-
-மூன்றிலும் pattern: தோல்வி missing instrument bad threshold അല്ല. months முன்பு எடுக்கப்பட்ட schema decision — cause symptom இன்றி alerting, mean tail അല്ല report, correlation identifier omit — ஒவ்வொரு omission incident போது answerable question interpolation ஆக மாற்றியது.
-
----
-
-## branching points இன் சுருக்கம்
-
-| # | trigger text | main script-இல் இடம் | விருப்பம் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| 1 | "logs, metrics, traces வித்தியாசம் എന്ത്? interchangeably பயன்படுத்துவதை ചോദ്യംப்படுகிறேன்." | Opening-ലേക്ക്ப் பிறகு — "What Each Signal Is For" க்கு முன் | விருப்பம் 1: analogy |
-| 2 | "help அளிக்காத alert fired യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Question list design artefact" க்குப் பிறகு — "Alerting What Users Feel" க்கு முன் | விருப்பம் 2: examples |
-
----
-
-## பதிப்பு வரலாறு
-
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
-|---|---|---|---|
-| v1.0 | 2026-10-29 | முதல் draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

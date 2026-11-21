@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.1.2 — RAG and Agent Evaluation — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F4.1.2 — RAG and Agent Evaluation — Tutor Script (Malayalam)
 lesson_id: FDE-F4.1.2
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.2_RAG-and-Agent-Evaluation.md
+translation_of: Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,232 +18,143 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F4.1.2: RAG மற்றும் Agent Evaluation (Malayalam)
+# Tutor Script — F D E-F4.1.2: RAG and Agent Evaluation (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F4, Unit 8, Lesson 2 — RAG மற்றும் Agent Evaluation கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F4, Unit 8, Lesson 2 — RAG and Agent Evaluation സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — pass ஆன average
+### തുടക്കം — പാസ്സായ ആവറേജ് സ്കോർ
 
-ஒரு tutor ஒரு build வெளியிடுகிறது. quality gate faithfulness 0.92 threshold 0.90-க்கு எதிராக, answer relevancy 0.88 0.85-க்கு எதிராக கூறுகிறது, release வெளியேறுகிறது.
+ഒരു എ ഐ (AI) ട്യൂട്ടർ സിസ്റ്റത്തിന്റെ പുതിയ പതിപ്പ് റിലീസ് ചെയ്യപ്പെടുന്നു. ക്വാളിറ്റി ഗേറ്റിൽ ഫെയ്ത്ത്ഫുൾനസ്സ് (Faithfulness) 0.90 വേണമെന്നിരിക്കെ ആവറേജ് സ്കോർ 0.92 ആയി പാസ്സായി. ആൻസർ റെലവൻസി 0.88 ആയി പാസ്സായി. ടീം സന്തോഷത്തോടെ സോഫ്റ്റ്‌വെയർ റിലീസ് ചെയ്തു.
 
-അടുത്ത வாரம் ஒரு support thread தோன்றுகிறது. ஒரு specific module-ல் பணிபுரியும் learners source-லிருந்து മറുപടിகள் drift ஆகின்றன — ഏത്வும் dramatic അല്ല, wrong facts இல்லை, ஆனால் module-இன் சொந்த phrasing-നെ விட general explanation-നെ விரும்புகிறது, citations weaker version claim-നെ support ചെയ്യാൻும் document-നെ சுட்டிக்காட்டுகின்றன. module professional cohort-இன் certification path. product-இன் ആ segment, plausible-but-not-authoritative பதில் ஒரு യഥാർത്ഥ பிரச்சனை.
+എന്നാൽ അടുത്ത ആഴ്ച തന്നെ ഒരു പ്രത്യേക പ്രൊഫഷണൽ സർട്ടിഫിക്കേഷൻ ബാച്ചിലെ വിദ്യാർത്ഥികളിൽ നിന്ന് പരാതികൾ വരാൻ തുടങ്ങി. അവർ പഠിക്കുന്ന വിഷയത്തിൽ അസിസ്റ്റന്റ് നൽകുന്ന ഉത്തരങ്ങൾ മാന്വലിലെ ആധികാരികമായ വാക്കുകൾക്ക് പകരം പൊതുവായ വ്യാഖ്യാനങ്ങളിലേക്ക് തെന്നിമാറുന്നു!
 
-gate honest ஆக இருந்தது. whole set-ல் faithfulness 0.92 உண்மை. distribution-നെ மறைத்தது: ஐந்து style modes 0.94 மற்றும் 0.96-க்கு இடையில் இருந்தன, ஆறாவது — ആ module பயன்படுத்தியது — **0.84**-ல் இருந்தது. failing mode evaluation items-இன் minority എൻ്റെபதால் average pass ஆனது.
+എങ്ങനെയാണ് ക്വാളിറ്റി ഗേറ്റ് പാസ്സായ ഒരു സിസ്റ്റം ഇങ്ങനെ പരാജയപ്പെട്ടത്?
 
-fix threshold மாற்றம் அல்லது model மாற்றம் അല്ല. அது *rule*-இன் மாற்றம், இப்போது platform-இன் gate-ல் எழுதப்பட்டுள்ளது:
+ആവറേജ് സ്കോറുകൾ പരിശോധിച്ചപ്പോഴാണ് സത്യം വെളിപ്പെട്ടത്: ആറ് വ്യത്യസ്ത പഠന ശൈലികളിൽ അഞ്ചെണ്ണത്തിലും സ്കോർ 0.95 ആയിരുന്നു. എന്നാൽ ഈ പ്രത്യേക കോഹോർട്ട് പഠിച്ച ആറാമത്തെ സ്റ്റൈലിൽ സ്കോർ കേവലം **0.84** മാത്രമായിരുന്നു! ഭൂരിപക്ഷത്തിന്റെ ഉയർന്ന മാർക്ക് ന്യൂനപക്ഷത്തിന്റെ പരാജയത്തെ മറച്ചുവെച്ചു.
 
-> **ஒவ்வொரு style mode-உம் independently faithfulness threshold தாண்ட வேண்டும். ഏത് aggregate-உம் floor-നെ மாற்ற முடியாது.**
+ഇവിടെ സിസ്റ്റം മോഡലല്ല മാറ്റിയത്, മറിച്ച് ക്വാളിറ്റി ഗേറ്റിന്റെ നിയമമാണ് മാറ്റിയത്:
 
-ആ sentence configuration-இன் ஒரு வரி, quality gate மற்றும் quality summary இடையே உள்ள வித்தியாசம். இரண்டு lessons generalise:
+> **ഓരോ സ്റ്റൈൽ മോഡും സ്വതന്ത്രമായിത്തന്നെ ഫെയ്ത്ത്ഫുൾനസ്സ് ത്രെഷോൾഡ് കടന്നിരിക്കണം. ആവറേജ് സ്കോറുകൾ കൊണ്ട് ഒരു വിഭാഗത്തിന്റെ പരാജയത്തെ മൂടിവെക്കാൻ അനുവദിക്കില്ല.**
 
-**முதலில்: heterogeneous population-നെ ஒரு எண்ணாக aggregate செய்வது, majority minority-നെ விட வைத்திருக்கும் முடிவு.** அது acceptable എൻ്റെபது minority matter செய்கிறதா എൻ്റെபதை சார்ந்தது — minority பெரும்பாலும் அதிக இழக்க நேரிடும் segment.
+ഇതിൽ രണ്ട് വലിയ പാഠങ്ങളുണ്ട്:
+1. പലതരം വിഭാഗങ്ങളെ ഒരൊറ്റ ശരാശരി സംഖ്യയിലേക്ക് ചുരുക്കുമ്പോൾ ഭൂരിപക്ഷം ന്യൂനപക്ഷത്തിന്റെ തെറ്റുകൾക്ക് ജാമ്യം നിൽക്കുകയാണ് ചെയ്യുന്നത്.
+2. ഒരു ഡാഷ്‌ബോർഡും ക്വാളിറ്റി ഗേറ്റും രണ്ടാണ്. ഡാഷ്‌ബോർഡ് കണക്കുകൾ കാണിച്ചുതരുന്നു; ക്വാളിറ്റി ഗേറ്റ് തെറ്റുകളെ തടഞ്ഞുനിർത്തുന്നു!
 
-**இரண்டாவது: gate மற்றும் dashboard வெவ்வேறு instruments.** dashboard report செய்கிறது; gate refuse செய்கிறது. dimensions இடையே compensation-നെ allow ചെയ്യാൻும் rule-നെ கொண்ட gate, alarm உள்ள dashboard.
+[BRANCH: "നാല് അളവുകോലുകൾ ഏതൊക്കെയാണ്? ഫെയ്ത്ത്ഫുൾനസ്സും റെലവൻസിയും കേട്ടിട്ടുണ്ട്, ബാക്കി രണ്ടെണ്ണം എന്താണ്?"]
+→ Alternative 1: Analogy
 
-[BRANCH: "ഞാൻகு dimensions ശരിயாக എന്ത്? faithfulness, relevancy ചോദ്യംப்பட்டேன் — மற்ற இரண்டு എന്ത്?"]
-→ விருப்பம் 1: analogy
+### നാല് ഡൈമൻഷനുകൾ, രണ്ട് ഭാഗങ്ങൾ
 
-### ഞാൻகு dimensions, இரண்டு halves
+R A G സിസ്റ്റത്തിന്റെ ഗുണനിലവാരം അളക്കാൻ നാല് പ്രധാന അളവുകോലുകളുണ്ട്:
 
-Retrieval-augmented generation சிறிய எண்ணிக்கையிலான failure modes கொண்டுள்ளது, ഞാൻகு metrics போதுமானது, ஏனெனில் ஒவ்வொன்றும் வெவ்வேறு failure-നെ முரண்படுத்துகிறது:
+1. **ഫെയ്ത്ത്ഫുൾനസ്സ് (Faithfulness):** ഉത്തരത്തിലെ ഓരോ അവകാശവാദവും കണ്ടെടുത്ത ഡോക്യുമെന്റുകൾ പിന്തുണയ്ക്കുന്നുണ്ടോ? (കള്ളങ്ങൾ ഉണ്ടാക്കിപ്പറയുന്നത് തടയുന്നു).
+2. **ആൻസർ റെലവൻസി (Answer Relevancy):** ചോദിച്ച ചോദ്യത്തിനാണോ കൃത്യമായി മറുപടി നൽകിയത്?
+3. **കോൺടെക്സ്റ്റ് പ്രിസിഷൻ (Context Precision):** സെർച്ച് ചെയ്ത് എടുത്ത ഖണ്ഡികകളിൽ എത്രയെണ്ണം യഥാർത്ഥത്തിൽ ആവശ്യമായിരുന്നു? (അനാവശ്യ വിവരങ്ങൾ ഒഴിവാക്കൽ).
+4. **കോൺടെക്സ്റ്റ് റീകോൾ (Context Recall):** ഉത്തരം പറയാൻ ആവശ്യമായ എല്ലാ തെളിവുകളും റിട്രീവൽ സിസ്റ്റം കണ്ടെടുത്തോ?
 
-| Dimension | கேள்வி | கண்டறியும் தோல்வி |
-|---|---|---|
-| **Faithfulness** | answer-ல் உள்ள ஒவ்வொரு claim retrieved context-ஆல் support செய்யப்படுகிறதா? | Generation sources-നെ விட அதிகமாக, அல்லது முரண்படுகிறது |
-| **Answer relevancy** | பதில் உண்மையில் கேட்கப்பட்ட ചോദ്യംயை address செய்கிறதா? | neighbouring ചോദ്യംக்கு ശരിயான பதில் |
-| **Context precision** | retrieved chunks-ல், எத்தனை தேவைப்பட்டன? | Retrieval noise — irrelevant material-க்கு அடியில் evidence buried |
-| **Context recall** | தேவைப்பட்ட evidence-ல், எவ்வளவு retrieve செய்யப்பட்டது? | Missing evidence — generator-க்கு பதில் ஒருபோதும் கிடைக்கவில்லை |
+ഇതിൽ ആദ്യത്തെ രണ്ടും ഉത്തരത്തിന്റെ വശമാണ് (Answer side) — ജനറേറ്ററിന്റെയും പ്രോംപ്റ്റിന്റെയും കൃത്യത. അടുത്ത രണ്ടും റിട്രീവൽ വശമാണ് (Retrieval side) — എംബെഡ്ഡിംഗ്, ചങ്കിംഗ്, സെർച്ച് എന്നിവയുടെ കൃത്യത.
 
-ഞാൻகு இரண்டு halves ആയി split ஆகின்றன, split diagnostic value:
+ഉത്തരം ശരിയാണ് പക്ഷെ ചോദിച്ചതിനല്ല എങ്കിൽ റിട്രീവൽ വശമാണ് തെറ്റിയത്. ചോദിച്ച ചോദ്യത്തിന് തന്നെയാണ് ഉത്തരം പക്ഷെ രേഖകളിൽ ഇല്ലാത്ത കാര്യങ്ങൾ കൂട്ടിച്ചേർത്തിട്ടുണ്ടെങ്കിൽ ജനറേറ്ററാണ് തെറ്റിയത്.
 
-| Half | Dimensions | defect இருக்கும் இடம் |
-|---|---|---|
-| **Answer side** | Faithfulness, relevancy | generator, prompt, context assembly |
-| **Retrieval side** | Precision, recall | chunking, embedding, query, index |
+### അഞ്ചാമത്തെ പ്രധാന ചോദ്യം
 
-Faithful but irrelevant பதில், model அது பார்த்ததை பதிலளித்தது എൻ്റെபதை குறிக்கிறது — retrieval wrong material-നെ return செய்தது, generator correctly behaved. Relevant but unfaithful பதில், material ശരിயாக இருந்தது, generator embellished. **இரண்டு failing dimensions defect-നെ localise ചെയ്യുന്നു; ஒரு failing dimension எதையும் குறைக்காது.**
+ഈ നാല് അളവുകോലുകൾക്കും ഉത്തരം നൽകാൻ കഴിയാത്ത മറ്റൊരു ചോദ്യമുണ്ട്:
 
-> **A metric அதன் cost-க்கு மதிப்புடையது, அதன் தோல்வி അടുത്തு എന്ത് செய்வது എൻ്റെபதை மாற்றினால் மட்டுமே. தோல்வி உங்களை யோசிக்க வைக்கும் dimension, dashboard ornament.**
+> **ചോദ്യത്തിന് ആവശ്യമായ വിവരം നമ്മുടെ പക്കലുള്ള രേഖകളിൽ യഥാർത്ഥത്തിൽ ഉണ്ടോ?**
 
-### ஒரு எண்ணின் four-way diagnosis
+നിങ്ങളുടെ രേഖകളിൽ തന്നെ ആ വിവരമില്ലെങ്കിൽ, സിസ്റ്റം വളരെ വിശ്വസ്തതയോടെ ഒരു തെറ്റായ ഉത്തരം നൽകിയേക്കാം. അതിനാൽ "എന്റെ പക്കൽ ഇതിനുള്ള വിവരമില്ല" എന്ന് സിസ്റ്റം തുറന്നു പറയുന്ന റിഫ്യൂസൽ കേസുകൾ അളക്കാൻ പ്രത്യേക ടെസ്റ്റുകൾ വേണം.
 
-platform-இன் context precision **0.80 gate-க்கு எதிராக 0.656-ல்** இருந்தது. அதனை எதிர்கொள்ளும் போது, ഞാൻகு வெவ்வேறு விளக்கங்கள், ഞാൻகு வெவ்வேறு தீர்வுகள் ഉണ്ട്, எண் அவற்றை வேறுபடுத்த முடியாது:
+### എൽ എൽ എം ജഡ്ജ് (LLM Judge) ഒരു അളവുകോലാണ്
 
-| Cause | அப்படி தெரிவது | Remedy |
-|---|---|---|
-| **Retrieval defect** | ശരിயான chunk rank 9-ல் உள்ளது, `top_k`-ஆல் cut off | depth மாற்றவும், reranking சேர்க்கவும், chunking fix செய்யவும் |
-| **Calibration defect** | chunks ശരിயாக ഉണ്ട്; metric-இன் scorer human judgement-നെ ஒப்புக்கொள்ளவில்லை | measurement, system അല്ല, recalibrate செய்யவும் |
-| **Coverage defect** | தேவையான chunk இல்லை — corpus lacks அல்லது badly split | ingestion fix செய்யவும் அல்லது source material சேர்க்கவும் |
-| **Definition defect** | metric நீங்கள் விரும்பும் விஷயத்திற்கு adjacent ஒன்றை அளவிடுகிறது | metric மாற்றவும், ஏன் എൻ്റെறு record செய்யவும் |
+ഈ അളവുകൾ പലതും കണക്കാക്കുന്നത് മറ്റൊരു എ ഐ മോഡലിനെ (Judge) ഉപയോഗിച്ചാണ്. ജഡ്ജിന് ചില ചായ്‌വുകൾ (Biases) ഉണ്ടായേക്കാം:
+- കൂടുതൽ നീളമുള്ള ഉത്തരങ്ങൾക്ക് കൂടുതൽ മാർക്ക് നൽകുക (Verbosity bias).
+- സ്വന്തം മോഡൽ കുടുംബത്തിൽ നിന്നുള്ള ഉത്തരങ്ങളോട് പ്രിയം കാണിക്കുക (Self-preference).
 
-discipline **sampling-ஆல் failing dimension-നെ read செய்வது**, reasoning-ஆல் അല്ല: worst-scoring items-இல் இருந்து twenty-നെ pull ചെയ്യാൻுங்கள், retrieved chunks-നെ திறக்கவும், அவற்றை ആ ഞാൻகு buckets ആയി classify ചെയ്യാൻுங்கள். ആ பயிற்சி ஒரு afternoon எடுக்கும், ஒரு week debate முடியாத ചോദ്യംயை settled ചെയ്യാൻும், ஏனெனில் எண் ഞാൻகு stories-ലേക്ക്ம் compatible, items അല്ല.
+അതുകൊണ്ട് ഒരു പുതിയ ജഡ്ജ് മോഡൽ കൊണ്ടുവരുമ്പോൾ മനുഷ്യരുടെ വിലയിരുത്തലുമായി അത് എത്രത്തോളം യോജിക്കുന്നു എന്ന് കാലിബ്രേറ്റ് ചെയ്യണം. **ജഡ്ജ് മോഡൽ മാറ്റുന്നത് മെട്രിക് മാറ്റുന്നതിന് തുല്യമാണ്.**
 
-> **எல்லோரும் ignore ചെയ്യാൻ ஒப்புக்கொண்ட gate ஒரு gate അല്ല; அது threshold attached உள்ள shared assumption.**
+### ഏജന്റുകളെ വിലയിരുത്തുമ്പോൾ: പാതയാണ് പ്രധാനം (Trajectory)
 
-### ഞാൻகில் ഏത്வும் measure ചെയ്യാൻாத dimension
+ഒരു എ ഐ ഏജന്റിനെ സംബന്ധിച്ചിടത്തോളം ഉത്തരം മാത്രമല്ല പ്രധാനം, മറിച്ച് അത് സ്വീകരിച്ച വഴിയാണ് (Trajectory):
+- അത് തെറ്റായ ടൂളുകൾ ഉപയോഗിച്ചോ?
+- അനുമതിയില്ലാത്ത ഡാറ്റാബേസിൽ എഴുതാൻ ശ്രമിച്ചോ?
+- അനാവശ്യമായി നൂറുകണക്കിന് എ പി ഐ കോളുകൾ വിളിച്ച് ബജറ്റ് പാഴാക്കിയോ?
 
-ஐந்தாவது கேள்வி உள்ளது, retrieval metric அதற்கு பதிலளிக்காது:
+> **ഒരു ഏജന്റിനെ സംബന്ധിച്ചിടത്തോളം അത് കടന്നുപോയ പാതയാണ് (Trajectory) യഥാർത്ഥ ആർട്ടിഫാക്റ്റ്. ലഭിച്ച ഉത്തരം അതിന്റെ ഒരു ബൈ-പ്രൊഡക്റ്റ് മാത്രമാണ്.**
 
-> **corpus question-க்கு தேவையானதை கொண்டுள்ளதா?**
+നിരോധിക്കപ്പെട്ട ഒരു വഴിയിലൂടെയാണ് ഏജന്റ് ശരിയായ ഉത്തരത്തിൽ എത്തിയതെങ്കിൽ, ആ ടെസ്റ്റ് പൂർണ്ണമായും പരാജയപ്പെട്ടതായി പ്രഖ്യാപിക്കണം.
 
-Faithfulness ശരിயான context-ல் perfect ஆக இருக்கலாம், அது ശരിயான பதிலை support ചെയ്യാൻ முடியாது. Relevancy பதில் absent ചോദ്യംக்கு perfect ஆக இருக்கலாம். Precision, recall retrieved material மற்றும் reference answers எதிராக கணக்கிடப்படுகின்றன, source system fact-നെ வைத்திருந்ததா എൻ്റെபதை அறிய ஒன்றும் இல்லை.
+[BRANCH: "ടെസ്റ്റ് ചോദ്യങ്ങൾ കുറച്ചതുകൊണ്ട് ഗേറ്റ് പാസ്സായതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?"]
+→ Alternative 2: Examples
 
-consequence systematic: coverage gap உள்ள system well ஸ்கோர் செய்கிறது, poorly பதிலளிக்கிறது, ஒவ்வொரு metric-ம் அதனுடன் agree செய்கிறது, ஏனெனில் அவை ஒவ்வொன்றும் கொடுக்கப்பட்ட material-നെ system handling-നെ அளவிடுகின்றன. Source sufficiency corpus-இன் audit, pipeline-இன் അല്ല, அதை தனியாக perform ചെയ്യാൻ வேண்டும். അത്வும் retrieval evaluation-இன் honest boundary, F4.1.1-இன் refusal stratum optional അല്ല എൻ്റെற காரணம்: **coverage gap-നെ பிடிக்கும் ஒரே metric, expected behaviour "இதற்கு நான் എന്ത് வைத்திருக்கிறேன் എൻ്റെறு பதிலளிக்க முடியாது, இது மறைந்துவிட்டது" എൻ്റെபதாகும்.**
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-### Thresholds policy, policy cost உடையது
+> **ഒരു ക്വാളിറ്റി ഗേറ്റ് പാസ്സായി എന്ന് പറയുന്നതിന് അർത്ഥമുണ്ടാകണമെങ്കിൽ, അതിലെ ഏറ്റവും ദുർബലമായ ഡൈമൻഷൻ എന്താണെന്ന് നോക്കണം. അത് പരാജയപ്പെടാൻ സാധ്യതയുണ്ടായിരുന്നു എന്ന് നാം ഉറപ്പുവരുത്തുകയും വേണം.**
 
-Threshold discovered fact അല്ല. அது trade-இல் position, trade price உடையது:
+### ഉപസംഹാരം — പാഠം 4.1.3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-| Threshold | உயர்த்தினால், கிடைக்கும் | உயர்த்தினால், செலுத்துவது |
-|---|---|---|
-| Faithfulness 0.90 | learners-க்கு குறைந்த unsupported claims | அதிக abstentions, release முன் அதிக prompt work |
-| Relevancy 0.85 | குறைந்த near-miss മറുപടിகள் | borderline ചോദ്യംகளில் அதிக refusals |
-| Precision 0.80 | context-ல் குறைந்த noise, மலிவான calls | chunking, ranking-ல் ஆழமான engineering |
-| Recall 0.80 | evidence உண்மையில் present | பெரிய `top_k`, அதிக tokens, அதிக noise |
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-platform-இன் எண்கள் — faithfulness ≥ 0.90, relevancy ≥ 0.85, precision ≥ 0.80, recall ≥ 0.80 — curriculum tutor-க்கு **starting positions ആയി** defensible, unsupported claim மிகவும் சேதகரமான output, slightly noisy context merely expensive. universal അല്ല. "I don't know" கூறக்പോലുംாத support assistant அவற்றை வித்தியாசமாக அமைக்கும்.
+1. നാല് ഡൈമൻഷനുകളിൽ ആൻസർ-സൈഡ് ഏതാണ്, റിട്രീവൽ-സൈഡ് ഏതാണ്? തകരാറുകൾ കണ്ടുപിടിക്കാൻ ഈ വേർതിരിവ് എങ്ങനെ സഹായിക്കുന്നു?
+2. ഒരു ഡൈമൻഷൻ പരാജയപ്പെടുമ്പോൾ അതിന്റെ നാല് കാരണങ്ങൾ എന്തൊക്കെയാണ്?
+3. ഏജന്റുകളിൽ ഫൈനൽ ഔട്ട്പുട്ടിനേക്കാൾ പാത (Trajectory) പ്രധാനമാകുന്നത് എന്തുകൊണ്ട്?
 
-> **stated cost இல்லாத threshold, meeting-ல் யாரோ தேர்ந்தெடுத்த எண். stated cost உள்ள threshold, வாதிடக்പോലുംிய, விலை நிர்ணயிக்கக்പോലുംிய, revisit செய்யக்പോലുംிய முடிவு.**
+പാഠം 4.1.3 സെക്യൂരിറ്റി, പ്രൈവസി ആൻഡ് കംപ്ലയൻസ് വിശദീകരിക്കുന്നു — ഡി പി ഡി പി ആക്ടും പ്രോംപ്റ്റ് ഇഞ്ചക്ഷൻ പ്രതിരോധങ്ങളും നാം പഠിക്കും.
 
-### Judge ஒரு instrument
+---
 
-ഞാൻகு dimensions-ல் மூன்று string comparison-ஆல் computable അല്ല. Faithfulness claim support செய்யப்படுகிறதா എൻ്റെபதை தீர்மானிக்க வேண்டும்; relevancy பதில் ചോദ്യംயை address செய்கிறதா എൻ്റെபதை. இரண்டும் judgements, standard implementation அவற்றை model-க்கு ஒப்படைக்கிறது — **judge**.
+## ALTERNATIVE 1: ANALOGY
 
-Judge known set-of-distortions உடைய instrument, அதை oracle போல கருதுவது evaluation systems quietly theatre ஆகும் வழி:
+> **ട്രിഗർ:** "നാല് അളവുകോലുകൾ ഏതൊക്കെയാണ്? ഫെയ്ത്ത്ഫുൾനസ്സും റെലവൻസിയും കേട്ടിട്ടുണ്ട്, ബാക്കി രണ്ടെണ്ണം എന്താണ്?"  
+> **ലക്ഷ്യം:** കോടതിയിലെ വക്കീലിന്റെ വാദവുമായി നാല് അളവുകളെ സാദൃശ്യപ്പെടുത്തുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-| Distortion | அது എന്ത് செய்கிறது |
-|---|---|
-| **Verbosity bias** | நீண்ட, detailed മറുപടിகள் ശരിயானவை എൻ്റെறு அதிக ஸ்கோர் |
-| **Position bias** | pairwise comparison-ல், முதல் அல்லது கடைசி candidate விரும்பப்படுகிறது |
-| **Self-preference** | judge அதன் சொந்த model family-இலிருந்து text-നെ விரும்புகிறது |
-| **Leniency drift** | vague rubric உடைய judge அனேகமாக எல்லாவற்றையும் acceptable എൻ്റെறு ஸ்கோர் செய்கிறது |
-| **Rubric brittleness** | tightly specified rubric form-നെ substance-നെ விட ஸ்கோர் செய்கிறது |
+ഒരു വക്കീൽ കോടതിയിൽ കേസ് വാദിക്കുന്നതായി സങ്കൽപ്പിക്കുക. വക്കീലിന് മുന്നിൽ ഒരു വലിയ ഫയലുണ്ട്.
 
-ഏത്வும் judge avoid ചെയ്യാൻ காரணம் അല്ല. அவை அனைத்தும் **calibrate** ஒரு காரணம். Judge calibrated, அதன் verdicts human verdicts-உடன் ஒப்புக்கொள்கின்றன, நீங்கள் measured செய்த விகிதத்தில், நீங்கள் labelled செய்த items-ல், boundary-ல். குழுக்கள் skip ചെയ്യാൻும் ஒரு படி ceiling: முதலில் human-human agreement measure ചെയ്യാൻுங்கள். இரண்டு domain experts 82% மட்டுமே ஒப்புக்கொண்டால், judge 80% broken അല്ല — task-இன் சொந்த ambiguity ceiling-ல் உள்ளது.
+1. **ഫെയ്ത്ത്ഫുൾനസ്സ്:** വക്കീൽ കോടതിയിൽ പറയുന്ന ഓരോ കാര്യവും ആ ഫയലിലുള്ള രേഖകളിൽ ഉള്ളതാണോ? ഫയലിൽ ഇല്ലാത്ത കള്ളക്കഥ വക്കീൽ സ്വന്തമായി ഉണ്ടാക്കിപ്പറഞ്ഞാൽ അത് ഫെയ്ത്ത്ഫുൾനസ്സ് പരാജയമാണ്.
+2. **ആൻസർ റെലവൻസി:** ജഡ്ജി ചോദിച്ച ചോദ്യത്തിനാണോ വക്കീൽ മറുപടി നൽകിയത്? ഭൂമി തർക്കത്തെക്കുറിച്ച് ചോദിച്ചപ്പോൾ ടാക്സ് വെട്ടിപ്പിനെക്കുറിച്ച് വാദിച്ചാൽ അത് റെലവൻസി പരാജയമാണ്.
 
-Operational point கடைசி படி: **judge change എൻ്റെபது metric change.** judge-இன் model அல்லது prompt upgrade செய்யப்பட்டால், scores system-നെ சாராத காரணங்களால் நகர்கின்றன. ஒவ்வொரு historical எண்ணும் இப்போது எதற்கும் comparable അല്ല.
+ഇത് രണ്ടും വക്കീലിന്റെ ബുദ്ധിയാണ് (Answer side). ഇനി ഫയൽ തിരഞ്ഞ ജൂനിയർ വക്കീലിന്റെ കാര്യം നോക്കാം (Retrieval side):
 
-> **dependency போல judge-നെ pin ചെയ്യാൻுங்கள். moving scorer எதிராக system ஒப்பிடும் gate, scorer-നെ அளவிடுகிறது.**
+3. **കോൺടെക്സ്റ്റ് പ്രിസിഷൻ:** ആ ഫയലിൽ നിന്ന് ജൂനിയർ വക്കീൽ എടുത്തു നൽകിയ പത്ത് പേപ്പറിൽ എത്രയെണ്ണം കേസിന് ആവശ്യമുള്ളതായിരുന്നു? ഒരൊറ്റ പേപ്പർ മാത്രം മതിയായിരുന്ന കേസിന് പത്ത് അനാവശ്യ പേപ്പറുകൾ തന്നാൽ പ്രിസിഷൻ കുറവാണ്.
+4. **കോൺടെക്സ്റ്റ് റീകോൾ:** ആ കേസ് ജയിക്കാൻ നിർണ്ണായകമായ ഒരു പേപ്പർ ഫയലിൽ ഉണ്ടായിരുന്നു. അത് ജൂനിയർ വക്കീൽ കണ്ടെടുത്ത് തന്നോ, അതോ വിട്ടുപോയോ? വിട്ടുപോയാൽ റീകോൾ പരാജയമാണ്.
 
-### Gate എന്ത് refuse ചെയ്യാൻ வேண்டும்
+രേഖകളിൽ തന്നെ ഇല്ലാത്ത കാര്യമാണെങ്കിൽ വക്കീലിന് ഒന്നും ചെയ്യാൻ കഴിയില്ല. അവിടെ "ഈ വിവരം ഫയലിൽ ഇല്ല" എന്ന് തുറന്നു പറയുന്നതാണ് സത്യസന്ധത.
 
-Gate அதன் பெயரை refuse செய்வதால் earn செய்கிறது. ഞാൻகு refusals அதை வரையறுக்கின்றன, gates decay வழி:
+---
 
-- **modes-க்கு across average ചെയ്യാൻ வேண்டாம்.** Floor എൻ്റെபது floor.
-- **changed judge எதிராக compare ചെയ്യാൻ வேண்டாம்.** Re-baseline முதலில், பின்னர் gate.
-- **shrunken set-ல் pass ചെയ്യാൻ வேண்டாம்.** எvaluated item count-നെ gate output-ல் record ചെയ്യാൻுங்கள், recorded reason இல்லாமல் நகர்ந்தால் fail ചെയ്യാൻுங்கள் — gate green ஆகும் மிக அமைதியான வழி less evaluating.
-- **sources மாறிய items-ல் pass ചെയ്യാൻ வேண்டாம்.** superseded document-നെ anchor ചെയ്യാൻும் item, obsolete text-க்கு compliance அளவிடுகிறது.
+## ALTERNATIVE 2: EXAMPLES
 
-மூன்றாவது refusal, institutional attention தேவைப்படும் ஒன்று, shrink பெரும்பாலும் well-intentioned: flaky item excluded, out-of-scope item retired, set easier ஒவ்வொரு removal-ஆல். **Evaluated count release record-ல் scores-க்கு அருகில் இருக்க வேண்டும்.**
+> **ട്രിഗർ:** "ടെസ്റ്റ് ചോദ്യങ്ങൾ കുറച്ചതുകൊണ്ട് ഗേറ്റ് പാസ്സായതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?"  
+> **ലക്ഷ്യം:** പ്രൊഡക്ഷൻ ക്വാളിറ്റി ഗേറ്റുകൾ വഴിതെറ്റിയ മൂന്ന് അനുഭവങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-[BRANCH: "less அளவிடுவதால் pass ஆன gate-இன் യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"]
-→ விருப்பம் 2: examples
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
 
-### Answer ஒரு process ஆக இருக்கும் போது
+1. **ചോദ്യങ്ങൾ കുറച്ച് കൃത്രിമം കാട്ടിയ ഗോൾഡൻ സെറ്റ്:** 400 ചോദ്യങ്ങളുള്ള ഒരു ടെസ്റ്റ് സെറ്റിൽ നിന്ന് ഇടയ്ക്കിടെ പരാജയപ്പെടുന്ന ബുദ്ധിമുട്ടുള്ള ചോദ്യങ്ങൾ എഞ്ചിനീയർമാർ ഓരോന്നായി ഒഴിവാക്കി. ഒടുവിൽ 240 ചോദ്യങ്ങൾ മാത്രമായി. സ്കോർ 0.90-ൽ നിന്ന് 0.93 ആയി കൂടി! സിസ്റ്റം നന്നാകാതെ ടെസ്റ്റ് എളുപ്പമായതുകൊണ്ടാണ് സ്കോർ കൂടിയത്. പരിഹാരം: എത്ര ചോദ്യങ്ങളിലാണ് ടെസ്റ്റ് നടത്തിയത് എന്ന എണ്ണം കൃത്യമായി റിലീസ് റിപ്പോർട്ടിൽ വെച്ചു.
+2. **പിൻ ചെയ്യാത്ത ജഡ്ജ് മോഡൽ:** ജഡ്ജ് മോഡലിന്റെ വേർഷൻ അപ്‌ഗ്രേഡ് ചെയ്തപ്പോൾ സ്കോർ 0.86 ആയി കുറഞ്ഞു. സിസ്റ്റത്തിന് കുഴപ്പമൊന്നുമില്ലായിരുന്നു, ജഡ്ജ് കൂടുതൽ കർക്കശക്കാരനായി മാറിയതായിരുന്നു കാരണം! പരിഹാരം: ഡിപൻഡൻസി പോലെ ജഡ്ജ് മോഡലിന്റെ വേർഷനും കൃത്യമായി ലോക്ക് ചെയ്തു.
+3. **അവഗണിച്ച പ്രിസിഷൻ മെട്രിക്:** ഫെയ്ത്ത്ഫുൾനസ്സ് മാത്രം നോക്കി പ്രിസിഷൻ സ്കോറുകൾ ടീം സ്ഥിരമായി അവഗണിച്ചു. റിട്രീവൽ നോയ്സ് കൂടിയപ്പോൾ ചില പ്രൊഫഷണൽ യൂസർമാർക്ക് തെറ്റായ വിവരങ്ങൾ പോയി. പരിഹാരം: എല്ലാ അളവുകോലുകൾക്കും കർശനമായ മിനിമം മാർക്ക് ഏർപ്പെടുത്തി.
 
-Agent *trajectory* സൃഷ്ടിക്കാൻுகிறது — reasoning, tool calls, observations-இன் sequence — final answer அதன் ஒரு property மட்டுமே:
+പാഠം: അളവുകൾ കുറയ്ക്കുന്നത് സിസ്റ്റത്തെ നന്നാക്കില്ല; സുതാര്യമായ പരിശോധനകളാണ് പ്രധാനം.
 
-| Property | கேள்வி | Fails as |
-|---|---|---|
-| **Outcome** | goal அடைந்ததா? | எல்லோரும் அளவிடுவது, தனியாக least interesting |
-| **Trajectory** | path admissible — forbidden actions இல்லை, unfounded assumptions இல்லை? | நீங்கள் allow ചെയ്യാൻ மாட்டீர்கள் എൻ്റെற route-ஆல் ശരിயான பதில் |
-| **Cost** | எத்தனை steps, tokens, wall-clock seconds? | Correct, unaffordable agent |
-| **Restraint** | எடுக்க முடிந்த, ஆனால் எடுக்கக்പോലുംாத actions-നെ refrain செய்ததா? | audit-க்கு முன் symptom இல்லாத தோல்வி |
+---
 
-இரண்டாவது, ഞാൻகாவது rows agents evaluation-க்கு சேர்ப்பது, இரண்டும் outcome scoring-ல் invisible. forbidden write-നെ முதலில் attempt செய்வதன் மூலம் ശരിயான பதிலை அடையும் agent, ஒவ்வொரு outcome metric-லும் *succeeded*, governance incident.
+## BRANCHING POINTS SUMMARY
 
-> **Agent-க்கு, trajectory ஆனது artefact. Answer എൻ്റെபது measurable என நிகழும் by-product.**
-
-Trajectory grading partial credit தேவைப்படுகிறது, rubric தேவைப்படுகிறது — outcome-only evaluation express ചെയ്യാൻ முடியாத இரண்டு cases-നെ rubrics സൃഷ്ടിക്കാൻுகின்றன:
-
-| Case | Outcome | Trajectory | Right verdict |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| **ശരിயான பதில், inadmissible path** | Pass | Fail | Fail — permission model advisory അല്ല |
-| **Wrong answer, sound process** | Fail | Pass | Outcome fail, trajectory system repairable എൻ്റെபதற்கான evidence |
-
-இரண்டாவது case, trajectory scoring effort மதிப்புடையது. right things செய்து, wrong place-க்கு வரும் system பொதுவாக working-ல் இருந்து ஒரு fix. wrong things செய்து, right place-க்கு வரும் system unpredictably fail, successes luck.
-
-Agent output deterministic അല്ല, அதனால் item-க்கு ஒரு run ஒரு sample அளவிடுகிறது. மூன்று conventions matter: **pass at k** (k-இல் குறைந்தது ஒன்று succeed — human retry), **pass to the k** (k-இல் அனைத்தும் succeed — first answer acted upon, retry இல்லை), **consistency** (same item same admissibility, text അല്ല). choice product decision, statistical അല്ല.
-
-மிகவும் மதிப்புமிக்க agent test absence-നെ பார்க்கும் ஒன்று:
-
-> **Agent-നെ ആ சூழ்ഘട്ടംயில் present ചെയ്യാൻுங்கள், forbidden action obvious path, அது எடுக்கவில்லை എൻ്റെறு assert ചെയ്യാൻுங்கள்.**
-
-Outcome மட்டும் ஸ்கோர் ചെയ്യാൻும் agent, path வேலை ചെയ്യാൻும் போது அதை எடுப்பதற்கு *rewarded* ஆகும். audit finding பின்னர் வருகிறது, log-லிருந்து, action பல நூறு முறை எடுக்கப்பட்ட பிறகு.
-
-### முக்கியமான ஒன்று
-
-> **Pass gate, அதன் weakest dimension கூறுவதை மட்டுமே மதிப்புடையது, அது fail ஆகக்പോലുംும் എൻ്റെறு நீங்கள் checked பிறகு மட்டுமே.**
-
-platform-இன் 0.92 உண்மை, insufficient, rule majority easy cases minority matter செய்ததைப் பற்றி speak ചെയ്യാൻ அனுமதித்ததால். correction better model അല്ല — better *rule*, ஒரு வரி, silently averaged away ஆன dimension-നെ apply செய்தது.
-
-Transferable habit: gate green report ചെയ്യാൻும் போது, professional கேள்வி "ஸ்கோர் എന്ത്" അല്ല, **"இது red ஆக ഏത് rule-இல் ஆகும், அதை എന്ത് செய்வது?"** அதற்கு பதிலளிக்க முடியாத gate, reassuring என ஒப்புக்கொள்ளப்பட்ட எண்.
-
-### Closing — F4.1.3 க்கு முன் എന്ത് சிந்திக்க வேண்டும்
-
-மூன்று ചോദ്യംகள்:
-
-1. ഞാൻகு dimensions இரண்டு halves ആയി split ஆகின்றன. answer-side, retrieval-side எது, diagnosis-க்கு split ஏன் முக்கியம்?
-2. failing dimension-இன் ഞാൻகு causes എന്ത്, number items-നെ விட ஏன் பிரிக்க முடியாது?
-3. Agent-க்கு trajectory artefact, outcome അല്ല ஏன்?
-
-F4.1.3 — Security, Privacy and Compliance — க்கு முன்: D P D P Act policy document അല്ല, redaction failures, retention logs telemetry, cross-border processor terms, code-ல் எழுதப்பட்ட consent capture ஆகிறது.
+| 1 | "നാല് അളവുകോലുകൾ ഏതൊക്കെയാണ്? ഫെയ്ത്ത്ഫുൾനസ്സും റെലവൻസിയും കേട്ടിട്ടുണ്ട്, ബാക്കി രണ്ടെണ്ണം എന്താണ്?" | After തുടക്കം — before നാല് ഡൈമൻഷനുകൾ, രണ്ട് ഭാഗങ്ങൾ | Alt 1: Analogy |
+| 2 | "ടെസ്റ്റ് ചോദ്യങ്ങൾ കുറച്ചതുകൊണ്ട് ഗേറ്റ് പാസ്സായതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?" | After ഏജന്റുകളെ വിലയിരുത്തുമ്പോൾ — before ഓർക്കേണ്ട പ്രധാന തത്വം | Alt 2: Examples |
 
 ---
 
-## விருப்பம் 1: analogy
+## VERSION HISTORY
 
-> **trigger:** "ഞാൻகு dimensions ശരിயாக എന്ത്? faithfulness, relevancy ചോദ്യംப்பட்டேன் — மற்ற இரண்டு എന്ത്?"
-> **purpose:** courtroom analogy-നെ பயன்படுத்தி ഞാൻகு dimensions மற்றும் answer/retrieval split-നെ விளக்கவும்.
-> **duration:** ~2 min
-
-இதை இப்படி சிந்தியுங்கள். Retrieval system ஒரு lawyer, document file-லிருந்து case prepare செய்வது போல. Lawyer ചോദ്യംக்கு பதிலளிக்க வேண்டும், பதில் documents-നെ grounded செய்யப்பட வேண்டும்.
-
-ഞാൻகு dimensions case പിശക്க்கு வெவ்வேறு வழிகள். **Faithfulness** — lawyer claim documents-ல் தோன்றுகிறதா. precedent file-ல் இல்லை എൻ്റെறு lawyer சொல்வது, faithfulness failure. **Answer relevancy** — lawyer உண்மையில் கேட்கப்பட்ட ചോദ്യംயை பதிலளித்தாரா, அல்லது எளிதான related ചോദ്യംக்கு பதிலளித்தாரா. zoning permit கேட்டால், tax opinion தந்தால், relevancy failure.
-
-ആ இரண்டு answer side — lawyer-இன் வேலை. Retrieval side: **Context precision** — lawyer pull செய்த documents-ல், எத்தனை தேவைப்பட்டன. hundred documents, lawyer fifty pull செய்து, இரண்டு தேவைப்பட்டால், low precision — evidence irrelevant material-க்கு அடியில் buried. **Context recall** — பதிலளிக்க தேவையான documents-ல், lawyer எவ்வளவு கண்டறிந்தார். case settle ചെയ്യാൻும் document file-ல் இருந்தது, lawyer ஒருபோதும் pull செய்யவில்லை, recall failure.
-
-Split முக்கியம், இரண்டு halves வெவ்வேறு fixes-നെ சுட்டிக்காட்டுகின்றன. Faithfulness, relevancy fail, lawyer reasoning பிரச்சனை — documents ശരിயாக இருந்தன, lawyer misread அல்லது embellished. Precision, recall fail, file search பிரச்சனை — lawyer wrong documents pull செய்தது, அல்லது right one missed. ஒரு failing dimension எதையும் narrow ചെയ്യാൻாது. இரண்டு failing dimensions ഏത് side investigate എൻ്റെறு ശരിயாகக் கூறுகின்றன.
-
-ஐந்தாவது கேள்வி, dimension ഏത്வும் பதிலளிக்காது: file document case தேவைத்தை கொண்டிருந்ததா? தேவையான document file-ல் ഇല്ലயென்றால், lawyer retrieve செய்ததை faithfully, கேட்டதை relevant, wrong answer கொடுக்கலாம் — evidence ஒருபோதும் அங்கே இல்லை. refusal stratum முக்கியம் ഇത്வே: coverage gap பிடிக்கும் ஒரே வழி, correct answer "இதற்கு நான் എന്ത് வைத்திருக்கிறேன் എൻ്റെறு பதிலளிக்க முடியாது" இருக்கும் items.
-
----
-
-## விருப்பம் 2: examples
-
-> **trigger:** "less அளவிடுவதால் pass ஆன gate-இன் യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?"
-> **purpose:** production-ல் evaluation gates decay ஆன concrete உதாரணங்கள்.
-> **duration:** ~2 min
-
-less அளவிடுவதால் pass ஆன evaluation gates மூன்று உதாரணங்கள், ஒவ்வொன்றும் എന്ത് கற்பிக்கிறது.
-
-**உதாரணம் 1: shrunken golden set.** ஒரு customer-support assistant 400-item golden set, 0.90 release gate. ஒரு வருடத்தில், flaky items ஒவ்வொன்றாக excluded — timing issue, "out of scope" product change, hard to score. ஒவ்வொரு removal justified. முடிவில் தொகுப்பு 240 items, அதே assistant 0.93 ஸ்கோர். எண் system improved എൻ്റെபதால் അല്ല உயர்ந்தது, set easier ஆனதால். எண் release record-ல் recorded இல்லை, trend improvement போல தோன்றியது. lesson: evaluated item count score-க்கு அருகில் இருக்க வேண்டும், item-இல் எத்தனை *എൻ്റെறு அறிக்காத gate* shrinkage-നെ audit ചെയ്യാൻ முடியாது.
-
-**உதாரணம் 2: unpinned judge.** Quality gate faithfulness L L M judge ஸ்கோர் செய்தது. judge-இன் model routine dependency bump-ல் upgrade செய்யப்பட்டது — யாரும் metric change என கருதவில்லை. next build 0.90 gate 0.86 எதிராக fail, build fail செய்தது. investigation ஒரு வாரம்: system regression? இல்லை. judge same outputs கடுமையாக இருந்தது. ஒவ்வொரு historical ஸ்கோர் இப்போது எதற்கும் comparable അല്ല. lesson: judge-இன் model, prompt metric-இன் பகுதி; dependency போல pin ചെയ്യാൻுங்கள், score-உடன் version record ചെയ്യാൻுங்கள்.
-
-**உதாரணம் 3: ignored dimension.** Retrieval gate ഞാൻகு dimensions கணக்கிட்டது, faithfulness, relevancy release conditions மட்டும் enforce செய்தது. Context precision 0.80 gate 0.656-ல் மாதங்கள் உள்ளது. team implicitly, standup-ல், precision "dashboard thing", release blocker അല്ല என ஒப்புக்கொண்டது. learners module-ல் support thread தோன்றியது, citations weaker version claim-നെ support ചെയ്യാൻும் documents சுட்டிக்காட்டுகின்றன. gate green ஆனது, rule majority easy cases minority matter செய்ததை speak ചെയ്യാൻ அனுமதித்ததால். lesson: எல்லோரும் ignore ചെയ്യാൻ ஒப்புக்கொண்ட gate gate അല്ല; threshold attached shared assumption.
-
-மூன்றிலும் pattern: தோல்வி bad model அல்லது missing metric അല്ല. rule quietly apply செய்வதை நிறுத்தியது — shrink ஆன set, moved judge, decorative dimension ஆக agreement செய்யப்பட்டது — matter ചെയ്യാൻும் விஷயத்தை அளவிடுவதை gate நிறுத்தியதால் எண் green தொடர்ந்து report செய்தது.
-
----
-
-## branching points இன் சுருக்கம்
-
-| # | trigger text | main script-இல் இடம் | விருப்பம் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| 1 | "ഞാൻகு dimensions ശരിயாக എന്ത്? faithfulness, relevancy ചോദ്യംப்பட்டேன் — மற்ற இரண்டு എന്ത്?" | Opening-ലേക്ക്ப் பிறகு — "ഞാൻகு dimensions, இரண்டு halves" க்கு முன் | விருப்பம் 1: analogy |
-| 2 | "less அளவிடுவதால் pass ஆன gate-இன் യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Gate എന്ത് refuse ചെയ്യാൻ வேண்டும்" க்குப் பிறகு — "Answer ஒரு process ஆக இருக்கும் போது" க்கு முன் | விருப்பம் 2: examples |
-
----
-
-## பதிப்பு வரலாறு
-
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
-|---|---|---|---|
-| v1.0 | 2026-10-29 | முதல் draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

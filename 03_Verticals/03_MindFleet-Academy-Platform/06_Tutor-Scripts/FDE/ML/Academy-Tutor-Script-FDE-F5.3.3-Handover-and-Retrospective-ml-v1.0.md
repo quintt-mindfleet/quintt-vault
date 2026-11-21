@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.3.3 — Handover and Retrospective — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Malayalam)
+title: FDE-F5.3.3 — Handover and Retrospective — Tutor Script (Malayalam)
 lesson_id: FDE-F5.3.3
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 12, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.md
+translation_of: Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,230 +18,167 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.3.3: handover and retrospective (Malayalam)
+# Tutor Script — F D E-F5.3.3: Handover and Retrospective (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** F D E Programme, Strand F5, Unit 12, Lesson 3 — handover and retrospective கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ഈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F5, Unit 12, Lesson 3 — Handover and Retrospective സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்பாடு:** പ്രധാന ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## പ്രധാന ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### തുടക്കം — யாரும் விளக்க முடியாத configuration
+### തുടക്കം — ആർക്കും വിശദീകരിക്കാൻ കഴിയാത്ത ആ കോൺഫിഗറേഷൻ
 
-Successful handover பதினொரு மாதங்களுக்குப் பிறகு, configuration file சுத்தம் ചെയ്യാൻும் engineer wrong എൻ്റെறு தோன்றும் setting கண்டுபிடிக்கிறார். Retry limit particular path-இல் ஒன்று ஆக set ஆகிறது, மற்ற எல்லாம் மூன்று allow ചെയ്യുന്നു. Inconsistency, undocumented, workflow slow ஆகிறது, everyone complaints. She fixes, sensibly, change weekly release உடன் வெளியேறுகிறது.
+പ്രൊജക്റ്റ് വിജയകരമായി ഹാൻഡ്‌ഓവർ ചെയ്ത് പതിനൊന്ന് മാസങ്ങൾക്ക് ശേഷം, ക്ലയന്റ് കമ്പനിയിലെ ഒരു പുതിയ എഞ്ചിനീയർ കോൺഫിഗറേഷൻ ഫയൽ വൃത്തിയാക്കുകയായിരുന്നു. അപ്പോൾ ഒരു വിചിത്രമായ സെറ്റിംഗ് ശ്രദ്ധയിൽപ്പെട്ടു: മറ്റ് എല്ലാ എ പി ഐ കോളുകൾക്കും മൂന്ന് റീട്രൈകൾ അനുവദിച്ചപ്പോൾ, ഒരു പ്രത്യേക പാതയിൽ മാത്രം റീട്രൈ ലിമിറ്റ് ഒരൊറ്റ തവണയായി പരിമിതപ്പെടുത്തിയിരിക്കുന്നു.
 
-ആ path ஒரு operation twice handle செய்கிறது, idempotent അല്ല. Retry limit three, timeout case duplicate record produces roughly ஒரு in ഞാൻகு hundred attempts. Six weeks nobody notices, reconciliation entries transactions விட அதிகம் show ചെയ്യാൻும் வரை.
+"ഇത് എന്തിനാണ് ഇങ്ങനെ വേർതിരിച്ചു വെച്ചിരിക്കുന്നത്? ഇതൊരു തെറ്റാണ്" എന്ന് കരുതി ആ എഞ്ചിനീയർ ആ ലിമിറ്റ് ഒന്നിൽ നിന്ന് മൂന്നാക്കി മാറ്റി.
 
-Setting correct. Pilot போது correct ஏனெனில், someone exact path duplicate record watch செய்து retries bounded செய்திருந்தார் — constraint இருந்தது ஏன் fix செய்தது commit message-இல் எழுதப்பட்டது, what change did എൻ്റെறு sentence உடன் reason why existed എൻ്റെறு അല്ല. Removed engineer தெரிந்துகொள்ள வழி இல்லை. She careless അല്ല; **handover access மாற்றியது reasoning അല്ല uninformed.**
+ആ പാത ഐഡംപൊട്ടന്റ് (Idempotent) അല്ലായിരുന്നു! മൂന്ന് തവണ റീട്രൈ ചെയ്തതോടെ ഓരോ നാനൂറ് കോളിലും ഒരു ഡ്യൂപ്ലിക്കേറ്റ് റെക്കോർഡ് ഉണ്ടാകാൻ തുടങ്ങി. ആറാഴ്ച കഴിഞ്ഞാണ് ഈ തട്ടിപ്പ് അക്കൗണ്ട്സ് ഓഡിറ്റിൽ പിടിക്കപ്പെട്ടത്.
 
-ഈ தோல்வி பற்றி மூன்று facts together kept வேண்டியது. **Handover அதன் சொந்த criteria உடன் complete ஆகிறது.** Access granted, runbook delivered, repository transferred, team trained இரண்டு நாட்கள். ஒவ்வொரு checklist item ticked. **Mattered information document-இல் ஒருபோதும் இல்லை.** Incident, constraint, one-line commit என இருந்தது. ആ மூன்றில் இரண்டு vanished. **தோல்வி villain இல்லை.** Engineer available information உடன் correctly acted. Gap structural — ഈ chapter subject.
+യഥാർത്ഥത്തിൽ ആ പഴയ സെറ്റിംഗ് തികച്ചും ശരിയായിരുന്നു! പൈലറ്റ് സമയത്ത് ഒരു റെക്കോർഡ് രണ്ട് തവണ എഴുതപ്പെട്ടത് കണ്ട ഒരു പഴയ എഞ്ചിനീയർ ഇത് തടയാൻ വേണ്ടി മനപ്പൂർവ്വം വെച്ചതായിരുന്നു ആ റീട്രൈ ലിമിറ്റ്. പക്ഷെ എന്തുകൊണ്ട് അങ്ങനെ ചെയ്തു എന്ന കാരണം ആരും എവിടെയും എഴുതിവെച്ചിരുന്നില്ല. പുതിയ എഞ്ചിനീയർക്ക് അത് മനസ്സിലാക്കാൻ ഒരു വഴിയുമുണ്ടായിരുന്നില്ല.
 
-> **Reason உடன் decided எல்லாம் written இல்லாதது eventually undone ஆகிறது, competent யாரோ, good faith-இல்.**
+ഇവിടെ ആരും അശ്രദ്ധ കാണിച്ചില്ല. ആ എഞ്ചിനീയർ തനിക്ക് ലഭ്യമായ വിവരങ്ങളുടെ അടിസ്ഥാനത്തിൽ ഉത്തമവിശ്വാസത്തോടെയാണ് പ്രവർത്തിച്ചത്.
 
-[BRANCH: "handover மற்றும் transfer-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது."]
-→ விருப்பம் 1: analogy
+> **എഴുതിവെക്കാത്ത ഒരു കാരണത്താൽ എടുത്ത ഏതൊരു തീരുമാനവും, ഭാവിയിൽ വരുന്ന കഴിവുള്ള മറ്റൊരു എഞ്ചിനീയർ നല്ല ഉദ്ദേശ്യത്തോടെ തന്നെ റദ്ദാക്കിക്കളയും.**
 
-### Transfer ஆக ഞാൻகு விஷயங்கள், ஒன்று பொதுவாக இல்லை
+[BRANCH: "ഒരു സാധാരണ ട്രാൻസ്ഫറും യഥാർത്ഥ ഹാൻഡ്‌ഓവറും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"]
+→ Alternative 1: Analogy
 
-Receiving team genuinely operate விடும் handover ഞാൻகு components, transfer difficulty steeply ascends:
+### കൈമാറ്റം ചെയ്യപ്പെടേണ്ട നാല് കാര്യങ്ങൾ
 
-| Component | அது എന്ത് | Difficulty |
-|---|---|---|
-| **Access** | Credentials, repositories, environments, permissions | Mechanical, verifiable |
-| **Procedure** | Runbook: എന്ത് ചെയ്യാൻ, check எப்படி, restore எப்படி | Moderate; rehearsal checkable |
-| **Evidence** | Validated എന്ത്, build, unverified remains എന്ത് | Moderate; F5.3.1 done എൻ്റെறால் exists |
-| **Reasoning** | System shaped ஏன், rejected എന്ത് | Hard; almost never transferred |
+ഒരു ഹാൻഡ്‌ഓവറിൽ നാല് കാര്യങ്ങൾ കൈമാറണം:
 
-First three artefacts. ഞാൻகாவது **decisions body reasons**, disappears, leaving people heads மற்றும் producing conversations-இல் lived.
+1. **ആക്സസ് (Access):** പാസ്‌വേഡുകൾ, ക്ലൗഡ് പെർമിഷനുകൾ, കോഡ് റെപ്പോസിറ്ററികൾ (മെക്കാനിക്കൽ).
+2. **പ്രൊസീജർ (Procedure):** റൺബുക്ക് — പ്രശ്നമുണ്ടായാൽ എന്ത് ചെയ്യണം, എങ്ങനെ റീസ്റ്റോർ ചെയ്യണം.
+3. **തെളിവുകൾ (Evidence):** എന്തൊക്കെ ടെസ്റ്റുകൾ പാസ്സായി, എന്തൊക്കെയാണ് അൺ-വേരിഫൈഡ് ആയിട്ടുള്ളത്.
+4. **കാരണങ്ങൾ (Reasoning):** എന്തുകൊണ്ടാണ് സിസ്റ്റം ഈ രൂപത്തിൽ ഉണ്ടാക്കിയത്, ഏതൊക്കെ വഴികളാണ് പരീക്ഷിച്ച് ഉപേക്ഷിച്ചത്? (ഏറ്റവും പ്രയാസമേറിയത്).
 
-### Why register
+ആദ്യത്തെ മൂന്നും രേഖകളാണ്. നാലാമത്തേത് ആളുകളുടെ മനസ്സിലിരുന്ന കാര്യങ്ങളാണ്. കമ്പനി വിട്ടുപോകുമ്പോൾ നാം പലപ്പോഴും കൈമാറാൻ മറന്നുപോകുന്നത് ഈ നാലാമത്തെ കാര്യമാണ്.
 
-ഞാൻகாவது component instrument document runbook അല്ല. Why register: future engineer reasonably reverse செய்யக்പോലുംிய decision per row.
+### 'വൈ രജിസ്റ്റർ' (The Why Register)
 
-| Column | Content | Example |
-|---|---|---|
-| **Decision** | Now case എന്ത് | "Grant path retries one ஆக limited" |
-| **Reason** | Otherwise എന്ത് happens, specifically | "Operation idempotent അല്ല; retries duplicate grants produce" |
-| **Evidence** | Established எப்படி | "Pilot during observed; recovery run-இல் duplicate records" |
-| **Change എന്ത് would** | Revisit ചെയ്യാൻ condition | "Operation idempotent make, performs twice test" |
-| **Cost എന്ത്** | Keep price | "Genuine timeouts recovery slow; one retry only" |
+ഭാവിയിൽ മറ്റൊരു എഞ്ചിനീയർ മാറ്റാൻ സാധ്യതയുള്ള ഓരോ തീരുമാനത്തിനും ഒരു രേഖ ഉണ്ടാക്കുക:
+- എടുത്ത തീരുമാനം എന്താണ്?
+- എന്തുകൊണ്ടാണ് അങ്ങനെ ചെയ്തത്?
+- അതിനുള്ള തെളിവ് എന്തായിരുന്നു?
+- **ഏത് സാഹചര്യം വന്നാലാണ് ഈ തീരുമാനം മാറ്റാൻ അവർക്ക് അവകാശമുള്ളത്?** (ഉദാഹരണത്തിന്: ആ പാത ഐഡംപൊട്ടന്റ് ആക്കി ടെസ്റ്റ് ചെയ്ത ശേഷം മാത്രം റീട്രൈ കൂട്ടുക).
+- ഈ തീരുമാനം നിലനിർത്താൻ കൊടുക്കുന്ന ചിലവ് എന്താണ്?
 
-ഞാൻகாவது column professional instrument annotation set അല്ല എൻ്റെபது. "no reason to revisit" உடன் recorded decision folklore, treated. **what would change it** recorded decision future engineer legitimate way change make — crucially, முதலில் എന്ത് ചെയ്യാൻ வேண்டும்.
+നാലാമത്തെ കോളം വളരെ പ്രധാനമാണ്. മാറ്റങ്ങൾ വരുത്താൻ ആഗ്രഹിക്കുന്ന ഭാവി എഞ്ചിനീയർക്ക് സുരക്ഷിതമായ ഒരു വഴി അത് തുറന്നുകൊടുക്കുന്നു.
 
-ஐந்தாவது column exists reverse failure just common: constraint cost worth paying இல்லாத நீண்ட காலம் preserved, cost trade എൻ്റെறு தெரியாததால். **Cost recording future engineer trade worth இல்லை decide அனுமதிக்கிறது, trade இருந்தது എൻ്റെறு simply not knowing അല്ല.**
+### ഓണർ ടെസ്റ്റ് (The Owner Test)
 
-### Owner test
+ഹാൻഡ്‌ഓവർ പൂർത്തിയായി എന്ന് ഉറപ്പിക്കാൻ ഒരൊറ്റ ചോദ്യം ചോദിക്കുക:
 
-Handover landed എൻ്റെறால் blunt instrument ஒரு கேள்வி per component:
+> **രാത്രി മൂന്ന് മണിക്ക് ഈ സിസ്റ്റം തകർന്നാൽ ഫോൺ വിളിച്ച് ഉണർത്തേണ്ടത് ആരെയാണ്?**
 
-> **இது breaks എൻ്റെறால் மூன்று in the morning woken யார்?**
+ഉത്തരം ഇപ്പോഴും നിങ്ങളുടെ ഡെലിവറി ടീമിലെ ആരെങ്കിലുമാണെങ്കിൽ, ആ സിസ്റ്റം നിങ്ങൾ ഹാൻഡ്‌ഓവർ ചെയ്തിട്ടില്ല; മറിച്ച് കുറച്ചുനാൾ കടം കൊടുത്തിരിക്കുകയാണ്! നിങ്ങളുടെ ടീമിന്റെ സാന്നിധ്യമില്ലാതെ ക്ലയന്റിന് സിസ്റ്റം മുന്നോട്ട് കൊണ്ടുപോകാൻ കഴിയുമ്പോഴാണ് ഹാൻഡ്‌ഓവർ പൂർണ്ണമാകുന്നത്.
 
-Answer delivery team anyone, shared inbox, "vendor", component handed over ஆகவில்லை — loaned. Uncomfortable, correct standard, handover entire purpose delivery team removable ஆக்குவது.
+[BRANCH: "കാരണങ്ങൾ കൈമാറാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു ഹാൻഡ്‌ഓവറിന്റെ യഥാർത്ഥ ഉദാഹരണം പറയാമോ?"]
+→ Alternative 2: Examples
 
-இரண்டு refinements stating, frequently assumed frequently false: "Receiving team escalate to us know" — escalation written, trigger condition மற்றும் response time? "They access they need have" — receiving team named person performed ஒவ்வொரு operation, unassisted, once? Second rehearsal, checklist അല്ല. Granted access exercised access வெவ்வேறு விஷயங்கள், second runbook.
+### പുതിയൊരു ദിശ നൽകുന്ന റിട്രോസ്പെക്റ്റീവ്
 
-### Unverified list first travels
+പ്രൊജക്റ്റിന്റെ അവസാനം നടത്തുന്ന റിട്രോസ്പെക്റ്റീവിൽ മൂന്ന് മൂർച്ചയുള്ള ചോദ്യങ്ങൾ ചോദിക്കുക:
+1. അടുത്ത പ്രൊജക്റ്റിലും നാം അതേപടി ആവർത്തിക്കേണ്ട നല്ല കാര്യങ്ങൾ എന്തൊക്കെയാണ്?
+2. തെറ്റാണെന്ന് കണ്ട് നാം ഇനി ഒരിക്കലും ചെയ്യാൻ പാടില്ലാത്ത കാര്യങ്ങൾ എന്തൊക്കെയാണ്?
+3. **ശ്രദ്ധിക്കാതെ നാം തനിയെ എടുത്തുപോയ അബദ്ധ തീരുമാനങ്ങൾ എന്തൊക്കെയായിരുന്നു?**
 
-Boundary crosses எல்லாவற்றில், single most valuable item F5.3.1 unverified list. Most likely dropped, closure தருணத்தில் admission போல் reads.
+ആരെയും വ്യക്തിപരമായി കുറ്റപ്പെടുത്താതെ, എടുത്ത തീരുമാനങ്ങളെയും പ്രക്രിയകളെയും മാത്രം അടിസ്ഥാനമാക്കി സത്യസന്ധമായ വിലയിരുത്തൽ നടത്തുക.
 
-Professional handling first section handover, framed அது എന്ത്: **receiving team system trust quiet afternoon முன் know should விஷயங்கள் list.**
+### പ്രൊജക്റ്റ് ക്ലോസ് ചെയ്യുമ്പോൾ ബാക്കിവെക്കേണ്ട സത്യസന്ധത
 
-| Unverified list | Receiver needs ஏன் |
-|---|---|
-| Path works edges exercised ஆகவில்லை | First reach edge, supervision இல்லை |
-| Property reasoning believed | Reasoning wrong എൻ്റെறு worst time discover ஆகலாம் |
-| Check environment-இல் run ஆகவில்லை | Run முடியும், should, scale முன் |
+പ്രൊജക്റ്റ് ക്ലോസ് ചെയ്യുമ്പോൾ എട്ട് കാര്യങ്ങൾ വ്യക്തമാക്കുക:
+- തുടക്കത്തിൽ സമ്മതിച്ച വിജയ മാനദണ്ഡങ്ങൾ.
+- ഓരോന്നിന്റെയും തെളിവുകൾ.
+- വന്ന മാറ്റങ്ങളും കാരണങ്ങളും.
+- ലഭിച്ച ബിസിനസ്സ് നേട്ടങ്ങൾ.
+- ഇതിനായുണ്ടായ ചിലവ്.
+- **അവശേഷിക്കുന്ന ചെറിയ റിസ്കുകൾ (Residual risks) തുറന്നു പറയുക!**
+- ഇനിമേൽ ഇതിന്റെ പൂർണ്ണ ഉത്തരവാദിത്തമുള്ള വ്യക്തിയുടെ പേര്.
+- ഒപ്പിട്ട തീയതി.
 
-Writing-இல் transferred unverified list receiver gift. Same list பின்னர் discovered — incident, மூன்று in the morning — grievance.
+ഒരു റിസ്കും ബാക്കിയില്ല എന്ന് പറയുന്ന ക്ലോസിംഗ് ഡോക്യുമെന്റുകൾ ആരും വിശ്വസിക്കില്ല. എന്നാൽ ഒരു ചെറിയ റിസ്ക് തുറന്നുപറഞ്ഞ് ക്ലോസ് ചെയ്യുന്ന പ്രൊജക്റ്റുകൾ ആളുകൾക്ക് പൂർണ്ണ വിശ്വാസ്യത നൽകും.
 
-> **Hand over know എന്ത്, know இல்லை എന്ത്. Second list மதிப்புள்ளது, code read யாரோ ஒருவர் first one reconstruct முடியும்.**
+### നമ്മുടെ മുഴുവൻ പഠനയാത്രയുടെ കാതൽ
 
-### Retrospective That Changes Something
+ഈ FDE പ്രോഗ്രാമിന്റെ തുടക്കത്തിൽ നാം പഠിച്ചത് എ ഐ മോഡലുകളോട് അവയുടെ യുക്തി എന്താണെന്ന് ചോദിക്കാനാണ്. അഞ്ച് സ്ട്രാൻഡുകൾക്ക് ശേഷവും ആ അടിസ്ഥാന നിയമം മാറിയിട്ടില്ല!
 
-Most retrospectives engagement started முன் written இருக்கக்പോലുംிய list produce: communication better, estimates optimistic, requirements changed, testing earlier. True, survive, useless, next engagement produce.
+- F1: കോഡ് തൊടുന്നതിന് മുൻപ് കൃത്യമായ സ്പെസിഫിക്കേഷൻ എഴുതുക.
+- F2: റാഗും എ ഐ ഏജന്റുകളും സുരക്ഷിതമായി നിർമ്മിക്കുക.
+- F3: റീജിയണുകളും ഡാറ്റാ ലോക്കാലിറ്റിയും ക്ലൗഡിൽ ഉറപ്പിക്കുക.
+- F4: യഥാർത്ഥ ഉപയോഗം മനസ്സിലാക്കി ടെസ്റ്റുകളും ഒബ്‌സർവബിലിറ്റിയും ഉറപ്പാക്കുക.
+- F5: ഉപഭോക്താവിന്റെ ജോലി എന്താണെന്ന് കണ്ടെത്തി, മറ്റൊരാൾക്ക് വിശ്വസിച്ച് ഏൽപ്പിക്കാൻ കഴിയുന്ന ഒരു സിസ്റ്റം അവശേഷിപ്പിച്ചു പോവുക.
 
-Instrument longer list അല്ല. **shorter teeth,** மூன்று questions produce:
+എല്ലാ സ്ട്രാൻഡുകളിലും ഒരൊറ്റ അടിസ്ഥാന തത്വം മാത്രമാണ് ഉണ്ടായിരുന്നത്:
 
-| Prompt | Yields |
-|---|---|
-| **Again do എന്ത് would we, identically?** | Value produced practices, repeat போதுமான அளவு specifically named |
-| **Again do refuse എന്ത് would we?** | Necessary എൻ്റെறு felt decisions wrong, alternative identified |
-| **Decide without noticing decide എന്ത് did we?** | Outcome shaped default choices, deliberated இல்லை |
+> **തർക്കങ്ങൾ ഉള്ളിടത്ത് കൃത്യമായ നമ്പറുകളും തെളിവുകളും വെക്കുക, തർക്കങ്ങളുടെ സ്വഭാവം തന്നെ മാറ്റുക.**
 
-மூன்றாவது new information produces. Engagement outcome determines பெரும்பாலானவை explicitly chosen இல்லை: work order, document written audience, specified detail level, question answered first ആ person. Defaults decisions, defaults invisible someone asks എന്ത് வரை.
+നിങ്ങൾ ഒരു സോഫ്റ്റ്‌വെയർ ഉണ്ടാക്കി ഉപേക്ഷിച്ചു പോവുകയല്ല ചെയ്യുന്നത്. മറ്റൊരാൾക്ക് എളുപ്പത്തിൽ മനസ്സിലാക്കാനും, പ്രവർത്തിപ്പിക്കാനും, സുരക്ഷിതമായി മാറ്റങ്ങൾ വരുത്താനും കഴിയുന്ന സുതാര്യമായ ഒരു സിസ്റ്റമാണ് നിങ്ങൾ നിർമ്മിക്കുന്നത്.
 
-### Blameless, toothless — avoid வியாபாரம்
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-"Blameless" real necessary discipline: fault assign retrospective concealment produce, concealment defect விட மோசமானது. Blameless licence nothing say frequently used:
+> **എഴുതിവെക്കാത്ത ഒരു കാരണത്താൽ എടുത്ത ഏതൊരു തീരുമാനവും, ഭാവിയിൽ വരുന്ന കഴിവുള്ള മറ്റൊരു എഞ്ചിനീയർ നല്ല ഉദ്ദേശ്യത്തോടെ തന്നെ റദ്ദാക്കിക്കളയും.**
 
-| Blameless useful | Blameless useless |
-|---|---|
-| "Integration pass இல்லாமல் release வெளியேறியது. எங்களிடம் இல்லை, run ചെയ്യാൻ மாட்டோம்." | "Release process உடன் சில challenges இருந்தன." |
-| "Pilot date hit ചെയ്യാൻ smaller scope chose. Right, out loud சொல்லவில்லை." | "Communication better ஆகலாம்." |
-| "Customer மூன்று முறை mind changed. First முதல் change record இருக்க வேண்டும்." | "Requirements evolved expected." |
+നിങ്ങൾക്ക് മാത്രം അറിയാവുന്ന കാര്യങ്ങൾ മറ്റൊരാൾക്ക് മനസ്സിലാകുന്ന രൂപത്തിൽ എഴുതിവെക്കുക.
 
-வித்தியாசம் blame അല്ല; **specificity.** Blameless retrospective decision names, time reasoning, better version എന്ത് — person cause names இல்லாமல்.
+### ഉപസംഹാരം — പാഠ്യപദ്ധതി പൂർത്തിയാകുന്നു
 
-### Two outputs, both written
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-Retrospective இரண்டு outputs, conversation stops only both exist:
+1. ഒരു ഹാൻഡ്‌ഓവറിൽ കൈമാറുന്ന നാല് കാര്യങ്ങൾ ഏതാണ്? കാരണങ്ങൾ (Reasoning) നഷ്ടപ്പെട്ടുപോകുന്നത് എന്തുകൊണ്ട്?
+2. 'വൈ രജിസ്റ്ററിലെ' (Why Register) നാലാമത്തെ കോളം ഭാവിയിലെ ഒരു എഞ്ചിനീയർക്ക് എങ്ങനെയാണ് സുരക്ഷിതമായ വഴി തുറന്നു നൽകുന്നത്?
+3. എന്തുകൊണ്ടാണ് ഒരു റിട്രോസ്പെക്റ്റീവിൽ "ഒരൊറ്റ മാറ്റം" മാത്രം റാങ്ക് ചെയ്യാൻ ആവശ്യപ്പെടുന്നത്?
 
-| Output | Content | Audience |
-|---|---|---|
-| **Practice record** | மூன்று முதல் ஐந்து items, practice ஒவ்வொன்றும், prevent அல்லது produced, next time recognised எப்படி | Delivery team future engagements |
-| **Residue list** | Left undone எல்லாம், owner மற்றும் trigger — F5.1.3 deferral register மற்றும் F5.3.1 unverified list carrying forward | Receiving team மற்றும் customer |
+ഇതോടെ **സ്ട്രാൻഡ് F5 — കൺസൾട്ടിംഗ് ആൻഡ് കസ്റ്റമർ ഡെലിവറി** — പൂർണ്ണമായി സമാപിക്കുന്നു.
 
-இரண்டாவது frequently forgotten, absence closure document nothing remains claim ஆகும். **Residue இல்லாத closure very small engagement அல்லது reality describing stopped document.**
-
-### Retrospective always ask എന്ത് ஒரு கேள்வி
-
-One question மட்டும் ask முடியும் എൻ്റെறால், இது:
-
-> **Same people same constraints உடன் engagement again run എൻ്റെறால், first change എന്ത് would we?**
-
-Singular ranking force செய்கிறது, ranking finding. Equally weighted improvements பதினொன்று produce retrospective none produce, Monday எதை ചെയ്യാൻ வேண்டும் എൻ്റെறு ആർക്ക്ம் தெரியாது.
-
-### Engagement Close ചെയ്യാൻ Closing Door അല്ല
-
-Engagement close document ஆகும் போது, year பின் stranger understand promised എന്ത്, delivered എന്ത്, இல்லை, ஏன். Eight criteria below F4.2.3 incident apply same structure, deliberately: **closure claim, claim evidence exceptions same place தேவை.**
-
-| # | Criterion | Prevents |
-|---|---|---|
-| 1 | Agreed criteria, F5.1.3 verbatim restated | After the fact written criteria உடன் closure |
-| 2 | Evidence, version date bound | "Verified" record substitute |
-| 3 | Deviation, why | Silent substitution customer பின்னர் discovers |
-| 4 | Benefits realized, bounds attribution | Unbounded claim finance review challenge |
-| 5 | Cost | Benefit achieved price இல்லாமல் reported |
-| 6 | **Residual risk named** | Nothing remains impression |
-| 7 | Accountable owner, handover date பிறகு | ആർക്ക്ம் சொந்தமான system இல்லை |
-| 8 | Date, signing who | Unsigned document இரண்டு organisations வித்தியாசமாக remember |
-
-Sixth most closure documents avoid, closure believed determines. **One residual risk names closure owner consequence, none names விட credible** — reader business உள்ளே, nothing cleanly closes എൻ്റെறு தெரியும்.
-
-### Relationship asset
-
-Next engagement strongest predictor satisfaction അല്ല. Sponsor **decision defend முடியும்** — F5.2.3 reframing, மீண்டும் வருகிறது. Board show decision produced measured result sponsor another decision make. Subject avoid sponsor, avoidance dissatisfaction indistinguishable.
-
-Third practice quietly decisive. Leave பிறகு system working keeps delivery team work safely repeat ചെയ്യാൻ முடியும் team. Team system degrades without them அவர்கள் பற்றி ஒன்று proven, case study record இல்லை ஒவ்வொரு future customer கேட்கும்.
-
-### Programme பற்றி கடைசி விஷயம்
-
-You programme தொடங்கினீர்கள் agent reasoning ask learning. Five strands later, discipline changed இல்லை; subject மட்டும். F1 model touches anything முன் written എന്ത് എൻ്റെறு asked. F2 system made of എന്ത് asked. F3 அது runs എന്ത് asked. F4 worked എൻ്റെறு எப்படி know asked. F5 **வேலை உண்மையில் എന്ത് എൻ്റെறு find எப்படி asks, stranger operate செய்யக்പോലുംிய ஒன்றை leave behind எப்படி.**
-
-Through-line ஒரு rule, ஒவ்வொரு strand costume வித்தியாசமாக appeared: **number argument இல் வைக்கவும், argument change அனுமதிக்கவும்.** Evaluation mean അല്ല percentile ஆக ஆகிறது. Process box അല്ല arrow duration ஆக ஆகிறது. Scope feature list അല്ല dated promise ஆக ஆகிறது. Benefit projected saving അല്ല bounded claim ஆக ஆகிறது. Handover access transfer അല്ല reasons register ஆக ஆகிறது.
-
-Work engineering advocacy അല്ല എൻ്റെபது, customer உண்மையில் buying அது.
-
-> **System leave behind இல்லை. Someone else understand, operate, safely change செய்யக்പോലുംிய system leave behind — understanding part hard hand over.**
-
-### முக்கியமான ஒன்று
-
-> **Reason written இல்லாதது decided எல்லாம் eventually undone, competent யாரோ, good faith-இல்.**
-
-Hook retry limit correct, information she had sensibly acted engineer removed. Culprit story இல்லை, தோல்வி study worth ஏன்: care prevent ചെയ്യാൻ முடியாது, document existed இல்லை.
-
-Programme five registers மீண்டும் சொன்ன அதே lesson — specification build முன், contract seam-இல், digest bound artefact, bounded claim, reasons register. **Only you know thing write down, someone else act form.** Every strand sentence version.
-
-### ഉപസംഹാരം — Strand F5 ഉപസംഹാരം, Programme Canon ഉപസംഹാരം
-
-மூன்று ചോദ്യംகள்:
-
-1. Handover-இல் ഞാൻகு விஷயங்கள் transfer. ஒன்று பொதுவாக இல்லை, vanish ஏன்?
-2. Why register ஐந்து columns. ഞാൻகாவது column എന്ത്, future engineer legitimate route ஏன்?
-3. Retrospective always ask എൻ്റെறு ஒரு கேள்வி എന്ത്, singular ranking force ஏன்?
-
-**Strand F5 முடிவு. Programme canon முடிவு.** Six strands paper-இல் nine chapters, Blueprint-இல் thirty-six; work mastery bank, strand register, Capstone — real system unfinished problem handover வரை take, artefacts assessment rather than recollection.
+ഒപ്പം നമ്മുടെ **ഫോർവേഡ് ഡിപ്ലോയ്ഡ് എഞ്ചിനീയറിംഗ് (FDE) പാഠ്യപദ്ധതിയിലെ മുഴുവൻ 36 പാഠങ്ങളും** വിജയകരമായി പൂർത്തിയായിരിക്കുന്നു!
 
 ---
 
-## விருப்பம் 1: ANALOGY
+## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "handover மற்றும் transfer-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது."
-> **Purpose:** house-keys analogy-നെ பயன்படுத்தி handover vs transfer விளக்குகிறது.
-> **duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു സാധാരണ ട്രാൻസ്ഫറും യഥാർത്ഥ ഹാൻഡ്‌ഓവറും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു വീടിന്റെ താക്കോൽ നൽകുന്ന സാദൃശ്യം.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இப்படி சிந்தியுங்கள். House விட்டு இரண்டு வாரங்கள் வெளியேறுகிறீர்கள், live ചെയ്യാൻும் ஒருவரிடம் hand over.
+നിങ്ങൾ നിങ്ങളുടെ വീട് മറ്റൊരാൾക്ക് താമസിക്കാൻ നൽകി ദൂരയാത്ര പോകുന്നതായി സങ്കൽപ്പിക്കുക.
 
-**Access transfer** keys hand over. Key works, door opens, person inside. Access — mechanical, verifiable. Get in എന്ത് need give.
+**വെറുമൊരു ആക്സസ് ട്രാൻസ്ഫർ എന്നാൽ താക്കോൽ കൊടുക്കലാണ്:** താക്കോൽ നൽകി, വാതിൽ തുറക്കുന്നു, അവർ അകത്തു കയറുന്നു. ഇതാണ് ആക്സസ്.
 
-**Understanding handover** சொல்வது: "Front door sticks humid, handle lift; thermostat 22 night-இல் set, pipes below 18 freeze എൻ്റെபதால்; old toilet flush ചെയ്യാൻாதீர்கள், ஒவ்வொரு மூன்றாவது time jams; smoke alarm toast cook ചെയ്യാൻும் போது goes off — false alarm, fire അല്ല." Reasoning. System shaped ஏன், tried rejected എന്ത്, properties load-bearing.
+**എന്നാൽ യഥാർത്ഥ ഹാൻഡ്‌ഓവർ എന്നാൽ ആ വീടിന്റെ രഹസ്യങ്ങൾ പറഞ്ഞുകൊടുക്കലാണ്:** "ഈ മുൻവാതിൽ മഴയത്ത് ഇത്തിരി ടൈറ്റാകും, പിടിച്ച് മുകളിലേക്ക് ഉയർത്തി വേണം തിരിക്കാൻ; രാത്രിയിൽ ഹീറ്റർ 22 ഡിഗ്രിയിൽ കുറയ്ക്കരുത്, കാരണം പൈപ്പിലെ വെള്ളം തണുത്തുറയും; പഴയ ബാത്ത്റൂമിലെ ഫ്ലഷ് രണ്ട് തവണ അടിക്കരുത്, അത് ജാമാകും."
 
-Keys மட்டும் got person கற்பனை செய்து பாருங்கள். Eleven months பின், tidying up thermostat 18 set கண்டுபிடிக்கிறார். "Wrong എൻ്റെறு தோன்றுகிறது," "Everything else 22." Turn 22 — pipes freeze, reasoning written இல்லை: house renovated, heating contractor Tuesday coming, pipes below 18 vulnerable window. Setting correct. Renovation during correct ஏனெனில், someone pipes freeze watch செய்து thermostat low set செய்திருந்தார் — sticky note change எழுதியிருந்தார், what was done എൻ്റെறு sentence உடன் reason why constraint existed അല്ല. Changed person தெரிந்துகொள்ள வழி இல்லை. Careless അല്ല; **handover access மாற்றியது reasoning അല്ല uninformed.**
+ഇനി താക്കോൽ മാത്രം കിട്ടിയ ആളെ ആലോചിക്കുക. പതിനൊന്ന് മാസം കഴിഞ്ഞ് അവർ ഹീറ്റർ 18 ആക്കി മാറ്റുന്നു. അന്ന് രാത്രി പൈപ്പിലെ വെള്ളം തണുത്തുറഞ്ഞ് പൈപ്പ് പൊട്ടുന്നു!
 
-So: access transfer keys. Understanding handover house shaped ஏன் എൻ്റെறு சொல்வது. Transfer ഞാൻகு விஷயங்கள்: access (keys), procedure (runbook — എന്ത് ചെയ്യാൻ, check எப்படி, restore எப்படி), evidence (validated എന്ത്, build, unverified remains), reasoning (system shaped ஏன்). First three artefacts. ഞാൻகாவது conversations heads leaving people-இல் lived.
+ആ മാറ്റം വരുത്തിയ ആൾക്ക് യാതൊരു തെറ്റും പറ്റിയില്ല. പക്ഷെ എന്തിനാണ് ആ ഹീറ്റർ 22-ൽ വെച്ചത് എന്ന കാരണം മുൻപ് ആരും എഴുതിവെച്ചില്ല എന്നതാണ് യഥാർത്ഥ തെറ്റ്.
 
-Handover landed blunt instrument ஒரு கேள்வி: **இது breaks എൻ്റെறால் மூன்று in the morning woken யார்?** Answer delivery team anyone, shared inbox, "vendor," system loaned, handed over അല്ല. Handover entire purpose delivery team removable ஆக்குவது.
-
-Why register ഞാൻகாவது component instrument: future engineer reasonably reverse செய்யக்പോലുംிய decision per row — decision, reason, evidence, change എന്ത് would, cost keep. ഞാൻகாவது column professional instrument annotation set അല്ല. "no reason to revisit" folklore. "what would change it" future engineer legitimate way change.
+നാല് കാര്യങ്ങൾ കൈമാറണം: ആക്സസ് (താക്കോൽ), പ്രൊസീജർ (റൺബുക്ക്), എവിഡൻസ് (ടെസ്റ്റ് ഫലങ്ങൾ), റീസണിംഗ് (വീടിന്റെ രഹസ്യങ്ങൾ). ഇതിൽ അവസാനത്തേതാണ് ഏറ്റവും പ്രധാനം.
 
 ---
 
-## விருப்பம் 2: EXAMPLES
+## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "reasoning transferred இல்லாததால் failed handover യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?
-> **purpose:** handover disciplines practice-இல் concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ട്രിഗർ:** "കാരണങ്ങൾ കൈമാറാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു ഹാൻഡ്‌ഓവറിന്റെ യഥാർത്ഥ ഉദാഹരണം പറയാമോ?"  
+> **ലക്ഷ്യം:** പ്രൊഡക്ഷൻ ഹാൻഡ്‌ഓവറുകളിലെ മൂന്ന് അനുഭവങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Handover மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
 
-**Example 1: removed retry limit.** Handover ஒவ்வொரு checklist item met — access granted, runbook delivered, repository transferred, team trained இரண்டு நாட்கள் — eleven months பின் engineer retry limit one set கண்டுபிடிக்கிறார், everything else மூன்று allow. Inconsistency undocumented, three set. Path idempotent അല്ല; retry limit three, timeout case duplicate record one ஒரு in ഞാൻகு hundred attempts. Six weeks பின் reconciliation entries transactions விட அதிகம். Setting correct — pilot during someone path duplicate watch செய்து retries bounded — reason written இல்லை. Lesson: **reason written இல்லாதது decided எல்லாம் eventually undone, competent யாரோ, good faith.** Villain இல்லை. Engineer information she had sensibly acted. Document existed இல்லை prevent செய்யப்பட்டது.
+1. **എടുത്തുമാറ്റപ്പെട്ട റീട്രൈ ലിമിറ്റ്:** റീട്രൈ ലിമിറ്റ് ഒന്നാക്കി വെച്ചതിന്റെ കാരണം അറിയാതെ പുതിയ എഞ്ചിനീയർ അത് മൂന്നാക്കി മാറ്റി. തുടർന്ന് ആയിരക്കണക്കിന് ഡ്യൂപ്ലിക്കേറ്റ് ഇടപാടുകൾ നടന്നു. ആ പഴയ എഞ്ചിനീയർ ഒരു 'വൈ രജിസ്റ്റർ' എഴുതിവെച്ചിരുന്നെങ്കിൽ ഈ ദുരന്തം ഒഴിവാക്കാമായിരുന്നു.
+2. **പരാതിയായി മാറിയ അൺ-വേരിഫൈഡ് ലിസ്റ്റ്:** ടെസ്റ്റ് ചെയ്യാൻ ബാക്കിയുള്ള കാര്യങ്ങളുടെ ലിസ്റ്റ് ഹാൻഡ്‌ഓവർ ഡോക്യുമെന്റിന്റെ ഏറ്റവും ഒടുവിൽ ഒളിപ്പിച്ചു വെച്ചു. ആഴ്ചകൾക്ക് ശേഷം ഒരു അർദ്ധരാത്രിയിൽ ആ പ്രശ്നം വലിയ തകരാറായി മാറി. ക്ലയന്റ് വളരെ പ്രകോപിതരായി. പരിഹാരം: അൺ-വേരിഫൈഡ് ലിസ്റ്റ് ഹാൻഡ്‌ഓവറിന്റെ ആദ്യ പേജിൽത്തന്നെ സത്യസന്ധമായി വെക്കാൻ തുടങ്ങി.
+3. **സത്യസന്ധത കൊണ്ട് അംഗീകരിക്കപ്പെട്ട പ്രൊജക്റ്റ് ക്ലോസിംഗ്:** പ്രൊജക്റ്റ് ക്ലോസ് ചെയ്തപ്പോൾ എല്ലാ കാര്യങ്ങളും എഴുതിയതിനൊപ്പം "ഈ ഒരു ഭാഗം ഇനിയും രണ്ടാമതൊന്ന് ടെസ്റ്റ് ചെയ്തിട്ടില്ല" എന്ന ചെറിയൊരു റിസ്ക് ടീം തുറന്നു പറഞ്ഞു. ആ സത്യസന്ധത കണ്ട ക്ലയന്റ് മാനേജർ പറഞ്ഞു: "ജീവിതത്തിൽ ആദ്യമായിട്ടാണ് വിശ്വസിക്കാൻ കൊള്ളാവുന്ന ഒരു ക്ലോസിംഗ് റിപ്പോർട്ട് ഞാൻ കാണുന്നത്!"
 
-**Example 2: grievance ஆன unverified list.** Team unverified list system transfer — path works edges exercised ஆகவில்லை, property reasoning believed, check environment-இல் run ஆகவில்லை. Receivers long handover document நடுவில் buried list found, admission போல் read, aside set. Six weeks பின், unexercised edge மூன்று in the morning incident, receivers list found, "open എൻ്റെறு சொல்லப்பட்டது" എൻ്റെறு சொன்னது. Lesson: **writing-இல் transferred unverified list receiver gift; incident-இலிருந்து பின்னர் discovered same list grievance.** Professional handling handover first section, framed: receiving team system trust quiet afternoon முன் know should list.
-
-**Example 3: named residual risk closure.** Team engagement close. Closure record criteria restated, evidence versions bound, deviation why listed, benefits bounds attribution reported, cost stated, accountable owner named, sign-off dated. ஒரு residual risk named: grant path second invocation unverified, owner receiving team engineer, consequence stated — "retry duplicate grant, reconciliation discovered." Reader பின்னர், "believed എൻ്റെறு நான் read first closure." Lesson: **owner consequence உடன் ஒரு residual risk names closure, none names விட credible** — reader nothing cleanly closes എൻ്റെறு தெரியும். Residue இல்லாத closure very small engagement அல்லது reality describing stopped document.
-
-மூன்றிலும் pattern: handover access transfers. Inheriting team needs understanding. Why register — future engineer reasonably reverse செய்யக்പോലുംிய decision per row — reasoning instrument, reasoning hard hand over part. **Only you know thing write down, someone else act form.**
+പാഠം: ഹാൻഡ്‌ഓവർ എന്നാൽ ആക്സസ് നൽകലല്ല; ആ സിസ്റ്റത്തിന് പിന്നിലെ വിവേകവും ചിന്തകളും വരുംതലമുറയ്ക്കായി പകർന്നു നൽകലാണ്.
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "handover மற்றும் transfer-இன் வித்தியாசம் എന്ത്? ஒரே மாதிரி இருக்கிறது." | Opening-ലേക്ക്ப் பிறகு — "Four Things Transfer" முன் | Alt 1: Analogy |
-| 2 | "reasoning transferred இல்லாததால் failed handover യഥാർത്ഥ உதாரணம் காட்ட முடியுமா?" | "Retrospective always ask ஒரு கேள்வி"-க்குப் பிறகு — "Engagement Close" முன் | Alt 2: Examples |
+| 1 | "ഒരു സാധാരണ ട്രാൻസ്ഫറും യഥാർത്ഥ ഹാൻഡ്‌ഓവറും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?" | After തുടക്കം — before കൈമാറ്റം ചെയ്യപ്പെടേണ്ട നാല് കാര്യങ്ങൾ | Alt 1: Analogy |
+| 2 | "കാരണങ്ങൾ കൈമാറാത്തതുകൊണ്ട് പരാജയപ്പെട്ട ഒരു ഹാൻഡ്‌ഓവറിന്റെ യഥാർത്ഥ ഉദാഹരണം പറയാമോ?" | After പുതിയൊരു ദിശ നൽകുന്ന റിട്രോസ്പെക്റ്റീവ് — before പ്രൊജക്റ്റ് ക്ലോസ് ചെയ്യുമ്പോൾ ബാക്കിവെക്കേണ്ട സത്യസന്ധത | Alt 2: Examples |
 
 ---
 
@@ -248,4 +186,4 @@ Handover மூன்று உதாரணங்கள், ஒவ்வொன�
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

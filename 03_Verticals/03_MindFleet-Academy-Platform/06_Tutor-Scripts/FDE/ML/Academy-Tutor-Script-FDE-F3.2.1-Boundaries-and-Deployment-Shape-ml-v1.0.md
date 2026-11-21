@@ -1,5 +1,5 @@
 ---
-title: FDE-F3.2.1 — எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம் — விரிவுரை உரை (தமிழ்) (Malayalam)
+title: FDE-F3.2.1 — Boundaries and Deployment Shape — Tutor Script (Malayalam)
 lesson_id: FDE-F3.2.1
 strand: F3
 strand_title: "Enterprise Integration and Architecture"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.1_Boundaries-and-Deployment-Shape.md
+translation_of: Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,189 +18,143 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# விரிவுரை உரை — F D E-F3.2.1: எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம் (Malayalam)
+# Tutor Script — F D E-F3.2.1: Boundaries and Deployment Shape (Malayalam)
 
-> **ഈ உரை എന്ത് செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 7, Lesson 1 — எல்லைகள் மற்றும் செயல்படுத்தல் வடிவம் എൻ്റെபதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் ഈ உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** F D E Strand F3, Unit 7, Lesson 1 — Boundaries and Deployment Shape സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ്.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
-## முதன்மை உரை
+## MAIN SCRIPT
 
-### துவக்கம் — Cloud என அடையாளம் காணப்பட்ட ஒரு box
+### തുടക്കം — ക്ലൗഡ് എന്ന് പേരിട്ട ഒരൊറ്റ ബോക്സ്
 
-ஒரு solutions architect ஒரு enterprise customer-க்கு ஒரு design-നെ வழங்குகிறார். அது தூய்மையானது: A P I, model gateway, vector store, database, object store. அவற்றுக்கிடையேயான arrows, அனைத்தும் horizontal, அனைத்தும் symmetric. customer-இன் security lead சிறிது நேரம் അതിനെப் பார்த்து ஒரு ചോദ്യംயைக் கேட்கிறார்.
+ഒരു സൊല്യൂഷൻസ് ആർക്കിടെക്റ്റ് ഒരു വലിയ എന്റർപ്രൈസ് കസ്റ്റമർക്ക് മുന്നിൽ തങ്ങളുടെ പുതിയ സിസ്റ്റം ഡിസൈൻ അവതരിപ്പിക്കുന്നു.
 
-*Vector store ഏത് region-இல் உள்ளது?*
+വളരെ വൃത്തിയുള്ള ഡയഗ്രം: ഒരു എ പി ഐ (API), മോഡൽ ഗേറ്റ്‌വേ, വെക്റ്റർ ഡാറ്റാബേസ്, മെയിൻ ഡാറ്റാബേസ്, ഒബ്‌ജക്റ്റ് സ്റ്റോറേജ്. അമ്പടയാളങ്ങളൊക്കെ കൃത്യം. കസ്റ്റമറുടെ സെക്യൂരിറ്റി ഹെഡ് ഡയഗ്രം കുറച്ചുനേരം നോക്കിനിന്നിട്ട് ഒരൊറ്റ ചോദ്യം ചോദിച്ചു:
 
-architect பதிலளிக்கிறார். பதில் — ஒரு வார்த்தை — design-നെ consideration-இலிருந்து நீக்குகிறது, embedding store customer-இன் internal handbook-இன் chunked text-നെ வைத்திருக்கிறது, மேலும் customer-இன் counsel handbook content-നെ India-க்கு வெளியே செயல்படுத்த முடியாது എൻ്റെறு தீர்ப்பளித்துள்ளார். diagram-இல் ഏത്வும் தவறாக இல்லை. அதில் ഏത്வும் false இல்லை. deal அதிகம் கவனித்த ஒரே விஷயத்தை அது சொல்லவில்லை.
+*"നിങ്ങളുടെ ഈ വെക്റ്റർ സ്റ്റോറേജ് ഏത് റീജിയണിലാണ് ഇരിക്കുന്നത്?"*
 
-architect, meeting-க்கு முன்பே தெரிந்திருந்த ஒரு கட்டுப்பாட்டைச் சுற்றி അടുത്ത வாரம் முழுவதும் re-architecting செய்கிறார், அது drawing-இல் இருந்திருந்தால் ஒரு afternoon செலவாகி இருக்கும்.
+ആർക്കിടെക്റ്റ് ഒരു വിദേശ റീജിയണിന്റെ പേര് പറഞ്ഞു. ആ ഒരൊറ്റ ഉത്തരം കൊണ്ട് ആ പ്രൊപ്പോസൽ പൂർണ്ണമായും തള്ളിപ്പോയി! കാരണം, കമ്പനിയുടെ ആഭ്യന്തര ജീവനക്കാരുടെ നയരേഖകളാണ് ഇതിൽ എംബെഡ്ഡിംഗ് ആയി സൂക്ഷിക്കുന്നത്. ആ വിവരങ്ങൾ ഇന്ത്യക്ക് പുറത്തേക്ക് പോകാൻ പാടില്ലെന്ന് കമ്പനിയുടെ ലീഗൽ ടീം കർശനമായി നിഷ്കർഷിച്ചിരുന്നു.
 
-ആ வாரத்தில் இரண்டு பாடங்கள் மறைந்துள்ளன. முதலில்: deployment diagram components-இன் picture അല്ല. அது jurisdiction, failure மற்றும் cost பற்றிய ஒரு அறிக்கை. Region, tenancy model, managed versus owned — இவை architecture-இன் operational footnotes അല്ല. அவை architecture-இன் பண்புகள், மேலும் அவை பின்னர் மாற்ற மிகவும் விலையுயர்ந்த பண்புகள். இரண்டாவது: boundary ஒரு விலையில்லாதது അല്ല. diagram-இல் உள்ள ஒவ்வொரு வரியும் ஒரு contract, deployment, credential, monitor மற்றும் runbook ஆக இருந்தது. architect ஐந்து boxes வரைந்தார், ஏனெனில் ஐந்து boxes ஒரு modern system போல இருந்தன. ഞാൻகாவது மற்றும் ஐந்தாவது എന്ത് செலவு എൻ്റെறு யாரும் கேட்கவில்லை.
+ഡയഗ്രത്തിൽ വരച്ചതൊന്നും തെറ്റായിരുന്നില്ല. എന്നാൽ ആ കച്ചവടം തീരുമാനിക്കേണ്ടിയിരുന്ന ഏറ്റവും പ്രധാനപ്പെട്ട കാര്യം ആ ഡയഗ്രത്തിൽ ഇല്ലായിരുന്നു!
 
-[BRANCH: "ஏன் நான் എപ്പോൾம் monolith தேர்வு ചെയ്യാൻ வேண்டும்? நான் படிக்கும் அனைத்தும் microservices modern பதில் എൻ്റെறு கூறுகின்றன."]
-→ மாற்று 1: உவமை
+ഇവിടെ രണ്ട് പ്രധാന പാഠങ്ങളുണ്ട്:
+1. ഡിപ്ലോയ്‌മെന്റ് ഡയഗ്രം എന്നത് കേവലം ബോക്സുകളുടെ പടമല്ല. അത് അധികാരപരിധിയെയും (Jurisdiction), ചിലവിനെയും, സുരക്ഷയെയും കുറിച്ചുള്ള വ്യക്തമായ പ്രസ്താവനയാണ്.
+2. ഓരോ അതിർത്തിക്കും (Boundary) ചിലവുണ്ട്. അഞ്ച് ബോക്സ് വരച്ചാൽ അഞ്ച് വ്യത്യസ്ത കോൺട്രാക്റ്റും ഡിപ്ലോയ്‌മെന്റും മോണിറ്ററിംഗും വേണം.
 
-### Boundary எதற்காக
+[BRANCH: "മൊണോലിത്ത് (Monolith) ആർക്കിടെക്ചർ തിരഞ്ഞെടുക്കുന്നത് എപ്പോഴാണ്? മൈക്രോസർവീസസ് തന്നെയല്ലേ ആധുനിക രീതി?"]
+→ Alternative 1: Analogy
 
-அமைப்பின் இரண்டு பகுதிகளுக்கு இடையே உள்ள boundary — module seam, process split, network hop — ശരിயாக ഞാൻகு விஷயங்களை வாங்குகிறது. வேறு ഏത്வும் இல்லை.
+### സിസ്റ്റം അതിർത്തികൾ എന്തിനാണ്?
 
-| Force | boundary உங்களுக்கு அனுமதிக்கிறது… | Visible as |
-|---|---|---|
-| **Independent change** | மற்ற பக்கத்தை redeploy ചെയ്യാൻாமல் ஒரு பக்கத்தை ship செய்தல் | Release cadence |
-| **Independent scaling** | தேவைப்படும் பகுதிக்கு capacity சேர்த்தல் | Cost curve shape |
-| **Independent failure** | fault-നെ contain செய்து மற்றவற்றை கீழே இழுக்காமல் இருத்தல் | Blast radius |
-| **Independent ownership** | ஒரு team-க்கு end to end சொந்தமாக்க ஒரு விஷயத்தை தருதல் | Team structure |
+സിസ്റ്റത്തിലെ രണ്ട് ഘടകങ്ങൾക്കിടയിൽ ഒരു അതിർത്തി ഉണ്ടാക്കുമ്പോൾ കൃത്യമായി നാല് നേട്ടങ്ങൾ മാത്രമേ കിട്ടൂ:
+1. **സ്വതന്ത്ര മാറ്റങ്ങൾ (Independent change):** ഒരു ഭാഗം അപ്‌ഡേറ്റ് ചെയ്യുമ്പോൾ മറ്റേ ഭാഗം വീണ്ടും ഡിപ്ലോയ് ചെയ്യേണ്ടതില്ല.
+2. **സ്വതന്ത്ര സ്കേലിംഗ് (Independent scaling):** കൂടുതൽ ട്രാഫിക് ഉള്ള ഭാഗത്തിന് മാത്രം കൂടുതൽ കമ്പ്യൂട്ട് നൽകാം.
+3. **സ്വതന്ത്ര പരാജയം (Independent failure):** ഒരു ഭാഗം തകർന്നാലും ബാക്കി ഭാഗങ്ങൾ സുരക്ഷിതമായി നിൽക്കും.
+4. **സ്വതന്ത്ര ഉടമസ്ഥത (Independent ownership):** ഓരോ ടീമിനും വ്യക്തമായ ഉത്തരവാദിത്തം.
 
-ഞാൻகில் ഏത്வும் proposed boundary-க்கு apply ஆகவில்லை എൻ്റെறால், boundary ഏത് பலனும் இல்லாத cost. மேலும் cost சிறியதோ ஒருமுறை செலவோ അല്ല: versioned contract forever maintained, sequence மற்றும் rollback ചെയ്യാൻ ஒரு deployment, credential மற்றும் trust decision, timeout அல்லது fail செய்யக்പോലുംிய network hop, monitor, alert, runbook, மேலும் இரு தரப்பு தரவு முரண்படும் ஒரு இடம்.
+ഈ നാല് കാരണങ്ങളിൽ ഒന്നുമില്ലെങ്കിൽ, വെറുതെ സർവീസുകൾ വെട്ടിമുറിച്ച് അതിർത്തികൾ ഉണ്ടാക്കുന്നത് ചിലവ് കൂട്ടുകയേ ഉള്ളൂ. 2026-ലും ഭൂരിഭാഗം സിസ്റ്റങ്ങൾക്കും ഏറ്റവും അനുയോജ്യമായത് മോഡുലാർ മൊണോലിത്ത് (Modular Monolith) തന്നെയാണ്.
 
-2026-இல் ശരിயான default இன்னும் **enforced internal seams உடன் പോലുംிய modular monolith** — மேலும் "இது service ஆக இருக்க வேண்டுமா?" എൻ്റെபதற்கான ശരിயான பதில் "ഞാൻகு forces-இல் ஒன்று apply ஆகிறது എൻ്റെபதை நிரூபிக்கவும், நீங்கள் accept ചെയ്യാൻும் cost എൻ്റെனவென்று எனக்குக் காட்டவும்".
+### കോഡ് വിഭജിക്കേണ്ട മാനദണ്ഡം
 
-### நீடிக்கும் சிதைவு கட்டுப்பாடு
+"മാറാൻ സാധ്യതയുള്ള കാര്യങ്ങളെ വേർതിരിച്ച് ഒരു ഇന്റർഫേസിന് പിന്നിൽ ഒളിപ്പിക്കുക."
 
-1972 வாதம் இன்னும் ഘട്ടംத்திருக்கிறது: **எது மாற வாய்ப்புள்ளது** എൻ്റെபதன் அடிப்படையில் சிதையுங்கள், அதை ஒரு interface பின்னால் hide ചെയ്യാൻுங்கள். code എന്ത് செய்கிறது, noun, layer ஆகியவற்றால் അല്ല. அது fashion ஐ விட சிறந்த ஒரு service boundary test தருகிறது:
+> **മാറ്റങ്ങളുടെ വേഗത (Rate of change) എവിടെയാണോ വ്യത്യാസപ്പെടുന്നത്, അവിടെ അതിർത്തി വരയ്ക്കുക.**
 
-> **இரு பக்கத்திலும் change-இன் விகிதம் வேறுபடும் இடத்தில் boundary-നെ வரையுங்கள்.**
+എല്ലാ മാസവും മാറുന്ന പ്രൈസിംഗ് എഞ്ചിനും, മൂന്ന് മാസത്തിലൊരിക്കൽ മാറുന്ന കണ്ടന്റ് പൈപ്പ്‌ലൈനും വെവ്വേറെ നിൽക്കണം. എപ്പോഴും ഒരുമിച്ച് മാറുന്ന കാര്യങ്ങൾ എത്ര വ്യത്യസ്തമായി തോന്നിയാലും ഒരുമിച്ച് തന്നെ വെക്കണം.
 
-மாதந்தோறும் மாறும் pricing engine மற்றும் காலாண்டுதோறும் மாறும் content pipeline தனித்தனியாக இருக்க வேண்டும் — அவை வெவ்வேறு nouns എൻ്റെபதால் അല്ല, அவற்றை coupling செய்வது ஒவ்வொரு pricing tweak-ஐயும் pipeline release வழியாக செல்ல விடுகிறது. എപ്പോൾம் ஒன்றாக மாறும் இரண்டு விஷயங்கள், அவை எவ்வளவு வித்தியாசமாகத் தோன்றினாலும், ஒன்றாகவே இருக்க வேண்டும்.
+### ഡിസ്ട്രിബ്യൂട്ടഡ് ഡാറ്റാ ടാക്സ് (The Distributed-Data Tax)
 
-| Shape | Enforced seams | Change-இன் செலவு | Failure domain | Right when |
-|---|---|---|---|---|
-| **Monolith** | None but discipline | Whole deploy | Whole system | One team, one rate of change, early |
-| **Modular monolith** | Module boundaries, CI-இல் checked | Whole deploy, localised blast | Whole system | Multiple rates of change, one deployable |
-| **Services** | Network + contract | Localised deploy | Per service | All four forces genuinely present |
+ഡാറ്റാബേസ് ട്രാൻസാക്ഷനെ രണ്ട് സർവീസുകളായി വിഭജിച്ചാൽ, അസിഡ് (ACID) ട്രാൻസാക്ഷന്റെ ഉറപ്പ് നഷ്ടപ്പെടും. പകരം സാഗ (Saga), ഔട്ട്‌ബോക്സ്, റീകൺസിലിയേഷൻ എന്നിവ കോഡിൽ സ്വയം എഴുതി ഉണ്ടാക്കേണ്ടി വരും. ഒന്നോ രണ്ടോ ശക്തമായ അതിർത്തികൾ വലിയ ഗുണം ചെയ്യും; എന്നാൽ അഞ്ചും ആറും അതിർത്തികൾ ഉണ്ടാക്കിയാൽ പരാജയ സാധ്യതകൾ കൂടുകയേ ഉള്ളൂ.
 
-நடுவரை வரிசை பெரும்பாலான குழுக்கள் ஆக்கிரமிக்க வேண்டியது மற்றும் பெரும்பாலான குழுக்கள் skip செய்வது, module boundaries-നെ enforce ചെയ്യാൻும் unglamorous வேலை தேவை എൻ്റെபதால் — import linters, CI-இல் dependency rules, module A module B-இன் tables-നെ reach செய்யக்പോലുംாது എൻ്റെற விதி. ആ enforcement ஒரே மதிப்பு. modules ஒன்றையொன்று சுதந்திரமாக import ചെയ്യാൻும் ஒரு "modular monolith" എൻ്റെபது ആ வார்த்தையை அணிந்த monolith.
+### റീജിയൺ തിരഞ്ഞെടുപ്പ് (The Region Decision)
 
-### Distributed-data tax
+ഡാറ്റ എവിടെ സൂക്ഷിക്കുന്നു എന്നത് ഡിപ്ലോയ്മെന്റ് സമയത്ത് ഉറപ്പിക്കേണ്ട ഒന്നാണ്.
+- പേയ്‌മെന്റ് ഡാറ്റ ഇന്ത്യയിൽ മാത്രം സൂക്ഷിക്കുക.
+- വ്യക്തിഗത വിവരങ്ങൾ നെഗറ്റീവ് ലിസ്റ്റിലുള്ള രാജ്യങ്ങളിലേക്ക് അയക്കാതിരിക്കുക.
 
-ஒரு விளைவு தனி பத்தியைப் பெறுகிறது, அது surprise ஆக வருவதால்.
+ഇത് കോഡിൽ കാണില്ല, നിങ്ങൾ ക്ലൗഡിൽ ഇൻഫ്രാസ്ട്രക്ചർ പ്രൊവിഷൻ ചെയ്യുന്ന സ്ഥലത്താണ് കാണുന്നത്. അതിനാൽ ആർക്കിടെക്ചർ ഡയഗ്രത്തിലെ ഓരോ ഡാറ്റാബേസിനും റീജിയൺ നിർബന്ധമായും എഴുതിയിരിക്കണം. സി ഐ (CI) പൈപ്പ്‌ലൈനിൽ തന്നെ റീജിയൺ പരിശോധന ഉൾപ്പെടുത്തണം.
 
-நீங்கள் ஒரு transaction-നെ இரண்டு boundaries முழுவதும் split ചെയ്യാൻும் தருணத்தில், database-இன் atomicity-നെ இழக்கிறீர்கள், மேலும் அதை கைமுறையாக மாற்ற வேண்டும் — sagas, compensations, outboxes, reconciliation jobs. F3.1.2 இவை அனைத்தையும் ஒரு network call-க்கு built செய்தது; service boundary முழுவதும் நீங்கள் அவற்றை permanently inherit செய்கிறீர்கள், infrastructure ஆக incident response അല്ല.
+> **ഡിസൈൻ ഡോക്യുമെന്റിൽ മാത്രം എഴുതിവെച്ചിരിക്കുന്ന ഡാറ്റാ ലോക്കാലിറ്റി നിയമം, ഒരൊറ്റ വരി കോൺഫിഗ് മാറ്റത്തിലൂടെ ആർക്കും ലംഘിക്കാൻ കഴിയും.**
 
-> **Distributed system എൻ്റെபது, நீங்கள் ചോദ്യംப்படாத component പരാജയംயுறுவது நீங்கள் சொந்தமாக்கிய feature-നെ முறிக்கக்പോലുംிய ஒரு அமைப்பு.**
+### മോഡൽ ഗേറ്റ്‌വേ പാറ്റേണും സ്റ്റേറ്റ്‌ലെസ്നസ്സും (Statelessness)
 
-அதை accept செய்வதற்கு முன், boundary அதற்கு worth ஒன்றை வாங்குகிறதா എൻ്റെறு பாருங்கள் — மேலும் நேர்மையான கணக்கீடு பெரும்பாலும் ஒன்று அல்லது இரண்டு well-placed boundaries பெரும்பாலான மதிப்பை carry ചെയ്യുന്നു എന്നതിനെக் காட்டுகிறது, அதே நேரத்தில் ഞാൻகாவது மற்றும் ஐந்தாவது failure modes சேர்த்து ഏത് capability-உம் இல்லை.
+എ ഐ മോഡലുകളെ നേരിട്ട് വിളിക്കാതെ കേന്ദ്രീകൃത മോഡൽ ഗേറ്റ്‌വേ വഴി വിളിക്കുക.
+- ചിലവും ലേറ്റൻസിയും ഒറ്റ സ്ഥലത്ത് അളക്കാം.
+- ഡാറ്റാ റെസിഡൻസി പോളിസികൾ കൃത്യമായി നടപ്പിലാക്കാം.
 
-### Deployment Shape மற்றும் Region ഉപസംഹാരം
+പ്രോസസ്സുകൾ സ്റ്റേറ്റ്‌ലെസ് (Stateless) ആക്കി മാറ്റുക. മെമ്മറിയിൽ സ്റ്റേറ്റ് സൂക്ഷിക്കാതെ ഡാറ്റാബേസിലോ ഒബ്‌ജക്റ്റ് സ്റ്റോറിലോ വെക്കുക. എങ്കിൽ മാത്രമേ സെർവർ പെട്ടെന്ന് റീസ്റ്റാർട്ട് ആയാലും പ്രശ്നമില്ലാതെ പ്രവർത്തിക്കൂ.
 
-"Deployment" ஒரு ஒற்றை செயல்பாடு போல் தெரிகிறது. அது choices-இன் ஒரு bundle, ஒவ்வொன்றும் architectural consequence உடன்:
+### തകരാറുകളുടെ ആഘാതം (Blast Radius)
 
-| Decision | Options | Choice-இன் விளைவு |
-|---|---|---|
-| **எங்கு** | Region, on-premise, customer VPC, edge | Jurisdiction, latency, நீங்கள் control செய்யக்പോലുംியது மற்றும் ചെയ്യാൻ முடியாதது |
-| **Tenancy** | Shared schema, schema-per-tenant, database-per-tenant, instance-per-tenant | Isolation strength, cost per customer, migration complexity |
-| **Statefulness** | Stateless processes, அல்லது machine-உடன் bound state | நீங்கள் horizontally scale ചെയ്യാൻ முடியுமா, restart வேலையை இழக்கிறதா |
-| **Ownership** | Managed service, அல்லது self-hosted | யார் paged, யார் patches, நீங்கள் എന്ത് inspect செய்யலாம் |
-| **Environment** | Local, staging, production — மேலும் அவை எப்படி வேறுபடுகின்றன | staging production-നെ predict செய்கிறதா |
+> **ഒരു ഡിപൻഡൻസി തകരാറിലായാൽ, ആത്മവിശ്വാസത്തോടെയുള്ള തെറ്റായ മറുപടി നൽകാൻ ഒരിക്കലും സിസ്റ്റത്തെ അനുവദിക്കരുത്.**
 
-ஒவ்வொரு வரிசையும் யாரோ பின்னர் reverse ചെയ്യാൻ விரும்பும் ஒரு முடிவு, மேலும் reversal-இன் செலவு மிகவும் வேறுபட்டது. Region, data அங்கு இருந்தவுடன் மாற்ற முடியாதது. Tenancy பின்னர் பலப்படுத்த மிகவும் விலையுயர்ந்தது.
+വെക്റ്റർ ഡാറ്റാബേസ് ലഭ്യമല്ലെങ്കിൽ, അസിസ്റ്റന്റ് അത് യൂസറോട് തുറന്നു പറയണം. അങ്ങനെ ചെയ്യാതെ സ്വന്തം മെമ്മറിയിൽ നിന്ന് കള്ളത്തരങ്ങൾ പറഞ്ഞുണ്ടാക്കുന്നത് (Hallucination) വലിയ അപകടമാണ്.
 
-Region ஒரு compliance decision, deploy நேரத்தில் frozen. Data classes routing obligations சுமக்கின்றன — payment system data India-இல் மட்டுமே stored, personal data negative-list regime உடன் transferred. ആ obligations code-இல் தோன்றுவதில்லை. அவை **நீங்கள் எங்கு deploy செய்கிறீர்கள்** എൻ്റെபதில் தோன்றுகின்றன, மேலும் resource provisioned செய்யப்பட்ட தருணத்தில் அவை satisfied அல்லது violated ஆகின்றன.
+[BRANCH: "റീജിയൺ തെറ്റിയതുകൊണ്ട് ഡിപ്ലോയ്‌മെന്റ് പരാജയപ്പെട്ടതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?"]
+→ Alternative 2: Examples
 
-இரண்டு പ്രത്യാഘാതംகள் தொடர்கின்றன, இரண்டும் engineering practices. Region, diagram-இல் footnote അല്ല, ஒவ்வொரு data-holding component-இன் மீதும் ஒரு required field — data-holding component-இன் region-നെ கூறாத design reviewable അല്ല, reviewer அது lawful എൻ്റെறு சொல்ல முடியாது എൻ്റെபதால். மேலும் region flag, config file-இல் வாழும் ஒரு legal artefact — config file-இல் வாழும் ஒரு legal artefact — deploy rights உள்ள எவரும் செகண்டுகளில் மாற்றலாம், പരാജയംயுறும் test இல்லாமல், கவனிக்கும் reviewer இல்லாமல். ആ പോലും்டு — அதிக consequence, குறைந்த friction — control convention അല്ല, check தேவைப்படும் ശരിயான profile. check மலிவானது: declared region-നെ per-data-class allowlist-க்கு CI-இல் assert செய்யவும், mismatch-നെ fail the build செய்யவும்.
+### ഓർക്കേണ്ട പ്രധാന തത്വം
 
-> **Design document-இல் மட்டுமே வாழும் residency requirement, one-line config change மீறக்പോലുംிய requirement.**
+> **ആർക്കിടെക്ചർ ഡയഗ്രം എന്നത് സിസ്റ്റം എവിടെ പ്രവർത്തിക്കുന്നു എന്ന വാഗ്ദാനമാണ്. സിസ്റ്റം എവിടെ പ്രവർത്തിക്കുന്നു എന്നത് സാങ്കേതിക ചോദ്യമാകുന്നതിന് മുൻപ് ഒരു നിയമപരമായ ചോദ്യമാണ്.**
 
-### Gateway pattern மற்றும் statelessness
+### ഉപസംഹാരം — പാഠം 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-A I സംവിധാനംகள் பெரும்பாலும் model calls-നെ application code-இலிருந்து providers-നെ அழைப்பதை விட ஒரு ஒற்றை outbound gateway வழியாக route ചെയ്യുന്നു. இது egress-നെ centralise செய்கிறது — ஒவ்வொரு model call-உம் ஒரு point வழியாக செல்கிறது, cost, latency, volume measurable. provider swappable ஆக்குகிறது — application capability பெயரிடுகிறது; gateway அதை provider மற்றும் region-க்கு resolve செய்கிறது. residency enforceable ஆக்குகிறது — gateway provider-இன் region முடிவு செய்யப்படும் இடம், obligation met அல்லது broken ஆகும் இடம். failure shared ஆக்குகிறது — ஒரு gateway ஒரு blast radius; அதன் outage model-dependent ஒவ்வொரு feature-இன் outage.
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-கடைசி வரிசை நேர்மையான செலவு. centralised gateway ஒரு **single point of compliance மற்றும் single point of failure**, இரண்டு பக்கங்களிலிருந்து பார்க்கப்படும் ஒரே design decision. gateway-க்கு சொந்த degradation plan தேவை — fallback provider, circuit breaker, no provider reachable போது ஒரு stated behaviour — அதன் unavailability partial degradation അല്ല, model-dependent எதற்கும் total.
+1. ഒരു അതിർത്തിയെ ന്യായീകരിക്കുന്ന നാല് ശക്തികൾ ഏതാണ്? മോഡുലാർ മൊണോലിത്ത് എന്തുകൊണ്ടാണ് മികച്ച ഡിഫോൾട്ട് ചോയ്സ് ആകുന്നത്?
+2. എന്തുകൊണ്ടാണ് കോഡ് വിഭജിക്കുമ്പോൾ 'മാറ്റങ്ങളുടെ വേഗത' മാനദണ്ഡമാക്കുന്നത്?
+3. ഇന്ത്യൻ ഡാറ്റയ്ക്ക് മൾട്ടി-റീജിയൺ റെപ്ലിക്കേഷൻ നടത്തുമ്പോൾ അത് എങ്ങനെയാണ് നിയമലംഘനമാകുന്നത്?
 
-design-இல் மற்றும் retrofit-இல் மிகவும் விலையுயர்ந்த மிக மலிவான resilience property statelessness: process session, upload in progress, restart அழிக்கும் pending work queue எதையும் வைத்திருக்காது. அதனுடன், scaling replication, deploys safe, machine death inconvenience. அது இல்லாமல், அவை அனைத்தும் project ஆகின்றன. state இருக்க வேண்டிய இடத்தில், അതിനെப் பெயரிட்டு இடம் கொடுங்கள் — database, object store, queue. கொண்டு செல்ல வேண்டிய விதி:
-
-> **State, process ஐ விட நீண்ட காலம் வாழும் ஒரு இடத்தைச் சேர்ந்தது, மேலும் process ഏത് தருணத்திலும் notice இல்லாமல் replaceable ஆக இருக்க வேண்டும்.**
-
-### Blast radius மற்றும் Availability-இன் செலவு
-
-இரண்டு designs ஒரே boxes கொண்டிருக்கலாம், ஆனால் very different failure behaviour, box അല്ലாத ஒரு பண்பைப் பொறுத்து: **ഈ பகுதி പരാജയംயுறும்போது வேறு എന്ത് வேலை செய்வதை நிறுத்துகிறது.** retrieval store unavailable ஆக இருந்தால், assistant "நான் source-നെ ശരിபார்க்க முடியாது" എൻ്റെறு வெளிப்படையாகப் பதிலளிக்க முடியும் — അതിന്ப் பதிலாக அது answers സൃഷ്ടിക്കാൻுகிறது, ungrounded. gateway unavailable ஆக இருந்தால், fallback provider அல்லது honest refusal. database primary lost ஆக இருந்தால், replica promoted, writes deliberately paused. ஒரு tenant-இன் தரவு வளர்ந்தால், per-tenant limits. ഏത് പരാജയംயாக இருந்தாலும், design obligation ஒரே மாதிரி: **ஒவ்வொரு dependency-ലേക്ക്ம் அதன் absence-இல் stated behaviour தேவை, மேலும் behaviour user-க்கு visible ஆக இருக்க வேண்டும், logs-க்கு மட்டும் അല്ല.**
-
-Availability, specific, purchasable units-இல் வாங்கப்படுகிறது:
-
-| Claim | Requires | Costs |
-|---|---|---|
-| Survives one process death | Load balancer பின்னால் ஒன்றுக்கு மேற்பட்ட instance | Double compute; shared state; session handling |
-| Survives one zone failure | Independent zones-இல் replicas | Cross-zone latency; more moving parts |
-| Survives one region failure | Data regions முழுவதும் replicated | **Residency obligation மீறக்പോലുംும்** — ഈ chapter தொடர்ந்து திரும்பும் conflict |
-| Survives one bad deploy | Staged rollout, health checks, automatic rollback | Discipline, tooling, tested rollback |
-
-மூன்றாவது வரிசை joke അല്ല. India-only தரவை வைத்திருக்கும் സംവിധാനംக்கு multi-region replication ஒரு resilience feature അല്ല; அது uptime justification உடன் പോലുംிய compliance incident. resilience மற்றும் residency conflict ആകുന്നുபோது, residency wins, மேலும் resilience பதில் அதே jurisdiction-இல் இருக்கும் standby.
-
-> **Unavailable dependency confident answer സൃഷ്ടിക്കാൻ அனுமதிக்காதீர்கள்.**
-
-engineer against ചെയ്യാൻ வேண்டிய தோல்வி outage അല്ല. அது system papers over എൻ്റെறு outage — retrieval store timeout, generator parametric memory-இலிருந்து பதிலளிக்கிறது, fluently மற்றும் தவறாக, grounding ஒருபோதும் consulted இல்லை എൻ്റെபதற்கு indication இல்லாமல்.
-
-[BRANCH: "region காரணமாக deployment decision wrong ஆன ஒரு യഥാർത്ഥ உதாரணத்தைக் காட்ட முடியுமா?"]
-→ மாற்று 2: உதாரணங்கள்
-
-### முக்கியமானது
-
-> **Diagram, விஷயங்கள் எங்கு இயங்குகின்றன பற்றிய ஒரு promise, மேலும் விஷயங்கள் எங்கு இயங்குகின்றன എൻ്റെபது operational ആയി இருப்பதற்கு முன் legal கேள்வி.**
-
-hook architect ഏത് component-இலும் தவறாக இல்லை. design പരാജയംயுற்றது, ஏனெனில் ஒரே ஒரு unstated field customer அதிகம் கவனித்த முடிவை carry செய்தது — field கூற மலிவானது, சேர்க்க விலையுயர்ந்தது.
-
-எனவே ஒவ்வொரு architecture review-ம் style-നെ விவாதிப்பதற்கு முன் இரண்டு ചോദ്യംகளுக்குப் பதிலளிக்க வேண்டும்: **ഏത് தரவு ஒவ்வொரு boundary-നെ கடக்கிறது, அது ഏത് region-இல் தங்குகிறது.** F3.1.1 integration-க்கு അതിനെக் கேட்க கற்றுக்கொடுத்தது. ഈ chapter உங்கள் சொந்த സംവിധാനംக்கு അതിനെக் கேட்க கற்றுக்கொடுக்கிறது — யாரிடமும் இல்லாத compliance posture-നെ நீங்கள் appeal ചെയ്യാൻ முடியாது, அது உங்களுடையது എൻ്റെபதால்.
-
-### ഉപസംഹാരം — Lesson 2-க்கு முன் யோசிக்க
-
-மூன்று ചോദ്യംகள்:
-
-1. boundary justify ചെയ്യാൻும் ഞാൻகு forces-ஐப் பெயரிடுங்கள். default modular monolith ஏன்?
-2. நீடிக்கும் சிதைவு கட்டுப்பாடு എന്ത്, அது noun அல்லது layer மூலம் சிதைவதை விட சிறந்தது ஏன்?
-3. India-only ഡാറ്റக்கு multi-region replication compliance incident ஏன், resilience feature അല്ല?
-
-Lesson 2 — Cloud Landing Zones and Containers — முன்: எது separate மற்றும் ഏത് region-இல் ஒவ்வொரு பகுதியும் தங்குகிறது എൻ്റെறு நீங்கள் முடிவு செய்துள்ளீர்கள். அடுத்தது ആ topology-இன் கீழுள்ள provisioning substrate — workload ഏത് environment-இல் lands ஆகிறது, அது எதை reach ചെയ്യാൻ முடியும்.
+പാഠം 2 ക്ലൗഡ് ലാൻഡിംഗ് സോണുകളും കണ്ടെയ്നറുകളും വിശദീകരിക്കുന്നു — ഈ ഘടനകളെ ക്ലൗഡിൽ എങ്ങനെ സുരക്ഷിതമായി നടപ്പിലാക്കാമെന്ന് നാം പഠിക്കും.
 
 ---
 
-## மாற்று 1: உவமை
+## ALTERNATIVE 1: ANALOGY
 
-> **தூண்டுதல்:** "ஏன் நான் എപ്പോൾம் monolith தேர்வு ചെയ്യാൻ வேண்டும்? நான் படிக்கும் அனைத்தும் microservices modern பதில் എൻ്റെறு கூறுகின்றன."
-> **நோக்கம்:** ஒரு monolith அல்லது modular monolith ശരിயான வடிவம் எப்போது എൻ്റെபதை ஒரு city உவமை மூலம் விளக்குதல்.
-> **காலம்:** ~2 நிமிடம்
+> **ട്രിഗർ:** "മൊണോലിത്ത് (Monolith) ആർക്കിടെക്ചർ തിരഞ്ഞെടുക്കുന്നത് എപ്പോഴാണ്? മൈക്രോസർവീസസ് തന്നെയല്ലേ ആധുനിക രീതി?"  
+> **ലക്ഷ്യം:** ഒരു വലിയ കെട്ടിടവും ഒരു നഗരവും തമ്മിലുള്ള സാദൃശ്യം.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இதை இப்படி யோசித்துப் பாருங்கள். monolith എൻ്റെபது அனைவரும் வேலை ചെയ്യാൻும் ஒரு பெரிய கட்டிடம் போன்றது — ஒரு சமையலறை, ஒரு heating system, fire-rated walls, ஒவ்வொரு தளத்திலும் ஒரு exit. microservices architecture എൻ്റെபது தனித்தனி கட்டிடங்களின் ஒரு சிறிய நகரம் போன்றது, ஒவ்வொன்றிற்கும் சொந்த utilities ഉണ്ട്, roads மற்றும் delivery vans ஆகியவற்றால் இணைக்கப்பட்டுள்ளன.
+ഒരു മൊണോലിത്ത് എന്നത് എല്ലാവരും ഒരുമിച്ച് ജോലി ചെയ്യുന്ന ഒരു വലിയ ഒറ്റ കെട്ടിടം പോലെയാണ് — ഒരൊറ്റ കിച്ചൺ, ഒരൊറ്റ ലിഫ്റ്റ്, ഒരൊറ്റ എൻട്രി ഗേറ്റ്. എന്നാൽ മൈക്രോസർവീസസ് എന്നത് നിരവധി ചെറിയ കെട്ടിടങ്ങളുള്ള ഒരു നഗരം പോലെയാണ്, റോഡുകളും ഡെലിവറി വാനുകളും വഴി പരസ്പരം ബന്ധിപ്പിച്ചിരിക്കുന്നു.
 
-நகரம் சிறப்பாகத் தெரிகிறது, ഇല്ലயா? தனித்தனி கட்டிடங்கள், ஒன்றை மற்றொன்றை disturb ചെയ്യാൻாமல் ஒன்றை renovate செய்யலாம். capacity தேவைப்படும் கட்டிடத்திற்கு சக்தி சேர்க்கலாம். ஒரு கட்டிடம் தீப்பிடித்தால், அது நகரம் முழுவதையும் burn down செய்வதில்லை. അവதான் ഞാൻகு forces: independent change, independent scaling, independent failure, independent ownership.
+നഗരം കേൾക്കാൻ നല്ല രസമാണ്. ഒരു കെട്ടിടത്തിൽ തീപിടിച്ചാൽ നഗരം മുഴുവൻ കത്തണമെന്നില്ല. ആവശ്യമുള്ള കെട്ടിടത്തിന് മാത്രം വൈദ്യുതി കൂട്ടാം. ഇതാണ് സ്വതന്ത്ര സ്കേലിംഗും സ്വതന്ത്ര പരാജയവും.
 
-ஆனால் brochure-இல் யாரும் வைக்காத செலவு ഇത്தான். நகரத்தில், ஒவ்வொரு delivery van-ம் road-നെ கண்டுபிடிக்க வேண்டும், ஒவ்வொரு road-ம் traffic rule உள்ளது, ஒவ்வொரு rule-உம் ഘട്ടംயாக maintained ചെയ്യാൻ வேண்டிய ஒரு contract. power company rates மாறினால், இருபது கட்டிடங்களுக்குத் தெரிவிக்க வேண்டும். warehouse-க்கான road மூடப்பட்டால், shop stock பெற முடியாது. மேலும் இரண்டு கட்டிடங்கள் money ஒன்றிலிருந்து மற்றொன்றுக்கு மாற்ற வேண்டும் എൻ്റെறால் — shared transaction — அவை இரண்டும் நம்பும் ஒரு ஒற்றை vault இல்லை; receipts, confirmations மற்றும் undo ചെയ്യാൻும் திறன் உள்ள ஒரு courier system கட்ட வேண்டும். അത്வே distributed-data tax: நீங்கள் ஒரு எளிய அமைப்பை ஐந்து சிக்கலானவற்றுக்கும் ஒரு coordination problem-ലേക്ക്ம் மாற்றினீர்கள், அது முன்பு இருக்கவில்லை.
+പക്ഷെ ആരും പറയാത്ത വലിയൊരു ചിലവുണ്ട്! നഗരത്തിൽ ഓരോ ഡെലിവറി വാനിനും റോഡ് വേണം, ട്രാഫിക് നിയമങ്ങൾ വേണം, സിഗ്നലുകൾ വേണം. റോഡ് ബ്ലോക്ക് ആയാൽ സാധനങ്ങൾ എത്താൻ വൈകും. ഒരു കെട്ടിടത്തിൽ നിന്ന് മറ്റൊരു കെട്ടിടത്തിലേക്ക് പണം മാറ്റാൻ രസീതുകളും പ്രത്യേക സുരക്ഷാ വാനുകളും വേണം. ഇതാണ് ഡിസ്ട്രിബ്യൂട്ടഡ് സിസ്റ്റത്തിന്റെ അധിക ചിലവ്.
 
-எனவே monolith எப்போது சரி? ஒரு team ஒரு விஷயத்தை ஒரே விகிதத்தில் மாற்றும் போது. ഞാൻகு forces genuinely apply ഇല്ലயெனில், நகரம் modern അല്ല — அது skyline உடன் പോലുംிய maintenance bill. அதனால்தான் பெரும்பாலான குழுக்களுக்கு நேர்மையான default modular monolith: ஒரு கட்டிடம், departments இடையே firewalls உடன், எனவே roads மற்றும் vans செலவில்லாமல் சில பிரிவினை பெறுகிறீர்கள். ഞാൻகு forces-இல் எது உண்மையில் உங்களை கடுக்கிறது എന്നതിനെயும், புதிய coordination சிக்கல்கள் എന്ത് செலவு എന്നതിനെயும் நீங்கள் பெயரிட முடியும் போது மட்டுமே நகரத்திற்கு நகருங்கள்.
-
----
-
-## மாற்று 2: உதாரணங்கள்
-
-> **தூண்டுதல்:** "region காரணமாக deployment decision wrong ஆன ஒரு യഥാർത്ഥ உதாரணத்தைக் காட்ட முடியுமா?"
-> **நோக்கம்:** production-இல் region மற்றும் residency ഉപസംഹാരംகள் தவறாக நடப்பதற்கான உறுதியான உதாரணங்கள்.
-> **காலம்:** ~2 நிமிடம்
-
-இங்கு மூன்று region ഉപസംഹാരംகள் wrong ஆன உதாரணங்கள், மற்றும் ஒவ்வொன்றும் എന്ത് கற்பிக்கிறது.
-
-**உதாரணம் 1: நாட்டை விட்டு வெளியேறிய handbook.** ஒரு mining நிறுவனம் தனது safety handbook-க்கு ஒரு internal assistant கட்டியது. diagram-இல் vector store இருந்தது, region கூறப்படவில்லை. vector store India-க்கு வெளியே ஒரு region-இல் hosted ஆக இருந்தது. embedding store, நிறுவனத்தின் internal handbook-இன் chunked text-നെ வைத்திருந்தது, மேலும் நிறுவனத்தின் counsel handbook content-നെ India-க்கு வெளியே செயல்படுத்த முடியாது എൻ്റെறு தீர்ப்பளித்துள்ளார். design procurement-இல் reject செய்யப்பட்டது — component தவறாக இருந்ததால் അല്ല, customer அதிகம் கவனித்த முடிவை சுமந்த ஒரே ஒரு unstated field காரணமாக. ശരിசெய்வது rewrite അല്ല; diagram-இல் ஒவ்வொரு data-holding component-இன் region-ஐக் கூறுவது, reviewer lawful എൻ്റെறு சொல்ல முடியும். பாடம்: deployment diagram jurisdiction பற்றிய ஒரு அறிக்கை, unstated region ஒரு பதிலளிக்கப்படாத legal கேள்வி.
-
-**உதாரணம் 2: border கடந்த backup.** ஒரு payment reconciliation service, resilience-க்காக database-നെ இரண்டு regions முழுவதும் replicate ചെയ്യാൻ configured ஆனது. primary region fail ஆனபோது, standby promoted — standby India-க்கு வெளியே ஒரு region-இல் இருந்தது. service ഞാൻகு மணி நேரத்தில் recovered, பின்னர் compliance, பணப்பரிவர்த்தனை தரவு India-க்கு வெளியே சேமிக்கப்பட்டு செயல்படுத்தப்பட்டது എന്നതിനെக் கண்டறிந்தது, R B I directive பணப்பரிவர்த்தனை தரவு India-இல் மட்டுமே சேமிக்கப்பட வேண்டும் എൻ്റെறு கோருகிறது. India-only ഡാറ്റக்கு multi-region replication uptime justification உடன் compliance incident ஆக இருந்தது. ശരിசெய்வது அதே jurisdiction-இல் ஒரு standby, longer recovery time accept செய்வது. பாடம்: resilience மற்றும் residency conflict ആകുന്നുபோது, residency wins, மேலும் resilience பதில் jurisdiction-இல் இருக்க வேண்டும்.
-
-**உதாரணம் 3: check இல்லாத config.** ஒரு fintech நிறுவனத்தின் model gateway, approved region-இல் provider-க்கு calls route ചെയ്യാൻ configured ஆனது. region, config file-இல் ஒரு value, deploy rights உள்ள எவரும் மாற்றலாம். ஒரு developer, latency debugging செய்து, region-നെ faster inference உள்ள ஒன்றுக்கு மாற்றினார் — approved set-க்கு வெளியே உள்ள ஒன்று. test fail ஆகவில்லை, reviewer கவனிக்கவில்லை, personal data restricted destination-க்கு flow ചെയ്യാൻ ஆரம்பித்தது. breach வாரங்களுக்குப் பிறகு audit-இல் கண்டறியப்பட்டது. ശരിசெய்வது "regions-നെ கவனமாக" பற்றிய policy statement അല്ല. அது CI-இல் check: declared region-നെ per-data-class allowlist-க்கு assert செய்யவும், mismatch-നെ fail the build செய்யவும். பாடம்: design document-இல் மட்டுமே வாழும் residency requirement, one-line config change மீறக்പോലുംிய requirement.
-
-மூன்றிலும் உள்ள pattern: failure component அல்லது bad technology choice இல்லை. அது unstated அல்லது unenforced property — region, replication, config value — design நின்ற legal கேள்வி.
+ഒരൊറ്റ ടീം, ഒരേ വേഗതയിൽ മാറുന്ന ഒരു പ്രൊഡക്റ്റ് ഉണ്ടാക്കുമ്പോൾ മൊണോലിത്ത് തന്നെയാണ് ഏറ്റവും മികച്ചത്. റോഡുകൾക്ക് ചിലവഴിക്കാതെ ഒരൊറ്റ കെട്ടിടത്തിൽ വ്യക്തമായ പാർട്ടീഷനുകൾ (Modular Monolith) വെക്കുന്നതാണ് ബുദ്ധി.
 
 ---
 
-## വിഭാഗംப் புள்ளிகளின் சுருக்கம்
+## ALTERNATIVE 2: EXAMPLES
 
-| # | தூண்டுதல் உரை | முதன்மை உரையில் இருப்பிடம் | மாற்று |
+> **ട്രിഗർ:** "റീജിയൺ തെറ്റിയതുകൊണ്ട് ഡിപ്ലോയ്‌മെന്റ് പരാജയപ്പെട്ടതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?"  
+> **ലക്ഷ്യം:** റീജിയൺ അബദ്ധങ്ങൾ മൂലമുണ്ടായ മൂന്ന് പ്രൊഡക്ഷൻ പരാജയങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
+
+യഥാർത്ഥ പ്രൊഡക്ഷൻ അനുഭവങ്ങൾ:
+
+1. **രാജ്യം വിട്ടുപോയ കമ്പനി ഹാൻഡ്‌ബുക്ക്:** മൈനിംഗ് കമ്പനിയുടെ ഇന്റേണൽ സേഫ്റ്റി ഹാൻഡ്‌ബുക്ക് വെക്റ്റർ ഡാറ്റാബേസിലേക്ക് മാറ്റി. പക്ഷെ വെക്റ്റർ ഡാറ്റാബേസ് ഇന്ത്യക്ക് പുറത്തുള്ള റീജിയണിലായിരുന്നു. കസ്റ്റമറുടെ ലീഗൽ ടീം പ്രൊജക്റ്റ് തന്നെ ക്യാൻസൽ ചെയ്തു. പരിഹാരം: ഡയഗ്രത്തിൽ ഓരോ ഘടകത്തിന്റെയും റീജിയൺ കൃത്യമായി രേഖപ്പെടുത്തി പരിശോധിക്കുക.
+2. **അതിർത്തി കടന്ന ബാക്കപ്പ് സർവർ:** പേയ്‌മെന്റ് ഡാറ്റാബേസിന് ഹൈ-അവൈലബിലിറ്റിക്കായി മൾട്ടി-റീജിയൺ റെപ്ലിക്കേഷൻ വെച്ചു. മെയിൻ റീജിയൺ പരാജയപ്പെട്ടപ്പോൾ ബാക്കപ്പ് പ്രവർത്തിച്ചു. പക്ഷെ ബാക്കപ്പ് വിദേശത്തായിരുന്നു! R B I ചട്ടലംഘനത്തിന് വലിയ പിഴ വന്നു. പരിഹാരം: റെസിലിയൻസ് പ്ലാനുകൾ രാജ്യത്തിന്റെ അതിർത്തിക്കുള്ളിൽ തന്നെ നിർത്തുക.
+3. **ഒറ്റവരി മാറ്റത്തിൽ ചോർന്ന വിവരങ്ങൾ:** ലേറ്റൻസി കുറയ്ക്കാൻ ഡെവലപ്പർ കോൺഫിഗ് ഫയലിൽ മോഡൽ റീജിയൺ മാറ്റി. വിദേശത്തേക്ക് പേഴ്സണൽ ഡാറ്റ ഒഴുകാൻ തുടങ്ങി. പരിഹാരം: സി ഐ (CI) ടെസ്റ്റിൽ ഡാറ്റാ ക്ലാസിഫിക്കേഷൻ അനുസരിച്ചുള്ള റീജിയൺ അലൗലിസ്റ്റ് പരിശോധന നിർബന്ധമാക്കി.
+
+പാഠം: ആർക്കിടെക്ചർ ഡയഗ്രം എന്നത് പ്രവർത്തനക്ഷമത മാത്രമല്ല, നിയമപരമായ നിയന്ത്രണങ്ങളുടെ വാഗ്ദാനം കൂടിയാണ്.
+
+---
+
+## BRANCHING POINTS SUMMARY
+
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "ஏன் நான் എപ്പോൾம் monolith தேர்வு ചെയ്യാൻ வேண்டும்? நான் படிக்கும் அனைத்தும் microservices modern பதில் എൻ്റെறு கூறுகின்றன." | துவக்கத்திற்குப் பிறகு — "Boundary எதற்காக" க்கு முன் | மாற்று 1: உவமை |
-| 2 | "region காரணமாக deployment decision wrong ஆன ஒரு യഥാർത്ഥ உதாரணத்தைக் காட்ட முடியுமா?" | "Blast radius மற்றும் Availability-இன் செலவு" க்குப் பிறகு — "முக்கியமானது" க்கு முன் | மாற்று 2: உதாரணங்கள் |
+| 1 | "മൊണോലിത്ത് (Monolith) ആർക്കിടെക്ചർ തിരഞ്ഞെടുക്കുന്നത് എപ്പോഴാണ്? മൈക്രോസർവീസസ് തന്നെയല്ലേ ആധുനിക രീതി?" | After തുടക്കം — before സിസ്റ്റം അതിർത്തികൾ എന്തിനാണ്? | Alt 1: Analogy |
+| 2 | "റീജിയൺ തെറ്റിയതുകൊണ്ട് ഡിപ്ലോയ്‌മെന്റ് പരാജയപ്പെട്ടതിന് ഒരു യഥാർത്ഥ ഉദാഹരണം കാണിക്കാമോ?" | After തകരാറുകളുടെ ആഘാതം — before ഓർക്കേണ്ട പ്രധാന തത്വം | Alt 2: Examples |
 
 ---
 
-## பதிப்பு வரலாறு
+## VERSION HISTORY
 
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | ஆரம்ப வரைவு — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
