@@ -150,18 +150,19 @@ COMMON_CUES = [
 ]
 
 for cue_slug, cue_label, cue_text in COMMON_CUES:
-    for lang in ["en", "ta", "hi"]:
+    for lang in ["en", "ta", "hi", "kn", "ml"]:
         fn = f"common-{lang}-{cue_slug}.mp3"
         fldr = f"audio/common/{lang}"
         sub_fldr = fldr.replace("audio/", "", 1)
+        source_p = f"03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/{lang.upper()}/Academy-Tutor-Script-COMMON-Cues-and-Closings-{lang}-v1.0.md"
         all_entries.append({
             "program": "Common Reusable Assets",
             "lesson_id": "COMMON",
             "language": lang,
             "segment_slug": cue_slug,
             "slot_label": cue_label,
-            "source_file": "quintuple_academy_tts_batch/manifests/common-reusable-assets-manifest.json",
-            "heading_to_copy": f"Slug: {cue_slug} ({cue_text[:40]}...)",
+            "source_file": source_p,
+            "heading_to_copy": f"### {cue_label}",
             "target_filename": fn,
             "subfolder_under_root": f"{sub_fldr}/",
             "mac_full_path": f"/Users/ag/AG Folder/Quintuple/quintuple_academy_tts/{sub_fldr}/{fn}",

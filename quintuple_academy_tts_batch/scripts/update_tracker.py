@@ -152,13 +152,22 @@ def main():
         "Common — Common"
     ]
     prog_stats = {
-        k: {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "hi_done": 0, "hi_tot": 0}
+        k: {
+            "total": 0, "done": 0,
+            "en_done": 0, "en_tot": 0,
+            "ta_done": 0, "ta_tot": 0,
+            "hi_done": 0, "hi_tot": 0,
+            "kn_done": 0, "kn_tot": 0,
+            "ml_done": 0, "ml_tot": 0
+        }
         for k in prog_order
     }
     lang_stats = {
         "en": {"done": 0, "total": 0},
         "ta": {"done": 0, "total": 0},
-        "hi": {"done": 0, "total": 0}
+        "hi": {"done": 0, "total": 0},
+        "kn": {"done": 0, "total": 0},
+        "ml": {"done": 0, "total": 0}
     }
 
     rows = []
@@ -175,13 +184,25 @@ def main():
 
         p_key = f"{prog} — {unit}"
         if p_key not in prog_stats:
-            prog_stats[p_key] = {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "hi_done": 0, "hi_tot": 0}
+            prog_stats[p_key] = {
+                "total": 0, "done": 0,
+                "en_done": 0, "en_tot": 0,
+                "ta_done": 0, "ta_tot": 0,
+                "hi_done": 0, "hi_tot": 0,
+                "kn_done": 0, "kn_tot": 0,
+                "ml_done": 0, "ml_tot": 0
+            }
 
         prog_stats[p_key]["total"] += 1
+        if lang not in lang_stats:
+            lang_stats[lang] = {"done": 0, "total": 0}
         lang_stats[lang]["total"] += 1
+
         if lang == "en": prog_stats[p_key]["en_tot"] += 1
         elif lang == "ta": prog_stats[p_key]["ta_tot"] += 1
         elif lang == "hi": prog_stats[p_key]["hi_tot"] += 1
+        elif lang == "kn": prog_stats[p_key]["kn_tot"] += 1
+        elif lang == "ml": prog_stats[p_key]["ml_tot"] += 1
 
         cand1 = os.path.join(root_dir, subfolder)
         cand2 = os.path.join(root_dir, rel_folder)
@@ -216,6 +237,8 @@ def main():
                         if lang == "en": prog_stats[p_key]["en_done"] += 1
                         elif lang == "ta": prog_stats[p_key]["ta_done"] += 1
                         elif lang == "hi": prog_stats[p_key]["hi_done"] += 1
+                        elif lang == "kn": prog_stats[p_key]["kn_done"] += 1
+                        elif lang == "ml": prog_stats[p_key]["ml_done"] += 1
                     except OSError:
                         completed_str = "⏳ PENDING"
                         mismatch_str = f"⚠️ Near-match: `{found_name}` (Rename failed)"
@@ -233,6 +256,8 @@ def main():
                 if lang == "en": prog_stats[p_key]["en_done"] += 1
                 elif lang == "ta": prog_stats[p_key]["ta_done"] += 1
                 elif lang == "hi": prog_stats[p_key]["hi_done"] += 1
+                elif lang == "kn": prog_stats[p_key]["kn_done"] += 1
+                elif lang == "ml": prog_stats[p_key]["ml_done"] += 1
         else:
             completed_str = "⏳ NO"
             mismatch_str = "No"
@@ -275,8 +300,8 @@ def main():
 
     # Language Velocity
     md.append("### Language Velocity\n")
-    for l_code, l_label in [("en", "English"), ("ta", "Tamil"), ("hi", "Hindi")]:
-        st = lang_stats[l_code]
+    for l_code, l_label in [("en", "English"), ("ta", "Tamil"), ("hi", "Hindi"), ("kn", "Kannada"), ("ml", "Malayalam")]:
+        st = lang_stats.get(l_code, {"done": 0, "total": 0})
         lpct = (st["done"] / st["total"] * 100.0) if st["total"] else 0.0
         bar = make_progress_bar(lpct, 22)
         md.append(f"- **{l_label} (`{l_code}`):** `{bar}` — **{st['done']} / {st['total']} completed** ({st['total'] - st['done']} pending)")
@@ -284,8 +309,8 @@ def main():
 
     # Program Summary Table
     md.append("### Program & Strand Progress Summary\n")
-    md.append("| Program & Strand | Total Assets | Completed (EN) | Completed (TA) | Completed (HI) | Total Done | Progress | Status |")
-    md.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
+    md.append("| Program & Strand | Total Assets | EN | TA | HI | KN | ML | Total Done | Progress | Status |")
+    md.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
 
     display_labels = {
         "AI Governance — Tier 1": "AI Governance — Tier 1 (Lessons 1–10)",
@@ -299,7 +324,7 @@ def main():
     }
 
     for p_key in prog_order:
-        st = prog_stats.get(p_key, {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "hi_done": 0, "hi_tot": 0})
+        st = prog_stats.get(p_key, {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "hi_done": 0, "hi_tot": 0, "kn_done": 0, "kn_tot": 0, "ml_done": 0, "ml_tot": 0})
         pct = (st["done"] / st["total"] * 100.0) if st["total"] else 0.0
         label = display_labels.get(p_key, p_key)
         if pct == 100.0:
@@ -308,9 +333,9 @@ def main():
             status_badge = "🟡 In Progress"
         else:
             status_badge = "⚪ Pending"
-        md.append(f"| **{label}** | {st['total']} | {st['en_done']}/{st['en_tot']} | {st['ta_done']}/{st['ta_tot']} | {st['hi_done']}/{st['hi_tot']} | {st['done']}/{st['total']} | **{pct:.1f}%** | {status_badge} |")
+        md.append(f"| **{label}** | {st['total']} | {st['en_done']}/{st['en_tot']} | {st['ta_done']}/{st['ta_tot']} | {st['hi_done']}/{st['hi_tot']} | {st['kn_done']}/{st['kn_tot']} | {st['ml_done']}/{st['ml_tot']} | {st['done']}/{st['total']} | **{pct:.1f}%** | {status_badge} |")
 
-    md.append(f"| **TOTAL CURRICULUM** | **{total_files}** | **{lang_stats['en']['done']}/{lang_stats['en']['total']}** | **{lang_stats['ta']['done']}/{lang_stats['ta']['total']}** | **{lang_stats['hi']['done']}/{lang_stats['hi']['total']}** | **{completed_count}/{total_files}** | **{overall_pct:.1f}%** | 🚀 Active Production |\n")
+    md.append(f"| **TOTAL CURRICULUM** | **{total_files}** | **{lang_stats['en']['done']}/{lang_stats['en']['total']}** | **{lang_stats['ta']['done']}/{lang_stats['ta']['total']}** | **{lang_stats['hi']['done']}/{lang_stats['hi']['total']}** | **{lang_stats['kn']['done']}/{lang_stats['kn']['total']}** | **{lang_stats['ml']['done']}/{lang_stats['ml']['total']}** | **{completed_count}/{total_files}** | **{overall_pct:.1f}%** | 🚀 Active Production |\n")
 
     md.append("---\n")
 
