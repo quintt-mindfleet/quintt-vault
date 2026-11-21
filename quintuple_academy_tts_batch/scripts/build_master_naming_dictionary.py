@@ -150,7 +150,7 @@ COMMON_CUES = [
 ]
 
 for cue_slug, cue_label, cue_text in COMMON_CUES:
-    for lang in ["en", "ta", "hi", "kn", "ml"]:
+    for lang in ["en", "ta", "hi", "kn", "ml", "te"]:
         fn = f"common-{lang}-{cue_slug}.mp3"
         fldr = f"audio/common/{lang}"
         sub_fldr = fldr.replace("audio/", "", 1)
