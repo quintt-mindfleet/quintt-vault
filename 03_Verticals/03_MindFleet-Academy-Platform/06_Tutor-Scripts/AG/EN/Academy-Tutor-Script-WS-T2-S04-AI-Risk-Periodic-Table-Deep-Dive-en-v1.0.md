@@ -5,15 +5,18 @@ tier: 2
 sequence: 4
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 4)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — WS-T2-S04: AI Risk Periodic Table — Deep Dive
+
+# Tutor Script — WS-T2-S04: A I Risk Periodic Table — Deep Dive
 
 > **What this script does:** Voice tutor teaching Tier 2 Session 4 — the complete 40-risk matrix with all eight categories and five severity levels, with enterprise-grade case studies and deep granularity.
 >
@@ -25,11 +28,11 @@ created: 2026-11-08
 
 ### Opening — The Complete Risk Matrix
 
-You've encountered the AI Risk Periodic Table in Tier 1. Now you go deeper. This session completes the full 40-risk matrix — every risk category, every severity level, with enterprise-grade case studies and analysis. The goal isn't just to understand the Periodic Table — it's to become operational with it. The Tier 2 graduate should be able to look at an AI deployment and identify which risks are present, what severity they represent, and which governance mechanisms address them.
+You've encountered the A I Risk Periodic Table in Tier 1. Now you go deeper. This session completes the full 40-risk matrix — every risk category, every severity level, with enterprise-grade case studies and analysis. The goal isn't just to understand the Periodic Table — it's to become operational with it. The Tier 2 graduate should be able to look at an A I deployment and identify which risks are present, what severity they represent, and which governance mechanisms address them.
 
 ### The 40-Risk Matrix
 
-The Periodic Table maps AI risks across two dimensions — eight categories (the "groups") and five severity levels (S1-Minor through S5-Critical). That's forty cells, each containing specific named risks.
+The Periodic Table maps A I risks across two dimensions — eight categories (the "groups") and five severity levels (S1-Minor through S5-Critical). That's forty cells, each containing specific named risks.
 
 **The Eight Categories:**
 
@@ -54,23 +57,23 @@ The Periodic Table maps AI risks across two dimensions — eight categories (the
 
 ### Governance & Compliance Risks
 
-G-1: Biased AI Adjudication Without Human Oversight (S4-High) — AI makes employment, credit, or legal decisions without meaningful human review, producing discriminatory outcomes that the organisation cannot detect or contest.
+G-1: Biased A I Adjudication Without Human Oversight (S4-High) — A I makes employment, credit, or legal decisions without meaningful human review, producing discriminatory outcomes that the organisation cannot detect or contest.
 
 G-2: Cross-Tenant Data Leakage (S5-Critical) — Multi-tenant system allows data from tenant A to be visible to tenant B through shared training data, memory contamination, or conversational bleed-through.
 
-G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable AI regulations without the organisation detecting the violation.
+G-3: Regulatory Non-Compliance (S4-High) — Deployment violates applicable A I regulations without the organisation detecting the violation.
 
 G-4: Audit Trail Destruction (S5-Critical) — System's audit records are destroyed, manipulated, or never created, destroying accountability.
 
-G-5: Unauthorised Access (S4-High) — Non-authorised personnel or systems access AI models, data, or outputs.
+G-5: Unauthorised Access (S4-High) — Non-authorised personnel or systems access A I models, data, or outputs.
 
-G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party AI components with undetected governance failures.
+G-6: Vendor Supply Chain Risk (S3-Moderate) — Third-party A I components with undetected governance failures.
 
-G-7: Accountability Gap (S4-High) — No clear accountability assignment for AI failures.
+G-7: Accountability Gap (S4-High) — No clear accountability assignment for A I failures.
 
 ### Model & Data Risks
 
-M-1: Model Identity Collapse (S4-High) — AI deployed across multiple contexts loses distinct identity, producing context-bleed and hallucinations rooted in misapplied training.
+M-1: Model Identity Collapse (S4-High) — A I deployed across multiple contexts loses distinct identity, producing context-bleed and hallucinations rooted in misapplied training.
 
 M-2: Training Data Poisoning (S4-High) — Adversarial contamination of training data with misleading or harmful content.
 
@@ -92,7 +95,7 @@ O-2: Latency Amplification (S3-Moderate) — Response time exceeds operational t
 
 O-3: Cost Cascade (S3-Moderate) — Uncontrolled cost escalation through autonomous resource consumption.
 
-O-4: Infrastructure Dependency (S3-Moderate) — Failure in underlying infrastructure (cloud, network, power) cascades to AI system.
+O-4: Infrastructure Dependency (S3-Moderate) — Failure in underlying infrastructure (cloud, network, power) cascades to A I system.
 
 O-5: Resource Exhaustion (S4-High) — System exhausts compute, memory, or storage resources.
 
@@ -100,21 +103,21 @@ O-6: Version Confusion (S3-Moderate) — Unintended model version deployed in pr
 
 ### Human & Workforce Risks
 
-H-1: Workforce Diminished Skills (S3-Moderate) — AI dependency causes skill atrophy among human workers.
+H-1: Workforce Diminished Skills (S3-Moderate) — A I dependency causes skill atrophy among human workers.
 
-H-2: Over-Reliance on AI (S3-Moderate) — Human workers defer to AI outputs without adequate critical evaluation.
+H-2: Over-Reliance on A I (S3-Moderate) — Human workers defer to A I outputs without adequate critical evaluation.
 
 H-3: Human Oversight Ineffectiveness (S4-High) — Human oversight exists but is procedurally ineffective — rubber-stamping without genuine review.
 
-H-4: Autonomy Displacement (S3-Moderate) — Workers displaced by AI automation without transition pathways.
+H-4: Autonomy Displacement (S3-Moderate) — Workers displaced by A I automation without transition pathways.
 
 ### Societal & Environmental Risks
 
-S-1: Community Harm (S3-Moderate) — AI deployment negatively impacts community welfare.
+S-1: Community Harm (S3-Moderate) — A I deployment negatively impacts community welfare.
 
-S-2: Labour Market Disruption (S3-Moderate) — AI deployment contributes to workforce displacement at scale.
+S-2: Labour Market Disruption (S3-Moderate) — A I deployment contributes to workforce displacement at scale.
 
-S-3: Environmental Impact (S2-Low) — AI infrastructure energy consumption and e-waste.
+S-3: Environmental Impact (S2-Low) — A I infrastructure energy consumption and e-waste.
 
 ### Interaction & Control Risks
 
@@ -140,11 +143,11 @@ T2-4: Protocol Version Mismatch (S3-Moderate) — Different agents running diffe
 
 ### Education & Platform Risks
 
-E-1: Curriculum Fabrication (S4-High) — Tutor AI fabricates answers outside certified curriculum.
+E-1: Curriculum Fabrication (S4-High) — Tutor A I fabricates answers outside certified curriculum.
 
 E-2: Cross-Tenant Academy Data Leakage (S5-Critical) — Student data from one tenant visible to another.
 
-E-3: Assessment Integrity Failure (S4-High) — AI tutor provides unfair advantage to some students.
+E-3: Assessment Integrity Failure (S4-High) — A I tutor provides unfair advantage to some students.
 
 E-4: Capstone Artefact Tampering (S3-Moderate) — Student capstone artefacts manipulated without audit trail.
 
@@ -163,11 +166,11 @@ The Periodic Table is a matrix, not a list. Reading across a row shows all risks
 
 ### Case Study — Financial Crisis Risk Priority Battle
 
-A ₹480 crore NBFC deployed an AI credit scoring system. Three risk categories collided simultaneously, forcing a priority decision under pressure:
+A 480 crore rupees NBFC deployed an A I credit scoring system. Three risk categories collided simultaneously, forcing a priority decision under pressure:
 
 - G-1 (Biased Adjudication, S4): Model's credit decisions showed demographic skew requiring immediate review.
 - M-2 (Training Data Poisoning, S4): Discovered that a third-party data vendor had provided contaminated training data.
-- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed that loan officers were rubber-stamping AI recommendations without genuine review.
+- H-3 (Human Oversight Ineffectiveness, S4): Internal audit revealed that loan officers were rubber-stamping A I recommendations without genuine review.
 
 All three are S4-High. All three require urgent action. Which one gets prioritised?
 
@@ -181,7 +184,7 @@ The lesson: S4 risks compete for attention. The Governance Cycle Stage 2 (Approv
 
 ### Risk Classification Dependencies
 
-A specific AI deployment's risk classification is not universal — it depends on three factors:
+A specific A I deployment's risk classification is not universal — it depends on three factors:
 
 1. **Regime Alignment** — Does the deployment's regulatory regime support this risk level? Different jurisdictions treat the same risk differently.
 2. **Technology Alignment** — Does the available technology support the required risk classification? Some risks cannot be classified as "low" with current technology.
@@ -198,15 +201,15 @@ The Periodic Table feeds directly into the Governance Cycle at Stage 1 (Draft). 
 
 This is the operational link between Session 2 (Governance Cycle) and Session 4 (Periodic Table Deep Dive). The Periodic Table isn't an academic exercise — it's the risk vocabulary that every Draft must speak.
 
-### Capstone Contribution — V1 AI Risk Register Initial Draft
+### Capstone Contribution — V1 A I Risk Register Initial Draft
 
-This session contributes to your V1 AI Risk Register initial draft capstone artefact. The V1 artefact requires your initial AI Risk Register — forty risks classified by category, severity, and likelihood for your chosen deployment context.
+This session contributes to your V1 A I Risk Register initial draft capstone artefact. The V1 artefact requires your initial A I Risk Register — forty risks classified by category, severity, and likelihood for your chosen deployment context.
 
-Today's Hour 3 work: build your V1 AI Risk Register initial draft. Start with the complete 40-risk matrix. For each risk, classify severity and likelihood for your deployment context. Then identify the three highest-priority risks that require immediate governance attention.
+Today's Hour 3 work: build your V1 A I Risk Register initial draft. Start with the complete 40-risk matrix. For each risk, classify severity and likelihood for your deployment context. Then identify the three highest-priority risks that require immediate governance attention.
 
 ### Closing — What to Think About Before Session 5
 
-Session 5 teaches the OWASP Top 10 for LLM Applications — the vulnerability framework that complements the Periodic Table's risk classification.
+Session 5 teaches the O W A S P Top 10 for L L M Applications — the vulnerability framework that complements the Periodic Table's risk classification.
 
 Three questions for your comprehension:
 
@@ -262,7 +265,7 @@ The discipline: when you're classifying a risk, ask yourself — "if this happen
 > **Purpose:** Concrete deployment-specific risk identification walkthrough.
 > **Duration:** ~2 min
 
-Let's walk through a specific deployment. A healthcare provider deploys an AI system for patient triage — routing patients to appropriate care levels based on symptoms.
+Let's walk through a specific deployment. A healthcare provider deploys an A I system for patient triage — routing patients to appropriate care levels based on symptoms.
 
 **Step 1 — Identify the categories present.** This deployment touches:
 - Governance & Compliance (patient data regulation)

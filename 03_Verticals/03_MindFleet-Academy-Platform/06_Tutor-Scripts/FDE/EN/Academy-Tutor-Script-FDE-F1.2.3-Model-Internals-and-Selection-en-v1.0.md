@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 6
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 2, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.3_Model-Internals-and-Selection.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F1.2.3: Model Internals and Selection
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F1.2.3: Model Internals and Selection
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### Opening — The Model Is a Component, Not the Product
 
-There's a conversation that recurs in every AI product team, and it's almost always the wrong conversation:
+There's a conversation that recurs in every A I product team, and it's almost always the wrong conversation:
 
 > "Which model should we use?"
 
@@ -47,7 +50,7 @@ Let me answer the question properly. "Which model?" is actually five questions:
 
 **2. What does the task cost to get wrong?** A mis-labelled support ticket and a mis-stated compliance obligation are not the same error. If a wrong answer in your system costs a regulatory fine, you need a more expensive model than if a wrong answer just means a customer gets a slightly confused email.
 
-**3. What latency does the user tolerate?** Streaming to a human reading a paragraph is different from a synchronous call inside an API that another system waits on. Time to first token dominates perceived speed for streaming. Total completion time dominates for synchronous callers.
+**3. What latency does the user tolerate?** Streaming to a human reading a paragraph is different from a synchronous call inside an A P I that another system waits on. Time to first token dominates perceived speed for streaming. Total completion time dominates for synchronous callers.
 
 **4. What is a turn worth?** A tutor turn priced at ₹3 has a different ceiling than an internal batch job. Price per million tokens is the vendor's unit. Your unit is cost per completed turn — which includes prompt tokens, output tokens, retries, and the share of failed turns you paid for and threw away.
 
@@ -61,7 +64,7 @@ What actually differs, and what you must measure yourself:
 
 **Task accuracy.** Two models can be within a point of each other on a benchmark and differ by 30 percentage points on your extraction task, because your task has a specific structure — long documents, domain vocabulary, a fixed output schema. Score on your own 20-50 item evaluation set, with answers you know are correct.
 
-**Output validity.** A model that reliably returns valid JSON saves you an entire repair layer. A model that occasionally wraps JSON in prose forces you to build one — and that repair layer is now a component you must test and maintain. Count invalid outputs as incorrect, not as a near miss.
+**Output validity.** A model that reliably returns valid J SON saves you an entire repair layer. A model that occasionally wraps J SON in prose forces you to build one — and that repair layer is now a component you must test and maintain. Count invalid outputs as incorrect, not as a near miss.
 
 **Latency.** Measure your own p50 and p95 end-to-end, on your actual payload sizes. Not vendor claims.
 
@@ -90,9 +93,8 @@ The catch: the router is itself a model call and can be wrong. A cheap classifie
 
 This is the design decision that separates a changeable system from a locked one.
 
-```text
-application  →  gateway (routing table)  →  provider A / provider B / self-hosted
-```
+> *(Audio walkthrough)*: In gateway routing: the application request hits the gateway, which routes dynamically to provider A, provider B, or a self-hosted model based on routing table policies.
+
 
 If routing lives in application code, a tier adjustment is a code change, a review, a test cycle, and a deploy. If routing lives in the gateway's configuration, it's a configuration change with an audit trail.
 
@@ -148,7 +150,7 @@ Three questions:
 2. What's the difference between cost per turn and cost per successful turn? Why does the second matter more?
 3. What's the swap gate? Why must it test the candidate on the same set as the incumbent?
 
-Before Strand F2 — Applied AI and Agentic Systems — think about this: Strand F1 gave you the engineering foundations. You can validate at the boundary, keep promises under load, and document a model decision. But now the question stops being "is the service correct" and becomes "was the task even specified well enough to be correct about." Strand F2 is about specifying the task, building AI systems that work, and evaluating whether they actually work.
+Before Strand F2 — Applied A I and Agentic Systems — think about this: Strand F1 gave you the engineering foundations. You can validate at the boundary, keep promises under load, and document a model decision. But now the question stops being "is the service correct" and becomes "was the task even specified well enough to be correct about." Strand F2 is about specifying the task, building A I systems that work, and evaluating whether they actually work.
 
 **End of Strand F1.** You have built a validated boundary, a service that keeps its promise under load, and a documented model decision with a gate on changing it.
 
@@ -160,7 +162,7 @@ Before Strand F2 — Applied AI and Agentic Systems — think about this: Strand
 > **Purpose:** Explain the five axes of model selection using a car-buying analogy.
 > **Duration:** ~2 min
 
-Think of picking an AI model like buying a vehicle for a specific job.
+Think of picking an A I model like buying a vehicle for a specific job.
 
 "Which vehicle should I buy?" sounds like one question. It's actually five:
 
@@ -168,7 +170,7 @@ Think of picking an AI model like buying a vehicle for a specific job.
 
 **2. What does it cost to get wrong?** If you're driving a school bus and you get it wrong, children are injured. If you're driving a go-kart on a private track and you get it wrong, you bruise your pride. The cost of error determines how much you should spend on safety features — on model quality.
 
-**3. What does the user tolerate?** A delivery van can take ten minutes to reach its destination. A Formula 1 car must respond in seconds. If your user is waiting for a streaming response, time to first token matters. If your user is an API caller, total completion time matters. Latency tolerance is a user-experience constraint, not a technical preference.
+**3. What does the user tolerate?** A delivery van can take ten minutes to reach its destination. A Formula 1 car must respond in seconds. If your user is waiting for a streaming response, time to first token matters. If your user is an A P I caller, total completion time matters. Latency tolerance is a user-experience constraint, not a technical preference.
 
 **4. What is each trip worth?** A taxi charges per kilometre. But what matters is cost per successful trip — including the trips that went to the wrong address and the fuel wasted getting there. A cheap car that breaks down often is more expensive per successful trip than a pricier car that doesn't. Cost per successful turn, not price per token.
 

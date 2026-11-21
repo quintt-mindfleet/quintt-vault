@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 6, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.3_Identity-and-Authorization.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.1.3: Identity and Authorization
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 6, Lesson 3 — Identity and Authorization. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.1.3: Identity and Authorization
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 6, Lesson 3 — Identity and Authorization. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -28,17 +31,8 @@ created: 2026-10-29
 
 An endpoint for fetching an invoice does this:
 
-```python
-def get_invoice(request):
-    user = authenticate(request)          # who is this?
-    if not user: raise Unauthorized
+> *(Audio walkthrough)*: In multi-tenant security: tenant ID is never trusted from client request bodies; it is extracted from validated authentication tokens and bound into database queries.
 
-    invoice = db.query(f"SELECT * FROM invoices WHERE id = {request.id}")
-    if invoice.tenant_id != user.tenant_id:
-        raise Forbidden
-
-    return invoice
-```
 
 This is the most common shape of authorization code in the world, and it is written by competent people. It also contains four distinct defects, none of which looks like a bug in review.
 
@@ -108,25 +102,20 @@ In a single-tenant system, an authorization bug exposes one customer's data to t
 
 The common design passes `tenant_id` in the payload or the query string, and trusts the client to be truthful about it:
 
-```python
-# Fragile: the client asserts its own tenancy
-tenant = request.json["tenant_id"]
-```
+> *(Audio walkthrough)*: In an insecure pattern: trusting client-supplied tenant identifiers allows malicious actors to forge tenancy; tenant context must always be derived from cryptographically verified tokens.
+
 
 That is a client-controlled authorization boundary, which is another way of saying there is no boundary. The correct shape establishes the tenant from the verified token, on the server, and never from anything the client can set:
 
-```text
-request → verify token → resolve tenant from token → bind tenant context → query
-```
+> *(Audio walkthrough)*: In the secure pipeline: incoming requests first verify the token, resolve the tenant identity from claims, and bind the tenant filter directly to all database operations.
+
 
 The platform's version of this rule is blunt and worth memorising: **tenant assignment is server-side, and client-supplied tenant identifiers are ignored.** Ignored, not validated — because validating a client's claim about its own tenancy still leaves the claim as the input.
 
 Row-level security attaches the tenancy predicate to the table rather than to the query:
 
-```sql
-CREATE POLICY tenant_isolation ON invoices
-  USING (tenant_id = current_setting('app.tenant_id')::uuid);
-```
+> *(Audio walkthrough)*: With database-level row-level security: a tenant isolation policy guarantees that queries can only ever access rows belonging to the authenticated tenant.
+
 
 Every query against `invoices` — from the application, a report, an ad-hoc script sharing the connection role — is filtered by the database. There is no code path to forget, because there is no path that bypasses the engine.
 

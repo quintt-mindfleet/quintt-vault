@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 4
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.1_Boundaries-and-Deployment-Shape.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.2.1: Boundaries and Deployment Shape
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 7, Lesson 1 — Boundaries and Deployment Shape. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.2.1: Boundaries and Deployment Shape
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 7, Lesson 1 — Boundaries and Deployment Shape. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### Opening — One Box Labelled Cloud
 
-A solutions architect presents a design to an enterprise customer. It is clean: an API, a model gateway, a vector store, a database, an object store. Arrows between them, all horizontal, all symmetric. The customer's security lead looks at it for a while and asks one question.
+A solutions architect presents a design to an enterprise customer. It is clean: an A P I, a model gateway, a vector store, a database, an object store. Arrows between them, all horizontal, all symmetric. The customer's security lead looks at it for a while and asks one question.
 
 *Which region is the vector store in?*
 
@@ -96,7 +99,7 @@ Two consequences follow, and they are both engineering practices. Region is a re
 
 ### The Gateway Pattern and Statelessness
 
-Most AI systems route model calls through a single outbound gateway rather than calling providers from application code. This centralises egress — every model call passes one point, so cost, latency and volume are measurable. It makes the provider swappable — the application names a capability; the gateway resolves it to a provider and a region. It makes residency enforceable — the gateway is where a provider's region is decided, and therefore where the obligation is either met or broken. And it shares failure — one gateway is one blast radius; its outage is every feature's outage.
+Most A I systems route model calls through a single outbound gateway rather than calling providers from application code. This centralises egress — every model call passes one point, so cost, latency and volume are measurable. It makes the provider swappable — the application names a capability; the gateway resolves it to a provider and a region. It makes residency enforceable — the gateway is where a provider's region is decided, and therefore where the obligation is either met or broken. And it shares failure — one gateway is one blast radius; its outage is every feature's outage.
 
 That last row is the honest cost. A centralised gateway is a single point of compliance and a single point of failure, and those are the same design decision seen from two sides. The gateway needs its own degradation plan — a fallback provider, a circuit breaker, a stated behaviour when no provider is reachable — because its unavailability is not a partial degradation, it is a total one for anything model-dependent.
 
@@ -170,7 +173,7 @@ Here are three examples of region decisions going wrong, and what each teaches.
 
 **Example 1: The handbook that left the country.** A mining company built an internal assistant over its safety handbook. The diagram had a vector store, but no region was stated. The vector store was hosted in a region outside India. The embedding store held chunked text of the company's internal handbook, and the company's counsel had ruled that handbook content may not be processed outside India. The design was rejected in procurement — not because any component was wrong, but because a single unstated field carried the decision the customer cared about most. The fix was not a rewrite; it was to state the region of every data-holding component on the diagram, so the reviewer could tell whether it was lawful. The lesson: a deployment diagram is a statement about jurisdiction, and an unstated region is an unanswered legal question.
 
-**Example 2: The backup that crossed the border.** A payment reconciliation service was configured to replicate its database across two regions for resilience. When the primary region failed, the standby promoted — and the standby was in a region outside India. The service recovered in four hours, and then compliance discovered that payment system data had been stored and processed outside India, in breach of the RBI directive requiring payment system data to be stored only in India. Multi-region replication for India-only data was a compliance incident with an uptime justification attached. The fix was a standby inside the same jurisdiction, accepting a longer recovery time. The lesson: when resilience and residency conflict, residency wins, and the resilience answer must stay inside the jurisdiction.
+**Example 2: The backup that crossed the border.** A payment reconciliation service was configured to replicate its database across two regions for resilience. When the primary region failed, the standby promoted — and the standby was in a region outside India. The service recovered in four hours, and then compliance discovered that payment system data had been stored and processed outside India, in breach of the R B I directive requiring payment system data to be stored only in India. Multi-region replication for India-only data was a compliance incident with an uptime justification attached. The fix was a standby inside the same jurisdiction, accepting a longer recovery time. The lesson: when resilience and residency conflict, residency wins, and the resilience answer must stay inside the jurisdiction.
 
 **Example 3: The config that was not a check.** A fintech company's model gateway was configured to route calls to a provider in an approved region. The region was a value in a config file, editable by anyone with deploy rights. A developer, debugging latency, changed the region to one with faster inference — a region outside the approved set. No test failed, no reviewer noticed, and personal data began flowing to a restricted destination. The breach was discovered weeks later by an audit. The fix was not a policy statement about "please be careful with regions." It was a check in CI: assert the declared region against a per-data-class allowlist, and fail the build on a mismatch. The lesson: a residency requirement that lives only in a design document is a requirement that a one-line config change can violate.
 

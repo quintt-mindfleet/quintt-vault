@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 8
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 5, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.3.2: Tools, Loops and Control
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 5, Lesson 2 — Tools, Loops and Control. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.3.2: Tools, Loops and Control
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 5, Lesson 2 — Tools, Loops and Control. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -43,15 +46,8 @@ Everything up to now in Strand F2 produced text, and text can be checked, blocke
 
 A tool definition is not documentation for the model. It is a capability grant, expressed in a schema. What you describe, the system can do; what you omit, it cannot.
 
-```python
-@tool
-def lookup_customer(customer_id: str) -> Customer:
-    """Read-only. Returns the customer record."""
+> *(Audio walkthrough)*: With the tool decorator: the Python function is registered with typed parameters and a clean docstring so the model knows when and how to call it.
 
-@tool
-def issue_refund(order_id: str, amount_minor: int, idempotency_key: str) -> Refund:
-    """Irreversible. Issues a refund; requires an idempotency key."""
-```
 
 Three properties distinguish those two tools, and they need to be visible in the schema rather than buried in prose:
 

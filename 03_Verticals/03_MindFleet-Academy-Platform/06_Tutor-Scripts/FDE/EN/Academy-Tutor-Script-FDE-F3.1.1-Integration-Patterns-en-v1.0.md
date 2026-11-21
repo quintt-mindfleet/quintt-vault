@@ -6,17 +6,20 @@ strand_title: "Enterprise Integration and Architecture"
 sequence: 1
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 6, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.1_Integration-Patterns.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F3.1.1: Integration Patterns
 
-> **What this script does:** Voice tutor teaching FDE Strand F3, Unit 6, Lesson 1 — Integration Patterns. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F3.1.1: Integration Patterns
+
+> **What this script does:** Voice tutor teaching F D E Strand F3, Unit 6, Lesson 1 — Integration Patterns. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,17 +29,16 @@ created: 2026-10-29
 
 ### Opening — The Integration That Could Not Leave the Country
 
-Imagine an engineering team builds a useful thing. Their product reads a customer's order records from an Indian retail ERP, enriches them with a hosted analytics service, and returns a summary. The architecture is a diagram anyone would approve:
+Imagine an engineering team builds a useful thing. Their product reads a customer's order records from an Indian retail E R P, enriches them with a hosted analytics service, and returns a summary. The architecture is a diagram anyone would approve:
 
-```text
-Indian ERP ──→ integration service ──→ hosted analytics API ──→ summary
-```
+> *(Audio walkthrough)*: In the data pipeline: on-premise E R P data flows through the integration service and reaches the hosted analytics A P I securely.
+
 
 It works. It is well tested. Then procurement sends it back, and the reason is a single sentence: *"Which country is the analytics service in, and what payment data does it see?"*
 
 The team's first answer is that the analytics service only receives order data — amounts, SKUs, timestamps — not card numbers or bank details. They expect that to close the question. It does not, for two reasons they had not encountered.
 
-First, the classification is not theirs to make. India's RBI directive on storage of payment system data requires payment system data to be stored only in India. Whether a derived summary or an aggregated total counts as "payment system data" is a question about the regulatory definition, not about the engineer's intuition — and an architecture that cannot answer it must be redesigned so the answer is unnecessary.
+First, the classification is not theirs to make. India's R B I directive on storage of payment system data requires payment system data to be stored only in India. Whether a derived summary or an aggregated total counts as "payment system data" is a question about the regulatory definition, not about the engineer's intuition — and an architecture that cannot answer it must be redesigned so the answer is unnecessary.
 
 Second, the data is not simply "the customer's." Under India's Digital Personal Data Protection Act, personal data moves on a lawful basis, and cross-border transfer is permitted except to countries the Central Government has notified as restricted. That is a negative list — operationally simpler than an adequacy regime, and requiring ongoing monitoring, because the list can change after your architecture is fixed.
 
@@ -64,9 +66,8 @@ The fourth is the one that generates the incidents, and it is almost never writt
 
 ### Synchronous Request-Response: the Default, and Its Honest Limits
 
-```text
-client ──request──→ service ──response──→ client
-```
+> *(Audio walkthrough)*: In a synchronous pattern: the client sends a request and waits directly for the service response; if the downstream service stalls, the caller blocks.
+
 
 Synchronous request-response is the default, and it is right when the caller genuinely cannot proceed without the answer. But its costs are stated plainly, not hidden:
 
@@ -79,9 +80,8 @@ When it is right: the caller genuinely cannot proceed. That is less often than t
 
 ### Asynchronous Messaging: Decoupling the Three Things Sync Couples
 
-```text
-producer ──→ [queue/topic] ──→ consumer
-```
+> *(Audio walkthrough)*: In an asynchronous queue pattern: the producer pushes messages to a broker, and consumers process at their own pace, fully decoupling the systems.
+
 
 Asynchrony decouples time — the producer does not wait — availability — the consumer may be down when the message is sent — and identity — the producer need not know who consumes. The costs are equally specific, and they are the ones teams underestimate:
 
@@ -125,7 +125,7 @@ That last point is the bridge to everything Indian-specific in this chapter.
 
 ### The Indian Integration Surface
 
-India's enterprise integration landscape has properties that are unusual internationally, and they are not trivia — they change which pattern is correct. Five surfaces matter for an FDE.
+India's enterprise integration landscape has properties that are unusual internationally, and they are not trivia — they change which pattern is correct. Five surfaces matter for an F D E.
 
 **GSTN — compliance as an integration.** The Goods and Services Tax Network is where tax filing happens, and for most Indian businesses it is the integration that cannot fail. An invoice that is not reported is a compliance event, not a data-quality event. Pattern consequences: batch and scheduled rather than interactive; reconciliation between internal records and portal state as a first-class concern; failure handling that escalates to a human because a missed filing has a statutory consequence. The integration's availability requirement is derived from a deadline, not from a user's patience.
 
@@ -145,13 +145,13 @@ India's integration constraints come from three layers with three different lega
 
 | Layer | Instrument | Legal character | Architectural consequence |
 |---|---|---|---|
-| Statute | DPDPA §16 | Binding law | Routing and configuration for transfers; a negative list |
-| Sector regulator | RBI payment data directive + Master Direction | Binding on regulated entities | India-only storage; classification at the boundary; outsourcing governance |
+| Statute | D P D P Act §16 | Binding law | Routing and configuration for transfers; a negative list |
+| Sector regulator | R B I payment data directive + Master Direction | Binding on regulated entities | India-only storage; classification at the boundary; outsourcing governance |
 | Executive scheme | IndiaAI Mission | **Not binding** | Build-versus-buy economics; nothing to comply with |
 
-The DPDPA takes a negative-list approach: personal data may be transferred outside India except to countries the Central Government has notified as restricted. That is a routing property, not a storage prohibition — transfer destinations are configuration, not hardcoded endpoints, and the list is monitored because it can change after your architecture is fixed.
+The D P D P Act takes a negative-list approach: personal data may be transferred outside India except to countries the Central Government has notified as restricted. That is a routing property, not a storage prohibition — transfer destinations are configuration, not hardcoded endpoints, and the list is monitored because it can change after your architecture is fixed.
 
-RBI's directive requires payment system data to be stored only in India — a positive localisation requirement, the strictest category in the stack. Data residency must be a property of the topology, not a promise in a policy. Classification must happen at the boundary, so a field is tagged before it is stored or forwarded. And third-party processors are in scope: an offshore analytics service processing payment data is a governance problem, not just a technical one.
+R B I's directive requires payment system data to be stored only in India — a positive localisation requirement, the strictest category in the stack. Data residency must be a property of the topology, not a promise in a policy. Classification must happen at the boundary, so a field is tagged before it is stored or forwarded. And third-party processors are in scope: an offshore analytics service processing payment data is a governance problem, not just a technical one.
 
 The IndiaAI Mission is an executive scheme, not a statute. It creates no legal obligations on private entities. Treating it as a compliance obligation is a common error. Never present a dated operational figure as current — state the date or do not state the number. And distinguish scheme from statute in every risk assessment.
 
@@ -187,7 +187,7 @@ You can replace the material without changing the shape. Copper pipes and PVC pi
 
 Here's why that distinction matters in practice. Suppose you design a system with a queue between the producer and the consumer — an asynchronous shape. Five years later, your messaging vendor goes out of business. You don't tear down the architecture; you swap the material. The queue becomes a different product, or a database table, or a webhook. The shape — the pattern — is unchanged, because it was never about the vendor.
 
-Now suppose instead you had designed the system around a specific protocol — say, REST over HTTP — and you think of that as "the architecture." When the protocol changes, you feel like you're changing the architecture, because you never separated the two ideas. That's the trap: treating today's syntax as if it were the durable decision.
+Now suppose instead you had designed the system around a specific protocol — say, REST over H T T P — and you think of that as "the architecture." When the protocol changes, you feel like you're changing the architecture, because you never separated the two ideas. That's the trap: treating today's syntax as if it were the durable decision.
 
 So the rule is: decide the shape first, and let the protocol be a detail you can replace. A pattern outlives its vendor. A protocol does not.
 

@@ -6,17 +6,20 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 2
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 10, Lesson 2
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F5.1.2: Process Mapping and Opportunity Framing
 
-> **What this script does:** Voice tutor teaching FDE Strand F5, Unit 10, Lesson 2 — Process Mapping and Opportunity Framing. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F5.1.2: Process Mapping and Opportunity Framing
+
+> **What this script does:** Voice tutor teaching F D E Strand F5, Unit 10, Lesson 2 — Process Mapping and Opportunity Framing. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -114,7 +117,7 @@ The practical procedure is short:
 | 3 | If we raised capacity everywhere else, would anything change? |
 | 4 | What would raise *this* stage's capacity, or reduce what has to pass through it? |
 
-The fourth question is where AI work usually belongs, and the answer is frequently not "process it faster" but **"stop sending it there"** — fewer items needing that decision, a different decision rule, or an exemption for the cases that do not need the authority. That is a design change to the process, not to the software, and it is routinely cheaper.
+The fourth question is where A I work usually belongs, and the answer is frequently not "process it faster" but **"stop sending it there"** — fewer items needing that decision, a different decision rule, or an exemption for the cases that do not need the authority. That is a design change to the process, not to the software, and it is routinely cheaper.
 
 The reason this matters commercially is that a proposal which improves a non-constraint is unfalsifiable in the worst way: it will appear to work, because nothing gets worse, and the customer's throughput will not move. The engagement then ends with the consultant puzzled and the customer polite.
 

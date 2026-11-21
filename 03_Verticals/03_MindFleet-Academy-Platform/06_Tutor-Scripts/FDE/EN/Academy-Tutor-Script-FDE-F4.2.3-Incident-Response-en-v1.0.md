@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 6
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 9, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.3_Incident-Response.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F4.2.3: Incident Response
 
-> **What this script does:** Voice tutor teaching FDE Strand F4, Unit 9, Lesson 3 — Incident Response. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F4.2.3: Incident Response
+
+> **What this script does:** Voice tutor teaching F D E Strand F4, Unit 9, Lesson 3 — Incident Response. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -26,7 +29,7 @@ created: 2026-10-29
 
 ### Opening — The Theory That Almost Became the Fix
 
-An administrator route on a learning platform starts returning HTTP 500. The administrator can log in, use the learner-facing product, browse modules and complete lessons. Only the student-provisioning page fails.
+An administrator route on a learning platform starts returning H T T P 500. The administrator can log in, use the learner-facing product, browse modules and complete lessons. Only the student-provisioning page fails.
 
 Within the hour the team has a theory, and it is a good theory. The platform's user table has row-level security policies that call helper functions to determine whether the caller is an administrator or a trainer. Those helpers query the same table. Without a specific mitigation, that pattern causes recursive policy evaluation, and on a multi-user tenant it can produce a database stack-depth failure. The mitigation is a known migration, and the symptom matches: one route, a tenant-wide query, everything else fine.
 
@@ -182,7 +185,7 @@ So the sequence is: scope first, then cause. Because the cost of getting scope w
 
 Here are three examples of incident-response situations, and what each teaches.
 
-**Example 1: The theory that was already applied.** An administrator route started returning HTTP 500. The team had a strong theory: recursive row-level security policy evaluation causing a database stack-depth failure, with a known migration as the fix. Before acting, they ran read-only checks against production — and found the migration already applied, the range in sync, nothing pending, and the helper functions already carrying the required properties. The theory was disproved in minutes. The plausible remediation — applying the migration again, or weakening the security policy — would have changed a production database to fix something that was not broken. The lesson: a hypothesis that explains the symptom is not evidence that it caused it; the distance between the two is one read-only query.
+**Example 1: The theory that was already applied.** An administrator route started returning H T T P 500. The team had a strong theory: recursive row-level security policy evaluation causing a database stack-depth failure, with a known migration as the fix. Before acting, they ran read-only checks against production — and found the migration already applied, the range in sync, nothing pending, and the helper functions already carrying the required properties. The theory was disproved in minutes. The plausible remediation — applying the migration again, or weakening the security policy — would have changed a production database to fix something that was not broken. The lesson: a hypothesis that explains the symptom is not evidence that it caused it; the distance between the two is one read-only query.
 
 **Example 2: The suppressed failure.** A model-gateway timeout was causing tutor errors. A developer patched the frontend to show a friendly message instead of the error, so the support queue went quiet. The gateway kept timing out, but nobody saw it — the failure continued, unobserved. Weeks later, a learner received an ungrounded answer because the system had fallen back to parametric memory without any indication. The lesson: suppressing a failure is not a fix; it converts a visible incident into an invisible one. The client may present the failure gracefully, but it may never report success it did not receive.
 

@@ -6,17 +6,20 @@ strand_title: "Foundations and Core Engineering"
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 1, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.3_Git-Tests-and-Repeatability.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F1.1.3: Git, Tests and Repeatability
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 1, Lesson 3 — Git, Tests and Repeatability. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F1.1.3: Git, Tests and Repeatability
+
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 1, Lesson 3 — Git, Tests and Repeatability. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -43,17 +46,8 @@ Here's the difference. When you commit with a message like "updates" or "fix bug
 
 A good commit message has two parts. The subject line states the change. The body states the reason.
 
-```text
-Subject: Fix zero-amount case rejection in normalise_case
+> *(Audio walkthrough)*: In the commit message: the subject line clearly states that zero-amount case rejection was fixed, and the body explains why and how.
 
-The normaliser used `if amount:` to check whether an amount was
-present. This is falsy for the value 0, which is a legitimate
-amount. Cases with amount=0 were being treated as if no amount
-was provided, causing downstream reports to undercount.
-
-Changed the check to `if amount is not None:` to distinguish
-between "no amount provided" and "amount is zero."
-```
 
 That commit tells a stranger exactly what changed and why. They can read the subject, understand the change. They can read the body, understand the reasoning. They don't need to ask you — the commit answers the question.
 
@@ -75,18 +69,8 @@ Now let's talk about tests. Not "write tests" — everyone says that. Let's talk
 
 A test should assert what the code promises, not how it happens to be written today. Here's the difference:
 
-```python
-# Behaviour — survives a refactor
-def test_rejects_non_numeric_amount():
-    with pytest.raises(ValueError, match="amount"):
-        normalise_case({"case_id": "A-1", "amount": "twelve"})
+> *(Audio walkthrough)*: In the unit test: we verify that the function raises a Value Error on non-numeric amounts, ensuring the contract survives future refactoring.
 
-# Implementation — breaks when the code improves
-def test_calls_parse_float():
-    with patch("normalise.parse_float") as m:
-        normalise_case({"case_id": "A-1", "amount": "12.50"})
-        m.assert_called_once_with("12.50")
-```
 
 The first test checks the promise: "this function rejects non-numeric amounts." If you rewrite the parser entirely — if you switch from `parse_float` to a completely different validation strategy — that test still passes, as long as the promise holds.
 
@@ -151,7 +135,7 @@ Three questions:
 2. What's the difference between a behaviour test and an implementation test? Why does the implementation test actively harm you?
 3. Name the two test cases everybody forgets. What's the bug in each one?
 
-Before Lesson 4 — HTTP Service Basics — think about this: everything so far has been a function called by you, in your environment. Next it becomes an endpoint called by people you've never met, in conditions you did not choose. The rules change when the caller is a stranger.
+Before Lesson 4 — H T T P Service Basics — think about this: everything so far has been a function called by you, in your environment. Next it becomes an endpoint called by people you've never met, in conditions you did not choose. The rules change when the caller is a stranger.
 
 ---
 
@@ -179,11 +163,11 @@ That's what a commit with a message like "updates" is. It's a contract clause th
 > **Purpose:** Concrete examples of reproducibility failures and how to prevent them.
 > **Duration:** ~2 min
 
-Here are three real reproducibility failures, all from situations you'll encounter as an FDE.
+Here are three real reproducibility failures, all from situations you'll encounter as an F D E.
 
 **Example 1: The unpinned dependency.** A team built a Python service that processed case records. Their `requirements.txt` said `pydantic>=2.0.0`. It worked on the developer's machine, which had Pydantic 2.9.2 installed. But when the QA engineer cloned the repository fresh and ran `pip install -r requirements.txt`, they got Pydantic 2.10.1, which had a breaking change in how it handled optional fields. Thirty percent of their test cases failed. The developer's environment was fine because they had the right version. The QA engineer's environment failed because the dependency was unpinned. The fix: pin exactly — `pydantic==2.9.2` — so a fresh install reproduces the version that was tested.
 
-**Example 2: The missing environment variable.** A team deployed a service that called an internal API. The developer's local setup had `API_URL` set in their shell environment. It worked. The QA engineer cloned the repo, ran the tests, and got a connection error. They spent two hours debugging network issues. The problem: the developer never documented that `API_URL` was required. The README said "run `pytest` to test" but didn't mention that `API_URL` must be set. The fix: the README lists every required environment variable, the `.env.example` file lists each one with a comment, and the code fails loudly at startup if a required variable is missing — rather than failing confusingly in the middle of a test.
+**Example 2: The missing environment variable.** A team deployed a service that called an internal A P I. The developer's local setup had `API_URL` set in their shell environment. It worked. The QA engineer cloned the repo, ran the tests, and got a connection error. They spent two hours debugging network issues. The problem: the developer never documented that `API_URL` was required. The README said "run `pytest` to test" but didn't mention that `API_URL` must be set. The fix: the README lists every required environment variable, the `.env.example` file lists each one with a comment, and the code fails loudly at startup if a required variable is missing — rather than failing confusingly in the middle of a test.
 
 **Example 3: The hidden manual step.** A team's test suite required a database to be initialised with a specific schema. The developer's local setup had a script — `init_db.py` — that they ran manually before tests. But they never mentioned it in the README. The QA engineer cloned the repo, followed the README exactly, ran `pytest`, and got 40 test failures — all database-related. They had no idea the database needed initialisation. The fix: the README includes the exact command to initialise the database before running tests. The clean-checkout test — clone, follow README, run tests — reveals this gap immediately.
 

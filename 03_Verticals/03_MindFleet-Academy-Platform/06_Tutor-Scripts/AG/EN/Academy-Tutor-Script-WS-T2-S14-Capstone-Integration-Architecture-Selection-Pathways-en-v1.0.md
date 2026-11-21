@@ -5,13 +5,16 @@ tier: 2
 sequence: 14
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 14)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md
 estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
+
 
 # Tutor Script — WS-T2-S14: Capstone Integration Architecture & Selection Pathways
 
@@ -25,11 +28,11 @@ created: 2026-11-08
 
 ### Opening — From Sessions to Artefact
 
-You've completed thirteen Tier 2 sessions — the Quintuple Persona Mesh, the Governance Cycle, the Protocol Stack, the Periodic Table, OWASP, NIST AI RMF, the EU AI Act, Indian AI Governance, Autonomous Enterprise, Data Governance, the DPDP Act, the RBI Master Direction, and the IRDAI Guidelines. Each session taught a framework, a case study, and a capstone contribution.
+You've completed thirteen Tier 2 sessions — the Quintuple Persona Mesh, the Governance Cycle, the Protocol Stack, the Periodic Table, O W A S P, N I S T A I RMF, the E U A I Act, Indian A I Governance, Autonomous Enterprise, Data Governance, the D P D P Act, the R B I Master Direction, and the I R D A I Guidelines. Each session taught a framework, a case study, and a capstone contribution.
 
 Now it's time to integrate. This session teaches how to compose all of these into a coherent capstone artefact — the V2 Governance Architecture Specification. You'll learn the integration architecture, the selection pathways, and how to choose the right combination of frameworks for your deployment context.
 
-The capstone is not a test. It's a build — an operational artefact that demonstrates your ability to compose Governance-First AI architecture for a real deployment context.
+The capstone is not a test. It's a build — an operational artefact that demonstrates your ability to compose Governance-First A I architecture for a real deployment context.
 
 ### The Capstone Architecture — Five Layers
 
@@ -37,13 +40,13 @@ The V2 Governance Architecture Specification is structured in five layers:
 
 **Layer 1 — Risk Classification (Periodic Table):** The complete 40-risk matrix for your deployment context. Each risk classified by category, severity, and likelihood. The three highest-priority risks identified.
 
-**Layer 2 — Governance Cycle Implementation:** The five-stage Governance Cycle mapped to your deployment's AI lifecycle. Each stage with human oversight gate and operational indicator. One cross-stage hook and one Stage 5 mechanism specified.
+**Layer 2 — Governance Cycle Implementation:** The five-stage Governance Cycle mapped to your deployment's A I lifecycle. Each stage with human oversight gate and operational indicator. One cross-stage hook and one Stage 5 mechanism specified.
 
 **Layer 3 — Protocol Stack Composition:** The protocol stack for your deployment. The five protocol classes specified. Protocols selected from each class (QS-native, external, or custom). Validation mechanisms at each interaction point.
 
 **Layer 4 — Persona Mesh Specification:** The 5 classes and 13 personas for your deployment. Authority bounds specified for each persona (autonomous, approval-required, outside bounds, escalation). Mesh interaction patterns defined.
 
-**Layer 5 — Regulatory Compliance Map:** The regulatory landscape for your deployment context. NIST AI RMF alignment, EU AI Act classification, DPDP Act compliance, sectoral regulator requirements. Three highest-priority gaps identified.
+**Layer 5 — Regulatory Compliance Map:** The regulatory landscape for your deployment context. N I S T A I RMF alignment, E U A I Act classification, D P D P Act compliance, sectoral regulator requirements. Three highest-priority gaps identified.
 
 ### The Integration Architecture
 
@@ -57,7 +60,7 @@ The five layers are not independent. They interact and depend on each other:
 
 **Persona Mesh feeds Regulatory Compliance:** The persona mesh's authority bounds satisfy regulatory requirements for human oversight. The mesh's audit trails satisfy transparency requirements. The mesh's data isolation satisfies data protection requirements.
 
-**Regulatory Compliance feeds Risk Classification:** Regulatory requirements determine which risks are material. If the EU AI Act classifies your deployment as high-risk, your Periodic Table must classify S4-S5 risks as present.
+**Regulatory Compliance feeds Risk Classification:** Regulatory requirements determine which risks are material. If the E U A I Act classifies your deployment as high-risk, your Periodic Table must classify S4-S5 risks as present.
 
 The Tier 2 graduate's discipline: implement the five layers as an integrated system, not as five separate documents. The layers interact — a weakness in one layer creates vulnerabilities in others.
 
@@ -68,37 +71,37 @@ The Tier 2 graduate's discipline: implement the five layers as an integrated sys
 
 The capstone architecture adapts to the deployment context. Three common pathways:
 
-**Pathway 1 — Financial Services AI (Credit Scoring, Fraud Detection):**
+**Pathway 1 — Financial Services A I (Credit Scoring, Fraud Detection):**
 - Risk Classification: G-1, H-3, M-2 are the primary risks (S4-High)
 - Governance Cycle: Full five-stage implementation with human-in-loop for Class 3-4 actions
 - Protocol Stack: AGORA for negotiation, TAP for authority, ACP for execution
 - Persona Mesh: Credit Scoring persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: RBI Master Direction, DPDP Act, NIST AI RMF, EU AI Act (if applicable)
+- Regulatory Compliance: R B I Master Direction, D P D P Act, N I S T A I RMF, E U A I Act (if applicable)
 
-**Pathway 2 — Insurance AI (Claims Processing, Underwriting):**
+**Pathway 2 — Insurance A I (Claims Processing, Underwriting):**
 - Risk Classification: G-1, E-2, M-6 are the primary risks (S4-S5)
 - Governance Cycle: Full five-stage implementation with human-in-loop for claims above threshold
 - Protocol Stack: AGORA for negotiation, TAP for authority, ACP for execution, A2A for cross-product coordination
 - Persona Mesh: Claims Adjudication persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: IRDAI Guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: I R D A I Guidelines, D P D P Act, N I S T A I RMF
 
-**Pathway 3 — Education AI (Tutor System, Assessment):**
+**Pathway 3 — Education A I (Tutor System, Assessment):**
 - Risk Classification: E-1, E-2, E-3 are the primary risks (S4-S5)
 - Governance Cycle: Full five-stage implementation with tutor abstention protocol
 - Protocol Stack: AGORA for negotiation, TAP for authority, ACP for execution, MCP for external context
 - Persona Mesh: Tutor persona (Class 1, restricted), Assessment persona (Class 2), Student Support persona (Class 2)
-- Regulatory Compliance: UGC guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: UGC guidelines, D P D P Act, N I S T A I RMF
 
 [BRANCH: "What if my deployment context doesn't fit any of these pathways?"]
 → Alternative 2: ELI5
 
 ### Enterprise Case Study — NBFC Capstone Integration
 
-A ₹480 crore Indian NBFC deployed an AI credit scoring system. The capstone architecture for this deployment:
+A 480 crore rupees Indian NBFC deployed an A I credit scoring system. The capstone architecture for this deployment:
 
 **Layer 1 — Risk Classification:**
 - G-1 (Biased Adjudication, S4): Primary risk — demographic skew in credit decisions
-- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers rubber-stamping AI recommendations
+- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers rubber-stamping A I recommendations
 - M-2 (Training Data Poisoning, S4): Tertiary risk — third-party data vendor contamination
 
 **Layer 2 — Governance Cycle:**
@@ -119,16 +122,16 @@ A ₹480 crore Indian NBFC deployed an AI credit scoring system. The capstone ar
 - Credit Scoring persona (Class 2): Drafts credit decisions, recommends approval/rejection
 - Finance persona (Class 2): Reviews cost implications, approves budget allocations
 - Fraud Detection persona (Class 2): Detects anomalous patterns, flags suspicious applications
-- Human Review persona (Class 4): Approves/rejects decisions above ₹5 lakh, overrides AI recommendations
+- Human Review persona (Class 4): Approves/rejects decisions above ₹5 lakh, overrides A I recommendations
 
 **Layer 5 — Regulatory Compliance:**
-- RBI Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
-- RBI Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
-- DPDP Act: Consent, purpose limitation, data minimisation, security safeguards
-- NIST AI RMF: GOVERN, MAP, MEASURE, MANAGE alignment
-- EU AI Act: High-risk classification, six core obligations (for vendor compliance)
+- R B I Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
+- R B I Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
+- D P D P Act: Consent, purpose limitation, data minimisation, security safeguards
+- N I S T A I RMF: GOVERN, MAP, MEASURE, MANAGE alignment
+- E U A I Act: High-risk classification, six core obligations (for vendor compliance)
 
-The result: a complete, integrated capstone artefact that satisfies all five layers simultaneously. The NBFC's capstone demonstrated that Governance-First AI architecture can be composed for a real deployment context.
+The result: a complete, integrated capstone artefact that satisfies all five layers simultaneously. The NBFC's capstone demonstrated that Governance-First A I architecture can be composed for a real deployment context.
 
 [BRANCH: "How do I know if my capstone is complete? What's the minimum viable artefact?"]
 → Alternative 3: Examples
@@ -139,7 +142,7 @@ The minimum viable capstone artefact must address all five layers, but not with 
 
 **Layer 1 — Risk Classification:** Identify the top 5 risks from the Periodic Table for your context. Classify severity and likelihood. Specify governance mechanism for each.
 
-**Layer 2 — Governance Cycle:** Map the five stages to your AI lifecycle. Specify one human oversight gate per stage. Identify one cross-stage hook.
+**Layer 2 — Governance Cycle:** Map the five stages to your A I lifecycle. Specify one human oversight gate per stage. Identify one cross-stage hook.
 
 **Layer 3 — Protocol Stack:** Identify which protocol classes your deployment requires. Select one protocol from each required class. Specify one validation mechanism.
 
@@ -201,11 +204,11 @@ The discipline: start with the foundation. Build up. Each layer supports the nex
 
 Okay, so the three pathways are examples — not the only options. The framework adapts to any context. Here's how:
 
-**Step 1 — Identify your context's characteristics.** What sector are you in? What AI capabilities are you deploying? What data are you processing? What regulations apply?
+**Step 1 — Identify your context's characteristics.** What sector are you in? What A I capabilities are you deploying? What data are you processing? What regulations apply?
 
 **Step 2 — Map your context to the frameworks.** Use the Periodic Table to identify which risks are relevant. Use the Governance Cycle to design the governance process. Use the Protocol Stack to design the technical implementation. Use the Persona Mesh to design the actors. Use the Regulatory Compliance Map to identify applicable regulations.
 
-**Step 3 — Adapt, don't copy.** The three pathways are examples, not templates. If you're deploying AI in healthcare, your primary risks are different from financial services — but the framework is the same. If you're deploying AI in manufacturing, your personas are different — but the Protocol Stack is the same.
+**Step 3 — Adapt, don't copy.** The three pathways are examples, not templates. If you're deploying A I in healthcare, your primary risks are different from financial services — but the framework is the same. If you're deploying A I in manufacturing, your personas are different — but the Protocol Stack is the same.
 
 **Step 4 — Validate the fit.** Ask yourself: does this architecture address the specific risks of my context? Does it satisfy the applicable regulations? Does it implement the governance principles? If yes, the fit is good. If no, iterate.
 
@@ -236,7 +239,7 @@ A capstone is complete when it satisfies all five layers at minimum depth. Here'
 5. E-2 (Cross-Tenant Data Leakage, S5) — governance: database-level tenant isolation
 
 **Layer 2 — Governance Cycle (Minimum):**
-- Map the five stages to your AI lifecycle.
+- Map the five stages to your A I lifecycle.
 - Specify one human oversight gate per stage.
 - Identify one cross-stage hook.
 
@@ -261,7 +264,7 @@ A capstone is complete when it satisfies all five layers at minimum depth. Here'
 - Specify how each regulation is satisfied.
 - Identify one compliance gap.
 
-*Example:* RBI Master Direction (satisfied via IT governance framework), DPDP Act (satisfied via consent management and data minimisation), NIST AI RMF (satisfied via GOVERN-MAP-MEASURE-MANAGE alignment). Gap: EU AI Act conformity assessment not yet completed.
+*Example:* R B I Master Direction (satisfied via IT governance framework), D P D P Act (satisfied via consent management and data minimisation), N I S T A I RMF (satisfied via GOVERN-MAP-MEASURE-MANAGE alignment). Gap: E U A I Act conformity assessment not yet completed.
 
 If your capstone addresses all five layers at this minimum depth, it's complete. You can always go deeper — but the minimum viable artefact is a solid foundation.
 

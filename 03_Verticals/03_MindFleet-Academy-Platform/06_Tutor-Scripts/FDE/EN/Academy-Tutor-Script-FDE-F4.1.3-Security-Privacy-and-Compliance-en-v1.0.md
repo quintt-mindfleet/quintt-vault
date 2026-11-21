@@ -6,17 +6,20 @@ strand_title: "Evaluation, Safety and Observability"
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F4, Unit 8, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.3_Security-Privacy-and-Compliance.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F4.1.3: Security, Privacy and Compliance
 
-> **What this script does:** Voice tutor teaching FDE Strand F4, Unit 8, Lesson 3 — Security, Privacy and Compliance. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F4.1.3: Security, Privacy and Compliance
+
+> **What this script does:** Voice tutor teaching F D E Strand F4, Unit 8, Lesson 3 — Security, Privacy and Compliance. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -34,7 +37,7 @@ Three more searches, three more places:
 
 | Where | What survived | Why nobody expected it |
 |---|---|---|
-| API application log | Email, question text | The redaction was applied to the success path; the exception path serialised the whole request |
+| A P I application log | Email, question text | The redaction was applied to the success path; the exception path serialised the whole request |
 | Vector index | Embedded question text | Embeddings are derived data and were never in scope for the deletion |
 | Analytics export | A daily CSV, retained 400 days | The export is a separate store with a separate schedule nobody owned |
 | Test fixture | A sanitised-looking example from a real ticket | Sanitisation removed names but not the identifying detail |
@@ -43,18 +46,18 @@ The deletion worked. The person did not go away, because **the record was never 
 
 Every one of those four stores was created by an engineer solving a real problem: the debug log because the failure was hard to reproduce, the embedding because the tutor needed retrieval, the export because the dashboard needed history, the fixture because the bug needed a reproduction. **None of them was a mistake at the moment it was made.** They were each made without a model of where personal data goes, and the model is what this chapter supplies.
 
-[BRANCH: "What does DPDPA actually require here? I've heard the Act mentioned — what's the engineering form?"]
+[BRANCH: "What does D P D P Act actually require here? I've heard the Act mentioned — what's the engineering form?"]
 → Alternative 1: Analogy
 
 ### Redaction Fails at the Layer You Forgot
 
-DPDPA §8(4) and §8(5) require a Data Fiduciary to implement appropriate technical and organisational measures and reasonable security safeguards. Those words are the statute; the engineering form is narrower and more useful:
+D P D P Act §8(4) and §8(5) require a Data Fiduciary to implement appropriate technical and organisational measures and reasonable security safeguards. Those words are the statute; the engineering form is narrower and more useful:
 
 > **Personal data must be minimised at the point of collection and masked at every point of persistence other than the one that needs it.**
 
 Two clauses, and both are testable. Minimisation is a schema decision. Masking is a pipeline decision. Neither is satisfied by a policy.
 
-An AI system handles personal data in more places than a CRUD application, and the escape routes are correspondingly less obvious:
+An A I system handles personal data in more places than a CRUD application, and the escape routes are correspondingly less obvious:
 
 | Route | How it happens | Why it is missed |
 |---|---|---|
@@ -78,7 +81,7 @@ That third sentence is the one that changes designs. A stored question-and-answe
 
 ### Retention: Seven Places a Record Lives
 
-DPDPA §8(7) requires erasure of personal data once the purpose is served or consent is withdrawn, and §12 gives the Data Principal a right to erasure. The engineering consequence is that **erasure is not an operation, it is an inventory.** You cannot delete what you have not enumerated, and the enumeration is a data map — a register with an owner per entry.
+D P D P Act §8(7) requires erasure of personal data once the purpose is served or consent is withdrawn, and §12 gives the Data Principal a right to erasure. The engineering consequence is that **erasure is not an operation, it is an inventory.** You cannot delete what you have not enumerated, and the enumeration is a data map — a register with an owner per entry.
 
 A modern system stores a record in far more places than its primary table:
 
@@ -104,11 +107,11 @@ Two sections read as prose obligations but translate directly into columns:
 
 **§8(6) — breach notification.** The Data Fiduciary must notify the Board and the affected Data Principals of a personal data breach. That requires answering, within the notification window, **which data subjects were affected and what categories of their data** — from the telemetry you have.
 
-> **Two of DPDPA's obligations are, in engineering terms, index requirements: you must be able to look up processors by data subject, and data subjects by incident.**
+> **Two of D P D P Act's obligations are, in engineering terms, index requirements: you must be able to look up processors by data subject, and data subjects by incident.**
 
 ### The launch gate that is not an engineering task
 
-DPDPA's cross-border regime was F3.1.1's subject — an open list with a notified negative list, so destinations are configuration. The engineering addition here is that **the instrument precedes the traffic.**
+D P D P Act's cross-border regime was F3.1.1's subject — an open list with a notified negative list, so destinations are configuration. The engineering addition here is that **the instrument precedes the traffic.**
 
 A processor relationship needs an executed data processing instrument before personal data flows, and this produces a gate with a peculiar property: it is a launch blocker that engineering cannot clear. The platform's own record: a launch is gated on a compliant processing agreement for its inference provider being executed before any learner query data flows, and the constraint is enforced at the gateway — the route may be tested with synthetic data, and real data is blocked until the instrument is confirmed.
 
@@ -126,7 +129,7 @@ The third row is the one that keeps a programme moving: the alternative to "we c
 
 ### Consent as Code
 
-DPDPA §6 requires consent that is free, specific, informed, unconditional and unambiguous, given by clear affirmative action, limited to the data necessary for the purpose, and withdrawable with the same ease as it was given. A boolean column satisfies none of that:
+D P D P Act §6 requires consent that is free, specific, informed, unconditional and unambiguous, given by clear affirmative action, limited to the data necessary for the purpose, and withdrawable with the same ease as it was given. A boolean column satisfies none of that:
 
 | Requirement | What a boolean cannot record |
 |---|---|
@@ -172,7 +175,7 @@ The hook's deletion was competent and the person remained, because a record is n
 
 Three questions:
 
-1. DPDPA §8(4) and §8(5) become two engineering rules. What are they, and which is a schema decision versus a pipeline decision?
+1. D P D P Act §8(4) and §8(5) become two engineering rules. What are they, and which is a schema decision versus a pipeline decision?
 2. Why does a backup restore resurrect lawfully erased data, and what step makes the restore drill safe?
 3. Why can a boolean column not hold consent under §6, and what makes withdrawal computable?
 
@@ -182,8 +185,8 @@ Before F4.2.1 — Logs, Metrics and Traces — think about this: the observabili
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "What does DPDPA actually require here? I've heard the Act mentioned — what's the engineering form?"
-> **Purpose:** Explain DPDPA's engineering consequences using a landlord-tenant analogy.
+> **Trigger:** "What does D P D P Act actually require here? I've heard the Act mentioned — what's the engineering form?"
+> **Purpose:** Explain D P D P Act's engineering consequences using a landlord-tenant analogy.
 > **Duration:** ~2 min
 
 Think of it this way. A privacy obligation is like a landlord's duty to a tenant. The law says the landlord must keep the tenant's personal information safe, return the deposit when the lease ends, and tell the tenant who else has keys to the flat.
@@ -192,7 +195,7 @@ But here is the thing — the law is written in terms of duties, not in terms of
 
 The deletion story is exactly this. The learner asked the platform to erase their data — to end the "lease." The platform deleted the row in the database, which is like taking down the tenant's posters. But the data was also in the log (a note the landlord wrote down), in the embedding store (a copy of the key made for the maintenance team), in the analytics export (a spreadsheet sent to the accounts office), and in the test fixture (a model flat used to demonstrate the problem). The person didn't go away, because the record was never in one place.
 
-And the landlord analogy explains the consent part too. A boolean consent flag is like a single checkbox on the lease saying "tenant agrees." But DPDPA §6 requires consent that is specific — to *what* does the tenant agree? Informed — *which version* of the lease terms? Affirmative — did the tenant actually sign, or was it pre-ticked? And withdrawable with the same ease — can the tenant leave by the same door they entered? A checkbox can't record any of that. The engineering form is an event log: every time the tenant gives or withdraws consent, for what purpose, under which version of the notice, by what action. Consent is not a state the tenant is in — it is a series of events that authorise specific things.
+And the landlord analogy explains the consent part too. A boolean consent flag is like a single checkbox on the lease saying "tenant agrees." But D P D P Act §6 requires consent that is specific — to *what* does the tenant agree? Informed — *which version* of the lease terms? Affirmative — did the tenant actually sign, or was it pre-ticked? And withdrawable with the same ease — can the tenant leave by the same door they entered? A checkbox can't record any of that. The engineering form is an event log: every time the tenant gives or withdraws consent, for what purpose, under which version of the notice, by what action. Consent is not a state the tenant is in — it is a series of events that authorise specific things.
 
 So the question is not "are we compliant?" in the sense of having a document. The question is "what artefact would prove we discharged the duty?" — and then building that artefact.
 
@@ -220,7 +223,7 @@ The pattern in all three: the failure was not a missing document or a bad actor.
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "What does DPDPA actually require here? I've heard the Act mentioned — what's the engineering form?" | After Opening — before "Redaction Fails at the Layer You Forgot" | Alt 1: Analogy |
+| 1 | "What does D P D P Act actually require here? I've heard the Act mentioned — what's the engineering form?" | After Opening — before "Redaction Fails at the Layer You Forgot" | Alt 1: Analogy |
 | 2 | "Can you show me a real example of consent being stored as a boolean that caused a problem?" | After "The launch gate that is not an engineering task" — before "Consent as Code" | Alt 2: Examples |
 
 ---

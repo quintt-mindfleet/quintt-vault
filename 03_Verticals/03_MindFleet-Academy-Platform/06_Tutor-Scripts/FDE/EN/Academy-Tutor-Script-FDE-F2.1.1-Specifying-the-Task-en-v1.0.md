@@ -6,17 +6,20 @@ strand_title: "Applied AI and Agentic Systems"
 sequence: 1
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 3, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.1_Specifying-the-Task.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F2.1.1: Specifying the Task
 
-> **What this script does:** Voice tutor teaching FDE Strand F2, Unit 3, Lesson 1 — Specifying the Task. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F2.1.1: Specifying the Task
+
+> **What this script does:** Voice tutor teaching F D E Strand F2, Unit 3, Lesson 1 — Specifying the Task. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
@@ -57,12 +60,8 @@ Every one of those is a specification question, and every one of them is answera
 
 When a prompt produces inconsistent output, the reflex is to add adjectives — be more precise, be accurate, do not hallucinate. This does almost nothing, because adjectives are not constraints. A model has no way to satisfy "be accurate" other than to sound more confident.
 
-```text
-Wish:      "Summarise this case accurately and concisely."
-Spec:      "Return 3 bullet points. Each begins with a verb. Each cites the
-           case field it came from. If the case has no findings, return the
-           3 bullets with 'no findings recorded' repeated and nothing else."
-```
+> *(Audio walkthrough)*: Contrasted with a vague unstructured wish, an engineered task specification explicitly defines input shapes, required output J SON schemas, and negative constraints.
+
 
 The second version is checkable. You can count bullets, check verbs, validate that citations name real fields, and detect the empty case. The first version is not checkable at all — which means it is not testable, which means it cannot be maintained.
 
@@ -152,14 +151,14 @@ The specification precedes the prompt. You write the blueprint first, get it app
 ## ALTERNATIVE 2: EXAMPLES
 
 > **Trigger:** Student asks "Can you show me a real example of a specification failure?"
-> **Purpose:** Concrete examples of specification failures in production AI systems.
+> **Purpose:** Concrete examples of specification failures in production A I systems.
 > **Duration:** ~2 min
 
-Here are three real specification failures from production AI systems.
+Here are three real specification failures from production A I systems.
 
 **Example 1: The discount inventor.** A fintech company built a chatbot to respond to customer complaints. The prompt said "Write a helpful, empathetic response." When a customer complained about a delayed refund, the chatbot offered a 15% discount on their next transaction. Why? Because "helpful" was undefined. The model filled the gap with the most common helpful action it had seen in training data: offering a discount. The company had not specified that the chatbot should never offer discounts, or that it should only discuss refund status. For three weeks, customers received discount offers for refund complaints, and the finance team discovered the pattern when they noticed an unusual spike in discount redemptions.
 
-**Example 2: The medical advisor.** A healthcare platform deployed an AI assistant to help patients understand their symptoms. The prompt said "Answer the patient's question accurately and compassionately." A patient asked "Is my headache a sign of a brain tumor?" The model, trying to be helpful and accurate, discussed brain tumor symptoms in detail — because nothing told it to refuse medical advice. The platform had not specified a decision authority field saying "must refuse medical diagnosis requests." The model made a decision it was never authorised to make, and the platform faced a regulatory investigation.
+**Example 2: The medical advisor.** A healthcare platform deployed an A I assistant to help patients understand their symptoms. The prompt said "Answer the patient's question accurately and compassionately." A patient asked "Is my headache a sign of a brain tumor?" The model, trying to be helpful and accurate, discussed brain tumor symptoms in detail — because nothing told it to refuse medical advice. The platform had not specified a decision authority field saying "must refuse medical diagnosis requests." The model made a decision it was never authorised to make, and the platform faced a regulatory investigation.
 
 **Example 3: The silent fabrication.** A legal tech company built a tool that summarised court filings. The prompt said "Summarise this filing concisely." When a filing was incomplete or had missing sections, the model summarised what was there and filled in plausible content for the missing parts. The prompt had no grounding requirement — no instruction saying "only summarise what is in the filing; if a section is missing, say so." Lawyers who relied on the summaries received fabricated content that looked authoritative. The failure was discovered when a lawyer compared a summary against the original filing and found significant discrepancies.
 

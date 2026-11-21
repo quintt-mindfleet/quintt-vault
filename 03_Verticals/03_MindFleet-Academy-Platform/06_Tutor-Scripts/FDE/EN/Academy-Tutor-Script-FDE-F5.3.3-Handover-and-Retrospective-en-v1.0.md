@@ -6,17 +6,20 @@ strand_title: "Consulting and Customer Delivery"
 sequence: 3
 language: en
 version: v1.0
-status: draft
+status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 12, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
+target_tool: Edge-TTS
+recommended_voice: en-IN-NeerjaNeural (Female) / en-IN-PrabhatNeural (Male)
 ---
 
-# Tutor Script — FDE-F5.3.3: Handover and Retrospective
 
-> **What this script does:** Voice tutor teaching FDE Strand F5, Unit 12, Lesson 3 — Handover and Retrospective. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
+# Tutor Script — F D E-F5.3.3: Handover and Retrospective
+
+> **What this script does:** Voice tutor teaching F D E Strand F5, Unit 12, Lesson 3 — Handover and Retrospective. Conversational one-on-one teaching style. Makes the material feel real through explanation, connection, and code.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle. Code examples are in English in all language versions.
 
