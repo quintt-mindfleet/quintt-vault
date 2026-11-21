@@ -2,8 +2,8 @@
 
 > **Product:** Quintuple Academy (Rebranded from MindFleet Academy Platform)  
 > **Root Directory:** `/home/user/quintt-vault/quintuple_academy_tts_batch`  
-> **Last Updated:** `2026-11-21 11:59:55 UTC`  
-> **Total Curriculum Assets:** **1,581 files**  
+> **Last Updated:** `2026-11-21 12:17:47 UTC`  
+> **Total Curriculum Assets:** **1,605 files**  
 
 ---
 
@@ -11,8 +11,8 @@
 
 ### Overall Curriculum Completion
 ```text
-[██░░░░░░░░░░░░░░░░░░░░░░░░]   7.8%  (123 / 1,581 Completed)
-Pending Files  : 1,458
+[██░░░░░░░░░░░░░░░░░░░░░░░░]   7.7%  (123 / 1,605 Completed)
+Pending Files  : 1,482
 Naming Mismatch: 0
 Corrupt/0-Byte : 0
 ```
@@ -22,20 +22,22 @@ Corrupt/0-Byte : 0
 - **English (`en`):** `[████░░░░░░░░░░░░░░░░░░]  17.0%` — **123 / 725 completed** (602 pending)
 - **Tamil (`ta`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 361 completed** (361 pending)
 - **Hindi (`hi`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 495 completed** (495 pending)
+- **Kannada (`kn`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 12 completed** (12 pending)
+- **Malayalam (`ml`):** `[░░░░░░░░░░░░░░░░░░░░░░]   0.0%` — **0 / 12 completed** (12 pending)
 
 ### Program & Strand Progress Summary
 
-| Program & Strand | Total Assets | Completed (EN) | Completed (TA) | Completed (HI) | Total Done | Progress | Status |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **AI Governance — Tier 1 (Lessons 1–10)** | 304 | 102/102 | 0/101 | 0/101 | 102/304 | **33.6%** | 🟡 In Progress |
-| **AI Governance — Tier 2 (Lessons 1–15)** | 552 | 0/182 | 0/185 | 0/185 | 0/552 | **0.0%** | ⚪ Pending |
-| **FDE — Strand 1 (Python & Core Foundations)** | 191 | 21/64 | 0/63 | 0/64 | 21/191 | **11.0%** | 🟡 In Progress |
-| **FDE — Strand 2 (Storage & Data Models)** | 88 | 0/88 | 0/0 | 0/0 | 0/88 | **0.0%** | ⚪ Pending |
-| **FDE — Strand 3 (Pipelines & Orchestration)** | 69 | 0/69 | 0/0 | 0/0 | 0/69 | **0.0%** | ⚪ Pending |
-| **FDE — Strand 4 (Quality, Gov & Validation)** | 75 | 0/75 | 0/0 | 0/0 | 0/75 | **0.0%** | ⚪ Pending |
-| **FDE — Strand 5 (Enterprise Distributed)** | 266 | 0/133 | 0/0 | 0/133 | 0/266 | **0.0%** | ⚪ Pending |
-| **Common Reusable Assets (Cues & Closings)** | 36 | 0/12 | 0/12 | 0/12 | 0/36 | **0.0%** | ⚪ Pending |
-| **TOTAL CURRICULUM** | **1581** | **123/725** | **0/361** | **0/495** | **123/1581** | **7.8%** | 🚀 Active Production |
+| Program & Strand | Total Assets | EN | TA | HI | KN | ML | Total Done | Progress | Status |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **AI Governance — Tier 1 (Lessons 1–10)** | 304 | 102/102 | 0/101 | 0/101 | 0/0 | 0/0 | 102/304 | **33.6%** | 🟡 In Progress |
+| **AI Governance — Tier 2 (Lessons 1–15)** | 552 | 0/182 | 0/185 | 0/185 | 0/0 | 0/0 | 0/552 | **0.0%** | ⚪ Pending |
+| **FDE — Strand 1 (Python & Core Foundations)** | 191 | 21/64 | 0/63 | 0/64 | 0/0 | 0/0 | 21/191 | **11.0%** | 🟡 In Progress |
+| **FDE — Strand 2 (Storage & Data Models)** | 88 | 0/88 | 0/0 | 0/0 | 0/0 | 0/0 | 0/88 | **0.0%** | ⚪ Pending |
+| **FDE — Strand 3 (Pipelines & Orchestration)** | 69 | 0/69 | 0/0 | 0/0 | 0/0 | 0/0 | 0/69 | **0.0%** | ⚪ Pending |
+| **FDE — Strand 4 (Quality, Gov & Validation)** | 75 | 0/75 | 0/0 | 0/0 | 0/0 | 0/0 | 0/75 | **0.0%** | ⚪ Pending |
+| **FDE — Strand 5 (Enterprise Distributed)** | 266 | 0/133 | 0/0 | 0/133 | 0/0 | 0/0 | 0/266 | **0.0%** | ⚪ Pending |
+| **Common Reusable Assets (Cues & Closings)** | 60 | 0/12 | 0/12 | 0/12 | 0/12 | 0/12 | 0/60 | **0.0%** | ⚪ Pending |
+| **TOTAL CURRICULUM** | **1605** | **123/725** | **0/361** | **0/495** | **0/12** | **0/12** | **123/1605** | **7.7%** | 🚀 Active Production |
 
 ---
 
@@ -46,39 +48,63 @@ Corrupt/0-Byte : 0
 | Common | Common | `COMMON` | `en` | `common-en-greeting-morning.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-greeting-morning.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-greeting-morning.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-greeting-morning.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-greeting-morning.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-greeting-afternoon.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-greeting-afternoon.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-greeting-afternoon.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-greeting-afternoon.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-greeting-afternoon.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-greeting-evening.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-greeting-evening.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-greeting-evening.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-greeting-evening.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-greeting-evening.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-closing-standard.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-closing-standard.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-closing-standard.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-closing-standard.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-closing-standard.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-closing-next-lesson.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-closing-next-lesson.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-closing-next-lesson.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-closing-next-lesson.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-closing-next-lesson.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-closing-assessment.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-closing-assessment.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-closing-assessment.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-closing-assessment.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-closing-assessment.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-activity-start.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-activity-start.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-activity-start.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-activity-start.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-activity-start.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-activity-complete.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-activity-complete.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-activity-complete.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-activity-complete.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-activity-complete.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-analogy.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-analogy.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-analogy.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-analogy.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-analogy.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-eli5.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-eli5.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-eli5.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-eli5.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-eli5.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-examples.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-examples.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-examples.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-examples.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-examples.mp3` | ⏳ NO | No | `common/ml/` |
 | Common | Common | `COMMON` | `en` | `common-en-cue-review-notes.mp3` | ⏳ NO | No | `common/en/` |
 | Common | Common | `COMMON` | `ta` | `common-ta-cue-review-notes.mp3` | ⏳ NO | No | `common/ta/` |
 | Common | Common | `COMMON` | `hi` | `common-hi-cue-review-notes.mp3` | ⏳ NO | No | `common/hi/` |
+| Common | Common | `COMMON` | `kn` | `common-kn-cue-review-notes.mp3` | ⏳ NO | No | `common/kn/` |
+| Common | Common | `COMMON` | `ml` | `common-ml-cue-review-notes.mp3` | ⏳ NO | No | `common/ml/` |
 | AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-hook.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
 | AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-1.mp3` | ✅ YES | No | `ag/t1/s01/en/` |
 | AI Governance | Tier 1 | `WS-T1-S01` | `en` | `ag-t1-s01-en-block-2.mp3` | ✅ YES | No | `ag/t1/s01/en/` |

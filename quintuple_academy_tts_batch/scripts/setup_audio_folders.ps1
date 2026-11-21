@@ -164,6 +164,10 @@ New-Item -ItemType Directory -Force -Path "$TargetDir\common\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\en" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\common\hi" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\hi" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\common\kn" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\kn" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\common\ml" | Out-Null
+New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\ml" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\common\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\audio\common\ta" | Out-Null
 New-Item -ItemType Directory -Force -Path "$TargetDir\fde\f1\u1-1-1\en" | Out-Null

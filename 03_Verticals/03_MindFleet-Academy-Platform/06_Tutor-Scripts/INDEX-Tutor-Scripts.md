@@ -56,6 +56,18 @@ last_updated: 2026-11-16
 
 ---
 
+## Common Reusable Audio Cues & Closings — ALL COMPLETE
+
+| Asset Group | Script Path | Languages | Status |
+|---|---|---|---|
+| Platform Cues & Closings | `Common/EN/Academy-Tutor-Script-COMMON-Cues-and-Closings-en-v1.0.md` | English (`en`) | ✅ v1.0 |
+| Platform Cues & Closings | `Common/TA/Academy-Tutor-Script-COMMON-Cues-and-Closings-ta-v1.0.md` | Tamil (`ta`) | ✅ v1.0 |
+| Platform Cues & Closings | `Common/HI/Academy-Tutor-Script-COMMON-Cues-and-Closings-hi-v1.0.md` | Hindi (`hi`) | ✅ v1.0 |
+| Platform Cues & Closings | `Common/KN/Academy-Tutor-Script-COMMON-Cues-and-Closings-kn-v1.0.md` | Kannada (`kn`) | ✅ v1.0 |
+| Platform Cues & Closings | `Common/ML/Academy-Tutor-Script-COMMON-Cues-and-Closings-ml-v1.0.md` | Malayalam (`ml`) | ✅ v1.0 |
+
+---
+
 ## Progress Summary
 
 **Total scripts: 25/25 complete (10 Tier 1 + 15 Tier 2).**
