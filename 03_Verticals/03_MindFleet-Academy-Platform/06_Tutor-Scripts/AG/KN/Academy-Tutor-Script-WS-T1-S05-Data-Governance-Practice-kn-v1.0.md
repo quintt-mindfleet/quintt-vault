@@ -19,163 +19,153 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T1-S05: Data Governance in Practice (Kannada)
 
-> **ಈ ஸ்கிரிப் ಏನು செய்கிறது:** Session 5 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — Eight Pillars-இன் Pillars 5–8 (Access Control, Metadata Management, Compliance Tracking, Audit Logs) மற்றும் எல்லா எட்டு pillars-ம் எப்படி integrated system ஆக செயல்படுகின்றன.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Session 5 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಎಂಟು ಸ್ತಂಭಗಳ ಪೈಕಿ 5 ರಿಂದ 8 ನೇ ಸ್ತಂಭಗಳು (Access Control, Metadata Management, Compliance Tracking, Audit Logs) ಮತ್ತು ಎಲ್ಲಾ ಎಂಟು ಸ್ತಂಭಗಳು ಹೇಗೆ ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತವೆ ಎಂಬ ವಿವರಣೆ.
 >
-> **பயன்படுத்தும் முறை:** Main script ಪ್ರಮುಖ கற்பித்தல். Alternatives ನನ್ನபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — மீள்பார்வை மற்றும் பாலம்
+### ಆರಂಭ — ಮರುಪರಿಶೀಲನೆ ಮತ್ತು ಸೇತುವೆ
 
-கடந்த session-இல், நீங்கள் முதல் ನಾನುகு pillars கற்றுக்கொண்டீர்கள்: Data Catalog, Data Lineage, Data Quality Checks, மற்றும் Data Security. Final four ಅನ್ನು add செய்வதற்கு முன், நீங்கள் கற்றவற்றை உங்கள் risk registers-உடன் connect ಮಾಡಲುுங்கள். Session 3-இலிருந்து risk register ಅನ್ನು வெளியே எடுங்கள். நீங்கள் identify செய்த data-related risks ಅನ್ನು கண்டறியவும். ஒவ்வொன்றுக்கும் கேளுங்கள்: Session 4-இன் ನಾನುகு pillars-இல் எது அதை address ಮಾಡಲುும்?
+ಹಿಂದಿನ ಅವಧಿಯಲ್ಲಿ, ನೀವು ಮೊದಲ ನಾಲ್ಕು ಸ್ತಂಭಗಳನ್ನು ಕಲಿತಿದ್ದೀರಿ: ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್, ಡೇಟಾ ಲಿನಿಯೇಜ್, ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳು, ಮತ್ತು ಡೇಟಾ ಭದ್ರತೆ. ಉಳಿದ ನಾಲ್ಕು ಸ್ತಂಭಗಳನ್ನು ಸೇರಿಸುವ ಮೊದಲು, ಸೆಷನ್ 3 ರ ನಿಮ್ಮ ರಿಸ್ಕ್ ರಿಜಿಸ್ಟರ್ ಅನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ. ನೀವು ಗುರುತಿಸಿದ ಡೇಟಾ ಅಪಾಯಗಳಿಗೆ ಸೆಷನ್ 4 ರ ನಾಲ್ಕು ಸ್ತಂಭಗಳು ಹೇಗೆ ಪರಿಹಾರ ನೀಡುತ್ತವೆ ಎಂದು ಯೋಚಿಸಿ.
 
-ಆ connection — risk identification மற்றும் architectural response இடையே — A I governance-இன் core ஆகும். இன்று, நீங்கள் Pillars 5 through 8 உடன் picture ಅನ್ನು complete செய்கிறீர்கள், பின்னர் organisation-இன் full data governance maturity ಅನ್ನು அனைத்து எட்டிலும் assess செய்கிறீர்கள்.
+ಅಪಾಯದ ಗುರುತಿಸುವಿಕೆ ಮತ್ತು ಆರ್ಕಿಟೆಕ್ಚರಲ್ ಪ್ರತಿಕ್ರಿಯೆಯ ನಡುವಿನ ಈ ಸಂಪರ್ಕವೇ A I ಗವರ್ನೆನ್ಸ್‌ನ ತಿರುಳು. ಇಂದು, ನಾವು 5 ರಿಂದ 8 ನೇ ಸ್ತಂಭಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸುತ್ತೇವೆ ಮತ್ತು ಸಂಸ್ಥೆಯ ಸಂಪೂರ್ಣ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಪ್ರಬುದ್ಧತೆಯನ್ನು ಅಳೆಯುತ್ತೇವೆ.
 
-### Pillar 5 — Access Control
+### ಸ್ತಂಭ 5 — ಪ್ರವೇಶ ನಿಯಂತ್ರಣ (Access Control)
 
-Access Control ನನ್ನபது governance architecture, இது only authorised people — authorised roles-இல் — specific data assets access ಮಾಡಲು முடியும் ನನ್ನபதை ensure செய்கிறது, appropriate access level: read, write, modify, delete.
+ಅಧಿಕೃತ ಪಾತ್ರಗಳಲ್ಲಿರುವ ಅಧಿಕೃತ ವ್ಯಕ್ತಿಗಳು ಮಾತ್ರ ನಿರ್ದಿಷ್ಟ ಡೇಟಾ ಸ್ವತ್ತುಗಳನ್ನು ಸರಿಯಾದ ಹಂತದಲ್ಲಿ (Read, Write, Modify, Delete) ಪ್ರವೇಶಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸುವ ಆಡಳಿತಾತ್ಮಕ ಆರ್ಕಿಟೆಕ್ಚರ್ ಇದಾಗಿದೆ.
 
-Access control ನನ್ನபது *"our data is stored securely"* மற்றும் *"only the right people can see and use the right data."* இடையே உள்ள வித்தியாசம். Security (Pillar 4) data ಅನ್ನು external threats-லிருந்து safe வைக்கிறது. Access Control data ಅನ್ನು internal misuse-லிருந்து safe வைக்கிறது — இது statistically அதிக பொதுவானது.
+ಭದ್ರತೆ (ಸ್ತಂಭ 4) ಬಾಹ್ಯ ಬೆದರಿಕೆಗಳಿಂದ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸಿದರೆ, ಪ್ರವೇಶ ನಿಯಂತ್ರಣವು ಆಂತರಿಕ ದುರುಪಯೋಗದಿಂದ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ. ಸಂಖ್ಯಾಶಾಸ್ತ್ರದ ಪ್ರಕಾರ ಆಂತರಿಕ ದುರುಪಯೋಗವೇ ಹೆಚ್ಚು ಸಾಮಾನ್ಯವಾಗಿದೆ.
 
-A I சிஸ்டங்களுக்கு, access control ஒரு specific challenge ರಚಿಸಲುுகிறது: A I model training-ன் போது large volumes of data-க்கு access தேவைப்படுகிறது — production-ல் அதற்கு தேவைப்படாத data. ஒரு fraud detection model five years of transaction history ಅನ್ನು train ಮಾಡಲು தேவைப்படலாம், production-ல் real-time transaction data ಅನ್ನು மட்டுமே தேவைப்படலாம். A I-க்கான Governance-grade access control ನನ್ನபது training access time-limited, scope-limited, மற்றும் logged ஆகிறது.
+A I ವ್ಯವಸ್ಥೆಗಳಲ್ಲಿ ಇದು ವಿಶೇಷ ಸವಾಲು: ತರಬೇತಿಯ ಸಮಯದಲ್ಲಿ A I ಮಾದರಿಗೆ ಬೃಹತ್ ಪ್ರಮಾಣದ ಡೇಟಾದ ಅಗತ್ಯವಿರುತ್ತದೆ, ಆದರೆ ಪ್ರೊಡಕ್ಷನ್ ಸಮಯದಲ್ಲಿ ಕೇವಲ ರಿಯಲ್-ಟೈಮ್ ಡೇಟಾ ಸಾಕು. ಆದ್ದರಿಂದ A I ತರಬೇತಿ ಪ್ರವೇಶವು ಸಮಯ-ಮಿತಿಗೆ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ವ್ಯಾಪ್ತಿಗೆ ಒಳಪಟ್ಟಿರಬೇಕು.
 
-மூன்று practical implementation elements: **role-based access** (access individuals-க்கு ಅಲ್ಲ, roles-க்கு granted — permission drift prevent செய்கிறது); **principle of least privilege** (minimum access required, no more); மற்றும் **access review cadence** (permissions periodically reviewed, minimum annually).
+ಮೂರು ಪ್ರಮುಖ ತತ್ವಗಳು: ಪಾತ್ರ-ಆಧಾರಿತ ಪ್ರವೇಶ (Role-Based Access), ಕನಿಷ್ಠ ಸವಲತ್ತಿನ ತತ್ವ (Principle of Least Privilege), ಮತ್ತು ಆವರ್ತಕ ಪ್ರವೇಶ ಪರಿಶೀಲನೆ.
 
-[BRANCH: "Security மற்றும் Access Control இடையே வித்தியாசம் ಏನು? அவை ஒரே மாதிரி தோன்றுகின்றன."]
+[BRANCH: "ಭದ್ರತೆ ಮತ್ತು ಪ್ರವೇಶ ನಿಯಂತ್ರಣದ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಎರಡೂ ಒಂದೇ ರೀತಿ ಕೇಳಿಸುತ್ತವೆ."]
 → Alternative 1: Analogy
 
-### Pillar 6 — Metadata Management
+### ಸ್ತಂಭ 6 — ಮೆಟಾಡೇಟಾ ನಿರ್ವಹಣೆ (Metadata Management)
 
-Metadata ನನ್ನபது data-பற்றிய data — descriptions, tags, classifications, மற்றும் context, இது ஒரு data asset ಏನು, அதற்கு ಏನು அர்த்தம், மற்றும் அதை எப்படி பயன்படுத்த வேண்டும் ನನ್ನபதை விளக்குகிறது. Metadata Management ನನ್ನபது metadata ಅನ್ನು systematically create, maintain, மற்றும் use செய்வதற்கான governance discipline.
+ಮೆಟಾಡೇಟಾ ಎಂದರೆ ಡೇಟಾದ ಬಗೆಗಿನ ಡೇಟಾ — ವಿವರಣೆಗಳು, ಟ್ಯಾಗ್‌ಗಳು, ವರ್ಗೀಕರಣಗಳು ಮತ್ತು ಸಂದರ್ಭ. ಒಂದು ಡೇಟಾ ಸ್ವತ್ತು ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ಹೇಗೆ ಬಳಸಬೇಕೆಂದು ಇದು ತಿಳಿಸುತ್ತದೆ.
 
-Metadata புரிந்துகொள்ள மிக எளிய வழி: data itself book-இன் contents; metadata library catalog entry — title, author, subject, location, condition. Catalog entry இல்லாமல், book ಅನ್ನು find செய்து use செய்வது difficult ஆகும். Metadata இல்லாமல், scale-ல் data ಅನ್ನು correctly find செய்து use செய்வது impossible ஆகும்.
+ಪುಸ್ತಕದ ಒಳಗಿನ ಅಕ್ಷರಗಳು ಡೇಟಾ ಆದರೆ, ಪುಸ್ತಕದ ಹೆಸರು, ಲೇಖಕ ಮತ್ತು ವಿಷಯವನ್ನು ಹೇಳುವ ಲೈಬ್ರರಿ ಕಾರ್ಡ್ ಮೆಟಾಡೇಟಾ ಆಗಿದೆ.
 
-A I-க்கு metadata ஏன் முக்கியம்:
+A I ಗೆ ಮೆಟಾಡೇಟಾ ಏಕೆ ಮುಖ್ಯ:
+1. **ಶೋಧನೆ (Discovery):** ಮೆಟಾಡೇಟಾ ಸಮೃದ್ಧವಾಗಿದ್ದರೆ ಡೇಟಾ ಸೈಂಟಿಸ್ಟ್‌ಗಳು ಸೂಕ್ತ ಡೇಟಾವನ್ನು ಕೆಲವೇ ಗಂಟೆಗಳಲ್ಲಿ ಹುಡುಕಬಹುದು.
+2. **ವ್ಯಾಖ್ಯಾನ (Interpretation):** ಕಾಲಮ್ ಹೆಸರಿನ ಅರ್ಥವೇನು ಎಂದು ನಿಖರವಾಗಿ ತಿಳಿಯದಿದ್ದರೆ, A I ತಪ್ಪು ವಿಷಯವನ್ನು ಕಲಿಯುತ್ತದೆ.
+3. **ಅನುಸರಣೆ (Compliance):** D P D P Act 2023 ರ ಪ್ರಕಾರ ವೈಯಕ್ತಿಕ ಡೇಟಾ ಯಾವುದು ಎಂದು ಪ್ರತ್ಯೇಕಿಸಲು ಮೆಟಾಡೇಟಾ ಟ್ಯಾಗಿಂಗ್ ಅತ್ಯಗತ್ಯ.
 
-**Discovery:** ஒரு new A I model build ಮಾಡುವபோது, data scientists organisation across relevant data find ಮಾಡಲು வேண்டும். Managed metadata இல்லாமல், அவர்கள் weeks searching செலவிடுகிறார்கள். Metadata-rich Data Catalog உடன், அவர்கள் appropriate data hours-ல் find செய்கிறார்கள்.
+ಮೆಟಾಡೇಟಾ ವೈಫಲ್ಯವು ಅದೃಶ್ಯವಾಗಿರುತ್ತದೆ; ಡೇಟಾ ನಿಶ್ಯಬ್ದವಾಗಿ ದುರುಪಯೋಗವಾಗುತ್ತದೆ ಮತ್ತು A I ಏಕೆ ತಪ್ಪು ಉತ್ತರ ನೀಡುತ್ತಿದೆ ಎಂದು ಯಾರಿಗೂ ತಿಳಿಯುವುದಿಲ್ಲ.
 
-**Interpretation:** "Score" ನನ್ನறு பெயரிடப்பட்ட ஒரு column metadata இல்லாமல் ಯಾವುದುவும் அர்த்தமில்லை: score of what, on what scale, calculated how, as of what date. Misinterpreted data-ல் trained A I wrong outputs produce ಮಾಡಲುும் — data inaccurate ஆக இருந்ததால் ಅಲ್ಲ, A I wrong meaning கற்றுக்கொண்டதால்.
+### ಸ್ತಂಭ 7 — ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್ (Compliance Tracking)
 
-**Compliance:** D P D P Act 2023-ன் கீழ், organisations ಯಾವ data personal data ஆக உள்ளது ನನ್ನறு தெரிந்திருக்க வேண்டும். Metadata classification — tagging ஒவ்வொரு data asset ಅನ್ನು personal/non-personal, sensitive/non-sensitive ನನ್ನறு — organisations D P D P Act compliance scale-ல் manage செய்வது எப்படி.
+ಎಲ್ಲಾ ಡೇಟಾ ಪ್ರಕ್ರಿಯೆಗಳು — A I ತರಬೇತಿ, ಇನ್‌ಫರೆನ್ಸ್ ಮತ್ತು ಡೇಟಾ ವರ್ಗಾವಣೆಗಳು — ಅನ್ವಯವಾಗುವ ಕಾನೂನುಗಳು ಮತ್ತು ಆಂತರಿಕ ನೀತಿಗಳಿಗೆ ಅನುಗುಣವಾಗಿವೆಯೇ ಎಂದು ನಿರಂತರವಾಗಿ ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ದಾಖಲಿಸುವುದು.
 
-Metadata Management பெரும்பாலும் least glamorous pillar — அதன் failures invisible. Metadata missing ஆக ಇರುತ್ತದೆபோது, data silently misused ஆகிறது. A I wrong outputs produce செய்கிறது மற்றும் ಯಾರಿಗೆம் தெரியாது ஏன். Metadata failure-இன் invisibility தான் அதை dangerous ஆக்குகிறது.
+ಅನುಸರಣೆ ಎಂಬುದು ಒಂದು ದಿನದ ಕೆಲಸವಲ್ಲ. ಅದು ನಿರಂತರ ಪ್ರಕ್ರಿಯೆ. 
 
-### Pillar 7 — Compliance Tracking
+ಪ್ರಮುಖ ಅಂಶಗಳು: ಪ್ರಕ್ರಿಯೆ ದಾಖಲೆಗಳು (Records of Processing Activities), ನಿಯಂತ್ರಕ ಬದಲಾವಣೆಗಳ ಮೇಲ್ವಿಚಾರಣೆ, ಮತ್ತು ಸಮ್ಮತಿ ನಿರ್ವಹಣೆ (Consent Management).
 
-Compliance Tracking ನನ್ನபது governance process, இது அனைத்து data processing activities — A I training, inference, மற்றும் data flows உட்பட — applicable laws, regulations, மற்றும் internal policies ಅನ್ನು comply செய்கின்றனவா ನನ್ನபதை monitor செய்கிறது, மற்றும் regulatory inspection-க்காக ಆ compliance ಅನ್ನು document செய்கிறது.
+D P D P Act 2023 ರ ಅಡಿಯಲ್ಲಿ ಡೇಟಾ ಪ್ರೊಟೆಕ್ಷನ್ ಬೋರ್ಡ್ 250 ಕೋಟಿ ರೂಪಾಯಿಗಳವರೆಗೆ ದಂಡ ವಿಧಿಸಬಹುದು. ಮಂಡಳಿಯು ಕೇಳಿದಾಗ ದಾಖಲೆಗಳನ್ನು ಒದಗಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ಅದು ಸ್ತಂಭ 7 ರ ನೇರ ವೈಫಲ್ಯ.
 
-Compliance ஒரு single moment ಅಲ್ಲ. அது continuous state, monitor செய்யப்படவும் demonstrate செய்யப்படவும் வேண்டும். Day 1-ல் compliant ஆன ஒரு organisation 18 மாதங்கள் பிறகு compliant இல்லாமல் இருக்கலாம் — regulations change ஆகலாம், data flows expand ஆகலாம், அல்லது new processing activities compliance review இல்லாமல் add செய்யப்படலாம்.
+### ಸ್ತಂಭ 8 — ಆಡಿಟ್ ಲಾಗ್‌ಗಳು (Audit Logs)
 
-Key components: **processing records** (D P D P Act 2023-ன் கீழ், organisations personal data processed ஆனது எது, ಯಾವ purpose-க்கு, ಯಾವ legal basis-உடன் ನನ್ನபதன் records maintain ಮಾಡಲು வேண்டும்); **regulatory change monitoring** (laws change ஆகின்றன — compliance tracking change governance modifications தேவைப்படலாம் ನನ್ನறு flags செய்கிறது); **policy adherence monitoring** (internal A I governance policies tracked ಮಾಡಲು வேண்டும்); மற்றும் **consent management** (D P D P Act-covered A I-க்கு — consent கொடுக்கப்பட்டது, அது எதை cover செய்தது, அது withdrawn ஆனதா ನನ್ನபதை track செய்வது).
+ಡೇಟಾ ಅಥವಾ A I ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ತೆಗೆದುಕೊಂಡ ಪ್ರತಿಯೊಂದು ಕ್ರಿಯೆಯ ಸಂಪೂರ್ಣ, ತಿದ್ದಲು ಸಾಧ್ಯವಾಗದ ದಾಖಲೆಗಳು (Tamper-evident records) — ಯಾರು ಪ್ರವೇಶಿಸಿದರು, ಯಾವಾಗ ಪ್ರವೇಶಿಸಿದರು, ಏನು ಮಾಡಿದರು ಮತ್ತು ಅದರ ಫಲಿತಾಂಶವೇನು.
 
-D P D P Act 2023 penalty powers உடன் Data Protection Board establish செய்கிறது. Non-compliance ₹250 crore வரை penalties attract செய்யலாம். Board-ஆல் கேட்கப்படும் போது processing activities-இன் records produce ಮಾಡಲು முடியாத ஒரு organisation-இடம் Pillar 7 இல்லை. Penalty compliance failure itself-க்கு இருக்கலாம் — அல்லது compliance demonstrate ಮಾಡಲು முடியாமைக்கும்.
+ಆಡಿಟ್ ಲಾಗ್‌ಗಳಿಲ್ಲದೆ, ಪ್ರತಿಯೊಂದು ಗವರ್ನೆನ್ಸ್ ಹೇಳಿಕೆಯೂ ಕೇವಲ ಮಾತಾಗಿರುತ್ತದೆ. ಆಡಿಟ್ ಲಾಗ್‌ಗಳೊಂದಿಗೆ, ಅದು ಸಾಕ್ಷ್ಯಧಾರಿತವಾಗುತ್ತದೆ.
 
-### Pillar 8 — Audit Logs
+A I ಗಾಗಿ ಆಡಿಟ್ ಲಾಗ್‌ಗಳು ಏನನ್ನು ದಾಖಲಿಸಬೇಕು: ಡೇಟಾ ಪ್ರವೇಶ ಲಾಗ್‌ಗಳು, ನಿರ್ಧಾರ ಲಾಗ್‌ಗಳು (ಇನ್‌ಪುಟ್, ಮಾದರಿ ಆವೃತ್ತಿ, ಕಾನ್ಫಿಡೆನ್ಸ್ ಸ್ಕೋರ್, ಹ್ಯೂಮನ್ ಓವರ್‌ಸೈಟ್), ಬದಲಾವಣೆ ಲಾಗ್‌ಗಳು ಮತ್ತು ಘಟನೆ ಲಾಗ್‌ಗಳು (Incidents).
 
-Audit Logs ನನ್ನபது data அல்லது A I சிஸ்டத்தில் எடுக்கப்பட்ட ஒவ்வொரு action-இன் comprehensive, tamper-evident records — who accessed what data, when, what they did with it, மற்றும் what the outcome was. Audit logs governance visibility layer, இது மற்ற அனைத்து pillars-ஐயும் verifiable ஆக்குகிறது.
-
-Audit logs இல்லாமல், மற்ற ஒவ்வொரு governance claim ஒரு assertion. Audit logs உடன், governance claims evidence-based ஆகும். வித்தியாசம் matters ஒரு regulator audit ಮಾಡುವபோது, ஒரு customer decision challenge ಮಾಡುವபோது, ஒரு internal investigation required ಆಗಿದೆபோது, அல்லது litigation occurs ಆಗಿದೆபோது.
-
-A I சிஸ்டங்களுக்கு audit logs capture ಮಾಡಲು வேண்டியவை: **data access logs** (A I சிஸ்டத்தின் ஒவ்வொரு query); **decision logs** (ஒவ்வொரு consequential A I decision — inputs, model version, output, confidence score, human oversight action); **change logs** (model, training data, அல்லது governance policies-க்கு ஒவ்வொரு modification); **incident logs** (ஒவ்வொரு anomaly, escalation, governance exception); மற்றும் **retention requirements** (D P D P Act மற்றும் R B I போன்ற sector regulations-ன் கீழ், specific retention periods apply ಮಾಡುತ್ತವೆ).
-
-[BRANCH: "Audit Logs ஏன் so special? மற்ற pillars-இலிருந்து எது அதை வேறுபடுத்துகிறது?"]
+[BRANCH: "ಆಡಿಟ್ ಲಾಗ್‌ಗಳು ಏಕೆ ಅಷ್ಟು ವಿಶೇಷ? ಇತರ ಸ್ತಂಭಗಳಿಗಿಂತ ಅದು ಹೇಗೆ ಭಿನ್ನವಾಗಿದೆ?"]
 → Alternative 2: ELI5
 
-### Eight Pillars Integrated System ஆக
+### ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯಾಗಿ ಎಂಟು ಸ್ತಂಭಗಳು (The Eight Pillars as an Integrated System)
 
-நீங்கள் இப்போது அனைத்து எட்டு pillars-ஐயும் வைத்திருக்கிறீர்கள். முக்கியமானது: அவை checklist ಅಲ್ಲ. அவை integrated system. ಯಾವ ஒரு pillar-இலும் gap மற்ற pillars across vulnerabilities propagate ಮಾಡಲುும்.
+ನೀವು ಈಗ ಎಲ್ಲಾ ಎಂಟು ಸ್ತಂಭಗಳನ್ನು ಹೊಂದಿದ್ದೀರಿ. ಇವು ಕೇವಲ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಅಲ್ಲ — ಇವು ಪರಸ್ಪರ ಹೆಣೆದುಕೊಂಡಿರುವ ಸಮಗ್ರ ವ್ಯವಸ್ಥೆ. ಯಾವುದಾದರೂ ಒಂದು ಸ್ತಂಭದಲ್ಲಿ ಲೋಪವಿದ್ದರೆ ಅದು ಇಡೀ ವ್ಯವಸ್ಥೆಯನ್ನು ಬಾಧಿಸುತ್ತದೆ.
 
-இப்படி யோசித்துப் பாருங்கள்: உங்களிடம் excellent data quality processes (Pillar 3) இருக்கலாம், ஆனால் quality checks performed-இன் audit logs இல்லை ನನ್ನறால், ಆ checks happened ನನ್ನறு demonstrate ಮಾಡಲು முடியாது. உங்கள் A I model only authorised data access செய்தது (Pillar 5) ನನ್ನறு claim செய்யலாம், ஆனால் every data access showing logs இல்லாமல், ಆ claim unverifiable ஆகும். உங்களிடம் great data catalog (Pillar 1) இருக்கலாம், ஆனால் data ಏನು அர்த்தம் ನನ್ನறு explaining metadata (Pillar 6) இல்லாமல், catalog just a list of names ஆகும்.
+ಉದಾಹರಣೆಗೆ, ಅತ್ಯುತ್ತಮ ಗುಣಮಟ್ಟ ತಪಾಸಣೆ ಇರಬಹುದು (ಸ್ತಂಭ 3), ಆದರೆ ಅದರ ಆಡಿಟ್ ಲಾಗ್ ಇಲ್ಲದಿದ್ದರೆ ಅದನ್ನು ಸಾಬೀತುಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅತ್ಯುತ್ತಮ ಕ್ಯಾಟಲಾಗ್ ಇರಬಹುದು (ಸ್ತಂಭ 1), ಆದರೆ ಮೆಟಾಡೇಟಾ ಇಲ್ಲದಿದ್ದರೆ ಅದು ಕೇವಲ ಹೆಸರುಗಳ ಪಟ್ಟಿಯಾಗುತ್ತದೆ.
 
-Pillar 8 — Audit Logs — மற்ற அனைத்து pillars-ஐயும் verifiable ஆக்குவது. மற்ற ஒவ்வொரு pillar ಸರಿயானதை செய்வது பற்றியது. Pillar 8 ಸರಿயானதை செய்தீர்கள் ನನ್ನறு proving பற்றியது.
+ಸ್ತಂಭ 8 — ಆಡಿಟ್ ಲಾಗ್‌ಗಳು — ಇತರ ಎಲ್ಲಾ ಸ್ತಂಭಗಳನ್ನು ಪರಿಶೀಲಿಸಬಹುದಾದಂತೆ (Verifiable) ಮಾಡುತ್ತದೆ. ಇತರ ಏಳು ಸ್ತಂಭಗಳು ಸರಿಯಾದ ಕೆಲಸ ಮಾಡುವುದರ ಬಗ್ಗೆ ಹೇಳಿದರೆ, ಎಂಟನೇ ಸ್ತಂಭವು ನೀವು ಸರಿಯಾದ ಕೆಲಸ ಮಾಡಿದ್ದೀರಿ ಎಂದು ಸಾಬೀತುಪಡಿಸುತ್ತದೆ.
 
-[BRANCH: "ಯಾವ pillar ಅನ್ನು முதலில் fix ಮಾಡಲು priority செய்வது? ஒன்றை மட்டும் ಮಾಡಲು முடிந்தால், எது?"]
+[BRANCH: "ಯಾವ ಸ್ತಂಭವನ್ನು ಮೊದಲು ಸರಿಪಡಿಸಬೇಕು? ಕೇವಲ ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಬೇಕಾದರೆ ಯಾವುದನ್ನು ಆರಿಸಬೇಕು?"]
 → Alternative 3: Examples
 
-### Closing — What to Think About Before Session 6
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 6 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-நீங்கள் இப்போது complete Eight Pillars வைத்திருக்கிறீர்கள். Sessions 4 மற்றும் 5 ஒன்றாக, ஒவ்வொரு A I governance practitioner-ம் use ಮಾಡಲುும் data governance vocabulary ಅನ್ನು உங்களுக்கு கொடுத்துள்ளன — மற்றும் ஒவ்வொரு Indian regulator-ம் இப்போது தொடங்கி required செய்கிறது.
+ಸೆಷನ್ 4 ಮತ್ತು 5 ರ ಮೂಲಕ ನೀವು ಸಂಪೂರ್ಣ ಎಂಟು ಸ್ತಂಭಗಳ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಪರಿಕಲ್ಪನೆಯನ್ನು ಕಲಿತಿದ್ದೀರಿ. ಭಾರತೀಯ ನಿಯಂತ್ರಕರಾದ R B I, I R D A I, S E B I ಮತ್ತು D P D P Act ಇವುಗಳನ್ನು ಕಡ್ಡಾಯಗೊಳಿಸುತ್ತಿವೆ.
 
-மூன்று questions:
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
 
-1. Pillar 8 (Audit Logs) other seven pillars-இலிருந்து architecturally எப்படி வேறுபட்டது?
-2. ஒரு company regulator-க்கு சொல்கிறது: "We comply with D P D P Act requirements for all our A I processing." Regulator records of processing activities கேட்கிறார். அவர்களிடம் அது இல்லை. ಯಾವ pillar fail ஆனது, consequence ಏನು?
-3. Access Control மற்றும் principle of least privilege இடையே உள்ள தொடர்பு ಏನು? A I-specific example ஒன்று கொடுங்கள்.
+1. ಆರ್ಕಿಟೆಕ್ಚರಲ್ ಆಗಿ ಸ್ತಂಭ 8 (ಆಡಿಟ್ ಲಾಗ್‌ಗಳು) ಇತರ ಏಳು ಸ್ತಂಭಗಳಿಗಿಂತ ಹೇಗೆ ಭಿನ್ನವಾಗಿದೆ?
+2. ಕಂಪನಿಯು "ನಾವು D P D P ನಿಯಮ ಪಾಲಿಸುತ್ತೇವೆ" ಎಂದು ಹೇಳುತ್ತದೆ, ಆದರೆ ಪ್ರಕ್ರಿಯೆ ದಾಖಲೆಗಳನ್ನು ತೋರಿಸಲು ವಿಫಲವಾಗುತ್ತದೆ. ಯಾವ ಸ್ತಂಭ ವಿಫಲವಾಯಿತು ಮತ್ತು ಅದರ ಪರಿಣಾಮವೇನು?
+3. ಪ್ರವೇಶ ನಿಯಂತ್ರಣ ಮತ್ತು ಕನಿಷ್ಠ ಸವಲತ್ತಿನ ತತ್ವದ ನಡುವಿನ ಸಂಬಂಧವೇನು?
 
-Session 6-க்கு முன்: இன்றைய full Eight Pillars maturity assessment ಅನ್ನು பாருங்கள். A I deployment journey-ல் ஒவ்வொரு pillar-ம் relevant ஆகும் இடத்தைப் பற்றி யோசிக்கவும். Data Quality Build-ன் போது அதிகம் important ஆகிறதா அல்லது Operate-ன் போது? Compliance Tracking Plan-ன் போது அதிகம் important ஆகிறதா அல்லது Deploy-ன் போது? உங்கள் thinking ಅನ್ನು கொண்டு வாருங்கள்.
+ಸೆಷನ್ 6 ರಲ್ಲಿ ನಾವು A I ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್ ಕಲಿಯಲಿದ್ದೇವೆ!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Security மற்றும் Access Control இடையே வித்தியாசம் ಏನು? அவை ஒரே மாதிரி தோன்றுகின்றன."
-> **Purpose:** bank analogy பயன்படுத்தி Security மற்றும் Access Control இடையே வித்தியாசத்தை விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಭದ್ರತೆ ಮತ್ತು ಪ್ರವೇಶ ನಿಯಂತ್ರಣದ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಎರಡೂ ಒಂದೇ ರೀತಿ ಕೇಳಿಸುತ್ತವೆ."  
+> **ಉದ್ದೇಶ:** ಬ್ಯಾಂಕಿನ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಭದ್ರತೆ ಮತ್ತು ಪ್ರವೇಶ ನಿಯಂತ್ರಣವನ್ನು ಪ್ರತ್ಯೇಕಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு bank-ஐப் போல யோசித்துப் பாருங்கள்.
+ಒಂದು ಬ್ಯಾಂಕ್ ಅನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ.
 
-**Data Security (Pillar 4)** vault. இது bank-இன் assets outsiders — robbers, thieves, natural disasters — லிருந்து protect செய்கிறது. Vault-ல் thick walls, encryption, alarms ಇವೆ. அதன் வேலை unauthorised people ಅನ್ನು உள்ளே வராமல் தடுப்பது.
+**ಡೇಟಾ ಭದ್ರತೆ (ಸ್ತಂಭ 4)** ಎಂಬುದು ಬ್ಯಾಂಕಿನ ದೊಡ್ಡ ಖಜಾನೆ (Vault) ಇದ್ದಂತೆ. ಇದು ಹೊರಗಿನ ಕಳ್ಳರು ಮತ್ತು ದರೋಡೆಕೋರರಿಂದ ಬ್ಯಾಂಕನ್ನು ರಕ್ಷಿಸುತ್ತದೆ. ಖಜಾನೆಯು ದಪ್ಪ ಗೋಡೆಗಳು ಮತ್ತು ಅಲಾರಾಂಗಳನ್ನು ಹೊಂದಿರುತ್ತದೆ. ಅನಧಿಕೃತ ವ್ಯಕ್ತಿಗಳು ಒಳಗೆ ಬರದಂತೆ ತಡೆಯುವುದು ಇದರ ಕೆಲಸ.
 
-**Access Control (Pillar 5)** keycard system. நீங்கள் building ಗೆள் வந்த பிறகு, நீங்கள் ಯಾವ rooms உள்ளே செல்ல முடியும்? Vault திறக்க முடியுமா? Loan approve ಮಾಡಲು முடியுமா? Keycard system ஒவ்வொரு ஊழியருக்கும் access ಅನ್ನು limit செய்கிறது — teller cash register ಅನ್ನು access ಮಾಡಲು முடியும், vault access ಮಾಡಲು முடியாது. Manager vault access ಮಾಡಲು முடியும், customer accounts access ಮಾಡಲು முடியாது.
+**ಪ್ರವೇಶ ನಿಯಂತ್ರಣ (ಸ್ತಂಭ 5)** ಎಂಬುದು ಕೀ-ಕಾರ್ಡ್ ವ್ಯವಸ್ಥೆ ಇದ್ದಂತೆ. ಒಮ್ಮೆ ನೀವು ಬ್ಯಾಂಕ್ ಒಳಗೆ ಬಂದ ನಂತರ, ನೀವು ಯಾವ ಕೋಣೆಯನ್ನು ಪ್ರವೇಶಿಸಬಹುದು? ನೀವು ಸಾಲಗಳನ್ನು ಮಂಜೂರು ಮಾಡಬಹುದೇ? ಗ್ರಾಹಕರ ಖಾತೆ ಬ್ಯಾಲೆನ್ಸ್ ನೋಡಬಹುದೇ? ಸಂಸ್ಥೆಯ ಒಳಗಿರುವ ಪ್ರತಿಯೊಬ್ಬ ವ್ಯಕ್ತಿಯು ಏನನ್ನು ನೋಡಬಹುದು ಮತ್ತು ಏನು ಮಾಡಬಹುದು ಎಂಬುದನ್ನು ಪ್ರವೇಶ ನಿಯಂತ್ರಣ ನಿರ್ಧರಿಸುತ್ತದೆ.
 
-Security மற்றும் Access Control இடையே ಪ್ರಮುಖ வித்தியாசம்: Security outsiders ಅನ್ನು வெளியே வைக்கிறது. Access Control insiders ಅನ್ನು control செய்கிறது. ஒரு bank-இன் vault perfectly secure ஆக இருக்கலாம் — thick walls, encryption, alarms — ஆனால் அதில் வேலை செய்பவர்கள் unauthorised access செய்தால், data breach நடக்கும்.
+ಬ್ಯಾಂಕುಗಳಲ್ಲಿ ಹೆಚ್ಚಿನ ಹಗರಣಗಳು ಹೊರಗಿನ ದರೋಡೆಯಿಂದಾಗುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಅಧಿಕಾರ ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳುವ ಆಂತರಿಕ ಉದ್ಯೋಗಿಗಳಿಂದ ಆಗುತ್ತವೆ!
 
-A I சிஸ்டங்களுக்கு, இது மிகவும் முக்கியம். Data Security A I ಗೆத் தேவையான data ಅನ್ನು external hackers-லிருந்து protect செய்கிறது. Access Control A I model training data ಅನ್ನು internal misuse-லிருந்து protect செய்கிறது — உள்ளே வேலை செய்பவர்கள் training data extract ಮಾಡಲು முடியாது, production data unauthorised modify ಮಾಡಲು முடியாது.
-
-Statistics-ல் internal threats external threats விட அதிகம். Access Control ಆ உள்ளிருக்கும் ஆபத்தை address செய்கிறது. அதனால்தான் Pillar 5 Pillar 4-இலிருந்து வேறுபட்டது — அது வெவ்வேறு controls, வெவ்வேறு governance requirements, மற்றும் வெவ்வேறு compliance obligations தேவைப்படுகிறது.
+A I ನಲ್ಲೂ ಅಷ್ಟೇ: ಭದ್ರತೆಯು ತರಬೇತಿ ಡೇಟಾವನ್ನು ಹ್ಯಾಕರ್‌ಗಳಿಂದ ರಕ್ಷಿಸಿದರೆ, ಪ್ರವೇಶ ನಿಯಂತ್ರಣವು A I ಮಾದರಿಯು ತನಗೆ ಅಗತ್ಯವಿರುವ ಡೇಟಾವನ್ನು ಮಾತ್ರ ನೋಡುವಂತೆ ಮಾಡುತ್ತದೆ.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Audit Logs ஏன் so special? மற்ற pillars-இலிருந்து எது அதை வேறுபடுத்துகிறது?"
-> **Purpose:** Audit Logs ಅನ್ನು ஏன் special ஆக்குகிறது ನನ್ನபதை simplest வகையில் விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಆಡಿಟ್ ಲಾಗ್‌ಗಳು ಏಕೆ ಅಷ್ಟು ವಿಶೇಷ? ಇತರ ಸ್ತಂಭಗಳಿಗಿಂತ ಅದು ಹೇಗೆ ಭಿನ್ನವಾಗಿದೆ?"  
+> **ಉದ್ದೇಶ:** ಆಡಿಟ್ ಲಾಗ್‌ಗಳ ವಿಶಿಷ್ಟತೆಯನ್ನು ಸರಳವಾಗಿ ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-சரி, super simple பதிப்பு. மற்ற ஏழு pillars ಏನು ಮಾಡುತ್ತವೆ ನನ್ನறு பாருங்கள்:
+ಇದನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಅತ್ಯಂತ ಸರಳ ಮಾರ್ಗ ಇಲ್ಲಿದೆ:
 
-Pillar 1 (Data Catalog) data ಅನ್ನು வைத்திருக்கிறது. Pillar 2 (Lineage) data எப்படி வந்தது ನನ್ನறு கூறுகிறது. Pillar 3 (Quality) data நல்லதாக உள்ளதா ನನ್ನறு ಸರಿபார்க்கிறது. Pillar 4 (Security) data ಅನ್ನು protect செய்கிறது. Pillar 5 (Access Control) யார் data ಅನ್ನು access ಮಾಡಲು முடியும் ನನ್ನறு கட்டுப்படுத்துகிறது. Pillar 6 (Metadata) data ಏನು அர்த்தம் ನನ್ನறு விளக்குகிறது. Pillar 7 (Compliance) rules follow செய்கிறதா ನನ್ನறு கண்காணிக்கிறது.
+ಮೊದಲ ಏಳು ಸ್ತಂಭಗಳು ಸರಿಯಾದ ಕೆಲಸವನ್ನು **ಮಾಡುವುದರ** ಬಗ್ಗೆ ಹೇಳುತ್ತವೆ:
+- ಕ್ಯಾಟಲಾಗ್: ಡೇಟಾವನ್ನು ಪಟ್ಟಿ ಮಾಡುವುದು
+- ಲಿನಿಯೇಜ್: ಮೂಲವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದು
+- ಗುಣಮಟ್ಟ: ದೋಷರಹಿತವಾಗಿದೆಯೇ ಎಂದು ಪರೀಕ್ಷಿಸುವುದು
+- ಭದ್ರತೆ: ಸುರಕ್ಷಿತವಾಗಿಡುವುದು
+- ಪ್ರವೇಶ ನಿಯಂತ್ರಣ: ಯಾರು ನೋಡಬಹುದು ಎಂದು ಮಿತಿಗೊಳಿಸುವುದು
+- ಮೆಟಾಡೇಟಾ: ಅರ್ಥವನ್ನು ಲೇಬಲ್ ಮಾಡುವುದು
+- ಅನುಸರಣೆ: ನಿಯಮಗಳನ್ನು ಪಾಲಿಸುವುದು
 
-அனைத்தும் "செய்வது" பற்றியவை.
+ಆದರೆ ಎಂಟನೇ ಸ್ತಂಭ — ಆಡಿಟ್ ಲಾಗ್‌ಗಳು — ನೀವು ಸರಿಯಾದ ಕೆಲಸ ಮಾಡಿದ್ದೀರಿ ಎಂದು **ಸಾಬೀತುಪಡಿಸುವುದರ** ಬಗ್ಗೆ ಹೇಳುತ್ತದೆ!
 
-Audit Logs வேறுபட்டது. அது "நீங்கள் செய்தீர்கள்" ನನ್ನபதை காட்டுகிறது.
-
-உங்கள் bank account statement போல யோசித்துப் பாருங்கள். Account statement-இல் bank ಅನ್ನು நம்ப வைப்ಉತ್ತರலை — அது நிகழ்ந்ததை காட்டுகிறது: நீங்கள் ಏನು பணம் செலவழித்தீர்கள், எப்போது, எதற்காக. Audit Logs data and A I சிஸ்டங்களுக்கு அதே போல் — அவை happened ನನ್ನறு காட்டுகின்றன, நம்பவைப்ಉತ್ತರலை.
-
-Audit Logs இல்லாமல், ஒவ்வொரு governance claim ஒரு assertion. "We have good data quality" — நம்புங்கள். "Our A I only authorised data access செய்கிறது" — நம்புங்கள். "We comply with D P D P Act" — நம்புங்கள்.
-
-Audit Logs உடன், governance claims evidence-based ஆகும். "Here are the quality checks logs — they happened every quarter." "Here are the access logs — only authorised users accessed data." "Here are the compliance records — D P D P Act requirements met."
-
-ಅದುதான் வித்தியாசம். மற்ற pillars ಸರಿயானதை செய்வது பற்றியவை. Audit Logs அதை செய்தீர்கள் ನನ್ನறு proving பற்றியது. Regulators, auditors, மற்றும் courts evidence விரும்புகின்றன — assertions ಅಲ್ಲ. Audit Logs evidence கொடுக்கிறது. அதனால்தான் அது special.
+ನೀವು ಶಿಕ್ಷಕರಿಗೆ "ನಾನು ಎಲ್ಲಾ ಹೋಮ್‌ವರ್ಕ್ ಮಾಡಿದ್ದೇನೆ" ಎಂದು ಹೇಳಿದರೆ ಸಾಲದು, ನೀವು ನೋಟ್‌ಬುಕ್ ತೋರಿಸಿ ಸಾಬೀತುಪಡಿಸಬೇಕು. ಅದೇ ಆಡಿಟ್ ಲಾಗ್. ನಿಯಂತ್ರಕರು ಬಂದಾಗ "ನಾವು ನಿಯಮ ಪಾಲಿಸುತ್ತೇವೆ" ಎಂಬ ಕೇವಲ ಮಾತು ಸಾಲದು, ಸಾಕ್ಷ್ಯ ಬೇಕು. ಆ ಸಾಕ್ಷ್ಯವೇ ಆಡಿಟ್ ಲಾಗ್!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "ಯಾವ pillar ಅನ್ನು முதலில் fix ಮಾಡಲು priority செய்வது? ஒன்றை மட்டும் ಮಾಡಲು முடிந்தால், எது?"
-> **Purpose:** pillars எப்படி priority செய்யப்படுகின்றன ನನ್ನபதற்கான worked examples
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಯಾವ ಸ್ತಂಭವನ್ನು ಮೊದಲು ಸರಿಪಡಿಸಬೇಕು? ಕೇವಲ ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಬೇಕಾದರೆ ಯಾವುದನ್ನು ಆರಿಸಬೇಕು?"  
+> **ಉದ್ದೇಶ:** ವಿವಿಧ ಸನ್ನಿವೇಶಗಳಲ್ಲಿ ಸ್ತಂಭಗಳ ಆದ್ಯತೆ ನೀಡುವ ತರ್ಕ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-மூன்று scenarios கொடுப்பேன், மற்றும் ஒவ்வொன்றிலும் ಯಾವ pillar first fix செய்யப்பட வேண்டும்:
+ಮೂರು ವಿಭಿನ್ನ ಸನ್ನಿವೇಶಗಳನ್ನು ನೋಡೋಣ:
 
-**Scenario 1: Startup, Zero Governance, First A I Deployment.**
-நீங்கள் ஒரு startup, ಯಾವ governance இல்லை, first A I deployment. Resources limited. ಯಾವ pillar first?
+**ಸನ್ನಿವೇಶ 1: ಗ್ರಾಹಕರ ಡೇಟಾ ಬಳಸುವ ಹೊಸ ಸ್ಟಾರ್ಟಪ್:**
+ಮೊದಲ ಆದ್ಯತೆ: **ಸ್ತಂಭ 4 (ಡೇಟಾ ಭದ್ರತೆ)** — ಕಂಪನಿ ಎಷ್ಟೇ ಚಿಕ್ಕದಾಗಿದ್ದರೂ D P D P Act ಮೊದಲ ದಿನದಿಂದಲೇ ಅನ್ವಯಿಸುತ್ತದೆ. ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಕಡ್ಡಾಯ.
+ಎರಡನೇ ಆದ್ಯತೆ: **ಸ್ತಂಭ 2 (ಡೇಟಾ ಲಿನಿಯೇಜ್)** — ಡೇಟಾ ಹರಿದುಹೋದ ನಂತರ ಇತಿಹಾಸವನ್ನು ಮರುಸೃಷ್ಟಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.
 
-**Answer: Pillar 8 — Audit Logs.** மற்ற எதையும் விட முதலில் audit logs வைத்திருக்கவும். காரணம்: audit logs retrospectively build ಮಾಡಲು முடியாது — நடந்தது நடந்தது. ஆனால் மற்ற pillars build செய்யலாம். Data Catalog தொடங்கும் இடத்தில் data ಅನ್ನು குறைவாக வைத்து catalog செய்யலாம். Lineage partial ஆக இருக்கலாம். Quality checks basic ஆக இருக்கலாம். ஆனால் audit logs — ஒவ்வொரு action recorded ஆக வேண்டும். First deployment முதல் logs இல்லாமல், பின்னர் compliance demonstrate ಮಾಡಲು முடியாது.
+**ಸನ್ನಿವೇಶ 2: ಕ್ರೆಡಿಟ್ ಸ್ಕೋರಿಂಗ್ A I ತರುತ್ತಿರುವ ಬ್ಯಾಂಕ್:**
+ಮೊದಲ ಆದ್ಯತೆ: **ಸ್ತಂಭ 7 (ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್)** — R B I ನಿಯಮಗಳು ತಕ್ಷಣ ಅನ್ವಯಿಸುತ್ತವೆ. ಪ್ರಕ್ರಿಯೆ ದಾಖಲೆಗಳಿಲ್ಲದೆ ನಿಯಂತ್ರಕ ದಂಡ ಕಟ್ಟಿಟ್ಟ ಬುತ್ತಿ.
+ಎರಡನೇ ಆದ್ಯತೆ: **ಸ್ತಂಭ 8 (ಆಡಿಟ್ ಲಾಗ್‌ಗಳು)** — R B I ಪ್ರತಿಯೊಂದು ನಿರ್ಧಾರದ ದಾಖಲೆಯನ್ನು ಕೇಳುತ್ತದೆ.
 
-**Scenario 2: Bank, A I Deployment, Audit Trail Missing.**
-நீங்கள் ஒரு bank, A I deployment-இல், regulator audit trail கேட்கிறார். உங்களிடம் அது இல்லை. ಯಾವ pillar first fix ಮಾಡಲು?
+**ಸನ್ನಿವೇಶ 3: ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟಕ್ಕೆ ವಿಸ್ತರಿಸುತ್ತಿರುವ ಹೆಲ್ತ್‌ಕೇರ್ ಕಂಪನಿ:**
+ಮೊದಲ ಆದ್ಯತೆ: **ಸ್ತಂಭ 7 (ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್)** — E U A I Act ನ ಕಠಿಣ ತಾಂತ್ರಿಕ ದಾಖಲಾತಿ ಅಗತ್ಯವಿದೆ.
 
-**Answer: Pillar 8 — Audit Logs, immediately.** ஆனால் அது retrospectively build ಮಾಡಲು முடியாது. எனவே immediate fix: deployment halt. Governance architecture விட deployment அதிகம் important ಅಲ್ಲ. Audit trail இல்லாமல் A I deploy ಮಾಡಲು முடியாது — regulator requirements மற்றும் risk management basic principles இரண்டும். Audit Logs வைத்த பிறகு, deployment resume.
-
-**Scenario 3: Company, D P D P Act Compliance Gap.**
-ஒரு company-க்கு D P D P Act compliance gap. Processing records இல்லை, consent management இல்லை. ಯಾವ pillar first?
-
-**Answer: Pillar 7 — Compliance Tracking.** காரணம்: Pillar 7 compliance demonstration-க்கான process. Processing records D P D P Act-இன் legal requirement. Consent management compliance tracking-இன் component. First fix: processing activities-இன் records create செய்யவும் — what data, what purpose, what legal basis. Second fix: consent management system build செய்யவும். Third fix: regulatory change monitoring add செய்யவும்.
-
-Priority-இன் principle: **audit logs retrospectively build ಮಾಡಲು முடியாது — அவை தொடங்கும் இடத்தில் தொடங்கவும். Compliance tracking immediate legal obligations-க்கு address செய்கிறது — அவை முதலில் செய்யப்பட வேண்டும்.**
+ಆದ್ಯತೆಯ ಸುವರ್ಣ ನಿಯಮ: **ಕಾನೂನು ಬಾಧ್ಯತೆಗಳಿಗೆ ಮೊದಲ ಆದ್ಯತೆ, ನಂತರ ಹಿಂತಿರುಗಿಸಲಾಗದ ನಷ್ಟ ತಡೆಗಟ್ಟುವಿಕೆ, ನಂತರ ಪರಿಶೀಲನೆ!**
 
 ---
 
@@ -183,9 +173,9 @@ Priority-இன் principle: **audit logs retrospectively build ಮಾಡಲು
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Security மற்றும் Access Control இடையே வித்தியாசம் ಏನು? அவை ஒரே மாதிரி தோன்றுகின்றன." | After Pillar 5 — before Pillar 6 | Alt 1: Analogy |
-| 2 | "Audit Logs ஏன் so special? மற்ற pillars-இலிருந்து எது அதை வேறுபடுத்துகிறது?" | After Pillar 8 — before Integrated System | Alt 2: ELI5 |
-| 3 | "ಯಾವ pillar ಅನ್ನು முதலில் fix ಮಾಡಲು priority செய்வது? ஒன்றை மட்டும் ಮಾಡಲು முடிந்தால், எது?" | After Integrated System — before Closing | Alt 3: Examples |
+| 1 | "ಭದ್ರತೆ ಮತ್ತು ಪ್ರವೇಶ ನಿಯಂತ್ರಣದ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಎರಡೂ ಒಂದೇ ರೀತಿ ಕೇಳಿಸುತ್ತವೆ." | After ಸ್ತಂಭ 5 — before ಸ್ತಂಭ 6 | Alt 1: Analogy |
+| 2 | "ಆಡಿಟ್ ಲಾಗ್‌ಗಳು ಏಕೆ ಅಷ್ಟು ವಿಶೇಷ? ಇತರ ಸ್ತಂಭಗಳಿಗಿಂತ ಅದು ಹೇಗೆ ಭಿನ್ನವಾಗಿದೆ?" | After ಸ್ತಂಭ 8 — before ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯಾಗಿ ಎಂಟು ಸ್ತಂಭಗಳು | Alt 2: ELI5 |
+| 3 | "ಯಾವ ಸ್ತಂಭವನ್ನು ಮೊದಲು ಸರಿಪಡಿಸಬೇಕು? ಕೇವಲ ಒಂದನ್ನು ಮಾತ್ರ ಆರಿಸಬೇಕಾದರೆ ಯಾವುದನ್ನು ಆರಿಸಬೇಕು?" | After ಸಮಗ್ರ ವ್ಯವಸ್ಥೆ — before ಉಪಸಂಹಾರ | Alt 3: Examples |
 
 ---
 
@@ -193,4 +183,4 @@ Priority-இன் principle: **audit logs retrospectively build ಮಾಡಲು
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

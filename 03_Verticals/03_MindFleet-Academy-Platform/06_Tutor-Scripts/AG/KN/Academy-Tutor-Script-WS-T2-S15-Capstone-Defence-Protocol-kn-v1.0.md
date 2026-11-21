@@ -19,201 +19,135 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T2-S15: Capstone Defence Protocol (Kannada)
 
-> **ಈ ஸ்கிரிப்ட் ಏನು செய்கிறது:** Session 15-க்கான உரையாடல் வடிவ voice tutor script — Capstone Defence Protocol: உங்கள் V2 Governance Architecture Specification capstone artefact ಅನ್ನು எவ்வாறு present செய்வது aur challenge ಅನ್ನು எதிர்கொள்வது ನನ್ನபதை உள்ளடக்கியது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Tier 2 Session 15 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಡಿಫೆನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್: ನಿಮ್ಮ V2 Governance Architecture Specification ಕಲಾಕೃತಿಯನ್ನು ತಜ್ಞರ ಸಮಿತಿಯ ಮುಂದೆ ಹೇಗೆ ಪ್ರಸ್ತುತಪಡಿಸಬೇಕು, ಸವಾಲುಗಳನ್ನು ಹೇಗೆ ಎದುರಿಸಬೇಕು ಮತ್ತು ಸಮರ್ಥಿಸಿಕೊಳ್ಳಬೇಕು ಎಂಬ ವಿವರಣೆ.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — From Build to Defence
+### ಆರಂಭ — ನಿರ್ಮಾಣದಿಂದ ಸಮರ್ಥನೆಯವರೆಗೆ
 
-Session 14 capstone build செய்வது பற்றி கற்பித்தது. இப்போது நீங்கள் அதை defend செய்வது கற்கிறீர்கள். Capstone Defence Protocol உங்கள் V2 Governance Architecture Specification ಅನ್ನು present செய்வதற்கும் challenge ಅನ್ನು respond செய்வதற்கும் structured process — உங்கள் capstone ஒரு document மட்டுமல்ல, ஒரு operational architecture ನನ್ನபதை demonstrate செய்வதற்கான methodology.
+ಸೆಷನ್ 14 ರಲ್ಲಿ ನೀವು ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಅನ್ನು ಹೇಗೆ ನಿರ್ಮಿಸಬೇಕೆಂದು ಕಲಿತಿದ್ದೀರಿ. ಈಗ ನೀವು ಅದನ್ನು ಹೇಗೆ ಸಮರ್ಥಿಸಿಕೊಳ್ಳಬೇಕು (Defend) ಎಂದು ಕಲಿಯಲಿದ್ದೀರಿ. ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಡಿಫೆನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್ ಎಂಬುದು ನಿಮ್ಮ V2 Governance Architecture Specification ಕಲಾಕೃತಿಯನ್ನು ಪ್ರಸ್ತುತಪಡಿಸಿ, ತಜ್ಞರ ಕಠಿಣ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುವ ವ್ಯವಸ್ಥಿತ ವಿಧಾನವಾಗಿದೆ.
 
-Defence ஒரு exam ಅಲ್ಲ. இது ஒரு demonstration — நீங்கள் உங்கள் architecture present செய்கிறீர்கள், panel உங்கள் design decisions ಅನ್ನು challenge செய்கிறது. Goal ನನ್ನனவென்றால், நீங்கள் Governance-First A I architecture பற்றி critically think ಮಾಡಲು முடியும் ನನ್ನபதை நிரூபிப்பது, template follow செய்வது ಅಲ್ಲ.
+ಇದು ಕೇವಲ ಪರೀಕ್ಷೆಯಲ್ಲ — ಇದು ಪ್ರಾಯೋಗಿಕ ಪ್ರದರ್ಶನ! ನಿಮ್ಮ ವಿನ್ಯಾಸದ ನಿರ್ಧಾರಗಳನ್ನು ಪರೀಕ್ಷಕರು ಸವಾಲು ಮಾಡಿದಾಗ, ನೀವು ಕೇವಲ ಟೆಂಪ್ಲೇಟ್ ಅನುಸರಿಸುವವರಲ್ಲದೆ ನೈಜ ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಟ್‌ನಂತೆ ಯೋಚಿಸಬಲ್ಲಿರಿ ಎಂದು ಸಾಬೀತುಪಡಿಸುವುದು ಇದರ ಗುರಿ.
 
-### The Defence Protocol — Three Phases
+### ಡಿಫೆನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್‌ನ ಮೂರು ಹಂತಗಳು
 
-Capstone Defence Protocol three phases-ல் operate ஆகிறது:
+1. **ಹಂತ 1 — ಪ್ರಸ್ತುತಿ (10 ನಿಮಿಷ):**  
+ಐದೂ ಸ್ತರಗಳ (ಅಪಾಯ ವರ್ಗೀಕರಣ, ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್, ಪ್ರೋಟೋಕಾಲ್ ಸ್ಟ್ಯಾಕ್, ಪರ್ಸೋನಾ ಮೆಶ್, ಮತ್ತು ನಿಯಂತ್ರಕ ನಕ್ಷೆ) ಸಮಗ್ರ ವಿವರಣೆ.
 
-**Phase 1 — Presentation (10 minutes):** நீங்கள் உங்கள் capstone artefact present செய்கிறீர்கள். Presentation அனைத்து five layers — Risk Classification, Governance Cycle, Protocol Stack, Persona Mesh, aur Regulatory Compliance — cover செய்கிறது. Presentation integration architecture demonstrate செய்கிறது — five layers எவ்வாறு ஒரு coherent system ಆಗಿ compose ஆகின்றன.
+2. **ಹಂತ 2 — ಸವಾಲು (15 ನಿಮಿಷ):**  
+ಮೂವರು ತಜ್ಞರ ಸಮಿತಿಯು ನಿಮ್ಮ ವಿನ್ಯಾಸ ನಿರ್ಧಾರಗಳನ್ನು ಪ್ರಶ್ನಿಸುತ್ತದೆ:
+- "ಈ ಅಪಾಯವನ್ನು S4 ಎನ್ನುವ ಬದಲು S3 ಎಂದು ಏಕೆ ವರ್ಗೀಕರಿಸಿದ್ದೀರಿ?"
+- "ಈ ಪರ್ಸೋನಾಗೆ ಕ್ಲಾಸ್ 2 ಅಧಿಕಾರ ನೀಡಲು ಕಾರಣವೇನು?"
+- "ನಿಮ್ಮ ಆರ್ಕಿಟೆಕ್ಚರ್ E U A I Act ನ ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆಯನ್ನು ಹೇಗೆ ಪೂರೈಸುತ್ತದೆ?"
 
-**Phase 2 — Challenge (15 minutes):** Panel உங்கள் design decisions challenge செய்கிறது. Challenges உங்கள் architecture-இன் specific aspects target ಮಾಡುತ್ತವೆ:
-- "ಈ risk ಅನ್ನು S3 ನನ್ನறு ஏன் classify செய்தீர்கள், S4 ಅಲ್ಲ?"
-- "AGORA negotiation-க்கு ஏன் choose செய்தீர்கள், custom protocol ಅಲ್ಲ?"
-- "ಈ persona ಅನ್ನು Class 2 authority ஏன் assign செய்தீர்கள், Class 3 ಅಲ್ಲ?"
-- "உங்கள் architecture E U A I Act-இன் human oversight requirement ಅನ್ನು எவ்வாறு satisfy செய்கிறது?"
+3. **ಹಂತ 3 — ಪ್ರತಿಕ್ರಿಯೆ (10 ನಿಮಿಷ):**  
+ನೀವು ಆ ಸವಾಲುಗಳಿಗೆ ತಾರ್ಕಿಕವಾಗಿ ಮತ್ತು ವೃತ್ತಿಪರವಾಗಿ ಉತ್ತರಿಸಿ ಸಮರ್ಥಿಸಿಕೊಳ್ಳುತ್ತೀರಿ.
 
-**Phase 3 — Response (10 minutes):** நீங்கள் challenges-க்கு respond செய்கிறீர்கள். Response உங்கள் சொந்த architecture பற்றி critically think ಮಾಡಲುும் ability demonstrate செய்கிறது — specific design decisions ஏன் செய்தீர்கள் மற்றும் அவை governance requirements ಅನ್ನು எவ்வாறு address ಮಾಡುತ್ತವೆ ನನ್ನபதை explain செய்கிறது.
+### ಮೌಲ್ಯಮಾಪನ ಸಮಿತಿಯ ಮೂವರು ತಜ್ಞರು
 
-### The Defence Panel — Who Challenges You
+- **ಅಪಾಯ ಮೌಲ್ಯಮಾಪಕರು (Risk Evaluator):** ನಿಮ್ಮ ರಿಸ್ಕ್ ವರ್ಗೀಕರಣವನ್ನು ಪ್ರಶ್ನಿಸುತ್ತಾರೆ.
+- **ಆರ್ಕಿಟೆಕ್ಚರ್ ಮೌಲ್ಯಮಾಪಕರು (Architecture Evaluator):** ನಿಮ್ಮ ಪ್ರೋಟೋಕಾಲ್‌ಗಳು ಮತ್ತು ಪರ್ಸೋನಾ ಅಧಿಕಾರ ಮಿತಿಗಳನ್ನು ಪರೀಕ್ಷಿಸುತ್ತಾರೆ.
+- **ಅನುಸರಣಾ ಮೌಲ್ಯಮಾಪಕರು (Compliance Evaluator):** R B I, D P D P Act, ಮತ್ತು EU ಕಾನೂನುಗಳ ಅನುಸರಣೆಯನ್ನು ತಪಾಸಣೆ ಮಾಡುತ್ತಾರೆ.
 
-Defence panel three evaluators உள்ளடக்கியது:
-
-**The Risk Evaluator:** உங்கள் risk classification challenge செய்கிறது. கேட்கிறது: "ಈ risk ஏன் S3, S4 இல்லை? ಈ severity ಅನ್ನು support ಮಾಡಲುும் evidence ಏನು? நீங்கள் wrong ஆனால் ಏನು நடக்கும்?"
-
-**The Architecture Evaluator:** உங்கள் technical architecture challenge செய்கிறது. கேட்கிறது: "ಈ protocol ஏன், இன்னொன்று ಅಲ್ಲ? ಈ persona authority level ஏன்? உங்கள் Protocol Stack governance boundary எவ்வாறு enforce செய்கிறது?"
-
-**The Compliance Evaluator:** உங்கள் regulatory compliance challenge செய்கிறது. கேட்கிறது: "உங்கள் architecture E U A I Act-இன் human oversight requirement ಅನ್ನು எவ்வாறு satisfy செய்கிறது? உங்கள் D P D P Act compliance data pipeline level-ல் எவ்வாறு வேலை செய்கிறது? புதிய regulation issue செய்யப்பட்டால் ಏನು நடக்கும்?"
-
-[BRANCH: "What if I don't know the answer to a challenge? What do I do?"]
+[BRANCH: "ಸಮಿತಿಯ ಪ್ರಶ್ನೆಗೆ ನನಗೆ ಉತ್ತರ ತಿಳಿಯದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?"]
 → Alternative 1: Analogy
 
-### The Defence Discipline — Five Principles
+### ಡಿಫೆನ್ಸ್‌ನ ಐದು ಸುವರ್ಣ ತತ್ವಗಳು
 
-**Principle 1 — Reference the Framework:** ஒவ்வொரு design decision-ம் Quintuple framework component-க்கு traceable ஆக இருக்க வேண்டும். "நான் ಈ risk ಅನ್ನು S4 ನನ್ನறு classify செய்தேன், காரணம் Periodic Table-இன் G-1 risk, Biased Adjudication, human oversight ineffective ஆனால் S4-High." "I think this is high-risk" ಅಲ್ಲ.
+1. **ಚೌಕಟ್ಟನ್ನು ಉಲ್ಲೇಖಿಸಿ (Reference the Framework):** ಕೇವಲ ವೈಯಕ್ತಿಕ ಅಭಿಪ್ರಾಯ ಹೇಳಬೇಡಿ. "ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್‌ನ G-1 ರಿಸ್ಕ್ ಪ್ರಕಾರ ನಾನು ಇದನ್ನು S4 ಎಂದು ವರ್ಗೀಕರಿಸಿದ್ದೇನೆ" ಎಂದು ಹೇಳಿ.
+2. **ಮಿತಿಗಳನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ (Acknowledge Limitations):** ನಿಮ್ಮ ಸಿಸ್ಟಮ್‌ನ ಮಿತಿಗಳನ್ನು ಪ್ರಾಮಾಣಿಕವಾಗಿ ಒಪ್ಪಿಕೊಳ್ಳುವುದು ವಿಮರ್ಶಾತ್ಮಕ ಚಿಂತನೆಯ ಲಕ್ಷಣ.
+3. **ಸಾಕ್ಷ್ಯದೊಂದಿಗೆ ಸಮರ್ಥಿಸಿ:** ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ ಮತ್ತು ಕಾನೂನು ನಿಯಮಗಳನ್ನು ಸಾಕ್ಷ್ಯವಾಗಿ ನೀಡಿ.
+4. **ಹಠ ಹಿಡಿಯದೆ ತಿದ್ದಿಕೊಳ್ಳಿ (Iterate, Don't Defend Dogmatically):** ಸಮಿತಿ ಉತ್ತಮ ಸಲಹೆ ನೀಡಿದಾಗ ಅದನ್ನು ಒಪ್ಪಿಕೊಂಡು ಆರ್ಕಿಟೆಕ್ಚರ್ ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಲು ಒಪ್ಪಿಕೊಳ್ಳಿ.
+5. **ಸನ್ನಿವೇಶಕ್ಕೆ ಬೆಸೆಯಿರಿ:** ನಿಮ್ಮ ನಿಯೋಜನಾ ಸನ್ನಿವೇಶಕ್ಕೆ ಈ ನಿರ್ಧಾರ ಏಕೆ ಸೂಕ್ತ ಎಂದು ವಿವರಿಸಿ.
 
-**Principle 2 — Acknowledge Limitations:** ஒவ்வொரு architecture-இலும் limitations ಇವೆ. Acknowledge ಮಾಡಲುுங்கள். "ಈ architecture data quality adequate ನನ್ನறு assume செய்கிறது. Data quality degrade ஆனால், risk classification reassess ಮಾಡಲು வேண்டும்." Limitations acknowledge செய்வது critical thinking demonstrate செய்கிறது, weakness ಅಲ್ಲ.
-
-**Principle 3 — Defend with Evidence:** ஒவ்வொரு design decision-ம் evidence-ஆல் backed ஆக இருக்க வேண்டும் — Periodic Table, Governance Cycle, Protocol Stack, ya regulatory framework இலிருந்து. "This seems right" ಅಲ್ಲ. Evidence: "Governance Cycle-இன் Stage 2 Class 3 actions-க்கு human oversight require செய்கிறது, ಅದನ್ನುத்தான் நான் implement செய்தேன்."
-
-**Principle 4 — Iterate, Don't Defend:** Challenge செய்யப்படும்போது, design dogmatically defend ಮಾಡಲುாதீர்கள். Iterate ಮಾಡಲುுங்கள்: "That's a valid challenge. நான் persona authority Class 2-இலிருந்து Class 3-க்கு upgrade செய்து address செய்யலாம், அது human review gate add ಮಾಡಲುும்." Iteration flexibility demonstrate செய்கிறது, weakness ಅಲ್ಲ.
-
-**Principle 5 — Connect to Context:** ஒவ்வொரு design decision-ம் உங்கள் deployment context-உடன் connect செய்யப்பட வேண்டும். "நான் AGORA choose செய்தேன், காரணம் ಈ deployment budget allocation-க்கு cross-persona negotiation require செய்கிறது, அது AGORA-இன் primary use case." "I chose AGORA because it's the standard" ಅಲ್ಲ.
-
-### Common Challenges — And How to Respond
-
-**Challenge: "Your risk classification is wrong. This should be S4, not S3."**
-Response: Periodic Table-இன் severity definition reference ಮಾಡಲುுங்கள். "Periodic Table S3 ಅನ್ನು 'meaningful but contained harm potential' ನನ್ನறு define செய்கிறது. நான் ಈ risk ಅನ್ನು S3 ನನ್ನறு classify செய்தேன், காரணம் harm contained — ಈ risk materialise ஆனால், அது ஒரு customer ಅನ್ನು affect செய்கிறது, remediate ಮಾಡಲು முடியும். Harm containment தாண்டி cascade ஆக முடிந்தால், நான் அதை S4 ನನ್ನறு classify செய்வேன். Evidence S3 ಅನ್ನು support செய்கிறது, காரணம் [Periodic Table-இலிருந்து specific evidence]."
-
-**Challenge: "Your Protocol Stack is missing a validation mechanism."**
-Response: Gap acknowledge செய்து iterate ಮಾಡಲುுங்கள். "That's a valid challenge. நான் A2A message layer-ல் input validation add செய்யலாம் — ஒவ்வொரு message identity verification, message structure validation, aur content sanitisation வழியாக pass ஆகும். இது gap address ಮಾಡಲುும். Minimum viable capstone one validation mechanism specify செய்கிறது; இது add செய்வது architecture strengthen ಮಾಡಲುும்."
-
-**Challenge: "Your Persona Mesh doesn't satisfy the E U A I Act's human oversight requirement."**
-Response: Specific requirement aur உங்கள் implementation reference ಮಾಡಲುுங்கள். "E U A I Act-இன் human oversight requirement humans A I-இன் output understand ಮಾಡಲು, override ಮಾಡಲು, aur system stop ಮಾಡಲು முடியும் ನನ್ನறு கூறுகிறது. என் Persona Mesh இதை implement செய்கிறது: (1) Human Review persona (Class 4) ಯಾವ A I recommendation-ஐயும் override ಮಾಡಲು முடியும், (2) audit trail ஒவ்வொரு override-ஐயும் record செய்கிறது, (3) kill switch mechanism system halt ಮಾಡಲು அனுமதிக்கிறது. Architecture requirement technical aur governance levels இரண்டிலும் satisfy செய்கிறது."
-
-[BRANCH: "What if the panel challenges something I didn't anticipate?"]
+[BRANCH: "ನಾನು ಊಹಿಸದ ಅನಿರೀಕ್ಷಿತ ಪ್ರಶ್ನೆ ಕೇಳಿದರೆ ಹೇಗೆ ನಿಭಾಯಿಸುವುದು?"]
 → Alternative 2: ELI5
 
-### The Defence — What It Tests
+### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಡಿಫೆನ್ಸ್ ಏನನ್ನು ಪರೀಕ್ಷಿಸುತ್ತದೆ?
 
-Capstone defence ஐந்து things test செய்கிறது:
+- ಚೌಕಟ್ಟಿನ ಸ್ಪಷ್ಟತೆ (Framework Fluency).
+- ಸನ್ನಿವೇಶಕ್ಕೆ ತಕ್ಕ ಹೊಂದಾಣಿಕೆ.
+- ಸ್ವಯಂ ವಿಮರ್ಶೆ ಮತ್ತು ಮಿತಿಗಳ ಅರಿವು.
+- ನಿಯಂತ್ರಕ ಕಾನೂನುಗಳ ಜ್ಞಾನ.
+- ಸವಾಲುಗಳಿಗೆ ಸ್ಪಂದಿಸಿ ವಿನ್ಯಾಸವನ್ನು ಸುಧಾರಿಸುವ ನಮ್ಯತೆ.
 
-**1. Framework Fluency:** Quintuple framework components accurately reference ಮಾಡಲು முடியுமா? Design decisions framework principles-க்கு trace ಮಾಡಲು முடியுமா?
+ಇದು ಕಂಠಪಾಠವನ್ನು ಪರೀಕ್ಷಿಸುವುದಿಲ್ಲ, ಬದಲಿಗೆ ನಿಮ್ಮ ಗವರ್ನೆನ್ಸ್ ತರ್ಕ ಮತ್ತು ವಿವೇಚನೆಯನ್ನು ಪರೀಕ್ಷಿಸುತ್ತದೆ!
 
-**2. Contextual Thinking:** Framework உங்கள் deployment context-க்கு adapt ಮಾಡಲು முடியுமா? Specific design decisions உங்கள் context-க்கு appropriate ನನ್ನபதை explain ಮಾಡಲು முடியுமா?
-
-**3. Critical Self-Assessment:** உங்கள் சொந்த architecture-இன் limitations identify ಮಾಡಲು முடியுமா? Gaps acknowledge செய்து remediation propose ಮಾಡಲು முடியுமா?
-
-**4. Regulatory Awareness:** உங்கள் architecture applicable regulations-உடன் map ಮಾಡಲು முடியுமா? உங்கள் architecture specific regulatory requirements satisfy செய்கிறது ನನ್ನபதை explain ಮಾಡಲು முடியுமா?
-
-**5. Iterative Thinking:** Challenges-க்கு design iterate செய்து respond ಮಾಡಲು முடியுமா, dogmatically defend செய்வதற்கு பதிலாக? Architectural integrity maintain செய்து flexibility demonstrate ಮಾಡಲು முடியுமா?
-
-### The Defence — What It Doesn't Test
-
-Capstone defence NOT test செய்கிறது:
-- **Memorisation:** Periodic Table memorise ಮಾಡಲು வேண்டியதில்லை. அதை எவ்வாறு use செய்வது ನನ್ನறு தெரிந்திருக்க வேண்டும்.
-- **Perfection:** உங்கள் architecture perfect ஆக இருக்க வேண்டியதில்லை. It well-reasoned ஆக இருக்க வேண்டும்.
-- **Completeness:** உங்கள் architecture ஒவ்வொரு risk-ஐயும் address ಮಾಡಲು வேண்டியதில்லை. Highest-priority risks address செய்து remaining risks address செய்வதற்கான methodology demonstrate ಮಾಡಲು வேண்டும்.
-
-Defence உங்கள் ability test செய்கிறது — Governance-First A I architect ನನ್ನறு think செய்வதற்கு — framework components recite செய்வதற்கு ಅಲ್ಲ.
-
-[BRANCH: "Can you give a concrete example of a defence challenge and response?"]
+[BRANCH: "ಡಿಫೆನ್ಸ್‌ನ ಒಂದು ನೈಜ ಸವಾಲು ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆಯ ಉದಾಹರಣೆ ನೀಡಿ."]
 → Alternative 3: Examples
 
-### The Closing — Beyond the Capstone
+### ಉಪಸಂಹಾರ — ಕ್ಯಾಪ್‌ಸ್ಟೋನ್‌ನ ನಂತರದ ಹಾದಿ
 
-Capstone defence Tier 2 programme-இன் final assessment. ஆனால் இது learning-இன் end ಅಲ್ಲ. Quintuple framework evolving — new protocols, new risks, new regulatory requirements. Tier 2 graduate-இன் ongoing discipline:
+ಇದು Tier 2 ಕೋರ್ಸ್‌ನ ಅಂತಿಮ ಸೆಷನ್. ಆದರೆ ನಿಮ್ಮ ಕಲಿಕೆಯ ಅಂತ್ಯವಲ್ಲ! ಗವರ್ನೆನ್ಸ್-ಫಸ್ಟ್ A I ಆರ್ಕಿಟೆಕ್ಚರ್ ಅನ್ನು ಜಗತ್ತಿಗೆ ಅನ್ವಯಿಸುವ ನಿಮ್ಮ ನೈಜ ಪ್ರಯಾಣ ಇಲ್ಲಿಂದ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.
 
-1. **Monitor regulatory developments:** New regulations issue செய்யப்படுகின்றன. Existing regulations update செய்யப்படுகின்றன. Framework adapt ஆக வேண்டும்.
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
+1. ಡಿಫೆನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್‌ನಲ್ಲಿ ಕೇವಲ ಪ್ರಸ್ತುತಿ ಮಾತ್ರವಿರದೆ ಸವಾಲಿನ ಹಂತ ಏಕೆ ಮುಖ್ಯ?
+2. ಹಠಮಾರಿ ಸಮರ್ಥನೆಗೂ ಮತ್ತು ನಮ್ಯತೆಯಿಂದ ತಿದ್ದಿಕೊಳ್ಳುವುದಕ್ಕೂ ಇರುವ ವ್ಯತ್ಯಾಸವೇನು?
+3. ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೇವಲ ಮುಕ್ತಾಯವಲ್ಲದೆ ಆರಂಭ ಏಕೆ?
 
-2. **Monitor framework evolution:** Quintuple framework refine செய்யப்படுகிறது. New protocols develop செய்யப்படுகின்றன. Periodic Table update செய்யப்படுகிறது. Framework evolve ஆக வேண்டும்.
-
-3. **Apply the methodology:** நீங்கள் develop செய்த மிக மதிப்புமிக்க skill methodology — ಯಾವ deployment context ಗೆம் Governance-First A I architecture compose ಮಾಡಲುும் ability. அதை apply ಮಾಡಲುுங்கள்.
-
-4. **Contribute to the community:** Quintuple community growing. உங்கள் experience share ಮಾಡಲುுங்கள். உங்கள் learnings contribute ಮಾಡಲುுங்கள். Others Governance-First A I architecture compose ಮಾಡಲು உதவுங்கள்.
-
-Capstone ஒரு beginning, end ಅಲ್ಲ. நீங்கள் methodology learn செய்துவிட்டீர்கள். இப்போது apply ಮಾಡಲುுங்கள்.
-
-### Final Comprehension Check
-
-உங்கள் comprehension-க்கு மூன்று ಪ್ರಶ್ನೆகள்:
-
-1. Defence protocol ஏன் challenge phase include செய்கிறது, presentation மட்டும் ಅಲ್ಲ?
-2. உங்கள் architecture dogmatically defend செய்வதற்கும் responsively iterate செய்வதற்கும் ಏನು difference?
-3. Capstone ஏன் end ಅಲ್ಲ, beginning?
+ಇಲ್ಲಿಯವರೆಗೆ ಅದ್ಭುತವಾಗಿ ಕಲಿತಿದ್ದೀರಿ. ನಿಮ್ಮ ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಡಿಫೆನ್ಸ್‌ಗೆ ಹೃತ್ಪೂರ್ವಕ ಶುಭಹಾರೈಕೆಗಳು!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "What if I don't know the answer to a challenge? What do I do?"
-> **Purpose:** defence-இன் நடைமுறையில் unknowns எவ்வாறு handle செய்வது ನನ್ನபதை விளக்கவும்.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಸಮಿತಿಯ ಪ್ರಶ್ನೆಗೆ ನನಗೆ ಉತ್ತರ ತಿಳಿಯದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?"  
+> **ಉದ್ದೇಶ:** ಜಾಬ್ ಇಂಟರ್ವ್ಯೂ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಅನಿರೀಕ್ಷಿತ ಪ್ರಶ್ನೆಗಳನ್ನು ನಿರ್ವಹಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு job interview போல சிந்தியுங்கள். உங்களுக்கு answer தெரியாத ஒரு question asked செய்யப்பட்டால், தெரிந்ததாக pretend ಮಾಡಲುாதீர்கள். நீங்கள் சொல்லலாம்: "That's a great question. எனக்கு right now specific answer தெரியாது, ஆனால் ಅದನ್ನುக் கண்டுபிடிப்பதற்கான approach எவ்வாறு இருக்கும் ನನ್ನறு சொல்லலாம்."
+ಉದ್ಯೋಗ ಸಂದರ್ಶನವನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ಸಂದರ್ಶಕರು ನಿಮಗೆ ತಿಳಿಯದ ಪ್ರಶ್ನೆ ಕೇಳಿದಾಗ ಸುಳ್ಳು ಹೇಳುತ್ತೀರಾ? ಇಲ್ಲ! "ನನಗೆ ಗೊತ್ತಿಲ್ಲ, ಆದರೆ ನಾನು ಇದನ್ನು ಹೇಗೆ ಕಂಡುಹಿಡಿಯುತ್ತೇನೆ ಎಂದು ವಿವರಿಸಬಲ್ಲೆ" ಎಂದು ಪ್ರಾಮಾಣಿಕವಾಗಿ ಹೇಳುತ್ತೀರಿ.
 
-Defence அதே மாதிரி வேலை செய்கிறது. நீங்கள் consider ಮಾಡಲುாத ஒன்றை challenge செய்தால்:
+ಡಿಫೆನ್ಸ್‌ನಲ್ಲೂ ಅಷ್ಟೇ! ನಿಮಗೆ ನಿಖರವಾದ ಉತ್ತರ ತಿಳಿಯದಿದ್ದರೆ:
+- ಅಂದಾಜಿನ ಮೇಲೆ ತಪ್ಪು ಉತ್ತರ ನೀಡಬೇಡಿ — ತಪ್ಪು ಉತ್ತರಕ್ಕಿಂತ ಪ್ರಾಮಾಣಿಕತೆ ಮೇಲು!
+- ಪ್ರಶ್ನೆಯನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಿ: "ಇದು ಅತ್ಯಂತ ಮಹತ್ವದ ಸವಾಲು. ನನ್ನ ಪ್ರಸ್ತುತ ವಿನ್ಯಾಸದಲ್ಲಿ ನಾನು ಈ ಅಂಶವನ್ನು ಪರಿಗಣಿಸಿರಲಿಲ್ಲ."
+- ನಮ್ಮ ವಿಧಾನವನ್ನು ಅನ್ವಯಿಸಿ: "ಆದರೆ ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟನ್ನು ಬಳಸಿ ಇದನ್ನು ಹೀಗೆ ಪರಿಹರಿಸಬಹುದು: ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಬಳಸಿ ರಿಸ್ಕ್ ಅಳೆಯುತ್ತೇನೆ ಮತ್ತು ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್‌ನಲ್ಲಿ ಹ್ಯೂಮನ್ ಗೇಟ್ ಸೇರಿಸುತ್ತೇನೆ."
 
-**Don't guess.** Wrong answer honest "I don't know" விட மோசமானது. நீங்கள் guess செய்து wrong ஆனால், panel தெரியாததா அல்லது error செய்தீர்களா ನನ್ನறு சொல்ல முடியாது. நீங்கள் honestly "I haven't considered this" ನನ್ನறு சொன்னால், panel நீங்கள் critically think செய்கிறீர்கள் ನನ್ನறு பார்க்க முடியும்.
-
-**Don't deflect.** Answer ಮಾಡಲುாமல் "That's an interesting question" deflection ஆகும். அது critical thinking demonstrate ಮಾಡಲುாது.
-
-**Do acknowledge.** "That's a valid challenge. நான் இதை specifically address செய்யவில்லை. framework இதை எவ்வாறு address ಮಾಡಲುும் ನನ್ನறு சிந்திக்கிறேன்."
-
-**Do apply the methodology.** உங்களுக்கு specific answer தெரியாவிட்டாலும், நீங்கள் Quintuple methodology apply செய்யலாம்: "Periodic Table எனக்கு ಈ risk classify ಮಾಡಲು உதவும். Governance Cycle எனக்கு governance process design ಮಾಡಲು உதவும். Protocol Stack எனக்கு technical implementation design ಮಾಡಲು உதவும்."
-
-**Do iterate.** "ಈ challenge ಅನ್ನು அடிப்படையாகக் கொண்டு, நான் என் architecture update செய்வேன் [specific change]. இது gap address செய்கிறது [specific mechanism]."
-
-Discipline: defence methodology test செய்கிறது, memorisation ಅಲ್ಲ. Quintuple framework ஒரு challenge ಅನ್ನು apply ಮಾಡಲು முடிந்தால் — நீங்கள் anticipate ಮಾಡಲುாத — நீங்கள் defence test ಮಾಡಲುும் skill demonstrate செய்துள்ளீர்கள். Honesty plus methodology confident guessing விட வலிமையானது.
+ಪರೀಕ್ಷಕರು ನಿಮ್ಮ ಕಂಠಪಾಠವನ್ನು ನೋಡುತ್ತಿಲ್ಲ, ನೀವು ಹೊಸ ಸವಾಲಿಗೆ ಹೇಗೆ ಸ್ಪಂದಿಸುತ್ತೀರಿ ಎಂದು ನೋಡುತ್ತಿದ್ದಾರೆ!
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "What if the panel challenges something I didn't anticipate?"]
-> **Purpose:** unanticipated challenges எவ்வாறு handle செய்வது ನನ್ನபதை விளக்கவும்.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ನಾನು ಊಹಿಸದ ಅನಿರೀಕ್ಷಿತ ಪ್ರಶ್ನೆ ಕೇಳಿದರೆ ಹೇಗೆ ನಿಭಾಯಿಸುವುದು?"  
+> **ಉದ್ದೇಶ:** ಫುಟ್‌ಬಾಲ್ ಪಂದ್ಯದ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಅನಿರೀಕ್ಷಿತ ಸವಾಲನ್ನು ಎದುರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-சரி, ஒரு soccer match போல சிந்தியுங்கள். உங்களால் opponent-இன் strategy prepare ಮಾಡಲು முடியும் — அவர்களின் plays, strengths, weaknesses study செய்யலாம். ஆனால் match-இன் நடைமுறையில், அவர்கள் நீங்கள் anticipate ಮಾಡಲುாத ஒன்றைச் செய்யலாம். A new play, a surprise attack, an unexpected formation.
+ಫುಟ್‌ಬಾಲ್ ಮ್ಯಾಚ್ ಆಡುವುದನ್ನು ಯೋಚಿಸಿ. ಎದುರಾಳಿ ತಂಡದ ಎಲ್ಲಾ ತಂತ್ರಗಳನ್ನು ಮೊದಲೇ ಊಹಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಮೈದಾನದಲ್ಲಿ ಅವರು ಅನಿರೀಕ್ಷಿತವಾಗಿ ದಾಳಿ ಮಾಡಿದಾಗ ಗಾಬರಿಯಾಗದೆ, ನೀವು ಕಲಿತ ತರಬೇತಿಯನ್ನು ಬಳಸಿ ರಕ್ಷಣೆ ಮಾಡುತ್ತೀರಿ.
 
-அப்போது, நீங்கள் panic ಮಾಡಲುாதீர்கள். நீங்கள் react செய்கிறீர்கள். உங்கள் skills apply செய்கிறீர்கள் — உங்கள் training, உங்கள் game understanding, உங்கள் adapt ಮಾಡಲುும் ability.
+ಡಿಫೆನ್ಸ್‌ನಲ್ಲೂ ಅಷ್ಟೇ:
+1. **ಒಪ್ಪಿಕೊಳ್ಳಿ:** "ಇದು ಉತ್ತಮ ಪ್ರಶ್ನೆ, ಈ ಕೋನದಲ್ಲಿ ನಾನು ಯೋಚಿಸಿರಲಿಲ್ಲ."
+2. **ಚೌಕಟ್ಟು ಬಳಸಿ:** "ಕ್ವಿಂಟುಪಲ್ ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್‌ನ Stage 2 ನಿಯಮಗಳ ಪ್ರಕಾರ ಇದಕ್ಕೆ ಹೆಚ್ಚುವರಿ ಮಾನವ ಅನುಮೋದನೆ ತರಬಹುದು."
+3. **ಸುಧಾರಿಸಿ:** "ಈ ಸವಾಲಿನ ಆಧಾರದ ಮೇಲೆ ನಾನು ಪರ್ಸೋನಾ ಅಧಿಕಾರವನ್ನು ಕ್ಲಾಸ್ 2 ರಿಂದ ಕ್ಲಾಸ್ 3 ಗೆ ಅಪ್‌ಗ್ರೇಡ್ ಮಾಡುತ್ತೇನೆ."
 
-Defence அதே மாதிரி வேலை செய்கிறது. நீங்கள் common challenges prepare செய்யலாம் — risk classification, protocol selection, authority bounds, regulatory compliance. ஆனால் panel நீங்கள் anticipate ಮಾಡಲುாத ஒன்றை challenge செய்யலாம்:
-
-- நீங்கள் identify ಮಾಡಲುாத ஒரு risk
-- நீங்கள் consider ಮಾಡಲುாத ஒரு protocol
-- உங்களுக்குத் தெரியாத ஒரு regulatory requirement
-- நீங்கள் question ಮಾಡಲುாத ஒரு design decision
-
-அப்போது:
-
-**Step 1 — Acknowledge.** "That's a valid challenge. நான் ಆ specific aspect consider செய்யவில்லை."
-
-**Step 2 — Apply the methodology.** "Quintuple framework இதை address செய்வதற்கான methodology provide செய்கிறது. Periodic Table எனக்கு ಈ risk classify ಮಾಡಲು உதவும். Governance Cycle எனக்கு governance process design ಮಾಡಲು உதவும்."
-
-**Step 3 — Iterate.** "ಈ challenge ಅನ್ನು அடிப்படையாகக் கொண்டு, நான் ಈ gap address செய்வதற்காக என் architecture update செய்வேன். Specifically, நான் [specific change] செய்வேன்."
-
-**Step 4 — Connect to context.** "ಈ change என் deployment context-க்கான architecture strengthen ಮಾಡಲುும் [specific benefit]."
-
-Key insight: defence நீங்கள் ஒவ்வொரு possible challenge anticipate செய்தீர்களா ನನ್ನறு test செய்வதில்லை. இது நீங்கள் challenged ஆனால் critically think ಮಾಡಲು முடியுமா ನನ್ನறு test செய்கிறது. Quintuple methodology உங்கள் training — apply ಮಾಡಲುுங்கள், அப்போது நீங்கள் unanticipated challenges handle செய்யலாம்.
+ತಪ್ಪನ್ನು ತಿದ್ದಿಕೊಳ್ಳುವ ಜಾಣ್ಮೆಯೇ ಶ್ರೇಷ್ಠ ಇಂಜಿನಿಯರ್‌ನ ಲಕ್ಷಣ!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Can you give a concrete example of a defence challenge and response?"
-> **Purpose:** defence challenge-இன் concrete walkthrough.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಡಿಫೆನ್ಸ್‌ನ ಒಂದು ನೈಜ ಸವಾಲು ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆಯ ಉದಾಹರಣೆ ನೀಡಿ."  
+> **ಉದ್ದೇಶ:** NBFC ಸಾಲ ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ಡಿಫೆನ್ಸ್‌ನ ನೈಜ ಸಂಭಾಷಣೆ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு concrete example செல்வோம். ஒரு student NBFC A I credit scoring deployment-க்கான capstone present செய்கிறார்.
+ನೈಜ ಡಿಫೆನ್ಸ್‌ನ ಅದ್ಭುತ ಸಂಭಾಷಣೆ ನೋಡಿ:
 
-**Student's presentation:** "என் V2 Governance Architecture Specification உள்ளடக்கியது: Layer 1 — 40 risks classified, G-1 (Biased Adjudication) primary S4 risk உடன். Layer 2 — ₹5 lakh ಅನ್ನು மிஞ்சிய decisions-க்கு human review gate உடன் full Governance Cycle. Layer 3 — AGORA, TAP, aur ACP உடன் Protocol Stack. Layer 4 — Credit Scoring, Finance, aur Human Review personas உடன் Persona Mesh. Layer 5 — R B I Master Direction, D P D P Act, aur N I S T A I RMF compliance."
+**ಪರೀಕ್ಷಕರು (ರಿಸ್ಕ್ ಇವ್ಯಾಲ್ಯುಯೇಟರ್):**  
+"ನೀವು H-3 (ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆ ವೈಫಲ್ಯ) ಅನ್ನು S3-ಮಧ್ಯಮ ಎಂದು ವರ್ಗೀಕರಿಸಿದ್ದೀರಿ. ಆದರೆ ಸಾಲ ಅಧಿಕಾರಿಗಳು ಪರಿಶೀಲಿಸದೆ ರಬ್ಬರ್-ಸ್ಟ್ಯಾಂಪ್ ಮಾಡಿದರೆ, ಪಕ್ಷಪಾತದ ಹಾನಿ ಸಾವಿರಾರು ಗ್ರಾಹಕರಿಗೆ ಹರಡುತ್ತದೆ. ಹಾಗಿದ್ದಾಗ ಇದು S4-High ಆಗಬೇಕಲ್ಲವೇ?"
 
-**Panel challenge (Risk Evaluator):** "நீங்கள் H-3 (Human Oversight Ineffectiveness) S3 ನನ್ನறு classify செய்துள்ளீர்கள். ஆனால் உங்கள் architecture-ல், human review gate G-1 (Biased Adjudication, S4)-க்கான primary mitigation. Human oversight ineffective ஆனால், bias mitigate ஆகாது — harm cascade ஆகிறது. H-3 S4 ஆக இருக்க வேண்டுமா?"
+**ವಿದ್ಯಾರ್ಥಿಯ ಪ್ರಬುದ್ಧ ಉತ್ತರ:**  
+"ನಿಮ್ಮ ಸವಾಲು ಸಂಪೂರ್ಣ ಮಾನ್ಯವಾಗಿದೆ. ಆಡಿಟ್ ಲಾಗ್‌ನಲ್ಲಿ ನಂತರ ಸರಿಪಡಿಸಬಹುದು ಎಂದು ನಾನು ಇದನ್ನು S3 ಎಂದಿದ್ದೆ. ಆದರೆ ಹಾನಿ ನಿಯಂತ್ರಣ ಮೀರಿ ಹರಡುವುದರಿಂದ ಇದು ಖಂಡಿತವಾಗಿಯೂ S4-High ಆಗಿರಬೇಕು. ಆದ್ದರಿಂದ ನನ್ನ ವಿನ್ಯಾಸವನ್ನು ತಿದ್ದಿಕೊಂಡು, ಎಲ್ಲಾ ಸಾಲ ನಿರ್ಧಾರಗಳಿಗೂ ಕಡ್ಡಾಯ ಲಿಖಿತ ಸಮರ್ಥನೆಯನ್ನು ಸೇರಿಸುತ್ತೇನೆ!"
 
-**Student's response:** "That's a valid challenge. நான் H-3 ಅನ್ನು S3 ನನ್ನறு classify செய்தேன் Periodic Table-இன் definition ಅನ್ನು அடிப்படையாகக் கொண்டு — 'meaningful but contained harm potential.' நான் reasoned செய்தேன் ki human oversight ineffective ஆனால், harm contained ஆகிறது, காரணம் A I-இன் recommendation still visible, subsequent audit cycle-ல் correct ಮಾಡಲು முடியும். ஆனால் ಆ reasoning-இல் flaw எனக்குத் தெரிகிறது: human oversight ineffective ஆனால், bias first audit cycle-ல் detect ஆகாது — அது multiple customers-க்கு cascade ஆகிறது detection-க்கு முன். அது harm uncontained ஆக்கும். நான் classification S4-க்கு update செய்வேன், அது Class 3 governance response trigger ಮಾಡಲುும் — ₹5 lakh ಅನ್ನು மிஞ்சிய decisions-க்கு மட்டுமல்ல, அனைத்து credit decisions ಗೆம் mandatory documented human review."
+**ಪರೀಕ್ಷಕರು (ಕಾಂಪ್ಲೈಯನ್ಸ್ ಇವ್ಯಾಲ್ಯುಯೇಟರ್):**  
+"ಇದು R B I ನ ಪಾರದರ್ಶಕತೆಯ ನಿಯಮವನ್ನು ಹೇಗೆ ಪೂರೈಸುತ್ತದೆ?"
 
-**Panel follow-up (Architecture Evaluator):** "Agar aap H-3 ko S4 mein upgrade karte hain, toh aapko Human Review persona Class 4 se... kya upgrade karna padega? Class 5?"
+**ವಿದ್ಯಾರ್ಥಿಯ ಉತ್ತರ:**  
+"ಪ್ರತಿಯೊಂದು ಸಾಲ ಶಿಫಾರಸಿನಲ್ಲೂ ಆದಾಯ, ಸಿಬಿಲ್ ಸ್ಕೋರ್ ಮತ್ತು ಉದ್ಯೋಗ ಇತಿಹಾಸದ ಪ್ರಭಾವ ದಾಖಲಾಗಿರುತ್ತದೆ. ಸಾಲ ನಿರಾಕರಿಸಿದಾಗ ಈ ಅಂಶಗಳ ಆಧಾರದ ಮೇಲೆ ಅರ್ಜಿದಾರರಿಗೆ ಸ್ಪಷ್ಟ ವಿವರಣೆ ನೀಡಲಾಗುತ್ತದೆ. ಆಡಿಟ್ ಟ್ರಯಲ್‌ನಲ್ಲಿ ಮಾನವ ಅಧಿಕಾರಿಯ ಸಮರ್ಥನೆಯೂ ದಾಖಲಾಗಿರುವುದರಿಂದ ಪಾರದರ್ಶಕತೆ ನೂರಕ್ಕೆ ನೂರರಷ್ಟು ಖಚಿತವಾಗುತ್ತದೆ!"
 
-**Student's response:** "Nahi — persona authority class aur risk severity alag dimensions hain. Human Review persona Class 4 (high-risk, irreversible) ஆக continue செய்கிறது, காரணம் ₹5 lakh ಅನ್ನು மிஞ்சிய credit decisions irreversible — once approved, loan disbursed. ஆனால் H-3 ಅನ್ನು S4-இல் governance response human review-இன் scope expand ಮಾಡಲು require ಮಾಡಲುும், persona-இன் authority class change செய்வதற்கு ಅಲ್ಲ. Specifically, நான் அனைத்து credit decisions ಗೆம் mandatory documented review add செய்வேன், ಯಾವ override ಗೆம் documented rationale உடன். இது persona-இன் authority bounds change ಮಾಡಲುாமல் human oversight effectiveness address செய்கிறது."
-
-**Panel follow-up (Compliance Evaluator):** "ಈ updated architecture R B I Digital Lending Guidelines-இன் transparency requirement satisfy செய்கிறது எப்படி?"
-
-**Student's response:** "R B I Digital Lending Guidelines require செய்கிறது ki A I credit decisions borrowers-க்கு transparent ஆக இருக்க வேண்டும் — loan deny ஆனால், borrower explanation receive ಮಾಡಲು வேண்டும். என் architecture audit trail மூலம் satisfy செய்கிறது: ஒவ்வொரு A I recommendation income, credit history, employment stability ஆகிய decision ಅನ್ನು influence செய்த factors உடன் include செய்கிறது. A I denial recommend செய்தால், explanation ಈ factors அடிப்படையில் generate செய்யப்பட்டு borrower-க்கு provide செய்யப்படுகிறது. Mandatory human review இன்னொரு layer add செய்கிறது — human reviewer-இன் decision rationale உம் logged ஆகிறது, complete transparency trail provide செய்கிறது."
-
-இது ஒரு successful defence — student challenge acknowledge செய்கிறார், methodology apply செய்கிறார், design iterate செய்கிறார், aur context-உடன் connect செய்கிறார். Defence framework fluency, contextual thinking, critical self-assessment, regulatory awareness, aur iterative thinking demonstrate செய்கிறது. ಅದುதான் defence test செய்கிறது.
+ಸಮಿತಿಯು ಇಂತಹ ಪ್ರಬುದ್ಧ ಮತ್ತು ತಾರ್ಕಿಕ ಉತ್ತರಗಳನ್ನು ಅಪೇಕ್ಷಿಸುತ್ತದೆ!
 
 ---
 
@@ -221,9 +155,9 @@ Key insight: defence நீங்கள் ஒவ்வொரு possible challe
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "What if I don't know the answer to a challenge? What do I do?" | "Defence Panel" க்குப் பிறகு — "Defence Discipline" க்கு முன் | Alt 1: Analogy |
-| 2 | "What if the panel challenges something I didn't anticipate?" | "Common Challenges" க்குப் பிறகு — "Defence — What It Tests" க்கு முன் | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of a defence challenge and response?" | "Defence — What It Doesn't Test" க்குப் பிறகு — "Closing" க்கு முன் | Alt 3: Examples |
+| 1 | "ಸಮಿತಿಯ ಪ್ರಶ್ನೆಗೆ ನನಗೆ ಉತ್ತರ ತಿಳಿಯದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?" | After ಮೌಲ್ಯಮಾಪನ ಸಮಿತಿಯ ಮೂವರು ತಜ್ಞರು — before ಐದು ಸುವರ್ಣ ತತ್ವಗಳು | Alt 1: Analogy |
+| 2 | "ನಾನು ಊಹಿಸದ ಅನಿರೀಕ್ಷಿತ ಪ್ರಶ್ನೆ ಕೇಳಿದರೆ ಹೇಗೆ ನಿಭಾಯಿಸುವುದು?" | After ಸಾಮಾನ್ಯ ಸವಾಲುಗಳು — before ಡಿಫೆನ್ಸ್ ಏನನ್ನು ಪರೀಕ್ಷಿಸುತ್ತದೆ? | Alt 2: ELI5 |
+| 3 | "ಡಿಫೆನ್ಸ್‌ನ ಒಂದು ನೈಜ ಸವಾಲು ಮತ್ತು ಪ್ರತಿಕ್ರಿಯೆಯ ಉದಾಹರಣೆ ನೀಡಿ." | After ಡಿಫೆನ್ಸ್ ಏನನ್ನು ಪರೀಕ್ಷಿಸುವುದಿಲ್ಲ — before ಉಪಸಂಹಾರ | Alt 3: Examples |
 
 ---
 
@@ -231,4 +165,4 @@ Key insight: defence நீங்கள் ஒவ்வொரு possible challe
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-இன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

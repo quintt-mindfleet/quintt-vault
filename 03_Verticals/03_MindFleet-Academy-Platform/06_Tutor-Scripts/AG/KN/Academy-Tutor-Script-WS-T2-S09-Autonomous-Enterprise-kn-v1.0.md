@@ -10,7 +10,7 @@ tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 9)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md
 translation_of: Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md
-estimated_audio_duration: 10 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
+estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
 recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
@@ -19,225 +19,143 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T2-S09: Autonomous Enterprise (Kannada)
 
-> **ಈ ஸ்கிரிப்ட் ಏನು செய்கிறது:** Session 9-க்கான உரையாடல் வடிவ voice tutor script — Autonomous Enterprise concept, agent autonomy taxonomy, the three anti-patterns, aur Quintuple framework-ல் அவற்றின் operational safeguards-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Tier 2 Session 9 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯ (Autonomous Enterprise) ಪರಿಕಲ್ಪನೆ: ಗವರ್ನೆನ್ಸ್-ಫಸ್ಟ್ A I ಸುರಕ್ಷತೆ, ಹೊಣೆಗಾರಿಕೆ ಮತ್ತು ಚಕ್ರಬಡ್ಡಿ ಬುದ್ಧಿವಂತಿಕೆಯೊಂದಿಗೆ ಸಂಪೂರ್ಣ ಸ್ವಾಯತ್ತ ವ್ಯವಹಾರ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಹೇಗೆ ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ ಎಂಬ ವಿವರಣೆ.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary pedagogical narrative. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — From A I Systems to A I Agents
+### ಆರಂಭ — ತನ್ನನ್ನು ತಾನೇ ನಡೆಸಿಕೊಳ್ಳುವ ಸಂಸ್ಥೆ
 
-A I deployments aaj tak tools rahe hain — scripts, models, assistants — jo human-driven workflows ke under operate karte hain. Aaj aap aage dekhenge: agents — A I systems jo decisions lete hain, actions execute karte hain, aur consequences handle karte hain, human intervention ke bina.
+ಒಂದು ಸಂಸ್ಥೆಯು "ಸ್ವಾಯತ್ತ" (Autonomous) ಎಂದರೇನು? ಕೇವಲ ಯಾಂತ್ರೀಕೃತಗೊಂಡಿದ್ದಲ್ಲ (Automated) — ಸಾಫ್ಟ್‌ವೇರ್ ಮೂಲಕ ಪುನರಾವರ್ತಿತ ಕೆಲಸಗಳನ್ನು ಮಾಡುವುದು ಆಟೊಮೇಷನ್. ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆ ಎಂದರೆ: ಗವರ್ನೆನ್ಸ್-ಫಸ್ಟ್ A I ಮೂಲಕ ವ್ಯವಹಾರ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ತುದಿಯಿಂದ ತುದಿಯವರೆಗೆ (End-to-End) ನಡೆಸುವುದು, ಮತ್ತು ಮಾನವರು ಕೇವಲ ಕೆಲಸ ಮಾಡುವ ಪಾತ್ರದಲ್ಲಿರದೆ ಆಡಳಿತದ ಮೇಲ್ವಿಚಾರಣಾ ಪಾತ್ರದಲ್ಲಿರುವುದು!
 
-Autonomous Enterprise woh organisation hai jo A I agents ka operational deployment use karti hai — autonomous decision-making workflows ke through, human-in-the-loop nahi. Yeh transition significant hai — A I systems efficiency gains provide karte hain, autonomous agents strategic advantage provide karte hain.
+ವ್ಯತ್ಯಾಸವನ್ನು ಗಮನಿಸಿ: ಆಟೊಮೇಟೆಡ್ ಸಿಸ್ಟಮ್ ಇನ್‌ವಾಯ್ಸ್ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುತ್ತದೆ, ಆದರೆ ಪಾವತಿಗೆ ಮನುಷ್ಯನ ಸಹಿ ಬೇಕು. ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯಲ್ಲಿ A I ಇನ್‌ವಾಯ್ಸ್ ಪರಿಶೀಲಿಸುತ್ತದೆ, ಅನುಮೋದಿಸುತ್ತದೆ, ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ ಮಾಡುತ್ತದೆ ಮತ್ತು ಆಡಿಟ್ ಮಾಡುತ್ತದೆ — ಇವೆಲ್ಲವೂ ಮನುಷ್ಯನ ಹಸ್ತಕ್ಷೇಪವಿಲ್ಲದೆ ನಡೆಯುತ್ತವೆ, ಆದರೆ ಮನುಷ್ಯನು ಒಟ್ಟಾರೆ ಗವರ್ನೆನ್ಸ್‌ನ ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿರುತ್ತಾನೆ!
 
-But autonomy risks se optional nahi hai — teen anti-patterns, Jo organisations commonly fail karti hain:
+ಇದು ಸೈನ್ಸ್ ಫಿಕ್ಷನ್ ಅಲ್ಲ — ಇದು ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟನ್ನು ಸರಿಯಾಗಿ ಅಳವಡಿಸಿಕೊಂಡಾಗ ದೊರೆಯುವ ಕಾರ್ಯಾಚರಣಾ ಫಲಿತಾಂಶ!
 
-1. **Wall of Tools** — Har nind waala A I tools deploy kar dena, ek coherent governance framework ke bina. Result: chaos, inconsistency, aur risk blindness.
-2. **Point Solutions Before Foundations** — Specific use cases solve karne ke liye A I agents deploy karna, ek integrated risk management framework ke bina. Result: fragmentation, gaps, aur compliance blind spots.
-3. **Seamless = Failures** — A I agents seamless integration achieve karna, oversight mechanisms ke bina. Result: failures undetected, risks unmonitored, aur accountability diffused.
+### ಸ್ವಾಯತ್ತತೆಯ ಮೂರು ಸ್ತರಗಳು (Three Layers)
 
-Yeh anti-patterns Quintuple framework mein explicitly addressed hain — Governance Cycle policies, tiers, validation gates, TAP tiered authority, aur monitoring protocols prevent karte hain yeh anti-patterns ko.
+ಸ್ವಾಯತ್ತತೆ ಎಂದರೆ ನಿಯಮಗಳಿಲ್ಲದ ಸ್ವಾತಂತ್ರ್ಯವಲ್ಲ. ಇದು ಮೂರು ಸ್ತರಗಳ ಆರ್ಕಿಟೆಕ್ಚರ್:
 
-### The Agent Autonomy Taxonomy
+1. **ಕಾರ್ಯಗತಗೊಳಿಸುವ ಸ್ತರ (Execution Layer — A I ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ):**  
+A I ಪ್ರಸ್ತಾಪಗಳನ್ನು ರಚಿಸುತ್ತದೆ (Draft), ಶಿಫಾರಸು ಮಾಡುತ್ತದೆ, ಅನುಮೋದಿತ ಕ್ರಿಯೆಗಳನ್ನು ಎಕ್ಸಿಕ್ಯೂಟ್ ಮಾಡುತ್ತದೆ, ಮಾನಿಟರ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ಆಡಿಟ್ ಮಾಡುತ್ತದೆ.
 
-A I agents autonomous levels par operate karte hain. Har level different risk profile aur different governance requirements represent karta hai. Taxonomy A I agents ke autonomy dimensions define karta hai:
+2. **ಆಡಳಿತ ಸ್ತರ (Governance Layer — A I ತನ್ನ ಸ್ವಂತ ಕ್ರಿಯೆಗಳನ್ನು ಆಳುತ್ತದೆ):**  
+ಪ್ರತಿಯೊಂದು ಕ್ರಿಯೆಗೂ ಸಿಸ್ಟಮ್ ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್, ಪ್ರೋಟೋಕಾಲ್ ಸ್ಟ್ಯಾಕ್ ಮತ್ತು ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಅನ್ನು ಅನ್ವಯಿಸುತ್ತದೆ. ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಚರ್‌ನಲ್ಲೇ ಅಡಕವಾಗಿರುವುದರಿಂದ ಪ್ರತಿಯೊಂದು ಕ್ರಿಯೆಗೂ ಮನುಷ್ಯನ ಹಸ್ತಕ್ಷೇಪ ಬೇಕಿಲ್ಲ.
 
-**1. Advisory Agents (Level 0 — Lowest Autonomy)**
+3. **ಮಾನವ ಮೇಲ್ವಿಚಾರಣಾ ಸ್ತರ (Human Oversight Layer — ಮಾನವರು ಆಡಳಿತವನ್ನೇ ಆಳುತ್ತಾರೆ):**  
+ಮಾನವರು ಗವರ್ನೆನ್ಸ್ ಪ್ಯಾಟರ್ನ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸುತ್ತಾರೆ, ಗವರ್ನೆನ್ಸ್ ಪರಿಣಾಮಕಾರಿತ್ವವನ್ನು ಆಡಿಟ್ ಮಾಡುತ್ತಾರೆ, ಮಿತಿಗಳನ್ನು ಮಾಪನಾಂಕ ಮಾಡುತ್ತಾರೆ ಮತ್ತು ಗವರ್ನೆನ್ಸ್ ವಿಫಲವಾದಾಗ ಮಾತ್ರ ಮಧ್ಯಪ್ರವೇಶಿಸುತ್ತಾರೆ.
 
-Advisory agents woh hain jo recommendations, suggestions, ya information provide karte hain, lekin actions execute nahi karte. Yeh human oversight ke under operate karte hain — human decisions lete hain, agents recommendations generate karte hain.
+ಅಂದರೆ: **"A I ಎಲ್ಲವನ್ನೂ ಮಾಡುತ್ತದೆ, ಅದನ್ನು A I ಆಳುತ್ತದೆ, ಮತ್ತು ಆ ಆಡಳಿತವನ್ನು ಮಾನವರು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತಾರೆ!"**
 
-Examples include karte hain:
-- Credit scoring models — loan recommendations generate karte hain, approvals nahi karte.
-- Medical decision support systems — diagnosis suggestions provide karte hain, treatment plans nahi design karte.
-- Robo-advisors — investment suggestions generate karte hain, trades execute nahi karte.
+### ಚಕ್ರಬಡ್ಡಿ ಬುದ್ಧಿವಂತಿಕೆಯ ಲಾಭ (I = MC²)
 
-Risk profile: Low to moderate. Human oversight minimal hai — yeh algorithms decisions generate karte hain, actions execute nahi karte.
+ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯ ಪ್ರಮುಖ ಶಕ್ತಿಯೆಂದರೆ ಚಕ್ರಬಡ್ಡಿಯಂತೆ ಬೆಳೆಯುವ ಬುದ್ಧಿವಂತಿಕೆ — I = MC². ಪ್ರತಿಯೊಂದು ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ ಕೂಡ ಹೊಸ ಸಂದರ್ಭವನ್ನು (Context) ಸೇರಿಸುತ್ತದೆ ಮತ್ತು ಮುಂದಿನ ನಿರ್ಧಾರದ ಗುಣಮಟ್ಟವನ್ನು ಸುಧಾರಿಸುತ್ತದೆ.
 
-Governance requirements: Standard A I governance sufficient hai. Governance Cycle Draft, Approve, aur Execute & Monitor stages applicable hain.
+220 ಅಂಗಡಿಗಳ ವಿತರಣಾ ಉದ್ಯಮವನ್ನು ನೋಡಿ:
+- ಸೈಕಲ್ 1: A I ಡಿಸ್ಪ್ಯಾಚ್ ಮಾರ್ಗ ಪ್ರಸ್ತಾಪಿಸುತ್ತದೆ. ಮನುಷ್ಯ ಅನುಮೋದಿಸುತ್ತಾನೆ. A I ಕಲಿಯುತ್ತದೆ — ಏನು ಕೆಲಸ ಮಾಡಿತು, ಏನು ವಿಫಲವಾಯಿತು ಎಂದು ದಾಖಲಿಸುತ್ತದೆ.
+- ಸೈಕಲ್ 2: ಸೈಕಲ್ 1 ರ ಅನುಭವ ಬಳಸಿ ಇನ್ನಷ್ಟು ಉತ್ತಮ ಪ್ರಸ್ತಾಪ ನೀಡುತ್ತದೆ.
+- ಸೈಕಲ್ 100: ಮಾನವ ಮ್ಯಾನೇಜರ್‌ಗಿಂತ ನೂರು ಪಟ್ಟು ಬುದ್ಧಿವಂತಿಕೆಯಿಂದ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ, ಏಕೆಂದರೆ ಸಿಸ್ಟಮ್ 100 ಸೈಕಲ್‌ಗಳ ಅಪಾರ ಸಂದರ್ಭವನ್ನು (Context) ಸಂಚಿತಗೊಳಿಸಿದೆ!
 
-**2. Constrained Agents (Level 1)**
+[BRANCH: "A I ತಪ್ಪು ಮಾಡಿದರೆ ಯಾರು ಹೊಣೆಗಾರರು?"]
+→ Alternative 1: Analogy
 
-Constrained agents woh hain jo actions execute karte hain, lekin limited scope aur strict guardrails ke under. Yeh bounded autonomy represent karte hain — specific parameters ke under decisions lete hain, broader policy violations nahi karte.
+### ನೈಜ ಕೇಸ್ ಸ್ಟಡಿ — ಹಸ್ತಚಾಲಿತದಿಂದ ಸಂಪೂರ್ಣ ಸ್ವಾಯತ್ತತೆಯವರೆಗೆ
 
-Examples include karte hain:
-- Automated trading systems — trades execute karte hain, risk limits ke under, aur circuit breakers trigger hote hain abnormal conditions pe.
-- Credit approval automation — applications automatically approve karte hain, predefined thresholds ke under, ₹5 lakh se kam amounts ke liye.
-- Manufacturing quality control — defective products automatically reject karte hain, quality standards ke under, human review ke liye escalate karte hain.
+220 ಅಂಗಡಿಗಳ ವಿತರಕ ಸಂಸ್ಥೆಯು ಹಂತ-ಹಂತವಾಗಿ ಸ್ವಾಯತ್ತತೆಯನ್ನು ಸಾಧಿಸಿತು:
+- **ಹಂತ 1 — ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್ (Class 2):** A I ಪ್ರಸ್ತಾಪಿಸಿತು, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಮ್ಯಾನೇಜರ್ ಅನುಮೋದನೆ ಬೇಕಾಗಿತ್ತು.
+- **ಹಂತ 2 — ಹ್ಯೂಮನ್-ಆನ್-ದಿ-ಲೂಪ್ (Class 3):** ಆರು ತಿಂಗಳ ಕಲಿಕೆಯ ನಂತರ, A I ಸ್ವತಃ ಎಕ್ಸಿಕ್ಯೂಟ್ ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿತು; ಮನುಷ್ಯರು ಕೇವಲ ದೋಷಗಳಿವೆಯೇ ಎಂದು ಮಾನಿಟರ್ ಮಾಡುತ್ತಿದ್ದರು.
+- **ಹಂತ 3 — ಸ್ವಾಯತ್ತ ಆಡಳಿತ (Class 4):** ಹನ್ನೆರಡು ತಿಂಗಳ ನಂತರ, ಸಂಪೂರ್ಣ ಸ್ವಾಯತ್ತತೆ. ಮನುಷ್ಯರು ಕೇವಲ ತ್ರೈಮಾಸಿಕ ಆಡಿಟ್ ಮತ್ತು ನೀತಿ ನಿರೂಪಣೆಯಲ್ಲಿ ಮಾತ್ರ ತೊಡಗಿಕೊಂಡರು.
 
-Risk profile: Moderate to high. Autonomy bounded hai, lekin potential consequences significant hain.
+ಫಲಿತಾಂಶ: ವಿತರಣಾ ಸಮಯ ಶೇಕಡಾ 18 ರಷ್ಟು ಇಳಿಕೆ! ವಿನಾಯಿತಿ ದರ ಶೇಕಡಾ 1.8 ರಷ್ಟು ನಿಯಂತ್ರಣದಲ್ಲಿದೆ!
 
-Governance requirements: Enhanced governance required hai. Governance Cycle tiers mapped hain. TAP tiered authority applicable hai. Real-time monitoring chahiye.
+[BRANCH: "ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್‌ನಿಂದ ಹ್ಯೂಮನ್-ಆನ್-ದಿ-ಲೂಪ್‌ಗೆ ಯಾವಾಗ ಬದಲಾಗಬಹುದು? ಮಿತಿ ಏನು?"]
+→ Alternative 2: ELI5
 
-**3. Autonomous Agents (Level 2 — Highest Autonomy)**
+### ಸ್ವಾಯತ್ತತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಸುವ ಐದು ಕವಚಗಳು
 
-Autonomous agents woh hain jo end-to-end workflows manage karte hain, actions execute karte hain, aur consequences handle karte hain, human intervention ke bina. Yeh highest autonomy aur highest risk level represent karte hain.
+1. **ಪ್ರೋಟೋಕಾಲ್ ಸ್ಟ್ಯಾಕ್ (Protocol Stack):** ಅನಧಿಕೃತ ಕ್ರಿಯೆಗಳನ್ನು ತಡೆಯುವ ಭದ್ರತಾ ಗಡಿ.
+2. **ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ (Governance Cycle):** Draft, Approve, Execute & Monitor, Audit, Learn — ನಿರಂತರ ಐದು ಹಂತಗಳ ಶಿಸ್ತು.
+3. **ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ (Periodic Table):** ಅಪಾಯದ ಮುನ್ನೆಚ್ಚರಿಕೆ.
+4. **TAP ಪ್ರೋಟೋಕಾಲ್:** ಶ್ರೇಣೀಕೃತ ಅಧಿಕಾರ ಮಿತಿಗಳು.
+5. **ಆಡಿಟ್ ಟ್ರಯಲ್ (Audit Trail):** ಪ್ರತಿಯೊಂದು ನಿರ್ಧಾರದ ಅಳಿಸಲಾಗದ ಸಾಕ್ಷ್ಯ.
 
-Examples include karte hain:
-- Fully autonomous supply chain systems — orders process karte hain, inventory manage karte hain, logistics coordinate karte hain, end-to-end, human review nahi.
-- Autonomous vehicle control systems — driving decisions lete hain, route planning karte hain, safety responses trigger karte hain, real-time.
-- Self-healing IT infrastructure — incidents detect karte hain, responses execute karte hain, recovery manage karte hain, automatic.
+[BRANCH: "ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯು ಪ್ರಾಯೋಗಿಕವಾಗಿ ಒಂದು ದಿನ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?"]
+→ Alternative 3: Examples
 
-Risk profile: Very high. Autonomy unbounded hai, consequences potentially catastrophic hain.
+### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ
 
-Governance requirements: Full governance required hai. Governance Cycle tiers mapped hain. TAP tiered authority mandatory hai. Multi-tiered escalation paths chahiye. Robust monitoring, logging, aur audit trail chahiye.
+ಇಂದಿನ ಮೂರನೇ ಗಂಟೆಯಲ್ಲಿ ನಿಮ್ಮ V2 Autonomous Enterprise Architecture ರೂಪಿಸುತ್ತೀರಿ — ಮೂರು ಸ್ತರಗಳು (Execution, Governance, Human Oversight) ಮತ್ತು ಸ್ವಾಯತ್ತತೆಯನ್ನು ಸುರಕ್ಷಿತವಾಗಿಸುವ ಐದು ಕವಚಗಳನ್ನು ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಅಳವಡಿಸುತ್ತೀರಿ.
 
-### The Three Anti-Patterns — Detail
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 10 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-Anti-patterns qismat fail hoti hain kyunki yeh human biases exploitation karti hain:
+ಸೆಷನ್ 10 ರಲ್ಲಿ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್‌ನ ಎಂಟು ಸ್ತಂಭಗಳನ್ನು ನಾವು ಆಳವಾಗಿ ಕಲಿಯಲಿದ್ದೇವೆ.
 
-**1. Wall of Tools**
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
+1. ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನಲ್ಲಿ ಆಟೊಮೇಷನ್ ಮತ್ತು ಸ್ವಾಯತ್ತತೆಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?
+2. ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯಲ್ಲಿ ಮಾನವರು ಎಕ್ಸಿಕ್ಯೂಶನ್ ಲೂಪ್‌ನಲ್ಲಿರದೆ 'ಆಡಳಿತದ ಆಡಳಿತ' (Governance-of-governance) ಲೂಪ್‌ನಲ್ಲಿರುವುದು ಏಕೆ?
+3. I = MC² ಸೂತ್ರವು ಉದ್ಯೋಗಿಗಳ ಸಂಖ್ಯೆಯನ್ನು ಹೆಚ್ಚಿಸದೆ ಸಂಸ್ಥೆಯ ಬುದ್ಧಿವಂತಿಕೆಯನ್ನು ಹೇಗೆ ಗುಣಿಸುತ್ತದೆ?
 
-Organisations A I tools ke liye full tool budget approve karti hain, har nind waale tool separately purchase karti hain, aur deploy kar deti hain. Result: chaos, inconsistency, aur risk blindness. Har tool alag alag team operate karti hai, alag alag risk profiles represent karti hai, aur alag alag governance requirements required karti hai.
-
-Consequence: Organisations entire A I portfolio ke liye risk visibility nahi rakh sakti — kaun sa tool kaun se risks create karta hai? Kaun sa risks overlap karta hai? Kaun sa gaps chalati hain?
-
-Quintuple framework protection: Governance Cycle policies ensure karti hain ki har A I tool Governance Cycle ke under draft ho, tiers assign hon, validation gates pass hon, aur monitoring protocols implement ho.
-
-**2. Point Solutions Before Foundations**
-
-Organisations specific use cases solve karne ke liye A I agents deploy karti hain, ek integrated risk management framework ke bina. Yeh ho sakta hai kyunki yeh ek attractive proposition hai — immediate value, immediate ROI, immediate deployment.
-
-Consequence: Fragmentation, gaps, aur compliance blind spots. Har solution alag alag risks create karta hai, alag alag governance requirements required karta hai, aur alag alag compliance obligations generate karta hai.
-
-Quintuple framework protection: Governance Cycle policies ensure karti hain ki har A I solution Governance Cycle ke under draft ho, tiers assign hon, validation gates pass hon, aur monitoring protocols implement ho.
-
-**3. Seamless = Failures**
-
-Organisations A I agents seamless integration achieve karti hain — agents operate karte hain, workflows integrate hote hain, aur failures undetected rehte hain. Yeh ho sakta hai kyunki seamless integration ek operational goal hai, oversight mechanisms zaroori hain.
-
-Consequence: Failures undetected rehte hain, risks unmonitored rehte hain, aur accountability diffused hota hai. Har failure different teams detect kar sakti hai, different ways mein, aur different times pe.
-
-Quintuple framework protection: Governance Cycle monitoring protocols ensure karti hain ki har A I agent real-time monitoring ke under aaye, logging implement ho, aur audit trails maintain ho.
-
-### Quintuple Framework's Autonomous Enterprise Safeguards
-
-Autonomous Enterprise deployments Quintuple Governance Cycle alignment operational safeguards provide karti hai:
-
-**Tiered Autonomy Governance** → Governance Cycle autonomy levels (Advisory, Constrained, Autonomous) mapped karti hai. Har level ke under, different validation gates applicable hain.
-
-**Multi-Tiered Escalation** → Governance Cycle TAP tiered authority implement karti hai — Advisory → Constrained → Autonomous, har level ke under escalation paths specific hain.
-
-**Real-Time Monitoring** → Governance Cycle Execute & Monitor stage autonomy levels ke under monitoring protocols implement karti hai — Tier 1: Advisory (standard monitoring), Tier 2: Constrained (enhanced monitoring), Tier 3: Autonomous (real-time monitoring with alerting).
-
-**Risk Classification Alignment** → Governance Cycle Periodic Table alignment autonomy levels ke under risks classify karti hai — Periodic Table categories applicable, ai risk register maintain.
-
-**Audit and Retrospective** → Governance Cycle Audit stage autonomy levels ke under audit schedules implement karti hai — Tier 1: quarterly, Tier 2: monthly, Tier 3: weekly aur event-triggered.
-
-### Enterprise Case Study — Bank Deployment of Autonomous Collections
-
-480 ಕೋಟಿ ರೂಪಾಯಿ bank, 30-day overdue customer loan collections ke liye autonomous collections agent deploy kiya. Collections agent yeh decisions leta hai: payment reminders send karta hai, payment plans offer karta hai, payment waivers approve karta hai, aur legal notices generate karta hai, agar necessary ho.
-
-Agent deployment se pehle, bank yeh ensure kiya ki:
-
-- Governance Cycle under tier-2 (Constrained) autonomy assign kiya gaya.
-- TAP tiered authority implement kiya gaya: payment reminders — Tier 2 (Manager, limit ₹1 lakh); payment plans — Tier 3 (Senior Manager, limit ₹5 lakh); payment waivers — Tier 4 (Branch Head, limit ₹10 lakh); legal notices — Tier 5 (Regional Head, no limit).
-- Real-time monitoring deployed kiya gaya: payment outcomes track kiye gaye, exception patterns detect kiye gaye, aur anomalies flag kiye gaye.
-- Periodic Table alignment performed: G-1 (Biased Adjudication, S4), H-1 (Human Delegation, S4), G-3 (Data Poisoning, S4), B-1 (Model Drift, S3), aur R-1 (Model-to-World Mismatch, S3) risks classify kiye gaye.
-- Audit schedule: monthly automated audits, quarterly human audits, aur annual full reviews.
-
-Result: Collections recovery rate 18% increase hua, operational costs 25% reduce hua, aur compliance incidents zero rahe. Agent deployed successfully tier-2 (Constrained) autonomy mein, yeh ensure karte hue ki automation benefits capture kiye gaye, governance risks mitigate kiye gaye.
-
-### Capstone Contribution — V1 Autonomy Tier Assessment
-
-Yeh session aapke V1 A I Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke deployment autonomy tier assessment chahiye:
-
-1. Aapke chosen deployment ke liye agent autonomy level (Advisory, Constrained, Autonomous) assign karo.
-2. Aapke autonomy level ke under applicable governance requirements specify karo — Governance Cycle gates, TAP tiers, monitoring, logging, aur audit.
-3. Aapke autonomy level ke under Periodic Table risks classify karo — ai risk register maintain karo.
-4. Aapke autonomy-related risks identify karo — boundary conditions, escalation paths, aur failure modes.
-
-### ಮುಕ್ತಾಯ — Session 10 Se Pehle Sochna
-
-Session 10 Eight Pillars sikhayega — woh framework jo aapke deployments strategic context mein place karta hai, infrastructure aur operational readiness ke aapke deployments ke saath.
-
-Teen questions aapke samajhne ke liye:
-
-1. Advisory, Constrained, aur Autonomous agents mein kya difference hai?
-2. Wall of Tools, Point Solutions Before Foundations, aur Seamless = Failures — yeh teen anti-patterns kyun fail hoti hain?
-3. Quintuple Governance Cycle autonomy levels ko operational safeguards mein kaise translаtе karta hai?
+ಮುಂದಿನ ಸೆಷನ್‌ನಲ್ಲಿ ಭೇಟಿಯಾಗೋಣ!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Constrained aur Autonomous agents mein kya difference hai? Kaun sa safer hai?"
-> **Purpose:** Constrained aur Autonomous agents ke difference samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "A I ತಪ್ಪು ಮಾಡಿದರೆ ಯಾರು ಹೊಣೆಗಾರರು?"  
+> **ಉದ್ದೇಶ:** ವಿಮಾನದ ಆಟೋಪೈಲಟ್ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಹೊಣೆಗಾರಿಕೆಯನ್ನು ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-Ek nawa driver ke baare mein socho. Pehli baar driving — instructor saath mein baitha hai, steering wheel aapke haath mein hai, lekin brake instructor ke paas hai. Aap car drive karte hain, decisions lete hain, actions execute karte hain — lekin brake instructor control karta hai. Yeh Constrained Agents jaise hai.
+ವಾಣಿಜ್ಯ ವಿಮಾನಯಾನವನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ವಿಮಾನದ ಹೆಚ್ಚಿನ ಹಾರಾಟವನ್ನು ಆಟೋಪೈಲಟ್ (Autopilot) ಸಿಸ್ಟಮ್ ನಿರ್ವಹಿಸುತ್ತದೆ — ಟೇಕ್ ಆಫ್, ನ್ಯಾವಿಗೇಷನ್, ಲ್ಯಾಂಡಿಂಗ್ ಎಲ್ಲವನ್ನೂ ಕಂಪ್ಯೂಟರ್ ಮಾಡುತ್ತದೆ. ಆದರೆ ಕಾಕ್‌ಪಿಟ್‌ನಲ್ಲಿ ಪೈಲಟ್‌ಗಳು ಕುಳಿತು ವೀಕ್ಷಿಸುತ್ತಿರುತ್ತಾರೆ.
 
-Jab aap experienced driver ban jate hain, aap akele drive karte hain, brake aapke paas hai, aap decisions lete hain, aap actions execute karte hain, aap consequences handle karte hain. Yeh Autonomous Agents jaise hai.
+ಒಂದು ವೇಳೆ ಆಟೋಪೈಲಟ್ ತಪ್ಪು ಮಾಡಿದರೆ, ಯಾರು ಜವಾಬ್ದಾರರು? ಆಟೋಪೈಲಟ್ ಸಾಫ್ಟ್‌ವೇರ್ ಮೇಲೆ ಕೋರ್ಟ್ ಕೇಸ್ ಹಾಕಲು ಸಾಧ್ಯವಿಲ್ಲ! ಸಂಪೂರ್ಣ ಜವಾಬ್ದಾರಿ ವಿಮಾನಯಾನ ಸಂಸ್ಥೆಯದ್ದಾಗಿರುತ್ತದೆ. ಸಂಸ್ಥೆಯು ಆಟೋಪೈಲಟ್ ನಿರ್ವಹಣೆ ಮಾಡಿರಬೇಕು, ಪೈಲಟ್‌ಗಳಿಗೆ ತರಬೇತಿ ನೀಡಿರಬೇಕು ಮತ್ತು ಸುರಕ್ಷತಾ ಗವರ್ನೆನ್ಸ್ ಕಾಪಾಡಿರಬೇಕು.
 
-Constrained agents jaise nawa driver: aap actions execute karte hain, lekin ek human hand brake ke saath — decisions bounded hain, actions limited hain, consequences controlled hain. Risk moderate hai, kyunki aapka instructor aapko bachata hai, lekin aap galat decisions se bach nahi sakte.
+ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯಲ್ಲೂ ಇದೇ ನಿಯಮ: A I ತಪ್ಪು ಮಾಡಿದಾಗ ಸಂಪೂರ್ಣ ಕಾನೂನು ಹೊಣೆಗಾರಿಕೆ ಸಂಸ್ಥೆಯ ಮೇಲಿರುತ್ತದೆ!
 
-Autonomous agents jaise experienced driver: aap actions execute karte hain, aur aap consequences handle karte hain. Risk higher hai, kyunki aapke paas brake hai, lekin aap galat decisions se bach nahi sakte.
+A I ಹೊಣೆಗಾರಿಕೆಯನ್ನು ಇಲ್ಲವಾಗಿಸುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಅದನ್ನು ಪುನರ್ವಿತರಣೆ ಮಾಡುತ್ತದೆ. ಸಂಸ್ಥೆಯು ತನ್ನ ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಚರ್, ಆಡಿಟ್ ಟ್ರಯಲ್ ಮತ್ತು ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆಯ ಮೂಲಕ ಹೊಣೆಗಾರಿಕೆಯನ್ನು ಸಾಬೀತುಪಡಿಸಬೇಕು.
 
-Difference autonomy ka nahi hai — dono drive karte hain. Difference control ka hai — Constrained Agents mein human brake hai, Autonomous Agents mein autonomous brake hai.
-
-Safety: Constrained Agents safer hain kyunki human brake aapko bachata hai. Autonomous Agents safer nahi hain, balki aapko experience chahiye. Constrained Agents aapko experience dikhayata hai, Autonomous Agents aapko experience dikhayata hai.
-
-Quintuple Governance Cycle dono autonomy levels ke liye operational safeguards provide karti hai — Constrained Agents ke liye TAP tiered authority, real-time monitoring, aur periodic audits. Autonomous Agents ke liye TAP tiers mandatory hain, robust monitoring, aur regular audits.
-
-Practical implication: agar aapke paas limited A I governance maturity hai, toh Constrained Agents aapke liye safer hain. Agar aapke paas full A I governance maturity hai, toh Autonomous Agents aapke liye safer hain. Tier 2 graduate ka perspective dono levels ke liye operational safeguards par operate karta hai.
+ಆದ್ದರಿಂದಲೇ ತಿದ್ದಲು ಸಾಧ್ಯವಾಗದ ಆಡಿಟ್ ಟ್ರಯಲ್ ಅಷ್ಟು ಮುಖ್ಯ — ಅದು ಪ್ರತಿಯೊಂದು ಕ್ರಿಯೆಯಲ್ಲೂ ಗವರ್ನೆನ್ಸ್ ನಿಯಮ ಪಾಲನೆಯಾಗಿತ್ತು ಎಂದು ಸಾಬೀತುಪಡಿಸುತ್ತದೆ!
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Wall of Tools anti-pattern kya hai? Hum kaise avoid kar sakte hain?"
-> **Purpose:** Wall of Tools anti-pattern samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್‌ನಿಂದ ಹ್ಯೂಮನ್-ಆನ್-ದಿ-ಲೂಪ್‌ಗೆ ಯಾವಾಗ ಬದಲಾಗಬಹುದು? ಮಿತಿ ಏನು?"  
+> **ಉದ್ದೇಶ:** ಕಾರು ಚಾಲನೆ ಕಲಿಯುವ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಪ್ರಗತಿಯ ಮಿತಿಗಳನ್ನು ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-Wall of Tools anti-pattern woh situation hai jab organisation har nind waale A I tool separately purchase karti hai, alag alag teams deploy karti hai, aur alag alag governance requirements follow karti hai. Result: chaos, inconsistency, aur risk blindness.
+ಮಗುವಿಗೆ ಸೈಕಲ್ ಅಥವಾ ಕಾರು ಕಲಿಸುವುದನ್ನು ಯೋಚಿಸಿ. ಮೊದಲ ದಿನವೇ ಒಬ್ಬನೇ ಓಡಿಸಲು ಬಿಡುವುದಿಲ್ಲ. ನೀವು ಪಕ್ಕದಲ್ಲೇ ಕುಳಿತು ಸ್ಟೀರಿಂಗ್ ಹಿಡಿದಿರುತ್ತೀರಿ — ಇದು ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್.
 
-**Scenario 1 — Ek company ke paas 5 A I tools hain:**
+ತಿಂಗಳುಗಳ ಕಾಲ ಯಾವುದೇ ತಪ್ಪು ಮಾಡದೆ ಚೆನ್ನಾಗಿ ಓಡಿಸಿದ ನಂತರ, ನೀವು ಅವನನ್ನು ಒಬ್ಬನೇ ಓಡಿಸಲು ಬಿಡುತ್ತೀರಿ, ಆದರೆ ಅವನು ಎಲ್ಲಿ ಹೋಗುತ್ತಿದ್ದಾನೆ ಎಂದು ಗಮನಿಸುತ್ತಿರುತ್ತೀರಿ — ಇದು ಹ್ಯೂಮನ್-ಆನ್-ದಿ-ಲೂಪ್.
 
-- Tool 1: Chatbot for customer support. Tier 2 team manage karta hai. Data quality controlled hai. Risk profile moderate hai.
-- Tool 2: Credit scoring model. Risk team manage karta hai. Human oversight hai. Risk profile high hai.
-- Tool 3: Fraud detection system. Security team manage karta hai. Real-time monitoring hai. Risk profile very high hai.
-- Tool 4: Inventory management A I. Operations team manage karta hai. Historical data pe trained hai. Risk profile low hai.
-- Tool 5: Marketing recommendation engine. Marketing team manage karta hai. No human oversight. Risk profile unknown hai.
+ವರ್ಷಗಳ ಸುರಕ್ಷಿತ ಚಾಲನೆಯ ನಂತರ ಸಂಪೂರ್ಣ ನಂಬಿಕೆ ಬರುತ್ತದೆ — ಇದು ಸ್ವಾಯತ್ತತೆ!
 
-Company ke paas full tool portfolio hai, lekin company full portfolio ke liye risk visibility nahi rakh sakti — kaun sa tool kaun se risks create karta hai? Kaun sa risks overlap karta hai? Kaun sa gaps chalati hain?
+ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನಲ್ಲಿ ಈ ಬದಲಾವಣೆಯು ಕೇವಲ ಉತ್ಸಾಹದಿಂದ ಬರುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಆಡಿಟ್ ಸಾಕ್ಷ್ಯಗಳಿಂದ ಬರುತ್ತದೆ:
+- **ಲೂಪ್‌ನಿಂದ ಆನ್-ದಿ-ಲೂಪ್‌ಗೆ:** ಕನಿಷ್ಠ 6 ತಿಂಗಳ ಆಡಿಟ್ ಡೇಟಾದಲ್ಲಿ ದೋಷಗಳ ಪ್ರಮಾಣ ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆಯಿರಬೇಕು.
+- **ಸ್ವಾಯತ್ತತೆಗೆ:** ಕನಿಷ್ಠ 12 ತಿಂಗಳ ಕಾಲ ಸಿಸ್ಟಮ್ ತನ್ನ ತಪ್ಪುಗಳನ್ನು ತಾನೇ ಗುರುತಿಸಿ ಸರಿಪಡಿಸಿಕೊಂಡಿದೆ (Self-correcting) ಎಂದು ಸಾಬೀತಾಗಬೇಕು.
 
-**Scenario 2 — Ek company ke paas 1 A I tool hai, unified governance ke saath:**
-
-- A I tool: Unified governance platform jo 5 A I tools manage karta hai. Har tool Governance Cycle ke under draft ho, tiers assign hon, validation gates pass hon, aur monitoring protocols implement ho. Company full portfolio ke liye risk visibility rakh sakti hai.
-
-**Practical implication:** Wall of Tools anti-pattern se avoid karne ke liye aapko unified governance framework chahiye. Har A I tool Governance Cycle ke under aaye, tiers assign hon, validation gates pass hon, aur monitoring protocols implement hon. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo har A I tool ke risks manage karta hai.
+ಸ್ವಾಯತ್ತತೆಯನ್ನು ಉಡುಗೊರೆಯಾಗಿ ನೀಡುವುದಿಲ್ಲ — ಅದನ್ನು ಗಳಿಸಿಕೊಳ್ಳಬೇಕು (Earned, not granted)!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "TAP tiers autonomous deployments mein kaise apply hote hain? Hum kaun sa tiers deploy kare?"
-> **Purpose:** TAP tiered authority autonomous deployments mein samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯು ಪ್ರಾಯೋಗಿಕವಾಗಿ ಒಂದು ದಿನ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?"  
+> **ಉದ್ದೇಶ:** ಚಿಲ್ಲರೆ ದಾಸ್ತಾನು ನಿರ್ವಹಣೆಯಲ್ಲಿ ಸ್ವಾಯತ್ತತೆಯ ಒಂದು ದಿನದ ದಿನಚರಿ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-TAP tiered authority autonomous deployments mein yeh ensure karta hai ki autonomous agents bhi governance ke under aaye — agents actions execute karte hain, lekin tiers aur limits ke saath. Hum iske liye teen concrete examples de sakte hain:
+ಚಿಲ್ಲರೆ ವ್ಯಾಪಾರದ ಸ್ವಾಯತ್ತ ದಿನಚರಿಯನ್ನು ನೋಡಿ:
 
-**Example 1 — Constrained Agent.** Ek manufacturing plant quality control A I agent operate karta hai. Agent quality standards ke under decisions leta hai, defects detect karta hai, aur products reject karta hai.
+- **ಬೆಳಿಗ್ಗೆ 06:00 — ಬೇಡಿಕೆ ಮುನ್ಸೂಚನೆ:** ಡಿಮ್ಯಾಂಡ್ ಫೋರ್‌ಕಾಸ್ಟ್ ಪರ್ಸೋನಾ 500 ಉತ್ಪನ್ನಗಳ ಮಾರಾಟ ಮುನ್ಸೂಚನೆಯ ಕರಡು ತಯಾರಿಸುತ್ತದೆ.
+- **ಬೆಳಿಗ್ಗೆ 07:00 — ಖರೀದಿ ಆದೇಶಗಳು:** ಸಪ್ಲೈ ಚೈನ್ ಪರ್ಸೋನಾ ಖರೀದಿ ಆರ್ಡರ್‌ಗಳನ್ನು ಡ್ರಾಫ್ಟ್ ಮಾಡುತ್ತದೆ. 5 ಲಕ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ ಮೊತ್ತದ ಆರ್ಡರ್‌ಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅನುಮೋದನೆಗೊಳ್ಳುತ್ತವೆ (TAP Class 1). 5 ಲಕ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಹಣಕಾಸು ಪರ್ಸೋನಾಗೆ ಹೋಗುತ್ತದೆ.
+- **ಬೆಳಿಗ್ಗೆ 08:00 — ಎಕ್ಸಿಕ್ಯೂಶನ್:** ಅನುಮೋದಿತ ಆರ್ಡರ್‌ಗಳನ್ನು ACP ಪ್ರೋಟೋಕಾಲ್ ಮೂಲಕ ವೆಂಡರ್‌ಗಳಿಗೆ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಕಳುಹಿಸಲಾಗುತ್ತದೆ.
+- **ಬೆಳಿಗ್ಗೆ 09:00 — ಆಡಿಟ್:** ಹಿಂದಿನ ದಿನದ ಎಲ್ಲಾ ಆರ್ಡರ್‌ಗಳು, ಡೆಲಿವರಿಗಳು ಸರಿಯಾಗಿ ನಡೆದಿವೆಯೇ ಎಂದು ಸಿಸ್ಟಮ್ ತಾನೇ ಆಡಿಟ್ ಮಾಡುತ್ತದೆ.
+- **ಬೆಳಿಗ್ಗೆ 10:00 — ಕಲಿಕೆ (Learn):** ಆಡಿಟ್‌ನಲ್ಲಿ ಪತ್ತೆಯಾದ ಅಂಶಗಳಿಂದ (ಉದಾಹರಣೆಗೆ ಒಂದು ನಿರ್ದಿಷ್ಟ ಹಾಲಿನ ಪ್ಯಾಕೆಟ್ ಬೇಡಿಕೆ ಶೇಕಡಾ 15 ರಷ್ಟು ಹೆಚ್ಚಾಗಿತ್ತು) ಮುಂದಿನ ದಿನದ ಮುನ್ಸೂಚನೆಯನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿಕೊಳ್ಳುತ್ತದೆ.
+- **ಮಧ್ಯಾಹ್ನ 12:00 — ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆ:** ಕಂಪನಿಯ COO ಗವರ್ನೆನ್ಸ್ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್ ನೋಡುತ್ತಾರೆ. ಶೇಕಡಾ 98 ರಷ್ಟು ಕ್ರಿಯೆಗಳು ನಿಯಮದಂತೆ ನಡೆದಿವೆ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳುತ್ತಾರೆ.
 
-- Tier 1 (Agent): Agent standard quality decisions leta hai — low-severity defects flag karta hai, warnings generate karta hai, aur documentation update karta hai.
-- Tier 2 (Supervisor): Supervisor medium-severity defects ke decisions leta hai — products reject karta hai, production pause karta hai, aur investigations initiate karta hai.
-- Tier 3 (Manager): Manager high-severity defects ke decisions leta hai — production halt karta hai, orders cancel karta hai, aur customers inform karta hai.
-
-**Example 2 — Autonomous Agent.** Ek logistics company autonomous supply chain A I agent operate karta hai. Agent orders process karta hai, inventory manage karta hai, logistics coordinate karta hai, end-to-end, human intervention ke bina.
-
-- Tier 1 (Agent): Agent standard supply chain decisions leta hai — order processing, inventory management, route planning, aur carrier selection.
-- Tier 2 (Supervisor): Supervisor complex decisions leta hai — supply chain reconfiguration, emergency sourcing, aur customer escalations.
-- Tier 3 (Manager): Manager strategic decisions leta hai — contract renegotiations, capacity expansions, aur partner onboarding.
-
-**Example 3 — Hybrid Agent.** Ek healthcare system autonomous diagnostic A I agent operate karta hai. Agent patient diagnosis assist karta hai, treatment plans suggest karta hai, aur medications prescribe karta hai, limited autonomy ke saath.
-
-- Tier 1 (Agent): Agent standard diagnosis assist karta hai — symptom analysis, preliminary diagnosis, aur treatment suggestions.
-- Tier 2 (Supervisor): Supervisor complex diagnosis decisions leta hai — referral recommendations, specialized testing orders, aur treatment plan approvals.
-- Tier 3 (Manager): Manager final decisions leta hai — high-risk treatment approvals, emergency interventions, aur patient outcome reviews.
-
-Pattern: TAP tiered authority autonomous deployments mein yeh ensure karta hai ki autonomous agents bhi governance ke under aaye — agents actions execute karte hain, lekin tiers aur limits ke saath. Har tier specific responsibilities rakhta hai, specific escalation paths follow karta hai, aur specific accountability maintain karta hai. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo autonomous agents ke risks manage karta hai.
+A I ಕೆಲಸ ಮಾಡುತ್ತದೆ, A I ಆಳುತ್ತದೆ, ಮನುಷ್ಯರು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುತ್ತಾರೆ!
 
 ---
 
@@ -245,9 +163,9 @@ Pattern: TAP tiered authority autonomous deployments mein yeh ensure karta hai k
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Constrained aur Autonomous agents mein kya difference hai? Kaun sa safer hai?" | "The Agent Autonomy Taxonomy" ke baad — "The Three Anti-Patterns — Detail" se pehle | Alt 1: Analogy |
-| 2 | "Wall of Tools anti-pattern kya hai? Hum kaise avoid kar sakte hain?" | "The Three Anti-Patterns — Detail" ke baad — "Quintuple Framework's Autonomous Enterprise Safeguards" se pehle | Alt 2: ELI5 |
-| 3 | "TAP tiers autonomous deployments mein kaise apply hote hain? Hum kaun sa tiers deploy kare?" | "Enterprise Case Study — Bank Deployment of Autonomous Collections" ke baad — "Capstone Contribution" se pehle | Alt 3: Examples |
+| 1 | "A I ತಪ್ಪು ಮಾಡಿದರೆ ಯಾರು ಹೊಣೆಗಾರರು?" | After ಚಕ್ರಬಡ್ಡಿ ಬುದ್ಧಿವಂತಿಕೆಯ ಲಾಭ — before Edu-OS ಪುರಾವೆ | Alt 1: Analogy |
+| 2 | "ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್‌ನಿಂದ ಹ್ಯೂಮನ್-ಆನ್-ದಿ-ಲೂಪ್‌ಗೆ ಯಾವಾಗ ಬದಲಾಗಬಹುದು? ಮಿತಿ ಏನು?" | After ನೈಜ ಕೇಸ್ ಸ್ಟಡಿ — before ಸುರಕ್ಷಿತವಾಗಿಸುವ ಐದು ಕವಚಗಳು | Alt 2: ELI5 |
+| 3 | "ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಯು ಪ್ರಾಯೋಗಿಕವಾಗಿ ಒಂದು ದಿನ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ?" | After ಐದು ಕವಚಗಳು — before ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ | Alt 3: Examples |
 
 ---
 
@@ -255,4 +173,4 @@ Pattern: TAP tiered authority autonomous deployments mein yeh ensure karta hai k
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

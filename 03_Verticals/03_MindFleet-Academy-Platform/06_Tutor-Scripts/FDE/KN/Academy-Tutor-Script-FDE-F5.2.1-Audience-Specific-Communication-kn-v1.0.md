@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.2.1 — Audience-Specific Communication — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Kannada)
+title: FDE-F5.2.1 — Audience-Specific Communication — Tutor Script (Kannada)
 lesson_id: FDE-F5.2.1
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 11, Lesson 1
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.1_Audience-Specific-Communication.md
+translation_of: Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,223 +18,147 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.2.1: audience-specific communication (Kannada)
+# Tutor Script — F D E-F5.2.1: Audience-Specific Communication (Kannada)
 
-> **ಈ ஸ்கிரிப்ட் ಏನು செய்கிறது:** F D E Programme, Strand F5, Unit 11, Lesson 1 — audience-specific communication கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ಈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** F D E Strand F5, Unit 11, Lesson 1 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಪ್ರೇಕ್ಷಕ-ನಿರ್ದಿಷ್ಟ ಸಂವಹನ: ಒಂದೇ ಸ್ಲೈಡ್ ಮತ್ತು ಮೂರು ವಿಭಿನ್ನ ಅಪಾರ್ಥಗಳು, ನಾಲ್ಕು ಪ್ರೇಕ್ಷಕರು (Sponsor, Operator, Engineer, Compliance), ಒಂದು ಸತ್ಯ ಸಂಗತಿ ಮತ್ತು ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳು (One fact set, four framings), ಕ್ರಾಸ್-ಆಡಿಯನ್ಸ್ ಪರೀಕ್ಷೆ, ಮತ್ತು ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿ (Unverified list).
 >
-> **பயன்பாடு:** ಪ್ರಮುಖ ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ. ಕೋಡ್ ಉಲ್ಲೇಖಗಳು ಸಾರ್ವತ್ರಿಕವಾಗಿವೆ.
 
 ---
 
-## ಪ್ರಮುಖ ஸ்கிரிப்ட்
+## MAIN SCRIPT
 
-### ಆರಂಭ — ஒரு slide, மூன்று வெவ்வேறு briefings
+### ಆರಂಭ — ಒಂದೇ ಸ್ಲೈಡ್, ಆದರೆ ಮೂರು ಕೋಣೆಗಳಲ್ಲಿ ಮೂರು ಅಪಾರ್ಥಗಳು!
 
-ஒரு ஒற்றை status slide ஒரு வாரத்தில் மூன்று rooms-இல் காட்டப்படுகிறது. அது சொல்கிறது: *Core loop working end to end real data-இல். Reporting-இல் two known gaps. Pilot team-க்கு ready.*
+ಒಂದೇ ಒಂದು ಸ್ಟೇಟಸ್ ಸ್ಲೈಡ್ ಅನ್ನು ಒಂದೇ ವಾರದಲ್ಲಿ ಮೂರು ಪ್ರತ್ಯೇಕ ಕೋಣೆಗಳಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ಆ ಸ್ಲೈಡ್‌ನಲ್ಲಿ ಹೀಗಿತ್ತು:  
+*ನೈಜ ಡೇಟಾದ ಮೇಲೆ ಕೋರ್ ಲೂಪ್ ಸಂಪೂರ್ಣವಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತಿದೆ. ರಿಪೋರ್ಟಿಂಗ್‌ನಲ್ಲಿ ಎರಡು ಕೊರತೆಗಳಿವೆ. ಪೈಲಟ್ ತಂಡಕ್ಕೆ ಸಾಫ್ಟ್‌ವೇರ್ ಸಿದ್ಧವಾಗಿದೆ.*
 
-**Sponsor "ready" ನನ್ನறு கேட்கிறார்.** அவர் ஒரு date ಅನ್ನು காத்திருந்தார். அவர் board உரையாடலில் ಆ வார்த்தையை repeat செய்கிறார், reporting பற்றிய வாக்கியம் இல்லாமல், reporting பற்றிய வாக்கியம் ஒரு date போல இல்லை.
+**ಸ್ಪಾನ್ಸರ್ (Sponsor) ಕೇಳಿಸಿಕೊಂಡಿದ್ದು: "ಸಿದ್ಧವಾಗಿದೆ!"** ಆತ ಲಾಂಚ್ ದಿನಾಂಕಕ್ಕಾಗಿ ಕಾಯುತ್ತಿದ್ದ. ರಿಪೋರ್ಟಿಂಗ್ ಸಮಸ್ಯೆಯನ್ನು ಬಿಟ್ಟು, ಬೋರ್ಡ್ ಮೀಟಿಂಗ್‌ನಲ್ಲಿ "ಪ್ರಾಡಕ್ಟ್ ರೆಡಿಯಾಗಿದೆ" ಎಂದು ಘೋಷಿಸಿಬಿಟ್ಟನು!
 
-**Operator "it will replace the thing I do" ನನ್ನறு கேட்கிறார்.** யாரும் ಅದನ್ನುச் சொல்லவில்லை. ஆனால் operator இல்லாத ஒரு அறையில் "core loop working", அதை shorten செய்த manager-ஆல் relay செய்யப்பட்டது, redundancy பற்றிய rumour ஆகிறது — operator-இன் onboarding-இன் போது cooperation அமைதியாக மாறுகிறது.
+**ಆಪರೇಟರ್ (Operator - ಸಿಬ್ಬಂದಿ) ಕೇಳಿಸಿಕೊಂಡಿದ್ದು: "ನನ್ನ ಕೆಲಸ ಹೋಗಲಿದೆ!"** ಆ ಮೀಟಿಂಗ್‌ನಲ್ಲಿ ಆಪರೇಟರ್ ಇರಲಿಲ್ಲ, ಮ್ಯಾನೇಜರ್ ಸಂಕ್ಷಿಪ್ತವಾಗಿ ಹೇಳಿದ ಮಾತು "ನಿಮ್ಮ ಜಾಗಕ್ಕೆ ಸಾಫ್ಟ್‌ವೇರ್ ಬಂದಿದೆ" ಎಂಬ ವದಂತಿಯಾಗಿ ಹಬ್ಬಿತು! ಆಪರೇಟರ್‌ಗಳು ಹೊಸ ಸಿಸ್ಟಮ್ ಕಲಿಯಲು ಅಸಹಕಾರ ತೋರಿಸಲಾರಂಭಿಸಿದರು!
 
-**Engineer "two known gaps, pilot soon" ನನ್ನறு கேட்கிறார்.** அவர் gaps scheduled ನನ್ನறு assume செய்கிறார். அவை scheduled இல்லை; discovered, listed, இப்போது யாருடைய plan-இலும் இல்லை, slide state விவரித்தது, commitment ಅಲ್ಲ.
+**ಇಂಜಿನಿಯರ್ (Engineer) ಕೇಳಿಸಿಕೊಂಡಿದ್ದು: "ಎರಡು ಕೊರತೆಗಳಿವೆ ಮತ್ತು ಪೈಲಟ್ ಬೇಗ ಬರಲಿದೆ!"** ಆ ಎರಡು ಕೊರತೆಗಳನ್ನು ಸರಿಪಡಿಸಲು ಈಗಾಗಲೇ ಕೆಲಸ ಶೆಡ್ಯೂಲ್ ಆಗಿದೆ ಎಂದು ಆಕೆ ಭಾವಿಸಿದಳು. ಆದರೆ ಯಾರ ಪ್ಲಾನ್‌ನಲ್ಲೂ ಅದು ಇರಲೇ ಇಲ್ಲ!
 
-Slide-இல் ஒரு வாக்கியமும் false இல்லை. ஒவ்வொரு audience-ம் அது கேட்க வேண்டியதை அதனுடன் complete செய்தது, மூன்று completions incompatible. Reconciliation, அது வந்தபோது, truth பற்றிய வாதம் ಅಲ್ಲ — எல்லோரும் slide ಅನ್ನು agree செய்தனர் — மூன்று separate expectations பற்றியது, அவை தரப்பட்ட நபருக்காக ಯಾವುದುவும் written இல்லாத ಹಂತயில் hardened.
+ಸ್ಲೈಡ್‌ನಲ್ಲಿ ಬರೆದ ಒಂದೇ ಒಂದು ವಾಕ್ಯವೂ ಸುಳ್ಳಾಗಿರಲಿಲ್ಲ!  
+ಆದರೆ ಪ್ರತಿಯೊಬ್ಬ ಪ್ರೇಕ್ಷಕನೂ ತನಗೆ ಬೇಕಾದಂತೆ ಆ ವಾಕ್ಯವನ್ನು ಪೂರ್ಣಗೊಳಿಸಿಕೊಂಡನು, ಮತ್ತು ಆ ಮೂರು ನಿರೀಕ್ಷೆಗಳೂ ಪರಸ್ಪರ ಸಂಘರ್ಷಕ್ಕೆ ಬಂದವು!
 
-> **Failure mode ஒரு audience ಅನ್ನು lying ಅಲ್ಲ. ஒரு audience-க்கு true விஷயத்தை மற்றொருவர் dispute ಮಾಡಲುும் form-இல் சொல்வது, மேலும் record இல்லாமல் மூன்று rooms-இல் செய்வது.**
+> **ಸಂವಹನದ ನೈಜ ವೈಫಲ್ಯವೆಂದರೆ ಸುಳ್ಳು ಹೇಳುವುದಲ್ಲ — ಒಂದು ಕೋಣೆಯಲ್ಲಿ ಹೇಳಿದ ಸತ್ಯವನ್ನು ಇನ್ನೊಂದು ಕೋಣೆಯಲ್ಲಿ ಒಪ್ಪಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗದ ರೀತಿಯಲ್ಲಿ ಹೇಳುವುದು, ಮತ್ತು ಯಾವುದೇ ಲಿಖಿತ ದಾಖಲೆಯಿಲ್ಲದೆ ಮೂರು ಕೋಣೆಗಳಲ್ಲಿ ಮೂರು ಬಗೆಯಾಗಿ ಮಾತನಾಡುವುದು!**
 
-[BRANCH: "உண்மை சொல்வதற்கும் lie சொல்வதற்கும் communication-இல் வித்தியாசம் ಏನು?"]
-→ விருப்பம் 1: analogy
+[BRANCH: "ಸಂವಹನದಲ್ಲಿ ಸತ್ಯ ಮತ್ತು ಸುಳ್ಳಿನ ವ್ಯತ್ಯಾಸವೇನು?"]
+→ Alternative 1: Analogy
 
-### ನಾನುகு audiences, ஒவ்வொன்றும் கேட்கும் கேள்வி
+### ನಾಲ್ಕು ಪ್ರೇಕ್ಷಕರು ಮತ್ತು ಅವರ ನೈಜ ಪ್ರಶ್ನೆಗಳು
 
-ஒவ்வொரு audience-ம் "இது எனக்கு ಏನು அர்த்தம்" ನನ್ನற பதிப்பைக் கேட்கிறது, form மூன்றை ஒன்றை answer ಮಾಡಲು மற்ற மூன்றை mislead ಮಾಡಲು போதுமான அளவு வேறுபடுகிறது:
+ಪ್ರತಿಯೊಬ್ಬ ಪ್ರೇಕ್ಷಕನೂ "ಇದರಿಂದ ನನಗೇನು ಲಾಭ/ನಷ್ಟ?" ಎಂದು ಕೇಳುತ್ತಿರುತ್ತಾನೆ:
+1. **ಸ್ಪಾನ್ಸರ್ (ಹಣ ಮತ್ತು ರಿಸ್ಕ್ ಹೊತ್ತವನು):** ಏನು ಬದಲಾಗುತ್ತದೆ, ಯಾವ ದಿನಾಂಕದೊಳಗೆ ಮುಗಿಯುತ್ತದೆ, ಮತ್ತು ಇದಕ್ಕೆ ಏನು ಅಡ್ಡಿಯಾಗಬಹುದು? (ಅಳೆಯಬಹುದಾದ ನೈಜ ನೋವು ಮತ್ತು ಔಟ್‌ಕಮ್ ಮಾನದಂಡ).
+2. **ಆಪರೇಟರ್ (ನೆಲಮಟ್ಟದಲ್ಲಿ ಕೆಲಸ ಮಾಡುವವನು):** ನನ್ನ ದೈನಂದಿನ ದಿನಚರಿಯಲ್ಲಿ ಮಂಗಳವಾರ ಏನು ಬದಲಾಗುತ್ತದೆ? ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ತಪ್ಪಾದಾಗ ನಾನು ಯಾರಿಗೆ ಕರೆ ಮಾಡಬೇಕು?
+3. **ಇಂಜಿನಿಯರ್ (ನಿರ್ಮಿಸಿ ರನ್ ಮಾಡುವವನು):** ಯಾವ ಕಾಂಟ್ರ್ಯಾಕ್ಟ್‌ಗಳು ಮುರಿಯುತ್ತವೆ, ಯಾವುದು ಇನ್ನೂ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟಿಲ್ಲ, ಮತ್ತು ರೋಲ್‌ಬ್ಯಾಕ್ ಎಲ್ಲಿದೆ?
+4. **ಕಂಪ್ಲೈಯನ್ಸ್ ಮತ್ತು ರಿಸ್ಕ್:** ಯಾವ ಡೇಟಾ, ಯಾವ ಕಾನೂನಿನ ಅಡಿಯಲ್ಲಿ, ಮತ್ತು ಯಾವ ಸಾಕ್ಷ್ಯಾಧಾರದೊಂದಿಗೆ ಹರಿಯುತ್ತಿದೆ?
 
-| Audience | அவர்கள் உண்மையில் கேட்கும் கேள்வி | அதற்கு பதிலளிப்பது |
-|---|---|---|
-| **Sponsor** — money மற்றும் risk வைத்திருப்பவர் | ಏನು மாறும், எப்போது, எது நிறுத்த முடியும் | Measured pain, bounded change, outcome criterion, named risks |
-| **Operator** — வேலை செய்பவர் | என் நாளில் ಏನು மாறுகிறது, ದೋಷம்போது ಏನು நடக்கிறது | அவர்கள் சொந்த tasks-இன் before-and-after, exceptions, யாரை call செய்வது |
-| **Engineer** — build மற்றும் run செய்பவர் | எது true ஆக இருக்க வேண்டும், எது unverified, எது breaks | Contracts, invariants, unverified list, rollback |
-| **Risk or compliance** — obligation வைத்திருப்பவர் | ಯಾವ data, ಯಾವ instrument-இன் கீழ், ಏನು evidence | Data map, instrument, control, record |
+### ಒಂದು ಸತ್ಯ ಸಂಗತಿ, ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳು (One Fact Set, Four Framings)
 
-Sponsor-இன் கேள்வி **outcomes மற்றும் confidence** பற்றியது. Operator-இன் கேள்வி **அவரது சொந்த நாள்** பற்றியது, new system-ஐப் பற்றிய briefing அடிக்கடி operator-இன் Tuesday ಅನ್ನು விவரிக்காது — system-இன் features மட்டுமே. Engineer-இன் கேள்வி **எது true** பற்றியது. Compliance கேள்வி **ಏನು owed, யாருக்கு, ಯಾವ authority** பற்றியது.
+ವೃತ್ತಿಪರ ಸಂವಹನ ಎಂದರೆ ನಾಲ್ಕು ಕೋಣೆಗಳಲ್ಲಿ ನಾಲ್ಕು ಬೇರೆ ಬೇರೆ ಕಥೆಗಳನ್ನು ಕಟ್ಟುವುದು ಅಲ್ಲ!  
+**ಒಂದೇ ಒಂದು ಲಿಖಿತ ಸತ್ಯ ಸಂಗತಿಗಳ ಸೆಟ್ (Fact Set) ಇರಬೇಕು, ಮತ್ತು ಅದರಿಂದ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಅವರವರ ಭಾಷೆಯಲ್ಲಿ ಆಯ್ದುಕೊಂಡು ಹೇಳಬೇಕು (Four selections)!**
 
-Sponsor ಅನ್ನು நோக்கிய செய்தி — outcome, date, risk — operator ಅನ್ನು அவர்கள் எதிர்கால வேலை பற்றிய statement-ஆகவும் engineer ಅನ್ನು அவர்கள் ಮಾಡಲುாத promise-ஆகவும் கேட்கிறது. Engineer ಅನ್ನು நோக்கிய செய்தி — contracts மற்றும் caveats — sponsor ಅನ್ನು அது ready இல்லை ನನ್ನற admission ಆಗಿ கேட்கிறது.
+- ಸ್ಪಾನ್ಸರ್‌ಗೆ: ಹಣಕಾಸಿನ ವೆಚ್ಚ ಮತ್ತು ರಿಸ್ಕ್.
+- ಆಪರೇಟರ್‌ಗೆ: ಅವನ ನಿರ್ದಿಷ್ಟ ಟಾಸ್ಕ್ ಮತ್ತು ಬದಲಿ ಮಾರ್ಗ.
+- ಇಂಜಿನಿಯರ್‌ಗೆ: ನಿಖರವಾದ ಕಮಿಟ್ ಹ್ಯಾಶ್ ಮತ್ತು ಟೆಸ್ಟ್ ರಿಸಲ್ಟ್.
 
-### ஒரு fact set, ನಾನುகு framings
+ಮತ್ತು ಅತ್ಯಂತ ಪ್ರಮುಖ ಸಾಲು: **"ಯಾವುದು ಇನ್ನೂ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟಿಲ್ಲ (What is not verified)"** ಎಂಬ ಮುಕ್ತ ಪಟ್ಟಿ ಮೂವರ ಮುಂದೆಯೂ ಇರಬೇಕು! ಇದುವೇ ಸಂವಹನಕ್ಕೆ ನೈಜ ವಿಶ್ವಾಸಾರ್ಹತೆಯನ್ನು ತರುತ್ತದೆ.
 
-Professional form ನಾನುகு வெவ்வேறு stories ಅಲ್ಲ. அது **ஒரு fact set, ஒருமுறை stated, அதிலிருந்து ನಾನುகு selections** — ஒவ்வொரு selection true, ஒவ்வொரு selection அதன் audience-க்கு முழுமையானது, ಯಾವುದುவும் மற்றவற்றை contradict செய்யவில்லை.
+### ಕ್ರಾಸ್-ಆಡಿಯನ್ಸ್ ಪರೀಕ್ಷೆ (The Cross-Audience Test)
 
-| Fact set-இன் element | Sponsor-இன் selection | Operator-இன் selection | Engineer-இன் selection |
-|---|---|---|---|
-| Measured pain | எண், month-க்கு அது ಏನು செலவு | அது நடக்கும் task | Process step மற்றும் data source |
-| Bounded change | Pilot ಏನು ಮಾಡಲುும், ಏನು ಮಾಡಲುாது | அவர்கள் ಏನು வித்தியாசமாக செய்வார்கள், எப்போது முதல் | Delta, dependencies-உடன் |
-| What verified | இருக்கும் evidence | அவர்கள் எதை rely செய்யலாம் | அதை ರಚಿಸಲುிய test |
-| What not verified | Risk, consequence terms-இல் | "இது நடந்தால், ಇದನ್ನುச் செய்து ಈ நபரை call ಮಾಡಲುுங்கள்" | Unverified list, அதை close ಮಾಡಲುும் check |
-| What comes next | கேட்கப்படும் decision | அவர்கள் training date | ಮುಂದಿನ milestone மற்றும் gate |
+ಸಂವಹನದ ಸುವರ್ಣ ಪರೀಕ್ಷೆ:
+> **ಒಬ್ಬ ಪ್ರೇಕ್ಷಕನಿಗೆ ಹೇಳಿದ ಮಾತನ್ನು ಇನ್ನೊಬ್ಬ ಪ್ರೇಕ್ಷಕರ ಎದುರು ಗಟ್ಟಿಯಾಗಿ ಓದಲು ನಿಮಗೆ ನಾಚಿಕೆಯಾಗುವುದಾದರೆ ಅಥವಾ ಧೈರ್ಯವಿಲ್ಲದಿದ್ದರೆ — ಆ ಮಾತನ್ನು ನೀವು ಎಂದಿಗೂ ಆಡಬಾರದು!**
 
-"What not verified" row briefing ಅನ್ನು pitch-லிருந்து பிரிக்கும் ஒன்று. அது எல்லா மூன்று columns-இலும் appears, ஒவ்வொரு audience consequence language-இல் phrase செய்யப்பட்டு — அது மூன்றிலும் appears ಎನ್ನುವುದುதான் மற்ற rows credible ஆக்குகிறது.
+"ಪೈಲಟ್ ರೆಡಿಯಾಗಿದೆ" ಎಂದು ಸ್ಪಾನ್ಸರ್‌ಗೆ ಹೇಳಿ, ಇಂಜಿನಿಯರ್ ಎದುರು "ಇನ್ನೂ ಹತ್ತು ಬಗ್‌ಗಳಿವೆ" ಎಂದು ಹೇಳುವುದು ವೃತ್ತಿಪರ ದ್ರೋಹ!
 
-### consulting communication-இன் மூன்று sins
+[BRANCH: "ಒಂದು ಸತ್ಯ ಸೆಟ್‌ನಿಂದ ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳನ್ನು ಮಾಡಿದ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?"]
+→ Alternative 2: Examples
 
-| Sin | அதன் form | அது ஏன் fatal |
-|---|---|---|
-| **The omni-message** | எல்லோரையும் satisfy எழுதப்பட்ட ஒரு document | அது dense, unread, ஒருவரின் actual ಪ್ರಶ್ನೆக்கும் பதிலளிக்காது |
-| **The compatible lie** | ஒரு அறைக்கு ஒரு emphasis | Rooms இறுதியில் notes ஒப்பிடுகின்றன, comparison unrecoverable |
-| **The caveat flood** | ஒவ்வொரு statement-ம் சமமாக hedged | எல்லாவற்றையும் hedge செய்வது ಯಾವುದುவும் known இல்லை ನನ್ನபதை signal செய்கிறது, known உள்ளவை உட்பட |
+### 'ಗೊತ್ತಿಲ್ಲ' ಎಂದು ಹೇಳುವುದು ಹೇಗೆ?
 
-இரண்டாவது careers destroy ಮಾಡಲುும் ஒன்று, அது வழக்கமாக intended இல்லை. அது எழுகிறது, ஏனெனில் ஒவ்வொரு audience-இன் ಪ್ರಶ್ನೆயும் தருணத்தில் முக்கியமானது போல் தோன்றுகிறது. Remedy structural: **fact set ಅನ್ನು முதலில் எழுதுங்கள், நீங்கள் யாருக்கு briefing செய்கிறீர்கள் ನನ್ನறு தெரியும் முன்**, பின்னர் select ಮಾಡಲುுங்கள். Fact set ಅನ್ನು prepared செய்த ஒரு speaker அறையில் ನಾನುகாவது version ಅನ್ನು accidentally invent ಮಾಡಲು முடியாது, ஏனெனில் அவர் மனதில் page-இல் இல்லாத ಯಾವುದುவும் இல்லை.
+ಮೀಟಿಂಗ್‌ನಲ್ಲಿ "ನಮಗೆ ಇನ್ನೂ ಗೊತ್ತಿಲ್ಲ" ಎಂದು ಸುಮ್ಮನೆ ಹೇಳಿದರೆ, ಸಿಸ್ಟಮ್ ಕಂಟ್ರೋಲ್‌ನಲ್ಲಿಲ್ಲ ಎಂದು ಜನರು ಹೆದರುತ್ತಾರೆ.  
+ಅದಕ್ಕೆ ಬದಲಾಗಿ ರಚನಾತ್ಮಕವಾಗಿ ಹೇಳಿ:
+> **"ಈ ನೋವು ತಿಂಗಳಿಗೆ ಎರಡು ದಿನಗಳಷ್ಟು ವೆಚ್ಚ ತರುತ್ತದೆ ಎಂಬುದು ನಮಗೆ ಖಚಿತವಾಗಿ ತಿಳಿದಿದೆ. ಆದರೆ ಇದು ಅಪ್ರೂವಲ್ ನಿಯಮದಿಂದಲೇ ಆಗುತ್ತಿದೆಯೇ ಎಂಬುದು ಇನ್ನೂ ದೃಢಪಟ್ಟಿಲ್ಲ — ಅದನ್ನು ಪರೀಕ್ಷಿಸಲು ಒಂದು ವಾರದ ಟೈಮ್‌ಸ್ಟ್ಯಾಂಪ್ ಟೆಸ್ಟ್ ಸೋಮವಾರದಿಂದ ಆರಂಭವಾಗಲಿದೆ!"**
 
-### வெவ்வேறு rooms-இல் numbers வெவ்வேறு வகையில் behave ಮಾಡುತ್ತವೆ
+ಇದು ಮೂರು ವಿಷಯಗಳನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತದೆ:
+1. ಗಡಿ: ನಮಗೆ ಏನು ತಿಳಿದಿಲ್ಲ.
+2. ಮೌಲ್ಯಮಾಪನ: ಇದು ಏಕೆ ಮುಖ್ಯ.
+3. ಮುಂದಿನ ಕ್ರಮ: ಯಾವ ದಿನಾಂಕದೊಳಗೆ ಆ ಸತ್ಯ ತಿಳಿಯಲಿದೆ!
 
-ஒரு எண் யார் கேட்கிறார்கள் ಎನ್ನುವುದನ್ನುப் பொறுத்து வெவ்வேறு freight கொண்டுள்ளது, professional deliberately form தேர்ந்தெடுக்கிறார்:
+### ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿ (The Unverified List) ಒಂದು ಅಧಿಕೃತ ಸಾಕ್ಷಿ!
 
-| Same fact | Sponsor | Operator | Engineer |
-|---|---|---|---|
-| Reconciliation two person-days monthly எடுக்கும் | "month-க்கு two person-days, ஒவ்வொரு மாதமும், forever" | "month-end close-க்கு முன் இரண்டு நாட்கள்" | "two person-days, three cycles measured, ledger export-இலிருந்து" |
-| System 100 requests per minute handle செய்கிறது | "நாம் expect ಮಾಡಲುும் load ಅನ್ನು வைத்திருக்கிறது" | "எல்லோரும் அதில் இருந்தாலும் வேகமாக உள்ளது" | "100 per minute bounded, measured, derived ಅಲ್ಲ" |
-| One path unverified | "ஒரு open item, அது bites ನನ್ನறால் அது ಏನು செலவு" | "grants fail ஆனால், இதை re-run செய்து call ಮಾಡಲುுங்கள்" | "Idempotency unverified; check X" |
+ಯಾವುದೇ ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ಸಮಸ್ಯೆಗಳೇ ಇಲ್ಲ ಎಂದು ಹೇಳುವ ವ್ಯಕ್ತಿಯನ್ನು ಯಾರೂ ನಂಬುವುದಿಲ್ಲ — ಏಕೆಂದರೆ ಆತ ಕೆಲಸದಿಂದ ದೂರವಿದ್ದಾನೆ ಅಥವಾ ಸತ್ಯವನ್ನು ಮುಚ್ಚಿಡುತ್ತಿದ್ದಾನೆ ಎಂದು ಅರ್ಥ!  
+ಆದರೆ: "ಇಲ್ಲಿ ಮೂರು ವಿಷಯಗಳು ಇನ್ನೂ ಪರಿಶೀಲಿಸಲ್ಪಟ್ಟಿಲ್ಲ, ಮತ್ತು ಪ್ರತಿಯೊಂದಕ್ಕೂ ನಮ್ಮ ಬಳಿ ಪರಿಶೀಲನಾ ಪರೀಕ್ಷೆಗಳಿವೆ" ಎಂದು ಹೇಳುವ ಎಂಜಿನಿಯರ್ ಎಲ್ಲರ ವಿಶ್ವಾಸವನ್ನು ಗೆಲ್ಲುತ್ತಾನೆ!
 
-Engineer-இன் version technical challenge ಅನ್ನು survive ಮಾಡಲುும் ஒரே ஒன்று ಎನ್ನುವುದನ್ನುக் கவனியுங்கள், அதனால் அதை முதலில் எழுத வேண்டும். **Most sceptical audience-க்கு draft செய்து select down ಮಾಡಲುுங்கள்.** Sponsor-க்கு draft செய்து upward inflate செய்வது, engineer finally கேட்கப்படும்போது யாரும் defend ಮಾಡಲು முடியாத claim எப்படி உருவாகிறது ನನ್ನபது.
+### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ
 
-### Cross-Audience Test
+**ಒಂದು ಕೋಣೆಯಲ್ಲಿ ಸಮರ್ಥನೀಯವಾಗಿ ಕಂಡ ಮಾತು ಇನ್ನೊಂದು ಕೋಣೆಯಲ್ಲಿ ಅಸಮರ್ಥನೀಯವಾಗುವುದೇ ಇಡೀ ಸಂವಹನದ ದೊಡ್ಡ ಗಂಡಾಂತರ — ಮತ್ತು ಆ ಮಾತು ಸಾಮಾನ್ಯವಾಗಿ ಭಾಷಾಂತರದಲ್ಲಿ ಅತಿಯಾದ ಉತ್ಪ್ರೇಕ್ಷೆಗೆ ಒಳಗಾಗಿರುತ್ತದೆ!**
 
-ஒரு test இதில் பெரும்பாலானவற்றை catch செய்கிறது, அது குறைந்த செலவு:
+### ಉಪಸಂಹಾರ — F5.2.2 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-> **ஒரு audience-க்கு நீங்கள் சொல்லும் ಯಾವ statement-ம் மற்றவர்கள் முன்னிலையில் read aloud ಮಾಡಲು ಆ statement மறுக்கும் வகையில் இருக்கக்ಸಹாது.**
+ಮೂರು ಪ್ರಶ್ನೆಗಳು:
+1. ನಾಲ್ಕು ಪ್ರೇಕ್ಷಕರು ಕೇಳುವ ನಾಲ್ಕು ಪ್ರತ್ಯೇಕ ಪ್ರಶ್ನೆಗಳು ಯಾವುವು?
+2. ಒಂದೇ ಫ್ಯಾಕ್ಟ್ ಸೆಟ್ ಬರೆದಿಟ್ಟುಕೊಳ್ಳುವುದು ಕೋಣೆಗಳಲ್ಲಿ ಸುಳ್ಳು ಸೃಷ್ಟಿಯಾಗುವುದನ್ನು ಹೇಗೆ ತಡೆಯುತ್ತದೆ?
+3. ಕ್ರಾಸ್-ಆಡಿಯನ್ಸ್ ಪರೀಕ್ಷೆ ಎಂದರೆ ಏನು?
 
-இது abstract ಆಗಿ honesty பற்றிய விதி ಅಲ್ಲ. இது ஒரு specific failure பற்றிய விதி: ஒரு அறையில் defensible, மற்றொன்றில் indefensible வாக்கியம். "Pilot-ready" அது ಏನು ನನ್ನறு தெரிந்த sponsor-க்கு defensible, ಯಾವ paths unverified ನನ್ನறு தெரிந்த engineer-க்கு indefensible. "Two known gaps" build stand-up-இல் defensible, "scheduled" ನನ್ನற வார்த்தை இல்லாமல் board meeting-இல் indefensible.
-
-Test-இன் practical form ஒரு ஒற்றை document — **fact set** — எல்லா ನಾನುகு audiences-ம் seen, குறைந்தபட்சம் summary-இல், ஒவ்வொரு briefing demonstrably selection ನನ್ನறு. பின்னர் test checkable ஆகிறது: அறையில் உள்ள ಯಾವ statement fact set-க்கு traceable ಇಲ್ಲயோ, அது new information, அது fact set ಅನ್ನು சேர்க்கப்பட வேண்டும், அல்லது அது invention.
-
-Test எதை require ಮಾಡಲುாது: எல்லோருக்கும் எல்லாவற்றையும் சொல்ல வேண்டும் ನನ್ನಉತ್ತರலை. Sponsor retry policy தேவையில்லை. Test **consistency, completeness ಅಲ್ಲ:**
-
-| Permitted | Permitted இல்லை |
-|---|---|
-| ஒவ்வொரு audience ಗೆம் facts-இன் subset select செய்வது | fact set contradict ಮಾಡಲುும் emphasis சேர்ப்பது |
-| ஒவ்வொரு audience consequence language ಆಗಿ translate செய்வது | stronger claim ಆಗಿ translate செய்வது |
-| audience irrelevant detail omit செய்வது | ask weaken செய்வதால் unverified list omit செய்வது |
-| "எனக்கு ಆ எண் இங்கே இல்லை, நான் அதை அனுப்புகிறேன்" ನನ್ನறு சொல்வது | அறையில் estimate செய்து estimate fact ಆಗಿ circulate ಮಾಡಲು விடுவது |
-
-ನಾನುகாவது row practice செய்யத்தக்கது. Meeting-இல் offer செய்யப்பட்ட estimate, speaker-இன் வாயிலிருந்து வெளியேறியபோது இல்லாத status பெறுகிறது. Professional move number *மற்றும்* அதன் status ஒரே மூச்சில் தருவது: "roughly a day, அது ஒரு estimate, ஒரு observation-இலிருந்து, measurement ಅಲ್ಲ."
-
-### ನಾನುகு labels travel ಮಾಡುತ್ತವೆ
-
-F5.1.1-இன் labels — FACT, READING, HYPOTHESIS, DECISION — discovery artefact ಅಲ್ಲ. அவை communication instrument, ஒழுக்கம் **labels claim-உடன் எங்கு சென்றாலும் travel ಮಾಡುತ್ತವೆ:**
-
-| Label | Sponsor briefing-இல் | Operator note-இல் | Engineer ticket-இல் |
-|---|---|---|---|
-| FACT | "Measured: month-க்கு two person-days" | "close-க்கு முன் இரண்டு நாட்கள், இப்போது போல" | "three cycles measured; source: ledger export" |
-| READING | "approval threshold ಆಗಿ இதை read செய்கிறோம், ஏன் ನನ್ನறு இங்கே" | "probably approval step அதை cause செய்கிறது" | "three interviews-இலிருந்து inferred; instrumented ಅಲ್ಲ" |
-| HYPOTHESIS | "unconfirmed எங்கள் view: batch unnecessary" | "இது disappear ஆகலாம் ನನ್ನறு நாங்கள் நினைக்கிறோம்; establish ஆகவில்லை" | "Hypothesis; check one week timestamps" |
-| DECISION | "one territory pilot ಮಾಡಲು முடிவு செய்துள்ளோம்" | "ஒரு territory-க்கு நீங்கள் ಇದನ್ನುச் செய்வீர்கள்" | "Decided; scope one territory fixed, ಈ schema" |
-
-Sponsor-க்கு அதன் label இல்லாமல் வரும் claim fact ಆಗಿ repeat செய்யப்படும். அது sponsor error ಅಲ್ಲ; briefer error, ஏனெனில் label claim honest செய்த பகுதி, fluency-க்காக dropped செய்யப்பட்ட பகுதி.
-
-### We Do Not Know சொல்வது அறையை இழக்காமல்
-
-"we do not know" பெரும்பாலான rooms-இல் "this is not under control" ನನ್ನறு கேட்கப்படுகிறது, காரணம் ಆ வாக்கியம் boundary பற்றிய தகவல் எதையும் சொல்லவில்லை. அது ಏನು unknown, அது முக்கியமா, யார் கண்டுபிடிக்கிறார்கள், எப்போது ನನ್ನறு சொல்லவில்லை. Remedy confidence ಅಲ್ಲ; **structure:**
-
-| Weak form | Structured form |
-|---|---|
-| "We are not sure about the numbers yet" | "Pain two person-days measured; approval step attribution three interviews-இலிருந்து reading, unconfirmed. One week timestamps settle, Monday start." |
-| "There could be issues with scale" | "We have measured one hundred requests per minute. Ten times that measured இல்லை, path exercised ஆகவில்லை. Unverified, unknown ಅಲ್ಲ — check exists." |
-| "It should work with their data" | "It has run real data from one territory. Second data-இல் run இல்லை, schema one field differs, நாங்கள் handle செய்யவில்லை." |
-
-மூன்று properties structured form credible ஆக்குகின்றன, மூன்றும் weak form-இல் இல்லை: **boundary** (ಏನು exactly unknown), **assessment** (அது முக்கியமா, எதற்கு), **next event** (check, எப்போது).
-
-### Unverified list ஒரு credential, confession ಅಲ್ಲ
-
-Unverified ಏನು, ஒவ்வொரு item ಗೆம் check-உடன் short, specific list கொண்டு வரும் briefer, meeting முடிவில் ಯಾವುದುவும் outstanding இல்லை ನನ್ನறு claim செய்பவரை விட அதிக நம்பப்படுகிறார். காரணம் inferential: அறையில் உள்ள அனைவருக்கும் non-trivial delivery open items ಇವೆ ನನ್ನறு தெரியும், அதனால் ஒன்றும் இல்லாத presenter ஒன்று வேலைக்கு போதுமான அளவு close இல்லை அல்லது concealing ನನ್ನறு ஆகிறது.
-
-| The list | அது ಏನು signal செய்கிறது |
-|---|---|
-| Empty | Presenter தங்கள் சொந்த system தெரியாது |
-| Long, undifferentiated | ಯಾವುದುவும் triaged இல்லை |
-| Short, itemised, check மற்றும் owner ஒவ்வொன்றுக்கும் | Presenter fail ஆகக்ಸಹியதை அறிந்து, கவனித்துக்கொண்டிருக்கிறார் |
-| Short, ஆனால் அறை ஏற்கனவே தெரிந்த item missing | **Empty ಅನ್ನು விட மோசமானது** — omission credibility event ஆகிறது |
-
-ನಾನುகாவது row plan against ಮಾಡಲು வேண்டியது. Known gap list-இல் இல்லாவிட்டால், audience நீங்கள் அதை அறியவில்லை அல்லது அவர்கள் raise ಮಾಡಲು மாட்டார்கள் ನನ್ನறு நம்புகிறார்கள் ನನ್ನறு முடிவு ಮಾಡಲುும். இரண்டு conclusions gap விட மோசமானவை.
-
-### Date-உடன் இரண்டு விஷயங்கள் ஒருபோதும் செய்யக்ಸಹாது
-
-**Evidence support ಮಾಡಲುாத date ಅನ್ನು conversation முடிக்க ஒருபோதும் தரக்ಸಹாது.** Conversation end ஆகிறது, date plan ஆகிறது, plan failure ஆகிறது.
-
-**Date refuse ಮಾಡುವபோது structure offer ಮಾಡಲುாமல் ஒருபோதும் செய்யக்ಸಹாது.** "I cannot give you a date" "there is no plan" ನನ್ನறு கேட்கப்படுகிறது. Professional form: commit செய்யப்பட்டது (gate-உடன் milestone), இல்லாதது (date, check run ஆகாததால்), date கிடைக்க ಏನು ಮಾಡಲುும் (check, duration, owner).
-
-> **Defend ಮಾಡಲು முடியாத date debt. Interest delay explain ಮಾಡಲು முடியாத meeting-இல் செலுத்தப்படுகிறது.**
-
-### முக்கியமான ஒன்று
-
-> **ஒரு அறையில் defensible, மற்றொன்றில் indefensible வாக்கியம் முழு risk, அது அடிக்கடி translation-இல் stronger ஆன வாக்கியம்.**
-
-Hook-இல் ಯಾವುದುவும் lie இல்லை. Slide accurate, sponsor enthusiasm reasonable, manager relay shortening, rumour listener gap complete செய்தது. மூன்று incompatible expectations, யாரும் mislead ಮಾಡಲು முடிவு செய்த தருணம் இல்லை.
-
-Fact set எழுதுங்கள். அதிலிருந்து select ಮಾಡಲುுங்கள். Labels attached வைத்திருங்கள். பின்னர் மூன்று rooms different resolutions-இல் ஒரே picture வைத்திருக்கின்றன, communication அதற்காகத்தான்.
-
-### ಮುಕ್ತಾಯ — F5.2.2-க்கு முன் சிந்திக்க
-
-மூன்று ಪ್ರಶ್ನೆகள்:
-
-1. ನಾನುகு audiences, ನಾನುகு வெவ்வேறு ಪ್ರಶ್ನೆகள். ನಾನುகு ಪ್ರಶ್ನೆகள் ಏನು, ஒரு செய்தி ஏன் ஒன்றை answer செய்து மற்ற மூன்றை mislead செய்கிறது?
-2. Professional form "ஒரு fact set, ನಾನುகு selections." Fact set முதலில் எழுதுவது அறையில் ನಾನುகாவது version invent ಮಾಡಲುாமல் இருக்க ஏன் prevent செய்கிறது?
-3. Cross-Audience Test strengthening prohibit செய்கிறது. அது எதை permit செய்கிறது, consistency completeness-ஐப் போல இல்லை ஏன்?
-
-**ಮುಂದಿನு: F5.2.2 — Scope, Objections and Change Control**, commitment expand ಮಾಡಲು request, right ஆக இருக்கும் objection, decision தேவைப்படும் change ಅನ್ನು accommodate ಅಲ್ಲாமல் சந்திக்கிறது.
+ಮುಂದಿನ ಪಾಠ F5.2.2 ರಲ್ಲಿ ನಾವು ಸ್ಕೋಪ್, ಆಕ್ಷೇಪಣೆಗಳು ಮತ್ತು ಬದಲಾವಣೆಯ ನಿಯಂತ್ರಣ (Scope, Objections and Change Control) ಕಲಿಯಲಿದ್ದೇವೆ!
 
 ---
 
-## விருப்பம் 1: ANALOGY
+## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "உண்மை சொல்வதற்கும் lie சொல்வதற்கும் communication-இல் வித்தியாசம் ಏನು?"
-> **Purpose:** communication-இல் truth vs lie ಅನ್ನು restaurant analogy-மூலம் விளக்குகிறது.
-> **duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಸಂವಹನದಲ್ಲಿ ಸತ್ಯ ಮತ್ತು ಸುಳ್ಳಿನ ವ್ಯತ್ಯಾಸವೇನು?"  
+> **ಉದ್ದೇಶ:** ರೆಸ್ಟೋರೆಂಟ್ ಮೆನುವಿನ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಸಂವಹನ ವ್ಯತ್ಯಾಸ ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-இப்படி சிந்தியுங்கள். நீங்கள் மூன்று பேருடன் restaurant ಗೆச் செல்கிறீர்கள். உங்களிடம் ஒரு menu உள்ளது. ஒவ்வொரு நபரும் அதை வெவ்வேறு வகையில் read செய்கிறார்கள்.
+ಹೋಟೆಲ್‌ನ ಮೆನುವನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ಮೂವರು ವ್ಯಕ್ತಿಗಳು ಆ ಮೆನುವನ್ನು ನೋಡುತ್ತಾರೆ:
 
-**Sponsor — உங்கள் investor — "open for business" ನನ್ನறு கேட்கிறார்.** அவர் date வேண்டும்: "நான் இங்கே எப்போது சாப்பிடலாம்?" அவர் investor meeting-இல் "open for business" repeat செய்கிறார், kitchen partially staffed பற்றிய வாக்கியம் இல்லாமல். ஏன்? "kitchen partially staffed" delay போல தோன்றுகிறது, date ಅಲ್ಲ.
+**ಸ್ಪಾನ್ಸರ್ (ಹೋಟೆಲ್‌ನಲ್ಲಿ ಹಣ ಹೂಡಿದ ಇನ್ವೆಸ್ಟರ್):** "ಹೋಟೆಲ್ ಆರಂಭವಾಗಿದೆ!" ಎಂದು ಕೇಳಿಸಿಕೊಳ್ಳುತ್ತಾನೆ. ಆತನಿಗೆ ಲಾಭದ ದಿನಾಂಕ ಬೇಕು. ಬೋರ್ಡ್ ಮೀಟಿಂಗ್‌ನಲ್ಲಿ "ಹೋಟೆಲ್ ಶುರುವಾಗಿದೆ" ಎಂದು ಬಿಡುತ್ತಾನೆ!  
+**ಆಪರೇಟರ್ (ಹೋಟೆಲ್‌ನ ಮಾಣಿ):** "ಹೊಸ ಆಟೋಮ್ಯಾಟಿಕ್ ಸಿಸ್ಟಮ್ ಬಂದಿದೆ" ಎಂದು ಕೇಳಿ, "ನನ್ನನ್ನು ಕೆಲಸದಿಂದ ತೆಗೆಯುತ್ತಾರೆ" ಎಂದು ಹೆದರಿ ಬೇರೆ ಹೋಟೆಲ್‌ನಲ್ಲಿ ಕೆಲಸ ಹುಡುಕಲು ಶುರುಮಾಡುತ್ತಾನೆ!  
+**ಇಂಜಿನಿಯರ್ (ಅಡುಗೆಮನೆಯ ಮುಖ್ಯ ಬಾಣಸಿಗ):** "ಅಡುಗೆಮನೆಯಲ್ಲಿ ಎರಡು ಒಲೆಗಳು ಇನ್ನೂ ಕೆಟ್ಟಿವೆ" ಎಂದು ತಿಳಿದಿರುತ್ತಾನೆ, ಯಾರೋ ಅದನ್ನು ಸರಿಪಡಿಸುತ್ತಾರೆ ಎಂದು ಭಾವಿಸುತ್ತಾನೆ.
 
-**Operator — waiter — "ಈ restaurant waitstaff replace செய்கிறது" ನನ್ನறு கேட்கிறார்.** யாரும் ಅದನ್ನುச் சொல்லவில்லை. ஆனால் waiter இல்லாத அறையில் "open for business", shorten செய்த manager-ஆல் relay செய்யப்பட்டது, redundancy rumour ஆகிறது — waiter onboarding cooperation அமைதியாக மாறுகிறது. Waiter வேறு jobs-க்கு apply செய்கிறார்.
+ಇಲ್ಲಿ ಯಾರೂ ಸುಳ್ಳು ಹೇಳಲಿಲ್ಲ! ಮೆನು ನಿಜವಾಗಿಯೇ ಇತ್ತು. ಆದರೆ:  
+ಇನ್ವೆಸ್ಟರ್ ಎದುರು ಸಮರ್ಥನೀಯವಾಗಿ ಕಂಡ ಮಾತು ಬಾಣಸಿಗನ ಎದುರು ಅಸಮರ್ಥನೀಯವಾಯಿತು!
 
-**Engineer — chef — "kitchen two known gaps, opening soon" ನನ್ನறு கேட்கிறார்.** அவர் gaps scheduled ನನ್ನறு assume செய்கிறார் — யாரோ missing equipment order செய்து வருகிறது ನನ್ನறு. It scheduled இல்லை; discovered, listed, இப்போது யாருடைய plan-இலும் இல்லை.
+ಸಂವಹನದ ಮೂರು ಪಾಪಗಳು:
+1. **ಸರ್ವರೋಗ ನಿವಾರಕ ಮೆಸೇಜ್:** ಎಲ್ಲರನ್ನೂ ತೃಪ್ತಿಪಡಿಸಲು ಒಂದೇ ದೊಡ್ಡ ಪ್ರಬಂಧ ಬರೆಯುವುದು — ಯಾರೂ ಓದುವುದಿಲ್ಲ!
+2. **ಹೊಂದಿಕೊಳ್ಳುವ ಸುಳ್ಳು (The Compatible Lie):** ಪ್ರತಿ ಕೋಣೆಯಲ್ಲೂ ಅವರಿಗೆ ಇಷ್ಟವಾಗುವಂತೆ ರಾಗ ಬದಲಿಸುವುದು — ಆ ಮೂವರೂ ಮುಖಾಮುಖಿಯಾದಾಗ ನಿಮ್ಮ ವೃತ್ತಿಜೀವನವೇ ಮುಗಿದುಹೋಗುತ್ತದೆ!
+3. **ಅತಿಯಾದ ಅನಿಶ್ಚಿತತೆ:** ಪ್ರತಿಯೊಂದಕ್ಕೂ ಹೆದರಿ "ಇರಬಹುದು, ಇಲ್ಲದಿರಬಹುದು" ಎನ್ನುವುದು.
 
-Menu-இல் ஒரு வாக்கியமும் false இல்லை. ஒவ்வொரு நபரும் அவர்கள் கேட்க வேண்டியதை அதனுடன் complete செய்தனர், மூன்று completions incompatible. Reconciliation, அது வந்தபோது, menu பற்றிய வாதம் ಅಲ್ಲ. எல்லோரும் menu agree செய்கிறார்கள். மூன்று separate expectations பற்றிய வாதம், அவை தரப்பட்ட நபருக்காக ಯಾವುದುவும் written இல்லாத ಹಂತயில் hardened.
-
-இப்போது ಪ್ರಮುಖ contrast. Hook-இல் முதல் demo flawless tour — ஒவ்வொரு feature வேலை செய்கிறது, ಯಾವುದುவும் error இல்லை, எல்லோரும் impressed, decision follow ஆகவில்லை. இரண்டாவது demo minute four-இல் break ஆனது — system error return செய்தது — presenter நின்றார், ಏನು நடந்தது ನನ್ನறு சொன்னார், recording காட்டினார், அது ಏನು அர்த்தம், எது அர்த்தம் இல்லை ನನ್ನறு விளக்கினார், recording அல்லது ஒருமுறை retry ಮಾಡಲು அறை prefer செய்கிறதா ನನ್ನறு கேட்டார். அவர்கள் recording-இல் continue செய்தனர். முடிவில், sponsor இருவரும் prepared ಮಾಡಲುாத sharper கேள்வி கேட்டார் — decision அறையில் செய்யப்பட்டது.
-
-வித்தியாசம் luck ಅಲ್ಲ. இரண்டாவது demonstration argument ஆக build செய்யப்பட்டது: customer-இன் சொந்த problem, அது மாறிய தருணம், அது உண்மை ನನ್ನபதற்கான evidence. அதன் failure survivable, argument ஒவ்வொரு frame வேலை செய்வதை சார்ந்திருக்கவில்லை. முதலாவது tour ஆக build செய்யப்பட்டது, tour-இல் exhibits point இல்லாதபோது சொல்ல ಯಾವುದುவும் இல்லை.
-
-மேலும் நுட்பம்: **demonstration validation ಅಲ್ಲ.** F5.3.1 ಏನು verified ನನ್ನறு establish செய்தது. Demonstration அதில் subset show செய்கிறது, argument-க்காக தேர்ந்தெடுக்கப்பட்டது. So correct language "ಈ path build X-இல் verified" "system works" ಅಲ್ಲ.
-
-ஐந்து moves: அவர்கள் problem அவர்கள் words-இல்; அது மாறும் தருணம்; அது உண்மை ನನ್ನபதற்கான evidence; boundary; decision. Move four — boundary — ask answerable ஆக்கும் ஒன்று, வேலை ಮಾಡಲುாதது ಏನು ನನ್ನறு சொல்லாத அறை decision weigh ಮಾಡಲು முடியாது.
-
-So: tour display செய்கிறது. Demonstration argue செய்கிறது. Boundary argument answerable ஆக்குகிறது.
+ಪರಿಹಾರ: ಮೊದಲು ಸತ್ಯ ಸಂಗತಿಗಳನ್ನು ಕಾಗದದ ಮೇಲೆ ಬರೆಯಿರಿ, ನಂತರ ಪ್ರತಿಯೊಬ್ಬರಿಗೂ ಅವರವರ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ನೀಡಿ!
 
 ---
 
-## விருப்பம் 2: EXAMPLES
+## ALTERNATIVE 2: EXAMPLES
 
-> **trigger:** "fact set ನಾನುகு selections-உடன் ನೈಜ உதாரணம் காட்ட முடியுமா?
-> **purpose:** audience-specific communication-இன் concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಒಂದು ಸತ್ಯ ಸೆಟ್‌ನಿಂದ ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳನ್ನು ಮಾಡಿದ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?"  
+> **ಉದ್ದೇಶ:** ಪ್ರೇಕ್ಷಕ-ನಿರ್ದಿಷ್ಟ ಸಂವಹನದ ಮೂರು ನೈಜ ಪ್ರೊಡಕ್ಷನ್ ಸನ್ನಿವೇಶಗಳು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு fact set ನಾನುகு selections எப்படி உருவாகிறது ನನ್ನபதன் மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
+ಮೂರು ನೈಜ ಸನ್ನಿವೇಶಗಳು:
 
-**Example 1: capacity limit ನನ್ನறு read செய்யப்பட்ட throttling setting.** Platform team system 100 requests per minute handle செய்கிறது ನನ್ನறு measured. அவர்கள் sponsor-க்கு ಆ எண்ணை report செய்தனர், sponsor capacity limit ನನ್ನறு read செய்தார் — "100 per minute வைத்திருக்கிறது, ಅದುதான் அது செய்யக்ಸಹியது." ஆனால் 100 throttling setting, measured capacity ಅಲ್ಲ. அதே எண் engineer-க்கு measurement-உடன் report செய்யப்பட்டபோது — "100 per minute bounded, measured, derived ಅಲ್ಲ" — engineer configuration choice ನನ್ನறு அறிந்தார், change ಮಾಡಲು முடியும், physical limit ಅಲ್ಲ. பாடம்: **numbers different rooms-இல் வெவ்வேறு வகையில் behave ಮಾಡುತ್ತವೆ.** measurement-உடன் வரும் எண் technical challenge survive செய்கிறது; measurement இல்லாத எண் capacity limit ನನ್ನறு read செய்யப்படுகிறது, அது setting ஆக இருந்தால். ಯಾವಾಗம் number *மற்றும்* status தாருங்கள்.
+1. **ಕ್ಯಾಪಾಸಿಟಿ ಎಂದು ತಪ್ಪಾಗಿ ತಿಳಿದ ಥ್ರೊಟ್ಲಿಂಗ್:**  
+ಸಿಸ್ಟಮ್ ನಿಮಿಷಕ್ಕೆ 100 ರಿಕ್ವೆಸ್ಟ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದು ಇಂಜಿನಿಯರಿಂಗ್ ಹೇಳಿತು. ಸ್ಪಾನ್ಸರ್ ಅದನ್ನು "ಇದು ಗರಿಷ್ಠ 100 ಮಾತ್ರ ಮಾಡಬಲ್ಲದು" ಎಂದು ತಪ್ಪಾಗಿ ತಿಳಿದರು. ಆದರೆ ಇಂಜಿನಿಯರ್‌ಗೆ ನಿಖರ ಅಳತೆ ಹೇಳಿದಾಗ: "ಇದು ಕಾನ್ಫಿಗ್ ಸೆಟ್ಟಿಂಗ್ ಅಷ್ಟೇ, ಬೇಕಿದ್ದರೆ 1000 ಕ್ಕೆ ಹೆಚ್ಚಿಸಬಹುದು" ಎಂಬ ಸತ್ಯ ಹೊರಬಂತು!  
+ಪಾಠ: ಪ್ರತಿಯೊಂದು ಸಂಖ್ಯೆಗೂ ಅದರ ಅಳತೆಯ ಸ್ಥಿತಿಯನ್ನು ಜೊತೆಯಲ್ಲೇ ಹೇಳಬೇಕು.
 
-**Example 2: Operator-இன் Tuesday.** ஒரு delivery team new system ಅನ್ನು length-இல் brief செய்தது — features, architecture, contracts, invariants. Operator கேட்டார், "system down ஆனால் visit record ಮಾಡಲು முயன்றால் ಏನು நடக்கிறது?" Briefer பதில் இல்லை. யாரும் operator-இன் Tuesday விவரிக்கவில்லை. Fact set-இல் operator row இருந்தது: "என் நாளில் ಏನು மாறுகிறது, ದೋಷம்போது ಏನು நடக்கிறது." ஆனால் briefing omit செய்தது, briefing engineer ಅನ್ನು நோக்கி இருந்ததால். Operator onboarding cooperation அமைதியாக மாறியது. பாடம்: **operator-இன் கேள்வி அவரது சொந்த நாள் பற்றியது, system features ಅಲ್ಲ.** Operator Tuesday விவரிக்காத briefing தவறான ಪ್ರಶ್ನೆக்கு பதிலளிக்கிறது.
+2. **ಆಪರೇಟರ್‌ನ ಮಂಗಳವಾರ:**  
+ತಂಡವು ಹೊಸ ಸಾಫ್ಟ್‌ವೇರ್‌ನ ಆರ್ಕಿಟೆಕ್ಚರ್ ಅನ್ನು ಗಂಟೆಗಟ್ಟಲೆ ವಿವರಿಸಿತು. ಕೊನೆಗೆ ಆಪರೇಟರ್: "ಸರ್ವರ್ ಡೌನ್ ಆದಾಗ ನಾನು ಏನು ಮಾಡಬೇಕು?" ಎಂದು ಕೇಳಿದಾಗ ಯಾರ ಬಳಿಯೂ ಉತ್ತರವಿಲ್ಲ! ಆಪರೇಟರ್‌ನ ದೈನಂದಿನ ದಿನಚರಿಯನ್ನು ಯಾರೂ ವಿವರಿಸಿರಲೇ ಇಲ್ಲ.
 
-**Example 3: credential ஆன unverified list.** ஒரு குழு sponsor ಅನ್ನು short, itemised unverified list-உடன் சென்றது — ஒவ்வொரு item check மற்றும் owner-உடன். Sponsor பின்னர் சொன்னார், "அந்தக் குழுவை நான் வேறு எவரையும் விட நம்பினேன், fail ஆகக்ಸಹியது ಏನು ನನ್ನறு அறிந்த ஒரே குழு அது." மற்றொரு குழு sponsor ಅನ್ನು நீண்ட, undifferentiated list-உடன் சென்றது, sponsor ಯಾವುದುவும் triaged இல்லை ನನ್ನறு முடிவு செய்தார். பாடம்: **unverified list credential, confession ಅಲ್ಲ.** Short, itemised list — ஒவ்வொரு item check-உடன் — presenter fail ஆகக்ಸಹியதை அறிந்து, கவனித்துக்கொண்டிருக்கிறார் ನನ್ನறு signal செய்கிறது. Empty list presenter தங்கள் சொந்த system தெரியாது ನನ್ನறு signal செய்கிறது. அறை ஏற்கனவே தெரிந்த item missing list, empty ಅನ್ನು விட மோசமானது — omission credibility event ஆகிறது.
+3. **ವಿಶ್ವಾಸ ತಂದ ಅನ್‌ವೆರಿಫೈಡ್ ಪಟ್ಟಿ:**  
+ಇಂಜಿನಿಯರ್ ಸ್ಪಾನ್ಸರ್ ಮುಂದೆ ಹೋಗಿ: "ನಮ್ಮ ಬಳಿ ಮೂರು ವಿಷಯಗಳು ಇನ್ನೂ ಪರಿಶೀಲನೆಯಾಗಿಲ್ಲ, ಮತ್ತು ಸೋಮವಾರದೊಳಗೆ ಅವುಗಳನ್ನು ಪರೀಕ್ಷಿಸುತ್ತೇವೆ" ಎಂದು ಪ್ರಾಮಾಣಿಕ ಪಟ್ಟಿ ತೋರಿಸಿದರು. ಸ್ಪಾನ್ಸರ್: "ನಾನು ಇವರನ್ನು ನಂಬುತ್ತೇನೆ, ಏಕೆಂದರೆ ತಪ್ಪು ಎಲ್ಲಿ ಆಗಬಹುದು ಎಂದು ತಿಳಿದಿರುವ ಏಕೈಕ ತಂಡ ಇವರು!" ಎಂದರು.
 
-மூன்றிலும் உள்ள pattern: failure mode lie ಅಲ್ಲ. ஒரு audience-க்கு true விஷயத்தை மற்றொருவர் dispute ಮಾಡಲುும் form-இல் சொல்வது. Fix structural — **fact set முதலில் எழுதுங்கள், அதிலிருந்து select ಮಾಡಲುுங்கள், labels attached வைத்திருங்கள்.** பின்னர் மூன்று rooms different resolutions-இல் ஒரே picture வைத்திருக்கின்றன.
+ಪಾಠ: **ಒಂದೇ ಸತ್ಯ ಸಂಗತಿ, ಪ್ರತ್ಯೇಕ ವಿನ್ಯಾಸಗಳು, ಮತ್ತು ಮುಕ್ತ ಪ್ರಾಮಾಣಿಕತೆ — ಇದುವೇ ವೃತ್ತಿಪರ ಸಂವಹನ!**
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "உண்மை சொல்வதற்கும் lie சொல்வதற்கும் communication-இல் வித்தியாசம் ಏನು?" | Opening ಗೆப் பிறகு — "ನಾನುகு audiences, ஒவ்வொன்றும் கேட்கும் கேள்வி" முன் | Alt 1: Analogy |
-| 2 | "fact set ನಾನುகு selections-உடன் ನೈಜ உதாரணம் காட்ட முடியுமா?" | "வெவ்வேறு rooms-இல் numbers வெவ்வேறு வகையில் behave ಮಾಡುತ್ತವೆ"-க்குப் பிறகு — "Cross-Audience Test" முன் | Alt 2: Examples |
+| 1 | "ಸಂವಹನದಲ್ಲಿ ಸತ್ಯ ಮತ್ತು ಸುಳ್ಳಿನ ವ್ಯತ್ಯಾಸವೇನು?" | After ಆರಂಭ — before ನಾಲ್ಕು ಪ್ರೇಕ್ಷಕರು ಮತ್ತು ಅವರ ನೈಜ ಪ್ರಶ್ನೆಗಳು | Alt 1: Analogy |
+| 2 | "ಒಂದು ಸತ್ಯ ಸೆಟ್‌ನಿಂದ ನಾಲ್ಕು ವಿನ್ಯಾಸಗಳನ್ನು ಮಾಡಿದ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?" | After ಕ್ರಾಸ್-ಆಡಿಯನ್ಸ್ ಪರೀಕ್ಷೆ — before 'ಗೊತ್ತಿಲ್ಲ' ಎಂದು ಹೇಳುವುದು ಹೇಗೆ | Alt 2: Examples |
 
 ---
 
@@ -241,4 +166,4 @@ So: tour display செய்கிறது. Demonstration argue செய்�
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

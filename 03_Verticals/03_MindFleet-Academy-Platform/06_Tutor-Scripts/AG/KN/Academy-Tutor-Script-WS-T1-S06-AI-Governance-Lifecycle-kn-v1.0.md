@@ -19,171 +19,173 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T1-S06: How A I Moves from Idea to Production (Kannada)
 
-> **ಈ ஸ்கிரிப் ಏನು செய்கிறது:** Session 6 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — A I governance lifecycle-இன் ஐந்து stages (Plan, Build, Deploy, Operate, Review) மற்றும் ஒவ்வொரு stage-லும் governance gates.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Session 6 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಐದು ಹಂತಗಳ A I ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್ (Plan, Build, Deploy, Operate, Review) ಮತ್ತು N I S T A I RMF ಚೌಕಟ್ಟಿನ ಪರಿಚಯ.
 >
-> **பயன்படுத்தும் முறை:** Main script ಪ್ರಮುಖ கற்பித்தல். Alternatives ನನ್ನபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — The ₹10 Crore Question
+### ಆರಂಭ — ಯೋಜನೆಯಿಲ್ಲದ ನಿಯೋಜನೆ
 
-ஒரு ₹10 crore ಅನ್ನು ஒரு A I project-ல் invest ಮಾಡಲು முடிவு எடுக்கும் C E O ಅನ್ನು கற்பனை செய்து பாருங்கள். அவர் உங்களிடம் கேட்கிறார்: "ಈ A I சிஸ்டம் production-ல் ಯಶಸ್ಸುகரமாக இயங்குவதை எப்படி உறுதி செய்வோம்?"
+ನಾನು ಒಂದು ಕಥೆಯೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸುತ್ತೇನೆ. ಭಾರತದ ಪ್ರಮುಖ ಬ್ಯಾಂಕ್ ಒಂದರ ಗ್ರಾಹಕ ಸೇವೆಗಾಗಿ A I ಚಾಟ್‌ಬಾಟ್ ಅನ್ನು ನಿಯೋಜಿಸಲಾಯಿತು. ಪ್ರಾರಂಭವಾದ ಮೂರು ವಾರಗಳಲ್ಲಿ ಒಂದು ವೀಡಿಯೊ ವೈರಲ್ ಆಯಿತು: ಗ್ರಾಹಕರೊಬ್ಬರು ಸಾಲದ ಬಡ್ಡಿದರದ ಬಗ್ಗೆ ಕೇಳಿದಾಗ, ಚಾಟ್‌ಬಾಟ್ ನಿಜವಾದ ದರಕ್ಕಿಂತ ಶೇಕಡಾ 4 ರಷ್ಟು ಕಡಿಮೆ ದರವನ್ನು ಹೇಳಿತು ಮತ್ತು ಈ ದರಗಳು "ಖಾತರಿಪಡಿಸಿದ ದರಗಳು" ಎಂದು ಭರವಸೆ ನೀಡಿತು! ಸಾವಿರಾರು ಗ್ರಾಹಕರು ಅದೇ ರಿಯಾಯಿತಿ ದರವನ್ನು ಕೋರಿ ಬ್ಯಾಂಕ್ ಶಾಖೆಗಳಿಗೆ ಮುಗಿಬಿದ್ದರು.
 
-ಈ question-க்கு பதிலளிக்க, நீங்கள் A I ಅನ್ನು எப்படி deploy செய்வது ನನ್ನபது பற்றி மட்டும் தெரிந்து கொள்ள வேண்டும் — governance lifecycle பற்றியும் தெரிந்து கொள்ள வேண்டும். A I எப்படி idea முதல் production வரை நகர்கிறது — மற்றும் governance gates ಆ பாதையில் எங்கு ಇವೆ ನನ್ನபதை ಈ session கற்பிக்கிறது.
+ಇಲ್ಲಿ A I ತಾಂತ್ರಿಕವಾಗಿ ಮುರಿದುಹೋಗಿರಲಿಲ್ಲ. ಸಮಸ್ಯೆಯೆಂದರೆ ನಿಯೋಜನೆಯಲ್ಲಿ ಯಾವುದೇ ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಇರಲಿಲ್ಲ: ಬಿಡುಗಡೆಗೆ ಮೊದಲು ಯಾವುದೇ ಅಪಾಯದ ಮೌಲ್ಯಮಾಪನವಿಲ್ಲ, ಆರ್ಥಿಕ ನಿಖರತೆಯ ಪರೀಕ್ಷೆಯಿಲ್ಲ, ತಪ್ಪು ಮಾಹಿತಿಯನ್ನು ತಡೆಯಲು ಹ್ಯೂಮನ್-ಇನ್-ದಿ-ಲೂಪ್ ವ್ಯವಸ್ಥೆಯಿಲ್ಲ, ಮತ್ತು ಘಟನೆ ನಡೆದಾಗ ರೆಸ್ಪಾನ್ಸ್ ಪ್ರೋಟೋಕಾಲ್ ಇರಲಿಲ್ಲ.
 
-### The Five-Stage Lifecycle
+ಅಂದರೆ ತಂಡವು A I ಅನ್ನು ನಿರ್ಮಿಸಿ ನೇರವಾಗಿ ನಿಯೋಜಿಸಿತು. ಅಂತಹ ಅಪಾಯಗಳನ್ನು ತಡೆಯಲು ಇರುವ ಗವರ್ನೆನ್ಸ್ ಹಂತಗಳನ್ನು ಅವರು ಕಡೆಗಣಿಸಿದ್ದರು.
 
-A I governance lifecycle ஐந்து stages ಆಗಿ உள்ளது, ஒவ்வொன்றிலும் specific governance gates ಇವೆ:
-
-**Stage 1 — Plan:** A I project ಅನ್ನು design செய்வதற்கும் approve செய்வதற்கும் முன், governance prerequisites அனைத்தும் addressed ஆகியுள்ளனவா ನನ್ನபதை உறுதி செய்யவும். Risk register prepared ஆகியுள்ளதா? Data governance architecture planned ஆகியுள்ளதா? Regulatory requirements mapped ஆகியுள்ளனவா? Accountability assigned ஆகியுள்ளதா? Plan stage-இல் இவை அனைத்தும் before deployment தீர்க்கப்பட வேண்டும்.
-
-**Stage 2 — Build:** A I சிஸ்டத்தை ರಚಿಸಲುுதல், governance controls ಅನ್ನು உள்ளமைத்தல், மற்றும் testing செய்தல். Build-ன் போது, governance architecture implementation ಅನ್ನು validate செய்யவும் — risk mitigation measures செயல்பாட்டில் உள்ளனவா, data governance controls configured ஆகியுள்ளனவா, audit logs active ஆகியுள்ளனவா. Build stage-இல் governance failure ನನ್ನபது சிஸ்டத்தின் தரத்தில் ಅಲ್ಲ — அதன் உள்ளமைக்கப்பட்ட controls-இல் உள்ளது.
-
-**Stage 3 — Deploy:** A I சிஸ்டத்தை production environment-க்கு நகர்த்துதல், ஆரம்ப monitoring ಅನ್ನು நிறுவுதல், மற்றும் human oversight mechanisms activate செய்தல். Deploy-ன் போது, governance gate ನನ್ನபது deployment authorisation — governance requirements satisfied ஆகியுள்ளனவா ನನ್ನபதை உறுதி செய்யவும், மற்றும் சிஸ்டம் production-க்கு தயாராக உள்ளதா. Deploy-ல் governance failure ನನ್ನபது unauthorised deployment அல்லது deployment-இல் controls bypass ஆகும்.
-
-**Stage 4 — Operate:** A I சிஸ்டத்தின் அன்றாட நிர்வாகம், real-time monitoring, மற்றும் ongoing governance. Operate-ன் போது, governance gates தொடர்ந்து செயல்பாட்டில் இருக்க வேண்டும் — controls effective ஆகியுள்ளனவா, monitoring detecting issues ஆகியுள்ளனவா, human oversight functioning ஆகியுள்ளதா. Operate-ல் governance failure ನನ್ನபது controls degrade ಆಗಿದೆபோது, monitoring blind spots உருவாகும்போது, அல்லது human oversight பயனற்றதாகும்போது.
-
-**Stage 5 — Review:** A I சிஸ்டத்தின் periodic assessment, performance evaluation, மற்றும் governance effectiveness review. Review-ன் போது, governance architecture evaluate செய்யவும் — controls effective ஆகியுள்ளனவா, risk register update செய்யப்பட வேண்டுமா, compliance requirements satisfied ஆகியுள்ளனவா, மற்றும் சிஸ்டம் continue production-ல் warrant ஆகிறதா. Review-ல் governance failure ನನ್ನபது periodic review miss செய்யப்படும்போது அல்லது சிஸ்டத்தின் risk profile மாறிவிட்டு governance architecture update செய்யப்படாதபோது.
-
-[BRANCH: "ஒவ்வொரு stage-இலும் governance gates ஏன்? Stage 1-இல் மட்டும் அவை ஏன் இல்லை?"]
+[BRANCH: "ಗವರ್ನೆನ್ಸ್ ಏಕೆ ಕೇವಲ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯಲ್ಲದೆ ಸಂಪೂರ್ಣ ಜೀವನಚಕ್ರವಾಗಿದೆ?"]
 → Alternative 1: Analogy
 
-### Governance Gates — The Five Checkpoints
+### ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್ ಪರಿಕಲ್ಪನೆ
 
-ஒவ்வொரு stage-இலும் governance gates — specific checkpoints, இதன் மூலம் governance requirements satisfied ஆகியுள்ளனவா ನನ್ನபதை உறுதி செய்யவும்:
+ಎಂಟರ್‌ಪ್ರೈಸ್ A I ನಲ್ಲಿ ಅತ್ಯಂತ ಸಾಮಾನ್ಯವಾದ ವೈಫಲ್ಯವೆಂದರೆ ಗವರ್ನೆನ್ಸ್ ಅನ್ನು ಕೇವಲ ನಿಯೋಜನೆಗೆ ಮುಂಚಿನ ಒಂದು ಚೆಕ್‌ಲಿಸ್ಟ್ ಎಂದು ಭಾವಿಸುವುದು — ಒಮ್ಮೆ ಅನುಮೋದನೆ ಪಡೆದರೆ A I ಶಾಶ್ವತವಾಗಿ ನಿಯಂತ್ರಿಸಲ್ಪಟ್ಟಿದೆ ಎಂದು ನಂಬುವುದು. ಇದು ಸಂಪೂರ್ಣ ತಪ್ಪು.
 
-**Gate 1 (Plan):** Governance prerequisites satisfied ஆகியுள்ளனவா? Risk register complete ஆகியுள்ளதா? Data governance architecture planned ஆகியுள்ளதா? Regulatory requirements mapped ஆகியுள்ளனவா? Accountability assigned ஆகியுள்ளதா?
+A I ವ್ಯವಸ್ಥೆಗಳು ಕಾಲಾನಂತರದಲ್ಲಿ ಬದಲಾಗುತ್ತವೆ. ಅವು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸುವ ಡೇಟಾ ಬದಲಾಗುತ್ತದೆ, ನಿಯಮಗಳು ಬದಲಾಗುತ್ತವೆ ಮತ್ತು ಬಳಕೆದಾರರ ನಡವಳಿಕೆ ಬದಲಾಗುತ್ತದೆ.
 
-**Gate 2 (Build):** Governance controls implemented ஆகியுள்ளனவா? Risk mitigation measures operational ஆகியுள்ளனவா? Data governance controls configured ஆகியுள்ளனவா? Audit logs active ஆகியுள்ளனவா? Testing validated ஆகியுள்ளதா?
+ಆದ್ದರಿಂದ ಗವರ್ನೆನ್ಸ್ ಎಂಬುದು ಐದು ಹಂತಗಳ ನಿರಂತರ ಕಾರ್ಯಾಚರಣೆಯ ಶಿಸ್ತು:
 
-**Gate 3 (Deploy):** Deployment authorised ஆகியுள்ளதா? Governance requirements satisfied ஆகியுள்ளனவா? Monitoring operational ஆகியுள்ளதா? Human oversight mechanisms activate ஆகியுள்ளனவா?
+**ಯೋಜನೆ (Plan) → ನಿರ್ಮಾಣ (Build) → ನಿಯೋಜನೆ (Deploy) → ಕಾರ್ಯಾಚರಣೆ (Operate) → ಪರಿಶೀಲನೆ (Review)**
 
-**Gate 4 (Operate):** Controls effective ஆகியுள்ளனவா? Monitoring detecting issues ஆகியுள்ளனவா? Human oversight functioning ஆகியுள்ளதா? Compliance maintained ஆகியுள்ளதா?
+ಪ್ರತಿಯೊಂದು ಹಂತದಲ್ಲೂ ನಿರ್ದಿಷ್ಟ ಗವರ್ನೆನ್ಸ್ ಚಟುವಟಿಕೆಗಳು ಇರುತ್ತವೆ. ಪರಿಶೀಲನೆಯ ಹಂತವು ಮತ್ತೆ ಮುಂದಿನ ಯೋಜನೆಯ ಹಂತಕ್ಕೆ ಮುನ್ನಡೆಸುತ್ತದೆ.
 
-**Gate 5 (Review):** Governance architecture evaluate செய்யப்பட்டதா? Risk register updated ஆகியுள்ளதா? Compliance requirements satisfied ஆகியுள்ளனவா? System production continue warrant ஆகிறதா?
+### ಹಂತ 1 — ಯೋಜನೆ (Plan)
 
-### The Lifecycle as a Loop
+A I ವ್ಯವಸ್ಥೆಯನ್ನು ನಿರ್ಮಿಸುವ ಮೊದಲು ಮೂರು ಮೂಲಭೂತ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಲಾಗುತ್ತದೆ:
+1. **ಈ A I ಯಾವ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ವಿನ್ಯಾಸಗೊಳಿಸಲಾಗಿದೆ ಮತ್ತು ಅದಕ್ಕೆ A I ಸರಿಯಾದ ಸಾಧನವೇ?** ಸರಳ ಸಾಫ್ಟ್‌ವೇರ್‌ನಿಂದ ಆಗುವ ಕೆಲಸಕ್ಕೆ ಸಂಕೀರ್ಣ A I ತರುವುದು ಅನಗತ್ಯ ರಿಸ್ಕ್.
+2. **ಈ A I ನಿಯೋಜನೆಯು ಯಾವ ಅಪಾಯಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆ?** ಇಲ್ಲಿ A I Risk Periodic Table ಬಳಸಿ ರಿಸ್ಕ್ ರಿಜಿಸ್ಟರ್ ಸಿದ್ಧಪಡಿಸಲಾಗುತ್ತದೆ.
+3. **ಈ A I ಗೆ ಯಾವ ಡೇಟಾ ಬೇಕು ಮತ್ತು ಆ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್‌ಗೆ ಒಳಪಟ್ಟಿದೆಯೇ?** ಎಂಟು ಸ್ತಂಭಗಳ ಮೌಲ್ಯಮಾಪನ ಇಲ್ಲಿಯೇ ನಡೆಯಬೇಕು.
 
-Lifecycle loop ಅಲ್ಲ — இது cycle. Stage 5 (Review)-இன் findings Stage 1 (Plan)-க்கு feedback ஆகின்றன. Governance architecture update செய்யப்படுகிறது, risk register revised ஆகிறது, controls adjusted ஆகின்றன. Lifecycle restarts — ஆனால் ಮುಂದಿನ iteration-ல் மேம்படுத்தப்பட்ட governance architecture உடன்.
+ಯೋಜನಾ ಹಂತದ ಔಟ್‌ಪುಟ್ ಎಂದರೆ ದಾಖಲಿತ A I ಡಿಪ್ಲಾಯ್ಮೆಂಟ್ ಬ್ರೀಫ್. ಈ ಯೋಜನೆ ಇಲ್ಲದೆ ನಿರ್ಮಾಣವನ್ನು ಪ್ರಾರಂಭಿಸುವುದು ಅಡಿಪಾಯವಿಲ್ಲದೆ ಮನೆ ಕಟ್ಟಿದಂತೆ.
 
-[BRANCH: "Lifecycle A I deployment மட்டும் தான் பற்றியதா? அது governance எப்படி?"]
+### ಹಂತ 2 — ನಿರ್ಮಾಣ (Build)
+
+ಇಲ್ಲಿ A I ಮಾದರಿಯನ್ನು ತಾಂತ್ರಿಕವಾಗಿ ತರಬೇತಿಗೊಳಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಪೈಪ್‌ಲೈನ್ ನಿರ್ಮಿಸಲಾಗುತ್ತದೆ.
+
+ನಿರ್ಮಾಣ ಹಂತದ ಮೂರು ಗವರ್ನೆನ್ಸ್ ಚಟುವಟಿಕೆಗಳು:
+- **ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಅನುಷ್ಠಾನ:** ತರಬೇತಿ ಡೇಟಾಗೆ ಎಂಟು ಸ್ತಂಭಗಳನ್ನು ಅನ್ವಯಿಸುವುದು.
+- **ಮಾದರಿ ಮೌಲ್ಯಮಾಪನ (Model Validation):** ನಿಖರತೆ, ನ್ಯಾಯಸಮ್ಮತತೆ (Fairness), ಮತ್ತು ವಿವರಣಾತ್ಮಕತೆಯನ್ನು (Explainability) ಪರೀಕ್ಷಿಸುವುದು.
+- **ಭದ್ರತಾ ಪರಿಶೀಲನೆ:** ಸಂಭಾವ್ಯ ತಂತ್ರಜ್ಞಾನ ಅಪಾಯಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು.
+
+ಇಲ್ಲಿನ ಪ್ರಮುಖ ಗೇಟ್‌ವೇ ಎಂದರೆ ಅಧಿಕೃತ ಡಿಪ್ಲಾಯ್ಮೆಂಟ್ ಅನುಮೋದನೆ (Deployment Approval).
+
+### ಹಂತ 3 — ನಿಯೋಜನೆ (Deploy)
+
+ಅಭಿವೃದ್ಧಿಯಿಂದ ಪ್ರೊಡಕ್ಷನ್‌ಗೆ ನಿಯಂತ್ರಿತ ಪರಿವರ್ತನೆ.
+
+ಮೂರು ಅಗತ್ಯತೆಗಳು:
+- **ಹಂತ ಹಂತದ ಬಿಡುಗಡೆ (Staged Rollout):** ಒಮ್ಮೆಗೇ ಎಲ್ಲರಿಗೂ ತೆರೆಯದೆ ಸಣ್ಣ ಬಳಕೆದಾರ ಗುಂಪಿಗೆ ಮೊದಲು ಬಿಡುವುದು.
+- **ಕಿಲ್ ಸ್ವಿಚ್ ದೃಢೀಕರಣ (Kill Switch Confirmation):** ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ A I ಅನ್ನು ತಕ್ಷಣ ಸ್ಥಗಿತಗೊಳಿಸುವ ಬಟನ್ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದೆಯೇ ಎಂದು ಪರೀಕ್ಷಿಸುವುದು.
+- **ಮಾನಿಟರಿಂಗ್ ಸಕ್ರಿಯಗೊಳಿಸುವಿಕೆ:** ಸಿಸ್ಟಮ್ ಲೈವ್ ಆಗುವ ಮೊದಲೇ ಆಡಿಟ್ ಲಾಗ್‌ಗಳು ಮತ್ತು ಕಾರ್ಯಕ್ಷಮತೆಯ ಮಾನಿಟರಿಂಗ್ ಸಕ್ರಿಯವಾಗಿರಬೇಕು.
+
+[BRANCH: "ಕಿಲ್ ಸ್ವಿಚ್ ಎಂದರೇನು? ಅದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?"]
 → Alternative 2: ELI5
 
-### Enterprise Case Study — NBFC A I Deployment
+### ಹಂತ 4 — ಕಾರ್ಯಾಚರಣೆ (Operate)
 
-ஒரு 480 ಕೋಟಿ ರೂಪಾಯಿ NBFC A I credit scoring system deploy செய்கிறது. Lifecycle வழியாக செல்கிறது:
+ಹೆಚ್ಚಿನ ಸಂಸ್ಥೆಗಳು ಇಲ್ಲಿಯೇ ವಿಫಲವಾಗುತ್ತವೆ, ಏಕೆಂದರೆ ಇದು ನಿರಂತರ ಪ್ರಕ್ರಿಯೆ.
 
-**Plan:** Risk register prepared — G-1 (Biased Adjudication, S4), H-3 (Human Oversight Ineffectiveness, S4), M-2 (Training Data Poisoning, S4) identified செய்யப்பட்டன. Data governance architecture planned — Eight Pillars assessed, gaps identified. Regulatory requirements mapped — R B I Master Direction, D P D P Act, Companies Act. Accountability assigned — C T O responsible, Risk Committee oversight.
+ಮೂರು ಕಾರ್ಯಾಚರಣಾ ಚಟುವಟಿಕೆಗಳು:
+- **ಕಾರ್ಯಕ್ಷಮತೆಯ ನಿರಂತರ ಮೇಲ್ವಿಚಾರಣೆ (Performance Monitoring):** ಮಾದರಿ ಡ್ರಿಫ್ಟ್ (Drift) ಆಗುತ್ತಿದೆಯೇ ಎಂದು ನಿರಂತರ ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದು.
+- **ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆ (Human Oversight):** ನಿರ್ಣಾಯಕ ನಿರ್ಧಾರಗಳಿಗೆ ನೈಜ ಮಾನವ ಪರಿಶೀಲನೆ.
+- **ಘಟನಾ ನಿರ್ವಹಣೆ (Incident Management):** A I ತಪ್ಪು ಮಾಡಿದಾಗ ತಕ್ಷಣ ನಿಯಂತ್ರಿಸಿ, ವರದಿ ಮಾಡುವ ಪ್ರೋಟೋಕಾಲ್.
 
-**Build:** Governance controls implemented — bias testing added to model evaluation, human review gates established, audit logs activated. Risk mitigation measures operational — demographic bias testing, human review documentation, data pipeline forensics. Data governance controls configured — data catalog created, lineage documented, access controls implemented. Testing validated — model accuracy tested, bias metrics tested, governance controls tested.
+### ಹಂತ 5 — ಪರಿಶೀಲನೆ (Review)
 
-**Deploy:** Deployment authorised — governance requirements satisfied, monitoring operational, human oversight mechanisms activate. சிஸ்டம் production-க்கு moved. Monitoring நிறுவப்பட்டது — real-time bias metrics, decision parameters, anomaly detection. Human oversight activate — loan officers documented review required.
+A I ವ್ಯವಸ್ಥೆಯ ಗವರ್ನೆನ್ಸ್‌ನ ಔಪಚಾರಿಕ, ಆವರ್ತಕ ಮೌಲ್ಯಮಾಪನ. ಮೂಲ ಉದ್ದೇಶವನ್ನು A I ಇನ್ನೂ ಪೂರೈಸುತ್ತಿದೆಯೇ, ಕಾನೂನುಗಳು ಬದಲಾಗಿವೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುವುದು.
 
-**Operate:** Controls effective ஆக ಇವೆ — bias metrics within threshold, human review documentation complete, audit logs capturing decisions. Monitoring detecting issues ஆக உள்ளது — anomaly detection operational, drift monitoring active. Compliance maintained — R B I requirements satisfied, D P D P Act compliance demonstrated.
+ಇದು ಡಿ-ಕಮಿಷನಿಂಗ್ (Decommissioning) ಪ್ರಕ್ರಿಯೆಯನ್ನೂ ಒಳಗೊಂಡಿದೆ — A I ಅನ್ನು ನಿವೃತ್ತಿಗೊಳಿಸುವಾಗ ಆಡಿಟ್ ಲಾಗ್ ಮತ್ತು ಡೇಟಾವನ್ನು ಸರಿಯಾದ ನಿಯಮಗಳ ಪ್ರಕಾರ ಸಂರಕ್ಷಿಸುವುದು.
 
-**Review:** Governance architecture evaluate செய்யப்பட்டது — controls effective, risk register updated (new risks identified), compliance requirements satisfied. System production continue warrant ஆகிறது — governance architecture robust, monitoring effective.
+### N I S T A I RMF — ಸಂಕ್ಷಿಪ್ತ ಪರಿಚಯ
 
-Lifecycle-இன் முடிவில், NBFC-இன் A I credit scoring system production-ல் ಯಶಸ್ಸುகரமாக இயங்குகிறது — governance architecture effective, compliance demonstrated, risk managed.
+ಅಮೆರಿಕಾದ ನ್ಯಾಷನಲ್ ಇನ್‌ಸ್ಟಿಟ್ಯೂಟ್ ಆಫ್ ಸ್ಟ್ಯಾಂಡರ್ಡ್ಸ್ ಅಂಡ್ ಟೆಕ್ನಾಲಜಿ (N I S T) ಬಿಡುಗಡೆ ಮಾಡಿದ A I Risk Management Framework ಜಾಗತಿಕವಾಗಿ ಅತ್ಯಂತ ಮಾನ್ಯತೆ ಪಡೆದ ಚೌಕಟ್ಟು. ಇದು ನಾಲ್ಕು ಕಾರ್ಯಗಳನ್ನು ಹೊಂದಿದೆ:
 
-[BRANCH: "Gate-இல் fail ஆனால் ಏನು நடக்கும்? Stage ಅನ್ನು தொடரலாமா?"]
+- **GOVERN:** ಸಾಂಸ್ಥಿಕ ನೀತಿಗಳು ಮತ್ತು ಸಂಸ್ಕೃತಿಯನ್ನು ರೂಪಿಸುವುದು (Plan ಹಂತ).
+- **MAP:** ನಿರ್ದಿಷ್ಟ ನಿಯೋಜನೆಯ ಅಪಾಯಗಳನ್ನು ಗುರುತಿಸಿ ವರ್ಗೀಕರಿಸುವುದು (Risk Register).
+- **MEASURE:** ಅಪಾಯಗಳನ್ನು ಅಳೆದು ಮಾದರಿಯನ್ನು ಮೌಲ್ಯಮಾಪನ ಮಾಡುವುದು (Build ಮತ್ತು Operate).
+- **MANAGE:** ಅಪಾಯಗಳನ್ನು ನಿರ್ವಹಿಸಿ ನಿರಂತರ ಗವರ್ನೆನ್ಸ್ ಕಾಯ್ದುಕೊಳ್ಳುವುದು (Deploy + Operate + Review).
+
+ನಮ್ಮ ಐದು ಹಂತಗಳ ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ N I S T ಯ ಈ ಎಲ್ಲಾ ನಾಲ್ಕು ಕಾರ್ಯಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಅಳವಡಿಸಿಕೊಂಡಿದೆ!
+
+[BRANCH: "ನಾವು ಕಲಿತ ವಿಷಯಗಳಿಗೆ N I S T ಹೇಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ? ಮ್ಯಾಪಿಂಗ್ ತೋರಿಸಿ."]
 → Alternative 3: Examples
 
-### Capstone Contribution — V1 Governance Lifecycle Map
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 7 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-ಈ session உங்கள் V1 Governance Lifecycle Map-க்கு contribute செய்கிறது. V1 artefact-க்கு உங்கள் deployment context-க்கான governance lifecycle map தேவைப்படுகிறது.
+ನೀವು ಈಗ ಸಂಪೂರ್ಣ ಕಾರ್ಯಾಚರಣಾ ಮಾದರಿಯನ್ನು ಕಲಿತಿದ್ದೀರಿ. ಮುಂದಿನ ಸೆಷನ್ 7 ರಲ್ಲಿ ನಾವು ಭಾರತದ ನಿಯಂತ್ರಕ ವಾತಾವರಣ — D P D P Act, R B I ಮಾರ್ಗಸೂಚಿಗಳು ಮತ್ತು ನೀತಿ ಆಯೋಗದ ನೀತಿಗಳನ್ನು ಕಲಿಯಲಿದ್ದೇವೆ.
 
-இன்றைய Hour 3 வேலை: உங்கள் V1 Governance Lifecycle Map ಅನ್ನು draft ಮಾಡಲುுங்கள். ஐந்து stages ಅನ್ನು map ಮಾಡಲುுங்கள், ஒவ்வொரு stage-இலும் governance gates சேர்க்கவும், மற்றும் feedback loop ಅನ್ನು identify ಮಾಡಲುுங்கள்.
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
 
-### Closing — What to Think About Before Session 7
+1. A I ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್‌ನ ಐದು ಹಂತಗಳನ್ನು ಕ್ರಮವಾಗಿ ಹೆಸರಿಸಿ. Plan ಹಂತದ ಪ್ರಮುಖ ಔಟ್‌ಪುಟ್ ಏನು?
+2. ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ ಮತ್ತು N I S T A I RMF ನ ನಾಲ್ಕು ಕಾರ್ಯಗಳ ನಡುವಿನ ಸಂಬಂಧವೇನು?
+3. 8 ತಿಂಗಳ ನಂತರ A I ಮಾದರಿ ಡ್ರಿಫ್ಟ್ ಆಗಿ ತಪ್ಪು ನೀಡಲು ಪ್ರಾರಂಭಿಸಿದರೆ, ಯಾವ ಹಂತದಲ್ಲಿ ಗವರ್ನೆನ್ಸ್ ವಿಫಲವಾಯಿತು ಮತ್ತು ಯಾವ ಚಟುವಟಿಕೆ ಇದನ್ನು ಮೊದಲೇ ಪತ್ತೆಹಚ್ಚುತ್ತಿತ್ತು?
 
-Session 7 teaches India's A I Regulatory Landscape — the laws and frameworks that govern A I in India.
-
-மூன்று questions:
-
-1. Lifecycle stages ஏன் அதிகமாக இருந்தால் governance gates அதிகம் important ஆகிறது?
-2. Stage 5 (Review)-இன் findings Stage 1 (Plan)-க்கு feedback ಆಗಿದೆபோது ಏನು நடக்கிறது?
-3. Governance lifecycle-இல் "governance gate" ನನ್ನறால் ಏನು?
+ಮುಂದಿನ ಸೆಷನ್‌ನಲ್ಲಿ ಭೇಟಿಯಾಗೋಣ!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "ஒவ்வொரு stage-இலும் governance gates ஏன்? Stage 1-இல் மட்டும் அவை ஏன் இல்லை?"
-> **Purpose:** gates multiple stages-இல் ஏன் இருக்க வேண்டும் ನನ್ನபதை driving analogy பயன்படுத்தி விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಗವರ್ನೆನ್ಸ್ ಏಕೆ ಕೇವಲ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯಲ್ಲದೆ ಸಂಪೂರ್ಣ ಜೀವನಚಕ್ರವಾಗಿದೆ?"  
+> **ಉದ್ದೇಶ:** ಕಾರು ನಿರ್ವಹಣೆಯ ಸಾದೃಶ್ಯದ ಮೂಲಕ ನಿರಂತರ ಗವರ್ನೆನ್ಸ್ ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஓட்டுவதைப் போல யோசித்துப் பாருங்கள்.
+ಗವರ್ನೆನ್ಸ್ ಅನ್ನು ಕಾರು ನಿರ್ವಹಣೆಯಂತೆ ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ.
 
-ஓட்டுநர் எப்படி நெருக்கடியை சந்திக்கிறார்? அவர் பல stages-இல் பல checkpoints வைத்திருக்கிறார் — முன்னால் ಏನು இருக்கிறது ನನ್ನறு பார்க்கிறார், வேகத்தை adjust செய்கிறார், brakes ಸರಿபார்க்கிறார், ஒவ்வொரு checkpoint-லும் decisions மீண்டும் மீண்டும் எடுக்கிறார்.
+ಡಿಪ್ಲಾಯ್ಮೆಂಟ್‌ಗೆ ಮುಂಚಿನ ಪರಿಶೀಲನಾ ಪಟ್ಟಿ ಎಂದರೆ ನೀವು ಹೊಸ ಕಾರನ್ನು ಖರೀದಿಸುವಾಗ ಶೋರೂಮ್‌ನಲ್ಲಿ ಮಾಡುವ ಆರಂಭಿಕ ತಪಾಸಣೆಯಂತೆ. ಕಾರು ಸುರಕ್ಷಿತವಾಗಿದೆ ಎಂದು ಪ್ರಮಾಣೀಕರಿಸಲಾಗಿದೆ, ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳಲ್ಲಿ ಉತ್ತೀರ್ಣವಾಗಿದೆ. ನೀವು ಅದನ್ನು ಮನೆಗೆ ಓಡಿಸಿಕೊಂಡು ಹೋಗುತ್ತೀರಿ.
 
-A I governance-இல் அதே தான். Stage 1 (Plan)-இல் governance gate மட்டும் வைத்திருப்பது — ஓட்டுநர் பிரயாணம் தொடங்கும் முன் ஒரே ஒரு checkpoint வைத்திருப்பது போல் உள்ளது. ஆனால் பயணத்தின் போது மாறிவிட்டால் — weather, road conditions, vehicle performance — ஓட்டுநர் checkpoints மீண்டும் மீண்டும் ಮಾಡಲು வேண்டும். A I deployment-இல் அதே — stages மாறும்போது governance requirements மாறுகின்றன.
+ಆದರೆ ಖರೀದಿಸಿದ ನಂತರ ಸರ್ವೀಸ್ ಮಾಡದ ಕಾರು ಕ್ರಮೇಣ ಸಮಸ್ಯೆಗಳನ್ನು ಎದುರಿಸುತ್ತದೆ. ಇಂಜಿನ್ ಆಯಿಲ್ ಕ್ಷೀಣಿಸುತ್ತದೆ, ಟೈರ್‌ಗಳು ಸವೆಯುತ್ತವೆ, ಬ್ರೇಕ್ ಲೈನರ್ ತೆಳುವಾಗುತ್ತದೆ. ಕಾರು ಹೊಸದಾಗಿದ್ದಾಗ ದೋಷವಿತ್ತು ಎಂದಲ್ಲ, ಬದಲಾಗಿ ಕಾರು ಚಲಿಸಿದಂತೆ ಸವೆತ ಸಹಜ.
 
-Stage 1 (Plan) gate — "Am I prepared?"
-Stage 2 (Build) gate — "Are the controls in place?"
-Stage 3 (Deploy) gate — "Can I launch?"
-Stage 4 (Operate) gate — "Are things working?"
-Stage 5 (Review) gate — "Should I continue?"
+A I ವ್ಯವಸ್ಥೆಗಳೂ ಹಾಗೆಯೇ. ನಿಯೋಜನೆಯ ಸಮಯದಲ್ಲಿ ಸಂಪೂರ್ಣವಾಗಿ ಸರಿಯಾಗಿದ್ದ ಮಾದರಿಯೂ ಕಾಲಾನಂತರದಲ್ಲಿ ಡ್ರಿಫ್ಟ್ ಆಗಬಹುದು. ವ್ಯವಹಾರದ ಸಂದರ್ಭ ಮತ್ತು ಡೇಟಾ ಬದಲಾಗುತ್ತದೆ. ನಿರಂತರ ಮಾನಿಟರಿಂಗ್ ಮತ್ತು ಸರ್ವೀಸಿಂಗ್ ಇಲ್ಲದಿದ್ದರೆ ಇಡೀ ಸಿಸ್ಟಮ್ ನಿಶ್ಯಬ್ದವಾಗಿ ಕೆಟ್ಟುಹೋಗುತ್ತದೆ.
 
-ஒவ்வொரு gate-ம் different question கேட்கிறது. Stage 1-இல் அனைத்து gates வைத்தால், Stage 5-இல் மாறிய ಹಂತமைகளை check ಮಾಡಲು முடியாது. ஒவ்வொரு stage-இலும் gates வைப்பது — deployment-இன் ஒவ்வொரு phase-இலும் governance செயல்பாட்டில் இருக்கிறது ನನ್ನபதை உறுதி செய்கிறது.
-
-Lifecycle ಯಾವಾಗம் loop ಅಲ್ಲ — இது cycle. ஒவ்வொரு iteration-லும் governance architecture improve ஆகிறது. Gates ಆ improvement ಅನ್ನು drive ಮಾಡುತ್ತವೆ.
+ಆದ್ದರಿಂದ ಗವರ್ನೆನ್ಸ್ ಎಂಬುದು ಒಮ್ಮೆ ಮಾಡುವ ತಪಾಸಣೆಯಲ್ಲ, ಅದು ಕಾರನ್ನು ರಸ್ತೆಯಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿಡಲು ಮಾಡುವ ನಿರಂತರ ಸರ್ವೀಸ್!
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Lifecycle A I deployment மட்டும் தான் பற்றியதா? அது governance எப்படி?"
-> **Purpose:** lifecycle governance எப்படி ನನ್ನபதை simplest வகையில் விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಕಿಲ್ ಸ್ವಿಚ್ ಎಂದರೇನು? ಅದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?
+> **ಉದ್ದೇಶ:** ಕಿಲ್ ಸ್ವಿಚ್ ಪರಿಕಲ್ಪನೆಯನ್ನು ಅತ್ಯಂತ ಸರಳವಾಗಿ ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-சரி, super simple பதிப்பு. Lifecycle ನನ್ನபது A I சிஸ்டத்தை ஒரு project ஆக எடுத்துச் செல்வது — idea முதல் அது working production சிஸ்டம் வரை.
+ಕಿಲ್ ಸ್ವಿಚ್ ಎಂದರೆ A I ಅನ್ನು ತಕ್ಷಣವೇ ಆಫ್ ಮಾಡುವ ಒಂದು ತುರ್ತು ಬಟನ್!
 
-Lifecycle governance ನನ್ನபது ಆ பாதையில் ஒவ்வொரு step-இலும் checkpoints வைப்பது, அதன் மூலம் ಆ பாதையில் நகர்வதற்கு முன் governance requirements satisfied ஆகியுள்ளனவா ನನ್ನபதை உறுதி செய்யவும்.
+ಕಾರ್ಖಾನೆಯ ದೊಡ್ಡ ಯಂತ್ರಗಳಲ್ಲಿರುವ ಕೆಂಪು ಎಮರ್ಜೆನ್ಸಿ ಸ್ಟಾಪ್ ಬಟನ್ ಅನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ಯಂತ್ರದಲ್ಲಿ ಏನಾದರೂ ಅನಾಹುತವಾದರೆ ಅಥವಾ ಯಾರಿಗಾದರೂ ಅಪಾಯವಾಗುವಂತಿದ್ದರೆ, ಆ ಕೆಂಪು ಬಟನ್ ಒತ್ತಿದ ತಕ್ಷಣ ಯಂತ್ರವು ಸ್ಥಳದಲ್ಲೇ ನಿಲ್ಲುತ್ತದೆ.
 
-இதை ஒரு school project போல யோசித்துப் பாருங்கள்:
+A I ಸಿಸ್ಟಮ್‌ನಲ್ಲೂ ಕಿಲ್ ಸ್ವಿಚ್ ಇದೇ ಕೆಲಸ ಮಾಡುತ್ತದೆ. A I ಹಾನಿಕಾರಕ ಔಟ್‌ಪುಟ್ ನೀಡಲು ಪ್ರಾರಂಭಿಸಿದರೆ, ತಪ್ಪು ಆರ್ಥಿಕ ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಂಡರೆ ಅಥವಾ ನಿಯಂತ್ರಣ ತಪ್ಪಿದರೆ, ಕಿಲ್ ಸ್ವಿಚ್ ತಕ್ಷಣವೇ A I ಕಾರ್ಯಾಚರಣೆಯನ್ನು ಸ್ಥಗಿತಗೊಳಿಸುತ್ತದೆ. ಯಾವುದೇ ಹೊಸ ಸ್ವಯಂಚಾಲಿತ ನಿರ್ಧಾರಗಳು ನಡೆಯುವುದಿಲ್ಲ. ಸಿಸ್ಟಮ್ ಆಫ್‌ಲೈನ್ ಆಗುತ್ತದೆ ಮತ್ತು ಮಾನವ ತಜ್ಞರು ಪರಿಶೀಲಿಸುವವರೆಗೆ ಕಾಯುತ್ತದೆ.
 
-**Plan** — நீங்கள் project topic தேர்வு செய்கிறீர்கள், research செய்கிறீர்கள், outline prepare செய்கிறீர்கள். Plan-ன் governance gate: "Am I prepared?"
-
-**Build** — நீங்கள் project ರಚಿಸಲುுகிறீர்கள், writing செய்கிறீர்கள், slides prepare செய்கிறீர்கள். Build-ன் governance gate: "Are the controls in place?"
-
-**Deploy** — நீங்கள் project present செய்கிறீர்கள், slides show செய்கிறீர்கள். Deploy-ன் governance gate: "Can I launch?"
-
-**Operate** — நீங்கள் project running ஆக வைக்கிறீர்கள், questions answer செய்கிறீர்கள். Operate-ன் governance gate: "Are things working?"
-
-**Review** — நீங்கள் project evaluate செய்கிறீர்கள், grades பெறுகிறீர்கள், lessons learn செய்கிறீர்கள். Review-ன் governance gate: "Should I continue?"
-
-ஒவ்வொரு step-இலும் checkpoints வைப்பது — project quality உறுதி செய்வதற்கும் governance requirements satisfied ஆகியுள்ளனவா ನನ್ನபதை உறுதி செய்வதற்கும். Lifecycle governance ಅದುதான் — A I சிஸ்டத்தின் வாழ்க்கை முழுவதும் governance checkpoints.
-
-Lifecycle A I deployment பற்றியது மட்டும் ಅಲ್ಲ — A I-இன் வாழ்க்கை முழுவதும் governance பற்றியது. A I production-ல் வந்த பிறகு — monitoring, compliance, review — governance தொடர்கிறது. Lifecycle governance deployment மட்டும் ಅಲ್ಲ — A I-இன் வாழ்க்கை முழுவதும் governance.
+ಪರೀಕ್ಷಿತ ಕಿಲ್ ಸ್ವಿಚ್ ಇಲ್ಲದೆ A I ಅನ್ನು ನಿಯೋಜಿಸುವುದು ಬ್ರೇಕ್ ಇಲ್ಲದ ಕಾರನ್ನು ಹೆದ್ದಾರಿಯಲ್ಲಿ ಓಡಿಸಿದಂತೆ!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Gate-இல் fail ஆனால் ಏನು நடக்கும்? Stage ಅನ್ನು தொடரலாமா?"
-> **Purpose:** gate fail ஆனால் ಏನು நடக்கிறது ನನ್ನபதற்கான worked examples
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ನಾವು ಕಲಿತ ವಿಷಯಗಳಿಗೆ N I S T ಹೇಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ? ಮ್ಯಾಪಿಂಗ್ ತೋರಿಸಿ."  
+> **ಉದ್ದೇಶ:** N I S T A I RMF ಮತ್ತು ನಮ್ಮ ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ ನಡುವಿನ ಸ್ಪಷ್ಟ ಮ್ಯಾಪಿಂಗ್.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-மூன்று scenarios கொடுப்பேன்:
+N I S T ಯ ನಾಲ್ಕು ಕಾರ್ಯಗಳು ನಮ್ಮ ಐದು ಹಂತಗಳ ಸೈಕಲ್‌ಗೆ ಹೇಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತವೆ ಎಂಬುದನ್ನು ನೋಡಿ:
 
-**Scenario 1: Plan gate fail.**
-நீங்கள் A I credit scoring system plan செய்கிறீர்கள். Plan gate check செய்கிறது: "Governance prerequisites satisfied ஆகியுள்ளனவா?" Risk register complete ஆக இல்லை — G-1 (Biased Adjudication, S4) identified செய்யப்படவில்லை. Data governance architecture planned ஆக இல்லை — Eight Pillars assessed செய்யப்படவில்லை.
+1. **N I S T GOVERN → Plan ಹಂತ:**  
+ಸಾಂಸ್ಥಿಕ ನೀತಿ, ಹೊಣೆಗಾರಿಕೆ ರಚನೆ ಮತ್ತು ಸಂಸ್ಕೃತಿಯನ್ನು ಸ್ಥಾಪಿಸುವುದು. ಬೋರ್ಡ್ ಮಟ್ಟದ ನೀತಿ ಮತ್ತು ನಿಯೋಜನಾ ನಿಯಮಗಳನ್ನು ರೂಪಿಸುವುದು.
 
-**Answer: Stage halt.** Plan gate fail ஆனால் Build proceed ಮಾಡಲು முடியாது. Plan ಅನ್ನು திருத்த வேண்டும் — risk register complete செய்யவும், data governance architecture plan செய்யவும், governance prerequisites satisfied ಆಗಿದೆபடி செய்யவும். Stage 1 ಅನ್ನು மீண்டும் ಮಾಡಲು வேண்டும்.
+2. **N I S T MAP → Plan ಹಂತ (Risk Register):**  
+A I ಅಪಾಯಗಳನ್ನು ಗುರುತಿಸಿ ವರ್ಗೀಕರಿಸುವುದು. A I Risk Periodic Table ಬಳಸಿ 8 ವರ್ಗಗಳಲ್ಲಿ ರಿಸ್ಕ್ ರಿಜಿಸ್ಟರ್ ತಯಾರಿಸುವುದು.
 
-**Scenario 2: Build gate fail.**
-நீங்கள் A I சிஸ்டத்தை build செய்கிறீர்கள். Build gate check செய்கிறது: "Governance controls implemented ஆகியுள்ளனவா?" Bias testing added ஆக இல்லை — model evaluation-ல் demographic bias testing இல்லை.
+3. **N I S T MEASURE → Build + Operate ಹಂತ:**  
+ಅಪಾಯಗಳನ್ನು ಅಳೆಯುವುದು. Build ಹಂತದಲ್ಲಿ ಮಾಡೆಲ್ ವ್ಯಾಲಿಡೇಷನ್ (ನಿಖರತೆ ಮತ್ತು ನ್ಯಾಯಸಮ್ಮತತೆಯ ಪರೀಕ್ಷೆ) ಮತ್ತು Operate ಹಂತದಲ್ಲಿ ನಿರಂತರ ಡ್ರಿಫ್ಟ್ ಮಾನಿಟರಿಂಗ್.
 
-**Answer: Stage halt.** Build gate fail ஆனால் Deploy proceed ಮಾಡಲು முடியாது. Build ಅನ್ನು திருத்த வேண்டும் — bias testing added செய்யவும், governance controls implemented ಆಗಿದೆபடி செய்யவும். Stage 2 ಅನ್ನು மீண்டும் ಮಾಡಲು வேண்டும்.
+4. **N I S T MANAGE → Deploy + Operate + Review ಹಂತ:**  
+ಅಪಾಯಗಳಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡುವುದು ಮತ್ತು ನಿಯಂತ್ರಣ ಕಾಯ್ದುಕೊಳ್ಳುವುದು. ಕಿಲ್ ಸ್ವಿಚ್‌ನೊಂದಿಗೆ ನಿಯೋಜನೆ, ಘಟನಾ ನಿರ್ವಹಣೆ ಮತ್ತು ಆವರ್ತಕ ಗವರ್ನೆನ್ಸ್ ರಿವ್ಯೂ.
 
-**Scenario 3: Operate gate fail.**
-A I சிஸ்டம் production-ல் இயங்குகிறது. Operate gate check செய்கிறது: "Controls effective ஆகியுள்ளனவா?" Bias metrics threshold ஐ exceed ஆகின்றன — model demographic bias produce செய்கிறது.
+ಉದಾಹರಣೆಗೆ, ಬ್ಯಾಂಕ್ ಕ್ರೆಡಿಟ್ ಸ್ಕೋರಿಂಗ್ A I ತಂದಾಗ:
+- ನೀತಿ ರೂಪಿಸುವುದು: GOVERN (Plan)
+- 15 ಪ್ರಮುಖ ಅಪಾಯಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುವುದು: MAP (Plan)
+- ಮಾದರಿ ನಿಖರತೆ ಪರೀಕ್ಷಿಸುವುದು ಮತ್ತು ಡ್ರಿಫ್ಟ್ ಟ್ರ್ಯಾಕ್ ಮಾಡುವುದು: MEASURE (Build + Operate)
+- ಕಿಲ್ ಸ್ವಿಚ್ ಮತ್ತು ತ್ರೈಮಾಸಿಕ ಆಡಿಟ್ ನಡೆಸುವುದು: MANAGE (Deploy + Operate + Review)
 
-**Answer: Deployment halt.** Operate gate fail ஆனால் சிஸ்டம் production-ல் continue ಮಾಡಲು முடியாது. Deployment halt ಮಾಡಲು வேண்டும் — model rollback to previous version, bias issue investigate செய்யவும், governance controls adjusted செய்யவும்.
-
-Gate fail-இன் principle: **deployment governance requirements satisfied ಆಗಿದೆபோது மட்டுமே proceed ಮಾಡಲು முடியும்.** Governance requirements satisfied ஆகாவிட்டால், stage halt ಮಾಡಲು வேண்டும், governance architecture திருத்த வேண்டும், gate pass ಮಾಡಲುும் வரை மீண்டும் ಮಾಡಲು வேண்டும். Lifecycle-இன் integrity gates உடன் — fail ஆனால் proceed ಮಾಡಲು முடியாது.
+ಇದು N I S T ಚೌಕಟ್ಟಿನೊಂದಿಗೆ ನೂರಕ್ಕೆ ನೂರು ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ!
 
 ---
 
@@ -191,9 +193,9 @@ Gate fail-இன் principle: **deployment governance requirements satisfied �
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "ஒவ்வொரு stage-இலும் governance gates ஏன்? Stage 1-இல் மட்டும் அவை ஏன் இல்லை?" | After Five-Stage Lifecycle — before Governance Gates | Alt 1: Analogy |
-| 2 | "Lifecycle A I deployment மட்டும் தான் பற்றியதா? அது governance எப்படி?" | After Lifecycle Loop — before Case Study | Alt 2: ELI5 |
-| 3 | "Gate-இல் fail ஆனால் ಏನು நடக்கும்? Stage ಅನ್ನು தொடரலாமா?" | After Case Study — before Capstone Contribution | Alt 3: Examples |
+| 1 | "ಗವರ್ನೆನ್ಸ್ ಏಕೆ ಕೇವಲ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯಲ್ಲದೆ ಸಂಪೂರ್ಣ ಜೀವನಚಕ್ರವಾಗಿದೆ?" | After ಆರಂಭ — before ಗವರ್ನೆನ್ಸ್ ಲೈಫ್‌ಸೈಕಲ್ ಪರಿಕಲ್ಪನೆ | Alt 1: Analogy |
+| 2 | "ಕಿಲ್ ಸ್ವಿಚ್ ಎಂದರೇನು? ಅದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?" | After ಹಂತ 3 (Deploy) — before ಹಂತ 4 | Alt 2: ELI5 |
+| 3 | "ನಾವು ಕಲಿತ ವಿಷಯಗಳಿಗೆ N I S T ಹೇಗೆ ಹೊಂದಿಕೆಯಾಗುತ್ತದೆ? ಮ್ಯಾಪಿಂಗ್ ತೋರಿಸಿ." | After N I S T ಪರಿಚಯ — before ಉಪಸಂಹಾರ | Alt 3: Examples |
 
 ---
 
@@ -201,4 +203,4 @@ Gate fail-இன் principle: **deployment governance requirements satisfied �
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
