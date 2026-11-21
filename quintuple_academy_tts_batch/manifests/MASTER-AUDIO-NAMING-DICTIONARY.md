@@ -1546,14 +1546,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s02-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — A I தோல்வி செய்தித்தாள்` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-hook.mp3` |
-| `ag-t1-s02-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### A I Risk Periodic Table എൻ്റെறால் എന്ത്?` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-1.mp3` |
+| `ag-t1-s02-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — A I പരാജയങ്ങളുടെ വാർത്തകൾ` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-hook.mp3` |
+| `ag-t1-s02-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### എന്താണ് A I Risk Periodic Table?` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-1.mp3` |
 | `ag-t1-s02-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Category 1 — Strategic Risk` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-2.mp3` |
 | `ag-t1-s02-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Category 2 — Governance Risk` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-3.mp3` |
 | `ag-t1-s02-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Category 3 — Data Risk` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-4.mp3` |
 | `ag-t1-s02-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Category 4 — Model Risk` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-5.mp3` |
-| `ag-t1-s02-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### The Periodic Table as a Working Tool` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-block-6.mp3` |
-| `ag-t1-s02-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 3` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-closing.mp3` |
+| `ag-t1-s02-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-closing.mp3` |
 | `ag-t1-s02-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-alt-analogy.mp3` |
 | `ag-t1-s02-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-alt-eli5.mp3` |
 | `ag-t1-s02-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s02/ml/` | `audio/ag/t1/s02/ml/ag-t1-s02-ml-alt-examples.mp3` |
@@ -1561,14 +1560,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s03-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — விரைவான மீள்பார்வை` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-hook.mp3` |
+| `ag-t1-s03-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മുൻ സെഷൻ്റെ സംഗ്രഹം` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-hook.mp3` |
 | `ag-t1-s03-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Category 5 — Technology Risk` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-1.mp3` |
 | `ag-t1-s03-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Category 6 — Human Risk` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-2.mp3` |
 | `ag-t1-s03-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Category 7 — Operational Risk` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-3.mp3` |
 | `ag-t1-s03-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Category 8 — External Risk` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-4.mp3` |
-| `ag-t1-s03-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### The Severity Framework` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-5.mp3` |
-| `ag-t1-s03-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Risk Register Production — The Capstone` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-6.mp3` |
-| `ag-t1-s03-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 4` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-closing.mp3` |
+| `ag-t1-s03-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### തീവ്രതാ ചട്ടക്കൂട് (The Severity Framework)` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-5.mp3` |
+| `ag-t1-s03-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### റിസ്ക് രജിസ്റ്റർ നിർമ്മാണം — കാപ്‌സ്റ്റോൺ പ്രോജക്റ്റ്` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-block-6.mp3` |
+| `ag-t1-s03-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 4-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-closing.mp3` |
 | `ag-t1-s03-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-alt-analogy.mp3` |
 | `ag-t1-s03-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-alt-eli5.mp3` |
 | `ag-t1-s03-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s03/ml/` | `audio/ag/t1/s03/ml/ag-t1-s03-ml-alt-examples.mp3` |
@@ -1576,13 +1575,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s04-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ₹3,000 கோடி டேட்டா அபாயம்` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-hook.mp3` |
-| `ag-t1-s04-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Data Governance IS A I Governance ஏன்` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-1.mp3` |
+| `ag-t1-s04-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ₹3,000 കോടിയുടെ ഡാറ്റാ ദുരന്തം` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-hook.mp3` |
+| `ag-t1-s04-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### എന്തുകൊണ്ട് Data Governance എന്നത് തന്നെ A I Governance ആകുന്നു?` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-1.mp3` |
 | `ag-t1-s04-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Pillar 1 — Data Catalog` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-2.mp3` |
 | `ag-t1-s04-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Pillar 2 — Data Lineage` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-3.mp3` |
 | `ag-t1-s04-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Pillar 3 — Data Quality Checks` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-4.mp3` |
 | `ag-t1-s04-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Pillar 4 — Data Security` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-block-5.mp3` |
-| `ag-t1-s04-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 5` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-closing.mp3` |
+| `ag-t1-s04-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 5-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-closing.mp3` |
 | `ag-t1-s04-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-alt-analogy.mp3` |
 | `ag-t1-s04-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-alt-eli5.mp3` |
 | `ag-t1-s04-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s04/ml/` | `audio/ag/t1/s04/ml/ag-t1-s04-ml-alt-examples.mp3` |
@@ -1590,13 +1589,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s05-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — மீள்பார்வை மற்றும் பாலம்` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-hook.mp3` |
+| `ag-t1-s05-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — മുൻ സെഷൻ്റെ സംഗ്രഹവും ബന്ധിപ്പിക്കലും` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-hook.mp3` |
 | `ag-t1-s05-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Pillar 5 — Access Control` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-1.mp3` |
 | `ag-t1-s05-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Pillar 6 — Metadata Management` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-2.mp3` |
 | `ag-t1-s05-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Pillar 7 — Compliance Tracking` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-3.mp3` |
 | `ag-t1-s05-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Pillar 8 — Audit Logs` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-4.mp3` |
-| `ag-t1-s05-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Eight Pillars Integrated System ஆக` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-5.mp3` |
-| `ag-t1-s05-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 6` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-closing.mp3` |
+| `ag-t1-s05-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### എട്ട് തൂണുകൾ ഒരു ഏകീകൃത സിസ്റ്റമായി പ്രവർത്തിക്കുമ്പോൾ` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-block-5.mp3` |
+| `ag-t1-s05-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 6-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-closing.mp3` |
 | `ag-t1-s05-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-alt-analogy.mp3` |
 | `ag-t1-s05-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-alt-eli5.mp3` |
 | `ag-t1-s05-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s05/ml/` | `audio/ag/t1/s05/ml/ag-t1-s05-ml-alt-examples.mp3` |
@@ -1604,13 +1603,15 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s06-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — The ₹10 Crore Question` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-hook.mp3` |
-| `ag-t1-s06-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Five-Stage Lifecycle` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-1.mp3` |
-| `ag-t1-s06-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Governance Gates — The Five Checkpoints` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-2.mp3` |
-| `ag-t1-s06-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### The Lifecycle as a Loop` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-3.mp3` |
-| `ag-t1-s06-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Enterprise Case Study — NBFC A I Deployment` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-4.mp3` |
-| `ag-t1-s06-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Capstone Contribution — V1 Governance Lifecycle Map` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-5.mp3` |
-| `ag-t1-s06-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 7` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-closing.mp3` |
+| `ag-t1-s06-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പ്ലാനിംഗ് ഇല്ലാതെ നടത്തിയ ഒരു വിന്യാസം` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-hook.mp3` |
+| `ag-t1-s06-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഗവേണൻസ് ലൈഫ് സൈക്കിൾ സങ്കല്പം` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-1.mp3` |
+| `ag-t1-s06-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Stage 1 — Plan` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-2.mp3` |
+| `ag-t1-s06-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Stage 2 — Build` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-3.mp3` |
+| `ag-t1-s06-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Stage 3 — Deploy` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-4.mp3` |
+| `ag-t1-s06-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Stage 4 — Operate` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-5.mp3` |
+| `ag-t1-s06-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Stage 5 — Review` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-6.mp3` |
+| `ag-t1-s06-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### N I S T A I RMF — ലഘു ആമുഖം` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-block-7.mp3` |
+| `ag-t1-s06-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 7-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-closing.mp3` |
 | `ag-t1-s06-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-alt-analogy.mp3` |
 | `ag-t1-s06-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-alt-eli5.mp3` |
 | `ag-t1-s06-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s06/ml/` | `audio/ag/t1/s06/ml/ag-t1-s06-ml-alt-examples.mp3` |
@@ -1618,13 +1619,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s07-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — எல்லாவற்றையும் மாற்றிய சட்டம்` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-hook.mp3` |
-| `ag-t1-s07-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### A I-க்கு Regulation ஏன் உள்ளது` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-1.mp3` |
-| `ag-t1-s07-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### D P D P Act 2023 — Core Obligations` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-2.mp3` |
-| `ag-t1-s07-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Consent Architecture` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-3.mp3` |
-| `ag-t1-s07-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### India-இன் Sector Regulators` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-4.mp3` |
-| `ag-t1-s07-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### India-இன் National A I Policy — Trajectory` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-5.mp3` |
-| `ag-t1-s07-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### Closing — What to Think About Before Session 8` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-closing.mp3` |
+| `ag-t1-s07-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — എല്ലാത്തിനെയും മാറ്റിമറിച്ച നിയമം` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-hook.mp3` |
+| `ag-t1-s07-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### എന്തുകൊണ്ട് A I-ക്ക് നിയന്ത്രണങ്ങൾ ആവശ്യമായി വരുന്നു?` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-1.mp3` |
+| `ag-t1-s07-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### D P D P Act 2023 — പ്രധാന ബാധ്യതകൾ` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-2.mp3` |
+| `ag-t1-s07-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### സമ്മതപത്ര ആർക്കിടെക്ചർ (The Consent Architecture)` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-3.mp3` |
+| `ag-t1-s07-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### ഇന്ത്യയിലെ മേഖലാ റെഗുലേറ്റർമാർ` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-4.mp3` |
+| `ag-t1-s07-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഇന്ത്യയുടെ ദേശീയ A I നയം — ഭാവി ദിശ` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-block-5.mp3` |
+| `ag-t1-s07-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 8-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-closing.mp3` |
 | `ag-t1-s07-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-alt-analogy.mp3` |
 | `ag-t1-s07-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-alt-eli5.mp3` |
 | `ag-t1-s07-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s07/ml/` | `audio/ag/t1/s07/ml/ag-t1-s07-ml-alt-examples.mp3` |
@@ -1632,12 +1633,12 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s08-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — கடலைத் தாண்டிய fine` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-hook.mp3` |
-| `ag-t1-s08-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Indian Professionals-க்கு Global Frameworks ஏன் முக்கியம்` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-1.mp3` |
-| `ag-t1-s08-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### E U A I Act — Risk Classification Approach` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-2.mp3` |
+| `ag-t1-s08-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — സമുദ്രങ്ങൾ കടന്നെത്തിയ ആ വിലക്ക്` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-hook.mp3` |
+| `ag-t1-s08-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### എന്തുകൊണ്ട് ആഗോള ചട്ടക്കൂടുകൾ ഇന്ത്യൻ പ്രൊഫഷണലുകൾക്ക് പ്രധാനമാകുന്നു?` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-1.mp3` |
+| `ag-t1-s08-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### E U A I Act — റിസ്ക് ക്ലാസിഫിക്കേഷൻ സമീപനം` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-2.mp3` |
 | `ag-t1-s08-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### O W A S P Top 10 for L L M Applications` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-3.mp3` |
-| `ag-t1-s08-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Other Global Frameworks` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-4.mp3` |
-| `ag-t1-s08-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 9-க்கு முன் சிந்திக்க` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-closing.mp3` |
+| `ag-t1-s08-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### മറ്റ് ആഗോള ചട്ടക്കൂടുകൾ` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-block-4.mp3` |
+| `ag-t1-s08-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 9-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-closing.mp3` |
 | `ag-t1-s08-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-alt-analogy.mp3` |
 | `ag-t1-s08-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-alt-eli5.mp3` |
 | `ag-t1-s08-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s08/ml/` | `audio/ag/t1/s08/ml/ag-t1-s08-ml-alt-examples.mp3` |
@@ -1645,14 +1646,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s09-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — தன் வேலைகளையே obsolete செய்த company` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-hook.mp3` |
-| `ag-t1-s09-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Autonomous Enterprise — The Category Argument` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-1.mp3` |
-| `ag-t1-s09-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### What This Is Not` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-2.mp3` |
-| `ag-t1-s09-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Intelligence Scaling Mechanism` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-3.mp3` |
-| `ag-t1-s09-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Why Governance-First Is the Autonomous Enterprise Prerequisite` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-4.mp3` |
-| `ag-t1-s09-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Where A I Governance Careers Are Growing` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-5.mp3` |
-| `ag-t1-s09-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Your Stream-to-Role Guide` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-6.mp3` |
-| `ag-t1-s09-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 10-க்கு முன் சிந்திக்க` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-closing.mp3` |
+| `ag-t1-s09-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — സ്വന്തം ജോലികളെത്തന്നെ സ്വയം മാറ്റിയെഴുതിയ ഒരു കമ്പനി` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-hook.mp3` |
+| `ag-t1-s09-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### ഓട്ടോണമസ് എൻ്റർപ്രൈസ് — കാറ്റഗറി നിർവ്വചനം` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-1.mp3` |
+| `ag-t1-s09-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### എന്താണ് ഇത് അല്ലാത്തത്?` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-2.mp3` |
+| `ag-t1-s09-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഇൻ്റലിജൻസ് സ്കെയിലിംഗ് മെക്കാനിസം` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-3.mp3` |
+| `ag-t1-s09-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### എന്തുകൊണ്ട് Governance-First എന്നത് ഒരു മുൻവ്യവസ്ഥയാകുന്നു?` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-4.mp3` |
+| `ag-t1-s09-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### എവിടെയാണ് കരിയർ അവസരങ്ങൾ വളരുന്നത്?` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-5.mp3` |
+| `ag-t1-s09-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### നിങ്ങളുടെ സ്ട്രീമും കരിയർ ഗൈഡും` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-block-6.mp3` |
+| `ag-t1-s09-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 10-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-closing.mp3` |
 | `ag-t1-s09-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-alt-analogy.mp3` |
 | `ag-t1-s09-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-alt-eli5.mp3` |
 | `ag-t1-s09-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s09/ml/` | `audio/ag/t1/s09/ml/ag-t1-s09-ml-alt-examples.mp3` |
@@ -1660,13 +1661,13 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t1-s10-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — Gap Exercise Revisit` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-hook.mp3` |
-| `ag-t1-s10-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### Programme Synthesis — The Full Picture` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-1.mp3` |
-| `ag-t1-s10-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Regulatory Layer on Top` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-2.mp3` |
-| `ag-t1-s10-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### The Autonomous Enterprise Horizon` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-3.mp3` |
-| `ag-t1-s10-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### How to Use Your Tier 1 Certificate` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-4.mp3` |
-| `ag-t1-s10-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Tier 2 Preview and Pathway` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-5.mp3` |
-| `ag-t1-s10-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — The Programme Close` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-closing.mp3` |
+| `ag-t1-s10-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — ആദ്യ സെഷനിലെ ആ വിടവ് പരിശോധന വീണ്ടും` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-hook.mp3` |
+| `ag-t1-s10-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### പ്രോഗ്രാം സിന്തസിസ് — പൂർണ്ണ ചിത്രം` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-1.mp3` |
+| `ag-t1-s10-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ഇതിനു മുകളിലുള്ള റെഗുലേറ്ററി പാളി` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-2.mp3` |
+| `ag-t1-s10-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഓട്ടോണമസ് എൻ്റർപ്രൈസ് ചക്രവാളം` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-3.mp3` |
+| `ag-t1-s10-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### നിങ്ങളുടെ ടയർ 1 സർട്ടിഫിക്കറ്റ് എങ്ങനെ ഉപയോഗിക്കാം` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-4.mp3` |
+| `ag-t1-s10-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ടയർ 2 കാഴ്ചപ്പാടും വഴികളും` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-block-5.mp3` |
+| `ag-t1-s10-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### പ്രോഗ്രാം ഉപസംഹാരം` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-closing.mp3` |
 | `ag-t1-s10-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-alt-analogy.mp3` |
 | `ag-t1-s10-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-alt-eli5.mp3` |
 | `ag-t1-s10-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t1/s10/ml/` | `audio/ag/t1/s10/ml/ag-t1-s10-ml-alt-examples.mp3` |

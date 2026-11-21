@@ -9,7 +9,6 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: be67feac-8b76-48ce-8488-41bd40e2b5b2, sequence: 9)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md
-translation_of: Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,192 +16,185 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T1-S09: The Autonomous Enterprise (தமிழ்) (Malayalam)
+# Tutor Script — WS-T1-S09: The Autonomous Enterprise — Where A I is Taking Business (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 9-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — Autonomous Enterprise category argument, A I governance-ல் career pathways, மற்றும் personal career mapping.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** സെഷൻ 9 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — ഓട്ടോണമസ് എൻ്റർപ്രൈസ് കാറ്റഗറി ആർഗ്യുമെന്റ്, A I ഗവേണൻസിലെ തൊഴിൽ അവസരങ്ങൾ, കൂടാതെ നിങ്ങളുടെ ബിരുദ സ്ട്രീമിനനുസരിച്ചുള്ള കരിയർ മാപ്പിംഗ്.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — தன் வேலைகளையே obsolete செய்த company
+### തുടക്കം — സ്വന്തം ജോലികളെത്തന്നെ സ്വയം മാറ്റിയെഴുതിയ ഒരു കമ്പനി
 
-2022-ல், Singapore-ல் ஒரு mid-size logistics company A I-driven operations system deployed செய்தது. 18 months-ലേക്ക്ள், system dispatch coordination, route optimisation, supplier communication, performance monitoring — tasks that had previously required 14 operations managers — ஆகியவற்றை handle செய்துகொண்டிருந்தது.
+2022-ൽ, സിംഗപ്പൂരിലെ ഒരു ഇടത്തരം ലോജിസ്റ്റിക്സ് കമ്പനി ഒരു A I അധിഷ്ഠിത ഓപ്പറേഷൻസ് സിസ്റ്റം വിന്യസിച്ചു. വെറും 18 മാസങ്ങൾക്കുള്ളിൽ, ആ സിസ്റ്റം ഡിസ്പാച്ച് ഏകോപനം, റൂട്ട് ഒപ്റ്റിമൈസേഷൻ, സപ്ലയർമാരുമായുള്ള ആശയവിനിമയം, പ്രകടന നിരീക്ഷണം എന്നിവ കൈകാര്യം ചെയ്യാൻ തുടങ്ങി — മുമ്പ് 14 ഓപ്പറേഷൻസ് മാനേജർമാർ ചെയ്തിരുന്ന ജോലികളായിരുന്നു ഇവ.
 
-Company-ஆல் those managers-നെ fire செய்யவில்லை. Redeploy செய்தது: six A I governance roles-க்கு moved — A I system-ன் decisions oversee செய்து, edge cases manage செய்து, data quality maintain செய்து, compliance monitor செய்தல். Four business development-க்கு moved. Four client relationship management-க்கு moved.
+ആ കമ്പനി ആ മാനേജർമാരെ പിരിച്ചുവിട്ടില്ല. പകരം അവരെ പുതിയ റോളുകളിലേക്ക് മാറ്റിനിയമിച്ചു: ആറ് പേർ A I ഗവേണൻസ് റോളുകളിലേക്ക് മാറി — A I സിസ്റ്റത്തിൻ്റെ തീരുമാനങ്ങൾ നിരീക്ഷിക്കുക, സങ്കീർണ്ണമായ കേസുകൾ കൈകാര്യം ചെയ്യുക, ഡാറ്റാ ഗുണനിലവാരം ഉറപ്പാക്കുക, കംപ്ലയൻസ് ട്രാക്ക് ചെയ്യുക. നാല് പേർ ബിസിനസ്സ് ഡെവലപ്‌മെന്റിലേക്കും, മറ്റ് നാല് പേർ ക്ലയന്റ് റിലേഷൻഷിപ്പ് മാനേജ്‌മെന്റിലേക്കും മാറി.
 
-ഈ company கண்டறிந்தது Autonomous Enterprise-ன் fundamental shift: intelligence scaled without adding people. Operations headcount same ஆக இருந்தது. Operational capacity 340% ஆல் grow ஆனது. நின்றவர்கள் A I-നെ govern ചെയ്യാൻ முடிந்தவர்கள், அதன் உள்ளே operate செய்வதல்ல.
+ഈ കമ്പനി കണ്ടെത്തിയത് ഓട്ടോണമസ് എൻ്റർപ്രൈസിൻ്റെ അടിസ്ഥാനപരമായ ഒരു മാറ്റമാണ്: ജീവനക്കാരുടെ എണ്ണം കൂട്ടാതെ തന്നെ ഇൻ്റലിജൻസ് വളർന്നു. പ്രവർത്തന ശേഷി 340% വർദ്ധിച്ചു. നിലനിർത്തപ്പെട്ട ജീവനക്കാർ ആ A I സിസ്റ്റത്തിനകത്ത് ജോലി ചെയ്തവരല്ല, മറിച്ച് അതിനെ നിയന്ത്രിക്കാനും ഗവേൺ ചെയ്യാനും കഴിവുള്ളവരായിരുന്നു.
 
-[BRANCH: "இது ஏன் 'Autonomous'? எப்படி இருந்தால் A I வெறும் use செய்வது போல் இருக்காது?"]
+[BRANCH: "ഒരു സ്ഥാപനത്തെ 'ഓട്ടോണമസ്' ആക്കുന്നത് എന്താണ്? വെറുതെ A I ഉപയോഗിക്കുന്നതും ഇതും തമ്മിലുള്ള യഥാർത്ഥ വ്യത്യാസം എന്താണ്?"]
 → Alternative 1: Analogy
 
-### The Autonomous Enterprise — The Category Argument
+### ഓട്ടോണമസ് എൻ്റർപ്രൈസ് — കാറ്റഗറി നിർവ്വചനം
 
-Autonomous Enterprise എൻ്റെபது intelligence headcount-നെ விட வேகமாக scale ചെയ്യാൻும் organisation.
+ജീവനക്കാരുടെ എണ്ണത്തേക്കാൾ വേഗത്തിൽ ഇൻ്റലിജൻസ് വളരുന്ന ഒരു സ്ഥാപനമാണ് ഓട്ടോണമസ് എൻ്റർപ്രൈസ് (Autonomous Enterprise).
 
-ഈ definition-ல் மூன்று precise components ഉണ്ട്:
+ഈ നിർവ്വചനത്തിന് മൂന്ന് കൃത്യമായ ഘടകങ്ങളുണ്ട്:
 
-**"Intelligence"** — data processing இல்லை, automation இல்லை, task execution இல்லை. Cognitive capacity: complex situations-ஐப் பற்றி reason ചെയ്യാൻும் திறன், contextual decisions make ചെയ്യാൻும் திறன், judgment தேவைப்படும் outcomes produce ചെയ്യാൻும் திறன்.
+**"Intelligence" (ഇൻ്റലിജൻസ്)** — ഡാറ്റാ പ്രോസസ്സിംഗോ, വെറുമൊരു ഓട്ടോമേഷനോ അല്ല. വൈജ്ഞാനിക ശേഷി (Cognitive capacity): സങ്കീർണ്ണമായ സാഹചര്യങ്ങളിൽ ചിന്തിക്കാനും, സന്ദർഭത്തിനനുസരിച്ച് തീരുമാനങ്ങളെടുക്കാനും, വിവേചന ബുദ്ധി ആവശ്യമുള്ള ഫലങ്ങൾ നൽകാനുമുള്ള ശേഷി.
 
-**"Scales"** — capacity-നെ increase செய்கிறது. Autonomous Enterprise time-ஐப் பொறுத்து அதிக cognitive work handle ചെയ്യാൻ முடியும் proportional human effort அதிகரிப்பு இல்லாமல்.
+**"Scales" (വളർച്ച)** — ശേഷിയിലുള്ള വർദ്ധനവ്. മനുഷ്യ പ്രയത്നം ആനുപാതികമായി വർദ്ധിപ്പിക്കാതെ തന്നെ കൂടുതൽ സങ്കീർണ്ണമായ ജോലികൾ കൈകാര്യം ചെയ്യാൻ ഓട്ടോണമസ് എൻ്റർപ്രൈസിന് സാധിക്കുന്നു.
 
-**"Faster than headcount"** — இது key distinction. இது "A I பயன்படுத்தி more efficient ஆகும் organisation" എൻ്റെபதல்ல. Zyada tar organisations A I பயன்படுத்தி more efficient ஆகின்றன. Autonomous Enterprise എൻ്റെபது intelligence capacity human addition-നെ சாராமல் grow ചെയ്യാൻும் organisation. Ten times more ചെയ്യാൻ முடியும் ten times more people hire ചെയ്യാൻாமல்.
+**"Faster than headcount" (ജീവനക്കാരുടെ എണ്ണത്തേക്കാൾ വേഗത്തിൽ)** — ഇതാണ് പ്രധാന വ്യത്യാസം. "കാര്യക്ഷമത കൂട്ടാൻ A I ഉപയോഗിക്കുന്ന ഒരു കമ്പനി" എന്നല്ല ഇതിൻ്റെ അർത്ഥം. എല്ലാ കമ്പനികളും അങ്ങനെ ചെയ്യുന്നുണ്ട്. ജീവനക്കാരുടെ എണ്ണത്തെ ആശ്രയിക്കാതെ തന്നെ കമ്പനിയുടെ വൈജ്ഞാനിക ശേഷി വളരുന്ന അവസ്ഥയാണിത്. പത്ത് മടങ്ങ് ആളുകളെ നിയമിക്കാതെ തന്നെ പത്ത് മടങ്ങ് അധികം കാര്യങ്ങൾ നിങ്ങൾക്ക് ചെയ്യാൻ കഴിയും.
 
-### What This Is Not
+### എന്താണ് ഇത് അല്ലാത്തത്?
 
-Autonomous Enterprise automation இல்லை. ഈ distinction முக்கியம்.
+ഓട്ടോണമസ് എൻ്റർപ്രൈസ് എന്നത് പരമ്പരാഗത ഓട്ടോമേഷൻ അല്ല. ഈ വ്യത്യാസം വളരെ പ്രധാനമാണ്.
 
-Automation fixed rules execute செய்கிறது. Same joint same way ஒவ்வொரு முறையும் weld ചെയ്യാൻும் factory robot automation ஆகும். அது reason செய்வதில்லை. Adapt செய்வதில்லை. ஒரு rule apply ചെയ്യാൻாதபோது decide செய்வதில்லை.
+ഓട്ടോമേഷൻ സ്ഥിരമായ നിയമങ്ങൾ നടപ്പിലാക്കുന്നു. ഒരേ ജോയിന്റ് ഒരേ രീതിയിൽ എപ്പോഴും വെൽഡ് ചെയ്യുന്ന ഒരു ഫാക്ടറി റോബോട്ട് ഓട്ടോമേഷനാണ്. അത് ചിന്തിക്കുന്നില്ല. സന്ദർഭത്തിനനുസരിച്ച് മാറുന്നില്ല. ആ നിയമം എപ്പോഴാണ് ബാധകമല്ലാത്തതെന്ന് തീരുമാനിക്കുന്നില്ല.
 
-Autonomous Enterprise-ல் A I situations-ஐப் பற்றி reason செய்கிறது, context-க்கு adapt செய்கிறது, governance boundaries-ലേക്ക്ள் decisions make செய்கிறது, மற்றும் context accumulate ചെയ്യാൻும் போது தன் திறனை compound செய்கிறது.
+എന്നാൽ ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസ് സാഹചര്യങ്ങളെക്കുറിച്ച് ചിന്തിക്കുകയും, സന്ദർഭത്തിനനുസരിച്ച് സ്വയം പൊരുത്തപ്പെടുകയും, ഗവേണൻസ് അതിരുകൾക്കുള്ളിൽ തീരുമാനങ്ങളെടുക്കുകയും, പ്രവർത്തിക്കുന്നതിനനുസരിച്ച് സ്വന്തം ശേഷി വർദ്ധിപ്പിക്കുകയും ചെയ്യുന്നു.
 
-Difference: automation same decision faster make செய்கிறது. A I governance right decision make செய்கிறது — context-ல், accountability உடன், oversight-க்கு உட்பட்டு.
+വ്യത്യാസം ഇതാണ്: ഓട്ടോമേഷൻ ഒരേ തീരുമാനങ്ങൾ കൂടുതൽ വേഗത്തിൽ എടുക്കുന്നു. A I ഗവേണൻസ് ശരിയായ തീരുമാനം — കൃത്യമായ സന്ദർഭത്തിൽ, ഉത്തരവാദിത്തത്തോടെ, മേൽനോട്ടത്തിൽ എടുക്കുന്നു.
 
-### Intelligence Scaling Mechanism
+### ഇൻ്റലിജൻസ് സ്കെയിലിംഗ് മെക്കാനിസം
 
-Traditional enterprise-ல்:
-> *(ഓഡിയോ വിവരണം)*: പരമ്പരാഗത എന്റർപ്രൈസിൽ: കൂടുതൽ ജോലി എന്നാൽ കൂടുതൽ ആളുകൾ, കൂടുതൽ മാനേജ്‌മെന്റ്, ഉയർന്ന ചെലവ്. അറിവ് വ്യക്തികളിൽ ഒതുങ്ങുന്നു. എന്നാൽ ഓട്ടോണമസ് എന്റർപ്രൈസിൽ: കൂടുതൽ ജോലി ആഴത്തിലുള്ള സന്ദർഭമുണ്ടാക്കുന്നു, മികച്ച A I തീരുമാനങ്ങൾ സാധ്യമാക്കുന്നു, അറിവ് സിസ്റ്റത്തോടൊപ്പം വികസിക്കുന്നു.
+ഒരു പരമ്പരാഗത സ്ഥാപനത്തിൽ:
+> *(ഓഡിയോ വിവരണം)*: ഒരു പരമ്പരാഗത സ്ഥാപനത്തിൽ: കൂടുതൽ ജോലി വരുമ്പോൾ കൂടുതൽ ആളുകളും, കൂടുതൽ മാനേജ്‌മെന്റും, കൂടുതൽ ചിലവും ആവശ്യമായി വരുന്നു. അറിവ് വ്യക്തികളിൽ മാത്രമായി പരിമിതപ്പെടുന്നു, ആളുകൾ ജോലി വിട്ടുപോകുമ്പോൾ ആ അറിവും അവരോടൊപ്പം നഷ്ടപ്പെടുന്നു.
 
+ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസിൽ:
+> *(ഓഡിയോ വിവരണം)*: ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസിൽ: കൂടുതൽ ജോലി വരുമ്പോൾ സിസ്റ്റം കൂടുതൽ പ്രവർത്തന സന്ദർഭങ്ങൾ പഠിക്കുന്നു, A I തീരുമാനങ്ങൾ കൂടുതൽ മികച്ചതാകുന്നു, കൂടാതെ സ്ഥാപനത്തിൻ്റെ ശേഷി കാലക്രമേണ പലമടങ്ങായി വർദ്ധിക്കുന്നു.
 
-Autonomous Enterprise-ல்:
-> *(ഓഡിയോ വിവരണം)*: ഈ പ്രോഗ്രാമിംഗ് കരാറിൽ: ഇൻപുട്ട് പാരാമീറ്ററുകൾ കർശനമായി പരിശോധിക്കുകയും വ്യവസ്ഥകൾ ലംഘിക്കപ്പെടുമ്പോൾ കൃത്യമായ എക്സെപ്ഷൻ റൈസ് ചെയ്യുകയും ചെയ്യുന്നു.
+ഒരു പരമ്പരാഗത കമ്പനിയിൽ, അതിൻ്റെ വൈജ്ഞാനിക ശേഷി എന്നത് അവിടെ ജോലി ചെയ്യുന്ന ബുദ്ധിമാന്മാരായ ആളുകളുടെ എണ്ണത്തെ ആശ്രയിച്ചിരിക്കുന്നു. പുതിയ ആളുകളെ നിയമിക്കാൻ മാസങ്ങളെടുക്കും. പരിശീലിപ്പിക്കാൻ വർഷങ്ങളെടുക്കും. ആരെങ്കിലും പോയാൽ അവരുടെ അറിവ് നഷ്ടപ്പെടും.
 
+എന്നാൽ ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസിൽ, കാലക്രമേണ സിസ്റ്റത്തിൻ്റെ സന്ദർഭബോധം (context) അടിഞ്ഞുകൂടുന്നു — അത് എടുക്കുന്ന ഓരോ തീരുമാനവും, നേരിടുന്ന ഓരോ വെല്ലുവിളിയും, അതിന് വിധേയമാകുന്ന ഓരോ ഗവേണൻസ് അവലോകനവും അതിനെ കൂടുതൽ പ്രാപ്തമാക്കുന്നു. മോഡൽ വലുതാകുന്നതുകൊണ്ടല്ല ഇത് സംഭവിക്കുന്നത്, മറിച്ച് അത് പ്രവർത്തിക്കുന്ന സന്ദർഭം കൂടുതൽ സമ്പന്നമാകുന്നതുകൊണ്ടാണ്. ഇതാണ് I = MC² എന്നതിൻ്റെ അർത്ഥം: Intelligence equals Models times Context squared. മോഡൽ പഴയതുപോലെ തുടരാം. എന്നാൽ സന്ദർഭം വളരുമ്പോൾ തീരുമാനങ്ങളുടെ ഗുണനിലവാരം പലമടങ്ങായി ഉയരുന്നു.
 
-Traditional enterprise-ல், organisation-ன் cognitive capacity bounded ஆகும் intelligent people-ன் எண்ணிக்கையால். Hiring months-നെ takes. Training years-നെ takes. ஒருவர் leave ചെയ്യാൻும் போது, அவரது institutional knowledge அவருடன் leave செய்கிறது.
-
-Autonomous Enterprise-ல், A I system-ன் context time-നെ accumulate செய்கிறது — அது make ചെയ്യാൻும் ஒவ்வொரு decision, அது encounter ചെയ്യാൻும் ஒவ்வொரு exception, அது undergo ചെയ്യാൻும் ஒவ்வொரு governance review அதை அதிக capable ஆக்குகிறது. Model bigger ஆகுவதால் இல்லை, context operate ചെയ്യാൻும் அது richer ஆகுவதால். இது I = MC² എൻ്റെபதன் பொருள்: Intelligence equals Models times Context squared. Model same ஆக இருக்கலாம். Context compounds — decisions-ன் quality non-linearly improve ஆகிறது.
-
-[BRANCH: "I = MC² உண்மையில் எப்படி வேலை செய்கிறது? math ஐ explain ചെയ്യാൻ முடியுமா?"]
+[BRANCH: "I = MC² യഥാർത്ഥത്തിൽ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്? ആ കണക്ക് വിശദീകരിക്കാമോ?"]
 → Alternative 2: ELI5
 
-### Why Governance-First Is the Autonomous Enterprise Prerequisite
+### എന്തുകൊണ്ട് Governance-First എന്നത് ഒരു മുൻവ്യവസ്ഥയാകുന്നു?
 
-Autonomous Enterprise banne wale har organisation-க்கு ek governance question answer zaroori hai: *"How do we A I system ko cognitive authority delegate செய்வது accountability lose ചെയ്യാൻாமல்?"*
+ഓട്ടോണമസ് എൻ്റർപ്രൈസായി മാറുന്ന ഓരോ സ്ഥാപനവും ഉത്തരം നൽകേണ്ട ഒരു ചോദ്യമുണ്ട്: *"ഉത്തരവാദിത്തം നഷ്ടപ്പെടാതെ ഒരു A I സിസ്റ്റത്തിന് എങ്ങനെ അധികാരം വിട്ടുകൊടുക്കാൻ കഴിയും?"*
 
-Accountability இல்லாமல் delegation എൻ്റെபது Autonomous Enterprise இல்லை — uncontrolled system. Governance architecture delegation-നെ safe ஆக்குகிறது: A I defined boundaries-ലേക്ക്ள் operate செய்கிறது, அதன் decisions logged ஆகின்றன, human oversight genuine ஆக உள்ளது, மற்றும் Review cycle-ஆல் catch செய்யப்படுகிறது boundaries update தேவைப்படும் போது.
+ഉത്തരവാദിത്തമില്ലാതെ അധികാരം കൈമാറുന്നത് ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസ് അല്ല — അതൊരു അനിയന്ത്രിതമായ സിസ്റ്റമാണ്. ഗവേണൻസ് ആർക്കിടെക്ചറാണ് ആ അധികാര കൈമാറ്റത്തെ സുരക്ഷിതമാക്കുന്നത്: നിർദ്ദിഷ്ട അതിരുകൾക്കുള്ളിൽ A I പ്രവർത്തിക്കുന്നു, തീരുമാനങ്ങൾ ലോഗ് ചെയ്യപ്പെടുന്നു, യഥാർത്ഥ മനുഷ്യ മേൽനോട്ടം ഉറപ്പാക്കുന്നു.
 
-Governance-first design இல்லாமல், Autonomous Enterprise liability machine ஆகிறது: decisions scale-அளவில் make செய்கிறது, accountability இல்லாமல், human correction தாமதமாகிறது എൻ്റെறால் அதன் பிறகு impossible ஆகிறது.
+ഗവേണൻസ് ഇല്ലാതെ ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസ് നിർമ്മിച്ചാൽ അതൊരു ബാധ്യതയായി മാറും: വലിയ തോതിൽ തെറ്റായ തീരുമാനങ്ങളെടുക്കുകയും പിന്നീട് തിരുത്താൻ കഴിയാതെ വരികയും ചെയ്യും. അതുകൊണ്ട് ഈ മാറ്റത്തിലെ ഏറ്റവും പ്രധാനപ്പെട്ട ആളുകൾ A I ഗവേണൻസ് പ്രാക്ടീഷണർമാരാണ്.
 
-இதனால் A I governance practitioners Autonomous Enterprise transition-ல் sabse zaroori professionals ஆகிறார்கள். அவர்கள் delegation safe ஆக்கும் people.
+### എവിടെയാണ് കരിയർ അവസരങ്ങൾ വളരുന്നത്?
 
-### Where A I Governance Careers Are Growing
+ഇന്ത്യയിൽ പ്രതിവർഷം ഏകദേശം 15 ലക്ഷം എഞ്ചിനീയറിംഗ് ബിരുദധാരികൾ ഉണ്ടാകുന്നു. 2027-ഓടെ ഇന്ത്യയിലെ A I മേഖലയ്ക്ക് ഏകദേശം 20 ലക്ഷം വൈദഗ്ധ്യമുള്ള പ്രൊഫഷണലുകളെ ആവശ്യമായി വരും. ഇവിടെ വലിയൊരു സപ്ലൈ വിടവുണ്ട്.
 
-India approximately 15 ലക്ഷം engineering graduates per year produce செய்கிறது. India-வின் A I sector approximately 2 million A I-skilled professionals by 2027 require ചെയ്യാൻும். Supply gap approximately 500,000 to 800,000 professionals.
+എന്നാൽ ഏറ്റവും പ്രധാനപ്പെട്ട വിടവ് ഇതാണ്: ആവശ്യമായ പ്രൊഫഷണലുകളിൽ ഏകദേശം 15% മുതൽ 20% വരെ ആളുകൾക്ക് ഗവേണൻസ് സാക്ഷരത ആവശ്യമാണ് — എന്നാൽ നിലവിൽ പുറത്തിറങ്ങുന്ന ബിരുദധാരികളിൽ വെറും 1% മുതൽ 2% വരെ ആളുകൾക്ക് മാത്രമേ ഇതിൽ അറിവുള്ളൂ!
 
-ஆனால் ek aur important gap: A I professionals ko sector require ചെയ്യാൻும், governance-literate subset approximately 15–20% total demand ஆக estimate செய்யப்படுகிறது — ஆனால் வெறும் 1–2% current A I graduate output ஆக உள்ளது.
+A I ഗവേണൻസ് പ്രൊഫഷണലുകൾക്കുള്ള ഡിമാൻഡും ലഭ്യതയും തമ്മിൽ വലിയൊരു വിടവുണ്ട്. ഈ കോഴ്സ് വഴി നിങ്ങൾക്ക് ലഭിക്കുന്നത് ആ വലിയ കരിയർ അവസരമാണ്.
 
-A I governance professionals demand aur supply-க்கு இடையே massive, growing gap உள்ளது. இது ഈ programme-ல் உங்கள் education-നെ position செய்கிறது career opportunity.
-
-[BRANCH: "ഏത് career என் stream-க்கு fit ஆகும்? நான் Commerce படிக்கிறேன், CS ഇല്ലயே."]
+[BRANCH: "എൻ്റെ ബിരുദത്തിന് ഏത് കരിയറാണ് അനുയോജ്യം? ഞാൻ കമ്പ്യൂട്ടർ സയൻസ് അല്ല, കൊമേഴ്‌സാണ് പഠിക്കുന്നത്."]
 → Alternative 3: Examples
 
-Eight career roles A I governance literacy direct qualification differentiator ஆக ഉണ്ട്:
+A I ഗവേണൻസ് സാക്ഷരത നേരിട്ട് യോഗ്യതയാകുന്ന എട്ട് കരിയർ റോളുകൾ:
 
-**1. A I Risk Analyst** — A I deployments-നെ A I Risk Periodic Table-க்கு எதிராக assess செய்கிறது. Enterprise risk management functions-ல் வேலை செய்கிறது. Entry: B C A/B S c CS governance literacy உடன்.
+**1. A I Risk Analyst** — A I Risk Periodic Table ഉപയോഗിച്ച് വിന്യാസങ്ങൾ വിലയിരുത്തുന്നു. എൻ്റർപ്രൈസ് റിസ്ക് ടീമുകളിൽ പ്രവർത്തിക്കുന്നു. (B C A / B S c CS).
 
-**2. Data Governance Analyst** — Eight Pillars implement செய்து maintain செய்கிறது. Banks, insurance, healthcare-ல் அதிகம் required. Entry: data governance literacy உடன் any analytical stream.
+**2. Data Governance Analyst** — Eight Pillars നടപ്പിലാക്കുകയും പരിപാലിക്കുകയും ചെയ്യുന്നു. ബാങ്കുകളിലും ഹെൽത്ത് കെയറിലും ഉയർന്ന ഡിമാൻഡ്. (ഏത് അനലിറ്റിക്കൽ സ്ട്രീമിനും അനുയോജ്യം).
 
-**3. A I Compliance Officer** — A I deployments D P D P Act, R B I, I R D A I, S E B I, E U A I Act comply செய்கிறது എൻ്റെறு ensure செய்கிறது. BFSI-ல் high demand. Entry: Commerce/Law/B C A regulatory literacy உடன்.
+**3. A I Compliance Officer** — D P D P Act, R B I, E U A I Act എന്നിവ പാലിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കുന്നു. BFSI മേഖലയിൽ വലിയ സാധ്യത. (Commerce / Law / B C A).
 
-**4. A I Product Manager (Governance-Focused)** — A I systems own செய்து, built ஆகி governance requirements-உடன் operate செய்யப்படுகிறது എൻ്റെறு ensure செய்கிறது. Entry: BBA/B C A governance + product thinking உடன்.
+**4. A I Product Manager (Governance-Focused)** — ഗവേണൻസ് നിബന്ധനകൾക്കനുസൃതമായി A I ഉൽപ്പന്നങ്ങൾ നിർമ്മിക്കപ്പെടുന്നുവെന്ന് ഉറപ്പാക്കുന്നു. (BBA / B C A).
 
-**5. A I Governance Consultant** — external advisory, organisations-க்கு A I governance architectures design ചെയ്യാൻ உதவுகிறது. 3–5 years domain experience require செய்கிறது.
+**5. A I Governance Consultant** — സ്ഥാപനങ്ങൾക്ക് ഗവേണൻസ് ആർക്കിടെക്ചറുകൾ രൂപകൽപ്പന ചെയ്തു നൽകുന്ന ബാഹ്യ കൺസൾട്ടന്റ്.
 
-**6. Digital Policy Analyst** — government agencies, think tanks, policy organisations-ல் A I regulation development-ஐப் பற்றி வேலை செய்கிறது. Entry: BA Economics/Political Science/Law A I governance awareness உடன்.
+**6. Digital Policy Analyst** — സർക്കാർ ഏജൻസികളിലും തിങ്ക് ടാങ്കുകളിലും നയ രൂപീകരണത്തിൽ പ്രവർത്തിക്കുന്നു. (Economics / Political Science / Law).
 
-**7. A I Auditor** — A I systems governance frameworks மற்றும் regulatory requirements-க்கு எதிராக audit செய்கிறது. Audit firms-ல் emerging specialisation. Entry: B.Com/CA A I governance literacy உடன்.
+**7. A I Auditor** — ഗവേണൻസ് ചട്ടക്കൂടുകൾക്കനുസൃതമായി A I സിസ്റ്റങ്ങൾ ഓഡിറ്റ് ചെയ്യുന്നു. പ്രമുഖ ഓഡിറ്റ് സ്ഥാപനങ്ങളിൽ വലിയ അവസരം. (B.Com / CA).
 
-**8. A I Ethics Researcher / Responsible A I Specialist** — fairness, bias, explainability, societal impact-നെ focus செய்கிறது. Entry: social sciences, philosophy, computer science governance மற்றும் ethics orientation உடன்.
+**8. A I Ethics Researcher / Responsible A I Specialist** — നിഷ്പക്ഷത, സുതാര്യത, സാമൂഹിക പ്രത്യാഘാതങ്ങൾ എന്നിവയിൽ ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നു.
 
-### Your Stream-to-Role Guide
+### നിങ്ങളുടെ സ്ട്രീമും കരിയർ ഗൈഡും
 
 - **B C A / B S c CS / B S c IT** → A I Risk Analyst, Data Governance Analyst, A I Product Manager
 - **B.Com / BBA / MBA** → A I Compliance Officer, A I Auditor, A I Product Manager
 - **BA / Humanities / Social Sciences** → Digital Policy Analyst, A I Ethics Researcher, A I Compliance Officer
 - **B S c Sciences** → Data Governance Analyst, A I Risk Analyst, A I Governance Consultant
 
-ഈ roles-ல் ഏത്வும் A I build ചെയ്യാൻ require செய்வதில்லை. A I govern ചെയ്യാൻ require ചെയ്യുന്നു.
+ഈ റോളുകളിലൊന്നും നിങ്ങളോട് കോഡിംഗ് ആവശ്യപ്പെടുന്നില്ല. നിങ്ങളോട് ആവശ്യപ്പെടുന്നത് ഗവേണൻസ് സാക്ഷരതയാണ്.
 
-### ഉപസംഹാരം — Session 10-க்கு முன் சிந்திக்க
+### ഉപസംഹാരം — സെഷൻ 10-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-Session 10 last session. இது synthesis மற்றும் assessment. நீங்கள் Session 1-ல் இருந்த gap exercise revisit செய்வீர்கள் — start-ல் நீங்கள் assess செய்த ten A I governance capabilities பட்டியல். மீண்டும் அதை fill செய்வீர்கள். Session 1 assessment aur Session 10 assessment-க்கு இடையேயான delta உங்கள் learning evidence.
+സെഷൻ 10 അവസാനത്തെ സെഷനാണ്. അതൊരു സമഗ്ര അവലോകനവും അസസ്‌മെന്റുമാണ്. സെഷൻ 1-ൽ നിങ്ങൾ പൂരിപ്പിച്ച പത്ത് കഴിവുകളുടെ ലിസ്റ്റ് നാം വീണ്ടും പരിശോധിക്കും. സെഷൻ 1-ൽ നിന്ന് സെഷൻ 10-ലേക്ക് നിങ്ങൾ കൈവരിച്ച മാറ്റമാണ് നിങ്ങളുടെ പഠന തെളിവ്.
 
-மூன்று questions புரிதலுக்காக:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. Autonomous Enterprise-ன் one-sentence definition എന്ത്? வெறும் A I tools use ചെയ്യാൻும் company-லிருந்து இது எப்படி வித்தியாசமானது?
-2. Bank-ல் data governance analyst role-க்கு "A I governance literacy" require செய்கிறது. ഈ programme-லிருந்து ഏത് specific capabilities graduate-നെ ഈ role-க்கு qualify ചെയ്യുന്നു?
-3. Quintuple ஏன் A I applications company അല്ല, A I infrastructure company എൻ്റെறு call செய்கிறது?
+1. ഓട്ടോണമസ് എൻ്റർപ്രൈസിൻ്റെ ഒറ്റവരി നിർവ്വചനം എന്താണ്? വെറുതെ A I ഉപയോഗിക്കുന്ന ഒരു കമ്പനിയിൽ നിന്ന് അതിനെ വ്യത്യസ്തമാക്കുന്നത് എന്താണ്?
+2. ഒരു ബാങ്കിലെ ഡാറ്റാ ഗവേണൻസ് അനലിസ്റ്റ് റോളിന് ഈ പ്രോഗ്രാമിലെ ഏതൊക്കെ കഴിവുകളാണ് നിങ്ങളെ യോഗ്യരാക്കുന്നത്?
+3. എന്തുകൊണ്ടാണ് Quintuple തങ്ങളെ ഒരു A I ആപ്ലിക്കേഷൻസ് കമ്പനി എന്നതിന് പകരം A I ഇൻഫ്രാസ്ട്രക്ചർ കമ്പനി എന്ന് വിളിക്കുന്നത്?
 
-Session 10-க்கு முன்: Sessions 2, 4, 6, மற்றும் 7-லிருந்து notes-നെ review ചെയ്യാൻுங்கள் — இவை most heavily tested areas. வர தயாராக வாருங்கள். இது certification gate.
+സെഷൻ 10-ന് മുൻപ്: സെഷൻ 2, 4, 6, 7 എന്നിവയിലെ നോട്ടുകൾ നന്നായി വായിക്കുക — പരീക്ഷയിൽ ഏറ്റവും കൂടുതൽ ചോദ്യങ്ങൾ വരുന്നത് ഈ ഭാഗങ്ങളിൽ നിന്നാണ്. തയ്യാറായി വരിക.
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "இது ஏன் 'Autonomous'? எப்படி இருந்தால் A I வெறும் use செய்வது போல் இருக்காது?"
-> **Purpose:** restaurant analogy use செய்து Autonomous Enterprise A I-tool-use-லிருந்து distinguish செய்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു സ്ഥാപനത്തെ 'ഓട്ടോണമസ്' ആക്കുന്നത് എന്താണ്? വെറുതെ A I ഉപയോഗിക്കുന്നതും ഇതും തമ്മിലുള്ള യഥാർത്ഥ വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു റെസ്റ്റോറന്റ് കിച്ചൺ സാദൃശ്യത്തിലൂടെ വ്യത്യാസം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Restaurant kitchen போல நினைத்துப் பாருங்கள்.
+ഒരു റെസ്റ്റോറന്റ് അടുക്കള പോലെ ഇതിനെ ചിന്തിക്കുക.
 
-**A I-tool-user:** High-tech food processor buy செய்கிறீர்கள். Human-നെ விட வேகமாக vegetables chop செய்கிறது. ஆனால் human still decide செய்கிறது എന്ത് cook ചെയ്യാൻ வேண்டும், எப்போது cook ചെയ്യാൻ வேண்டும், எவ்வளவு make ചെയ്യാൻ வேண்டும், dish good ஆக உள்ளதா എൻ്റെபதை. Machine help செய்கிறது, ஆனால் intelligence — decision-making — human ஆகவே உள்ளது.
+**A I ടൂൾ ഉപയോഗിക്കുന്ന ഒരാൾ:** നിങ്ങൾ ഒരു ആധുനിക ഫുഡ് പ്രൊസസ്സർ വാങ്ങുന്നു. അത് പച്ചക്കറികൾ വേഗത്തിൽ അരിയുന്നു. എന്നാൽ എന്ത് പാചകം ചെയ്യണം, എപ്പോൾ ചെയ്യണം, എത്ര അളവിൽ ഉണ്ടാക്കണം, രുചി ശരിയാണോ എന്ന് തീരുമാനിക്കുന്നത് മനുഷ്യനാണ്. മെഷീൻ സഹായിക്കുന്നു, എന്നാൽ തീരുമാനമെടുക്കുന്നത് ഇപ്പോഴും മനുഷ്യനാണ്.
 
-**Autonomous Enterprise:** ஒரு kitchen, அங்கு system itself decide செய்கிறது എന്ത് cook ചെയ്യാൻ வேண்டும், available ingredients, historically customers-ன் orders, season, food safety rules ஆகியவற்றைப் பொறுத்து. System real-time adjust செய்கிறது recipes supplier stock இல்லாத போது. Dish incorrectly prepare செய்யப்படும் போது flag செய்து process stop செய்கிறது. Humans restaurant own செய்கின்றனர் — review செய்கின்றனர், boundaries set செய்கின்றனர், exceptions handle செய்கின்றனர் — ஆனால் kitchen run ചെയ്യാൻும் day-to-day cognitive work system-ஆல் done.
+**ഓട്ടോണമസ് എൻ്റർപ്രൈസ്:** അടുക്കളയിൽ എന്തൊക്കെ ചേരുവകൾ ബാക്കിയുണ്ട്, ഉപഭോക്താക്കൾ മുൻപ് എന്താണ് ഓർഡർ ചെയ്തത്, ഏത് കാലാവസ്ഥയാണ്, ഭക്ഷണ സുരക്ഷാ നിയമങ്ങൾ എന്തൊക്കെയാണ് എന്ന് നോക്കി സിസ്റ്റം തന്നെ എന്ത് പാചകം ചെയ്യണമെന്ന് തീരുമാനിക്കുന്നു. ഒരു ചേരുവ തീർന്നുപോയാൽ പാചകക്കുറിപ്പിൽ മാറ്റം വരുത്താൻ സിസ്റ്റത്തിന് അറിയാം. ഒരു വിഭവം തെറ്റായി തയ്യാറാക്കിയാൽ സിസ്റ്റം അത് തടയുന്നു. മനുഷ്യർ ഇപ്പോഴും റെസ്റ്റോറന്റ് ഉടമകളാണ് — അവർ മേൽനോട്ടം വഹിക്കുന്നു, അതിരുകൾ നിശ്ചയിക്കുന്നു — എന്നാൽ ദൈനംദിന തീരുമാനങ്ങൾ എടുക്കുന്നത് സിസ്റ്റമാണ്.
 
-Difference tools பற்றி இல்லை. **decisions kaun make செய்கிறார்** എന്നതിനെப் பற்றியது. A I-tool-user-ல், humans decide செய்கின்றனர் A I help execute செய்கிறது. Autonomous Enterprise-ல், A I decide செய்கிறது (governance boundaries-ലേക്ക്ள்) humans oversee செய்கின்றனர்.
+വ്യത്യാസം ഉപകരണങ്ങളിലല്ല. **ആരാണ് തീരുമാനങ്ങൾ എടുക്കുന്നത്** എന്നതിലാണ്. ആദ്യത്തേതിൽ മനുഷ്യർ തീരുമാനിക്കുന്നു, A I സഹായിക്കുന്നു. ഓട്ടോണമസ് എൻ്റർപ്രൈസിൽ, ഗവേണൻസ് അതിരുകൾക്കുള്ളിൽ A I തീരുമാനമെടുക്കുന്നു, മനുഷ്യർ മേൽനോട്ടം വഹിക്കുന്നു.
 
-ChatGPT பயன்படுத்தி marketing copy draft ചെയ്യാൻும் company A I-tool-user. A I persona dispatch, inventory, supplier orders manage ചെയ്യാൻும் company — ஒவ்வொரு decision logged, auditable, escalated human-க்கு authority bounds வெளியே — Autonomous Enterprise-നെ நோக்கி transition செய்கிறது.
-
-Key test: **last quarter governance-க்கு உட்பட்டு A I-ஆல் make செய்யப்பட்ட operational decisions എന്ത് percentage?** 5% க்கும் குறைவாக இருந்தால், நீங்கள் A I-tool-user. 50% க்கும் அதிகமாக இருந்தால், transition செய்கிறீர்கள். இது structural difference.
+മാർക്കറ്റിംഗ് കോപ്പി എഴുതാൻ ChatGPT ഉപയോഗിക്കുന്ന ഒരു കമ്പനി വെറുമൊരു ടൂൾ ഉപയോക്താവാണ്. എന്നാൽ ഡിസ്പാച്ചും, ഇൻവെന്ററിയും, ഓർഡറുകളും സ്വയമേവ ഒരു A I കൈകാര്യം ചെയ്യുകയും, ഓരോ തീരുമാനവും ലോഗ് ചെയ്യപ്പെടുകയും, പരിധിക്കപ്പുറമുള്ളവ മനുഷ്യ പരിശോധനയ്ക്ക് വിടുകയും ചെയ്യുന്ന കമ്പനിയാണ് ഓട്ടോണമസ് എൻ്റർപ്രൈസിലേക്ക് മാറുന്നത്.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "I = MC² உண்மையில் எப்படி வேலை செய்கிறது? math ஐ explain ചെയ്യാൻ முடியுமா?"
-> **Purpose:** Intelligence = Models × Context² formula simplest terms-ல் விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "I = MC² യഥാർത്ഥത്തിൽ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്? ആ കണക്ക് വിശദീകരിക്കാമോ?"  
+> **ലക്ഷ്യം:** Intelligence = Models × Context² ഫോർമുല ലളിതമായി വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Okay, formula: **I = M × C²** — Intelligence equals Models times Context squared.
+ഫോർമുല ഇതാണ്: **I = M × C²** — ഇൻ്റലിജൻസ് സമം മോഡൽ ഗുണം കോൺടെക്സ്റ്റ് സ്ക്വയർ.
 
-இதில் ஒவ்வொரு part-ஐயும் plain language-ல்:
+ലളിതമായ ഭാഷയിൽ ഓരോന്നിൻ്റെയും അർത്ഥം ഇതാ:
 
-**M (Models)** — A I model itself. அதன் raw intelligence. Reason ചെയ്യാൻும் திறன், connections make ചെയ്യാൻும் திறன், information process ചെയ്യാൻும் திறன். Ise car engine போல நினைத்துப் பாருங்கள். Bigger engine அதிக potential power கொண்டது.
+**M (Models):** A I മോഡൽ സ്വയം. അതിൻ്റെ സ്വാഭാവിക ബുദ്ധിശക്തി, പ്രോസസ്സിംഗ് ശേഷി. ഒരു കാറിൻ്റെ എൻജിൻ പോലെ ഇതിനെ കാണുക.
 
-**C (Context)** — A I-க்கு அது operate ചെയ്യാൻும் specific situation-ஐப் பற்றி தெரிந்த எல்லாம். General knowledge மட்டும் இல்லை, business-ன் accumulated history: past-ல் എന്ത് worked ஆனது, എന്ത് failed ஆனது, customers expect செய்வது എന്ത്, supply chain behave செய்வது எப்படி, exceptions எப்படி இருக்கும். Ise driver follow ചെയ്യാൻும் road map போல நினைத்துப் பாருங்கள்.
+**C (Context):** ആ സിസ്റ്റം പ്രവർത്തിക്കുന്ന നിർദ്ദിഷ്ട സാഹചര്യത്തെക്കുറിച്ച് അതിന് അറിയാവുന്ന വിവരങ്ങൾ. വെറുമൊരു പൊതുവിജ്ഞാനമല്ല, ആ ബിസിനസ്സിൻ്റെ ചരിത്രം: മുൻപ് എന്താണ് വിജയിച്ചത്, എന്താണ് പരാജയപ്പെട്ടത്, ഉപഭോക്താക്കൾ എന്താണ് പ്രതീക്ഷിക്കുന്നത്, അസാധാരണ സാഹചര്യങ്ങൾ എങ്ങനെയിരിക്കും എന്നിവ. ഡ്രൈവർ നോക്കുന്ന റോഡ് മാപ്പ് പോലെയാണിത്.
 
-**Squared part (C²)** — yehi key insight. Context linearly add செய்வதில்லை. Compound செய்கிறது. Context-ல் ஒவ்வொரு new piece existing context ஐ அதிக valuable ஆக்குகிறது. Snowball rolling downhill போல — ஒவ்வொரு layer next layer ஐ bigger faster ஆக்குகிறது.
+**സ്ക്വയർ ചെയ്ത ഭാഗം (C²):** ഇതാണ് പ്രധാന കാതൽ. സന്ദർഭം വെറുതെ കൂട്ടിച്ചേർക്കപ്പെടുകയല്ല ചെയ്യുന്നത്. അത് പലമടങ്ങായി വർദ്ധിക്കുന്നു (compounds). മലമുകളിൽ നിന്ന് ഉരുണ്ടുവരുന്ന ഒരു മഞ്ഞുപന്ത് പോലെ — ഓരോ തിരിവിലും അത് വലുതായിക്കൊണ്ടേയിരിക്കുന്നു.
 
-Concrete example: dairy distribution company-ல் deployed A I model:
+ഉദാഹരണത്തിന്, ഒരു പാൽ വിതരണ കമ്പനിയിലെ A I മോഡൽ:
+- **വർഷം 1:** മോഡലിന് റൂട്ടുകളും വിതരണക്കാരെയും കുറിച്ചുള്ള അടിസ്ഥാന വിവരങ്ങൾ അറിയാം. C ചെറുതാണ്.
+- **വർഷം 2:** ഒന്നാം വർഷത്തിലെ ഓരോ തീരുമാനത്തിൽ നിന്നും അത് പഠിച്ചു — ഏത് സീസണിൽ ഏത് റൂട്ടാണ് നല്ലത്, ആരെയാണ് വിശ്വസിക്കാൻ കഴിയുക. C വളർന്നു. തീരുമാനങ്ങൾ മെച്ചപ്പെട്ടു.
+- **വർഷം 3:** മോഡൽ അത്ഭുതകരമായി വളർന്നു — പ്രശ്നങ്ങൾ വരുന്നതിന് മുൻപ് തന്നെ പ്രവചിക്കാൻ അതിന് കഴിയുന്നു. C² ഇപ്പോൾ വളരെ വലുതാണ്. മോഡൽ (M) പഴയതുതന്നെയാണെങ്കിലും തീരുമാനങ്ങളുടെ ഗുണനിലവാരം നൂറുമടങ്ങ് മെച്ചപ്പെട്ടു.
 
-- **Year 1:** Model routes, suppliers, basic rules-നെ know செய்கிறது. Decent decisions make செய்கிறது. C small.
-- **Year 2:** Model Year 1-ல் make செய்த ஒவ்வொரு decision-லிருந்து learn செய்கிறது — which routes work ஆகின்றன which seasons-ல், which suppliers reliable ஆகின்றன, exceptions எப்படி இருக்கும். C grow ஆனது. Decisions better.
-- **Year 3:** Model compound ஆனது — problems happen ஆகும் முன் predict செய்கிறது, Year 1-ல் invisible ஆன patterns-க்கு optimise செய்கிறது, Year 1-ல் human intervention require ஆன exceptions handle செய்கிறது. C² ab zyada bada hai. Decisions dramatically better — model (M) change ஆகாமலேயே.
-
-Model smarter ஆகவில்லை. அது operate ചെയ്യാൻும் context richer ஆனது. Yehi compounding. இதனால் Autonomous Enterprise time-നെ உடன் அதிக சிரமமாக competition ஆகிறது — competitor 12 months-ல் three years accumulated context replicate ചെയ്യാൻ முடியாது, எவ்வளவு money spend செய்தாலும்.
+മോഡൽ കൂടുതൽ മിടുക്കനായതല്ല, മറിച്ച് അതിൻ്റെ സന്ദർഭബോധം സമ്പന്നമായി. ഇതുകൊണ്ടാണ് ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസുമായി മത്സരിക്കാൻ എതിരാളികൾക്ക് സാധിക്കാതെ വരുന്നത് — എത്ര പണം മുടക്കിയാലും മൂന്ന് വർഷത്തെ ഈ അനുഭവം പെട്ടെന്ന് പകർത്തിയെടുക്കാൻ അവർക്ക് കഴിയില്ല.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "ഏത് career என் stream-க்கு fit ஆகும்? நான் Commerce படிக்கிறேன், CS ഇല്ലயே."
-> **Purpose:** alag alag streams-க்கு career pathways worked examples.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എൻ്റെ ബിരുദത്തിന് ഏത് കരിയറാണ് അനുയോജ്യം? ഞാൻ കമ്പ്യൂട്ടർ സയൻസ് അല്ല, കൊമേഴ്‌സാണ് പഠിക്കുന്നത്."  
+> **ലക്ഷ്യം:** വ്യത്യസ്ത സ്ട്രീമുകൾക്ക് അനുയോജ്യമായ കരിയർ പാതകളുടെ ഉദാഹരണങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இதோ teeno concrete examples different streams A I governance careers-க்கு எப்படி connect ஆகின்றன:
+വ്യത്യസ്ത സ്ട്രീമുകൾ A I ഗവേണൻസിലേക്ക് എങ്ങനെ ബന്ധപ്പെടുന്നു എന്നതിന് മൂന്ന് ഉദാഹരണങ്ങൾ ഇതാ:
 
-**Commerce / B.Com — Bank-ல் A I Compliance Officer.**
-நீங்கள் Commerce படிக்கிறீர்கள். Financial regulations, accounting principles, corporate governance புரிந்துகொண்டீர்கள். நீங்கள் abhi D P D P Act obligations, R B I A I governance requirements, A I governance lifecycle கற்றுக்கொண்டீர்கள். A I credit scoring systems deploy ചെയ്യാൻும் bank-க்கு kaun rule follow ചെയ്യാൻ வேண்டும் എൻ്റെபதை ensure ചെയ്യാൻும் koi chahiye — R B I ka Master Direction IT Governance, D P D P Act ke under processing records maintain செய்து, regulatory audits respond செய்து. Yeh tumhara role hai. Code ചെയ്യാൻ தேவை இல்லை. A I kya kar raha hai, kaunse regulations apply ஆகின்றன, compliance demonstrate செய்வது எப்படி എൻ്റെறு தெரிந்துகொள்வதே தேவை. Entry-level salary range: ₹6–10 lakhs per annum.
+**കൊമേഴ്‌സ് / B.Com — ബാങ്കിലെ A I കംപ്ലയൻസ് ഓഫീസർ:**  
+നിങ്ങൾ കൊമേഴ്‌സ് പഠിക്കുന്നു. സാമ്പത്തിക ചട്ടങ്ങളും, അക്കൗണ്ടിംഗും, കോർപ്പറേറ്റ് ഗവേണൻസും നിങ്ങൾക്ക് അറിയാം. ഒപ്പം D P D P Act ബാധ്യതകളും R B I ഗവേണൻസ് നിയമങ്ങളും നിങ്ങൾ പഠിച്ചു. ഒരു ബാങ്ക് ക്രെഡിറ്റ് സ്കോറിംഗ് A I വിന്യസിക്കുമ്പോൾ, അത് R B I മാനദണ്ഡങ്ങൾ പാലിക്കുന്നുണ്ടെന്നും ഓഡിറ്റ് രേഖകൾ സൂക്ഷിക്കുന്നുണ്ടെന്നും ഉറപ്പാക്കാൻ ഒരാളെ വേണം. അതാണ് നിങ്ങളുടെ റോൾ. നിങ്ങൾക്ക് കോഡിംഗ് അറിയേണ്ടതില്ല. A I എന്താണ് ചെയ്യുന്നതെന്നും ഏത് നിയമമാണ് ബാധകമാകുന്നതെന്നും അറിഞ്ഞാൽ മതി. പ്രാരംഭ ശമ്പള പരിധി: പ്രതിവർഷം ₹6 മുതൽ ₹10 ലക്ഷം വരെ.
 
-**BA / Humanities — Think tank-ல் Digital Policy Analyst.**
-Political Science அல்லது Economics படிக்கிறீர்கள். Policy frameworks, regulatory analysis, technology-ன் social implications புரிந்துகொண்டீர்கள். India-வின் A I regulatory landscape, E U A I Act-ன் risk classification approach, NITI Aayog-ன் Responsible A I principles கற்றுக்கொண்டீர்கள். Government agency ya think tank A I regulation-ஐப் பற்றி kaam ചെയ്യാൻ kaun analyse ചെയ്യാൻும် koi chahiye — regulatory approaches, frameworks countries முழுவதும் compare செய்து, policy design advise செய்து. Yeh tumhara role hai. A I build ചെയ്യാൻ தேவை இல்லை. A I governance frameworks design எப்படி ஆகின்றன, jurisdictions across differ எப்படி ஆகின்றன, effective aur practical policy craft எப்படி എൻ്റെறு தெரிந்துகொள்வதே தேவை.
+**ബി എ / ഹ്യുമാനിറ്റീസ് — തിങ്ക് ടാങ്കിലെ ഡിജിറ്റൽ പോളിസി അനലിസ്റ്റ്:**  
+നിങ്ങൾ പൊളിറ്റിക്കൽ സയൻസോ ഇക്കണോമിക്സോ പഠിക്കുന്നു. നയ രൂപീകരണവും സാമൂഹിക പ്രത്യാഘാതങ്ങളും നിങ്ങൾക്ക് മനസ്സിലാകും. ഇന്ത്യയുടെയും യൂറോപ്യൻ യൂണിയന്റെയും റഗുലേറ്ററി ചട്ടക്കൂടുകൾ നിങ്ങൾ പഠിച്ചു. സർക്കാർ ഏജൻസികൾക്കോ പോളിസി സ്ഥാപനങ്ങൾക്കോ വേണ്ടി നിയമങ്ങൾ വിശകലനം ചെയ്യാനും നയ രൂപീകരണത്തിൽ സഹായിക്കാനും ഒരാളെ ആവശ്യമുണ്ട്. അതാണ് നിങ്ങളുടെ റോൾ.
 
-**B C A / B S c CS — Fintech company-ல் A I Risk Analyst.**
-Computer Applications படிக்கிறீர்கள். Programming, data structures, system architecture புரிந்துகொண்டீர்கள். A I Risk Periodic Table, Eight Pillars of Data Governance, governance lifecycle கற்றுக்கொண்டீர்கள். A I fraud detection deploy ചെയ്യാൻும் fintech company-க்கு koi chahiye — A I system risk register-க்கு எதிராக assess செய்து, model drift monitor செய்து, data governance maturity evaluate செய்து, risk committee report ചെയ്യാൻும் koi chahiye. Yeh tumhara role hai. Model build ചെയ്യാൻ தேவை இல்லை — koi doosra credible hai. Govern செய்வதே தேவை: risks identify செய்து, model validate செய்து, data governance ensure செய்து, performance monitor செய்தல்.
+**B C A / B S c CS — ഫിൻടെക് കമ്പനിയിലെ A I റിസ്ക് അനലിസ്റ്റ്:**  
+നിങ്ങൾ കമ്പ്യൂട്ടർ ആപ്ലിക്കേഷൻസ് പഠിക്കുന്നു. പ്രോഗ്രാമിംഗും സിസ്റ്റം ആർക്കിടെക്ചറും അറിയാം. ഒപ്പം A I Risk Periodic Table-ഉം Eight Pillars-ഉം ഗവേണൻസ് ലൈഫ് സൈക്കിളും നിങ്ങൾ പഠിച്ചു. ഒരു ഫിൻടെക് കമ്പനിയിൽ മോഡൽ ഡ്രിഫ്റ്റ് നിരീക്ഷിക്കാനും, റിസ്ക് രജിസ്റ്റർ പരിപാലിക്കാനും ഒരാളെ വേണം. അതാണ് നിങ്ങളുടെ റോൾ. മോഡൽ വേറെ ആരോ നിർമ്മിക്കുന്നു, അതിനെ സുരക്ഷിതമായി ഗവേൺ ചെയ്യുകയാണ് നിങ്ങളുടെ ചുമതല.
 
-Common thread: **ഈ roles-ல் ഏത്வும் A I build ചെയ്യാൻ require செய்வதில்லை.** A I govern ചെയ്യാൻ require ചെയ്യുന്നു. Aur yeh sabke foundational qualification A I governance literacy hai — yehi is programme provide செய்கிறது. Tumhara stream domain knowledge தருகிறது. ഈ programme governance framework தருகிறது. Together, massive demand aur under-supply உள்ள roles-க்கு qualified ஆக்குகிறது.
+പൊതുവായ തത്വം: **ഈ റോളുകളിലൊന്നും നിങ്ങളോട് A I നിർമ്മിക്കാൻ പറയുന്നില്ല.** മറിച്ച് അതിനെ ഗവേൺ ചെയ്യാനാണ് പറയുന്നത്. നിങ്ങളുടെ ബിരുദം ഡൊമെയ്ൻ അറിവ് നൽകുന്നു; ഈ കോഴ്സ് ഗവേണൻസ് ചട്ടക്കൂട് നൽകുന്നു. രണ്ടും ചേരുമ്പോൾ വലിയ ഡിമാൻഡുള്ള ഒരു പ്രൊഫഷണലായി നിങ്ങൾ മാറുന്നു.
 
 ---
 
@@ -210,9 +202,9 @@ Common thread: **ഈ roles-ல் ഏത്வும் A I build ചെയ്�
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "இது ஏன் 'Autonomous'? எப்படி இருந்தால் A I வெறும் use செய்வது போல் இருக்காது?" | Opening பிறகு — Category Argument-க்கு முன் | Alt 1: Analogy |
-| 2 | "I = MC² உண்மையில் எப்படி வேலை செய்கிறது? math ஐ explain ചെയ്യാൻ முடியுமா?" | Intelligence Scaling Mechanism பிறகு — Why Governance-First-க்கு முன் | Alt 2: ELI5 |
-| 3 | "ഏത് career என் stream-க்கு fit ஆகும்? நான் Commerce படிக்கிறேன், CS ഇല്ലயே." | Career Roles பிறகு — Stream-to-Role Guide-க்கு முன் | Alt 3: Examples |
+| 1 | "ഒരു സ്ഥാപനത്തെ 'ഓട്ടോണമസ്' ആക്കുന്നത് എന്താണ്? വെറുതെ A I ഉപയോഗിക്കുന്നതും ഇതും തമ്മിലുള്ള യഥാർത്ഥ വ്യത്യാസം എന്താണ്?" | After Opening — before കാറ്റഗറി നിർവ്വചനം | Alt 1: Analogy |
+| 2 | "I = MC² യഥാർത്ഥത്തിൽ എങ്ങനെയാണ് പ്രവർത്തിക്കുന്നത്? ആ കണക്ക് വിശദീകരിക്കാമോ?" | After ഇൻ്റലിജൻസ് സ്കെയിലിംഗ് മെക്കാനിസം — before Governance-First | Alt 2: ELI5 |
+| 3 | "എൻ്റെ ബിരുദത്തിന് ഏത് കരിയറാണ് അനുയോജ്യം? ഞാൻ കമ്പ്യൂട്ടർ സയൻസ് അല്ല, കൊമേഴ്‌സാണ് പഠിക്കുന്നത്." | After കരിയർ അവസരങ്ങൾ — before സ്ട്രീം-ടു-റോൾ ഗൈഡ് | Alt 3: Examples |
 
 ---
 
@@ -220,4 +212,4 @@ Common thread: **ഈ roles-ல் ഏത്வும் A I build ചെയ്�
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

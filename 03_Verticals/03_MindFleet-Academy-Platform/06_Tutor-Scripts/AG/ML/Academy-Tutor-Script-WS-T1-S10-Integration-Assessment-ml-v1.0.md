@@ -17,182 +17,172 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T1-S10: Integration, Career Paths, and Tier 1 Assessment (தமிழ்) (Malayalam)
+# Tutor Script — WS-T1-S10: Integration, Career Paths, and Tier 1 Assessment (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 10-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — previous nine sessions-ல் programme synthesis, three-pillar integrated framework, certificate usage, Tier 2 pathway.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** സെഷൻ 10 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — കഴിഞ്ഞ ഒമ്പത് സെഷനുകളുടെ സമഗ്രമായ സംയോജനം, മൂന്ന് തൂണുകളുള്ള ഏകീകൃത ചട്ടക്കൂട്, സർട്ടിഫിക്കറ്റ് ഉപയോഗം, കൂടാതെ ടയർ 2 കരിയർ പാത.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — Gap Exercise Revisit
+### തുടക്കം — ആദ്യ സെഷനിലെ ആ വിടവ് പരിശോധന വീണ്ടും
 
-Ten sessions ago, நீங்கள் gap exercise complete செய்தீர்கள் — ten A I governance capabilities பட்டியலிட்டீர்கள் — தெரிந்ததை tick செய்து, தெரியாததை cross செய்து. நான் ആ ten items ஐ remind செய்கிறேன்:
+പത്ത് സെഷനുകൾക്ക് മുൻപ്, നിങ്ങൾ പത്ത് A I ഗവേണൻസ് കഴിവുകൾ അടങ്ങിയ ഒരു ലിസ്റ്റ് പൂരിപ്പിച്ചത് ഓർക്കുന്നുണ്ടോ — അറിയാവുന്നവയ്ക്ക് ടിക്ക് മാർക്കും അറിയാത്തവയ്ക്ക് ക്രോസ് മാർക്കും ഇട്ടത്? ആ പത്ത് കാര്യങ്ങൾ ഞാൻ വീണ്ടും ഓർമ്മിപ്പിക്കാം:
 
-1. A I deployment-க்கான risk register
-2. Data lineage documentation
-3. Model validation methodology
-4. A I decisions-க்கான human oversight mechanism
-5. Audit log architecture
-6. Data quality framework
-7. Regulatory compliance requirement (any Indian regulation)
-8. A I governance lifecycle (Plan → Build → Deploy → Operate → Review)
-9. A I data processing-க்கான privacy notice
-10. A I risks-க்கான board-level accountability
+1. ഒരു A I വിന്യാസത്തിനുള്ള റിസ്ക് രജിസ്റ്റർ
+2. ഡാറ്റാ ലിനിയേജ് ഡോക്യുമെന്റേഷൻ
+3. മോഡൽ വാലിഡേഷൻ രീതിശാസ്ത്രം
+4. A I തീരുമാനങ്ങൾക്കുള്ള മനുഷ്യ മേൽനോട്ട സംവിധാനം
+5. ഓഡിറ്റ് ലോഗ് ആർക്കിടെക്ചർ
+6. ഡാറ്റാ ക്വാളിറ്റി ചട്ടക്കൂട്
+7. റെഗുലേറ്ററി കംപ്ലയൻസ് മാനദണ്ഡങ്ങൾ (ഇന്ത്യൻ നിയമങ്ങൾ)
+8. A I ഗവേണൻസ് ലൈഫ് സൈക്കിൾ (Plan → Build → Deploy → Operate → Review)
+9. A I ഡാറ്റാ പ്രോസസ്സിംഗിനുള്ള പ്രൈവസി നോട്ടീസ്
+10. ബോർഡ് തലത്തിലുള്ള ഉത്തരവാദിത്ത ഘടന
 
-Session 1-ல், average student ഈ items-ல் ஒன்று அல்லது இரண்டை tick ചെയ്യാൻ முடிந்தது. இப்போது, நீங்கள் all ten ஐ tick ചെയ്യാൻ முடியும். நீங்கள் இங்கு risk register എൻ്റെறால் എന്ത് എൻ്റെறு தெரியாமல் வந்தீர்கள். நீங்கள் இப்போது ஒன்றை produce ചെയ്യാൻ முடிந்து வெளியேறுகிறீர்கள்.
+സെഷൻ 1-ൽ, ഇതിൽ ഒന്നോ രണ്ടോ കാര്യങ്ങൾ മാത്രമേ മിക്ക വിദ്യാർത്ഥികൾക്കും അറിയാമായിരുന്നുള്ളൂ. എന്നാൽ ഇപ്പോൾ, നിങ്ങൾക്ക് പത്ത് കാര്യങ്ങളിലും ആത്മവിശ്വാസത്തോടെ ടിക്ക് ചെയ്യാം. എന്താണ് ഒരു റിസ്ക് രജിസ്റ്റർ എന്ന് പോലും അറിയാതെയാണ് നിങ്ങൾ ഇവിടെ വന്നത്. എന്നാൽ ഇപ്പോൾ സ്വന്തമായി ഒരെണ്ണം നിർമ്മിക്കാനുള്ള ശേഷിയോടെയാണ് നിങ്ങൾ കോഴ്സ് പൂർത്തിയാക്കുന്നത്.
 
-ഈ delta — நீங்கள் இருந்த இடத்திற்கும் இப்போது இருக்கும் இடத்திற்கும் இடையே — உங்கள் learning evidence. Not just this assessment-க்கு. Every job interview, every professional conversation, every governance challenge உங்கள் career-ல் நீங்கள் எதிர்கொள்வீர்கள்.
+നിങ്ങൾ എവിടെയായിരുന്നു എന്നതും ഇപ്പോൾ എവിടെ എത്തിനിൽക്കുന്നു എന്നതും തമ്മിലുള്ള ആ വ്യത്യാസമാണ് നിങ്ങളുടെ പഠന തെളിവ്. ഈ പരീക്ഷയ്ക്ക് മാത്രമല്ല. ഓരോ ജോലി അഭിമുഖത്തിലും, നിങ്ങളുടെ കരിയറിലെ ഓരോ പ്രൊഫഷണൽ വെല്ലുവിളിയിലും ഇത് നിങ്ങളുടെ കരുത്തായി മാറും.
 
-[BRANCH: "ഈ pieces அனைத்தும் எப்படி connect ஆகின்றன? நிறைய separate things എൻ്റെறு தோன்றுகிறது."]
+[BRANCH: "ഈ ഭാഗങ്ങളെല്ലാം എങ്ങനെയാണ് പരസ്പരം ബന്ധപ്പെട്ടിരിക്കുന്നത്? ഒരുപാട് വ്യത്യസ്ത കാര്യങ്ങളായി തോന്നുന്നു."]
 → Alternative 1: Analogy
 
-### Programme Synthesis — The Full Picture
+### പ്രോഗ്രാം സിന്തസിസ് — പൂർണ്ണ ചിത്രം
 
-இது நீங்கள் ten sessions across built. Three pillars, ஒரு integrated framework:
+പത്ത് സെഷനുകളിലൂടെ നിങ്ങൾ നിർമ്മിച്ചെടുത്തത് ഇതാണ്. മൂന്ന് പ്രധാന തൂണുകൾ, ഒറ്റ ഏകീകൃത ചട്ടക്കൂട്:
 
-**Pillar 1 — A I Risk Literacy (Sessions 2 and 3):** A I Risk Periodic Table — 8 categories across 40-ലധികം enterprise A I risks, 5 severity levels rated. A I system-ஐப் பார்த்து நீங்கள் question செய்யலாம்: Strategic risks എന്ത്? Data and Model risks എന്ത്? Governance gaps എന്ത് ഉണ്ട്?
+**തൂൺ 1 — A I റിസ്ക് സാക്ഷരത (സെഷൻ 2, 3):** A I Risk Periodic Table — 8 കാറ്റഗറികളിലായി 40-ലധികം റിസ്കുകൾ, 5 തീവ്രതാ തലങ്ങളിൽ. ഒരു A I സിസ്റ്റം കാണുമ്പോൾ ചോദിക്കാൻ നിങ്ങൾക്ക് കഴിയും: ഇതിൻ്റെ സ്ട്രാറ്റജിക് റിസ്കുകൾ എന്തൊക്കെയാണ്? ഡാറ്റ, മോഡൽ റിസ്കുകൾ എന്തൊക്കെയാണ്? ഏതൊക്കെ ഗവേണൻസ് വിടവുകളാണുള്ളത്?
 
-**Pillar 2 — Data Governance Foundations (Sessions 4 and 5):** Eight Pillars — Data Catalog, Data Lineage, Data Quality, Data Security, Access Control, Metadata Management, Compliance Tracking, Audit Logs. Organisation-ன் data governance maturity ஐ assess செய்து gaps identify செய்யலாம்.
+**തൂൺ 2 — ഡാറ്റാ ഗവേണൻസ് അടിത്തറ (സെഷൻ 4, 5):** Eight Pillars — Data Catalog, Data Lineage, Data Quality, Data Security, Access Control, Metadata Management, Compliance Tracking, Audit Logs. ഒരു സ്ഥാപനത്തിൻ്റെ ഡാറ്റാ ഗവേണൻസ് പക്വത വിലയിരുത്താനും വിടവുകൾ കണ്ടെത്താനും നിങ്ങൾക്ക് സാധിക്കും.
 
-**Pillar 3 — A I Governance Architecture (Sessions 6 and 7):** Governance Cycle — Plan, Build, Deploy, Operate, Review. Concept se decommissioning வரை A I system-നെ trace செய்து governance missing உள்ள இடம் identify செய்யலாம்.
+**തൂൺ 3 — A I ഗവേണൻസ് ആർക്കിടെക്ചർ (സെഷൻ 6, 7):** ഗവേണൻസ് ലൈഫ് സൈക്കിൾ — Plan, Build, Deploy, Operate, Review. ആശയം മുതൽ വിരമിക്കൽ വരെ ഒരു സിസ്റ്റത്തെ ട്രാക്ക് ചെയ്യാനും എവിടെയാണ് ഗവേണൻസ് വിട്ടുപോയതെന്ന് കണ്ടെത്താനും നിങ്ങൾക്ക് സാധിക്കും.
 
-ഈ three pillars separate subjects இல்லை. அவை ஒரே integrated framework. Risk Literacy சொல்கிறது എന്ത് தவறாக நடக்கலாம். Data Governance சொல்கிறது A I system built ஆக வேண்டியது എന്ത്. Governance Cycle சொல்கிறது முழுவதும் conception se decommissioning வரை manage செய்யப்படுகிறது.
+ഇവ മൂന്നും വെവ്വേറെ വിഷയങ്ങളല്ല. ഇതൊരു ഏകീകൃത ചട്ടക്കൂടാണ്. റിസ്ക് സാക്ഷരത എന്ത് തെറ്റുകൾ സംഭവിക്കാം എന്ന് പറഞ്ഞുതരുന്നു. ഡാറ്റാ ഗവേണൻസ് ആ സിസ്റ്റം എന്തിൻ്റെ മുകളിലാണ് നിർമ്മിക്കേണ്ടതെന്ന് വ്യക്തമാക്കുന്നു. ഗവേണൻസ് സൈക്കിൾ തുടക്കം മുതൽ ഒടുക്കം വരെ ഇതിനെ എങ്ങനെ നിയന്ത്രിക്കണമെന്ന് കാണിച്ചുതരുന്നു.
 
-ഏത് ஒரு pillar-ஐயும் remove செய்தால் framework fail ஆகிறது. Risk-assess ചെയ്യാൻாததை govern ചെയ്യാൻ முடியாது. Ungoverned data-നെ விசாரித்து trustworthy A I built ചെയ്യാൻ முடியாது. Lifecycle structure இல்லாமல் risk-assess அல்லது data-govern ചെയ്യാൻ முடியாது.
+ഏതെങ്കിലും ഒരു തൂൺ മാറ്റിയാൽ ചട്ടക്കൂട് തകരും. റിസ്ക് അറിയാതെ ഗവേൺ ചെയ്യാൻ കഴിയില്ല. നിയന്ത്രിതമല്ലാത്ത ഡാറ്റയിൽ സുരക്ഷിതമായ A I ഉണ്ടാക്കാൻ കഴിയില്ല. ലൈഫ് സൈക്കിൾ ഘടനയില്ലാതെ റിസ്കും ഡാറ്റയും നിരന്തരം പരിപാലിക്കാൻ കഴിയില്ല.
 
-### The Regulatory Layer on Top
+### ഇതിനു മുകളിലുള്ള റെഗുലേറ്ററി പാളി
 
-Three-pillar framework-க்கு மேல், உங்களிடம் regulatory environment உள்ளது: India-வின் D P D P Act மற்றும் sector regulations, global frameworks — E U A I Act, N I S T A I RMF, O W A S P. இவை governance framework-லிருந்து separate இல்லை — அவை framework satisfy ചെയ്യാൻ வேண்டிய external requirements.
+ഈ മൂന്ന് തൂണുകളുടെ മുകളിലാണ് റെഗുലേറ്ററി പരിസ്ഥിതി നിലനിൽക്കുന്നത്: ഇന്ത്യയുടെ D P D P Act-ഉം മേഖലാ നിയമങ്ങളും, ഒപ്പം ആഗോള ചട്ടക്കൂടുകളായ E U A I Act, N I S T, O W A S P എന്നിവയും. ഇവ ഗവേണൻസിൽ നിന്ന് വേറിട്ടുനിൽക്കുന്നവയല്ല — മറിച്ച് നിങ്ങളുടെ ആർക്കിടെക്ചർ തൃപ്തിപ്പെടുത്തേണ്ട ബാഹ്യ ആവശ്യകതകളാണവ.
 
-D P D P Act requires data security safeguards → Pillar 4 implementation.
-R B I requires audit trails → Pillar 8 implementation.
-E U A I Act requires model validation and human oversight → Build மற்றும் Operate stages Governance Cycle-ல் implementation.
-O W A S P identifies L L M vulnerabilities → Periodic Table-ல் Technology Risk + Data Quality மற்றும் Access Control pillars response.
+D P D P Act സുരക്ഷാ മുൻകരുതലുകൾ ആവശ്യപ്പെടുന്നു → പില്ലർ 4 ആണ് അതിൻ്റെ നിർവ്വഹണം.  
+R B I ഓഡിറ്റ് ട്രയലുകൾ ആവശ്യപ്പെടുന്നു → പില്ലർ 8 ആണ് അതിൻ്റെ നിർവ്വഹണം.  
+E U A I Act മോഡൽ വാലിഡേഷനും മനുഷ്യ മേൽനോട്ടവും ആവശ്യപ്പെടുന്നു → ലൈഫ് സൈക്കിളിലെ Build, Operate ഘട്ടങ്ങളാണ് അതിൻ്റെ നിർവ്വഹണം.  
+O W A S P സുരക്ഷാ വീഴ്ചകൾ ചൂണ്ടിക്കാണിക്കുന്നു → പീരിയോഡിക് ടേബിളിലെ ടെക്‌നോളജി റിസ്കും പില്ലർ 3, 5 എന്നിവയുമാണ് അതിനുള്ള മറുപടി.
 
-Governance framework architecture. Regulations requirements. அவை ஒன்றுக்கொன்று designed.
+ഗവേണൻസ് ചട്ടക്കൂടാണ് ആർക്കിടെക്ചർ. നിയമങ്ങളാണ് ആവശ്യകതകൾ. രണ്ടും പരസ്പരം ഇഴചേർന്ന് പ്രവർത്തിക്കുന്നു.
 
-### The Autonomous Enterprise Horizon
+### ഓട്ടോണമസ് എൻ്റർപ്രൈസ് ചക്രവാളം
 
-Session 9 உங்களுக்குச் சொன்னது இது ഏത് direction-നെ நோக்கிப் போகிறது: Autonomous Enterprises உலகம், A I scale-அளவில் operations govern செய்கிறது, மற்றும் ആ governance trustworthy ஆக்கும் professionals ecosystem-ல் மிக valuable people. நீங்கள் ആ உலகின் துவக்கத்தில் உள்ளீர்கள். 30 hours-ல் built உங்கள் governance literacy, A I governance-ல் career built ചെയ്യാൻும் foundation.
+സെഷൻ 9 ഇത് എങ്ങോട്ടാണ് പോകുന്നതെന്ന് കാണിച്ചുതന്നു: A I വലിയ തോതിൽ പ്രവർത്തനങ്ങളെ നയിക്കുന്ന ഒരു ഓട്ടോണമസ് എൻ്റർപ്രൈസ് യുഗം. ആ വിന്യാസങ്ങളെ വിശ്വസനീയമാക്കുന്ന പ്രൊഫഷണലുകളാണ് ആ ലോകത്തിലെ ഏറ്റവും മൂല്യമുള്ള ആളുകൾ. നിങ്ങൾ നിൽക്കുന്നത് ആ പുതിയ യുഗത്തിൻ്റെ തുടക്കത്തിലാണ്. ഈ 30 മണിക്കൂറിൽ നിങ്ങൾ നേടിയെടുത്ത ഗവേണൻസ് സാക്ഷരതയാണ് നിങ്ങളുടെ കരിയറിൻ്റെ കരുത്തുറ്റ അടിത്തറ.
 
-உங்கள் peers — India across — ഈ programme இல்லை. இது உங்கள் differentiator, starting now.
+ഇന്ത്യയിലുടനീളമുള്ള നിങ്ങളുടെ ഭൂരിഭാഗം സഹപാഠികൾക്കും ഈ പരിശീലനം ലഭിച്ചിട്ടില്ല. അതാണ് നിങ്ങളുടെ വ്യതിരിക്തത.
 
-### How to Use Your Tier 1 Certificate
+### നിങ്ങളുടെ ടയർ 1 സർട്ടിഫിക്കറ്റ് എങ്ങനെ ഉപയോഗിക്കാം
 
-Today-ன் assessment pass செய்தால், மற்றும் 80% attendance requirement meet செய்தால், உங்களுக்கு MindFleet Academy × your institution A I Foundations Certificate கிடைக்கும். ഈ certificate any employer-க்கு ஒரு specific thing signal செய்கிறது: ഈ person complete செய்துள்ளார் structured, practitioner-led programme A I Governance Foundations-ல்.
+ഇന്നത്തെ അസസ്‌മെന്റ് പാസ്സാവുകയും 80% ഹാജർ ഉണ്ടാവുകയും ചെയ്താൽ, MindFleet Academy-യും നിങ്ങളുടെ സ്ഥാപനവും ചേർന്നുള്ള **A I Foundations Certificate** നിങ്ങൾക്ക് ലഭിക്കും. ഏതൊരു തൊഴിൽദാതാവിനും ഇത് നൽകുന്ന കൃത്യമായ സന്ദേശം ഇതാണ്: ഈ വ്യക്തി A I ഗവേണൻസ് ഫൗണ്ടേഷനിൽ ഘടനാപരമായ പരിശീലനം വിജയകരമായി പൂർത്തിയാക്കിയിരിക്കുന്നു.
 
-இது சொல்வதில்லை நீங்கள் A I engineer എൻ്റെறு. இது சொல்வதில்லை A I models build ചെയ്യാൻ முடியும் എൻ്റെறு. இது சொல்கிறது நீங்கள் govern எப்படி ചെയ്യാൻ வேண்டும் എൻ്റെறு புரிந்துகொண்டுள்ளீர்கள் — மற்றும் அது increasingly rare and valuable qualification.
+നിങ്ങൾ ഒരു A I എഞ്ചിനീയറാണെന്നോ, കോഡിംഗ് അറിയാമെന്നോ അല്ല ഇത് പറയുന്നത്. മറിച്ച്, A I സിസ്റ്റങ്ങളെ എങ്ങനെ സുരക്ഷിതമായി ഗവേൺ ചെയ്യണമെന്ന് നിങ്ങൾക്കറിയാം എന്നാണ് ഇത് വ്യക്തമാക്കുന്നത് — അതൊരു അപൂർവ്വവും ഉയർന്ന മൂല്യമുള്ളതുമായ യോഗ്യതയാണ്.
 
-In your resume: "Certifications" under list செய்க: *MindFleet Academy A I Foundations Certificate, Quintuple Technology × [INSTITUTION], [MONTH/YEAR]*
+റെസ്യൂമെയിൽ: സർട്ടിഫിക്കേഷൻ വിഭാഗത്തിൽ *MindFleet Academy A I Foundations Certificate, Quintuple Technology × [INSTITUTION], [MONTH/YEAR]* എന്ന് ചേർക്കുക.
 
-In job interviews: programme specifically reference செய்க — *"MindFleet Academy வழியாக ஒரு structured A I Governance programme complete செய்தேன், இது எனக்கு A I risk assessment, data governance, India-வின் A I regulatory landscape, A I governance lifecycle-ல் foundational knowledge கொடுத்தது."*
+അഭിമുഖങ്ങളിൽ: *"MindFleet Academy വഴി A I ഗവേണൻസിൽ ഞാൻ ചിട്ടയായ പരിശീലനം പൂർത്തിയാക്കിയിട്ടുണ്ട്. A I റിസ്ക് അസസ്‌മെന്റ്, ഡാറ്റാ ഗവേണൻസ്, ഇന്ത്യൻ റെഗുലേറ്ററി ചട്ടങ്ങൾ, ഗവേണൻസ് ലൈഫ് സൈക്കിൾ എന്നിവയിൽ പ്രായോഗികമായ അറിവ് എനിക്കുണ്ട്"* എന്ന് പറയുക.
 
-LinkedIn-ல்: ஒரு certification ஆக add செய்க, Quintuple Technology tag செய்க. Employers Quintuple-ன் certificate verification process வழியாக இதை verify செய்யலாம்.
+ലിങ്ക്ഡ്ഇനിൽ: സർട്ടിഫിക്കറ്റായി ചേർത്ത് Quintuple Technology-യെ ടാഗ് ചെയ്യുക. ക്വിൻ്റിപ്പിളിൻ്റെ വെരിഫിക്കേഷൻ പ്രക്രിയ വഴി തൊഴിൽദാതാക്കൾക്ക് ഇത് നേരിട്ട് പരിശോധിക്കാം.
 
-[BRANCH: "Real job interview-ல் இதை எப்படி use செய்வது? എന്ത് actually சொல்வது?"]
+[BRANCH: "ഒരു ജോലി അഭിമുഖത്തിൽ ഞാൻ ഇത് എങ്ങനെ ഉപയോഗിക്കും? യഥാർത്ഥത്തിൽ ഞാൻ എന്താണ് പറയേണ്ടത്?"]
 → Alternative 2: ELI5
 
-### Tier 2 Preview and Pathway
+### ടയർ 2 കാഴ്ചപ്പാടും വഴികളും
 
-അതിനെவிட மேலே போக விரும்புபவர்களுக்கு — Session 9-லிருந்து career maps அடிப்படையில், உங்களில் பலர் விரும்புகிறீர்கள் — Tier 2 next step ஆகும்.
+ഇനിയും മുന്നോട്ട് പോകാൻ ആഗ്രഹിക്കുന്നവർക്കായി ടയർ 2 ആണ് അടുത്ത പടി.
 
-Tier 2-ல் frameworks நீங்கள் கற்றுக்கொண்டிருக்கிறீர்கள் skills ஆக மாறுகின்றன. நீங்கள் pathway select செய்வீர்கள் — A I Governance Foundations, BFSI Governance, A I Operations and Infrastructure, அல்லது Enterprise A I Strategy — மற்றும் real business context-க்கான applied governance architecture built செய்வீர்கள். நீங்கள் MindFleet's live production system-നെ walk through செய்வீர்கள். And at the end, examiner panel-க்கு முன் capstone project defend செய்வீர்கள்.
+നിങ്ങൾ പഠിച്ച ചട്ടക്കൂടുകൾ പ്രായോഗികമായി നടപ്പിലാക്കുന്ന ഘട്ടമാണിത്. നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ട ഒരു പാത തിരഞ്ഞെടുക്കാം — A I Governance Foundations, BFSI Governance, A I Operations and Infrastructure, അല്ലെങ്കിൽ Enterprise A I Strategy. ഒരു യഥാർത്ഥ ബിസിനസ്സ് പ്രശ്നത്തിന് നിങ്ങൾ പൂർണ്ണമായ ഗവേണൻസ് ആർക്കിടെക്ചർ നിർമ്മിക്കുന്നു. MindFleet-ൻ്റെ തത്സമയ പ്രൊഡക്ഷൻ സിസ്റ്റത്തിലൂടെ നിങ്ങൾ കടന്നുപോകുന്നു. ഒടുവിൽ, ഒരു വിദഗ്ദ്ധ പാനലിന് മുന്നിൽ നിങ്ങളുടെ കാപ്‌സ്റ്റോൺ പ്രോജക്റ്റ് നിങ്ങൾ ഡിഫൻഡ് ചെയ്യുന്നു.
 
-Capstone എൻ്റെபது உங்கள் first professional governance artefact — நீங்கள் job interview-ல் எடுத்துச் செல்லக்പോലുംிய ஒரு விஷயம் மற்றும் சொல்லலாம்: *"இது ஒரு governance architecture நான் designed செய்தேன் ഈ business problem-க்கு, these frameworks பயன்படுத்தி, expert panel-க்கு முன் defend செய்தேன்."*
+ഇതാണ് നിങ്ങളുടെ ആദ്യത്തെ പ്രൊഫഷണൽ ഗവേണൻസ് രേഖ — അഭിമുഖങ്ങളിൽ കൊണ്ടുപോയി കാണിക്കാൻ കഴിയുന്ന ഒന്ന്.
 
-Tier 3 — Builder Cohort — invitation-only. Top 10–15% Tier 2 completers Quintuple's engineering team-உடன் live projects-ல் work ചെയ്യാൻ invited செய்யப்படுகிறார்கள். Yehi ye pathway kaam karta hai.
+ടയർ 3 (Builder Cohort) ക്ഷണിക്കപ്പെടുന്നവർക്ക് മാത്രമുള്ളതാണ്. ടയർ 2 പൂർത്തിയാക്കുന്ന മികച്ച 10–15% പേർക്ക് ക്വിൻ്റിപ്പിളിൻ്റെ എഞ്ചിനീയറിംഗ് ടീമിനൊപ്പം ലൈവ് പ്രോജക്റ്റുകളിൽ പ്രവർത്തിക്കാൻ അവസരം ലഭിക്കുന്നു.
 
-[BRANCH: "Tier 2 Tier 1-லிருந்து എന്ത് difference? Extra effort worth hai?"]
+[BRANCH: "ടയർ 2-നെ ടയർ 1-ൽ നിന്ന് വ്യത്യസ്തമാക്കുന്നത് എന്താണ്? കൂടുതൽ പരിശ്രമിക്കുന്നത് മൂല്യവത്താണോ?"]
 → Alternative 3: Examples
 
-### ഉപസംഹാരം — The Programme Close
+### പ്രോഗ്രാം ഉപസംഹാരം
 
-Ten sessions. 30 hours. Genuinely difficult ஒரு விஷயம் complete செய்யப்பட்டது — A I governance-ஐப் பற்றி understanding framework risk se data, lifecycle, regulation, global context, career வரை. Yeh easy இல்லை.
+പത്ത് സെഷനുകൾ. 30 മണിക്കൂർ. വളരെ ബുദ്ധിമുട്ടുള്ള ഒന്നാണ് നിങ്ങൾ പൂർത്തിയാക്കിയത് — റിസ്ക് മുതൽ ഡാറ്റ വരെ, ലൈഫ് സൈക്കിൾ മുതൽ റെഗുലേഷൻ വരെ, ആഗോള തലം മുതൽ കരിയർ വരെയുള്ള A I ഗവേണൻസ് ചട്ടക്കൂട്. ഇത് നിസ്സാരമല്ല.
 
-நான் honest ஆக இருக்க விரும்புகிறேன். 30 hours foundational literacy built ചെയ്യാൻ enough. உங்களை expert ஆக்க இது enough இல்லை. Expert എൻ്റെபது next 1,000 hours practice, application, Tier 2 depth built ചെയ്യാൻும். Tier 1 foundation. அதன் மேல் நீங்கள் എന്ത് build செய்கிறீர்கள் — yeh உங்கள் மீது உள்ளது.
+ഒരു കാര്യം ഞാൻ തുറന്നുപറയാം. 30 മണിക്കൂർ നിങ്ങൾക്ക് അടിസ്ഥാന സാക്ഷരത നൽകാൻ പര്യാപ്തമാണ്. എന്നാൽ നിങ്ങളെ ഒരു വിദഗ്ദ്ധനാക്കാൻ ഇത് മാത്രം പോരാ. അടുത്ത 1,000 മണിക്കൂറുകളുടെ പരിശീലനത്തിലൂടെയും, ടയർ 2-ലൂടെയുമാണ് ഒരു എക്‌സ്‌പെർട്ട് ജനിക്കുന്നത്. ടയർ 1 അടിത്തറയാണ്. അതിനുമുകളിൽ നിങ്ങൾ എന്ത് നിർമ്മിക്കുന്നു എന്നത് നിങ്ങളുടെ മാത്രം കൈകളിലാണ്.
 
-India next generation A I systems-നെ build செய்கிறது. Governance layer — accountability, auditability, risk architecture ആ systems-നെ trustworthy ஆக்குகிறது — right now built செய்யப்படுகிறது. அதை built செய்பவர்கள் நீங்கள் இப்போது புரிந்துகொண்டிருக்கும் விஷயத்தைப் புரிந்துகொள்ள வேண்டும். Go build it.
+ഇന്ത്യ അടുത്ത തലമുറ A I സിസ്റ്റങ്ങൾ നിർമ്മിക്കുകയാണ്. ആ സിസ്റ്റങ്ങളെ വിശ്വസനീയമാക്കുന്ന ഗവേണൻസ് പാളി — ഉത്തരവാദിത്തവും, ഓഡിറ്റബിലിറ്റിയും, റിസ്ക് ആർക്കിടെക്ചറും — ഇപ്പോൾ നിർമ്മിക്കപ്പെട്ടുകൊണ്ടിരിക്കുകയാണ്. അത് നിർമ്മിക്കുന്ന ആളുകൾക്ക് നിങ്ങൾ ഇപ്പോൾ പഠിച്ച കാര്യങ്ങൾ അറിഞ്ഞിരിക്കണം. മുന്നോട്ട് പോയി അത് നിർമ്മിക്കുക.
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "ഈ pieces அனைத்தும் எப்படி connect ஆகின்றன? நிறைய separate things എൻ്റെறு தோன்றுகிறது."
-> **Purpose:** house analogy use செய்து three pillars integrate எப்படி എൻ്റെறு show.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഈ ഭാഗങ്ങളെല്ലാം എങ്ങനെയാണ് പരസ്പരം ബന്ധപ്പെട്ടിരിക്കുന്നത്? ഒരുപാട് വ്യത്യസ്ത കാര്യങ്ങളായി തോന്നുന്നു."  
+> **ലക്ഷ്യം:** ഒരു വീട് നിർമ്മാണ സാദൃശ്യത്തിലൂടെ മൂന്ന് തൂണുകളുടെ സംയോജനം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ഈ integrated framework-നെ house போல நினைத்துப் பாருங்கள்.
+ഒരു വീട് പോലെ ഇതിനെ ചിന്തിക്കുക.
 
-**Risk Literacy (Pillar 1)** foundation inspection ஆகும். நீங்கள் built செய்வதற்கு முன், ground assess செய்கிறீர்கள் — ഈ site-ல் എന്ത് risks ഉണ്ട്? Flooding? Earthquake? Poor soil? Construction தொடங்குவதற்கு முன் risks identify செய்கிறீர்கள். இது இல்லாமல், ആ house-നെ support ചെയ്യാൻ முடியாத land-നെ விசாரித்து built செய்கிறீர்கள்.
+**റിസ്ക് സാക്ഷരത (തൂൺ 1)** എന്നത് അടിത്തറ പരിശോധനയാണ്. വീട് പണിയുന്നതിന് മുൻപ് ആ സ്ഥലം നിങ്ങൾ പരിശോധിക്കുന്നു — എന്തൊക്കെ അപകടങ്ങളുണ്ട്? വെള്ളപ്പൊക്ക സാധ്യതയുണ്ടോ? മണ്ണിന് ബലമുണ്ടോ? പണിയുന്നതിന് മുൻപ് റിസ്കുകൾ അറിയണം. ഇല്ലെങ്കിൽ വീട് താങ്ങാൻ കഴിയാത്ത മണ്ണിൽ നിങ്ങൾ വീട് പണിയും.
 
-**Data Governance (Pillar 2)** building materials ஆகும். Bricks, steel, wiring, plumbing. Quality materials strong house ஆக்குகின்றன. Bad materials — rotting wood, weak concrete, faulty wiring — എൻ്റെறால் house fail ஆகும் design-നെ பொருட்படுத்தாமல். Eight Pillars materials trustworthy എൻ്റെறு ensure ചെയ്യുന്നു.
+**ഡാറ്റാ ഗവേണൻസ് (തൂൺ 2)** എന്നത് നിർമ്മാണ സാമഗ്രികളാണ്. ഇഷ്ടികകൾ, കമ്പികൾ, പൈപ്പുകൾ, വയറിംഗ്. മികച്ച സാമഗ്രികൾ ശക്തമായ വീടുണ്ടാക്കുന്നു. ചീഞ്ഞ തടിയും മോശം സിമന്റും ഉപയോഗിച്ചാൽ പ്ലാൻ എത്ര നല്ലതാണെങ്കിലും വീട് തകരും. Eight Pillars ആ സാമഗ്രികൾ വിശ്വസനീയമാണെന്ന് ഉറപ്പാക്കുന്നു.
 
-**Governance Cycle (Pillar 3)** construction process ஆகும். Design-നെ Plan செய்க. Quality materials-உடன் Build செய்க. Deploy careful ആയി செய்க — rush ചെയ്യാൻாதீர்கள். Operate ongoing maintenance-உடன் — roof check செய்க, service systems. Review periodically — house still sound ஆக உள்ளதா? Materials holding up ஆக உள்ளனவா? Foundation conditions changed ஆகிவிட்டனவா?
+**ഗവേണൻസ് സൈക്കിൾ (തൂൺ 3)** എന്നത് നിർമ്മാണ പ്രക്രിയയാണ്. പ്ലാൻ തയ്യാറാക്കുക. മികച്ച സാമഗ്രികൾ വെച്ച് നിർമ്മിക്കുക. തിടുക്കം കൂട്ടാതെ വിന്യസിക്കുക. നിരന്തരമായ അറ്റകുറ്റപ്പണികളോടെ പരിപാലിക്കുക. ഇടയ്ക്കിടെ റിവ്യൂ ചെയ്യുക.
 
-**Regulatory layer** building code ஆகும். Code சொல்கிறது: உங்கள் house-அ fire exits (D P D P Act requires security safeguards), உங்கள் wiring inspected (R B I requires audit trails), உங்கள் construction safety standards meet ചെയ്യാൻ வேண்டும் (E U A I Act requires model validation and human oversight). Building code உங்கள் house-നെ design செய்வதில்லை — அது requirements set செய்கிறது உங்கள் design satisfy ചെയ്യാൻ வேண்டும்.
+**റെഗുലേറ്ററി പാളി** എന്നത് ബിൽഡിംഗ് കോഡാണ്. ഫയർ എക്സിറ്റ് വേണം എന്ന് നിയമം പറയുന്നു (D P D P Act സുരക്ഷാ മുൻകരുതൽ ആവശ്യപ്പെടുന്നു), വയറിംഗ് പരിശോധിക്കണം എന്ന് പറയുന്നു (R B I ഓഡിറ്റ് ട്രയൽ ആവശ്യപ്പെടുന്നു). ബിൽഡിംഗ് കോഡ് വീട് പണിയുന്നില്ല — നിങ്ങളുടെ വീട് പാലിക്കേണ്ട നിബന്ധനകൾ വെക്കുക മാത്രമാണ് ചെയ്യുന്നത്.
 
-இப்போது, foundation inspection இல்லாமல் house built ചെയ്യാൻ முடியுமா? Yes — but collapse ஆகலாம். Bad materials-உடன் built ചെയ്യാൻ முடியுமா? Yes — but fail ஆகும். Construction process இல்லாமல் built ചെയ്യാൻ முடியுமா? Yes — but mess ஆகும். Building code இல்லாமல் built ചെയ്യാൻ முடியுமா? Yes — but fines aur rebuild forced ஆகும்.
-
-Each piece necessary. None sufficient alone. Together, ஒரு house produce ചെയ്യുന്നു — governance architecture risk-aware, data-governed, lifecycle-managed, regulatory-compliant.
+ഓരോ ഭാഗവും അനിവാര്യമാണ്. ഒന്നുമാത്രം പോരാ. എല്ലാം ചേരുമ്പോൾ ഉറച്ചുനിൽക്കുന്ന ഒരു വീട് ജനിക്കുന്നു — റിസ്ക് ബോധമുള്ള, ഡാറ്റാ ഗവേണൻസുള്ള, ലൈഫ് സൈക്കിൾ നിയന്ത്രിതമായ, നിയമവിധേയമായ ഒരു ഗവേണൻസ് ആർക്കിടെക്ചർ.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Real job interview-ல் இதை எப்படி use செய்வது? എന്ത് actually சொல்வது?"
-> **Purpose:** Tier 1 certificate பயன்படுத்துவதற்கான concrete interview script.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു ജോലി അഭിമുഖത്തിൽ ഞാൻ ഇത് എങ്ങനെ ഉപയോഗിക്കും? യഥാർത്ഥത്തിൽ ഞാൻ എന്താണ് പറയേണ്ടത്?"  
+> **ലക്ഷ്യം:** സർട്ടിഫിക്കറ്റ് ഉപയോഗിക്കാനുള്ള അഭിമുഖ സ്ക്രിപ്റ്റ്.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இது நீங்கள் job interview-ல் சொல்வது exactly:
+അഭിമുഖത്തിൽ നിങ്ങൾ പറയേണ്ടത് കൃത്യമായി ഇതാ:
 
-**Step 1: The opener.** Interviewer உங்கள் A I knowledge-ஐப் பற்றி ask ചെയ്യാൻும் போது, சொல்லுங்கள்:
-*"MindFleet Academy வழியாக ஒரு structured A I Governance programme complete செய்தேன், இது எனக்கு A I risk assessment, data governance, India-வின் A I regulatory landscape, A I governance lifecycle-ல் foundational knowledge கொடுத்தது."*
+**ഘട്ടം 1: ആമുഖം.** നിങ്ങളുടെ A I അറിവിനെക്കുറിച്ച് ചോദിക്കുമ്പോൾ പറയുക:  
+*"MindFleet Academy വഴി A I ഗവേണൻസിൽ ഞാൻ ഒരു ചിട്ടയായ പ്രോഗ്രാം പൂർത്തിയാക്കിയിട്ടുണ്ട്. റിസ്ക് അസസ്‌മെന്റ്, ഡാറ്റാ ഗവേണൻസ്, ഇന്ത്യൻ റെഗുലേറ്ററി പരിസ്ഥിതി, ഗവേണൻസ് ലൈഫ് സൈക്കിൾ എന്നിവയിൽ എനിക്ക് പ്രായോഗികമായ അറിവുണ്ട്."*
 
-**Step 2: The proof.** Example தேடும் போது, சொல்லுங்கள்:
-*"உதாரணத்திற்கு, A I Risk Periodic Table பயன்படுத்தி A I deployment-க்கான risk register produce ചെയ്യാൻ முடியும் — 8 categories across 40-ലധികം risks, 5 severity levels rated. Organisation-ன் data governance maturity Eight Pillars across assess ചെയ്യാൻ முடியும். மற்றும் five-stage governance lifecycle-ல் A I system trace ചെയ്യാൻ முடியும்: Plan, Build, Deploy, Operate, Review."*
+**ഘട്ടം 2: തെളിവ്.** ഒരു ഉദാഹരണം ചോദിച്ചാൽ പറയുക:  
+*"ഉദാഹരണത്തിന്, A I Risk Periodic Table ഉപയോഗിച്ച് ഒരു സിസ്റ്റത്തിന് 40-ലധികം റിസ്കുകൾ ഉൾപ്പെടുത്തി ഒരു റിസ്ക് രജിസ്റ്റർ നിർമ്മിക്കാൻ എനിക്ക് കഴിയും. Eight Pillars ഉപയോഗിച്ച് ഒരു കമ്പനിയുടെ ഡാറ്റാ ഗവേണൻസ് പക്വത വിലയിരുത്താൻ കഴിയും. അഞ്ച് ഘട്ടങ്ങളുള്ള ലൈഫ് സൈക്കിളിലൂടെ സിസ്റ്റത്തെ വിലയിരുത്താൻ എനിക്ക് സാധിക്കും."*
 
-**Step 3: The differentiator.** உங்களை doosre graduates-லிருந்து എന്ത് different ஆக்குகிறது എൻ്റെறு ask ചെയ്യാൻும் போது, சொல்லுங்கள்:
-*"India-ல் A I graduates A I build செய்வதை அறிந்துகொள்கின்றனர். நான் அதை govern செய்வதை அறிந்துகொள்கிறேன். அதன் matlab நான் A I system D P D P Act, R B I, E U A I Act requirements comply ചെയ്യാൻும் എൻ്റെறு ensure ചെയ്യാൻ முடியும். Audit trails produce ചെയ്യാൻ முடியும். Deployment-க்கு முன் risks identify ചെയ്യാൻ முடியும். Data governance architectures built ചെയ്യാൻ முடியும். Yeh skills most A I programmes teach செய்வதில்லை — India enterprises right now actively hire ചെയ്യുന്നു."*
+**ഘട്ടം 3: നിങ്ങളുടെ വ്യതിരിക്തത.** മറ്റുള്ളവരിൽ നിന്ന് നിങ്ങളെ വ്യത്യസ്തമാക്കുന്നത് എന്താണെന്ന് ചോദിച്ചാൽ:  
+*"ഇന്ത്യയിലെ ഭൂരിഭാഗം ബിരുദധാരികളും A I നിർമ്മിക്കാൻ പഠിക്കുമ്പോൾ, അതിനെ എങ്ങനെ ഗവേൺ ചെയ്യണമെന്ന് ഞാൻ പഠിച്ചിരിക്കുന്നു. D P D P Act, R B I, E U A I Act മാനദണ്ഡങ്ങൾ സിസ്റ്റം പാലിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കാനും, ഓഡിറ്റ് ട്രയലുകൾ നിർമ്മിക്കാനും, ഡാറ്റാ ഗവേണൻസ് ഉറപ്പാക്കാനും എനിക്ക് കഴിയും. കമ്പനികൾ സജീവമായി അന്വേഷിക്കുന്ന കഴിവുകളാണിവ."*
 
-**Step 4: The credential.** proof வேண்டும் എൻ്റെறால்:
-*"Certificate co-branded ஆகிறது என் institution மற்றும் Quintuple Technology, Chennai-ல் based ஒரு A I infrastructure company. Quintuple-ன் certificate verification process வழியாக verify செய்யலாம்."*
+**ഘട്ടം 4: സർട്ടിഫിക്കറ്റ് തെളിവ്:**  
+*"ചെന്നൈയിലെ A I ഇൻഫ്രാസ്ട്രക്ചർ കമ്പനിയായ Quintuple Technology-യും എൻ്റെ കോളേജും ചേർന്നാണ് ഈ സർട്ടിഫിക്കറ്റ് നൽകിയിട്ടുള്ളത്. അവരുടെ വെരിഫിക്കേഷൻ സിസ്റ്റം വഴി ഇത് നേരിട്ട് പരിശോധിക്കാവുന്നതാണ്."*
 
-Yeth hai. Chaar steps. Opener, proof, differentiator, credential. நீங்கள் frameworks உடன் overwhelm ചെയ്യാൻ தேவை இல்லை. நீங்கள் yeh show ചെയ്യാൻ வேண்டும் specific, valuable, rare ஒன்றைக் கற்றுக்கொண்டுள்ளீர்கள் — மற்றும் real business context-ல் apply ചെയ്യാൻ முடியும்.
+ഇത്രയേയുള്ളൂ. നാല് ഘട്ടങ്ങൾ. നിങ്ങൾ പഠിച്ച അപൂർവ്വമായ ഈ അറിവ് ബിസിനസ്സിൽ എങ്ങനെ പ്രയോജനപ്പെടും എന്ന് അവർക്ക് കാണിച്ചുതരിക.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Tier 2 Tier 1-லிருந்து എന്ത് difference? Extra effort worth hai?"
-> **Purpose:** Tier 2 Tier 1-ஐவிட എന്ത് add செய்கிறது concrete examples.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ടയർ 2-നെ ടയർ 1-ൽ നിന്ന് വ്യത്യസ്തമാക്കുന്നത് എന്താണ്? കൂടുതൽ പരിശ്രമിക്കുന്നത് മൂല്യവത്താണോ?"  
+> **ലക്ഷ്യം:** ടയർ 2 നൽകുന്ന അധിക മൂല്യം ഉദാഹരണങ്ങളിലൂടെ വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இது Tier 2 add செய்கிறது — concrete examples-உடன்:
+ടയർ 2 നൽകുന്ന പ്രധാന വ്യത്യാസങ്ങൾ ഇതാ:
 
-**Tier 1 teaches assess. Tier 2 teaches build.**
+**ടയർ 1 വിലയിരുത്താൻ പഠിപ്പിക്കുന്നു; ടയർ 2 നിർമ്മിക്കാൻ പഠിപ്പിക്കുന്നു.**  
+ടയർ 1-ൽ നിങ്ങൾ റിസ്ക് രജിസ്റ്റർ സങ്കല്പം പഠിച്ചു. ടയർ 2-ൽ, ഒരു യഥാർത്ഥ ബിസിനസ്സ് സാഹചര്യത്തിനായി 10 മുതൽ 15 പേജുള്ള പൂർണ്ണമായ A I Risk Register ആർട്ടിഫാക്റ്റ് നിങ്ങൾ നിർമ്മിക്കുന്നു.
 
-Tier 1-ல், risk register produce ചെയ്യാൻ கற்றுக்கொண்டீர்கள் — given A I deployment-க்கான risks identify செய்தல். Tier 2-ல், full A I Risk Register artefact built செய்வீர்கள்: 10-15 page document risk-classified register உடன் specified deployment context-க்கான, Periodic Table-ன் all 8 categories-லிருந்து severity scores உடன், O W A S P integration, மற்றும் top-5 priority risk deep dive root cause analysis மற்றும் mitigation approach-உடன்.
+**ടയർ 1 ചട്ടക്കൂടുകൾ പരിചയപ്പെടുത്തുന്നു; ടയർ 2 അവയെ ആഴത്തിൽ നടപ്പിലാക്കുന്നു.**  
+ടയർ 1-ൽ N I S T ചട്ടക്കൂടിൻ്റെ ആമുഖം നിങ്ങൾ പഠിച്ചു. ടയർ 2-ൽ, N I S T മാനദണ്ഡങ്ങൾ പൂർണ്ണമായി മാപ്പ് ചെയ്യുന്ന കംപ്ലയൻസ് രേഖ നിങ്ങൾ തയ്യാറാക്കുകയും വിദഗ്ദ്ധ പാനലിന് മുന്നിൽ ഡിഫൻഡ് ചെയ്യുകയും ചെയ്യുന്നു.
 
-**Tier 1 introduces frameworks. Tier 2 applies them at depth.**
+**ടയർ 1 പദാവലി നൽകുന്നു; ടയർ 2 ഒരു പ്രൊഫഷണൽ പോർട്ട്‌ഫോളിയോ നൽകുന്നു.**  
+ടയർ 1-ൽ Eight Pillars എന്താണെന്ന് നിങ്ങൾക്കറിയാം. ടയർ 2-ൽ, ഒരു പൂർണ്ണ Data Governance Specification രേഖ നിങ്ങൾ നിർമ്മിക്കുന്നു. അഭിമുഖങ്ങളിൽ കൊണ്ടുപോയി കാണിക്കാൻ കഴിയുന്ന ഒന്നാണിത്.
 
-Tier 1-ல், N I S T A I RMF-ஐப் பற்றி 45-minute introduction இருந்தது. Tier 2-ல், N I S T A I RMF ஐப் பற்றி full 3-hour session செய்வீர்கள் — Governance Cycle-നെ GOVERN, MAP, MEASURE, MANAGE functions-க்கு map செய்து, N I S T A I RMF compliance mapping document produce செய்து, examiner panel-க்கு முன் defend செய்வீர்கள்.
+**ടയർ 1 വാതിൽ തുറക്കുന്നു; ടയർ 2 നിങ്ങളെ അകത്തേക്ക് കൊണ്ടുപോകുന്നു.**  
+ടയർ 2-ൽ MindFleet-ൻ്റെ ലൈവ് പ്രൊഡക്ഷൻ സിസ്റ്റം നിങ്ങൾ കാണുന്നു — ക്വിൻ്റിപ്പിൾ യഥാർത്ഥത്തിൽ നിർമ്മിച്ച് വിന്യസിച്ച ലൈവ് ഗവേണൻസ് സിസ്റ്റം. മറ്റൊരു കോഴ്സിനും ഇത് നൽകാൻ കഴിയില്ല.
 
-**Tier 1 vocabulary தருகிறது. Tier 2 portfolio தருகிறது.**
-
-Tier 1-ல், Eight Pillars பெயர் சொல்லி ஒவ்வொன்றையும் describe ചെയ്യാൻ முடியும். Tier 2-ல், Data Governance Specification produce செய்வீர்கள் — Eight Pillars maturity assessment, D P D P Act obligation register, sector regulatory overlay mapping (R B I ya I R D A I), data lifecycle architecture உடன் 10-15 page document. Yeh professional artefact உங்களால் job interviews-ல் எடுத்துச் செல்ல முடியும்.
-
-**Tier 1 door open செய்கிறது. Tier 2 அதன் வழியாக walk செய்கிறது.**
-
-Tier 1-ல், Autonomous Enterprise concept பற்றி கற்கிறீர்கள். Tier 2-ல், MindFleet-ன் live production system-നെ walk through செய்வீர்கள் — Quintuple dairy distribution business-க்காக built செய்த actual deployed governance architecture. Persona mesh, governance cycle, protocol stack, audit layer operate செய்வதைப் பார்ப்பீர்கள். Koi doosra Indian A I governance programme yeh offer ചെയ്യാൻ முடியாது.
-
-**Tier 1 certificate literacy signal செய்கிறது. Tier 2 capstone competence signal செய்கிறது.**
-
-Tier 1 certificate employers-க்கு சொல்கிறது: ഈ person A I governance foundations புரிந்துகொண்டுள்ளார். Tier 2 capstone employers-க்கு சொல்கிறது: ഈ person real business problem-க்கான governance architecture designed ചെയ്യാൻ முடியும், expert panel-க்கு முன் defend ചെയ്യാൻ முடியும், professional-grade governance artefacts produce ചെയ്യാൻ முடியும். Tier 2 certificate job market-ல் உங்களை differentiate ചെയ്യാൻும் credential.
-
-Extra effort worth hai? A I governance-ல் career serious ஆக இருந்தால் — yes. Tier 1 foundation தருகிறது. Tier 2 portfolio, depth, credential தருகிறது அவை aapko entry-level-ஐவிட beyond employable ஆக்குகின்றன.
+ടയർ 1 സാക്ഷരതയുടെ തെളിവാണ്. ടയർ 2 പ്രായോഗിക കഴിവിൻ്റെ (competence) തെളിവാണ്. A I ഗവേണൻസിൽ ഒരു മികച്ച കരിയർ ആഗ്രഹിക്കുന്നുവെങ്കിൽ, തീർച്ചയായും ടയർ 2 എടുക്കുന്നത് വലിയൊരു മുതൽക്കൂട്ടാണ്.
 
 ---
 
@@ -200,9 +190,9 @@ Extra effort worth hai? A I governance-ல் career serious ஆக இருந
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "ഈ pieces அனைத்தும் எப்படி connect ஆகின்றன? நிறைய separate things എൻ്റെறு தோன்றுகிறது." | Opening பிறகு — Programme Synthesis-க்கு முன் | Alt 1: Analogy |
-| 2 | "Real job interview-ல் இதை எப்படி use செய்வது? എന്ത് actually சொல்வது?" | How to Use Your Certificate பிறகு — Tier 2 Preview-க்கு முன் | Alt 2: ELI5 |
-| 3 | "Tier 2 Tier 1-லிருந்து എന്ത് difference? Extra effort worth hai?" | Tier 2 Preview பிறகு — Closing-க்கு முன் | Alt 3: Examples |
+| 1 | "ഈ ഭാഗങ്ങളെല്ലാം എങ്ങനെയാണ് പരസ്പരം ബന്ധപ്പെട്ടിരിക്കുന്നത്? ഒരുപാട് വ്യത്യസ്ത കാര്യങ്ങളായി തോന്നുന്നു." | After Opening — before "പ്രോഗ്രാം സിന്തസിസ്" | Alt 1: Analogy |
+| 2 | "ഒരു ജോലി അഭിമുഖത്തിൽ ഞാൻ ഇത് എങ്ങനെ ഉപയോഗിക്കും? യഥാർത്ഥത്തിൽ ഞാൻ എന്താണ് പറയേണ്ടത്?" | After സർട്ടിഫിക്കറ്റ് ഉപയോഗം — before ടയർ 2 കാഴ്ചപ്പാട് | Alt 2: ELI5 |
+| 3 | "ടയർ 2-നെ ടയർ 1-ൽ നിന്ന് വ്യത്യസ്തമാക്കുന്നത് എന്താണ്? കൂടുതൽ പരിശ്രമിക്കുന്നത് മൂല്യവത്താണോ?" | After ടയർ 2 കാഴ്ചപ്പാട് — before പ്രോഗ്രാം ഉപസംഹാരം | Alt 3: Examples |
 
 ---
 
@@ -210,4 +200,4 @@ Extra effort worth hai? A I governance-ல் career serious ஆக இருந
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
