@@ -2,9 +2,9 @@
 title: "Academy Auth Migration Plan — Amazon Cognito"
 type: plan
 status: superseded-for-current-delivery
-version: v1.3
+version: v1.4
 last_updated: 2026-11-13
-status_note: "Retained for Cognito design context. The Production-Live Delivery Tracker is the current cutover/release authority; historical Path A/Path B and SMS/signup language below must not be treated as current execution authority."
+status_note: "Retained for Cognito design context. The Production-Live Delivery Tracker is the current cutover/release authority; historical Path A/Path B, SMS and dual-run language below must not be treated as current execution authority."
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 access: full-read-all-team
@@ -26,14 +26,14 @@ tags: [academy, auth, cognito, supabase, migration, ses, plan]
 > runbook. `[[Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0]]` is the governing authority
 > for MVP-cutover and production-live acceptance.
 >
-> **Active rules superseding older Path A/Path B, signup, SMS, and dual-run language below.** Cognito is
-> invite/password-reset only. There is no dual-auth or dual-issuer cutover, self-service migration
-> path, bulk reset, or bulk invitation. Each controlled learner reset/invitation is sequenced through
-> the approved named-pilot decision and its evidence. Supabase Auth and Resend remain live-baseline
-> dependencies until the complete AWS-only cutover is accepted; at cutover no active
-> Supabase/Resend runtime, package, endpoint, configuration, CI, deploy, credential or environment trace
-> may remain. SES acceptance, canonical identity binding, database-authoritative roles, transaction-local
-> authenticated RLS, restricted HTTPS/Cognito QA and a tested rollback path are all required.
+> **Active rules superseding older Path A/Path B, SMS, and dual-run language below.** Cognito public
+> self-service sign-up/sign-in, email verification and password reset are the approved MVP identity path.
+> There is no dual-auth or dual-issuer cutover, self-service migration from Supabase, bulk reset or bulk
+> invitation. Supabase Auth and Resend remain live-baseline dependencies until the complete AWS-only
+> cutover is accepted; at cutover no active Supabase/Resend runtime, package, endpoint, configuration,
+> CI, deploy, credential or environment trace may remain. SES acceptance, canonical identity binding,
+> database-authoritative roles, transaction-local authenticated RLS, restricted HTTPS/Cognito QA and a
+> tested rollback path are all required.
 >
 > Platform PR #33/PR #34 at `academy-platform/main`
 > `d15dcba2ff3bd477d099fea540ca5d2566600245` is a source-only schema-1 execution/safety contract
@@ -183,4 +183,5 @@ The following work is required to actually migrate auth from Supabase to Cognito
 | v1.0 | 2026-11-12 | Initial explainer. Cognito mental model (user pool / app client / identity pool); auth flow; email verification via SES (priority), phone via SNS or email; the migration reality (passwords cannot be ported, JWT validation changes); Path A (interim SES SMTP, then Cognito) vs Path B (straight to Cognito); sequencing SES → Supabase-SMTP-to-SES → Cognito → SNS OTP; open questions. | AG via session |
 | v1.1 | 2026-11-13 | Status: console setup complete. Added Cognito setup details (pool ID, app client, SES integration, email templates). Added pending code migration checklist (8 tasks, PARKED). Path B confirmed. Refresh token 5 days. Email-only verification. | AG via session |
 | v1.2 | 2026-11-13 | **Un-parked.** N-576 (RDS cutover) recorded DONE today on Founder statement, so the §9 park condition is met; the 8 tasks become Phase 2 workstream D (tracker rows N-604–N-611; [[Academy-Phase2-Execution-Plan-v1.0]]). Frontmatter status normalised to the canonical `living` with the former prose value preserved in `status_note` (VMA §8.1 vocabulary). | AG via session |
+| v1.4 | 2026-11-13 | Founder rebaselined MVP identity to public Cognito self-service sign-up/sign-in, email verification and password reset. Retained no-dual-auth, no self-service migration from Supabase, no bulk reset/invitation and complete Supabase/Resend-removal constraints. | Arena |
 | v1.3 | 2026-11-13 | Reclassified this document as Cognito design context, not a current cutover runbook. Added active invite/password-reset-only, no-dual-auth, no-bulk-reset/invitation and complete Supabase/Resend-removal constraints; pointed acceptance decisions to the Production-Live Delivery Tracker. | Arena |
