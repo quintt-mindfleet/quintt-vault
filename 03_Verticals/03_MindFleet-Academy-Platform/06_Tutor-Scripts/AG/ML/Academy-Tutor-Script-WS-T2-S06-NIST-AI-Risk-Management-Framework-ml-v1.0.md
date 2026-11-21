@@ -17,212 +17,196 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T2-S06: N I S T A I Risk Management Framework (தமிழ்) (Malayalam)
+# Tutor Script — WS-T2-S06: N I S T A I Risk Management Framework (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 6-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — N I S T A I RMF (GOVERN, MAP, MEASURE, MANAGE) with depth, cross-referencing to the Periodic Table and Governance Cycle.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 6 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — N I S T A I R M F (GOVERN, MAP, MEASURE, MANAGE), പീരിയോഡിക് ടേബിളുമായും ഗവേണൻസ് സൈക്കിളുമായുമുള്ള സമന്വയം.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — The Framework That Connects Everything
+### തുടക്കം — എല്ലാത്തിനെയും ബന്ധിപ്പിക്കുന്ന ആഗോള ചട്ടക്കൂട്
 
-A I Risk Periodic Table (Session 4), O W A S P Top 10 (Session 5), Governance Cycle (Session 2) ஆகியவற்றை நீங்கள் கற்றுக்கொண்டீர்கள். இப்போது global standards க்கு அவற்றை connect ചെയ്യാൻும் framework ஐ நீங்கள் encounter செய்கிறீர்கள்: the N I S T A I Risk Management Framework.
+നിങ്ങൾ A I Risk Periodic Table (സെഷൻ 4), O W A S P Top 10 (സെഷൻ 5), കൂടാതെ ഗവേണൻസ് സൈക്കിൾ (സെഷൻ 2) എന്നിവ പഠിച്ചു കഴിഞ്ഞു. ഇപ്പോൾ അവയെ ആഗോള മാനദണ്ഡങ്ങളുമായി ബന്ധിപ്പിക്കുന്ന ഏറ്റവും പ്രധാനപ്പെട്ട ചട്ടക്കൂടിലേക്ക് നിങ്ങൾ കടക്കുന്നു: N I S T A I Risk Management Framework അഥവാ N I S T A I R M F.
 
-N I S T A I RMF എൻ്റെபது US standard — National Institute of Standards and Technology-ஆல் developed. Organisations A I risks govern ചെയ്യാൻ use ചെയ്യാൻும் strategic architecture provide செய்கிறது. Quintuple framework N I S T A I RMF-ன் principles operational architecture வழியாக implement செய்கிறது.
+അമേരിക്കൻ നാഷണൽ ഇൻസ്റ്റിറ്റ്യൂട്ട് ഓഫ് സ്റ്റാൻഡേർഡ്സ് ആൻഡ് ടെക്നോളജി വികസിപ്പിച്ചെടുത്ത ആഗോള നിലവാരമുള്ള മാനദണ്ഡമാണിത്. A I റിസ്കുകൾ നിയന്ത്രിക്കാൻ സ്ഥാപനങ്ങൾ ഉപയോഗിക്കുന്ന തന്ത്രപ്രധാനമായ ആർക്കിടെക്ചർ ഇത് നൽകുന്നു. ക്വിന്റപ്പിൾ ചട്ടക്കൂട് N I S T തത്വങ്ങളെ കൃത്യമായ പ്രവർത്തന ആർക്കിടെക്ചറിലൂടെ പ്രാവർത്തികമാക്കുകയാണ് ചെയ്യുന്നത്.
 
-Connection coincidental இல்லை. Governance Cycle-ன் five stages N I S T-ன் four functions உடன் maps. Periodic Table-ன் risk categories N I S T-ன் risk classification உடன் align. O W A S P vulnerabilities N I S T-ன் MEASURE function உடன் maps. N I S T A I RMF ஐப் புரிந்துகொள்வது എൻ്റെபது Quintuple framework global governance landscape க்கு connect ചെയ്യാൻும் விதம் புரிந்துகொள்வது.
+ഈ ബന്ധം യാദൃശ്ചികമല്ല. ഗവേണൻസ് സൈക്കിളിലെ അഞ്ച് ഘട്ടങ്ങൾ N I S T-യുടെ നാല് പ്രധാന പ്രവർത്തനങ്ങളുമായി പൊരുത്തപ്പെടുന്നു. പീരിയോഡിക് ടേബിളിലെ റിസ്ക് കാറ്റഗറികൾ N I S T റിസ്ക് വർഗ്ഗീകരണവുമായി യോജിക്കുന്നു. O W A S P സുരക്ഷാ വിടവുകൾ N I S T-യുടെ MEASURE എന്ന ഘട്ടത്തിലേക്ക് മാപ്പ് ചെയ്യപ്പെടുന്നു. N I S T A I R M F മനസ്സിലാക്കുക എന്നാൽ ക്വിന്റപ്പിൾ ചട്ടക്കൂട് എങ്ങനെ ആഗോള ഗവേണൻസ് രംഗവുമായി ബന്ധപ്പെട്ടിരിക്കുന്നു എന്ന് മനസ്സിലാക്കുകയാണ്.
 
-### The Four N I S T Functions
+### നാല് പ്രധാന N I S T പ്രവർത്തനങ്ങൾ
 
-N I S T A I RMF four core functions வழியாக operate செய்கிறது, ஒவ்வொன்றும் subcategories உடன்:
+നാല് കാതൽ പ്രവർത്തനങ്ങളിലൂടെയാണ് N I S T A I R M F പ്രവർത്തിക്കുന്നത്:
 
-**GOVERN (Govern) — Establishing Governance Foundations**
-GOVERN organisation's risk management policies, processes, governance structures A I systems க்காக establish செய்கிறது. இது include செய்கிறது:
+**GOVERN (ഭരണം) — ഗവേണൻസ് അടിത്തറ സ്ഥാപിക്കൽ**  
+A I സിസ്റ്റങ്ങൾക്കായുള്ള റിസ്ക് മാനേജ്മെന്റ് നയങ്ങളും പ്രക്രിയകളും ഭരണപരമായ ഘടനയും GOVERN സ്ഥാപിക്കുന്നു. ഇതിൽ ഉൾപ്പെടുന്നവ:
 
-- **GOVERN-1: Roles and Responsibilities** — Organisation across A I risk management accountability assigning. Risk എന്ത് உடையது? Mitigate ചെയ്യാൻ authority யாருக்கு?
-- **GOVERN-2: Policies and Procedures** — A I development, deployment, use க்கான policies establish. What is allowed? What is prohibited?
-- **GOVERN-3: Risk Management Strategy** — A I risk management-ன் overall approach defining. What framework? What severity thresholds? What escalation paths?
-- **GOVERN-4: Culture and Training** — A I risk around organisational culture competence building. People risks recognise ചെയ്യാൻ trained ஆகிறார்களா?
+- **GOVERN-1: റോളുകളും ഉത്തരവാദിത്തങ്ങളും** — സ്ഥാപനത്തിലുടനീളം A I റിസ്ക് മാനേജ്മെന്റിൻ്റെ ഉത്തരവാദിത്തം കൃത്യമായി നിശ്ചയിക്കുക. റിസ്കിൻ്റെ ഉടമസ്ഥൻ ആരാണ്? അത് ലഘൂകരിക്കാൻ ആർക്കാണ് അധികാരമുള്ളത്?
+- **GOVERN-2: നയങ്ങളും നടപടിക്രമങ്ങളും** — A I വികസനത്തിനും വിന്യാസത്തിനുമുള്ള നയങ്ങൾ ഉണ്ടാക്കുക. എന്തിനൊക്കെയാണ് അനുമതിയുള്ളത്? എന്തിനൊക്കെയാണ് വിലക്കുള്ളത്?
+- **GOVERN-3: റിസ്ക് മാനേജ്മെന്റ് സ്ട്രാറ്റജി** — സ്ഥാപനത്തിൻ്റെ മൊത്തത്തിലുള്ള സമീപനം നിർവ്വചിക്കുക. ഏത് ചട്ടക്കൂട്? ഏത് തീവ്രതാ പരിധികൾ?
+- **GOVERN-4: സംസ്കാരവും പരിശീലനവും** — ജീവനക്കാരിൽ റിസ്ക് തിരിച്ചറിയാനുള്ള അവബോധവും കഴിവും വളർത്തുക.
 
-Governance Cycle-ல், GOVERN Plan stage-ன் pehla activity — defining purpose, assigning accountability, governance prerequisites establishing any Draft create ചെയ്യാൻ முடியும் முன்.
+ഗവേണൻസ് സൈക്കിളിൽ, പ്ലാൻ ഘട്ടത്തിലെ ആദ്യ പ്രവർത്തനമാണ് GOVERN — ലക്ഷ്യങ്ങൾ നിർവചിക്കുക, ഉത്തരവാദിത്തങ്ങൾ നൽകുക, ഡ്രാഫ്റ്റ് ഉണ്ടാക്കുന്നതിന് മുൻപ് തന്നെ അടിസ്ഥാന ഗവേണൻസ് ഉറപ്പാക്കുക.
 
-**MAP (Map) — Identifying and Classifying Risks**
-MAP context aur context-dependent factors based A I risks identify செய்து classify செய்கிறது. இது include செய்கிறது:
+**MAP (മാപ്പ്) — റിസ്കുകൾ തിരിച്ചറിയലും തരംതിരിക്കലും**  
+സാഹചര്യങ്ങളെയും പശ്ചാത്തലത്തെയും അടിസ്ഥാനമാക്കി A I റിസ്കുകളെ MAP തിരിച്ചറിയുന്നു. ഇതിൽ ഉൾപ്പെടുന്നവ:
 
-- **MAP-1: Context** — A I system-ன் intended use, users, impact defining. Yeh system എന്ത് ചെയ്യാൻ வேண்டும்? யாருக்காக?
-- **MAP-2: Risk Identification** — A I system development மற்றும் use-லிருந்து potential risks identifying. What could go wrong?
-- **MAP-3: Risk Classification** — Severity மற்றும் likelihood ஆல் risks classifying. How bad? How likely?
+- **MAP-1: സന്ദർഭം (Context)** — A I സിസ്റ്റത്തിൻ്റെ ഉദ്ദേശ്യം, ഉപയോക്താക്കൾ, ആഘാതം എന്നിവ നിർവ്വചിക്കുക.
+- **MAP-2: റിസ്ക് തിരിച്ചറിയൽ** — സിസ്റ്റം വികസനത്തിൽ നിന്നും ഉപയോഗത്തിൽ നിന്നും ഉണ്ടാകാവുന്ന അപകടസാധ്യതകൾ കണ്ടെത്തുക.
+- **MAP-3: റിസ്ക് തരംതിരിക്കൽ** — തീവ്രതയും സംഭവ്യതയും അടിസ്ഥാനമാക്കി റിസ്കുകൾ വർഗ്ഗീകരിക്കുക.
 
-Governance Cycle-ல், MAP Draft stage-ன் risk classification component — action A I Risk Periodic Table உடன் cross-referencing, identify செய்கிறது ഏത് risks yeh action implicates மற்றும் severity എന്ത്.
+ഗവേണൻസ് സൈക്കിളിൽ, ഡ്രാഫ്റ്റ് ഘട്ടത്തിലെ റിസ്ക് വർഗ്ഗീകരണ ഘടകമാണ് MAP — പീരിയോഡിക് ടേബിളുമായി താരതമ്യം ചെയ്ത് റിസ്കുകളുടെ സ്വഭാവം തിട്ടപ്പെടുത്തുക.
 
-**MEASURE (Measure) — Quantifying and Evaluating Risks**
-MEASURE identified risks quantify செய்கிறது மற்றும் their severity evaluate செய்கிறது. இது include செய்கிறது:
+**MEASURE (അളക്കൽ) — റിസ്കുകൾ വിലയിരുത്തലും അളക്കലും**  
+തിരിച്ചറിഞ്ഞ റിസ്കുകളെ കൃത്യമായി അളക്കുകയും അവയുടെ ആഘാതം വിലയിരുത്തുകയും ചെയ്യുന്നു. ഇതിൽ ഉൾപ്പെടുന്നവ:
 
-- **MEASURE-1: Measurement** — Risk factors, likelihood, impact quantifying. What are the numbers?
-- **MEASURE-2: Evaluation** — Identified risks severity evaluating. Yeh risk acceptable ஆகிறதா?
+- **MEASURE-1: മെഷർമെന്റ്** — അപകടസാധ്യത ഘടകങ്ങളെയും സംഭവ്യതകളെയും സംഖ്യാപരമായി അളക്കുക.
+- **MEASURE-2: ഇവാല്യുവേഷൻ** — റിസ്കിൻ്റെ തീവ്രത സ്വീകാര്യമാണോ എന്ന് വിലയിരുത്തുക.
 
-Governance Cycle-ல், MEASURE do stages spans: Approve stage-ன் threshold check (is this action within its class's governance bar?) மற்றும் Execute & Monitor stage-ன் real-time monitoring (parameters within bounds execution-ல் ஆகின்றனவா?).
+ഗവേണൻസ് സൈക്കിളിൽ, MEASURE രണ്ട് ഘട്ടങ്ങളിലായി വരുന്നു: അപ്രൂവ് ഘട്ടത്തിലെ ത്രെഷോൾഡ് പരിശോധന, എക്സിക്യൂട്ട് ഘട്ടത്തിലെ തത്സമയ നിരീക്ഷണം.
 
-**MANAGE (Manage) — Mitigating and Monitoring Risks**
-MANAGE risk treatments implement செய்கிறது, effectiveness monitor செய்கிறது, governance time-നെ maintain செய்கிறது. இது include செய்கிறது:
+**MANAGE (മാനേജ്) — റിസ്ക് ലഘൂകരണവും നിരീക്ഷണവും**  
+റിസ്ക് ലഘൂകരണ മാർഗ്ഗങ്ങൾ നടപ്പിലാക്കുകയും കാലക്രമേണ കാര്യക്ഷമത നിലനിർത്തുകയും ചെയ്യുന്നു. ഇതിൽ ഉൾപ്പെടുന്നവ:
 
-- **MANAGE-1: Risk Treatment** — Identified risks mitigation measures implementing. What are we doing about it?
-- **MANAGE-2: Monitoring** — A I system performance மற்றும் risk factors continuously monitoring. Yeh kaam kar raha hai?
-- **MANAGE-3: Revision** — Monitoring results based risk management measures revising. Kya badalna chahiye?
+- **MANAGE-1: റിസ്ക് ട്രീറ്റ്‌മെന്റ്** — കണ്ടെത്തിയ റിസ്കുകൾക്ക് പരിഹാരങ്ങൾ നടപ്പിലാക്കുക.
+- **MANAGE-2: മോണിറ്ററിംഗ്** — സിസ്റ്റം പ്രകടനവും റിസ്ക് ഘടകങ്ങളും നിരന്തരം നിരീക്ഷിക്കുക.
+- **MANAGE-3: റിവിഷൻ** — നിരീക്ഷണ ഫലങ്ങളുടെ അടിസ്ഥാനത്തിൽ നടപടികൾ പരിഷ്കരിക്കുക.
 
-Governance Cycle-ல், MANAGE full post-approval pipeline: execution monitoring உடன், retrospective audit, next cycle feed ചെയ്യാൻும் learning.
+ഗവേണൻസ് സൈക്കിളിൽ, അപ്രൂവലിന് ശേഷമുള്ള സമ്പൂർണ്ണ പൈപ്പ്‌ലൈനാണ് MANAGE: നിരീക്ഷണത്തോടെയുള്ള പ്രവർത്തനം, ഓഡിറ്റ്, അടുത്ത സൈക്കിളിലേക്കുള്ള പഠനം.
 
-### The GOVERN-MAP-MEASURE-MANAGE Loop
+### GOVERN-MAP-MEASURE-MANAGE ലൂപ്പ്
 
-N I S T A I RMF linear sequence അല്ല. இது loop — GOVERN MAP inform செய்கிறது, MAP MEASURE inform செய்கிறது, MEASURE MANAGE inform செய்கிறது, MANAGE GOVERN-க்கு back feed செய்கிறது. Loop continuously operate செய்கிறது, once അല്ല.
+N I S T A I R M F ഒരൊറ്റ രേഖീയ പ്രക്രിയയല്ല. അതൊരു ചാക്രിക ലൂപ്പാണ് — GOVERN എന്നത് MAP-ന് അടിത്തറയാകുന്നു, MAP എന്നത് MEASURE-ലേക്ക് നയിക്കുന്നു, MEASURE എന്നത് MANAGE-ലേക്ക് നയിക്കുന്നു, MANAGE വീണ്ടും GOVERN-ലേക്ക് വിവരങ്ങൾ നൽകുന്നു. ഈ ലൂപ്പ് തുടർച്ചയായി പ്രവർത്തിക്കുന്നു.
 
-Quintuple Governance Cycle yeh loop implement செய்கிறது:
+ക്വിന്റപ്പിൾ ഗവേണൻസ് സൈക്കിൾ ഈ ലൂപ്പിനെ പ്രാവർത്തികമാക്കുന്നു:
 
-1. **GOVERN → Stage 1 (Draft) prerequisites:** Governance policies aur accountability Drafts create ചെയ്യാൻ முடியும் முன் exist ஆக வேண்டும்.
-2. **MAP → Stage 1 (Draft) risk classification:** Draft Periodic Table பயன்படுத்தி risks classify ചെയ്യാൻ வேண்டும்.
-3. **MEASURE → Stage 2 (Approve) + Stage 3 (Execute & Monitor):** Approval thresholds checked ஆகின்றன, real-time monitoring parameters validates செய்கிறது.
-4. **MANAGE → Stages 3, 4, 5 (Execute & Monitor, Audit, Learn):** Execution, audit, learning risk treatment pipeline complete செய்கிறது.
+1. **GOVERN → ഘട്ടം 1 (ഡ്രാഫ്റ്റ്) മുൻവ്യവസ്ഥകൾ:** നയങ്ങളും ഉത്തരവാദിത്തങ്ങളും ഉണ്ടെങ്കിൽ മാത്രമേ ഡ്രാഫ്റ്റ് നിർമ്മിക്കാൻ സാധിക്കൂ.
+2. **MAP → ഘട്ടം 1 റിസ്ക് ക്ലാസിഫിക്കേഷൻ:** പീരിയോഡിക് ടേബിൾ ഉപയോഗിച്ച് ഡ്രാഫ്റ്റിലെ റിസ്കുകൾ മാപ്പ് ചെയ്യുന്നു.
+3. **MEASURE → ഘട്ടം 2 (അപ്രൂവ്) + ഘട്ടം 3 (എക്സിക്യൂട്ട് & മോണിറ്റർ):** അപ്രൂവൽ പരിധികൾ പരിശോധിക്കുകയും പാരാമീറ്ററുകൾ തത്സമയം ഉറപ്പാക്കുകയും ചെയ്യുന്നു.
+4. **MANAGE → ഘട്ടങ്ങൾ 3, 4, 5 (എക്സിക്യൂട്ട്, ഓഡിറ്റ്, ലേൺ):** റിസ്ക് ലഘൂകരണവും തിരുത്തലുകളും പൂർത്തിയാക്കുന്നു.
 
-[BRANCH: "GOVERN ஏன் முதலில் வருகிறது? Risks ஐ measuring செய்யத் தொடங்க முடியாதா?"]
+[BRANCH: "GOVERN എന്തുകൊണ്ടാണ് ആദ്യം വരുന്നത്? നേരിട്ട് റിസ്കുകൾ അളന്നു തുടങ്ങിയാൽ പോരെ?"]
 → Alternative 1: Analogy
 
-### N I S T A I RMF and the Periodic Table
+### N I S T A I R M F ഉം പീരിയോഡിക് ടേബിളും
 
-N I S T A I RMF-ன் risk classification Periodic Table-ன் severity levels உடன் align:
+N I S T റിസ്ക് തരംതിരിവ് പീരിയോഡിക് ടേബിളിന്റെ തീവ്രതാ തലങ്ങളുമായി നേരിട്ട് യോജിക്കുന്നു:
 
-| N I S T Classification | Periodic Table Level | Description |
-|---|---|---|
-| High | S4-S5 | Significant to catastrophic harm potential |
-| Medium | S3 | Moderate harm potential |
-| Low | S1-S2 | Minor to negligible harm potential |
+> *(ഓഡിയോ വിവരണം)*: N I S T ഹൈ റിസ്ക് പീരിയോഡിക് ടേബിളിലെ S4, S5 ലെവലുകളുമായി പൊരുത്തപ്പെടുന്നു — വലിയ നാശനഷ്ട സാധ്യതകൾ. N I S T മീഡിയം റിസ്ക് S3 ലെവലുമായി പൊരുത്തപ്പെടുന്നു — മിതമായ ആഘാതം. N I S T ലോ റിസ്ക് S1, S2 ലെവലുകളുമായി പൊരുത്തപ്പെടുന്നു — നിസ്സാരമായ ആഘാതം.
 
-N I S T-ன் high-risk classification Periodic Table-ல் S4 மற்றும் S5 உடன் correspond ஆகிறது. N I S T-ன் medium-risk classification S3 உடன் correspond ஆகிறது. N I S T-ன் low-risk classification S1 மற்றும் S2 உடன் correspond ஆகிறது.
+ടയർ 2 ബിരുദധാരിയുടെ ചിട്ട: ഒരു വിന്യാസം N I S T പ്രകാരം "ഹൈ-റിസ്ക്" ആണെങ്കിൽ, പീരിയോഡിക് ടേബിളിലെ S4 അല്ലെങ്കിൽ S5 റിസ്കുകൾ അവിടെ നിലനിൽക്കുന്നുണ്ടെന്നും ഗവേണൻസ് സൈക്കിൾ വഴിയുള്ള കർശന നിയന്ത്രണം ആവശ്യമാണെന്നും ഉടൻ തിരിച്ചറിയണം.
 
-Tier 2 graduate's discipline: deployment N I S T-ன் under "high-risk" എൻ്റെறு classified ஆனால், Periodic Table-லிருந்து S4 மற்றும் S5 risks present എൻ്റെறு நீங்கள் immediately தெரிந்துகொள்கிறீர்கள் மற்றும் Governance Cycle-லிருந்து governance mechanisms require ചെയ്യുന്നു.
+### N I S T A I R M F ഉം O W A S P ഉം
 
-### N I S T A I RMF and O W A S P
+O W A S P Top 10 സുരക്ഷാ വിടവുകൾ N I S T-യുടെ MEASURE, MANAGE ഘട്ടങ്ങളിലേക്ക് മാപ്പ് ചെയ്യുന്നു:
 
-O W A S P Top 10 for L L M Applications N I S T A I RMF-ன் MEASURE மற்றும் MANAGE functions உடன் maps:
+**LLM01 (Prompt Injection) → MAP-2 (റിസ്ക് തിരിച്ചറിയൽ) + MEASURE-1 (അളക്കൽ)**  
+പ്രോംപ്റ്റ് ഇൻജക്ഷൻ MAP ഘട്ടത്തിൽ തിരിച്ചറിയുകയും MEASURE ഘട്ടത്തിൽ അതിൻ്റെ ആഘാതം അളക്കുകയും ചെയ്യുന്നു.
 
-**LLM01 (Prompt Injection) → MAP-2 (Risk Identification) + MEASURE-1 (Measurement)**
-Prompt injection MAP-ல் risk എൻ്റെறு identified ஆகிறது MEASURE-ல் quantified ஆகிறது.
+**LLM02 (Sensitive Information Disclosure) → MAP-2 + MEASURE-1**  
+വിവര ചോർച്ചാ സാധ്യത കണ്ടെത്തുകയും അളക്കുകയും ചെയ്യുന്നു.
 
-**LLM02 (Sensitive Information Disclosure) → MAP-2 + MEASURE-1**
-Sensitive information disclosure identified மற்றும் quantified.
+**LLM06 (Excessive Agency) → GOVERN-1 (റോളുകളും ഉത്തരവാദിത്തങ്ങളും) + MANAGE-1 (റിസ്ക് ട്രീറ്റ്‌മെന്റ്)**  
+അമിതാധികാരം എന്നത് ഒരു ഗവേണൻസ് പരാജയമാണ് — അധികാര പരിധികൾ കൃത്യമായി നിശ്ചയിക്കാത്തതാണ് കാരണം. T A P ടയേർഡ് അതോറിറ്റി നടപ്പിലാക്കുകയാണ് ഇതിൻ്റെ ട്രീറ്റ്‌മെന്റ്.
 
-**LLM06 (Excessive Agency) → GOVERN-1 (Roles and Responsibilities) + MANAGE-1 (Risk Treatment)**
-Excessive agency governance failure — roles aur authority boundaries properly defined இல்லை. Risk treatment TAP tiered authority implement ചെയ്യാൻ involve ஆகிறது.
+**LLM10 (Unbounded Consumption) → MANAGE-2 (മോണിറ്ററിംഗ്)**  
+വിഭവ വിനിയോഗം നിരന്തരം നിരീക്ഷിക്കുന്നതിലൂടെ ഇത് പരിഹരിക്കപ്പെടുന്നു.
 
-**LLM10 (Unbounded Consumption) → MANAGE-2 (Monitoring)**
-Unbounded consumption resource consumption continuous monitoring வழியாக addressed.
+### N I S T A I R M F വേർഷൻ 1.0 ഉം 2.0 ഉം
 
-### N I S T A I RMF 1.0 vs. 2.0
+N I S T വേർഷൻ 1.0 പുറത്തിറക്കിക്കഴിഞ്ഞു, വേർഷൻ 2.0 വികസനത്തിലാണ്. വേർഷൻ 2.0 പ്രധാനമായും ശ്രദ്ധ കേന്ദ്രീകരിക്കുന്നത്:
 
-N I S T A I RMF-ன் version 1.0 released செய்தது. Version 2.0 development-ல் உள்ளது. v2.0-க்கான key areas of focus:
+- A I ലൈഫ് സൈക്കിൾ ഇന്റഗ്രേഷൻ കൂടുതൽ ശക്തമാക്കുക
+- ജനറേറ്റീവ് A I റിസ്കുകൾക്ക് കൂടുതൽ വ്യക്തത നൽകുക
+- കൃത്യമായ മെട്രിക്സുകളും അളവുകോലുകളും നൽകുക
+- സപ്ലൈ ചെയിൻ റിസ്കുകളുടെ മേൽനോട്ടം കർശനമാക്കുക
 
-- A I system lifecycle integration-ல் Enhanced guidance
-- Generative A I risks-ன் Expanded treatment
-- Metrics மற்றும் measurement approaches Improved
-- Supply chain risks-ன் Strengthened governance
-
-Tier 2 graduate இரண்டு versions பற்றியும் aware ஆக இருக்க வேண்டும் — current operational use-க்கு v1.0 மற்றும் anticipatory governance-க்கு v2.0.
-
-[BRANCH: "N I S T A I RMF E U A I Act-നെ relate செய்கிறது எப்படி? Yeh competing frameworks?"]
+[BRANCH: "N I S T A I R M F ഉം E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? അവ പരസ്പരം മത്സരിക്കുന്നവയാണോ?"]
 → Alternative 2: ELI5
 
-### Enterprise Case Study — Banking Sector Alignment
+### എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — ബാങ്കിംഗ് മേഖലയിലെ N I S T പ്രയോഗം
 
-480 കോടി രൂപ NBFC-ஆல் அதன் A I credit scoring deployment-க்கு N I S T A I RMF alignment implement செய்யப்பட்டது. Implementation four-function loop follow செய்தது:
+₹480 കോടിയുടെ ഒരു ധനകാര്യ സ്ഥാപനം (N B F C) തങ്ങളുടെ A I ക്രെഡിറ്റ് സ്കോറിംഗിൽ N I S T ചട്ടക്കൂട് പ്രയോഗിച്ചു:
 
-**GOVERN:** Board A I governance policy approved செய்தது. C T O-க்கு A I risk management accountability assign செய்யப்பட்டது. Cross-functional representation உடன் risk committee established ஆனது. Staff A I risk recognition பற்றி training receive செய்தனர்.
+**GOVERN:** ബോർഡ് ഒരു A I ഗവേണൻസ് നയം അംഗീകരിച്ചു. C T O-യ്ക്ക് റിസ്ക് മാനേജ്മെൻ്റ് ചുമതല നൽകി. ജീവനക്കാർക്ക് റിസ്ക് പരിശീലനം നൽകി.
 
-**MAP:** A I credit scoring system Periodic Table-க்கு mapped செய்யப்பட்டது. G-1 (Biased Adjudication, S4) மற்றும் H-3 (Human Oversight Ineffectiveness, S4) primary risks എൻ്റെறு identified ஆகின்றன.
+**MAP:** സിസ്റ്റത്തെ പീരിയോഡിക് ടേബിളിലേക്ക് മാപ്പ് ചെയ്തു. G-1 (പക്ഷപാതപരമായ തീരുമാനം, S4), H-3 (മനുഷ്യ മേൽനോട്ട പരാജയം, S4) എന്നിവ പ്രധാന റിസ്കുകളായി കണ്ടെത്തി.
 
-**MEASURE:** Risks quantified — demographic skew acceptable threshold 8% above measured. Human oversight effectiveness 30% measured (only 30% of A I recommendations genuine review receive செய்தன).
+**MEASURE:** റിസ്കുകൾ അളന്നു — ജനസംഖ്യാപരമായ പക്ഷപാതം സ്വീകാര്യമായ പരിധിയേക്കാൾ 8% കൂടുതലാണെന്ന് കണ്ടെത്തി. മനുഷ്യ മേൽനോട്ടം 30% മാത്രമാണെന്നും കണ്ടെത്തി.
 
-**MANAGE:** Risk treatment implemented — demographic bias testing model evaluation-ல் add செய்யப்பட்டது. Human review gates ₹5 lakh above அனைத்து credit decisions-ലേക്ക്ம் established. Continuous monitoring deployed bias metrics மற்றும் review effectiveness both track ചെയ്യാൻ.
+**MANAGE:** മോഡൽ മൂല്യനിർണ്ണയത്തിൽ ബയാസ് ടെസ്റ്റിംഗ് ചേർത്തു. ₹5 ലക്ഷത്തിന് മുകളിലുള്ള വായ്പകൾക്ക് നിർബന്ധിത മനുഷ്യ പരിശോധന ഏർപ്പെടുത്തി. നിരന്തരമായ മോണിറ്ററിംഗ് ഏർപ്പെടുത്തി.
 
-Implementation six months-ലേക്ക്ள் biased adjudication incidents 40% reduction produce செய்தது. N I S T alignment compliance exercise மட்டும் இல்லை — அது effective A I governance-ன் operational foundation.
+ആറുമാസത്തിനുള്ളിൽ പക്ഷപാതപരമായ തീരുമാനങ്ങളിൽ 40% കുറവുണ്ടായി. N I S T വെറുമൊരു ചട്ടപ്പടിയായ പരിശോധനയല്ല, മറിച്ച് കാര്യക്ഷമമായ പ്രവർത്തന അടിത്തറയാണെന്ന് ഇത് തെളിയിച്ചു.
 
-[BRANCH: "எங்கள் organisation US-ல் இல்லை എൻ്റെறால்? N I S T A I RMF இன்னும் apply ஆகிறதா?"]
+[BRANCH: "നമ്മുടെ സ്ഥാപനം അമേരിക്കയിലല്ലെങ്കിൽ N I S T പ്രസക്തമാണോ?"]
 → Alternative 3: Examples
 
-### Capstone Contribution — V1 N I S T A I RMF Alignment Map
+### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 N I S T അലൈൻമെന്റ് മാപ്പ്
 
-ഈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-க்கு contribute செய்கிறது. V1 artefact-க்கு your N I S T A I RMF alignment map தேவை.
+ഈ സെഷൻ നിങ്ങളുടെ V1 A I റിസ്ക് രജിസ്റ്റർ ഡ്രാഫ്റ്റിലേക്ക് N I S T അലൈൻമെന്റ് മാപ്പ് നൽകാൻ സഹായിക്കുന്നു.
 
-Today's Hour 3 work: your chosen deployment context-க்கான N I S T A I RMF alignment map create செய்க. four N I S T functions-ல் ஒவ்வொன்றிற்கும், specify செய்க உங்கள் deployment ஒவ்வொரு subcategory-നെ address செய்கிறது எப்படி. பின் உங்கள் N I S T alignment-ல் three highest-priority gaps identify செய்க.
+ഇന്നത്തെ പ്രവർത്തനം: നിങ്ങളുടെ വിന്യാസത്തിനായി നാല് N I S T ഘട്ടങ്ങളും എങ്ങനെ നടപ്പിലാക്കുന്നു എന്ന് വ്യക്തമാക്കുക. നിങ്ങളുടെ അലൈൻമെന്റിലെ ഏറ്റവും ഉയർന്ന മൂന്ന് വിടവുകൾ കണ്ടെത്തുക.
 
-### ഉപസംഹാരം — Session 7-க்கு முன் சிந்திக்க
+### ഉപസംഹാരം — സെഷൻ 7-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-Session 7 E U A I Act-ஐக் கற்பிக்கும் — European Union-ல் A I deployments-க்கு legal obligations create ചെയ്യാൻும் regulatory framework.
+സെഷൻ 7 E U A I Act പഠിപ്പിക്കുന്നു — യൂറോപ്യൻ യൂണിയനിലെ A I വിന്യാസങ്ങൾക്ക് നിയമപരമായ ബാധ്യതകൾ സൃഷ്ടിക്കുന്ന ചട്ടക്കൂട്.
 
-மூன்று questions புரிதலுக்காக:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. GOVERN MAP-க்கு முன் happen ஏன் தேவை?
-2. N I S T A I RMF loop Quintuple Governance Cycle-லிருந்து எப்படி differ ஆகிறது?
-3. N I S T-ன் high-risk classification மற்றும் Periodic Table-ன் S4-S5 levels இடையே relationship എന്ത്?
+1. MAP-ന് മുൻപ് GOVERN നടപ്പിലാക്കേണ്ടത് എന്തുകൊണ്ട്?
+2. N I S T ലൂപ്പും ക്വിന്റപ്പിൾ ഗവേണൻസ് സൈക്കിളും തമ്മിലുള്ള ബന്ധം എന്താണ്?
+3. N I S T ഹൈ-റിസ്കും പീരിയോഡിക് ടേബിളിലെ S4, S5 തലങ്ങളും തമ്മിലുള്ള ബന്ധം എന്താണ്?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "GOVERN ஏன் முதலில் வருகிறது? Risks ஐ measuring செய்யத் தொடங்க முடியாதா?"
-> **Purpose:** governance foundations risk measurement முன் வர வேண்டும் എൻ്റെறு விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "GOVERN എന്തുകൊണ്ടാണ് ആദ്യം വരുന്നത്? നേരിട്ട് റിസ്കുകൾ അളന്നു തുടങ്ങിയാൽ പോരെ?"  
+> **ലക്ഷ്യം:** അടിസ്ഥാനപരമായ ഗവേണൻസ് എന്തുകൊണ്ട് റിസ്ക് മെഷർമെന്റിന് മുൻപ് വരണമെന്ന് വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-House build செய்வது போல நினைத்துப் பாருங்கள். Foundation built ചെയ്യാൻாத முன் rooms measuring மற்றும் furniture planning ചെയ്യാൻ உங்களால் முடியும். ஆனால் foundation இல்லாமல், measurements matter இல்லை — walls stand ஆகாது, roof stay up ஆகாது, furniture just floor across slide ചെയ്യാൻும்.
+ഒരു വീട് പണിയുന്നതുപോലെ ഇതിനെ കാണുക. അടിത്തറ പണിയുന്നതിന് മുൻപ് മുറികളുടെ നീളവും വീതിയും അളക്കാനും ഫർണിച്ചർ പ്ലാൻ ചെയ്യാനും തുടങ്ങിയാൽ എന്തുസംഭവിക്കും? അടിത്തറയില്ലെങ്കിൽ ചുവരുകൾ നിൽക്കില്ല, മേൽക്കൂര നിലംപൊത്തും, ഫർണിച്ചറുകൾ മണ്ണിലേക്ക് താഴുകയും ചെയ്യും.
 
-GOVERN foundation ஆகும். அது establish செய்கிறது யார் responsible, policies എന്ത്, risk management எப்படி works എൻ്റെறு நீங்கள் anything measuring செய்யத் தொடங்குவதற்கு முன். GOVERN இல்லாமல், உங்கள் risk measurements just numbers space-ல் floating — accountability, action, consequences உடன் connect ചെയ്യാൻாது.
+GOVERN ആണ് അടിത്തറ. നിങ്ങൾ എന്തെങ്കിലും അളക്കാൻ തുടങ്ങുന്നതിന് മുൻപ് ആർക്കാണ് ഉത്തരവാദിത്തം, എന്തൊക്കെയാണ് നയങ്ങൾ, റിസ്ക് മാനേജ്മെന്റ് എങ്ങനെ പ്രവർത്തിക്കണം എന്ന് GOVERN നിശ്ചയിക്കുന്നു. GOVERN ഇല്ലാതെ നടത്തുന്ന അളവുകൾ അന്തരീക്ഷത്തിൽ നിൽക്കുന്ന വെറും സംഖ്യകൾ മാത്രമാണ് — അവയ്ക്ക് അധികാരവുമായോ പ്രവർത്തനവുമായോ യാതൊരു ബന്ധവുമുണ്ടാകില്ല.
 
-GOVERN skip செய்து MAP வெறும் jump செய்தால் എന്ത് happen ஆகிறது: risk identify செய்கிறீர்கள், ஆனால் no one owns it. Risk measure செய்கிறீர்கள், ஆனால் no one mitigate ചെയ്യാൻ authority உள்ளது. Risk manage செய்கிறீர்கள், ஆனால் management worked എൻ്റെறால் no one accountable.
+GOVERN ഒഴിവാക്കി നേരിട്ട് MAP ലേക്ക് പോയാൽ സംഭവിക്കുന്നത് ഇതാണ്: നിങ്ങൾ ഒരു റിസ്ക് കണ്ടെത്തും, പക്ഷെ അതിന് ഉത്തരവാദി ആരുമില്ല. റിസ്ക് നിങ്ങൾ അളക്കും, പക്ഷെ അത് പരിഹരിക്കാൻ ആർക്കും അധികാരമില്ല.
 
-GOVERN ensure செய்கிறது நீங்கள் identify, measure, manage risks ചെയ്യാൻும் போது, someone each step-க்கு responsible. Roles assigned. Policies clear. Accountability chain unbroken.
-
-Quintuple Governance Cycle-ல், Yehi liye Stage 1 (Draft) Draft create ചെയ്യാൻ முடியும் முன் governance policies exist ஆக require செய்கிறது. Action-க்கான governance rules defined ஆகாத வரை நீங்கள் draft an action ചെയ്യാൻ முடியாது. Governance foundation operational activity முன் வர வேண்டும்.
-
-Yeh N I S T-ன் opinion மட்டும் இல்லை. Yeh any effective governance system-ன் structure — corporate governance, government regulation, A I risk management. Foundations first. Measurement second. Action third.
+അതുകൊണ്ടാണ് അടിത്തറ ആദ്യം നിർമ്മിക്കുന്നത്. ആദ്യം ഭരണ അടിത്തറ, രണ്ടാമത് അളക്കൽ, മൂന്നാമത് നടപടി.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "N I S T A I RMF E U A I Act-നെ relate செய்கிறது எப்படி? Yeh competing frameworks?"
-> **Purpose:** N I S T மற்றும் E U A I Act relationship plain language-ல் விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "N I S T A I R M F ഉം E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? അവ പരസ്പരം മത്സരിക്കുന്നവയാണോ?"  
+> **ലക്ഷ്യം:** N I S T ഉം E U A I ആക്ടും തമ്മിലുള്ള ബന്ധം ലളിതമായി വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Okay, இப்படி நினைத்துப் பாருங்கள். N I S T A I RMF recipe book போல உள்ளது — safe cook எப்படி செய்வது എൻ്റെறு அது உங்களுக்குச் சொல்கிறது. E U A I Act health inspection போல உள்ளது — legal serve എന്ത്, അല്ല എന്ത് എൻ്റെறு அது உங்களுக்குச் சொல்கிறது.
+ഇങ്ങനെ ചിന്തിക്കുക: N I S T എന്നത് ഒരു പാചകക്കുറിപ്പ് പുസ്തകം പോലെയാണ് — സുരക്ഷിതമായി എങ്ങനെ ഭക്ഷണം പാകം ചെയ്യണമെന്ന് അത് പറഞ്ഞുതരുന്നു. എന്നാൽ E U A I ആക്ട് എന്നത് ഒരു ഹെൽത്ത് ഇൻസ്പെക്ഷൻ നിയമം പോലെയാണ് — ജനങ്ങൾക്ക് വിളമ്പാൻ നിയമപരമായി എന്തൊക്കെ അനുമതിയുണ്ട്, എന്തൊക്കെ നിരോധിച്ചിരിക്കുന്നു എന്ന് അത് കൽപ്പിക്കുന്നു.
 
-N I S T A I RMF ஒரு framework — guidelines aur best practices set. Voluntary. நீங்கள் follow செய்யலாம் அல்லது இல்லை. நீங்கள் follow செய்தால், your A I system well-governed ஆக உள்ளது. நீங்கள் இல்லை എൻ്റെறால், legally compliant ஆக இருக்கலாம், ஆனால் system probably risky ஆக உள்ளது.
+N I S T ഒരു സ്വമേധയാ സ്വീകരിക്കാവുന്ന ചട്ടക്കൂടാണ് (voluntary framework). അത് പാലിച്ചാൽ സിസ്റ്റം സുരക്ഷിതമായിരിക്കും.
 
-E U A I Act law ஆகும் — European Union-ல் operate ചെയ്യാൻும் ആർക്ക്ம் mandatory. A I system certain categories (credit scoring, employment decisions, critical infrastructure போல) ஆக falls ஆனால், உங்களிடம் legal obligations ഉണ്ട്: risk management, data governance, transparency, human oversight, etc.
+എന്നാൽ E U A I ആക്ട് ഒരു നിയമമാണ് — യൂറോപ്യൻ യൂണിയനിൽ പ്രവർത്തിക്കുന്ന ഏതൊരാൾക്കും അത് നിർബന്ധമാണ്.
 
-அவை competing இல்லை — அவை together work ചെയ്യുന്നു. N I S T A I RMF properly implement செய்தால், E U A I Act compliance-க்கு well on your way ஆக உள்ளீர்கள். N I S T framework-ன் four functions — GOVERN, MAP, MEASURE, MANAGE — E U A I Act-ன் high-risk A I systems requirements உடன் directly map.
-
-Practical implication இங்கே: EU-ல் A I deploy செய்தால், E U A I Act உங்களுக்குச் சொல்கிறது நீங்கள் എന്ത് ചെയ്യാൻ வேண்டும். N I S T A I RMF உங்களுக்குச் சொல்கிறது well do it எப்படி செய்வது. Tier 2 graduate E U A I Act requirements-ன் operational implementation ஆக N I S T A I RMF பயன்படுத்துகிறார்கள் — competing framework അല്ല, ஆனால் roadmap ஆக.
-
-Quintuple framework-ல், Governance Cycle N I S T A I RMF implement செய்கிறது, N I S T A I RMF E U A I Act உடன் align செய்கிறது. Chain: E U A I Act (legal obligation) → N I S T A I RMF (operational framework) → Quintuple Governance Cycle (implementation). Three layers, same goal: governed A I.
+അവ പരസ്പരം മത്സരിക്കുന്നില്ല — ഒന്നിച്ച് പ്രവർത്തിക്കുന്നു. നിങ്ങൾ N I S T ചട്ടക്കൂട് ശരിയായി നടപ്പിലാക്കിയാൽ, E U A I ആക്ട് പാലിക്കാൻ ആവശ്യമായ മിക്ക കാര്യങ്ങളും നിങ്ങൾ ഇതിനകം ചെയ്തു കഴിഞ്ഞിരിക്കും. E U നിയമം നിങ്ങൾ "എന്ത് ചെയ്യണം" എന്ന് പറയുമ്പോൾ, N I S T അത് "എങ്ങനെ കാര്യക്ഷമമായി ചെയ്യണം" എന്ന് കാണിച്ചുതരുന്നു.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "எங்கள் organisation US-ல் இல்லை എൻ്റെறால்? N I S T A I RMF இன்னும் apply ஆகிறதா?"
-> **Purpose:** N I S T A I RMF-ன் global applicability விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "നമ്മുടെ സ്ഥാപനം അമേരിക്കയിലല്ലെങ്കിൽ N I S T പ്രസക്തമാണോ?"  
+> **ലക്ഷ്യം:** N I S T-യുടെ ആഗോള പ്രസക്തി വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Yes, N I S T A I RMF global-ல் applies — US-க்கு வெளியே legally binding എൻ്റെபதால் അല്ല, ஆனால் worldwide A I risk management-க்கான most widely adopted framework എൻ്റെபதால். மூன்று concrete examples தருகிறேன்:
+തീർച്ചയായും, N I S T ആഗോളതലത്തിൽ പ്രസക്തമാണ് — കാരണം അതൊരു അമേരിക്കൻ നിയമമായതുകൊണ്ടല്ല, മറിച്ച് ലോകത്ത് ഏറ്റവും വ്യാപകമായി അംഗീകരിക്കപ്പെട്ട A I റിസ്ക് മാനേജ്മെന്റ് ചട്ടക്കൂട് ആയതുകൊണ്ടാണ്.
 
-**Example 1 — Indian NBFC.** Chennai-ல் 480 കോടി രൂപ NBFC its A I credit scoring system-க்கு N I S T A I RMF alignment implement செய்தது. NBFC R B I-ஆல் regulated, N I S T-ஆல் അല്ല. ஆனால் N I S T framework R B I-ன் IT guidelines meeting-க்கான operational structure provide செய்தது. GOVERN accountability established செய்தது, MAP risks identified செய்தது, MEASURE bias quantified செய்தது, MANAGE human review gates implemented செய்தது. N I S T framework legally required இல்லை — Indian regulatory obligations meeting-க்கான best available roadmap ஆக இருந்தது.
+മൂന്ന് ഉദാഹരണങ്ങൾ:
 
-**Example 2 — European Bank.** Customer service க்காக A I deploy ചെയ്യാൻும் European bank E U A I Act comply ചെയ്യാൻ வேண்டும். Bank N I S T A I RMF operational implementation framework ஆக பயன்படுத்தியது. N I S T-ன் GOVERN function E U A I Act-ன் governance obligations உடன் mapped. N I S T-ன் MAP function E U A I Act-ன் risk assessment requirements உடன் mapped. N I S T-ன் MEASURE function E U A I Act-ன் transparency obligations உடன் mapped. N I S T-ன் MANAGE function E U A I Act-ன் monitoring requirements உடன் mapped. Bank E U A I Act compliant ஆக இருந்தது N I S T A I RMF properly implement செய்ததால்.
+1. **ഇന്ത്യൻ N B F C:** ചെന്നൈയിലെ ഒരു ധനകാര്യ സ്ഥാപനം തങ്ങളുടെ ക്രെഡിറ്റ് സ്കോറിംഗിൽ N I S T ഉപയോഗിച്ചു. R B I യുടെ ഐ ടി മാർഗ്ഗനിർദ്ദേശങ്ങൾ പാലിക്കാൻ ഏറ്റവും അനുയോജ്യമായ പ്രായോഗിക ഘടന N I S T നൽകി.
+2. **യൂറോപ്യൻ ബാങ്ക്:** E U A I ആക്ട് പാലിക്കേണ്ട ഒരു യൂറോപ്യൻ ബാങ്ക് തങ്ങളുടെ പ്രവർത്തനങ്ങൾ നടപ്പിലാക്കാൻ N I S T ചട്ടക്കൂട് സ്വീകരിച്ചു.
+3. **സിംഗപ്പൂർ സ്റ്റാർട്ടപ്പ്:** സ്വന്തം രാജ്യത്ത് പ്രത്യേക നിയമങ്ങളുണ്ടെങ്കിലും, വ്യക്തമായ ഗവേണൻസ് നടപ്പിലാക്കാൻ സ്റ്റാർട്ടപ്പ് N I S T തിരഞ്ഞെടുത്തു, ഇത് വിദേശ നിക്ഷേപകരുടെ വിശ്വാസം നേടി.
 
-**Example 3 — Singapore A I Venture.** Singapore-based A I startup education platform build செய்வது internal governance framework ஆக N I S T A I RMF பயன்படுத்தியது. Singapore-க்கு தனது A I governance framework உள்ளது, ஆனால் Singapore-ன் framework specify ചെയ്യാൻாத operational detail N I S T A I RMF provide செய்தது. Startup-ன் N I S T alignment investors attract செய்தது scale-க்கு முன் proper risk management dekhna chahte the.
-
-Pattern: N I S T A I RMF globally applicable US legal authority-ஆல் അല്ല, ஆனால் A I risk management-க்கான most comprehensive aur widely-adopted operational framework എൻ്റെபதால். Every jurisdiction-ல் organisations അതിനെப் பயன்படுத்துகின்றன — US law comply ചെയ്യാൻ അല്ല, ஆனால் their local regulatory obligations align ചെയ്യാൻ effective governance implement ചെയ്യാൻ.
+N I S T എന്നത് ഭൂമിശാസ്ത്രപരമായ അതിരുകളില്ലാത്ത, ലോകമെമ്പാടും വിജയകരമായി ഉപയോഗിക്കുന്ന ഒരു ആഗോള എഞ്ചിനീയറിംഗ് ഗവേണൻസ് ഉപകരണമാണ്.
 
 ---
 
@@ -230,9 +214,9 @@ Pattern: N I S T A I RMF globally applicable US legal authority-ஆல் അല
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "GOVERN ஏன் முதலில் வருகிறது? Risks ஐ measuring செய்யத் தொடங்க முடியாதா?" | "GOVERN-MAP-MEASURE-MANAGE Loop" பிறகு — "N I S T A I RMF and the Periodic Table"-க்கு முன் | Alt 1: Analogy |
-| 2 | "N I S T A I RMF E U A I Act-നെ relate செய்கிறது எப்படி? Yeh competing frameworks?" | "N I S T A I RMF 1.0 vs. 2.0" பிறகு — "Enterprise Case Study"-க்கு முன் | Alt 2: ELI5 |
-| 3 | "எங்கள் organisation US-ல் இல்லை എൻ്റെறால்? N I S T A I RMF இன்னும் apply ஆகிறதா?" | "Enterprise Case Study" பிறகு — "Capstone Contribution"-க்கு முன் | Alt 3: Examples |
+| 1 | "GOVERN എന്തുകൊണ്ടാണ് ആദ്യം വരുന്നത്? നേരിട്ട് റിസ്കുകൾ അളന്നു തുടങ്ങിയാൽ പോരെ?" | After GOVERN-MAP-MEASURE-MANAGE ലൂപ്പ് — before N I S T ഉം പീരിയോഡിക് ടേബിളും | Alt 1: Analogy |
+| 2 | "N I S T A I R M F ഉം E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? അവ പരസ്പരം മത്സരിക്കുന്നവയാണോ?" | After N I S T വേർഷൻ 1.0 vs 2.0 — before കേസ് സ്റ്റഡി | Alt 2: ELI5 |
+| 3 | "നമ്മുടെ സ്ഥാപനം അമേരിക്കയിലല്ലെങ്കിൽ N I S T പ്രസക്തമാണോ?" | After കേസ് സ്റ്റഡി — before കാപ്‌സ്റ്റോൺ സംഭാവന | Alt 3: Examples |
 
 ---
 
@@ -240,4 +224,4 @@ Pattern: N I S T A I RMF globally applicable US legal authority-ஆல் അല
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

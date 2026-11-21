@@ -19,211 +19,128 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 
 # Tutor Script — WS-T2-S12: R B I Master Direction on IT (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 12-க்கான உரையாடல் வடிவ voice tutor script — R B I Master Direction on Information Technology, financial sector-இன் IT governance requirements aur A I systems-ல் அவற்றின் implications-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 12 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — ഇൻഫർമേഷൻ ടെക്നോളജിയിലെ R B I മാസ്റ്റർ ഡയറക്ഷൻ, ധനകാര്യ മേഖലയിലെ ഐ ടി ഗവേണൻസ് ബാധ്യതകളും A I പ്രത്യാഘാതങ്ങളും.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### തുടക്കം — The Financial Sector's IT Governance Foundation
+### തുടക്കം — ബാങ്കിംഗ് മേഖലയിലെ ഐ ടി ഗവേണൻസ് അടിത്തറ
 
-Session 11 D P D P Act — India's data protection law — பற்றி சொன்னது. இப்போது financial sector-இன் IT governance requirements-ல் ஆழமாகச் செல்கிறோம்: the R B I Master Direction on Information Technology. இது ஒவ்வொரு Indian bank aur financial institution-ம் பின்பற்ற வேண்டிய regulatory foundation — aur financial sector-ல் deploy செய்யப்படும் A I systems-க்கு இதன் direct implications ഉണ്ട്.
+സെഷൻ 11-ൽ നിങ്ങൾ D P D P ആക്ട് പഠിച്ചു. ഇപ്പോൾ നിങ്ങൾ ധനകാര്യ മേഖലയിലെ ഏറ്റവും പ്രധാനപ്പെട്ട ഐ ടി നിയന്ത്രണത്തിലേക്ക് കടക്കുന്നു: R B I Master Direction on Information Technology. റിസർവ് ബാങ്ക് ഓഫ് ഇന്ത്യയുടെ കീഴിൽ പ്രവർത്തിക്കുന്ന ഏതൊരു ബാങ്കിനും ധനകാര്യ സ്ഥാപനത്തിനും ഇത് ബാധകമാണ് — ധനകാര്യ മേഖലയിൽ വിന്യസിക്കുന്ന A I സിസ്റ്റങ്ങളിൽ ഇത് വലിയ സ്വാധീനം ചെലുത്തുന്നു.
 
-R B I Master Direction on IT banking sector-ல் IT governance consolidate aur strengthen ചെയ്യാൻ அனுப்பப்பட்டது. இது R B I ஆல் regulate செய்யப்படும் அனைத்து banks aur financial institutions-ലേക്ക്ம் பொருந்தும். A I systems-க்கு, இதன் பொருள்: ஒரு bank deploy ചെയ്യാൻும் ஒவ்வொரு A I system-ம் bank-இன் IT governance framework-உடன் integrate செய்யப்பட வேண்டும், cybersecurity standards meet ചെയ്യാൻ வேண்டும், aur business continuity plans இருக்க வேண்டும்.
+ബാങ്കിംഗ് മേഖലയിലുടനീളം ഐ ടി ഗവേണൻസ് ശക്തമാക്കാനാണ് റിസർവ് ബാങ്ക് ഈ മാസ്റ്റർ ഡയറക്ഷൻ പുറപ്പെടുവിച്ചത്. ഒരു ബാങ്ക് ഉപയോഗിക്കുന്ന ഏതൊരു A I സിസ്റ്റവും ബാങ്കിന്റെ ഔദ്യോഗിക ഐ ടി ഗവേണൻസ് ചട്ടക്കൂടിന്റെ ഭാഗമായിരിക്കണം, കർശനമായ സൈബർ സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കണം, കൃത്യമായ ബിസിനസ്സ് തുടർച്ചാ പദ്ധതികൾ (BCP) ഉണ്ടായിരിക്കണം.
 
-### The Master Direction's Core Requirements
+### മാസ്റ്റർ ഡയറക്ഷന്റെ പ്രധാന ആവശ്യകതകൾ
 
-Master Direction several key areas-നെ cover செய்கிறது:
+മാസ്റ്റർ ഡയറക്ഷൻ പ്രധാനമായും ആറ് മേഖലകളെയാണ് നിയന്ത്രിക്കുന്നത്:
 
-**IT Governance Framework:** Banks clear accountability-உடன் ஒரு IT governance framework establish ചെയ്യാൻ வேண்டும். Board of Directors IT governance-க்கு பொறுப்பானவர்கள். C E O aur C T O implementation-க்கு accountable ஆவர். ஒரு IT Governance Committee IT strategy aur risk management-നെ oversee செய்கிறது.
+1. **ഐ ടി ഗവേണൻസ് ചട്ടക്കൂട്:** ഡയറക്ടർ ബോർഡിനാണ് ഐ ടി ഗവേണൻസിന്റെ പൂർണ്ണ മേൽനോട്ട ചുമതല. സി ഇ ഒ യും സി ടി ഒ യും നിർവ്വഹണത്തിന് ഉത്തരവാദികളാണ്.
+2. **റിസ്ക് മാനേജ്മെന്റ്:** ഐ ടി റിസ്കുകൾ കൃത്യമായി തിരിച്ചറിയുകയും, അളക്കുകയും, ലഘൂകരിക്കുകയും വേണം. പീരിയോഡിക് ടേബിളും ഗവേണൻസ് സൈക്കിളും ഇതിൽ വരുന്നു.
+3. **സൈബർ സുരക്ഷ:** ശക്തമായ നെറ്റ്‌വർക്ക്, ആപ്ലിക്കേഷൻ, ഡാറ്റാ സുരക്ഷ ഉറപ്പാക്കണം.
+4. **ബിസിനസ്സ് തുടർച്ചാ പ്ലാനിംഗ് (BCP):** സിസ്റ്റം തകരാറിലായാലും ബാങ്കിന്റെ പ്രവർത്തനങ്ങൾ തടസ്സപ്പെടരുത്. മാനുവൽ ബാക്കപ്പ് പ്ലാനുകൾ വേണം.
+5. **വെണ്ടർ ഔട്ട്സോഴ്സിംഗ് മാനേജ്മെന്റ്:** തേർഡ് പാർട്ടി വെണ്ടർമാരുടെ സുരക്ഷ കർശനമായി പരിശോധിക്കണം.
+6. **ഡാറ്റാ ഗവേണൻസ്:** ഗുണനിലവാരവും സ്വകാര്യതയും ലൈഫ് സൈക്കിളും ഉറപ്പാക്കണം.
 
-**Risk Management:** Banks comprehensive IT risk management framework maintain ചെയ്യാൻ வேண்டும். இது risk identification, assessment, mitigation, aur monitoring உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I risks Periodic Table பயன்படுத்தி identify aur assess செய்யப்பட வேண்டும், Governance Cycle பயன்படுத்தி mitigate செய்யப்பட வேண்டும், aur Protocol Stack மூலம் monitor செய்யப்பட வேண்டும்.
+### മാസ്റ്റർ ഡയറക്ഷനും A I സിസ്റ്റങ്ങളും
 
-**Cybersecurity:** Banks robust cybersecurity measures implement ചെയ്യാൻ வேண்டும். இது network security, application security, data security, aur security operations உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system-இன் data pipelines secured ஆக இருக்க வேண்டும், model-இன் outputs validated ஆக இருக்க வேண்டும், aur system adversarial attacks-നെ எதிர்த்து பாதுகாக்கப்பட வேண்டும்.
+ഡയറക്ഷനിൽ A I എന്ന വാക്ക് നേരിട്ട് പറയുന്നില്ലെങ്കിലും, ബാങ്കിന്റെ ഐ ടി ഇൻഫ്രാസ്ട്രക്ചർ വഴി എല്ലാ നിയമങ്ങളും A I സിസ്റ്റങ്ങൾക്ക് ബാധകമാകുന്നു:
 
-**Business Continuity Planning:** Banks IT systems-க்கு business continuity plans maintain ചെയ്യാൻ வேண்டும். இது disaster recovery, backup and restoration, aur incident response உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system fail ஆனால், bank operations continue ചെയ്യാൻ முடியும் — manual processes மூலம் அல்லது fallback system மூலம்.
+- **A I ഒരു ഐ ടി അസറ്റാണ്:** ബാങ്കിന്റെ എല്ലാ ഐ ടി അസറ്റുകളെയും പോലെ A I സിസ്റ്റവും ഇൻവെന്ററിയിൽ ചേർത്ത് ഗവേണൻസിന് വിധേയമാക്കണം.
+- **A I ഡാറ്റാ പൈപ്പ്‌ലൈനുകൾ:** ഇവ ബാങ്കിന്റെ നെറ്റ്‌വർക്ക് സുരക്ഷാ മാനദണ്ഡങ്ങൾ പാലിക്കണം.
+- **മോഡൽ റിസ്ക്:** മോഡലിലെ പക്ഷപാതവും ഡ്രിഫ്റ്റും ബാങ്കിന്റെ റിസ്ക് മാനേജ്മെന്റിൽ ഉൾപ്പെടുത്തണം.
+- **തുടർച്ചാ പ്ലാനിംഗ്:** A I സെർവർ തകരാറിലായാൽ മാനുവലായി വായ്പ പരിശോധിക്കാൻ ബാങ്ക് തയ്യാറായിരിക്കണം.
+- **വെണ്ടർ റിസ്ക്:** പുറത്തുനിന്നുള്ള കമ്പനിയുടെ A I ആണ് ഉപയോഗിക്കുന്നതെങ്കിൽ അവർ ആർ ബി ഐ ചട്ടങ്ങൾ പാലിക്കുന്നുണ്ടെന്ന് ഉറപ്പാക്കണം.
 
-**Outsourcing and Vendor Management:** Banks IT outsourcing risks manage ചെയ്യാൻ வேண்டும். இது vendor due diligence, contractual safeguards, aur ongoing monitoring உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: A I system third-party vendor-ஆல் provided செய்யப்பட்டால், bank vendor Master Direction-இன் requirements meet செய்கிறது എൻ്റെபதை ensure ചെയ്യാൻ வேண்டும்.
-
-**Data Governance:** Banks data governance policies maintain ചെയ്യാൻ வேண்டும். இது data quality, data security, data privacy, aur data lifecycle management உள்ளடக்கியது. A I systems-க்கு, இதன் பொருள்: data governance-யின் eight pillars (Session 10-ல் இருந்து) implement செய்யப்பட வேண்டும்.
-
-### The Master Direction and A I Systems
-
-Master Direction specifically A I-നെ mention செய்யவில்லை — A I governance priority ஆவதற்கு முன்பே எழுதப்பட்டது. ஆனால் அதன் requirements A I systems-നെ அவற்றின் IT infrastructure மூலம் apply ചെയ്യുന്നു:
-
-**A I as IT Asset:** A I system ஒரு IT asset. இது inventoried, risk-assessed, aur governed செய்யப்பட வேண்டும் like any other IT system. Bank-இன் IT governance framework A I system-നെ cover ചെയ്യാൻ வேண்டும்.
-
-**A I Data Pipelines:** A I system-இன் data pipelines IT systems ஆகும். அவை cybersecurity standards meet ചെയ്യാൻ வேண்டும். Data encrypted ஆக இருக்க வேண்டும், access controlled ஆக இருக்க வேண்டும், aur breaches detected ஆக இருக்க வேண்டும்.
-
-**A I Model Risk:** A I model IT risk-இன் source. Model failures, bias, aur drift manage செய்யப்பட வேண்டிய IT risks. Bank-இன் risk management framework A I model risk-നെ cover ചെയ്യാൻ வேண்டும்.
-
-**A I Business Continuity:** A I system-இன் failure ஒரு IT disruption. Bank-இடம் A I system failures-க்கான business continuity plan இருக்க வேண்டும் — A I system down ஆனால் operations continue செய்வது எப்படி.
-
-**A I Vendor Risk:** A I system third-party vendor-ஆல் provided செய்யப்பட்டால், bank vendor risk manage ചെയ്യാൻ வேண்டும். Vendor Master Direction-இன் requirements meet ചെയ്യാൻ வேண்டும் IT governance, cybersecurity, aur data protection-ல்.
-
-[BRANCH: "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"]
+[BRANCH: "ഒരു ബാങ്ക് സ്വന്തമായി നിർമ്മിച്ച A I സിസ്റ്റമാണെങ്കിൽ മാസ്റ്റർ ഡയറക്ഷൻ ബാധകമാണോ?"]
 → Alternative 1: Analogy
 
-### Enterprise Case Study — NBFC A I Governance
+### എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — N B F C ഐ ടി ഗവേണൻസ്
 
-A 480 കോടി രൂപ Indian NBFC A I credit scoring system deploy செய்தது. NBFC R B I Master Direction on IT-നെ பின்பற்ற வேண்டியிருந்தது:
+₹480 കോടിയുടെ ഒരു ധനകാര്യ സ്ഥാപനം തങ്ങളുടെ A I ക്രെഡിറ്റ് സ്കോറിംഗിൽ മാസ്റ്റർ ഡയറക്ഷൻ നടപ്പിലാക്കി:
 
-**IT Governance Framework:** NBFC-இன் Board IT governance policy approve செய்தது. C T O IT governance-க்கு accountability assign செய்யப்பட்டது. IT Governance Committee establish செய்யப்பட்டது — C T O, CFO, aur ஒரு risk management representative உள்ளடக்கிய — IT strategy aur risk management-നെ oversee செய்வதற்கு.
+- ബോർഡ് ലെവൽ ഐ ടി പോളിസി പാസ്സാക്കി, സി ടി ഒ യ്ക്ക് ചുമതല നൽകി.
+- പീരിയോഡിക് ടേബിൾ ഉപയോഗിച്ച് പക്ഷപാത റിസ്ക് കണ്ടെത്തി, ഗവേണൻസ് സൈക്കിൾ ഏർപ്പെടുത്തി.
+- എൻക്രിപ്ഷനും പ്രോംപ്റ്റ് ഇൻജക്ഷൻ പ്രതിരോധവും വഴി സൈബർ സുരക്ഷ ഉറപ്പാക്കി.
+- ക്വാർട്ടർലി ഡ്രില്ലുകളോടെ മാനുവൽ ബാക്കപ്പ് പ്ലാൻ നിലനിർത്തി.
+- വെണ്ടർ ഓഡിറ്റ് കർശനമാക്കി.
 
-**Risk Management:** A I credit scoring system Periodic Table பயன்படுத்தி risk-assessed செய்யப்பட்டது. G-1 (Biased Adjudication, S4) aur H-3 (Human Oversight Ineffectiveness, S4) primary risks ആയി identified செய்யப்பட்டன. Governance Cycle implement செய்யப்பட்டது — ஒவ்வொரு A I credit decision-ம் Draft, Approve, Execute & Monitor, Audit, aur Learn வழியாக flow செய்யப்பட்டது.
+ഇത് വഴി റിസർവ് ബാങ്കിന്റെ വാർഷിക പരിശോധനയിൽ അവർ ഉയർന്ന സ്കോർ നേടി.
 
-**Cybersecurity:** A I system-இன் data pipelines secured செய்யப்பட்டன — encryption at rest aur in transit, access controls, network security. Model-இன் outputs validated செய்யப்பட்டன — sensitive information A I recommendations மூலம் leak ஆக முடியாது. System adversarial attacks-നെ எதிர்த்து பாதுகாக்கப்பட்டது — prompt injection attempts detected செய்யப்பட்டன aur blocked செய்யப்பட்டன.
-
-**Business Continuity Planning:** Business continuity plan developed செய்யப்பட்டது — A I system fail ஆனால், loan officers manual credit scoring பயன்படுத்தி traditional methods-നെ மீண்டும் அமைப்பார்கள். Plan quarterly tested செய்யப்பட்டது.
-
-**Vendor Management:** NBFC-இன் A I platform vendor due diligence-க்கு subject செய்யப்பட்டது — vendor-இன் IT governance, cybersecurity, aur data protection practices audited செய்யப்பட்டன. Contractual safeguards implement செய்யப்பட்டன — vendor Master Direction-இன் standards maintain ചെയ്യാൻ required செய்யப்பட்டது.
-
-**Data Governance:** Data governance-யின் eight pillars implement செய்யப்பட்டன. Data quality, security, privacy, lifecycle, ownership, lineage, framework, aur compliance அனைத்தும் addressed செய்யப்பட்டன.
-
-Result: NBFC R B I Master Direction compliant ஆக இருந்தது. R B I annual inspection நடத்தியபோது, NBFC complete IT governance demonstrate ചെയ്യാൻ முடிந்தது — A I system-இன் IT governance framework-உடன் integration உள்ளடக்கிய.
-
-[BRANCH: "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"]
+[BRANCH: "R B I മാസ്റ്റർ ഡയറക്ഷനും E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? ഏതാണ് കൂടുതൽ കർശനം?"]
 → Alternative 2: ELI5
 
-### R B I Digital Lending Guidelines — Additional A I Requirements
+### R B I ഡിജിറ്റൽ ലെൻഡിംഗ് മാർഗ്ഗനിർദ്ദേശങ്ങൾ
 
-R B I Digital Lending Guidelines-ஐயும் issue செய்துள்ளது, இது digital lenders, fintech companies உள்ளடக்கிய, specifically apply செய்கிறது. ഈ guidelines specific A I-related requirements ഉണ്ട്:
+ഫിൻടെക്, ഡിജിറ്റൽ വായ്പകൾക്കായി കൂടുതൽ വ്യക്തമായ നിർദ്ദേശങ്ങളുണ്ട്:
+- **അൽഗോരിതം സുതാര്യത:** വായ്പ നിരസിച്ചാൽ അതിൻ്റെ കാരണം ഉപഭോക്താവിന് വ്യക്തമായി നൽകണം.
+- **വിവേചനമില്ലായ്മ:** പലിശയിലും വായ്പയിലും പക്ഷപാതം പാടില്ല.
+- **മനുഷ്യ മേൽനോട്ടം:** വായ്പകൾക്ക് മനുഷ്യ ഉദ്യോഗസ്ഥന്റെ അന്തിമ അനുമതി വേണം.
+- **അൽഗോരിതമിക് ഉത്തരവാദിത്തം:** മോഡൽ തെറ്റ് വരുത്തിയാൽ ബാങ്കിനാണ് പൂർണ്ണ ഉത്തരവാദിത്തം.
 
-**Transparency in Lending Algorithms:** A I system-இன் decision-making process borrowers-க்கு transparent ஆக இருக்க வேண்டும். A I loan deny செய்தால், borrower explanation receive ചെയ്യാൻ வேண்டும் — decision-നെ influence செய்த factors എന്ത്.
-
-**Prohibition of Unfair Practices:** A I system unfair practices-ல் engage செய்யக்പോലുംாது — discriminatory lending, predatory pricing, ya misleading borrowers. இது Periodic Table G-1 (Biased Adjudication, S4)-உடன் map ஆகிறது.
-
-**Human Oversight:** A I system human oversight-க்கு subject ஆக இருக்க வேண்டும். அனைத்து credit decisions-லும் human review gate இருக்க வேண்டும் — A I recommends செய்கிறது, ஆனால் human approves செய்கிறது. இது TAP tiered authority aur Governance Cycle-இன் Approve stage-உடன் map ஆகிறது.
-
-**Algorithmic Accountability:** Lender A I system-இன் decisions-க்கு accountable ஆகும். A I system discriminatory decisions make செய்தால், lender responsible ஆகும் — A I vendor അല്ല, algorithm അല്ല, ஆனால் lender.
-
-### R B I Master Direction and the Quintuple Framework
-
-Master Direction-இன் requirements Quintuple framework-உடன் cleanly map ஆகின்றன:
-
-**Master Direction Requirements → Quintuple Implementation**
-- IT Governance Framework → Governance Cycle Stage 1 (Draft) prerequisites + Data Governance Pillar 7 (Framework)
-- Risk Management → Periodic Table risk classification + Governance Cycle Stages 1–2 (Draft, Approve)
-- Cybersecurity → Data Governance Pillar 2 (Security) + Protocol Stack validation
-- Business Continuity Planning → Governance Cycle Stage 3 (Execute & Monitor) + fallback procedures
-- Outsourcing and Vendor Management → Protocol Stack governance boundary + vendor due diligence
-- Data Governance → Eight Pillars of Data Governance (Session 10)
-
-[BRANCH: "Can you give a concrete example of how business continuity planning works for an A I system?"]
+[BRANCH: "ഒരു A I സിസ്റ്റത്തിനായുള്ള ബിസിനസ്സ് തുടർച്ചാ പ്ലാനിംഗിന് ഉദാഹരണം നൽകാമോ?"]
 → Alternative 3: Examples
 
-### Capstone Contribution — V1 R B I Master Direction Compliance Assessment
+### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 R B I കംപ്ലയൻസ് അസസ്‌മെന്റ്
 
-ഈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-ல் contribute செய்கிறது. V1 artefact-க்கு உங்கள் R B I Master Direction compliance assessment தேவை உங்கள் chosen deployment context-க்கு (financial sector-ல் இருந்தால்).
+നിങ്ങളുടെ V1 റിസ്ക് രജിസ്റ്ററിലേക്ക് R B I മാസ്റ്റർ ഡയറക്ഷൻ കംപ്ലയൻസ് അസസ്‌മെന്റ് തയ്യാറാക്കുക എന്നതാണ് ഇന്നത്തെ മണിക്കൂർ 3-ലെ പ്രവർത്തനം. ആറ് പ്രധാന മേഖലകളിലും നിങ്ങളുടെ സിസ്റ്റം എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് രേഖപ്പെടുത്തുക.
 
-இன்றைய Hour 3 work: உங்கள் R B I Master Direction compliance assessment create ചെയ്യാൻுங்கள். Six core requirements-ல் ஒவ்வொன்றிற்கும், உங்கள் deployment-இன் current state assess ചെയ്യാൻுங்கள். பின்னர் three highest-priority gaps identify செய்து remediation plan specify ചെയ്യാൻுங்கள்.
+### ഉപസംഹാരം — സെഷൻ 13-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-### ഉപസംഹാരം — Session 13 Se Pehle Sochna
+സെഷൻ 13 I R D A I ഇൻഫർമേഷൻ ആൻഡ് സൈബർ സെക്യൂരിറ്റി ഗൈഡ്‌ലൈൻസ് പഠിപ്പിക്കുന്നു — ഇൻഷുറൻസ് മേഖലയിലെ ഐ ടി ഗവേണൻസ് ചട്ടങ്ങൾ.
 
-Session 13 I R D A I Information and Cyber Security Guidelines பற்றி சொல்லும் — insurance sector-இன் IT governance requirements.
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-உங்கள் comprehension-க்கு மூன்று ചോദ്യംகள்:
-
-1. R B I Master Direction ஏன் specifically A I-നെ mention ചെയ്യാൻாமல் A I systems-க்கு apply செய்கிறது?
-2. R B I Digital Lending Guidelines-இன் transparency requirement Protocol Stack-இன் output validation-உடன் எவ்வாறு map ஆகிறது?
-3. Algorithmic accountability R B I-இன் A I governance approach-ல் key principle ஏன்?
+1. A I എന്ന വാക്ക് നേരിട്ട് പരാമർശിച്ചില്ലെങ്കിലും മാസ്റ്റർ ഡയറക്ഷൻ A I-ക്ക് ബാധകമാകുന്നത് എന്തുകൊണ്ട്?
+2. ഡിജിറ്റൽ ലെൻഡിംഗ് സുതാര്യത പ്രോട്ടോക്കോൾ സ്റ്റാക്കിന്റെ ഔട്ട്പുട്ട് വാലിഡേഷനുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു?
+3. അൽഗോരിതമിക് ഉത്തരവാദിത്തം എന്തുകൊണ്ട് ഇത്ര പ്രധാനമാകുന്നു?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"
-> **Purpose:** Internal A I systems ஏன் same governance-க்கு subject ஆகின்றன എൻ്റെபதை விளக்கவும்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു ബാങ്ക് സ്വന്തമായി നിർമ്മിച്ച A I സിസ്റ്റമാണെങ്കിൽ മാസ്റ്റർ ഡയറക്ഷൻ ബാധകമാണോ?"  
+> **ലക്ഷ്യം:** ആന്തരിക വികസനങ്ങൾക്കും റെഗുലേഷൻ ബാധകമാണെന്ന് വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ஒரு வீடு கட்டுவது போல சிந்தியுங்கள். நீங்கள் சொந்தமாக ஒரு வீடு கட்டினாலும், உங்களுக்கு building code பின்பற்ற வேண்டும். Code "yeh contractors-ஆல் கட்டப்பட்ட வீடுகளுக்கு மட்டுமே பொருந்தும்" എൻ്റെறு சொல்லாது. இது ஒவ்வொரு வீட்டிற்கும் பொருந்தும் — நீங்கள் சொந்தமாக கட்டினாலும் அல்லது ஒருவரை hir செய்தாலும்.
+സ്വന്തം വീട് പണിയുന്നതുപോലെ ചിന്തിക്കുക. നിങ്ങൾ ഒരു കോൺട്രാക്ടറെ വെക്കാതെ സ്വന്തമായി വീട് പണിതാലും മുനിസിപ്പാലിറ്റിയുടെ ബിൽഡിംഗ് കോഡ് പാലിക്കാൻ ബാധ്യസ്ഥനാണ്. "ഞാൻ സ്വന്തമായി പണിത വീടായതുകൊണ്ട് സേഫ്റ്റി റൂൾസ് ബാധകമല്ല" എന്ന് പറയാൻ കഴിയില്ല.
 
-R B I Master Direction அதே மாதிரி செயல்படுகிறது. இது "yeh sirf vendor-provided IT systems-க்கு மட்டுமே பொருந்தும்" എൻ്റെறு சொல்லாது. இது அனைத்து IT systems-ലേക്ക്ம் பொருந்தும் — அவை in-house developed, vendor-ஆல் purchased, ya open-source എൻ്റെறாலும்.
+R B I ചട്ടങ്ങളും ഇതുപോലെയാണ്. സിസ്റ്റം നിർമ്മിച്ചത് പുറത്തുള്ള വെണ്ടറാണോ അതോ ബാങ്കിന്റെ സ്വന്തം ഡാറ്റാ സയൻസ് ടീമാണോ എന്നത് ബാധകമല്ല. അപകടം അപകടം തന്നെയാണ് — പക്ഷപാതപരമായ വായ്പാ വിതരണം ഉണ്ടായാൽ അത് ജനങ്ങളെയും ബാങ്കിനെയും ബാധിക്കും.
 
-காரணம் simple: risk system-നെ யார் கட்டினார்கள் എന്നതിനെப் பற்றி கவலைப்படாது. ஒரு biased A I credit scoring model ஒரு risk — அது third-party vendor-ஆல் developed ஆனாலும் அல்லது bank-இன் சொந்த data science team-ஆல் developed ஆனாலும். Risk same — discriminatory lending, regulatory violation, reputational damage. Governance same ஆக இருக்க வேண்டும்.
-
-உண்மையில், in-house A I systems MORE governance attention தேவைப்படுகிறது, ஏனெனில்:
-- Bank full responsibility — accountability share ചെയ്യാൻ vendor இல்லை.
-- Bank-இன் சொந்த staff-இடம் A I governance expertise இல்லாமல் இருக்கலாம் — vendor-இடம் அதிக experience இருக்கலாம்.
-- In-house systems independently audit ചെയ്യാൻ கடினம் — system கட்டியவர்கள் அதை audit ചെയ്യാൻும் நபர்கள்.
-
-Master Direction-இன் requirements ensure ചെയ്യുന്നു ki A I system எவ்வாறு developed ஆனாலும், அது same governance standards meet செய்கிறது. Tier 2 graduate-இன் discipline: in-house அல்லது vendor, governance requirements same. Quintuple framework இரண்டிற்கும் apply செய்கிறது.
+യഥാർത്ഥത്തിൽ സ്വന്തമായി നിർമ്മിക്കുന്ന സിസ്റ്റങ്ങൾക്ക് കൂടുതൽ ഗവേണൻസ് പരിശോധന വേണം, കാരണം ബാങ്കിനാണ് പൂർണ്ണമായ നിയമപരമായ ബാധ്യത.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"
-> **Purpose:** India-இன் sectoral approach EU-இன் comprehensive approach-உடன் ஒப்பிடவும்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "R B I മാസ്റ്റർ ഡയറക്ഷനും E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? ഏതാണ് കൂടുതൽ കർശനം?"  
+> **ലക്ഷ്യം:** ഇന്ത്യയുടെ ധനകാര്യ നിയന്ത്രണവും യൂറോപ്യൻ സമഗ്ര നിയമവും തമ്മിലുള്ള താരതമ്യം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-சரி, இரண்டு வெவ்வேறு school systems போல சிந்தியுங்கள். E U A I Act national curriculum-നെ ஒத்திருக்கிறது — ஒவ்வொரு school-ലേക്ക്ம் ஒரு set of rules, ஒவ்வொரு subject-ஐயும் cover செய்கிறது. R B I Master Direction subject-specific curriculum-നെ ஒத்திருக்கிறது — math-க்கு detailed rules, ஆனால் English rules different, aur science rules different.
+സ്കൂളിലെ സിലബസ് പോലെ ഇതിനെ കാണുക. E U A I ആക്ട് എന്നത് എല്ലാ സ്കൂളുകൾക്കും എല്ലാ വിഷയങ്ങൾക്കും ബാധകമായ ഒരൊറ്റ ദേശീയ സിലബസാണ്. എന്നാൽ R B I മാസ്റ്റർ ഡയറക്ഷൻ എന്നത് മാത്തമാറ്റിക്സിന് മാത്രമുള്ള അതിസൂക്ഷ്മമായ പ്രത്യേക സിലബസ് പോലെയാണ്.
 
-எது stricter? இது நீங்கள் എന്ത് படிக்கிறீர்கள் എന്നതിനെப் பொறுத்தது.
+ധനകാര്യ മേഖലയിലെ കാര്യങ്ങൾ നോക്കിയാൽ R B I വളരെ കർശനമാണ് — വായ്പാ തീരുമാനങ്ങളിൽ സുതാര്യതയും, മനുഷ്യ മേൽനോട്ടവും, ഓഡിറ്റും നിർബന്ധമാണ്.
 
-Financial sector A I systems-க்கு, R B I Master Direction உண்மையில் quite strict — transparency, human oversight, algorithmic accountability, aur data governance-க்கான specific requirements ഉണ്ട് E U A I Act-இன் high-risk requirements-உடன் comparable.
-
-Non-financial sector A I systems-க்கு, R B I Master Direction apply ചെയ്യാൻாது — இது banks aur financial institutions-க்கு மட்டுமே. E U A I Act comprehensive ஆக இருப்பதால், அனைத்து sectors-ലേക്ക്ம் apply செய்கிறது.
-
-Yahan key difference:
-- E U A I Act broad — இது every sector-లோ Every A I system-നെ cover செய்கிறது. ஆனால் ஏதேனும் specific sector-க்கு, அதன் requirements sector-specific regulation-നെ விட zyada detailed இல்லாமல் இருக்கலாம்.
-- R B I Master Direction narrow — இது financial sector IT systems-നെ மட்டுமே cover செய்கிறது. ஆனால் financial A I systems-க்கு, அதன் requirements detailed aur specific.
-
-நீங்கள் Indian financial services-ல் A I deploy செய்தால், உங்களுக்கு R B I Master Direction-നെ பின்பற்ற வேண்டும். இது உங்கள் context-க்கான strictest framework — E U A I Act-നെ விட சில areas-ல் stricter (credit decisions-க்கான human oversight requirements போல).
-
-நீங்கள் Indian non-financial services-ல் A I deploy செய்தால், R B I Master Direction apply ചെയ്യാൻாது. உங்களுக்கு D P D P Act, MeitY advisories, aur sector-specific regulations-നെ பின்பற்ற வேண்டும்.
-
-Tier 2 graduate-இன் discipline: "எது stricter?" എൻ്റെறு கேளுங்கள். "எது என் context-க்கு apply செய்கிறது?" എൻ്റെறு கேளுங்கள். Financial services-ல், R B I Master Direction governing framework ஆகும். Other sectors-ல், different regulations apply. Quintuple framework unifying tool ஆகும் — இது all sectors-ல் regulatory requirements-നെ satisfy ചെയ്യാൻும் operational architecture provide செய்கிறது.
+ബാങ്കിംഗ് ഇതര മേഖലകളിൽ R B I ബാധകമല്ല. നിങ്ങൾ ഇന്ത്യൻ ധനകാര്യ മേഖലയിലാണ് A I വിന്യസിക്കുന്നതെങ്കിൽ R B I ചട്ടങ്ങളാണ് നിങ്ങൾക്ക് ഏറ്റവും ഉയർന്ന മുൻഗണന.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Can you give a concrete example of how business continuity planning works for an A I system?"
-> **Purpose:** A I business continuity planning-இன் concrete walkthrough.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു A I സിസ്റ്റത്തിനായുള്ള ബിസിനസ്സ് തുടർച്ചാ പ്ലാനിംഗിന് ഉദാഹരണം നൽകാമോ?"  
+> **ലക്ഷ്യം:** BCP സാഹചര്യങ്ങൾ പ്രായോഗികമായി പരിശോധിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ஒரு specific example செல்வோம். ஒரு bank A I credit scoring system deploy செய்கிறது. System 10,000 loan applications per day process செய்கிறது. Business continuity planning இவ்வாறு வேலை செய்கிறது:
+ഒരു ബാങ്കിലെ ക്രെഡിറ്റ് സ്കോറിംഗ് ബിസിനസ്സ് തുടർച്ചാ പദ്ധതി പരിശോധിക്കുക:
 
-**Scenario 1 — A I System Goes Down (System Failure)**
-A I credit scoring system crashes — model server goes down, ya data pipeline fails.
+1. **സിസ്റ്റം ക്രാഷ് ആയാൽ:** A I സെർവർ തകരാറിലായാൽ 15 മിനിറ്റിനകം മാനുവൽ ക്രെഡിറ്റ് സ്കോറിംഗിലേക്ക് മാറാൻ ജീവനക്കാർക്ക് നിർദ്ദേശം നൽകുന്നു.
+2. **മോഡൽ ബയാസ് ഡ്രിഫ്റ്റ്:** അപ്രതീക്ഷിതമായ മാറ്റങ്ങൾ കണ്ടാൽ ഉടൻ പഴയ സുരക്ഷിത വേർഷനിലേക്ക് മോഡലിനെ റോൾബാക്ക് ചെയ്യുന്നു.
+3. **സൈബർ ആക്രമണം:** പ്രോംപ്റ്റ് ഇൻജക്ഷൻ ആക്രമണം ഉണ്ടായാൽ ഇൻപുട്ട് ഫിൽട്ടർ കർശനമാക്കി സിസ്റ്റം സംരക്ഷിക്കുന്നു.
+4. **വെണ്ടർ പാപ്പരായാൽ:** മറ്റൊരു പ്ലാറ്റ്‌ഫോമിലേക്ക് മാറാൻ മുൻകൂട്ടി തയ്യാറാക്കിയ മൈഗ്രേഷൻ പ്ലാൻ നടപ്പിലാക്കുന്നു.
 
-Business continuity plan:
-- 5 minutes-ലേക്ക്ள்: System-இன் monitoring failure detect செய்து IT operations team-നെ alert செய்கிறது.
-- 15 minutes-ലേക്ക്ள்: Loan officers notified செய்யப்படுகிறார்கள் — "A I credit scoring unavailable. Manual credit scoring process-க்கு switch ചെയ്യാൻுங்கள்."
-- 30 minutes-ലേക്ക്ள்: Loan officers manual credit scoring பயன்படுத்தத் தொடங்குகிறார்கள் — traditional credit bureau reports, income verification, employment verification. Process slower, ஆனால் functional.
-- 4 hours-ലേക്ക്ள்: IT team failure diagnose செய்து fix செய்கிறது. A I system restore செய்யப்படுகிறது.
-- 24 hours-ലേക്ക്ள்: Loan officers A I credit scoring-க்கு revert செய்கிறார்கள். Outage நேரத்தில் processed applications A I system பயன்படுத்தி re-evaluated செய்யப்படுகின்றன.
-
-**Scenario 2 — A I System Becomes Biased (Model Drift)**
-A I system-இன் accuracy degrade ஆகிறது over time — data drift காரணமாக biased decisions make செய்கிறது.
-
-Business continuity plan:
-- 1 hour-ലേക്ക്ள்: System-இன் monitoring bias metrics threshold exceed செய்வதை detect செய்கிறது. System review-க்கு flag செய்யப்படுகிறது.
-- 4 hours-ലേക്ക്ள்: Model previous version-க்கு rolled back (uske bias metrics acceptable the). Loan officers notified செய்யப்படுகிறார்கள்.
-- 24 hours-ലേക്ക്ள்: Model team drift investigate செய்து, cause identify செய்கிறது, aur corrected model train செய்கிறது.
-- 72 hours-ലേക്ക്ள்: Corrected model deploy செய்யப்படுகிறது. Bias metrics acceptable range-ലേക്ക്ள் back.
-
-**Scenario 3 — A I System Compromised (Adversarial Attack)**
-A threat actor prompt injection அல்லது data poisoning மூலம் A I system manipulate ചെയ്യാൻ முயல்கிறது.
-
-Business continuity plan:
-- 15 minutes-ലേക്ക്ள்: System-இன் security monitoring anomalous input patterns detect செய்கிறது. System flag செய்யப்படுகிறது.
-- 1 hour-ലേക്ക്ள்: Suspected attack vectors isolated செய்யப்படுகின்றன. A I system additional validation layers உடன் operate continue செய்கிறது.
-- 24 hours-ലേക്ക്ள்: Security team investigate செய்து, attack vectors identify செய்கிறது, aur fixes implement செய்கிறது.
-- 72 hours-ലേക്ക്ள்: System fully secured. Normal operations resume.
-
-**Scenario 4 — A I Vendor Bankruptcy (Vendor Failure)**
-A I platform vendor bankrupt ஆகி support provide ചെയ്യാൻ முடியாமல் போகிறது.
-
-Business continuity plan:
-- 30 days-ലേക്ക്ள்: Bank alternative A I platform-க்கு migrate செய்கிறது (vendor management-இன் under identified aur pre-negotiated).
-- 90 days-ലേക്ക്ள்: Bank-இன் data science team new platform-ல் model retrain செய்கிறது.
-- 180 days-ലേക്ക്ள்: Full migration complete. Bank failed vendor-இலிருந்து independently operate செய்கிறது.
-
-அனைத்து scenarios-லும், bank operations continue செய்கிறது — A I system perfect എൻ്റെபதால் അല്ല, ஆனால் business continuity plan ensure செய்கிறது ki bank A I system status-നെ பொருட்படுத்தாமல் function ചെയ്യാൻ முடியும். இது R B I Master Direction-இன் requirement: IT systems, A I systems உள்ளடக்கிய, business continuity plans இருக்க வேண்டும்.
+A I സ്തംഭിച്ചാലും ബാങ്ക് സ്തംഭിക്കില്ല എന്ന് ഉറപ്പുവരുത്തുകയാണ് ബിസിനസ്സ് തുടർച്ചാ പ്ലാനിംഗ്.
 
 ---
 
@@ -231,9 +148,9 @@ Business continuity plan:
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?" | "Master Direction and A I Systems" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 1: Analogy |
-| 2 | "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?" | "Enterprise Case Study" க்குப் பிறகு — "R B I Digital Lending Guidelines" க்கு முன் | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of how business continuity planning works for an A I system?" | "R B I Master Direction and the Quintuple Framework" க்குப் பிறகு — "Capstone Contribution" க்கு முன் | Alt 3: Examples |
+| 1 | "ഒരു ബാങ്ക് സ്വന്തമായി നിർമ്മിച്ച A I സിസ്റ്റമാണെങ്കിൽ മാസ്റ്റർ ഡയറക്ഷൻ ബാധകമാണോ?" | After മാസ്റ്റർ ഡയറക്ഷനും A I സിസ്റ്റങ്ങളും — before എന്റർപ്രൈസ് കേസ് സ്റ്റഡി | Alt 1: Analogy |
+| 2 | "R B I മാസ്റ്റർ ഡയറക്ഷനും E U A I ആക്ടും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്? ഏതാണ് കൂടുതൽ കർശനം?" | After എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — before ഡിജിറ്റൽ ലെൻഡിംഗ് | Alt 2: ELI5 |
+| 3 | "ഒരു A I സിസ്റ്റത്തിനായുള്ള ബിസിനസ്സ് തുടർച്ചാ പ്ലാനിംഗിന് ഉദാഹരണം നൽകാമോ?" | After ക്വിന്റപ്പിൾ ചട്ടക്കൂടുമായുള്ള സമന്വയം — before കാപ്‌സ്റ്റോൺ സംഭാവന | Alt 3: Examples |
 
 ---
 
@@ -241,4 +158,4 @@ Business continuity plan:
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-இன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

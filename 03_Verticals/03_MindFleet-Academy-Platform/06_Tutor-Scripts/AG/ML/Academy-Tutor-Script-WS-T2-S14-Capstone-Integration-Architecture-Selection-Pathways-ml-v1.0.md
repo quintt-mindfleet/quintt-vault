@@ -19,255 +19,154 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 
 # Tutor Script — WS-T2-S14: Capstone Integration Architecture & Selection Pathways (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 14-க்கான உரையாடல் வடிவ voice tutor script — அனைத்து Tier 2 கற்றல்களையும் ஒரு coherent capstone artefact ആയി எவ்வாறு integrate செய்வது, aur உங்கள் deployment context-க்கு ശരിயான architecture-നെ எவ்வாறு select செய்வது എൻ്റെபதை உள்ளடக்கியது.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 14 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — ടയർ 2-ലെ എല്ലാ പാഠങ്ങളും എങ്ങനെ ഒരൊറ്റ സമഗ്ര കാപ്‌സ്റ്റോൺ പ്രോജക്റ്റായി സമന്വയിപ്പിക്കാം, ആർക്കിടെക്ചർ സെലക്ഷൻ പാത്ത്‌വേകൾ എങ്ങനെ തിരഞ്ഞെടുക്കാം.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary teaching. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### തുടക്കം — From Sessions to Artefact
+### തുടക്കം — പാഠങ്ങളിൽ നിന്ന് പ്രായോഗിക ആർട്ടിഫാക്റ്റിലേക്ക്
 
-நீங்கள் பதிமூன்று Tier 2 sessions முடித்துவிட்டீர்கள் — Quintuple Persona Mesh, Governance Cycle, Protocol Stack, Periodic Table, O W A S P, N I S T A I RMF, E U A I Act, Indian A I Governance, Autonomous Enterprise, Data Governance, D P D P Act, R B I Master Direction, aur I R D A I Guidelines. ஒவ்வொரு session-ம் ஒரு framework, ஒரு case study, aur ஒரு capstone contribution கற்பித்தது.
+നിങ്ങൾ പതിമൂന്ന് ടയർ 2 സെഷനുകൾ വിജയകരമായി പൂർത്തിയാക്കിക്കഴിഞ്ഞു — ക്വിന്റപ്പിൾ പേഴ്സണ മെഷ്, ഗവേണൻസ് സൈക്കിൾ, പ്രോട്ടോക്കോൾ സ്റ്റാക്ക്, പീരിയോഡിക് ടേബിൾ, O W A S P, N I S T ചട്ടക്കൂട്, E U A I ആക്ട്, ഇന്ത്യൻ പോളിസി, ഓട്ടോണമസ് എന്റർപ്രൈസ്, ഡാറ്റാ ഗവേണൻസ്, D P D P ആക്ട്, R B I മാസ്റ്റർ ഡയറക്ഷൻ, കൂടാതെ I R D A I ഗൈഡ്‌ലൈൻസ്. ഓരോ സെഷനും ഓരോ ചട്ടക്കൂടും, പ്രായോഗിക ഉദാഹരണങ്ങളും, കാപ്‌സ്റ്റോൺ സംഭാവനകളും നിങ്ങൾക്ക് നൽകി.
 
-இப்போது integrate ചെയ്യാൻ வேண்டிய நேரம். ഈ session அவை அனைத்தையும் ஒரு coherent capstone artefact — the V2 Governance Architecture Specification — ஆக compose செய்வது எப்படி എൻ്റെறு கற்பிக்கிறது. நீங்கள் integration architecture, selection pathways, aur உங்கள் deployment context-க்கு right frameworks combination எவ்வாறு choose செய்வது എൻ്റെறு கற்பீர்கள்.
+ഇനി അതെല്ലാം ഒന്നിച്ച് ചേർക്കാനുള്ള സമയമാണ്. ഈ സെഷൻ നിങ്ങളുടെ V2 ഗവേണൻസ് ആർക്കിടെക്ചർ സ്പെസിഫിക്കേഷൻ എന്ന സമ്പൂർണ്ണ ആർട്ടിഫാക്റ്റിലേക്ക് എല്ലാത്തിനെയും സമന്വയിപ്പിക്കാൻ പഠിപ്പിക്കുന്നു.
 
-Capstone ஒரு test അല്ല. இது ஒரு build — ஒரு operational artefact அது உங்கள் ability-നെ demonstrate செய்கிறது — ஒரு real deployment context-க்கு Governance-First A I architecture compose ചെയ്യാൻும்.
+കാപ്‌സ്റ്റോൺ എന്നത് വെറുമൊരു പരീക്ഷയല്ല. അതൊരു നിർമ്മിതിയാണ് — ഒരു യഥാർത്ഥ എന്റർപ്രൈസ് സാഹചര്യത്തിൽ ഗവേണൻസ്-ഫസ്റ്റ് A I ആർക്കിടെക്ചർ നടപ്പിലാക്കാനുള്ള നിങ്ങളുടെ കഴിവിന്റെ തെളിവാണത്.
 
-### The Capstone Architecture — Five Layers
+### കാപ്‌സ്റ്റോൺ ആർക്കിടെക്ചറിലെ അഞ്ച് അടരുകൾ
 
-V2 Governance Architecture Specification five layers-ல் structured ஆகிறது:
+നിങ്ങളുടെ V2 ആർക്കിടെക്ചർ അഞ്ച് പ്രധാന അടരുകളിലായാണ് (Layers) നിർമ്മിക്കുന്നത്:
 
-**Layer 1 — Risk Classification (Periodic Table):** உங்கள் deployment context-க்கான complete 40-risk matrix. ஒவ்வொரு risk-ம் category, severity, aur likelihood ஆல் classified. Three highest-priority risks identified.
+1. **അടര് 1 — റിസ്ക് വർഗ്ഗീകരണം (Periodic Table):** നിങ്ങളുടെ വിന്യാസത്തിനായുള്ള സമ്പൂർണ്ണ 40-റിസ്ക് മാട്രിക്സ്. ഏറ്റവും ഉയർന്ന മുൻഗണനയുള്ള മൂന്ന് റിസ്കുകൾ കണ്ടെത്തുക.
+2. **അടര് 2 — ഗവേണൻസ് സൈക്കിൾ നിർവ്വഹണം:** അഞ്ച് ഘട്ടങ്ങളുള്ള ഗവേണൻസ് സൈക്കിൾ പ്രയോഗിക്കുക. ഓരോ ഘട്ടത്തിലും മനുഷ്യ മേൽനോട്ട ഗേറ്റുകളും പ്രവർത്തന സൂചകങ്ങളും നൽകുക.
+3. **അടര് 3 — പ്രോട്ടോക്കോൾ സ്റ്റാക്ക് രൂപീകരണം:** അഞ്ച് പ്രോട്ടോക്കോൾ ക്ലാസുകൾ വ്യക്തമാക്കുക. അഗോറ (AGORA), T A P, A C P, F C P, A2A എന്നിവയുടെ പ്രവർത്തനം നിശ്ചയിക്കുക.
+4. **അടര് 4 — പേഴ്സണ മെഷ് സ്പെസിഫിക്കേഷൻ:** ആവശ്യമായ പേഴ്സണകളും അവയുടെ അധികാര പരിധികളും (Authority Bounds) നിശ്ചയിക്കുക.
+5. **അടര് 5 — റെഗുലേറ്ററി കംപ്ലയൻസ് മാപ്പ്:** N I S T, E U A I ആക്ട്, D P D P ആക്ട്, സെക്ടറൽ റെഗുലേറ്റർമാർ എന്നിവയുമായുള്ള പൊരുത്തം രേഖപ്പെടുത്തുക.
 
-**Layer 2 — Governance Cycle Implementation:** உங்கள் deployment-இன் A I lifecycle-க்கு mapped five-stage Governance Cycle. ஒவ்வொரு stage-ம் human oversight gate aur operational indicator உடன். One cross-stage hook aur one Stage 5 mechanism specified.
+### അഞ്ച് അടരുകളുടെ സമന്വയം
 
-**Layer 3 — Protocol Stack Composition:** உங்கள் deployment-க்கான protocol stack. Five protocol classes specified. Protocols ஒவ்வொரு class-லிருந்தும் selected (QS-native, external, ya custom). ஒவ்வொரு interaction point-லும் validation mechanisms.
+ഈ അഞ്ച് അടരുകളും പരസ്പരം ആശ്രയിച്ചാണ് നിൽക്കുന്നത്:
+- റിസ്ക് ക്ലാസിഫിക്കേഷൻ ഗവേണൻസ് സൈക്കിളിലെ ആക്ഷൻ ക്ലാസുകൾ നിശ്ചയിക്കുന്നു.
+- ഗവേണൻസ് സൈക്കിൾ ഏത് പ്രോട്ടോക്കോളുകൾ വേണമെന്ന് തീരുമാനിക്കുന്നു.
+- പ്രോട്ടോക്കോൾ സ്റ്റാക്ക് പേഴ്സണകൾ തമ്മിലുള്ള വിനിമയം നിയന്ത്രിക്കുന്നു.
+- പേഴ്സണ മെഷ് റെഗുലേറ്ററി ആവശ്യങ്ങൾ നിറവേറ്റുന്നു.
+- റെഗുലേറ്ററി നിയമങ്ങൾ ഏത് റിസ്കുകളാണ് പ്രധാനം എന്ന് നിർണ്ണയിക്കുന്നു.
 
-**Layer 4 — Persona Mesh Specification:** உங்கள் deployment-க்கான 5 classes aur 13 personas. ஒவ்வொரு persona-ലേക്ക്ம் Authority bounds specified (autonomous, approval-required, outside bounds, escalation). Mesh interaction patterns defined.
-
-**Layer 5 — Regulatory Compliance Map:** உங்கள் deployment context-க்கான regulatory landscape. N I S T A I RMF alignment, E U A I Act classification, D P D P Act compliance, sectoral regulator requirements. Three highest-priority gaps identified.
-
-### The Integration Architecture
-
-Five layers independent അല്ല. அவை ஒன்றுக்கொன்று interact aur depend ചെയ്യുന്നു:
-
-**Risk Classification feeds Governance Cycle:** Periodic Table-இன் risk classification Governance Cycle-இன் action class-നെ ஒவ்வொரு action-ലേക്ക്ம் determine செய்கிறது. S4-S5 risks Class 4-5 governance (human approval, multi-party) trigger ചെയ്യുന്നു. S1-S2 risks Class 1-2 governance (autonomous, standard) trigger ചെയ്യുന്നു.
-
-**Governance Cycle feeds Protocol Stack:** Governance Cycle-இன் stages ഏത് protocols use செய்யப்படுகின்றன എൻ്റെபதை determine ചെയ്യുന്നു. Stage 2 (Approve) AGORA negotiation பயன்படுத்துகிறது. Stage 3 (Execute & Monitor) ACP execution பயன்படுத்துகிறது FCP synchronization உடன். Stage 4 (Audit) audit trails-க்காக A2A communication பயன்படுத்துகிறது.
-
-**Protocol Stack feeds Persona Mesh:** Protocols personas எவ்வாறு interact ചെയ്യുന്നു എൻ്റെபதை define ചെയ്യുന്നു. A2A persona-to-persona communication enable செய்கிறது. TAP persona authority bounds define செய்கிறது. AGORA cross-persona negotiation manage செய்கிறது.
-
-**Persona Mesh feeds Regulatory Compliance:** Persona mesh-இன் authority bounds human oversight-க்கான regulatory requirements satisfy ചെയ്യുന്നു. Mesh-இன் audit trails transparency requirements satisfy ചെയ്യുന്നു. Mesh-இன் data isolation data protection requirements satisfy ചെയ്യുന്നു.
-
-**Regulatory Compliance feeds Risk Classification:** Regulatory requirements ഏത് risks material എൻ്റെபதை determine ചെയ്യുന്നു. E U A I Act உங்கள் deployment-നെ high-risk എൻ്റെறு classify செய்தால், உங்கள் Periodic Table S4-S5 risks present എൻ്റെறு classify ചെയ്യാൻ வேண்டும்.
-
-Tier 2 graduate-இன் discipline: five layers-നെ ஒரு integrated system ആയി implement ചെയ്യാൻுங்கள், five separate documents അല്ല. Layers interact — ஒரு layer-ல் ஒரு weakness மற்ற layer-களில் vulnerabilities സൃഷ്ടിക്കാൻுகிறது.
-
-[BRANCH: "Which layer should I start with? Is there a specific order?"]
+[BRANCH: "ഞാൻ ഏത് അടരിൽ നിന്നാണ് തുടങ്ങേണ്ടത്? എന്തെങ്കിലും പ്രത്യേക ക്രമമുണ്ടോ?"]
 → Alternative 1: Analogy
 
-### Selection Pathways — Three Deployment Contexts
+### തിരഞ്ഞെടുപ്പ് വഴികൾ (Selection Pathways) — മൂന്ന് പ്രധാന വിന്യാസങ്ങൾ
 
-Capstone architecture deployment context-க்கு adapt ஆகிறது. Three common pathways:
+നിങ്ങളുടെ വിന്യാസ മേഖലയ്ക്കനുസരിച്ച് മൂന്ന് പ്രധാന വഴികൾ തിരഞ്ഞെടുക്കാം:
 
-**Pathway 1 — Financial Services A I (Credit Scoring, Fraud Detection):**
-- Risk Classification: G-1, H-3, M-2 primary risks (S4-High)
-- Governance Cycle: Full five-stage implementation human-in-loop-உடன் Class 3-4 actions-க்கு
-- Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு
-- Persona Mesh: Credit Scoring persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: R B I Master Direction, D P D P Act, N I S T A I RMF, E U A I Act (if applicable)
+1. **ഫിനാൻഷ്യൽ സർവീസസ് വഴി (ക്രെഡിറ്റ് സ്കോറിംഗ്):**  
+   - റിസ്കുകൾ: G-1 (പക്ഷപാതം), H-3 (മേൽനോട്ട കുറവ്), M-2 (ഡാറ്റാ പോയിസണിംഗ്).  
+   - പ്രോട്ടോക്കോളുകൾ: അഗോറ, T A P, A C P.  
+   - നിയമങ്ങൾ: R B I മാസ്റ്റർ ഡയറക്ഷൻ, D P D P ആക്ട്, N I S T.
 
-**Pathway 2 — Insurance A I (Claims Processing, Underwriting):**
-- Risk Classification: G-1, E-2, M-6 primary risks (S4-S5)
-- Governance Cycle: Full five-stage implementation claims above threshold-க்கு human-in-loop-உடன்
-- Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு, A2A cross-product coordination-க்கு
-- Persona Mesh: Claims Adjudication persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: I R D A I Guidelines, D P D P Act, N I S T A I RMF
+2. **ഇൻഷുറൻസ് വഴി (ക്ലെയിംസ് പ്രോസസ്സിംഗ്):**  
+   - റിസ്കുകൾ: G-1, E-2 (ഡാറ്റ ചോർച്ച), M-6 (പ്രോംപ്റ്റ് ഇൻജക്ഷൻ).  
+   - പ്രോട്ടോക്കോളുകൾ: അഗോറ, T A P, A C P, A2A.  
+   - നിയമങ്ങൾ: I R D A I ഗൈഡ്‌ലൈൻസ്, D P D P ആക്ട്.
 
-**Pathway 3 — Education A I (Tutor System, Assessment):**
-- Risk Classification: E-1, E-2, E-3 primary risks (S4-S5)
-- Governance Cycle: Full five-stage implementation tutor abstention protocol-உடன்
-- Protocol Stack: AGORA negotiation-க்கு, TAP authority-க்கு, ACP execution-க்கு, MCP external context-க்கு
-- Persona Mesh: Tutor persona (Class 1, restricted), Assessment persona (Class 2), Student Support persona (Class 2)
-- Regulatory Compliance: UGC guidelines, D P D P Act, N I S T A I RMF
+3. **വിദ്യാഭ്യാസ പ്ലാറ്റ്‌ഫോം വഴി (ട്യൂട്ടർ സിസ്റ്റം):**  
+   - റിസ്കുകൾ: E-1 (സിലബസിന് പുറത്തുനിന്നുള്ള മറുപടി), E-2, E-3 (പരീക്ഷാ സുതാര്യത).  
+   - പ്രോട്ടോക്കോളുകൾ: T A P, M C P, അബ്സ്റ്റെൻഷൻ പ്രോട്ടോക്കോൾ.  
+   - നിയമങ്ങൾ: യു ജി സി, D P D P ആക്ട്.
 
-[BRANCH: "What if my deployment context doesn't fit any of these pathways?"]
+[BRANCH: "എന്റെ പ്രോജക്റ്റ് ഈ മൂന്ന് വഴികളിലും പെടുന്നില്ലെങ്കിൽ എന്തുചെയ്യണം?"]
 → Alternative 2: ELI5
 
-### Enterprise Case Study — NBFC Capstone Integration
+### എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — N B F C കാപ്‌സ്റ്റോൺ ഇന്റഗ്രേഷൻ
 
-A 480 കോടി രൂപ Indian NBFC A I credit scoring system deploy செய்தது. ഈ deployment-க்கான capstone architecture:
+₹480 കോടിയുടെ N B F C അഞ്ച് അടരുകളും ഒന്നിച്ച് ചേർത്ത് തങ്ങളുടെ V2 ആർക്കിടെക്ചർ പൂർത്തിയാക്കി:
+- അടര് 1-ൽ G-1, H-3, M-2 റിസ്കുകൾ അടയാളപ്പെടുത്തി.
+- അടര് 2-ൽ ₹5 ലക്ഷത്തിന് മുകളിലുള്ള വായ്പകൾക്ക് T A P ക്ലാസ് 3 ഹ്യൂമൻ അപ്രൂവൽ ഗേറ്റ് വെച്ചു.
+- അടര് 3-ൽ അഗോറ ചർച്ചയും T A P ടയേർഡ് അതോറിറ്റിയും ചേർത്തു.
+- അടര് 4-ൽ ക്രെഡിറ്റ് സ്കോറിംഗ്, ഫിനാൻസ്, ഫ്രോഡ് ഡിറ്റക്ഷൻ, ഹ്യൂമൻ റിവ്യൂ പേഴ്സണകൾ ഉണ്ടാക്കി.
+- അടര് 5-ൽ R B I, D P D P, N I S T നിയമങ്ങൾ പാലിച്ച് ഓഡിറ്റ് ഉറപ്പാക്കി.
 
-**Layer 1 — Risk Classification:**
-- G-1 (Biased Adjudication, S4): Primary risk — credit decisions-ல் demographic skew
-- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers A I recommendations rubber-stamping
-- M-2 (Training Data Poisoning, S4): Tertiary risk — third-party data vendor contamination
+ഇത് യഥാർത്ഥ എന്റർപ്രൈസ് വിജയമാണ്.
 
-**Layer 2 — Governance Cycle:**
-- Stage 1 (Draft): Credit decision draft risk classification, rationale, expected outcome உடன்
-- Stage 2 (Approve): Human review gate ₹5 lakh-നെ மிஞ்சிய அனைத்து decisions-ലേക്ക്ம் (TAP Class 3)
-- Stage 3 (Execute & Monitor): Decision parameters real-time monitoring, bias metrics
-- Stage 4 (Audit): Decision patterns quarterly audit, bias metrics, override rates
-- Stage 5 (Learn): Pattern recognition, threshold calibration, persona memory update
-
-**Layer 3 — Protocol Stack:**
-- Negotiation: AGORA cross-persona negotiation-க்கு (Credit Scoring ↔ Finance)
-- Authority: TAP tiered authority (₹5 lakh-க்கு கீழ் Class 1 auto-approve, அதற்கு மேல் Class 3 human approval)
-- Execution: ACP autonomous credit decision execution-க்கு
-- Communication: A2A persona-to-persona messages-க்கு
-- Validation: ஒவ்வொரு interaction point-லும் input validation, output validation, identity verification
-
-**Layer 4 — Persona Mesh:**
-- Credit Scoring persona (Class 2): Credit decisions draft செய்கிறது, approval/rejection recommend செய்கிறது
-- Finance persona (Class 2): Cost implications review செய்கிறது, budget allocations approve செய்கிறது
-- Fraud Detection persona (Class 2): Anomalous patterns detect செய்கிறது, suspicious applications flag செய்கிறது
-- Human Review persona (Class 4): ₹5 lakh-നെ மிஞ்சிய decisions approve/reject செய்கிறது, A I recommendations override செய்கிறது
-
-**Layer 5 — Regulatory Compliance:**
-- R B I Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
-- R B I Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
-- D P D P Act: Consent, purpose limitation, data minimisation, security safeguards
-- N I S T A I RMF: GOVERN, MAP, MEASURE, MANAGE alignment
-- E U A I Act: High-risk classification, six core obligations (vendor compliance-க்கு)
-
-Result: ஒரு complete, integrated capstone artefact அது அனைத்து five layers-ஐயும் simultaneously satisfy செய்கிறது. NBFC-இன் capstone demonstrate செய்தது ki Governance-First A I architecture ஒரு real deployment context-க்கு compose ചെയ്യാൻ முடியும்.
-
-[BRANCH: "How do I know if my capstone is complete? What's the minimum viable artefact?"]
+[BRANCH: "എന്റെ കാപ്‌സ്റ്റോൺ പൂർത്തിയായെന്ന് എങ്ങനെ അറിയാം? മിനിമം വയബിൾ ആർട്ടിഫാക്റ്റ് എന്താണ്?"]
 → Alternative 3: Examples
 
-### The Minimum Viable Capstone
+### മിനിമം വയബിൾ കാപ്‌സ്റ്റോൺ (MVC)
 
-Minimum viable capstone artefact அனைத்து five layers-ஐயும் address ചെയ്യാൻ வேண்டும், ஆனால் equal depth ആയി അല്ല. ஒவ்வொரு layer-க்கான minimum depth:
+അഞ്ച് അടരുകളിലും അടിസ്ഥാനപരമായ കാര്യങ്ങൾ ഉണ്ടെങ്കിൽ നിങ്ങളുടെ കാപ്‌സ്റ്റോൺ പൂർണ്ണമാണ്:
+- അടര് 1: പ്രധാനപ്പെട്ട 5 റിസ്കുകൾ തരംതിരിക്കുക.
+- അടര് 2: അഞ്ച് ഘട്ടങ്ങൾ മാപ്പ് ചെയ്ത് ഗേറ്റുകൾ നൽകുക.
+- അടര് 3: ആവശ്യമായ പ്രോട്ടോക്കോളുകൾ തിരഞ്ഞെടുക്കുക.
+- അടര് 4: കുറഞ്ഞത് 3 പേഴ്സണകളും അധികാര പരിധികളും നൽകുക.
+- അടര് 5: ബാധകമായ 3 നിയമങ്ങളും ഒരു വിടവും രേഖപ്പെടുത്തുക.
 
-**Layer 1 — Risk Classification:** Periodic Table-லிருந்து உங்கள் context-க்கான top 5 risks identify ചെയ്യാൻுங்கள். Severity aur likelihood classify ചെയ്യാൻுங்கள். ஒவ்வொன்றிற்கும் governance mechanism specify ചെയ്യാൻுங்கள்.
+ഇതൊരു കുറുക്കുവഴിയല്ല — ശക്തമായൊരു അടിത്തറയാണ്.
 
-**Layer 2 — Governance Cycle:** Five stages உங்கள் A I lifecycle-க்கு map ചെയ്യാൻுங்கள். ஒவ்வொரு stage-ലേക്ക്ம் ஒரு human oversight gate specify ചെയ്യാൻுங்கள். ஒரு cross-stage hook identify ചെയ്യാൻுங்கள்.
+### ഉപസംഹാരം — സെഷൻ 15-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-**Layer 3 — Protocol Stack:** உங்கள் deployment ഏത് protocol classes require செய்கிறது എൻ്റെபதை identify ചെയ്യാൻுங்கள். ஒவ்வொரு required class-லிருந்தும் ஒரு protocol select ചെയ്യാൻுங்கள். ஒரு validation mechanism specify ചെയ്യാൻுங்கள்.
+സെഷൻ 15 കാപ്‌സ്റ്റോൺ ഡിഫൻസ് പ്രോട്ടോക്കോൾ പഠിപ്പിക്കുന്നു — നിങ്ങളുടെ പ്രോജക്റ്റ് എങ്ങനെ ബോർഡിന് മുന്നിൽ അവതരിപ്പിക്കണം, എങ്ങനെ അതിനെ ന്യായീകരിക്കണം എന്ന് പഠിക്കുന്നു.
 
-**Layer 4 — Persona Mesh:** உங்கள் deployment require ചെയ്യാൻும் personas identify ചെയ്യാൻுங்கள் (minimum 3). ஒவ்வொன்றிற்கும் authority bounds specify ചെയ്യാൻுங்கள். ஒரு mesh interaction pattern define ചെയ്യാൻுங்கள்.
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-**Layer 5 — Regulatory Compliance:** உங்கள் context-க்கு apply ചെയ്യാൻும் regulations identify ചെയ്യാൻுங்கள் (minimum 3). ஒவ்வொன்றும் எவ்வாறு satisfied ஆகிறது എൻ്റെபதை specify ചെയ്യാൻுங்கள். ஒரு compliance gap identify ചെയ്യാൻுங்கள்.
-
-Minimum viable capstone ஒரு shortcut അല്ല — இது ஒரு foundation. அடுத்தடுத்த iterations-ல் நீங்கள் എപ്പോൾம் ஒவ்வொரு layer-ஐயும் ஆழப்படுத்தலாம். Discipline: minimum viable artefact-നെ தொடங்குங்கள், பின்னர் iterate ചെയ്യാൻுங்கள்.
-
-### Capstone Contribution — V2 Governance Architecture Specification
-
-ഈ session capstone integration session. உங்கள் V2 Governance Architecture Specification ഈ entire course-இன் deliverable.
-
-இன்றைய Hour 3 work: உங்கள் V2 Governance Architecture Specification build ചെയ്യാൻுங்கள். அனைத்து five layers-ലേക്ക്ம் minimum viable capstone-നെ தொடங்குங்கள். பின்னர் deeper analysis-க்கான three highest-priority areas identify ചെയ്യാൻுங்கள்.
-
-### ഉപസംഹാരം — Session 15 Se Pehle Sochna
-
-Session 15 Capstone Defence Protocol — உங்கள் capstone artefact எவ்வாறு present செய்வது aur defend செய்வது എൻ്റെபதை சொல்லும்.
-
-உங்கள் comprehension-க்கு மூன்று ചോദ്യംகள்:
-
-1. Capstone architecture ஏன் ஒரு comprehensive document അല്ലாமல் five layers பயன்படுத்துகிறது?
-2. Five layers எவ்வாறு interact ചെയ്യുന്നു — ஒரு layer-ல் weakness மற்ற layer-களில் vulnerabilities സൃഷ്ടിക്കാൻும் போது എന്ത് நடக்கிறது?
-3. Minimum viable capstone ஏன் ஒரு shortcut അല്ല, foundation?
+1. ഒരൊറ്റ വലിയ രേഖയ്ക്ക് പകരം എന്തുകൊണ്ടാണ് കാപ്‌സ്റ്റോൺ അഞ്ച് അടരുകളായി നിർമ്മിക്കുന്നത്?
+2. അഞ്ച് അടരുകൾ എങ്ങനെയാണ് പരസ്പരം വിനിമയം നടത്തുന്നത്?
+3. മിനിമം വയബിൾ കാപ്‌സ്റ്റോൺ എന്തുകൊണ്ടാണ് ഒരു കുറുക്കുവഴിയല്ലാതെ ശക്തമായ അടിത്തറയാകുന്നത്?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Which layer should I start with? Is there a specific order?"
-> **Purpose:** Recommended layer ordering விளக்கவும்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഞാൻ ഏത് അടരിൽ നിന്നാണ് തുടങ്ങേണ്ടത്? എന്തെങ്കിലും പ്രത്യേക ക്രമമുണ്ടോ?"  
+> **ലക്ഷ്യം:** അടരുകൾ നിർമ്മിക്കേണ്ട ക്രമം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-ஒரு வீடு கட்டுவது போல சிந்தியுங்கள். நீங்கள் roof-ஐத் தொடங்குவதில்லை. Foundation-ஐத் தொடங்குகிறீர்கள். பின்னர் walls. பின்னர் plumbing aur electrical. பின்னர் interior. பின்னர் roof.
+ഒരു വീട് പണിയുന്നതുപോലെ ഇതിനെ കാണുക. മേൽക്കൂരയിൽ നിന്നല്ല തുടങ്ങുന്നത്. ആദ്യം അടിത്തറ, പിന്നെ ചുവരുകൾ, പ്ലംബിംഗ്, ഇലക്ട്രിക്കൽ, ഒടുവിൽ മേൽക്കൂര.
 
-Capstone layers அதே மாதிரி செயல்படுகின்றன:
+കാപ്‌സ്റ്റോണും ഇതുപോലെയാണ്:
+1. **അടര് 1 (റിസ്ക് വർഗ്ഗീകരണം) ആണ് അടിത്തറ.** എന്തൊക്കെ റിസ്കുകളാണ് ഉള്ളതെന്ന് അറിയാതെ ഗവേണൻസ് ഉണ്ടാക്കാൻ കഴിയില്ല.
+2. **അടര് 2 (ഗവേണൻസ് സൈക്കിൾ) ആണ് ചുവരുകൾ.** തീരുമാനങ്ങൾ എങ്ങനെ ഒഴുകുന്നു എന്ന് നിശ്ചയിക്കുന്നു.
+3. **അടര് 3 (പ്രോട്ടോക്കോൾ സ്റ്റാക്ക്) പ്ലംബിംഗും വയറിംഗുമാണ്.** സിസ്റ്റം സാങ്കേതികമായി എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് തീരുമാനിക്കുന്നു.
+4. **അടര് 4 (പേഴ്സണ മെഷ്) വീടിനകത്തെ താമസക്കാരാണ്.** ആരൊക്കെ എന്ത് ചെയ്യുന്നു എന്ന് വ്യക്തമാക്കുന്നു.
+5. **അടര് 5 (റെഗുലേറ്ററി കംപ്ലയൻസ്) കംപ്ലീഷൻ സർട്ടിഫിക്കറ്റാണ്.** നിയമപരമായി എല്ലാം സുരക്ഷിതമാണെന്ന് ഉറപ്പാക്കുന്നു.
 
-**Layer 1 (Risk Classification) ஐத் தொடங்குங்கள்.** இது foundation. நீங்கள் എന്ത് risks govern செய்கிறீர்கள் എൻ്റെறு தெரியாமல் governance design ചെയ്യാൻ முடியாது. Periodic Table risk vocabulary தருகிறது — நீங்கள் அதனுடன் build செய்வதற்கு முன்பு அதை speak ചെയ്യാൻ வேண்டும்.
-
-**பின்னர் Layer 2 (Governance Cycle).** Risks தெரிந்தவுடன், நீங்கள் governance process design செய்கிறீர்கள். Governance Cycle actions system-ல் எவ்வாறு flow ஆகின்றன എൻ്റെறு சொல்கிறது — Draft, Approve, Execute & Monitor, Audit, Learn. Layer 1-இன் risk classification action classes aur oversight gates determine செய்கிறது.
-
-**பின்னர் Layer 3 (Protocol Stack).** Governance process இருந்தவுடன், நீங்கள் technical implementation design செய்கிறீர்கள். Protocol Stack system governance எவ்வாறு enforce செய்கிறது എൻ്റെறு சொல்கிறது — ഏത് stages-ல் ഏത് protocols use செய்யப்படுகின்றன, validation எவ்வாறு வேலை செய்கிறது, authority எவ்வாறு check செய்யப்படுகிறது.
-
-**பின்னர் Layer 4 (Persona Mesh).** Technical implementation இருந்தவுடன், நீங்கள் actors design செய்கிறீர்கள். Persona Mesh agents யார், அவர்களிடம் എന്ത് authority உள்ளது, அவர்கள் எவ்வாறு interact செய்கிறார்கள் എൻ്റെறு சொல்கிறது.
-
-**பின்னர் Layer 5 (Regulatory Compliance).** அனைத்து ഞാൻகு layers இருந்தவுடன், நீங்கள் compliance verify செய்கிறீர்கள். Regulatory Compliance Map ഏത് regulations apply ചെയ്യുന്നു மற்றும் உங்கள் architecture அவற்றை எவ்வாறு satisfy செய்கிறது എൻ്റെறு சொல்கிறது.
-
-Order matter செய்கிறது ஏனெனில் ஒவ்வொரு layer-ம் previous-നെ depend செய்கிறது. Governance stages தெரியாமல் protocols design ചെയ്യാൻ முடியாது. Protocols தெரியாமல் personas design ചെയ്യാൻ முடியாது. Architecture தெரியாமல் compliance verify ചെയ്യാൻ முடியாது.
-
-Discipline: foundation-ஐத் தொடங்குங்கள். Build up. ஒவ்வொரு layer-ம் அடுத்ததை support செய்கிறது.
+ഓരോ അടരും തൊട്ടുമുമ്പുള്ള അടരിനെ താങ്ങിനിർത്തുന്നു.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "What if my deployment context doesn't fit any of these pathways?"
-> **Purpose:** Any context-க்கு capstone எவ்வாறு adapt செய்வது എൻ്റെபதை விளக்கவும்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എന്റെ പ്രോജക്റ്റ് ഈ മൂന്ന് വഴികളിലും പെടുന്നില്ലെങ്കിൽ എന്തുചെയ്യണം?"  
+> **ലക്ഷ്യം:** ഏത് മേഖലയ്ക്കും അനുയോജ്യമായ രീതിയിൽ കാപ്‌സ്റ്റോൺ എങ്ങനെ തയ്യാറാക്കാമെന്ന് വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-சரி, மூன்று pathways examples — மட்டுமே options അല്ല. Framework any context-க்கு adapt ஆகிறது. இவ்வாறு:
+നൽകിയിരിക്കുന്ന മൂന്ന് വഴികൾ വെറും ഉദാഹരണങ്ങൾ മാത്രമാണ്. നിങ്ങളുടെ പ്രോജക്റ്റ് ഹെൽത്ത്‌കെയറിലോ, റീട്ടെയിലിലോ, മാനുഫാക്ചറിംഗിലോ ആകാം:
 
-**Step 1 — உங்கள் context-இன் characteristics identify ചെയ്യാൻுங்கள்.** நீங்கள் ഏത് sector-ல் இருக்கிறீர்கள்? ഏത് A I capabilities deploy செய்கிறீர்கள்? ഏത് data process செய்கிறீர்கள்? ഏത് regulations apply ചെയ്യുന്നു?
+1. നിങ്ങളുടെ മേഖലയിലെ റിസ്കുകൾ പീരിയോഡിക് ടേബിളിൽ നിന്ന് കണ്ടെത്തുക.
+2. ഗവേണൻസ് സൈക്കിളിൽ അഞ്ച് ഘട്ടങ്ങൾ നൽകുക.
+3. നിങ്ങളുടെ ആവശ്യത്തിനനുസരിച്ച് പ്രോട്ടോക്കോളുകൾ ക്രമീകരിക്കുക.
+4. നിങ്ങളുടെ സിസ്റ്റത്തിലെ റോളുകൾക്ക് പേഴ്സണകൾ ഉണ്ടാക്കുക.
+5. നിങ്ങൾക്ക് ബാധകമായ നിയമങ്ങൾ രേഖപ്പെടുത്തുക.
 
-**Step 2 — உங்கள் context frameworks-உடன் map ചെയ്യാൻுங்கள்.** Periodic Table பயன்படுத்தி ഏത് risks relevant എൻ്റെபதை identify ചെയ്യാൻுங்கள். Governance Cycle பயன்படுத்தி governance process design ചെയ്യാൻுங்கள். Protocol Stack பயன்படுத்தி technical implementation design ചെയ്യാൻுங்கள். Persona Mesh பயன்படுத்தி actors design ചെയ്യാൻுங்கள். Regulatory Compliance Map பயன்படுத்தி applicable regulations identify ചെയ്യാൻுங்கள்.
-
-**Step 3 — Adapt ചെയ്യാൻுங்கள், copy ചെയ്യാൻாதீர்கள்.** மூன்று pathways examples, templates അല്ല. நீங்கள் healthcare-ல் A I deploy செய்தால், உங்கள் primary risks financial services-லிருந்து different — ஆனால் framework same. நீங்கள் manufacturing-ல் A I deploy செய்தால், உங்கள் personas different — ஆனால் Protocol Stack same.
-
-**Step 4 — fit-നെ validate ചെയ്യാൻுங்கள்.** உங்களிடம் கேளுங்கள்: ഈ architecture என் context-இன் specific risks address செய்கிறதா? அது applicable regulations satisfy செய்கிறதா? அது governance principles implement செய்கிறதா? Haan എൻ്റെறால், fit good. Nahi എൻ്റെறால், iterate ചെയ്യാൻுங்கள்.
-
-Key insight: Quintuple framework modular ஆகும். Periodic Table, Governance Cycle, Protocol Stack, Persona Mesh, aur Regulatory Compliance Map independent components அவை ஒரு coherent architecture ആയി compose ஆகின்றன. நீங்கள் அனைத்து ஐந்தையும் பயன்படுத்தலாம், அல்லது உங்கள் context-க்கு adapt செய்யலாம்.
-
-Tier 2 graduate-இன் discipline: உங்கள் context-നെ pathway-ல் force ചെയ്യാൻாதீர்கள். Framework-നെ உங்கள் context-க்கு adapt ചെയ്യാൻுங்கள். Framework tool ஆகும், constraint അല്ല.
+ക്വിന്റപ്പിൾ ചട്ടക്കൂട് ഒരു ഇലാസ്റ്റിക് ചട്ടക്കൂടാണ് — ഏത് മേഖലയ്ക്കും അനുയോജ്യമായ രീതിയിൽ ഇതിനെ പ്രയോഗിക്കാൻ സാധിക്കും.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "How do I know if my capstone is complete? What's the minimum viable artefact?"
-> **Purpose:** Minimum viable capstone criteria விளக்கவும்.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എന്റെ കാപ്‌സ്റ്റോൺ പൂർത്തിയായെന്ന് എങ്ങനെ അറിയാം? മിനിമം വയബിൾ ആർട്ടിഫാക്റ്റ് എന്താണ്?"  
+> **ലക്ഷ്യം:** മിനിമം വയബിൾ കാപ്‌സ്റ്റോൺ അളവുകോലുകൾ വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Capstone complete ஆகிறது அனைத்து five layers-ஐயும் minimum depth-ல் satisfy ചെയ്യാൻும் போது. "Minimum depth" എൻ്റെறால் എന്ത് എൻ്റെபது ஒவ்வொரு layer-ലേക്ക്ம், concrete example உடன்:
+ഒരു ബാങ്കിംഗ് പ്രോജക്റ്റിന്റെ മിനിമം വയബിൾ കാപ്‌സ്റ്റോൺ പരിശോധിക്കുക:
+- **അടര് 1:** G-1, H-3, M-2, I-1, E-2 എന്നീ അഞ്ച് റിസ്കുകൾ കണ്ടെത്തി.
+- **അടര് 2:** ₹5 ലക്ഷത്തിന് മുകളിലുള്ള വായ്പകൾക്ക് മനുഷ്യ അപ്രൂവൽ ഗേറ്റ് വെച്ചു.
+- **അടര് 3:** അഗോറ, T A P, A C P പ്രോട്ടോക്കോളുകൾ തിരഞ്ഞെടുത്തു.
+- **അടര് 4:** ക്രെഡിറ്റ് സ്കോറിംഗ്, ഹ്യൂമൻ റിവ്യൂവർ, ഫിനാൻസ് എന്നീ മൂന്ന് പേഴ്സണകൾ ഉണ്ടാക്കി.
+- **അടര് 5:** R B I, D P D P, N I S T നിയമങ്ങൾ പാലിച്ച് ഓഡിറ്റ് വിടവുകൾ അടച്ചു.
 
-**Layer 1 — Risk Classification (Minimum):**
-- Periodic Table-லிருந்து உங்கள் context-க்கான top 5 risks identify ചെയ്യാൻுங்கள்.
-- Severity aur likelihood classify ചെയ്യാൻுங்கள்.
-- ஒவ்வொன்றிற்கும் governance mechanism specify ചെയ്യാൻுங்கள்.
-
-*Example:* NBFC credit scoring deployment-க்கு:
-1. G-1 (Biased Adjudication, S4) — governance: human review gates, bias testing
-2. H-3 (Human Oversight Ineffectiveness, S4) — governance: mandatory documented review
-3. M-2 (Training Data Poisoning, S4) — governance: data pipeline forensics
-4. I-1 (Authority Boundary Breach, S4) — governance: TAP tiered authority
-5. E-2 (Cross-Tenant Data Leakage, S5) — governance: database-level tenant isolation
-
-**Layer 2 — Governance Cycle (Minimum):**
-- Five stages உங்கள் A I lifecycle-க்கு map ചെയ്യാൻுங்கள்.
-- ஒவ்வொரு stage-ലേക്ക്ம் ஒரு human oversight gate specify ചെയ്യാൻுங்கள்.
-- ஒரு cross-stage hook identify ചെയ്യാൻுங்கள்.
-
-*Example:* Stage 2 gate = ₹5 lakh-നെ மிஞ்சிய credit decisions-க்கு human approval. Cross-stage hook = Stage 4 audit findings Stage 5 learning-க்கு feed ചെയ്യുന്നു, அது Stage 1 draft quality update செய்கிறது.
-
-**Layer 3 — Protocol Stack (Minimum):**
-- உங்கள் deployment require ചെയ്യാൻும் protocol classes identify ചെയ്യാൻுங்கள்.
-- ஒவ்வொரு required class-லிருந்தும் ஒரு protocol select ചെയ്യാൻுங்கள்.
-- ஒரு validation mechanism specify ചെയ്യാൻுங்கள்.
-
-*Example:* Required classes: Negotiation (AGORA), Authority (TAP), Execution (ACP). Validation: ஒவ்வொரு A2A message-லும் input validation — identity verification, message structure validation.
-
-**Layer 4 — Persona Mesh (Minimum):**
-- Personas identify ചെയ്യാൻுங்கள் (minimum 3).
-- ஒவ்வொன்றிற்கும் authority bounds specify ചെയ്യാൻுங்கள்.
-- ஒரு mesh interaction pattern define ചെയ്യാൻுங்கள்.
-
-*Example:* Credit Scoring persona (Class 2, decisions draft செய்கிறது), Human Review persona (Class 4, ₹5 lakh-നെ மிஞ்சிய approves/rejects செய்கிறது), Finance persona (Class 2, budget implications review செய்கிறது). Interaction: Credit Scoring drafts → Finance reviews → Human Review approves (₹5 lakh-നെ மிஞ்சியால்).
-
-**Layer 5 — Regulatory Compliance (Minimum):**
-- ഏത് regulations apply ചെയ്യുന്നു identify ചെയ്യാൻுங்கள் (minimum 3).
-- ஒவ்வொன்றும் எவ்வாறு satisfied ஆகிறது എൻ്റെபதை specify ചെയ്യാൻுங்கள்.
-- ஒரு compliance gap identify ചെയ്യാൻுங்கள்.
-
-*Example:* R B I Master Direction (IT governance framework மூலம் satisfied), D P D P Act (consent management aur data minimisation மூலம் satisfied), N I S T A I RMF (GOVERN-MAP-MEASURE-MANAGE alignment மூலம் satisfied). Gap: E U A I Act conformity assessment இன்னும் complete செய்யப்படவில்லை.
-
-உங்கள் capstone அனைத்து five layers-ஐயும் ഈ minimum depth-ல் address செய்தால், அது complete. நீங்கள் എപ്പോൾம் ஆழப்படுத்தலாம் — ஆனால் minimum viable artefact ஒரு solid foundation.
+ഇത്രയും കാര്യങ്ങൾ കൃത്യമായി ഉണ്ടെങ്കിൽ നിങ്ങളുടെ കാപ്‌സ്റ്റോൺ V2 പൂർണ്ണമാണ്!
 
 ---
 
@@ -275,9 +174,9 @@ Capstone complete ஆகிறது அனைத்து five layers-ஐயு
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Which layer should I start with? Is there a specific order?" | "Integration Architecture" க்குப் பிறகு — "Selection Pathways" க்கு முன் | Alt 1: Analogy |
-| 2 | "What if my deployment context doesn't fit any of these pathways?" | "Selection Pathways" க்குப் பிறகு — "Enterprise Case Study" க்கு முன் | Alt 2: ELI5 |
-| 3 | "How do I know if my capstone is complete? What's the minimum viable artefact?" | "Enterprise Case Study" க்குப் பிறகு — "Minimum Viable Capstone" க்கு முன் | Alt 3: Examples |
+| 1 | "ഞാൻ ഏത് അടരിൽ നിന്നാണ് തുടങ്ങേണ്ടത്? എന്തെങ്കിലും പ്രത്യേക ക്രമമുണ്ടോ?" | After അഞ്ച് അടരുകളുടെ സമന്വയം — before സെലക്ഷൻ പാത്ത്‌വേകൾ | Alt 1: Analogy |
+| 2 | "എന്റെ പ്രോജക്റ്റ് ഈ മൂന്ന് വഴികളിലും പെടുന്നില്ലെങ്കിൽ എന്തുചെയ്യണം?" | After സെലക്ഷൻ പാത്ത്‌വേകൾ — before എന്റർപ്രൈസ് കേസ് സ്റ്റഡി | Alt 2: ELI5 |
+| 3 | "എന്റെ കാപ്‌സ്റ്റോൺ പൂർത്തിയായെന്ന് എങ്ങനെ അറിയാം? മിനിമം വയബിൾ ആർട്ടിഫാക്റ്റ് എന്താണ്?" | After എന്റർപ്രൈസ് കേസ് സ്റ്റഡി — before മിനിമം വയബിൾ കാപ്‌സ്റ്റോൺ | Alt 3: Examples |
 
 ---
 
@@ -285,4 +184,4 @@ Capstone complete ஆகிறது அனைத்து five layers-ஐயு
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-இன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

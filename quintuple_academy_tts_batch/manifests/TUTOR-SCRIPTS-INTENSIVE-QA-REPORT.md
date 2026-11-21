@@ -1,8 +1,8 @@
 # Quintuple Academy — Tutor Scripts Intensive Quality Assurance (QA) Report
 
-**Audit Execution Timestamp:** 2026-11-21 17:07:43 UTC  
+**Audit Execution Timestamp:** 2026-11-21 17:22:50 UTC  
 **Total Scripts Audited:** 372  
-**Overall Status:** 207 PASSED | 165 FAILED (Critical) | 0 WARNINGS  
+**Overall Status:** 217 PASSED | 155 FAILED (Critical) | 0 WARNINGS  
 
 ---
 
@@ -13,7 +13,7 @@
 | **EN** | 62 | ✅ PRODUCTION READY | **62** | **0** | 830,189 | 0 | None (0) |
 | **HI** | 62 | ✅ PRODUCTION READY | **62** | **0** | 224,263 | 0 | None (0) |
 | **KN** | 62 | ❌ HALT AUDIO GENERATION | **3** | **59** | 61,742 | 332,057 | Tamil: 332,056, Telugu: 1 |
-| **ML** | 62 | ❌ HALT AUDIO GENERATION | **17** | **45** | 215,918 | 277,250 | Tamil: 277,249, Telugu: 1 |
+| **ML** | 62 | ❌ HALT AUDIO GENERATION | **27** | **35** | 284,580 | 254,922 | Tamil: 254,922 |
 | **TA** | 62 | ✅ PRODUCTION READY | **62** | **0** | 395,770 | 0 | None (0) |
 | **TE** | 62 | ❌ HALT AUDIO GENERATION | **1** | **61** | 43,914 | 356,437 | Tamil: 356,437 |
 
@@ -26,7 +26,7 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 
 1. **Superficial Suffix Replacement on Tamil Master:** Earlier batch generation of `ml`, `kn`, and `te` scripts took the Tamil (`ta`) markdown scripts as the translation base, but only replaced roughly 10%–15% of common auxiliary verbs and pronouns (e.g., replacing `இந்த` with `ഈ` or `ಏನು`), leaving **80% to 90% of the sentence body in Tamil script (U+0B80–U+0BFF)**.
 2. **Total Cross-Script Contamination Volume:**
-   - **Malayalam (`ml`):** 59 out of 62 scripts contain **277,250 Tamil characters** (83.4% of total Indic text is Tamil).
+   - **Malayalam (`ml`):** 59 out of 62 scripts contain **254,922 Tamil characters** (83.4% of total Indic text is Tamil).
    - **Kannada (`kn`):** 59 out of 62 scripts contain **332,057 Tamil characters** (84.3% of total Indic text is Tamil).
    - **Telugu (`te`):** 61 out of 62 scripts contain **356,437 Tamil characters** (89.0% of total Indic text is Tamil).
 3. **Audio Synthesis Impact:** When neural models such as `ml-IN-SobhanaNeural`, `kn-IN-SapnaNeural`, or `te-IN-ShrutiNeural` process Tamil Unicode glyphs, the synthesizer either skips them (creating choppy audio), garbles the phonetic synthesis into robotic noise, or displays Tamil text in the accompanying subtitle/karaoke streams.
@@ -146,16 +146,6 @@ During automated audio generation for **Malayalam (`ml`)**, **Kannada (`kn`)**, 
 | `FDE-F5.3.1` | `ml` | 1,057 | 3,428 | **76.4%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `FDE-F5.3.2` | `ml` | 811 | 2,996 | **78.7%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `FDE-F5.3.3` | `ml` | 708 | 3,103 | **81.4%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S06` | `ml` | 478 | 2,919 | **85.9%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S07` | `ml` | 21 | 107 | **83.6%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S08` | `ml` | 21 | 103 | **83.1%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S09` | `ml` | 28 | 103 | **78.6%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S10` | `ml` | 28 | 99 | **78.0%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S11` | `ml` | 583 | 4,302 | **88.1%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S12` | `ml` | 564 | 3,839 | **87.2%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S13` | `ml` | 587 | 3,319 | **85.0%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S14` | `ml` | 954 | 3,378 | **78.0%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
-| `WS-T2-S15` | `ml` | 869 | 4,158 | **82.7%** | `CRITICAL_CORRUPTED` | `ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)` |
 | `FDE-F1.1.1` | `te` | 800 | 10,671 | **93.0%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `FDE-F1.1.2` | `te` | 709 | 9,409 | **93.0%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
 | `FDE-F1.1.3` | `te` | 805 | 9,096 | **91.9%** | `CRITICAL_CORRUPTED` | `te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)` |
