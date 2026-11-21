@@ -170,7 +170,7 @@ for cue_slug, cue_label, cue_text in COMMON_CUES:
         })
 
 # Parse all tutor script files
-all_scripts = sorted(glob.glob(os.path.join(BASE_VAULT, "Academy-Tutor-Script-*.md")))
+all_scripts = sorted(glob.glob(os.path.join(BASE_VAULT, "**", "Academy-Tutor-Script-*.md"), recursive=True))
 print(f"Found {len(all_scripts)} tutor scripts in vault.")
 
 for sc in all_scripts:

@@ -3,16 +3,19 @@ title: Tutor Scripts INDEX
 vertical: MindFleet-Academy-Platform
 folder: 06_Tutor-Scripts
 type: index
-version: v2.0
-last_updated: 2026-11-08
+version: v2.1
+last_updated: 2026-11-16
 ---
 
 # Tutor Scripts — INDEX
 
-> **Purpose:** Navigation hub for all Voice Tutor teaching scripts. Each entry links to the full script file.
-> **Content source:** Supabase `lessons` table (project: dqveqtiypwbgvwromfhd) — 25 lessons across Tier 1 and Tier 2.
+> **Purpose:** Navigation hub for all Voice Tutor teaching scripts.
+> **Directory Organization:**
+> - `AG/{EN,TA,HI}/`: AI Governance (Tier 1 & Tier 2) teaching scripts
+> - `FDE/{EN,TA,HI}/`: Foundations of Data Engineering (Strands F1–F5) teaching scripts
+> - `Common/{EN,TA,HI}/`: Reusable platform cues, activities, and closing scripts
+> **Content source:** Supabase `lessons` table (project: dqveqtiypwbgvwromfhd) — 25 lessons across Tier 1 and Tier 2, plus FDE Strands F1–F5.
 > **Script style:** Continuous conversational narrative. Supabase segment structure used as internal skeleton. Branching points marked inline with `[BRANCH: ...]` markers.
-> **Cross-verified:** Supabase verified on 2026-11-08 — lesson IDs confirmed against Vault Delivery-Toolkit session guides.
 
 ---
 
