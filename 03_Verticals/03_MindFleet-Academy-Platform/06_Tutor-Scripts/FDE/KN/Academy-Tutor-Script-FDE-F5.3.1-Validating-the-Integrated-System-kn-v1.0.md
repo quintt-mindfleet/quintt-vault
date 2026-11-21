@@ -1,5 +1,5 @@
 ---
-title: FDE-F5.3.1 — Validating the Integrated System — ஆசிரியர் ஸ்கிரிப்ட் (தமிழ்) (Kannada)
+title: FDE-F5.3.1 — Validating the Integrated System — ಬೋಧಕ ಸ್ಕ್ರಿಪ್ಟ್ (Kannada)
 lesson_id: FDE-F5.3.1
 strand: F5
 strand_title: "Consulting and Customer Delivery"
@@ -18,231 +18,252 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 ---
 
 
-# ஆசிரியர் ஸ்கிரிப்ட் — F D E-F5.3.1: validating the integrated system (Kannada)
+# ಬೋಧಕ ಸ್ಕ್ರಿಪ್ಟ್ — ಎಫ್ ಡಿ ಇ-F5.3.1: ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯನ್ನು ಮೌಲ್ಯೀಕರಿಸುವುದು (Validating the Integrated System)
 
-> **ಈ ஸ்கிரிப்ட் ಏನು செய்கிறது:** F D E Programme, Strand F5, Unit 12, Lesson 1 — validating the integrated system கற்பிக்கிறது. ஒரு மாணவருடன் உரையாடும் ஆசிரியர் நடையில். விளக்கம், தொடர்பு, கோட் உதாரணங்கள் மூலம் ಈ பொருளை உண்மையில் உணர வைக்கிறது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** ಧ್ವನಿ ಬೋಧಕರು ಎಫ್ ಡಿ ಇ ಸ್ಟ್ರ್ಯಾಂಡ್ F5, ಯೂನಿಟ್ 12, ಪಾಠ 1 — ಸಮಗ್ರ ವ್ಯವಸ್ಥೆಯನ್ನು ಮೌಲ್ಯೀಕರಿಸುವುದನ್ನು ಬೋಧಿಸುತ್ತಾರೆ. ಸಂಭಾಷಣಾ ಶೈಲಿಯ ವೈಯಕ್ತಿಕ ಬೋಧನೆ. ವಿವರಣೆ, ಸಂಪರ್ಕ ಮತ್ತು ಕೋಡ್ ವಾಕ್‌ಥ್ರೂ ಮೂಲಕ ವಿಷಯವನ್ನು ಸ್ಪಷ್ಟಪಡಿಸುತ್ತದೆ.
 >
-> **பயன்பாடு:** ಪ್ರಮುಖ ஸ்கிரிப்ட்தான் முதல் கற்பித்தல். விருப்ப ஸ்கிரிப்ட்கள் branching points-இல் மாணவருக்கு வேறு கோணம் தேவைப்படும்போது செயல்படுத்தப்படும். கோட் உதாரணங்கள் அனைத்து மொழி பதிப்புகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ಬಳಸುವುದು ಹೇಗೆ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ವಿಭಿನ್ನ ಕೋನ ಅಗತ್ಯವಿದ್ದಾಗ ಬ್ರ್ಯಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಪರ್ಯಾಯಗಳು ಪ್ರಚೋದಿಸಲ್ಪಡುತ್ತವೆ. ಕೋಡ್ ಉದಾಹರಣೆಗಳು ಎಲ್ಲಾ ಭಾಷಾ ಆವೃತ್ತಿಗಳಲ್ಲಿ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿರುತ್ತವೆ.
 
 ---
 
-## ಪ್ರಮುಖ ஸ்கிரிப்ட்
+## ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ (MAIN SCRIPT)
 
-### ಆರಂಭ — Fifty-Three Tests Passed, ஆனால் யாரும் Log In ಮಾಡಲು முடியவில்லை
+### ಆರಂಭ — ಐವತ್ತಮೂರು ಪರೀಕ್ಷೆಗಳು ಉತ್ತೀರ್ಣವಾದವು, ಆದರೆ ಯಾರೂ ಲಾಗ್ ಇನ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ
 
-Release covered ஆகிறது. Fifty-three of fifty-three tests passed. Deployment வெளியேறியது, minutes ಗೆள் platform-இல் ஒவ்வொரு administrator மற்றும் ஒவ்வொரு student server error பெறுகிறார்கள்.
+ಬಿಡುಗಡೆಯು ಸಂಪೂರ್ಣವಾಗಿ ಪರೀಕ್ಷಾ ವ್ಯಾಪ್ತಿಗೆ ಒಳಪಟ್ಟಿತ್ತು. ಐವತ್ತಮೂರರಲ್ಲಿ ಐವತ್ತಮೂರು ಪರೀಕ್ಷೆಗಳು ಉತ್ತೀರ್ಣವಾದವು. ನಿಯೋಜನೆ ಹೊರಬಂದಿತು, ಮತ್ತು ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನಲ್ಲಿರುವ ಪ್ರತಿಯೊಬ್ಬ ನಿರ್ವಾಹಕರು ಮತ್ತು ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿಗಳು ಸರ್ವರ್ ದೋಷವನ್ನು ಎದುರಿಸಿದರು.
 
-Cause exotic ಅಲ್ಲ. Upstream dependency authentication payload **wrapped** shape-இல் return செய்தது, **bare** shape ಅಲ್ಲ, code expected செய்தது. Application-இன் உள்ளே ಯಾವುದುவும் wrong இல்லை. Boundary wrong — outside-இலிருந்து வரும் response-இன் shape — boundary construction மூலம் test suite பார்க்க முடியாத ஒரு இடம், ஏனெனில் tests code expected செய்த shape வழங்கியது.
+ಕಾರಣವು ವಿಚಿತ್ರವಾಗಿರಲಿಲ್ಲ. ಅಪ್‌ಸ್ಟ್ರೀಮ್ ಅವಲಂಬನೆಯೊಂದು ದೃಢೀಕರಣ ಪೇಲೋಡ್ ಅನ್ನು ಕೋಡ್ ನಿರೀಕ್ಷಿಸಿದ **ಬರಿಯ** (bare) ರೂಪದ ಬದಲು **ಸುತ್ತುವರಿದ** (wrapped) ರೂಪದಲ್ಲಿ ಹಿಂತಿರುಗಿಸಿತು. ಅಪ್ಲಿಕೇಶನ್‌ನೊಳಗೆ ಯಾವುದೂ ತಪ್ಪಾಗಿರಲಿಲ್ಲ. ಗಡಿಯು ತಪ್ಪಾಗಿತ್ತು — ಹೊರಗಿನಿಂದ ವ್ಯವಸ್ಥೆಯನ್ನು ಪ್ರವೇಶಿಸುವ ಪ್ರತಿಕ್ರಿಯೆಯ ರೂಪ — ಮತ್ತು ಗಡಿಯು, ಸ್ವಾಭಾವಿಕವಾಗಿ, ಪರೀಕ್ಷಾ ಸೂಟ್ ನೋಡಲಾಗದ ಏಕೈಕ ಸ್ಥಳವಾಗಿತ್ತು, ಏಕೆಂದರೆ ಪರೀಕ್ಷೆಗಳು ಕೋಡ್ ನಿರೀಕ್ಷಿಸಿದ ರೂಪವನ್ನೇ ಒದಗಿಸಿದ್ದವು.
 
-Incident-இல் மூன்று விஷயங்கள் worth keeping. **Tests badly written ಅಲ್ಲ.** Unit test செய்யக்ಸಹியதை tested செய்தனர், thoroughly செய்தனர். Defect seam-இல் lived, seam unit test replace ಮಾಡಲುும் stand-in.
+ಘಟನೆಯ ಬಗೆಗಿನ ಮೂರು ವಿಷಯಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು ಯೋಗ್ಯವಾಗಿದೆ. **ಪರೀಕ್ಷೆಗಳನ್ನು ಕೆಟ್ಟದಾಗಿ ಬರೆದಿರಲಿಲ್ಲ.** ಒಂದು ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಏನನ್ನು ಪರೀಕ್ಷಿಸಬಹುದೋ ಅದನ್ನು ಅವು ಪರೀಕ್ಷಿಸಿದವು ಮತ್ತು ಸಂಪೂರ್ಣವಾಗಿ ಮಾಡಿದವು. ದೋಷವು ಒಂದು ಜಂಟಿ ಅಥವಾ ಸೀಮ್ (seam) ನಲ್ಲಿ ನೆಲೆಸಿತ್ತು, ಮತ್ತು ಸೀಮ್ ಎಂದರೆ ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಒಂದು ನಕಲಿ ಪರ್ಯಾಯದೊಂದಿಗೆ ಬದಲಾಯಿಸುವ ಸ್ಥಳವಾಗಿದೆ.
 
-**Hypothesis generated, measurement ஆல் rejected.** Immediate suspicion release உடன் வெளியேறிய migration. Production read-only reading migration cause இல்லை ನನ್ನறு show செய்தது. Rejection wrong theory response good system change ಮಾಡಲುும் repair prevent செய்தது — possible ஆகும் ஏனெனில் யாரோ act செய்வதற்கு முன் look செய்கிறார்கள்.
+**ಒಂದು ಊಹೆಯನ್ನು ರೂಪಿಸಲಾಯಿತು ಮತ್ತು ನಂತರ ಅಳತೆಯ ಮೂಲಕ ತಿರಸ್ಕರಿಸಲಾಯಿತು.** ತಕ್ಷಣದ ಅನುಮಾನವೆಂದರೆ ಬಿಡುಗಡೆಯೊಂದಿಗೆ ಹೊರಹೋದ ಡೇಟಾಬೇಸ್ ಮೈಗ್ರೇಶನ್. ಉತ್ಪಾದನಾ ವ್ಯವಸ್ಥೆಯನ್ನು ಕೇವಲ ಓದುವ ರೂಪದಲ್ಲಿ ಪರಿಶೀಲಿಸಿದಾಗ ಮೈಗ್ರೇಶನ್ ಕಾರಣವಲ್ಲ ಎಂದು ತಿಳಿಯಿತು. ಆ ತಿರಸ್ಕಾರವು ತಪ್ಪು ಸಿದ್ಧಾಂತಕ್ಕೆ ಪ್ರತಿಕ್ರಿಯೆಯಾಗಿ ಉತ್ತಮ ವ್ಯವಸ್ಥೆಯನ್ನು ಬದಲಾಯಿಸುವ ದುರಸ್ತಿಯನ್ನು ತಡೆಯಿತು — ಮತ್ತು ಯಾರಾದರೂ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಮೊದಲು ನೋಡಿದರೆ ಮಾತ್ರ ಇದು ಸಾಧ್ಯ.
 
-**Fix hour-க்கு குறைவாக எடுத்தது; release versioned ஆகிறது.** Corrected A P I build successor ஆக deployed, prior deployment rollback target என recorded. Rollback available ஆகிறது ஏனெனில் advance-இல் decided ஆனது, pressure-இல் யாரும் improvise செய்யவில்லை.
+**ದುರಸ್ತಿಯು ಒಂದು ಗಂಟೆಗಿಂತ ಕಡಿಮೆ ಸಮಯ ತೆಗೆದುಕೊಂಡಿತು; ಬಿಡುಗಡೆಯು ಆವೃತ್ತಿಯನ್ನು ಹೊಂದಿತ್ತು.** ಸರಿಪಡಿಸಲಾದ ಎ ಪಿ ಐ ಬಿಲ್ಡ್ ಅನ್ನು ಉತ್ತರಾಧಿಕಾರಿಯಾಗಿ ನಿಯೋಜಿಸಲಾಯಿತು, ಹಿಂದಿನ ನಿಯೋಜನೆಯನ್ನು ರೋಲ್‌ಬ್ಯಾಕ್ ಗುರಿಯಾಗಿ ದಾಖಲಿಸಲಾಯಿತು. ರೋಲ್‌ಬ್ಯಾಕ್ ಲಭ್ಯವಿತ್ತು ಏಕೆಂದರೆ ಅದನ್ನು ಮುಂಚಿತವಾಗಿ ನಿರ್ಧರಿಸಲಾಗಿತ್ತು, ಒತ್ತಡದಲ್ಲಿ ಯಾರಾದರೂ ಅದನ್ನು ರೂಪಿಸಿದ್ದರಿಂದಲ್ಲ.
 
-ஒரு விஷயம் நடக்கவில்லை, அது most useful part: **access-granting path unverified ஆக விடப்பட்டது.** Work ನನ್ನறு தோன்றியது. யாரும் அதை twice tested செய்யவில்லை. Record-இல் ಆ single line fifty-three passing tests விட mature delivery சிறந்த indicator, ஏனெனில் validation அதன் boundary அறிந்தது ನನ್ನபதன் honest residue.
+ಮತ್ತು ಒಂದು ವಿಷಯ ನಡೆಯಲಿಲ್ಲ, ಅದು ಅತ್ಯಂತ ಉಪಯುಕ್ತ ಭಾಗವಾಗಿದೆ: **ಪ್ರವೇಶ ನೀಡುವ ಮಾರ್ಗವನ್ನು ಪರಿಶೀಲಿಸದೆ ಬಿಡಲಾಯಿತು.** ಅದು ಕೆಲಸ ಮಾಡುವಂತೆ ಕಂಡಿತು. ಯಾರೂ ಅದನ್ನು ಎರಡು ಬಾರಿ ಪರೀಕ್ಷಿಸಿರಲಿಲ್ಲ. ಐವತ್ತಮೂರು ಉತ್ತೀರ್ಣ ಪರೀಕ್ಷೆಗಳಿಗಿಂತ ದಾಖಲೆಯಲ್ಲಿನ ಆ ಒಂದೇ ಒಂದು ಸಾಲು ಪ್ರಬುದ್ಧ ವಿತರಣೆಯ ಉತ್ತಮ ಸೂಚಕವಾಗಿದೆ, ಏಕೆಂದರೆ ಅದು ತನ್ನದೇ ಆದ ಗಡಿಯನ್ನು ತಿಳಿದಿರುವ ಮೌಲ್ಯೀಕರಣದ ಪ್ರಾಮಾಣಿಕ ಅವಶೇಷವಾಗಿದೆ.
 
-> **Validation system works ನನ್ನறு prove ಮಾಡಲುும் act ಅಲ್ಲ. ಏನು tested செய்யப்பட்டது, ಯಾವ environment-இல், ಯಾವ version ಅನ್ನು எதிராக — same document-இல் ಏನು unverified ನನ್ನறு remains ನನ್ನறு அது establishment act.**
+> **ಮೌಲ್ಯೀಕರಣವೆಂದರೆ ವ್ಯವಸ್ಥೆಯು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸುವ ಕ್ರಿಯೆಯಲ್ಲ. ಏನನ್ನು ಪರೀಕ್ಷಿಸಲಾಗಿದೆ, ಯಾವ ಪರಿಸರದಲ್ಲಿ, ಯಾವ ಆವೃತ್ತಿಯ ವಿರುದ್ಧ ಎಂಬುದನ್ನು ಸ್ಥಾಪಿಸುವ ಕ್ರಿಯೆ — ಮತ್ತು ಅದೇ ದಾಖಲೆಯಲ್ಲಿ ಯಾವುದು ಪರಿಶೀಲಿಸಲ್ಪಡದೆ ಉಳಿದಿದೆ ಎಂಬುದನ್ನು ತಿಳಿಸುವುದು.**
 
-[BRANCH: "seam மற்றும் bug-இன் வித்தியாசம் ಏನು? ஒரே மாதிரி இருக்கிறது."]
-→ விருப்பம் 1: analogy
+[ಶಾಖೆ: "ಸೀಮ್ (seam) ಮತ್ತು ಬಗ್ (bug) ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?"]
+→ ಪರ್ಯಾಯ 1: ಸಾದೃಶ್ಯ
 
-### மூன்று levels, அவற்றுக்கிடையே seams
+### ಮೂರು ಹಂತಗಳು ಮತ್ತು ಅವುಗಳ ನಡುವಿನ ಸೀಮ್‌ಗಳು
 
-Validation மூன்று levels-இல் happen ஆகிறது, ஒவ்வொன்றும் வெவ்வேறு கேள்வி answer செய்கிறது. First மட்டும் ಮಾಡಲುும் delivery hook:
+ಮೌಲ್ಯೀಕರಣವು ಮೂರು ಹಂತಗಳಲ್ಲಿ ನಡೆಯುತ್ತದೆ, ಮತ್ತು ಪ್ರತಿಯೊಂದೂ ವಿಭಿನ್ನ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸುತ್ತದೆ. ಮೊದಲನೆಯದನ್ನು ಮಾತ್ರ ಮಾಡುವ ವಿತರಣೆಯು ಆರಂಭಿಕ ಕಥೆಯಂತಾಗುತ್ತದೆ:
 
-| Level | கேள்வி | Who runs | அது பார்க்க முடியாதது |
+| ಹಂತ | ಪ್ರಶ್ನೆ | ಯಾರು ನಡೆಸುತ್ತಾರೆ | ಅದು ಏನನ್ನು ನೋಡಲು ಸಾಧ್ಯವಿಲ್ಲ |
 |---|---|---|---|
-| **Unit and component** | ಈ piece isolation-இல் specified ಆಗಿ behave செய்கிறதா? | Engineers, every change | Next piece seam பற்றிய ಯಾವುದುவும் |
-| **Integration and system** | Pieces together work செய்கின்றனவா, real data, whole path? | Delivery, deployed environment | Real person use செய்வாரா |
-| **Acceptance** | Customer agreed criteria satisfy செய்கிறதா? | Delivery and customer together | Outcome moved — F5.2.3 |
+| **ಯೂನಿಟ್ ಮತ್ತು ಕಾಂಪೊನೆಂಟ್** | ಈ ತುಣುಕು ಪ್ರತ್ಯೇಕವಾಗಿ ನಿರ್ದಿಷ್ಟಪಡಿಸಿದಂತೆ ವರ್ತಿಸುತ್ತದೆಯೇ? | ಇಂಜಿನಿಯರ್‌ಗಳು, ಪ್ರತಿ ಬದಲಾವಣೆಯಲ್ಲೂ | ಮುಂದಿನ ತುಣುಕಿನ ಸೀಮ್ ಬಗ್ಗೆ ಏನನ್ನೂ ತಿಳಿಯಲಾಗುವುದಿಲ್ಲ |
+| **ಇಂಟಿಗ್ರೇಷನ್ ಮತ್ತು ಸಿಸ್ಟಮ್** | ಸಂಪೂರ್ಣ ಮಾರ್ಗದ ಮೂಲಕ ನೈಜ ಡೇಟಾದಲ್ಲಿ ತುಣುಕುಗಳು ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತವೆಯೇ? | ವಿತರಣಾ ತಂಡ, ನಿಯೋಜಿಸಲಾದ ಪರಿಸರದಲ್ಲಿ | ನೈಜ ವ್ಯಕ್ತಿ ಅದನ್ನು ಬಳಸುತ್ತಾರೆಯೇ ಎಂಬುದು |
+| **ಸ್ವೀಕಾರ (Acceptance)** | ಗ್ರಾಹಕರು ಒಪ್ಪಿಕೊಂಡ ಮಾನದಂಡಗಳನ್ನು ಇದು ತೃಪ್ತಿಪಡಿಸುತ್ತದೆಯೇ? | ವಿತರಣಾ ತಂಡ ಮತ್ತು ಗ್ರಾಹಕರು ಒಟ್ಟಿಗೆ | ಫಲಿತಾಂಶವು ಚಲಿಸಿದೆಯೇ ಎಂಬುದು — ಅದು F5.2.3 |
 
-Middle level ಈ chapter பற்றியது, assumption-ஆல் replaced most often level. Assumption form ಯಾವಾಗம் ஒரே: *components tested, therefore system tested.* Hook seam third-party payload shape ನನ್ನறால் assumption ಏನು cost.
+ಮಧ್ಯದ ಹಂತವು ಈ ಅಧ್ಯಾಯವು ಯಾವುದರ ಬಗ್ಗೆ ಎಂಬುದಾಗಿದೆ, ಮತ್ತು ಇದು ಹೆಚ್ಚಾಗಿ ಊಹೆಯಿಂದ ಬದಲಾಯಿಸಲ್ಪಡುವ ಹಂತವಾಗಿದೆ. ಊಹೆಯ ರೂಪವು ಯಾವಾಗಲೂ ಒಂದೇ ಆಗಿರುತ್ತದೆ: *ಘಟಕಗಳನ್ನು ಪರೀಕ್ಷಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ವ್ಯವಸ್ಥೆಯನ್ನು ಪರೀಕ್ಷಿಸಲಾಗಿದೆ.* ಸೀಮ್ ಮೂರನೇ ವ್ಯಕ್ತಿಯ ಪೇಲೋಡ್ ರೂಪವಾಗಿದ್ದಾಗ ಆ ಊಹೆಯು ತರುವ ವೆಚ್ಚವೇ ಆರಂಭಿಕ ಕಥೆಯಾಗಿದೆ.
 
-### Defects seams-இல் concentrate ஏன்
+### ಸೀಮ್‌ಗಳಲ್ಲಿ ದೋಷಗಳು ಏಕೆ ಕೇಂದ್ರೀಕೃತವಾಗಿರುತ್ತವೆ
 
-Seam ஒரு system output another input ஆக மாறும் இடம். Seams disproportionately fail ನಾನುகு காரணங்கள், ஒவ்வொன்றும் specific check suggest செய்கிறது:
+ಸೀಮ್ ಎಂದರೆ ಒಂದು ವ್ಯವಸ್ಥೆಯ ಔಟ್‌ಪುಟ್ ಇನ್ನೊಂದರ ಇನ್‌ಪುಟ್ ಆಗುವ ಯಾವುದೇ ಸ್ಥಳವಾಗಿದೆ. ನಾಲ್ಕು ಕಾರಣಗಳಿಗಾಗಿ ಸೀಮ್‌ಗಳು ಅಸಮಾನವಾಗಿ ವಿಫಲವಾಗುತ್ತವೆ, ಮತ್ತು ಪ್ರತಿಯೊಂದೂ ನಿರ್ದಿಷ್ಟ ಪರಿಶೀಲನೆಯನ್ನು ಸೂಚಿಸುತ್ತದೆ:
 
-| Seam property | Why fail ஆகிறது | Check |
+| ಸೀಮ್ ಗುಣಲಕ್ಷಣ | ಇದು ಏಕೆ ವಿಫಲವಾಗುತ್ತದೆ | ಪರಿಶೀಲನೆ |
 |---|---|---|
-| **Shape assumed** | Payload structure consumer expects, producer sends ಅಲ್ಲ | Assert real payload, real dependency-இலிருந்து captured |
-| **Ownership split** | Either side tests boundary cover ஆகாது, nobody's unit | Seam-க்கு ஒவ்வொன்றும் named owner, contract test |
-| **Configuration differs** | Configuration hand-ஆல் supplied environment-இல் works | Environments இடையே configuration compare, explicitly |
-| **Failure silent** | Seam error ಅಲ್ಲ wrong answer ஆக gracefully degrades | Failure path test: producer misbehaves ನನ್ನறால் consumer ಏನು செய்கிறது |
+| **ರೂಪವನ್ನು ಊಹಿಸಲಾಗಿದೆ** | ಪೇಲೋಡ್‌ನ ರಚನೆಯು ಉತ್ಪಾದಕ ಕಳುಹಿಸುವುದಲ್ಲ, ಗ್ರಾಹಕ ನಿರೀಕ್ಷಿಸುವುದು | ನೈಜ ಅವಲಂಬನೆಯಿಂದ ಸೆರೆಹಿಡಿಯಲಾದ ನೈಜ ಪೇಲೋಡ್ ಮೇಲೆ ಪರಿಶೀಲಿಸಿ |
+| **ಮಾಲೀಕತ್ವ ವಿಭಜನೆಯಾಗಿದೆ** | ಎರಡೂ ಕಡೆಯ ಪರೀಕ್ಷೆಗಳು ಗಡಿಯನ್ನು ಒಳಗೊಳ್ಳುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ಅದು ಯಾರ ಯೂನಿಟ್ ಅಲ್ಲ | ಕಾಂಟ್ರಾಕ್ಟ್ ಪರೀಕ್ಷೆಯೊಂದಿಗೆ ಪ್ರತಿ ಸೀಮ್‌ಗೆ ಒಬ್ಬ ಹೆಸರಿಸಲಾದ ಮಾಲೀಕರು |
+| **ಕಾನ್ಫಿಗರೇಶನ್ ಭಿನ್ನವಾಗಿದೆ** | ಕೈಯಿಂದ ಕಾನ್ಫಿಗರೇಶನ್ ಒದಗಿಸಿದ ಪರಿಸರದಲ್ಲಿ ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ | ಪರಿಸರಗಳ ನಡುವಿನ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಹೋಲಿಕೆ ಮಾಡಿ |
+| **ವೈಫಲ್ಯವು ಮೌನವಾಗಿರುತ್ತದೆ** | ದೋಷದ ಬದಲು ಸೀಮ್ ತಪ್ಪು ಉತ್ತರವಾಗಿ ಸರಾಗವಾಗಿ ಕುಸಿಯುತ್ತದೆ | ವೈಫಲ್ಯದ ಮಾರ್ಗವನ್ನು ಪರೀಕ್ಷಿಸಿ: ಉತ್ಪಾದಕ ತಪ್ಪಾಗಿ ವರ್ತಿಸಿದಾಗ ಗ್ರಾಹಕ ಏನು ಮಾಡುತ್ತಾನೆ |
 
-ನಾನುகாவது most dangerous, least often tested. Error signal. Empty list instead of raising return ಮಾಡಲುும் seam, fail ஆகாமல் default value — system works — wrong data-இல் — discovery trusted number user-இடமிருந்து வருகிறது.
+ನಾಲ್ಕನೆಯದು ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಮತ್ತು ಕಡಿಮೆ ಬಾರಿ ಪರೀಕ್ಷಿಸಲ್ಪಡುವ ವಿಷಯವಾಗಿದೆ. ದೋಷವು ಒಂದು ಸಂಕೇತವಾಗಿದೆ. ದೋಷವನ್ನು ಎತ್ತುವ ಬದಲು ಖಾಲಿ ಪಟ್ಟಿಯನ್ನು ಹಿಂತಿರುಗಿಸುವ ಅಥವಾ ವಿಫಲವಾಗುವ ಬದಲು ಡೀಫಾಲ್ಟ್ ಮೌಲ್ಯವನ್ನು ನೀಡುವ ಸೀಮ್, ತಪ್ಪು ಡೇಟಾದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವ ವ್ಯವಸ್ಥೆಯನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ — ಮತ್ತು ಸಂಖ್ಯೆಯನ್ನು ನಂಬಿದ ಬಳಕೆದಾರರಿಂದ ಅನ್ವೇಷಣೆ ಬರುತ್ತದೆ.
 
-> **Producer actually sends ನನ್ನறு shape seam test ಮಾಡಲುுங்கள், producer something else sends ನನ್ನறால் consumer ಏನು செய்கிறது test ಮಾಡಲುுங்கள்.**
+> **ಉತ್ಪಾದಕ ವಾಸ್ತವವಾಗಿ ಕಳುಹಿಸುವ ರೂಪದ ವಿರುದ್ಧ ಸೀಮ್ ಅನ್ನು ಪರೀಕ್ಷಿಸಿ, ಮತ್ತು ಉತ್ಪಾದಕ ಬೇರೇನನ್ನಾದರೂ ಕಳುಹಿಸಿದಾಗ ಗ್ರಾಹಕ ಏನು ಮಾಡುತ್ತಾನೆ ಎಂಬುದನ್ನು ಪರೀಕ್ಷಿಸಿ.**
 
-### Real data, real configuration, real volume
+### ನೈಜ ಡೇಟಾ, ನೈಜ ಕಾನ್ಫಿಗರೇಶನ್, ನೈಜ ಪರಿಮಾಣ
 
-மூன்று substitutions integration pass integration assumption ಆಗಿ turn ಮಾಡುತ್ತವೆ:
+ಮೂರು ಪರ್ಯಾಯ ಬದಲಾವಣೆಗಳು ಇಂಟಿಗ್ರೇಷನ್ ಪರೀಕ್ಷೆಯನ್ನು ಕೇವಲ ಒಂದು ಊಹೆಯನ್ನಾಗಿ ಪರಿವರ್ತಿಸುತ್ತವೆ:
 
-| Substitution | அது ಏನು hide செய்கிறது | Reveal ಮಾಡಲುும் version |
+| ಪರ್ಯಾಯ | ಇದು ಏನನ್ನು ಮರೆಮಾಡುತ್ತದೆ | ಅದನ್ನು ಬಹಿರಂಗಪಡಿಸುವ ಆವೃತ್ತಿ |
 |---|---|---|
-| Real data-க்கு representative sample | Null, malformed, duplicated அல்லது legacy format-இல் உள்ள ஒவ்வொரு value | Production-shaped data-இன் one full slice, worst records உள்ளடக்கியது |
-| Deployed configuration-க்கு local configuration | Environment variables, secrets, hosts, feature flags | Environments இடையே configuration comparison, item by item |
-| Expected volume-க்கு small volume | Queues, batch windows, rate limits, timeouts | Expected peak-இல் one run, criterion run முன் defined |
+| ನೈಜ ಡೇಟಾಗೆ ಪ್ರಾತಿನಿಧಿಕ ಮಾದರಿ | ಶೂನ್ಯ, ವಿರೂಪಗೊಂಡ, ನಕಲಿ ಅಥವಾ ಹಳೆಯ ಸ್ವರೂಪದಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಮೌಲ್ಯ | ಅದರ ಕೆಟ್ಟ ದಾಖಲೆಗಳು ಸೇರಿದಂತೆ ಉತ್ಪಾದನಾ-ಆಕಾರದ ಡೇಟಾದ ಒಂದು ಪೂರ್ಣ ಸ್ಲೈಸ್ |
+| ನಿಯೋಜಿತ ಕಾನ್ಫಿಗರೇಶನ್‌ಗೆ ಸ್ಥಳೀಯ ಕಾನ್ಫಿಗರೇಶನ್ | ಪರಿಸರ ವೇರಿಯೇಬಲ್‌ಗಳು, ಸೀಕ್ರೆಟ್‌ಗಳು, ಹೋಸ್ಟ್‌ಗಳು, ಫೀಚರ್ ಫ್ಲ್ಯಾಗ್‌ಗಳು | ಎರಡು ಪರಿಸರಗಳ ನಡುವಿನ ಕಾನ್ಫಿಗರೇಶನ್ ಹೋಲಿಕೆ, ಪ್ರತಿ ಐಟಂಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ |
+| ನಿರೀಕ್ಷಿತ ಪರಿಮಾಣಕ್ಕೆ ಸಣ್ಣ ಪರಿಮಾಣ | ಕ್ಯೂಗಳು, ಬ್ಯಾಚ್ ವಿಂಡೋಗಳು, ದರ ಮಿತಿಗಳು, ಟೈಮ್‌ಔಟ್‌ಗಳು | ಚಾಲನೆಗೆ ಮುನ್ನ ವ್ಯಾಖ್ಯಾನಿಸಲಾದ ಮಾನದಂಡದೊಂದಿಗೆ, ನಿರೀಕ್ಷಿತ ಗರಿಷ್ಠ ಮಟ್ಟದಲ್ಲಿ ಒಂದು ರನ್ |
 
-மூன்றாவது specific trap: failure counter wrong field-இலிருந்து படிக்கப்பட்ட load test catastrophic போல் failure rate produced, அது இல்லை, apparent ceiling **request-rate setting** capacity limit ಅಲ್ಲ. இரண்டு errors reading measurement-இல் இருந்தன, system இல்லை. **Performance test pass criterion result விட deliverable ಆಗಿ உள்ளது,** run முன் எழுதப்பட வேண்டும்.
+ಮೂರನೆಯದು ಒಂದು ನಿರ್ದಿಷ್ಟ ಬಲೆಯನ್ನು ಹೊಂದಿದೆ: ತಪ್ಪು ಫೀಲ್ಡ್‌ನಿಂದ ವೈಫಲ್ಯ ಕೌಂಟರ್ ಅನ್ನು ಓದಿದ ಲೋಡ್ ಪರೀಕ್ಷೆಯು ವಿನಾಶಕಾರಿಯಾಗಿ ಕಾಣುವ ವೈಫಲ್ಯದ ದರವನ್ನು ಉಂಟುಮಾಡಿತು ಆದರೆ ಅದು ವಾಸ್ತವವಾಗಿ ಹಾಗಿರಲಿಲ್ಲ, ಮತ್ತು ಅದರ ಸ್ಪಷ್ಟ ಸಾಮರ್ಥ್ಯದ ಮಿತಿಯು ಸಾಮರ್ಥ್ಯದ ಮಿತಿಗಿಂತ ಹೆಚ್ಚಾಗಿ **ವಿನಂತಿ ದರದ ಸೆಟ್ಟಿಂಗ್** ಆಗಿತ್ತು. ಎರಡೂ ದೋಷಗಳು ಅಳತೆಯ *ಓದುವಿಕೆಯಲ್ಲಿ* ಇದ್ದವೇ ಹೊರತು ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಇರಲಿಲ್ಲ. **ಕಾರ್ಯಕ್ಷಮತೆ ಪರೀಕ್ಷೆಯ ಉತ್ತೀರ್ಣ ಮಾನದಂಡವು ಅದರ ಫಲಿತಾಂಶದಷ್ಟೇ ಪ್ರಮುಖವಾದ ವಿತರಣೆಯಾಗಿದೆ**, ಮತ್ತು ಅದನ್ನು ರನ್‌ಗೆ ಮುಂಚಿತವಾಗಿ ಬರೆಯಬೇಕು.
 
-### Evidence rule
+### ಪುರಾವೆ ನಿಯಮ (The evidence rule)
 
-Every validation artefact produce செய்கிறது அல்லது நடக்கவில்லை. Artefact ನಾನುகு fields, ನಾನುகாவது later usable ஆக்கும் ஒன்று:
+ಪ್ರತಿಯೊಂದು ಮೌಲ್ಯೀಕರಣವು ಕಲಾಕೃತಿಯನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ, ಇಲ್ಲದಿದ್ದರೆ ಅದು ಸಂಭವಿಸಿಲ್ಲ ಎಂದೇ ಅರ್ಥ. ಕಲಾಕೃತಿಯು ನಾಲ್ಕು ಕ್ಷೇತ್ರಗಳನ್ನು ಹೊಂದಿದೆ, ಮತ್ತು ನಾಲ್ಕನೆಯದು ಅದನ್ನು ನಂತರ ಬಳಸಬಹುದನ್ನಾಗಿ ಮಾಡುತ್ತದೆ:
 
-| Field | Content |
+| ಕ್ಷೇತ್ರ | ವಿಷಯ |
 |---|---|
-| **What was run** | Check, one sentence, expected result |
-| **Where** | Environment, deployed version அல்லது digest |
-| **Result** | Pass, fail, அல்லது not run — "not run" permitted valuable outcome |
-| **Who and when** | Person name மற்றும் date |
+| **ಏನು ನಡೆಸಲಾಯಿತು** | ಪರಿಶೀಲನೆ, ಒಂದು ವಾಕ್ಯದಲ್ಲಿ, ಅದರ ನಿರೀಕ್ಷಿತ ಫಲಿತಾಂಶದೊಂದಿಗೆ |
+| **ಎಲ್ಲಿ** | ಪರಿಸರ, ಮತ್ತು ನಿಯೋಜಿಸಲಾದ ಆವೃತ್ತಿ ಅಥವಾ ಡೈಜೆಸ್ಟ್ |
+| **ಫಲಿತಾಂಶ** | ಉತ್ತೀರ್ಣ, ವಿಫಲ, ಅಥವಾ ನಡೆಸಲಾಗಿಲ್ಲ — "ನಡೆಸಲಾಗಿಲ್ಲ" ಎಂಬುದು ಅನುಮತಿಸಲಾದ ಮತ್ತು ಮೌಲ್ಯಯುತ ಫಲಿತಾಂಶವಾಗಿದೆ |
+| **ಯಾರು ಮತ್ತು ಯಾವಾಗ** | ಒಬ್ಬ ವ್ಯಕ್ತಿಯ ಹೆಸರು ಮತ್ತು ದಿನಾಂಕ |
 
-Deployed version இல்லாத result evidence ಅಲ್ಲ, reproduce முடியாது, shipped thing-க்கு attributable ஆகாது. F4 rule runtime-reported version மட்டும் verifiable identity: **artefact digest bound evidence; "verified" ನನ್ನறு message claim past பற்றியது, build பார்த்தோம் ನನ್ನறு remember ಮಾಡಲುாதவர்.**
+ನಿಯೋಜಿಸಲಾದ ಆವೃತ್ತಿಯಿಲ್ಲದ ಫಲಿತಾಂಶವು ಪುರಾವೆಯಲ್ಲ, ಏಕೆಂದರೆ ಅದನ್ನು ಪುನರುತ್ಪಾದಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಮತ್ತು ರವಾನಿಸಲಾದ ವಿಷಯಕ್ಕೆ ಕಾರಣವೆಂದು ಹೇಳಲು ಸಾಧ್ಯವಿಲ್ಲ. ರನ್‌ಟೈಮ್-ವರದಿ ಮಾಡಿದ ಆವೃತ್ತಿಯು ಏಕೈಕ ಪರಿಶೀಲಿಸಬಹುದಾದ ಗುರುತಾಗಿದೆ ಎಂಬ F4 ರ ನಿಯಮದಂತೆಯೇ ಇದು ಶಿಸ್ತು: **ಡೈಜೆಸ್ಟ್‌ಗೆ ಬದ್ಧವಾಗಿರುವ ಕಲಾಕೃತಿಯು ಪುರಾವೆಯಾಗಿದೆ; "ಪರಿಶೀಲಿಸಲಾಗಿದೆ" ಎಂದು ಹೇಳುವ ಸಂದೇಶವು ತಾನು ಯಾವ ಬಿಲ್ಡ್ ಅನ್ನು ನೋಡುತ್ತಿದ್ದೆ ಎಂದು ನೆನಪಿಲ್ಲದ ಯಾರೋ ಒಬ್ಬರು ಹಿಂದಿನ ಬಗ್ಗೆ ಮಾಡಿದ ಹಕ್ಕಾಗಿದೆ.**
 
-### Seven-Point Integration Pass
+### ಏಳು ಅಂಶಗಳ ಇಂಟಿಗ್ರೇಷನ್ ಪಾಸ್ (The Seven-Point Integration Pass)
 
-Seven checks, ಈ order, real configuration-உடன் deployed environment:
+ನೈಜ ಕಾನ್ಫಿಗರೇಶನ್‌ನೊಂದಿಗೆ ನಿಯೋಜಿಸಲಾದ ಪರಿಸರದಲ್ಲಿ, ಈ ಕ್ರಮದಲ್ಲಿ ಏಳು ಪರಿಶೀಲನೆಗಳು:
 
-| # | Check | Specific question |
+| # | ಪರಿಶೀಲನೆ | ನಿರ್ದಿಷ್ಟ ಪ್ರಶ್ನೆ |
 |---|---|---|
-| 1 | **Whole path, user ஆக** | First contact முதல் last state change, real account, one sitting, யாரும் help ಮಾಡಲುாமல் |
-| 2 | **Seam inventory** | ஒவ்வொரு external boundary named, owner named, real payload shape captured |
-| 3 | **Configuration parity** | Every setting environments இடையே compared; difference explained அல்லது eliminated |
-| 4 | **First-run and empty state** | Brand-new account data இல்லை ಏನು sees, correct empty state அல்லது broken ஆனது |
-| 5 | **Failure paths** | ஒவ்வொரு dependency slow, unavailable, malformed something return ಮಾಡಲುும் போது ಏನು நடக்கிறது |
-| 6 | **Repeat and idempotency** | Same action twice performed: same result, அல்லது duplicate? |
-| 7 | **Rollback rehearsal** | வழி back, performed, timed, recorded — planned ಅಲ್ಲ |
+| 1 | **ಬಳಕೆದಾರರಾಗಿ ಸಂಪೂರ್ಣ ಮಾರ್ಗ** | ಮೊದಲ ಸಂಪರ್ಕದಿಂದ ಕೊನೆಯ ಸ್ಥಿತಿ ಬದಲಾವಣೆಯವರೆಗೆ, ನೈಜ ಖಾತೆಯೊಂದಿಗೆ, ಒಂದೇ ಕುಳಿತುಕೊಳ್ಳುವಿಕೆಯಲ್ಲಿ, ಯಾರ ಸಹಾಯವೂ ಇಲ್ಲದೆ |
+| 2 | **ಸೀಮ್ ಇನ್ವೆಂಟರಿ** | ಪ್ರತಿಯೊಂದು ಬಾಹ್ಯ ಗಡಿಯನ್ನು ಹೆಸರಿಸಲಾಗಿದೆ, ಅದರ ಮಾಲೀಕರನ್ನು ಹೆಸರಿಸಲಾಗಿದೆ ಮತ್ತು ಅದರ ನೈಜ ಪೇಲೋಡ್ ರೂಪವನ್ನು ಸೆರೆಹಿಡಿಯಲಾಗಿದೆ |
+| 3 | **ಕಾನ್ಫಿಗರೇಶನ್ ಸಮಾನತೆ** | ಪರಿಸರಗಳ ನಡುವೆ ಹೋಲಿಸಲಾದ ಪ್ರತಿಯೊಂದು ಸೆಟ್ಟಿಂಗ್; ಪ್ರತಿಯೊಂದು ವ್ಯತ್ಯಾಸವನ್ನು ವಿವರಿಸಲಾಗಿದೆ ಅಥವಾ ತೆಗೆದುಹಾಕಲಾಗಿದೆ |
+| 4 | **ಮೊದಲ ರನ್ ಮತ್ತು ಖಾಲಿ ಸ್ಥಿತಿ** | ಯಾವುದೇ ಡೇಟಾವಿಲ್ಲದ ಹೊಚ್ಚಹೊಸ ಖಾತೆಯು ಏನನ್ನು ನೋಡುತ್ತದೆ, ಮತ್ತು ಅದು ಸರಿಯಾದ ಖಾಲಿ ಸ್ಥಿತಿಯೇ ಅಥವಾ ಮುರಿದ ಸ್ಥಿತಿಯೇ |
+| 5 | **ವೈಫಲ್ಯ ಮಾರ್ಗಗಳು** | ಪ್ರತಿ ಅವಲಂಬನೆಯು ನಿಧಾನವಾಗಿದ್ದಾಗ, ಲಭ್ಯವಿಲ್ಲದಿದ್ದಾಗ ಅಥವಾ ವಿರೂಪಗೊಂಡದ್ದನ್ನು ಹಿಂದಿರುಗಿಸಿದಾಗ ಏನಾಗುತ್ತದೆ |
+| 6 | **ಪುನರಾವರ್ತನೆ ಮತ್ತು ಐಡೆಂಪೊಟೆನ್ಸಿ** | ಅದೇ ಕ್ರಿಯೆಯನ್ನು ಎರಡು ಬಾರಿ ನಿರ್ವಹಿಸಲಾಗಿದೆ: ಅದೇ ಫಲಿತಾಂಶವೇ ಅಥವಾ ನಕಲಿಯೇ? |
+| 7 | **ರೋಲ್‌ಬ್ಯಾಕ್ ಪೂರ್ವಾಭ್ಯಾಸ** | ಹಿಂದಿರುಗುವ ಮಾರ್ಗ, ನಿರ್ವಹಿಸಲಾಗಿದೆ, ಸಮಯ ನಿಗದಿಪಡಿಸಲಾಗಿದೆ ಮತ್ತು ದಾಖಲಿಸಲಾಗಿದೆ — ಕೇವಲ ಯೋಜಿಸಲಾಗಿಲ್ಲ |
 
-Order முக்கியமானது ஏன். First check first ஆக வருகிறது, customer experience resembles ஒரே ஒன்று, surprisingly effective: author ಅಲ್ಲாத person assistance இல்லாமல் system use செய்து, component testing week found விட twenty minutes-இல் finds. Rule **path walk ಮಾಡಲುும் person built செய்த person ಅಲ್ಲ** — author unconsciously missing step supplies.
+ಕ್ರಮವು ಏಕೆ ಮುಖ್ಯವಾಗಿದೆ. ಮೊದಲ ಪರಿಶೀಲನೆಯು ಮೊದಲು ಬರುತ್ತದೆ ಏಕೆಂದರೆ ಇದು ಗ್ರಾಹಕರ ಅನುಭವವನ್ನು ಹೋಲುವ ಏಕೈಕ ಪರಿಶೀಲನೆಯಾಗಿದೆ, ಮತ್ತು ಇದು ಆಶ್ಚರ್ಯಕರವಾಗಿ ಪರಿಣಾಮಕಾರಿಯಾಗಿದೆ: ಲೇಖಕರಲ್ಲದ ವ್ಯಕ್ತಿಯೊಬ್ಬರು, ಸಹಾಯವಿಲ್ಲದೆ ವ್ಯವಸ್ಥೆಯನ್ನು ಬಳಸಿ, ಒಂದು ವಾರದ ಕಾಂಪೊನೆಂಟ್ ಪರೀಕ್ಷೆಯು ಕಂಡುಹಿಡಿಯದಿದ್ದನ್ನು ಇಪ್ಪತ್ತು ನಿಮಿಷಗಳಲ್ಲಿ ಕಂಡುಕೊಳ್ಳುತ್ತಾರೆ. ನಿಯಮವೇನೆಂದರೆ **ಮಾರ್ಗದಲ್ಲಿ ನಡೆಯುವ ವ್ಯಕ್ತಿಯು ಅದನ್ನು ನಿರ್ಮಿಸಿದ ವ್ಯಕ್ತಿಯಾಗಿರಬಾರದು** — ಲೇಖಕರು ಅರಿವಿಲ್ಲದೆಯೇ ಕಾಣೆಯಾದ ಹಂತವನ್ನು ಪೂರೈಸುತ್ತಾರೆ.
 
-Sixth check exists hook unverified item ಇದುதான்: work access-granting path, second invocation tried ஆகவில்லை. Idempotency optimisation ಅಲ್ಲ; property decides retry, double-click அல்லது network timeout duplicate record, double credit, அல்லது second email create ಮಾಡಲುும்.
+ಆರನೇ ಪರಿಶೀಲನೆ ಇರುತ್ತದೆ ಏಕೆಂದರೆ ಆರಂಭಿಕ ಕಥೆಯ ಒಂದು ಪರಿಶೀಲಿಸದ ಅಂಶವು ನಿಖರವಾಗಿ ಇದಾಗಿತ್ತು: ಕೆಲಸ ಮಾಡಿದ ಪ್ರವೇಶ ನೀಡುವ ಮಾರ್ಗ, ಅದರ ಎರಡನೇ ಕರೆಯನ್ನು ಎಂದಿಗೂ ಪ್ರಯತ್ನಿಸಲಾಗಿರಲಿಲ್ಲ. ಐಡೆಂಪೊಟೆನ್ಸಿ (idempotency) ಕೇವಲ ಆಪ್ಟಿಮೈಸೇಶನ್ ಅಲ್ಲ; ಮರುಪ್ರಯತ್ನ, ಡಬಲ್-ಕ್ಲಿಕ್ ಅಥವಾ ನೆಟ್‌ವರ್ಕ್ ಟೈಮ್‌ಔಟ್ ನಕಲಿ ದಾಖಲೆಯನ್ನು ಸೃಷ್ಟಿಸುತ್ತದೆಯೇ, ಡಬಲ್ ಕ್ರೆಡಿಟ್ ನೀಡುತ್ತದೆಯೇ ಅಥವಾ ಗ್ರಾಹಕರಿಗೆ ಎರಡನೇ ಇಮೇಲ್ ಕಳುಹಿಸುತ್ತದೆಯೇ ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುವ ಗುಣಲಕ್ಷಣವಾಗಿದೆ.
 
-Seventh exists rollback performed ஆகாது plan ನನ್ನபதால். Rehearsal outputs மூன்று: **how long takes**, **release முதல் written data earlier version compatible** (frequently இல்லை), **call ಮಾಡಲುும் authority யார்.**
+ಏಳನೆಯದು ಇರುತ್ತದೆ ಏಕೆಂದರೆ ನಿರ್ವಹಿಸದ ರೋಲ್‌ಬ್ಯಾಕ್ ಕೇವಲ ಒಂದು ಯೋಜನೆಯಾಗಿದೆ. ಪೂರ್ವಾಭ್ಯಾಸದ ಔಟ್‌ಪುಟ್‌ಗಳು ಮೂರು: **ಇದು ಎಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ**, **ಬಿಡುಗಡೆಯ ನಂತರ ಬರೆಯಲಾದ ಡೇಟಾವು ಹಿಂದಿನ ಆವೃತ್ತಿಯೊಂದಿಗೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತದೆಯೇ** (ಹೆಚ್ಚಾಗಿ ಅದು ಇರುವುದಿಲ್ಲ), ಮತ್ತು **ಅದನ್ನು ಕರೆಯಲು ಯಾರು ಅಧಿಕಾರವನ್ನು ಹೊಂದಿದ್ದಾರೆ**.
 
-### Code walkthrough: assumed ಅಲ್ಲ real payload assert ಮಾಡಲುுங்கள்
+### ಕೋಡ್ ವಾಕ್‌ಥ್ರೂ: ಊಹಿಸಿದ ಪೇಲೋಡ್ ಮೇಲೆ ಅಲ್ಲ, ನೈಜ ಪೇಲೋಡ್ ಮೇಲೆ ಪರಿಶೀಲಿಸಿ
 
-Check 2-இன் seam check small code. Hook failure payload shape — wrapped அல்லது bare. assumption real producer output assertion ಆಗಿ turn செய்வது எப்படி:
+ಪರಿಶೀಲನೆ 2 ರಿಂದ ಸೀಮ್ ಪರಿಶೀಲನೆಯು ಕೋಡ್‌ನ ಒಂದು ಸಣ್ಣ ತುಣುಕಾಗಿದೆ. ಆರಂಭಿಕ ಕಥೆಯಲ್ಲಿನ ವೈಫಲ್ಯವು ಪೇಲೋಡ್ ಆಕಾರವಾಗಿತ್ತು — ಸುತ್ತುವರಿದ ವರ್ಸಸ್ ಬರಿಯ ರೂಪ. ಆ ಊಹೆಯನ್ನು ನೈಜ ಉತ್ಪಾದಕರ ಔಟ್‌ಪುಟ್ ಮೇಲಿನ ದೃಢೀಕರಣವಾಗಿ ನೀವು ಹೇಗೆ ಪರಿವರ್ತಿಸುತ್ತೀರಿ ಎಂಬುದು ಇಲ್ಲಿದೆ:
 
-> *(ಆಡಿಯೋ ವಿವರಣೆ)*: ಸೀಮ್ ವ್ಯಾಲಿಡೇಶನ್‌ನಲ್ಲಿ: ನಾವು ಆಥೆಂಟಿಕೇಶನ್ ರೆಸ್ಪಾನ್ಸ್‌ನ ಪ್ರತಿಯೊಂದು ಕೀ ಮತ್ತು ಟೈಪ್ ಅನ್ನು ನಿರೀಕ್ಷಿತ ಆಕಾರದೊಂದಿಗೆ ಹೋಲಿಸುತ್ತೇವೆ ಮತ್ತು ಯಾವುದೇ ವಿಚಲನದಲ್ಲಿ ದೋಷ ಎತ್ತುತ್ತೇವೆ.
+> *(ಆಡಿಯೋ ವಾಕ್‌ಥ್ರೂ)*: ಸೀಮ್ ಮೌಲ್ಯೀಕರಣದಲ್ಲಿ: ನಾವು ದೃಢೀಕರಣ ಪ್ರತಿಕ್ರಿಯೆ ರಚನೆಯನ್ನು ನಿರೀಕ್ಷಿತ ರೂಪದೊಂದಿಗೆ ಹೋಲಿಸುತ್ತೇವೆ, ಯಾವುದೇ ವ್ಯತ್ಯಾಸದ ಮೇಲೆ ಅಸರ್ಶನ್ ದೋಷವನ್ನು ಎತ್ತುತ್ತೇವೆ.
 
+```python
+# Production boundary assertion — rejects wrapped payloads
+def verify_auth_payload(raw_response: dict) -> dict:
+    # Producer contract: must return bare {"user_id": ..., "roles": [...]}
+    if "data" in raw_response and "user_id" not in raw_response:
+        raise AssertionError(
+            f"Seam violation: upstream returned wrapped payload: keys={list(raw_response.keys())}. "
+            "Expected bare contract {'user_id', 'roles'}."
+        )
+    assert "user_id" in raw_response, "Contract failure: missing user_id"
+    assert isinstance(raw_response.get("roles"), list), "Contract failure: roles not a list"
+    return raw_response
+```
 
-Exercise point last line. Normalisation above wrapped shape tolerate — hook-இல் assertion useless ஆக்கியது. Seam check mismatch loudly fail ஆக வேண்டும், silently accommodate ಅಲ್ಲ, consumer wrong shape வேலை செய்கிறது, discovery test ಅಲ್ಲ user-இடமிருந்து வருகிறது.
+ಈ ಅಭ್ಯಾಸದ ಮುಖ್ಯ ಅಂಶ ಕೊನೆಯ ಸಾಲಿನಲ್ಲಿದೆ. ಮೇಲಿನ ಸಾಮಾನ್ಯೀಕರಣವು ಸುತ್ತುವರಿದ ರೂಪವನ್ನು ಸಹಿಸಿಕೊಳ್ಳುತ್ತದೆ — ಇದು ಆರಂಭಿಕ ಕಥೆಯಲ್ಲಿ ದೃಢೀಕರಣವನ್ನು ನಿಷ್ಪ್ರಯೋಜಕವಾಗಿಸಿತು. ಸೀಮ್ ಪರಿಶೀಲನೆಯು ಹೊಂದಾಣಿಕೆಯಾಗದಿದ್ದಾಗ ಜೋರಾಗಿ ವಿಫಲವಾಗಬೇಕು, ಅದನ್ನು ಸದ್ದಿಲ್ಲದೆ ಸರಿಹೊಂದಿಸಬಾರದು, ಏಕೆಂದರೆ ಗ್ರಾಹಕ ನಂತರ ತಪ್ಪು ರೂಪದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುತ್ತಾನೆ ಮತ್ತು ಅನ್ವೇಷಣೆಯು ಪರೀಕ್ಷೆಯಿಂದಲ್ಲ, ಬಳಕೆದಾರರಿಂದ ಬರುತ್ತದೆ.
 
-> *(ಆಡಿಯೋ ವಿವರಣೆ)*: ಈ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಕರಾರಿನಲ್ಲಿ: ಇನ್‌ಪುಟ್ ಪ್ಯಾರಾಮೀಟರ್‌ಗಳನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ವ್ಯಾಲಿಡೇಟ್ ಮಾಡಲಾಗುತ್ತದೆ ಮತ್ತು ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸಿದಾಗ ಸ್ಪಷ್ಟವಾದ ಎಕ್ಸೆಪ್ಶನ್ ಎತ್ತಲಾಗುತ್ತದೆ.
+> *(ಆಡಿಯೋ ವಾಕ್‌ಥ್ರೂ)*: ರಕ್ಷಣಾತ್ಮಕ ಇಂಟಿಗ್ರೇಷನ್‌ನಲ್ಲಿ: ಅನಿರೀಕ್ಷಿತ ಡೇಟಾ ರೂಪಗಳನ್ನು ಸದ್ದಿಲ್ಲದೆ ಹೀರಿಕೊಳ್ಳುವ ಬದಲು, ಸಿಸ್ಟಮ್ ಗಡಿಯಲ್ಲಿ ಅಜ್ಞಾತ ರಚನೆಗಳನ್ನು ಕೋಡ್ ಸ್ಪಷ್ಟವಾಗಿ ಮೌಲ್ಯೀಕರಿಸುತ್ತದೆ ಮತ್ತು ತಿರಸ್ಕರಿಸುತ್ತದೆ.
 
+```python
+# Silent degradation trap: DO NOT DO THIS at a seam
+def bad_seam_handler(raw_response: dict) -> dict:
+    # Silently accommodates wrapped payload without alerting anyone
+    if "data" in raw_response:
+        return raw_response["data"]  # Hides the contract drift
+    return raw_response
+```
 
-Seam contract test shape: named owner, explicit expected shape, failure producer name ಮಾಡಲುும். Unit test make முடியாத check, unit test stand-in supplies.
+ಸೀಮ್‌ನಲ್ಲಿನ ಕಾಂಟ್ರಾಕ್ಟ್ ಪರೀಕ್ಷೆಯ ರೂಪ ಇದು: ಹೆಸರಿಸಲಾದ ಮಾಲೀಕರು, ಸ್ಪಷ್ಟ ನಿರೀಕ್ಷಿತ ರೂಪ, ಮತ್ತು ಉತ್ಪಾದಕರನ್ನು ಹೆಸರಿಸುವ ವೈಫಲ್ಯ. ಇದು ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಮಾಡಲು ಸಾಧ್ಯವಾಗದ ಪರಿಶೀಲನೆಯಾಗಿದೆ, ಏಕೆಂದರೆ ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ನಕಲಿ ಪರ್ಯಾಯವನ್ನು ಒದಗಿಸುತ್ತದೆ.
 
-### Unverified list, kept
+### ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯನ್ನು ನಿರ್ವಹಿಸುವುದು (The unverified list, kept)
 
-Pass இரண்டு documents produce செய்கிறது, ஒன்று ಅಲ್ಲ: results, **unverified list.** List validation failure ಅಲ್ಲ; output. Items மூன்று directions-இலிருந்து வருகின்றன: available environment-இல் run ஆகாத check; work edges exercised ஆகாத path; measurement ಅಲ್ಲ reasoning-ஆல் believed property. Each entry what would close ಏನು, when.
+ಈ ಪಾಸ್ ಒಂದಲ್ಲ, ಎರಡು ದಾಖಲೆಗಳನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ: ಫಲಿತಾಂಶಗಳು, ಮತ್ತು **ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿ**. ಪಟ್ಟಿಯು ಮೌಲ್ಯೀಕರಣದ ವೈಫಲ್ಯವಲ್ಲ; ಅದು ಅದರ ಔಟ್‌ಪುಟ್ ಆಗಿದೆ. ಮೂರು ದಿಕ್ಕುಗಳಿಂದ ಐಟಂಗಳು ಅದರ ಮೇಲೆ ಬರುತ್ತವೆ: ಲಭ್ಯವಿರುವ ಪರಿಸರದಲ್ಲಿ ಚಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗದ ಪರಿಶೀಲನೆ; ಕೆಲಸ ಮಾಡುವ ಆದರೆ ಅದರ ಅಂಚುಗಳನ್ನು ಪರೀಕ್ಷಿಸದ ಮಾರ್ಗ; ಅಳತೆಗಿಂತ ಹೆಚ್ಚಾಗಿ ತಾರ್ಕಿಕತೆಯ ಮೇಲೆ ನಂಬಲಾದ ಗುಣಲಕ್ಷಣ. ಪ್ರತಿಯೊಂದು ನಮೂದು ಅದನ್ನು ಯಾವುದು ಮುಚ್ಚುತ್ತದೆ ಮತ್ತು ಯಾವಾಗ ಎಂಬುದನ್ನು ಹೊಂದಿರುತ್ತದೆ.
 
-> **Unverified list empty validation report thorough report ಅಲ್ಲ. பார்த்து போதுமான அளவு இல்லாதவர், அல்லது list confession ನನ್ನறு read செய்யப்படும் ನನ್ನறு decided செய்தவர் report.**
+> **ಖಾಲಿ ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯನ್ನು ಹೊಂದಿರುವ ಮೌಲ್ಯೀಕರಣ ವರದಿಯು ಸಂಪೂರ್ಣ ವರದಿಯಲ್ಲ. ಸಾಕಷ್ಟು ಆಳವಾಗಿ ನೋಡದ ಯಾರೋ ಒಬ್ಬರು ಬರೆದ ವರದಿ ಅದು, ಅಥವಾ ಪಟ್ಟಿಯನ್ನು ತಪ್ಪೊಪ್ಪಿಗೆಯಂತೆ ಓದಲಾಗುತ್ತದೆ ಎಂದು ನಿರ್ಧರಿಸಿದ ವರದಿಯಾಗಿದೆ.**
 
-### Validation establish முடியாதது
+### ಮೌಲ್ಯೀಕರಣವು ಏನನ್ನು ಸ್ಥಾಪಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ
 
-Validation report exhaustive ಅಲ್ಲ boundary states ಮಾಡಲುும் போது credible, ನಾನುகு questions வெளியே ಇವೆ:
+ಮೌಲ್ಯೀಕರಣ ವರದಿಯು ಸಮಗ್ರವಾಗಿರುವುದಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ತನ್ನ ಗಡಿಯನ್ನು ತಿಳಿಸಿದಾಗ ಹೆಚ್ಚು ವಿಶ್ವಾಸಾರ್ಹವಾಗಿರುತ್ತದೆ, ಮತ್ತು ನಾಲ್ಕು ಪ್ರಶ್ನೆಗಳು ಅದರ ವ್ಯಾಪ್ತಿಯಿಂದ ಹೊರಗಿವೆ:
 
-| கேள்வி | Pass answer முடியாதது ஏன் | Answered இடம் |
+| ಪ್ರಶ್ನೆ | ಪಾಸ್ ಏಕೆ ಉತ್ತರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ | ಅದಕ್ಕೆ ಎಲ್ಲಿ ಉತ್ತರಿಸಲಾಗುತ್ತದೆ |
 |---|---|---|
-| People use செய்வார்களா? | Adoption behaviour, property ಅಲ್ಲ | Adoption criterion, weeks measured (F5.1.3) |
-| Outcome moved? | Baseline மற்றும் counterfactual தேவை | Realization review (F5.2.3) |
-| Ten times volume-இல் hold ஆகுமா? | Peak testing ஒரு condition sample | Instrumented measurement real load-இல், time over |
-| Adversary எதிராக secure ஆகுமா? | Pass behaviour test, resistance ಅಲ್ಲ | Different discipline வித்தியாசமான separate assessment |
+| ಜನರು ಇದನ್ನು ಬಳಸುತ್ತಾರೆಯೇ? | ಅಳವಡಿಕೆಯು ಒಂದು ನಡವಳಿಕೆ, ವ್ಯವಸ್ಥೆಯ ಗುಣಲಕ್ಷಣವಲ್ಲ | ವಾರಗಳವರೆಗೆ ಅಳೆಯಲಾದ ಅಳವಡಿಕೆ ಮಾನದಂಡ (F5.1.3) |
+| ಫಲಿತಾಂಶವು ಚಲಿಸಿದೆಯೇ? | ಮೂಲ ಅಳತೆ ಮತ್ತು ಪರ್ಯಾಯ ಸನ್ನಿವೇಶದ ಅಗತ್ಯವಿದೆ | ಸಾಕ್ಷಾತ್ಕಾರ ವಿಮರ್ಶೆ (F5.2.3) |
+| ಇದು ಹತ್ತು ಪಟ್ಟು ಪರಿಮಾಣದಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆಯೇ? | ಗರಿಷ್ಠ ಪರೀಕ್ಷೆಯು ಕೇವಲ ಒಂದು ಪರಿಸ್ಥಿತಿಯ ಮಾದರಿಯಾಗಿದೆ | ಕಾಲಾನಂತರದಲ್ಲಿ, ನೈಜ ಲೋಡ್ ಅಡಿಯಲ್ಲಿ ಉಪಕರಣದ ಅಳತೆ |
+| ಇದು ಶತ್ರುವಿನ ವಿರುದ್ಧ ಸುರಕ್ಷಿತವಾಗಿದೆಯೇ? | ಪಾಸ್ ನಡವಳಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸುತ್ತದೆ, ಪ್ರತಿರೋಧವನ್ನಲ್ಲ | ವಿಭಿನ್ನ ಶಿಸ್ತಿನೊಂದಿಗೆ ಪ್ರತ್ಯೇಕ ಮೌಲ್ಯಮಾಪನ |
 
-Report honest வைக்கும் distinction **"we tried ನನ್ನறால் worked"** மற்றும் **"it works"** இடையே. First occasion பற்றிய fact; second occasions population பற்றிய claim. Second responsible ஆக make ಮಾಡಲು முடியும், actually occur ನನ್ನறு resembled conditions-இல் exercised paths பற்றிய மட்டும்.
+ವರದಿಯನ್ನು ಪ್ರಾಮಾಣಿಕವಾಗಿಡುವ ವ್ಯತ್ಯಾಸವೆಂದರೆ **"ನಾವು ಪ್ರಯತ್ನಿಸಿದಾಗ ಅದು ಕೆಲಸ ಮಾಡಿದೆ"** ಮತ್ತು **"ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ"** ನಡುವಿನ ವ್ಯತ್ಯಾಸ. ಮೊದಲನೆಯದು ಒಂದು ಸಂದರ್ಭದ ಬಗೆಗಿನ ಸತ್ಯ; ಎರಡನೆಯದು ಸಂದರ್ಭಗಳ ಜನಸಂಖ್ಯೆಯ ಬಗೆಗಿನ ಹಕ್ಕು. ಕೇವಲ ಎರಡನೆಯದನ್ನು ಮಾತ್ರ ಜವಾಬ್ದಾರಿಯುತವಾಗಿ ಮಾಡಬಹುದು, ಮತ್ತು ವಾಸ್ತವವಾಗಿ ಸಂಭವಿಸುವ ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಹೋಲುವ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಪರೀಕ್ಷಿಸಲಾದ ಮಾರ್ಗಗಳ ಬಗ್ಗೆ ಮಾತ್ರ ಹೇಳಬಹುದು.
 
-### Assurance trap
+### ಭರವಸೆಯ ಬಲೆ (The assurance trap)
 
-Specific failure mode invisible while happening: **green accumulation.** Hundreds passing checks confidence feeling produce, coverage விகிதம் ಅಲ್ಲ. Feeling evidence ಅಲ್ಲ, characteristic symptom — specific path verified ನನ್ನறு கேட்கப்படும் போது, record-இலிருந்து ಅಲ್ಲ general feeling-இலிருந்து answer drawn: "yes, we tested all of that."
+ಒಂದು ನಿರ್ದಿಷ್ಟ ವೈಫಲ್ಯದ ಮೋಡ್ ಇದೆ, ಅದು ಸಂಭವಿಸುವಾಗ ಅಗೋಚರವಾಗಿರುತ್ತದೆ: **ಹಸಿರು ಬಣ್ಣಗಳ ಶೇಖರಣೆ.** ನೂರಾರು ಉತ್ತೀರ್ಣ ಪರಿಶೀಲನೆಗಳು ವ್ಯಾಪ್ತಿಗೆ ಅನುಗುಣವಾಗಿರದ ವಿಶ್ವಾಸದ ಭಾವನೆಯನ್ನು ಉಂಟುಮಾಡುತ್ತವೆ. ಭಾವನೆಯು ಪುರಾವೆಯಲ್ಲ, ಮತ್ತು ಇದು ವಿಶಿಷ್ಟವಾದ ಲಕ್ಷಣವನ್ನು ಹೊಂದಿದೆ — ನಿರ್ದಿಷ್ಟ ಮಾರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆಯೇ ಎಂದು ಕೇಳಿದಾಗ, ಉತ್ತರವನ್ನು ದಾಖಲೆಯಿಂದಲ್ಲದೆ ಸಾಮಾನ್ಯ ಭಾವನೆಯಿಂದ ಪಡೆಯಲಾಗುತ್ತದೆ: "ಹೌದು, ನಾವು ಅದನ್ನೆಲ್ಲ ಪರೀಕ್ಷಿಸಿದ್ದೇವೆ."
 
-Remedy mechanical, unverified list exists reason. **List report விட ஒரே பகுதி work improves ನನ್ನறு precise ஆக grows.** Unverified list shorter specific ஆகிறது team validating. List இல்லாத team இல்லை.
+ಪರಿಹಾರವು ಯಾಂತ್ರಿಕವಾಗಿದೆ ಮತ್ತು ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿ ಅಸ್ತಿತ್ವದಲ್ಲಿರಲು ಅದೇ ಕಾರಣವಾಗಿದೆ. **ಕೆಲಸವು ಸುಧಾರಿಸಿದಂತೆ ಹೆಚ್ಚು ನಿಖರವಾಗುವ ವರದಿಯ ಏಕೈಕ ಭಾಗವೆಂದರೆ ಪಟ್ಟಿ.** ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯು ಚಿಕ್ಕದಾಗುತ್ತಿರುವ ಮತ್ತು ಹೆಚ್ಚು ನಿರ್ದಿಷ್ಟವಾಗುತ್ತಿರುವ ತಂಡವು ಮೌಲ್ಯೀಕರಿಸುತ್ತಿದೆ. ಯಾವುದೇ ಪಟ್ಟಿಯಿಲ್ಲದ ತಂಡವು ಮೌಲ್ಯೀಕರಿಸುತ್ತಿಲ್ಲ.
 
-### Demonstration-க்கு carry ಮಾಡಲು வேண்டிய ஒரு sentence
+### ಪ್ರಾತ್ಯಕ್ಷಿಕೆಗೆ ಕೊಂಡೊಯ್ಯಬೇಕಾದ ಒಂದು ವಾಕ್ಯ
 
-ಈ chapter அனைத்தும் sentence ಆಗಿ compress, any delivery complete ಮಾಡಲು முடியும், any path பற்றிய, எதையும் lookup ಮಾಡಲುாமல்:
+ಈ ಅಧ್ಯಾಯದಲ್ಲಿನ ಪ್ರತಿಯೊಂದೂ ಒಂದು ವಾಕ್ಯಕ್ಕೆ ಸಂಕ್ಷಿಪ್ತಗೊಳ್ಳುತ್ತದೆ, ಯಾವುದೇ ವಿತರಣಾ ತಂಡವು ಯಾವುದೇ ಮಾರ್ಗದ ಬಗ್ಗೆ, ಏನನ್ನೂ ಹುಡುಕದೆ ಪೂರ್ಣಗೊಳಿಸಲು ಸಾಧ್ಯವಾಗಬೇಕು:
 
-> **"That path verified, build X, this date, this check — அல்லது unverified list-இல் உள்ளது."**
+> **"ಆ ಮಾರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ, ಬಿಲ್ಡ್ ಎಕ್ಸ್ ನಲ್ಲಿ, ಈ ದಿನಾಂಕದಂದು, ಈ ಪರಿಶೀಲನೆಯ ಮೂಲಕ — ಅಥವಾ ಅದು ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯಲ್ಲಿದೆ."**
 
-Sentence complete ಮಾಡಲುும் delivery demonstrate ಮಾಡಲು ready, own system அதிர்ச்சி அடையாது. முடியாத delivery sponsor முன் discover something, expensive possible moment மற்றும் next chapter subject.
+ಆ ವಾಕ್ಯವನ್ನು ಪೂರ್ಣಗೊಳಿಸಬಲ್ಲ ವಿತರಣೆಯು ಪ್ರದರ್ಶನಕ್ಕೆ ಸಿದ್ಧವಾಗಿದೆ, ಏಕೆಂದರೆ ಅದು ತನ್ನದೇ ಆದ ವ್ಯವಸ್ಥೆಯಿಂದ ಆಶ್ಚರ್ಯಪಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸಾಧ್ಯವಾಗದ ವಿತರಣೆಯು ಪ್ರಾಯೋಜಕರ ಮುಂದೆ ಏನನ್ನೋ ಅನ್ವೇಷಿಸಲು ಹೊರಟಿದೆ, ಇದು ಅತ್ಯಂತ ದುಬಾರಿ ಸಂಭವನೀಯ ಕ್ಷಣ ಮತ್ತು ಮುಂದಿನ ಅಧ್ಯಾಯದ ವಿಷಯವಾಗಿದೆ.
 
-### முக்கியமான ஒன்று
+### ಮುಖ್ಯವಾದ ಅಂಶ
 
-> **Unverified list empty report thorough report ಅಲ್ಲ. பார்த்து போதுமான அளவு இல்லாதவர், அல்லது list confession ನನ್ನறு read ಮಾಡಲುும் ನನ್ನறு decided செய்தவர் report.**
+> **ಖಾಲಿ ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯನ್ನು ಹೊಂದಿರುವ ವರದಿಯು ಸಂಪೂರ್ಣ ವರದಿಯಲ್ಲ. ನೋಡದ ಯಾರೋ ಒಬ್ಬರ ವರದಿ ಅದು, ಅಥವಾ ಪಟ್ಟಿಯು ತಪ್ಪೊಪ್ಪಿಗೆಯಂತೆ ಕಾಣುತ್ತದೆ ಎಂದು ನಿರ್ಧರಿಸಿದ ವರದಿಯಾಗಿದೆ.**
 
-Hook incident hour ಗೆள் repaired release recoverable, யாரோ needed முன் வழி back decided ನನ್ನபதால். Untested repeat பற்றிய ஒரு line left behind — ಆ line own boundary understood delivery mark.
+ಆರಂಭಿಕ ಕಥೆಯಲ್ಲಿನ ಘಟನೆಯನ್ನು ಒಂದು ಗಂಟೆಯೊಳಗೆ ಸರಿಪಡಿಸಲಾಯಿತು ಮತ್ತು ಬಿಡುಗಡೆಯು ಚೇತರಿಸಿಕೊಳ್ಳಬಲ್ಲದ್ದಾಗಿತ್ತು, ಏಕೆಂದರೆ ಯಾರಿಗಾದರೂ ಅಗತ್ಯವಿರುವ ಮೊದಲು ಹಿಂದಿರುಗುವ ಮಾರ್ಗವನ್ನು ನಿರ್ಧರಿಸಲಾಗಿತ್ತು. ಅದು ಬಿಟ್ಟುಹೋದದ್ದು ಪರೀಕ್ಷಿಸದ ಪುನರಾವರ್ತನೆಯ ಬಗ್ಗೆ ಒಂದು ಸಾಲು — ಮತ್ತು ಆ ಸಾಲು ತನ್ನದೇ ಆದ ಗಡಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಂಡ ವಿತರಣೆಯ ಗುರುತಾಗಿದೆ.
 
-### ಮುಕ್ತಾಯ — F5.3.2-க்கு முன் சிந்திக்க
+### ಮುಕ್ತಾಯ — F5.3.2 ರ ಮೊದಲು ಆಲೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-மூன்று ಪ್ರಶ್ನೆகள்:
+ಮೂರು ಪ್ರಶ್ನೆಗಳು:
 
-1. Defects seams-இல் concentrate ஏன், unit test construction மூலம் miss ஏன்?
-2. Seventh check "rollback rehearsal." Performed ஆகாத rollback plan மட்டும் ஏன்?
-3. Assurance trap ಏನು, empty unverified list thorough validation ಅಲ್ಲ poor validation sign ஏன்?
+1. ಸೀಮ್‌ಗಳಲ್ಲಿ ದೋಷಗಳು ಏಕೆ ಕೇಂದ್ರೀಕೃತವಾಗಿರುತ್ತವೆ, ಮತ್ತು ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ನಿರ್ಮಾಣದಿಂದಲೇ ಅವುಗಳನ್ನು ಏಕೆ ಕಳೆದುಕೊಳ್ಳುತ್ತದೆ?
+2. ಏಳನೇ ಪರಿಶೀಲನೆಯು "ರೋಲ್‌ಬ್ಯಾಕ್ ಪೂರ್ವಾಭ್ಯಾಸ" ಆಗಿದೆ. ನಿರ್ವಹಿಸದ ರೋಲ್‌ಬ್ಯಾಕ್ ಕೇವಲ ಒಂದು ಯೋಜನೆ ಏಕೆ?
+3. ಭರವಸೆಯ ಬಲೆ ಎಂದರೇನು, ಮತ್ತು ಖಾಲಿ ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯು ಸಂಪೂರ್ಣ ಮೌಲ್ಯೀಕರಣಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಕಳಪೆ ಮೌಲ್ಯೀಕರಣದ ಸಂಕೇತ ಏಕೆ?
 
-**ಮುಂದಿನு: F5.3.2 — Demonstration and Executive Narrative,** validated system shown decision ಏನು people, question prepared இல்லாதது narrative survive வேண்டும்.
-
----
-
-## விருப்பம் 1: ANALOGY
-
-> **Trigger:** "seam மற்றும் bug-இன் வித்தியாசம் ಏನು? ஒரே மாதிரி இருக்கிறது."
-> **Purpose:** plumbing analogy ಅನ್ನು பயன்படுத்தி seam vs bug விளக்குகிறது.
-> **duration:** ~2 min
-
-இப்படி சிந்தியுங்கள். Plumbing system கற்பனை செய்து பாருங்கள். ஒவ்வொரு pipe isolation-இல் tested ஆகிறது — water flows, joint tight, valve opens. Unit test.
-
-**Bug ஒரு pipe உள்ளே problem.** Pipe cracked, valve opens ஆகாது. Unit test finds.
-
-**Seam ஒரு pipe மற்றொன்றை சந்திக்கும் joint.** ஒரு பக்க pipe water certain shape-இல் delivers, மற்ற பக்க expected செய்கிறது certain shape. Joint misshapen ನನ್ನறால், water across flow ஆகாது — ஒவ்வொரு pipe pipe expected செய்த stand-in உடன் tested ನನ್ನபதால் unit test பார்க்கவில்லை. Joint nobody's unit. Both sides other side correct assume செய்கிறது, neither boundary test செய்கிறது.
-
-Hook. Platform fifty-three tests passing. Every pipe tested. Upstream dependency — building வெளியே pipe — authentication payload **wrapped** shape-இல் return செய்தது **bare** shape ಅಲ್ಲ, application expected செய்தது. Application உள்ளே ಯಾವುದುவும் wrong இல்லை. Joint wrong. Joint construction மூலம் test suite பார்க்க முடியாத ஒரு இடம், tests code expected செய்த shape supplied ನನ್ನபதால்.
-
-Analogy four seam failure modes explain செய்கிறது:
-
-**Shape assumed** — payload structure consumer expects, producer sends ಅಲ್ಲ. Two-inch pipe expects மற்றும் three-inch one gets போல.
-
-**Ownership split** — either side tests boundary cover ஆகாது, nobody's unit. Left pipe left test செய்கிறது, right pipe right test செய்கிறது, joint unowned.
-
-**Configuration differs** — configuration hand-ஆல் supplied environment-இல் works, configuration differently set deployed environment ಅಲ್ಲ.
-
-**Failure silent** — joint error ಅಲ್ಲ wrong answer ஆக gracefully degrades. Water flows, contaminated. System works — wrong data-இல் — trusted water user-இடமிருந்து discovery வருகிறது.
-
-ನಾನುகாவது most dangerous, least often tested. Error signal. Silent seam success போல் wrong answer.
-
-So: bug pipe உள்ளே problem, unit test finds. Seam pipes இடையே joint, unit test stand-in ஆக replace செய்கிறது — defect lives seam ಎನ್ನುವುದುதான். Integration pass boundary test ಮಾಡಲುும் level, component ಅಲ್ಲ.
+**ಮುಂದಿನದು: F5.3.2 — ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮತ್ತು ಕಾರ್ಯನಿರ್ವಾಹಕ ನಿರೂಪಣೆ (Demonstration and Executive Narrative)**, ಅಲ್ಲಿ ಮೌಲ್ಯೀಕರಿಸಿದ ವ್ಯವಸ್ಥೆಯನ್ನು ಅದಕ್ಕೆ ಏನು ಸಂಭವಿಸುತ್ತದೆ ಎಂದು ನಿರ್ಧರಿಸುವ ಜನರಿಗೆ ತೋರಿಸಲಾಗುತ್ತದೆ, ಮತ್ತು ನಿರೂಪಣೆಯು ಯಾರೂ ಸಿದ್ಧಪಡಿಸದ ಪ್ರಶ್ನೆಯನ್ನು ಎದುರಿಸಿ ಬದುಕಬೇಕಾಗುತ್ತದೆ.
 
 ---
 
-## விருப்பம் 2: EXAMPLES
+## ಪರ್ಯಾಯ 1: ಸಾದೃಶ್ಯ (ALTERNATIVE 1: ANALOGY)
 
-> **trigger:** "unit tests catch முடியாத seam failure ನೈಜ உதாரணம் காட்ட முடியுமா?
-> **purpose:** seam validation practice-இல் concrete உதாரணங்கள்.
-> **duration:** ~2 min
+> **ಪ್ರಚೋದಕ:** "ಸೀಮ್ ಮತ್ತು ಬಗ್ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಅವು ಒಂದೇ ರೀತಿ ಧ್ವನಿಸುತ್ತವೆ."
+> **ಉದ್ದೇಶ:** ಪ್ಲಂಬಿಂಗ್ ಸಾದೃಶ್ಯವನ್ನು ಬಳಸಿಕೊಂಡು ಸೀಮ್ ಮತ್ತು ಬಗ್ ಅನ್ನು ವಿವರಿಸಿ.
+> **ಅವಧಿ:** ಸುಮಾರು 2 ನಿಮಿಷ
 
-Seam failures மூன்று உதாரணங்கள், ஒவ்வொன்றும் கற்பிப்பது.
+ಇದನ್ನು ಈ ರೀತಿಯಾಗಿ ಯೋಚಿಸಿ. ಪ್ಲಂಬಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ಊಹಿಸಿಕೊಳ್ಳಿ. ಪ್ರತಿಯೊಂದು ಪೈಪ್ ಅನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ — ನೀರು ಹರಿಯುತ್ತದೆ, ಜಾಯಿಂಟ್ ಬಿಗಿಯಾಗಿದೆ, ವಾಲ್ವ್ ತೆರೆಯುತ್ತದೆ. ಅದು ಯೂನಿಟ್ ಪರೀಕ್ಷೆ.
 
-**Example 1: wrapped payload.** Platform release fifty-three tests passing. Every component tested. Deployment வெளியேறியது, minutes ಗೆள் administrator மற்றும் student server error பெறுகிறார்கள். Cause: upstream dependency wrapped shape-இல் authentication payload return செய்தது — `{"data": {"user": ...}}` — bare shape ಅಲ್ಲ `{"user": ...}` code expected செய்தது. Application உள்ளே ಯಾವುದುவும் wrong இல்லை. Boundary wrong. Boundary test suite பார்க்க முடியாத ஒரு இடம், tests shape supplied ನನ್ನபதால். Lesson: **seam unit test stand-in ஆக replace ಮಾಡಲುும், defect seam lives.** Fix one-line normalisation, discipline check: assumed shape ಅಲ್ಲ real dependency-இலிருந்து captured real payload assert ಮಾಡಲುுங்கள்.
+**ಬಗ್ ಎನ್ನುವುದು ಒಂದು ಪೈಪ್‌ನ ಒಳಗಿನ ಸಮಸ್ಯೆಯಾಗಿದೆ.** ಪೈಪ್ ಬಿರುಕು ಬಿಟ್ಟಿದೆ, ಅಥವಾ ವಾಲ್ವ್ ತೆರೆಯುವುದಿಲ್ಲ. ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಅದನ್ನು ಕಂಡುಕೊಳ್ಳುತ್ತದೆ.
 
-**Example 2: silent failure.** Reconciliation process dependency unavailable ஆனால் raising error ಅಲ್ಲ empty list return செய்தது. System "worked" — empty list processed, success reported. Numbers wrong, trusted total user-இடமிருந்து யாரும் noticed ஆகவில்லை. Lesson: **error ಅಲ್ಲ wrong answer ஆக gracefully degrades seam most dangerous least tested.** Error signal. Silent seam system produces — wrong data-இல் — trusted number user-இடமிருந்து discovery வருகிறது. Check: failure path test — producer slow, unavailable, malformed something return ಮಾಡಲುும் போது consumer ಏನು செய்கிறது? Wrong answer finding.
+**ಸೀಮ್ ಎಂದರೆ ಒಂದು ಪೈಪ್ ಇನ್ನೊಂದನ್ನು ಭೇಟಿಯಾಗುವ ಜಾಯಿಂಟ್ ಆಗಿದೆ.** ಒಂದು ಬದಿಯ ಪೈಪ್ ಒಂದು ನಿರ್ದಿಷ್ಟ ರೂಪದಲ್ಲಿ ನೀರನ್ನು ತಲುಪಿಸುತ್ತದೆ, ಮತ್ತು ಇನ್ನೊಂದು ಬದಿಯ ಪೈಪ್ ಅದನ್ನು ನಿರ್ದಿಷ್ಟ ರೂಪದಲ್ಲಿ ನಿರೀಕ್ಷಿಸುತ್ತದೆ. ಜಾಯಿಂಟ್ ತಪ್ಪಾದ ಆಕಾರದಲ್ಲಿದ್ದರೆ, ನೀರು ಅಡ್ಡಲಾಗಿ ಹರಿಯುವುದಿಲ್ಲ — ಮತ್ತು ಪ್ರತಿ ಪೈಪ್‌ನ ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಅದನ್ನು ಎಂದಿಗೂ ನೋಡಿರಲಿಲ್ಲ, ಏಕೆಂದರೆ ಪ್ರತಿ ಪೈಪ್ ಅನ್ನು ಅದರ ನಿರೀಕ್ಷೆಗೆ ಹೊಂದಿಕೆಯಾಗುವ ನಕಲಿ ಪರ್ಯಾಯದೊಂದಿಗೆ ಪರೀಕ್ಷಿಸಲಾಗಿತ್ತು. ಆ ಜಾಯಿಂಟ್ ಯಾರದ್ದೂ ಯೂನಿಟ್ ಅಲ್ಲ. ಎರಡೂ ಬದಿಗಳು ಇನ್ನೊಂದು ಬದಿ ಸರಿಯಾಗಿದೆ ಎಂದು ಭಾವಿಸುತ್ತವೆ, ಮತ್ತು ಎರಡೂ ಕಡೆಯವರು ಗಡಿಯನ್ನು ಪರೀಕ್ಷಿಸುವುದಿಲ್ಲ.
 
-**Example 3: misread load test.** Load test catastrophic போல் failure rate produced. அது இல்லை. Failure counter wrong field படிக்கப்பட்டது. Apparent capacity ceiling — "system tops out 100 requests per minute" — request-rate setting, capacity limit ಅಲ್ಲ. இரண்டு errors reading measurement-இல், system இல்லை. Lesson: **performance test pass criterion result deliverable ಆಗಿ, run முன் எழுதப்பட வேண்டும்.** Criterion (pass counts) மற்றும் reading (ಯಾವ field பார்க்கிறீர்கள்) measurement பகுதி — system fine ನನ್ನறாலும் இரண்டு wrong ஆக முடியும்.
+ಈಗ ಆರಂಭಿಕ ಕಥೆ ಇಲ್ಲಿದೆ. ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಐವತ್ತಮೂರು ಪರೀಕ್ಷೆಗಳನ್ನು ಉತ್ತೀರ್ಣಗೊಳಿಸಿತ್ತು. ಪ್ರತಿಯೊಂದು ಪೈಪ್ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟಿದೆ. ಆದರೆ ಅಪ್‌ಸ್ಟ್ರೀಮ್ ಅವಲಂಬನೆ — ಕಟ್ಟಡದ ಹೊರಗಿನ ಪೈಪ್ — ದೃಢೀಕರಣ ಪೇಲೋಡ್ ಅನ್ನು ಅಪ್ಲಿಕೇಶನ್ ನಿರೀಕ್ಷಿಸಿದ **ಬರಿಯ** ರೂಪದ ಬದಲು **ಸುತ್ತುವರಿದ** ರೂಪದಲ್ಲಿ ಹಿಂತಿರುಗಿಸಿತು. ಅಪ್ಲಿಕೇಶನ್‌ನೊಳಗೆ ಯಾವುದೂ ತಪ್ಪಾಗಿರಲಿಲ್ಲ. ಜಾಯಿಂಟ್ ತಪ್ಪಾಗಿತ್ತು. ಮತ್ತು ಜಾಯಿಂಟ್, ಸ್ವಾಭಾವಿಕವಾಗಿ, ಪರೀಕ್ಷಾ ಸೂಟ್ ನೋಡಲಾಗದ ಏಕೈಕ ಸ್ಥಳವಾಗಿತ್ತು, ಏಕೆಂದರೆ ಪರೀಕ್ಷೆಗಳು ಕೋಡ್ ನಿರೀಕ್ಷಿಸಿದ ರೂಪವನ್ನೇ ಒದಗಿಸಿದ್ದವು.
 
-மூன்றிலும் pattern: validation system works ನನ್ನறு prove act ಅಲ್ಲ. ಏನು tested, environment, version — same document-இல் unverified remains statement act. Demonstration carry sentence: **"that path verified, build X, this date, this check — unverified list-இல் அல்லது."**
+ಸಾದೃಶ್ಯವು ನಾಲ್ಕು ಸೀಮ್ ವೈಫಲ್ಯದ ವಿಧಾನಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ:
+
+**ರೂಪವನ್ನು ಊಹಿಸಲಾಗಿದೆ** — ಪೇಲೋಡ್‌ನ ರಚನೆಯು ಉತ್ಪಾದಕ ಕಳುಹಿಸುವುದಲ್ಲ, ಗ್ರಾಹಕ ನಿರೀಕ್ಷಿಸುವುದು. ಎರಡು ಇಂಚಿನ ಪೈಪ್ ಅನ್ನು ನಿರೀಕ್ಷಿಸುವ ಮತ್ತು ಮೂರು ಇಂಚಿನ ಪೈಪ್ ಅನ್ನು ಪಡೆಯುವ ಜಾಯಿಂಟ್‌ನಂತೆ.
+
+**ಮಾಲೀಕತ್ವ ವಿಭಜನೆಯಾಗಿದೆ** — ಎರಡೂ ಕಡೆಯ ಪರೀಕ್ಷೆಗಳು ಗಡಿಯನ್ನು ಒಳಗೊಳ್ಳುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ಅದು ಯಾರ ಯೂನಿಟ್ ಅಲ್ಲ. ಎಡ ಪೈಪ್ ಎಡಕ್ಕೆ ಪರೀಕ್ಷಿಸುತ್ತದೆ, ಬಲ ಪೈಪ್ ಬಲಕ್ಕೆ ಪರೀಕ್ಷಿಸುತ್ತದೆ, ಮತ್ತು ಜಾಯಿಂಟ್ ಸ್ವತಃ ಮಾಲೀಕರನ್ನು ಹೊಂದಿರುವುದಿಲ್ಲ.
+
+**ಕಾನ್ಫಿಗರೇಶನ್ ಭಿನ್ನವಾಗಿದೆ** — ಕೈಯಿಂದ ಕಾನ್ಫಿಗರೇಶನ್ ಒದಗಿಸಿದ ಪರಿಸರದಲ್ಲಿ ಇದು ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಆದರೆ ಕಾನ್ಫಿಗರೇಶನ್ ಅನ್ನು ವಿಭಿನ್ನವಾಗಿ ಹೊಂದಿಸಲಾದ ನಿಯೋಜಿತ ಪರಿಸರದಲ್ಲಿ ಅಲ್ಲ.
+
+**ವೈಫಲ್ಯವು ಮೌನವಾಗಿರುತ್ತದೆ** — ಜಾಯಿಂಟ್ ದೋಷದ ಬದಲು ತಪ್ಪು ಉತ್ತರವಾಗಿ ಸರಾಗವಾಗಿ ಕುಸಿಯುತ್ತದೆ. ನೀರು ಹರಿಯುತ್ತದೆ, ಆದರೆ ಅದು ಕಲುಷಿತಗೊಂಡಿದೆ. ವ್ಯವಸ್ಥೆಯು ಕೆಲಸ ಮಾಡುತ್ತದೆ — ತಪ್ಪು ಡೇಟಾದ ಮೇಲೆ — ಮತ್ತು ಅನ್ವೇಷಣೆಯು ನೀರನ್ನು ನಂಬಿದ ಬಳಕೆದಾರರಿಂದ ಬರುತ್ತದೆ.
+
+ಮತ್ತು ನಾಲ್ಕನೆಯದು ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಮತ್ತು ಕಡಿಮೆ ಬಾರಿ ಪರೀಕ್ಷಿಸಲ್ಪಡುವ ವಿಷಯವಾಗಿದೆ. ದೋಷವು ಒಂದು ಸಂಕೇತವಾಗಿದೆ. ಮೌನ ಸೀಮ್ ಎಂದರೆ ಯಶಸ್ಸಿನಂತೆ ಕಾಣುವ ತಪ್ಪು ಉತ್ತರ.
+
+ಆದ್ದರಿಂದ: ಬಗ್ ಎನ್ನುವುದು ಪೈಪ್‌ನ ಒಳಗಿನ ಸಮಸ್ಯೆಯಾಗಿದೆ, ಮತ್ತು ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಅದನ್ನು ಕಂಡುಕೊಳ್ಳುತ್ತದೆ. ಸೀಮ್ ಎಂದರೆ ಪೈಪ್‌ಗಳ ನಡುವಿನ ಜಾಯಿಂಟ್ ಆಗಿದೆ, ಮತ್ತು ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ಅದನ್ನು ನಕಲಿ ಪರ್ಯಾಯದೊಂದಿಗೆ ಬದಲಾಯಿಸುತ್ತದೆ — ಅದಕ್ಕಾಗಿಯೇ ಸೀಮ್‌ನಲ್ಲಿ ದೋಷವು ವಾಸಿಸುತ್ತದೆ. ಇಂಟಿಗ್ರೇಷನ್ ಪಾಸ್ ಎನ್ನುವುದು ಘಟಕಕ್ಕಿಂತ ಹೆಚ್ಚಾಗಿ ಗಡಿಯನ್ನು ಪರೀಕ್ಷಿಸುವ ಹಂತವಾಗಿದೆ.
 
 ---
 
-## BRANCHING POINTS SUMMARY
+## ಪರ್ಯಾಯ 2: ಉದಾಹರಣೆಗಳು (ALTERNATIVE 2: EXAMPLES)
 
-| # | Trigger Text | Main Script-இல் இடம் | Alternative |
+> **ಪ್ರಚೋದಕ:** "ಯೂನಿಟ್ ಪರೀಕ್ಷೆಗಳು ಹಿಡಿಯಲು ಸಾಧ್ಯವಾಗದ ಸೀಮ್ ವೈಫಲ್ಯದ ನೈಜ ಉದಾಹರಣೆಯನ್ನು ನೀವು ನನಗೆ ತೋರಿಸಬಲ್ಲರಾ?"
+> **ಉದ್ದೇಶ:** ಆಚರಣೆಯಲ್ಲಿ ಸೀಮ್ ಮೌಲ್ಯೀಕರಣದ ಕಾಂಕ್ರೀಟ್ ಉದಾಹರಣೆಗಳು.
+> **ಅವಧಿ:** ಸುಮಾರು 2 ನಿಮಿಷ
+
+ಸೀಮ್ ವೈಫಲ್ಯಗಳ ಮೂರು ಉದಾಹರಣೆಗಳು ಇಲ್ಲಿವೆ, ಮತ್ತು ಪ್ರತಿಯೊಂದೂ ಏನು ಕಲಿಸುತ್ತದೆ ಎಂಬುದು ಇಲ್ಲಿದೆ.
+
+**ಉದಾಹರಣೆ 1: ಸುತ್ತುವರಿದ ಪೇಲೋಡ್.** ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ನ ಬಿಡುಗಡೆಯು ಐವತ್ತಮೂರು ಪರೀಕ್ಷೆಗಳನ್ನು ಉತ್ತೀರ್ಣಗೊಳಿಸಿತ್ತು. ಪ್ರತಿಯೊಂದು ಘಟಕವನ್ನು ಪರೀಕ್ಷಿಸಲಾಯಿತು. ನಿಯೋಜನೆ ಹೊರಬಂದಿತು, ಮತ್ತು ಕೆಲವೇ ನಿಮಿಷಗಳಲ್ಲಿ ಪ್ರತಿಯೊಬ್ಬ ನಿರ್ವಾಹಕರು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳು ಸರ್ವರ್ ದೋಷವನ್ನು ಎದುರಿಸಿದರು. ಕಾರಣ: ಅಪ್‌ಸ್ಟ್ರೀಮ್ ಅವಲಂಬನೆಯು ದೃಢೀಕರಣ ಪೇಲೋಡ್ ಅನ್ನು ಸುತ್ತುವರಿದ ರೂಪದಲ್ಲಿ ಹಿಂತಿರುಗಿಸಿತು — ಕೋಡ್ ನಿರೀಕ್ಷಿಸಿದ ಬರಿಯ ರೂಪದ ಬದಲಿಗೆ. ಅಪ್ಲಿಕೇಶನ್‌ನೊಳಗೆ ಯಾವುದೂ ತಪ್ಪಾಗಿರಲಿಲ್ಲ. ಗಡಿಯು ತಪ್ಪಾಗಿತ್ತು. ಮತ್ತು ಗಡಿಯು ಪರೀಕ್ಷಾ ಸೂಟ್ ನೋಡಲಾಗದ ಏಕೈಕ ಸ್ಥಳವಾಗಿತ್ತು, ಏಕೆಂದರೆ ಪರೀಕ್ಷೆಗಳು ಕೋಡ್ ನಿರೀಕ್ಷಿಸಿದ ರೂಪವನ್ನೇ ಒದಗಿಸಿದ್ದವು. ಪಾಠ: **ಸೀಮ್ ಎಂದರೆ ಯೂನಿಟ್ ಪರೀಕ್ಷೆಯು ನಕಲಿ ಪರ್ಯಾಯದೊಂದಿಗೆ ಬದಲಾಯಿಸುವ ಸ್ಥಳವಾಗಿದೆ, ಮತ್ತು ದೋಷವು ಸೀಮ್‌ನಲ್ಲಿ ವಾಸಿಸುತ್ತದೆ.** ಪರಿಹಾರವು ಒಂದು ಸಾಲಿನ ಸಾಮಾನ್ಯೀಕರಣವಾಗಿತ್ತು, ಆದರೆ ಶಿಸ್ತು ಎಂದರೆ ಪರಿಶೀಲನೆ: ಊಹಿಸಿದ ರೂಪದ ಬದಲಾಗಿ ನೈಜ ಅವಲಂಬನೆಯಿಂದ ಸೆರೆಹಿಡಿಯಲಾದ ನೈಜ ಪೇಲೋಡ್ ಅನ್ನು ಪರೀಕ್ಷಿಸುವುದು.
+
+**ಉದಾಹರಣೆ 2: ಮೂಕ ವೈಫಲ್ಯ.** ಅವಲಂಬನೆಯು ಲಭ್ಯವಿಲ್ಲದಿದ್ದಾಗ, ದೋಷವನ್ನು ಎತ್ತುವ ಬದಲು ಮರುಹೊಂದಾಣಿಕೆ ಪ್ರಕ್ರಿಯೆಯು ಖಾಲಿ ಪಟ್ಟಿಯನ್ನು ಹಿಂತಿರುಗಿಸಿತು. ವ್ಯವಸ್ಥೆಯು "ಕೆಲಸ ಮಾಡಿದೆ" — ಇದು ಖಾಲಿ ಪಟ್ಟಿಯನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಿತು ಮತ್ತು ಯಶಸ್ಸನ್ನು ವರದಿ ಮಾಡಿತು. ಸಂಖ್ಯೆಗಳು ತಪ್ಪಾಗಿದ್ದವು, ಆದರೆ ಬಳಕೆದಾರರು ಮೊತ್ತವನ್ನು ನಂಬುವವರೆಗೂ ಯಾರೂ ಗಮನಿಸಲಿಲ್ಲ. ಪಾಠ: **ದೋಷದ ಬದಲು ತಪ್ಪು ಉತ್ತರವಾಗಿ ಸರಾಗವಾಗಿ ಕುಸಿಯುವ ಸೀಮ್ ಅತ್ಯಂತ ಅಪಾಯಕಾರಿ ಮತ್ತು ಕಡಿಮೆ ಪರೀಕ್ಷಿಸಲ್ಪಟ್ಟಿದೆ.** ದೋಷವು ಒಂದು ಸಂಕೇತವಾಗಿದೆ. ಮೂಕ ಸೀಮ್ ತಪ್ಪು ಡೇಟಾದ ಮೇಲೆ ಕೆಲಸ ಮಾಡುವ ವ್ಯವಸ್ಥೆಯನ್ನು ಉತ್ಪಾದಿಸುತ್ತದೆ — ಮತ್ತು ಸಂಖ್ಯೆಯನ್ನು ನಂಬಿದ ಬಳಕೆದಾರರಿಂದ ಅನ್ವೇಷಣೆ ಬರುತ್ತದೆ. ಪರಿಶೀಲನೆ: ವೈಫಲ್ಯದ ಮಾರ್ಗವನ್ನು ಪರೀಕ್ಷಿಸಿ — ಉತ್ಪಾದಕ ನಿಧಾನವಾಗಿದ್ದಾಗ, ಲಭ್ಯವಿಲ್ಲದಿದ್ದಾಗ ಅಥವಾ ವಿರೂಪಗೊಂಡದ್ದನ್ನು ಹಿಂದಿರುಗಿಸಿದಾಗ ಗ್ರಾಹಕ ಏನು ಮಾಡುತ್ತಾನೆ? ತಪ್ಪು ಉತ್ತರವೇ ಸಂಶೋಧನೆಯಾಗಿದೆ.
+
+**ಉದಾಹರಣೆ 3: ತಪ್ಪಾಗಿ ಓದಲಾದ ಲೋಡ್ ಪರೀಕ್ಷೆ.** ಲೋಡ್ ಪರೀಕ್ಷೆಯು ವಿನಾಶಕಾರಿಯಾಗಿ ಕಾಣುವ ವೈಫಲ್ಯದ ದರವನ್ನು ಉಂಟುಮಾಡಿತು. ಆದರೆ ಅದು ಹಾಗಿರಲಿಲ್ಲ. ವೈಫಲ್ಯ ಕೌಂಟರ್ ಅನ್ನು ತಪ್ಪು ಫೀಲ್ಡ್‌ನಿಂದ ಓದಲಾಗಿತ್ತು. ಮತ್ತು ಸ್ಪಷ್ಟ ಸಾಮರ್ಥ್ಯದ ಮಿತಿ — "ವ್ಯವಸ್ಥೆಯು ನಿಮಿಷಕ್ಕೆ 100 ವಿನಂತಿಗಳಲ್ಲಿ ಗರಿಷ್ಠ ಮಟ್ಟವನ್ನು ತಲುಪುತ್ತದೆ" — ವಿನಂತಿ ದರದ ಸೆಟ್ಟಿಂಗ್ ಆಗಿತ್ತು, ಸಾಮರ್ಥ್ಯದ ಮಿತಿಯಲ್ಲ. ಎರಡೂ ದೋಷಗಳು ಅಳತೆಯ *ಓದುವಿಕೆಯಲ್ಲಿ* ಇದ್ದವೇ ಹೊರತು ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಇರಲಿಲ್ಲ. ಪಾಠ: **ಕಾರ್ಯಕ್ಷಮತೆ ಪರೀಕ್ಷೆಯ ಉತ್ತೀರ್ಣ ಮಾನದಂಡವು ಅದರ ಫಲಿತಾಂಶದಷ್ಟೇ ಪ್ರಮುಖವಾದ ವಿತರಣೆಯಾಗಿದೆ, ಮತ್ತು ಅದನ್ನು ರನ್‌ಗೆ ಮುಂಚಿತವಾಗಿ ಬರೆಯಬೇಕು.** ಮಾನದಂಡ (ಯಾವುದು ಉತ್ತೀರ್ಣವೆಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ) ಮತ್ತು ಓದುವಿಕೆ (ನೀವು ಯಾವ ಫೀಲ್ಡ್ ಅನ್ನು ನೋಡುತ್ತೀರಿ) ಎರಡೂ ಅಳತೆಯ ಭಾಗವಾಗಿದೆ — ಮತ್ತು ವ್ಯವಸ್ಥೆಯು ಉತ್ತಮವಾಗಿದ್ದರೂ ಎರಡೂ ತಪ್ಪಾಗಿರಬಹುದು.
+
+ಮೂರೂ ಉದಾಹರಣೆಗಳಲ್ಲಿನ ಮಾದರಿ: ಮೌಲ್ಯೀಕರಣವೆಂದರೆ ವ್ಯವಸ್ಥೆಯು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದು ಸಾಬೀತುಪಡಿಸುವ ಕ್ರಿಯೆಯಲ್ಲ. ಏನನ್ನು ಪರೀಕ್ಷಿಸಲಾಗಿದೆ, ಯಾವ ಪರಿಸರದಲ್ಲಿ, ಯಾವ ಆವೃತ್ತಿಯ ವಿರುದ್ಧ ಎಂಬುದನ್ನು ಸ್ಥಾಪಿಸುವ ಕ್ರಿಯೆ — ಮತ್ತು ಅದೇ ದಾಖಲೆಯಲ್ಲಿ ಯಾವುದು ಪರಿಶೀಲಿಸಲ್ಪಡದೆ ಉಳಿದಿದೆ ಎಂಬುದನ್ನು ತಿಳಿಸುವುದು. ಮತ್ತು ಪ್ರಾತ್ಯಕ್ಷಿಕೆಗೆ ಕೊಂಡೊಯ್ಯಬೇಕಾದ ವಾಕ್ಯ: **"ಆ ಮಾರ್ಗವನ್ನು ಪರಿಶೀಲಿಸಲಾಗಿದೆ, ಬಿಲ್ಡ್ ಎಕ್ಸ್ ನಲ್ಲಿ, ಈ ದಿನಾಂಕದಂದು, ಈ ಪರಿಶೀಲನೆಯ ಮೂಲಕ — ಅಥವಾ ಅದು ಪರಿಶೀಲಿಸದ ಪಟ್ಟಿಯಲ್ಲಿದೆ."**
+
+---
+
+## ಬ್ರ್ಯಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳ ಸಾರಾಂಶ (BRANCHING POINTS SUMMARY)
+
+| # | ಪ್ರಚೋದಕ ಪಠ್ಯ | ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್‌ನಲ್ಲಿರುವ ಸ್ಥಳ | ಪರ್ಯಾಯ |
 |---|---|---|---|
-| 1 | "seam மற்றும் bug-இன் வித்தியாசம் ಏನು? ஒரே மாதிரி இருக்கிறது." | Opening ಗೆப் பிறகு — "மூன்று levels" முன் | Alt 1: Analogy |
-| 2 | "unit tests catch முடியாத seam failure ನೈಜ உதாரணம் காட்ட முடியுமா?" | "Evidence rule"-க்குப் பிறகு — "Seven-Point Integration Pass" முன் | Alt 2: Examples |
+| 1 | "ಸೀಮ್ ಮತ್ತು ಬಗ್ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಅವು ಒಂದೇ ರೀತಿ ಧ್ವನಿಸುತ್ತವೆ." | ಆರಂಭದ ನಂತರ — "ಮೂರು ಹಂತಗಳು ಮತ್ತು ಅವುಗಳ ನಡುವಿನ ಸೀಮ್‌ಗಳು" ಮೊದಲು | ಪರ್ಯಾಯ 1: ಸಾದೃಶ್ಯ |
+| 2 | "ಯೂನಿಟ್ ಪರೀಕ್ಷೆಗಳು ಹಿಡಿಯಲು ಸಾಧ್ಯವಾಗದ ಸೀಮ್ ವೈಫಲ್ಯದ ನೈಜ ಉದಾಹರಣೆಯನ್ನು ನೀವು ನನಗೆ ತೋರಿಸಬಲ್ಲರಾ?" | "ಪುರಾವೆ ನಿಯಮ" ನಂತರ — "ಏಳು ಅಂಶಗಳ ಇಂಟಿಗ್ರೇಷನ್ ಪಾಸ್" ಮೊದಲು | ಪರ್ಯಾಯ 2: ಉದಾಹರಣೆಗಳು |
 
 ---
 
-## VERSION HISTORY
+## ಆವೃತ್ತಿ ಇತಿಹಾಸ (VERSION HISTORY)
 
-| Version | Date | Change | Author |
+| ಆವೃತ್ತಿ | ದಿನಾಂಕ | ಬದಲಾವಣೆ | ಲೇಖಕರು |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | Initial draft — adapted format: MAIN + Analogy + Examples + code walkthrough | Arena Agent |
+| v1.0 | 2026-11-21 | ಕನ್ನಡಕ್ಕೆ ಸಂಪೂರ್ಣ ಅನುವಾದ — ಮುಖ್ಯ + ಸಾದೃಶ್ಯ + ಉದಾಹರಣೆಗಳು + ಕೋಡ್ ವಾಕ್‌ಥ್ರೂ | Arena Agent |

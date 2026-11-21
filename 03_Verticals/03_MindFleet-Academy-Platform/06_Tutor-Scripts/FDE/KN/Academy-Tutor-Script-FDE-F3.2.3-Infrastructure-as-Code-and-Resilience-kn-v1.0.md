@@ -1,5 +1,5 @@
 ---
-title: FDE-F3.2.3 — குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன் — விரிவுரை உரை (தமிழ்) (Kannada)
+title: FDE-F3.2.3 — Infrastructure as Code and Resilience — Tutor Script (Kannada)
 lesson_id: FDE-F3.2.3
 strand: F3
 strand_title: "Enterprise Integration and Architecture"
@@ -10,6 +10,7 @@ status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F3, Unit 7, Lesson 3
 source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.3_Infrastructure-as-Code-and-Resilience.md
+translation_of: Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,229 +18,148 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 ---
 
 
-# விரிவுரை உரை — F D E-F3.2.3: குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன் (Kannada)
+# Tutor Script — F D E-F3.2.3: Infrastructure as Code and Resilience (Kannada)
 
-> **ಈ உரை ಏನು செய்கிறது:** F D E பாடத்திட்டம், Strand F3, Unit 7, Lesson 3 — குறியீட்டு அடிப்படையிலான உள்கட்டமைப்பு மற்றும் மீள்திறன் ನನ್ನபதை கற்பிக்கும் குரல் ஆசிரியர். ஒருவருக்கு ஒருவர் உரையாடும் பாணி. விளக்கம், தொடர்பு, குறியீட்டு உதாரணங்கள் மூலம் ಈ உள்ளடக்கத்தை உண்மையாக உணர வைக்கிறது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** F D E Strand F3, Unit 7, Lesson 3 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ರೆಸಿಲಿಯನ್ಸ್: ಒಂಬತ್ತು ದಿನಗಳ ಮರುನಿರ್ಮಾಣದ ಕಹಿ ಸತ್ಯ, IaC ಪರಿಸರವನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ ಡೇಟಾವನ್ನಲ್ಲ, ಡ್ರಿಫ್ಟ್ (Drift) ಎಂಬ ನೈಜ ಶತ್ರು, RPO ಮತ್ತು RTO, ರೆಪ್ಲಿಕೇಶನ್ vs ಬ್ಯಾಕಪ್, ಮತ್ತು ರಿಸ್ಟೋರ್ ಡ್ರಿಲ್.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை உரையே பிரதான கற்பித்தல். மாற்று உரைகள், ஒரு மாணவர் வேறு கோணம் தேவைப்படும்போது தூண்டுதல் புள்ளிகளில் செயல்படுத்தப்படும். குறியீட்டு உதாரணங்கள் அனைத்து மொழிகளிலும் ஆங்கிலத்தில் இருக்கும்.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ. ಕೋಡ್ ಉಲ್ಲೇಖಗಳು ಸಾರ್ವತ್ರಿಕವಾಗಿವೆ.
 
 ---
 
-## முதன்மை உரை
+## MAIN SCRIPT
 
-### துவக்கம் — மீளக்கட்ட ஒன்பது நாட்கள்
+### ಆರಂಭ — ಸಿಸ್ಟಮ್ ಮರುನಿರ್ಮಿಸಲು ತಗುಲಿದ ಒಂಬತ್ತು ದಿನಗಳು!
 
-ஒரு payment reconciliation service அதன் primary region ಅನ್ನು இழக்கிறது. குழுவிடம் runbook, warm standby, confidence உள்ளது. standby ನಾನುகு மணி நேரத்தில் வருகிறது.
+ಪಾವತಿ ವ್ಯವಸ್ಥೆಯ ಕ್ಲೌಡ್ ರೀಜನ್ ಕ್ರ್ಯಾಶ್ ಆಗುತ್ತದೆ. ತಂಡದ ಬಳಿ ರನ್‌ಬುಕ್ ಇತ್ತು, ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಸರ್ವರ್ ಇತ್ತು, ಆತ್ಮವಿಶ್ವಾಸವಿತ್ತು. ನಾಲ್ಕು ಗಂಟೆಗಳಲ್ಲಿ ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಆನ್ ಆಯಿತು!
 
-அது எதையும் செருகுவதில்லை, definition-இல் மூன்று விஷயங்கள் ஒருபோதும் இல்லாததால். launch-week emergency-இன் போது கைமுறையாக created ஆன ஒரு message broker topic, console screenshot-இல் மட்டுமே உள்ள retention policy உடன் — standby-இன் producer இல்லாத topic-க்கு publish செய்கிறது. கைமுறையாக issued செய்யப்பட்டு load balancer-இல் installed ஒரு TLS certificate — standby-இல் certificate இல்லை, service reached ஆகும் முன் ஒவ்வொரு client connection-ஐயும் fail செய்கிறது. old region-இன் scheduler-இல் இயங்கும் scheduled job, அதன் definition ஒருபோதும் exported செய்யப்படவில்லை — அது missing ನನ್ನபதை யாரும் முதல் settlement cycle-இல், பதினோரு நாட்களுக்குப் பிறகு, ಯಾವುದುவும் reconcile ಮಾಡಲುாதபோது கண்டறிகின்றனர்.
+ಆದರೆ ಅದು ಶೂನ್ಯ ಟ್ರಾಫಿಕ್ ಪಡೆಯಿತು! ಏಕೆಂದರೆ ಮೂರು ವಿಷಯಗಳು ಕೋಡ್ ಡೆಫಿನಿಷನ್‌ನಲ್ಲಿ ಇರಲೇ ಇಲ್ಲ:
+1. ಲಾಂಚ್ ತುರ್ತುಸ್ಥಿತಿಯಲ್ಲಿ ಕೈಯಾರೆ (Console click) ಸೃಷ್ಟಿಸಿದ್ದ ಮೆಸೇಜ್ ಬ್ರೋಕರ್ ಟಾಪಿಕ್! ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಪ್ರೊಡ್ಯೂಸರ್ ಇಲ್ಲದ ಟಾಪಿಕ್‌ಗೆ ಮೆಸೇಜ್ ಕಳುಹಿಸಿ ಫೇಲ್ ಆಯಿತು.
+2. ಮ್ಯಾನುಯಲ್ ಆಗಿ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ್ದ TLS ಸರ್ಟಿಫಿಕೇಟ್! ಸರ್ಟಿಫಿಕೇಟ್ ಇಲ್ಲದೆ ಯಾವುದೇ ಕ್ಲೈಂಟ್ ಕನೆಕ್ಟ್ ಆಗಲಿಲ್ಲ.
+3. ಕ್ಲೌಡ್ ಕನ್ಸೋಲ್‌ನಲ್ಲಿ ಕೈಯಿಂದ ಹಾಕಿದ್ದ ಶೆಡ್ಯೂಲರ್ ಜಾಬ್! ಹನ್ನೊಂದು ದಿನಗಳ ನಂತರ ಲೆಕ್ಕ ತಾಳೆಯಾಗದಿದ್ದಾಗ ಮಾತ್ರ ಅದು ಮಿಸ್ ಆಗಿರುವುದು ತಿಳಿಯಿತು!
 
-infrastructure மீட்புக்கு ನಾನುகு மணி நேரம்; system மீட்புக்கு ஒன்பது நாட்கள். gap chapter, அதன் வடிவம் பொதுவானது:
+ಮೂಲಸೌಕರ್ಯ (Infrastructure) ಎಬ್ಬಿಸಲು ತಗುಲಿದ್ದು ಕೇವಲ 4 ಗಂಟೆ; ಆದರೆ ಇಡೀ ಸಿಸ್ಟಮ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ತಗುಲಿದ್ದು ಬರೋಬ್ಬರಿ 9 ದಿನಗಳು!
 
-> **உங்கள் infrastructure ನನ್ನபது நீங்கள் declared செய்த பகுதி, மேலும் யாரோ கைமுறையாகச் செய்த அனைத்தும். முதல் பகுதி minutes-இல் rebuilds ஆகிறது. இரண்டாவது பகுதி needing அதை மட்டுமே கண்டறியப்படுகிறது.**
+> **ನಿಮ್ಮ ಮೂಲಸೌಕರ್ಯವೆಂದರೆ: ನೀವು ಕೋಡ್‌ನಲ್ಲಿ ಘೋಷಿಸಿದ್ದು (Declared) + ಮನುಷ್ಯರು ಕೈಯಿಂದ ಮಾಡಿದ್ದು! ಮೊದಲನೆಯದು ನಿಮಿಷಗಳಲ್ಲಿ ಎದ್ದು ನಿಲ್ಲುತ್ತದೆ; ಎರಡನೆಯದು ಅಗತ್ಯ ಬಿದ್ದಾಗ ಮಾತ್ರ ಕಣ್ಣಿಗೆ ಬೀಳುತ್ತದೆ!**
 
-ಆ குழுவில் யாரும் careless இல்லை. ஒவ்வொரு hand-made resource-உம் ஒரு குறிப்பிட்ட pressure-க்கு reasonable response — launch deadline, எங்கோ issued செய்யப்பட வேண்டிய certificate, இன்று இரவு இயங்க வேண்டிய job. தோல்வி structural ஆனது: **hand-made resource visible ஆகும் ಯಾವ mechanism இல்லை**, மேலும் அதன் absence கவனிக்கும் test இல்லை.
+[BRANCH: "ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ (IaC) ಎಂದರೇನು? ಆ್ಯಪ್ ಕೋಡ್‌ಗಿಂತ ಇದು ಹೇಗೆ ಭಿನ್ನ?"]
+→ Alternative 1: Analogy
 
-இரண்டும் சரி செய்யக்ಸಹியவை. ಯಾವುದುவும் discipline-ஆல் சரி செய்யப்படவில்லை.
+### ಮೂಲಸೌಕರ್ಯ ಮರುನಿರ್ಮಾಣ ಪರೀಕ್ಷೆ
 
-[BRANCH: "infrastructure as code ನನ್ನறால் உண்மையில் ಏನು? app-க்கு நாம் ஏற்கனவே code எழுதுகிறோம் — அதில் ಏನು வித்தியாசம்?"]
-→ மாற்று 1: உவமை
+ಕಂಪ್ಯೂಟರ್, ನೆಟ್‌ವರ್ಕ್, ಸರ್ಟಿಫಿಕೇಟ್, ಮತ್ತು ಪಾಸ್‌ವರ್ಡ್‌ಗಳು — ಇವುಗಳನ್ನು ಇಂದು ಡಿಲೀಟ್ ಮಾಡಿದರೆ, ಮಾನವನ ನೆನಪಿನ ಶಕ್ತಿಯಿಲ್ಲದೆ ಕೇವಲ Git ರೆಪೊಸಿಟರಿಯ ಕೋಡ್‌ನಿಂದ ಮರುನಿರ್ಮಿಸಲು ಸಾಧ್ಯವೇ?  
+ಸಾಧ್ಯವಿದ್ದರೆ ಅದು ಡಿಕ್ಲೇರ್ಡ್ (Declared); ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ ಅದು ಅಕಸ್ಮಿಕ (Accidental)! ಅಕಸ್ಮಿಕ ಮೂಲಸೌಕರ್ಯ ಯಾವಾಗಲೂ ಅಪಾಯಕಾರಿ.
 
-### உள்கட்டமைப்பில் rebuild test
+### IaC ಪರಿಸರವನ್ನು ನಿರ್ಮಿಸುತ್ತದೆ, ಒಳಗಿನ ಡೇಟಾವನ್ನಲ್ಲ!
 
-உங்கள் environment-இன் ஒவ்வொரு பகுதிக்கும் கேளுங்கள்: இது இப்போது delete செய்யப்பட்டால், version control-இல் உள்ள definition-இலிருந்து, human memory இல்லாமல், exactly reconstruct ಮಾಡಲು முடியுமா? Yes, declared ನನ್ನறு அர்த்தம். No, accidental — accidental infrastructure practice-இல் authoritative, review-இல் invisible, available விஷயங்களில் worst combination.
+ಇನ್‌ಫ್ರಾಸ್ಟ್ರಕ್ಚರ್ ಆಸ್ ಕೋಡ್ (IaC) ಮೂಲಕ ಡೇಟಾಬೇಸ್ ನಿರ್ಮಿಸಬಹುದು, ಆದರೆ ಅದರಲ್ಲಿ ರೆಕಾರ್ಡ್‌ಗಳು ಇರುವುದಿಲ್ಲ! ಸ್ಕ್ರಿಪ್ಟ್ ರನ್ ಆಗಿ ಎಲ್ಲವೂ ಹಸಿರು ಬಣ್ಣ (Green) ತೋರಿಸಿದ ತಕ್ಷಣ ಸಿಸ್ಟಮ್ ರೆಡಿಯಾಯಿತು ಎಂದುಕೊಳ್ಳಬೇಡಿ — **ಹಸಿರು ಎಂದರೆ ರಿಸ್ಟೋರ್ ಆಯಿತು ಎಂದರ್ಥವಲ್ಲ!**
 
-| Part of the environment | Declared | Accidental |
-|---|---|---|
-| Compute, networks, buckets, roles | Plan-இல்; reproducible | Clicked once; undocumented |
-| DNS records | அதே pipeline-ஆல் managed | Registrar console-இல் edited |
-| Certificates | Automatically issued மற்றும் renewed | Hand installed; expires யாரும் சொந்தமாக்காத தேதியில் |
-| Scheduled jobs | Plan-இல் defined | Scheduler UI-இல் created |
-| Secrets | Managed store-இலிருந்து name-ஆல் referenced | Console-இல் pasted |
-| Data | **ஒருபோதும் reconstructable இல்லை** — கீழே பார்க்கவும் | — |
+- ಇನ್‌ಫ್ರಾಸ್ಟ್ರಕ್ಚರ್ ಮತ್ತು ಕಾನ್ಫಿಗ್: IaC ಸ್ಕ್ರಿಪ್ಟ್‌ನಿಂದ ನಿಮಿಷಗಳಲ್ಲಿ ಬರುತ್ತದೆ.
+- ಮೂಲ ಡೇಟಾ (Source Data): ಕೇವಲ ಬ್ಯಾಕಪ್ ರಿಸ್ಟೋರ್‌ನಿಂದ ಮಾತ್ರ ಬರಲು ಸಾಧ್ಯ (RPO)!
 
-கடைசி வரிசை important asymmetry, infrastructure-as-code நிறுத்தும் இடம்.
+### ಡ್ರಿಫ್ಟ್ (Drift): ಸಿಸ್ಟಮ್‌ನ ನಿಜವಾದ ಶತ್ರು
 
-### IaC, environment ಅನ್ನು reconstruct செய்கிறது, data ஐ ಅಲ್ಲ
+ಕೋಡ್‌ನಲ್ಲಿ ಒಂದು ಇರುತ್ತದೆ, ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಇನ್ನೊಂದೇ ಇರುತ್ತದೆ — ಅದೇ ಡ್ರಿಫ್ಟ್ (Drift)!  
+ಔಟೇಜ್ ನಡೆದಾಗ ಇಂಜಿನಿಯರ್ ತುರ್ತಾಗಿ ಕನ್ಸೋಲ್‌ನಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್ ಬದಲಾಯಿಸುತ್ತಾರೆ. ಆದರೆ ಘಟನೆ ಮುಗಿದ ನಂತರ ಅದನ್ನು Git ಕೋಡ್‌ಗೆ ಮರಳಿ ಬರೆಯದಿದ್ದರೆ, ಮುಂದಿನ ಬಾರಿ ಸ್ಕ್ರಿಪ್ಟ್ ರನ್ ಆದಾಗ ಆ ತುರ್ತು ಪರಿಹಾರ ಅಳಿಸಿಹೋಗುತ್ತದೆ!
 
-Infrastructure as code, compute, network, identity மற்றும் configuration rebuild ಮಾಡಲು ஒரு definition ಅನ್ನು தருகிறது. data-க்கு அது எதையும் தரவில்லை — code-இல் defined database-இல் rows இல்லை. இது teams தங்கள் first serious restore-இன் போது catch ಮಾಡಲುும் mistake ஐ ರಚಿಸಲುுகிறது: plan run செய்கிறார்கள், அனைத்தும் green ಆಗಿ வருகிறது, system empty ஆக உள்ளது. **Green, restored ಅಲ್ಲ.** definition, data வைக்கும் திறனை restore செய்கிறது, data ಅಲ್ಲ, மேலும் இரண்டும் completely different recovery mechanisms மற்றும் guarantees உடன் ಇವೆ.
+> **ತುರ್ತು ಬದಲಾವಣೆಯನ್ನು Git ಕೋಡ್‌ಗೆ ಮರಳಿ ಬರೆಯದಿದ್ದರೆ, ಅದು ಶಾಶ್ವತ ಸಾಲವಾಗಿ ಉಳಿಯುತ್ತದೆ!**
 
-| Layer | Reconstructed by | Guarantee measured in |
-|---|---|---|
-| Infrastructure | Definition apply செய்தல் | Minutes; continuously testable |
-| Configuration | Definition apply செய்தல் | Minutes; continuously testable |
-| Derived data — indexes, caches, aggregates | Source-இலிருந்து rebuild | Minutes to hours; tested ಮಾಡಲು வேண்டும் |
-| Source data — records, documents, ledgers | Backup-இலிருந்து restore | **RPO** — எவ்வளவு இழக்கிறீர்கள் |
+### ಎರಡು ಪ್ರಮುಖ ಸಂಖ್ಯೆಗಳು: RPO ಮತ್ತು RTO
 
-மூன்றாவது வரிசை strand முழுவதும் உள்ள inheritance. F3.1.2 financial records immutable ஆக வைத்தது, decisions replay ಮಾಡಲುும்; ಈ chapter-இன் பதிப்பு **rebuild test**: source-இலிருந்து reconstruct ಮಾಡಲು முடியாத derived store derived ಅಲ್ಲ. F3.2.1 மற்றும் F3.2.2 இரண்டும் இது உண்மை ನನ್ನபதை நம்புகின்றன, vector index, cache, dashboard disposable ஆக இருந்தால் மட்டுமே அவற்றின் reconstruction real.
+- **RPO (Recovery Point Objective):** ಎಷ್ಟು ಸಮಯದ ಹಿಂದಿನ ಡೇಟಾವನ್ನು ನಾವು ಕಳೆದುಕೊಳ್ಳಬಹುದು? (ಉದಾಹರಣೆಗೆ 1 ಗಂಟೆಯ ವಹಿವಾಟು).
+- **RTO (Recovery Time Objective):** ಕ್ರ್ಯಾಶ್ ಆದ ನಂತರ ಸಿಸ್ಟಮ್ ಮರಳಿ ಆರಂಭವಾಗಲು ಎಷ್ಟು ಗರಿಷ್ಠ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು? (ಉದಾಹರಣೆಗೆ 2 ಗಂಟೆ).
 
-### Drift, மற்றும் அது ஏன் real enemy
+ಇವೆರಡೂ ಸಾಫ್ಟ್‌ವೇರ್ ಇಂಜಿನಿಯರಿಂಗ್ ತೀರ್ಮಾನಗಳಲ್ಲ — ಇವು ಬಿಸಿನೆಸ್‌ನ ಹಣಕಾಸು ತೀರ್ಮಾನಗಳು! RPO ಶೂನ್ಯವಾಗಬೇಕೆಂದರೆ ಸಿಂಕ್ರೊನಸ್ ರೆಪ್ಲಿಕೇಶನ್ ಬೇಕು, ಅದಕ್ಕೆ ಭಾರೀ ವೆಚ್ಚ ತಗಲುತ್ತದೆ.
 
-Plan ஒரு விஷயத்தை சொல்கிறது; environment வேறு சொல்கிறது. வித்தியாசம் **drift**, மேலும் அதற்கு மூன்று sources, அவற்றில் ஒன்று மட்டுமே mistake. Emergency fix incident-இன் போது — இப்போது service restore செய்யவும் — definition-க்கு invisible, next apply-இல் lost ஆகும். Console convenience — ஒரு setting விரைவாக மாற்றவும் — definition இப்போது lie, next apply silently reverts செய்கிறது. Provider-side change — provider deprecates அல்லது differently defaults செய்கிறது — யாரும் acting இல்லாமல் environment மாறுகிறது.
+### ಮೂರು ಗೊಂದಲಕಾರಿ ಪದಗಳು: ರೆಪ್ಲಿಕೇಶನ್, ಬ್ಯಾಕಪ್, ಮತ್ತು ರಿಬಿಲ್ಡ್
 
-முதலாவது மிகவும் ஆபத்தானது, ஏனெனில் pressure கீழ் அது **correct behaviour**. outage fix ಮಾಡಲುும் engineer pipeline-ஆல் blocked செய்யக்ಸಹாது; system fixed state capturable ஆக வேண்டும். அது process property, tool property ಅಲ್ಲ, மேலும் named step தேவை: **pipeline வெளியே செய்யப்பட்ட ಯಾವ மாற்றமும் incident closed ஆகுவதற்கு முன்பே definition-க்கு written back ஆக வேண்டும்.**
+ಜನರು ಇವುಗಳನ್ನು ಒಂದೇ ಎಂದು ತಪ್ಪಾಗಿ ತಿಳಿಯುತ್ತಾರೆ:
+1. **ರೆಪ್ಲಿಕೇಶನ್ (Replication):** ಒಂದು ಸರ್ವರ್ ಸತ್ತಾಗ ಇನ್ನೊಂದು ಸರ್ವರ್ ಲಭ್ಯತೆ ಕಾಪಾಡುತ್ತದೆ (Availability).  
+ಆದರೆ: **ರೆಪ್ಲಿಕೇಶನ್ ಎಂದಿಗೂ ಬ್ಯಾಕಪ್ ಅಲ್ಲ!** ಯಾರಾದರೂ ತಪ್ಪು ಸ್ಕ್ರಿಪ್ಟ್ ರನ್ ಮಾಡಿ ಒಂದು ಟೇಬಲ್ ಡಿಲೀಟ್ ಮಾಡಿದರೆ, ಅದೇ ಮಿಲಿಸೆಕೆಂಡ್‌ನಲ್ಲಿ ರೆಪ್ಲಿಕಾದಲ್ಲೂ ಆ ಟೇಬಲ್ ಡಿಲೀಟ್ ಆಗುತ್ತದೆ!
+2. **ಬ್ಯಾಕಪ್ (Backup):** ಡೇಟಾ ಭ್ರಷ್ಟಾಚಾರ ಮತ್ತು ಅಳಿಸುವಿಕೆಯಿಂದ ರಕ್ಷಿಸುತ್ತದೆ (Correctness).
+3. **ರಿಬಿಲ್ಡ್ (Rebuild):** ಕೇವಲ ಡಿರೈವ್ಡ್ ಡೇಟಾವನ್ನು (ವೆಕ್ಟರ್ ಇಂಡೆಕ್ಸ್, ಕ್ಯಾಶ್) ಮಾತ್ರ ಮರುನಿರ್ಮಿಸುವುದು.
 
-> **Emergency change, incident close செய்வதன் ஒரு பகுதியாக writing back இல்லாவிட்டால் permanent debt ஆகிறது.**
+### ರಿಸ್ಟೋರ್ ಮಾಡಿ ಪರೀಕ್ಷಿಸಿದ ಬ್ಯಾಕಪ್ ಮಾತ್ರ ನಿಜವಾದ ಬ್ಯಾಕಪ್!
 
-### Plan ನನ್ನபது review artefact
+ಬ್ಯಾಕಪ್ ಎಂಬುದು ಕೇವಲ ಒಂದು ಫೈಲ್. ಆದರೆ ಮರುಸ್ಥಾಪನೆ (Restore) ಎಂಬುದು ಒಂದು ಸಾಮರ್ಥ್ಯ!  
+ನೀವು ಒಮ್ಮೆಯೂ ರಿಸ್ಟೋರ್ ಡ್ರಿಲ್ (Restore Drill) ಮಾಡಿ ಪರೀಕ್ಷಿಸದಿದ್ದರೆ, ನಿಮ್ಮ RTO ಕೇವಲ ಕಾಗದದ ಮೇಲಿನ ಆಸೆ ಮಾತ್ರ. ನೈಜ ದುರಂತ ಸಂಭವಿಸಿದಾಗ ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರುವುದು, ಟೂಲ್ ಇಲ್ಲದಿರುವುದು, ಅಥವಾ ರಿಸ್ಟೋರ್ ಆಗಲು 9 ಗಂಟೆ ತೆಗೆದುಕೊಳ್ಳುವುದು ಮೊದಲ ಬಾರಿಗೆ ತಿಳಿಯುತ್ತದೆ!
 
-Infrastructure மாற்றங்கள் application மாற்றங்களில் இல்லாத property உள்ளது: அவை state destroy செய்யலாம். database replace ಮಾಡಲುும் `terraform apply` bad deploy ಅಲ್ಲ; progress bar உடன் ಸಹிய data loss event. control, change **plan ಆಗಿ** reviewed ஆகுவது — source ಅಲ್ಲ, computed diff — apply செய்வதற்கு முன்பே. ಯಾವ serious IaC workflow-ம் diff produce செய்கிறது, அதற்கு approval தேவை, diff approved செய்யப்பட்டதல்ல எனில் build fail செய்கிறது. ಆ கடைசி clause, review formality ಅಲ್ಲ என வேறுபடுத்துவது: **plan ಅನ್ನು மாற்றும் approval, approval ಅಲ್ಲ.**
+[BRANCH: "ರಿಸ್ಟೋರ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗದ ಬ್ಯಾಕಪ್‌ನ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?"]
+→ Alternative 2: Examples
 
-ஒவ்வொரு review-இலும் மூன்று plan-level checks சொந்தமாக இருக்க வேண்டும்: destruction அல்லது replacement-க்கு marked ಯಾವ resource-உம்; identity, network அல்லது egress-இல் ஏதேனும் மாற்றம்; protection flag absent உள்ள ಯಾವ resource-உம் — typo-ஆல் delete செய்யக்ಸಹிய database. ನಾನುகாவது cultural, கூற மதிப்புள்ளது: plan small ஆக இருக்க வேண்டும். இருநூறு மாற்றங்கள் உள்ள plan, review ಮಾಡಲುும் ஒருவரும் இல்லை.
+### ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ
 
-State source of truth, எனவே ஒன்றாக treat செய்யவும். IaC பின்னாலுள்ள mechanism — definition to real resources map ಮಾಡಲುும் state file — itself sensitive, itself source of truth:
+**ರೆಸಿಲಿಯನ್ಸ್ (Resilience) ಎಂಬುದು ಬಾಯಲ್ಲಿ ಹೇಳುವ ಗುಣವಲ್ಲ — ಅದು ನೀವು ಈಗಾಗಲೇ ಯಶಸ್ವಿಯಾಗಿ ಚಲಾಯಿಸಿ ಸಮಯವನ್ನು ಅಳೆದಿರುವ ಜೀವಂತ ಕಾರ್ಯವಿಧಾನ!**
 
-| Property | Consequence |
-|---|---|
-| அது ஒவ்வொரு resource மற்றும் அதன் attributes ஐ recorded செய்கிறது | அது plaintext-இல் secrets ஐ frequent முறையில் கொண்டுள்ளது |
-| அதன் loss, environment orphaned ನನ್ನறு அர்த்தம் | Resources ಇವೆ, management இல்லை; rebuild, manual adoption தேவை |
-| அதன் corruption silent ஆனது | Mismatched state, wrong things destroy ಮಾಡಲುும் plan produce செய்கிறது |
-| Concurrent application, அதை corrupt செய்கிறது | ஒரே நேரத்தில் two applies, lock தேவை |
+### Strand F3 ರ ಸಂಪೂರ್ಣ ಸಾರಾಂಶ
 
-எனவே: remote backend, locked, versioned, access-controlled, **never committed**. repository-இல் state file, resource inventory உடன் attached credential leak.
+F3.1.1 ರಿಂದ F3.2.3 ವರೆಗೆ ನೀವು ಕಲಿತದ್ದು:
+- ಡೇಟಾ ಯಾವ ದೇಶದಲ್ಲಿದೆ ಮತ್ತು ಯಾರ ಸಮ್ಮತಿ ಇದೆ? (F3.1.1)
+- ಎಕ್ಸಾಕ್ಟ್ಲಿ-ಒನ್ಸ್ ಮತ್ತು ಆಪ್ಟಿಮಿಸ್ಟಿಕ್ ಕನ್‌ಕರೆನ್ಸಿ (F3.1.2)
+- ರೋ-ಲೆವೆಲ್ ಸೆಕ್ಯುರಿಟಿ ಮತ್ತು ಟೆನೆನ್ಸಿ (F3.1.3)
+- ಪ್ರದೇಶ (Region) ಮತ್ತು ಬೌಂಡರಿಗಳು (F3.2.1)
+- ಲ್ಯಾಂಡಿಂಗ್ ಜೋನ್ ಮತ್ತು ವರ್ಕ್‌ಲೋಡ್ ಐಡೆಂಟಿಟಿ (F3.2.2)
+- ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ರಿಸ್ಟೋರ್ ಡ್ರಿಲ್ (F3.2.3)
 
-### இரண்டு எண்கள்: RPO மற்றும் RTO
-
-Resilience conversations stall, ஏனெனில் "how resilient is it" பதில் இல்லை. இரண்டு எண்கள், requirement ಆಗಿ மாற்றுகின்றன. **RPO** — recovery point objective — எவ்வளவு recent data நாம் இழக்கலாம்? **RTO** — recovery time objective — எவ்வளவு நேரம் unavailable ஆக இருக்கலாம்? இரண்டும் business decisions, engineering ಅಲ್ಲ, இரண்டும் usually document ಅಲ್ಲ, யாரோ சொல்லும் வாக்கியத்தால் determined:
-
-"Confirmed செய்யப்பட்ட settlement ஐ இழக்க முடியாது" — confirmed records-க்கு RPO effectively zero, இது synchronous durability ஐ forces செய்கிறது, nightly backup ಅಲ್ಲ. "Dashboard down ஆக இருந்தால், finance காத்திருக்கிறது" — reporting-க்கு ஒரு மணி நேர RTO acceptable, ledger-க்கு ಅದುபோல் இல்லை.
-
-Engineering value, ಈ இரண்டு எண்கள் specific mechanisms ಆಗಿ decompose ಮಾಡುತ್ತವೆ, mechanisms money ஐ differentiable வழியில் cost ಮಾಡುತ್ತವೆ:
-
-| RPO | Mechanism | Cost |
-|---|---|---|
-| ~24 hours | Nightly backup | Lowest; longest restore, largest loss window |
-| ~1 hour | Continuous archiving / WAL shipping | Moderate |
-| ~0 | Second zone-இல் synchronous replica | High; every write மீது latency penalty |
-
-| RTO | Mechanism | Cost |
-|---|---|---|
-| Days | Backup-இலிருந்து restore, infrastructure rebuild | Lowest |
-| Hours | Warm standby, pre-built images, tested plans | Moderate |
-| Minutes | Active-active, automatic failover | Highest, மற்றும் residency உடன் conflict ஆகும் |
-
-ಆ கடைசி cell, F3.2.1 raised conflict, இங்கு போவதில்லை: **one jurisdiction-இல் stay ಮಾಡಲು வேண்டிய ಡೇಟಾக்கு automatic cross-region failover resilience option ಅಲ್ಲ.** நேர்மையான பதில் அதே jurisdiction-இல் ஒரு standby, longer RTO accept செய்வது — requirement-இல் *கூறுவது*, disaster-இல் கண்டறிவது ಅಲ್ಲ.
-
-### குழப்பப்படும் மூன்று வார்த்தைகள்
-
-Replication, backup, rebuild மூன்று different mechanisms, மூன்று different guarantees, அவற்றை குழப்புவது குழுக்கள் அவற்றில் எதையும் இல்லை என கண்டறியும் வழி.
-
-| Mechanism | Protects against | **Not** protect against |
-|---|---|---|
-| **Replication** | Node அல்லது zone இழப்பு | Deletion, corruption, ransomware — error milliseconds-இல் propagates |
-| **Backup** | Deletion, corruption, ransomware, bad migration | Node failure, itself — restore மெதுவானது |
-| **Rebuild** | Derived அனைத்தும் இழப்பு | Authoritative எதன் இழப்பும் இல்லை |
-
-Replication, most misunderstood. replicated database backed up ಅಲ್ಲ: migration 10:04-இல் column delete செய்தால், replica 10:04-இல் delete செய்கிறது, faithfully, another zone-இல். **Replication availability பாதுகாக்கிறது; backup correctness பாதுகாக்கிறது.** replica ஐ backup ஆக treat ಮಾಡಲುும் குழுக்கள், restore-இல் ಯಾವುದುவும் restore ಮಾಡಲು முடியாத போது வேறுபாட்டைக் கண்டறிகின்றன. complement கூற மதிப்புள்ளது: rebuild procedure இல்லாத backup, correctness பாதுகாக்கிறது availability ಅಲ್ಲ, hook-இல் உள்ள nine-day gap.
-
-### இருப்பவை, நீங்கள் restore செய்த ஒன்றே
-
-Backup ನನ್ನபது ஒரு file. recovery capability ಅಲ್ಲ, இரண்டிற்கும் இடையிலான தூரம் first restore attempt-இல் அளவிடப்படுகிறது — incident ஆகும் போது, worst possible time: backup partial, old filter-ஆல் ஒரு table excluded; credentials expired, key store failed region-இல் இருந்தது; restore procedure யாரும் installed ಮಾಡಲುாத tool version ஐ reference செய்கிறது; backup correct region-இல் உள்ளது restore target இல்லை; restore nine hours எடுக்கும், RTO இரண்டுக்கு எதிராக. இவை ಯಾವುದುவும் exotic ಅಲ್ಲ. அனைத்தும் drill மூலம் கண்டறியப்படுகின்றன, வேறு எதனாலும் இல்லை. **Never run செய்யப்பட்ட restore unknown RTO உடன் உள்ளது, unknown RTO plan ಅಲ್ಲ — document attached hope.**
-
-Exercises இரண்டு வடிவங்கள், different purposes. **Restore drill** "we recover முடியுமா, எவ்வளவு நேரம் எடுக்கும்?" — few hours, scheduled, non-disruptive, மேலும் அதன் முழு மதிப்பு boring ஆகுவது. **Game day / failure injection** "system, practice-இல் இது fail ಆಗಿದೆபோது ಏನು செய்கிறது?" — Higher; controlled environment தேவை அல்லது real courage.
-
-Game day, designed degradation tested ஆகும் இடம்: gateway kill செய்யவும், certificate expire செய்யவும், replica remove செய்யவும், system abstains honestly அல்லது nothing-இலிருந்து confidently பதிலளிக்கிறதா என கவனிக்கவும். F3.2.1, every dependency-இன் absence-க்கு user-visible behaviour தேவை. game day, ಆ behaviour specified ನನ್ನபதை நீங்கள் அறியும் வழி. first run-இல் usually இல்லை.
-
-### Postmortem, resilience system-இன் ஒரு பகுதி
-
-Recovery exercises மற்றும் real incidents இரண்டும் விரைவில் decay ಮಾಡಲುும் knowledge produce ಮಾಡುತ್ತವೆ. mechanism, specific shape உடன் written record retains செய்கிறது:
-
-| Element | ஏன் |
-|---|---|
-| ಏನು நடந்தது, timeline-இல் | Reconstructable facts, impressions ಅಲ್ಲ |
-| நாம் ಏನು நம்பினோம், மற்றும் எப்போது | Belief, design failed இடம், event ಅಲ್ಲ |
-| ಏನು சிறப்பாக அல்லது மோசமாக செய்தது | Detection மற்றும் mitigation path |
-| நாம் ಏನು மாற்றுவோம் | Owners உடன் Actions |
-| நாம் ಏನು மாற்ற மாட்டோம், ஏன் | Act ಮಾಡಲುாத முடிவு, relitigated ஆகாமல் recorded |
-
-கடைசி வரிசை குழுக்கள் omit செய்வது, அதன் absence ஒவ்வொரு காலாண்டும் ஒரே விவாதத்தை உண்டாக்குகிறது. deliberate non-action, omission ஆகிருந்து decision ஆக மாற்றுகிறது — late data, boundary justification, scope பற்றி ಈ strand செய்த அதே move: **choice visible ஆக்கவும், defend அல்லது revisit ಮಾಡಲು, silently assumed ಅಲ್ಲ.**
-
-### Strand முடித்தல்
-
-Six lessons ago, ಈ strand payment-data jurisdiction மீதான procurement rejection-உடன் தொடங்கியது. இங்கு முடிகிறது, arc whole பார்க்க மதிப்புள்ளது:
-
-| Lesson | அது தீர்த்த கேள்வி |
-|---|---|
-| F3.1.1 Integration patterns | ಈ தரவு எங்கு போகலாம், யாருடைய consent authorise செய்கிறது? |
-| F3.1.2 Reliability and contracts | ಈ effect duplicate ஆகுமா, நாம் அதை exactly once ஆக்க எப்படி? |
-| F3.1.3 Identity and authorization | இதை யார் invoke செய்யலாம், forget சாத்தியமற்ற boundary எங்குள்ளது? |
-| F3.2.1 Boundaries and deployment shape | எது separate ஆக இருக்க வேண்டும், ಯಾವ region-இல் ஒவ்வொரு பகுதியும் தங்குகிறது? |
-| F3.2.2 Landing zones and containers | இது ಯಾವ environment-இல் lands ஆகிறது, அது எதை reach ಮಾಡಲುும்? |
-| F3.2.3 Infrastructure as code and resilience | நாம் அதை rebuild ಮಾಡಲು முடியுமா, environment-இன் ஒரு பகுதி இருப்பதை நிறுத்தினால் ಏನು நடக்கிறது? |
-
-அவை அனைத்தும், enterprise customer's architect அல்லது counsel-ஆல் கேட்கப்படும் ಪ್ರಶ್ನೆகள், மேலும் ஒவ்வொன்றிற்கும் **asserted ಅಲ್ಲ, checkable** பதில் இருக்க வேண்டும்.
-
-[BRANCH: "restore ಮಾಡಲು முடியாத backup-இன் ஒரு ನೈಜ உதாரணத்தைக் காட்ட முடியுமா?"]
-→ மாற்று 2: உதாரணங்கள்
-
-### முக்கியமானது
-
-> **Resilience, நீங்கள் assert ಮಾಡಲುும் property ಅಲ್ಲ. நீங்கள் executed செய்த ஒரு procedure, measured duration உடன்.**
-
-Hook-இன் குழுவிடம் runbook, standby, confidence இருந்தது. completed reconstruction இல்லை, அதனால் three hand-made resources system அவற்றை needing முன் invisible ஆக இருந்தன — ஒன்பது நாட்கள் never true ஆன definition கண்டறிய செலவிடப்பட்டது.
-
-அது Strand F3 முழுவதும் ஒரு வாக்கியத்தில். ஒவ்வொரு chapter, same ಪ್ರಶ್ನೆயை different register-இல் கேட்டது: *ಈ claim checkable ஆகுமா?* தரவு எங்கு போகலாம். effect duplicate ஆகுமா. யார் invoke செய்யலாம். எது separate. அது எதை reach ಮಾಡಲುும். அதை rebuild ಮಾಡಲು முடியுமா. **Artefact பின்னால் உள்ள claim enterprise review survive செய்கிறது; ஒன்றுமில்லாத claim promise, F D E role அதை replace ಮಾಡಲು உள்ளது.**
-
-### ಮುಕ್ತಾಯ — Strand F4-க்கு முன் யோசிக்க
-
-மூன்று ಪ್ರಶ್ನೆகள்:
-
-1. drift-இன் மூன்று sources பெயரிடுங்கள். pressure கீழ் correct behaviour எது?
-2. replication, backup, rebuild வேறுபாடு ಏನು? correctness எது பாதுகாக்கிறது?
-3. "green" "restored" இல்லை ஏன்?
-
-Strand F4 — Evaluation, Safety and Observability — முன்: ಈ strand-இல் கட்டப்பட்ட ವ್ಯವಸ್ಥೆகள், அவை நல்லதா ನನ್ನபதை முடிவு ಮಾಡಲುும் discipline ஐ சந்திக்கின்றன — intended use இலிருந்து evaluation, RAG மற்றும் agent measurement, மேலும் policy இல் stated ಅಲ್ಲ engineering ಆಗಿ applied security, privacy மற்றும் compliance.
+**Strand F3 ಇಲ್ಲಿಗೆ ಯಶಸ್ವಿಯಾಗಿ ಮುಕ್ತಾಯಗೊಂಡಿದೆ!** ಮುಂದಿನ Strand F4 ನಲ್ಲಿ ನಾವು ಇವ್ಯಾಲ್ಯುಯೇಷನ್, ಸುರಕ್ಷತೆ ಮತ್ತು ಅಬ್ಸರ್ವೆಬಿಲಿಟಿ ಕಲಿಯಲಿದ್ದೇವೆ!
 
 ---
 
-## மாற்று 1: உவமை
+## ALTERNATIVE 1: ANALOGY
 
-> **தூண்டுதல்:** "infrastructure as code ನನ್ನறால் உண்மையில் ಏನು? app-க்கு நாம் ஏற்கனவே code எழுதுகிறோம் — அதில் ಏನು வித்தியாசம்?"
-> **நோக்கம்:** house-blueprint உவமை மூலம் infrastructure as code விளக்குதல்.
-> **காலம்:** ~2 நிமிடம்
+> **ಟ್ರಿಗ್ಗರ್:** "ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ (IaC) ಎಂದರೇನು? ಆ್ಯಪ್ ಕೋಡ್‌ಗಿಂತ ಇದು ಹೇಗೆ ಭಿನ್ನ?"  
+> **ಉದ್ದೇಶ:** ಮನೆಯ ನೀಲನಕ್ಷೆ ಮತ್ತು ಪೀಠೋಪಕರಣಗಳ ಸಾದೃಶ್ಯದ ಮೂಲಕ IaC ವಿವರಣೆ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-இதை இப்படி யோசித்துப் பாருங்கள். application code, வீடு ಏನು செய்கிறது ನನ್ನபதற்கான instructions — doors எங்கு, lights எப்படி on ஆகின்றன, thermostat எப்படி வேலை செய்கிறது. infrastructure as code, வீடு தானே ನನ್ನபதற்கான blueprint — foundation, wiring, plumbing, roof.
+ಮನೆ ನಿರ್ಮಾಣವನ್ನು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ.
 
-crucial வேறுபாடு ಇದುதான். application code behaviour describe செய்கிறது. infrastructure code **existence** describe செய்கிறது. application code மாற்றினால், வீடு இன்னும் இருக்கிறது; behaviour differently ஆகிறது. infrastructure definition மாற்றினால், இருக்கும் விஷயத்தை மாற்றலாம் — ஒரு room சேர்க்கவும், wall நகர்த்தவும், water tank delete செய்யவும்.
+**ಅಪ್ಲಿಕೇಶನ್ ಕೋಡ್** ಎಂದರೆ ಮನೆಯಲ್ಲಿ ಬಲ್ಬ್ ಹೇಗೆ ಉರಿಯಬೇಕು, ಫ್ಯಾನ್ ಹೇಗೆ ತಿರುಗಬೇಕು ಎಂಬ ನಡವಳಿಕೆ (Behaviour).  
+**ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ (IaC)** ಎಂದರೆ ಇಡೀ ಮನೆಯ ಅಡಿಪಾಯ, ಗೋಡೆಗಳು, ವೈರಿಂಗ್ ಮತ್ತು ಪೈಪ್‌ಲೈನ್‌ನ ಇಂಜಿನಿಯರಿಂಗ್ ನೀಲನಕ್ಷೆ (Blueprint)!
 
-ಆ வேறுபாட்டிற்கு ஒரு விளைவு உள்ளது. application code-இல் மாற்றம், usually old version shipping செய்வதன் மூலம் reversible. infrastructure மாற்றம், state destroy செய்யலாம். database replace ಮಾಡಲುும் deployment bad deploy ಅಲ್ಲ; progress bar உடன் ಸಹிய data loss event. control வேறுபட்டது: apply செய்வதற்கு முன்பே **plan** — ಏನು மாறும் ನನ್ನபதன் computed diff — review செய்யவும்.
+ವ್ಯತ್ಯಾಸ ಗಮನಿಸಿ:  
+ನೀವು ಅಪ್ಲಿಕೇಶನ್ ಕೋಡ್ ಬದಲಾಯಿಸಿದರೆ ಮನೆ ಹಾಗೆಯೇ ಇರುತ್ತದೆ, ಕೇವಲ ಬಲ್ಬ್ ಬಣ್ಣ ಬದಲಾಗುತ್ತದೆ.  
+ಆದರೆ IaC ಬದಲಾಯಿಸಿದರೆ ಮನೆಯ ಗೋಡೆಯೇ ಬೀಳಬಹುದು! ಡೇಟಾಬೇಸ್ ನಾಶವಾಗಬಹುದು! ಅದಕ್ಕಾಗಿಯೇ IaC ಯಲ್ಲಿ ಬದಲಾವಣೆ ಮಾಡುವ ಮುನ್ನ ಪ್ಲಾನ್ (Terraform Plan) ಅನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಪರಿಶೀಲಿಸಬೇಕು.
 
-blueprint உவமை அதை crisp ஆக்கும் பகுதி ಇದುதான். நீங்கள் blueprint-இலிருந்து வீடு கட்டுகிறீர்கள் ನನ್ನறு வைத்துக்கொள்வோம். blueprint definition. build போது, ஒரு நபர் phone வழியாக extra window order செய்கிறார், விரைவானது ನನ್ನபதால், builder install செய்கிறார், blueprint ஐ update செய்யவில்லை. blueprint இப்போது reality match ಮಾಡಲುாத வீட்டை describe செய்கிறது. next time someone blueprint இலிருந்து build செய்தால், window missing. ಅದುதான் **drift**: plan ஒரு விஷயத்தை சொல்கிறது, environment வேறு சொல்கிறது.
-
-blueprint தேவைப்படும் விதி simple: வீட்டை blueprint வெளியே மாற்றினால், job sign off ஆகுவதற்கு முன்பே blueprint update செய்யவும். incident close செய்வதன் ஒரு பகுதியாக writing back இல்லாமல் emergency change permanent debt ஆகிறது.
-
-blueprint analogy முடிக்கும் பகுதி ಇದುதான். blueprint வீட்டை rebuild ಮಾಡಲು முடியும். ಅದಕ್ಕೆள்ள furniture ஐ முடியாது. blueprint walls, wiring, plumbing restore செய்கிறது — home hold ಮಾಡಲುும் திறன். furniture, photos, documents inside data, completely different recovery mechanism தேவை: backup, restore procedure நீங்கள் உண்மையில் run செய்திருக்கிறீர்கள். green — house came up — restored ಅಲ್ಲ — home back ಅಲ್ಲ.
-
----
-
-## மாற்று 2: உதாரணங்கள்
-
-> **தூண்டுதல்:** "restore ಮಾಡಲು முடியாத backup-இன் ஒரு ನೈಜ உதாரணத்தைக் காட்ட முடியுமா?"
-> **நோக்கம்:** production-இல் backup மற்றும் reconstruction failures-க்கான உறுதியான உதாரணங்கள்.
-> **காலம்:** ~2 நிமிடம்
-
-இங்கு மூன்று backup மற்றும் reconstruction failures, மற்றும் ஒவ்வொன்றும் ಏನು கற்பிக்கிறது.
-
-**உதாரணம் 1: isolate செய்யப்படாத backup.** ஒரு payments நிறுவனம் database backups ஐ, live database உடன் ஒரே cloud account-இல், அதே credentials உடன் stored செய்தது. application compromised ஆனபோது, attacker live database மற்றும் backups இரண்டையும் reach ಮಾಡಲು முடிந்தது — இரண்டையும் delete செய்தார். நிறுவனத்திடம் backup இருந்தது, primary-இன் credentials உடன் reachable ஆக இருந்தது, அதனால் அது second copy same risk, recovery mechanism ಅಲ್ಲ. ಸರಿசெய்வது backups, separate account, separate credentials, policy உடன் retained செய்வது. பாடம்: primary-இன் credentials உடன் reachable backup backup ಅಲ್ಲ.
-
-**உதாரணம் 2: ஒன்பது மணி நேரம் எடுத்த restore.** ஒரு SaaS நிறுவனத்திடம் nightly backups, RTO இரண்டு மணி நேரம் இருந்தன. database failed ஆனபோது, restore தொடங்கினர் — backup partial ನನ್ನறு கண்டறிந்தனர், old filter-ஆல் ஒரு table excluded. restore ಮಾಡಲು முடிந்தது missing table, complete backup nine hours பழமையானது. restore procedure யாரும் installed ಮಾಡಲುாத tool version ஐ reference செய்தது ಎನ್ನುವುದನ್ನುயும் கண்டறிந்தனர். full restore nine hours எடுத்தது, RTO இரண்டுக்கு எதிராக. ಸರಿசெய்வது faster backup ಅಲ್ಲ. scheduled, non-disruptive restore drill, incident முன்பே இரண்டு problems ஐ கண்டறியும். பாடம்: never run செய்யப்பட்ட restore unknown RTO.
-
-**உதாரணம் 3: hand-made topic.** ஒரு payment reconciliation service primary region ஐ இழந்தது. standby ನಾನುகு மணி நேரத்தில் வந்தது — எதையும் செருகவில்லை, message broker topic launch-week emergency-இன் போது கைமுறையாக created ஆனது, retention policy console screenshot-இல் மட்டுமே இருந்தது. standby-இன் producer இல்லாத topic-க்கு publish செய்தது. topic **accidental infrastructure**: இருந்தது, authoritative ஆக இருந்தது, definition-க்கு invisible ஆக இருந்தது. ಸರಿசெய்வது topic ஐ re-document செய்வது ಅಲ್ಲ. reconstruction drill — empty account-இல் environment ಅನ್ನು அதன் definition-இலிருந்து rebuild, missing topic கண்டறியும் completeness check. பாடம்: infrastructure நீங்கள் declared செய்த பகுதி மற்றும் யாரோ கைமுறையாகச் செய்த அனைத்தும், முதல் பகுதி minutes-இல் rebuilds ஆகிறது.
-
-மூன்றிலும் உள்ள pattern: failure missing backup அல்லது missing topic ಅಲ್ಲ. recovery capability exercised ஆகாதது — backup complete, credentials வேலை ಮಾಡುತ್ತವೆ, procedure current, definition true ನನ್ನபதை யாரும் அறியவில்லை.
+ಮತ್ತು ಪ್ರಮುಖ ಸತ್ಯ:  
+ನೀಲನಕ್ಷೆಯು ಮನೆಯನ್ನು ಮತ್ತೆ ಕಟ್ಟಬಲ್ಲದು (Infrastructure). ಆದರೆ ಮನೆಯ ಒಳಗಿದ್ದ ಬೆಲೆಬಾಳುವ ಒಡವೆ, ಫೋಟೋಗಳು ಮತ್ತು ಪೀಠೋಪಕರಣಗಳನ್ನು ನೀಲನಕ್ಷೆ ತರಲು ಸಾಧ್ಯವೇ? ಇಲ್ಲ!  
+ಅವು ಡೇಟಾ! ಅದಕ್ಕೆ ಪ್ರತ್ಯೇಕ ಬ್ಯಾಕಪ್ ಮತ್ತು ರಿಸ್ಟೋರ್ ಪರೀಕ್ಷೆ ಇರಲೇಬೇಕು. ಗೋಡೆ ಎದ್ದ ತಕ್ಷಣ ಮನೆ ಪೂರ್ಣವಾಯಿತು ಎಂದರ್ಥವಲ್ಲ!
 
 ---
 
-## ವರ್ಗப் புள்ளிகளின் சுருக்கம்
+## ALTERNATIVE 2: EXAMPLES
 
-| # | தூண்டுதல் உரை | முதன்மை உரையில் இருப்பிடம் | மாற்று |
+> **ಟ್ರಿಗ್ಗರ್:** "ರಿಸ್ಟೋರ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗದ ಬ್ಯಾಕಪ್‌ನ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?"  
+> **ಉದ್ದೇಶ:** ಪ್ರೊಡಕ್ಷನ್ ಸಿಸ್ಟಮ್‌ಗಳಲ್ಲಿ ರಿಸ್ಟೋರ್ ವೈಫಲ್ಯದ ಮೂರು ನೈಜ ಉದಾಹರಣೆಗಳು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
+
+ಮೂರು ನೈಜ ಸನ್ನಿವೇಶಗಳು:
+
+1. **ಬೇರ್ಪಡಿಸದ ಬ್ಯಾಕಪ್ ಖಾತೆ:**  
+ಪಾವತಿ ಕಂಪನಿಯು ತನ್ನ ಬ್ಯಾಕಪ್ ಅನ್ನು ಅದೇ ಕ್ಲೌಡ್ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಅದೇ ಪಾಸ್‌ವರ್ಡ್ ಅಡಿಯಲ್ಲಿ ಇಟ್ಟಿತ್ತು. ಹ್ಯಾಕರ್ ಒಳಬಂದಾಗ ನೈಜ ಡೇಟಾಬೇಸ್ ಮತ್ತು ಬ್ಯಾಕಪ್ ಎರಡನ್ನೂ ಡಿಲೀಟ್ ಮಾಡಿದನು! ಕಂಪನಿಗೆ ಬ್ಯಾಕಪ್ ಇತ್ತು, ಆದರೆ ಪ್ರತ್ಯೇಕ ಖಾತೆಯಲ್ಲಿಲ್ಲದ ಕಾರಣ ಎರಡೂ ನಾಶವಾಯಿತು.  
+ಪರಿಹಾರ: ಪ್ರತ್ಯೇಕ ಐಸೊಲೇಟೆಡ್ ಅಕೌಂಟ್‌ನಲ್ಲಿ ಬ್ಯಾಕಪ್ ಇಡುವುದು.
+
+2. **ಒಂಬತ್ತು ಗಂಟೆ ತೆಗೆದುಕೊಂಡ ರಿಸ್ಟೋರ್:**  
+ಕಂಪನಿಯ RTO ಮಿತಿ 2 ಗಂಟೆಯಾಗಿತ್ತು. ಸರ್ವರ್ ಕ್ರ್ಯಾಶ್ ಆದಾಗ ರಿಸ್ಟೋರ್ ಮಾಡಲು ಹೋದರೆ, ಹಳೆಯ ಫಿಲ್ಟರ್ ಕಾರಣ ಬ್ಯಾಕಪ್ ಅಪೂರ್ಣವಾಗಿತ್ತು ಮತ್ತು ರಿಸ್ಟೋರ್ ಟೂಲ್ ಸರ್ವರ್‌ನಲ್ಲಿ ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿರಲಿಲ್ಲ! ರಿಸ್ಟೋರ್ ಮುಗಿಯಲು 9 ಗಂಟೆ ಆಯಿತು.  
+ಪರಿಹಾರ: ಮಾಸಿಕ ರಿಸ್ಟೋರ್ ಡ್ರಿಲ್ ಕಡ್ಡಾಯಗೊಳಿಸುವುದು.
+
+3. **ಕೈಯಾರೆ ಸೃಷ್ಟಿಸಿದ ಟಾಪಿಕ್:**  
+ರೀಜನ್ ಕ್ರ್ಯಾಶ್ ಆದಾಗ ಸ್ಟ್ಯಾಂಡ್‌ಬೈ ಸರ್ವರ್ ಎದ್ದಿತು, ಆದರೆ ಲಾಂಚ್ ದಿನ ಕೈಯಾರೆ ಸೃಷ್ಟಿಸಿದ್ದ ಕನ್ಸೋಲ್ ಟಾಪಿಕ್ ಇಲ್ಲದ ಕಾರಣ ಇಡೀ ಸಿಸ್ಟಮ್ ನಿಂತುಹೋಯಿತು!  
+ಪರಿಹಾರ: ಕ್ಲೌಡ್ ಕನ್ಸೋಲ್‌ನಲ್ಲಿ ಮ್ಯಾನುಯಲ್ ಕ್ಲಿಕ್ ಮಾಡುವುದನ್ನು ನಿಷೇಧಿಸಿ, ಎಲ್ಲವನ್ನೂ Git ಕೋಡ್ ಮೂಲಕವೇ ರಚಿಸುವುದು!
+
+ಪಾಠ: **ಪರೀಕ್ಷಿಸದ ಬ್ಯಾಕಪ್ ಕೇವಲ ಕಾಗದದ ಮೇಲಿನ ಆಸೆ ಮಾತ್ರ — ರಿಸ್ಟೋರ್ ಡ್ರಿಲ್ ಮಾತ್ರ ನಿಜವಾದ ರೆಸಿಲಿಯನ್ಸ್!**
+
+---
+
+## BRANCHING POINTS SUMMARY
+
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "infrastructure as code ನನ್ನறால் உண்மையில் ಏನು? app-க்கு நாம் ஏற்கனவே code எழுதுகிறோம் — அதில் ಏನು வித்தியாசம்?" | துவக்கத்திற்குப் பிறகு — "உள்கட்டமைப்பில் rebuild test" க்கு முன் | மாற்று 1: உவமை |
-| 2 | "restore ಮಾಡಲು முடியாத backup-இன் ஒரு ನೈಜ உதாரணத்தைக் காட்ட முடியுமா?" | "Strand முடித்தல்" க்குப் பிறகு — "முக்கியமானது" க்கு முன் | மாற்று 2: உதாரணங்கள் |
+| 1 | "ಕೋಡ್ ರೂಪದ ಮೂಲಸೌಕರ್ಯ (IaC) ಎಂದರೇನು? ಆ್ಯಪ್ ಕೋಡ್‌ಗಿಂತ ಇದು ಹೇಗೆ ಭಿನ್ನ?" | After ಆರಂಭ — before ಮೂಲಸೌಕರ್ಯ ಮರುನಿರ್ಮಾಣ ಪರೀಕ್ಷೆ | Alt 1: Analogy |
+| 2 | "ರಿಸ್ಟೋರ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗದ ಬ್ಯಾಕಪ್‌ನ ನೈಜ ಉದಾಹರಣೆ ನೋಡಬಹುದೇ?" | After ಕ್ಲೋಸಿಂಗ್ ದಿ ಸ್ಟ್ರಾಂಡ್ — before ಪ್ರಮುಖ ಸುವರ್ಣ ವಾಕ್ಯ | Alt 2: Examples |
 
 ---
 
-## பதிப்பு வரலாறு
+## VERSION HISTORY
 
-| பதிப்பு | தேதி | மாற்றம் | ஆசிரியர் |
+| Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-10-29 | ஆரம்ப வரைவு — adapted format: MAIN + Analogy + Examples | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

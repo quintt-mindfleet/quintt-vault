@@ -19,169 +19,150 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T1-S04: Data — The Foundation of Every A I System (Kannada)
 
-> **ಈ ஸ்கிரிப் ಏನು செய்கிறது:** Session 4 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — Eight Pillars of Data Governance-இன் முதல் ನಾನುகு pillars (Data Catalog, Data Lineage, Data Quality Checks, Data Security) மற்றும் data governance A I trustworthiness-க்கான prerequisite ஆக ஏன் இருக்கிறது ನನ್ನபது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Session 4 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಡೇಟಾ ಗವರ್ನೆನ್ಸ್‌ನ ಎಂಟು ಸ್ತಂಭಗಳ ಪೈಕಿ ಮೊದಲ ನಾಲ್ಕು ಸ್ತಂಭಗಳು (Data Catalog, Data Lineage, Data Quality Checks, Data Security) ಮತ್ತು A I ವಿಶ್ವಾಸಾರ್ಹತೆಗೆ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಏಕೆ ಪೂರ್ವಭಾವಿ ಷರತ್ತಾಗಿದೆ ಎಂಬ ವಿವರಣೆ.
 >
-> **பயன்படுத்தும் முறை:** Main script ಪ್ರಮುಖ கற்பித்தல். Alternatives ನನ್ನபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — ₹3,000 கோடி டேட்டா அபாயம்
+### ಆರಂಭ — 3,000 ಕೋಟಿ ರೂಪಾಯಿಗಳ ಡೇಟಾ ದುರಂತ
 
-ஒரு கதையுடன் தொடங்குகிறேன். 2012-ல், Knight Capital Group — ஒரு ಪ್ರಮುಖ US financial trading firm — ஒரு பகுதி software ಅನ್ನು deploy செய்தது, ஒரு data management error காரணமாக, அது unintended trades ಅನ್ನು execute செய்யத் தொடங்கியது. 45 நிமிடங்களில், software millions of erroneous trades ஐ execute செய்தது, சுமார் $440 மில்லியன் நஷ்டத்தை ஏற்படுத்தியது. ஒரு நிமிடத்திற்கு சுமார் $10 மில்லியன். Company கிட்டத்தட்ட collapse ஆகியது.
+ನಾನು ಒಂದು ನೈಜ ಕಥೆಯೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸುತ್ತೇನೆ. 2012 ರಲ್ಲಿ, ನೈಟ್ ಕ್ಯಾಪಿಟಲ್ ಗ್ರೂಪ್ (Knight Capital Group) ಎಂಬ ಅಮೆರಿಕಾದ ಪ್ರಮುಖ ಆರ್ಥಿಕ ಟ್ರೇಡಿಂಗ್ ಸಂಸ್ಥೆಯು ಸಾಫ್ಟ್‌ವೇರ್ ನಿಯೋಜಿಸಿತು. ಡೇಟಾ ನಿರ್ವಹಣೆಯ ಒಂದು ಸಣ್ಣ ದೋಷದಿಂದಾಗಿ, ಆ ಸಾಫ್ಟ್‌ವೇರ್ ಅನಗತ್ಯ ಟ್ರೇಡ್‌ಗಳನ್ನು ಮಾಡಲು ಪ್ರಾರಂಭಿಸಿತು. ಕೇವಲ 45 ನಿಮಿಷಗಳಲ್ಲಿ, ಸಾಫ್ಟ್‌ವೇರ್ ಲಕ್ಷಾಂತರ ತಪ್ಪು ಟ್ರೇಡ್‌ಗಳನ್ನು ನಡೆಸಿ ಸುಮಾರು 440 ಮಿಲಿಯನ್ ಡಾಲರ್, ಅಂದರೆ ಸರಿಸುಮಾರು 3,000 ಕೋಟಿ ರೂಪಾಯಿಗಳ ನಷ್ಟವನ್ನು ಉಂಟುಮಾಡಿತು! ಪ್ರತಿ ನಿಮಿಷಕ್ಕೆ ಸುಮಾರು 80 ಕೋಟಿ ರೂಪಾಯಿಗಳ ನಷ್ಟ. ಕಂಪನಿಯೇ ದಿವಾಳಿಯ ಅಂಚಿಗೆ ತಲುಪಿತು.
 
-காரணம் ஒரு சிக்கலான A I model error ಅಲ್ಲ. அது ஒரு data மற்றும் configuration management failure: old software code accidentally reactivated ஆனது, அது access செய்யக்ಸಹாத data-ல் operate செய்தது, அது intended parameters-க்கு வெளியே behave செய்கிறது ನನ್ನபதை detect ಮಾಡಲು ಯಾವ mechanism-ம் இல்லை.
+ಇದಕ್ಕೆ ಕಾರಣ ಯಾವುದೇ ಸಂಕೀರ್ಣ A I ಮಾದರಿಯ ದೋಷವಲ್ಲ. ಇದು ಕೇವಲ ಡೇಟಾ ಮತ್ತು ಕಾನ್ಫಿಗರೇಶನ್ ನಿರ್ವಹಣೆಯ ವೈಫಲ್ಯ: ಹಳೆಯ ಸಾಫ್ಟ್‌ವೇರ್ ಕೋಡ್ ಆಕಸ್ಮಿಕವಾಗಿ ಮರುಸಕ್ರಿಯಗೊಂಡಿತು ಮತ್ತು ಅದು ತಲುಪಬಾರದ ಡೇಟಾವನ್ನು ಪ್ರವೇಶಿಸಿತು.
 
-அது ஒரு data governance failure. No A I. No machine learning. Just data ಅನ್ನು catalogued செய்யவில்லை, lineage track செய்யவில்லை, configuration controlled செய்யவில்லை.
+ಇದು ಡೇಟಾ ಗವರ್ನೆನ್ಸ್‌ನ ವೈಫಲ್ಯ. ಇಲ್ಲಿ ಯಾವುದೇ ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಇರಲಿಲ್ಲ. ಕೇವಲ ಡೇಟಾವನ್ನು ಸರಿಯಾಗಿ ಕ್ಯಾಟಲಾಗ್ ಮಾಡಿರಲಿಲ್ಲ, ಅದರ ಲಿನಿಯೇಜ್ ಟ್ರ್ಯಾಕ್ ಮಾಡಿರಲಿಲ್ಲ ಮತ್ತು ನಿಯಂತ್ರಣವಿರಲಿಲ್ಲ.
 
-இப்போது நீங்கள் A I சேர்த்தால் ಏನು நடக்கும் ನನ್ನறு கற்பனை செய்து பாருங்கள் — data-அடிப்படையில் seconds-ல் thousands of decisions எடுக்கும் ஒரு சிஸ்டம் — data governance இல்லாமல். Potential failure-இன் speed மற்றும் scale orders of magnitude-ல் அதிகரிக்கிறது.
+ಈಗ ಯೋಚಿಸಿ, ಡೇಟಾ ಆಡಳಿತವಿಲ್ಲದೆ ನೀವು ಪ್ರತಿ ಸೆಕೆಂಡಿಗೆ ಸಾವಿರಾರು ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವ A I ವ್ಯವಸ್ಥೆಯನ್ನು ತಂದರೆ ಏನಾಗುತ್ತದೆ? ವೈಫಲ್ಯದ ವೇಗ ಮತ್ತು ಪ್ರಮಾಣ ನೂರಾರು ಪಟ್ಟು ಹೆಚ್ಚಾಗುತ್ತದೆ.
 
-[BRANCH: "Data ஏன் so foundational? எல்லாம் அதை ஏன் சார்ந்திருக்கிறது?"]
+[BRANCH: "ಡೇಟಾ ಏಕೆ ಅಷ್ಟು ಮೂಲಭೂತವಾಗಿದೆ? ಪ್ರತಿಯೊಂದೂ ಅದರ ಮೇಲೆಯೇ ಏಕೆ ಅವಲಂಬಿತವಾಗಿದೆ?"]
 → Alternative 1: Analogy
 
-### Data Governance IS A I Governance ஏன்
+### ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಏಕೆ A I ಗವರ್ನೆನ್ಸ್ ಆಗಿದೆ?
 
-A I governance career-ல் நீங்கள் பயன்படுத்தப்போகும் ஒரு phrase இது: *"No A I system is stronger than the governed data beneath it."* அதன் அர்த்தம் ಏನು ನನ್ನபதை ಸರಿயாக ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು வேண்டும் — metaphor ಅಲ್ಲ, technical reality ஆக.
+ನಿಮ್ಮ A I ಗವರ್ನೆನ್ಸ್ ವೃತ್ತಿಜೀವನದಲ್ಲಿ ನೀವು ಆಗಾಗ್ಗೆ ಬಳಸುವ ಒಂದು ಸುವರ್ಣ ವಾಕ್ಯವಿದೆ: *"ಯಾವುದೇ A I ವ್ಯವಸ್ಥೆಯು ಅದರ ಅಡಿಯಲ್ಲಿರುವ ಆಡಳಿತಕ್ಕೊಳಪಟ್ಟ ಡೇಟಾಗಿಂತ ಬಲವಾಗಿರಲು ಸಾಧ್ಯವಿಲ್ಲ."* ಇದು ಕೇವಲ ಸಾಹಿತ್ಯಕ ರೂಪಕವಲ್ಲ, ಕಠಿಣ ತಾಂತ್ರಿಕ ವಾಸ್ತವ.
 
-A I model data-லிருந்து கற்றுக்கொள்கிறது. அது recognise ಮಾಡಲುும் ஒவ்வொரு pattern, அது எடுக்கும் ஒவ்வொரு prediction, அது produce ಮಾಡಲುும் ஒவ்வொரு recommendation — அனைத்தும் அது trained செய்யப்பட்ட data மற்றும் production-ல் அது process ಮಾಡಲುும் data-லிருந்து derived ஆகிறது.
+A I ಮಾದರಿಯು ಡೇಟಾದಿಂದ ಕಲಿಯುತ್ತದೆ. ಅದು ಗುರುತಿಸುವ ಪ್ರತಿಯೊಂದು ಪ್ಯಾಟರ್ನ್, ಅದು ನೀಡುವ ಪ್ರತಿಯೊಂದು ಮುನ್ಸೂಚನೆ ಮತ್ತು ಶಿಫಾರಸು — ಎಲ್ಲವೂ ತರಬೇತಿ ಪಡೆದ ಡೇಟಾ ಮತ್ತು ಪ್ರೊಡಕ್ಷನ್ ಡೇಟಾದಿಂದ ಬರುತ್ತವೆ.
 
-ಆ data biased ஆக இருந்தால் — model-இன் outputs biased ஆகும். ಆ data unknown provenance உடன் இருந்தால் — model-இன் decisions audit ಮಾಡಲು முடியாது. ಆ data poor quality ஆக இருந்தால் — model-இன் outputs wrong ஆகும். ಆ data insecure ஆக இருந்தால் — model-இன் operation security vulnerability ஆகும்.
+ಆ ಡೇಟಾ ಪಕ್ಷಪಾತವಾಗಿದ್ದರೆ (Biased) — A I ನಿರ್ಧಾರಗಳು ಪಕ್ಷಪಾತವಾಗಿರುತ್ತವೆ. ಡೇಟಾದ ಮೂಲ ಅಜ್ಞಾತವಾಗಿದ್ದರೆ — A I ನಿರ್ಧಾರಗಳನ್ನು ಆಡಿಟ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಡೇಟಾ ಕಳಪೆ ಗುಣಮಟ್ಟದ್ದಾಗಿದ್ದರೆ — ಉತ್ತರಗಳು ತಪ್ಪಾಗಿರುತ್ತವೆ. ಡೇಟಾ ಅಸುರಕ್ಷಿತವಾಗಿದ್ದರೆ — ಇಡೀ ಸಿಸ್ಟಮ್ ಭದ್ರತಾ ಲೋಪಕ್ಕೆ ಗುರಿಯಾಗುತ್ತದೆ.
 
-Data governance ನನ್ನபது data ಅನ್ನು trustworthy ஆக்கும் architecture. A I governance trustworthy data-இன் மேல் மட்டுமே சாத்தியமாகும். இதனால்தான் data governance A I governance-இலிருந்து தனி ஒரு concern ಅಲ್ಲ — அது A I governance நிற்கும் foundation.
+ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಎಂಬುದು ಡೇಟಾವನ್ನು ವಿಶ್ವಾಸಾರ್ಹವಾಗಿಸುವ ಆರ್ಕಿಟೆಕ್ಚರ್ ಆಗಿದೆ. ವಿಶ್ವಾಸಾರ್ಹ ಡೇಟಾದ ಮೇಲೆ ಮಾತ್ರ A I ಗವರ್ನೆನ್ಸ್ ನಿಲ್ಲಲು ಸಾಧ್ಯ.
 
-Sessions 2 மற்றும் 3-ல் data risks identify ಮಾಡಲು கற்றுக்கொண்டீர்கள். Sessions 4 மற்றும் 5-ல், அவற்றை prevent ಮಾಡಲುும் architecture build ಮಾಡಲು கற்றுக்கொள்வீர்கள். Eight Pillars Data Risk category-க்கான நேரடி architectural response.
+ನಾವು ಕಲಿಯಲಿರುವ ಎಂಟು ಸ್ತಂಭಗಳು (Eight Pillars):
+- **ಸ್ತಂಭಗಳು 1 ರಿಂದ 4 (ಇಂದು):** ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ (Data Catalog), ಡೇಟಾ ಲಿನಿಯೇಜ್ (Data Lineage), ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳು (Data Quality Checks), ಡೇಟಾ ಭದ್ರತೆ (Data Security).
+- **ಸ್ತಂಭಗಳು 5 ರಿಂದ 8 (ಮುಂದಿನ ಸೆಷನ್):** ಪ್ರವೇಶ ನಿಯಂತ್ರಣ (Access Control), ಮೆಟಾಡೇಟಾ ನಿರ್ವಹಣೆ (Metadata Management), ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್ (Compliance Tracking), ಆಡಿಟ್ ಲಾಗ್‌ಗಳು (Audit Logs).
 
-இது வரைபடம்:
+ಈ ಎಂಟು ಸ್ತಂಭಗಳನ್ನು ಒಂದು ಭವನದ ಕಂಬಗಳಂತೆ ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ. ಯಾವುದಾದರೂ ಒಂದು ಕಂಬ ದುರ್ಬಲವಾಗಿದ್ದರೂ ಇಡೀ ಕಟ್ಟಡವೇ ಕುಸಿಯಬಹುದು.
 
-- **Pillars 1–4 (இன்று):** Data Catalog, Data Lineage, Data Quality Checks, Data Security
-- **Pillars 5–8 (Session 5):** Access Control, Metadata Management, Compliance Tracking, Audit Logs
+### ಸ್ತಂಭ 1 — ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ (Data Catalog)
 
-Eight Pillars ಅನ್ನು building-இன் columns போல யோசித்துப் பாருங்கள். ಯಾವ ஒரு pillar-ஐயும் remove செய்தால் building structurally compromised ஆகிறது. Six strong pillars மற்றும் two weak pillars உடன் ஒரு A I சிஸ்டம் six-eighths governed ಅಲ್ಲ — weak pillars இருக்கும் இடங்களில் அது untrustworthy ஆகும்.
+ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ ಎಂದರೆ ಸಂಸ್ಥೆಯಲ್ಲಿರುವ ಎಲ್ಲಾ ಡೇಟಾ ಸ್ವತ್ತುಗಳ ಸಮಗ್ರ ದಾಸ್ತಾನು — ಯಾವ ಡೇಟಾ ಇದೆ, ಅದು ಎಲ್ಲಿದೆ, ಅದರಲ್ಲಿ ಏನಿದೆ, ಅದರ ಮಾಲೀಕರು ಯಾರು, ಅದನ್ನು ಯಾವುದಕ್ಕಾಗಿ ಬಳಸಲಾಗುತ್ತದೆ ಮತ್ತು ಅದರ ಗೌಪ್ಯತೆಯ ವರ್ಗೀಕರಣವೇನು.
 
-### Pillar 1 — Data Catalog
+ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ ಇಲ್ಲದಿದ್ದರೆ, ಸಂಸ್ಥೆಯು ಅತ್ಯಂತ ಮೂಲಭೂತ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ: *"ನಾವು ಈ A I ಗೆ ಯಾವ ಡೇಟಾದ ಮೇಲೆ ತರಬೇತಿ ನೀಡುತ್ತಿದ್ದೇವೆ?"* ಇದಕ್ಕೆ ಉತ್ತರಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ, ಆಡಿಟ್ ಮಾಡಲು ಅಥವಾ ಅನುಸರಣೆಯನ್ನು ಸಾಬೀತುಪಡಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.
 
-Data Catalog ನನ್ನபது organisation-இல் உள்ள அனைத்து data assets-இன் விரிவான inventory — what data exists, where it lives, what it contains, who owns it, what it is used for, மற்றும் what classification it carries.
+ಉದಾಹರಣೆಗೆ, ಪ್ರಮುಖ ಭಾರತೀಯ ಚಿಲ್ಲರೆ ವ್ಯಾಪಾರ ಸಂಸ್ಥೆಯೊಂದಕ್ಕೆ ನಿಯಂತ್ರಕರು ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿದರು: ಗ್ರಾಹಕರ ಪ್ರೊಫೈಲಿಂಗ್ A I ಸಿಸ್ಟಮ್ ಗ್ರಾಹಕರ ಸಮ್ಮತಿಯಿರುವ ಡೇಟಾವನ್ನು ಮಾತ್ರ ಬಳಸುತ್ತಿದೆಯೇ ಎಂದು ಸಾಬೀತುಪಡಿಸಿ. ಕಂಪನಿಯ ಬಳಿ 200 ಕ್ಕೂ ಹೆಚ್ಚು ಡೇಟಾ ಮೂಲಗಳಿದ್ದವು, ಆದರೆ ಯಾವುದೇ ಕ್ಯಾಟಲಾಗ್ ಅಥವಾ ಮಾಲೀಕತ್ವ ಇರಲಿಲ್ಲ. ತನಿಖೆ 18 ತಿಂಗಳು ನಡೆಯಿತು ಮತ್ತು ಕಂಪನಿಗೆ 4 ಕೋಟಿ ರೂಪಾಯಿಗಳ ದಂಡ ಮತ್ತು ಅನುಸರಣಾ ವೆಚ್ಚವಾಯಿತು. ಡೇಟಾ ಕ್ಯಾಟಲಾಗ್ ನಿರ್ಮಿಸಲು ಕೇವಲ 30 ಲಕ್ಷ ರೂಪಾಯಿ ವೆಚ್ಚವಾಗುತ್ತಿತ್ತು!
 
-Data Catalog இல்லாமல், A I deploy ಮಾಡಲುும் ஒரு organisation மிக அடிப்படையான governance question-க்கு பதிலளிக்க முடியாது: *"What data are we training this A I on?"* அதற்கு பதிலளிக்க முடியாவிட்டால், A I audit ಮಾಡಲು முடியாது, compliance demonstrate ಮಾಡಲು முடியாது, மற்றும் பிரச்சினைகள் எழும்போது identify ಮಾಡಲು முடியாது.
+### ಸ್ತಂಭ 2 — ಡೇಟಾ ಲಿನಿಯೇಜ್ (Data Lineage)
 
-Data Catalog-இல் உள்ளது: ஒவ்வொரு source-இன் data inventory — databases, spreadsheets, third-party feeds, A P Is — unique identifier, location, owner, மற்றும் description உடன்; sensitivity level-ஆல் data classification; ஒவ்வொரு asset ಗೆம் named data ownership; மற்றும் which A I systems each data asset ಅನ್ನು use ಮಾಡುತ್ತವೆ ನನ್ನபதை காட்டும் usage registry.
+ಡೇಟಾ ಲಿನಿಯೇಜ್ ಎಂದರೆ ಡೇಟಾದ ಸಂಪೂರ್ಣ ದಾಖಲಿತ ಇತಿಹಾಸ — ಅದು ಎಲ್ಲಿಂದ ಹುಟ್ಟಿತು, ಪ್ರತಿ ಹಂತದಲ್ಲಿ ಹೇಗೆ ರೂಪಾಂತರಗೊಂಡಿತು, ಯಾವ ಸಿಸ್ಟಮ್‌ಗಳು ಅದನ್ನು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಿದವು ಮತ್ತು ಅದು ಪ್ರಸ್ತುತ ರೂಪಕ್ಕೆ ಹೇಗೆ ತಲುಪಿತು.
 
-இங்கே ஒரு ನೈಜ consequence. ஒரு large Indian retail company ಅನ್ನು ஒரு regulator அவர்களின் A I-driven customer profiling system their customers consent செய்த purposes-க்கு மட்டும் data பயன்படுத்துகிறது ನನ್ನறு demonstrate ಮಾಡಲು கேட்டது. Company பதிலளிக்க முடியவில்லை. அவர்களிடம் profiling system-க்கு 200 க்கும் மேற்பட்ட data sources contributing ஆகின்றன. Catalog இல்லை. Ownership இல்லை. Classification இல்லை. Regulator-இன் investigation 18 மாதங்கள் எடுத்தது. Compliance cost ₹4 crore. Data Catalog build ಮಾಡಲು ₹30 lakhs ஆகும். Math straightforward ஆகும்.
+ಲಿನಿಯೇಜ್ ಎಂಬುದು ಡೇಟಾದ ಆಡಿಟ್ ಟ್ರಯಲ್ ಆಗಿದೆ. ರಿಸ್ಕ್ ಆಫೀಸರ್ *"ಈ ತರಬೇತಿ ಡೇಟಾ ಎಲ್ಲಿಂದ ಬಂತು?"* ಎಂದು ಕೇಳಿದರೆ, ಲಿನಿಯೇಜ್ ಮೂಲದಿಂದ ಪ್ರಸ್ತುತ ಸ್ಥಿತಿಯವರೆಗೆ ಪತ್ತೆಹಚ್ಚಬಹುದಾದ ಸರಪಳಿಯನ್ನು ತೋರಿಸಬೇಕು.
 
-### Pillar 2 — Data Lineage
+ಒಂದು ವೇಳೆ A I ಪಕ್ಷಪಾತದ ಫಲಿತಾಂಶ ನೀಡಲು ಪ್ರಾರಂಭಿಸಿದರೆ, ಲಿನಿಯೇಜ್ ಮೂಲಕ ನಾವು ಹಿಂದಕ್ಕೆ ಹೋಗಿ ಮೂಲ ಕಾರಣವನ್ನು ಪತ್ತೆಹಚ್ಚಬಹುದು: ಯಾವ ಡೇಟಾ ಮೂಲದಿಂದ ಈ ದೋಷ ಬಂದಿದೆ? ಅದನ್ನು ಯಾವಾಗ ಸಿಸ್ಟಮ್‌ಗೆ ಸೇರಿಸಲಾಯಿತು?
 
-Data Lineage ನನ್ನபது data-இன் முழுமையான documented history — அது எங்கிருந்து வந்தது, ஒவ்வொரு அடியிலும் எப்படி transformed ஆனது, ಯಾವ சிஸ்டங்கள் அதை processed செய்தன, மற்றும் அது எப்படி அதன் current form-க்கு வந்தது.
-
-Lineage ನನ್ನபது data itself-இன் audit trail. ஒரு risk officer *"where did this training data come from?"* ನನ್ನறு கேட்டால், lineage origin முதல் current state வரை traceable chain-ஆல் பதிலளிக்க முடியும்.
-
-ஒவ்வொரு A I governance audit — internal auditor, regulator, அல்லது third-party assessor மூலமாக — கேட்கும்: *"How do you know this A I's training data is trustworthy?"* Possible பதில் lineage documentation மட்டுமே. அது இல்லாமல், நீங்கள் *"We believe the data is trustworthy but cannot demonstrate it."* ನನ್ನறு சொல்கிறீர்கள். அது governance answer ಅಲ್ಲ — அது hope.
-
-Lineage things go wrong ஆனால் investigation-ஐயும் enable செய்கிறது. A I model biased outputs produce செய்யத் தொடங்கினால், lineage உங்களை backward trace ಮಾಡಲು அனுமதிக்கிறது: bias-இன் origin ಯಾವ data source? ಆ data எப்போது introduced ஆனது? ಯಾವ version of the model trained செய்யப்பட்டது? Lineage இல்லாமல், root cause analysis impossible ஆகும்.
-
-[BRANCH: "Lineage database வைத்திருப்பதிலிருந்து எப்படி வேறுபட்டது?"]
+[BRANCH: "ಡೇಟಾಬೇಸ್ ಇರುವುದಕ್ಕೂ ಲಿನಿಯೇಜ್ ಇರುವುದಕ್ಕೂ ಏನು ವ್ಯತ್ಯಾಸ?"]
 → Alternative 2: ELI5
 
-### Pillar 3 — Data Quality Checks
+### ಸ್ತಂಭ 3 — ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳು (Data Quality Checks)
 
-Data Quality Checks ನನ್ನபது data completeness, accuracy, consistency, மற்றும் timeliness ஆகியவற்றின் defined standards ಅನ್ನು meet செய்கிறதா ನನ್ನபதை தொடர்ந்து assess செய்வதற்கான systematic processes — மற்றும் below ಆ standards வரும் data ಅನ್ನು flag செய்து correct செய்வதற்கான.
+ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳು ಎಂದರೆ ಡೇಟಾವು ಸಂಪೂರ್ಣತೆ, ನಿಖರತೆ, ಸ್ಥಿರತೆ ಮತ್ತು ಸಮಯೋಚಿತತೆಯ ಗುಣಮಟ್ಟವನ್ನು ಪೂರೈಸುತ್ತದೆಯೇ ಎಂದು ನಿರಂತರವಾಗಿ ನಿರ್ಣಯಿಸುವ ವ್ಯವಸ್ಥಿತ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ.
 
-Data quality ஒரு time exercise ಅಲ್ಲ. Data time-ல் degrades ஆகிறது: customers addresses மாறுகின்றன, products discontinued ஆகின்றன, சிஸ்டங்கள் incorrectly integrate ஆகின்றன, manual data entry errors introduce செய்கிறது. training time data quality check செய்து production-ல் இல்லாத governance architecture அது erode ஆகும் foundation-அடியில் building செய்கிறது.
+ಡೇಟಾ ಗುಣಮಟ್ಟದ ಐದು ಆಯಾಮಗಳು:
+1. **ಸಂಪೂರ್ಣತೆ (Completeness):** ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ಕಾಲಮ್‌ಗಳು ಭರ್ತಿಯಾಗಿವೆಯೇ? ಶೇಕಡಾ 40 ರಷ್ಟು ಖಾಲಿಯಿರುವ ದಾಖಲೆ ಅಪೂರ್ಣ.
+2. **ನಿಖರತೆ (Accuracy):** ಡೇಟಾ ವಾಸ್ತವವನ್ನು ಸರಿಯಾಗಿ ಪ್ರತಿನಿಧಿಸುತ್ತದೆಯೇ? ಸ್ಟಾಕ್‌ನಲ್ಲಿ 320 ಯುನಿಟ್ ಇರುವಾಗ ಸಿಸ್ಟಮ್ 500 ಎಂದು ತೋರಿಸಿದರೆ ಅದು ತಪ್ಪಾದ ನಿರ್ಧಾರಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ.
+3. **ಸ್ಥಿರತೆ (Consistency):** ಒಂದೇ ಮಾಹಿತಿ ಎಲ್ಲಾ ಸಿಸ್ಟಮ್‌ಗಳಲ್ಲಿ ಒಂದೇ ರೀತಿ ಇದೆಯೇ? ಒಬ್ಬನೇ ಗ್ರಾಹಕನ ಹೆಸರು ಮೂರು ಕಡೆ ಮೂರು ತರಹ ಇದ್ದರೆ A I ಗೊಂದಲಕ್ಕೊಳಗಾಗುತ್ತದೆ.
+4. **ಸಮಯೋಚಿತತೆ (Timeliness):** ಡೇಟಾ ಪ್ರಸ್ತುತವಾಗಿದೆಯೇ? 18 ತಿಂಗಳ ಹಿಂದಿನ ಹಣಕಾಸು ಡೇಟಾ ಇಂದಿನ ಸ್ಥಿತಿಯನ್ನು ತೋರಿಸುವುದಿಲ್ಲ.
+5. **ಮಾನ್ಯತೆ (Validity):** ಡೇಟಾ ನಿರೀಕ್ಷಿತ ಸ್ವರೂಪದಲ್ಲಿದೆಯೇ? ಹುಟ್ಟಿದ ದಿನಾಂಕದ ಪ್ರಕಾರ ವಯಸ್ಸು 150 ವರ್ಷ ಎಂದು ಬಂದರೆ ಅದು ಅಮಾನ್ಯ.
 
-Data quality-இன் ஐந்து dimensions:
+### ಸ್ತಂಭ 4 — ಡೇಟಾ ಭದ್ರತೆ (Data Security)
 
-**Completeness:** அனைத்து required fields உள்ளனவா? 40% fields empty உள்ள ஒரு customer record complete record ಅಲ್ಲ.
+ಡೇಟಾ ಸಂಗ್ರಹಣೆಯಿಂದ ಹಿಡಿದು ಅದನ್ನು ನಾಶಮಾಡುವವರೆಗಿನ ಸಂಪೂರ್ಣ ಜೀವನಚಕ್ರದಲ್ಲಿ ಅನಧಿಕೃತ ಪ್ರವೇಶ, ಉಲ್ಲಂಘನೆ ಮತ್ತು ನಷ್ಟದಿಂದ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸುವ ತಾಂತ್ರಿಕ ಮತ್ತು ಸಾಂಸ್ಥಿಕ ನಿಯಂತ್ರಣಗಳಾಗಿವೆ.
 
-**Accuracy:** Data real-world entity ಅನ್ನು correctly represent செய்கிறதா? உண்மையில் 320 ಇರುತ್ತದೆபோது inventory system 500 units காட்டுவது inaccurate ஆகும். ಈ data-லிருந்து restocking decisions எடுக்கும் A I systematically under-order ಮಾಡಲುும்.
+ಪ್ರಮುಖ ಭದ್ರತಾ ನಿಯಂತ್ರಣಗಳು: ಸಂಗ್ರಹಣೆ ಮತ್ತು ವರ್ಗಾವಣೆಯ ಸಮಯದಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಶನ್ (Encryption), ಅನಾಮಧೇಯಕರಣ (Pseudonymisation), ಕನಿಷ್ಠ ಪ್ರವೇಶ ನಿಯಮ (Access Minimisation), ಮತ್ತು ಉಲ್ಲಂಘನೆ ಪತ್ತೆ (Breach Detection).
 
-**Consistency:** Same information systems across same way represented ஆகிறதா? C R M-ல் "Mr. Kumar", billing-ல் "Kumar, Rajan", support-ல் "Rajan Kumar" ನನ್ನற ஒரு customer ஒரு person ಅನ್ನು சுட்டிக்காட்டும் மூன்று வெவ்வேறு data records. Inconsistent data-ல் trained A I அவை same customer ನನ್ನறு recognise ಮಾಡಲುாது.
+ಭಾರತದ D P D P Act 2023 ರ ಅಡಿಯಲ್ಲಿ, ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ರಕ್ಷಿಸಲು ಡೇಟಾ ಫಿಡ್ಯೂಷಿಯರಿಗಳು (Data Fiduciaries) ಸೂಕ್ತ ಭದ್ರತಾ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದು ಕಡ್ಡಾಯವಾಗಿದೆ. ಇದು ಶಿಫಾರಸಲ್ಲ, ಕಾನೂನುಬದ್ಧ ಬಾಧ್ಯತೆ.
 
-**Timeliness:** Data current enough ஆக உள்ளதா? 18-month-old financial data-ல் trained credit risk A I current customer circumstances reflect ಮಾಡಲುாது.
-
-**Validity:** Data expected formats ಅನ್ನು conform செய்கிறதா? Someone ಅನ್ನು 150 years old ನನ್ನறு recording ஒரு date of birth valid ಅಲ್ಲ.
-
-Data Quality Checks training data bias systematically detect செய்வதற்கான mechanism-உம் ஆகும். Well-designed quality check programme demographic distribution audits அடங்கியிருக்கும் — training data A I serve ಮಾಡಲುும் groups across proportionally representative ஆகிறதா ನನ್ನறு checking.
-
-### Pillar 4 — Data Security
-
-Data Security ನನ್ನபது data ಅನ್ನು unauthorised access, breach, corruption, அல்லது loss-லிருந்து protect ಮಾಡಲುும் technical மற்றும் organisational controls-ன் set — collection முதல் disposal வரையிலான அதன் lifecycle throughout.
-
-A I சிஸ்டங்களுக்கு, data security traditional IT சிஸ்டங்களை விட மிகவும் சிக்கலானது, ஏனெனில் A I சிஸ்டங்கள் training-ன் போது large volumes of data-க்கு access தேவைப்படுகிறது — often including personal, financial, அல்லது sensitive information. Governance challenge A I-க்கு தேவையான data access enable செய்வது, data breaches prevent செய்வது.
-
-Key security controls: rest மற்றும் transit-ல் **encryption**; சாத்தியமான இடங்களில் **de-identification and pseudonymisation**; **access minimisation** — A I only the data it needs access செய்கிறது, all available data ಅಲ್ಲ; மற்றும் **breach detection** — A I model training data extract ಮಾಡಲು query செய்யப்படுகிறதா ನನ್ನறு detect செய்வது உட்பட.
-
-D P D P Act 2023-ன் கீழ், Data Fiduciaries personal data protect ಮಾಡಲು "reasonable security safeguards" implement ಮಾಡಲು required. இது ஒரு suggestion ಅಲ್ಲ — penalty provisions உடன் legal obligation. Pillar 4 compliance demonstrate ಮಾಡಲುும் operational architecture.
-
-[BRANCH: "Data security fail ஆனால் ಏನು நடக்கும்? Real example காட்ட முடியுமா?"]
+[BRANCH: "ಡೇಟಾ ಭದ್ರತೆ ವಿಫಲವಾದರೆ ಏನಾಗುತ್ತದೆ? ನೈಜ ಉದಾಹರಣೆ ನೀಡಿ."]
 → Alternative 3: Examples
 
-### Closing — What to Think About Before Session 5
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 5 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-ನಾನುகு pillars down. ನಾನುகு மீதம். Session 5-ல், நீங்கள் Eight Pillars முடிக்கிறீர்கள் — Access Control, Metadata Management, Compliance Tracking, மற்றும் Audit Logs. Final pillar, Audit Logs, மற்ற அனைத்தையும் visible மற்றும் verifiable ஆக்குவது. நாம் discuss செய்த ஒவ்வொரு Indian regulator — R B I, I R D A I, S E B I, மற்றும் D P D P Act — explicitly require ಮಾಡಲುும் pillar-உம் ಅದುதான்.
+ನಾಲ್ಕು ಸ್ತಂಭಗಳು ಮುಗಿದಿವೆ. ಮುಂದಿನ ಸೆಷನ್‌ನಲ್ಲಿ ನಾವು ಉಳಿದ ನಾಲ್ಕು ಸ್ತಂಭಗಳನ್ನು ಕಲಿಯಲಿದ್ದೇವೆ — ಪ್ರವೇಶ ನಿಯಂತ್ರಣ, ಮೆಟಾಡೇಟಾ ನಿರ್ವಹಣೆ, ಅನುಸರಣೆ ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು ಆಡಿಟ್ ಲಾಗ್‌ಗಳು.
 
-மூன்று questions:
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
 
-1. Pillar 8 (Audit Logs) other seven pillars-இலிருந்து architecturally எப்படி வேறுபட்டது?
-2. ஒரு company regulator-க்கு சொல்கிறது: "We comply with D P D P Act requirements for all our A I processing." Regulator records of processing activities கேட்கிறார். அவர்களிடம் அது இல்லை. ಯಾವ pillar fail ஆனது, consequence ಏನು?
-3. Access Control மற்றும் principle of least privilege இடையே உள்ள தொடர்பு ಏನು? A I-specific example ஒன்று கொடுங்கள்.
+1. ಡೇಟಾ ಲಿನಿಯೇಜ್ ಮತ್ತು ಡೇಟಾ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? A I ಗೆ ಎರಡೂ ಏಕೆ ಬೇಕು?
+2. D P D P Act 2023 ರ ಅಡಿಯಲ್ಲಿ ನಾಲ್ಕನೇ ಸ್ತಂಭಕ್ಕೆ (ಡೇಟಾ ಭದ್ರತೆ) ಸಂಬಂಧಿಸಿದ ನಿರ್ದಿಷ್ಟ ಬಾಧ್ಯತೆ ಏನು?
+3. ನೀವು ಸ್ಟಾರ್ಟಪ್‌ಗೆ ಸಲಹೆ ನೀಡುತ್ತಿದ್ದರೆ, ಈ ನಾಲ್ಕರಲ್ಲಿ ಮೊದಲು ಯಾವ ಸ್ತಂಭವನ್ನು ಅಳವಡಿಸಬೇಕು ಮತ್ತು ಏಕೆ?
 
-Session 6-க்கு முன்: இன்றைய full Eight Pillars maturity assessment ಅನ್ನು பாருங்கள். A I deployment journey-ல் ஒவ்வொரு pillar-ம் relevant ஆகும் இடத்தைப் பற்றி யோசிக்கவும். Data Quality Build-ன் போது அதிகம் important ஆகிறதா அல்லது Operate-ன் போது? Compliance Tracking Plan-ன் போது அதிகம் important ஆகிறதா அல்லது Deploy-ன் போது? உங்கள் thinking ಅನ್ನು கொண்டு வாருங்கள்.
+ಸೆಷನ್ 5 ರಲ್ಲಿ ಭೇಟಿಯಾಗೋಣ!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Data ஏன் so foundational? எல்லாம் அதை ஏன் சார்ந்திருக்கிறது?"
-> **Purpose:** data foundational ஏன் ನನ್ನபதை foundation/house analogy பயன்படுத்தி விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಡೇಟಾ ಏಕೆ ಅಷ್ಟು ಮೂಲಭೂತವಾಗಿದೆ? ಪ್ರತಿಯೊಂದೂ ಅದರ ಮೇಲೆಯೇ ಏಕೆ ಅವಲಂಬಿತವಾಗಿದೆ?"  
+> **ಉದ್ದೇಶ:** ಕಟ್ಟಡದ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಡೇಟಾ ಗವರ್ನೆನ್ಸ್‌ನ ಮಹತ್ವವನ್ನು ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு house கட்டுவதைப் போல யோசித்துப் பாருங்கள்.
+ಇದನ್ನು ಹೀಗೆ ಯೋಚಿಸಿ. A I ವ್ಯವಸ್ಥೆಯು 50 ಅಂತಸ್ತಿನ ಗಗನಚುಂಬಿ ಕಟ್ಟಡದಂತೆ. A I ಮಾದರಿಯ ಬುದ್ಧಿವಂತಿಕೆ ಮತ್ತು ತರ್ಕ ಮಾಡುವ ಸಾಮರ್ಥ್ಯವು ಕಟ್ಟಡದ ಮೇಲ್ಭಾಗ. ಆದರೆ ಡೇಟಾ ಎಂಬುದು ಅದರ ಅಡಿಯಲ್ಲಿರುವ ಅಡಿಪಾಯ.
 
-**Data** ನನ್ನபது foundation. Foundation இல்லாமல், walls, roof, rooms — ಯಾವುದುவும் நிற்காது. Foundation கடினமானதாக இல்லாவிட்டால், house collapse ஆகிவிடும் — walls crack ஆகும், roof leak ஆகும், rooms tilt ஆகும்.
+ಈಗ ಯೋಚಿಸಿ, ಬಿರುಕು ಬಿಟ್ಟ ಅಡಿಪಾಯದ ಮೇಲೆ ನೀವು 50 ಅಂತಸ್ತಿನ ಕಟ್ಟಡವನ್ನು ಕಟ್ಟಿದರೆ ಏನಾಗುತ್ತದೆ? ಕಟ್ಟಡವು ಸ್ವಲ್ಪ ಸಮಯ ನಿಲ್ಲಬಹುದು, ಹೊರಗಿನಿಂದ ಸುಂದರವಾಗಿ ಕಾಣಬಹುದು. ಆದರೆ ಕ್ರಮೇಣ ಒತ್ತಡ ಹೆಚ್ಚಾದಂತೆ ಬಿರುಕುಗಳು ದೊಡ್ಡದಾಗಿ ಇಡೀ ಕಟ್ಟಡವೇ ಕುಸಿದು ಬೀಳುತ್ತದೆ!
 
-**A I model** ನನ್ನபது house. அது data-இன் மேல் நிற்கிறது. Data foundation கடினமானதாக இருந்தால், model strong ஆக இருக்கும். Data foundation weak ஆக இருந்தால் — biased data, stale data, insecure data — model fail ஆகும், அது வேலை செய்வதாக தோன்றினாலும் சரி.
+ಅಡಿಪಾಯವು ಕಟ್ಟಡ ಎಷ್ಟು ಎತ್ತರವಾಗಬಹುದು ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಕಟ್ಟಡ ನಿಲ್ಲಲು ಸಾಧ್ಯವೇ ಎಂಬುದನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.
 
-இப்போது Knight Capital story-ஐப் பாருங்கள். அவர்களுக்கு house கட்ட முயன்றார்கள் — ஆனால் foundation ಅನ್ನು ಸರಿயாக வைக்கவில்லை. Old software code accidentally reactivated ஆனது, data ಅನ್ನು incorrectly access செய்தது. Foundation cracked. House collapse ஆனது. $440 மில்லியன் நஷ்டம்.
-
-ಈ analogy data-இன் role ಅನ್ನು விளக்குகிறது: data A I-இன் foundation. Foundation தவறாக இருந்தால், A I தவறாக வேலை ಮಾಡಲುும் — அது smart ஆக இருந்தாலும் சரி, well-designed ஆக இருந்தாலும் சரி. Foundation ಸರಿயாக இருந்தால், A I reliable ஆக இருக்கும் — அது simple ஆக இருந்தாலும் சரி.
-
-அதனால்தான் "No A I system is stronger than the governed data beneath it" ನನ್ನறு சொல்கிறோம். Foundation governed ಆಗಿದೆபோதுதான் A I trustworthy ஆகிறது.
+A I ಗೂ ಇದೇ ಅನ್ವಯಿಸುತ್ತದೆ. ಪಕ್ಷಪಾತದ ಡೇಟಾದ ಮೇಲೆ ನಿರ್ಮಿಸಲಾದ ಅತ್ಯಂತ ಬುದ್ಧಿವಂತ ಮಾದರಿಯೂ ಅಂತಿಮವಾಗಿ ತಪ್ಪು ನಿರ್ಧಾರಗಳನ್ನೇ ನೀಡುತ್ತದೆ. ಆದ್ದರಿಂದಲೇ ನಾವು ಹೇಳುವುದು: *"ಯಾವುದೇ A I ವ್ಯವಸ್ಥೆಯು ಅದರ ಅಡಿಯಲ್ಲಿರುವ ಆಡಳಿತಕ್ಕೊಳಪಟ್ಟ ಡೇಟಾಗಿಂತ ಬಲವಾಗಿರಲು ಸಾಧ್ಯವಿಲ್ಲ."*
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Lineage database வைத்திருப்பதிலிருந்து எப்படி வேறுபட்டது?"
-> **Purpose:** Lineage database இலிருந்து எப்படி வேறுபட்டது ನನ್ನபதை simplest வகையில் விளக்கவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಡೇಟಾಬೇಸ್ ಇರುವುದಕ್ಕೂ ಲಿನಿಯೇಜ್ ಇರುವುದಕ್ಕೂ ಏನು ವ್ಯತ್ಯಾಸ?"  
+> **ಉದ್ದೇಶ:** ಡೇಟಾ ಲಿನಿಯೇಜ್ ಅನ್ನು ಸರಳ ಉದಾಹರಣೆಯೊಂದಿಗೆ ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-சரி, super simple பதிப்பு. Database ನನ್ನபது உங்கள் data எங்கு stored ஆகிறது ನನ್ನபதை சொல்கிறது. Lineage ನನ್ನபது data எப்படி ಆ இடத்திற்கு வந்தது ನನ್ನபதை சொல்கிறது.
+ನೀವು ಊಟ ಮಾಡುತ್ತಿದ್ದೀರಿ ಎಂದು ಕಲ್ಪಿಸಿಕೊಳ್ಳಿ.
 
-உங்கள் பையில் ஒரு book இருப்பதாக யோசித்துப் பாருங்கள். Database ನನ್ನபது ಆ book உங்கள் பையில் இருக்கிறது ನನ್ನபதை சொல்கிறது. Lineage ನನ್ನபது book எப்படி ಆ பைக்கு வந்தது — bookstore-ல் வாங்கினீர்கள், friend-இடமிருந்து borrow செய்தீர்கள், library-ல் எடுத்தீர்கள் — மற்றும் bookstore, friend, library எங்கிருந்து வந்தது — ನನ್ನறு சொல்கிறது.
+ಒಂದು **ಡೇಟಾಬೇಸ್** ಎಂದರೆ ನಿಮ್ಮ ತಟ್ಟೆಯಲ್ಲಿರುವ ಸಿದ್ಧವಾದ ಅಡುಗೆ ಇದ್ದಂತೆ. ಸದ್ಯಕ್ಕೆ ನಿಮ್ಮ ಮುಂದೆ ಏನಿದೆ ಎಂದು ಅದು ತೋರಿಸುತ್ತದೆ, ಆದರೆ ಅದು ಹೇಗೆ ತಯಾರಾಯಿತು ಎಂದು ಹೇಳುವುದಿಲ್ಲ.
 
-Database இல்லாமல், உங்களுக்கு book இருப்பது தெரியும், ஆனால் அது எப்படி அங்கு வந்தது ನನ್ನறு தெரியாது. Lineage இல்லாமல், உங்களுக்கு data இருப்பது தெரியும், ஆனால் அது எப்படி ಆ வடிவத்தில் வந்தது ನನ್ನறு தெரியாது.
+ಆದರೆ **ಡೇಟಾ ಲಿನಿಯೇಜ್** ಎಂದರೆ ಪ್ರತಿಯೊಂದು ಪದಾರ್ಥದ ಮೂಲವನ್ನು ಪತ್ತೆಹಚ್ಚುವ ವಿವರವಾದ ಪಾಕವಿಧಾನದ ಕಾರ್ಡ್ ಇದ್ದಂತೆ: ತರಕಾರಿಗಳನ್ನು ಯಾವ ತೋಟದಲ್ಲಿ ಬೆಳೆಯಲಾಯಿತು, ಮಾಂಸವನ್ನು ಎಲ್ಲಿಂದ ತರಲಾಯಿತು, ಯಾವ ತಾಪಮಾನದಲ್ಲಿ ಶೇಖರಿಸಲಾಗಿತ್ತು ಮತ್ತು ಯಾವ ಬಾಣಸಿಗರು ಅದನ್ನು ಅಡುಗೆ ಮಾಡಿದರು.
 
-Lineage-இன் முக்கியத்துவம் audit. Regulator *"your A I training data எங்கிருந்து வந்தது?"* ನನ್ನறு கேட்டால், database-இல் stored data பதிலளிக்காது. Lineage trace ಮಾಡಲುும் chain பதிலளிக்கும்: "Customer data 2023-ல் C R M system-ல் இருந்து வந்தது, 2024-ல் cleaning process மூலம் transformed ஆனது, 2025-ல் model training dataset ಆಗಿ சேர்க்கப்பட்டது."
+ಊಟ ಮಾಡಿದ ನಂತರ ಯಾರಿಗಾದರೂ ಹೊಟ್ಟೆ ನೋವು ಬಂದರೆ ನಮಗೆ ಯಾವುದು ಬೇಕು? ಡೇಟಾಬೇಸ್ ಕೇವಲ "ಇಲ್ಲಿ ಆಹಾರವಿದೆ" ಎಂದು ಹೇಳುತ್ತದೆ. ಆದರೆ ಲಿನಿಯೇಜ್ "ಟೊಮ್ಯಾಟೋ ಬಂದ ತೋಟದಲ್ಲಿ ಕೀಟನಾಶಕದ ಸಮಸ್ಯೆಯಿತ್ತು" ಎಂದು ತಕ್ಷಣ ದೋಷವನ್ನು ಪತ್ತೆಹಚ್ಚುತ್ತದೆ!
 
-ಅದುதான் lineage. Database data வைத்திருக்கிறது. Lineage data எப்படி அங்கு வந்தது ನನ್ನறு சொல்கிறது. Audit செய்வதற்கு lineage தேவை.
+A I ನಲ್ಲೂ ಅಷ್ಟೇ — ಲಿನಿಯೇಜ್ ಇದ್ದರೆ ಮಾತ್ರ ಪಕ್ಷಪಾತ ಅಥವಾ ತಪ್ಪು ಎಲ್ಲಿಂದ ಬಂತು ಎಂದು ಪತ್ತೆಹಚ್ಚಲು ಸಾಧ್ಯ.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Data security fail ஆனால் ಏನು நடக்கும்? Real example காட்ட முடியுமா?"
-> **Purpose:** data security failure-இன் ನೈಜ ಪರಿಣಾಮகள் மற்றும் governance-first எப்படி தடுத்திருக்கும் ನನ್ನபதை காட்டவும்
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಡೇಟಾ ಭದ್ರತೆ ವಿಫಲವಾದರೆ ಏನಾಗುತ್ತದೆ? ನೈಜ ಉದಾಹರಣೆ ನೀಡಿ."  
+> **ಉದ್ದೇಶ:** ನೈಜ ಜಗತ್ತಿನ ಡೇಟಾ ಭದ್ರತಾ ವೈಫಲ್ಯಗಳ ವಿವರಣೆ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-இங்கே மூன்று real data security failures, மற்றும் எது தடுத்திருக்கும் ನನ್ನபது:
+A I ನಲ್ಲಿ ಡೇಟಾ ಭದ್ರತಾ ವೈಫಲ್ಯಗಳ ಮೂರು ನೈಜ ಉದಾಹರಣೆಗಳು:
 
-**Capital One data breach (2019):** Capital One-இன் ஒரு ஊழியர் customer data — credit card applications-லிருந்து personal information — access ಮಾಡಲು cloud infrastructure-ல் vulnerability exploit செய்தார். 100 million ಗೆம் மேற்பட்ட customers-இன் data compromised ஆனது. காரணம்: access control இல்லாமை — ஒரு single employee-இடம் data access இருந்தது, அவர் அதை abuse செய்தார். Governance-first approach role-based access (access individuals-க்கு ಅಲ್ಲ, roles-க்கு) மற்றும் access minimisation (each role only required data access) அடங்கியிருந்திருக்கும்.
+**ಸಂದರ್ಭ 1 — ಎನ್‌ಕ್ರಿಪ್ಶನ್ ಇಲ್ಲದ ಕ್ಲೌಡ್ ಡೇಟಾಬೇಸ್:**
+2019 ರಲ್ಲಿ ಪ್ರಮುಖ ಹೆಲ್ತ್‌ಕೇರ್ ಕಂಪನಿಯೊಂದು ರೋಗಿಗಳ ತರಬೇತಿ ಡೇಟಾ ಹೊಂದಿದ್ದ ಕ್ಲೌಡ್ ಡೇಟಾಬೇಸ್ ಅನ್ನು ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡದೆ ಸಾರ್ವಜನಿಕವಾಗಿ ತೆರೆದಿಟ್ಟಿತ್ತು. ಲಕ್ಷಾಂತರ ಜನರ ಗೌಪ್ಯ ಆರೋಗ್ಯ ದಾಖಲೆಗಳು ಬಹಿರಂಗವಾದವು. ಕಂಪನಿಯು ಭಾರೀ ನಿಯಂತ್ರಕ ದಂಡ ಮತ್ತು ಮೊಕದ್ದಮೆಗಳನ್ನು ಎದುರಿಸಬೇಕಾಯಿತು.
 
-**Twitter data breach (2022):** Hackers Twitter-இன் internal tools access செய்தார்கள், high-profile accounts ಅನ್ನು control ಮಾಡಲು. காரணம்: internal systems access control weak ஆக இருந்தது, social engineering பயன்படுத்தி. Governance-first approach authentication மற்றும் access review cadence அடங்கியிருந்திருக்கும்.
+**ಸಂದರ್ಭ 2 — ಮಾದರಿಯಿಂದ ಡೇಟಾ ಹೊರತೆಗೆಯುವಿಕೆ (Model Extraction Attack):**
+2022 ರಲ್ಲಿ ಸಂಶೋಧಕರು A I ಮಾದರಿಗೆ ನಿರ್ದಿಷ್ಟ ರೀತಿಯ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳುವ ಮೂಲಕ ಅದರ ತರಬೇತಿ ಡೇಟಾದಲ್ಲಿದ್ದ ಸೂಕ್ಷ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಹೊರತೆಗೆಯಬಹುದು ಎಂದು ಸಾಬೀತುಪಡಿಸಿದರು. ಡೇಟಾ ಮಿನಿಮೈಸೇಶನ್ ನಿಯಮವನ್ನು ಪಾಲಿಸದಿದ್ದರೆ ಈ ಅಪಾಯ ಎದುರಾಗುತ್ತದೆ.
 
-**Training data extraction attack:** ஆராய்ச்சியாளர்கள் demonstrate செய்தார்கள் A I model ಅನ್ನು adversarial queries-ஆல் query செய்து training data-ல் personal information extract ಮಾಡಲು முடியும் ನನ್ನறு. Model confidential customer data "memorised" செய்திருந்தது, attackers-இன் queries-க்கு responses-ல் leak செய்தது. Governance-first approach breach detection அடங்கியிருந்திருக்கும் — model training data extract ಮಾಡಲು query செய்யப்படுகிறதா ನನ್ನறு detect செய்வது — மற்றும் de-identification and pseudonymisation training data ಅನ್ನು protect செய்வது.
+**ಸಂದರ್ಭ 3 — ವೆಂಡರ್ ಡೇಟಾ ಸೋರಿಕೆ:**
+ಕಂಪನಿಯು ಥರ್ಡ್ ಪಾರ್ಟಿ A I A P I ಗೆ ಗ್ರಾಹಕರ ಹಣಕಾಸು ಡೇಟಾವನ್ನು ಕಳುಹಿಸುವಾಗ ನೆಟ್‌ವರ್ಕ್‌ನಲ್ಲಿ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿರಲಿಲ್ಲ. ಹ್ಯಾಕರ್‌ಗಳು ಹಾದಿಯಲ್ಲೇ ಡೇಟಾವನ್ನು ಕದ್ದರು. ಭಾರತದ D P D P Act ಅಡಿಯಲ್ಲಿ ಡೇಟಾ ಫಿಡ್ಯೂಷಿಯರಿಯಾಗಿ ಕಂಪನಿಯೇ ಇದಕ್ಕೆ ಸಂಪೂರ್ಣ ಹೊಣೆ ಹೊರಬೇಕಾಯಿತು.
 
-Pattern அனைத்து failures-இலும்: **access controls inadequate, monitoring absent, breach detection missing.** Governance-first A I data security failures prevent ಮಾಡಲುாது — அவை occur ஆனால், detect செய்யப்படுகின்றன, respond செய்யப்படுகின்றன, மற்றும் damage contain செய்யப்படுகின்றன.
+ಆದ್ದರಿಂದ ಎನ್‌ಕ್ರಿಪ್ಶನ್, ಕನಿಷ್ಠ ಪ್ರವೇಶ ಮತ್ತು ಉಲ್ಲಂಘನೆ ಪತ್ತೆ ಕೇವಲ ಐಚ್ಛಿಕವಲ್ಲ — ಅವು ಕಾನೂನುಬದ್ಧ ಸುರಕ್ಷತಾ ಕವಚಗಳು!
 
 ---
 
@@ -189,9 +170,9 @@ Pattern அனைத்து failures-இலும்: **access controls inadeq
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Data ஏன் so foundational? எல்லாம் அதை ஏன் சார்ந்திருக்கிறது?" | After Opening — before "Why Data Governance IS A I Governance" | Alt 1: Analogy |
-| 2 | "Lineage database வைத்திருப்பதிலிருந்து எப்படி வேறுபட்டது?" | After Pillar 2 — before Pillar 3 | Alt 2: ELI5 |
-| 3 | "Data security fail ஆனால் ಏನು நடக்கும்? Real example காட்ட முடியுமா?" | After Pillar 4 — before Closing | Alt 3: Examples |
+| 1 | "ಡೇಟಾ ಏಕೆ ಅಷ್ಟು ಮೂಲಭೂತವಾಗಿದೆ? ಪ್ರತಿಯೊಂದೂ ಅದರ ಮೇಲೆಯೇ ಏಕೆ ಅವಲಂಬಿತವಾಗಿದೆ?" | After ಆರಂಭ — before ಡೇಟಾ ಗವರ್ನೆನ್ಸ್ ಏಕೆ A I ಗವರ್ನೆನ್ಸ್ ಆಗಿದೆ? | Alt 1: Analogy |
+| 2 | "ಡೇಟಾಬೇಸ್ ಇರುವುದಕ್ಕೂ ಲಿನಿಯೇಜ್ ಇರುವುದಕ್ಕೂ ಏನು ವ್ಯತ್ಯಾಸ?" | After ಸ್ತಂಭ 2 — before ಸ್ತಂಭ 3 | Alt 2: ELI5 |
+| 3 | "ಡೇಟಾ ಭದ್ರತೆ ವಿಫಲವಾದರೆ ಏನಾಗುತ್ತದೆ? ನೈಜ ಉದಾಹರಣೆ ನೀಡಿ." | After ಸ್ತಂಭ 4 — before ಉಪಸಂಹಾರ | Alt 3: Examples |
 
 ---
 
@@ -199,4 +180,4 @@ Pattern அனைத்து failures-இலும்: **access controls inadeq
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

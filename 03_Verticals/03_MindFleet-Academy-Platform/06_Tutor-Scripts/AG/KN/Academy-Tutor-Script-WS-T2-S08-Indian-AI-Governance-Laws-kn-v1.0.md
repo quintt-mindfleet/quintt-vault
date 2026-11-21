@@ -1,5 +1,5 @@
 ---
-title: WS-T2-S08 — Indian AI Governance Laws — Tutor Script (Kannada)
+title: WS-T2-S08 — Indian AI Governance Policy Framework — Tutor Script (Kannada)
 lesson_id: WS-T2-S08
 tier: 2
 sequence: 8
@@ -9,7 +9,7 @@ status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: 63279157-37c2-4475-8f90-56b3b439d7aa, sequence: 8)
 source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md
-translation_of: Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-en-v1.0.md
+translation_of: Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md
 estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21
 target_tool: Edge-TTS
@@ -17,206 +17,152 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 ---
 
 
-# Tutor Script — WS-T2-S08: Indian A I Governance Laws (Kannada)
+# Tutor Script — WS-T2-S08: Indian A I Governance Policy Framework (Kannada)
 
-> **ಈ ஸ்கிரிப்ட் ಏನು செய்கிறது:** Session 8-க்கான உரையாடல் வடிவ voice tutor script — Indian A I governance landscape, NISCIZ Policy 2025, R B I A I circulars, S E B I A I guidelines, aur Quintuple framework-ல் அவற்றின் operational alignment-ன் முழு விவரத்தையும் உள்ளடக்கியது.
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Tier 2 Session 8 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — ಭಾರತದ A I ಗವರ್ನೆನ್ಸ್ ನೀತಿ ಚೌಕಟ್ಟು: MeitY ಮಾರ್ಗಸೂಚಿಗಳು, R B I ನಿಯಮಗಳು, D P D P Act, ಮತ್ತು ಭಾರತೀಯ ಸಂಸ್ಥೆಗಳು ಜಾಗತಿಕ ಚೌಕಟ್ಟುಗಳೊಂದಿಗೆ ಹೇಗೆ ಹೊಂದಿಕೊಳ್ಳುತ್ತವೆ ಎಂಬ ವಿವರಣೆ.
 >
-> **பயன்பாட்டு முறை:** Main script தான் primary pedagogical narrative. Alternatives எல்லாம் specific branching points-ல் triggered.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — The Indian Regulatory Landscape
+### ಆರಂಭ — ಭಾರತದ A I ಗವರ್ನೆನ್ಸ್ ಚಿತ್ರಣ
 
-Last session aapne E U A I Act learn kiya. Aaj aap woh laws dekhenge jo India mein A I deployments regulate karte hain. India ka approach alag hai — woh sectoral regulations ke through operate karta hai, EU-jaise comprehensive cross-sector law ke liye nahi. Integrated framework NISCIZ Policy 2025 (National Strategy for A I, Data, and Cybersecurity) provide karti hai, lekin sector-specific regulators — R B I, S E B I, I R D A I — operational enforcement karenge.
+ಭಾರತವು A I ಗವರ್ನೆನ್ಸ್‌ಗೆ ತನ್ನದೇ ಆದ ವಿಶಿಷ್ಟ ವಿಧಾನವನ್ನು ರೂಪಿಸುತ್ತಿದೆ — ಇದು ಯುರೋಪಿಯನ್ ಒಕ್ಕೂಟದ ಏಕೈಕ ಸಮಗ್ರ ಕಾಯ್ದೆಗಿಂತ ಮತ್ತು ಅಮೆರಿಕಾದ ಚೌಕಟ್ಟು ಆಧಾರಿತ ಮಾದರಿಗಿಂತ ಭಿನ್ನವಾಗಿದೆ. ಭಾರತದ ವಿಧಾನವು ವಲಯ-ಆಧಾರಿತವಾಗಿದೆ (Sectoral): ವಿವಿಧ ನಿಯಂತ್ರಕರು ತಮ್ಮ ತಮ್ಮ ಕ್ಷೇತ್ರಗಳ A I ಅಪಾಯಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನಿಯಂತ್ರಿಸುತ್ತಾರೆ.
 
-Tier 2 graduate ka perspective dono laws aur industry-specific circulars par operate karta hai. Local regulatory obligations aur A I risk management ke aapke practices don't silently converge — explicitly converge karna hota hai. Yeh convergence the Quintuple framework ka core deliverable hai — Indian regulation ko operational structure dene ka aapke deployment ka answer hai.
+ಭಾರತೀಯ ಸನ್ನಿವೇಶವು ಕೇವಲ ಒಂದೇ ಕಾನೂನಲ್ಲ — ಇದು ಸರ್ಕಾರದ ನಿರ್ದೇಶನಗಳು, ಸಲಹೆಗಳು (Advisories) ಮತ್ತು ವಲಯ ನಿಯಮಗಳ ಸಮಗ್ರ ಜಾಲ. ಭಾರತದಲ್ಲಿ A I ನಿಯೋಜಿಸುವ ಯಾವುದೇ ಸಂಸ್ಥೆಗೆ ಈ ನಿಯಮಗಳ ಜಾಲವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು ಅತ್ಯಗತ್ಯ.
 
-### NISCIZ Policy 2025 — The Integrated Framework
+### MeitY ಸಲಹೆಗಳು — ಆರಂಭಿಕ ಹೆಜ್ಜೆ
 
-February 2025 mein NISCIZ Policy 2025 launch hua. Yeh National Strategy for A I, Data, and Cybersecurity hai. Yeh India-ki pehli integrated policy hai jo A I, data, aur cybersecurity ko ek saath address karti hai. Yeh five pillars par operate karti hai:
+2024 ರ ಮಾರ್ಚ್‌ನಲ್ಲಿ ಕೇಂದ್ರ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಐಟಿ ಸಚಿವಾಲಯ (MeitY) ಪ್ರಮುಖ ಸಲಹೆಯೊಂದನ್ನು ನೀಡಿತು: ಪರೀಕ್ಷಿಸದ ಅಥವಾ ವಿಶ್ವಾಸಾರ್ಹವಲ್ಲದ ಜನರೇಟಿವ್ A I ವ್ಯವಸ್ಥೆಗಳನ್ನು ಭಾರತದಲ್ಲಿ ಸಾರ್ವಜನಿಕವಾಗಿ ಬಿಡುಗಡೆ ಮಾಡುವ ಮುನ್ನ ಸರ್ಕಾರದ ಅನುಮತಿ ಪಡೆಯಬೇಕು.
 
-1. **Computational Infrastructure** — India-made A I infrastructure build karna — indigenous GPU manufacturing, data centres, aur cloud capacity.
-2. **Innovation and Market Building** — A I startups aur industry ke support — incubators, funding, aur market access.
-3. **Transparency and Trust** — A I governance aur accountability — ethics, transparency, aur trust frameworks.
-4. **Skill and Talent** — A I workforce development — education, training, aur upskilling.
-5. **Security and Safety** — National security, cybersecurity, aur A I safety — critical infrastructure protection, defense applications.
+ಪ್ರಮುಖ ಅಂಶಗಳು:
+- ಪರೀಕ್ಷೆಯಲ್ಲಿರುವ ಸಿಸ್ಟಮ್‌ಗಳಿಗೆ ಸರ್ಕಾರದ ಪೂರ್ವಾನುಮತಿ.
+- ಪಕ್ಷಪಾತ ಅಥವಾ ತಾರತಮ್ಯದ ಕಂಟೆಂಟ್ ನಿಷೇಧ.
+- A I-ರಚಿತ ವಿಷಯಗಳ ಮೇಲೆ ಪಾರದರ್ಶಕತೆ (ಲೇಬಲಿಂಗ್).
+- ಭಾರತೀಯ ಭಾಷಾ ವೈವಿಧ್ಯತೆಗೆ ಗೌರವ.
 
-NSCIZ Policy governance ka three-tier structure provide karti hai:
+ಇದು ಭಾರತ ಸರ್ಕಾರವು ರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದಲ್ಲಿ A I ಗವರ್ನೆನ್ಸ್ ಅನ್ನು ಗಂಭೀರವಾಗಿ ಪರಿಗಣಿಸಿದ ಮೊದಲ ಹೆಜ್ಜೆಯಾಗಿದೆ.
 
-1. **High-Level Board** — National A I mission ke under — PM ka chair, ministers across departments.
-2. **Ministry-Level Committee** — Individual ministries/departments ke liye sectoral implementation.
-3. **Sector-Level Coordination** — R B I, S E B I, I R D A I jaise regulators ke through sectoral enforcement.
+### R B I ಮಾರ್ಗಸೂಚಿಗಳು — ಹಣಕಾಸು ವಲಯ
 
-NSCIZ Policy specific rules define nahi karti — woh guiding framework hai. Actual enforcement sectoral regulators karenge. Isliye aapko dono NISCIZ Policy ke principles aur sectoral regulator guidelines ko operationalize karna hai.
+ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ ಹಣಕಾಸು ವಲಯಕ್ಕಾಗಿ ಕಟ್ಟುನಿಟ್ಟಾದ ನಿಯಮಗಳನ್ನು ಜಾರಿಗೆ ತಂದಿದೆ:
+- **R B I ಮಾಸ್ಟರ್ ಡೈರೆಕ್ಷನ್ ಆನ್ IT:** ಬ್ಯಾಂಕುಗಳು ನಿಯೋಜಿಸುವ ಪ್ರತಿಯೊಂದು A I ವ್ಯವಸ್ಥೆಯೂ ಬ್ಯಾಂಕಿನ ಐಟಿ ಗವರ್ನೆನ್ಸ್ ಮತ್ತು ಸೈಬರ್ ಭದ್ರತಾ ಚೌಕಟ್ಟಿಗೆ ಒಳಪಟ್ಟಿರಬೇಕು ಮತ್ತು ಬಿಸಿನೆಸ್ ಕಂಟಿನ್ಯೂಟಿ ಪ್ಲಾನ್ ಹೊಂದಿರಬೇಕು.
+- **R B I ಡಿಜಿಟಲ್ ಲೆಂಡಿಂಗ್ ಗೈಡ್‌ಲೈನ್ಸ್:** ಸಾಲ ನೀಡುವ ಅಲ್ಗಾರಿದಮ್‌ಗಳು ಸಂಪೂರ್ಣ ಪಾರದರ್ಶಕವಾಗಿರಬೇಕು, ತಾರತಮ್ಯ ಮಾಡಬಾರದು ಮತ್ತು ಕಡ್ಡಾಯ ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆಗೆ ಒಳಪಟ್ಟಿರಬೇಕು.
 
-### R B I A I Circulars — Banking Sector
+### D P D P Act 2023 — ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಅಡಿಪಾಯ
 
-R B I has issued A I operational guidelines for banking sector — 2024 aur 2025 mein. Yeh guidelines banking operations mein A I use ke liye operational principles establish karti hain. Yeh important hai kyunki R B I India-ki financial sector ka primary regulator hai, aur banks aur NBFCs A I deployments ke liye yeh principles follow karenge.
+ಡಿಜಿಟಲ್ ವೈಯಕ್ತಿಕ ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಕಾಯ್ದೆ (D P D P Act 2023) ನೇರವಾಗಿ A I ಅನ್ನು ನಿಯಂತ್ರಿಸುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಡೇಟಾ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುತ್ತದೆ. ಆದರೆ A I ವ್ಯವಸ್ಥೆಗಳು ಡೇಟಾದ ಮೇಲೆಯೇ ನಿಂತಿರುವುದರಿಂದ, ಡೇಟಾ ಪೈಪ್‌ಲೈನ್ ಮೂಲಕ ಇದು ಪ್ರತಿಯೊಂದು A I ಮೇಲೂ ನಿಯಂತ್ರಣ ಸಾಧಿಸುತ್ತದೆ!
 
-**R B I A I Circular — February 2025:** R B I bank and NBFC operations mein A I systems use karne ka guidance issue kiya. Yeh cover karta hai:
+ಪ್ರಮುಖ ಬಾಧ್ಯತೆಗಳು: ಸ್ಪಷ್ಟ ಸಮ್ಮತಿ (Consent), ಉದ್ದೇಶದ ಮಿತಿ (Purpose Limitation), ಡೇಟಾ ಕನಿಷ್ಠೀಕರಣ, ನಿಖರತೆ, ಮತ್ತು ಸಮಂಜಸ ಭದ್ರತಾ ಕ್ರಮಗಳು.
 
-- **Model Risk Management** — A I models ka governance aur risk management. Model development, validation, aur monitoring ke liye principles.
-- **Human Oversight** — Credit decisions mein human oversight — A I recommendations pe human review ka requirement, human override authority, aur human accountability.
-- **Data Governance** — A I training data quality aur governance — data provenance, data quality assurance, aur demographic bias mitigation.
-- **Transparency and Documentation** — A I systems documentation — model documentation, decision logic, aur performance monitoring.
-- **Cybersecurity** — A I systems cybersecurity — model security, data protection, aur operational resilience.
+### ವಲಯ-ಆಧಾರಿತ ಮಾದರಿ (Sectoral Approach)
 
-**R B I A I Circular — November 2024:** R B I banks aur NBFCs ke liye operational guidelines issue kiye, jo A I systems ke use ke operational risks address karte hain:
+ಭಾರತದಲ್ಲಿ ಒಂದೇ 'A I ಕಾಯ್ದೆ' ಇಲ್ಲ:
+- **MeitY:** ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ಸಾಮಾನ್ಯ ಐಟಿ ವೇದಿಕೆಗಳು.
+- **R B I:** ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಹಣಕಾಸು A I.
+- **S E B I:** ಶೇರು ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಆಲ್ಗಾರಿದಮಿಕ್ ಟ್ರೇಡಿಂಗ್.
+- **I R D A I:** ವಿಮಾ ವಲಯದ A I.
+- **D P D P Act:** ಎಲ್ಲಾ ಕ್ಷೇತ್ರಗಳ ವೈಯಕ್ತಿಕ ಡೇಟಾ.
 
-- **Excessive Reliance on A I** — Banks and NBFCs ensure karna chahiye ki A I systems pe excessive reliance na ho. Yeh islie hoga kyunki A I errors lead to major financial harm ho sakte hain.
-- **Lack of Understanding of A I Mechanics** — Model mechanics ko samajhna zaroori hai — "black box" models nahi, explainable A I pe emphasis.
-- **Poor Model Monitoring** — A I models performance monitoring continuous hona chahiye. Model drift, demographic bias, aur unexpected behaviour detect karne ke liye monitoring.
+[BRANCH: "ಭಾರತದ ವಲಯ ಮಾದರಿ ಮತ್ತು ಯುರೋಪಿಯನ್ ಯೂನಿಯನ್ ಮಾದರಿಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಯಾವುದು ಉತ್ತಮ?"]
+→ Alternative 1: Analogy
 
-Yeh dono circulars important hain kyunki yeh R B I ka first major steps hain A I governance ke area mein — Indian banking sector ke liye comprehensive A I regulations layenge.
+### ಕೇಸ್ ಸ್ಟಡಿ — ಭಾರತೀಯ ಬ್ಯಾಂಕಿನ ನಿಯಂತ್ರಕ ಹೊಂದಾಣಿಕೆ
 
-### S E B I A I Guidelines — Securities Markets
+480 ಕೋಟಿ ರೂ.ಗಳ ಚೆನ್ನೈನ ಎನ್‌ಬಿಎಫ್‌ಸಿ (NBFC) ಕ್ರೆಡಿಟ್ ಸ್ಕೋರಿಂಗ್ A I ತಂದಾಗ ಏಕಕಾಲದಲ್ಲಿ ಅನೇಕ ನಿಯಮಗಳನ್ನು ಪೂರೈಸಬೇಕಾಯಿತು:
+- R B I ನಿಯಮಗಳ ಪ್ರಕಾರ ಸಾಲ ನಿರಾಕರಣೆಗೆ ಕಾರಣಗಳನ್ನು ಅರ್ಜಿದಾರರಿಗೆ ಪಾರದರ್ಶಕವಾಗಿ ವಿವರಿಸುವುದು.
+- D P D P Act ಪ್ರಕಾರ ಗ್ರಾಹಕರ ಹಣಕಾಸು ಡೇಟಾ ಬಳಕೆಗೆ ಸಮ್ಮತಿ ಪಡೆಯುವುದು.
+- ಮತ್ತು ಯುರೋಪಿಯನ್ ಹೂಡಿಕೆದಾರರನ್ನು ಮೆಚ್ಚಿಸಲು E U A I Act ಮಾನದಂಡಗಳನ್ನು ಪಾಲಿಸುವುದು!
 
-S E B I has issued A I operational guidelines for securities markets — January 2025 mein. Yeh guidelines investment advisors, brokers, aur market infrastructure providers ke liye A I use ke operational principles establish karti hain.
+ಕ್ವಿಂಟುಪಲ್ ಗವರ್ನೆನ್ಸ್ ಸೈಕಲ್ ಮತ್ತು ಪ್ರೋಟೋಕಾಲ್ ಸ್ಟ್ಯಾಕ್ ಈ ಬಹು-ನಿಯಂತ್ರಕ ಅವಶ್ಯಕತೆಗಳನ್ನು ಒಂದೇ ಸೂರಿನಡಿ ಪೂರೈಸಲು ಸಹಾಯ ಮಾಡಿತು.
 
-**S E B I A I Circular — January 2025:** S E B I investment advisors aur brokers ke liye A I systems operational guidelines issue kiye:
+[BRANCH: "ಹಣಕಾಸು ರಂಗವಲ್ಲದ ಇತರ ಕ್ಷೇತ್ರಗಳಿಗೆ ಭಾರತದಲ್ಲಿ ಯಾವ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ?"]
+→ Alternative 2: ELI5
 
-- **Client Recommendations** — A I systems client recommendations generate kar sakte hain, lekin unme human oversight zaroori hai. Recommendations automated hone se pehle, human review zaroori hai.
-- **Suitability Assessment** — Client suitability assessment A I use se complete ho sakta hai, lekin human oversight zaroori hai. Recommendations suitability check ke through pass honi chahiye.
-- **Documentation** — A I systems documentation zaroori hai — model logic, data sources, aur limitations.
-- **Transparency** — Clients ko inform karna chahiye ki recommendations A I-generated hai, aur unme human oversight hai.
+### ಭಾರತದ ಜಾಗತಿಕ ಹೋಲಿಕೆ
 
-### Other Sectoral Regulators — I R D A I, and Beyond
+- **E U A I Act:** ಏಕೈಕ ಸಮಗ್ರ ಕಾನೂನು, 4 ಅಪಾಯದ ಹಂತಗಳು, ಕಡ್ಡಾಯ ನಿಯಮಗಳು, 35 ಮಿಲಿಯನ್ ಯೂರೋವರೆಗಿನ ದಂಡ.
+- **ಭಾರತ:** ವಲಯ ನಿಯಮಗಳು + D P D P Act 2023, ಪ್ರಾಯೋಗಿಕ ಮತ್ತು ಹೊಂದಿಕೊಳ್ಳುವ ನೀತಿಗಳು.
+- **ಅಮೆರಿಕ:** ಸ್ವಯಂಪ್ರೇರಿತ N I S T ಚೌಕಟ್ಟುಗಳು + ವಲಯ ಮಾರ್ಗಸೂಚಿಗಳು.
 
-Other Indian regulators bhi A I guidelines issue kar rahe hain. Insurance Regulatory and Development Authority of India (I R D A I) insurance sector ke liye A I guidelines issue kar raha hai:
+[BRANCH: "ಭಾರತವು ಪ್ರತ್ಯೇಕ A I ಕಾಯ್ದೆಯನ್ನು ತರುತ್ತಿದೆಯೇ? ಮುಂದೇನು ಬರಲಿದೆ?"]
+→ Alternative 3: Examples
 
-- **Claim Processing** — Insurance claims processing mein A I use ke operational guidelines.
-- **Underwriting** — Policy underwriting A I use ke operational guidelines.
-- **Customer Interaction** — Customer service A I systems ke operational guidelines.
+### ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ
 
-Government ministries bhi A I guidelines issue kar rahe hain:
+ಇಂದಿನ ಮೂರನೇ ಗಂಟೆಯಲ್ಲಿ ನಿಮ್ಮ ನಿಯೋಜನೆಗೆ ಅಗತ್ಯವಿರುವ India A I Governance Alignment Map ಸಿದ್ಧಪಡಿಸುತ್ತೀರಿ — ನಿಮ್ಮ ಸಿಸ್ಟಮ್‌ಗೆ ಭಾರತದ ಯಾವ ವಲಯ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ ಮತ್ತು ಅವುಗಳನ್ನು ಹೇಗೆ ಪಾಲಿಸುತ್ತೀರಿ ಎಂದು ದಾಖಲಿಸುತ್ತೀರಿ.
 
-- **Ministry of Electronics and IT (MeitY)** — IT sector ke liye A I guidelines — data protection, cybersecurity, aur digital ethics.
-- **Ministry of Health and Family Welfare** — Healthcare sector ke liye A I guidelines — clinical decision support, medical diagnostics, aur patient data protection.
-- **Ministry of Education** — Education sector ke liye A I guidelines — student assessment, teacher support, aur educational content generation.
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 9 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-### Indian A I Governance vs. N I S T A I RMF vs. E U A I Act
+ಸೆಷನ್ 9 ರಲ್ಲಿ ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆಗಳು (Autonomous Enterprise) — A I ಗವರ್ನೆನ್ಸ್ ಹೇಗೆ ಸಂಸ್ಥೆಗಳನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಮುನ್ನಡೆಸುತ್ತದೆ ಎಂಬುದನ್ನು ಕಲಿಯಲಿದ್ದೀರಿ.
 
-Indian A I Governance N I S T A I RMF aur E U A I Act se different hai. Woh dono principles aur regulations are, lekin Indian approach sectoral hai — sectoral regulators ke through, not one comprehensive law. Yeh important difference hai kyunki:
+ನಿಮ್ಮ ಗ್ರಹಿಕೆಯನ್ನು ಪರೀಕ್ಷಿಸಲು ಮೂರು ಪ್ರಶ್ನೆಗಳು:
+1. ಭಾರತದ A I ಗವರ್ನೆನ್ಸ್ ಸಮಗ್ರವಾಗಿರದೆ ವಲಯ-ಆಧಾರಿತವಾಗಿರುವುದು ಏಕೆ?
+2. D P D P Act ಡೇಟಾ ಪೈಪ್‌ಲೈನ್ ಮೂಲಕ A I ಅನ್ನು ಹೇಗೆ ನಿಯಂತ್ರಿಸುತ್ತದೆ?
+3. ಭಾರತದ ವಲಯ ಮಾದರಿಯ ಅನುಕೂಲಗಳು ಮತ್ತು ಸವಾಲುಗಳೇನು?
 
-**R B I Circulars vs. E U A I Act:** R B I circulars banks aur NBFCs ke liye sector-specific hain. E U A I Act har nind waala A I deployment ko affect karta hai. R B I circulars banking operations pe focus karta hai, E U A I Act pe broad.
-
-**S E B I Guidelines vs. N I S T A I RMF:** S E B I guidelines investment advisors aur brokers ke liye sector-specific hain. N I S T A I RMF voluntary framework hai, har sector ke liye. S E B I guidelines S E B I ke under mandatory hai, N I S T voluntary.
-
-**NSCIZ Policy vs. Both:** NSCIZ Policy guiding framework hai — principles provide karti hai, enforcement sectoral regulators karenge. N I S T A I RMF operational framework hai, E U A I Act legal obligation hai. NSCIZ guiding hai — N I S T aur E U A I Act woh principles operationalize karte hain.
-
-### Quintuple Framework's Indian A I Governance Alignment
-
-Indian A I governance Quintuple Governance Cycle alignment operational structure provide karta hai. Sector-specific obligations Governance Cycle ke actions determine karte hain:
-
-**R B I Compliance** → Governance Cycle Governance policies establish karti hai: R B I-mandated model risk management committee, human oversight policies, aur data governance framework. Draft validation R B I-mandated documentation requirements check karta hai. Approval R B I compliance thresholds check karta hai.
-
-**S E B I Compliance** → Governance Cycle Governance policies establish karti hai: S E B I-mandated human oversight for client recommendations, suitability assessment framework, aur A I system documentation. Draft validation S E B I compliance check karta hai. Approval S E B I compliance thresholds check karta hai.
-
-**NSCIZ Policy Alignment** → Governance Cycle Governance policies establish karti hai: NSCIZ Policy ke principles ko operationalize karna — transparency and trust, security and safety, aur skill and talent development. Governance Cycle ke framework yeh principles implement karta hai.
-
-**Sectoral Regulator Alignment** → Governance Cycle Governance policies establish karti hai: I R D A I, MeitY, Ministry of Health, aur Ministry of Education guidelines ko operationalize karna. Har sector ke liye Governance Cycle ke framework aapke deployment ke liye applicable guidelines apply karta hai.
-
-### Enterprise Case Study — Indian Bank A I Governance Implementation
-
-₹1,200 crore Indian bank (public sector) apni A I credit scoring aur customer service deployments ke liye Indian A I governance alignment implement kiya. Bank yeh ensure kiya ki woh full NISCIZ Policy aur sectoral regulator alignment ka mapping kare.
-
-Bank ke paas multiple regulatory alignments the: NISCIZ Policy (integrated framework), R B I circulars (banking sector), S E B I guidelines (if securities products), aur MeitY guidelines (data protection).
-
-Implementation:
-
-- **GOVERN:** Bank NISCIZ Policy-mandated governance structures establish kiye: A I oversight committee, model risk management committee, aur data governance framework. R B I-mandated human oversight policies implement kiye.
-- **MAP:** Bank sectoral regulator risk classification performed: R B I circulars check, S E B I guidelines check, aur MeitY data protection guidelines check.
-- **MEASURE:** Bank R B I-mandated risk analysis aur evaluation performed: model accuracy, demographic bias, human oversight effectiveness, aur operational resilience quantified.
-- **MANAGE:** Bank R B I-mandated risk mitigation measures implement kiye: risk treatment plans, monitoring mechanisms, aur audit schedules.
-
-Implementation bank ko Indian A I governance full compliance dene mein successful raha. Bank NSCIZ Policy ke under nahi aaya, lekin R B I circulars aur sectoral guidelines ke under aaya.
-
-### Capstone Contribution — V1 Indian Regulatory Compliance Map
-
-Yeh session aapke V1 A I Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke Indian regulatory compliance map chahiye:
-
-1. Aapke chosen deployment ke liye applicable Indian regulations map karo — NISCIZ Policy, R B I circulars, S E B I guidelines, I R D A I guidelines, MeitY guidelines, aur any applicable sectoral guidelines.
-2. Har regulation ke under applicable obligations specify karo.
-3. Aapke Quintuple Governance Cycle alignment specify karo — Governance Cycle gates har regulation ke under applicable.
-4. Aapke compliance gaps identify karo — where your deployment diverges from Indian regulatory requirements.
-
-### ಮುಕ್ತಾಯ — Session 9 Se Pehle Sochna
-
-Session 9 Autonomous Enterprise sikhayega — woh concepts jo aapke deployments autonomous decision-making ke liye extend karte hain.
-
-Teen questions aapke samajhne ke liye:
-
-1. Indian A I governance N I S T A I RMF aur E U A I Act se kaise different hai?
-2. R B I circulars banks ke liye specific obligations kya hain?
-3. Governance Cycle Indian sectoral regulations ko operational actions mein kaise translаtе karta hai?
+ಮುಂದಿನ ಸೆಷನ್‌ನಲ್ಲಿ ಭೇಟಿಯಾಗೋಣ!
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "NSCIZ Policy kya hai? R B I A I circulars se kya difference hai?"
-> **Purpose:** NSCIZ Policy aur R B I A I circulars ke difference simple terms mein samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಭಾರತದ ವಲಯ ಮಾದರಿ ಮತ್ತು ಯುರೋಪಿಯನ್ ಯೂನಿಯನ್ ಮಾದರಿಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಯಾವುದು ಉತ್ತಮ?"  
+> **ಉದ್ದೇಶ:** ಕಟ್ಟಡ ಸಂಹಿತೆಯ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಸಮಗ್ರ vs ವಲಯ ಮಾದರಿಯನ್ನು ಹೋಲಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-National Highway ka concept samjho. Ek national highway — National Highway 1 — Delhi se Kanyakumari tak chalata hai. Yeh dono cities ko connect karta hai, lekin yeh har local road ka structure nahi determine karta. Har city ke under aapke local roads alag alag tarike se built ho sakte hain — wide roads, narrow roads, one-way roads, ya roundabouts.
+ಕಟ್ಟಡ ಸುರಕ್ಷತಾ ನಿಯಮಗಳನ್ನು ಯೋಚಿಸಿ.
 
-NSCIZ Policy woh national highway hai. Yeh guiding framework hai — India-wide A I governance principles provide karti hai. Yeh har sector ke liye uniform guidance provide karti hai — computational infrastructure, innovation, transparency, skills, aur security. Lekin yeh har sector ke liye specific rules nahi define karti.
+ಯುರೋಪಿನ E U A I Act ಎಂಬುದು ದೇಶಾದ್ಯಂತ ಇರುವ ಒಂದೇ ಒಂದು ಸಮಗ್ರ ರಾಷ್ಟ್ರೀಯ ಕಟ್ಟಡ ಸಂಹಿತೆಯಂತೆ — ಅಡಿಪಾಯದಿಂದ ಹಿಡಿದು ಎಲೆಕ್ಟ್ರಿಕಲ್ ವೈರಿಂಗ್‌ವರೆಗೆ ಎಲ್ಲರಿಗೂ ಒಂದೇ ನಿಯಮ.
 
-R B I A I circulars woh local roads hain. Yeh banking sector ke liye specific operational guidelines establish karti hain — model risk management, human oversight, data governance, aur cybersecurity. Yeh banking sector ke under mandatory hain. Yeh NISCIZ Policy ke principles ko banking sector ke under operationalize karti hain.
+ಭಾರತದ ವಿಧಾನವು ನಗರ-ಆಧಾರಿತ ಕಟ್ಟಡ ನಿಯಮಗಳಂತೆ — ಪ್ರವಾಹ ಪೀಡಿತ ಪ್ರದೇಶಕ್ಕೆ ಒಂದು ನಿಯಮ, ಭೂಕಂಪ ಪೀಡಿತ ಪರ್ವತ ಪ್ರದೇಶಕ್ಕೆ ಇನ್ನೊಂದು ನಿಯಮ. ಆಯಾ ಪ್ರದೇಶದ ಪರಿಸ್ಥಿತಿಗೆ ತಕ್ಕಂತೆ ನಿಯಮಗಳು ಹೊಂದಿಕೊಳ್ಳುತ್ತವೆ.
 
-S E B I A I guidelines woh securities markets ke under local roads hain. Yeh investment advisors aur brokers ke liye specific operational guidelines establish karti hain — client recommendations, suitability assessment, aur documentation. Yeh securities sector ke under mandatory hain. Yeh NISCIZ Policy ke principles ko securities sector ke under operationalize karti hain.
+ಯಾವುದು ಉತ್ತಮ?
+ನೀವು ಒಂದೇ ಕ್ಷೇತ್ರದಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದರೆ, ಭಾರತದ ವಲಯ ನಿಯಮಗಳು ಉತ್ತಮ — ಏಕೆಂದರೆ R B I ಗೆ ಬ್ಯಾಂಕಿಂಗ್ ರಿಸ್ಕ್ ಚೆನ್ನಾಗಿ ಗೊತ್ತು. ಅನಗತ್ಯ ಸಾಮಾನ್ಯ ನಿಯಮಗಳ ಹೊರೆ ಇರುವುದಿಲ್ಲ.
 
-I R D A I A I guidelines insurance sector ke under local roads hain. MeitY A I guidelines IT sector ke under local roads hain. Ministry of Health A I guidelines healthcare sector ke under local roads hain.
+ಆದರೆ ನೀವು ಅನೇಕ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ಕೆಲಸ ಮಾಡುತ್ತಿದ್ದರೆ, ಯುರೋಪಿನ ಏಕೈಕ ಕಾನೂನು ಹೆಚ್ಚು ಊಹಿಸಬಹುದಾದ ಸ್ಥಿರತೆಯನ್ನು ನೀಡುತ್ತದೆ.
 
-Pattern: NSCIZ Policy guiding framework hai, sectoral regulators operational enforcement karenge. Woh compete nahi karte — woh complement karte hain. NSCIZ Policy uniform principles provide karti hai, sectoral regulators unhe sector-specific operational guidelines mein translate karte hain.
-
-Tier 2 graduate ka perspective dono levels par operate karta hai — NISCIZ Policy ke principles par, aur sectoral regulator guidelines par. Yeh convergence the Quintuple framework ka core deliverable hai — Indian regulation ko operational structure dene ka aapke deployment ka answer hai.
+ವೃತ್ತಿಪರರಾಗಿ ನಾವು "ಯಾವುದು ಉತ್ತಮ?" ಎಂದು ಕೇಳಬಾರದು; ಬದಲಿಗೆ "ನನ್ನ ಸಿಸ್ಟಮ್‌ಗೆ ಯಾವುದು ಅನ್ವಯಿಸುತ್ತದೆ?" ಎಂದು ನೋಡಿ ಅದಕ್ಕೆ ತಕ್ಕಂತೆ ಗವರ್ನೆನ್ಸ್ ರೂಪಿಸಬೇಕು!
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "R B I A I circulars kya hain? Banks kaun se A I systems use kar sakte hain?"
-> **Purpose:** R B I A I circulars ke requirements samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಹಣಕಾಸು ರಂಗವಲ್ಲದ ಇತರ ಕ್ಷೇತ್ರಗಳಿಗೆ ಭಾರತದಲ್ಲಿ ಯಾವ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ?"  
+> **ಉದ್ದೇಶ:** ಬ್ಯಾಂಕಿಂಗ್ ಅಲ್ಲದ ಇತರ ಕ್ಷೇತ್ರಗಳಲ್ಲಿನ ಭಾರತೀಯ ನಿಯಮಗಳನ್ನು ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-R B I A I circulars woh rules hain jo banks aur NBFCs ke liye mandatory hain — A I systems use karne ke under. Yeh rules R B I ne February 2025 mein issue kiye the, aur November 2024 mein issue kiye the.
+ಬ್ಯಾಂಕ್ ಅಲ್ಲದ ಇತರ ಸಂಸ್ಥೆಗಳಿಗೂ ಭಾರತದಲ್ಲಿ ಕಟ್ಟುನಿಟ್ಟಾದ ನಿಯಮಗಳಿವೆ:
 
-**February 2025 R B I A I Circular** banks aur NBFCs ke operations mein A I systems use ke liye operational principles establish karta hai:
+1. **ವೈಯಕ್ತಿಕ ಡೇಟಾ ಬಳಸುವ ಪ್ರತಿಯೊಂದು ಸಂಸ್ಥೆಗೂ:**  
+D P D P Act 2023 ಕಡ್ಡಾಯವಾಗಿ ಅನ್ವಯಿಸುತ್ತದೆ. ಆಸ್ಪತ್ರೆ, ಶಾಲೆ, ಇ-ಕಾಮರ್ಸ್ ಅಥವಾ ಆಟೋಮೊಬೈಲ್ — ಗ್ರಾಹಕರ ಡೇಟಾ ಬಳಸುವ ಪ್ರತಿಯೊಬ್ಬರೂ ಸಮ್ಮತಿ ಪಡೆಯಬೇಕು ಮತ್ತು ಭದ್ರತೆ ಒದಗಿಸಬೇಕು.
+2. **ಚಾಟ್‌ಬಾಟ್ ಬಳಸುವ ಎಲ್ಲರಿಗೂ:**  
+MeitY ಮಾರ್ಗಸೂಚಿಗಳು ಅನ್ವಯಿಸುತ್ತವೆ — ಯಾವುದೇ ಪಕ್ಷಪಾತದ ಅಥವಾ ದ್ವೇಷಪೂರಿತ ಕಂಟೆಂಟ್ ಇರಬಾರದು.
+3. **ನಿರ್ದಿಷ್ಟ ವಲಯಗಳು:**
+- ಆರೋಗ್ಯ ವಲಯ: ಮೆಡಿಕಲ್ ಕೌನ್ಸಿಲ್ ಮತ್ತು ಡಿಜಿಟಲ್ ಹೆಲ್ತ್ ಮಾರ್ಗಸೂಚಿಗಳು.
+- ವಿಮಾ ವಲಯ: I R D A I ನ ಸೈಬರ್ ಸೆಕ್ಯುರಿಟಿ ನಿಯಮಗಳು.
+- ಶಿಕ್ಷಣ ವಲಯ: ಯುಜಿಸಿ (UGC) ಯ ನೈತಿಕ A I ಮಾರ್ಗಸೂಚಿಗಳು.
 
-1. **Model Risk Management:** Banks ko A I models ka governance aur risk management karna chahiye — model development, validation, aur monitoring. Models accurate hain, explainable hain, aur monitored hain.
-2. **Human Oversight:** Credit decisions mein human oversight chahiye. A I recommendations pe human review chahiye, human override authority chahiye, aur human accountability chahiye.
-3. **Data Governance:** A I training data quality aur governance chahiye — data provenance, data quality assurance, aur demographic bias mitigation.
-4. **Transparency and Documentation:** A I systems documentation chahiye — model documentation, decision logic, aur performance monitoring.
-5. **Cybersecurity:** A I systems cybersecurity chahiye — model security, data protection, aur operational resilience.
-
-**November 2024 R B I A I Circular** banks aur NBFCs ke operations mein A I systems use ke operational risks address karta hai:
-
-1. **Excessive Reliance on A I:** Banks ensure karna chahiye ki A I systems pe excessive reliance na ho. A I errors lead to major financial harm ho sakte hain.
-2. **Lack of Understanding of A I Mechanics:** Model mechanics ko samajhna zaroori hai — "black box" models nahi, explainable A I pe emphasis.
-3. **Poor Model Monitoring:** A I models performance monitoring continuous hona chahiye. Model drift, demographic bias, aur unexpected behaviour detect karne ke liye monitoring.
-
-Practical implication yahan hai: agar aap banking sector mein A I deploy kar rahe hain, toh R B I circulars mandatory hain. Aapke paas human oversight policies honi chahiye, data governance framework hona chahiye, documentation honi chahiye, aur continuous monitoring hona chahiye. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo R B I ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
+ಕ್ವಿಂಟುಪಲ್ ಚೌಕಟ್ಟಿನ ವಿಶೇಷತೆಯೆಂದರೆ — ಇದು ಯಾವುದೇ ವಲಯದ ನಿಯಮಗಳಿಗೂ ಸಲೀಸಾಗಿ ಹೊಂದಿಕೊಳ್ಳುವ ಏಕೀಕೃತ ಆರ್ಕಿಟೆಕ್ಚರ್ ಅನ್ನು ನೀಡುತ್ತದೆ!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "S E B I A I guidelines kya hain? Hum kaun se sectors ke liye compliance map kare?"
-> **Purpose:** S E B I A I guidelines ke requirements samjhao.
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಭಾರತವು ಪ್ರತ್ಯೇಕ A I ಕಾಯ್ದೆಯನ್ನು ತರುತ್ತಿದೆಯೇ? ಮುಂದೇನು ಬರಲಿದೆ?"  
+> **ಉದ್ದೇಶ:** ಭಾರತದ A I ಗವರ್ನೆನ್ಸ್‌ನ ಭವಿಷ್ಯದ ಹೆಜ್ಜೆಗಳು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-S E B I A I guidelines investment advisors, brokers, aur market infrastructure providers ke liye mandatory operational guidelines hain, jo January 2025 mein issue kiye gaye the. Yeh guidelines securities markets mein A I use ke operational principles establish karti hain. Hum iske liye teen concrete examples de sakte hain:
+ಭಾರತವು ಯುರೋಪಿನಂತೆ ಒಂದೇ ಕಠಿಣ ಕಾನೂನನ್ನು ತರುವ ಬದಲು ಈ ಕೆಳಗಿನ ಪ್ರಾಯೋಗಿಕ ಹೆಜ್ಜೆಗಳನ್ನು ಇಡುತ್ತಿದೆ:
 
-**Example 1 — Investment Advisor.** Ek investment advisor robo-advisory platform operate kar raha hai. S E B I A I guidelines ke under, advisor ensure karegi: client recommendations A I-generated hai, lekin unme human oversight hai. Suitability assessment framework hai — recommendations suitability check ke through pass hoti hain. Documentation hai — model logic, data sources, aur limitations. Clients ko inform kiya gaya hai ki recommendations A I-generated hai, aur unme human oversight hai.
+1. **ಇಂಡಿಯಾ A I ಮಿಷನ್ (IndiaAI Mission):** 10,397 ಕೋಟಿ ರೂಪಾಯಿಗಳ ಬಜೆಟ್‌ನೊಂದಿಗೆ ದೇಶೀಯ ಕಂಪ್ಯೂಟಿಂಗ್ ಇನ್‌ಫ್ರಾಸ್ಟ್ರಕ್ಚರ್ ಮತ್ತು ಜವಾಬ್ದಾರಿಯುತ A I ಅಭಿವೃದ್ಧಿ.
+2. **A I ಸುರಕ್ಷತಾ ಸಂಸ್ಥೆ (AI Safety Institute):** ಯುಕೆ ಮತ್ತು ಅಮೆರಿಕಾದ ಮಾದರಿಯಲ್ಲಿ ಭಾರತದಲ್ಲೂ A I ಸುರಕ್ಷತಾ ಸಂಸ್ಥೆ ಸ್ಥಾಪನೆ — ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳು ಮತ್ತು ಮೌಲ್ಯಮಾಪನ.
+3. **ವಲಯವಾರು ವಿಸ್ತೃತ ನಿಯಮಗಳು:** R B I ಬ್ಯಾಂಕುಗಳಿಗಾಗಿ ಮತ್ತು S E B I ಶೇರು ಮಾರುಕಟ್ಟೆಗಾಗಿ ಮತ್ತಷ್ಟು ಆಳವಾದ A I ಗವರ್ನೆನ್ಸ್ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಹೊರತರಲಿವೆ.
+4. **D P D P Act ನಿಯಮಗಳ ಅನುಷ್ಠಾನ:** ನಿಯಮಗಳು ಅಂತಿಮಗೊಂಡಂತೆ ದಂಡ ವಿಧಿಸುವ ಪ್ರಕ್ರಿಯೆ ಬಿಗಿಯಾಗಲಿದೆ.
 
-**Example 2 — Stock Broker.** Ek stock broker A I trading recommendations provide kar raha hai. S E B I A I guidelines ke under, broker ensure karegi: recommendations A I-generated hai, lekin unme human oversight hai. Suitability assessment framework hai — recommendations client risk profile ke against check hoti hain. Documentation hai — model logic, data sources, aur limitations. Clients ko inform kiya gaya hai ki recommendations A I-generated hai, aur unme human oversight hai.
-
-**Example 3 — Market Infrastructure Provider.** Ek stock exchange A I surveillance systems operate kar raha hai. S E B I A I guidelines ke under, exchange ensure karegi: A I surveillance systems accurate hain, monitored hain, aur documented hain. Human oversight hai — false positives ke review ke liye. Documentation hai — model logic, data sources, aur limitations.
-
-Pattern: S E B I A I guidelines chaar components ke through operate karti hai — client recommendations, suitability assessment, documentation, aur transparency. Har component specific activities ke through pura hota hai. Har activity specific evidence ke through document hota hai. Yeh sirf compliance exercise nahi hai — yeh effective A I governance ka operational foundation hai, jo S E B I ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
+ಭಾರತವು ಕಠಿಣ ನಿರ್ಬಂಧಗಳನ್ನು ಹೇರಿ ನಾವೀನ್ಯತೆಯನ್ನು ನಿಲ್ಲಿಸಲು ಬಯಸುವುದಿಲ್ಲ, ಬದಲಿಗೆ ವಲಯ-ಆಧಾರಿತ ಜವಾಬ್ದಾರಿಯುತ ಬೆಳವಣಿಗೆಯನ್ನು ಉತ್ತೇಜಿಸುತ್ತಿದೆ!
 
 ---
 
@@ -224,9 +170,9 @@ Pattern: S E B I A I guidelines chaar components ke through operate karti hai �
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "NSCIZ Policy kya hai? R B I A I circulars se kya difference hai?" | "NSCIZ Policy 2025 — The Integrated Framework" ke baad — "R B I A I Circulars — Banking Sector" se pehle | Alt 1: Analogy |
-| 2 | "R B I A I circulars kya hain? Banks kaun se A I systems use kar sakte hain?" | "R B I A I Circulars — Banking Sector" ke baad — "S E B I A I Guidelines — Securities Markets" se pehle | Alt 2: ELI5 |
-| 3 | "S E B I A I guidelines kya hain? Hum kaun se sectors ke liye compliance map kare?" | "S E B I A I Guidelines — Securities Markets" ke baad — "Other Sectoral Regulators — I R D A I, and Beyond" se pehle | Alt 3: Examples |
+| 1 | "ಭಾರತದ ವಲಯ ಮಾದರಿ ಮತ್ತು ಯುರೋಪಿಯನ್ ಯೂನಿಯನ್ ಮಾದರಿಯ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು? ಯಾವುದು ಉತ್ತಮ?" | After ವಲಯ-ಆಧಾರಿತ ಮಾದರಿ — before ಕೇಸ್ ಸ್ಟಡಿ | Alt 1: Analogy |
+| 2 | "ಹಣಕಾಸು ರಂಗವಲ್ಲದ ಇತರ ಕ್ಷೇತ್ರಗಳಿಗೆ ಭಾರತದಲ್ಲಿ ಯಾವ ನಿಯಮಗಳು ಅನ್ವಯಿಸುತ್ತವೆ?" | After ಕೇಸ್ ಸ್ಟಡಿ — before ಭಾರತದ ಜಾಗತಿಕ ಹೋಲಿಕೆ | Alt 2: ELI5 |
+| 3 | "ಭಾರತವು ಪ್ರತ್ಯೇಕ A I ಕಾಯ್ದೆಯನ್ನು ತರುತ್ತಿದೆಯೇ? ಮುಂದೇನು ಬರಲಿದೆ?" | After ಭಾರತದ ಜಾಗತಿಕ ಹೋಲಿಕೆ — before ಕ್ಯಾಪ್‌ಸ್ಟೋನ್ ಕೊಡುಗೆ | Alt 3: Examples |
 
 ---
 
@@ -234,4 +180,4 @@ Pattern: S E B I A I guidelines chaar components ke through operate karti hai �
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

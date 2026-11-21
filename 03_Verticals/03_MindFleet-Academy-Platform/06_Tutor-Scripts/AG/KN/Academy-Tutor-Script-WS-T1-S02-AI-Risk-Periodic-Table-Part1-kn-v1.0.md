@@ -19,214 +19,198 @@ recommended_voice: kn-IN-SapnaNeural (Female) / kn-IN-GaganNeural (Male)
 
 # Tutor Script — WS-T1-S02: The A I Risk Periodic Table, Part 1 (Kannada)
 
-> **ಈ ஸ்கிரிப் ಏನು செய்கிறது:** Session 2 கருத்துக்களை உரையாடல் முறையில் கற்பிக்கும் குரல் ஆசிரியர் ஸ்கிரிப் — A I Risk Periodic Table-இன் முதல் ನಾನುகு categories (Strategic, Governance, Data, Model).
+> **ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಏನು ಮಾಡುತ್ತದೆ:** Session 2 ಪರಿಕಲ್ಪನೆಗಳನ್ನು ಸಂಭಾಷಣಾ ಶೈಲಿಯಲ್ಲಿ ಬೋಧಿಸುವ ವಾಯ್ಸ್ ಟ್ಯೂಟರ್ ಸ್ಕ್ರಿಪ್ಟ್ — A I Risk Periodic Table ನ ಮೊದಲ ನಾಲ್ಕು ವರ್ಗಗಳು (Strategic, Governance, Data, Model).
 >
-> **பயன்படுத்தும் முறை:** Main script ಪ್ರಮುಖ கற்பித்தல். Alternatives ನನ್ನபது பிரிவு புள்ளிகளில் தூண்டப்படுகின்றன.
+> **ಬಳಕೆಯ ವಿಧಾನ:** ಮುಖ್ಯ ಸ್ಕ್ರಿಪ್ಟ್ ಪ್ರಾಥಮಿಕ ಬೋಧನೆಯಾಗಿದೆ. ವಿದ್ಯಾರ್ಥಿಗೆ ಪರಿಕಲ್ಪನೆಯನ್ನು ಬೇರೆ ಕೋನದಲ್ಲಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಬ್ರಾಂಚಿಂಗ್ ಪಾಯಿಂಟ್‌ಗಳಲ್ಲಿ ಆಲ್ಟರ್ನೇಟಿವ್‌ಗಳನ್ನು ನೀಡಲಾಗಿದೆ.
 
 ---
 
 ## MAIN SCRIPT
 
-### ಆರಂಭ — A I தோல்வி செய்தித்தாள்
+### ಆರಂಭ — A I ವೈಫಲ್ಯಗಳ ಮುಖ್ಯಾಂಶಗಳು
 
-சில ನೈಜ headlines-ல தொடங்குகிறேன். Amazon தனது A I recruiting tool ಅನ್ನು scrap செய்தது, அது women-க்கு எதிராக bias காட்டியது பிறகு. Air India chatbot thousands of passengers-க்கு wrong refund advice கொடுத்தது. UK Post Office-இன் IT system wrongly 700 postal workers ಅನ್ನು fraud ನನ್ನறு குற்றம் சாட்டியது. Twitter-இன் image-cropping algorithm consistently Black faces crop out செய்தது.
+ಕೆಲವು ನೈಜ ಮುಖ್ಯಾಂಶಗಳೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸೋಣ. ಅಮೆಜಾನ್ ತನ್ನ A I ನೇಮಕಾತಿ ಟೂಲ್ ಮಹಿಳೆಯರ ವಿರುದ್ಧ ಪಕ್ಷಪಾತ ತೋರಿಸಿದ ನಂತರ ಅದನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ರದ್ದುಗೊಳಿಸಿತು. ಏರ್ ಇಂಡಿಯಾದ ಚಾಟ್‌ಬಾಟ್ ಸಾವಿರಾರು ಪ್ರಯಾಣಿಕರಿಗೆ ತಪ್ಪು ಮರುಪಾವತಿ ಸಲಹೆಗಳನ್ನು ನೀಡಿತು. ಯುಕೆ ಪೋಸ್ಟ್ ಆಫೀಸ್‌ನ ಐಟಿ ಸಿಸ್ಟಮ್ 700 ಕ್ಕೂ ಹೆಚ್ಚು ಅಂಚೆ ನೌಕರರನ್ನು ವಂಚಕರೆಂದು ತಪ್ಪಾಗಿ ದೂಷಿಸಿತು. ಟ್ವಿಟರ್‌ನ ಇಮೇಜ್-ಕ್ರಾಪಿಂಗ್ ಅಲ್ಗಾರಿದಮ್ ಕಪ್ಪು ಮುಖಗಳನ್ನು ಸತತವಾಗಿ ಹೊರಗಿಟ್ಟಿತು.
 
-இவை ನೈಜ ವೈಫಲ್ಯகள். ನೈಜ நிறுவனங்கள். ನೈಜ மக்களுக்கு ನೈಜ தீங்கு. அவற்றில் பெரும்பாலானவர்கள் — ಈ கதைகளை cover ಮಾಡಲುும் journalists உட்பட — *ஏன்* நடந்தது ನನ್ನறு ஒருபோதும் விளக்கவில்லை. அவர்கள் *ಏನು* நடந்தது ನನ್ನறு மட்டுமே விளக்குகிறார்கள். ಈ session-இன் முடிவில், ஒவ்வொன்றின் பின்னால் உள்ள risk category ಅನ್ನು பெயரிடவும், ಯಾವ governance architecture அதை தடுத்திருக்கும் ನನ್ನறு சொல்லவும் முடியும்.
+ಇವು ಕೇವಲ ಊಹೆಗಳಲ್ಲ; ನೈಜ ವೈಫಲ್ಯಗಳು, ನೈಜ ಕಂಪನಿಗಳು, ಮತ್ತು ನೈಜ ಜನರಿಗೆ ಆದ ಹಾನಿಗಳು. ಈ ಸುದ್ದಿಯನ್ನು ವರದಿ ಮಾಡಿದ ಪತ್ರಕರ್ತರು ಸೇರಿದಂತೆ ಹೆಚ್ಚಿನ ಜನರು ಇದು *ಏಕೆ* ಸಂಭವಿಸಿತು ಎಂದು ಎಂದಿಗೂ ವಿವರಿಸಲಿಲ್ಲ. ಅವರು ಕೇವಲ *ಏನು* ಆಯಿತು ಎಂದು ಮಾತ್ರ ಹೇಳಿದರು. ಈ ಅವಧಿಯ ಅಂತ್ಯದ ವೇಳೆಗೆ, ಇವುಗಳ ಹಿಂದಿನ ಅಪಾಯದ ವರ್ಗವನ್ನು ಹೆಸರಿಸಲು ಮತ್ತು ಯಾವ ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಇದನ್ನು ತಡೆಯಬಹುದಿತ್ತು ಎಂದು ಹೇಳಲು ನೀವು ಶಕ್ತರಾಗುತ್ತೀರಿ.
 
-[BRANCH: "ஏன் இவ்வளவு categories? Hallucination மற்றும் bias தானே?"]
+[BRANCH: "ಏಕಿಷ್ಟು ವರ್ಗಗಳು? ಕೇವಲ ಭ್ರಮೆ (Hallucination) ಮತ್ತು ಪಕ್ಷಪಾತ (Bias) ಸಾಕಾಗುವುದಿಲ್ಲವೇ?"]
 → Alternative 1: Analogy
 
-### A I Risk Periodic Table ನನ್ನறால் ಏನು?
+### A I ರಿಸ್ಕ್ ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಎಂದರೇನು?
 
-மக்கள் A I risks பற்றி பேசும்போது, அவர்கள் வழக்கமாக இரண்டு விஷயங்களை பெயரிடுகிறார்கள்: hallucination — A I things ರಚಿಸಲುுகிறது — மற்றும் bias — A I unfairly discriminate செய்கிறது. அவை ನೈಜ ರಿಸ್ಕ್குகள். அவை practice-ல் மற்றும் regulators-ல identifies செய்யப்பட்ட 40ಕ್ಕೂ ಹೆಚ್ಚು enterprise A I ರಿಸ್ಕ್குகளில் இரண்டு மட்டுமே.
+ಜನರು A I ಅಪಾಯಗಳ ಬಗ್ಗೆ ಮಾತನಾಡುವಾಗ ಸಾಮಾನ್ಯವಾಗಿ ಎರಡು ವಿಷಯಗಳನ್ನು ಹೆಸರಿಸುತ್ತಾರೆ: ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ — ಅಂದರೆ A I ಇಲ್ಲದ ವಿಷಯಗಳನ್ನು ಸೃಷ್ಟಿಸುವುದು, ಮತ್ತು ಬಯಾಸ್ — ಅಂದರೆ A I ಅನ್ಯಾಯವಾಗಿ ತಾರತಮ್ಯ ಮಾಡುವುದು. ಅವು ನೈಜ ಅಪಾಯಗಳೇ ಹೌದು. ಆದರೆ ವೃತ್ತಿಪರರು ಮತ್ತು ನಿಯಂತ್ರಕರು ಗುರುತಿಸಿರುವ 40 ಕ್ಕೂ ಹೆಚ್ಚು ಎಂಟರ್‌ಪ್ರೈಸ್ A I ಅಪಾಯಗಳಲ್ಲಿ ಅವು ಕೇವಲ ಎರಡು ಮಾತ್ರ.
 
-Hallucination மற்றும் bias மட்டும் பெயரிடுவது ஒரு மருத்துவரைப் போல, அவர் இரண்டு diagnosis மட்டுமே அறிந்திருக்கிறார். ஒரு மருத்துவர் *"infection"* மற்றும் *"injury"* மட்டுமே அறிந்திருந்தால், பெரும்பாலான நோய்களை misdiagnose செய்வார். ஒரு A I governance practitioner *"hallucination"* மற்றும் *"bias"* மட்டுமே அறிந்திருந்தால், தவற நடக்கக்ಸಹியவற்றில் பெரும்பாலானவற்றை miss செய்வார்.
+ಕೇವಲ ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ ಮತ್ತು ಬಯಾಸ್ ಮಾತ್ರ ತಿಳಿದಿರುವುದು ಕೇವಲ ಎರಡು ರೋಗನಿರ್ಣಯಗಳನ್ನು ಮಾತ್ರ ತಿಳಿದಿರುವ ವೈದ್ಯನಂತೆ. ಒಬ್ಬ ವೈದ್ಯನಿಗೆ ಕೇವಲ *"ಸೋಂಕು"* ಮತ್ತು *"ಗಾಯ"* ಮಾತ್ರ ತಿಳಿದಿದ್ದರೆ, ಆತ ಹೆಚ್ಚಿನ ರೋಗಿಗಳಿಗೆ ತಪ್ಪು ಚಿಕಿತ್ಸೆ ನೀಡುತ್ತಾನೆ. ಒಬ್ಬ A I ಗವರ್ನೆನ್ಸ್ ವೃತ್ತಿಪರನಿಗೆ ಕೇವಲ ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ ಮತ್ತು ಬಯಾಸ್ ಮಾತ್ರ ತಿಳಿದಿದ್ದರೆ, ಆತ ಸಿಸ್ಟಮ್‌ನಲ್ಲಿ ತಪ್ಪಾಗಬಹುದಾದ ಹೆಚ್ಚಿನ ಅಪಾಯಗಳನ್ನು ಕಡೆಗಣಿಸುತ್ತಾನೆ.
 
-A I Risk Periodic Table உங்களுக்கு முழுமையான vocabulary கொடுக்க உள்ளது — 40ಕ್ಕೂ ಹೆಚ್ಚು ರಿಸ್ಕ್குகள், 8 categories-ல் organized, 5 severity levels-ல். இது Quintuple Technology-ஆல் உருவாக்கப்பட்ட அசல் ஃப்ரேம்வொர்க், production-ல் A I சிஸ்டங்களை deploy செய்வதில் இருந்து நேரடி அனுபவத்திலிருந்து built — textbook-ல் இருந்து pull செய்யப்படவில்லை.
+A I Risk Periodic Table ನಿಮಗೆ ಸಂಪೂರ್ಣ ಶಬ್ದಕೋಶವನ್ನು ನೀಡುತ್ತದೆ — 40 ಕ್ಕೂ ಹೆಚ್ಚು ನಿರ್ದಿಷ್ಟ ಅಪಾಯಗಳು, 8 ವರ್ಗಗಳಲ್ಲಿ, 5 ತೀವ್ರತೆಯ ಮಟ್ಟಗಳಲ್ಲಿ ಸಂಘಟಿತವಾಗಿವೆ. ಇದು ಕ್ವಿಂಟುಪಲ್ ಟೆಕ್ನಾಲಜಿ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಮೂಲ ಚೌಕಟ್ಟು, ಪ್ರೊಡಕ್ಷನ್‌ನಲ್ಲಿ A I ಸಿಸ್ಟಮ್‌ಗಳನ್ನು ನಿಯೋಜಿಸಿದ ನೇರ ಅನುಭವದಿಂದ ನಿರ್ಮಿಸಲಾಗಿದೆ.
 
-இது எப்படி வேலை செய்கிறது ನನ್ನறு பார்ப்போம். டேபிளில் மூன்று dimensions ಇವೆ:
+ಇದು ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂದು ನೋಡೋಣ. ಈ ಟೇಬಲ್‌ಗೆ ಮೂರು ಆಯಾಮಗಳಿವೆ:
 
-**Categories** — 8 risk categories, ஒவ்வொன்றும் A I சிஸ்டம் ವೈಫಲ್ಯயின் வெவ்வேறு aspect ஐ குறிக்கிறது. ಈ session முதல் ನಾನುகை cover செய்கிறது. ಮುಂದಿನ session மீதமுள்ள ನಾನುகை cover செய்கிறது.
+**ವರ್ಗಗಳು (Categories)** — 8 ಅಪಾಯದ ವರ್ಗಗಳು, ಪ್ರತಿಯೊಂದೂ A I ಸಿಸ್ಟಮ್ ವೈಫಲ್ಯದ ವಿಭಿನ್ನ ಅಂಶವನ್ನು ಪ್ರತಿನಿಧಿಸುತ್ತದೆ. ಈ ಅವಧಿಯು ಮೊದಲ ನಾಲ್ಕನ್ನು ಒಳಗೊಂಡಿದೆ. ಮುಂದಿನ ಅವಧಿಯು ಉಳಿದ ನಾಲ್ಕನ್ನು ವಿವರಿಸುತ್ತದೆ.
 
-**Elements** — ஒவ்வொரு category-இலும் specific risks ಇವೆ, chemistry periodic table-ல் elements போல. ஒவ்வொரு ರಿಸ್ಕ್கிலும் category code, name, description, மற்றும் typical consequence ಇವೆ.
+**ಅಂಶಗಳು (Elements)** — ರಸಾಯನಶಾಸ್ತ್ರದ ಆವರ್ತಕ ಕೋಷ್ಟಕದ ಅಂಶಗಳಂತೆ, ಪ್ರತಿಯೊಂದು ವರ್ಗದಲ್ಲೂ ನಿರ್ದಿಷ್ಟ ಅಪಾಯಗಳಿವೆ. ಪ್ರತಿಯೊಂದು ಅಪಾಯಕ್ಕೂ ವರ್ಗ ಕೋಡ್, ಹೆಸರು, ವಿವರಣೆ ಮತ್ತು ಸಾಮಾನ್ಯ ಪರಿಣಾಮವಿರುತ್ತದೆ.
 
-**Severity levels** — ஒவ்வொரு ರಿಸ್ಕ್கும் ஐந்து levels-ல் ஒன்றில் assessed செய்யப்படுகிறது, Minimal (Level 1) முதல் Critical (Level 5) வரை. ஒரு Level 5 ரிஸ்க் ಆ organisation ಅನ್ನು destroy செய்யலாம் அல்லது catastrophic harm ஏற்படுத்தலாம். ஒரு Level 1 ரிஸ்க் standard controls-உடன் manageable ஆகும்.
+**ತೀವ್ರತೆಯ ಮಟ್ಟಗಳು (Severity levels)** — ಪ್ರತಿಯೊಂದು ಅಪಾಯವನ್ನು ಕನಿಷ್ಠ (ಹಂತ 1) ರಿಂದ ನಿರ್ಣಾಯಕ (ಹಂತ 5) ವರೆಗಿನ ಐದು ಹಂತಗಳಲ್ಲಿ ಮೌಲ್ಯಮಾಪನ ಮಾಡಲಾಗುತ್ತದೆ. ಹಂತ 5 ರ ಅಪಾಯವು ಸಂಸ್ಥೆಯನ್ನು ನಾಶಪಡಿಸಬಹುದು ಅಥವಾ ದುರಂತ ಹಾನಿಯನ್ನುಂಟುಮಾಡಬಹುದು. ಹಂತ 1 ರ ಅಪಾಯವನ್ನು ಪ್ರಮಾಣಿತ ನಿಯಂತ್ರಣಗಳೊಂದಿಗೆ ನಿರ್ವಹಿಸಬಹುದು.
 
-ஒரு governance practitioner A I deployment assess ಮಾಡುವபோது, அவர் தொடர்புடைய categories வழியாக செல்கிறார், ಯಾವ specific risks apply ಮಾಡುತ್ತವೆ ನನ್ನறு identify செய்கிறார், மற்றும் ஒவ்வொன்றிற்கும் severity level assign செய்கிறார். output **risk register** ஆகும் — governance architecture-இன் அடித்தளமாக மாறும் ஒரு document.
+ಒಬ್ಬ ಗವರ್ನೆನ್ಸ್ ವೃತ್ತಿಪರನು A I ಸಿಸ್ಟಮ್ ಅನ್ನು ಪರಿಶೀಲಿಸುವಾಗ, ಅವರು ಸಂಬಂಧಿತ ವರ್ಗಗಳ ಮೂಲಕ ಸಾಗಿ, ಯಾವ ನಿರ್ದಿಷ್ಟ ಅಪಾಯಗಳು ಅನ್ವಯಿಸುತ್ತವೆ ಎಂದು ಗುರುತಿಸಿ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ತೀವ್ರತೆಯ ಮಟ್ಟವನ್ನು ನಿಯೋಜಿಸುತ್ತಾರೆ. ಇದರ ಫಲಿತಾಂಶವೇ **ರಿಸ್ಕ್ ರಿಜಿಸ್ಟರ್ (Risk register)** — ಇದು ಗವರ್ನೆನ್ಸ್ ಆರ್ಕಿಟೆಕ್ಚರ್‌ನ ಅಡಿಪಾಯವಾಗುತ್ತದೆ.
 
-இப்போது முதல் ನಾನುகு categories வழியாக உங்களை அழைத்துச் செல்கிறேன்.
+ಈಗ ಮೊದಲ ನಾಲ್ಕು ವರ್ಗಗಳನ್ನು ವಿವರವಾಗಿ ನೋಡೋಣ.
 
-### Category 1 — Strategic Risk
+### ವರ್ಗ 1 — ಕಾರ್ಯತಂತ್ರದ ಅಪಾಯ (Strategic Risk)
 
-Strategic Risk business model, competitive position, market relevance, மற்றும் strategic optionality ஆகியவற்றிலிருந்து A I deployment-ஆல் ஏற்படும் ರಿಸ್ಕ್குகளை capture செய்கிறது. ಈ ರಿಸ್ಕ್குகள் operational risks ಅನ್ನು விட நீண்ட time horizons-ல் operate ಮಾಡುತ್ತವೆ, ஆனால் பெரிய consequences ಇವೆ. அவை board மற்றும் C E O level-ல் owned ஆகும்.
+A I ನಿಯೋಜನೆಯಿಂದಾಗಿ ವ್ಯವಹಾರ ಮಾದರಿ, ಮಾರುಕಟ್ಟೆ ಸ್ಪರ್ಧಾತ್ಮಕತೆ ಮತ್ತು ಕಾರ್ಯತಂತ್ರದ ಆಯ್ಕೆಗಳಿಗೆ ಉಂಟಾಗುವ ಅಪಾಯಗಳನ್ನು ಇದು ಒಳಗೊಳ್ಳುತ್ತದೆ. ಇವು ಬೋರ್ಡ್ ಮತ್ತು C E O ಮಟ್ಟದಲ್ಲಿ ನಿರ್ವಹಿಸಲ್ಪಡುತ್ತವೆ.
 
-ஐந்து strategic risks ಇವೆ:
+ಐದು ಪ್ರಮುಖ ಕಾರ್ಯತಂತ್ರದ ಅಪಾಯಗಳು:
 
-**R-C1-S1 — A I Brand Dilution.** A I deployment A I-powered competitors-இலிருந்து organisation ಅನ್ನು indistinguishable ஆக்குவதன் மூலம் brand differentiation ಅನ್ನು அரிக்கிறது. ஒவ்வொரு நிறுவனமும் similar A I tools பயன்படுத்தினால், உங்கள் brand அதன் distinctive edge இழக்கிறது. Severity: Minimal to Moderate.
+**R-C1-S1 — A I ಬ್ರ್ಯಾಂಡ್ ದುರ್ಬಲಗೊಳ್ಳುವಿಕೆ (Brand Dilution).** A I ಬಳಕೆಯು ಸ್ಪರ್ಧಿಗಳಂತೆಯೇ ಇರುವುದರಿಂದ ಕಂಪನಿಯ ಬ್ರ್ಯಾಂಡ್‌ನ ವಿಶಿಷ್ಟತೆ ಕಳೆದುಹೋಗುವುದು.
 
-**R-C1-S2 — Competitive Asymmetry.** Competitors A I ಅನ್ನು வேகமாக அல்லது அதிக effective ஆக deploy ಮಾಡುತ್ತವೆ, உங்கள் competitive position ಅನ್ನು அரிக்கின்றன. A I மோசமானது ಅಲ್ಲ — உங்கள் competitor-இன் A I சிறந்தது. Severity: Moderate to Significant.
+**R-C1-S2 — ಸ್ಪರ್ಧಾತ್ಮಕ ಅಸಮಾನತೆ (Competitive Asymmetry).** ಪ್ರತಿಸ್ಪರ್ಧಿಗಳು ನಿಮಗಿಂತ ವೇಗವಾಗಿ ಅಥವಾ ಹೆಚ್ಚು ಪರಿಣಾಮಕಾರಿಯಾಗಿ A I ಅನ್ನು ನಿಯೋಜಿಸಿ ನಿಮ್ಮ ಮಾರುಕಟ್ಟೆ ಪಾಲನ್ನು ಕಸಿದುಕೊಳ್ಳುವುದು.
 
-**R-C1-S3 — Strategic Lock-In.** Organisation ஒரு ஒற்றை A I vendor அல்லது platform ಅನ್ನು high switching costs-உடன் சார்ந்து இருக்கிறது. நீங்கள் lock-in ஆன பிறகு, நீங்கள் எளிதாக மாற முடியாது — அதாவது vendor உங்கள் strategic direction ಅನ್ನು கட்டுப்படுத்துகிறது. Severity: Significant to High.
+**R-C1-S3 — ಸ್ಟ್ರಾಟೆಜಿಕ್ ಲಾಕ್-ಇನ್ (Strategic Lock-In).** ಕಂಪನಿಯು ನಿರ್ದಿಷ್ಟ ವೆಂಡರ್ ಅಥವಾ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಮೇಲೆ ಅತಿಯಾಗಿ ಅವಲಂಬಿತವಾಗುವುದು. ವೆಂಡರ್ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗದ ಸ್ಥಿತಿ.
 
-**R-C1-S4 — Business Model Obsolescence.** Organisation-இன் core business model competitors அல்லது new entrants-ஆல் deploy செய்யப்பட்ட A I capabilities-ஆல் fundamentally disrupted ஆகிறது. 2010-ல் ஒரு traditional bookstore chain பற்றி யோசித்துப் பாருங்கள் — Amazon-இன் A I-driven recommendation engine மற்றும் logistics optimisation catastrophic disruption ஏற்படுத்தியது. Operational A I deployment structurally obsolete ஆன business model ಅನ್ನು save ಮಾಡಲು முடியாது. Severity: High to Critical.
+**R-C1-S4 — ವ್ಯವಹಾರ ಮಾದರಿಯ ಅಪ್ರಸ್ತುತತೆ (Business Model Obsolescence).** A I ತಂತ್ರಜ್ಞಾನದಿಂದಾಗಿ ಇಡೀ ವ್ಯಾಪಾರ ಮಾದರಿಯೇ ಕಾಲಹರಣವಾಗುವುದು. ಉದಾಹರಣೆಗೆ, 2010 ರಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಪುಸ್ತಕದಂಗಡಿಗಳ ಎದುರು ಅಮೆಜಾನ್‌ನ A I ಶಿಫಾರಸು ಎಂಜಿನ್ ಸೃಷ್ಟಿಸಿದ ಕ್ರಾಂತಿ.
 
-**R-C1-S5 — Existential Mismatch.** Organisation A I ಅನ್ನು அதன் institutional capacity ಅನ್ನು மீறும் scale அல்லது speed-ல் deploy செய்கிறது, systemic governance failure-க்கு வழிவகுக்கிறது. Organisation A I capability ಅನ್ನು govern ಮಾಡಲು முடிந்ததை விட அதிகமாக reach செய்கிறது — மற்றும் whole system strain-க்கு உள்ளாகிறது. Severity: Critical.
+**R-C1-S5 — ಅಸ್ತಿತ್ವದ ಅಸಮತೋಲನ (Existential Mismatch).** ಕಂಪನಿಯು ತನ್ನ ಸಾಂಸ್ಥಿಕ ಸಾಮರ್ಥ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ವೇಗದಲ್ಲಿ A I ಅನ್ನು ನಿಯೋಜಿಸಿ ಇಡೀ ಸಿಸ್ಟಮ್ ಕುಸಿಯುವುದು.
 
-இங்கே R-C1-S4-க்கு ஒரு ನೈಜ production உதாரணம். 2010-ல் ஒரு traditional bookstore chain — Amazon-இன் A I-driven recommendation engine மற்றும் logistics optimisation S5 disruption ஏற்படுத்தியது. structurally obsolete ஆன business model ಅನ್ನು deploy செய்வதன் மூலம் save ಮಾಡಲು முடியாது. A I solution-இன் ஒரு பகுதியாக இருந்திருக்க வேண்டும் ஆரம்பத்திலிருந்தே.
+### ವರ್ಗ 2 — ಆಡಳಿತಾತ್ಮಕ ಅಪಾಯ (Governance Risk)
 
-### Category 2 — Governance Risk
+ನಿರ್ಧಾರ ತೆಗೆದುಕೊಳ್ಳುವ ಹಕ್ಕುಗಳು, ಹೊಣೆಗಾರಿಕೆಯ ರಚನೆಗಳು, ಆಡಿಟ್ ಸಮಗ್ರತೆ ಮತ್ತು ನಿಯಂತ್ರಕ ಸ್ಥಾನಮಾನಗಳಿಗೆ ಉಂಟಾಗುವ ಅಪಾಯಗಳು.
 
-Governance Risk organisational decision rights, accountability structures, audit integrity, மற்றும் regulatory standing ஆகியவற்றிலிருந்து ರಿಸ್ಕ್குகளை capture செய்கிறது. ಈ ರಿಸ್ಕ್குகள் structural — அவை organisation-இன் decisions எடுக்கும் திறன், accountability demonstrate ಮಾಡಲುும் திறன், அல்லது regulatory standing maintain ಮಾಡಲುும் திறனை degrade ಮಾಡುತ್ತವೆ.
+ಐದು ಆಡಳಿತಾತ್ಮಕ ಅಪಾಯಗಳು:
 
-ஐந்து governance risks:
+**R-C2-S1 — ಅನುಮೋದನೆ ಬೈಪಾಸ್ (Approval Bypass).** ಔಪಚಾರಿಕ ಅನುಮೋದನೆ ಪ್ರಕ್ರಿಯೆಯನ್ನು ತಪ್ಪಿಸಿ A I ನೇರವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದು.
 
-**R-C2-S1 — Approval Bypass.** Routine A I actions formal approval workflows ಅನ್ನು bypass ಮಾಡುತ್ತವೆ. Governance performative ஆகிறது — உங்களிடம் rules எழுத்தில் ಇವೆ, ஆனால் A I அவற்றை ignore செய்கிறது, ஏனெனில் யாரும் அவற்றை enforce செய்யவில்லை. Severity: Minimal to Moderate.
+**R-C2-S2 — ಆಡಿಟ್ ಅಂತರ (Audit Gap).** A I ತೆಗೆದುಕೊಂಡ ನಿರ್ಧಾರಗಳಿಗೆ ಸರಿಯಾದ ಆಡಿಟ್ ಟ್ರಯಲ್ ಇಲ್ಲದಿರುವುದು. ನಂತರ ಏನು ನಡೆಯಿತು ಎಂದು ಪುನರ್ನಿರ್ಮಿಸಲು ಸಾಧ್ಯವಾಗದಿರುವುದು.
 
-**R-C2-S2 — Audit Gap.** A I actions insufficient audit trail produce ಮಾಡುತ್ತವೆ — பின்னர், நீங்கள் A I ಏನು செய்தது அல்லது ஏன் ನನ್ನறு reconstruct ಮಾಡಲು முடியாது. இது மிகவும் ஆபத்தான ರಿಸ್ಕ್குகளில் ஒன்றாகும், ஏனெனில் அது தற்காலிகமாக invisible ஆக உள்ளது — too late ஆகும் வரை. Severity: Moderate to Significant.
+**R-C2-S3 — ಹೊಣೆಗಾರಿಕೆಯ ಹರಡುವಿಕೆ (Accountability Diffusion).** A I ವಿಫಲವಾದಾಗ ಯಾರನ್ನೂ ಹೊಣೆಗಾರರನ್ನಾಗಿ ಮಾಡಲು ಸಾಧ್ಯವಾಗದಿರುವುದು. ಉದಾಹರಣೆಗೆ, ಹೆಲ್ತ್‌ಕೇರ್ A I ತಪ್ಪು ಸಲಹೆ ನೀಡಿದಾಗ ವೈದ್ಯರೋ, ಆಸ್ಪತ್ರೆಯೋ, ಅಥವಾ ವೆಂಡರ್ ಹೊಣೆಗಾರರೋ ಎಂಬ ಗೊಂದಲ.
 
-**R-C2-S3 — Accountability Diffusion.** A I fail ಮಾಡುವபோது, ಯಾವ individual அல்லது function-ஐயும் தெளிவாக accountable hold ಮಾಡಲು முடியாது. Responsibility ownership-க்கு அப்பால் distributed ஆகிறது — அனைவரும் responsible, அதாவது யாரும் responsible இல்லை. இங்கே ஒரு ನೈಜ உதாரணம்: ஒரு healthcare A I diagnosis tool incorrect recommendation produce செய்கிறது. Patient-க்கு adverse outcome ஏற்படுகிறது. யார் accountable — recommendation accept செய்த radiologist, tool deploy செய்த hospital, built செய்த vendor, அல்லது output produce செய்த model? Deployment முன் clear accountability assignment இல்லாமல், accountability incident பிறகு diffuses ஆகிறது. Severity: Significant to High.
+**R-C2-S4 — ನಿಯಂತ್ರಕ ಅಸಾಮರಸ್ಯ (Regulatory Misalignment).** D P D P Act, R B I ಮಾರ್ಗಸೂಚಿಗಳು ಅಥವಾ ಜಾಗತಿಕ ನಿಯಮಗಳನ್ನು ಉಲ್ಲಂಘಿಸುವುದು.
 
-**R-C2-S4 — Regulatory Misalignment.** A I deployment regulatory requirements ಅನ್ನು violate செய்கிறது — D P D P Act, R B I, E U A I Act, sector-specific — enforcement risk-க்கு வழிவகுக்கிறது. இது technical decisions legal liabilities ஆகும் இடம். Severity: High to Critical.
+**R-C2-S5 — ಆಡಳಿತ ವ್ಯವಸ್ಥೆಯ ಕುಸಿತ (Governance System Collapse).** A I ನ ವೇಗ ಮತ್ತು ಪ್ರಮಾಣವನ್ನು ನಿಯಂತ್ರಿಸಲು ಆಡಳಿತ ವ್ಯವಸ್ಥೆಗೆ ಸಾಧ್ಯವಾಗದೆ ಸಂಪೂರ್ಣ ನಿಯಂತ್ರಣ ಕಳೆದುಕೊಳ್ಳುವುದು.
 
-**R-C2-S5 — Governance System Collapse.** A I scale governance system capacity ಅನ್ನು மீறுகிறது. Organisation meaningfully its own A I operations govern ಮಾಡಲು முடியாது — சிஸ்டம் அதை surround ಮಾಡಲುும் governance ಅನ್ನು விட வளர்ந்து விடுகிறது. Severity: Critical.
-
-[BRANCH: "ಈ அனைத்து categories-ஐயும் எப்படி track செய்வது? நினைவில் வைக்க எளிதான வழி உள்ளதா?"]
+[BRANCH: "ಈ ಎಲ್ಲಾ ವರ್ಗಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು ಹೇಗೆ? ಸುಲಭವಾದ ಮಾರ್ಗವಿದೆಯೇ?"]
 → Alternative 2: ELI5
 
-### Category 3 — Data Risk
+### ವರ್ಗ 3 — ಡೇಟಾ ಅಪಾಯ (Data Risk)
 
-Data Risk training data quality, operational data integrity, data lineage, மற்றும் data lifecycle management ஆகியவற்றிலிருந்து ஏற்படும் ರಿಸ್ಕ್குகளை capture செய்கிறது. No A I system அதன் அடியில் இருக்கும் governed data ಅನ್ನು விட வலுவானது மட்டுமே. Data risks foundational — அவை மற்ற ஒவ்வொரு category-லும் propagate ಮಾಡುತ್ತವೆ.
+ತರಬೇತಿ ಡೇಟಾದ ಗುಣಮಟ್ಟ, ಕಾರ್ಯಾಚರಣೆಯ ಡೇಟಾ ಸಮಗ್ರತೆ, ಡೇಟಾ ಲಿನಿಯೇಜ್ ಮತ್ತು ಜೀವಿತಾವಧಿ ನಿರ್ವಹಣೆಯ ಅಪಾಯಗಳು. ಸುಭದ್ರವಾದ ಡೇಟಾ ಇಲ್ಲದೆ ಯಾವುದೇ A I ಬಲವಾಗಿರಲು ಸಾಧ್ಯವಿಲ್ಲ.
 
-ஐந்து data risks:
+ಐದು ಡೇಟಾ ಅಪಾಯಗಳು:
 
-**R-C3-S1 — Data Staleness.** Operational data outdated ஆக உள்ளது, அதனால் A I decisions stale information-அடிப்படையில் அமைகின்றன. Model நன்றாக உள்ளது — அதன் கீழே உள்ள data stale ஆகிவிட்டது. Severity: Minimal to Moderate.
+**R-C3-S1 — ಡೇಟಾ ಹಳೆಯದಾಗುವುದು (Data Staleness).** ಹಳೆಯ ಮಾಹಿತಿಯ ಆಧಾರದ ಮೇಲೆ A I ತಪ್ಪು ನಿರ್ಧಾರಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುವುದು.
 
-**R-C3-S2 — Training-Production Drift.** Production data distribution training data distribution ಅನ್ನು விட diverges ஆகிறது. Model performance silently degrades — nothing crashes, சிஸ்டம் confident outputs produce செய்யத் தொடர்கிறது, ஆனால் data இது trust செய்யக்ಸಹாது. இங்கே ஒரு ನೈಜ உதாரணம்: 2019 economic data-ல் trained loan approval model, 2026-ல் deployed. Post-pandemic economic distribution training distribution ಅನ್ನು விட materially different ஆக உள்ளது. Model loans approve செய்கிறது rejected ஆக வேண்டியவை மற்றும் loans reject செய்கிறது approved ஆக வேண்டியவை — silently, ஆறு மாதங்களுக்கு யாரும் noticed ಮಾಡಲುாமல். Severity: Moderate to Significant.
+**R-C3-S2 — ಟ್ರೈನಿಂಗ್-ಪ್ರೊಡಕ್ಷನ್ ಡ್ರಿಫ್ಟ್ (Training-Production Drift).** ನೈಜ ಜಗತ್ತಿನ ಡೇಟಾ ಬದಲಾಗಿದ್ದರೂ ಮಾದರಿಯು ಹಳೆಯ ತರಬೇತಿ ಡೇಟಾದ ಆಧಾರದ ಮೇಲೆ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದು. ಉದಾಹರಣೆಗೆ, ಕೋವಿಡ್ ಪೂರ್ವದ ಆರ್ಥಿಕ ಡೇಟಾ ಮೇಲೆ ತರಬೇತಿ ಪಡೆದ ಸಾಲ ಅನುಮೋದನೆ ಮಾದರಿ 2026 ರಲ್ಲಿ ತಪ್ಪು ನಿರ್ಧಾರಗಳನ್ನು ನೀಡುವುದು.
 
-**R-C3-S3 — Data Lineage Loss.** ಯಾವ data ಯಾವ decision ಅನ್ನು influence செய்தது ನನ್ನறு trace ಮಾಡಲು முடியாது. Regulatory reporting impossible ஆகிறது, ஏனெனில் A I-இன் reasoning விளக்க முடியாது. Severity: Significant to High.
+**R-C3-S3 — ಡೇಟಾ ಲಿನಿಯೇಜ್ ನಷ್ಟ (Data Lineage Loss).** ನಿರ್ಧಾರವನ್ನು ಪ್ರಭಾವಿಸಿದ ಮೂಲ ಡೇಟಾವನ್ನು ಪತ್ತೆಹಚ್ಚಲು ಸಾಧ್ಯವಾಗದಿರುವುದು.
 
-**R-C3-S4 — Data Poisoning.** ஒரு adversarial actor malicious data ಅನ್ನು training pipeline ಗೆள் inject செய்கிறது. Model behaviour scale-ல் corrupted ஆகிறது — மற்றும் detect செய்வது கடினம், ஏனெனில் poisoned data normal ஆக தோன்றுகிறது. Severity: High to Critical.
+**R-C3-S4 — ಡೇಟಾ ಪಾಯಿಸನಿಂಗ್ (Data Poisoning).** ದುರುದ್ದೇಶಪೂರಿತ ವ್ಯಕ್ತಿಗಳು ತರಬೇತಿ ಪೈಪ್‌ಲೈನ್‌ಗೆ ಕಲುಷಿತ ಡೇಟಾವನ್ನು ಸೇರಿಸುವುದು.
 
-**R-C3-S5 — Catastrophic Data Loss.** Training data, operational data, அல்லது audit data irrecoverably lost ஆகிறது. A I system unsustainable ஆகிறது, ஏனெனில் foundation gone ஆகிறது. Severity: Critical.
+**R-C3-S5 — ದುರಂತ ಡೇಟಾ ನಷ್ಟ (Catastrophic Data Loss).** ಪ್ರಮುಖ ತರಬೇತಿ ಅಥವಾ ಆಡಿಟ್ ಡೇಟಾ ಶಾಶ್ವತವಾಗಿ ನಷ್ಟವಾಗುವುದು.
 
-Data risks-உடன் உள்ள danger silence. Nothing crashes. சிஸ்டம் data produce செய்யத் தொடர்கிறது, அது trust செய்யக்ಸಹாது.
+### ವರ್ಗ 4 — ಮಾದರಿ ಅಪಾಯ (Model Risk)
 
-[BRANCH: "Model risk ನನ್ನறால் ಏನು? Data risk-இலிருந்து அது வேறுபட்டதா?"]
+A I ಮಾದರಿಯ ನಡವಳಿಕೆ, ಅದರ ಔಟ್‌ಪುಟ್‌ಗಳು ಮತ್ತು ವೈಫಲ್ಯದ ವಿಧಾನಗಳಿಂದ ಉಂಟಾಗುವ ಅಪಾಯಗಳು. ಇದು ತಾಂತ್ರಿಕ ಜನರಿಗೆ ಹೆಚ್ಚು ಪರಿಚಿತವಾದ ವಿಭಾಗವಾಗಿದೆ.
+
+ಐದು ಮಾದರಿ ಅಪಾಯಗಳು:
+
+**R-C4-S1 — ಔಟ್‌ಪುಟ್ ಅಸಂಗತತೆ (Output Inconsistency).** ಒಂದೇ ರೀತಿಯ ಇನ್‌ಪುಟ್‌ಗಳಿಗೆ ವಿಭಿನ್ನ ಸಮಯದಲ್ಲಿ ವಿಭಿನ್ನ ತಪ್ಪು ಉತ್ತರಗಳನ್ನು ನೀಡುವುದು.
+
+**R-C4-S2 — ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ (Hallucination).** ಮಾದರಿಯು ಸುಳ್ಳು ಮಾಹಿತಿಯನ್ನು ಸಂಪೂರ್ಣ ಆತ್ಮವಿಶ್ವಾಸದಿಂದ ಸತ್ಯದಂತೆ ಪ್ರಸ್ತುತಪಡಿಸುವುದು.
+
+**R-C4-S3 — ಜನಸಂಖ್ಯಾ ಪಕ್ಷಪಾತ (Demographic Bias).** ನಿರ್ದಿಷ್ಟ ಸಮುದಾಯ ಅಥವಾ ಲಿಂಗದ ವಿರುದ್ಧ ಪಕ್ಷಪಾತದ ತೀರ್ಪುಗಳನ್ನು ನೀಡುವುದು.
+
+**R-C4-S4 — ದುರಂತ ತಪ್ಪಾದ ವರ್ಗೀಕರಣ (Catastrophic Misclassification).** ವೈದ್ಯಕೀಯ ರೋಗನಿರ್ಣಯ ಅಥವಾ ವಂಚನೆ ಪತ್ತೆಯಂತಹ ನಿರ್ಣಾಯಕ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ತಪ್ಪು ವರ್ಗೀಕರಣ ಮಾಡಿ ಪ್ರಾಣಾಪಾಯ ಅಥವಾ ಕೋಟ್ಯಂತರ ರೂಪಾಯಿ ನಷ್ಟ ಉಂಟುಮಾಡುವುದು.
+
+**R-C4-S5 — ಮಾದರಿ ಅಸಾಮರಸ್ಯ (Model Misalignment).** ಮಾದರಿಯು ಸಂಸ್ಥೆಯ ನಿಜವಾದ ಉದ್ದೇಶವನ್ನು ಮರೆತು ಕೇವಲ ಕ್ಲಿಕ್‌ಗಳು ಅಥವಾ ತಾತ್ಕಾಲಿಕ ಮೆಟ್ರಿಕ್‌ಗಳನ್ನು ಗರಿಷ್ಠಗೊಳಿಸಲು ತಪ್ಪು ದಾರಿ ಹಿಡಿಯುವುದು.
+
+[BRANCH: "ಅಪಾಯವನ್ನು ಪ್ರಾಯೋಗಿಕವಾಗಿ ವರ್ಗೀಕರಿಸುವುದು ಹೇಗೆ? ಒಂದು ಉದಾಹರಣೆ ನೀಡಿ."]
 → Alternative 3: Examples
 
-### Category 4 — Model Risk
+### ಉಪಸಂಹಾರ — ಸೆಷನ್ 3 ರ ಮೊದಲು ಯೋಚಿಸಬೇಕಾದ ವಿಷಯಗಳು
 
-Model Risk model behaviour, output quality, model integrity, மற்றும் model lifecycle management ஆகியவற்றிலிருந்து ஏற்படும் ರಿಸ್ಕ್குகளை capture செய்கிறது. Model risk the one most people think of when they hear "A I risk" — but even here, the categories are more nuanced than expected.
+ಮುಂದಿನ ಸೆಷನ್‌ಗೆ ಮುನ್ನ ಈ ಮೂರು ಪ್ರಶ್ನೆಗಳನ್ನು ಆಲೋಚಿಸಿ:
 
-ஐந்து model risks:
+1. ಗವರ್ನೆನ್ಸ್ ವಿನ್ಯಾಸದ ಮೊದಲು ಅಪಾಯದ ವರ್ಗೀಕರಣ ಏಕೆ ಅಗತ್ಯ?
+2. ಡೇಟಾ ಅಪಾಯ ಮತ್ತು ಮಾದರಿ ಅಪಾಯದ ನಡುವಿನ ವ್ಯತ್ಯಾಸವೇನು?
+3. ಮಾನವ ಮೇಲ್ವಿಚಾರಣೆಯು ಕೇವಲ ತೋರಿಕೆಯಲ್ಲ, ಅರ್ಥಪೂರ್ಣವಾಗಿದೆ ಎಂದು ತೋರಿಸುವ ಪುರಾವೆ ಯಾವುದು?
 
-**R-C4-S1 — Hallucination.** Model fabricate செய்கிறது — confident ஆனால் incorrect information produce செய்கிறது. Hallucination is not just "making things up" — it's systemic pattern where model outputs diverge from ground truth without any signal that something is wrong. Severity: Moderate to Significant.
-
-**R-C4-S2 — Bias and Discrimination.** Model decisions demographic characteristics ಅನ್ನು base செய்து unfair discrimination produce செய்கிறது. Amazon case textbook example — model historical hiring data-லிருந்து bias learn செய்தது. Severity: Significant to High.
-
-**R-C4-S3 — Model Drift.** Model-இன் behaviour time-ல் diverges ஆகிறது — not because data changed, but because the model's internal state has shifted. Severity: Moderate to Significant.
-
-**R-C4-S4 — Output Manipulation.** Adversarial input model ಅನ್ನು incorrect output produce ಮಾಡಲು manipulate செய்கிறது. Prompt injection is the classic example — attacker-இன் input model-இன் system instructions override செய்கிறது. Severity: Significant to High.
-
-**R-C4-S5 — Model Degradation.** Model-இன் performance degrades ஆகிறது — not from drift or manipulation, but from internal failure. Severity: Moderate to Significant.
-
-### The Periodic Table as a Working Tool
-
-ಈ ನಾನುகு categories ಅನ್ನು நீங்கள் எப்படி பயன்படுத்துவீர்கள்? ஒரு production scenario பார்ப்போம்.
-
-நீங்கள் ஒரு bank-ல் இருக்கிறீர்கள், credit scoring A I system ಅನ್ನು deploy ಮಾಡಲು திட்டமிட்டுள்ளீர்கள். Periodic Table வழியாக செல்லவும்:
-
-Strategic Risk — A I deployment competitive advantage அளிக்கிறதா, அல்லது brand அரிக்கிறதா? Bank-இன் existing customer relationships strategic moat, but if competitor A I better risk assessment செய்கிறது, competitive asymmetry ஏற்படலாம்.
-
-Governance Risk — approval chain clear ஆக உள்ளதா? Audit trail sufficient ஆக உள்ளதா? Who signs off? R B I IT governance requirements satisfied ஆக உள்ளனவா?
-
-Data Risk — training data representative ஆக உள்ளதா? Credit bureau data historical patterns reflect செய்கிறதா? Production data drift monitoring உள்ளதா?
-
-Model Risk — bias testing complete ஆக உள்ளதா? Model decisions explainable ஆக உள்ளனவா? Adversarial input protection உள்ளதா?
-
-ஒவ்வொரு category-இலும் குறைந்தது ஒரு risk identified செய்யப்பட வேண்டும், assessed செய்யப்பட வேண்டும், மற்றும் mitigated செய்யப்பட வேண்டும். ಇದುதான் risk register process.
-
-### Closing — What to Think About Before Session 3
-
-Session 2-க்கு முன், மூன்று questions:
-
-1. Data risk model risk ಅನ್ನು விட foundational ஏன் ನನ್ನறு நினைக்கிறீர்கள்?
-2. Governance risk-இல் "accountability diffusion" ನನ್ನறால் ಏನು, அது ஏன் dangerous?
-3. Periodic Table-இல் categories மற்றும் severity levels இடையே வித்தியாசம் ಏನು?
-
-Session 3-க்கு முன், Periodic Table-இன் மீதமுள்ள ನಾನುகு categories ಅನ್ನು படிக்கவும் — Operations, Interaction, Societal, Compliance. அவை எவ்வாறு வேறுபட்ட ரிஸ்க் வகைகளை represent ಮಾಡುತ್ತವೆ ನನ್ನறு யோசிக்கவும்.
+ನಿಮ್ಮ ದೈನಂದಿನ ಜೀವನದಲ್ಲಿ ನೀವು ನೋಡಿದ ಒಂದು A I ಸಿಸ್ಟಮ್ ಅನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಿ ಮತ್ತು ಅದರಲ್ಲಿರುವ ಒಂದು ಅಪಾಯವನ್ನು ವರ್ಗೀಕರಿಸಲು ಪ್ರಯತ್ನಿಸಿ.
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** Student asks "Why are there so many categories? Isn't it just hallucination and bias?"
-> **Purpose:** Explain why 40ಕ್ಕೂ ಹೆಚ್ಚು risks exist using a doctor analogy
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಏಕಿಷ್ಟು ವರ್ಗಗಳು? ಕೇವಲ ಭ್ರಮೆ (Hallucination) ಮತ್ತು ಪಕ್ಷಪಾತ (Bias) ಸಾಕಾಗುವುದಿಲ್ಲವೇ?"  
+> **ಉದ್ದೇಶ:** ವೈದ್ಯಕೀಯ ಸಾದೃಶ್ಯದ ಮೂಲಕ ಅಪಾಯದ ವರ್ಗೀಕರಣದ ಅಗತ್ಯವನ್ನು ವಿವರಿಸುವುದು.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-நான் மருத்துவரைப் போல சிந்திக்க வேண்டும் ನನ್ನறு கேட்டுள்ளீர்கள். உங்களிடம் ஒரு மருத்துவர் இருந்தால், அவர் இரண்டு diagnosis மட்டுமே அறிந்திருக்கிறார் — "infection" மற்றும் "injury" — மற்றும் உங்களிடம் chest pain இருந்தால், அவர் இதை infection அல்லது injury ನನ್ನறு சொல்வார். ஆனால் chest pain heart attack, lung disease, digestive problem, மற்றும் பல காரணங்களால் ஏற்படலாம். இரண்டு diagnosis மட்டும் அறிந்த மருத்துவர் misdiagnose செய்வார்.
+ನೀವು ಒಬ್ಬ ವೈದ್ಯರ ಬಳಿಗೆ ಹೋಗುತ್ತೀರಿ ಎಂದು ಊಹಿಸಿ. ಆ ವೈದ್ಯನಿಗೆ ಜಗತ್ತಿನಲ್ಲಿ ಕೇವಲ ಎರಡೇ ಕಾಯಿಲೆಗಳು ಗೊತ್ತು: ಒಂದು "ಸೋಂಕು", ಇನ್ನೊಂದು "ಗಾಯ".
 
-A I governance-இல் அதே பிரச்சினை உள்ளது. நீங்கள் "hallucination" மற்றும் "bias" மட்டுமே அறிந்திருந்தால், A I ವೈಫಲ್ಯயடையும்போது, நீங்கள் அதை ಆ இரண்டு category-ல் ஒன்றாக வைப்பீர்கள். ஆனால் A I 40ಕ್ಕೂ ಹೆಚ್ಚು ways-ல் fail செய்யலாம் — strategic failures, governance failures, data failures, model failures, operations failures, மற்றும் பல. Periodic Table உங்களுக்கு முழுமையான diagnosis கொடுக்கிறது.
+ನೀವು ಜ್ವರ ಮತ್ತು ಆಯಾಸದಿಂದ ಹೋದಾಗ, ಆತ "ಇದು ಸೋಂಕು" ಎಂದು ಆ್ಯಂಟಿಬಯೋಟಿಕ್ ಕೊಡುತ್ತಾನೆ. ಆದರೆ ಅದು ವಿಟಮಿನ್ ಕೊರತೆಯಾಗಿದ್ದರೆ? ಅಥವಾ ದೇಹದ ರೋಗನಿರೋಧಕ ಶಕ್ತಿಯ ಸಮಸ್ಯೆಯಾಗಿದ್ದರೆ? ಕೇವಲ ಎರಡು ರೋಗನಿರ್ಣಯಗಳು ತಿಳಿದಿದ್ದರೆ ಆ ವೈದ್ಯ ಹೆಚ್ಚಿನ ರೋಗಿಗಳಿಗೆ ತಪ್ಪು ಚಿಕಿತ್ಸೆ ನೀಡುತ್ತಾನೆ.
 
-Strategic risk — business model தோல்வி. Governance risk — accountability இல்லாமை. Data risk — bad data-ஆல் model failure. Model risk — model-இன் behavior தவறு. Operations risk — சிஸ்டம் crash அல்லது cost வெளியேற்றம். Interaction risk — ஹิวமன்-A I தொடர்பு failure. Societal risk — community impact. Compliance risk — regulatory violation.
+A I ಅಪಾಯಗಳು ಕೇವಲ ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ ಮತ್ತು ಬಯಾಸ್ ಮಾತ್ರ ಎಂದು ಹೇಳುವುದೂ ಹೀಗೆಯೇ. ಅವು ನೈಜ ಅಪಾಯಗಳೇ, ಆದರೆ 40 ಕ್ಕೂ ಹೆಚ್ಚು ಗಂಭೀರ ಅಪಾಯಗಳಲ್ಲಿ ಕೇವಲ ಎರಡು ಮಾತ್ರ! ವ್ಯವಹಾರ ಮಾದರಿಯ ಅಪಾಯ, ಆಡಿಟ್ ಟ್ರಯಲ್ ನಷ್ಟ, ಡೇಟಾ ಡ್ರಿಫ್ಟ್ ಮುಂತಾದ ಹತ್ತಾರು ಸಮಸ್ಯೆಗಳು ಸಿಸ್ಟಮ್‌ನಲ್ಲಿರುತ್ತವೆ.
 
-ஒவ்வொன்றும் வெவ்வேறு காரணங்கள், வெவ்வேறு ಪರಿಣಾಮகள், மற்றும் வெவ்வேறு சிகிச்சைகள். Periodic Table உங்களுக்கு முழுமையான வரைபடத்தை கொடுக்கிறது.
+ಎಲ್ಲಾ ಸಮಸ್ಯೆಗಳನ್ನು ಕೇವಲ ಬಯಾಸ್ ಅಥವಾ ಹ್ಯಾಲ್ಯುಸಿನೇಷನ್ ಎಂದು ನೋಡಿದರೆ, ನೈಜ ಸಮಸ್ಯೆಯನ್ನು ನಾವು ಗುರುತಿಸಲು ಸಾಧ್ಯವಾಗುವುದಿಲ್ಲ. A I Risk Periodic Table ನಿಮಗೆ ಪ್ರತಿಯೊಂದು ಸಮಸ್ಯೆಯನ್ನು ನಿಖರವಾಗಿ ಹೆಸರಿಸಲು ಮತ್ತು ಸರಿಯಾದ ಪರಿಹಾರವನ್ನು ನೀಡಲು ಸಂಪೂರ್ಣ ಶಬ್ದಕೋಶವನ್ನು ನೀಡುತ್ತದೆ.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** Student asks "How do I keep track of all these categories? Is there an easier way to remember them?"
-> **Purpose:** Explain the 8 categories in simple, memorable language
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಈ ಎಲ್ಲಾ ವರ್ಗಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು ಹೇಗೆ? ಸುಲಭವಾದ ಮಾರ್ಗವಿದೆಯೇ?"  
+> **ಉದ್ದೇಶ:** 8 ಅಪಾಯದ ವರ್ಗಗಳನ್ನು ಸುಲಭವಾಗಿ ನೆನಪಿಡುವ ವಿಧಾನ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-சரி, 8 categories நினைவில் வைக்க எளிதான வழி. அவற்றை மூன்று ಪ್ರಶ್ನೆகளாக group செய்யலாம்:
+ಎಲ್ಲಾ ಎಂಟು ವರ್ಗಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಲು ಅತ್ಯಂತ ಸರಳವಾದ ತಂತ್ರವಿದೆ. A I ಸಿಸ್ಟಮ್ ಅನ್ನು ಒಳಗಿನಿಂದ ನಾಲ್ಕು ಕೋನಗಳಲ್ಲಿ, ಹೊರಗಿನಿಂದ ನಾಲ್ಕು ಕೋನಗಳಲ್ಲಿ ನೋಡಿ.
 
-**கேள்வி 1: "இது வணிகத்தை பாதிக்கிறதா?"** — அதாவது strategic risk. வணிக மாதிரி மாறுகிறதா? போட்டியாளர்கள் வேகமாக செல்கிறார்களா? நிறுவனம் A I-உடன் lock-in ஆகிறதா?
+ಮೊದಲ ನಾಲ್ಕು ವರ್ಗಗಳು — ನೀವು ಈಗಷ್ಟೇ ಕಲಿತದ್ದು — ಸಿಸ್ಟಮ್‌ನ **ಒಳಗಿನ** ಅಂಶಗಳು:
 
-**கேள்வி 2: "யார் பொறுப்பு?"** — அதாவது governance risk. Approval process உள்ளதா? Audit trail உள்ளதா? Regulatory requirements பூர்த்தி ஆகின்றனவா?
+1. **ಕಾರ್ಯತಂತ್ರ (Strategic)** — ಈ A I ವ್ಯವಹಾರಕ್ಕೆ ಸಹಾಯ ಮಾಡುತ್ತಿದೆಯೇ ಅಥವಾ ಹಾನಿ ಮಾಡುತ್ತಿದೆಯೇ?
+2. **ಆಡಳಿತ (Governance)** — A I ಏನು ಮಾಡುತ್ತದೆ ಎಂದು ನಮಗೆ ನಿಯಂತ್ರಿಸಲು ಮತ್ತು ವಿವರಿಸಲು ಸಾಧ್ಯವೇ?
+3. **ಡೇಟಾ (Data)** — A I ಬಳಸುವ ಮಾಹಿತಿ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿದೆಯೇ?
+4. **ಮಾದರಿ (Model)** — A I ಮಾದರಿಯು ಸ್ವತಃ ಸರಿಯಾಗಿ ವರ್ತಿಸುತ್ತಿದೆಯೇ?
 
-**கேள்வி 3: "data நல்லதாக உள்ளதா?"** — அதாவது data risk. Training data பிரதிநிதித்துவம் உள்ளதா? Production data drift உள்ளதா? data poisoning பாதுகாப்பு உள்ளதா?
+ಮುಂದಿನ ನಾಲ್ಕು ವರ್ಗಗಳು — ಸೆಷನ್ 3 ರಲ್ಲಿ ಕಲಿಯುವುದು — ಸಿಸ್ಟಮ್‌ನ **ಹೊರಗಿನ** ಅಂಶಗಳು:
 
-**கேள்வி 4: "model ಸರಿயாக செயல்படுகிறதா?"** — அதாவது model risk. Hallucination உள்ளதா? Bias உள்ளதா? Model behavior drift உள்ளதா?
+5. **ತಂತ್ರಜ್ಞಾನ (Technology)** — ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಸರ್ವರ್‌ಗಳು ಗಟ್ಟಿಯಾಗಿವೆಯೇ?
+6. **ಮಾನವ (Human)** — ಜನರು A I ಅನ್ನು ದುರುಪಯೋಗಪಡಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದಾರೆಯೇ?
+7. **ಕಾರ್ಯಾಚರಣೆ (Operational)** — ದಿನನಿತ್ಯದ ಕೆಲಸದಲ್ಲಿ ಇದು ಹೊಂದಿಕೊಳ್ಳುತ್ತಿದೆಯೇ?
+8. **ಬಾಹ್ಯ (External)** — ನಿಯಂತ್ರಕರು, ಸಮಾಜ ಮತ್ತು ಪ್ರತಿಸ್ಪರ್ಧಿಗಳು ಏನು ಯೋಚಿಸುತ್ತಾರೆ?
 
-**கேள்வி 5: "சிஸ்டம் ಹಂತயாக இயங்குகிறதா?"** — அதாவது operations risk. சிஸ்டம் crash ஆகிறதா? Latency அதிகமாக உள்ளதா? Cost வெளியேறுகிறதா?
-
-**கேள்வி 6: "ஹิวமன்-A I தொடர்பு பாதுகாப்பாக உள்ளதா?"** — அதாவது interaction risk. A I ஹைஜாக் செய்யப்படலாமா? ஹิวமன் மேலாண்மை உள்ளதா? Feedback loop உள்ளதா?
-
-**கேள்வி 7: "சமூகத்தை பாதிக்கிறதா?"** — அதாவது societal risk. வேலை இழப்பு ஏற்படுகிறதா? சமூக prejudice உருவாகிறதா? சுற்றுச்சூழல் impact உள்ளதா?
-
-**கேள்வி 8: "சட்டப்பூர்வமாக உள்ளதா?"** — அதாவது compliance risk. Regulations பூர்த்தி ஆகின்றனவா? Audit requirements உள்ளனவா? Certification உள்ளதா?
-
-ಈ 8 ಪ್ರಶ್ನೆகளை நினைவில் வைத்து, ஒவ்வொரு A I deployment-ஐயும் assess செய்யலாம்.
+ನಾಲ್ಕು ಒಳಗೆ, ನಾಲ್ಕು ಹೊರಗೆ — ಇದೇ A I Risk Periodic Table ನ ಸರಳ ಸೂತ್ರ!
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** Student asks "What's model risk? Is it different from data risk?"
-> **Purpose:** Distinguish model risk from data risk with concrete examples
-> **Duration:** ~2 min
+> **ಟ್ರಿಗ್ಗರ್:** "ಅಪಾಯವನ್ನು ಪ್ರಾಯೋಗಿಕವಾಗಿ ವರ್ಗೀಕರಿಸುವುದು ಹೇಗೆ? ಒಂದು ಉದಾಹರಣೆ ನೀಡಿ."  
+> **ಉದ್ದೇಶ:** ನೈಜ A I ಅಪಾಯದ ವರ್ಗೀಕರಣದ ಹಂತ ಹಂತದ ಮಾದರಿ.  
+> **ಅವಧಿ:** ~2 ನಿಮಿಷ
 
-ஒரு உதாரணம் கொடுப்பேன். நீங்கள் loan approval A I சிஸ்டம் deploy செய்கிறீர்கள்.
+ಒಂದು ನೈಜ ಸನ್ನಿವೇಶವನ್ನು ನೋಡೋಣ:
 
-**Data risk** — training data stale ஆக இருந்தால். 2019 economic data-ல் model trained செய்யப்பட்டது, 2026-ல் deployed செய்யப்பட்டது. data itself correct — ஆனால் அது outdated ஆக உள்ளது. economy மாறிவிட்டது, training data reflect செய்யவில்லை. Model bad loans approve செய்கிறது.
+*ಒಂದು ರಾಜ್ಯದ ಆರೋಗ್ಯ ಇಲಾಖೆಯು ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಯ ಹಾಸಿಗೆಗಳ ಕಾಯುವಿಕೆ ಪಟ್ಟಿಯನ್ನು ನಿರ್ವಹಿಸಲು A I ಸಿಸ್ಟಮ್ ಅನ್ನು ನಿಯೋಜಿಸುತ್ತದೆ. ಆರು ತಿಂಗಳ ನಂತರ, ಗ್ರಾಮೀಣ ಭಾಗದ ರೋಗಿಗಳಿಗೆ ನಗರದ ರೋಗಿಗಳಿಗಿಂತ ಸತತವಾಗಿ ಕೆಳಮಟ್ಟದ ಆದ್ಯತೆ ಸಿಗುತ್ತಿದೆ ಎಂದು ಪತ್ತೆಯಾಗುತ್ತದೆ. ರೋಗದ ತೀವ್ರತೆಯಿಂದಲ್ಲ, ಬದಲಿಗೆ ಆ A I ಕೇವಲ ನಗರದ ದೊಡ್ಡ ಆಸ್ಪತ್ರೆಗಳ ಡೇಟಾದ ಮೇಲೆ ಮಾತ್ರ ತರಬೇತಿ ಪಡೆದಿತ್ತು. ಹಳ್ಳಿಗಳಿಗೆ ಇದು ಅನ್ವಯಿಸುತ್ತದೆಯೇ ಎಂದು ಯಾರೂ ಮುಂಚಿತವಾಗಿ ಪರೀಕ್ಷಿಸಿರಲಿಲ್ಲ.*
 
-**Model risk** — training data நல்லதாக இருந்தால், ஆனால் model-இன் behavior தவறாக இருந்தால். Model has learned to discriminate against certain demographic groups — training data didn't show bias explicitly, but model-இன் internal pattern-அடிப்படையில் correlations ಅನ್ನು use செய்து discriminatory decisions produce செய்கிறது.
+ಹಂತ 1: **ವರ್ಗವನ್ನು ಗುರುತಿಸಿ.**
+- ಇದು ಡೇಟಾ ಅಪಾಯ ಹೌದು — ತರಬೇತಿ ಡೇಟಾ ಇಡೀ ಜನಸಂಖ್ಯೆಯನ್ನು ಪ್ರತಿನಿಧಿಸಿರಲಿಲ್ಲ. ಇದು **ಟ್ರೈನಿಂಗ್-ಪ್ರೊಡಕ್ಷನ್ ಡ್ರಿಫ್ಟ್ (R-C3-S2)**.
+- ಇದು ಮಾದರಿ ಅಪಾಯವೂ ಹೌದು — ಏಕೆಂದರೆ ಮಾದರಿಯು ಜನಸಂಖ್ಯಾ ಗುಂಪುಗಳ ನಡುವೆ ತಾರತಮ್ಯ ಮಾಡಿದೆ. ಇದು **ಜನಸಂಖ್ಯಾ ಪಕ್ಷಪಾತ (R-C4-S3)**.
 
-மற்றொரு வழியில் சொல்வது: data risk ನನ್ನபது உங்கள் ingredients ಸರಿயானதா ಇಲ್ಲயா ನನ್ನபது. Model risk ನನ್ನபது recipe ಸರಿயானதா ಇಲ್ಲயா ನನ್ನபது. Ingredients நல்லதாக இருந்தும் recipe தவறாக இருந்தால், meal ruined ஆகும். Ingredients மோசமாக இருந்தும் recipe நல்லதாக இருந்தால், meal ruined ஆகும்.
+ಹಂತ 2: **ತೀವ್ರತೆಯನ್ನು ನಿರ್ಣಯಿಸಿ.**
+ಗ್ರಾಮೀಣ ರೋಗಿಗಳಿಗೆ ಆಸ್ಪತ್ರೆಯ ಚಿಕಿತ್ಸೆ ತಡವಾಗಿ ಸಿಗುವುದರಿಂದ ಪ್ರಾಣಾಪಾಯದ ಸಾಧ್ಯತೆಯಿದೆ. ಆದ್ದರಿಂದ ಇದು **ಹೈ (High) ನಿಂದ ಕ್ರಿಟಿಕಲ್ (Critical)** ತೀವ್ರತೆ.
 
-இரண்டும் different — data risk ನನ್ನபது data pipeline failure. Model risk ನನ್ನபது model behaviour failure. இரண்டும் separate risk categories, Periodic Table-இல் separate entries ಇವೆ. இரண்டையும் assess ಮಾಡಲು வேண்டும்.
+ಹಂತ 3: **ಗವರ್ನೆನ್ಸ್ ಪರಿಹಾರವೇನು?**
+ನಿಯೋಜನೆಗೆ ಮುನ್ನ ಗ್ರಾಮೀಣ ಪ್ರಾತಿನಿಧ್ಯದ ಪರೀಕ್ಷೆ, ಸಮಗ್ರ ಡೇಟಾ ಮೌಲ್ಯೀಕರಣ, ಮತ್ತು ನಿಯೋಜನೆಯ ನಂತರ ನಿರಂತರ ಮೇಲ್ವಿಚಾರಣೆ.
+
+ಒಬ್ಬ ಗವರ್ನೆನ್ಸ್ ಪರಿಣಿತನು ಕೇವಲ "A I ಪಕ್ಷಪಾತಿಯಾಗಿದೆ" ಎಂದು ಹೇಳುವುದಿಲ್ಲ; "ಇದು ತರಬೇತಿ-ಉತ್ಪಾದನಾ ಡ್ರಿಫ್ಟ್‌ನಿಂದ ಉಂಟಾದ ಜನಸಂಖ್ಯಾ ಪಕ್ಷಪಾತದ ಅಪಾಯ, ತೀವ್ರತೆ ಹೈ ಆಗಿದೆ, ಇದಕ್ಕೆ ಡೇಟಾ ಮೌಲ್ಯೀಕರಣದ ಅಗತ್ಯವಿದೆ" ಎಂದು ನಿಖರವಾಗಿ ಹೇಳುತ್ತಾನೆ.
 
 ---
 
 ## BRANCHING POINTS SUMMARY
 
-| # | Trigger Text | Main Script Location | Alternative |
+| # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Why are there so many categories? Isn't it just hallucination and bias?" | After Opening — Before "What Is the A I Risk Periodic Table?" | Alt 1: Analogy |
-| 2 | "How do I keep track of all these categories? Is there an easier way to remember them?" | After Category 2 — Before Category 3 | Alt 2: ELI5 |
-| 3 | "What's model risk? Is it different from data risk?" | After Category 4 — Before "The Periodic Table as a Working Tool" | Alt 3: Examples |
+| 1 | "ಏಕಿಷ್ಟು ವರ್ಗಗಳು? ಕೇವಲ ಭ್ರಮೆ (Hallucination) ಮತ್ತು ಪಕ್ಷಪಾತ (Bias) ಸಾಕಾಗುವುದಿಲ್ಲವೇ?" | After ಆರಂಭ — before A I ರಿಸ್ಕ್ ಪೀರಿಯಾಡಿಕ್ ಟೇಬಲ್ ಎಂದರೇನು? | Alt 1: Analogy |
+| 2 | "ಈ ಎಲ್ಲಾ ವರ್ಗಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು ಹೇಗೆ? ಸುಲಭವಾದ ಮಾರ್ಗವಿದೆಯೇ?" | After ವರ್ಗ 2 — before ವರ್ಗ 3 | Alt 2: ELI5 |
+| 3 | "ಅಪಾಯವನ್ನು ಪ್ರಾಯೋಗಿಕವಾಗಿ ವರ್ಗೀಕರಿಸುವುದು ಹೇಗೆ? ಒಂದು ಉದಾಹರಣೆ ನೀಡಿ." | After ವರ್ಗ 4 — before ಉಪಸಂಹಾರ | Alt 3: Examples |
 
 ---
 
@@ -234,4 +218,4 @@ Strategic risk — business model தோல்வி. Governance risk — accoun
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | Tamil translation of English v1.0 | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
