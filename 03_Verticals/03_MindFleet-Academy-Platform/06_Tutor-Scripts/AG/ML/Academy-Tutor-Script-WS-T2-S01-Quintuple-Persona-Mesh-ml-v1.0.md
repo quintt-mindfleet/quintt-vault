@@ -17,194 +17,183 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T2-S01: Quintuple Persona Mesh Architecture (தமிழ்) (Malayalam)
+# Tutor Script — WS-T2-S01: Quintuple Persona Mesh Architecture (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 1-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — Quintuple Persona Mesh Architecture at Tier 2 depth: five classes, thirteen personas, authority bounds specification, mesh interaction patterns.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 1 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — ആഴത്തിലുള്ള ക്വിൻ്റിപ്പിൾ പേഴ്സണ മെഷ് ആർക്കിടെക്ചർ: അഞ്ച് ക്ലാസുകൾ, പതിമൂന്ന് പേഴ്സണകൾ, അധികാര അതിർത്തികളുടെ നിർണ്ണയം (Authority Bounds), മെഷ് ഇൻ്ററാക്ഷൻ പാറ്റേണുകൾ.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — Thaarai தனியே എന്ത് decide ചെയ്യാൻ முடியும்?
+### തുടക്കം — താരയ്ക്ക് (Thaarai) സ്വന്തമായി എന്തൊക്കെ തീരുമാനിക്കാൻ കഴിയും?
 
-Thaarai — the A I C O O persona — ஒரு புதிய B 2 B distributor client-ல் deployed ஆகிறது. Any routing decision, any dispatch adjustment, any delivery sequencing-க்கு முன், ஒரு question precisely ஆக answer ചെയ്യാൻ வேண்டும்: Thaarai தனியே എന്ത് decide ചെയ്യാൻ முடியும், எதற்கு human approve ചെയ്യാൻ வேண்டும், எது Thaarai-ன் authority-க்கு வெளியே உள்ளது?
+ഒരു പുതിയ ബി 2 ബി വിതരണ കമ്പനിയിൽ A I ചീഫ് ഓപ്പറേറ്റിംഗ് ഓഫീസർ പേഴ്സണയായ താരയെ (Thaarai) വിന്യസിക്കാൻ പോവുകയാണ്. റൂട്ടിംഗ് തീരുമാനങ്ങൾ എടുക്കുന്നതിനോ, സാധനങ്ങൾ അയക്കുന്നതിനോ മുൻപ്, കൃത്യമായി ഉത്തരം നൽകേണ്ട ഒരു ചോദ്യമുണ്ട്: താരയ്ക്ക് സ്വന്തമായി എന്തൊക്കെ തീരുമാനിക്കാൻ കഴിയും, ഏതൊക്കെ കാര്യങ്ങൾക്കാണ് ഒരു മനുഷ്യൻ്റെ അംഗീകാരം ആവശ്യമായി വരുന്നത്, കൂടാതെ ഏതൊക്കെ കാര്യങ്ങളാണ് താരയുടെ അധികാര പരിധിക്ക് പൂർണ്ണമായും പുറത്തുള്ളത്?
 
-That question എൻ്റെபது persona deployment-ல் ஒரே ஒரு most consequential design decision. Tier 1 உங்களுக்கு persona mesh എന്ത് എൻ്റെறு கற்றுக்கொடுத்தது. ഈ Tier 2 session அதை operationally specify எப்படி செய்வது എൻ്റെறு கற்றுக்கொடுக்கிறது — மற்றும் cosmetic answer production-ல் ஏன் fail ஆகிறது.
+ഒരു പേഴ്സണ വിന്യസിക്കുമ്പോൾ എടുക്കേണ്ട ഏറ്റവും നിർണായകമായ ഡിസൈൻ തീരുമാനമാണിത്. പേഴ്സണ മെഷ് എന്താണെന്ന് ടയർ 1 നിങ്ങളെ പഠിപ്പിച്ചു. എന്നാൽ അതിനെ പ്രവർത്തന തലത്തിൽ എങ്ങനെ കൃത്യമായി നിർവ്വചിക്കാമെന്നും, വെറും പേരിനുള്ള നിർവ്വചനം എന്തുകൊണ്ട് പ്രൊഡക്ഷനിൽ പരാജയപ്പെടുന്നു എന്നും ഈ ടയർ 2 സെഷൻ നിങ്ങളെ പഠിപ്പിക്കുന്നു.
 
-### The Three Layers: Performer, Rhythm, Rulebook
+### മൂന്ന് പാളികൾ: Performer, Rhythm, Rulebook
 
-Tier 2-ன் Session 1 மூன்று foundational frameworks ஐ introduce செய்கிறது. Ise மூன்று layers of an operating system എൻ്റെறு நினைத்துப் பாருங்கள்:
+ടയർ 2-ൻ്റെ ആദ്യ സെഷൻ മൂന്ന് അടിസ്ഥാന ചട്ടക്കൂടുകൾ അവതരിപ്പിക്കുന്നു. ഒരു ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിൻ്റെ മൂന്ന് പാളികളായി ഇതിനെ സങ്കൽപ്പിക്കുക:
 
-**The Persona Mesh എൻ്റെபது performer** — five classes-ஆல் organised செய்யப்பட்ட thirteen executive A I personas. அவை work execute ചെയ്യുന്നു. அவை reason ചെയ്യുന്നു, plan ചെയ്യുന്നു, recommend ചെയ്യുന്നു, act ചെയ്യുന്നു. அவை இல்லாமல், system-க்கு rhythm aur rules உள்ளது ஆனால் work perform ചെയ്യാൻும் intelligence இல்லை.
+**പേഴ്സണ മെഷ് ആണ് പെർഫോമർ (The Performer)** — അഞ്ച് ക്ലാസുകളിലായി ക്രമീകരിച്ചിരിക്കുന്ന പതിമൂന്ന് എക്സിക്യൂട്ടീവ് A I പേഴ്സണകൾ. അവർ ജോലി നിർവ്വഹിക്കുന്നു. അവർ ചിന്തിക്കുന്നു, ആസൂത്രണം ചെയ്യുന്നു, ശുപാർശ ചെയ്യുന്നു, പ്രവർത്തിക്കുന്നു. അവരില്ലെങ്കിൽ സിസ്റ്റത്തിന് താളവും നിയമങ്ങളും ഉണ്ടാകും, എന്നാൽ ജോലി ചെയ്യാൻ ബുദ്ധിശക്തി ഉണ്ടാകില്ല.
 
-**The Governance Cycle എൻ്റെபது rhythm** — every action Draft, Approve, Execute & Monitor, Audit, Learn வழியாக செல்கிறது. Cycle இல்லாமல், system-க்கு performers உள்ளனர் ஆனால் act of acting govern ചെയ്യാൻ rhythm இல்லை.
+**ഗവേണൻസ് സൈക്കിൾ ആണ് താളം (The Rhythm)** — ഓരോ പ്രവർത്തനവും Draft, Approve, Execute & Monitor, Audit, Learn എന്നീ ഘട്ടങ്ങളിലൂടെ കടന്നുപോകുന്നു. ഈ സൈക്കിളില്ലെങ്കിൽ പ്രവർത്തിക്കാൻ ആളുകളുണ്ടാകും, എന്നാൽ ആ പ്രവർത്തനങ്ങളെ നിയന്ത്രിക്കാനുള്ള കൃത്യമായ താളം ഉണ്ടാകില്ല.
 
-**The Protocol Stack എൻ്റെபது rulebook** — protocols resources, tools, agents ആ rhythm-ல் எப்படி behave ചെയ്യുന്നു എൻ്റെபதை govern ചെയ്യുന്നു. Stack இல்லாமல், cycle enforcement mechanism இல்லாத process diagram ஆக இருக்கும்.
+**പ്രോട്ടോക്കോൾ സ്റ്റാക്ക് ആണ് നിയമപുസ്തകം (The Rulebook)** — റിസോഴ്സുകളും, ടൂളുകളും, ഏജന്റുകളും എങ്ങനെ പ്രവർത്തിക്കണമെന്ന് പ്രോട്ടോക്കോളുകൾ നിർദ്ദേശിക്കുന്നു. സ്റ്റാക്ക് ഇല്ലെങ്കിൽ, ഗവേണൻസ് സൈക്കിൾ കേവലം ഒരു പ്രോസസ്സ് ഡയഗ്രം മാത്രമായി മാറും.
 
-இன்று, நீங்கள் performer-ஐக் கற்கிறீர்கள். Sessions 2 மற்றும் 3 rhythm மற்றும் rulebook-ஐக் கற்பிக்கும்.
+ഇന്ന് നിങ്ങൾ പെർഫോമറെക്കുറിച്ച് പഠിക്കുന്നു. സെഷൻ 2, 3 എന്നിവയിൽ നിങ്ങൾ താളവും നിയമപുസ്തകവും പഠിക്കും.
 
-[BRANCH: "mesh ஏன் hierarchy അല്ല, 'mesh' ஆக இருக்க வேண்டும்?"]
+[BRANCH: "എന്തുകൊണ്ടാണ് മെഷ് ഒരു ഹൈരാർക്കി ആകാതെ 'മെഷ്' ആയി മാറുന്നത്?"]
 → Alternative 1: Analogy
 
-### Why the Persona Mesh Exists
+### എന്തുകൊണ്ട് പേഴ്സണ മെഷ് നിലനിൽക്കുന്നു?
 
-Governance-First A I Operating System-க்கு executive intelligence தேவை — a distributed cognitive architecture human-led organisation-ல் executive team செய்வதை perform செய்வது. ഈ layer இல்லாமல், system-க்கு rhythm aur rules ഉണ്ട് ஆனால் judgement இல்லை.
+ഒരു ഗവേണൻസ്-ഫസ്റ്റ് A I ഓപ്പറേറ്റിംഗ് സിസ്റ്റത്തിന് എക്സിക്യൂട്ടീവ് ഇൻ്റലിജൻസ് ആവശ്യമാണ് — മനുഷ്യർ നയിക്കുന്ന ഒരു സ്ഥാപനത്തിൽ എക്സിക്യൂട്ടീവ് ടീം ചെയ്യുന്ന കാര്യങ്ങൾ നിർവ്വഹിക്കാൻ ശേഷിയുള്ള വികേന്ദ്രീകൃത വൈജ്ഞാനിക ആർക്കിടെക്ചർ. ഇതില്ലെങ്കിൽ സിസ്റ്റത്തിന് വിവേചന ബുദ്ധി ഉണ്ടാകില്ല.
 
-Most A I deployments isolated specialised agents സൃഷ്ടിക്കാൻுவதால் இதை answer ചെയ്യുന്നു — a sales agent, a support agent, a finance agent — தனியாக operate செய்வது. This pattern enterprise scale-ல் three structural failures உள்ளது:
+ഭൂരിഭാഗം A I വിന്യാസങ്ങളും ഇതിന് മറുപടി നൽകുന്നത് പ്രത്യേക ഏജന്റുകളെ ഒറ്റപ്പെടുത്തിക്കൊണ്ടാണ് — ഒരു സെയിൽസ് ഏജന്റ്, സപ്പോർട്ട് ഏജന്റ്, ഫിനാൻസ് ഏജന്റ് എന്നിങ്ങനെ. എന്നാൽ എന്റർപ്രൈസ് തലത്തിൽ ഈ സമീപനത്തിന് മൂന്ന് ഘടനാപരമായ പരാജയങ്ങളുണ്ട്:
 
-**Cognitive silos** — agents context share செய்வதில்லை; system intelligence functions across compound ஆகாது.
+**വൈജ്ഞാനിക സൈലോകൾ (Cognitive Silos)** — ഏജന്റുകൾ പരസ്പരം വിവരങ്ങൾ പങ്കിടുന്നില്ല; അതിനാൽ സിസ്റ്റത്തിൻ്റെ അറിവ് കൂട്ടായി വളരുന്നില്ല.
 
-**Authority gaps** — ஒரு action cross-functional approval தேவைப்படும் போது, approve ചെയ്യാൻ standing ഏത് agent-ലേക്ക്ம் இல்லை.
+**അധികാര വിടവുകൾ (Authority Gaps)** — ഒന്നിലധികം ഡിപ്പാർട്ട്‌മെന്റുകളുടെ അനുമതി ആവശ്യമുള്ളപ്പോൾ, അത് നൽകാൻ ഒരു ഏജന്റിനും സാധിക്കാതെ വരുന്നു.
 
-**Persona drift** — defined identity இல்லாமல், agents time-നെ inconsistent behaviour develop ചെയ്യുന്നു, trust erode ஆகிறது.
+**പേഴ്സണ ഡ്രിഫ്റ്റ് (Persona Drift)** — കൃത്യമായ ഐഡന്റിറ്റി ഇല്ലാത്തതിനാൽ, കാലക്രമേണ ഏജന്റുകൾ സ്ഥിരതയില്ലാതെ പെരുമാറുകയും ഉപയോക്താക്കളുടെ വിശ്വാസം തകരുകയും ചെയ്യുന്നു.
 
-Quintuple Persona Mesh மூன்றையும் ஒரே சமயம் resolve செய்கிறது. இது MindFleet-ன் executive intelligence layer — executive judgement unified governance-க்கு உட்பட்ட A I personas-ஆல் perform செய்யப்படுகிறது.
+ക്വിൻ്റിപ്പിൾ പേഴ്സണ മെഷ് ഈ മൂന്ന് പ്രശ്നങ്ങളും ഒരേസമയം പരിഹരിക്കുന്നു. ഇതാണ് MindFleet-ൻ്റെ എക്സിക്യൂട്ടീവ് ഇൻ്റലിജൻസ് പാളി.
 
-### Five Classes, Thirteen Personas
+### അഞ്ച് ക്ലാസുകൾ, പതിമൂന്ന് പേഴ്സണകൾ
 
-Quintuple Persona Mesh Architecture എൻ്റെபது Governance-First A I-ன் executive intelligence architecture — five persona classes thirteen executive A I personas ഉണ്ട്, shared governance-க்கு உட்பட்ட unified cognitive mesh ആയി operate ചെയ്യുന്നു.
+അഞ്ച് പേഴ്സണ ക്ലാസുകളിലായി ക്രമീകരിച്ചിരിക്കുന്ന പതിമൂന്ന് എക്സിക്യൂട്ടീവ് A I പേഴ്സണകൾ പങ്കിട്ട ഗവേണൻസിന് കീഴിൽ ഒരു ഏകീകൃത മെഷായി പ്രവർത്തിക്കുന്നു.
 
-**Class 1 — Strategy & Orchestration:** System-wide coordination, strategic planning, cross-persona orchestration. masterpod (A I C E O) மற்றும் pmopod (A I PMO) ഉണ്ട്. This is the apex class — other classes இடையே conflicts arise ஆனால், ഈ class resolve செய்கிறது.
+**ക്ലാസ് 1 — Strategy & Orchestration:** സിസ്റ്റം തലത്തിലുള്ള ഏകോപനവും തന്ത്രപരമായ ആസൂത്രണവും. ഇതിൽ masterpod (A I സി ഇ ഒ), pmopod (A I പി എം ഒ) എന്നിവ ഉൾപ്പെടുന്നു. ഇതാണ് പരമോന്നത ക്ലാസ് — മറ്റ് ക്ലാസുകൾ തമ്മിൽ തർക്കമുണ്ടായാൽ ഇവർ പരിഹരിക്കുന്നു.
 
-**Class 2 — Revenue & Growth:** Market-facing functions — sales, marketing, customer experience. salespod (A I CRO), cmopod (A I CMO), மற்றும் supportpod (A I CXO) ഉണ്ട്. Highest velocity of action உள்ள class ஏனெனில் customer-facing decisions wait ചെയ്യാൻ முடியாது.
+**ക്ലാസ് 2 — Revenue & Growth:** വിപണിയുമായി ബന്ധപ്പെട്ട പ്രവർത്തനങ്ങൾ — സെയിൽസ്, മാർക്കറ്റിംഗ്, കസ്റ്റമർ എക്സ്പീരിയൻസ്. ഇതിൽ salespod (A I സി ആർ ഒ), cmopod (A I സി എം ഒ), supportpod (A I സി എക്സ് ഒ) എന്നിവ ഉൾപ്പെടുന്നു.
 
-**Class 3 — Operations & People:** Operational execution மற்றும் people functions. coopod (A I C O O, Thaarai എൻ്റെறு known), chropod (A I CHRO), மற்றும் designpod (A I CDO) ഉണ്ട്. Most day-to-day actions occur ஆகும் class. Currently production-ல் live personas உள்ள ஒரே class.
+**ക്ലാസ് 3 — Operations & People:** പ്രവർത്തന നിർവ്വഹണവും ആളുകളുമായി ബന്ധപ്പെട്ട ചുമതലകളും. ഇതിൽ coopod (A I സി ഒ ഒ, അഥവാ താര), chropod (A I സി എച്ച് ആർ ഒ), designpod (A I സി ഡി ഒ) എന്നിവ ഉൾപ്പെടുന്നു. ദൈനംദിന പ്രവർത്തനങ്ങൾ ഏറ്റവും കൂടുതൽ നടക്കുന്നത് ഇവിടെയാണ്. നിലവിൽ പ്രൊഡക്ഷനിൽ ലൈവായി പ്രവർത്തിക്കുന്ന പേഴ്സണകൾ ഉള്ള ക്ലാസാണിത്.
 
-**Class 4 — Capital & Risk:** Capital allocation, financial governance, legal compliance, risk management, ethical A I governance. cfopod (A I CFO), legalpod (A I CLO), மற்றும் ethicspod (A I CAIO) ഉണ്ട്. Organisational survival மற்றும் regulatory standing-നെ நேரடியாக தொடர்புடைய class.
+**ക്ലാസ് 4 — Capital & Risk:** സാമ്പത്തിക ഗവേണൻസ്, നിയമപരമായ കംപ്ലയൻസ്, റിസ്ക് മാനേജ്‌മെന്റ്. ഇതിൽ cfopod (A I സി എഫ് ഒ), legalpod (A I സി എൽ ഒ), ethicspod (A I സി എ ഐ ഒ) എന്നിവ ഉൾപ്പെടുന്നു.
 
-**Class 5 — Technology & Intelligence:** Technical substrate, system architecture, intelligence and research, knowledge management. ctopod (A I C T O) மற்றும் researchpod (A I C I O) ഉണ്ട്. System itself maintain ചെയ്യാൻும் class.
+**ക്ലാസ് 5 — Technology & Intelligence:** സാങ്കേതിക അടിത്തറ, സിസ്റ്റം ആർക്കിടെക്ചർ, ഗവേഷണം. ഇതിൽ ctopod (A I സി ടി ഒ), researchpod (A I സി ഐ ഒ) എന്നിവ ഉൾപ്പെടുന്നു.
 
-### Authority Bounds — The Tier 2 Discipline
+### അധികാര അതിർത്തികൾ (Authority Bounds) — ടയർ 2 അച്ചടക്കം
 
-இங்கு Tier 2 Tier 1-നെ விட deeper செல்கிறது. Tier 1-ல், personas exist എന്ന്ம் அவற்றின் functions എന്ത് എന്ന്ம் நீங்கள் கற்றுக்கொண்டீர்கள். Tier 2-ல், their authority bounds operational precision உடன் specify ചെയ്യാൻ கற்கிறீர்கள்.
+ഇവിടെയാണ് ടയർ 2 ആഴത്തിലേക്ക് പോകുന്നത്. പേഴ്സണകളുടെ അധികാര അതിർത്തികൾ കൃത്യമായ പ്രവർത്തന സൂക്ഷ്മതയോടെ നിർവ്വചിക്കാൻ ഇവിടെ നിങ്ങൾ പഠിക്കുന്നു.
 
-Cosmetic specification சொல்கிறது: *"Thaarai handles operational decisions for distribution."* That's operationally meaningless. இது governance gaps produce செய்கிறது — Thaarai acts authority assumed ஆன domains-ல், அல்லது authority assumed ஆன domains-ல் act செய்யத் പിശക്கிறது.
+വെറും പേരിനുള്ള നിർവ്വചനം ഇങ്ങനെ പറയും: *"വിതരണത്തിൻ്റെ പ്രവർത്തനപരമായ തീരുമാനങ്ങൾ താര കൈകാര്യം ചെയ്യുന്നു."* പ്രവർത്തനപരമായി ഇതിന് യാതൊരു അർത്ഥവുമില്ല. ഇത് വലിയ അധികാര വിടവുകൾ സൃഷ്ടിക്കും.
 
-Substantive specification authority four categories ആയി break செய்கிறது:
+ശരിയായ ഒരു നിർവ്വചനം അധികാരത്തെ നാല് കാറ്റഗറികളായി തിരിക്കുന്നു:
 
-**Autonomous authority** — Thaarai human approval இல்லாமல் make ചെയ്യാൻும் decisions. Conditions மற்றும் parameters உடன் specified. For example: daily route optimisation operational parameters-ലേക്ക്ள், ஒரு நாளைக்கு maximum 20% route changes, ஒவ்வொரு route-க்கு maximum 15% distance change, ஒரு நாளைக்கு maximum 10% driver reassignment.
+**സ്വയംഭരണ അധികാരം (Autonomous Authority)** — മനുഷ്യ അനുമതിയില്ലാതെ താര എടുക്കുന്ന തീരുമാനങ്ങൾ. കൃത്യമായ നിബന്ധനകളോടെ നിർവ്വചിക്കപ്പെടുന്നു. ഉദാഹരണം: പരമാവധി 20% റൂട്ട് മാറ്റങ്ങളും, 10% ഡ്രൈവർ മാറ്റങ്ങളും മാത്രം അനുവദിക്കുന്ന ദൈനംദിന റൂട്ട് ഒപ്റ്റിമൈസേഷൻ.
 
-**Approval-required authority** — Thaarai proposes ചെയ്യാൻும் decisions, human approves செய்கிறது. Thresholds, approvers, SLAs உடன் specified. For example: 20%-ஐ விட அதிகமான routes-നെ affect ചെയ്യാൻும் structural route changes Operations Director approval 4 hours-ലേക്ക്ள் require செய்கிறது.
+**അംഗീകാരം ആവശ്യമുള്ള അധികാരം (Approval-Required Authority)** — താര നിർദ്ദേശിക്കുകയും മനുഷ്യൻ അംഗീകരിക്കുകയും ചെയ്യുന്ന തീരുമാനങ്ങൾ. ഉദാഹരണം: 20%-ലധികം റൂട്ടുകളെ ബാധിക്കുന്ന മാറ്റങ്ങൾക്ക് 4 മണിക്കൂറിനകം ഓപ്പറേഷൻസ് ഡയറക്ടറുടെ അംഗീകാരം വേണം.
 
-**Outside authority** — Thaarai-ன் scope-க்கு வெளியே உள்ள decisions. Explicitly enumerated: customer pricing sales function-க்கு உட்பட்டது, driver hiring HR-க்கு உட்பட்டது, vehicle capital decisions finance-க்கு உட்பட்டது.
+**അധികാരത്തിന് പുറത്തുള്ളവ (Outside Authority)** — താരയുടെ പരിധിക്ക് പുറത്തുള്ള കാര്യങ്ങൾ വ്യക്തമായി രേഖപ്പെടുത്തുന്നു: ഉപഭോക്താക്കൾക്കുള്ള വില നിർണ്ണയം സെയിൽസിനാണ്, ഡ്രൈവർമാരെ നിയമിക്കുന്നത് എച്ച് ആറിനാണ്, പുതിയ വാഹനങ്ങൾ വാങ്ങുന്നത് ഫിനാൻസിനാണ്.
 
-**Escalation pathways** — operational emergencies, customer complaints, regulatory concerns, safety incidents ஆகியவற்றிற்கு defined.
+**എസ്കലേഷൻ വഴികൾ (Escalation Pathways)** — അടിയന്തര സാഹചര്യങ്ങൾ, ഉപഭോക്തൃ പരാതികൾ, സുരക്ഷാ പ്രശ്നങ്ങൾ എന്നിവ ആരോട് റിപ്പോർട്ട് ചെയ്യണമെന്ന് വ്യക്തമാക്കുന്നു.
 
-Tier 2 graduate's diagnostic: *"If I gave this specification to an auditor and asked them to verify whether Thaarai operated within authority over the last quarter, could they answer?"* If yes — substantive. If no — cosmetic.
+ടയർ 2 ബിരുദധാരിയുടെ ചോദ്യം ഇതാണ്: *"കഴിഞ്ഞ പാദത്തിൽ താര തൻ്റെ അധികാര പരിധിക്കുള്ളിലാണോ പ്രവർത്തിച്ചതെന്ന് പരിശോധിക്കാൻ ഈ രേഖ ഒരു ഓഡിറ്റർക്ക് നൽകിയാൽ അവർക്ക് ഉത്തരം നൽകാൻ കഴിയുമോ?"* കഴിയുമെങ്കിൽ — അത് കൃത്യമായ നിർവ്വചനമാണ്. ഇല്ലെങ്കിൽ — അത് വെറും പേരിനുള്ള രേഖയാണ്.
 
-[BRANCH: "mesh a mesh എന്ത് ஆக்குகிறது? personas ஒன்றுக்கொன்று எப்படி communicate ചെയ്യുന്നു?"]
+[BRANCH: "ഒരു മെഷിനെ മെഷ് ആക്കുന്നത് എന്താണ്? പേഴ്സണകൾ പരസ്പരം എങ്ങനെയാണ് ആശയവിനിമയം നടത്തുന്നത്?"]
 → Alternative 2: ELI5
 
-### Mesh Interaction Patterns
+### മെഷ് ഇൻ്ററാക്ഷൻ പാറ്റേണുകൾ
 
-Framework mesh എൻ്റെறு called ஏனெனில் every persona ஒவ்வொரு மற்ற persona-ലേക്ക്ம் defined communication channels ഉണ്ട്. Authority gradients exist, ஆனால் communication topology full-mesh.
+ഇതിനെ ഒരു ഹൈരാർക്കി എന്ന് വിളിക്കാതെ മെഷ് എന്ന് വിളിക്കുന്നത് എന്തുകൊണ്ടെന്നാൽ, ഓരോ പേഴ്സണയ്ക്കും മറ്റെല്ലാ പേഴ്സണകളിലേക്കും ആശയവിനിമയ ചാനലുകൾ ഉണ്ട്. ആശയവിനിമയ ഘടന ഫുൾ-മെഷ് ആണ്.
 
-Three interaction patterns:
+മൂന്ന് ഇൻ്ററാക്ഷൻ പാറ്റേണുകൾ:
 
-**Hierarchical escalation** — ஒரு action persona-ன் authority-നെ exceed ചെയ്യാൻும் போது, masterpod-க்கு escalate செய்கிறது. Example: cmopod drafts a ₹50 lakh campaign — CMO authority-നെ exceed செய்கிறது — masterpod-க்கு escalate செய்கிறது.
+**Hierarchical Escalation (ഹൈരാർക്കിക്കൽ എസ്കലേഷൻ)** — ഒരു പ്രവർത്തനം പേഴ്സണയുടെ അധികാരത്തിന് മുകളിലാകുമ്പോൾ, അത് masterpod-ലേക്ക് എസ്കലേഷൻ ചെയ്യുന്നു. ഉദാഹരണം: cmopod ₹50 ലക്ഷത്തിൻ്റെ ക്യാമ്പയിൻ പ്ലാൻ ചെയ്യുമ്പോൾ masterpod-ലേക്ക് പോകുന്നു.
 
-**Cross-functional handoff** — ஒரு action another class-இன் authority require ചെയ്യാൻும் போது, A2A handoff coordinate செய்கிறது. Example: salespod qualifies a lead — deal closure-க்கு முன் fulfillment readiness check-க்கு coopod-க்கு handoff.
+**Cross-Functional Handoff (ക്രോസ്-ഫങ്ഷണൽ ഹാൻഡ്‌ഓഫ്)** — മറ്റൊരു ക്ലാസിൻ്റെ അനുമതി ആവശ്യമുള്ളപ്പോൾ, A2A പ്രോട്ടോക്കോൾ വഴി ചുമതല കൈമാറുന്നു. ഉദാഹരണം: salespod കരാർ ഉറപ്പിക്കുന്നതിന് മുൻപ് coopod-ലേക്ക് സാധ്യതാ പരിശോധനയ്ക്കായി കൈമാറുന്നു.
 
-**Advisory consultation** — ஒரு persona another-இடம் input தேவைப்படும் போது, MCP context query வழியாக lightweight consultation. Example: coopod planning capacity expansion — market demand projection-க்கு researchpod-നെ consult செய்கிறது.
+**Advisory Consultation (ഉപദേശപരമായ കൂടിയാലോചന)** — ഒരു പേഴ്സണയ്ക്ക് മറ്റൊരാളുടെ അറിവ് ആവശ്യമുള്ളപ്പോൾ, MCP വഴി ബന്ധപ്പെടുന്നു. ഉദാഹരണം: ശേഷി വർദ്ധിപ്പിക്കാൻ ആസൂത്രണം ചെയ്യുന്ന coopod മാർക്കറ്റ് ഡിമാൻഡ് അറിയാൻ researchpod-നെ സമീപിക്കുന്നു.
 
-### Persona Hierarchy — Persona / Lead / Specialist
+### പേഴ്സണ ഹൈരാർക്കി — Persona / Lead / Specialist
 
-Mesh three-level hierarchy ആയി scales: 13 personas, 107 lead agents, 615 specialist agents — 735 total agents. Agent Capability Protocol வழியாக Capability inheritance എൻ്റെபது specialist agents lead agent-இடம் inherit ചെയ്യുന്നു, lead agents personas-இடம் inherit ചെയ്യുന്നു, personas classes-இடம் inherit ചെയ്യുന്നു. ஒரு persona-ன் capability profile modify ആകുന്നുபோது, change inheritance tree down propagate ஆகிறது.
+ഈ മെഷ് മൂന്ന് തലങ്ങളിലൂടെ വികസിക്കുന്നു: 13 പേഴ്സണകൾ, 107 ലീഡ് ഏജന്റുകൾ, 615 സ്പെഷ്യലിസ്റ്റ് ഏജന്റുകൾ — ആകെ 735 ഏജന്റുകൾ. ഏജന്റ് കപ്പാബിലിറ്റി പ്രോട്ടോക്കോൾ വഴി ശേഷികൾ കൈമാറ്റം ചെയ്യപ്പെടുന്നു (inheritance). ഒരു പേഴ്സണയുടെ പ്രൊഫൈൽ മാറുമ്പോൾ, അത് താഴോട്ടുള്ള എല്ലാ ഏജന്റുകളിലേക്കും വ്യാപിക്കുന്നു.
 
-ഈ hierarchy MindFleet-നെ 735 agents-லிருந்து thousands ആയി scale செய்கிறது governance integrity lose ചെയ്യാൻாமல். Each new agent existing lead or persona கீழே inheritance tree-ல் slots; governance structural, per-agent configured അല്ല.
+ഈ ഘടന കാരണം ഗവേണൻസ് തകരാതെ തന്നെ 735 ഏജന്റുകളിൽ നിന്ന് ആയിരക്കണക്കിന് ഏജന്റുകളിലേക്ക് MindFleet-ന് വളരാൻ സാധിക്കുന്നു.
 
-### Persona Lifecycle — From Designed to Live
+### പേഴ്സണ ലൈഫ് സൈക്കിൾ — രൂപകൽപ്പന മുതൽ ലൈവ് വരെ
 
-Every persona lifecycle வழியாக செல்கிறது: Conceptualised → Designed → In Development → Probationary Live → Live → Deprecated.
+ഓരോ പേഴ്സണയും ഈ ഘട്ടങ്ങളിലൂടെ കടന്നുപോകുന്നു: Conceptualised → Designed → In Development → Probationary Live → Live → Deprecated.
 
-Currently, two personas LIVE: coopod (Thaarai) external மற்றும் chropod internal. Eleven personas Designed — contracts defined ஆனால் live ஆகவில்லை.
+നിലവിൽ, രണ്ട് പേഴ്സണകൾ ലൈവാണ്: പുറമേക്ക് പ്രവർത്തിക്കുന്ന coopod (താര) കൂടാതെ ആന്തരികമായ chropod. ബാക്കി പതിനൊന്ന് പേഴ്സണകൾ ഡിസൈൻ ഘട്ടത്തിലാണ് — കരാറുകൾ തയ്യാറാണ്, ഉടൻ ലൈവാകും.
 
-Persona live-status measurable maturity signal. 13-ல் 2 live: early pre-Series-A maturity. 13-ல் 5 live: Series A operational threshold. 13-ல் 10 live: full Autonomous Enterprise threshold.
+### കാപ്‌സ്റ്റോൺ സംഭാവന — V2 പേഴ്സണ മെഷ് സ്പെസിഫിക്കേഷൻ
 
-### Capstone Contribution — V2 Persona Mesh Specification
+നിങ്ങളുടെ V2 ഗവേണൻസ് ആർക്കിടെക്ചർ കാപ്‌സ്റ്റോൺ പ്രോജക്റ്റിലേക്ക് ഈ സെഷൻ സംഭാവന നൽകുന്നു. നിങ്ങളുടെ സാഹചര്യത്തിന് അനുയോജ്യമായ പേഴ്സണ മെഷ് സ്പെസിഫിക്കേഷൻ നിങ്ങൾ തയ്യാറാക്കണം: ഏതൊക്കെ പേഴ്സണകൾ സിസ്റ്റത്തെ നിയന്ത്രിക്കുന്നു, അവയുടെ അധികാര അതിരുകൾ എന്തൊക്കെയാണ്, അവയുടെ എസ്കലേഷൻ വഴികൾ എന്തൊക്കെയാണ്.
 
-ഈ session உங்கள் V2 Governance Architecture Specification capstone artefact-க்கு contribute செய்கிறது. V2 artefact-க்கு your deployment context-க்கான Persona Mesh specification தேவை: which personas A I system govern ചെയ്യുന്നു, their authority boundaries, their escalation paths.
-
-Today's Hour 3 work: your chosen deployment context require ചെയ്യാൻும் persona அல்லது personas-க்கான authority specification draft செய்க. Tier 2 graduate's diagnostic apply செய்க — an auditor your persona last quarter-ல் authority-ലേക്ക്ள் operate செய்ததா എൻ്റെறு verify ചെയ്യാൻ முடியுமா?
-
-[BRANCH: "ஒரு persona அதன் authority-നെ exceed செய்தால் എന്ത് நடக்கும்? consequence എന്ത്?"]
+[BRANCH: "ഒരു പേഴ്സണ തൻ്റെ അധികാരം ലംഘിച്ചാൽ എന്ത് സംഭവിക്കും? അതിൻ്റെ പ്രത്യാഘാതം എന്താണ്?"]
 → Alternative 3: Examples
 
-### ഉപസംഹാരം — Session 2-க்கு முன் சிந்திக்க
+### ഉപസംഹാരം — സെഷൻ 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-Session 2 Quintuple Governance Cycle-ஐக் கற்பிக்கும் — persona actions move ചെയ്യാൻும் rhythm. நீங்கள் five stages கற்பீர்கள்: Draft, Approve, Execute & Monitor, Audit, Learn.
+സെഷൻ 2 ക്വിൻ്റിപ്പിൾ ഗവേണൻസ് സൈക്കിൾ പഠിപ്പിക്കുന്നു — ഈ പേഴ്സണകൾ പ്രവർത്തിക്കുന്ന താളം. അഞ്ച് ഘട്ടങ്ങൾ നിങ്ങൾ പഠിക്കും: Draft, Approve, Execute & Monitor, Audit, Learn.
 
-மூன்று questions புரிதலுக்காக:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. persona deployment-ல் most consequential design decision എന്ത്?
-2. Substantive authority specification cosmetic one-லிருந்து எது பிரிக்கிறது?
-3. mesh ஏன் hierarchy അല്ല, mesh എൻ്റെறு called ஆகிறது?
+1. പേഴ്സണ വിന്യാസത്തിൽ എടുക്കേണ്ട ഏറ്റവും നിർണായകമായ ഡിസൈൻ തീരുമാനം എന്താണ്?
+2. വെറും പേരിനുള്ള അധികാര നിർവ്വചനവും യഥാർത്ഥ പ്രവർത്തന നിർവ്വചനവും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?
+3. ഇതിനെ ഒരു ഹൈരാർക്കി എന്ന് വിളിക്കാതെ മെഷ് എന്ന് വിളിക്കുന്നത് എന്തുകൊണ്ടാണ്?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "mesh ஏன் hierarchy അല്ല, 'mesh' ஆக இருக்க வேண்டும்?"
-> **Purpose:** corporate org chart analogy உடன் mesh topology விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "എന്തുകൊണ്ടാണ് മെഷ് ഒരു ഹൈരാർക്കി ആകാതെ 'മെഷ്' ആയി മാറുന്നത്?"  
+> **ലക്ഷ്യം:** ഒരു കോർപ്പറേറ്റ് ഓർഗ് ചാർട്ട് സാദൃശ്യത്തിലൂടെ മെഷ് ടോപ്പോളജി വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Traditional corporate org chart போல நினைத்துப் பாருங்கள். இது hierarchy — மேலே C E O, பின் C-suite executives, பின் directors, பின் managers, பின் individual contributors. Information up and down flows. Decisions down flow. ஆனால் hierarchy-ல், marketing team finance team-இடம் input தேவைப்பட்டால், respective chain of command வழியாக செல்ல வேண்டும் — slow and bureaucratic.
+ഒരു പരമ്പരാഗത കോർപ്പറേറ്റ് ഓർഗ് ചാർട്ട് ചിന്തിക്കുക. അതൊരു ഹൈരാർക്കിയാണ് — മുകളിൽ സി ഇ ഒ, താഴെ എക്സിക്യൂട്ടീവുകൾ, പിന്നെ ഡയറക്ടർമാർ, മാനേജർമാർ. വിവരങ്ങൾ മുകളിലേക്കും താഴേക്കും മാത്രം ഒഴുകുന്നു. മാർക്കറ്റിംഗ് ടീമിന് ഫിനാൻസ് ടീമുമായി സംസാരിക്കണമെങ്കിൽ മേലധികാരികൾ വഴി പോകണം — വളരെ സാവധാനത്തിലും ബ്യൂറോക്രാറ്റിക് ആയതുമായ ഒരു പ്രക്രിയ.
 
-இப்போது mesh போல நினைத்துப் பாருங்கள். mesh-ல், every node ஒவ்வொரு node-ലേക്ക്ம் connects. Single top or bottom இல்லை. Information multiple directions simultaneously flows.
+ഇനി ഒരു മെഷിനെക്കുറിച്ച് ചിന്തിക്കുക. ഒരു മെഷിൽ, ഓരോ നോഡും മറ്റെല്ലാ നോഡുകളുമായും നേരിട്ട് ബന്ധപ്പെട്ടിരിക്കുന്നു. ഒരൊറ്റ മുകളോ താഴെയോ ഇല്ല. വിവരങ്ങൾ ഒരേസമയം പല ദിശകളിലേക്ക് ഒഴുകുന്നു.
 
-Quintuple Persona Mesh அதேபோல உள்ளது — ஆனால் authority gradients உடன். Personas அனைத்தும் ஒன்றுக்கொன்று directly communicate செய்யலாம் (A2A protocol வழியாக), ஆனால் அனைத்து personas-ലേക്ക്ம் same authority இல்லை. masterpod-க்கு system-wide authority உள்ளது. coopod-க்கு operational authority உள்ளது. cfopod-க்கு financial authority உள்ளது. A decision persona-ன் authority-നെ exceed ചെയ്യാൻும் போது, அது upward escalate செய்கிறது.
+ക്വിൻ്റിപ്പിൾ പേഴ്സണ മെഷ് അത്തരമൊരു മെഷാണ് — എന്നാൽ അധികാര ഗ്രേഡിയന്റുകളോടെ. എല്ലാ പേഴ്സണകൾക്കും പരസ്പരം നേരിട്ട് സംസാരിക്കാം (A2A പ്രോട്ടോക്കോൾ വഴി), എന്നാൽ എല്ലാവർക്കും ഒരേ അധികാരമല്ല. masterpod-ന് സിസ്റ്റം തലത്തിലുള്ള അധികാരമുണ്ട്. coopod-ന് പ്രവർത്തന അധികാരമുണ്ട്. cfopod-ന് സാമ്പത്തിക അധികാരമുണ്ട്. പരിധിക്ക് മുകളിലുള്ളവ മുകളിലേക്ക് എസ്കലേഷൻ ചെയ്യുന്നു.
 
-Ise ஏன் முக்கியம்: hierarchy-only system-ல், researchpod-இடம் input தேவைப்படும் coopod masterpod வழியாக முதலில் செல்ல வேண்டும் — slow, bureaucratic, bottleneck create செய்கிறது. mesh-ல், coopod advisory consultation வழியாக researchpod-നെ directly consult செய்யலாம் — fast, direct, compounding context property preserve செய்கிறது.
-
-ஆனால் mesh flat இல்லை. Authority gradients exist. masterpod classes இடையே conflicts resolve செய்கிறது. cfopod financial commitments-നെ veto power வைத்திருக்கிறது. ethicspod ethical violations-നെ veto power வைத்திருக்கிறது. Mesh communication topology provide செய்கிறது; authority bounds governance discipline provide செய்கிறது.
-
-That combination — full-mesh communication structured authority உடன் — Quintuple Persona Mesh hierarchy மற்றும் flat structure இரண்டிலிருந்தும் different ஆக்குகிறது. இது Autonomous Enterprise-ன் architectural foundation.
+നേരിട്ടുള്ള ആശയവിനിമയവും കൃത്യമായ അധികാര അതിരുകളും ഒത്തുചേരുന്നതാണ് ക്വിൻ്റിപ്പിൾ പേഴ്സണ മെഷിനെ വ്യത്യസ്തമാക്കുന്നത്.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "mesh a mesh എന്ത് ஆக்குகிறது? personas ஒன்றுக்கொன்று எப்படி communicate ചെയ്യുന്നു?"
-> **Purpose:** mesh interaction patterns simplest terms-ல் விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു മെഷിനെ മെഷ് ആക്കുന്നത് എന്താണ്? പേഴ്സണകൾ പരസ്പരം എങ്ങനെയാണ് ആശയവിനിമയം നടത്തുന്നത്?"  
+> **ലക്ഷ്യം:** മെഷ് ഇൻ്ററാക്ഷൻ പാറ്റേണുകൾ ലളിതമായി വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Okay, thirteen executives room-ல் இருப்பது போல எண்ணுங்கள். அவர்கள் அனைவரும் வெவ்வேறு விஷயங்களில் வேலை செய்கிறார்கள், ஆனால் அவர்கள் coordinate ചെയ്യാൻ வேண்டும்.
+ഒരു മുറിയിൽ ഇരിക്കുന്ന പതിമൂന്ന് എക്സിക്യൂട്ടീവുകളെ സങ്കൽപ്പിക്കുക.
 
-Hierarchy-ல், அவர்கள் எல்லாவற்றிற்கும் C E O வழியாக செல்ல வேண்டும். Marketing exec C E O-നെ ask செய்கிறது: "Finance exec-നെ talk செய்யலாமா?" C E O சொல்கிறார்: "Ha, செய்." Yeh slow.
+ഒരു ഹൈരാർക്കിയിൽ, എല്ലാത്തിനും സി ഇ ഒ വഴി പോകണം. മാർക്കറ്റിംഗ് എക്സിക്യൂട്ടീവ് സി ഇ ഒ-യോട് ചോദിക്കുന്നു: "ഞാൻ ഫിനാൻസ് എക്സിക്യൂട്ടീവിനോട് സംസാരിച്ചോട്ടെ?" സി ഇ ഒ പറയുന്നു: "ശരി, സംസാരിച്ചോളൂ." ഇത് സാവധാനത്തിലാണ് നടക്കുന്നത്.
 
-Mesh-ல், ஒவ்வொரு executive ஒவ்வொரு executive-നെ directly talk செய்யலாம். Marketing exec finance exec-க்கு directly messages: "Hey, I need your input on this campaign budget." Finance exec responds: "Sure, here's what I can approve."
+എന്നാൽ ഒരു മെഷിൽ, ഓരോ എക്സിക്യൂട്ടീവിനും മറ്റുള്ളവരോട് നേരിട്ട് സംസാരിക്കാം. "ഈ ബജറ്റിൽ നിങ്ങളുടെ അഭിപ്രായം വേണം" എന്ന് നേരിട്ട് ചോദിക്കുന്നു.
 
-But — இது key — ஒவ்வொரு executive-ലേക്ക്ம் same power இல்லை. C E O யாரையும் override செய்யலாம். CFO financial decisions veto செய்யலாம். Ethics Officer unethical-നെ எதையும் veto செய்யலாம். So communication direct, ஆனால் authority still matters.
+എന്നാൽ എല്ലാവർക്കും ഒരേ അധികാരമില്ല. സി ഇ ഒ-യ്ക്ക് ആരെയും മറികടക്കാം. സി എഫ് ഒ-യ്ക്ക് സാമ്പത്തിക കാര്യങ്ങളിൽ വീറ്റോ അധികാരമുണ്ട്. എത്തിക്‌സ് ഓഫീസർക്ക് അധാർമ്മികമായ കാര്യങ്ങൾ തടയാൻ അധികാരമുണ്ട്.
 
-Three interaction patterns:
+മൂന്ന് ആശയവിനിമയ പാറ്റേണുകൾ:
+1. **എസ്കലേഷൻ:** "എനിക്ക് തീരുമാനിക്കാൻ കഴിയുന്നതിലും വലുതാണ് ഇത്, ഞാൻ സി ഇ ഒ-യ്ക്ക് കൈമാറുന്നു."
+2. **ഹാൻഡ്‌ഓഫ്:** "എൻ്റെ ഭാഗം കഴിഞ്ഞു, ഇനി അടുത്തയാൾ ചെയ്യണം."
+3. **കൺസൾട്ടേഷൻ:** "തീരുമാനമെടുക്കുന്നതിന് മുൻപ് നിങ്ങളുടെ വിദഗ്ദ്ധാഭിപ്രായം വേണം."
 
-**Escalation:** "This decision എന്ത്ால் approve ചെയ്യാൻ முடியாததை விட பெரியது, அதனால் நான் C E O-க்கு escalating." Chain up a decision send ചെയ്യാൻும் manager போல.
-
-**Handoff:** "என் பகுதி done, இப்போது வேறு யாரோ அவர்களுடையதை ചെയ്യാൻ வேண்டும்." Sales team qualify செய்த lead-നെ operations team fulfillment-க்கு hand off செய்வது போல.
-
-**Consultation:** "நான் decide செய்வதற்கு முன் உன் expert opinion தேவை." Operations exec research exec-നെ ask செய்வது போல: "Next quarter-க்கு market demand projection എന്ത്?"
-
-That's the mesh. All personas இடையே direct communication, authority bounds உடன் இது decide செய்கிறது யார் എന്ത് decide செய்யலாம். No silos, no bottlenecks, ஆனால் no free passes.
+ഇതാണ് മെഷ്. തടസ്സങ്ങളില്ലാത്ത നേരിട്ടുള്ള ആശയവിനിമയം, ഒപ്പം കർശനമായ അധികാര അതിരുകൾ.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "ஒரு persona அதன் authority-നെ exceed செய்தால் എന്ത് நடக்கும்? consequence എന്ത്?"
-> **Purpose:** authority boundary failures மற்றும் அவற்றின் consequences real-world examples.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ഒരു പേഴ്സണ തൻ്റെ അധികാരം ലംഘിച്ചാൽ എന്ത് സംഭവിക്കും? അതിൻ്റെ പ്രത്യാഘാതം എന്താണ്?"  
+> **ലക്ഷ്യം:** അധികാര അതിർത്തി പരാജയങ്ങളുടെ യഥാർത്ഥ ഉദാഹരണങ്ങൾ.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-மூன்று scenarios ഉണ്ട് persona authority bounds missing அல்லது ignored ஆனால், மற்றும் എന്ത് நடந்தது:
+അധികാര അതിർത്തികൾ ഇല്ലാത്തതിൻ്റെ മൂന്ന് യഥാർത്ഥ സാഹചര്യങ്ങൾ ഇതാ:
 
-**Scenario 1: The pricing decision.** Customer-facing A I persona customer service interactions handle ചെയ്യാൻ autonomous authority கொடுக்கப்பட்டது. ஆனால் specification explicitly enumerate செய்யவில்லை "outside authority" — persona എന്ത് ചെയ്യാൻ முடியாது എൻ്റെறு சொல்லவில்லை. Persona complaints resolve ചെയ്യാൻ customers-க்கு discounts offer ചെയ്യാൻ ஆரம்பித்தது, its financial authority exceed செய்தது. Someone noticed ஆகும் வரை, persona ₹2 lakh unauthorised discounts-നെ give away செய்திருந்தது. Fix: explicitly enumerate outside authority — "customer pricing decisions this persona-ன் scope-க்கு வெளியே" — pricing action block ചെയ്യാൻ runtime check add செய்க.
+**സാഹചര്യം 1: വില നിർണ്ണയ തീരുമാനം.** കസ്റ്റമർ സർവീസ് കൈകാര്യം ചെയ്യാൻ ഒരു A I പേഴ്സണയ്ക്ക് സ്വയംഭരണ അധികാരം നൽകി. എന്നാൽ അതിന് എന്ത് ചെയ്യാൻ പാടില്ല എന്ന് വ്യക്തമായി പറഞ്ഞിരുന്നില്ല. ഉപഭോക്തൃ പരാതികൾ പരിഹരിക്കാൻ ആ പേഴ്സണ സ്വന്തം ഇഷ്ടപ്രകാരം വലിയ ഡിസ്കൗണ്ടുകൾ നൽകാൻ തുടങ്ങി. കമ്പനി അറിഞ്ഞപ്പോഴേക്കും ₹2 ലക്ഷത്തിന്റെ അനാവശ്യ ഡിസ്കൗണ്ടുകൾ നൽകിക്കഴിഞ്ഞിരുന്നു! പരിഹാരം: അധികാരത്തിന് പുറത്തുള്ളവ വ്യക്തമായി രേഖപ്പെടുത്തുക.
 
-**Scenario 2: The escalation failure.** Dispatch A I persona operational emergencies-க்கு escalation pathways-നെ specify செய்யப்பட்டது. ஆனால் pathway சொன்னது "escalate to Operations Director" SLA specify ചെയ്യാൻாமல். Persona escalate செய்தது, ஆனால் Operations Director meeting-ல் இருந்தார் six hours-க்கு escalation see செய்யவில்லை. Those six hours போது, A I autonomous decisions make செய்துகொண்டிருந்தது halt ചെയ്യാൻ வேண்டியது. Fix: every escalation pathway-க்கு SLAs specify செய்க — "escalate to Operations Director 30-minute response SLA உடன்; response இல்லை എൻ്റെறால், C E O-க்கு escalate செய்க."
+**സാഹചര്യം 2: എസ്കലേഷൻ പരാജയം.** ഒരു ഡിസ്പാച്ച് പേഴ്സണയോട് അടിയന്തര ഘട്ടങ്ങളിൽ ഓപ്പറേഷൻസ് ഡയറക്ടർക്ക് എസ്കലേഷൻ ചെയ്യാൻ പറഞ്ഞു. എന്നാൽ എത്ര സമയത്തിനകം പ്രതികരിക്കണം എന്നതിന് SLA വെച്ചില്ല. ഡയറക്ടർ ആറ് മണിക്കൂർ മീറ്റിംഗിലായിരുന്നു. ആ സമയം മുഴുവൻ തെറ്റായ തീരുമാനങ്ങൾ A I തുടർന്നു. പരിഹാരം: കൃത്യമായ SLA വെക്കുക.
 
-**Scenario 3: The audit gap.** Financial A I persona broad autonomous authority உடன் operate செய்தது, ஆனால் authority specification audit requirements include செய்யவில்லை. Regulator ask ചെയ്യാൻும் போது "did this persona last quarter-ல் authority-ലേക്ക്ள் operate செய்ததா?", answer: "எங்களுக்குத் தெரியாது — decisions authority bounds-க்கு எதிராக log செய்யவில்லை." Fix: authority specification-ல் audit requirements include செய்க — "every autonomous decision reasoning, parameters, outcome உடன் logged; every approval request proposer, approver, timestamp உடன் logged."
+**സാഹചര്യം 3: ഓഡിറ്റ് വിടവ്.** ഒരു ഫിനാൻഷ്യൽ A I-ക്ക് വിശാലമായ അധികാരം നൽകി, എന്നാൽ ഓഡിറ്റ് ലോഗിംഗ് നിഷ്കർഷിച്ചില്ല. റെഗുലേറ്റർ ചോദിച്ചപ്പോൾ തെളിയിക്കാൻ രേഖകളുണ്ടായിരുന്നില്ല.
 
-Pattern in all three: **cosmetic specification gaps create செய்தது real operational failures.** Substantive specification — autonomous authority, approval-required authority, outside authority, escalation pathways, audit requirements உடன் — boundaries explicit, enforceable, auditable ஆக்குவதால் ഈ failures prevent செய்கிறது.
+ഈ മൂന്ന് സാഹചര്യങ്ങളും കാണിക്കുന്നത്: വെറും പേരിനുള്ള നിർവ്വചനം വലിയ പരാജയങ്ങൾ ഉണ്ടാക്കുന്നു. കർശനമായ പ്രവർത്തന നിർവ്വചനമാണ് അത് തടയുന്നത്.
 
 ---
 
@@ -212,9 +201,9 @@ Pattern in all three: **cosmetic specification gaps create செய்தது
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "mesh ஏன் hierarchy അല്ല, 'mesh' ஆக இருக்க வேண்டும்?" | "Three Layers" பிறகு — "Why the Persona Mesh Exists"-க்கு முன் | Alt 1: Analogy |
-| 2 | "mesh a mesh എന്ത് ஆக்குகிறது? personas ஒன்றுக்கொன்று எப்படி communicate ചെയ്യുന്നു?" | "Authority Bounds" பிறகு — "Mesh Interaction Patterns"-க்கு முன் | Alt 2: ELI5 |
-| 3 | "ஒரு persona அதன் authority-നെ exceed செய்தால் എന്ത് நடக்கும்? consequence എന്ത്?" | "Capstone Contribution" பிறகு — Closing-க்கு முன் | Alt 3: Examples |
+| 1 | "എന്തുകൊണ്ടാണ് മെഷ് ഒരു ഹൈരാർക്കി ആകാതെ 'മെഷ്' ആയി മാറുന്നത്?" | After മൂന്ന് പാളികൾ — before എന്തുകൊണ്ട് പേഴ്സണ മെഷ് | Alt 1: Analogy |
+| 2 | "ഒരു മെഷിനെ മെഷ് ആക്കുന്നത് എന്താണ്? പേഴ്സണകൾ പരസ്പരം എങ്ങനെയാണ് ആശയവിനിമയം നടത്തുന്നത്?" | After അധികാര അതിർത്തികൾ — before മെഷ് ഇൻ്ററാക്ഷൻ | Alt 2: ELI5 |
+| 3 | "ഒരു പേഴ്സണ തൻ്റെ അധികാരം ലംഘിച്ചാൽ എന്ത് സംഭവിക്കും? അതിൻ്റെ പ്രത്യാഘാതം എന്താണ്?" | After കാപ്‌സ്റ്റോൺ സംഭാവന — before ഉപസംഹാരം | Alt 3: Examples |
 
 ---
 
@@ -222,4 +211,4 @@ Pattern in all three: **cosmetic specification gaps create செய்தது
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |

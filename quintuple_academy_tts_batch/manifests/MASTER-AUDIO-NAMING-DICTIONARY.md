@@ -1677,16 +1677,16 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s01-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — Thaarai தனியே എന്ത് decide ചെയ്യാൻ முடியும்?` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-hook.mp3` |
-| `ag-t2-s01-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Three Layers: Performer, Rhythm, Rulebook` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-1.mp3` |
-| `ag-t2-s01-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Why the Persona Mesh Exists` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-2.mp3` |
-| `ag-t2-s01-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Five Classes, Thirteen Personas` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-3.mp3` |
-| `ag-t2-s01-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Authority Bounds — The Tier 2 Discipline` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-4.mp3` |
-| `ag-t2-s01-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Mesh Interaction Patterns` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-5.mp3` |
-| `ag-t2-s01-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Persona Hierarchy — Persona / Lead / Specialist` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-6.mp3` |
-| `ag-t2-s01-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### Persona Lifecycle — From Designed to Live` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-7.mp3` |
-| `ag-t2-s01-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### Capstone Contribution — V2 Persona Mesh Specification` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-8.mp3` |
-| `ag-t2-s01-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 2-க்கு முன் சிந்திக்க` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-closing.mp3` |
+| `ag-t2-s01-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — താരയ്ക്ക് (Thaarai) സ്വന്തമായി എന്തൊക്കെ തീരുമാനിക്കാൻ കഴിയും?` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-hook.mp3` |
+| `ag-t2-s01-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### മൂന്ന് പാളികൾ: Performer, Rhythm, Rulebook` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-1.mp3` |
+| `ag-t2-s01-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### എന്തുകൊണ്ട് പേഴ്സണ മെഷ് നിലനിൽക്കുന്നു?` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-2.mp3` |
+| `ag-t2-s01-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### അഞ്ച് ക്ലാസുകൾ, പതിമൂന്ന് പേഴ്സണകൾ` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-3.mp3` |
+| `ag-t2-s01-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### അധികാര അതിർത്തികൾ (Authority Bounds) — ടയർ 2 അച്ചടക്കം` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-4.mp3` |
+| `ag-t2-s01-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മെഷ് ഇൻ്ററാക്ഷൻ പാറ്റേണുകൾ` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-5.mp3` |
+| `ag-t2-s01-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### പേഴ്സണ ഹൈരാർക്കി — Persona / Lead / Specialist` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-6.mp3` |
+| `ag-t2-s01-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### പേഴ്സണ ലൈഫ് സൈക്കിൾ — രൂപകൽപ്പന മുതൽ ലൈവ് വരെ` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-7.mp3` |
+| `ag-t2-s01-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### കാപ്‌സ്റ്റോൺ സംഭാവന — V2 പേഴ്സണ മെഷ് സ്പെസിഫിക്കേഷൻ` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-block-8.mp3` |
+| `ag-t2-s01-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 2-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-closing.mp3` |
 | `ag-t2-s01-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-alt-analogy.mp3` |
 | `ag-t2-s01-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-alt-eli5.mp3` |
 | `ag-t2-s01-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s01/ml/` | `audio/ag/t2/s01/ml/ag-t2-s01-ml-alt-examples.mp3` |
@@ -1694,15 +1694,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s02-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — Decision aur Execution இடையே എന്ത് நடக்கிறது?` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-hook.mp3` |
-| `ag-t2-s02-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Five Stages` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-1.mp3` |
-| `ag-t2-s02-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Möbius Closure` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-2.mp3` |
-| `ag-t2-s02-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### The Cycle is Fractal` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-3.mp3` |
-| `ag-t2-s02-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Cross-Stage Integration` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-4.mp3` |
-| `ag-t2-s02-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Operational Specificity — The Dispatch Optimisation Example` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-5.mp3` |
-| `ag-t2-s02-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Why Stage 5 Matters — The Quintuple Existence Proof` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-6.mp3` |
-| `ag-t2-s02-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### Capstone Contribution — V2 Governance Cycle Element` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-7.mp3` |
-| `ag-t2-s02-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 3-க்கு முன் சிந்திக்க` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-closing.mp3` |
+| `ag-t2-s02-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — തീരുമാനത്തിനും നടപ്പിലാക്കലിനും ഇടയിൽ എന്ത് സംഭവിക്കുന്നു?` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-hook.mp3` |
+| `ag-t2-s02-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### അഞ്ച് ഘട്ടങ്ങൾ` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-1.mp3` |
+| `ag-t2-s02-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### മോബിയസ് ക്ലോഷർ (The Möbius Closure)` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-2.mp3` |
+| `ag-t2-s02-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ഫ്രാക്റ്റൽ സ്വഭാവം (Fractal Nature)` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-3.mp3` |
+| `ag-t2-s02-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### പ്രവർത്തനപരമായ കൃത്യത — ഡിസ്പാച്ച് ഒപ്റ്റിമൈസേഷൻ ഉദാഹരണം` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-4.mp3` |
+| `ag-t2-s02-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### ഘട്ടം 5-ൻ്റെ പ്രാധാന്യം — ക്വിൻ്റിപ്പിൾ തെളിവ്` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-5.mp3` |
+| `ag-t2-s02-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### കാപ്‌സ്റ്റോൺ സംഭാവന — V2 ഗവേണൻസ് സൈക്കിൾ ഘടകം` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-block-6.mp3` |
+| `ag-t2-s02-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 3-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-closing.mp3` |
 | `ag-t2-s02-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-alt-analogy.mp3` |
 | `ag-t2-s02-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-alt-eli5.mp3` |
 | `ag-t2-s02-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s02/ml/` | `audio/ag/t2/s02/ml/ag-t2-s02-ml-alt-examples.mp3` |
@@ -1710,17 +1709,17 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s03-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — Protocols Fail ஆகும் போது` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-hook.mp3` |
-| `ag-t2-s03-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The Five Protocol Classes` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-1.mp3` |
-| `ag-t2-s03-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Six Key Protocols` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-2.mp3` |
-| `ag-t2-s03-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### A Critical Distinction: Protocols vs. Interacting Agents` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-3.mp3` |
-| `ag-t2-s03-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Built-on-Protocol Principle` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-4.mp3` |
-| `ag-t2-s03-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Validation Mechanisms` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-5.mp3` |
-| `ag-t2-s03-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Case Study — The Budget Runaway Scenario` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-6.mp3` |
-| `ag-t2-s03-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### Protocol Omission Analysis` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-7.mp3` |
-| `ag-t2-s03-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### Protocol Stack as Governance Boundary` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-8.mp3` |
-| `ag-t2-s03-ml-block-9.mp3` | `ml` | **Lesson Block 9** | `### Capstone Contribution — V2 Protocol Composition Element` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-9.mp3` |
-| `ag-t2-s03-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 4-க்கு முன் சிந்திக்க` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-closing.mp3` |
+| `ag-t2-s03-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — പ്രോട്ടോക്കോളുകൾ ഇല്ലാതിരിക്കുമ്പോൾ എന്ത് സംഭവിക്കുന്നു?` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-hook.mp3` |
+| `ag-t2-s03-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### അഞ്ച് പ്രോട്ടോക്കോൾ ക്ലാസുകൾ` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-1.mp3` |
+| `ag-t2-s03-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### ആറ് പ്രധാന പ്രോട്ടോക്കോളുകൾ` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-2.mp3` |
+| `ag-t2-s03-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### നിർണായക വ്യത്യാസം: പ്രോട്ടോക്കോളുകളും പരസ്പരം സംസാരിക്കുന്ന ഏജന്റുകളും` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-3.mp3` |
+| `ag-t2-s03-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Built-on-Protocol തത്വം` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-4.mp3` |
+| `ag-t2-s03-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### മൂന്ന് വാലിഡേഷൻ സംവിധാനങ്ങൾ` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-5.mp3` |
+| `ag-t2-s03-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### കേസ് സ്റ്റഡി — ബജറ്റ് ചോർച്ച സാഹചര്യം` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-6.mp3` |
+| `ag-t2-s03-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### പ്രോട്ടോക്കോൾ വിട്ടുപോയാൽ എന്ത് സംഭവിക്കും?` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-7.mp3` |
+| `ag-t2-s03-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### ഗവേണൻസ് അതിർത്തിയായി പ്രോട്ടോക്കോൾ സ്റ്റാക്ക്` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-8.mp3` |
+| `ag-t2-s03-ml-block-9.mp3` | `ml` | **Lesson Block 9** | `### കാപ്‌സ്റ്റോൺ സംഭാവന — V2 പ്രോട്ടോക്കോൾ കോമ്പോസിഷൻ` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-block-9.mp3` |
+| `ag-t2-s03-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 4-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-closing.mp3` |
 | `ag-t2-s03-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-alt-analogy.mp3` |
 | `ag-t2-s03-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-alt-eli5.mp3` |
 | `ag-t2-s03-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s03/ml/` | `audio/ag/t2/s03/ml/ag-t2-s03-ml-alt-examples.mp3` |
@@ -1728,22 +1727,19 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s04-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — The Complete Risk Matrix` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-hook.mp3` |
-| `ag-t2-s04-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The 40-Risk Matrix` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-1.mp3` |
-| `ag-t2-s04-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Governance & Compliance Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-2.mp3` |
-| `ag-t2-s04-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Model & Data Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-3.mp3` |
-| `ag-t2-s04-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Operations & Infrastructure Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-4.mp3` |
-| `ag-t2-s04-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Human & Workforce Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-5.mp3` |
-| `ag-t2-s04-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Societal & Environmental Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-6.mp3` |
-| `ag-t2-s04-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### Interaction & Control Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-7.mp3` |
-| `ag-t2-s04-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### Tier 2-Specific Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-8.mp3` |
-| `ag-t2-s04-ml-block-9.mp3` | `ml` | **Lesson Block 9** | `### Education & Platform Risks` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-9.mp3` |
-| `ag-t2-s04-ml-block-10.mp3` | `ml` | **Lesson Block 10** | `### The Complete Matrix — Reading Across` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-10.mp3` |
-| `ag-t2-s04-ml-block-11.mp3` | `ml` | **Lesson Block 11** | `### Case Study — Financial Crisis Risk Priority Battle` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-11.mp3` |
-| `ag-t2-s04-ml-block-12.mp3` | `ml` | **Lesson Block 12** | `### Risk Classification Dependencies` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-12.mp3` |
-| `ag-t2-s04-ml-block-13.mp3` | `ml` | **Lesson Block 13** | `### Governance Cycle Integration — Periodic Table as Stage 1 Input` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-13.mp3` |
-| `ag-t2-s04-ml-block-14.mp3` | `ml` | **Lesson Block 14** | `### Capstone Contribution — V1 A I Risk Register Initial Draft` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-14.mp3` |
-| `ag-t2-s04-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 5-க்கு முன் சிந்திக்க` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-closing.mp3` |
+| `ag-t2-s04-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — സമ്പൂർണ്ണ റിസ്ക് മാട്രിക്സ്` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-hook.mp3` |
+| `ag-t2-s04-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### 40-റിസ്ക് മാട്രിക്സ്` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-1.mp3` |
+| `ag-t2-s04-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### Governance & Compliance റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-2.mp3` |
+| `ag-t2-s04-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Model & Data റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-3.mp3` |
+| `ag-t2-s04-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Operations & Infrastructure റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-4.mp3` |
+| `ag-t2-s04-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### Human & Workforce റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-5.mp3` |
+| `ag-t2-s04-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Societal & Environmental റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-6.mp3` |
+| `ag-t2-s04-ml-block-7.mp3` | `ml` | **Lesson Block 7** | `### Interaction & Control റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-7.mp3` |
+| `ag-t2-s04-ml-block-8.mp3` | `ml` | **Lesson Block 8** | `### Tier 2-Specific റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-8.mp3` |
+| `ag-t2-s04-ml-block-9.mp3` | `ml` | **Lesson Block 9** | `### Education & Platform റിസ്കുകൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-9.mp3` |
+| `ag-t2-s04-ml-block-10.mp3` | `ml` | **Lesson Block 10** | `### കേസ് സ്റ്റഡി — ധനകാര്യ സ്ഥാപനത്തിലെ മുൻഗണനാ പോരാട്ടം` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-10.mp3` |
+| `ag-t2-s04-ml-block-11.mp3` | `ml` | **Lesson Block 11** | `### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 റിസ്ക് രജിസ്റ്റർ പ്രാരംഭ ഡ്രാഫ്റ്റ്` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-block-11.mp3` |
+| `ag-t2-s04-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 5-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-closing.mp3` |
 | `ag-t2-s04-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-alt-analogy.mp3` |
 | `ag-t2-s04-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-alt-eli5.mp3` |
 | `ag-t2-s04-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s04/ml/` | `audio/ag/t2/s04/ml/ag-t2-s04-ml-alt-examples.mp3` |
@@ -1751,14 +1747,14 @@ async function playTutorSequence(lessonId: string, language: string, userTime: D
 
 | Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| `ag-t2-s05-ml-hook.mp3` | `ml` | **Opening Hook** | `### துவக்கம் — Two Frameworks, One Goal` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-hook.mp3` |
-| `ag-t2-s05-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### The O W A S P Top 10 for L L M Applications` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-1.mp3` |
-| `ag-t2-s05-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### The Evolution: v1.x → 2025` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-2.mp3` |
-| `ag-t2-s05-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### Quintuple Operational Alignment Map` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-3.mp3` |
-| `ag-t2-s05-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### Case Study — Customer-Facing Chatbot Threat Model` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-4.mp3` |
-| `ag-t2-s05-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### O W A S P as Vulnerability Pattern Library` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-5.mp3` |
-| `ag-t2-s05-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### Capstone Contribution — V1 O W A S P Integration into Register` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-6.mp3` |
-| `ag-t2-s05-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — Session 6-க்கு முன் சிந்திக்க` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-closing.mp3` |
+| `ag-t2-s05-ml-hook.mp3` | `ml` | **Opening Hook** | `### തുടക്കം — രണ്ട് ചട്ടക്കൂടുകൾ, ഒരൊറ്റ ലക്ഷ്യം` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-hook.mp3` |
+| `ag-t2-s05-ml-block-1.mp3` | `ml` | **Lesson Block 1** | `### L L M ആപ്ലിക്കേഷനുകൾക്കായുള്ള O W A S P Top 10` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-1.mp3` |
+| `ag-t2-s05-ml-block-2.mp3` | `ml` | **Lesson Block 2** | `### സുരക്ഷാ പരിണാമം: v1.x മുതൽ 2025 വരെ` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-2.mp3` |
+| `ag-t2-s05-ml-block-3.mp3` | `ml` | **Lesson Block 3** | `### ക്വിന്റപ്പിൾ പ്രവർത്തന സമന്വയം (Quintuple Operational Alignment)` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-3.mp3` |
+| `ag-t2-s05-ml-block-4.mp3` | `ml` | **Lesson Block 4** | `### കേസ് സ്റ്റഡി — ഇൻഷുറൻസ് ചാറ്റ്‌ബോട്ട് ത്രെറ്റ് മോഡൽ` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-4.mp3` |
+| `ag-t2-s05-ml-block-5.mp3` | `ml` | **Lesson Block 5** | `### O W A S P — സുരക്ഷാ വിടവുകളുടെ ഒരു പാറ്റേൺ ലൈബ്രറി` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-5.mp3` |
+| `ag-t2-s05-ml-block-6.mp3` | `ml` | **Lesson Block 6** | `### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 റിസ്ക് രജിസ്റ്ററിലെ O W A S P ഇന്റഗ്രേഷൻ` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-block-6.mp3` |
+| `ag-t2-s05-ml-closing.mp3` | `ml` | **Comprehension Check & Close** | `### ഉപസംഹാരം — സെഷൻ 6-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-closing.mp3` |
 | `ag-t2-s05-ml-alt-analogy.mp3` | `ml` | **Alternative 1 — Analogy** | `## ALTERNATIVE 1: ANALOGY` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-alt-analogy.mp3` |
 | `ag-t2-s05-ml-alt-eli5.mp3` | `ml` | **Alternative 2 — ELI5** | `## ALTERNATIVE 2: ELI5` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-alt-eli5.mp3` |
 | `ag-t2-s05-ml-alt-examples.mp3` | `ml` | **Alternative 3 — Examples** | `## ALTERNATIVE 3: EXAMPLES` | `ag/t2/s05/ml/` | `audio/ag/t2/s05/ml/ag-t2-s05-ml-alt-examples.mp3` |

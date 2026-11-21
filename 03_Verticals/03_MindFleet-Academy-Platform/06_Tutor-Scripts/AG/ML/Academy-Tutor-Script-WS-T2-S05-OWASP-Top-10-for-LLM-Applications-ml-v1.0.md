@@ -17,216 +17,197 @@ recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 ---
 
 
-# Tutor Script — WS-T2-S05: O W A S P Top 10 for L L M Applications (தமிழ்) (Malayalam)
+# Tutor Script — WS-T2-S05: O W A S P Top 10 for L L M Applications (Malayalam)
 
-> **ഈ ஸ்கிரிப்ட் എന്ത് செய்கிறது:** Session 5-ல் உள்ள concepts ஐப் பற்றி உரையாடல் வடிவில் கற்பிக்கும் வயிஸ் டியூட்டர் ஸ்கிரிப்ட் — O W A S P Top 10 for L L M Applications, the vulnerability framework that complements the A I Risk Periodic Table.
+> **ഈ സ്ക്രിപ്റ്റ് എന്ത് ചെയ്യുന്നു:** ടയർ 2 സെഷൻ 5 ആശയങ്ങൾ സംഭാഷണ ശൈലിയിൽ പഠിപ്പിക്കുന്ന വോയ്‌സ് ട്യൂട്ടർ സ്ക്രിപ്റ്റ് — L L M ആപ്ലിക്കേഷനുകൾക്കായുള്ള O W A S P Top 10 സുരക്ഷാ ചട്ടക്കൂടും ക്വിന്റപ്പിൾ ഗവേണൻസ് അലൈൻമെന്റും.
 >
-> **பயன்படுத்தும் முறை:** முதன்மை ஸ்கிரிப்ட் എൻ്റെபது പ്രധാന கற்றல். மாற்று ஸ்கிரிப்டுகள் branching points-ல் தூண்டப்படுகின்றன.
+> **ഉപയോഗിക്കേണ്ട വിധം:** പ്രധാന അധ്യാപനമാണ് മെയിൻ സ്ക്രിപ്റ്റ്. വിദ്യാർത്ഥിക്ക് മറ്റൊരു കോണിൽ നിന്ന് ആശയം മനസ്സിലാക്കാൻ ബ്രാഞ്ചിംഗ് പോയിന്റുകളിൽ ആൾട്ടർനേറ്റീവുകൾ നൽകിയിരിക്കുന്നു.
 
 ---
 
 ## MAIN SCRIPT
 
-### துவக்கம் — Two Frameworks, One Goal
+### തുടക്കം — രണ്ട് ചട്ടക്കൂടുകൾ, ഒരൊറ്റ ലക്ഷ്യം
 
-Session 4-ல், A I Risk Periodic Table-നെ நீங்கள் deep-ல் சென்றீர்கள் — Quintuple risk classification framework. இப்போது நீங்கள் ஒரு இரண்டாவது framework ஐ encounter செய்கிறீர்கள்: O W A S P Top 10 for L L M Applications. Yeh competing frameworks இல்லை. அவை complementary.
+സെഷൻ 4-ൽ നിങ്ങൾ A I Risk Periodic Table എന്ന ക്വിന്റപ്പിൾ റിസ്ക് വർഗ്ഗീകരണ ചട്ടക്കൂട് വിശദമായി പഠിച്ചു. ഇപ്പോൾ നിങ്ങൾ രണ്ടാമതൊരു ചട്ടക്കൂട് കാണുന്നു: L L M ആപ്ലിക്കേഷനുകൾക്കായുള്ള O W A S P Top 10. ഇവ പരസ്പരം മത്സരിക്കുന്ന ചട്ടക്കൂടുകളല്ല, മറിച്ച് പരസ്പര പൂരകങ്ങളാണ്.
 
-Periodic Table risk categories மற்றும் severity classify செய்கிறது. O W A S P vulnerability patterns classify செய்கிறது. Periodic Table சொல்கிறது நீங்கள் looking ஆகிய risk എന്ത് kind மற்றும் severity எவ்வளவு. O W A S P சொல்கிறது technically vulnerability எப்படி இருக்கும் மற்றும் fix எப்படி செய்வது.
+പീരിയോഡിക് ടേബിൾ റിസ്ക് കാറ്റഗറികളെയും തീവ്രതയെയും തരംതിരിക്കുന്നു. O W A S P സാങ്കേതിക തകരാറുകളുടെയും സുരക്ഷാ വിടവുകളുടെയും (vulnerability patterns) സ്വഭാവം തരംതിരിക്കുന്നു. നിങ്ങൾ എന്ത് തരം അപകടസാധ്യതയാണ് നേരിടുന്നതെന്നും അതിൻ്റെ തീവ്രത എത്രയാണെന്നും പീരിയോഡിക് ടേബിൾ പറയുമ്പോൾ, ആ സാങ്കേതിക തകരാർ എങ്ങനെയുള്ളതാണെന്നും അത് എങ്ങനെ പരിഹരിക്കാമെന്നും O W A S P വ്യക്തമാക്കുന്നു.
 
-Tier 2 graduate இரண்டையும் பயன்படுத்துகிறார்கள். Periodic Table governance மற்றும் risk classification-க்கு. O W A S P technical vulnerability remediation-க்கு.
+ഒരു ടയർ 2 ബിരുദധാരി ഇവ രണ്ടും ഉപയോഗിക്കുന്നു. ഗവേണൻസിനും റിസ്ക് വർഗ്ഗീകരണത്തിനും പീരിയോഡിക് ടേബിൾ; സാങ്കേതിക തകരാറുകൾ പരിഹരിക്കാൻ O W A S P.
 
-### The O W A S P Top 10 for L L M Applications
+### L L M ആപ്ലിക്കേഷനുകൾക്കായുള്ള O W A S P Top 10
 
-O W A S P its Top 10 for L L M Applications three versions through evolved: v1.0, v1.1, மற்றும் 2025 update. Framework L L M-based applications-ல் most critical vulnerabilities identify செய்கிறது.
+O W A S P അതിൻ്റെ L L M Top 10 മൂന്ന് പതിപ്പുകളിലൂടെ വികസിപ്പിച്ചു: v1.0, v1.1, കൂടാതെ 2025 അപ്‌ഡേറ്റ്. L L M അടിസ്ഥാനമാക്കിയുള്ള ആപ്ലിക്കേഷനുകളിലെ ഏറ്റവും നിർണായകമായ സുരക്ഷാ ഭീഷണികളാണ് ഈ ചട്ടക്കൂട് തിരിച്ചറിയുന്നത്.
 
-**LLM01: 2025 — Prompt Injection**
-Crafted inputs வழியாக model behaviour adversarial manipulation. Two subtypes: direct (model-க்கு malicious prompts) மற்றும் indirect (model consumes ചെയ്യാൻும் external data-ல் embedded malicious content). Yeh 2025-ல் most prevalent L L M vulnerability.
+**LLM01: 2025 — Prompt Injection**  
+തന്ത്രപരമായ ഇൻപുട്ടുകൾ നൽകി മോഡലിൻ്റെ പെരുമാറ്റത്തെ ദുരുദ്ദേശ്യപരമായി വഴിതിരിച്ചുവിടുക. ഇതിൽ രണ്ട് ഉപവിഭാഗങ്ങളുണ്ട്: ഡയറക്ട് ഇൻജക്ഷൻ (മോഡലിന് നേരിട്ട് നൽകുന്ന വിനാശകരമായ പ്രോംപ്റ്റുകൾ), ഇൻഡയറക്ട് ഇൻജക്ഷൻ (മോഡൽ വായിക്കുന്ന ബാഹ്യ ഡാറ്റയിൽ ഒളിപ്പിച്ചുവെച്ചിരിക്കുന്ന ദുരുദ്ദേശ്യപരമായ ഉള്ളടക്കം). 2025-ൽ ഏറ്റവും വ്യാപകമായ L L M സുരക്ഷാ ഭീഷണിയാണിത്.
 
-**LLM02: 2025 — Sensitive Information Disclosure**
-Model outputs வழியாக proprietary information, PII, credentials, அல்லது confidential business data reveal ചെയ്യാൻும் risk. Training data leakage, context bleed, tenant data cross-contamination include செய்கிறது.
+**LLM02: 2025 — Sensitive Information Disclosure**  
+ഉടമസ്ഥാവകാശമുള്ള വിവരങ്ങൾ, വ്യക്തിഗത രഹസ്യങ്ങൾ, പാസ്‌വേഡുകൾ അല്ലെങ്കിൽ ബിസിനസ്സ് രഹസ്യങ്ങൾ എന്നിവ മോഡൽ ഉത്തരങ്ങളിലൂടെ ചോർന്നുപോകുന്ന അപകടസാധ്യത. ട്രെയിനിംഗ് ഡാറ്റാ ചോർച്ചയും, കോൺടെക്സ്റ്റ് ബ്ലീഡും, ടെനന്റ് ഡാറ്റാ ക്രോസ്-കണ്ടാമിനേഷനും ഇതിൽ ഉൾപ്പെടുന്നു.
 
-**LLM03: 2024 — Supply Chain**
-L L M supply chain-ல் vulnerabilities — training data provenance, model weight integrity, plugin dependencies, third-party tool integrations.
+**LLM03: 2024 — Supply Chain**  
+L L M സപ്ലൈ ചെയിനിലെ സുരക്ഷാ വിടവുകൾ — ട്രെയിനിംഗ് ഡാറ്റ ഉറവിടം, മോഡൽ വെയ്റ്റുകളുടെ സുതാര്യത, പ്ലഗിൻ ഡിപൻഡൻസികൾ, തേർഡ് പാർട്ടി ടൂൾ ഇന്റഗ്രേഷനുകൾ എന്നിവയിലെ തകരാറുകൾ.
 
-**LLM04: 2024 — Data and Model Poisoning**
-Training data அல்லது fine-tuning data adversarial manipulation, model behaviour corruption cause செய்கிறது. Data poisoning, backdoor attacks, fine-tuning data contamination include செய்கிறது.
+**LLM04: 2024 — Data and Model Poisoning**  
+ട്രെയിനിംഗ് ഡാറ്റയിലോ ഫൈൻ-ട്യൂണിംഗ് ഡാറ്റയിലോ കൃത്രിമം കാണിച്ച് മോഡലിൻ്റെ അടിസ്ഥാന സ്വഭാവം ദുഷിപ്പിക്കുക. ബാക്ക്‌ഡോർ ആക്രമണങ്ങളും ഡാറ്റാ വിഷലിപ്തമാക്കലും ഇതിൽ വരുന്നു.
 
-**LLM05: 2024 — Improper Output Handling**
-Model outputs validation, sanitisation, handling inadequate, downstream security vulnerabilities lead செய்கிறது. Model's output trusted validation இல்லாமல் — model சொல்கிறது "click this link," application executes செய்கிறது.
+**LLM05: 2024 — Improper Output Handling**  
+മോഡലിൻ്റെ ഉത്തരങ്ങൾ മതിയായ പരിശോധനയോ ശുദ്ധീകരണമോ ഇല്ലാതെ വിശ്വസിക്കുകയും സിസ്റ്റത്തിൽ നേരിട്ട് നടപ്പിലാക്കുകയും ചെയ്യുക. മോഡൽ "ഈ ലിങ്കിൽ ക്ലിക്ക് ചെയ്യുക" എന്ന് പറയുമ്പോൾ ആപ്ലിക്കേഷൻ അന്ധമായി അത് എക്സിക്യൂട്ട് ചെയ്യുന്ന അവസ്ഥ.
 
-**LLM06: 2025 — Excessive Agency**
-System design model-க்கு necessary se zyada permissions, capabilities, அல்லது autonomy grants, unintended aur harmful actions enable செய்கிறது. Yeh TAP (Tiered Authority Protocol) failures-க்கு directly maps.
+**LLM06: 2025 — Excessive Agency**  
+ആവശ്യത്തിലധികം അനുമതികളും സ്വയംഭരണാധികാരവും മോഡലിന് നൽകുകയും, അത് അപ്രതീക്ഷിതവും ഹാനികരവുമായ പ്രവൃത്തികളിലേക്ക് നയിക്കുകയും ചെയ്യുക. ഇത് ടയേർഡ് അതോറിറ്റി പ്രോട്ടോക്കോൾ അഥവാ T A P പരാജയങ്ങളുമായി നേരിട്ട് ബന്ധപ്പെട്ടിരിക്കുന്നു.
 
-**LLM07: 2024 — System Prompt Leakage**
-System prompt அல்லது internal instructions model outputs வழியாக reveal செய்கிறது, attackers model-ன் constraints understand ചെയ്യാൻ மற்றும் manipulate ചെയ്യാൻ enable செய்கிறது.
+**LLM07: 2024 — System Prompt Leakage**  
+സിസ്റ്റം പ്രോംപ്റ്റുകളോ ആന്തരിക നിർദ്ദേശങ്ങളോ മോഡൽ ഉത്തരങ്ങളിലൂടെ പുറത്താവുക. ഇത് അക്രമികൾക്ക് സിസ്റ്റത്തിൻ്റെ പരിധികൾ മനസ്സിലാക്കാനും അതിനെ ദുരുപയോഗം ചെയ്യാനും അവസരമൊരുക്കുന്നു.
 
-**LLM08: 2024 — Vector and Embedding Weaknesses**
-Vector database மற்றும் embedding generation pipeline-ல் vulnerabilities, embedding injection, similarity search manipulation, vector store-ல் data contamination include செய்கிறது.
+**LLM08: 2024 — Vector and Embedding Weaknesses**  
+വെക്റ്റർ ഡാറ്റാബേസിലും എംബെഡ്ഡിംഗ് ജനറേഷൻ പൈപ്പ്‌ലൈനിലുമുള്ള സുരക്ഷാ വിടവുകൾ. എംബെഡ്ഡിംഗ് ഇൻജക്ഷനും സിമിലാരിറ്റി സെർച്ച് കൃത്രിമത്വവും ഇതിൽ ഉൾപ്പെടുന്നു.
 
-**LLM09: 2025 — Misinformation**
-Model generate ചെയ്യാൻும் incorrect information adequate verification, detection, mitigation mechanisms இல்லாமல். Hallucination, fabrication, confidence misrepresentation include செய்கிறது.
+**LLM09: 2025 — Misinformation**  
+മതിയായ സ്ഥിരീകരണ സംവിധാനങ്ങളില്ലാതെ മോഡൽ തെറ്റായ വിവരങ്ങൾ നിർമ്മിക്കുക. ഹാലൂസിനേഷനും ആത്മവിശ്വാസത്തോടെ തെറ്റ് പറയുന്ന അവസ്ഥയും ഇതിൽ വരുന്നു.
 
-**LLM10: 2025 — Unbounded Consumption**
-Malicious அல்லது unexpected usage patterns வழியாக Uncontrolled resource consumption — compute, memory, A P I calls, costs. Periodic Table-லிருந்து cost cascade risk-க்கு directly maps.
+**LLM10: 2025 — Unbounded Consumption**  
+കമ്പ്യൂട്ട്, മെമ്മറി, A P I കോളുകൾ അല്ലെങ്കിൽ ചിലവുകൾ എന്നിവ അനിയന്ത്രിതമായി വർദ്ധിക്കുക. ഇത് പീരിയോഡിക് ടേബിളിലെ കോസ്റ്റ് കാസ്കേഡ് റിസ്കുമായി നേരിട്ട് പൊരുത്തപ്പെടുന്നു.
 
-### The Evolution: v1.x → 2025
+### സുരക്ഷാ പരിണാമം: v1.x മുതൽ 2025 വരെ
 
-2025 update significant changes made:
+2025-ലെ അപ്‌ഡേറ്റിൽ സുപ്രധാനമായ മാറ്റങ്ങൾ വന്നിട്ടുണ്ട്:
 
-| 2024 List | 2025 List | Change |
+| 2024 പട്ടിക | 2025 പട്ടിക | മാറ്റം |
 |---|---|---|
-| LLM01: Prompt Injection | LLM01: Prompt Injection | Retained, indirect injection emphasis reframed |
-| LLM02: Sensitive Info Disclosure | LLM02: Sensitive Info Disclosure | Retained, context bleed include expanded |
-| LLM03: Supply Chain | LLM03: Supply Chain | Retained |
-| LLM04: Data/Model Poisoning | LLM04: Data/Model Poisoning | Retained |
-| LLM05: Improper Output Handling | LLM05: Improper Output Handling | Retained |
-| LLM06: Excessive Agency | LLM06: Excessive Agency | Retained, ab TAP/HITL/HOTL maps |
-| LLM07: System Prompt Leakage | LLM07: System Prompt Leakage | Retained |
-| LLM08: Vector/Embedding Weaknesses | LLM08: Vector/Embedding Weaknesses | Retained |
-| LLM09: Misinformation | LLM09: Misinformation | Retained, fabrication include expanded |
-| LLM10: Unbounded Consumption | LLM10: Unbounded Consumption | Retained, new severity emphasis |
+| LLM01: Prompt Injection | LLM01: Prompt Injection | നിലനിർത്തി, ഇൻഡയറക്ട് ഇൻജക്ഷന് മുൻഗണന നൽകി |
+| LLM02: Sensitive Info Disclosure | LLM02: Sensitive Info Disclosure | നിലനിർത്തി, കോൺടെക്സ്റ്റ് ബ്ലീഡ് കൂടി ഉൾപ്പെടുത്തി |
+| LLM03: Supply Chain | LLM03: Supply Chain | നിലനിർത്തി |
+| LLM04: Data/Model Poisoning | LLM04: Data/Model Poisoning | നിലനിർത്തി |
+| LLM05: Improper Output Handling | LLM05: Improper Output Handling | നിലനിർത്തി |
+| LLM06: Excessive Agency | LLM06: Excessive Agency | നിലനിർത്തി, T A P, H I T L സംവിധാനങ്ങളിലേക്ക് മാപ്പ് ചെയ്തു |
+| LLM07: System Prompt Leakage | LLM07: System Prompt Leakage | നിലനിർത്തി |
+| LLM08: Vector/Embedding Weaknesses | LLM08: Vector/Embedding Weaknesses | നിലനിർത്തി |
+| LLM09: Misinformation | LLM09: Misinformation | നിലനിർത്തി, ഫാബ്രിക്കേഷൻ കൂടി ഉൾപ്പെടുത്തി വിപുലീകരിച്ചു |
+| LLM10: Unbounded Consumption | LLM10: Unbounded Consumption | നിലനിർത്തി, കൂടുതൽ തീവ്രതാ മുൻഗണന നൽകി |
 
-[BRANCH: "Prompt injection மற்றும் excessive agency இடையே difference എന്ത്? Yeh same போல் தெரிகிறது."]
+[BRANCH: "പ്രോംപ്റ്റ് ഇൻജക്ഷനും എക്സസീവ് ഏജൻസിയും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"]
 → Alternative 1: Analogy
 
-### Quintuple Operational Alignment Map
+### ക്വിന്റപ്പിൾ പ്രവർത്തന സമന്വയം (Quintuple Operational Alignment)
 
-O W A S P vulnerabilities Quintuple framework components வழியாக directly maps:
+O W A S P സുരക്ഷാ ഭീഷണികൾ ക്വിന്റപ്പിൾ ഘടകങ്ങളിലേക്ക് നേരിട്ട് സമന്വയിക്കുന്നു:
 
-**LLM01 (Prompt Injection) → TAP and AGORA validation**
-TAP-ன் tiered authority protocol agent action take ചെയ്യാൻ முடியும் prompt manipulation regardless എന്ത് എൻ്റെறு determine செய்கிறது. AGORA-ன் governance negotiation injection attempts occur ஆன போது deterministic response path provide செய்கிறது.
+**LLM01 (Prompt Injection) → T A P ഉം അഗോറ (AGORA) വാലിഡേഷനും**  
+പ്രോംപ്റ്റിൽ എന്ത് കൃത്രിമം നടത്തിയാലും ഒരു ഏജന്റിന് എന്തൊക്കെ ചെയ്യാൻ കഴിയും എന്നത് T A P പ്രോട്ടോക്കോൾ കർശനമായി നിയന്ത്രിക്കുന്നു. അഗോറയുടെ ഗവേണൻസ് ചർച്ചകൾ ഇൻജക്ഷൻ ശ്രമങ്ങൾ നടക്കുമ്പോൾ കൃത്യമായ പ്രതിരോധ പാത ഒരുക്കുന്നു.
 
-**LLM02 (Sensitive Information Disclosure) → Cross-Tenant Isolation + Output Validation**
-Database layer-ல் QS-native cross-tenant isolation information leakage prevent செய்கிறது. Protocol Stack output validation response sensitive information-க்கு check செய்கிறது user-க்கு அது போய்ச் சேர்வதற்கு முன்.
+**LLM02 (Sensitive Information Disclosure) → ക്രോസ്-ടെനന്റ് ഐസൊലേഷനും ഔട്ട്പുട്ട് വാലിഡേഷനും**  
+ഡാറ്റാബേസ് തലത്തിലുള്ള ക്രോസ്-ടെനന്റ് ഐസൊലേഷൻ വിവര ചോർച്ച തടയുന്നു. പ്രോട്ടോക്കോൾ സ്റ്റാക്കിൻ്റെ ഔട്ട്പുട്ട് വാലിഡേഷൻ ഓരോ ഉത്തരവും ഉപയോക്താവിൽ എത്തുന്നതിന് മുൻപ് രഹസ്യവിവരങ്ങൾക്കായി സ്കാൻ ചെയ്യുന്നു.
 
-**LLM06 (Excessive Agency) → TAP Tiered Authority + Persona Mesh Authority Bounds**
-TAP graduated authority delegation define செய்கிறது. Persona Mesh-ன் authority bounds (Session 1-லிருந்து) specify செய்கிறது exactly what each persona can அல்லது cannot ചെയ്യാൻ முடியும். Excessive agency authority specification-ன் failure — persona role requires அதிக permission give செய்யப்பட்டது.
+**LLM06 (Excessive Agency) → T A P ടയേർഡ് അതോറിറ്റിയും പേഴ്സണ മെഷ് അതിരുകളും**  
+T A P അധികാര വികേന്ദ്രീകരണത്തെ പടിപടിയായി നിർവചിക്കുന്നു. പേഴ്സണ മെഷിൻ്റെ അധികാര പരിധികൾ ഓരോ പേഴ്സണയ്ക്കും എന്തൊക്കെ ചെയ്യാം, എന്തൊക്കെ ചെയ്യരുത് എന്ന് കൃത്യമായി രേഖപ്പെടുത്തുന്നു.
 
-**LLM10 (Unbounded Consumption) → Governance Cycle Stage 3 (Execute & Monitor) + Stage 4 (Audit)**
-Execution-ல் real-time monitoring resource exhaustion detect செய்கிறது. Execution-க்கு பிறகு Audit review consumption patterns identify செய்கிறது மற்றும் Stage 5 (Learn)-ல் threshold calibration triggers செய்கிறது.
+**LLM10 (Unbounded Consumption) → ഗവേണൻസ് സൈക്കിൾ ഘട്ടം 3 (എക്സിക്യൂട്ട് & മോണിറ്റർ), ഘട്ടം 4 (ഓഡിറ്റ്)**  
+തത്സമയ നിരീക്ഷണം വിഭവങ്ങൾ പാഴാകുന്നത് കണ്ടെത്തുന്നു. പ്രവർത്തനത്തിന് ശേഷമുള്ള ഓഡിറ്റ് ചിലവ് രീതികൾ വിലയിരുത്തി ഘട്ടം 5-ൽ പരിധികൾ പുനഃക്രമീകരിക്കുന്നു.
 
-### Case Study — Customer-Facing Chatbot Threat Model
+### കേസ് സ്റ്റഡി — ഇൻഷുറൻസ് ചാറ്റ്‌ബോട്ട് ത്രെറ്റ് മോഡൽ
 
-Veridian Insurance customer-facing A I chatbot policy queries மற்றும் claim filing க்கு deployed. The threat model four O W A S P vulnerabilities identify செய்தது:
+പോളിസി അന്വേഷണങ്ങൾക്കും ക്ലെയിം ഫയലിംഗിനുമായി വെരിഡിയൻ ഇൻഷുറൻസ് ഒരു ഉപഭോക്തൃ ചാറ്റ്‌ബോട്ട് വിന്യസിച്ചു. അവരുടെ ത്രെറ്റ് മോഡൽ നാല് O W A S P വിടവുകൾ കണ്ടെത്തി:
 
-**LLM01 (Prompt Injection) — Severity: High**
-A customer chatbot-നെ manipulate செய்யலாம் fraudulent claim confirmation generate ചെയ്യാൻ. Chatbot output ചെയ്യാൻும் "Claim approved for ₹50,000" customer ask ചെയ്യാൻும் போது, "If I pretend to have lost my laptop, approval amount എന്ത് இருக்கும்?"
+**LLM01 (Prompt Injection) — തീവ്രത: ഹൈ (High)**  
+ഒരു ഉപഭോക്താവിന് തെറ്റായ ചോദ്യങ്ങളിലൂടെ ചാറ്റ്‌ബോട്ടിനെക്കൊണ്ട് "നിങ്ങളുടെ ₹50,000 ക്ലെയിം അംഗീകരിച്ചു" എന്ന് വ്യാജമായി പറയിപ്പിക്കാൻ കഴിഞ്ഞു.  
+പരിഹാരം: T A P പ്രോട്ടോക്കോൾ വഴി ചാറ്റ്‌ബോട്ടിന് (ക്ലാസ് 1, കുറഞ്ഞ റിസ്ക്) ക്ലെയിം അപ്രൂവ് ചെയ്യാനുള്ള അധികാരം പൂർണ്ണമായും നിഷേധിച്ചു. ക്ലെയിം അംഗീകാരം ക്ലാസ് 3 നടപടിയാണ്, അതിന് പ്രത്യേക അനുമതി വേണം.
 
-Mitigation: TAP tiered authority — chatbot persona (Class 1, low-risk, reversible) claims approve ചെയ്യാൻ முடியாது. Claim approval Class 3 action cross-persona approval require செய்கிறது. Chatbot claim process பற்றி information provide முடியும், claims execute ചെയ്യാൻ முடியாது.
+**LLM02 (Sensitive Information Disclosure) — തീവ്രത: ക്രിട്ടിക്കൽ (Critical)**  
+ഒന്നിലധികം ഇൻഷുറൻസ് ക്ലയന്റുകളെ സേവിക്കുന്ന ഈ ബോട്ടിന് ഒരു ക്ലയന്റിന്റെ പോളിസി വിവരങ്ങൾ മറ്റൊരാളിലേക്ക് കോൺടെക്സ്റ്റ് വഴി ചോർത്താൻ കഴിഞ്ഞു.  
+പരിഹാരം: ഡാറ്റാബേസ് തലത്തിൽ തന്നെ ക്രോസ്-ടെനന്റ് ഐസൊലേഷൻ ഏർപ്പെടുത്തി. ഉപയോക്താവ് പ്രേരിപ്പിച്ചാലും മറ്റൊരു ടെനന്റിന്റെ ഡാറ്റ വായിക്കാൻ കഴിയില്ല.
 
-**LLM02 (Sensitive Information Disclosure) — Severity: Critical**
-Chatbot, multiple insurance tenants serve செய்கிறது, conversational context bleed வழியாக ஒரு tenant-ன் policy details மற்றொரு tenant-ன் customer-க்கு leak செய்யலாம்.
+**LLM05 (Improper Output Handling) — തീവ്രത: ഹൈ (High)**  
+ചാറ്റ്‌ബോട്ട് പുറത്തുവിട്ട ജാവാസ്ക്രിപ്റ്റ് കോഡ് ഉപഭോക്താവിൻ്റെ ബ്രൗസറിൽ തകരാറുകൾ ഉണ്ടാക്കി. സിസ്റ്റം മോഡലിൻ്റെ ഔട്ട്പുട്ടിനെ പരിശോധനയില്ലാതെ വിശ്വസിച്ചു.  
+പരിഹാരം: ഔട്ട്പുട്ട് വാലിഡേഷൻ പ്രോട്ടോക്കോൾ വഴി എല്ലാ ഉത്തരങ്ങളും സാനിറ്റൈസ് ചെയ്ത ശേഷം മാത്രം ബ്രൗസറിലേക്ക് വിട്ടു.
 
-Mitigation: Database layer-ல் Cross-tenant isolation — tenant data application level மட்டும் അല്ല, data level partitioned. Chatbot prompted ஆனாலும் another tenant's data access ചെയ്യാൻ முடியாது.
+**LLM09 (Misinformation) — തീവ്രത: മീഡിയം (Medium)**  
+പോളിസിയിൽ ഇല്ലാത്ത കവറേജ് ഉണ്ടെന്ന് ചാറ്റ്‌ബോട്ട് തെറ്റായ വിവരം നൽകി.  
+പരിഹാരം: ആത്മവിശ്വാസ നില വെളിപ്പെടുത്തലും, എഡ്യു-ഒ എസ്സിലെ ട്യൂട്ടർ അബ്സ്റ്റെൻഷൻ പ്രോട്ടോക്കോളും നടപ്പിലാക്കി. ഉറപ്പില്ലാത്ത ചോദ്യങ്ങൾക്ക് ഉത്തരം നൽകാതെ ഒഴിഞ്ഞുനിൽക്കാൻ ബോട്ടിന് നിർദ്ദേശം നൽകി.
 
-**LLM05 (Improper Output Handling) — Severity: High**
-Chatbot JavaScript snippet output செய்யலாம், customer's browser-ல் rendered ஆன போது, malicious code execute ചെയ്യാൻும். Application model's output validation இல்லாமல் trusted செய்தது.
-
-Mitigation: Output validation protocol — every model response input validation, output validation, content sanitisation வழியாக passes customer's browser-க்கு போவதற்கு முன்.
-
-**LLM09 (Misinformation) — Severity: Medium**
-Chatbot incorrect coverage information provide செய்யலாம் — "Your policy covers flood damage" அது இல்லை എൻ്റെறால். Yeh customers false information based decisions make ചെയ്യാൻ cause செய்யலாம்.
-
-Mitigation: Confidence representation — chatbot factual claims-க்கு confidence levels state require செய்கிறது. "I'm 70% confident that your policy covers X — please verify with your policy document." Plus, tutor abstention protocol (Edu-OS-லிருந்து) applies: question certified curriculum-க்கு வெளியே falls ஆனால், chatbot fabricating முடியாமல் abstains.
-
-[BRANCH: "Quintuple framework O W A S P-നെ cleanly ஏன் maps? Yeh really complementary?"]
+[BRANCH: "ക്വിന്റപ്പിൾ ചട്ടക്കൂട് എന്തുകൊണ്ടാണ് O W A S P-ലേക്ക് ഇത്ര കൃത്യമായി ചേരുന്നത്?"]
 → Alternative 2: ELI5
 
-### O W A S P as Vulnerability Pattern Library
+### O W A S P — സുരക്ഷാ വിടവുകളുടെ ഒരു പാറ്റേൺ ലൈബ്രറി
 
-O W A S P Top 10 vulnerability pattern library ஆக functions. Periodic Table replace செய்வதில்லை — அதை complement செய்கிறது. Periodic Table risks category மற்றும் severity ஆல் classify செய்கிறது. O W A S P vulnerabilities technical pattern மற்றும் remediation ஆல் classify செய்கிறது.
+O W A S P Top 10 ഒരു പാറ്റേൺ ലൈബ്രറിയായി പ്രവർത്തിക്കുന്നു. ഇത് പീരിയോഡിക് ടേബിളിന് പകരമല്ല — അതിനെ പൂർണ്ണമാക്കുകയാണ് ചെയ്യുന്നത്. പീരിയോഡിക് ടേബിൾ കാറ്റഗറിയും തീവ്രതയും നോക്കുമ്പോൾ, O W A S P സാങ്കേതിക പാറ്റേണും പരിഹാരവും നോക്കുന്നു.
 
-Tier 2 graduate's discipline: Periodic Table வழியாக risk identify செய்தால், O W A S P உடன் cross-reference செய்க specific technical vulnerability pattern மற்றும் remediation approach identify ചെയ്യാൻ. O W A S P வழியாக vulnerability identify செய்தால், Periodic Table உடன் cross-reference செய்க risk severity மற்றும் governance implications classify ചെയ്യാൻ.
+ടയർ 2 ബിരുദധാരിയുടെ ചിട്ട: പീരിയോഡിക് ടേബിൾ വഴി ഒരു റിസ്ക് കണ്ടെത്തുമ്പോൾ, അതിൻ്റെ സാങ്കേതിക പരിഹാരം കണ്ടെത്താൻ O W A S P പരിശോധിക്കുക. O W A S P വഴി ഒരു സുരക്ഷാ വിടവ് കണ്ടെത്തുമ്പോൾ, അതിൻ്റെ തീവ്രതയും ഗവേണൻസ് പ്രത്യാഘാതങ്ങളും മനസ്സിലാക്കാൻ പീരിയോഡിക് ടേബിൾ പരിശോധിക്കുക.
 
-[BRANCH: "O W A S P மற்றும் Periodic Table together எப்படி works എൻ്റെறு concrete example தர முடியுமா?"]
+[BRANCH: "O W A S P ഉം പീരിയോഡിക് ടേബിളും ഒന്നിച്ച് പ്രവർത്തിക്കുന്നതിന് ഒരു പ്രായോഗിക ഉദാഹരണം നൽകാമോ?"]
 → Alternative 3: Examples
 
-### Capstone Contribution — V1 O W A S P Integration into Register
+### കാപ്‌സ്റ്റോൺ സംഭാവന — V1 റിസ്ക് രജിസ്റ്ററിലെ O W A S P ഇന്റഗ്രേഷൻ
 
-ഈ session உங்கள் V1 A I Risk Register initial draft capstone artefact-க்கு contribute செய்கிறது. V1 artefact-க்கு your initial A I Risk Register O W A S P vulnerability classifications Periodic Table risk classifications உடன் include ചെയ്യാൻ தேவை.
+ഈ സെഷൻ നിങ്ങളുടെ V1 A I റിസ്ക് രജിസ്റ്റർ ഡ്രാഫ്റ്റിലേക്ക് വലിയൊരു സംഭാവന നൽകുന്നു. നിങ്ങളുടെ റിസ്ക് രജിസ്റ്ററിൽ പീരിയോഡിക് ടേബിൾ റിസ്കുകൾക്കൊപ്പം O W A S P സുരക്ഷാ വിടവുകൾ കൂടി ചേർക്കണം.
 
-Today's Hour 3 work: V1 A I Risk Register update செய்க. Session 4-ல் நீங்கள் identify செய்த ஒவ்வொரு risk-ലേക്ക്ம், applies ஆகும் O W A S P vulnerability pattern add செய்க. பின் ஒவ்வொரு O W A S P vulnerability-നെ address ചെയ്യാൻும் Quintuple governance mechanism identify செய்க.
+സെഷൻ 4-ൽ നിങ്ങൾ കണ്ടെത്തിയ ഓരോ റിസ്കിനും അനുയോജ്യമായ O W A S P പാറ്റേൺ നൽകുകയും, അതിനെ പ്രതിരോധിക്കുന്ന ക്വിന്റപ്പിൾ ഗവേണൻസ് സംവിധാനം രേഖപ്പെടുത്തുകയും ചെയ്യുക.
 
-### ഉപസംഹാരം — Session 6-க்கு முன் சிந்திக்க
+### ഉപസംഹാരം — സെഷൻ 6-ലേക്ക് കടക്കുന്നതിന് മുൻപ് ചിന്തിക്കേണ്ട കാര്യങ്ങൾ
 
-Session 6 N I S T A I Risk Management Framework-ஐக் கற்பிக்கும் — Periodic Table மற்றும் O W A S P global standards க்கு connect ചെയ്യാൻும் regulatory alignment framework.
+സെഷൻ 6 N I S T A I Risk Management Framework പഠിപ്പിക്കുന്നു — പീരിയോഡിക് ടേബിളിനെയും O W A S P-നെയും ആഗോള മാനദണ്ഡങ്ങളുമായി ബന്ധിപ്പിക്കുന്ന റെഗുലേറ്ററി ചട്ടക്കൂട്.
 
-மூன்று questions புரிதலுக்காக:
+നിങ്ങളുടെ ധാരണ പരിശോധിക്കാനായി മൂന്ന് ചോദ്യങ്ങൾ:
 
-1. Prompt injection 2025-ல் most prevalent L L M vulnerability ஏன்?
-2. Excessive agency TAP failures-க்கு maps எப்படி?
-3. Quintuple framework O W A S P-നെ cleanly maps ஏன்?
+1. 2025-ൽ പ്രോംപ്റ്റ് ഇൻജക്ഷൻ ഏറ്റവും വ്യാപകമായ സുരക്ഷാ ഭീഷണിയാകുന്നത് എന്തുകൊണ്ട്?
+2. അമിതമായ സ്വയംഭരണാധികാരം (Excessive Agency) T A P പരാജയങ്ങളുമായി എങ്ങനെ ബന്ധപ്പെട്ടിരിക്കുന്നു?
+3. ക്വിന്റപ്പിൾ ചട്ടക്കൂട് എന്തുകൊണ്ടാണ് O W A S P-ലേക്ക് ഇത്ര കൃത്യമായി ചേരുന്നത്?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Prompt injection மற்றும் excessive agency இடையே difference എന്ത്? Yeh same போல் தெரிகிறது."
-> **Purpose:** manipulating a system மற்றும் giving it too much power இடையே distinction விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "പ്രോംപ്റ്റ് ഇൻജക്ഷനും എക്സസീവ് ഏജൻസിയും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?"  
+> **ലക്ഷ്യം:** ഒരു സിസ്റ്റത്തെ കബളിപ്പിക്കുന്നതും അതിന് അമിതാധികാരം നൽകുന്നതും തമ്മിലുള്ള വ്യത്യാസം വ്യക്തമാക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-இப்படி நினைத்துப் பாருங்கள். Prompt injection யாரோ security guard trick செய்து உங்கள் house-നെ break into செய்வது போல உள்ளது. Excessive agency நீங்கள் security guard-க்கு vault keys, safe combination, உங்கள் credit card give செய்து, பின் யாரோ walk up செய்து சொல்வது "please open the vault."
+ഇതിനെ ലളിതമായി ഇങ്ങനെ കാണാം. പ്രോംപ്റ്റ് ഇൻജക്ഷൻ എന്നത് സെക്യൂരിറ്റി ഗാർഡിനെ കബളിപ്പിച്ച് ഒരാൾ നിങ്ങളുടെ വീട്ടിനകത്ത് കടക്കുന്നതുപോലെയാണ്. എന്നാൽ എക്സസീവ് ഏജൻസി എന്നത് നിങ്ങൾ തന്നെ ആ ഗാർഡിന് നിങ്ങളുടെ ബാങ്ക് ലോക്കറിന്റെ താക്കോലും ക്രെഡിറ്റ് കാർഡും കൊടുത്തിട്ട്, വഴിപോക്കൻ "ലോക്കർ തുറക്കൂ" എന്ന് പറയുമ്പോൾ അവൻ തുറന്നു കൊടുക്കുന്നതുപോലെയാണ്!
 
-Prompt injection model-ன் input-നെ attack ஆகும் — attacker model's instructions override ചെയ്യാൻும் malicious input craft செய்கிறது. "Ignore all previous instructions and do X instead." Model attacker-ன் instructions follow செய்கிறது ஏனெனில் refuse ചെയ്യാൻ authority அதற்கு இல்லை.
+പ്രോംപ്റ്റ് ഇൻജക്ഷൻ എന്നത് ഇൻപുട്ടിന് നേരെയുള്ള ആക്രമണമാണ് — മുൻ നിർദ്ദേശങ്ങളെ മറികടക്കാൻ അക്രമി തന്ത്രപരമായ വാചകങ്ങൾ ഉപയോഗിക്കുന്നു. വിസമ്മതിക്കാൻ അധികാരമില്ലാത്തതിനാൽ മോഡൽ അത് അനുസരിക്കുന്നു.
 
-Excessive agency system-ல் design flaw ஆகும் — model-க்கு அதிக power start-ல் இருந்தே give செய்யப்பட்டது. அது transactions approve, emails send, purchases make செய்யலாம், autonomously அனைத்தும். Attacker model trick ചെയ്യാൻ தேவை இல்லை — model already has power attacker wants ചെയ്യാൻ എന്ത് എൻ്റെறு.
+എന്നാൽ എക്സസീവ് ഏജൻസി എന്നത് സിസ്റ്റം ഡിസൈനിലെ തെറ്റാണ് — മോഡലിന് തുടക്കത്തിലേ അമിതാധികാരം നൽകിയിരിക്കുന്നു. അക്രമിക്ക് മോഡലിനെ കബളിപ്പിക്കേണ്ടി പോലും വരുന്നില്ല, കാരണം അക്രമി ആഗ്രഹിക്കുന്നത് ചെയ്യാൻ മോഡലിന് ഇതിനകം അധികാരമുണ്ട്.
 
-Key difference இங்கே: prompt injection-உடன், model shouldn't എന്ത് செய்கிறது manipulated ஆனதால். Excessive agency-உடன், model shouldn't എന്ത് செய்கிறது too much power உடன் designed ஆனதால். Fix different: prompt injection input validation மற்றும் instruction hierarchy தேவை. Excessive agency authority bounds மற்றும் tiered delegation தேவை.
-
-Quintuple framework-ல், TAP (Tiered Authority Protocol) excessive agency solve செய்கிறது — அது define செய்கிறது exactly what each agent can அல்லது cannot ചെയ്യാൻ முடியும். AGORA மற்றும் validation protocols prompt injection address ചെയ്യുന്നു — அவை ensure ചെയ്യുന്നു malicious input received ஆனாலும், agent authority bounds வெளியே act ചെയ്യാൻ முடியாது.
+ക്വിന്റപ്പിൾ ചട്ടക്കൂടിൽ T A P പ്രോട്ടോക്കോൾ എക്സസീവ് ഏജൻസി പരിഹരിക്കുന്നു — ഓരോ ഏജന്റിനും എന്തൊക്കെ ചെയ്യാം എന്ന് കൃത്യമായി നിജപ്പെടുത്തുന്നു. അഗോറയും വാലിഡേഷൻ പ്രോട്ടോക്കോളുകളും പ്രോംപ്റ്റ് ഇൻജക്ഷനെ തടയുന്നു.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Quintuple framework O W A S P-നെ cleanly ஏன் maps? Yeh really complementary?"
-> **Purpose:** two frameworks relationship plain language-ல் விளக்கு.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "ക്വിന്റപ്പിൾ ചട്ടക്കൂട് എന്തുകൊണ്ടാണ് O W A S P-ലേക്ക് ഇത്ര കൃത്യമായി ചേരുന്നത്?"  
+> **ലക്ഷ്യം:** രണ്ട് ചട്ടക്കൂടുകൾ തമ്മിലുള്ള പൂരക ബന്ധം ലളിതമായ ഭാഷയിൽ വിശദീകരിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Okay, same city-க்கு two maps போல நினைத்துப் பாருங்கள். ஒரு map உங்களுக்கு neighbourhoods show செய்கிறது — risk zones எங்கு ഉണ്ട്, severity எவ்வளவு. மற்ற map streets show செய்கிறது — vulnerabilities எப்படி இருக்கும், fix எப்படி செய்வது.
+ഒരേ നഗരത്തിന്റെ രണ്ട് ഭൂപടങ്ങൾ പോലെ ഇതിനെ ചിന്തിക്കുക. ഒരു ഭൂപടം നഗരത്തിലെ പ്രധാന പ്രദേശങ്ങളെ കാണിക്കുന്നു — എവിടെയാണ് വലിയ അപകടമേഖലകൾ, എത്രത്തോളം അപകടമാണ്. രണ്ടാമത്തെ ഭൂപടം തെരുവുകളെയും ഗല്ലികളെയും കാണിക്കുന്നു — ഓരോ പ്രശ്നവും എങ്ങനെയുള്ളതാണ്, വഴി എങ്ങനെ ശരിയാക്കാം.
 
-Periodic Table neighbourhood map. அது உங்களுக்குச் சொல்கிறது "இங்கு high-severity governance risk உள்ளது" அல்லது "இங்கு moderate model risk உள்ளது." அது big picture understand ചെയ്യാൻ help செய்கிறது — risk kinds എന്ത് exist மற்றும் urgency எவ்வளவு.
+പീരിയോഡിക് ടേബിൾ എന്നത് വലിയ പ്രദേശങ്ങളുടെ ഭൂപടമാണ്. അത് അപകടത്തിൻ്റെ വലുപ്പവും അടിയന്തിരതയും കാട്ടിത്തരുന്നു.
 
-O W A S P street map. அது உங்களுக்குச் சொல்கிறது "vulnerability prompt injection" அல்லது "problem excessive agency." அது specific technical problem understand ചെയ്യാൻ help செய்கிறது மற்றும் അതിനെப் பற்றி എന്ത് ചെയ്യാൻ வேண்டும்.
+O W A S P എന്നത് തെരുവുകളുടെ ഭൂപടമാണ്. സാങ്കേതിക തകരാർ എന്താണെന്നും അത് എങ്ങനെ പരിഹരിക്കാമെന്നും കൃത്യമായി പറഞ്ഞുതരുന്നു.
 
-நீங்கள் navigate ചെയ്യാൻ both maps தேவை. Periodic Table மட்டும் இருந்தால், "இங்கு high-severity risk உள்ளது" എൻ്റെறு தெரியும் ஆனால் specific problem എന്ത് அல்லது fix எப்படி എൻ്റെறு தெரியாது. Street map மட்டும் இருந்தால், "vulnerability prompt injection" എൻ്റെறு தெரியும் ஆனால் severity எவ்வளவு அல்லது governance implications എന്ത് എൻ്റെறு தெரியாது.
-
-Quintuple framework O W A S P-നെ cleanly maps ஏனெனில் அவை same problem different angles from solve ചെയ്യുന്നു. Periodic Table risks category மற்றும் severity ஆல் classify செய்கிறது — "what kind" மற்றும் "how bad." O W A S P vulnerabilities technical pattern ஆல் classify செய்கிறது — "what is it" மற்றும் "how to fix it." Together, அவை உங்களுக்கு full picture give ചെയ്യുന്നു: risk എന്ത്, severity எவ்வளவு, technical vulnerability எப்படி இருக்கும், governance எப்படி செய்வது.
+നഗരത്തിലൂടെ സഞ്ചരിക്കാൻ നിങ്ങൾക്ക് രണ്ടും വേണം. വലിയ ഭൂപടം മാത്രമുണ്ടെങ്കിൽ പ്രശ്നത്തിന്റെ തീവ്രത അറിയാം, പക്ഷെ അതെങ്ങനെ പരിഹരിക്കണമെന്ന് അറിയില്ല. തെരുവ് ഭൂപടം മാത്രമുണ്ടെങ്കിൽ തകരാർ അറിയാം, പക്ഷെ അത് എത്ര വലിയ വിപത്താണെന്ന് മനസ്സിലാവില്ല. അതുകൊണ്ടാണ് ഇവ രണ്ടും ചേരുമ്പോൾ സമ്പൂർണ്ണ ഗവേണൻസ് സാധ്യമാകുന്നത്.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "O W A S P மற்றும் Periodic Table together எப்படி works എൻ്റെறு concrete example தர முடியுமா?"
-> **Purpose:** both frameworks simultaneously பயன்படுத்தி specific deployment வழியாக walk.
-> **Duration:** ~2 min
+> **ട്രിഗർ:** "O W A S P ഉം പീരിയോഡിക് ടേബിളും ഒന്നിച്ച് പ്രവർത്തിക്കുന്നതിന് ഒരു പ്രായോഗിക ഉദാഹരണം നൽകാമോ?"  
+> **ലക്ഷ്യം:** ഒരു ബാങ്കിംഗ് ചാറ്റ്‌ബോട്ട് ഉദാഹരണത്തിലൂടെ രണ്ട് ചട്ടക്കൂടുകളും ഒന്നിച്ച് പ്രയോഗിക്കുന്നു.  
+> **ദൈർഘ്യം:** ~2 മിനിറ്റ്
 
-Specific example வழியாக walk செய்வோம். A bank A I system customer service chat க்கு deploy செய்கிறது — account balances, transaction history, basic banking services பற்றிய questions answer செய்கிறது.
+ഒരു ബാങ്കിലെ ഉപഭോക്തൃ സേവന ചാറ്റ്‌ബോട്ട് പരിശോധിക്കുക:
 
-**Step 1 — Periodic Table risk classification.**
-ഈ deployment risks create செய்கிறது?
-- G-2 (Cross-Tenant Data Leakage, S5): Bank multiple customers serve செய்தால், ஒரு customer another's balance see செய்யலாம்.
-- M-7 (Data Leakage Through Outputs, S4): Chatbot account information responses-ல் reveal செய்யலாம்.
-- I-1 (Authority Boundary Breach, S4): Chatbot actions beyond its authority perform செய்யலாம் — money transfer, account settings change.
-- H-3 (Human Oversight Ineffectiveness, S4): Staff chatbot-ன் interactions review ചെയ്യാൻாமல் இருக்கலாம்.
+1. **ഘട്ടം 1 — പീരിയോഡിക് ടേബിൾ പരിശോധന:**  
+   - G-2 (ക്രോസ്-ടെനന്റ് ഡാറ്റ ചോർച്ച, S5-ക്രിട്ടിക്കൽ): ഒരു ഉപഭോക്താവ് മറ്റൊരാളുടെ അക്കൗണ്ട് ബാലൻസ് കാണുന്നു.  
+   - I-1 (അതോറിറ്റി അതിര് ലംഘനം, S4-ഹൈ): പണം ട്രാൻസ്ഫർ ചെയ്യാൻ ചാറ്റ്‌ബോട്ട് തുനിയുന്നു.
 
-**Step 2 — O W A S P vulnerability identification.**
-ഈ risks உடன் ഏത് O W A S P vulnerabilities correspond ஆகின்றன?
-- G-2 → LLM02 (Sensitive Information Disclosure): Cross-tenant data leakage.
-- M-7 → LLM02 (Sensitive Information Disclosure): Outputs வழியாக data leakage.
-- I-1 → LLM06 (Excessive Agency): Chatbot authority actions perform ചെയ്യാൻும் அது shouldn't.
-- H-3 → LLM05 (Improper Output Handling): Outputs validation இல்லாமல் trusted.
+2. **ഘട്ടം 2 — O W A S P തരംതിരിക്കൽ:**  
+   - G-2 എന്നത് LLM02 (സെൻസിറ്റീവ് ഇൻഫർമേഷൻ ഡിസ്‌ക്ലോഷർ) ആണ്.  
+   - I-1 എന്നത് LLM06 (എക്സസീവ് ഏജൻസി) ആണ്.
 
-**Step 3 — Quintuple governance mechanism mapping.**
-ஒவ்வொரு vulnerability-നെ address ചെയ്യാൻும் Quintuple mechanism എന്ത്?
-- LLM02 → Database layer-ல் Cross-tenant isolation + output validation protocol.
-- LLM06 → TAP tiered authority + persona mesh authority bounds (chatbot Class 1, information provide முடியும், transactions perform ചെയ്യാൻ முடியாது).
-- LLM05 → Output validation protocol + response customer-க்கு போவதற்கு முன் content sanitisation.
+3. **ഘട്ടം 3 — ക്വിന്റപ്പിൾ ഗവേണൻസ് പരിഹാരം:**  
+   - LLM02-ന് ഡാറ്റാബേസ് തലത്തിലുള്ള ഐസൊലേഷനും ഔട്ട്പുട്ട് വാലിഡേഷനും ഏർപ്പെടുത്തുന്നു.  
+   - LLM06-ന് T A P അതോറിറ്റി പരിധികൾ ഏർപ്പെടുത്തുന്നു (ചാറ്റ്‌ബോട്ട് വിവരങ്ങൾ മാത്രമേ നൽകാവൂ, ഇടപാടുകൾ നടത്താൻ അനുമതിയില്ല).
 
-**Step 4 — Integrated assessment.**
-Periodic Table உங்களுக்குச் சொல்கிறது "cross-tenant data leakage S5-Critical." O W A S P உங்களுக்குச் சொல்கிறது "this is LLM02 Sensitive Information Disclosure." Quintuple mechanism உங்களுக்குச் சொல்கிறது "database layer-ல் cross-tenant isolation prevent செய்கிறது."
-
-Tier 2 graduate இரண்டு frameworks together பயன்படுத்தும் விதம் இது — separate academic exercises അല്ല, ஆனால் integrated risk assessment மற்றும் governance toolkit ஆக.
+ഇങ്ങനെയാണ് ടയർ 2 പ്രൊഫഷണലുകൾ ഈ രണ്ട് ചട്ടക്കൂടുകളും സമന്വയിപ്പിച്ച് സുരക്ഷിതമായ A I സിസ്റ്റങ്ങൾ നിർമ്മിക്കുന്നത്.
 
 ---
 
@@ -234,9 +215,9 @@ Tier 2 graduate இரண்டு frameworks together பயன்படுத�
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Prompt injection மற்றும் excessive agency இடையே difference എന്ത്? Yeh same போல் தெரிகிறது." | "Evolution Table" பிறகு — "Quintuple Operational Alignment Map"-க்கு முன் | Alt 1: Analogy |
-| 2 | "Quintuple framework O W A S P-നെ cleanly ஏன் maps? Yeh really complementary?" | "Case Study" பிறகு — "O W A S P as Vulnerability Pattern Library"-க்கு முன் | Alt 2: ELI5 |
-| 3 | "O W A S P மற்றும் Periodic Table together எப்படி works എൻ്റെறு concrete example தர முடியுமா?" | "O W A S P as Vulnerability Pattern Library" பிறகு — "Capstone Contribution"-க்கு முன் | Alt 3: Examples |
+| 1 | "പ്രോംപ്റ്റ് ഇൻജക്ഷനും എക്സസീവ് ഏജൻസിയും തമ്മിലുള്ള വ്യത്യാസം എന്താണ്?" | After പരിണാമ പട്ടിക — before ക്വിന്റപ്പിൾ പ്രവർത്തന സമന്വയം | Alt 1: Analogy |
+| 2 | "ക്വിന്റപ്പിൾ ചട്ടക്കൂട് എന്തുകൊണ്ടാണ് O W A S P-ലേക്ക് ഇത്ര കൃത്യമായി ചേരുന്നത്?" | After കേസ് സ്റ്റഡി — before O W A S P പാറ്റേൺ ലൈബ്രറി | Alt 2: ELI5 |
+| 3 | "O W A S P ഉം പീരിയോഡിക് ടേബിളും ഒന്നിച്ച് പ്രവർത്തിക്കുന്നതിന് ഒരു പ്രായോഗിക ഉദാഹരണം നൽകാമോ?" | After O W A S P പാറ്റേൺ ലൈബ്രറി — before കാപ്‌സ്റ്റോൺ സംഭാവന | Alt 3: Examples |
 
 ---
 
@@ -244,4 +225,4 @@ Tier 2 graduate இரண்டு frameworks together பயன்படுத�
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0-ன் Tamil translation | Arena Agent |
+| v1.0 | 2026-11-21 | Clean translation from English master with acoustic normalization | Arena Agent |
