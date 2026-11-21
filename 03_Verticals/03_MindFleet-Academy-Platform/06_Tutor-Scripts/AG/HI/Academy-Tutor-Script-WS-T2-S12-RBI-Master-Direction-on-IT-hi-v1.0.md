@@ -14,213 +14,213 @@ estimated_audio_duration: 13 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T2-S12: RBI Master Direction on IT (Hindi)
+# Tutor Script — WS-T2-S12: R B I Master Direction on I T (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 12 concepts ko conversational voice tutor script — RBI Master Direction on Information Technology, financial sector ki IT governance requirements aur AI systems par unka implications ki full depth.
+> **यह स्क्रिपट क्या करता है:** Session 12 concepts को conversational voice tutor script — R B I Master Direction on Information Technology, financial sector की I T governance requirements और A I systems पर उनका implications की full depth.
 >
-> **उपयोग विधि:** Main script primary teaching hai. Alternatives specific branching points par triggered hoti hain.
+> **उपयोग विधि:** Main script primary teaching है। Alternatives specific branching points पर triggered होती हैं।
 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — The Financial Sector's IT Governance Foundation
+### शुरुआत — The Financial Sector's I T Governance Foundation
 
-Session 11 DPDP Act — India ki data protection law — sikhaya tha. Ab aap financial sector ki IT governance requirements mein gehre jaate hain: the RBI Master Direction on Information Technology. Yeh regulatory foundation hai jo har Indian bank aur financial institution ko comply karna hota hai — aur financial sector mein deployed AI systems ke liye isske direct implications hain.
+Session 11 D P D P Act — India की data protection law — sikhaya था। अब aap financial sector की I T governance requirements में गहरे जाते हैं: the R B I Master Direction on Information Technology. यह regulatory foundation है jo har Indian bank और financial institution को comply करना होता है — और financial sector में deployed A I systems के लिए isske direct implications हैं।
 
-RBI Master Direction on IT banking sector mein IT governance consolidate aur strengthen karne ke liye issue kiya gaya. Yeh RBI dwara regulate hone waale sabhi banks aur financial institutions par apply hoti hai. AI systems ke liye, isska matlab hai: bank dwara deployed har AI system bank ke IT governance framework mein integrate hona chahiye, cybersecurity standards meet karna chahiye, aur business continuity plans hona chahiye.
+R B I Master Direction on I T banking sector में I T governance consolidate और strengthen करने के लिए issue किया गया। यह R B I dwara regulate होने waale sabhi banks और financial institutions पर apply होती है। A I systems के लिए, isska मतलब है: bank dwara deployed har A I system bank के I T governance framework में integrate होना चाहिए, cybersecurity standards meet करना चाहिए, और business continuity plans होना चाहिए।
 
 ### The Master Direction's Core Requirements
 
-Master Direction several key areas ko cover karti hai:
+Master Direction several key areas को cover करती है:
 
-**IT Governance Framework:** Banks ko ek IT governance framework establish karna chahiye clear accountability ke saath. Board of Directors IT governance ke liye accountable hai. CEO aur CTO implementation ke liye accountable hain. Ek IT Governance Committee IT strategy aur risk management ko oversee karti hai.
+**I T Governance Framework:** Banks को एक I T governance framework establish करना चाहिए clear accountability के साथ। Board of Directors I T governance के लिए accountable है। C E O और C T O implementation के लिए accountable हैं। एक I T Governance Committee I T strategy और risk management को oversee करती है।
 
-**Risk Management:** Banks ko comprehensive IT risk management framework maintain karna chahiye. Yeh risk identification, assessment, mitigation, aur monitoring include karti hai. AI systems ke liye, isska matlab hai: AI risks Periodic Table ka use karte hue identify aur assess kiye jaane chahiye, Governance Cycle ka use karte hue mitigate kiye jaane chahiye, aur Protocol Stack ke through monitor kiye jaane chahiye.
+**Risk Management:** Banks को comprehensive I T risk management framework maintain करना चाहिए। यह risk identification, assessment, mitigation, और monitoring include करती है। A I systems के लिए, isska मतलब है: A I risks Periodic Table का use करते हुए identify और assess किए jaane चाहिए, Governance Cycle का use करते हुए mitigate किए jaane चाहिए, और Protocol Stack के through monitor किए jaane चाहिए।
 
-**Cybersecurity:** Banks ko robust cybersecurity measures implement karna chahiye. Yeh network security, application security, data security, aur security operations include karti hai. AI systems ke liye, isska matlab hai: AI system ke data pipelines secure hone chahiye, model ke outputs validated hone chahiye, aur system adversarial attacks se protect hona chahiye.
+**Cybersecurity:** Banks को robust cybersecurity measures implement करना चाहिए। यह network security, application security, data security, और security operations include करती है। A I systems के लिए, isska मतलब है: A I system के data pipelines secure होने चाहिए, model के outputs validated होने चाहिए, और system adversarial attacks से protect होना चाहिए।
 
-**Business Continuity Planning:** Banks ko IT systems ke liye business continuity plans maintain karna chahiye. Yeh disaster recovery, backup and restoration, aur incident response include karti hai. AI systems ke liye, isska matlab hai: agar AI system fail hota hai, toh bank operations continue kar sakti hai — manual processes ke through ya fallback system ke through.
+**Business Continuity Planning:** Banks को I T systems के लिए business continuity plans maintain करना चाहिए। यह disaster recovery, backup and restoration, और incident response include करती है। A I systems के लिए, isska मतलब है: अगर A I system fail होता है, तो bank operations continue कर सकती है — manual processes के through ya fallback system के through.
 
-**Outsourcing and Vendor Management:** Banks ko IT outsourcing risks manage karne chahiye. Yeh vendor due diligence, contractual safeguards, aur ongoing monitoring include karti hai. AI systems ke liye, isska matlab hai: agar AI system third-party vendor dwara provide kiya ja raha hai, toh bank ensure karna chahiye ki vendor Master Direction ke requirements meet karta hai.
+**Outsourcing and Vendor Management:** Banks को I T outsourcing risks manage करने चाहिए। यह vendor due diligence, contractual safeguards, और ongoing monitoring include करती है। A I systems के लिए, isska मतलब है: अगर A I system third-party vendor dwara provide किया जा रहा है, तो bank ensure करना चाहिए की vendor Master Direction के requirements meet करता है।
 
-**Data Governance:** Banks ko data governance policies maintain karne chahiye. Yeh data quality, data security, data privacy, aur data lifecycle management include karti hai. AI systems ke liye, isska matlab hai: data governance ke eight pillars (Session 10 se) implement kiye jaane chahiye.
+**Data Governance:** Banks को data governance policies maintain करने चाहिए। यह data quality, data security, data privacy, और data lifecycle management include करती है। A I systems के लिए, isska मतलब है: data governance के eight pillars (Session 10 से) implement किए jaane चाहिए।
 
-### The Master Direction and AI Systems
+### The Master Direction and A I Systems
 
-Master Direction specifically AI ko mention nahi karti — yeh AI governance priority banne se pehle likha gaya tha. Lekin isske requirements AI systems par unke IT infrastructure ke through apply hote hain:
+Master Direction specifically A I को mention नहीं करती — यह A I governance priority banne से पहले likha गया था। लेकिन isske requirements A I systems पर उनके I T infrastructure के through apply होते हैं:
 
-**AI as IT Asset:** AI system ek IT asset hai. Yeh inventoried, risk-assessed, aur governed hona chahiye jaise koi aur IT system. Bank ke IT governance framework mein AI system cover hona chahiye.
+**A I as I T Asset:** A I system एक I T asset है। यह inventoried, risk-assessed, और governed होना चाहिए जैसे कोई और I T system. Bank के I T governance framework में A I system cover होना चाहिए।
 
-**AI Data Pipelines:** AI system ke data pipelines IT systems hain. Yeh cybersecurity standards meet karna chahiye. Data encrypted hona chahiye, access controlled hona chahiye, aur breaches detect hona chahiye.
+**A I Data Pipelines:** A I system के data pipelines I T systems हैं। यह cybersecurity standards meet करना चाहिए। Data encrypted होना चाहिए, access controlled होना चाहिए, और breaches detect होना चाहिए।
 
-**AI Model Risk:** AI model IT risk ka source hai. Model failures, bias, aur drift manage karne jaane wala IT risks hain. Bank ke risk management framework mein AI model risk cover hona chahiye.
+**A I Model Risk:** A I model I T risk का source है। Model failures, bias, और drift manage करने jaane वाला I T risks हैं। Bank के risk management framework में A I model risk cover होना चाहिए।
 
-**AI Business Continuity:** AI system ka failure ek IT disruption hai. Bank ke paas AI system failures ke liye business continuity plan hona chahiye — AI system down hone par operations kaise continue karni hain.
+**A I Business Continuity:** A I system का failure एक I T disruption है। Bank के पास A I system failures के लिए business continuity plan होना चाहिए — A I system down होने पर operations कैसे continue karni हैं।
 
-**AI Vendor Risk:** Agar AI system third-party vendor dwara provide kiya ja raha hai, toh bank vendor risk manage karna chahiye. Vendor IT governance, cybersecurity, aur data protection mein Master Direction ke requirements meet karna chahiye.
+**A I Vendor Risk:** अगर A I system third-party vendor dwara provide किया जा रहा है, तो bank vendor risk manage करना चाहिए। Vendor I T governance, cybersecurity, और data protection में Master Direction के requirements meet करना चाहिए।
 
-[BRANCH: "What if a bank uses an AI system developed in-house? Does the Master Direction still apply?"]
+[BRANCH: "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"]
 → Alternative 1: Analogy
 
-### Enterprise Case Study — NBFC AI Governance
+### Enterprise Case Study — N B F C A I Governance
 
-Ek ₹480 crore Indian NBFC AI credit scoring system deploy kiya. NBFC ko RBI Master Direction on IT ka compliance karna pada:
+एक 480 करोड़ रुपये Indian N B F C A I credit scoring system deploy किया। N B F C को R B I Master Direction on I T का compliance करना pada:
 
-**IT Governance Framework:** NBFC ke Board ne IT governance policy approve kiya. CTO ko IT governance ke liye accountability assign kiya gaya. IT Governance Committee establish kiya gaya — CTO, CFO, aur ek risk management representative include karke — IT strategy aur risk management ko oversee karne ke liye.
+**I T Governance Framework:** N B F C के Board ne I T governance policy approve किया। C T O को I T governance के लिए accountability assign किया गया। I T Governance Committee establish किया गया — C T O, CFO, और एक risk management representative include karke — I T strategy और risk management को oversee करने के लिए।
 
-**Risk Management:** AI credit scoring system Periodic Table ka use karte hue risk-assessed kiya gaya. G-1 (Biased Adjudication, S4) aur H-3 (Human Oversight Ineffectiveness, S4) primary risks ke roop mein identify kiye gaye. Governance Cycle implement kiya gaya — har AI credit decision Draft, Approve, Execute & Monitor, Audit, aur Learn ke through flow hua.
+**Risk Management:** A I credit scoring system Periodic Table का use करते हुए risk-assessed किया गया। G-1 (Biased Adjudication, S4) और H-3 (Human Oversight Ineffectiveness, S4) primary risks के roop में identify किए गए। Governance Cycle implement किया गया — har A I credit decision Draft, Approve, Execute & Monitor, Audit, और Learn के through flow हुआ।
 
-**Cybersecurity:** AI system ke data pipelines secure kiye gaye — encryption at rest aur in transit, access controls, network security. Model ke outputs validated kiye gaye — sensitive information AI recommendations ke through leak nahi ho sakti. System adversarial attacks se protect kiya gaya — prompt injection attempts detect kiye gaye aur block kiye gaye.
+**Cybersecurity:** A I system के data pipelines secure किए गए — encryption at rest और in transit, access controls, network security. Model के outputs validated किए गए — sensitive information A I recommendations के through leak नहीं ho सकती। System adversarial attacks से protect किया गया — prompt injection attempts detect किए गए और block किए गए।
 
-**Business Continuity Planning:** Business continuity plan develop kiya gaya — agar AI system fail hota hai, toh loan officers manual credit scoring use karke traditional methods ko wapas laa sakte hain. Plan quarterly test kiya gaya.
+**Business Continuity Planning:** Business continuity plan develop किया गया — अगर A I system fail होता है, तो loan officers manual credit scoring use karke traditional methods को wapas laa सकते हैं। Plan quarterly test किया गया।
 
-**Vendor Management:** NBFC ke AI platform vendor ko due diligence ka subject banaya gaya — vendor ke IT governance, cybersecurity, aur data protection practices audit kiye gaye. Contractual safeguards implement kiye gaye — vendor se Master Direction ke standards maintain karne ki required ki gayi.
+**Vendor Management:** N B F C के A I platform vendor को due diligence का subject बनाया गया — vendor के I T governance, cybersecurity, और data protection practices audit किए गए। Contractual safeguards implement किए गए — vendor से Master Direction के standards maintain करने की required की गई।
 
-**Data Governance:** Data governance ke eight pillars implement kiye gaye. Data quality, security, privacy, lifecycle, ownership, lineage, framework, aur compliance sabhi addressed kiye gaye.
+**Data Governance:** Data governance के eight pillars implement किए गए। Data quality, security, privacy, lifecycle, ownership, lineage, framework, और compliance sabhi addressed किए गए।
 
-Result: NBFC RBI Master Direction compliant raha. RBI dwara annual inspection kiya gaya toh, NBFC complete IT governance demonstrate kar saka — AI system ke IT governance framework mein integration include karke.
+Result: N B F C R B I Master Direction compliant रहा। R B I dwara annual inspection किया गया तो, N B F C complete I T governance demonstrate कर saka — A I system के I T governance framework में integration include karke.
 
-[BRANCH: "How does the RBI Master Direction compare to the EU AI Act? Which is stricter?"]
+[BRANCH: "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"]
 → Alternative 2: ELI5
 
-### RBI Digital Lending Guidelines — Additional AI Requirements
+### R B I Digital Lending Guidelines — Additional A I Requirements
 
-RBI ne Digital Lending Guidelines bhi issue ki hain jo specifically digital lenders, fintech companies include karke, apply karti hain. Yeh guidelines specific AI-related requirements include karti hain:
+R B I ne Digital Lending Guidelines भी issue की हैं jo specifically digital lenders, fintech companies include karke, apply करती हैं। यह guidelines specific A I-related requirements include करती हैं:
 
-**Transparency in Lending Algorithms:** AI system ka decision-making process borrowers ke liye transparent hona chahiye. Agar AI loan deny karta hai, toh borrower ko explanation milna chahiye — kya factors ne decision ko influence kiya.
+**Transparency in Lending Algorithms:** A I system का decision-making process borrowers के लिए transparent होना चाहिए। अगर A I loan deny करता है, तो borrower को explanation मिलना चाहिए — क्या factors ne decision को influence किया।
 
-**Prohibition of Unfair Practices:** AI system unfair practices mein engage nahi kar sakta — discriminatory lending, predatory pricing, ya misleading borrowers. Yeh Periodic Table G-1 (Biased Adjudication, S4) ke saath map hota hai.
+**Prohibition of Unfair Practices:** A I system unfair practices में engage नहीं कर सकता — discriminatory lending, predatory pricing, ya misleading borrowers. यह Periodic Table G-1 (Biased Adjudication, S4) के साथ map होता है।
 
-**Human Oversight:** AI system human oversight ke subject hona chahiye. Sabhi credit decisions mein human review gate hona chahiye — AI recommends karti hai, lekin human approves karta hai. Yeh TAP tiered authority aur Governance Cycle ke Approve stage ke saath map hota hai.
+**Human Oversight:** A I system human oversight के subject होना चाहिए। Sabhi credit decisions में human review gate होना चाहिए — A I recommends करती है, लेकिन human approves करता है। यह TAP tiered authority और Governance Cycle के Approve stage के साथ map होता है।
 
-**Algorithmic Accountability:** Lender AI system ke decisions ke liye accountable hota hai. Agar AI system discriminatory decisions banati hai, toh lender responsible hota hai — AI vendor nahi, algorithm nahi, lekin lender.
+**Algorithmic Accountability:** Lender A I system के decisions के लिए accountable होता है। अगर A I system discriminatory decisions banati है, तो lender responsible होता है — A I vendor नहीं, algorithm नहीं, लेकिन lender.
 
-### RBI Master Direction and the Quintuple Framework
+### R B I Master Direction and the Quintuple Framework
 
-Master Direction ki requirements Quintuple framework mein cleanly map hoti hain:
+Master Direction की requirements Quintuple framework में cleanly map होती हैं:
 
 **Master Direction Requirements → Quintuple Implementation**
-- IT Governance Framework → Governance Cycle Stage 1 (Draft) prerequisites + Data Governance Pillar 7 (Framework)
+- I T Governance Framework → Governance Cycle Stage 1 (Draft) prerequisites + Data Governance Pillar 7 (Framework)
 - Risk Management → Periodic Table risk classification + Governance Cycle Stages 1–2 (Draft, Approve)
 - Cybersecurity → Data Governance Pillar 2 (Security) + Protocol Stack validation
 - Business Continuity Planning → Governance Cycle Stage 3 (Execute & Monitor) + fallback procedures
 - Outsourcing and Vendor Management → Protocol Stack governance boundary + vendor due diligence
 - Data Governance → Eight Pillars of Data Governance (Session 10)
 
-[BRANCH: "Can you give a concrete example of how business continuity planning works for an AI system?"]
+[BRANCH: "Can you give a concrete example of how business continuity planning works for an A I system?"]
 → Alternative 3: Examples
 
-### Capstone Contribution — V1 RBI Master Direction Compliance Assessment
+### Capstone Contribution — V1 R B I Master Direction Compliance Assessment
 
-Yeh session aapke V1 AI Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke RBI Master Direction compliance assessment chahiye aapke chosen deployment context ke liye (agar financial sector mein hai).
+यह session आपके V1 A I Risk Register initial draft capstone artefact में contribute करती है। V1 artefact के लिए आपके R B I Master Direction compliance assessment चाहिए आपके chosen deployment context के लिए (अगर financial sector में है).
 
-Aaj ka Hour 3 kaam: aapka RBI Master Direction compliance assessment create karo. Six core requirements mein har ek ke liye, aapke deployment ka current state assess karo. Phir three highest-priority gaps identify karo aur remediation plan specify karo.
+Aaj का Hour 3 kaam: आपका R B I Master Direction compliance assessment create करें। Six core requirements में har एक के लिए, आपके deployment का current state assess करें। Phir three highest-priority gaps identify करें और remediation plan specify करें।
 
-### முடிவு — Session 13 Se Pehle Sochna
+###  — Session 13 Se Pehle Sochna
 
-Session 13 IRDAI Information and Cyber Security Guidelines sikhayega — insurance sector ki IT governance requirements.
+Session 13 I R D A I Information and Cyber Security Guidelines sikhayega — insurance sector की I T governance requirements.
 
-Aapke comprehension ke liye teen questions:
+आपके comprehension के लिए तीन questions:
 
-1. RBI Master Direction kyun specifically AI ko mention nahi karte hue AI systems par apply hoti hai?
-2. RBI Digital Lending Guidelines ki transparency requirement Protocol Stack ke output validation se kaise map hoti hai?
-3. Algorithmic accountability RBI ke AI governance approach mein key principle kyun hai?
+1. R B I Master Direction क्यों specifically A I को mention नहीं करते हुए A I systems पर apply होती है?
+2. R B I Digital Lending Guidelines की transparency requirement Protocol Stack के output validation से कैसे map होती है?
+3. Algorithmic accountability R B I के A I governance approach में key principle क्यों है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "What if a bank uses an AI system developed in-house? Does the Master Direction still apply?"
-> **Purpose:** Internal AI systems kyun same governance ke subject hoti hain samjhao.
+> **Trigger:** "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?"
+> **Purpose:** Internal A I systems क्यों same governance के subject होती हैं samjhao.
 > **Duration:** ~2 min
 
-Ek ghar banane jaise socho. Agar aap apna ghar khud banate hain, toh aapko bhi building code follow karna hota hai. Code "yeh sirf contractors dwara banaye ghar ke liye apply hota hai" nahi kehta. Yeh har ghar par apply hota hai — aap khud banate hain ya kisi ko hire karte hain.
+एक ghar बनाने जैसे socho. अगर aap अपना ghar खुद banate हैं, तो आपको भी building code follow करना होता है। Code "यह सिर्फ़ contractors dwara banaye ghar के लिए apply होता है" नहीं kehta. यह har ghar पर apply होता है — aap खुद banate हैं ya किसी को hire करते हैं।
 
-RBI Master Direction wahi tarika kaam karti hai. Yeh "yeh sirf vendor-provided IT systems par apply hota hai" nahi kehti. Yeh sabhi IT systems par apply hoti hai — woh in-house developed hain, vendor dwara purchased hain, ya open-source hain.
+R B I Master Direction wahi tarika kaam करती है। यह "यह सिर्फ़ vendor-provided I T systems पर apply होता है" नहीं kehti. यह sabhi I T systems पर apply होती है — वह in-house developed हैं, vendor dwara purchased हैं, ya open-source हैं।
 
-Kaaran simple hai: risk system ko kisne banaya yeh koi parwaah nahi karti. Ek biased AI credit scoring model ek risk hai — woh third-party vendor dwara developed hai ya bank ke khud ke data science team dwara developed hai. Risk wahi hai — discriminatory lending, regulatory violation, reputational damage. Governance wahi honi chahiye.
+कारण simple है: risk system को kisne बनाया यह कोई parwaah नहीं करती। एक biased A I credit scoring model एक risk है — वह third-party vendor dwara developed है ya bank के खुद के data science team dwara developed है। Risk wahi है — discriminatory lending, regulatory violation, reputational damage. Governance wahi होनी चाहिए।
 
-Aur sach toh yeh hai ki in-house AI systems aur bhi zyada governance attention chahiye, kyunki:
-- Bank ke paas full responsibility hai — accountability share karne ke liye koi vendor nahi hai.
-- Bank ke khud ke staff mein AI governance ka expertise nahi ho sakta — vendor ke paas aur experience ho sakta hai.
-- In-house systems ko independently audit karne mein mushkil hai — jo system banane waale hain, wohi audit karne waale bhi hain.
+और sach तो यह है की in-house A I systems और भी ज़्यादा governance attention चाहिए, क्योंकि:
+- Bank के पास full responsibility है — accountability share करने के लिए कोई vendor नहीं है।
+- Bank के खुद के staff में A I governance का expertise नहीं ho सकता — vendor के पास और experience ho सकता है।
+- In-house systems को independently audit करने में मुश्किल है — jo system बनाने waale हैं, wohi audit करने waale भी हैं।
 
-Master Direction ki requirements ensure karti hain ki AI system kaise bhi develop hua hai, woh wahi governance standards meet karta hai. Tier 2 graduate ki discipline: in-house ya vendor, governance requirements wahi hain. Quintuple framework dono par apply hoti hai.
+Master Direction की requirements ensure करती हैं की A I system कैसे भी develop हुआ है, वह wahi governance standards meet करता है। Tier 2 graduate की discipline: in-house ya vendor, governance requirements wahi हैं। Quintuple framework दोनों पर apply होती है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "How does the RBI Master Direction compare to the EU AI Act? Which is stricter?"
-> **Purpose:** India ki sectoral approach ko EU ki comprehensive approach se compare karo.
+> **Trigger:** "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?"
+> **Purpose:** India की sectoral approach को E U की comprehensive approach से compare करें।
 > **Duration:** ~2 min
 
-Okay, iske do alag school systems samajh lo. EU AI Act ek national curriculum jaise hai — har school ke liye ek set of rules, har subject ko cover karti hai. RBI Master Direction subject-specific curriculum jaise hai — math ke liye detailed rules, lekin English rules alag hain, aur science rules alag hain.
+Okay, इसके do alag school systems samajh lo. E U A I Act एक national curriculum जैसे है — har school के लिए एक set of rules, har subject को cover करती है। R B I Master Direction subject-specific curriculum जैसे है — math के लिए detailed rules, लेकिन English rules alag हैं, और science rules alag हैं।
 
-Kaun sa stricter hai? Yeh aap par dependent karta hai ki aap kya padh rahe hain.
+कौन sa stricter है? यह aap पर dependent करता है की aap क्या padh रहे हैं।
 
-Financial sector AI systems ke liye, RBI Master Direction sach mein quite strict hai — transparency, human oversight, algorithmic accountability, aur data governance ke liye specific requirements hain EU AI Act ke high-risk requirements ke comparable.
+Financial sector A I systems के लिए, R B I Master Direction sach में quite strict है — transparency, human oversight, algorithmic accountability, और data governance के लिए specific requirements हैं E U A I Act के high-risk requirements के comparable.
 
-Non-financial sector AI systems ke liye, RBI Master Direction apply nahi hoti — yeh sirf banks aur financial institutions ke liye hai. EU AI Act, comprehensive hone ke naate, har sector par apply hoti hai.
+Non-financial sector A I systems के लिए, R B I Master Direction apply नहीं होती — यह सिर्फ़ banks और financial institutions के लिए है। E U A I Act, comprehensive होने के naate, har sector पर apply होती है।
 
-Yahan key difference hai:
-- EU AI Act broad hai — yeh har sector mein har AI system ko cover karti hai. Lekin kisi specific sector ke liye, isske requirements sector-specific regulation se zyada detailed nahi ho sakte.
-- RBI Master Direction narrow hai — yeh sirf financial sector IT systems ko cover karti hai. Lekin financial AI systems ke liye, isske requirements detailed aur specific hain.
+यहाँ key difference है:
+- E U A I Act broad है — यह har sector में har A I system को cover करती है। लेकिन किसी specific sector के लिए, isske requirements sector-specific regulation से ज़्यादा detailed नहीं ho सकते।
+- R B I Master Direction narrow है — यह सिर्फ़ financial sector I T systems को cover करती है। लेकिन financial A I systems के लिए, isske requirements detailed और specific हैं।
 
-Agar aap Indian financial services mein AI deploy kar rahe hain, toh aapko RBI Master Direction ka compliance karna hota hai. Yeh aapke context ke liye strictest framework hai — EU AI Act se bhi kuch areas mein stricter (credit decisions ke liye human oversight requirements jaise).
+अगर aap Indian financial services में A I deploy कर रहे हैं, तो आपको R B I Master Direction का compliance करना होता है। यह आपके context के लिए strictest framework है — E U A I Act से भी कुछ areas में stricter (credit decisions के लिए human oversight requirements जैसे).
 
-Agar aap Indian non-financial services mein AI deploy kar rahe hain, toh RBI Master Direction apply nahi hoti. Aapko DPDP Act, MeitY advisories, aur sector-specific regulations ka compliance karna hota hai.
+अगर aap Indian non-financial services में A I deploy कर रहे हैं, तो R B I Master Direction apply नहीं होती। आपको D P D P Act, MeitY advisories, और sector-specific regulations का compliance करना होता है।
 
-Tier 2 graduate ki discipline: "kaun sa stricter hai?" kehke nahi poochhna. "kaun sa mere context par apply hota hai?" poochhna. Financial services mein, RBI Master Direction governing framework hai. Dusre sectors mein, alag regulations apply hoti hain. Quintuple framework ek unifying tool hai — yeh har sector mein regulatory requirements ko satisfy karne ke liye operational architecture provide karti hai.
+Tier 2 graduate की discipline: "कौन sa stricter है?" kehke नहीं poochhna. "कौन sa मेरे context पर apply होता है?" poochhna. Financial services में, R B I Master Direction governing framework है। Dusre sectors में, alag regulations apply होती हैं। Quintuple framework एक unifying tool है — यह har sector में regulatory requirements को satisfy करने के लिए operational architecture provide करती है।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Can you give a concrete example of how business continuity planning works for an AI system?"
-> **Purpose:** AI business continuity planning ka concrete walkthrough.
+> **Trigger:** "Can you give a concrete example of how business continuity planning works for an A I system?"
+> **Purpose:** A I business continuity planning का concrete walkthrough.
 > **Duration:** ~2 min
 
-Ek specific example ke saath chaliye. Ek bank AI credit scoring system deploy karti hai. System 10,000 loan applications per day process karti hai. Business continuity planning yeh kaise kaam karti hai:
+एक specific example के साथ chaliye. एक bank A I credit scoring system deploy करती है। System 10,000 loan applications per day process करती है। Business continuity planning यह कैसे kaam करती है:
 
-**Scenario 1 — AI System Goes Down (System Failure)**
-AI credit scoring system crash hoti hai — model server down jata hai, ya data pipeline fail ho jata hai.
-
-Business continuity plan:
-- 5 minutes ke under: System ki monitoring failure detect karti hai aur IT operations team ko alert karti hai.
-- 15 minutes ke under: Loan officers ko notified kiya jaata hai — "AI credit scoring unavailable. Manual credit scoring process mein switch karo."
-- 30 minutes ke under: Loan officers manual credit scoring use karne lagte hain — traditional credit bureau reports, income verification, employment verification. Process slow hai lekin functional hai.
-- 4 hours ke under: IT team failure diagnose aur fix karta hai. AI system restore kiya jaata hai.
-- 24 hours ke under: Loan officers AI credit scoring mein revert karte hain. Outage ke samay processed applications AI system ka use karte hue re-evaluated kiya jaata hai.
-
-**Scenario 2 — AI System Becomes Biased (Model Drift)**
-AI system ki accuracy time ke saath degrade hoti hai — woh biased decisions banane lagti hai data drift ki wajah se.
+**Scenario 1 — A I System Goes Down (System Failure)**
+A I credit scoring system crash होती है — model server down jata है, ya data pipeline fail ho jata है।
 
 Business continuity plan:
-- 1 hour ke under: System ki monitoring bias metrics ko threshold exceed karte hue detect karti hai. System review ke liye flag kiya jaata hai.
-- 4 hours ke under: Model ko previous version mein rolled back kiya jaata hai (jisme bias metrics acceptable the). Loan officers ko notified kiya jaata hai.
-- 24 hours ke under: Model team drift investigate karta hai, cause identify karta hai, aur corrected model train karta hai.
-- 72 hours ke under: Corrected model deployed kiya jaata hai. Bias metrics acceptable range mein aa jaate hain.
+- 5 minutes के under: System की monitoring failure detect करती है और I T operations team को alert करती है।
+- 15 minutes के under: Loan officers को notified किया जाता है — "A I credit scoring unavailable. Manual credit scoring process में switch करें."
+- 30 minutes के under: Loan officers manual credit scoring use करने लगते हैं — traditional credit bureau reports, income verification, employment verification. Process slow है लेकिन functional है।
+- 4 hours के under: I T team failure diagnose और fix करता है। A I system restore किया जाता है।
+- 24 hours के under: Loan officers A I credit scoring में revert करते हैं। Outage के samay processed applications A I system का use करते हुए re-evaluated किया जाता है।
 
-**Scenario 3 — AI System Compromised (Adversarial Attack)**
-Ek threat actor prompt injection ya data poisoning ke through AI system manipulate karne ki koshish karta hai.
-
-Business continuity plan:
-- 15 minutes ke under: System ki security monitoring anomalous input patterns detect karti hai. System flag kiya jaata hai.
-- 1 hour ke under: Suspected attack vectors ko isolated kiya jaata hai. AI system additional validation layers ke saath operate continue karta hai.
-- 24 hours ke under: Security team investigate karta hai, attack vectors identify karta hai, aur fixes implement karta hai.
-- 72 hours ke under: System fully secured ho jaata hai. Normal operations resume ho jaate hain.
-
-**Scenario 4 — AI Vendor Bankruptcy (Vendor Failure)**
-AI platform vendor bankrupt ho jata hai aur support provide nahi kar sakta.
+**Scenario 2 — A I System Becomes Biased (Model Drift)**
+A I system की accuracy time के साथ degrade होती है — वह biased decisions बनाने लगती है data drift की wajah से।
 
 Business continuity plan:
-- 30 days ke under: Bank alternative AI platform mein migrate karta hai (vendor management ke under identified aur pre-negotiated kiya gaya).
-- 90 days ke under: Bank ke data science team new platform par model retrain karta hai.
-- 180 days ke under: Full migration complete ho jaata hai. Bank failed vendor se bina dependent operate karta hai.
+- 1 hour के under: System की monitoring bias metrics को threshold exceed करते हुए detect करती है। System review के लिए flag किया जाता है।
+- 4 hours के under: Model को previous version में rolled back किया जाता है (jisme bias metrics acceptable the). Loan officers को notified किया जाता है।
+- 24 hours के under: Model team drift investigate करता है, cause identify करता है, और corrected model train करता है।
+- 72 hours के under: Corrected model deployed किया जाता है। Bias metrics acceptable range में aa जाते हैं।
 
-Sabhi scenarios mein, bank operations continue karti hai — AI system perfect hai isliye nahi, balki business continuity plan ensure karta hai ki bank AI system status ki parwaah kiye bina function kar sakti hai. Yeh RBI Master Direction ka requirement hai: IT systems, AI systems include karke, business continuity plans hona chahiye.
+**Scenario 3 — A I System Compromised (Adversarial Attack)**
+एक threat actor prompt injection ya data poisoning के through A I system manipulate करने की koshish करता है।
+
+Business continuity plan:
+- 15 minutes के under: System की security monitoring anomalous input patterns detect करती है। System flag किया जाता है।
+- 1 hour के under: Suspected attack vectors को isolated किया जाता है। A I system additional validation layers के साथ operate continue करता है।
+- 24 hours के under: Security team investigate करता है, attack vectors identify करता है, और fixes implement करता है।
+- 72 hours के under: System fully secured ho जाता है। Normal operations resume ho जाते हैं।
+
+**Scenario 4 — A I Vendor Bankruptcy (Vendor Failure)**
+A I platform vendor bankrupt ho jata है और support provide नहीं कर सकता।
+
+Business continuity plan:
+- 30 days के under: Bank alternative A I platform में migrate करता है (vendor management के under identified और pre-negotiated किया गया).
+- 90 days के under: Bank के data science team new platform पर model retrain करता है।
+- 180 days के under: Full migration complete ho जाता है। Bank failed vendor से बिना dependent operate करता है।
+
+Sabhi scenarios में, bank operations continue करती है — A I system perfect है इसलिए नहीं, बल्कि business continuity plan ensure करता है की bank A I system status की parwaah किए बिना function कर सकती है। यह R B I Master Direction का requirement है: I T systems, A I systems include karke, business continuity plans होना चाहिए।
 
 ---
 
@@ -228,9 +228,9 @@ Sabhi scenarios mein, bank operations continue karti hai — AI system perfect h
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "What if a bank uses an AI system developed in-house? Does the Master Direction still apply?" | "Master Direction and AI Systems" ke baad — "Enterprise Case Study" se pehle | Alt 1: Analogy |
-| 2 | "How does the RBI Master Direction compare to the EU AI Act? Which is stricter?" | "Enterprise Case Study" ke baad — "RBI Digital Lending Guidelines" se pehle | Alt 2: ELI5 |
-| 3 | "Can you give a concrete example of how business continuity planning works for an AI system?" | "RBI Master Direction and the Quintuple Framework" ke baad — "Capstone Contribution" se pehle | Alt 3: Examples |
+| 1 | "What if a bank uses an A I system developed in-house? Does the Master Direction still apply?" | "Master Direction and A I Systems" के बाद — "Enterprise Case Study" से पहले | Alt 1: Analogy |
+| 2 | "How does the R B I Master Direction compare to the E U A I Act? Which is stricter?" | "Enterprise Case Study" के बाद — "R B I Digital Lending Guidelines" से पहले | Alt 2: ELI5 |
+| 3 | "Can you give a concrete example of how business continuity planning works for an A I system?" | "R B I Master Direction and the Quintuple Framework" के बाद — "Capstone Contribution" से पहले | Alt 3: Examples |
 
 ---
 
@@ -238,4 +238,4 @@ Sabhi scenarios mein, bank operations continue karti hai — AI system perfect h
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

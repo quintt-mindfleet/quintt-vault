@@ -14,9 +14,9 @@ estimated_audio_duration: 14 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# Tutor Script — FDE-F1.2.3: Model Internals and Selection (Hindi)
+# Tutor Script — F D E-F1.2.3: Model Internals and Selection (Hindi)
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style in Hindi. Code examples are in English.
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 3 — Model Internals and Selection. Conversational one-on-one teaching style in Hindi. Code examples are in English.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle.
 
@@ -26,52 +26,52 @@ created: 2026-10-29
 
 ### Opening — The Model Is a Component, Not the Product
 
-धर AI product team mein ek aisa conversation frequently hota hai, aur yeh almost always wrong conversation hota hai:
+धर A I product team में एक aisa conversation frequently होता है, और यह almost always wrong conversation होता है:
 
-> "K kaun sa model use karna chahiye?"
+> "K कौन sa model use करना चाहिए?"
 
-Yeh engineering question lagta hai. Yeh asli taur par paanch questions hain ek coat pehne hue. Aur woh team jo paanch mein se jawab deye baghair model choose karti hai, woh koi decision nahi lene rahi — woh ek default le rahi hai, aur woh trade-offs ko ek invoice ya ek incident ke saath ek ek karke discover kar legi.
+यह engineering question लगता है। यह असली taur पर पाँच questions हैं एक coat pehne हुए। और वह team jo पाँच में से jawab deye baghair model choose करती है, वह कोई decision नहीं lene रही — वह एक default le रही है, और वह trade-offs को एक invoice ya एक incident के साथ एक एक karke discover कर लेगी।
 
-Model ek component hai. Isme ek price hai, ek latency hai, aur ek failure mode hai. Yeh product nahi hai. Woh engineers jo yeh confuse karte hain woh kuch aisa build karte hain jo badla nahi ja sakta aur jo price nahi laga sakte.
+Model एक component है। Isme एक price है, एक latency है, और एक failure mode है। यह product नहीं है। वह engineers jo यह confuse करते हैं वह कुछ aisa build करते हैं jo badla नहीं जा सकता और jo price नहीं लगा सकते।
 
-Yeh strand F1 ka aakhri chapter hai, aur yeh woh chapter hai jahan tak ab tak ki saari baatein milti hain. F1.2.1 ne kaha ki endpoint failure ke under ek promise hai. F1.2.2 ne kaha ki throughput load ke under ek promise hai. Yeh chapter kahti hai ki model chunav ek aisi promise hai jo aap revise kar sakte hain — agar aap ne socha tha ki aap ne ise kya kiya.
+यह strand F1 का aakhri chapter है, और यह वह chapter है जहाँ तक अब तक की saari baatein मिलती हैं। F1.2.1 ne kaha की endpoint failure के under एक promise है। F1.2.2 ne kaha की throughput load के under एक promise है। यह chapter kahti है की model chunav एक aisi promise है jo aap revise कर सकते हैं — अगर aap ne सोचा था की aap ne ise क्या किया।
 
 [BRANCH: "Model chunav paanch sawal hain kyun? Woh kaun se hain?"]
 → Alternative 1: Analogy
 
 ### The Five Questions
 
-Main sawal ka sahi jawab deta hoon. "Kaun sa model?" asli taur par paanch sawal hain:
+Main सवाल का सही jawab देता hoon. "कौन sa model?" असली taur पर पाँच सवाल हैं:
 
-**1. Kaun sa kaam?** Classification, extraction, reasoning, generation, summarisation — inmein alag quality ceilings hain. Aisa model jo classification mein behtar hai woh extraction mein bura ho sakta hai. Aap "kaun zyada buddhimaan hai" poochh rahe nahi hain. Aap poochh rahe hain "main jo twenty examples care karta hoon unmein kaun kam fail hota hai."
+**1. कौन sa kaam?** Classification, extraction, reasoning, generation, summarisation — इनमें alag quality ceilings हैं। Aisa model jo classification में behtar है वह extraction में bura ho सकता है। Aap "कौन ज़्यादा buddhimaan है" poochh रहे नहीं हैं। Aap poochh रहे हैं "main jo twenty examples care करता hoon उनमें कौन कम fail होता है."
 
-**2. Galat karne ke liye kaam ka kya kharcha hai?** Galat labels lage hue support ticket aur galat bataya gaya compliance obligation ek hi error nahi hain. Agar aapke system mein galat jawab ka ek regulatory fine hai, toh aapko ek expensive model chahiye jise galat jawab sirf ek confused email nahi hai.
+**2. गलत करने के लिए kaam का क्या kharcha है?** गलत labels lage हुए support ticket और गलत बताया गया compliance obligation एक ही error नहीं हैं। अगर आपके system में गलत jawab का एक regulatory fine है, तो आपको एक expensive model चाहिए jise गलत jawab सिर्फ़ एक confused email नहीं है।
 
-**3. User kaunsa latency tolerate karta hai?** Ek paragraph padhne wale human ko streaming alag hai, kisi aisi API se synchronous call jismein doosra system wait kar raha hai. Streaming user ke liye time to first token perceived speed ko dominate karta hai. Synchronous caller ke liye total completion time dominate karta hai.
+**3. User कौन सा latency tolerate करता है?** एक paragraph padhne वाले human को streaming alag है, किसी aisi A P I से synchronous call जिसमें doosra system wait कर रहा है। Streaming user के लिए time to first token perceived speed को dominate करता है। Synchronous caller के लिए total completion time dominate करता है।
 
-**4. Ek turn ki value kya hai?** ₹3 ka tuition turn ek ₹0.50 ka internal batch job se alag ceiling hai. Price per million tokens vendor ki unit hai. Aapki unit hai cost per completed turn — jismein prompt tokens, output tokens, retries, aur woh failed turns ka hissa shamil hai jo aap ne pay kiye aur phek diye.
+**4. एक turn की value क्या है?** 3 रुपये का tuition turn एक 0 रुपये.50 का internal batch job से alag ceiling है। Price per million tokens vendor की unit है। आपकी unit है cost per completed turn — जिसमें prompt tokens, output tokens, retries, और वह failed turns का hissa शामिल है jo aap ne pay किए और phek दिए।
 
-**5. Data ke saath aap kya kar sakte hain?** Residency, retention, training use, processor terms. Yeh constraints hain, preferences nahi. Ek Indian enterprise deployment ke liye, yeh often deciding axis hai, aur yeh ek aisi engineering preference nahi hai jo aap baad mein negotiate kar sakte hain.
+**5. Data के साथ aap क्या कर सकते हैं?** Residency, retention, training use, processor terms. यह constraints हैं, preferences नहीं। एक Indian enterprise deployment के लिए, यह often deciding axis है, और यह एक aisi engineering preference नहीं है jo aap बाद में negotiate कर सकते हैं।
 
 ### Benchmarks Shortlist. Your Set Decides.
 
-Leaderboards aise benchmarks par models ko rank karte hain jo aap run nahi karte, aise data par jo aapke paas nahi hai, aise kaam par jo aap build kar rahe ho sakte hain. Yeh shortlist ke liye starting point hain aur kuch nahi.
+Leaderboards aise benchmarks पर models को rank करते हैं jo aap run नहीं करते, aise data पर jo आपके पास नहीं है, aise kaam पर jo aap build कर रहे ho सकते हैं। यह shortlist के लिए starting point हैं और कुछ नहीं।
 
-Sachy mein kya alag hota hai, aur aap khud kya measure karna chahiye:
+Sachy में क्या alag होता है, और aap खुद क्या measure करना चाहिए:
 
-**Task accuracy.** Do models benchmark par ek point ke andar ho sakte hain aur aapke extraction kaam par 30 percentage points alag ho sakte hain, kyunki aapka kaam ek specific structure rakhta hai — lambe documents, domain vocabulary, ek fixed output schema. Aapke khud ke 20-50 items wale evaluation set par score karein, aise jawabon ke against jinhe aap theek jante hain.
+**Task accuracy.** Do models benchmark पर एक point के अंदर ho सकते हैं और आपके extraction kaam पर 30 percentage points alag ho सकते हैं, क्योंकि आपका kaam एक specific structure रखता है — lambe documents, domain vocabulary, एक fixed output schema. आपके खुद के 20-50 items वाले evaluation set पर score करें, aise jawabon के against जिन्हें aap theek jante हैं।
 
-**Output validity.** Aisa model jo valid JSON reliably return karta hai woh aapke liye ek poora repair layer bacha leta hai. Aisa model jo occasionally JSON ko prose mein wrap karta hai aapko ek banane par force karta hai — aur woh repair layer ab ek component hai jise aap test aur maintain karna padega. Invalid outputs ko incorrect ke roop mein count karein, near miss nahi.
+**Output validity.** Aisa model jo valid J SON reliably return करता है वह आपके लिए एक पूरा repair layer bacha लेता है। Aisa model jo occasionally J SON को prose में wrap करता है आपको एक बनाने पर force करता है — और वह repair layer अब एक component है jise aap test और maintain करना padega. Invalid outputs को incorrect के roop में count करें, near miss नहीं।
 
-**Latency.** Aapke khud ke p50 aur p95 end-to-end, aapke asli payload sizes par measure karein. Vendor claims nahi.
+**Latency.** आपके खुद के p50 और p95 end-to-end, आपके असली payload sizes पर measure करें। Vendor claims नहीं।
 
-**Cost per successful turn.** Aisa cheap model jo paanch mein ek turn fail hota hai aur retry ki zaroorat padti hai woh aksar expensive model se zyada costly ho jata hai jo succeed karta hai. Compare karne se pehle cost per *successful* outcome compute karein.
+**Cost per successful turn.** Aisa cheap model jo पाँच में एक turn fail होता है और retry की ज़रूरत padti है वह aksar expensive model से ज़्यादा costly ho jata है jo succeed करता है। Compare करने से पहले cost per *successful* outcome compute करें।
 
-**Determinism.** Agar aapke tests generated content par assert karte hain aur model non-deterministic hai, toh aapke test suite mein ek hidden input hai: model ka mood. Determinism ko provider allow karta hai wahan pin karein, ya exact strings ke bajaye properties par assert karein.
+**Determinism.** अगर आपके tests generated content पर assert करते हैं और model non-deterministic है, तो आपके test suite में एक hidden input है: model का mood. Determinism को provider allow करता है वहाँ pin करें, ya exact strings के bajaye properties पर assert करें।
 
 ### Tiers and Routing
 
-Ek model almost always galat jawab hai. Real systems kai models ka use karte hain alag-alag kaam ke liye, kyunki product mein aise aksar requests aasan hote hain aur kamon mein se ek minority sakht hoti hai.
+एक model almost always गलत jawab है। Real systems kai models का use करते हैं alag-alag kaam के लिए, क्योंकि product में aise aksar requests आसान होते हैं और kamon में से एक minority sakht होती है।
 
 | Job | Characteristics | Appropriate tier |
 |---|---|---|
@@ -80,119 +80,118 @@ Ek model almost always galat jawab hai. Real systems kai models ka use karte hai
 | Generate over retrieved context | Long input, quality visible to user | Mid-to-large |
 | Multi-step reasoning, planning | Long input, errors expensive | Largest you can justify, with evaluation proving it |
 
-Ghantna: ek product jo din mein 10,000 turns kar raha hai socho. Model A ₹0.20 per turn lagta hai aur 82% accuracy prapt karta hai. Model B ₹2.00 per turn lagta hai aur 94% accuracy prapt karta hai. Barah points ke liye das gunna cost badhati hai. Yeh worth hai ya nahi yeh poori tarah se depends karta hai ki galat jawab ka kya kharcha hai.
+Ghantna: एक product jo din में 10,000 turns कर रहा है socho. Model A 0 रुपये.20 per turn लगता है और 82% accuracy prapt करता है। Model B 2 रुपये.00 per turn लगता है और 94% accuracy prapt करता है। Barah points के लिए दस gunna cost badhati है। यह worth है ya नहीं यह पूरी तरह से depends करता है की गलत jawab का क्या kharcha है।
 
-Lekin asli taur par useful move tisra option hai: **difficulty ke basis par route karein.** Aasan 80% turns ko Model A bhejein, aur sakht 20% ko Model B bhejein. Agar routing accurate hai, toh aap B ki quality ka zyada hissa uske cost ka paanchwan hissa milta hai.
+लेकिन असली taur पर useful move tisra option है: **difficulty के basis पर route करें.** आसान 80% turns को Model A bhejein, और sakht 20% को Model B bhejein. अगर routing accurate है, तो aap B की quality का ज़्यादा hissa उसके cost का paanchwan hissa मिलता है।
 
-Pakad: router khud ek model call hai aur galat ho sakta hai. Aisa cheap classifier jo sakht sawal ko small tier mein misroutes karta hai woh ek confidently galat jawab banata hai — jo ek dheere achha jawab se bura hai. Routers components ke roop mein evaluate kiye jaane chahiye — apni accuracy measurement ke saath — plumbing nahi.
+Pakad: router खुद एक model call है और गलत ho सकता है। Aisa cheap classifier jo sakht सवाल को small tier में misroutes करता है वह एक confidently गलत jawab banata है — jo एक dheere achha jawab से bura है। Routers components के roop में evaluate किए jaane चाहिए — अपनी accuracy measurement के साथ — plumbing नहीं।
 
 ### Where the Routing Decision Lives
 
-Yeh woh design decision hai jo changeable system ko locked system se alag karta hai.
+यह वह design decision है jo changeable system को locked system से alag करता है।
 
-```text
-application  →  gateway (routing table)  →  provider A / provider B / self-hosted
-```
+> *(ऑडियो व्याख्या)*: गेटवे राउटिंग में: एप्लिकेशन रिक्वेस्ट पहले गेटवे को जाती है, जो राउटिंग टेबल के आधार पर प्रोवाइडर A, B या सेल्फ़-होस्टेड मॉडल को कॉल करता है।
 
-Agar routing application code mein hai, toh tier adjustment ek code change, review, test cycle, aur deploy hai. Agar routing gateway ki configuration mein hai, toh yeh audit trail ke saath ek configuration change hai.
 
-MindFleet Academy Platform ne doosra position deliberately liya tha. A swap ek config change hai, isliye kisi bhi single provider se bahar nikalna hamesha available hai aur re-architecture ki zaroorat nahi hai. Per-model rate limits aur budgets ek choke point par enforce kiye jaate hain na ki services mein scattered.
+अगर routing application code में है, तो tier adjustment एक code change, review, test cycle, और deploy है। अगर routing gateway की configuration में है, तो यह audit trail के साथ एक configuration change है।
 
-Is design ka kharcha asli hai aur kehna chahiye: gateway har model call ke liye critical path par ek dependency hai, isliye iski khud ki availability aur latency matter karti hain. Centralisation control leti hai aur ek single point of failure bech deti hai — jo exactly woh component hai jise health check, fallback route, aur timeout ki zaroorat hai.
+MindFleet Academy Platform ne doosra position deliberately लिया था। A swap एक config change है, इसलिए किसी भी single provider से बाहर nikalna hamesha available है और re-architecture की ज़रूरत नहीं है। Per-model rate limits और budgets एक choke point पर enforce किए जाते हैं na की services में scattered.
+
+Is design का kharcha असली है और kehna चाहिए: gateway har model call के लिए critical path पर एक dependency है, इसलिए इसकी खुद की availability और latency matter करती हैं। Centralisation control लेती है और एक single point of failure bech देती है — jo exactly वह component है jise health check, fallback route, और timeout की ज़रूरत है।
 
 [BRANCH: "Gate ke bina model swap kaisa dikhta hai yeh dikha sakte hain?"]
 → Alternative 2: Examples
 
 ### The Swap Gate: Eval-Equivalence Before Migration
 
-Models aapke decision ke niche badalti hain — nai versions, deprecations, behtar prices, provider ka outage, ek sovereignty requirement. Aap eventual taur par swap karoge, aur sawal yeh hai ki swap ek decision hai ya accident.
+Models आपके decision के niche badalti हैं — nai versions, deprecations, behtar prices, provider का outage, एक sovereignty requirement. Aap eventual taur पर swap karoge, और सवाल यह है की swap एक decision है ya accident.
 
-Measurement ke bina swap, aapke users par ek uncontrolled experiment hai, aapke quality metrics dependent variable hain aur koi control group nahi hai.
+Measurement के बिना swap, आपके users पर एक uncontrolled experiment है, आपके quality metrics dependent variable हैं और कोई control group नहीं है।
 
-Gate mein tin components hain:
+Gate में तीन components हैं:
 
-**1. Fixed evaluation set.** Ek golden question-and-answer set, samay ke saath stable, isliye scores candidates ke across comparable ho sakte hain. Stability hi sawal hai — ek aisi set jo product ke saath badalti hai woh samay ke saath kuch nahi measure kar sakti.
+**1. Fixed evaluation set.** एक golden question-and-answer set, samay के साथ stable, इसलिए scores candidates के across comparable ho सकते हैं। Stability ही सवाल है — एक aisi set jo product के साथ badalti है वह samay के साथ कुछ नहीं measure कर सकती।
 
-**2. Candidate par quality threshold jo pura ho, incumbent par nahi.** Platform ka threshold golden set par **≥ 0.9** faithfulness score hai. Aisa candidate jo threshold se kam score karta hai woh migrate nahi hota, cost ya speed advantage hote hue bhi.
+**2. Candidate पर quality threshold jo pura ho, incumbent पर नहीं.** Platform का threshold golden set पर **≥ 0.9** faithfulness score है। Aisa candidate jo threshold से कम score करता है वह migrate नहीं होता, cost ya speed advantage होते हुए भी।
 
-**3. Explicit approval.** Ek human evidence accept karta hai. Gate automatic nahi hai, kyunki threshold set par pura ho sakta hai aur phir bhi galat decision ho sakta hai aise reasons ke liye jo set capture nahi kar sakti.
+**3. Explicit approval.** एक human evidence accept करता है। Gate automatic नहीं है, क्योंकि threshold set पर pura ho सकता है और phir भी गलत decision ho सकता है aise reasons के लिए jo set capture नहीं कर सकती।
 
-**Faithfulness kaon liye accuracy nahi?** Retrieval-grounded systems aise fail ho sakte hain jise plain accuracy miss kar sakti hai: jawab fluent hai, plausible hai, aur **retrieved context se supported nahi hai.** Ek hallucination sirf galat nahi hai — woh unsupported hai, isliye retrieval basis nahi diya toh prompt tuning kuch nahi kar sakti.
+**Faithfulness kaon लिए accuracy नहीं?** Retrieval-grounded systems aise fail ho सकते हैं jise plain accuracy miss कर सकती है: jawab fluent है, plausible है, और **retrieved context से supported नहीं है.** एक hallucination सिर्फ़ गलत नहीं है — वह unsupported है, इसलिए retrieval basis नहीं दिया तो prompt tuning कुछ नहीं कर सकती।
 
-Faithfulness khaas taur par yeh measure karta hai ki generated answer retrieved kiya gaya kya hai mein grounded hai. Ek governance platform ke liye yeh primary quality axis hai, kyunki ek ungrounded jawab ek liability hai aise imperfectly worded grounded jawab ke alawa.
+Faithfulness khaas taur पर यह measure करता है की generated answer retrieved किया गया क्या है में grounded है। एक governance platform के लिए यह primary quality axis है, क्योंकि एक ungrounded jawab एक liability है aise imperfectly worded grounded jawab के alawa.
 
 ### How to Run a Swap Safely
 
 Chhat steps:
 
-1. **incumbent** ko golden set par abhi score karein. Baseline ke bina, aap candidate ka score interpret nahi kar sakte.
-2. **candidate** ko wahi set par score karein, wahi prompts, wahi retrieval.
-3. sirf mean nahi compare karein balki **distribution** ko bhi — ek candidate average match kar sakta hai jabki ek category mein poori tarah fail ho raha ho.
-4. system allow kare toh real traffic par **shadow** candidate, outputs compare karein offline jab tak koi user unhe nahi dekh raha.
-5. system launch hone ke din se har call par `model_version` log karein, isliye swap ke baad quality, latency, ya cost mein kisi bhi change ko attribute kar sakte hain.
-6. Routing configuration ko badalein — application code nahi — aur rollback ke liye old route ko available rakhein.
+1. **incumbent** को golden set पर abhi score करें। Baseline के बिना, aap candidate का score interpret नहीं कर सकते।
+2. **candidate** को wahi set पर score करें, wahi prompts, wahi retrieval.
+3. सिर्फ़ mean नहीं compare करें बल्कि **distribution** को भी — एक candidate average match कर सकता है jabki एक category में पूरी तरह fail ho रहा ho.
+4. system allow kare तो real traffic पर **shadow** candidate, outputs compare करें offline jab तक कोई user उन्हें नहीं dekh रहा।
+5. system launch होने के din से har call पर `model_version` log करें, इसलिए swap के बाद quality, latency, ya cost में किसी भी change को attribute कर सकते हैं।
+6. Routing configuration को badalein — application code नहीं — और rollback के लिए old route को available रखें।
 
-Step 5 woh hai jo teams aksar skip karti hain aur aksar regret karti hain. Agar model version har call par recorded nahi hai, toh swap ke baad har metric move karta hai aur aap yeh nahi bata sakte ki karan model tha, deploy, traffic shift, ya mausam tha.
+Step 5 वह है jo teams aksar skip करती हैं और aksar regret करती हैं। अगर model version har call पर recorded नहीं है, तो swap के बाद har metric move करता है और aap यह नहीं bata सकते की karan model था, deploy, traffic shift, ya mausam था।
 
 ### The One That Matters
 
-> **Model ek aisa component hai jismein ek price hai, ek latency hai aur ek failure mode hai — product nahi.**
+> **Model एक aisa component है जिसमें एक price है, एक latency है और एक failure mode है — product नहीं.**
 
-Woh engineers jo yeh galat karte hain woh kuch aisa build karte hain jo exactly wahi rahe jaise hai isliye defend kar sakta hai. Woh engineers jo yeh theek karte hain "why this model?" poochne par measured table ke saath jawab de sakte hain, aur "what happens when it is retired?" poochne par configuration change ke saath jawab de sakte hain.
+वह engineers jo यह गलत करते हैं वह कुछ aisa build करते हैं jo exactly wahi रहे जैसे है इसलिए defend कर सकता है। वह engineers jo यह theek करते हैं "why this model?" poochne पर measured table के साथ jawab de सकते हैं, और "what happens when it is retired?" poochne पर configuration change के साथ jawab de सकते हैं।
 
-Yeh same discipline hai strand ke baaki hisse ki, ek alag object par lagu kiya. F1.2.1 ne kaha ki endpoint failure ke under promise hai. F1.2.2 ne kaha ki throughput load ke under promise hai. Yeh chapter kahti hai ki model chunav ek aisi promise hai jo aap revise kar sakte hain — agar aap ne socha tha ki aap ne ise kya kiya.
+यह same discipline है strand के baaki hisse की, एक alag object पर lagu किया। F1.2.1 ne kaha की endpoint failure के under promise है। F1.2.2 ne kaha की throughput load के under promise है। यह chapter kahti है की model chunav एक aisi promise है jo aap revise कर सकते हैं — अगर aap ne सोचा था की aap ne ise क्या किया।
 
 ### Closing — What to Think About Before Strand F2
 
-Teen sawal:
+तीन सवाल:
 
-1. "Kaun sa model?" paanch sawal hain. Unka naam bataein. Unmein se jawab deye baghair default choose karna dangerous hai kyun?
-2. Cost per turn aur cost per successful turn mein kya farq hai? Doosra zyada important hai kyun?
-3. Swap gate kya hai? Candidate ko incumbent ke saath wahi set par test karna zaroori hai kyun?
+1. "कौन sa model?" पाँच सवाल हैं। उनका naam bataein. उनमें से jawab deye baghair default choose करना dangerous है क्यों?
+2. Cost per turn और cost per successful turn में क्या farq है? Doosra ज़्यादा important है क्यों?
+3. Swap gate क्या है? Candidate को incumbent के साथ wahi set पर test करना ज़रूरी है क्यों?
 
-Before Strand F2 — Applied AI and Agentic Systems — isse sochein: Strand F1 ne aapko engineering foundations diye. Aap boundary par validate kar sakte hain, load ke under promises nibha sakte hain, aur ek model decision document kar sakte hain. Lekin ab sawal "kya service correct hai" ruk jata hai aur yeh ho jata hai "kaam ke liye sahi taur par specified hi tha ya nahi." Strand F2 kaam ko specify karne, working AI systems banane, aur yeh tay karne ke baare mein hai ki woh asli taur par kaam karti hain ya nahi.
+Before Strand F2 — Applied A I and Agentic Systems — इससे sochein: Strand F1 ne आपको engineering foundations दिए। Aap boundary पर validate कर सकते हैं, load के under promises nibha सकते हैं, और एक model decision document कर सकते हैं। लेकिन अब सवाल "क्या service correct है" ruk jata है और यह ho jata है "kaam के लिए सही taur पर specified ही था ya नहीं." Strand F2 kaam को specify करने, working A I systems बनाने, और यह tay करने के baare में है की वह असली taur पर kaam करती हैं ya नहीं।
 
-**Strand F1 ka ant.** Aap ne ek validated boundary banaya hai, ek aisi service hai jo load ke under uska promise nibhati hai, aur ek documented model decision hai jiske badalne par gate hai.
+**Strand F1 का ant.** Aap ne एक validated boundary बनाया है, एक aisi service है jo load के under उसका promise nibhati है, और एक documented model decision है जिसके badalne पर gate है।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** Student asks "Model chunav paanch sawal hain kyun? Woh kaun se hain?"
+> **Trigger:** Student asks "Model chunav पाँच सवाल हैं क्यों? वह कौन से हैं?"
 > **Purpose:** Explain the five axes of model selection using a car-buying analogy.
 > **Duration:** ~2 min
 
-AI model choose karne ko kisi specific kaam ke liye vehicle kharidne ke roop mein imagine karein.
+A I model choose करने को किसी specific kaam के लिए vehicle kharidne के roop में imagine करें।
 
-"Kaun sa vehicle kharidna chahiye?" ek sawal lagta hai. Yeh asli taur par paanch sawal hain:
+"कौन sa vehicle kharidna चाहिए?" एक सवाल लगता है। यह असली taur पर पाँच सवाल हैं:
 
-**1. Kaun sa kaam?** Kya aap logon ko transport kar rahe hain, cargo haul kar rahe hain, off-road chal rahe hain, ya race kar rahe hain? Ek school bus aur ek sports car dono "vehicles" hain, lekin woh bilkul alag kaam ke liye built hain. Kaam ke baare mein na poochhte hue "kaun sa behtar vehicle hai?" poochna bekaar hai. "Kaun sa model, main jis par care karta hoon uske bees examples mein kam fail hota hai?" — "kaun zyada buddhimaan hai" na poochhte hue — sahi sawal hai.
+**1. कौन sa kaam?** क्या aap logon को transport कर रहे हैं, cargo haul कर रहे हैं, off-road chal रहे हैं, ya race कर रहे हैं? एक school bus और एक sports car दोनों "vehicles" हैं, लेकिन वह bilkul alag kaam के लिए built हैं। Kaam के baare में na poochhte हुए "कौन sa behtar vehicle है?" poochna bekaar है। "कौन sa model, main jis पर care करता hoon उसके bees examples में कम fail होता है?" — "कौन ज़्यादा buddhimaan है" na poochhte हुए — सही सवाल है।
 
-**2. Galat karne ka kya kharcha hai?** Agar aap school bus chal rahe hain aur galat karte hain, bachche injured hote hain. Agar aap private track par go-kart chal rahe hain aur galat karte hain, aapki self hurt hoti hai. Error ka kharcha aapko model quality mein kitna kharcha karna chahiye — safety features — model quality decide karta hai.
+**2. गलत करने का क्या kharcha है?** अगर aap school bus chal रहे हैं और गलत करते हैं, bachche injured होते हैं। अगर aap private track पर go-kart chal रहे हैं और गलत करते हैं, आपकी self hurt होती है। Error का kharcha आपको model quality में kitna kharcha करना चाहिए — safety features — model quality decide करता है।
 
-**3. User kya tolerate karta hai?** Ek delivery van apne destination tak pahunchne mein das minute le sakta hai. Ek Formula 1 car seconds mein respond karna chahiye. Agar aapka user streaming response ke liye wait kar raha hai, time to first token important hai. Agar aapka user ek API caller hai, total completion time important hai. Latency tolerance ek user-experience constraint hai, ek technical preference nahi.
+**3. User क्या tolerate करता है?** एक delivery van अपने destination तक pahunchne में दस minute le सकता है। एक Formula 1 car seconds में respond करना चाहिए। अगर आपका user streaming response के लिए wait कर रहा है, time to first token important है। अगर आपका user एक A P I caller है, total completion time important है। Latency tolerance एक user-experience constraint है, एक technical preference नहीं।
 
-**4. Har trip ki value kya hai?** Ek taxi har kilometre par charge karta hai. Lekin jo important hai woh hai successful trip ka cost — woh trips shamil hain jo galat address par gaye aur wahan jane mein waste kiya gaya fuel. Aisa cheap car jo frequently breakdown hota hai woh aksar pricier car se zyada expensive ho jata hai jo nahi hota. Cost per successful turn, price per token nahi.
+**4. Har trip की value क्या है?** एक taxi har kilometre पर charge करता है। लेकिन jo important है वह है successful trip का cost — वह trips शामिल हैं jo गलत address पर गए और वहाँ jane में waste किया गया fuel. Aisa cheap car jo frequently breakdown होता है वह aksar pricier car से ज़्यादा expensive ho jata है jo नहीं होता। Cost per successful turn, price per token नहीं।
 
-**5. Data ke saath aap kya kar sakte hain?** Kya aap public roads par chal sakte hain? Commercial licence ki zaroorat hai? Emission restrictions hain? Yeh legal constraints hain, preferences nahi. Model selection mein, data residency, retention policies, aur processor terms legal constraints hain jo ek otherwise ideal model ko eliminate kar sakte hain.
+**5. Data के साथ aap क्या कर सकते हैं?** क्या aap public roads पर chal सकते हैं? Commercial licence की ज़रूरत है? Emission restrictions हैं? यह legal constraints हैं, preferences नहीं। Model selection में, data residency, retention policies, और processor terms legal constraints हैं jo एक otherwise ideal model को eliminate कर सकते हैं।
 
-Woh team jo paanch mein se jawab deye baghair model choose karti hai woh koi decision nahi lene rahi. Woh ek default le rahi hai. Aur defaults consequences hain — invoices par, incident reports par, aur regulatory findings par.
+वह team jo पाँच में से jawab deye baghair model choose करती है वह कोई decision नहीं lene रही। वह एक default le रही है। और defaults consequences हैं — invoices पर, incident reports पर, और regulatory findings पर।
 
 ---
 
 ## ALTERNATIVE 2: EXAMPLES
 
-> **Trigger:** Student asks "Gate ke bina model swap kaisa dikhta hai yeh dikha sakte hain?"
+> **Trigger:** Student asks "Gate के बिना model swap kaisa dikhta है यह dikha सकते हैं?"
 > **Purpose:** Concrete examples of ungated model swaps and how they fail.
 > **Duration:** ~2 min
 
-Yahan do asli model swaps hain jo galat ho gaye, aur gate unhe rokne ka kaam karata.
+यहाँ do असली model swaps हैं jo गलत ho गए, और gate उन्हें rokne का kaam karata.
 
-**Example 1: The silent quality regression.** Ek customer support platform Model A ka use kar raha tha customer queries ka jawab banane ke liye. Model A ₹0.50 per turn lagta tha aur unke evaluation set par 88% accuracy prapt karta tha. Provider ne ek nai version announce kiya — Model B — better benchmark scores aur kam pricing (₹0.40 per turn) ke saath. Team ne unke khud ke set par test nahi kiya swap kiya, assuming ki benchmark improvement ka matlab quality improvement hai. Pehle do hafton tak, kuch galat nahi lag raha tha. Lekin unka evaluation set actual customer queries se 30 questions include karta tha — lambe, multi-part, domain-specific vocabulary ke saath. Model B ka benchmark improvement general knowledge tasks par tha, structured extraction par lambe documents par nahi. Team ke set par, Model B 79% score karta tha — 9-point drop. Ek month tak, customer responses subtle taur par behtar thi. Kisi ne notice nahi kiya kyunki responses fluent the — woh sirf sahi nahi the. Gate Model B ko golden set par ≥ 88% score karne par required karta. Swap proceed nahi hota.
+**Example 1: The silent quality regression.** एक customer support platform Model A का use कर रहा था customer queries का jawab बनाने के लिए। Model A 0 रुपये.50 per turn लगता था और उनके evaluation set पर 88% accuracy prapt करता था। Provider ne एक nai version announce किया — Model B — better benchmark scores और कम pricing (0 रुपये.40 per turn) के साथ। Team ne उनके खुद के set पर test नहीं किया swap किया, assuming की benchmark improvement का मतलब quality improvement है। पहले do hafton तक, कुछ गलत नहीं lag रहा था। लेकिन उनका evaluation set actual customer queries से 30 questions include करता था — lambe, multi-part, domain-specific vocabulary के साथ। Model B का benchmark improvement general knowledge tasks पर था, structured extraction पर lambe documents पर नहीं। Team के set पर, Model B 79% score करता था — 9-point drop. एक month तक, customer responses subtle taur पर behtar थी। किसी ne notice नहीं किया क्योंकि responses fluent the — वह सिर्फ़ सही नहीं the. Gate Model B को golden set पर ≥ 88% score करने पर required करता। Swap proceed नहीं होता।
 
-**Example 2: The embedding invalidation.** Ek knowledge management platform retrieval ke liye documents ko vectors mein convert karne ke liye ek embedding model ka use kar raha tha. Ek saal baad, ek nai embedding model better benchmark scores ke saath aa gaya. Team ne consequences ko consider nahi kiya swap kiya. Nai model alag dimensional space mein vectors banati thi. Pehle stored kiya gaya har vector ab galat space mein tha — documents ke beech similarity scores bilkul bekaar the. Retrieval quality raat bhar collapse hui. Platform irrelevant documents return karta raha. Fix sirf model swap karna nahi tha — puura corpus ko re-embedding karna tha, ek aisa migration jo downtime ke saath do hafton ka tha aur significant compute ka kharcha tha. Lesson: **changing a generation model ek configuration change hai. Changing an embedding model aapke stored har vector ko invalidates kar deti hai.** Embedding models stickier hain — deliberately aur early choose karein, aur related corpora mein ek hi model rakhein.
+**Example 2: The embedding invalidation.** एक knowledge management platform retrieval के लिए documents को vectors में convert करने के लिए एक embedding model का use कर रहा था। एक saal बाद, एक nai embedding model better benchmark scores के साथ aa गया। Team ne consequences को consider नहीं किया swap किया। Nai model alag dimensional space में vectors banati थी। पहले stored किया गया har vector अब गलत space में था — documents के बीच similarity scores bilkul bekaar the. Retrieval quality raat bhar collapse हुई। Platform irrelevant documents return करता रहा। Fix सिर्फ़ model swap करना नहीं था — puura corpus को re-embedding करना था, एक aisa migration jo downtime के साथ do hafton का था और significant compute का kharcha था। Lesson: **changing a generation model एक configuration change है। Changing an embedding model आपके stored har vector को invalidates कर देती है.** Embedding models stickier हैं — deliberately और early choose करें, और related corpora में एक ही model रखें।
 
-Pattern: **measurement ke bina swap aapke users par ek uncontrolled experiment hai.** Gate — fixed set, quality threshold, human approval — wahi hai jo swap ko accident se decision bana deti hai. Har call par model version log karein, isliye swap ke baad aap yeh bata sakte hain ki kya badla. Aur rollback ke liye old route available rakhein, kyunki evaluation set capture nahi kar sakte reasons ke liye ek gated swap bhi galat ho sakta hai.
+Pattern: **measurement के बिना swap आपके users पर एक uncontrolled experiment है.** Gate — fixed set, quality threshold, human approval — wahi है jo swap को accident से decision bana देती है। Har call पर model version log करें, इसलिए swap के बाद aap यह bata सकते हैं की क्या badla. और rollback के लिए old route available रखें, क्योंकि evaluation set capture नहीं कर सकते reasons के लिए एक gated swap भी गलत ho सकता है।
 
 ---
 
@@ -200,8 +199,8 @@ Pattern: **measurement ke bina swap aapke users par ek uncontrolled experiment h
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Model chunav paanch sawal hain kyun? Woh kaun se hain?" | After Opening — before "The Five Questions" | Alt 1: Analogy |
-| 2 | "Gate ke bina model swap kaisa dikhta hai yeh dikha sakte hain?" | After "Where the Routing Decision Lives" — before "The Swap Gate" | Alt 2: Examples |
+| 1 | "Model chunav पाँच सवाल हैं क्यों? वह कौन से हैं?" | After Opening — before "The Five Questions" | Alt 1: Analogy |
+| 2 | "Gate के बिना model swap kaisa dikhta है यह dikha सकते हैं?" | After "Where the Routing Decision Lives" — before "The Swap Gate" | Alt 2: Examples |
 
 ---
 

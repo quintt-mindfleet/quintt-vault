@@ -1,5 +1,5 @@
 ---
-title: FDE-F3.2.3 — Infrastructure as Code and Resilience — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F3.2.3 — Infrastructure as Code and Resilience — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F3.2.3
 strand: F3
 strand_title: "Enterprise Integration and Architecture"
@@ -14,201 +14,200 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F3.2.3: infrastructure as code aur resilience
+# ट्यूटर स्प्ट — F D E-F3.2.3: infrastructure as code aur resilience
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F3, Unit 7, Lesson 3 — infrastructure as code aur resilience padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में. व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F3, Unit 7, Lesson 3 — infrastructure as code और resilience padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है। 
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है. वैकल्पिक स्คริप्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए. कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं.
-
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं। 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — nau din rebuild kare ke
 
-ek payment reconciliation service apna primary region kho deti hai. team ke paas runbook hai, warm standby hai, aur confidence hai. standby chaar ghante mein aa jata hai.
+एक payment reconciliation service अपना primary region kho देती है। team के पास runbook है, warm standby है, और confidence है। standby चार ghante में aa jata है।
 
-woh kuch bhi serve nahi karta, kyunki definition mein chaar cheeze kabhi nahi the. ek message broker topic, launch-week emergency mein haath se banaya gaya, jiske retention policy sirf console screenshot mein hai — standby ka producer ek topic mein publish karta hai jo exist nahi karta. ek TLS certificate, haath se issue kiya hua aur load balancer pe installed — standby ke paas koi certificate nahi hai, toh har client connection fail karta hai service tak pahunchne se pehle hi. ek scheduled job old region ke scheduler pe chal raha tha, jiski definition kabhi export nahi hui — koi nahi dekhta hai ki woh missing hai tab tak jab pehla settlement cycle ho, nau din baad, jab kuch bhi reconcile nahi hota.
+वह कुछ भी serve नहीं करता, क्योंकि definition में चार cheeze kabhi नहीं the. एक message broker topic, launch-week emergency में haath से बनाया गया, जिसके retention policy सिर्फ़ console screenshot में है — standby का producer एक topic में publish करता है jo exist नहीं करता। एक TLS certificate, haath से issue किया हुआ और load balancer पर installed — standby के पास कोई certificate नहीं है, तो har client connection fail करता है service तक pahunchne से पहले ही। एक scheduled job old region के scheduler पर chal रहा था, जिसकी definition kabhi export नहीं हुई — कोई नहीं देखता है की वह missing है tab तक jab pehla settlement cycle ho, नौ din बाद, jab कुछ भी reconcile नहीं होता।
 
-chaar ghante infrastructure restore kare ke; nau din system restore kare ke. yeh gap chapter hai, aur uski shape general hai:
+चार ghante infrastructure restore kare के; नौ din system restore kare के। यह gap chapter है, और उसकी shape general है:
 
-> **Aapka infrastructure woh hissa hai jo aapne declare kiya, plus woh sab jo kisi ne kabhi haath se kiya. Pehla hissa minutes mein rebuild hota hai. Doosra hissa uske liyediscover hota hai jab aapko uski jarurat padti hai.**
+> **आपका infrastructure वह hissa है jo aapne declare किया, plus वह sab jo किसी ne kabhi haath से किया। Pehla hissa minutes में rebuild होता है। Doosra hissa उसके liyediscover होता है jab आपको उसकी jarurat padti है.**
 
-is team mein koi careless nahi tha. har hand-made resource ek specific pressure ka reasonable response tha — ek launch deadline, ek certificate jo somewhere issue hona hi tha, ek job jo aaj raat run hona hi tha. failure structural tha: koi mechanism nahi tha jisse hand-made resource visible ban sake, aur koi test nahi tha jo uski absence dekh sakta.
+is team में कोई careless नहीं था। har hand-made resource एक specific pressure का reasonable response था — एक launch deadline, एक certificate jo somewhere issue होना ही था, एक job jo aaj raat run होना ही था। failure structural था: कोई mechanism नहीं था जिससे hand-made resource visible ban sake, और कोई test नहीं था jo उसकी absence dekh सकता।
 
 [BRANCH: "infrastructure as code kya hai asli mein? hum toh app ka code likhte hain — kya farak hai?"]
 → वैकल्पिक 1: analogy
 
 ### rebuild test, infrastructure pe apply karo
 
-apne environment ki har part ke liye, poochho: agar yeh aaj delete ho jaye, toh kya yeh exactly reconstruct ho sakta hai, version control mein definition se, bina kisi human memory ke? Haan ka matlab hai ki yeh declared hai. Na ka matlab hai ki yeh accidental hai — aur accidental infrastructure practice mein authoritative hota hai jabki review mein invisible rehta hai, jo available main worst combination hai.
+अपने environment की har part के लिए, poochho: अगर यह aaj delete ho jaye, तो क्या यह exactly reconstruct ho सकता है, version control में definition से, बिना किसी human memory के? Haan का मतलब है की यह declared है। Na का मतलब है की यह accidental है — और accidental infrastructure practice में authoritative होता है jabki review में invisible rehta है, jo available main worst combination है।
 
-| Environment ka part | declared | accidental |
+| Environment का part | declared | accidental |
 |---|---|---|
-| Compute, networks, buckets, roles | plan mein; reproducible | ek baar click kiya; undocumented |
-| DNS records | wahi pipeline manage karta | registrar console mein edit kiya |
-| Certificates | automatically issue aur renew kiya | haath se install kiya; expire hota hai kisi ke paas date ka nahi |
-| Scheduled jobs | plan mein define kiya | scheduler UI mein banaya |
-| Secrets | managed store se naam se refer kiya | console mein paste kiya |
-| Data | **kabhi reconstructable nahi** — niche dekhein | — |
+| Compute, networks, buckets, roles | plan में; reproducible | एक baar click किया; undocumented |
+| DNS records | wahi pipeline manage करता | registrar console में edit किया |
+| Certificates | automatically issue और renew किया | haath से install किया; expire होता है किसी के पास date का नहीं |
+| Scheduled jobs | plan में define किया | scheduler U I में बनाया |
+| Secrets | managed store से naam से refer किया | console में paste किया |
+| Data | **kabhi reconstructable नहीं** — niche देखें | — |
 
-last row important asymmetry hai, aur yeh jagah hai jahan infrastructure-as-code ruk jata hai.
+last row important asymmetry है, और यह जगह है जहाँ infrastructure-as-code ruk jata है।
 
-### IaC environment reconstruct karta hai, data nahi
+### I a C environment reconstruct karta hai, data nahi
 
-infrastructure as code aapko ek definition deta hai jisse compute, network, identity aur configuration rebuild ho sakta hai. woh data ke liye kuch nahi deta — code mein defined database mein koi rows nahi hote. yeh mistake produce karta hai jo teams unke pehle serious restore mein pakadti hai: woh plan chalate hain, sab green aa jata hai, aur system empty hota hai. **Green ka matlab restored nahi hai.** definition data hold karne ki ability restore karta hai, data ko nahi.
+infrastructure as code आपको एक definition देता है जिससे compute, network, identity और configuration rebuild ho सकता है। वह data के लिए कुछ नहीं देता — code में defined database में कोई rows नहीं होते। यह mistake produce करता है jo teams उनके पहले serious restore में pakadti है: वह plan chalate हैं, sab green aa jata है, और system empty होता है। **Green का मतलब restored नहीं है.** definition data hold करने की ability restore करता है, data को नहीं।
 
-| Layer | jispe reconstruct kiya | guarantee isme measured |
+| Layer | jispe reconstruct किया | guarantee isme measured |
 |---|---|---|
 | Infrastructure | definition apply karke | minutes; continuously testable |
 | Configuration | definition apply karke | minutes; continuously testable |
-| Derived data — indexes, caches, aggregates | source se rebuild | minutes se hours; test hona chahiye |
-| Source data — records, documents, ledgers | backup se restore | **RPO** — aap khoya hua kya |
+| Derived data — indexes, caches, aggregates | source से rebuild | minutes से hours; test होना चाहिए |
+| Source data — records, documents, ledgers | backup से restore | **RPO** — aap khoya हुआ क्या |
 
-teesra row strand ke pehle hisse ka inheritance hai. ek derived store jo uske source se reconstruct nahi ho sakta, woh derived nahi hai. ek vector index, ek cache aur ek dashboard tab hi disposable hai jab unki reconstruction real ho.
+teesra row strand के पहले hisse का inheritance है। एक derived store jo उसके source से reconstruct नहीं ho सकता, वह derived नहीं है। एक vector index, एक cache और एक dashboard tab ही disposable है jab उनकी reconstruction real ho.
 
 ### drift, aur kyun yeh asli enemy hai
 
-plan ek cheez bolta hai; environment doosri. yeh difference drift hai, aur uske teeno sources hain, jispe ek hi mistake hai. incident ke dauran emergency fixes — restore service abhi — definition ke liye invisible hai aur next apply pe kho jayega. console convenience — ek setting jaldi change karna — definition ek lie bana deta hai, kyunki next apply silently revert karta hai. aur provider-side change — ek provider deprecate karta hai ya default differently karta hai — environment change karta hai bina kisi kaam kiye.
+plan एक cheez bolta है; environment doosri. यह difference drift है, और उसके तीनों sources हैं, jispe एक ही mistake है। incident के dauran emergency fixes — restore service abhi — definition के लिए invisible है और next apply पर kho jayega. console convenience — एक setting jaldi change करना — definition एक lie bana देता है, क्योंकि next apply silently revert करता है। और provider-side change — एक provider deprecate करता है ya default differently करता है — environment change करता है बिना किसी kaam किए।
 
-pehla sabse dangerous hai, kyunki yeh pressure ke under correct behaviour hai. ek engineer jo outage fix kar raha hai, use pipeline se block nahi hona chahiye; system ko fixed state capturable banana chahiye baad mein. yeh ek process property hai, aur uske liye ek naam bata hua step chahiye: pipeline ke baahar ki koi bhi change, incident close hone se pehle definition mein write back kiya jata hai.
+pehla सबसे dangerous है, क्योंकि यह pressure के under correct behaviour है। एक engineer jo outage fix कर रहा है, use pipeline से block नहीं होना चाहिए; system को fixed state capturable banana चाहिए बाद में। यह एक process property है, और उसके लिए एक naam bata हुआ step चाहिए: pipeline के baahar की कोई भी change, incident close होने से पहले definition में write back किया jata है।
 
-> **Ek emergency change permanent debt ban jata hai agar iske write back karna incident close ka hissa na ho.**
+> **एक emergency change permanent debt ban jata है अगर इसके write back करना incident close का hissa na ho.**
 
 ### plan hi review artefact hai
 
-infrastructure changes mein ek property hai jo application changes mein nahi: yeh state khatm kar sakta hai. ek `terraform apply` jo database replace karta hai, ek bad deploy nahi hai; yeh data loss event hai ek progress bar ke saath. control yeh hai ki change ko ek plan ke roop mein review kiya jata hai — source nahi, computed diff — apply karne se pehle. ek plan pe approval jo phir change hota hai, woh approval nahi hai.
+infrastructure changes में एक property है jo application changes में नहीं: यह state khatm कर सकता है। एक `terraform apply` jo database replace करता है, एक bad deploy नहीं है; यह data loss event है एक progress bar के साथ। control यह है की change को एक plan के roop में review किया jata है — source नहीं, computed diff — apply करने से पहले। एक plan पर approval jo phir change होता है, वह approval नहीं है।
 
-har review mein teeno plan-level checks aate hain: koi bhi resource jispe destruction ya replacement ki mark ki gayi hai; identity, network ya egress mein koi bhi change; aur koi bhi resource jiska protection flag absent hai — database jo ek typo se delete ho sakta hai. chautha cultural hai aur batane layak hai: plan small hona chahiye. do sau changes wala plan ek aisa plan hai jo koi review nahi karta.
+har review में तीनों plan-level checks आते हैं: कोई भी resource jispe destruction ya replacement की mark की गई है; identity, network ya egress में कोई भी change; और कोई भी resource जिसका protection flag absent है — database jo एक typo से delete ho सकता है। chautha cultural है और batane layak है: plan small होना चाहिए। do sau changes वाला plan एक aisa plan है jo कोई review नहीं करता।
 
-state ek source of truth hai, toh use ek aisa sambhalo. IaC ke pichhe mechanism — ek state file jo definition ko real resources se map karta hai — har resource aur uski attributes record karta hai, frequently plaintext mein secrets rakhta hai, aur jiska loss matlab environment orphan ho jata hai. yeh remote hai, locked hai, versioned hai, access-controlled hai, aur kabhi commit nahi hota. repository mein ek state file ek credential leak hai ek resource inventory attached ke saath.
+state एक source of truth है, तो use एक aisa sambhalo. I a C के pichhe mechanism — एक state file jo definition को real resources से map करता है — har resource और उसकी attributes record करता है, frequently plaintext में secrets रखता है, और जिसका loss मतलब environment orphan ho jata है। यह remote है, locked है, versioned है, access-controlled है, और kabhi commit नहीं होता। repository में एक state file एक credential leak है एक resource inventory attached के साथ।
 
 ### do numbers: RPO aur RTO
 
-resilience conversations rukti hai kyunki "yeh kitna resilient hai" koi jawab nahi hai. do numbers ise ek requirement mein badal dete hain. **RPO** — recovery point objective — hum kitna recent data kho sakte hain? **RTO** — recovery time objective — hum kitne der tak unavailable rakh sakte hain? Dono business decisions hain, engineering nahi, aur dono usually kisi ek sentence mein determined hote hain jo koi bolta hai, document se nahi.
+resilience conversations rukti है क्योंकि "यह kitna resilient है" कोई jawab नहीं है। do numbers ise एक requirement में badal देते हैं। **RPO** — recovery point objective — hum kitna recent data kho सकते हैं? **RTO** — recovery time objective — hum kitne der तक unavailable rakh सकते हैं? दोनों business decisions हैं, engineering नहीं, और दोनों usually किसी एक sentence में determined होते हैं jo कोई bolta है, document से नहीं।
 
-"confirmed settlement kho nahi sakta" confirm kiye gaye records ke liye RPO effectively zero bana deta hai, jo synchronous durability force karta hai, nightly backup nahi. "dashboard ek ghanta down rahe toh finance wait kare" reporting ke liye ek ghanta acceptable RTO bana deta hai, aur ledger ke liye kuch bhi nahi.
+"confirmed settlement kho नहीं सकता" confirm किए गए records के लिए RPO effectively zero bana देता है, jo synchronous durability force करता है, nightly backup नहीं। "dashboard एक ghanta down रहे तो finance wait kare" reporting के लिए एक ghanta acceptable RTO bana देता है, और ledger के लिए कुछ भी नहीं।
 
-engineering value yeh hai ki yeh do numbers specific mechanisms mein decompose hote hain, aur mechanisms ka paisa differentiable roop mein kharch hota hai:
+engineering value यह है की यह do numbers specific mechanisms में decompose होते हैं, और mechanisms का paisa differentiable roop में kharch होता है:
 
 | RPO | mechanism | cost |
 |---|---|---|
 | ~24 hours | nightly backup | lowest; longest restore, largest loss window |
 | ~1 hour | continuous archiving / WAL shipping | moderate |
-| ~0 | doosre zone mein synchronous replica | high; har write pe latency penalty |
+| ~0 | doosre zone में synchronous replica | high; har write पर latency penalty |
 
 | RTO | mechanism | cost |
 |---|---|---|
-| Din | backup se restore, infrastructure rebuild | lowest |
+| Din | backup से restore, infrastructure rebuild | lowest |
 | Ghante | warm standby, pre-built images, tested plans | moderate |
-| Minutes | active-active, automatic failover | highest, aur often residency se conflict karta hai |
+| Minutes | active-active, automatic failover | highest, और often residency से conflict करता है |
 
-yeh last cell F3.2.1 ka woh conflict hai, aur yeh yahan nahi jata: data ke liye automatic cross-region failover jise ek jurisdiction mein rehna pade, ek resilience option nahi hai. honest jawab ek standby hai same jurisdiction ke andar, ek lamba RTO accept karte hue — aur requirement mein yeh kehna hai, disaster mein discover nahi karna hai.
+यह last cell F3.2.1 का वह conflict है, और यह यहाँ नहीं jata: data के लिए automatic cross-region failover jise एक jurisdiction में rehna pade, एक resilience option नहीं है। honest jawab एक standby है same jurisdiction के अंदर, एक lamba RTO accept करते हुए — और requirement में यह kehna है, disaster में discover नहीं करना है।
 
 ### teeno words jo conflate kiye jaate hain
 
-replication, backup aur rebuild teeno alag mechanisms hain teeno alag guarantees ke saath, aur unko conflate karna yeh hai ki teams discover karti hain ki unke paas teeno mein koi nahi hai.
+replication, backup और rebuild तीनों alag mechanisms हैं तीनों alag guarantees के साथ, और unko conflate करना यह है की teams discover करती हैं की उनके पास तीनों में कोई नहीं है।
 
-| Mechanism | kya protect karta hai | kya protect nahi karta |
+| Mechanism | क्या protect करता है | क्या protect नहीं करता |
 |---|---|---|
-| **Replication** | node ya zone ka loss | deletion, corruption, ransomware — error milliseconds mein propagate hota hai |
-| **Backup** | deletion, corruption, ransomware, bad migration | node failure, itself mein — restore slow hai |
-| **Rebuild** | derive kiya hua sab kho jaane | kisi bhi authoritative cheez ka loss |
+| **Replication** | node ya zone का loss | deletion, corruption, ransomware — error milliseconds में propagate होता है |
+| **Backup** | deletion, corruption, ransomware, bad migration | node failure, itself में — restore slow है |
+| **Rebuild** | derive किया हुआ sab kho jaane | किसी भी authoritative cheez का loss |
 
-replication sabse misunderstood hai. ek replicated database backed up nahi hai: agar ek migration 10:04 pe column delete karta hai, toh replica woh 10:04 pe delete karta hai, faithfully, doosre zone mein. **Replication availability protect karta hai; backup correctness protect karta hai.** ek backup jo primary ke credentials share karta hai, backup nahi hai. aur ek backup jiske paas koi rebuild procedure nahi hai, woh correctness protect karta hai availability nahi, jo hook mein nau din ka gap hai.
+replication सबसे misunderstood है। एक replicated database backed up नहीं है: अगर एक migration 10:04 पर column delete करता है, तो replica वह 10:04 पर delete करता है, faithfully, doosre zone में। **Replication availability protect करता है; backup correctness protect करता है.** एक backup jo primary के credentials share करता है, backup नहीं है। और एक backup जिसके पास कोई rebuild procedure नहीं है, वह correctness protect करता है availability नहीं, jo hook में नौ din का gap है।
 
 ### woh backup jo exist karta hai woh hai jispe aap restore kiya ho
 
-backup ek file hai. yeh recovery capability nahi hai, aur do no ke beech ka distance measured hota hai pehle restore attempt mein — jo, agar incident ke dauran ho, worst possible time hai backup partial hai, credentials expire ho gaye hain, restore procedure kisi tool version ko refer karta hai jo koi install nahi kiya, ya restore nau ghante leta hai RTO do ke against. yeh sab se koi bhi exotic nahi hai. sab aapse milte hain ek drill se, aur kisi aur se nahi.
+backup एक file है। यह recovery capability नहीं है, और do no के बीच का distance measured होता है पहले restore attempt में — jo, अगर incident के dauran ho, worst possible time है backup partial है, credentials expire ho गए हैं, restore procedure किसी tool version को refer करता है jo कोई install नहीं किया, ya restore नौ ghante लेता है RTO do के against. यह sab से कोई भी exotic नहीं है। sab आपसे मिलते हैं एक drill से, और किसी और से नहीं।
 
-ek restore jo kabhi nahi chala, uska unknown RTO hai, aur ek unknown RTO koi plan nahi hai — yeh ek hope hai document attached ke saath.
+एक restore jo kabhi नहीं चला, उसका unknown RTO है, और एक unknown RTO कोई plan नहीं है — यह एक hope है document attached के साथ।
 
-do forms of exercise, alag purposes. ek restore drill ka jawab hai "kya hum recover kar sakte hain, aur kitne der leta hai?" — ek do ghante, scheduled, non-disruptive, aur uska poora value yeh hai ki woh boring ban jata hai. ek game day ya failure injection ka jawab hai "system kya karta hai jab yeh fail ho, practice mein?" — woh gateway kill karta hai, certificate expire karta hai, replica hatata hai, aur dekhta hai ki system honestly abstain karta hai ya confidently answers deta hai kisi cheez se nahi.
+do forms of exercise, alag purposes. एक restore drill का jawab है "क्या hum recover कर सकते हैं, और kitne der लेता है?" — एक do ghante, scheduled, non-disruptive, और उसका पूरा value यह है की वह boring ban jata है। एक game day ya failure injection का jawab है "system क्या करता है jab यह fail ho, practice में?" — वह gateway kill करता है, certificate expire करता है, replica hatata है, और देखता है की system honestly abstain करता है ya confidently answers देता है किसी cheez से नहीं।
 
-postmortem resilience system ka hissa hai. uski shape mein timeline mein kya hua, team kya believe karti thi aur kab, kya achha ya bura banaya, kya change hoga owners ke saath, aur — woh ek jo teams omit karti hain — kya nahi change hoga aur kyun. deliberate non-action record karna use omission se decision mein badal deta hai.
+postmortem resilience system का hissa है। उसकी shape में timeline में क्या हुआ, team क्या believe करती थी और कब, क्या achha ya bura बनाया, क्या change होगा owners के साथ, और — वह एक jo teams omit करती हैं — क्या नहीं change होगा और क्यों। deliberate non-action record करना use omission से decision में badal देता है।
 
 ### strand ka closing
 
-chhaahar lessons pehle yeh strand paiment-data jurisdiction pe procurement rejection se start hui. yeh yahan khatam hoti hai, aur arc ke poore dekhna worth hai:
+chhaahar lessons पहले यह strand paiment-data jurisdiction पर procurement rejection से start हुई। यह यहाँ खत्म होती है, और arc के पूरे देखना worth है:
 
-| lesson | woh sawaal jo settle hua |
+| lesson | वह sawaal jo settle हुआ |
 |---|---|
-| F3.1.1 Integration patterns | yeh data kahan ja sakta hai, aur whose consent authorise karta hai? |
-| F3.1.2 Reliability and contracts | yeh effect duplicate ho sakta hai, aur hum ise exactly once kaise banate hain? |
-| F3.1.3 Identity and authorization | kaun invoke kar sakta hai, aur woh boundary kahan hai jo bhool nahi sakta? |
-| F3.2.1 Boundaries and deployment shape | kaunsa separate hona chahiye, aur kaunse region mein har part rest karta hai? |
-| F3.2.2 Landing zones and containers | woh kahan environment mein land karta hai, aur kya reach kar sakta hai? |
-| F3.2.3 Infrastructure as code and resilience | kya hum rebuild kar sakte hain, aur jab uska hissa khatm ho jaye toh kya hota hai? |
+| F3.1.1 Integration patterns | यह data कहाँ जा सकता है, और whose consent authorise करता है? |
+| F3.1.2 Reliability and contracts | यह effect duplicate ho सकता है, और hum ise exactly once कैसे banate हैं? |
+| F3.1.3 Identity and authorization | कौन invoke कर सकता है, और वह boundary कहाँ है jo bhool नहीं सकता? |
+| F3.2.1 Boundaries and deployment shape | कौन सा separate होना चाहिए, और कौन से region में har part rest करता है? |
+| F3.2.2 Landing zones and containers | वह कहाँ environment में land करता है, और क्या reach कर सकता है? |
+| F3.2.3 Infrastructure as code and resilience | क्या hum rebuild कर सकते हैं, और jab उसका hissa khatm ho jaye तो क्या होता है? |
 
-har ek aisa sawaal hai jo aapse enterprise customer ke architect ya counsel se poochha jayega, aur har ek ka jawab yeh hai jo **checkable** hona chahiye, assert nahi.
+har एक aisa sawaal है jo आपसे enterprise customer के architect ya counsel से poochha jayega, और har एक का jawab यह है jo **checkable** होना चाहिए, assert नहीं।
 
 [BRANCH: "kya aap ek real example dikha sakte hain backup ka jo restore nahi ho saka?"]
 → वैकल्पिक 2: examples
 
 ### woh jo important hai
 
-> **Resilience aisi property nahi hai jo aap assert karte ho. yeh ek procedure hai jispe aap chala chuke ho, measured duration ke saath.**
+> **Resilience aisi property नहीं है jo aap assert करते ho. यह एक procedure है jispe aap चला chuke ho, measured duration के साथ.**
 
-hook ke team ke paas runbook tha, standby tha, confidence tha. jo unke paas nahi tha woh ek complete reconstruction tha, toh teeno hand-made resources invisible rahe jab tak system unki jarurat padi — aur nau din unse ek definition discover karte rahe jo kabhi true nahi tha.
+hook के team के पास runbook था, standby था, confidence था। jo उनके पास नहीं था वह एक complete reconstruction था, तो तीनों hand-made resources invisible रहे jab तक system उनकी jarurat padi — और नौ din उनसे एक definition discover करते रहे jo kabhi true नहीं था।
 
-yeh hi hai Strand F3 ka poora ek sentence mein. har chapter ek hi sawaal poochta hai ek alag register mein: yeh claim checkable hai? ek claim jiske peechhe artefact hai, enterprise review se survive karta hai; ek claim jiske peechhe koi nahi hai, woh promise hai, aur promises hain jo FDE role ko replace kare ke liye exist karta hai.
+यह ही है Strand F3 का पूरा एक sentence में। har chapter एक ही sawaal poochta है एक alag register में: यह claim checkable है? एक claim जिसके peechhe artefact है, enterprise review से survive करता है; एक claim जिसके peechhe कोई नहीं है, वह promise है, और promises हैं jo F D E role को replace kare के लिए exist करता है।
 
 ### closing — strand F4 se pehle kya sochna hai
 
-teen sawaal:
+तीन sawaal:
 
-1. drift ke teeno sources ka naam batao. Kaunsa pressure ke under correct behaviour hai?
-2. replication, backup aur rebuild mein kya difference hai? Kaunsa correctness protect karta hai?
-3. kyun "green" ka matlab "restored" nahi hai?
+1. drift के तीनों sources का naam batao. कौन सा pressure के under correct behaviour है?
+2. replication, backup और rebuild में क्या difference है? कौन सा correctness protect करता है?
+3. क्यों "green" का मतलब "restored" नहीं है?
 
-strand F4 — evaluation, safety aur observability — se pehle: is strand mein banaye gaye systems aaj woh discipline pura karte hai jo decide karta hai ki woh achha hai ya nahi — intended use se evaluation, RAG aur agent measurement, aur engineering pe apply kiye gaye security, privacy aur compliance, sirf policy mein stated nahi.
+strand F4 — evaluation, safety और observability — से पहले: is strand में banaye गए systems aaj वह discipline pura करते है jo decide करता है की वह achha है ya नहीं — intended use से evaluation, R A G और agent measurement, और engineering पर apply किए गए security, privacy और compliance, सिर्फ़ policy में stated नहीं।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "infrastructure as code kya hai asli mein? hum toh app ka code likhte hain — kya farak hai?"
-> **purpose:** house-blueprint analogy se infrastructure as code samjhana.
+> **trigger:** "infrastructure as code क्या है असली में? hum तो app का code likhte हैं — क्या farak है?"
+> **purpose:** house-blueprint analogy से infrastructure as code samjhana.
 > **duration:** ~2 min
 
-ise is tarah sochiye. application code ek ghar ka instructions hai — darwaaje kahan hain, lights kaise chale, thermostat kaam kare. infrastructure as code ghar ki blueprint hai — foundation, wiring, plumbing, roof.
+ise is तरह sochiye. application code एक ghar का instructions है — darwaaje कहाँ हैं, lights कैसे chale, thermostat kaam kare. infrastructure as code ghar की blueprint है — foundation, wiring, plumbing, roof.
 
-yahan woh crucial difference hai. application code behaviour describe karta hai. infrastructure code *existence* describe karta hai. agar aap application code change karte hain, toh ghar abhi bhi exist karta hai; woh behave karta hai differently. agar aap infrastructure definition change karte hain, toh aap kya exist karta hai change kar sakte hain — ek kamra add karna, wall move karna, water tank delete karna.
+यहाँ वह crucial difference है। application code behaviour describe करता है। infrastructure code *existence* describe करता है। अगर aap application code change करते हैं, तो ghar abhi भी exist करता है; वह behave करता है differently. अगर aap infrastructure definition change करते हैं, तो aap क्या exist करता है change कर सकते हैं — एक kamra add करना, wall move करना, water tank delete करना।
 
-us difference ka ek consequence hai. application code ka change usually old version ship karke reversible hota hai. infrastructure ka change state khatm kar sakta hai. ek deployment jo database replace karta hai, ek bad deploy nahi hai; yeh data loss event hai progress bar ke saath. isliye control alag hai: aap *plan* review karte hain — woh computed diff jo change hoga — kisi bhi apply se pehle.
+us difference का एक consequence है। application code का change usually old version ship karke reversible होता है। infrastructure का change state khatm कर सकता है। एक deployment jo database replace करता है, एक bad deploy नहीं है; यह data loss event है progress bar के साथ। इसलिए control alag है: aap *plan* review करते हैं — वह computed diff jo change होगा — किसी भी apply से पहले।
 
-ab yahan woh hissa hai jo analogy crisp banati hai. socho aap blueprint se ghar banate hain. blueprint definition hai. lekin build ke dauran, koi phone pe ek extra window order karta hai kyunki woh jaldi tha, aur builder install karta hai lekin blueprint update nahi karta. blueprint ab ek ghar describe karta hai jo reality se match nahi karta. next time koi blueprint se banata hai, window missing hota hai. yeh *drift* hai: plan ek cheez bolta hai, environment doosri.
+अब यहाँ वह hissa है jo analogy crisp banati है। socho aap blueprint से ghar banate हैं। blueprint definition है। लेकिन build के dauran, कोई phone पर एक extra window order करता है क्योंकि वह jaldi था, और builder install करता है लेकिन blueprint update नहीं करता। blueprint अब एक ghar describe करता है jo reality से match नहीं करता। next time कोई blueprint से banata है, window missing होता है। यह *drift* है: plan एक cheez bolta है, environment doosri.
 
-blueprint ko jo rule chahiye woh simple hai: agar aap blueprint ke baahar ghar change karte hain, toh aap blueprint update karte hain job sign off hone se pehle. ek emergency change permanent debt ban jata hai agar iske write back karna job close ka hissa na ho.
+blueprint को jo rule चाहिए वह simple है: अगर aap blueprint के baahar ghar change करते हैं, तो aap blueprint update करते हैं job sign off होने से पहले। एक emergency change permanent debt ban jata है अगर इसके write back करना job close का hissa na ho.
 
-aur yahan woh hissa hai jo analogy close karta hai. blueprint ghar rebuild karta hai. woh uske andar *furniture* rebuild nahi karta. ek blueprint walls, wiring, plumbing restore karta hai — ghar ke liye ability. furniture, photos, documents andar data hai, aur unko ek alag recovery mechanism chahiye: ek backup, aur ek restore procedure jo aapne actually chala hua ho. green — ghar aa gaya — ka matlab restored — ghar wapas — nahi hai.
+और यहाँ वह hissa है jo analogy close करता है। blueprint ghar rebuild करता है। वह उसके अंदर *furniture* rebuild नहीं करता। एक blueprint walls, wiring, plumbing restore करता है — ghar के लिए ability. furniture, photos, documents अंदर data है, और unko एक alag recovery mechanism चाहिए: एक backup, और एक restore procedure jo aapne actually चला हुआ ho. green — ghar aa गया — का मतलब restored — ghar wapas — नहीं है।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "kya aap ek real example dikha sakte hain backup ka jo restore nahi ho saka?"
-> **purpose:** production mein backup aur reconstruction failures ke concrete examples.
+> **trigger:** "क्या aap एक real example dikha सकते हैं backup का jo restore नहीं ho saka?"
+> **purpose:** production में backup और reconstruction failures के concrete examples.
 > **duration:** ~2 min
 
-yahan backup aur reconstruction failures ke teen examples hain, aur har ek kya sikhata hai.
+यहाँ backup और reconstruction failures के तीन examples हैं, और har एक क्या sikhata है।
 
-**example 1: backup jo isolated nahi tha.** ek payments company ne apne database backups same cloud account mein rakha, same credentials ke under, jahan live database hai. jab attacker application compromise kiya, toh unke paas live database aur uske backups dono tak pahuncha — aur woh dono delete kar diye. company ke paas backup tha, lekin woh primary ke credentials se reachable tha, toh woh ek recovery mechanism nahi tha ek risk ka doosra copy tha. fix yeh tha ki backups alag account mein move karo, alag credentials ke under, policy ke according retained. lesson: ek backup jo primary ke credentials se accessible hai, backup nahi hai.
+**example 1: backup jo isolated नहीं था.** एक payments company ne अपने database backups same cloud account में रखा, same credentials के under, जहाँ live database है। jab attacker application compromise किया, तो उनके पास live database और उसके backups दोनों तक pahuncha — और वह दोनों delete कर दिए। company के पास backup था, लेकिन वह primary के credentials से reachable था, तो वह एक recovery mechanism नहीं था एक risk का doosra copy था। fix यह था की backups alag account में move करें, alag credentials के under, policy के according retained. lesson: एक backup jo primary के credentials से accessible है, backup नहीं है।
 
-**example 2: restore jo nau ghante leta hai.** ek SaaS company ke paas nightly backups aur ek do ghante ka RTO tha. jab unka database fail hua, toh unhonne restore start kiya — aur pakda ki backup partial tha, kyunki ek table old filter ne exclude kar diya tha. restore jo unka kar sakte the missing table wala tha, aur complete backup nau ghante puraana tha. unhonne dekha ki restore procedure kisi tool version ko refer karta tha jo koi install nahi kiya tha. full restore nau ghante leta, RTO do ke against. fix fast backup nahi tha. yeh ek restore drill tha, scheduled aur non-disruptive, jo in donon problems ko incident se pehle discover kar deta. lesson: ek restore jo kabhi nahi chala, uska unknown RTO hai.
+**example 2: restore jo नौ ghante लेता है.** एक SaaS company के पास nightly backups और एक do ghante का RTO था। jab उनका database fail हुआ, तो unhonne restore start किया — और pakda की backup partial था, क्योंकि एक table old filter ne exclude कर दिया था। restore jo उनका कर सकते the missing table वाला था, और complete backup नौ ghante puraana था। unhonne देखा की restore procedure किसी tool version को refer करता था jo कोई install नहीं किया था। full restore नौ ghante लेता, RTO do के against. fix fast backup नहीं था। यह एक restore drill था, scheduled और non-disruptive, jo in donon problems को incident से पहले discover कर देता। lesson: एक restore jo kabhi नहीं चला, उसका unknown RTO है।
 
-**example 3: hand-made topic.** ek payment reconciliation service apna primary region kho deti hai. standby chaar ghante mein aa jata hai — aur kuch bhi serve nahi karta, kyunki ek message broker topic launch-week emergency mein haath se banaya gaya tha, jiska retention policy sirf console screenshot mein exist karta tha. standby ka producer ek topic mein publish karta hai jo exist nahi karta. topic *accidental infrastructure* tha: woh exist karta tha, authoritative tha, aur definition ke liye invisible tha. fix topic ka re-document karna nahi tha. yeh ek reconstruction drill tha — definition se environment ko ek empty account mein rebuild karna, aur ek completeness check jo missing topic pakad deta. lesson: aapka infrastructure woh hai jo aapne declare kiya plus woh sab jo kisi ne kabhi haath se kiya, aur sirf pehla hissa minutes mein rebuild hota hai.
+**example 3: hand-made topic.** एक payment reconciliation service अपना primary region kho देती है। standby चार ghante में aa jata है — और कुछ भी serve नहीं करता, क्योंकि एक message broker topic launch-week emergency में haath से बनाया गया था, जिसका retention policy सिर्फ़ console screenshot में exist करता था। standby का producer एक topic में publish करता है jo exist नहीं करता। topic *accidental infrastructure* था: वह exist करता था, authoritative था, और definition के लिए invisible था। fix topic का re-document करना नहीं था। यह एक reconstruction drill था — definition से environment को एक empty account में rebuild करना, और एक completeness check jo missing topic pakad देता। lesson: आपका infrastructure वह है jo aapne declare किया plus वह sab jo किसी ne kabhi haath से किया, और सिर्फ़ pehla hissa minutes में rebuild होता है।
 
-teeno mein pattern: failure missing backup ya missing topic nahi tha. woh ek recovery capability thi jo kabhi exercise nahi hui — toh koi nahi janta tha ki backup complete hai ya nahi, credentials kaam karte hain ya nahi, procedure current hai ya nahi, ya definition true hai ya nahi.
+तीनों में pattern: failure missing backup ya missing topic नहीं था। वह एक recovery capability थी jo kabhi exercise नहीं हुई — तो कोई नहीं janta था की backup complete है ya नहीं, credentials kaam करते हैं ya नहीं, procedure current है ya नहीं, ya definition true है ya नहीं।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "infrastructure as code kya hai asli mein? hum toh app ka code likhte hain — kya farak hai?" | Opening ke baad — "rebuild test, infrastructure pe apply karo" se pehle | alt 1: analogy |
-| 2 | "kya aap ek real example dikha sakte hain backup ka jo restore nahi ho saka?" | "strand ka closing" ke baad — "woh jo important hai" se pehle | alt 2: examples |
+| 1 | "infrastructure as code क्या है असली में? hum तो app का code likhte हैं — क्या farak है?" | Opening के बाद — "rebuild test, infrastructure पर apply करें" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक real example dikha सकते हैं backup का jo restore नहीं ho saka?" | "strand का closing" के बाद — "वह jo important है" से पहले | alt 2: examples |
 
 ---
 

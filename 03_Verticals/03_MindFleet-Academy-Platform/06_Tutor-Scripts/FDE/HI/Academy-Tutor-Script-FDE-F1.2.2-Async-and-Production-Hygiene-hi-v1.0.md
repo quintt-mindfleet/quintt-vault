@@ -14,9 +14,9 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# Tutor Script — FDE-F1.2.2: Async and Production Hygiene (Hindi)
+# Tutor Script — F D E-F1.2.2: Async and Production Hygiene (Hindi)
 
-> **What this script does:** Voice tutor teaching FDE Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style in Hindi. Code examples are in English.
+> **What this script does:** Voice tutor teaching F D E Strand F1, Unit 2, Lesson 2 — Async and Production Hygiene. Conversational one-on-one teaching style in Hindi. Code examples are in English.
 >
 > **How to use:** Main script is the primary teaching. Alternatives are triggered at branching points when a student needs a different angle.
 
@@ -26,70 +26,48 @@ created: 2026-10-29
 
 ### Opening — Throughput Is a Promise Under Load
 
-पिछले पाठ में, आपका endpoint सही चीज़ों को promise करता था — सही status codes, सही error bodies, सही fail-closed behavior. लेकिन अब यह उस promise को निभाने के लिए four hundred callers waiting, retrying, और timing out रहते हैं 동안. यह वह problem है जिसे यह पाठ solve करता है.
+पिछले पाठ में, आपका endpoint सही चीज़ों को promise करता था — सही status codes, सही error bodies, सही fail-closed behavior. लेकिन अब यह उस promise को निभाने के लिए four hundred callers waiting, retrying, और timing out रहते हैं। यह वह problem है जिसे यह पाठ solve करता है। Throughput. correctness नहीं — correctness done है. load के अंतर्गत throughput.
 
-Throughput. correctness नहीं — correctness done है. load के अंतर्गत throughput.
-
-यह scenario है: आपका endpoint एक downstream dependency call करता है — model provider, database, iveć API. प्रत्येक call 100 milliseconds लेता है. आपको 100 requests प्राप्त होते हैं. अगर आप उन्हें एक एक करके process करते हैं, तो total 10 seconds. लेकिन अगर आप उन्हें concurrently process करते हैं — overlapping the waiting — तो यह대략 100 milliseconds total. ratio 100x है. वही ratio है जिसके लिए async मौजूद है.
-
-लेकिन async aussi चीज़ें catastrophically गलत होती हैं. async handler में एक blocking call केवल एक request slow नहीं करता — यह process में प्रत्येक request को stall करता है. event loop एक single lane है. lane block करने वाली एक कार, सभी को रुख करती है.
-
+यह scenario है: आपका endpoint एक downstream dependency call करता है — model provider, database, iveć A P I. प्रत्येक call 100 milliseconds लेता है। आपको 100 requests प्राप्त होते हैं। अगर आप उन्हें एक एक करके process करते हैं, तो total 10 seconds. लेकिन अगर आप उन्हें concurrently process करते हैं — overlapping the waiting — तो यह 100 milliseconds total. ratio 100x है। वही ratio है जिसके लिए async मौजूद है। लेकिन async aussi चीज़ें catastrophically गलत होती हैं. async handler में एक blocking call केवल एक request slow नहीं करता — यह process में प्रत्येक request को stall करता है. event loop एक single lane है. lane block करने वाली एक कार, सभी को रुख करती है। 
 [BRANCH: "concurrency और parallelism में क्या अंतर है? क्या वे एक ही चीज़ हैं?"]
 → Alternative 1: Analogy
 
 ### Concurrency vs Parallelism
 
-ये एक नहीं हैं, और उन्हें confuse करना mauvaise architecture decisions का कारण बनाता है.
+ये एक नहीं हैं, और उन्हें confuse करना mauvaise architecture decisions का कारण बनाता है। 
+**Concurrency** nhiều tasks के waiting periods को overlapping करना है। एक task database response के लिए waiting है, इसलिए system udić task पर switch करता है जो A P I response के लिए waiting है. machine work outstanding के दौरान idle नहीं है। लेकिन — critically — केवल एक task असल में anumang given instant पर running है. tasks interleaved हैं, simultaneous execution नहीं। 
+**Parallelism** separate cores पर simultaneous computations को executing करना है। दो tasks genuinely एक साथ running हैं, अलग CPU cores पर। यह अंतर ज़रूरी क्यों है मैं बताता हूँ। Async — Python का `asyncio`, JavaScript का `async/await` — आपको concurrency देता है, parallelism नहीं। यह I/O problem को solve करता है: jab एक task network response के लिए wait कर रहा है, doosra task chalataca है। लेकिन अगर एक task CPU-intensive kaam करता है — एक बड़े document को parse करना, एक M L model chalatna — to async kaam नहीं आता। event loop computation से block ho jata है, और sabhi doosre tasks stall ho jate हैं।
 
-**Concurrency** nhiều tasks के waiting periods को overlapping करना है. एक task database response के लिए waiting है, इसलिए system udićཏ་ task पर switch करता है जो API response के लिए waiting है. machine work outstanding के दौरान idle नहीं है. लेकिन — critically — केवल एक task असल में anumang given instant पर running है. tasks interleaved हैं, simultaneous execution नहीं.
-
-**Parallelism** separate cores पर simultaneous computations ko executing karna hai. दो tasks genuinely एक साथ running हैं, अलग CPU cores पर.
-
-यह अंतर ज़रूरी क्यों है मैं बताता हूँ. Async — Python का `asyncio`, JavaScript का `async/await` — आपको concurrency देता है, parallelism नहीं. यह I/O problem ko solve karta hai: jab ek task network response ke liye wait kar raha hai, doosra task chalataca hai. lekin agar ek task CPU-intensive kaam karta hai — ek bade document ko parse karna, ek ML model chalatna — to async kaam nahi aata. event loop computation se block ho jata hai, aur sabhi doosre tasks stall ho jate hain.
-
-rule: async I/O ke liye hai. CPU-bound kaam ko threads ya processes ki zaroorat hai. tool choose karne se pehle kaam ko classify karein.
+rule: async I/O के लिए है। CPU-bound kaam को threads ya processes की ज़रूरत है। tool choose करने से पहले kaam को classify करें।
 
 ### The Event Loop Is a Single Lane
 
-yhi hai sabse important jo aapko async ke baare mein samajhna chahiye. event loop cooperative hai — woh ek waqt mein ek task chalata hai, aur current task yield karta hai tab hi doosre task mein switch kar sakta hai. agar ek task kabhi yield nahi karta — agar woh blocking operation karta hai jaise `time.sleep()` ya synchronous file read — to event loop kabhi mauka nahi paata doosre task mein switch karne ka. har doosra task stall ho jata hai.
+yhi है सबसे important jo आपको async के baare में समझना चाहिए। event loop cooperative है — वह एक waqt में एक task chalata है, और current task yield करता है tab ही doosre task में switch कर सकता है। अगर एक task kabhi yield नहीं करता — अगर वह blocking operation करता है जैसे `time.sleep()` ya synchronous file read — to event loop kabhi mauka नहीं paata doosre task में switch करने का। har doosra task stall ho jata है।
 
-```python
-# WRONG: blocking call inside async — stalls everything
-async def handler():
-    time.sleep(0.1)  # This blocks the entire event loop
-    await call_database()
-```
+> *(ऑडियो व्याख्या)*: एसिंक कोड में ब्लॉकिंग कॉल जैसे `time.sleep` पूरे इवेंट लूप को रोक देती है; सही तरीका है `asyncio.sleep` का उपयोग करना जो कंट्रोल को वापस इवेंट लूप को सौंपता है।
 
-```python
-# RIGHT: non-blocking — yields control back to the event loop
-async def handler():
-    await asyncio.sleep(0.1)  # This yields, letting other tasks run
-    await call_database()
-```
 
-farq ek second mein ek request per second par invisible hai. hundred requests par fatal hai. async handler mein ek single `time.sleep()` call, aapke throughput ko "concurrent" se "sequential" tak lati hai — aur zyada bura, kyunki blocking call doosre sabhi requests ko shuru hone se rok bhi deti hai.
+> *(ऑडियो व्याख्या)*: नॉन-ब्लॉकिंग एसिंक कॉल कंट्रोल वापस सौंपती है, जिससे दूसरे टास्क बैकग्राउंड में बिना रुकावट चल सकते हैं।
+
+
+farq एक second में एक request per second पर invisible है। hundred requests पर fatal है। async handler में एक single `time.sleep()` call, आपके throughput को "concurrent" से "sequential" तक lati है — और ज़्यादा bura, क्योंकि blocking call doosre sabhi requests को shuru होने से rok भी देती है।
 
 ### Bounded Concurrency, Not Maximum Concurrency
 
-yhi hai counterintuitive hissa. kisi dependency par sau simultaneous calls ko chalaana throughput strategy nahi hai. yeh ek outage hai jo aap kisi partner ko bhej rahe hain.
+yhi है counterintuitive hissa. किसी dependency पर sau simultaneous calls को chalaana throughput strategy नहीं है। यह एक outage है jo aap किसी partner को bhej रहे हैं।
 
-```python
-sem = asyncio.Semaphore(10)
+> *(ऑडियो व्याख्या)*: सेमाफ़ोर का उपयोग करके: हम कॉन्करेंट कॉल्स की संख्या को अधिकतम दस तक सीमित करते हैं, ताकि डाउनस्ट्रीम सर्विस ओवरलोड न हो।
 
-async def bounded(call):
-    async with sem:
-        return await call()
-```
 
-das ka semaphore kehta hai: zyada se zyada das in flight, bacha hua queue. aap number choose karte hain dependency ke documented capacity aur apne connection pool ke basis par — nahi ki aap kaise tezi se chalna chahte hain is par.
+दस का semaphore kehta है: ज़्यादा से ज़्यादा दस in flight, bacha हुआ queue. aap number choose करते हैं dependency के documented capacity और अपने connection pool के basis पर — नहीं की aap कैसे tezi से चलना चाहते हैं is पर।
 
-unbounded fan-out teeno specific problems paida karta hai, is order mein: dependency aapko rate-limits karti hai, aur ab aap 429 mein retry kar rahe hain. aapka connection pool saturate ho jata hai, aur unrelated endpoints queueing shuru ho jate hain. memory bina limit ke badhti hai, kyunki har queued task apne request aur response objects ko hold karta hai.
+unbounded fan-out तीनों specific problems paida करता है, is order में: dependency आपको rate-limits करती है, और अब aap 429 में retry कर रहे हैं। आपका connection pool saturate ho jata है, और unrelated endpoints queueing shuru ho jate हैं। memory बिना limit के badhti है, क्योंकि har queued task अपने request और response objects को hold करता है।
 
 ### Timeouts, Retries and the Idempotency Key
 
-har outbound call ko timeout ki zaroorat hai. kaafi HTTP clients mein default timeout koi timeout nahi hai — ek dependency jo response dena band kar chuki hai lekin apna connection band nahi kar rahi hai, woh OS surrender karne tak hang rahti hai, jo minutes ho sakta hai.
+har outbound call को timeout की ज़रूरत है। kaafi H T T P clients में default timeout कोई timeout नहीं है — एक dependency jo response देना band कर chuki है लेकिन अपना connection band नहीं कर रही है, वह O S surrender करने तक hang rahti है, jo minutes ho सकता है।
 
-Timeouts ek number nahi, teenon hain:
+Timeouts एक number नहीं, teenon हैं:
 
 | Timeout | Bounds | Fails when |
 |---|---|---|
@@ -97,11 +75,11 @@ Timeouts ek number nahi, teenon hain:
 | Read | Waiting for the next byte after connecting | Server accepted and then stalled |
 | Total | The entire call | Your real budget |
 
-sabhi set karein. read timeout ke bina connect timeout ek aisa service hai jo ek dead host par fail fast karta hai aur ek sick one par forever hang karta hai.
+sabhi set करें। read timeout के बिना connect timeout एक aisa service है jo एक dead host पर fail fast करता है और एक sick one पर forever hang करता है।
 
-**aapka total timeout aapke caller ke timeout se chhota hona chahiye.** agar aapke clients das second mein surrender karte hain aur aap thirty allow karte hain, to aap un requests par kaam karte rahenge jiski koi sunn hi nahi raha — responses banate rahenge jo discard ho jati hain, capacity burn karte rahenge.
+**आपका total timeout आपके caller के timeout से छोटा होना चाहिए.** अगर आपके clients दस second में surrender करते हैं और aap thirty allow करते हैं, to aap un requests पर kaam करते रहेंगे जिसकी कोई sunn ही नहीं रहा — responses banate रहेंगे jo discard ho jati हैं, capacity burn करते रहेंगे।
 
-ab, retries. a retry ek aisi statement hai ki failure transient thi. woh statement aksar galat hai.
+अब, retries. a retry एक aisi statement है की failure transient थी। वह statement aksar गलत है।
 
 | Condition | Retry? | Why |
 |---|---|---|
@@ -113,32 +91,26 @@ ab, retries. a retry ek aisi statement hai ki failure transient thi. woh stateme
 | `404` | **No** | Absence is an answer |
 | Read timeout after request was sent | **Only if idempotent** | You may be retrying work that already succeeded |
 
-woh last row hai jo kaati hai. read timeout ka matlab nahi hai server ne kuch nahi kiya. isse matlab ho sakta hai server ne kaam kiya aur response kho di. `POST` ko idempotency key ke bina retry karna do cases, do invoices, do students bana sakta hai.
+वह last row है jo kaati है। read timeout का मतलब नहीं है server ne कुछ नहीं किया। इससे मतलब ho सकता है server ne kaam किया और response kho di. `POST` को idempotency key के बिना retry करना do cases, do invoices, do students bana सकता है।
 
-solution: ek **idempotency key**. client har logical operation ke liye ek unique value generate karta hai, header mein send karta hai, aur server use record karta hai. ek repeat same key ke saath, operation ko dobara perform karne ke bajaye original result return karta hai.
+solution: एक **idempotency key**. client har logical operation के लिए एक unique value generate करता है, header में send करता है, और server use record करता है। एक repeat same key के साथ, operation को dobara perform करने के bajaye original result return करता है।
 
-```python
-def create_case(payload, idempotency_key: str):
-    if (previous := store.get(idempotency_key)):
-        return previous                    # replay the original answer
-    result = _do_create(payload)
-    store.put(idempotency_key, result)
-    return result
-```
+> *(ऑडियो व्याख्या)*: आइडमपोटेंसी फ़ंक्शन में: अगर रिक्वेस्ट की की पहले से स्टोर में मौजूद है, तो पुराना रिस्पॉन्स दोबारा लौटा दिया जाता है ताकि डुप्लीकेट केस न बने।
 
-key **atomically with the effect** ke saath record honi chahiye — create ke baad likha hua key, create aur record ke beech crash mein kho sakta hai — aur key operation aur caller ke liye scoped honi chahiye, global nahi.
+
+key **atomically with the effect** के साथ record होनी चाहिए — create के बाद likha हुआ key, create और record के बीच crash में kho सकता है — और key operation और caller के लिए scoped होनी चाहिए, global नहीं।
 
 ### Backpressure: Honesty Under Load
 
-unbounded queue buffer nahi hai. yeh eventually memory khatam karne ki ek promise hai, resilience ke roop mein dikhate hue.
+unbounded queue buffer नहीं है। यह eventually memory खत्म करने की एक promise है, resilience के roop में dikhate हुए।
 
-jab system se use jyada kaam diya jata hai jo woh pura kar sakta hai, to uske paas teeno honest options hain: **shed** (429 ya 503 ke saath reject karein), **least valuable shed karein** (priority), ya **producer slow karein** (bounded queue jo block karta hai). sab kuch memory mein accept karna chafourth option hai, aur yeh ek temporary overload ko ek crash mein badal deta hai jo abhi accept kiya gaya kaam kho deta hai.
+jab system से use jyada kaam दिया jata है jo वह pura कर सकता है, to उसके पास तीनों honest options हैं: **shed** (429 ya 503 के साथ reject करें), **least valuable shed करें** (priority), ya **producer slow करें** (bounded queue jo block करता है). sab कुछ memory में accept करना chafourth option है, और यह एक temporary overload को एक crash में badal देता है jo abhi accept किया गया kaam kho देता है।
 
-ek request tezi se reject karna, use accept karke hours baad fail hone se behtar service hai. caller ek tezi 503 se react kar sakta hai — retry, queue, human ko batayein. caller minute forty mein timeout par react nahi kar sakta.
+एक request tezi से reject करना, use accept karke hours बाद fail होने से behtar service है। caller एक tezi 503 से react कर सकता है — retry, queue, human को batayein. caller minute forty में timeout पर react नहीं कर सकता।
 
 ### The Hygiene Checklist
 
-yhi hai defaults ka set jo yeh decide karta hai ki kya service unattended rehkar healthy rehti hai:
+yhi है defaults का set jo यह decide करता है की क्या service unattended rehkar healthy rehti है:
 
 | Practice | Default failure if omitted |
 |---|---|
@@ -152,71 +124,65 @@ yhi hai defaults ka set jo yeh decide karta hai ki kya service unattended rehkar
 | Tail latency measured | Blind to the users who suffer most |
 | Secrets from environment | Credential committed to version control |
 
-aur ek aur: tail experience hai. average latency un users ko chupati hai jo zyada waqt inteezar karte hain. agar p50 200ms hai aur p99 8 seconds hai, to yeh ek tezi system with occasional hiccup nahi hai — ek user jo ek session mein twenty calls karta hai uske liye, tail ko kam se kam ek baar hit karne ki chance zyada hai. p50, p95, aur p99 report karein. tail optimise karein.
+और एक और: tail experience है। average latency un users को chupati है jo ज़्यादा waqt inteezar करते हैं। अगर p50 200ms है और p99 8 seconds है, to यह एक tezi system with occasional hiccup नहीं है — एक user jo एक session में twenty calls करता है उसके लिए, tail को कम से कम एक baar hit करने की chance ज़्यादा है। p50, p95, और p99 report करें। tail optimise करें।
 
 [BRANCH: "retry storm sach mein kaisa dikhta hai yeh dikha sakte hain?"]
 → Alternative 2: Examples
 
 ### The One That Matters
 
-> **Throughput load ke under ek aisi contract hai jo aap nibhate hain.**
+> **Throughput load के under एक aisi contract है jo aap nibhate हैं.**
 
-is chapter ka har design ek aise dheere dependency ko har kisi ka outage banane se inkar karta hai. Timeouts damage ko bound karte hain. Bounded concurrency self-inflicted overload rokti hai. Idempotency retries ko safe banati hai. Backpressure failure ko tez aur legible rakhti hai.
+is chapter का har design एक aise dheere dependency को har किसी का outage बनाने से inkar करता है। Timeouts damage को bound करते हैं। Bounded concurrency self-inflicted overload rokti है। Idempotency retries को safe banati है। Backpressure failure को tez और legible रखती है।
 
-aur pichhle chapter ko isse jodne wali kya hai yeh note karein: F1.2.1 ka honest 503 tab hi reachable hai jab ek timeout exists jo ise produce kare. timeout wali system fail closed nahi hoti — woh hang kar rahi hai. jo available options mein worst hai, kyunki woh invisible hai aur capacity ko hostage rakh rahi hai.
+और pichhle chapter को इससे jodne वाली क्या है यह note करें: F1.2.1 का honest 503 tab ही reachable है jab एक timeout exists jo ise produce kare. timeout वाली system fail closed नहीं होती — वह hang कर रही है। jo available options में worst है, क्योंकि वह invisible है और capacity को hostage rakh रही है।
 
 ### Closing — What to Think About Before Lesson 6
 
-teen sawal:
+तीन सवाल:
 
-1. concurrency parallelism se kaise alag hai? async kab madad karta hai aur kab nahi?
-2. aapka timeout aapke caller ke timeout se chhota hona zaroori hai kyun? agar nahi to kya hota hai?
-3. idempotency key kya hai, aur yeh retries ko safe kaise banati hai? kaunsa HTTP method specification ke according idempotent nahi hai?
+1. concurrency parallelism से कैसे alag है? async कब madad करता है और कब नहीं?
+2. आपका timeout आपके caller के timeout से छोटा होना ज़रूरी है क्यों? अगर नहीं to क्या होता है?
+3. idempotency key क्या है, और यह retries को safe कैसे banati है? कौन सा H T T P method specification के according idempotent नहीं है?
 
-Lesson 6 — Model Internals and Selection — ke liye isse sochein: aap ab load ke under ek promise nibha sakte hain. strand ka aakhri chapter woh hai jo aap use nibhate component ke baare mein hai — models mein asli taur par kya farq hai jinke beech aap choose karenge, aur bill aane par us chunav ko defend karenge.
+Lesson 6 — Model Internals and Selection — के लिए इससे sochein: aap अब load के under एक promise nibha सकते हैं। strand का aakhri chapter वह है jo aap use nibhate component के baare में है — models में असली taur पर क्या farq है jinke बीच aap choose करेंगे, और bill aane पर us chunav को defend करेंगे।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** Student asks "concurrency aur parallelism mein kya farq hai? kya ve ek hi cheez hain?"
+> **Trigger:** Student asks "concurrency और parallelism में क्या farq है? क्या ve एक ही cheez हैं?"
 > **Purpose:** Explain concurrency vs parallelism using a kitchen analogy.
 > **Duration:** ~2 min
 
-ek restaurant kitchen ko imagine karein.
+एक restaurant kitchen को imagine करें।
 
-**Concurrency** ek chef kai dishes bana raha hai. chef dish A ke liye sabzi kat raha hai, aur jab sabzi stove par pak rahi hai, woh dish B ke liye sabzi katna shuru kar deta hai. kisi bhi waqt sirf ek haath kaam kar raha hai, lekin kai dishes ek saath tezi se aage badh rahi hain. chef  waited ke dauran dishes ke beech switch karta hai — jab koi chij simmering hai, woh doosra kaam karta hai. yeh concurrency hai: waiting periods ko overlapping. ek chef, kai dishes, interleaved progress.
+**Concurrency** एक chef kai dishes bana रहा है। chef dish A के लिए sabzi kat रहा है, और jab sabzi stove पर pak रही है, वह dish B के लिए sabzi katna shuru कर देता है। किसी भी waqt सिर्फ़ एक haath kaam कर रहा है, लेकिन kai dishes एक साथ tezi से आगे badh रही हैं। chef  waited के dauran dishes के बीच switch करता है — jab कोई chij simmering है, वह doosra kaam करता है। यह concurrency है: waiting periods को overlapping. एक chef, kai dishes, interleaved progress.
 
-**Parallelism** kai chefs ek saath bana rahe hain. Chef A dish A bana raha hai, Chef B dish B, Chef C dish C. tihaai haath, tihaai dishes, asli taur par ek saath progress kar rahi hain. yeh parallelism hai: sach simultaneously execution.
+**Parallelism** kai chefs एक साथ bana रहे हैं। Chef A dish A bana रहा है, Chef B dish B, Chef C dish C. tihaai haath, tihaai dishes, असली taur पर एक साथ progress कर रही हैं। यह parallelism है: sach simultaneously execution.
 
-ab, Python mein async ek-chef kitchen ki tarah hai. yeh concurrency deta hai — chef waited ke dauran dishes ke beech switch karta hai. lekin agar chef ko kuch aisa karna padhe jismein dono haath zaroorat hain — jaise ek heavy pot kitchen bhar maine lanea — to woh switch nahi kar sakta. woh sab kuch rakh dega. yeh blocking call hai: chef stuck hai, aur sabhi dishes stall ho gayi hain.
+अब, Python में async ek-chef kitchen की तरह है। यह concurrency देता है — chef waited के dauran dishes के बीच switch करता है। लेकिन अगर chef को कुछ aisa करना padhe जिसमें दोनों haath ज़रूरत हैं — जैसे एक heavy pot kitchen bhar maine lanea — to वह switch नहीं कर सकता। वह sab कुछ rakh देगा। यह blocking call है: chef stuck है, और sabhi dishes stall ho गई हैं।
 
-rule: agar kaam waiting involve karta hai — paani gungunane ke liye, customer ka order bhejne ke liye — to concurrency madad karta hai. agar kaam heavy computation involve karta hai — jaise bees minute tak ek gadha stew stirring — to aapko doosra chef chahiye. yeh parallelism hai. async ek-chef kitchen hai. yeh I/O ke liye great hai. yeh CPU-bound kaam ke liye bekaar hai.
+rule: अगर kaam waiting involve करता है — paani gungunane के लिए, customer का order bhejne के लिए — to concurrency madad करता है। अगर kaam heavy computation involve करता है — जैसे bees minute तक एक gadha stew stirring — to आपको doosra chef चाहिए। यह parallelism है। async ek-chef kitchen है। यह I/O के लिए great है। यह CPU-bound kaam के लिए bekaar है।
 
 ---
 
 ## ALTERNATIVE 2: EXAMPLES
 
-> **Trigger:** Student asks "retry storm sach mein kaisa dikhta hai yeh dikha sakte hain?"
+> **Trigger:** Student asks "retry storm sach में kaisa dikhta है यह dikha सकते हैं?"
 > **Purpose:** Concrete examples of retry storms and how to prevent them.
 > **Duration:** ~2 min
 
-yahan do asli retry storms hain, aur unko rokne ke liye kya karna chahiye tha.
+यहाँ do असली retry storms हैं, और unko rokne के लिए क्या करना चाहिए था।
 
-**Example 1: The synchronized retry.** ek fintech platform transaction categories classify karne ke liye AI model ka use kar raha tha. unka endpoint mein retry policy: failure par, ek second wait karein aur retry karein. model provider ke paas ek chhota outage tha — 42 seconds. us window mein, har request fail hui aur exactly ek second baad retry hui. sabhi clients — hundreds — lockstep mein retry kar rahe the. ek second ke mark par, har client ne simultaneously retry send kiya. model provider, already degrade, retry ka ek burst paya jo uske normal traffic se bada tha. outage 42 seconds rahi lekin recover karne mein 8 minute lage, kyunki retries recovering provider ko lagta raha aur dobara down kar rahi thi. solution: full jitter — fixed one-second delay ke bajaye retry delay ko ek window mein randomize karein. sabhi clients ke ek hi waqt mein retry karne ke bajaye, woh spread-out window mein retry karte hain. burst slope ban jati hai.
+**Example 1: The synchronized retry.** एक fintech platform transaction categories classify करने के लिए A I model का use कर रहा था। उनका endpoint में retry policy: failure पर, एक second wait करें और retry करें। model provider के पास एक छोटा outage था — 42 seconds. us window में, har request fail हुई और exactly एक second बाद retry हुई। sabhi clients — hundreds — lockstep में retry कर रहे the. एक second के mark पर, har client ne simultaneously retry send किया। model provider, already degrade, retry का एक burst paya jo उसके normal traffic से बड़ा था। outage 42 seconds रही लेकिन recover करने में 8 minute lage, क्योंकि retries recovering provider को लगता रहा और dobara down कर रही थी। solution: full jitter — fixed one-second delay के bajaye retry delay को एक window में randomize करें। sabhi clients के एक ही waqt में retry करने के bajaye, वह spread-out window में retry करते हैं। burst slope ban jati है।
 
-```python
-# Wrong: everyone retries at the same instant
-await asyncio.sleep(1)
+> *(ऑडियो व्याख्या)*: रिट्राय में सभी का एक ही समय पर रिक्वेस्ट भेजना गलत है; सही तरीका है फुल जिटर के साथ एक्सपोनेंशियल बैकऑफ़ अपनाना।
 
-# Right: exponential growth with full jitter
-delay = random.uniform(0, min(cap, base * 2 ** attempt))
-await asyncio.sleep(delay)
-```
 
-**Example 2: The retried validation error.** ek healthcare platform ka endpoint patient records process karne se pehle validate karta tha. upstream system mein ek bug tha — woh malformed records bhej raha tha — `patient_id` missing — ek `400` status ke saath. retry policy `400` ko retry karti thi. isliye har malformed record ko tin baar retry kiya gaya, har baar wahi `400` ke saath fail hua. upstream system malformed records bhejti rahi, endpoint retry karta raha, aur queue badhti rahi endpoint memory khatam hone tak. solution: kabhi `400` ya `422` ko retry na karein. request galat hai. woh dobara galat hogi. ek validation error ko retry karna aise hai jaise aap apne math exam ko fail karne ke baad dobara likh rahe ho — aapko padhai karni chahiye, immediate dobara attempt nahi karni chahiye.
+**Example 2: The retried validation error.** एक healthcare platform का endpoint patient records process करने से पहले validate करता था। upstream system में एक bug था — वह malformed records bhej रहा था — `patient_id` missing — एक `400` status के साथ। retry policy `400` को retry करती थी। इसलिए har malformed record को तीन baar retry किया गया, har baar wahi `400` के साथ fail हुआ। upstream system malformed records bhejti रही, endpoint retry करता रहा, और queue badhti रही endpoint memory खत्म होने तक। solution: kabhi `400` ya `422` को retry na करें। request गलत है। वह dobara गलत होगी। एक validation error को retry करना aise है जैसे aap अपने math exam को fail करने के बाद dobara likh रहे ho — आपको padhai karni चाहिए, immediate dobara attempt नहीं karni चाहिए।
 
-pattern: **retries ek aisi statement hai ki failure transient thi. woh statement aksar galat hai.** transient failures ko retry karein — connection resets, 503s, 429s. permanent failures ko kabhi retry na karein — 400s, 422s, 401s, 404s. aur jab aap retry karein to delay ko randomize karein. ek synchronized retry ek self-amplifying failure hai jo recovering dependency ko asli taur par recover hone se rokti hai.
+pattern: **retries एक aisi statement है की failure transient थी। वह statement aksar गलत है.** transient failures को retry करें — connection resets, 503s, 429s. permanent failures को kabhi retry na करें — 400s, 422s, 401s, 404s. और jab aap retry करें to delay को randomize करें। एक synchronized retry एक self-amplifying failure है jo recovering dependency को असली taur पर recover होने से rokti है।
 
 ---
 
@@ -224,8 +190,8 @@ pattern: **retries ek aisi statement hai ki failure transient thi. woh statement
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "concurrency aur parallelism mein kya farq hai? kya ve ek hi cheez hain?" | After Opening — before "Concurrency vs Parallelism" | Alt 1: Analogy |
-| 2 | "retry storm sach mein kaisa dikhta hai yeh dikha sakte hain?" | After "The Hygiene Checklist" — before "The One That Matters" | Alt 2: Examples |
+| 1 | "concurrency और parallelism में क्या farq है? क्या ve एक ही cheez हैं?" | After Opening — before "Concurrency vs Parallelism" | Alt 1: Analogy |
+| 2 | "retry storm sach में kaisa dikhta है यह dikha सकते हैं?" | After "The Hygiene Checklist" — before "The One That Matters" | Alt 2: Examples |
 
 ---
 

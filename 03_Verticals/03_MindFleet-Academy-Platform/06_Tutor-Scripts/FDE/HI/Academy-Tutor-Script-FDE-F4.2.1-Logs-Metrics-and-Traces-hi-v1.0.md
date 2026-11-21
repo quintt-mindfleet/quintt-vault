@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.2.1 — Logs, Metrics and Traces — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F4.2.1 — Logs, Metrics and Traces — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F4.2.1
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -14,216 +14,215 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F4.2.1: Logs, Metrics और Traces
+# ट्यूटर स्प्ट — F D E-F4.2.1: Logs, Metrics और Traces
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F4, Unit 9, Lesson 1 — Logs, Metrics और Traces सिखाती है. एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में. व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F4, Unit 9, Lesson 1 — Logs, Metrics और Traces सिखाती है। एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है। 
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है. वैकल्पिक स्คริप्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए. कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं.
-
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं। 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — tee signals, jawab nahi diya gaya ek sawaal
 
-Tutor service learners ke ek subset ke liye fail hona shuru hoti hai. team ke paas telemetry hai — properly, vendor dashboard, fired alert:
+Tutor service learners के एक subset के लिए fail होना shuru होती है। team के पास telemetry है — properly, vendor dashboard, fired alert:
 
-| Signal | ye kya dikhaya |
+| Signal | ye क्या dikhaya |
 |---|---|
-| **Metrics** | HTTP 500 rate 0.2% se 4.1% tak eleven minutes mein; p95 latency 300 ms up |
+| **Metrics** | H T T P 500 rate 0.2% से 4.1% तक eleven minutes में; p95 latency 300 ms up |
 | **Logs** | `ERROR upstream_model_call_failed` — 1,843 occurrences, stack trace har baar same |
 | **Traces** | 412 sampled traces failing span: model gateway call, 30 seconds timeout |
 
-har signal correct hai aur team ko Monday 09:40 par matter karna wala ek hi sawaal ka jawab nahi milta: **kaunse learners affect hain, aur unhein main kya batau?**
+har signal correct है और team को Monday 09:40 पर matter करना वाला एक ही sawaal का jawab नहीं मिलता: **कौन से learners affect हैं, और unhein main क्या batau?**
 
-metric rate jaanti hai population nahi. log error jaanti hai, F4.1.3 constraint ki vajah se deliberately nahi jaanti ki kaun hai. trace failing call jaanti hai aur sampled hai, isliye count produce nahi kar sakti. tee accurate instruments, *logon* ke baare mein ek bhi sawaal ka jawab nahi de sakti, support queue bhar raha hai, engineer population hand se reconstruct kar raha hai.
+metric rate जानती है population नहीं। log error जानती है, F4.1.3 constraint की vajah से deliberately नहीं जानती की कौन है। trace failing call जानती है और sampled है, इसलिए count produce नहीं कर सकती। tee accurate instruments, *logon* के baare में एक भी sawaal का jawab नहीं de सकती, support queue bhar रहा है, engineer population hand से reconstruct कर रहा है।
 
-team ne failure detect kiya tha. detect woh hissa hai jo monitoring aapko free mein dega. jo missing hai woh **context** hai — failure ke baare mein naye sawaal puchne ki kshamata, bina instrumentation add kare, bina redeploy kare, aur jawab more telemetry nahi tha. ye ek schema decision thi jo mahino pehle li gayi thi: learner ka session carry kar raha request tenant, release SHA ya correlation identifier ke saath model call path mein carry nahi kiya gaya tha, isliye tee signals join nahi ho sakte.
+team ne failure detect किया था। detect वह hissa है jo monitoring आपको free में देगा। jo missing है वह **context** है — failure के baare में नए sawaal पूछने की kshamata, बिना instrumentation add kare, बिना redeploy kare, और jawab more telemetry नहीं था। ye एक schema decision थी jo mahino पहले li गई थी: learner का session carry कर रहा request tenant, release SHA ya correlation identifier के साथ model call path में carry नहीं किया गया था, इसलिए tee signals join नहीं ho सकते।
 
-> **Monitoring woh sawaalon ka jawab deta hai jo aapne anticipate kiye the. Observability woh sawaalon ka jawab deta hai jo aapne nahi kiye. farak ye hai ki signals aapas mein aur aapke jo entities matter hain unhein join ho sakte hain ya nahi.**
+> **Monitoring वह sawaalon का jawab देता है jo aapne anticipate किए the. Observability वह sawaalon का jawab देता है jo aapne नहीं किए। farak ye है की signals aapas में और आपके jo entities matter हैं unhein join ho सकते हैं ya नहीं.**
 
 [BRANCH: "logs, metrics, traces ka farak kya hai? interchangeably use karte suna hai."]
 → वैकल्पिक 1: analogy
 
 ### har signal ka kaam kya hai
 
-sabse common instrumentation error logs, metrics, traces ko interchangeable evidence treat karna hai, jo ek zyada emit karti hai aur kam jawab deti hain. har ek structurally kuch sawaalon mein capable hai aur kuch mein incapable hai:
+सबसे common instrumentation error logs, metrics, traces को interchangeable evidence treat करना है, jo एक ज़्यादा emit करती है और कम jawab देती हैं। har एक structurally कुछ sawaalon में capable है और कुछ में incapable है:
 
-| Signal | cost ka shape | uniquely achha hai | structurally nahi kar sakta |
+| Signal | cost का shape | uniquely achha है | structurally नहीं कर सकता |
 |---|---|---|---|
-| **Metric** | har series constant; har naya label value expensive | aggregates, rates, trends, alerting | "kaun sa" ka jawab — cardinality ka cost hai |
-| **Log** | har event; storage traffic ke saath badhti hai | ek single case ka exact detail | "kitne hain" ka jawab sasti — logs se counts compute ek har cheez ka query hai |
-| **Trace** | har request, usually sampled | causality aur waqt kahan gaya | "kitne hain" — sample population nahi hai |
+| **Metric** | har series constant; har नया label value expensive | aggregates, rates, trends, alerting | "कौन sa" का jawab — cardinality का cost है |
+| **Log** | har event; storage traffic के साथ badhti है | एक single case का exact detail | "kitne हैं" का jawab sasti — logs से counts compute एक har cheez का query है |
+| **Trace** | har request, usually sampled | causality और waqt कहाँ गया | "kitne हैं" — sample population नहीं है |
 
-tisra column design ka content hai. ek sawaal ka jawab mumkin hai agar koi signal isse *capable* hai, to question list ke bina instrumenting capability guessing hai.
+tisra column design का content है। एक sawaal का jawab mumkin है अगर कोई signal इससे *capable* है, to question list के बिना instrumenting capability guessing है।
 
-**Cardinality metrics "kaun sa" ke jawab nahi de sakti kis vajah se.** `user_id` label wale metric ke liye ek user ke liye ek time series create karta hai. das hazaar learners mein das hazaar series har metric har operation ke liye, aur series ki ginti store hold kar sakta hai isse zyada hone ki position par, system data silently drop karta hai ya fall over karta hai. ye vendor limitation nahi hai; ye data model ki arithmetic hai.
+**Cardinality metrics "कौन sa" के jawab नहीं de सकती kis vajah से.** `user_id` label वाले metric के लिए एक user के लिए एक time series create करता है। दस hazaar learners में दस hazaar series har metric har operation के लिए, और series की ginti store hold कर सकता है इससे ज़्यादा होने की position पर, system data silently drop करता है ya fall over करता है। ye vendor limitation नहीं है; ye data model की arithmetic है।
 
 | Label | Cardinality | effect |
 |---|---|---|
-| `status_code`, `method`, `route` | Das se kam hundreds | Safe |
-| `release_sha` |hafte mein chhota | Safe, retention se trimmed |
-| `tenant_id` | Das se hazaar tak | Borderline; acceptable, monitor it |
-| `user_id`, `session_id`, `request_id` | Unbounded | metric label nahi — yahan traces aur logs hain |
+| `status_code`, `method`, `route` | दस से कम hundreds | Safe |
+| `release_sha` |hafte में छोटा | Safe, retention से trimmed |
+| `tenant_id` | दस से hazaar तक | Borderline; acceptable, monitor it |
+| `user_id`, `session_id`, `request_id` | Unbounded | metric label नहीं — यहाँ traces और logs हैं |
 
-consequence ek division of labour hai jo preference nahi hai: **metrics batati hain ki population trouble mein hai; traces aur logs individual case pehchanti hain; join unhe population enumerate karta hai.** join ke bina, engineer interpolates, aur incident chal rahe waqt population interpolating se ek galat jawab customer tak pahunchta hai.
+consequence एक division of labour है jo preference नहीं है: **metrics बताती हैं की population trouble में है; traces और logs individual case pehchanti हैं; join उन्हें population enumerate करता है.** join के बिना, engineer interpolates, और incident chal रहे waqt population interpolating से एक गलत jawab customer तक pahunchta है।
 
 ### Logs case ke liye hai, query ke liye structured
 
-log line available richest evidence hai aur useless banana sabse aasan hai. do disciplines ise instrument banati hain: **fields emit karo, sentences nahi** — `user=u_2291 route=/tutor/ask status=500 code=upstream_timeout duration_ms=30012` queryable hai; "Error: upstream model call failed for user u_2291 while asking about..." readable hai aur aggregate nahi ho sakta. **narrative record se alag karo** — useful incident logs mein koi prose nahi hoti.
+log line available richest evidence है और useless banana सबसे आसान है। do disciplines ise instrument banati हैं: **fields emit करें, sentences नहीं** — `user=u_2291 route=/tutor/ask status=500 code=upstream_timeout duration_ms=30012` queryable है; "Error: upstream model call failed for user u_2291 while asking about..." readable है और aggregate नहीं ho सकता। **narrative record से alag करें** — useful incident logs में कोई prose नहीं होती।
 
 ### Traces causality ka rehne wala jagah hai
 
-trace ek request ke liye spans ka tree hai, aur uski unique contribution **timing ke saath causal structure** hai: kaun si call slow thi, kaun si parent ne kaun se child ke liye wait kiya, retry loop ne kahan kaam double kiya.
+trace एक request के लिए spans का tree है, और उसकी unique contribution **timing के साथ causal structure** है: कौन si call slow थी, कौन si parent ne कौन से child के लिए wait किया, retry loop ne कहाँ kaam double किया।
 
-do rules traces ko incident mein usable banati hain: **failures force-sample karo** — 1% base rate par bhi 100% error traces rakho; aur **correlation identifier har hop mein propagate karo**, including kisi aisi cheez mein calls jise aap own nahi karte, warna trace failure rahne wali boundary par ekdum khatam ho jati hai.
+do rules traces को incident में usable banati हैं: **failures force-sample करें** — 1% base rate पर भी 100% error traces rakho; और **correlation identifier har hop में propagate करें**, including किसी aisi cheez में calls jise aap own नहीं करते, warna trace failure rahne वाली boundary पर ekdum खत्म ho jati है।
 
 ### aap kya claim kar sakte ho iska faisla karne wali sampling arithmetic
 
-sampling unavoidable hai aur woh chupke aapke liye kya kahna possible hai uski bounds set kar deti hai:
+sampling unavoidable है और वह chupke आपके लिए क्या kahna possible है उसकी bounds set कर देती है:
 
-| Sample rate | aap kya kah sakte ho | aap kya nahi kah sakte |
+| Sample rate | aap क्या kah सकते ho | aap क्या नहीं kah सकते |
 |---|---|---|
-| 100% | "1,843 requests fail kiye" | — |
-| 1% | "lagbhag 1,800 fail kiye, ±" | "1,843 users affect hain" |
-| 0.1% | "failure exist hai aur ye dikh rahi hai" | magnitude ke baare mein kuch bhi |
+| 100% | "1,843 requests fail किए" | — |
+| 1% | "lagbhag 1,800 fail किए, ±" | "1,843 users affect हैं" |
+| 0.1% | "failure exist है और ye dikh रही है" | magnitude के baare में कुछ भी |
 
-trap ye hai ki dusre row ko pehle ke roop mein read karna. ek dashboard 1,800 sampled mein 18 failing traces dikhati hai aur koi "18 learners affect hain" status update mein likh deta hai, jab honest statement hai "lagbhag 1,800 requests, jisme hamare paas 18 examples hain". **count estimate ka farak customer ke paas bhejne wala sentence hai.**
+trap ye है की dusre row को पहले के roop में read करना। एक dashboard 1,800 sampled में 18 failing traces dikhati है और कोई "18 learners affect हैं" status update में likh देता है, jab honest statement है "lagbhag 1,800 requests, jisme हमारे पास 18 examples हैं". **count estimate का farak customer के पास bhejne वाला sentence है.**
 
 ### correlation contract
 
-distributed system mein har request ke liye ek single identifier ki zaroorat hai, entry se deepest outbound call tak exist karta hai, taaki tee signals join ho sakein:
+distributed system में har request के लिए एक single identifier की ज़रूरत है, entry से deepest outbound call तक exist करता है, taaki tee signals join ho sakein:
 
-| Requirement | ye kyon fail hota hai |
+| Requirement | ye kyon fail होता है |
 |---|---|
-| **retries ke across stable** | har attempt ko naya ID mile, to retries alag incidents lagte hain |
-| **har hop mein propagated** | boundary par ruke wala ID aapke own kare waale system ke aadhaar par hi join karta hai |
-| **caller ko return kiya gaya** | response header mein nahi, to support conversation server evidence se tie nahi ho sakta |
-| **har signal mein recorded** | metrics mein ek exemplar link ke roop mein, logs mein field ke roop mein, traces mein trace ya span identifier ke roop mein |
-| **meaning se alag** | tenant ya user encode karta hua ID personal data aur routing input ban jata hai |
+| **retries के across stable** | har attempt को नया ID mile, to retries alag incidents लगते हैं |
+| **har hop में propagated** | boundary पर ruke वाला ID आपके own kare waale system के aadhaar पर ही join करता है |
+| **caller को return किया गया** | response header में नहीं, to support conversation server evidence से tie नहीं ho सकता |
+| **har signal में recorded** | metrics में एक exemplar link के roop में, logs में field के roop में, traces में trace ya span identifier के roop में |
+| **meaning से alag** | tenant ya user encode करता हुआ ID personal data और routing input ban jata है |
 
-identifier alag reh kar logon ke baare mein sawaal ka jawab nahi de sakta. chaar attributes, consistently attached, kaam ka zyada hissa karti hain:
+identifier alag reh कर logon के baare में sawaal का jawab नहीं de सकता। चार attributes, consistently attached, kaam का ज़्यादा hissa करती हैं:
 
-| Attribute | ye kya jawab deta hai | Notes |
+| Attribute | ye क्या jawab देता है | Notes |
 |---|---|---|
-| **Correlation identifier** | "is ek request ke baare mein sab kuch dikhao" | join key |
-| **Release version ya commit SHA** | "ye deploy ke saath shuru hua tha?" | incident mein sabse highest-value attribute |
-| **Tenant ya account** | "ek customer hai ya sabhi?" | bounded cardinality, metric label safe hai |
-| **Outcome category** | "failure, refusal, ya slow success?" | degraded product ko broken se distinguish karta hai |
+| **Correlation identifier** | "is एक request के baare में sab कुछ dikhao" | join key |
+| **Release version ya commit SHA** | "ye deploy के साथ shuru हुआ था?" | incident में सबसे highest-value attribute |
+| **Tenant ya account** | "एक customer है ya sabhi?" | bounded cardinality, metric label safe है |
+| **Outcome category** | "failure, refusal, ya slow success?" | degraded product को broken से distinguish करता है |
 
-doosra row emphasis ki zaroorat hai. production regressions ke zaada tar, pehla useful sawaal hai "kuch change hua?", aur telemetry jisme release identity nahi carry karti woh system deploy log se us sawaal ka jawab dene par force karta hai jo hand mein maintain kiya gaya hai. **release identity ke bina observability stack, woh system hai jo aapko bata sakti hai ki woh tod diya gaya hai lekin ye nahi bata sakti ki kyon.**
+doosra row emphasis की ज़रूरत है। production regressions के zaada tar, pehla useful sawaal है "कुछ change हुआ?", और telemetry jisme release identity नहीं carry करती वह system deploy log से us sawaal का jawab dene पर force करता है jo hand में maintain किया गया है। **release identity के बिना observability stack, वह system है jo आपको bata सकती है की वह tod दिया गया है लेकिन ye नहीं bata सकती की kyon.**
 
-chautha row AI systems ke liye specific hai. refusal, grounding failure aur timeout tee alag problems tee alag owners ke saath, aur woh sab ko `status=200` ya sab ko `status=500` record karna system unhe ek mein merge karta hai jise koi bhi act nahi kar sakta.
+chautha row A I systems के लिए specific है। refusal, grounding failure और timeout tee alag problems tee alag owners के साथ, और वह sab को `status=200` ya sab को `status=500` record करना system उन्हें एक में merge करता है jise कोई भी act नहीं कर सकता।
 
 ### question list design artefact hai
 
-instrumentation decisions build time par saste hain aur incident chal rahe waqt expensive hain. woh unhe early moqarrird karne ka tarika ek likhi hui list hai:
+instrumentation decisions build time पर saste हैं और incident chal रहे waqt expensive हैं। वह उन्हें early moqarrird करने का tarika एक likhi हुई list है:
 
-> **incident mein aapke puchne waale das sawaal likh lo, aur ye check karo ki aapne jo telemetry banane wala ho uska har ek isse jawab de sakta hai.**
+> **incident में आपके पूछने waale दस sawaal likh lo, और ye check करें की aapne jo telemetry बनाने वाला ho उसका har एक इससे jawab de सकता है.**
 
-| # | sawaal | ye signal jawab deta hai |
+| # | sawaal | ye signal jawab देता है |
 |---|---|---|
-| 1 | ye abhi ho raha hai, aur rate kya hai? | Metric |
-| 2 | ye shuru hua kab, minute tak? | Metric, release SHA ke saath |
-| 3 | ye release ke saath shuru hua tha? | SHA se Metric grouped |
-| 4 | ek tenant hai, ek route hai, ya sab? | bounded labels se Metric |
-| 5 | kaunse requests fail kar rahe hain, concretely? | Trace, force-sampled errors |
-| 6 | request mein ye kahan fail hua? | Trace span |
-| 7 | system ne kya decision liya, aur kya basis par? | outcome category ke saath Structured log |
-| 8 | kya main ek learner ke report ko end tak follow kar sakta hoon? | response header se correlation identifier |
-| 9 | ye failure reads, writes, ya dono ko affect karta hai? | method aur route se Metric |
-| 10 | user-visible experience abhi kya hai? | synthetic check ya critical path pe metric |
+| 1 | ye abhi ho रहा है, और rate क्या है? | Metric |
+| 2 | ye shuru हुआ कब, minute तक? | Metric, release SHA के साथ |
+| 3 | ye release के साथ shuru हुआ था? | SHA से Metric grouped |
+| 4 | एक tenant है, एक route है, ya sab? | bounded labels से Metric |
+| 5 | कौन से requests fail कर रहे हैं, concretely? | Trace, force-sampled errors |
+| 6 | request में ye कहाँ fail हुआ? | Trace span |
+| 7 | system ne क्या decision लिया, और क्या basis पर? | outcome category के साथ Structured log |
+| 8 | क्या main एक learner के report को end तक follow कर सकता hoon? | response header से correlation identifier |
+| 9 | ye failure reads, writes, ya दोनों को affect करता है? | method और route से Metric |
+| 10 | user-visible experience abhi क्या है? | synthetic check ya critical path पर metric |
 
-question 8 woh hai jo telemetry ko support ki kshamata mein badalti hai, aur question 10 woh hai jo teams skip karti hain. dono aisi instrumentation ki zaroorat hai jo koi generic agent aapko nahi dega, aur dono build time mein saste hain.
+question 8 वह है jo telemetry को support की kshamata में badalti है, और question 10 वह है jo teams skip करती हैं। दोनों aisi instrumentation की ज़रूरत है jo कोई generic agent आपको नहीं देगा, और दोनों build time में saste हैं।
 
 [BRANCH: "ek aisa alert ka real example dikha sakte ho jo fire hua lekin help nahi kiya?"]
 → वैकल्पिक 2: examples
 
 ### jo users feel uspe alerting
 
-alert raise karne ke do tarika hain, aur ek un pages banata hai jinhe koi nahi chahta:
+alert raise करने के do tarika हैं, और एक un pages banata है जिन्हें कोई नहीं चाहता:
 
-| Basis | example | ye kyon fail hota hai |
+| Basis | example | ye kyon fail होता है |
 |---|---|---|
-| **Cause** | "CPU 80% se upar" | threshold ka user experience se koi fixed relation nahi hai |
-| **Symptom** | "peeche ke 5 minutes mein 99% tutor requests succeed ke kam se kam" | ye tabhi fire hoti hai jab koi affect ho raha hai, jo wake kerne ke liye worth hai ki definition hai |
+| **Cause** | "CPU 80% से ऊपर" | threshold का user experience से कोई fixed relation नहीं है |
+| **Symptom** | "पीछे के 5 minutes में 99% tutor requests succeed के कम से कम" | ye tabhi fire होती है jab कोई affect ho रहा है, jo wake kerne के लिए worth है की definition है |
 
-discipline ye hai ki **service-level objective** pe alert karo — users ko jo milta hai woh promise — aur cause metrics sirf alert explain karne ke liye use karo, kabhi raise karne ke liye nahi.
+discipline ye है की **service-level objective** पर alert करें — users को jo मिलता है वह promise — और cause metrics सिर्फ़ alert explain करने के लिए use करें, kabhi raise करने के लिए नहीं।
 
-teen alert classes, tee responses:
+तीन alert classes, tee responses:
 
 | Class | meaning | response |
 |---|---|---|
-| **Page** | users affect hain abhi aur action help kar sakta hai | immediate, koi wake karo |
-| **Ticket** | ek aisi deterioration jo din mein matter karega | agla kaam ka din, trend attached |
-| **Record** | ek decision, change, outcome worth rakhna | koi nahi |
+| **Page** | users affect हैं abhi और action help कर सकता है | immediate, कोई wake करें |
+| **Ticket** | एक aisi deterioration jo din में matter karega | agla kaam का din, trend attached |
+| **Record** | एक decision, change, outcome worth रखना | कोई नहीं |
 
-tisri class woh hai jisme ek bada hissa effort waste hota hai. un events pe alerts emit karna jinpe koi act nahi karega responders ko ignore channel train karta hai, jo pehli class ko degrade karta hai.
+tisri class वह है jisme एक बड़ा hissa effort waste होता है। un events पर alerts emit करना jinpe कोई act नहीं karega responders को ignore channel train करता है, jo pehli class को degrade करता है।
 
-do summary choices real problems invisible banati hain, aur dono defaults hain. **Mean tail hide karta hai.** p50 latency 200 ms, 2% requests 30 seconds lete hain ye compatible hai, aur 2% support likhne wale hain. latency ko population ki tolerance ke moqarrird percentile par report karna chahiye — usually p95 aur p99 — request count ke saath taaki tail ki absolute size visible ho. **Pool cohort hide karta hai.** learners ke poore aggregate error rate 1% se kam ho sakta hai, jab ek institution, region ya device class 40% par ho. ye F4.1.2 ke per-mode rule ka wahi aggregation error hai, metrics mein dikha hua: **heterogeneous population par koi bhi aggregate majority ko minority ke liye bolne wali decision hai.**
+do summary choices real problems invisible banati हैं, और दोनों defaults हैं। **Mean tail hide करता है.** p50 latency 200 ms, 2% requests 30 seconds लेते हैं ye compatible है, और 2% support likhne वाले हैं। latency को population की tolerance के moqarrird percentile पर report करना चाहिए — usually p95 और p99 — request count के साथ taaki tail की absolute size visible ho. **Pool cohort hide करता है.** learners के पूरे aggregate error rate 1% से कम ho सकता है, jab एक institution, region ya device class 40% पर ho. ye F4.1.2 के per-mode rule का wahi aggregation error है, metrics में dikha हुआ: **heterogeneous population पर कोई भी aggregate majority को minority के लिए bolne वाली decision है.**
 
 ### woh jo important hai
 
-> **Observability ek running system ko bina change kiye naye sawaal puchne ki kshamata hai — aur aapke puchne waale sawaal, incident ki zaroorat se mahino pehle ek schema se decided hain.**
+> **Observability एक running system को बिना change किए नए sawaal पूछने की kshamata है — और आपके पूछने waale sawaal, incident की ज़रूरत से mahino पहले एक schema से decided हैं.**
 
-hook ki team ke paas tee accurate instruments the aur woh affected learner ka naam nahi le saka, kyoki chaar attributes kabhi kisi request se attach nahi kiye gaye the. koi cheez misconfigured nahi thi. koi cheez omitted thi, sasti, jab koi bhi aapko pata nahi tha ki aapko kya zaroorat padne waali hai us waqt likhi thi.
+hook की team के पास tee accurate instruments the और वह affected learner का naam नहीं le saka, kyoki चार attributes kabhi किसी request से attach नहीं किए गए the. कोई cheez misconfigured नहीं थी। कोई cheez omitted थी, sasti, jab कोई भी आपको pata नहीं था की आपको क्या ज़रूरत padne waali है us waqt likhi थी।
 
-ye hai ki question list paperwork nahi hai. ye ek aisi mechanism hai jo imagined future incident ko aaj ke log line par ek field mein badalti hai — aur ye woh farak hai aane waale team jo kya hua ye seekhti hai aur team jo uske baare mein arguments karti hai.
+ye है की question list paperwork नहीं है। ye एक aisi mechanism है jo imagined future incident को aaj के log line पर एक field में badalti है — और ye वह farak है aane waale team jo क्या हुआ ye सीखती है और team jo उसके baare में arguments करती है।
 
 ### closing — F4.2.2 se pehle kya sochna hai
 
-teen sawaal:
+तीन sawaal:
 
-1. metric "kaun sa" ka jawab nahi de sakta kya vajah se, aur structural reason kaun hai vendor limitation nahi?
-2. correlation identifier ko kaun tee requirements satisfy karni chahiye, aur woh meaning se alag hona kya vajah se chahiye?
-3. mean incident hide karta hai kya vajah se, aur doosre instrument mein dekha hua wahi error kya hai?
+1. metric "कौन sa" का jawab नहीं de सकता क्या vajah से, और structural reason कौन है vendor limitation नहीं?
+2. correlation identifier को कौन tee requirements satisfy karni चाहिए, और वह meaning से alag होना क्या vajah से चाहिए?
+3. mean incident hide करता है क्या vajah से, और doosre instrument में देखा हुआ wahi error क्या है?
 
-F4.2.2 — Continuous Delivery and Release Gates — se pehle: ye evidence release refuse kare ke liye basis, running ka exactly verify, aur rollback woh version invent kiye bina hua hai.
+F4.2.2 — Continuous Delivery and Release Gates — से पहले: ye evidence release refuse kare के लिए basis, running का exactly verify, और rollback वह version invent किए बिना हुआ है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "logs, metrics, traces ka farak kya hai? interchangeably use karte suna hai."
-> **purpose:** city-traffic analogy se tee signals samjhana.
+> **trigger:** "logs, metrics, traces का farak क्या है? interchangeably use करते suna है."
+> **purpose:** city-traffic analogy से tee signals samjhana.
 > **duration:** ~2 min
 
-is tarah socho. ek distributed system ek city ki tarah hai, aur observability city council ke road par kya ho raha hai uski samajh ki tarah hai. tee instruments hain, aur har ek structurally ek alag qisam ke sawaalon ke liye suited hai.
+is तरह socho. एक distributed system एक city की तरह है, और observability city council के road पर क्या ho रहा है उसकी samajh की तरह है। tee instruments हैं, और har एक structurally एक alag qisam के sawaalon के लिए suited है।
 
-**Metrics** traffic counters hain — har intersection pe tally, gadi ek ghanta mein kakti hai uski ginti. ye rate batayi hain: "bridge pe 9am se 20% upar". ye har intersection ke liye saste hain aur ek naya road count karne ke liye expensive hain. aur crucially, traffic counter *kaun si gadi* problem ka kaaran hai ye nahi bata sakta. agar aap har individual license plate count karta counter lagao, to das hazaar series ho jayega aur system gir jayega. ye cardinality hai — "kaun sa" ka cost.
+**Metrics** traffic counters हैं — har intersection पर tally, gadi एक ghanta में kakti है उसकी ginti. ye rate batayi हैं: "bridge पर 9am से 20% ऊपर". ye har intersection के लिए saste हैं और एक नया road count करने के लिए expensive हैं। और crucially, traffic counter *कौन si gadi* problem का कारण है ye नहीं bata सकता। अगर aap har individual license plate count करता counter lagao, to दस hazaar series ho jayega और system gir jayega. ye cardinality है — "कौन sa" का cost.
 
-**Logs** incident reports hain — crash ke baad police officer ka notebook. ye ek specific case mein exactly kya hua batati hain: "car A 5th street intersection 9:14 par red light chada, weather clear thi". ye rich aur detailed hain, lekin count sasti nahin liya ja sakta — crash ki ginti ek-ek notebook padhne ki zaroorat hai. aur prose mein likha hua log — "driver upset tha aur weather kharab thi" — unqueryable hai; field-based form — "intersection=5th, status=red_light, duration_ms=30" — aggregateable hai.
+**Logs** incident reports हैं — crash के बाद police officer का notebook. ye एक specific case में exactly क्या हुआ बताती हैं: "car A 5th street intersection 9:14 पर red light chada, weather clear थी". ye rich और detailed हैं, लेकिन count sasti नहीं लिया जा सकता — crash की ginti ek-ek notebook padhne की ज़रूरत है। और prose में likha हुआ log — "driver upset था और weather kharab थी" — unqueryable है; field-based form — "intersection=5th, status=red_light, duration_ms=30" — aggregateable है।
 
-**Traces** ek car ki journey ka GPS tracking hai. ye causal structure batayi hain — kaun si road slow thi, intersection ne kaun se wait kiya, kahan detour ne das minute add kiya. lekin ye sampled hain: aap har second har car track nahi kar sakte. to trace ye bataya sakta hai "ek fail request ne apna waqt kahan guzaya" lekin "kitne requests fail kiye" ye nahi — sample population nahi hai.
+**Traces** एक car की journey का GPS tracking है। ye causal structure batayi हैं — कौन si road slow थी, intersection ne कौन से wait किया, कहाँ detour ne दस minute add किया। लेकिन ye sampled हैं: aap har second har car track नहीं कर सकते। to trace ye बताया सकता है "एक fail request ne अपना waqt कहाँ guzaya" लेकिन "kitne requests fail किए" ye नहीं — sample population नहीं है।
 
-galat ye hai ki unhe interchangeable treat karna. "kaunsa learner affect hai" ka jawab traffic counter se nahi mil sakta, kyoki ye ek identity ka sawaal hai aur identity ka cardinality unbounded hai. "kitne affect hain" ka jawab ek single incident report se nahi mil sakta. tee signals, correlation identifier se join — license plate ya GPS tag entry exit tak carry — "rate up hai" (metric) se le kar "ye ek request fail hua" (log) tak "yahan population hai" (join) tak jane deti hain. join ke bina, aapke paas tee instruments hain jo har ek kaam karte hain aur jo bhi connect nahi hote.
+गलत ye है की उन्हें interchangeable treat करना। "कौन सा learner affect है" का jawab traffic counter से नहीं mil सकता, kyoki ye एक identity का sawaal है और identity का cardinality unbounded है। "kitne affect हैं" का jawab एक single incident report से नहीं mil सकता। tee signals, correlation identifier से join — license plate ya GPS tag entry exit तक carry — "rate up है" (metric) से le कर "ye एक request fail हुआ" (log) तक "यहाँ population है" (join) तक jane देती हैं। join के बिना, आपके पास tee instruments हैं jo har एक kaam करते हैं और jo भी connect नहीं होते।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "ek aisa alert ka real example dikha sakte ho jo fire hua lekin help nahi kiya?"
-> **purpose:** production mein observability failures ke concrete examples.
+> **trigger:** "एक aisa alert का real example dikha सकते ho jo fire हुआ लेकिन help नहीं किया?"
+> **purpose:** production में observability failures के concrete examples.
 > **duration:** ~2 min
 
-observability failures ke tee examples hain, aur har ek kya sikhata hai.
+observability failures के tee examples हैं, और har एक क्या sikhata है।
 
-**example 1: woh CPU alert jo sabhi ko wake karta tha.** platform ke paas ek cause-based alert tha: "CPU 80% se upar". ye rat 3am ke batch job ke dauraan nightly fire hoti thi, on-call engineer ko har baar wake karti thi, kisi affect nahi kerne wali condition ke liye — batch background kaam tha jiska koi deadline nahi tha. saath hi, ek real incident — peak hours mein model gateway timeout — CPU alert fire nahi hui kyoki requests queued hote waqt CPU low rehta tha. cause metric ka user experience se koi fixed relation nahi tha: ye affect nahi kerne wali conditions pe pages deti hai aur affect kerne wali ek pe silent rehti hai. fix symptom pe alert karna tha: "peeche ke 5 minutes mein 99% tutor requests succeed ke kam se kam". lesson: service-level objective pe alert karo, aur cause metrics sirf alert explain kare ke liye use karo, kabhi raise kare ke liye nahi.
+**example 1: वह CPU alert jo sabhi को wake करता था.** platform के पास एक cause-based alert था: "CPU 80% से ऊपर". ye rat 3am के batch job के dauraan nightly fire होती थी, on-call engineer को har baar wake करती थी, किसी affect नहीं kerne वाली condition के लिए — batch background kaam था जिसका कोई deadline नहीं था। साथ ही, एक real incident — peak hours में model gateway timeout — CPU alert fire नहीं हुई kyoki requests queued होते waqt CPU low rehta था। cause metric का user experience से कोई fixed relation नहीं था: ye affect नहीं kerne वाली conditions पर pages देती है और affect kerne वाली एक पर silent rehti है। fix symptom पर alert करना था: "पीछे के 5 minutes में 99% tutor requests succeed के कम से कम". lesson: service-level objective पर alert करें, और cause metrics सिर्फ़ alert explain kare के लिए use करें, kabhi raise kare के लिए नहीं।
 
-**example 2: woh mean jo tail chupaya rahi.** ek dashboard p50 latency 200 ms report karti thi, tolerance ke andar thi. lekin 2% requests 30 seconds lete the — model gateway call timeout aur retry. 2% woh the jo support likh rahe the, aur p50 unke saath compatible tha kyoki zyadatar requests fast the. mean tail chupaya raha. latency ko population ki tolerance ke moqarrird percentile par report karna chahiye — usually p95 aur p99 — request count ke saath taaki tail ki absolute size visible ho. lesson: mean ek default hai jo real problems invisible banati hai.
+**example 2: वह mean jo tail chupaya रही.** एक dashboard p50 latency 200 ms report करती थी, tolerance के अंदर थी। लेकिन 2% requests 30 seconds लेते the — model gateway call timeout और retry. 2% वह the jo support likh रहे the, और p50 उनके साथ compatible था kyoki zyadatar requests fast the. mean tail chupaya रहा। latency को population की tolerance के moqarrird percentile पर report करना चाहिए — usually p95 और p99 — request count के साथ taaki tail की absolute size visible ho. lesson: mean एक default है jo real problems invisible banati है।
 
-**example 3: missing correlation identifier.** ek tutor service learners ke subset ke liye fail hona shuru hui. team ke paas metrics (rate 4.1% tak upar), logs (1,843 same errors), aur traces (412 sampled, gateway timeout dikhati thin). har signal correct tha. lekin learner ka session carry kar raha request, tenant, release SHA ya correlation identifier ke saath model call path mein carry nahi kiya gaya tha — isliye tee signals join nahi ho sakte the. engineer ne affected population ninety minutes mein hand se reconstruct kiya jab support queue bhar raha tha. lesson: question list design artefact hai; missing attribute ka cost line code nahi hai, woh ek aisa incident hai jo ek ghanta zyada leta hai.
+**example 3: missing correlation identifier.** एक tutor service learners के subset के लिए fail होना shuru हुई। team के पास metrics (rate 4.1% तक ऊपर), logs (1,843 same errors), और traces (412 sampled, gateway timeout dikhati thin). har signal correct था। लेकिन learner का session carry कर रहा request, tenant, release SHA ya correlation identifier के साथ model call path में carry नहीं किया गया था — इसलिए tee signals join नहीं ho सकते the. engineer ne affected population ninety minutes में hand से reconstruct किया jab support queue bhar रहा था। lesson: question list design artefact है; missing attribute का cost line code नहीं है, वह एक aisa incident है jo एक ghanta ज़्यादा लेता है।
 
-teenon mein pattern: failure missing instrument ya bad threshold nahi tha. woh mahino pehle li hui ek schema decision thi — cause pe symptom ke bajaye alerting, mean ko tail ke bajaye report karna, correlation identifier omit karna — aur har omission incident dauraan answerable sawaal ko interpolation mein badal diya.
+teenon में pattern: failure missing instrument ya bad threshold नहीं था। वह mahino पहले li हुई एक schema decision थी — cause पर symptom के bajaye alerting, mean को tail के bajaye report करना, correlation identifier omit करना — और har omission incident dauraan answerable sawaal को interpolation में badal दिया।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "logs, metrics, traces ka farak kya hai? interchangeably use karte suna hai." | Opening ke baad — "har signal ka kaam kya hai" se pehle | alt 1: analogy |
-| 2 | "ek aisa alert ka real example dikha sakte ho jo fire hua lekin help nahi kiya?" | "question list design artefact hai" ke baad — "jo users feel uspe alerting" se pehle | alt 2: examples |
+| 1 | "logs, metrics, traces का farak क्या है? interchangeably use करते suna है." | Opening के बाद — "har signal का kaam क्या है" से पहले | alt 1: analogy |
+| 2 | "एक aisa alert का real example dikha सकते ho jo fire हुआ लेकिन help नहीं किया?" | "question list design artefact है" के बाद — "jo users feel uspe alerting" से पहले | alt 2: examples |
 
 ---
 

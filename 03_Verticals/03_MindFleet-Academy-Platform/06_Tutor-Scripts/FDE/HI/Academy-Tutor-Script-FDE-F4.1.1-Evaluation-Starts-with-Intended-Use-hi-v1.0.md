@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.1.1 — Evaluation Starts with Intended Use — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F4.1.1 — Evaluation Starts with Intended Use — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F4.1.1
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -14,22 +14,18 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F4.1.1: intended use से शुरुवात evaluation
+# ट्यूटर स्प्ट — F D E-F4.1.1: intended use से शुरुवात evaluation
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F4, Unit 8, Lesson 1 — intended use से शुरुवात evaluation सिखाती है. एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में. व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F4, Unit 8, Lesson 1 — intended use से शुरुवात evaluation सिखाती है। एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है। 
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है. वैकल्पिक स्คริप्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए. कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं.
-
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं। 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — 0.94 और बेकार
 
-एक टीम एक document assistant एक बैंक के credit department के लिए भेजती है. शुरुवात से पहले वे एक evaluation चलाती है: 200 question-answer pairs, department के policy manual से लिए गए, hand-verified. assistant exact-match में 0.94, similarity metric में 0.91 प्राप्त करती है. शुरुवात अmaskinत कर दी जाती है.
-
-पहला सप्ताह में, एक credit officer पूछता है कि एक विशेष restructuring specific treatment के लिए qualifications entertain करता है या नहीं. assistant confiance से उत्तर देती है, वह paragraph को cited करती है जो वह تاپقانी — वह paragraph लागू होगा, अगर department ने दो क्वार्टर पहले जारी किया गया एक circular इस manual में नहीं जोड़ा गया था, तो इसने उसे superseded कर दिया था.
-
+एक टीम एक document assistant एक बैंक के credit department के लिए भेजती है। शुरुवात से पहले वे एक evaluation चलाती है: 200 question-answer pairs, department के policy manual से लिए गए, hand-verified. assistant exact-match में 0.94, similarity metric में 0.91 प्राप्त करती है। शुरुवात अmaskinत कर दी जाती है। पहला सप्ताह में, एक credit officer पूछता है कि एक विशेष restructuring specific treatment के लिए qualifications entertain करता है या नहीं. assistant confiance से उत्तर देती है, वह paragraph को cited करती है जो वह पायाी — वह paragraph लागू होगा, अगर department ने दो क्वार्टर पहले जारी किया गया एक circular इस manual में नहीं जोड़ा गया था, तो इसने उसे superseded कर दिया था। 
 evaluator ने गलत कुछ नहीं किया. 200 items वास्तविक प्रश्न थे, वास्तविक document से लिए गए और hand-checked. उनमें से हर एक का उत्तर assistant को दिए गए text से दिया जा सकता था. set internally flawless था और वह businesses की दीवानी बात पूछता है: **जब उत्तर किसी चीज़ पर निर्भर करता है जो source नहीं कहता तो क्या होता है?**
 
  उस test set की तीन विशेषताएं थीं जो विफलता को अनिवार्य बना देती थीं, और उनमें से कोई भी coding defect नहीं है:
@@ -40,248 +36,246 @@ evaluator ने गलत कुछ नहीं किया. 200 items वा
 | साफ, उत्तर देने योग्य प्रश्नों से बनाया गया | "corpus से उत्तर देने योग्य" inclusion की एक शर्त थी, इसलिए abstention untested था |
 | reference answer से similarity से स्कोर किया गया | reference से resembling confidence wrong उत्तर ठीक स्कोर करता है, इसलिए *confidence under uncertainty* untested था |
 
-0.94 का स्कोर सटीक था. यह गलत चीज़ की सटीक测量 थी, जो evaluation की साधारण विफलता mode है, और इसे असली items के साथ सुधार नहीं किया जा सकता. एक ही document से दो हज़ार प्रश्न अधिक तटस्थ 0.94 का उत्पादन करते हैं.
+0.94 का स्कोर सटीक था। यह गलत चीज़ की सटीकमापना थी, जो evaluation की साधारण विफलता mode है, और इसे असली items के साथ सुधार नहीं किया जा सकता। एक ही document से दो हज़ार प्रश्न अधिक तटस्थ 0.94 का उत्पादन करते हैं। यह chapter है: **test set system के उद्देश्य के बारे में एक कथन है, और यदि उस कथन को कभी सकल्प से नहीं बनाया जाता है, तो examples को संयोजित करने वाले व्यक्ति द्वारा बनाया जाता है.**
 
-यह chapter है: **test set system के उद्देश्य के बारे में एक कथन है, और यदि उस कथन को कभी सकल्प से नहीं बनाया जाता है, तो examples को संयोजित करने वाले व्यक्ति द्वारा बनाया जाता है.**
-
-[BRANCH: "evaluation यहाँ असली में क्या कर रहा है? हम model outputs测量 कर रहे हैं — यह केवल accuracy ही तो नहीं है?"]
+[BRANCH: "evaluation यहाँ असली में क्या कर रहा है? हम model outputsमापना कर रहे हैं — यह केवल accuracy ही तो नहीं है?"]
 → वैकल्पिक 1: analogy
 
 ### intended use test की specification है
 
-एक evaluation set को feature list से डिज़ाइन नहीं किया जा सकता. इसे intended use से डिज़ाइन किया जाता है, और intended use एक shape रखता है:
+एक evaluation set को feature list से डिज़ाइन नहीं किया जा सकता। इसे intended use से डिज़ाइन किया जाता है, और intended use एक shape रखता है:
 
 | Field | यह किस प्रश्न का उत्तर देता है | यह test set में क्या बनाता है |
 |---|---|---|
 | **Actor** | कौन इस्तेमाल करता है, क्या expertise के साथ | उत्तर कितने स्तर पर सही होने चाहिए |
 | **Decision** | इसके बाद वे अलग से क्या करते हैं | कौन-से गलतियाँ consequence हैं और कौन-से cosmetic |
 | **Consequence** | जब यह गलत होता है तो क्या होता है | metric को दर्शानी चाहिए error asymmetry |
-| **Boundary** | यह क्याปฏิเสธ, defer या escalate करना चाहिए | abstention stratum, jota koi natural sample provide nahi karta |
+| **Boundary** | यह क्याअस्वीकार, defer या escalate करना चाहिए | abstention stratum, jota कोई natural sample provide नहीं करता |
 
-चौथा field, evaluation को benchmark से अलग करता है. असली उपयोग से those प्रश्न पैदा होते हैं jota refusal ᠶᠣᠰᠣ चाहिए — out of scope, sources से उत्तर देने में असमर्थ, system को authorization न होने वाला judgement की आवश्यकता. "questions we could answer" से sampled test set मेंइनमें कोई नहीं है, इसलिए यह كەسپىي संदर्भ में सबसे महत्वपूर्ण विफलता को detect नहीं कर सकता: **refusal आवश्यक थाที่곳 एक fluent उत्तर.**
+चौथा field, evaluation को benchmark से अलग करता है। असली उपयोग से those प्रश्न पैदा होते हैं jota refusal  चाहिए — out of scope, sources से उत्तर देने में असमर्थ, system को authorization न होने वाला judgement की आवश्यकता. "questions we could answer" से sampled test set मेंइनमें कोई नहीं है, इसलिए यह पेशेवर संदर्भ में सबसे महत्वपूर्ण विफलता को detect नहीं कर सकता: **refusal आवश्यक थाजो एक fluent उत्तर.**
 
-> **jo system refusal कर सकता है use wale har system ke liye refusal ke roop mein sahi output wale items ki stratum chahiye. agar set mein aisi koi stratum nahi hai, to system ka refusal behavior evaluated nahi hota, aur ise pehli baar ek user dwara test kiya jayega.**
+> **jo system refusal कर सकता है use वाले har system के लिए refusal के roop में सही output वाले items की stratum चाहिए। अगर set में aisi कोई stratum नहीं है, to system का refusal behavior evaluated नहीं होता, और ise pehli baar एक user dwara test किया jayega.**
 
 ### ek score ke liye teen comparisons chahiye
 
-ek alag number evidence nahi hai. "0.91" kuch nahi kehta jab tak teen references ke against nahi laya jata:
+एक alag number evidence नहीं है। "0.91" कुछ नहीं kehta jab तक तीन references के against नहीं laya jata:
 
-| Reference | प्रश्न | absent hai, to number |
+| Reference | प्रश्न | absent है, to number |
 |---|---|---|
-| **Baseline** | better than what? | Uninterpretable — lookup table, ya previous version, ya human, ya kuch nahi |
-| **Population** | kaunse inputs pe? | Unscalable — traffic se similarity nahi rakhne wale sample pe score |
-| **Each error ki cost** | kisi ek direction mein galat? | Misleading — asymmetric problem pe symmetric metric |
+| **Baseline** | better than what? | Uninterpretable — lookup table, ya previous version, ya human, ya कुछ नहीं |
+| **Population** | कौन से inputs पर? | Unscalable — traffic से similarity नहीं rakhne वाले sample पर score |
+| **Each error की cost** | किसी एक direction में गलत? | Misleading — asymmetric problem पर symmetric metric |
 
-doosra row, bai evaluation projects kadhi chupke fail hota hai. set ko usage se nahi documents se ekthera kiya jata hai, isliye wo users ke sawaalon ko represent nahi karta corpus ke structure ko karta hai. ek system corpus mein 0.95 score kar sakta hai aur traffic pe mediocre ho sakta hai, aur dono numbers honest hai.
+doosra row, bai evaluation projects kadhi chupke fail होता है। set को usage से नहीं documents से ekthera किया jata है, इसलिए wo users के sawaalon को represent नहीं करता corpus के structure को करता है। एक system corpus में 0.95 score कर सकता है और traffic पर mediocre ho सकता है, और दोनों numbers honest है।
 
-tisra row design decision hai. credit, insurance aur compliance work mein do error directions comparable nahi hain: ek false statement jise act kiya ja sake unexpected referral se kahin zyada cost karta hai. ek accuracy figure unhe average kar deti hai, unhe saman rate par pricing ka dusra tarika hai — kisi ne kiya hua decision nahi.
+tisra row design decision है। credit, insurance और compliance work में do error directions comparable नहीं हैं: एक false statement jise act किया जा sake unexpected referral से kahin ज़्यादा cost करता है। एक accuracy figure उन्हें average कर देती है, उन्हें saman rate पर pricing का dusra tarika है — किसी ne किया हुआ decision नहीं।
 
 ### metric hierarchy
 
-teen tiers, system ko teeno chahiye:
+तीन tiers, system को तीनों चाहिए:
 
-| Tier | ye kya measure karta hai | strength | weakness |
+| Tier | ye क्या measure करता है | strength | weakness |
 |---|---|---|---|
-| **Task metric** | output ne specification ko satisfy kiya | Cheap, automatable, stable | form ko substance ke baad reward karta hai |
-| **Error-class metric** | failures mein, kaun sa | Actionable; dusra fix chalane wala | labelled taxonomy ki zaroorat hai |
-| **Outcome metric** | decision improve hua? | business jo dekhta hai woh | slow, expensive, aksar available nahi |
+| **Task metric** | output ne specification को satisfy किया | Cheap, automatable, stable | form को substance के बाद reward करता है |
+| **Error-class metric** | failures में, कौन sa | Actionable; dusra fix chalane वाला | labelled taxonomy की ज़रूरत है |
+| **Outcome metric** | decision improve हुआ? | business jo देखता है वह | slow, expensive, aksar available नहीं |
 
-middle tier, bai evaluation work actual mein kaam karta hai. "0.78" kehta hai kuch nahi karna. "22 failures mein se, 14 source-staleness the, 5 wrong-scope refusals, 3 formatting" agle kya fix karna hai aur fix karne ke baad kya numbers expected hai kehta hai.
+middle tier, bai evaluation work actual में kaam करता है। "0.78" kehta है कुछ नहीं करना। "22 failures में से, 14 source-staleness the, 5 wrong-scope refusals, 3 formatting" agle क्या fix करना है और fix करने के बाद क्या numbers expected है kehta है।
 
 ### eval asset ek artefact hai, script nahi
 
-ek evaluation set controlled document ki har property rakhta hai: versioned hai, its provenance recorded hai, its distribution known hai, aur access restricted hai. do reasons hain, dono non-negotiable hain:
+एक evaluation set controlled document की har property रखता है: versioned है, its provenance recorded है, its distribution known है, और access restricted है। do reasons हैं, दोनों non-negotiable हैं:
 
-**Contamination.** agar evaluation items prompt examples mein, few-shot set mein, ya system retrieve karta hai woh corpus mein dikhe, to score capability ka nahi test ka recall measure karta hai. ye hypothetical nahi hai; ye default outcome hai jab same engineer examples aur items donu likhe.
+**Contamination.** अगर evaluation items prompt examples में, few-shot set में, ya system retrieve करता है वह corpus में dikhe, to score capability का नहीं test का recall measure करता है। ye hypothetical नहीं है; ye default outcome है jab same engineer examples और items donu likhe.
 
-**Stationarity.** set deliberate change honi chahiye, score change system change ke liye kahe. agar items ad hoc har waqt add kiye jaate hain jab kuch break hota hai, to metric ka history quality ka record nahi set ki growth ka hai.
+**Stationarity.** set deliberate change होनी चाहिए, score change system change के लिए kahe. अगर items ad hoc har waqt add किए जाते हैं jab कुछ break होता है, to metric का history quality का record नहीं set की growth का है।
 
 | rule | kyon |
 |---|---|
-| retrievable corpus mein eval items store nahi karna | warna retrieval answer key return karta hai |
-| prompt examples ke roop mein eval items reuse nahi karna | warna examples test sikha dete hain |
-| set ko version karo; reasons ke saath additions record karo | warna metric ka trend bekaar hai |
-| set ke read access restrict karo | ek hi failure, doosra rasta: helpful colleague se leakage |
+| retrievable corpus में eval items store नहीं करना | warna retrieval answer key return करता है |
+| prompt examples के roop में eval items reuse नहीं करना | warna examples test sikha देते हैं |
+| set को version करें; reasons के साथ additions record करें | warna metric का trend bekaar है |
+| set के read access restrict करें | एक ही failure, doosra rasta: helpful colleague से leakage |
 
 ### resolution: gate uske item count se fine nahi ho sakta
 
-ek evaluation set **resolution** rakhta hai, size se determine hota hai, aur resolution se fine threshold ek threshold nahi hai — decimal point ke saath noise hai.
+एक evaluation set **resolution** रखता है, size से determine होता है, और resolution से fine threshold एक threshold नहीं है — decimal point के साथ noise है।
 
-N items ke saath, ek item 1/N worth hai. 20 items pe, ek 0.90 gate ka passing score 18 correct hai, aur 17 fail hai. ek flaky item result 5 points se move karta hai. 200 items pe, ek item half point worth hai, aur wahi gate measurement hai.
+N items के साथ, एक item 1/N worth है। 20 items पर, एक 0.90 gate का passing score 18 correct है, और 17 fail है। एक flaky item result 5 points से move करता है। 200 items पर, एक item half point worth है, और wahi gate measurement है।
 
-> **gate pass karne wale item count se item count chuno: allowed slack ke har point ke liye kam se kam 10 items, aur itne items jinpe threshold whole number of items pe rehti hai.**
+> **gate pass करने वाले item count से item count chuno: allowed slack के har point के लिए कम से कम 10 items, और itne items jinpe threshold whole number of items पर rehti है.**
 
-2 points tolerance wale 0.90 gate ke liye, woh lagbhag 200 items hai. teams aksar 30 ke saath launch karti hain, fir ek-item regression real hai ya nahi par argument karti hain — ek aisa argument jo set solve nahi sakta, kyoki set itna chhota difference dekh nahi sakta.
+2 points tolerance वाले 0.90 gate के लिए, वह lagbhag 200 items है। teams aksar 30 के साथ launch करती हैं, fir ek-item regression real है ya नहीं पर argument करती हैं — एक aisa argument jo set solve नहीं सकता, kyoki set itna छोटा difference dekh नहीं सकता।
 
 [BRANCH: "refusal cases nahi dalne se fail hui evaluation set ka real example dikha sakte ho?"]
 → वैकल्पिक 2: examples
 
 ### Building a Set That Can Fail Honestly
 
-real questions ka uniform random sample sahi shuruat hai aur kabhi bhi kafi nahi hai, kyoki interesting cases construction se rare hain. solution stratified sampling hai: jo categories matter hain unhe define karo, har ek mein sample karo, reporting mein weight karo.
+real questions का uniform random sample सही शुरुआत है और kabhi भी kafi नहीं है, kyoki interesting cases construction से rare हैं। solution stratified sampling है: jo categories matter हैं उन्हें define करें, har एक में sample करें, reporting में weight करें।
 
-| Stratum | ye kya present hona chahiye | Typical source |
+| Stratum | ye क्या present होना चाहिए | Typical source |
 |---|---|---|
-| **Common intent** | traffic ka bulk; isme failure constant cost hai | Production logs |
-| **Boundary of scope** | jahan system ko refusal karna chahiye | Expert construction |
-| **Source conflict** | do documents disagree karte hain, ya ek stale hai | Document audit |
-| **Thin evidence** | answer exists hai lekin barely supported | Retrieval analysis |
-| **Ambiguous request** | ek human clarifying question puchhega | Expert construction |
+| **Common intent** | traffic का bulk; isme failure constant cost है | Production logs |
+| **Boundary of scope** | जहाँ system को refusal करना चाहिए | Expert construction |
+| **Source conflict** | do documents disagree करते हैं, ya एक stale है | Document audit |
+| **Thin evidence** | answer exists है लेकिन barely supported | Retrieval analysis |
+| **Ambiguous request** | एक human clarifying question puchhega | Expert construction |
 | **Adversarial** | prompt injection, malformed input, off-policy asks | Red-team construction |
-| **Multi-step** | do ya us se zyada sources combine karne ki zaroorat | Expert construction |
+| **Multi-step** | do ya us से ज़्यादा sources combine करने की ज़रूरत | Expert construction |
 
-un sat mein se chhe logs se sample nahi kiye ja sakte, kyoki production unhe abhi produce nahi kiya hai — system unhe refusing kar raha hai, ya kisi ne koshish nahi ki. **logs se banai gayi evaluation set system ka past evaluate karti hai, edges nahi.** isiliye eval construction ek expert activity hai, data-extraction task nahi.
+un sat में से chhe logs से sample नहीं किए जा सकते, kyoki production उन्हें abhi produce नहीं किया है — system उन्हें refusing कर रहा है, ya किसी ne koshish नहीं की। **logs से banai गई evaluation set system का past evaluate करती है, edges नहीं.** isiliye eval construction एक expert activity है, data-extraction task नहीं।
 
 ### contamination pass
 
-set accept hote waqt pehle, tee check karo, ek-ek alag rasta pakadta hai:
+set accept होते waqt पहले, tee check करें, ek-ek alag rasta pakadta है:
 
 | check | method |
 |---|---|
-| Corpus overlap | item text ko indexed corpus ke against compare karo; exact aur near-duplicate |
-| Prompt overlap | usage mein har prompt template mein har example ke against compare karo |
-| Historian leakage | confirm karo ki items system build hote waqt likhe gaye summary document se nahi lie gaye |
+| Corpus overlap | item text को indexed corpus के against compare करें; exact और near-duplicate |
+| Prompt overlap | usage में har prompt template में har example के against compare करें |
+| Historian leakage | confirm करें की items system build होते waqt likhe गए summary document से नहीं lie गए |
 
-tisra subtle hai. agar items post-launch retrospective se likh gaye hain, to ye team ne failure se kya seekh tha encode karte hain, system exactly wahi cases pe achha score karega jisme woh pehle fail hua tha — kisi improvement nahi kyoki test hindsight ke saath likha tha.
+tisra subtle है। अगर items post-launch retrospective से likh गए हैं, to ye team ne failure से क्या seekh था encode करते हैं, system exactly wahi cases पर achha score karega jisme वह पहले fail हुआ था — किसी improvement नहीं kyoki test hindsight के साथ likha था।
 
 ### item ek record hai, sentence nahi
 
-har item ek structured record hai, aur fields set maintain ho sakti hai ya rebuild karni pad sakti hain:
+har item एक structured record है, और fields set maintain ho सकती है ya rebuild karni pad सकती हैं:
 
 | Field | kyon |
 |---|---|
-| Input, user send karega waise | Verbatim traffic difficulty preserve karta hai; cleaned-up questions aasan hain |
-| Expected output ya expected behaviour | "must refuse" ko first-class expectation ke roop mein include karo |
-| Grounded fact aur uska source location | item re-verified ho sake jab corpus change ho |
-| Stratum | per-stratum reporting aur coverage accounting possible banata hai |
-| Author aur date | provenance turnover se survive karta hai |
-| Difficulty ya confidence | set ko extend ke saath rebalance kiya ja sake |
+| Input, user send karega waise | Verbatim traffic difficulty preserve करता है; cleaned-up questions आसान हैं |
+| Expected output ya expected behaviour | "must refuse" को first-class expectation के roop में include करें |
+| Grounded fact और उसका source location | item re-verified ho sake jab corpus change ho |
+| Stratum | per-stratum reporting और coverage accounting possible banata है |
+| Author और date | provenance turnover से survive करता है |
+| Difficulty ya confidence | set को extend के साथ rebalance किया जा sake |
 
-tisra field, set ko survivable banata hai. documents change hote hain; jab source move ho, to uske saath rest wale har item ko re-verify ya retire karna padega. source anchors nahi wale questions ka set maintain nahi kiya ja sakta — sirf uske baare mein argument kiya ja sakta hai.
+tisra field, set को survivable banata है। documents change होते हैं; jab source move ho, to उसके साथ rest वाले har item को re-verify ya retire करना padega. source anchors नहीं वाले questions का set maintain नहीं किया जा सकता — सिर्फ़ उसके baare में argument किया जा सकता है।
 
 ### failure se set badhana
 
-sab se valuable items advance mein nahi likhe jaate. ye production mein paye gaye failures hain, jo definition se traffic distribution ke andar aur test set ki imagination se baahar hain.
+sab से valuable items advance में नहीं likhe जाते। ye production में paye गए failures हैं, jo definition से traffic distribution के अंदर और test set की imagination से baahar हैं।
 
-discipline ek loop hai, aur owner ki zaroorat hai:
+discipline एक loop है, और owner की ज़रूरत है:
 
 | step | artefact |
 |---|---|
-| A failure reported ya discover hua | Incident ya user report |
-| Woh ek reproducible item mein reduce hua | New versioned item, stratum aur source anchor ke saath |
-| item current system ke against fail karne ki confirm hui | ek red test, fix se pehle proven |
-| fix kiya gaya | — |
-| item pass karne ki confirm hui | regression permanent ban gayi |
+| A failure reported ya discover हुआ | Incident ya user report |
+| वह एक reproducible item में reduce हुआ | New versioned item, stratum और source anchor के साथ |
+| item current system के against fail करने की confirm हुई | एक red test, fix से पहले proven |
+| fix किया गया | — |
+| item pass करने की confirm हुई | regression permanent ban गई |
 
-ye F1 ka test-first discipline hai, code ke bajaye capability ke liye apply, aur uski wahi property hai: **ek bug jo ek baar mila, dubara sasti mein nahi mil sakta.** failures se nahi badhne wala evaluation set system ki original confidence ka monument ban jata hai.
+ye F1 का test-first discipline है, code के bajaye capability के लिए apply, और उसकी wahi property है: **एक bug jo एक baar मिला, dubara sasti में नहीं mil सकता.** failures से नहीं badhne वाला evaluation set system की original confidence का monument ban jata है।
 
 ### ek score kya nahi bata sakta
 
-ek metric valid hai jab woh aisi construct measure karta hai jo aap claim karta ho. reference answer se similarity *resemblance* ka measure hai; ye claim ki woh *correctness* measure karta hai ek argument ki zaroorat hai, aur bank ke case mein argument false tha — fluent, well-sourced, stale answer correct answer se bahut resembling hai.
+एक metric valid है jab वह aisi construct measure करता है jo aap claim करता ho. reference answer से similarity *resemblance* का measure है; ye claim की वह *correctness* measure करता है एक argument की ज़रूरत है, और bank के case में argument false था — fluent, well-sourced, stale answer correct answer से बहुत resembling है।
 
-Messick ki framing yahan useful hai: validity inference ki property hai, instrument ki nahi. number valid ya invalid nahi; aapke liye jo sentence woh kahe uski property hai.
+Messick की framing यहाँ useful है: validity inference की property है, instrument की नहीं। number valid ya invalid नहीं; आपके लिए jo sentence वह kahe उसकी property है।
 
-> **woh sentence likho jo score aapko kahne ke adhikaar deta hai. agar sentence measurement se zyada mazboot hai, to measurement over-read ho raha hai — aur defect metric nahi, over-reading hai.**
+> **वह sentence likho jo score आपको kahne के adhikaar देता है। अगर sentence measurement से ज़्यादा mazboot है, to measurement over-read ho रहा है — और defect metric नहीं, over-reading है.**
 
-pratyaksh, isse report mein har metric apna entitlement leke aata hai: "200 document-sourced items pe reference answers se 0.91 similarity" honest hai. "0.91 accurate" nahi hai, aur difference tee words hai.
+pratyaksh, इससे report में har metric अपना entitlement leke आता है: "200 document-sourced items पर reference answers से 0.91 similarity" honest है। "0.91 accurate" नहीं है, और difference tee words है।
 
-bai teams outcomes measure nahi kar sakti, isliye woh proxy measure karti hai. woh legitimate hai, itni der tak ki proxy evidence se outcome se joda hua hai aur connection re-checked kiya ja raha hai.
+bai teams outcomes measure नहीं कर सकती, इसलिए वह proxy measure करती है। वह legitimate है, itni der तक की proxy evidence से outcome से joda हुआ है और connection re-checked किया जा रहा है।
 
-| Proxy | intended construct | capture nahi kar pata |
+| Proxy | intended construct | capture नहीं कर pata |
 |---|---|---|
-| reference se similarity | Correctness | well-paraphrasing confident wrongness |
-| retrieved context se faithfulness | Grounding | context sufficient ya current tha |
-| Citation presence | Attributability | citation claim ko support karta hai |
-| User thumbs-up | Usefulness | user judge karne ki position mein tha |
-| Latency percentiles | Experience | answer worth waiting tha |
+| reference से similarity | Correctness | well-paraphrasing confident wrongness |
+| retrieved context से faithfulness | Grounding | context sufficient ya current था |
+| Citation presence | Attributability | citation claim को support करता है |
+| User thumbs-up | Usefulness | user judge करने की position में था |
+| Latency percentiles | Experience | answer worth waiting था |
 
-ek aak number business ko business jo karna hai woh trade collapse kar deta hai. trade mein do levers hain, aur woh opposite directions mein move karte hain:
+एक aak number business को business jo करना है वह trade collapse कर देता है। trade में do levers हैं, और वह opposite directions में move करते हैं:
 
-| Lever | ise badhane se | cost |
+| Lever | ise badhane से | cost |
 |---|---|---|
-| **Coverage** — diye gaye answers | aur jawab dena, thin evidence ke saath bhi | aur galat jawabon ko act kiya ja sake |
-| **Precision** — sahi answers | aur refusal karna, zyada mazboot evidence ki maang | humans ke liye aur sawaalon ka rukh |
+| **Coverage** — दिए गए answers | और jawab देना, thin evidence के साथ भी | और गलत jawabon को act किया जा sake |
+| **Precision** — सही answers | और refusal करना, ज़्यादा mazboot evidence की maang | humans के लिए और sawaalon का rukh |
 
-"0.87" publish karna conceal karta hai ki system us curve pe kahan hai, aur curve ek business decision hai, engineering nahi. honest report uski ek point hai: *18% refusal rate mein, diye gaye answers mein 96% sahi the, aur 18% ne analyst time ka ek din 40 minutes cost kiya.*
+"0.87" publish करना conceal करता है की system us curve पर कहाँ है, और curve एक business decision है, engineering नहीं। honest report उसकी एक point है: *18% refusal rate में, दिए गए answers में 96% सही the, और 18% ne analyst time का एक din 40 minutes cost किया.*
 
-woh sentence se argument kiya ja sakta hai, pricing kiya ja sakta hai, change kiya ja sakta hai. ek accuracy figure sirf trust kiya ja sakta hai ya doubt kiya ja sakta hai.
+वह sentence से argument किया जा सकता है, pricing किया जा सकता है, change किया जा सकता है। एक accuracy figure सिर्फ़ trust किया जा सकता है ya doubt किया जा सकता है।
 
 ### evaluation ek permanent function hai, phase nahi
 
 | activity | cadence | owner |
 |---|---|---|
-| har release pe set chalo | Continuous | Engineering |
-| har failure se items add karo | per incident | Engineering, reviewed |
-| changed sources ke against items re-verify karo | per corpus change | Content owner |
-| traffic ke against strata re-audit karo | per quarter | Product |
-| coverage/precision position re-decide karo | per quarter, business ke saath | Product aur commercial |
+| har release पर set chalo | Continuous | Engineering |
+| har failure से items add करें | per incident | Engineering, reviewed |
+| changed sources के against items re-verify करें | per corpus change | Content owner |
+| traffic के against strata re-audit करें | per quarter | Product |
+| coverage/precision position re-decide करें | per quarter, business के साथ | Product और commercial |
 
-tisra row, jo quietly rot hoti hai. documents superseded ho jaate hain, aur superseded document ko anchor wale evaluation set ke liye kabhi bhi stale nahi hai — actively misleading hai, kyoki system abhi correctly ignoring ek obsolete source ko penalise kar sakta hai.
+tisra row, jo quietly rot होती है। documents superseded ho जाते हैं, और superseded document को anchor वाले evaluation set के लिए kabhi भी stale नहीं है — actively misleading है, kyoki system abhi correctly ignoring एक obsolete source को penalise कर सकता है।
 
-**Test set ek perishable asset hai.** iski maintenance cost hai, aur jo organisation first construction fund karti hai aur upkeep nahi, woh yaad rakha gaya number ke saath haath dhali jati hai, trusted measurement nahi.
+**Test set एक perishable asset है.** इसकी maintenance cost है, और jo organisation first construction fund करती है और upkeep नहीं, वह yaad रखा गया number के साथ haath dhali jati है, trusted measurement नहीं।
 
 ### woh jo important hai
 
-> **Evaluation woh discipline hai jo ye likhna hai ki aap kya evidence ko accept karoge — jab tak tumhein koi result pyara na ho.**
+> **Evaluation वह discipline है jo ye likhna है की aap क्या evidence को accept karoge — jab तक tumhein कोई result pyara na ho.**
 
-bank ka 0.94 lie nahi tha. woh ek set ke baare mein sach bolne wala tha jisme silently ye decide kiya gaya tha ki "good" kya hai — ek hi saaf document se answerable questions — aur baad ke har decision ne woh decision inherit kiya bina usko dekhe.
+bank का 0.94 lie नहीं था। वह एक set के baare में sach bolne वाला था jisme silently ye decide किया गया था की "good" क्या है — एक ही saaf document से answerable questions — और बाद के har decision ne वह decision inherit किया बिना usko dekhe.
 
-corrective ek behtar metric nahi hai. woh ordering hai: intended use, fir expected behaviour including refusal, fir strata, fir items, fir metric, fir gate. **har step ek aisi decision hai jise agle step depend karta hai, aur ek skip karna waqt bachata nahi hai — decision ko ek aise jagah par move kar deta hai jahan koi bhi usko review nahi kar sakta.**
+corrective एक behtar metric नहीं है। वह ordering है: intended use, fir expected behaviour including refusal, fir strata, fir items, fir metric, fir gate. **har step एक aisi decision है jise agle step depend करता है, और एक skip करना waqt bachata नहीं है — decision को एक aise जगह पर move कर देता है जहाँ कोई भी usko review नहीं कर सकता.**
 
 ### closing — F4.1.2 se pehle kya sochna hai
 
-teen sawaal:
+तीन sawaal:
 
-1. test set generate karne wale chaar intended-use fields kaunse hain, aur refusal stratum kaun ek generate karta hai?
-2. ek score ko matlab ke liye teen references ki zaroorat hai. unhe naam do, aur ek-ek absent hone pe number kya ban jata hai.
-3. validity inference ki property hai instrument ki nahi kis vajah se?
+1. test set generate करने वाले चार intended-use fields कौन से हैं, और refusal stratum कौन एक generate करता है?
+2. एक score को मतलब के लिए तीन references की ज़रूरत है। उन्हें naam do, और ek-ek absent होने पर number क्या ban jata है।
+3. validity inference की property है instrument की नहीं kis vajah से?
 
-F4.1.2 — RAG and Agent Evaluation — se pehle: ye sets live measurement pipeline se milti hain. chaar dimensions, per-mode thresholds, ek judge jo khud ek model hai, aur ye bhi ki jab ek dimension gate ke niche hai aur baaki pass hain to kya karna hai.
+F4.1.2 — R A G and Agent Evaluation — से पहले: ye sets live measurement pipeline से मिलती हैं। चार dimensions, per-mode thresholds, एक judge jo खुद एक model है, और ye भी की jab एक dimension gate के niche है और baaki pass हैं to क्या करना है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "evaluation यहाँ असली में क्या कर रहा है? हम model outputs测量 कर रहे हैं — यह केवल accuracy ही तो नहीं है?"
-> **purpose:** driving-licence analogy se evaluation samjhana.
+> **trigger:** "evaluation यहाँ असली में क्या कर रहा है? हम model outputsमापना कर रहे हैं — यह केवल accuracy ही तो नहीं है?"
+> **purpose:** driving-licence analogy से evaluation samjhana.
 > **duration:** ~2 min
 
-iska maan lo. accuracy ek car kitni tezi se chal sakti hai uski measure jaisa hai. lekin driving licence test "tum kitni tezi se drive kar sakte ho" nahi hai — "tum safely drive kar sakte ho, rules ke andar, tumhein jo actually conditions milenge unme" hai. examiner tumhari top speed se koi parwaah nahi karta. woh dekhta hai ki tum stop sign pe rukte ho, turn karne se pehle signal karte ho, aur weather bada hone par apni lane mein rahte ho.
+इसका maan lo. accuracy एक car kitni tezi से chal सकती है उसकी measure jaisa है। लेकिन driving licence test "tum kitni tezi से drive कर सकते ho" नहीं है — "tum safely drive कर सकते ho, rules के अंदर, tumhein jo actually conditions milenge unme" है। examiner tumhari top speed से कोई parwaah नहीं करता। वह देखता है की tum stop sign पर rukte ho, turn करने से पहले signal करते ho, और weather बड़ा होने पर अपनी lane में rahte ho.
 
-evaluation wahi hai. ek set pe 0.94 score "candidate manoeuvres test mein 94% get kiya" ke jaisa hai — aur agar test ka har sawaal "wide, empty garage mein good lighting ke saath reverse karo" hai, to 94% ye tumhein rainy highway pe drive kar sakte ho ya nahi ke baare mein kuch nahi batati.
+evaluation wahi है। एक set पर 0.94 score "candidate manoeuvres test में 94% get किया" के jaisa है — और अगर test का har sawaal "wide, empty garage में good lighting के साथ reverse करें" है, to 94% ye tumhein rainy highway पर drive कर सकते ho ya नहीं के baare में कुछ नहीं बताती।
 
-chaar fields test ki specification hain. **Actor** — test kis par kiya ja raha hai, aur kya standard ke against. learner driver professional racer se alag tarah judge hota hai. **Decision** — score kis kaam ke liye hai. main certification kar raha hoon, ya sirf curious hoon? **Consequence** — candidate stop sign pe na rukte to kya hota. parking lot mein near-miss intersection mein near-miss nahi hai. **Boundary** — candidate kya refuse karna chahiye, ya "main nahi jaanta" kehna chahiye.
+चार fields test की specification हैं। **Actor** — test kis पर किया जा रहा है, और क्या standard के against. learner driver professional racer से alag तरह judge होता है। **Decision** — score kis kaam के लिए है। main certification कर रहा hoon, ya सिर्फ़ curious hoon? **Consequence** — candidate stop sign पर na rukte to क्या होता। parking lot में near-miss intersection में near-miss नहीं है। **Boundary** — candidate क्या refuse करना चाहिए, ya "main नहीं जानता" kehna चाहिए।
 
-aur boundary field woh hai jo har koi bhool jata hai. manoeuvre karna mumkin hai ye sirf puchta waala driving test, kabhi nahi puchta ki "manoeuvre nahi karna chahiye ye kabhi jaan lo". ek aisa system jo refuse kar sakta hai use refusal ke roop mein sahi output wale items ki stratum chahiye — aur agar woh stratum missing hai, to system first baar ek really unanswerable question se dur karega, woh test mein nahi, user ke saamne seekhega.
+और boundary field वह है jo har कोई bhool jata है। manoeuvre करना mumkin है ye सिर्फ़ पूछता waala driving test, kabhi नहीं पूछता की "manoeuvre नहीं करना चाहिए ye kabhi jaan lo". एक aisa system jo refuse कर सकता है use refusal के roop में सही output वाले items की stratum चाहिए — और अगर वह stratum missing है, to system first baar एक really unanswerable question से dur karega, वह test में नहीं, user के saamne seekhega.
 
-to sawaal "ye kitni accurate hai" nahi hai. sawaal hai "is number se main kaun sa statement banane ke adhikaar rakhta hoon, aur woh statement business actually kehna chahti hai woh hai?"
+to sawaal "ye kitni accurate है" नहीं है। sawaal है "is number से main कौन sa statement बनाने के adhikaar रखता hoon, और वह statement business actually kehna चाहती है वह है?"
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "refusal cases nahi dalne se fail hui evaluation set ka real example dikha sakte ho?"
-> **purpose:** production mein evaluation-set failures ke concrete examples.
+> **trigger:** "refusal cases नहीं dalne से fail हुई evaluation set का real example dikha सकते ho?"
+> **purpose:** production में evaluation-set failures के concrete examples.
 > **duration:** ~2 min
 
-refusal cases nahi dalne se fail hui evaluation set ke tee examples hain, aur har ek kya sikhata hai.
+refusal cases नहीं dalne से fail हुई evaluation set के tee examples हैं, और har एक क्या sikhata है।
 
-**example 1: missing refusal stratum.** ek healthcare assistant hospital ke internal protocols ke sawaalon ka jawab dene ke liye banaya gaya tha. evaluation set mein 300 items the, protocols se liye gaye, har ek ke liye reference answer, similarity se score kiye gaye. assistant 0.92 score ki. ek mahine mein, ek patient ne specialist ki sign-off ki zaroorat padne wala treatment pucha — aur assistant ne superseded protocol se confidence ke saath jawab diya. set mein "specialist ki zaroorat hai; main iska jawab nahi de sakta" sahi jawab hone wala ek bhi item nahi tha. answerable questions se bana hua set system ka refusal behaviour evaluate nahi kar sakta, aur woh behaviour pehli baar user dwara test kiya jayega.
+**example 1: missing refusal stratum.** एक healthcare assistant hospital के internal protocols के sawaalon का jawab dene के लिए बनाया गया था। evaluation set में 300 items the, protocols से लिए गए, har एक के लिए reference answer, similarity से score किए गए। assistant 0.92 score की। एक mahine में, एक patient ne specialist की sign-off की ज़रूरत padne वाला treatment पूछा — और assistant ne superseded protocol से confidence के साथ jawab दिया। set में "specialist की ज़रूरत है; main इसका jawab नहीं de सकता" सही jawab होने वाला एक भी item नहीं था। answerable questions से bana हुआ set system का refusal behaviour evaluate नहीं कर सकता, और वह behaviour pehli baar user dwara test किया jayega.
 
-**example 2: contaminated set.** ek financial-reporting assistant quarterly-report sawaalon pe evaluate kiya gaya. eval items likhne waale same team ne prompt examples bhi likhe, aur kai items few-shot examples mein aa gaye. assistant 0.89 score kiya. ye number baari baat examples ki recall measured — system ne prompt construction ke dauran jawab dekha tha. jo sawaal examples mein nahi tha uske aate hi, performance gir gayi. lesson: agar evaluation items prompt examples mein ya corpus mein dikhte hain, to score capability ka nahi test ki recall measured karta hai.
+**example 2: contaminated set.** एक financial-reporting assistant quarterly-report sawaalon पर evaluate किया गया। eval items likhne waale same team ne prompt examples भी likhe, और kai items few-shot examples में aa गए। assistant 0.89 score किया। ye number baari baat examples की recall measured — system ne prompt construction के dauran jawab देखा था। jo sawaal examples में नहीं था उसके आते ही, performance gir गई। lesson: अगर evaluation items prompt examples में ya corpus में dikhte हैं, to score capability का नहीं test की recall measured करता है।
 
-**example 3: set with no source anchors.** ek internal policy assistant 200 items pe evaluate kiya gaya, har ek ke liye sawaal aur reference answer, lekin answer kaunse clause ya document par depend karta hai woh koi field nahi tha. policy revised hui to system woh items fail hone laga jo ab sahi the — kyoki eval ab bhi old wording expect kar rahi thi. system regressed hua ya set stale ho gayi kisi ko nahi pata chala, kyoki re-verify ke liye koi source anchor nahi tha. lesson: source anchors nahi wale questions ka set maintain nahi kiya ja sakta; sirf uske baare mein argument kiya ja sakta hai.
+**example 3: set with no source anchors.** एक internal policy assistant 200 items पर evaluate किया गया, har एक के लिए sawaal और reference answer, लेकिन answer कौन से clause ya document पर depend करता है वह कोई field नहीं था। policy revised हुई to system वह items fail होने लगा jo अब सही the — kyoki eval अब भी old wording expect कर रही थी। system regressed हुआ ya set stale ho गई किसी को नहीं pata चला, kyoki re-verify के लिए कोई source anchor नहीं था। lesson: source anchors नहीं वाले questions का set maintain नहीं किया जा सकता; सिर्फ़ उसके baare में argument किया जा सकता है।
 
-teenon mein pattern: failure missing metric ya bad model nahi tha. ek aisi set thi jo intended use ke against design nahi hui thi — woh aasaan measure kiya ja sakne waale cheez measured kar rahi thi, aur business ka risk tha waha gap paya gaya.
+teenon में pattern: failure missing metric ya bad model नहीं था। एक aisi set थी jo intended use के against design नहीं हुई थी — वह aasaan measure किया जा sakne waale cheez measured कर रही थी, और business का risk था waha gap paya गया।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "evaluation यहाँ असली में क्या कर रहा है? हम model outputs测量 कर रहे हैं — यह केवल accuracy ही तो नहीं है?" | Opening ke baad — "intended use test ki specification" se pehle | alt 1: analogy |
-| 2 | "refusal cases nahi dalne se fail hui evaluation set ka real example dikha sakte ho?" | "failure se set badhana" ke baad — "ek score kya nahi bata sakta" se pehle | alt 2: examples |
+| 1 | "evaluation यहाँ असली में क्या कर रहा है? हम model outputsमापना कर रहे हैं — यह केवल accuracy ही तो नहीं है?" | Opening के बाद — "intended use test की specification" से पहले | alt 1: analogy |
+| 2 | "refusal cases नहीं dalne से fail हुई evaluation set का real example dikha सकते ho?" | "failure से set badhana" के बाद — "एक score क्या नहीं bata सकता" से पहले | alt 2: examples |
 
 ---
 

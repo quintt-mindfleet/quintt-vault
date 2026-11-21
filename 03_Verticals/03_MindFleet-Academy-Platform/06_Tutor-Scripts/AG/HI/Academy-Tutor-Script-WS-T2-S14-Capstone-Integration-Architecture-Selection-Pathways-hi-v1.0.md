@@ -16,9 +16,9 @@ created: 2026-11-08
 
 # Tutor Script — WS-T2-S14: Capstone Integration Architecture & Selection Pathways (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 14 concepts ko conversational voice tutor script — sabhi Tier 2 learnings ko ek coherent capstone artefact mein kaise integrate karna hai, aur aapke deployment context ke liye sahi architecture kaise select karna hai.
+> **यह स्क्रिपट क्या करता है:** Session 14 concepts को conversational voice tutor script — sabhi Tier 2 learnings को एक coherent capstone artefact में कैसे integrate करना है, और आपके deployment context के लिए सही architecture कैसे select करना है।
 >
-> **उपयोग विधि:** Main script primary teaching hai. Alternatives specific branching points par triggered hoti hain.
+> **उपयोग विधि:** Main script primary teaching है। Alternatives specific branching points पर triggered होती हैं।
 
 ---
 
@@ -26,145 +26,145 @@ created: 2026-11-08
 
 ### शुरुआत — From Sessions to Artefact
 
-Aap barso Tier 2 sessions pura kar liye hain — Quintuple Persona Mesh, Governance Cycle, Protocol Stack, Periodic Table, OWASP, NIST AI RMF, EU AI Act, Indian AI Governance, Autonomous Enterprise, Data Governance, DPDP Act, RBI Master Direction, aur IRDAI Guidelines. Har session ek framework, ek case study, aur ek capstone contribution sikhaya.
+Aap barso Tier 2 sessions pura कर लिए हैं — Quintuple Persona Mesh, Governance Cycle, Protocol Stack, Periodic Table, O W A S P, N I S T A I R M F, E U A I Act, Indian A I Governance, Autonomous Enterprise, Data Governance, D P D P Act, R B I Master Direction, और I R D A I Guidelines. Har session एक framework, एक case study, और एक capstone contribution sikhaya.
 
-Ab integrate karne ka waqt hai. Yeh session yeh sikhayega ki in sabhi ko ek coherent capstone artefact — the V2 Governance Architecture Specification — mein kaise compose karna hai. Aap integration architecture, selection pathways, aur aapke deployment context ke liye sahi frameworks combination kaise choose karte hain yeh seekhoge.
+अब integrate करने का waqt है। यह session यह sikhayega की in sabhi को एक coherent capstone artefact — the V2 Governance Architecture Specification — में कैसे compose करना है। Aap integration architecture, selection pathways, और आपके deployment context के लिए सही frameworks combination कैसे choose करते हैं यह seekhoge.
 
-Capstone ek test nahi hai. Yeh ek build hai — ek operational artefact jo aapke ability ko demonstrate karta hai — ek real deployment context ke liye Governance-First AI architecture compose karne ki.
+Capstone एक test नहीं है। यह एक build है — एक operational artefact jo आपके ability को demonstrate करता है — एक real deployment context के लिए Governance-First A I architecture compose करने की।
 
 ### The Capstone Architecture — Five Layers
 
-V2 Governance Architecture Specification paanch layers mein structured hai:
+V2 Governance Architecture Specification पाँच layers में structured है:
 
-**Layer 1 — Risk Classification (Periodic Table):** Aapke deployment context ka complete 40-risk matrix. Har risk category, severity, aur likelihood ke saath classified. Teen highest-priority risks identified.
+**Layer 1 — Risk Classification (Periodic Table):** आपके deployment context का complete 40-risk matrix. Har risk category, severity, और likelihood के साथ classified. तीन highest-priority risks identified.
 
-**Layer 2 — Governance Cycle Implementation:** Aapke deployment ki AI lifecycle mein mapped five-stage Governance Cycle. Har stage human oversight gate aur operational indicator ke saath. Ek cross-stage hook aur ek Stage 5 mechanism specified.
+**Layer 2 — Governance Cycle Implementation:** आपके deployment की A I lifecycle में mapped five-stage Governance Cycle. Har stage human oversight gate और operational indicator के साथ। एक cross-stage hook और एक Stage 5 mechanism specified.
 
-**Layer 3 — Protocol Stack Composition:** Aapke deployment ka protocol stack. Paanch protocol classes specified. Har class se protocols selected (QS-native, external, ya custom). Har interaction point par validation mechanisms.
+**Layer 3 — Protocol Stack Composition:** आपके deployment का protocol stack. पाँच protocol classes specified. Har class से protocols selected (QS-native, external, ya custom). Har interaction point पर validation mechanisms.
 
-**Layer 4 — Persona Mesh Specification:** Aapke deployment ke 5 classes aur 13 personas. Har persona ke liye Authority bounds specified (autonomous, approval-required, outside bounds, escalation). Mesh interaction patterns defined.
+**Layer 4 — Persona Mesh Specification:** आपके deployment के 5 classes और 13 personas. Har persona के लिए Authority bounds specified (autonomous, approval-required, outside bounds, escalation). Mesh interaction patterns defined.
 
-**Layer 5 — Regulatory Compliance Map:** Aapke deployment context ka regulatory landscape. NIST AI RMF alignment, EU AI Act classification, DPDP Act compliance, sectoral regulator requirements. Teen highest-priority gaps identified.
+**Layer 5 — Regulatory Compliance Map:** आपके deployment context का regulatory landscape. N I S T A I R M F alignment, E U A I Act classification, D P D P Act compliance, sectoral regulator requirements. तीन highest-priority gaps identified.
 
 ### The Integration Architecture
 
-Paanch layers independent nahi hain. Yeh interact aur ek dusre par depend karte hain:
+पाँच layers independent नहीं हैं। यह interact और एक dusre पर depend करते हैं:
 
-**Risk Classification feeds Governance Cycle:** Periodic Table ki risk classification Governance Cycle ka action class har action ke liye determine karti hai. S4-S5 risks Class 4-5 governance (human approval, multi-party) trigger karti hain. S1-S2 risks Class 1-2 governance (autonomous, standard) trigger karti hain.
+**Risk Classification feeds Governance Cycle:** Periodic Table की risk classification Governance Cycle का action class har action के लिए determine करती है। S4-S5 risks Class 4-5 governance (human approval, multi-party) trigger करती हैं। S1-S2 risks Class 1-2 governance (autonomous, standard) trigger करती हैं।
 
-**Governance Cycle feeds Protocol Stack:** Governance Cycle ki stages yeh determine karti hain ki kaun se protocols use hote hain. Stage 2 (Approve) AGORA negotiation use karti hai. Stage 3 (Execute & Monitor) ACP execution use karti hai FCP synchronization ke saath. Stage 4 (Audit) audit trails ke liye A2A communication use karti hai.
+**Governance Cycle feeds Protocol Stack:** Governance Cycle की stages यह determine करती हैं की कौन से protocols use होते हैं। Stage 2 (Approve) AGORA negotiation use करती है। Stage 3 (Execute & Monitor) ACP execution use करती है FCP synchronization के साथ। Stage 4 (Audit) audit trails के लिए A2A communication use करती है।
 
-**Protocol Stack feeds Persona Mesh:** Protocols yeh define karte hain ki personas kaise interact karti hain. A2A persona-to-persona communication enable karti hai. TAP persona authority bounds define karti hai. AGORA cross-persona negotiation manage karti hai.
+**Protocol Stack feeds Persona Mesh:** Protocols यह define करते हैं की personas कैसे interact करती हैं। A2A persona-to-persona communication enable करती है। TAP persona authority bounds define करती है। AGORA cross-persona negotiation manage करती है।
 
-**Persona Mesh feeds Regulatory Compliance:** Persona mesh ki authority bounds human oversight ke liye regulatory requirements satisfy karti hain. Mesh ki audit trails transparency requirements satisfy karti hain. Mesh ki data isolation data protection requirements satisfy karti hain.
+**Persona Mesh feeds Regulatory Compliance:** Persona mesh की authority bounds human oversight के लिए regulatory requirements satisfy करती हैं। Mesh की audit trails transparency requirements satisfy करती हैं। Mesh की data isolation data protection requirements satisfy करती हैं।
 
-**Regulatory Compliance feeds Risk Classification:** Regulatory requirements yeh determine karti hain ki kaun se risks material hain. EU AI Act aapke deployment ko high-risk classify karti hai toh, aapke Periodic Table S4-S5 risks ko present classify karna chahiye.
+**Regulatory Compliance feeds Risk Classification:** Regulatory requirements यह determine करती हैं की कौन से risks material हैं। E U A I Act आपके deployment को high-risk classify करती है तो, आपके Periodic Table S4-S5 risks को present classify करना चाहिए।
 
-Tier 2 graduate ki discipline: paanch layers ko ek integrated system ke roop mein implement karo, paanch alag documents nahi. Layers interact karte hain — ek layer mein weakness dusre layers mein vulnerabilities create karti hai.
+Tier 2 graduate की discipline: पाँच layers को एक integrated system के roop में implement करें, पाँच alag documents नहीं। Layers interact करते हैं — एक layer में weakness dusre layers में vulnerabilities create करती है।
 
 [BRANCH: "Which layer should I start with? Is there a specific order?"]
 → Alternative 1: Analogy
 
 ### Selection Pathways — Three Deployment Contexts
 
-Capstone architecture deployment context ke according adapt hoti hai. Teen common pathways:
+Capstone architecture deployment context के according adapt होती है। तीन common pathways:
 
-**Pathway 1 — Financial Services AI (Credit Scoring, Fraud Detection):**
+**Pathway 1 — Financial Services A I (Credit Scoring, Fraud Detection):**
 - Risk Classification: G-1, H-3, M-2 primary risks (S4-High)
-- Governance Cycle: Class 3-4 actions ke liye human-in-loop ke saath full five-stage implementation
-- Protocol Stack: AGORA negotiation ke liye, TAP authority ke liye, ACP execution ke liye
+- Governance Cycle: Class 3-4 actions के लिए human-in-loop के साथ full five-stage implementation
+- Protocol Stack: AGORA negotiation के लिए, TAP authority के लिए, ACP execution के लिए
 - Persona Mesh: Credit Scoring persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: RBI Master Direction, DPDP Act, NIST AI RMF, EU AI Act (if applicable)
+- Regulatory Compliance: R B I Master Direction, D P D P Act, N I S T A I R M F, E U A I Act (if applicable)
 
-**Pathway 2 — Insurance AI (Claims Processing, Underwriting):**
+**Pathway 2 — Insurance A I (Claims Processing, Underwriting):**
 - Risk Classification: G-1, E-2, M-6 primary risks (S4-S5)
-- Governance Cycle: Claims above threshold ke liye human-in-loop ke saath full five-stage implementation
-- Protocol Stack: AGORA negotiation ke liye, TAP authority ke liye, ACP execution ke liye, A2A cross-product coordination ke liye
+- Governance Cycle: Claims above threshold के लिए human-in-loop के साथ full five-stage implementation
+- Protocol Stack: AGORA negotiation के लिए, TAP authority के लिए, ACP execution के लिए, A2A cross-product coordination के लिए
 - Persona Mesh: Claims Adjudication persona (Class 2), Fraud Detection persona (Class 2), Human Review persona (Class 4)
-- Regulatory Compliance: IRDAI Guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: I R D A I Guidelines, D P D P Act, N I S T A I R M F
 
-**Pathway 3 — Education AI (Tutor System, Assessment):**
+**Pathway 3 — Education A I (Tutor System, Assessment):**
 - Risk Classification: E-1, E-2, E-3 primary risks (S4-S5)
-- Governance Cycle: Tutor abstention protocol ke saath full five-stage implementation
-- Protocol Stack: AGORA negotiation ke liye, TAP authority ke liye, ACP execution ke liye, MCP external context ke liye
+- Governance Cycle: Tutor abstention protocol के साथ full five-stage implementation
+- Protocol Stack: AGORA negotiation के लिए, TAP authority के लिए, ACP execution के लिए, M C P external context के लिए
 - Persona Mesh: Tutor persona (Class 1, restricted), Assessment persona (Class 2), Student Support persona (Class 2)
-- Regulatory Compliance: UGC guidelines, DPDP Act, NIST AI RMF
+- Regulatory Compliance: UGC guidelines, D P D P Act, N I S T A I R M F
 
 [BRANCH: "What if my deployment context doesn't fit any of these pathways?"]
 → Alternative 2: ELI5
 
-### Enterprise Case Study — NBFC Capstone Integration
+### Enterprise Case Study — N B F C Capstone Integration
 
-Ek ₹480 crore Indian NBFC AI credit scoring system deploy kiya. Iss deployment ka capstone architecture:
+एक 480 करोड़ रुपये Indian N B F C A I credit scoring system deploy किया। Iss deployment का capstone architecture:
 
 **Layer 1 — Risk Classification:**
-- G-1 (Biased Adjudication, S4): Primary risk — credit decisions mein demographic skew
-- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers AI recommendations ko rubber-stamping kar rahe the
+- G-1 (Biased Adjudication, S4): Primary risk — credit decisions में demographic skew
+- H-3 (Human Oversight Ineffectiveness, S4): Secondary risk — loan officers A I recommendations को rubber-stamping कर रहे the
 - M-2 (Training Data Poisoning, S4): Tertiary risk — third-party data vendor contamination
 
 **Layer 2 — Governance Cycle:**
-- Stage 1 (Draft): Credit decision draft risk classification, rationale, expected outcome ke saath
-- Stage 2 (Approve): ₹5 lakh se upar ke sabhi decisions ke liye human review gate (TAP Class 3)
-- Stage 3 (Execute & Monitor): Decision parameters ka real-time monitoring, bias metrics
-- Stage 4 (Audit): Decision patterns ka quarterly audit, bias metrics, override rates
+- Stage 1 (Draft): Credit decision draft risk classification, rationale, expected outcome के साथ
+- Stage 2 (Approve): 5 लाख रुपये से ऊपर के sabhi decisions के लिए human review gate (TAP Class 3)
+- Stage 3 (Execute & Monitor): Decision parameters का real-time monitoring, bias metrics
+- Stage 4 (Audit): Decision patterns का quarterly audit, bias metrics, override rates
 - Stage 5 (Learn): Pattern recognition, threshold calibration, persona memory update
 
 **Layer 3 — Protocol Stack:**
-- Negotiation: AGORA cross-persona negotiation ke liye (Credit Scoring ↔ Finance)
-- Authority: TAP tiered authority (₹5 lakh se kam ke liye Class 1 auto-approve, uske upar Class 3 human approval)
-- Execution: ACP autonomous credit decision execution ke liye
-- Communication: A2A persona-to-persona messages ke liye
-- Validation: Har interaction point par input validation, output validation, identity verification
+- Negotiation: AGORA cross-persona negotiation के लिए (Credit Scoring ↔ Finance)
+- Authority: TAP tiered authority (5 लाख रुपये से कम के लिए Class 1 auto-approve, उसके ऊपर Class 3 human approval)
+- Execution: ACP autonomous credit decision execution के लिए
+- Communication: A2A persona-to-persona messages के लिए
+- Validation: Har interaction point पर input validation, output validation, identity verification
 
 **Layer 4 — Persona Mesh:**
-- Credit Scoring persona (Class 2): Credit decisions draft karti hai, approval/rejection recommend karti hai
-- Finance persona (Class 2): Cost implications review karti hai, budget allocations approve karti hai
-- Fraud Detection persona (Class 2): Anomalous patterns detect karti hai, suspicious applications flag karti hai
-- Human Review persona (Class 4): ₹5 lakh se upar ke decisions approve/reject karti hai, AI recommendations override karti hai
+- Credit Scoring persona (Class 2): Credit decisions draft करती है, approval/rejection recommend करती है
+- Finance persona (Class 2): Cost implications review करती है, budget allocations approve करती है
+- Fraud Detection persona (Class 2): Anomalous patterns detect करती है, suspicious applications flag करती है
+- Human Review persona (Class 4): 5 लाख रुपये से ऊपर के decisions approve/reject करती है, A I recommendations override करती है
 
 **Layer 5 — Regulatory Compliance:**
-- RBI Master Direction on IT: IT governance, risk management, cybersecurity, business continuity
-- RBI Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
-- DPDP Act: Consent, purpose limitation, data minimisation, security safeguards
-- NIST AI RMF: GOVERN, MAP, MEASURE, MANAGE alignment
-- EU AI Act: High-risk classification, six core obligations (vendor compliance ke liye)
+- R B I Master Direction on I T: I T governance, risk management, cybersecurity, business continuity
+- R B I Digital Lending Guidelines: Transparency, human oversight, algorithmic accountability
+- D P D P Act: Consent, purpose limitation, data minimisation, security safeguards
+- N I S T A I R M F: GOVERN, MAP, MEASURE, MANAGE alignment
+- E U A I Act: High-risk classification, six core obligations (vendor compliance के लिए)
 
-Result: ek complete, integrated capstone artefact jo sabhi paanch layers ko simultaneously satisfy karti hai. NBFC ka capstone yeh demonstrate karta hai ki Governance-First AI architecture ek real deployment context ke liye compose kiya ja sakta hai.
+Result: एक complete, integrated capstone artefact jo sabhi पाँच layers को simultaneously satisfy करती है। N B F C का capstone यह demonstrate करता है की Governance-First A I architecture एक real deployment context के लिए compose किया जा सकता है।
 
 [BRANCH: "How do I know if my capstone is complete? What's the minimum viable artefact?"]
 → Alternative 3: Examples
 
 ### The Minimum Viable Capstone
 
-Minimum viable capstone artefact sabhi paanch layers ko address karna chahiye, lekin equal depth se nahi. Har layer ke liye minimum depth:
+Minimum viable capstone artefact sabhi पाँच layers को address करना चाहिए, लेकिन equal depth से नहीं। Har layer के लिए minimum depth:
 
-**Layer 1 — Risk Classification:** Periodic Table se aapke context ke liye top 5 risks identify karo. Severity aur likelihood classify karo. Har ek ke liye governance mechanism specify karo.
+**Layer 1 — Risk Classification:** Periodic Table से आपके context के लिए top 5 risks identify करें। Severity और likelihood classify करें। Har एक के लिए governance mechanism specify करें।
 
-**Layer 2 — Governance Cycle:** Paanch stages aapke AI lifecycle mein map karo. Har stage ke liye ek human oversight gate specify karo. Ek cross-stage hook identify karo.
+**Layer 2 — Governance Cycle:** पाँच stages आपके A I lifecycle में map करें। Har stage के लिए एक human oversight gate specify करें। एक cross-stage hook identify करें।
 
-**Layer 3 — Protocol Stack:** Aapke deployment kaun se protocol classes require karta hai identify karo. Har required class se ek protocol select karo. Ek validation mechanism specify karo.
+**Layer 3 — Protocol Stack:** आपके deployment कौन से protocol classes require करता है identify करें। Har required class से एक protocol select करें। एक validation mechanism specify करें।
 
-**Layer 4 — Persona Mesh:** Aapke deployment require karta hain personas identify karo (minimum 3). Har ek ke liye authority bounds specify karo. Ek mesh interaction pattern define karo.
+**Layer 4 — Persona Mesh:** आपके deployment require करता हैं personas identify करें (minimum 3). Har एक के लिए authority bounds specify करें। एक mesh interaction pattern define करें।
 
-**Layer 5 — Regulatory Compliance:** Aapke context par kaun se regulations apply karte hain identify karo (minimum 3). Har ek kaise satisfied hota hai specify karo. Ek compliance gap identify karo.
+**Layer 5 — Regulatory Compliance:** आपके context पर कौन से regulations apply करते हैं identify करें (minimum 3). Har एक कैसे satisfied होता है specify करें। एक compliance gap identify करें।
 
-Minimum viable capstone ek shortcut nahi hai — yeh ek foundation hai. Aap hamesha har layer par aur gehra ja sakte hain subsequent iterations mein. Discipline: minimum viable artefact se shuru karo, phir iterate karo.
+Minimum viable capstone एक shortcut नहीं है — यह एक foundation है। Aap hamesha har layer पर और gehra जा सकते हैं subsequent iterations में। Discipline: minimum viable artefact से shuru करें, phir iterate करें।
 
 ### Capstone Contribution — V2 Governance Architecture Specification
 
-Yeh session capstone integration session hai. Aapka V2 Governance Architecture Specification yeh entire course ka deliverable hai.
+यह session capstone integration session है। आपका V2 Governance Architecture Specification यह entire course का deliverable है।
 
-Aaj ka Hour 3 kaam: aapka V2 Governance Architecture Specification build karo. Sabhi paanch layers ke liye minimum viable capstone se shuru karo. Phir deeper analysis ke liye three highest-priority areas identify karo.
+Aaj का Hour 3 kaam: आपका V2 Governance Architecture Specification build करें। Sabhi पाँच layers के लिए minimum viable capstone से shuru करें। Phir deeper analysis के लिए three highest-priority areas identify करें।
 
-### முடிவு — Session 15 Se Pehle Sochna
+###  — Session 15 Se Pehle Sochna
 
-Session 15 Capstone Defence Protocol — aapke capstone artefact kaise present aur defend karna hai yeh sikhayega.
+Session 15 Capstone Defence Protocol — आपके capstone artefact कैसे present और defend करना है यह sikhayega.
 
-Aapke comprehension ke liye teen questions:
+आपके comprehension के लिए तीन questions:
 
-1. Capstone architecture kyun ek comprehensive document nahi balki paanch layers use karti hai?
-2. Paanch layers kaise interact karte hain — jab ek layer mein weakness dusre layers mein vulnerabilities create karti hai toh kya hota hai?
-3. Minimum viable capstone kyun ek shortcut nahi balki foundation hai?
+1. Capstone architecture क्यों एक comprehensive document नहीं बल्कि पाँच layers use करती है?
+2. पाँच layers कैसे interact करते हैं — jab एक layer में weakness dusre layers में vulnerabilities create करती है तो क्या होता है?
+3. Minimum viable capstone क्यों एक shortcut नहीं बल्कि foundation है?
 
 ---
 
@@ -174,45 +174,45 @@ Aapke comprehension ke liye teen questions:
 > **Purpose:** Recommended layer ordering samjhao.
 > **Duration:** ~2 min
 
-Ek ghar banane jaise socho. Aap roof se shuru nahi karte. Aap foundation se shuru karte hain. Phir walls. Phir plumbing aur electrical. Phir interior. Phir roof.
+एक ghar बनाने जैसे socho. Aap roof से shuru नहीं करते। Aap foundation से shuru करते हैं। Phir walls. Phir plumbing और electrical. Phir interior. Phir roof.
 
-Capstone layers wahi tarika kaam karte hain:
+Capstone layers wahi tarika kaam करते हैं:
 
-**Layer 1 (Risk Classification) se shuru karo.** Yeh foundation hai. Aap bina pata lagaye kaun se risks govern kar rahe hain governance design nahi kar sakte. Periodic Table risk vocabulary provide karti hai — aap uske saath build karne se pehle uske saath bolna seekhna hoga.
+**Layer 1 (Risk Classification) से shuru करें.** यह foundation है। Aap बिना pata lagaye कौन से risks govern कर रहे हैं governance design नहीं कर सकते। Periodic Table risk vocabulary provide करती है — aap उसके साथ build करने से पहले उसके साथ bolna सीखना होगा।
 
-**Phir Layer 2 (Governance Cycle).** Risks pata chalne par, aap governance process design karte hain. Governance Cycle yeh batati hai ki actions system mein kaise flow hote hain — Draft, Approve, Execute & Monitor, Audit, Learn. Layer 1 ki risk classification action classes aur oversight gates determine karti hai.
+**Phir Layer 2 (Governance Cycle).** Risks pata chalne पर, aap governance process design करते हैं। Governance Cycle यह बताती है की actions system में कैसे flow होते हैं — Draft, Approve, Execute & Monitor, Audit, Learn. Layer 1 की risk classification action classes और oversight gates determine करती है।
 
-**Phir Layer 3 (Protocol Stack).** Governance process hone par, aap technical implementation design karte hain. Protocol Stack yeh batati hai ki system governance kaise enforce karta hai — kaun se stages par kaun se protocols use hote hain, validation kaise kaam karta hai, authority kaise check hota hai.
+**Phir Layer 3 (Protocol Stack).** Governance process होने पर, aap technical implementation design करते हैं। Protocol Stack यह बताती है की system governance कैसे enforce करता है — कौन से stages पर कौन से protocols use होते हैं, validation कैसे kaam करता है, authority कैसे check होता है।
 
-**Phir Layer 4 (Persona Mesh).** Technical implementation hone par, aap actors design karte hain. Persona Mesh yeh batati hai ki agents kaun hain, unke paas kya authority hai, woh kaise interact karte hain.
+**Phir Layer 4 (Persona Mesh).** Technical implementation होने पर, aap actors design करते हैं। Persona Mesh यह बताती है की agents कौन हैं, उनके पास क्या authority है, वह कैसे interact करते हैं।
 
-**Phir Layer 5 (Regulatory Compliance).** Chaar layers hone par, aap compliance verify karte hain. Regulatory Compliance Map yeh batati hai ki kaun se regulations apply karte hain aur aapka architecture unhe kaise satisfy karta hai.
+**Phir Layer 5 (Regulatory Compliance).** चार layers होने पर, aap compliance verify करते हैं। Regulatory Compliance Map यह बताती है की कौन से regulations apply करते हैं और आपका architecture उन्हें कैसे satisfy करता है।
 
-Order matter karta hai kyunki har layer previous layer par depend karta hai. Aap bina governance stages jaane protocols design nahi kar sakte. Aap bina protocols jaane personas design nahi kar sakte. Aap bina architecture jaane compliance verify nahi kar sakte.
+Order matter करता है क्योंकि har layer previous layer पर depend करता है। Aap बिना governance stages jaane protocols design नहीं कर सकते। Aap बिना protocols jaane personas design नहीं कर सकते। Aap बिना architecture jaane compliance verify नहीं कर सकते।
 
-Discipline: foundation se shuru karo. Build up karo. Har layer agle layer ko support karta hai.
+Discipline: foundation से shuru करें। Build up करें। Har layer agle layer को support करता है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
 > **Trigger:** "What if my deployment context doesn't fit any of these pathways?"
-> **Purpose:** Any context ke liye capstone kaise adapt karna hai samjhao.
+> **Purpose:** Any context के लिए capstone कैसे adapt करना है samjhao.
 > **Duration:** ~2 min
 
-Okay, tohteen pathways examples hain — sirf options nahi. Framework koi bhi context mein adapt hota hai. Yeh kaise:
+Okay, tohteen pathways examples हैं — सिर्फ़ options नहीं। Framework कोई भी context में adapt होता है। यह कैसे:
 
-**Step 1 — Aapke context ki characteristics identify karo.** Aap kis sector mein hain? Kaun si AI capabilities aap deploy kar rahe hain? Kaun sa data aap process kar rahe hain? Kaun si regulations apply karti hain?
+**Step 1 — आपके context की characteristics identify करें.** Aap kis sector में हैं? कौन si A I capabilities aap deploy कर रहे हैं? कौन sa data aap process कर रहे हैं? कौन si regulations apply करती हैं?
 
-**Step 2 — Aapke context ko frameworks mein map karo.** Periodic Table ka use karke yeh identify karo ki kaun se risks relevant hain. Governance Cycle ka use karke governance process design karo. Protocol Stack ka use karke technical implementation design karo. Persona Mesh ka use karke actors design karo. Regulatory Compliance Map ka use karke applicable regulations identify karo.
+**Step 2 — आपके context को frameworks में map करें.** Periodic Table का use karke यह identify करें की कौन से risks relevant हैं। Governance Cycle का use karke governance process design करें। Protocol Stack का use karke technical implementation design करें। Persona Mesh का use karke actors design करें। Regulatory Compliance Map का use karke applicable regulations identify करें।
 
-**Step 3 — Adapt karo, copy nahi karo.** Teen pathways examples hain, templates nahi. Agar aap healthcare mein AI deploy kar rahe hain, toh aapke primary risks financial services se alag hain — lekin framework wahi hai. Agar aap manufacturing mein AI deploy kar rahe hain, toh aapke personas alag hain — lekin Protocol Stack wahi hai.
+**Step 3 — Adapt करें, copy नहीं करें.** तीन pathways examples हैं, templates नहीं। अगर aap healthcare में A I deploy कर रहे हैं, तो आपके primary risks financial services से alag हैं — लेकिन framework wahi है। अगर aap manufacturing में A I deploy कर रहे हैं, तो आपके personas alag हैं — लेकिन Protocol Stack wahi है।
 
-**Step 4 — Fit ko validate karo.** Aapke aap se poochhna: yeh architecture mere context ke specific risks ko address karta hai? Woh applicable regulations ko satisfy karta hai? Woh governance principles ko implement karta hai? Agar haan, toh fit achha hai. Agar nahi, toh iterate karo.
+**Step 4 — Fit को validate करें.** आपके aap से poochhna: यह architecture मेरे context के specific risks को address करता है? वह applicable regulations को satisfy करता है? वह governance principles को implement करता है? अगर haan, तो fit achha है। अगर नहीं, तो iterate करें।
 
-Key insight: Quintuple framework modular hai. Periodic Table, Governance Cycle, Protocol Stack, Persona Mesh, aur Regulatory Compliance Map mukhtalif components hain jo ek coherent architecture mein compose hote hain. Aap paanchon ka use kar sakte hain, ya aapke context ke liye adapt kar sakte hain.
+Key insight: Quintuple framework modular है। Periodic Table, Governance Cycle, Protocol Stack, Persona Mesh, और Regulatory Compliance Map mukhtalif components हैं jo एक coherent architecture में compose होते हैं। Aap paanchon का use कर सकते हैं, ya आपके context के लिए adapt कर सकते हैं।
 
-Tier 2 graduate ki discipline: aapke context ko pathway mein force nahi karo. Framework ko aapke context ke liye adapt karo. Framework ek tool hai, constraint nahi hai.
+Tier 2 graduate की discipline: आपके context को pathway में force नहीं करें। Framework को आपके context के लिए adapt करें। Framework एक tool है, constraint नहीं है।
 
 ---
 
@@ -222,14 +222,14 @@ Tier 2 graduate ki discipline: aapke context ko pathway mein force nahi karo. Fr
 > **Purpose:** Minimum viable capstone criteria samjhao.
 > **Duration:** ~2 min
 
-Capstone pura hota hai jab yeh sabhi paanch layers ko minimum depth par satisfy karta hai. Har layer ke liye "minimum depth" ka matlab hai, concrete example ke saath:
+Capstone pura होता है jab यह sabhi पाँच layers को minimum depth पर satisfy करता है। Har layer के लिए "minimum depth" का मतलब है, concrete example के साथ:
 
 **Layer 1 — Risk Classification (Minimum):**
-- Periodic Table se aapke context ke liye top 5 risks identify karo.
-- Severity aur likelihood classify karo.
-- Har ek ke liye governance mechanism specify karo.
+- Periodic Table से आपके context के लिए top 5 risks identify करें।
+- Severity और likelihood classify करें।
+- Har एक के लिए governance mechanism specify करें।
 
-*Example:* NBFC credit scoring deployment ke liye:
+*Example:* N B F C credit scoring deployment के लिए:
 1. G-1 (Biased Adjudication, S4) — governance: human review gates, bias testing
 2. H-3 (Human Oversight Ineffectiveness, S4) — governance: mandatory documented review
 3. M-2 (Training Data Poisoning, S4) — governance: data pipeline forensics
@@ -237,34 +237,34 @@ Capstone pura hota hai jab yeh sabhi paanch layers ko minimum depth par satisfy 
 5. E-2 (Cross-Tenant Data Leakage, S5) — governance: database-level tenant isolation
 
 **Layer 2 — Governance Cycle (Minimum):**
-- Paanch stages aapke AI lifecycle mein map karo.
-- Har stage ke liye ek human oversight gate specify karo.
-- Ek cross-stage hook identify karo.
+- पाँच stages आपके A I lifecycle में map करें।
+- Har stage के लिए एक human oversight gate specify करें।
+- एक cross-stage hook identify करें।
 
-*Example:* Stage 2 gate = ₹5 lakh se upar ke credit decisions ke liye human approval. Cross-stage hook = Stage 4 audit findings Stage 5 learning mein feed karti hain, jo Stage 1 draft quality update karta hai.
+*Example:* Stage 2 gate = 5 लाख रुपये से ऊपर के credit decisions के लिए human approval. Cross-stage hook = Stage 4 audit findings Stage 5 learning में feed करती हैं, jo Stage 1 draft quality update करता है।
 
 **Layer 3 — Protocol Stack (Minimum):**
-- Aapke deployment kaun se protocol classes require karta hai identify karo.
-- Har required class se ek protocol select karo.
-- Ek validation mechanism specify karo.
+- आपके deployment कौन से protocol classes require करता है identify करें।
+- Har required class से एक protocol select करें।
+- एक validation mechanism specify करें।
 
-*Example:* Required classes: Negotiation (AGORA), Authority (TAP), Execution (ACP). Validation: har A2A message par input validation — identity verification, message structure validation.
+*Example:* Required classes: Negotiation (AGORA), Authority (TAP), Execution (ACP). Validation: har A2A message पर input validation — identity verification, message structure validation.
 
 **Layer 4 — Persona Mesh (Minimum):**
-- Personas identify karo (minimum 3).
-- Har ek ke liye authority bounds specify karo.
-- Ek mesh interaction pattern define karo.
+- Personas identify करें (minimum 3).
+- Har एक के लिए authority bounds specify करें।
+- एक mesh interaction pattern define करें।
 
-*Example:* Credit Scoring persona (Class 2, decisions draft karta hai), Human Review persona (Class 4, ₹5 lakh se upar approves/rejects karta hai), Finance persona (Class 2, budget implications review karta hai). Interaction: Credit Scoring drafts → Finance reviews → Human Review approves (₹5 lakh se upar hone par).
+*Example:* Credit Scoring persona (Class 2, decisions draft करता है), Human Review persona (Class 4, 5 लाख रुपये से ऊपर approves/rejects करता है), Finance persona (Class 2, budget implications review करता है). Interaction: Credit Scoring drafts → Finance reviews → Human Review approves (5 लाख रुपये से ऊपर होने पर).
 
 **Layer 5 — Regulatory Compliance (Minimum):**
-- Kaun si regulations apply karti hain identify karo (minimum 3).
-- Har ek kaise satisfied hoti hai specify karo.
-- Ek compliance gap identify karo.
+- कौन si regulations apply करती हैं identify करें (minimum 3).
+- Har एक कैसे satisfied होती है specify करें।
+- एक compliance gap identify करें।
 
-*Example:* RBI Master Direction (IT governance framework ke through satisfied), DPDP Act (consent management aur data minimisation ke through satisfied), NIST AI RMF (GOVERN-MAP-MEASURE-MANAGE alignment ke through satisfied). Gap: EU AI Act conformity assessment abhi tak pura nahi hua hai.
+*Example:* R B I Master Direction (I T governance framework के through satisfied), D P D P Act (consent management और data minimisation के through satisfied), N I S T A I R M F (GOVERN-MAP-MEASURE-MANAGE alignment के through satisfied). Gap: E U A I Act conformity assessment abhi तक pura नहीं हुआ है।
 
-Agar aapka capstone sabhi paanch layers ko is minimum depth par address karta hai, toh woh pura hai. Aap hamesha aur gehra ja sakte hain — lekin minimum viable artefact ek solid foundation hai.
+अगर आपका capstone sabhi पाँच layers को is minimum depth पर address करता है, तो वह pura है। Aap hamesha और gehra जा सकते हैं — लेकिन minimum viable artefact एक solid foundation है।
 
 ---
 
@@ -272,9 +272,9 @@ Agar aapka capstone sabhi paanch layers ko is minimum depth par address karta ha
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Which layer should I start with? Is there a specific order?" | "Integration Architecture" ke baad — "Selection Pathways" se pehle | Alt 1: Analogy |
-| 2 | "What if my deployment context doesn't fit any of these pathways?" | "Selection Pathways" ke baad — "Enterprise Case Study" se pehle | Alt 2: ELI5 |
-| 3 | "How do I know if my capstone is complete? What's the minimum viable artefact?" | "Enterprise Case Study" ke baad — "Minimum Viable Capstone" se pehle | Alt 3: Examples |
+| 1 | "Which layer should I start with? Is there a specific order?" | "Integration Architecture" के बाद — "Selection Pathways" से पहले | Alt 1: Analogy |
+| 2 | "What if my deployment context doesn't fit any of these pathways?" | "Selection Pathways" के बाद — "Enterprise Case Study" से पहले | Alt 2: ELI5 |
+| 3 | "How do I know if my capstone is complete? What's the minimum viable artefact?" | "Enterprise Case Study" के बाद — "Minimum Viable Capstone" से पहले | Alt 3: Examples |
 
 ---
 
@@ -282,4 +282,4 @@ Agar aapka capstone sabhi paanch layers ko is minimum depth par address karta ha
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

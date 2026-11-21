@@ -1,5 +1,5 @@
 ---
-title: FDE-F3.2.1 — Boundaries and Deployment Shape — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F3.2.1 — Boundaries and Deployment Shape — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F3.2.1
 strand: F3
 strand_title: "Enterprise Integration and Architecture"
@@ -14,176 +14,175 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F3.2.1: boundaries aur deployment shape
+# ट्यूटर स्प्ट — F D E-F3.2.1: boundaries aur deployment shape
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F3, Unit 7, Lesson 1 — boundaries aur deployment shape padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F3, Unit 7, Lesson 1 — boundaries और deployment shape padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है। 
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है. वैकल्पिक स्คริप्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए. कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं.
-
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं। 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — ek box lekhi "Cloud"
 
-ek solutions architect ek design enterprise customer ke liye present karta hai. yeh clean hai: ek API, ek model gateway, ek vector store, ek database, ek object store. unke beech arrows hain — sab horizontal, sab symmetric. customer ke security lead use thoda time tak dekhta hai, aur ek sawaal poochta hai.
+एक solutions architect एक design enterprise customer के लिए present करता है। यह clean है: एक A P I, एक model gateway, एक vector store, एक database, एक object store. उनके बीच arrows हैं — sab horizontal, sab symmetric. customer के security lead use थोड़ा time तक देखता है, और एक sawaal poochta है।
 
-*vector store kaunse region mein hai?*
+*vector store कौन से region में है?*
 
-architect jawab deta hai. aur jawab — ek hi word — design ko consideration se hata deta hai, kyunki embedding store customer ke internal handbook ka chunked text hold karta hai, aur customer ke counsel ne yeh rule kiya hai ki handbook ka content India ke baahar process nahi ho sakta. diagram mein kuch bhi galat nahi tha. usmein kuch bhi false nahi tha. woh simply woh ek cheez nahi boli jis par deal chali thi.
+architect jawab देता है। और jawab — एक ही word — design को consideration से hata देता है, क्योंकि embedding store customer के internal handbook का chunked text hold करता है, और customer के counsel ne यह rule किया है की handbook का content India के baahar process नहीं ho सकता। diagram में कुछ भी गलत नहीं था। उसमें कुछ भी false नहीं था। वह simply वह एक cheez नहीं boli jis पर deal chali थी।
 
-architect agle week us constraint ko surround karke re-architect karta hai, jo meeting se pehle known tha, aur jo afternoon ka cost karta tha agar yeh drawing pe hota.
+architect agle week us constraint को surround karke re-architect करता है, jo meeting से पहले known था, और jo afternoon का cost करता था अगर यह drawing पर होता।
 
-us week mein do lessons chhup gai. pehla: ek deployment diagram components ki picture nahi hai. yeh jurisdiction, failure aur cost ke baare mein statement hai. region, tenancy model, managed vs owned — yeh architecture ke operational footnotes nahi hain. yeh architecture ki properties hain, aur yeh properties hain jispe baad mein change karna sabse expensive hai. doosra: boundary free nahi hai. diagram mein har line contract, deploy, credential, monitor aur runbook thi. architect paanch boxes kheecha kyunki paanch boxes modern system lag rahe the. koi nahi pooch raha tha ki chautha aur paanchwa ka kya cost hai.
+us week में do lessons chhup gai. pehla: एक deployment diagram components की picture नहीं है। यह jurisdiction, failure और cost के baare में statement है। region, tenancy model, managed vs owned — यह architecture के operational footnotes नहीं हैं। यह architecture की properties हैं, और यह properties हैं jispe बाद में change करना सबसे expensive है। doosra: boundary free नहीं है। diagram में har line contract, deploy, credential, monitor और runbook थी। architect पाँच boxes kheecha क्योंकि पाँच boxes modern system lag रहे the. कोई नहीं pooch रहा था की chautha और paanchwa का क्या cost है।
 
 [BRANCH: "kya main kabhi monolith chun sakta hoon? Sab kuch jo main padhta hoon microservices modern jawab batate hain."]
 → वैकल्पिक 1: analogy
 
 ### boundary ka kaam kya hai
 
-do parts ke beech ek boundary — module seam, process split, network hop — exactly chaar cheez leta hai. Kuch aur nahi.
+do parts के बीच एक boundary — module seam, process split, network hop — exactly चार cheez लेता है। कुछ और नहीं।
 
-| Force | boundary aapko yeh dilayi | visible kya ban ke |
+| Force | boundary आपको यह dilayi | visible क्या ban के |
 |---|---|---|
-| **Independent change** | dusre side ko bina deploy liye ek side ship karna | release cadence |
-| **Independent scaling** | capacity unhi part mein add karna jon chahiye | cost curve shape |
-| **Independent failure** | fault contain karna taki woh baaki system ko gira nahi sakta | blast radius |
-| **Independent ownership** | team ko ek cheez dena jon woh end-to-end own kar sake | team structure |
+| **Independent change** | dusre side को बिना deploy लिए एक side ship करना | release cadence |
+| **Independent scaling** | capacity unhi part में add करना jon चाहिए | cost curve shape |
+| **Independent failure** | fault contain करना taki वह baaki system को gira नहीं सकता | blast radius |
+| **Independent ownership** | team को एक cheez देना jon वह end-to-end own कर sake | team structure |
 
-agar proposed boundary mein chaaro apply nahi karte, toh boundary ek cost hai return nahi. aur cost chota ya one-off nahi hai: ek versioned contract jo hamesha maintain karna hai, ek deploy jo sequence aur rollback karna hai, ek credential aur trust decision, ek network hop jo timeout ya fail ho sakta hai, monitor, alert, runbook, aur doosri side ke data ke disagree karne ke liye jagah.
+अगर proposed boundary में chaaro apply नहीं करते, तो boundary एक cost है return नहीं। और cost chota ya one-off नहीं है: एक versioned contract jo hamesha maintain करना है, एक deploy jo sequence और rollback करना है, एक credential और trust decision, एक network hop jo timeout ya fail ho सकता है, monitor, alert, runbook, और doosri side के data के disagree करने के लिए जगह।
 
-2026 mein correct default aaj bhi enforced internal seams wala modular monolith hai — aur "should this be a service?" ke sawaal ka correct jawab hai "prove karo ki chaaro forces mein koi ek apply karta hai, aur dikhao aap kaunsa cost accept kar rahe ho."
+2026 में correct default aaj भी enforced internal seams वाला modular monolith है — और "should this be a service?" के sawaal का correct jawab है "prove करें की chaaro forces में कोई एक apply करता है, और dikhao aap कौन सा cost accept कर रहे ho."
 
 ### woh decomposition criterion jo survive kare
 
-1972 ka argument aaj bhi hold karta hai: decompose karo woh chiz ke aadhar par jo change ho sakta hai, aur use ek interface ke peeche chhodo. Not by what the code does, not by noun, not by layer. Yeh ek service boundary test deta hai jo fashion se bada hai:
+1972 का argument aaj भी hold करता है: decompose करें वह chiz के aadhar पर jo change ho सकता है, और use एक interface के पीछे chhodo. Not by what the code does, not by noun, not by layer. यह एक service boundary test देता है jo fashion से बड़ा है:
 
-> **Boundary isi jagah lakhi jab doosre side pe change ka rate differ karta hai.**
+> **Boundary isi जगह lakhi jab doosre side पर change का rate differ करता है.**
 
-ek pricing engine jo mahine mein change hota hai aur ek content pipeline jo quarterly change hota hai, alag ho sakte hain — kyunki woh different nouns hain nahi, kyunki unko coupling karna har pricing tweak ko pipeline release se niptata hai. do cheez jo hamesha saath change hoti hain, together belong karti hain, chahe woh kitni different dikhe.
+एक pricing engine jo mahine में change होता है और एक content pipeline jo quarterly change होता है, alag ho सकते हैं — क्योंकि वह different nouns हैं नहीं, क्योंकि unko coupling करना har pricing tweak को pipeline release से niptata है। do cheez jo hamesha साथ change होती हैं, together belong करती हैं, chahe वह kitni different dikhe.
 
-| Shape | enforced seams | change ka cost | failure domain | Right when |
+| Shape | enforced seams | change का cost | failure domain | Right when |
 |---|---|---|---|---|
-| **Monolith** | koi nahi, sirf discipline | whole deploy | whole system | ek team, ek change ka rate, early |
-| **Modular monolith** | module boundaries, CI mein checked | whole deploy, localised blast | whole system | multiple rates of change, ek deployable |
-| **Services** | network + contract | localised deploy | per service | chaaro forces genuine roop mein present |
+| **Monolith** | कोई नहीं, सिर्फ़ discipline | whole deploy | whole system | एक team, एक change का rate, early |
+| **Modular monolith** | module boundaries, CI में checked | whole deploy, localised blast | whole system | multiple rates of change, एक deployable |
+| **Services** | network + contract | localised deploy | per service | chaaro forces genuine roop में present |
 
-middle row woh hai jisme jaadatar teams rehna chahiye aur jaadatar teams skip karte hain, kyunki yeh module boundaries enforce karne ka unglamorous kaam chahiye — import linters, CI mein dependency rules, ek rule ki module A module B ki tables mein reach nahi kar sakta. yeh enforcement hi poora value hai. ek "modular monolith" jisme modules freely import karte hain, woh ek monolith hai jo lafz pe coat pehna hua hai.
+middle row वह है jisme jaadatar teams rehna चाहिए और jaadatar teams skip करते हैं, क्योंकि यह module boundaries enforce करने का unglamorous kaam चाहिए — import linters, CI में dependency rules, एक rule की module A module B की tables में reach नहीं कर सकता। यह enforcement ही पूरा value है। एक "modular monolith" jisme modules freely import करते हैं, वह एक monolith है jo lafz पर coat pehna हुआ है।
 
 ### distributed-data tax
 
-ek consequence ko apna paragraph chahiye, kyunki yeh surprise mein aata hai. Jaise hi aap ek transaction ko do boundaries mein split karte ho, aap database ki atomicity lose kar dete ho aur use haath se replace karna padta hai — sagas, compensations, outboxes, reconciliation jobs. ek distributed system ek system hai jisme woh component ka failure jo aapne kabhi nahi suna tha, aapki ek feature ko break kar sakta hai. uske liye accept karne se pehle, boundary ko kuch buy karna chahiye jo uske worth hai — aur honest accounting usually batati hai ki ek ya do well-placed boundaries jaadatar value le aate hain, jabki chautha aur paanchwa fail modes dalte hain aur koi capability nahi.
+एक consequence को अपना paragraph चाहिए, क्योंकि यह surprise में आता है। जैसे ही aap एक transaction को do boundaries में split करते ho, aap database की atomicity lose कर देते ho और use haath से replace करना padta है — sagas, compensations, outboxes, reconciliation jobs. एक distributed system एक system है jisme वह component का failure jo aapne kabhi नहीं suna था, आपकी एक feature को break कर सकता है। उसके लिए accept करने से पहले, boundary को कुछ buy करना चाहिए jo उसके worth है — और honest accounting usually बताती है की एक ya do well-placed boundaries jaadatar value le आते हैं, jabki chautha और paanchwa fail modes dalte हैं और कोई capability नहीं।
 
 ### deployment shape aur region decision
 
-"Deployment" ek hi act lagta hai. yeh decisions ka bundle hai, aur har ek ka ek architectural consequence hai:
+"Deployment" एक ही act लगता है। यह decisions का bundle है, और har एक का एक architectural consequence है:
 
-| Decision | options | choice ka consequence |
+| Decision | options | choice का consequence |
 |---|---|---|
-| **Where** | region, on-premise, customer VPC, edge | jurisdiction, latency, kaunsa control aap kar sakte hain aur nahi |
+| **Where** | region, on-premise, customer VPC, edge | jurisdiction, latency, कौन सा control aap कर सकते हैं और नहीं |
 | **Tenancy** | shared schema, schema-per-tenant, database-per-tenant, instance-per-tenant | isolation strength, per-customer cost, migration complexity |
-| **Statefulness** | stateless processes, ya state machine pe bound | aap horizontally scale kar sakte hain ya nahi, restart ka kaam kho deta hai ya nahi |
-| **Ownership** | managed service, ya self-hosted | kaun paged hota hai, kaun patch karta hai, kaunsa inspect kar sakte hain |
-| **Environment** | local, staging, production — aur yeh kaise differ karte hain | staging production predict karta hai ya nahi |
+| **Statefulness** | stateless processes, ya state machine पर bound | aap horizontally scale कर सकते हैं ya नहीं, restart का kaam kho देता है ya नहीं |
+| **Ownership** | managed service, ya self-hosted | कौन paged होता है, कौन patch करता है, कौन सा inspect कर सकते हैं |
+| **Environment** | local, staging, production — और यह कैसे differ करते हैं | staging production predict करता है ya नहीं |
 
-har row ek decision hai jo kisi ne baad mein reverse karna chahiye, aur reversal ka cost bahut vary karta hai. region data jaane ke baad nearly immovable hai. tenancy badhane ke liye baad mein very expensive hai.
+har row एक decision है jo किसी ne बाद में reverse करना चाहिए, और reversal का cost बहुत vary करता है। region data jaane के बाद nearly immovable है। tenancy badhane के लिए बाद में very expensive है।
 
-Region ek compliance decision hai, deploy time pe frozen. data classes routing obligations lekar aati hain — payment system data sirf India mein stored, personal data negative-list regime ke under transfer. yeh obligations code mein nahi dikhte. yeh *kahan deploy karte hain* mein dikhte hain, aur yeh satisfy ya violate hoti hai ek resource provisioned hone ke samay.
+Region एक compliance decision है, deploy time पर frozen. data classes routing obligations lekar आती हैं — payment system data सिर्फ़ India में stored, personal data negative-list regime के under transfer. यह obligations code में नहीं dikhte. यह *कहाँ deploy करते हैं* में dikhte हैं, और यह satisfy ya violate होती है एक resource provisioned होने के samay.
 
-do consequences follow karti hain, aur dono engineering practices hain. region har diagram pe required field hai, footnote nahi — ek design jo har data-holding component ka region nahi batati woh reviewable nahi hai. aur region flag ek legal artefact hai jo config file mein rehne waala hai: yeh kisi bhi deploy rights wale ne, second mein, bina kisi fail karte test ke, change kar sakta hai. yeh combination — high consequence, low friction — check cheap banata hai: declare kiya hua region assert karo per-data-class allowlist ke against CI mein, aur mismatch pe build fail karo.
+do consequences follow करती हैं, और दोनों engineering practices हैं। region har diagram पर required field है, footnote नहीं — एक design jo har data-holding component का region नहीं बताती वह reviewable नहीं है। और region flag एक legal artefact है jo config file में rehne waala है: यह किसी भी deploy rights वाले ne, second में, बिना किसी fail करते test के, change कर सकता है। यह combination — high consequence, low friction — check cheap banata है: declare किया हुआ region assert करें per-data-class allowlist के against CI में, और mismatch पर build fail करें।
 
-> **Jo residency requirement sirf design document mein rehti hai, woh requirement hai jo ek one-line config change violate kar sakta hai.**
+> **Jo residency requirement सिर्फ़ design document में rehti है, वह requirement है jo एक one-line config change violate कर सकता है.**
 
 ### gateway pattern aur statelessness
 
-jaadatar AI systems model calls ko application code se providers ko call karne se ek single outbound gateway se route karti hain. yeh egress centralise karta hai — har model call ek point pass hoti hai, toh cost, latency aur volume measurable ho sakte hain. yeh provider swappable banata hai — application ek capability naam batati hai; gateway use resolve karta hai provider aur region tak. yeh residency enforceable banata hai — gateway woh jagah hai jahan provider ka region decide hota hai, aur isi liye yahan obligation either meet ya break hoti hai. aur yeh failure share karta hai — ek gateway ek blast radius hai; uska outage har feature ka outage hai.
+jaadatar A I systems model calls को application code से providers को call करने से एक single outbound gateway से route करती हैं। यह egress centralise करता है — har model call एक point pass होती है, तो cost, latency और volume measurable ho सकते हैं। यह provider swappable banata है — application एक capability naam बताती है; gateway use resolve करता है provider और region तक। यह residency enforceable banata है — gateway वह जगह है जहाँ provider का region decide होता है, और isi लिए यहाँ obligation either meet ya break होती है। और यह failure share करता है — एक gateway एक blast radius है; उसका outage har feature का outage है।
 
-pichla row honest cost hai. ek centralised gateway compliance ka ek point hai aur failure ka ek point hai, aur yeh dono ek hi design decision hai do sides se dekhi hui. gateway ko uski apni degradation plan chahiye — fallback provider, circuit breaker, ek stated behaviour jab koi provider reachable nahi hai — kyunki uski unavailable hona partial degradation nahi hai, woh total hai kisi bhi model-dependent cheez ke liye.
+pichla row honest cost है। एक centralised gateway compliance का एक point है और failure का एक point है, और यह दोनों एक ही design decision है do sides से dekhi हुई। gateway को उसकी अपनी degradation plan चाहिए — fallback provider, circuit breaker, एक stated behaviour jab कोई provider reachable नहीं है — क्योंकि उसकी unavailable होना partial degradation नहीं है, वह total है किसी भी model-dependent cheez के लिए।
 
-design mein dalne wala cheapest resilience property aur retrofit karne wala most expensive hai: statelessness — process mein koi session nahi hai, koi upload in progress nahi hai, koi queue nahi hai jo restart khatm kar de. isse, scaling replication hota hai, deploys safe hote hain, aur machine ka death ek inconvenience hai. jahaan state exist karna chahiye, uska naam batao aur jagah do — ek database, ek object store, ek queue. State aisi jagah rehti hai jo process se survive kare, aur process har waqt bina notice ke replaceable hona chahiye.
+design में dalne वाला cheapest resilience property और retrofit करने वाला most expensive है: statelessness — process में कोई session नहीं है, कोई upload in progress नहीं है, कोई queue नहीं है jo restart khatm कर de. इससे, scaling replication होता है, deploys safe होते हैं, और machine का death एक inconvenience है। jahaan state exist करना चाहिए, उसका naam batao और जगह do — एक database, एक object store, एक queue. State aisi जगह rehti है jo process से survive kare, और process har waqt बिना notice के replaceable होना चाहिए।
 
 ### blast radius aur availability ka cost
 
-do designs ke paas identical boxes ho sakte hain aur very different failure behaviour, kyunki ek property par depend karta hai jo koi box nahi hai: jab yeh part stop kaam karta hai toh kaun aur cheej kaam karna band kar deta hai. ek retrieval store jo unavailable hai, assistant ko explicit "main source nahi check kar sakta" ke saath jawab dena chahiye — agar woh instead generate answers karta hai, ungrounded, toh yeh failure hai jise engineering against karna chahiye. design obligation har dependency ke liye wahi hai: har dependency ko uske absent mein stated behaviour chahiye, aur behaviour user tak visible hona chahiye sirf logs tak nahi.
+do designs के पास identical boxes ho सकते हैं और very different failure behaviour, क्योंकि एक property पर depend करता है jo कोई box नहीं है: jab यह part stop kaam करता है तो कौन और cheej kaam करना band कर देता है। एक retrieval store jo unavailable है, assistant को explicit "main source नहीं check कर सकता" के साथ jawab देना चाहिए — अगर वह instead generate answers करता है, ungrounded, तो यह failure है jise engineering against करना चाहिए। design obligation har dependency के लिए wahi है: har dependency को उसके absent में stated behaviour चाहिए, और behaviour user तक visible होना चाहिए सिर्फ़ logs तक नहीं।
 
-availability specific, purchasable units mein bought hoti hai:
+availability specific, purchasable units में bought होती है:
 
-| claim | chahiye | cost karta hai |
+| claim | चाहिए | cost करता है |
 |---|---|---|
-| ek process death se survive | load balancer ke peeche, adhik instance | double compute; shared state; session handling |
-| ek zone failure se survive | independent zones mein replicas | cross-zone latency; more moving parts |
-| ek region failure se survive | regions mein replicated data | **residency obligation violate ho sakti hai** — conflict jo chapter hamesha wapas aati hai |
-| ek bad deploy se survive | staged rollout, health checks, automatic rollback | discipline, tooling, aur tested rollback |
+| एक process death से survive | load balancer के पीछे, adhik instance | double compute; shared state; session handling |
+| एक zone failure से survive | independent zones में replicas | cross-zone latency; more moving parts |
+| एक region failure से survive | regions में replicated data | **residency obligation violate ho सकती है** — conflict jo chapter hamesha wapas आती है |
+| एक bad deploy से survive | staged rollout, health checks, automatic rollback | discipline, tooling, और tested rollback |
 
-teesra row joke nahi hai. India-only data wala system ke liye multi-region replication resilience feature nahi hai; yeh compliance incident hai ek uptime justification attached. jab resilience aur residency conflict kare, toh residency jeeti hai, aur resilience ka jawab ek standby hai jo jurisdiction ke andar bhi rehta hai.
+teesra row joke नहीं है। India-only data वाला system के लिए multi-region replication resilience feature नहीं है; यह compliance incident है एक uptime justification attached. jab resilience और residency conflict kare, तो residency jeeti है, और resilience का jawab एक standby है jo jurisdiction के अंदर भी rehta है।
 
-> **Kabhi bhi unavailable dependency ko confident answer nahi dena chahiye.**
+> **Kabhi भी unavailable dependency को confident answer नहीं देना चाहिए.**
 
-failure worth engineering against woh nahi hai outage. woh hai outage jo system papers over karta hai — ek retrieval store jo timeout karta hai aur generator jo parametric memory se answers deta hai, fluently aur wrongly, bina kisi indication ki grounding consult hua tha.
+failure worth engineering against वह नहीं है outage. वह है outage jo system papers over करता है — एक retrieval store jo timeout करता है और generator jo parametric memory से answers देता है, fluently और wrongly, बिना किसी indication की grounding consult हुआ था।
 
 [BRANCH: "kya aap ek real example dikha sakte hain region ke karan deployment decision galat hone ka?"]
 → वैकल्पिक 2: examples
 
 ### woh jo important hai
 
-> **diagram ek promise hai kya sab kahan chalta hai, aur kahan chalta hai ek legal sawaal hai operational se pehle.**
+> **diagram एक promise है क्या sab कहाँ चलता है, और कहाँ चलता है एक legal sawaal है operational से पहले.**
 
-hook ke architect ko kisi component ke baare mein galat nahi tha. design fail hua kyunki ek unstated field woh decision le rahi thi jo customer sabse jaada care karta tha — aur field batane mein cheap thi aur add karne mein expensive thi.
+hook के architect को किसी component के baare में गलत नहीं था। design fail हुआ क्योंकि एक unstated field वह decision le रही थी jo customer सबसे jaada care करता था — और field batane में cheap थी और add करने में expensive थी।
 
-har architecture review isliye style discuss karne se pehle do sawaalon ka jawab dena chahiye: kaunsa data har boundary cross karta hai, aur woh kaunse region mein aake rest karta hai. F3.1.1 se aapne yeh integration ke liye poochna sikha tha. yeh chapter aapko apne system ke liye poochne sikhayi hai — jahaan aap kisi doosre ke compliance posture tak nahi appeal kar sakte, kyunki yeh aapka khud ka hai.
+har architecture review इसलिए style discuss करने से पहले do sawaalon का jawab देना चाहिए: कौन सा data har boundary cross करता है, और वह कौन से region में aake rest करता है। F3.1.1 से aapne यह integration के लिए poochna sikha था। यह chapter आपको अपने system के लिए poochne sikhayi है — jahaan aap किसी doosre के compliance posture तक नहीं appeal कर सकते, क्योंकि यह आपका खुद का है।
 
 ### closing — lesson 2 se pehle kya sochna hai
 
-teen sawaal:
+तीन sawaal:
 
-1. boundary justify karne wali chaar forces ka naam batao. kyun default modular monolith hai?
-2. woh decomposition criterion kya hai jo survive kare, aur kyun yeh noun ya layer se decompose karne se better hai?
-3. kyun India-only data ke liye multi-region replication compliance incident hai, resilience feature nahi?
+1. boundary justify करने वाली चार forces का naam batao. क्यों default modular monolith है?
+2. वह decomposition criterion क्या है jo survive kare, और क्यों यह noun ya layer से decompose करने से better है?
+3. क्यों India-only data के लिए multi-region replication compliance incident है, resilience feature नहीं?
 
-lesson 2 — cloud landing zones aur containers — se pehle: aapne decide kar liya hai kaunsa separate hai aur har part kaunse region mein rest karta hai. agla hai provisioning substrate jo us topology ke neeche hai — ek workload woh environment mein land karta hai jo uske liye available hai, aur woh kya reach kar sakta hai.
+lesson 2 — cloud landing zones और containers — से पहले: aapne decide कर लिया है कौन सा separate है और har part कौन से region में rest करता है। agla है provisioning substrate jo us topology के नीचे है — एक workload वह environment में land करता है jo उसके लिए available है, और वह क्या reach कर सकता है।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "kya main kabhi monolith chun sakta hoon? Sab kuch jo main padhta hoon microservices modern jawab batate hain."
-> **purpose:** city analogy se monolith ya modular monolith ka sahi shape kaise choose kare.
+> **trigger:** "क्या main kabhi monolith chun सकता hoon? Sab कुछ jo main padhta hoon microservices modern jawab बताते हैं."
+> **purpose:** city analogy से monolith ya modular monolith का सही shape कैसे choose kare.
 > **duration:** ~2 min
 
-ise is tarah sochiye. ek monolith ek bada building ki tarah hai jahan sab kaam karte hain — ek kitchen, ek heating system, ek entrance. ek microservices architecture ek small city ki tarah hai separate buildings ka, har ek ke apni utilities hain, roads aur delivery vans se judiya hui.
+ise is तरह sochiye. एक monolith एक बड़ा building की तरह है जहाँ sab kaam करते हैं — एक kitchen, एक heating system, एक entrance. एक microservices architecture एक small city की तरह है separate buildings का, har एक के अपनी utilities हैं, roads और delivery vans से judiya हुई।
 
-city better lagti hai, right? separate buildings ka matlab aap ek ko renovate kar sakte hain bina doosron ko disturb kiye. aap power add kar sakte hain us building mein jo chahiye. agar ek building mein aag lag jaye toh woh poori city ko jala nahi deta. yehi hai chaar forces: independent change, independent scaling, independent failure, independent ownership.
+city better लगती है, right? separate buildings का मतलब aap एक को renovate कर सकते हैं बिना doosron को disturb किए। aap power add कर सकते हैं us building में jo चाहिए। अगर एक building में aag lag jaye तो वह पूरी city को jala नहीं देता। yehi है चार forces: independent change, independent scaling, independent failure, independent ownership.
 
-lekin yahan cost hai jo koi brochure mein nahi dalta. city mein, har delivery van ko road dhundna padta hai, har road ka ek traffic rule hai, har rule ek contract hai jo maintain karna hai. agar power company apni rates change karti hai, toh bees buildings ko batana padta hai. agar warehouse tak raasta band ho toh shop ko stock nahi milta. aur agar do buildings ke beech money move karna hai — ek shared transaction — toh koi ek vault nahi hai jise dono trust karte hain; aapko ek courier system build karna padega receipts aur confirmations aur undo ka kaam. yehi hai distributed-data tax: aapne ek simple system ko chhod kar paanch complex system aur ek coordination problem le liya jo pehle nahi tha.
+लेकिन यहाँ cost है jo कोई brochure में नहीं dalta. city में, har delivery van को road dhundna padta है, har road का एक traffic rule है, har rule एक contract है jo maintain करना है। अगर power company अपनी rates change करती है, तो bees buildings को बताना padta है। अगर warehouse तक raasta band ho तो shop को stock नहीं मिलता। और अगर do buildings के बीच money move करना है — एक shared transaction — तो कोई एक vault नहीं है jise दोनों trust करते हैं; आपको एक courier system build करना padega receipts और confirmations और undo का kaam. yehi है distributed-data tax: aapne एक simple system को chhod कर पाँच complex system और एक coordination problem le लिया jo पहले नहीं था।
 
-toh jab monolith sahi hai? jab ek team ek cheez build kar rahi hai jo ek rate par change hoti hai. jab chaaro forces genuine roop mein apply nahi karti, toh city modern nahi hai — yeh ek maintenance bill hai ek skyline ke saath. isiliye honest default jaadatar teams ke liye modular monolith hai: ek building, lekin departments ke beech firewalls, toh aapko thodi separation milti hai roads aur vans ka cost nahi dena padta. aap city mein tabhi jaate ho jab aap bata sakte ho ki chaaro forces mein kaunsa actually aapko biting kar raha hai, aur woh new coordination problems ka kya cost hai.
+तो jab monolith सही है? jab एक team एक cheez build कर रही है jo एक rate पर change होती है। jab chaaro forces genuine roop में apply नहीं करती, तो city modern नहीं है — यह एक maintenance bill है एक skyline के साथ। isiliye honest default jaadatar teams के लिए modular monolith है: एक building, लेकिन departments के बीच firewalls, तो आपको थोड़ी separation मिलती है roads और vans का cost नहीं देना padta. aap city में tabhi जाते ho jab aap bata सकते ho की chaaro forces में कौन सा actually आपको biting कर रहा है, और वह new coordination problems का क्या cost है।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "kya aap ek real example dikha sakte hain region ke karan deployment decision galat hone ka?"
-> **purpose:** region aur residency decisions ka concrete examples production mein fail hote hue.
+> **trigger:** "क्या aap एक real example dikha सकते हैं region के karan deployment decision गलत होने का?"
+> **purpose:** region और residency decisions का concrete examples production में fail होते हुए।
 > **duration:** ~2 min
 
-yahan region decisions galat hone ke teen examples hain, aur har ek kya sikhata hai.
+यहाँ region decisions गलत होने के तीन examples हैं, और har एक क्या sikhata है।
 
-**example 1: handbook jo country se baahar gaya.** ek mining company ne apne safety handbook pe internal assistant banaya. diagram mein vector store tha, lekin koi region nahi bata hua tha. vector store ke baahar India ke kisi region mein hosted tha. embedding store company ke internal handbook ka chunked text hold karta tha, aur company ke counsel ne rule kiya tha ki handbook ka content India ke baahar process nahi ho sakta. design procurement mein reject hua — kyunki koi component galat nahi tha, kyunki ek unstated field woh decision le rahi thi jo customer sabse jaada care karta tha. fix rewrite nahi tha; fix yeh tha ki diagram pe har data-holding component ka region batao, taki reviewer ko pata chal sake ki yeh lawful hai. lesson: ek deployment diagram jurisdiction ke baare mein statement hai, aur ek unstated region ek unanswered legal sawaal hai.
+**example 1: handbook jo country से baahar गया.** एक mining company ne अपने safety handbook पर internal assistant बनाया। diagram में vector store था, लेकिन कोई region नहीं bata हुआ था। vector store के baahar India के किसी region में hosted था। embedding store company के internal handbook का chunked text hold करता था, और company के counsel ne rule किया था की handbook का content India के baahar process नहीं ho सकता। design procurement में reject हुआ — क्योंकि कोई component गलत नहीं था, क्योंकि एक unstated field वह decision le रही थी jo customer सबसे jaada care करता था। fix rewrite नहीं था; fix यह था की diagram पर har data-holding component का region batao, taki reviewer को pata chal sake की यह lawful है। lesson: एक deployment diagram jurisdiction के baare में statement है, और एक unstated region एक unanswered legal sawaal है।
 
-**example 2: backup jo border cross kara.** ek payment reconciliation service ne apane database ko do regions mein replicate karke configure kiya resilience ke liye. jab primary region fail hua, standby promoted hua — aur standby India ke baahar kisi region mein tha. service paanch ghante mein recover hua, aur phir compliance ko pata chala ki payment system data ne India ke baahar storage aur processing kiya tha, RBI directive ke violation mein jo payment system data ko sirf India mein store hone ki maang karta hai. India-only data ke liye multi-region replication ek compliance incident tha ek uptime justification attached. fix tha ek standby same jurisdiction ke andar, aur recovery time ko lamba accept kiya. lesson: jab resilience aur residency conflict kare, residency jeeti hai, aur resilience ka jawab jurisdiction ke andar rehna chahiye.
+**example 2: backup jo border cross kara.** एक payment reconciliation service ne apane database को do regions में replicate karke configure किया resilience के लिए। jab primary region fail हुआ, standby promoted हुआ — और standby India के baahar किसी region में था। service पाँच ghante में recover हुआ, और phir compliance को pata चला की payment system data ne India के baahar storage और processing किया था, R B I directive के violation में jo payment system data को सिर्फ़ India में store होने की maang करता है। India-only data के लिए multi-region replication एक compliance incident था एक uptime justification attached. fix था एक standby same jurisdiction के अंदर, और recovery time को lamba accept किया। lesson: jab resilience और residency conflict kare, residency jeeti है, और resilience का jawab jurisdiction के अंदर rehna चाहिए।
 
-**example 3: config jo check nahi tha.** ek fintech company ke model gateway configure hua tha calls ko approved region mein provider tak route karne ke liye. region ek value config file mein tha, jo deploy rights wale kisi bhi vyakti ne edit kar sakta tha. ek developer, latency debugging kar raha tha, region ko faster inference wali jagah pe change kiya — India ke baahar kisi region ko. koi test fail nahi hua, koi reviewer nahi dekha, aur personal data restricted destination tak flow hone lagi. breach hafte baad audit ne pakda. fix policy statement nahi tha "please region se careful raho." yeh ek CI mein check tha: declared region assert karo per-data-class allowlist ke against, aur mismatch pe build fail karo. lesson: jo residency requirement sirf design document mein rehti hai, woh requirement hai jo ek one-line config change violate kar sakta hai.
+**example 3: config jo check नहीं था.** एक fintech company के model gateway configure हुआ था calls को approved region में provider तक route करने के लिए। region एक value config file में था, jo deploy rights वाले किसी भी vyakti ne edit कर सकता था। एक developer, latency debugging कर रहा था, region को faster inference वाली जगह पर change किया — India के baahar किसी region को। कोई test fail नहीं हुआ, कोई reviewer नहीं देखा, और personal data restricted destination तक flow होने lagi. breach hafte बाद audit ne pakda. fix policy statement नहीं था "please region से careful raho." यह एक CI में check था: declared region assert करें per-data-class allowlist के against, और mismatch पर build fail करें। lesson: jo residency requirement सिर्फ़ design document में rehti है, वह requirement है jo एक one-line config change violate कर सकता है।
 
-teeno mein pattern: failure missing component ya bad technology choice nahi tha. woh ek unstated ya unenforced property thi — region, replication, ek config value — jo legal sawaal ban gayi thi jis par poora design chal raha tha.
+तीनों में pattern: failure missing component ya bad technology choice नहीं था। वह एक unstated ya unenforced property थी — region, replication, एक config value — jo legal sawaal ban गई थी jis पर पूरा design chal रहा था।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "kya main kabhi monolith chun sakta hoon? Sab kuch jo main padhta hoon microservices modern jawab batate hain." | Opening ke baad — "boundary ka kaam kya hai" se pehle | alt 1: analogy |
-| 2 | "kya aap ek real example dikha sakte hain region ke karan deployment decision galat hone ka?" | "blast radius aur availability ka cost" ke baad — "woh jo important hai" se pehle | alt 2: examples |
+| 1 | "क्या main kabhi monolith chun सकता hoon? Sab कुछ jo main padhta hoon microservices modern jawab बताते हैं." | Opening के बाद — "boundary का kaam क्या है" से पहले | alt 1: analogy |
+| 2 | "क्या aap एक real example dikha सकते हैं region के karan deployment decision गलत होने का?" | "blast radius और availability का cost" के बाद — "वह jo important है" से पहले | alt 2: examples |
 
 ---
 

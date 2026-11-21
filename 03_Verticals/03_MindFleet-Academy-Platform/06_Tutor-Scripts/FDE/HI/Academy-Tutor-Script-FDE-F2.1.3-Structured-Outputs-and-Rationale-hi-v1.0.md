@@ -1,5 +1,5 @@
 ---
-title: FDE-F2.1.3 — Structured Outputs and Rationale — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F2.1.3 — Structured Outputs and Rationale — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F2.1.3
 strand: F2
 strand_title: "Applied AI and Agentic Systems"
@@ -14,155 +14,134 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F2.1.3: structured outputs aur rationale
+# ट्यूटर स्प्ट — F D E-F2.1.3: structured outputs aur rationale
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F2, Unit 3, Lesson 3 — structured outputs aur rationale ko padhati hai. Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F2, Unit 3, Lesson 3 — structured outputs और rationale को padhati है। Ek-ek विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है।
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्คริप्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलायी जाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं।
 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — confident, fluent aur untraceable
 
-यूज़ करें कि ek assistant ek compliance case summarise karta hai aur yeh return karta hai: "The case appears to involve a data-retention concern raised during Q3. Given the pattern, the matter likely requires escalation to the Data Protection Officer, and the vendor's processing agreement may need review."
+यूज़ करें कि एक assistant एक compliance case summarise करता है और यह return करता है: "The case appears to involve a data-retention concern raised during Q3. Given the pattern, the matter likely requires escalation to the Data Protection Officer, and the vendor's processing agreement may need review."
 
-har ek sentence well-formed hai. isse do baar padho aur aap ko ek chiz notice hogi: is mein koi bhi fact nahi hai jo aap case ke saath check kar sakte ho. "Appears to involve," "given the pattern," "likely requires," "may need review." output unfalsifiable hai, aur yeh wahi output hai jo ek system produce karta hai jab specification mein koi bhi chiz require nahi ki gayi ki woh cite kare, aur schema mein koi bhi chiz require nahi ki gayi ki woh observation ko inference se alag kare.
+har एक sentence well-formed है। इससे do baar padho और aap को एक chiz notice होगी: is में कोई भी fact नहीं है jo aap case के साथ check कर सकते ho. "Appears to involve," "given the pattern," "likely requires," "may need review." output unfalsifiable है, और यह wahi output है jo एक system produce करता है jab specification में कोई भी chiz require नहीं की गई की वह cite kare, और schema में कोई भी chiz require नहीं की गई की वह observation को inference से alag kare.
 
-ab wahi case, structured:
+अब wahi case, structured:
 
-```json
-{
-  "finding": "retention_period_exceeded",
-  "evidence_field": "records_retained_after_retention_date",
-  "confidence": "high",
-  "recommended_action": "escalate_to_dpo",
-  "requires_human_review": true,
-  "basis": "the case record states 18 months retained against a 12-month policy"
-}
-```
+> *(ऑडियो व्याख्या)*: कोड ब्लॉक में परिभाषित लॉजिक (`{`) सिस्टम के लिए एक सख्त नियम और डेटा कॉन्ट्रैक्ट स्थापित करता है।
 
-doosra version zyada impressive prose nahi hai aur bhavishya se zyada useful hai. aap use schema se validate kar sakte ho. aap ginti sakte ho ki confidence high kab saath aati hai thin evidence ke saath. aap requires_human_review true ko ek queue mein route kar sakte ho. aap ek test mein assert kar sakte ho ki evidence_field ek field ka naam leta hai jo input mein exist karta hai.
 
-woh transition — prose se structure tak jo engineer padhta hai — yeh chapter hai.
+doosra version ज़्यादा impressive prose नहीं है और bhavishya से ज़्यादा useful है। aap use schema से validate कर सकते ho. aap ginti सकते ho की confidence high कब साथ आती है thin evidence के साथ। aap requires_human_review true को एक queue में route कर सकते ho. aap एक test में assert कर सकते ho की evidence_field एक field का naam लेता है jo input में exist करता है।
+
+वह transition — prose से structure तक jo engineer padhta है — यह chapter है।
 
 [BRANCH: "structure kyo itna important hai? iska aap ko kya milega?"]
 → वैकल्पिक 1: analogy
 
 ### output ko machine-checkable banana
 
-structure cosmetic nahi hai. yeh hai jo iske saath aata hai:
+structure cosmetic नहीं है। यह है jo इसके साथ आता है:
 
-ek prose output validate sirf padhne se hota hai. ek structured output validate schema se hota hai, automatically. ek prose output test ek fragile string assertions se hota hai. ek structured output test field-level assertions se hota hai. ek prose output route sirf parsing se hota hai. ek structured output ke paas requires_human_review ek branch hai. ek prose output measure sirf judgement per item se hota hai. ek structured output measure agreement across items se hota hai. Aur ek prose output change karne mein safe nahi hai — koi bhi rewording ek breaking change hai. ek structured output schema versioning support karta hai.
+एक prose output validate सिर्फ़ padhne से होता है। एक structured output validate schema से होता है, automatically. एक prose output test एक fragile string assertions से होता है। एक structured output test field-level assertions से होता है। एक prose output route सिर्फ़ parsing से होता है। एक structured output के पास requires_human_review एक branch है। एक prose output measure सिर्फ़ judgement per item से होता है। एक structured output measure agreement across items से होता है। और एक prose output change करने में safe नहीं है — कोई भी rewording एक breaking change है। एक structured output schema versioning support करता है।
 
-ek system jiska output validate nahi ho sakta woh loudly fail karne ka koi tarika nahi rakhta. woh quietly fail karta hai, ek downstream process mein, baad mein.
+एक system जिसका output validate नहीं ho सकता वह loudly fail करने का कोई tarika नहीं रखता। वह quietly fail करता है, एक downstream process में, बाद में।
 
 ### schema ek contract hai
 
-output shape ek baar declare karo, code mein, ek aise form mein jo runtime enforce kar sake:
+output shape एक baar declare करें, code में, एक aise form में jo runtime enforce कर sake:
 
-```json
-{
-  "type": "object",
-  "required": ["finding", "evidence_field", "confidence", "recommended_action", "requires_human_review", "basis"],
-  "additionalProperties": false,
-  "properties": {
-    "finding":            { "enum": ["retention_period_exceeded", "consent_missing", "transfer_unmapped", "none_identified"] },
-    "evidence_field":     { "type": "string", "minLength": 1 },
-    "confidence":         { "enum": ["high", "medium", "low"] },
-    "recommended_action": { "enum": ["escalate_to_dpo", "request_evidence", "close_no_action"] },
-    "requires_human_review": { "type": "boolean" },
-    "basis":              { "type": "string", "minLength": 1, "maxLength": 400 }
-  }
-}
-```
+> *(ऑडियो व्याख्या)*: कोड ब्लॉक में परिभाषित लॉजिक (`{`) सिस्टम के लिए एक सख्त नियम और डेटा कॉन्ट्रैक्ट स्थापित करता है।
 
-us schema mein paanch design decisions hain, har ek ek faisla hai jo aap consciously karna hai.
 
-**free string ke saath enum.** closed vocabularies yeh hai jo aggregation possible banati hain. "finding: retention issue" aur "finding: retention_period_exceeded" ek hi idea hai aur alag data hai.
+us schema में पाँच design decisions हैं, har एक एक फ़ैसला है jo aap consciously करना है।
 
-**additionalproperties false.** bina iske,模特兒 ek field add kar sakta hai, aur woh fields aap ke storage mein bina review ke flow kar jati hain. yeh F1.1.2 se "extra field" failure class hai generation time par aati hai.
+**free string के साथ enum.** closed vocabularies यह है jo aggregation possible banati हैं। "finding: retention issue" और "finding: retention_period_exceeded" एक ही idea है और alag data है।
 
-**sab par required.** optional fields woh fields hain jinhe模特兒 omit karega jab woh uncertain hai, jo ek visible failure ko downstream missing value mein convert kar deti hai.
+**additionalproperties false.** बिना iske,मॉडल एक field add कर सकता है, और वह fields aap के storage में बिना review के flow कर jati हैं। यह F1.1.2 से "extra field" failure class है generation time पर आती है।
 
-**ek none_identified enum member.** F2.1.1 se explicit khaali case. agar schema mein koi chiz nahi hai jo keh sake "kuch nahi mila," toh模特兒 kuch natak karega — kuch nahi return karne se zyada ek category invent karega.
+**sab पर required.** optional fields वह fields हैं jinheमॉडल omit karega jab वह uncertain है, jo एक visible failure को downstream missing value में convert कर देती है।
 
-**requires_human_review ek first-class boolean.** decision authority, data ke roop mein express ki gayi na ki prose ke roop mein jo caller interpret kare.
+**एक none_identified enum member.** F2.1.1 से explicit khaali case. अगर schema में कोई chiz नहीं है jo keh sake "कुछ नहीं मिला," tohमॉडल कुछ natak karega — कुछ नहीं return करने से ज़्यादा एक category invent karega.
+
+**requires_human_review एक first-class boolean.** decision authority, data के roop में express की गई na की prose के roop में jo caller interpret kare.
 
 ### constrained decoding
 
-kuch providers strict schema adherence offer karte hain — sampler constrained hai taaki sirf schema-valid tokens emit ho saken. yeh genuinely instruction-following se strong hai, aur jahan available hai aap ko use karna chahiye. Lekin tiho cautions: yeh providers ke across universal nahi hai, yeh syntax constrains karti hai semantics nahi, aur yeh validation ka replacement nahi hai — har baar boundary par validate karo bina ki parwaah.
+कुछ providers strict schema adherence offer करते हैं — sampler constrained है taaki सिर्फ़ schema-valid tokens emit ho saken. यह genuinely instruction-following से strong है, और जहाँ available है aap को use करना चाहिए। लेकिन tiho cautions: यह providers के across universal नहीं है, यह syntax constrains करती है semantics नहीं, और यह validation का replacement नहीं है — har baar boundary पर validate करें बिना की parwaah.
 
 [BRANCH: "kya aap dikha sakte hain jab structured outputs nahi use karte toh kya hota hai?"]
 → वैकल्पिक 2: examples
 
 ### rationale: reasoning par ek claim, transcript nahi
 
-ek rationale field模特兒 reasoning ka transcript nahi hai. yeh reasoning par ek claim hai — ek statement hai ki模特 kon se evidence use ki aur us evidence se kon sa conclusion draw kiya. yeh farak important hai kyoki模特兒 coherent-sounding rationales produce karta hai jab bhi uski asal reasoning alag thi.
+एक rationale fieldमॉडल reasoning का transcript नहीं है। यह reasoning पर एक claim है — एक statement है kiमॉडल kon से evidence use की और us evidence से kon sa conclusion draw किया। यह farak important है kyokiमॉडल coherent-sounding rationales produce करता है jab भी उसकी asal reasoning alag थी।
 
-rationale useful hai jab yeh check ho sake: "evidence_field ek field ka naam leta hai jo input mein exist karta hai" ek checkable claim hai. "The model considered all relevant factors" nahi hai.
+rationale useful है jab यह check ho sake: "evidence_field एक field का naam लेता है jo input में exist करता है" एक checkable claim है। "The model considered all relevant factors" नहीं है।
 
 ### woh ek jo important hai
 
-> **ek output jo aap padhna chahte ho woh ek output hai jise aap test nahi kar sakte. structure yeh hai jo ek generated response ko ek checkable artefact mein badalti hai — aur rationale reasoning par ek claim hai, uski transcript nahi.**
+> **एक output jo aap padhna चाहते ho वह एक output है jise aap test नहीं कर सकते। structure यह है jo एक generated response को एक checkable artefact में badalti है — और rationale reasoning पर एक claim है, उसकी transcript नहीं.**
 
-prose se structure tak ka transition wish se specification tak ke transition jaisa hi discipline hai. donoun mein, aap woh chiz replace kar rahe hain jo test nahi ho sakti woh chiz se jo ho sakti hai. structured output ek specification hai executable form mein.
+prose से structure तक का transition wish से specification तक के transition jaisa ही discipline है। donoun में, aap वह chiz replace कर रहे हैं jo test नहीं ho सकती वह chiz से jo ho सकती है। structured output एक specification है executable form में।
 
 ### closing — lesson 4 se pehle kya sochna hai
 
-teeno sawal:
+तीनों सवाल:
 
-1. structure ke paanch properties ka naam batao jo yeh prose se zyada aap ko milataa hai. kon sa production mein zyada important hai?
-2. syntax constrains karne wale schema aur semantics constrains karne wale schema mein kya farak hai? ek example de sakte ho?
-3. kyo rationale field reasoning ka transcript nahi reasoning par ek claim hai?
+1. structure के पाँच properties का naam batao jo यह prose से ज़्यादा aap को milataa है। kon sa production में ज़्यादा important है?
+2. syntax constrains करने वाले schema और semantics constrains करने वाले schema में क्या farak है? एक example de सकते ho?
+3. kyo rationale field reasoning का transcript नहीं reasoning पर एक claim है?
 
-lesson 4 se pehle — ingestion aur chunking — yeh sochna hai: structured outputs model se bahar aane wale chiz ko control karti hain. lekin kon chiz andar jati hai uski control kya karta hai? agla teeno lessons corpus ke baare mein hain — documents kaise ingest kiye jaate hain, chunk kiye jaate hain, embed kiye jaate hain, aur retrieve kiye jaate hain. har ek jawab ki quality ingestion time par kiye gaye decisions se bounded hai, moonh se pehle jab koi sawal nahi pucha tha.
+lesson 4 से पहले — ingestion और chunking — यह सोचना है: structured outputs model से बाहर aane वाले chiz को control करती हैं। लेकिन kon chiz अंदर jati है उसकी control क्या करता है? agla तीनों lessons corpus के baare में हैं — documents कैसे ingest किए जाते हैं, chunk किए जाते हैं, embed किए जाते हैं, और retrieve किए जाते हैं। har एक jawab की quality ingestion time पर किए गए decisions से bounded है, moonh से पहले jab कोई सवाल नहीं पूछा था।
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** विद्यार्थी poochta hai "structure kyo itna important hai? iska aap ko kya milega?"
-> **purpose:** ek filing cabinet ki analogy se structured outputs samjhao.
+> **trigger:** विद्यार्थी poochta है "structure kyo itna important है? इसका aap को क्या milega?"
+> **purpose:** एक filing cabinet की analogy से structured outputs samjhao.
 > **duration:** ~2 min
 
-aise socho. imagine karo ki aap ek shipping company chalate ho. Har din, aap ke employees forms fill karte hain batate hain ki unhe kya ship kiya, kaha gaya, aur kab aaya.
+aise socho. imagine करें की aap एक shipping company chalate ho. Har din, aap के employees forms fill करते हैं बताते हैं की उन्हें क्या ship किया, kaha गया, और कब आया।
 
-agar forms free text hain — "hamne kal kuch boxes warehouse mein bheje" — toh aap isse koi bhi chiz nahi kar sakte. aap ginti nahi sakte ki kitne boxes ship kiye. aap track nahi kar sakte ki kon sa warehouse ko mile. aap verify nahi kar sakte ki koi chiz time par aayi. information wahi hai, lekin yeh prose ke andar locked hai jo sirf ek insaan padh sakta hai.
+अगर forms free text हैं — "hamne kal कुछ boxes warehouse में bheje" — तो aap इससे कोई भी chiz नहीं कर सकते। aap ginti नहीं सकते की kitne boxes ship किए। aap track नहीं कर सकते की kon sa warehouse को mile. aap verify नहीं कर सकते की कोई chiz time पर आई। information wahi है, लेकिन यह prose के अंदर locked है jo सिर्फ़ एक insaan padh सकता है।
 
-agar forms structured hain — "Shipment ID: S-4471, Destination: Warehouse B, Arrival: 2026-10-28, Items: 12" — ab aap kuch kar sakte ho. aap daily shipments ginti sakte ho. aap track kar sakte ho ki kon sa warehouse ko zyada volume mil raha hai. aap overdue shipments flag kar sakte ho. aap issues automatically right team mein route kar sakte ho.
+अगर forms structured हैं — "Shipment ID: S-4471, Destination: Warehouse B, Arrival: 2026-10-28, Items: 12" — अब aap कुछ कर सकते ho. aap daily shipments ginti सकते ho. aap track कर सकते ho की kon sa warehouse को ज़्यादा volume mil रहा है। aap overdue shipments flag कर सकते ho. aap issues automatically right team में route कर सकते ho.
 
-structured form prose form se "less impressive" nahi hai. yeh bhavishya se zyada useful hai. yeh information ko data mein badalti hai — kuch aisa jo ek program process, check, route, aur measure kar sake.
+structured form prose form से "less impressive" नहीं है। यह bhavishya से ज़्यादा useful है। यह information को data में badalti है — कुछ aisa jo एक program process, check, route, और measure कर sake.
 
-wahi model outputs par bhi lagu hota hai. ek prose summary ek aisa form hai jo sirf ek insaan padh sakta hai. ek structured output ek aisa form hai jo ek program schema ke against validate kar sake, field-level assertions se test kar sake, boolean flags par route kar sake, aur items across measure kar sake.模特兒 donoun mein wahi content produce karta hai — farak hai ki baad mein aap uske saath kya kar sakte ho.
+wahi model outputs पर भी lagu होता है। एक prose summary एक aisa form है jo सिर्फ़ एक insaan padh सकता है। एक structured output एक aisa form है jo एक program schema के against validate कर sake, field-level assertions से test कर sake, boolean flags पर route कर sake, और items across measure कर sake.मॉडल donoun में wahi content produce करता है — farak है की बाद में aap उसके साथ क्या कर सकते ho.
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** विद्यार्थी poochta hai "kya aap dikha sakte hain jab structured outputs nahi use karte toh kya hota hai?"
-> **purpose:** production mein unstructured output failures ke concrete examples.
+> **trigger:** विद्यार्थी poochta है "क्या aap dikha सकते हैं jab structured outputs नहीं use करते तो क्या होता है?"
+> **purpose:** production में unstructured output failures के concrete examples.
 > **duration:** ~2 min
 
-yeh hain teeno failures jo unstructured outputs se hue.
+यह हैं तीनों failures jo unstructured outputs से हुए।
 
-**example 1: unroutable escalation.** ek compliance platform ne cases classify kiya aur actions recommend kiya. output prose tha: "This case may require escalation to the Data Protection Officer." compliance team ne yeh padha aur manually escalate kiya. Lekin platform ke paas ek automated routing system bhi tha jo output mein string "escalate to DPO" dekhta tha. prose mein kabhi woh exact string nahi tha, toh automated routing kabhi fire nahi hua. cases jo automatically route honi chahiye thi woh dino tak manual queue mein rahi. fix structured output tha ek recommended_action enum jismein "escalate_to_dpo" tha — ab routing system ek boolean ya enum value par branch kar sakta hai prose parsing ke bajaye.
+**example 1: unroutable escalation.** एक compliance platform ne cases classify किया और actions recommend किया। output prose था: "This case may require escalation to the Data Protection Officer." compliance team ne यह padha और manually escalate किया। लेकिन platform के पास एक automated routing system भी था jo output में string "escalate to DPO" देखता था। prose में kabhi वह exact string नहीं था, तो automated routing kabhi fire नहीं हुआ। cases jo automatically route होनी चाहिए थी वह dino तक manual queue में रही। fix structured output था एक recommended_action enum जिसमें "escalate_to_dpo" था — अब routing system एक boolean ya enum value पर branch कर सकता है prose parsing के bajaye.
 
-**example 2: unmeasurable drift.** ek support platform ne customer cases summarise kiya. output prose tha. team ko measure karna tha ki summaries kab accurate hoti hain, lekin koi automatic tarika nahi tha — unhe manually review karna padta tha samples. ek model update ke baad, summaries subtler less accurate ban gai, lekin koi nahi notice kiya chhah weeks tak kyoki koi measure nahi kar raha tha. fix structured output tha ek confidence field ke saath — ab team ginti sakte hain ki confidence high kab thin evidence ke saath aati hai, aur alert set kar sakte hain jab ratio degrade hota hai.
+**example 2: unmeasurable drift.** एक support platform ne customer cases summarise किया। output prose था। team को measure करना था की summaries कब accurate होती हैं, लेकिन कोई automatic tarika नहीं था — उन्हें manually review करना padta था samples. एक model update के बाद, summaries subtler less accurate ban gai, लेकिन कोई नहीं notice किया chhah weeks तक kyoki कोई measure नहीं कर रहा था। fix structured output था एक confidence field के साथ — अब team ginti सकते हैं की confidence high कब thin evidence के साथ आती है, और alert set कर सकते हैं jab ratio degrade होता है।
 
-**example 3: undetectable fabrication.** ek legal tech platform ne contracts summarise kiya. output prose tha. ek model update ne system ko occasionally aise terms include karne laga jo contract mein nahi the — plausible legal language jo模特兒 ne apne training data se generate kiya. koi nahi notice kiya kyoki output readable prose tha aur koi bhi har summary ko source contract ke saath nahi check kar raha tha. jab ek client ne complaint ki ki contract summary actual contract se match nahi karta, toh team ne ek structured output joda ek basis field jo specific contract clause quote karna chahiye tha jo finding ka aadhar hai. ab har finding ko source ke saath check kiya ja sakta hai — aur fabricated findings check fail kar deti hain.
+**example 3: undetectable fabrication.** एक legal tech platform ne contracts summarise किया। output prose था। एक model update ne system को occasionally aise terms include करने लगा jo contract में नहीं the — plausible legal language joमॉडल ne अपने training data से generate किया। कोई नहीं notice किया kyoki output readable prose था और कोई भी har summary को source contract के साथ नहीं check कर रहा था। jab एक client ne complaint की की contract summary actual contract से match नहीं करता, तो team ne एक structured output joda एक basis field jo specific contract clause quote करना चाहिए था jo finding का aadhar है। अब har finding को source के साथ check किया जा सकता है — और fabricated findings check fail कर देती हैं।
 
-har teeno mein pattern hai: **prose outputs automatically validate, test, route, ya measure nahi ho sakte.** woh quietly fail karte hain, downstream processes mein, model update ke weeks baad jo inhe cause kiya tha. structured outputs wahi content ko data mein badalti hai jo ek program check kar sake — aur jo check ho sakta hai use maintain kiya ja sakta hai.
+har तीनों में pattern है: **prose outputs automatically validate, test, route, ya measure नहीं ho सकते.** वह quietly fail करते हैं, downstream processes में, model update के weeks बाद jo inhe cause किया था। structured outputs wahi content को data में badalti है jo एक program check कर sake — और jo check ho सकता है use maintain किया जा सकता है।
 
 ---
 
 ## branching points summary
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "structure kyo itna important hai? iska aap ko kya milega?" | शुरुवात ke baad — "output ko machine-checkable banana" se pehle | alt 1: analogy |
-| 2 | "kya aap dikha sakte hain jab structured outputs nahi use karte toh kya hota hai?" | "constrained decoding" ke baad — "rationale" se pehle | alt 2: examples |
+| 1 | "structure kyo itna important है? इसका aap को क्या milega?" | शुरुवात के बाद — "output को machine-checkable banana" से पहले | alt 1: analogy |
+| 2 | "क्या aap dikha सकते हैं jab structured outputs नहीं use करते तो क्या होता है?" | "constrained decoding" के बाद — "rationale" से पहले | alt 2: examples |
 
 ---
 

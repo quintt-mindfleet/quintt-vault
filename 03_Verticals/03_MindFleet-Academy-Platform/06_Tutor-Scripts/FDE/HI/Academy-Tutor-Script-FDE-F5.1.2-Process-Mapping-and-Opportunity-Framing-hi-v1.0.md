@@ -14,9 +14,9 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# टीचर स्क्रिप्ट — FDE-F5.1.2: process mapping and opportunity framing
+# टीचर स्क्रिप्ट — F D E-F5.1.2: process mapping and opportunity framing
 
-> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching FDE Strand F5, Unit 10, Lesson 2 — process mapping and opportunity framing सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real लगने लगता है।
+> **यह स्क्रिप्ट क्या करता है:** Voice tutor teaching F D E Strand F5, Unit 10, Lesson 2 — process mapping and opportunity framing सिखाता है। बातचीत के one-on-one teaching style। explanation, connection, code से material real लगने लगता है।
 >
 > **कैसे उपयोग:** Main script पहले teaching है। Alternatives branching points पर trigger होते हैं, जब छात्र को अलग angle चाहिए। Code examples सभी भाषा संस्करणों में अंग्रेज़ी में हैं।
 
@@ -61,7 +61,7 @@ Decisions support map four elements carry करता है, और केव�
 | Element | Drawn as | क्या reveal करता है |
 |---|---|---|
 | **Steps** | verb और system used | work कहाँ होता है, और कितने systems cross करता है |
-| **Handoffs** | दो roles के बीच interface | information degradation और ownership loss kahan |
+| **Handoffs** | दो roles के बीच interface | information degradation और ownership loss कहाँ |
 | **Waits** | steps के बीच elapsed time, units में | lead time कहाँ खर्च होता है |
 | **Exceptions** | पहले step back loop | सबसे costly path, और "not normal" के रूप में described |
 
@@ -114,7 +114,7 @@ Practical procedure छोटा है:
 | 3 | यदि हम everywhere capacity raised, कुछ बदलता? |
 | 4 | क्या *this* stage capacity raised करेगा, या pass through what reduce करेगा? |
 
-चौथा question है जहाँ AI work आमतौर पर belongs, और answer अक्सर "process it faster" नहीं है बल्कि **"stop sending it there"** — fewer items needing that decision, अलग decision rule, या cases exemption which authority नहीं needed। यह software नहीं process design change है, और नियमित रूप से cheaper है।
+चौथा question है जहाँ A I work आमतौर पर belongs, और answer अक्सर "process it faster" नहीं है बल्कि **"stop sending it there"** — fewer items needing that decision, अलग decision rule, या cases exemption which authority नहीं needed। यह software नहीं process design change है, और नियमित रूप से cheaper है।
 
 Reason यह commercially matters क्योंकि proposal non-constraint improve करता है वह worst way unfalsifiable है: यह work appear करेगा, क्योंकि nothing worse gets, और customer throughput move नहीं करेगा। Engagement then consultant puzzled और customer polite के साथ समाप्त होता है।
 
@@ -197,13 +197,13 @@ F5.1.3 — Success Criteria and Scope — के पहले, यह सोच�
 
 **Process time** kitchen cooking time spend करता है वास्तव में। Chef sauce 6:10 शुरू करता है, waiter 6:35 deliver करता है। Human work का 25 minutes — chopping, sautéing, plating। यह है kitchen staff feel करते हैं: वे work कर रहे हैं, busy हैं, describe कर सकते हैं setiap step।
 
-**Lead time** time है order place kiye se eating तक। You ordered 6:02, eating 6:37। 35 minutes — लेकिन उनमें से केवल 25 cooking थे। Baad mein 10 मिनट हैं: waiter order take करने के लिए wait, ticket kitchen तक पहुँचने के लिए wait, server pick up के लिए wait, table तक आने के लिए wait। यह है customer feel करता है: chopping के बारे में concern नहीं। Whole elapsed interval "I'm hungry" से "I'm eating" तक concern है।
+**Lead time** time है order place किए से eating तक। You ordered 6:02, eating 6:37। 35 minutes — लेकिन उनमें से केवल 25 cooking थे। बाद में 10 मिनट हैं: waiter order take करने के लिए wait, ticket kitchen तक पहुँचने के लिए wait, server pick up के लिए wait, table तक आने के लिए wait। यह है customer feel करता है: chopping के बारे में concern नहीं। Whole elapsed interval "I'm hungry" से "I'm eating" तक concern है।
 
  अब restaurant कल्पना करें जो proudly reports "we cooking time reduced 30 minutes से 15!" — और customer still waits 45 minutes क्योंकि order tickets kitchen के सामने queue में accumulate होते हैं, या waiter plate deliver करने में 10 मिनट लेता है। Customer improvement notice नहीं करेगा। Process time halved, lead time same रहा। यह corollary rule है: **a change process time halved करता है और lead time untouched छोड़ता है वह change customer notice नहीं करेगा।**
 
  और map चालीं चीजें process show करना चाहिए — steps, handoffs, waits, exceptions — restaurant version हैं: steps cooking actions; handoffs ticket waiter से chef से server passes; waits queue time और delivery time; exceptions "the sauce is broken, we're starting over" loop dish stove back भेजता है। Exception loop है जिसे हर कोई "not normal" के रूप में describe करता है लेकिन जो सबसे cost लगाता है — क्योंकि sauce टूटने पर, आप केवल एक चीज़ दोबारा नहीं कर रहे, whole 25 minutes work दोबारा कर रहे, और customer lead time doubled।
 
-So: process time work करने वाले लोग feel करते हैं। Lead time customer, manager, money feel करते हैं। Unmein ratio diagnosis है। और अधिकांश process maps steps दिखाते हैं — cooking — और arrows खींचते हैं, लेकिन arrows पर waiting कभी नहीं रखते। Map सही लगता है। सब agree करता है। और यह useless है, क्योंकि cost boxes में कभी नहीं था।
+So: process time work करने वाले लोग feel करते हैं। Lead time customer, manager, money feel करते हैं। उनमें ratio diagnosis है। और अधिकांश process maps steps दिखाते हैं — cooking — और arrows खींचते हैं, लेकिन arrows पर waiting कभी नहीं रखते। Map सही लगता है। सब agree करता है। और यह useless है, क्योंकि cost boxes में कभी नहीं था।
 
 ---
 
@@ -215,7 +215,7 @@ So: process time work करने वाले लोग feel करते ह�
 
 Process mapping तीन उदाहरण, और प्रत्येक क्या सिखाता है।
 
-**Example 1: constraint request-rate limit था।** A platform team throughput capped गया और assumption ki machine capacity problem है। They process map किया और पाया work itself केवल कुछ मिनट लेता है। Queue never drains। Four-step procedure follow, they question 4 पूछा — "what would raise this stage capacity?" — और पाया answer "process faster" नहीं है बल्कि "stop sending this there।" Constraint upstream system द्वारा imposed request-rate limit था, machine capacity नहीं। Fix decision rule change करके fewer items constraint के माध्यम से भेजना था, प्रत्येक item faster process करना नहीं। Lesson: useful answer अक्सर "stop sending it there" है बजाय "process it faster," और यह software नहीं process design change है।
+**Example 1: constraint request-rate limit था।** A platform team throughput capped गया और assumption की machine capacity problem है। They process map किया और पाया work itself केवल कुछ मिनट लेता है। Queue never drains। Four-step procedure follow, they question 4 पूछा — "what would raise this stage capacity?" — और पाया answer "process faster" नहीं है बल्कि "stop sending this there।" Constraint upstream system द्वारा imposed request-rate limit था, machine capacity नहीं। Fix decision rule change करके fewer items constraint के माध्यम से भेजना था, प्रत्येक item faster process करना नहीं। Lesson: useful answer अक्सर "stop sending it there" है बजाय "process it faster," और यह software नहीं process design change है।
 
 **Example 2: batch जिसे explain नहीं कर सकता।** A logistics team monthly reconciliation process map किया। Map पर waits दो handoffs के बीच 3 days showed। Team पूछा whose constraint यह batch protected। Manager said "to ensure consistency." But mapping question follow — "what would they need for a smaller batch to be acceptable?" — answer daily automated summary था, जो existing data के साथ पहले से possible था। Batch manager preference single sitting protect कर रहा था, कोई real constraint नहीं। Fix daily छोटा batch same consistency के साथ था, lead time 80% कम। Lesson: wait जिसे आप attribute नहीं कर सकते finding है, map में gap नहीं। Batching someone constraint rational response है — whose constraint है यह पता करें।
 

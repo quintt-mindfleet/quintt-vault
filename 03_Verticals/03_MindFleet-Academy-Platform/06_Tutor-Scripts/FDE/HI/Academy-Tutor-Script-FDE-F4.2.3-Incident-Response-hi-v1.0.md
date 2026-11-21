@@ -1,5 +1,5 @@
 ---
-title: FDE-F4.2.3 — Incident Response — ट्यूटर स्คริप्ट (हिन्दी)
+title: FDE-F4.2.3 — Incident Response — ट्यूटर स्क्रिप्ट (हिन्दी)
 lesson_id: FDE-F4.2.3
 strand: F4
 strand_title: "Evaluation, Safety and Observability"
@@ -14,194 +14,193 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---
 
-# ट्यूटर स्คริप्ट — FDE-F4.2.3: Incident Response
+# ट्यूटर स्प्ट — F D E-F4.2.3: Incident Response
 
-> **यह स्คริप्ट क्या करती है:** FDE Programme, Strand F4, Unit 9, Lesson 3 — Incident Response सिखाती है. एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में. व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है.
+> **यह स्प्ट क्या करती है:** F D E Programme, Strand F4, Unit 9, Lesson 3 — Incident Response सिखाती है। एक-एक विद्यार्थी के साथ बातचीत वाले ट्यूटर के स्वर में। व्याख्या, संबंध और कोड के उदाहरणों से यह सामग्री को वास्तव में महसूस कराती है। 
 >
-> **उपयोग:** मुख्य स्คริप्ट ही प्राथमिक शिक्षण है. वैकल्पिक स्คริप्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए. कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं.
-
+> **उपयोग:** मुख्य स्प्ट ही प्राथमिक शिक्षण है। वैकल्पिक स्प्ट branching points पर चलाती हैं जब विद्यार्थी को कोई अलग angle चाहिए। कोड उदाहरण सभी भाषाओं में अंग्रेज़ी में ही रहते हैं। 
 ---
 
-## मुख्य स्คริप्ट
+## मुख्य स्प्ट
 
 ### शुरुवात — woh theory jo fix ban jati thi
 
-learning platform pe ek administrator route HTTP 500 return karne lagti hai. administrator login kar sakta hai, learner-facing product use kar sakta hai, modules browse kar sakta hai aur lessons complete kar sakta hai. sirf student-provisioning page fail hota hai.
+learning platform पर एक administrator route H T T P 500 return करने लगती है। administrator login कर सकता है, learner-facing product use कर सकता है, modules browse कर सकता है और lessons complete कर सकता है। सिर्फ़ student-provisioning page fail होता है।
 
-ek ghante ke andar team ke paas ek theory hai, aur ye achha theory hai. platform ka user table mein row-level security policies hain jo helper functions ko call karti hain caller administrator hai ya trainer hai ye determine karne ke liye. ye helpers same table query karti hain. ek specific mitigation ke bina — helpers ko elevated rights aur fixed search path ke saath run karne se — ye pattern recursive policy evaluation cause karta hai, aur ek multi-user tenant pe database stack-depth failure produce kar sakta hai. mitigation ek known migration hai, aur symptom match karta hai: ek route, tenant-wide query, baaki sab theek.
+एक ghante के अंदर team के पास एक theory है, और ye achha theory है। platform का user table में row-level security policies हैं jo helper functions को call करती हैं caller administrator है ya trainer है ye determine करने के लिए। ye helpers same table query करती हैं। एक specific mitigation के बिना — helpers को elevated rights और fixed search path के साथ run करने से — ye pattern recursive policy evaluation cause करता है, और एक multi-user tenant पर database stack-depth failure produce कर सकता है। mitigation एक known migration है, और symptom match करता है: एक route, tenant-wide query, baaki sab theek.
 
-**Woh pehle se apply ho chuki thi.** production ke against read-only verification ne dekha ki migration present hai, migration range repository ke saath sync hai, pending migrations zero hai, aur dono helper functions pehle se hi elevated-rights aur fixed-search-path properties carry kar rahi hain theory ki zaroorat thein. theory sirf unproven nahi thi; woh disproved thi, minutes mein gather ki gayi evidence se.
+**वह पहले से apply ho chuki थी.** production के against read-only verification ne देखा की migration present है, migration range repository के साथ sync है, pending migrations zero है, और दोनों helper functions पहले से ही elevated-rights और fixed-search-path properties carry कर रही हैं theory की ज़रूरत thein. theory सिर्फ़ unproven नहीं थी; वह disproved थी, minutes में gather की गई evidence से।
 
-near-miss ye hai. plausible remediation — pending migration apply karna, ya functions hand-edit karna, ya **error jaane ke liye row-level security weak karna** — ek production database par apply hogi woh cheez fix karne ke liye jo toot nahi hui thi. in tee mein se do actions difficulty se reversible hain. tee-sa number ek security regression hai, incident ke dauran deliberately introduced, achhe theory wale capable logon se.
+near-miss ye है। plausible remediation — pending migration apply करना, ya functions hand-edit करना, ya **error jaane के लिए row-level security weak करना** — एक production database पर apply होगी वह cheez fix करने के लिए jo toot नहीं हुई थी। in tee में से do actions difficulty से reversible हैं। tee-sa number एक security regression है, incident के dauran deliberately introduced, achhe theory वाले capable logon से।
 
-> **woh hypothesis jo symptom explain karta hai woh uske caused ki evidence nahi hai. dono ke beech ki doori, kisi bhi cheez ko change karne se pehle, ek query hai, read-only run.**
+> **वह hypothesis jo symptom explain करता है वह उसके caused की evidence नहीं है। दोनों के बीच की doori, किसी भी cheez को change करने से पहले, एक query है, read-only run.**
 
-evidence jo akhir mein dikhi woh narrow thi: route ne upstream authentication service ko call kiya aur response ek bare array hai ye assume kiya, jabki production wrapped object return kar sakta tha. wrapper ko list ke roop mein iterate karna, response assembled hone se pehle throw kar diya, aur route ne exception ko 500 mein convert kar diya. database mein kuch bhi galat nahi tha.
+evidence jo akhir में dikhi वह narrow थी: route ne upstream authentication service को call किया और response एक bare array है ye assume किया, jabki production wrapped object return कर सकता था। wrapper को list के roop में iterate करना, response assembled होने से पहले throw कर दिया, और route ne exception को 500 में convert कर दिया। database में कुछ भी गलत नहीं था।
 
-ye chapter ka arc hai: **bai extended outages hard problem se caused nahi hote hain. woh confident wrong diagnosis ko act kiya jaane se, aur uske baad undo ka kaam kiye jaane se hote hain.**
+ye chapter का arc है: **bai extended outages hard problem से caused नहीं होते हैं। वह confident wrong diagnosis को act किया jaane से, और उसके बाद undo का kaam किए jaane से होते हैं.**
 
 [BRANCH: "incident aane pe pehla kaam kya hai? cause hunt shuru karte ho?"]
 → वैकल्पिक 1: analogy
 
 ### scope pehle cause se
 
-09:40 pe team cause chahti hai. professional sequence scope pehle hai, kyoki scope ye determine karta hai ki aapki pressure kahan hai, kya batana padega, aur kya cause hunt calmly chal sakta hai.
+09:40 पर team cause चाहती है। professional sequence scope पहले है, kyoki scope ye determine करता है की आपकी pressure कहाँ है, क्या बताना padega, और क्या cause hunt calmly chal सकता है।
 
-| scoping sawaal | ye jawab deta hai | ye galat karne ka cost |
+| scoping sawaal | ye jawab देता है | ye गलत करने का cost |
 |---|---|---|
-| **kya affect hua hai?** | surface, concretely | customer jo experience nahi kar raha us symptom fix karna |
-| **kaun affect hua hai?** | ek population, ya "abhi tak nahi bata sakte" | galat logon ko notification bhejna, ya koi nahi bhejna |
-| **kab se?** | timestamp, minute tak | wrong window par root-cause search |
-| **ye aur zyada kharab ho raha hai?** | trend | slow bleed ko steady state treat karna |
-| **kya abhi bhi kaam kar raha hai?** | verified remainder | ek aisi cheez disable kar dena jo theek thi |
+| **क्या affect हुआ है?** | surface, concretely | customer jo experience नहीं कर रहा us symptom fix करना |
+| **कौन affect हुआ है?** | एक population, ya "abhi तक नहीं bata सकते" | गलत logon को notification bhejna, ya कोई नहीं bhejna |
+| **कब से?** | timestamp, minute तक | wrong window पर root-cause search |
+| **ye और ज़्यादा kharab ho रहा है?** | trend | slow bleed को steady state treat करना |
+| **क्या abhi भी kaam कर रहा है?** | verified remainder | एक aisi cheez disable कर देना jo theek थी |
 
-aakhri row woh hai jo pehle ghante ka sabse valuable artefact banati hai: **what still works ka ek surface-by-surface statement.** incident mein, learner path assume nahi kiya gaya tha ki woh unaffected hai, woh *verified* hui thi — authentication, dashboard, module aur lesson access, aur ek complete lesson sab independently check kiye gaye the jab administrator route fail ho rahi thi.
+aakhri row वह है jo पहले ghante का सबसे valuable artefact banati है: **what still works का एक surface-by-surface statement.** incident में, learner path assume नहीं किया गया था की वह unaffected है, वह *verified* हुई थी — authentication, dashboard, module और lesson access, और एक complete lesson sab independently check किए गए the jab administrator route fail ho रही थी।
 
-> **"ye isolated hai" ek claim hai jab tak har ek surface check nahi hua. fir woh ek finding ban jati hai, aur ye woh finding hai jo aise incident ko escalate rok deti hai jo escalate ki zaroorat nahi hai — aur zyada important hai, aise incident ko miss rok deti hai jise zaroorat hai.**
+> **"ye isolated है" एक claim है jab तक har एक surface check नहीं हुआ। fir वह एक finding ban jati है, और ye वह finding है jo aise incident को escalate rok देती है jo escalate की ज़रूरत नहीं है — और ज़्यादा important है, aise incident को miss rok देती है jise ज़रूरत है.**
 
-severity aksar wrong signal se assign ki jati hai: status code, stack trace, channel ka noise. sahi input ek person ka consequence hai. incident moderate band mein hai, aur uska record wahi kehta hai — *operator workflow impaired, learner path unaffected* — error ke roop mein describe kiye bajaye affected surface ko naam dete hue. woh sentence tee cheezein ek saath kar rahi thi: response tempo set ki, team ko bata rahi thi ki kya customer ko interrupt karna hai, aur ye define kar rahi thi ki kya regression kaisi escalate worth hogi.
+severity aksar wrong signal से assign की jati है: status code, stack trace, channel का noise. सही input एक person का consequence है। incident moderate band में है, और उसका record wahi kehta है — *operator workflow impaired, learner path unaffected* — error के roop में describe किए bajaye affected surface को naam देते हुए। वह sentence tee cheezein एक साथ कर रही थी: response tempo set की, team को bata रही थी की क्या customer को interrupt करना है, और ye define कर रही थी की क्या regression kaisi escalate worth होगी।
 
-do failure modes correct behaviour ke aage-peeche hain. **Under-scoping:** failing route ko problem ki extent maan liya jata hai kyoki ye report kiya gaya ek waqt thi. remedy verified surface ki list hai, aur symptom se reasoning ke bajaye usko check karne ki discipline hai. **Over-scoping by association:** recent wahi system jo same system touch kiya woh sab suspect kiya jata hai, jo incident ko deployment review mein badal deta hai. remedy timestamps ke saath evidence hai: first failure se pehle kya change hua, nahi uske aas-paas kya change hua.
+do failure modes correct behaviour के aage-peeche हैं। **Under-scoping:** failing route को problem की extent maan लिया jata है kyoki ye report किया गया एक waqt थी। remedy verified surface की list है, और symptom से reasoning के bajaye usko check करने की discipline है। **Over-scoping by association:** recent wahi system jo same system touch किया वह sab suspect किया jata है, jo incident को deployment review में badal देता है। remedy timestamps के साथ evidence है: first failure से पहले क्या change हुआ, नहीं उसके aas-paas क्या change हुआ।
 
-ye dusra hai ki release identity telemetry (F4.2.1) ka worth hai. "ye release ke saath shuru hua?" ek query mein jawab woh do ghante argument ko collapse kar deta hai ek fact mein.
+ye dusra है की release identity telemetry (F4.2.1) का worth है। "ye release के साथ shuru हुआ?" एक query में jawab वह do ghante argument को collapse कर देता है एक fact में।
 
 ### remediate se pehle hypothesis verify karo
 
-incident ke dauran remediation ek live system par ek action hai, aur uncertainty ke under actions ek specific cost asymmetry rakhte hain: **hypothesis ko verify karna minutes leta hai aur reversible hai; galat hypothesis par act karna hours leta hai aur woh nahi ho sakta.**
+incident के dauran remediation एक live system पर एक action है, और uncertainty के under actions एक specific cost asymmetry रखते हैं: **hypothesis को verify करना minutes लेता है और reversible है; गलत hypothesis पर act करना hours लेता है और वह नहीं ho सकता.**
 
-| action | agar hypothesis sahi hai | agar woh galat hai |
+| action | अगर hypothesis सही है | अगर वह गलत है |
 |---|---|---|
-| production par read-only query | cause confirm karta hai, minutes | kuch confirm nahi karta, minutes, koi nuksaan nahi |
-| migration apply karna | fix kar sakta hai | ek production schema bina kisi reason ke change karta hai |
-| function hand-edit | fix kar sakta hai | production ko uski definition se diverge kar deta hai (F3.2.3 ka drift) |
-| access control weak karna | symptom unblock kar sakta hai | security regression, deliberately introduced |
-| error chhupane ke liye frontend patch | woh chhupat hai | **failure unobserved continue karti hai** |
+| production पर read-only query | cause confirm करता है, minutes | कुछ confirm नहीं करता, minutes, कोई nuksaan नहीं |
+| migration apply करना | fix कर सकता है | एक production schema बिना किसी reason के change करता है |
+| function hand-edit | fix कर सकता है | production को उसकी definition से diverge कर देता है (F3.2.3 का drift) |
+| access control weak करना | symptom unblock कर सकता है | security regression, deliberately introduced |
+| error chhupane के लिए frontend patch | वह chhupat है | **failure unobserved continue करती है** |
 
-aakhri row ye hai jise rule ke roop mein memorise hona chahiye kahan caution nahi: **failure ko suppress karna fix nahi hai, aur woh ek visible incident ko invisible mein badal deti hai.** client failure gracefully present kar sakti hai — ye product decision hai — lekin woh kabhi bhi success report nahi kar sakti jo woh nahi mili thi.
+aakhri row ye है jise rule के roop में memorise होना चाहिए कहाँ caution नहीं: **failure को suppress करना fix नहीं है, और वह एक visible incident को invisible में badal देती है.** client failure gracefully present कर सकती है — ye product decision है — लेकिन वह kabhi भी success report नहीं कर सकती jo वह नहीं mili थी।
 
 ### verification standard
 
-hypothesis verify kiya jata hai jab **ek read-only observation jise alag taraf se aana possible tha** ye support karta hai. tee properties:
+hypothesis verify किया jata है jab **एक read-only observation jise alag taraf से आना possible था** ye support करता है। tee properties:
 
 | Property | kyon |
 |---|---|
-| **Read-only** | incident ka waqt aapke diagnostic ne state change kiya ye discover karne ka jagah nahi hai |
-| **Falsifiable** | query ke paas theory ko disprove karne ki kshamata honi chahiye; warna woh confirmation ritual hai |
-| **Recorded** | queries aur unka results record mein rehna chahiye, agla person unhe repeat nahi karega |
+| **Read-only** | incident का waqt आपके diagnostic ne state change किया ye discover करने का जगह नहीं है |
+| **Falsifiable** | query के पास theory को disprove करने की kshamata होनी चाहिए; warna वह confirmation ritual है |
+| **Recorded** | queries और उनका results record में rehna चाहिए, agla person उन्हें repeat नहीं karega |
 
-> **verification ka maqsad apne explanation confirm karna nahi hai. ye aapke explanation ko sasti mein marne ka ek chance dena hai.**
+> **verification का maqsad अपने explanation confirm करना नहीं है। ye आपके explanation को sasti में marne का एक chance देना है.**
 
 ### jab theory disproved ho jaaye, systematically widen karo search
 
-disproved theory ke baad failure mode guesswork mein drift hai, jahan har naya candidate plausibility se choose kiya jata hai structure ke bajaye. remedy ek checklist hai jo request path ko ek khaas order mein walk karta hai:
+disproved theory के बाद failure mode guesswork में drift है, जहाँ har नया candidate plausibility से choose किया jata है structure के bajaye. remedy एक checklist है jo request path को एक khaas order में walk करता है:
 
 | Layer | sawaal | typical findings |
 |---|---|---|
-| Entry | authorization is route pe intended behave kar raha hai? | dusri routes se route ka claim ya role check differ karta hai |
-| Data boundary | tenancy context bound hai, aur query uske saath carry karta hai? | F3.1.3 ka missing predicate |
-| Query | query ek shape ya constraint assume karta hai? | ordering, nulls ya cardinality ka assumption |
-| Dependencies | ye route kya call karta hai jo doosri nahi? | upstream service, aur uski response contract |
-| Assembly | response kahan construct kiya jata hai, aur kya throw kar sakta hai? | fetch aur serialise ke beech ek unguarded assumption |
-| Conversion | exception status code kahan hua? | ek catch-all jo category ke bina 500 report karta hai |
+| Entry | authorization is route पर intended behave कर रहा है? | dusri routes से route का claim ya role check differ करता है |
+| Data boundary | tenancy context bound है, और query उसके साथ carry करता है? | F3.1.3 का missing predicate |
+| Query | query एक shape ya constraint assume करता है? | ordering, nulls ya cardinality का assumption |
+| Dependencies | ye route क्या call करता है jo doosri नहीं? | upstream service, और उसकी response contract |
+| Assembly | response कहाँ construct किया jata है, और क्या throw कर सकता है? | fetch और serialise के बीच एक unguarded assumption |
+| Conversion | exception status code कहाँ हुआ? | एक catch-all jo category के बिना 500 report करता है |
 
-teeno aur chhahte rows woh hain jha incident actually rehti thi — route ne upstream authentication service call kiya, aur assembly step ne jo aaya uski shape assume ki. path ko ek order mein walk karna ek pass mein us tak pahunchega, aur plausibility-driven guessing ke doosre round se sooner pahunchega.
+तीनों और chhahte rows वह हैं jha incident actually rehti थी — route ne upstream authentication service call किया, और assembly step ne jo आया उसकी shape assume की। path को एक order में walk करना एक pass में us तक pahunchega, और plausibility-driven guessing के doosre round से sooner pahunchega.
 
-**ye diagnostic worth carry karne hai:** jab theory expire ho jaaye, to "aur kya ho sakta hai" puchna nahi hai. puchna hai "ye route kya karta hai jo working routes nahi karte" — kyoki working routes ek control group hain, aur woh pura waqt wahi rahi thin.
+**ye diagnostic worth carry करने है:** jab theory expire ho jaaye, to "और क्या ho सकता है" puchna नहीं है। puchna है "ye route क्या करता है jo working routes नहीं करते" — kyoki working routes एक control group हैं, और वह pura waqt wahi रही thin.
 
 ### upstream contract woh hypothesis hai jo aap kabhi nahi likhte
 
-deeper lesson invisible assumptions ke baare mein hai jo kabhi stating nahi kiye jaane ki vajah se. route ne assume kiya ki uski dependency list return karta hai. woh route ke test kiye gaye environments mein list return karna tha, aur production mein object, aur koi bhi test uske catch nahi sakta tha kyoki tests bhi wahi list supply karti thin.
+deeper lesson invisible assumptions के baare में है jo kabhi stating नहीं किए jaane की vajah से। route ne assume किया की उसकी dependency list return करता है। वह route के test किए गए environments में list return करना था, और production में object, और कोई भी test उसके catch नहीं सकता था kyoki tests भी wahi list supply करती thin.
 
-**apne control nahi kiye hui cheez ko kisi ko call karne se ek unverified hypothesis contract ke baare mein.** tee practices exposure kam karti hain, aur un mein se koi bhi exotic nahi hai: **boundary par normalise karo** — documented shapes ko accept karo, jo nahi hain woh reject karo; **response ke bajaye field fail karo** — incident ka fix optional email lookup ko non-fatal banata hai aur placeholder return karta hai. ek optional enrichment degrade hona chahiye; ek required field fail hona chahiye. ye decide karna design ka kaam hai, aur uske *baad* incident mein karna pressure ke under karna hai; **verify kiya ja sakne wala type ke bajaye expected type pe trust nahi karna chahiye.**
+**अपने control नहीं किए हुई cheez को किसी को call करने से एक unverified hypothesis contract के baare में.** tee practices exposure कम करती हैं, और un में से कोई भी exotic नहीं है: **boundary पर normalise करें** — documented shapes को accept करें, jo नहीं हैं वह reject करें; **response के bajaye field fail करें** — incident का fix optional email lookup को non-fatal banata है और placeholder return करता है। एक optional enrichment degrade होना चाहिए; एक required field fail होना चाहिए। ye decide करना design का kaam है, और उसके *बाद* incident में करना pressure के under करना है; **verify किया जा sakne वाला type के bajaye expected type पर trust नहीं करना चाहिए.**
 
-> **ek optional dependency jo whole response fail kar sakta hai woh ek bug ke costume mein aai hui design defect hai.**
+> **एक optional dependency jo whole response fail कर सकता है वह एक bug के costume में aai हुई design defect है.**
 
 [BRANCH: "ek aisa incident ka real example dikha sakte ho jisme obvious theory galat thi?"]
 → वैकल्पिक 2: examples
 
 ### incident honest mein closing karna
 
-remediation ko form ke roop mein study worth hai, kyoki woh average incident fix se zyada disciplined hai:
+remediation को form के roop में study worth है, kyoki वह average incident fix से ज़्यादा disciplined है:
 
-| Element | ye kya kiya | ye generalise kyon karta hai |
+| Element | ye क्या किया | ye generalise kyon करता है |
 |---|---|---|
-| **boundary par normalise** | anki hui do response shapes ko accept kiya | aap apne control nahi kare hui contracts drift karti hain; drift ko ek jagah absorb karo |
-| **validate aur filter** | malformed entries ko trust karne ke bajaye discard kiya | partial data exception se better hai |
-| **optional field degrade** | email lookup failure ke liye placeholder, failure nahi | optional enrichment response fail nahi kar sakti |
-| **sirf implicated cheez change** | koi bhi database, schema, access-control ya client change nahi | chaar layers change karne wala fix kuch bhi naam nahi de sakta |
-| **release path se ship karo** | built, gated, named version deployed, prior version retained | F4.2.2 ka poora argument, pressure ke under apply kiya gaya |
-| **verification ke baad accept karo** | route success return kiya, search kaam kiya, unauthenticated case abhi bhi refuse kiya, regressions check kiye | acceptance evidence hai, deployment message nahi |
+| **boundary पर normalise** | anki हुई do response shapes को accept किया | aap अपने control नहीं kare हुई contracts drift करती हैं; drift को एक जगह absorb करें |
+| **validate और filter** | malformed entries को trust करने के bajaye discard किया | partial data exception से better है |
+| **optional field degrade** | email lookup failure के लिए placeholder, failure नहीं | optional enrichment response fail नहीं कर सकती |
+| **सिर्फ़ implicated cheez change** | कोई भी database, schema, access-control ya client change नहीं | चार layers change करने वाला fix कुछ भी naam नहीं de सकता |
+| **release path से ship करें** | built, gated, named version deployed, prior version retained | F4.2.2 का पूरा argument, pressure के under apply किया गया |
+| **verification के बाद accept करें** | route success return किया, search kaam किया, unauthenticated case abhi भी refuse किया, regressions check किए | acceptance evidence है, deployment message नहीं |
 
-chhahte row woh hai jo incident ke dauran hold karna hardest hai, aur woh woh hai jo incident ke baad diagnosable banati hai. **chaar cheezein change karne wala fix kuch bhi naam nahi de sakta.**
+chhahte row वह है jo incident के dauran hold करना hardest है, और वह वह है jo incident के बाद diagnosable banati है। **चार cheezein change करने वाला fix कुछ भी naam नहीं de सकता.**
 
-incience system kaam karna se close nahi hota. woh advance mein likhi hui criteria ko satisfy karke close hota hai, kyoki system kaam karta hai woh waqt har kisi ka attention evaporate hota hai. closure list mein environmental facts, failing operation approved account ke liye success return karna, secondary operation (search) error ke bina kaam karna, unauthenticated case abhi bhi refuse karna, unaffected surfaces apne smoke checks pass karna, log incident ki signature record nahi kar raha, aur — jo records sabse jaada omit karti hain — ek aisi deferred criterion ko separately verify kiye bina chhoda jaana hai.
+incience system kaam करना से close नहीं होता। वह advance में likhi हुई criteria को satisfy karke close होता है, kyoki system kaam करता है वह waqt har किसी का attention evaporate होता है। closure list में environmental facts, failing operation approved account के लिए success return करना, secondary operation (search) error के बिना kaam करना, unauthenticated case abhi भी refuse करना, unaffected surfaces अपने smoke checks pass करना, log incident की signature record नहीं कर रहा, और — jo records सबसे jaada omit करती हैं — एक aisi deferred criterion को separately verify किए बिना chhoda जाना है।
 
-> **ek incident jise ek naam diya hua residual risk ke saath close kiya jaaye woh woh cheez ke saath close kiye jaane wale incident se zyada trustworthy hai, kyoki doosra aksar dekhne ka decision nahi hai.**
+> **एक incident jise एक naam दिया हुआ residual risk के साथ close किया jaaye वह वह cheez के साथ close किए jaane वाले incident से ज़्यादा trustworthy है, kyoki doosra aksar dekhne का decision नहीं है.**
 
-record ke teeno audiences hain aur ek test hai. test hai: **koi anjaan insaan ye reconstruct kar sakta hai ki ye kaise hua, aur kya kiya gaya aur kya nahi kiya gaya?** ek aisa record jo "v18 deploy karke fix kiya" kehta hai woh ispe fail karta hai. ek aisa record jo kehta hai ki theory X thi, use khatam karne wali evidence Y thi, cause Z tha, fix sirf W change kiya, aur ek capability abhi bhi verify nahi hui hai, woh pass karta hai.
+record के तीनों audiences हैं और एक test है। test है: **कोई anjaan insaan ye reconstruct कर सकता है की ye कैसे हुआ, और क्या किया गया और क्या नहीं किया गया?** एक aisa record jo "v18 deploy karke fix किया" kehta है वह ispe fail करता है। एक aisa record jo kehta है की theory X थी, use खत्म करने वाली evidence Y थी, cause Z था, fix सिर्फ़ W change किया, और एक capability abhi भी verify नहीं हुई है, वह pass करता है।
 
 ### woh jo important hai
 
-> **incident ka sabse expensive hissa aksar defect nahi hai. woh confident wrong diagnosis hai, aur uske undo ka kaam hai.**
+> **incident का सबसे expensive hissa aksar defect नहीं है। वह confident wrong diagnosis है, और उसके undo का kaam है.**
 
-incident ki theory plausible thi, known failure class se match karti thi, aur ek aisi remediation ko point karti thi jo production database change kar degi aur — uske worst form mein — error jaane ke liye access control weak kar degi. property read-only query, touched hone se pehle run kiye, ek single pass mein uske khatam kar diya.
+incident की theory plausible थी, known failure class से match करती थी, और एक aisi remediation को point करती थी jo production database change कर देगी और — उसके worst form में — error jaane के लिए access control weak कर देगी। property read-only query, touched होने से पहले run किए, एक single pass में उसके खत्म कर दिया।
 
-ye hai woh habit jiske taraf ye strand chhah chapters se build ho rahi thi. evaluation ne aapko system kabhi achha hai ye jaanne ki kshamata di. observability ne aapko puchna sikhaya ki kya ho raha hai. release discipline ne aapko batana sikhaya ki kya chal raha hai aur wapas jaana possible hai. incident response woh jagah hai jahan tee dono time pressure ke under use kiye jaate hain, tired logon se — aur uske baad jo bhi survive karta hai woh ek aise method hai jo advance likha gaya hai aur aisi evidence hai jise check kiya ja sake arguments ke bajaye.
+ye है वह habit जिसके taraf ye strand chhah chapters से build ho रही थी। evaluation ne आपको system kabhi achha है ye jaanne की kshamata di. observability ne आपको puchna sikhaya की क्या ho रहा है। release discipline ne आपको बताना sikhaya की क्या chal रहा है और wapas जाना possible है। incident response वह जगह है जहाँ tee दोनों time pressure के under use किए जाते हैं, tired logon से — और उसके बाद jo भी survive करता है वह एक aise method है jo advance likha गया है और aisi evidence है jise check किया जा sake arguments के bajaye.
 
 ### closing — strand F4 ka end
 
-teen sawaal:
+तीन sawaal:
 
-1. incident ka pehla sawaal kya hai, aur "why" nahi "who" kya vajah se hai?
-2. verification check ko tee properties kya honi chahiye, aur suppressed failure kabhi bhi fix nahi kya vajah se?
-3. ek incident jise ek naam diya hua residual risk ke saath close kiya jaaye woh all-green close se trustworthy kya vajah se hai?
+1. incident का pehla sawaal क्या है, और "why" नहीं "who" क्या vajah से है?
+2. verification check को tee properties क्या होनी चाहिए, और suppressed failure kabhi भी fix नहीं क्या vajah से?
+3. एक incident jise एक naam दिया हुआ residual risk के साथ close किया jaaye वह all-green close से trustworthy क्या vajah से है?
 
-**Strand F4 ka end — Evaluation, Safety and Observability.** Chhah lessons. **Next: Strand F5 — Consulting and Customer Delivery,** chhah lessons tee units, jahan programme ka technical sab kisi kaam wale engagement mein convert ho jayega: workflow evidence interview, opportunity framing, scoping, audience communicating, objections handling, aur value proving.
+**Strand F4 का end — Evaluation, Safety and Observability.** Chhah lessons. **Next: Strand F5 — Consulting and Customer Delivery,** chhah lessons tee units, जहाँ programme का technical sab किसी kaam वाले engagement में convert ho jayega: workflow evidence interview, opportunity framing, scoping, audience communicating, objections handling, और value proving.
 
 ---
 
 ## वैकल्पिक 1: analogy
 
-> **trigger:** "incident aane pe pehla kaam kya hai? cause hunt shuru karte ho?"
-> **purpose:** medical triage analogy se scope-before-cause samjhana.
+> **trigger:** "incident aane पर pehla kaam क्या है? cause hunt shuru करते ho?"
+> **purpose:** medical triage analogy से scope-before-cause samjhana.
 > **duration:** ~2 min
 
-is tarah socho. ek patient emergency department aata hai. doctor pehla kaam CT scan order karna aur cause hunt nahi karta. pehla kaam triage hai: patient breathe kar raha hai? heart beating hai? conscious hai? pulse, blood pressure, pain level kya hai? woh scope hai — ye kitni urgent hai, kya affect hua hai, aur kya abhi bhi kaam kar raha hai.
+is तरह socho. एक patient emergency department आता है। doctor pehla kaam CT scan order करना और cause hunt नहीं करता। pehla kaam triage है: patient breathe कर रहा है? heart beating है? conscious है? pulse, blood pressure, pain level क्या है? वह scope है — ye kitni urgent है, क्या affect हुआ है, और क्या abhi भी kaam कर रहा है।
 
-cause ke baad hi doctor sochta hai. engineering mein bhi wahi reason hai: scope pressure determine karta hai, kya bataya jaana chahiye, aur kya cause hunt calmly chal sakta hai. agar aap cause hunt shuru kar dete ho bina pata lgaye ki kya affect hua hai, to aap symptom fix kar sakte ho jo customer experience nahi kar raha tha — ya, zyada bura, aap galat logon ko notification bhej sakte ho, ya koi nahi bhej sakte.
+cause के बाद ही doctor सोचता है। engineering में भी wahi reason है: scope pressure determine करता है, क्या बताया जाना चाहिए, और क्या cause hunt calmly chal सकता है। अगर aap cause hunt shuru कर देते ho बिना pata lgaye की क्या affect हुआ है, to aap symptom fix कर सकते ho jo customer experience नहीं कर रहा था — ya, ज़्यादा bura, aap गलत logon को notification bhej सकते ho, ya कोई नहीं bhej सकते।
 
-paanch scoping sawaal triage ka form hain: kya affect hua hai, kya affect hua hai, kab se, ye aur kharab ho raha hai, aur kya abhi bhi kaam kar raha hai. aakhri — what still works — pehle ghante ka sabse valuable artefact banata hai. incident mein, learner path assume nahi kiya gaya tha ki woh unaffected hai. ye verified hui: authentication, dashboard, modules, lessons — admin route fail ho rahi thi uske dauran har ek independently check kiya gaya. "ye isolated hai" ek claim tha jab tak har ek surface check nahi hua; fir woh ek finding ban gayi.
+पाँच scoping sawaal triage का form हैं: क्या affect हुआ है, क्या affect हुआ है, कब से, ye और kharab ho रहा है, और क्या abhi भी kaam कर रहा है। aakhri — what still works — पहले ghante का सबसे valuable artefact banata है। incident में, learner path assume नहीं किया गया था की वह unaffected है। ye verified हुई: authentication, dashboard, modules, lessons — admin route fail ho रही थी उसके dauran har एक independently check किया गया। "ye isolated है" एक claim था jab तक har एक surface check नहीं हुआ; fir वह एक finding ban गई।
 
-aur severity consequence se assign ki jaati hai, error se nahi. broken arm wala patient emergency nahi hai agar heart theek hai; chest pain wala patient emergency hai, symptom minor lagne par bhi. incident moderate band mein hai kyoki ek operator workflow impaired tha aur learner path unaffected tha — aur woh sentence response tempo set ki, team ko batayi ki customer ko interrupt karna hai ya nahi, aur regression kaisi escalate worth hogi ye define kiya.
+और severity consequence से assign की जाती है, error से नहीं। broken arm वाला patient emergency नहीं है अगर heart theek है; chest pain वाला patient emergency है, symptom minor lagne पर भी। incident moderate band में है kyoki एक operator workflow impaired था और learner path unaffected था — और वह sentence response tempo set की, team को batayi की customer को interrupt करना है ya नहीं, और regression kaisi escalate worth होगी ye define किया।
 
-to sequence hai: scope pehle, fir cause. kyoki scope galat karne ka cost — wrong fix, wrong notification, missed escalation — cause dhundhne se pehle hi dena padta hai.
+to sequence है: scope पहले, fir cause. kyoki scope गलत करने का cost — wrong fix, wrong notification, missed escalation — cause dhundhne से पहले ही देना padta है।
 
 ---
 
 ## वैकल्पिक 2: examples
 
-> **trigger:** "ek aisa incident ka real example dikha sakte ho jisme obvious theory galat thi?"
-> **purpose:** incident-response failures aur disciplines ke concrete examples.
+> **trigger:** "एक aisa incident का real example dikha सकते ho jisme obvious theory गलत थी?"
+> **purpose:** incident-response failures और disciplines के concrete examples.
 > **duration:** ~2 min
 
-incident-response situations ke tee examples hain, aur har ek kya sikhata hai.
+incident-response situations के tee examples हैं, और har एक क्या sikhata है।
 
-**example 1: woh theory jo already apply ho chuki thi.** administrator route HTTP 500 return karne lagi. team ke paas strong theory tha: recursive row-level security policy evaluation database stack-depth failure, known migration fix ke saath. act karne se pehle, unhone production par read-only checks chale — aur paya ki migration pehle se hi apply ho chuki hai, range sync hai, pending nahi hai, aur helper functions pehle se hi required properties ke saath hain. theory minutes mein disproved ho gayi. plausible remediation — migration dobara apply karna, ya security policy weak karna — production database ko toot nahi hui cheez fix karne ke liye change kar dega. lesson: symptom explain karta hua hypothesis caused ki evidence nahi hai; dono ke beech ki doori ek read-only query hai.
+**example 1: वह theory jo already apply ho chuki थी.** administrator route H T T P 500 return करने lagi. team के पास strong theory था: recursive row-level security policy evaluation database stack-depth failure, known migration fix के साथ। act करने से पहले, unhone production पर read-only checks chale — और paya की migration पहले से ही apply ho chuki है, range sync है, pending नहीं है, और helper functions पहले से ही required properties के साथ हैं। theory minutes में disproved ho गई। plausible remediation — migration dobara apply करना, ya security policy weak करना — production database को toot नहीं हुई cheez fix करने के लिए change कर देगा। lesson: symptom explain करता हुआ hypothesis caused की evidence नहीं है; दोनों के बीच की doori एक read-only query है।
 
-**example 2: suppressed failure.** model-gateway timeout tutor errors cause kar raha tha. ek developer ne frontend patch kiya friendly message dikhane ke liye error ke bajaye, taaki support queue chup ho jaaye. gateway timeout continue hui, lekin koi nahi dekh raha tha — failure unobserved continue hui. weeks baad, ek learner ko ungrounded answer mili kyoki system parametric memory mein fallback ho gaya tha kisi indication ke bina. lesson: failure ko suppress karna fix nahi hai; ye visible incident ko invisible mein badal deti hai. client failure gracefully present kar sakti hai, lekin success report kar sakti hai jo woh receive nahi ki thi kabhi bhi nahi.
+**example 2: suppressed failure.** model-gateway timeout tutor errors cause कर रहा था। एक developer ne frontend patch किया friendly message dikhane के लिए error के bajaye, taaki support queue chup ho jaaye. gateway timeout continue हुई, लेकिन कोई नहीं dekh रहा था — failure unobserved continue हुई। weeks बाद, एक learner को ungrounded answer mili kyoki system parametric memory में fallback ho गया था किसी indication के बिना। lesson: failure को suppress करना fix नहीं है; ye visible incident को invisible में badal देती है। client failure gracefully present कर सकती है, लेकिन success report कर सकती है jo वह receive नहीं की थी kabhi भी नहीं।
 
-**example 3: unverified upstream contract.** route ne upstream authentication service ko call kiya aur response bare array hai ye assume kiya. test environments mein woh list return karta tha; production mein wrapped object. wrapper ko list ke roop mein iterate karna, response assembled hone se pehle throw ho gaya, aur route ne exception ko 500 mein convert kiya. koi bhi test iske catch nahi sakta tha, kyoki tests bhi wahi shape supply karti thin. fix ne boundary par anki hui do observed shapes normalise kiya, optional email lookup ko non-fatal banaya taaki failure placeholder degrade de sake 500 ke bajaye — aur aur kuch nahi change kiya — koi bhi database, koi bhi schema, koi bhi access control, koi bhi client nahi. lesson: aapke control nahi karne wali cheez ko call karna contract ke baare mein ek unverified hypothesis hai; boundary par normalise karo, aur har field ke liye decide karo ki failure degrade karni hai ya fail karni hai.
+**example 3: unverified upstream contract.** route ne upstream authentication service को call किया और response bare array है ye assume किया। test environments में वह list return करता था; production में wrapped object. wrapper को list के roop में iterate करना, response assembled होने से पहले throw ho गया, और route ne exception को 500 में convert किया। कोई भी test इसके catch नहीं सकता था, kyoki tests भी wahi shape supply करती thin. fix ne boundary पर anki हुई do observed shapes normalise किया, optional email lookup को non-fatal बनाया taaki failure placeholder degrade de sake 500 के bajaye — और और कुछ नहीं change किया — कोई भी database, कोई भी schema, कोई भी access control, कोई भी client नहीं। lesson: आपके control नहीं करने वाली cheez को call करना contract के baare में एक unverified hypothesis है; boundary पर normalise करें, और har field के लिए decide करें की failure degrade karni है ya fail karni है।
 
-teenon mein pattern: incident ka expensive hissa defect nahi tha. woh confident wrong diagnosis aur uske undo ka kaam tha — ek aisi theory jo pehle se disproved thi, ek failure jo fix ke bajaye suppress hui, ek contract jo assume kiya gaya verified ke bajaye — aur har ek aise waqt par paya gaya jab uski zaroorat thi.
+teenon में pattern: incident का expensive hissa defect नहीं था। वह confident wrong diagnosis और उसके undo का kaam था — एक aisi theory jo पहले से disproved थी, एक failure jo fix के bajaye suppress हुई, एक contract jo assume किया गया verified के bajaye — और har एक aise waqt पर paya गया jab उसकी ज़रूरत थी।
 
 ---
 
 ## branching points का सारांश
 
-| # | trigger text | main script mein location | alternative |
+| # | trigger text | main script में location | alternative |
 |---|---|---|---|
-| 1 | "incident aane pe pehla kaam kya hai? cause hunt shuru karte ho?" | Opening ke baad — "scope pehle cause se" se pehle | alt 1: analogy |
-| 2 | "ek aisa incident ka real example dikha sakte ho jisme obvious theory galat thi?" | "upstream contract woh hypothesis hai jo aap kabhi nahi likhte" ke baad — "incident honest mein closing karna" se pehle | alt 2: examples |
+| 1 | "incident aane पर pehla kaam क्या है? cause hunt shuru करते ho?" | Opening के बाद — "scope पहले cause से" से पहले | alt 1: analogy |
+| 2 | "एक aisa incident का real example dikha सकते ho jisme obvious theory गलत थी?" | "upstream contract वह hypothesis है jo aap kabhi नहीं likhte" के बाद — "incident honest में closing करना" से पहले | alt 2: examples |
 
 ---
 

@@ -14,11 +14,11 @@ estimated_audio_duration: 10 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T1-S01: AI in the Real World (Hindi)
+# Tutor Script — WS-T1-S01: A I in the Real World (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 1 केBe AI Governance विषयों को संवादात्मक शैली में पढ़ाने वाला विคอस ट्यूटर स्क्रिपट।
+> **यह स्क्रिपट क्या करता है:** Session 1 केBe A I Governance विषयों को संवादात्मक शैली में पढ़ाने वाला विस ट्यूटर स्क्रिपट।
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्प实验室 points पर triggered होते हैं।
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं।
 
 ---
 
@@ -26,15 +26,15 @@ created: 2026-11-08
 
 ### शुरुआत — नौकरी के इंटरव्यू सवाल
 
-自己做作业想象 करिए कि आपने अपनी डिग्री — BCA, BSc CS, B.Com, कोई भी stream — पूरी कर ली है। आपने Python सीख लिया है। आपने machine learning project किया है। आपने ChatGPT इस्तेमाल किया है। आप एक बैंक, pharmasi company, या लॉजिस्टिक्स firm में नौकरी के लिए इंटरव्यू के लिए जा रहे हैं।
+ज़रा सोचिए करिए कि आपने अपनी डिग्री — B C A, B S c CS, B C o m, कोई भी stream — पूरी कर ली है। आपने Python सीख लिया है। आपने machine learning project किया है। आपने ChatGPT इस्तेमाल किया है। आप एक बैंक, फार्मा company, या लॉजिस्टिक्स firm में नौकरी के लिए इंटरव्यू के लिए जा रहे हैं।
 
-इंटरव्यू लेने वाला आपको देखकर पूछता है: *"आपकी कंपनी deploy करनेवाले AI system को regulator द्वारा fine नहीं होना होगा, इसका खाकाचा layout कैसे करेंगे?"*
+इंटरव्यू लेने वाला आपको देखकर पूछता है: *"आपकी कंपनी deploy करनेवाले A I system को regulator द्वारा fine नहीं होना होगा, इसका खाकाचा layout कैसे करेंगे?"*
 
 कुछ समय के लिए सोचिए। आप असल में क्या कहेंगे?
 
 बहुत से लोग वैसे ही जवाब देंगे: *"हम इसे ठीक से test करते हैं।"* या *"हम यह सुनिश्चित करते हैं कि यह सटीक है।"* या *"हम नियमों का पालन करते हैं।"* यह भी उचित जवाब हैं। लेकिनइनमें से कोई भी regulator, board member, या real company में risk officer को satisfied नहीं करेगा। क्योंकि आपकी शिक्षा ने आपको वह vocabulary, frameworks, या mental model नहीं दिया कि उस सवाल का सटीक जवाब दिया जा सके।
 
-यह वही है जो यह programme बदलता है। MindFleet Academy AI Governance सिखाती है — AI systems के नीचे वाली substrate, जो तय करती है कि वे real organisations में असल में काम करते हैं या नहीं।
+यह वही है जो यह programme बदलता है। MindFleet Academy A I Governance सिखाती है — A I systems के नीचे वाली substrate, जो तय करती है कि वे real organisations में असल में काम करते हैं या नहीं।
 
 [BRANCH: "Governance से क्या तात्पर्य है? यह असल में कैसा दिखता है?"]
 → Alternative 1: Analogy
@@ -43,129 +43,129 @@ created: 2026-11-08
 
 आपने क्या सीखा है और industry को असल में क्या चाहिए — इस gap के बारे में बात करते हैं।
 
-बहुत सारी AI education आपको surface सिखाती है: Python और R programming, machine learning algorithms, prompt engineering, data visualisation। आपने शायद एक model बनाया या pre-built API इस्तेमाल किया है। यह ठीक है — आपको AI का surface पता है। लेकिन surface के नीचे जो है, वही है котором industry सबसे ज़्यादा care करती है。
+बहुत सारी A I education आपको surface सिखाती है: Python और R programming, machine learning algorithms, prompt engineering, data visualisation। आपने शायद एक model बनाया या pre-built A P I इस्तेमाल किया है। यह ठीक है — आपको A I का surface पता है। लेकिन surface के नीचे जो है, वही है जिसमें industry सबसे ज़्यादा care करती है। 
 
-これを समझाने के लिए एक story। एक नए graduated को pharmasi company join करता है。เขา के पास strong Python skills हैं, उसने ML models बनाए हैं, GPT APIs इस्तेमाल करना जानते हैं। तीसरे सप्ताह में, उसका manager उनसे Help करता है准备工作 के लिए —他们的 AI-driven दवा interplay detection system के regulator audit के लिए。उसका chahiye चार चीज़ें: training data कहां से आया था यह बताने वाला data lineage map, model risk register, मॉडल deploy होने से पहले किसने sign-off किया यह बताने वाला governance approval chain, और पिछले छह माह में मॉडल द्वारा लिए गए हर decision का audit log。
+इसे समझाने के लिए एक story। एक नए graduated को फार्मा company join करता है। उसके के पास strong Python skills हैं, उसने M L models बनाए हैं, G P T A P Is इस्तेमाल करना जानते हैं। तीसरे सप्ताह में, उसका manager उनसे Help करता हैतैयारी के लिए —उनके A I-driven दवा interplay detection system के regulator audit के लिए। उसका चाहिए चार चीज़ें: training data कहां से आया था यह बताने वाला data lineage map, model risk register, मॉडल deploy होने से पहले किसने sign-off किया यह बताने वाला governance approval chain, और पिछले छह माह में मॉडल द्वारा लिए गए हर decision का audit log। 
 
-उसको model क्या है यह पता है。براہ سایر चीज़ों में से किसी का भी ज्ञान नहीं है। उसे कभी नहीं सिखाया गया। उसकी कंपनी governance consultant ₹8 lakhs में एक सप्ताह के लिए hire करनी पड़ती है।
+उसको model क्या है यह पता है। लेकिन अन्य चीज़ों में से किसी का भी ज्ञान नहीं है। उसे कभी नहीं सिखाया गया। उसकी कंपनी governance consultant 8 लाख रुपये में एक सप्ताह के लिए hire करनी पड़ती है।
 
-यह असामान्य नहीं है। यह standard gap है。课堂 सिखाती है model building — industry chahiye model governance。课堂 सिखाती है data manipulation — industry chahiye data governance。课堂 सिखाती है API integration — industry chahiye system audit trails。课堂 सिखाती है accuracy metrics — industry chahiye risk registers。
+यह असामान्य नहीं है। यह standard gap है। क्लासरूम सिखाती है model building — industry चाहिए model governance। क्लासरूम सिखाती है data manipulation — industry चाहिए data governance। क्लासरूम सिखाती है A P I integration — industry चाहिए system audit trails। क्लासरूम सिखाती है accuracy metrics — industry चाहिए risk registers। 
 
-और यह अभी भारत में विशेष रूप से urgent है。भारत每年 लगभग 1.5 million engineering graduates produces करता है। लाखों लोग AI tools सीख रहे हैं। उनमें से लगभग कोई भी AI governance नहीं सीख रहा है। तोន्हीं में, भारत के regulators — RBI, IRDAI, SEBI — AI governance requirements publish कर रहे हैं। governance-literate AI professionals की supply और demand के बीच का gap, Kisi bhi college programme से faster growing हो रहा है।
+और यह अभी भारत में विशेष रूप से urgent है। भारतहर साल लगभग 1.5 million engineering graduates produces करता है। लाखों लोग A I tools सीख रहे हैं। उनमें से लगभग कोई भी A I governance नहीं सीख रहा है। उसी में, भारत के regulators — R B I, I R D A I, S E B I — A I governance requirements publish कर रहे हैं। governance-literate A I professionals की supply और demand के बीच का gap, किसी भी college programme से faster growing हो रहा है।
 
-### MindFleet story — Governance-First AI कैसा दिखता है
+### MindFleet story — Governance-First A I कैसा दिखता है
 
-मैं Quintuple Technology के बारे में बताता हूं, Chennai-based company।उनके founder Anand Ganesan ने वर्षों तक एक thesis विकसित किया कि enterprises असल में AI से fail होती हैं — अच्छा model न होने के कारण नहीं, बल्कि ungoverned models के कारण।
+मैं Quintuple Technology के बारे में बताता हूं, Chennai-based company।उनके founder Anand Ganesan ने वर्षों तक एक thesis विकसित किया कि enterprises असल में A I से fail होती हैं — अच्छा model न होने के कारण नहीं, बल्कि ungoverned models के कारण।
 
-उस thesis को test करने के लिए, उन्हें एक business की आवश्यकता हुई जिसमें कोई existing software layer न हो। उन्होंने एक पाया: भारतीय दूध वितरण।पूरा operations我一个人 की memory और WhatsApp messages से भरा phone पर chalat raha tha।如果那个人离开，业务从零开始。
+उस thesis को test करने के लिए, उन्हें एक business की आवश्यकता हुई जिसमें कोई existing software layer न हो। उन्होंने एक पाया: भारतीय दूध वितरण।पूरा operationsएक ही व्यक्ति की memory और WhatsApp messages से भरा phone पर chalat रहा tha।अगर वह व्यक्ति छोड़ देव्यवसाय शून्य से शुरू होता था।
 
-यह MindFleet का पहला deployment बन गया — Thaarai, ek AI COO persona, dispatch, inventory, aur approvalsको govern karta hai, har decision logged aur auditable hai。Thaarai sirf tasks nahi karti。Thaarai decisions leti hai — kisi vehicle ko route karna, konse orders ko approve karna, kab human ko escalate karna。Har decision traceable hai。
+यह MindFleet का पहला deployment बन गया — Thaarai, एक A I C O O persona, dispatch, inventory, और approvalsको govern करता है, har decision logged और auditable है। Thaarai सिर्फ़ tasks नहीं करती। Thaarai decisions लेती है — किसी vehicle को route करना, konse orders को approve करना, कब human को escalate करना। Har decision traceable है। 
 
-Common AI deployments se yeh مختلف karne wala ek cheez hai jise **governance-first architecture** kaha jata hai。Ise三个层के ऊपर एक other like karo:
+Common A I deployments से यह अलग करने वाला एक cheez है jise **governance-first architecture** kaha jata है। Iseतीन लेयर्सके ऊपर एक other like करें:
 
-- **The Execution Layer** — AI actual real-world action leta hai。Delivery van route karta hai, supplier order bhejta hai, inventory count update karta hai。Yeh asli consequences hain, sirf screen par dikhne wala outputs nahi。
+- **The Execution Layer** — A I actual real-world action लेता है। Delivery van route करता है, supplier order bhejta है, inventory count update करता है। यह असली consequences हैं, सिर्फ़ screen पर dikhne वाला outputs नहीं। 
 
-- **The Intelligence Layer** — AI reason karta hai ki kya karna hai。Data ko analyze karta hai, rules apply karta hai, apne authorised scope内 decisions leta hai。Yeh hai jo aapne class mein seekha hai — data ke baare mein reasoning karke outputs produce karne wale models。
+- **The Intelligence Layer** — A I reason करता है की क्या करना है। Data को analyze करता है, rules apply करता है, अपने authorised scopeके भीतर decisions लेता है। यह है jo aapne class में सीखा है — data के baare में reasoning karke outputs produce करने वाले models। 
 
-- **The Governance Layer** — AI lene wala har action logged, timestamped, aur auditable hota hai。AI ke authority se exceed karne wala har decision human ko escalate hota hai。Expected behaviour se har deviation review trigger karta hai。
+- **The Governance Layer** — A I lene वाला har action logged, timestamped, और auditable होता है। A I के authority से exceed करने वाला har decision human को escalate होता है। Expected behaviour से har deviation review trigger करता है। 
 
-Aapne seekha gaya zyada tar AI systems Intelligence Layer systems hain。MindFleet ka fark hai intelligence ko wrap karni wali Governance Layer。Governance ke bina, AI kisi bhi decision le sakti hai, kisi bhi action le sakti hai, aur kisi ko bhi nahi bata sakti ki kyun ya fir kisi ko accountable nahi kar sakti。Governance ke saath, har decision ke paas paper trail, owner, aur review mechanism hai。
+Aapne सीखा गया ज़्यादा tar A I systems Intelligence Layer systems हैं। MindFleet का फ़र्क है intelligence को wrap karni वाली Governance Layer। Governance के बिना, A I किसी भी decision le सकती है, किसी भी action le सकती है, और किसी को भी नहीं bata सकती की क्यों ya fir किसी को accountable नहीं कर सकती। Governance के साथ, har decision के पास paper trail, owner, और review mechanism है। 
 
-Aur yeh abhi mahatvapurn hai। future mein nahi। الحالي। RBI ne 2021 mein IT Governance par Master Direction diya。SEBI ne wahi saal AI governance framework publish kiya।IRDAI ne 2023 mein cyber security guidelines diye।Digital Personal Data Protection Act 2023 India mein personal data process karne wala har AI system par lagu hota hai — jo aksar most hain。Wo companies jo apne AI ke liye governance architecture produce nahi kar sakti, fines, restrictions, aur reputational damage ka samna kar rahi hain。
+और यह abhi mahatvapurn है। future में नहीं। वर्तमान में। R B I ne 2021 में I T Governance पर Master Direction दिया। S E B I ne wahi saal A I governance framework publish kiya।I R D A I ne 2023 में cyber security guidelines diye।Digital Personal Data Protection Act 2023 India में personal data process करने वाला har A I system पर lagu होता है — jo aksar most हैं। Wo companies jo अपने A I के लिए governance architecture produce नहीं कर सकती, fines, restrictions, और reputational damage का samna कर रही हैं। 
 
-接下来十年インドAIで最も価値あるプロフェッショナルは、一番良いモデルを作った人たちではない。それをgovernできる人たちだ。
+अगले दशक में भारतीय A I में सबसे मूल्यवान प्रोफेशनल्स वे नहीं होंगे जिन्होंने सबसे अच्छे मॉडल्स बनाए — बल्कि वे होंगे जो उन्हें गवर्न कर सकते हैं।
 
 [BRANCH: "क्या इसे और सरल terms में समझा सकते हैं? Governance Layer से क्या meant है?"]
 → Alternative 2: ELI5
 
-### Governance-First AI Asli Mein Kya Chahiye
+### Governance-First A I Asli Mein Kya Chahiye
 
-मुख्य idea: **governance-first** ek design philosophy hai।Iska matlab hai ki aap puchne se pehle *"yeh AI kya kar sakti hai?"*, aap puchte hain *"hum is AI ko sirf wohi karne ka kaise ensure karenge jo karna chahiye?"*
+मुख्य idea: **governance-first** एक design philosophy hai।Iska मतलब है की aap पूछने से पहले *"यह A I क्या कर सकती है?"*, aap पूछते हैं *"hum is A I को सिर्फ़ wohi करने का कैसे ensure करेंगे jo करना चाहिए?"*
 
-Governance-first AI system mein governance architecture Day 1 se built-in hota hai।Audit logs Day 1 se maujood hain।Human oversight mechanisms Day 1 se maujood hain।Risk register Day 1 se maujood hai।Accountability chain Day 1 se maujood hai।
+Governance-first A I system में governance architecture Day 1 से built-in होता hai।Audit logs Day 1 से मौजूद hain।Human oversight mechanisms Day 1 से मौजूद hain।Risk register Day 1 से मौजूद hai।Accountability chain Day 1 से मौजूद है।
 
-Yeh most AI systems banaye jaane ki tarah ke opposite hai。Wo sabse pehle *"yeh kya kar sakti hai?"* puchte hain, governance baad mein add hota hai — agar hota hai toh。Aur governance-afterthought AI hi wahi hai jo biased hiring algorithms, hallucinating medical AI, aur discriminatory credit systems news mein dikhne ka kaaran hai。
+यह most A I systems banaye jaane की तरह के opposite है। Wo सबसे पहले *"यह क्या कर सकती है?"* पूछते हैं, governance बाद में add होता है — अगर होता है तो। और governance-afterthought A I ही wahi है jo biased hiring algorithms, hallucinating medical A I, और discriminatory credit systems news में dikhne का कारण है। 
 
-Governance-first AI slow ya kam powerful nahi hai。Wo zyada trustworthy hai।Aur trustworthiness hi enterprise AI ko scale par chalne diłauti hai。
+Governance-first A I slow ya कम powerful नहीं है। Wo ज़्यादा trustworthy hai।Aur trustworthiness ही enterprise A I को scale पर chalne diłauti है। 
 
-Isse achhe se karne ke liye aapko pehli tin cheezon ki jarurat hai — is curriculum ke tin pillars:
+इससे achhe से करने के लिए आपको pehli तीन cheezon की jarurat है — is curriculum के तीन pillars:
 
-**Pillar 1 — Risk Literacy.** Jo aap dekh nahi sakte woh govern nahi kar sakte।Iska matlab hai AI system ke risks ko materialize hone se pehle identify karna, classify karna, aur assess karna。Sessions 2 aur 3 AI Risk Periodic Table introduce karti hain — 8 categories mein organized 40+ enterprise AI risks aur 5-level severity scale par rated।
+**Pillar 1 — Risk Literacy.** Jo aap dekh नहीं सकते वह govern नहीं कर sakte।Iska मतलब है A I system के risks को materialize होने से पहले identify करना, classify करना, और assess करना। Sessions 2 और 3 A I Risk Periodic Table introduce करती हैं — 8 categories में organized 40+ enterprise A I risks और 5-level severity scale पर rated।
 
-**Pillar 2 — Governance Architecture.** Jo aapke paas structure nahi hai uska govern nahi kar sakte।Iska matlab hai ek operating lifecycle jo AI system ko concept se deployment tak le jati hai ongoing operation tak, har stage par governance gates ke saath。Sessions 6 aur 7 yeh architecture build karti hain。
+**Pillar 2 — Governance Architecture.** Jo आपके पास structure नहीं है उसका govern नहीं कर sakte।Iska मतलब है एक operating lifecycle jo A I system को concept से deployment तक le jati है ongoing operation तक, har stage पर governance gates के साथ। Sessions 6 और 7 यह architecture build करती हैं। 
 
-**Pillar 3 — Data Foundations.** Jo aap trace nahi kar sakte woh govern nahi kar sakte।Har AI system uske niche maujood governed data ke jaise hi strong hai।Sessions 4 aur 5 Eight Pillars of Data Governance cover karti hain।
+**Pillar 3 — Data Foundations.** Jo aap trace नहीं कर सकते वह govern नहीं कर sakte।Har A I system उसके niche मौजूद governed data के जैसे ही strong hai।Sessions 4 और 5 Eight Pillars of Data Governance cover करती हैं।
 
-Aap soch rahe honge: "Kyun nahi hum Python ya machine learning seechte hain?" Yeh asli jawab hai।Python aur ML India ke har college mein padhaya jata hai, thousands of online courses mein covered hai, aur increasing manner mein AI tools khud handle karte hain。Jo kahi nahi padhaya jata hai, aur jo prompt se generate nahi ho sakta, woh hai AI risk assess karne ka professional judgement, AI governance design karne ka architectural thinking, aur India ke regulatory landscape ko navigate karne ka domain knowledge।Wo human capabilities hain jo ek career ke dauraan compound hote hain。
+Aap soch रहे होंगे: "क्यों नहीं hum Python ya machine learning seechte हैं?" यह असली jawab hai।Python और M L India के har college में padhaya jata है, thousands of online courses में covered है, और increasing manner में A I tools खुद handle करते हैं। Jo kahi नहीं padhaya jata है, और jo prompt से generate नहीं ho सकता, वह है A I risk assess करने का professional judgement, A I governance design करने का architectural thinking, और India के regulatory landscape को navigate करने का domain knowledge।Wo human capabilities हैं jo एक career के dauraan compound होते हैं। 
 
 ### Aap Kya Seehge — Programme Map
 
-Yeh kaise chalta hai tin sessions:
+यह कैसे चलता है तीन sessions:
 
-- **Sessions 1 se 3:** AI aur risk foundations — governance frame aur AI Risk Periodic Table
-- **Sessions 4 aur 5:** Data governance — Eight Pillars
-- **Sessions 6 aur 7:** AI governance architecture aur India ke regulatory landscape
-- **Sessions 8 aur 9:** Global frameworks aur Autonomous Enterprise
-- **Session 10:** Integration aur Tier 1 assessment
+- **Sessions 1 से 3:** A I और risk foundations — governance frame और A I Risk Periodic Table
+- **Sessions 4 और 5:** Data governance — Eight Pillars
+- **Sessions 6 और 7:** A I governance architecture और India के regulatory landscape
+- **Sessions 8 और 9:** Global frameworks और Autonomous Enterprise
+- **Session 10:** Integration और Tier 1 assessment
 
-Har session apne aage wale session pe depend karta hai।Agar aap koi session chhod dete hain, aapko agle session mein gap feel hoga।
+Har session अपने आगे वाले session पर depend करता hai।Agar aap कोई session chhod देते हैं, आपको agle session में gap feel होगा।
 
 ### closing — Session 2 Se Pehle Sochne Ke Liye
 
-Closing se pehle, main aapko tin questions de raha hoon:
+Closing से पहले, main आपको तीन questions de रहा hoon:
 
-1. AI ek tool aur AI ek infrastructure system ke beech fark kya hai?
-2. AI education mein generally nahi sikha gaya ek governance skill ka naam do।
-3. Is programme ke tin pillars kya hain?
+1. A I एक tool और A I एक infrastructure system के बीच फ़र्क क्या है?
+2. A I education में generally नहीं sikha गया एक governance skill का naam do।
+3. Is programme के तीन pillars क्या हैं?
 
-Aur Session 2 se pehle, apne ek AI system ke baare mein socho — recommendation engine, kisi bank ka credit system, healthcare app。Wo example lekar aao。Aap uska use karoge AI risk classify karne ke liye।
+और Session 2 से पहले, अपने एक A I system के baare में socho — recommendation engine, किसी bank का credit system, healthcare app। Wo example lekar aao। Aap उसका use karoge A I risk classify करने के लिए।
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** Student asks "Governance se kya meant hai? Yeh asli mein kaisa dikhta hai?"
-> **Purpose:** three-layer stack se alag ek alag analogy use karke governance-first AI explain karo
+> **Trigger:** Student asks "Governance से क्या meant है? यह असली में kaisa dikhta है?"
+> **Purpose:** three-layer stack से alag एक alag analogy use karke governance-first A I explain करें
 > **Duration:** ~2 min
 
-Ise is tarah socho।Aap ek ghar bana rahe hain to socho।Aksar log pehle ghar banate hain — walls, roof, rooms — phir safety features add karte hain: smoke detectors, fire extinguishers, electrical safety checks。Yahi tarah most AI systems banaye jaate hain。Model pehle chale jata hai, governance baad mein bolta jata hai — agar hota hai toh。
+Ise is तरह socho।Aap एक ghar bana रहे हैं to socho।Aksar log पहले ghar banate हैं — walls, roof, rooms — phir safety features add करते हैं: smoke detectors, fire extinguishers, electrical safety checks। Yahi तरह most A I systems banaye जाते हैं। Model पहले chale jata है, governance बाद में bolta jata है — अगर होता है तो। 
 
-Ab ek alag approach imagine karo。Aap safety ko dhyaan mein rakhke foundation rakhte shuru karte hain。Wiring code ke liye kiya jata hai。Plumbing har stage par inspected hota hai。Aap walls lagane se pehle hi fire safety plan maujood hai।Safety ek add-on nahi — woh shuru se har decision mein built-in hai।
+अब एक alag approach imagine करें। Aap safety को dhyaan में rakhke foundation रखते shuru करते हैं। Wiring code के लिए किया jata है। Plumbing har stage पर inspected होता है। Aap walls lagane से पहले ही fire safety plan मौजूद hai।Safety एक add-on नहीं — वह shuru से har decision में built-in है।
 
-Yahi governance-first AI hai।Yeh slow down karne ke baare mein nahi hai।Yeh ensure karta hai ki jab AI ek action leta hai — loan approve karta hai, treatment recommend karta hai, delivery route karta hai — to uske paas record hai ki kisi ne kya decision kiya, konse rules apply kiye the, aur kaise check kiya gaya tha।Safety features optional extras nahi hain。Wo foundation hain。
+Yahi governance-first A I hai।Yeh slow down करने के baare में नहीं hai।Yeh ensure करता है की jab A I एक action लेता है — loan approve करता है, treatment recommend करता है, delivery route करता है — to उसके पास record है की किसी ne क्या decision किया, konse rules apply किए the, और कैसे check किया गया tha।Safety features optional extras नहीं हैं। Wo foundation हैं। 
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** Student asks "Can you explain that in simpler terms? Governance Layer se kya meant hai?"
-> **Purpose:** three-layer architecture ko simplest possible language mein explain karo
+> **Trigger:** Student asks "Can you explain that in simpler terms? Governance Layer से क्या meant है?"
+> **Purpose:** three-layer architecture को simplest possible language में explain करें
 > **Duration:** ~2 min
 
-Achha, simplest version।AI ko ek bahut smart assistant ke roop mein socho jo khud se actions le sakta hai — things order karna, requests approve karna, decisions lena wahi alag lizab hain。
+Achha, simplest version।A I को एक बहुत smart assistant के roop में socho jo खुद से actions le सकता है — things order करना, requests approve करना, decisions लेना wahi alag lizab हैं। 
 
-Ab, ungoverned AI ek assistant ko credit card deke uski hawas bharni diya jaana hai, woh jo chahe woh khareed sakta hai, aur jo bhi khareeda uska koi record nahi hai, aur aapko tab pata chalega jab aap credit card bill dekhenge	
-Governed AI ek assistant ko credit card dene jaisa hai, lekin har single purchase ka receipt hota hai, budget ke against check hota hai, aur agar woh ek specific amount se zyada hai toh pehle aapse puchna padega。Aap hamesha peeche dekh sakte hain ki woh kya khareeda, kyun khareeda, aur kisne approve kiya tha。
+अब, ungoverned A I एक assistant को credit card deke उसकी hawas bharni दिया जाना है, वह jo chahe वह khareed सकता है, और jo भी khareeda उसका कोई record नहीं है, और आपको tab pata chalega jab aap credit card bill dekhenge	
+Governed A I एक assistant को credit card dene jaisa है, लेकिन har single purchase का receipt होता है, budget के against check होता है, और अगर वह एक specific amount से ज़्यादा है तो पहले आपसे puchna padega। Aap hamesha पीछे dekh सकते हैं की वह क्या khareeda, क्यों khareeda, और kisne approve किया था। 
 
-"Governance Layer" sirf check karne, logging karne, aur approval dene wali system hai。Yeh receipt, budget, aur permission rule sab ek saath wrapped hain।
+"Governance Layer" सिर्फ़ check करने, logging करने, और approval dene वाली system है। यह receipt, budget, और permission rule sab एक साथ wrapped हैं।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** Student asks "Want to see how this works in practice?" ya "What happens when AI governance fails?"
-> **Purpose:** ungoverned AI ke real-world consequences aur governance-first kaisay roka gaya tha dikhao
+> **Trigger:** Student asks "Want to see how this works in practice?" ya "What happens when A I governance fails?"
+> **Purpose:** ungoverned A I के real-world consequences और governance-first kaisay roka गया था dikhao
 > **Duration:** ~2 min
 
-Yahan tin real failures hain, aur yeh dhyan dijiye ki kya roka ja sakta tha:
+यहाँ तीन real failures हैं, और यह dhyan dijiye की क्या roka जा सकता था:
 
-**Amazon's AI recruiting tool** — Amazon ne AI system banaya resume screen karne ke liye।18 months baad, pata chala ki woh resumes systematically downgrade kar raha tha jisme "women's" likha ho — jaise "women's chess club president"।AI historical hiring data se bias seekh chuka tha, aur koi bhi demographic bias monitor nahi kar raha tha।Governance-first approach mein deployment se pehle bias testing, demographic disparate impact ke liye continuous monitoring, aur edge cases ke liye human review mechanism include hota।
+**Amazon's A I recruiting tool** — Amazon ne A I system बनाया resume screen करने के liye।18 months बाद, pata चला की वह resumes systematically downgrade कर रहा था jisme "women's" likha ho — जैसे "women's chess club president"।A I historical hiring data से bias seekh chuka था, और कोई भी demographic bias monitor नहीं कर रहा tha।Governance-first approach में deployment से पहले bias testing, demographic disparate impact के लिए continuous monitoring, और edge cases के लिए human review mechanism include होता।
 
-**UK Post Office Horizon scandal** — ek AI-driven financial system ne wrongly 700 postal workers ko fraud ka doshi bataya।System mein ek known flaw tha, lekin uske decisions challenge nahi kiye ja sakte the kyunki koi audit trail nahi tha — system ne kaunsa data use kiya, woh kaisay conclusion pe pahuncha, usne kaunse rules apply kiye, iska koi record nahi tha।Governance-first approach mein Day 1 se explainability zaroori hota — *"yeh decision inhi specific data points aur inhi specific rules ki wajah se liya gaya"* yeh batane ki kshamta।
+**UK Post Office Horizon scandal** — एक A I-driven financial system ne wrongly 700 postal workers को fraud का doshi bataya।System में एक known flaw था, लेकिन उसके decisions challenge नहीं किए जा सकते the क्योंकि कोई audit trail नहीं था — system ne कौन सा data use किया, वह kaisay conclusion पर pahuncha, usne कौन से rules apply किए, इसका कोई record नहीं tha।Governance-first approach में Day 1 से explainability ज़रूरी होता — *"यह decision inhi specific data points और inhi specific rules की wajah से लिया गया"* यह batane की kshamta।
 
-**Air India chatbot** — Air India ne ek chatbot deploy kiya jo thousands of passengers ko wrong refund advice de raha tha。Chatbot ko helpful banne ke liye bataya gaya tha, aur woh refund policies ke baare mein confident lekin galat information dene laga。Koi bhi chatbot passengers ko asal mein kya bata raha hai is par monitor nahi kar raha tha।Governance-first approach mein output validation include hota — AI ke responses approved content se match karte hain yeh check karna — aur approved scope se bahar kisi bhi cheez ke liye human escalation path hota。
+**Air India chatbot** — Air India ne एक chatbot deploy किया jo thousands of passengers को wrong refund advice de रहा था। Chatbot को helpful banne के लिए बताया गया था, और वह refund policies के baare में confident लेकिन गलत information dene लगा। कोई भी chatbot passengers को asal में क्या bata रहा है is पर monitor नहीं कर रहा tha।Governance-first approach में output validation include होता — A I के responses approved content से match करते हैं यह check करना — और approved scope से बाहर किसी भी cheez के लिए human escalation path होता। 
 
-Teenon failures mein pattern yeh hai: **koi dekh raha tha, koi bata nahi sakta tha ki kyun, aur koi accountable nahi tha.** Governance-first AI AI ko galti karne se rokti nahi hai — yeh ensure karta hai ki jab galti hoti hai, toh woh jaldi catch hoti hai, saaf explain ki jaati hai, aur theek se fix ki jaati hai.
+Teenon failures में pattern यह है: **कोई dekh रहा था, कोई bata नहीं सकता था की क्यों, और कोई accountable नहीं था.** Governance-first A I A I को galti करने से rokti नहीं है — यह ensure करता है की jab galti होती है, तो वह jaldi catch होती है, saaf explain की जाती है, और theek से fix की जाती है।
 
 ---
 
@@ -173,9 +173,9 @@ Teenon failures mein pattern yeh hai: **koi dekh raha tha, koi bata nahi sakta t
 
 | # | Trigger Text | Main Script Location | Alternative |
 |---|---|---|---|
-| 1 | "Governance se kya meant hai? Yeh asli mein kaisa dikhta hai?" | After Opening — Block 1 Se Pehle | Alt 1: Analogy |
-| 2 | "Can you explain that in simpler terms? Governance Layer se kya meant hai?" | Three-Layer Architecture Ke Baad — "Governance-First AI Requires" Se Pehle | Alt 2: ELI5 |
-| 3 | "Want to see how this works in practice?" ya "What happens when AI governance fails?" | "Governance-First AI Requires" Ke Baad — "What You'll Learn" Se Pehle | Alt 3: Examples |
+| 1 | "Governance से क्या meant है? यह असली में kaisa dikhta है?" | After Opening — Block 1 से पहले | Alt 1: Analogy |
+| 2 | "Can you explain that in simpler terms? Governance Layer से क्या meant है?" | Three-Layer Architecture के बाद — "Governance-First A I Requires" से पहले | Alt 2: ELI5 |
+| 3 | "Want to see how this works in practice?" ya "What happens when A I governance fails?" | "Governance-First A I Requires" के बाद — "What You'll Learn" से पहले | Alt 3: Examples |
 
 ---
 

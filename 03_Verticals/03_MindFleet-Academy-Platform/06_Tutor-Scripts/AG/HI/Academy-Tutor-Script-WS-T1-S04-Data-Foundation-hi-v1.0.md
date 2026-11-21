@@ -14,171 +14,171 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T1-S04: Data — The Foundation of Every AI System (Hindi)
+# Tutor Script — WS-T1-S04: Data — The Foundation of Every A I System (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 4 के concepts को संवादात्मक शैली में पढ़ाने वाला विคอस ट्यूटर स्क्रिपट — Eight Pillars of Data Governance के पहले चार pillars (Data Catalog, Data Lineage, Data Quality Checks, Data Security) और data governance AI trustworthiness के prerequisite क्यों है।
+> **यह स्क्रिपट क्या करता है:** Session 4 के concepts को संवादात्मक शैली में पढ़ाने वाला विस ट्यूटर स्क्रिपट — Eight Pillars of Data Governance के पहले चार pillars (Data Catalog, Data Lineage, Data Quality Checks, Data Security) और data governance A I trustworthiness के prerequisite क्यों है।
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्प实验室 points पर triggered होते हैं।
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं।
 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — ₹3,000 करोड़ डेटा disaster
+### शुरुआत — 3 रुपये,000 करोड़ डेटा disaster
 
-मैं एक कहानी से शुरू करता हूं। 2012 में, Knight Capital Group — ek pramukh US financial trading firm — ne ek software piece deploy kiya, ek data management error ki wajah se, jo unintended trades execute karne lagi।45 minute mein, software ne millions of erroneous trades execute kiye, lagbhag $440 million ka nuksaan kiya।Prati minute lagbhag $10 million।Company lagbhag collapse ho gayi।
+मैं एक कहानी से शुरू करता हूं। 2012 में, Knight Capital Group — एक pramukh US financial trading firm — ne एक software piece deploy किया, एक data management error की wajah से, jo unintended trades execute करने lagi।45 minute में, software ne millions of erroneous trades execute किए, lagbhag $440 million का nuksaan kiya।Prati minute lagbhag $10 million।Company lagbhag collapse ho गई।
 
-Kaaran ek complex AI model error nahi tha. Woh ek data aur configuration management failure tha: old software code accidentally reactivated hua, woh data par operate hua jise woh access nahi karna chahta tha, aur woh intended parameters ke bahar behave kar raha hai yeh detect karne ko koi mechanism nahi tha।
+कारण एक complex A I model error नहीं था। वह एक data और configuration management failure था: old software code accidentally reactivated हुआ, वह data पर operate हुआ jise वह access नहीं करना चाहता था, और वह intended parameters के बाहर behave कर रहा है यह detect करने को कोई mechanism नहीं था।
 
-Yeh ek data governance failure hai. No AI. No machine learning. Sirf data jo catalogued nahi tha, lineage track nahi hui thi, aur configuration control nahi tha।
+यह एक data governance failure है। No A I. No machine learning. सिर्फ़ data jo catalogued नहीं था, lineage track नहीं हुई थी, और configuration control नहीं था।
 
-Ab socho jab aap AI add karte hain — ek system jo seconds mein thousands of decisions leta hai data par aadharit — bina data governance ke. Potential failure ki speed aur scale orders of magnitude badh jati hai।
+अब socho jab aap A I add करते हैं — एक system jo seconds में thousands of decisions लेता है data पर aadharit — बिना data governance के। Potential failure की speed और scale orders of magnitude badh jati है।
 
 [BRANCH: "Data kyun itna foundational hai? Sab kyun iske dependent hai?"]
 → Alternative 1: Analogy
 
-### Data Governance AI Governance Hai
+### Data Governance A I Governance Hai
 
-Ek phrase hai jo aap apni AI governance career mein use karoge: *"No AI system is stronger than the governed data beneath it."* Main chahta hoon ki aap iski sahi matlab samjho — metaphor ke roop mein nahi, technical reality ke roop mein。
+एक phrase है jo aap अपनी A I governance career में use karoge: *"No A I system is stronger than the governed data beneath it."* Main चाहता hoon की aap इसकी सही मतलब samjho — metaphor के roop में नहीं, technical reality के roop में। 
 
-Ek AI model data se seekhta hai।Woh jo bhi pattern recognize karta hai, jo bhi prediction karta hai, jo bhi recommendation produce karta hai — sab woh data se derived hai jise usne training ke liye liya tha aur data jise woh production mein process karta hai।
+एक A I model data से सीखता hai।Woh jo भी pattern recognize करता है, jo भी prediction करता है, jo भी recommendation produce करता है — sab वह data से derived है jise usne training के लिए लिया था और data jise वह production में process करता है।
 
-Agar woh data biased hai — toh model ke outputs biased honge।Agar woh data unknown provenance hai — toh model ke decisions audit nahi kiye ja sakte।Agar woh data poor quality hai — toh model ke outputs galat honge।Agar woh data insecure hai — toh model ka operation ek security vulnerability hai。
+अगर वह data biased है — तो model के outputs biased honge।Agar वह data unknown provenance है — तो model के decisions audit नहीं किए जा sakte।Agar वह data poor quality है — तो model के outputs गलत honge।Agar वह data insecure है — तो model का operation एक security vulnerability है। 
 
-Data governance woh architecture hai jo data ko trustworthy banati hai।AI governance sirf trustworthy data par possible hai।Isliye data governance AI governance se alag ek concern nahi hai — yeh wahi foundation hai jahan par AI governance tiki hai।
+Data governance वह architecture है jo data को trustworthy banati hai।A I governance सिर्फ़ trustworthy data पर possible hai।Isliye data governance A I governance से alag एक concern नहीं है — यह wahi foundation है जहाँ पर A I governance tiki है।
 
-Aapne Sessions 2 aur 3 mein data risks identify karna seekha hai।Sessions 4 aur 5 mein, aap unhe prevent karne wala architecture banana seekhnge।Eight Pillars Data Risk category ka sidha architectural response hai।
+Aapne Sessions 2 और 3 में data risks identify करना सीखा hai।Sessions 4 और 5 में, aap उन्हें prevent करने वाला architecture banana seekhnge।Eight Pillars Data Risk category का sidha architectural response है।
 
-Yeh map hai:
+यह map है:
 
 - **Pillars 1–4 (aaj):** Data Catalog, Data Lineage, Data Quality Checks, Data Security
 - **Pillars 5–8 (Session 5):** Access Control, Metadata Management, Compliance Tracking, Audit Logs
 
-Eight Pillars ko building ke columns ki tarah socho।Kisi bhi ek pillar ko remove karo toh building structurally compromised ho jati hai।Ek AI system with six strong pillars aur do weak pillars six-eighths governed nahi hai — yeh weak pillars ke points par untrustworthy hai।
+Eight Pillars को building के columns की तरह socho।Kisi भी एक pillar को remove करें तो building structurally compromised ho jati hai।Ek A I system with six strong pillars और do weak pillars six-eighths governed नहीं है — यह weak pillars के points पर untrustworthy है।
 
 ### Pillar 1 — Data Catalog
 
-Data Catalog ek comprehensive inventory hai sabhi data assets ka ek organisation mein — what data exists, where it lives, what it contains, who owns it, what it is used for, aur what classification it carries.
+Data Catalog एक comprehensive inventory है sabhi data assets का एक organisation में — what data exists, where it lives, what it contains, who owns it, what it is used for, और what classification it carries.
 
-Data Catalog ke bina, AI deploy karne wali organisation sabse basic governance question ka jawab nahi de sakti: *"What data are we training this AI on?"* Agar aap yeh jawab nahi de sakte, toh aap AI ko audit nahi kar sakte, compliance demonstrate nahi kar sakte, aur problems ko jab aate hain toh identify nahi kar sakte.
+Data Catalog के बिना, A I deploy करने वाली organisation सबसे basic governance question का jawab नहीं de सकती: *"What data are we training this A I on?"* अगर aap यह jawab नहीं de सकते, तो aap A I को audit नहीं कर सकते, compliance demonstrate नहीं कर सकते, और problems को jab आते हैं तो identify नहीं कर सकते।
 
-Data Catalog mein hota hai: har source ka data inventory — databases, spreadsheets, third-party feeds, APIs — unique identifier, location, owner, aur description ke saath; sensitivity level se data classification; har asset ke liye named data ownership; aur usage registry jo batata hai ki konse AI systems har data asset ka use karte hain।
+Data Catalog में होता है: har source का data inventory — databases, spreadsheets, third-party feeds, A P Is — unique identifier, location, owner, और description के साथ; sensitivity level से data classification; har asset के लिए named data ownership; और usage registry jo बताता है की konse A I systems har data asset का use करते हैं।
 
-Yahan ek asli consequence hai。Ek bade Indian retail company ko ek regulator ne pucha ki unka AI-driven customer profiling system sirf unke customers ki consent ki hui purposes ke liye data ka use karta hai yeh demonstrate karo。Company jawab nahi de saki।Unke paas profiling system mein contribute karne wala 200 se zyada data sources the。No catalog. No ownership. No classification. Regulator ki investigation 18 months chali。Compliance cost ₹4 crore hua. Data Catalog build karne ke liye ₹30 lakhs lagne wala tha. Math straightforward hai.
+यहाँ एक असली consequence है। एक बड़े Indian retail company को एक regulator ne पूछा की उनका A I-driven customer profiling system सिर्फ़ उनके customers की consent की हुई purposes के लिए data का use करता है यह demonstrate करें। Company jawab नहीं de saki।Unke पास profiling system में contribute करने वाला 200 से ज़्यादा data sources the। No catalog. No ownership. No classification. Regulator की investigation 18 months chali। Compliance cost 4 करोड़ रुपये हुआ। Data Catalog build करने के लिए 30 लाख रुपये lagne वाला था। Math straightforward है।
 
 ### Pillar 2 — Data Lineage
 
-Data Lineage data ki poori documented history hai — woh kahan se aaya, har kadam par kaise transformed hua, konse systems ne uska processing kiya, aur woh apni current form mein kaise aaya.
+Data Lineage data की पूरी documented history है — वह कहाँ से आया, har kadam पर कैसे transformed हुआ, konse systems ne उसका processing किया, और वह अपनी current form में कैसे आया।
 
-Lineage data itself ka audit trail hai。Agar ek risk officer puchta hai *"where did this training data come from?"*, toh lineage origin se current state tak traceable chain se jawab de sakta hai.
+Lineage data itself का audit trail है। अगर एक risk officer पूछता है *"where did this training data come from?"*, तो lineage origin से current state तक traceable chain से jawab de सकता है।
 
-Har AI governance audit — internal auditor, regulator, ya third-party assessor dwara — yeh puchta hai: *"How do you know this AI's training data is trustworthy?"* Sirf possible jawab lineage documentation hai。Iske bina, aap keh rahe hain *"We believe the data is trustworthy but cannot demonstrate it."* Yeh governance ka jawab nahi hai — yeh umeed hai.
+Har A I governance audit — internal auditor, regulator, ya third-party assessor dwara — यह पूछता है: *"How do you know this A I's training data is trustworthy?"* सिर्फ़ possible jawab lineage documentation है। इसके बिना, aap keh रहे हैं *"We believe the data is trustworthy but cannot demonstrate it."* यह governance का jawab नहीं है — यह umeed है।
 
-Lineage bhi investigation ke liye enable karta hai jab cheezein galat ho jati hain。Agar AI model biased outputs produce karne lagta hai, toh lineage aapko backward trace karne deta hai: bias ka origin kaunsa data source hai? Woh data kab introduced hua tha? Model ka kaunsa version uske saath trained kiya gaya tha? Lineage ke bina, root cause analysis impossible hai.
+Lineage भी investigation के लिए enable करता है jab cheezein गलत ho jati हैं। अगर A I model biased outputs produce करने लगता है, तो lineage आपको backward trace करने देता है: bias का origin कौन सा data source है? वह data कब introduced हुआ था? Model का कौन सा version उसके साथ trained किया गया था? Lineage के बिना, root cause analysis impossible है।
 
 [BRANCH: "Lineage sirf database rakhne se kaise alag hai?"]
 → Alternative 2: ELI5
 
 ### Pillar 3 — Data Quality Checks
 
-Data Quality Checks systematic processes hain jo continuous taur par assess karte hain ki data defined standards of completeness, accuracy, consistency, aur timeliness ko poora karta hai ya nahi — aur un data ko flag aur correct karte hain jo un standards ke neeche aate hain.
+Data Quality Checks systematic processes हैं jo continuous taur पर assess करते हैं की data defined standards of completeness, accuracy, consistency, और timeliness को पूरा करता है ya नहीं — और un data को flag और correct करते हैं jo un standards के नीचे आते हैं।
 
-Data quality ek one-time exercise nahi hai. Data time ke saath degrade hota hai: customers change addresses karte hain, products discontinued ho jate hain, systems incorrectly integrate hote hain, manual data entry errors introduce karta hai. Ek governance architecture jo data quality ko training time par check karti hai lekin production mein nahi — woh ek foundation par building kar rahi hai jo erode ho jayega.
+Data quality एक one-time exercise नहीं है। Data time के साथ degrade होता है: customers change addresses करते हैं, products discontinued ho jate हैं, systems incorrectly integrate होते हैं, manual data entry errors introduce करता है। एक governance architecture jo data quality को training time पर check करती है लेकिन production में नहीं — वह एक foundation पर building कर रही है jo erode ho jayega.
 
-Data quality ki paanch dimensions hain:
+Data quality की पाँच dimensions हैं:
 
-**Completeness:** Sab required fields populated hain? 40% fields empty wala ek customer record complete record nahi hai.
+**Completeness:** Sab required fields populated हैं? 40% fields empty वाला एक customer record complete record नहीं है।
 
-**Accuracy:** Data real-world entity ko correctly represent karta hai? Jab asli mein 320 hai toh inventory system 500 units dikhana inaccurate hai. Is data se restocking decisions lene wala AI systematically under-order karega.
+**Accuracy:** Data real-world entity को correctly represent करता है? Jab असली में 320 है तो inventory system 500 units dikhana inaccurate है। Is data से restocking decisions lene वाला A I systematically under-order karega.
 
-**Consistency:** Same information same tarike se represent kiya jata hai systems across? Ek customer jo CRM mein "Mr. Kumar", billing mein "Kumar, Rajan", support mein "Rajan Kumar" hai — woh teen alag data records hain jo ek insaan ko point out karte hain. Inconsistent data par trained AI unhe same customer nahi pehchanta.
+**Consistency:** Same information same tarike से represent किया jata है systems across? एक customer jo C R M में "Mr. Kumar", billing में "Kumar, Rajan", support में "Rajan Kumar" है — वह तीन alag data records हैं jo एक insaan को point out करते हैं। Inconsistent data पर trained A I उन्हें same customer नहीं pehchanta.
 
-**Timeliness:** Data current enough hai? 18-month-old financial data par trained credit risk AI current customer circumstances reflect nahi kar sakta.
+**Timeliness:** Data current enough है? 18-month-old financial data पर trained credit risk A I current customer circumstances reflect नहीं कर सकता।
 
-**Validity:** Data expected formats ko conform karta hai? Koi insaan ko 150 saal ka dikhana wahi date of birth valid nahi hai.
+**Validity:** Data expected formats को conform करता है? कोई insaan को 150 saal का dikhana wahi date of birth valid नहीं है।
 
-Data Quality Checks training data bias systematically detect karne ka mechanism bhi hai. Well-designed quality check programme mein demographic distribution audits hote hain — puchte hain ki training data AI serve karne wale groups ke across proportionally representative hai ya nahi.
+Data Quality Checks training data bias systematically detect करने का mechanism भी है। Well-designed quality check programme में demographic distribution audits होते हैं — पूछते हैं की training data A I serve करने वाले groups के across proportionally representative है ya नहीं।
 
 ### Pillar 4 — Data Security
 
-Data Security technical aur organisational controls ka set hai jo data ko unauthorised access, breach, corruption, ya loss se protect karta hai — collection se disposal tak uske lifecycle throughout.
+Data Security technical और organisational controls का set है jo data को unauthorised access, breach, corruption, ya loss से protect करता है — collection से disposal तक उसके lifecycle throughout.
 
-AI systems ke liye, data security traditional IT systems se zyada complex hai, kyunki AI systems ko training ke doran large volumes of data ki zaroorat hoti hai — often including personal, financial, ya sensitive information. Governance challenge AI ke liye zaroori data access enable karna hai, data breaches rokna hai.
+A I systems के लिए, data security traditional I T systems से ज़्यादा complex है, क्योंकि A I systems को training के doran large volumes of data की ज़रूरत होती है — often including personal, financial, ya sensitive information. Governance challenge A I के लिए ज़रूरी data access enable करना है, data breaches rokna है।
 
-Key security controls: rest aur transit mein **encryption**; possible jaghon par **de-identification and pseudonymisation**; **access minimisation** — AI sirf woh data access karta hai jo uski zaroorat hai, sab available data nahi; aur **breach detection** — including detect karna ki AI model ka training data extract karne ke liye query kiya ja raha hai.
+Key security controls: rest और transit में **encryption**; possible jaghon पर **de-identification and pseudonymisation**; **access minimisation** — A I सिर्फ़ वह data access करता है jo उसकी ज़रूरत है, sab available data नहीं; और **breach detection** — including detect करना की A I model का training data extract करने के लिए query किया जा रहा है।
 
-DPDPA 2023 ke under, Data Fiduciaries personal data protect karne ke liye "reasonable security safeguards" implement karna required hai. Yeh ek suggestion nahi hai — yeh legal obligation hai penalty provisions ke saath. Pillar 4 compliance demonstrate karne wala operational architecture hai.
+D P D P A 2023 के under, Data Fiduciaries personal data protect करने के लिए "reasonable security safeguards" implement करना required है। यह एक suggestion नहीं है — यह legal obligation है penalty provisions के साथ। Pillar 4 compliance demonstrate करने वाला operational architecture है।
 
 [BRANCH: "Data security fail hota hai toh kya hota hai? Real example dikha sakte ho?"]
 → Alternative 3: Examples
 
 ### Mukhtasar — Session 5 Se Pehle Sochne Ke Liye
 
-Chaar pillars down. Chaar bacha hain. Session 5 mein, aap Eight Pillars poora karte hain — Access Control, Metadata Management, Compliance Tracking, aur Audit Logs. Final pillar, Audit Logs, woh hai jo sabhi doosre pillars ko visible aur verifiable banata hai. Yeh woh pillar hai jo har Indian regulator jise hum discuss kiya — RBI, IRDAI, SEBI, aur DPDPA — explicitly require karta hai.
+चार pillars down. चार bacha हैं। Session 5 में, aap Eight Pillars पूरा करते हैं — Access Control, Metadata Management, Compliance Tracking, और Audit Logs. Final pillar, Audit Logs, वह है jo sabhi doosre pillars को visible और verifiable banata है। यह वह pillar है jo har Indian regulator jise hum discuss किया — R B I, I R D A I, S E B I, और D P D P A — explicitly require करता है।
 
-Tin questions aapke samajh ke liye:
+तीन questions आपके samajh के लिए:
 
-1. Pillar 8 (Audit Logs) doosre saat pillars se architecturally kaise alag hai?
-2. Ek company regulator ko kehti hai: "We comply with DPDPA requirements for all our AI processing." Regulator unke records of processing activities maangta hai. Unke paas nahi hai. Kaunsa pillar fail hua, aur kya consequence hai?
-3. Access Control aur principle of least privilege ka kya sambandh hai? Ek AI-specific example do.
+1. Pillar 8 (Audit Logs) doosre सात pillars से architecturally कैसे alag है?
+2. एक company regulator को kehti है: "We comply with D P D P A requirements for all our A I processing." Regulator उनके records of processing activities maangta है। उनके पास नहीं है। कौन सा pillar fail हुआ, और क्या consequence है?
+3. Access Control और principle of least privilege का क्या sambandh है? एक A I-specific example do.
 
-Session 6 se pehle: aaj ki full Eight Pillars maturity assessment dekho. AI deployment journey mein har pillar kahan relevant hota hai is par vicharo. Data Quality Build ke doran zyada important hai ya Operate ke doran? Compliance Tracking Plan ke doran zyada important hai ya Deploy ke doran? Apni thinking lekar aao.
+Session 6 से पहले: aaj की full Eight Pillars maturity assessment dekho. A I deployment journey में har pillar कहाँ relevant होता है is पर vicharo. Data Quality Build के doran ज़्यादा important है ya Operate के doran? Compliance Tracking Plan के doran ज़्यादा important है ya Deploy के doran? अपनी thinking lekar aao.
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Data kyun itna foundational hai? Sab kyun iske dependent hai?"
-> **Purpose:** foundation/house analogy use karke samjhao ki data kyun foundational hai
+> **Trigger:** "Data क्यों itna foundational है? Sab क्यों इसके dependent है?"
+> **Purpose:** foundation/house analogy use karke samjhao की data क्यों foundational है
 > **Duration:** ~2 min
 
-Ek ghar banate samay socho.
+एक ghar banate samay socho.
 
-**Data** foundation hai. Foundation ke bina, walls, roof, rooms — koi bhi nahi tikta. Agar foundation kharra ho, toh ghar collapse ho jayega — walls crack ho jayenge, roof leak ho jayega, rooms tilt ho jayenge.
+**Data** foundation है। Foundation के बिना, walls, roof, rooms — कोई भी नहीं tikta. अगर foundation kharra ho, तो ghar collapse ho jayega — walls crack ho jayenge, roof leak ho jayega, rooms tilt ho jayenge.
 
-**AI model** ghar hai. Woh data par tikta hai. Agar data foundation strong hai, toh model strong rahega. Agar data foundation weak hai — biased data, stale data, insecure data — toh model fail ho jayega, chahe woh kaam kar raha hai lagne bhi.
+**A I model** ghar है। वह data पर tikta है। अगर data foundation strong है, तो model strong रहेगा। अगर data foundation weak है — biased data, stale data, insecure data — तो model fail ho jayega, chahe वह kaam कर रहा है lagne भी।
 
-Ab Knight Capital story dekhte hain. Unhone ghar banana try kiya — lekin foundation sahi nahin rakha. Old software code accidentally reactivated hua, data ko incorrectly access kiya. Foundation crack ho gayi. Ghar collapse ho gaya. $440 million ka nuksaan.
+अब Knight Capital story देखते हैं। Unhone ghar banana try किया — लेकिन foundation सही नहीं रखा। Old software code accidentally reactivated हुआ, data को incorrectly access किया। Foundation crack ho गई। Ghar collapse ho गया। $440 million का nuksaan.
 
-Yeh analogy data ki role samjhati hai: data AI ka foundation hai. Foundation galat ho, toh AI galat kaam karega — chahe woh smart ho ya well-designed ho. Foundation theek ho, toh AI reliable rahega — chahe woh simple ho.
+यह analogy data की role samjhati है: data A I का foundation है। Foundation गलत ho, तो A I गलत kaam karega — chahe वह smart ho ya well-designed ho. Foundation theek ho, तो A I reliable रहेगा — chahe वह simple ho.
 
-Isliye hum kehte hain "No AI system is stronger than the governed data beneath it." Sirf jab foundation governed ho, toh AI trustworthy ho jata hai.
+इसलिए hum kehte हैं "No A I system is stronger than the governed data beneath it." सिर्फ़ jab foundation governed ho, तो A I trustworthy ho jata है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Lineage sirf database rakhne se kaise alag hai?"
-> **Purpose:** simplest tarike se samjhao ki lineage database se kaise alag hai
+> **Trigger:** "Lineage सिर्फ़ database rakhne से कैसे alag है?"
+> **Purpose:** simplest tarike से samjhao की lineage database से कैसे alag है
 > **Duration:** ~2 min
 
-Theek hai, super simple version. Database batata hai ki aapka data kahan stored hai. Lineage batata hai ki data kaise us jagah tak aaya.
+Theek है, super simple version. Database बताता है की आपका data कहाँ stored है। Lineage बताता है की data कैसे us जगह तक आया।
 
-Apni pocket mein ek book hai aisa socho. Database batata hai ki woh book aapki pocket mein hai. Lineage batata hai ki book kaise us pocket tak aayi — bookstore se khareeda, friend se borrow kiya, library se liya — aur bookstore, friend, library kahan se aaye — yeh batata hai.
+अपनी pocket में एक book है aisa socho. Database बताता है की वह book आपकी pocket में है। Lineage बताता है की book कैसे us pocket तक आई — bookstore से khareeda, friend से borrow किया, library से लिया — और bookstore, friend, library कहाँ से आए — यह बताता है।
 
-Database ke bina, aapko pata hai ki book hai, lekin woh kaise waha aayi yeh nahi pata. Lineage ke bina, aapko pata hai ki data hai, lekin woh kaise us form mein aaya yeh nahi pata.
+Database के बिना, आपको pata है की book है, लेकिन वह कैसे waha आई यह नहीं pata. Lineage के बिना, आपको pata है की data है, लेकिन वह कैसे us form में आया यह नहीं pata.
 
-Lineage ka mahatva audit hai. Regulator puchta hai *"your AI training data kahan se aaya?"*, toh database mein stored data jawab nahi dega. Lineage trace karne wala chain jawab dega: "Customer data 2023 mein CRM system se aaya, 2024 mein cleaning process se transformed hua, 2025 mein model training dataset mein add kiya gaya."
+Lineage का mahatva audit है। Regulator पूछता है *"your A I training data कहाँ से आया?"*, तो database में stored data jawab नहीं देगा। Lineage trace करने वाला chain jawab देगा: "Customer data 2023 में C R M system से आया, 2024 में cleaning process से transformed हुआ, 2025 में model training dataset में add किया गया."
 
-Woh lineage hai. Database data rakhta hai. Lineage batata hai ki data kaise waha aaya. Audit ke liye lineage ki zaroorat hai.
+वह lineage है। Database data रखता है। Lineage बताता है की data कैसे waha आया। Audit के लिए lineage की ज़रूरत है।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Data security fail hota hai toh kya hota hai? Real example dikha sakte ho?"
-> **Purpose:** data security failure ke asli parinaam aur governance-first kaisay roka gaya tha dikhao
+> **Trigger:** "Data security fail होता है तो क्या होता है? Real example dikha सकते ho?"
+> **Purpose:** data security failure के असली parinaam और governance-first kaisay roka गया था dikhao
 > **Duration:** ~2 min
 
-Yahan tin asli data security failures hain, aur yeh dhyan dijiye ki kya roka ja sakta tha:
+यहाँ तीन असली data security failures हैं, और यह dhyan dijiye की क्या roka जा सकता था:
 
-**Capital One data breach (2019):** Capital One ke ek employee ne customer data — credit card applications se personal information — cloud infrastructure par ek vulnerability exploit karke access kiya. 100 million se zyada customers ka data compromised ho gaya. Kaaran: access control ka na hona — ek single employee ke paas data access tha, aur usne uska abuse kiya. Governance-first approach role-based access (access individuals ke liye nahi, roles ke liye) aur access minimisation (har role ko sirf required data access) include karta。
+**Capital One data breach (2019):** Capital One के एक employee ne customer data — credit card applications से personal information — cloud infrastructure पर एक vulnerability exploit karke access किया। 100 million से ज़्यादा customers का data compromised ho गया। कारण: access control का na होना — एक single employee के पास data access था, और usne उसका abuse किया। Governance-first approach role-based access (access individuals के लिए नहीं, roles के लिए) और access minimisation (har role को सिर्फ़ required data access) include करता। 
 
-**Twitter data breach (2022):** Hackers ne Twitter ke internal tools ko access kiya, high-profile accounts ko control kiya. Kaaran: internal systems ka access control weak tha, social engineering ka use kiya gaya. Governance-first approach authentication aur access review cadence include karta.
+**Twitter data breach (2022):** Hackers ne Twitter के internal tools को access किया, high-profile accounts को control किया। कारण: internal systems का access control weak था, social engineering का use किया गया। Governance-first approach authentication और access review cadence include करता।
 
-**Training data extraction attack:** Researchers ne demonstrate kiya ki AI model ko adversarial queries se query karke training data mein personal information extract kiya ja sakta hai. Model ne confidential customer data "memorised" kiya tha, aur attackers ki queries ka jawab dekar use leak kiya. Governance-first approach breach detection include karta — model ka training data extract karne ke liye query ho raha hai yeh detect karna — aur de-identification aur pseudonymisation training data ko protect karna.
+**Training data extraction attack:** Researchers ne demonstrate किया की A I model को adversarial queries से query karke training data में personal information extract किया जा सकता है। Model ne confidential customer data "memorised" किया था, और attackers की queries का jawab dekar use leak किया। Governance-first approach breach detection include करता — model का training data extract करने के लिए query ho रहा है यह detect करना — और de-identification और pseudonymisation training data को protect करना।
 
-Har failure mein pattern: **access controls inadequate, monitoring absent, breach detection missing.** Governance-first AI data security failures ko prevent nahi karta — yeh occur hota hai, lekin detect kiya jata hai, respond kiya jata hai, aur damage contain kiya jata hai.
+Har failure में pattern: **access controls inadequate, monitoring absent, breach detection missing.** Governance-first A I data security failures को prevent नहीं करता — यह occur होता है, लेकिन detect किया jata है, respond किया jata है, और damage contain किया jata है।
 
 ---
 
@@ -186,9 +186,9 @@ Har failure mein pattern: **access controls inadequate, monitoring absent, breac
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Data kyun itna foundational hai? Sab kyun iske dependent hai?" | After Opening — before "Data Governance AI Governance Hai" | Alt 1: Analogy |
-| 2 | "Lineage sirf database rakhne se kaise alag hai?" | After Pillar 2 — before Pillar 3 | Alt 2: ELI5 |
-| 3 | "Data security fail hota hai toh kya hota hai? Real example dikha sakte ho?" | After Pillar 4 — before Closing | Alt 3: Examples |
+| 1 | "Data क्यों itna foundational है? Sab क्यों इसके dependent है?" | After Opening — before "Data Governance A I Governance है" | Alt 1: Analogy |
+| 2 | "Lineage सिर्फ़ database rakhne से कैसे alag है?" | After Pillar 2 — before Pillar 3 | Alt 2: ELI5 |
+| 3 | "Data security fail होता है तो क्या होता है? Real example dikha सकते ho?" | After Pillar 4 — before Closing | Alt 3: Examples |
 
 ---
 

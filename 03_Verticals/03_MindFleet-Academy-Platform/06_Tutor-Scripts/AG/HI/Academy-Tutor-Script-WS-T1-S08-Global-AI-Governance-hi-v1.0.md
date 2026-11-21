@@ -14,171 +14,170 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T1-S08: AI Governance Around the World (Hindi)
+# Tutor Script — WS-T1-S08: A I Governance Around the World (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 8 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — EU AI Act ka risk classification approach, LLM Applications ka OWASP Top 10, aur other global frameworks.
+> **यह स्क्रिपट क्या करता है:** Session 8 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — E U A I Act का risk classification approach, L L M Applications का O W A S P Top 10, और other global frameworks.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है. विकल्प实验室 points पर triggered होते हैं.
-
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं। 
 ---
 
 ## MAIN SCRIPT
 
 ### शुरुआत — समुद्र पार गया fine
 
-May 2023 में, Italy ki data protection authority Italy mein ChatGPT temporarily ban kiya — GDPR compliance ki worries bithaya. OpenAI, ek US company, Italian regulator ki requirements ko pura karne aur service restore karne ke liye respond karne ke liye مجبور thi.
+May 2023 में, Italy की data protection authority Italy में ChatGPT temporarily ban किया — GDPR compliance की worries bithaya. OpenAI, एक US company, Italian regulator की requirements को pura करने और service restore करने के लिए respond करने के लिए मजबूर थी।
 
-Yeh global AI governance ka naya reality hai: AI kahaan built hua tha nahi, balki kahaan deployed hua hai — yeh batata hai ki kaunse laws apply karte hain. EU citizens ko affect karne wali ek Indian AI company EU AI Act ki scope mein aati hai. Indian citizens ka data process karne wali ek US company DPDPA scope mein aati hai.
+यह global A I governance का नया reality है: A I kahaan built हुआ था नहीं, बल्कि kahaan deployed हुआ है — यह बताता है की कौन से laws apply करते हैं। E U citizens को affect करने वाली एक Indian A I company E U A I Act की scope में आती है। Indian citizens का data process करने वाली एक US company D P D P A scope में आती है।
 
-AI governance professional jo sirf apne desh ki regulations samajhta hai, woh sirf apne desh mein qualified hai. Jo global frameworks samajhta hai woh kahin bhi kaam kar sakta hai — aur internationally operate karne wali kisi bhi company ko advise kar sakta hai.
+A I governance professional jo सिर्फ़ अपने desh की regulations समझता है, वह सिर्फ़ अपने desh में qualified है। Jo global frameworks समझता है वह kahin भी kaam कर सकता है — और internationally operate करने वाली किसी भी company को advise कर सकता है।
 
 ### Indian Professionals Ke Liye Global Frameworks Kyun Zaroori Hain
 
-Teen reasons:
+तीन reasons:
 
-**Indian companies EU markets mein export karti hain.** Agar koi Indian company EU customers ko products ya services sell karti hai, ya EU residents ka data process karti hai, toh woh EU AI Act ki scope mein aa sakti hai. EU clients ke liye AI built karne wali Indian IT services companies EU compliance requirements face karti hain.
+**Indian companies E U markets में export करती हैं.** अगर कोई Indian company E U customers को products ya services sell करती है, ya E U residents का data process करती है, तो वह E U A I Act की scope में aa सकती है। E U clients के लिए A I built करने वाली Indian I T services companies E U compliance requirements face करती हैं।
 
-**Indian professionals global companies mein kaam karte hain.** India mein operate karne wali Multinational companies global AI governance frameworks use karti hain. NIST AI RMF aur EU AI Act requirements samajhne wala Indian professional global compliance programmes mein contribute kar sakta hai.
+**Indian professionals global companies में kaam करते हैं.** India में operate करने वाली Multinational companies global A I governance frameworks use करती हैं। N I S T A I R M F और E U A I Act requirements samajhne वाला Indian professional global compliance programmes में contribute कर सकता है।
 
-**India ki apni frameworks global precedents se influenced hain.** NITI Aayog ki Responsible AI principles GDPR ki principles ki aawaj deti hain. India ka proposed AI risk classification approach EU AI Act ki structure ko mirror karta hai. Global frameworks samajhna aapko batata hai ki India ki regulations kaunse direction mein ja rahi hain.
+**India की अपनी frameworks global precedents से influenced हैं.** NITI Aayog की Responsible A I principles GDPR की principles की aawaj देती हैं। India का proposed A I risk classification approach E U A I Act की structure को mirror करता है। Global frameworks समझना आपको बताता है की India की regulations कौन से direction में जा रही हैं।
 
-### EU AI Act — Risk Classification Approach
+### E U A I Act — Risk Classification Approach
 
-EU AI Act, 2024 mein enact hua aur 2025–2026 tak progressively force mein aa raha hai. Yeh duniya ka pehla comprehensive AI-specific law hai. India ka DPDPA (jo data protection ke baare mein hai) ya sector regulations ke jaisa nahi, EU AI Act specifically AI systems ke baare mein hai — woh kya hai, woh kaunse risks create karta hai, aur woh kaunse governance require karta hai.
+E U A I Act, 2024 में enact हुआ और 2025–2026 तक progressively force में aa रहा है। यह duniya का pehla comprehensive A I-specific law है। India का D P D P A (jo data protection के baare में है) ya sector regulations के jaisa नहीं, E U A I Act specifically A I systems के baare में है — वह क्या है, वह कौन से risks create करता है, और वह कौन से governance require करता है।
 
-Is risk classification approach — AI systems ko risk level se tier karke governance requirements ko us tier ke liye calibrate karna — duniya bhar mein sabse zyada discuss hua AI governance framework hai. India jaise multiple countries is approach se influenced frameworks develop kar rahi hain.
+Is risk classification approach — A I systems को risk level से tier karke governance requirements को us tier के लिए calibrate करना — duniya bhar में सबसे ज़्यादा discuss हुआ A I governance framework है। India जैसे multiple countries is approach से influenced frameworks develop कर रही हैं।
 
-Chaar risk tiers:
+चार risk tiers:
 
-**Tier 1 — Unacceptable Risk (Prohibited):** Woh AI systems jo fundamental rights ke khilaf risks create karte hain, directly ban kiye gaye hain. Examples: governments ka social scoring systems, public spaces mein real-time biometric surveillance, subliminal techniques se logon ko manipulate karne wali AI. Prohibited ka matlab hai ki governance architecture quality beesh hi kyun na ho, deployment allowed nahi hai.
+**Tier 1 — Unacceptable Risk (Prohibited):** वह A I systems jo fundamental rights के khilaf risks create करते हैं, directly ban किए गए हैं। Examples: governments का social scoring systems, public spaces में real-time biometric surveillance, subliminal techniques से logon को manipulate करने वाली A I. Prohibited का मतलब है की governance architecture quality beesh ही क्यों na ho, deployment allowed नहीं है।
 
-**Tier 2 — High Risk:** Woh AI systems jo logo ki safety, health, fundamental rights, ya livelihoods ko significantly affect kar sakte hain. Key high-risk categories: critical infrastructure, education, employment, credit scoring aur insurance risk assessment jaise essential services, law enforcement, migration aur border control, administration of justice. Yeh require karte hain: technical documentation, quality management, human oversight, logging, transparency, accuracy standards, deployment se pehle conformity assessment.
+**Tier 2 — High Risk:** वह A I systems jo logo की safety, health, fundamental rights, ya livelihoods को significantly affect कर सकते हैं। Key high-risk categories: critical infrastructure, education, employment, credit scoring और insurance risk assessment जैसे essential services, law enforcement, migration और border control, administration of justice. यह require करते हैं: technical documentation, quality management, human oversight, logging, transparency, accuracy standards, deployment से पहले conformity assessment.
 
-**Tier 3 — Limited Risk:** Specific transparency obligations wala AI systems — primarily chatbots aur synthetic content generate karne wale systems. Users ko batana chahiye ki woh AI se interact kar rahe hain.
+**Tier 3 — Limited Risk:** Specific transparency obligations वाला A I systems — primarily chatbots और synthetic content generate करने वाले systems. Users को बताना चाहिए की वह A I से interact कर रहे हैं।
 
-**Tier 4 — Minimal Risk:** Negligible risk wala AI systems — spam filters, video games mein AI, recommendation engines jahan failure ka limited consequence ho. Applicable data law ke alawa mandatory governance requirements nahi hain.
+**Tier 4 — Minimal Risk:** Negligible risk वाला A I systems — spam filters, video games में A I, recommendation engines जहाँ failure का limited consequence ho. Applicable data law के alawa mandatory governance requirements नहीं हैं।
 
-[BRANCH: "My AI system multiple tiers mein aa gaya? Kaunsa apply hoga?"]
+[BRANCH: "My A I system multiple tiers mein aa gaya? Kaunsa apply hoga?"]
 → Alternative 1: Analogy
 
-### OWASP Top 10 for LLM Applications
+### O W A S P Top 10 for L L M Applications
 
-OWASP — Open Web Application Security Project — free, open security standards publish karta hai. LLM Applications ke liye iski Top 10 duniya bhar mein security risk identification ka practitioner standard hai. Zyada tar enterprise security teams OWASP ko baseline use karti hain.
+O W A S P — Open Web Application Security Project — free, open security standards publish करता है। L L M Applications के लिए इसकी Top 10 duniya bhar में security risk identification का practitioner standard है। ज़्यादा tar enterprise security teams O W A S P को baseline use करती हैं।
 
 Ten vulnerabilities:
 
-**LLM01 — Prompt Injection:** Woh malicious inputs jo AI ki intended behaviour ko override karte hain.
+**LLM01 — Prompt Injection:** वह malicious inputs jo A I की intended behaviour को override करते हैं।
 
-**LLM02 — Insecure Output Handling:** AI ki output ko validation ke bina downstream systems use kiya ja raha hai.
+**LLM02 — Insecure Output Handling:** A I की output को validation के बिना downstream systems use किया जा रहा है।
 
-**LLM03 — Training Data Poisoning:** Malicious actors training dataset ko contaminate karte hain.
+**LLM03 — Training Data Poisoning:** Malicious actors training dataset को contaminate करते हैं।
 
-**LLM04 — Model Denial of Service:** Woh computationally expensive inputs jo AI ko degrade karte hain.
+**LLM04 — Model Denial of Service:** वह computationally expensive inputs jo A I को degrade करते हैं।
 
-**LLM05 — Supply Chain Vulnerabilities:** Woh weaknesses jin par AI depend karta hai, third-party components mein.
+**LLM05 — Supply Chain Vulnerabilities:** वह weaknesses jin पर A I depend करता है, third-party components में।
 
-**LLM06 — Sensitive Information Disclosure:** AI apne training data se sensitive information reveal karta hai.
+**LLM06 — Sensitive Information Disclosure:** A I अपने training data से sensitive information reveal करता है।
 
-**LLM07 — Insecure Plugin Design:** Woh plugins jo adequate security controls ke bina add kiye gaye hain.
+**LLM07 — Insecure Plugin Design:** वह plugins jo adequate security controls के बिना add किए गए हैं।
 
-**LLM08 — Excessive Agency:** AI agents ko necessary se zyada authority diya gaya hai.
+**LLM08 — Excessive Agency:** A I agents को necessary से ज़्यादा authority दिया गया है।
 
-**LLM09 — Overreliance:** Users appropriate verification ke bina AI outputs ko rely karte hain.
+**LLM09 — Overreliance:** Users appropriate verification के बिना A I outputs को rely करते हैं।
 
-**LLM10 — Model Theft:** Crafted query patterns se AI models extracted kiye ja rahe hain.
+**LLM10 — Model Theft:** Crafted query patterns से A I models extracted किए जा रहे हैं।
 
-Key connection: OWASP ka Top 10 ek separate risk framework nahi hai — yeh aapke Periodic Table jo aap ek baar cover kar chuke hain, us risks ka ek security-specialised view hai. LLM01 (Prompt Injection) aur LLM08 (Excessive Agency) Technology Risk elements hain. LLM03 (Training Data Poisoning) ek Data Risk element hai. LLM09 (Overreliance) ek Human Risk element hai.
+Key connection: O W A S P का Top 10 एक separate risk framework नहीं है — यह आपके Periodic Table jo aap एक baar cover कर chuke हैं, us risks का एक security-specialised view है। LLM01 (Prompt Injection) और LLM08 (Excessive Agency) Technology Risk elements हैं। LLM03 (Training Data Poisoning) एक Data Risk element है। LLM09 (Overreliance) एक Human Risk element है।
 
-[BRANCH: "OWASP mein kaunsa risk sabse dangerous hai? Main kis baare mein worry karo?"]
+[BRANCH: "O W A S P mein kaunsa risk sabse dangerous hai? Main kis baare mein worry karo?"]
 → Alternative 2: ELI5
 
 ### Other Global Frameworks
 
-Teen frameworks aapko naam se jaana chahiye:
+तीन frameworks आपको naam से जाना चाहिए:
 
-**NIST AI RMF (US):** US National Institute of Standards and Technology ka voluntary framework for AI risk management — chaar functions: GOVERN, MAP, MEASURE, MANAGE. Duniya bhar mein baseline ke roop mein widely adopted.
+**N I S T A I R M F (US):** US National Institute of Standards and Technology का voluntary framework for A I risk management — चार functions: GOVERN, MAP, MEASURE, MANAGE. Duniya bhar में baseline के roop में widely adopted.
 
-**ISO/IEC 42001 (International):** AI management systems ka international standard — ISO 9001 (quality) jaisa. Verified AI governance posture chahne wali organizations ko yeh certifiable management system framework provide karta hai.
+**ISO/IEC 42001 (International):** A I management systems का international standard — ISO 9001 (quality) jaisa. Verified A I governance posture chahne वाली organizations को यह certifiable management system framework provide करता है।
 
-**UNESCO Recommendation on AI Ethics (Global):** 193 member states ne adopt kiya hua non-binding recommendation — available hone wala sabse globally representative AI ethics guidance.
+**UNESCO Recommendation on A I Ethics (Global):** 193 member states ne adopt किया हुआ non-binding recommendation — available होने वाला सबसे globally representative A I ethics guidance.
 
-Quintuple Governance Cycle aur Eight Pillars par built aapka governance architecture in sabse broadly consistent hai.
+Quintuple Governance Cycle और Eight Pillars पर built आपका governance architecture in सबसे broadly consistent है।
 
-[BRANCH: "EU AI Act Indian companies par apply karta hai? Main India mein hoon, EU nahi."]
+[BRANCH: "E U A I Act Indian companies par apply karta hai? Main India mein hoon, E U nahi."]
 → Alternative 3: Examples
 
 ### Mazmoon — Session 9 Se Pehle Sochna
 
-Aap ab globally fluent hain. Aapne India ka regulatory landscape aur sabse zaroori international frameworks samajh liya hai. Session 9 mein — penultimate session — aap Autonomous Enterprise lens se sab kuch milayenge: AI governed duniya businesses, careers, economy ke liye kaisi hai?
+Aap अब globally fluent हैं। Aapne India का regulatory landscape और सबसे ज़रूरी international frameworks samajh लिया है। Session 9 में — penultimate session — aap Autonomous Enterprise lens से sab कुछ milayenge: A I governed duniya businesses, careers, economy के लिए kaisi है?
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. Ek recruitment company AI use karke job applications ko screen karti hai. EU AI Act ke under, yeh kaunse tier mein aati hai, aur governance requirements ke liye iska kya matlab hai?
-2. LLM01 (Prompt Injection) aur LLM08 (Excessive Agency) ke beech difference kya hai? Excessive Agency agentic AI deployments mein kyun particularly dangerous hai?
-3. Ek Indian IT company European bank ke liye AI-powered credit assessment system built kar rahi hai. EU AI Act Indian company par apply karta hai?
+1. एक recruitment company A I use karke job applications को screen करती है। E U A I Act के under, यह कौन से tier में आती है, और governance requirements के लिए इसका क्या मतलब है?
+2. LLM01 (Prompt Injection) और LLM08 (Excessive Agency) के बीच difference क्या है? Excessive Agency agentic A I deployments में क्यों particularly dangerous है?
+3. एक Indian I T company European bank के लिए A I-powered credit assessment system built कर रही है। E U A I Act Indian company पर apply करता है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "My AI system multiple tiers mein aa gaya? Kaunsa apply hoga?"
-> **Purpose:** risk classification ke baare mein batao jab systems multiple tiers span karti hain.
+> **Trigger:** "My A I system multiple tiers में aa गया? कौन सा apply होगा?"
+> **Purpose:** risk classification के baare में batao jab systems multiple tiers span करती हैं।
 > **Duration:** ~2 min
 
-Ise construction ke liye building codes ki tarah socho.
+Ise construction के लिए building codes की तरह socho.
 
-Woh building jise school ke roop mein use kiya jata hai, warehouse se alag safety requirements rakhta hai. Building code nahi kahta "yeh building 50% school hai aur 50% warehouse." Woh kahta hai: agar is building ka koi bhi hissa school ke roop mein use ho raha hai, toh school safety requirements poori building par apply hote hain.
+वह building jise school के roop में use किया jata है, warehouse से alag safety requirements रखता है। Building code नहीं kahta "यह building 50% school है और 50% warehouse." वह kahta है: अगर is building का कोई भी hissa school के roop में use ho रहा है, तो school safety requirements पूरी building पर apply होते हैं।
 
-EU AI Act ek hi tarike se kaam karta hai. Agar aapka AI system kisi aisi cheez ko kare jo higher-risk tier mein aati hai — credit scoring (High Risk) jaise — toh High Risk requirements poore system par apply hoti hain, chahe doosre hisse apni alag se Minimal Risk hote hain.
+E U A I Act एक ही tarike से kaam करता है। अगर आपका A I system किसी aisi cheez को kare jo higher-risk tier में आती है — credit scoring (High Risk) जैसे — तो High Risk requirements पूरे system पर apply होती हैं, chahe doosre hisse अपनी alag से Minimal Risk होते हैं।
 
-Ek hospital AI system jo do cheezein karti hai socho: appointments schedule karti hai (apni alag se Minimal Risk) aur diagnostic recommendations provide karti hai (High Risk). EU AI Act nahi kahta "schedule part theek hai, diagnostic part ke liye hi governance chahiye." Woh kahta hai: yeh system High Risk hai kyunki yeh high-risk function perform karta hai. Poore system — schedule ke saath — High Risk governance requirements pura kare.
+एक hospital A I system jo do cheezein करती है socho: appointments schedule करती है (अपनी alag से Minimal Risk) और diagnostic recommendations provide करती है (High Risk). E U A I Act नहीं kahta "schedule part theek है, diagnostic part के लिए ही governance चाहिए." वह kahta है: यह system High Risk है क्योंकि यह high-risk function perform करता है। पूरे system — schedule के साथ — High Risk governance requirements pura kare.
 
-Yeh principle hai: **the highest applicable tier governs the entire system.** Yeh kyunki lower-risk hisse dangerous hain nahi — yeh kyunki aap kisi ek AI system ke vibhinn functions ke governance ko aasani se alag nahi kar sakte. Woh diagnostic AI jo scheduling AI ke saath data share karta hai, uske pure ko govern kiya jaana chahiye.
+यह principle है: **the highest applicable tier governs the entire system.** यह क्योंकि lower-risk hisse dangerous हैं नहीं — यह क्योंकि aap किसी एक A I system के vibhinn functions के governance को aasani से alag नहीं कर सकते। वह diagnostic A I jo scheduling A I के साथ data share करता है, उसके pure को govern किया जाना चाहिए।
 
-Yehi liye classification mein context mahatvapurn hai. Ek hi AI technology — natural language processing jaise — kya karna hai uske aadhar par alag alag tiers mein aa sakta hai. E-commerce site par customers ke liye products find karne wala chatbot Limited Risk hai. Medical advice provide karne wala chatbot High Risk hai. Technology ek hi hai. Function tier ko decide karta hai.
+Yehi लिए classification में context mahatvapurn है। एक ही A I technology — natural language processing जैसे — क्या करना है उसके aadhar पर alag alag tiers में aa सकता है। E-commerce site पर customers के लिए products find करने वाला chatbot Limited Risk है। Medical advice provide करने वाला chatbot High Risk है। Technology एक ही है। Function tier को decide करता है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "OWASP mein kaunsa risk sabse dangerous hai? Main kis baare mein worry karo?"
-> **Purpose:** most consequential OWASP vulnerabilities highlight karo.
+> **Trigger:** "O W A S P में कौन सा risk सबसे dangerous है? Main kis baare में worry करें?"
+> **Purpose:** most consequential O W A S P vulnerabilities highlight करें।
 > **Duration:** ~2 min
 
-Agar aap sirf ek cheez ke baare mein worry karoge, toh **LLM08 — Excessive Agency** ke baare mein karo.
+अगर aap सिर्फ़ एक cheez के baare में worry karoge, तो **LLM08 — Excessive Agency** के baare में करें।
 
-Yeh kyun. Ise is tarike se socho: doosre OWASP risks ke baare mein AI galtiyan karne ke cheezein hain. Prompt injection kisi ke AI ko trick karna hai. Training data poisoning kisi ke AI ki knowledge ko contaminate karna hai. Model theft kisi ke AI ko steal karna hai. Yeh sab buri hain — lekin yeh mostly AI ko attack karne ke baare mein hain.
+यह क्यों। Ise is tarike से socho: doosre O W A S P risks के baare में A I galtiyan करने के cheezein हैं। Prompt injection किसी के A I को trick करना है। Training data poisoning किसी के A I की knowledge को contaminate करना है। Model theft किसी के A I को steal करना है। यह sab buri हैं — लेकिन यह mostly A I को attack करने के baare में हैं।
 
-Excessive Agency alag hai. Yeh AI ke paas zyada power hone ke baare mein hai. Yeh attack nahi hai — yeh ek design choice hai jo risk create karta hai.
+Excessive Agency alag है। यह A I के पास ज़्यादा power होने के baare में है। यह attack नहीं है — यह एक design choice है jo risk create करता है।
 
-Socho aap apne assistant ko company ka credit card do aur kaho "jo bhi supplies aapko chahiye order karo." Yeh theek hai agar assistant pens aur paper order kar raha hai. Lekin agar assistant expensive equipment order karne lag jaye, ya woh orders place kare jo company ko long-term contracts mein commit kar de, toh problem hai ki assistant ko trick kiya gaya tha yeh nahi — problem hai ki assistant ke paas zyada authority tha.
+Socho aap अपने assistant को company का credit card do और kaho "jo भी supplies आपको चाहिए order करें." यह theek है अगर assistant pens और paper order कर रहा है। लेकिन अगर assistant expensive equipment order करने lag jaye, ya वह orders place kare jo company को long-term contracts में commit कर de, तो problem है की assistant को trick किया गया था यह नहीं — problem है की assistant के पास ज़्यादा authority था।
 
-Woh AI agent ke liye jo tool access rakhta hai — jo emails send kar sakte hain, purchases make kar sakta hai, records modify kar sakta hai — excessive agency ka matlab hai use zyada access dena jo use chahiye. Woh customer service AI jo refunds issue kar sakta hai, woh sirf itne refunds issue kar sakta hai jab tak ek nishchit amount tak ho. Agar uske paas unlimited refund authority hai, toh yeh excessive agency hai. AI malicious nahi hai — woh boundaries ke bina operate kar raha hai.
+वह A I agent के लिए jo tool access रखता है — jo emails send कर सकते हैं, purchases make कर सकता है, records modify कर सकता है — excessive agency का मतलब है use ज़्यादा access देना jo use चाहिए। वह customer service A I jo refunds issue कर सकता है, वह सिर्फ़ itne refunds issue कर सकता है jab तक एक nishchit amount तक ho. अगर उसके पास unlimited refund authority है, तो यह excessive agency है। A I malicious नहीं है — वह boundaries के बिना operate कर रहा है।
 
-"Agentic" AI mein yeh zyada dangerous hai — woh AI jo khud actions le sakta hai. AI agent jo emails send kar sakta hai, transactions make kar sakta hai, ya data modify kar sakta hai, appropriate limits ke bina agar woh kar sakta hai, toh woh real-world harm scale par cause kar sakta hai. Intelligence ke liye nahi — accountability ke bina power rakhne ke liye.
+"Agentic" A I में यह ज़्यादा dangerous है — वह A I jo खुद actions le सकता है। A I agent jo emails send कर सकता है, transactions make कर सकता है, ya data modify कर सकता है, appropriate limits के बिना अगर वह कर सकता है, तो वह real-world harm scale पर cause कर सकता है। Intelligence के लिए नहीं — accountability के बिना power rakhne के लिए।
 
-Fix behtar AI nahi hai. Behtar governance: AI kya kar sakta hai use limit karna, woh har action take jo karta hai uske liye log karna, aur consequential decisions ke liye human approval require karna. Yeh woh governance architecture hai jo aap seekh rahe hain — aur yeh excessive agency ka direct response hai.
+Fix behtar A I नहीं है। Behtar governance: A I क्या कर सकता है use limit करना, वह har action take jo करता है उसके लिए log करना, और consequential decisions के लिए human approval require करना। यह वह governance architecture है jo aap seekh रहे हैं — और यह excessive agency का direct response है।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "EU AI Act Indian companies par apply karta hai? Main India mein hoon, EU nahi."
-> **Purpose:** EU AI Act ki Indian companies applicability ke liye worked examples.
+> **Trigger:** "E U A I Act Indian companies पर apply करता है? Main India में hoon, E U नहीं."
+> **Purpose:** E U A I Act की Indian companies applicability के लिए worked examples.
 > **Duration:** ~2 min
 
-Ha, apply karta hai — aur yahan pehle teeno concrete examples hain:
+Ha, apply करता है — और यहाँ पहले तीनों concrete examples हैं:
 
-**Example 1: EU bank ke liye AI built karne wali Indian IT company.**
-Ek Indian IT company European bank ke liye AI-powered credit assessment system built kar rahi hai. AI EU mein operate karegi aur EU persons ko affect karegi. EU AI Act, EU market par AI place karne wale providers par apply karta hai regardless of where they are based. Indian company EU market par AI place kar rahi hai — woh provider ke roop mein scope mein aati hai. Company EU AI Act requirements comply karni chahiye, high-risk AI ke liye conformity assessment, technical documentation, human oversight requirements ke saath.
+**Example 1: E U bank के लिए A I built करने वाली Indian I T company.**
+एक Indian I T company European bank के लिए A I-powered credit assessment system built कर रही है। A I E U में operate karegi और E U persons को affect karegi. E U A I Act, E U market पर A I place करने वाले providers पर apply करता है regardless of where they are based. Indian company E U market पर A I place कर रही है — वह provider के roop में scope में आती है। Company E U A I Act requirements comply karni चाहिए, high-risk A I के लिए conformity assessment, technical documentation, human oversight requirements के साथ।
 
-**Example 2: EU customers ko sell karne wali Indian e-commerce company.**
-Ek Indian e-commerce company EU customers ko products ship karne wali website launch kar rahi hai. Company EU visitors ke liye product suggestions personalise karne wali AI recommendation engine deployed kar rahi hai. AI EU residents ka personal data process karti hai aur product recommendations ke baare mein decisions leti hai. Yeh company ko EU AI Act ki scope mein lati hai — AI "placed on the EU market," EU users ke liye available hone se, jabki company India mein based hai.
+**Example 2: E U customers को sell करने वाली Indian e-commerce company.**
+एक Indian e-commerce company E U customers को products ship करने वाली website launch कर रही है। Company E U visitors के लिए product suggestions personalise करने वाली A I recommendation engine deployed कर रही है। A I E U residents का personal data process करती है और product recommendations के baare में decisions लेती है। यह company को E U A I Act की scope में lati है — A I "placed on the E U market," E U users के लिए available होने से, jabki company India में based है।
 
-**Example 3: EU clinic customers ke liye Indian health-tech startup.**
-Ek Indian health-tech startup Germany aur France mein clinics ke liye AI-assisted diagnostic reports provide karti hai. AI EU patients ka data process karta hai aur clinical recommendations generate karta hai. Yeh EU AI Act ke under high-risk AI hai (healthcare safety-critical AI). Indian startup EU AI Act high-risk requirements comply karni chahiye — technical documentation, human oversight, logging, accuracy standards, conformity assessment — company India se operate kar rahi hai.
+**Example 3: E U clinic customers के लिए Indian health-tech startup.**
+एक Indian health-tech startup Germany और France में clinics के लिए A I-assisted diagnostic reports provide करती है। A I E U patients का data process करता है और clinical recommendations generate करता है। यह E U A I Act के under high-risk A I है (healthcare safety-critical A I). Indian startup E U A I Act high-risk requirements comply karni चाहिए — technical documentation, human oversight, logging, accuracy standards, conformity assessment — company India से operate कर रही है।
 
-Key principle: **EU AI Act apply karta hai AI kahaan deployed hai aur woh kaunse logon ko affect karta hai — company ka headquarters kahan hai nahi.** Agar aapka AI EU persons ko affect karta hai — customers, patients, employees, ya users ke roop mein — aap scope mein hai. Yehi liye global fluency mahatvapurn hai: jo Indian professional EU AI Act samajhta hai, woh apni company ko compliance failures se bachane mein help kar sakta hai jo market access block kar sakte hain, fines attract kar sakte hain, ya reputation damage kar sakte hain.
+Key principle: **E U A I Act apply करता है A I kahaan deployed है और वह कौन से logon को affect करता है — company का headquarters कहाँ है नहीं.** अगर आपका A I E U persons को affect करता है — customers, patients, employees, ya users के roop में — aap scope में है। Yehi लिए global fluency mahatvapurn है: jo Indian professional E U A I Act समझता है, वह अपनी company को compliance failures से bachane में help कर सकता है jo market access block कर सकते हैं, fines attract कर सकते हैं, ya reputation damage कर सकते हैं।
 
 ---
 
@@ -186,9 +185,9 @@ Key principle: **EU AI Act apply karta hai AI kahaan deployed hai aur woh kaunse
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "My AI system multiple tiers mein aa gaya? Kaunsa apply hoga?" | EU AI Act tiers ke baad — OWASP se pehle | Alt 1: Analogy |
-| 2 | "OWASP mein kaunsa risk sabse dangerous hai? Main kis baare mein worry karo?" | OWASP Top 10 ke baad — Other Global Frameworks se pehle | Alt 2: ELI5 |
-| 3 | "EU AI Act Indian companies par apply karta hai? Main India mein hoon, EU nahi." | Other Global Frameworks ke baad — Closing se pehle | Alt 3: Examples |
+| 1 | "My A I system multiple tiers में aa गया? कौन सा apply होगा?" | E U A I Act tiers के बाद — O W A S P से पहले | Alt 1: Analogy |
+| 2 | "O W A S P में कौन सा risk सबसे dangerous है? Main kis baare में worry करें?" | O W A S P Top 10 के बाद — Other Global Frameworks से पहले | Alt 2: ELI5 |
+| 3 | "E U A I Act Indian companies पर apply करता है? Main India में hoon, E U नहीं." | Other Global Frameworks के बाद — Closing से पहले | Alt 3: Examples |
 
 ---
 
@@ -196,4 +195,4 @@ Key principle: **EU AI Act apply karta hai AI kahaan deployed hai aur woh kaunse
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

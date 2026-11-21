@@ -14,235 +14,235 @@ estimated_audio_duration: 11 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T2-S07: EU AI Act (Hindi)
+# Tutor Script — WS-T2-S07: E U A I Act (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 7 concepts ko conversational voice tutor script — EU AI Act ki risk-based classification system, banned practices, transparency obligations, aur Quintuple framework mein uska operational alignment ki full depth.
+> **यह स्क्रिपट क्या करता है:** Session 7 concepts को conversational voice tutor script — E U A I Act की risk-based classification system, banned practices, transparency obligations, और Quintuple framework में उसका operational alignment की full depth.
 >
-> **उपयोग विधि:** Main script primary pedagogical narrative hai. Alternatives specific branching points par triggered hoti hain.
+> **उपयोग विधि:** Main script primary pedagogical narrative है। Alternatives specific branching points पर triggered होती हैं।
 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — The Regulation That Defines AI Risk Categories
+### शुरुआत — The Regulation That Defines A I Risk Categories
 
-Last session aapne NIST AI RMF learn kiya. Aaj aap woh regulation dekhenge jo woh framework implement karne ke under use hota hai — the EU AI Act. Yeh global AI governance ka sabse significant legal instrument hai. 8 February 2025 se lagataar apply hota raha hai, aur 2 August 2026 tak pura apply ho jayega.
+Last session aapne N I S T A I R M F learn किया। Aaj aap वह regulation dekhenge jo वह framework implement करने के under use होता है — the E U A I Act. यह global A I governance का सबसे significant legal instrument है। 8 February 2025 से lagataar apply होता रहा है, और 2 August 2026 तक pura apply ho jayega.
 
-EU AI Act AI systems ko risk-based tiers mein classify karti hai. Tiers actions determine karte hain. Tiers rules determine karte hain. Tiers accountability determine karte hain.
+E U A I Act A I systems को risk-based tiers में classify करती है। Tiers actions determine करते हैं। Tiers rules determine करते हैं। Tiers accountability determine करते हैं।
 
-Quintuple framework EU AI Act ka align karta hai risk-based approach — Governance Cycle euphemism nahi hai. Yeh tiers ko operational actions mein translаtе karti hai.
+Quintuple framework E U A I Act का align करता है risk-based approach — Governance Cycle euphemism नहीं है। यह tiers को operational actions में translt करती है।
 
 ### The Risk-Based Classification System
 
-EU AI Act chaar risk categories mein AI systems classify karti hai. Har category represent karti hai ek governance intensity level.
+E U A I Act चार risk categories में A I systems classify करती है। Har category represent करती है एक governance intensity level.
 
 **1. Unacceptable Risk — Banned Practices (Article 5)**
 
-Is category mein AI practices completely banned hain. Risk zerotolerance hai. Har nind waala member ka respect Not a single exemption except in highly constrained cases — yeh category impossible to comply with otherwise — same thing. Yeh practices legally prohibited hain kyunki woh fundamentally incompatible hain fundamental rights aur democratic values se.
+Is category में A I practices completely banned हैं। Risk zerotolerance है। Har nind waala member का respect Not a single exemption except in highly constrained cases — यह category impossible to comply with otherwise — same thing. यह practices legally prohibited हैं क्योंकि वह fundamentally incompatible हैं fundamental rights और democratic values से।
 
-Banned practices include karti hain:
+Banned practices include करती हैं:
 
-- **Social scoring** — Government or private actors AI use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based, ek universal scoring system ke under. Yeh applies saree citizens ko regardless of context. Yeh leads to discriminatory exclusion.
-- **Untargeted facial image scraping** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-- **Manipulative social scoring** — Deceptive techniques use karte hue, human behaviour ko distort ya manipulate, yeh individual weakness ya vulnerability exploit karte hue — harming physical, mental, or behavioural health.
-- **Predictive policing based solely on profiling** — Statistical inferences, individual location, ya characteristics ke solely based, crime commission probability analyse karte hue — PETs (Predictive Policing Using AI) operational use from trained neural networks profiling ko target karte hue.
-- **Emotion recognition in workplaces and educational institutions** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect karte hue — badha kara defective classification.
-- **Biometric categorisation based on sensitive attributes** — Biometric systems human characteristics ke based classify ya categorise karte hue, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-- **Some circumstances-specific biometric identification** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — ki allowed hai, ek exhaustive list ke under.
+- **Social scoring** — Government or private actors A I use करते हैं citizens को score करने के लिए, उनकी social behaviour, economic situation, ya personal characteristics के based, एक universal scoring system के under. यह applies saree citizens को regardless of context. यह leads to discriminatory exclusion.
+- **Untargeted facial image scraping** — Facial recognition systems use karke images collected, profsionally और indiscriminately, public space में people identify करने के लिए — किसी specific individual को target नहीं करते।
+- **Manipulative social scoring** — Deceptive techniques use करते हुए, human behaviour को distort ya manipulate, यह individual weakness ya vulnerability exploit करते हुए — harming physical, mental, or behavioural health.
+- **Predictive policing based solely on profiling** — Statistical inferences, individual location, ya characteristics के solely based, crime commission probability analyse करते हुए — PETs (Predictive Policing Using A I) operational use from trained neural networks profiling को target करते हुए।
+- **Emotion recognition in workplaces and educational institutions** — Workplaces and educational institutions में emotion recognition systems use karke individual emotions detect करते हुए — badha kara defective classification.
+- **Biometric categorisation based on sensitive attributes** — Biometric systems human characteristics के based classify ya categorise करते हुए, sensitive attributes के under — gender, race, ethnicity, religion, sexual orientation.
+- **Some circumstances-specific biometric identification** — Certain limited circumstances में biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — की allowed है, एक exhaustive list के under.
 
 **2. High Risk — The Regulated Tier (Annex III + Annex I)**
 
-High-risk AI systems woh hain jo significant adverse impact on health, safety, ya fundamental rights of people produce kar sakte hain. Yeh ban nahi hain, lekin strict obligations hain.
+High-risk A I systems वह हैं jo significant adverse impact on health, safety, ya fundamental rights of people produce कर सकते हैं। यह ban नहीं हैं, लेकिन strict obligations हैं।
 
-EU AI Act Annex III pe specific high-risk use cases ke list rakhti hai:
+E U A I Act Annex III पर specific high-risk use cases के list रखती है:
 
-- **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-- **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein AI.
+- **Biometric identification and categorisation** — Real-time और post-real-time biometric systems.
+- **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems में A I.
 - **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
 - **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-- **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if AI contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
+- **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — वहाँ system high-risk है। Benefits, taxes, insurance, emergency services, justice, migration, asylum.
 - **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-- **Migration, asylum, and border control** — AI systems immigration compliance, visa assessment, risk assessment for border crossings.
+- **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
 - **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
 
 **3. Limited Risk — Transparency Obligations (Article 50)**
 
-Limited-risk AI systems woh hain jo transparency obligations ke under aate hain. Yeh ban nahi hain, high-risk obligations bhi nahi apply hote — bas woh utilisation certain ways mein transparent hona chahiye.
+Limited-risk A I systems वह हैं jo transparency obligations के under आते हैं। यह ban नहीं हैं, high-risk obligations भी नहीं apply होते — bas वह utilisation certain ways में transparent होना चाहिए।
 
-Article 50 pe specific transparency obligations rakhti hai:
+Article 50 पर specific transparency obligations रखती है:
 
-- **Chatbots and conversational AI** — Users ko inform karna chahiye ki woh AI-driven hai, ek machine se baat kar rahe hain, not a real human — clear, prominent, machine-readable way mein, har conversation ke start pe, before user interacts.
-- **Emotion recognition systems** — System jo human emotions detect karti hai, use karte waale people ko inform karna chahiye ki system emotion recognition use karti hai, before woh use hoti hai — har time.
-- **Biometric categorisation systems** — Systems jo biometric data use karti hain — gender, race, ethnicity, religion, sexual orientation — sensitive attributes ke based categorise karne ke liye — wahan transparency requirement hai.
-- **Deepfakes and synthetic content** — Generative AI systems producing deepfake images, videos, audio, ya text, original source, identity, ya authenticity distort ya fabricate karte hue — content ko machine-readable tag karna chahiye, artificially generated ya manipulated hone ke liye.
-- **AI-generated content labelling** — Commercial publications global circulation mein AI-generated texts publication, human review required? Machine-readable format mein mark karna chahiye, except if authorial work highly substantive contribution that doesn't qualify as fully automated.
-- **Human oversight obligations** — Transparency obligations ke under aane waale systems ko robust, secure, generally applicable, machine-readable format use karna chahiye — logs embed karna chahiye, basic logging capabilities.
+- **Chatbots and conversational A I** — Users को inform करना चाहिए की वह A I-driven है, एक machine से baat कर रहे हैं, not a real human — clear, prominent, machine-readable way में, har conversation के start पर, before user interacts.
+- **Emotion recognition systems** — System jo human emotions detect करती है, use करते waale people को inform करना चाहिए की system emotion recognition use करती है, before वह use होती है — har time.
+- **Biometric categorisation systems** — Systems jo biometric data use करती हैं — gender, race, ethnicity, religion, sexual orientation — sensitive attributes के based categorise करने के लिए — वहाँ transparency requirement है।
+- **Deepfakes and synthetic content** — Generative A I systems producing deepfake images, videos, audio, ya text, original source, identity, ya authenticity distort ya fabricate करते हुए — content को machine-readable tag करना चाहिए, artificially generated ya manipulated होने के लिए।
+- **A I-generated content labelling** — Commercial publications global circulation में A I-generated texts publication, human review required? Machine-readable format में mark करना चाहिए, except if authorial work highly substantive contribution that doesn't qualify as fully automated.
+- **Human oversight obligations** — Transparency obligations के under aane waale systems को robust, secure, generally applicable, machine-readable format use करना चाहिए — logs embed करना चाहिए, basic logging capabilities.
 
 **4. Minimal Risk — No Specific Obligations**
 
-Minimal-risk AI systems woh hain jo phobia, spam filter, ya game recommendation jaise hain. EU AI Act ke under yeh banned nahi hain, specific obligations bhi nahi hain, Lekin yeh voluntary codes of conduct follow kar sakte hain — transparency, fairness, accountability — although yeh optional hain.
+Minimal-risk A I systems वह हैं jo phobia, spam filter, ya game recommendation जैसे हैं। E U A I Act के under यह banned नहीं हैं, specific obligations भी नहीं हैं, लेकिन यह voluntary codes of conduct follow कर सकते हैं — transparency, fairness, accountability — although यह optional हैं।
 
 ### Transparency Obligations — Additional Context
 
-Article 50 ke under, high-risk AI systems ko specific transparency obligations rakhti hai:
+Article 50 के under, high-risk A I systems को specific transparency obligations रखती है:
 
-- **User-facing documentation** — Users ko system capabilities, limitations, aur intended purpose ke baare mein inform karna chahiye — clear, comprehensive, user-friendly manner mein.
-- **Impact assessment disclosures** — Deployers with high-risk AI systems ko fundamental rights impact assessment (FRIA) pe records rakhna chahiye, woh regular check ke under chalna chahiye, aur Dutch Authority (national supervisory authority) ke saath share karna chahiye.
-- **Human oversight measures** — High-risk systems ko human oversight measures implement karni chahiye, woh clear aur transparent hone chahiye.
-- **Monitoring, logging, and audit** — High-risk systems ko automatic logging capabilities rakhna chahiye, monitoring mechanisms, aur periodic audits.
-- **Accuracy, robustness, and cybersecurity** — High-risk systems ko accurate, robust, aur cybersecurity standards meet karna chahiye.
-- **Risk management** — High-risk systems ko risk management system apply karna chahiye — risk identification, analysis, aur mitigation — har nind waale stage ke under.
+- **User-facing documentation** — Users को system capabilities, limitations, और intended purpose के baare में inform करना चाहिए — clear, comprehensive, user-friendly manner में।
+- **Impact assessment disclosures** — Deployers with high-risk A I systems को fundamental rights impact assessment (FRIA) पर records रखना चाहिए, वह regular check के under चलना चाहिए, और Dutch Authority (national supervisory authority) के साथ share करना चाहिए।
+- **Human oversight measures** — High-risk systems को human oversight measures implement karni चाहिए, वह clear और transparent होने चाहिए।
+- **Monitoring, logging, and audit** — High-risk systems को automatic logging capabilities रखना चाहिए, monitoring mechanisms, और periodic audits.
+- **Accuracy, robustness, and cybersecurity** — High-risk systems को accurate, robust, और cybersecurity standards meet करना चाहिए।
+- **Risk management** — High-risk systems को risk management system apply करना चाहिए — risk identification, analysis, और mitigation — har nind waale stage के under.
 
 ### Article 5 — Banned Practices (Detail)
 
-Article 5 pe ban karda practices exhaustive hain. Isliye details matter. Woh practices prohibited hain kyunki woh fundamentally incompatible hain fundamental rights se:
+Article 5 पर ban karda practices exhaustive हैं। इसलिए details matter. वह practices prohibited हैं क्योंकि वह fundamentally incompatible हैं fundamental rights से:
 
-1. **Social scoring (Article 5(1)(c))** — Government ya private actors AI use karte hain citizens ko score karne ke liye, unki social behaviour, economic situation, ya personal characteristics ke based — yeh system applies saree citizens ko, regardless of context — yeh leads to discriminatory exclusion.
-2. **Untargeted facial image scraping (Article 5(1)(b))** — Facial recognition systems use karke images collected, profаsionally aur indiscriminately, public space mein people identify karne ke liye — kisi specific individual ko target nahi karte.
-3. **Manipulative techniques (Article 5(1)(a))** — Deceptive techniques use kartе huе, human behaviour ko distort ya manipulate — individual weakness ya vulnerability exploit kartе hue — harming physical, mental, or behavioural health.
-4. **Predictive policing (Article 5(1)(h))** — Statistical inferences, individual location, ya characteristics ke solely based, crime commission probability analyse karte hue — PETs profiling operational use trained neural networks profiling ko target kartе huе.
-5. **Emotion recognition in workplaces (Article 5(1)(f))** — Workplaces and educational institutions mein emotion recognition systems use karke individual emotions detect kartе hue — badha kara defective classification.
-6. **Biometric categorisation based on sensitive attributes (Article 5(1)(g))** — Biometric systems human characteristics ke based classify ya categorise kartе huе, sensitive attributes ke under — gender, race, ethnicity, religion, sexual orientation.
-7. **Specific biometric identification (Article 5(1)(i))** — Certain limited circumstances mein biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — allowed hai, ek exhaustive list ke under.
+1. **Social scoring (Article 5(1)(c))** — Government ya private actors A I use करते हैं citizens को score करने के लिए, उनकी social behaviour, economic situation, ya personal characteristics के based — यह system applies saree citizens को, regardless of context — यह leads to discriminatory exclusion.
+2. **Untargeted facial image scraping (Article 5(1)(b))** — Facial recognition systems use karke images collected, profsionally और indiscriminately, public space में people identify करने के लिए — किसी specific individual को target नहीं करते।
+3. **Manipulative techniques (Article 5(1)(a))** — Deceptive techniques use kart hu, human behaviour को distort ya manipulate — individual weakness ya vulnerability exploit kart हुए — harming physical, mental, or behavioural health.
+4. **Predictive policing (Article 5(1)(h))** — Statistical inferences, individual location, ya characteristics के solely based, crime commission probability analyse करते हुए — PETs profiling operational use trained neural networks profiling को target kart hu.
+5. **Emotion recognition in workplaces (Article 5(1)(f))** — Workplaces and educational institutions में emotion recognition systems use karke individual emotions detect kart हुए — badha kara defective classification.
+6. **Biometric categorisation based on sensitive attributes (Article 5(1)(g))** — Biometric systems human characteristics के based classify ya categorise kart hu, sensitive attributes के under — gender, race, ethnicity, religion, sexual orientation.
+7. **Specific biometric identification (Article 5(1)(i))** — Certain limited circumstances में biometric identification — terrorism-related threats, child sexual exploitation, bomb detection — high-severity national security incidents — allowed है, एक exhaustive list के under.
 
 ### Annex III — High-Risk Use Cases (Detail)
 
-Annex III pe 8 categories ke list rakhti hai high-risk use cases ke:
+Annex III पर 8 categories के list रखती है high-risk use cases के:
 
-1. **Biometric identification and categorisation** — Real-time aur post-real-time biometric systems.
-2. **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems mein AI.
+1. **Biometric identification and categorisation** — Real-time और post-real-time biometric systems.
+2. **Critical infrastructure management** — Road traffic, aviation, maritime, railways, electricity, gas, heating, or water systems में A I.
 3. **Education and vocational training** — Student access to education institutions, exam results evaluation, performance monitoring, behaviour management, teacher quality assessment.
 4. **Employment, workers management, and access to self-employment** — Recruitment, task assignment, performance monitoring, promotion, termination.
-5. **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if AI contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — wahan system high-risk hai. Benefits, taxes, insurance, emergency services, justice, migration, asylum.
+5. **Access to essential private and public services** — Creditworthiness assessment (credit scoring) — if A I contributes to decisions about access to financial products, debt repayment, loan or credit decisions, creditworthiness — वहाँ system high-risk है। Benefits, taxes, insurance, emergency services, justice, migration, asylum.
 6. **Law enforcement** — Individual risk assessment, polygraphic tools, emotion recognition, deep fake detection, crime prediction.
-7. **Migration, asylum, and border control** — AI systems immigration compliance, visa assessment, risk assessment for border crossings.
+7. **Migration, asylum, and border control** — A I systems immigration compliance, visa assessment, risk assessment for border crossings.
 8. **Administration of justice and democratic processes** — Legal advice, judicial decision support, case outcome prediction, election influence, advertising targeting.
 
-Article 6 pe additional high-risk classification rakhti hai: Annex I products (machines, appliances, equipment) with AI components, EU product safety legislation (machinery, medical devices, aviation, vehicle, marine equipment) jo high-risk hain, aur textile products.
+Article 6 पर additional high-risk classification रखती है: Annex I products (machines, appliances, equipment) with A I components, E U product safety legislation (machinery, medical devices, aviation, vehicle, marine equipment) jo high-risk हैं, और textile products.
 
 ### Article 9 — Risk Management System
 
-Article 9 pe high-risk AI systems ko risk management system establish karna required karti hai:
+Article 9 पर high-risk A I systems को risk management system establish करना required करती है:
 
-1. **Risk identification** — Risks identify karna chahiye system ke use ke baare mein, system design aur development, aur context change ke saath system lifecycle har stage ke under.
-2. **Risk analysis and evaluation** — Identified risks analysis karna chahiye, risk severity evaluate karna chahiye, aur system European and national standards ko satisfy karna chahiye.
-3. **Risk mitigation measures** — Appropriate measures implement karni chahiye, risk reduce karne ke liye.
-4. **Risk management measures** — Measures implement karni chahiye, risk manage karne ke liye.
-5. **Documentation and justification** — Har measure ko document karna chahiye, woh justified hona chahiye — minimum risk risk index evaluate karne ke liye.
-6. **Accuracy, robustness, and cybersecurity** — System accurate, robust, aur cybersecurity standards meet karni chahiye.
-7. **Resilience and fallback mechanisms** — System kaam kar sakta hai system failure ya unexpected environment changes ke saath — fallback mechanisms rakhna chahiye.
-8. **Human oversight** — Human oversight measures implement karni chahiye — system aapke har task ke standard operations ko safely handle kar sake.
-9. **Transparency** — User-facing documentation, impact assessment disclosures, human oversight measures, monitoring, logging, aur audit — clear aur transparent manner mein.
+1. **Risk identification** — Risks identify करना चाहिए system के use के baare में, system design और development, और context change के साथ system lifecycle har stage के under.
+2. **Risk analysis and evaluation** — Identified risks analysis करना चाहिए, risk severity evaluate करना चाहिए, और system European and national standards को satisfy करना चाहिए।
+3. **Risk mitigation measures** — Appropriate measures implement karni चाहिए, risk reduce करने के लिए।
+4. **Risk management measures** — Measures implement karni चाहिए, risk manage करने के लिए।
+5. **Documentation and justification** — Har measure को document करना चाहिए, वह justified होना चाहिए — minimum risk risk index evaluate करने के लिए।
+6. **Accuracy, robustness, and cybersecurity** — System accurate, robust, और cybersecurity standards meet karni चाहिए।
+7. **Resilience and fallback mechanisms** — System kaam कर सकता है system failure ya unexpected environment changes के साथ — fallback mechanisms रखना चाहिए।
+8. **Human oversight** — Human oversight measures implement karni चाहिए — system आपके har task के standard operations को safely handle कर sake.
+9. **Transparency** — User-facing documentation, impact assessment disclosures, human oversight measures, monitoring, logging, और audit — clear और transparent manner में।
 
-### Quintuple Framework's EU AI Act Alignment
+### Quintuple Framework's E U A I Act Alignment
 
-EU AI Act aapke Quintuple Governance Cycle alignment operational structure provide karti hai. Risk classification tiers Governance Cycle ke actions determine karte hain:
+E U A I Act आपके Quintuple Governance Cycle alignment operational structure provide करती है। Risk classification tiers Governance Cycle के actions determine करते हैं:
 
 **Unacceptable Risk (Banned)** → Governance Cycle prohibits all drafts and actions in banned categories. Prohibition enforced through Draft validation and Pre-Execute validation gates.
 
 **High Risk** → Governance Cycle demands full Governance Cycle lifecycle with all quality gates applicable at every transition. An action with high-risk classification cannot be drafted without documentation, cannot be approved without committee review and threshold check, cannot be executed without TAP tiered authority, and cannot be continued without real-time monitoring and retrospective audit.
 
-**Limited Risk** → Governance Cycle demands appropriate risk assessment at Draft stage, Approve stage threshold check, aur Execute & Monitor stage real-time monitoring — proportional to risk classification.
+**Limited Risk** → Governance Cycle demands appropriate risk assessment at Draft stage, Approve stage threshold check, और Execute & Monitor stage real-time monitoring — proportional to risk classification.
 
-**Minimal Risk** → Governance Cycle applies without restrictions. Risk assessment, threshold checks, monitoring, aur audits — full Governance Cycle pipeline.
+**Minimal Risk** → Governance Cycle applies without restrictions. Risk assessment, threshold checks, monitoring, और audits — full Governance Cycle pipeline.
 
 ### Enterprise Case Study — European Bank Compliance Implementation
 
-€2 billion European retail bank AI customer service deployment (not a financial sector decision) ke liye EU AI Act compliance implement kiya. Bank yeh ensure kiya ki woh full risk-based tiers ka mapping kare.
+€2 billion European retail bank A I customer service deployment (not a financial sector decision) के लिए E U A I Act compliance implement किया। Bank यह ensure किया की वह full risk-based tiers का mapping kare.
 
-Bank ke paas high-risk classifications mein multiple include the: creditworthiness (Annex III), biometric identification (Annex III), aur risk management (Article 9).
+Bank के पास high-risk classifications में multiple include the: creditworthiness (Annex III), biometric identification (Annex III), और risk management (Article 9).
 
 Implementation:
 
-- **GOVERN:** Bank EU AI Act-mandated governance structures establish kiye: AI oversight committee, compliance officer, Article 9-mandated risk management system, Article 6(3) human oversight policies.
-- **MAP:** Bank EU AI Act-mandated risk classification performed: Annex III categories ke under mapping, Article 5 banned practices check, Article 50 transparency requirements, Annex III high-risk use cases.
-- **MEASURE:** Bank Article 9-mandated risk analysis aur evaluation performed: system accuracy, robustness, cybersecurity, transparency, aur human oversight effectiveness quantified.
-- **MANAGE:** Bank Article 9-mandated risk mitigation measures implement kiye: risk treatment plans, monitoring mechanisms, aur audit schedules.
+- **GOVERN:** Bank E U A I Act-mandated governance structures establish किए: A I oversight committee, compliance officer, Article 9-mandated risk management system, Article 6(3) human oversight policies.
+- **MAP:** Bank E U A I Act-mandated risk classification performed: Annex III categories के under mapping, Article 5 banned practices check, Article 50 transparency requirements, Annex III high-risk use cases.
+- **MEASURE:** Bank Article 9-mandated risk analysis और evaluation performed: system accuracy, robustness, cybersecurity, transparency, और human oversight effectiveness quantified.
+- **MANAGE:** Bank Article 9-mandated risk mitigation measures implement किए: risk treatment plans, monitoring mechanisms, और audit schedules.
 
-Implementation bank ko EU AI Act full compliance dene mein successful raha. Bank approve ke liye Commission ki pre-approval prospect ko nahi bheji.
+Implementation bank को E U A I Act full compliance dene में successful रहा। Bank approve के लिए Commission की pre-approval prospect को नहीं bheji.
 
 ### Capstone Contribution — V1 Deployment Classification Matrix
 
-Yeh session aapke V1 AI Risk Register initial draft capstone artefact mein contribute karti hai. V1 artefact ke liye aapke deployment classification matrix chahiye:
+यह session आपके V1 A I Risk Register initial draft capstone artefact में contribute करती है। V1 artefact के लिए आपके deployment classification matrix चाहिए:
 
-1. Aapke chosen deployment ke liye EU AI Act tiers (banned, high-risk, limited-risk, minimal-risk) map karo.
-2. Har tier ke under applicable obligations specify karo.
-3. Aapke Quintuple Governance Cycle alignment specify karo — Governance Cycle gates har tier ke under applicable.
-4. Aapke compliance gaps identify karo — where your deployment diverges from EU AI Act requirements.
+1. आपके chosen deployment के लिए E U A I Act tiers (banned, high-risk, limited-risk, minimal-risk) map करें।
+2. Har tier के under applicable obligations specify करें।
+3. आपके Quintuple Governance Cycle alignment specify करें — Governance Cycle gates har tier के under applicable.
+4. आपके compliance gaps identify करें — where your deployment diverges from E U A I Act requirements.
 
-### முடிவு — Session 8 Se Pehle Sochna
+###  — Session 8 Se Pehle Sochna
 
-Session 8 Indian AI Governance Laws sikhayega — woh regulatory frameworks jo India mein AI deployments apply karte hain.
+Session 8 Indian A I Governance Laws sikhayega — वह regulatory frameworks jo India में A I deployments apply करते हैं।
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. EU AI Act-ki high-risk classification — what makes an AI system "high-risk" nahin hai?
-2. Transparency obligations kab apply hote hain — chatbots, emotion recognition, aur deepfakes mein?
-3. Governance Cycle EU AI Act tiers ko operational actions mein kaise translаtе karta hai?
+1. E U A I Act-ki high-risk classification — what makes an A I system "high-risk" नहीं है?
+2. Transparency obligations कब apply होते हैं — chatbots, emotion recognition, और deepfakes में?
+3. Governance Cycle E U A I Act tiers को operational actions में कैसे translt करता है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?"
-> **Purpose:** Banned practices concept simple terms mein samjhao.
+> **Trigger:** "Banned practices क्यों allowed नहीं हैं? Facial recognition sab जगह पर allowed नहीं है?"
+> **Purpose:** Banned practices concept simple terms में samjhao.
 > **Duration:** ~2 min
 
-Traffic rules ke baare mein socho. Kuch rules hamesha apply hote hain — red light pe ruko, stop sign pe ruko, speed limit ka paas rakho. Kuch rules specific situations mein apply hote hain — school zones mein zyada slow chalna, highway pe overtake allowed hai. Kuch rules alag alag countries mein alag hain — US mein right turn on red allowed hai (certain conditions ke under), India mein allowed nahi.
+Traffic rules के baare में socho. कुछ rules hamesha apply होते हैं — red light पर ruko, stop sign पर ruko, speed limit का पास rakho. कुछ rules specific situations में apply होते हैं — school zones में ज़्यादा slow चलना, highway पर overtake allowed है। कुछ rules alag alag countries में alag हैं — US में right turn on red allowed है (certain conditions के under), India में allowed नहीं।
 
-EU AI Act ke banned practices traffic rules zyada strict hain — red lights. Yeh rules kabhi apply nahi hote, kisi situation mein, kisi condition pe. Yeh sirf allow karte hain — jaise driving license ke liye medical exam karna — woh specific case mein allow hai, jaise terrorism ke liye biometric identification.
+E U A I Act के banned practices traffic rules ज़्यादा strict हैं — red lights. यह rules kabhi apply नहीं होते, किसी situation में, किसी condition पर। यह सिर्फ़ allow करते हैं — जैसे driving license के लिए medical exam करना — वह specific case में allow है, जैसे terrorism के लिए biometric identification.
 
-Social scoring — har nind waala member ko scoring — fundamentally incompatible hai kyunki yeh fundamental rights ko harm karta hai. Judicial authorities bhi sanction nahi de sakte. Yeh sirf allow karte hain — national security ke certain cases mein, wahan fundamental rights protect karna zaroori hai.
+Social scoring — har nind waala member को scoring — fundamentally incompatible है क्योंकि यह fundamental rights को harm करता है। Judicial authorities भी sanction नहीं de सकते। यह सिर्फ़ allow करते हैं — national security के certain cases में, वहाँ fundamental rights protect करना ज़रूरी है।
 
-Untargeted facial image scraping — face recognition systems jo indiscriminately collect karte hain — yeh violation hai fundamental rights. Yeh allowed nahi hai kisi situation mein — kyunki yeh indiscriminate surveillance hai.
+Untargeted facial image scraping — face recognition systems jo indiscriminately collect करते हैं — यह violation है fundamental rights. यह allowed नहीं है किसी situation में — क्योंकि यह indiscriminate surveillance है।
 
-Manipulative techniques — exploitation of vulnerability — yeh allow hai fundamental rights ke exploitation ke cases mein — yeh allowed nahi hai.
+Manipulative techniques — exploitation of vulnerability — यह allow है fundamental rights के exploitation के cases में — यह allowed नहीं है।
 
-Predictive policing — statistical profiling — yeh allowed nahi hai kyunki yeh biased hota hai aur fundamental rights harm karta hai. Yeh allowed hai only certain cases mein — jaise terrorism, national security.
+Predictive policing — statistical profiling — यह allowed नहीं है क्योंकि यह biased होता है और fundamental rights harm करता है। यह allowed है only certain cases में — जैसे terrorism, national security.
 
-Emotion recognition — workplaces aur educational institutions mein — yeh allowed nahi hai kyunki yeh people ko surveillance karta hai unki internal states ke under. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
+Emotion recognition — workplaces और educational institutions में — यह allowed नहीं है क्योंकि यह people को surveillance करता है उनकी internal states के under. यह allowed है certain cases में — fundamental rights protect करने के लिए।
 
-Biometric categorisation — sensitive attributes ke based — gender, race, ethnicity, religion, sexual orientation — yeh categorisation allowed nahi hai kyunki yeh discrimination karta hai. Yeh allowed hai certain cases mein — fundamental rights protect karne ke liye.
+Biometric categorisation — sensitive attributes के based — gender, race, ethnicity, religion, sexual orientation — यह categorisation allowed नहीं है क्योंकि यह discrimination करता है। यह allowed है certain cases में — fundamental rights protect करने के लिए।
 
-Yeh sirf NIST ka opinion nahi hai. Yeh human rights ka concept hai. EU AI Act yeh ensure karta hai ki AI systems fundamentally incompatible rights ke against nahi ja sakte — even in high-risk situations, even when deployed for national security.
+यह सिर्फ़ N I S T का opinion नहीं है। यह human rights का concept है। E U A I Act यह ensure करता है की A I systems fundamentally incompatible rights के against नहीं जा सकते — even in high-risk situations, even when deployed for national security.
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?"
-> **Purpose:** Annex III aur Annex I ke difference samjhao.
+> **Trigger:** "Annex III और Annex I क्या difference है? High-risk दोनों में include होता है?"
+> **Purpose:** Annex III और Annex I के difference samjhao.
 > **Duration:** ~2 min
 
-Annex III aur Annex I dono hi high-risk use cases ke list rakhte hain. Lekin woh dono alag alag tarike se.
+Annex III और Annex I दोनों ही high-risk use cases के list रखते हैं। लेकिन वह दोनों alag alag tarike से।
 
-**Annex III** pe list rakhti hai woh use cases jo specific areas mein high-risk hote hain: biometric identification, critical infrastructure management, education, employment, access to essential services (credit scoring), law enforcement, migration, aur administration of justice. Yeh list specific use cases ke liye — chatbots nahi hai, education AI nahi hai, aur general computer vision nahi hai — lekin specific use cases hain.
+**Annex III** पर list रखती है वह use cases jo specific areas में high-risk होते हैं: biometric identification, critical infrastructure management, education, employment, access to essential services (credit scoring), law enforcement, migration, और administration of justice. यह list specific use cases के लिए — chatbots नहीं है, education A I नहीं है, और general computer vision नहीं है — लेकिन specific use cases हैं।
 
-**Annex I** pe list rakhti hai woh products jo EU product safety legislation ke under aate hain: machinery, medical devices, toys, radio equipment, aviation, vehicles, marine equipment, aur textile products. Yeh list specific products ke liye — high-risk technologies jo already strict safety rules ke under aate hain, AI components ke saath.
+**Annex I** पर list रखती है वह products jo E U product safety legislation के under आते हैं: machinery, medical devices, toys, radio equipment, aviation, vehicles, marine equipment, और textile products. यह list specific products के लिए — high-risk technologies jo already strict safety rules के under आते हैं, A I components के साथ।
 
-**Difference:** Annex III pe use cases ke list hai. Annex I pe products ke list hai. High-risk AI systems dono annex mein include ho sakte hain — ya use case Annex III mein ho sakta hai, ya product Annex I mein ho sakta hai.
+**Difference:** Annex III पर use cases के list है। Annex I पर products के list है। High-risk A I systems दोनों annex में include ho सकते हैं — ya use case Annex III में ho सकता है, ya product Annex I में ho सकता है।
 
-Practical implication yahan hai: agar aapka AI system woh use case hai jo Annex III mein list hai (jaise credit scoring, employment decisions, ya biometric identification), toh woh high-risk hai. agar aapka AI system woh product hai jo Annex I mein list hai (jaise medical device jo AI use karta hai, ya machinery equipment jo AI use karta hai), toh woh bhi high-risk hai.
+Practical implication यहाँ है: अगर आपका A I system वह use case है jo Annex III में list है (जैसे credit scoring, employment decisions, ya biometric identification), तो वह high-risk है। अगर आपका A I system वह product है jo Annex I में list है (जैसे medical device jo A I use करता है, ya machinery equipment jo A I use करता है), तो वह भी high-risk है।
 
-Chahiye kisi bhi high-risk system ke liye full risk management obligations (Article 9), transparency obligations (Article 50), aur monitoring requirements (Article 72). High-risk classification itna far-reaching hai kyunki yeh yeh systems fundamental rights directly affect karte hain.
+चाहिए किसी भी high-risk system के लिए full risk management obligations (Article 9), transparency obligations (Article 50), और monitoring requirements (Article 72). High-risk classification itna far-reaching है क्योंकि यह यह systems fundamental rights directly affect करते हैं।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?"
-> **Purpose:** Article 9 risk management system ke requirements samjhao.
+> **Trigger:** "Article 9 risk management system क्या include करता है? Hum कौन से measures implement kare?"
+> **Purpose:** Article 9 risk management system के requirements samjhao.
 > **Duration:** ~2 min
 
-Article 9-mandated risk management system sirf aasaan process nahi hai — yeh structured framework hai, jo har high-risk AI system ke liye mandatory hai. Hum iske liye teen concrete examples de sakte hain:
+Article 9-mandated risk management system सिर्फ़ aasaan process नहीं है — यह structured framework है, jo har high-risk A I system के लिए mandatory है। Hum इसके लिए तीन concrete examples de सकते हैं:
 
-**Example 1 — Credit Scoring AI System.** Ek bank credit scoring ke liye AI system implement kar rahi hai. Article 9 risk management system ke under, bank identify karegi: G-1 (Biased Adjudication, S4), H-1 (Human Delegation, S4), G-3 (Data Poisoning, S4), B-1 (Model Drift, S3), aur R-2 (Rate Limiting, S1). Bank analysis karegi: system accuracy, demographic bias, human oversight effectiveness, aur operational resilience. Bank mitigation measures implement karegi: demographic bias testing, human review gates, model drift monitoring, aur governance oversight. Bank documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
+**Example 1 — Credit Scoring A I System.** एक bank credit scoring के लिए A I system implement कर रही है। Article 9 risk management system के under, bank identify karegi: G-1 (Biased Adjudication, S4), H-1 (Human Delegation, S4), G-3 (Data Poisoning, S4), B-1 (Model Drift, S3), और R-2 (Rate Limiting, S1). Bank analysis karegi: system accuracy, demographic bias, human oversight effectiveness, और operational resilience. Bank mitigation measures implement karegi: demographic bias testing, human review gates, model drift monitoring, और governance oversight. Bank documentation karegi: risk register, mitigation plans, audit logs, और monitoring results.
 
-**Example 2 — Employment AI System.** Ek company recruitment ke liye AI system implement kar rahi hai. Article 9 risk management system ke under, company identify karegi: G-1 (Biased Adjudication, S4), H-2 (Human Oversight Ineffectiveness, S3), aur G-2 (Data Leakage, S2). Company analysis karegi: résumé screening accuracy, interview performance prediction, aur human review effectiveness. Company mitigation measures implement karegi: résumé bias testing, human interviewer oversight, aur monitoring for adverse impact. Company documentation karegi: risk register, mitigation plans, aur monitoring results.
+**Example 2 — Employment A I System.** एक company recruitment के लिए A I system implement कर रही है। Article 9 risk management system के under, company identify karegi: G-1 (Biased Adjudication, S4), H-2 (Human Oversight Ineffectiveness, S3), और G-2 (Data Leakage, S2). Company analysis karegi: résumé screening accuracy, interview performance prediction, और human review effectiveness. Company mitigation measures implement karegi: résumé bias testing, human interviewer oversight, और monitoring for adverse impact. Company documentation karegi: risk register, mitigation plans, और monitoring results.
 
-**Example 3 — Healthcare AI System.** Ek hospital patient diagnosis ke liye AI system implement kar rahi hai. Article 9 risk management system ke under, hospital identify karegi: G-1 (Biased Adjudication, S5), H-2 (Human Oversight Ineffectiveness, S4), G-3 (Data Poisoning, S4), B-2 (Model Poisoning, S3), aur R-1 (Model-to-World Mismatch, S3). Hospital analysis karegi: diagnostic accuracy, demographic bias, human oversight effectiveness, model robustness, aur operational resilience. Hospital mitigation measures implement karegi: demographic bias testing, human specialist review, model robustness testing, aur clinical workflow monitoring. Hospital documentation karegi: risk register, mitigation plans, audit logs, aur monitoring results.
+**Example 3 — Healthcare A I System.** एक hospital patient diagnosis के लिए A I system implement कर रही है। Article 9 risk management system के under, hospital identify karegi: G-1 (Biased Adjudication, S5), H-2 (Human Oversight Ineffectiveness, S4), G-3 (Data Poisoning, S4), B-2 (Model Poisoning, S3), और R-1 (Model-to-World Mismatch, S3). Hospital analysis karegi: diagnostic accuracy, demographic bias, human oversight effectiveness, model robustness, और operational resilience. Hospital mitigation measures implement karegi: demographic bias testing, human specialist review, model robustness testing, और clinical workflow monitoring. Hospital documentation karegi: risk register, mitigation plans, audit logs, और monitoring results.
 
-Pattern: Article 9 risk management system chaar components ke through operate karti hai — risk identification, risk analysis, risk mitigation, aur documentation. Har component specific activities ke through pura hota hai. Har activity specific evidence ke through document hota hai. Yeh sirf compliance exercise nahi hai — yeh effective AI governance ka operational foundation hai, jo Article 9 ke standards ko Quintuple Governance Cycle ke structure ke saath align karta hai.
+Pattern: Article 9 risk management system चार components के through operate करती है — risk identification, risk analysis, risk mitigation, और documentation. Har component specific activities के through pura होता है। Har activity specific evidence के through document होता है। यह सिर्फ़ compliance exercise नहीं है — यह effective A I governance का operational foundation है, jo Article 9 के standards को Quintuple Governance Cycle के structure के साथ align करता है।
 
 ---
 
@@ -250,9 +250,9 @@ Pattern: Article 9 risk management system chaar components ke through operate ka
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Banned practices kyun allowed nahi hain? Facial recognition sab jagah pe allowed nahi hai?" | "The Risk-Based Classification System" ke baad — "Transparency Obligations — Additional Context" se pehle | Alt 1: Analogy |
-| 2 | "Annex III aur Annex I kya difference hai? High-risk dono mein include hota hai?" | "Article 5 — Banned Practices (Detail)" ke baad — "Annex III — High-Risk Use Cases (Detail)" se pehle | Alt 2: ELI5 |
-| 3 | "Article 9 risk management system kya include karta hai? Hum kaun se measures implement kare?" | "Article 9 — Risk Management System" ke baad — "Quintuple Framework's EU AI Act Alignment" se pehle | Alt 3: Examples |
+| 1 | "Banned practices क्यों allowed नहीं हैं? Facial recognition sab जगह पर allowed नहीं है?" | "The Risk-Based Classification System" के बाद — "Transparency Obligations — Additional Context" से पहले | Alt 1: Analogy |
+| 2 | "Annex III और Annex I क्या difference है? High-risk दोनों में include होता है?" | "Article 5 — Banned Practices (Detail)" के बाद — "Annex III — High-Risk Use Cases (Detail)" से पहले | Alt 2: ELI5 |
+| 3 | "Article 9 risk management system क्या include करता है? Hum कौन से measures implement kare?" | "Article 9 — Risk Management System" के बाद — "Quintuple Framework's E U A I Act Alignment" से पहले | Alt 3: Examples |
 
 ---
 
@@ -260,4 +260,4 @@ Pattern: Article 9 risk management system chaar components ke through operate ka
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |

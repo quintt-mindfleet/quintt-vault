@@ -14,108 +14,108 @@ estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min 
 created: 2026-11-08
 ---
 
-# Tutor Script — WS-T1-S06: How AI Moves from Idea to Production (Hindi)
+# Tutor Script — WS-T1-S06: How A I Moves from Idea to Production (Hindi)
 
-> **यह स्क्रिपट क्या करता है:** Session 6 के concepts को संवादात्मक शैली में पढ़ाने वाला विคอस ट्यूटर स्क्रिपट — AI governance lifecycle के lima stages (Plan, Build, Deploy, Operate, Review) और हर stage में governance gates.
+> **यह स्क्रिपट क्या करता है:** Session 6 के concepts को संवादात्मक शैली में पढ़ाने वाला विस ट्यूटर स्क्रिपट — A I governance lifecycle के lima stages (Plan, Build, Deploy, Operate, Review) और हर stage में governance gates.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्प实验室 points पर triggered होते हैं।
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं।
 
 ---
 
 ## MAIN SCRIPT
 
-### शुरुआत — ₹10 करोड़ का सवाल
+### शुरुआत — 10 रुपये करोड़ का सवाल
 
-₹10 करोड़ ko ek AI project mein invest karne ka decision lete hue ek CEO ko imagine karo. Woh aapko puchta hai: "Yeh AI system production mein safal kaise chalegi?"
+10 रुपये करोड़ को एक A I project में invest करने का decision लेते हुए एक C E O को imagine करें। वह आपको पूछता है: "यह A I system production में safal कैसे chalegi?"
 
-Is question ka jawab dene ke liye, aapko AI ko kaise deploy karna hai yeh jaanna chahiye — governance lifecycle ka bhi jaanna chahiye. Yeh session sikhati hai ki AI idea se production tak kaise moves — aur governance gates us raaste par kahan hain.
+Is question का jawab dene के लिए, आपको A I को कैसे deploy करना है यह जानना चाहिए — governance lifecycle का भी जानना चाहिए। यह session sikhati है की A I idea से production तक कैसे moves — और governance gates us raaste पर कहाँ हैं।
 
 ### The Five-Stage Lifecycle
 
-AI governance lifecycle paanch stages par hai, har ek mein specific governance gates hain:
+A I governance lifecycle पाँच stages पर है, har एक में specific governance gates हैं:
 
-**Stage 1 — Plan:** AI project ko design aur approve karne se pehle, governance prerequisites sab addressed hain yeh ensure karo. Risk register prepared hai? Data governance architecture planned hai? Regulatory requirements mapped hain? Accountability assigned hai? Plan stage mein yeh sab deployment se pehle solve hona chahiye.
+**Stage 1 — Plan:** A I project को design और approve करने से पहले, governance prerequisites sab addressed हैं यह ensure करें। Risk register prepared है? Data governance architecture planned है? Regulatory requirements mapped हैं? Accountability assigned है? Plan stage में यह sab deployment से पहले solve होना चाहिए।
 
-**Stage 2 — Build:** AI system ko banana, governance controls ko implement karna, aur testing karna. Build ke doran, governance architecture implementation ko validate karo — risk mitigation measures operational hain? Data governance controls configured hain? Audit logs active hain? Build stage mein governance failure system ki quality mein nahi hai — uske built-in controls mein hai.
+**Stage 2 — Build:** A I system को banana, governance controls को implement करना, और testing करना। Build के doran, governance architecture implementation को validate करें — risk mitigation measures operational हैं? Data governance controls configured हैं? Audit logs active हैं? Build stage में governance failure system की quality में नहीं है — उसके built-in controls में है।
 
-**Stage 3 — Deploy:** AI system ko production environment mein move karna, initial monitoring ko set up karna, aur human oversight mechanisms ko activate karna. Deploy ke doran, governance gate deployment authorisation hai — governance requirements satisfied hain yeh ensure karo, aur system production ke liye ready hai. Deploy mein governance failure unauthorised deployment ya deployment mein controls bypass hai.
+**Stage 3 — Deploy:** A I system को production environment में move करना, initial monitoring को set up करना, और human oversight mechanisms को activate करना। Deploy के doran, governance gate deployment authorisation है — governance requirements satisfied हैं यह ensure करें, और system production के लिए ready है। Deploy में governance failure unauthorised deployment ya deployment में controls bypass है।
 
-**Stage 4 — Operate:** AI system ka din-bhar ka management, real-time monitoring, aur ongoing governance. Operate ke doran, governance gates continuously operational rehna chahiye — controls effective hain? Monitoring detecting issues hai? Human oversight functioning hai? Compliance maintained hai? Operate mein governance failure controls degrade hone par, monitoring blind spots aane par, ya human oversight bekaar hone par hai.
+**Stage 4 — Operate:** A I system का din-bhar का management, real-time monitoring, और ongoing governance. Operate के doran, governance gates continuously operational rehna चाहिए — controls effective हैं? Monitoring detecting issues है? Human oversight functioning है? Compliance maintained है? Operate में governance failure controls degrade होने पर, monitoring blind spots aane पर, ya human oversight bekaar होने पर है।
 
-**Stage 5 — Review:** AI system ki periodic assessment, performance evaluation, aur governance effectiveness review. Review ke doran, governance architecture evaluate karo — controls effective hain? Risk register update kiya jaana chahiye? Compliance requirements satisfied hain? System production continue warrant hai? Review mein governance failure periodic review miss hone par ya system risk profile change hone par governance architecture update nahi hone par hai.
+**Stage 5 — Review:** A I system की periodic assessment, performance evaluation, और governance effectiveness review. Review के doran, governance architecture evaluate करें — controls effective हैं? Risk register update किया जाना चाहिए? Compliance requirements satisfied हैं? System production continue warrant है? Review में governance failure periodic review miss होने पर ya system risk profile change होने पर governance architecture update नहीं होने पर है।
 
 [BRANCH: "Har stage mein governance gates kyun? Sirf Stage 1 mein nahi?"]
 → Alternative 1: Analogy
 
 ### Governance Gates — The Five Checkpoints
 
-Har stage mein governance gates — specific checkpoints jisse ensure kiya jata hai ki governance requirements satisfied hain:
+Har stage में governance gates — specific checkpoints जिससे ensure किया jata है की governance requirements satisfied हैं:
 
-**Gate 1 (Plan):** Governance prerequisites satisfied hain? Risk register complete hai? Data governance architecture planned hai? Regulatory requirements mapped hain? Accountability assigned hai?
+**Gate 1 (Plan):** Governance prerequisites satisfied हैं? Risk register complete है? Data governance architecture planned है? Regulatory requirements mapped हैं? Accountability assigned है?
 
-**Gate 2 (Build):** Governance controls implemented hain? Risk mitigation measures operational hain? Data governance controls configured hain? Audit logs active hain? Testing validated hai?
+**Gate 2 (Build):** Governance controls implemented हैं? Risk mitigation measures operational हैं? Data governance controls configured हैं? Audit logs active हैं? Testing validated है?
 
-**Gate 3 (Deploy):** Deployment authorised hai? Governance requirements satisfied hain? Monitoring operational hai? Human oversight mechanisms activated hain?
+**Gate 3 (Deploy):** Deployment authorised है? Governance requirements satisfied हैं? Monitoring operational है? Human oversight mechanisms activated हैं?
 
-**Gate 4 (Operate):** Controls effective hain? Monitoring detecting issues hai? Human oversight functioning hai? Compliance maintained hai?
+**Gate 4 (Operate):** Controls effective हैं? Monitoring detecting issues है? Human oversight functioning है? Compliance maintained है?
 
-**Gate 5 (Review):** Governance architecture evaluate kiya gaya? Risk register updated hai? Compliance requirements satisfied hain? System production continue warrant hai?
+**Gate 5 (Review):** Governance architecture evaluate किया गया? Risk register updated है? Compliance requirements satisfied हैं? System production continue warrant है?
 
 ### Lifecycle Loop Ki Tarah
 
-Lifecycle loop nahi hai — yeh cycle hai. Stage 5 (Review) ki findings Stage 1 (Plan) ko feedback hoti hain. Governance architecture update hoti hai, risk register revised hota hai, controls adjusted hote hain. Lifecycle restart hota hai — lekin next iteration mein improved governance architecture ke saath。
+Lifecycle loop नहीं है — यह cycle है। Stage 5 (Review) की findings Stage 1 (Plan) को feedback होती हैं। Governance architecture update होती है, risk register revised होता है, controls adjusted होते हैं। Lifecycle restart होता है — लेकिन next iteration में improved governance architecture के साथ। 
 
-[BRANCH: "Lifecycle sirf AI deployment ke baare mein hai? Governance ka kya?"]
+[BRANCH: "Lifecycle sirf A I deployment ke baare mein hai? Governance ka kya?"]
 → Alternative 2: ELI5
 
-### Enterprise Case Study — NBFC AI Deployment
+### Enterprise Case Study — N B F C A I Deployment
 
-₹480 crore ka ek NBFC AI credit scoring system deploy karta hai。Lifecycle ke through jata hai:
+480 करोड़ रुपये का एक N B F C A I credit scoring system deploy करता है। Lifecycle के through jata है:
 
-**Plan:** Risk register prepared — G-1 (Biased Adjudication, S4), H-3 (Human Oversight Ineffectiveness, S4), M-2 (Training Data Poisoning, S4) identified kiye gaye。Data governance architecture planned — Eight Pillars assessed, gaps identified。Regulatory requirements mapped — RBI Master Direction, DPDP Act, Companies Act。Accountability assigned — CTO responsible, Risk Committee oversight.
+**Plan:** Risk register prepared — G-1 (Biased Adjudication, S4), H-3 (Human Oversight Ineffectiveness, S4), M-2 (Training Data Poisoning, S4) identified किए गए। Data governance architecture planned — Eight Pillars assessed, gaps identified। Regulatory requirements mapped — R B I Master Direction, D P D P Act, Companies Act। Accountability assigned — C T O responsible, Risk Committee oversight.
 
-**Build:** Governance controls implemented — bias testing model evaluation mein added, human review gates established, audit logs activated。Risk mitigation measures operational — demographic bias testing, human review documentation, data pipeline forensics。Data governance controls configured — data catalog created, lineage documented, access controls implemented。Testing validated — model accuracy tested, bias metrics tested, governance controls tested.
+**Build:** Governance controls implemented — bias testing model evaluation में added, human review gates established, audit logs activated। Risk mitigation measures operational — demographic bias testing, human review documentation, data pipeline forensics। Data governance controls configured — data catalog created, lineage documented, access controls implemented। Testing validated — model accuracy tested, bias metrics tested, governance controls tested.
 
-**Deploy:** Deployment authorised — governance requirements satisfied, monitoring operational, human oversight mechanisms activate。System production mein moved。Monitoring set up — real-time bias metrics, decision parameters, anomaly detection。Human oversight activate — loan officers documented review required.
+**Deploy:** Deployment authorised — governance requirements satisfied, monitoring operational, human oversight mechanisms activate। System production में moved। Monitoring set up — real-time bias metrics, decision parameters, anomaly detection। Human oversight activate — loan officers documented review required.
 
-**Operate:** Controls effective hain — bias metrics threshold within, human review documentation complete, audit logs decisions capturing hain。Monitoring detecting issues hai — anomaly detection operational, drift monitoring active。Compliance maintained hai — RBI requirements satisfied, DPDP Act compliance demonstrated.
+**Operate:** Controls effective हैं — bias metrics threshold within, human review documentation complete, audit logs decisions capturing हैं। Monitoring detecting issues है — anomaly detection operational, drift monitoring active। Compliance maintained है — R B I requirements satisfied, D P D P Act compliance demonstrated.
 
-**Review:** Governance architecture evaluate kiya gaya — controls effective, risk register updated (new risks identified), compliance requirements satisfied。System production continue warrant hai — governance architecture robust, monitoring effective.
+**Review:** Governance architecture evaluate किया गया — controls effective, risk register updated (new risks identified), compliance requirements satisfied। System production continue warrant है — governance architecture robust, monitoring effective.
 
-Lifecycle ke ant mein, NBFC ka AI credit scoring system production mein safalta se chal raha hai — governance architecture effective, compliance demonstrated, risk managed.
+Lifecycle के ant में, N B F C का A I credit scoring system production में safalta से chal रहा है — governance architecture effective, compliance demonstrated, risk managed.
 
 [BRANCH: "Gate fail hota hai toh kya hota hai? Stage continue kar sakte hain?"]
 → Alternative 3: Examples
 
 ### Capstone Contribution — V1 Governance Lifecycle Map
 
-Yeh session aapke V1 Governance Lifecycle Map ko contribute karta hai. V1 artefact mein aapke deployment context ke liye governance lifecycle map ki zaroorat hai.
+यह session आपके V1 Governance Lifecycle Map को contribute करता है। V1 artefact में आपके deployment context के लिए governance lifecycle map की ज़रूरत है।
 
-Aaj ki Hour 3 ka kaam: apne V1 Governance Lifecycle Map draft karo. Paanch stages map karo, har stage mein governance gates add karo, aur feedback loop identify karo.
+Aaj की Hour 3 का kaam: अपने V1 Governance Lifecycle Map draft करें। पाँच stages map करें, har stage में governance gates add करें, और feedback loop identify करें।
 
 ### Mukhtasar — Session 7 Se Pehle Sochne Ke Liye
 
-Session 7 India ke AI Regulatory Landscape sikhati hai — India mein AI ko govern karne wali laws aur frameworks.
+Session 7 India के A I Regulatory Landscape sikhati है — India में A I को govern करने वाली laws और frameworks.
 
-Tin questions:
+तीन questions:
 
-1. Lifecycle stages zyada hone se governance gates zyada important kyun ho jate hain?
-2. Stage 5 (Review) ki findings Stage 1 (Plan) ko feedback kab hoti hain?
-3. Governance lifecycle mein "governance gate" kya hai?
+1. Lifecycle stages ज़्यादा होने से governance gates ज़्यादा important क्यों ho jate हैं?
+2. Stage 5 (Review) की findings Stage 1 (Plan) को feedback कब होती हैं?
+3. Governance lifecycle में "governance gate" क्या है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Har stage mein governance gates kyun? Sirf Stage 1 mein nahi?"
-> **Purpose:** driving analogy use karke samjhao ki gates multiple stages mein kyun hone chahiye
+> **Trigger:** "Har stage में governance gates क्यों? सिर्फ़ Stage 1 में नहीं?"
+> **Purpose:** driving analogy use karke samjhao की gates multiple stages में क्यों होने चाहिए
 > **Duration:** ~2 min
 
-Chalne ki tarah socho.
+Chalne की तरह socho.
 
-Chalewala crisis kaise face karta hai? Woh multiple stages mein multiple checkpoints rakhta hai — aage kya hai yeh dekhta hai, speed adjust karta hai, brakes check karta hai, har checkpoint par decisions repeatedly leta hai.
+Chalewala crisis कैसे face करता है? वह multiple stages में multiple checkpoints रखता है — आगे क्या है यह देखता है, speed adjust करता है, brakes check करता है, har checkpoint पर decisions repeatedly लेता है।
 
-AI governance mein wahi hai. Sirf Stage 1 (Plan) mein governance gate rakhna — chalewala ke liye safar shuru karne se pehle sirf ek checkpoint rakhna jaisa hai. Lekin safar ke doran situation change ho jaye toh — weather, road conditions, vehicle performance — chalewala ko checkpoints repeatedly karne ki zaroorat hai. AI deployment mein wahi — stages change hote hain toh governance requirements change hote hain.
+A I governance में wahi है। सिर्फ़ Stage 1 (Plan) में governance gate रखना — chalewala के लिए safar shuru करने से पहले सिर्फ़ एक checkpoint रखना jaisa है। लेकिन safar के doran situation change ho jaye तो — weather, road conditions, vehicle performance — chalewala को checkpoints repeatedly करने की ज़रूरत है। A I deployment में wahi — stages change होते हैं तो governance requirements change होते हैं।
 
 Stage 1 (Plan) gate — "Am I prepared?"
 Stage 2 (Build) gate — "Are the controls in place?"
@@ -123,64 +123,64 @@ Stage 3 (Deploy) gate — "Can I launch?"
 Stage 4 (Operate) gate — "Are things working?"
 Stage 5 (Review) gate — "Should I continue?"
 
-Har gate alag question puchta hai. Sabhi gates Stage 1 mein rakhenge toh Stage 5 mein changed conditions check nahi kiye ja sakte. Har stage mein gates rakhna — deployment ke har phase mein governance operational hai yeh ensure karta hai.
+Har gate alag question पूछता है। Sabhi gates Stage 1 में rakhenge तो Stage 5 में changed conditions check नहीं किए जा सकते। Har stage में gates रखना — deployment के har phase में governance operational है यह ensure करता है।
 
-Lifecycle kabhi loop nahi hai — yeh cycle hai. Har iteration mein governance architecture improve hoti hai. Gates woh improvement ko drive karte hain.
+Lifecycle kabhi loop नहीं है — यह cycle है। Har iteration में governance architecture improve होती है। Gates वह improvement को drive करते हैं।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Lifecycle sirf AI deployment ke baare mein hai? Governance ka kya?"
-> **Purpose:** lifecycle governance kaise hai yeh simplest tarike se samjhao
+> **Trigger:** "Lifecycle सिर्फ़ A I deployment के baare में है? Governance का क्या?"
+> **Purpose:** lifecycle governance कैसे है यह simplest tarike से samjhao
 > **Duration:** ~2 min
 
-Theek hai, super simple version. Lifecycle AI system ko ek project ke roop mein le jata hai — idea se working production system tak.
+Theek है, super simple version. Lifecycle A I system को एक project के roop में le jata है — idea से working production system तक।
 
-Lifecycle governance ka matlab hai us raaste par har step mein checkpoints rakhna, jisse ensure kiya ja sake ki governance requirements satisfied hain raaste par chalne se pehle.
+Lifecycle governance का मतलब है us raaste पर har step में checkpoints रखना, जिससे ensure किया जा sake की governance requirements satisfied हैं raaste पर chalne से पहले।
 
-Ise ek school project ki tarah socho:
+Ise एक school project की तरह socho:
 
-**Plan** — aap project topic choose karte hain, research karte hain, outline prepare karte hain. Plan governance gate: "Am I prepared?"
+**Plan** — aap project topic choose करते हैं, research करते हैं, outline prepare करते हैं। Plan governance gate: "Am I prepared?"
 
-**Build** — aap project banate hain, writing karte hain, slides prepare karte hain. Build governance gate: "Are the controls in place?"
+**Build** — aap project banate हैं, writing करते हैं, slides prepare करते हैं। Build governance gate: "Are the controls in place?"
 
-**Deploy** — aap project present karte hain, slides dikhate hain. Deploy governance gate: "Can I launch?"
+**Deploy** — aap project present करते हैं, slides dikhate हैं। Deploy governance gate: "Can I launch?"
 
-**Operate** — aap project running rakhte hain, questions answer karte hain. Operate governance gate: "Are things working?"
+**Operate** — aap project running रखते हैं, questions answer करते हैं। Operate governance gate: "Are things working?"
 
-**Review** — aap project evaluate karte hain, grades prapt karte hain, lessons seekhte hain. Review governance gate: "Should I continue?"
+**Review** — aap project evaluate करते हैं, grades prapt करते हैं, lessons सीखते हैं। Review governance gate: "Should I continue?"
 
-Har step mein checkpoints rakhna — project quality ensure karne ke liye aur governance requirements satisfied hain yeh ensure karne ke liye. Lifecycle governance wahi hai — AI system ki zindagi bhar governance checkpoints.
+Har step में checkpoints रखना — project quality ensure करने के लिए और governance requirements satisfied हैं यह ensure करने के लिए। Lifecycle governance wahi है — A I system की zindagi bhar governance checkpoints.
 
-Lifecycle sirf AI deployment ke baare mein nahi hai — AI ki zindagi bhar governance ke baare mein hai. AI production mein aane ke baad — monitoring, compliance, review — governance chalna continue karta hai. Lifecycle governance sirf deployment nahi hai — AI ki zindagi bhar governance.
+Lifecycle सिर्फ़ A I deployment के baare में नहीं है — A I की zindagi bhar governance के baare में है। A I production में aane के बाद — monitoring, compliance, review — governance चलना continue करता है। Lifecycle governance सिर्फ़ deployment नहीं है — A I की zindagi bhar governance.
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Gate fail hota hai toh kya hota hai? Stage continue kar sakte hain?"
-> **Purpose:** gate fail hone par kya hota hai yeh worked examples
+> **Trigger:** "Gate fail होता है तो क्या होता है? Stage continue कर सकते हैं?"
+> **Purpose:** gate fail होने पर क्या होता है यह worked examples
 > **Duration:** ~2 min
 
-Tin scenarios deta hoon:
+तीन scenarios देता hoon:
 
 **Scenario 1: Plan gate fail.**
-Aap AI credit scoring system plan kar rahe hain. Plan gate check karta hai: "Governance prerequisites satisfied hain?" Risk register complete nahi hai — G-1 (Biased Adjudication, S4) identified nahi hua hai. Data governance architecture planned nahi hai — Eight Pillars assessed nahi hui hain.
+Aap A I credit scoring system plan कर रहे हैं। Plan gate check करता है: "Governance prerequisites satisfied हैं?" Risk register complete नहीं है — G-1 (Biased Adjudication, S4) identified नहीं हुआ है। Data governance architecture planned नहीं है — Eight Pillars assessed नहीं हुई हैं।
 
-**Answer: Stage halt.** Plan gate fail hone par Build proceed nahi kiya ja sakta. Plan ko fix karna hoga — risk register complete karo, data governance architecture plan karo, governance prerequisites satisfied hone par karo. Stage 1 ko phir se karna hoga.
+**Answer: Stage halt.** Plan gate fail होने पर Build proceed नहीं किया जा सकता। Plan को fix करना होगा — risk register complete करें, data governance architecture plan करें, governance prerequisites satisfied होने पर करें। Stage 1 को phir से करना होगा।
 
 **Scenario 2: Build gate fail.**
-Aap AI system build kar rahe hain. Build gate check karta hai: "Governance controls implemented hain?" Bias testing added nahi hai — model evaluation mein demographic bias testing nahi hai.
+Aap A I system build कर रहे हैं। Build gate check करता है: "Governance controls implemented हैं?" Bias testing added नहीं है — model evaluation में demographic bias testing नहीं है।
 
-**Answer: Stage halt.** Build gate fail hone par Deploy proceed nahi kiya ja sakta. Build ko fix karna hoga — bias testing added karo, governance controls implemented hone par karo. Stage 2 ko phir se karna hoga.
+**Answer: Stage halt.** Build gate fail होने पर Deploy proceed नहीं किया जा सकता। Build को fix करना होगा — bias testing added करें, governance controls implemented होने पर करें। Stage 2 को phir से करना होगा।
 
 **Scenario 3: Operate gate fail.**
-AI system production mein chal rahi hai. Operate gate check karta hai: "Controls effective hain?" Bias metrics threshold exceed ho rahi hain — model demographic bias produce kar rahi hai.
+A I system production में chal रही है। Operate gate check करता है: "Controls effective हैं?" Bias metrics threshold exceed ho रही हैं — model demographic bias produce कर रही है।
 
-**Answer: Deployment halt.** Operate gate fail hone par system production continue nahi ho sakti. Deployment ko halt karna hoga — model rollback previous version, bias issue investigate karo, governance controls adjusted karo.
+**Answer: Deployment halt.** Operate gate fail होने पर system production continue नहीं ho सकती। Deployment को halt करना होगा — model rollback previous version, bias issue investigate करें, governance controls adjusted करें।
 
-Gate fail ka principle: **deployment governance requirements satisfied hone par hi proceed kiya ja sakta hai.** Governance requirements satisfied nahi hone par, stage ko halt karna hoga, governance architecture ko fix karna hoga, aur gate pass hone tak phir se karna hoga. Lifecycle integrity gates ke saath — fail hone par proceed nahi kiya ja sakta.
+Gate fail का principle: **deployment governance requirements satisfied होने पर ही proceed किया जा सकता है.** Governance requirements satisfied नहीं होने पर, stage को halt करना होगा, governance architecture को fix करना होगा, और gate pass होने तक phir से करना होगा। Lifecycle integrity gates के साथ — fail होने पर proceed नहीं किया जा सकता।
 
 ---
 
@@ -188,9 +188,9 @@ Gate fail ka principle: **deployment governance requirements satisfied hone par 
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Har stage mein governance gates kyun? Sirf Stage 1 mein nahi?" | After Five-Stage Lifecycle — before Governance Gates | Alt 1: Analogy |
-| 2 | "Lifecycle sirf AI deployment ke baare mein hai? Governance ka kya?" | After Lifecycle Loop — before Case Study | Alt 2: ELI5 |
-| 3 | "Gate fail hota hai toh kya hota hai? Stage continue kar sakte hain?" | After Case Study — before Capstone Contribution | Alt 3: Examples |
+| 1 | "Har stage में governance gates क्यों? सिर्फ़ Stage 1 में नहीं?" | After Five-Stage Lifecycle — before Governance Gates | Alt 1: Analogy |
+| 2 | "Lifecycle सिर्फ़ A I deployment के baare में है? Governance का क्या?" | After Lifecycle Loop — before Case Study | Alt 2: ELI5 |
+| 3 | "Gate fail होता है तो क्या होता है? Stage continue कर सकते हैं?" | After Case Study — before Capstone Contribution | Alt 3: Examples |
 
 ---
 

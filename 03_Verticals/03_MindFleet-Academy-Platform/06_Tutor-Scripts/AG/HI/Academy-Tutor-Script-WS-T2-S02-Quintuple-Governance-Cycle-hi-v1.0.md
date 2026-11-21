@@ -18,174 +18,173 @@ created: 2026-11-08
 
 > **यह स्क्रिपट क्या करता है:** Session 2 के concepts को संवादात्मक शैली में पढ़ाने वाला voice tutor script — the five-stage Quintuple Governance Cycle at Tier 2 depth: Draft, Approve, Execute & Monitor, Audit, Learn.
 >
-> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है. विकल्प实验室 points पर triggered होते हैं.
-
+> **उपयोग विधि:** मुख्य स्क्रिपट प्रमुख शिक्षण है। विकल्पदृष्टिकोण points पर triggered होते हैं। 
 ---
 
 ## MAIN SCRIPT
 
 ### शुरुआत — Decision aur Execution Ke Beech Kya Hota Hai?
 
-Thaarai proposes ek dispatch adjustment — re-route a delivery truck traffic jam avoid karne ke liye, forty minutes save karne ke liye. Woh proposal aur truck actual mein move karne ke beech, kya hota hai? Most AI systems mein, kuch nahi: system acts, aur phir observes kya hua. Observation consequence ke baad aati hai. Waqt aane par system problem notice karta hai, action already ho chuka hai.
+Thaarai proposes एक dispatch adjustment — re-route a delivery truck traffic jam avoid करने के लिए, forty minutes save करने के लिए। वह proposal और truck actual में move करने के बीच, क्या होता है? Most A I systems में, कुछ नहीं: system acts, और phir observes क्या हुआ। Observation consequence के बाद आती है। Waqt aane पर system problem notice करता है, action already ho chuka है।
 
-The Quintuple inversion: governance execution se pehle aana chahiye, execution ke saath aana chahiye, aur execution ke baad persist karna chahiye. Har action proposed hona chahiye approve hone se pehle, approved hona chahiye execute hone se pehle, monitored hona chahiye jab woh execute hota hai, audited hona chahiye execute hone ke baad, aur learned from hona chahiye next action proposed hone se pehle.
+The Quintuple inversion: governance execution से पहले आना चाहिए, execution के साथ आना चाहिए, और execution के बाद persist करना चाहिए। Har action proposed होना चाहिए approve होने से पहले, approved होना चाहिए execute होने से पहले, monitored होना चाहिए jab वह execute होता है, audited होना चाहिए execute होने के बाद, और learned from होना चाहिए next action proposed होने से पहले।
 
 ### The Five Stages
 
-Quintuple Governance Cycle five-stage continuous architecture hai jo Governance-First AI system perform karne wala har action govern karta hai:
+Quintuple Governance Cycle five-stage continuous architecture है jo Governance-First A I system perform करने वाला har action govern करता है:
 
-**Stage 1 — DRAFT:** A proposed action full context, rationale, aur risk classification ke saath structured hota hai uske governance pipeline mein jaane se pehle. A Draft request nahi hai — yeh ek complete proposal hai action description, context anchor, rationale, risk classification (AI Risk Periodic Table ko cross-referenced), expected outcome, reversibility assessment, authority required, aur drafted-by ke saath.
+**Stage 1 — DRAFT:** A proposed action full context, rationale, और risk classification के साथ structured होता है उसके governance pipeline में jaane से पहले। A Draft request नहीं है — यह एक complete proposal है action description, context anchor, rationale, risk classification (A I Risk Periodic Table को cross-referenced), expected outcome, reversibility assessment, authority required, और drafted-by के साथ।
 
-Har action ko Draft artefact mein forcing ka discipline khud ek governance act hai. Non-governed system mein casually execute hone wala zyada tar actions Draft stage mein abandon ho jate hain kyunki rationale articulation ko hold up nahi karta.
+Har action को Draft artefact में forcing का discipline खुद एक governance act है। Non-governed system में casually execute होने वाला ज़्यादा tar actions Draft stage में abandon ho jate हैं क्योंकि rationale articulation को hold up नहीं करता।
 
-**Stage 2 — APPROVE:** Draft governance policy ke against evaluate hota hai approve, reject, ya escalate karne ke rights wala authority se. Approval authority action class ke saath mapped hoti hai: Class 1 (low-risk, reversible) AGORA se auto-approved; Class 2 (medium-risk) same-persona governance check require karti hai; Class 3 (high-risk, reversible) cross-persona approval require karti hai; Class 4 (high-risk, irreversible) human-in-loop approval require karti hai; Class 5 (catastrophic) multi-party approval cooling-off period ke saath require karti hai.
+**Stage 2 — APPROVE:** Draft governance policy के against evaluate होता है approve, reject, ya escalate करने के rights वाला authority से। Approval authority action class के साथ mapped होती है: Class 1 (low-risk, reversible) AGORA से auto-approved; Class 2 (medium-risk) same-persona governance check require करती है; Class 3 (high-risk, reversible) cross-persona approval require करती है; Class 4 (high-risk, irreversible) human-in-loop approval require करती है; Class 5 (catastrophic) multi-party approval cooling-off period के साथ require करती है।
 
-Critical design property: approval Draft ko reshape kar sakta hai. Ek approver approve-with-conditions kar sakta hai — "execute this action, lekin X threshold breach hota hai toh pause kar dena." Yeh conditions Stage 3 mein runtime constraints ban jati hain.
+Critical design property: approval Draft को reshape कर सकता है। एक approver approve-with-conditions कर सकता है — "execute this action, लेकिन X threshold breach होता है तो pause कर देना." यह conditions Stage 3 में runtime constraints ban jati हैं।
 
-**Stage 3 — EXECUTE & MONITOR:** Approved action real-time observation ke saath perform hota hai execution itself mein inseparably embedded. Execution aur monitoring sequential nahi hain — yeh ek single stage mein simultaneous operations hain. System act kar bina khud ko act karte dekh nahi sakta. Yeh Governance-First AI ka architectural signature hai.
+**Stage 3 — EXECUTE & MONITOR:** Approved action real-time observation के साथ perform होता है execution itself में inseparably embedded. Execution और monitoring sequential नहीं हैं — यह एक single stage में simultaneous operations हैं। System act कर बिना खुद को act करते dekh नहीं सकता। यह Governance-First A I का architectural signature है।
 
-**Stage 4 — AUDIT:** Execution ke dauraan jo hua uska retrospective review. Compliance record produce karta hai — Draft se Approval, Execution se Outcome tak complete chain, immutable audit trail ke roop mein stored. Outcome assessment, anomaly review, rollback decision, aur learning input preparation include karta hai. Audit optional nahi hai — har action jo Execute & Monitor complete karta hai woh Audit mein enter karta hai, outcome ki parwah kiye bina.
+**Stage 4 — AUDIT:** Execution के dauraan jo हुआ उसका retrospective review. Compliance record produce करता है — Draft से Approval, Execution से Outcome तक complete chain, immutable audit trail के roop में stored. Outcome assessment, anomaly review, rollback decision, और learning input preparation include करता है। Audit optional नहीं है — har action jo Execute & Monitor complete करता है वह Audit में enter करता है, outcome की parwah किए बिना।
 
-**Stage 5 — LEARN:** Compounding intelligence stage. Audit se signals system ke andar feed back hote hain next Draft ko inform karne ke liye. Pattern recognition, threshold calibration, risk classification refinement, persona memory update, context compounding. Yeh I = MC² ka operational expression hai — Learn woh jagah hai jahan Context² accumulate hota hai.
+**Stage 5 — LEARN:** Compounding intelligence stage. Audit से signals system के अंदर feed back होते हैं next Draft को inform करने के लिए। Pattern recognition, threshold calibration, risk classification refinement, persona memory update, context compounding. यह I = MC² का operational expression है — Learn वह जगह है जहाँ Context² accumulate होता है।
 
 [BRANCH: "Execute & Monitor kyun ek single stage hai? Execute ya monitor nahi?"]
 → Alternative 1: Analogy
 
 ### The Möbius Closure
 
-Cycle khud par close hota hai — Learn next Draft ko feed karta hai — continuous loop produce karta hai Möbius strip ke roop mein visualised. Quintuple Möbius strip logo IS framework diagram hai. Cycle ke paas beginning nahi hai end nahi hai — yeh ek continuous single-surface loop hai jahan har stage next mein flow karta hai. Learn Audit ka output Draft ke input tak wapas laane wala visible bend hai same continuous surface par.
+Cycle खुद पर close होता है — Learn next Draft को feed करता है — continuous loop produce करता है Möbius strip के roop में visualised. Quintuple Möbius strip logo IS framework diagram है। Cycle के पास beginning नहीं है end नहीं है — यह एक continuous single-surface loop है जहाँ har stage next में flow करता है। Learn Audit का output Draft के input तक wapas laane वाला visible bend है same continuous surface पर।
 
 ### The Cycle is Fractal
 
-Governance Cycle multiple nested scales par simultaneously operate karta hai:
+Governance Cycle multiple nested scales पर simultaneously operate करता है:
 
-**Macro-level:** A strategic action — "launch new operating environment for a vertical" — weeks ya months over sabhi 5 stages flow karta hai.
+**Macro-level:** A strategic action — "launch new operating environment for a vertical" — weeks ya months over sabhi 5 stages flow करता है।
 
-**Meso-level:** An operational action — "approve invoice payment to supplier" — hours ya days over sabhi 5 stages flow karta hai.
+**Meso-level:** An operational action — "approve invoice payment to supplier" — hours ya days over sabhi 5 stages flow करता है।
 
-**Micro-level:** A single tool call — "Thaarai requests data from inventory system" — milliseconds over sabhi 5 stages flow karta hai.
+**Micro-level:** A single tool call — "Thaarai requests data from inventory system" — milliseconds over sabhi 5 stages flow करता है।
 
-Same 5 stages, same Möbius loop, same governance discipline — har scale par.
+Same 5 stages, same Möbius loop, same governance discipline — har scale पर।
 
 ### Cross-Stage Integration
 
-Governance Cycle failures typically stage-isolated nahi hoti. Stage 1 (Draft) inadequacy Stage 4 (Audit) findings produce karta hai. Stage 5 (Learn) absence Stage 1 (Draft) ko brittle banati hai waqt ke saath. Tier 2 graduate cycle ko integrated system ke roop mein operate karta hai, paanch alag alag stages nahi.
+Governance Cycle failures typically stage-isolated नहीं होती। Stage 1 (Draft) inadequacy Stage 4 (Audit) findings produce करता है। Stage 5 (Learn) absence Stage 1 (Draft) को brittle banati है waqt के साथ। Tier 2 graduate cycle को integrated system के roop में operate करता है, पाँच alag alag stages नहीं।
 
-Stage 1 par Operational specificity: *"Reduce average delivery time by 15-20% within 90 days while maintaining ≤2% delivery exceptions"* — NOT *"improve dispatch efficiency."* Har Stage 1 statement operational specificity hona chahiye, aspirational language nahi.
+Stage 1 पर Operational specificity: *"Reduce average delivery time by 15-20% within 90 days while maintaining ≤2% delivery exceptions"* — NOT *"improve dispatch efficiency."* Har Stage 1 statement operational specificity होना चाहिए, aspirational language नहीं।
 
 [BRANCH: "Learn kyun dedicated stage hai? Woh naturally hone wala kuch nahi hai kya?"]
 → Alternative 2: ELI5
 
 ### Operational Specificity — The Dispatch Optimisation Example
 
-Concrete example ke through walk karte hain. 220 delivery shops wala B2B distributor AI dispatch optimisation deploy karna chahta hai. Currently, routes manually dispatch supervisors ke dwara assigned hoti hain sector tenure 25 years.
+Concrete example के through walk करते हैं। 220 delivery shops वाला B 2 B distributor A I dispatch optimisation deploy करना चाहता है। Currently, routes manually dispatch supervisors के dwara assigned होती हैं sector tenure 25 years.
 
-Stage 1 (Draft) artefacts Stage 2 par proceed hone se pehle produce hone chahiye. Canonical Stage 1 artefacts include karte hain: deployment specification, stakeholder map, risk register draft, data governance assessment, regulatory mapping, success criteria, failure criteria, persona authority bounds, escalation pathway, audit pre-design.
+Stage 1 (Draft) artefacts Stage 2 पर proceed होने से पहले produce होने चाहिए। Canonical Stage 1 artefacts include करते हैं: deployment specification, stakeholder map, risk register draft, data governance assessment, regulatory mapping, success criteria, failure criteria, persona authority bounds, escalation pathway, audit pre-design.
 
-Operational specificity ka matlab hai:
+Operational specificity का मतलब है:
 - Success criteria: *"Reduce average delivery time by 15-20% within 90 days while maintaining ≤2% delivery exceptions"* — not *"improve dispatch efficiency"*
-- Persona authority bounds: *"AI proposes routes; dispatch supervisor approves ya modifies; system never executes routes without human approval gate"* — not *"human oversight maintained"*
+- Persona authority bounds: *"A I proposes routes; dispatch supervisor approves ya modifies; system never executes routes without human approval gate"* — not *"human oversight maintained"*
 - Failure criteria: *"Halt deployment if route exception rate exceeds 5% over any rolling 7-day window"* — not *"monitor for issues"*
 
-Tier 2 graduate ka discipline: har Stage 1 statement operational specificity hai, aspirational language nahi. Stage 1 par Specificity Governance Cycle integrity ka foundation hai.
+Tier 2 graduate का discipline: har Stage 1 statement operational specificity है, aspirational language नहीं। Stage 1 पर Specificity Governance Cycle integrity का foundation है।
 
 ### Why Stage 5 Matters — The Quintuple Existence Proof
 
-Stage 5 footnote nahi hai. Yeh compounding intelligence ka engine hai. Clearest example client deployment nahi hai — Quintuple apna build process hai. Edu-OS, ek governance-first education system, nothing se demonstrable working state tak days mein liya gaya months ke badle, same governed-agentic-development method jo is programme mein taught hai: execute, validate, audit, learn, aur canonize har cycle ko next shuru hone se pehle.
+Stage 5 footnote नहीं है। यह compounding intelligence का engine है। Clearest example client deployment नहीं है — Quintuple अपना build process है। Edu-O S, एक governance-first education system, nothing से demonstrable working state तक days में लिया गया months के badle, same governed-agentic-development method jo is programme में taught है: execute, validate, audit, learn, और canonize har cycle को next shuru होने से पहले।
 
-Edu-OS mein demonstrate kiye gaye har governance property — tutor abstaining rather than fabricating an answer jab question certified curriculum se bahar jata hai, cross-tenant queries database layer par refused, student records append-only ledger par held — same discipline jo is session mein taught hai uske saath learned and canonized tha, phir next build mein re-applied. The method proved itself on itself.
+Edu-O S में demonstrate किए गए har governance property — tutor abstaining rather than fabricating an answer jab question certified curriculum से बाहर jata है, cross-tenant queries database layer पर refused, student records append-only ledger पर held — same discipline jo is session में taught है उसके साथ learned and canonized था, phir next build में re-applied. The method proved itself on itself.
 
-[BRANCH: "Yeh cycle NIST AI RMF se kaise relate karta hai? Yeh wahi toh nahi hai?"]
+[BRANCH: "Yeh cycle N I S T A I R M F se kaise relate karta hai? Yeh wahi toh nahi hai?"]
 → Alternative 3: Examples
 
 ### Capstone Contribution — V2 Governance Cycle Element
 
-Yeh session aapke V2 Governance Architecture Specification capstone artefact mein contribute karta hai. V2 artefact ke liye Governance Cycle implementation map chahiye — AI lifecycle ka har stage human oversight gates ke saath specified.
+यह session आपके V2 Governance Architecture Specification capstone artefact में contribute करता है। V2 artefact के लिए Governance Cycle implementation map चाहिए — A I lifecycle का har stage human oversight gates के साथ specified.
 
-Aaj ka Hour 3 kaam: apne chosen deployment context ke liye governance cycle implementation map draft karo. Paanch stages mein har ek ke liye, human oversight gate aur woh operational indicator jo Stage 4 audit check karega specify karo. Phir ek cross-stage hook aur ek Stage 5 mechanism add karo.
+Aaj का Hour 3 kaam: अपने chosen deployment context के लिए governance cycle implementation map draft करें। पाँच stages में har एक के लिए, human oversight gate और वह operational indicator jo Stage 4 audit check karega specify करें। Phir एक cross-stage hook और एक Stage 5 mechanism add करें।
 
 ### Mazmoon — Session 3 Se Pehle Sochna
 
-Session 3 Quintuple Protocol Stack sikhayega — woh rulebook jiske under cycle movements operate hote hain.
+Session 3 Quintuple Protocol Stack sikhayega — वह rulebook जिसके under cycle movements operate होते हैं।
 
-Teen questions aapke samajhne ke liye:
+तीन questions आपके samajhne के लिए:
 
-1. Execute & Monitor kyun "execute, then monitor" nahi, single inseparable stage hai?
-2. Cycle complete hote wapas Möbius closure kahan landing karta hai?
-3. Stage 1 par operational specificity Governance Cycle integrity ka foundation kyun hai?
+1. Execute & Monitor क्यों "execute, then monitor" नहीं, single inseparable stage है?
+2. Cycle complete होते wapas Möbius closure कहाँ landing करता है?
+3. Stage 1 पर operational specificity Governance Cycle integrity का foundation क्यों है?
 
 ---
 
 ## ALTERNATIVE 1: ANALOGY
 
-> **Trigger:** "Execute & Monitor kyun ek single stage hai? Execute ya monitor nahi?"
-> **Purpose:** driving analogy ke saath simultaneous execution and monitoring samjhao.
+> **Trigger:** "Execute & Monitor क्यों एक single stage है? Execute ya monitor नहीं?"
+> **Purpose:** driving analogy के साथ simultaneous execution and monitoring samjhao.
 > **Duration:** ~2 min
 
-Car drive karne ka socho. Jab aap drive karte hain, toh aap simultaneously execute karte hain (steering wheel ghumate, pedals dabate) aur monitor karte hain (apni speed check karte, road dekhte, mirrors check karte). Aap pehle drive nahi karte, phir baad mein apni speed check nahi karte. Aap drive karte waqt monitor karte hain. Agar aap nahi karte, toh aap apni speed increase karte hue bhi nahi jaan paoge, ya hazard ko miss kar doge jab woh already hit ho chuka ho.
+Car drive करने का socho. Jab aap drive करते हैं, तो aap simultaneously execute करते हैं (steering wheel ghumate, pedals dabate) और monitor करते हैं (अपनी speed check करते, road देखते, mirrors check करते). Aap पहले drive नहीं करते, phir बाद में अपनी speed check नहीं करते। Aap drive करते waqt monitor करते हैं। अगर aap नहीं करते, तो aap अपनी speed increase करते हुए भी नहीं jaan paoge, ya hazard को miss कर doge jab वह already hit ho chuka ho.
 
-Yeh hai "Execute & Monitor" ka matlab Governance Cycle mein. AI system action perform karti hai — routes a delivery, approves a loan, sends an email — aur simultaneously observes karta hai woh kya kar rahi hai. Woh check karta hai: action behaving as expected ho rahi hai? Parameters within bounds hain? Anomalies hain?
+यह है "Execute & Monitor" का मतलब Governance Cycle में। A I system action perform करती है — routes a delivery, approves a loan, sends an email — और simultaneously observes करता है वह क्या कर रही है। वह check करता है: action behaving as expected ho रही है? Parameters within bounds हैं? Anomalies हैं?
 
-Ab alternative imagine karo: execute pehle, monitor baad mein. AI routes a delivery truck. Ek ghante baad, kisi ne route check kiya aur notice kiya ki woh galat address par gaya. Truck already galat jagah delivered ho chuka hai. Customer khush nahi hai. Delivery barbaad hui. Monitoring consequence ke baad aayi — bohot dair ho gayi.
+अब alternative imagine करें: execute पहले, monitor बाद में। A I routes a delivery truck. एक ghante बाद, किसी ne route check किया और notice किया की वह गलत address पर गया। Truck already गलत जगह delivered ho chuka है। Customer khush नहीं है। Delivery barbaad हुई। Monitoring consequence के बाद आई — बहुत dair ho गई।
 
-Governance-First AI mein, monitoring execution itself mein built hoti hai. AI act bina khud ko act karte dekh nahi sakti. Execution mein anomaly detect hoti hai — parameter breach, expected behaviour se deviation — toh woh halt ya escalate immediately kar sakti hai, action complete ho jane aur harm cause karne ke baad nahi.
+Governance-First A I में, monitoring execution itself में built होती है। A I act बिना खुद को act करते dekh नहीं सकती। Execution में anomaly detect होती है — parameter breach, expected behaviour से deviation — तो वह halt ya escalate immediately कर सकती है, action complete ho jane और harm cause करने के बाद नहीं।
 
-Yeh Governance-First AI aur monitored AI ke beech farak hai. Monitored AI outcomes observe karti hai after the fact. Governance-First AI execution mein participate karti hai jab action unfold hota hai. System khud ko in flight govern karti hai.
+यह Governance-First A I और monitored A I के बीच farak है। Monitored A I outcomes observe करती है after the fact. Governance-First A I execution में participate करती है jab action unfold होता है। System खुद को in flight govern करती है।
 
 ---
 
 ## ALTERNATIVE 2: ELI5
 
-> **Trigger:** "Learn kyun dedicated stage hai? Woh naturally hone wala kuch nahi hai kya?"
-> **Purpose:** Learn structured stage kyun hai, emergent property nahi hai yeh samjhao.
+> **Trigger:** "Learn क्यों dedicated stage है? वह naturally होने वाला कुछ नहीं है क्या?"
+> **Purpose:** Learn structured stage क्यों है, emergent property नहीं है यह samjhao.
 > **Duration:** ~2 min
 
-Okay, everyday life mein learning ke baare mein socho. Agar aap koi cheez ek baar karke achha hua, toh aap automatically better ho jate hain? Zaroori nahi. Aap wahi cheez dobara kar sakte hain aur wahi galti kar sakte hain. Learning automatically nahi hoti — woh hoti hai jab aap actively reflect karte hain kya hua aur apni behaviour adjust karte hain.
+Okay, everyday life में learning के baare में socho. अगर aap कोई cheez एक baar karke achha हुआ, तो aap automatically better ho jate हैं? ज़रूरी नहीं। Aap wahi cheez dobara कर सकते हैं और wahi galti कर सकते हैं। Learning automatically नहीं होती — वह होती है jab aap actively reflect करते हैं क्या हुआ और अपनी behaviour adjust करते हैं।
 
-Zyada tar governance frameworks learning ko aise treat karte hain jaise woh ho sakta hai agar koi audit records review kare. Yeh emergent hai — yeh depend karta hai ki koi waqt hai ya nahi aur inclination hai ya nahi kya hua tha dekhne ke liye aur kya badalna hai yeh figure out karne ke liye.
+ज़्यादा tar governance frameworks learning को aise treat करते हैं जैसे वह ho सकता है अगर कोई audit records review kare. यह emergent है — यह depend करता है की कोई waqt है ya नहीं और inclination है ya नहीं क्या हुआ था dekhne के लिए और क्या badalna है यह figure out करने के लिए।
 
-Quintuple Governance Cycle emergence par trust nahi karti. Yeh Learn ko dedicated, structured stage banati hai own artefacts aur outcomes ke saath. Har action ka Audit stage complete hone ke baad, system explicitly paanch cheez karti hai:
+Quintuple Governance Cycle emergence पर trust नहीं करती। यह Learn को dedicated, structured stage banati है own artefacts और outcomes के साथ। Har action का Audit stage complete होने के बाद, system explicitly पाँच cheez करती है:
 
-1. **Pattern recognition** — yeh action class mein se ek thi? Similar actions similar outcomes produce karti hain?
-2. **Threshold calibration** — approval thresholds adjust kiye jaane chahiye jo humne dekha?
-3. **Risk classification refinement** — is action class ke liye risk classification update ki zaroorat hai?
-4. **Persona memory update** — action draft karne wali persona apne decision-making heuristics update karti hai?
-5. **Context compounding** — konsi new context layers add kiye gaye hain jo next Draft quality ko improve karegi?
+1. **Pattern recognition** — यह action class में से एक थी? Similar actions similar outcomes produce करती हैं?
+2. **Threshold calibration** — approval thresholds adjust किए jaane चाहिए jo humne देखा?
+3. **Risk classification refinement** — is action class के लिए risk classification update की ज़रूरत है?
+4. **Persona memory update** — action draft करने वाली persona अपने decision-making heuristics update करती है?
+5. **Context compounding** — konsi new context layers add किए गए हैं jo next Draft quality को improve karegi?
 
-Yeh accident mein hone wali cheezein nahi hain. Yeh woh cheezein hain jo system deliberately karti hai, har cycle, process ki mandatory part ke roop mein. Yehi liye Learn ek stage hai — footnote nahi. Yeh system ko compound its intelligence karne ka engine hai waqt ke saath.
+यह accident में होने वाली cheezein नहीं हैं। यह वह cheezein हैं jo system deliberately करती है, har cycle, process की mandatory part के roop में। Yehi लिए Learn एक stage है — footnote नहीं। यह system को compound its intelligence करने का engine है waqt के साथ।
 
-Stage 5 ke bina, cycle ek closed sequence ho jayega — actions performed aur bhula diye gaye. Stage 5 ke saath, har cycle context accumulates karta hai, aur system waqt ke saath decision class N par demonstrably zyada intelligent ho jati hai proportional headcount growth ke bina. Yeh I = MC² operation mein hai.
+Stage 5 के बिना, cycle एक closed sequence ho jayega — actions performed और bhula दिए गए। Stage 5 के साथ, har cycle context accumulates करता है, और system waqt के साथ decision class N पर demonstrably ज़्यादा intelligent ho jati है proportional headcount growth के बिना। यह I = MC² operation में है।
 
 ---
 
 ## ALTERNATIVE 3: EXAMPLES
 
-> **Trigger:** "Yeh cycle NIST AI RMF se kaise relate karta hai? Yeh wahi toh nahi hai?"
-> **Purpose:** Quintuple Governance Cycle aur NIST AI RMF ke beech concrete mapping.
+> **Trigger:** "यह cycle N I S T A I R M F से कैसे relate करता है? यह wahi तो नहीं है?"
+> **Purpose:** Quintuple Governance Cycle और N I S T A I R M F के बीच concrete mapping.
 > **Duration:** ~2 min
 
-Nahi, same thing nahi hain — lekin deeply connected hain. Main aapko mapping dikhata hoon:
+नहीं, same thing नहीं हैं — लेकिन deeply connected हैं। Main आपको mapping dikhata hoon:
 
-**NIST GOVERN → Cycle Stage 1 (Draft) prerequisites**
-GOVERN organisational policies, accountability structures, aur culture establish karta hai. Governance Cycle mein, yeh Plan stage ka pehla activity hai — purpose defining, accountability assigning, aur governance prerequisites establishing. Action Draft kar sake se pehle, governance policies exist honi chahiye.
+**N I S T GOVERN → Cycle Stage 1 (Draft) prerequisites**
+GOVERN organisational policies, accountability structures, और culture establish करता है। Governance Cycle में, यह Plan stage का pehla activity है — purpose defining, accountability assigning, और governance prerequisites establishing. Action Draft कर sake से पहले, governance policies exist होनी चाहिए।
 
-**NIST MAP → Cycle Stage 1 (Draft) risk classification**
-MAP AI risks identify aur classify karta hai. Governance Cycle mein, yeh Draft ka risk classification component hai — action AI Risk Periodic Table ko cross-referencing, identify karna yeh action kaune risks implicates karta hai aur kis severity par. Risk classification action class ko Stage 2 mein flow karta hai.
+**N I S T MAP → Cycle Stage 1 (Draft) risk classification**
+MAP A I risks identify और classify करता है। Governance Cycle में, यह Draft का risk classification component है — action A I Risk Periodic Table को cross-referencing, identify करना यह action kaune risks implicates करता है और kis severity पर। Risk classification action class को Stage 2 में flow करता है।
 
-**NIST MEASURE → Cycle Stages 2 (Approve) + 3 (Execute & Monitor)**
-MEASURE identified risks quantify karta hai — likelihood, impact, response thresholds. Governance Cycle mein, yeh do stages spans karta hai: Stage 2 par approval threshold check (yeh action uske class ke governance bar ke within hai?) aur Stage 3 par real-time monitoring (parameters execution ke dauraan within bounds hain?).
+**N I S T MEASURE → Cycle Stages 2 (Approve) + 3 (Execute & Monitor)**
+MEASURE identified risks quantify करता है — likelihood, impact, response thresholds. Governance Cycle में, यह do stages spans करता है: Stage 2 पर approval threshold check (यह action उसके class के governance bar के within है?) और Stage 3 पर real-time monitoring (parameters execution के dauraan within bounds हैं?).
 
-**NIST MANAGE → Cycle Stages 3 (Execute & Monitor) + 4 (Audit) + 5 (Learn)**
-MANAGE risk treatments implement karta hai, effectiveness monitor karta hai, aur governance waqt ke saath maintain karta hai. Governance Cycle mein, yeh full post-approval pipeline hai: execution monitoring ke saath, retrospective audit, aur learning jo next cycle feed karta hai.
+**N I S T MANAGE → Cycle Stages 3 (Execute & Monitor) + 4 (Audit) + 5 (Learn)**
+MANAGE risk treatments implement करता है, effectiveness monitor करता है, और governance waqt के साथ maintain करता है। Governance Cycle में, यह full post-approval pipeline है: execution monitoring के साथ, retrospective audit, और learning jo next cycle feed करता है।
 
-Yahan ek concrete example hai. Ek bank AI credit scoring system deploy karti hai:
+यहाँ एक concrete example है। एक bank A I credit scoring system deploy करती है:
 
-- **GOVERN:** Bank ka board AI governance policy approve karta hai, CTO accountability assign karta hai, aur risk committee establish karta hai.
-- **MAP:** Har credit decision ka Draft action ka risk implications Periodic Table ke saath classifies karta hai — identify karta hai kaune risks apply karte hain aur kis severity par.
-- **MEASURE:** System validates karta hai ki har credit decision apne action class ke governance bar ke within ata hai, aur real-time monitor karta hai ki decision parameters within bounds hain.
-- **MANAGE:** System approved decision execute karta hai, outcome audit karta hai, pattern se learn karta hai, aur learning next Draft ke context mein feed back karta hai.
+- **GOVERN:** Bank का board A I governance policy approve करता है, C T O accountability assign करता है, और risk committee establish करता है।
+- **MAP:** Har credit decision का Draft action का risk implications Periodic Table के साथ classifies करता है — identify करता है kaune risks apply करते हैं और kis severity पर।
+- **MEASURE:** System validates करता है की har credit decision अपने action class के governance bar के within ata है, और real-time monitor करता है की decision parameters within bounds हैं।
+- **MANAGE:** System approved decision execute करता है, outcome audit करता है, pattern से learn करता है, और learning next Draft के context में feed back करता है।
 
-Bank NIST-aligned hai — NIST document read karne ke liye nahi, balki same governance discipline implement karne ke liye. Quintuple Governance Cycle NIST AI RMF ka strategic framework ka operational implementation hai.
+Bank N I S T-aligned है — N I S T document read करने के लिए नहीं, बल्कि same governance discipline implement करने के लिए। Quintuple Governance Cycle N I S T A I R M F का strategic framework का operational implementation है।
 
 ---
 
@@ -193,9 +192,9 @@ Bank NIST-aligned hai — NIST document read karne ke liye nahi, balki same gove
 
 | # | Trigger Text | Location in Main Script | Alternative |
 |---|---|---|---|
-| 1 | "Execute & Monitor kyun ek single stage hai? Execute ya monitor nahi?" | "Five Stages" ke baad — "Möbius Closure" se pehle | Alt 1: Analogy |
-| 2 | "Learn kyun dedicated stage hai? Woh naturally hone wala kuch nahi hai kya?" | "Cross-Stage Integration" ke baad — "Operational Specificity" se pehle | Alt 2: ELI5 |
-| 3 | "Yeh cycle NIST AI RMF se kaise relate karta hai? Yeh wahi toh nahi hai?" | "Why Stage 5 Matters" ke baad — "Capstone Contribution" se pehle | Alt 3: Examples |
+| 1 | "Execute & Monitor क्यों एक single stage है? Execute ya monitor नहीं?" | "Five Stages" के बाद — "Möbius Closure" से पहले | Alt 1: Analogy |
+| 2 | "Learn क्यों dedicated stage है? वह naturally होने वाला कुछ नहीं है क्या?" | "Cross-Stage Integration" के बाद — "Operational Specificity" से पहले | Alt 2: ELI5 |
+| 3 | "यह cycle N I S T A I R M F से कैसे relate करता है? यह wahi तो नहीं है?" | "Why Stage 5 Matters" के बाद — "Capstone Contribution" से पहले | Alt 3: Examples |
 
 ---
 
@@ -203,4 +202,4 @@ Bank NIST-aligned hai — NIST document read karne ke liye nahi, balki same gove
 
 | Version | Date | Change | Author |
 |---|---|---|---|
-| v1.0 | 2026-11-08 | English v1.0 ka Hindi translation | Arena Agent |
+| v1.0 | 2026-11-08 | English v1.0 का Hindi translation | Arena Agent |
