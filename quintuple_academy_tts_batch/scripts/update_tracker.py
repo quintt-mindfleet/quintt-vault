@@ -156,6 +156,7 @@ def main():
             "total": 0, "done": 0,
             "en_done": 0, "en_tot": 0,
             "ta_done": 0, "ta_tot": 0,
+            "te_done": 0, "te_tot": 0,
             "hi_done": 0, "hi_tot": 0,
             "kn_done": 0, "kn_tot": 0,
             "ml_done": 0, "ml_tot": 0
@@ -165,6 +166,7 @@ def main():
     lang_stats = {
         "en": {"done": 0, "total": 0},
         "ta": {"done": 0, "total": 0},
+        "te": {"done": 0, "total": 0},
         "hi": {"done": 0, "total": 0},
         "kn": {"done": 0, "total": 0},
         "ml": {"done": 0, "total": 0}
@@ -188,6 +190,7 @@ def main():
                 "total": 0, "done": 0,
                 "en_done": 0, "en_tot": 0,
                 "ta_done": 0, "ta_tot": 0,
+                "te_done": 0, "te_tot": 0,
                 "hi_done": 0, "hi_tot": 0,
                 "kn_done": 0, "kn_tot": 0,
                 "ml_done": 0, "ml_tot": 0
@@ -200,6 +203,7 @@ def main():
 
         if lang == "en": prog_stats[p_key]["en_tot"] += 1
         elif lang == "ta": prog_stats[p_key]["ta_tot"] += 1
+        elif lang == "te": prog_stats[p_key]["te_tot"] += 1
         elif lang == "hi": prog_stats[p_key]["hi_tot"] += 1
         elif lang == "kn": prog_stats[p_key]["kn_tot"] += 1
         elif lang == "ml": prog_stats[p_key]["ml_tot"] += 1
@@ -236,6 +240,7 @@ def main():
                         prog_stats[p_key]["done"] += 1
                         if lang == "en": prog_stats[p_key]["en_done"] += 1
                         elif lang == "ta": prog_stats[p_key]["ta_done"] += 1
+                        elif lang == "te": prog_stats[p_key]["te_done"] += 1
                         elif lang == "hi": prog_stats[p_key]["hi_done"] += 1
                         elif lang == "kn": prog_stats[p_key]["kn_done"] += 1
                         elif lang == "ml": prog_stats[p_key]["ml_done"] += 1
@@ -255,6 +260,7 @@ def main():
                 prog_stats[p_key]["done"] += 1
                 if lang == "en": prog_stats[p_key]["en_done"] += 1
                 elif lang == "ta": prog_stats[p_key]["ta_done"] += 1
+                elif lang == "te": prog_stats[p_key]["te_done"] += 1
                 elif lang == "hi": prog_stats[p_key]["hi_done"] += 1
                 elif lang == "kn": prog_stats[p_key]["kn_done"] += 1
                 elif lang == "ml": prog_stats[p_key]["ml_done"] += 1
@@ -300,7 +306,7 @@ def main():
 
     # Language Velocity
     md.append("### Language Velocity\n")
-    for l_code, l_label in [("en", "English"), ("ta", "Tamil"), ("hi", "Hindi"), ("kn", "Kannada"), ("ml", "Malayalam")]:
+    for l_code, l_label in [("en", "English"), ("ta", "Tamil"), ("te", "Telugu"), ("hi", "Hindi"), ("kn", "Kannada"), ("ml", "Malayalam")]:
         st = lang_stats.get(l_code, {"done": 0, "total": 0})
         lpct = (st["done"] / st["total"] * 100.0) if st["total"] else 0.0
         bar = make_progress_bar(lpct, 22)
@@ -309,7 +315,7 @@ def main():
 
     # Program Summary Table
     md.append("### Program & Strand Progress Summary\n")
-    md.append("| Program & Strand | Total Assets | EN | TA | HI | KN | ML | Total Done | Progress | Status |")
+    md.append("| Program & Strand | Total Assets | EN | TA | TE | HI | KN | ML | Total Done | Progress | Status |")
     md.append("| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |")
 
     display_labels = {
@@ -324,7 +330,7 @@ def main():
     }
 
     for p_key in prog_order:
-        st = prog_stats.get(p_key, {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "hi_done": 0, "hi_tot": 0, "kn_done": 0, "kn_tot": 0, "ml_done": 0, "ml_tot": 0})
+        st = prog_stats.get(p_key, {"total": 0, "done": 0, "en_done": 0, "en_tot": 0, "ta_done": 0, "ta_tot": 0, "te_done": 0, "te_tot": 0, "hi_done": 0, "hi_tot": 0, "kn_done": 0, "kn_tot": 0, "ml_done": 0, "ml_tot": 0})
         pct = (st["done"] / st["total"] * 100.0) if st["total"] else 0.0
         label = display_labels.get(p_key, p_key)
         if pct == 100.0:
@@ -333,9 +339,9 @@ def main():
             status_badge = "🟡 In Progress"
         else:
             status_badge = "⚪ Pending"
-        md.append(f"| **{label}** | {st['total']} | {st['en_done']}/{st['en_tot']} | {st['ta_done']}/{st['ta_tot']} | {st['hi_done']}/{st['hi_tot']} | {st['kn_done']}/{st['kn_tot']} | {st['ml_done']}/{st['ml_tot']} | {st['done']}/{st['total']} | **{pct:.1f}%** | {status_badge} |")
+        md.append(f"| **{label}** | {st['total']} | {st['en_done']}/{st['en_tot']} | {st['ta_done']}/{st['ta_tot']} | {st['te_done']}/{st['te_tot']} | {st['hi_done']}/{st['hi_tot']} | {st['kn_done']}/{st['kn_tot']} | {st['ml_done']}/{st['ml_tot']} | {st['done']}/{st['total']} | **{pct:.1f}%** | {status_badge} |")
 
-    md.append(f"| **TOTAL CURRICULUM** | **{total_files}** | **{lang_stats['en']['done']}/{lang_stats['en']['total']}** | **{lang_stats['ta']['done']}/{lang_stats['ta']['total']}** | **{lang_stats['hi']['done']}/{lang_stats['hi']['total']}** | **{lang_stats['kn']['done']}/{lang_stats['kn']['total']}** | **{lang_stats['ml']['done']}/{lang_stats['ml']['total']}** | **{completed_count}/{total_files}** | **{overall_pct:.1f}%** | 🚀 Active Production |\n")
+    md.append(f"| **TOTAL CURRICULUM** | **{total_files}** | **{lang_stats['en']['done']}/{lang_stats['en']['total']}** | **{lang_stats['ta']['done']}/{lang_stats['ta']['total']}** | **{lang_stats['te']['done']}/{lang_stats['te']['total']}** | **{lang_stats['hi']['done']}/{lang_stats['hi']['total']}** | **{lang_stats['kn']['done']}/{lang_stats['kn']['total']}** | **{lang_stats['ml']['done']}/{lang_stats['ml']['total']}** | **{completed_count}/{total_files}** | **{overall_pct:.1f}%** | 🚀 Active Production |\n")
 
     md.append("---\n")
 
@@ -350,17 +356,21 @@ def main():
     md_content = "\n".join(md) + "\n"
 
     # Write target file
-    out_path = os.path.join(root_dir, "PROGRESS-TRACKER.md")
+    repo_manifest = os.path.abspath(os.path.join(script_dir, "..", "manifests", "PROGRESS-TRACKER.md"))
+    if args or os.path.isdir(DEFAULT_MAC_ROOT):
+        out_path = os.path.join(root_dir, "PROGRESS-TRACKER.md")
+    else:
+        out_path = repo_manifest
+
     try:
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(md_content)
     except OSError:
-        out_path = os.path.join(script_dir, "..", "manifests", "PROGRESS-TRACKER.md")
+        out_path = repo_manifest
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(md_content)
 
     # Also keep repository copy in manifests/ updated if repo manifest folder exists
-    repo_manifest = os.path.abspath(os.path.join(script_dir, "..", "manifests", "PROGRESS-TRACKER.md"))
     if os.path.abspath(out_path) != repo_manifest and os.path.isdir(os.path.dirname(repo_manifest)):
         try:
             with open(repo_manifest, "w", encoding="utf-8") as f:
