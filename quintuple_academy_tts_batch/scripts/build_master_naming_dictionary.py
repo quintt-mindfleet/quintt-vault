@@ -2,6 +2,19 @@ import os, glob, re, json
 
 BASE_VAULT = "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts"
 
+main_pat = re.compile(
+    r"^##\s+(?:.*(?:MAIN SCRIPT|స్క్రిప్ట్|ಸ್ಕ್ರಿಪ್ಟ್|முதன்மை உரை|முக்கிய ஸ்கிரிப்ட்|मुख्य स्क्रिप्ट|मुख्य स्प्ट).*)",
+    re.MULTILINE | re.IGNORECASE
+)
+boundary_pat = re.compile(
+    r"^##\s+(?:.*(?:ALTERNATIVE|BRANCHING|VERSION|ప్రత్యామ్నాయం|ಪರ್ಯಾಯ|ಮಾற்று|விருப்பம்|वैकल्पिक|బ్రాంచింగ్|ಬ್ರ್ಯಾಂಚಿಂಗ್|தூண்டுதல்|பிரிவு|వెర్షన్|ಆವೃತ್ತಿ|பதிப்பு|संस्करण).*)",
+    re.MULTILINE | re.IGNORECASE
+)
+non_alt_pat = re.compile(
+    r"(?:MAIN SCRIPT|స్క్రిప్ట్|ಸ್ಕ್ರಿಪ್ಟ್|முதன்மை உரை|முக்கிய ஸ்கிரிப்ட்|मुख्य स्क्रिप्ट|मुख्य स्प्ट|BRANCHING|VERSION|బ్రాంచింగ్|ಬ್ರ್ಯಾಂಚಿಂಗ್|தூண்டுதல்|பிரிவு|వెర్షన్|ಆವೃತ್ತಿ|பதிப்பு|संस्करण)",
+    re.IGNORECASE
+)
+
 def slugify(text):
     text = text.lower().strip()
     text = re.sub(r'[^a-z0-9]+', '-', text)
@@ -45,24 +58,19 @@ def parse_tutor_script(file_path):
     entries = []
     
     # Check for MAIN SCRIPT
-    if "## MAIN SCRIPT" in content:
-        main_part = content.split("## MAIN SCRIPT")[1]
-        if "## ALTERNATIVE" in main_part:
-            main_part = main_part.split("## ALTERNATIVE")[0]
-        elif "## BRANCHING" in main_part:
-            main_part = main_part.split("## BRANCHING")[0]
-        elif "## VERSION" in main_part:
-            main_part = main_part.split("## VERSION")[0]
-
-        sections = re.split(r'\n###\s+', main_part)
-        valid_secs = [s for s in sections if s.strip()]
+    m = main_pat.search(content)
+    if m:
+        start_pos = m.end()
+        next_m = boundary_pat.search(content[start_pos:])
+        main_part = content[start_pos : start_pos + next_m.start()] if next_m else content[start_pos:]
+        sections = [s for s in re.split(r'\n###\s+', main_part) if s.strip()]
         
         # Standardized slot assignment:
         # First = hook
         # Last = closing
         # Middle = block-1, block-2, ...
-        total = len(valid_secs)
-        for idx, sec in enumerate(valid_secs):
+        total = len(sections)
+        for idx, sec in enumerate(sections):
             lines = sec.strip().split("\n")
             heading = lines[0].strip()
             
@@ -94,18 +102,22 @@ def parse_tutor_script(file_path):
             })
 
     # Alternatives
-    alts = re.findall(r'##\s+(ALTERNATIVE\s+\d+:[^\n]+)', content)
-    for alt_header in alts:
-        alt_header_clean = alt_header.strip()
-        if "ANALOGY" in alt_header_clean.upper():
+    h2s = re.findall(r"^##\s+([^\n]+)", content, re.MULTILINE)
+    alts = [h.strip() for h in h2s if not non_alt_pat.search(h)]
+    for alt_header_clean in alts:
+        if any(w in alt_header_clean.upper() for w in ["ANALOGY", "உவமை", "ಸಾದೃಶ್ಯ", "సాదృశ్యం"]):
             alt_slug = "alt-analogy"
             alt_label = "Alternative 1 — Analogy"
-        elif "ELI5" in alt_header_clean.upper():
+        elif any(w in alt_header_clean.upper() for w in ["ELI5", "ಎಲಿಫೈವ್", "ఎలిఫైవ్"]):
             alt_slug = "alt-eli5"
             alt_label = "Alternative 2 — ELI5"
-        elif "EXAMPLES" in alt_header_clean.upper():
-            alt_slug = "alt-examples"
-            alt_label = "Alternative 3 — Examples"
+        elif any(w in alt_header_clean.upper() for w in ["EXAMPLES", "உதாரணங்கள்", "ಉದಾಹರಣೆಗಳು", "ఉదాహరణలు"]):
+            if any(d in alt_header_clean for d in ["3", "೩", "౩"]):
+                alt_slug = "alt-examples"
+                alt_label = "Alternative 3 — Examples"
+            else:
+                alt_slug = "alt-examples"
+                alt_label = "Alternative 2 — Examples"
         else:
             num = re.search(r'\d+', alt_header_clean)
             n_str = num.group(0) if num else "1"
@@ -150,7 +162,7 @@ COMMON_CUES = [
 ]
 
 for cue_slug, cue_label, cue_text in COMMON_CUES:
-    for lang in ["en", "ta", "hi", "kn", "ml", "te"]:
+    for lang in ["en", "ta", "te", "hi", "kn", "ml"]:
         fn = f"common-{lang}-{cue_slug}.mp3"
         fldr = f"audio/common/{lang}"
         sub_fldr = fldr.replace("audio/", "", 1)
@@ -175,8 +187,65 @@ all_scripts = sorted(glob.glob(os.path.join(BASE_VAULT, "**", "Academy-Tutor-Scr
 print(f"Found {len(all_scripts)} tutor scripts in vault.")
 
 for sc in all_scripts:
+    if "COMMON" in sc.upper() or "INDEX" in sc.upper():
+        continue
     entries = parse_tutor_script(sc)
     all_entries.extend(entries)
+
+PROG_ORDER = {
+    "Common Reusable Assets": 0,
+    "AI Governance Tier 1": 1,
+    "AI Governance Tier 2": 2,
+    "FDE Strand 1": 3,
+    "FDE Strand 2": 4,
+    "FDE Strand 3": 5,
+    "FDE Strand 4": 6,
+    "FDE Strand 5": 7
+}
+
+LANG_ORDER = {"en": 0, "ta": 1, "te": 2, "hi": 3, "kn": 4, "ml": 5}
+
+def lesson_sort_key(lesson_id):
+    if lesson_id == "COMMON":
+        return (0, 0, 0, 0)
+    if "WS-T1-S" in lesson_id:
+        return (1, int(lesson_id.split("-S")[1]), 0, 0)
+    if "WS-T2-S" in lesson_id:
+        return (2, int(lesson_id.split("-S")[1]), 0, 0)
+    if "FDE-F" in lesson_id:
+        p = lesson_id.replace("FDE-F", "").split(".")
+        return (3, int(p[0]), int(p[1]), int(p[2]))
+    return (9, 0, 0, 0)
+
+def segment_sort_key(seg):
+    if seg == "hook":
+        return 0
+    if seg.startswith("block-"):
+        try:
+            return int(seg.split("-")[1])
+        except:
+            return 50
+    if seg == "closing":
+        return 100
+    if seg == "alt-analogy":
+        return 201
+    if seg == "alt-eli5":
+        return 202
+    if seg == "alt-examples":
+        return 203
+    if seg.startswith("alt-"):
+        try:
+            return 200 + int(seg.split("-")[1])
+        except:
+            return 250
+    return 300
+
+all_entries.sort(key=lambda e: (
+    PROG_ORDER.get(e["program"], 99),
+    lesson_sort_key(e["lesson_id"]),
+    LANG_ORDER.get(e["language"], 99),
+    segment_sort_key(e["segment_slug"])
+))
 
 print(f"Total catalogued audio assets in dictionary: {len(all_entries)}")
 
@@ -185,6 +254,11 @@ out_json = "quintuple_academy_tts_batch/manifests/master-audio-naming-dictionary
 with open(out_json, "w", encoding="utf-8") as f:
     json.dump(all_entries, f, indent=2, ensure_ascii=False)
 print(f"Saved JSON dictionary: {out_json}")
+
+out_json2 = "quintuple_academy_tts_batch/scripts/master-audio-naming-dictionary.json"
+with open(out_json2, "w", encoding="utf-8") as f:
+    json.dump(all_entries, f, indent=2, ensure_ascii=False)
+print(f"Saved JSON dictionary: {out_json2}")
 
 # Generate Folder Setup Scripts
 all_folders = sorted(list(set(e["relative_folder"] for e in all_entries)))
@@ -221,12 +295,10 @@ ps_lines = [
     "# ==============================================================================",
     "# Quintuple Academy — Master Audio Folder Setup Script (PowerShell)",
     "# Rebranded: Quintuple Academy (formerly MindFleet Academy Platform)",
-    "# Creates complete canonical directory tree for AG (T1, T2), FDE (F1-F5), and Common",
-    "# Usage: .\\setup_audio_folders.ps1 [-TargetDir <Path>]",
+    "# Creates complete canonical local directory tree for AG (T1, T2), FDE (F1-F5), and Common",
+    "# Default Root Target Directory: C:\\Quintuple\\quintuple_academy_tts",
     "# ==============================================================================",
-    "param(",
-    '    [string]$TargetDir = "/Users/ag/AG Folder/Quintuple/quintuple_academy_tts"',
-    ")",
+    'param([string]$TargetDir = "C:\\Quintuple\\quintuple_academy_tts")',
     "",
     'Write-Host "Creating Quintuple Academy canonical audio folder tree under: $TargetDir" -ForegroundColor Cyan',
     ""
@@ -245,7 +317,6 @@ with open("quintuple_academy_tts_batch/scripts/setup_audio_folders.ps1", "w", en
 print("Generated setup_audio_folders.sh and setup_audio_folders.ps1.")
 
 # Generate Master Markdown Dictionary
-# Generate Master Markdown Dictionary
 md_header = """# Quintuple Academy — Master Audio Naming Dictionary & Engineering KT Guide
 
 **Product:** Quintuple Academy (MindFleet Academy Platform)  
@@ -253,64 +324,43 @@ md_header = """# Quintuple Academy — Master Audio Naming Dictionary & Engineer
 **AWS Region:** `ap-south-1` (Asia Pacific - Mumbai)  
 **Bucket ARN:** `arn:aws:s3:::quintt-academy-voiceovers`  
 **Access Model:** Private Bucket (`Block all public access: ON`), Bucket owner enforced, ACLs disabled  
-**CORS Allowed Origins:** `https://learn.quintt.co.in`, `https://www.quintt.co.in`  
-**Audio Output Format:** MP3 (192 kbps, stereo/mono, 24kHz - 48kHz)  
-**Primary TTS Engine:** Microsoft Edge-TTS / Indic-Speak Neural Models  
-**Supported Languages (6):** English (`en`), Tamil (`ta`), Hindi (`hi`), Kannada (`kn`), Malayalam (`ml`), Telugu (`te`)  
-**Total Catalogued Assets:** 2,662 audio segments across 372 scripts  
+**Default Local Sync Root:** `/Users/ag/AG Folder/Quintuple/quintuple_academy_tts`  
 
 ---
 
-## 🛠️ PART 1: ENGINEERING KNOWLEDGE TRANSFER (KT) & CODE CONFIGURATION
+## 🏛️ PART 1: SYSTEM ARCHITECTURE & ENGINEERING KNOWLEDGE TRANSFER (KT)
 
-> **Audience:** Backend Engineers (`academy-api`), Frontend Engineers (`learn.quintt.co.in`), and DevOps / Cloud Platform Engineers.  
-> **Purpose:** Authoritative technical specification on how to access, presign, serve, and play tutor audio in the application codebase.
-
-### 1.1 AWS S3 Architecture & Root Key Resolution
-
-The bucket `quintt-academy-voiceovers` uses a flat, two-namespace S3 object key hierarchy:
-
-```
-s3://quintt-academy-voiceovers/
-│
-├── common/                                      <-- Reusable Audio Cues Namespace
-│   ├── {language}/                              <-- en, ta, hi, kn, ml, te
-│   │   ├── greeting-morning.mp3
-│   │   ├── greeting-afternoon.mp3
-│   │   ├── greeting-evening.mp3
-│   │   ├── closing-standard.mp3
-│   │   ├── closing-next-lesson.mp3
-│   │   ├── closing-assessment.mp3
-│   │   ├── cue-activity-start.mp3
-│   │   ├── cue-activity-complete.mp3
-│   │   ├── cue-analogy.mp3
-│   │   ├── cue-eli5.mp3
-│   │   ├── cue-examples.mp3
-│   │   └── cue-review-notes.mp3
-│
-└── {lesson_id}/                                 <-- Lesson Voiceovers Namespace
-    └── {language}/                              <-- en, ta, hi, kn, ml, te
-        ├── script.mp3                           <-- Main conversational lesson
-        ├── alt-analogy.mp3                      <-- Branching Alternative 1 (Analogy)
-        ├── alt-eli5.mp3                         <-- Branching Alternative 2 (ELI5)
-        └── alt-examples.mp3                     <-- Branching Alternative 3 (Examples)
-```
-
-#### Object Key Naming Rules:
-1. **Common Cues Key:** `common/{language}/{cue_slug}.mp3`
-   - Example (Telugu Morning Greeting): `common/te/greeting-morning.mp3`
-   - Example (English Standard Closing): `common/en/closing-standard.mp3`
-2. **Lesson Scripts Key:** `{lesson_id}/{language}/{segment_slug}.mp3`
-   - Example (Telugu AG Session 1 Script): `WS-T1-S01/te/script.mp3`
-   - Example (Kannada FDE Strand 1 Lesson 1 Analogy): `FDE-F1.1.1/kn/alt-analogy.mp3`
-3. **Leading Slashes Prohibited:** S3 keys must NOT begin with a slash (use `common/te/...`, not `/common/te/...`).
+### 1.1 Overview & Product Context
+Quintuple Academy voiceover assets are pre-generated audio files designed to provide a 24/7 personalized, branchable voice tutor experience without requiring dedicated runtime GPU inference. This dictionary defines the **canonical contract** between:
+1. **Teaching Content Authors / Voice Artists / Edge-TTS Generation Pipeline** (Local Filesystem)
+2. **Cloud Storage Infrastructure** (AWS S3 Bucket `quintt-academy-voiceovers`)
+3. **Application API & Database Layer** (Supabase PostgreSQL `public.lesson_voiceovers` table)
+4. **Learner Experience Frontend** (React/Next.js HTML5 `<audio>` player at `learn.quintt.co.in`)
 
 ---
 
-### 1.2 Security Paradigm: Why Direct S3 URLs Fail & How Presigning Works
+### 1.2 AWS S3 Storage Architecture & Security Model
 
-Because **Block all public access is turned ON** and the bucket has no public bucket policy:
-- ❌ **Direct S3 URL:** `https://quintt-academy-voiceovers.s3.ap-south-1.amazonaws.com/common/te/greeting-morning.mp3` ➔ **403 Forbidden (Access Denied)**
+```text
+[ Content Author / TTS Runner ]
+              │ (AWS CLI / boto3 sync)
+              ▼
+    s3://quintt-academy-voiceovers/  (Private ap-south-1)
+              │
+              ├── common/{lang}/...                 (Common greetings, closings, cues)
+              ├── ag/t1/s{session}/{lang}/...       (AI Governance Tier 1 assets)
+              ├── ag/t2/s{session}/{lang}/...       (AI Governance Tier 2 assets)
+              └── fde/f{strand}/u{unit}/{lang}/...  (FDE Programme Strands 1-5 assets)
+              ▲
+              │ GetObjectCommand (Signed with 15-min expiry)
+      [ Academy Backend API ]
+              │
+              ▼ JSON { audio_key, url: "https://...presigned..." }
+      [ Student Browser / Mobile App ]
+```
+
+#### Bucket Security Hardening:
+- 🔒 **Private S3 Storage:** No public read permissions. Direct URLs like `https://quintt-academy-voiceovers.s3.ap-south-1.amazonaws.com/...mp3` ➔ **403 Forbidden (Access Denied)**
 - ✅ **Authorized Delivery:** The client browser MUST request a temporary **S3 Presigned URL** generated by the backend API.
 
 #### Audio Delivery Sequence (ADR-P010 & BUILD-C5):
@@ -538,11 +588,11 @@ current_lesson = None
 for e in all_entries:
     if e["program"] != current_prog:
         current_prog = e["program"]
-        md_lines.append(f"## {current_prog}\n")
+        md_lines.append(f"\n## {current_prog}\n")
     
     if e["lesson_id"] != current_lesson:
         current_lesson = e["lesson_id"]
-        md_lines.append(f"### Lesson: `{current_lesson}`\n")
+        md_lines.append(f"\n### Lesson: `{current_lesson}`\n")
         md_lines.append("| Target Filename (Click to Copy) | Lang | Section / Slot | Heading to Copy in Vault | Subfolder under Root | Canonical S3 Key |")
         md_lines.append("| :--- | :---: | :--- | :--- | :--- | :--- |")
 
@@ -554,8 +604,8 @@ for e in all_entries:
     s3_key = e["s3_key"]
     md_lines.append(f"| `{fn}` | `{lang}` | **{slot}** | `{hd}` | `{sub}` | `{s3_key}` |")
 
-with open("quintuple_academy_tts_batch/manifests/MASTER-AUDIO-NAMING-DICTIONARY.md", "w", encoding="utf-8") as f:
+out_md = "quintuple_academy_tts_batch/manifests/MASTER-AUDIO-NAMING-DICTIONARY.md"
+with open(out_md, "w", encoding="utf-8") as f:
     f.write("\n".join(md_lines) + "\n")
 
-print("Generated MASTER-AUDIO-NAMING-DICTIONARY.md successfully.")
-
+print(f"Generated {out_md} successfully.")
