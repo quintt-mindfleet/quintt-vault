@@ -11,7 +11,7 @@ target_tool: Edge-TTS
 recommended_voice: te-IN-ShrutiNeural (Female) / te-IN-MohanNeural (Male)
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 12, Lesson 3
-source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21
 ---

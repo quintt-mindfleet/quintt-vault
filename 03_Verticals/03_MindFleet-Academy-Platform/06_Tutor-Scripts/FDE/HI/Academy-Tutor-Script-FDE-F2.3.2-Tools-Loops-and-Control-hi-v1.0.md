@@ -9,7 +9,7 @@ version: v1.0
 status: draft
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F2, Unit 5, Lesson 2
-source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---

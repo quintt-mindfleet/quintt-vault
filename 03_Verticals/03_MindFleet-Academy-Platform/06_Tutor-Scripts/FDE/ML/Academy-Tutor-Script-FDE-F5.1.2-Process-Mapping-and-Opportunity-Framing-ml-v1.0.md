@@ -9,7 +9,7 @@ version: v1.0
 status: approved
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F5, Unit 10, Lesson 2
-source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md
 translation_of: Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-11-21

@@ -4,8 +4,8 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.2
-generated: 2026-11-23 22:00
-file_count: 1706
+generated: 2026-11-23 22:11
+file_count: 1707
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,13 +15,13 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-11-23 22:00  ·  **Files:** 1706  ·  **Generator:** v1.2
+**Generated:** 2026-11-23 22:11  ·  **Files:** 1707  ·  **Generator:** v1.2
 
-**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `Specified` 4 · `active` 31 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 191 · `approved / implementation in progress` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 4 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `closed-verified` 1 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `definitive-live-hardening-mismatch` 1 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 278 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `in-flight` 2 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 482 · `living-production-record` 1 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 245 · `locked (operational doctrine v1.0)` 1 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `open` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready` 2 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 15 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 304
+**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `Specified` 4 · `active` 31 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 191 · `approved / implementation in progress` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 4 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `closed-verified` 1 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `definitive-live-hardening-mismatch` 1 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 278 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `in-flight` 2 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 482 · `living-production-record` 1 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 246 · `locked (operational doctrine v1.0)` 1 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `open` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready` 2 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 15 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 304
 
-**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 9 · `assessment-bank` 5 · `assessment-rubric` 2 · `audit` 23 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-guide` 2 · `build-packet` 37 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canon-chapter` 100 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `capstone-brief` 1 · `chapter` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 2 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 27 · `decision-log-entry` 1 · `decision-packet` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `delivery-guide` 19 · `design-contract` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 16 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `handoff` 2 · `index` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `learner-pack-manifest` 1 · `legal-instrument` 4 · `map-of-content` 4 · `marketing-content` 1 · `operating-protocol` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `ops-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 16 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `project-tracking` 4 · `proposal` 2 · `protocol` 4 · `recon-report` 3 · `reconnaissance` 2 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `schema-contract` 1 · `session-recap` 80 · `session-summary` 4 · `sop` 15 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strand-register` 5 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 15 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 14 · `vertical-intelligence-brief` 21 · `vertical-kb` 345 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 563
+**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 9 · `assessment-bank` 5 · `assessment-rubric` 2 · `audit` 23 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-guide` 2 · `build-packet` 37 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canon-chapter` 100 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `capstone-brief` 1 · `chapter` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 2 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 28 · `decision-log-entry` 1 · `decision-packet` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `delivery-guide` 19 · `design-contract` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 16 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `handoff` 2 · `index` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `learner-pack-manifest` 1 · `legal-instrument` 4 · `map-of-content` 4 · `marketing-content` 1 · `operating-protocol` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `ops-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 16 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `project-tracking` 4 · `proposal` 2 · `protocol` 4 · `recon-report` 3 · `reconnaissance` 2 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `schema-contract` 1 · `session-recap` 80 · `session-summary` 4 · `sop` 15 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strand-register` 5 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 15 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 14 · `vertical-intelligence-brief` 21 · `vertical-kb` 345 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 563
 
-**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 159 · `non-canonical-type` 331  ·  (+323 parked Academy violations, out of scope)
+**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 152 · `non-canonical-type` 237  ·  (+424 parked Academy violations, out of scope)
 
 **Frontmatter exceptions:** 280 (flagged inline below and listed in the Exceptions section)
 
@@ -190,7 +190,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Edu-OS-Frontend-Packet-3-Local-Run-Hardening-2026-08-25.md | — | — | — | — | — | malformed-fence |
 | Edu-OS-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | INDEX-Edu-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
-| INDEX-FDE-Programme-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| INDEX-FDE-Programme-Engineering.md | product-index | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
 | INDEX-Logistics-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
 | Academy-Auth-Migration-Plan-Cognito-v1.0.md | plan | superseded-for-current-delivery | v1.4 | 2026-11-13 | Hybrid IP | non-canonical-status |
 | Academy-Frontend-Completion-Plan-v1.0.md | plan | superseded-for-current-delivery | v1.2 | 2026-11-13 | Hybrid IP | non-canonical-status |
@@ -1256,86 +1256,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Chapter-Template-T2-Delivery.md | delivery-guide | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
 | Chapter-Template-Tier1.md | canon-chapter | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
 | Chapter-Template-Tier2.md | tier-2-expansion | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Academy-Pilot-Readiness-Blueprint-v1.0.md | plan | draft | v1.0 | 2026-10-30 | Hybrid IP |  |
-| Academy-Platform-Master-KB-v1.0.md | vertical-kb | living | v1.0.1 | 2026-06-02 | Hybrid IP |  |
-| MindFleet-Academy-Platform-Blueprint.md | — | Foundation document — seed for the dedicated platform project | v1.0 | — | — | non-canonical-status |
-| academy-platform-research-report-v1.0.md | — | — | — | — | — | no-frontmatter |
-| curriculum-source-map-v1.0.md | map-of-content | draft | v1.0 | 2026-10-10 | Hybrid IP |  |
-| pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| pharma-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| logistics-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| logistics-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| collections-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| collections-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| clinic-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| clinic-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
-| Edu-OS-Commercial-Narrative-and-Proposal-Execution-Register-v0.1.md | vertical-kb | living | v0.4 | 2026-07-09 | Internal — Authoritative |  |
-| Edu-OS-PMO-and-Master-Index-v0.1.md | vertical-kb | living | v0.75 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Glossary-and-Canonical-Terminology-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Product-Definition-and-Vision-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-21 | Hybrid IP |  |
-| Edu-OS-Scope-and-Build-Status-Map-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Hybrid IP |  |
-| Edu-OS-SPEC-P001-Assessment-and-Remediation-v0.1.md | vertical-kb | locked | v0.3.3 | 2026-07-02 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-07-02 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1.md | vertical-kb | locked | v0.1.3 | 2026-07-02 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-SPEC-P010-Master-Orchestrator-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0.md | vertical-adr | locked | v1.0.2 | 2026-06-20 | Hybrid IP |  |
-| Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1.md | vertical-adr | locked | v0.5 | 2026-07-06 | Hybrid IP |  |
-| Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1.md | vertical-adr | locked | v1.0 | 2026-06-20 | Internal — Authoritative |  |
-| Edu-OS-ADR-P004-B2C-Surface-Excision-v0.1.md | vertical-adr | locked | v0.3 | 2026-06-24 | Hybrid IP |  |
-| Edu-OS-ADR-P005-Institution-Provisioning-and-Student-Identity-v0.1.md | vertical-adr | locked | v0.1 | 2026-06-28 | Internal — Authoritative |  |
-| Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1.md | vertical-adr | living | v0.2 | 2026-07-10 | Internal — Authoritative |  |
-| Edu-OS-8-Layer-Mapping-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-AI-RAG-Tutor-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Data-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Governance-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-System-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Consolidated-Schema-and-ERD-v0.1.md | vertical-kb | locked | v0.1.2 | 2026-06-30 | Internal — Authoritative |  |
-| Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
-| Edu-OS-Permitted-Comprehension-Signal-Catalogue-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-25 | Internal — Authoritative |  |
-| Edu-OS-RLS-Policy-Design-v0.1.md | vertical-kb | locked | v0.1.2 | 2026-06-30 | Internal — Authoritative |  |
-| Edu-OS-Contract-Registry-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
-| Edu-OS-Audit-Observability-and-Risk-Governance-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Consent-and-Guardian-Authorization-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Build-Sequencing-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.1 | 2026-08-25 | Internal — Authoritative Execution Plan |  |
-| Edu-OS-Environment-Config-Deployment-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
-| Edu-OS-Fresh-Build-Guide-v0.1.md | vertical-kb | locked | v0.1.3 | 2026-06-30 | Internal — Authoritative |  |
-| Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1.md | vertical-kb | living | v0.3 | 2026-08-25 | Internal — Authoritative |  |
-| Edu-OS-Frontend-Experiential-Design-Invariants-v0.1.md | vertical-kb | locked | v0.1 | 2026-07-01 | Internal — Authoritative |  |
-| Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.3 | 2026-08-25 | Internal — Authoritative Execution Plan |  |
-| Edu-OS-Lessons-Learned-Register-v0.1.md | vertical-kb | living | v0.17 | 2026-06-29 | Internal — Authoritative |  |
-| Edu-OS-R34-Curriculum-Structured-Format-and-Ingestion-v0.1.md | vertical-kb | locked | v1.0.1 | 2026-06-30 | Internal — Authoritative |  |
-| Edu-OS-Refactor-Plan-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
-| Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md | vertical-kb | living | v1.34 | 2026-08-26 | Internal — Authoritative |  |
-| Edu-OS-Business-Model-and-Path-to-100Cr-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Commercial-Risk-Register-v0.1.md | vertical-kb | living | v0.1 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Competitive-and-Category-Position-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-GTM-and-Procurement-Pathway-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Pricing-Model-and-Packaging-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Support-Implementation-and-SLA-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Unit-Economics-and-COGS-Model-v0.1.md | vertical-kb | living | v0.3 | 2026-07-10 | Internal — Authoritative |  |
-| Website-AS-IS-Audit-S-62.md | website-audit | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
-| Website-Canonical-Facts-Layer-S-63.md | website-canonical-facts | locked | v1.4 (H2-REV — Academy is not VOID, supersedes H2; routing unchanged) | 2026-08-11 | — | non-canonical-type |
-| Website-Site-IA-and-PMO-S-63.md | website-site-pmo | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
-| TN-Education-Fact-Base-and-Exam-Premise-Correction-S-64.md | website-fact-base | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
-| Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Evidence-Pack-Index-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Minister-Proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Objection-Handbook-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
-| Edu-OS-Positioning-and-Narrative-Spine-v0.1.md | vertical-kb | living | v0.3 | 2026-07-11 | Internal — Authoritative |  |
-| Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | — | — | — | — | — | no-frontmatter |
-| Edu OS Deep Research Vault — 12 Files (2025–2026).md | — | — | — | — | — | no-frontmatter |
-| edu-os-developer-integration-spec.md | — | — | — | — | — | no-frontmatter |
-| edu-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | superseded | — | — | Hybrid IP | non-canonical-type; missing-version |
-| edu-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 | F1.1.1_Python-as-an-Integration-Language.md | canon-chapter | draft | v1.0 | 2026-11-13 | internal | non-canonical-type |
 | F1.1.2_TypeScript-and-JSON-Contracts.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
 | F1.1.3_Git-Tests-and-Repeatability.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
@@ -1433,6 +1353,86 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | F3-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
 | F4-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
 | F5-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
+| Academy-Pilot-Readiness-Blueprint-v1.0.md | plan | draft | v1.0 | 2026-10-30 | Hybrid IP |  |
+| Academy-Platform-Master-KB-v1.0.md | vertical-kb | living | v1.0.1 | 2026-06-02 | Hybrid IP |  |
+| MindFleet-Academy-Platform-Blueprint.md | — | Foundation document — seed for the dedicated platform project | v1.0 | — | — | non-canonical-status |
+| academy-platform-research-report-v1.0.md | — | — | — | — | — | no-frontmatter |
+| curriculum-source-map-v1.0.md | map-of-content | draft | v1.0 | 2026-10-10 | Hybrid IP |  |
+| pharma-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| pharma-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| logistics-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| logistics-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| collections-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| collections-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| clinic-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| clinic-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
+| Edu-OS-Commercial-Narrative-and-Proposal-Execution-Register-v0.1.md | vertical-kb | living | v0.4 | 2026-07-09 | Internal — Authoritative |  |
+| Edu-OS-PMO-and-Master-Index-v0.1.md | vertical-kb | living | v0.75 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Glossary-and-Canonical-Terminology-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Product-Definition-and-Vision-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-21 | Hybrid IP |  |
+| Edu-OS-Scope-and-Build-Status-Map-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Hybrid IP |  |
+| Edu-OS-SPEC-P001-Assessment-and-Remediation-v0.1.md | vertical-kb | locked | v0.3.3 | 2026-07-02 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P002-Tutor-Retrieval-Corpus-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-07-02 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P003-Learning-Experience-and-Progression-v0.1.md | vertical-kb | locked | v0.1.3 | 2026-07-02 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P004-Gamification-Viva-Capstone-Anti-Piracy-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P005-Parent-Teacher-Alerts-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P006-Faculty-Operations-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P007-Institutional-Compliance-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P008-Management-Decision-Intelligence-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P009-Admissions-and-Student-Lifecycle-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-SPEC-P010-Master-Orchestrator-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-ADR-P001-Data-Governance-and-Fiduciary-v1.0.md | vertical-adr | locked | v1.0.2 | 2026-06-20 | Hybrid IP |  |
+| Edu-OS-ADR-P002-Tenancy-and-Role-Model-v0.1.md | vertical-adr | locked | v0.5 | 2026-07-06 | Hybrid IP |  |
+| Edu-OS-ADR-P003-Coordination-and-Master-Orchestrator-v0.1.md | vertical-adr | locked | v1.0 | 2026-06-20 | Internal — Authoritative |  |
+| Edu-OS-ADR-P004-B2C-Surface-Excision-v0.1.md | vertical-adr | locked | v0.3 | 2026-06-24 | Hybrid IP |  |
+| Edu-OS-ADR-P005-Institution-Provisioning-and-Student-Identity-v0.1.md | vertical-adr | locked | v0.1 | 2026-06-28 | Internal — Authoritative |  |
+| Edu-OS-ADR-P006-Deployment-Topologies-and-Custody-v0.1.md | vertical-adr | living | v0.2 | 2026-07-10 | Internal — Authoritative |  |
+| Edu-OS-8-Layer-Mapping-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-AI-RAG-Tutor-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Data-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Governance-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-System-Architecture-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Consolidated-Schema-and-ERD-v0.1.md | vertical-kb | locked | v0.1.2 | 2026-06-30 | Internal — Authoritative |  |
+| Edu-OS-Migration-and-Drift-Reconciliation-Plan-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
+| Edu-OS-Permitted-Comprehension-Signal-Catalogue-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-25 | Internal — Authoritative |  |
+| Edu-OS-RLS-Policy-Design-v0.1.md | vertical-kb | locked | v0.1.2 | 2026-06-30 | Internal — Authoritative |  |
+| Edu-OS-Contract-Registry-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
+| Edu-OS-Audit-Observability-and-Risk-Governance-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Consent-and-Guardian-Authorization-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Build-Sequencing-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Curriculum-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.1 | 2026-08-25 | Internal — Authoritative Execution Plan |  |
+| Edu-OS-Environment-Config-Deployment-v0.1.md | vertical-kb | locked | v0.1 | 2026-06-21 | Internal — Authoritative |  |
+| Edu-OS-Fresh-Build-Guide-v0.1.md | vertical-kb | locked | v0.1.3 | 2026-06-30 | Internal — Authoritative |  |
+| Edu-OS-Frontend-Design-and-Spec-Inventory-v0.1.md | vertical-kb | living | v0.3 | 2026-08-25 | Internal — Authoritative |  |
+| Edu-OS-Frontend-Experiential-Design-Invariants-v0.1.md | vertical-kb | locked | v0.1 | 2026-07-01 | Internal — Authoritative |  |
+| Edu-OS-Frontend-Rebuild-Decision-and-Implementation-Plan-v0.1.md | vertical-kb | living | v0.3 | 2026-08-25 | Internal — Authoritative Execution Plan |  |
+| Edu-OS-Lessons-Learned-Register-v0.1.md | vertical-kb | living | v0.17 | 2026-06-29 | Internal — Authoritative |  |
+| Edu-OS-R34-Curriculum-Structured-Format-and-Ingestion-v0.1.md | vertical-kb | locked | v1.0.1 | 2026-06-30 | Internal — Authoritative |  |
+| Edu-OS-Refactor-Plan-v0.1.md | vertical-kb | locked | v0.1.1 | 2026-06-24 | Internal — Authoritative |  |
+| Edu-OS-Tech-PMO-and-Execution-Register-v0.1.md | vertical-kb | living | v1.34 | 2026-08-26 | Internal — Authoritative |  |
+| Edu-OS-Business-Model-and-Path-to-100Cr-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Commercial-Risk-Register-v0.1.md | vertical-kb | living | v0.1 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Competitive-and-Category-Position-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-GTM-and-Procurement-Pathway-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Pricing-Model-and-Packaging-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Sales-Motion-and-Proof-Ladder-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Support-Implementation-and-SLA-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Unit-Economics-and-COGS-Model-v0.1.md | vertical-kb | living | v0.3 | 2026-07-10 | Internal — Authoritative |  |
+| Website-AS-IS-Audit-S-62.md | website-audit | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
+| Website-Canonical-Facts-Layer-S-63.md | website-canonical-facts | locked | v1.4 (H2-REV — Academy is not VOID, supersedes H2; routing unchanged) | 2026-08-11 | — | non-canonical-type |
+| Website-Site-IA-and-PMO-S-63.md | website-site-pmo | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
+| TN-Education-Fact-Base-and-Exam-Premise-Correction-S-64.md | website-fact-base | locked | — | 2026-07-11 | — | non-canonical-type; missing-version |
+| Edu-OS-Enterprise-Narrative-and-Investment-Thesis-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Evidence-Pack-Index-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Message-Architecture-and-Two-Register-Doctrine-v0.1.md | vertical-kb | living | v0.2 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Minister-Proposal-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Objection-Handbook-v0.1.md | vertical-kb | draft | v0.1 | 2026-07-11 | Internal — Authoritative |  |
+| Edu-OS-Positioning-and-Narrative-Spine-v0.1.md | vertical-kb | living | v0.3 | 2026-07-11 | Internal — Authoritative |  |
+| Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | — | — | — | — | — | no-frontmatter |
+| Edu OS Deep Research Vault — 12 Files (2025–2026).md | — | — | — | — | — | no-frontmatter |
+| edu-os-developer-integration-spec.md | — | — | — | — | — | no-frontmatter |
+| edu-os-vertical-intelligence-brief-v1.0.md | vertical-intelligence-brief | superseded | — | — | Hybrid IP | non-canonical-type; missing-version |
+| edu-os-website-content-spec-v1.0.md | website-content-spec | locked | — | — | Hybrid IP | non-canonical-type; missing-version |
 
 ## 04_Personas
 
@@ -1648,7 +1648,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md | — | — | — | — | — | yaml-error: while scanning a quoted scalar |
 | Quintuple-Academy-Founder-Production-Release-Plan-Draft-v1.0.md | production-release-plan | blocked-draft | v1.0 | 2026-11-13 | Hybrid IP — restricted operational planning | non-canonical-status; non-canonical-type |
 | Quintuple-Academy-OpenCode-Source-Attested-Artifact-Handoff-v1.0.md | operational-handoff | authorised-source-artifact-preparation | v1.0 | 2026-11-13 | Hybrid IP — restricted operational handoff | non-canonical-status; non-canonical-type |
-| vault-renaming-and-organisation-plan-v1.0.md | plan | living | v1.1 | 2026-11-13 | Hybrid IP |  |
+| vault-renaming-and-organisation-plan-v1.0.md | plan | living | v1.2 | 2026-11-13 | Hybrid IP |  |
 | Assessment-Integrity-Research-2026-06.md | — | — | — | — | — | no-frontmatter |
 | Persona-Stratum-Recon-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Stage-H.0-P1-018-Upstream-Recon-2026-05-28.md | audit | generated | — | — | Hybrid IP |  |
@@ -1762,6 +1762,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Trainer-Contractor-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | Trainer-Employment-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | University-Curriculum-Synopsis-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| quintuple-academy-legacy-legal-and-gtm-retirement-v1.0.md | decision-log | locked | v1.0 | 2026-11-13 | Hybrid IP |  |
 | vault-master-architecture-v1.0-superseded-2026-05-27.md | canonical-document | superseded | v1.0 | 2026-05-20 | Internal — Authoritative |  |
 | Vault-Master-Architecture-v1.1-superseded-2026-06-01.md | canonical-document | superseded | v1.1 | 2026-05-27 | Internal — Authoritative |  |
 
@@ -1968,100 +1969,6 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 03_Verticals/08_Edu-OS/09_Website-Dev/04_Fact-Base/TN-Education-Fact-Base-and-Exam-Premise-Correction-S-64.md | non-canonical-type; missing-version |
 | 03_Verticals/08_Edu-OS/edu-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
 | 03_Verticals/08_Edu-OS/edu-os-website-content-spec-v1.0.md | non-canonical-type; missing-version |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.1_Python-as-an-Integration-Language.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.2_TypeScript-and-JSON-Contracts.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.3_Git-Tests-and-Repeatability.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.1_HTTP-Service-Basics.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.2_Async-and-Production-Hygiene.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.3_Model-Internals-and-Selection.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.1_Specifying-the-Task.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.2_Examples-and-Context.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.1.3_Structured-Outputs-and-Rationale.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.2.1_Ingestion-and-Chunking.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.2.2_Embeddings-and-Retrieval.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.2.3_Grounded-Generation-and-Citations.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.1_Retrieval-Quality-and-Reranking.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F2-Applied-AI-and-Agentic-Systems/F2.3.3_ReAct-Multi-Agent-and-MCP.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.1_Integration-Patterns.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.2_Reliability-and-Contracts.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.1.3_Identity-and-Authorization.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.1_Boundaries-and-Deployment-Shape.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.2_Cloud-Landing-Zones-and-Containers.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F3-Enterprise-Integration-and-Architecture/F3.2.3_Infrastructure-as-Code-and-Resilience.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.1_Evaluation-Starts-with-Intended-Use.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.2_RAG-and-Agent-Evaluation.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.1.3_Security-Privacy-and-Compliance.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.1_Logs-Metrics-and-Traces.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.2_Continuous-Delivery-and-Release-Gates.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F4-Evaluation-Safety-and-Observability/F4.2.3_Incident-Response.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.1_Interview-for-Workflow-Evidence.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.1.3_Success-Criteria-and-Scope.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.1_Audience-Specific-Communication.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.2_Scope-Objections-and-Change-Control.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.2.3_Value-Realization.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.1_Validating-the-Integrated-System.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.2_Demonstration-and-Executive-Narrative.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/01_Canon/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/F1-Mastery-Bank-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/F2-Mastery-Bank-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/F3-Mastery-Bank-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/F4-Mastery-Bank-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Assessment-Bank/F5-Mastery-Bank-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Faculty-Protocol/FDE-Exception-Protocol-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Rubrics/FDE-Capstone-Rubric-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Apparatus/Rubrics/FDE-Viva-Rubric-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-B5-engine-handoff-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-B5-fde-enrollment-payments-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-B6-fde-onboarding-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C1-s3-voiceover-bucket-runbook-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C3-tts-gpu-launch-runbook-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/03_Capstone/FDE-Capstone-Brief-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/05_Assessment-Pack/_schema-v1.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.1.1_Python-as-an-Integration-Language.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.1.2_TypeScript-and-JSON-Contracts.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.1.3_Git-Tests-and-Repeatability.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.2.1_HTTP-Service-Basics.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.2.2_Async-and-Production-Hygiene.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F1-Foundations-and-Core-Engineering/F1.2.3_Model-Internals-and-Selection.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.1.1_Specifying-the-Task.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.1.2_Examples-and-Context.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.1.3_Structured-Outputs-and-Rationale.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.2.1_Ingestion-and-Chunking.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.2.2_Embeddings-and-Retrieval.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.2.3_Grounded-Generation-and-Citations.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.3.1_Retrieval-Quality-and-Reranking.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.3.2_Tools-Loops-and-Control.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F2-Applied-AI-and-Agentic-Systems/F2.3.3_ReAct-Multi-Agent-and-MCP.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.1.1_Integration-Patterns.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.1.2_Reliability-and-Contracts.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.1.3_Identity-and-Authorization.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.2.1_Boundaries-and-Deployment-Shape.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.2.2_Cloud-Landing-Zones-and-Containers.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F3-Enterprise-Integration-and-Architecture/F3.2.3_Infrastructure-as-Code-and-Resilience.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.1.1_Evaluation-Starts-with-Intended-Use.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.1.2_RAG-and-Agent-Evaluation.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.1.3_Security-Privacy-and-Compliance.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.2.1_Logs-Metrics-and-Traces.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.2.2_Continuous-Delivery-and-Release-Gates.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F4-Evaluation-Safety-and-Observability/F4.2.3_Incident-Response.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.1.1_Interview-for-Workflow-Evidence.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.1.2_Process-Mapping-and-Opportunity-Framing.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.1.3_Success-Criteria-and-Scope.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.2.1_Audience-Specific-Communication.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.2.2_Scope-Objections-and-Change-Control.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.2.3_Value-Realization.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.3.1_Validating-the-Integrated-System.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.3.2_Demonstration-and-Executive-Narrative.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/F5-Consulting-and-Customer-Delivery/F5.3.3_Handover-and-Retrospective.pack.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/_Learner-Pack-Manifest-v1.0.md | non-canonical-status; non-canonical-type |
-| 03_Verticals/09_FDE-Programme/_system/Strand-Registers/F1-Strand-Register-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/_system/Strand-Registers/F2-Strand-Register-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/_system/Strand-Registers/F3-Strand-Register-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/_system/Strand-Registers/F4-Strand-Register-v1.0.md | non-canonical-type |
-| 03_Verticals/09_FDE-Programme/_system/Strand-Registers/F5-Strand-Register-v1.0.md | non-canonical-type |
 | 06_Research/03_Vertical-Intelligence/Agri/Source-Research/agri-os-deep-research-report-v1.0.md | non-canonical-type; missing-version |
 | 06_Research/03_Vertical-Intelligence/Agri/agri-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
 | 06_Research/03_Vertical-Intelligence/Clinic/Source-Research/clinic-os-deep-research-report-v1.0.md | non-canonical-type; missing-version |
@@ -2404,11 +2311,11 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
 | 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
 | 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
+| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
 | 03_Verticals/03_MindFleet-Academy-Platform/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |
-| 03_Verticals/09_FDE-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/Artificial Intelligence Management System-research-report.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-015 — THE INDIAAI MISSION.md | no-frontmatter |
 | 06_Research/03_Vertical-Intelligence/Academy/Source-Research/_superseded/CC-022 — Comparative Governance Approaches of Frontier AI Vendors.md | no-frontmatter |

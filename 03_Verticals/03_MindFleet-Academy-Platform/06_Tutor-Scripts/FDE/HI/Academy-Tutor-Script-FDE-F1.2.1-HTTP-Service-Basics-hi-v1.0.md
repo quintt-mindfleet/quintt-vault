@@ -9,7 +9,7 @@ version: v1.0
 status: draft
 tutor_style: conversational
 source_content: FDE Programme Canon, Strand F1, Unit 2, Lesson 1
-source_vault: 03_Verticals/09_FDE-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.1_HTTP-Service-Basics.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon/F1-Foundations-and-Core-Engineering/F1.2.1_HTTP-Service-Basics.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2)
 created: 2026-10-29
 ---

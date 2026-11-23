@@ -29,7 +29,7 @@ This package is produced under strict operational constraints defined in `07_Ope
 | `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md` | Model Authority | Selected model family: Indic-Speak / AI4Bharat Indic Parler-TTS. Apache-2.0 license. 22+ languages, named-speaker consistency. |
 | `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md` | Voiceover Product Authority | Pre-generated lesson audio, available 24/7 with no GPU at playback time. Teaching scripts, branching alternatives (`script`, `alt:analogy`, `alt:eli5`, `alt:examples`), common time-based greetings and closings. |
 | `03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/INDEX-Tutor-Scripts.md` | Script Authority | 25 lessons across Tier 1 (10) and Tier 2 (15). Complete in English; Tier 1 Tamil translations pending rollout. |
-| `03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md` | Integration Reference Only | Downstream schema mapping: `lesson_id`, `language`, `segment`, `audio_key`, `duration_ms`, `model_id`, `script_sha256`. |
+| `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Programme-Blueprint/build-packets/BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md` | Integration Reference Only | Downstream schema mapping: `lesson_id`, `language`, `segment`, `audio_key`, `duration_ms`, `model_id`, `script_sha256`. |
 
 ---
 
