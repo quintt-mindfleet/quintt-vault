@@ -347,8 +347,8 @@ def generate_script_file_te(src_filepath, output_filepath):
 def main():
     print("Starting full generation for Telugu...")
 
-    ag_src = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/*.md"))
-    fde_src = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/TA/*.md"))
+    ag_src = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/*.md"))
+    fde_src = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/TA/*.md"))
 
     print(f"Found {len(ag_src)} AG source scripts, {len(fde_src)} FDE source scripts.")
 
@@ -357,7 +357,7 @@ def main():
     for src_f in ag_src:
         basename = os.path.basename(src_f)
         te_name = basename.replace("-ta-", "-te-")
-        te_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE", te_name)
+        te_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE", te_name)
         generate_script_file_te(src_f, te_path)
         count += 1
 
@@ -365,7 +365,7 @@ def main():
     for src_f in fde_src:
         basename = os.path.basename(src_f)
         te_name = basename.replace("-ta-", "-te-")
-        te_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/TE", te_name)
+        te_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/TE", te_name)
         generate_script_file_te(src_f, te_path)
         count += 1
 

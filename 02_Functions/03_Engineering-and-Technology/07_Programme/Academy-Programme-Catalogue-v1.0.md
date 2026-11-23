@@ -28,7 +28,7 @@ tags: [academy, programme-catalogue, roadmap, pmo, aws, tutor, tts, rds, fly]
 
 ## 1. What this document is
 
-A programme catalogue: what the Academy offers, what state each programme is in, how the platform is hosted, and the sequence in which the remaining work ships. The vertical documents (`03_Verticals/03_MindFleet-Academy-Platform/`) say what the product **is**; this document and the function documents say what we are doing about it now. Where they disagree, the function documents win for delivery, and the vertical remains authoritative for the product.
+A programme catalogue: what the Academy offers, what state each programme is in, how the platform is hosted, and the sequence in which the remaining work ships. The vertical documents (`03_Verticals/02_Academy/`) say what the product **is**; this document and the function documents say what we are doing about it now. Where they disagree, the function documents win for delivery, and the vertical remains authoritative for the product.
 
 ## 2. Programmes
 

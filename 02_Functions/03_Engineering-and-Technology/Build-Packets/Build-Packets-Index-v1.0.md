@@ -145,7 +145,7 @@ The order is a dependency order, not a priority order. The frontend is the most 
 
 ## What this directory is not
 
-- It is not a specification store. Specifications live in `03_Verticals/03_MindFleet-Academy-Platform/`. A packet cites them; it does not replace them.
+- It is not a specification store. Specifications live in `03_Verticals/02_Academy/`. A packet cites them; it does not replace them.
 - It is not a status board. Status lives only in `academy-platform-completion-tracker.md`.
 - It is not a place for credentials, transcripts containing credentials, or environment values.
 

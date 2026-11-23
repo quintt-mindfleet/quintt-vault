@@ -294,8 +294,8 @@ def improvise_file(filepath):
 
 def main():
     print("Starting English acoustic improvisation...")
-    ag_files = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/*.md"))
-    fde_files = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/EN/*.md"))
+    ag_files = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/*.md"))
+    fde_files = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/EN/*.md"))
     all_files = ag_files + fde_files
 
     print(f"Total English scripts to improvise: {len(all_files)}")

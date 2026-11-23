@@ -84,7 +84,7 @@ So Amethyst, Verdant and Crimson each have a usable darker step for text and for
 
 `Design-System.md` v0.3 contains `#F5F6F7`, `#2B2E33`, `#E6A520`, `#5DA87A`, `#C74D4D` and the darker steps — but **`#9B6FC4` (Amethyst 500) and `#3B82F6` (signal blue) appear nowhere**. The brand primary is not in the design system.
 
-> **Note on where this is recorded:** `03_Verticals/03_MindFleet-Academy-Platform/` is read-only per `AGENTS.md`. The correction to `Design-System.md` is specified here, in `02_Functions/`, and lands as a frontend change rather than a vertical-doc edit.
+> **Note on where this is recorded:** `03_Verticals/02_Academy/` is read-only per `AGENTS.md`. The correction to `Design-System.md` is specified here, in `02_Functions/`, and lands as a frontend change rather than a vertical-doc edit.
 
 ### What this means for the screen in the screenshot
 

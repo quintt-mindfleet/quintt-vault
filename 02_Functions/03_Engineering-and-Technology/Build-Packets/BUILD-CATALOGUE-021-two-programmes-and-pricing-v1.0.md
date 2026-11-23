@@ -494,7 +494,7 @@ Every lesson: click → enrolment screen.
 
 ## PART E — FDE syllabus data (static, from the vault)
 
-**Source: `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon` — 36 `canon-chapter` files, `total_minutes` summing to exactly `7200` (120 hours).**
+**Source: `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon` — 36 `canon-chapter` files, `total_minutes` summing to exactly `7200` (120 hours).**
 
 ```json
 {

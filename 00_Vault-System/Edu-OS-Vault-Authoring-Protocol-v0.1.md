@@ -66,7 +66,7 @@ Per the Vertical × Function → Persona model:
 - Edu OS vertical design (the five-persona architecture, Edu OS specs) →
   `03_Verticals/08_Edu-OS/`, with internal substructure as needed.
 - Phase-1 platform specs (the existing Academy-Platform build) →
-  `03_Verticals/03_MindFleet-Academy-Platform/`.
+  `03_Verticals/02_Academy/`.
 - Function-level decisions → `02_Functions/{function}/`.
 
 The top-level 11-folder hierarchy is invariant. New substructure exists only *within* a vertical.

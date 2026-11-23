@@ -66,7 +66,7 @@ content (HR, Finance, Legal, PMO, personas).
 
 Platform-wide ADRs govern inference-model portability, vector store choice, RAG
 pipeline design, repo topology, assessment integrity, and API-contract discipline
-(`03_Verticals/03_MindFleet-Academy-Platform/03_ADR/`, 6 ADRs).
+(`03_Verticals/02_Academy/03_ADR/`, 6 ADRs).
 
 ## Technical Documentation Corpus
 
@@ -86,7 +86,7 @@ and requires no vertical-parity migration:
 
 **Total: 34 documents** (excluding the 10 HTML prototypes under
 `05_Design/Prototypes/`, which are UI mockups, not documentation). Note this is
-separate from `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/` (132 files), which is curriculum
+separate from `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/` (132 files), which is curriculum
 canon — student-facing course content — not engineering scope.
 
 Live-operation state is tracked separately from architecture in

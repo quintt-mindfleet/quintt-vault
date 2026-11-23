@@ -153,7 +153,7 @@ The Founder retains **canonical research authority** — doctrine, domain scope,
 
 The Research function at lock date has exactly one canonical artefact in the vault:
 
-- [[Edu-OS-Reconnaissance-Methodology]] — locked v1.0 (May 2026); currently in `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/`; **pending migration** to `06_Research/05_Edu-OS-Reconnaissance/` under canonical researchpod ownership. The methodology is operational regardless of current physical location; migration is a §6 P0 housekeeping item.
+- [[Edu-OS-Reconnaissance-Methodology]] — locked v1.0 (May 2026); currently in `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/`; **pending migration** to `06_Research/05_Edu-OS-Reconnaissance/` under canonical researchpod ownership. The methodology is operational regardless of current physical location; migration is a §6 P0 housekeeping item.
 
 What does **not** yet exist:
 

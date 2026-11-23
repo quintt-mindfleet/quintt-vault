@@ -1,6 +1,6 @@
 import os, glob, re, json
 
-BASE_VAULT = "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts"
+BASE_VAULT = "03_Verticals/02_Academy/06_Tutor-Scripts"
 
 main_pat = re.compile(
     r"^##\s+(?:.*(?:MAIN SCRIPT|స్క్రిప్ట్|ಸ್ಕ್ರಿಪ್ಟ್|முதன்மை உரை|முக்கிய ஸ்கிரிப்ட்|मुख्य स्क्रिप्ट|मुख्य स्प्ट).*)",
@@ -166,7 +166,7 @@ for cue_slug, cue_label, cue_text in COMMON_CUES:
         fn = f"common-{lang}-{cue_slug}.mp3"
         fldr = f"audio/common/{lang}"
         sub_fldr = fldr.replace("audio/", "", 1)
-        source_p = f"03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/Common/{lang.upper()}/Academy-Tutor-Script-COMMON-Cues-and-Closings-{lang}-v1.0.md"
+        source_p = f"03_Verticals/02_Academy/06_Tutor-Scripts/Common/{lang.upper()}/Academy-Tutor-Script-COMMON-Cues-and-Closings-{lang}-v1.0.md"
         all_entries.append({
             "program": "Common Reusable Assets",
             "lesson_id": "COMMON",

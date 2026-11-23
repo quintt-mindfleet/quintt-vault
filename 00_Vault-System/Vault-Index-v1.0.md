@@ -4,7 +4,7 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.2
-generated: 2026-11-23 22:11
+generated: 2026-11-23 22:20
 file_count: 1707
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
@@ -15,7 +15,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-11-23 22:11  ·  **Files:** 1707  ·  **Generator:** v1.2
+**Generated:** 2026-11-23 22:20  ·  **Files:** 1707  ·  **Generator:** v1.2
 
 **By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `Specified` 4 · `active` 31 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 191 · `approved / implementation in progress` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 4 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `closed-verified` 1 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `definitive-live-hardening-mismatch` 1 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 278 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `in-flight` 2 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 482 · `living-production-record` 1 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 246 · `locked (operational doctrine v1.0)` 1 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `open` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready` 2 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 15 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 304
 
@@ -1648,7 +1648,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md | — | — | — | — | — | yaml-error: while scanning a quoted scalar |
 | Quintuple-Academy-Founder-Production-Release-Plan-Draft-v1.0.md | production-release-plan | blocked-draft | v1.0 | 2026-11-13 | Hybrid IP — restricted operational planning | non-canonical-status; non-canonical-type |
 | Quintuple-Academy-OpenCode-Source-Attested-Artifact-Handoff-v1.0.md | operational-handoff | authorised-source-artifact-preparation | v1.0 | 2026-11-13 | Hybrid IP — restricted operational handoff | non-canonical-status; non-canonical-type |
-| vault-renaming-and-organisation-plan-v1.0.md | plan | living | v1.2 | 2026-11-13 | Hybrid IP |  |
+| vault-renaming-and-organisation-plan-v1.0.md | plan | living | v1.3 | 2026-11-13 | Hybrid IP |  |
 | Assessment-Integrity-Research-2026-06.md | — | — | — | — | — | no-frontmatter |
 | Persona-Stratum-Recon-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Stage-H.0-P1-018-Upstream-Recon-2026-05-28.md | audit | generated | — | — | Hybrid IP |  |
@@ -2117,202 +2117,202 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | yaml-error: mapping values are not allowed here |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S04_Data-Foundation.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S06_AI-Governance-Lifecycle.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s05-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s06-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s10-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/academy-platform-research-report-v1.0.md | no-frontmatter |
+| 03_Verticals/02_Academy/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S04_Data-Foundation.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S06_AI-Governance-Lifecycle.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s05-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s06-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s10-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
+| 03_Verticals/02_Academy/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |

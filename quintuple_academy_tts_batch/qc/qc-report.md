@@ -4,8 +4,8 @@
 **Date:** 2026-11-16  
 **Status:** Complete — Audited for Technical Preview and Approved Batch Production Slice  
 **Governing Documents:**  
-- `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md`  
-- `03_Verticals/03_MindFleet-Academy-Platform/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md`  
+- `03_Verticals/02_Academy/03_ADR/Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md`
+- `03_Verticals/02_Academy/03_ADR/Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md`
 - `03_Verticals/09_FDE-Programme/02_Programme-Blueprint/build-packets/BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md`  
 
 ---

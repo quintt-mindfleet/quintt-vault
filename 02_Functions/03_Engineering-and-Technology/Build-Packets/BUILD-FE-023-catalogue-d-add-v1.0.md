@@ -51,7 +51,7 @@ any checkout, payment, coupon, or pricing module
 
 ## The content, and where every number comes from
 
-**Source:** `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon` — **36 `canon-chapter` files across 5 strands, `total_minutes` summing to exactly `7200` (120 hours), 1 capstone in `03_Capstone`.**
+**Source:** `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon` — **36 `canon-chapter` files across 5 strands, `total_minutes` summing to exactly `7200` (120 hours), 1 capstone in `03_Capstone`.**
 
 **Rules for the data file:**
 

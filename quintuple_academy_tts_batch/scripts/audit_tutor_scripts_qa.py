@@ -19,7 +19,7 @@ import re
 import json
 from datetime import datetime
 
-VAULT_BASE = "03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts"
+VAULT_BASE = "03_Verticals/02_Academy/06_Tutor-Scripts"
 
 SCRIPT_RANGES = {
     "Tamil": (0x0B80, 0x0BFF),

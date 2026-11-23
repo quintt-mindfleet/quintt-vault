@@ -24,7 +24,7 @@ tags: [fde, build-packet, B1, content-in-chain, migrations, aurora]
 > **Objective.** Land the FDE learner-content pack — **12 modules (`U1–U12`), 36 lessons,
 > 7,200 minutes** — in the Aurora `academy_production` database as **one append-only chain
 > migration**, sourced 1:1 from the vault pack at
-> `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/` (manifest: `_Learner-Pack-Manifest-v1.0.md`),
+> `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/` (manifest: `_Learner-Pack-Manifest-v1.0.md`),
 > and retire the static `fde-syllabus.ts` JSON (I-04) in favour of the DB-backed pack.
 > Content-in-chain per N-200; activity shape per N-216; chain-is-truth per BUILD-CONTENT-008.
 >
@@ -68,7 +68,7 @@ Nothing else moves. No schema change. No auth change. No tutor change (reindex i
 
 ## §2 Phase 0 — probes (read-only; run all before any write)
 
-> **v1.1 — run the probes from the committed file, never from a chat paste.** First P0 attempt (13-Nov) died in transit: the paste channel stripped every single quote (`table_name='lessons'` → `table_name=lessons`, `string_agg(k, ',')` separator destroyed, `->'segments'` keys lost) and psql sat on an unterminated continuation prompt; nothing executed. Probes now ship as `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/tools/BUILD-B1-P0-probes.sql` — pulled with the repo, byte-exact. **Doctrine recorded: SQL never crosses chat paste.**
+> **v1.1 — run the probes from the committed file, never from a chat paste.** First P0 attempt (13-Nov) died in transit: the paste channel stripped every single quote (`table_name='lessons'` → `table_name=lessons`, `string_agg(k, ',')` separator destroyed, `->'segments'` keys lost) and psql sat on an unterminated continuation prompt; nothing executed. Probes now ship as `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/tools/BUILD-B1-P0-probes.sql` — pulled with the repo, byte-exact. **Doctrine recorded: SQL never crosses chat paste.**
 >
 > **v1.1 — chain-head answered (repo side):** head = `20261106120000_me_analytics_foundations.sql`; `0101_activity_submissions` + `0102_activity_sections_tier2` + the strip as `20261104150000_learner_content_strip_vault_paths.sql` all present — the N-365 `0101` collision class is historically resolved and N-379's rename is confirmed in-tree. `0103`/`0104` never existed as files; the three newest migrations are date-prefixed, so **the B1 migration is named date-prefixed** (`YYYYMMDDhhmmss_fde_learner_content_pack.sql`, version string recorded in the ledger identically). P0.3's '01xx max+1' fallback is retired.
 
