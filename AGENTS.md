@@ -77,6 +77,8 @@ Any fail → STOP, report, fix. Do not commit a non-compliant document.
   superseded fact stays where it is and the banner names the winner. The join is maintained in
   `02_Functions/03_Engineering-and-Technology/Programme/Vertical-Core-Docs-Linkage-Registry-v1.0.md`.
 
+  **Scoped structural exception (Founder, 2026-11-13 — AI Governance Programme separation).** This one logical migration unit additionally authorises: (a) creating `07_Programmes/01_AI-Governance-Programme/` under the current Academy Platform vertical; (b) moving the approved 133-file AI Governance Programme corpus there while preserving its relative internal structure; (c) retiring the approved legacy Legal and GTM corpus into `09_Archive/Superseded-Versions/2026/`; (d) updating existing active path references, source maps, Tutor-script source metadata, navigation indexes, and the generated Vault index required by that move; and (e) recording the retirement decision. It does **not** authorise content rewrites, FDE relocation, the parent vertical rename, other vertical changes, new Academy Legal/GTM doctrine, or metadata cleanup beyond the required archived GTM record and moved-file paths. Historical and archived references retain their original paths unless the migration record explicitly identifies them as live navigation.
+
 ## GitHub identity — this vault is `quintt-mindfleet`, and only that
 
 This Mac also hosts the MindFleet Academy repositories under a **different GitHub

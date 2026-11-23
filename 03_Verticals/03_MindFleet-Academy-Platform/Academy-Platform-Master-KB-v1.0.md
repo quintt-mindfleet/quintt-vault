@@ -58,7 +58,7 @@ The Academy Platform is the learning technology infrastructure for MindFleet Aca
 
 **What this folder does not contain:**
 
-- Curriculum canon (chapters, frameworks, assessment banks) — those live in `03_Verticals/02_MindFleet-Academy/` (see §Curriculum Links below)
+- Curriculum canon (chapters, frameworks, assessment banks) — those live in `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/` (see §Curriculum Links below)
 - Programme execution tracking (PMO, RAID, risk, velocity) — that lives in `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/`
 - Component-level specs not yet authored (Frontend, Gateway, Backend, Data Model, Observability) — listed as pending in §Forward-Ref / Pending Specs below
 
@@ -176,7 +176,7 @@ The Tutor grounds on, and pedagogically embodies, the following canonical framew
 
 Per vault convention, the Master-KB maintains outbound wikilinks to adjacent domains. It does not copy content from those domains — single source of truth is preserved.
 
-- **Curriculum canon (course content, frameworks, assessment bank):** `03_Verticals/02_MindFleet-Academy/` — the Academy vault; governed separately from this platform tech KB
+- **Curriculum canon (course content, frameworks, assessment bank):** `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/` — the Academy vault; governed separately from this platform tech KB
 - **Functional PMO governance:** [[Operations-and-PMO-Blueprint-v1.0]] — the methodology authority for the Programme Charter
 - **Vertical operations (programme execution):** `07_Operations/Vertical-Operations/MindFleet-Academy-Platform/` — Programme Charter, RAID log, sprint packs live here
 

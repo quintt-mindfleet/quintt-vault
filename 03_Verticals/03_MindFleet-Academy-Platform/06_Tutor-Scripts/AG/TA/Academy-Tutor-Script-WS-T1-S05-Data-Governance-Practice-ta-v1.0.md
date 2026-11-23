@@ -8,7 +8,7 @@ version: v1.0
 status: approved
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: be67feac-8b76-48ce-8488-41bd40e2b5b2, sequence: 5)
-source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md
 translation_of: Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md
 estimated_audio_duration: 12 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-08

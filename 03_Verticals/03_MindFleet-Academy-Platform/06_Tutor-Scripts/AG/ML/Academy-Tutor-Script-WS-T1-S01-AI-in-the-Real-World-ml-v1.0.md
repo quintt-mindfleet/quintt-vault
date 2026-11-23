@@ -10,7 +10,7 @@ target_tool: Edge-TTS
 recommended_voice: ml-IN-SobhanaNeural (Female) / ml-IN-MidhunNeural (Male)
 tutor_style: conversational
 source_content: Supabase lessons table (module_id: be67feac-8b76-48ce-8488-41bd40e2b5b2, sequence: 1)
-source_vault: 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md
+source_vault: 03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md
 translation_of: Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md
 estimated_audio_duration: 10 min (main) + 2 min (alt 1) + 2 min (alt 2) + 2 min (alt 3)
 created: 2026-11-21

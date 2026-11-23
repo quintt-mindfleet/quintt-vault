@@ -153,7 +153,7 @@ Vault (curriculum content only)
 **Corpus boundary at index-build time (enforcement):**
 The ingestion pipeline may ONLY index documents where:
 - `agent_scope: tutor` is explicitly set in frontmatter, **OR**
-- The document is in the permitted curriculum path (`03_Verticals/02_MindFleet-Academy/`) AND `agent_scope` is absent (absent = `internal-exclude` per VMA §8.2 fail-safe, so this clause covers only documents authored before VMA v1.2 that have not yet been tagged)
+- The document is in the permitted curriculum path (`03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/`) AND `agent_scope` is absent (absent = `internal-exclude` per VMA §8.2 fail-safe, so this clause covers only documents authored before VMA v1.2 that have not yet been tagged)
 
 The ingestion pipeline is **PROHIBITED** from indexing any document in:
 `02_Functions/`, `04_Personas/`, `05_People/`, `07_Operations/`, `03_Verticals/03_MindFleet-Academy-Platform/`, `09_Archive/`, `00_Vault-System/`, `01_Canonical/` (except named canonical frameworks explicitly permitted: AI Risk Periodic Table, 8 Pillars, LCM, NIST/EU/DPDPA layers, if these are separate files in the curriculum vault).

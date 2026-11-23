@@ -1,28 +1,30 @@
 ---
-title: "Vault Renaming and Organisation — Deferred Plan"
+title: "Vault Renaming and Organisation Plan"
 type: plan
-status: draft
-version: v1.0
-last_updated: 2026-11-07
+status: living
+version: v1.1
+last_updated: 2026-11-13
 owner: "Anand Ganesan (Founder)"
 classification: Hybrid IP
 agent_scope: internal-exclude
 vault_path: "Quintuple-KB/07_Operations/Project-Tracking/vault-renaming-and-organisation-plan-v1.0.md"
-tags: [vault, migration, naming, organisation, deferred]
+tags: [vault, migration, naming, organisation, academy]
 related:
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vault-Architecture-ADR-v1.0]]"
 ---
 
-# Vault Renaming and Organisation — Deferred Plan
+# Vault Renaming and Organisation Plan
 
 ## Purpose and current state
 
-The Founder wants a carefully controlled, vault-wide naming and organisation activity. It is **on hold** while the website launch takes priority. This document is a handoff for a fresh session, not authorisation to start migration, archive files, or change production systems.
+The Founder has activated a carefully controlled Academy-first naming and organisation programme while all launch work remains paused. This plan is the record of approved Vault-only structural work; it does not authorise product implementation, production changes, deployment, database work, or external-system changes.
 
-No folder moves, document renames, archival changes, or migration-related reference updates have been made under this plan. The findings below are preliminary, read-only observations; repeat and validate them against the actual repository state when work resumes.
+The first logical unit, **AI Governance Programme separation**, was Founder-approved and executed on 2026-11-13. It moved the 133-file active programme corpus from a top-level vertical into the current Academy Platform parent at `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/`. It retired the 13-file legacy Legal corpus and the legacy GTM doctrine from active use into `09_Archive/Superseded-Versions/2026/`; they are not reused as Quintuple Academy legal or GTM doctrine.
 
-## Founder-confirmed name mapping
+This is not approval for a whole-vault rewrite. Every later logical unit requires its own Founder approval, evidence review, verification, and commit.
+
+## Historical mapping before the 2026-11-13 Academy amendment
 
 | Existing vertical folder | Proposed vertical folder | Current name | Former name |
 |---|---|---|---|
@@ -31,9 +33,15 @@ No folder moves, document renames, archival changes, or migration-related refere
 | `03_Verticals/03_MindFleet-Academy-Platform` | `03_Verticals/03_Academy` | Academy | MindFleet Academy Platform |
 | `03_Verticals/08_Edu-OS` | `03_Verticals/08_Campus` | Campus | Edu OS |
 
-The eventual scope is the **whole vault**, including non-vertical folder names, document names, current wording and references. Start with the verticals, and start with the Academy platform folder. Review other names and references in context: an old product name may be a historical fact or technical identifier rather than current wording to replace. Use clear “formerly known as” references where useful.
+The original mapping remains historical context only. The Founder has since made the following Academy-specific decision:
 
-Historical and archived documents should retain historically accurate wording; do not silently rewrite history. Necessary live links and structural metadata still require individual review, especially where a historical record refers to an old location.
+| Former top-level folder | Current or approved destination | Disposition |
+|---|---|---|
+| `03_Verticals/02_MindFleet-Academy` | `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/` | Completed 2026-11-13; programme, not vertical. |
+| `03_Verticals/09_FDE-Programme` | `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/` | Approved target; separate future unit. |
+| `03_Verticals/03_MindFleet-Academy-Platform` | `03_Verticals/02_Academy/` | Approved target after both programmes are nested; not yet executed. |
+
+All other Vault naming work remains deferred. Historical and archived documents retain historically accurate wording; live-path changes require individual review rather than blanket replacement.
 
 ## Required evidence and tracking
 
@@ -44,14 +52,16 @@ The Founder requested an evidence record before changes, to show what is affecte
 
 Track each item as pending review, approved for change, changed and verified, intentionally retained, or blocked/unresolved. These are **register labels**, not vault frontmatter status values. Record the repository baseline, scope, search methods, limitations, pre-existing broken links and collisions. Do not describe an incomplete search as proof that no other dependencies exist. A later session should propose the register's placement and format for Founder review before treating it as authoritative.
 
-## Academy first: preliminary observations
+## Academy first: verified state
 
-A read-only survey of the current checkout found:
+The current Academy Platform parent contains 415 Markdown files, including 373 Tutor scripts. The first completed migration unit established the following verified baseline:
 
-- `03_Verticals/03_MindFleet-Academy-Platform` contains **42 tracked Markdown files**; `03_Verticals/03_Academy` was absent at the time of the survey.
-- The exact string `03_Verticals/03_MindFleet-Academy-Platform` appeared in **69 tracked text files**: 19 inside that folder and 50 outside. This is not a count of files that must be edited: matches include historical records and other contexts, and the search does not cover every possible link form or external dependency.
-- The 42 files include locked documents and legacy or missing frontmatter values. The preliminary scan found 23 files without a `vault_path` field. This is not approval to normalise unrelated legacy metadata.
-- `AGENTS.md` currently marks the Academy platform folder as reference-only, with limited exceptions. The Founder is comfortable **in principle** with a narrowly scoped structural-only exception for the folder move and necessary link/path corrections while keeping substantive content frozen. The exact exception, its authority and file-level scope must be proposed and approved before implementation; follow the applicable amendment procedure in [[Vault-Master-Architecture-v1.2]]. Do not treat the principle as an already enacted rule change.
+- 133 active programme files now reside in `07_Programmes/01_AI-Governance-Programme/`, preserving their relative internal structure.
+- 13 legacy Legal documents and one legacy GTM doctrine were retired to `09_Archive/Superseded-Versions/2026/`; no active programme Legal or GTM directory remains.
+- The active curriculum source map retains 25 lesson rows, contains no retired Legal/GTM entries, and resolves programme source paths to the new current location.
+- Tutor-script source metadata was updated to the current programme location; no Tutor script retains the retired top-level programme path.
+- `AGENTS.md` records the Founder-approved, one-unit structural exception. It does not authorise FDE relocation, the parent rename, new Academy Legal/GTM doctrine, or unrelated metadata repair.
+- Historical documents and deferred current-surface references are retained for review during the later parent-rename unit; no broad historical rewriting was performed.
 
 ## Organisation and archival review
 
@@ -61,14 +71,13 @@ For each archive candidate, propose the rationale, status and destination under 
 
 The Founder identified `00_Vault-System/Session-Recaps` as a possible misplacement. A preliminary listing found **69 tracked files**; filenames suggest a mixture, including Academy and website-related recaps. Do not assume that every file belongs to Campus or that every file should be archived. Inventory and assess that folder as a separate unit after the Academy inventory, with destinations and dependencies reviewed before any move.
 
-## Suggested gated sequence on resumption
+## Gated sequence
 
-1. Check the current branch, repository state, governing vault rules and baseline. Revalidate the preliminary counts.
-2. Perform the Academy file and impact inventories without modifying existing content. Classify references and identify unresolved external dependencies.
-3. Present the proposed destinations, retained historical references, organisation and archive candidates, plus the exact structural-rule exception, for Founder review.
-4. After explicit approval, implement one logical reviewable unit at a time. Preserve frozen substance and the historical record; do not perform blanket replacements.
-5. Verify file counts, proposed destinations, changed metadata, inbound/outbound links and collisions against the baseline. Record intentional historical exceptions, unresolved issues and verification results; agree rollback before execution.
-6. Only after review of the Academy unit, plan the other verticals and then the rest of the vault. Treat the session recaps and archive candidates as separately approved units.
+1. **Completed — AI Governance Programme separation.** Baseline, impact review, Founder approval, controlled move, archival retirement, reference repair, and verification completed as one unit.
+2. **Next approval gate — FDE Programme.** Revalidate its independent file/asset inventory and path dependencies; move it only after Founder review of that unit.
+3. **Next approval gate — Academy parent rename.** After both programmes are nested, rename `03_MindFleet-Academy-Platform` to `02_Academy`; repair the remaining current-surface path references then, while preserving historical records.
+4. **Later — Quintuple Academy governance.** Define and author new Academy-first Legal/Institutional and Brand/GTM doctrine as separate product/PMO work. Do not reuse retired MindFleet Academy legal or GTM material.
+5. **Deferred — all other verticals and Vault organisation.** Treat them as separately approved units; do not infer them from the Academy decision.
 
 Do not infer approval for deployment, website changes, database changes or external-system changes from this vault plan.
 
@@ -76,4 +85,5 @@ Do not infer approval for deployment, website changes, database changes or exter
 
 | Version | Date | Change |
 |---|---|---|
+| v1.1 | 2026-11-13 | Founder activated the Academy-first programme. Records the completed AI Governance Programme separation, retirement of the legacy Legal/GTM corpus, verified evidence, and the remaining gated sequence. |
 | v1.0 | 2026-11-07 | Draft handoff records the Founder's naming decisions, deferred status, evidence requirements, preliminary survey and approval gates. |
