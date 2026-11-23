@@ -66,7 +66,7 @@ tags: [academy, phase-2, rds, fde, tts, cognito, backend-hardening, pmo]
 | **Phase 1 evidence is partial** | The post-check [[AUDIT-RDS-002-post-cutover-verification-v1.0]] (tracker N-617) **ran 13 Nov and found the central gap**: Aurora provisioned (aurora-postgresql 17.9, db.t4g.medium) but both containers CLASS=SUPABASE — **N-576 REOPENED**, per this row's own condition. Live-database baseline banked from the same run (Supabase: progress 70 · certificates 1 · enrollments 17 · assessment_attempts 370 · lessons 25 · modules 2 ai_governance-only · active_without_grant 0 · chunks 1153 · dims 768 · auth.users 46). Aurora content + exposure are measured by [[AUDIT-RDS-003-aurora-content-verification-v1.0]] (N-618), which gates the flip. |
 | **SES is live** | N-587: production access granted, `quintt.co.in` verified at Wix, Easy DKIM on, MAIL FROM `mail.quintt.co.in`, quota 50,000/24 h at 14/s. |
 | **Cognito console is configured** | [[Academy-Auth-Migration-Plan-Cognito-v1.0]] §8 — pool `ap-south-1_EnA8V10rK`, app client `academy-web`, SES email integration, branded templates. The 8-task code migration un-parks today as workstream D. |
-| **FDE canon is authored** | 36 chapters in `03_Verticals/09_FDE-Programme/01_Canon/` (5 strands × units × 3; `F{strand}.{unit}.{lesson}`); 108 tutor voiceover scripts committed 9 Nov 2026. |
+| **FDE canon is authored** | 36 chapters in `03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Canon/` (5 strands × units × 3; `F{strand}.{unit}.{lesson}`); 108 tutor voiceover scripts committed 9 Nov 2026. |
 | **The tutor corpus has no FDE** | 0 of ~1,153 chunks are FDE — reindex is workstream H (N-616). |
 
 ## 2. The scope — six workstreams

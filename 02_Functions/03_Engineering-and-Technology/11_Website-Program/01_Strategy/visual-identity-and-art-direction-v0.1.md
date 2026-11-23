@@ -69,7 +69,7 @@ Four style references were reviewed (Superhuman, Dala, Modal, Supahub). None is 
 | **Dala** | Display scale only — oversized type, weight 400, aggressive negative tracking | Pure black canvas, the particle field, violet/amber, borderless void layout |
 | **Supahub** | Nothing on the marketing site | Gradient orbs, star ratings, avatar stacks, testimonial walls, lavender/mint washes, a second and third accent |
 
-**Supahub is scoped to the Academy product UI** (`03_Verticals/03_MindFleet-Academy-Platform/05_Design/`), where dense interface work legitimately borrows from SaaS conventions. It does not inform `www.quintt.co.in`.
+**Supahub is scoped to the Academy product UI** (`03_Verticals/02_Academy/05_Design/`), where dense interface work legitimately borrows from SaaS conventions. It does not inform `www.quintt.co.in`.
 
 **Why Dala's particle brain is rejected outright:** it is both a banned device (E1-06, no decorative AI imagery) and the most imitated visual in AI. Our hero claim is the opposite of a thinking cloud — it is a boundary that holds. Imitating the crowd would contradict the product.
 

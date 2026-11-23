@@ -45,7 +45,7 @@ This packet takes **D-1 through D-6** and B0. B1 is the whole reason to do it: a
 
 1. **One step per turn.** Run it, paste the output, stop.
 2. **`academy-frontend` only.** Do not touch `academy-platform`, `academy-api`, `academy-tutor` or `academy-infra`. Step 1 checks this rather than trusting it.
-3. **The design system is read-only.** `03_Verticals/03_MindFleet-Academy-Platform/05_Design/Design-System.md` v0.3 is vault-governed and marked read-only in `AGENTS.md`. **Do not edit it.** The two missing values become frontend tokens and are recorded in the vault — this is tracked as `N-78`.
+3. **The design system is read-only.** `03_Verticals/02_Academy/05_Design/Design-System.md` v0.3 is vault-governed and marked read-only in `AGENTS.md`. **Do not edit it.** The two missing values become frontend tokens and are recorded in the vault — this is tracked as `N-78`.
 4. **No behaviour change.** This is presentation. If a fix requires an API change, **stop** — that is a different packet and it collides with R-1.
 5. **No new dependency** without saying so first. A motion library is a B6 decision, not a B1 one.
 6. **Stop on conflict.** Do not redesign a component that the packet did not name.

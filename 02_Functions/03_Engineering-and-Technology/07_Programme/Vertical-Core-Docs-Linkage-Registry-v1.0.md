@@ -33,7 +33,7 @@ persona_routing:
 
 # Vertical ↔ Function Linkage Registry — Academy Platform
 
-`03_Verticals/03_MindFleet-Academy-Platform/` holds **thirty-six documents** — architecture, specs, six vertical ADRs, five build guides, six design records, and the pilot-readiness PMO. `02_Functions/03_Engineering-and-Technology/` holds the **current programme**: the delivery roadmap, the hosting ADR, the experience doctrine, the completion tracker and the build packets.
+`03_Verticals/02_Academy/` holds **thirty-six documents** — architecture, specs, six vertical ADRs, five build guides, six design records, and the pilot-readiness PMO. `02_Functions/03_Engineering-and-Technology/` holds the **current programme**: the delivery roadmap, the hosting ADR, the experience doctrine, the completion tracker and the build packets.
 
 Until 30 October 2026 the two had never been reconciled. Nothing in the vertical pointed at the programme, nothing in the programme pointed at the vertical, and the two had begun to disagree about facts as basic as **where the product runs**.
 

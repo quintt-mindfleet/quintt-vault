@@ -25,7 +25,7 @@ Single build authority for the Academy platform. Part A is the original fast-tra
 # 0. How to use this document (token economy)
 
 1. This file is self-contained. Do **not** re-read Blueprint v1.0 or Addendum A unless a work-item ID here points to them.
-2. Do **not** load `03_Verticals/02_MindFleet-Academy` into project context. It is a legacy classroom archive. When content is needed, address it by vault path through OpenCode (Vault Agent) and ask for a bounded excerpt (see section 9, Content Reference Protocol).
+2. Do **not** load `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme` into project context. It is a legacy classroom archive. When content is needed, address it by vault path through OpenCode (Vault Agent) and ask for a bounded excerpt (see section 9, Content Reference Protocol).
 3. Read code with targeted reads (grep, line ranges, `head`). Never paste whole files into a packet or a reply.
 4. Emit one packet per work package. Report as a table by package ID (section 9.6). No narrative recaps.
 5. If a decision here looks wrong, escalate to Strategy with a one-paragraph PROPOSAL. Do not silently deviate. Do not re-litigate locked decisions (section 2).

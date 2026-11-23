@@ -487,7 +487,7 @@ def process_file(filepath):
         f.write(final_content)
 
 def main():
-    hi_scripts = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/**/HI/*.md", recursive=True))
+    hi_scripts = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/**/HI/*.md", recursive=True))
     print(f"Starting improvisation on {len(hi_scripts)} Hindi scripts...")
     for idx, path in enumerate(hi_scripts):
         if "COMMON" in path:

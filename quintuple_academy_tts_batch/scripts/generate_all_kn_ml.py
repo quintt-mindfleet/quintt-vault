@@ -553,8 +553,8 @@ def main():
     print("Starting full generation for Kannada and Malayalam...")
 
     # Collect Tamil reference scripts
-    ag_ta = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/TA/*.md"))
-    fde_ta = sorted(glob.glob("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/TA/*.md"))
+    ag_ta = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/*.md"))
+    fde_ta = sorted(glob.glob("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/TA/*.md"))
 
     print(f"Found {len(ag_ta)} AG Tamil scripts, {len(fde_ta)} FDE Tamil scripts.")
 
@@ -567,8 +567,8 @@ def main():
         kn_name = basename.replace("-ta-", "-kn-")
         ml_name = basename.replace("-ta-", "-ml-")
         
-        kn_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/KN", kn_name)
-        ml_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/AG/ML", ml_name)
+        kn_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN", kn_name)
+        ml_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML", ml_name)
 
         # Generate if not exists or update
         if not os.path.exists(kn_path) or "WS-T1-S01" not in kn_path:
@@ -585,8 +585,8 @@ def main():
         kn_name = basename.replace("-ta-", "-kn-")
         ml_name = basename.replace("-ta-", "-ml-")
         
-        kn_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/KN", kn_name)
-        ml_path = os.path.join("03_Verticals/03_MindFleet-Academy-Platform/06_Tutor-Scripts/FDE/ML", ml_name)
+        kn_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/KN", kn_name)
+        ml_path = os.path.join("03_Verticals/02_Academy/06_Tutor-Scripts/FDE/ML", ml_name)
 
         if not os.path.exists(kn_path) or "F1.1.1" not in kn_path:
             generate_script_file(ta_f, "kn", kn_path)

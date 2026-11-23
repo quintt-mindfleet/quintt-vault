@@ -59,7 +59,7 @@ building until the bar is met.
 
 **Single-source-of-truth rule:** The Edu OS vault is **self-contained**. A developer,
 auditor, or due-diligence reviewer opens this one vertical and finds the whole technical
-design. The MindFleet Academy Platform folder (`03_Verticals/03_MindFleet-Academy-Platform/`)
+design. The MindFleet Academy Platform folder (`03_Verticals/02_Academy/`)
 is **historical reference only**; its built design is **absorbed** into Edu OS documents
 (restated, tagged `BUILT`), never cross-referenced to explain the go-forward system.
 

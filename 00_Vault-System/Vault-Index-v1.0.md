@@ -4,8 +4,8 @@ type: vault-index
 status: generated
 index_format_version: v1.0
 generator_version: v1.2
-generated: 2026-10-29 15:15
-file_count: 971
+generated: 2026-11-23 22:20
+file_count: 1707
 owner: Anand Ganesan (Founder & MD)
 vault_path: Quintuple-KB/00_Vault-System/Vault-Index-v1.0.md
 tags: [vault-system, vault-index, generated, live-tracker]
@@ -15,15 +15,15 @@ tags: [vault-system, vault-index, generated, live-tracker]
 
 > **GENERATED FILE — DO NOT HAND-EDIT.** A projection of every file's frontmatter (the source of truth). Regenerated at session close by `generate-vault-index.py`; the git history of this file is the build-state history. Hand-editing reintroduces the drift this index exists to eliminate.
 
-**Generated:** 2026-10-29 15:15  ·  **Files:** 971  ·  **Generator:** v1.2
+**Generated:** 2026-11-23 22:20  ·  **Files:** 1707  ·  **Generator:** v1.2
 
-**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 2 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `Specified` 4 · `active` 6 · `approved / implementation in progress` 1 · `archived` 3 · `closed` 2 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 146 · `generated` 6 · `living` 414 · `locked` 231 · `locked (operational doctrine v1.0)` 1 · `pending-application` 1 · `resolved` 1 · `superseded` 15 · `—` 123
+**By status:** `Accepted` 7 · `Foundation document — seed for the dedicated platform project` 1 · `Living` 2 · `PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod)` 1 · `RATIFIED — see 01_Canonical/Architecture/Default-Shared-Retrieval-Embedding-Standard-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RATIFIED — see 01_Canonical/Architecture/LiteLLM-Gateway-Seam-v1.0.md. Note: original proposal packet was lost in a prior session's unpersisted branch; this file is a reconstruction from ratified chat record, 2026-08-28.` 1 · `RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage)` 1 · `SCOPED (recon vault-side complete; P0 probe out for founder run)` 1 · `Specified` 4 · `active` 31 · `amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending` 1 · `approved` 191 · `approved / implementation in progress` 1 · `approved-limited-platform-implementation-and-proof` 1 · `approved-no-code-infra-design-only` 1 · `approved-platform-read-only-provenance-evidence` 1 · `approved-protocol-design-no-execution` 1 · `approved-read-only-baseline` 1 · `approved-ready-for-founder-read-only-execution` 1 · `archived` 4 · `authored-awaiting-pack-completion` 1 · `authorised-awaiting-api-lane-source-only-review` 1 · `authorised-awaiting-infra-lane-source-only-design` 1 · `authorised-source-artifact-preparation` 1 · `aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open` 1 · `blocked` 4 · `blocked-convergence-preflight-stop` 1 · `blocked-draft` 1 · `blocked_no_authenticated_database_session` 1 · `captured-api-route-reconciliation-authorised` 1 · `closed` 2 · `closed-verified` 1 · `complete` 1 · `completed-awaiting-platform-source-reconciliation` 1 · `completed-failed-safe-test-coverage-insufficient-test-patch-authorised` 1 · `completed-merged-source-only-fresh-local-authority-required` 3 · `completed-no-code-authorised` 2 · `completed-pass-infra-verifier-static-review-pending` 1 · `completed-pass-minimal-source-implementation-authorised` 1 · `completed-pass-normal-merge-authorised` 1 · `completed-pass-pr-review-pending` 1 · `completed-read-only` 2 · `completed-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `consumed-failed-safe-infra-pr-presentation-pending` 1 · `definitive-live-hardening-mismatch` 1 · `documented (3 LOCKED + 5 PROPOSED)` 1 · `documented (all PROPOSED v1.0)` 1 · `documented (all PROPOSED v1.0; soft consideration per D5)` 1 · `draft` 278 · `evidence-recorded` 1 · `executed` 1 · `execution-attempted-failed-safe-no-evidence` 1 · `failed-safe-forward-artifact-verification-platform-static-attestation-required` 1 · `failed-safe-no-migration-applied-symbolic-diagnostic-required` 1 · `failed-safe-offline-integrity-no-executor-preflight-invoked` 1 · `failed-safe-test-coverage-insufficient-source-test-change-required` 1 · `final` 5 · `generated` 6 · `implementation-merged-source-only-fresh-local-authority-required` 1 · `implemented_main` 1 · `in-flight` 2 · `infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised` 1 · `infra-merged-local-preflight-command-extraction-pending` 1 · `insufficient-browser-evidence-no-code-authorised` 1 · `living` 482 · `living-production-record` 1 · `local-validation-passed-pr-presentation-pending` 1 · `local-validation-passed-pr-presented-review-pending` 1 · `locked` 246 · `locked (operational doctrine v1.0)` 1 · `mapped-source-change-required` 1 · `merge-authorised-local-preflight-pending` 1 · `merged-awaiting-aurora-release-mechanism` 1 · `merged-awaiting-infra-manifest-binding` 1 · `merged-infra-test-patch-local-pass-pr-presentation-pending` 2 · `merged-local-preflight-command-extraction-pending` 1 · `merged-source-only-fresh-local-authority-required` 3 · `merged-source-only-fresh-nonretry-diagnostic-design-authorised` 1 · `merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required` 1 · `no-safe-baseline-identified-founder-governance-decision-required` 1 · `open` 1 · `p4-content-ratified-p5-policy-gaps-deferred` 1 · `packet-approved-source-only` 1 · `part-applied` 1 · `pass` 5 · `passed-infra-verifier-static-review-required` 1 · `passed-normal-merge-authorised` 1 · `passed-pr-review-pending` 1 · `path-b-negative-no-qualifying-artifact` 1 · `pending-application` 1 · `protocol-drafted-execution-not-authorised` 1 · `provenance-decision-required-no-implementation-authorised` 1 · `ready` 2 · `ready-for-founder-contract-approval` 1 · `ready-for-founder-read-only-execution` 1 · `ready-for-read-only-preflight` 1 · `ready-to-relay` 9 · `resolved` 1 · `s3g-pinned-mapping-capture-authorized` 1 · `source-change-api-profile-repair-static-proof-pass-review-pending` 1 · `source-implemented-proof-blocked-not-release-ready` 1 · `source-input-ready-platform-implementation-pending` 1 · `source-merged-operations-gate-blocked` 1 · `source-only-amendment-implemented` 1 · `source-only-implemented-human-review-complete-stacked-pr-open` 1 · `source-only-implemented-main-merged-later-acceptance-pending` 1 · `source-only-preflight-authorized` 1 · `source-repair-static-proof-pass-pr-review-pending` 1 · `source_contract_pass_production_evidence_blocked` 1 · `stopped-no-mutation` 1 · `stopped-pending-read-only-state-reconciliation` 1 · `stopped-required-function-absent` 1 · `superseded` 15 · `superseded-by-approved-source-only-amendment-result` 1 · `superseded-for-current-delivery` 3 · `w1-source-only-implemented-human-review-complete-stacked-pr-open` 1 · `—` 304
 
-**By type:** `analytics-report` 2 · `architectural-decision-record` 7 · `audit` 7 · `brand-design` 1 · `brief` 1 · `build-guide` 2 · `build-sequencing-plan` 1 · `canon-chapter` 29 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `child-document` 4 · `content-asset` 4 · `cowork-packet` 40 · `decision-log` 23 · `decision-log-entry` 1 · `deep-research-report` 1 · `delivery-guide` 19 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `framework` 11 · `function-architecture` 2 · `function-blueprint` 8 · `handbook` 1 · `initiative-blueprint` 1 · `map-of-content` 3 · `operational-guide` 2 · `operational-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 5 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `production-incident` 1 · `programme-charter` 1 · `project-tracking` 3 · `proposal` 2 · `protocol` 3 · `recon-report` 3 · `reconnaissance` 2 · `registry` 13 · `research-briefing` 3 · `role-charter` 2 · `session-recap` 80 · `session-summary` 4 · `sop` 7 · `standing-index` 1 · `statutory-audit` 1 · `statutory-checklist` 1 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 9 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `vertical-adr` 8 · `vertical-intelligence-brief` 21 · `vertical-kb` 344 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 150
+**By type:** `adr` 2 · `amendment-proposal` 1 · `analytics-report` 2 · `api-contract-evidence-review` 1 · `api-source-projection-inventory` 1 · `architectural-decision-record` 9 · `assessment-bank` 5 · `assessment-rubric` 2 · `audit` 23 · `audit-results` 5 · `authenticated-browser-route-manifest` 1 · `backend-contract-lock` 1 · `brand-design` 1 · `brief` 1 · `build` 4 · `build-guide` 2 · `build-packet` 37 · `build-plan` 1 · `build-results` 4 · `build-sequencing-plan` 1 · `canon-chapter` 100 · `canonical-architecture` 1 · `canonical-architecture-document` 9 · `canonical-document` 5 · `canonical-facts` 1 · `canonical-framework-document` 1 · `canonical-governance-document` 1 · `canonical-identity-document` 8 · `capability-framework` 1 · `capstone-brief` 1 · `chapter` 1 · `child-document` 4 · `content-asset` 4 · `content-specification` 2 · `controlled-local-offline-diagnostic-outcome` 1 · `controlled-production-read-only-preflight-outcome` 2 · `controlled-production-read-protocol-design` 1 · `cowork-packet` 40 · `cutover-results` 1 · `decision-log` 28 · `decision-log-entry` 1 · `decision-packet` 1 · `deep-research-report` 1 · `delegated-api-source-route-reconciliation-authority` 1 · `delegated-infra-source-diagnostic-design-authority` 1 · `delegated-infra-source-diagnostic-implementation-authority` 1 · `delegated-infra-source-implementation-authority` 1 · `delegated-infra-source-pr-merge-authority` 2 · `delegated-infra-source-pr-presentation-authority` 2 · `delegated-infra-source-pr-review-authority` 2 · `delegated-infra-source-static-review-authority` 1 · `delegated-infra-source-test-implementation-authority` 1 · `delegated-local-offline-diagnostic-authority` 1 · `delegated-platform-source-static-attestation-authority` 1 · `delegated-production-read-only-preflight-authority` 1 · `delivery-guide` 19 · `design-contract` 1 · `development-baseline` 1 · `doctrine-extension` 1 · `engagement-brief` 1 · `financial-model` 1 · `financial-registry` 1 · `foundation-document` 5 · `founder-approved-infra-source-diagnostic-design-authority` 1 · `founder-contract-approval` 1 · `founder-controlled-read-only-execution-approval` 1 · `founder-delegated-delivery-authority` 1 · `founder-governance-approval` 3 · `framework` 16 · `function-architecture` 2 · `function-blueprint` 8 · `function-guide` 1 · `governance-intake` 1 · `guide` 1 · `handbook` 1 · `handoff` 2 · `index` 1 · `infra-source-diagnostic-design-outcome` 1 · `infra-source-diagnostic-implementation-outcome` 1 · `infra-source-merge-evidence` 2 · `infra-source-pr-merge-outcome` 2 · `infra-source-pr-presentation-outcome` 2 · `infra-source-pr-review-outcome` 2 · `infra-source-review` 1 · `infra-source-static-review-outcome` 1 · `infra-source-test-implementation-outcome` 1 · `infrastructure-baseline-design` 1 · `infrastructure-readiness-audit` 1 · `initiative-blueprint` 1 · `learner-pack-manifest` 1 · `legal-instrument` 4 · `map-of-content` 4 · `marketing-content` 1 · `operating-protocol` 1 · `operational-guide` 2 · `operational-handoff` 1 · `operational-runbook` 1 · `ops` 2 · `ops-results` 1 · `ops-runbook` 2 · `persona-charter` 13 · `persona-kb-routing` 13 · `persona-prompt` 13 · `personal-record` 6 · `plan` 16 · `platform-implementation-design` 1 · `platform-implementation-result` 1 · `platform-provenance-evidence-audit` 1 · `platform-release-validation` 1 · `platform-rollback-artifact-evidence` 1 · `platform-source-merge-evidence` 1 · `platform-source-static-attestation-outcome` 1 · `platform-source-to-live-reconciliation` 1 · `playbook` 5 · `pmo-story-register` 2 · `policy` 2 · `product-index` 9 · `production-incident` 1 · `production-read-only-metadata-audit` 1 · `production-release-plan` 1 · `program-control` 1 · `programme-charter` 1 · `project-tracking` 4 · `proposal` 2 · `protocol` 4 · `recon-report` 3 · `reconnaissance` 2 · `registry` 14 · `relay-packet` 1 · `research-briefing` 3 · `result` 12 · `result-record` 1 · `results` 6 · `role-charter` 2 · `runbook` 2 · `schema-contract` 1 · `session-recap` 80 · `session-summary` 4 · `sop` 15 · `source-audit` 2 · `standing-index` 2 · `statutory-audit` 1 · `statutory-checklist` 1 · `strand-register` 5 · `strategic-intel` 1 · `strategy-document` 1 · `system-document` 15 · `system-readme` 1 · `template` 9 · `tier-2-expansion` 15 · `vault-index` 1 · `vault-patch` 5 · `verification-record` 5 · `vertical-adr` 14 · `vertical-intelligence-brief` 21 · `vertical-kb` 345 · `website-audit` 1 · `website-canonical-facts` 1 · `website-content-spec` 5 · `website-fact-base` 1 · `website-site-pmo` 1 · `workstream-output` 3 · `—` 563
 
-**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 5 · `non-canonical-type` 74  ·  (+136 parked Academy violations, out of scope)
+**Compliance (v1.1, in-scope):** `missing-version` 34 · `non-canonical-status` 152 · `non-canonical-type` 237  ·  (+424 parked Academy violations, out of scope)
 
-**Frontmatter exceptions:** 100 (flagged inline below and listed in the Exceptions section)
+**Frontmatter exceptions:** 280 (flagged inline below and listed in the Exceptions section)
 
 ---
 
@@ -160,22 +160,211 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Research-Cadence-and-Outputs-v1.0.md | protocol | locked | v1.0.1 | 2026-05-27 | Hybrid IP |  |
 | Research-and-Intelligence-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 | Standing-Index-Registry-v1.0.md | registry | living | v1.0.1 | 2026-05-27 | Hybrid IP |  |
-| ADR-ENG-001-Service-Role-Runtime-Posture-v0.1.md | architectural-decision-record | draft | v0.2.1 | 2026-10-03 | Hybrid IP |  |
-| AI-ML-Infrastructure-Architecture-v1.0.md | function-architecture | locked | — | 2026-08-09 | Hybrid IP | non-canonical-type; missing-version |
-| AgriFly-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
+| Engineering-Capability-Framework-v1.0.md | capability-framework | locked | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
+| Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0.3 | 2026-05-28 | Hybrid IP |  |
 | Build-Discipline-Framework-v1.0.md | framework | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
+| Technical-Standards-and-Practices-v1.0.1.md | sop | locked | v1.0.1 | 2026-08-15 | Hybrid IP |  |
+| ADR-ENG-001-Service-Role-Runtime-Posture-v0.1.md | architectural-decision-record | draft | v0.2.1 | 2026-10-03 | Hybrid IP |  |
+| ADR-ENG-002-AWS-Demo-Hosting-v1.0.md | architectural-decision-record | living | v1.4 | 2026-10-30 | Hybrid IP |  |
+| ADR-ENG-003-Inference-Gateway-Without-LiteLLM-v1.0.md | architectural-decision-record | living | v1.2 | 2026-11-12 | Hybrid IP |  |
+| AI-ML-Infrastructure-Architecture-v1.0.md | function-architecture | locked | — | 2026-08-09 | Hybrid IP | non-canonical-type; missing-version |
+| Observability-and-Audit-Infrastructure-v1.0.md | function-architecture | locked | — | 2026-06-08 | Hybrid IP | non-canonical-type; missing-version |
+| Relay-Topology-2026-11-02-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
+| API-Platform-Audit-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
+| Audit-Results-2026-10-30-Academy-Repos-v1.0.md | — | — | — | — | — | malformed-fence |
+| Branch-Remediation-2026-10-31-v1.0.md | decision-log | locked | v1.0 | 2026-10-31 | internal |  |
+| Citation-Coverage-Register-2026-11-04-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
+| AI-Governance-Experience-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
+| Academy-Delivery-Roadmap-2026-Q4-v1.0.md | — | — | — | — | — | malformed-fence |
+| Academy-Phase2-Execution-Plan-v1.0.md | plan | living | v1.32 | 2026-11-13 | Hybrid IP |  |
+| Academy-Programme-Catalogue-v1.0.md | registry | living | v1.0 | 2026-11-12 | Hybrid IP |  |
+| Delivery-Programme-Status-2026-10-30-v1.0.md | — | — | — | — | — | malformed-fence |
+| Vertical-Core-Docs-Linkage-Registry-v1.0.md | — | — | — | — | — | malformed-fence |
+| AgriFly-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
+| INDEX-Clinic-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| INDEX-Collections-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
 | Distributor-OS-Build-State-Register-v0.1.md | framework | living | v0.8 | 2026-10-03 | Internal — Authoritative |  |
 | Distributor-OS-Pilot-Ready-Plan-v0.1.md | plan | living | v1.0 | 2026-10-06 | Internal — Authoritative |  |
 | Distributor-OS-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
-| Edu-OS-Frontend-Packet-3-Local-Run-Hardening-2026-08-25.md | sop | living | v0.1 | 2026-08-25 | Internal — Engineering |  |
+| INDEX-Distributor-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| Edu-OS-Frontend-Packet-3-Local-Run-Hardening-2026-08-25.md | — | — | — | — | — | malformed-fence |
 | Edu-OS-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
-| Engineering-Capability-Framework-v1.0.md | capability-framework | locked | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
-| Engineering-and-Technology-Blueprint-v1.0.md | function-blueprint | locked | v1.0.3 | 2026-05-28 | Hybrid IP |  |
-| MindFleet-Academy-Platform-Technical-Status-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
+| INDEX-Edu-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| INDEX-FDE-Programme-Engineering.md | product-index | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| INDEX-Logistics-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| Academy-Auth-Migration-Plan-Cognito-v1.0.md | plan | superseded-for-current-delivery | v1.4 | 2026-11-13 | Hybrid IP | non-canonical-status |
+| Academy-Frontend-Completion-Plan-v1.0.md | plan | superseded-for-current-delivery | v1.2 | 2026-11-13 | Hybrid IP | non-canonical-status |
+| Design-Direction-Academy-Daylight-and-Phosphor-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
+| Design-Milestone-Cadence-v1.0.md | — | — | — | — | — | yaml-error: while scanning a block scalar |
+| INDEX-MindFleet-Academy-Content.md | product-index | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| INDEX-MindFleet-Academy-Engineering.md | product-index | living | v1.2 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| MindFleet-Academy-Platform-Technical-Status-v1.0.md | vertical-kb | living | v1.1 | 2026-11-13 | Hybrid IP |  |
 | MindFleet-for-Quintuple-Build-Sequencing-v1.0.md | build-sequencing-plan | locked | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
-| Observability-and-Audit-Infrastructure-v1.0.md | function-architecture | locked | — | 2026-06-08 | Hybrid IP | non-canonical-type; missing-version |
+| Platform-Completion-Definition-2026-11-03-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
 | P-2026-10-06-core-reset-and-pricing-unit.md | proposal | living | v1.0 | 2026-10-06 | Internal — Authoritative | non-canonical-type |
-| Technical-Standards-and-Practices-v1.0.1.md | sop | locked | v1.0.1 | 2026-08-15 | Hybrid IP |  |
+| academy-box-deploy-and-rotation-runbook-v1.md | runbook | living | v1.1 | 2026-11-15 | Hybrid IP | non-canonical-type |
+| academy-institutional-model-v1.md | — | — | — | — | — | malformed-fence |
+| academy-platform-completion-tracker.md | — | — | — | — | — | malformed-fence |
+| academy-platform-engineering-handoff.md | — | — | — | — | — | malformed-fence |
+| academy-tnsdc-demo-runbook.md | — | — | — | — | — | malformed-fence |
+| INDEX-Pharma-OS-Engineering.md | product-index | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| AWS-Console-Runbook-2026-11-02-v1.0.md | — | — | — | — | — | yaml-error: while scanning an alias |
+| audit-fe-003-results-and-conflicts-v1.0.md | decision-log | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| build-fe-036-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
+| build-fe-037-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
+| build-fe-038-039-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
+| build-fe-040-implementation-review-v1.0.md | verification-record | living | v1.0 | 2026-11-08 | Internal | non-canonical-type |
+| founder-action-queue-v1.0.md | program-control | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
+| relay-fe-001-results-and-corrections-v1.0.md | verification-record | living | v1.0 | 2026-11-07 | Internal | non-canonical-type |
+| website-decision-register-v1.0.md | decision-log | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-program-index-v1.0.md | map-of-content | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-program-lead-and-conflict-register-v0.1.md | project-tracking | living | v0.1 | 2026-11-07 | Hybrid IP |  |
+| website-program-ratification-record-v1.0.md | decision-log | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-team-relay-and-handover-note-v1.0.md | plan | draft | v1.0 | 2026-11-12 | Hybrid IP |  |
+| brand-architecture-and-service-positioning-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
+| corporate-brand-strategy-v0.1.md | framework | locked | v0.1 | 2026-11-07 | Hybrid IP |  |
+| corporate-narrative-and-messaging-framework-v0.2.md | framework | locked | v0.2 | 2026-11-07 | Hybrid IP |  |
+| visual-identity-and-art-direction-v0.1.md | framework | draft | v0.1 | 2026-11-07 | Hybrid IP |  |
+| home-page-narrative-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
+| navigation-architecture-v1.0.md | content-specification | approved | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
+| website-archetype-and-component-specs-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-build-backlog-and-acceptance-criteria-v1.0.md | plan | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-content-and-claim-register-v1.0.md | registry | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-copy-standard-hv1-conformance-v1.0.md | framework | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-funnel-and-data-requirements-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-legal-and-compliance-requirements-v1.0.md | framework | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-media-asset-spec-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-requirements-specification-v1.0.md | plan | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| website-site-architecture-and-page-specs-v1.1.md | system-document | living | v1.1 | 2026-11-07 | Hybrid IP |  |
+| website-technical-seo-and-discovery-requirements-v1.0.md | system-document | living | v1.0 | 2026-11-07 | Hybrid IP |  |
+| consumer-terms-of-service-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
+| grievance-redressal-policy-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
+| legal-pack-status-v0.1.md | child-document | draft | v0.1 | 2026-11-07 | Closed IP |  |
+| privacy-notice-dpdp-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
+| refund-and-cancellation-policy-draft-v0.2.md | legal-instrument | draft | v0.2 | 2026-11-07 | Closed IP | non-canonical-type |
+| API-Platform-Audit-v1.0.md | audit | active | v1.0 | — | — | non-canonical-status |
+| AWS-Activate-Credit-and-Supabase-Migration-v1.0.md | adr | superseded-for-current-delivery | v1.3 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| AUDIT-AP-001-academy-api-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| AUDIT-BR-001-branch-reconciliation-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| AUDIT-FE-001-academy-frontend-v1.0.md | audit | living | v1.1 | 2026-10-30 | internal |  |
+| AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0.md | build-packet | active | v1.1 | — | — | non-canonical-status; non-canonical-type |
+| AUDIT-FE-003-quintt-repo-state-audit-prompt-v1.0.md | build-packet | active | v1.0 | — | — | non-canonical-status; non-canonical-type |
+| AUDIT-IN-001-academy-infra-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| AUDIT-PL-001-academy-platform-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| AUDIT-RDS-001-ledger-reconciliation-v1.0.md | — | — | — | — | — | no-frontmatter |
+| AUDIT-RDS-002-Results-2026-11-13-R2-v1.0.md | audit-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| AUDIT-RDS-002-Results-2026-11-13-v1.0.md | audit-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| AUDIT-RDS-002-post-cutover-verification-v1.0.md | audit | living | v1.1 | 2026-11-13 | Hybrid IP |  |
+| AUDIT-RDS-003-Results-2026-11-13-R2-v1.0.md | audit-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| AUDIT-RDS-003-Results-2026-11-13-v1.0.md | audit-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| AUDIT-RDS-003-aurora-content-verification-v1.0.md | audit | living | v1.1 | 2026-11-13 | Hybrid IP |  |
+| AUDIT-RDS-004-Results-2026-11-13-v1.0.md | audit-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| AUDIT-RDS-004-aurora-gap-enumeration-v1.0.md | audit | living | v1.0 | 2026-11-13 | Hybrid IP |  |
+| AUDIT-TU-001-academy-tutor-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| Audit-Packet-Standard-v1.0.md | protocol | living | v1.1 | 2026-10-30 | internal |  |
+| BUILD-A1-Results-2026-11-13-v1.0.md | build-results | final | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-A1-SOP-A-smoke-account-console-only-v1.0.md | guide | final | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-A1-api-connection-swap-to-aurora-v1.0.md | build | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| BUILD-A3-Results-2026-11-13-v1.0.md | build-results | final | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-A3-tutor-db-path-and-citation-gate-v1.0.md | build | living | v1.2 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| BUILD-AWS-010-Step1-Results-2026-10-30-v1.0.md | audit | locked | v1.0 | 2026-10-30 | internal |  |
+| BUILD-AWS-010-fly-to-aws-v1.0.md | sop | living | v1.8 | 2026-11-02 | internal |  |
+| BUILD-AWS-013-event-deploy-v1.0.md | — | active | v1.2 | — | — | non-canonical-status |
+| BUILD-AWS-014-ses-sns-setup-v1.0.md | sop | living | v1.2 | 2026-11-12 | internal |  |
+| BUILD-B1-Results-20261113-v1.0.md | — | RDS apply GREEN — byte-verified; residuals: D3b local lane + D6 (frontend stage) | v1.1 | — | — | non-canonical-status |
+| BUILD-B1-fde-learner-content-pack-v1.0.md | build-packet | authored-awaiting-pack-completion | v1.15 | 2026-11-13 | internal | non-canonical-status; non-canonical-type |
+| BUILD-B2-fde-assessment-item-bank-v1.0.md | — | SCOPED (recon vault-side complete; P0 probe out for founder run) | v1.3 | — | — | non-canonical-status |
+| BUILD-BR-003-reconciliation-sequence-v1.0.md | sop | living | v1.1 | 2026-10-30 | internal |  |
+| BUILD-CATALOGUE-021-two-programmes-and-pricing-v1.0.md | — | part-applied | v1.3 | — | — | non-canonical-status |
+| BUILD-CI-005-make-api-ci-green-v1.0.md | sop | living | v1.2 | 2026-10-30 | internal |  |
+| BUILD-CI-006-migration-chain-reproducible-v1.0.md | sop | living | v1.0 | 2026-10-30 | internal |  |
+| BUILD-CI-014-github-to-aws-v1.0.md | sop | active | v1.0 | — | internal | non-canonical-status |
+| BUILD-COMMIT-022-commit-and-deploy-v1.0.md | — | active | v1.2 | — | — | non-canonical-status |
+| BUILD-CONTENT-008-chain-is-truth-v1.0.md | sop | complete | v1.7 | 2026-10-30 | internal | non-canonical-status |
+| BUILD-CONTENT-018-sixteen-activity-headings-v1.0.md | build-packet | active | v1.2 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-CONTENT-020-criteria-3-and-5-v1.0.md | — | active | v1.0 | — | — | non-canonical-status |
+| BUILD-DNS-001-Results-2026-11-13-v1.0.md | build-results | final | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-DNS-001-private-db-link-v1.0.md | build | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| BUILD-FE-011-shell-and-palette-v1.0.md | sop | living | v1.0 | 2026-10-30 | internal |  |
+| BUILD-FE-019-supabase-key-recovery-v1.0.md | — | executed | v1.1 | — | — | non-canonical-status |
+| BUILD-FE-023-catalogue-d-add-v1.0.md | — | active | v1.1 | — | — | non-canonical-status |
+| BUILD-FE-025-r12-dashboard-v1.0.md | — | active | v1.1 | — | — | non-canonical-status |
+| BUILD-FE-028-app-shell-geometry-v1.0.md | build-packet | active | v1.2 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-029-build-guard-covers-every-variable-v1.0.md | build-packet | active | v1.1 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-030-daylight-token-layer-and-type-v1.0.md | build-packet | active | v1.11 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-031-favicon-and-brand-asset-v1.0.md | build-packet | active | v1.5 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-032-opacity-modifiers-compile-to-nothing-v1.0.md | build-packet | active | v1.0 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-033-marketing-website-design-system-and-archetypes-v1.0.md | build-packet | active | v1.1 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-FE-034-foundation-tokens-and-components-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-035-page-templates-and-first-route-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-036-home-academy-and-live-funnel-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-037-corrections-and-evidence-pages-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-038-four-routes-and-corrections-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-039-company-legal-and-routing-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-040-release-packet-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-FE-041-go-live-runbook-v1.0.md | build-packet | ready-to-relay | v1.0 | 2026-11-08 | Internal | non-canonical-status; non-canonical-type |
+| BUILD-LOCAL-012-local-environment-v1.0.md | sop | living | v1.5 | 2026-10-30 | internal |  |
+| BUILD-MERGE-016-verify-main-v1.0.md | build-packet | active | v1.2 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-OPS-024-ssh-is-down-site-is-up-v1.0.md | — | active | v1.0 | — | — | non-canonical-status |
+| BUILD-PLATFORM-026-programme-identity-and-account-surfaces-v1.0.md | — | active | v1.11 | — | — | non-canonical-status |
+| BUILD-PLATFORM-027-closing-the-platform-v1.0.md | — | active | v2.7 | — | — | non-canonical-status |
+| BUILD-PLATFORM-028-idempotency-fix-225141-v1.0.md | — | — | — | — | — | no-frontmatter |
+| BUILD-QA-G1-P2-ACTIVITY-EVIDENCE-CONTRACT-AUDIT-v1.0.md | build-packet | ready-for-read-only-preflight | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P2-AURORA-HARDENING-REMEDIATION-v1.0.md | build-packet | pass | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P2-LIVE-AURORA-CATALOG-AUDIT-v1.0.md | build-packet | ready-for-founder-read-only-execution | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-DIAGNOSTIC-v1.0.md | build-packet | approved-ready-for-founder-read-only-execution | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0.md | build-packet | source-repair-static-proof-pass-pr-review-pending | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0.md | build-packet | source-change-api-profile-repair-static-proof-pass-review-pending | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0.md | build-plan | w1-source-only-implemented-human-review-complete-stacked-pr-open | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-E1-PR-CI-SOURCE-ONLY-TEST-ISOLATION-v1.0.md | build-packet | approved | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0.md | decision-packet | pass | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0.md | build-packet | approved | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0.md | build-packet | s3g-pinned-mapping-capture-authorized | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0.md | governance-intake | p4-content-ratified-p5-policy-gaps-deferred | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P4-P5-PLATFORM-IMPLEMENTATION-v1.0.md | build-packet | packet-approved-source-only | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-G1-P5-FDE-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-v1.0.md | build-packet | source-only-preflight-authorized | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-QA-OPS-AURORA-ACADEMY-ADMIN-CONTROLLED-ROTATION-v1.0.md | build-packet | blocked-convergence-preflight-stop | v1.0 | — | restricted-ops | non-canonical-status; non-canonical-type |
+| BUILD-QA-OPS-AURORA-DIRECT-MASTER-RESET-AND-CONVERGENCE-v1.0.md | build-packet | pass | v1.0 | — | restricted-ops | non-canonical-status; non-canonical-type |
+| BUILD-RDS-APPLY-Results-2026-11-13-v1.0.md | build-results | final | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-status; non-canonical-type |
+| BUILD-RDS-APPLY-aurora-topup-and-ledger-repair-v1.0.md | build | living | v1.3 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| BUILD-SALVAGE-015-opencode-closeout-v1.0.md | build-packet | active | v1.1 | — | internal | non-canonical-status; non-canonical-type |
+| BUILD-SCHEMA-017-activity-submissions-v1.0.md | build-packet | active | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| Branch-Reconciliation-Results-2026-10-30-v1.0.md | audit | living | v1.1 | 2026-10-30 | internal |  |
+| Build-Packets-Index-v1.0.md | standing-index | living | v1.151 | 2026-11-05 | internal |  |
+| DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0.md | design-contract | source-only-implemented-human-review-complete-stacked-pr-open | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| Demo-Completion-Plan-2026-11-02-v1.0.md | plan | active | v1.1 | — | internal | non-canonical-status |
+| HANDOFF-ARENA2-coding-agent-topology-v1.0.md | build-packet | active | v1.0 | 2026-11-14 | internal | non-canonical-status; non-canonical-type |
+| OPS-ACCESS-001-mac-access-prep-v1.0.md | ops | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0.md | amendment-proposal | superseded-by-approved-source-only-amendment-result | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RECON-BR-002-branch-topology-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| RECON-BR-004-pr-check-diagnosis-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| RECON-BR-007-content-authority-pr-12-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| RELAY-FE-001-build-verification-and-production-truth-v1.0.md | relay-packet | ready-to-relay | v1.0 | 2026-11-07 | Internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0.md | result-record | pass | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0.md | results | pass | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P2-LIVE-AURORA-CATALOG-PREFLIGHT-2026-11-13-v1.0.md | results | stopped-required-function-absent | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-2026-11-13-v1.0.md | results | definitive-live-hardening-mismatch | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P2-LIVE-AURORA-PREFLIGHT-2026-11-13-v1.0.md | result | blocked_no_authenticated_database_session | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P2-SOURCE-CONTRACT-2026-11-13-v1.0.md | result | source_contract_pass_production_evidence_blocked | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0.md | result | aws-rds-migration-ledger-source-only-human-reviewed-stacked-pr-open | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0.md | result | evidence-recorded | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0.md | result | implemented_main | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P3-SOURCE-ONLY-PREFLIGHT-2026-11-13-v1.0.md | result | blocked | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0.md | results | mapped-source-change-required | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-2026-11-13-v1.0.md | result | source-only-amendment-implemented | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0.md | result | source-input-ready-platform-implementation-pending | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0.md | result | blocked | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P4-P5-FDE-SOURCE-IMPLEMENTATION-2026-11-13-v1.0.md | result | source-only-implemented-main-merged-later-acceptance-pending | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0.md | result | blocked | v1.0 | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0.md | result | blocked | v1.0 | — | internal | non-canonical-status; non-canonical-type |
+| RESULTS-QA-OPS-AURORA-DIRECT-MASTER-RESET-2026-11-13-v1.0.md | results | stopped-pending-read-only-state-reconciliation | v1.0 | — | restricted-ops | non-canonical-status; non-canonical-type |
+| RESULTS-QA-OPS-AURORA-ROTATION-PREFLIGHT-2026-11-13-v1.0.md | results | stopped-no-mutation | v1.0 | — | restricted-ops | non-canonical-status; non-canonical-type |
+| RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0.md | cutover-results | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| RUNBOOK-FE-M1-shell-fix-to-production-v1.0.md | runbook | active | v1.5 | — | — | non-canonical-status; non-canonical-type |
+| Recon-BR-002-Results-2026-10-30-v1.0.md | audit | living | v1.0 | 2026-10-30 | internal |  |
+| SEC-EXPOSE-001-Results-2026-11-13-v1.0.md | ops-results | living | v1.0 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| SEC-EXPOSE-001-db-public-access-closure-v1.0.md | ops | living | v1.1 | 2026-11-13 | Hybrid IP | non-canonical-type |
+| Folder-Structure-and-Taxonomy-v1.0.md | function-guide | living | v1.1 | 2026-11-07 | Hybrid IP | non-canonical-type |
 | Brand-Color-Enrichment-Approval-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | Founding-Team-Update-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | P1.1-Production-Verification-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
@@ -185,10 +374,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Quintt-Website-Release-State-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | Visual-System-Foundation-Release-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | Website-Narrative-and-Funnel-Release-2026-08-20.md | — | — | — | — | — | no-frontmatter |
-| academy-institutional-model-v1.md | framework | living | v1.0 | 2026-10-14 | Internal |  |
-| academy-platform-completion-tracker.md | registry | living | v1.14 | 2026-10-15 | Hybrid IP |  |
-| academy-platform-engineering-handoff.md | child-document | living | v1.3 | 2026-10-13 | Hybrid IP |  |
-| academy-tnsdc-demo-runbook.md | operational-runbook | living | v1.3 | 2026-10-16 | Internal — Authoritative |  |
 | board-people-dashboard-template-v1.0.md | template | locked | v1.0.1 | 2026-08-21 | Hybrid |  |
 | hr-analytics-dashboard-v1.0.md | framework | locked | v1.1.1 | 2026-08-21 | Closed |  |
 | annual-posh-training-plan-v1.1.md | plan | living | v1.1 | 2026-08-21 | Hybrid |  |
@@ -236,7 +421,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Design-Asset-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 | P1-Discoverability-Workstream-v1.0.md | — | — | — | — | — | no-frontmatter |
 | Website-Rebuild-State-Addendum-2026-08-20.md | — | — | — | — | — | no-frontmatter |
-| Human-Voice-Content-Standard-v0.1.md | framework | draft | v0.1 | 2026-08-11 | Internal — Authoritative |  |
+| Human-Voice-Content-Standard-v0.1.md | framework | locked | v0.1 | 2026-08-11 | Internal — Authoritative |  |
 | Human-Voice-Standard-Research-Briefing-2026-08-11.md | research-briefing | draft | v1.0 | 2026-08-11 | Internal — Register A |  |
 | Layer-2-GEO-Execution-Guide-v1.0.md | operational-guide | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | LinkedIn-Copy-Company-and-Founder-v1.0.md | content-asset | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
@@ -255,6 +440,7 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | registered-office-rental-agreement-v1.0.md | registry | living | v1.0 | 2026-09-17 | Closed IP |  |
 | tan-allotment-v1.0.md | registry | locked | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Brand-Color-System-v2.0.md | brand-design | locked | v2.0 | 2026-05-21 | Hybrid IP |  |
+| Voice-Tutor-Marketing-Content-v1.0.md | marketing-content | approved | v1.0 | 2026-11-07 | Public-Facing | non-canonical-status; non-canonical-type |
 | Customer-and-Product-Experience-Blueprint-v1.0.md | function-blueprint | locked | v1.0 | 2026-05-27 | Hybrid IP |  |
 
 ## 03_Verticals
@@ -527,6 +713,416 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Distributor-OS-Runbook-RB-SEC-TENANT-ISOLATION-001-Tenant-Isolation-Incident-Response-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Distributor-OS-Runbook-RB-WORKER-BACKLOG-002-Dispatch-Worker-Pool-Backlog-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
 | Distributor-OS-Runbooks-Registry-v1.0.md | vertical-kb | living | v1.0 | 2026-09-17 | Hybrid IP |  |
+| Vault-Recon-Summary-v1.0.md | reconnaissance | draft | v1.0 | 2026-05-30 | Hybrid IP | non-canonical-type |
+| Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md | vertical-kb | locked | v1.0.2 | 2026-06-01 | Hybrid IP |  |
+| Academy-Platform-System-Architecture-v1.0.md | vertical-kb | living | v1.0.2 | 2026-06-02 | Hybrid IP |  |
+| Academy-Platform-Tutor-Architecture-v1.0.md | vertical-kb | living | v1.0.5 | 2026-06-05 | Hybrid IP |  |
+| Lesson-Module-Architecture-v1.0.md | vertical-kb | living | v1.1 | 2026-08-14 | Hybrid IP |  |
+| Academy-Platform-API-Backend-Spec-v1.0.md | — | Accepted | v1.0.1 | — | — | non-canonical-status |
+| Academy-Platform-Assessment-Engine-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-Contract-Registry-v1.0.md | — | Living | v1.0.9 | — | — | non-canonical-status |
+| Academy-Platform-Data-Model-and-RLS-v1.0.md | — | Accepted | v1.2.1 | — | — | non-canonical-status |
+| Academy-Platform-Frontend-Spec-v1.0.md | — | Specified | v2.0 | — | — | non-canonical-status |
+| Academy-Platform-Infra-Spec-v1.0.md | — | Specified | v1.0.1 | — | — | non-canonical-status |
+| Academy-Platform-Platform-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-Spec-Registry-v1.0.md | — | living | v1.0 | — | — |  |
+| Academy-Platform-Tutor-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0.md | vertical-adr | locked | v1.0.2 | 2026-08-10 | Hybrid IP |  |
+| Academy-Platform-ADR-P002-Vector-Store-v1.0.md | vertical-adr | locked | v1.0.1 | 2026-06-01 | Hybrid IP |  |
+| Academy-Platform-ADR-P003-RAG-Pipeline-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-ADR-P004-Repo-Topology-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
+| Academy-Platform-ADR-P007-Indic-Speak-Voice-TTS-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| Academy-Platform-ADR-P008-Scheduled-Cohort-Voice-Tutor-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| Academy-Platform-ADR-P008-Scheduled-Premium-Mentor-v1.1.md | vertical-adr | locked | v1.1 | 2026-11-07 | Hybrid IP |  |
+| Academy-Platform-ADR-P009-GPU-Sizing-and-Scaling-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| Academy-Platform-ADR-P009-GPU-Sizing-and-Scaling-v1.1.md | vertical-adr | locked | v1.1 | 2026-11-07 | Hybrid IP |  |
+| Academy-Platform-ADR-P010-Lesson-Voiceover-Model-v1.0.md | vertical-adr | locked | v1.0 | 2026-11-07 | Hybrid IP |  |
+| BUILD-AP-001-academy-api-v1.0.md | build-guide | living | v1.0 | 2026-06-04 | internal | non-canonical-type |
+| BUILD-FE-001-academy-frontend-v1.0.md | — | living | v1.5 | — | — |  |
+| BUILD-IN-001-academy-infra-v1.0.md | — | living | v1.0.2 | 2026-08-10 | — |  |
+| BUILD-PL-001-academy-platform-v1.0.md | — | living | v1.0 | — | — |  |
+| BUILD-TU-001-academy-tutor-v1.0.md | build-guide | living | v1.0.1 | 2026-06-04 | internal | non-canonical-type |
+| Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14.md | architectural-decision-record | living | v1.0 | 2026-08-14 | Hybrid IP |  |
+| Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0.md | — | living | v1.1 | — | — |  |
+| Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0.md | — | living | v1.0 | — | — |  |
+| Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26.md | — | approved / implementation in progress | — | — | — | non-canonical-status |
+| Design-System.md | — | Living | v0.3 | — | — | non-canonical-status |
+| PH5-self-paced-curriculum-validation.md | — | — | — | — | — | no-frontmatter |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | — | — | — | — | — | yaml-error: mapping values are not allowed here |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-hi-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-COMMON-Cues-and-Closings-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-en-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-hi-v1.0.md | — | draft | v1.0 | — | — |  |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-kn-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-ml-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-ta-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.1-Python-as-an-Integration-Language-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.2-TypeScript-and-JSON-Contracts-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.1.3-Git-Tests-and-Repeatability-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.1-HTTP-Service-Basics-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.2-Async-and-Production-Hygiene-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F1.2.3-Model-Internals-and-Selection-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.1-Specifying-the-Task-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.2-Examples-and-Context-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.1.3-Structured-Outputs-and-Rationale-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.1-Ingestion-and-Chunking-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.2-Embeddings-and-Retrieval-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.2.3-Grounded-Generation-and-Citations-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.1-Retrieval-Quality-and-Reranking-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.2-Tools-Loops-and-Control-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F2.3.3-ReAct-Multi-Agent-and-MCP-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.1-Integration-Patterns-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.2-Reliability-and-Contracts-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.1.3-Identity-and-Authorization-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.1-Boundaries-and-Deployment-Shape-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.2-Cloud-Landing-Zones-and-Containers-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F3.2.3-Infrastructure-as-Code-and-Resilience-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.1-Evaluation-Starts-with-Intended-Use-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.2-RAG-and-Agent-Evaluation-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.1.3-Security-Privacy-and-Compliance-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.1-Logs-Metrics-and-Traces-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.2-Continuous-Delivery-and-Release-Gates-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F4.2.3-Incident-Response-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.1-Interview-for-Workflow-Evidence-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.2-Process-Mapping-and-Opportunity-Framing-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.1.3-Success-Criteria-and-Scope-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.1-Audience-Specific-Communication-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.2-Scope-Objections-and-Change-Control-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.2.3-Value-Realization-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.1-Validating-the-Integrated-System-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.2-Demonstration-and-Executive-Narrative-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| Academy-Tutor-Script-FDE-F5.3.3-Handover-and-Retrospective-te-v1.0.md | — | approved | v1.0 | — | — | non-canonical-status |
+| INDEX-Tutor-Scripts.md | index | — | v2.1 | 2026-11-16 | — | non-canonical-type |
 | 02_Hybrid-IP-Doctrine.md | foundation-document | locked (operational doctrine v1.0) | v1.0.1 | 2026-06-02 | — | non-canonical-status; non-canonical-type |
 | 03_Three-Layer-Canon-Composition-v1.1.md | foundation-document | locked | v1.1 | 2026-05-11 | — | non-canonical-type |
 | 04_SMART-Gatekeeping-Methodology.md | foundation-document | locked | v1.0.1 | 2026-06-02 | — | non-canonical-type |
@@ -603,19 +1199,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | T2.V3.2.2_RBI-Master-Direction_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
 | T2.V3.2.3_IRDAI-Guidelines_Tier-2-Delivery.md | delivery-guide | draft | v1.0 | 2026-06-01 | internal | non-canonical-type |
 | T2.V3.2.3_IRDAI-Guidelines_Tier-2.md | tier-2-expansion | draft | v1.0 | 2026-05-30 | internal | non-canonical-type |
-| Accreditation-Recognition-Roadmap.md | — | — | — | — | — | no-frontmatter |
-| CSR-Sponsorship-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| Capstone-IP-Consent-Form.md | — | — | — | — | — | no-frontmatter |
-| College-MoU-Template.md | — | — | — | — | — | no-frontmatter |
-| Faculty-Co-facilitator-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| IP-Doctrine.md | — | — | — | — | — | no-frontmatter |
-| NAAC-Documentation-Package.md | — | — | — | — | — | no-frontmatter |
-| Referral-Partner-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| Student-Enrolment-Terms-Privacy-Notice.md | — | — | — | — | — | no-frontmatter |
-| Tier3-Internship-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| Trainer-Contractor-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| Trainer-Employment-Agreement-Template.md | — | — | — | — | — | no-frontmatter |
-| University-Curriculum-Synopsis-Template.md | — | — | — | — | — | no-frontmatter |
 | Annual-Showcase-Playbook.md | — | — | — | — | — | no-frontmatter |
 | WS-FDP-00_Master-Architecture.md | — | — | — | — | — | no-frontmatter |
 | WS-FDP-D01_AI-Governance-Foundations.md | — | — | — | — | — | no-frontmatter |
@@ -651,7 +1234,6 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | ws-t2-s15-lesson.md | — | — | — | — | — | no-frontmatter |
 | WS-TC-00_Trainer-Certification-Programme.md | — | — | — | — | — | no-frontmatter |
 | WS-TC-01_Anchor-Paper-Specification.md | — | — | — | — | — | no-frontmatter |
-| MindFleet-Academy-Narrative-Doctrine-v1.0.md | playbook | living | v1.2 | 2026-06-12 | Hybrid IP |  |
 | Academy-Vault-Completion-Register-v1.0.md | project-tracking | living | v1.0.11 | 2026-05-31 | Hybrid IP |  |
 | Authoring-Workload-Tracker-v1.2.md | system-document | living | v1.2 | 2026-05-11 | — |  |
 | Canon-Cross-Reference-Map-v1.5.md | — | — | — | — | — | no-frontmatter |
@@ -674,38 +1256,104 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Chapter-Template-T2-Delivery.md | delivery-guide | draft | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
 | Chapter-Template-Tier1.md | canon-chapter | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
 | Chapter-Template-Tier2.md | tier-2-expansion | superseded | v1.0 | YYYY-MM-DD | internal | non-canonical-type |
-| Vault-Recon-Summary-v1.0.md | reconnaissance | draft | v1.0 | 2026-05-30 | Hybrid IP | non-canonical-type |
-| Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md | vertical-kb | locked | v1.0.2 | 2026-06-01 | Hybrid IP |  |
-| Academy-Platform-System-Architecture-v1.0.md | vertical-kb | living | v1.0.2 | 2026-06-02 | Hybrid IP |  |
-| Academy-Platform-Tutor-Architecture-v1.0.md | vertical-kb | living | v1.0.5 | 2026-06-05 | Hybrid IP |  |
-| Lesson-Module-Architecture-v1.0.md | vertical-kb | living | v1.1 | 2026-08-14 | Hybrid IP |  |
-| Academy-Platform-API-Backend-Spec-v1.0.md | — | Accepted | v1.0.1 | — | — | non-canonical-status |
-| Academy-Platform-Assessment-Engine-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-Contract-Registry-v1.0.md | — | Living | v1.0.9 | — | — | non-canonical-status |
-| Academy-Platform-Data-Model-and-RLS-v1.0.md | — | Accepted | v1.2.1 | — | — | non-canonical-status |
-| Academy-Platform-Frontend-Spec-v1.0.md | — | Specified | v2.0 | — | — | non-canonical-status |
-| Academy-Platform-Infra-Spec-v1.0.md | — | Specified | v1.0.1 | — | — | non-canonical-status |
-| Academy-Platform-Platform-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-Spec-Registry-v1.0.md | — | living | v1.0 | — | — |  |
-| Academy-Platform-Tutor-Spec-v1.0.md | — | Specified | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0.md | vertical-adr | locked | v1.0.2 | 2026-08-10 | Hybrid IP |  |
-| Academy-Platform-ADR-P002-Vector-Store-v1.0.md | vertical-adr | locked | v1.0.1 | 2026-06-01 | Hybrid IP |  |
-| Academy-Platform-ADR-P003-RAG-Pipeline-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P004-Repo-Topology-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| Academy-Platform-ADR-P006-OpenAPI-First-Contracts-v1.0.md | — | Accepted | v1.0 | — | — | non-canonical-status |
-| BUILD-AP-001-academy-api-v1.0.md | build-guide | living | v1.0 | 2026-06-04 | internal | non-canonical-type |
-| BUILD-FE-001-academy-frontend-v1.0.md | — | living | v1.5 | — | — |  |
-| BUILD-IN-001-academy-infra-v1.0.md | — | living | v1.0.2 | 2026-08-10 | — |  |
-| BUILD-PL-001-academy-platform-v1.0.md | — | living | v1.0 | — | — |  |
-| BUILD-TU-001-academy-tutor-v1.0.md | build-guide | living | v1.0.1 | 2026-06-04 | internal | non-canonical-type |
-| Academy-Platform-Frontend-Design-Thinking-AP-S6-2026-08-14.md | architectural-decision-record | living | v1.0 | 2026-08-14 | Hybrid IP |  |
-| Academy-Platform-Frontend-Phase2-Kombai-Design-Instructions-v1.0.md | — | living | v1.1 | — | — |  |
-| Academy-Platform-Frontend-Phase2-Scope-of-Work-v1.0.md | — | living | v1.0 | — | — |  |
-| Academy-Platform-Onboarding-Wizard-Decision-AP-S7-2026-08-26.md | — | approved / implementation in progress | — | — | — | non-canonical-status |
-| Design-System.md | — | Living | v0.3 | — | — | non-canonical-status |
-| PH5-self-paced-curriculum-validation.md | — | — | — | — | — | no-frontmatter |
-| Academy-Pilot-Readiness-Blueprint-v1.0.md | — | PROPOSED (Brain / masterpod) — for hand-off to Engineering (ctopod) | v1.0 | — | — | non-canonical-status |
+| F1.1.1_Python-as-an-Integration-Language.md | canon-chapter | draft | v1.0 | 2026-11-13 | internal | non-canonical-type |
+| F1.1.2_TypeScript-and-JSON-Contracts.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F1.1.3_Git-Tests-and-Repeatability.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F1.2.1_HTTP-Service-Basics.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F1.2.2_Async-and-Production-Hygiene.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F1.2.3_Model-Internals-and-Selection.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.1.1_Specifying-the-Task.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.1.2_Examples-and-Context.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.1.3_Structured-Outputs-and-Rationale.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.2.1_Ingestion-and-Chunking.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.2.2_Embeddings-and-Retrieval.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.2.3_Grounded-Generation-and-Citations.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.3.1_Retrieval-Quality-and-Reranking.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.3.2_Tools-Loops-and-Control.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2.3.3_ReAct-Multi-Agent-and-MCP.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3.1.1_Integration-Patterns.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3.1.2_Reliability-and-Contracts.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3.1.3_Identity-and-Authorization.md | canon-chapter | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3.2.1_Boundaries-and-Deployment-Shape.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F3.2.2_Cloud-Landing-Zones-and-Containers.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F3.2.3_Infrastructure-as-Code-and-Resilience.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.1.1_Evaluation-Starts-with-Intended-Use.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.1.2_RAG-and-Agent-Evaluation.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.1.3_Security-Privacy-and-Compliance.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.2.1_Logs-Metrics-and-Traces.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.2.2_Continuous-Delivery-and-Release-Gates.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4.2.3_Incident-Response.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.1.1_Interview-for-Workflow-Evidence.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.1.2_Process-Mapping-and-Opportunity-Framing.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.1.3_Success-Criteria-and-Scope.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.2.1_Audience-Specific-Communication.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.2.2_Scope-Objections-and-Change-Control.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.2.3_Value-Realization.md | chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.3.1_Validating-the-Integrated-System.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.3.2_Demonstration-and-Executive-Narrative.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5.3.3_Handover-and-Retrospective.md | canon-chapter | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F1-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F4-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5-Mastery-Bank-v1.0.md | assessment-bank | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| FDE-Exception-Protocol-v1.0.md | operating-protocol | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| FDE-Capstone-Rubric-v1.0.md | assessment-rubric | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| FDE-Viva-Rubric-v1.0.md | assessment-rubric | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| BUILD-B5-engine-handoff-v1.0.md | handoff | ready | v1.1 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-B5-fde-enrollment-payments-v1.0.md | build-packet | open | v1.9 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-B6-fde-onboarding-v1.0.md | build-packet | closed-verified | v1.3 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-C1-s3-voiceover-bucket-runbook-v1.0.md | ops-runbook | in-flight | v1.0 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-C2-C5-voiceover-schema-and-serve-v1.0.md | handoff | ready | v1.0 | — | — | non-canonical-status; non-canonical-type |
+| BUILD-C3-tts-gpu-launch-runbook-v1.0.md | ops-runbook | in-flight | v1.0 | — | — | non-canonical-status; non-canonical-type |
+| FDE-Capstone-Brief-v1.0.md | capstone-brief | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| _schema-v1.md | schema-contract | draft | v1.0 | — | — | non-canonical-type |
+| F1.1.1_Python-as-an-Integration-Language.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F1.1.2_TypeScript-and-JSON-Contracts.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F1.1.3_Git-Tests-and-Repeatability.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F1.2.1_HTTP-Service-Basics.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F1.2.2_Async-and-Production-Hygiene.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F1.2.3_Model-Internals-and-Selection.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.1.1_Specifying-the-Task.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.1.2_Examples-and-Context.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.1.3_Structured-Outputs-and-Rationale.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.2.1_Ingestion-and-Chunking.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.2.2_Embeddings-and-Retrieval.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.2.3_Grounded-Generation-and-Citations.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.3.1_Retrieval-Quality-and-Reranking.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.3.2_Tools-Loops-and-Control.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F2.3.3_ReAct-Multi-Agent-and-MCP.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.1.1_Integration-Patterns.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.1.2_Reliability-and-Contracts.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.1.3_Identity-and-Authorization.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.2.1_Boundaries-and-Deployment-Shape.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.2.2_Cloud-Landing-Zones-and-Containers.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F3.2.3_Infrastructure-as-Code-and-Resilience.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.1.1_Evaluation-Starts-with-Intended-Use.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.1.2_RAG-and-Agent-Evaluation.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.1.3_Security-Privacy-and-Compliance.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.2.1_Logs-Metrics-and-Traces.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.2.2_Continuous-Delivery-and-Release-Gates.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F4.2.3_Incident-Response.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.1.1_Interview-for-Workflow-Evidence.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.1.2_Process-Mapping-and-Opportunity-Framing.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.1.3_Success-Criteria-and-Scope.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.2.1_Audience-Specific-Communication.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.2.2_Scope-Objections-and-Change-Control.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.2.3_Value-Realization.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.3.1_Validating-the-Integrated-System.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.3.2_Demonstration-and-Executive-Narrative.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| F5.3.3_Handover-and-Retrospective.pack.md | canon-chapter | draft | 1.0 | — | — | non-canonical-type |
+| _Learner-Pack-Manifest-v1.0.md | learner-pack-manifest | living-production-record | v1.3 | 2026-11-13 | internal | non-canonical-status; non-canonical-type |
+| _checksum-register-20261113160000.md | — | — | — | — | — | no-frontmatter |
+| FDE-CAS-Addendum-v1.0.md | system-document | draft | v1.0 | 2026-10-29 | internal |  |
+| FDE-Programme-Blueprint-v1.0.md | vertical-kb | draft | v1.0.1 | 2026-10-29 | Hybrid IP |  |
+| F1-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F2-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-29 | internal | non-canonical-type |
+| F3-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
+| F4-Strand-Register-v1.0.md | strand-register | draft | v1.0 | 2026-10-30 | internal | non-canonical-type |
+| F5-Strand-Register-v1.0.md | strand-register | draft | v1.1 | 2026-10-30 | internal | non-canonical-type |
+| Academy-Pilot-Readiness-Blueprint-v1.0.md | plan | draft | v1.0 | 2026-10-30 | Hybrid IP |  |
 | Academy-Platform-Master-KB-v1.0.md | vertical-kb | living | v1.0.1 | 2026-06-02 | Hybrid IP |  |
 | MindFleet-Academy-Platform-Blueprint.md | — | Foundation document — seed for the dedicated platform project | v1.0 | — | — | non-canonical-status |
 | academy-platform-research-report-v1.0.md | — | — | — | — | — | no-frontmatter |
@@ -937,8 +1585,70 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | D-2026-10-06-current-plan-scoping-and-the-golden-path.md | decision-log | living | v1.0 | 2026-10-06 | Internal — Authoritative |  |
 | D-2026-10-06-pilot-ready-product-first.md | decision-log | living | v1.0 | 2026-10-06 | Internal — Authoritative |  |
 | D-2026-10-06-right-sized-gates.md | decision-log | living | v1.0 | 2026-10-06 | Internal — Authoritative |  |
+| Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0-pre-live-rebaseline-archive.md | plan | living | v1.0 | 2026-11-13 | Hybrid IP |  |
+| Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13.md | api-source-projection-inventory | completed-no-code-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-API-As-Is-Audit-2026-11-18.md | source-audit | completed-read-only | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13.md | delegated-api-source-route-reconciliation-authority | authorised-awaiting-api-lane-source-only-review | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-API-Learner-Analytics-Evidence-Review-2026-11-13.md | api-contract-evidence-review | insufficient-browser-evidence-no-code-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18.md | development-baseline | approved-read-only-baseline | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-API-and-Platform-Contract-Lock-2026-11-18.md | backend-contract-lock | infra-fresh-nonretry-diagnostic-design-authorised-analytics-route-reconciliation-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13.md | founder-contract-approval | approved-limited-platform-implementation-and-proof | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13.md | production-read-only-metadata-audit | completed-awaiting-platform-source-reconciliation | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13.md | founder-governance-approval | approved-no-code-infra-design-only | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13.md | founder-governance-approval | approved-platform-read-only-provenance-evidence | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13.md | delegated-infra-source-implementation-authority | merged-infra-test-patch-local-pass-pr-presentation-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13.md | infra-source-merge-evidence | merged-local-preflight-command-extraction-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13.md | infra-source-review | merge-authorised-local-preflight-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Disposable-Baseline-Design-2026-11-13.md | infrastructure-baseline-design | provenance-decision-required-no-implementation-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Disposable-Baseline-Readiness-2026-11-13.md | infrastructure-readiness-audit | no-safe-baseline-identified-founder-governance-decision-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13.md | delegated-infra-source-static-review-authority | completed-failed-safe-test-coverage-insufficient-test-patch-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13.md | infra-source-static-review-outcome | failed-safe-test-coverage-insufficient-source-test-change-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13.md | delegated-infra-source-test-implementation-authority | local-validation-passed-pr-presented-review-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13.md | infra-source-test-implementation-outcome | local-validation-passed-pr-presentation-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13.md | delegated-infra-source-pr-merge-authority | completed-source-only-offline-verifier-diagnostic-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13.md | infra-source-pr-merge-outcome | merged-source-only-offline-verifier-diagnostic-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13.md | delegated-infra-source-pr-presentation-authority | completed-pass-pr-review-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13.md | infra-source-pr-presentation-outcome | passed-pr-review-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13.md | delegated-infra-source-pr-review-authority | completed-pass-normal-merge-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13.md | infra-source-pr-review-outcome | passed-normal-merge-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13.md | founder-approved-infra-source-diagnostic-design-authority | authorised-awaiting-infra-lane-source-only-design | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13.md | delegated-infra-source-diagnostic-design-authority | completed-pass-minimal-source-implementation-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13.md | infra-source-diagnostic-design-outcome | implementation-merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13.md | delegated-infra-source-diagnostic-implementation-authority | completed-merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13.md | infra-source-diagnostic-implementation-outcome | merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13.md | delegated-infra-source-pr-merge-authority | completed-source-only-fresh-nonretry-diagnostic-design-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13.md | infra-source-pr-merge-outcome | merged-source-only-fresh-nonretry-diagnostic-design-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13.md | delegated-infra-source-pr-presentation-authority | completed-merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13.md | infra-source-pr-presentation-outcome | merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13.md | delegated-infra-source-pr-review-authority | completed-merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13.md | infra-source-pr-review-outcome | merged-source-only-fresh-local-authority-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13.md | infra-source-merge-evidence | merged-infra-test-patch-local-pass-pr-presentation-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Learner-Analytics-Browser-Manifest-2026-11-13.md | authenticated-browser-route-manifest | captured-api-route-reconciliation-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13.md | founder-governance-approval | approved-protocol-design-no-execution | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13.md | founder-controlled-read-only-execution-approval | execution-attempted-failed-safe-no-evidence | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13.md | controlled-production-read-protocol-design | protocol-drafted-execution-not-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Admin-Compatibility-Implementation-2026-11-13.md | platform-implementation-result | source-implemented-proof-blocked-not-release-ready | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13.md | platform-implementation-design | ready-for-founder-contract-approval | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-As-Is-Audit-2026-11-18.md | source-audit | completed-read-only | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13.md | platform-provenance-evidence-audit | path-b-negative-no-qualifying-artifact | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13.md | platform-source-to-live-reconciliation | completed-no-code-authorised | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13.md | delegated-platform-source-static-attestation-authority | completed-pass-infra-verifier-static-review-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13.md | platform-source-static-attestation-outcome | passed-infra-verifier-static-review-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13.md | delegated-local-offline-diagnostic-authority | consumed-failed-safe-infra-pr-presentation-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13.md | controlled-local-offline-diagnostic-outcome | failed-safe-forward-artifact-verification-platform-static-attestation-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13.md | delegated-production-read-only-preflight-authority | amended-preflight-and-offline-diagnostic-consumed-infra-pr-presentation-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13.md | controlled-production-read-only-preflight-outcome | failed-safe-no-migration-applied-symbolic-diagnostic-required | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13.md | founder-delegated-delivery-authority | infra-merged-local-preflight-command-extraction-pending | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Release-Validation-2026-11-13.md | platform-release-validation | source-merged-operations-gate-blocked | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13.md | controlled-production-read-only-preflight-outcome | failed-safe-offline-integrity-no-executor-preflight-invoked | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13.md | platform-rollback-artifact-evidence | merged-awaiting-infra-manifest-binding | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
+| Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13.md | platform-source-merge-evidence | merged-awaiting-aurora-release-mechanism | — | — | Hybrid IP | non-canonical-status; non-canonical-type |
 | Master-P0-P1-P2-Action-Register-v1.0.md | project-tracking | living | v1.0.19 | 2026-06-08 | Hybrid IP |  |
 | Senela-v1-Phase-0-Tracker.md | project-tracking | living | v1.1 | 2026-08-07 | Hybrid IP |  |
+| Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md | — | — | — | — | — | yaml-error: while scanning a quoted scalar |
+| Quintuple-Academy-Founder-Production-Release-Plan-Draft-v1.0.md | production-release-plan | blocked-draft | v1.0 | 2026-11-13 | Hybrid IP — restricted operational planning | non-canonical-status; non-canonical-type |
+| Quintuple-Academy-OpenCode-Source-Attested-Artifact-Handoff-v1.0.md | operational-handoff | authorised-source-artifact-preparation | v1.0 | 2026-11-13 | Hybrid IP — restricted operational handoff | non-canonical-status; non-canonical-type |
+| vault-renaming-and-organisation-plan-v1.0.md | plan | living | v1.3 | 2026-11-13 | Hybrid IP |  |
 | Assessment-Integrity-Research-2026-06.md | — | — | — | — | — | no-frontmatter |
 | Persona-Stratum-Recon-2026-05-27.md | audit | generated | v1.0 | 2026-05-27 | Internal — Authoritative |  |
 | Stage-H.0-P1-018-Upstream-Recon-2026-05-28.md | audit | generated | — | — | Hybrid IP |  |
@@ -1003,8 +1713,12 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Academy-The-Next-Wave-Voiceover-Script-v1.0.md | content-asset | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
 | MindFleet-Academy-Platform-Programme-Charter-v1.0.md | programme-charter | active | v1.0.2 | 2026-06-02 | Hybrid IP | non-canonical-status; non-canonical-type |
 | AP-S8-Blocker-and-Screen-Tracker.md | vertical-kb | living | v1.6 | 2026-08-16 | Internal — Authoritative |  |
-| Academy-Platform-PMO-and-Master-Index-v1.0.md | vertical-kb | living | v1.1 | 2026-08-12 | Internal — Authoritative |  |
-| Academy-Platform-Tech-PMO-and-Execution-Register-v1.0.md | vertical-kb | living | v1.28 | 2026-08-16 | Internal — Authoritative |  |
+| AWS-Activate-Credit-and-Supabase-Migration-v1.0.md | adr | living | v1.0 | 2026-11-07 | Hybrid IP | non-canonical-type |
+| Academy-Platform-PMO-and-Master-Index-v1.0.md | vertical-kb | living | v1.2 | 2026-11-06 | Internal — Authoritative |  |
+| Academy-Platform-Tech-PMO-and-Execution-Register-v1.0.md | vertical-kb | living | v1.29 | 2026-11-06 | Internal — Authoritative |  |
+| DEEP-AUDIT-2026-11-06.md | — | — | — | — | — | no-frontmatter |
+| Enterprise-Production-Readiness-Plan-v1.0.md | plan | living | v1.0 | 2026-11-07 | — |  |
+| FULL-STACK-AUDIT-2026-11-06.md | — | — | — | — | — | no-frontmatter |
 | INC-001-admin-students-500.md | production-incident | resolved | v1.3 | — | Internal — Authoritative | non-canonical-status; non-canonical-type |
 | PH5-admin-analytics-batch-progress-discovery.md | — | — | — | — | — | no-frontmatter |
 | PH5-production-state-audit-2026-08-25.md | — | — | — | — | — | no-frontmatter |
@@ -1031,9 +1745,24 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | File | Type | Status | Version | Updated | Class | Flag |
 |---|---|---|---|---|---|---|
 | AEO-GEO-AIO-Strategy-v1.0-superseded-2026-08-13.md | strategy-document | draft | v1.0 | 2026-06-08 | Hybrid IP | non-canonical-type |
+| Accreditation-Recognition-Roadmap-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| CSR-Sponsorship-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Capstone-IP-Consent-Form-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| College-MoU-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Faculty-Co-facilitator-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| IP-Doctrine-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | MindFleet-Academy-B2C-Blueprint-6Month-v1.0-superseded-2026-08-21.md | — | superseded | v1.1 | — | — |  |
 | MindFleet-Academy-B2C-Sprint-15Day-v1.0-superseded-2026-08-21.md | — | superseded | v1.1 | — | — |  |
+| MindFleet-Academy-Narrative-Doctrine-v1.0-superseded-2026-11-13.md | playbook | archived | v1.2 | 2026-11-13 | Hybrid IP |  |
+| NAAC-Documentation-Package-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Referral-Partner-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Student-Enrolment-Terms-Privacy-Notice-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
 | Technical-Standards-and-Practices-v1.0-superseded-2026-08-15.md | sop | superseded | v1.0 | 2026-08-15 | Hybrid IP |  |
+| Tier3-Internship-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Trainer-Contractor-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| Trainer-Employment-Agreement-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| University-Curriculum-Synopsis-Template-superseded-2026-11-13.md | — | — | — | — | — | no-frontmatter |
+| quintuple-academy-legacy-legal-and-gtm-retirement-v1.0.md | decision-log | locked | v1.0 | 2026-11-13 | Hybrid IP |  |
 | vault-master-architecture-v1.0-superseded-2026-05-27.md | canonical-document | superseded | v1.0 | 2026-05-20 | Internal — Authoritative |  |
 | Vault-Master-Architecture-v1.1-superseded-2026-06-01.md | canonical-document | superseded | v1.1 | 2026-05-27 | Internal — Authoritative |  |
 
@@ -1063,6 +1792,18 @@ tags: [vault-system, vault-index, generated, live-tracker]
 | Narrative-Hierarchy-Canonical-Elevation-Proposal-2026-08-11.md | vault-patch | draft | — | 2026-08-11 | Internal — Authoritative |  |
 | Website-Narrative-Canon-Change-Proposal-2026-08-20.md | — | — | — | — | — | no-frontmatter |
 
+## quintuple_academy_tts_batch
+
+| File | Type | Status | Version | Updated | Class | Flag |
+|---|---|---|---|---|---|---|
+| README.md | — | — | — | — | — | no-frontmatter |
+| MASTER-AUDIO-NAMING-DICTIONARY.md | — | — | — | — | — | no-frontmatter |
+| PROGRESS-TRACKER.md | — | — | — | — | — | no-frontmatter |
+| TUTOR-SCRIPTS-INTENSIVE-QA-REPORT.md | — | — | — | — | — | no-frontmatter |
+| notebook-reproduction.md | — | — | — | — | — | no-frontmatter |
+| listening-review-checklist.md | — | — | — | — | — | no-frontmatter |
+| qc-report.md | — | — | — | — | — | no-frontmatter |
+
 ---
 
 ## Compliance Flags (VMA v1.1)
@@ -1076,11 +1817,132 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/01_Strategy-and-Capital/Academy-Pilot-Readiness-Blueprint-v1.0.md | non-canonical-status |
 | 02_Functions/01_Strategy-and-Capital/V-Farm-CTO-Proposal-v0.1.md | non-canonical-type |
 | 02_Functions/01_Strategy-and-Capital/V-Farm-Initiative-Blueprint-v1.1.md | non-canonical-type |
-| 02_Functions/03_Engineering-and-Technology/AI-ML-Infrastructure-Architecture-v1.0.md | non-canonical-type; missing-version |
-| 02_Functions/03_Engineering-and-Technology/Engineering-Capability-Framework-v1.0.md | non-canonical-type |
-| 02_Functions/03_Engineering-and-Technology/MindFleet-for-Quintuple-Build-Sequencing-v1.0.md | non-canonical-type |
-| 02_Functions/03_Engineering-and-Technology/Observability-and-Audit-Infrastructure-v1.0.md | non-canonical-type; missing-version |
-| 02_Functions/03_Engineering-and-Technology/Proposals/P-2026-10-06-core-reset-and-pricing-unit.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/00_Function-Overview/Engineering-Capability-Framework-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/03_Design-Documents/AI-ML-Infrastructure-Architecture-v1.0.md | non-canonical-type; missing-version |
+| 02_Functions/03_Engineering-and-Technology/03_Design-Documents/Observability-and-Audit-Infrastructure-v1.0.md | non-canonical-type; missing-version |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Clinic-OS/INDEX-Clinic-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Collections-OS/INDEX-Collections-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Distributor-OS/INDEX-Distributor-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Edu-OS/INDEX-Edu-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/FDE-Programme/INDEX-FDE-Programme-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Logistics-OS/INDEX-Logistics-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Academy-Auth-Migration-Plan-Cognito-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Academy-Frontend-Completion-Plan-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/INDEX-MindFleet-Academy-Content.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/INDEX-MindFleet-Academy-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/MindFleet-for-Quintuple-Build-Sequencing-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Proposals/P-2026-10-06-core-reset-and-pricing-unit.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-box-deploy-and-rotation-runbook-v1.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Pharma-OS/INDEX-Pharma-OS-Engineering.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/build-fe-036-implementation-review-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/build-fe-037-implementation-review-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/build-fe-038-039-implementation-review-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/build-fe-040-implementation-review-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/founder-action-queue-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/00_Program-Control/relay-fe-001-results-and-corrections-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/home-page-narrative-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/02_Requirements/navigation-architecture-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/consumer-terms-of-service-draft-v0.2.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/grievance-redressal-policy-draft-v0.2.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/privacy-notice-dpdp-draft-v0.2.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/11_Website-Program/03_Legal/refund-and-cancellation-policy-draft-v0.2.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/API-Platform-Audit-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/AWS-Activate-Credit-and-Supabase-Migration-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-FE-002-ui-inventory-and-design-readiness-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-FE-003-quintt-repo-state-audit-prompt-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-002-Results-2026-11-13-R2-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-002-Results-2026-11-13-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-003-Results-2026-11-13-R2-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-003-Results-2026-11-13-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-004-Results-2026-11-13-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-A1-Results-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-A1-SOP-A-smoke-account-console-only-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-A1-api-connection-swap-to-aurora-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-A3-Results-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-A3-tutor-db-path-and-citation-gate-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-AWS-013-event-deploy-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-B1-Results-20261113-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-B1-fde-learner-content-pack-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-B2-fde-assessment-item-bank-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CATALOGUE-021-two-programmes-and-pricing-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CI-014-github-to-aws-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-COMMIT-022-commit-and-deploy-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CONTENT-008-chain-is-truth-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CONTENT-018-sixteen-activity-headings-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-CONTENT-020-criteria-3-and-5-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-DNS-001-Results-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-DNS-001-private-db-link-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-019-supabase-key-recovery-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-023-catalogue-d-add-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-025-r12-dashboard-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-028-app-shell-geometry-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-029-build-guard-covers-every-variable-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-030-daylight-token-layer-and-type-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-031-favicon-and-brand-asset-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-032-opacity-modifiers-compile-to-nothing-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-033-marketing-website-design-system-and-archetypes-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-034-foundation-tokens-and-components-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-035-page-templates-and-first-route-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-036-home-academy-and-live-funnel-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-037-corrections-and-evidence-pages-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-038-four-routes-and-corrections-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-039-company-legal-and-routing-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-040-release-packet-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-FE-041-go-live-runbook-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-MERGE-016-verify-main-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-OPS-024-ssh-is-down-site-is-up-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-PLATFORM-026-programme-identity-and-account-surfaces-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-PLATFORM-027-closing-the-platform-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P2-ACTIVITY-EVIDENCE-CONTRACT-AUDIT-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P2-AURORA-HARDENING-REMEDIATION-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P2-LIVE-AURORA-CATALOG-AUDIT-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-DIAGNOSTIC-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-API-PROFILE-NAMES-CI-ROOT-CAUSE-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-AUDITED-ANALYTICS-SOURCE-CHANGE-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-AWS-ONLY-MIGRATION-LEDGER-REPLACEMENT-PLAN-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-E1-PR-CI-SOURCE-ONLY-TEST-ISOLATION-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-GAP-SOURCE-OWNER-DISPOSITION-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P3-SOURCE-ONLY-ANALYTICS-READ-MODEL-CONTRACT-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P4-FDE-LESSON-UNIVERSE-MANIFEST-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P4-P5-FOUNDER-SME-APPROVAL-INTAKE-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P4-P5-PLATFORM-IMPLEMENTATION-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-G1-P5-FDE-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-OPS-AURORA-ACADEMY-ADMIN-CONTROLLED-ROTATION-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-QA-OPS-AURORA-DIRECT-MASTER-RESET-AND-CONVERGENCE-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-RDS-APPLY-Results-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-RDS-APPLY-aurora-topup-and-ledger-repair-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-SALVAGE-015-opencode-closeout-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-SCHEMA-017-activity-submissions-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/DESIGN-QA-G1-P3-AWS-RDS-MIGRATION-RUNNER-LEDGER-CONTRACT-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/Demo-Completion-Plan-2026-11-02-v1.0.md | non-canonical-status |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/HANDOFF-ARENA2-coding-agent-topology-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/OPS-ACCESS-001-mac-access-prep-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/PROPOSAL-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RELAY-FE-001-build-verification-and-production-truth-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P1-FDE-RUNTIME-METADATA-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P2-AURORA-HARDENING-REMEDIATION-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P2-LIVE-AURORA-CATALOG-PREFLIGHT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P2-LIVE-AURORA-FUNCTION-CATALOG-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P2-LIVE-AURORA-PREFLIGHT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P2-SOURCE-CONTRACT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P3-API-ANALYTICS-HANDOFF-PR-21-CI-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P3-E1-PR-OPEN-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P3-IMPLEMENTED-MAIN-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P3-SOURCE-ONLY-PREFLIGHT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P3-SOURCE-OWNER-DISCOVERY-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P4-F1.1.1-SOURCE-ANCHOR-AMENDMENT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P4-FDE-ASSESSMENT-BINDING-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P4-P5-FDE-APPARATUS-AUDIT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P4-P5-FDE-SOURCE-IMPLEMENTATION-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P4-SOURCE-INVENTORY-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-G1-P5-CAPSTONE-CERTIFICATE-SOURCE-INVENTORY-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-OPS-AURORA-DIRECT-MASTER-RESET-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-QA-OPS-AURORA-ROTATION-PREFLIGHT-2026-11-13-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/RUNBOOK-FE-M1-shell-fix-to-production-v1.0.md | non-canonical-status; non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/SEC-EXPOSE-001-Results-2026-11-13-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/SEC-EXPOSE-001-db-public-access-closure-v1.0.md | non-canonical-type |
+| 02_Functions/03_Engineering-and-Technology/Folder-Structure-and-Taxonomy-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Burn-Discipline/Burn-Model-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Cap-Table-Registry-v1.0.md | non-canonical-type |
 | 02_Functions/05_Finance-and-Capital-Operations/Statutory-Compliance/CA-Appointment-Brief-v1.0.md | non-canonical-type |
@@ -1092,6 +1954,7 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Layer-2-GEO-Execution-Guide-v1.0.md | non-canonical-type |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/LinkedIn-Copy-Company-and-Founder-v1.0.md | non-canonical-type |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/I-equals-MC2-Doctrine-Extension.md | non-canonical-type |
+| 02_Functions/09_Customer-and-Product-Experience/Brand-Design/Voice-Tutor-Marketing-Content-v1.0.md | non-canonical-status; non-canonical-type |
 | 03_Verticals/04_Pharma-OS/pharma-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
 | 03_Verticals/04_Pharma-OS/pharma-os-website-content-spec-v1.0.md | non-canonical-type; missing-version |
 | 03_Verticals/05_Logistics-OS/logistics-os-vertical-intelligence-brief-v1.0.md | non-canonical-type; missing-version |
@@ -1139,6 +2002,65 @@ In-scope files that parse cleanly but violate v1.1 canon (status/type vocabulary
 | 07_Operations/Cowork-Packets/Stage-O.1-cfopod-Triad-Lock.md | non-canonical-type |
 | 07_Operations/Cowork-Packets/Stage-O.3-Finance-P0-Compound-Write.md | non-canonical-type |
 | 07_Operations/Decision-Log/2026/Q3/D-2026-09-16-va5-investment-vfarm-engagement.md | non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-Admin-Entitlement-Projection-Inventory-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-As-Is-Audit-2026-11-18.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-Learner-Analytics-Browser-Manifest-Review-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-Learner-Analytics-Evidence-Review-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-and-Platform-As-Is-Audit-Baseline-2026-11-18.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-API-and-Platform-Contract-Lock-2026-11-18.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Admin-Entitlement-Compatibility-Approval-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Aurora-Admin-Metadata-Confirmation-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Disposable-Baseline-Design-Authority-Approval-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Disposable-Baseline-Provenance-Path-B-Approval-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Aurora-Single-Migration-Release-Implementation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Aurora-Single-Migration-Release-Merge-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Aurora-Single-Migration-Release-Review-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Disposable-Baseline-Design-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Disposable-Baseline-Readiness-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Static-Review-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Implementation-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Merge-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Presentation-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Forward-Artifact-Verifier-Test-Coverage-Pr-Review-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Fresh-Nonretry-Local-Diagnostic-Design-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Design-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Implementation-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Merge-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Presentation-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Offline-Verifier-Symbolic-Diagnostic-Pr-Review-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Infra-Preflight-Symbolic-Diagnostic-Merge-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Learner-Analytics-Browser-Manifest-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Path-A-Capture-Protocol-Design-Approval-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Path-A-Schema-Only-Capture-Execution-Approval-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Path-A-Schema-Only-Capture-Protocol-Design-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Admin-Compatibility-Implementation-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Admin-Read-Compatibility-Design-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-As-Is-Audit-2026-11-18.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Canonical-Baseline-Provenance-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Entitlement-Access-Reconciliation-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Forward-Artifact-Static-Attestation-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Offline-Integrity-Diagnostic-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Execution-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Read-Only-Preflight-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Release-Delegated-Authority-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Release-Validation-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Revised-Read-Only-Preflight-Outcome-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Revocation-Artifact-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Audits/Academy-Platform-Hotfix-Source-Merge-Evidence-2026-11-13.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Quintuple-Academy-Founder-Production-Release-Plan-Draft-v1.0.md | non-canonical-status; non-canonical-type |
+| 07_Operations/Project-Tracking/Quintuple-Academy-OpenCode-Source-Attested-Artifact-Handoff-v1.0.md | non-canonical-status; non-canonical-type |
 | 07_Operations/Recon-Reports/Stage-J.0-P1-021-Observability-Recon-2026-05-28.md | non-canonical-type |
 | 07_Operations/Recon-Reports/Stage-K.0-Vault-State-Recon-2026-06-08.md | non-canonical-type |
 | 07_Operations/Session-Summaries/Engineering-ctopod/ENG-CTOPOD-03.md | non-canonical-status; non-canonical-type |
@@ -1160,6 +2082,25 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 |---|---|
 | 00_Vault-System/Session-Recaps/S-44-recap.md | yaml-error: mapping values are not allowed here |
 | 00_Vault-System/Session-Recaps/Session-Recap-S-42.md | yaml-error: mapping values are not allowed here |
+| 02_Functions/03_Engineering-and-Technology/03_Design-Documents/Relay-Topology-2026-11-02-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/05_Audits-and-Assessments/API-Platform-Audit-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/05_Audits-and-Assessments/Audit-Results-2026-10-30-Academy-Repos-v1.0.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/05_Audits-and-Assessments/Citation-Coverage-Register-2026-11-04-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/07_Programme/AI-Governance-Experience-v1.0.md | yaml-error: while scanning a block scalar |
+| 02_Functions/03_Engineering-and-Technology/07_Programme/Academy-Delivery-Roadmap-2026-Q4-v1.0.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/07_Programme/Delivery-Programme-Status-2026-10-30-v1.0.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/07_Programme/Vertical-Core-Docs-Linkage-Registry-v1.0.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/08_Products/Edu-OS/Edu-OS-Frontend-Packet-3-Local-Run-Hardening-2026-08-25.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Design-Direction-Academy-Daylight-and-Phosphor-v1.0.md | yaml-error: while scanning a block scalar |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Design-Milestone-Cadence-v1.0.md | yaml-error: while scanning a block scalar |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/Platform-Completion-Definition-2026-11-03-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-institutional-model-v1.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-platform-completion-tracker.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-platform-engineering-handoff.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/08_Products/MindFleet-Academy/academy-tnsdc-demo-runbook.md | malformed-fence |
+| 02_Functions/03_Engineering-and-Technology/10_Runbooks/AWS-Console-Runbook-2026-11-02-v1.0.md | yaml-error: while scanning an alias |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/AUDIT-RDS-001-ledger-reconciliation-v1.0.md | no-frontmatter |
+| 02_Functions/03_Engineering-and-Technology/Build-Packets/BUILD-PLATFORM-028-idempotency-fix-225141-v1.0.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Brand-Color-Enrichment-Approval-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/Founding-Team-Update-2026-08-20.md | no-frontmatter |
 | 02_Functions/03_Engineering-and-Technology/Website-Releases/P1.1-Production-Verification-Addendum-2026-08-20.md | no-frontmatter |
@@ -1176,64 +2117,202 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/P1-Discoverability-Workstream-v1.0.md | no-frontmatter |
 | 02_Functions/06_Business-Sales-and-GTM/Marketing-Discipline/Company-Narrative/Website-Dev/00_Master-Tracker/Website-Rebuild-State-Addendum-2026-08-20.md | no-frontmatter |
 | 02_Functions/08_Legal-and-Governance/IP-Doctrine/source-research/I = MC2 - Pressure-Testing the Energy-Intensity and De-Concentration Thesis.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Accreditation-Recognition-Roadmap.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/CSR-Sponsorship-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Capstone-IP-Consent-Form.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/College-MoU-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Faculty-Co-facilitator-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/IP-Doctrine.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/NAAC-Documentation-Package.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Referral-Partner-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Student-Enrolment-Terms-Privacy-Notice.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Tier3-Internship-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Contractor-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/Trainer-Employment-Agreement-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/05_Legal-Documents/University-Curriculum-Synopsis-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S04_Data-Foundation.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S06_AI-Governance-Lifecycle.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s05-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s06-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s10-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
-| 03_Verticals/02_MindFleet-Academy/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
-| 03_Verticals/03_MindFleet-Academy-Platform/academy-platform-research-report-v1.0.md | no-frontmatter |
+| 03_Verticals/02_Academy/05_Release-Records/PH5-self-paced-curriculum-validation.md | no-frontmatter |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Policy-Framework-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-of-Data-Governance-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-en-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/HI/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-hi-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/KN/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-kn-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/ML/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ml-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TA/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-ta-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S01-AI-in-the-Real-World-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S02-AI-Risk-Periodic-Table-Part1-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S03-AI-Risk-Periodic-Table-Part2-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S04-Data-Foundation-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S05-Data-Governance-Practice-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S06-AI-Governance-Lifecycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S07-India-AI-Regulatory-Landscape-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S08-Global-AI-Governance-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S09-Autonomous-Enterprise-Careers-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T1-S10-Integration-Assessment-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S01-Quintuple-Persona-Mesh-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S02-Quintuple-Governance-Cycle-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S03-Quintuple-Protocol-Stack-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S04-AI-Risk-Periodic-Table-Deep-Dive-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S05-OWASP-Top-10-for-LLM-Applications-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S06-NIST-AI-Risk-Management-Framework-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S07-EU-AI-Act-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S08-Indian-AI-Governance-Laws-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S09-Autonomous-Enterprise-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S10-Eight-Pillars-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S11-DPDPA-2023-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S12-RBI-Master-Direction-on-IT-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S13-IRDAI-Information-Cyber-Security-Guidelines-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S14-Capstone-Integration-Architecture-Selection-Pathways-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/06_Tutor-Scripts/AG/TE/Academy-Tutor-Script-WS-T2-S15-Capstone-Defence-Protocol-te-v1.0.md | yaml-error: mapping values are not allowed here |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D1_Tier-2-Capstone-Integration-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D2_Capstone-Selection-Pathways.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D3_Examiner-Training-Material.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Annual-Showcase-Playbook.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-00_Master-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D01_AI-Governance-Foundations.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D02-D04_Data-Architecture-Regulation-Cofacilitation.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/FDP/WS-FDP-D05-D06_Assessor-Training-Certification.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Hackathon-Design-Template.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S01_AI-in-the-Real-WorldWS-T1-S01_AI-in-the-Real-World.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S02_AI-Risk-Periodic-Table-Part1.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S03_AI-Risk-Periodic-Table-Part2.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S04_Data-Foundation.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S05_Data-Governance-Practice.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S06_AI-Governance-Lifecycle.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S07_India-AI-Regulatory-Landscape.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S08_Global-AI-Governance.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S09_Autonomous-Enterprise-Careers.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier1/WS-T1-S10_Integration-Assessment.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s01-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s02-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s03-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s04-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s05-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s06-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s07-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s08-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s09-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s10-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s11-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s12-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s13-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s14-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Tier2/ws-t2-s15-lesson.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-00_Trainer-Certification-Programme.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/06_Delivery-Toolkit/Trainer-Certification/WS-TC-01_Anchor-Paper-Specification.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Cross-Reference-Map-v1.5.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Canon-Decisions-Log-v2.4-FINAL.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Edu-OS-Reconnaissance-Methodology.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/Series-A-IR-Narrative-Academy.md | no-frontmatter |
+| 03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/04_Learner-Pack/migration/_checksum-register-20261113160000.md | no-frontmatter |
+| 03_Verticals/02_Academy/academy-platform-research-report-v1.0.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Class_11_Computer_Science_English_2024_Edition-www.tntextbooks.in.md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/Edu OS Deep Research Vault — 12 Files (2025–2026).md | no-frontmatter |
 | 03_Verticals/08_Edu-OS/edu-os-developer-integration-spec.md | no-frontmatter |
@@ -1248,14 +2327,37 @@ Files whose frontmatter could not be parsed cleanly. Each is a VMA §8 complianc
 | 07_Operations/Cowork-Packets/Stage-J.2-P1-021-Observability-Author.md | yaml-error: mapping values are not allowed here |
 | 07_Operations/Cowork-Packets/Stage-K.1-Structural-Housekeeping.md | yaml-error: mapping values are not allowed here |
 | 07_Operations/Decision-Log/2026/Q3/D-2026-09-19-vfarm-taxonomy-correction-and-completion.md | no-frontmatter |
+| 07_Operations/Project-Tracking/Quintuple-Academy-Completion-and-Production-Live-Plan-v1.0.md | yaml-error: while scanning a quoted scalar |
 | 07_Operations/Recon-Reports/Assessment-Integrity-Research-2026-06.md | no-frontmatter |
 | 07_Operations/Session-Summaries/Academy-Platform-Engineering/Academy-Platform-Engineering-Session-AP-S10-2026-08-16.md | no-frontmatter |
 | 07_Operations/Session-Summaries/MindFleet-Academy/MindFleet-Academy-Session-AP-S11-2026-08-17.md | no-frontmatter |
 | 07_Operations/Session-Summaries/quintt-website-rebuild/Session-Recap-2026-08-20-ENG-CTOPOD-01.md | no-frontmatter |
+| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/DEEP-AUDIT-2026-11-06.md | no-frontmatter |
+| 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/FULL-STACK-AUDIT-2026-11-06.md | no-frontmatter |
 | 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-admin-analytics-batch-progress-discovery.md | no-frontmatter |
 | 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-production-state-audit-2026-08-25.md | no-frontmatter |
 | 07_Operations/Vertical-Operations/MindFleet-Academy-Platform/PMO/PH5-self-paced-curriculum-conversion-and-staging.md | no-frontmatter |
 | 08_Templates/Research/remaining-verticals-developer-integration-spec.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Accreditation-Recognition-Roadmap-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/CSR-Sponsorship-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Capstone-IP-Consent-Form-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/College-MoU-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Faculty-Co-facilitator-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/IP-Doctrine-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/NAAC-Documentation-Package-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Referral-Partner-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Student-Enrolment-Terms-Privacy-Notice-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Tier3-Internship-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Trainer-Contractor-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/Trainer-Employment-Agreement-Template-superseded-2026-11-13.md | no-frontmatter |
+| 09_Archive/Superseded-Versions/2026/University-Curriculum-Synopsis-Template-superseded-2026-11-13.md | no-frontmatter |
 | AGENTS.md | no-frontmatter |
 | _Inbox/Website-Narrative-Canon-Change-Proposal-2026-08-20.md | no-frontmatter |
+| quintuple_academy_tts_batch/README.md | no-frontmatter |
+| quintuple_academy_tts_batch/manifests/MASTER-AUDIO-NAMING-DICTIONARY.md | no-frontmatter |
+| quintuple_academy_tts_batch/manifests/PROGRESS-TRACKER.md | no-frontmatter |
+| quintuple_academy_tts_batch/manifests/TUTOR-SCRIPTS-INTENSIVE-QA-REPORT.md | no-frontmatter |
+| quintuple_academy_tts_batch/notebook-reproduction.md | no-frontmatter |
+| quintuple_academy_tts_batch/qc/listening-review-checklist.md | no-frontmatter |
+| quintuple_academy_tts_batch/qc/qc-report.md | no-frontmatter |
 

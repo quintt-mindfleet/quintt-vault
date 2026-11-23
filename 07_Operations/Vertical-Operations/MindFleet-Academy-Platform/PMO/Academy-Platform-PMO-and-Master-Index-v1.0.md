@@ -40,7 +40,7 @@ tags: [academy-platform, pmo, master-index, register, governance]
 
 **In scope:** Every document that governs or records the MindFleet Academy Platform's
 design, architecture, decisions, and build-programme tracking. Curriculum canon content
-itself (chapters, frameworks, assessment banks — `03_Verticals/02_MindFleet-Academy/`)
+itself (chapters, frameworks, assessment banks — `03_Verticals/03_MindFleet-Academy-Platform/07_Programmes/01_AI-Governance-Programme/`)
 is out of scope for this index; only the *platform* that delivers it is tracked here.
 
 **Relationship to Edu-OS:** Edu-OS's own master index (R01) currently states MAP is

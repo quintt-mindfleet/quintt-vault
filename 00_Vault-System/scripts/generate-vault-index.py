@@ -88,10 +88,9 @@ CANONICAL_TYPES = {
 }
 
 # Project-scope convenience: paths under these prefixes are PARKED (out of scope per the
-# Academy-defer decision). Their compliance violations are tallied separately, not hidden.
+# Academy reference-only boundary). Their compliance violations are tallied separately, not hidden.
 PARKED_PREFIXES = (
-    "03_Verticals/02_MindFleet-Academy",
-    "03_Verticals/03_MindFleet-Academy-Platform",
+    "03_Verticals/02_Academy",
     "07_Operations/Vertical-Operations/MindFleet-Academy-Platform",
 )
 
