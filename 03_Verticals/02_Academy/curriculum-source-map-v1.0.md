@@ -78,9 +78,9 @@ This conflict is noted, not resolved here.
 Path to the citing spec (these specs reference canon chapters in `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/`):
 
 - 03_Verticals/02_Academy/Academy-Platform-Master-KB-v1.0.md
-- 03_Verticals/02_Academy/01_Architecture/Academy-Platform-Tutor-Architecture-v1.0.md
-- 03_Verticals/02_Academy/01_Architecture/Academy-Platform-System-Architecture-v1.0.md
-- 03_Verticals/02_Academy/01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md
+- 03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-Tutor-Architecture-v1.0.md
+- 03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-System-Architecture-v1.0.md
+- 03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md
 - 03_Verticals/02_Academy/00_Recon/Vault-Recon-Summary-v1.0.md
 - 03_Verticals/02_Academy/03_ADR/Academy-Platform-ADR-P002-Vector-Store-v1.0.md
 - 03_Verticals/02_Academy/04_Build-Guides/BUILD-AP-001-academy-api-v1.0.md
@@ -164,3 +164,5 @@ Base SHA: ed83f683f541b9cf7a4f23b5bfd50c2cf2247670.
 | Date | Change |
 |---|---|
 | 2026-11-23 | Updated exact paths to existing AG sources after Founder-directed physical relocation; no source content or lifecycle status was approved or changed. |
+
+| 2026-11-23 | Updated legacy Academy architecture paths after physical relocation; document statuses and authority remain unchanged. |
