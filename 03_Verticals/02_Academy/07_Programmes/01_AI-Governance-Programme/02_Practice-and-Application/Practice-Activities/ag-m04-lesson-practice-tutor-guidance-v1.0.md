@@ -1,0 +1,46 @@
+---
+title: "AG Module 4 — Lesson Practice Tutor Guidance"
+type: vertical-kb
+status: draft
+version: v1.0
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[ag-m04-lesson-practice-activities-v1.0]]"
+  - "[[ag-lesson-practice-blueprint-v1.0]]"
+  - "[[academy-tutor-architecture-v1.0]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/ag-m04-lesson-practice-tutor-guidance-v1.0.md"
+tags: [academy, ai-governance, practice, internal-guidance, draft]
+---
+
+# AG Module 4 — Lesson Practice Tutor Guidance
+
+**Internal draft.** Not learner-facing material, a voice script, a formal assessment key or a scoring rubric. File separation does not enforce access. The associated learner activities are formative and remain subject to Founder review. Case material is fictional and is not an approved teaching case or Context Pack.
+
+Use multiple patterns to guide the tutor, not classify or grade learners automatically. The tutor may question, explain, demonstrate, scaffold, challenge and provide feedback under [[academy-tutor-architecture-v1.0]]; these cues neither constrain its approved repertoire nor exhaust possible responses. Recognise defensible alternatives, label assumptions, avoid unsupported claims and refer legal or specialist questions appropriately. Do not solicit real personal or confidential information. Ordinary private text-tutor support is not automatically faculty reviewed; sponsors do not receive private chats, raw answers or faculty notes by default. Formal assessment requires separate prior disclosure, standards and an assigned Quintuple-approved human assessor. No scripts, audio, onboarding, frontend or database changes are authorised here.
+
+## AG-M04-L01-P1 — Response patterns
+
+- **Sound reasoning:** A request date or urgency indicator may be relevant; neither the input nor its source is established. Ask the learner for an evidence question or trade-off rather than simply repeating an answer.
+- **Incomplete or unsupported:** If metadata is confused with the data item, ask what describes the item and its origin.
+- **Alternative or uncertainty:** Accept different relevant data if stated as hypothetical and tied to the task. If the learner is stuck, return to the specific decision or item and ask one smaller question.
+
+## AG-M04-L02-P1 — Response patterns
+
+- **Sound reasoning:** An old urgency status may be well formatted but unsuitable; view and correction privileges need separate decisions. Ask the learner for an evidence question or trade-off rather than simply repeating an answer.
+- **Incomplete or unsupported:** If access is treated as permission for every use, ask about purpose and scope.
+- **Alternative or uncertainty:** Accept another quality dimension when connected to the use and decision. If the learner is stuck, return to the specific decision or item and ask one smaller question.
+
+## AG-M04-L03-P1 — Response patterns
+
+- **Sound reasoning:** Need, recipients, processing conditions and lifecycle require review; a list of data types is not a legal conclusion. Ask the learner for an evidence question or trade-off rather than simply repeating an answer.
+- **Incomplete or unsupported:** If removing names is claimed to prove anonymity, ask about other identifying details.
+- **Alternative or uncertainty:** Accept a recommendation to use a fictional example or pause pending review. If the learner is stuck, return to the specific decision or item and ask one smaller question.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v1.0 | 2026-11-23 | Initial AG formative practice content draft for Founder review. |
