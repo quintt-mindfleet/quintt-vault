@@ -18,7 +18,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 # AG M1 L1 — English Master Script Register
 
-**Internal draft.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; pilot: [[ag-m01-l01-english-master-script-v0.1]]. The script, its persona and this register are not approved for production. This restricted lineage document is not part of an engineering voice-generation package; file location does not enforce access.
+**Internal draft; pilot on hold.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; pilot: [[ag-m01-l01-english-master-script-v0.1]]. The Founder requested a blueprint before script authoring; the pilot requires revision after [[ag-english-voice-script-blueprint-v0.1]] is reviewed and voice testing is authorised. The script, persona and this register are not approved for production. This restricted lineage document is not part of an engineering voice-generation package; file location does not enforce access.
 
 | Spoken segment | Source lesson step | Purpose and join |
 |---:|---|---|

@@ -1,0 +1,100 @@
+---
+title: "AG English Voice Tutor Script Blueprint — Edge-TTS Copy-and-Paste"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[ag-edge-tts-voice-research-and-validation-v0.1]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
+  - "[[academy-tutor-architecture-v1.0]]"
+  - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
+  - "[[ag-m01-l01-english-master-script-register-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-english-voice-script-blueprint-v0.1.md"
+tags: [academy, voice-tutor, english, edge-tts, script-blueprint, draft]
+---
+
+# AG English Voice Tutor Script Blueprint — Edge-TTS Copy-and-Paste
+
+## 1. Purpose and status
+
+**Draft for Founder review; not a production instruction or approved script.** Define an English voice-tutor script that can be copied, segment by segment, into the Founder's chosen Edge-TTS website without manual rewriting. Voice preference: **English–India–NeerjaExpressive** first; **English–India–Neerja** second. These are the Founder's preferred options, not a claim that either has been acoustically tested or approved for all content. See [[ag-edge-tts-voice-research-and-validation-v0.1]] for evidence, limitations and a listening protocol.
+
+The earlier [[ag-m01-l01-english-master-script-v0.1]] was a premature illustrative pilot, not a validated copy-paste script. **Hold it:** do not produce audio or scale it; review and revise it against an approved blueprint and observed voice tests first. This blueprint is the requested first deliverable, not approval to prepare more scripts, generate audio, process content externally or implement tooling.
+
+The source is an approved complete written English lesson. A voice script is a separately reviewed spoken explanation derived from it. English is the authoritative master for later, separately reviewed regional scripts. Prepared audio is reusable and non-interactive; the text tutor remains governed by the full [[academy-tutor-architecture-v1.0]]. No claims of live voice response, new sequence, formal assessment or implemented avatar are implied.
+
+## 2. The copy-and-paste contract
+
+A production-ready **segment payload** should consist solely of the words and ordinary punctuation intended to be spoken. The operator copies **one complete payload**, chooses the reviewed voice and settings, generates one audio file and saves it. The actual site interface and limits must be verified at production time. A modular script contains multiple separately usable payloads and a separately protected internal register:
+
+- **Copy/paste payload:** spoken text only. No Markdown headings, YAML, XML/SSML, labels, directions, URLs, stage notes, tables, code fences, placeholders, bracketed cues or timing marks. No hidden instructions that might be read aloud. A standalone plain-text file per segment is the recommended handoff format, subject to approval.
+- **Internal register, not pasted:** source lesson and step/version; script and segment IDs/version; order; text filename; intended voice/settings; pronunciation decisions; owner/reviewer; test outcome; audio lineage; status; joins; change history and open issues. The filename and ID must not be included in the text the learner hears unless intentionally scripted.
+- **Minimum production information:** approved payload plus only the operator's needed voice, playback setting and file-naming instructions. Do not provide the full lesson, internal tutor guidance, proprietary source notes, assessment keys or learner data merely to make audio. A script reveals its spoken content; file separation does not itself provide security.
+- **Single source of spoken truth:** preserve the approved exact payload and a separate internal mapping back to the authoritative written terms. Phonetic spellings are production text, not replacements for accurate written lesson terms, readable transcripts or accessibility labels. The final published transcript should be meaning-faithful and use the approved canonical spellings, checked against the audio.
+
+No claim is made that a website supports a particular text size, format, predictable pause duration, uninterrupted output or file naming. Test these in the actual interface. If a segment is rejected or truncated, re-segment at a complete thought and re-review both parts and the join rather than silently dropping text.
+
+## 3. Write for hearing, not for a page
+
+1. Give each segment one coherent teaching purpose and a clear link to the preceding and following segment. The first and last words must still make sense when generated separately and played in order. Avoid unexplained “as you saw above” or claims that the tutor has heard an answer.
+2. Use natural spoken sentences, concrete examples and varied rhythm. Punctuation can influence delivery but is not a reliable timing command; test commas, full stops, question marks and paragraph breaks. Do not assume an em dash creates a fixed pause.
+3. Explain relationships in words rather than relying on tables, diagrams, colour, bullets, links or visual position. Where a visual remains important, describe enough for a listener and retain an accessible written alternative.
+4. Invite a learner to think or pause without implying the recording waits, listens, grades, sees progress or responds. Any optional text-tutor handoff must accurately distinguish interactive text from prepared audio and depend on actual availability. Avoid universal time locks and mandatory listening.
+5. Preserve the written lesson's meaning, facts, uncertainty and capability. Verify all examples and legal statements; fictional cases remain identified as fictional. Do not add invented biographical details, unsupported deployment claims, statistics, legal conclusions or false conversational praise. The persona's name remains unapproved.
+6. Avoid dense acronym runs, excessive lists and unexplained abbreviations. When an initialism matters, introduce the full approved term and then its intended spoken form. Do not force an invented phonetic rendering when a natural expansion is clearer.
+
+The Human-Voice standard is a useful editorial lens for natural, accurate language; its corporate communications scope does not automatically make it a tutor-script specification. No statistical style target or AI detector is a substitute for listening and comprehension review.
+
+## 4. Acoustic normalization: proposed candidates, not verified rules
+
+The Founder's previous observations are valuable test inputs: difficult regulator initialisms, JSON, skipped code blocks and omitted symbols. They are not proof of a universal Edge-TTS behavior. Pronunciation varies with voice, context, punctuation, site, settings and service changes. The following spellings are **candidates to test**, not guarantees or approved glossary entries.
+
+| Written source | Intended meaning in speech | Candidate paste form(s) for A/B testing | Risk / required review |
+|---|---|---|---|
+| AI | letters A and I | `A I`; `artificial intelligence` | Test both voices in a sentence; spaced letters might be joined or misread. |
+| IRDAI | named Indian insurance regulator, often spoken as individual letters | `I R D A I`; full official name | Confirm intended pronunciation and meaning with content owner; test in context. |
+| DPDPA | initialism for the Act | `D P D P A`; full official Act name | Confirm intended spoken form and legal accuracy; do not guess commencement. |
+| RBI | initialism | `R B I`; `Reserve Bank of India` | Different expansions can change what is literally spoken; review first use. |
+| SEBI | acronym commonly spoken as a word | `SEBI`; `Sebi`; full official name | Do not force spelling out; decide intended sound and test. |
+| API / LLM / LLMs | letter names; plural of LLM | `A P I`; `L L M`; `large language models` | `L L Ms` may be misread; use an explicit plural and listen. |
+| JSON | established term commonly spoken “jay-son” | `JSON`; `J SON`; `J-Son` | User reports `J SON` as helpful; actual pronunciation is untested here. Do not silently change the term's technical meaning. |
+| SQL | intended pronunciation must be specified | `S Q L`; `sequel` | Both pronunciations are used; choose a curriculum convention and test. `Sequel` may be confused with an ordinary word. |
+| OAuth / JWT / YAML | named technical terms | `OAuth` / `O Auth`; `J W T`; `YAML` / `Yammel` | Candidate phonetics may sound wrong or create ambiguity; review in full context before adoption. |
+| ₹8 lakh / ₹480 crore | currency and amount | `eight lakh rupees`; `four hundred and eighty crore rupees` | Confirm intended amount and units against source; never guess grouping. |
+| version 1 / 1.2 | version identity | `version one`; `version one point two` | Verify that the phrasing preserves the exact version. |
+| `!=`, `==`, `&&`, `||`, `->`, `=>` | comparison, Boolean or mapping/arrow operation as defined by the source | `is not equal to`, `equals`, `and`, `or`, `yields` or `maps to` | The correct wording depends on language and context; `==` is a comparison, not an assignment. Preserve meaning and verify each use. |
+| `{}`, `[]`, code | syntax, an empty collection or structure depending on context | explain the code's function in full sentences; spell specific delimiters only when needed | A summary can lose exact syntax. If the lesson teaches exact code, retain the written code and explicitly teach the needed syntax; never claim a paraphrase is an executable substitute. |
+
+For any new term, record **canonical written form → intended meaning and pronunciation → candidate spoken input → voice and settings → sentence context → observed sound → decision, reviewer and date**. Capture failures as well as successful candidates. A tested term is not automatically approved in every sentence, voice, language or future service version.
+
+## 5. Modular assembly and immersive teaching
+
+Segment by complete meaning and useful learner activity, not a fixed universal number, size or duration. The older M1 L1 pilot's ten segments are illustrative, not a standard. Draft the whole learning arc first; then prepare payloads with a natural opening and exit. A short reprise or bridge may be needed after splitting, but must be reviewed for repetition and factual accuracy. Generate and listen to segments individually **and** in the proposed playback order before release. No UI, automated assembly, 10-step rule, fixed silence or audio-concatenation method is approved.
+
+Immersion should come from clear stakes, an identifiable scenario, a question worth considering, a measured explanation and a transition back to the learner's work. Use expressive delivery only where it helps comprehension; “Expressive” in a label does not prove control of emotion or a better learning outcome. The text tutor's adaptive questioning and approved multi-pattern activity feedback are separate from prerecorded segments. Alternative prepared examples may be authored separately in future, subject to review; audio cannot spontaneously adapt to industry, respond to a learner or change the programme path.
+
+## 6. Required review and Founder listening tests
+
+**Gate A — content:** map every segment to the approved lesson, check completeness and meaning, and record script and source versions. Separate internal notes from spoken text.
+
+**Gate B — editorial:** read aloud; remove markup and unsupported claims; check clarity, accessible language, proper nouns, numbers, acronyms and context-specific symbols. Compare each phonetic spelling to canonical written meaning.
+
+**Gate C — controlled acoustic test:** when separately authorised, run the exact same short, fictional test phrases on both selected voices, with the same browser/site and baseline speed. Vary one input factor at a time; compare pronunciation, omissions, sentence endings, pacing and transitions. Record voice label, actual identifier if displayed, date, settings, input text, observed result and reviewer. No audio testing has been performed here.
+
+**Gate D — comprehension and assembly:** listen to each full segment and the complete sequence; compare against the payload and written lesson; review acronyms, numbers, negations, pauses, segment joins and end-of-segment truncation. Have representative listeners check meaning and accessibility. An error requires correction, versioning and re-listening to affected segments and joins. Human sign-off and release authority must be defined.
+
+**Gate E — production authorisation:** independently review operator, service and content terms, rights to use output commercially, text handling, data retention, subcontractors and processing geography; confirm the India-only processing target where applicable. The website's free/commercial claims are not proof of all underlying rights or location. Do not submit protected or real learner data. No implementation or audio generation is authorised by this blueprint.
+
+## 7. Future language work — deliberately not decided
+
+Tamil, Hindi, Kannada, Malayalam, Telugu and other regional variants require separate language-specific scripts, native-speaker review, voice availability and pronunciation testing. The supplied claim that Latin words cause a voice-engine switch is unverified; code-mixing and transliteration are hypotheses to test, not universal rules. Do not invent a list of certified voices or promise accent quality. No automatic preprocessor, bulk conversion, deployment or external processing is authorised; a later tool, if approved, must flag ambiguity and preserve canonical source rather than silently alter it.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Initial copy-and-paste English voice-script blueprint and untested normalization candidates for Founder review. |
