@@ -1,0 +1,51 @@
+---
+title: "AG M07-L01 — English Master Script Register"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]"
+  - "[[ag-m07-l01-english-master-script-v0.1]]"
+  - "[[ag-english-voice-script-blueprint-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/ag-m07-l01-english-master-script-register-v0.1.md"
+tags: [academy, tutor, english, internal-register, draft]
+---
+
+# AG M07-L01 — English Master Script Register
+
+**Internal draft.** Approved written lesson: [[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]. Spoken payloads: [[ag-m07-l01-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. Scripts and mappings require Founder review; no audio is authorised.
+
+## Core mapping
+
+| Core segment | Written lesson source |
+|---|---|
+| 01 | Step 01 |
+| 02 | Step 02 |
+| 03 | Step 03 |
+| 04 | Step 04 |
+| 05 | Step 05 |
+| 06 | Step 06 |
+| 07 | Step 07 |
+| 08 | Step 08 |
+| 09 | Step 09 |
+| 10 | Step 10 |
+
+## Optional branch mapping
+
+| After core / source | Authored branch | Return after branch or skip |
+|---|---|---|
+| 03 / Step 03 | Branch 01 — Alternative explanation | Core 04 |
+| 04 / Step 04 | Branch 02 — Different analogy | Core 05 |
+| 06 / Step 06 | Branch 03 — Additional example | Core 07 |
+
+Branches extend, not replace, core teaching. Review each branch with its entry and return and the core-only sequence. Common cue identification, drafting and mapping are deferred until AG and FDE scripts are complete. Playback controls and implementation remain undecided. Voice pronunciation, accessibility, processing geography and commercial rights require review.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |

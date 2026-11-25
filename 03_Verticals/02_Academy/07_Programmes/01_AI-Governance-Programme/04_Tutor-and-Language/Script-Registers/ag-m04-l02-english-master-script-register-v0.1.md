@@ -17,7 +17,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 # AG M04-L02 — English Master Script Register
 
-**Internal draft.** Approved written lesson: [[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]. Spoken payloads: [[ag-m04-l02-english-master-script-v0.1]]. This register is not spoken text or part of the script-only production handoff. Scripts and mappings require Founder review; no audio is authorised.
+**Internal draft.** Approved written lesson: [[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]. Spoken payloads: [[ag-m04-l02-english-master-script-v0.1]]. This register is not spoken text or part of the script-only production handoff. The Founder approved the script content; this register remains an internal draft. Script approval does not authorise audio production.
 
 ## Core mapping
 
@@ -49,3 +49,4 @@ Branches extend, not replace, core teaching. Review each branch with its entry a
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the corresponding script; register and production review remain separate. |
