@@ -21,7 +21,7 @@ tags: [academy, voice-tutor, english, edge-tts, script-blueprint, draft]
 
 ## 1. Purpose and status
 
-**Draft for Founder review; not a production instruction or approved script.** Define an English voice-tutor script that can be copied, segment by segment, into the Founder's chosen Edge-TTS website without manual rewriting. Voice preference: **English–India–NeerjaExpressive** first; **English–India–Neerja** second. These are the Founder's preferred options, not a claim that either has been acoustically tested or approved for all content. See [[ag-edge-tts-voice-research-and-validation-v0.1]] for evidence, limitations and a listening protocol.
+**Draft for Founder review; not a production instruction or approved script.** Define an English voice-tutor script that can be copied, segment by segment, into the Founder's chosen Edge-TTS website without manual rewriting. Voice preference: **English–India–NeerjaExpressive** first; **English–India–Neerja** second. The Founder has clarified that the supplied normalization protocol comes from actual listening tests of legacy scripts. The specific voice, settings and term-by-term outcomes for those tests have not been supplied, so do not assume every rule was tested on both preferred voices or approved for all future content. See [[ag-edge-tts-voice-research-and-validation-v0.1]] for evidence, limitations and a listening protocol.
 
 The earlier [[ag-m01-l01-english-master-script-v0.1]] was a premature illustrative pilot, not a validated copy-paste script. **Hold it:** do not produce audio or scale it; review and revise it against an approved blueprint and observed voice tests first. This blueprint is the requested first deliverable, not approval to prepare more scripts, generate audio, process content externally or implement tooling.
 
@@ -49,11 +49,11 @@ No claim is made that a website supports a particular text size, format, predict
 
 The Human-Voice standard is a useful editorial lens for natural, accurate language; its corporate communications scope does not automatically make it a tutor-script specification. No statistical style target or AI detector is a substitute for listening and comprehension review.
 
-## 4. Acoustic normalization: proposed candidates, not verified rules
+## 4. Acoustic normalization: Founder-tested legacy working baseline
 
-The Founder's previous observations are valuable test inputs: difficult regulator initialisms, JSON, skipped code blocks and omitted symbols. They are not proof of a universal Edge-TTS behavior. Pronunciation varies with voice, context, punctuation, site, settings and service changes. The following spellings are **candidates to test**, not guarantees or approved glossary entries.
+The Founder confirmed that the supplied acoustic-normalization protocol records actual listening-test feedback and rules developed for the legacy scripts. Use it as the **practical starting baseline** when drafting the new English scripts, not merely a hypothetical test list: expand or space intended initialisms, use established pronunciation workarounds where needed, express symbols and code as meaning-preserving speech, and write amounts in words. In particular, the Founder observed IRDAI being spoken as a word, JSON needing a different form, code blocks being skipped, and symbols omitted; the supplied protocol identifies `J SON` as a useful workaround. The exact voice, input, settings and individual test outcomes were not supplied. Do not infer that each suggested spelling was independently verified on both chosen voices. Pronunciation can change with sentence, voice and service; retain the canonical written form and listen to actual production segments. The blueprint remains draft for Founder review.
 
-| Written source | Intended meaning in speech | Candidate paste form(s) for A/B testing | Risk / required review |
+| Written source | Intended meaning in speech | Founder’s legacy baseline or alternative | Usage / remaining review |
 |---|---|---|---|
 | AI | letters A and I | `A I`; `artificial intelligence` | Test both voices in a sentence; spaced letters might be joined or misread. |
 | IRDAI | named Indian insurance regulator, often spoken as individual letters | `I R D A I`; full official name | Confirm intended pronunciation and meaning with content owner; test in context. |
@@ -61,7 +61,7 @@ The Founder's previous observations are valuable test inputs: difficult regulato
 | RBI | initialism | `R B I`; `Reserve Bank of India` | Different expansions can change what is literally spoken; review first use. |
 | SEBI | acronym commonly spoken as a word | `SEBI`; `Sebi`; full official name | Do not force spelling out; decide intended sound and test. |
 | API / LLM / LLMs | letter names; plural of LLM | `A P I`; `L L M`; `large language models` | `L L Ms` may be misread; use an explicit plural and listen. |
-| JSON | established term commonly spoken “jay-son” | `JSON`; `J SON`; `J-Son` | User reports `J SON` as helpful; actual pronunciation is untested here. Do not silently change the term's technical meaning. |
+| JSON | established term commonly spoken “jay-son” | `JSON`; `J SON`; `J-Son` | The Founder identified `J SON` as a listening-test workaround in the legacy workflow. Retain this working default where suitable and listen in the new context; do not change the technical meaning. |
 | SQL | intended pronunciation must be specified | `S Q L`; `sequel` | Both pronunciations are used; choose a curriculum convention and test. `Sequel` may be confused with an ordinary word. |
 | OAuth / JWT / YAML | named technical terms | `OAuth` / `O Auth`; `J W T`; `YAML` / `Yammel` | Candidate phonetics may sound wrong or create ambiguity; review in full context before adoption. |
 | ₹8 lakh / ₹480 crore | currency and amount | `eight lakh rupees`; `four hundred and eighty crore rupees` | Confirm intended amount and units against source; never guess grouping. |
@@ -69,7 +69,7 @@ The Founder's previous observations are valuable test inputs: difficult regulato
 | `!=`, `==`, `&&`, `||`, `->`, `=>` | comparison, Boolean or mapping/arrow operation as defined by the source | `is not equal to`, `equals`, `and`, `or`, `yields` or `maps to` | The correct wording depends on language and context; `==` is a comparison, not an assignment. Preserve meaning and verify each use. |
 | `{}`, `[]`, code | syntax, an empty collection or structure depending on context | explain the code's function in full sentences; spell specific delimiters only when needed | A summary can lose exact syntax. If the lesson teaches exact code, retain the written code and explicitly teach the needed syntax; never claim a paraphrase is an executable substitute. |
 
-For any new term, record **canonical written form → intended meaning and pronunciation → candidate spoken input → voice and settings → sentence context → observed sound → decision, reviewer and date**. Capture failures as well as successful candidates. A tested term is not automatically approved in every sentence, voice, language or future service version.
+Use the full supplied legacy convention as an initial authoring reference: `M L`, `H T T P`, `N B F C`, `B C A`, `B Sc C S`, `B Com`, `C L I`, and `S D K`, with `Rest` for REST where intended; OAuth, JWT and YAML as recorded above. These are baseline conventions, not proof that each string behaves identically in both selected voices. For any new or changed term, record **canonical written form → intended meaning and pronunciation → candidate spoken input → voice and settings → sentence context → observed sound → decision, reviewer and date**. Capture failures as well as successful candidates. A tested term is not automatically approved in every sentence, voice, language or future service version.
 
 ## 5. Modular assembly and immersive teaching
 
@@ -83,7 +83,7 @@ Immersion should come from clear stakes, an identifiable scenario, a question wo
 
 **Gate B — editorial:** read aloud; remove markup and unsupported claims; check clarity, accessible language, proper nouns, numbers, acronyms and context-specific symbols. Compare each phonetic spelling to canonical written meaning.
 
-**Gate C — controlled acoustic test:** when separately authorised, run the exact same short, fictional test phrases on both selected voices, with the same browser/site and baseline speed. Vary one input factor at a time; compare pronunciation, omissions, sentence endings, pacing and transitions. Record voice label, actual identifier if displayed, date, settings, input text, observed result and reviewer. No audio testing has been performed here.
+**Gate C — controlled acoustic test:** when separately authorised, run the exact same short, fictional test phrases on both selected voices, with the same browser/site and baseline speed. Vary one input factor at a time; compare pronunciation, omissions, sentence endings, pacing and transitions. Record voice label, actual identifier if displayed, date, settings, input text, observed result and reviewer. The Founder’s earlier listening tests inform this baseline; this agent has not generated or independently listened to new audio.
 
 **Gate D — comprehension and assembly:** listen to each full segment and the complete sequence; compare against the payload and written lesson; review acronyms, numbers, negations, pauses, segment joins and end-of-segment truncation. Have representative listeners check meaning and accessibility. An error requires correction, versioning and re-listening to affected segments and joins. Human sign-off and release authority must be defined.
 
@@ -97,4 +97,5 @@ Tamil, Hindi, Kannada, Malayalam, Telugu and other regional variants require sep
 
 | Version | Date | Change |
 |---|---|---|
-| v0.1 | 2026-11-23 | Initial copy-and-paste English voice-script blueprint and untested normalization candidates for Founder review. |
+| v0.1 | 2026-11-23 | Initial copy-and-paste English voice-script blueprint for Founder review. |
+| v0.1 | 2026-11-23 | Corrected evidence status: the supplied normalization protocol is Founder listening-test feedback and a legacy working baseline; exact voice-specific results remain unspecified. |

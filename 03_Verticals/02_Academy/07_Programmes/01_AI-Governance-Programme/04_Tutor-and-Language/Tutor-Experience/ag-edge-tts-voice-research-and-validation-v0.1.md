@@ -19,7 +19,7 @@ tags: [academy, voice-tutor, edge-tts, research, draft]
 
 ## 1. Scope and evidence status
 
-**Research and test plan, not acoustic certification.** The Founder intends to paste prepared English text into `edge-tts.com`, preferring **English – India – NeerjaExpressive** and secondarily **English – India – Neerja**. Sources below were inspected on 2026-11-23. No audio was generated, browser voice selection exercised, network calls to a speech endpoint made, or pronunciation, output quality, processing location or terms independently verified. The names and user-reported pronunciation problems are useful inputs for a future authorised listening test—not measured results from this research.
+**Research and test plan, not acoustic certification.** The Founder intends to paste prepared English text into `edge-tts.com`, preferring **English – India – NeerjaExpressive** and secondarily **English – India – Neerja**. Sources below were inspected on 2026-11-23. No audio was generated, browser voice selection exercised, network calls to a speech endpoint made, or pronunciation, output quality, processing location or terms independently verified. The Founder confirmed that the supplied acoustic-normalization protocol documents actual listening-test feedback and rules developed for legacy scripts. These are Founder-observed results, not measurements independently reproduced during this research. The exact voice, settings, input and term-by-term outcomes were not supplied.
 
 The website, Microsoft's underlying services and the independently maintained Python project called `edge-tts` are **not interchangeable products**. A claim about one does not automatically apply to another.
 
@@ -35,11 +35,11 @@ The website, Microsoft's underlying services and the independently maintained Py
 | Is this free and cleared for commercial Academy use? | The [website](https://edge-tts.com/) claims free personal and commercial use and downloadable audio. | Operator identity, third-party service terms, licence chain, enduring pricing, commercial rights, retention, security, region and processing geography remain unverified. Do not equate a software project's licence, Microsoft's Azure terms or the website's marketing claim with a full rights clearance. |
 | Does the service automatically switch engines for mixed scripts? | The Founder supplied this as a possible explanation for glitches. | No source or audio test here establishes automatic engine switching, a universal glitch or a universal transliteration fix. Regional-language testing is separate. |
 
-## 3. What the Founder reported
+## 3. Founder listening-test feedback and legacy working rules
 
-The Founder reports earlier generation problems: IRDAI being pronounced as a word, JSON requiring a different spelling, raw code blocks being skipped and symbols omitted. Treat these as **valuable user-reported observations**, not claims independently reproduced on both selected voices or guaranteed in every context. Preserve the original input and settings when a new problem is observed; test the intended sound before changing the approved canonical content.
+The Founder confirmed actual earlier listening tests revealed generation problems: IRDAI being pronounced as a word, JSON requiring a different spelling, raw code blocks being skipped and symbols omitted. Treat these as **actual Founder listening-test observations and the resulting legacy authoring baseline**. They were not independently reproduced in this research, and the specific voice and settings used were not supplied; do not infer all results apply identically to both selected voices in every context. Preserve the original input and settings when a new problem is observed; test the intended sound before changing the approved canonical content.
 
-The proposed list of initialism spacing, technical respellings and numerical expansions is useful as a candidate test set. There is no verified general rule that spaces always force letters to be spoken separately, that a particular JSON spelling always works, or that punctuation produces exact pause lengths. Use [[ag-english-voice-script-blueprint-v0.1]] for candidate conversions and semantic safeguards.
+The Founder-developed list of initialism spacing, technical respellings and numerical expansions is a practical baseline for authoring, including the identified JSON workaround. Do not discard it or demand a retest before applying it as a draft convention. There is no established universal rule that spaces always force letters to be spoken separately, that a particular JSON spelling always works, or that punctuation produces exact pause lengths. Use [[ag-english-voice-script-blueprint-v0.1]] for candidate conversions and semantic safeguards.
 
 ## 4. Manual A/B listening protocol — only after separate authorisation
 
@@ -80,3 +80,4 @@ No preprocessor, batch process, audio, source conversion, frontend, new service 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source-based research, uncertainty record and unexecuted Neerja voice A/B protocol. |
+| v0.1 | 2026-11-23 | Recorded Founder confirmation that the supplied protocol reflects actual legacy listening-test feedback and working rules; voice-specific test details remain unspecified. |
