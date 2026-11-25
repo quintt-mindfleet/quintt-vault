@@ -1,7 +1,7 @@
 ---
 title: "AG M3 L1 — Understanding AI Risk"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,14 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l01-understanding-ai-risk-v1.0.md"
-tags: [academy, ai-governance, lesson, risk-literacy, draft]
+tags: [academy, ai-governance, lesson, risk-literacy, locked]
 ---
 
 # AG M3 L1 — Understanding AI Risk
 
 **Working identity:** `ag-m03-l01` · **Order:** 1 of 3 · **Master language:** English · **Primary capability:** GC3 · **Duration:** to be tested.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. This draft is not approved for learner release or a voice-generation script. Internal guidance is in [[ag-m03-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step identities are working labels, not a validated frontend or database schema.
+> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved this written lesson. Approval does not authorise learner release or a voice-generation script. Internal guidance is in [[ag-m03-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step identities are working labels, not a validated frontend or database schema.
 
 ---
 
@@ -159,3 +159,4 @@ In the next lesson, you will use structured lenses to identify additional risks 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft on AI risk, context, uncertainty and causal reasoning. |
+| v1.0 | 2026-11-23 | Founder approved revised Module 3; locked this document. Learner release and outstanding framework review remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "AG M3 L2 — Identifying and Prioritising AI Risks"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,14 @@ related:
   - "[[V1.1.1_AI-Risk-Periodic-Table]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md"
-tags: [academy, ai-governance, lesson, risk-literacy, draft]
+tags: [academy, ai-governance, lesson, risk-literacy, locked]
 ---
 
 # AG M3 L2 — Identifying and Prioritising AI Risks
 
 **Working identity:** `ag-m03-l02` · **Order:** 2 of 3 · **Master language:** English · **Primary capabilities:** GC3, introducing GC4 · **Duration:** to be tested.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. This draft is not approved for learner release or a voice-generation script. Internal guidance is in [[ag-m03-l02-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step identities are working labels, not a validated frontend or database schema.
+> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved this written lesson. Approval does not authorise learner release or a voice-generation script. Internal guidance is in [[ag-m03-l02-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step identities are working labels, not a validated frontend or database schema.
 
 ---
 
@@ -251,3 +251,4 @@ In the next lesson you will consider what the organisation can do about a risk, 
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft on risk lenses, registers and reasoned prioritisation. |
 | v1.0 | 2026-11-23 | Restored all 40 original named risks and identifiers in learner-facing content, with contextual explanations and explicit reconciliation boundaries. |
+| v1.0 | 2026-11-23 | Founder approved revised Module 3; locked this document. Learner release and outstanding framework review remain separate. |

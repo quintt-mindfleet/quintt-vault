@@ -23,7 +23,7 @@ tags: [academy, ai-governance, data-governance, module, locked]
 
 ## Purpose and status
 
-This module develops practical understanding of the data around an AI-enabled use case: what data exists, where it comes from, whether it is fit for purpose, who can access and use it, and how responsibilities change throughout its lifecycle. It builds on Module 3's risk reasoning; Module 3 remains a draft under Founder review.
+This module develops practical understanding of the data around an AI-enabled use case: what data exists, where it comes from, whether it is fit for purpose, who can access and use it, and how responsibilities change throughout its lifecycle. It builds on Module 3's risk reasoning; the revised Module 3 is Founder-approved and locked.
 
 The Founder approved and locked the overview, three written English lessons and separate internal guidance. This approval does not authorise learner delivery, legal advice, formal assessment, scripts, audio or implementation. Primary capability is GC5 in [[ag-graduate-capability-map-v1.0]], supported by GC3. Students and professionals share a common foundation using fictional or separately approved, sanitised examples. No coding is required.
 
@@ -57,3 +57,4 @@ Before delivery, review conceptual accuracy, appropriate source and legal/specia
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered lessons, provisional mapping to eight data-governance lenses and review boundaries. |
 | v1.0 | 2026-11-23 | Founder approved Module 4; locked this document. Learner release and outstanding review remain separate. |
+| v1.0 | 2026-11-23 | Recorded subsequent approval of Module 3; no change to Module 4 lesson content. |
