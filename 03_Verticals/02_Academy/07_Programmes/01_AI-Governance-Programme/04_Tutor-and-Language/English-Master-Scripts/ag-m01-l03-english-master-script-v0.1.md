@@ -1,7 +1,7 @@
 ---
 title: "AG M01-L03 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M01-L03 — Understanding an A I Use Case: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m01-l03-understanding-an-ai-use-case-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m01-l03-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m01-l03-understanding-an-ai-use-case-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m01-l03-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
 
 ## Segment 01
 
@@ -70,3 +70,9 @@ A use-case map is like a travel itinerary: it names a destination, the stages an
 ## Branch 03 — Additional example after Segment 06
 
 A fictional clinic is considering a tool that suggests appointment order; a staff member decides the schedule. The stated facts are the proposed suggestion and human decision. It would be an assumption to say the tool sees medical urgency. Whether patients can correct an error is unknown. A map should label those differences, and the clinic would need authorised investigation before making a real claim.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Founder approved and locked the lesson script content; audio production and learner release remain separate. |
