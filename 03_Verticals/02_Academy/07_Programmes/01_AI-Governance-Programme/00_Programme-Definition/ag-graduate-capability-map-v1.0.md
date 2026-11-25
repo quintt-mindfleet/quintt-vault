@@ -22,7 +22,7 @@ related:
   - "[[curriculum-source-map-v1.0]]"
   - "[[WS-T1-DT-00_Master-Programme-Architecture]]"
   - "[[WS-T2-DT-00_Master-Programme-Architecture]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/ag-graduate-capability-map-v1.0.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-graduate-capability-map-v1.0.md"
 tags: [academy, ai-governance, graduate-capabilities, curriculum-design, draft]
 ---
 
@@ -204,6 +204,8 @@ When discussing Quintuple's own governance, distinguish **documented design**, *
 3. Confirm whether an Applied Project and Professional Review should be required in principle; detailed standards, evidence and reassessment would still require a separate design.
 4. Review the two draft Academy architectures and agree the programme-level authority and assessment boundaries before finalising this map.
 5. Once direction is confirmed, inventory all legacy AG lessons and dependencies against GC1–GC9, then propose a detailed module-to-lesson redesign. Pilot a risk-to-control unit before scaling production.
+
+Legacy source files were physically relocated into `Archive/Legacy-Reference/` for organisation at the Founder’s request, before replacement drafts are complete. This holding location does not itself change document status or supersede locked decisions; see [[ag-programme-source-and-review-register-v1.0]].
 
 ## CHANGELOG
 
