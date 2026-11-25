@@ -18,7 +18,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 # AG M1 L1 — English Master Script Register
 
-**Internal draft for Founder review.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; core and branch payloads: [[ag-m01-l01-english-master-script-v0.1]]. This register maps teaching content only. All shared cue design and cue mapping are deferred until the AG and FDE scripts are complete. This is not production approval; no audio generation is authorised. File location does not enforce access.
+**Internal draft for Founder review.** Source: Founder-approved [[ag-m01-l01-beyond-the-model-v1.0]]; core and branch payloads: [[ag-m01-l01-english-master-script-v0.1]]. This register maps teaching content only. All shared cue design and cue mapping are deferred until the AG and FDE scripts are complete. The Founder approved the L1 core and branch script content; this register remains an internal draft. Script approval is not production approval; no audio generation is authorised. File location does not enforce access.
 
 | Spoken segment | Source lesson step | Purpose and join |
 |---:|---|---|
@@ -45,7 +45,7 @@ Each branch is authored in the master script, but remains draft and untested. It
 
 **Assembly and review:** Core order 01–10. Branches are additional and optional to hear, not replacements for core teaching. Review each branch with its entry and return as well as the core-only sequence. Headings and this register are not speech. Segment-specific pronunciation and output remain to be checked. The Founder has deferred all common cue identification, authoring and mapping until AG and FDE scripts are complete. Learner controls, replay and implementation remain undecided.
 
-**Review status:** Founder review of revised core, branch scripts and persona pending; source accuracy, read-aloud review, accessibility, regional-language review, voice selection, provider rights and processing geography remain open. No audio generation, text-tutor implementation, data model or learner release is authorised. Future script changes must be traced to the approved lesson and reviewed; English remains master for separately reviewed regional versions.
+**Review status:** Founder approved the core and branch script content; persona review and register review remain pending; source accuracy, read-aloud review, accessibility, regional-language review, voice selection, provider rights and processing geography remain open. No audio generation, text-tutor implementation, data model or learner release is authorised. Future script changes must be traced to the approved lesson and reviewed; English remains master for separately reviewed regional versions.
 
 ## CHANGELOG
 
