@@ -1,7 +1,7 @@
 ---
 title: "AG M7 L02 — Incidents and Escalation"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,14 +12,14 @@ related:
   - "[[ag-m07-l02-internal-guidance-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l02-incidents-and-escalation-v1.0.md"
-tags: [academy, ai-governance, governance-operations, lesson, draft]
+tags: [academy, ai-governance, governance-operations, lesson, locked]
 ---
 
 # AG M7 L02 — Incidents and Escalation
 
 **Working identity:** `ag-m07-l02` · **Order:** 2 of 3 · **Master language:** English · **Capabilities:** GC8, GC4, GC6 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Draft for Founder review; not approved for learner release, a tutor script or audio. Internal guidance is separate in [[ag-m07-l02-internal-guidance-v1.0]]; file location does not enforce access.
+> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, a tutor script or audio. Internal guidance is separate in [[ag-m07-l02-internal-guidance-v1.0]]; file location does not enforce access.
 
 ## Step 01 — A route was sent before the issue was resolved
 
@@ -97,3 +97,4 @@ An incident response requires timely action, evidence, clear authority and hones
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |

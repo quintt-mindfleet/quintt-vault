@@ -1,7 +1,7 @@
 ---
 title: "AG M7 L03 — Change and Improvement: The Governance Cycle"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,14 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[G2_Quintuple-Governance-Cycle-Canon]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l03-change-and-improvement-v1.0.md"
-tags: [academy, ai-governance, governance-operations, lesson, draft]
+tags: [academy, ai-governance, governance-operations, lesson, locked]
 ---
 
 # AG M7 L03 — Change and Improvement: The Governance Cycle
 
 **Working identity:** `ag-m07-l03` · **Order:** 3 of 3 · **Master language:** English · **Capabilities:** GC8, GC4, GC6 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Draft for Founder review; not approved for learner release, a tutor script or audio. Internal guidance is separate in [[ag-m07-l03-internal-guidance-v1.0]]; file location does not enforce access.
+> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, a tutor script or audio. Internal guidance is separate in [[ag-m07-l03-internal-guidance-v1.0]]; file location does not enforce access.
 
 ## Step 01 — The same warning appears again
 
@@ -89,3 +89,4 @@ Operating governance means observing the workflow, responding to issues, and tur
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |

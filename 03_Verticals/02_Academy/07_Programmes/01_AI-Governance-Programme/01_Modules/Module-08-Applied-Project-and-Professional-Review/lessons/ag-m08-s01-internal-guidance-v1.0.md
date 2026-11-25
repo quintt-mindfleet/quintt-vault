@@ -1,7 +1,7 @@
 ---
 title: "AG M8 Stage 1 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s01-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, integrated-application, internal-guidance, draft]
+tags: [academy, ai-governance, integrated-application, internal-guidance, locked]
 ---
 
 # AG M8 Stage 1 — Internal Learning Guidance
 
-**Internal draft.** Not learner-facing text, an assessment key, assessor rubric, approved voice script or release authorisation. No script or audio exists for [[ag-m08-s01-project-framing-v1.0]]. File placement alone does not provide access control.
+**Founder-approved internal guidance.** Not learner-facing text, an assessment key, assessor rubric, approved voice script or release authorisation. No script or audio exists for [[ag-m08-s01-project-framing-v1.0]]. File placement alone does not provide access control.
 
 ## Formative feedback
 
@@ -36,3 +36,4 @@ Avoid real personal or confidential data. Before release, review content, access
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial separate formative guidance for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |

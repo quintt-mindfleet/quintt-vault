@@ -1,7 +1,7 @@
 ---
 title: "AG Module 8 — Applied Project and Professional Review"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,14 +16,14 @@ related:
   - "[[ag-m08-s02-integrated-governance-design-v1.0]]"
   - "[[ag-m08-s03-professional-review-and-reflection-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/ag-m08-module-overview-v1.0.md"
-tags: [academy, ai-governance, integrated-application, module, draft]
+tags: [academy, ai-governance, integrated-application, module, locked]
 ---
 
 # AG Module 8 — Applied Project and Professional Review
 
 ## Purpose and status
 
-This module brings the programme together through three proposed instructional stages: framing a use case, developing an integrated governance design, and practising professional explanation and revision. The primary capability is GC9, integrating GC1–GC8. Module 7 is still a draft under Founder review. The three complete written English stages and separate internal guidance are **drafts for Founder review**, not approved learner delivery, assessment material, scripts, audio or implementation.
+This module brings the programme together through three proposed instructional stages: framing a use case, developing an integrated governance design, and practising professional explanation and revision. The primary capability is GC9, integrating GC1–GC8. Module 7 is Founder-approved and locked. The Founder also approved and locked this overview, the three complete written English stages and separate internal guidance. Approval does not authorise learner delivery, formal assessment, scripts, audio or implementation.
 
 ## Learning path
 
@@ -48,3 +48,4 @@ The fictional college scenario does not represent a real deployment. Learners mu
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial three-stage written draft and explicit assessment boundaries for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |

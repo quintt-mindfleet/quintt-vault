@@ -1,7 +1,7 @@
 ---
 title: "AG M7 L01 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l01-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, governance-operations, internal-guidance, draft]
+tags: [academy, ai-governance, governance-operations, internal-guidance, locked]
 ---
 
 # AG M7 L01 — Internal Learning Guidance
 
-**Internal draft.** Not learner-facing content, a formal assessment key, voice script or release authorisation. No script or audio exists for [[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]. File location does not enforce access.
+**Founder-approved internal guidance.** Not learner-facing content, a formal assessment key, voice script or release authorisation. No script or audio exists for [[ag-m07-l01-monitoring-controls-and-evidence-v1.0]]. File location does not enforce access.
 
 ## Formative feedback
 
@@ -35,3 +35,4 @@ Before delivery, review sources, claims, rights, accessibility, timing, legal or
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial separate internal formative guidance for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |
