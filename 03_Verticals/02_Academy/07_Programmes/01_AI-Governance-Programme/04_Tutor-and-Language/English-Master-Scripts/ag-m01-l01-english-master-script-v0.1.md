@@ -14,7 +14,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M1 L1 — English Master Tutor Script (Pilot)
 
-**Hold — premature illustrative pilot, not copy-and-paste ready.** The Founder requested a voice-script blueprint and voice research before script authoring. Do not generate audio, paste this draft into the service, send it for production or use it as the script standard. Review and revise it against [[ag-english-voice-script-blueprint-v0.1]] after the blueprint is approved and pronunciation is tested. English · Script `AG-M01-L01-EN-CORE` · Version `v0.1` · Ten illustrative spoken segments. Headings are not spoken. Prepared audio does not listen or respond; approval and a minimal script-only export remain separate.
+**Hold — incomplete illustrative pilot, not copy-and-paste ready.** The Founder requested a voice-script blueprint and identified missing branch mapping. This file contains only the core; the required alternative explanation, different analogy, additional example and reusable choice cue have not yet been authored or approved. Their proposed entry and return paths are in [[ag-m01-l01-english-master-script-register-v0.1]]. Do not generate audio, paste this draft into the service or send it for production. Review and revise it against [[ag-english-voice-script-blueprint-v0.1]] after the revised blueprint is approved and pronunciation is tested. English · Script `AG-M01-L01-EN-CORE` · Version `v0.1` · Ten illustrative core segments. Headings are not spoken. Prepared audio does not listen or respond; approval and a minimal script-only export remain separate.
 
 ## Segment 01
 

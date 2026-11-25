@@ -75,7 +75,27 @@ Use the full supplied legacy convention as an initial authoring reference: `M L`
 
 Segment by complete meaning and useful learner activity, not a fixed universal number, size or duration. The older M1 L1 pilot's ten segments are illustrative, not a standard. Draft the whole learning arc first; then prepare payloads with a natural opening and exit. A short reprise or bridge may be needed after splitting, but must be reviewed for repetition and factual accuracy. Generate and listen to segments individually **and** in the proposed playback order before release. No UI, automated assembly, 10-step rule, fixed silence or audio-concatenation method is approved.
 
-Immersion should come from clear stakes, an identifiable scenario, a question worth considering, a measured explanation and a transition back to the learner's work. Use expressive delivery only where it helps comprehension; “Expressive” in a label does not prove control of emotion or a better learning outcome. The text tutor's adaptive questioning and approved multi-pattern activity feedback are separate from prerecorded segments. Alternative prepared examples may be authored separately in future, subject to review; audio cannot spontaneously adapt to industry, respond to a learner or change the programme path.
+Immersion should come from clear stakes, an identifiable scenario, a question worth considering, a measured explanation and a transition back to the learner's work. Use expressive delivery only where it helps comprehension; “Expressive” in a label does not prove control of emotion or a better learning outcome. The text tutor's adaptive questioning and approved multi-pattern activity feedback are separate from prerecorded segments. Audio cannot spontaneously adapt to industry, listen to a learner, respond to speech or change the programme path.
+
+### Mandatory script components; optional learner branches
+
+Each lesson's complete voice-script package must contain:
+
+1. **Core lesson scripts:** the ordered mandatory authored teaching path derived from the approved written lesson. “Mandatory” means the content must be authored and included in the package; it does not establish compulsory listening or a progression gate.
+2. **At least one alternative explanation:** explain a selected concept in a different, clearer way without altering the approved meaning.
+3. **At least one different analogy:** illustrate a selected concept using a different comparison, with its limits explained where needed.
+4. **At least one additional example:** demonstrate a selected concept in a meaningful, accurate fictional or separately approved context.
+5. **Common choice cue and branch map:** provide or reference an independently reviewed reusable spoken cue that invites the learner to choose further help. A cue is an authored, pre-recorded segment, not a live question heard by the system. The learner may select a prepared branch or continue the core path; neither the cue nor a branch is a formal assessment or time gate.
+
+The three additional types are a **minimum per lesson**, not a requirement to write three alternatives for every segment. They may be placed at one or more pedagogically appropriate branch points—especially where an idea is complex. Authors may propose further forms when useful. Each branch must be a distinct spoken payload with an identified concept, source, entry point and return to the core sequence. Additional examples are not a substitute for the full written lesson. Keep reviewed context facts consistent and do not assume that an unapproved teaching case is ready for use.
+
+### Branch mapping and playback logic
+
+A common cue can be reused at several mapped points if its wording is accurate in each context. The internal map must record: lesson and script version; core segment and source step; branch point; cue asset and version; available branch type and spoken-payload ID/version; the supported concept and source; entry assumptions; destination after the branch; default continuation when the learner declines; any shared introduction or outro; accessibility and review/approval status. The example mapping for the held pilot is in [[ag-m01-l01-english-master-script-register-v0.1]]; it is a proposed plan, not an implemented selector or a claim that these assets already exist.
+
+Conceptually: play the relevant core segment, offer the recorded common cue, let the learner choose an offered prepared segment or continue, play the selected prepared segment, then return to the mapped next core segment. If multiple branches are offered at one point, the future experience design must decide how the learner may select or revisit them and return; the map should support each route without assuming an automatic loop. Each branch must make sense when played alone at its mapped entry, and joins must be reviewed for continuity. The cue and branch files must contain only their own spoken words; the register and triggers are never pasted into Edge-TTS.
+
+Choice presentation, text labels, accessibility, playback controls, storage, timing and implementation remain later design decisions. The text tutor remains separately interactive and can explain or adapt using its full approved repertoire; a pre-generated branch does not hear a learner's response or automatically generate an industry-specific answer. Review each branch, cue, default path and return path in context before release; no audio generation is authorised here.
 
 ## 6. Required review and Founder listening tests
 
@@ -99,3 +119,4 @@ Tamil, Hindi, Kannada, Malayalam, Telugu and other regional variants require sep
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial copy-and-paste English voice-script blueprint for Founder review. |
 | v0.1 | 2026-11-23 | Corrected evidence status: the supplied normalization protocol is Founder listening-test feedback and a legacy working baseline; exact voice-specific results remain unspecified. |
+| v0.1 | 2026-11-23 | Added Founder-directed mandatory per-lesson explanation, analogy and example scripts, reusable choice cue and mapped optional branch-and-return model. |
