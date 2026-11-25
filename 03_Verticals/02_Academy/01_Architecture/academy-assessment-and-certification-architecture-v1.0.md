@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy Assessment and Certification Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -29,9 +29,9 @@ tags: [academy, assessment, certification, human-review, governance]
 
 ## 1. Purpose and status
 
-This draft sets the intended Academy-wide principles for practice, formal assessment, human review and certification. A certificate should represent completion against the programme's defined capability requirements and evidence, not merely content viewed or time spent. Programme-specific standards, scoring, activities and certificate procedures are not yet defined.
+This Founder-approved architecture sets the intended Academy-wide principles for practice, formal assessment, human review and certification. A certificate should represent completion against the programme's defined capability requirements and evidence, not merely content viewed or time spent. Programme-specific standards, scoring, activities and certificate procedures are not yet defined.
 
-The Founder has approved the direction discussed; this document translates it into architecture for review. **Draft** is not proof that controls exist, an approved assessment bank, a legal credential claim or authorisation to resume development, database work, publishing or deployment. Development remains paused.
+The Founder has reviewed and approved this architecture. **Locked** status freezes the approved direction; explicitly open decisions remain unresolved. It is not proof that controls exist, an approved assessment bank, a legal credential claim or authorisation to resume development, database work, publishing or deployment. Development remains paused.
 
 [[academy-programme-and-content-architecture-v1.0]] defines programme outcomes and content lineage; [[academy-learning-experience-architecture-v1.0]] defines the experience; [[academy-tutor-architecture-v1.0]] describes tutor responsibilities; [[academy-authorization-architecture-v1.0]] governs roles and data boundaries. Existing [[Academy-Platform-Assessment-Engine-v1.0]], [[Academy-Platform-ADR-P005-Assessment-Integrity-Model-v1.0]] and [[FDE-Capstone-Brief-v1.0]] are legacy materials for later reconciliation; this document does not silently supersede or alter them.
 
@@ -147,3 +147,4 @@ Once this and the Programme and Content Architecture are approved, define AG and
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records assessment, human oversight, practice versus formal evidence, certificate governance and open decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |

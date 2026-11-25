@@ -24,7 +24,7 @@ tags: [academy, ai-governance, programme-purpose, draft]
 
 This draft describes the proposed purpose and scope of the redesigned AI Governance (AG) programme. It translates Founder direction into a programme promise for review; it is not approved learner-facing copy, a certificate specification, or proof that outcomes have been achieved. No development, delivery or publication to learners is authorised by this document.
 
-The Academy is Quintuple's governance-first learning experience platform, with AG and Forward Deployed Engineer (FDE) as separate initial programmes. Quintuple owns its original AG programme IP and controls curriculum, faculty and assessment. The relationship between AG and FDE prerequisites remains open. Refer to [[academy-programme-and-content-architecture-v1.0]] and [[academy-assessment-and-certification-architecture-v1.0]] for draft Academy-wide foundations.
+The Academy is Quintuple's governance-first learning experience platform, with AG and Forward Deployed Engineer (FDE) as separate initial programmes. Quintuple owns its original AG programme IP and controls curriculum, faculty and assessment. The relationship between AG and FDE prerequisites remains open. Refer to [[academy-programme-and-content-architecture-v1.0]] and [[academy-assessment-and-certification-architecture-v1.0]] for the approved Academy-wide foundations; explicitly open decisions remain unresolved.
 
 ## 2. Why AG exists
 
@@ -68,3 +68,4 @@ Review the graduate capability map, then assess every legacy AG lesson and relev
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft translates Founder direction into a proposed programme purpose, learner promise, boundaries and decisions. |
+| v1.0 | 2026-11-23 | Updated architecture review status after Founder approval; programme-specific open decisions remain unresolved. |

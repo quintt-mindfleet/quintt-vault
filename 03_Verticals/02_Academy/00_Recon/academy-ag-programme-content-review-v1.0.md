@@ -148,10 +148,11 @@ Depth must be demonstrated through the learner's reasoning and work, not merely 
 5. **Pilot one content unit:** redesign one representative AG unit, its practice and assessment evidence, then seek approval before authoring tutor scripts and testing a regional-language workflow.
 6. **Resolve legacy conflicts:** identify affected locked decisions and document approved replacements through the applicable amendment/supersession process. No automatic edits to history.
 
-The programme/content and assessment architecture documents are currently **drafts for Founder review** in the vault. Their governing proposals should be agreed before treating a capability map or redesign as final. No development, asset regeneration, publication or external system changes are authorised by this review.
+The Founder has approved the programme/content and assessment architectures; their explicitly open decisions remain unresolved. The capability map and redesign still require review. No development, asset regeneration, publication or external system changes are authorised by this review.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial inventory and representative AG content review, provisional redesign dispositions, evidence limitations and next decisions. |
+| v1.0 | 2026-11-23 | Updated architecture review status after Founder approval; programme-specific open decisions remain unresolved. |
