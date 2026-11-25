@@ -24,7 +24,7 @@ tags: [academy, ai-governance, governance-operations, module, draft]
 
 ## Purpose and status
 
-This module connects monitoring, incident response, change and continuous improvement to governance decisions and controls. Primary capability is GC8, supported by GC4 and GC6. Module 5 is approved; Module 6 remains in Founder review. These three complete written English lessons and separate internal guidance are **drafts for Founder review**, not authorisation for learner release, scripts, audio or implementation.
+This module connects monitoring, incident response, change and continuous improvement to governance decisions and controls. Primary capability is GC8, supported by GC4 and GC6. Module 5 is approved; Module 6 is Founder-approved and locked; qualified source review before learner release remains open. These three complete written English lessons and separate internal guidance are **drafts for Founder review**, not authorisation for learner release, scripts, audio or implementation.
 
 ## Intended outcomes
 
@@ -51,3 +51,4 @@ The delivery and college examples are fictional. No learner should submit real p
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial three-lesson module draft and governance-cycle source boundary for Founder review. |
+| v1.0 | 2026-11-23 | Recorded subsequent approval of Module 6; Module 7 remains draft. |

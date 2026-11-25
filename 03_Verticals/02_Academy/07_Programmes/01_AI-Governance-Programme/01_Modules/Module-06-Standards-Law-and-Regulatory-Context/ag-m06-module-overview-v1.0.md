@@ -1,7 +1,7 @@
 ---
 title: "AG Module 6 — Standards, Law and Regulatory Context"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,14 +15,14 @@ related:
   - "[[ag-m06-l02-indian-context-v1.0]]"
   - "[[ag-m06-l03-selected-global-frameworks-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/ag-m06-module-overview-v1.0.md"
-tags: [academy, ai-governance, legal-context, module, draft]
+tags: [academy, ai-governance, legal-context, module, locked]
 ---
 
 # AG Module 6 — Standards, Law and Regulatory Context
 
 ## Purpose and status
 
-This module develops source literacy and practical judgment about the possible regulatory context of an AI-enabled use case. Primary capability is GC7, supported by GC5. It builds on the approved Module 5. All three complete written English lessons and their separate internal guidance are **drafts for Founder review**. They are not legal advice or approval for learner release, scripts, audio, ingestion or implementation.
+This module develops source literacy and practical judgment about the possible regulatory context of an AI-enabled use case. Primary capability is GC7, supported by GC5. It builds on the approved Module 5. The Founder approved and locked this overview, all three written English lessons and their separate internal guidance. They are not legal advice or approval for learner release, scripts, audio, ingestion or implementation.
 
 ## Intended outcomes
 
@@ -49,3 +49,4 @@ Fictional examples do not demonstrate a real implementation. Do not enter real s
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial three-lesson module draft, source boundaries and review requirements. |
+| v1.0 | 2026-11-23 | Founder approved Module 6; locked this document. Qualified source review and learner release remain separate. |

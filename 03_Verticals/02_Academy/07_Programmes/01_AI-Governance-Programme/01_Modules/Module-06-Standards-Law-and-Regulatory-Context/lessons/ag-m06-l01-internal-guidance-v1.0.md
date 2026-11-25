@@ -1,7 +1,7 @@
 ---
 title: "AG M6 L01 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l01-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, legal-context, internal-guidance, draft]
+tags: [academy, ai-governance, legal-context, internal-guidance, locked]
 ---
 
 # AG M6 L01 — Internal Learning Guidance
 
-**Internal draft.** Not learner lesson text, assessment key, legal advice, a voice-generation script or release authorisation. No script or audio exists for [[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]].
+**Founder-approved internal guidance.** Not learner lesson text, assessment key, legal advice, a voice-generation script or release authorisation. No script or audio exists for [[ag-m06-l01-law-regulation-guidance-and-standards-v1.0]].
 
 ## Formative feedback
 
@@ -35,3 +35,4 @@ Before learner release, qualified reviewers must verify source versions, amendme
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial internal formative and review guidance. |
+| v1.0 | 2026-11-23 | Founder approved Module 6; locked this document. Qualified source review and learner release remain separate. |
