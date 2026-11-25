@@ -1,8 +1,9 @@
 ---
 title: "Quintuple Academy Learning Experience Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
+canon_version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -28,17 +29,17 @@ tags: [academy, learning-experience, teacher-in-the-loop, ai-tutor, mastery, gov
 
 ## 1. Purpose and status
 
-This document translates the Founder's approved direction into a draft architecture for the learner experience. It sets out the intended journey, the governed role of the AI tutor and Quintuple faculty, and the distinction between practice and formal assessment. Detailed programme, assessment, tutor and technical specifications remain to be designed.
+This Founder-approved architecture records the direction for the learner experience. It sets out the intended journey, the governed role of the AI tutor and Quintuple faculty, and the distinction between practice and formal assessment. Detailed programme, assessment, tutor and technical specifications remain to be designed.
 
 Quintuple Academy is an AI-native learning experience platform built as **Intelligence as a Governed System (IaaGS)**. Its value is not simply delivering content with AI. It is the governed relationship between approved curriculum, personalised support, demonstrated learning and accountable human judgment. Sophistication means purposeful and trustworthy adaptation; immersion means learners actively think and apply, not merely consume content or encounter visual effects.
 
-**Status:** draft documentation of Founder-approved experience direction and recommendations. It is not proof of implementation, an approval of every operational detail, or permission to resume development, modify infrastructure or run migrations. Academy development remains paused.
+**Status:** locked after Founder review. The approved direction is frozen; explicitly listed open decisions remain unresolved. This is not proof of implementation, an approval of every operational detail, or permission to resume development, modify infrastructure or run migrations. Academy development remains paused.
 
 ## 2. Boundaries and related documents
 
 - [[academy-authorization-architecture-v1.0]] defines identity, scoped authority, sponsor visibility, entitlements and seat-credit direction. This learning architecture does not replace it.
 - [[academy-repository-audit-summary-v1.0]] and [[academy-repository-audit-tutor-v1.0]] are source-only, Founder-supplied as-is audit evidence; they do not establish that the target experience exists or works. Local verification is deferred.
-- [[Lesson-Module-Architecture-v1.0]], [[Academy-Platform-Tutor-Architecture-v1.0]] and [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] are earlier Academy documents intended for later reconciliation and, where approved, controlled supersession by the appropriate redesigned documents. The lesson document includes time-lock and content-protection rules; the tutor and corpus documents specify legacy constraints. Their treatment requires an explicit mapping and the applicable amendment and supersession process. This draft does not silently amend, archive or supersede them. Earlier specifications may conflict with this direction; no blanket authority resolution is implied.
+- [[Lesson-Module-Architecture-v1.0]], [[Academy-Platform-Tutor-Architecture-v1.0]] and [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] are earlier Academy documents intended for later reconciliation and, where approved, controlled supersession by the appropriate redesigned documents. The lesson document includes time-lock and content-protection rules; the tutor and corpus documents specify legacy constraints. Their treatment requires an explicit mapping and the applicable amendment and supersession process. This document does not silently amend, archive or supersede them. Earlier specifications may conflict with this direction; no blanket authority resolution is implied.
 - The new Academy System Architecture has been discussed but has not yet been authored. This document does not assert a parent link to a nonexistent document.
 
 ## 3. Learning promise and programme ownership
@@ -179,3 +180,4 @@ The repository audits report existing frontend learning routes, tutor retrieval/
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records Founder-approved learning journey, defined programme order, active AI companion, teacher-in-the-loop milestone sessions, assessment boundaries and open decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking the architecture; open decisions remain open. |

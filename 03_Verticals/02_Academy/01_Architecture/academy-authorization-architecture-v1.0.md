@@ -1,8 +1,9 @@
 ---
 title: "Quintuple Academy Authorization Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
+canon_version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -25,7 +26,7 @@ tags: [academy, authorization, governance, access-control, roles, entitlements]
 
 ## 1. Purpose, status and boundary
 
-This document records the Founder's agreed direction for Academy authorization and translates it into permission matrices for review and later engineering design. It is the first document of the Academy redesign. **Draft status** reflects that the detailed matrix, exceptions and open decisions have not been independently validated or locked. It is not authorization to build, deploy, change databases or modify external systems. Academy development and infrastructure work remain paused.
+This Founder-approved document records Academy authorization direction and its permission matrices for later engineering design. The approved content is locked; explicitly listed open decisions remain unresolved, and implementation has not been independently validated. It is not authorization to build, deploy, change databases or modify external systems. Academy development and infrastructure work remain paused.
 
 Quintuple Academy is an AI-native learning experience platform built as **Intelligence as a Governed System (IaaGS)**. It is not defined as a conventional SaaS, LMS or ERP product. AI assists learning within governed limits; it does not become the authority that decides access, assessment or certification.
 
@@ -239,3 +240,4 @@ Before development resumes, the eventual design must demonstrate: separate B2C/B
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records Founder-agreed Academy authorization direction, role and permission matrices, identity boundaries, sponsored-seat rules, safeguards and open decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking the architecture; open decisions remain open. |
