@@ -23,7 +23,7 @@ tags: [academy, ai-governance, module, draft]
 
 ## Purpose and status
 
-This draft is the English master **content proposal** for the first module of the redesigned AI Governance programme. It establishes the learner's ability to see beyond an AI model or chatbot and map an AI-enabled use case, its people, data, decisions and boundaries. It is not approved for learner delivery, not a tutor script, not an implemented renderer and not a certification specification. The internal vault and substrate are not exposed to learners.
+This draft is the overview for the first module of the redesigned AI Governance programme. The Founder has approved and locked its three written learner lessons; this overview and the separate internal guidance remain drafts. The module develops the learner's ability to see beyond an AI model or chatbot and map an AI-enabled use case, its people, data, decisions and boundaries. Content approval is not authorisation for learner delivery, tutor scripts, an implemented renderer or a certification specification. The internal vault and substrate are not exposed to learners.
 
 **Primary capability:** GC1 in [[ag-graduate-capability-map-v1.0]]. This module introduces accountability and risk vocabulary supporting GC2 and GC3, but does not claim to teach those capabilities fully. A common foundation serves students and working professionals; a fictional example or an appropriately approved, sanitised professional scenario may be used. No coding is required.
 
@@ -58,7 +58,7 @@ The learner develops a working use-case map progressively. Each lesson has a gui
 
 ## Review and release gates
 
-Founder review is required before these lessons are treated as approved programme content. Check pedagogical depth, accessibility, source rights and currency, clarity for students and professionals, realistic timings, tutor guidance and current programme assessment policy. The illustrative step labels and metadata are not a final parser/schema or proof of runtime support. Use approved English content before preparing an English master tutor script, translated scripts or audio; none are authorised by these drafts.
+The Founder approved the three written lessons. Before delivery, check accessibility, source rights and currency, clarity for students and professionals, realistic timings, separate tutor guidance and current programme assessment policy. The illustrative step labels and metadata are not a final parser/schema or proof of runtime support. Separately author and approve English master tutor scripts before translated scripts or audio; content approval alone does not authorise generation or delivery.
 
 ## CHANGELOG
 
@@ -67,3 +67,4 @@ Founder review is required before these lessons are treated as approved programm
 | v1.0 | 2026-11-23 | Initial module draft with three ordered lessons, intended outcomes, fictional case and review boundaries. |
 | v1.0 | 2026-11-23 | Recorded expanded learner content for Lesson 1, remaining redevelopment and unvalidated lesson timings. |
 | v1.0 | 2026-11-23 | Expanded Lessons 2 and 3, separated their internal guidance and retained timing as unvalidated. |
+| v1.0 | 2026-11-23 | Recorded Founder approval of the three written lessons; delivery and guidance remain subject to separate review. |

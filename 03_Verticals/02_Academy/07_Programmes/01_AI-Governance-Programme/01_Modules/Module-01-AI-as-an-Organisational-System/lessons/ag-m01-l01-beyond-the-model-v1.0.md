@@ -1,7 +1,8 @@
 ---
 title: "AG M1 L1 — Beyond the Model"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +14,14 @@ related:
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l01-beyond-the-model-v1.0.md"
-tags: [academy, ai-governance, lesson, draft]
+tags: [academy, ai-governance, lesson]
 ---
 
 # AG M1 L1 — Beyond the Model
 
 **Working identity:** `ag-m01-l01` · **Lesson order:** 1 of 3 · **Master language:** English · **Primary capability:** GC1 · **Duration:** to be measured with representative learners; the previous two-hour estimate is not validated.
 
-> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a script for audio generation. Metadata and this notice are internal authoring information, not learner-facing content. The document remains a draft and has not been validated for learner release. A separately approved tutor script will be prepared only after the lesson is approved. Internal feedback and tutor boundaries are in [[ag-m01-l01-internal-guidance-v1.0]] and must not be automatically included in the learner content or voice-generation package. The step labels are working authoring identifiers, not a proven frontend or database schema.
+> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a script for audio generation. Metadata and this notice are internal authoring information, not learner-facing content. The Founder has approved this written content; implementation, timing and learner release remain subject to separate review and approval. A separately approved tutor script will be prepared only after the lesson is approved. Internal feedback and tutor boundaries are in [[ag-m01-l01-internal-guidance-v1.0]] and must not be automatically included in the learner content or voice-generation package. The step labels are working authoring identifiers, not a proven frontend or database schema.
 
 ---
 
@@ -184,7 +185,7 @@ Answer these questions in your own words:
 3. Name someone who could be affected by an AI-enabled workflow without using the AI application directly.
 4. Give one example of an unknown in the Harbour Dairy scenario and a question that could help resolve it.
 
-If you find one difficult, revisit the relevant block or request appropriate text-tutor support when available. There is no formal pass mark or automatic progression rule established by this draft.
+If you find one difficult, revisit the relevant block or request appropriate text-tutor support when available. There is no formal pass mark or automatic progression rule established by this lesson.
 
 ## Step 10 — What to carry forward | Closure
 
@@ -200,3 +201,4 @@ In the next lesson, we will follow the flow of information, decisions and handof
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial ordered draft of the lesson and fictional case. |
 | v1.0 | 2026-11-23 | Substantially expanded the actual written learner content; separated internal guidance and removed the unvalidated two-hour estimate. |
+| v1.0 | 2026-11-23 | Founder approved the written lesson; locked content pending separate delivery and implementation review. |
