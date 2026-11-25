@@ -12,113 +12,163 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
   - "[[ag-m01-l03-understanding-an-ai-use-case-v1.0]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-ai-in-organisational-workflows-v1.0.md"
 tags: [academy, ai-governance, lesson, draft]
 ---
 
 # AG M1 L2 — AI in Organisational Workflows
 
-**Content identity:** `ag-m01-l02` (working label) · **Order:** 2 of 3 · **Master language:** English · **Estimated learner time:** 120 minutes, unvalidated · **Capability:** GC1, with an introduction to GC2.
+**Working identity:** `ag-m01-l02` · **Lesson order:** 2 of 3 · **Master language:** English · **Primary capability:** GC1, introducing GC2 · **Duration:** to be measured with representative learners.
 
-**Authoring notice:** Draft English master lesson, not learner-approved or an executable schema. Internal review guidance must be separated before future publishing. No formal assessment, pass mark, time lock or faculty-reviewed milestone is established. No coding is required.
-
-**Lesson outcomes:** trace an information-to-action workflow; identify people, decisions, handoffs and affected parties; distinguish recommendation, approval and execution; and recognise where evidence or authority is unknown.
-
-**Case:** Harbour Dairy Distribution is fictional. In this lesson, assume it is considering a tool that displays a suggested delivery order to a dispatcher. The dispatcher reviews it; only an approved order is then communicated to the driver. We do not know what information the dispatcher sees, whether drivers can challenge an order, or how approval is recorded. These are scenario assumptions, not claims about an actual deployment.
-
-## Step 01 — Opening hook | `opening_hook` | 8 min
-
-The suggested delivery order looks reasonable. The dispatcher approves it. A driver later reports that a shop was missed because an address was outdated.
-
-Is the issue “the AI made a mistake,” “the data was wrong,” “the dispatcher failed,” or something else? You cannot decide from these facts alone. Write down two possible explanations and one question you would ask before assigning responsibility.
-
-## Step 02 — Purpose | `learning_purpose` | 7 min
-
-An AI output passes through a workflow: information is collected, suggestions are produced, people or systems make decisions, and an action can affect others. In this lesson you will trace that chain rather than treating the model as the whole organisation.
-
-## Step 03 — Content block: follow the workflow | `content_block` | 18 min
-
-A **workflow** is a connected set of activities used to achieve an outcome. In a delivery workflow the outcome might be a route for a day's orders. The chain may include:
-
-1. An order is received or updated.
-2. Information about orders and deliveries is made available to an application.
-3. An AI component produces a suggestion.
-4. An authorised person or system decides what to do.
-5. A delivery instruction is communicated.
-6. A driver acts and records an outcome or exception.
-
-Do not assume these are the actual steps in every organisation. In particular, determine who supplies information, what data may be missing, and whether a later system can act automatically. A handoff is the point where information, work or responsibility passes between people or systems. Handoffs are important places to ask what is known, what may be lost and who can resolve an exception.
-
-## Step 04 — Worked example: a decision is not a delivery | `worked_example` | 15 min
-
-For the fictional case:
-
-```text
-Orders and delivery information
-    → application prepares a request
-    → AI suggests an order
-    → dispatcher reviews and approves or changes it
-    → approved order is communicated to driver
-    → driver delivers or reports an exception
-```
-
-The AI suggestion is not the same as the dispatcher's decision, and the decision is not the same as a completed delivery. The driver and shop are affected even if they never interact with the AI. If the address was outdated, the issue may involve a data update, a handoff, an application design, the decision process or more than one factor. We need evidence to understand what happened.
-
-## Step 05 — Practice: find decisions and handoffs | `practice_activity` | 20 min
-
-Use the fictional flow above and answer:
-
-1. Identify the model output, the human decision and the operational action.
-2. Identify two handoffs and what information each recipient needs.
-3. Who may be affected but not directly use the AI application?
-4. Where could a person raise an exception? What do we not yet know about whether they can?
-5. Write one assumption and one question for the person responsible for the workflow.
-
-Draw the flow with words and arrows or describe it in plain language. Either is acceptable.
-
-## Step 06 — Content block: authority and evidence | `content_block` | 15 min
-
-**Authority** concerns who or what is permitted to make a decision or perform an action. **Accountability** concerns who is answerable for relevant decisions and outcomes. They are related, but a person may perform an activity without having authority to change all of the rules around it.
-
-Ask: who can approve a delivery order? Can the dispatcher change an AI suggestion? Can a driver report that an instruction is not feasible? Who investigates recurring issues? We must establish the answers for the use case, not assign roles based on job titles alone.
-
-A record of a decision may help explain what happened, but a design document or a screenshot alone does not prove a control operated correctly. Later modules address governance evidence and monitoring in detail.
-
-## Step 07 — Apply and discuss | `application_task` | 25 min
-
-Extend the map you began in Lesson 1. Add:
-
-- At least three participants or system components and their roles.
-- Two handoffs, including what moves between them.
-- One decision and one operational action.
-- One affected person or group outside the direct users.
-- Two unknowns and who might be able to clarify them.
-
-You may use the Harbour Dairy case or the fictional college support-queue scenario. In the college example, do not assume the AI decides admissions or grades; define the bounded support-request use case. Use tutor support to challenge one unclear handoff, or review independently with the list above. Do not include real personal or confidential organisational information.
-
-## Step 08 — Understanding check and closure | `understanding_check` | 12 min
-
-Answer:
-
-1. What is the difference between a recommendation, an approval and an operational action?
-2. Why might someone who never uses the AI application still be affected by it?
-3. What evidence would you request to understand whether a decision was reviewed?
-
-**Takeaway:** Governance follows the complete chain of information, authority and action. In [[ag-m01-l03-understanding-an-ai-use-case-v1.0]] you will bring those elements into a bounded use-case map.
+> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a voice-generation script. Metadata and this notice are internal authoring information, not learner-facing content. This draft is not approved for learner release; a separate tutor script follows only after lesson approval. Internal guidance is in [[ag-m01-l02-internal-guidance-v1.0]] and must not be automatically included in learner content or a voice-generation package. Step identifiers are working labels, not a tested frontend or database schema.
 
 ---
 
-## Internal review guidance — not learner-facing
+## Step 01 — The missed delivery | Opening hook
 
-**Practice feedback:** In the stated case, AI produces a suggestion; the dispatcher approves or changes it; communication to the driver and the delivery are distinct subsequent actions. Examples of handoffs include the application's suggestion to the dispatcher and the approved order to the driver. A shop can be affected without using the tool. Whether drivers can challenge an order and how approval is recorded are explicitly unknown. Accept alternative interpretations supported by the scenario; avoid blaming a person or model without evidence.
+A dispatcher at Harbour Dairy Distribution approves a suggested delivery order. Later that day, a driver reports that a shop was missed because the delivery address was outdated.
 
-**Tutor boundaries:** Work within the stated fictional facts, challenge unsupported assumptions and help the learner distinguish a decision from an action. Do not make a formal competence judgment, reveal private conversations or claim faculty reviewed them. Offer an independent review path if tutor interaction is unavailable; exact non-AI experience remains to be designed.
+A meeting begins. One colleague says, “The AI made a mistake.” Another says, “The dispatcher should have checked.” A third says, “The address in the order was wrong, so this has nothing to do with AI.”
 
-**Sources and review:** Quintuple-authored conceptual content aligned to [[academy-lesson-experience-and-content-blueprint-v1.0]] and [[ag-graduate-capability-map-v1.0]]; the fictional case is not evidence of a deployed system. Check terminology, accessibility, rights and timing before approval. Internal guidance requires separate access and publishing treatment.
+Who is right?
+
+We do not yet know. The address may have been outdated before the application received it. The dispatcher may or may not have seen the address. The driver may have noticed a problem but lacked a clear way to report it. The AI may have influenced the ordering of deliveries, but the scenario does not establish that it created the address.
+
+**Pause and think:** Write down two questions you would ask before deciding what happened. One might concern information; another might concern a handoff or decision.
+
+Harbour Dairy is a fictional teaching case. It is not an account of Quintuple's operations or an actual customer. We will add stated assumptions when needed and leave other details open.
+
+## Step 02 — Follow the work, not just the tool | Learning purpose
+
+In Lesson 1, we distinguished a model, an application and the wider organisation. Now we will follow the **workflow**: the connected activities through which information becomes a decision and an action.
+
+By the end of this lesson, you should be able to:
+
+1. Describe a simple AI-enabled workflow in order.
+2. Identify an AI output, a decision and an operational action as separate things.
+3. Recognise handoffs between people or systems and identify information needed at those points.
+4. Identify someone affected by the workflow who may never use the AI application.
+5. State what is known and what must be investigated before assigning responsibility.
+
+You do not need to understand code or every technical component. You need to follow what happens and ask who can see, decide or act at each point.
+
+## Step 03 — What is a workflow? | Content block 1
+
+A **workflow** is a connected set of activities used to achieve an outcome. In the delivery case, the outcome might be a workable order for visiting shops. In a college, a workflow might be the process for receiving and responding to support requests.
+
+For the Harbour Dairy teaching example, assume the proposed workflow is:
+
+```text
+1. Orders and delivery information are available to an application.
+2. The application uses an AI component to produce a suggested delivery order.
+3. A dispatcher reviews the suggestion and can approve or change it.
+4. The approved order is communicated to a driver.
+5. The driver attempts the deliveries and can report an issue.
+```
+
+These five steps are **scenario assumptions for this lesson**, not observations from a real deployment. We have not specified how information is collected, what the dispatcher can see, how the order is communicated, or whether a reported issue receives a response. Those omissions matter.
+
+A workflow can involve both technology and people. AI may contribute at one point, while other steps rely on ordinary software, a person or a physical action. If we look only at the AI output, we can miss where information entered, where authority was exercised or where a problem became visible.
+
+### An analogy: a relay
+
+Think of a relay in which one participant passes something to the next. A successful outcome depends on more than the speed of one runner: the handoffs matter too. In a workflow, what is passed may be an order, a recommendation, a decision or a report of an exception.
+
+The analogy is not a full model of organisational responsibility. Unlike a relay, a real workflow may have branches, loops, multiple owners and decisions that need to be revisited. It is useful because it reminds us to look between the activities as well as at each activity.
+
+## Step 04 — Information, recommendation, decision and action | Content block 2
+
+These four parts often appear close together on a screen, but they answer different questions.
+
+**Information** is what is available to a person or system: for example, an order and its recorded delivery address. We should ask where it came from, when it was last updated and who can correct it. A data field being present does not prove it is accurate.
+
+**Recommendation** is an output offered to support a decision. In our scenario, the AI suggests a delivery order. A recommendation may be helpful, but it is not automatically correct and does not by itself establish who has authority to use it.
+
+**Decision** is a choice about what should happen. Here, the stated scenario says the dispatcher can approve or change the suggestion. It does not tell us what evidence the dispatcher sees or whether they have enough time to review it.
+
+**Action** is what is done after a decision: for example, communicating the approved order to the driver. An action can also be taken by software if that is how a system is designed—but we must not assume automation where the case does not establish it.
+
+These distinctions help us ask a more useful question than “Did the AI do it?” We can ask: **Which information was used? What was suggested? Who decided? What action followed?**
+
+## Step 05 — Work through the missed delivery | Worked example
+
+Return to the reported missed delivery. We know that a driver reported a shop was missed because an address was outdated. We do not know why the address was outdated or what each participant could see.
+
+| Part of the workflow | What the scenario says | What remains to investigate |
+|---|---|---|
+| Information | A delivery address was outdated. | Where did the address originate, and when could it have been corrected? |
+| AI suggestion | The tool suggested a delivery order. | Did the address influence the suggestion, and what information was supplied? |
+| Dispatcher decision | The dispatcher approved an order. | Was the address visible? Could the dispatcher change it or ask for clarification? |
+| Driver action | The driver attempted deliveries and reported a missed shop. | When and to whom was the issue reported? Could the driver get an updated address? |
+| Affected party | The shop did not receive the intended delivery. | What was the consequence for the shop, and was it informed? |
+
+A good initial conclusion is: **the workflow needs investigation**. It would be premature to claim that the model caused the outdated address, that the dispatcher ignored information, or that the problem was unrelated to the AI. Each is a possibility to examine, not an established fact.
+
+## Step 06 — Handoffs and exceptions | Content block 3
+
+A **handoff** occurs when information, work or responsibility passes between participants or systems. For example, the application presents a recommendation to the dispatcher. Later, an approved order is communicated to the driver. Each handoff raises questions:
+
+- What information does the recipient receive?
+- Can the recipient tell whether it is complete or current?
+- Who can correct an error or request clarification?
+- What happens if the next step cannot be performed?
+
+An **exception** is a situation that needs a different response from the ordinary flow. A driver finding an outdated address is one example. Reporting an exception is not the same as resolving it: someone must be able to receive the report, decide what to do and communicate the next step.
+
+A well-drawn workflow should therefore show more than the happy path. It can show an unresolved question such as “Who receives an address correction?” without inventing the answer.
+
+## Step 07 — Practice: map a handoff | Practice activity
+
+Use the fictional delivery workflow from Step 03. Write a short answer to each question:
+
+1. What is the AI output? What is the dispatcher's decision?
+2. Identify two handoffs. What information should each recipient receive to perform their role?
+3. A driver reports an outdated address. What additional information is needed before deciding what caused the issue?
+4. Name one person or group affected by the workflow who may never see the AI application.
+5. Write one fact from the scenario, one assumption you are making and one question you cannot yet answer.
+
+You may use a diagram, a table or plain sentences. This is low-stakes **practice**, not formal assessment. If available, ask the text tutor to challenge your assumptions; otherwise compare your reasoning with Steps 03–06. Do not enter real customer, employee or other sensitive information.
+
+## Step 08 — Who can decide, and what can we know? | Content block 4
+
+**Authority** concerns who or what is permitted to make a decision or carry out an action. **Accountability** concerns who is answerable for decisions and outcomes. An individual may perform a step without being authorised to change the policy or data source that shapes it.
+
+In the teaching scenario, the dispatcher can approve or change the suggested order. That is a stated assumption. It does not establish who owns the delivery policy, who approves the AI's use, or who investigates recurring problems. We need to ask.
+
+A record can help us understand an event. For instance, an approval record may show that an order was approved. It may not, on its own, show what the dispatcher saw, whether the information was accurate or whether the review was meaningful. Likewise, a policy describing an approval does not by itself prove that approval happened in practice.
+
+For now, the important skill is not to design every control. It is to recognise what the workflow tells us—and what evidence would be needed to know more. Later modules develop authority, controls and operational evidence in depth.
+
+## Step 09 — Apply and check | Application and understanding check
+
+Extend the system note you created in Lesson 1. Using the delivery case or the fictional college support-request example, add:
+
+- At least three participants or components and their roles.
+- Two handoffs, with the information moving between them.
+- One recommendation, one decision and one subsequent action.
+- One affected group outside the direct users.
+- One possible exception and two questions that remain unanswered.
+
+For the college scenario, assume only that an application suggests an order for reviewing support requests and staff decide what to review. Do not assume it makes admissions, grading or other decisions.
+
+Now explain in your own words:
+
+1. Why is a recommendation not the same as an approval or action?
+2. Why might someone who never uses the AI still be affected?
+3. What would you want to inspect before claiming that a review actually occurred?
+
+If your answer depends on a fact not supplied in the scenario, mark it as an assumption or unknown. You may use the text tutor for support when available or review the lesson independently. This activity does not establish a formal pass mark.
+
+## Step 10 — What to carry forward | Closure
+
+An AI-enabled workflow is a chain of information, recommendations, decisions, handoffs and actions. A problem may become visible far from the model itself, and the right response begins with evidence rather than blame.
+
+You have extended your initial system note into a workflow description. In the next lesson, you will use that work to create a **bounded use-case map**: a concise account of purpose, people, data, decisions, effects and unresolved questions.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v1.0 | 2026-11-23 | Initial draft of the workflow lesson with a fictional case, guided practice and internal review guidance. |
+| v1.0 | 2026-11-23 | Initial structural draft of the workflow lesson. |
+| v1.0 | 2026-11-23 | Substantially expanded the learner-facing lesson, separated internal guidance and removed unvalidated timings. |
