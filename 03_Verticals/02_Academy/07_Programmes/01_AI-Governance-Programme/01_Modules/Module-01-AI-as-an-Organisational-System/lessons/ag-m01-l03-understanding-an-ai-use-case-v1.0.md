@@ -11,123 +11,175 @@ related:
   - "[[ag-m01-module-overview-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-m01-l02-ai-in-organisational-workflows-v1.0]]"
-  - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
+  - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l03-understanding-an-ai-use-case-v1.0.md"
 tags: [academy, ai-governance, lesson, draft]
 ---
 
 # AG M1 L3 — Understanding an AI Use Case
 
-**Content identity:** `ag-m01-l03` (working label) · **Order:** 3 of 3 · **Master language:** English · **Estimated learner time:** 120 minutes, unvalidated · **Capability:** GC1, with an introduction to GC2 and GC3.
+**Working identity:** `ag-m01-l03` · **Lesson order:** 3 of 3 · **Master language:** English · **Primary capability:** GC1, introducing GC2 and GC3 · **Duration:** to be measured with representative learners.
 
-**Authoring notice:** Draft English master lesson, not learner-approved or an executable schema. Internal review guidance must be separated before future publishing. The application is formative practice, not a formal project or certification requirement. No pass mark, time lock or faculty-reviewed milestone is established. No coding is required.
-
-**Lesson outcomes:** scope an AI use case, map its components and participants, distinguish known facts from assumptions and gaps, and explain what the map does and does not establish.
-
-**Case:** Harbour Dairy Distribution is a fictional teaching scenario, not Quintuple's real pilot. Its proposed tool suggests a delivery order for a dispatcher to review. An approved order is communicated to a driver. How data is checked and how exceptions are handled have not been established.
-
-## Step 01 — Opening hook | `opening_hook` | 8 min
-
-A manager says, “Our AI delivery system is governed.” You are asked what that means. You have only seen the assistant's screen and a route suggestion.
-
-Can you tell whether the full use case is governed? Write down three things you would need to learn about the people, information or decisions around it. A screen is evidence that a screen exists; it does not establish that the surrounding workflow is safe or that controls operate.
-
-## Step 02 — Purpose | `learning_purpose` | 7 min
-
-A **use-case map** is a structured description of a specific situation in which an AI capability is used. It is not a complete risk assessment, a legal opinion or proof of control effectiveness. Its purpose is to establish what you know and where you need further information before making governance decisions.
-
-By the end of this lesson you will produce a simple map and explain its limits.
-
-## Step 03 — Content block: define the boundary | `content_block` | 18 min
-
-Begin with a purpose: what outcome is the organisation trying to support? Then set a boundary. In the Harbour Dairy example, a useful first boundary is “suggest and review a delivery order,” not “govern every operation in the company.”
-
-Identify:
-
-- **Purpose and context:** why the use case exists and under what circumstances it is used.
-- **Participants:** users, accountable roles, other people and connected systems.
-- **Inputs:** information supplied to the application or model, and what is unknown about its origin or quality.
-- **Outputs:** suggestions, classifications or other results.
-- **Decisions and actions:** who or what can approve, change, communicate or execute something.
-- **Affected parties:** people or groups who may experience the consequences.
-- **Unknowns:** information you need before drawing conclusions.
-
-The use-case boundary should include consequential handoffs even when those occur outside the screen. It need not attempt to document every activity in the enterprise.
-
-## Step 04 — Worked example | `worked_example` | 15 min
-
-| Map element | Harbour Dairy working note |
-|---|---|
-| Purpose | Help a dispatcher consider a proposed delivery order. |
-| AI involvement | A tool provides a suggested order; the model and inputs are not yet characterised. |
-| People | Dispatcher reviews; driver receives an approved order; shops may be affected. |
-| Decision/action | Dispatcher may approve or change a suggestion; the approved order is communicated to the driver. |
-| Known limitations | The example does not establish input quality, record keeping, escalation or whether the design has been deployed. |
-| Questions | Who provides the delivery information? Can the driver challenge an order? How is approval recorded? |
-
-The map is intentionally incomplete. “Unknown” is a useful finding, not a failure. Do not turn a plausible assumption into a verified fact merely to complete the table.
-
-## Step 05 — Practice: find the missing information | `practice_activity` | 20 min
-
-A fictional college is considering an application that suggests the order in which staff should review student support requests. Staff decide what to review; the lesson gives no further facts.
-
-1. State a bounded purpose in one sentence.
-2. Name one likely user and two groups who might be affected. Label guesses as assumptions.
-3. Identify one model output and a decision that should not be assumed to be automatic.
-4. Write three questions about data, authority or escalation.
-5. State what you cannot conclude from the description.
-
-Do not use real student data. If the situation is ambiguous, explain the ambiguity instead of filling gaps with invented details.
-
-## Step 06 — Content block: facts, assumptions and evidence | `content_block` | 15 min
-
-A **fact for the scenario** is something supplied or verified within its scope. An **assumption** is something you treat as possible or temporarily true without sufficient evidence. An **unknown** is a question you have not resolved. Evidence might include an approved workflow description, interviews, a relevant decision record or observed system behaviour; each has its own limits.
-
-For example, a document may show that approval was designed, while a reviewed operational record may help establish that a particular approval occurred. Neither automatically proves that approval works correctly in every case. When actual implementation claims matter, check appropriate evidence and permissions.
-
-For practice, use the scenario facts given and label any additions. Later governance work can investigate the data, risks, controls and applicable requirements in more depth.
-
-## Step 07 — Apply: create your use-case map | `application_task` | 25 min
-
-Use the fictional delivery or college scenario and complete this template. A professional may use a workplace scenario only after an appropriate process and permission are defined; for now use a fictional, non-sensitive example.
-
-| Field | Your note | Known / assumed / unknown |
-|---|---|---|
-| Purpose and boundary | | |
-| Users and responsible roles | | |
-| Inputs and where they come from | | |
-| AI output | | |
-| Human or system decision | | |
-| Resulting action and handoffs | | |
-| Affected people | | |
-| Evidence or questions needed | | |
-
-Explain your map to the tutor or review it yourself using these prompts: Did you distinguish a suggestion from an action? Did you include anyone affected outside the direct users? Are unknowns labelled? Does the boundary include a meaningful handoff?
-
-This map is a practice artefact. It may be useful for later module activities, but no formal Applied Project, scoring or certification requirement is set here.
-
-## Step 08 — Understanding check and closure | `understanding_check` | 12 min
-
-Answer:
-
-1. What is the scope of your use case, and what have you deliberately left outside it?
-2. Which entry in your map is an assumption, and how would you check it?
-3. Why does a map of a designed control not prove the control is operating?
-
-**Module takeaway:** A governed AI discussion begins with a bounded understanding of the system, its information, people, decisions and effects. You have built a starting map—not yet a full governance architecture. The next module will develop governance and accountability in greater depth.
+> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a voice-generation script. Metadata and this notice are internal authoring information, not learner-facing content. This draft is not approved for learner release; a separate tutor script follows only after lesson approval. Internal guidance is in [[ag-m01-l03-internal-guidance-v1.0]] and must not be automatically included in learner content or a voice-generation package. Step identifiers are working labels, not a tested frontend or database schema.
 
 ---
 
-## Internal review guidance — not learner-facing
+## Step 01 — “Our AI is governed” | Opening hook
 
-**Practice feedback:** A reasonable college map may identify support staff as users and students as affected parties, but roles and data must be labelled as assumptions unless supplied. Staff decide the review order in the stated scenario; the description does not establish automated decisions on admissions or grades. Useful questions include what data is used, who can change a suggestion and where exceptions go. Look for a bounded purpose, distinction between recommendation and action, explicit unknowns and evidence questions. Do not score this draft practice or claim competence from a completed template alone.
+A manager says, “Our AI delivery system is governed.” You are shown a screen with a route suggestion and an approval button. You are asked to confirm the manager's statement.
 
-**Tutor boundaries:** Help learners clarify scope and identify contradictions; do not fill in unknowns as facts, evaluate formal certification or reveal private conversation details to sponsors. Explain uncertainty and recommend human help where appropriate. The exact support and escalation process remains open.
+What do you actually know?
 
-**Sources and review:** Quintuple-authored teaching method aligned to [[academy-lesson-experience-and-content-blueprint-v1.0]] and [[ag-graduate-capability-map-v1.0]]. Fictional scenarios do not assert deployment, outcome or legal status. Before approval, test time, accessibility, realism and whether learners can transfer the method to a different context. Internal guidance requires separate classification and access controls at publication.
+You have seen that the screen displays a suggestion and an approval button. You have not yet established what information was used, who is authorised to approve, whether the button was used, what happens after approval or how problems are handled. You also do not know whether the system is deployed or only being proposed.
+
+The claim may turn out to be true, partly true or unsupported. The screen alone is not enough to decide.
+
+**Pause and think:** Write down three things you would need to find out before making a judgment. Include one question about a person, one about information and one about a decision or action.
+
+The delivery example in this module concerns **Harbour Dairy Distribution**, a fictional teaching case. It is not a description of Quintuple's actual systems or customers.
+
+## Step 02 — A map before a verdict | Learning purpose
+
+An **AI use-case map** is a structured description of a specific situation in which an AI capability is used. It helps you establish the purpose, people, information, outputs, decisions, actions, effects and unknowns before deciding what governance work is needed.
+
+A use-case map is not itself a complete risk assessment, a legal opinion or proof that controls operate. It is a starting point for asking better questions.
+
+By the end of this lesson, you should be able to:
+
+1. Define a bounded purpose for an AI-enabled use case.
+2. Map the relevant participants, information, AI output, decisions and actions.
+3. Identify people who may be affected even if they do not use the AI application.
+4. Distinguish scenario facts from assumptions and unresolved questions.
+5. Explain what your map does—and does not—establish.
+
+## Step 03 — Define a useful boundary | Content block 1
+
+A **boundary** states what you are examining and what you are not yet examining. Without one, “map the organisation's AI” can become so broad that the learner cannot see a particular decision clearly. A boundary that is too narrow can hide the people or actions affected by that decision.
+
+For Harbour Dairy, consider two possible descriptions:
+
+- **Too broad for this first map:** “All dairy distribution activities, staff and technology.”
+- **A useful starting boundary:** “An assistant suggests a delivery order, which a dispatcher reviews before an approved order is communicated to a driver.”
+
+The second description still leaves questions. Does the driver have a way to report an issue? Where does the delivery information come from? Those questions may lead us to expand the boundary if the answers are necessary to understand the use case.
+
+Now consider a boundary that is **too narrow**: “The text of the AI suggestion shown on a screen.” That excludes the approval, the driver and the shops that may be affected. It might describe a model output, but it does not describe the organisational use case.
+
+A useful boundary is therefore neither “everything” nor “only the model.” It includes enough of the surrounding workflow to understand the intended decision and its consequences. What is enough depends on the use case.
+
+## Step 04 — Build the map | Content block 2
+
+A first map can use eight fields:
+
+| Field | Question to ask |
+|---|---|
+| **Purpose and boundary** | What activity is supported, and where does this first map begin and end? |
+| **Participants** | Who uses, manages or may be responsible for the activity? Which other systems participate? |
+| **Inputs** | What information enters the application or model? What is known about its source and quality? |
+| **AI output** | What does the AI component suggest, classify, generate or predict? |
+| **Decision and authority** | Who or what decides what happens next, and what authority has actually been established? |
+| **Actions and handoffs** | What happens after the decision, and what passes between participants? |
+| **Affected parties** | Who might experience the result, including those who do not use the AI? |
+| **Evidence and unknowns** | What is supported by the scenario, what is assumed, and what needs investigation? |
+
+The fields connect. For example, an outdated input can influence an output; an output can influence a decision; a decision can lead to an action that affects someone else. The map should help the reader follow that chain, not merely fill eight boxes.
+
+If an answer is unavailable, write “unknown” and add a question. An incomplete but honest map is more useful than a complete-looking map filled with unsupported claims.
+
+## Step 05 — Worked example: Harbour Dairy | Worked example
+
+For this example, assume the proposed application suggests a delivery order; a dispatcher can approve or change it; an approved order is then communicated to a driver. The case does not establish a deployed system, the quality of the data or how exceptions are resolved.
+
+| Field | Working map | Basis |
+|---|---|---|
+| Purpose and boundary | Support a dispatcher in considering and communicating a delivery order. | Stated scenario. |
+| Participants | Dispatcher and driver; an application and an AI component participate. The owner of the broader process has not been specified. | Partly stated; ownership unknown. |
+| Inputs | Delivery information is available to the application. Specific sources and accuracy checks are unknown. | Stated at a high level; details unknown. |
+| AI output | A suggested delivery order. | Stated scenario. |
+| Decision | Dispatcher can approve or change the suggestion. | Stated assumption for this example. |
+| Action and handoff | The approved order is communicated to a driver. The method of communication is unknown. | Partly stated. |
+| Affected parties | Drivers and shops may be affected by the resulting delivery order. | Reasonable inference to investigate further. |
+| Evidence and unknowns | Ask what information the dispatcher sees, who can correct an address and how an exception is handled. | Open questions, not established controls. |
+
+Notice how the **basis** column prevents a plausible idea from becoming an asserted fact. The map says an approved order is communicated; it does not claim the AI automatically sends it. It identifies a question about correcting addresses; it does not claim a correction process exists.
+
+## Step 06 — Facts, assumptions and evidence | Content block 3
+
+A **scenario fact** is something supplied in the exercise or verified for the real use case being examined. An **assumption** is a proposition you are using without sufficient evidence. An **unknown** is something you have not established and need to investigate.
+
+For a real system, possible evidence might include a documented workflow, an interview with a responsible person, a configuration review, a decision record or an observation of the process. Each has limits. A design document may show that an approval step was intended. An operational record may help establish that an approval occurred on a particular occasion. Neither automatically proves that review is meaningful or consistently effective in all cases.
+
+This distinction protects the learner from two mistakes:
+
+1. **Overclaiming:** “The approval button proves a human reviewed every decision.”
+2. **Inventing certainty:** “There is definitely no escalation process,” when no information about escalation has been provided.
+
+A better statement is: “The screen shows an approval button. We need to determine who can use it, what they can review and how the approval is recorded.”
+
+When dealing with an actual organisation, use only authorised information and appropriate permissions. For this course activity, use the fictional scenarios; do not enter real customer, employee, student or other confidential data.
+
+## Step 07 — Practice: a different context | Practice activity
+
+A fictional college is considering an application that suggests the order in which staff should review student support requests. Staff decide what to review. No further facts are provided.
+
+Create a short first map:
+
+1. Write a bounded purpose in one sentence.
+2. Name one likely user and two groups who might be affected. Mark any guesses as assumptions.
+3. Identify the suggested output and the stated human decision.
+4. Write three questions about data, authority or escalation.
+5. State two things you cannot conclude from the description.
+
+Do not assume the application makes admissions, grading or disciplinary decisions. Those activities are outside the facts supplied. If you think an additional role or process might exist, label it as an assumption to check.
+
+This is low-stakes **practice**, not formal assessment. If available, use the text tutor to examine one assumption; otherwise compare your work with the eight fields in Step 04. Avoid entering real student or organisational data.
+
+## Step 08 — Apply: prepare your use-case map | Application activity
+
+Return to your notes from Lessons 1 and 2. Use the fictional delivery case or fictional college case and complete this template. You may write in sentences or create a simple diagram and supporting notes.
+
+| Field | Your description | Known, assumed or unknown? | Evidence or question to resolve it |
+|---|---|---|---|
+| Purpose and boundary | | | |
+| Participants and roles | | | |
+| Inputs and sources | | | |
+| AI output | | | |
+| Decision and authority | | | |
+| Actions and handoffs | | | |
+| Affected parties | | | |
+| Other unknowns | | | |
+
+Review the result using four questions:
+
+- Does the map distinguish a suggestion from a decision and an action?
+- Does it include someone affected outside the direct user group?
+- Have you identified a meaningful handoff rather than only the AI screen?
+- Can a reader tell what is supported and what you still need to investigate?
+
+If a field is unknown, leave it clearly labelled and write a useful question. The map is a **practice artefact**. It may support later learning, but completing it is not automatically a formal Applied Project or certification requirement.
+
+## Step 09 — Understanding check | Check and reflection
+
+Answer in your own words:
+
+1. What is inside your use-case boundary, and what have you deliberately left outside it?
+2. Identify one assumption in your map and explain how you would investigate it.
+3. Why does a description of an approval control not prove that the control operates effectively?
+4. If a person never uses the AI application, why might they still belong in your use-case map?
+
+Revisit the worked example or request appropriate text-tutor support when available if you need another explanation. No formal pass mark, time lock or automatic progression rule is established by this draft.
+
+## Step 10 — Module closure | Closure
+
+You began by looking beyond the model. You then traced a workflow and its handoffs. Finally, you built a bounded map of a use case, its people, information, decisions, effects and unknowns.
+
+That map is a starting point for governance work—not a conclusion that the system is safe, compliant or adequately controlled. In the next module, we will examine governance and accountability more closely: who is responsible, what decisions they can make and how those responsibilities connect across an AI system's lifecycle.
+
+Keep your practice map available for later learning if the platform supports it. This draft does not establish how learner artefacts will be stored or shared.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
-| v1.0 | 2026-11-23 | Initial draft of the use-case mapping lesson with guided scenario, application template and internal review guidance. |
+| v1.0 | 2026-11-23 | Initial structural draft of the use-case mapping lesson. |
+| v1.0 | 2026-11-23 | Substantially expanded the learner-facing lesson, separated internal guidance and removed unvalidated timings. |

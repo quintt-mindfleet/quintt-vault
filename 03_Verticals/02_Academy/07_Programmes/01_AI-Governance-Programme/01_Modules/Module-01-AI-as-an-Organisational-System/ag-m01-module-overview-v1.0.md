@@ -44,11 +44,11 @@ These are intended learning outcomes, not approved pass criteria. A learner's sc
 | Order | English master lesson | Planned time | Main contribution |
 |---:|---|---:|---|
 | 1 | [[ag-m01-l01-beyond-the-model-v1.0]] | To be tested | Expanded written learner content; distinguish model, application and organisational system. |
-| 2 | [[ag-m01-l02-ai-in-organisational-workflows-v1.0]] | Unvalidated | Initial structural draft; needs substantial learner-content redevelopment. |
-| 3 | [[ag-m01-l03-understanding-an-ai-use-case-v1.0]] | Unvalidated | Initial structural draft; needs substantial learner-content redevelopment. |
+| 2 | [[ag-m01-l02-ai-in-organisational-workflows-v1.0]] | To be tested | Expanded written learner content; trace information, decisions, handoffs and affected people. |
+| 3 | [[ag-m01-l03-understanding-an-ai-use-case-v1.0]] | To be tested | Expanded written learner content; produce and explain a bounded use-case map. |
 | | **Planning target** | **6 hours** | Not a measured duration or delivery promise. |
 
-The former two-hour-per-lesson timing is unvalidated, and Lesson 1 no longer uses it. Validate each completed lesson with representative learners and reassess the module target, including practice without double-counting. Faculty time, later reassessment or support are separate. The programme's earlier cross-module 60-hour allocation is also not validated.
+The former two-hour-per-lesson timing is unvalidated and has been removed from the lesson drafts. Validate each lesson with representative learners and reassess the module target, including practice without double-counting. Faculty time, later reassessment or support are separate. The programme's earlier cross-module 60-hour allocation is also not validated.
 
 ## Teaching approach and continuity
 
@@ -66,3 +66,4 @@ Founder review is required before these lessons are treated as approved programm
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered lessons, intended outcomes, fictional case and review boundaries. |
 | v1.0 | 2026-11-23 | Recorded expanded learner content for Lesson 1, remaining redevelopment and unvalidated lesson timings. |
+| v1.0 | 2026-11-23 | Expanded Lessons 2 and 3, separated their internal guidance and retained timing as unvalidated. |
