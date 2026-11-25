@@ -1,7 +1,7 @@
 ---
 title: "AG M03-L03 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-m03-l03-english-master-script-register-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/English-Master-Scripts/ag-m03-l03-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M03-L03 — Risk Treatment and Residual Risk: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Teaching scripts derive from [[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]; headings are internal identifiers, not speech. Copy only the words under the selected heading. Content mapping and branch entry/return paths are in [[ag-m03-l03-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** Teaching scripts derive from [[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]; headings are internal identifiers, not speech. Copy only the words under the selected heading. Content mapping and branch entry/return paths are in [[ag-m03-l03-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
 
 ## Segment 01
 
@@ -76,3 +76,4 @@ A fictional library proposes a second review before a damaged book is returned t
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core teaching and optional branch scripts for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked script content; audio production and learner release remain separate. |
