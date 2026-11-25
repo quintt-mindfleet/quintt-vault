@@ -1,8 +1,9 @@
 ---
 title: "Quintuple Academy Tutor Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
+canon_version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
@@ -30,7 +31,7 @@ tags: [academy, tutor-architecture, teaching, ai-governance, teacher-in-the-loop
 
 ## 1. Purpose and status
 
-This document records the Founder-approved direction for the Quintuple Academy AI tutor and its target teaching repertoire. It defines learner-facing behaviour, teaching and knowledge boundaries, teacher-in-the-loop responsibilities, learning memory and governed re-engagement. It is a **draft architecture**, not proof of implementation, independent review or approval of detailed technical designs. Development, database changes, deployment and infrastructure work remain paused.
+This document records the Founder-approved direction for the Quintuple Academy AI tutor and its target teaching repertoire. It defines learner-facing behaviour, teaching and knowledge boundaries, teacher-in-the-loop responsibilities, learning memory and governed re-engagement. It is **locked after Founder review**; explicitly listed open decisions remain unresolved. It is not proof of implementation, independent review or approval of detailed technical designs. Development, database changes, deployment and infrastructure work remain paused.
 
 Quintuple Academy is an AI-native learning experience platform built as Intelligence as a Governed System (IaaGS). The tutor is an active, governed learning companion: it should provide the attentiveness, adaptability and care of a good human tutor **without pretending to be human**. The learner must know when they are interacting with AI. Quintuple remains accountable for its programme curriculum, faculty and assessment.
 
@@ -39,8 +40,8 @@ Quintuple Academy is an AI-native learning experience platform built as Intellig
 - [[academy-learning-experience-architecture-v1.0]] sets the approved defined programme sequence, common lesson pattern, milestone sessions and teacher-in-the-loop direction. This document expands the tutor's role, not the programme's detailed curriculum or assessment rules.
 - [[academy-authorization-architecture-v1.0]] governs role, identity and data boundaries. The tutor does not independently grant access, change entitlements or acquire assessment or certificate authority.
 - [[academy-repository-audit-tutor-v1.0]] and [[academy-repository-audit-summary-v1.0]] are Founder-supplied, source-only as-is evidence. They do not verify the live system or prove that this target repertoire is implemented.
-- [[Academy-Platform-Tutor-Architecture-v1.0]], [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] and [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] contain legacy tutor, corpus and production LiteLLM decisions. The Founder intends relevant legacy documents to be superseded by appropriate redesigned documents after review. This draft does **not** silently supersede, amend or archive them; specific conflicts require an explicit reconciliation and the applicable approval process. In particular, the earlier mandatory production LiteLLM decision conflicts with the new local-only direction.
-- The new Academy System Architecture, detailed corpus/data architecture and assessment architecture have not yet been authored. This draft does not assert a link to a nonexistent document.
+- [[Academy-Platform-Tutor-Architecture-v1.0]], [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] and [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] contain legacy tutor, corpus and production LiteLLM decisions. The Founder intends relevant legacy documents to be superseded by appropriate redesigned documents after review. This document does **not** silently supersede, amend or archive them; specific conflicts require an explicit reconciliation and the applicable approval process. In particular, the earlier mandatory production LiteLLM decision conflicts with the new local-only direction.
+- The new Academy System Architecture, detailed corpus/data architecture and assessment architecture have not yet been authored. This document does not assert a link to a nonexistent document.
 
 ## 3. Founder-approved tutor direction
 
@@ -178,3 +179,4 @@ The future evaluation approach should assess whether the tutor addresses the lea
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records Founder-approved tutor direction, seven behaviour families, all 16 teaching styles, teacher-in-the-loop boundaries, governed memory, re-engagement, AWS/local separation and open decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking the architecture; open decisions remain open. |
