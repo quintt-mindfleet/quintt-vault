@@ -24,7 +24,7 @@ tags: [academy, ai-governance, governance-architecture, module, draft]
 
 ## Purpose and status
 
-This module develops the ability to connect an AI use case to decisions, authority, controls, evidence and review. It builds on the approved Module 4 and the risk reasoning in Module 3, which remains under Founder review. Primary capability is GC6, supported by GC2 and GC4. All four written English lessons and their separate internal guidance are **drafts for Founder review**, not approval for learner release, scripts, audio, database changes or implementation.
+This module develops the ability to connect an AI use case to decisions, authority, controls, evidence and review. It builds on the approved Module 4 and the risk reasoning in the approved Module 3. Primary capability is GC6, supported by GC2 and GC4. All four written English lessons and their separate internal guidance are **drafts for Founder review**, not approval for learner release, scripts, audio, database changes or implementation.
 
 ## Intended outcomes
 
@@ -52,3 +52,4 @@ Examples are fictional and do not describe a real deployment. No learner should 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial four-lesson module draft and legacy reconciliation boundary for Founder review. |
+| v1.0 | 2026-11-23 | Recorded subsequent approval of Module 3; Module 5 remains draft. |

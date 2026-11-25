@@ -1,7 +1,7 @@
 ---
 title: "AG Module 3 — AI Risk Literacy"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,14 +16,14 @@ related:
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
   - "[[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/ag-m03-module-overview-v1.0.md"
-tags: [academy, ai-governance, module, risk-literacy, draft]
+tags: [academy, ai-governance, module, risk-literacy, locked]
 ---
 
 # AG Module 3 — AI Risk Literacy
 
 ## Purpose and status
 
-This draft module develops practical AI risk literacy: describing what could go wrong in a particular use case, reasoning about consequences and uncertainty, prioritising attention and proposing proportionate treatments. It is complete written English **draft content for Founder review**, not an approved learner release, formal assessment, tutor script, audio asset or implementation instruction. The Founder has approved Module 2; this module remains a draft for separate review.
+This module develops practical AI risk literacy: describing what could go wrong in a particular use case, reasoning about consequences and uncertainty, prioritising attention and proposing proportionate treatments. The Founder approved the revised Module 3, including its full 40-risk table; its overview, written lessons and internal guidance are locked. Approval does not authorise learner release, formal assessment, tutor scripts, audio or implementation.
 
 Primary capabilities are GC3 and GC4 in [[ag-graduate-capability-map-v1.0]], building on GC1 and GC2. Students and professionals work toward a common capability using fictional or separately approved sanitised scenarios. No coding is required.
 
@@ -45,7 +45,7 @@ The programme's **eight-hour module target** and the total 60-hour programme est
 
 [[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]] now teaches the **full set of 40 named risks and original identifiers** across all eight categories from the Quintuple [[V1.1.1_AI-Risk-Periodic-Table]], with plain-English explanations and the original five severity labels. This is Quintuple IP, not an external standard; the learner can use the framework to identify relevant risks and investigate them in context.
 
-The legacy source also contains severity ranges, a one-cell mapping claim and persona-based ownership assertions. Their application and any change to those locked decisions require controlled review; this learner draft does not silently supersede them or impose universal scores or owners. Actual severity, likelihood and priority depend on the use case and evidence. The fictional examples are not evidence of Quintuple deployment.
+The legacy source also contains severity ranges, a one-cell mapping claim and persona-based ownership assertions. Their application and any change to those locked decisions require controlled review; this approved learner content does not silently supersede them or impose universal scores or owners. Actual severity, likelihood and priority depend on the use case and evidence. The fictional examples are not evidence of Quintuple deployment.
 
 ## Experience and review
 
@@ -60,3 +60,4 @@ Review the lessons for conceptual accuracy, risk terminology, relevance, accessi
 | v1.0 | 2026-11-23 | Initial module draft with three ordered learner lessons, provisional framework mapping and review boundaries. |
 | v1.0 | 2026-11-23 | Recorded Founder approval of Module 2; this module remains a draft. |
 | v1.0 | 2026-11-23 | Restored all 40 original named risks and identifiers in Lesson 2 after Founder review; framework reconciliation remains open. |
+| v1.0 | 2026-11-23 | Founder approved revised Module 3; locked this document. Learner release and outstanding framework review remain separate. |
