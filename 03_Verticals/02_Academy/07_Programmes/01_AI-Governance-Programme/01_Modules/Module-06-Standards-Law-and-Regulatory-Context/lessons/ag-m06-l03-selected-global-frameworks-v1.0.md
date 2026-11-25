@@ -1,7 +1,7 @@
 ---
 title: "AG M6 L03 — Selected Global Frameworks and Laws"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,14 +12,14 @@ related:
   - "[[ag-m06-l03-internal-guidance-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-06-Standards-Law-and-Regulatory-Context/lessons/ag-m06-l03-selected-global-frameworks-v1.0.md"
-tags: [academy, ai-governance, legal-context, lesson, draft]
+tags: [academy, ai-governance, legal-context, lesson, locked]
 ---
 
 # AG M6 L03 — Selected Global Frameworks and Laws
 
 **Working identity:** `ag-m06-l03` · **Order:** 3 of 3 · **Master language:** English · **Capabilities:** GC7, GC5 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Draft for Founder review; not approved for learner release, tutor script or audio. Internal guidance is separate in [[ag-m06-l03-internal-guidance-v1.0]]; file placement does not enforce access. This is not legal advice.
+> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, tutor script or audio. Internal guidance is separate in [[ag-m06-l03-internal-guidance-v1.0]]; file placement does not enforce access. This is not legal advice.
 
 ## Step 01 — Four sources, four purposes
 
@@ -97,3 +97,4 @@ A capable governance practitioner can distinguish the authority and purpose of s
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved Module 6; locked this document. Qualified source review and learner release remain separate. |
