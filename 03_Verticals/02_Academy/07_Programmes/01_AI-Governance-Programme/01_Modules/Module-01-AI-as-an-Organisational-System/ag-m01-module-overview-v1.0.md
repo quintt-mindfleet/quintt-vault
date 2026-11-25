@@ -43,12 +43,12 @@ These are intended learning outcomes, not approved pass criteria. A learner's sc
 
 | Order | English master lesson | Planned time | Main contribution |
 |---:|---|---:|---|
-| 1 | [[ag-m01-l01-beyond-the-model-v1.0]] | 120 min | Distinguish model, application and organisational system. |
-| 2 | [[ag-m01-l02-ai-in-organisational-workflows-v1.0]] | 120 min | Trace information, decisions, actions and affected people. |
-| 3 | [[ag-m01-l03-understanding-an-ai-use-case-v1.0]] | 120 min | Produce and explain a bounded use-case map. |
-| | **Estimated total** | **360 min / 6 hours** | Estimates include learning, practice and application; validate with learners. |
+| 1 | [[ag-m01-l01-beyond-the-model-v1.0]] | To be tested | Expanded written learner content; distinguish model, application and organisational system. |
+| 2 | [[ag-m01-l02-ai-in-organisational-workflows-v1.0]] | Unvalidated | Initial structural draft; needs substantial learner-content redevelopment. |
+| 3 | [[ag-m01-l03-understanding-an-ai-use-case-v1.0]] | Unvalidated | Initial structural draft; needs substantial learner-content redevelopment. |
+| | **Planning target** | **6 hours** | Not a measured duration or delivery promise. |
 
-The lesson step timings are planning estimates, not verified delivery durations. They include learner reflection and exercises; do not add them again as project hours. Faculty time, later reassessment or support are not included. The programme's earlier cross-module 60-hour activity allocations require validation; this module's illustrative times are not proof that the overall budget works.
+The former two-hour-per-lesson timing is unvalidated, and Lesson 1 no longer uses it. Validate each completed lesson with representative learners and reassess the module target, including practice without double-counting. Faculty time, later reassessment or support are separate. The programme's earlier cross-module 60-hour allocation is also not validated.
 
 ## Teaching approach and continuity
 
@@ -65,3 +65,4 @@ Founder review is required before these lessons are treated as approved programm
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered lessons, intended outcomes, fictional case and review boundaries. |
+| v1.0 | 2026-11-23 | Recorded expanded learner content for Lesson 1, remaining redevelopment and unvalidated lesson timings. |
