@@ -1,7 +1,7 @@
 ---
 title: "AG M02-L02 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M02-L02 — Accountability and Authority: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m02-l02-accountability-and-authority-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m02-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m02-l02-accountability-and-authority-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m02-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
 
 ## Segment 01
 
@@ -70,3 +70,9 @@ A navigator may be asked to check a route, but a useful check needs access to th
 ## Branch 03 — Additional example after Segment 04
 
 Imagine a fictional library where software suggests inspection priorities. One staff member checks the list, another is authorised to change the order, and a supervisor is assigned to respond to concerns. These are stated assumptions for this example, not a recommended structure for every library. Ask whether the checker can reach the decision-maker and whether the supervisor has the information and authority to respond.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Founder approved and locked the lesson script content; audio production and learner release remain separate. |

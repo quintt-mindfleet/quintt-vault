@@ -17,7 +17,7 @@ tags: [academy, tutor, english, internal-register, draft]
 
 # AG M02-L01 — English Master Script Register
 
-**Internal draft.** Approved written lesson: [[ag-m02-l01-what-ai-governance-is-v1.0]]. Spoken payloads: [[ag-m02-l01-english-master-script-v0.1]]. This register is not spoken text and is not part of the script-only production handoff. The scripts and branch map require Founder review; no audio is authorised.
+**Internal draft.** Approved written lesson: [[ag-m02-l01-what-ai-governance-is-v1.0]]. Spoken payloads: [[ag-m02-l01-english-master-script-v0.1]]. This register is not spoken text and is not part of the script-only production handoff. The Founder approved the lesson script content; this internal register remains draft. Script approval does not authorise audio production.
 
 ## Core mapping
 
@@ -49,3 +49,4 @@ Branches extend, not replace, core teaching. Review each branch in context and l
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the corresponding lesson script; register and production review remain separate. |

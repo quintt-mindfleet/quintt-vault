@@ -1,7 +1,7 @@
 ---
 title: "AG M01-L02 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M01-L02 — A I in Organisational Workflows: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m01-l02-ai-in-organisational-workflows-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m01-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** Ten core teaching segments and three optional branch scripts, based on [[ag-m01-l02-ai-in-organisational-workflows-v1.0]]. Headings are identifiers, not speech: copy only the text under the selected heading. Source and entry/return mapping are in [[ag-m01-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete. No audio generation is authorised.
 
 ## Segment 01
 
@@ -70,3 +70,9 @@ Think of a kitchen order ticket. The ticket carries information, a cook may prop
 ## Branch 03 — Additional example after Segment 06
 
 Imagine a fictional library using software to suggest which damaged books staff inspect first. A staff member receives the suggestion and passes an approved order to a colleague. The colleague finds that one book is missing and reports it. That report is an exception handoff; we have not said who receives it or how it is resolved. The library may need to investigate that route rather than assume reporting alone fixes the problem.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Founder approved and locked the lesson script content; audio production and learner release remain separate. |
