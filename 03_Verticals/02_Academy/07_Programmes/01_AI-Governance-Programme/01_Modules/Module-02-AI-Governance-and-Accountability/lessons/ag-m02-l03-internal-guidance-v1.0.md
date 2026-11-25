@@ -1,7 +1,8 @@
 ---
 title: "AG M2 L03 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +14,12 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l03-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, internal-guidance, draft]
+tags: [academy, ai-governance, internal-guidance]
 ---
 
 # AG M2 L03 — Internal Learning Guidance
 
-**Internal draft.** This is not learner-facing lesson text, a voice-generation script, a formal assessment key or authorisation for ingestion or release. File placement and metadata do not enforce access controls. No approved tutor script or audio exists for [[ag-m02-l03-governance-across-the-lifecycle-v1.0]].
+**Founder-approved internal guidance.** This is not learner-facing lesson text, a voice-generation script, a formal assessment key or authorisation for ingestion or release. File placement and metadata do not enforce access controls. No approved tutor script or audio exists for [[ag-m02-l03-governance-across-the-lifecycle-v1.0]].
 
 ## Formative feedback
 
@@ -41,3 +42,4 @@ Harbour Dairy and the college scenarios are fictional teaching cases, not claims
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft of separate internal formative feedback, tutor boundaries and review notes. |
+| v1.0 | 2026-11-23 | Founder approved and locked this module document; delivery and unresolved operational decisions remain separate. |

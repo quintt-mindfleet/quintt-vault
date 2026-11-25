@@ -1,7 +1,8 @@
 ---
 title: "AG M2 L2 — Accountability and Authority"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +15,14 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l02-accountability-and-authority-v1.0.md"
-tags: [academy, ai-governance, lesson, draft]
+tags: [academy, ai-governance, lesson]
 ---
 
 # AG M2 L2 — Accountability and Authority
 
 **Working identity:** `ag-m02-l02` · **Order:** 2 of 3 · **Master language:** English · **Primary capability:** GC2 · **Duration:** to be measured.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. This draft is not approved for learner release or a voice-generation script; a separate tutor script follows only after lesson approval. Internal guidance is in [[ag-m02-l02-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio-generation package. Step identifiers are working labels, not a validated frontend or database schema.
+> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved the written lesson; learner release, timing and implementation remain subject to separate review. A separate tutor script follows lesson approval. Internal guidance is in [[ag-m02-l02-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio-generation package. Step identifiers are working labels, not a validated frontend or database schema.
 
 ---
 
@@ -147,3 +148,4 @@ Next we will follow those responsibilities through the lifecycle, from deciding 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft on accountability, authority and meaningful oversight. |
+| v1.0 | 2026-11-23 | Founder approved and locked this module document; delivery and unresolved operational decisions remain separate. |

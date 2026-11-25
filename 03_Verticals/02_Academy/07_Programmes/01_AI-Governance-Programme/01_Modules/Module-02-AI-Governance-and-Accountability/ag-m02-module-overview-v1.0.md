@@ -1,7 +1,8 @@
 ---
 title: "AG Module 2 — AI Governance and Accountability"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,16 +17,16 @@ related:
   - "[[ag-m02-l02-accountability-and-authority-v1.0]]"
   - "[[ag-m02-l03-governance-across-the-lifecycle-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/ag-m02-module-overview-v1.0.md"
-tags: [academy, ai-governance, module, draft]
+tags: [academy, ai-governance, module]
 ---
 
 # AG Module 2 — AI Governance and Accountability
 
 ## Purpose and status
 
-This draft module develops the ability to explain AI governance, identify decision rights and accountability, and trace governance across an AI system's lifecycle. It builds on the use-case map from [[ag-m01-module-overview-v1.0]]; the three Module 1 written lessons are Founder-approved, while their separate internal guidance and learner release remain subject to review.
+This Founder-approved module develops the ability to explain AI governance, identify decision rights and accountability, and trace governance across an AI system's lifecycle. It builds on the use-case map from [[ag-m01-module-overview-v1.0]]; the three Module 1 written lessons are Founder-approved, while their separate internal guidance and learner release remain subject to review.
 
-This module and its lessons are **draft English master content** for Founder review—not approved learner delivery, tutor scripts, formal assessments, database design or implemented features. The primary capability is GC2 in [[ag-graduate-capability-map-v1.0]], supported by GC1; risk treatment and control design are introduced, not completed. A shared foundation supports students and professionals using fictional or approved, sanitised cases. No coding is required.
+The Founder has approved the module, lessons and internal guidance; this is not approval of learner delivery, tutor scripts, formal assessments, database design or implemented features. The primary capability is GC2 in [[ag-graduate-capability-map-v1.0]], supported by GC1; risk treatment and control design are introduced, not completed. A shared foundation supports students and professionals using fictional or approved, sanitised cases. No coding is required.
 
 ## Intended outcomes
 
@@ -56,3 +57,4 @@ Review all lesson content, formative feedback, source accuracy/rights, accessibi
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft module overview and three-lesson learning path. |
+| v1.0 | 2026-11-23 | Founder approved and locked this module document; delivery and unresolved operational decisions remain separate. |
