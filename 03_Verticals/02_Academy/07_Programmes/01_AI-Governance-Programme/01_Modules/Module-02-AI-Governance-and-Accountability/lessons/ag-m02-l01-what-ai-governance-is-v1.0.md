@@ -1,7 +1,8 @@
 ---
 title: "AG M2 L1 — What AI Governance Is"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +14,14 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-02-AI-Governance-and-Accountability/lessons/ag-m02-l01-what-ai-governance-is-v1.0.md"
-tags: [academy, ai-governance, lesson, draft]
+tags: [academy, ai-governance, lesson]
 ---
 
 # AG M2 L1 — What AI Governance Is
 
 **Working identity:** `ag-m02-l01` · **Order:** 1 of 3 · **Master language:** English · **Primary capability:** GC2 · **Duration:** to be measured.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. This draft is not approved for learner release or a voice-generation script; a separate tutor script follows only after lesson approval. Internal guidance is in [[ag-m02-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio-generation package. Step identifiers are working labels, not a validated frontend or database schema.
+> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this note are internal authoring information. The Founder has approved the written lesson; learner release, timing and implementation remain subject to separate review. A separate tutor script follows lesson approval. Internal guidance is in [[ag-m02-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio-generation package. Step identifiers are working labels, not a validated frontend or database schema.
 
 ---
 
@@ -158,3 +159,4 @@ In the next lesson we will examine **who can decide, who performs work and who r
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft with fictional examples and formative practice. |
+| v1.0 | 2026-11-23 | Founder approved and locked this module document; delivery and unresolved operational decisions remain separate. |

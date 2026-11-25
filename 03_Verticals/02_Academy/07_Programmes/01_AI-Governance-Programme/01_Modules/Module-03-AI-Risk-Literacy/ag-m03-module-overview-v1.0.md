@@ -23,7 +23,7 @@ tags: [academy, ai-governance, module, risk-literacy, draft]
 
 ## Purpose and status
 
-This draft module develops practical AI risk literacy: describing what could go wrong in a particular use case, reasoning about consequences and uncertainty, prioritising attention and proposing proportionate treatments. It is complete written English **draft content for Founder review**, not an approved learner release, formal assessment, tutor script, audio asset or implementation instruction. Module 2 remains under Founder review; its draft concepts are used as a dependency, not represented as approved.
+This draft module develops practical AI risk literacy: describing what could go wrong in a particular use case, reasoning about consequences and uncertainty, prioritising attention and proposing proportionate treatments. It is complete written English **draft content for Founder review**, not an approved learner release, formal assessment, tutor script, audio asset or implementation instruction. The Founder has approved Module 2; this module remains a draft for separate review.
 
 Primary capabilities are GC3 and GC4 in [[ag-graduate-capability-map-v1.0]], building on GC1 and GC2. Students and professionals work toward a common capability using fictional or separately approved sanitised scenarios. No coding is required.
 
@@ -56,3 +56,4 @@ Review the lessons for conceptual accuracy, risk terminology, relevance, accessi
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered learner lessons, provisional framework mapping and review boundaries. |
+| v1.0 | 2026-11-23 | Recorded Founder approval of Module 2; this module remains a draft. |
