@@ -1,7 +1,7 @@
 ---
 title: "AG M07-L02 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-m07-l02-english-master-script-register-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/English-Master-Scripts/ag-m07-l02-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M07-L02 — Incidents and Escalation: English Master Tutor Script
 
-**Draft for Founder review; not approved for audio production.** Teaching derives from [[ag-m07-l02-incidents-and-escalation-v1.0]]. Headings are internal identifiers, not spoken words; copy only text under a selected heading. Branch and source mapping: [[ag-m07-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete; no audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** Teaching derives from [[ag-m07-l02-incidents-and-escalation-v1.0]]. Headings are internal identifiers, not spoken words; copy only text under a selected heading. Branch and source mapping: [[ag-m07-l02-english-master-script-register-v0.1]]. Common cues are deferred until AG and FDE scripts are complete; no audio generation is authorised.
 
 ## Segment 01
 
@@ -76,3 +76,4 @@ In a fictional library, staff report that a potentially damaged book was sent to
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core teaching and optional branch scripts for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked script content; audio production and learner release remain separate. |
