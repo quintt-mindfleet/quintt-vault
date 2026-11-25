@@ -1,7 +1,7 @@
 ---
 title: "AG Module 4 — Data Governance for AI"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,7 +16,7 @@ related:
   - "[[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]]"
   - "[[ag-m04-l03-privacy-and-data-responsibilities-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/ag-m04-module-overview-v1.0.md"
-tags: [academy, ai-governance, data-governance, module, draft]
+tags: [academy, ai-governance, data-governance, module, locked]
 ---
 
 # AG Module 4 — Data Governance for AI
@@ -25,7 +25,7 @@ tags: [academy, ai-governance, data-governance, module, draft]
 
 This module develops practical understanding of the data around an AI-enabled use case: what data exists, where it comes from, whether it is fit for purpose, who can access and use it, and how responsibilities change throughout its lifecycle. It builds on Module 3's risk reasoning; Module 3 remains a draft under Founder review.
 
-The three lessons and separate internal guidance are complete written English **drafts for Founder review**, not approved learner delivery, legal advice, formal assessment, scripts, audio or implementation. Primary capability is GC5 in [[ag-graduate-capability-map-v1.0]], supported by GC3. Students and professionals share a common foundation using fictional or separately approved, sanitised examples. No coding is required.
+The Founder approved and locked the overview, three written English lessons and separate internal guidance. This approval does not authorise learner delivery, legal advice, formal assessment, scripts, audio or implementation. Primary capability is GC5 in [[ag-graduate-capability-map-v1.0]], supported by GC3. Students and professionals share a common foundation using fictional or separately approved, sanitised examples. No coding is required.
 
 ## Intended outcomes
 
@@ -56,3 +56,4 @@ Before delivery, review conceptual accuracy, appropriate source and legal/specia
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered lessons, provisional mapping to eight data-governance lenses and review boundaries. |
+| v1.0 | 2026-11-23 | Founder approved Module 4; locked this document. Learner release and outstanding review remain separate. |
