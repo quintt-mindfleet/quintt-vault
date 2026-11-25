@@ -1,7 +1,7 @@
 ---
 title: "AG M5 L01 — Designing Governance Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,14 +12,14 @@ related:
   - "[[ag-m05-l01-internal-guidance-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-05-Governance-Architecture-and-Controls/lessons/ag-m05-l01-designing-governance-architecture-v1.0.md"
-tags: [academy, ai-governance, governance-architecture, lesson, draft]
+tags: [academy, ai-governance, governance-architecture, lesson, locked]
 ---
 
 # AG M5 L01 — Designing Governance Architecture
 
 **Working identity:** `ag-m05-l01` · **Order:** 1 of 4 · **Master language:** English · **Capabilities:** GC6, GC2, GC4 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Draft for Founder review; not approved for learner release, tutor script or audio. Guidance is separate in [[ag-m05-l01-internal-guidance-v1.0]]; file separation does not enforce access. Step labels are not a database specification.
+> **Internal delivery note:** The numbered steps are the complete proposed written learner lesson. Founder-approved written lesson; approval does not authorise learner release, tutor script or audio. Guidance is separate in [[ag-m05-l01-internal-guidance-v1.0]]; file separation does not enforce access. Step labels are not a database specification.
 
 ## Step 01 — A plan without a decision path
 
@@ -108,3 +108,4 @@ A governance architecture connects decisions, authority, information, safeguards
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial written English lesson draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved Module 5; locked this document. Learner release and outstanding review remain separate. |
