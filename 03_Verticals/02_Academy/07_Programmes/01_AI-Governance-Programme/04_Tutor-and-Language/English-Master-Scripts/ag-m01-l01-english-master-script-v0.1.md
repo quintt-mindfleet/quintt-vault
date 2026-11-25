@@ -14,7 +14,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M1 L1 — English Master Tutor Script (Pilot)
 
-**Draft for Founder review.** English · Script `AG-M01-L01-EN-CORE` · Version `v0.1` · Ten ordered spoken segments. The headings identify segments and are **not spoken**. The text beneath each heading is the proposed spoken text. This is prepared, reusable audio content; it does not listen or respond to the learner. Do not generate audio or send this draft for production. Approval and a minimal script-only export are separate.
+**Hold — premature illustrative pilot, not copy-and-paste ready.** The Founder requested a voice-script blueprint and voice research before script authoring. Do not generate audio, paste this draft into the service, send it for production or use it as the script standard. Review and revise it against [[ag-english-voice-script-blueprint-v0.1]] after the blueprint is approved and pronunciation is tested. English · Script `AG-M01-L01-EN-CORE` · Version `v0.1` · Ten illustrative spoken segments. Headings are not spoken. Prepared audio does not listen or respond; approval and a minimal script-only export remain separate.
 
 ## Segment 01
 
