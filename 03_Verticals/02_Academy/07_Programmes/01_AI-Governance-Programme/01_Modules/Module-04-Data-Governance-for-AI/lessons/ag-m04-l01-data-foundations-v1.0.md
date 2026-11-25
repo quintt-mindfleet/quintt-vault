@@ -1,7 +1,7 @@
 ---
 title: "AG M4 L1 — Data Foundations for AI"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,14 @@ related:
   - "[[V3.1.1_Eight-Pillars-of-Data-Governance]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l01-data-foundations-v1.0.md"
-tags: [academy, ai-governance, data-governance, lesson, draft]
+tags: [academy, ai-governance, data-governance, lesson, locked]
 ---
 
 # AG M4 L1 — Data Foundations for AI
 
 **Working identity:** `ag-m04-l01` · **Order:** 1 of 3 · **Master language:** English · **Primary capability:** GC5 · **Duration:** to be tested.
 
-> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this notice are internal authoring information. This draft is not approved for learner release or a voice-generation script. Internal guidance is in [[ag-m04-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step IDs are working labels, not a validated frontend or database schema.
+> **Review and delivery note:** The numbered steps are the proposed written learner lesson. Metadata and this notice are internal authoring information. The Founder has approved this written lesson. Approval does not authorise learner release or a voice-generation script. Internal guidance is in [[ag-m04-l01-internal-guidance-v1.0]] and must not automatically appear in learner content or an audio package. Step IDs are working labels, not a validated frontend or database schema.
 
 ---
 
@@ -137,3 +137,4 @@ Next we will examine whether data is fit for a particular use and who should be 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written lesson draft on data sources, stewardship, catalog, metadata and lineage. |
+| v1.0 | 2026-11-23 | Founder approved Module 4; locked this document. Learner release and outstanding review remain separate. |

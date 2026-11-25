@@ -1,7 +1,7 @@
 ---
 title: "AG M4 L02 — Internal Learning Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-04-Data-Governance-for-AI/lessons/ag-m04-l02-internal-guidance-v1.0.md"
-tags: [academy, ai-governance, data-governance, internal-guidance, draft]
+tags: [academy, ai-governance, data-governance, internal-guidance, locked]
 ---
 
 # AG M4 L02 — Internal Learning Guidance
 
-**Internal draft.** This is not learner-facing content, a voice-generation script, formal assessment key or authorisation for ingestion or release. File placement and metadata do not enforce access controls. No approved tutor script or audio exists for [[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]].
+**Founder-approved internal guidance.** This is not learner-facing content, a voice-generation script, formal assessment key or authorisation for ingestion or release. File placement and metadata do not enforce access controls. No approved tutor script or audio exists for [[ag-m04-l02-data-quality-access-and-appropriate-use-v1.0]].
 
 ## Formative feedback
 
@@ -34,10 +34,11 @@ Separate learner content, tutor guidance, protected assessment material and voic
 
 ## Review and sources
 
-The delivery and college scenarios are fictional. The teaching framing does not establish any organisation's implementation, legal compliance or conformity to an external standard. Before learner approval, review conceptual accuracy, source and rights, accessibility, legal references where applicable, audience relevance, timing and tutor feedback. The legacy eight-pillar framework, including operational claims, requires controlled review and is not superseded here. Tutor scripts, regional translations and audio follow approved lesson content; none are created here.
+The delivery and college scenarios are fictional. The teaching framing does not establish any organisation's implementation, legal compliance or conformity to an external standard. Before learner release, review source and rights, accessibility, legal references where applicable, timing and tutor feedback. The legacy eight-pillar framework, including operational claims, requires controlled review and is not superseded here. Tutor scripts, regional translations and audio follow approved lesson content; none are created here.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial separate internal formative feedback, tutor boundaries and review guidance. |
+| v1.0 | 2026-11-23 | Founder approved Module 4; locked this document. Learner release and outstanding review remain separate. |
