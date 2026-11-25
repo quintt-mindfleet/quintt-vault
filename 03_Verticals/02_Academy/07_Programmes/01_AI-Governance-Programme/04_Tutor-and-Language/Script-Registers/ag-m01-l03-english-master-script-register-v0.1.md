@@ -1,0 +1,51 @@
+---
+title: "AG M01-L03 — English Master Script Register"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[ag-m01-l03-understanding-an-ai-use-case-v1.0]]"
+  - "[[ag-m01-l03-english-master-script-v0.1]]"
+  - "[[ag-english-voice-script-blueprint-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/ag-m01-l03-english-master-script-register-v0.1.md"
+tags: [academy, tutor, english, internal-register, draft]
+---
+
+# AG M01-L03 — English Master Script Register
+
+**Internal draft.** Approved written lesson: [[ag-m01-l03-understanding-an-ai-use-case-v1.0]]. Spoken payloads: [[ag-m01-l03-english-master-script-v0.1]]. This register is not spoken text and is not part of the script-only production handoff. The scripts and branch map require Founder review; no audio is authorised.
+
+## Core mapping
+
+| Core segment | Written lesson source |
+|---|---|
+| 01 | Step 01 |
+| 02 | Step 02 |
+| 03 | Step 03 |
+| 04 | Step 04 |
+| 05 | Step 05 |
+| 06 | Step 06 |
+| 07 | Step 07 |
+| 08 | Step 08 |
+| 09 | Step 09 |
+| 10 | Step 10 |
+
+## Optional branch mapping
+
+| After core / source | Authored branch | Return after branch or skip |
+|---|---|---|
+| 03 / Step 03 | Branch 01 — Alternative explanation | Core 04 |
+| 04 / Step 04 | Branch 02 — Different analogy | Core 05 |
+| 06 / Step 06 | Branch 03 — Additional example | Core 07 |
+
+Branches extend, not replace, core teaching. Review each branch in context and listen to all entry and return joins before release. Core-only playback remains coherent. Common cue identification, drafting and mapping are deferred until the AG and FDE scripts are complete. No playback controls, timing or implementation are specified. Voice pronunciation, accessibility, processing geography and commercial rights remain subject to review.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |

@@ -1,7 +1,7 @@
 ---
 title: "AG M1 L1 — English Master Tutor Script (Pilot)"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,7 +14,7 @@ tags: [academy, tutor, english, master-script, draft]
 
 # AG M1 L1 — English Master Tutor Script (Pilot)
 
-**Draft for Founder review; not approved for audio production.** English master for the approved written lesson: ten core teaching segments and three learner-optional branch scripts. Each heading is an internal identifier, not spoken text; copy only the words under the desired heading. The entry and return paths are in [[ag-m01-l01-english-master-script-register-v0.1]]. Common greetings, closings and choice cues are deferred until all AG and FDE scripts are complete; they are not part of this draft. Pronunciation, content and joins require review; no audio generation is authorised.
+**Founder-approved and locked script; not approved for audio production.** English master for the approved written lesson: ten core teaching segments and three learner-optional branch scripts. Each heading is an internal identifier, not spoken text; copy only the words under the desired heading. The entry and return paths are in [[ag-m01-l01-english-master-script-register-v0.1]]. Common greetings, closings and choice cues are deferred until all AG and FDE scripts are complete; they are not part of this draft. Production pronunciation, audio and joins require review; script approval does not authorise audio generation or learner release.
 
 ## Segment 01
 
@@ -115,3 +115,9 @@ Imagine a fictional library using an application to suggest which damaged books 
 The displayed order is the suggestion. The librarian's choice is the decision. Moving the book to the desk is an action. Library users may be affected by how long a book remains unavailable, even if they never see the application.
 
 This example tells us that the librarian has authority to choose. In the delivery scenario, we have not yet established who or what has that authority. We should not carry an answer from one scenario into another without checking.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Founder approved and locked core and branch script content; audio production and learner release remain separate. |
