@@ -2,8 +2,8 @@
 title: "MindFleet Academy — Engineering Index"
 type: product-index
 status: living
-version: v1.2
-last_updated: 2026-11-13
+version: v1.3
+last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
 classification: Hybrid IP
 access: full-read-all-team
@@ -57,10 +57,10 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 | Document | Purpose | Vertical Link |
 |----------|---------|--------------|
-| System Architecture | Overall platform architecture | → `03_Verticals/02_Academy/01_Architecture/Academy-Platform-System-Architecture-v1.0.md` |
-| Tutor Architecture | AI tutor architecture | → `03_Verticals/02_Academy/01_Architecture/Academy-Platform-Tutor-Architecture-v1.0.md` |
-| Lesson-Module Architecture | Lesson/module structure | → `03_Verticals/02_Academy/01_Architecture/Lesson-Module-Architecture-v1.0.md` |
-| Corpus Boundary & Ingest | Corpus boundary and ingest contract | → `03_Verticals/02_Academy/01_Architecture/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md` |
+| System Architecture | Legacy reference; target replacement not yet authored | → `03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-System-Architecture-v1.0.md` |
+| Tutor Architecture | Legacy reference; reconciliation pending | → `03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-Tutor-Architecture-v1.0.md` |
+| Lesson-Module Architecture | Legacy reference; reconciliation pending | → `03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Lesson-Module-Architecture-v1.0.md` |
+| Corpus Boundary & Ingest | Legacy reference; reconciliation pending | → `03_Verticals/02_Academy/01_Architecture/Archive/Legacy-Reference/Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0.md` |
 
 ### 02_Specs
 
@@ -142,6 +142,7 @@ tags: [mindfleet-academy, product-index, engineering, index]
 
 | Version | Date | Change | Author |
 |---------|------|--------|--------|
+| v1.3 | 2026-11-23 | Updated paths to physically relocated legacy Academy architectures; location does not supersede or change their lifecycle status. | Arena |
 | v1.2 | 2026-11-13 | Added the Production-Live Delivery Tracker as the first status entry and clarified that it is the source of truth for source-only, MVP-cutover and full-rollout decisions. Reclassified the N-XXX task register as execution detail rather than final release authority. | Arena |
 | v1.1 | 2026-11-07 | Added ADR-P007 (TTS model), P008 (Scheduled Premium Mentor v1.1), P009 (GPU Sizing v1.1), P010 (Lesson Voiceover). Added marketing content link. | masterpod (Strategy & Capital) |
 | v1.0 | 2026-11-07 | Initial index. Function-level outline only. 30 detailed documents link to the vertical (`03_Verticals/02_Academy/`). 10 status/tracker/handoff docs retained at product level. Option A format — minimal entries with one-line purpose + vertical link. | masterpod (Strategy & Capital) |
