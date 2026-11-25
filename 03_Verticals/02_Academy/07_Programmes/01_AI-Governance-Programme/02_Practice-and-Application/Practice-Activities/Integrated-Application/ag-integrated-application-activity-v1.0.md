@@ -1,7 +1,7 @@
 ---
 title: "AG Integrated Application Activity — Review Order"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
   - "[[ag-m08-module-overview-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Integrated-Application/ag-integrated-application-activity-v1.0.md"
-tags: [academy, ai-governance, practice, learner-activities, draft]
+tags: [academy, ai-governance, practice, learner-activities, locked]
 ---
 
 # AG Integrated Application Activity — Review Order
 
-**Draft for Founder review.** These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this draft is a structured practice companion. Time and support requirements are unvalidated.
+**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
@@ -60,10 +60,11 @@ Bring the notes into one decision brief: purpose, decisions, two risks, data que
 
 ## Reflection
 
-Which connection was most difficult to establish? Which earlier assumption did you revise? What would you need before treating the proposed design as an operating control? No answer here automatically establishes safety, compliance or competence. The scenario is a draft activity illustration; separately authored teaching cases and Context Packs will require review.
+Which connection was most difficult to establish? Which earlier assumption did you revise? What would you need before treating the proposed design as an operating control? No answer here automatically establishes safety, compliance or competence. The scenario is an activity illustration; separately authored teaching cases and Context Packs will require review.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial AG integrated formative application draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved the practice activity content; locked. Learner release and separately reviewed teaching cases remain open. |
