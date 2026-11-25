@@ -1,7 +1,7 @@
 ---
 title: "Academy Lesson Experience and Content Blueprint"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -22,18 +22,18 @@ related:
   - "[[Lesson-Module-Architecture-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Architecture/academy-lesson-experience-and-content-blueprint-v1.0.md"
-tags: [academy, learning-experience, lesson-blueprint, content-as-code, draft]
+tags: [academy, learning-experience, lesson-blueprint, content-as-code]
 ---
 
 # Academy Lesson Experience and Content Blueprint
 
 ## 1. Purpose, scope and status
 
-This draft specifies the intended **learner experience first**, and a proposed way to author that experience as ordered, structured content for future delivery. It applies across Quintuple Academy programmes, including AI Governance (AG) and Forward Deployed Engineer (FDE), without requiring identical subjects, activities, timings or assessments.
+This Founder-approved blueprint specifies the intended **learner experience first**, and a proposed way to author that experience as ordered, structured content for future delivery. It applies across Quintuple Academy programmes, including AI Governance (AG) and Forward Deployed Engineer (FDE), without requiring identical subjects, activities, timings or assessments.
 
-The Founder has approved the central principle: **learners follow the programme's guided lesson sequence; the tutor adapts explanations and practice within that sequence and does not dynamically redesign the required lesson path.** Learners may revisit material. This direction is consistent with [[academy-learning-experience-architecture-v1.0]] and [[academy-tutor-architecture-v1.0]]. The rest of this blueprint—including step types, authoring fields, software behaviour and validation examples—is **proposed for review**, not an implemented or approved technical specification.
+The Founder has approved the central principle: **learners follow the programme's guided lesson sequence; the tutor adapts explanations and practice within that sequence and does not dynamically redesign the required lesson path.** Learners may revisit material. This direction is consistent with [[academy-learning-experience-architecture-v1.0]] and [[academy-tutor-architecture-v1.0]]. The Founder has reviewed and approved this blueprint. Explicitly open decisions and illustrative details—including step types, authoring fields, software behaviour and validation examples—remain subject to later design; this is not an implemented technical specification.
 
-Development, database changes, migrations, deployment, content release and audio generation remain paused. No SQL, frontend renderer, validator, tutor integration or publication system is created by this document. [[Lesson-Module-Architecture-v1.0]] contains legacy sequencing, time-lock, IP-protection and ingestion assumptions; its treatment requires explicit mapping and controlled review. This draft does not amend or supersede it, and does not assert those controls exist in the current system.
+Development, database changes, migrations, deployment, content release and audio generation remain paused. No SQL, frontend renderer, validator, tutor integration or publication system is created by this document. [[Lesson-Module-Architecture-v1.0]] contains legacy sequencing, time-lock, IP-protection and ingestion assumptions; its treatment requires explicit mapping and controlled review. This blueprint does not amend or supersede it, and does not assert those controls exist in the current system.
 
 ## 2. Learning design principles
 
@@ -215,3 +215,4 @@ Learner progress, paid-content completion for sponsored-seat rules, practice evi
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft captures the Founder-approved guided sequence and proposes experience phases, ordered step types, AG and FDE examples, structured-content principles, privacy boundaries and unresolved implementation decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |

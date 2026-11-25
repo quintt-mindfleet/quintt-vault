@@ -1,7 +1,7 @@
 ---
 title: "Quintuple Academy Programme and Content Architecture"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -31,9 +31,9 @@ tags: [academy, programme-architecture, curriculum, content-governance, localiza
 
 ## 1. Purpose and status
 
-This draft defines the shared foundation for designing, verifying, teaching and updating Quintuple Academy programmes. The Founder directs a substantive programme-content redesign against the new framework: retain material that fits, revise or substantially redesign what does not, and create fresh content where needed. This is neither a superficial rename nor an assumption that all legacy material must be discarded.
+This Founder-approved architecture defines the shared foundation for designing, verifying, teaching and updating Quintuple Academy programmes. The Founder directs a substantive programme-content redesign against the new framework: retain material that fits, revise or substantially redesign what does not, and create fresh content where needed. This is neither a superficial rename nor an assumption that all legacy material must be discarded.
 
-Draft status records approved Founder direction alongside proposed structural details and open decisions. It is not an approved curriculum, a release instruction or evidence of implementation. Development, infrastructure work, publishing, audio generation and external-system changes remain paused pending separate authorisation.
+Locked after Founder review; explicitly open decisions and provisional details remain unresolved. It is not an approved curriculum, a release instruction or evidence of implementation. Development, infrastructure work, publishing, audio generation and external-system changes remain paused pending separate authorisation.
 
 Academy is a governance-first, AI-native learning experience platform, not merely a programme provider. It supports multiple programmes. AI Governance (AG) and Forward Deployed Engineer (FDE) are the first two; Quintuple owns their original programme IP and controls curriculum, faculty and assessment. The [[academy-learning-experience-architecture-v1.0]] governs the learner journey; [[academy-tutor-architecture-v1.0]] governs tutor direction; [[academy-authorization-architecture-v1.0]] governs access. [[academy-assessment-and-certification-architecture-v1.0]] defines the companion assessment and credential boundaries.
 
@@ -134,7 +134,7 @@ A representative AG lesson is a recommended future pilot for the full content-to
 - Exact Edge-TTS provider/tool terms, commercial rights, processing geography and AWS/India policy implications.
 - Curriculum approval authority/delegation, review cadence, standards/legal review and quality-gate evidence.
 - Assessment requirements per programme and certificate policy under the companion architecture.
-- Legacy corpus, lesson, tutor script and voiceover ADR reconciliation and controlled supersession; no old document is superseded by this draft.
+- Legacy corpus, lesson, tutor script and voiceover ADR reconciliation and controlled supersession; no old document is superseded by this architecture.
 - Content publication, tutor ingestion, local development and any production work require separate approved work units.
 
 ## CHANGELOG
@@ -142,3 +142,4 @@ A representative AG lesson is a recommended future pilot for the full content-to
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records Founder-approved programme redesign and English master direction, shared structure proposal, content lineage, Edge-TTS voiceover direction, review gates and unresolved decisions. |
+| v1.0 | 2026-11-23 | Founder reviewed and approved locking this document; explicitly open decisions remain unresolved. |

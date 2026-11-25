@@ -34,7 +34,7 @@ This draft translates the Founder's intended AG graduate into observable capabil
 
 **Founder direction:** an AG graduate goes beyond using model-layer tools and develops deep knowledge of AI governance, AI risk literacy, governance architecture and data governance. Students and working professionals share a common foundation, supported by context-appropriate examples and application. Quintuple's substrate and internal vault contain valuable governance methods and experience, but the vault and substrate remain internal: teach the method through approved learner-facing materials, not direct vault access.
 
-The Founder agreed with an outcome-led redesign sequence and the proposed eight-module/approximately 60-hour outline as the starting direction. The capabilities, detailed evidence, proficiency, module mapping and duration allocations below are **proposals for review**, not final certification conditions. The programme/content and assessment architectures remain drafts for Founder review. This map does not supersede any locked legacy material; follow controlled reconciliation after the target is approved.
+The Founder agreed with an outcome-led redesign sequence and the proposed eight-module/approximately 60-hour outline as the starting direction. The capabilities, detailed evidence, proficiency, module mapping and duration allocations below are **proposals for review**, not final certification conditions. The Founder has approved the programme/content and assessment architectures; their explicitly open decisions remain unresolved. This map does not supersede any locked legacy material; follow controlled reconciliation after the target is approved.
 
 ## 2. Intended graduate and boundaries
 
@@ -202,7 +202,7 @@ When discussing Quintuple's own governance, distinguish **documented design**, *
 1. Review whether GC1–GC9 express the desired graduate standard and whether the proposed bounded-scenario independence is appropriate for both audiences.
 2. Decide whether to retain the initial eight-module, 25-lesson, approximately 60-hour structure as a **planning baseline**, with counts and hours subject to evidence from design and pilot.
 3. Confirm whether an Applied Project and Professional Review should be required in principle; detailed standards, evidence and reassessment would still require a separate design.
-4. Review the two draft Academy architectures and agree the programme-level authority and assessment boundaries before finalising this map.
+4. Apply the approved Academy architectures and resolve remaining programme-level authority and assessment decisions before finalising this map.
 5. Once direction is confirmed, inventory all legacy AG lessons and dependencies against GC1–GC9, then propose a detailed module-to-lesson redesign. Pilot a risk-to-control unit before scaling production.
 
 Legacy source files were physically relocated into `Archive/Legacy-Reference/` for organisation at the Founder’s request, before replacement drafts are complete. This holding location does not itself change document status or supersede locked decisions; see [[ag-programme-source-and-review-register-v1.0]].
@@ -212,3 +212,4 @@ Legacy source files were physically relocated into `Archive/Legacy-Reference/` f
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft translates Founder graduate direction into proposed observable capabilities, evidence, programme mapping, internal-IP boundaries and review dependencies. |
+| v1.0 | 2026-11-23 | Updated architecture review status after Founder approval; programme-specific open decisions remain unresolved. |
