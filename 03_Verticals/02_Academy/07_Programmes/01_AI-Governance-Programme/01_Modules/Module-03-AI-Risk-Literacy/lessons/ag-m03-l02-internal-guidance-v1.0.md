@@ -22,7 +22,7 @@ tags: [academy, ai-governance, internal-guidance, draft]
 
 ## Formative feedback
 
-A sound register links the use case to cause, event, consequence, affected parties and evidence/uncertainty. The eight legacy category names are exploratory lenses, not proof that any risk maps to exactly one cell or a specific owner; a concern can span categories. Reasoned investigation or escalation is a valid preliminary response when impact or likelihood is uncertain. No numeric risk scale or score is prescribed.
+A sound register links the use case to cause, event, consequence, affected parties and evidence/uncertainty. Lesson 2 now presents all 40 original named risks and identifiers across the eight Quintuple categories. Check that learners can select relevant named risks, explain them in a specific use case and recognise overlaps and uncertainty; a label alone is not a complete risk description. The original source's severity positions and ranges, single-cell mapping and persona-based ownership need controlled review; do not silently claim the locked framework is amended. Reasoned investigation or escalation is a valid preliminary response when impact or likelihood is uncertain. No new universal score or owner is prescribed.
 
 Accept reasoned alternatives grounded in the stated fictional facts and acknowledge uncertainty. These are cues for low-stakes practice, not a scoring rubric, pass threshold or evidence of certification. Do not treat a practice register as an automatically required formal Applied Project.
 
@@ -41,3 +41,4 @@ The delivery and college scenarios are fictional. Before learner approval, revie
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial separate internal formative feedback, tutor boundaries and review guidance. |
+| v1.0 | 2026-11-23 | Updated feedback for the full 40-risk learner content and preserved open framework reconciliation. |

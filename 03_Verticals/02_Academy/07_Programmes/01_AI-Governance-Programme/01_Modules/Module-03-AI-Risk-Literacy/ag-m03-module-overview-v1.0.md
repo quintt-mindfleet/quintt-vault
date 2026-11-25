@@ -43,7 +43,9 @@ The programme's **eight-hour module target** and the total 60-hour programme est
 
 ## Quintuple framework and source boundary
 
-The lessons draw on the eight category names in the legacy [[V1.1.1_AI-Risk-Periodic-Table]] as a **Quintuple-authored set of exploratory lenses**, not a claim of an external standard. The legacy framework also contains 40 named risks, five severity levels, a one-cell mapping claim and persona-based ownership assertions. These details and claims are not validated or silently superseded by this draft; assess their substance, provenance, currentness and authority through controlled review before adopting them as a new definitive framework or learner claim. In the meantime, these lessons use qualitative priority as a teaching method rather than impose a universal scale or mapping. Their examples are fictional and not evidence of Quintuple deployment.
+[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]] now teaches the **full set of 40 named risks and original identifiers** across all eight categories from the Quintuple [[V1.1.1_AI-Risk-Periodic-Table]], with plain-English explanations and the original five severity labels. This is Quintuple IP, not an external standard; the learner can use the framework to identify relevant risks and investigate them in context.
+
+The legacy source also contains severity ranges, a one-cell mapping claim and persona-based ownership assertions. Their application and any change to those locked decisions require controlled review; this learner draft does not silently supersede them or impose universal scores or owners. Actual severity, likelihood and priority depend on the use case and evidence. The fictional examples are not evidence of Quintuple deployment.
 
 ## Experience and review
 
@@ -57,3 +59,4 @@ Review the lessons for conceptual accuracy, risk terminology, relevance, accessi
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial module draft with three ordered learner lessons, provisional framework mapping and review boundaries. |
 | v1.0 | 2026-11-23 | Recorded Founder approval of Module 2; this module remains a draft. |
+| v1.0 | 2026-11-23 | Restored all 40 original named risks and identifiers in Lesson 2 after Founder review; framework reconciliation remains open. |
