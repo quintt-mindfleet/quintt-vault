@@ -1,7 +1,7 @@
 ---
 title: "AG Module Application Activities"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-module-application-tutor-guidance-v1.0]]"
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/02_Practice-and-Application/Practice-Activities/Module-Application/ag-module-application-activities-v1.0.md"
-tags: [academy, ai-governance, practice, learner-activities, draft]
+tags: [academy, ai-governance, practice, learner-activities, locked]
 ---
 
 # AG Module Application Activities
 
-**Draft for Founder review.** These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this draft is a structured practice companion. Time and support requirements are unvalidated.
+**Founder-approved practice content.** Approval does not authorise learner release or implementation. These are formative activities, not formal assessment, a pass requirement, certification, a timed gate or an approved teaching case. Follow the approved lesson sequence. No learner should enter real personal, student, customer or confidential employer data. Written lessons remain unchanged; their existing activities remain authoritative and this document is a structured practice companion. Time and support requirements are unvalidated.
 
 **Common fictional context:** A tool suggests the order in which staff review support requests; staff decide what to review. The inputs, provider, exception route, any actual incident and outcomes are not stated. Do not infer them. Where an activity explicitly introduces a hypothetical fact, use it only for that activity. An illustrative teaching scenario is not a separately reviewed or approved reusable Context Pack.
 
@@ -92,3 +92,4 @@ Each activity combines its module’s concepts; it is practice, not a mandatory 
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial AG formative module application draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved the practice activity content; locked. Learner release and separately reviewed teaching cases remain open. |

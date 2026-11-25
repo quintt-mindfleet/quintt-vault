@@ -27,7 +27,7 @@ tags: [academy, ai-governance, practice, index, draft]
 
 # AG Practice Activities — Draft Index
 
-These are **actual formative practice activity drafts** for Founder review, not merely activity blueprints. They build on existing approved lesson exercises; they do not replace or change locked lessons. The three reviewed but still draft blueprints describe the authoring model: [[ag-lesson-practice-blueprint-v1.0]], [[ag-module-application-blueprint-v1.0]] and [[ag-integrated-application-blueprint-v1.0]].
+The Founder approved the **formative learner-facing practice activities** listed below; their activity documents are locked. The separate tutor guidance, index and blueprints remain draft pending their own explicit review. They build on existing approved lesson exercises; they do not replace or change locked lessons. The three reviewed but still draft blueprints describe the authoring model: [[ag-lesson-practice-blueprint-v1.0]], [[ag-module-application-blueprint-v1.0]] and [[ag-integrated-application-blueprint-v1.0]].
 
 ## Lesson practice
 
@@ -56,3 +56,4 @@ All activities are formative: they do not create formal assessment, a passing th
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial index of AG lesson practice and application drafts. |
+| v1.0 | 2026-11-23 | Recorded approval of the learner-facing practice activities; other document approvals and release remain separate. |
