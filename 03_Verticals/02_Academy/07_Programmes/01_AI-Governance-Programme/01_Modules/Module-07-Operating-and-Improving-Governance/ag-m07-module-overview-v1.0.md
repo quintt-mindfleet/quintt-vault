@@ -1,7 +1,7 @@
 ---
 title: "AG Module 7 — Operating and Improving Governance"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,14 +17,14 @@ related:
   - "[[ag-m07-l02-incidents-and-escalation-v1.0]]"
   - "[[ag-m07-l03-change-and-improvement-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/ag-m07-module-overview-v1.0.md"
-tags: [academy, ai-governance, governance-operations, module, draft]
+tags: [academy, ai-governance, governance-operations, module, locked]
 ---
 
 # AG Module 7 — Operating and Improving Governance
 
 ## Purpose and status
 
-This module connects monitoring, incident response, change and continuous improvement to governance decisions and controls. Primary capability is GC8, supported by GC4 and GC6. Module 5 is approved; Module 6 is Founder-approved and locked; qualified source review before learner release remains open. These three complete written English lessons and separate internal guidance are **drafts for Founder review**, not authorisation for learner release, scripts, audio or implementation.
+This module connects monitoring, incident response, change and continuous improvement to governance decisions and controls. Primary capability is GC8, supported by GC4 and GC6. Module 5 is approved; Module 6 is Founder-approved and locked; qualified source review before learner release remains open. The Founder approved and locked this overview, three complete written English lessons and separate internal guidance. Approval does not authorise learner release, scripts, audio or implementation.
 
 ## Intended outcomes
 
@@ -52,3 +52,4 @@ The delivery and college examples are fictional. No learner should submit real p
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial three-lesson module draft and governance-cycle source boundary for Founder review. |
 | v1.0 | 2026-11-23 | Recorded subsequent approval of Module 6; Module 7 remains draft. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "AG M8 Stage 2 — Integrated Governance Design"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,14 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-08-Applied-Project-and-Professional-Review/lessons/ag-m08-s02-integrated-governance-design-v1.0.md"
-tags: [academy, ai-governance, integrated-application, stage, draft]
+tags: [academy, ai-governance, integrated-application, stage, locked]
 ---
 
 # AG M8 Stage 2 — Integrated Governance Design
 
 **Working identity:** `ag-m08-s02` · **Order:** 2 of 3 · **Master language:** English · **Capability:** GC9 integrating GC1–GC8 · **Duration:** to be tested.
 
-> **Internal delivery note:** The numbered steps are the complete proposed written learner stage. Draft for Founder review; not approval for learner release, formal assessment, tutor script or audio. Separate guidance: [[ag-m08-s02-internal-guidance-v1.0]]. File location does not enforce access.
+> **Internal delivery note:** The numbered steps are the complete proposed written learner stage. Founder-approved written stage; approval does not authorise learner release, formal assessment, tutor script or audio. Separate guidance: [[ag-m08-s02-internal-guidance-v1.0]]. File location does not enforce access.
 
 ## Step 01 — A stack of disconnected notes
 
@@ -94,3 +94,4 @@ An integrated design is useful when another person can follow the decision and c
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial complete written project-stage draft for Founder review. |
+| v1.0 | 2026-11-23 | Founder approved this module; locked this document. Learner release and outstanding assessment and implementation decisions remain separate. |
