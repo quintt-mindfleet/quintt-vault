@@ -1,7 +1,8 @@
 ---
 title: "AG M1 L2 — AI in Organisational Workflows"
 type: vertical-kb
-status: draft
+status: locked
+canon_version: v1.0
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +15,14 @@ related:
   - "[[ag-m01-l03-understanding-an-ai-use-case-v1.0]]"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-01-AI-as-an-Organisational-System/lessons/ag-m01-l02-ai-in-organisational-workflows-v1.0.md"
-tags: [academy, ai-governance, lesson, draft]
+tags: [academy, ai-governance, lesson]
 ---
 
 # AG M1 L2 — AI in Organisational Workflows
 
 **Working identity:** `ag-m01-l02` · **Lesson order:** 2 of 3 · **Master language:** English · **Primary capability:** GC1, introducing GC2 · **Duration:** to be measured with representative learners.
 
-> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a voice-generation script. Metadata and this notice are internal authoring information, not learner-facing content. This draft is not approved for learner release; a separate tutor script follows only after lesson approval. Internal guidance is in [[ag-m01-l02-internal-guidance-v1.0]] and must not be automatically included in learner content or a voice-generation package. Step identifiers are working labels, not a tested frontend or database schema.
+> **Review and delivery note:** The numbered steps below are the proposed complete written learner lesson, not a voice-generation script. Metadata and this notice are internal authoring information, not learner-facing content. The Founder has approved this written content; implementation, timing and learner release remain subject to separate review and approval. A separate tutor script follows the lesson approval. Internal guidance is in [[ag-m01-l02-internal-guidance-v1.0]] and must not be automatically included in learner content or a voice-generation package. Step identifiers are working labels, not a tested frontend or database schema.
 
 ---
 
@@ -172,3 +173,4 @@ You have extended your initial system note into a workflow description. In the n
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial structural draft of the workflow lesson. |
 | v1.0 | 2026-11-23 | Substantially expanded the learner-facing lesson, separated internal guidance and removed unvalidated timings. |
+| v1.0 | 2026-11-23 | Founder approved the written lesson; locked content pending separate delivery and implementation review. |
