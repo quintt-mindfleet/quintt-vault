@@ -1,7 +1,7 @@
 ---
 title: "AG FQP M04 L01 — Fictional Practice and Readiness for Supervision"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[ag-fqp-capability-standards-v0.1]]"
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Lessons/ag-fqp-m04-l01-v0.1.md"
-tags: [academy, faculty-development, learner-lesson, draft]
+tags: [academy, faculty-development, learner-lesson, locked]
 ---
 
 # AG FQP M04 L01 — Fictional Practice and Readiness for Supervision
 
-**Draft written lesson for Founder review.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
+**Founder-approved and locked written lesson.** Pathway: Supervised qualification. Duration to be measured. All scenarios in this lesson are fictional; practice is formative, not formal qualification. This lesson does not authorise real learner access or certify anyone. The approved AG written lessons remain the source for subject content.
 
 ## Step 01 — Preparation is not authority
 
@@ -77,3 +77,4 @@ A candidate develops judgment by preparing, accepting feedback and recognising t
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial written lesson draft for Founder review. |
 | v0.1 | 2026-11-23 | Rewritten as a substantive written lesson developing governance as responsible judgment and teaching or assessment practice; pending Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked the revised written lesson; practice, qualification and learner release remain separate. |
