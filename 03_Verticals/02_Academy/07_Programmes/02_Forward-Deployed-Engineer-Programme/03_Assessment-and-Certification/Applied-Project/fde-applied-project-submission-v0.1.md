@@ -1,7 +1,7 @@
 ---
 title: "FDE Applied Project — Submission Brief"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -19,6 +19,9 @@ tags: [academy, fde, assessment, applied-project, learner-brief, draft]
 ---
 
 # FDE Applied Project — Submission Brief
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project, submitted as a ZIP rather than a GitHub URL, and an initial project/evidence walkthrough without a mandatory live demonstration. VS Code and OpenCode installed on the learner’s and assessor’s respective machines are the selected working tools. The blueprint has been reconciled to ZIP submission as a draft; neither document is approved by publication. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, an upload service or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
 
@@ -140,3 +143,4 @@ The final brief must disclose the approved evidence threshold, permitted assista
 | v0.1 | 2026-11-23 | Drafted the learner-facing Applied Project submission task for Founder review; formal evidence and release decisions remain open. |
 | v0.1 | 2026-11-23 | Amended the draft to use a project ZIP and the Founder-selected local VS Code/OpenCode workflow; blueprint reconciliation and operational gates remain open. |
 | v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |

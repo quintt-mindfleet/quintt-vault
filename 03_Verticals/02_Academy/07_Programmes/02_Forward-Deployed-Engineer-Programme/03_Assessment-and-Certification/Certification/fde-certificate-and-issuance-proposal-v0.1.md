@@ -1,7 +1,7 @@
 ---
 title: "FDE Certificate and Issuance — Content Proposal"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, fde, certification, certificate, draft]
 ---
 
 # FDE Certificate and Issuance — Content Proposal
+
+> **Founder-approved content (PR #411).** Approval applies to this document as authored; historical draft and review wording below records its earlier state. Proposed details and operational gates explicitly left open remain open. Approval does not authorise live assessment, learner access, model/provider use, system implementation or certificate issuance. See [[fde-assessment-and-certification-combined-review-v0.1]].
+
 
 **Draft for Founder review; not an issued credential or approved operating policy.** The Founder selected a reviewable actual application run or test as required evidence, without an initial live demonstration, and advisory OpenCode ratings with a human final decision. The other requirements, certificate text and operating arrangements below are proposals requiring approval. No issuance, system or external processing is authorised here.
 
@@ -62,3 +65,4 @@ Approve the wording, FDE standard, actual-run evidence format and safe accessibl
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted FDE certificate wording, meaning and issuance checks for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #411 content; outstanding policy, validation and operational gates remain separate. |
