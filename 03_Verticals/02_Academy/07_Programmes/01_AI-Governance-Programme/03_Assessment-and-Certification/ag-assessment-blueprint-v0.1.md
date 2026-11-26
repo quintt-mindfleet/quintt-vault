@@ -21,7 +21,7 @@ tags: [academy, ai-governance, formal-assessment, blueprint, draft]
 
 # AI Governance Programme — Formal Assessment Blueprint
 
-**Draft for Founder review; not an operational assessment, learner release, certificate policy or authorisation to process learner data.** This AG-specific blueprint follows [[academy-assessment-and-certification-architecture-v1.0]] and the approved AG learning content. It proposes how to implement the Founder's assessment direction without treating unfinished standards, delivery arrangements or systems as already approved.
+**Blueprint reviewed by the Founder; formal assessment authoring authorised.** The blueprint has not been explicitly approved or locked and is not an operational assessment, learner release, certificate policy or authorisation to process learner data. It follows [[academy-assessment-and-certification-architecture-v1.0]] and the approved AG learning content. The authored AG and FQP draft materials are indexed in [[ag-formal-assessment-draft-index-v0.1]]; unfinished standards and delivery arrangements remain subject to review.
 
 ## 1. Founder decisions and design boundary
 
@@ -148,3 +148,4 @@ A completion certificate requires the programme's approved requirements; viewing
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial AG formal assessment blueprint recording Founder-agreed project, review, fictional-case and preparation-support direction for separate review. |
+| v0.1 | 2026-11-23 | Recorded Founder review and authorisation to draft AG formal assessment, followed by FQP qualification assessment; blueprint not explicitly locked. |
