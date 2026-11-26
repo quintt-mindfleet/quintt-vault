@@ -28,7 +28,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 - `main` is core; `eli5` is an alternative explanation, `analogy` a different analogy, and `examples` an additional example. This retains legacy type labels; it does not make a branch interactive. Core identifiers retain letters such as `04a`. Branch identifiers are the authored branch numbers.
 - The version reflects the **source script version**. If approved spoken wording changes, update the source and dictionary and increment the version according to approved change control; never overwrite an earlier audio file or assume that a changed script already has a new approved asset. Filenames do not encode voice or settings: record those and any build/retake identity in the protected production register before generation. Versioning of audio retakes and formats needs approval.
 - `.mp3` is the proposed extension, not proof of format availability. Each row is one separate heading/payload; paste spoken words only, not Markdown headings or internal notes. Audio filenames are not spoken.
-- Core and optional branches, entry/return and source lineage remain in separate internal registers. Naming is not playback mapping. Shared cue payloads and proposed filenames are inventoried below. Founder approved the direction; exact wording, audio assets and operational mapping remain unapproved. FDE and FDE FQP audio filename entries below are proposed names only; future language entries require separate review. No silent equivalence or audio approval is assumed.
+- Core and optional branches, entry/return and source lineage remain in separate internal registers. Naming is not playback mapping. Shared cue payloads and proposed filenames are inventoried below. Founder approved the direction and cue wording; audio assets and operational mapping remain unapproved. FDE and FDE FQP audio filename entries below are proposed names only; future language entries require separate review. No silent equivalence or audio approval is assumed.
 
 ## FDE approved script inventory
 
@@ -688,7 +688,7 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 02 — Different analogy | `lesson_fde_fqp_m04_l02_en_analogy_02_v0_2.mp3` |
 | Branch 03 — Extra example | `lesson_fde_fqp_m04_l02_en_examples_03_v0_2.mp3` |
 
-## Common English cue inventory — draft script
+## Common English cue inventory — approved script
 
 [[academy-common-cues-english-master-script-v0.1|Common cue master script]] contains one spoken paragraph per heading; [[academy-common-cues-register-v0.1|trigger register]] defines the alternative groups and safety conditions. Every filename below is a proposed name, not an existing audio file. Names identify the common Academy scope and exact source cue/version; they do not include voice or settings. Never treat an inventory entry as proof an event or production capability exists.
 
@@ -1432,3 +1432,4 @@ FDE programme scripts and common cues are not yet authored under this current st
 | v0.1 | 2026-11-23 | Inventoried all remaining FDE draft lesson segments and branches; names are proposed and no audio has been generated. |
 | v0.1 | 2026-11-23 | Recorded approved FDE text and revised v0.2 filenames for quality-corrected scripts; no audio created or approved. |
 | v0.1 | 2026-11-23 | Added proposed filenames for all common English cue payloads; no audio is created or authorised. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of common cue wording; all proposed audio filenames remain names only. |

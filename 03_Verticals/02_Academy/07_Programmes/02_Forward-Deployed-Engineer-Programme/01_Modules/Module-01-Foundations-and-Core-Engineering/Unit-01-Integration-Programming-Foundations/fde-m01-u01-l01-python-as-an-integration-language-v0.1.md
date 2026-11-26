@@ -10,7 +10,7 @@ agent_scope: internal-exclude
 related:
   - "[[fde-m01-module-overview-v0.1]]"
   - "[[fde-graduate-capability-map-v0.1]]"
-  - "[[F1.1.1_Python-as-an-Integration-Language]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F1.1.1_Python-as-an-Integration-Language]]"
   - "[[fde-m01-source-and-lesson-review-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-01-Foundations-and-Core-Engineering/Unit-01-Integration-Programming-Foundations/fde-m01-u01-l01-python-as-an-integration-language-v0.1.md"
 tags: [academy, fde, foundations, python, learner-lesson, locked]
@@ -18,7 +18,10 @@ tags: [academy, fde, foundations, python, learner-lesson, locked]
 
 # Python as an Integration Language
 
-**Founder-reviewed and approved English master lesson.** This adapts [[F1.1.1_Python-as-an-Integration-Language|the existing F1.1.1 chapter]], retaining its core technical ideas while making the entry point accessible and distinguishing a learning example from later project practice. The step labels identify ordered authoring units, not an implemented schema. This is not a learner-release approval, a tutor script or an implemented coding environment. Duration must be tested.
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
+
+**Founder-reviewed and approved English master lesson.** This adapts [the existing F1.1.1 chapter](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.1_Python-as-an-Integration-Language.md), retaining its core technical ideas while making the entry point accessible and distinguishing a learning example from later project practice. The step labels identify ordered authoring units, not an implemented schema. This is not a learner-release approval, a tutor script or an implemented coding environment. Duration must be tested.
 
 ## Step 01 — Why learn this?
 
@@ -155,7 +158,7 @@ Python can help components exchange and transform information. Functions make ta
 
 ## Source and release notes
 
-Adapted from [[F1.1.1_Python-as-an-Integration-Language]], which cites the Python language reference, PEP 484, PEP 8 and standard-library documentation. Retain appropriate attribution and verify current sources and rights before release. The original's unverified live Academy integration claims have not been carried into this learner draft. The original 200-minute estimate and lab timing are not validated. This draft does not authorise production audio, learner data processing, a coding agent or live delivery.
+Adapted from [F1.1.1_Python-as-an-Integration-Language](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.1_Python-as-an-Integration-Language.md), which cites the Python language reference, PEP 484, PEP 8 and standard-library documentation. Retain appropriate attribution and verify current sources and rights before release. The original's unverified live Academy integration claims have not been carried into this learner draft. The original 200-minute estimate and lab timing are not validated. This draft does not authorise production audio, learner data processing, a coding agent or live delivery.
 
 ## CHANGELOG
 
@@ -163,3 +166,5 @@ Adapted from [[F1.1.1_Python-as-an-Integration-Language]], which cites the Pytho
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted the existing Python integration lesson for beginner access, explicit code comprehension and responsible coding-agent use while preserving its core technical teaching. |
 | v0.1 | 2026-11-23 | Founder reviewed and accepted the lesson content; numbered sections identified as ordered steps to align with the Academy lesson authoring pattern. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

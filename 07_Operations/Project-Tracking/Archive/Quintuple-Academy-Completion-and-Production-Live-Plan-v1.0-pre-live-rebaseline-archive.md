@@ -12,7 +12,7 @@ persona_routing: [masterpod, ctopod, pmopod, engineer]
 related:
   - "[[vault-renaming-and-organisation-plan-v1.0]]"
   - "[[Academy-Phase2-Execution-Plan-v1.0]]"
-  - "[[FDE-Programme-Blueprint-v1.0]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|FDE-Programme-Blueprint-v1.0]]"
   - "[[Academy-Auth-Migration-Plan-Cognito-v1.0]]"
   - "[[RESULTS-RDS-COGNITO-FOUNDER-ACCEPTANCE-2026-11-13-v1.0]]"
   - "[[academy-platform-completion-tracker]]"
@@ -21,6 +21,9 @@ tags: [quintuple-academy, completion-plan, production-live, rds, cognito, fde, b
 ---
 
 # Quintuple Academy Completion and Production-Live Plan
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 > **Execution authority.** This is the controlling delivery sequence for completing and taking
 > Quintuple Academy live from the current mainline baseline. It replaces ad-hoc ordering across
@@ -679,3 +682,5 @@ continues. Silence, urgency, or an old brainstorm is not an exception.
 | v1.0 / A6 | 2026-11-13 | Founder execution-cadence clarification: after an authorized production track begins, Arena proceeds through sequential read-only checks, preparation, and secret-free validation on recorded success markers without a per-line/per-packet reapproval or forced terminal close/reopen. Founder approval remains required only at a new irreversible production mutation or missing-authority decision. |
 | v1.0 / A7 | 2026-11-13 | Founder delivery-priority direction: platform development and production-live evidence are Arena's sole core objective. Governance is strictly a minimal gate prerequisite/result, never a substitute for implementation; commercialisation, business development, general operations, and other non-platform activities follow the recorded production-live exit. |
 | v1.0 | 2026-11-13 | P2 remediation closed `PASS`: the reviewed Platform source correction was published, parser-validated in an isolated disposable PostgreSQL container, applied atomically to Aurora by the Founder, and independently confirmed through a transaction-read-only catalog/ledger audit. P2 no longer blocks G1; P3–P5 remain outstanding. |
+
+| v1.0 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

@@ -10,17 +10,20 @@ agent_scope: internal-exclude
 related:
   - "[[fde-m01-module-overview-v0.1]]"
   - "[[fde-m01-source-and-lesson-review-v0.1]]"
-  - "[[F1.1.3_Git-Tests-and-Repeatability]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F1.1.3_Git-Tests-and-Repeatability]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-01-Foundations-and-Core-Engineering/Unit-01-Integration-Programming-Foundations/fde-m01-u01-l03-git-tests-and-repeatability-v0.1.md"
 tags: [academy, fde, foundations, learner-lesson, locked]
 ---
 
 # Git, Tests and Repeatability
 
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
+
 **Founder-approved and locked F1 content.** The Founder reviewed and approved F1. Earlier references to draft review describe the pre-approval stage; technical/source checks, practice authoring, tutor scripts, audio and learner-release gates remain separate.
 
 
-**Founder-approved English master.** Adapted from [[F1.1.3_Git-Tests-and-Repeatability|the existing lesson]]; source remains in place. Ordered steps are working content identities, not a final database or frontend schema. Duration requires validation. Prepared audio, the coding environment, external agents and learner release are not authorised or assumed.
+**Founder-approved English master.** Adapted from [the existing lesson](https://github.com/quintt-mindfleet/quintt-vault/blob/436e513518d78701440f36d52e6a0a2b5344f632/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/Archive/Legacy-Reference/01_Canon/F1-Foundations-and-Core-Engineering/F1.1.3_Git-Tests-and-Repeatability.md); source remains in place. Ordered steps are working content identities, not a final database or frontend schema. Duration requires validation. Prepared audio, the coding environment, external agents and learner release are not authorised or assumed.
 
 ## Step 01 — It worked yesterday | Opening
 
@@ -74,3 +77,5 @@ The original chapter and its cited technical sources are retained for attributio
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted the existing technical lesson into explicit ordered steps for beginners and coding-agent-assisted learning; no implementation or learner release. |
 | v0.1 | 2026-11-23 | Founder reviewed and approved F1; learner release and operational gates remain separate. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |

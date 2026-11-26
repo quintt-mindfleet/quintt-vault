@@ -9,13 +9,16 @@ classification: Hybrid IP
 agent_scope: internal-exclude
 related:
   - "[[fde-m05-module-overview-v0.1]]"
-  - "[[F5.1.1_Interview-for-Workflow-Evidence]]"
+  - "[[fde-legacy-removal-and-history-index-v0.1|F5.1.1_Interview-for-Workflow-Evidence]]"
   - "[[fde-programme-structure-and-learning-path-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-05-Commercialisation-and-Value/Unit-01-Discovery-and-Opportunity/fde-m05-u01-l01-interview-for-workflow-evidence-v0.1.md"
 tags: [academy, fde, learner-lesson, locked]
 ---
 
 # Interview for Workflow Evidence
+
+> Historical FDE source references in this document now link to the pre-removal Git snapshot. This pointer update does not amend the substantive content. See [[fde-legacy-removal-and-history-index-v0.1]].
+
 
 **Founder-reviewed and approved written lesson.** The Founder approved all FDE lessons as authored. This is not learner-release approval, a tutor script, a provided coding agent or an implemented practice environment. The linked original source and its detailed labs are retained in the FDE archive; technical/source checks and other release gates remain separate.
 
@@ -59,3 +62,5 @@ The original chapter and its cited sources are retained in the legacy archive fo
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial source-linked, ordered-step teaching draft for Founder review; further source-depth review required. |
 | v0.1 | 2026-11-23 | Founder reviewed and approved the written lesson as authored; source, practice, scripts and release gates remain separate. |
+
+| v0.1 | 2026-11-23 | Repointed removed FDE legacy source references to the preserved Git snapshot; substantive content unchanged. |
