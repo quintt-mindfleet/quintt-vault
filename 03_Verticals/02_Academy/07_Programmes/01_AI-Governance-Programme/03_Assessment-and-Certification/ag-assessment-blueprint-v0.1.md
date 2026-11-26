@@ -21,6 +21,8 @@ tags: [academy, ai-governance, formal-assessment, blueprint, draft]
 
 # AI Governance Programme — Formal Assessment Blueprint
 
+> **Subsequent direction and review:** The college case, non-numeric direction and asynchronous AI-conducted Professional Review with an independent human decision have since been agreed. Earlier statements below that these choices are open are historical. See [[ag-formal-assessment-combined-review-v0.1]] for detailed proposals and remaining gates; this note does not approve the proposals or amend locked architecture.
+
 **Blueprint reviewed by the Founder; formal assessment authoring authorised.** The blueprint has not been explicitly approved or locked and is not an operational assessment, learner release, certificate policy or authorisation to process learner data. It follows [[academy-assessment-and-certification-architecture-v1.0]] and the approved AG learning content. The authored AG and FQP draft materials are indexed in [[ag-formal-assessment-draft-index-v0.1]]; unfinished standards and delivery arrangements remain subject to review.
 
 ## 1. Founder decisions and design boundary

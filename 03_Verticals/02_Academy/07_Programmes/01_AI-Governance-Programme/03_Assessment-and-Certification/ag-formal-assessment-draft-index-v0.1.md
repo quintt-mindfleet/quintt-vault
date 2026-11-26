@@ -24,6 +24,10 @@ tags: [academy, assessment, ai-governance, faculty-development, index, draft]
 
 **Draft index for Founder review.** AG assessment is authored first, followed by the distinct AG-specific FQP qualification assessment. These are draft designs, not approved formal tasks, standards, live processes, actual qualifications or release authorisations. English is the master; separate learner, candidate and internal assessment materials need actual access controls.
 
+## Combined review entry point
+
+For the complete proposed remaining AG and FQP assessment content and bounded consistency findings, start with [[ag-formal-assessment-combined-review-v0.1]]. The new detailed proposals remain drafts pending Founder approval.
+
 ## Subsequent Founder direction
 
 The Founder approved the reviewed AG assessment materials, the College Support Queue as the initial formal case and the non-numeric assessment direction, and confirmed an asynchronous AI-conducted Professional Review with an independent assigned human decision. Detailed standards and other open rules still need authoring and approval. See [[ag-ai-conducted-professional-review-content-v0.1]] for the decision record and new draft content. Earlier draft descriptions of a human conducting the conversation or the format being undecided do not reflect this subsequent direction; reconcile the drafts after remaining decisions are made. Publication is not approval of the new detailed prompts or learner release.
