@@ -13,6 +13,7 @@ related:
   - "[[fde-f1-practice-review-index-v0.1]]"
   - "[[fde-f2-practice-review-index-v0.1]]"
   - "[[fde-f3-practice-review-index-v0.1]]"
+  - "[[fde-f4-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-practice-and-application-index-v0.1.md"
 tags: [academy, fde, practice, navigation, draft]
 ---
@@ -36,13 +37,17 @@ Start with [[fde-f1-practice-review-index-v0.1|F1 batch review index]]. The fold
 
 ## 04 — F2 applied AI
 
-Start with [[fde-f2-practice-review-index-v0.1|F2 batch review index]]. The folder separates nine lesson companions by unit, the continuing project application and internal tutor guidance. All F2 practice content is draft for Founder review.
+Start with [[fde-f2-practice-review-index-v0.1|F2 batch review index]]. The folder separates nine lesson companions by unit, the continuing project application and internal tutor guidance. F2 lesson activities, project application and tutor guidance are Founder-approved as authored; release gates remain separate.
 
 ## 05 — F3 enterprise integration
 
 Start with [[fde-f3-practice-review-index-v0.1|F3 batch review index]]. The folder contains six lesson companions organised by unit, a continuing project application and internal tutor guidance. All F3 practice content is draft for Founder review.
 
-F4–F5 activities have not been authored yet. Later folders and indexes should be added when those batches are drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
+## 06 — F4 evaluation, safety and observability
+
+Start with [[fde-f4-practice-review-index-v0.1|F4 batch review index]]. The folder contains six lesson companions organised by unit, a continuing project application and internal tutor guidance. All F4 practice content is draft for Founder review.
+
+F5 activities have not been authored yet. Its folder and index should be added when that batch is drafted, rather than suggesting content already exists. The sequence, repository access, controlled execution, assessment, learner release and onboarding implementation are not decided by this navigation document.
 
 ## CHANGELOG
 
@@ -51,3 +56,4 @@ F4–F5 activities have not been authored yet. Later folders and indexes should 
 | v0.1 | 2026-11-23 | Created navigation for the organised scenario and F1 practice materials. |
 | v0.1 | 2026-11-23 | Added the F2 practice batch to navigation. |
 | v0.1 | 2026-11-23 | Recorded F1 batch approval and added F3 draft navigation. |
+| v0.1 | 2026-11-23 | Recorded F2 practice approval and added F4 draft navigation. |

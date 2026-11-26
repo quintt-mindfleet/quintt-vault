@@ -18,7 +18,7 @@ tags: [academy, fde, f3, lesson-practice, draft]
 
 # Review Change and Recovery Plans
 
-**Draft for Founder review.** Formative companion to [[fde-m03-u02-l03-infrastructure-as-code-and-resilience-v0.1]] after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 practice is approved as authored; F2 practice remains draft. Reuse notes and checks for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]], not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
+**Draft for Founder review.** Formative companion to [[fde-m03-u02-l03-infrastructure-as-code-and-resilience-v0.1]] after F3 teaching and tutor explanations. Carry forward the same fictional scenario and project from F1–F2. F1 and F2 practice are approved as authored; F3 practice remains draft. Reuse notes and checks for the [[fde-f3-mock-integration-project-activity-v0.1|F3 project application]], not a separate project. This is not formal assessment, a score or a release gate; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data. No actual personal, patient, customer or employer data, credentials, live services, cloud resources, deployment or external calls. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled design and predictions; do not claim unrun work as observed. Inspect agent suggestions and do not run unexplained commands.
 
@@ -43,3 +43,4 @@ Ask a coding agent to explain the plan and identify risky or missing steps. Insp
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted F3 lesson-practice companion for Founder review. |
+| v0.1 | 2026-11-23 | Updated the F2 practice approval reference; F3 remains draft. |

@@ -1,7 +1,7 @@
 ---
 title: "FDE F2 Lesson Practice — Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[fde-f2-guidance-feature-project-activity-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/03_Tutor-Guidance/fde-f2-lesson-practice-tutor-guidance-v0.1.md"
-tags: [academy, fde, f2, practice, tutor-guidance, draft]
+tags: [academy, fde, f2, practice, tutor-guidance, locked]
 ---
 
 # FDE F2 Lesson Practice — Tutor Guidance
 
-**Draft for Founder review.** These patterns guide formative support for the nine F2 lesson companions after teaching; they are not a fixed script, assessment key or implemented tutor. The F2 project activity contains separate project-specific patterns. This is internal authoring guidance; a folder does not enforce access control.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. These patterns guide formative support for the nine F2 lesson companions after teaching; they are not a fixed script, assessment key or implemented tutor. The F2 project activity contains separate project-specific patterns. This is internal authoring guidance; a folder does not enforce access control.
 
 ## General approach
 
@@ -83,3 +83,4 @@ Formative support is not certification or formal assessment. Do not encourage en
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted response patterns for all nine F2 lesson practice companions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F2 practice batch as authored; release and operational gates remain separate. |

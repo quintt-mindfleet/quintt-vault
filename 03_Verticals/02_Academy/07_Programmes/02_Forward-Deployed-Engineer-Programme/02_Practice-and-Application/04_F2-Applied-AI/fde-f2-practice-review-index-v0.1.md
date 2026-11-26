@@ -1,7 +1,7 @@
 ---
 title: "FDE F2 Practice — Batch Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-f2-lesson-practice-tutor-guidance-v0.1]]"
   - "[[fde-f1-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/04_F2-Applied-AI/fde-f2-practice-review-index-v0.1.md"
-tags: [academy, fde, f2, practice, review-index, draft]
+tags: [academy, fde, f2, practice, review-index, locked]
 ---
 
 # FDE F2 Practice — Batch Review Index
 
-**Draft for Founder review.** Nine lesson companions, one continuing-project application and internal tutor guidance are presented as a single F2 review batch. These are formative practice after the F2 lessons, not formal assessment or learner-release approval. The F1 practice batch was subsequently approved separately; this F2 batch remains draft.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Nine lesson companions, one continuing-project application and internal tutor guidance are presented as a single F2 review batch. These are formative practice after the F2 lessons, not formal assessment or learner-release approval. The F1 practice batch was subsequently approved separately; the Founder has now approved this F2 batch as authored.
 
 ## Unit 1 — Task specification and promptcraft
 
@@ -52,3 +52,4 @@ The activities reuse the selected fictional scenario, notes and one project, not
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F2 practice batch for Founder review. |
 | v0.1 | 2026-11-23 | Updated the reference to separately approved F1 practice; F2 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the F2 practice batch as authored; release and operational gates remain separate. |
