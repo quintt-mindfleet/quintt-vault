@@ -32,7 +32,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ## FDE draft inventory — work in progress
 
-The Founder selected one script file per lesson, with each copyable spoken segment under a heading. Proposed filenames below are inventory names only; no audio has been created or approved. The remaining 30 FDE lessons in Modules 2–5 are not yet inventoried. The eight FDE FQP scripts were approved with PR #412; their listed filenames are proposed, and later normalization and listening remain to be checked.
+The Founder selected one script file per lesson, with each copyable spoken segment under a heading. Proposed filenames below are inventory names only; no audio has been created or approved. All 36 FDE lesson scripts are inventoried as drafts; entries are proposed only and require content and listening review. The eight FDE FQP scripts were approved with PR #412; their listed filenames are proposed, and later normalization and listening remain to be checked.
 
 ### [[fde-m01-u01-l01-english-master-script-v0.1]]
 
@@ -118,6 +118,471 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 01 | `lesson_fde_m01_u02_l03_en_eli5_01_v0_1.mp3` |
 | Branch 02 | `lesson_fde_m01_u02_l03_en_analogy_02_v0_1.mp3` |
 | Branch 03 | `lesson_fde_m01_u02_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u01-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u01_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u01_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u01_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u01_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u01_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u01_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u01_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u01_l01_en_main_08_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u01_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u01_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u01_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u01-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u01_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u01_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u01_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u01_l02_en_main_08_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u01_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u01-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u01_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u01_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u01_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u01_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u01_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u01_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u01_l03_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u01_l03_en_main_08_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u01_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u01_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u01_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u02-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u02_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u02_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u02_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u02_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u02_l01_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u02_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u02-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u02_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u02_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u02_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u02_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u02_l02_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u02_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u02-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u02_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u02_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u02_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u02_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u02_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u02_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u02_l03_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u02_l03_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u02_l03_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u02_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u02_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u02_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u03-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u03_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u03_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u03_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u03_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u03_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u03_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u03_l01_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u03_l01_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u03_l01_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u03_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u03_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u03_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u03-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u03_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u03_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u03_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u03_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u03_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u03_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u03_l02_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u03_l02_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u03_l02_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u03_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u03_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u03_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m02-u03-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m02_u03_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m02_u03_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m02_u03_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m02_u03_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m02_u03_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m02_u03_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m02_u03_l03_en_main_07_v0_1.mp3` |
+| Segment 08 | `lesson_fde_m02_u03_l03_en_main_08_v0_1.mp3` |
+| Segment 09 | `lesson_fde_m02_u03_l03_en_main_09_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m02_u03_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m02_u03_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m02_u03_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u01-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u01_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u01_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u01_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u01_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u01_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u01_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u01_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u01_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u01_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u01_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u01-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u01_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u01_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u01_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u01_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u01-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u01_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u01_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u01_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u01_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u01_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u01_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u01_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u01_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u01_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u01_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u02-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u02_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u02_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u02_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u02_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u02-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u02_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u02_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u02_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u02_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m03-u02-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m03_u02_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m03_u02_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m03_u02_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m03_u02_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m03_u02_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m03_u02_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m03_u02_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m03_u02_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m03_u02_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m03_u02_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u01-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u01_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u01_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u01_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u01_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u01_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u01_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u01_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u01_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u01_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u01_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u01-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u01_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u01_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u01_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u01_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u01-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u01_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u01_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u01_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u01_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u01_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u01_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u01_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u01_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u01_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u01_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u02-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u02_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u02_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u02_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u02_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u02-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u02_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u02_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u02_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u02_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m04-u02-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m04_u02_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m04_u02_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m04_u02_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m04_u02_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m04_u02_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m04_u02_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m04_u02_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m04_u02_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m04_u02_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m04_u02_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u01-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u01_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u01_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u01_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u01_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u01_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u01_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u01_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u01_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u01_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u01_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u01-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u01_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u01_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u01_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u01_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u01-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u01_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u01_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u01_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u01_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u01_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u01_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u01_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u01_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u01_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u01_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u02-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u02_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u02_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u02_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u02_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u02-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u02_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u02_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u02_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u02_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u02-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u02_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u02_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u02_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u02_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u02_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u02_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u02_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u02_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u02_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u02_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u03-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u03_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u03_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u03_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u03_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u03_l01_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u03_l01_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u03_l01_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u03_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u03_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u03_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u03-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u03_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u03_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u03_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u03_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u03_l02_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u03_l02_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u03_l02_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u03_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u03_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u03_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m05-u03-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m05_u03_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m05_u03_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m05_u03_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m05_u03_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m05_u03_l03_en_main_05_v0_1.mp3` |
+| Segment 06 | `lesson_fde_m05_u03_l03_en_main_06_v0_1.mp3` |
+| Segment 07 | `lesson_fde_m05_u03_l03_en_main_07_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m05_u03_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m05_u03_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m05_u03_l03_en_examples_03_v0_1.mp3` |
 
 ### [[fde-fqp-m01-l01-english-master-script-v0.1]]
 
@@ -909,3 +1374,4 @@ FDE programme scripts and common cues are not yet authored under this current st
 | v0.1 | 2026-11-23 | Added clearly provisional FDE and FDE FQP draft segment names; remaining FDE scripts are not yet inventoried. |
 | v0.1 | 2026-11-23 | Recorded FDE FQP approval for the existing proposed filename inventory; audio and pronunciation validation remain separate. |
 | v0.1 | 2026-11-23 | Added proposed segment names for the remaining five Module 1 draft FDE scripts; no audio files exist. |
+| v0.1 | 2026-11-23 | Inventoried all remaining FDE draft lesson segments and branches; names are proposed and no audio has been generated. |

@@ -113,3 +113,4 @@ Imagine a fictional library tool that receives a category and a priority. The co
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted spoken teaching payloads and optional branches from the approved written lesson; audio and learner release remain separate. |
+| v0.1 | 2026-11-23 | Normalized spoken initialisms and numbers for the shared Edge-TTS baseline; listening remains outstanding. |
