@@ -20,7 +20,7 @@ tags: [academy, fde, assessment, applied-project, learner-brief, draft]
 
 # FDE Applied Project — Submission Brief
 
-**Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project, submitted as a ZIP rather than a GitHub URL, and an initial project/evidence walkthrough without a mandatory live demonstration. VS Code and OpenCode installed on the learner’s and assessor’s respective machines are the selected working tools. The separately drafted blueprint still describes repository access and needs reconciliation; it is not silently amended by this package. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, an upload service or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
+**Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project, submitted as a ZIP rather than a GitHub URL, and an initial project/evidence walkthrough without a mandatory live demonstration. VS Code and OpenCode installed on the learner’s and assessor’s respective machines are the selected working tools. The blueprint has been reconciled to ZIP submission as a draft; neither document is approved by publication. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, an upload service or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
 
 ## 1. Purpose and starting point
 
@@ -45,7 +45,7 @@ Provide a **ZIP of the project** and a concise **submission guide** inside it th
 | Handover and reflection | Setup, dependencies, what was actually verified, what remains unrun, known limitations, proposed responsibilities and one improvement. | README, handover and retrospective. |
 | Assistance | Relevant use of a coding agent, tutor or other help; what you checked, changed or rejected and where you can explain your decisions. | Short assistance statement and project notes. |
 
-A simulation or proposal is valid **as evidence of what it actually shows**; it is not automatically evidence that a real model, identity service, integration or production application works. Whether certification requires a record of at least one actual run or test is unresolved in the blueprint. Do not interpret this draft as either accepting a wholly unexecuted project for certification or requiring a run. The final approved brief must resolve that threshold and provide an accessible, safe way to meet it; no live demonstration is an initial requirement.
+A simulation or proposal is valid **as evidence of what it actually shows**; it is not automatically evidence that a real model, identity service, integration or production application works. The Founder requires a reviewable record of at least one relevant actual application run or test for certification. State the project snapshot/version, input, method or command actually used, expected outcome, observed output and limitations. An executed mock is an actual mock run, not a real model or production-system test. A recorded failure is still an actual run but may reveal a gap; the assessor considers it under the final standard. Safe accessible means and verification remain to be approved. No live demonstration is an initial requirement.
 
 ## 3. Prepare your submission guide
 
@@ -117,7 +117,7 @@ The Founder considers US/EU-hosted model processing acceptable in principle for 
 
 ## 6. How the submission connects to review
 
-The proposed assigned assessor would review the submitted ZIP and relevant recorded Professional Review evidence against FDE-specific standards disclosed in advance. An assessor may use locally installed VS Code and OpenCode with a future Quintuple audit instruction packet to assist a read-only review, then verify its findings against the project and submit the reviewed report as evidence under approved arrangements. An agent's suggested score, if a scoring method is later approved, is advisory; the assigned human remains accountable. The Professional Review would ask about your actual project and may introduce a relevant hypothetical change, such as an unavailable mock source or a request outside the scenario's authority. You explain your reasoning; a live demonstration is not initially required.
+The proposed assigned assessor would review the submitted ZIP and relevant recorded Professional Review evidence against FDE-specific standards disclosed in advance. An assessor may use locally installed VS Code and OpenCode with a future Quintuple audit instruction packet to assist a read-only review, then verify its findings against the project and submit the reviewed report as evidence under approved arrangements. The Founder selected 0–4 advisory ratings for applicable technical areas with evidence and an unable-to-assess option; the draft anchors need review and calibration. Ratings are not averaged into an automatic decision; the assigned human remains accountable. The Professional Review would ask about your actual project and may introduce a relevant hypothetical change, such as an unavailable mock source or a request outside the scenario's authority. You explain your reasoning; a live demonstration is not initially required.
 
 Possible areas for assessment include the problem and authority, technical foundations, agent-assisted work, AI evidence and uncertainty, integration and access, evaluation and safety, and value and handover. These are candidate areas only. Final criteria, how the components combine, evidence sufficiency, feedback, challenge and reassessment arrangements are not yet approved. An AI's output or a coding agent's claim cannot independently award a certificate.
 
@@ -131,7 +131,7 @@ Before any eventual submission, a learner should be able to locate or clearly ma
 - The value assumptions, demonstration plan or storyboard, handover and assistance statement.
 - Known gaps and questions for the later Professional Review.
 
-The final brief must disclose the approved evidence threshold, permitted assistance, standard, ZIP upload and file requirements, accessibility and access arrangements, privacy and recording notice, human assessor role, feedback and challenge/reassessment routes **before** work counts. This draft does not establish a deadline, attempt limit, score, live demonstration or certificate.
+The final brief must disclose the approved evidence threshold, permitted assistance, standard, ZIP upload and file requirements, accessibility and access arrangements, privacy and recording notice, human assessor role, feedback and challenge/reassessment routes **before** work counts. This draft does not establish a deadline, attempt limit, numerical pass mark, live demonstration or certificate.
 
 ## CHANGELOG
 
@@ -139,3 +139,4 @@ The final brief must disclose the approved evidence threshold, permitted assista
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the learner-facing Applied Project submission task for Founder review; formal evidence and release decisions remain open. |
 | v0.1 | 2026-11-23 | Amended the draft to use a project ZIP and the Founder-selected local VS Code/OpenCode workflow; blueprint reconciliation and operational gates remain open. |
+| v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |

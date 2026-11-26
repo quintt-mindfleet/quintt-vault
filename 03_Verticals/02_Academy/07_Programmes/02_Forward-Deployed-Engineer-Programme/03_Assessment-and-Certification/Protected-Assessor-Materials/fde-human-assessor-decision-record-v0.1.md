@@ -19,11 +19,11 @@ tags: [academy, fde, assessment, assessor-record, draft]
 
 # FDE Assessment — Human Assessor Decision Record
 
-**Internal draft for Founder review; not an operational form.** This illustrates how an assigned, Quintuple-approved FDE assessor could record an independent decision against [[fde-independent-human-decision-standards-v0.1|the proposed FDE standard]]. No standard, practical-evidence threshold, model/provider, record schema, access control, assessor assignment or learner release is approved by this document. Folder placement does not protect the content.
+**Internal draft for Founder review; not an operational form.** This illustrates how an assigned, Quintuple-approved FDE assessor could record an independent decision against [[fde-independent-human-decision-standards-v0.1|the proposed FDE standard]]. The Founder selected at least one reviewable actual run/test record; the final standard, safe accessible method, model/provider, record schema, access control, assessor assignment and learner release are not approved by this document. Folder placement does not protect the content.
 
 ## 1. Confirm the context
 
-Under a future approved process, document the assigned human assessor and conflict check; assessment brief, standard, scenario and packet versions; authorised project ZIP snapshot; Professional Review record and any interruptions or corrections; relevant accommodation and disclosed assistance rules; and authorised access. Distinguish an inaccessible record from a learner omission. Do not proceed to a formal decision on this draft or while the practical-evidence policy is unresolved.
+Under a future approved process, document the assigned human assessor and conflict check; assessment brief, standard, scenario and packet versions; authorised project ZIP snapshot; Professional Review record and any interruptions or corrections; relevant accommodation and disclosed assistance rules; and authorised access. Distinguish an inaccessible record from a learner omission. Do not proceed to a formal decision on this draft or without approved safe evidence, access and decision procedures.
 
 ## 2. Review project and AI-assisted findings
 
@@ -60,3 +60,4 @@ The eventual process should preserve the original decision and reasoning, log au
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted a proposed human review and decision record for Founder review. |
+| v0.1 | 2026-11-23 | Updated the draft for the Founder’s actual-run evidence and 0–4 advisory audit decisions; content and release approval remain separate. |
