@@ -1,0 +1,134 @@
+---
+title: "FDE Applied Project — Submission Brief"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[fde-assessment-and-certification-blueprint-v0.1]]"
+  - "[[fde-applied-project-review-index-v0.1]]"
+  - "[[fde-graduate-capability-map-v0.1]]"
+  - "[[fde-practice-and-application-index-v0.1]]"
+  - "[[fde-industry-scenario-review-index-v0.1]]"
+  - "[[fde-technology-support-project-scenario-v0.1]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/03_Assessment-and-Certification/Applied-Project/fde-applied-project-submission-v0.1.md"
+tags: [academy, fde, assessment, applied-project, learner-brief, draft]
+---
+
+# FDE Applied Project — Submission Brief
+
+**Draft for Founder review — not for learner use.** This is the proposed learner-facing task for the first part of the FDE assessment. The [[fde-assessment-and-certification-blueprint-v0.1|assessment blueprint]] is also under review. The Founder has directed use of the continuing project and an initial repository/evidence walkthrough, without a mandatory live application demonstration. This draft does not establish final assessment requirements, eligibility, evidence sufficiency, a pass standard, GitHub access or learner release. Items presented as tasks below are **proposed requirements for review**, not rules already in force.
+
+## 1. Purpose and starting point
+
+Use the same fictional industry scenario and project you developed through F1–F5. Show what you built or designed, why you made important choices, how you inspected coding-agent assistance and what the evidence does—and does not—show. Do not build a second application solely for this submission. You may refer to existing code, notes and artefacts rather than rewriting your practice activities.
+
+The proposed formal assessment also includes a separate, recorded asynchronous AI-conducted Professional Review about your project. An assigned Quintuple-approved FDE assessor would independently review relevant evidence and make the formal assessment decision. The review content and final standards are not yet approved; this brief does not create them.
+
+**Case:** Use your chosen fictional pack from [[fde-industry-scenario-review-index-v0.1]]. Keep its supplied records, source identifiers, versions, human decisions and excluded actions consistent. Formal assessment suitability and comparability of all packs still require separate approval and validation. Do not substitute a real employer or customer case.
+
+## 2. What to submit — proposed evidence set
+
+Provide the project repository and a concise **submission guide** that points the reviewer to the relevant material. The guide can link to existing files; it need not duplicate them. The table is a proposed assessment checklist, not a final pass rule or a requirement to create eight separate documents.
+
+| Area | Point the reviewer to evidence that explains | Typical existing material |
+|---|---|---|
+| Project and context | The fictional problem, intended user, boundaries, human decision, prohibited actions, assumptions and unknowns. | F1 problem note and F5 scope or workflow summary. |
+| Foundation | The supplied record contract, validation and one trace of a valid and an invalid record. Explain relevant code and language choices. | Fixture, source files or labelled design, F1 checks and README. |
+| AI-supported task | The bounded task, supplied guidance IDs and versions, one supported example and an uncertainty or no-evidence example. | F2 task specification, source inventory, feature or deterministic mock, example outputs. |
+| Integration and access | The simulated record source, request/response contract, data flow, fictional roles and failure handling. | F3 diagram or notes, mock/test double or labelled design. |
+| Evaluation and safety | Expected and observed results where available, unsupported citations or requests, invalid input, simulated denied access, unavailable dependency and safe diagnostics. | F4 check log, evaluation set, mock log and incident/fallback note. |
+| Value and communication | The proposed value or adoption/business-service idea, stakeholder, assumptions, cost categories, risks, an evidence-based demonstration plan or storyboard, and next decision. | F5 value worksheet, audience notes and demonstration plan. |
+| Handover and reflection | Setup, dependencies, what was actually verified, what remains unrun, known limitations, proposed responsibilities and one improvement. | README, handover and retrospective. |
+| Assistance | Relevant use of a coding agent, tutor or other help; what you checked, changed or rejected and where you can explain your decisions. | Short assistance statement and project notes. |
+
+A simulation or proposal is valid **as evidence of what it actually shows**; it is not automatically evidence that a real model, identity service, integration or production application works. Whether certification requires a record of at least one actual run or test is unresolved in the blueprint. Do not interpret this draft as either accepting a wholly unexecuted project for certification or requiring a run. The final approved brief must resolve that threshold and provide an accessible, safe way to meet it; no live demonstration is an initial requirement.
+
+## 3. Prepare your submission guide
+
+### Step 1 — Identify the project version
+
+Provide the project name, selected scenario ID and version, and repository location or other approved access reference. Identify the version or snapshot to review, such as a commit identifier **if one exists**. Label it `not available` if no commit or approved repository access exists; do not invent one. Describe the approach to review only after access and privacy arrangements are approved. A link by itself may not grant access, and a private-repository invitation must use the later approved process.
+
+### Step 2 — Give the reviewer a route through the work
+
+Create a short table like the one below, replacing examples with your own paths or clearly labelled locations. If material has not been created, say `not created`; if a proposed location does not yet exist, say `planned`. Do not claim a file or repository exists merely because this example names it.
+
+| Evidence | Location or status | What it shows |
+|---|---|---|
+| Problem and scope | `README` or other actual location / `planned` | The fictional user, decision and excluded actions. |
+| Record contract and validation | Actual source, fixture or design location / `planned` | A valid case, missing ID and what checks the input. |
+| AI task and sources | Actual note or code location / `planned` | Source IDs/versions, a supported answer and an uncertainty response. |
+| Integration and evaluation | Actual mock, contract, check log or design location / `planned` | Read boundary, failure, simulated access and expected versus observed checks. |
+| Value and handover | Actual notes or other location / `planned` | Value assumptions, demonstration plan, setup and limitations. |
+| Assistance statement | Actual location / `planned` | How assistance was used and independently inspected. |
+
+A single file can cover several areas. The final format, repository access, accessibility and equivalent alternative arrangements must be approved and disclosed before any formal submission.
+
+### Step 3 — Explain your own work and decisions
+
+In your own words, give a short explanation or annotated walkthrough of:
+
+1. The fictional user, problem, human decision and one prohibited action.
+2. Where one valid record enters, where the contract is checked and what the reviewer sees if an ID is missing.
+3. How the AI-supported task or mock uses supplied guidance and what happens when the evidence does not support an answer.
+4. How the mock integration handles a denied role or unavailable source and why a mock role is not real authentication.
+5. Which checks you expected, which actually ran if any, what you observed, and which remain unrun.
+6. A value hypothesis, an important cost or risk, and the next decision a stakeholder could consider.
+7. Your relevant coding-agent or other assistance, one suggestion you inspected or changed, and something you would improve.
+
+Write plainly; a diagram or annotated code excerpt may help, but neither replaces an explanation. Alternative languages and interfaces may be valid if the common capabilities and boundaries can be reviewed. The assessment is not a test of memorising a preferred stack.
+
+## 4. Prepare a clear evidence and test record
+
+Identify the project version, input, expected outcome, command or method if actually used, observed outcome, and status for each relevant check. The status should make it possible to distinguish at least: **observed**, **simulated**, **predicted/unrun**, and **failed or unresolved**. These labels must not be used to hide an actual failure; record the failure and any subsequent correction separately. A simulated result can also be observed if a simulation was actually run—state both the method and the observation.
+
+Proposed coverage to identify from your existing project:
+
+| Case | What the reviewer should be able to find |
+|---|---|
+| Valid fictional record and missing required field | Expected behaviour and the contract; actual observed output if run, otherwise explicitly unrun. |
+| Supported guidance | The exact source ID/version and a claim limited to what the passage supports. |
+| Unsupported or missing guidance | An uncertainty response or plan; no invented policy or outcome. |
+| Mock role denial or prohibited action | What the simulation permits or denies; a mock role is not proof of real authentication. |
+| Unavailable mock dependency | A clear failure or fallback and the relevant observed or planned behaviour. |
+| Source/citation or safety check | How a reviewer can inspect whether a claim is supported, and what remains uncertain. |
+
+**Illustration only:** For the Technology pack, `T-103` and `TECH-G02` support a suggestion to check whether export is available, not a claim that access is granted. `T-102` has no supplied refund policy. A valid-looking citation does not itself prove that the claim follows from the source. For any other industry, use its own actual records, passages and excluded actions.
+
+Example record: `Missing case ID — expected: invalid; method: not run; observed: none; status: predicted/unrun; reason: no approved environment.` If a check was actually run, record the real version, command and output or a reference to them; never replace an absent observation with an agent's statement that a test passed. Avoid screenshots or logs containing secrets or personal information.
+
+## 5. Assistance, safety and integrity
+
+Coding-agent assistance is consistent with the programme's learning approach. In the proposed submission, describe the type of assistance, the project areas affected and how you inspected or checked the result. Do not imply the learner must have written all code unaided. The exact permitted tools, extent of outside help and assistance rules for formal preparation and the Professional Review remain open and must be disclosed in advance.
+
+Use only the approved fictional case and synthetic material. Do not include real personal, patient, customer or employer information, passwords, API keys, access tokens or confidential documents. Do not contact a real customer, deploy an application, invoke a live service or perform an external action for this exercise. Never make a repository public by assumption. If you discover sensitive data or a potentially unsafe action, stop and use the future approved support process; no current operational route is established by this draft.
+
+Relevant privacy, provider terms, repository location and the Academy's India-only learner-data storage and AI-processing target must be verified before any external processing or formal use. The Academy is not represented as providing a coding agent, GitHub account, sandbox, live service or assessment interface.
+
+## 6. How the submission connects to review
+
+The proposed assigned assessor would inspect the project and relevant recorded Professional Review evidence against FDE-specific standards disclosed in advance. The Professional Review would ask about your actual project and may introduce a relevant hypothetical change, such as an unavailable mock source or a request outside the scenario's authority. You explain your reasoning; a live demonstration is not initially required.
+
+Possible areas for assessment include the problem and authority, technical foundations, agent-assisted work, AI evidence and uncertainty, integration and access, evaluation and safety, and value and handover. These are candidate areas only. Final criteria, how the components combine, evidence sufficiency, feedback, challenge and reassessment arrangements are not yet approved. An AI's output or a coding agent's claim cannot independently award a certificate.
+
+## 7. Proposed preparation checklist
+
+Before any eventual submission, a learner should be able to locate or clearly mark the status of:
+
+- The selected scenario, repository version or approved equivalent access reference and submission guide.
+- The project explanation, fictional fixtures, source references, code or labelled design, and F1–F5 handoff artefacts.
+- A check record separating expected results, actual observations, simulations, failures and unrun work.
+- The value assumptions, demonstration plan or storyboard, handover and assistance statement.
+- Known gaps and questions for the later Professional Review.
+
+The final brief must disclose the approved evidence threshold, permitted assistance, standard, assessment format, accessibility and access arrangements, privacy and recording notice, human assessor role, feedback and challenge/reassessment routes **before** work counts. This draft does not establish a deadline, attempt limit, score, live demonstration or certificate.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Drafted the learner-facing Applied Project submission task for Founder review; formal evidence and release decisions remain open. |
