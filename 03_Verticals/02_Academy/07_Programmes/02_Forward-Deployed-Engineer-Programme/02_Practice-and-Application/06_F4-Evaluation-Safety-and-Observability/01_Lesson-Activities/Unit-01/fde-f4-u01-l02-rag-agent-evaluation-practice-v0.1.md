@@ -1,7 +1,7 @@
 ---
 title: "FDE F4 Practice — Evaluate Retrieval, Answers and Tool Use Separately"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-f4-lesson-practice-tutor-guidance-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/01_Lesson-Activities/Unit-01/fde-f4-u01-l02-rag-agent-evaluation-practice-v0.1.md"
-tags: [academy, fde, f4, lesson-practice, draft]
+tags: [academy, fde, f4, lesson-practice, locked]
 ---
 
 # Evaluate Retrieval, Answers and Tool Use Separately
 
-**Draft for Founder review.** Formative companion to [[fde-m04-u01-l02-rag-and-agent-evaluation-v0.1]] after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F3 practice is approved as authored; F4 remains draft. Reuse notes and checks in the [[fde-f4-evaluation-safety-project-activity-v0.1|F4 project application]], not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Formative companion to [[fde-m04-u01-l02-rag-and-agent-evaluation-v0.1]] after F4 teaching and tutor explanations. Continue the same fictional scenario and project from F1–F3; F1–F4 practice is approved as authored. Reuse notes and checks in the [[fde-f4-evaluation-safety-project-activity-v0.1|F4 project application]], not a separate project. This is not formal assessment, a score, an operational release gate or learner-release approval; workload remains unvalidated.
 
 **Safe working rule:** Use only supplied fictional data and separately labelled test variations. No real personal, patient, customer or employer data, credentials, live services, external calls, deployment or infrastructure changes. Coding-agent, repository and execution access require separate approval and safeguards. If unavailable, write a labelled plan and predictions; do not claim unrun work as observed. Inspect generated changes and never run unexplained commands.
 
@@ -44,3 +44,4 @@ Ask a coding agent to draft a deterministic mock evaluation and explain what is 
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted F4 lesson-practice companion for Founder review. |
 | v0.1 | 2026-11-23 | Updated the F3 practice approval reference; F4 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |

@@ -1,7 +1,7 @@
 ---
 title: "FDE F4 Lesson Practice — Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[fde-f4-evaluation-safety-project-activity-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/03_Tutor-Guidance/fde-f4-lesson-practice-tutor-guidance-v0.1.md"
-tags: [academy, fde, f4, practice, tutor-guidance, draft]
+tags: [academy, fde, f4, practice, tutor-guidance, locked]
 ---
 
 # FDE F4 Lesson Practice — Tutor Guidance
 
-**Draft for Founder review.** These formative patterns accompany the six F4 lesson activities after teaching; the project activity has additional patterns. This is not a fixed script, assessment key, implemented tutor or access control. Folder placement does not enforce separation.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. These formative patterns accompany the six F4 lesson activities after teaching; the project activity has additional patterns. This is not a fixed script, assessment key, implemented tutor or access control. Folder placement does not enforce separation.
 
 ## General approach
 
@@ -66,3 +66,4 @@ Formative support is not certification. Do not process real sensitive data, perf
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted response patterns for all six F4 lesson-practice companions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |
