@@ -18,7 +18,7 @@ persona_routing:
   - supportpod
 related:
   - "[[MindFleet-Academy-Platform-Blueprint]]"
-  - "[[WS2.5_Competitive-Landscape]]"
+  - "[WS2.5_Competitive-Landscape](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS2.5_Competitive-Landscape.md)"
   - "[[MindFleet-Architecture-Rules-v1.0]]"
   - "[[AI-Governance-Framework-v1.0]]"
 vault_path: Quintuple-KB/09_Archive/Superseded-Versions/2026/MindFleet-Academy-Narrative-Doctrine-v1.0-superseded-2026-11-13.md

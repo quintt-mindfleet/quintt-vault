@@ -140,12 +140,12 @@ This is the structural fact that makes Customer Intelligence (Domain 4) and Edu-
 
 ### 2.4 Incoming Hire: Edu OS Researcher (Expanded Scope)
 
-The first researchpod operative is incoming as an Edu OS Researcher with expanded scope. The role is expanded beyond the original Academy-Researcher concept in [[Edu-OS-Reconnaissance-Methodology]] in two ways:
+The first researchpod operative is incoming as an Edu OS Researcher with expanded scope. The role is expanded beyond the original Academy-Researcher concept in [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md) in two ways:
 
 - **Scope extends beyond Academy delivery observation** to active Academy customer-acquisition intelligence (college profiling, decision-maker mapping, state-level landscape).
 - **The role is the operational entry point of the researchpod function** — day-to-day operator across Domains 4 (Customer Intelligence — Academy slice) and 5 (Edu-OS Reconnaissance), with progressive ownership of Standing Index maintenance as the function matures.
 
-The operational separation discipline established in [[Edu-OS-Reconnaissance-Methodology]] §The separation discipline is preserved: the Researcher is not a trainer, not a facilitator, not a SPOC, not part of Academy delivery. That separation is non-negotiable and applies inside the new researchpod function the same way it applied inside the Academy reconnaissance function.
+The operational separation discipline established in [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md) §The separation discipline is preserved: the Researcher is not a trainer, not a facilitator, not a SPOC, not part of Academy delivery. That separation is non-negotiable and applies inside the new researchpod function the same way it applied inside the Academy reconnaissance function.
 
 The Founder retains **canonical research authority** — doctrine, domain scope, output quality standards, and final sign-off on Standing Index content remain L1. The Researcher executes operationally, escalates exception-state, and matures into broader researchpod ownership over a 12–18 month horizon (per §4.3).
 
@@ -153,7 +153,7 @@ The Founder retains **canonical research authority** — doctrine, domain scope,
 
 The Research function at lock date has exactly one canonical artefact in the vault:
 
-- [[Edu-OS-Reconnaissance-Methodology]] — locked v1.0 (May 2026); currently in `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/`; **pending migration** to `06_Research/05_Edu-OS-Reconnaissance/` under canonical researchpod ownership. The methodology is operational regardless of current physical location; migration is a §6 P0 housekeeping item.
+- [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md) — locked v1.0 (May 2026); currently in `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/_system/`; **pending migration** to `06_Research/05_Edu-OS-Reconnaissance/` under canonical researchpod ownership. The methodology is operational regardless of current physical location; migration is a §6 P0 housekeeping item.
 
 What does **not** yet exist:
 
@@ -246,7 +246,7 @@ For each domain below: scope, what is explicitly out of scope, primary consumers
 
 **Primary consumers.** [[masterpod]] (vertical activation assessment per [[Strategy-Blueprint-v1.0]] Domain 2 — researchpod's vertical intelligence is a named input to the vertical activation gate), [[ctopod]] (technical landscape per vertical), [[salespod]] (vertical-specific sales intelligence and customer profiling).
 
-**Current state at lock date.** No Vertical Intelligence Indexes authored. Distribution intelligence held informally; Education intelligence partly captured in [[Edu-OS-Reconnaissance-Methodology]].
+**Current state at lock date.** No Vertical Intelligence Indexes authored. Distribution intelligence held informally; Education intelligence partly captured in [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md).
 
 **Standing Index gate:** one Vertical-Intelligence-Index per active or planned vertical.
 **Trigger:** authored at each vertical activation decision (Distribution Index gated to Distributor OS first commercial customer per §6).
@@ -280,7 +280,7 @@ For each domain below: scope, what is explicitly out of scope, primary consumers
 
 *Vault folder:* `06_Research/05_Edu-OS-Reconnaissance/`
 
-**Scope.** State-level education landscape in India. Government education-OS opportunities. Institutional decision-maker mapping for college acquisition. Academy track intelligence in the field. The reconnaissance discipline is already locked in [[Edu-OS-Reconnaissance-Methodology]] — this domain is the structural home for its continuing execution.
+**Scope.** State-level education landscape in India. Government education-OS opportunities. Institutional decision-maker mapping for college acquisition. Academy track intelligence in the field. The reconnaissance discipline is already locked in [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md) — this domain is the structural home for its continuing execution.
 
 This domain and Domain 4 (Customer Intelligence — college profiling) are the two most operationally urgent domains at lock date given the Academy sales priority described in §2.2.
 
@@ -643,7 +643,7 @@ The canonical registry of Standing Indexes maintained by researchpod. Full regis
 | Market-Intelligence-Index-v1.0 | 1 — Market Intelligence | Monthly | 🟡 Not yet authored | `06_Research/01_Market-Intelligence/` | researchpod |
 | India-AI-Governance-Index-v1.0 | 2 — Regulatory Monitoring | Monthly | 🟡 Not yet authored (most urgent regulatory Index) | `06_Research/02_Regulatory-Monitoring/` | researchpod + legalpod (consumer) |
 | Vertical-Intelligence-Index — Distribution | 3 — Vertical Intelligence | Quarterly (monthly when active) | 🟡 Not yet authored | `06_Research/03_Vertical-Intelligence/` | researchpod |
-| Vertical-Intelligence-Index — Education | 3 — Vertical Intelligence | Quarterly (monthly when active) | 🟡 Not yet authored — partly captured in [[Edu-OS-Reconnaissance-Methodology]] | `06_Research/03_Vertical-Intelligence/` | researchpod |
+| Vertical-Intelligence-Index — Education | 3 — Vertical Intelligence | Quarterly (monthly when active) | 🟡 Not yet authored — partly captured in [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md) | `06_Research/03_Vertical-Intelligence/` | researchpod |
 | College-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Weekly (active Academy sales cycle) | 🟡 P0 — gated to before Academy sales outreach | `06_Research/04_Customer-Intelligence/` | researchpod |
 | Distributor-Customer-Intelligence-Index-v1.0 | 4 — Customer Intelligence | Biweekly (active Distributor OS sales) | 🟡 P1 | `06_Research/04_Customer-Intelligence/` | researchpod |
 | State-Level-Education-Intelligence-Index-v1.0 | 5 — Edu-OS Reconnaissance | Monthly | 🟡 P1 | `06_Research/05_Edu-OS-Reconnaissance/` | researchpod (Edu OS Researcher operationally) |
@@ -664,7 +664,7 @@ Definitions as used at Quintuple. Where a term is already defined in [[Quintuple
 | **Initiative Package** | An on-demand research package produced for a specific commission via the §5.1 Commissioning Protocol. §3B Output Type 3. |
 | **Domain-Led Model** | researchpod's organising principle. Intelligence lives once in its domain folder under `06_Research/`. Consumers retrieve directly or via formatted outputs. No duplication. §1.4. |
 | **Commissioning Protocol** | The Model B + priority tiers + weekly capacity + Founder override mechanism by which other personas route research requests to researchpod. §5.1. |
-| **Edu-OS Reconnaissance** | The methodology and intelligence stream for state-level education landscape and government education-OS opportunities. Domain 5. Existing artefact: [[Edu-OS-Reconnaissance-Methodology]]. |
+| **Edu-OS Reconnaissance** | The methodology and intelligence stream for state-level education landscape and government education-OS opportunities. Domain 5. Existing artefact: [Edu-OS-Reconnaissance-Methodology](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Edu-OS-Reconnaissance-Methodology.md). |
 | **Organisational Learning** | Pattern synthesis across Quintuple's internal operational history. researchpod synthesises patterns from pmopod's retrospective artefacts. Domain 7. |
 | **Pattern Library** | The Standing Index for Domain 7 — Organisational-Pattern-Library-v1.0. Captures cross-function patterns identified from internal retrospectives. |
 | **Intelligence Compounding** | The mechanism by which researchpod's contribution to the C layer of [[I-equals-MC2]] grows over time via Standing Indexes. The structural difference between a research function and an ad-hoc analyst. §1.3, §1.5. |

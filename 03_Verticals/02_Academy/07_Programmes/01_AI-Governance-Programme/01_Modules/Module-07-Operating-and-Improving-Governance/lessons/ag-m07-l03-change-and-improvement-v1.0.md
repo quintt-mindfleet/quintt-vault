@@ -11,7 +11,7 @@ related:
   - "[[ag-m07-module-overview-v1.0]]"
   - "[[ag-m07-l03-internal-guidance-v1.0]]"
   - "[[ag-graduate-capability-map-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-07-Operating-and-Improving-Governance/lessons/ag-m07-l03-change-and-improvement-v1.0.md"
 tags: [academy, ai-governance, governance-operations, lesson, locked]
 ---

@@ -11,7 +11,7 @@ related:
   - "[[ag-graduate-capability-map-v1.0]]"
   - "[[ag-programme-structure-and-learning-path-v1.0]]"
   - "[[ag-m02-module-overview-v1.0]]"
-  - "[[V1.1.1_AI-Risk-Periodic-Table]]"
+  - "[V1.1.1_AI-Risk-Periodic-Table](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V1.1.1_AI-Risk-Periodic-Table.md)"
   - "[[ag-m03-l01-understanding-ai-risk-v1.0]]"
   - "[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]]"
   - "[[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]"
@@ -43,7 +43,7 @@ The programme's **eight-hour module target** and the total 60-hour programme est
 
 ## Quintuple framework and source boundary
 
-[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]] now teaches the **full set of 40 named risks and original identifiers** across all eight categories from the Quintuple [[V1.1.1_AI-Risk-Periodic-Table]], with plain-English explanations and the original five severity labels. This is Quintuple IP, not an external standard; the learner can use the framework to identify relevant risks and investigate them in context.
+[[ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0]] now teaches the **full set of 40 named risks and original identifiers** across all eight categories from the Quintuple [V1.1.1_AI-Risk-Periodic-Table](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V1.1.1_AI-Risk-Periodic-Table.md), with plain-English explanations and the original five severity labels. This is Quintuple IP, not an external standard; the learner can use the framework to identify relevant risks and investigate them in context.
 
 The legacy source also contains severity ranges, a one-cell mapping claim and persona-based ownership assertions. Their application and any change to those locked decisions require controlled review; this approved learner content does not silently supersede them or impose universal scores or owners. Actual severity, likelihood and priority depend on the use case and evidence. The fictional examples are not evidence of Quintuple deployment.
 

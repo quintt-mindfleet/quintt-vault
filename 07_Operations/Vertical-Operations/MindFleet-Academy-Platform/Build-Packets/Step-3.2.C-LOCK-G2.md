@@ -26,10 +26,10 @@ tags: [cowork-packet, build-governance, g2, governance-cycle, lock, step-3.2.c]
 
 ```
 OLD:
-**Internal wikilink:** `[[G2_Quintuple-Governance-Cycle]]` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md`
+**Internal wikilink:** `[G2_Quintuple-Governance-Cycle](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md)` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md`
 
 NEW:
-**Internal wikilink:** `[[G2_Quintuple-Governance-Cycle-Canon]]` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md`
+**Internal wikilink:** `[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)` → canonical source: `04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md`
 ```
 
 **Rationale:** The canon file was split from the source (`G2_Quintuple-Governance-Cycle.md`) and given the `-Canon` suffix at creation. §8 retained the old filename and wikilink — a broken self-reference. The canonical file is `G2_Quintuple-Governance-Cycle-Canon.md`.
@@ -87,8 +87,8 @@ doctrine. Founder solo-approved; Mano co-review deferred. | Founder via Cowork
 | `version: v1.0` | ✅ CONFIRMED |
 | `locked_date: 2026-06-02` | ✅ CONFIRMED |
 | `tags` includes `locked` | ✅ CONFIRMED |
-| FIX-1: old `[[G2_Quintuple-Governance-Cycle]]` wikilink count | ✅ 0 (absent) |
-| FIX-1: new `[[G2_Quintuple-Governance-Cycle-Canon]]` present | ✅ CONFIRMED |
+| FIX-1: old `[G2_Quintuple-Governance-Cycle](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle.md)` wikilink count | ✅ 0 (absent) |
+| FIX-1: new `[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)` present | ✅ CONFIRMED |
 | FIX-2: `v1.0 locked · 2026-06-02` in body | ✅ CONFIRMED |
 | FIX-2: old `v0.1 draft · 2026-05-31` absent | ✅ CONFIRMED |
 | Reconciliation note INTACT | ✅ CONFIRMED |

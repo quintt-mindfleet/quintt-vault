@@ -11,7 +11,7 @@ related:
   - "[[ag-m03-module-overview-v1.0]]"
   - "[[ag-m03-l01-understanding-ai-risk-v1.0]]"
   - "[[ag-m03-l03-risk-treatment-and-residual-risk-v1.0]]"
-  - "[[V1.1.1_AI-Risk-Periodic-Table]]"
+  - "[V1.1.1_AI-Risk-Periodic-Table](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V1.1.1_AI-Risk-Periodic-Table.md)"
   - "[[academy-lesson-and-tutor-delivery-decision-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/01_Modules/Module-03-AI-Risk-Literacy/lessons/ag-m03-l02-identifying-and-prioritising-ai-risks-v1.0.md"
 tags: [academy, ai-governance, lesson, risk-literacy, locked]

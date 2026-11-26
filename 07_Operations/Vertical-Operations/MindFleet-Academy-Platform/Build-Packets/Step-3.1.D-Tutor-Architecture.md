@@ -12,8 +12,8 @@ related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
-  - "[[V3.1.1_Eight-Pillars-of-Data-Governance]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
+  - "[V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md)"
   - "[[Cowork-Operating-Protocol-v1.0]]"
   - "[[Step-3.1.C-LOCK-Corpus-Boundary]]"
 vault_path: Quintuple-KB/07_Operations/Cowork-Packets/Step-3.1.D-Tutor-Architecture.md
@@ -152,7 +152,7 @@ The following verbatim definitions are reproduced here for gate-review faithfuln
 
 ### Quintuple Governance Cycle™ — Verbatim Definition
 
-Source: [[G2_Quintuple-Governance-Cycle-Canon]] §2 (chapter_id: 2.4.3, agent_scope: tutor)
+Source: [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2 (chapter_id: 2.4.3, agent_scope: tutor)
 
 > "The Quintuple Governance Cycle™ is the five-stage continuous architecture that governs every action performed by a Governance-First AI system. The five stages are: Draft / Approve / Execute & Monitor / Audit / Learn. The cycle closes onto itself — Learn feeds the next Draft — producing a continuous loop visualised as a Möbius strip."
 
@@ -166,7 +166,7 @@ LCM mapping (G2): Stage 1 Draft → Brain; Stage 2 Approve → Brain + Governanc
 
 ### Quintuple Eight Pillars of Data Governance™ — Verbatim Definition
 
-Source: [[V3.1.1_Eight-Pillars-of-Data-Governance]] §2 (agent_scope: tutor)
+Source: [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) §2 (agent_scope: tutor)
 
 > "The Quintuple Eight Pillars of Data Governance™ is an architectural framework defining eight operationally distinct pillars that together govern enterprise data for AI-first organisations. Each pillar is independently necessary; together they are jointly sufficient for data governance in an Autonomous Enterprise context."
 

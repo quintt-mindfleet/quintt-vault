@@ -16,7 +16,7 @@ related:
   - "[[Operations-and-PMO-Blueprint-v1.0]]"
   - "[[Platform-Architecture-ADR-v1.0]]"
   - "[[AI-ML-Infrastructure-Architecture-v1.0]]"
-  - "[[Chapter-Authoring-Standard-v1.2]]"
+  - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
   - "[[Cowork-Operating-Protocol-v1.0]]"
 vault_path: Quintuple-KB/07_Operations/Recon-Reports/Step-3.0-Platform-Recon-2026-06-01.md
 tags: [recon-report, step-3-0, platform-build, mindfleet-academy-platform, read-only-audit]

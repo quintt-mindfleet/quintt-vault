@@ -1,7 +1,7 @@
 ---
 title: "AG Faculty Qualification Programme — Learning Programme Overview"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,12 +13,14 @@ related:
   - "[[ag-fqp-supervised-qualification-blueprint-v0.1]]"
   - "[[ag-fqp-integrated-application-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/ag-fqp-programme-overview-v0.1.md"
-tags: [academy, faculty-development, programme-overview, draft]
+tags: [academy, faculty-development, programme-overview, locked]
 ---
 
 # AG Faculty Qualification Programme — Learning Programme Overview
 
-**Draft written programme for Founder review.** This AG-specific FQP follows learning the actual AI Governance programme. It prepares faculty, assessors or both; it does not replace AG subject learning or establish a stand-alone crash-course qualification. The Founder-approved blueprints define the direction. The eight revised written lessons are Founder-approved and locked; practice is Founder-approved and locked; no certificate, formal assessment, live learner demonstration, external processing or product implementation is authorised here.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved programme overview.** This AG-specific FQP follows learning the actual AI Governance programme. It prepares faculty, assessors or both; it does not replace AG subject learning or establish a stand-alone crash-course qualification. The Founder-approved blueprints define the direction. The eight revised written lessons are Founder-approved and locked; practice is Founder-approved and locked; no certificate, formal assessment, live learner demonstration, external processing or product implementation is authorised here.
 
 ## Learning path
 
@@ -57,3 +59,4 @@ The approved written lessons are not audio-generation scripts. Following the app
 | v0.1 | 2026-11-23 | Recorded approved mindset direction, revised lesson sequence and hold on prematurely drafted applications and tutor guidance. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of written lessons and linked revised practice drafts for separate review. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the FQP practice set, teaching guidance and activity-specific context register; learner release remains separate. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

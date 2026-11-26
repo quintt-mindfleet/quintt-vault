@@ -1,7 +1,7 @@
 ---
 title: "AI Governance Programme — Graduate Capability Map"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -20,13 +20,17 @@ related:
   - "[[academy-tutor-architecture-v1.0]]"
   - "[[academy-authorization-architecture-v1.0]]"
   - "[[curriculum-source-map-v1.0]]"
-  - "[[WS-T1-DT-00_Master-Programme-Architecture]]"
-  - "[[WS-T2-DT-00_Master-Programme-Architecture]]"
+  - "[WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md)"
+  - "[WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md)"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-graduate-capability-map-v1.0.md"
-tags: [academy, ai-governance, graduate-capabilities, curriculum-design, draft]
+tags: [academy, ai-governance, graduate-capabilities, curriculum-design, locked]
 ---
 
 # AI Governance Programme — Graduate Capability Map
+
+**Archive removal notice:** At the Founder’s direction the AG legacy holding files were removed after the quality check. Any `Archive/Legacy-Reference/` paths or prior relocation instructions below are historical, not live file locations; prior versions can be inspected in Git at commit `4e786558b5e1d29dffc6678eef5246649f8d1349`. Removal does not by itself settle any separate cross-vertical doctrine or operational decision.
+
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
 ## 1. Purpose, direction and status
 
@@ -213,3 +217,4 @@ Legacy source files were physically relocated into `Archive/Legacy-Reference/` f
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft translates Founder graduate direction into proposed observable capabilities, evidence, programme mapping, internal-IP boundaries and review dependencies. |
 | v1.0 | 2026-11-23 | Updated architecture review status after Founder approval; programme-specific open decisions remain unresolved. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

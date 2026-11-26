@@ -17,7 +17,7 @@ tags:
   - comparative
 related:
   - "[[00_Source-Research-Register]]"
-  - "[[V2.5.1_Frontier-AI-Vendor-Governance-Canon]]"
+  - "[V2.5.1_Frontier-AI-Vendor-Governance-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/02_Canon-Layer-A/V2.5.1_Frontier-AI-Vendor-Governance-Canon.md)"
 ---
 
 # CC-022 — Comparative Governance Approaches of Frontier AI Vendors: A Verified, Primary-Source Evidence Report

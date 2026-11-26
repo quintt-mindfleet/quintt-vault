@@ -17,10 +17,10 @@ related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[8-Layer-Architecture]]"
   - "[[AI-Governance-Framework-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
-  - "[[V3.1.1_Eight-Pillars-of-Data-Governance]]"
-  - "[[G1_Quintuple-Persona-Mesh-Architecture-Canon]]"
-  - "[[G3_Quintuple-Protocol-Stack-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
+  - "[V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md)"
+  - "[G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md)"
+  - "[G3_Quintuple-Protocol-Stack-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack-Canon.md)"
   - "[[Observability-and-Audit-Infrastructure-v1.0]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[Step-3.0-Recon-Academy-Platform]]"
@@ -75,7 +75,7 @@ This document is the authoritative architectural specification for the MindFleet
 
 The MindFleet Academy Tutor is a **Layer A** product persona — a B2C, student-facing AI designed to teach the MindFleet curriculum through governed, grounded dialogue.
 
-The Tutor is **not** one of the thirteen MFQ executive AI personas defined in the [[G1_Quintuple-Persona-Mesh-Architecture-Canon]]. Those thirteen personas are all Layer B (internal MFQ), operating under the Quintuple Persona Mesh Architecture™ as the executive intelligence of Quintuple's own AI OS. The Tutor operates in Layer A as a product delivered to enrolled students. These are architecturally distinct: different layer, different consumer, different corpus (C3 vs. C1/C2), different governance surface.
+The Tutor is **not** one of the thirteen MFQ executive AI personas defined in the [G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md). Those thirteen personas are all Layer B (internal MFQ), operating under the Quintuple Persona Mesh Architecture™ as the executive intelligence of Quintuple's own AI OS. The Tutor operates in Layer A as a product delivered to enrolled students. These are architecturally distinct: different layer, different consumer, different corpus (C3 vs. C1/C2), different governance surface.
 
 **Tutor Persona Charter (v1 — inline definition):**
 
@@ -94,7 +94,7 @@ The Tutor is **not** one of the thirteen MFQ executive AI personas defined in th
 
 **FLAG — Persona Charter File: RESOLVED (AG):** Inline §3.1 charter sufficient for v1; no standalone `04_Personas/` charter required.
 
-**TAP constraint:** Per the Quintuple Protocol Stack™ ([[G3_Quintuple-Protocol-Stack-Canon]]), TAP (Tool Abstraction Protocol) governs all tool invocations with runtime safety wrappers. The Tutor's v1 TAP profile is: **read-only.** Retrieval from C3 and audit log writes are the only permitted operations. No other tool actions are instantiated in v1. Agentic capability is a future version decision requiring its own ADR before implementation.
+**TAP constraint:** Per the Quintuple Protocol Stack™ ([G3_Quintuple-Protocol-Stack-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack-Canon.md)), TAP (Tool Abstraction Protocol) governs all tool invocations with runtime safety wrappers. The Tutor's v1 TAP profile is: **read-only.** Retrieval from C3 and audit log writes are the only permitted operations. No other tool actions are instantiated in v1. Agentic capability is a future version decision requiring its own ADR before implementation.
 
 ### 3.2 LCM Decomposition (D3)
 
@@ -125,7 +125,7 @@ The Tutor does not use Layer 6 (Execution / Hands in the operational sense) in v
 
 #### Governance Cycle — Per-Turn Mapping
 
-The Quintuple Governance Cycle™ is defined (verbatim, [[G2_Quintuple-Governance-Cycle-Canon]] §2):
+The Quintuple Governance Cycle™ is defined (verbatim, [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2):
 
 > "The Quintuple Governance Cycle™ is the five-stage continuous architecture that governs every action performed by a Governance-First AI system. The five stages are: Draft / Approve / Execute & Monitor / Audit / Learn. The cycle closes onto itself — Learn feeds the next Draft — producing a continuous loop visualised as a Möbius strip."
 
@@ -143,7 +143,7 @@ At the micro-level (G2 §5 fractal property), "a single tool call... flows throu
 
 #### 8 Pillars of Data Governance™ Embodiment
 
-The Eight Pillars are defined (verbatim, [[V3.1.1_Eight-Pillars-of-Data-Governance]] §2):
+The Eight Pillars are defined (verbatim, [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) §2):
 
 > "The Quintuple Eight Pillars of Data Governance™ is an architectural framework defining eight operationally distinct pillars that together govern enterprise data for AI-first organisations. Each pillar is independently necessary; together they are jointly sufficient for data governance in an Autonomous Enterprise context."
 
@@ -236,17 +236,17 @@ All claims in this document are grounded in the following sources. Every row mus
 
 | # | Claim | Source | Verbatim grounded |
 |---|---|---|---|
-| 1 | Tutor is Layer A (product-facing, B2C); distinct from 13 MFQ Layer B persona pods | [[G1_Quintuple-Persona-Mesh-Architecture-Canon]] | Yes — G1 defines "thirteen executive AI personas operating as a unified cognitive mesh" (all Layer B / internal MFQ); Tutor is not enumerated among them |
+| 1 | Tutor is Layer A (product-facing, B2C); distinct from 13 MFQ Layer B persona pods | [G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md) | Yes — G1 defines "thirteen executive AI personas operating as a unified cognitive mesh" (all Layer B / internal MFQ); Tutor is not enumerated among them |
 | 2 | LCM: Brain (Reasoning, Planning, Analysis, Decision, Memory) / Eyes (Data ingestion, monitoring, signal detection, context building, anomaly detection) / Hands (Action triggering, external system integration, output generation, workflow execution, feedback loop) | [[LCM-Architecture]] | Yes — verbatim LCM component definitions |
 | 3 | "An LLM is a component inside an LCM. The Brain uses LLMs as its reasoning engine." | [[LCM-Architecture]] | Yes — verbatim quote |
 | 4 | Brain = LiteLLM gateway → AWS Bedrock (Claude 3.5 Sonnet / Claude 3 Haiku); dual-model strategy | [[Academy-Platform-ADR-P001-Inference-Model-Portability-v1.0]] D1 | Yes — P-001 Decision: LiteLLM gateway as mandatory abstraction layer; Bedrock with dual-model |
 | 5 | Eyes = C3 pgvector + HNSW + nomic-embed-text-v1.5 + `agent_scope: tutor` gate (fail-closed at index-build) | [[Academy-Platform-ADR-P002-Vector-Store-v1.0]] + [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]] | Yes — P-002 Decision: pgvector + HNSW + nomic-embed-text-v1.5; Corpus-Boundary: INDEX IF agent_scope == "tutor" |
 | 6 | Hands = audit logging ONLY (v1 read-only; deliberate constraint, not a gap) | [[AI-Governance-Framework-v1.0]] Rule 1; [[Observability-and-Audit-Infrastructure-v1.0]] | Yes — AGF Rule 1 mandates immutable audit log as hard stop; Hands scope bounded here as v1 deliberate constraint |
-| 7 | Governance Cycle: 5-stage (Draft / Approve / Execute & Monitor / Audit / Learn); Möbius closure; fractal property (single query flows through all 5 stages in milliseconds) | [[G2_Quintuple-Governance-Cycle-Canon]] §2, §5 | Yes — verbatim definition and §5 fractal property quoted in §3.3 |
-| 8 | "The system cannot act without watching itself act." (Stage 3 property) | [[G2_Quintuple-Governance-Cycle-Canon]] Stage 3 | Yes — verbatim G2 Stage 3 property |
-| 9 | 8 Pillars: 8 operationally distinct pillars; each independently necessary; jointly sufficient for data governance in Autonomous Enterprise context | [[V3.1.1_Eight-Pillars-of-Data-Governance]] §2 | Yes — verbatim definition cited in §3.3 |
-| 10 | P1 Data Catalog & Discovery; P2 Data Lineage & Provenance; P3 Data Quality & Validation; P4 Data Security & Privacy; P5 Data Access & Authorization; P6 Metadata Management; P7 Data Lifecycle & Retention; P8 Data Compliance & Audit | [[V3.1.1_Eight-Pillars-of-Data-Governance]] §3 | Yes — P1–P8 names used exactly as defined in V3.1.1 |
-| 11 | TAP (Tool Abstraction Protocol) governs tool invocations with runtime safety wrappers | [[G3_Quintuple-Protocol-Stack-Canon]] | Yes — G3: Tool Governance class; TAP governs tool invocation with runtime safety wrappers |
+| 7 | Governance Cycle: 5-stage (Draft / Approve / Execute & Monitor / Audit / Learn); Möbius closure; fractal property (single query flows through all 5 stages in milliseconds) | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2, §5 | Yes — verbatim definition and §5 fractal property quoted in §3.3 |
+| 8 | "The system cannot act without watching itself act." (Stage 3 property) | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) Stage 3 | Yes — verbatim G2 Stage 3 property |
+| 9 | 8 Pillars: 8 operationally distinct pillars; each independently necessary; jointly sufficient for data governance in Autonomous Enterprise context | [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) §2 | Yes — verbatim definition cited in §3.3 |
+| 10 | P1 Data Catalog & Discovery; P2 Data Lineage & Provenance; P3 Data Quality & Validation; P4 Data Security & Privacy; P5 Data Access & Authorization; P6 Metadata Management; P7 Data Lifecycle & Retention; P8 Data Compliance & Audit | [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) §3 | Yes — P1–P8 names used exactly as defined in V3.1.1 |
+| 11 | TAP (Tool Abstraction Protocol) governs tool invocations with runtime safety wrappers | [G3_Quintuple-Protocol-Stack-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack-Canon.md) | Yes — G3: Tool Governance class; TAP governs tool invocation with runtime safety wrappers |
 | 12 | AGF Rule 5 verbatim: "Every AI persona output that contains a non-trivial claim... must cite its source." | [[AI-Governance-Framework-v1.0]] Rule 5 | Yes — verbatim |
 | 13 | AGF Rule 1 hard stop: "Audit-write failure is itself a Rule-1 hard stop — a state-modifying action that cannot be logged does not execute." | [[Observability-and-Audit-Infrastructure-v1.0]] | Yes — verbatim |
 | 14 | Layer 8 Governance: "Oversight, compliance, audit trail, access control, decision logging, explainability." | [[8-Layer-Architecture]] Layer 8 | Yes — verbatim Layer 8 definition |

@@ -14,7 +14,7 @@ persona_routing:
 parent_document:
   - "[[Academy-Platform-Master-KB-v1.0]]"
 related:
-  - "[[Chapter-Authoring-Standard-v1.2]]"
+  - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[AI-ML-Infrastructure-Architecture-v1.0]]"
   - "[[Academy-Platform-ADR-P002-Vector-Store-v1.0]]"

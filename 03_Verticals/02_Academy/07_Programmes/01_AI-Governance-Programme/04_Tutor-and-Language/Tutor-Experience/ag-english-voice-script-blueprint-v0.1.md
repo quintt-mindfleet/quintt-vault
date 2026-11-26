@@ -1,7 +1,7 @@
 ---
 title: "AG English Voice Tutor Script Blueprint — Edge-TTS Copy-and-Paste"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,14 +14,16 @@ related:
   - "[[ag-tutor-persona-and-modular-script-proposal-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-english-voice-script-blueprint-v0.1.md"
-tags: [academy, voice-tutor, english, edge-tts, script-blueprint, draft]
+tags: [academy, voice-tutor, english, edge-tts, script-blueprint, locked]
 ---
 
 # AG English Voice Tutor Script Blueprint — Edge-TTS Copy-and-Paste
 
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
 ## 1. Purpose and status
 
-**Draft for Founder review; not a production instruction or approved script.** Define an English voice-tutor script that can be copied, segment by segment, into the Founder's chosen Edge-TTS website without manual rewriting. Voice preference: **English–India–NeerjaExpressive** first; **English–India–Neerja** second. The Founder has clarified that the supplied normalization protocol comes from actual listening tests of legacy scripts. The specific voice, settings and term-by-term outcomes for those tests have not been supplied, so do not assume every rule was tested on both preferred voices or approved for all future content. See [[ag-edge-tts-voice-research-and-validation-v0.1]] for evidence, limitations and a listening protocol.
+**Founder-approved blueprint; not a production instruction or an audio-release approval.** Define an English voice-tutor script that can be copied, segment by segment, into the Founder's chosen Edge-TTS website without manual rewriting. Voice preference: **English–India–NeerjaExpressive** first; **English–India–Neerja** second. The Founder has clarified that the supplied normalization protocol comes from actual listening tests of legacy scripts. The specific voice, settings and term-by-term outcomes for those tests have not been supplied, so do not assume every rule was tested on both preferred voices or approved for all future content. See [[ag-edge-tts-voice-research-and-validation-v0.1]] for evidence, limitations and a listening protocol.
 
 The revised [[ag-m01-l01-english-master-script-v0.1]] contains core and branch teaching scripts for Founder review, not production-approved audio. The Founder has authorised this lesson script revision; audio generation, external processing and tooling remain unauthorised.
 
@@ -51,7 +53,7 @@ The Human-Voice standard is a useful editorial lens for natural, accurate langua
 
 ## 4. Acoustic normalization: Founder-tested legacy working baseline
 
-The Founder confirmed that the supplied acoustic-normalization protocol records actual listening-test feedback and rules developed for the legacy scripts. Use it as the **practical starting baseline** when drafting the new English scripts, not merely a hypothetical test list: expand or space intended initialisms, use established pronunciation workarounds where needed, express symbols and code as meaning-preserving speech, and write amounts in words. In particular, the Founder observed IRDAI being spoken as a word, JSON needing a different form, code blocks being skipped, and symbols omitted; the supplied protocol identifies `J SON` as a useful workaround. The exact voice, input, settings and individual test outcomes were not supplied. Do not infer that each suggested spelling was independently verified on both chosen voices. Pronunciation can change with sentence, voice and service; retain the canonical written form and listen to actual production segments. The blueprint remains draft for Founder review.
+The Founder confirmed that the supplied acoustic-normalization protocol records actual listening-test feedback and rules developed for the legacy scripts. Use it as the **practical starting baseline** when drafting the new English scripts, not merely a hypothetical test list: expand or space intended initialisms, use established pronunciation workarounds where needed, express symbols and code as meaning-preserving speech, and write amounts in words. In particular, the Founder observed IRDAI being spoken as a word, JSON needing a different form, code blocks being skipped, and symbols omitted; the supplied protocol identifies `J SON` as a useful workaround. The exact voice, input, settings and individual test outcomes were not supplied. Do not infer that each suggested spelling was independently verified on both chosen voices. Pronunciation can change with sentence, voice and service; retain the canonical written form and listen to actual production segments. The blueprint is Founder-approved; production listening and approval remain separate.
 
 | Written source | Intended meaning in speech | Founder’s legacy baseline or alternative | Usage / remaining review |
 |---|---|---|---|
@@ -119,3 +121,4 @@ Tamil, Hindi, Kannada, Malayalam, Telugu and other regional variants require sep
 | v0.1 | 2026-11-23 | Corrected evidence status: the supplied normalization protocol is Founder listening-test feedback and a legacy working baseline; exact voice-specific results remain unspecified. |
 | v0.1 | 2026-11-23 | Added Founder-directed mandatory per-lesson explanation, analogy and example scripts, reusable choice cue and mapped optional branch-and-return model. |
 | v0.1 | 2026-11-23 | Founder clarified: author core and branch scripts and their content map now; defer all common cue identification, drafting and mapping until AG and FDE scripts are complete. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

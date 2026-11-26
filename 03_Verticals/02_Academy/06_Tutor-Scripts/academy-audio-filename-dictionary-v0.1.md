@@ -1,7 +1,7 @@
 ---
 title: "Academy Voice Tutor — Audio Filename Dictionary"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -11,12 +11,12 @@ related:
   - "[[ag-english-voice-script-blueprint-v0.1]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/academy-audio-filename-dictionary-v0.1.md"
-tags: [academy, tutor, audio-naming, draft]
+tags: [academy, tutor, audio-naming, locked]
 ---
 
 # Academy Voice Tutor — Audio Filename Dictionary
 
-**Draft proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. FQP approval varies by lesson. All 25 AG scripts and FQP M01 L01 have been Founder-approved; seven FQP scripts remain drafts.
+**Founder-approved filename dictionary; proposed names only; no audio files have been created or approved for production.** This is a naming and inventory aid, not a storage schema, production authorisation or evidence of approved voice, rights or processing geography. Founder review, exact script approval, provider/rights/geography checks and audio-production authorisation remain separate. Approval of an AG script is not audio approval. All 25 AG and eight FQP English scripts have been Founder-approved.
 
 ## Naming convention
 
@@ -563,7 +563,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m01-l02-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -583,7 +583,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m02-l01-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -603,7 +603,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m02-l02-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -623,7 +623,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m03-l01-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -643,7 +643,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m03-l02-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -663,7 +663,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m04-l01-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -683,7 +683,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ### [[ag-fqp-m04-l02-english-master-script-v0.1]]
 
-**Status:** Draft script; audio not authorised.
+**Status:** Locked script; audio not authorised.
 
 | Script heading | Proposed audio filename |
 |---|---|
@@ -712,3 +712,4 @@ FDE programme scripts and common cues are not yet authored under this current st
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial draft mapping for existing AG and first FQP English script payloads; future FQP slugs reserved, FDE and common cues deferred. |
 | v0.1 | 2026-11-23 | Added the seven newly drafted FQP scripts and recorded script approvals; FDE and common cues remain deferred. |
+| v0.1 | 2026-11-23 | Founder approved the AG and FQP scripts and this index or dictionary; production and release remain separate. |

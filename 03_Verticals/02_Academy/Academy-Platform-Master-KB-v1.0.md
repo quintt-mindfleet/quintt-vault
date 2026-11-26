@@ -20,11 +20,11 @@ related:
   - "[[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]"
   - "[[Academy-Platform-System-Architecture-v1.0]]"
   - "[[Academy-Platform-Tutor-Architecture-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
-  - "[[G1_Quintuple-Persona-Mesh-Architecture-Canon]]"
-  - "[[G3_Quintuple-Protocol-Stack-Canon]]"
-  - "[[V3.1.1_Eight-Pillars-of-Data-Governance]]"
-  - "[[G0_Quintuple-AI-Governance-Framework-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
+  - "[G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md)"
+  - "[G3_Quintuple-Protocol-Stack-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack-Canon.md)"
+  - "[V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md)"
+  - "[G0_Quintuple-AI-Governance-Framework-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G0_Quintuple-AI-Governance-Framework-Canon.md)"
   - "[[8-Layer-Architecture]]"
   - "[[LCM-Architecture]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
@@ -158,13 +158,13 @@ The Tutor grounds on, and pedagogically embodies, the following canonical framew
 
 | Framework | Chapter | Canon file | Version | Status | Embodiment in Tutor |
 |---|---|---|---|---|---|
-| **Quintuple Governance Cycle™** | 2.4.3 | [[G2_Quintuple-Governance-Cycle-Canon]] | v1.0 | **locked** | Per-turn Governance Cycle runtime: every student query flows through all 5 stages (Draft → Approve → Execute & Monitor → Audit → Learn) in milliseconds |
+| **Quintuple Governance Cycle™** | 2.4.3 | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) | v1.0 | **locked** | Per-turn Governance Cycle runtime: every student query flows through all 5 stages (Draft → Approve → Execute & Monitor → Audit → Learn) in milliseconds |
 | **Quintuple 8-Layer Architecture™** | — | [[8-Layer-Architecture]] | v1.0 | **locked** | Platform architecture instantiates Layers 2, 3, 4, 5, 6, 8; Layer 7 (Coordination) deferred to Phase 2 |
 | **LCM Architecture** | — | [[LCM-Architecture]] | v1.0 | **locked** | Tutor Brain (Claude via Bedrock), Eyes (pgvector retrieval), Hands (response generation + citation) map to the 3 LCM layers |
-| **Quintuple AI Governance Framework** | 2.4.1 | [[G0_Quintuple-AI-Governance-Framework-Canon]] | v0.1 | draft — stabilisation tracked | AGF Rules 1 (hard stop) and 5 (citation) govern the Tutor's abstention and grounding contracts |
-| **Quintuple Persona Mesh Architecture™** | 2.4.5 | [[G1_Quintuple-Persona-Mesh-Architecture-Canon]] | v0.1 | draft — stabilisation tracked | Tutor is a Layer A product persona; TAP constraint applies (Tutor operates within TAP — no direct external API calls) |
-| **Quintuple Protocol Stack™** | 2.4.4 | [[G3_Quintuple-Protocol-Stack-Canon]] | v0.1 | draft — stabilisation tracked | AGORA approval thresholds referenced in Tutor per-turn Approve stage (Stage 2); TAP runtime safety wrappers |
-| **8 Pillars of Data Governance™** | 3.1.1 | [[V3.1.1_Eight-Pillars-of-Data-Governance]] | v1.0 | draft (tier1-chapter convention) — stabilisation tracked | Tutor instantiates all 8 Pillars operationally; P2 (lineage), P3 (quality), P4 (security), P5 (access), P8 (compliance & audit) active per-turn; P1 + P6 at corpus-build; P7 at lifecycle scale |
+| **Quintuple AI Governance Framework** | 2.4.1 | [G0_Quintuple-AI-Governance-Framework-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G0_Quintuple-AI-Governance-Framework-Canon.md) | v0.1 | draft — stabilisation tracked | AGF Rules 1 (hard stop) and 5 (citation) govern the Tutor's abstention and grounding contracts |
+| **Quintuple Persona Mesh Architecture™** | 2.4.5 | [G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md) | v0.1 | draft — stabilisation tracked | Tutor is a Layer A product persona; TAP constraint applies (Tutor operates within TAP — no direct external API calls) |
+| **Quintuple Protocol Stack™** | 2.4.4 | [G3_Quintuple-Protocol-Stack-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G3_Quintuple-Protocol-Stack-Canon.md) | v0.1 | draft — stabilisation tracked | AGORA approval thresholds referenced in Tutor per-turn Approve stage (Stage 2); TAP runtime safety wrappers |
+| **8 Pillars of Data Governance™** | 3.1.1 | [V3.1.1_Eight-Pillars-of-Data-Governance](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Foundational-Frameworks/V3.1.1_Eight-Pillars-of-Data-Governance.md) | v1.0 | draft (tier1-chapter convention) — stabilisation tracked | Tutor instantiates all 8 Pillars operationally; P2 (lineage), P3 (quality), P4 (security), P5 (access), P8 (compliance & audit) active per-turn; P1 + P6 at corpus-build; P7 at lifecycle scale |
 
 **Canon stabilisation note:** G2 is the first Priority-1 canon chapter to reach locked status (2026-06-02). G1, G3, G0, and V3.1.1 remain in draft; the Tutor architecture is grounded on their content as-authored. Lock gates for those chapters are tracked in the Programme Charter. The Tutor build does not wait on canon locks — the architecture is defined; content is stable for implementation purposes.
 

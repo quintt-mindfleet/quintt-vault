@@ -12,7 +12,7 @@ related:
   - "[[ag-m01-l03-english-master-script-register-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/AG/EN/Approved-Scripts/Module-01-AI-as-an-Organisational-System/ag-m01-l03-english-master-script-v0.1.md"
-tags: [academy, tutor, english, master-script, draft]
+tags: [academy, tutor, english, master-script, locked]
 ---
 
 # AG M01-L03 — Understanding an A I Use Case: English Master Tutor Script

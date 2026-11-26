@@ -14,7 +14,7 @@ tags:
   - audit
 related:
   - "[[Vault-Index-v1.0]]"
-  - "[[Academy-Vault-Completion-Register-v1.0]]"
+  - "[Academy-Vault-Completion-Register-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Academy-Vault-Completion-Register-v1.0.md)"
   - "[[00_Source-Research-Register]]"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "AG M06-L02 — English Master Script Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,14 @@ related:
   - "[[ag-m06-l02-english-master-script-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Script-Registers/Module-06-Standards-Law-and-Regulatory-Context/ag-m06-l02-english-master-script-register-v0.1.md"
-tags: [academy, tutor, english, internal-register, draft]
+tags: [academy, tutor, english, internal-register, locked]
 ---
 
 # AG M06-L02 — English Master Script Register
 
-**Internal draft.** Approved written lesson: [[ag-m06-l02-indian-context-v1.0]]. Spoken payloads: [[ag-m06-l02-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. The Founder approved the script; this internal mapping remains draft and no audio is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
+
+**Founder-approved internal guidance.** Approved written lesson: [[ag-m06-l02-indian-context-v1.0]]. Spoken payloads: [[ag-m06-l02-english-master-script-v0.1]]. This register is not spoken text or part of the script-only handoff. The Founder approved both script and internal mapping; no audio is authorised. **Module 6 release gate:** current authoritative source, commencement and applicability checks and qualified legal review are required before production or learner release; the written lesson approval does not satisfy that gate.
 
 ## Core mapping
 
@@ -50,3 +52,4 @@ Branches extend, not replace, core teaching. Review each branch with its entry a
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial core-to-lesson and optional branch mapping for Founder review. |
 | v0.1 | 2026-11-23 | Recorded Founder approval of the script; mapping and production gates remain separate. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

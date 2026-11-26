@@ -1,7 +1,7 @@
 ---
 title: "AG Redesign and Legacy Archive — Quality Check"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,10 +14,14 @@ related:
   - "[[ag-m07-l03-change-and-improvement-v1.0]]"
   - "[[academy-tutor-scripts-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-redesign-and-archive-quality-check-v0.1.md"
-tags: [academy, ai-governance, quality-review, legacy-reference, draft]
+tags: [academy, ai-governance, quality-review, legacy-reference, locked]
 ---
 
 # AG Redesign and Legacy Archive — Quality Check
+
+**Subsequent Founder decision:** After reviewing these findings, the Founder approved the redesigned AG material and directed removal of the AG legacy holding files. The findings, inventory and earlier recommendation below document the check before that decision; they are not a description of the current folder. Prior source versions are in Git at commit `4e786558b5e1d29dffc6678eef5246649f8d1349`. Cross-vertical doctrine, operational assessment and learner-release gates are not automatically resolved by deletion.
+
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
 ## Decision summary
 
@@ -27,7 +31,7 @@ The review concerns `03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Prog
 
 ## Scope and evidence limits
 
-Checked current file inventory and status, coverage counts, draft/locked indicators, empty assessment directories, risk identifiers, wiki references to archive basenames, explicit archive-path references, and representative source, learning and assessor documents. Checked local workspace contents only. This is **not** a line-by-line instructional, legal, rights, accessibility or per-file legacy disposition audit; no independent review, learner testing, runtime audit, GitHub/external system check or audio listening is claimed. Counts reflect the checkout at review time, not deployment or all possible unindexed references. Further review may reveal dependencies that basename matching misses.
+Checked current file inventory and status, coverage counts, draft/locked indicators, empty assessment directories, risk identifiers, wiki references to archive basenames, explicit archive-path references, and representative source, learning and assessor documents. A later corrected scan found additional dotted-name references; the per-file outside-link counts below are from the initial scan and may undercount them. Checked local workspace contents only. This is **not** a line-by-line instructional, legal, rights, accessibility or per-file legacy disposition audit; no independent review, learner testing, runtime audit, GitHub/external system check or audio listening is claimed. Counts reflect the checkout at review time, not deployment or all possible unindexed references. Further review may reveal dependencies that basename matching misses.
 
 ## Quality findings
 
@@ -44,10 +48,10 @@ Checked current file inventory and status, coverage counts, draft/locked indicat
 ## Archive deletion impact
 
 1. The holding area includes documents marked locked, draft and historical; the original relocation was explicitly a **physical move, not supersession**. [[ag-programme-source-and-review-register-v1.0]] states that per-file dispositions and controlled amendment/supersession have not been completed. Verify original statuses and applicable rules individually rather than bulk-deleting their authority.
-2. The locked [[ag-m07-l03-change-and-improvement-v1.0]] and [[ag-m07-module-overview-v1.0]] link to [[G2_Quintuple-Governance-Cycle-Canon]], an archived file whose frontmatter says `locked`. Its five-stage doctrine and source relationship must not be lost or silently rewritten. The IP doctrine extension has an older passage describing a draft version; investigate provenance and version chronology rather than silently deciding which account is authoritative.
-3. Archived [[02_Hybrid-IP-Doctrine]] identifies itself as locked operational doctrine and is referenced from [[I-equals-MC2-Doctrine-Extension]]. Other cross-vault references include FDE and research methodology. A programme folder is therefore not a reliable boundary for deciding that every file is AG-only or obsolete.
+2. The locked [[ag-m07-l03-change-and-improvement-v1.0]] and [[ag-m07-module-overview-v1.0]] link to [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md), an archived file whose frontmatter says `locked`. Its five-stage doctrine and source relationship must not be lost or silently rewritten. The IP doctrine extension has an older passage describing a draft version; investigate provenance and version chronology rather than silently deciding which account is authoritative.
+3. Archived [02_Hybrid-IP-Doctrine](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/00_Foundation/02_Hybrid-IP-Doctrine.md) identifies itself as locked operational doctrine and is referenced from [[I-equals-MC2-Doctrine-Extension]]. Other cross-vault references include FDE and research methodology. A programme folder is therefore not a reliable boundary for deciding that every file is AG-only or obsolete.
 4. The draft source register includes a 133-file relocation crosswalk and states that only representative legacy content was reviewed. Several source-register and graduate-map statements are now stale about tutor scripts and redesign progress. Update the current record to distinguish history from present state; do not rewrite historical evidence as if it never existed.
-5. A local basename-wikilink scan found **14 distinct archive target names in 26 outside Markdown documents, 98 link occurrences**, including historical and legacy documents. Counts are references, not a determination that every referencing document is current or that deletion is safe. An additional five files contain explicit `Archive/Legacy-Reference/` text, including the relocation crosswalk and source map. Generated/historical indexes and explicit old paths may need different handling from active links; local repositories and external consumers have not been checked.
+5. A corrected local basename-wikilink scan found **33 distinct archive target names in 51 outside Markdown documents, 160 link occurrences**, including historical and legacy documents. The first scan undercounted names containing periods; this corrected count includes those references. Counts are references, not a determination that every referencing document is current or that deletion is safe. An additional five files contain explicit `Archive/Legacy-Reference/` text, including the relocation crosswalk and source map. Generated/historical indexes and explicit old paths may need different handling from active links; local repositories and external consumers have not been checked.
 
 ## Recommended sequence
 
@@ -202,3 +206,6 @@ The table lists each Markdown file currently in the AG legacy holding area, its 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial bounded redesign and archive-deletion quality check and technical inventory; no archive deletion or source disposition. |
+| v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |
+| v0.1 | 2026-11-23 | Recorded Founder decision to approve the redesigned material and remove the AG legacy holding files after this check; preserved historical findings. |
+| v0.1 | 2026-11-23 | Corrected archive-reference totals after identifying dotted-basename matching error; initial per-file link counts remain historical and incomplete. |

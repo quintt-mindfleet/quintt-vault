@@ -20,7 +20,7 @@ related:
   - "[[8-Layer-Architecture]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
   - "[[AI-Governance-Framework-v1.0]]"
-  - "[[G2_Quintuple-Governance-Cycle-Canon]]"
+  - "[G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md)"
   - "[[Observability-and-Audit-Infrastructure-v1.0]]"
   - "[[Vertical-Core-Docs-Linkage-Registry-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/01_Architecture/Academy-Platform-System-Architecture-v1.0.md"
@@ -211,14 +211,14 @@ Logs, LLM traces, metrics, dashboards, and eval pipelines — applied across Lit
 
 Applied across API Gateway, LiteLLM Gateway, Brain, and Data Layer. Dotted lines in the diagram indicate policy enforcement, not request flow.
 
-- **Quintuple Governance Cycle™** per-turn runtime (5 stages: Draft / Approve / Execute & Monitor / Audit / Learn) — [[G2_Quintuple-Governance-Cycle-Canon]] §2; Tutor-Architecture §3.3
+- **Quintuple Governance Cycle™** per-turn runtime (5 stages: Draft / Approve / Execute & Monitor / Audit / Learn) — [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2; Tutor-Architecture §3.3
 - **AGF Rules 1 / 5 / 6** (immutable audit, source citation, confidence disclosure) — [[AI-Governance-Framework-v1.0]]
 - **DPDPA compliance**: consent via Enrollment Agreement; in-region inference (Bedrock Mumbai, no prompt logging); Trophy.so pseudonymous events only; query_hash (not raw query) in audit log; data minimisation throughout
 - **RLS**: tenant_id on all application and pgvector tables; Postgres RLS policies enforce isolation at the DB layer
 - **RAGAS CI gate**: Phase 1 release gate; no deployment without RAGAS eval pass
 - **Corpus boundary**: agent_scope: tutor fail-closed at index-build — enforced before embedding, not at query time
 
-**Governing reference:** [[AI-Governance-Framework-v1.0]]; [[G2_Quintuple-Governance-Cycle-Canon]]; [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; Blueprint §12 (DPDPA compliance layer).
+**Governing reference:** [[AI-Governance-Framework-v1.0]]; [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md); [[Academy-Platform-Corpus-Boundary-and-Ingest-Contract-v1.0]]; [[Academy-Platform-ADR-P002-Vector-Store-v1.0]]; Blueprint §12 (DPDPA compliance layer).
 
 ---
 
@@ -254,7 +254,7 @@ Applied across API Gateway, LiteLLM Gateway, Brain, and Data Layer. Dotted lines
 
 End-to-end flow for the primary student use case: a question submitted to the Academy Tutor. This lifecycle ties together the per-turn Quintuple Governance Cycle™ (from [[Academy-Platform-Tutor-Architecture-v1.0]] §3.3) with the platform-layer request path.
 
-Per [[G2_Quintuple-Governance-Cycle-Canon]] §5 fractal property: "A single tool call... flows through all 5 stages in milliseconds." The Tutor executes all 5 stages at single-query granularity.
+Per [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §5 fractal property: "A single tool call... flows through all 5 stages in milliseconds." The Tutor executes all 5 stages at single-query granularity.
 
 ```
 [1] STUDENT → FRONTEND → API/AUTH GATEWAY
@@ -397,7 +397,7 @@ Every component-governance citation and 8-Layer mapping line must trace to a loc
 | Observability: Langfuse (LLM tracing) + Metabase OSS (dashboards); both self-hostable | Blueprint §7 | ✅ VERIFIED — Blueprint §7: "basic dashboards via Langfuse (LLM traces, abstention rate, top questions, cost/latency) + Metabase (learners, progress, completion funnel)." |
 | RAGAS CI gate: Phase 1 release gate; blocks deployment on failure | Tutor-Architecture §6 (living); P-003 D-d (locked) | ✅ VERIFIED — Tutor-Architecture §6: "Pass/fail gate on every build before deployment. Failure blocks release." P-003 D-d: RAGAS calibration drives abstention threshold finalisation. |
 | Two-consumer split: Tutor (C3 RAG) vs. assessment engine (non-RAG delivery path) | Corpus-Boundary §Two-Consumer Split (locked) | ✅ VERIFIED — Corpus-Boundary: "Tutor (RAG agent): canon files only (pgvector index); Assessment engine: delivery/apparatus files (separate non-RAG path — direct vault read)." |
-| Governance Cycle: 5 stages (Draft / Approve / Execute & Monitor / Audit / Learn); Möbius closure; fractal property | [[G2_Quintuple-Governance-Cycle-Canon]] §2, §5; Tutor-Architecture §3.3 | ✅ VERIFIED — G2 §2 verbatim: "five stages: Draft / Approve / Execute & Monitor / Audit / Learn." §5 fractal: "A single tool call flows through all 5 stages in milliseconds." |
+| Governance Cycle: 5 stages (Draft / Approve / Execute & Monitor / Audit / Learn); Möbius closure; fractal property | [G2_Quintuple-Governance-Cycle-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G2_Quintuple-Governance-Cycle-Canon.md) §2, §5; Tutor-Architecture §3.3 | ✅ VERIFIED — G2 §2 verbatim: "five stages: Draft / Approve / Execute & Monitor / Audit / Learn." §5 fractal: "A single tool call flows through all 5 stages in milliseconds." |
 | Layer 1 canonical role (verbatim) | [[8-Layer-Architecture]] Layer 1 | ✅ VERIFIED — verbatim: "Provides the physical and cloud foundation — compute, storage, networking, security." |
 | Layer 2 canonical role (verbatim) | [[8-Layer-Architecture]] Layer 2 | ✅ VERIFIED — verbatim: "Ingests, structures, stores, and makes accessible all information the system needs to function. This is the memory layer." |
 | Layer 3 canonical role (verbatim) | [[8-Layer-Architecture]] Layer 3 | ✅ VERIFIED — verbatim: "Manages LLM selection, orchestration, prompt architecture, and model routing." |
@@ -407,7 +407,7 @@ Every component-governance citation and 8-Layer mapping line must trace to a loc
 | Layer 7 canonical role (verbatim) | [[8-Layer-Architecture]] Layer 7 | ✅ VERIFIED — verbatim: "Manages multi-agent orchestration — ensuring that multiple AI personas operating simultaneously are coordinated, not conflicting." FLAG-COORD: Academy v1 is single-agent; Layer 7 not yet architected. |
 | Layer 8 canonical role (verbatim) | [[8-Layer-Architecture]] Layer 8 | ✅ VERIFIED — verbatim: "Oversight, compliance, audit trail, access control, decision logging, explainability." |
 | LCM decomposition: Brain / Eyes / Hands; "An LLM is a component inside an LCM" | [[LCM-Architecture]] | ✅ VERIFIED — verbatim LCM component definitions; Tutor-Architecture §3.2 Canon Inheritance row 2–3. |
-| Tutor is Layer A (B2C product); not one of the 13 MFQ Layer B persona pods | Tutor-Architecture §3.1 (living); [[G1_Quintuple-Persona-Mesh-Architecture-Canon]] | ✅ VERIFIED — Tutor-Architecture §3.1: "The Tutor is not one of the thirteen MFQ executive AI personas defined in G1. Those thirteen personas are all Layer B (internal MFQ)." |
+| Tutor is Layer A (B2C product); not one of the 13 MFQ Layer B persona pods | Tutor-Architecture §3.1 (living); [G1_Quintuple-Persona-Mesh-Architecture-Canon](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/04_Canon-Layer-C/Priority-1-Frameworks/G1_Quintuple-Persona-Mesh-Architecture-Canon.md) | ✅ VERIFIED — Tutor-Architecture §3.1: "The Tutor is not one of the thirteen MFQ executive AI personas defined in G1. Those thirteen personas are all Layer B (internal MFQ)." |
 
 ---
 

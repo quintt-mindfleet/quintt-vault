@@ -1,7 +1,7 @@
 ---
 title: "Academy Voice Tutor Scripts — Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -11,20 +11,19 @@ related:
   - "[[academy-audio-filename-dictionary-v0.1]]"
   - "[[ag-english-voice-script-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/academy-tutor-scripts-index-v0.1.md"
-tags: [academy, tutor, index, draft]
+tags: [academy, tutor, index, locked]
 ---
 
 # Academy Voice Tutor Scripts — Index
 
 This is the central location for English master **voice scripts**. The Founder requested removal of all 373 legacy files formerly in this folder, including legacy AG, FDE and common-cue material; their old scripts and status claims are not current content. Their prior versions remain in Git history. The historical vault index may retain old paths and must not be treated as an active inventory.
 
-**Important:** This whole folder is not a ready-to-send production package. All AG scripts and FQP M01 L01 are Founder-approved; the seven remaining FQP scripts are drafts. Even approved scripts have not been approved for audio generation or learner release. Each Markdown script includes headings and metadata; only the spoken payload is suitable for a later script-only operator package after the relevant production decisions and reviews. Do not share full lessons, internal registers, context packs or assessment material with the audio team. File location alone is not access control.
+**Important:** This whole folder is not a ready-to-send production package. All 25 AG and all eight FQP English scripts are Founder-approved. Even approved scripts have not been approved for audio generation or learner release. Each Markdown script includes headings and metadata; only the spoken payload is suitable for a later script-only operator package after the relevant production decisions and reviews. Do not share full lessons, internal registers, context packs or assessment material with the audio team. File location alone is not access control.
 
 | Area | Folder | Status |
 |---|---|---|
 | AG English | `AG/EN/Approved-Scripts/Module-*/` | 25 Founder-approved scripts; audio not authorised. |
-| AG FQP English | `FQP/AG/EN/Approved-Scripts/Module-01-Shared-Foundation/` | M01 L01 script approved; audio not authorised. |
-| AG FQP English | `FQP/AG/EN/Draft/Module-*/` | Seven remaining scripts drafted; not approved for generation. |
+| AG FQP English | `FQP/AG/EN/Approved-Scripts/Module-*/` | Eight scripts approved; audio not authorised. |
 | FDE and common cues | Not yet recreated | Future work; do not infer legacy scripts are approved replacements. |
 
 Each script remains a separate English master, grouped by module. Protected AG script registers remain in `04_Tutor-and-Language/Script-Registers/`; the FQP map is also there. Keeping them outside this script folder helps separation but does not enforce security. See [[academy-audio-filename-dictionary-v0.1]] for proposed per-payload filenames and pending identifiers. English is the master; translations require separate review. Common greetings, closings and cue design and mapping remain deferred until AG and FDE scripts are complete.
@@ -57,13 +56,13 @@ Each script remains a separate English master, grouped by module. Protected AG s
 - [[ag-m08-s02-english-master-script-v0.1]] — Approved script only
 - [[ag-m08-s03-english-master-script-v0.1]] — Approved script only
 - [[ag-fqp-m01-l01-english-master-script-v0.1]] — Approved script only
-- [[ag-fqp-m01-l02-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m02-l01-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m02-l02-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m03-l01-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m03-l02-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m04-l01-english-master-script-v0.1]] — Draft
-- [[ag-fqp-m04-l02-english-master-script-v0.1]] — Draft
+- [[ag-fqp-m01-l02-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m02-l01-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m02-l02-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m03-l01-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m03-l02-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m04-l01-english-master-script-v0.1]] — Approved script only
+- [[ag-fqp-m04-l02-english-master-script-v0.1]] — Approved script only
 
 ## CHANGELOG
 
@@ -71,3 +70,4 @@ Each script remains a separate English master, grouped by module. Protected AG s
 |---|---|---|
 | v0.1 | 2026-11-23 | Replaced legacy folder inventory, organised current AG scripts, and indexed first draft FQP script and proposed audio naming. |
 | v0.1 | 2026-11-23 | Recorded approval of remaining AG scripts and FQP M01 L01, and indexed seven new FQP drafts. |
+| v0.1 | 2026-11-23 | Founder approved the AG and FQP scripts and this index or dictionary; production and release remain separate. |

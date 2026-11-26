@@ -1,7 +1,7 @@
 ---
 title: "AI Governance Programme — Source and Review Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v1.0
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -16,10 +16,14 @@ related:
   - "[[Vault-Master-Architecture-v1.2]]"
   - "[[Vault-Architecture-ADR-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/00_Programme-Definition/ag-programme-source-and-review-register-v1.0.md"
-tags: [academy, ai-governance, source-register, legacy-reference, draft]
+tags: [academy, ai-governance, source-register, legacy-reference, locked]
 ---
 
 # AI Governance Programme — Source and Review Register
+
+**Archive removal notice:** At the Founder’s direction the AG legacy holding files were removed after the quality check. Any `Archive/Legacy-Reference/` paths or prior relocation instructions below are historical, not live file locations; prior versions can be inspected in Git at commit `4e786558b5e1d29dffc6678eef5246649f8d1349`. Removal does not by itself settle any separate cross-vertical doctrine or operational decision.
+
+**Founder-approved and locked document.** Approval applies to the content and intended scope as written. It does not itself authorise learner release, audio production, infrastructure, real-learner access or resolve explicitly open standards, safeguards, legal checks or operational decisions. Previous draft-status language in historical entries records the earlier state.
 
 ## 1. Purpose and evidence limits
 
@@ -41,11 +45,11 @@ Status below is review state for this register, not a change to the underlying f
 
 | Source family | Examples / intended contribution | Current review state and next action |
 |---|---|---|
-| Legacy programme blueprint and delivery masters | [[01_Academy-Blueprint]], [[WS-T1-DT-00_Master-Programme-Architecture]], [[WS-T2-DT-00_Master-Programme-Architecture]] | Structure and session maps sampled. Reconcile competing Tier 2 designs, audience, historic duration, certificates and old locked decisions; not automatically adopted. |
+| Legacy programme blueprint and delivery masters | [01_Academy-Blueprint](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Academy-Blueprint.md), [WS-T1-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier1/WS-T1-DT-00_Master-Programme-Architecture.md), [WS-T2-DT-00_Master-Programme-Architecture](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/06_Delivery-Toolkit/Tier2/WS-T2-DT-00_Master-Programme-Architecture.md) | Structure and session maps sampled. Reconcile competing Tier 2 designs, audience, historic duration, certificates and old locked decisions; not automatically adopted. |
 | Tier 1 and Tier 2 lesson and delivery materials | Risk, data, governance, regulatory, projects and review lessons | Session titles inventoried; only representative lesson excerpts reviewed. Inspect every lesson and dependencies against GC1–GC9 before retain/revise/redesign decisions. |
 | Quintuple original frameworks | Risk Periodic Table, Eight Pillars, Governance Cycle, Persona Mesh and Protocol Stack | Candidate teaching concepts. Verify coherence, deployment claims, appropriate disclosure, practical value and current Founder direction. |
 | Global and Indian external canon | Selected AI risk, security, standards, legislation and sector material | Not verified for currentness, legal applicability, licence or authoritative version in this review. Record source, jurisdiction, date, permissions and qualified reviewer before use. |
-| Applied Project and faculty/assessment materials | Existing capstone, examiner and defence artefacts including [[WS3.6.D4_Capstone-Defence-Protocol]] | Useful candidates, not approved as the new assessment. Review protected IP, role assignment, standards, learner notice and review economics. |
+| Applied Project and faculty/assessment materials | Existing capstone, examiner and defence artefacts including [WS3.6.D4_Capstone-Defence-Protocol](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/01_Workstreams/WS3.6.D4_Capstone-Defence-Protocol.md) | Useful candidates, not approved as the new assessment. Review protected IP, role assignment, standards, learner notice and review economics. |
 | Tutor scripts, translations and voiceovers outside this folder | English and regional AG script sets and any audio assets | Counts do not establish quality, completeness or approval. Inventory lineage after English programme content is redesigned; do not regenerate now. |
 | Quintuple substrate and vault-derived methods | Internal decisions and architecture may inform purpose-written teaching examples | Internal only. Verify evidence and permissions; use fictional or approved sanitised examples. No learner or ordinary tutor access to the vault. |
 
@@ -221,3 +225,4 @@ The table below is an inventory of physical file moves, not individual approvals
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-11-23 | Initial draft records source families, physical holding-area relocation, exact crosswalk, path risks and open review work. |
+| v1.0 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |

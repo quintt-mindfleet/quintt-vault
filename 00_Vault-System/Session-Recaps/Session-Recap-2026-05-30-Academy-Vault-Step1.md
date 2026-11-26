@@ -14,10 +14,10 @@ tags:
   - step-1-closed
   - internal-exclude
 related:
-  - "[[Academy-Vault-Completion-Register-v1.0]]"
-  - "[[Canon-ID-Crosswalk-v1.0]]"
-  - "[[Corpus-Parse-Check-v1.0]]"
-  - "[[Chapter-Authoring-Standard-v1.2]]"
+  - "[Academy-Vault-Completion-Register-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Academy-Vault-Completion-Register-v1.0.md)"
+  - "[Canon-ID-Crosswalk-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Canon-ID-Crosswalk-v1.0.md)"
+  - "[Corpus-Parse-Check-v1.0](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Corpus-Parse-Check-v1.0.md)"
+  - "[Chapter-Authoring-Standard-v1.2](https://github.com/quintt-mindfleet/quintt-vault/blob/4e786558b5e1d29dffc6678eef5246649f8d1349/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/Archive/Legacy-Reference/_system/Chapter-Authoring-Standard-v1.2.md)"
   - "[[Vault-Recon-Summary-v1.0]]"
   - "[[MindFleet-Academy-Platform-Blueprint]]"
 ---
