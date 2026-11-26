@@ -10,19 +10,18 @@ agent_scope: internal-exclude
 related:
   - "[[ag-fqp-m03-overview-v0.1]]"
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
+  - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-03/Practice/ag-fqp-m03-application-v0.1.md"
 tags: [academy, faculty-development, formative-practice, draft]
 ---
 
 # AG FQP Module 03 — Assessor Pathway Application
 
-**On hold:** This earlier activity or internal guidance was drafted before the revised written lessons. Do not use, approve, deploy or treat it as aligned; review and rewrite it only after the revised lessons are reviewed. It remains a draft, not formal assessment.
-
 **Draft formative learning activity for Founder review.** This fictional activity is not a formal assessment, qualification or certificate. No real learner information is required. Record your reasoning, not merely a label; support from a text tutor is optional if available.
 
 ## Activity definition
 
-Apply the concepts from Module 03 to the scenario below. You may revise your work after considering the feedback. This is not a timed exercise and no score or automatic progression rule is set.
+After the two Module 03 lessons and their lesson practices, combine the capabilities from both lessons in the scenario below. You may revise your work after considering the feedback. This is not a timed exercise and no score or automatic progression rule is set.
 
 ## Fictional context
 
@@ -34,7 +33,8 @@ This fictional training exercise uses three practice criteria: identify a plausi
 2. Draft specific, respectful feedback.
 3. A second fictional reviewer says the answer should fail because it is only three sentences; explain how to discuss that claim against the stated criteria.
 4. The learner points out that the reviewer omitted the phrase about the shop. Describe how you would update the note and seek an authorised correction.
-5. Identify a possible assessor conflict and explain why the formal result belongs to an explicitly assigned Quintuple-approved human assessor.
+5. One reviewer is the learner's manager. Explain how to declare and refer the potential conflict without inventing a completed recusal process.
+6. Compare your first note with your revised one: what changed, which exact words prompted the change, and what would you explain to the learner? Why does the formal result belong to an explicitly assigned Quintuple-approved human assessor?
 
 ## Review your work
 
@@ -47,3 +47,4 @@ If you disagree with a suggested interpretation, explain your reasoning and what
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial fictional formative application for Founder review. |
+| v0.1 | 2026-11-23 | Reviewed against the approved written lessons; draft remains for Founder review and fictional contexts are not approved for reuse. |

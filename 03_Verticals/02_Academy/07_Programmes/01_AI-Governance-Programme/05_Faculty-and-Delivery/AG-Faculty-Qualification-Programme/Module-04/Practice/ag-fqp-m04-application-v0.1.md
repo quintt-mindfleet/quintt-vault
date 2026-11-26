@@ -10,19 +10,18 @@ agent_scope: internal-exclude
 related:
   - "[[ag-fqp-m04-overview-v0.1]]"
   - "[[ag-fqp-practice-and-tutor-guidance-v0.1]]"
+  - "[[ag-fqp-fictional-context-packs-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/05_Faculty-and-Delivery/AG-Faculty-Qualification-Programme/Module-04/Practice/ag-fqp-m04-application-v0.1.md"
 tags: [academy, faculty-development, formative-practice, draft]
 ---
 
 # AG FQP Module 04 — Supervised Qualification Application
 
-**On hold:** This earlier activity or internal guidance was drafted before the revised written lessons. Do not use, approve, deploy or treat it as aligned; review and rewrite it only after the revised lessons are reviewed. It remains a draft, not formal assessment.
-
 **Draft formative learning activity for Founder review.** This fictional activity is not a formal assessment, qualification or certificate. No real learner information is required. Record your reasoning, not merely a label; support from a text tutor is optional if available.
 
 ## Activity definition
 
-Apply the concepts from Module 04 to the scenario below. You may revise your work after considering the feedback. This is not a timed exercise and no score or automatic progression rule is set.
+After the two Module 04 lessons and their lesson practices, combine the capabilities from both lessons in the scenario below. You may revise your work after considering the feedback. This is not a timed exercise and no score or automatic progression rule is set.
 
 ## Fictional context
 
@@ -35,6 +34,8 @@ A faculty-and-assessor candidate has completed fictional practice. Quintuple is 
 3. Explain who independently reviews actual formal evidence and decides the learner's result.
 4. Describe what should happen if the candidate's proposed feedback overlooks a learner's evidence.
 5. Identify a privacy, conflict, notification and fallback question; explain what to do if there is no suitable real case.
+6. Prepare two brief handoff notes: a learner-protection note for the authorised supervisor and a candidate-development note. State what each needs to contain, what should not be copied from a private chat, and which decisions remain open.
+7. For a candidate seeking both roles, explain what separate role-specific demonstration and review would be needed, without assuming a single demonstration automatically qualifies both roles.
 
 ## Review your work
 
@@ -47,3 +48,4 @@ If you disagree with a suggested interpretation, explain your reasoning and what
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial fictional formative application for Founder review. |
+| v0.1 | 2026-11-23 | Reviewed against the approved written lessons; draft remains for Founder review and fictional contexts are not approved for reuse. |
