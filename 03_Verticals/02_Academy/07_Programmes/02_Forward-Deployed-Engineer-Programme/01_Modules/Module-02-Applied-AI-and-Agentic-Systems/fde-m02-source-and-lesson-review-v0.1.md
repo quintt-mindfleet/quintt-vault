@@ -1,0 +1,54 @@
+---
+title: "FDE Module 2 — Source and Lesson Review"
+type: vertical-kb
+status: draft
+version: v0.1
+last_updated: 2026-11-23
+owner: Anand Ganesan (Founder & MD)
+classification: Hybrid IP
+agent_scope: internal-exclude
+related:
+  - "[[fde-programme-source-and-review-register-v0.1]]"
+  - "[[fde-m02-module-overview-v0.1]]"
+  - "[[F2.1.1_Specifying-the-Task]]"
+  - "[[F2.1.2_Examples-and-Context]]"
+  - "[[F2.1.3_Structured-Outputs-and-Rationale]]"
+  - "[[F2.2.1_Ingestion-and-Chunking]]"
+  - "[[F2.2.2_Embeddings-and-Retrieval]]"
+  - "[[F2.2.3_Grounded-Generation-and-Citations]]"
+  - "[[F2.3.1_Retrieval-Quality-and-Reranking]]"
+  - "[[F2.3.2_Tools-Loops-and-Control]]"
+  - "[[F2.3.3_ReAct-Multi-Agent-and-MCP]]"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-02-Applied-AI-and-Agentic-Systems/fde-m02-source-and-lesson-review-v0.1.md"
+tags: [academy, fde, applied-ai, source-review, draft]
+---
+
+# FDE Module 2 — Source and Lesson Review
+
+**Draft source review.** The Founder asked to start F2 while F1 is under review and directed minimal improvement of existing teaching, not an automatic full rewrite. This first batch drafts the three existing unit 1 subjects and records the remaining six; it is not a complete technical audit or a claim that all nine lessons have been adapted.
+
+## Current mapping
+
+| Existing chapter | Adaptation or next review | Core teaching to preserve and check |
+|---|---|---|
+| [[F2.1.1_Specifying-the-Task]] | [[fde-m02-u01-l01-specifying-the-task-v0.1]] — draft. | Seven specification fields, authority and failure boundaries, testability and changing a specification. Original's full lab matrix and comparison are not reproduced verbatim; compare before approval. |
+| [[F2.1.2_Examples-and-Context]] | [[fde-m02-u01-l02-examples-and-context-v0.1]] — draft. | Demonstration quality, representation, negative examples, context budget, ordering, leakage and retrieved evidence versus examples. Original contains more detailed lab and test fixtures; compare before approval. |
+| [[F2.1.3_Structured-Outputs-and-Rationale]] | [[fde-m02-u01-l03-structured-outputs-and-rationale-v0.1]] — draft. | Schema and runtime validation, bounded repair, cited basis versus rationale and record, human review and output tests. Original's detailed schema and fixtures are shortened; compare before approval. |
+| [[F2.2.1_Ingestion-and-Chunking]] | Pending unit 2. | Ingestion, chunk boundaries and metadata; review historical platform-specific chunk values rather than asserting them as current or universal. |
+| [[F2.2.2_Embeddings-and-Retrieval]] | Pending unit 2. | Embeddings, lexical and semantic retrieval, fusion and thresholds; historical claims of live platform metrics are unverified. |
+| [[F2.2.3_Grounded-Generation-and-Citations]] | Pending unit 2. | Evidence, citation validity, support and abstention; do not claim a specific live tutor contract or treat token overlap alone as proof of entailment. |
+| [[F2.3.1_Retrieval-Quality-and-Reranking]] | Pending unit 3. | Quality measures, reranking trade-offs and measured decisions; review old system-specific thresholds and metrics. |
+| [[F2.3.2_Tools-Loops-and-Control]] | Pending unit 3. | Tool authority, bounded loops, approvals, idempotency and audit; replace unverified live platform assertions with safe fictional teaching. |
+| [[F2.3.3_ReAct-Multi-Agent-and-MCP]] | Pending unit 3. | Iterative agent control, multi-agent trade-offs, protocol/tool supply chain and capability limits; review claims of live internal implementation and current protocol details. |
+
+## Known boundaries
+
+The three new lessons retain their core teaching and include formative activities, but they **condense** some original text and lab detail. Their source links support explicit comparison; no claim of full example-for-example or technical equivalence is made. If the Founder requires a closer preservation, expand the drafts using the original material rather than assume omitted material is unnecessary. Historical sources contain platform-specific assertions, fixed lab timing and delivery assumptions that must not be presented as current verified facts.
+
+The original chapters, learner packs, folders and references remain in place. The new organised drafts do not silently move, delete or supersede them. Each lesson uses a fictional teaching example; the single continuing programme scenario is not yet designed. Before release, review source currency and rights, internal IP exposure, tool safety, privacy, accessibility and appropriate hands-on environments. Tutor scripts, audio, formal assessment, project practice and implementation are separate work.
+
+## CHANGELOG
+
+| Version | Date | Change |
+|---|---|---|
+| v0.1 | 2026-11-23 | Recorded the three unit 1 adaptations, six remaining F2 sources and targeted accuracy and source-preservation concerns. |
