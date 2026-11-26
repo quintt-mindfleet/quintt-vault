@@ -24,7 +24,7 @@ This is the central location for English master **voice scripts**. The Founder r
 |---|---|---|
 | AG English | `AG/EN/Approved-Scripts/Module-*/` | 25 Founder-approved scripts; audio not authorised. |
 | AG FQP English | `FQP/AG/EN/Approved-Scripts/Module-*/` | Eight scripts approved; audio not authorised. |
-| FDE English | `FDE/EN/Draft-Scripts/Module-*/` | Six draft FDE lesson scripts so far; 30 remain to be authored. |
+| FDE English | `FDE/EN/Draft-Scripts/Module-*/` | All 36 FDE lesson scripts are drafted; none is approved for audio or learner release. |
 | FDE FQP English | `FQP/FDE/EN/Approved-Scripts/Module-*/` | Eight scripts approved as PR #412 content; later initialism normalization and audio listening remain separate checks. |
 | Common cues | Deferred | Not yet authored or mapped; legacy scripts are not approved replacements. |
 
@@ -32,7 +32,60 @@ Each script remains a separate English master, grouped by module. Protected AG s
 
 ## Current FDE voice work in progress
 
-The Founder directed one lesson file with separately headed spoken segments. All six Module 1 lesson scripts are drafted with internal registers. The 30 scripts for Modules 2–5 are not yet authored. Eight FDE FQP scripts were approved with PR #412 and are under `FQP/FDE/EN/Approved-Scripts/`; subsequent normalization and audio listening require separate checking. The shared AG-origin Tutor Experience documents have been relocated to `Tutor-Experience/` without changing their approved scope. None of these facts authorises audio production or learner release.
+The Founder directed one lesson file with separately headed spoken segments. All 36 FDE lesson scripts are drafted with internal registers and remain subject to Founder review, technical and editorial checks and later listening. Eight FDE FQP scripts were approved with PR #412 and are under `FQP/FDE/EN/Approved-Scripts/`; subsequent normalization and audio listening require separate checking. The shared AG-origin Tutor Experience documents have been relocated to `Tutor-Experience/` without changing their approved scope. None of these facts authorises audio production or learner release.
+
+## FDE draft lesson scripts
+
+### Module 01 Foundations and Core Engineering
+
+- [[fde-m01-u01-l01-english-master-script-v0.1]] — draft
+- [[fde-m01-u01-l02-english-master-script-v0.1]] — draft
+- [[fde-m01-u01-l03-english-master-script-v0.1]] — draft
+- [[fde-m01-u02-l01-english-master-script-v0.1]] — draft
+- [[fde-m01-u02-l02-english-master-script-v0.1]] — draft
+- [[fde-m01-u02-l03-english-master-script-v0.1]] — draft
+
+### Module 02 Applied AI and Agentic Systems
+
+- [[fde-m02-u01-l01-english-master-script-v0.1]] — draft
+- [[fde-m02-u01-l02-english-master-script-v0.1]] — draft
+- [[fde-m02-u01-l03-english-master-script-v0.1]] — draft
+- [[fde-m02-u02-l01-english-master-script-v0.1]] — draft
+- [[fde-m02-u02-l02-english-master-script-v0.1]] — draft
+- [[fde-m02-u02-l03-english-master-script-v0.1]] — draft
+- [[fde-m02-u03-l01-english-master-script-v0.1]] — draft
+- [[fde-m02-u03-l02-english-master-script-v0.1]] — draft
+- [[fde-m02-u03-l03-english-master-script-v0.1]] — draft
+
+### Module 03 Enterprise Integration and Architecture
+
+- [[fde-m03-u01-l01-english-master-script-v0.1]] — draft
+- [[fde-m03-u01-l02-english-master-script-v0.1]] — draft
+- [[fde-m03-u01-l03-english-master-script-v0.1]] — draft
+- [[fde-m03-u02-l01-english-master-script-v0.1]] — draft
+- [[fde-m03-u02-l02-english-master-script-v0.1]] — draft
+- [[fde-m03-u02-l03-english-master-script-v0.1]] — draft
+
+### Module 04 Evaluation Safety and Observability
+
+- [[fde-m04-u01-l01-english-master-script-v0.1]] — draft
+- [[fde-m04-u01-l02-english-master-script-v0.1]] — draft
+- [[fde-m04-u01-l03-english-master-script-v0.1]] — draft
+- [[fde-m04-u02-l01-english-master-script-v0.1]] — draft
+- [[fde-m04-u02-l02-english-master-script-v0.1]] — draft
+- [[fde-m04-u02-l03-english-master-script-v0.1]] — draft
+
+### Module 05 Commercialisation and Value
+
+- [[fde-m05-u01-l01-english-master-script-v0.1]] — draft
+- [[fde-m05-u01-l02-english-master-script-v0.1]] — draft
+- [[fde-m05-u01-l03-english-master-script-v0.1]] — draft
+- [[fde-m05-u02-l01-english-master-script-v0.1]] — draft
+- [[fde-m05-u02-l02-english-master-script-v0.1]] — draft
+- [[fde-m05-u02-l03-english-master-script-v0.1]] — draft
+- [[fde-m05-u03-l01-english-master-script-v0.1]] — draft
+- [[fde-m05-u03-l02-english-master-script-v0.1]] — draft
+- [[fde-m05-u03-l03-english-master-script-v0.1]] — draft
 
 ## Existing scripts
 
@@ -80,3 +133,4 @@ The Founder directed one lesson file with separately headed spoken segments. All
 | v0.1 | 2026-11-23 | Recorded shared tutor-experience relocation and explicitly inventoried incomplete draft FDE and FDE FQP voice work. |
 | v0.1 | 2026-11-23 | Recorded FDE FQP content approval and organised the eight approved scripts separately from draft FDE lessons. |
 | v0.1 | 2026-11-23 | Added the other five Module 1 draft scripts; 30 FDE scripts remain. |
+| v0.1 | 2026-11-23 | Indexed the 30 remaining FDE draft voice scripts, with individual branches and registers; production remains separate. |

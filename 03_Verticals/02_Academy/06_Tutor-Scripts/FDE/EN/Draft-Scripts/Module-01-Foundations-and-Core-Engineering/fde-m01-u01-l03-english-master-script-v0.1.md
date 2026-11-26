@@ -61,3 +61,4 @@ A fictional priority validator has a recorded check for the value six. That resu
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted from the approved written lesson; audio and learner release remain separate. |
+| v0.1 | 2026-11-23 | Normalized spoken initialisms and numbers for the shared Edge-TTS baseline; listening remains outstanding. |
