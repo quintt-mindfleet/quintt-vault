@@ -1,7 +1,7 @@
 ---
 title: "FDE Programme — Source and Review Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,10 +15,13 @@ related:
   - "[[FDE-CAS-Addendum-v1.0]]"
   - "[[FDE-Capstone-Brief-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-programme-source-and-review-register-v0.1.md"
-tags: [academy, fde, programme-definition, source-review, draft]
+tags: [academy, fde, programme-definition, source-review, locked]
 ---
 
 # FDE Programme — Source and Review Register
+
+**Founder-approved and locked programme definition.** The Founder reviewed and approved the definition and authorised lesson organisation and minimal improvement. Historical references below to this definition being a draft or proposed for review record its earlier authoring state. Open design choices and release gates remain open; approval does not authorise deployment, audio production or learner release.
+
 
 **Founder-review draft.** This register inventories existing material and records the intended review approach. It does not claim a full semantic review of all lessons, approve a reuse decision, move files or supersede existing material.
 
@@ -98,3 +101,4 @@ Review and approve the programme definition first; then agree the mapping and st
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial programme-definition draft for Founder review; no lesson migration, learner release or implementation authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the programme definition; lesson organisation and minimal improvement authorised. |

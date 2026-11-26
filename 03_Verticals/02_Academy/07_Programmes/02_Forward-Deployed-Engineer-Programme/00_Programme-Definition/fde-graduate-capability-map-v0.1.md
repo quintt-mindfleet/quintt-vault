@@ -1,7 +1,7 @@
 ---
 title: "FDE Programme — Graduate Capability Map"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,10 +13,13 @@ related:
   - "[[fde-programme-source-and-review-register-v0.1]]"
   - "[[academy-assessment-and-certification-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-graduate-capability-map-v0.1.md"
-tags: [academy, fde, programme-definition, capabilities, draft]
+tags: [academy, fde, programme-definition, capabilities, locked]
 ---
 
 # FDE Programme — Graduate Capability Map
+
+**Founder-approved and locked programme definition.** The Founder reviewed and approved the definition and authorised lesson organisation and minimal improvement. Historical references below to this definition being a draft or proposed for review record its earlier authoring state. Open design choices and release gates remain open; approval does not authorise deployment, audio production or learner release.
+
 
 **Founder-review draft.** These are intended educational capabilities and illustrative evidence, not approved assessment criteria, employability guarantees or evidence that a learner is qualified to operate a production enterprise system independently.
 
@@ -60,3 +63,4 @@ Use this map to review the 36 existing chapters and the progressive project desi
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial programme-definition draft for Founder review; no lesson migration, learner release or implementation authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the programme definition; lesson organisation and minimal improvement authorised. |
