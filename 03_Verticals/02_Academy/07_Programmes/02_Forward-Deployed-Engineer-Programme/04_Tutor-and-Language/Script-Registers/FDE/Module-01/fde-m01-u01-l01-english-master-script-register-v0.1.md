@@ -1,7 +1,7 @@
 ---
 title: "FDE M01 U01 L01 — English Voice Script Register"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,7 +17,7 @@ tags: [academy, fde, tutor, english, script-register, draft]
 
 # FDE M01 U01 L01 — English Voice Script Register
 
-**Draft; not an audio-production authorisation.** Source: [[fde-m01-u01-l01-python-as-an-integration-language-v0.1|approved written lesson]]. Script: [[fde-m01-u01-l01-english-master-script-v0.1|draft spoken segments]]. Copy only the words beneath the selected heading, not headings, frontmatter or this register. Core and branch audio are prepared speech, not a live conversation.
+**Founder-approved script register; not an audio-production authorisation.** Source: [[fde-m01-u01-l01-python-as-an-integration-language-v0.1|approved written lesson]]. Script: [[fde-m01-u01-l01-english-master-script-v0.1|approved spoken segments]]. Copy only the words beneath the selected heading, not headings, frontmatter or this register. Core and branch audio are prepared speech, not a live conversation.
 
 | Core segments | Written source |
 |---|---|
@@ -43,3 +43,4 @@ Read each path and join for continuity before approval; common cues remain defer
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Created draft source and branch map for the first FDE lesson script. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of the FDE voice-script package; pronunciation and production review remain separate. |
