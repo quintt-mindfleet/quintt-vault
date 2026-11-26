@@ -21,13 +21,13 @@ related:
   - "[[fde-hospitality-and-travel-project-scenario-v0.1]]"
   - "[[fde-public-and-community-services-project-scenario-v0.1]]"
   - "[[fde-general-business-project-scenario-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-industry-scenario-review-index-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/01_Scenario-Design-and-Review/fde-industry-scenario-review-index-v0.1.md"
 tags: [academy, fde, practice, scenario-index, locked]
 ---
 
 # FDE Industry Scenarios — Combined Review Index
 
-**Founder-approved content and approval record.** The Founder reviewed and approved the scenarios. This covers the shared scenario and project blueprint, the Technology pack, the ten other industry packs and the general-business fallback linked below as the authored practice baseline. The pilot activity [[fde-f1-foundation-project-activity-pilot-v0.1]] is a separate draft and is not included in that approval.
+**Founder-approved content and approval record.** The Founder reviewed and approved the scenarios. This covers the shared scenario and project blueprint, the Technology pack, the ten other industry packs and the general-business fallback linked below as the authored practice baseline. The pilot activity [[fde-f1-foundation-project-activity-pilot-v0.1]] was subsequently approved separately by the Founder; new lesson practice activities remain drafts.
 
 The linked documents retain their earlier draft metadata and historical review language; this index records the later Founder decision rather than silently rewriting that history. Approval does not establish live readiness, formal assessment suitability, equal workload or an operational environment. Technical accuracy, accessibility and cross-industry workload still require validation before release.
 

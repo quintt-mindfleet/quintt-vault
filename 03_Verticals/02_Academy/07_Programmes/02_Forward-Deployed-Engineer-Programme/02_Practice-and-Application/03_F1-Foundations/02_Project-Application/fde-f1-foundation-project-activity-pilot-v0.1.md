@@ -1,7 +1,7 @@
 ---
 title: "FDE F1 Practice Pilot — Build the Project Foundation"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -18,13 +18,13 @@ related:
   - "[[fde-m01-u02-l01-http-service-basics-v0.1]]"
   - "[[fde-m01-u02-l02-async-and-production-hygiene-v0.1]]"
   - "[[fde-m01-u02-l03-model-internals-and-selection-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/fde-f1-foundation-project-activity-pilot-v0.1.md"
-tags: [academy, fde, practice, f1, pilot, draft]
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/03_F1-Foundations/02_Project-Application/fde-f1-foundation-project-activity-pilot-v0.1.md"
+tags: [academy, fde, practice, f1, pilot, locked]
 ---
 
 # FDE F1 Practice Pilot — Build the Project Foundation
 
-**Draft for Founder review.** This is one shared, formative F1 project activity to be used with a chosen approved fictional scenario. It follows the F1 written lessons and their tutor explanations; it does not replace them. It is not a formal assessment, a pass requirement or approval to release practice, create accounts, use external services or run code. Duration, accessibility, tool permissions and workload remain to be validated with beginners.
+**Founder-approved and locked F1 project activity.** The Founder reviewed and approved the pilot. Earlier draft wording records its history. Approval is of the content as authored, not learner release or operational approval. This is one shared, formative F1 project activity to be used with a chosen approved fictional scenario. It follows the F1 written lessons and their tutor explanations; it does not replace them. It is not a formal assessment, a pass requirement or approval to release practice, create accounts, use external services or run code. Duration, accessibility, tool permissions and workload remain to be validated with beginners.
 
 ## Activity definition
 
@@ -118,3 +118,4 @@ Founder review should consider whether the steps are clear for a beginner after 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted one shared F1 project activity and tutor response patterns for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval and moved the activity into the F1 project application folder. |
