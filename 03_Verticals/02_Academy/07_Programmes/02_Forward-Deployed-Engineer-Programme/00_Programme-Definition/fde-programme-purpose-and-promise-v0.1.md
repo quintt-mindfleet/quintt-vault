@@ -1,7 +1,7 @@
 ---
 title: "FDE Programme — Purpose and Promise"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,10 +13,13 @@ related:
   - "[[fde-programme-source-and-review-register-v0.1]]"
   - "[[academy-programme-and-content-architecture-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-programme-purpose-and-promise-v0.1.md"
-tags: [academy, fde, programme-definition, purpose, draft]
+tags: [academy, fde, programme-definition, purpose, locked]
 ---
 
 # FDE Programme — Purpose and Promise
+
+**Founder-approved and locked programme definition.** The Founder reviewed and approved the definition and authorised lesson organisation and minimal improvement. Historical references below to this definition being a draft or proposed for review record its earlier authoring state. Open design choices and release gates remain open; approval does not authorise deployment, audio production or learner release.
+
 
 **Founder-review draft.** This document captures the agreed direction and proposes a programme promise. It is not learner-release approval, an employment guarantee, an implemented practice environment or an authorisation to change existing lessons.
 
@@ -61,3 +64,4 @@ Review [[fde-programme-structure-and-learning-path-v0.1]], [[fde-graduate-capabi
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial programme-definition draft for Founder review; no lesson migration, learner release or implementation authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the programme definition; lesson organisation and minimal improvement authorised. |

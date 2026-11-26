@@ -1,7 +1,7 @@
 ---
 title: "FDE Programme — Structure and Learning Path"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,10 +13,13 @@ related:
   - "[[fde-programme-source-and-review-register-v0.1]]"
   - "[[academy-lesson-experience-and-content-blueprint-v1.0]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/00_Programme-Definition/fde-programme-structure-and-learning-path-v0.1.md"
-tags: [academy, fde, programme-definition, learning-path, draft]
+tags: [academy, fde, programme-definition, learning-path, locked]
 ---
 
 # FDE Programme — Structure and Learning Path
+
+**Founder-approved and locked programme definition.** The Founder reviewed and approved the definition and authorised lesson organisation and minimal improvement. Historical references below to this definition being a draft or proposed for review record its earlier authoring state. Open design choices and release gates remain open; approval does not authorise deployment, audio production or learner release.
+
 
 **Founder-review draft.** The five-stage direction and lesson-first, same-project practice sequence reflect Founder intent. Module titles, unit grouping, lesson allocation, duration and final scenario are proposed for review, not yet an approved migration or complete curriculum.
 
@@ -83,3 +86,4 @@ Scenario details, repository visibility and access, ability to offer an equivale
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial programme-definition draft for Founder review; no lesson migration, learner release or implementation authorised. |
+| v0.1 | 2026-11-23 | Founder approved and locked the programme definition; lesson organisation and minimal improvement authorised. |
