@@ -1,7 +1,7 @@
 ---
 title: "FDE Professional Review — AI Conversation Guide"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-assessment-and-certification-blueprint-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/03_Assessment-and-Certification/Professional-Review/fde-professional-review-ai-conversation-guide-v0.1.md"
-tags: [academy, fde, assessment, professional-review, ai-guidance, draft]
+tags: [academy, fde, assessment, professional-review, ai-guidance, approved]
 ---
 
 # FDE Professional Review — AI Conversation Guide
 
-**Draft for Founder review.** Content for a proposed asynchronous, recorded formal text conversation. It is not a deployed reviewer, approved question bank, scoring engine or learner-release authorisation. The initial AI conversation and independent assigned-human decision follow the Founder’s AG-like direction; exact FDE standards, case approval, assistance, access and operations remain separate.
+**Founder-approved and locked as authored.** This guide describes an asynchronous, recorded formal text conversation; content approval is not a deployed reviewer, a validated question bank, a scoring engine or learner-release authorisation. Applicable standards, question-bank validation, assistance rules, access and operations remain subject to their separate approvals and readiness gates. The independent assigned human makes the assessment decision.
 
 ## 1. Purpose and evidence boundary
 
@@ -68,10 +68,11 @@ For another pack, use its actual F3 controlled change **where supplied**, or the
 
 A future approved service should preserve the actual question/answer sequence, applicable scenario and assessment version, relevant clarification, corrections and interruption information for the assigned assessor. Separate the disclosed review record from ordinary private support conversations. Do not treat a generated summary as the transcript or a hidden reasoning trace as evidence.
 
-If the AI discovers it lacks the project, the learner identifies a wrong premise, the response is lost, an accessibility barrier arises or the conversation cannot continue, mark the review **unresolved**, preserve available evidence under approved rules and route to an authorised human for correction or a fair follow-up. Do not invent the route, resume as if nothing happened, or declare a result. Identity, pause/resume, security, retention, provider and India-processing requirements need separate operational approval. No live interaction is authorised by this draft.
+If the AI discovers it lacks the project, the learner identifies a wrong premise, the response is lost, an accessibility barrier arises or the conversation cannot continue, mark the review **unresolved**, preserve available evidence under approved rules and route to an authorised human for correction or a fair follow-up. Do not invent the route, resume as if nothing happened, or declare a result. Identity, pause/resume, security, retention, provider and India-processing requirements need separate operational approval. Approval of this guide does not authorise a live interaction or operational release.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted AI conversation guidance and scenario-sensitive changed-fact examples for Founder review. |
+| v0.1 | 2026-11-23 | Founder approved and locked the authored guide; operational and validation gates remain separate. |
