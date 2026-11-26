@@ -1,7 +1,7 @@
 ---
 title: "FDE F5 Lesson Practice — Tutor Guidance"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -12,12 +12,12 @@ related:
   - "[[fde-f5-value-and-handover-project-activity-v0.1]]"
   - "[[fde-industry-scenario-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/07_F5-Commercialisation-and-Value/03_Tutor-Guidance/fde-f5-lesson-practice-tutor-guidance-v0.1.md"
-tags: [academy, fde, f5, practice, tutor-guidance, draft]
+tags: [academy, fde, f5, practice, tutor-guidance, locked]
 ---
 
 # FDE F5 Lesson Practice — Tutor Guidance
 
-**Draft for Founder review.** These formative patterns accompany the nine F5 lesson activities after teaching. The project activity includes additional patterns. This is not a fixed script, assessment key, implemented tutor or access control; folder placement does not enforce separation.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. These formative patterns accompany the nine F5 lesson activities after teaching. The project activity includes additional patterns. This is not a fixed script, assessment key, implemented tutor or access control; folder placement does not enforce separation.
 
 ## General approach
 
@@ -83,3 +83,4 @@ Formative support is not certification, legal or financial advice, or permission
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted response patterns for all nine F5 lesson-practice companions. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |

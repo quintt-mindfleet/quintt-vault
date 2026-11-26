@@ -1,7 +1,7 @@
 ---
 title: "FDE F4 Project Application — Evaluate and Observe the Project"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -15,12 +15,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-m04-module-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/02_Project-Application/fde-f4-evaluation-safety-project-activity-v0.1.md"
-tags: [academy, fde, f4, project-application, draft]
+tags: [academy, fde, f4, project-application, locked]
 ---
 
 # FDE F4 Project Application — Evaluate and Observe the Project
 
-**Draft for Founder review.** After F4 lessons and tutor explanations, evaluate the same fictional project from F1–F3. F1–F3 practice is approved as authored; this F4 application remains draft. This is formative practice, not formal assessment, a score, an operational release gate or permission to run or deploy anything. Beginner workload and accessibility remain to be validated.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. After F4 lessons and tutor explanations, evaluate the same fictional project from F1–F3. F1–F4 practice is approved as authored. This is formative practice, not formal assessment, a score, an operational release gate or permission to run or deploy anything. Beginner workload and accessibility remain to be validated.
 
 ## Purpose, inputs and limits
 
@@ -89,7 +89,7 @@ Tutor guidance is internal content, not an enforced access control or formal ass
 
 ## Review and release questions
 
-Check cross-industry source support and boundaries, beginner workload, accessibility, evaluation quality and safe diagnostics before release. Real execution isolation, processing location, provider and repository permissions, human escalation and formal assessment standards remain separate. F3 practice is approved as authored, but F4 remains draft; no product, database, cloud or external-system changes are authorised here.
+Check cross-industry source support and boundaries, beginner workload, accessibility, evaluation quality and safe diagnostics before release. Real execution isolation, processing location, provider and repository permissions, human escalation and formal assessment standards remain separate. F3 and F4 practice are approved as authored; no product, database, cloud or external-system changes are authorised here.
 
 ## CHANGELOG
 
@@ -97,3 +97,4 @@ Check cross-industry source support and boundaries, beginner workload, accessibi
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F4 evaluation, safety and observability project application for Founder review. |
 | v0.1 | 2026-11-23 | Updated the F3 practice approval reference; F4 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |

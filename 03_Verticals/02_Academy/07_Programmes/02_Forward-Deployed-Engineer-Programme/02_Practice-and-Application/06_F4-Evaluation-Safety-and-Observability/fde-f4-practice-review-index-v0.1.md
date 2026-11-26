@@ -1,7 +1,7 @@
 ---
 title: "FDE F4 Practice — Batch Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-f4-lesson-practice-tutor-guidance-v0.1]]"
   - "[[fde-f3-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/06_F4-Evaluation-Safety-and-Observability/fde-f4-practice-review-index-v0.1.md"
-tags: [academy, fde, f4, practice, review-index, draft]
+tags: [academy, fde, f4, practice, review-index, locked]
 ---
 
 # FDE F4 Practice — Batch Review Index
 
-**Draft for Founder review.** Six lesson companions, one continuing-project application and internal tutor guidance form the F4 batch. F1–F3 practice is approved as authored; this F4 batch remains draft. The activities are formative after F4 teaching, not formal assessment, an operational release gate or learner-release approval.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Six lesson companions, one continuing-project application and internal tutor guidance form the F4 batch. F1–F4 practice is approved as authored. The activities are formative after F4 teaching, not formal assessment, an operational release gate or learner-release approval.
 
 ## Unit 1 — Evaluation, safety and privacy
 
@@ -46,3 +46,4 @@ The activities reuse the selected fictional scenario and continuing project rath
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F4 practice batch for Founder review. |
 | v0.1 | 2026-11-23 | Updated the F3 practice approval reference; F4 remains draft. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |

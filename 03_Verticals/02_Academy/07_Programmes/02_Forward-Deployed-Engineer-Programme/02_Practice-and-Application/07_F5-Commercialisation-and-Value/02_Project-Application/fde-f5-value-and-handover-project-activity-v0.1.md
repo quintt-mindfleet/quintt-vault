@@ -1,7 +1,7 @@
 ---
 title: "FDE F5 Project Application — Explain Value and Prepare the Handover"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-industry-scenario-review-index-v0.1]]"
   - "[[fde-m05-module-overview-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/07_F5-Commercialisation-and-Value/02_Project-Application/fde-f5-value-and-handover-project-activity-v0.1.md"
-tags: [academy, fde, f5, project-application, draft]
+tags: [academy, fde, f5, project-application, locked]
 ---
 
 # FDE F5 Project Application — Explain Value and Prepare the Handover
 
-**Draft for Founder review.** After F5 lessons and tutor explanations, use the same fictional project developed across F1–F4 to create a value and commercial proposal, demonstration plan and handover. F1–F3 practice is approved as authored; F4 remains under review, so the F4 handoff in this draft is conditional on that review. This is formative practice, not formal assessment, a score, a sales commitment or learner-release approval. Workload and accessibility remain to be validated.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. After F5 lessons and tutor explanations, use the same fictional project developed across F1–F4 to create a value and commercial proposal, demonstration plan and handover. F1–F5 practice is approved as authored. This is formative practice, not formal assessment, a score, a sales commitment or learner-release approval. Workload and accessibility remain to be validated.
 
 ## Purpose and limits
 
@@ -86,10 +86,11 @@ Tutor guidance is internal authoring content, not an enforced access control or 
 
 ## Review and release questions
 
-Review beginner workload, cross-industry fit, evidence quality and whether commercial choices support both employment and independent-business aspirations without implying guaranteed outcomes. F4 practice remains subject to Founder review. Validate technical and commercial content, accessibility, rights, approved tool use and human support before learner release. Pricing, legal advice, formal assessment, repository access, external processing and operations remain separate decisions.
+Review beginner workload, cross-industry fit, evidence quality and whether commercial choices support both employment and independent-business aspirations without implying guaranteed outcomes. F4 practice is approved as authored; that approval does not establish execution or release. Validate technical and commercial content, accessibility, rights, approved tool use and human support before learner release. Pricing, legal advice, formal assessment, repository access, external processing and operations remain separate decisions.
 
 ## CHANGELOG
 
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Drafted the F5 value, commercial hypothesis, demonstration and handover project application for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |

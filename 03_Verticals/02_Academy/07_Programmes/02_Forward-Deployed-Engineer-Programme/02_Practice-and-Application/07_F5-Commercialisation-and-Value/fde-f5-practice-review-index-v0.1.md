@@ -1,7 +1,7 @@
 ---
 title: "FDE F5 Practice — Batch Review Index"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -14,12 +14,12 @@ related:
   - "[[fde-f5-lesson-practice-tutor-guidance-v0.1]]"
   - "[[fde-f4-practice-review-index-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/02_Practice-and-Application/07_F5-Commercialisation-and-Value/fde-f5-practice-review-index-v0.1.md"
-tags: [academy, fde, f5, practice, review-index, draft]
+tags: [academy, fde, f5, practice, review-index, locked]
 ---
 
 # FDE F5 Practice — Batch Review Index
 
-**Draft for Founder review.** Nine lesson companions, a continuing-project application and separate internal tutor guidance form the F5 batch. F1–F3 practice is approved as authored. F4 practice remains under review, so this draft's F4 handoff is conditional on that review. These activities are formative after F5 lessons, not formal assessment, a commercial commitment or learner-release approval.
+**Founder-approved and locked.** Earlier draft references record the prior review state. Content approval does not authorise learner release or operational use. Nine lesson companions, a continuing-project application and separate internal tutor guidance form the F5 batch. F1–F5 practice is approved as authored. These activities are formative after F5 lessons, not formal assessment, a commercial commitment or learner-release approval.
 
 ## Unit 1 — Discovery and scope
 
@@ -51,3 +51,4 @@ These activities reuse the same fictional project and its evidence, not nine ind
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Indexed the F5 practice batch for Founder review. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of this practice batch as authored; release and operational gates remain separate. |
