@@ -17,6 +17,8 @@ tags: [academy, assessment, ai-governance, learner-assessment, draft]
 
 # AG Formal Assessment — Professional Review
 
+> **Subsequent Founder direction:** The AI conducts the initial asynchronous review conversation and an assigned approved human independently assesses the actual evidence. The format and case have since been decided at this level; see [[ag-ai-conducted-professional-review-content-v0.1]] for the decision and replacement draft content. Statements below about format and assistance being open reflect the original draft, not the subsequent direction. Detailed rules and learner release remain open.
+
 **Draft learner-facing formal instructions for Founder review; not yet approved for learner use.** The Professional Review and [[ag-applied-project-assessment-v0.1|Applied Project]] are both required components of the intended formal AG assessment. The specific review format, standards and operating process remain open.
 
 ## Purpose

@@ -24,6 +24,12 @@ tags: [academy, assessment, ai-governance, faculty-development, index, draft]
 
 **Draft index for Founder review.** AG assessment is authored first, followed by the distinct AG-specific FQP qualification assessment. These are draft designs, not approved formal tasks, standards, live processes, actual qualifications or release authorisations. English is the master; separate learner, candidate and internal assessment materials need actual access controls.
 
+## Subsequent Founder direction
+
+The Founder approved the reviewed AG assessment materials, the College Support Queue as the initial formal case and the non-numeric assessment direction, and confirmed an asynchronous AI-conducted Professional Review with an independent assigned human decision. Detailed standards and other open rules still need authoring and approval. See [[ag-ai-conducted-professional-review-content-v0.1]] for the decision record and new draft content. Earlier draft descriptions of a human conducting the conversation or the format being undecided do not reflect this subsequent direction; reconcile the drafts after remaining decisions are made. Publication is not approval of the new detailed prompts or learner release.
+
+The locked [[academy-assessment-and-certification-architecture-v1.0]] describes the Professional Review as a structured discussion and review by an authorised assessor. The new AI-conducted conversation with human evidence review requires explicit reconciliation during later authorised architecture work; this index does not amend the locked architecture.
+
 ## AG formal learner assessment
 
 1. [[ag-assessment-blueprint-v0.1]] — Founder-agreed direction recorded; blueprint reviewed, not explicitly locked.
