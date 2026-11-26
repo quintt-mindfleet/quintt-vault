@@ -28,7 +28,7 @@ A support request may contain a technical symptom, personal data and assumptions
 
 ## Segment 02A — Context and boundaries
 
-The AI tutor conducts scheduled learning sessions in the intended model; assigned Quintuple faculty review relevant evidence and address escalations. Ordinary private support differs from a formal assessment. An authorised FDE assessor makes the formal human judgment; faculty status alone does not grant that authority, and a sponsor cannot appoint Quintuple assessors. FQP candidates have neither independent learner ownership nor automatic access by studying these lessons.
+The A I tutor conducts scheduled learning sessions in the intended model; assigned Quintuple faculty review relevant evidence and address escalations. Ordinary private support differs from a formal assessment. An authorised FDE assessor makes the formal human judgment; faculty status alone does not grant that authority, and a sponsor cannot appoint Quintuple assessors. FQP candidates have neither independent learner ownership nor automatic access by studying these lessons.
 
 A faculty member may help a learner inspect an error but should not submit a solution as the learner's work. An assessor must use disclosed formal rules and separately consider accommodations, conflicts and incomplete evidence. FDE assessment materials remain drafts, so these examples teach the boundaries rather than authorising real assessment.
 
@@ -57,3 +57,4 @@ If a summary misses the learner’s range check, inspect the authorised source a
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |

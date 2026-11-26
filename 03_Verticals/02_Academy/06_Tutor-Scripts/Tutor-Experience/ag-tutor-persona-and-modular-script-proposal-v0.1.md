@@ -13,7 +13,7 @@ related:
   - "[[Human-Voice-Content-Standard-v0.1]]"
   - "[[ag-m01-l01-english-master-script-register-v0.1]]"
   - "[[ag-m01-l01-beyond-the-model-v1.0]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/01_AI-Governance-Programme/04_Tutor-and-Language/Tutor-Experience/ag-tutor-persona-and-modular-script-proposal-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/Tutor-Experience/ag-tutor-persona-and-modular-script-proposal-v0.1.md"
 tags: [academy, tutor, english, design-proposal, locked]
 ---
 
@@ -70,3 +70,4 @@ We inspected the structure of three legacy AG English scripts in `06_Tutor-Scrip
 | v0.1 | 2026-11-23 | Recorded Founder direction for mandatory additional script types, a reusable cue and learner-optional branch playback. |
 | v0.1 | 2026-11-23 | Deferred common cue work until the AG and FDE scripts are complete; focus now on core and branch teaching scripts and their mapping. |
 | v0.1 | 2026-11-23 | Founder approved the existing document; unresolved operational and release gates remain separate. |
+| v0.1 | 2026-11-23 | Relocated under the shared Academy tutor-script area at Founder direction; existing approved content and scope preserved. |

@@ -57,3 +57,4 @@ If a trainee misses a check that exists in the source, the supervisor corrects l
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |

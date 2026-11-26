@@ -20,7 +20,7 @@ tags: [academy, faculty-development, fde, tutor, english, master-script, draft]
 
 ## Segment 01 — Entry
 
-An experienced engineer knows many possible solutions. FDE faculty must first know which concepts and project limits the beginner has actually been taught. Trace the same fictional project through foundations, AI, integration, evaluation and value. A mock can demonstrate reasoning without establishing a live enterprise control.
+An experienced engineer knows many possible solutions. FDE faculty must first know which concepts and project limits the beginner has actually been taught. Trace the same fictional project through foundations, A I, integration, evaluation and value. A mock can demonstrate reasoning without establishing a live enterprise control.
 
 ## Segment 02 — Explanation
 
@@ -28,13 +28,13 @@ Work from the relevant approved lesson and practice, not your preferred professi
 
 ## Segment 02A — Context and boundaries
 
-FDE prepares beginners to understand and build a bounded application with coding-agent assistance, not to reproduce the unaided performance of a senior engineer. F one establishes Python, TypeScript, data, Git, HTTP, asynchronous work and model foundations; F two develops an AI feature; F three considers integration and authority; F four evaluates safety and operation; F five connects value and handover. The same fictional project develops across all five. The F C one to F C eight map is the subject capability reference, not a substitute for a disclosed assessment standard.
+FDE prepares beginners to understand and build a bounded application with coding-agent assistance, not to reproduce the unaided performance of a senior engineer. F one establishes Python, TypeScript, data, Git, HTTP, asynchronous work and model foundations; F two develops an A I feature; F three considers integration and authority; F four evaluates safety and operation; F five connects value and handover. The same fictional project develops across all five. The F C one to F C eight map is the subject capability reference, not a substitute for a disclosed assessment standard.
 
-A realistic project can use a local fixture, a deterministic AI mock and a read-only mock service. This can teach data flow and decisions without proving that an enterprise integration, real model or authentication works. One actual application run/test is a selected certificate evidence requirement, not a claim that every component ran. The precise assessment standard is still a draft awaiting Founder review.
+A realistic project can use a local fixture, a deterministic A I mock and a read-only mock service. This can teach data flow and decisions without proving that an enterprise integration, real model or authentication works. One actual application run/test is a selected certificate evidence requirement, not a claim that every component ran. The precise assessment standard is still a draft awaiting Founder review.
 
 ## Segment 03 — Worked example
 
-A candidate sees a fictional help-request application using a fixture and mocked access. They ask the learner to deploy a cloud identity service because that is normal in their company. Explain why this changes the intended task. Instead locate the F3 lesson, ask the learner to trace the mock role and identify what real authentication would require, without asserting it exists.
+A candidate sees a fictional help-request application using a fixture and mocked access. They ask the learner to deploy a cloud identity service because that is normal in their company. Explain why this changes the intended task. Instead locate the F three lesson, ask the learner to trace the mock role and identify what real authentication would require, without asserting it exists.
 
 ## Segment 04 — Reflection and return
 
@@ -57,3 +57,4 @@ A fictional warehouse request router can use a test fixture and a mock role. Ask
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |
