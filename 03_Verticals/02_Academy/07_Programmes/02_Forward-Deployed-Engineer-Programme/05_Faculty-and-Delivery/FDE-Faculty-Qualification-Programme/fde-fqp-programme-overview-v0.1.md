@@ -1,7 +1,7 @@
 ---
 title: "FDE Faculty Qualification Programme — Founder Review Overview"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -17,6 +17,9 @@ tags: [academy, faculty-development, fde, draft]
 ---
 
 # FDE Faculty Qualification Programme — Founder Review Overview
+
+> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
+
 
 **Complete draft for Founder review; no admission, assessment, real-learner access, qualification, audio or release is authorised.** The Founder approved discussion direction, not these authored contents. The FDE assessment materials in [[fde-assessment-and-certification-combined-review-v0.1]] remain draft pending separate review, including the Founder’s ongoing review of PR #411. This FQP does not silently approve or override them.
 
@@ -46,3 +49,4 @@ The programme follows the actual approved FDE lessons and practice, which candid
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #412 authoring content; outstanding delivery and release gates remain separate. |

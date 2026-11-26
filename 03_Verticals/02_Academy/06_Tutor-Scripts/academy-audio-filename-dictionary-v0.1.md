@@ -32,7 +32,7 @@ The legacy voiceover example used `lesson_ai_governance_en_main.mp3`, `lesson_ai
 
 ## FDE draft inventory — work in progress
 
-The Founder selected one script file per lesson, with each copyable spoken segment under a heading. Proposed filenames below are inventory names only; no audio has been created or approved. The remaining 35 FDE lessons are not yet inventoried. Eight existing FDE FQP scripts remain draft and their filenames are listed below; they may change following FQP review.
+The Founder selected one script file per lesson, with each copyable spoken segment under a heading. Proposed filenames below are inventory names only; no audio has been created or approved. The remaining 30 FDE lessons in Modules 2–5 are not yet inventoried. The eight FDE FQP scripts were approved with PR #412; their listed filenames are proposed, and later normalization and listening remain to be checked.
 
 ### [[fde-m01-u01-l01-english-master-script-v0.1]]
 
@@ -53,6 +53,71 @@ The Founder selected one script file per lesson, with each copyable spoken segme
 | Branch 01 | `lesson_fde_m01_u01_l01_en_eli5_01_v0_1.mp3` |
 | Branch 02 | `lesson_fde_m01_u01_l01_en_analogy_02_v0_1.mp3` |
 | Branch 03 | `lesson_fde_m01_u01_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m01-u01-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m01_u01_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m01_u01_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m01_u01_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m01_u01_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m01_u01_l02_en_main_05_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m01_u01_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m01_u01_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m01_u01_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m01-u01-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m01_u01_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m01_u01_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m01_u01_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m01_u01_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m01_u01_l03_en_main_05_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m01_u01_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m01_u01_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m01_u01_l03_en_examples_03_v0_1.mp3` |
+
+### [[fde-m01-u02-l01-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m01_u02_l01_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m01_u02_l01_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m01_u02_l01_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m01_u02_l01_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m01_u02_l01_en_main_05_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m01_u02_l01_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m01_u02_l01_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m01_u02_l01_en_examples_03_v0_1.mp3` |
+
+### [[fde-m01-u02-l02-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m01_u02_l02_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m01_u02_l02_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m01_u02_l02_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m01_u02_l02_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m01_u02_l02_en_main_05_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m01_u02_l02_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m01_u02_l02_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m01_u02_l02_en_examples_03_v0_1.mp3` |
+
+### [[fde-m01-u02-l03-english-master-script-v0.1]]
+
+| Script heading | Proposed audio filename |
+|---|---|
+| Segment 01 | `lesson_fde_m01_u02_l03_en_main_01_v0_1.mp3` |
+| Segment 02 | `lesson_fde_m01_u02_l03_en_main_02_v0_1.mp3` |
+| Segment 03 | `lesson_fde_m01_u02_l03_en_main_03_v0_1.mp3` |
+| Segment 04 | `lesson_fde_m01_u02_l03_en_main_04_v0_1.mp3` |
+| Segment 05 | `lesson_fde_m01_u02_l03_en_main_05_v0_1.mp3` |
+| Branch 01 | `lesson_fde_m01_u02_l03_en_eli5_01_v0_1.mp3` |
+| Branch 02 | `lesson_fde_m01_u02_l03_en_analogy_02_v0_1.mp3` |
+| Branch 03 | `lesson_fde_m01_u02_l03_en_examples_03_v0_1.mp3` |
 
 ### [[fde-fqp-m01-l01-english-master-script-v0.1]]
 
@@ -842,3 +907,5 @@ FDE programme scripts and common cues are not yet authored under this current st
 | v0.1 | 2026-11-23 | Added the seven newly drafted FQP scripts and recorded script approvals; FDE and common cues remain deferred. |
 | v0.1 | 2026-11-23 | Founder approved the AG and FQP scripts and this index or dictionary; production and release remain separate. |
 | v0.1 | 2026-11-23 | Added clearly provisional FDE and FDE FQP draft segment names; remaining FDE scripts are not yet inventoried. |
+| v0.1 | 2026-11-23 | Recorded FDE FQP approval for the existing proposed filename inventory; audio and pronunciation validation remain separate. |
+| v0.1 | 2026-11-23 | Added proposed segment names for the remaining five Module 1 draft FDE scripts; no audio files exist. |

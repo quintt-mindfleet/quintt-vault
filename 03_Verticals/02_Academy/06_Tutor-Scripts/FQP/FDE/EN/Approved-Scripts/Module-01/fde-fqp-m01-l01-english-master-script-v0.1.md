@@ -1,7 +1,7 @@
 ---
 title: "FDE FQP M01 L01 — English Master Tutor Script"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -10,11 +10,14 @@ agent_scope: internal-exclude
 related:
   - "[[fde-fqp-m01-l01-v0.1]]"
   - "[[fde-fqp-m01-l01-english-master-script-register-v0.1]]"
-vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/FQP/FDE/EN/Draft-Scripts/Module-01/fde-fqp-m01-l01-english-master-script-v0.1.md"
+vault_path: "Quintuple-KB/03_Verticals/02_Academy/06_Tutor-Scripts/FQP/FDE/EN/Approved-Scripts/Module-01/fde-fqp-m01-l01-english-master-script-v0.1.md"
 tags: [academy, faculty-development, fde, tutor, english, master-script, draft]
 ---
 
 # FDE FQP M01 L01 — English Master Tutor Script
+
+> **Founder-approved FDE FQP authoring content (PR #412).** This approval covers the package as authored, including role pathways, lessons, practice, qualification content and the eight English script drafts. Earlier draft and review wording below is historical. PR #411 assessment content has since been approved as recorded in [[fde-assessment-and-certification-combined-review-v0.1]]; the unchanged Professional Review AI conversation guide remains draft. Stated operational, safety, access, provider, calibration, candidate and learner release gates remain open. Script normalization and audio listening require separate checks; no audio production or live use is authorised.
+
 
 **Draft script for Founder review.** Source: [[fde-fqp-m01-l01-v0.1]]. Headings identify segments and are not spoken; prepared audio is not a live conversation. Common greetings, closings and cues remain deferred. Branch routing is documented in [[fde-fqp-m01-l01-english-master-script-register-v0.1]]. No audio production is authorised.
 
@@ -58,3 +61,4 @@ A fictional warehouse request router can use a test fixture and a mock role. Ask
 |---|---|---|
 | v0.1 | 2026-11-23 | Initial complete FDE FQP package draft for Founder review; not approved for live use. |
 | v0.1 | 2026-11-23 | Applied the current English Edge-TTS initialism baseline to spoken text; listening and approval remain outstanding. |
+| v0.1 | 2026-11-23 | Recorded Founder approval of PR #412 authoring content; outstanding delivery and release gates remain separate. |
