@@ -1,7 +1,7 @@
 ---
 title: "FDE Module 1 Unit 1 Lesson 1 — Python as an Integration Language"
 type: vertical-kb
-status: draft
+status: locked
 version: v0.1
 last_updated: 2026-11-23
 owner: Anand Ganesan (Founder & MD)
@@ -13,14 +13,14 @@ related:
   - "[[F1.1.1_Python-as-an-Integration-Language]]"
   - "[[fde-m01-source-and-lesson-review-v0.1]]"
 vault_path: "Quintuple-KB/03_Verticals/02_Academy/07_Programmes/02_Forward-Deployed-Engineer-Programme/01_Modules/Module-01-Foundations-and-Core-Engineering/Unit-01-Integration-Programming-Foundations/fde-m01-u01-l01-python-as-an-integration-language-v0.1.md"
-tags: [academy, fde, foundations, python, learner-lesson, draft]
+tags: [academy, fde, foundations, python, learner-lesson, locked]
 ---
 
 # Python as an Integration Language
 
-**English master lesson draft for Founder review.** This adapts [[F1.1.1_Python-as-an-Integration-Language|the existing F1.1.1 chapter]], retaining its core technical ideas while making the entry point accessible and distinguishing a learning example from later project practice. It is not an approved learner release, a tutor script or an implemented coding environment. Duration must be tested.
+**Founder-reviewed and approved English master lesson.** This adapts [[F1.1.1_Python-as-an-Integration-Language|the existing F1.1.1 chapter]], retaining its core technical ideas while making the entry point accessible and distinguishing a learning example from later project practice. The step labels identify ordered authoring units, not an implemented schema. This is not a learner-release approval, a tutor script or an implemented coding environment. Duration must be tested.
 
-## 1. Why learn this?
+## Step 01 — Why learn this?
 
 Applications rarely work alone. One part might receive a request, another store information, and another create a summary. They need to exchange information in a shape each can understand. **Integration** means connecting these parts so they can work together without losing or misinterpreting information.
 
@@ -28,7 +28,7 @@ Python is a programming language often used for integration and AI-related work.
 
 By the end, you should be able to explain what a function, data structure, exception and type hint do; recognise why incoming data needs validation; and describe when Python may be a useful choice. You will also see how to ask for and check a small code change.
 
-## 2. First, a record travelling between systems
+## Step 02 — First, a record travelling between systems
 
 Imagine a **fictional** support team receiving a case record. One system sends a customer name as `"  Mira Stores  "`, with extra spaces; another expects `"Mira Stores"`. An integration can clean the name before the record moves on. The learner is not using real customer information in this example.
 
@@ -42,7 +42,7 @@ case = {"case_id": "A-1001", "customer": "  Mira Stores  ", "status": "open"}
 
 The words before each colon are keys, or field names; what follows is the value. The case ID helps identify a record, the customer field contains text, and the status describes its state. A field can be missing, empty or the wrong type. Those cases are not interchangeable.
 
-## 3. Functions, inputs and outputs
+## Step 03 — Functions, inputs and outputs
 
 A **function** is a named piece of code that performs a task. A function can receive an input and return an output. Its **contract** describes what it expects, what it returns and what happens when the input is unsuitable.
 
@@ -55,7 +55,7 @@ Read this one line at a time: `def` defines the function; `clean_customer` is it
 
 This small function does **not** establish that the name is truthful or that the caller has supplied text. Ask what happens if the value is missing or not a string. A small, clear function is easier to test and explain than a long function doing unrelated jobs. Several functions can be grouped in a **module**, a Python file that can be reused by other parts of the application.
 
-## 4. Useful shapes of data
+## Step 04 — Useful shapes of data
 
 | Python structure | What it represents | Example use | Question to ask |
 |---|---|---|---|
@@ -66,7 +66,7 @@ This small function does **not** establish that the name is truthful or that the
 
 You can ask a coding agent to explain a structure in plain language and show a tiny example. Check the example rather than copying a large response without understanding it.
 
-## 5. Exceptions and validation
+## Step 05 — Exceptions and validation
 
 An **exception** is how Python signals that something went wrong while code was running. A function that requires a case ID should not quietly continue when the ID is missing. It can raise a clear error, such as `ValueError`, so the calling code can respond appropriately.
 
@@ -76,7 +76,7 @@ Do not hide every error with a blanket `except` and an empty `pass`: that can tu
 
 If code launches an external command, that is another boundary. Untrusted text must not be treated as a shell command; ask a qualified reviewer when you are unsure what a command or permission does. Never run commands simply because an agent says they are safe.
 
-## 6. Type hints are not runtime protection
+## Step 06 — Type hints are not runtime protection
 
 A **type hint** documents the expected type and can help editors or static checking tools find some mistakes. In `name: str`, `str` indicates text. The arrow `-> str` describes the expected return type.
 
@@ -116,13 +116,13 @@ A result that only works on one person's machine is difficult for another person
 
 Never commit a password, API key, connection string or `.env` file containing secrets. A `.gitignore` helps prevent accidentally adding files but does not remove a secret already committed; exposed credentials need prompt revocation or rotation and appropriate help. An example configuration file should contain placeholder names, not real secrets. Dependency choices, commands and network access need inspection; a reproducible result alone does not establish that software is secure.
 
-## 7. When might you choose Python?
+## Step 07 — When might you choose Python?
 
 Python is widely used for data processing, integration and AI tooling, and its readable syntax and ecosystem can make it useful for a service or processing task. It is not automatically the best choice for every component. TypeScript is commonly used in browser and web application ecosystems; the next lesson explores it and JSON contracts. A single application can use different technologies in different parts.
 
 Before choosing, ask: What should this component do? Where will it run? Which existing systems must it connect to? What can the team maintain? What are the costs, security needs and approved environment? Ask an agent to compare options against these constraints and explain uncertainty. Do not assume its first recommendation is the only defensible one.
 
-## 8. Formative understanding check
+## Step 08 — Formative understanding check
 
 Consider this fictional input:
 
@@ -137,7 +137,7 @@ Consider this fictional input:
 
 A useful answer identifies the empty case ID, distinguishes cleaning from validating truth, and explains that type hints do not themselves validate runtime input. The batch response depends on the intended contract and consequences; do not treat one approach as universally correct. Revisit the explanation or ask the tutor for another example if any part is unclear. This is formative, not formal assessment.
 
-## 9. Guided coding-agent exercise — illustrative
+## Step 09 — Guided coding-agent exercise — illustrative
 
 After studying the concepts, imagine asking a coding agent to build a small **case normaliser**. This exercise illustrates the method; it is not yet the programme's approved progressive project or a claim that a controlled coding environment exists.
 
@@ -149,7 +149,7 @@ After studying the concepts, imagine asking a coding agent to build a small **ca
 
 The later module practice will separately define the continuing fictional scenario, GitHub repository and controlled activity. No account, specific agent, command or test result is assumed here.
 
-## 10. What to carry forward
+## Step 10 — What to carry forward
 
 Python can help components exchange and transform information. Functions make tasks and contracts explicit; validation checks actual values; type hints help communicate intent but are not runtime safeguards; and tests provide evidence of behaviour rather than a guarantee of safety. You can work with a coding agent while remaining responsible for understanding the important decisions and checking results. The next lesson examines TypeScript and JSON contracts.
 
@@ -162,3 +162,4 @@ Adapted from [[F1.1.1_Python-as-an-Integration-Language]], which cites the Pytho
 | Version | Date | Change |
 |---|---|---|
 | v0.1 | 2026-11-23 | Adapted the existing Python integration lesson for beginner access, explicit code comprehension and responsible coding-agent use while preserving its core technical teaching. |
+| v0.1 | 2026-11-23 | Founder reviewed and accepted the lesson content; numbered sections identified as ordered steps to align with the Academy lesson authoring pattern. |
